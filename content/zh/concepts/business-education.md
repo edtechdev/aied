@@ -1,7 +1,7 @@
 ---
 title: 商科教育
 created: "2026-08-20T09:05:00-04:00"
-updated: "2026-12-09T17:35:00-05:00"
+updated: "2026-12-19T13:30:44-05:00"
 type: concept
 foundations: [ai-education, curriculum-design]
 technology: [generative-ai]
@@ -9,10 +9,14 @@ discipline: [business education]
 level: [higher ed]
 confidence: high
 translation_of: concepts/business-education
-source_updated: "2026-12-09T17:35:00-05:00"
+source_updated: "2026-12-15T07:57:47-05:00"
 translation_note: "本页是英文页面的机器翻译，尚未经母语者审校。"
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: translation
+    date: "2026-12-19"
+    agent: hermes-agent
   - model: deepseek/deepseek-v4.1-flash-1017
     role: translation
     date: "2026-11-29"
@@ -52,7 +56,7 @@ connected_articles: [heron-meekins-phronesis-hermeneutic-business-ai-2026, ai-de
 - **十年的研究。** [[espino-ai-business-education-review-2026|Espino 与 Espino（2026）]]对 2015–2024 年商科教育中 AI 的 213 篇论文做了文献计量映射，识别出四个簇群：AI 驱动的商科教育转型、创新数字教学法、AI 强化的[[personalized-learning|个性化]]，以及与数字经济对齐的商科教育——并指出课程连贯性、教师准备度与评价效度上的持续缺口。
 - **建构性对齐。** [[zhou-constructive-alignment-genai-business-2026|Zhou 等人（2026）]]分析了一家英国商学院的 17 个 GenAI 采纳案例，发现教学法收益与风险之间的平衡由**课程整合的程度**塑造——建构性整合带来更好的结果。
 - **学生视角下的课程。** [[rook-plumb-genai-curricula-student-insights-2026|Rook 与 Plumb（2026）]]依托一个顶点课程单元中的 166 名商科[[undergraduate-education|本科生]]，发现对把 GenAI 整合进课程有强烈支持，并列出三个优先领域：理解与优化 GenAI 功能、探索跨情境的应用、处理伦理与法律维度。
-- 教师准备度已被计数，而非被描述。在被问及 ChatGPT 如何进入其工作时，某英国管理学院 205 名学术人员中有 43 人报告将其用于案例与讲座准备、出题、摘要与反馈。他们保留了诠释、情境化与最终产出，并把风险追溯到判断，而不是所产出内容的质量（[[enang-educators-perspectives-chatgpt-professional-identity-2026|Enang 与 Christopoulou，2026]]）。21% 的回复率与自选样本使这成为一份关于商学院教师如何解读该工具的记述，而不是该学科教学工作有多少已被转移的测量。
+- 教师准备度已被计数，而非被描述。在被问及 ChatGPT 如何进入其工作时，某英国管理学院 205 名学术人员中有 43 人报告将其用于案例与讲座准备、出题、摘要与[[feedback|反馈]]。他们保留了诠释、情境化与最终产出，并把风险追溯到判断，而不是所产出内容的质量（[[enang-educators-perspectives-chatgpt-professional-identity-2026|Enang 与 Christopoulou，2026]]）。21% 的回复率与自选样本使这成为一份关于商学院教师如何解读该工具的记述，而不是该学科教学工作有多少已被转移的测量。
 
 - **从记忆到在模糊中判断。** [[shi-genai-experiential-learning-management-education-2026|Shi、Dai 与 Zhang（2026）]]为管理课程提出三种生成式 AI 机制——把经典理论对照真实文件拆解为假设与边界条件、在教科书版本之间追踪新兴案例，以及一个由 AI 角色生成颠覆性事件与级联后果的模拟。
 - **以实践智慧为组织目标。** [[heron-meekins-phronesis-hermeneutic-business-ai-2026|Heron 与 Meekins（2026）]]论证，AI 加剧了商科教育把产出信息当作理解证据的习惯，并提出 REVEAL——研究、检视、视角、投入、对齐、学习——作为一种诠释学启发式，把判断与问责留在学习者身上，同时把 AI 当作临时的对话者。
@@ -66,7 +70,7 @@ connected_articles: [heron-meekins-phronesis-hermeneutic-business-ai-2026, ai-de
 - **把 AI 教学作为一流的过程设计元素。** [[ai-decision-checkpoints-bpm-education-2026|Jalali（2026）]]在一门 152 名学生的课程的六个模块中，于每个 BPM 生命周期阶段放置一个 AI 决策检查点，让学生先构建一个可运行的 LLM 受理智能体，然后在某个检查点发现真正的瓶颈是一个两人的欺诈调查队列。
 - **商科课程中的评价效度是可测量的，而不只是被标记为缺口。** 在八个一年级金融课程的队列中（75,404 条题目评分），ChatGPT 出现后，无人监督的测验相对于监考期末考试的分数优势翻了一倍，而监考分数没有变动；作者估计可利用的余量已有 60% 被实现，到 2024 年为 70%（[[rodriguez-longarela-genai-unsupervised-assessment-finance-2026|Rodríguez Longarela 与 McGrath，2026]]）。这种扭曲落在概念性题目而非计算题上，因此课程层面的分数权重是商学院最先能看到它的地方。
 
-- **会计教育有自己的采用曲线，而且是以实践为标尺来衡量的。** 在 345 名科威特受访者中，审计从业者对毕业生技术能力的评价远低于会计教育者的自评（d = 0.91），而学生对自身 AI 准备度的信心也远低于其教师（2.78 对 3.42）；同一项 2021 年调查的结构方程模型显示，AI 与感知教育质量之间的关联经由机构技术准备度传导，而非直接作用（[[alrashed-socio-technical-educational-excellence-validation-2026|Alrashed 与 Alrashed（2026）]]）。文中 Jidoka 式质量关卡带来的 31.4% 评估准确性提升来自模型估计，而非对照实验。
+- **会计教育有自己的采用曲线，而且是以实践为标尺来衡量的。** 在 345 名科威特[[stakeholders|受访者]]中，审计从业者对毕业生技术能力的评价远低于会计教育者的自评（d = 0.91），而学生对自身 AI 准备度的信心也远低于其教师（2.78 对 3.42）；同一项 2021 年调查的结构方程模型显示，AI 与感知教育质量之间的关联经由机构技术准备度传导，而非直接作用（[[alrashed-socio-technical-educational-excellence-validation-2026|Alrashed 与 Alrashed（2026）]]）。文中 Jidoka 式质量关卡带来的 31.4% 评估准确性提升来自模型估计，而非对照实验。
 
 ## 经济与管理教育
 
@@ -78,7 +82,7 @@ connected_articles: [heron-meekins-phronesis-hermeneutic-business-ai-2026, ai-de
 
 案例与模拟是离这一文献最近的教学形式，但管理学证据并没有分离出一次案例本位干预；案例教学法及其限度见 [[case-based-learning|案例式学习]]。
 
-## 对商科教师的启示
+## 实践启示
 
 - **以课程驱动、以学生为据的方式整合 AI。** [[drummond-genai-business-schools-framework-2026|以学生为据的框架]]与[[rook-plumb-genai-curricula-student-insights-2026|学生视角]]都显示，学生想要职业所需的 GenAI 技能，也想在无无意不端的情况下使用 AI——要设计让 AI 素养、伦理判断与真实应用贯穿学位结构的项目。
 - **建构性地对齐课程。** [[zhou-constructive-alignment-genai-business-2026|建构性对齐研究]]发现，课程整合的程度决定 GenAI 是利大于弊还是弊大于利——是整合，不是附加。

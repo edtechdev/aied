@@ -1,7 +1,7 @@
 ---
 title: "人工智能智能体如何支持学生与教师？"
 created: "2026-09-22T20:06:03-04:00"
-updated: "2026-11-19T19:35:52-05:00"
+updated: "2026-12-19T13:30:44-05:00"
 type: faq
 weight: 66
 audience: [instructors, learners, administrators]
@@ -14,6 +14,10 @@ translation_of: faqs/ai-agents-support-students-instructors
 translation_note: "本页是英文页面的机器翻译，尚未经母语者审校。"
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: translation
+    date: "2026-12-19"
+    agent: hermes-agent
   - model: deepseek/deepseek-v4.1-flash-1017
     role: translation
     date: "2026-10-29"

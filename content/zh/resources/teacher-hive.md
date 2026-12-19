@@ -1,7 +1,7 @@
 ---
 title: "Teacher Hive"
 created: "2026-11-10T23:05:00-05:00"
-updated: "2026-11-16T19:31:20-05:00"
+updated: "2026-12-19T13:30:44-05:00"
 type: resource
 summary: "Tony Vincent 的免费托管平台：教师在这里发布由人工智能生成的课堂网页应用，通过链接或二维码分享，并浏览其他教师制作的数百个应用。"
 url: https://teacherhive.app/
@@ -20,6 +20,10 @@ source_updated: "2026-11-13T00:25:09-05:00"
 translation_note: "本页是英文页面的机器翻译，尚未经母语者审校。"
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: translation
+    date: "2026-12-19"
+    agent: hermes-agent
   - model: deepseek/deepseek-v4.1-flash-1017
     role: translation
     date: "2026-11-16"

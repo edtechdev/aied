@@ -1,7 +1,7 @@
 ---
 title: 建构主义
 created: "2026-07-28T10:44:35-04:00"
-updated: "2026-12-09T17:00:00-05:00"
+updated: "2026-12-19T13:30:44-05:00"
 type: concept
 connected_resources: [vibes-diy]
 foundations: [learning-design]
@@ -9,10 +9,14 @@ pedagogy: [active-learning, collaborative-learning, experiential-learning, learn
 technology: [generative-ai]
 confidence: high
 translation_of: concepts/constructivist
-source_updated: "2026-12-04T10:35:49-05:00"
+source_updated: "2026-12-15T17:05:00-05:00"
 translation_note: "本页是英文页面的机器翻译，尚未经母语者审校。"
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: translation
+    date: "2026-12-19"
+    agent: hermes-agent
   - model: deepseek/deepseek-v4.1-flash-1017
     role: translation
     date: "2026-11-29"
@@ -31,7 +35,7 @@ connected_articles: [lee-learner-question-types-ai-education-2026, mishra-contro
 
 *本页是英文页面的机器翻译，尚未经母语者审校。*
 
-> **建构主义** —— 认为知识由学习者通过经验、反思与互动主动建构，而非从教师或系统中被动接收的[[learning-theories|学习理论]]。在[[ai-education|教育中的AI]]领域，建构主义支撑着这样一个设计承诺：AI工具应当支持学习者自己的知识建构 —— [[prompt-engineering|提示]]、提问与[[scaffolding|脚手架]] —— 而不是替他们完成[[cognitive-offloading|认知工作]]。([[ai-vocational-education-training-review|Deutscher, 2026]])([[genai-mindtool-generative-learning|Dabbagh and Fake, 2026]])
+> **建构主义** —— 认为知识由[[learners|学习者]]通过经验、[[reflection|反思]]与互动主动建构，而非从教师或系统中被动接收的[[learning-theories|学习理论]]。在[[ai-education|教育中的AI]]领域，建构主义支撑着这样一个设计承诺：AI工具应当支持学习者自己的知识建构 —— [[prompt-engineering|提示]]、提问与[[scaffolding|脚手架]] —— 而不是替他们完成[[cognitive-offloading|认知工作]]。([[ai-vocational-education-training-review|Deutscher, 2026]])([[genai-mindtool-generative-learning|Dabbagh and Fake, 2026]])
 
 ## 值得思考的问题
 
@@ -65,7 +69,7 @@ connected_articles: [lee-learner-question-types-ai-education-2026, mishra-contro
 - **延伸到现代[[edtech-platform|教育技术]]的谱系。** Logo对创造性、动手建构的强调，支撑了[[game-based-learning|游戏化学习]]、[[project-based-learning|基于项目的学习（Project-Based learning）]]、[[educational-robotics|机器人教育]]（LEGO Mindstorms、[[cs-education|Scratch]]、可编程积木）以及更广泛的创客运动。
 - **AI中的建构主义遗产。** 建构主义意味着AI工具应当作为**用于建构的材料** —— 由学习者指挥的思维工具和创造性共同建构者 —— 而不是提供答案的教师。这正是本知识库[[genai-mindtool-generative-learning|思维工具]]式生成式AI框架、以及保留[[agency|学习者能动性]]于学习过程之上的设计承诺的直接祖先。([[educational-robotics-pathways-2026|McLaughlin, 2026]])
 
-- **生成式AI时代的建构主义：学着写模型，而非写代码。** 代码生成式AI的到来*更新*了建构主义，把它作为一种设计回应而非削弱它。Gousopoulos的**Code-to-Learn with Generative AI（CtL-GenAI）**框架综合了建构主义、认知负荷理论、[[self-regulated-learning|自我调节学习]]、[[icap-framework|ICAP]]投入模型、[[productive-failure|生产性失败]]和[[sociocultural-learning|社会文化]]支架，面向用AI构建软件的高中生。其组织性主张 —— **"AI写代码，但学生写模型"** —— 重构了建构的目标：当GenAI承担写代码的句法工作时，学习者的建构转移到构建和调试代码所表达的*概念模型*上。CtL-GenAI将"模型作者身份"定义为一个具有四个面向和有序层次的构念，附带可观察指标，并形式化了一个部分给分、可伪证的测量模型来检验这种学习是否真的发生。([[code-to-learn-genai-artifact-construction-2026|Gousopoulos, 2026]])([[ai-writes-code-student-writes-model-2026|Gousopoulos, 2026]]) 这是建构主义经典的"制作可分享之物并调试它"的更新版，使学生制作和反思的作品成为一个被显现的心理模型，而不仅仅是源代码 —— 并且它把理论与一个明确的测量方案耦合起来，使该主张变得可经验检验。
+- **生成式AI时代的建构主义：学着写模型，而非写代码。** 代码生成式AI的到来*更新*了建构主义，把它作为一种设计回应而非削弱它。Gousopoulos的**Code-to-Learn with Generative AI（CtL-GenAI）**框架综合了建构主义、[[cognitive-load-theory|认知负荷理论]]、[[self-regulated-learning|自我调节学习]]、[[icap-framework|ICAP]]投入模型、[[productive-failure|生产性失败]]和[[sociocultural-learning|社会文化]]支架，面向用AI构建软件的[[secondary-education|高中生]]。其组织性主张 —— **"AI写代码，但学生写模型"** —— 重构了建构的目标：当GenAI承担写代码的句法工作时，学习者的建构转移到构建和调试代码所表达的*概念模型*上。CtL-GenAI将"模型作者身份"定义为一个具有四个面向和有序层次的构念，附带可观察指标，并形式化了一个部分给分、可伪证的测量模型来检验这种学习是否真的发生。([[code-to-learn-genai-artifact-construction-2026|Gousopoulos, 2026]])([[ai-writes-code-student-writes-model-2026|Gousopoulos, 2026]]) 这是建构主义经典的"制作可分享之物并调试它"的更新版，使学生制作和反思的作品成为一个被显现的心理模型，而不仅仅是源代码 —— 并且它把理论与一个明确的测量方案耦合起来，使该主张变得可经验检验。
 
 建构主义因此既是一种学习理论又是一种批判：它坚持教育的目的不是复制既有知识结构，而是赋能学习者去建构并改造它们 —— 这一立场对教育中的AI是强化还是挑战既有等级秩序有明确含义。
 
@@ -113,14 +117,14 @@ connected_articles: [lee-learner-question-types-ai-education-2026, mishra-contro
 
 ## 建构主义与"关于AI的教育"
 
-建构主义也塑造了AI素养本身如何被教授。如果知识是建构的，那么AI素养就不是靠讲授模型习得的，而是靠主动使用、批判和与AI共同构建习得的 —— 生成作品、质询输出、反思互动。([[hingle-collaborative-ai-literacy-2025|Hingle and Johri, 2025]]) 这把[[ai-literacy|AI 素养]]定位为一种主动的、参与性的能力，而非一套被动知识，并把建构主义连接到[[critical-thinking|批判性思维]]以及学习者遭遇AI时的[[agency|学习者自主性]]。
+建构主义也塑造了AI素养本身如何被教授。如果知识是建构的，那么AI素养就不是靠讲授模型习得的，而是靠主动使用、批判和与AI共同构建习得的 —— 生成作品、质询输出、反思互动。([[hingle-collaborative-ai-literacy-2025|Hingle and Johri, 2025]]) 这把[[ai-literacy|AI 素养]]定位为一种主动的、参与性的能力，而非一套被动知识。它把建构主义连接到[[critical-thinking|批判性思维]]以及学习者遭遇AI时的[[agency|学习者自主性]]。
 
-## 对设计与研究的启示
+## 对实践的启示
 
 1. **保留建构性活动。** AI应当支架学习者自己的思考 —— 提示、提问、支持 —— 而非代劳。设计者应当追问：工具是增加还是取代了学习者的建构努力。([[generative-refusal-ai-tools-for-thought|Kang, 2026]])
 2. **使用[[icap-framework|ICAP]]视角。** ICAP把投入分为建构性、互动性、主动性和被动性模式 —— 用它来评估AI互动是否真的唤起了建构性与互动性模式，而非被动消费。在学习目标允许时，设计者应偏向更深层（建构性与互动性）的模式。([[hingle-collaborative-ai-literacy-2025|Hingle and Johri, 2025]])
 3. **让理论与实施对齐。** 研究者应当超越AI是否"有效"，去看它*如何*体现一种学习理论，检查"名为建构主义、实为行为主义"的落差。([[ai-vocational-education-training-review|Deutscher, 2026]])
-4. **研究学习者能动性与迁移。** 建构主义承诺意味着，不仅要评估即时的测验增益，还要评估学习者能否迁移并独立应用他们建构的理解。([[research-methods-aied|教育人工智能的研究方法]])
+4. **研究学习者能动性与迁移。** 建构主义承诺意味着，不仅要评估即时的测验增益，还要评估学习者能否[[transfer-of-learning|迁移]]并独立应用他们建构的理解。([[research-methods-aied|教育人工智能的研究方法]])
 
 ## 常见误解
 

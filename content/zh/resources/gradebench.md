@@ -1,7 +1,7 @@
 ---
 title: "GradeBench"
 created: "2026-11-18T03:23:03-05:00"
-updated: "2026-11-29T16:25:00-05:00"
+updated: "2026-12-19T13:30:44-05:00"
 type: resource
 summary: "一个公开排行榜，检验前沿模型能否按教师实际勾选的评分项，为真实的大学 STEM 手写答案评分。"
 url: https://gradebench.com/
@@ -15,6 +15,10 @@ audience: [instructors, assessment professionals, researchers]
 level: [higher ed]
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: translation
+    date: "2026-12-19"
+    agent: hermes-agent
   - model: deepseek/deepseek-v4.1-flash-1017
     role: translation
     date: "2026-11-18"

@@ -19,12 +19,16 @@ connected_concepts: [educational-development, ai-literacy, teacher-ai-competency
 connected_faqs: [faculty-development-ai, faculty-ai-competencies, redesign-assessment-ai-era]
 connected_resources: [ai-infused-assignment-playbook, master-instructional-design]
 created: "2026-11-28T18:30:00-05:00"
-updated: "2026-11-28T18:30:00-05:00"
+updated: "2026-12-19T13:30:44-05:00"
 translation_of: resources/luddy-ai-teaching-gallery
 source_updated: "2026-11-28T17:08:50-05:00"
 translation_note: "本页是英文页面的机器翻译，尚未经母语者审校。"
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: translation
+    date: "2026-12-19"
+    agent: hermes-agent
   - model: deepseek/deepseek-v4.1-flash-1017
     role: translation
     date: "2026-11-28"

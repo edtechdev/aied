@@ -2,7 +2,7 @@
 connected_resources: [splatworks]
 title: 多模态人工智能
 created: "2026-08-09T07:47:05-04:00"
-updated: "2026-12-12T12:24:26-05:00"
+updated: "2026-12-19T13:30:44-05:00"
 type: concept
 foundations: [ai-education, ai-literacy]
 technology: [generative-ai, intelligent-tutoring, llm, multimodal]
@@ -11,10 +11,14 @@ discipline: [stem education]
 level: [higher ed]
 confidence: high
 translation_of: concepts/multimodal
-source_updated: "2026-12-11T17:25:00-05:00"
+source_updated: "2026-12-18T11:04:00-05:00"
 translation_note: "本页是英文页面的机器翻译，尚未经母语者审校。"
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: translation
+    date: "2026-12-19"
+    agent: hermes-agent
   - model: deepseek/deepseek-v4.1-flash-1017
     role: translation
     date: "2026-11-29"
@@ -27,13 +31,13 @@ ai_assist:
     role: translation
     date: "2026-11-18"
     agent: hermes-agent
-connected_concepts: [generative-ai, llm, knowledge-graph, intelligent-tutoring, ai-literacy, prompt-engineering, feedback, assessment, educational-measurement, item-response-theory, student-modeling, socratic-method, scaffolding, ai-ed-evaluation, benchmark, higher-ed, equity-in-ai-education, privacy, stem-education, inclusive-learning, ai-technologies, virtual-and-augmented-reality, speech-and-voice-technologies, arts-and-media-education, sensor-and-gaze-analytics]
+connected_concepts: [generative-ai, llm, knowledge-graph, intelligent-tutoring, ai-literacy, prompt-engineering, feedback, assessment, educational-measurement, item-response-theory, student-modeling, socratic-method, scaffolding, ai-ed-evaluation, benchmark, higher-ed, equity-in-ai-education, privacy, stem-education, inclusive-learning, ai-technologies, virtual-and-augmented-reality, speech-and-voice-technologies, arts-and-media-education, sensor-and-gaze-analytics, ocr-handwriting-recognition]
 connected_articles: [elkington-human-centred-assessment-value-2026, burriss-multimodal-composition-critical-ai-literacy-2026, student-attention-estimation-fairness-2026, omniphys-multimodal-physics-benchmark-2026, drawedumath-vlm-struggling-students-2026, multimodal-learning-genai, syal-multimodal-dialogue-stem-2026, multimodal-ai-feedback-learning, multimodal-prompting-ai-literacy, multimodal-item-parameter-estimation-2026, ai-guided-learning-audiovideo-2026, multimodal-knowledge-graph-educational-reasoning, mllm-scientific-visualization-literacy, multimodal-affective-its-presentation, kar-mathbuddy-affective-math-tutoring-2025, llm-cognitive-diagnosis-handwritten-math, nuclear-diffusion-text-to-image-learning-2026, privacy-aware-classroom-incident-recognition-2026, genai-cybersecurity-ocr-multimodal-instruction-2025, cfes-p24-multimodal-slide-auditing-2026, ai-grading-handwritten-physics-2026, lu-ai-multimodal-writing-critical-thinking-2026, cvengros-grading-handwritten-chemistry-ai-2026, geovad-bench-visual-chain-of-thought-geometry-2026, muse-vlm-artistic-image-benchmark-2026, ai-assisted-physics-lab-report-assessment-2026, kim-ai-embodied-learning-review-2026, gao-homework-in-the-wild-mllm-perception-2026]
 ---
 
 *本页是英文页面的机器翻译，尚未经母语者审校。*
 
-> **多模态人工智能** — 跨多种模态 — 文本、图像、音频、视频与结构化数据 — [[ai-technologies|处理、理解或生成内容的人工智能系统]]，以及这些系统提出的教育问题。在[[ai-education|人工智能教育]]中，多模态人工智能以三种不同角色出现：作为学习者创造并参与其中的*学习内容*（[[multimodal-learning-genai|多模态学习]]）、作为必须解释图表与图形的辅导系统的*能力边界*（[[syal-multimodal-dialogue-stem-2026|多模态辅导]]），以及作为用来评价理解的*评估信号*（[[multimodal-item-parameter-estimation-2026|多模态测量]]）。
+> **多模态人工智能** — 跨多种模态 — 文本、图像、音频、视频与结构化数据 — [[ai-technologies|处理、理解或生成内容的人工智能系统]]，以及这些系统提出的教育问题。在[[ai-education|人工智能教育]]中，多模态人工智能以三种不同角色出现：作为[[learners|学习者]]创造并参与其中的*学习内容*（[[multimodal-learning-genai|多模态学习]]）、作为必须解释图表与图形的辅导系统的*能力边界*（[[syal-multimodal-dialogue-stem-2026|多模态辅导]]），以及作为用来评价理解的*评估信号*（[[multimodal-item-parameter-estimation-2026|多模态测量]]）。
 
 ## 值得思考的问题
 
@@ -56,11 +60,11 @@ connected_articles: [elkington-human-centred-assessment-value-2026, burriss-mult
 
 - **多模态情境中的[[ai-literacy|人工智能素养]]**是分层的：对多模态平台的基本觉察、中间的共创与对输出的[[critical-thinking|批判性评价]]，以及对多模态活动与评估的高级设计。（[[multimodal-learning-genai|Varga-Atkins (2026)]]）
 - **多模态提示**本身是一项要求很高的认识论实践。为图像与文本都进行提示的学生发现，“为文本提示与为图片提示之间的提示素养是不同的” — 把抽象意义转译为机器可读的多模态提示，需要精确的视觉词汇，并暴露系统局限与偏差。（[[multimodal-prompting-ai-literacy|Hashemi (2026)]]）
-- **多模态评估**从论文转向结合文本、图像、音频与视频的制品，教育者用人工智能来[[scaffolding|搭建]]创作与反馈的支架，而非取代学习者自己的产出。（[[multimodal-learning-genai|Varga-Atkins (2026)]]）
+- **多模态评估**从论文转向结合文本、图像、音频与视频的制品，教育者用人工智能来[[scaffolding|搭建]]创作与[[feedback|反馈]]的支架，而非取代学习者自己的产出。（[[multimodal-learning-genai|Varga-Atkins (2026)]]）
 
 - **模态选择是一种教育判断，而不是一个容器。** [[elkington-human-centred-assessment-value-2026|Elkington（2026）]]论证，在书面、口头、数字与多模态格式之间选择，决定了对学习者而言什么成为可能、对评估者而言什么变得可见，并把受控的模态选择算作一种生成性约束，而非行政细节。
-- **学习者多模态创作作为批判性思维支架带有一种权衡。** [[lu-ai-multimodal-writing-critical-thinking-2026|Lu 等人（2027）]]表明，让小学生把书面叙事转为人工智能生成的图像与短视频，支持了解释、分析、评价与解释方面的持续增益 — 却没有支持推断。因为视觉使故事意义显性化，学生报告对仅从文本推断隐含意义的需求降低；是同侪协作而非多模态工具恢复了推断的场合。多模态人工智能作为意义建构伙伴的价值因维度而异，并取决于刻意重新引入那种外部化可能短路掉的推断性与[[self-regulated-learning|自我调节]]工作的[[learning-design|教学设计]]。
-- **学习者多模态[[composition|创作]]作为批判性人工智能素养。** [[burriss-multimodal-composition-critical-ai-literacy-2026|Burriss 等人（2026）]]分析了 22 名十一年级学生就自选的人工智能[[ethics|伦理]]议题 — 经由学校监管的笔记本电脑与电子“通行证”的监控、[[privacy|知情同意]]、惩罚性的算法指控 — 制作的 90 秒到 3 分钟视频公益广告，把它们当作经由活动图像、声音、文本与学生自己的身体创作而施行的[[critical-ai-literacy|批判性人工智能素养]]。在全部七部影片中，伤害被描绘为从人—机器纠缠中涌现而非仅从工具涌现（一部被拟人化的“人工智能跟踪者”在七部中的三部由真人演员扮演），而 18 份单元结束回应中有 15 份说创作改变了他们对人工智能伦理的理解。作者论证，多模态制品既*展示*又*传达*批判性能力 — 生产性制品、反思与公民话语可以充当[[assessment|评估]]证据，这是纯文本素养在结构上会漏掉的东西。
+- **学习者多模态创作作为批判性思维支架带有一种权衡。** [[lu-ai-multimodal-writing-critical-thinking-2026|Lu 等人（2027）]]表明，让小学生把书面叙事转为人工智能生成的图像与短视频，支持了解释、分析、评价与解释方面的持续增益 — 却没有支持推断。因为视觉使故事意义显性化，学生报告对仅从文本推断隐含意义的需求降低；是同侪[[collaborative-learning|协作]]而非多模态工具恢复了推断的场合。多模态人工智能作为意义建构伙伴的价值因维度而异，并取决于刻意重新引入那种外部化可能短路掉的推断性与[[self-regulated-learning|自我调节]]工作的[[learning-design|教学设计]]。
+- **学习者多模态[[composition|创作]]作为批判性人工智能素养。** [[burriss-multimodal-composition-critical-ai-literacy-2026|Burriss 等人（2026）]]分析了 22 名十一年级学生就自选的人工智能[[ethics|伦理]]议题 — 经由学校监管的笔记本电脑与电子“通行证”的监控、[[privacy|知情同意]]、惩罚性的算法指控 — 制作的 90 秒到 3 分钟视频公益广告，把它们当作经由活动图像、声音、文本与学生自己的身体创作而施行的[[critical-ai-literacy|批判性人工智能素养]]。在全部七部影片中，伤害被描绘为从人—机器纠缠中涌现而非仅从工具涌现（一部被拟人化的“人工智能跟踪者”在七部中的三部由真人演员扮演），而 18 份单元结束回应中有 15 份说创作改变了他们对人工智能伦理的理解。作者论证，多模态制品既*展示*又*传达*批判性能力 — 生产性制品、[[reflection|反思]]与公民话语可以充当[[assessment|评估]]证据，这是纯文本素养在结构上会漏掉的东西。
 
 ### 2. 多模态辅导与能力边界
 
@@ -92,10 +96,10 @@ connected_articles: [elkington-human-centred-assessment-value-2026, burriss-mult
 - **多模态对手写[[chemistry-education|化学]]的评分暴露了一种格式依赖的能力边界：** [[cvengros-grading-handwritten-chemistry-ai-2026|Cvengros 与 Kortemeyer]]用一个多模态推理大语言模型，对照[[rubrics|评分规则]]图像逐页评阅 296 名学生的一份手写普通化学期末卷，文本答案与化学反应方程评分可靠（归一化 F1 最高），但绘图与作图*比随机还差* — 背景网格在视觉上分散人工智能视觉，而科学图示/化学结构仍难解释 — 这强化了多模态人工智能的视觉对表征密集的工作并不稳健，最好配以对图形题的[[human-in-the-loop-ai|人工让渡]]来部署（[[cvengros-grading-handwritten-chemistry-ai-2026|Cvengros and Kortemeyer (2026)]]）。
 - **构念识别与比较判断是可分离的技能。** [[cfes-p24-multimodal-slide-auditing-2026|Ma 等人（2026）]]把六项多媒体学习原则表达为可逆的幻灯片编辑加上视觉等价的假对照，发现两个模型都恢复了每一个操作、原则与修复（8/8），而严重度校准完全失败（0/8） — 一个合成分数会掩盖是哪一层失败。
 - **公平增益可以被验证到存在。** 一个多模态注意力估计器只以微弱优势胜过纯视觉基线，而其针对性别的 MAE 差距正则化器把验证差距从 0.02 切到 0.005，却在留出被试上加大了差距与最差组误差 — 因此需要子群感知的、被试级重复的验证才能在部署前可信（[[student-attention-estimation-fairness-2026|Fragkiadakis 等人（2026）]]）。
-- **多模态评分可以在题目级评分滞后之处复现一种选拔结果。** 对 10,364 页手写奥林匹克与大学试卷评分时，一个大语言模型与阅卷人总分在 r = 0.93–0.96 上匹配，并把同样五名学生放进奥林匹克队，而部分一致只达到 70%：是第二读者证据，而非一个记录在案的评分者（[[ai-grading-handwritten-physics-2026|Pathak 等人（2026）]]）。
+- **多模态评分可以在题目级评分滞后之处复现一种选拔结果。** 对 10,364 页手写奥林匹克与[[higher-ed|大学]]试卷评分时，一个大语言模型与阅卷人总分在 r = 0.93–0.96 上匹配，并把同样五名学生放进奥林匹克队，而部分一致只达到 70%：是第二读者证据，而非一个记录在案的评分者（[[ai-grading-handwritten-physics-2026|Pathak 等人（2026）]]）。
 - **图表生成是一个能力前沿，而非已解决的问题。** 在一个对多模态输出评分的 15,246 题物理基准上，合成或编辑结构化物理图被证明比答题更难，而领先模型仍低于 70% 的严格掌握 — 证据表明视觉*生产*落后于视觉*理解*（[[omniphys-multimodal-physics-benchmark-2026|Chen 等人（2026）]]）。
 
-多模态还有第二种含义：融合来自学习者身体而非内容的信号，其中眼动追踪、脑电、皮肤电活动、心率变异性与摄像头姿态为注意、投入与认知负荷的估计提供输入。这条感知线索位于 [[sensor-and-gaze-analytics|传感器与注视分析]]，其效度与同意问题不同于多模态内容所提出的那些。
+多模态还有第二种含义：融合来自学习者身体而非内容的信号，其中眼动追踪、脑电、皮肤电活动、心率变异性与摄像头姿态为注意、投入与[[cognitive-load-theory|认知负荷]]的估计提供输入。这条感知线索位于 [[sensor-and-gaze-analytics|传感器与注视分析]]，其效度与同意问题不同于多模态内容所提出的那些。
 
 ## 用于语言与无障碍学习的多模态人工智能
 
@@ -108,10 +112,16 @@ connected_articles: [elkington-human-centred-assessment-value-2026, burriss-mult
 3. **保全人类的意义建构。** 多模态人工智能应当增强而非取代学习者自己对跨模态意义的建构与评价。（[[multimodal-learning-genai|Varga-Atkins (2026)]]）
 4. **把评价延伸到多模态效度。** 当人工智能给多模态制品评分或生成它们时，必须检视[[assessment-validity|评估效度]]、偏差与可靠性。（[[multimodal-item-parameter-estimation-2026|Ormerod and Kim (2026)]]）（[[ai-ed-evaluation|人工智能教育评价]]）
 5. **留意公平与隐私。** 图像密集问题上不可靠的支持与多模态感知的数据需求，都带有公平与隐私含义。（[[syal-multimodal-dialogue-stem-2026|Syal (2026)]]）（[[privacy-aware-classroom-incident-recognition-2026|Parmar et al. (2026)]]）
-6. **把流水线匹配到内容。** 一个网络安全实验室助手的多模态大语言模型更好地处理了密集视觉幻灯片，而一个 OCR 加大语言模型流水线在以文本为中心的幻灯片上提供了可比的指导价值，计算成本却显著更低。（[[genai-cybersecurity-ocr-multimodal-instruction-2025|Patel 等人（2025）]]）
+6. **把流水线匹配到内容。** 一个网络安全实验室助手的多模态大语言模型更好地处理了密集视觉幻灯片，而[[ocr-handwriting-recognition|OCR]]与语言模型结合的方式在以文本为中心的幻灯片上提供了可比的指导价值，计算成本却显著更低（[[genai-cybersecurity-ocr-multimodal-instruction-2025|Patel et al., 2025]]）。
 7. **采集多路流不等于整合它们。** 一项对 23 项 AI-for-[[embodied-learning|具身学习]] 研究的综述把多模态工作分为三个层次——并行采集的流、在共享时间轴上对齐的流、在一个模型内部融合以估计学习者状态的流——并把多数研究放在第一层，把图像与文本或动作与文本配对，却从未把它们连接起来。一项研究在事后对齐面部情感、注视与人脸检测；最接近融合的做法用马尔可夫过程从腕带与骨骼信号建模联合状态，而且在会话结束后运行，而不是用于告知学习者收到的反馈。没有一项被综述的系统在使用过程中融合其输入（[[kim-ai-embodied-learning-review-2026|Kim 与 Han（2026）]]）。
 
+## 对实践的启示
+
+教师可以在图表密集的辅导中要求一个视觉接地检查点：系统在求解之前描述它看到了什么以及在哪里看到，学生纠正任何误读。评估设计者可以把图形题转交人工复核，因为对图画与图表的多模态评分低于随机水平，而文字回答得分可靠，并把最终成绩留给教师。课程设计者可以标明 AI 支持最弱的地方，因为准确率在构建学科深层概念理解的图像丰富问题上下降。教师教育者可以教授模态特定的提示，包括跨模态的一致性与对生成的视觉与音频输出的批判性评价。研究者可以在课程实际使用的图像上，于维度层面验证多模态工具，而不是为整个模型引入一个聚合基准分数。管理者可以在采用课堂感知之前要求同意与隐私审查，因为其效度与同意问题不同于多模态内容所提出的那些。
+
 ## 常见误解
+
+**“模型答对了，所以它一定读对了题目。”** 把同一道题以干净的数字副本和一名学生的手机照片两种形式呈现。要求模型在解任一版本之前先展示哪些符号是一组的。[[gao-homework-in-the-wild-mllm-perception-2026|Gao 及其同事]]发现，模型常常误读照片中的空间关系。
 
 **"多模态模型能处理多模态问题。"** 当意义由图形而非文本承载时，准确率急剧下降。一个[[physics-education|物理]]导师在基于文本的问题上约 **96%** 的时间答对，但在意义嵌于图表的问题上降到约 **74%**，这就是**多模态干扰效应**。二十二个百分点的能力恰好在学科内容所在之处消失。
 

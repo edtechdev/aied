@@ -1,7 +1,7 @@
 ---
 title: 批判教育学
 created: "2026-08-16T09:22:41-04:00"
-updated: "2026-12-12T12:22:48-05:00"
+updated: "2026-12-19T13:30:44-05:00"
 connected_podcasts: [learnification-trap]
 connected_videos: [critiques-of-ai-in-education]
 type: concept
@@ -11,10 +11,14 @@ ethics: [equity-in-ai-education, ethics]
 confidence: high
 connected_resources: [pressing-prompts]
 translation_of: concepts/critical-pedagogy
-source_updated: "2026-12-11T17:25:00-05:00"
+source_updated: "2026-12-15T17:05:00-05:00"
 translation_note: "本页是英文页面的机器翻译，尚未经母语者审校。"
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: translation
+    date: "2026-12-19"
+    agent: hermes-agent
   - model: deepseek/deepseek-v4.1-flash-1017
     role: translation
     date: "2026-11-29"
@@ -66,23 +70,23 @@ connected_articles: [kasa-malksoo-ai-human-rights-education-2026, burriss-multim
 
 - **批判作为一项成体系的工作。**上文这些问题，当转而针对 AI 本身而非课程时，被汇集在[[critiques-of-ai-in-education|对教育中 AI 的批判]]之下。
 
-- **批判性投入是例外，而非常态。** 在一项罗马尼亚初中研究中，42 个课堂片段中有 15 个（35.71%）是 AI 依赖的、16 个（38.10%）是 AI 增强的，只有 11 个（26.19%）是 AI 批判的——这推动了 [[voicu-ai-interpretive-cognition-ssh-2026|Voicu（2026）]] 面向解释性自主的六检查点发展性批判模型。
+- **批判性投入是例外，而非常态。** 在一项罗马尼亚[[secondary-education|初中]]研究中，42 个课堂片段中有 15 个（35.71%）是 AI 依赖的、16 个（38.10%）是 AI 增强的，只有 11 个（26.19%）是 AI 批判的——这推动了 [[voicu-ai-interpretive-cognition-ssh-2026|Voicu（2026）]] 面向解释性自主的六检查点发展性批判模型。
 
-- **资源约束下作为批判实践的数字中介。** [[beyond-the-algorithm-academic-developers-digital-mediators-2026|Sithole（2026）]] 把批判数字教育学与南方去殖民认识论应用于南非历史弱势院校（Historically Disadvantaged Institutions）的 [[educational-development|academic development]]，那里开发者用"对我们这些来自贫困学校的学生意味着什么"这个问题来过滤机构的 AI 话语。他们的中介是干预而非促进——质询而非采纳工具，追问得到了什么、谁的劳动消失了，并把情境当作认识论原则而非设计偏好。作者的分析贡献在于把 [[digital-divide|digital inequality]] 与**算法殖民性（algorithmic coloniality）** 区分开来，并追随 Adams 主张：对 AI 去殖民化的呼吁必须保持物质性，而非隐喻性。
+- **资源约束下作为批判实践的数字中介。** [[beyond-the-algorithm-academic-developers-digital-mediators-2026|Sithole（2026）]] 把批判数字教育学与南方去殖民认识论应用于南非历史弱势院校（Historically Disadvantaged Institutions）的 [[educational-development|academic development]]，那里开发者用"对我们这些来自贫困学校的学生意味着什么"这个问题来过滤机构的 AI 话语。他们的中介是干预而非促进。它质询而非采纳工具，追问得到了什么、谁的劳动消失了，并把情境当作认识论原则而非设计偏好。作者的分析贡献在于把 [[digital-divide|digital inequality]] 与**算法殖民性（algorithmic coloniality）** 区分开来，并追随 Adams 主张：对 AI 去殖民化的呼吁必须保持物质性，而非隐喻性。
 
 - **情境化与文化历史伦理。** 批判性路径还论证，教育中的 AI 伦理必须是*情境化的*——扎根于文化历史与生态语境，而非抽象原则。([[raffaghelli-situated-ai-ethics-2026|Raffaghelli, 2026]])
 
 - **作为价值基础项目的可持续性。** AI 对教育可持续性的影响是有条件的、受治理中介的，而非内在的：一项价值批判分析认为，只有当采纳服从于明确的教育价值时，AI 才支持可持续教育；当技术化与商品化侵蚀这些价值时，AI 就损害它（[[alsuhaymi-sustainable-education-ai-digitalization-2026|Alsuhami 与 Atallah（2026）]]）。
 
-- **效率优先的对齐话语作为对情境的抹除。** [[mcinnes-salvaging-constructive-alignment-genai-2026|McInnes 等（2026）]] 把 Fairclough 的三维模型应用于 14 篇建议高等教育从业者用 [[generative-ai|生成式 AI]] 做建构性对齐的灰色文献（2022 年 11 月 – 2025 年 4 月），发现了一种技术解决主义话语：工具被拟人化为"一位教育专家与助手"，而学术人员被定位为提供"学科专业知识"，系统则承担教学的工作。该分析把对情境化、学科性与批判性语境的抹除命名为三种失效模式之一——与表演性（只是看起来对齐的对齐）和把建构性维度与已对齐维度混为一谈的浅层对齐并列——这表明，即便关于 [[learning-design|course design]] 的建议，这个看似中立的技术事项，也承载着批判教育学者在别处所批评的去政治化逻辑。
+- **效率优先的对齐话语作为对情境的抹除。** [[mcinnes-salvaging-constructive-alignment-genai-2026|McInnes 等（2026）]] 把 Fairclough 的三维模型应用于 14 篇建议高等教育从业者用 [[generative-ai|生成式 AI]] 做建构性对齐的灰色文献（2022 年 11 月 – 2025 年 4 月）。他们发现了一种技术解决主义话语：工具被拟人化为"一位教育专家与助手"，而学术人员被定位为提供"学科专业知识"，系统则承担教学的工作。该分析把对情境化、学科性与批判性语境的抹除命名为三种失效模式之一——与表演性（只是看起来对齐的对齐）和把建构性维度与已对齐维度混为一谈的浅层对齐并列。这表明，即便关于 [[learning-design|course design]] 的建议，这个看似中立的技术事项，也承载着批判教育学者在别处所批评的去政治化逻辑。
 
 - **单靠设计补救是不够的。** 以人为本的设计路径（如价值敏感设计）并不足够：它们没有触动系统性驱动因素——劳动力生产率框定与经济激励——而 [[agency|学习者自主性]] 可能是零和的，交给工具的能力就是学习者不再保留的能力（[[emancipatory-ai-learner-flourishing-2026|Prieto 与 Dimitriadis（2026）]]）。
 
-- **作为 AI 治理之养成（formation）试金石的人权教育。** [[kasa-malksoo-ai-human-rights-education-2026|Kasa-Mälksoo（2026）]] 在一个法律项目中走通联合国的 *about, through, for* 框架，把困难定位在技术之外的教学之中：学生提交了打磨过的书面作业与打磨过的课堂设计，却没有这些产物本该证明的投入，而最批判性的思考出现在课程结束时的写作中，而非课堂对话里。她的结论调整而非缩小了教育者的角色——[[governance|AI 治理]]成为一种学生被训练去质疑的专业责任，而 [[llm|tool]] 是被引导而非被禁止的。
+- **作为 AI 治理之养成（formation）试金石的人权教育。** [[kasa-malksoo-ai-human-rights-education-2026|Kasa-Mälksoo（2026）]] 在一个法律项目中走通联合国的 *about, through, for* 框架，把困难定位在技术之外的教学之中。学生提交了打磨过的书面作业与打磨过的课堂设计，却没有这些产物本该证明的投入，而最批判性的思考出现在课程结束时的写作中，而非课堂对话里。她的结论调整而非缩小了教育者的角色——[[governance|AI 治理]]成为一种学生被训练去质疑的专业责任，而 [[llm|tool]] 是被引导而非被禁止的。
 
 ## 作为批判场域的评估
 
-批判教育学经由"一次再设计服务于谁的利益"这一问题进入评估。[[assessment-redesign-critical-practice-2026|Laidlaw（2026）]]把实践架构理论与批判教育学结合起来建立这一论证，于是一次评估改革必须同时移动三样东西：使某些实践可被思考的文化与话语语言、工具与资源的物质与经济安排，以及权力的社会与政治分配。该框架的警告是具体的。当资源在不加明确的公平关注的情况下流经既有权力结构时，一次善意的再设计会放大它本想处理的那些不平等，这使资源与权力的交汇点既是最大的杠杆点，也是最大的风险。她的四阶段矩阵依次运行批判分析、干预设计、以公平为中心的实施与评估，并把渐进改变与生产性张力当作正当的结果，而不是未能迅速转型的失败。
+批判教育学经由"一次再设计服务于谁的利益"这一问题进入[[assessment|评估]]。[[assessment-redesign-critical-practice-2026|Laidlaw（2026）]]把实践架构理论与批判教育学结合起来建立这一论证，于是一次评估改革必须同时移动三样东西：使某些实践可被思考的文化与话语语言、工具与资源的物质与经济安排，以及权力的社会与政治分配。该框架的警告是具体的。当资源在不加明确的公平关注的情况下流经既有权力结构时，一次善意的再设计会放大它本想处理的那些不平等，这使资源与权力的交汇点既是最大的杠杆点，也是最大的风险。她的四阶段矩阵依次运行批判分析、干预设计、以公平为中心的实施与评估，并把渐进改变与生产性张力当作正当的结果，而不是未能迅速转型的失败。
 
 ## 教育者的角色
 
@@ -97,7 +101,7 @@ connected_articles: [kasa-malksoo-ai-human-rights-education-2026, burriss-multim
 - 把 AI 素养当作对系统的质询，而不只是对它的胜任。
 - 把伤害重新框定为结构，而不是用户的失败。[[ayres-critical-ai-literacies-media-literacy-2026|Ayres（2026）]]把模拟的关怀读作一个设计与激励问题，因此学习者分析留存、变现与陪伴式品牌，而不是因为自己与一台有回应性的机器产生关系而责怪自己。
 
-- 让论证成为可评价的产物。在一个使用了 [[benali-genai-academic-writing-2026|Benali 与 Díaz García（2026）]]的起草、修订与反思工作流、面向 24 个小组 96 名毕业年级学生的课程单元中，AI 被限制在一份研究计划的两个小节内，而每一条被接受或被拒绝的 AI 建议都必须以书面形式给出理由。学生的反思报告把产生批判立场的东西描述为这项核验工作而非起草本身，这就是为什么判断的记录才是应当被评分的东西。
+- 让论证成为可评价的产物。在一个使用了 [[benali-genai-academic-writing-2026|Benali 与 Díaz García（2026）]]的起草、修订与[[reflection|反思]]工作流、面向 24 个小组 96 名毕业年级学生的课程单元中，AI 被限制在一份研究计划的两个小节内，而每一条被接受或被拒绝的 AI 建议都必须以书面形式给出理由。学生的反思报告把产生批判立场的东西描述为这项核验工作而非起草本身，这就是为什么判断的记录才是应当被评分的东西。
 
 **对开发者与管理者**
 

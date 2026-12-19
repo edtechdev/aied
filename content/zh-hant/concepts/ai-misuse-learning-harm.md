@@ -1,9 +1,9 @@
 ---
 title: AI 誤用與學習傷害
 created: "2026-12-09T04:13:18-05:00"
-updated: "2026-12-09T04:13:18-05:00"
+updated: "2026-12-19T13:30:44-05:00"
 translation_of: "concepts/ai-misuse-learning-harm"
-source_updated: "2026-12-04T10:35:49-05:00"
+source_updated: "2026-12-15T07:57:47-05:00"
 translation_note: "此頁面為英文頁面的機器翻譯，尚未經母語者審閱。"
 contributors: [editor]
 connected_faqs: [does-ai-help-students-learn, how-ai-impacts-students, asynchronous-online-courses-ai]
@@ -16,6 +16,10 @@ confidence: high
 connected_concepts: [self-directed-learning, remote-proctoring, cognitive-offloading, academic-integrity, assessment, self-regulated-learning, motivation, metacognition, scaffolding, generative-ai, student-experience, cognitive-surrender]
 connected_articles: [gillette-partnership-ethics-genai-higher-education-2026, rho-disengaged-conversational-behaviors-2026, genai-thoughtless-use-self-directed-learning-2026, generative-ai-guardrails-harm-learning, genai-performance-vs-learning, ai-availability-student-motivation, genai-skill-bypass-literacy, cognitive-shift-ai-education, misiejuk-cognitive-offloading-prompting-2026, cognitive-commons-ai-expertise-regeneration, lodge-loble-cognitive-offloading-2026, ai-overreliance-complex-adaptive-system-2026, academic-erasure-complexity-ai-writing-2026, ai-dependency-self-efficacy-teacher-support-burnout-2026, uneven-impact-generative-ai-student-learning-2026, this-is-how-we-ai-teaching-guide-2026]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: translation
+    date: "2026-12-19"
+    agent: hermes-agent
   - model: deepseek/deepseek-v4.1-flash-1017
     role: translation
     date: "2026-12-09"
@@ -30,13 +34,13 @@ ai_assist:
 - 學生可以在當下表現得更好，卻隨時間學得更少——AI 能提高有輔助的表現，同時降低日後無輔助的成就。你何時曾有過這樣的感受：自以為「學會」了某件事，卻在工具消失的那一刻全部消失？
 - 核心發現是一項表現—學習落差：使用未設護欄[[intelligent-tutoring|AI 家教]]的學生，練習時分數高出 48%，但在閉卷考試上低了 17%。這如何改變你解讀一個在 AI 協助下取得的高分？
 - 誤用關乎的是替代——把建立持久理解的草擬、提取或分析工作委派出去——而不是把 AI 當作補充。你會在哪裡劃下界線，區分「AI 幫你學習」與「AI 替你學習」？
-- 受害組的學生並未察覺自己學得更少。如果學習者無法察覺自己正受到傷害，教師應該留意什麼，而不是信任學生的自陳？
+- 受害組的學生並未察覺自己學得更少。如果[[learners|學習者]]無法察覺自己正受到傷害，教師應該留意什麼，而不是信任學生的自陳？
 - 傷害依評量類型而具選擇性：它出現在有監考、閉卷的測量上，但當課程作業無法區辨 AI 協助與獨立完成時，就可能被掩蓋。什麼樣的評量才能真正顯示學生是否學到了？
 - 設有護欄的「只給提示、不給答案」AI 消除了傷害，同時保留了效益。要設計出支持學習卻不成為拐杖的 AI 協助，需要什麼？
 
 ## 引言
 
-AI 誤用與 AI 使用不同。使用指的是把 AI 當作學習的補充——[[feedback|回饋]]、腦力激盪或修訂協助，而讓學習者的認知工作留在迴路中。誤用指的是替代：把建立持久理解的心智歷程（草擬、提取、分析、修訂）本身委派給 AI。有文獻記載的傷害不是誤用無助於學習；而是誤用會主動降低日後無輔助的成就。
+AI 誤用與 AI 使用不同。使用指的是把 AI 當作學習的補充——[[feedback|回饋]]、腦力激盪或修訂協助，而讓學習者的認知工作留在迴路中。誤用指的是替代：把建立持久理解的心智歷程（草擬、提取、分析、修訂）本身委派給 AI。有文獻記載的傷害不是誤用無助於學習；而是誤用會主動降低日後無輔助的[[learning-gains|成就]]。
 
 預期的傷害本身也有文獻記載：在瑞典的問卷與焦點團體資料中，[[gillette-partnership-ethics-genai-higher-education-2026|Gillette 等人（2026）]]報告了同樣的擔憂：51% 的參與者（n = 106）認為使用生成式 AI 可能阻礙個人發展，他們所指是[[critical-thinking|批判性思考]]、[[creativity|創造力]]與自主性的侵蝕，而不是違反規定。
 
@@ -48,14 +52,14 @@ AI 誤用與 AI 使用不同。使用指的是把 AI 當作學習的補充——
 
 - **[[cognitive-surrender|認知投降]]** —— 研究者用這個詞指稱學生把思考卸載給 AI，形成被動、未經反思的依賴，有別於刻意、策略性的[[cognitive-offloading|認知卸載]]形態。它會造成持久知識在群體層次上可測量的下降。
 - **複製答案作為拐杖** —— 誤用的驅動力與其說是 AI 的錯誤誤導了學生，不如說是學生複製答案而不學習。當[[student-engagement|學生投入]]分析顯示學生大多只是「要答案」時，學習傷害便隨之而來。
-- **動機侵蝕** —— 依[[self-determination-theory|自我決定理論]]，察覺到有一條毫不費力的 AI 捷徑可用，會降低自主動機與堅持。因為堅持正是產生深度學習的關鍵，其侵蝕會加劇直接的傷害。
+- **動機侵蝕** —— 依[[self-determination-theory|自我決定理論]]，察覺到有一條毫不費力的 AI 捷徑可用，會降低自主[[motivation|動機]]與堅持。因為堅持正是產生深度學習的關鍵，其侵蝕會加劇直接的傷害。
 - **學習被取代** —— 以 AI 產出取代用來鞏固知識的費力歷程（精緻化、提取、自我解釋），這與[[cognitive-offloading|過度依賴]]的觀點一致。
 - **把混淆解讀為意圖。** 當教師未指明 AI 在作業中的預期角色，學生便以「最省力」的方式自行定義它，而教師把隨之而來的落差解讀為作弊，而不是一條從未被說明的界線（[[this-is-how-we-ai-teaching-guide-2026|Hanshaw 等人，2026]]）。
 
 ## 證據基礎
 
 - **因果性現場隨機對照試驗（約 1,000 名高中數學學生）：** 一個未設護欄的 ChatGPT 式家教使有輔助的練習表現提高 **+48%**，卻使無輔助的[[summative-assessment|閉卷考試]]分數降低 **−17%**——從未有機會使用 AI 的學生，表現優於有機會使用的學生。一個設有護欄的「只給提示、不給答案」家教則消除了傷害。值得注意的是，受害組的學生並未察覺自己學得更少。
-- **群體規模的行為資料（3.2M 筆 ALEKS 互動）：** 在 ChatGPT 發布後，大學生在易受 AI 影響的問題上的研讀時間累計下降 **−26.9%**（高中為 −31.3%），而**在有監考的保留題項上，答對的勝算變化為 −25%**。此效果在監考下完全消失，顯示問題出在平台外的 AI 使用。
+- **群體規模的行為資料（3.2M 筆 ALEKS 互動）：** 在 ChatGPT 發布後，[[higher-ed|大學生]]在易受 AI 影響的問題上的研讀時間累計下降 **−26.9%**（[[secondary-education|高中]]為 −31.3%），而**在有監考的保留題項上，答對的勝算變化為 −25%**。此效果在監考下完全消失，顯示問題出在平台外的 AI 使用。
 - **一項大規模的虛無結果：** 利用暑假期間 ChatGPT 使用量的季節性下降，發現**高中標準化測驗平均分數沒有淨變化**——可能是因為誤用的傷害在總體上被有生產力的 AI 使用抵銷。這並不與對持久學習的因果傷害相矛盾；它提醒我們不要過度從總體測驗分數推論。
 
 ## 依賴作為通往倦怠的路徑
@@ -104,6 +108,6 @@ AI 誤用與 AI 使用不同。使用指的是把 AI 當作學習的補充——
 
 **「風險在於學生使用 AI 的量。」** 風險在於 AI 取代了什麼。此處的誤用指的是把建立持久理解的草擬、提取或分析委派出去——是替代而非補充；而學生可以在某一項任務中大量替代，在下一項任務中則有生產力地補充。使用量是錯的變項；認知分工才是對的變項。
 
-**「如果練習表現正在改善，工具就是有效的。」** 在約 1,000 名高中數學學生的因果性現場隨機對照試驗中，一個未設護欄的 ChatGPT 式家教使有輔助的練習表現提高 **+48%**，同時使無輔助的[[summative-assessment|閉卷考試]]分數*降低* **17%**。兩者方向相反，因此任何把練習數字讀成結果的評鑑，都會認證它本應偵測到的傷害。
+**「如果練習表現正在改善，工具就是有效的。」** 在約 1,000 名高中[[math-education|數學]]學生的因果性現場隨機對照試驗中，一個未設護欄的 ChatGPT 式家教使有輔助的練習表現提高 **+48%**，同時使無輔助的[[summative-assessment|閉卷考試]]分數*降低* **17%**。兩者方向相反，因此任何把練習數字讀成結果的評鑑，都會認證它本應偵測到的傷害。
 
 **「使用 AI 的學習者主要擔心被抓到。」** 他們表達的擔憂是發展性的。在一項研究中，**51% 的參與者（n = 106）**擔心使用生成式 AI 可能妨礙個人發展，他們指出的是[[critical-thinking|批判性思考]]、創造力與自主性的損失，而不是違規。主導機構論述的[[academic-integrity|誠信]]框架，並不是學生自己會採用的框架。

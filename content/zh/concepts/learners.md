@@ -1,7 +1,7 @@
 ---
 title: 学习者
 created: "2026-09-18T03:20:00-04:00"
-updated: "2026-12-09T17:00:00-05:00"
+updated: "2026-12-19T13:30:44-05:00"
 type: concept
 foundations: [agency, learner-identity, ai-literacy]
 pedagogy: [self-regulated-learning, motivation, metacognition, student-engagement, help-seeking, prior-knowledge, desirable-difficulties]
@@ -12,10 +12,14 @@ audience: [learners, instructors, researchers]
 connected_faqs: [how-ai-impacts-students, does-ai-help-students-learn, reducing-over-reliance, study-with-ai]
 confidence: high
 translation_of: concepts/learners
-source_updated: "2026-12-04T10:35:49-05:00"
+source_updated: "2026-12-15T07:57:47-05:00"
 translation_note: "本页是英文页面的机器翻译，尚未经母语者审校。"
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: translation
+    date: "2026-12-19"
+    agent: hermes-agent
   - model: stepfun/step-5-preview:free
     role: translation
     date: "2026-10-09"
@@ -29,6 +33,8 @@ connected_articles: [uneven-impact-generative-ai-student-learning-2026, student-
 ---
 
 *本页是英文页面的机器翻译，尚未经母语者审校。*
+
+> **学习者** —— 通过研究、练习或教学，其知识、技能与理解发生变化的人，不论是在正式课程、工作场所、自我导向的学习，还是日常情境中。
 
 > **综述：** 学习者是[[ai-education|教育中的AI]]的主要受众 —— [[k-12]]、[[higher-ed|高等教育]]与[[adult-learning|成人教育]]中的学生，他们的作业、理解和自我感如今正被AI塑造。本页是本知识库学习者侧覆盖的总括：学习者经历什么（[[student-experience|学生体验]]）、他们正成为谁（[[learner-identity|学习者身份]]）、他们仍选择什么（[[agency|学习者自主性]]）、他们实际如何与工具互动（[[student-ai-interaction|学生—人工智能交互]]）、他们的努力与[[self-regulated-learning|自我调节]]在其之下是否存续（[[cognitive-offloading|认知外包]]），以及AI系统如何为他们建模（[[student-modeling|学习者建模与自适应教学]]）。贯穿这些研究的反复发现是：同一个工具对不同学习者利弊迥异 —— 增益集中在[[prior-knowledge|先验知识]]、[[ai-literacy|AI素养]]与核查习惯本已具备之处，而逆转集中在AI替代了该任务本应培养的思考之处。
 
@@ -61,11 +67,11 @@ connected_articles: [uneven-impact-generative-ai-student-learning-2026, student-
 
 ## 身份、能动性与作者权
 
-学习者侧研究不只关乎结果。[[learner-identity|学习者身份]]追问学习者相对于一门学科和相对于AI正成为谁，证据双向展开：设计良好的使用能支架学科归属感，而外包会侵蚀"作品是自己的"这一感觉。[[agency|学习者自主性]]追问学习者仍控制着什么。该领域把两者都视为真正处于利害之中，而非成绩的柔性附属：一个用AI产出正确输出、却不再认得背后推理的学习者，失去了成绩未记录的东西。作者权问题是学习者自己挣扎最多的地方：[[mulisa-students-genai-integrity-perspectives-2026|被访谈关于GenAI与诚信的学生]]声称原创性，因为不存在其他作者 —— "如果这不是我的原创想法，那又是谁的？" —— 而另一些人得出结论说作品不代表自己，还有人推理到把该工具认定为一个它不可能是共同作者，因为AI不是人。
+学习者侧研究不只关乎结果。[[learner-identity|学习者身份]]追问学习者相对于一门学科和相对于AI正成为谁，证据双向展开：设计良好的使用能支架学科[[belonging|归属感]]，而外包会侵蚀"作品是自己的"这一感觉。[[agency|学习者自主性]]追问学习者仍控制着什么。该领域把两者都视为真正处于利害之中，而非成绩的柔性附属：一个用AI产出正确输出、却不再认得背后推理的学习者，失去了成绩未记录的东西。作者权问题是学习者自己挣扎最多的地方：[[mulisa-students-genai-integrity-perspectives-2026|被访谈关于GenAI与诚信的学生]]声称原创性，因为不存在其他作者 —— "如果这不是我的原创想法，那又是谁的？" —— 而另一些人得出结论说作品不代表自己，还有人推理到把该工具认定为一个它不可能是共同作者，因为AI不是人。
 
 ## 与AI互动：学习者实际做什么
 
-[[student-ai-interaction|学生—人工智能交互]]页面汇集学习者向AI要求什么、他们的提示与对话如何演进，以及为什么互动质量比可及性更好地预测[[learning-gains|学习结果]]。[[student-llm-interaction-taxonomy-review-2026|一项对来自33项研究的46种分类法的快速范围综述]]发现该证据基础在概念上碎片化 —— 研究在数据来源、类别方案和分析单元上各不相同，因此"高质量互动"在它们之间还不是一个可比较的构念，综述的呼吁是建立一个面向学习的[[llm|大语言模型（LLM）]]使用的收敛式分类法，而非声称已存在一个。[[student-ai-conversations-cognitive-engagement-2026|对聊天内容的研究]]发现学生以特有的方式自我约束，投入从探查和检验论断到接受第一个看似合理的答案不等。[[help-seeking|求助行为（Help-Seeking）]]提供更早的框架：求助是一种技能，而向错误的帮手以错误的方式求助是一种已知的失效模式，AI并未消除它。
+[[student-ai-interaction|学生—人工智能交互]]页面汇集学习者向AI要求什么、他们的提示与对话如何演进，以及为什么互动质量比可及性更好地预测[[learning-gains|学习结果]]。[[student-llm-interaction-taxonomy-review-2026|一项对来自33项研究的46种分类法的快速范围综述]]发现该证据基础在概念上碎片化 —— 研究在数据来源、类别方案和分析单元上各不相同，因此"高质量互动"在它们之间还不是一个可比较的构念，综述的呼吁是建立一个面向学习的[[llm|大语言模型（LLM）]]使用的收敛式分类法，而非声称已存在一个。[[student-ai-conversations-cognitive-engagement-2026|对聊天内容的研究]]发现学生以特有的方式自我约束，[[student-engagement|投入]]从探查和检验论断到接受第一个看似合理的答案不等。[[help-seeking|求助行为（Help-Seeking）]]提供更早的框架：求助是一种技能，而向错误的帮手以错误的方式求助是一种已知的失效模式，AI并未消除它。
 
 ## 努力、自我调节与表现-学习落差
 
@@ -75,7 +81,7 @@ connected_articles: [uneven-impact-generative-ai-student-learning-2026, student-
 
 ## 作为模型的学习者
 
-技术谱系最长的学习者侧概念，是那些把学习者表征给系统的概念。[[student-modeling|学习者建模与自适应教学]]涵盖这一族：[[knowledge-tracing|知识追踪]]随时间估计技能习得、[[cognitive-diagnosis|认知诊断]]定位具体迷思概念，以及消费这些估计的适应性与[[personalized-learning|个性化]]系统。[[simulating-students|模拟学生]]及其[[simulating-students-llm-review-2026|综述]]把[[simulation|模拟]]视为在真实学习者不可用时测试[[intelligent-tutoring|辅导系统]]和生成数据的一种方式 —— 一个明确临时性的替身，而非替代品。有两条告诫贯穿这一文献：模型估计是从行为作出的推断，对题目与界面的构建方式敏感；而[[demographic-signals-llm-student-assessment-2026|对人口学信号的研究]]表明，评估系统能拾取从未被打算纳入构念的学习者身份代理（语言、背景）。[[self-report-measures|自我报告测量]]覆盖研究侧镜像式的问题：学习者对自己学习所说的，常常与他们能做的不一致。
+技术谱系最长的学习者侧概念，是那些把学习者表征给系统的概念。[[student-modeling|学习者建模与自适应教学]]涵盖这一族：[[knowledge-tracing|知识追踪]]随时间估计技能习得、[[cognitive-diagnosis|认知诊断]]定位具体迷思概念，以及消费这些估计的[[adaptive-learning|适应性]]与[[personalized-learning|个性化]]系统。[[simulating-students|模拟学生]]及其[[simulating-students-llm-review-2026|综述]]把[[simulation|模拟]]视为在真实学习者不可用时测试[[intelligent-tutoring|辅导系统]]和生成数据的一种方式 —— 一个明确临时性的替身，而非替代品。有两条告诫贯穿这一文献：模型估计是从行为作出的推断，对题目与界面的构建方式敏感；而[[demographic-signals-llm-student-assessment-2026|对人口学信号的研究]]表明，评估系统能拾取从未被打算纳入构念的学习者身份代理（语言、背景）。[[self-report-measures|自我报告测量]]覆盖研究侧镜像式的问题：学习者对自己学习所说的，常常与他们能做的不一致。
 
 ## 学习者之间的公平
 

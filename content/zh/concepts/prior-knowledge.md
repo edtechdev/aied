@@ -1,17 +1,21 @@
 ---
 title: 先备知识
 created: "2026-08-22T01:20:00-04:00"
-updated: "2026-11-29T14:08:06-05:00"
+updated: "2026-12-19T13:30:44-05:00"
 type: concept
 foundations: [learning-design]
 pedagogy: [constructivist, learning-theories, metacognition, prior-knowledge, scaffolding]
 technology: [personalized-learning, student-modeling]
 confidence: high
 translation_of: concepts/prior-knowledge
-source_updated: "2026-11-28T16:25:00-05:00"
+source_updated: "2026-12-19T10:04:58-05:00"
 translation_note: "本页是英文页面的机器翻译，尚未经母语者审校。"
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: translation
+    date: "2026-12-19"
+    agent: hermes-agent
   - model: deepseek/deepseek-v4.1-flash-1017
     role: translation
     date: "2026-11-29"
@@ -44,14 +48,14 @@ connected_articles: [agentic-ai-pedagogical-best-practice-2026, genai-mindtool-g
 
 ## 引言
 
-先备知识激活是 [[learning-sciences|学习科学]] 中最稳健的发现之一：学习者不会在真空中吸收新材料，而是把它映射到既有的图式上，而这种映射的质量决定保持与 [[transfer-of-learning|迁移]]。这一概念支撑了 Ausubel 的先行组织者、新教学前的先备知识激活、作为激活与强化已知之形式之一的检索练习，以及对学习者已知内容的诊断性 [[assessment|评估]]。在人工智能时代，先备知识获得了新的紧迫性，因为 [[generative-ai|生成式人工智能]] 既可以*支持* 激活（[[prompt-engineering|提示]] 学习者回忆并连接他们所知），也可以*完全绕过* 它（即时提供一个学习者从不必检索或整合的答案或预先抓取的内容）。
+先备知识激活是 [[learning-sciences|学习科学]] 中最稳健的发现之一：[[learners|学习者]]不会在真空中吸收新材料，而是把它映射到既有的图式上，而这种映射的质量决定保持与 [[transfer-of-learning|迁移]]。这一概念支撑了 Ausubel 的先行组织者、新教学前的先备知识激活、作为激活与强化已知之形式之一的检索练习，以及对学习者已知内容的诊断性 [[assessment|评估]]。在人工智能时代，先备知识获得了新的紧迫性，因为 [[generative-ai|生成式人工智能]] 既可以*支持* 激活（[[prompt-engineering|提示]] 学习者回忆并连接他们所知），也可以*完全绕过* 它（即时提供一个学习者从不必检索或整合的答案或预先抓取的内容）。
 
 ## 先备知识的作用
 
 - **它是学习最强的预测因子。** 数十年的 [[research-methods-aied|研究]] 表明，学习者已知的东西与 [[learning-gains|学习结果]] 的相关，强于几乎任何其他因素，因为新信息是相对既有心理模型被编码的。因此，适配每位学习者先备知识状态的人工智能系统，对效率与 [[transfer-of-learning|迁移]] 抱有特别的前景。
-- **强多少：一项随机比较。** 两个在其他方面完全相同的二年级数学辅导系统，唯一的差别在于任务选择是否依据贝叶斯知识追踪的掌握估计，在后测分数上没有产生任何差异。先备知识预测这些分数的 η²p = .63（F(1, 124) = 206.99，p < .001），而自适应序列只解释了 η²p = .00（[[adaptive-intelligent-tutoring-primary-mathematics-2026|Sibley、Berner 与 Schmalfeldt（2026）]]）。调适重排的是练习的顺序；学习者带进任务的东西仍然承载了结果。
+- **强多少：一项随机比较。** 两个在其他方面完全相同的二年级[[math-education|数学]][[intelligent-tutoring|辅导]]系统，唯一的差别在于任务选择是否依据贝叶斯知识追踪的掌握估计，在后测分数上没有产生任何差异。先备知识预测这些分数的 η²p = .63（F(1, 124) = 206.99，p < .001），而自适应序列只解释了 η²p = .00（[[adaptive-intelligent-tutoring-primary-mathematics-2026|Sibley、Berner 与 Schmalfeldt（2026）]]）。调适重排的是练习的顺序；学习者带进任务的东西仍然承载了结果。
 - **重要的是激活，而不只是拥有。** 有先备知识还不够 —— 它必须被主动检索并与新材料连接。这就是为什么“激活先备知识”是一个标准的 [[pedagogy|教学]] 动作，以及为什么检索练习（在增加之前回忆你所知）比简单的再暴露更能改善学习。
-- **它并不总能预测谁做了驱动学习的工作。** 在一项为期五天、23 名中学导师的[[learning-by-teaching|通过教学学习]]研究中，先前的测验分数没有预测一位导师产出的知识建构回应的比例，且低先备导师只要建构了知识，就在统计上与高先备同伴持平（[[knowledge-building-tutor-learning-2026|Ameen et al., 2026]]）。
+- **它并不总能预测谁做了驱动学习的工作。** 在一项为期五天、23 名[[k-12|中学]]导师的[[learning-by-teaching|通过教学学习]]研究中，先前的测验分数没有预测一位导师产出的知识建构回应的比例，且低先备导师只要建构了知识，就在统计上与高先备同伴持平（[[knowledge-building-tutor-learning-2026|Ameen et al., 2026]]）。
 - **它塑造解释。** 学习者通过他们已经相信的东西解释新信息。当那些信念是错的（[[misconceptions|关于 AI 的误解]]），先备知识可能*干扰* 学习，这就是为什么教学必须浮现并处理误解，而不是假定一个中性的起点。
 - **它驱动学生建模。** 要个性化，一个人工智能系统必须估计学习者的先备知识状态 —— 这是 [[knowledge-tracing|知识追踪]]、学生建模与自适应 [[scaffolding|脚手架]] 的基础。这些估计的质量决定适配是真正有帮助还是误导。
 - **知识内容决定招募哪种过程练习。** 学习依赖于记忆还是归纳，由目标对象的先备知识结构设定：[[rachatasumrit-example-problem-ratio-2026|Rachatasumrit, Koedinger & Carvalho (2025)]] 遵循 KLI 框架，区分条件与回应恒定的知识成分（事实，通过记忆与检索练习获得）与条件与回应可变的知识成分（技能，通过归纳与向新输入泛化获得） —— 这就是为什么[[worked-examples|解题示例]]与练习的最优混合，对事实内容与对技能内容会不同。
@@ -68,8 +72,9 @@ connected_articles: [agentic-ai-pedagogical-best-practice-2026, genai-mindtool-g
 - **一个个性化适配的杠杆。** 因为学习者在先备知识上差异很大，适配必须按个体调音 —— 这是 [[personalized-learning|个性化学习]] 与自适应 [[scaffolding|脚手架]] 的一个核心论证，即在学习者的实际当前状态而非班级平均的假设上与他们相遇。
 - **先备知识是唯一调节了适应性支持的学习者特征。** 已经掌握该内容的学习者获益更多（g = .74，95% 置信区间 [.42, 1.05]），尚未掌握者获益稍少（g = .63 [.46, .80]），而两组都有获益；这更符合[[adaptive-learning|适应性]]支持撤回多余帮助的解释，而非专长反转（[[gao-adaptive-support-collaborative-learning-meta-2026|Gao 等，2026]]）。
 - **一个从缺口出发的框架。** 一个面向数学的[[bridging-instructional-design-framework-math|桥接式教学设计框架]]把缺失的教学标准、而非缺失的工具当作问题，并让数字资源按各自本应建构的先备知识排序。
+- **在委托之前核验基础。** Soobedar de Villeneuve（2026）论证，AI 增强的任务假定了课程很少核验的先备知识，并把学生提交的东西与他们理解的东西之间的差距称为能力差距。知识优先的排序要求在 AI 任务开始之前，对该任务所依赖的概念进行一次低利害检查，形式如简短的口头解释、闭卷与开卷混合的任务，或一份带注释的例题。该提案是一个论证并附有拟议的试验，尚不是经检验的干预（[[soobedar-de-villeneuve-knowledge-first-sequencing-2026|Soobedar de Villeneuve，2026]]）。
 
-## 对设计教育中人工智能的启示
+## 实践启示
 
 1. **先激活，再供给。** 设计人工智能互动，让学习者在获得新内容或答案之前先检索并陈述他们已经知道的 —— 保全检索练习而非绕过它。
 2. **建模学习者的先备知识状态。** 把学生建模与适配建立在估计的先备知识（及其误解）之上，而非假定的整齐划一，使个性化真正有响应。

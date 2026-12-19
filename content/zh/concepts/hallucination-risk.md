@@ -1,7 +1,7 @@
 ---
 title: 幻觉风险
 created: "2026-08-09T07:47:05-04:00"
-updated: "2026-12-09T17:00:00-05:00"
+updated: "2026-12-19T13:30:44-05:00"
 type: concept
 foundations: [cognitive-offloading]
 technology: [generative-ai, human-in-the-loop-ai, llm]
@@ -11,10 +11,14 @@ page_kind: [evaluation]
 confidence: high
 methods: [ai-ed-evaluation]
 translation_of: concepts/hallucination-risk
-source_updated: "2026-12-02T15:00:00-05:00"
+source_updated: "2026-12-15T07:57:47-05:00"
 translation_note: "本页是英文页面的机器翻译，尚未经母语者审校。"
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: translation
+    date: "2026-12-19"
+    agent: hermes-agent
   - model: meituan/longcat-2.5:free
     role: translation
     date: "2026-11-24"
@@ -32,7 +36,7 @@ connected_articles: [authentic-assessments-generative-ai-pilot-2026, ayres-criti
 ---
 *本页是英文页面的机器翻译，尚未经母语者审校。*
 
-> **幻觉风险**——人工智能系统在教育情境中生成看似合理但事实上错误或凭空编造的内容的危险，此类错误可能误导[[learners|学习者]]、损害[[trust|信任]]，并导致无效的评估。幻觉在教育中后果尤其严重，因为学生可能缺乏发现人工智能错误的领域知识，而教师可能依赖那些听起来权威实则毫无依据的人工智能生成诊断或反馈。
+> **幻觉风险**——人工智能系统在教育情境中生成看似合理但事实上错误或凭空编造的内容的危险，此类错误可能误导[[learners|学习者]]、损害[[trust|信任]]，并导致无效的评估。幻觉在教育中后果尤其严重，因为学生可能缺乏发现人工智能错误的领域知识，而教师可能依赖那些听起来权威实则毫无依据的人工智能生成诊断或[[feedback|反馈]]。
 
 ## 值得思考的问题
 
@@ -55,7 +59,7 @@ connected_articles: [authentic-assessments-generative-ai-pilot-2026, ayres-criti
 
 **输出之后的记忆扭曲。** 一项 2026 年的实验发现，一段误导性的 AI 摘要所做的超过了误导：它改变了 328 名成年人对一段他们看过的视频的记忆。读过误导性摘要的人中，之后只有 44.8% 正确识别出关键细节，而读过一致摘要的人为 83.6%；且当摘要被标注为人类撰写时，这一效应依然存在（[[sim-ai-summary-memory-distortion-2026|Sim、Eiger 与 Kohno，2026]]）。遗漏是配套审计中最常见的错误：全部 20 份摘要都含有错误，且 95% 遗漏了碰撞本身。该研究没有测试学生，但它说明为什么止于文本的幻觉检查是不完整的：文本消失之后，错误仍能停留在读者的记忆里。
 
-**评估中的幻觉**尤其有害。**[[llm-cognitive-diagnosis-handwritten-math|MathCog]]** 发现，LLM在诊断认知技能时会编造学生笔迹中并不存在的证据引文，58.5% 的错误诊断伴随对证据可信度的虚假声明。**[[llm-fallacy-misattribution|Kim (2026)]]** 记录了 [[llm|大语言模型（LLM）]] 推理中系统性的证据过度归因——模型在并不存在证据支持之处声称有证据支持。两者都与 [[ai-ed-evaluation|人工智能教育评价]] 以及关于 [[assessment-validity|评估效度]] 的 [[knowledge-tracing|知识追踪]] 关切相关。[[ivory-psychology-assessment-integrity-2026|Ivory et al. (2026)]] 补充了人工智能输出被评分而非被审查时可见的两种失效模式：经得起评分而存活的编造细节——一篇不存在的论文，带着一个无法解析的DOI，以及样本量被报为 378 而来源写的是 329——以及单次回应内部的自我矛盾，模型推理出正确选项却在结尾总结里报告了另一个。由于目前参考文献列表是按格式而非按准确性评分，这类错误可以拿到及格分数，同时误导用同一工具复习的学生。
+**评估中的幻觉**尤其有害。**[[llm-cognitive-diagnosis-handwritten-math|MathCog]]** 发现，LLM在诊断认知技能时会编造学生笔迹中并不存在的证据引文，58.5% 的错误诊断伴随对证据可信度的虚假声明。**[[llm-fallacy-misattribution|Kim (2026)]]** 记录了 [[llm|大语言模型（LLM）]] 推理中系统性的证据过度归因——模型在并不存在证据支持之处声称有证据支持。两者都与 [[ai-ed-evaluation|人工智能教育评价]] 以及关于 [[assessment-validity|评估效度]] 的 [[knowledge-tracing|知识追踪]] 关切相关。[[ivory-psychology-assessment-integrity-2026|Ivory et al. (2026)]] 补充了人工智能输出被评分而非被审查时可见的两种失效模式。第一种是经得起评分而存活的编造细节——一篇不存在的论文，带着一个无法解析的DOI，以及样本量被报为 378 而来源写的是 329。第二种是单次回应内部的自我矛盾，模型推理出正确选项却在结尾总结里报告了另一个。由于目前参考文献列表是按格式而非按准确性评分，这类错误可以拿到及格分数，同时误导用同一工具复习的学生。
 
 在一项评估设计试点中，[[authentic-assessments-generative-ai-pilot-2026|Paula et al. (2026)]] 发现了经反复提示仍存活、需要大量学术修订的编造参考文献与不切实际的时间估计——这是教育者使用的起草工具中的幻觉，而非学生作业中的幻觉。
 
@@ -79,7 +83,21 @@ connected_articles: [authentic-assessments-generative-ai-pilot-2026, ayres-criti
 
 **认识论上的漠然是一种独立的失效模式。**[[ayres-critical-ai-literacies-media-literacy-2026|Ayres（2026）]]把脱离证据约束的流畅输出指认为一种独立的失效，而其认识论素养针对的是一个自信、听起来真实的系统与根基缺席之间的落差。
 
-检测是一回事，去看的倾向是另一回事。[[lau-critical-thinking-ai-use-scale-2026|Lau et al. (2026)]]发现，在 AI 使用中批判性思维测量上得分更高的成人，在 GPT-4o 事实核查任务上对真实性的判断更准确，而当聊天机器人没有提供任何有效证据时这一优势扩大——这正是幻觉性主张最难被抓住的条件。起作用的是核查这一维度，而非一般动机或反思，这把幻觉韧性定位在一种检查习惯上，而不是在对 AI 的态度上。
+检测是一回事，去看的倾向是另一回事。[[lau-critical-thinking-ai-use-scale-2026|Lau et al. (2026)]]发现，在 AI 使用中[[critical-thinking|批判性思维]]测量上得分更高的成人，在 GPT-4o 事实核查任务上对真实性的判断更准确，而当[[conversational-ai|聊天机器人]]没有提供任何有效证据时这一优势扩大——这正是幻觉性主张最难被抓住的条件。起作用的是核查这一维度，而非一般[[motivation|动机]]或[[reflection|反思]]，这把幻觉韧性定位在一种检查习惯上，而不是在对 AI 的态度上。
+
+## 实践启示
+
+教师可以纳入没有可用证据的核查题目，因为正是检查习惯把准确判断者与在主张看似有支持时顺从的人区分开来。
+
+评估设计者可以把参考文献列表既按格式也按准确性评分，因为编造的参考文献与自我矛盾目前能拿到及格分数。
+
+教师可以要求学生在让工具重新格式化引文之前先核实来源列表，因为生成参考文献会招致编造，而重新格式化一组已核实的文献则准确无误。
+
+教学设计者可以让面向学习者的输出经过人工审查或检索依据，并让系统声明不确定性，而不是默然接受一个有缺陷的前提。
+
+管理者可以要求把被拦截的提示注入尝试报告给用户，因为静默拦截会让教师成为对被操纵的评分输出唯一真正的检查。
+
+研究者可以测量可信度线索之后的延迟回忆与顺从，而不只是即时的检测准确率，因为带误导性的摘要能在文本消失后扭曲记忆。
 
 ## 常见误解
 
@@ -88,4 +106,4 @@ connected_articles: [authentic-assessments-generative-ai-pilot-2026, ayres-criti
 - **“没有引注的输出是一个格式问题。”** 在一门用 AI 生成读物取代商用教材的研究生课程中，**4,487 个记录页面里只有约 0.80% 带有 APA 式文内引注**。这是语料层面对来源的缺失，而不是偶发的遗漏，且意味着核验没有起点。
 - **“幻觉是更新模型就能解决的模型生成问题。”** 这一比率在 **125 项研究**中横跨 10-40%，这既是任务的属性，也是部署的属性，同样也是模型的属性。降低比率是真实的进步，但并不改变读者必须能够核查这一点。
 
-错误率并不是一个数字。一项覆盖 53 项高等教育生成式人工智能实证研究的系统综述报告称，特定领域的编造率在 12% 至 28% 之间，只有 16% 的生成课程内容达到该综述的质量标准，而在封闭集任务上近乎完美的准确率，一旦题目落在训练分布之外便崩塌（[[gaftandzhieva-genai-higher-ed-systematic-review-2026|Gaftandzhieva 等]]）。这一模式对任何制定核查规则的人都很重要：一个在你已经问过的问题上可靠的模型，并不因此在你还未问过的问题上可靠。
+错误率并不是一个数字。一项覆盖 53 项高等教育[[generative-ai|生成式人工智能]]实证研究的[[meta-analysis-systematic-review|系统综述]]报告称，特定领域的编造率在 12% 至 28% 之间，只有 16% 的生成课程内容达到该综述的质量标准，而在封闭集任务上近乎完美的准确率，一旦题目落在训练分布之外便崩塌（[[gaftandzhieva-genai-higher-ed-systematic-review-2026|Gaftandzhieva 等]]）。这一模式对任何制定核查规则的人都很重要：一个在你已经问过的问题上可靠的模型，并不因此在你还未问过的问题上可靠。

@@ -1,7 +1,7 @@
 ---
 title: 强化学习
 created: "2026-07-28T10:44:35-04:00"
-updated: "2026-11-18T03:14:47-05:00"
+updated: "2026-12-19T13:30:44-05:00"
 type: concept
 connected_faqs: [training-ai-tutors-to-guide-rather-than-answer]
 pedagogy: [active-learning, scaffolding]
@@ -11,10 +11,14 @@ level: [special education, k 12, higher ed]
 confidence: medium
 
 translation_of: concepts/reinforcement-learning
-source_updated: "2026-11-14T08:32:58-05:00"
+source_updated: "2026-12-15T07:57:47-05:00"
 translation_note: "本页是英文页面的机器翻译，尚未经母语者审校。"
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: translation
+    date: "2026-12-19"
+    agent: hermes-agent
   - model: stepfun/step-5-preview:free
     role: translation
     date: "2026-10-09"
@@ -29,7 +33,7 @@ connected_articles: [history-aware-student-simulation, q-learning-lab-rl-teachin
 
 *本页是英文页面的机器翻译，尚未经母语者审校。*
 
-> **强化学习（reinforcement learning）** 通过奖励信号训练 AI 辅导者与智能体：[[special-r1-rl-special-education|Lee (2026)]]、[[singh-eduqwen-pedagogical-rl-2026|Singh (2026)]]、[[pedagogical-safety-rl|Olukolaa and Rahimi (2026)]] 与 [[ai-coaching-rl-skill-development|Wang (2026)]] 把 RL 与[[pedagogy|教学]]目标对齐，包括安全与技能迁移（[[intelligent-tutoring|智能辅导]]、[[agentic-ai|智能体式 AI]]）。
+> **强化学习（reinforcement learning）** 通过奖励信号训练 AI 辅导者与智能体：[[special-r1-rl-special-education|Lee (2026)]]、[[singh-eduqwen-pedagogical-rl-2026|Singh (2026)]]、[[pedagogical-safety-rl|Olukolaa and Rahimi (2026)]] 与 [[ai-coaching-rl-skill-development|Wang (2026)]] 把 RL 与[[pedagogy|教学]]目标对齐，包括安全与[[transfer-of-learning|技能迁移]]（[[intelligent-tutoring|智能辅导]]、[[agentic-ai|智能体式 AI]]）。
 
 ## 值得思考的问题
 
@@ -61,6 +65,20 @@ connected_articles: [history-aware-student-simulation, q-learning-lab-rl-teachin
 ## 与知识库的关联
 
 RL 支撑了现代 [[agentic-ai|智能体式 AI]] 与 [[intelligent-tutoring|智能辅导]] 设计的相当一部分，那里智能体必须优化长期学习而非单个正确回应。它连接到 [[llm-training-and-fine-tuning|LLM 训练与微调]]（RL 作为一种训练方法）、[[scaffolding|脚手架]]（保存富有成效挣扎的奖励设计），以及 [[self-regulated-learning|自我调节学习]]（帮助学习者调节自身策略的智能体）。由于奖励设计编码了教育价值观，AIED 中的 RL 研究与 [[pedagogical-safety|教学安全性与心理安全感]] 以及 [[equity-in-ai-education|公平]] 辅导行为的公平考量紧密相连。
+
+## 实践启示
+
+项目负责人可以向供应商或开发团队询问辅导者的奖励为哪些行为打分，因为奖励陈述了该设计重视什么、忽略什么。
+
+教学设计者可以把目标锚定在学习增益上，而不是完成率或时间效率上，并明确指出策略应当保留的建设性活动。
+
+项目负责人可以检查按先备知识划分的配置效应，因为以分数和速度奖励的策略可能把支持导向原本就表现良好的学生。
+
+教师可以把安全约束保留在辅导者所获奖励的条款之中，使参与度上的收益无法压倒学习者的幸福。
+
+教学设计者可以在策略训练所覆盖的完整序列上评估它，因为即使短程对话的分数看起来正确，目标也可能在长程上被错误设定。
+
+研究者可以要求研究报告其奖励条款并对其加以检验，因为该领域综述发现许多研究跳过了统计检验。
 
 ## 常见误解
 

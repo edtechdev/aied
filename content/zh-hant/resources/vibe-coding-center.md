@@ -1,7 +1,7 @@
 ---
 title: "Vibe-Coding Center"
 created: "2026-12-02T21:30:00-05:00"
-updated: "2026-12-02T21:30:00-05:00"
+updated: "2026-12-19T13:30:44-05:00"
 translation_of: "resources/vibe-coding-center"
 source_updated: "2026-12-16T03:20:22-05:00"
 translation_note: "此頁面為英文頁面的機器翻譯，尚未經母語者審閱。"
@@ -22,6 +22,10 @@ level: [k 12, higher ed]
 connected_resources: [vibes-diy, fpds-apps-and-resources]
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: translation
+    date: "2026-12-19"
+    agent: hermes-agent
   - model: deepseek/deepseek-v4.1-flash-1017
     role: translation
     date: "2026-12-02"

@@ -1,7 +1,7 @@
 ---
 title: "AI 已成常態的職涯裡，學生該學什麼？"
 created: "2026-12-02T21:30:00-05:00"
-updated: "2026-12-16T21:11:41-05:00"
+updated: "2026-12-19T13:30:44-05:00"
 translation_of: "faqs/prepare-students-ai-careers"
 source_updated: "2026-12-16T08:25:18-05:00"
 translation_note: "此頁面為英文頁面的機器翻譯，尚未經母語者審閱。"
@@ -18,6 +18,10 @@ audience: [instructors, curriculum designers, administrators, faculty developers
 level: [higher ed]
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: translation
+    date: "2026-12-19"
+    agent: hermes-agent
   - model: deepseek/deepseek-v4.1-flash-1017
     role: translation
     date: "2026-12-02"

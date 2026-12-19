@@ -1,7 +1,7 @@
 ---
 title: "OpenMAIC"
 created: "2026-09-20T17:30:00-04:00"
-updated: "2026-10-24T08:38:48-04:00"
+updated: "2026-12-19T13:30:44-05:00"
 type: resource
 summary: "MAIC 的开源版本：一个多智能体教室，能把一个主题或文档转化为幻灯片、测验、交互式模拟和基于项目的活动，由 AI 教师和 AI 同学授课。"
 url: https://github.com/THU-MAIC/OpenMAIC
@@ -24,6 +24,10 @@ source_updated: "2026-12-16T14:34:11-05:00"
 translation_note: "本页是英文页面的机器翻译，尚未经母语者审校。"
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: translation
+    date: "2026-12-19"
+    agent: hermes-agent
   - model: stepfun/step-5-preview:free
     role: translation
     date: "2026-10-09"

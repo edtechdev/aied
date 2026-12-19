@@ -1,16 +1,20 @@
 ---
 title: 体验式学习
 created: "2026-08-13T18:49:42-04:00"
-updated: "2026-12-09T17:00:00-05:00"
+updated: "2026-12-19T13:30:44-05:00"
 type: concept
 pedagogy: [active-learning, embodied-learning, experiential-learning, project-based-learning]
 level: [higher ed]
 confidence: high
 translation_of: concepts/experiential-learning
-source_updated: "2026-12-04T12:18:03-05:00"
+source_updated: "2026-12-15T07:57:47-05:00"
 translation_note: "本页是英文页面的机器翻译，尚未经母语者审校。"
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: translation
+    date: "2026-12-19"
+    agent: hermes-agent
   - model: deepseek/deepseek-v4.1-flash-1017
     role: translation
     date: "2026-11-29"
@@ -29,7 +33,7 @@ connected_articles: [zwolinski-teaching-empathy-real-virtual-ai-2026, genai-coun
 
 *本页是英文页面的机器翻译，尚未经母语者审校。*
 
-> **体验式学习（experiential learning）**——通过在真实或动手情境中直接体验、反思并应用知识来学习（"做中学"）。体验式方法借鉴 Kolb 的体验学习循环（具体体验、反思观察、抽象概念化、主动实验），强调学习者只有在行动、观察结果并反思时学得最深。在[[ai-education|AI 教育]]中，体验式学习包含动手实验室、基于项目的工作、[[educational-robotics|机器人学]]、[[simulation|模拟]]与真实世界的[[problem-solving|问题解决]]。
+> **体验式学习（experiential learning）**——通过在真实或动手情境中直接体验、[[reflection|反思]]并应用知识来学习（"做中学"）。体验式方法借鉴 Kolb 的体验学习循环（具体体验、反思观察、抽象概念化、主动实验），强调[[learners|学习者]]只有在行动、观察结果并反思时学得最深。在[[ai-education|AI 教育]]中，体验式学习包含动手实验室、基于项目的工作、[[educational-robotics|机器人学]]、[[simulation|模拟]]与真实世界的[[problem-solving|问题解决]]。
 
 ## 值得思考的问题
 
@@ -56,9 +60,9 @@ connected_articles: [zwolinski-teaching-empathy-real-virtual-ai-2026, genai-coun
 
 ## AI 支持的课程中两种形式的动手学习
 
-一项对 32 项 AI 支持的[[design-education|设计教育]]中动手学习的同行评议研究做的主题综述（[[hands-on-learning-necessity-age-of-ai-review-2026|Yu、Liu 与 Zhu, 2026]]）论证，AI 重组而非取代体验式学习，并划分出一个本知识库其他来源倾向于抹去的区分：*具身动手（Embodied Hands-on）*依赖身体动作、工具与材料，而*认知动手（Cognitive Hands-on）*通过对 AI 生成的输出的持续操作、判断与调整而发展。两者运行同一个行动—反馈—反思—精炼循环，但从不同来源获取反馈——前者来自真实世界的材料阻力，后者来自语言与视觉结果——因此不应被视为等价或互相替代。该综述的告诫是：生成效率会压缩探索阶段——若干纳入的研究报告探索性草图与渐进试错减少，于是 AI 带来的更多迭代未必意味着更大的迭代深度，学生可能错过那些使动手工作有教育意义的失败与材料约束的遭遇。与此一致，[[prompt-engineering|提示]]本身并未提高受评工作中的[[creativity|创造性]]，而多步操作（生成、修改、选择）做到了——再次把学习定位在学习者的判断里，而非生成里。
+一项对 32 项 AI 支持的[[design-education|设计教育]]中动手学习的同行评议研究做的主题综述（[[hands-on-learning-necessity-age-of-ai-review-2026|Yu、Liu 与 Zhu, 2026]]）论证，AI 重组而非取代体验式学习，并划分出一个本知识库其他来源倾向于抹去的区分：*具身动手（Embodied Hands-on）*依赖身体动作、工具与材料，而*认知动手（Cognitive Hands-on）*通过对 AI 生成的输出的持续操作、判断与调整而发展。两者运行同一个行动—[[feedback|反馈]]—反思—精炼循环，但从不同来源获取反馈——前者来自真实世界的材料阻力，后者来自语言与视觉结果——因此不应被视为等价或互相替代。该综述的告诫是：生成效率会压缩探索阶段——若干纳入的研究报告探索性草图与渐进试错减少，于是 AI 带来的更多迭代未必意味着更大的迭代深度，学生可能错过那些使动手工作有教育意义的失败与材料约束的遭遇。与此一致，[[prompt-engineering|提示]]本身并未提高受评工作中的[[creativity|创造性]]，而多步操作（生成、修改、选择）做到了——再次把学习定位在学习者的判断里，而非生成里。
 
-当构念是共情时，这一顺序依然成立：在向硕士生教授共情的三种方式中，使用轮椅与老龄化模拟服的真人角色扮演产生了最大的前测—后测增益，VR 次之，而纯粹对话式的 ChatGPT 角色练习排在最后（[[zwolinski-teaching-empathy-real-virtual-ai-2026|Zwoliński 等（2026）]]）。接触时长也按同样的顺序递减，作者承认这使比较存在混杂。
+当构念是[[empathy|共情]]时，这一顺序依然成立：在向硕士生教授共情的三种方式中，使用轮椅与老龄化模拟服的真人角色扮演产生了最大的前测—后测增益，VR 次之，而纯粹对话式的 ChatGPT 角色练习排在最后（[[zwolinski-teaching-empathy-real-virtual-ai-2026|Zwoliński 等（2026）]]）。接触时长也按同样的顺序递减，作者承认这使比较存在混杂。
 
 体验式学习与[[active-learning|主动学习]]、[[project-based-learning|项目式学习]]、[[embodied-learning|具身学习]]、[[simulation|模拟]]、[[educational-robotics|教育机器人学]]以及[[higher-ed|高等教育]]的专业准备相连。
 
@@ -71,7 +75,7 @@ connected_articles: [zwolinski-teaching-empathy-real-virtual-ai-2026, genai-coun
 **对教师**
 
 - 结构化的是循环，而非活动：行动，然后反思，然后概念化，然后在新情境中检验。一节止于行动环节的课产生的是熟悉感，而不是学习。
-- 在概念抽象之处加入实践环节，在实践已变成整门课程之处撤掉它。动手是一种手段，有时间成本与迁移收益，其比例是一个设计决定。
+- 在概念抽象之处加入实践环节，在实践已变成整门课程之处撤掉它。动手是一种手段，有时间成本与[[transfer-of-learning|迁移]]收益，其比例是一个设计决定。
 - 把 AI 留给反思阶段，即学习者正在理解发生了什么的时候。
 
 **对开发者**

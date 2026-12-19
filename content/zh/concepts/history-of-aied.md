@@ -1,17 +1,21 @@
 ---
 title: AI 教育史
 created: "2026-08-23T13:00:00-04:00"
-updated: "2026-12-09T17:00:00-05:00"
+updated: "2026-12-19T13:30:44-05:00"
 type: concept
 foundations: [agency, ai-education, history-of-aied]
 pedagogy: [constructivist, learning-theories]
 technology: [generative-ai, intelligent-tutoring]
 confidence: high
 translation_of: concepts/history-of-aied
-source_updated: "2026-12-04T10:35:49-05:00"
+source_updated: "2026-12-15T07:57:47-05:00"
 translation_note: "本页是英文页面的机器翻译，尚未经母语者审校。"
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: translation
+    date: "2026-12-19"
+    agent: hermes-agent
   - model: stepfun/step-5-preview:free
     role: translation
     date: "2026-10-09"
@@ -26,13 +30,13 @@ connected_articles: [mishra-control-vs-agency-history-2025, prezenski-human-cent
 
 *本页是英文页面的机器翻译，尚未经母语者审校。*
 
-> **[[ai-education|AI 教育史]]** —— 研究人工智能与教育自 20 世纪中叶以来如何共同演化，以及过去的概念、术语与设计选择如何持续塑造着今天关于学习中 AI 的争论。历史透镜并不把生成式 AI 当作一股突如其来的、史无前例的力量，而是揭示出反复出现的张力——控制对能动性、标准化对[[creativity|创造力]]、自动化对增强——这些张力自 AI 教育诞生之初就一直在结构着它。
+> **[[ai-education|AI 教育史]]** —— 研究[[ai-technologies|人工智能]]与教育自 20 世纪中叶以来如何共同演化，以及过去的概念、术语与设计选择如何持续塑造着今天关于学习中 AI 的争论。历史透镜并不把生成式 AI 当作一股突如其来的、史无前例的力量，而是揭示出反复出现的张力——控制对能动性、标准化对[[creativity|创造力]]、自动化对增强——这些张力自 AI 教育诞生之初就一直在结构着它。
 
 ## 值得思考的问题
 
 - 今天的生成式 AI 常被描述为一场史无前例的革命。这种框架（"现时中心主义"）如何可能妨碍我们看到其下反复出现的模式？
 - 这个领域几乎被命名为"控制论（cybernetics）"而不是"人工智能"。这单单一个命名选择，可能如何塑造了我们是把机器看作独立智能、还是把它看作相互联结的反馈系统的一部分？
-- AIED 史是控制（Anderson 的认知导师优化教学）与能动性（Papert 的建构主义赋能学习者）之间的张力。你自己的 AI 教育选择落在这条光谱的何处——为什么？
+- AIED 史是控制（Anderson 的认知导师优化教学）与能动性（Papert 的建构主义赋能[[learners|学习者]]）之间的张力。你自己的 AI 教育选择落在这条光谱的何处——为什么？
 - 个性化有两重含义：通向同一结果的不同路径，或使多样的、由学习者主导的结果成为可能。你的机构实际追求的是哪种个性化？你认为它应该追求哪种？
 - 如果今天的 GenAI 争论"镜像"了这些历史张力，我们可能在重复哪些过去的错误——又有什么可能因记得它们而得以避免？
 - 技术设计选择嵌入了关于学习目的的价值判断。你能在你用过的一个 AI 教育工具中，指出一个悄然偏向标准化而非[[agency|学习者能动性]]——或反之——的设计决策吗？
@@ -43,15 +47,15 @@ connected_articles: [mishra-control-vs-agency-history-2025, prezenski-human-cent
 
 ### 主要历史脉络
 
-**从控制论到"人工智能"。** 当 John McCarthy 筹划 1956 年达特茅斯夏季研究项目时，他刻意选择了*人工智能*而非*控制论*这一术语——部分是为了把这个领域与 Norbert Wiener 及其对模拟反馈的关注拉开距离。这一命名决策把机器能力放在与人类认知的直接比较之中（拟人化框定），在数十年间引导着研究优先级、公众认知与伦理辩论。文章设想，倘若这个领域保住了控制论的框定，我们今天也许会说"控制论学习系统"，强调反馈与相互联结，而不是说"AI 导师"，把机器定位为独立的智能来源。
+**从控制论到"人工智能"。** 当 John McCarthy 筹划 1956 年达特茅斯夏季研究项目时，他刻意选择了*人工智能*而非*控制论*这一术语——部分是为了把这个领域与 Norbert Wiener 及其对模拟反馈的关注拉开距离。这一命名决策把机器能力放在与人类认知的直接比较之中（拟人化框定），在数十年间引导着研究优先级、公众认知与[[ethics|伦理]]辩论。文章设想，倘若这个领域保住了控制论的框定，我们今天也许会说"控制论学习系统"，强调反馈与相互联结，而不是说"AI 导师"，把机器定位为独立的智能来源。
 
 **认知革命与 ITS 的根源。** 早期先驱——Herbert Simon、Allen Newell、Marvin Minsky、John Anderson——不只是在建模认知；他们在探究关于学习与教学的根本问题。他们的工作产出了人类认知的信息加工模型，这些模型成为教育心理学的基础，并导向了[[intelligent-tutoring|智能辅导系统（ITS）]]，后者扎根于 1960–70 年代 AI 的启发式搜索与专家系统范式。这些系统与既有的测评和标准化结构天然契合，最终汇聚成 AIED 共同体。
 
-**控制对能动性：Anderson 与 Papert。** 出现了两种相互竞争的愿景，分别[[embodied-learning|体现]]在 John Anderson 与 Seymour Papert 身上。**Anderson 的**[[intelligent-tutoring|认知导师]]（ACT/ACT-R 理论）把知识分解为产生式规则，提供精确的个性化反馈，并强化了传统教育结构——这是一幅 AI 作为优化教学之工具的愿景。**Papert 的**[[constructivist|建构主义]]（Logo、"微世界"、调试即学习）把计算机看作儿童通过创造性实验建构知识的环境——这是一幅 AI 作为智力赋能之手段、挑战机构层级的愿景。这种控制与能动性之间的"本质张力"，是这个领域历史的贯穿主线。
+**控制对能动性：Anderson 与 Papert。** 出现了两种相互竞争的愿景，分别[[embodied-learning|体现]]在 John Anderson 与 Seymour Papert 身上。**Anderson 的**[[intelligent-tutoring|认知导师]]（ACT/ACT-R 理论）把知识分解为产生式规则，提供精确的个性化[[feedback|反馈]]，并强化了传统教育结构——这是一幅 AI 作为优化教学之工具的愿景。**Papert 的**[[constructivist|建构主义]]（Logo、"微世界"、调试即学习）把计算机看作儿童通过创造性实验建构知识的环境——这是一幅 AI 作为智力赋能之手段、挑战机构层级的愿景。这种控制与能动性之间的"本质张力"，是这个领域历史的贯穿主线。
 
 **两种形式的个性化。** [[personalized-learning|个性化]]有两种不同解释，分别对应这两种愿景。第一种保持统一结果而改变路径（根植于 Skinner 的教学机器；Khan Academy 的精熟辅导愿景）。第二种拥抱多样的结果——学习者追求个人兴趣与才能，不受标准[[curriculum-design|课程]]边界的约束（Zhao，2024）。ITS 模型支持前者；建构主义支持后者。
 
-**给 GenAI 时代的教训。** 今天关于生成式 AI 的争论，密切镜像了这些历史张力。GenAI 常被定位为下一代智能导师（延伸 Anderson），由此引出关于监控、数据收集与标准化的担忧。或者它可以成为创造性能动性的工具（延伸 Papert），要求我们重新思考测评并接受更模糊的结果。正如[[mishra-control-vs-agency-history-2025|Mishra 等]]所总结，机构力量反复地偏爱那些强化既有结构的方法——而我们选择的语言与隐喻将塑造未来的可能性。[[rismanchian-ai-education-four-decades-aixed-2026|Rismanchian 与 Doroudi 的 AI×Ed 框架]]为这一直觉提供了经验基础：把 AIED 会议论文集（1985、1993、2021、2024）与 IJAIED（2004、2014、2021）中的论文，沿着两条轴定位——AI 的角色（应用工具对类比人类智能）与终端用户——他们追踪到一个从多样混合（包括相当多把 AI 用作人类智能类比的早期研究：学习的计算模型、Papert 的微世界、知识获取的智能体模型）走向到 2000 年代近乎排他地聚焦应用性、工具性用途的领域。值得注意的是，生成式 AI 时代似乎部分地逆转了这条轨迹：到 AIED 2024，"AI 作为类比"象限的四个位置中有三个由 LLM 构建，其中一项还以基于 LLM 的[[learning-by-teaching|可教智能体]]拿下最佳论文奖。
+**给 GenAI 时代的教训。** 今天关于生成式 AI 的争论，密切镜像了这些历史张力。GenAI 常被定位为下一代智能导师（延伸 Anderson），由此引出关于监控、数据收集与标准化的担忧。或者它可以成为创造性能动性的工具（延伸 Papert），要求我们重新思考测评并接受更模糊的结果。正如[[mishra-control-vs-agency-history-2025|Mishra 等]]所总结，机构力量反复地偏爱那些强化既有结构的方法——而我们选择的语言与[[metaphors-and-analogies|隐喻]]将塑造未来的可能性。[[rismanchian-ai-education-four-decades-aixed-2026|Rismanchian 与 Doroudi 的 AI×Ed 框架]]为这一直觉提供了经验基础：把 AIED 会议论文集（1985、1993、2021、2024）与 IJAIED（2004、2014、2021）中的论文，沿着两条轴定位——AI 的角色（应用工具对类比人类智能）与终端用户——他们追踪到一个从多样混合（包括相当多把 AI 用作人类智能类比的早期研究：学习的计算模型、Papert 的微世界、知识获取的智能体模型）走向到 2000 年代近乎排他地聚焦应用性、工具性用途的领域。值得注意的是，生成式 AI 时代似乎部分地逆转了这条轨迹：到 AIED 2024，"AI 作为类比"象限的四个位置中有三个由 LLM 构建，其中一项还以基于 LLM 的[[learning-by-teaching|可教智能体]]拿下最佳论文奖。
 
 **期刊记录转了两次。** 一项对 5,387 篇 *Computers & Education* 文章（1976–2026）的结构主题模型发现，AI 出现在 390 条记录中（7.2%），覆盖其 18 个主题中的 17 个。一篇文章与 AI 相关的年度几率在 1989 年之前每年上升 21.8%，此后到 2018 年每年下降 3.7%，随后又每年上升 40.1% 直到 2025 年（[[wu-fifty-years-ai-reach-computers-education-2026|Wu 等，2026]]）。2018 年的转折比 ChatGPT 早四年，因此生成式时代加速的是一条已经开始的趋势，而不是开启了一条新趋势。
 
@@ -63,9 +67,9 @@ connected_articles: [mishra-control-vs-agency-history-2025, prezenski-human-cent
 
 **一种新能力。** 早期 AIED 系统建模认知并传递结构化教学（Anderson 传统）。LLM 执行开放式生成——产出文章、解释、代码与对话——以前期 ITS 做不到的方式把学习者能动性与创造力（Papert 传统）置于前景。这正是当下时刻如此尖锐地重新点燃控制对能动性张力的原因：同一个工具既可以部署为下一代智能导师（控制结果），也可以部署为创造性共笔者与思考伙伴（放大能动性）。
 
-**获取方程的逆转。** 历史上，个性化辅导稀缺而昂贵；GenAI 使自适应的一对一支持近乎免费且普遍——大幅降低了塑造早期 AIED 的可及性与成本壁垒。但它也引入了新的风险：[[bias-mitigation|算法偏置]]、[[hallucination-risk|幻觉]]、监控、数据收集与教育者的[[deskilling|技能退化]]。
+**获取方程的逆转。** 历史上，个性化辅导稀缺而昂贵；GenAI 使自适应的一对一支持近乎免费且普遍——大幅降低了塑造早期 AIED 的[[accessibility|可及性]]与成本壁垒。但它也引入了新的风险：[[bias-mitigation|算法偏置]]、[[hallucination-risk|幻觉]]、监控、数据收集与教育者的[[deskilling|技能退化]]。
 
-**对 AI 素养与滥用的 renewed 关切。** 生成式 AI 时代使[[ai-literacy|AI 素养]]变得紧迫，并重塑了[[academic-integrity|学术诚信]]争论（检测对对话），同时复活了关于自动化、标准化与认识论依赖的长期关切。这些是该领域原始张力的现代表达。
+**对 AI 素养与滥用的 renewed 关切。** 生成式 AI 时代使[[ai-literacy|AI 素养]]变得紧迫，并重塑了[[academic-integrity|学术诚信]]争论（[[ai-detection|检测]]对对话），同时复活了关于自动化、标准化与认识论依赖的长期关切。这些是该领域原始张力的现代表达。
 
 **现时中心主义的风险。** 正如[[mishra-control-vs-agency-history-2025|Mishra 等]]所警告，围绕生成式 AI 的炒作常缺乏历史意识，让技术布道者主导了对话。理解今天的 GenAI 争论回响着 Anderson–Papert 的分野与 1955 年控制论的命名决定，有助于我们作出深思熟虑的选择，而不是把当下当作不可避免。真正的问题不是生成式 AI 工具*能*做什么，而是我们*想*让它们做什么——这个决定由我们曾走过何处所塑造。
 
@@ -91,7 +95,7 @@ connected_articles: [mishra-control-vs-agency-history-2025, prezenski-human-cent
 
 **面向研究者**
 
-- 把历史论文集当作基线，而不是把当下当作唯一可用的比较。AIED 1985、1993、2021 与 2024 的论文集，以及 IJAIED 2004、2014 与 2021，是该领域自身主张的一份现成纵向样本。
+- 把历史论文集当作基线，而不是把当下当作唯一可用的比较。AIED 1985、1993、2021 与 2024 的论文集，以及 IJAIED 2004、2014 与 2021，是该领域自身主张的一份现成[[longitudinal-research|纵向]]样本。
 - 在主张新颖性时引用谱系。一个系统"个性化学习"或"建模学习者"的主张，只有在相对于某个特定先前传统时才是新颖的，而那个传统是有文献记录的。
 
 ## 常见误解

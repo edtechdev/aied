@@ -1,7 +1,7 @@
 ---
 title: "教育工作者該知道的 AI 教育研究十大發現是什麼？"
 created: "2026-12-02T21:30:00-05:00"
-updated: "2026-12-12T12:20:20-05:00"
+updated: "2026-12-19T13:30:44-05:00"
 translation_of: "faqs/top-10-findings-ai-education-instructors"
 source_updated: "2026-12-11T20:45:19-05:00"
 translation_note: "此頁面為英文頁面的機器翻譯，尚未經母語者審閱。"
@@ -14,6 +14,10 @@ research_method: [literature review]
 audience: [instructors, faculty developers, educational technology developers, administrators, researchers]
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: translation
+    date: "2026-12-19"
+    agent: hermes-agent
   - model: deepseek/deepseek-v4.1-flash-1017
     role: translation
     date: "2026-12-02"

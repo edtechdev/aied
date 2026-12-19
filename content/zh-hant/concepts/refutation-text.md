@@ -1,12 +1,16 @@
 ---
 title: 駁斥文本
 created: "2026-12-09T03:55:14-05:00"
-updated: "2026-12-15T20:30:00-05:00"
+updated: "2026-12-19T13:30:44-05:00"
 translation_of: "concepts/refutation-text"
-source_updated: "2026-11-14T08:32:58-05:00"
+source_updated: "2026-12-15T20:30:00-05:00"
 translation_note: "此頁面為英文頁面的機器翻譯，尚未經母語者審閱。"
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: translation
+    date: "2026-12-19"
+    agent: hermes-agent
   - model: deepseek/deepseek-v4.1-flash-1017
     role: translation
     date: "2026-12-09"
@@ -23,7 +27,7 @@ connected_articles: [ai-tutors-vs-tenacious-myths-personalized-dialogue-2026, ak
 ---
 *此頁面為英文頁面的機器翻譯，尚未經母語者審閱。*
 
-> **駁斥文本** —— 一種迷思概念矯正技術：文本明確陳述一個常見的迷思概念，直接加以駁斥，然後提出科學上正確的概念。駁斥文本源自[[science-education|科學教育]]的[[misconceptions|概念改變]]文獻，是一種已被證實、低技術門檻的介入方式，用來鬆動那些穩定、與直覺一致、抗拒一般教學的迷思概念。在[[ai-education|教育中的 AI]]中，駁斥文本日益以兩種方式被使用：作為 AI 介入（個人化對話、[[llm|LLM]] 生成內容）的**對照條件**，以及作為**AI 生成的內容**——由[[generative-ai|生成式 AI]]產出、用來矯正信念或為協作討論鋪陳的概念改變文本與迷思概念文本。
+> **駁斥文本** —— 一種迷思概念矯正技術：文本明確陳述一個常見的迷思概念，直接加以駁斥，然後提出科學上正確的概念。駁斥文本源自[[science-education|科學教育]]的[[misconceptions|概念改變]]文獻，是一種已被證實、低技術門檻的介入方式，用來鬆動那些穩定、與直覺一致、抗拒一般教學的迷思概念。在[[ai-education|教育中的 AI]]中，駁斥文本日益以兩種方式被使用：作為 AI 介入（個人化對話、[[llm|LLM]] 生成內容）的**對照條件**，以及作為**AI 生成的內容**——由[[generative-ai|生成式 AI]]產出、用來矯正信念或為[[collaborative-learning|協作討論]]鋪陳的概念改變文本與迷思概念文本。
 
 ## 值得思考的問題
 
@@ -31,7 +35,7 @@ connected_articles: [ai-tutors-vs-tenacious-myths-personalized-dialogue-2026, ak
 - 駁斥文本明確陳述迷思概念、加以駁斥，並提出正確概念——不同於只是呈現真理的標準說明文。為什麼把錯誤的想法說出口有助於改變它，而只教正確的想法顯然做不到？
 - 關於個人化 AI 對話是否勝過靜態駁斥文本，研究結果並不一致：在一項研究中，互動式對話產生更大、更快的信念改變；在另一項研究中，精心撰寫的文本勝過經過提示的 AI 聊天。什麼可以解釋這些相互矛盾的結果，而這對「互動總是更好」告訴了你什麼？
 - AI 現在能生成有效的駁斥文本，品質可與專家撰寫者匹敵，甚至能生成迷思概念來為結構化的同儕討論鋪路。刻意用 AI 生成的錯誤想法來教學，對你而言感覺有風險還是有生產力——而在什麼條件下你會嘗試？
-- 駁斥效果似乎集中在高成就學生身上，並受知識論與[[metacognition|後設認知]]調節。如果這項技術對強者幫助最大，那麼對在混合能力課堂中使用它的教師，會產生什麼義務？
+- 駁斥效果似乎集中在高成就學生身上，並受知識論與[[metacognition|後設認知]]調節。如果這項技術對強者幫助最大，那麼對在混合能力課堂中使用它的[[teacher-role|教師]]，會產生什麼義務？
 - 在你繼續閱讀之前，說出一個你目前對自己所教科目仍持有的迷思概念，並想像由你自己寫出那句明確的「錯誤」主張及其駁斥。這個練習對「寫好一段駁斥有多難」揭示了什麼？
 
 ## 引言
@@ -44,14 +48,14 @@ connected_articles: [ai-tutors-vs-tenacious-myths-personalized-dialogue-2026, ak
 
 ## 駁斥文本為何對教育中的 AI 重要
 
-- **AI 作為矯正者。** [[conversational-ai|對話式 AI]]家教能提供*個人化*的駁斥——即時把駁斥調整到學習者的特定迷思概念，這是預先寫好的文本做不到的。相較於靜態駁斥，這產生更強的立即信念改變與更高的投入／信心（[[ai-tutors-vs-tenacious-myths-personalized-dialogue-2026|Corbett & Tangen 2026]]），不過效果可能需要間隔強化才能維持。
+- **AI 作為矯正者。** [[conversational-ai|對話式 AI]][[intelligent-tutoring|家教]]能提供*個人化*的駁斥——即時把駁斥調整到學習者的特定迷思概念，這是預先寫好的文本做不到的。相較於靜態駁斥，這產生更強的立即信念改變與更高的投入／信心（[[ai-tutors-vs-tenacious-myths-personalized-dialogue-2026|Corbett & Tangen 2026]]），不過效果可能需要間隔強化才能維持。
 - **AI 作為駁斥內容的生成者。** [[generative-ai|生成式 AI]]能產出品質可與專家撰寫匹敵的有效概念改變文本（[[akdogan-heat-temperature-conceptual-change-thesis-2025|Akdoğan 2025]]），並能便宜地生成大量情境特定的迷思概念文本——讓原本取決於教育者經驗的迷思概念本位學習得以規模化（[[llms-misconception-collaborative-learning-healthcare-2026|Cheah et al. 2026]]）。
 - **AI 生成的迷思概念作為學習資源。** 與其把 AI 生成的迷思概念視為有害，對它們進行結構化的同儕討論——一種協作式駁斥——可以促進概念改變與[[critical-thinking|批判性思考]]（[[llms-misconception-collaborative-learning-healthcare-2026|Cheah et al. 2026]]）。
 - **補足迷思概念教育。** 駁斥文本是矯正概念性迷思概念的建議策略，而這些迷思概念正是學生對 AI 本身錯誤信念的基礎（見[[misconceptions|迷思概念]]與[[critical-genai-use-predictors|Hefter et al. (2026)]]）。
 
 ## 駁斥文本與相關技術的比較
 
-駁斥文本是概念改變工具箱的一員，與類比、矛盾事件及互動式對話並列。它的優勢是**可規模化、低成本、且已被證明有效**；限制是靜態文本無法適應學習者。AI 對話處理了適應性缺口，卻引入設計依賴（[[personalized-learning|個人化]]、提示品質），且在某些研究中並未優於精心撰寫的文本。因此駁斥文本與 AI 對話的關係是互補的：文本提供可規模化的可靠基準矯正；設計良好的個人化 AI 對話則提供更強、更快、更有動機性的矯正。
+駁斥文本是概念改變工具箱的一員，與[[metaphors-and-analogies|類比]]、矛盾事件及互動式對話並列。它的優勢是**可規模化、低成本、且已被證明有效**；限制是靜態文本無法適應學習者。AI 對話處理了適應性缺口，卻引入設計依賴（[[personalized-learning|個人化]]、提示品質），且在某些研究中並未優於精心撰寫的文本。因此駁斥文本與 AI 對話的關係是互補的：文本提供可規模化的可靠基準矯正；設計良好的個人化 AI 對話則提供更強、更快、更有動機性的矯正。
 
 支撐這種設計依賴的兩項研究，差異不只在領域。Corbett 與 Tangen 隨機分派 375 位 19 至 78 歲的成人，並在單次三輪對話中針對每位參與者自己評分最高的迷思概念；對話相對於教科書式駁斥的優勢在第 10 天仍存在，但到兩個月時已經收斂（[[ai-tutors-vs-tenacious-myths-personalized-dialogue-2026|Corbett and Tangen, 2026]]）。Akdoğan 在安卡拉的 413 位十年級學生接受的是單次腳本化提示的會談，而非個人化會談，互動條件並未優於對照組，而專家撰寫與 AI 生成的文本則都優於對照組（[[akdogan-heat-temperature-conceptual-change-thesis-2025|Akdoğan, 2025]]）。區隔這些結果的是個人化與保留期，而不是互動性本身；而衰退曲線才是實務上的發現：一次對話換來數週的矯正，而不是持久的信念改變。
 
@@ -63,7 +67,7 @@ connected_articles: [ai-tutors-vs-tenacious-myths-personalized-dialogue-2026, ak
 - 學習者特徵（成就、知識論、後設認知）在調節駁斥效果上的角色。
 - 以間隔強化維持互動式駁斥的初期優勢。
 
-## 實務意涵
+## 對實務的意涵
 
 對教育者而言，駁斥文本仍是矯正頑固迷思概念的可靠、低門檻方式。對整合 AI 的人，證據建議：(1) 用 AI 來*生成*可規模化的有效駁斥／概念改變內容；(2) 在可行時，透過個人化 AI 對話傳遞駁斥，以獲得立即更強的投入與信念改變。接著 (3) 預期 AI 生成的迷思概念在運用結構化討論加以面對時，具有教學上的用處，並 (4) 為學習者而設計——增益偏向較強的學生，且取決於知識論與後設認知，因此[[scaffolding|鷹架]]與後續跟進很重要。
 

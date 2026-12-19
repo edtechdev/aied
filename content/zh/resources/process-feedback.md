@@ -1,7 +1,7 @@
 ---
 title: "Process Feedback"
 created: "2026-09-23T17:45:00-04:00"
-updated: "2026-11-07T17:27:43-05:00"
+updated: "2026-12-19T13:30:44-05:00"
 type: resource
 summary: "AI 检测的免费替代方案：它记录一篇文字的产出过程，并将其转化为一份用于关于学习的对话的报告，而非判决。"
 url: https://processfeedback.org/
@@ -21,6 +21,10 @@ translation_of: resources/process-feedback
 source_updated: "2026-10-24T08:37:08-04:00"
 translation_note: "本页是英文页面的机器翻译，尚未经母语者审校。"
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: translation
+    date: "2026-12-19"
+    agent: hermes-agent
   - model: stepfun/step-5-preview:free
     role: translation
     date: "2026-10-09"

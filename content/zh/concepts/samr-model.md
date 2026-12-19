@@ -1,7 +1,7 @@
 ---
 title: SAMR 模型
 created: "2026-09-10T09:50:00-04:00"
-updated: "2026-11-18T03:14:54-05:00"
+updated: "2026-12-19T13:30:44-05:00"
 type: concept
 foundations: [educational-development, learning-design, teacher-ai-competency]
 technology: [ai-technologies, technology-acceptance-model]
@@ -10,10 +10,14 @@ audience: [instructors, curriculum designers, researchers]
 level: [k 12, higher ed]
 confidence: high
 translation_of: concepts/samr-model
-source_updated: "2026-11-14T08:32:58-05:00"
+source_updated: "2026-12-18T10:30:00-05:00"
 translation_note: "本页是英文页面的机器翻译，尚未经母语者审校。"
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: translation
+    date: "2026-12-19"
+    agent: hermes-agent
   - model: stepfun/step-5-preview:free
     role: translation
     date: "2026-10-14"
@@ -24,7 +28,7 @@ ai_assist:
     agent: hermes-agent
 pedagogy: [tpack]
 connected_concepts: [ai-education, tpack, technology-acceptance-model, icap-framework, ai-technologies, teacher-ai-competency, educational-development, learning-design, k-12, higher-ed, generative-ai]
-connected_articles: [alsheikh-mapping-ai-integration-higher-education-2026, thermomix-genai-education-analogy-2026, rewriting-curriculum-genai-pedagogy-2026, crompton-faculty-technology-integration-standards-2026, elsayed-pedagogical-symbiosis-posthuman-learner, reclaiming-epistemic-agency-co-agency-2026, genai-use-changing-institutional-policy-physics-2026, jita-ai-mathematics-classrooms-inclusion-2026]
+connected_articles: [alsheikh-mapping-ai-integration-higher-education-2026, thermomix-genai-education-analogy-2026, rewriting-curriculum-genai-pedagogy-2026, crompton-faculty-technology-integration-standards-2026, elsayed-pedagogical-symbiosis-posthuman-learner, reclaiming-epistemic-agency-co-agency-2026, genai-use-changing-institutional-policy-physics-2026, jita-ai-mathematics-classrooms-inclusion-2026, an-faculty-genai-adoption-samr-2026]
 ---
 
 *本页是英文页面的机器翻译，尚未经母语者审校。*
@@ -41,7 +45,7 @@ connected_articles: [alsheikh-mapping-ai-integration-higher-education-2026, ther
 
 ## 引言
 
-SAMR 描述学习任务的技术改造深度。它的四个层级构成一条从提升到改造的上升刻度：**替代**（工具取代另一个工具而无功能变化 —— 聊天机器人代替搜索引擎）、**增强**（工具取代并改进 —— 文字处理器的拼写检查代替打字机）、**修改**（任务被显著重新设计 —— 学生实时协作于一份 AI 生成的共享草稿）、以及**重新定义**（以前不可设想的新任务变得可能 —— 学习者以没有非 AI 类比的方式与生成式模型共同创作）。该模型被广泛用于[[ai-technologies|教育技术]][[research-methods-aied|研究]]和[[educational-development|教师专业发展]]，作为规划和评估技术整合的词汇表，并且是[[tpack|TPACK]]和[[technology-acceptance-model|技术采纳]]框架的标准伴侣 —— 尽管它回答的是与两者都不同的问题。
+SAMR 描述学习任务的技术改造深度。它的四个层级构成一条从提升到改造的上升刻度：**替代**（工具取代另一个工具而无功能变化 —— 聊天机器人代替搜索引擎）和**增强**（工具取代并改进 —— 文字处理器的拼写检查代替打字机）。**修改**（任务被显著重新设计 —— 学生实时协作于一份 AI 生成的共享草稿）和**重新定义**（以前不可设想的新任务变得可能 —— 学习者以没有非 AI 类比的方式与生成式模型共同创作）。该模型被广泛用于[[ai-technologies|教育技术]][[research-methods-aied|研究]]和[[educational-development|教师专业发展]]，作为规划和评估技术整合的词汇表，并且是[[tpack|TPACK]]和[[technology-acceptance-model|技术采纳]]框架的标准伴侣 —— 尽管它回答的是与两者都不同的问题。
 
 ## 四个层级意味着什么
 
@@ -53,11 +57,12 @@ SAMR 常与[[icap-framework|ICAP 框架]]配对，因为两者对齐：[[thermom
 ## 来自研究的证据
 
 - **高等教育中的 AI 整合大体是增量的，而非改造性的。** [[alsheikh-mapping-ai-integration-higher-education-2026|AlSheikh 等（2026）]]在一项从 959 条记录中筛出 22 项干预研究的 PRISMA 系统综述中，用 SAMR 模型为 AI 整合分级，发现多数研究簇集在**替代或增强**层级，较少的在修改，只有一项接近重新定义。AI 通常被引入以改进既有实践 —— 由[[automated-assessment|评估自动化]]和[[personalized-learning|个性化学习支持]]主导 —— 而非重新构想课程或[[learning-gains|学习结果]]。
+- **拥有 AI 专长的教师仍然大多停留在增强。** 在一项对 150 名因 AI 专长而招募的美国教师的调查中，对其开放式描述的 SAMR 编码把 53.8% 的报告用途放在增强，23.7% 放在修改，4.8% 放在重新定义（[[an-faculty-genai-adoption-samr-2026|An, Oh & Schlitz, 2026]]）。
 - **SAMR 是分析生成式 AI 驱动的[[curriculum-design|课程]]变革的常用透镜。** [[rewriting-curriculum-genai-pedagogy-2026|Sabani 等（2026）]]把五项课程转变（静态到动态、传递到能力、地方到[[governance|机构]]）映射到包括 SAMR 和建构性对齐在内的既有透镜上，用该模型澄清生成式 AI 重塑课程的[[pedagogy|教学]]机制。
 - **SAMR 和 TPACK 锚定教师-技术整合标准。** [[crompton-faculty-technology-integration-standards-2026|Crompton 等（2026）]]把他们的六项教师技术标准对照既有框架 —— [[tpack|技术教学内容知识（TPACK）]]、RAT、SAMR、SETI —— 和标准（ISTE、UNESCO、DigCompEdu）安置，这些多数面向[[k-12]]教育者，或只覆盖教师角色的[[teacher-role|教学]]部分，在高等教育教师发展中留下缺口。
 - **SAMR 是后人本主义批评的目标。** [[elsayed-pedagogical-symbiosis-posthuman-learner|Elsayed（2026）]]批评 TPACK、SAMR 和[[ai-literacy|AI 素养]]模型共享一种人本主义本体论，这种本体论预设了一个有边界的、其认知从根本上不受技术中介改变的学习者，主张这些工具主义框架无法处理 AI 在认知中的构成性角色。
 - **一个整合的框架，而不是一个关于权力的框架。** [[reclaiming-epistemic-agency-co-agency-2026|Poudyal（2026）]]把 SAMR 与 TPACK 及其他整合框架并列评估，发现没有一个处理公平的权力、数据所有权或问责，这促成了一种替代性的生态共能动性框架。
-- **学生的使用也映射到 SAMR，而反馈跨越每一个层级。** 对一个[[physics-education|物理]]单元中 31–36 名学生的生成式 AI 声明作编码，把学习放在替代-增强，格式放在替代，任务执行放在修改-重新定义，而反馈 —— 检查、澄清、核验 —— 出现在全部四个层级（[[genai-use-changing-institutional-policy-physics-2026|Quince 与 Faulconer（2026）]]）。
+- **学生的使用也映射到 SAMR，而反馈跨越每一个层级。** 对一个[[physics-education|物理]]单元中 31–36 名学生的生成式 AI 声明作编码，把学习放在替代-增强，格式放在替代，任务执行放在修改-重新定义，而[[feedback|反馈]] —— 检查、澄清、核验 —— 出现在全部四个层级（[[genai-use-changing-institutional-policy-physics-2026|Quince 与 Faulconer（2026）]]）。
 
 - **深度与包容是两条独立的轴。** [[jita-ai-mathematics-classrooms-inclusion-2026|Jita、Jita 与 Omoniyi（2026）]]在 38 份文献中把 SAMR 与[[universal-design-for-learning|UDL]]配对，并主张重新定义层级的任务仍可能排除那些语言、设备或连接条件与设计不符的学生。
 
@@ -69,7 +74,7 @@ SAMR 常与[[icap-framework|ICAP 框架]]配对，因为两者对齐：[[thermom
 - **[[tpack|TPACK]]**描述教师有效整合技术所需的*知识* —— 技术、教学和内容知识的相互作用，在 AI 时代扩展为 AI-TPACK/GenAI-TPACK。
 - **SAMR**对一项技术在*多深*的程度上改造学习任务作分类，从提升到重新定义。
 
-SAMR 最好被理解为用于规划和评估的整合深度透镜，与采纳理论（解释采用）和 TPACK（解释教师能力）互补。在 AI 时代，它被最富有成效地用于提问：生成式 AI 是被应用于增强既有任务，还是被用于实现真正新的任务 —— 这一区分贯穿评估和课程研究。
+SAMR 最好被理解为用于规划和评估的整合深度透镜，与采纳理论（解释采用）和 TPACK（解释教师能力）互补。在 AI 时代，它被最富有成效地用于提问：生成式 AI 是被应用于增强既有任务，还是被用于实现真正新的任务 —— 这一区分贯穿[[assessment|评估]]和课程研究。
 
 ## 对实践的启示
 

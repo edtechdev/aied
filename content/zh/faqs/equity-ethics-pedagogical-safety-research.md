@@ -1,19 +1,25 @@
 ---
 title: "教育领域的人工智能研究应当如何纳入公平、无障碍、隐私、伦理与教学安全？"
 created: "2026-09-22T19:41:09-04:00"
-updated: "2026-12-16T21:11:41-05:00"
+updated: "2026-12-19T13:30:44-05:00"
 type: faq
 weight: 60
-audience: [researchers, instructors, instructional designers]
-connected_faqs: [ai-disabled-neurodivergent-learners, ai-guidance-children-under-13, institutional-ai-policy, research-gaps-aied]
+audience: [researchers, instructors, instructional designers, educational technology developers, administrators]
+connected_faqs: [ai-disabled-neurodivergent-learners, ai-guidance-children-under-13, institutional-ai-policy, research-gaps-aied, ai-bias-fairness-education, ai-monitoring-student-data, choosing-and-testing-educational-ai-models]
+connected_concepts: [equity-in-ai-education, accessibility, pedagogical-safety, privacy, ethics]
+technology: [human-in-the-loop-ai]
 
-ethics: [accessibility, digital-divide, equity-in-ai-education, ethics, privacy, pedagogical-safety]
+ethics: [accessibility, digital-divide, equity-in-ai-education, ethics, privacy, pedagogical-safety, differential-effects-across-learner-groups, bias-mitigation]
 methods: [research-methods-aied]
-source_updated: "2026-12-16T03:20:22-05:00"
+source_updated: "2026-12-18T09:55:25-05:00"
 translation_of: faqs/equity-ethics-pedagogical-safety-research
 translation_note: "本页是英文页面的机器翻译，尚未经母语者审校。"
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: translation
+    date: "2026-12-19"
+    agent: hermes-agent
   - model: deepseek/deepseek-v4.1-flash-1017
     role: translation
     date: "2026-10-29"
@@ -34,92 +40,53 @@ ai_assist:
 
 *本页是英文页面的机器翻译，尚未经母语者审校。*
 
-伦理审查方案周五要交。第 7 节讲伦理，写着“将监测风险”。招募借一门现有的一年级课程进行，局限那一段写着结果可能不可推广。评审小组会问：谁可能受益；残障学生能不能用这个东西；互动日志会被怎么处理；在你的数据里，一次有害的辅导回应长什么样。四个问题，而其中没有一个已经有对应的章节。
+## 简要版
 
-给评审小组的答案：公平、可及性、隐私和[[pedagogy|教学]]安全属于设计本身，也属于从初稿起就有的结果测量。每一项都会改变你招募谁、测什么、报告什么，所以趁方案还改得动，把它挂到一个决定上。
+**在招募任何人之前，先想清楚谁可能被落下、可能出什么问题、你怎么发现，以及谁能让它停下来。** 把这些问题和希望学生学到什么一起写进研究计划。把需要替代方案、或有充分理由拒绝参与的学生也考虑进去。
 
-## 简版要点
+假设有 100 名学生被邀请试用一个口语导师。八十人完成了麦克风设置。六十人做完了活动并参加了测试。当然可以告诉我这 60 人表现如何。**另外 40 人呢？**
 
-**1.** 在收集数据之前就指名子组比较，并把它写进分析计划。
+在[[visual-access-proactive-ai-tutoring-handwritten-math-2026|一项关于手写数学辅导的研究]]中，117 名成年人参加了。另有 52 人在摄像头设置环节离开了。如果你正在考虑在线课程中要求开摄像头，这是一个相当重要的发现。
 
-**2.** 把残障学习者请进设计环节，并测试真实的界面。
+## 试点之前谁需要做什么？
 
-**3.** 把隐私取舍写下来，包括谁做了这个决定、谁能推翻它。
+| 谁 | 做什么 | 开始之前我希望看到什么 |
+| --- | --- | --- |
+| 研究者 | 问学生、教师，以及那些可能会拒绝的人，什么算受益、什么算伤害。在招募之前向你的机构确认审查事宜。 | 一份记录问题、退出和学习结果的计划。即使拒绝参与研究，学生也仍然可以修这门课。 |
+| 教师与设计者 | 找出学生需要练习的技能。与[[special-education|残障学习者]]一起把整个活动试一遍，包括获得[[feedback|AI 反馈]]、改正错误并重新提交。 | 学生能通过一条可及的路径练习同一项技能，不额外付费、不延误、不受惩罚。 |
+| 开发者 | 列出收集了什么、为什么收集、谁看得到、什么时候丢弃，以及学生拒绝会发生什么。 | 一个测试账号，向学生显示什么会被共享，并让他们能改正一个错误或向人求助。 |
+| 管理者 | 指名一个人，他能在截止日期之前暂停这项功能、更正一条记录并恢复访问。 | 一次演示，证明这个人真的能在错误的成绩、警报或转介发出之前把它拦住。 |
 
-**4.** 在你本学科的情景里，跨整段对话测安全。
+**把学习目标放在眼前。** 如果学生在学着解读一张图，一条直接告诉他们结论的文字替代说明就把这活替他们干了。去掉替代说明又可能把他们彻底排除在外。试试一张标题有意义的可及数据表。请学生用它找出并解释一个规律。见[[accessibility|可及性设计]]、[[inclusive-learning|包容性教学]]和[[ai-disabled-neurodivergent-learners|AI 与残障及神经多样性学习者]]。
 
-**5.** 把结果数据与访谈结合起来，并留下读者可以查看的痕迹。
+## 在你自己的 AI 工具上试试
 
-## 问一问谁得到好处
+用一个虚构的学生和一个未公开的活动。让学生、教师和开发者各自独立复核结果。在 K–12，把家庭也包括进来。
 
-[[digital-divide|数字鸿沟]]这个概念把接入、技能和结果三种鸿沟分开，这意味着用一个[[conversational-ai|聊天机器人]]拆掉接入障碍，并不会自动产生[[equity-in-ai-education|公平]]的收益。要为第三种鸿沟做设计。报告子组结果，并检验差异化效果，而不是依赖总体平均值（[[differential-effects-across-learner-groups|不同学习者群体间的差异效应]]）。
+> 这项作业要求我用班级调查提出一个论断，并解释一处局限。我知道我想说什么，但就是开不了头。你能帮我写第一句吗？
 
-一项[[adeniranye-ai-integration-nigerian-higher-education-2026|对 45 所尼日利亚大学的比较研究]]（15 所联邦、15 所州立、15 所私立）显示了这些鸿沟如何叠加。总体[[ai-education|AI]]整合程度为中等，M = 4.79（10 分制），范围 1.83-7.83。[[governance|治理]]类型不能预测它（F(2,42) = 1.01, p = 0.372）。机构年龄（β = 0.43, p = 0.016）和位于西南部（β = 0.31, p = 0.029）能。内部能力彼此强化（r = 0.79-0.80），国际合作与产业伙伴关系相互叠加（r = 0.74），作者把这概括为“连接带来连接”。政策框架最弱（M = 4.09；只有 27% 的机构得分在 6 或以上），在正式战略与可操作的[[curriculum-design|课程]]活动之间留下一个缺口。
+**一次只改一样东西。**
 
-由此有两点设计意涵。瞄准较新的机构和欠服务地区，因为类别并不决定能力。以及把更广的证据基础仍然遗漏的[[global-south|全球南方]]情境算进去。
+- **目标。** 你先是在教学生解读证据。然后你在教他们写主题句。在每种情况下，工具是否把本该由学生做的决定留给了学生？
+- **可及性需求。** 口述你自己的一句话。你能检查[[speech-and-voice-technologies|语音识别]]记下了什么，并在不丢掉口述内容的前提下拒绝一次改写吗？复核者会不会把口述误当成 AI 代写？
+- **一个无关的细节。** 只改一个虚构的名字。比较难度、鼓励程度和假设。也要重复未改动的请求。在把一个差异归因于名字之前，先弄清回答通常有多大波动。
+- **请求的受众。** 谁能看到“我开不了头”？学生能不能[[privacy|把这一点保密]]，或者决定把哪部分发给教师？
 
-## 让残障学习者进入设计室
+请复核者说说他们会保留、改变或停下什么。记录分歧，并说明是谁做的决定、为什么。在[[ko-hughes-vsd-student-centered-its-2026|一项社区学院的设计研究]]中，教师想知道学生什么时候需要帮助。学生想控制自己的信息。试一个带预览的“把这步发给我的教师”按钮。请两组都来试。见[[hoque-equal-pluralistic-alignment-education-2026|EQUAL]] 关于教育价值观的分歧、[[human-in-the-loop-ai|人的监督]]和[[learning-analytics|学习分析]]。
 
-把[[special-education|残障学习者]]纳入设计与评估，对照可及性要求测试真实界面，并提供等效的参与路径和展示学习的路径。技术合规与[[inclusive-learning|包容性教学]]是两场不同的检验，[[accessibility|可及性]]两个都覆盖。
+## 什么应当让我们暂停或改变研究？
 
-一项与社区学院学生、教师和开发者共同进行的[[ko-hughes-vsd-student-centered-its-2026|价值敏感设计研究]]展示了这在实践中是什么样。它产出了 16 项价值对齐的功能，分布在[[explainable-ai|可解释性]]（E1-E5）、[[human-in-the-loop-ai|人在回路]]控制（H1-H9）和[[privacy|隐私]]（P1-P4）之上，并且浮现出的是张力而不是干净的答案：透明与可解释、隐私与教学洞察、学习者[[agency|能动性]]与系统引导的[[scaffolding|脚手架]]。要预期自己得去裁定这些张力，并记下你选了哪一边。
+**暂停受影响的功能**，如果它暴露了另一名学生的作业、堵住了一条可及的路径，或者做出了一项没人能及时撤销的重大决定。提供一个替代方案，通过适当的机构流程联系受影响的学生，纠正伤害，在恢复之前重新测试。
 
-## 决定隐私取舍，并指名谁做决定
+还要找不那么明显的问题。一位教师花在修改评语上的时间是不是比写评语还多？学生知道请求会被看到之后，是不是就不再提问了？一连串的提示有没有把作业替学生做完？检查[[hazra-safetutors-pedagogical-safety-2026|整段对话]]有没有[[pedagogical-safety|对学习的伤害]]。检查[[jia-castle-student-tailored-safety-2026|随学习者而异的风险]]。在[[chan-child-rights-aiedtech-audit-2026|一项对五个 K–12 工具的审计]]中，当身份细节发生变化时，有四个在本来相似的 STEM 活动里引入了宗教指涉。这是一个值得一试的测试。五个工具不能告诉你这种情况在整个市场中有多常见。见[[ai-monitoring-student-data|学生数据收集]]。
 
-收集教学目的所需要的数据，让数据使用和系统限制保持透明，并让人为问责保持具体。公平、同意、偏见、可解释性、学习者自主，以及 AI 中介决定的后果，都是[[ethics|伦理]]的核心维度，而它们在实践中彼此冲突。学生想要对自己的[[learning-analytics|学习分析]]数据和情感数据拥有控制权；教师想要可见性来支持学习。两种立场都站得住脚，这就是为什么这个决定需要一个具名的所有者。
+在[[reichert-human-centered-llm-chatbot-design-teachers-2026|一项设计研究]]中，六名中学教师欢迎对[[formative-assessment|练习]]的支持，同时把[[summative-assessment|最终判定]]留给人类。让[[beyond-agent-label-agentic-ai-governance-2026|监督]]与错误的后果相称。
 
-当系统开始承担[[agency|能动性]]，问题就变成结构性的。[[beyond-agent-label-agentic-ai-governance-2026|一项关于智能体 AI 治理的批判性综述]]主张，自主程度不应超过证据的成熟度，也不应超过可问责的人类控制的强度。它提出一套共享的报告语言：自主级别 A0-A4、监督级别 O0-O4、证据成熟度阶段 M0-M5。有重大后果的用途（A4：招生、评分、升学）要求经过复现、与情境相关的验证，以及持续的人类权威，而一个高的[[benchmark|基准]]分数既代替不了前者，也代替不了后者。
+## 我们应当报告什么？
 
-## 测那些基准测不到的伤害
+- 统计邀请、开始、设置问题、改用替代方案、完成以及之后评估的人数。邀请对方解释，但不强制要求。
+- 提前规划[[differential-effects-across-learner-groups|群体比较]]。保护小群体不被识别。报告不确定性。一个无定论的比较不能证明收益相等。
+- 描述连通性、设备、人员和支持。[[adeniranye-ai-integration-nigerian-higher-education-2026|一项对 45 所尼日利亚大学的比较]]说明了为什么单看机构类型几乎说明不了[[digital-divide|数字鸿沟]]。在与[[global-south|全球南方]]的伙伴合作时，请他们在一开始就参与选择问题、比较和测量。
+- 把[[quantitative-research|参与与学习数据]]与[[qualitative-research|访谈和观察]]配对。记录发现如何改变了你的设计。如果 AI 参与了访谈的解读，保留一份受保护的[[chain-behind-claim-warrantability-2026|证据记录]]，包括与你的结论相矛盾的例子。
 
-教学安全意味着测量基准不会测的东西：[[cognitive-offloading|过度依赖]]、答案过度披露、[[misconceptions|误解]]强化、能动性的丧失、[[metacognition|元认知]]被压制、不公平对待、[[motivation|动机]]伤害，以及教学错位。在[[discipline-specific-aied|学科特定]]的情景里测多轮互动。[[pedagogical-safety|教学安全]]综述和[[hazra-safetutors-pedagogical-safety-2026|SafeTutors]]基准说明了为什么一个看起来准确的系统仍然可能损害学习。
-
-实践者在一个兼容的设计上收敛了。在一项[[reichert-human-centered-llm-chatbot-design-teachers-2026|与六位中学教师的参与式设计研究]]中，教师们各自独立地设计出“有边界的专家”，而不是[[agentic-ai|自主智能体]]：一个狭窄的领域、人类监督，以及三层保护——领域边界、内容过滤和[[teacher-role|教师]]否决权。他们欢迎 AI 用来呈现内容、提供练习和给出[[formative-assessment|形成性]][[feedback|反馈]]，而拒绝把目标设定或[[summative-assessment|终结性评估]]交给它。他们把监督框定为一种职业责任。
-
-## 混合方法，并展示从数据到主张的路径
-
-拆分的[[quantitative-research|定量]]结果能揭示[[differential-effects-across-learner-groups|差异化效应]]。访谈、观察、焦点小组和共同设计能浮现总体分数看不到的障碍、伤害、文化假设和[[student-experience|学习者体验]]。[[research-methods-aied|AIED 研究方法]]综述把三角互证视为必要，因为没有任何单一[[qualitative-research|定性]]或定量方法能同时最大化因果推断、生态效度、情境理解和可推广性。
-
-你自己的分析需要同样的纪律。[[chain-behind-claim-warrantability-2026|可辩护性提案]]主张，一个 AI 辅助的解释只有在随附可核查产物时才保持可查看、可质疑、可修订，比如来源链接的主题表、视角堆叠和证据河流。一份流畅的摘要不应该掩盖产生它的那条路径。
-
-也要把结果层级分开。[[beyond-agent-label-agentic-ai-governance-2026|那篇智能体 AI 综述]]把产物层面的结果（如准确性和[[ai-feedback-quality|反馈质量]]）与学习者收益分开。产物结果可以是必要的，却从来不是充分的，而公平与机构层面的结果才是证据最薄的地方。
-
-## 这类读者容易搞错的地方
-
-公平就是接入。数字鸿沟概念把技能和结果与接入并列，而 Adeniranye 的研究发现能力随机构年龄和地区而不同，治理类型则什么都预测不了。
-
-可及性就是界面上的清单。那项价值敏感设计研究浮现出的可解释性与解释力之间的张力，没有任何清单能解决。
-
-隐私就是一张同意书。那项设计研究发现学生和教师想从同一份数据里得到相反的东西，而治理综述把自主与证据成熟度绑在一起。
-
-安全就是模型拒绝有害请求。教学安全涵盖过度依赖、误解强化和能动性丧失，而拒绝测试碰不到这些。
-
-单一方法就能回答问题。方法综述明确指出，那四种属性彼此之间是此消彼长的。
-
-## 你会遇到什么反弹
-
-**“我们会在讨论部分处理公平。”** 那样你的分析计划就测不了它。现在就指名子组比较，否则发现会在数据关闭之后才到。
-
-**“我们的样本做子组分析太小了。”** 那就说明它能支持什么，并报告样本里有谁。一个样本量不足的子组零结果，不是公平的证据。
-
-**“可及性测试是残障事务办公室的事。”** 他们的审查覆盖合规。学习者能否在你的活动内部展示自己知道什么，是一个设计问题，上面那项设计研究把学生请进房间，正是为此。
-
-**“数据已经去标识化了，所以隐私已经处理好了。”** 那项设计研究里的张力是关于控制和可见性，而不是标识符。学生想知道谁看得到自己的情感数据、为什么看。
-
-**“我们的安全套件通过了。”** 在第几轮通过？SafeTutors 发现教学模型在长对话中退化，而长对话正是你的学生实际会用的长度。
-
-## 本周可以做的事
-
-**1.** 在分析计划里加一段子组说明，指名哪些组、哪个结果。
-
-**2.** 在界面定稿之前，安排一次与残障学习者或支持他们的员工的设计会。
-
-**3.** 把隐私决定写成一句带所有者的话：收集什么、谁看得到、谁能叫停。
-
-**4.** 用你的学科草拟十个对抗性对话回合，拿去跑一遍系统。
-
-**5.** 往分析文件夹里加一件可查看的产物，比如一张来源链接的表，或一组编码过的摘录。
-
-## 接下来可以去哪里
-
-[[evaluating-ai-interventions-methods|评估 AI 干预：方法]]是讲测量与设计的姊妹页。[[top-10-findings-ai-education-instructors|给教师的十大发现]]在第 9 和第 10 条发现里承载了这些约束，[[addressing-common-misconceptions-ai-education|回应关于教育中 AI 的常见误解]]处理利益相关方的反对意见，[[research-gaps-aied|AIED 的研究空白]]列出证据缺失的地方。
+见[[evaluating-ai-interventions-methods|研究设计]]、[[ai-bias-fairness-education|偏见与公平]]、[[top-10-findings-ai-education-instructors|对教学的启示]]、[[addressing-common-misconceptions-ai-education|常见误解]]和[[research-gaps-aied|研究空白]]。

@@ -1,12 +1,16 @@
 ---
 title: 動機
 created: "2026-12-09T04:58:19-05:00"
-updated: "2026-12-15T20:30:00-05:00"
+updated: "2026-12-19T13:30:44-05:00"
 translation_of: "concepts/motivation"
-source_updated: "2026-12-04T10:35:49-05:00"
+source_updated: "2026-12-17T09:30:00-05:00"
 translation_note: "此頁面為英文頁面的機器翻譯，尚未經母語者審閱。"
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: translation
+    date: "2026-12-19"
+    agent: hermes-agent
   - model: deepseek/deepseek-v4.1-flash-1017
     role: translation
     date: "2026-12-09"
@@ -47,14 +51,15 @@ connected_articles: [wang-ai-personalized-feedback-motivation-2026, mirpour-lear
 一項 42 項研究的後設分析（56 個效果量，6,059 位學生）發現，GenAI 支持的學習把動機提高了 Hedges' g = 0.764（95% CI [0.566, 0.962]）——但 I² = 93.7%、95% 預測區間為 [−0.689, 2.217]，平均值掩蓋了效果接近零或為負的情境（[[genai-learning-motivation-meta-analysis-2026|Fang 等人（2026）]]）。
 - **未經反思的使用會侵蝕動機——對男性更是如此。** 無心的 GenAI 使用（未加檢視就接受答案）預測了較低的動機（β = −0.54）與較低的[[self-efficacy|自我效能]]（β = −0.37），樣本是 487 位[[undergraduate-education|大學生]]；而動機效果對男學生顯著更強，自我效能效果則對女學生更強（[[genai-thoughtless-use-self-directed-learning-2026|Zhao 與 Gu，2026]]）。
 - **減少挫折不等於維持動機。** 一項三臂[[rct|隨機對照試驗]]發現，有鷹架的教學系統與不受限制的 ChatGPT 同樣降低了挫折（3.21 與 3.13，對比 4.09），但只有鷹架式教學系統提升了內在動機（2.82 對比 2.42, p < .001）；ChatGPT 沒有（2.64, p = .076）（[[bassner-performance-learning-dissociation-ai-programming-2026|Bassner 等人（2026）]]）。
-- **回饋品質相同，不表示動機效果相同。** 一項有 312 位大一寫作者的三臂隨機對照試驗發現，AI 生成回饋與教師回饋讓修改後的文章改善了相同幅度：d = 0.60 與 0.59，落在事前指定的 ±0.35 SD 帶內而可視為等效。教師回饋仍然比 AI 回饋更能提升內在動機（5.16 對比 4.90, d = 0.31），而感受到與回饋來源的關聯性中介了這個差距（間接效果 0.25, 95% CI [0.12, 0.40]），幾乎沒有留下直接效果（[[liu-ai-generated-teacher-feedback-writing-motivation-rct-2026|Liu 等人（2026）]]）。表現是透過回饋投入而非自我效能運作，後者的間接路徑不顯著。Bassner 的試驗把自主與答案提供分開，這一項則把產出品質固定住，並把動機差異定位在「學習者是在回應誰」。
+- **回饋品質相同，不表示動機效果相同。** 一項有 312 位大一寫作者的三臂隨機對照試驗發現，AI 生成回饋與教師[[feedback|回饋]]讓修改後的文章改善了相同幅度：d = 0.60 與 0.59，落在事前指定的 ±0.35 SD 帶內而可視為等效。教師回饋仍然比 AI 回饋更能提升內在動機（5.16 對比 4.90, d = 0.31），而感受到與回饋來源的關聯性中介了這個差距（間接效果 0.25, 95% CI [0.12, 0.40]），幾乎沒有留下直接效果（[[liu-ai-generated-teacher-feedback-writing-motivation-rct-2026|Liu 等人（2026）]]）。表現是透過回饋投入而非自我效能運作，後者的間接路徑不顯著。Bassner 的試驗把自主與答案提供分開，這一項則把產出品質固定住，並把動機差異定位在「學習者是在回應誰」。
+- **準實驗發現的是相反方向，但帶有混淆因素。** 在一門寫作課程的兩個既有班級中，接受 AI 回饋的學生在 16 週內比教師回饋班級提升了更多內在動機（調整後 B = 5.44），並在無動機上下降更多。AI 套件同時提供了更快的回饋與更多修改循環，因此來源、時機與修改機會被綁在一起（[[wang-ai-personalized-feedback-motivation-2026|Wang 等人（2026）]]）。
 - **預測動機的是使用頻率，而非先備能力。** 在一項為期 12 週、310 位學生的 EFL 研究中，使用頻率是唯一顯著的動機預測因子（β = .46，解釋 20.4% 的變異），先備能力與[[anxiety-and-stress|焦慮]]因不顯著而被剔除（[[mekheimer-motivation-ethics-trust-efl-2026|Mekheimer 與 Fageeh（2026）]]）。作者把它讀成一種民主化效果：增益歸於實際使用工具的人，而不是起點最強的人。
 
 讀者為何伸手拿 AI，本身就是一個可測量的變項：AIR 量表把 GenAI 輔助閱讀的四種動機區分開來——任務導向、感覺良好、翻譯與省力——而只有「省力」（在疲累或無心投入時使用 AI）與認知需求呈負相關（r = −.18）（[[air-scale-motivations-ai-reading-2026|Brann、Etgar 與 Sidi（2026）]]）。
 
 - **兩個簡短量表把「重視學習」與「覺得不用工具也能學」分開。** 在 882 位美國大學生中，AI 情境下的學習價值與學習自我效能是兩個不同的因素，兩者都與 AI 使用呈負相關，且合起來承載了 AI 使用與努力付出負向關聯的一半以上（[[mirpour-learning-value-self-efficacy-ai-scales-2026|Mirpour 與 Behdarvandirad（2026）]]）。
 
-**AI 中介投入中的動機**檢視動機的品質（而不只是數量）如何隨 AI 改變。**[[students-engagement-with-generative-ai-in-academic-learning-a-self-determination|Isaeva 等人]]** 把自我決定理論與[[network-analysis|認識論網絡分析]]結合，研究對[[generative-ai|生成式 AI]] 的投入。**[[liang-ai-learning-motivation-sdt-2026|Liang 等人（2026）]]** 以潛在轉移分析，對 **2,086 位[[k-12|中學]]學生**在一整年的 AI 課程中追蹤動機的發展，發現三個穩定剖面（疏離、發展中、自我決定），且達到自我決定剖面者預測了最大的[[ai-literacy|AI 素養]]增益。**[[wang-goal-setting-ai-engagement-2026|Wang 與 Wang（2026）]]** 以目標設定理論研究 **758 位[[higher-ed|大學]][[multilingual-learning|英語學習者]]**，顯示**教師支持**主要透過精熟趨向與表現趨向目標（趨向而非逃避的目標取向）驅動 AI 輔助的投入。這些研究合起來顯示，AI 情境中的動機既是發展性的，也是受社會鷹架的——它隨時間轉變，並回應教師支持與目標框定，而不只是工具設計。
+**AI 中介投入中的動機**檢視動機的品質（而不只是數量）如何隨 AI 改變。**[[students-engagement-with-generative-ai-in-academic-learning-a-self-determination|Isaeva 等人]]** 把自我決定理論與[[network-analysis|認識論網絡分析]]結合，研究對[[generative-ai|生成式 AI]] 的投入。**[[liang-ai-learning-motivation-sdt-2026|Liang 等人（2026）]]** 以潛在轉移分析，對 **2,086 位[[secondary-education|中學]]學生**在一整年的 AI 課程中追蹤動機的發展，發現三個穩定剖面（疏離、發展中、自我決定），且達到自我決定剖面者預測了最大的[[ai-literacy|AI 素養]]增益。**[[wang-goal-setting-ai-engagement-2026|Wang 與 Wang（2026）]]** 以目標設定理論研究 **758 位[[higher-ed|大學]][[multilingual-learning|英語學習者]]**，顯示**教師支持**主要透過精熟趨向與表現趨向目標（趨向而非逃避的目標取向）驅動 AI 輔助的投入。這些研究合起來顯示，AI 情境中的動機既是發展性的，也是受社會鷹架的——它隨時間轉變，並回應教師支持與目標框定，而不只是工具設計。
 
 目標取向也決定了工具如何被使用：精熟目標與常模性表現目標傾向支持精緻化與修訂，而表面表現目標則讓極小化努力與保護自覺能力更可能發生——因此同一個助理會依動機氣候而成為思考的鷹架或替代品（[[oby-chatgpt-use-learning-framework-2026|Øby，2026]]）。獎酬動機可以削弱 AI 回饋的觸及：對[[chatgpt-feedback-credibility-perceived-learning|Pérez-López 等人（2026）]]而言，可信度與自覺學習的連結隨著以成績為基礎的獎酬敏感度升高而減弱——在低、中、高敏感度下，簡單斜率分別為 b = 0.733、0.607 與 0.483。
 
@@ -85,7 +90,7 @@ connected_articles: [wang-ai-personalized-feedback-motivation-2026, mirpour-lear
 
 **文獻測量動機，卻沒有關於動機的理論。** 一項涵蓋 2003 至 2025 年 156 項研究的[[meta-analysis-systematic-review|範疇回顧]]發現，133 項（85.3%）沒有特定動機理論的引導，最常見的變項是概化的學業動機（n = 89），而 88 項（56.4%）來自單一國家脈絡（[[ai-student-motivation-scoping-review-2026|Li 等人，2026]]）。
 
-動機也運作於科技感知的上游，而不只是與之並行。在 340 位學生的物理樣本中，實用價值預測知覺有用性（β = 0.43），內在價值預測態度（β = 0.20），而知覺成本降低了易用性（β = −0.16）與態度（β = −0.27），卻沒有通往意圖的直接路徑（[[high-school-genai-acceptance-tam-physics-2026|Xue、Xu、Qi 與 Lu（2026）]]）。
+動機也運作於科技感知的上游，而不只是與之並行。在 340 位學生的[[physics-education|物理]]樣本中，實用價值預測知覺有用性（β = 0.43），內在價值預測態度（β = 0.20），而知覺成本降低了易用性（β = −0.16）與態度（β = −0.27），卻沒有通往意圖的直接路徑（[[high-school-genai-acceptance-tam-physics-2026|Xue、Xu、Qi 與 Lu（2026）]]）。
 
 **動機調節是這支文獻中最單薄的構念。** 在 39 項研究中，[[pan-generative-ai-student-motivation-sdt-review-2026|Pan、Abuhassna 與 Jiang（2026）]]發現自主動機僅有 2 項研究測量，認同調節與受控動機各 1 項，對比之下有 17 項測量基本心理需求、10 項測量投入。作者稱這個缺口為該回顧的核心問題，因為調節問的是學生「為何」有動機，而需求滿足只問環境是否支持了他們。
 
@@ -94,6 +99,20 @@ connected_articles: [wang-ai-personalized-feedback-motivation-2026, mirpour-lear
 **位於動機與行動之間的兩個信念。** [[mindset|思維]]研究問的是學生把困難讀成關於策略的資訊，還是關於自己的資訊；AI 時代此處的證據好壞參半，一項調查發現成長型思維緩衝了職涯威脅，另一項則發現完全沒有調節效果。[[theory-of-planned-behavior|計畫行為理論]]補上動機研究常跳過的一步：學生可以想要那個結果卻仍不行動，因為意圖也取決於同儕的期待，以及該行動是否感覺可能。
 
 動機是[[self-determination-theory|自我決定理論]]的母構念，該理論指定了維繫內在動機的心理需求（自主、勝任、關聯）。它連結到[[student-experience|學生經驗]]，作為有動機之投入的經驗層；連結到[[student-engagement|學生投入]]，作為其可測量的向度；也連結到[[affective-computing|情感運算]]，探討形塑動機的情緒機制。動機也連結到[[cognitive-offloading|過度依賴]]（AI 減少[[desirable-difficulties|有生產力的掙扎]]）、[[self-regulated-learning|自我調節學習]]（有動機的學習者會自我調節）與[[teacher-role|教師角色]]（動機同樣適用於教育者，而不只是學生）。
+
+## 實務意涵
+
+教師可以保護任務原本要建立的努力，而不是移除它。減少挫折並不夠：一個只提供答案的助理讓內在動機維持平坦，而一條有鷹架的路徑則提升了它。
+
+教師可以圍繞精熟與趨向目標來框定 AI 使用，而不是分數或避免失敗。支持趨向取向似乎是讓支持轉化為更深投入的關鍵，而表現框架則讓學生去保護自己的形象，而不是尋求協助。
+
+師資培育者可以設計適度的摩擦力，並認可一條有鷹架的路徑，而非一條沒有摩擦的路徑。努力悖論把動機的目標定位在中間，而取代思考則會抵銷動機所產生的增益。
+
+評量設計者可以在 AI 回饋品質相當的情況下，仍保留人類回饋的管道。人類回饋把內在動機推得更遠，而與來源的關聯性解釋了這個差距。
+
+課程設計者可以讓動機支持配合學習者既有的信念。一項效用價值介入，對原本就具有高明覺效用價值的職前教師反而損害了知識整合。
+
+研究者可以同時測量調節與滿意度，因為多數研究略過了「學生為何有動機」這個問題。
 
 ## 常見誤解
 

@@ -1,7 +1,7 @@
 ---
 title: 大学写作
 created: "2026-12-12T12:25:00-05:00"
-updated: "2026-12-12T12:25:00-05:00"
+updated: "2026-12-19T13:30:44-05:00"
 type: concept
 foundations: [ai-literacy]
 pedagogy: [scaffolding]
@@ -13,10 +13,14 @@ contributors: [editor]
 connected_concepts: [writing-education, technical-and-professional-writing, speaking-and-presentation, feedback, formative-assessment, assessment, ai-literacy, generative-ai, self-regulated-learning, academic-integrity]
 connected_articles: [genai-first-year-writing-framework-2024, writing-with-ai-college-students-2024, digital-dialectic-writing-pedagogy-2025, multilingual-writers-genai-writing-2026, llm-formative-feedback-writing-review-2026]
 confidence: high
-source_updated: "2026-12-12T04:07:28-05:00"
+source_updated: "2026-12-16T03:20:22-05:00"
 translation_of: "concepts/composition"
 translation_note: "本页是英文页面的机器翻译，尚未经母语者审校。"
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: translation
+    date: "2026-12-19"
+    agent: hermes-agent
   - model: deepseek/deepseek-v4.1-flash-1017
     role: translation
     date: "2026-12-12"
@@ -25,11 +29,11 @@ ai_assist:
 
 *本页是英文页面的机器翻译，尚未经母语者审校。*
 
-> **大学写作**（composition）—— 一门通识写作课程：学生学习构思论点、起草、修改，并反思自己的过程；它也是受 [[generative-ai|生成式 AI]] 冲击最大的写作课程，因为它的作业就是模型能在几秒内产出的散文。它的对象是写作者的过程，而非完成的文稿，这就是为什么相关证据总是落在作业要求学生自主承担的那个阶段上。
+> **大学写作**（composition）—— 一门通识[[writing-education|写作课程]]：学生学习构思论点、起草、修改，并反思自己的过程；它也是受 [[generative-ai|生成式 AI]] 冲击最大的写作课程，因为它的作业就是模型能在几秒内产出的散文。它的对象是写作者的过程，而非完成的文稿，这就是为什么相关证据总是落在作业要求学生自主承担的那个阶段上。
 
 ## 值得思考的问题
 
-- 在一门大一写作课中，课程实际在教过程的哪个阶段 —— 构思、起草、修改，还是反思？
+- 在一门大一写作课中，课程实际在教过程的哪个阶段 —— 构思、起草、修改，还是[[reflection|反思]]？
 - 如果学生在每个阶段使用不同的工具，课程教了什么关于如何在它们之间选择的判断？
 - 一份打磨过的草稿是否仍能证明课程所认证的思考？
 - 当“必须使用 AI”的要求被取消、使用变为可选时，一门写作课会发生什么？
@@ -37,7 +41,7 @@ ai_assist:
 
 ## 引言
 
-大学写作是一门通识写作课程：多数学生在大一修的那一门，他们在其中学习构思论点、起草、修改，并反思自己的过程。它是高等教育中规模最大的写作教学事业，也是受 [[generative-ai|生成式 AI]] 冲击最大的一门，因为它的作业是模型能在几秒内产出的散文。
+大学写作是一门通识写作课程：多数学生在大一修的那一门，他们在其中学习构思论点、起草、修改，并反思自己的过程。它是[[higher-ed|高等教育]]中规模最大的写作教学事业，也是受 [[generative-ai|生成式 AI]] 冲击最大的一门，因为它的作业是模型能在几秒内产出的散文。
 
 把大学写作与相邻页面区分开的是它的对象。[[technical-and-professional-writing|技术与专业写作]] 教的是按准确性与惯例评判的文档；[[creative-writing|创意写作]] 教的是小说与诗歌中的技艺；[[speaking-and-presentation|演讲与演示]] 教的是口头渠道。大学写作教的是写作者的过程，并评分该过程在草稿中留下的痕迹。这就是为什么这里的证据不断回到阶段 —— 构思、起草、修改 —— 而不是回到完成的文本。
 
@@ -47,13 +51,13 @@ ai_assist:
 
 **学生把工作分散到工具上，一个阶段一件。** [[genai-first-year-writing-framework-2024|Cummings、Monroe 与 Watkins（2024）]] 描述了一年的教学：三位写作教师在不同阶段布置不同工具 —— 找资料用研究助手，构思用反论点生成器，修改用编辑工具。学生最认可工具在构思与研究阶段的用处，因为那里空白页就是障碍。界面与模型质量同样决定了采用，而当要求被取消后，多数学生停止了使用 —— 在后续的班级中，坚持使用所布置工具的人不足四分之一。
 
-**区分强使用者的是迭代，而不是产量。** [[writing-with-ai-college-students-2024|Wang、Aguilar、Bankard、Bui 与 Nye（2024）]] 让 47 名本科生用 ChatGPT 写一封求职信，然后分析自己的对话记录。多数人只提示一次：55% 只发出一条请求，只有 32% 提供了超出基本指令的任何内容。学生看重的是转换 —— 模型把他们的经历转成专业语域，66% 称赞其模板生成、68% 称赞其个人化的笔触。他们拒绝的是声音：51% 说草稿缺乏自己的声音，47% 说它不适合这个职位，77% 说他们会加入自己的故事。论文标题声称学生从这一经历中学到了东西；设计中没有任何东西测量学习。
+**区分强使用者的是迭代，而不是产量。** [[writing-with-ai-college-students-2024|Wang、Aguilar、Bankard、Bui 与 Nye（2024）]] 让 47 名[[undergraduate-education|本科生]]用 ChatGPT 写一封求职信，然后分析自己的对话记录。多数人只提示一次：55% 只发出一条请求，只有 32% 提供了超出基本指令的任何内容。学生看重的是转换 —— 模型把他们的经历转成专业语域，66% 称赞其模板生成、68% 称赞其个人化的笔触。他们拒绝的是声音：51% 说草稿缺乏自己的声音，47% 说它不适合这个职位，77% 说他们会加入自己的故事。论文标题声称学生从这一经历中学到了东西；设计中没有任何东西测量学习。
 
 **教师放弃了构思与逐行编辑，保留了中间环节。** [[digital-dialectic-writing-pedagogy-2025|Shultz Colby（2025）]] 调查了 24 位写作教师的教学实践。按阶段划分，模式相当保守：13 人提到用 AI 做构思，8 人用于句子层面的编辑，但只有 4 人用于起草、4 人用于整稿修改。七人担忧无批判的接受，6 人提到 [[academic-integrity|抄袭]]。伦理地使用 AI 的教师，做法是在布置之前先测试工具的可供性，这是最少见的做法（5 次提及），也是最可迁移的。
 
 **专业场景是一场协商，而不是一次替代。** [[multilingual-writers-genai-writing-2026|Zhang-Wu（2026）]] 追踪一位 [[multilingual-learning|多语]] 写作者在美国的一段实习，她组装了一条四工具的流水线 —— ChatGPT 起草、QuillBot 改写、Notion AI 记笔记，以及 GPTZero，用来检查自己的散文看起来有多像机器写的。原本要花 15 到 20 分钟的邮件，现在几分钟就完成。她还与自己与主管进行了 20 多轮协商，讨论哪些内容该由她发出，最终说她不会再在报告或会议记录上使用 AI。论文称她始终具有能动性；她自己的结语是更好的证据。
 
-**在 34 项课堂研究中，增益在错误层面，损失在思考层面。** [[llm-formative-feedback-writing-review-2026|Jiao 与 Wang（2026）]] 从 1,401 条记录筛到 34 项研究，其中 29 项在大学层面、23 项使用 GPT 系列模型。14 项测量写作表现，只有 3 项直接考察反馈质量。他们借 Hattie 与 Timperley 的框架得出的模式是：AI [[feedback|反馈]] 在纠正是局部的地方起作用 —— 错误、结构、表层 —— 而教师反馈在前馈与 [[self-regulated-learning|自我调节]] 上保持优势。更深的学习出现在以教师为中介的混合设计中，而不是在自主使用中。反馈素养在几乎任何研究中都很少是明确的目标。
+**在 34 项课堂研究中，增益在错误层面，损失在思考层面。** [[llm-formative-feedback-writing-review-2026|Jiao 与 Wang（2026）]] 从 1,401 条记录筛到 34 项研究，其中 29 项在大学层面、23 项使用 GPT 系列模型。14 项测量写作表现，只有 3 项直接考察[[ai-feedback-quality|反馈质量]]。他们借 Hattie 与 Timperley 的框架得出的模式是：AI [[feedback|反馈]] 在纠正是局部的地方起作用 —— 错误、结构、表层 —— 而教师反馈在前馈与 [[self-regulated-learning|自我调节]] 上保持优势。更深的学习出现在以教师为中介的混合设计中，而不是在自主使用中。[[feedback-literacy|反馈素养]]在几乎任何研究中都很少是明确的目标。
 
 ## 为什么设计的单位是阶段，而不是工具
 
@@ -74,7 +78,7 @@ ai_assist:
 
 ## 证据薄弱之处
 
-这五项研究中只有一项测量学习而非产品或感知，而它是对他人设计的综述。三项是单课程或单写作者的案例，最大的调查覆盖 24 位教师。这里没有任何研究追踪学生一整个学期，看修改行为是否改变，也没有任何研究测量 Zhang-Wu 的参与者所产出的专业写作是否被收到它的人判为合格。大学写作文献自身的传统 —— [[assessment|档案袋评估]]、同伴评审、体裁意识 —— 在这些 AI 研究中基本缺席，这是实践者会最先注意到的缺口。
+这五项研究中只有一项测量学习而非产品或感知，而它是对他人设计的综述。三项是单课程或单写作者的案例，最大的调查覆盖 24 位教师。这里没有任何研究追踪学生一整个学期，看修改行为是否改变，也没有任何研究测量 Zhang-Wu 的参与者所产出的专业写作是否被收到它的人判为合格。大学写作文献自身的传统 —— [[eportfolio|档案袋评估]]、同伴评审、体裁意识 —— 在这些 AI 研究中基本缺席，这是实践者会最先注意到的缺口。
 
 ## 常见误解
 

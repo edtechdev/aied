@@ -1,7 +1,7 @@
 ---
 title: "机构 AI 准备度工具包"
 created: "2026-09-20T13:49:11-04:00"
-updated: "2026-10-09T19:11:13-04:00"
+updated: "2026-12-19T13:30:44-05:00"
 type: resource
 summary: "一个覆盖全校范围的 AI 准备度评估与实施工具包：成熟度自评、研究者与主管问卷、差距分析、角色简报与示范政策。"
 url: https://mzyphur.github.io/ai-readiness/instruments.html
@@ -23,6 +23,10 @@ source_updated: "2026-09-20T13:49:11-04:00"
 translation_note: "本页是英文页面的机器翻译，尚未经母语者审校。"
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: translation
+    date: "2026-12-19"
+    agent: hermes-agent
   - model: stepfun/step-5-preview:free
     role: translation
     date: "2026-10-09"

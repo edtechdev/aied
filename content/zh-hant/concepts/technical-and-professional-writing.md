@@ -1,9 +1,9 @@
 ---
 title: 技術與專業寫作
 created: "2026-12-12T12:24:47-05:00"
-updated: "2026-12-12T12:24:47-05:00"
+updated: "2026-12-19T13:30:44-05:00"
 translation_of: "concepts/technical-and-professional-writing"
-source_updated: "2026-12-12T04:07:28-05:00"
+source_updated: "2026-12-15T17:05:00-05:00"
 translation_note: "此頁面為英文頁面的機器翻譯，尚未經母語者審閱。"
 type: concept
 foundations: [ai-literacy]
@@ -17,6 +17,10 @@ connected_articles: [student-chatgpt-engineering-report-2024, uses-misuses-ai-wr
 confidence: high
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: translation
+    date: "2026-12-19"
+    agent: hermes-agent
   - model: deepseek/deepseek-v4.1-flash-1017
     role: translation
     date: "2026-12-12"
@@ -76,13 +80,13 @@ Cavanaugh 的結果補上後半段：可交付性是成功判準的屬性，不�
 ## 對實務的意涵
 
 - **實驗課教師。** 在報告評分規準裡，把參考文獻、不確定度與資料詮釋的權重放在格式之上。那些是 AI 填不了的章節，提高它們的權重，才能讓成績重新成為證據。
-- **課程召集人。** 像 Cavanaugh 那樣，要求在任何 AI 接觸之前先有一份人的草稿，並收集那份比較。反思是學生顯示自己能否分辨哪些決定屬於自己的地方。
+- **課程召集人。** 像 Cavanaugh 那樣，要求在任何 AI 接觸之前先有一份人的草稿，並收集那份比較。[[reflection|反思]]是學生顯示自己能否分辨哪些決定屬於自己的地方。
 - **學程主任。** 盤點你的課程送進業界的文類。備忘錄、操作說明與規格書是雇主真正會讀的，也是 AI 草稿最不夠用的。
 - **寫作中心與[[feedback|回饋]]人員。** 在草稿之前先要求提示。在 Das 的班級裡，區分強弱使用者的是提示的具體程度，其程度超過模型選擇。
 
 ## 證據薄弱之處
 
-這裡沒有任何研究對報告品質做盲評，也沒有任何研究追蹤學生進入專業實務。採用調查測量的是學生說自己做了什麼，不是他們的文件顯示了什麼。能夠承載修辭面向的專業傳播文獻——讀者理論、技術編輯、操作說明設計——在領域期刊裡被引用，但尚未被收進這裡。
+這裡沒有任何研究對報告品質做盲評，也沒有任何研究追蹤學生進入專業實務。[[self-report-measures|採用調查]]測量的是學生說自己做了什麼，不是他們的文件顯示了什麼。能夠承載修辭面向的專業傳播文獻——讀者理論、技術編輯、操作說明設計——在領域期刊裡被引用，但尚未被收進這裡。
 
 ## 常見誤解
 

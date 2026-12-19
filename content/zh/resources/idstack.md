@@ -1,7 +1,7 @@
 ---
 title: "idstack"
 created: "2026-09-24T05:08:48-04:00"
-updated: "2026-11-29T16:25:00-05:00"
+updated: "2026-12-19T13:30:44-05:00"
 type: resource
 summary: "一套开源的十一个 Claude Code 技能，依据教学设计证据库对课程进行审计，并为每条建议标注证据等级。"
 url: https://idstack.org/
@@ -25,6 +25,10 @@ source_updated: "2026-09-24T05:08:48-04:00"
 translation_note: "本页是英文页面的机器翻译，尚未经母语者审校。"
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: translation
+    date: "2026-12-19"
+    agent: hermes-agent
   - model: stepfun/step-5-preview:free
     role: translation
     date: "2026-10-09"

@@ -1,12 +1,16 @@
 ---
 title: 自動出題
 created: "2026-12-09T04:35:19-05:00"
-updated: "2026-12-13T23:27:46-05:00"
+updated: "2026-12-19T13:30:44-05:00"
 translation_of: "concepts/automated-question-generation"
-source_updated: "2026-12-13T21:05:00-05:00"
+source_updated: "2026-12-16T15:45:00-05:00"
 translation_note: "此頁面為英文頁面的機器翻譯，尚未經母語者審閱。"
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: translation
+    date: "2026-12-19"
+    agent: hermes-agent
   - model: deepseek/deepseek-v4.1-flash-1017
     role: translation
     date: "2026-12-09"
@@ -31,7 +35,7 @@ connected_articles: [genai-medical-education-transformation-review-2026, assessi
 - 核心挑戰是品質控制：LLM 可能生成事實錯誤的題目。有一套流程透過加入「生成—驗證—精修」迴圈，把幻覺降低 62%。你認為為什麼要求 AI 驗證自己出的題目，會有意義地改善它們，而不是只在替自己的產出蓋章？
 - [[research-methods-aied|研究]]顯示，除非明確以高層次成果為設計目標，生成的題目可能偏向低層次思考（回憶）。如果你用 AI 建立練習題，你要如何知道它們是在訓練真正的理解，而不只是記憶？
 - 難度校準很重要：AI 的難度估計與學生表現高度相關，但高風險用途需要謹慎。什麼時候，一道 AI 判定為「難度恰當」的題目，對某位特定學習者而言仍然是錯的題目？
-- 具[[accessibility]]意識的生成，能打造為聾人與聽障學習者調校的題目，並與目標社群合作精修。這個例子說明了為什麼出題不能被當成純技術或純內容的問題？
+- 具[[accessibility]]意識的生成，能打造為聾人與聽障[[learners|學習者]]調校的題目，並與目標社群合作精修。這個例子說明了為什麼出題不能被當成純技術或純內容的問題？
 
 ## 引言
 
@@ -52,6 +56,7 @@ connected_articles: [genai-medical-education-transformation-review-2026, assessi
 - **具可及性意識的生成：** [[llm-question-generation-deaf-hard-of-hearing-2026|Chen 等人]]為[[inclusive-learning|聾人與聽障學習者]]設計一套 LLM 驅動的出題系統，引入視覺與情感提問策略，針對影片中出現視覺或情感困難的時刻，並與目標社群反覆精修題目，以確保語言可及性。
 - **以 RAG 為基礎、人在迴路中的系統：** [[code-gen|CODE-GEN]] 結合[[rag|檢索增強生成]]與[[human-in-the-loop-ai|人在迴路中]]的審閱，用於生成[[automated-assessment|選擇題評量]]。
 - **逐字稿轉試題的流程：** [[cassano-llm-mcq-video-transcripts-2026|Cassano 等人（2026）]] 依主題切分影片逐字稿，擷取概念並分類為核心、輔助或組織性，再為每個核心概念以 GPT-4o 生成一道選擇題。提示中內嵌了「命題瑕疵檢核表」，使它成為生成的限制條件，而不是事後套用的過濾器。
+- **作為教師檢核約束的標準對齊：** EDUMATH 生成與小學數學標準對齊的文字題，並以教師標註訓練品質分類器與較小的開放模型。學生解它的題目時的成功率與人類撰寫的題目相近，且偏好客製化版本，使標準對齊與教師審閱成為生成流程的一部分，而不是事後才加的濾網（[[christ-edumath-standards-aligned-math-word-problems-2026|Christ 等人（2026）]]）。
 - **[[benchmark|基準測試]]與評估：** [[nsmq-riddles-science-math-benchmark|NSMQ Riddles]] 提供一套科學／數學謎題基準，用於評估出題與推理系統。
 - **以個別提交作品為條件：** [[islam-personalized-viva-questions-blooms-taxonomy-2026|Islam、Datta 與 Chowdhury（2026）]] 從一名學生自己的作業、而非從主題、教科書或題庫生成題目，以布魯姆層級作為排序限制，並在提問之前設有講師審閱閘門。使這套做法有別於[[knowledge-tracing|知識追蹤]]與迷思概念綁定方法的，是這位學生專屬的錨點：題目綁定在學生實際產出的作品上。題目品質是另一項主張，本研究並未檢驗它。
 
@@ -63,32 +68,32 @@ connected_articles: [genai-medical-education-transformation-review-2026, assessi
 - **幻覺風險：** LLM 可能生成事實錯誤的題目。[[generate-then-validate-question-gen|Generate-Then-Validate]] 顯示專責的驗證階段能大幅降低此風險，而[[hallucination-risk|幻覺風險]]是貫穿全篇的公認顧慮。
 - **概念擷取才是真正的瓶頸：** 在 [[cassano-llm-mcq-video-transcripts-2026|Cassano 等人（2026）]] 中，有 15 道生成題目（5.84%）被評為完全錯誤，而每一道都源自更早的概念擷取步驟、而非出題步驟，因此在生成之前先審閱概念清單，就能攔下大部分的損害。
 - **誘答項品質是反覆出現的弱項：** 在來自八種生成設定的 48 道哈薩克語題目中，專家對誘答項的評分最低（M = 2.93，滿分 5），給予它們最大的提示語言對比，而其評分與參與者清晰度幾乎無關（r = 0.339）（[[orynbekova-llm-mcq-kazakh-evaluation-2026|Orynbekova 等人（2026）]]）。
-- **難度校準：** 生成的題目必須校準到適切的難度。[[llm-difficulty-calibration-programming-exams-2026|難度校準研究]]顯示，AI 的難度估計與學生表現高度相關（例如 rho ≈ −0.87），可用於更好的選題——同時警告勿用於高風險的[[ai-misuse-learning-harm|誤用]]。[[razavi-powers-item-difficulty-llm-2026|Razavi 與 Powers（2026）]] 把此延伸到在 Rasch IRT 模型下校準的 K-5 數學與閱讀題目。GPT-4o 的零樣本難度評分與真實難度呈中度至強度相關，但隨年級而異；而以特徵為基礎的方法——把 LLM 擷取的認知與語言特徵饋入樹狀模型——可達到高達 r = 0.87 的相關。該研究結構化的特徵擷取（例如語法複雜度、[[cognitive-offloading|認知負荷]]、誘答項的狡猾程度）與其實務上的七步工作流，為校準生成題目提供了範本；而其低年級的範圍限制發現與可推論性告誡，則提醒勿用於高風險場合。解耦可能特定於中繼資料：在一項為期 10 週的資料科學研究中，生成的難度標籤幾乎完美地追隨模型自己的[[bloom-taxonomy|布魯姆]]層級，卻與學生的實際表現無關（[[student-llm-use-ai-question-difficulty-data-science-2026|An 與 Wang，2026]]）。
+- **難度校準：** 生成的題目必須校準到適切的難度。[[llm-difficulty-calibration-programming-exams-2026|難度校準研究]]顯示，AI 的難度估計與學生表現高度相關（例如 rho ≈ −0.87），可用於更好的選題——同時警告勿用於高風險的[[ai-misuse-learning-harm|誤用]]。[[razavi-powers-item-difficulty-llm-2026|Razavi 與 Powers（2026）]] 把此延伸到在 [[item-response-theory|Rasch IRT 模型]]下校準的 K-5 數學與閱讀題目。GPT-4o 的零樣本難度評分與真實難度呈中度至強度相關，但隨年級而異；而以特徵為基礎的方法——把 LLM 擷取的認知與語言特徵饋入樹狀模型——可達到高達 r = 0.87 的相關。該研究結構化的特徵擷取（例如語法複雜度、[[cognitive-load-theory|認知負荷]]、誘答項的狡猾程度）與其實務上的七步工作流，為校準生成題目提供了範本；而其低年級的範圍限制發現與可推論性告誡，則提醒勿用於高風險場合。解耦可能特定於中繼資料：在一項為期 10 週的資料科學研究中，生成的難度標籤幾乎完美地追隨模型自己的[[bloom-taxonomy|布魯姆]]層級，卻與學生的實際表現無關（[[student-llm-use-ai-question-difficulty-data-science-2026|An 與 Wang，2026]]）。
 
 - **大規模的學生知覺證據：** [[johnson-student-ratings-automatically-generated-questions-2025|Johnson 等人（2025）]] 分析了 VitalSource Bookshelf 電子書閱讀器 CoachMe 練習功能中，5,214,211 次自動生成填空題的學生作答場次。評分很少——每 1,000 場次有 3.31 個讚與 2.00 個倒讚——而倒讚與生成器可控制的特徵有關，包括句子重要性（勝算比 2.38）、答案重要性（1.64）與答案的詞性，至於讚的模型則幾乎是空的。對這兩個重要性變項設門檻，會把倒讚率降到每 1,000 場次約 1.62，使學生的終端使用者評分成為調校生成流程的實用品質訊號。
 
 - **平均心理計量對等可能掩蓋題目層級的不足：** 一篇涵蓋 153 份醫學教育報告的[[meta-analysis-systematic-review|範圍回顧]]發現，AI 出題有時在難度與鑑別度上與人類相當，然而在一項生理學比較中，ChatGPT 的 40 道題目只有 9 道符合所有理想準則，對照教師的 40 道中有 19 道（[[genai-medical-education-transformation-review-2026|Zhao 等人（2026）]]）。
 
-針對反覆精修的最大規模實地測試，則指向另一個方向：橫跨 91 個大學班級，由「生成—評判—修訂」迴圈建構的題目，在雙參數試題反應模型下，於難度與鑑別度兩方面都與專家的 AP 統計學題目相當，儘管 AI 題目略為偏易（[[assessing-quality-ai-generated-exams-field-2025|Isley 等人（2025）]]）。考試層級的對等，一如它在某一門課中的缺席，是流程與其所餵入之教師素材的性質。
+針對反覆精修的最大規模實地測試，則指向另一個方向：橫跨 91 個[[higher-ed|大學]]班級，由「生成—評判—修訂」迴圈建構的題目，在雙參數試題反應模型下，於難度與鑑別度兩方面都與專家的 AP 統計學題目相當，儘管 AI 題目略為偏易（[[assessing-quality-ai-generated-exams-field-2025|Isley 等人（2025）]]）。考試層級的對等，一如它在某一門課中的缺席，是流程與其所餵入之[[teacher-role|教師]]素材的性質。
 
 - **在真實考試中的可辨識性，以及審閱實際移除了什麼：** [[vogt-ai-mcq-recognition-medical-assessment-2026|Vogt 等人（2026）]] 把 30 道 AI 生成與 30 道國家執照考試選擇題放入一場以平板進行的計分考試，由 119 位五年級[[medical-education|醫學生]]作答；AI 題目由 ChatGPT-4o 與 Gemini 1.5 Pro 依課程自身素材起草，並經專家小組審核，接受其中 82%、剔除 18.2% 為不可用。學生對兩類題目的來源歸屬並無差異，題目難度、誘答項分布與感知到的課綱對齊程度在統計上無法區分——這是一項*辨識*結果，而不是品質結果，也是作者把這套工作流的效益描述為「把教育者的心力從起草移到審閱」、而非「移除心力」的原因。有一項探索性差異仍然存在：Gemini 的題目比執照考試題目更難（p = 0.028），而 ChatGPT 的題目則否（p = 0.984）。
 - **任務依賴性：** 生成的可靠性因題型而異。[[cong-confidence-asag-2026|簡答題評分]]與[[self-referential-l2-writing-llm-assessment|分析式寫作評量]]顯示，開放式回應與寫作題目比結構化題型更難可靠地生成與評分。
 - **認知品質：** [[llm-educational-question-cognitive-depth|認知深度評估]]顯示，除非明確以高層次成果為設計目標，生成的題目可能偏向低層次思考。
 
-- **題型坍縮，以人類參照來衡量：** 目前最強的證據比較的是生成題目「要求什麼」的分布，而不是它們正確與否。在 1,477 道 Illustrative Mathematics 題目與六個模型的配對生成內容中，計算題約占人類題組的 49%，卻占直接提示輸出的 81%；計算加上建構約占生成題目的 96%，而分析與連結各自都低於 1%（[[tan-llm-homogenization-teaching-2026|Tan 等人，2026]]）。兩種多樣性提示方法與以人類示範進行的後訓練，只把計算題降到 64%，並未移動代表性不足的題型：生成流程會複製其訓練資料中的眾數慣例，因此題型組成必須被指定並檢核，而不能從一個要求多樣性的提示去假定。
+- **題型坍縮，以人類參照來衡量：** 目前最強的證據比較的是生成題目「要求什麼」的分布，而不是它們正確與否。在 1,477 道 Illustrative Mathematics 題目與六個模型的配對生成內容中，計算題約占人類題組的 49%，卻占直接提示輸出的 81%；計算加上建構約占生成題目的 96%，而分析與連結各自都低於 1%（[[tan-llm-homogenization-teaching-2026|Tan 等人，2026]]）。兩種[[prompt-engineering|多樣性提示]]方法與以人類示範進行的後訓練，只把計算題降到 64%，並未移動代表性不足的題型：生成流程會複製其訓練資料中的眾數慣例，因此題型組成必須被指定並檢核，而不能從一個要求多樣性的提示去假定。
 
-- **命題[[rubrics|評分規準]]先於對齊通過。** 二十七道 GPT-4 生成的化學題目平均通過 22 項二元命題準則中的 87.71%，但只有 33.33% 減少了專門術語、48.15% 平衡了選項長度，而能力層級對齊在對照 Rasch 隱含難度時，僅達到 25.93% 的完全一致（[[rodemer-ai-generated-mcq-chemistry-assessment-2026|Rodemer 等人（2026）]]）。真正要緊的檢驗是實證難度，而不是檢核表。
+- **命題[[rubrics|評分規準]]先於對齊通過。** 二十七道 GPT-4 生成的[[chemistry-education|化學]]題目平均通過 22 項二元命題準則中的 87.71%，但只有 33.33% 減少了專門術語、48.15% 平衡了選項長度，而能力層級對齊在對照 Rasch 隱含難度時，僅達到 25.93% 的完全一致（[[rodemer-ai-generated-mcq-chemistry-assessment-2026|Rodemer 等人（2026）]]）。真正要緊的檢驗是實證難度，而不是檢核表。可由機器檢核的答案鍵則從另一側面對同樣的限制：它可能不完整。[[chen-geometry-diagram-item-models-2026|Chen 與 Stein（2026）]]以符號幾何引擎計算精確座標並檢核 15 項幾何關係，然而他們的自動檢核器讓 200 張圖中的 36 張通過，而人類評分者判為不通過，因為題目的檢核表漏掉了明確給定的角度。計算答案鍵收緊了檢核，但不會讓檢核表變得完整。
 
-- **自動標註認知層級無法移轉到生成題目。** 一個在策展題庫上訓練的布魯姆分類法分類器，在 AI 生成題目上崩潰——分布內的 macro F1 從 0.88 掉到分布外的 0.48 與 0.20——因為生成題目平均字數多得多（18.2 對 9.3），且與策展語料僅共享中位數 10.5% 的布魯姆觸發動詞，對照之下更接近的一組為 35.1%；在標註過的分布外資料上重新訓練是最大的單一增益，門檻約為 N > 1,000 個標註樣本（[[bloom-classifier-ai-assisted-questions-2026|Castanares 等人，2026]]）。
+- **自動標註認知層級無法移轉到生成題目。** 一個在策展題庫上訓練的布魯姆分類法分類器，在 AI 生成題目上崩潰。其分布內的 macro F1 從 0.88 掉到分布外的 0.48 與 0.20。生成題目平均字數多得多（18.2 對 9.3），且與策展語料僅共享中位數 10.5% 的布魯姆觸發動詞，對照之下更接近的一組為 35.1%；在標註過的分布外資料上重新訓練是最大的單一增益，門檻約為 N > 1,000 個標註樣本（[[bloom-classifier-ai-assisted-questions-2026|Castanares 等人，2026]]）。
 - Gemini-2.5-flash 為 315 道 Python 資料科學 Parsons 問題生成了 1,260 個語意誘答項，其中 750 個（59.52%）通過每一項納入檢核：剛過半數能編譯，而在能編譯者當中，有 90.78% 也改變了程式的輸出（[[zou-semantic-distractors-parsons-problems-2026|Zou，2026]]）。
 
 **先陳述推理、再寫題目，會改變題目所測量的東西。** [[pugh-cognitive-model-mcq-clinical-reasoning-2026|Pugh、Guo 與 Alves（2026）]]讓模型先起草一份鑑別診斷的認知模型、再寫題目，然後由七位盲評專家評定 50 道這類題目、50 道僅用提示生成的題目與 50 道人寫題目。混合題目在整體品質上與人類題目相當，且更常被判定為測量應用，但人類題目更常有單一的明確正確答案（0.89 對 0.81）與可信的誘答項（0.87 對 0.80）；100 道生成的題目中有 66 道通過審閱與修訂。
 
 ## 在適性與個人化學習中的角色
 
-自動出題是[[adaptive-learning|適性]]與[[personalized-learning|個人化]]學習的關鍵促成者：它產出適性家教所取用的大型題庫，並且——結合[[knowledge-tracing|知識追蹤]]或[[student-modeling|學生建模]]——能生成為個別學習者知識狀態量身調整的題目（[[kt4eqg-personalized-question-generation|KT4EQG]]）。[[taklif-ai-interest-based-personalized-assignments|以興趣為本的個人化]]顯示，自動出題也能讓題目適配學生的興趣，而不只是難度。
+自動出題是[[adaptive-learning|適性]]與[[personalized-learning|個人化]]學習的關鍵促成者：它產出適性[[intelligent-tutoring|家教]]所取用的大型題庫，並且——結合[[knowledge-tracing|知識追蹤]]或[[student-modeling|學生建模]]——能生成為個別學習者知識狀態量身調整的題目（[[kt4eqg-personalized-question-generation|KT4EQG]]）。[[taklif-ai-interest-based-personalized-assignments|以興趣為本的個人化]]顯示，自動出題也能讓題目適配學生的興趣，而不只是難度。
 
-## 對教育中 AI 的意涵
+## 對實務的意涵
 
 - **先生成，再驗證：** 永遠把生成與驗證／精修階段配對，以控制幻覺並確保相關性。
 - **依可靠性搭配題型：** 在結構化題型（選擇題、填空題、程式題）上使用自動出題，因為它最可靠；對開放式回應與寫作題目，則施以審慎的驗證。

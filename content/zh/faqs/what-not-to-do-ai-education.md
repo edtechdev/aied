@@ -1,7 +1,7 @@
 ---
 title: "教育者使用人工智能时应当避免什么？"
 created: "2026-11-10T23:05:00-05:00"
-updated: "2026-12-12T12:20:57-05:00"
+updated: "2026-12-19T13:30:44-05:00"
 type: faq
 connected_faqs: [takeaways, addressing-common-misconceptions-ai-education, should-we-use-ai-detectors, reducing-over-reliance, designing-educational-ai-software, ai-guidance-children-under-13, top-10-findings-ai-education-instructors, adopting-ai-options-and-issues]
 weight: 90
@@ -16,6 +16,10 @@ source_updated: "2026-12-11T20:45:19-05:00"
 translation_note: "本页是英文页面的机器翻译，尚未经母语者审校。"
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: translation
+    date: "2026-12-19"
+    agent: hermes-agent
   - model: deepseek/deepseek-v4.1-flash-1017
     role: translation
     date: "2026-11-11"

@@ -1,7 +1,7 @@
 ---
 title: "Campus AI Framework"
 created: "2026-09-28T04:05:42-04:00"
-updated: "2026-10-09T19:11:13-04:00"
+updated: "2026-12-19T13:30:44-05:00"
 type: resource
 summary: "面向高等教育的人工智能战略与治理运行模型：八大机构支柱、四大应用领域，以及用于遴选举措的「战略罗盘」（Strategic Compass），并附有指向其配套站点的关系图。"
 url: https://campusaiframework.com/sites
@@ -22,6 +22,10 @@ translation_of: resources/campus-ai-framework
 source_updated: "2026-09-28T04:05:42-04:00"
 translation_note: "本页是英文页面的机器翻译，尚未经母语者审校。"
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: translation
+    date: "2026-12-19"
+    agent: hermes-agent
   - model: stepfun/step-5-preview:free
     role: translation
     date: "2026-10-09"

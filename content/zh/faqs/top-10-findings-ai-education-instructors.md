@@ -1,7 +1,7 @@
 ---
 title: "在人工智能教育研究中，教师最应该了解的 10 项主要发现是什么？"
 created: "2026-09-22T19:50:31-04:00"
-updated: "2026-12-12T12:20:57-05:00"
+updated: "2026-12-19T13:30:44-05:00"
 type: faq
 connected_faqs: [takeaways, addressing-common-misconceptions-ai-education, does-ai-help-students-learn, reduce-ai-cheating, faculty-ai-competencies]
 weight: 100
@@ -14,6 +14,10 @@ source_updated: "2026-12-11T20:45:19-05:00"
 translation_note: "本页是英文页面的机器翻译，尚未经母语者审校。"
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: translation
+    date: "2026-12-19"
+    agent: hermes-agent
   - model: deepseek/deepseek-v4.1-flash-1017
     role: translation
     date: "2026-10-29"

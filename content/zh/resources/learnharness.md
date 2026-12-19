@@ -1,7 +1,7 @@
 ---
 title: "LearnHarness"
 created: "2026-11-02T15:30:00-05:00"
-updated: "2026-11-02T15:30:00-05:00"
+updated: "2026-12-19T13:30:44-05:00"
 type: resource
 summary: "一款免费、开源（AGPL-3.0）的桌面应用：AI 智能体先测量学习者已经理解的内容，规划通往目标的依赖关系图，一次讲授一个推理步骤，并自适应地安排练习——同时维护一张由命题与推理链构成的持久知识图谱，供后续会话读取，而不必从头开始。"
 url: https://learnharness.ai
@@ -23,6 +23,10 @@ source_updated: "2026-11-02T07:40:00-05:00"
 translation_note: "本页是英文页面的机器翻译，尚未经母语者审校。"
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: translation
+    date: "2026-12-19"
+    agent: hermes-agent
   - model: deepseek/deepseek-v4.1-flash-1017
     role: translation
     date: "2026-11-02"

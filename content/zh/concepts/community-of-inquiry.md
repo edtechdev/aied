@@ -1,7 +1,7 @@
 ---
 title: 探究共同体
 created: "2026-08-23T15:30:00-04:00"
-updated: "2026-12-09T17:00:00-05:00"
+updated: "2026-12-19T13:30:44-05:00"
 type: concept
 foundations: [critical-thinking]
 pedagogy: [online-teaching-and-learning, pedagogy]
@@ -10,10 +10,14 @@ level: [higher ed]
 confidence: high
 connected_faqs: [asynchronous-online-courses-ai]
 translation_of: concepts/community-of-inquiry
-source_updated: "2026-12-04T10:35:49-05:00"
+source_updated: "2026-12-15T07:57:47-05:00"
 translation_note: "本页是英文页面的机器翻译，尚未经母语者审校。"
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: translation
+    date: "2026-12-19"
+    agent: hermes-agent
   - model: stepfun/step-5-preview:free
     role: translation
     date: "2026-10-09"
@@ -40,7 +44,7 @@ connected_articles: [doo-genai-community-of-inquiry-scoping-review-2026, genai-s
 
 ## 引言
 
-探究共同体框架把一个有价值的在线学习经验描述为三种互动的临场的产物：认知临场（学习者通过持续的反思和话语建构并确认意义）、社会临场（参与者以社会和情感方式投射自身）、以及教学临场（过程的设计、促进和引导）。它根植于[[constructivist|建构主义]]和杜威传统，把探究视为社会性和迭代性的，如今充当 AI 中介课程的设计与评估透镜 —— 在那里，一个[[pedagogical-agent|教学智能体]]可能支持一种临场，却悄悄侵蚀另一种。
+探究共同体框架把一个有价值的在线学习经验描述为源于三种临场的相互作用：认知临场（[[learners|学习者]]通过持续的[[reflection|反思]]和话语建构并确认意义）、社会临场（参与者以社会和情感方式投射自身）、以及教学临场（过程的设计、促进和引导）。它根植于[[constructivist|建构主义]]和杜威传统，把探究视为社会性和迭代性的，如今充当 AI 中介课程的设计与评估透镜 —— 在那里，一个[[pedagogical-agent|教学智能体]]可能支持一种临场，却悄悄侵蚀另一种。
 
 ## 三种临场
 
@@ -64,18 +68,18 @@ CoI 起源于[[online-teaching-and-learning|在线教学与学习]]，并仍与�
 
 - **过早介入** —— 在一项在线讨论研究中，专家促进者始终比 LLM 评判者更谨慎地介入，后者过于急切地想要促进；而最好的训练分类器仍然撞上了可用数据集所施加的低天花板（[[llm-facilitation-timing-online-discussions|Tsirmpas、Korre 与 Pavlopoulos，2026]]）。因此，重新分配教学临场改变的是介入的阈值：模型会在人会选择等待的地方插话，而这正是讨论区会注意到的失败模式。
 
-一项对 21 项研究的范围综述发现，三种临场的证据并不均衡：社会临场在 13 项研究中被考察，认知临场 10 项，而教学临场只有 5 项，且每一项教学临场研究都把它与另一种临场一并考察。认知临场聚集在探索与整合，解决最少见；讨论式或任务式设计与认知临场相关，而教学智能体与具社会表现力的设计与社会临场相关（[[doo-genai-community-of-inquiry-scoping-review-2026|Doo 与 Park，2026]]）。
+一项对 21 项研究的[[meta-analysis-systematic-review|范围综述]]发现，三种临场的证据并不均衡：社会临场在 13 项研究中被考察，认知临场 10 项，而教学临场只有 5 项，且每一项教学临场研究都把它与另一种临场一并考察。认知临场聚集在探索与整合，解决最少见；讨论式或任务式设计与认知临场相关，而教学智能体与具社会表现力的设计与社会临场相关（[[doo-genai-community-of-inquiry-scoping-review-2026|Doo 与 Park，2026]]）。
 
-实证网络证据现在位于这些主张之下：在一项准实验中，63 名中国[[undergraduate-education|本科生]]（33 名有、30 名无 GPT-4o mini 聊天机器人）在 CollaboRead 上对共享阅读材料做批注，跨五个每周任务，[[network-analysis|认识网络分析]]显示，有辅助的班把社会临场绑到整合与解决，而对照班把社会临场绑到触发与探索（X 轴 U = 25.00，p = 0.01，r = 1.00；Y 轴 U = 13.00，p = 1.00，r = 0.04），且有辅助的班[[self-report-measures|自陈]]认知和情感参与更高。随后临场在条件内部而非条件之间分开：高成就组在 2319 条批注中发起了 1407 次反馈请求（60.7%），而低成就组在 2167 条中只有 737 次（34.0%），后者停留在自我指涉的循环中，且微弱地利用了脚手架（[[genai-social-annotation-epistemic-network-analysis-2026|Pan 等，2026]]）。
+实证网络证据现在位于这些主张之下：在一项准实验中，63 名中国[[undergraduate-education|本科生]]（33 名有、30 名无 GPT-4o mini 聊天机器人）在 CollaboRead 上对共享阅读材料做批注，跨五个每周任务。[[network-analysis|认识网络分析]]显示，有辅助的班把社会临场绑到整合与解决，而对照班把社会临场绑到触发与探索（X 轴 U = 25.00，p = 0.01，r = 1.00；Y 轴 U = 13.00，p = 1.00，r = 0.04），且有辅助的班[[self-report-measures|自陈]]认知和情感参与更高。随后临场在条件内部而非条件之间分开：高成就组在 2319 条批注中发起了 1407 次[[feedback|反馈]]请求（60.7%），而低成就组在 2167 条中只有 737 次（34.0%），后者停留在自我指涉的循环中，且微弱地利用了脚手架（[[genai-social-annotation-epistemic-network-analysis-2026|Pan 等，2026]]）。
 
 与其说生成式 AI 是一个工具、一个对话伙伴，或一个投机性的"第四临场"，它最好被理解为一个**认识条件** —— 一种普遍的影响，通过可见输出和不可见的训练数据、算法与平台逻辑，重新配置临场如何被践行、解释、证据化和治理。
 
 该框架自身的作者为这一条件提供了一个角色分类法：[[ai-communities-of-inquiry-2026|Stenbom 与 Garrison（2026）]]把 AI 安置为[[learning-design|学习设计]]支持、独立的学习者资源、经由[[learning-analytics|分析]]的教师支持功能、共同体成员和持续的对话伙伴，并提议共享的[[metacognition|元认知]]—— 自我和共同[[self-regulated-learning|调节]] —— 作为让学习者持续审计 AI 输出的东西。
 
-## 实践启示
+## 对实践的启示
 
 - 生成式 AI 参与与探究质量之间的关系**以人类问责为条件**，而非线性的：当问责强时，无论生成式 AI 参与高低都可有强临场；当问责弱时，两者皆可有弱临场。
-- 对探究的[[assessment|评估]]应从打磨过的最终产物转向**过程敏感的证据** —— [[prompt-engineering|提示]]与修订痕迹、披露和归属实践、核验动作和互动日志。这与本知识库朝向[[authentic-assessment|真实]]、[[process-oriented-assessment|过程显现]]评估、远离基于检测的应对的整体转向一致。
+- 对探究的[[assessment|评估]]应从打磨过的最终产物转向**过程敏感的证据** —— [[prompt-engineering|提示]]与修订痕迹、披露和归属实践、核验动作和互动日志。这与本知识库朝向[[authentic-assessment|真实]]、[[process-oriented-assessment|过程显现]]评估、远离基于[[ai-detection|检测]]的应对的整体转向一致。
 - 在教学上，学习者常需要显式训练（例如，带脚本角色和生成式 AI 决策点的[[simulation|基于模拟]]的练习）才能在生成式 AI 条件下维持真实的探究 —— 而教师应示范如何追问生成输出，这取决于建立[[ai-literacy|AI 素养]]、[[critical-thinking|批判性评价]]和校准的[[trust-calibration|信任]]。
 
 ## 常见误解

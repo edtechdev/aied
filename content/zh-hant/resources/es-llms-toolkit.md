@@ -1,7 +1,7 @@
 ---
 title: "ES-LLMs 研究工具包"
 created: "2026-12-02T21:30:00-05:00"
-updated: "2026-12-02T21:30:00-05:00"
+updated: "2026-12-19T13:30:44-05:00"
 translation_of: "resources/es-llms-toolkit"
 source_updated: "2026-12-16T14:34:11-05:00"
 translation_note: "此頁面為英文頁面的機器翻譯，尚未經母語者審閱。"
@@ -23,6 +23,10 @@ audience: [researchers, educational technology developers, instructional designe
 level: [middle school]
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: translation
+    date: "2026-12-19"
+    agent: hermes-agent
   - model: deepseek/deepseek-v4.1-flash-1017
     role: translation
     date: "2026-12-02"

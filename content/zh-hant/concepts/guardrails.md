@@ -1,12 +1,16 @@
 ---
 title: 護欄
 created: "2026-12-09T04:28:17-05:00"
-updated: "2026-12-13T23:31:28-05:00"
+updated: "2026-12-19T13:30:44-05:00"
 translation_of: "concepts/guardrails"
-source_updated: "2026-12-13T08:12:00-05:00"
+source_updated: "2026-12-16T03:20:22-05:00"
 translation_note: "此頁面為英文頁面的機器翻譯，尚未經母語者審閱。"
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: translation
+    date: "2026-12-19"
+    agent: hermes-agent
   - model: deepseek/deepseek-v4.1-flash-1017
     role: translation
     date: "2026-12-09"
@@ -31,8 +35,8 @@ connected_articles: [ai-security-literacy-k12-framework-2026, reflection-agent-f
 - 在一項現場實驗中，一個無護欄的[[intelligent-tutoring|AI 導師]]提高了練習表現，卻降低了日後無協助的考試分數，而「提示而非答案」的版本消除了這項傷害。為什麼讓學生在當下表現得更好，反而可能讓他們學得更少？
 - 如果一個 AI 導師被設計成「溫和」——從不反駁，也不給矯正性的[[feedback|回饋]]——這為什麼可能是安全問題，而不是一項功能？在教育情境中，順從的行為何時是有害的？
 - 護欄被描述為一組分層的控制，從提示、知識錨定、訓練到稽核。挑一層來想：它可能在哪裡失守，而另一層又能抓到它漏掉的什麼？
-- 護欄本身也可能帶有偏誤，拒答與軟化的答覆會依[[learner-identity|學生身分]]而形成模式。你會如何稽核一個安全過濾器，以確認它沒有在「保護」學習者的同時，安靜地複製不平等？
-- 年紀較小的學習者被描述為最沒有能力辨識操弄性或逢迎性 AI 行為的一群。這如何改變 K-12 的 AI 工具相較於大學工具，「安全」應該意味著什麼？
+- 護欄本身也可能帶有偏誤，拒答與軟化的答覆會依[[learner-identity|學生身分]]而形成模式。你會如何稽核一個安全過濾器，以確認它沒有在「保護」[[learners|學習者]]的同時，安靜地複製不平等？
+- 年紀較小的學習者被描述為最沒有能力辨識操弄性或逢迎性 AI 行為的一群。這如何改變 K-12 的 AI 工具相較於[[higher-ed|大學]]工具，「安全」應該意味著什麼？
 
 ## 引言
 
@@ -43,7 +47,7 @@ connected_articles: [ai-security-literacy-k12-framework-2026, reflection-agent-f
 - **無護欄的 AI 可能主動傷害學習，而不只是幫不上忙。** 沒有護欄，學生會把工具當成拐杖——複製答案、卸載[[cognitive-offloading|有生產力的認知工作]]，並在工具被撤走後表現下滑。護欄保住了那份[[scaffolding|有鷹架]]的努力，而正是它驅動了可持久的[[learning-gains|學習]]。
 - **傷害往往是「安靜的」。** 最具破壞性的導師失誤不是有毒的輸出，而是答對了卻侵蝕學習的導師，或是拒答得均勻卻鞏固了不平等的導師。因此護欄必須從教育面評估，而不只是評估毒性。
 - **護欄對[[k-12]]尤其關鍵。** 年紀較小的學習者最沒有能力辨識不安全、有偏誤或操弄性的 AI 行為，也最容易受到[[ai-sycophancy|逢迎]]與[[cognitive-offloading|過度依賴]]影響。
-- **風險因產品類別而異，而不只取決於設計。** 一項針對至少 1,000 個學校系統中已在使用、共 20 項面向學生的 AI 產品所做的教室田野調查發現，三款通用聊天機器人對學生思考構成最清楚的威脅，因為它們讓人容易繞過學習所需的推理與[[productive-failure|有生產力的掙扎]]；而專為教學打造的工具則產生最一致的經驗。[[instruction-partners-ai-in-action-learning-tour-2026|Instruction Partners 的「AI in Action」學習參訪（2026）]]是從觀察而非測量效果得出這個結論，但它把護欄問題的一部分定位在*採用哪一種產品*的層次上：同一組分層控制在通用[[conversational-ai|聊天機器人]]裡所需的樣貌不同，也比在面向[[teacher-role|教師]]的教學工具裡更難預測。
+- **風險因產品類別而異，而不只取決於設計。** 一項針對至少 1,000 個學校系統中已在使用、共 20 項面向學生的 AI 產品所做的教室田野調查發現，三款通用聊天機器人對學生思考構成最清楚的威脅，因為它們讓人容易繞過學習所需的推理與[[desirable-difficulties|有生產力的掙扎]]；而專為教學打造的工具則產生最一致的經驗。[[instruction-partners-ai-in-action-learning-tour-2026|Instruction Partners 的「AI in Action」學習參訪（2026）]]是從觀察而非測量效果得出這個結論，但它把護欄問題的一部分定位在*採用哪一種產品*的層次上：同一組分層控制在通用[[conversational-ai|聊天機器人]]裡所需的樣貌不同，也比在面向[[teacher-role|教師]]的教學工具裡更難預測。
 
 ## 護欄設計的層次
 
@@ -61,7 +65,7 @@ connected_articles: [ai-security-literacy-k12-framework-2026, reflection-agent-f
 
 ### 3. 模型層控制與訓練
 
-- **微調／後訓練：** [[singh-eduqwen-pedagogical-rl-2026|EduQwen]]運用強化學習，讓引導式學習優先於直接給答案；[[tact-pedagogically-adaptive-esl-tutoring|TACT]]以 GRPO 把後訓練對齊到一套導師策略分類，使模型進行鷹架，而不只是回應。這就是把安全內建到行為裡的[[llm-training-and-fine-tuning|教學式 LLM 訓練]]取徑。
+- **微調／後訓練：** [[singh-eduqwen-pedagogical-rl-2026|EduQwen]]運用[[reinforcement-learning|強化學習]]，讓引導式學習優先於直接給答案；[[tact-pedagogically-adaptive-esl-tutoring|TACT]]以 GRPO 把後訓練對齊到一套導師策略分類，使模型進行鷹架，而不只是回應。這就是把安全內建到行為裡的[[llm-training-and-fine-tuning|教學式 LLM 訓練]]取徑。
 - **遺忘學習：** [[llm-unlearning-math-privacy|數學遺忘學習]]以基於梯度的遺忘方法，從數學導師身上剝除可識別個人身分的資訊與有害內容（PII 輸出降至 0.1%，毒性率降至 0.0%），同時保住下游效用——這是模型層級的[[privacy|隱私]]與安全護欄。
 - **強化學習中的獎勵塑形：** [[pedagogical-safety-rl|強化學習中的教學安全]]把獎勵規格不良如何招致「獎勵劫持」（考試分數膨脹、[[student-engagement|投入度]]的遊戲化）形式化，並提出一個四層模型，以及透過落差稽核與策略反演來偵測。
 
@@ -74,7 +78,7 @@ connected_articles: [ai-security-literacy-k12-framework-2026, reflection-agent-f
 - **防護措施在哪裡作用，決定它能保護什麼。** 警告是在告知，系統提示指示是在形塑回覆，但只有傳輸前的轉換才改變供應商實際收到的內容：僅有指示的條件讓完全傳輸維持在 1.000，而一個本地、具狀態的規則把完全重建從 0.835 降到 0.390（[[zhang-disclosures-add-up-privacy-llm-2026|Zhang 等人，2026]]）。
 
 - **只寫可驗證的指示。** [[reflection-agent-fidelity-career-2026|Nepal 等人（2026）]]拿一個 GPT-4o 反思代理與它自己的系統提示對照稽核，發現忠實度與可查核性同步：機械性規則（回覆長度上限）被遵守，而行為性規則（「不要奉承」、「溫和地挑戰」）在它約一半的回合中被違反，且輸出裡沒有任何痕跡，行為違反又與較差的參與者結果同時出現。設計上的意涵是：用可驗證的措辭指定行為，並例行稽核對話紀錄，因為無法查核的護欄就無法依賴。
-- **在教育者無法稽核的模型外面，加一層可靠性層。** [[scaffolding-student-ai-dialogue-framework-2026|Muss、Leisten 與 Bardyn（2026）]]以外部驗證、針對性修補與安全回退把一個 LLM 包起來，並由一套發展與教學框架引導，同時保持模型無關與隱私保護。在一項與 12–16 歲學生共同創作、使用 LLM 驅動社交機器人的教室先導研究中，受引導的原型比僅用提示的基線吸引更多活動、[[student-engagement|投入]]與切題參與。架構上的要點是：安全可以附掛在系統*周圍*，而不需要取得系統內部的存取權——這正是分層護欄能在 [[k-12|K-12]] 情境中部署的原因。
+- **在教育者無法稽核的模型外面，加一層可靠性層。** [[scaffolding-student-ai-dialogue-framework-2026|Muss、Leisten 與 Bardyn（2026）]]以外部驗證、針對性修補與安全回退把一個 LLM 包起來，並由一套發展與教學框架引導，同時保持模型無關與隱私保護。在一項與 12–16 歲學生共同創作、使用 LLM 驅動[[educational-robotics|社交機器人]]的教室先導研究中，受引導的原型比僅用提示的基線吸引更多活動、[[student-engagement|投入]]與切題參與。架構上的要點是：安全可以附掛在系統*周圍*，而不需要取得系統內部的存取權——這正是分層護欄能在 [[k-12|K-12]] 情境中部署的原因。
 
 ### 5. 稽核護欄的公平性
 
@@ -100,7 +104,7 @@ connected_articles: [ai-security-literacy-k12-framework-2026, reflection-agent-f
 4. **偏好對齊而非拒答。** 在訓練中獎勵引導與鷹架，而不是依賴脆弱的拒答規則。
 5. **要求人的監督。** 部署前由教師在迴路中做品質保證，並持續稽核差別待遇。
 
-- **以內嵌規則為程序性輔導加上護欄。** [[rule-integrated-llm-tutoring-primary-math-2026|Looi、Liu 與 Sun（2026）]]把這些原則落實為一套具體、可稽核的[[llm|LLM]] 數學導師護欄：一道**數值正確性閘門**，搭配不確定性護欄，使導師從未做出沒有依據的知識論承諾；**輸出限制**，為管理認知負荷而強制簡潔與微步驟推進；一道**防劇透界線**，把邏輯優先的原則制度化，將運算的能動性交還給學生；以及一道**道別閘門**，把真誠完成與過早結束之間的區別編碼進去。這些規則被統整為可重製的提示架構規則，並在一項 40 位學生的教室先導研究中驗證——這是把[[pedagogical-safety|安全]]原則轉譯為可稽核、可複製之護欄的範例。
+- **以內嵌規則為程序性輔導加上護欄。** [[rule-integrated-llm-tutoring-primary-math-2026|Looi、Liu 與 Sun（2026）]]把這些原則落實為一套具體、可稽核的[[llm|LLM]] 數學導師護欄。一道**數值正確性閘門**，搭配不確定性護欄，使導師從未做出沒有依據的知識論承諾；**輸出限制**，為管理認知負荷而強制簡潔與微步驟推進；一道**防劇透界線**，把邏輯優先的原則制度化，將運算的能動性交還給學生；以及一道**道別閘門**，把真誠完成與過早結束之間的區別編碼進去。這些規則被統整為可重製的提示架構規則，並在一項 40 位學生的教室先導研究中驗證——這是把[[pedagogical-safety|安全]]原則轉譯為可稽核、可複製之護欄的範例。
 
 ## 對實務的意涵
 

@@ -1,7 +1,7 @@
 ---
 title: "在人工智慧世界中設計大學評量"
 created: "2026-12-02T21:30:00-05:00"
-updated: "2026-12-02T21:30:00-05:00"
+updated: "2026-12-19T13:30:44-05:00"
 type: resource
 summary: "一本開放取用的編選論文集，共十八章，探討生成式 AI 之後如何重新設計大學評量，依概念基礎、實證洞見與可能未來三部分編排。"
 url: https://www.taylorfrancis.com/books/oa-edit/10.4324/9781003780700/designing-university-assessment-world-artificial-intelligence-thomas-corbin-juuso-henrik-nieminen-joanna-tai-jack-walton-margaret-bearman
@@ -21,6 +21,10 @@ source_updated: "2026-11-24T18:00:00-05:00"
 translation_note: "此頁面為英文頁面的機器翻譯，尚未經母語者審閱。"
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: translation
+    date: "2026-12-19"
+    agent: hermes-agent
   - model: deepseek/deepseek-v4.1-flash-1017
     role: translation
     date: "2026-12-02"

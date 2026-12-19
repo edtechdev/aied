@@ -17,12 +17,16 @@ level: [higher ed]
 audience: [instructors, curriculum designers, faculty developers, assessment professionals, administrators]
 connected_resources: [integrating-generative-ai-in-psychology-courses]
 connected_concepts: [assessment-validity, authentic-assessment, rubrics, evaluative-judgment, academic-integrity, human-ai-collaboration, ai-literacy, feedback-literacy, generative-ai, learning-analytics, curriculum-design, equity-in-ai-education, metacognition, trust]
-updated: "2026-11-24T18:00:10-05:00"
+updated: "2026-12-19T13:30:44-05:00"
 translation_of: "resources/designing-university-assessment-ai-2027"
 source_updated: "2026-11-24T18:00:00-05:00"
 translation_note: "本页是英文页面的机器翻译，尚未经母语者审校。"
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: translation
+    date: "2026-12-19"
+    agent: hermes-agent
   - model: deepseek/deepseek-v4.1-flash-1017
     role: translation
     date: "2026-11-24"

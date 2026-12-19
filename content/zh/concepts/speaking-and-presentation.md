@@ -1,7 +1,7 @@
 ---
 title: 演讲与演示
 created: "2026-12-12T12:25:00-05:00"
-updated: "2026-12-12T12:25:00-05:00"
+updated: "2026-12-19T13:30:44-05:00"
 type: concept
 foundations: [ai-literacy]
 pedagogy: [scaffolding]
@@ -13,10 +13,14 @@ connected_concepts: [oral-assessment, speech-and-voice-technologies, language-le
 connected_articles: [automated-presentation-coaching, aissa-slides-analysis, multimodal-affective-its-presentation, kuhail-great-debaters-ai-facilitators-2026, petricini-ai-literacy-communication-equity-2026, ai-speaking-practice-communicative-readiness-2026, zou-continuance-intention-speaking-practice-ai-2026, sutama-chatgpt-eportfolio-speaking-2026, ai-supported-oral-assessment-tvet-2026]
 confidence: medium
 contributors: [editor]
-source_updated: "2026-12-12T04:07:28-05:00"
+source_updated: "2026-12-15T07:57:47-05:00"
 translation_of: "concepts/speaking-and-presentation"
 translation_note: "本页是英文页面的机器翻译，尚未经母语者审校。"
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: translation
+    date: "2026-12-19"
+    agent: hermes-agent
   - model: deepseek/deepseek-v4.1-flash-1017
     role: translation
     date: "2026-12-12"
@@ -31,7 +35,7 @@ ai_assist:
 
 - 当学生与一位 AI 听众排练一次演讲，究竟有什么迁移到了那间屋子里？
 - 一门课该给幻灯片、给现场表达，还是给论证打分 —— 其中哪些是模型能判断的？
-- 如果一位 AI 主持人能胜任地主持课堂辩论，教师的角色变成了什么？
+- 如果一位 AI 主持人能胜任地主持课堂辩论，[[teacher-role|教师]]的角色变成了什么？
 - 对演讲的焦虑降低，意味着更多开口，还是只是更舒适的回避？
 - 如果你课程中的排练伙伴承担了“注意”的工作，学生会失去哪些演讲技能？
 
@@ -49,15 +53,15 @@ AI 以三种不同角色进入这一空间，把它们混为一谈是混乱的�
 
 **练习系统留住的是最需要它的学生。** [[zou-continuance-intention-speaking-practice-ai-2026|Zou 与同事（2026）]] 调查了 245 名在英国的中国留学生，并访谈了其中 16 位。满意度与 [[technology-acceptance-model|所感知的有用性]] 如预期预测了持续使用。三种文化适应压力源也是如此 —— 学业压力、语言不足与社会孤立 —— 这才是对教学要紧的发现：留存追踪的是未被满足的需要，因此一款流行的口语应用并不是它有效的证据。
 
-**AI 教练能给现场表达打分，而评分是其中较强的部分。** 一项对[[automated-presentation-coaching|自动化演示辅导]]的综述沿五个维度组织这一领域：音段发音、词汇重音、超音段韵律、节奏，以及内容忠实度。它发现前四项服务良好，后两项薄弱，节奏与内容反馈是长期缺口。[[multimodal-affective-its-presentation|Suen 与 Hung（2026）]] 在表达上走得最远，用一份七维度的行为锚定量表，从面部、声音、文本与眼动信号给镜头前的演示打分。在 204 名成人学习者、30 天的研究中，他们报告七个维度上的效应为 0.39 到 0.90 个标准差，是这一文献中较强的结果之一。
+**AI 教练能给现场表达打分，而评分是其中较强的部分。** 一项对[[automated-presentation-coaching|自动化演示辅导]]的综述沿五个维度组织这一领域：音段发音、词汇重音、超音段韵律、节奏，以及内容忠实度。它发现前四项服务良好，后两项薄弱，节奏与内容[[feedback|反馈]]是长期缺口。[[multimodal-affective-its-presentation|Suen 与 Hung（2026）]] 在表达上走得最远，用一份七维度的行为锚定量表，从面部、声音、文本与眼动信号给镜头前的演示打分。在 204 名[[adult-learning|成人学习者]]、30 天的研究中，他们报告七个维度上的效应为 0.39 到 0.90 个标准差，是这一文献中较强的结果之一。
 
-**语言课堂承载了大部分练习证据。** [[sutama-chatgpt-eportfolio-speaking-2026|Sutama 与同事（2026）]] 为 60 名第一学期的职业英语学生把 ChatGPT 与电子[[eportfolio|档案袋评估]]配对，同时测量口语表现与 [[feedback-literacy]]，这正是辅导文献认为缺失的组合：一个分数，加上据此行动的能力。[[ai-supported-oral-assessment-tvet-2026|AkoVoice]] 在一所技术学院采取了相反的设计立场，让模型在四个汽车班与一个工程班中充当证据呈现者，而非裁判。
+**语言课堂承载了大部分练习证据。** [[sutama-chatgpt-eportfolio-speaking-2026|Sutama 与同事（2026）]] 为 60 名第一学期的职业英语学生把 [[generative-ai|ChatGPT]] 与电子[[eportfolio|档案袋评估]]配对，同时测量口语表现与 [[feedback-literacy]]，这正是辅导文献认为缺失的组合：一个分数，加上据此行动的能力。[[ai-supported-oral-assessment-tvet-2026|AkoVoice]] 在一所技术[[higher-ed|学院]]采取了相反的设计立场，让模型在四个汽车班与一个工程班中充当证据呈现者，而非裁判。
 
 **幻灯片是演示中模型已经读得很好的那一部分。** [[aissa-slides-analysis|AISSA]] 把模型用于检查演示文稿的结构与量规对齐，以任何教师都无法匹敌的规模返回仪表板反馈。目标是真实的：幻灯片设计是演示反馈最常被跳过的地方，也是演讲中模型不必听任何东西就能评估的那一部分。
 
 **AI 主持人被接受，而接受并不是标准。** [[kuhail-great-debaters-ai-facilitators-2026|Kuhail 与同事（2026）]] 在四种主持人条件下开展了 32 场辩论，人与机器人各在两种顺序中出现，参与者为 32 名 STEM 学生。学生在有效性、愉悦度、满意度、所感知的效用或使用意向上，对 AI 主持的评价与[[human-in-the-loop-ai|人类主持]]没有差别。差别在复用的路径：在 AI 主持下，所感知的效用驱动意向，而在人类主持下，满意度更重要。一个关于偏好的零结果，是关于容忍度的发现，而不是关于学习的发现。
 
-**一门演讲课可以教 AI 素养而不取代演讲。** [[petricini-ai-literacy-communication-equity-2026|Petricini 与 Cruz（2026）]] 在 CAS 100A“有效演讲”一个异步教学班的第 2 至第 11 周嵌入了十项低风险活动，四个教学班 200 名学生中有 133 份可用回应。对课程的兴趣上升，对学习 AI 的重视保持在较高水平，而[[anxiety-and-stress|使用 AI 的焦虑]]下降。所感知的能力也下降了，作者把这读作有产出的重新校准，而非损失。
+**一门演讲课可以教 AI 素养而不取代演讲。** [[petricini-ai-literacy-communication-equity-2026|Petricini 与 Cruz（2026）]] 在 CAS 100A“有效演讲”一个异步教学班的第 2 至第 11 周嵌入了十项低风险活动，四个教学班 200 名学生中有 133 份可用回应。对课程的兴趣上升，对[[ai-literacy|学习 AI]]的重视保持在较高水平，而[[anxiety-and-stress|使用 AI 的焦虑]]下降。所感知的能力也下降了，作者把这读作有产出的重新校准，而非损失。
 
 ## 为什么口头渠道需要另一种反馈
 
@@ -71,7 +75,7 @@ AI 以三种不同角色进入这一空间，把它们混为一谈是混乱的�
 
 ## 证据薄弱之处
 
-这里几乎没有研究观察真实的听众。排练研究测量意向与自陈；辅导研究测量被打分的录音，而不是之后在某间屋子里的表现；主持研究测量对一次会话的评分。口语是唯一一种沟通技能，其真正要紧的结果 —— 一个人在众人面前表现如何 —— 采集起来十分昂贵，而这一领域大体上没有付出这份成本。
+这里几乎没有研究观察真实的听众。排练研究测量意向与[[self-report-measures|自陈]]；辅导研究测量被打分的录音，而不是之后在某间屋子里的表现；主持研究测量对一次会话的评分。口语是唯一一种沟通技能，其真正要紧的结果 —— 一个人在众人面前表现如何 —— 采集起来十分昂贵，而这一领域大体上没有付出这份成本。
 
 课堂证据在迁移上也很薄。一门演讲课、一位教师、四个教学班。演示辅导综述发现内容层面的反馈在整个领域中都很罕见。这里也没有任何研究追踪一名学生从受辅导的排练，进入一次计分的演示，再进入一个职业环境。
 
@@ -79,7 +83,7 @@ AI 以三种不同角色进入这一空间，把它们混为一谈是混乱的�
 
 - **演讲教师。** 在录音之前先教量规。理解一个分数命名的是哪个维度的学生，才能对反馈采取行动；其余的人会把一个数字读成判决。
 - **学科教师。** 在你的演示量规中明确写出内容忠实度。这是当前没有工具能评好的维度，也是你的课程真正关于的那个维度。
-- **课程设计者。** 把 AI 听众用于提高练习频率，而不是用于判断。证据支持的是排练量；一次演讲是否奏效的评估仍属于人。
+- **课程设计者。** 把 AI 听众用于提高练习频率，而不是用于判断。证据支持的是排练量；一次演讲是否奏效的[[assessment|评估]]仍属于人。
 - **项目负责人。** 检查你的口语要求是否只在期末被评估一次。辅导证据提示，价值来自带命名反馈的反复练习，而一次计分的演示无法提供这一点。
 
 ## 常见误解

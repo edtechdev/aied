@@ -1,7 +1,7 @@
 ---
 title: "我怎样才能减少课程中的人工智能作弊？"
 created: "2026-09-22T19:51:00-04:00"
-updated: "2026-11-29T11:25:55-05:00"
+updated: "2026-12-19T13:30:44-05:00"
 type: faq
 weight: 88
 audience: [instructors, assessment designers]
@@ -15,6 +15,10 @@ translation_of: faqs/reduce-ai-cheating
 translation_note: "本页是英文页面的机器翻译，尚未经母语者审校。"
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: translation
+    date: "2026-12-19"
+    agent: hermes-agent
   - model: deepseek/deepseek-v4.1-flash-1017
     role: translation
     date: "2026-11-29"

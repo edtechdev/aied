@@ -1,7 +1,7 @@
 ---
 title: "Meet2Learn"
 created: "2026-12-13T15:00:00-05:00"
-updated: "2026-12-13T15:00:00-05:00"
+updated: "2026-12-19T13:30:44-05:00"
 type: resource
 summary: "一份免費、淺白的 AI 教育研究文摘——涵蓋 11 個主題的 2,618 篇摘要——每頁都有來源區塊和概念層次的綜合檢視，還包括本知識庫未收錄的較早與被付費牆阻擋的研究。"
 url: https://meet2learn.com/
@@ -19,6 +19,10 @@ translation_note: "此頁面為英文頁面的機器翻譯，尚未經母語者�
 source_updated: "2026-12-16T14:34:11-05:00"
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: translation
+    date: "2026-12-19"
+    agent: hermes-agent
   - model: deepseek/deepseek-v4.1-flash-1017
     role: translation
     date: "2026-12-13"

@@ -1,7 +1,7 @@
 ---
 title: 教育中的 AI 哲学
 created: "2026-08-16T09:22:41-04:00"
-updated: "2026-12-09T17:00:00-05:00"
+updated: "2026-12-19T13:30:44-05:00"
 connected_podcasts: [learnification-trap]
 connected_videos: [critiques-of-ai-in-education]
 type: concept
@@ -10,10 +10,14 @@ pedagogy: [learning-theories]
 ethics: [ethics]
 confidence: high
 translation_of: concepts/philosophy-of-ai-in-education
-source_updated: "2026-12-02T10:20:00-05:00"
+source_updated: "2026-12-16T03:20:22-05:00"
 translation_note: "本页是英文页面的机器翻译，尚未经母语者审校。"
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: translation
+    date: "2026-12-19"
+    agent: hermes-agent
   - model: stepfun/step-5-preview:free
     role: translation
     date: "2026-10-09"
@@ -32,7 +36,7 @@ connected_articles: [genai-chinese-higher-education-integrity-2026, ensemble-cog
 
 *本页是英文页面的机器翻译，尚未经母语者审校。*
 
-> **教育中的 AI 哲学** — 教育哲学的一个分支，考察 AI 在[[teacher-role|教学]]与学习中提出的根本概念问题：当机器参与其中，知识与思维的本性是什么？当认知分布在人类系统与人工系统之上，学习者是什么？哪些形式的[[agency|学习者自主性]]、责任与人格适用于 AI，而在 AI 中介的世界里教育欠学习者什么？它与本知识库的[[learning-theories|学习理论]]页面不同（但相关），后者编目的是*学习如何发生*的理论；教育中的 AI 哲学追问的是在 AI 中介条件下*学习、心智与学习者根本是什么*的更深问题。
+> **教育中的 AI 哲学** — 教育哲学的一个分支，考察 AI 在[[teacher-role|教学]]与学习中提出的根本概念问题：当机器参与其中，知识与思维的本性是什么？当认知分布在人类系统与人工系统之上，学习者是什么？哪些形式的[[agency|学习者自主性]]、责任与人格适用于 AI，而在 AI 中介的世界里教育欠[[learners|学习者]]什么？它与本知识库的[[learning-theories|学习理论]]页面不同（但相关），后者编目的是*学习如何发生*的理论；教育中的 AI 哲学追问的是在 AI 中介条件下*学习、心智与学习者根本是什么*的更深问题。
 
 ## 值得思考的问题
 
@@ -45,7 +49,7 @@ connected_articles: [genai-chinese-higher-education-integrity-2026, ensemble-cog
 
 ## 引言
 
-这是[[ai-education|教育中的 AI]]之哲学与理论基础的概念页面。[[learning-theories|学习理论]]记录的是经验性和面向设计的理论（[[behaviorism|行为主义]]、[[constructivist|建构主义]]、[[cognitive-offloading|认知负荷]]、[[self-regulated-learning|自我调节学习]]等），而哲学这一支则介入这些理论所预设的本体论、认识论和伦理问题。两者紧密相连：哲学立场塑造哪些学习理论看似合理、哪些教育目标值得追求。那项工作中的规范一支——关于 AI 教育正在把教育变成什么的论证——汇集于[[critiques-of-ai-in-education|对教育中 AI 的批判]]。
+这是[[ai-education|教育中的 AI]]之哲学与理论基础的概念页面。[[learning-theories|学习理论]]记录的是经验性和面向设计的理论（[[behaviorism|行为主义]]、[[constructivist|建构主义]]、[[cognitive-load-theory|认知负荷]]、[[self-regulated-learning|自我调节学习]]等），而哲学这一支则介入这些理论所预设的本体论、认识论和伦理问题。两者紧密相连：哲学立场塑造哪些学习理论看似合理、哪些教育目标值得追求。那项工作中的规范一支——关于 AI 教育正在把教育变成什么的论证——汇集于[[critiques-of-ai-in-education|对教育中 AI 的批判]]。
 
 ## 关键哲学问题
 
@@ -81,7 +85,7 @@ connected_articles: [genai-chinese-higher-education-integrity-2026, ensemble-cog
 
 **对教师**
 
-- 在采用一个工具之前，先决定你愿意把什么算作学生自己的成就。如果一个由系统产出的光鲜提交就能满足你的评估，你已经回答了"什么都没有"，而事后修改[[rubrics|量规]]也追不回这个问题。
+- 在采用一个工具之前，先决定你愿意把什么算作学生自己的[[learning-gains|成就]]。如果一个由系统产出的光鲜提交就能满足你的评估，你已经回答了"什么都没有"，而事后修改[[rubrics|量规]]也追不回这个问题。
 - 设计任务时认真对待预阻论证：如果提供现成工作的 GenAI 是预阻思维而不仅是外包思维，那么"负责任地使用"就不是充分的保障，因为周围的场域奖励产出。要设计那种在工具可用之前就产出思维证据的任务。
 - 追问你的课程编码了谁的学习观。不加批判地采用一个框架，就输入了它关于学习者是什么的假设，而那些假设是可争议的。
 

@@ -1,7 +1,7 @@
 ---
 title: "在心理學課程中整合生成式 AI"
 created: "2026-12-02T21:30:00-05:00"
-updated: "2026-12-02T21:30:00-05:00"
+updated: "2026-12-19T13:30:44-05:00"
 translation_of: "resources/integrating-generative-ai-in-psychology-courses"
 source_updated: "2026-11-17T13:30:00-05:00"
 translation_note: "此頁面為英文頁面的機器翻譯，尚未經母語者審閱。"
@@ -18,6 +18,10 @@ audience: [instructors, curriculum designers]
 level: [higher ed]
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: translation
+    date: "2026-12-19"
+    agent: hermes-agent
   - model: deepseek/deepseek-v4.1-flash-1017
     role: translation
     date: "2026-12-02"

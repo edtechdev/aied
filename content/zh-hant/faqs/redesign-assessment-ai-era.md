@@ -1,20 +1,24 @@
 ---
 title: "我該怎麼重新設計評量，讓分數仍然能對學生會什麼、能做什麼給出站得住腳的說明？"
 created: "2026-12-02T21:30:00-05:00"
-updated: "2026-12-16T21:11:41-05:00"
+updated: "2026-12-19T13:30:44-05:00"
 translation_of: "faqs/redesign-assessment-ai-era"
-source_updated: "2026-12-16T11:29:00-05:00"
+source_updated: "2026-12-19T10:51:21-05:00"
 translation_note: "此頁面為英文頁面的機器翻譯，尚未經母語者審閱。"
 type: faq
 connected_faqs: [should-we-use-ai-detectors, reduce-ai-cheating, writing-instruction-ai-best-practices, course-ai-policy]
 connected_resources: [georgia-tech-academic-ai-playbook]
-connected_podcasts: [photo-at-the-finish-line]
+connected_podcasts: [photo-at-the-finish-line, the-async-vacuum]
 connected_videos: [authentic-assessment-ai]
 weight: 84
 audience: [instructors, assessment designers]
 assessment: [assessment, assessment-validity, authentic-assessment, academic-integrity]
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: translation
+    date: "2026-12-19"
+    agent: hermes-agent
   - model: deepseek/deepseek-v4.1-flash-1017
     role: translation
     date: "2026-12-02"

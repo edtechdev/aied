@@ -1,7 +1,7 @@
 ---
 title: 幸福感（Well-Being）
 created: "2026-08-13T18:30:57-04:00"
-updated: "2026-12-13T02:08:57-05:00"
+updated: "2026-12-19T13:30:44-05:00"
 type: concept
 foundations: [ai-literacy]
 pedagogy: [motivation, social-emotional-learning]
@@ -11,10 +11,14 @@ level: [higher ed]
 confidence: high
 connected_faqs: [how-ai-impacts-students, ai-anxiety-wellbeing]
 translation_of: concepts/well-being
-source_updated: "2026-12-12T17:12:00-05:00"
+source_updated: "2026-12-15T17:05:00-05:00"
 translation_note: "本页是英文页面的机器翻译，尚未经母语者审校。"
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: translation
+    date: "2026-12-19"
+    agent: hermes-agent
   - model: deepseek/deepseek-v4.1-flash-1017
     role: translation
     date: "2026-11-29"
@@ -33,7 +37,7 @@ connected_articles: [kayali-ai-literacy-tpack-wellbeing-2026, ai-chatbots-emotio
 
 *本页是英文页面的机器翻译，尚未经母语者审校。*
 
-> **幸福感（well-being）** — 心理、身体和社会层面都健康的积极状态，涵盖情感、心理和社会维度。在 AI 教育中，幸福感已成为核心关切，因为[[generative-ai|生成式 AI]]快速融入学习环境可能影响学生和教师的心理健康、动机、归属感、焦虑感和能动感——由此引出 AI 究竟是支持还是损害学习者幸福感的疑问。
+> **幸福感（well-being）** — 心理、身体和社会层面都健康的积极状态，涵盖情感、心理和社会维度。在 AI 教育中，幸福感已成为核心关切，因为[[generative-ai|生成式 AI]]快速融入学习环境可能影响学生和教师的心理健康、动机、归属感、焦虑感和能动感——由此引出 AI 究竟是支持还是损害[[learners|学习者]]幸福感的疑问。
 
 ## 值得思考的问题
 
@@ -52,13 +56,13 @@ connected_articles: [kayali-ai-literacy-tpack-wellbeing-2026, ai-chatbots-emotio
 
 - **[[ai-literacy|AI 素养]]与社会情感学习：** [[sec-ai-literacy-narrative-review-2026|把 SEC 整合进 AI 素养的研究]]主张，培养教育者和学生的情商与幸福感，对在 AI[[sociocultural-learning|中介的学习]]环境中前行至关重要，连接到[[social-emotional-learning|社会情感学习]]和 AI 的情感维度。
 - **多数用户报告没有影响，伤害集中于少数人。** 一项审视 AI 对人的影响的八个问题的综述发现，没有证据表明心理健康存在普遍损害，同时记录了过度使用、对陪伴类应用的情感依赖，以及易受伤害用户中与 AI 相关的精神病性案例（[[summerfield-empirical-evidence-eight-ways-ai-impacting-2026|Summerfield 等，2026]]）。它的立场是：AI 应当对所有用户安全，而不是对平均用户安全。
-- **AI 焦虑与学生体验：** 关于学生与 AI 互动的研究（如[[students-engagement-with-generative-ai-in-academic-learning-a-self-determination|基于 SDT 的研究]]）发现，AI 使用与焦虑、信任和信心交织，学生的幸福感受关于学术诚信、[[creativity|创造力]]和[[cognitive-offloading|过度依赖]]的担忧影响。
+- **AI 焦虑与学生体验：** 关于学生与 AI 互动的研究（如[[students-engagement-with-generative-ai-in-academic-learning-a-self-determination|基于 SDT 的研究]]）发现，AI 使用与焦虑、[[trust|信任]]和信心交织，学生的幸福感受关于学术诚信、[[creativity|创造力]]和[[cognitive-offloading|过度依赖]]的担忧影响。
 - **焦虑的降低并非一致有益。** 在一项对 35 名大学预科学生的被试内平衡设计中，一个 LLM 增强的对话智能体在[[oral-assessment|口头评估]]中降低了[[self-report-measures|自报]]焦虑（平静感 6.50 对 5.86，p = .028），但作者提醒，中度焦虑可能有促进作用，且未记录任何成绩分数（[[aivaluate-anxiety-assessment-2026|Yusuf、Money 与 Daylamani-Zad（2026）]]）。
 - **考试焦虑被重新分配，而非被消除。** [[mulvenon-test-anxiety-ai-accountability-2026|Mulvenon (2026)]] 主张，随着 [[assessment|评估]] 从偶发性的高风险考试转向持续的、数据驱动的评估，算法问责增加了一套新的压力系统，其机制，即即时性、可见性与数据永久性，把急性考试压力转化为弥漫的、持续的表现警觉，而后者很少被报告。
 - **高认可可以与压力并存，而 AI 任务压力会削弱收益。** 在 551 名大一学生中，82.76% 认可数字与智能内容的整合，而 69.51% 报告[[anxiety-and-stress|焦虑]]或紧张，且随着 AI 任务压力上升，AI 熟练度—适应度斜率从 0.42 降到 0.20（[[ai-enabled-course-development-first-year-adjustment-2026|Zhang 与 Yin（2026）]]）。
 - **感知到的 AI 能力可通过目标进展提升心理健康。** [[perceived-ai-intelligence-medical-students-mental-health-2026|Chen 等（2026）]]发现，从感知到的助手智能到心理健康的序列路径显著（B = 0.098），且在[[ai-literacy|AI 素养]]高时（0.124）强于低时（0.072），尽管所有结果都是在一次简短任务后立即测量的。
-- **情感支持的辅导并不自动对幸福感更好。** 加到代数导师上的 LLM 正念层在两个条件下都降低了数学状态焦虑，但不比纯认知的提示和反馈更有效，尽管学生把正念智能体评价为更有支持性——这是对"把感知到的关怀当作幸福感结果"的告诫（[[mindful-llm-math-tutoring-2026|Rief 等，2026]]）。
-- **AI 焦虑、适应与依赖作为幸福感信号：** [[zhang-ai-anxiety-academic-motivation-emotion-2026|Zhang 等（2026）]]发现，在一个大样本中国样本中，AI 焦虑部分通过[[metacognition|情绪调节]]的减弱而与学业动机负相关（受性别调节）；[[wu-psychological-adaptation-ai-japanese-learning-2026|Wu（2026）]]表明，[[language-learning|日语]]学习者可分为适应不良、中等和积极的心理适应画像，由技术压力和韧性驱动，且在一个学期内向更好适应转变；[[yan-conversational-ai-engagement-dependence-synthesis-2026|Yan（2026）]]告诫，[[conversational-ai|对话式人工智能]]参与的横截面相关（孤独、焦虑、低幸福感）不应被读作后果，且支持性与有害性体验并存。
+- **情感支持的辅导并不自动对幸福感更好。** 加到代数导师上的 LLM 正念层在两个条件下都降低了数学状态焦虑，但不比纯认知的提示和[[feedback|反馈]]更有效，尽管学生把正念智能体评价为更有支持性——这是对"把感知到的关怀当作幸福感结果"的告诫（[[mindful-llm-math-tutoring-2026|Rief 等，2026]]）。
+- **AI 焦虑、适应与依赖作为幸福感信号：** [[zhang-ai-anxiety-academic-motivation-emotion-2026|Zhang 等（2026）]]发现，在一个大样本中国样本中，AI 焦虑部分通过[[metacognition|情绪调节]]的减弱而与学业动机负相关（受性别调节）。[[wu-psychological-adaptation-ai-japanese-learning-2026|Wu（2026）]]表明，[[language-learning|日语]]学习者可分为适应不良、中等和积极的心理适应画像，由技术压力和韧性驱动，且在一个学期内向更好适应转变。[[yan-conversational-ai-engagement-dependence-synthesis-2026|Yan（2026）]]告诫，[[conversational-ai|对话式人工智能]]参与的横截面相关（孤独、焦虑、低幸福感）不应被读作后果，且支持性与有害性体验并存。
 
 **一项为期四周的[[rct|随机试验]]发现，设计选择没有推动幸福感，而时间推动了。** [[fang-chatbot-psychosocial-extended-use-2025|Fang 等（2025）]]把 981 名成年人分配到界面（文本、中性语音、有吸引力的语音）与话题（开放式、非个人、个人）的九种组合之一，进行为期 28 天的 GPT-4o 使用。两种操纵都没有显著改变孤独感、现实社交、情感依赖或问题性使用，这是迄今对 Yan 所告诫的那些相关关系最强的实验检验。自愿的每日使用时长确实在有害方向上预测了全部四项结果，而信任该机器人或把它视作朋友的使用者最为依赖；由于时长并非随机分配，因果方向仍然开放。
 
@@ -79,7 +83,7 @@ connected_articles: [kayali-ai-literacy-tpack-wellbeing-2026, ai-chatbots-emotio
 
 一项青少年心理健康综述为这幅图景补上了设计的一侧。一项 PRISMA 综述梳理了马来西亚面向青少年与青年、由 AI 驱动的数字心理健康干预的 57 项研究，报告称，在一项研究中接受度在使用后从 8.3% 升至 36.8%，在另一项研究中则从 53.19 降至 44.62。它把这一分歧解读为：决定接受度的是交互设计，而非接触本身；其余部分则围绕参与、治疗联盟、有效性与伦理加以组织（Mohd Shah 与 Mohd Zaharim，2026，[*AI-enabled digital mental health interventions for youth: A systematic review of AI readiness, user engagement, and wellbeing*](https://doi.org/10.1016/j.chbah.2026.100403)）。在用它来论证一项校园服务之前，有两点告诫。该综述没有考察任何教育情境，也没有考察任何学习结果，因此它谈的是学生主动寻求的支持，而非教学；其六条目评价工具把全部 57 项纳入研究都评为 100%，因此它无法区分更强的证据与更弱的证据。
 
-一项对高等教育中对话式 AI 的 28 项研究的范围综述发现，数字幸福感很少被视为明确的设计目标，多数研究转而评估学习表现、可用性、满意度或技术接受度。这正是证据留下的评估缺口，而该综述的第四项原则——负责任的 AI 使用与数字幸福感——之所以存在，只是因为所综述的设计没有提供它（[[akhtar-compassionate-conversational-ai-sdt-2026|Akhtar，2026]]）。
+一项对高等教育中对话式 AI 的 28 项研究的范围综述发现，数字幸福感很少被视为明确的设计目标，多数研究转而评估学习表现、[[usability-research|可用性]]、满意度或[[technology-acceptance-model|技术接受度]]。这正是证据留下的评估缺口，而该综述的第四项原则——负责任的 AI 使用与数字幸福感——之所以存在，只是因为所综述的设计没有提供它（[[akhtar-compassionate-conversational-ai-sdt-2026|Akhtar，2026]]）。
 
 **行政人员的职业幸福感。** [[zeng-ai-adoption-wellbeing-higher-ed-management-2026|Zeng 与 Kasim（2026）]]调查了 320 名广州高校管理人员，并借助工作要求—资源框架对 AI 采用建模：采用与职业幸福感没有直接的关联，但提高了技术压力，而技术压力降低了幸福感；感知到的组织支持则缓冲了这条压力路径。采用强度不能代表更好的职业结果，因此大学在部署的同时应追踪技术压力与支持。
 
@@ -93,17 +97,29 @@ AI 使用与幸福感的关系可能并非单调。[[yang-ai-empowerment-paradox
 
 GenAI 支持还是损害幸福感，或许无法在单次行为层面回答。在五个友谊三人组中，学生按利害与任务划界，把拆解任务说明视为准备、把起草作文视为替代；对同一个要求讲解的请求，当学生接着独自解下一道题时，作者将其读作增强，而当他们等着模型给出结果时，则读作替代。这些叙述按 Flourishing Scale 的八个要素编码，但未计算任何分数，因此这是关于[[self-efficacy|能力]]与[[deskilling|萎缩]]的证词，而非幸福感结果。它补充的一点是：使用频率无法区分两者（[[beckingham-techno-wellbeing-student-experiences-generative-ai-2026|Beckingham 等，2026]]）。
 
-**社会情感证据基础并没有说明该由谁行动。** 一项针对 AI 与[[social-emotional-learning|社会情感学习]]交叉领域 65 项研究的[[meta-analysis-systematic-review|系统综述]]发现，近四分之三的研究没有提及政策意涵，而少数提及的研究在隐私、[[teacher-education|教师培训]]或资源分配上也几乎没有给出针对具体行动者的指引（[[policy-deficit-ai-sel-2026|Tran、Liu 与 Nguyen（2026）]]）。因此，作为设计考量的幸福感拥有关于效应的证据，却几乎没有任何关于责任的证据，这把“该由谁为它设计”的问题留给了机构，而不是文献。
+**社会情感证据基础并没有说明该由谁行动。** 一项针对 AI 与[[social-emotional-learning|社会情感学习]]交叉领域 65 项研究的[[meta-analysis-systematic-review|系统综述]]发现，近四分之三的研究没有提及政策意涵，而少数提及的研究在[[privacy|隐私]]、[[teacher-education|教师培训]]或资源分配上也几乎没有给出针对具体行动者的指引（[[policy-deficit-ai-sel-2026|Tran、Liu 与 Nguyen（2026）]]）。因此，作为设计考量的幸福感拥有关于效应的证据，却几乎没有任何关于责任的证据，这把“该由谁为它设计”的问题留给了机构，而不是文献。
 
 一个概念性重构把[[self-regulated-learning|情绪调节]]支持锚定在体育活动和校园生态上，而非仅仅情绪检测：没有单一表达通道能在无情境的情况下识别痛苦，因此 AI 应通过运动来支持调节，教师和咨询师保留解释权，而情绪监控一旦与出勤或评分挂钩就变成强制性（[[ai-emotion-regulation-sport-exercise-2026|Zhang 等（2026）]]）。
 
 ## 与相关概念的连接
 
-幸福感连接到[[student-experience|学生体验]]（作为学习者整体体验的一个维度）、[[social-emotional-learning|社会情感学习]]和[[affective-computing|情感计算]]（AI 所交集的情感胜任力）、[[ethics|伦理]]（作为核心伦理考量）、[[motivation|动机]]和[[self-regulated-learning|自我调节学习]]（幸福感支持它们也受它们支持）、[[teacher-ai-competency|教师 AI 素养]]（教育者的能力与幸福感），以及[[higher-ed|高等教育]]和[[k-12]]——这些是 AI 塑造幸福感的情境。
+幸福感连接到[[student-experience|学生体验]]（作为学习者整体体验的一个维度）、[[social-emotional-learning|社会情感学习]]和[[affective-computing|情感计算]]（AI 所交集的情感胜任力）、[[ethics|伦理]]（作为核心伦理考量）。它还连接到[[motivation|动机]]和[[self-regulated-learning|自我调节学习]]（幸福感支持它们也受它们支持）、[[teacher-ai-competency|教师 AI 素养]]（教育者的能力与幸福感），以及[[higher-ed|高等教育]]和[[k-12]]——这些是 AI 塑造幸福感的情境。
 
 **摩擦、意义与孤独作为信号。** [[zohar-bloom-inzlicht-against-frictionless-ai-2026|Zohar、Bloom 与 Inzlicht（2026）]]给出了幸福感论据的机制：努力发出"我们的行动重要"的信号，因此为目标努力的人感到更能干、更看重产品、并认为它更有目的性——即便在客观上无意义的任务上，增加摩擦也会提高被评估的意义。在关系上，他们把孤独不仅当作一种折磨（与心血管疾病、痴呆、中风和早死相关），也当作一种**[[biology-education|生物学]]信号**，类似饥饿或疼痛：一种促使你主动接触、接受邀请、投入现有关系并容忍艰难对话的不适。AI 陪伴能缓解这种不适，作者认为这在某些情况下是真实进步，同时也消音了驱动连接的信号——他们按阶段缓和了论证，认为对因处境而非选择而孤立的人，拒绝他们接触此类技术"会是残酷的"（[[motivation|动机]]、[[social-emotional-learning|社会情感学习]]）。
 
 情感支持与联结可以在同一个样本中朝相反方向变动。在 819 名沙特高等教育学生中，对聊天机器人的满意度平均为 4.29，他们对这些工具的体验为 4.19，而担心聊天机器人削弱人际联结是评分最高的构念，为 4.36（[[ai-chatbots-emotional-support-human-connection-2025|Al-Zahrani (2025)]]）。这种担忧随经验上升，而不是随满意度下降（标准化系数为 .64 对 .11）。
+
+## 实践意涵
+
+管理者应当预期，已有相当一部分学生会把心理健康问题带给通用助手，并应把这当作一条需要设计支持的路径。一项单一校园调查发现，这种习惯集中在幸福感得分最低的学生中。
+
+管理者可以在任何面向员工的 AI 推广中同时追踪技术压力与感知支持，因为仅有采用与职业幸福感无关，而压力会降低幸福感。
+
+教师发展者可以把 AI 素养作为员工发展的目标，而不只是建立信心。在一项针对大学教师的结构模型中，员工对 AI 的了解对其技术健康感的推动，远大于其对工具的信心。
+
+教师可以直接测量幸福感，而不是从学生说自己感到多受支持来推断。增加的正念层降低了数学焦虑，但并不比普通提示更有效，尽管学生把它评为更温暖。
+
+项目负责人可以根据一项 AI 支持员工发展的工作是否增强了信任、导师制、同伴支持与协作来评判它，而不是根据其工具使用。关系、而非曝光，才是此类工作是否算作专业支持的标准。
 
 ## 常见误解
 

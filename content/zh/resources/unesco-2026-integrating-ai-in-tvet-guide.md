@@ -1,7 +1,7 @@
 ---
 title: "将人工智能融入职业技术教育与培训：机构实用指南"
 created: "2026-10-28T17:09:56-04:00"
-updated: "2026-10-28T17:09:56-04:00"
+updated: "2026-12-19T13:30:44-05:00"
 type: resource
 summary: "联合国教科文组织国际职业技术教育培训中心 2026 年指南，面向培养技术技能人才的机构：六项原则、分阶段的实施路径与三份可操作工具，含七维度四等级的就绪度自评工具、人工智能风险登记表模板与七领域指标框架。"
 url: https://unesdoc.unesco.org/ark:/48223/pf0000398609
@@ -21,6 +21,10 @@ translation_of: resources/unesco-2026-integrating-ai-in-tvet-guide
 translation_note: "本页是英文页面的机器翻译，尚未经母语者审校。"
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: translation
+    date: "2026-12-19"
+    agent: hermes-agent
   - model: deepseek/deepseek-v4.1-flash-1017
     role: translation
     date: "2026-10-28"

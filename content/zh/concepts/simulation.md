@@ -2,16 +2,20 @@
 connected_resources: [openmaic, primer]
 title: 模拟
 created: "2026-08-12T21:20:35-04:00"
-updated: "2026-12-13T23:30:27-05:00"
+updated: "2026-12-19T13:30:44-05:00"
 type: concept
 pedagogy: [active-learning, experiential-learning]
 technology: [adaptive-learning, pedagogical-agent, reinforcement-learning]
 confidence: high
 translation_of: concepts/simulation
-source_updated: "2026-12-13T10:20:00-05:00"
+source_updated: "2026-12-17T11:19:28-05:00"
 translation_note: "本页是英文页面的机器翻译，尚未经母语者审校。"
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: translation
+    date: "2026-12-19"
+    agent: hermes-agent
   - model: deepseek/deepseek-v4.1-flash-1017
     role: translation
     date: "2026-11-29"
@@ -31,7 +35,7 @@ connected_articles: [ismail-affective-domain-ai-healthcare-review-2026, hernande
 
 *本页是英文页面的机器翻译，尚未经母语者审校。*
 
-> **模拟** —— 使用被建模的环境、智能体或情境，在安全、可重复、且往往原本难以进入的情境中，通过练习与反馈来支持学习。模拟让学习者行动、犯错并看到后果，而无真实世界的代价，并且日益由 AI 与基于智能体的建模驱动。
+> **模拟** —— 使用被建模的环境、智能体或情境，在安全、可重复、且往往原本难以进入的情境中，通过练习与反馈来支持学习。模拟让[[learners|学习者]]行动、犯错并看到后果，而无真实世界的代价，并且日益由 AI 与基于智能体的建模驱动。
 
 ## 值得思考的问题
 
@@ -63,13 +67,13 @@ connected_articles: [ismail-affective-domain-ai-healthcare-review-2026, hernande
 
 - **把缺失的病例状态显式编码。** 一个多智能体标准化病人系统把意图识别、基于病例的回应生成与会后评价彼此分开，并区分四类缺失信息——临床阴性、病人本人不知情、尚未评估，以及病例中并不存在——因为把它们统统折叠为"正常"会注入没有依据的临床事实（[[medeasy-ai-standardized-patients|Gao 等（2026）]]）。
 
-- **模拟智能体：** AI 可以模拟病人（用于医学训练）、学生（用于[[teacher-role|教师]]练习）或对话伙伴，使高风险的人际练习变得可及且可重复。在[[teacher-education|教师教育]]中，[[zhuang-zhang-chatgpt-math-teacher-education-2026|Zhuang 与 Zhang（2025）]]构建了 *Student GPT*，一个定制的 ChatGPT [[conversational-ai|聊天机器人]]，它扮演一名持有常见比例推理[[misconceptions|误解]]的[[k-12|中学]]生，为职前[[math-education|数学]]教师提供负担得起、内容特定的诊断学生思维的练习——并用一个[[affective-computing|情感]]、沟通、技术（ACT）编码框架，系统地评估该模拟学生的角色扮演长处（清晰度、相关性、错误一致性）与真实性弱点（教师腔、角色混淆）。
+- **模拟智能体：** AI 可以模拟病人（用于医学训练）、学生（用于[[teacher-role|教师]]练习）或对话伙伴，使高风险的人际练习变得可及且可重复。在[[teacher-education|教师教育]]中，[[zhuang-zhang-chatgpt-math-teacher-education-2026|Zhuang 与 Zhang（2025）]]构建了 *Student GPT*，一个定制的 ChatGPT [[conversational-ai|聊天机器人]]，它扮演一名持有常见比例推理[[misconceptions|误解]]的[[secondary-education|中学]]生，为职前[[math-education|数学]]教师提供负担得起、内容特定的诊断学生思维的练习。他们用一个[[affective-computing|情感]]、沟通、技术（ACT）编码框架，系统地评估该模拟学生的角色扮演长处（清晰度、相关性、错误一致性）与真实性弱点（教师腔、角色混淆）。
 
 - **把反事实历史当作一等公民功能。** SupplyNet 的情境化多智能体 [[llm|LLM]] 智能体生成从学习者决策中涌现的供应链动力学，而非脚本化的；其分支时间线让学习者无惩罚地重访早先的选择——14 名参与者中有 13 人把它在为"把决策与表现相连"上的评分评得很高，而基线为 3 人（[[supplynet-visual-exploratory-learning|Li et al.（2026）]]）。
 
 - **有依据的动力学，而非提示出来的人设。** [[adaptive-virtual-patient-psychotherapy-training|Chen et al.（2026）]] 用近 2,000 小时真实心理治疗转录，把一个虚拟病人的披露动力学参数化，然后在每一轮更新该水平；在 20 位临床医生的 1,033 轮中，其披露随治疗师的[[empathy|共情]]与探索而上升，而同一个 LLM 上仅靠提示的基线则保持平坦。
 
-- **角色扮演让学习者进入那个角色。** 在模拟智能体提供对应方之处，角色扮演则把那个角色交给学习者。[[remind-robot-mediated-roleplay-antibullying-2026|Sanoubari 及同事（2026）]] 让 18 名 9—10 岁的孩子观看由社交机器人上演的霸凌场景，推理每个角色的立场，然后通过操纵一个机器人化身来排练防卫，并报告在防卫的 [[self-efficacy|自我效能]]感上有增益，以及对"与霸凌者对抗是否真能阻止霸凌"的信念得到了更好的校准。他们"由机器人中介的应用戏剧"这一框定，把人类引导者保留在论坛剧场的角色中，并把自动化局限于叙事控制——这提醒我们，角色扮演中要求高的部分是反思，而非机械。[[lock-integrating-ai-online-learning-higher-ed-2025|Lock、Arteaga 与 Johnson（2025）]] 把角色扮演与模拟并列，作为 AI 支持的[[online-teaching-and-learning|在线学习]]所倚赖的策略之一。
+- **角色扮演让学习者进入那个角色。** 在模拟智能体提供对应方之处，角色扮演则把那个角色交给学习者。[[remind-robot-mediated-roleplay-antibullying-2026|Sanoubari 及同事（2026）]] 让 18 名 9—10 岁的孩子观看由社交[[educational-robotics|机器人]]上演的霸凌场景，推理每个角色的立场，然后通过操纵一个机器人化身来排练防卫，并报告在防卫的 [[self-efficacy|自我效能]]感上有增益，以及对"与霸凌者对抗是否真能阻止霸凌"的信念得到了更好的校准。他们"由机器人中介的应用戏剧"这一框定，把人类引导者保留在论坛剧场的角色中，并把自动化局限于叙事控制——这提醒我们，角色扮演中要求高的部分是[[reflection|反思]]，而非机械。[[lock-integrating-ai-online-learning-higher-ed-2025|Lock、Arteaga 与 Johnson（2025）]] 把角色扮演与模拟并列，作为 AI 支持的[[online-teaching-and-learning|在线学习]]所倚赖的策略之一。
 
 成本与交付形式是与保真度可以分开回答的两个问题。一个双队列试点用同一个 LLM 病人案例对 19 名一年级医学生运行，每名学生每次会话约 US\$2，此外另需一名教师与一名职员各一小时来组织小组会话（[[tischkau-ai-simulated-patient-formats-2026|Tischkau 等（2026）]]）。由教师主持的小组交付与单人笔记本上的会面，在措辞相同的九个条目上没有可检测的差异（r = 0.02 至 0.11），综合中位数也相同，因此主持所增添的东西在学习者评分中看不出来。
 
@@ -81,11 +85,11 @@ connected_articles: [ismail-affective-domain-ai-healthcare-review-2026, hernande
 
 - **拟人性是互动的属性，而非模型的属性。** 一旦两个后端都渲染在同一个化身背后，基于文本的拟人性优势就消失了：参与者把商业模型称为自然（54% 对 22%），而沟通表现完全相同；语音、延迟与轮次重塑了对同一对话质量的感知（[[sophie-clinical-communication-ai-assessment-2026|Hasan et al.（2026）]]）。
 
-- **模拟式学习中的 [[generative-ai|GenAI]]。** [[genai-scenario-based-healthcare-education-2026|Neto 及同事（2026）]] 对医疗教育中情境式、案例式、问题式与模拟式学习里的 GenAI 做了 [[meta-analysis-systematic-review|系统综述]]，发现对高阶认知技能有正向结果，但其他地方的结果不一致，且混合式 [[human-ai-collaboration|人机协作]]胜过完全自动化的方法。[[conversational-agents-business-simulation-gaming-2026|Wenzel、Geiger 与 Liening（2026）]] 为商业模拟游戏中的自适应支持开发了 AI 对话智能体，应对模拟式学习中常见的 [[formative-assessment|形成性]]反馈与结构化反思不足的缺口。
+- **模拟式学习中的 [[generative-ai|GenAI]]。** [[genai-scenario-based-healthcare-education-2026|Neto 及同事（2026）]] 对医疗教育中情境式、案例式、问题式与模拟式学习里的 GenAI 做了 [[meta-analysis-systematic-review|系统综述]]，发现对高阶认知技能有正向结果，但其他地方的结果不一致，且混合式 [[human-ai-collaboration|人机协作]]胜过完全自动化的方法。[[conversational-agents-business-simulation-gaming-2026|Wenzel、Geiger 与 Liening（2026）]] 为商业模拟[[game-based-learning|游戏]]中的自适应支持开发了 AI 对话智能体，应对模拟式学习中常见的 [[formative-assessment|形成性]]反馈与结构化反思不足的缺口。
 
-- **"真实性缺口"界定了 AI 模拟能替代什么。** 在 [[medical-education|临床]]模拟中，[[jiang-ai-powered-simulation-nursing-education-2026|Jiang et al.（2026）]] 对 AI 驱动的护理模拟做的 [[mixed-methods-research|混合方法]]系统综述（19 项研究，N=1,253）发现，AI 对认知知识与情感结果有效，但对复杂的心理运动技能则不一致。他们的**真实性缺口**概念——学习者在情感共鸣、非言语线索识别与触觉／体格检查维度上感知到的不足——解释了*为什么* AI 模拟最适合高度结构化的目标（基础沟通、病史采集），并应处于一个**分级模拟连续体**中，把进阶的心理运动与情感复杂的场景交给人类标准化病人与临床实习。技术上的不稳定（例如语音识别延迟）也会增加额外的 [[cognitive-offloading|认知负荷]]与[[anxiety-and-stress|焦虑]]，因此保真度与稳定性本身就是设计杠杆。这与 [[genai-scenario-based-healthcare-education-2026|Neto et al.]] 关于混合人机方法胜过完全自动化的发现相呼应。
+- **"真实性缺口"界定了 AI 模拟能替代什么。** 在 [[medical-education|临床]]模拟中，[[jiang-ai-powered-simulation-nursing-education-2026|Jiang et al.（2026）]] 对 AI 驱动的护理模拟做的 [[mixed-methods-research|混合方法]]系统综述（19 项研究，N=1,253）发现，AI 对认知知识与情感结果有效，但对复杂的心理运动技能则不一致。他们的**真实性缺口**概念——学习者在情感共鸣、非言语线索识别与触觉／体格检查维度上感知到的不足——解释了*为什么* AI 模拟最适合高度结构化的目标（基础沟通、病史采集），并应处于一个**分级模拟连续体**中，把进阶的心理运动与情感复杂的场景交给人类标准化病人与临床实习。技术上的不稳定（例如语音识别延迟）也会增加额外的 [[cognitive-load-theory|认知负荷]]与[[anxiety-and-stress|焦虑]]，因此保真度与稳定性本身就是设计杠杆。这与 [[genai-scenario-based-healthcare-education-2026|Neto et al.]] 关于混合人机方法胜过完全自动化的发现相呼应。
 
-- **教师与 AI 共同设计的模拟。** 在动手型领域中，既支持概念学习又支持胜任力发展的互动模拟很稀缺，而 GenAI 的输出常常缺乏教学法效度。在 [[stem-education|基于无人机的 STEM 教育]]中，嵌在一门其余完全相同的动手课程里的教师—AI 共同设计模拟，被一项跨 30 名中学生的准实验前测—后测设计评估，考察模拟支持的教学是否产出更优的 [[learning-gains|学习结果]]（[[simulation-assisted-drone-learning-stem-2026|Yeung (2026)]]）。另有，[[agentic-ai|多智能体]]辅导 [[benchmark|基准]]如 ASTRA 用模拟的具备社交智能的智能体，来研究 [[cs-education|程序设计入门]]中参与平衡的协作（[[astra-multi-agent-tutoring-benchmark-2026|Oyelere (2026)]]）。
+- **教师与 AI 共同设计的模拟。** 在动手型领域中，既支持概念学习又支持胜任力发展的互动模拟很稀缺，而 GenAI 的输出常常缺乏教学法效度。在 [[stem-education|基于无人机的 STEM 教育]]中，嵌在一门其余完全相同的动手课程里的教师—AI 共同设计模拟，被一项跨 30 名[[secondary-education|中学生]]的准实验前测—后测设计评估，考察模拟支持的教学是否产出更优的 [[learning-gains|学习结果]]（[[simulation-assisted-drone-learning-stem-2026|Yeung (2026)]]）。另有，[[agentic-ai|多智能体]]辅导 [[benchmark|基准]]如 ASTRA 用模拟的具备社交智能的智能体，来研究 [[cs-education|程序设计入门]]中参与平衡的[[collaborative-learning|协作]]（[[astra-multi-agent-tutoring-benchmark-2026|Oyelere (2026)]]）。
 
 - **模拟中的[[agency|学习者控制]]是被执行的，而非被授予的。** 在一个群体模拟中的 2 × 2 实验（[[learner-agency-ai-simulation-2026|Su、Nair 与 Nagashima 2026]]）给了部分学生参数滑块、给了部分一个可选的对话智能体、给了部分两者；每个条件都有改善，但一旦控制了[[prior-knowledge|先验知识]]，这两种可及性都没有产生可靠的差异（p = .849 与 p = .108）。预测 [[learning-gains|增益]]的是学习者在何处、以多长时间操纵参数：在概念上最复杂的那一课中持续使用滑块与增益正相关，而在较简单的那一课中同样的行为则为负。对模拟构建者而言，其含义是提供控制本身并不是干预——帮助学习者决定改什么、并记录下改了什么，才是。
 
@@ -95,7 +99,7 @@ connected_articles: [ismail-affective-domain-ai-healthcare-review-2026, hernande
 
 - **基于智能体的模拟可以把一个[[metacognition|元认知]]理论建模为可检验的系统。** 一个以智能体为基础、受数字孪生启发的框架把五级 AMERT 模型与一个 NetLogo 模拟结合，使研究者可以改变学习者原型与任务条件并观察元认知轨迹，不过作者强调其输出是假设生成，而不是关于真实学习者的证据（[[agent-based-digital-twin-metacognition-2026|Guo，2026]]）。模拟成为对一个原本难以观察的理论的虚拟实验室。
 
-- **推理增益是在脚本化的病例内部测得的。** 一项对[[undergraduate-education|本科]][[medical-education|医学教育]]中三十项 AI 临床模拟研究的范围综述发现，其中二十三项（76.7%）建立在文本式虚拟病人或聊天机器人之上，且病例大多是有边界的，数据元素预先选定、变异性有限（[[hernandez-ai-clinical-simulation-scoping-2026|Hernández Rincón 等，2026]]）。因此，所报告的临床推理增益描述的是在一个精选情境之内的表现，而不是对界定不清的情境的管理。该综述更持久的贡献是过程证据：带时间戳的日志与转录暴露了薄弱诊断表现背后的狭窄数据采集、未修正的假设与过度自信，而这些是书面考试看不到的。
+- **推理增益是在脚本化的病例内部测得的。** 一项对[[undergraduate-education|本科]][[medical-education|医学教育]]中三十项 AI 临床模拟研究的范围综述发现，其中二十三项（76.7%）建立在文本式虚拟病人或聊天机器人之上，且病例大多是有边界的，数据元素预先选定、变异性有限（[[hernandez-ai-clinical-simulation-scoping-2026|Hernández Rincón 等，2026]]）。因此，所报告的临床推理增益描述的是在一个精选情境之内的表现，而不是对界定不清的情境的管理。该综述更持久的贡献是过程证据：带时间戳的日志与转录暴露了薄弱诊断表现背后的狭窄数据采集、未修正的假设与过度自信，而这些是书面[[summative-assessment|考试]]看不到的。
 
 - **课程才是决定一项模拟价值的单位。** 课程之桥模型（Curricular Bridge Model）论证，模拟的回报取决于经验如何在一个项目中排序——情境复用、推理要求的变异、证据如何喂养进阶——而不是取决于平台保真度（[[herrera-alcaino-simulation-curricular-coherence-2026|Herrera Alcaíno，2026]]）。
 
@@ -119,11 +123,25 @@ connected_articles: [ismail-affective-domain-ai-healthcare-review-2026, hernande
 
 关于模拟对话的研究大多追问智能体能多忠实地扮演其角色。[[alvarez-rubio-pedagogy-first-conversational-ai-simulation-2026|Álvarez-Rubio（2026）]]追问的是更前一步的问题：在简报、情境与复盘构成的模拟循环中，一位[[teacher-role|教师]]有哪些东西根本无法交出去。该文区分了四种委派操作：执行、传达、促进，以及承担一项承诺。执行与传达让教师可以在事后纠正失败；促进则交出了关于活动结构的判断。第四种以不同方式失败，因为一项承诺的本质条件是可问责性，即与那些可以要求理由的人之间的关系。智能体可以执行复盘功能；它不能成为为复盘作答的一方。按这一论述，一个复盘得和人类一样好的聊天机器人永远不会变得可问责，因此更强的复盘证据也无法移动这条线。
 
-该框架作为一套检验而非一份目录来传播。三个问题决定任何功能：什么会转移给智能体、教师能否纠正一次失败，以及可以要求谁为智能体的话站台。第三个问题没有答案的功能就不是候选。应用于准备环节，这套检验给出六项裁决——诊断与后勤可委派，明示的目标部分可委派，而虚构契约、[[pedagogical-safety|心理安全]]与评估条款被拒绝。在复盘中，该文列出智能体可能持有的三种立场——专家、角色与助产式（Maieutic）——并报告了助产式的失效模式：一个被造来以永不回答的方式教学的智能体，让学生感到挫败。这是一个设计框架，而不是一项结果研究。作者声明没有为研究收集任何数据，所报告的部署是一项经由教师自身观察解读的试点。
+该框架作为一套检验而非一份目录来传播。三个问题决定任何功能：什么会转移给智能体、教师能否纠正一次失败，以及可以要求谁为智能体的话站台。第三个问题没有答案的功能就不是候选。应用于准备环节，这套检验给出六项裁决——诊断与后勤可委派，明示的目标部分可委派，而虚构契约、[[pedagogical-safety|心理安全]]与[[assessment|评估]]条款被拒绝。在复盘中，该文列出智能体可能持有的三种立场——专家、角色与助产式（Maieutic）——并报告了助产式的失效模式：一个被造来以永不回答的方式教学的智能体，让学生感到挫败。这是一个设计框架，而不是一项结果研究。作者声明没有为研究收集任何数据，所报告的部署是一项经由教师自身观察解读的试点。
 
 模拟病人是否达到它们被造来促成的那些情感结果，是一个单独的问题。[[ismail-affective-domain-ai-healthcare-review-2026|一项关于 AI 支持的医疗教育中情感领域的综述]]发现，相关文献规模很小，结果大多是[[self-report-measures|自报]]的信心，很少有研究测量可观察的沟通。
 
-一篇关于模拟式药学教育的叙述性综述，把生成式 AI 定位为叠加在既有模拟之上的放大层，而非一种新的模态（[[john-currie-pharmacy-simulation-ai-2027|John 与 Currie]]）。预测式、生成式与智能体式工具在这一层中携带不同的风险。这篇综述的证据恰恰在它的架构最精细之处最为单薄：从模拟表现到工作场所表现的迁移，是该设计的前提，而不是一项已被证实的结果。
+一篇关于模拟式药学教育的叙述性综述，把生成式 AI 定位为叠加在既有模拟之上的放大层，而非一种新的模态（[[john-currie-pharmacy-simulation-ai-2027|John 与 Currie]]）。预测式、生成式与智能体式工具在这一层中携带不同的风险。这篇综述的证据恰恰在它的架构最精细之处最为单薄：从模拟表现到工作场所表现的[[transfer-of-learning|迁移]]，是该设计的前提，而不是一项已被证实的结果。
+
+## 对实践的启示
+
+- 教师可以把 AI 模拟放在其证据最强的地方，即病史采集与基础沟通等结构化目标，并把复杂的心理运动与情绪负荷高的场景留给人类标准化病人与临床实习。
+
+- 课程设计者可以按模拟在一套有序课程中的位置来评判它，而不是按平台保真度来评判，决定哪些情境会重复，以及一次体验的证据如何喂养下一次。
+
+- 教师发展者可以在让职前教师用模拟学生排练之前，先拿真实学生犯的错误来测量它，因为即便是经过调校的模拟器也会漏掉那些错误。
+
+- 评估设计者可以把评估条款与复盘的可问责性留给教师，而不是把它们交给一个智能体，无论该智能体的复盘质量如何。
+
+- 教学设计者可以把参数控制与关于改变什么的指导、以及改变记录配对，因为仅仅能接触控制并没有产生增益。
+
+- 研究者可以说明一项模拟研究测量的是情境内表现还是向实践的迁移，并避免把脚本化病例的增益呈现为对界定不清问题的准备。
 
 ## 常见误解
 

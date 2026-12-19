@@ -1,16 +1,20 @@
 ---
 title: 认知诊断
 created: "2026-08-12T21:20:35-04:00"
-updated: "2026-12-10T17:45:23-05:00"
+updated: "2026-12-19T13:30:44-05:00"
 type: concept
 technology: [intelligent-tutoring, knowledge-tracing, learning-analytics, student-modeling]
 assessment: [assessment, educational-measurement, psychometrically-aware-ai]
 confidence: high
 translation_of: concepts/cognitive-diagnosis
-source_updated: "2026-12-10T09:15:41-05:00"
+source_updated: "2026-12-18T11:04:00-05:00"
 translation_note: "本页是英文页面的机器翻译，尚未经母语者审校。"
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: translation
+    date: "2026-12-19"
+    agent: hermes-agent
   - model: stepfun/step-5-preview:free
     role: translation
     date: "2026-10-09"
@@ -19,7 +23,7 @@ ai_assist:
     role: translation
     date: "2026-11-18"
     agent: hermes-agent
-connected_concepts: [knowledge-tracing, knowledge-graph, student-modeling, educational-measurement, item-response-theory, assessment, intelligent-tutoring, adaptive-learning, personalized-learning, automated-assessment, learning-analytics]
+connected_concepts: [knowledge-tracing, knowledge-graph, student-modeling, educational-measurement, item-response-theory, assessment, intelligent-tutoring, adaptive-learning, personalized-learning, automated-assessment, learning-analytics, ocr-handwriting-recognition]
 connected_faqs: [ai-diagnosing-student-misconceptions]
 connected_articles: [llm-cognitive-diagnosis-handwritten-math, correct-answer-trap-misconceptions, llm-misconception-difficulty-easy-trap, llm-student-misconception-identification, student-math-competence-clustering, moon-cognitive-agent-compilation-problem-solver-modeling-2026, educlaw-bench-pedagogical-llm-agents-2026, huang-interpretable-knowledge-tracing-2026, xie-hillm-cd-2026, yasir-llm-tutoring-agents-2026, zhang-ct-ai-training-test-2026, bayesian-cognitive-diagnosis-personalized-learning-paths, personalized-neural-cognitive-architecture-search-2026, pradeesh-outcome-knowledge-tracing-affinity-2026, privacy-preserving-multi-llm-federated-cognitive-diagnosis-2026, llm-common-modeling-mistakes-formalisms-2026, mechanics-cognitive-diagnostic-physics-2026, exrec-exercise-recommendation-knowledge-tracing-2025, llm-distractor-generation-student-reasoning-2026, misconception-acquisition-dynamics-llms-2026, pivot-generative-video-tutors-stem-2026, colearn-agentic-tutor-co-learning-loop-2026, omniedu-open-educational-foundation-models-2026, culturally-embedded-ai-diagnostic-assessment-2026]
 ---
@@ -45,13 +49,14 @@ connected_articles: [llm-cognitive-diagnosis-handwritten-math, correct-answer-tr
 - **诊断模型：**心理测量模型（通常位于[[item-response-theory|项目反应理论]]和[[educational-measurement|教育测量]]之下）从正确与错误作答的模式中推断潜在技能状态，有时经由把题目映射到多个知识成分的认知诊断模型。
 - **自动模型搜索：**由于没有单一诊断模型适合每一位学习者，由[[machine-learning|AutoML]]驱动的方法（例如个性化神经认知架构搜索）为异质的学习者画像生成诊断模型——整合[[multimodal|多模态]]教育数据，以支持对学习过程的动态分析和逐学习者的认知诊断，而不依赖静态的[[summative-assessment|考试]]结果和简单的统计指标（[[personalized-neural-cognitive-architecture-search-2026|Jia and Dong (2026)]]）。
 - **作答数据：**诊断所利用的是对评价的作答、提示、[[help-seeking|求助行为（Help-Seeking）]]以及在任务上花费的时间——比原始分数更丰富的信号。
-- **基于 LLM 的诊断：**较新的方法用[[llm|大语言模型]]从开放式或手写作业中进行诊断，并识别错误背后具体的[[misconceptions|关于 AI 的误解]]（例如正确答案掩盖缺陷推理的"正确答案陷阱"）。两项 2026 年的结果为这项诊断的边界划定了范围。[[omniedu-open-educational-foundation-models-2026|OmniEdu（Liang 等人，2026）]]把诊断性推理作为一项开放的 4B/9B/27B 模型家族四种能力之一进行监督，而知识状态诊断仍是其测得最弱的能力——27B 上为 54.04%、9B 上为 53.55%，相差如此之近，以至于三倍的参数量并未弥合差距——而[[colearn-agentic-tutor-co-learning-loop-2026|CoLearn（He 等人，2026）]]的 LLM 评分器在合并作答上与真实掌握度的相关为 r = 0.68，但在最弱能力层级内仅 r ≈ 0.15（r ≈ 0.48 为中等，0.41 为强），因此诊断可靠性与学习者能力水平的关联，不亚于与模型本身的关联。
-- **生成的掌握度画像并不自动就是稳定的。** 三个大语言模型为 69 名学生估计了跨 12 项编程技能的掌握度，其画像与 DINA 参照只呈弱一致，平均绝对误差为 13.18 至 14.58 个百分点——比一个对每名学生都预测 DINA 中位数的常数基线（9.01 个百分点）还要差（[[mrittika-llm-programming-skill-profiles-stability-2026|Mrittika 等，2026]]）。重复同一个提示使 10% 至 34% 的掌握度判定越过 50% 阈值，因此单一生成的画像应被当作一次有噪声的观察，而不是一个学习者状态。
+- **基于 LLM 的诊断：**较新的方法用[[llm|大语言模型]]从开放式或手写作业中进行诊断，并识别错误背后具体的[[misconceptions|关于 AI 的误解]]（例如"正确答案陷阱"——一个正确的回答掩盖了有缺陷的推理）。两项 2026 年的结果为这项诊断的边界划定了范围。[[omniedu-open-educational-foundation-models-2026|OmniEdu（Liang 等人，2026）]]把诊断性推理作为四项技能之一，在一个包含 4B、9B 与 27B 变体的开放模型家族中进行训练。知识状态诊断在其中排在最后——27B 上为 54.04%、9B 上为 53.55%，相差如此之近，以至于三倍的参数量并未弥合差距。[[colearn-agentic-tutor-co-learning-loop-2026|CoLearn（He 等人，2026）]]的 LLM 评分器在合并作答上与真实掌握度的相关为 r = 0.68，但在最弱能力层级内仅 r ≈ 0.15（r ≈ 0.48 为中等，0.41 为强），因此诊断可靠性与学习者能力水平的关联，不亚于与模型本身的关联。
+- **这是谁的错？** 如果[[ocr-handwriting-recognition|手写识别]]软件把一个被划掉的答案读成最终答案，导师可能会诊断出一个学生刚刚纠正过的[[misconceptions|误解]]。在更新他们的[[student-modeling|学习者画像]]之前，先问学生他们保留的是哪个答案、为什么。
+- **生成的掌握度画像并不自动就是稳定的。** 三个大语言模型为 69 名学生估计了跨 12 项[[cs-education|编程]]技能的掌握度，其画像与 DINA 参照只呈弱一致，平均绝对误差为 13.18 至 14.58 个百分点——比一个对每名学生都预测 DINA 中位数的常数基线（9.01 个百分点）还要差（[[mrittika-llm-programming-skill-profiles-stability-2026|Mrittika 等，2026]]）。重复同一个提示使 10% 至 34% 的掌握度判定越过 50% 阈值，因此单一生成的画像应被当作一次有噪声的观察，而不是一个学习者状态。
 - **在群体规模上诊断常见错误，而不是一次一个作答。**[[llm-common-modeling-mistakes-formalisms-2026|Killich 等人（2026）]]反转了通常的方向：不是诊断一个学习者的错误，而是由一个[[llm|大语言模型（LLM）]]提出候选的纠错变换，把不正确的形式化映射到正确形式化，横跨整个教育数据集，且每个候选在保留之前都经过算法验证。在 6,106 对正确与不正确的命题逻辑形式化上，该工作流发现了 248 个变换簇，解释了 5,156 对（84.44%），而此前技术水平的手工挑选错误为 4,370 对（71.57%），并且它找回了文献中由领域专家手工识别的那些错误。聚类把候选排序为单一变换、等价变换和层级分组，由此得到的相关图可以为教师可视化；同一条流水线迁移到了模态逻辑和正则表达式上，其中仅"以析取代替合取"这一个变换就覆盖了其 334 对簇中的 98.80%。这是一条通往误解清单的路径，而诊断模型在拟合之前正需要这份清单。
 - **正确解的恢复，而不是错误模拟，才是瓶颈。** 模型在 95.2% 的干扰项轨迹中构造出了解法，并以 0.92 的准确率模拟了一个具体的 Eedi 误解，但即便提供正确答案，与人编干扰项的匹配率也只是从 0.52 升到 0.56——失效发生在上游，即解法恢复上（[[llm-distractor-generation-student-reasoning-2026|Zengaffinen 等人（2026）]]）。
-- **OBE 课程中的结果层面诊断：**[[pradeesh-outcome-knowledge-tracing-affinity-2026|Pradeesh 等人（2026）]]在成果导向教育中诊断学习者达成了哪些课程成果，办法是把成果当作知识概念、经由专家验证的课程成果与项目成果之间的 OBE 亲和映射提供概念关系（这是对隐式学得的注意力或图关系的显式替代），并使用一个记忆增强模块估计一个成果的达成如何影响其他成果——在真实工程项目数据上优于 DKT、DKVMN、EKT 和 SimpleKT 基线（89.81% AUC）。
-- **从为别的东西设计的量表来诊断。**[[mechanics-cognitive-diagnostic-physics-2026|Le 等人（2026）]]表明，一个 CD 模型可以从从未为诊断编写的题目中提取目标层面的信息。把 FCI、FMCE 和 EMCS 的题目映射到导论力学中的 14 个细粒度学习目标，并对来自 807 门课程的 24,394 份后测作答拟合 DINA，他们发现三套量表中有两套拟合良好（FCI RMSEA² = 0.033；EMCS = 0.022），且在 22 个"目标—量表"组合中有 19 个的分类准确率达到或高于低风险形成性基准。起约束作用的是属性结构，而不是题目质量：专家编码几乎原封不动地通过了模型审查——DINA 只提议修改 754 个"题目—目标"编码中的 14%，而编码者采纳了其中 20 个（2.7%）——然而模型无法区分三个*概念上嵌套*的能量目标（势能 0.675、能量守恒 0.705、动能 0.745），因为其中任意两个共享约 70% 的题目（Jaccard 重叠 0.67–0.73），违反了 DINA 的合取独立性假设，而同一量表上的动量目标达到了 0.820–0.917。更细的属性拟合得也更好而非更差：14 目标结构在三套量表上都比同一团队早先的四广义技能结构改善了模型拟合。限制掌握度能分得多细的，是题目重叠，而非编码错误。
-- **用于个性化学习路径的贝叶斯 DINA：**[[bayesian-cognitive-diagnosis-personalized-learning-paths|Feng 和 Huang（2026）]]把贝叶斯 DINA 模型（在 EdNet 数据集上训练，N=5,000）与知识空间理论和最短补救路径算法结合来生成个性化学习路径，并经由隐马尔可夫模型状态转移实证检验[[cognitive-offloading|认知负荷]]的中介作用（在 120 名学生上验证）——同时应对传统 DINA 模型由稀疏性驱动的收敛问题，以及个性化路径有效性背后未经检验的心理机制。
+- **OBE 课程中的结果层面诊断：**[[pradeesh-outcome-knowledge-tracing-affinity-2026|Pradeesh 等人（2026）]]在成果导向教育中诊断学习者达成了哪些课程成果，办法是把成果当作知识概念、经由专家验证的课程成果与项目成果之间的 OBE 亲和映射提供概念关系（这是对隐式学得的注意力或图关系的显式替代）。他们使用一个记忆增强模块估计一个成果的达成如何影响其他成果——在真实工程项目数据上优于 DKT、DKVMN、EKT 和 SimpleKT 基线（89.81% AUC）。
+- **从为别的东西设计的量表来诊断。**[[mechanics-cognitive-diagnostic-physics-2026|Le 等人（2026）]]表明，一个 CD 模型可以从从未为诊断编写的题目中提取目标层面的信息。把 FCI、FMCE 和 EMCS 的题目映射到导论力学中的 14 个细粒度学习目标，并对来自 807 门课程的 24,394 份后测作答拟合 DINA，他们发现三套量表中有两套拟合良好（FCI RMSEA² = 0.033；EMCS = 0.022）。分类准确率在 22 个"目标—量表"组合中的 19 个达到或超过低风险[[formative-assessment|形成性]]基准。起约束作用的是属性结构，而不是题目质量：专家编码几乎原封不动地通过了模型审查——DINA 只提议修改 754 个"题目—目标"编码中的 14%，而编码者采纳了其中 20 个（2.7%）——然而模型无法区分三个*概念上嵌套*的能量目标（势能 0.675、能量守恒 0.705、动能 0.745），因为其中任意两个共享约 70% 的题目（Jaccard 重叠 0.67–0.73），违反了 DINA 的合取独立性假设，而同一量表上的动量目标达到了 0.820–0.917。更细的属性拟合得也更好而非更差：14 目标结构在三套量表上都比同一团队早先的四广义技能结构改善了模型拟合。限制掌握度能分得多细的，是题目重叠，而非编码错误。
+- **用于个性化学习路径的贝叶斯 DINA：**[[bayesian-cognitive-diagnosis-personalized-learning-paths|Feng 和 Huang（2026）]]把贝叶斯 DINA 模型（在 EdNet 数据集上训练，N=5,000）与知识空间理论和最短补救路径算法结合来生成个性化学习路径，并经由隐马尔可夫模型状态转移实证检验[[cognitive-load-theory|认知负荷]]的中介作用（在 120 名学生上验证）——同时应对传统 DINA 模型由稀疏性驱动的收敛问题，以及个性化路径有效性背后未经检验的心理机制。
 - **用语言基础替代 ID 嵌入。**[[process-grounded-language-cognitive-diagnosis-2026|Liu 等人（2026）]]用 LLM 构建的概念图式和过程基础的证据取代离散的学生、习题和概念标识符，从作答记录中校准每位学生的后验状态。在三个[[math-education|数学]][[online-teaching-and-learning|平台]]数据集上，该框架在 XES3G5M 上达到 83.51% ACC / 85.37% AUC、在 MOOC 上达到 87.16% ACC，而收益恰恰集中在经典认知诊断模型退化的地方：新概念（比 KCD 高 +4.60 ACC）和缺失的 Q-matrix 条目（+4.52）。消融掉结构化证据会把 MOOC 准确率从 87.16% 压到 78.95%，因此改进来自语言导出的结构，而非模型规模。（[[process-grounded-language-cognitive-diagnosis-2026|Liu et al. (2026)]]）
 - **文化嵌入的任务可以先于 AI 分析。**[[culturally-embedded-ai-diagnostic-assessment-2026|Anggara 等人（2026）]]让印度尼西亚 178 名初中学生在 AI 作答分析之前先完成带文化情境的开放式任务；AI 诊断与专家评估一致（ICC = 0.81），而文化嵌入与符号性数学表现（β = 0.42）及参与度（β = 0.37）相关。
 - **策略配置可以被诊断，而不只是知识状态。** 从 36,234 次语法游戏动作中估计的五个维度，在排除当前错误计数的同时以 AUC 0.826 预测下一次成功，且在学生之内变化（ICC = 0.14）而非之间变化（[[configuration-aware-diagnostic-adaptive-scaffolding-2026|Geoffre 等（2026）]]）。
@@ -59,7 +64,7 @@ connected_articles: [llm-cognitive-diagnosis-handwritten-math, correct-answer-tr
 
 ## 为何重要
 
-准确的诊断让教学针对真实的缺口，而不是一个笼统的"能力"分数——使[[automated-assessment|自动化评估]]能够解释学生*为何*出错、使[[feedback|反馈回路]]系统能够补救具体的[[student-modeling|知识状态]]。糟糕的诊断产出反面：教学瞄准了错误的概念。这正是[[psychometrically-aware-ai|具备心理测量意识的 AI]]在预测准确度之外强调诊断效度的原因。
+准确的诊断让教学针对真实的缺口，而不是一个笼统的"能力"分数——使[[automated-assessment|自动化评估]]能够解释学生*为何*出错、使[[feedback|反馈回路]]系统能够补救具体的[[student-modeling|知识状态]]。糟糕的诊断产出反面：教学瞄准了错误的概念。这正是[[psychometrically-aware-ai|具备心理测量意识的 AI]]在预测准确度之外强调[[assessment-validity|诊断效度]]的原因。
 
 ### 与知识追踪和智能辅导的关系
 

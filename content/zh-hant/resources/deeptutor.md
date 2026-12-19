@@ -1,7 +1,7 @@
 ---
 title: "DeepTutor"
 created: "2026-12-02T21:30:00-05:00"
-updated: "2026-12-02T21:30:00-05:00"
+updated: "2026-12-19T13:30:44-05:00"
 type: resource
 summary: "DeepTutor 代理式家教框架的開源釋出版：單一工作區涵蓋家教、出題、精熟練習、研究與視覺化，並具備可檢視的學習者記憶。"
 url: https://github.com/HKUDS/DeepTutor
@@ -23,6 +23,10 @@ source_updated: "2026-09-20T17:30:00-04:00"
 translation_note: "此頁面為英文頁面的機器翻譯，尚未經母語者審閱。"
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: translation
+    date: "2026-12-19"
+    agent: hermes-agent
   - model: deepseek/deepseek-v4.1-flash-1017
     role: translation
     date: "2026-12-02"

@@ -1,7 +1,7 @@
 ---
 title: "Experience AI"
 created: "2026-12-13T15:00:00-05:00"
-updated: "2026-12-13T15:00:00-05:00"
+updated: "2026-12-19T13:30:44-05:00"
 type: resource
 summary: "給 8 至 16 歲學習者的免費課堂可用 AI 與機器學習課程，來自 Raspberry Pi Foundation 與 Google DeepMind：教案、投影片、學習單、影片、評量與字彙表，用免費帳號即可下載。"
 url: https://experience-ai.org/
@@ -20,6 +20,10 @@ translation_note: "此頁面為英文頁面的機器翻譯，尚未經母語者�
 source_updated: "2026-12-13T09:14:17-05:00"
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: translation
+    date: "2026-12-19"
+    agent: hermes-agent
   - model: deepseek/deepseek-v4.1-flash-1017
     role: translation
     date: "2026-12-13"

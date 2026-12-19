@@ -1,7 +1,7 @@
 ---
 title: "我该怎么检查 AI 生成的测验题和考题究竟好不好？"
 created: "2026-10-30T16:00:00-04:00"
-updated: "2026-12-13T23:32:36-05:00"
+updated: "2026-12-19T13:30:44-05:00"
 type: faq
 connected_faqs: [ai-grading-fairness-reliability, redesign-assessment-ai-era, checking-whether-educational-ai-works, does-ai-help-students-learn]
 weight: 78
@@ -16,6 +16,10 @@ translation_of: faqs/check-ai-generated-question-quality
 translation_note: "本页是英文页面的机器翻译，尚未经母语者审校。"
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: translation
+    date: "2026-12-19"
+    agent: hermes-agent
   - model: deepseek/deepseek-v4.1-flash-1017
     role: translation
     date: "2026-10-30"

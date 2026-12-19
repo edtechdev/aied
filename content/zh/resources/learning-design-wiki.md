@@ -1,7 +1,7 @@
 ---
 title: "Learning Design Wiki"
 created: "2026-10-24T13:38:00-04:00"
-updated: "2026-10-24T13:38:00-04:00"
+updated: "2026-12-19T13:30:44-05:00"
 type: resource
 summary: "一部开放许可的学习设计参考型 wiki，收录学习设计原则、要素、模式、设计、策略以及带证据编码的论断，全部内容由语言模型撰写并互相链接而非人工撰写，且每一页目前都被标注为未核验。"
 url: http://wiki.learningdesignalliance.org/
@@ -23,6 +23,10 @@ translation_of: resources/learning-design-wiki
 translation_note: "本页是英文页面的机器翻译，尚未经母语者审校。"
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: translation
+    date: "2026-12-19"
+    agent: hermes-agent
   - model: meituan/longcat-2.5-preview:free
     role: translation
     date: "2026-10-24"

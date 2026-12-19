@@ -1,7 +1,7 @@
 ---
 title: 反馈素养
 created: "2026-08-15T19:02:13-04:00"
-updated: "2026-12-15T20:30:00-05:00"
+updated: "2026-12-19T13:30:44-05:00"
 type: concept
 connected_faqs: [writing-instruction-ai-best-practices, ai-feedback-at-scale]
 connected_podcasts: [correct-answer-trap]
@@ -12,10 +12,14 @@ assessment: [ai-feedback-quality, feedback, feedback-literacy, formative-assessm
 discipline: [writing education]
 confidence: high
 translation_of: concepts/feedback-literacy
-source_updated: "2026-12-13T08:05:00-05:00"
+source_updated: "2026-12-19T10:25:39-05:00"
 translation_note: "本页是英文页面的机器翻译，尚未经母语者审校。"
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: translation
+    date: "2026-12-19"
+    agent: hermes-agent
   - model: deepseek/deepseek-v4.1-flash-1017
     role: translation
     date: "2026-11-29"
@@ -68,7 +72,7 @@ connected_articles: [yu-ai-recommendation-disagreement-revision-2026, ai-feedbac
 
 - **反馈素养作为 AI 反馈价值的调节变量：** [[mendoza-ai-feedback-feedback-literacy-srl|Mendoza 等人（2026）]] 表明，反馈素养调节 ChatGPT 接受度与 [[self-regulated-learning|自我调节学习]] 之间的联系：素养较强的学生从 AI 反馈中感知到更大的 SRL 收益，而素养较弱的学生则显示出极小甚至负面（[[cognitive-offloading|过度依赖]]）的效果。反馈素养是学生能否「读懂」AI 反馈的边界条件。
 
-- **AI 与人的比较会随反馈素养而反转。** 与固定的人类基线相比，反馈素养较弱的学习者从 AI 反馈中获得的收益多于教育者撰写的评语，而在平均素养水平上两种条件相当（[[cao-one-layer-two-layer-ai-feedback-2026|Cao et al. (2026)]]）。两个素养交互项均为负：即时给出答案加解释为 B = -2.72，SE = 1.09，p = .013；提示优先的分层为 B = -2.10，SE = 0.96，p = .029。这与[[mendoza-ai-feedback-feedback-literacy-srl|Mendoza et al. (2026)]]的发现相反——他们认为素养越强，从 AI 中获益越多。一旦点明比较对象，两者便可兼容：Mendoza 只测量从 AI 获得的收益，Cao 则测量 AI 相对于人类替代方案的收益。信度偏低（11 个题项，α = .62），因此这些交互项只具提示性。
+- **AI 与人的比较会随反馈素养而反转。** 与固定的人类基线相比，反馈素养较弱的[[learners|学习者]]从 AI 反馈中获得的收益多于教育者撰写的评语，而在平均素养水平上两种条件相当（[[cao-one-layer-two-layer-ai-feedback-2026|Cao et al. (2026)]]）。两个素养交互项均为负：即时给出答案加解释为 B = -2.72，SE = 1.09，p = .013；提示优先的分层为 B = -2.10，SE = 0.96，p = .029。这与[[mendoza-ai-feedback-feedback-literacy-srl|Mendoza et al. (2026)]]的发现相反——他们认为素养越强，从 AI 中获益越多。一旦点明比较对象，两者便可兼容：Mendoza 只测量从 AI 获得的收益，Cao 则测量 AI 相对于人类替代方案的收益。信度偏低（11 个题项，α = .62），因此这些交互项只具提示性。
 - **反馈素养作为从 GenAI 使用到批判性思维的路径：** 在 421 名中国[[undergraduate-education|本科生]]中，GenAI 使用与 [[self-report-measures|自陈]] 批判性思维的关联几乎完全经由 GenAI 反馈素养传递（β=0.185，占总效应的 71.98%），且该路径随反思性思维上升而增强（moderated mediation 指数 = 0.030）（[[yan-genai-use-critical-thinking-feedback-literacy-2026|Yan 等人（2026）]]）。
 - **反馈素养预测从 AI 辅助写作中学习：** [[hawkins-feedback-literacy-ai-essay-writing|Hawkins 等人（2026）]] 发现，在一项 AI 增强的写作任务中，反馈素养是作文成绩唯一显著的正向预测因子，而 [[liu-deris-ai-feedback-literacy-uptake|Liu 与 Deris（2025）]] 开发并验证了 AI 反馈素养（AIFL）量表，并显示它预测反馈的采纳。
 - **素养与投入的循环是双向的。** 一项针对 399 名中国本科生的三波随机截距面板研究发现，AI 反馈素养预测之后的能动性投入（β = 0.222），反向路径同样强（β = 0.263），Wald 检验无法区分两者的大小（[[ai-feedback-literacy-agentic-engagement-panel-2026|Xu（2026）]]）。
@@ -88,21 +92,39 @@ connected_articles: [yu-ai-recommendation-disagreement-revision-2026, ai-feedbac
 
 - **追问是一种独立的能力，而不只是更多地寻求反馈。** 一份包含 26 个条目的 AI 反馈素养行为量表在 489 名中国本科生中完成验证，它把信息寻求与*追问和互动*区分开来：追问理由、质疑某项建议，并提出反对它的证据（[[hwang-ai-feedback-literacy-behavior-scale-2026|Hwang、Ma 与 Tu（2026）]]）。它的条目网络把可信度判断与批判性互动聚成一个密集的聚类，其中判断建议是否符合自身需要、并将其应用于当前任务，是通往其他维度的最强桥梁。
 
+- **在建议之前先作出判断会改变采纳。** 在一项有 520 名本科生的随机实验中，在看到 GPT-4o 建议之前先选择修改方案的学生，在建议与其相悖时修改得更好（百分制作文量规上 8.22 对 4.98 分），采纳的建议更少，整合得更多（[[yu-ai-recommendation-disagreement-revision-2026|Yu（2026）]]）。
+
 ## 为什么反馈素养对教育中的 AI 重要
 
 AI 在两个方向上改变反馈，两者都提高了反馈素养的赌注。其一，AI 极大地增加了反馈的*数量与即时性*（[[ai-feedback-quality|AI 反馈质量]]、[[feedback|反馈循环]]），因此学生面对的反馈多得多，必须加以分流与评估。其二，AI 生成的反馈带有独特的风险——不准确、[[hallucination-risk|幻觉]]，以及「精通的幻觉」——这要求 [[critical-thinking|批判性评估]] 的技能，以及对过度依赖和 [[llm-fallacy-misattribution|错误归因]] 的警惕。因此反馈素养成为 [[ai-literacy|AI 素养]] 的一个核心组成部分：不仅知道如何向 AI 索求反馈，还知道如何判断反馈是否值得据以行动，以及如何把它转化为真正的学习而非任务完成。
 
 [[ai-feedback-ecosystem-higher-education-2026|Bearman 与同事（2026）]] 为这份清单添上了一项进一步的要求。在他们的工作坊研究中，学生管理的不是单一反馈来源，而是一个网络：他们把教育者的评论与 AI 的输出、评分标准、课程材料与同伴放在一起权衡，而当人类反馈迟缓时，他们继续与 AI 工作作为一种权宜之计，若发现被误导则稍后修改。作者建议，学生可以通过从细粒度的任务到更广的轨迹管理这些关系，来充当自己的 human-as-the-loop，而这本身就是一种反馈素养能力。他们的警告是：薄弱或迟到的教育者评论，正是把学生推向未经验证来源的推手。
 
+- **评估质量沿两条不同的路径追踪。** Nguyen（2026）三波追踪了 556 名大学生，发现更高的人–AI 协作评估质量与更强的反馈素养相关，而反馈素养又与自我调节学习以及感知的和客观评分的迁移相关。同样的质量评分也与更少的 AI 过度依赖相关。该设计是观察性的，因此这些关联仍是一个可检验的模型，而非效应的证据（[[nguyen-human-ai-collaborative-assessment-transfer-2026|Nguyen，2026]]）。
+
 ## 与相关概念的关联
 
-反馈素养与 [[ai-feedback-quality|AI 反馈质量]] 和 [[feedback|反馈循环]] 相连（它所互补的提供侧）、[[formative-assessment|形式性评估]]（它所滋养的评估循环），以及 [[self-regulated-learning|自我调节学习]]（它所支持的 [[self-assessment|自我评价]] 与适应）。当应用于 AI 生成的反馈时，它是 [[ai-literacy|AI 素养]] 的一个子集，在协作情境中与 [[peer-assessment|同伴互评]] 相交，并对 [[writing-education|写作]] 格外关键。它也与 [[metacognition|元认知]] 和 [[trust-calibration|信任校准]] 相连——即判断反馈是否值得信任的能力。
+反馈素养与 [[ai-feedback-quality|AI 反馈质量]] 和 [[feedback|反馈循环]] 相连（它所互补的提供侧）、[[formative-assessment|形式性评估]]（它所滋养的评估循环），以及 [[self-regulated-learning|自我调节学习]]（它所支持的 [[self-assessment|自我评价]] 与适应）。当应用于 AI 生成的反馈时，它是 [[ai-literacy|AI 素养]] 的一个子集，在[[collaborative-learning|协作]]情境中与 [[peer-assessment|同伴互评]] 相交，并对 [[writing-education|写作]] 格外关键。它也与 [[metacognition|元认知]] 和 [[trust-calibration|信任校准]] 相连——即判断反馈是否值得信任的能力。
 
-据反馈行动与改善产物并不是一回事。在 22 名职前数学教师中，对 AI 与同伴反馈的选择性采纳是常态（44 段情节中有 32 段），但只有五人改善了他们所设计任务的质量——作者把这一转化差距归因于 [[evaluative-judgment|评价性判断]] 而非采纳（[[ai-peer-feedback-stem-teacher-education-2026|Oh，2026]]）。
+据反馈行动与改善产物并不是一回事。在 22 名职前[[math-education|数学]]教师中，对 AI 与同伴反馈的选择性采纳是常态（44 段情节中有 32 段），但只有五人改善了他们所设计任务的质量——作者把这一转化差距归因于 [[evaluative-judgment|评价性判断]] 而非采纳（[[ai-peer-feedback-stem-teacher-education-2026|Oh，2026]]）。
 
 [[wang-student-ai-collaboration-peer-feedback-2026|Wang 与 Guo（2026）]]把反馈素养视为可通过实践发展的能力：与生成式 AI 对话式协作以生成评语的 EFL 同伴评审者，提升的是自己判断与使用反馈的能力，而不只是他们递送的评语。
 
-**反馈素养必须同时覆盖机器来源与人来源。** [[stillman-dear-gemini-pairr-critical-ai-literacies-2026|Stillman 等（2026）]]让学生在同一个反思中评价同一份草稿上的同伴反馈与聊天机器人反馈，使这种比较本身成为学习任务。他们的学生把聊天机器人的权威排在教学者之下，而作者把这种下调解读为素养，而不是抵触。
+**反馈素养必须同时覆盖机器来源与人来源。** [[stillman-dear-gemini-pairr-critical-ai-literacies-2026|Stillman 等（2026）]]让学生在同一个[[reflection|反思]]中评价同一份草稿上的同伴反馈与[[conversational-ai|聊天机器人]]反馈，使这种比较本身成为学习任务。他们的学生把聊天机器人的权威排在教学者之下，而作者把这种下调解读为素养，而不是抵触。
+
+## 实践启示
+
+教师可以在学生自行修改之前分发一份简短的解读表，让学生先解析评语，再尝试据此行动。
+
+评估设计者可以设计一项作业，让学生依据量规对跨越质量谱系的 AI 生成作品样本进行批评，使评价 AI 评语成为被评估任务的一部分，而不是一堂单独的课。
+
+课程设计者可以把追问作为一项独立技能来教授，要求学生索要理由、质疑一项建议并提出反证。
+
+教师发展人员可以为教职工的评语设定回复时限预期，因为沉默或含糊的评语会把学生推向未经验证的来源寻求指引。
+
+研究者可以把反馈素养视为一种发展中的结果，而非固定的入口特征，因为它预测后续的投入，而且反向路径的强度相似。
+
+教师可以让同伴评审者比较同一份草稿上的聊天机器人与同伴评语，使这种比较本身成为反思的对象。
 
 ## 常见误解
 

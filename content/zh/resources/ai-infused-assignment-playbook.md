@@ -1,7 +1,7 @@
 ---
 title: "AI Infused Assignment Playbook"
 created: "2026-10-10T10:25:00-04:00"
-updated: "2026-10-10T12:03:06-04:00"
+updated: "2026-12-19T13:30:44-05:00"
 type: resource
 summary: "Sarah Lewis 的 95 页指南（CC BY 4.0），用于设计学生公开使用生成式 AI 同时仍需自己动脑思考的作业，建立在“学习即网络建构”这一论点之上，附带 17 个可调整的作业模板及评分量表、记录表和知识检测。"
 url: https://zenodo.org/records/23218828
@@ -25,6 +25,10 @@ source_updated: "2026-10-10T10:25:00-04:00"
 translation_note: "本页是英文页面的机器翻译，尚未经母语者审校。"
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: translation
+    date: "2026-12-19"
+    agent: hermes-agent
   - model: stepfun/step-5-preview:free
     role: translation
     date: "2026-10-10"

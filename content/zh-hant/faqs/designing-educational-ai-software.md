@@ -1,7 +1,7 @@
 ---
 title: "設計有效的教育 AI 軟體有哪些最佳實務與訣竅？"
 created: "2026-12-02T21:30:00-05:00"
-updated: "2026-12-02T21:30:00-05:00"
+updated: "2026-12-19T13:30:44-05:00"
 translation_of: "faqs/designing-educational-ai-software"
 source_updated: "2026-11-20T07:39:42-05:00"
 translation_note: "此頁面為英文頁面的機器翻譯，尚未經母語者審閱。"
@@ -15,6 +15,10 @@ ethics: [accessibility, equity-in-ai-education, pedagogical-safety]
 technology: [edtech-platform]
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: translation
+    date: "2026-12-19"
+    agent: hermes-agent
   - model: deepseek/deepseek-v4.1-flash-1017
     role: translation
     date: "2026-12-02"

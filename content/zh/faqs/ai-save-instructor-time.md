@@ -1,7 +1,7 @@
 ---
 title: "作为教师，人工智能如何帮我节省时间？"
 created: "2026-09-22T19:42:07-04:00"
-updated: "2026-11-29T04:35:00-05:00"
+updated: "2026-12-19T13:30:44-05:00"
 type: faq
 weight: 78
 foundations: [ai-literacy, educational-development, teacher-role]
@@ -13,6 +13,10 @@ translation_of: faqs/ai-save-instructor-time
 translation_note: "本页是英文页面的机器翻译，尚未经母语者审校。"
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: translation
+    date: "2026-12-19"
+    agent: hermes-agent
   - model: deepseek/deepseek-v4.1-flash-1017
     role: translation
     date: "2026-10-29"

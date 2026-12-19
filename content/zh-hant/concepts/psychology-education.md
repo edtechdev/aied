@@ -1,12 +1,16 @@
 ---
 title: 心理學教育
 created: "2026-12-09T04:13:18-05:00"
-updated: "2026-12-09T04:13:18-05:00"
+updated: "2026-12-19T13:30:44-05:00"
 translation_of: "concepts/psychology-education"
-source_updated: "2026-12-04T10:35:49-05:00"
+source_updated: "2026-12-15T17:05:00-05:00"
 translation_note: "此頁面為英文頁面的機器翻譯，尚未經母語者審閱。"
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: translation
+    date: "2026-12-19"
+    agent: hermes-agent
   - model: deepseek/deepseek-v4.1-flash-1017
     role: translation
     date: "2026-12-09"
@@ -29,7 +33,7 @@ connected_articles: [richmond-nicholls-genai-psych-feedback-ai-literacies, baudi
 
 ## 值得思考的問題
 
-- 心理學學生是高等教育裡最容易招募的樣本，因此大多數「學生與 AI」的研究，其實是關於心理學學生的研究。一份來自參與者池的發現，能告訴你關於你自己課程的什麼，又不能告訴你什麼？
+- 心理學學生是高等教育裡最容易招募的樣本，因此大多數「[[student-ai-interaction|學生與 AI]]」的研究，其實是關於心理學學生的研究。一份來自參與者池的發現，能告訴你關於你自己課程的什麼，又不能告訴你什麼？
 - 一份生成的題庫可以達到可接受的信度標準，卻幾乎只測到記憶層次。對學生拿到的成績而言，哪一件事更重要：分數前後一致，還是題目真的測到這個學位所宣稱的能力？
 - R-Tutor 研究在統計課裡提示模型去引導，而不是去給答案。如果家教把答案扣住不給，那麼它教了什麼，是一個有問必答的[[conversational-ai|聊天機器人]]所教不了的？
 - 諮商學員曾與一位順從、情緒平淡、文化中立的模擬個案練習。這三項特質裡，哪一項最令你擔心學員第一次接真實個案時的表現，為什麼？
@@ -43,7 +47,7 @@ connected_articles: [richmond-nicholls-genai-psych-feedback-ai-literacies, baudi
 
 ## 心理學為何主導這批文獻
 
-有三個條件解釋了這樣的量。心理學系設有參與者池，所以要招募數百位[[undergraduate-education|大學生]]填一份問卷，幾乎不花成本。教學與學習的學術研究在這個學科裡根基穩固，這給了講師一條發表課程層級成果的路，而醫學與法律主要是透過認證來走這條路。而且這個領域所研究的構念——動機、自我效能、回饋、[[critical-thinking|批判性思考]]——正是 AI 文獻想要測量的同一批構念，這使心理學成為發展與驗證工具的自然場所。
+有三個條件解釋了這樣的量。心理學系設有參與者池，所以要招募數百位[[undergraduate-education|大學生]]填一份問卷，幾乎不花成本。教學與學習的學術研究在這個學科裡根基穩固，這給了[[teacher-role|講師]]一條發表課程層級成果的路，而醫學與法律主要是透過認證來走這條路。而且這個領域所研究的構念——動機、自我效能、回饋、[[critical-thinking|批判性思考]]——正是 AI 文獻想要測量的同一批構念，這使心理學成為發展與驗證工具的自然場所。
 
 結果是一批「學科是場景、而不是主題」的文獻。一項在五所大學、991 位大學生（其中 300 位是心理學主修）中做的調查，告訴你一般學生如何使用 AI；它不會告訴你，心理學學位是否應該要求一門禁用這項工具的統計課。這兩個問題都值得問，而這個區別的存在，正是為了第二個問題。
 
@@ -55,6 +59,8 @@ connected_articles: [richmond-nicholls-genai-psych-feedback-ai-literacies, baudi
 
 統計是第三條，也是證據最強的介入。[[ai-tutor-statistical-programming-adoption-2026|Préau 與同事]]在圖賓根為心理學大學生的一門整學期 R 程式設計課程，部署了一套專為此打造的「R-Tutor」，採預先註冊的[[longitudinal-research|縱貫設計]]，並提示家教去引導而不是給答案。
 
+**一個大學部課程中以查證為重點的重新設計。** Toffolo、Vaassens 與 Hargis（2026）重新設計一門三年級心理學課程的兩份作業，讓學生生成一份學術文本、對照課程讀物查核其來源，並反思他們的使用。在 51 位學生中，自陳的 GenAI 素養從 79.88 上升到 93.76，批判性評估從 19.27 上升到 23.45，而經驗較少的學生總增益更大；這個未設對照的前後測設計無法顯示因果或持久的效果（[[toffolo-critical-ai-engagement-sotl-2026|Toffolo 等人（2026）]]）。
+
 有一本編著用課程、而不是用研究來組織同一個問題。[[integrating-generative-ai-in-psychology-courses|《將生成式 AI 融入心理學課程》]]收錄了心理學教學學會的二十一篇記述，依講師即將要教的課程分組：基礎與跨切面、臨床與諮商，以及包含統計的[[research-methods-aied|研究方法]]。它的章節是實務者報告而不是研究，證據強度也參差不齊，但它們提供了這裡的實驗文獻所不能提供的東西，也就是真的在特定課堂裡跑過的設計。其中有三項承諾反覆出現：先讓學生有階段性的取用權，使他們有東西可以拿來評判工具；要求查證並讓查證看得見；以及把「講師判斷何時不該使用這項工具」本身當成預期的學習成果。
 
 ## 臨床與諮商訓練
@@ -65,13 +71,15 @@ connected_articles: [richmond-nicholls-genai-psych-feedback-ai-literacies, baudi
 
 [[armagan-bogatekin-ai-attitudes-psychology-trainees-2026|Armagan-Bogatekin]] 對 286 位心理學學生與心理治療學員在六個領域上建模，並在每一個領域都找到三到四個潛在類別。沒有「平均學員」這種東西：懷疑、學習焦慮、工作焦慮與風險關切各自形成不同的剖面，而這些剖面又隨工具是回饋輔助還是治療建議系統而不同。
 
-第二項模擬個案研究從焦慮轉向評量。[[bernal-suarez-virtual-patient-suicide-risk-assessment-2026|Bernal-Suárez 與 González-Martín（2026）]]讓 21 位應屆畢業生訪談一位 LLM 病人，並施測哥倫比亞篩檢量表：信心上升了，但有 38.1% 把病人評在高度風險類別之下，而逐字稿編碼把錯誤分成兩類——從未問出口的問題，以及後來被撤回的揭露。
+第二項模擬個案研究從焦慮轉向評量。[[bernal-suarez-virtual-patient-suicide-risk-assessment-2026|Bernal-Suárez 與 González-Martín（2026）]]讓 21 位應屆畢業生訪談一位 [[llm|LLM]] 病人，並施測哥倫比亞篩檢量表：信心上升了，但有 38.1% 把病人評在高度風險類別之下，而逐字稿編碼把錯誤分成兩類——從未問出口的問題，以及後來被撤回的揭露。
+
+**督導回饋可以用一個微調的開放模型來規模化。** Li、Xie 與 Lan（2026）以專家標註的諮商師回應訓練一個對抵抗有意識的回饋督導模型，並在與在職諮商師進行的隨機三組試驗中測試；完整的結構化回饋改善了督導評定的全部四個實務面向，而單一分數則沒有（[[li-resistance-feedback-counselor-training-2026|Li 等人（2026）]]）。該試驗測試的是在職專業訓練，而非職前課程，且其成果是督導對書面回應的評分，而非當事人成果。
 
 ## 心理學學生知道什麼、相信什麼、實際做什麼
 
 學生端的證據是這批文獻裡最大的一塊，也是對這個學科最不具針對性的一塊。
 
-知識與判斷：[[mental-health-literacy-students-llms-2026|Richter 與同事]]讓 150 位心理學學生分類 30 句心理健康陳述，並與四個 LLM 各跑 80 次加以比較；[[reed-ai-literacy-ethical-judgment-scenarios-2026|Reed 與同事]]則檢驗[[ai-literacy|AI 素養]]是否能預測應用層面的倫理判斷，對象是 531 位大學生與六則情境短文。
+知識與判斷：[[mental-health-literacy-students-llms-2026|Richter 與同事]]讓 150 位心理學學生分類 30 句心理健康陳述，並與四個 LLM 各跑 80 次加以比較；[[reed-ai-literacy-ethical-judgment-scenarios-2026|Reed 與同事]]則檢驗[[ai-literacy|AI 素養]]是否能預測應用層面的[[ethics|倫理]]判斷，對象是 531 位大學生與六則情境短文。
 
 傾向：[[critical-genai-use-predictors|Hefter、Paaßen 與 Berthold]]發現，批判性地使用 GenAI 可由知識預測，而知識分別以[[self-report-measures|自我報告]]與客觀測驗測量。其餘的解釋力來自知識論取向與智識價值觀；[[hu-psychological-predictors-continued-chatgpt-use-2026|Hu]] 發現持續使用由[[trust|信任]]與學業[[self-efficacy|自我效能]]中介，而[[anxiety-and-stress|AI 焦慮]]削弱了第一條連結；[[hawkins-feedback-literacy-ai-essay-writing|Hawkins 與同事]]在一項模擬的 AI 輔助寫作任務中發現，回饋素養是論文成績唯一顯著的預測因子（β = 0.46）。
 
@@ -93,7 +101,7 @@ connected_articles: [richmond-nicholls-genai-psych-feedback-ai-literacies, baudi
 
 當一篇論文說「鷹架」或「批判性思考」時，要問清楚它指的是哪一個理論的版本：同一個詞在每個理論裡做的工作都不一樣。
 
-## 對心理學講師的意涵
+## 對實務的意涵
 
 - **先決定這個學位是為了什麼，再決定 AI 可以做什麼。** 心理學畢業生需要能評判證據、設計研究、解讀統計。如果這些就是目標成果，那麼評量問題就是：還有哪些任務能提供這些成果的證據。
 - **把統計課當成測試案例。** 它在這個學科裡有最強的介入證據（R-Tutor），也最明顯有把 AI 當計算機、而不是當家教的誘惑。

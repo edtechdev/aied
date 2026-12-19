@@ -1,7 +1,7 @@
 ---
 title: 理论与框架
 created: "2026-09-19T05:40:00-04:00"
-updated: "2026-12-12T12:20:27-05:00"
+updated: "2026-12-19T13:30:44-05:00"
 type: concept
 foundations: [ai-education, theory-development-aied, philosophy-of-ai-in-education]
 pedagogy: [learning-theories]
@@ -9,10 +9,14 @@ assessment: [assessment-validity, item-response-theory]
 methods: [research-methods-aied]
 confidence: high
 translation_of: concepts/theories-and-frameworks
-source_updated: "2026-12-11T16:40:00-05:00"
+source_updated: "2026-12-15T07:57:47-05:00"
 translation_note: "本页是英文页面的机器翻译，尚未经母语者审校。"
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: translation
+    date: "2026-12-19"
+    agent: hermes-agent
   - model: stepfun/step-5-preview:free
     role: translation
     date: "2026-10-09"
@@ -43,13 +47,13 @@ connected_articles: [genai-chatbots-language-learning-affordances-review-2026, a
 
 ## 引言
 
-每一个 AI 辅导系统、反馈系统与仪表盘都嵌有关于人如何学习的假设，无论设计者是否声明。这份清单收集这些假设所出自的理论、框架与模型，大致按当前研究文献依赖它们的程度排序，并简要说明各自的长处。这三个标签之间的区别是真实但次要的，其要点放在文末概括，而不当作主题。实践上重要的是一个论断依赖哪个透镜，以及那个透镜能否支撑这个论断。
+每一个 AI 辅导系统、[[feedback|反馈]]系统与仪表盘都嵌有关于人如何学习的假设，无论设计者是否声明。这份清单收集这些假设所出自的理论、框架与模型，大致按当前研究文献依赖它们的程度排序，并简要说明各自的长处。这三个标签之间的区别是真实但次要的，其要点放在文末概括，而不当作主题。实践上重要的是一个论断依赖哪个透镜，以及那个透镜能否支撑这个论断。
 
 ## 文献所应用的学习理论
 
 这些解释机制：它们点出承担工作的那些部分，并预测当这些部分改变时会发生什么。在 AI 文献中，它们大多从心理学和[[learning-sciences|学习科学]]借来，被用作围绕一件新工具的解释框架。
 
-- **[[learning-theories|学习理论（总括）]]** —— 整个家族，包括[[behaviorism|行为主义]]与[[constructivist|建构主义]]这两个经典极点，以及"名义上建构主义、实践上行为主义"这一在 AI 实现中反复出现的差距。联结主义与认知负荷理论也在此覆盖。
+- **[[learning-theories|学习理论（总括）]]** —— 整个家族，包括[[behaviorism|行为主义]]与[[constructivist|建构主义]]这两个经典极点，以及"名义上建构主义、实践上行为主义"这一在 AI 实现中反复出现的差距。联结主义与[[cognitive-load-theory|认知负荷理论]]也在此覆盖。
 - **[[constructivist|建构主义]]** —— 学习即主动建构知识。它支撑了[[project-based-learning|项目式]]工作、对话式[[intelligent-tutoring|AI 辅导]]，以及"操练—反馈系统违背了自己声明的教学法"这一批评。
 - **[[sociocultural-learning|社会文化理论]]** —— 学习由工具与社会互动中介，这正是 AI 被理论化为一种中介性造物、而非单纯辅助的原因。
 - **[[mindset|思维模式]] 与 [[belonging|归属感]]** —— 两种关于自我的信念，用来解释坚持性：能力是否被视为可发展的，以及学生是否被算作其知识正被提供的那一群体的成员。两者都不是工具的属性，因此无论使用什么技术，二者都适用。
@@ -66,7 +70,7 @@ connected_articles: [genai-chatbots-language-learning-affordances-review-2026, a
 
 - **[[self-regulated-learning|自我调节学习]]** —— 对自身学习进行计划、监控与评价。这是追问 AI 支持是否触及关键阶段、还是只触及执行阶段的主力构念。
 - **[[metacognition|元认知]]** —— 对自己思考的思考；当 AI 被指责替学生思考时，最常被点名的构念。
-- **[[motivation|动机]]** —— 学习者为何投入，也是把 AI 研究中的参与与学习区分开的构念。
+- **[[motivation|动机]]** —— [[learners|学习者]]为何投入，也是把 AI 研究中的参与与学习区分开的构念。
 - **[[self-efficacy|自我效能]]** —— 对自身能力的信念，区别于胜任，且常作为 AI 使用与结果之间的中介。
 - **[[agency|能动性]]** —— 谁在主导工作：该领域"控制对自主"张力背后的构念，也是最新理论中委派式能动性机制背后的构念。
 - **[[desirable-difficulties|有益的困难]]**、**[[retrieval-spacing-interleaving|提取、间隔与交错]]**与**[[refutation-text|驳论文本]]** —— 使摩擦具有教学价值的发现，应用于"AI 应当做多少"的决策。
@@ -117,7 +121,7 @@ connected_articles: [genai-chatbots-language-learning-affordances-review-2026, a
 
 两个相邻页面刻意谈的是别的事。[[philosophy-of-ai-in-education|Philosophy of AI in education]]（AI 教育的哲学）提规范性与概念性问题——教育是*为了什么*、机器能否教书——不预测效应量；一项研究可以在哲学上天真而在理论上健全，或反之。[[theory-development-aied|Theory development]]（理论发展）是建构、借用与修订理论的元活动，包括"大量[[ai-education|AIED]]工作应用既有理论而非检验理论"这一常设批评。收集框架是一项编目工作；理论发展关乎产出与修订它们。[[learning-environments-as-systems|作为系统的学习环境]]是第三个邻页。它不是关于学习的理论，也不预测效应量，而是关于分析单元的一种立场：学习环境是一个各部分相互作用的多层系统，因此一项研究测量的层次是一项理论决定，而不是抽样上的便利。
 
-## 当问题很实际时如何选择透镜
+## 实践启示
 
 - **教师**从问题出发可以倒推：如果学习者不投入，[[icap-framework|ICAP]]与[[self-determination-theory|SDT]]点出不同的原因、建议不同的解法；如果问题是要不要采纳某个工具，[[technology-acceptance-model|采纳模型]]与[[samr-model|SAMR]]问的是不同的事。
 - **学习设计者**从设计框架中获益最多——[[universal-design-for-learning|UDL]]、[[learning-design|学习设计]]与[[scaffolding|脚手架]]——再配上一个预测"支架撤除时会发生什么"的理论。
@@ -127,6 +131,8 @@ connected_articles: [genai-chatbots-language-learning-affordances-review-2026, a
 ## 框架做不到的事
 
 框架不是证据。它们通常从 LLM 之前的语境中借来，由应用者本地化，可以充当品牌，而阶段模型会招致打勾式的采纳——报告的是沿级别的移动而非学习。凡依托框架的论断，都应结合[[limitations-in-aied-research|该领域贯穿性的局限]]、测量了结果的那个工具的[[assessment-validity|效度]]，以及[[self-report-measures|自陈]]的已知限度来读。
+
+**框架不会自己转化为任务。** [[dawson-owl-assessment-frameworks-tasks-ai-2026|Dawson 等（2026）]]依据澳大利亚国家 AI 评估框架，对 33 个[[higher-ed|大学]][[assessment|评估]]设计进行了编码，发现当要求与熟悉的任务常规相匹配时，对齐才汇聚起来；当可迁移的术语需要本地解释或项目权限时，对齐则几乎消失。他们呼吁的是经过操作的转化，而不是更严格的定义。
 
 机制—理论的一致性仍可能是决定性的：一项对 55 项 AI 支持的[[game-based-learning|游戏化学习]]研究的主题综述发现，有效性取决于 AI 机制是否落实了它本应服务的教学法，而非算法复杂度（[[ai-game-based-learning-systematic-review-2026|Kaşarcı 与 Yurt（2026）]]）。
 

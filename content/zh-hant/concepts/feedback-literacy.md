@@ -1,12 +1,16 @@
 ---
 title: 回饋素養
 created: "2026-12-09T04:20:46-05:00"
-updated: "2026-12-15T20:30:00-05:00"
+updated: "2026-12-19T13:30:44-05:00"
 translation_of: "concepts/feedback-literacy"
-source_updated: "2026-12-13T08:05:00-05:00"
+source_updated: "2026-12-19T10:25:39-05:00"
 translation_note: "此頁面為英文頁面的機器翻譯，尚未經母語者審閱。"
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: translation
+    date: "2026-12-19"
+    agent: hermes-agent
   - model: deepseek/deepseek-v4.1-flash-1017
     role: translation
     date: "2026-12-09"
@@ -59,7 +63,7 @@ connected_articles: [yu-ai-recommendation-disagreement-revision-2026, ai-feedbac
 
 - **回饋素養作為 AI 回饋價值的調節變項：** [[mendoza-ai-feedback-feedback-literacy-srl|Mendoza et al. (2026)]] 顯示，回饋素養調節 ChatGPT 接受度與[[self-regulated-learning|自我調節學習]]之間的關聯：素養較強的學生從 AI 回饋中感知到更大的 SRL 效益，素養較弱的學生則效果有限、甚至為負（[[cognitive-offloading|過度依賴]]）。回饋素養是學生能否「理解」AI 回饋的邊界條件。
 
-- **AI 與人的比較會隨回饋素養而反轉。** 相較於固定的人類基準，回饋素養較弱的學習者從 AI 回饋得到的收益多於教育者撰寫的評語，而在平均素養水準上兩種條件相當（[[cao-one-layer-two-layer-ai-feedback-2026|Cao et al. (2026)]]）。兩個素養交互項皆為負：立即給出答案加解釋為 B = -2.72，SE = 1.09，p = .013；提示優先的分層為 B = -2.10，SE = 0.96，p = .029。這與[[mendoza-ai-feedback-feedback-literacy-srl|Mendoza et al. (2026)]]的發現相反——他們認為素養越強，從 AI 獲益越多。一旦點明比較對象，兩者便可相容：Mendoza 只測量從 AI 獲得的收益，Cao 則測量 AI 相對於人類替代方案的收益。信度偏低（11 個題項，α = .62），因此這些交互項僅具提示性。
+- **AI 與人的比較會隨回饋素養而反轉。** 相較於固定的人類基準，回饋素養較弱的[[learners|學習者]]從 AI 回饋得到的收益多於教育者撰寫的評語，而在平均素養水準上兩種條件相當（[[cao-one-layer-two-layer-ai-feedback-2026|Cao et al. (2026)]]）。兩個素養交互項皆為負：立即給出答案加解釋為 B = -2.72，SE = 1.09，p = .013；提示優先的分層為 B = -2.10，SE = 0.96，p = .029。這與[[mendoza-ai-feedback-feedback-literacy-srl|Mendoza et al. (2026)]]的發現相反——他們認為素養越強，從 AI 獲益越多。一旦點明比較對象，兩者便可相容：Mendoza 只測量從 AI 獲得的收益，Cao 則測量 AI 相對於人類替代方案的收益。信度偏低（11 個題項，α = .62），因此這些交互項僅具提示性。
 
 - **回饋素養作為從 GenAI 使用到批判性思考的路徑：** 在 421 位中國[[undergraduate-education|大學部學生]]中，GenAI 使用與[[self-report-measures|自陳]]批判性思考的關聯幾乎完全透過 GenAI 回饋素養（β=0.185，佔總效果的 71.98%），且該路徑隨反思性思考上升而增強（調節式中介指數 = 0.030）（[[yan-genai-use-critical-thinking-feedback-literacy-2026|Yan et al. (2026)]]）。
 
@@ -88,21 +92,39 @@ connected_articles: [yu-ai-recommendation-disagreement-revision-2026, ai-feedbac
 
 - **探問本身就是一項能力，而不只是更多的尋求。** 一份以 489 位中國大學部學生驗證的 26 題 AI 回饋素養行為量表，把資訊尋求與*探問與互動*分開：要求理由、質疑一項建議，以及提出反駁它的證據（[[hwang-ai-feedback-literacy-behavior-scale-2026|Hwang, Ma & Tu (2026)]]）。其題目網絡把可信度判斷與批判性互動放在同一個密集叢集，並以「判斷建議是否符合自身需求」與「應用於當前任務」作為通往其他向度最強的橋樑。
 
+- **在獲得建議前先下定判斷，會改變採納方式。** 在一項有 520 位大學部學生的隨機實驗中，先選定修訂方向再看到 GPT-4o 建議的學生，在建議與其相左時修訂得更好（在 100 分制論文評分規準上為 8.22 對 4.98 分），採納較少建議，但整合了更多建議（[[yu-ai-recommendation-disagreement-revision-2026|Yu（2026）]]）。
+
 ## 回饋素養為何對教育中的 AI 重要
 
 AI 以兩個方向改變回饋，兩者都提高了回饋素養的重要性。第一，AI 大幅增加回饋的*數量與即時性*（[[ai-feedback-quality|AI 回饋品質]]、[[feedback|回饋迴圈]]），學生因而面對遠更多的回饋，必須加以篩選與評估。第二，AI 生成的回饋帶有獨特的風險——不準確、[[hallucination-risk|幻覺]]與「精熟的錯覺」——需要[[critical-thinking|批判性評估]]能力，以及對過度依賴與[[llm-fallacy-misattribution|錯誤歸因]]的警覺。回饋素養因此成為[[ai-literacy|AI 素養]]的核心成分：不僅要知道如何向 AI 提示以取得回饋，還要知道如何判斷該回饋是否值得據以行動，以及如何把它轉化為真正的學習，而不是完成任務。
 
 [[ai-feedback-ecosystem-higher-education-2026|Bearman 與其同事（2026）]]在這份清單上再加一項要求。在他們的工作坊研究中，學生管理的不是單一回饋來源，而是一個網絡：他們把教育者的評語與 AI 產出、評分規準、課程材料及同儕相互權衡，而當人類回饋來得慢時，他們會繼續以 AI 作為權宜做法，若日後發現它誤導了自己再行修改。作者建議，學生可以作為自己的「人在迴路中」，從細微任務到更長遠的軌跡來管理這些關係，而這本身就是一項回饋素養能力。他們的警告是：薄弱或遲來的教育者評語，正是把學生推向未經驗證來源的原因。
 
+- **評量品質沿著兩條不同的路徑運作。** Nguyen（2026）追蹤 556 位大學生三個波次，發現較高的人—AI 協作評量品質與較強的回饋素養相關，而回饋素養又與自我調節學習、以及自陳與客觀計分的遷移皆相關。同一項品質評分也與較少的 AI 過度依賴相關。此設計為觀察性研究，因此這些關聯仍是一個可檢驗的模型，而不是效果的證據（[[nguyen-human-ai-collaborative-assessment-transfer-2026|Nguyen，2026]]）。
+
 ## 與相關概念的連結
 
-回饋素養連結到[[ai-feedback-quality|AI 回饋品質]]與[[feedback|回饋迴圈]]（它所補充的提供端）、[[formative-assessment|形成性評量]]（它所滋養的評量循環）與[[self-regulated-learning|自我調節學習]]（它所支持的[[self-assessment|自我評量]]與調適）。應用於 AI 生成的回饋時，它是[[ai-literacy|AI 素養]]的子集；在協作情境中與[[peer-assessment|同儕評量]]交會，且對[[writing-education|寫作教育]]尤其關鍵。它也連結到[[metacognition|後設認知]]與[[trust-calibration|信任校準]]——判斷回饋是否值得信任的能力。
+回饋素養連結到[[ai-feedback-quality|AI 回饋品質]]與[[feedback|回饋迴圈]]（它所補充的提供端）、[[formative-assessment|形成性評量]]（它所滋養的評量循環）與[[self-regulated-learning|自我調節學習]]（它所支持的[[self-assessment|自我評量]]與調適）。應用於 AI 生成的回饋時，它是[[ai-literacy|AI 素養]]的子集；在[[collaborative-learning|協作]]情境中與[[peer-assessment|同儕評量]]交會，且對[[writing-education|寫作教育]]尤其關鍵。它也連結到[[metacognition|後設認知]]與[[trust-calibration|信任校準]]——判斷回饋是否值得信任的能力。
 
-據回饋行動，不等於改善成品。在 22 位職前數學教師中，選擇性接受 AI 與同儕回饋是常態（44 個事件中有 32 個），但只有五位改善了其設計任務的品質——作者把這個轉譯落差歸因於[[evaluative-judgment|評價判斷]]，而不是採納（[[ai-peer-feedback-stem-teacher-education-2026|Oh, 2026]]）。
+據回饋行動，不等於改善成品。在 22 位職前[[math-education|數學]]教師中，選擇性接受 AI 與同儕回饋是常態（44 個事件中有 32 個），但只有五位改善了其設計任務的品質——作者把這個轉譯落差歸因於[[evaluative-judgment|評價判斷]]，而不是採納（[[ai-peer-feedback-stem-teacher-education-2026|Oh, 2026]]）。
 
 [[wang-student-ai-collaboration-peer-feedback-2026|Wang 與 Guo（2026）]]把回饋素養視為可透過實作發展的能力：與生成式 AI 對話式合作以產生評語的 EFL 同儕評閱者，改善了自己判斷與使用回饋的能力，而不只是他們所交付的評語。
 
-**回饋素養必須同時涵蓋機器與人類的來源。** [[stillman-dear-gemini-pairr-critical-ai-literacies-2026|Stillman et al. (2026)]] 要求學生在同一份反思中，評估同一份草稿上的同儕回饋與聊天機器人回饋，使比較本身成為學習任務。他們的學生把聊天機器人的權威，相對於講師而下調，而作者把這種下調解讀為素養，而不是不情願。
+**回饋素養必須同時涵蓋機器與人類的來源。** [[stillman-dear-gemini-pairr-critical-ai-literacies-2026|Stillman et al. (2026)]] 要求學生在同一份[[reflection|反思]]中，評估同一份草稿上的同儕回饋與[[conversational-ai|聊天機器人]]回饋，使比較本身成為學習任務。他們的學生把聊天機器人的權威，相對於講師而下調，而作者把這種下調解讀為素養，而不是不情願。
+
+## 對實務的意涵
+
+教師可以在學生自行修訂前先發下一份簡短的詮釋表，讓他們在嘗試據回饋行動之前先解析評語。
+
+評量設計者可以設計一項作業，讓學生依評分規準批判一份跨越品質光譜的 AI 生成作品樣本，使評估 AI 評語成為被評量任務的一部分，而不是另外一課。
+
+課程設計者可以把探問教成一項獨立技能，要求學生請求理由、質疑一項建議並提出反證。
+
+師資培育者可以為教職員的回饋訂出回覆時限，因為沉默或含糊的評語會讓學生轉向未經查證的來源尋求指引。
+
+研究者可以把回饋素養視為一項發展中的成果，而不是固定的起點特質，因為它能預測後續的投入，而反向路徑的強度相近。
+
+教師可以讓同儕評閱者比較同一份草稿上的聊天機器人與同儕評語，使比較本身成為反思的對象。
 
 ## 常見誤解
 

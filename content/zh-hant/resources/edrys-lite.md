@@ -1,7 +1,7 @@
 ---
 title: "edrys-Lite"
 created: "2026-12-02T21:30:00-05:00"
-updated: "2026-12-02T21:30:00-05:00"
+updated: "2026-12-19T13:30:44-05:00"
 type: resource
 summary: "一個開源、以瀏覽器運作的遠距實驗室教室：學生以連結加入、在某個測站共用真實設備，並在房間中協作；本地開發伺服器可讓 AI 代理建置實驗，另有家教代理在實驗進行中回答學生問題。"
 url: https://edrys-labs.github.io/
@@ -25,6 +25,10 @@ source_updated: "2026-12-01T18:30:00-05:00"
 translation_note: "此頁面為英文頁面的機器翻譯，尚未經母語者審閱。"
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: translation
+    date: "2026-12-19"
+    agent: hermes-agent
   - model: deepseek/deepseek-v4.1-flash-1017
     role: translation
     date: "2026-12-02"

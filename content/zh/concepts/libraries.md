@@ -12,12 +12,16 @@ level: [higher ed, adult learning]
 page_kind: [synthesis]
 confidence: medium
 connected_resources: [public-ai-libraries]
-updated: "2026-12-09T17:00:00-05:00"
+updated: "2026-12-19T13:30:44-05:00"
 translation_of: "concepts/libraries"
-source_updated: "2026-11-30T07:52:09-05:00"
+source_updated: "2026-12-15T07:57:47-05:00"
 translation_note: "本页是英文页面的机器翻译，尚未经母语者审校。"
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: translation
+    date: "2026-12-19"
+    agent: hermes-agent
   - model: deepseek/deepseek-v4.1-flash-1017
     role: translation
     date: "2026-11-29"
@@ -43,7 +47,7 @@ connected_articles: [kolawole-ai-library-employment-competencies-review-2026, og
 - 参考台曾经回答事实性问题。当[[conversational-ai|聊天机器人]]几秒钟就答完，这项服务是为了什么 —— 而原来负责它的人员又该做什么？
 - [[meta-analysis-systematic-review|系统综述]]发现 AI 采用集中在参考与编目，而资金是最常被提及的障碍。真正的约束是钱、员工技能，还是缺少一个关于图书馆为何存在的决定？
 - 图书馆系统能看到课程级工具永远看不到的整个人群：借阅者、非借阅者、社区成员。这使图书馆成为承载公共 AI 获取的合适场所，还是集中监控的错误场所？
-- [[ai-literacy|AI 素养]]与信息素养都由图书馆员教授，也都缺少成熟的评估。图书馆应当把两者合并为一个项目，还是保持框架各自独立？
+- [[ai-literacy|AI 素养]]与信息素养都由图书馆员教授，也都缺少成熟的[[assessment|评估]]。图书馆应当把两者合并为一个项目，还是保持框架各自独立？
 
 ## 引言
 
@@ -55,13 +59,13 @@ connected_articles: [kolawole-ai-library-employment-competencies-review-2026, og
 
 一项对 2020 至 2024 年间发表的 29 项研究的系统综述把 AI 采用组织为六个维度 —— 技术服务、参考与信息服务、行政服务与流通、馆藏发展、信息素养与用户教育，以及[[educational-development|专业发展]]与协作 —— 并发现重心在参考：用于回答方向性与快速参考问题的 AI 出现在 34.48% 的综述研究中，编目与聊天转录参考各以 27.58% 紧随其后（[[ayinde-ai-academic-libraries-systematic-review-2026|Ayinde、Ebiefung 与 Oladokun，2026]]）。同一综述记录了采用文献通常会淡化的内容：资金在 48.28% 的研究中被列为关键障碍，技术技能缺口与数据质量差占 58.62%，对失业的恐惧占 13.79%。
 
-这一分布之所以重要，是因为它描述的是一家图书馆在自动化其工作中本就属于事务性的部分 —— 方向性问题、目录记录、聊天转录 —— 而判断密集的工作仍由人承担。这与教学证据一致：当推荐器最不自信时被咨询的嵌入式图书馆员，处理的多数是来源评价问题，而不是查找问题（[[ai-assisted-seminar-learning-information-literacy-2026|Huang，2026]]）。
+这一分布之所以重要，是因为它描述的是一家图书馆在自动化其工作中本就属于事务性的部分 —— 方向性问题、目录记录、聊天转录 —— 而判断密集的工作仍由人承担。这与教学证据一致：当[[recommender-systems-and-learning-paths|推荐器]]最不自信时被咨询的嵌入式图书馆员，处理的多数是来源评价问题，而不是查找问题（[[ai-assisted-seminar-learning-information-literacy-2026|Huang，2026]]）。
 
 一项覆盖十年的整合性综述梳理了开放获取的出版物，把这一运动描绘为从任务特定的自动化转向对话式协助与可问责的服务。[[ogungbo-ai-library-services-integrative-review-2026|Ogungbo（2026）]]报告了五种趋势：应用范围不断扩大、对对话式帮助的期望上升、馆员与用户对 AI 素养的需求更强、各地区与机构间的获取不均衡，以及对可靠性的审视日益增加。这些趋势背后的结果证据很薄——多数依赖于少数几项小规模的服务评估——而该综述是整合性的，并未提出新的数据库导出或引文网络。
 
 ## 搜索层在移动
 
-图书馆的发现系统不再是通往记录的唯一路径。在一项对 236 名美国大学生的调查中，搜索引擎在学术检索中仍占主导，但生成式 AI 已成为一个重要来源，年轻学生与国际学生更可能使用它，重度使用者对答案更满意（[[lund-ai-information-seeking-chatbots-libraries-2026|Lund 等，2026]]）。行为数据让[[self-report-measures|自陈]]变得复杂：在中国一所大学，覆盖 320 万次交易的九年借阅记录显示，在 2023 年 1 月的生成式 AI 断点处没有水平或趋势变化，尽管一项对 368 名学生的平行调查发现替代性 AI 使用与继续使用纸质书的意愿下降弱相关（[[huang-genai-academic-information-resources-2026|Huang 等，2026]]）。诚实的读法是：替代在陈述偏好中真实存在，在行为中却不均衡 —— 这正是图书馆有能力测量、而一门课程无法测量的那种差距。
+图书馆的发现系统不再是通往记录的唯一路径。在一项对 236 名美国[[higher-ed|大学]]生的调查中，搜索引擎在学术检索中仍占主导，但生成式 AI 已成为一个重要来源，年轻学生与国际学生更可能使用它，重度使用者对答案更满意（[[lund-ai-information-seeking-chatbots-libraries-2026|Lund 等，2026]]）。行为数据让[[self-report-measures|自陈]]变得复杂：在中国一所大学，覆盖 320 万次交易的九年借阅记录显示，在 2023 年 1 月的生成式 AI 断点处没有水平或趋势变化，尽管一项对 368 名学生的平行调查发现替代性 AI 使用与继续使用纸质书的意愿下降弱相关（[[huang-genai-academic-information-resources-2026|Huang 等，2026]]）。诚实的读法是：替代在陈述偏好中真实存在，在行为中却不均衡 —— 这正是图书馆有能力测量、而一门课程无法测量的那种差距。
 
 ## 教学、人员与研究基础
 
@@ -71,7 +75,7 @@ connected_articles: [kolawole-ai-library-employment-competencies-review-2026, og
 
 人员是各项综述与替代叙事分歧之处。[[kolawole-ai-library-employment-competencies-review-2026|Kolawole 与 Osuagwu（2026）]]开展了一次 PRISMA 检索，把 1,684 条记录收窄到 42 项研究，发现的是角色转型而非替代：专门的 AI 馆员岗位、被吸收进参考、教学、元数据与管理工作的 AI 职责，以及由 AI 与[[statistics-and-data-science-education|数据素养]]、对机器输出的[[critical-thinking|批判性评价]]所引领的五个反复出现的能力簇。他们的培训发现是最实用的那一个——文献期待[[professional-training|技能再造]]，却很少报告有结构化的支持。
 
-那批文献把技能再造计为"有"或"无"；一篇单机构评论则追问谁被算在其中。Murph 论证说，面向图书馆员工的培训项目指的是管理者与[[librarians|图书馆员]]，而承担了这些工具如今所触及的许多工作的辅助人员与勤工助学学生雇员被留在外面——这些学生依据修订后的 1938 年《公平劳动标准法》属于雇员，而图书馆正依赖他们低薪的工时。要求那些最无力拒绝的人去试用 AI 工具的主管，把采用变成了对地位最低者的一场试验，这使培训缺口首先是一个"谁算作员工"的问题，其次才是工时的问题（[[murph-ai-labor-academic-libraries-2025|Murph，2025]]）。
+那批文献把技能再造计为"有"或"无"；一篇单机构评论则追问谁被算在其中。Murph 论证说，面向图书馆员工的培训项目指的是[[administrator|管理者]]与[[librarians|图书馆员]]，而承担了这些工具如今所触及的许多工作的辅助人员与勤工助学学生雇员被留在外面——这些学生依据修订后的 1938 年《公平劳动标准法》属于雇员，而图书馆正依赖他们低薪的工时。要求那些最无力拒绝的人去试用 AI 工具的主管，把采用变成了对地位最低者的一场试验，这使培训缺口首先是一个"谁算作员工"的问题，其次才是工时的问题（[[murph-ai-labor-academic-libraries-2025|Murph，2025]]）。
 
 ## 公共获取作为一个 AI 问题
 

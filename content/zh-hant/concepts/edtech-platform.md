@@ -2,9 +2,9 @@
 connected_resources: [lesson-md, liascript, onmicro-ai, teacher-dev]
 title: 教育科技平台
 created: "2026-12-09T04:28:17-05:00"
-updated: "2026-12-15T20:30:00-05:00"
+updated: "2026-12-19T13:30:44-05:00"
 translation_of: "concepts/edtech-platform"
-source_updated: "2026-12-04T14:25:00-05:00"
+source_updated: "2026-12-15T20:30:00-05:00"
 translation_note: "此頁面為英文頁面的機器翻譯，尚未經母語者審閱。"
 contributors: [editor]
 connected_faqs: [designing-educational-ai-software]
@@ -18,6 +18,10 @@ confidence: high
 connected_concepts: [personalized-learning, adaptive-learning, intelligent-tutoring, learning-analytics, student-modeling, knowledge-tracing, automated-assessment, formative-assessment, generative-ai, llm, open-source, ai-literacy, student-experience, teacher-role, k-12, higher-ed, equity-in-ai-education, privacy, governance, culturally-relevant-pedagogy, stem-education, educational-technology-developers]
 connected_articles: [typology-generative-ai-tools-education-2026, making-ai-tutoring-productive-mastery-math-2026, one-click-away-khanmigo-two-year-school-experiment-2026, access-not-enough-ai-tutoring-2026, mooc-to-maic, ai-lms-middle-school-longitudinal, moreno-guaicha-ai-lms-systematic-review-2026, taklif-ai-interest-based-personalized-assignments, edusim-llm-robotic-simulation-education-2026, teachy-mini-generative-social-robot-higher-ed-2026, hypergamification-game-engine-lms, edtech-design-time-generative-ui, lata-ferpa-compliant-local-llm-autograder, vismatic-secure-sandbox-cs-education, learnmate2-llm-adaptive-learning, privacy-aware-classroom-incident-recognition-2026, raza-farooq-aied-review-2020-2025, credentials-carry-evidence-ai-agents-2026, breideband-community-builder-cobi-2026, xai-teachers-trust-edtech-recommendations-2026, edtech-privacy-deferral-2026, synthetic-educational-data-structural-fidelity-2026]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: translation
+    date: "2026-12-19"
+    agent: hermes-agent
   - model: deepseek/deepseek-v4.1-flash-1017
     role: translation
     date: "2026-12-09"
@@ -25,7 +29,7 @@ ai_assist:
 ---
 *此頁面為英文頁面的機器翻譯，尚未經母語者審閱。*
 
-> **教育科技平台** —— 把 AI 送到學習者與教育者手中的數位系統、學習管理系統（LMS）、個別指導系統與[[online-teaching-and-learning|線上學習]]環境。在[[ai-education|教育中的 AI]] 裡，平台是*基礎設施層*，決定一項 AI 能力能否觸及學生、如何部署（開放 vs. 專有、整合 vs. 獨立），以及誰能取用、調適與評估它。研究從多個角度檢視平台：其設計、其採用與投入的限制、其機構治理，以及其公平意涵。（[[access-not-enough-ai-tutoring-2026|Robinson 等人，2026]]）（Pardos 等人，2023）
+> **教育科技平台** —— 把 AI 送到[[learners|學習者]]與教育者手中的數位系統、學習管理系統（LMS）、個別指導系統與[[online-teaching-and-learning|線上學習]]環境。在[[ai-education|教育中的 AI]] 裡，平台是*基礎設施層*，決定一項 AI 能力能否觸及學生、如何部署（開放 vs. 專有、整合 vs. 獨立），以及誰能取用、調適與評估它。研究從多個角度檢視平台：其設計、其採用與投入的限制、其機構治理，以及其公平意涵。（[[access-not-enough-ai-tutoring-2026|Robinson 等人，2026]]）（Pardos 等人，2023）
 
 ## 值得思考的問題
 
@@ -37,7 +41,7 @@ ai_assist:
 
 ## 引言
 
-平台位於 AI 模型或能力與學習者之間。它是把個別指導、評量、回饋與行政管理包裝成可用之物的容器——而且關鍵在於，它透過設計選擇、可及性與底層商業模式形塑學習成果。這個概念涵蓋像 Moodle 這樣的學習管理系統、像 MOOC 這樣的大規模線上平台、專門的[[intelligent-tutoring|智慧個別指導]]系統，以及新興的代理式或 AI 原生課程平台。命名容器不等於命名其作者：平台是已部署的系統，而決定它做什麼的利害關係人是[[educational-technology-developers|教育科技開發者]]——這一點在這裡很重要，因為下文關於採用、公平偏斜與採購的發現，通常是平台進入課堂之前就已做出的設計選擇所造成的後果。
+平台位於 AI 模型或能力與學習者之間。它是把個別指導、[[assessment|評量]]、回饋與行政管理包裝成可用之物的容器——而且關鍵在於，它透過設計選擇、可及性與底層商業模式形塑學習成果。這個概念涵蓋像 Moodle 這樣的學習管理系統、像 MOOC 這樣的大規模線上平台、專門的[[intelligent-tutoring|智慧個別指導]]系統，以及新興的代理式或 AI 原生課程平台。命名容器不等於命名其作者：平台是已部署的系統，而決定它做什麼的[[stakeholders|利害關係人]]是[[educational-technology-developers|教育科技開發者]]——這一點在這裡很重要，因為下文關於採用、公平偏斜與採購的發現，通常是平台進入課堂之前就已做出的設計選擇所造成的後果。
 
 ## 平台在教育中的 AI 裡做什麼
 
@@ -53,7 +57,7 @@ ai_assist:
 
 ### 採用，而非能力，往往才是真正的限制
 
-一個平台原則上可能有效，但若學習者不使用，實務上就會失敗。兩項檢驗閱讀個別指導平台的[[rct|隨機對照試驗]]——該平台被當作[[ai-literacy|AI 素養]]介入——發現，**近半數對照組學生從未使用該平台**，使用者平均每週僅 2–5 分鐘——遠低於產生閱讀增益所需的劑量。一位實體參與輔導員大幅提升了使用與投入，卻仍未帶來成就增益，而平台使用者偏向成就較高的學生，引發公平疑慮。（[[access-not-enough-ai-tutoring-2026|Robinson 等人，2026]]）
+一個平台原則上可能有效，但若學習者不使用，實務上就會失敗。兩項檢驗閱讀個別指導平台的[[rct|隨機對照試驗]]——該平台被當作[[ai-literacy|AI 素養]]介入——發現，**近半數對照組學生從未使用該平台**，使用者平均每週僅 2–5 分鐘——遠低於產生閱讀增益所需的劑量。一位實體參與輔導員大幅提升了使用與投入，卻仍未帶來[[learning-gains|成就]]增益，而平台使用者偏向成就較高的學生，引發公平疑慮。（[[access-not-enough-ai-tutoring-2026|Robinson 等人，2026]]）
 
 排序與能力同樣重要：一項涵蓋 100 多項教育 AI 研究（2020–2025）的回顧，把端到端平台放在採用堆疊的頂端，主張機構應先解決形成性評量、領導量能與共享規範，再採購能規模化這些事物的平台（[[raza-farooq-aied-review-2020-2025|Raza 與 Farooq（2025）]]）。
 
@@ -80,24 +84,24 @@ ai_assist:
 
 ### AI 原生平台正在重塑線上教育
 
-平台典範本身正在演變。**MAIC**（Massive AI-empowered Course，大規模 AI 賦能課程）以[[llm|LLM]] 驅動的多代理教室——「N 個代理給 1 位學生」——取代 MOOC 的「一支影片給 N 位學生」模式，使用專門的[[teacher-role|教師]]、助理、同學與分析者代理，以大規模提供個人化、適性的學習。它把課程製作成本從約 \$25K／60 小時降到 \$2／30 分鐘以下。（[[mooc-to-maic|Yu 等人，2024]]）同樣地，AI 整合的 LMS 設計提出超越僅有工作流程的平台，走向以受政策把關（有界）的 AI 提供即時教學支持，並搭配形成性提示、間隔複習與教師[[visualization|儀表板]]。（[[ai-lms-middle-school-longitudinal|Etchie 等人，2026]]）在部署光譜的另一端，嵌入課堂的 AI 必須在真實物理環境中證明可行。Community Builder（[[breideband-community-builder-cobi-2026|CoBi]]）——一個運用[[speech-and-voice-technologies|語音辨識]]與語言理解來視覺化小組協作論述的課堂級平台——使用現成麥克風與可擴充的雲端管線，成功部署於吵雜的國中教室，顯示即時語音 AI 基礎設施能在真實的[[k-12]] 情境中運作，即使介面不一致（教師與學生對回饋是屬於小組或全班層級的觀點不同）造成了部署摩擦。
+平台典範本身正在演變。**MAIC**（Massive AI-empowered Course，大規模 AI 賦能課程）以[[llm|LLM]] 驅動的多代理教室——「N 個代理給 1 位學生」——取代 MOOC 的「一支影片給 N 位學生」模式，使用專門的[[teacher-role|教師]]、助理、同學與分析者代理，以大規模提供[[personalized-learning|個人化]]、適性的學習。它把課程製作成本從約 \$25K／60 小時降到 \$2／30 分鐘以下。（[[mooc-to-maic|Yu 等人，2024]]）同樣地，AI 整合的 LMS 設計提出超越僅有工作流程的平台，走向以受政策把關（有界）的 AI 提供即時教學支持，並搭配形成性提示、間隔複習與教師[[visualization|儀表板]]。（[[ai-lms-middle-school-longitudinal|Etchie 等人，2026]]）在部署光譜的另一端，嵌入課堂的 AI 必須在真實物理環境中證明可行。Community Builder（[[breideband-community-builder-cobi-2026|CoBi]]）——一個運用[[speech-and-voice-technologies|語音辨識]]與語言理解來視覺化小組協作論述的課堂級平台——使用現成麥克風與可擴充的雲端管線，成功部署於吵雜的國中教室，顯示即時語音 AI 基礎設施能在真實的[[k-12]] 情境中運作，即使介面不一致（教師與學生對回饋是屬於小組或全班層級的觀點不同）造成了部署摩擦。
 
 ### 以興趣與脈絡為基礎的平台功能
 
-平台可以超越表現資料來個人化。**Taklif.AI** 是一個 LLM 驅動的平台，根據學生的**課外興趣與文化脈絡**生成大學作業，與[[culturally-relevant-pedagogy|文化回應教學]]一致，並從一體適用的作業轉向以興趣驅動的投入。（[[taklif-ai-interest-based-personalized-assignments|Kurdya 等人，2026]]）
+平台可以超越表現資料來個人化。**Taklif.AI** 是一個 LLM 驅動的平台，根據學生的**課外興趣與文化脈絡**生成[[higher-ed|大學]]作業，與[[culturally-relevant-pedagogy|文化回應教學]]一致，並從一體適用的作業轉向以興趣驅動的投入。（[[taklif-ai-interest-based-personalized-assignments|Kurdya 等人，2026]]）
 
 ### 疊在通用模型上的專用層
 
 平台的貢獻，往往是通用模型所缺的結構。[[learnmate2-llm-adaptive-learning|LearnMate^2]] 把 LLM 包進學習規劃、情境內協助與依表現調整的活動中，在一項 16 位參與者的比較中，它在兩項測驗上都擊敗搭配 Gemini 2.5 Pro 的 Khan Academy（M = 13.375 vs 10.875，p = .0126；7.875 vs 5.875，p = .0012）。[[edusim-llm-robotic-simulation-education-2026|EduSim-LLM]] 把自然語言指令轉譯為初學者能用的 CoppeliaSim 機器人行為，在 108 個案例中，簡單任務 100% 成功，複雜任務則為 88.9%。
 
-## 對設計與研究的意涵
+## 對實務的意涵
 
 1. **為採用而設計，不只是為能力。** 平台的效能取決於學習者是否真的投入；支持結構、入門引導與排程和 AI 本身同樣重要。（[[access-not-enough-ai-tutoring-2026|Robinson 等人，2026]]）
 2. **把平台結構當作公平槓桿。** 誰能從平台受益，取決於取用、基礎設施與投入限制——平台設計必須透過[[equity-in-ai-education|公平]]視角檢視。（[[access-not-enough-ai-tutoring-2026|Robinson 等人，2026]]）
 3. **研究上偏好開放、可複製的平台。** 像 OATutor 這樣的開放原始碼平台，促成可重現的適性學習研究與共享的證據基礎。（Pardos 等人，2023）
 4. **以治理與界線設計 AI 原生平台。** 隱私優先架構、資料最小化、可稽核日誌與角色基礎取用，在平台走向 AI 整合時至關重要——這連結到[[privacy|隱私]]與[[governance|治理]]關切。（[[ai-lms-middle-school-longitudinal|Etchie 等人，2026]]）
 隱私可以內建於管線，而非政策：一個以匿名化姿勢軌跡訓練的課堂事件偵測器，讓未成年人的臉部與外觀線索留在系統之外，不過所有方法在零樣本移轉到真實教室時都失去準確度，其中所提模型的最佳準確度為 63.41%（[[privacy-aware-classroom-incident-recognition-2026|Parmar 等人（2026）]]）。
-5. **用教師領域的語言解釋推薦。** 平台的 AI 功能在解釋可理解且具教學意義時，才能贏得信任與採用：在一項以 AI 分組推薦工具（GrouPer）進行的受試者內實驗中，[[xai-teachers-trust-edtech-recommendations-2026|Feldman-Maggor 等人（2025）]]發現，以課程語言表述的領域驅動解釋，在教師的可理解性、信任與接受度上，顯著高於原始特徵重要性解釋——而真實課堂使用仍是完全接受的必要條件。（[[xai-teachers-trust-edtech-recommendations-2026|Feldman-Maggor 等人，2025]]）
+5. **用教師領域的語言解釋推薦。** 平台的 AI 功能在解釋可理解且具教學意義時，才能贏得[[trust|信任]]與採用：在一項以 AI 分組推薦工具（GrouPer）進行的受試者內實驗中，[[xai-teachers-trust-edtech-recommendations-2026|Feldman-Maggor 等人（2025）]]發現，以課程語言表述的領域驅動解釋，在教師的可理解性、信任與接受度上，顯著高於原始特徵重要性解釋——而真實課堂使用仍是完全接受的必要條件。（[[xai-teachers-trust-edtech-recommendations-2026|Feldman-Maggor 等人，2025]]）
 6. **把產生證據的系統與評分的系統分開。** 當代理能代表學習者完成一門課，[[credentials-carry-evidence-ai-agents-2026|Srivastava（2026）]]主張平台必須發出關於學習者推理的即時、可檢視證據，且不得是唯一的評分者——環境、發證者與驗證者應彼此獨立。（[[credentials-carry-evidence-ai-agents-2026|Srivastava，2026]]）
 7. **在設計時生成表徵，而非在執行時。** [[edtech-design-time-generative-ui|Neshaei 等人（2026）]]主張執行時調適無法大規模驗證，並提出把內容編碼為模態無關的語意卡片，再從中生成互動、音訊、簡化文字與低頻寬版本，於發布前經教師核准——這消除了每位學習者的推論成本，不過並未報告原型。
 

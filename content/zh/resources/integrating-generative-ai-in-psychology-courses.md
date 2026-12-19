@@ -1,7 +1,7 @@
 ---
 title: "在心理学课程中整合生成式 AI"
 created: "2026-11-18T03:23:03-05:00"
-updated: "2026-11-18T03:23:03-05:00"
+updated: "2026-12-19T13:30:44-05:00"
 type: resource
 summary: "一本开放获取的 255 页 STP 文集，收录 21 篇课程层面的报告，讲述生成式 AI 在心理学教学中的使用，从导论课一直到临床训练与统计学。"
 url: https://teachpsych.org/ebooks/genai
@@ -15,6 +15,10 @@ audience: [instructors, curriculum designers]
 level: [higher ed]
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: translation
+    date: "2026-12-19"
+    agent: hermes-agent
   - model: deepseek/deepseek-v4.1-flash-1017
     role: translation
     date: "2026-11-18"

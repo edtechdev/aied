@@ -2,12 +2,16 @@
 connected_resources: [splatworks, fpds-apps-and-resources, id-toolbox, idstack, teacher-dev]
 title: 無障礙
 created: "2026-12-09T04:20:46-05:00"
-updated: "2026-12-09T04:20:46-05:00"
+updated: "2026-12-19T13:30:44-05:00"
 translation_of: "concepts/accessibility"
-source_updated: "2026-12-04T10:35:49-05:00"
+source_updated: "2026-12-18T15:17:04-05:00"
 translation_note: "此頁面為英文頁面的機器翻譯，尚未經母語者審閱。"
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: translation
+    date: "2026-12-19"
+    agent: hermes-agent
   - model: deepseek/deepseek-v4.1-flash-1017
     role: translation
     date: "2026-12-09"
@@ -18,8 +22,10 @@ foundations: [learning-design]
 ethics: [accessibility, assistive-technology, equity-in-ai-education, inclusive-learning, universal-design-for-learning]
 level: [special education]
 confidence: high
-connected_concepts: [differential-effects-across-learner-groups, inclusive-learning, special-education, universal-design-for-learning, equity-in-ai-education, educational-policy-ai, neurodiversity, assistive-technology, learning-design, generative-ai, educational-robotics, intelligent-tutoring, adaptive-learning, agency, virtual-and-augmented-reality, speech-and-voice-technologies, legal-issues-and-risks, arts-and-media-education]
+connected_concepts: [differential-effects-across-learner-groups, inclusive-learning, special-education, universal-design-for-learning, equity-in-ai-education, educational-policy-ai, neurodiversity, assistive-technology, learning-design, generative-ai, educational-robotics, intelligent-tutoring, adaptive-learning, agency, virtual-and-augmented-reality, speech-and-voice-technologies, legal-issues-and-risks, arts-and-media-education, ocr-handwriting-recognition]
 connected_articles: [chan-ai-institutionalization-index-global-universities-2026, shin-ai-policies-sld-2026, zhang-ai-students-disabilities-meta-analysis-2024, adhd-video-segmentation-computing-education, text-simplification-its, llm-question-generation-deaf-hard-of-hearing-2026, kutti-ai-voice-first-learning-companion, tactile-statistical-graphs-accessibility, pepper-robot-sign-language-lis-2025, genai-minoritized-knowledges-disability, gemini-lualatex-physics-video-transcription-2026, khlaif-assistive-genai-visually-impaired-2026, assistive-tech-neurodivergent-higher-ed-review-2026, wright-transcription-not-generation-2026, ad4edu-lecture-audio-description-2026, airri-machine-resistant-reading-interface-2026, teach-access-ai-accessibility-higher-education-2025]
+connected_podcasts: [the-illusion-of-universal-access]
+connected_videos: [ai-in-education-equity]
 ---
 *此頁面為英文頁面的機器翻譯，尚未經母語者審閱。*
 
@@ -52,11 +58,15 @@ connected_articles: [chan-ai-institutionalization-index-global-universities-2026
 
 **為電影撰寫的旁白描述不會移轉到課堂錄影。** 以投影片為基礎的講課會指涉圖示、方程式與指向手勢，其停頓中位數僅 0.5 秒，因此 [[ad4edu-lecture-audio-description-2026|Psychias & Gao（2026）]]建立了課堂專用的基準與可依規則診斷的指標；以機器評審排序的配對進行[[llm-training-and-fine-tuning|後訓練]]，並未讓遵循度均勻提升。
 
-**為視覺障礙學習者而用的[[generative-ai|生成式 AI]]。** **[[khlaif-assistive-genai-visually-impaired-2026|Khlaif et al.（2026）]]**——一項[[qualitative-research|質性]]個案研究，對象為三所巴勒斯坦大學的 21 位視覺障礙[[higher-ed|大學生]]——發現生成式 AI 能依個別學習檔案調整步調、內容與呈現方式，並在把內容跨模態（文字、音訊、視覺）轉換的同時簡化複雜的學術文本，使原本無法取用的教材變得可用。學習者把即時性界定為基礎的無障礙要求，而非便利性；而六項相互依存的技術屬性——互動性、易用性、可負擔性、多模態、整合性與可擴充性——決定了生成式 AI 在[[global-south|低資源脈絡]]中是否真正無障礙，其中[[usability-research|可用性]]、可負擔性與無障礙彼此強化，而不是各自分立的設計考量。
+**為視覺障礙學習者而用的[[generative-ai|生成式 AI]]。** **[[khlaif-assistive-genai-visually-impaired-2026|Khlaif et al.（2026）]]**——一項[[qualitative-research|質性]]個案研究，對象為三所巴勒斯坦大學的 21 位視覺障礙[[undergraduate-education|大學生]]——發現生成式 AI 能依個別學習檔案調整步調、內容與呈現方式，並在把內容跨模態（文字、音訊、視覺）轉換的同時簡化複雜的學術文本，使原本無法取用的教材變得可用。學習者把即時性界定為基礎的無障礙要求，而非便利性；而六項相互依存的技術屬性——互動性、易用性、可負擔性、多模態、整合性與可擴充性——決定了生成式 AI 在[[global-south|低資源脈絡]]中是否真正無障礙，其中[[usability-research|可用性]]、可負擔性與無障礙彼此強化，而不是各自分立的設計考量。
 
-**身心障礙學生的政策與調整措施。** **[[shin-ai-policies-sld-2026|Shin et al.]]** 分析美國的 AI 政策文件，揭示針對特定學習障礙學生的指引存在空白，並提出調整措施與[[educational-policy-ai|政策]]建議，其基礎為[[assistive-technology|Assistive Technology]] Act 與 IDEA。**[[zhang-ai-students-disabilities-meta-analysis-2024|Zhang et al.]]** 對 29 項針對身心障礙學生的 AI 介入研究進行統合分析，發現對[[learning-gains|學習成效]]有中度正向效果（g = 0.588）——並主張 AI 不能只確保無障礙，還必須促成[[agency|具能動性]]的參與。
+**政策與調整研究。** **[[shin-ai-policies-sld-2026|Shin et al.]]** 分析美國的 AI 政策文件，揭示針對特定學習障礙學生的指引存在空白，並提出調整措施與[[educational-policy-ai|政策]]建議，其基礎為[[assistive-technology|Assistive Technology]] Act 與 IDEA。**[[zhang-ai-students-disabilities-meta-analysis-2024|Zhang et al.]]** 對 29 項針對身心障礙學生的 AI 介入研究進行統合分析，發現對[[learning-gains|學習成效]]有中度正向效果（g = 0.588）——並主張 AI 不能只確保無障礙，還必須促成[[agentic-ai|具能動性]]的參與。
 
-**涵蓋過廣的 AI 禁令與輔助性轉錄。** **[[wright-transcription-not-generation-2026|Wright（2026）]]**主張，對「使用 AI」的一律禁止涵蓋過廣，因為它們未區分語音轉文字轉錄與 OCR 和生成式撰稿：辨識技術轉換的是學生已經自行撰寫之內容的格式，而不是產出新內容，然而以平台身分為軸心寫成的政策卻把兩者一視同仁。受精細動作控制、書寫可讀性或打字準確度影響的學生——包括自閉症類群、發展性協調障礙、腦性麻痺與重複性勞損——長期仰賴獨立的語音轉文字與 OCR 工具，而報導顯示數款獨立語音轉文字產品已停產或功能退化，使 AI 驅動的轉錄填補了這個功能缺口。把這種替代視為不當行為，在英國《2010 年平等法》的合理調整義務、預防性的公共部門平等義務、美國《身心障礙者法》與澳洲《1992 年身心障礙歧視法》之下都引發公平疑慮，儘管該文並未主張這種定性已在法庭上受檢驗。文中指出，障礙、輔助科技與 AI 不當行為政策的交會仍少被探究，這種替代的規模尚未被測量，而同樣的不精確也造成不同的偽陽性風險，因為偵測器會把非母語英文寫作者低困惑度的文字讀成機器作者。這種涵蓋過廣所造成的法律風險，繪製於[[legal-issues-and-risks|法律議題與風險]]。
+**學生能依預定順序讀取掃描檔嗎？** 用[[ocr-handwriting-recognition|光學字元辨識（OCR）]]處理一份雙欄講義後，用螢幕閱讀器聆聽它。第一句會不會跑進隔壁欄？檢查學生是否能分辨哪些指示屬於哪一題。
+
+**涵蓋過廣的 AI 禁令與輔助性轉錄。** **[[wright-transcription-not-generation-2026|Wright（2026）]]**主張，對「使用 AI」的一律禁止涵蓋過廣，因為它們未區分語音轉文字轉錄與 OCR 和生成式撰稿：辨識技術轉換的是學生已經自行撰寫之內容的格式，而不是產出新內容，然而以平台身分為軸心寫成的政策卻把兩者一視同仁。受精細動作控制、書寫可讀性或打字準確度影響的學生——包括自閉症類群、發展性協調障礙、腦性麻痺與重複性勞損——長期仰賴獨立的語音轉文字與 OCR 工具，而報導顯示數款獨立語音轉文字產品已停產或功能退化，使 AI 驅動的轉錄填補了這個功能缺口。
+
+把這種替代視為不當行為，在英國《2010 年平等法》的合理調整義務、預防性的公共部門平等義務、美國《身心障礙者法》與澳洲《1992 年身心障礙歧視法》之下都引發公平疑慮，儘管該文並未主張這種定性已在法庭上受檢驗。文中指出，障礙、輔助科技與 AI 不當行為政策的交會仍少被探究，這種替代的規模尚未被測量，而同樣的不精確也造成不同的偽陽性風險，因為偵測器會把非母語英文寫作者低困惑度的文字讀成機器作者。這種涵蓋過廣所造成的法律風險，繪製於[[legal-issues-and-risks|法律議題與風險]]。
 
 **機器抵抗會帶來[[reading-education|可讀性]]代價。** 條紋疊加對擷取的破壞最大（字元錯誤 +35.9%，詞錯誤 +38.3%），然而四位排版與設計專家判定垂直條紋可讀，對角條紋則破壞字形並被判定不可讀，而極端的透明度變化只在同時損害人類可讀性的強度下才有幫助（[[airri-machine-resistant-reading-interface-2026|Salaun et al.（2026）]]）。
 
@@ -72,6 +82,7 @@ connected_articles: [chan-ai-institutionalization-index-global-universities-2026
 - **用 AI 大規模自動化無障礙。** AI 能生成字幕、簡化文本、產出觸覺／音訊替代版本並調整呈現——但要以人在迴路中的檢查評估輸出品質。
 - **把無障礙視為必要條件而非充分條件。** 一個無障礙的工具不會自動成為融合或對障礙者公平的工具；把無障礙與[[inclusive-learning|融合學習]]設計及[[special-education|特殊教育]]支持搭配起來。
 - **把調整措施建立在法律與政策上。** 設計或採購 AI 工具時，援引標準（WCAG）與法規（Assistive Technology Act、IDEA）。
+- **把無障礙設為採購條件。** Teach Access（2025）建議在機構購買 AI 工具時，要求符合 WCAG、提供無障礙合規報告並以輔助科技進行測試，並讓身心障礙學生與教職員參與政策與採購審查（[[teach-access-ai-accessibility-higher-education-2025|Teach Access，2025]]）。該報告是實務工具包，而非成果研究，但它把無障礙從事後調整變成一項採購決定。
 - **機構層級的 AI 部署正超前於 AI 無障礙政策。** [[chan-ai-institutionalization-index-global-universities-2026|Chan（2026）]]編碼了《泰晤士高等教育》2026 年排名全部 100 所大學，發現 0% 發布獨立的 AI 無障礙政策，而 93% 部署 AI 驅動的校園服務（註冊、住宿、資訊服務的[[conversational-ai|聊天機器人]]）。作者從寬解讀，認為無障礙義務可能內含於一般身心障礙服務政策之中，但就實際測量而言，對 AI 工具的要求在公開的機構紀錄中完全不存在。一句簡短的機構聲明——教學與行政所用的 AI 工具必須對身心障礙學生無障礙——就會領先整個受測領域。
 
 - **[[physics-education|物理]]影片的數學無障礙轉錄（2026）：** 一套以 Gemini（音訊 + 每秒 1 幀影片取樣）與 LuaLaTeX 構成的 AI 工作流程，把物理教學影片編譯為 PDF/UA-2 與 ISO 32005 的數學無障礙 PDF，且通常能通過無障礙驗證——這是一條實用且免費的路徑，讓方程式密集的影片內容對盲生與低視力學生而言可被螢幕閱讀（[[gemini-lualatex-physics-video-transcription-2026|Looney et al.，2026]]）。

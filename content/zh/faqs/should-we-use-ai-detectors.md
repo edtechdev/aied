@@ -1,21 +1,25 @@
 ---
 title: "我们应当使用人工智能检测工具吗？"
 created: "2026-09-22T19:42:07-04:00"
-updated: "2026-11-29T04:35:00-05:00"
+updated: "2026-12-19T13:30:44-05:00"
 type: faq
 weight: 85
-connected_podcasts: [design-dont-detect]
+connected_podcasts: [design-dont-detect, the-async-vacuum]
 connected_faqs: [redesign-assessment-ai-era, course-ai-policy, reduce-ai-cheating, addressing-common-misconceptions-ai-education]
 assessment: [ai-detection, assessment-validity, academic-integrity]
 ethics: [equity-in-ai-education, trust, privacy, ai-use-disclosure]
 level: [higher ed]
 audience: [instructors, administrators, assessment professionals]
 institutions: [educational-policy-ai, governance]
-source_updated: "2026-12-15T17:05:00-05:00"
+source_updated: "2026-12-19T10:51:21-05:00"
 translation_of: faqs/should-we-use-ai-detectors
 translation_note: "本页是英文页面的机器翻译，尚未经母语者审校。"
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: translation
+    date: "2026-12-19"
+    agent: hermes-agent
   - model: deepseek/deepseek-v4.1-flash-1017
     role: translation
     date: "2026-10-29"

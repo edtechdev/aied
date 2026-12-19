@@ -1,9 +1,9 @@
 ---
 title: 運算思維
 created: "2026-12-02T21:30:00-05:00"
-updated: "2026-12-12T14:35:00-05:00"
+updated: "2026-12-19T13:30:44-05:00"
 translation_of: "concepts/computational-thinking"
-source_updated: "2026-12-12T14:20:00-05:00"
+source_updated: "2026-12-15T17:05:00-05:00"
 translation_note: "此頁面為英文頁面的機器翻譯，尚未經母語者審閱。"
 contributors: [editor]
 type: concept
@@ -13,6 +13,10 @@ discipline: [cs education, stem education]
 level: [k 12]
 confidence: high
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: translation
+    date: "2026-12-19"
+    agent: hermes-agent
   - model: deepseek/deepseek-v4.1-flash-1017
     role: translation
     date: "2026-12-02"
@@ -30,8 +34,8 @@ connected_articles: [ai-pbl-computational-thinking-2026, computational-thinking-
 - 當你把一個問題拆成幾個部分、找出模式、抽象出要點，並設計出步驟來解決它——你其實已經在做運算思維，即使沒有電腦也一樣。你最近在哪裡做過這樣的事？
 - 一個常見的假設是，運算思維等同於寫程式或「電腦素養」。它們可能有何不同，而這個差異為何可能影響你怎麼教它？
 - 研究顯示，限制學生判斷 AI 建議能力的，是他們在基本概念上的不足——而不是 AI 工具本身。學習者必須先理解什麼，才能批判性地評估 AI 的輸出？
-- 有人主張，運算思維應讓學習者從被動消費 AI 輸出，轉向與 AI 一起建造、批判與設計。一個把學生當成生產者而非消費者的教室，實際上會是什麼樣子？
-- 生成式 AI 如今能為學生的運算思維成長評分——然而人類與 AI 都難以處理最困難的構念：系統思考。你認為評量的自動化應該停在哪裡，為什麼？
+- 有人主張，運算思維應讓[[learners|學習者]]從被動消費 AI 輸出，轉向與 AI 一起建造、批判與設計。一個把學生當成生產者而非消費者的教室，實際上會是什麼樣子？
+- 生成式 AI 如今能為學生的運算思維成長評分——然而人類與 AI 都難以處理最困難的構念：系統思考。你認為[[assessment|評量]]的自動化應該停在哪裡，為什麼？
 - 機器人研究發現，運算思維只有在概念被明確化並對應到 [[curriculum-design|課程]] 時才會發展，而不是被當成孤立的科技練習。教「科技技能」卻不點名其底層的思考，風險是什麼？
 
 ## 引言
@@ -40,20 +44,20 @@ connected_articles: [ai-pbl-computational-thinking-2026, computational-thinking-
 
 研究匯聚於一項核心主張：運算思維（CT）是學生批判性參與 AI 所需的概念基石，也是最直接因設計良好的 AI 支持學習而深化的一項能力。以下證據依所連結的文章歸為四個主題。
 
-- **CT 作為 AI 素養與批判性參與的基礎。** 若干研究顯示，正是 CT 讓學習者得以評估——而不只是消費——AI 的輸出。[[chat-debugging-human-ai-collaboration-circuits|聊天除錯研究]] 發現，當大學生在 LLM 協助下除錯類比電路時，真正的限制因素是他們*在基本概念與批判性思考上的不足*，而非工具本身，因為學生缺乏判斷 AI 建議所需的核心概念。[[llm-intervention-design-cs-review|一份 LLM 介入設計的回顧]] 同樣結論：讓有效介入有別於「工具挫折」的關鍵，是 [[cs-education|資訊科學教育]] 朝向運算思維、而非語法熟練的推進。在 [[early-childhood-elementary-ai-education|幼兒階段]]，[[ai-play-framework-early-childhood-2026|AI-Play 架構]] 透過教導兒童「AI 是由零件組成的系統」與「AI 從範例中學習」，建立不插電、遊戲式的 [[ai-literacy|AI 素養]]——這是 CT 在發展上有所依據的第一層。而 [[academic-league-of-ai-2026|一個 AI 學術聯盟]] 透過 [[project-based-learning|專案式學習]] 把 CT 連結到真實的公民 AI 專案，將 [[ai-literacy|AI 素養]] 嵌入實務。這些合起來顯示，CT 是 AI 素養中可遷移的認知核心。
+- **CT 作為 AI 素養與批判性參與的基礎。** 若干研究顯示，正是 CT 讓學習者得以評估——而不只是消費——AI 的輸出。[[chat-debugging-human-ai-collaboration-circuits|聊天除錯研究]] 發現，當[[undergraduate-education|大學生]]在 LLM 協助下除錯類比電路時，真正的限制因素是他們*在基本概念與批判性思考上的不足*，而非工具本身，因為學生缺乏判斷 AI 建議所需的核心概念。[[llm-intervention-design-cs-review|一份 LLM 介入設計的回顧]] 同樣結論：讓有效介入有別於「工具挫折」的關鍵，是 [[cs-education|資訊科學教育]] 朝向運算思維、而非語法熟練的推進。在 [[early-childhood-elementary-ai-education|幼兒階段]]，[[ai-play-framework-early-childhood-2026|AI-Play 架構]] 透過教導兒童「AI 是由零件組成的系統」與「AI 從範例中學習」，建立不插電、遊戲式的 [[ai-literacy|AI 素養]]——這是 CT 在發展上有所依據的第一層。而 [[academic-league-of-ai-2026|一個 AI 學術聯盟]] 透過 [[project-based-learning|專案式學習]] 把 CT 連結到真實的公民 AI 專案，將 [[ai-literacy|AI 素養]] 嵌入實務。這些合起來顯示，CT 是 AI 素養中可遷移的認知核心。
 
 - **教育機器人作為 CT 的載體。** 機器人是 [[k-12]] 與 [[stem-education|STEM 教育]] 中發展 CT 最常被研究的場域。[[computational-thinking-educational-robotics-secondary-2026|中學階段的研究]] 主張，唯有當 CT 概念被明確化並對應到 [[stem-education|STEAM]] 課程，而非被當成孤立的技術練習時，教育機器人才會增進 [[problem-solving|問題解決]] 與批判性思考。[[game-based-gamified-robotics-education-review-2026|一項涵蓋 95 項研究的系統性回顧]] 證實機器人能培育 CT、[[creativity|創造力]] 與問題解決，且 [[game-based-learning|遊戲式學習]] 適合非正式情境，而遊戲化則在正式課堂中占主導並支持專案式學習。[[microbit-robotics-machine-learning-teacher-training-2026|教師培育的證據]] 顯示，一項整合 Micro:bit、機器人與 [[machine-learning|機器學習]] 的介入，在職前教師教育中帶來顯著的 CT 知識增益（d = 0.638），並主張機器人應被嵌入課程，讓未來教師能教 CT。LLM 能進一步降低門檻：[[edusim-llm-robotic-simulation-education-2026|EduSim-LLM]] 把 LLM 與機器人模擬結合，讓初學者以自然語言控制機器人，使嵌入 CT 的機器人教學無須低階程式設計即可參與。
-- **AI 作為「更有能力的同儕」，能在資源不足的機器人課程中承載 CT。** 奈及利亞一項為期 14 週、103 名大一生的準實驗發現，AI 支持的 [[problem-based-learning|問題導向學習]]（ChatGPT 與 Teachable Machine，置於 [[sociocultural-learning|最近發展區]] 之內）在後測的運算思維與機器人程式設計成就上優於傳統教學，且無性別調節效果（[[ai-pbl-computational-thinking-2026|AI-PBL 機器人研究（2026）]]）。
+- **AI 作為「更有能力的同儕」，能在資源不足的機器人課程中承載 CT。** 奈及利亞一項為期 14 週、103 名大一生的準實驗發現，AI 支持的 [[problem-based-learning|問題導向學習]]（ChatGPT 與 Teachable Machine，置於 [[sociocultural-learning|最近發展區]] 之內）在後測的運算思維與機器人程式設計[[learning-gains|成就]]上優於傳統教學，且無性別調節效果（[[ai-pbl-computational-thinking-2026|AI-PBL 機器人研究（2026）]]）。
 
-- **LLM 作為 CT 評量與發展的工具。** [[generative-ai|生成式 AI]] 提供可規模化的方式來測量與鷹架 CT。[[llm-computational-thinking-physics-2026|物理 CT 評量研究]] 顯示，LLM 在大型 [[physics-education|物理教育]] 課程中，於「資料實務」與「計算問題解決實務」的成長評分上能與人類評分者一致——然而人類與 LLM 都難以處理更複雜的「系統思考」構念，這劃出了自動化的明確界線。[[visual-query-tracer-declarative-logic-learning|視覺化查詢追蹤]] 顯示 [[visualization|視覺化]] 能如何鷹架抽象的計算，建立支持 CT 發展的直覺。[[student-misconceptions-conditionals-loops-taxonomy|一份條件與迴圈迷思概念的分類法]] 為 [[scaffolding|鷹架]] 與自動化的迷思概念偵測提供細緻的目標，並連結到 [[misconceptions|迷思概念]]。然而這些工具唯有在 [[pedagogy|教學]] 設計領先時才最有效：[[llm-intervention-design-cs-review|那份資訊科學回顧]] 發現，為期一學期、具鷹架回饋的「虛擬導師」設計能穩定改善 CT，而無結構的工具取用則增加挫折。
+- **LLM 作為 CT 評量與發展的工具。** [[generative-ai|生成式 AI]] 提供可規模化的方式來測量與鷹架 CT。[[llm-computational-thinking-physics-2026|物理 CT 評量研究]] 顯示，LLM 在大型 [[physics-education|物理教育]] 課程中，於「資料實務」與「計算問題解決實務」的成長評分上能與人類評分者一致——然而人類與 LLM 都難以處理更複雜的「系統思考」構念，這劃出了自動化的明確界線。[[visual-query-tracer-declarative-logic-learning|視覺化查詢追蹤]] 顯示 [[visualization|視覺化]] 能如何鷹架抽象的計算，建立支持 CT 發展的直覺。[[student-misconceptions-conditionals-loops-taxonomy|一份條件與迴圈迷思概念的分類法]] 為 [[scaffolding|鷹架]] 與自動化的迷思概念偵測提供細緻的目標，並連結到 [[misconceptions|迷思概念]]。然而這些工具唯有在 [[pedagogy|教學]] 設計領先時才最有效：[[llm-intervention-design-cs-review|那份資訊科學回顧]] 發現，為期一學期、具鷹架[[feedback|回饋]]的「虛擬導師」設計能穩定改善 CT，而無結構的工具取用則增加挫折。
 
 一旦實作被自動化，可持久的能力就會轉移：一份工作坊報告點名抽象、運算思維與「驗證光譜」為應教授的能力，並引用一項近 1,000 名學生參與的試驗——不受限的 GPT-4 取用使練習表現提升 48%，但在 AI 被撤除後考試分數下降 17%（[[reshaping-cs-education-genai|Lee 等人（2026）]]）。
 
-- **CT 橫跨 K-12、教師教育與評量重新設計。** CT 貫穿整個 [[k-12]] 到 [[higher-ed|高等教育]] 的光譜，並正在重塑評量。在幼兒端，AI-Play 把 CT 與 AI 素養延伸到 Pre-K–K2 學習者與非技術家庭；在大學端，[[genai-oop-programming-assessments-2026|OOP 評量研究]] 發現 2026 年的 GenAI 系統在真實的程式設計考試上優於平均學生，卻仍在介面、抽象類別與繼承上失敗——這些反覆出現的概念缺口，正好標示出 CT 難以自動化之處。[[solving-vs-evaluating-genai-solutions|一項隨機 A/B 交叉研究]] 顯示，評估與批判任務產生與生成相當的成果，意味著 CT 可透過評判有缺陷的 AI 解法來演練，儘管增益仍需刻意的鷹架。支撐這一切的是教師：Micro:bit 研究把 CT 教學直接連結到 [[teacher-education|教師培育]]，而 [[hashmi-socratic-physics-chatbot-2025|蘇格拉底聊天機器人研究]] 把 CT 所要求的精確問題表述，連結到可測量的課程表現。
+- **CT 橫跨 K-12、教師教育與評量重新設計。** CT 貫穿整個 [[k-12]] 到 [[higher-ed|高等教育]] 的光譜，並正在重塑評量。在幼兒端，AI-Play 把 CT 與 AI 素養延伸到 Pre-K–K2 學習者與非技術家庭。在大學端，[[genai-oop-programming-assessments-2026|OOP 評量研究]] 發現 2026 年的 GenAI 系統在真實的程式設計考試上優於平均學生，卻仍在介面、抽象類別與繼承上失敗——這些反覆出現的概念缺口，正好標示出 CT 難以自動化之處。[[solving-vs-evaluating-genai-solutions|一項隨機 A/B 交叉研究]] 顯示，評估與批判任務產生與生成相當的成果，意味著 CT 可透過評判有缺陷的 AI 解法來演練，儘管增益仍需刻意的鷹架。支撐這一切的是教師：Micro:bit 研究把 CT 教學直接連結到 [[teacher-education|教師培育]]，而 [[hashmi-socratic-physics-chatbot-2025|蘇格拉底聊天機器人研究]] 把 CT 所要求的精確問題表述，連結到可測量的課程表現。
 
 - **一份經效度驗證的工具指出 CT 最困難之處。** 一份 34 題的運算思維測驗以證據中心設計建構，並在 461 名 AI 程式設計學生中經項目反應理論驗證，其難度集中在資料表徵、邏輯運算子的排序與迴圈結構，而非平均分布於課程大綱（[[zhang-ct-ai-training-test-2026|Zhang 與 Zhang（2026）]]）。
 - 測量方式的選擇會改變結論：在 23 組同構念配對中，有 13 組的運算思維與批判性思考條目得出不一致或混合的結論，因此一份自陳式 CT 問卷與一項任務型測量往往彼此不符（[[same-construct-same-conclusion-self-report-vs-performance-2026|Fan 等人（2026）]]）。
-- 運算思維也被當成一種傾向來測量：在一項為期三週的五年級遊戲研究中，調整後的自陳 CT 傾向有利於 GenAI 班級，4.325 對 4.037（p = .046，partial eta-squared = .052，n = 78）。演算法知識測驗則未能區分兩者（80.7 對 74.9），顯示傾向與知識測量所追蹤的是不同構念（[[zhou-genai-contextual-games-computational-thinking-2026|Zhou 等人，2026]]）。
+- 運算思維也被當成一種傾向來測量：在一項為期三週的五年級遊戲研究中，調整後的[[self-report-measures|自陳]] CT 傾向有利於 GenAI 班級，4.325 對 4.037（p = .046，partial eta-squared = .052，n = 78）。演算法知識測驗則未能區分兩者（80.7 對 74.9），顯示傾向與知識測量所追蹤的是不同構念（[[zhou-genai-contextual-games-computational-thinking-2026|Zhou 等人，2026]]）。
 
 子技能的輪廓使前後測設計所報告的單一 CT 分數變得複雜。[[koraneekij-codecraft-computational-thinking-2026|Koraneekij 與 Khlaisang（2026）]] 讓 28 名非資訊領域的泰國大學生進行八週、每次三小時的課程，把五步驟的 [[design-thinking|設計思考]] 循環與低程式碼應用程式建置配對，並以三點式 [[rubrics|評分規準]] 評分專案作品。運算思維平均從第一堂的 1.13 升至 1.80，再升至 2.49，其中演算法思考是最強的一支，達 2.08，軌跡為 1.46 到 1.93 再到 2.86。邏輯思考平均為 1.54，在前兩堂之間幾乎沒有變動（1.04 到 1.29），第三堂才達到 2.29——這提醒我們，某一成分的增益並不代表其他成分也跟著提升。
 
@@ -75,13 +79,13 @@ AI 時代 CT 的一個核心目標，是讓學生與教師超越對 AI 輸出的
 
 實務上的結論是，CT 教學應被設計成讓學習者*用 AI 做出東西*——撰寫模型、建置代理、建構成件，並批判 AI 輸出——而不是接收現成的解法。這既深化 CT，也把 [[ai-literacy|AI 素養]] 建構為參與式與創造性的，而不只是概念性的。教師則需要支持，才能從使用 AI 工具轉向設計 AI 增強的學習活動（見 [[teacher-role|教師角色]] 與 [[professional-training|專業訓練]]）。
 
-CT 1.0 與 CT 2.0 的區分可以作為這類課程的設計檢查。Tedre 等人（2021）的框架保留了規則性的核心——抽象、分解、演算法——並加入資料驅動的實踐：清洗和標註資料，然後按特定目的訓練模型。[[kaya-preservice-elementary-ai-teaching-efficacy-2026|Kaya 等人（2026）]]建構了一個涵蓋這兩部分、包含十項活動（Scratch 與 Zoombinis、Finch 機器人、Code.org 的 AI for Oceans、Teachable Machine、倫理討論）的為期五週教師教育模組，結果顯著提高了 39 名職前小學教師教授 AI 的信心，卻沒有改變他們「教學會影響學生學習結果」的信念。訓練出一個模型，與教別人訓練模型，是兩種不同的能力；一個模組可以只提供前者。
+CT 1.0 與 CT 2.0 的區分可以作為這類課程的設計檢查。Tedre 等人（2021）的框架保留了規則性的核心——抽象、分解、演算法——並加入資料驅動的實踐：清洗和標註資料，然後按特定目的訓練模型。[[kaya-preservice-elementary-ai-teaching-efficacy-2026|Kaya 等人（2026）]]建構了一個涵蓋這兩部分、包含十項活動（Scratch 與 Zoombinis、Finch 機器人、Code.org 的 AI for Oceans、Teachable Machine、[[ethics|倫理]]討論）的為期五週教師教育模組，結果顯著提高了 39 名職前[[primary-education|小學]]教師教授 AI 的信心，卻沒有改變他們「教學會影響學生學習結果」的信念。訓練出一個模型，與教別人訓練模型，是兩種不同的能力；一個模組可以只提供前者。
 
 重複使用他人的模型也屬於生產者立場：實作一個已發表的 AI 模型——選擇、安裝、執行與驗證——可以被教成一項可學習、有結構的技能，並為每個預期中的失敗預備替代路徑；三名沒有程式設計背景的 [[chemistry-education|化學]] 系學士生，在四個月內重現並擴充了一個酶—受質預測模型（[[praise-non-programmer-ai-model-implementation-2026|Achterweust 等人（2026）]]）。
 
-## 實務指引
+## 對實務的意涵
 
-對教育者而言，一致的訊息是：CT 是透過*明確、有鷹架、可觀察*的投入而發展，而非透過被動使用 AI。把機器人與明確的 CT 概念對應到課程；運用 LLM 進行 [[simulation|模擬]]、自然語言控制與可規模化的 CT 成長評量，同時把系統思考這類構念留給人類判斷；並重新設計評量，強調對 AI 輸出的評估與診斷，而非原始生成。無論情境為何——幼兒階段的不插電遊戲、中學 [[stem-education|STEM 教育]] 中的機器人，或 [[higher-ed|高等教育]] 中的虛擬導師——都要讓活動的結構要求學生對分解、模式、抽象與演算法進行推理，而不是接收現成的解法。
+對教育者而言，一致的訊息是：CT 是透過*明確、有鷹架、可觀察*的投入而發展，而非透過被動使用 AI。把機器人與明確的 CT 概念對應到課程；運用 LLM 進行 [[simulation|模擬]]、自然語言控制與可規模化的 CT 成長評量，同時把系統思考這類構念留給人類判斷；並重新設計評量，強調對 AI 輸出的評估與診斷，而非原始生成。無論情境為何——幼兒階段的不插電遊戲、[[secondary-education|中學]] [[stem-education|STEM 教育]] 中的機器人，或 [[higher-ed|高等教育]] 中的虛擬導師——都要讓活動的結構要求學生對分解、模式、抽象與演算法進行推理，而不是接收現成的解法。
 
 ## 與相關概念的連結
 

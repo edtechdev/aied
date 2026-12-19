@@ -1,7 +1,7 @@
 ---
 title: "家長與教師該如何面對 13 歲以下兒童的 AI 使用？"
 created: "2026-12-02T21:30:00-05:00"
-updated: "2026-12-16T21:11:41-05:00"
+updated: "2026-12-19T13:30:44-05:00"
 translation_of: "faqs/ai-guidance-children-under-13"
 source_updated: "2026-12-15T17:05:00-05:00"
 translation_note: "此頁面為英文頁面的機器翻譯，尚未經母語者審閱。"
@@ -18,6 +18,10 @@ level: [preschool, primary education, k 12]
 institutions: [educational-policy-ai, governance, regulation]
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: translation
+    date: "2026-12-19"
+    agent: hermes-agent
   - model: deepseek/deepseek-v4.1-flash-1017
     role: translation
     date: "2026-12-02"

@@ -1,7 +1,7 @@
 ---
 title: "Code Viva"
 created: "2026-10-24T13:40:00-04:00"
-updated: "2026-11-07T17:28:35-05:00"
+updated: "2026-12-19T13:30:44-05:00"
 type: resource
 summary: "一个免费的浏览器工具，为编程课的每位学生运行一场书面的、计时版的口头代码答辩，并附带逐句引证的评分建议，交由教师确认。"
 url: https://code-viva.hintwise.org/
@@ -19,6 +19,10 @@ source_updated: "2026-11-04T17:55:00-05:00"
 translation_note: "本页是英文页面的机器翻译，尚未经母语者审校。"
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: translation
+    date: "2026-12-19"
+    agent: hermes-agent
   - model: meituan/longcat-2.5-preview:free
     role: translation
     date: "2026-10-24"

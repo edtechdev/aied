@@ -1,7 +1,7 @@
 ---
 title: "Fab AI 基准排行榜"
 created: "2026-11-18T03:23:03-05:00"
-updated: "2026-11-18T03:23:03-05:00"
+updated: "2026-12-19T13:30:44-05:00"
 type: resource
 summary: "一份面向中低收入国家教育基准的模型排行榜，覆盖教学法、基础读写、SEND、视觉数学与多语言表现，并附价格与开放权重两列。"
 url: https://www.fab-ai.org/benchmarks
@@ -14,6 +14,10 @@ level: [primary education, secondary]
 audience: [policymakers, researchers, educational technology developers]
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: translation
+    date: "2026-12-19"
+    agent: hermes-agent
   - model: deepseek/deepseek-v4.1-flash-1017
     role: translation
     date: "2026-11-18"

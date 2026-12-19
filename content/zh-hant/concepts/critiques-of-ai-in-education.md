@@ -1,9 +1,9 @@
 ---
 title: 對教育中 AI 的批判
 created: "2026-12-02T21:30:00-05:00"
-updated: "2026-12-02T21:30:00-05:00"
+updated: "2026-12-19T13:30:44-05:00"
 translation_of: "concepts/critiques-of-ai-in-education"
-source_updated: "2026-12-02T10:20:00-05:00"
+source_updated: "2026-12-15T07:57:47-05:00"
 translation_note: "此頁面為英文頁面的機器翻譯，尚未經母語者審閱。"
 type: concept
 research_method: [literature review]
@@ -21,6 +21,10 @@ connected_podcasts: [learnification-trap]
 connected_videos: [critiques-of-ai-in-education]
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: translation
+    date: "2026-12-19"
+    agent: hermes-agent
   - model: deepseek/deepseek-v4.1-flash-1017
     role: translation
     date: "2026-12-02"
@@ -29,7 +33,7 @@ ai_assist:
 
 *此頁面為英文頁面的機器翻譯，尚未經母語者審閱。*
 
-> **對教育中 AI 的批判** —— 這批學術文獻追問的不是教育中的 AI 是否有效，而是它是否應該存在，以及它正悄悄把教育變成什麼。這些多半是概念性、規範性與政治性的論證，而非實證論證，出自教育哲學、批判理論、科學與技術研究，以及障礙研究與後殖民研究。它們反覆針對的目標是：AI 所延伸而非取代的認知主義學習模型、把教學重新框定為最佳化、把採用視為不可避免的預設，以及把教育決策集中在少數私人供應商手中。這些批判並不共享同一套替代方案。把它們連在一起的，是拒絕把問題當成已有定論，以及要求教育設定自己的議程，而不是去遷就一項在別處打造的技術。
+> **對教育中 AI 的批判** —— 這批學術文獻追問的不是教育中的 AI 是否有效，而是它是否應該存在，以及它正悄悄把教育變成什麼。這些多半是概念性、規範性與政治性的論證，而非實證論證，出自[[philosophy-of-ai-in-education|教育哲學]]、批判理論、科學與技術研究，以及障礙研究與後殖民研究。它們反覆針對的目標是：AI 所延伸而非取代的認知主義學習模型、把教學重新框定為最佳化、把採用視為不可避免的預設，以及把教育決策集中在少數私人供應商手中。這些批判並不共享同一套替代方案。把它們連在一起的，是拒絕把問題當成已有定論，以及要求教育設定自己的議程，而不是去遷就一項在別處打造的技術。
 
 ## 值得思考的問題
 
@@ -42,7 +46,7 @@ ai_assist:
 
 ## 引言
 
-多數關於教育中 AI 的研究追問的是它運作得多好。另一批較小、較古老、也更不易被計量的研究，問的是另一個問題：當我們在測量它時，它正在對教育做什麼。合起來看，它們構成一塊獨特的學術領域，其論證來自前提而非結果。它並不是一個單一的學派。它從分析的教育哲學，一路延伸到批判教育學、後人類主義理論、科學與技術研究，以及關於障礙、語言與全球南方的研究。其中有些是打造 AI 系統的人所寫；有些則出自拒絕這麼做的人。
+多數關於[[ai-education|教育中 AI]]的研究追問的是它運作得多好。另一批較小、較古老、也更不易被計量的研究，問的是另一個問題：當我們在測量它時，它正在對教育做什麼。合起來看，它們構成一塊獨特的學術領域，其論證來自前提而非結果。它並不是一個單一的學派。它從分析的教育哲學，一路延伸到批判教育學、後人類主義理論、科學與技術研究，以及關於障礙、語言與[[global-south|全球南方]]的研究。其中有些是打造 AI 系統的人所寫；有些則出自拒絕這麼做的人。
 
 這些批判比研究發現更難摘要，因為它們爭論的是前提而非結果。一項研究可以被複製；「教育正被重新定義為可測量產出的生產」這樣的主張則不能。這些批判最好依其針對的目標來排列，而它們彼此之間的歧異，和彼此的共識一樣多。
 
@@ -54,17 +58,17 @@ ai_assist:
 
 ## 學習化與以人為本的共識
 
-第二個群集攻擊的是詞彙，而不是機械。Wang 與 Jin 把 UNESCO、OECD 與《蒙特婁宣言》的政策文件，與 Gert Biesta 對「學習化」（learnification）的說明及後人類主義對人類中心主義的批判並讀，結論是：堅持教育中的 AI 必須*以人為本*，是一套有代價的論述，而不是中立的倫理底線（[[wang-jin-anthropocentrism-learnification-ai-education-2026|Wang 與 Jin，2026]]）。一旦教育被定義為學習，而學習被定義為對預先指定結果的獲取，那些有意思的問題——教育是為了什麼、由誰決定、什麼才算美好人生——就落到了視野之外。類似的論證出現在關於 [[critical-pedagogy|批判教育學]] 的研究中：它把 [[ai-literacy|AI 素養]] 當成權力—知識的演練，而不是一組能力（[[ai-literacy-power-knowledge|AI Literacy: An Exercise in Power-Knowledge]]），也出現在主張把「抵抗 AI」納入批判性 AI 素養、成為一種正當立場的呼籲中（[[li-mroziak-reorienting-critical-ai-literacy|Li 與 Mroziak，2026]]）。
+第二個群集攻擊的是詞彙，而不是機械。Wang 與 Jin 把 UNESCO、OECD 與《蒙特婁宣言》的[[educational-policy-ai|政策文件]]，與 Gert Biesta 對「學習化」（learnification）的說明及後人類主義對人類中心主義的批判並讀，結論是：堅持教育中的 AI 必須*以人為本*，是一套有代價的論述，而不是中立的倫理底線（[[wang-jin-anthropocentrism-learnification-ai-education-2026|Wang 與 Jin，2026]]）。一旦教育被定義為學習，而學習被定義為對預先指定結果的獲取，那些有意思的問題——教育是為了什麼、由誰決定、什麼才算美好人生——就落到了視野之外。類似的論證出現在關於 [[critical-pedagogy|批判教育學]] 的研究中：它把 [[ai-literacy|AI 素養]] 當成權力—知識的演練，而不是一組能力（[[ai-literacy-power-knowledge|AI Literacy: An Exercise in Power-Knowledge]]），也出現在主張把「抵抗 AI」納入[[critical-ai-literacy|批判性 AI 素養]]、成為一種正當立場的呼籲中（[[li-mroziak-reorienting-critical-ai-literacy|Li 與 Mroziak，2026]]）。
 
 ## 基礎設施、語意轉導與誤認
 
-第三個群集把注意力從工具移到它周遭的基礎設施。Watson、Morgner 與 Brezovec 把生成式 AI 當成意義中介的基礎設施，並將其機制命名為*語意轉導*（semantic transduction）：把一項教育需求——一道提示、一份說明、一份 [[rubrics|評分規準]]、一道考題、一種文類或一項政策——重新格式化為在溝通上看似合理的形式（[[watson-generative-ai-meaning-mediating-infrastructure-2026|Watson、Morgner 與 Brezovec，2026]]）。由於轉導具選擇性，它既能納入也能排除。有三個場址反覆出現：取用與能力的落差、透過「好答案或好學生聽起來是什麼樣子」的範本所造成的誤認，以及教學被理解為何物的規範漂移。排除往往是夾擊而非禁令——機構一邊提高對步調、精緻度與道地流暢度的期待，一邊同時收緊真偽查核的體制。
+第三個群集把注意力從工具移到它周遭的基礎設施。Watson、Morgner 與 Brezovec 把[[generative-ai|生成式 AI]]當成意義中介的基礎設施，並將其機制命名為*語意轉導*（semantic transduction）：把一項教育需求——一道提示、一份說明、一份 [[rubrics|評分規準]]、一道考題、一種文類或一項政策——重新格式化為在溝通上看似合理的形式（[[watson-generative-ai-meaning-mediating-infrastructure-2026|Watson、Morgner 與 Brezovec，2026]]）。由於轉導具選擇性，它既能納入也能排除。有三個場址反覆出現：[[digital-divide|取用與能力的落差]]、透過「好答案或好學生聽起來是什麼樣子」的範本所造成的誤認，以及教學被理解為何物的規範漂移。排除往往是夾擊而非禁令——機構一邊提高對步調、精緻度與道地流暢度的期待，一邊同時收緊真偽查核的體制。
 
 這項批判有一個上述清單遺漏的物質標的。當被問到自己的學習空間裡什麼最要緊時，來自英國三個場址的 22 位年輕人指出：系統所消耗的能源與資料、創作作品在訓練中被未經授權地使用，以及工作與創作未來的流失。他們把這三件事都當成教育的成本，而不是 [[sustainability|外部性]]，並要求「透明，充分理解他們正在用什麼」。他們也把工具額外增加的勞動算了進來：花在確認產出來自何處、以及該如何提示才能得到所要之物的時間，對照於效率的承諾。這些標的是系統的輸入，而不只是它們的教學法（[[dyer-young-people-generative-ai-learning-spaces-2026|Dyer 等人，2026]]）。
 
 ## 設計理據在證據上呈現什麼
 
-這些概念性批判的實證對應物，是一篇系統性回顧：它依 23 個面向，從標題與摘要編碼了 170 篇代理式 AI 教育論文（[[raman-agentic-ai-design-logic-evidence-theory-2026|Raman 等人（2026）]]）。其批判面的發現，描繪出一個從技術能力、而非經記錄的需求出發去建造的領域。將近一半的論文以運用 AI 能力（49.4%）或提升投入（47.6%）作為開發的正當理由，而公平只出現在 9.4% 之中。理論大致缺席：90.0% 未涉入任何學習理論。
+這些概念性批判的實證對應物，是一篇[[meta-analysis-systematic-review|系統性回顧]]：它依 23 個面向，從標題與摘要編碼了 170 篇代理式 AI 教育論文（[[raman-agentic-ai-design-logic-evidence-theory-2026|Raman 等人（2026）]]）。其批判面的發現，描繪出一個從技術能力、而非經記錄的需求出發去建造的領域。將近一半的論文以運用 AI 能力（49.4%）或提升投入（47.6%）作為開發的正當理由，而[[equity-in-ai-education|公平]]只出現在 9.4% 之中。理論大致缺席：90.0% 未涉入任何[[learning-theories|學習理論]]。
 
 證據品質薄弱。只有 5 篇論文（2.9%）符合強證據標準——實驗或準實驗設計、比較組與足夠的樣本；73.5% 提供薄弱證據。比較組只出現在 11.2% 的論文中，效果量出現在 9.4%，而 61.8% 完全未指出任何挑戰。只有 18.2% 在提出解方之前指出先前研究中的缺口，23.5% 報告曾諮詢教師或學生。
 
@@ -72,15 +76,15 @@ ai_assist:
 
 ## 議程設定、模擬式創新與實驗性未來建構
 
-其他批評者關注的是由誰設定條件。Fajardo-Ramos、Chiappe 與 Martínez-Pérez 主張，教育科技一再製造「模擬式創新」——沒有教學方向的象徵性現代化——並追問教育能否為 AI 設定議程，而不是不斷去遷就它（[[fajardo-ramos-teacher-education-ai-agenda-2026|Fajardo-Ramos、Chiappe 與 Martínez-Pérez，2026]]）。Williamson 與其同僚研究的是政策機器而非教室，並把「實驗性未來建構」（experimental futuring）命名為一種預示性治理的模式：關於 AI 的未來導向話語，被轉化為先導計畫、原型與採購（[[williamson-experimental-futuring-ai-prototyping-governance-2026|Williamson 等人，2026]]）。Tlili 與其同僚把對開放教育資源的技術樂觀解讀與批判實在論解讀並置，並拒絕在兩者之間做出選擇（[[tlili-double-edged-sword-oer-generative-ai-2026|Tlili 等人，2026]]）。
+其他批評者關注的是由誰設定條件。Fajardo-Ramos、Chiappe 與 Martínez-Pérez 主張，教育科技一再製造「模擬式創新」——沒有教學方向的象徵性現代化——並追問教育能否為 AI 設定議程，而不是不斷去遷就它（[[fajardo-ramos-teacher-education-ai-agenda-2026|Fajardo-Ramos、Chiappe 與 Martínez-Pérez，2026]]）。Williamson 與其同僚研究的是政策機器而非教室，並把「實驗性未來建構」（experimental futuring）命名為一種預示性[[governance|治理]]的模式：關於 AI 的未來導向話語，被轉化為先導計畫、原型與採購（[[williamson-experimental-futuring-ai-prototyping-governance-2026|Williamson 等人，2026]]）。Tlili 與其同僚把對[[open-education|開放教育資源]]的技術樂觀解讀與批判實在論解讀並置，並拒絕在兩者之間做出選擇（[[tlili-double-edged-sword-oer-generative-ai-2026|Tlili 等人，2026]]）。
 
-其他人則力陳公民層面的理由：主流的使用模式正在交易掉民主公民身分所需的實踐（[[muniz-samayoa-genai-erosion-critical-democratic-citizenship-2026|Muniz Samayoa，2026]]），而高等教育中代理式 AI 的證據基礎，尚未成熟到足以支撐為它所提出的治理主張（[[beyond-agent-label-agentic-ai-governance-2026|Dey，2026]]）。
+其他人則力陳公民層面的理由：主流的使用模式正在交易掉民主公民身分所需的實踐（[[muniz-samayoa-genai-erosion-critical-democratic-citizenship-2026|Muniz Samayoa，2026]]），而[[higher-ed|高等教育]]中[[agentic-ai|代理式 AI]]的證據基礎，尚未成熟到足以支撐為它所提出的治理主張（[[beyond-agent-label-agentic-ai-governance-2026|Dey，2026]]）。
 
 ## 這些批判的共通點與分歧
 
 共同的動作，是把採用視為一項政治與哲學的決定，而不是技術的決定。共同的訴求，是教育應設定自己的議程。分歧之處在於應該用什麼取代現行安排：生成取向（enactivist）的論述想要恢復具身的參與，批判教育學的論述想要讓權力被看見，基礎設施的論述想要讓選擇變得可爭議，而永續性的論述則想要把持久的學習價值放在效率之前（[[komodromos-generative-ai-pedagogical-sustainability-2026|Komodromos，2026]]）。
 
-這些論證也與這個領域自身的自我批判處於張力之中。記錄在 [[limitations-in-aied-research]] 上的方法論問題——膨脹的統合分析效果量、構念的不一致、研究發現過時的速度——關乎證據的品質。這些論證關乎證據所服務的目的。一項針對錯誤問題的嚴謹研究，並不能回答它們。
+這些論證也與這個領域自身的自我批判處於張力之中。記錄在 [[limitations-in-aied-research]] 上的[[research-methods-aied|方法論]]問題——膨脹的統合分析效果量、構念的不一致、研究發現過時的速度——關乎證據的品質。這些論證關乎證據所服務的目的。一項針對錯誤問題的嚴謹研究，並不能回答它們。
 
 ## 對實務的啟示
 

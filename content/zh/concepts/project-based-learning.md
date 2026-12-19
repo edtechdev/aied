@@ -1,17 +1,21 @@
 ---
 title: 基于项目的学习（Project-Based Learning）
 created: "2026-08-13T18:49:42-04:00"
-updated: "2026-12-09T17:00:00-05:00"
+updated: "2026-12-19T13:30:44-05:00"
 type: concept
 pedagogy: [active-learning, collaborative-learning, project-based-learning]
 technology: [educational-robotics]
 level: [higher ed, k 12]
 confidence: high
 translation_of: concepts/project-based-learning
-source_updated: "2026-12-04T10:35:49-05:00"
+source_updated: "2026-12-15T17:05:00-05:00"
 translation_note: "本页是英文页面的机器翻译，尚未经母语者审校。"
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: translation
+    date: "2026-12-19"
+    agent: hermes-agent
   - model: stepfun/step-5-preview:free
     role: translation
     date: "2026-10-09"
@@ -31,7 +35,7 @@ connected_faqs: [ai-help-hurt-collaborative-learning]
 
 *本页是英文页面的机器翻译，尚未经母语者审校。*
 
-> **基于项目的学习（PBL）** — 一种主动的、以学习者为中心的[[pedagogy|教学法与教学策略]]，学生通过参与需要探究、问题解决和知识应用以产出实体成果的、长期的真实世界项目来学习。PBL 强调学生[[agency|自主]]、协作和[[authentic-assessment|真实任务]]，并广泛与技术一起使用——包括[[educational-robotics|教育机器人]]和 AI——以给学习者动手的、有意义的项目。它与纯理论或讲授式教学相对照。
+> **基于项目的学习（PBL）** — 一种主动的、以学习者为中心的[[pedagogy|教学法与教学策略]]，学生通过参与需要探究、问题解决和知识应用以产出实体成果的、长期的真实世界项目来学习。PBL 强调学生[[agency|自主]]、协作和[[authentic-assessment|真实任务]]，并广泛与技术一起使用——包括[[educational-robotics|教育机器人]]和 AI——以给[[learners|学习者]]动手的、有意义的项目。它与纯理论或讲授式教学相对照。
 
 ## 值得思考的问题
 
@@ -51,7 +55,7 @@ PBL 与[[active-learning|主动学习]]、[[experiential-learning|体验式学�
 ### PBL 在研究中的出现
 
 - **机器人项目：** [[bots-blocks-project-based-robotics-education-2026|Bots and Blocks]]提出一种敏捷的、跨学期的基于项目的方法，在应用[[cs-education|计算机科学]]项目中教授机器人，应对理论—实践差距。
-- **早期童年项目路径中的 AI 智能体：** [[creative-project-approach-ai-early-childhood-2025|Yang、Li 与 Lee（2025）]]把 PBL 的基础形态——项目路径（Katz & Chard），一个对真实世界主题的长期协作探究——延伸到[[early-childhood-elementary-ai-education|早期童年]]，提出五步**创意项目路径**，把[[agentic-ai|AI 智能体]]和[[educational-robotics|机器人]]（编码机器人和生成式社交机器人）融入项目以培养幼儿的[[creativity|创造性学习]]。五步——识别学习需求、促进[[teacher-role|教师]]引导的儿童—机器人互动、把 AI 置于情境中、校准自动化/创造力的平衡、评估结果——让教师保持为引导探究的促进者，把 PBL 定位为发展适切地把 AI 用于最小学习者的天然载体。
+- **早期童年项目路径中的 AI 智能体：** [[creative-project-approach-ai-early-childhood-2025|Yang、Li 与 Lee（2025）]]把 PBL 的基础形态——项目路径（Katz & Chard），一个对真实世界主题的长期协作探究——延伸到[[early-childhood-elementary-ai-education|早期童年]]。他们提出五步**创意项目路径**，把[[agentic-ai|AI 智能体]]和[[educational-robotics|机器人]]（编码机器人和生成式社交机器人）融入项目以培养幼儿的[[creativity|创造性学习]]。五步——识别学习需求、促进[[teacher-role|教师]]引导的儿童—机器人互动、把 AI 置于情境中、校准自动化/创造力的平衡、评估结果——让教师保持为引导探究的促进者，把 PBL 定位为发展适切地把 AI 用于最小学习者的天然载体。
 - **游戏化耦合：** [[game-based-gamified-robotics-education-review-2026|一项系统综述]]发现，机器人教育中的[[game-based-learning|游戏化]]强烈有利于基于项目的学习（p = .009）。
 
 关于这一配对的唯一三层[[meta-analysis-systematic-review|元分析]]汇集了 22 项受控研究（66 个效应量，2023 年 1 月至 2026 年 4 月），估计 GenAI 支持的 PBL/PjBL 效应较大，g = 0.819，95% CI [0.655, 0.983]。作者的 PET-PEESE 敏感性分析则把估计降到 g = 0.378，因此头条数字应读作可能被夸大（[[chen-pbl-pjbl-genai-meta-analysis-2026|Chen 等 2026]]）。工具类型显著调节效应（QM = 14.301，p < .001）：直接使用通用聊天机器人得到 g = 0.970，而内置进课程平台、虚拟病人或智能体的系统为 g = 0.455——暗示工具如何嵌入比选哪个模型更重要。
@@ -60,12 +64,12 @@ PBL 与[[active-learning|主动学习]]、[[experiential-learning|体验式学�
 
 - **AI 素养与协同设计：** PBL 是许多[[ai-literacy|AI 素养]]和[[teacher-education|教师教育]]干预的基础，学习者协同创建 AI 工具或资源。
 - **AI 智能体支持的软件 PBL：** [[spec-driven-development-ai-agents-sdpbl-2026|Tanaka 等（2026）]]把规范驱动开发（Spec-Driven Development）与[[agentic-ai|AI 智能体]]嵌入一个团队式本科软件 PBL 课程，把项目结构化为调查、规划、实现和评审阶段，配以由教师主持的理解检查。
-- **内嵌教学智能体的沉浸式 VR 工作室：** [[ai-ive-pbl-vocational-design-creativity-2026|Jin 等（2026）]]为职业[[design-education|设计教育]]规定了 **AI-IVE-PBL** 模型，把 PBL 与一个 AI 增强的沉浸式虚拟环境（[[virtual-and-augmented-reality|VR]]头显加一个[[llm|大语言模型（LLM）]]支持的教学助手）配对。PBL 对职业学习者惯常的约束——设备有限、场景难以复制、教师[[scaffolding|脚手架]]延迟——被沉浸加会中智能体所吸收，模型被表述为五阶段循环（发现、构想、建模、交流、改进），每阶段有具名行动者和制品，由持续的观念发展话语驱动。在一项为期 12 周的准实验（n = 63）中，该条件提高了设计能力和创造能力，并提升了认知和行为[[student-engagement|参与]]，而观念新颖性（创新思维）和情感参与未变——提醒我们一个项目的设计性部分和观念性部分的价值不会一起移动。
+- **内嵌教学智能体的沉浸式 VR 工作室：** [[ai-ive-pbl-vocational-design-creativity-2026|Jin 等（2026）]]为[[vocational-education|职业]][[design-education|设计教育]]规定了 **AI-IVE-PBL** 模型，把 PBL 与一个 AI 增强的沉浸式虚拟环境（[[virtual-and-augmented-reality|VR]]头显加一个[[llm|大语言模型（LLM）]]支持的教学助手）配对。PBL 对职业学习者惯常的约束——设备有限、场景难以复制、教师[[scaffolding|脚手架]]延迟——被沉浸加会中智能体所吸收，模型被表述为五阶段循环（发现、构想、建模、交流、改进），每阶段有具名行动者和制品，由持续的观念发展话语驱动。在一项为期 12 周的准实验（n = 63）中，该条件提高了设计能力和创造能力，并提升了认知和行为[[student-engagement|参与]]，而观念新颖性（创新思维）和情感参与未变——提醒我们一个项目的设计性部分和观念性部分的价值不会一起移动。
 - **扰动计划以检验理解。** 在一门 96 小时的软件开发管理课程中，教师在每次冲刺演示时引入一项未事先通知的需求，其理由是：一个无法在剩余冲刺中吸收转向的团队，并没有理解其 [[agentic-ai|智能体]]所构建的架构。作者把这一变更请求称为他们最有效的工具之一：生成一个可运行的系统很容易，围绕突然的范围变化重构它则不然。这项检查由冲刺节奏本身承载，而不是在制品完成后才追加，因此一个团队在最终答辩之前会经历七次（[[fontela-schenone-ai-tools-software-development-management-2026|Fontela 与 Schenone（2026）]]）。
 
 PBL 连接到[[active-learning|主动学习]]、[[experiential-learning|体验式学习]]、[[collaborative-learning|协作学习]]、[[educational-robotics|教育机器人（Robots in education）]]、[[game-based-learning|游戏化学习]]、[[computational-thinking|计算思维]]以及[[higher-ed|高等教育]]/[[k-12]]教学法。
 
-- **PBL 支持 AI 驱动的机器人学习。** [[educational-robotics-pathways-2026|路径研究]]表明，基于项目的机器人 + AI 课程让高中生通过参与真实世界实践、设计和好玩的创意表达来学习。
+- **PBL 支持 AI 驱动的机器人学习。** [[educational-robotics-pathways-2026|路径研究]]表明，基于项目的机器人 + AI 课程让[[secondary-education|高中生]]通过参与真实世界实践、设计和好玩的创意表达来学习。
 
 ## PBL 在 AI 素养课程中
 

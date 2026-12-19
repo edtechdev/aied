@@ -1,7 +1,7 @@
 ---
 title: "EmbedMy Lesson"
 created: "2026-12-13T15:00:00-05:00"
-updated: "2026-12-13T15:00:00-05:00"
+updated: "2026-12-19T13:30:44-05:00"
 type: resource
 summary: "一款開源應用程式與 ChatGPT、Claude 和 Grok 的連接器，把描述出來的課程變成可直接在聊天回覆中播放的 H5P 活動——涵蓋 55 種內容類型中的任一種——並交回一個 .h5p 檔案，供 Moodle 或 WordPress 使用。"
 url: https://embed-my.org/
@@ -23,6 +23,10 @@ translation_note: "此頁面為英文頁面的機器翻譯，尚未經母語者�
 source_updated: "2026-12-13T09:17:40-05:00"
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: translation
+    date: "2026-12-19"
+    agent: hermes-agent
   - model: deepseek/deepseek-v4.1-flash-1017
     role: translation
     date: "2026-12-13"

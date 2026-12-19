@@ -1,12 +1,16 @@
 ---
 title: 師資培育
 created: "2026-12-09T03:55:14-05:00"
-updated: "2026-12-12T14:35:00-05:00"
+updated: "2026-12-19T13:30:44-05:00"
 translation_of: "concepts/teacher-education"
-source_updated: "2026-12-12T14:20:00-05:00"
+source_updated: "2026-12-18T09:44:42-05:00"
 translation_note: "此頁面為英文頁面的機器翻譯，尚未經母語者審閱。"
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: translation
+    date: "2026-12-19"
+    agent: hermes-agent
   - model: deepseek/deepseek-v4.1-flash-1017
     role: translation
     date: "2026-12-09"
@@ -21,7 +25,7 @@ level: [higher ed, k 12, adult learning]
 confidence: high
 pedagogy: [tpack]
 connected_concepts: [teacher-role, tpack, teacher-ai-competency, ai-literacy, educational-development, k-12, ethics, ai-education, learning-sciences, chemistry-education]
-connected_articles: [shukla-ai-teacher-education-frameworks-review-2026, bicer-genai-pd-math-creativity-2026, nash-preservice-teachers-classroom-ai-policies-2026, zou-is-this-a-trap-student-teachers-genai-2026, pishtari-teacher-ai-training-learning-design-2026, pedagogy-first-technology-second-teacher-knowledge-2026, preservice-teachers-responsible-genai-2026, harnessing-ai-preservice-teachers-scoping-2026, designing-ai-professional-development-itpack-2026, human-centered-ai-teacher-educators-2026, teaching-the-teachers-genai-tpk-review-2026, teachers-ai-knowledge-genai-lesson-planning-2026, choi-teacher-ai-interaction-lesson-design-2026, conceptualizing-preservice-teachers-ai-readiness-2026, ai-tpack-mathematics-teacher-education-2026, intelligent-tpack-ethics-teachers-trust-distrust-2026, microbit-robotics-machine-learning-teacher-training-2026, aaiwa-ai-authentic-assessment-metacognition-2026, science-educators-ai-literacy-postqualification-2026, context-based-ai-secondary-chemistry-2026, educasim-cs1-instructional-practice, chen-preservice-teachers-chatgpt-lpa-2026, motivation-shape-future-education-ai-switzerland-china, ai-supported-inquiry-photosynthesis-respiration-2026, reflective-triangle-model-teacher-ai-2026, sahab-model-genai-constructivist-id-2026, riandi-teacher-ai-green-energy-education-2026, longitudinal-ai-usage-ethics-policy-teacher-education-2026, instructional-design-proficiency-masters-math-2026, li-language-educators-genai-review-2026, zhuang-zhang-chatgpt-math-teacher-education-2026, karaismailoglu-ai-lesson-plans-science-experts-2026, teachers-collaborative-evaluation-ai-content-2026, ai-training-science-teacher-tpack-distance-2026, obyrne-co-constructing-ai-boundaries-agency-judgment-2026, unscaffolded-genai-preservice-teachers-quasi-experiment-2026, capability-decision-model-teacher-readiness-2026, heutagogical-teaching-ai-enhanced-education-2026, packard-thinking-partner-framework-adult-learners-2026, wang-genai-metacognitive-prompting-preconceptions-2026, webb-pck-genai-2026, idea-model-doctoral-education-genai-2026, al-harthi-institutional-ai-support-teacher-education-2026, tran-preservice-genai-lesson-planning-mindset-2026, pinto-llorente-responsible-genai-preservice-teachers-2026, elizalde-pedagogical-supervision-genai-review-2026, ozmen-teacher-pedagogical-decisions-genai-2026, kaya-preservice-elementary-ai-teaching-efficacy-2026, saxena-scaffolding-questioning-mathematics-2026]
+connected_articles: [shukla-ai-teacher-education-frameworks-review-2026, bicer-genai-pd-math-creativity-2026, nash-preservice-teachers-classroom-ai-policies-2026, zou-is-this-a-trap-student-teachers-genai-2026, pishtari-teacher-ai-training-learning-design-2026, pedagogy-first-technology-second-teacher-knowledge-2026, preservice-teachers-responsible-genai-2026, harnessing-ai-preservice-teachers-scoping-2026, designing-ai-professional-development-itpack-2026, human-centered-ai-teacher-educators-2026, teaching-the-teachers-genai-tpk-review-2026, teachers-ai-knowledge-genai-lesson-planning-2026, choi-teacher-ai-interaction-lesson-design-2026, conceptualizing-preservice-teachers-ai-readiness-2026, ai-tpack-mathematics-teacher-education-2026, intelligent-tpack-ethics-teachers-trust-distrust-2026, microbit-robotics-machine-learning-teacher-training-2026, aaiwa-ai-authentic-assessment-metacognition-2026, science-educators-ai-literacy-postqualification-2026, context-based-ai-secondary-chemistry-2026, educasim-cs1-instructional-practice, chen-preservice-teachers-chatgpt-lpa-2026, motivation-shape-future-education-ai-switzerland-china, ai-supported-inquiry-photosynthesis-respiration-2026, reflective-triangle-model-teacher-ai-2026, sahab-model-genai-constructivist-id-2026, riandi-teacher-ai-green-energy-education-2026, longitudinal-ai-usage-ethics-policy-teacher-education-2026, instructional-design-proficiency-masters-math-2026, li-language-educators-genai-review-2026, zhuang-zhang-chatgpt-math-teacher-education-2026, karaismailoglu-ai-lesson-plans-science-experts-2026, teachers-collaborative-evaluation-ai-content-2026, ai-training-science-teacher-tpack-distance-2026, obyrne-co-constructing-ai-boundaries-agency-judgment-2026, unscaffolded-genai-preservice-teachers-quasi-experiment-2026, capability-decision-model-teacher-readiness-2026, heutagogical-teaching-ai-enhanced-education-2026, packard-thinking-partner-framework-adult-learners-2026, wang-genai-metacognitive-prompting-preconceptions-2026, webb-pck-genai-2026, idea-model-doctoral-education-genai-2026, al-harthi-institutional-ai-support-teacher-education-2026, tran-preservice-genai-lesson-planning-mindset-2026, pinto-llorente-responsible-genai-preservice-teachers-2026, elizalde-pedagogical-supervision-genai-review-2026, ozmen-teacher-pedagogical-decisions-genai-2026, kaya-preservice-elementary-ai-teaching-efficacy-2026, saxena-scaffolding-questioning-mathematics-2026, broza-preservice-math-chatbot-onto-semiotic-2026]
 ---
 *此頁面為英文頁面的機器翻譯，尚未經母語者審閱。*
 
@@ -41,7 +45,7 @@ connected_articles: [shukla-ai-teacher-education-frameworks-review-2026, bicer-g
 
 跨層級證據凸顯了設計上的優先順序：[[pedagogy-first-technology-second-teacher-knowledge-2026|一項涵蓋 46 位教師與 2,832 名中學生的多層次研究]]發現真正驅動學生對 AI 用於社會公益之知覺、以及他們學習 AI 之意圖的，是教學性 AI 知識（TPAIK），而非技術性 AI 知識。因此師資培育應把*如何用 AI 教、如何教 AI*置於工具熟練度之前，這與「教學優先、科技其次」的準則一致。
 
-一條自我導向學習的脈絡與這項設計優先順序並行：[[heutagogical-teaching-ai-enhanced-education-2026|Hochberg 與 Waitzman（2026）]]追蹤 93 位以色列教師走過為期八週的 AI 專業發展方案，提出一種雙層關係：教師自身的反思性[[regulation|調節]]與批判性 AI 素養，中介了他們所設計、以[[agency|能動性]]與能力為導向、面向[[learners|學習者]]的方案。
+一條自我導向學習的脈絡與這項設計優先順序並行：[[heutagogical-teaching-ai-enhanced-education-2026|Hochberg 與 Waitzman（2026）]]追蹤 93 位以色列教師走過為期八週的 AI 專業發展方案，提出一種雙層關係：教師自身的反思性[[regulation|調節]]與[[critical-ai-literacy|批判性 AI 素養]]，中介了他們所設計、以[[agency|能動性]]與能力為導向、面向[[learners|學習者]]的方案。
 
 ### 職前師資培育
 
@@ -50,6 +54,7 @@ connected_articles: [shukla-ai-teacher-education-frameworks-review-2026, bicer-g
 - **AI-TPACK 與智能-TPACK 準備度。** 工具與框架測量並建立職前教師整合 AI 的準備度，以 AI／倫理向度延伸[[tpack|TPACK]]框架。（[[conceptualizing-preservice-teachers-ai-readiness-2026|Reyes-Rojas 等（2026）]]）（[[ai-tpack-mathematics-teacher-education-2026|Xie 等，2026]]）
 - **接受度剖面，以及易用性／意圖的悖論。** [[chen-preservice-teachers-chatgpt-lpa-2026|Chen 等（2026）]]將 128 位職前教師歸為四個 ChatGPT 接受度群組：抗拒型懷疑者（14.06%）自陳高度[[technology-acceptance-model|知覺易用性]]，但行為意圖極低，因此單靠操作技能訓練無法改變他們。
 - **在地脈絡是設計輸入。** 瑞士師培生對社會效益與內在動機的評價高於中國同儕，而中國師培生則回報較高的數位教學能力與 AI 熱忱（[[motivation-shape-future-education-ai-switzerland-china|Martínez-Moreno 等（2026）]]）。培育應依各場域的[[motivation|動機]]剖面設定切入點。
+- **聊天機器人備課展現了後設教學推理——及其限制。** 在一項探索性研究中，六位職前數學教師使用一套客製化的 GPT-4o 備課聊天機器人，Broza 與 Cohen-Toledano（2026）發現參與者最關注知識論與中介的適切性，會接受、拒絕或批判性評估建議，但對情意適切性、差異化與數學論述的關注有限。教學後的反思也浮現課堂經營與時間限制（[[broza-preservice-math-chatbot-onto-semiotic-2026|Broza 與 Cohen-Toledano，2026]]）。這個小型質性樣本使該研究成為讓評估推理可見的一種方式，而不是聊天機器人使用能建立教師 AI 能力的證據。
 - **應用與效益。** 一項涵蓋 55 項研究的範域回顧顯示，AI 提升了職前教師的教學設計、學科教學、實務教學技能、評量、反思實踐、[[critical-thinking|批判性思考]]、科技整合與教學創新。（[[harnessing-ai-preservice-teachers-scoping-2026|Ziying 等，2026]]）
 
 - **無鷹架的生成式 AI 存取，成績低於完全不使用生成式 AI。** 在一項為期 11 週、52 位職前教師的準實驗中，無鷹架生成式 AI 組的[[rubrics|規準]]評分教案低於無生成式 AI 組（調整後 86.54 對 81.87，F = 8.348，p = 0.006，η² = 0.146），兩組在[[self-regulated-learning|自我調節學習]]或批判性思考上則無差異（[[unscaffolded-genai-preservice-teachers-quasi-experiment-2026|Zhang 等（2026）]]）。
@@ -82,21 +87,23 @@ connected_articles: [shukla-ai-teacher-education-frameworks-review-2026, bicer-g
 - **能力是靠做中建構，而非靠研讀。** 一項 122 位在職教師的 TPACK 結構模型發現，實際在科學與綠能任務上使用 AI、以及參與發展對齊永續發展教育的教材，能預測 AI 整合能力，而抽象的 AI 知識與對 AI 的態度則不能（[[riandi-teacher-ai-green-energy-education-2026|Riandi 等（2026）]]）。
 - **協作[[ai-ed-evaluation|評估 AI]]生成內容作為專業發展。** [[teachers-collaborative-evaluation-ai-content-2026|Gat、Usher 與 Barak（2026）]]報告一場工作坊，60 位[[k-12|國中]]科學教師以其學科、教學與課程判斷，評定 ChatGPT 生成的評量問題。協作評估本身即發揮專業發展的功能，幫助教師把概念精確性標準套用到 AI 產出上，並浮現 AI 內容強化[[misconceptions|迷思概念]]的風險——讓教師成為[[generative-ai|生成式 AI]] 素材的批判性評估者，而非被動消費者。
 - **語言教育者的結構化專業發展少見但有效。** 一項[[li-language-educators-genai-review-2026|涵蓋 23 項研究的系統性回顧]]（Li 等，2026）發現只有三項納入研究報告了結構化專業發展——一個嵌入式文法課程模組、一個政府 EMI 方案，以及嵌入式聊天機器人探究——但三者都收斂於知識、信心與身分重塑上的進展，把教育者對生成式 AI 的看法從「取代風險」轉為助手／增強者。該回顧主張專業發展應把技術技能建構與實踐智慧並置，從[[ai-literacy|意識提升]]與倫理，經由動手掌握工具，走向共同設計 AI 增強的課程，並建議採兩階段「先後台、再課堂」的實施策略。
-- **帶來進展的是訓練，不是工具。** 巴西 19 個小學班級中，教師接受一次 50 分鐘數感訓練的學生表現優於對照組，而再加上一套教師中介的 AI 系統並未帶來進一步的學習進展（[[rodrigues-aied-unplugged-numeracy-2026|Rodrigues 等（2026）]]）。
+- **帶來進展的是訓練，不是工具。** 巴西 19 個[[primary-education|小學]]班級中，教師接受一次 50 分鐘數感訓練的學生表現優於對照組，而再加上一套教師中介的 AI 系統並未帶來進一步的學習進展（[[rodrigues-aied-unplugged-numeracy-2026|Rodrigues 等（2026）]]）。
 
 數學領域中最清楚的框架驅動生成式 AI 專業發展實例，是一項八位來自鄉村與資源不足學區的在職教師研究，他們完成十個以 Rhodes 4P 框架為基礎的互動模組（[[bicer-genai-pd-math-creativity-2026|Bicer 等，2026]]）。它提供了此地在職專業發展設計原本缺乏的兩項設計機制：刻意淡出的鷹架（前期給予明確指引，之後要求說明理由、類化與設計任務），以及模組 6–10 中模擬的學生推理；同時發現 MC、CK 與 PCK 同步變動——但只測量了投入，未測量教師知識或學生學習。
+
+**反覆提示讓在職數學教師明確說出自己的提問目標。** 在一項針對四位在研究所方法課程中的教師的個案研究中，Saxena（2026）讓他們先無輔助地設計高階問題，再提示 ChatGPT 生成與修訂提示，同時評估產出（[[saxena-scaffolding-questioning-mathematics-2026|Saxena（2026）]]）。反覆迭代提示促使他們指明年級與策略，而具反思性的比較正是教師學習似乎發生之處。
 - **資格後學程。** 在職科學教育者的 AI 素養與使用情形，可供 AI 相關資格後學程的設計參考。（[[science-educators-ai-literacy-postqualification-2026|Maurer 等，2026]]）
-- **督導是一套能力組合，不是一套規則。** 一項涵蓋拉丁美洲高等教育 49 項研究的回顧發現，訓練需求橫跨科技、教學、學科、倫理與評量能力，並提出治理與流程監控作為周邊條件；納入研究多為非隨機化（[[elizalde-pedagogical-supervision-genai-review-2026|Elizalde Ordoñez 等，2026]]）。
+- **督導是一套能力組合，不是一套規則。** 一項涵蓋拉丁美洲[[higher-ed|高等教育]] 49 項研究的回顧發現，訓練需求橫跨科技、教學、學科、倫理與評量能力，並提出[[governance|治理]]與流程監控作為周邊條件；納入研究多為非隨機化（[[elizalde-pedagogical-supervision-genai-review-2026|Elizalde Ordoñez 等，2026]]）。
 
 - **教師設計工作中的 AI 支持與引導。** [[pishtari-teacher-ai-training-learning-design-2026|Pishtari、Gnadlinger 與 Ley（2026）]]讓 13 位高等教育教師在半天的方案中，分別在無 AI、AI 聊天機器人與 AI 加訓練三種條件下設計活動。AI 存取提升了高階（Bloom）任務的達成度並降低知覺認知負荷，而隨後的互動訓練場次使品質趨於平穩，卻略為提高負荷（內生負荷與外加負荷的區分仍未解）。它主張 AI 時代教學的專業發展既需要教學法根基的設計框架（Bloom、[[icap-framework|ICAP]]），也需要結構化的聊天機器人互動策略，同時提醒品質的提升可能掩蓋了把教學決策[[cognitive-offloading|卸載]]給 AI 的現象。
 
 ### 知識、信念與實踐
 
-師資培育研究中一項關鍵發現，是教師*說得出來*的與*實際做出來*的之間存在落差：教師常宣稱具備操作性 AI 技能，卻難以在實踐中運用具有教學意義的知識。（[[teachers-ai-knowledge-genai-lesson-planning-2026|Velander，2026]]）當經驗與 AI 熟練度交叉比對時，這個區分更加深刻：[[choi-teacher-ai-interaction-lesson-design-2026|Choi 等（2026）]]發現，技術流暢的*新手*在教案設計時仍被動接受 AI 產出，而經驗豐富的教師——即使測得的 AI 熟練度較低——會批判性地重新提示，並依學生與情境調整 AI 建議。其意涵是：在職專業發展不能把「建立 AI 技能」視為充分條件，而必須依教師的經驗與熟練度剖面分流——為新手提供回應評估與批判調適的鷹架，為 AI 熟練度較弱的資深教師提供動手建構 AI 技能的機會。專家對 AI 生成教案的判斷，說明這種批判調適立場是常態而非例外：[[karaismailoglu-ai-lesson-plans-science-experts-2026|Karaismailoglu、Surmeli 與 Yildirim（2026）]]發現十一位土耳其科學教育專家把 ChatGPT-4 與 Teacher's Buddy 為某個六年級單元設計的教案評為可用的草稿——11 位中有 7 位判定為「修正後可用」，僅 3 位直接判為「可用」——而他們的偏好與原始分數並不一致，更看重情意與脈絡特質，而非結構上的忠實度。因此師資培育應把評估、調適與在地化 AI 生成教材的能力，建構為職前與在職學程共同的核心專業能力。心理因素同樣重要——[[self-efficacy|自我效能]]正向預測 AI-TPACK，而強烈的傳統教學信念則可能成為認知障礙。（[[ai-tpack-mathematics-teacher-education-2026|Xie 等，2026]]）對 AI 的[[trust|信任]]同時由技術知識與倫理知覺（透明、公平、課責、包容）所形塑。（[[intelligent-tpack-ethics-teachers-trust-distrust-2026|Ocak 等，2026]]）測量教師的 AI 素養本身就是一條活躍的戰線：由於多數 AI 素養評量以學生或一般使用者為對象，教師 AI 素養量表（TAILS）——以六向度的 ED-AI 框架為基礎——便專門為[[language-learning|職前語言教師]]開發，並透過 EFA 與 CFA 驗證，填補了師資培育內部的測量缺口。一個同樣被忽略的問題是：培育的*模式*是否會改變 AI 準備度。[[ai-training-science-teacher-tpack-distance-2026|Mnguni 等（2026）]]調查南非 186 位應屆理學院師培生，發現校園型大學在 AI 整合教學上的[[self-report-measures|自陳]] TPACK 高於[[online-teaching-and-learning|遠距教育]]大學（64.0% 對 47.4%），兩者的教學知識都最弱，而 AI 訓練僅在遠距機構與自陳 TPACK 相關，在那裡五學分的短期課程所預測的 TPACK 反而低於未受訓者。因此遠距培育需要自己的證據基礎，而不是假設為校園學程設計的訓練可以移轉。
+師資培育研究中一項關鍵發現，是教師*說得出來*的與*實際做出來*的之間存在落差：教師常宣稱具備操作性 AI 技能，卻難以在實踐中運用具有教學意義的知識。（[[teachers-ai-knowledge-genai-lesson-planning-2026|Velander，2026]]）當經驗與 AI 熟練度交叉比對時，這個區分更加深刻：[[choi-teacher-ai-interaction-lesson-design-2026|Choi 等（2026）]]發現，技術流暢的*新手*在教案設計時仍被動接受 AI 產出，而經驗豐富的教師——即使測得的 AI 熟練度較低——會批判性地重新提示，並依學生與情境調整 AI 建議。其意涵是：在職專業發展不能把「建立 AI 技能」視為充分條件，而必須依教師的經驗與熟練度剖面分流——為新手提供回應評估與批判調適的鷹架，為 AI 熟練度較弱的資深教師提供動手建構 AI 技能的機會。專家對 AI 生成教案的判斷，說明這種批判調適立場是常態而非例外。[[karaismailoglu-ai-lesson-plans-science-experts-2026|Karaismailoglu、Surmeli 與 Yildirim（2026）]]發現十一位土耳其科學教育專家把 ChatGPT-4 與 Teacher's Buddy 為某個六年級單元設計的教案評為可用的草稿——11 位中有 7 位判定為「修正後可用」，僅 3 位直接判為「可用」——而他們的偏好與原始分數並不一致，更看重情意與脈絡特質，而非結構上的忠實度。因此師資培育應把評估、調適與在地化 AI 生成教材的能力，建構為職前與在職學程共同的核心專業能力。心理因素同樣重要——[[self-efficacy|自我效能]]正向預測 AI-TPACK，而強烈的傳統教學信念則可能成為認知障礙。（[[ai-tpack-mathematics-teacher-education-2026|Xie 等，2026]]）對 AI 的[[trust|信任]]同時由技術知識與倫理知覺（透明、公平、課責、包容）所形塑。（[[intelligent-tpack-ethics-teachers-trust-distrust-2026|Ocak 等，2026]]）測量教師的 AI 素養本身就是一條活躍的戰線：由於多數 AI 素養評量以學生或一般使用者為對象，教師 AI 素養量表（TAILS）——以六向度的 ED-AI 框架為基礎——便專門為[[language-learning|職前語言教師]]開發，並透過 EFA 與 CFA 驗證，填補了師資培育內部的[[educational-measurement|測量]]缺口。一個同樣被忽略的問題是：培育的*模式*是否會改變 AI 準備度。[[ai-training-science-teacher-tpack-distance-2026|Mnguni 等（2026）]]調查南非 186 位應屆理學院師培生，發現校園型大學在 AI 整合教學上的[[self-report-measures|自陳]] TPACK 高於[[online-teaching-and-learning|遠距教育]]大學（64.0% 對 47.4%），兩者的教學知識都最弱。AI 訓練僅在遠距機構與自陳 TPACK 相關，在那裡五學分的短期課程所預測的 TPACK 反而低於未受訓者。因此遠距培育需要自己的證據基礎，而不是假設為校園學程設計的訓練可以[[transfer-of-learning|移轉]]。
 
 ### 模擬教學實作
 
-除了內容與信念之外，師資培育日漸使用**模擬教室**進行可規模化的動手實作。[[educasim-cs1-instructional-practice|EducaSim]] 以生成式學生代理（具備人物設定、課程根基的記憶，以及[[llm|LLM]] 作為評判的言語判官）模擬一門支援約 20,000 名學生的 CS1 課程中、給見習教師練習的小組討論。它作為選用的備課工具部署於 254 個場次（平均約 16 分鐘），提供低成本（約 \$0.05–\$0.10／場）的角色扮演練習，並附有結構化的課後回饋（發言時間統計、LLM 辨識的教學行為）與自我反思提示。這補足了[[simulating-students|模擬學生]]範式：模擬學習者不僅用於評量，也用於經驗性、高頻率的師資培育，尤其是在即時教練無法規模化的大型線上課程中。一個學科特定的例子是 **Student GPT**（[[zhuang-zhang-chatgpt-math-teacher-education-2026|Zhuang 與 Zhang 2025]]），這是一個自訂 ChatGPT 聊天機器人，扮演帶有常見比例推理迷思的中學生；職前中學數學教師在方法課程中，於低風險、個人化的互動裡練習診斷並補救這些迷思，顯示輕量的[[generative-ai|生成式 AI]] 角色扮演如何支持實作本位的教學。
+除了內容與信念之外，師資培育日漸使用**模擬教室**進行可規模化的動手實作。[[educasim-cs1-instructional-practice|EducaSim]] 以生成式學生代理（具備人物設定、課程根基的記憶，以及[[llm|LLM]] 作為評判的言語判官）模擬一門支援約 20,000 名學生的 CS1 課程中、給見習教師練習的小組討論。它作為選用的備課工具部署於 254 個場次（平均約 16 分鐘），提供低成本（約 \$0.05–\$0.10／場）的角色扮演練習，並附有結構化的課後回饋（發言時間統計、LLM 辨識的教學行為）與自我反思提示。這補足了[[simulating-students|模擬學生]]範式：模擬學習者不僅用於評量，也用於經驗性、高頻率的師資培育，尤其是在即時教練無法規模化的大型線上課程中。一個學科特定的例子是 **Student GPT**（[[zhuang-zhang-chatgpt-math-teacher-education-2026|Zhuang 與 Zhang 2025]]），這是一個自訂 ChatGPT 聊天機器人，扮演帶有常見比例推理迷思的[[secondary-education|中學]]生；職前中學數學教師在方法課程中，於低風險、個人化的互動裡練習診斷並補救這些迷思，顯示輕量的[[generative-ai|生成式 AI]] 角色扮演如何支持實作本位的教學。
 
 37 位職前中學數學與科學教師在多人虛擬世界中，跨兩個約兩小時的場次，與能從學生的角色轉為共同分析者角色的[[simulating-students|虛擬學生代理]]進行演練。在 10 題的情境式知識與技能測驗上，他們有小幅進步，t(35) = 2.40，d = 0.40；在教學[[self-efficacy|自我效能]]上則有 d = 0.74 的進步。研究沒有對照條件。較大的數字屬於信心，因此若某個學程把它讀成準備度，其實是在計算較容易的那個結果（[[ke-role-fluid-ai-partnership-skills-2026|Ke 等，2026]]）。
 
@@ -104,14 +111,14 @@ connected_articles: [shukla-ai-teacher-education-frameworks-review-2026, bicer-g
 
 以 Q 方法學對 42 位在職教師所做的研究，得出三種關於生成式 AI 進入教學設計時由誰做決定的觀點（[[ozmen-teacher-pedagogical-decisions-genai-2026|Özmen]]）。其中兩種保留人類權威，同時接受對有界任務的委派；一種把 AI 視為執行階段的第一行動者，但不讓出最終決定權。三者都拒絕「評量是廉價工作」的想法——而這正是許多評量政策隱含的假設。
 
-## 對師資培育者的意涵
+## 對實務的意涵
 
 - **同時建立 AI 素養與批判性 AI-TPACK。** 職前與在職教師都需要整合 AI 的準備度——工具以 AI／倫理向度延伸 TPACK（[[ai-tpack-mathematics-teacher-education-2026|AI-TPACK]]、[[designing-ai-professional-development-itpack-2026|i-TPACK 專業發展]]）；在工具使用之外，同時教導倫理推理、透明與公平。
-- **測量能力，而非信心。** [[capability-decision-model-teacher-readiness-2026|Mnguni（2026）]]主張，自陳 TPACK 與知覺行為控制可能都只是反映一般信心，並提議以教案設計任務與提示評估任務來評分準備度，而非僅靠自陳，並把 AI-TPACK 能力排序在態度與意圖之前。
+- **測量能力，而非信心。** [[capability-decision-model-teacher-readiness-2026|Mnguni（2026）]]主張，自陳 TPACK 與[[theory-of-planned-behavior|知覺行為控制]]可能都只是反映一般信心，並提議以教案設計任務與提示評估任務來評分準備度，而非僅靠自陳，並把 AI-TPACK 能力排序在態度與意圖之前。
 - **彌合「說得出」與「做得到」的落差。** 教師常宣稱具備操作性 AI 技能，卻難以在教學上運用；應設計能從知識走向實踐的專業發展（[[teachers-ai-knowledge-genai-lesson-planning-2026|教案設計]]）。
 - **以模擬實作規模化培育。** [[educasim-cs1-instructional-practice|EducaSim]] 式的模擬教室，為見習教師提供低成本、高頻率且有回饋的練習——補足有限的即時教練。
 - **處理信念與信任。** [[self-efficacy|自我效能]]預測 AI-TPACK，而強烈的傳統教學信念可能成為障礙；[[trust|信任]]則由透明／公平所形塑——要處理這些心理因素，而不只是技能。
-- **透過創作實踐而非接觸來建立負責任的使用。** 在 298 位職前教師中，[[pinto-llorente-responsible-genai-preservice-teachers-2026|Pinto-Llorente、Martín-Sánchez 與 Del Moral-Marcos（2026）]]發現創造力（β = 0.42）與數位心流（β = 0.37）能預測負責任使用的取向，而生成式 AI 的使用頻率則不能。
+- **透過創作實踐而非接觸來建立負責任的使用。** 在 298 位職前教師中，[[pinto-llorente-responsible-genai-preservice-teachers-2026|Pinto-Llorente、Martín-Sánchez 與 Del Moral-Marcos（2026）]]發現[[creativity|創造力]]（β = 0.42）與數位心流（β = 0.37）能預測負責任使用的取向，而生成式 AI 的使用頻率則不能。
 
 - **從課堂兩難反向推導。** [[preservice-teachers-responsible-genai-2026|Kohnke 等（2026）]]訪談香港一所大學的 **17 位職前教師**，並從預期的課堂兩難反向推導師資培育的設計需求。職前教師提出對**[[academic-integrity|學術誠信]]、隱私，以及在生成式 AI 環境中保存不可或缺的人類技能**等議題的關切，指向[[curriculum-design|課程]]上的意涵：應把**倫理、[[privacy|隱私]]與 AI 素養**（連同批判性思考技能）編織進整個師資培育，而非把負責任使用當成附加項目。
 
@@ -119,7 +126,7 @@ connected_articles: [shukla-ai-teacher-education-frameworks-review-2026, bicer-g
 
 - **把生成式 AI 的[[assessment|評量設計]]納入專業課程工作。** [[zou-is-this-a-trap-student-teachers-genai-2026|Zou 等（2026）]]中的師培生，幾乎沒有表現出因應生成式 AI 而重新設計自己未來學校評量的意圖，而[[early-childhood-elementary-ai-education|幼兒園]]與中學階段參與者大多認為該科技與自己的教學情境無關——這是評量素養中一個發展不足的向度，而非知識缺口。因此師資培育學程應把合乎倫理的生成式 AI 使用嵌入評量設計，作為專業[[curriculum-design|課程]]的一部分，讓[[educational-policy-ai|學程層級政策]]的一致性，搭配可接受與不可使用方式的具體範例，以及對學生實際 AI 使用的即時[[feedback|回饋]]。
 - **區分可委派與不可委派的工作。** [[obyrne-co-constructing-ai-boundaries-agency-judgment-2026|O'Byrne（2026）]]發現 23 位[[undergraduate-education|大學生]]（多數為職前教師）無論是持續進行邊界工作或提早委派，都產出可相比的作品，而關於作者身分的「作弊張力」在邊界工作做得最多者身上最強——因此教學目標在於判斷哪些詮釋性工作不該交出去。
-- **把課堂政策撰寫當作師資培育的核心活動，並把模糊視為政策缺陷。** [[nash-preservice-teachers-classroom-ai-policies-2026|Nash 與 Burriss（2026）]]發現，要求職前教師撰寫自己的課堂 AI 政策，具有關於「寫作是為了什麼」的修辭世界建構功能——這是一扇窺見新興信念的窗，抽象討論打不開。由於 AI 把「寫作即產品」與「寫作即過程」分開，學程應幫助教師在腦力激盪、起草、修訂與編輯之間定位思考、學習與價值實際所在，而非只把思考定位在最終文本，並支持他們把信念轉譯為可操作、無歧義的規則，搭配[[ai-literacy|AI 素養]]教學：像是一邊禁止 AI 生成文字、一邊又要學生為其提交的 AI 生成內容負責這類矛盾，會讓學生無從遵從。
+- **把課堂政策撰寫當作師資培育的核心活動，並把模糊視為政策缺陷。** [[nash-preservice-teachers-classroom-ai-policies-2026|Nash 與 Burriss（2026）]]發現，要求職前教師撰寫自己的課堂 AI 政策，具有關於「寫作是為了什麼」的修辭世界建構功能——這是一扇窺見新興信念的窗，抽象討論打不開。由於 AI 把「寫作即產品」與「寫作即過程」分開，學程應幫助教師在腦力激盪、起草、修訂與編輯之間定位思考、學習與價值實際所在，而非只把思考定位在最終文本，並支持他們把信念轉譯為可操作、無歧義的規則，搭配[[ai-literacy|AI 素養]]教學。像是一邊禁止 AI 生成文字、一邊又要學生為其提交的 AI 生成內容負責這類矛盾，會讓學生無從遵從。
 - **教教師讀懂 AI 政策背後的第一手研究。** 一門為期六週、以「消費研究」而非「生產研究」為目標的研究所研究方法課程：一位教師把批判評估框架套用到學區指定的課程，並向校長簡報分析，另有數位教師在自己的學生身上採用[[socratic-method|蘇格拉底式提問]] [[packard-thinking-partner-framework-adult-learners-2026|Packard 等（2026）]]。
 
 由於模型會放大教師既有的個人 PCK，新手是最容易暴露於自信卻缺乏依據的學科特定建議的群體，這使得導師制與系所層級的核驗，成為發展上的補救之道，而非個別的 AI 素養模組（[[webb-pck-genai-2026|Webb 等，2026]]）。

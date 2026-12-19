@@ -21,12 +21,16 @@ connected_resources: [teaching-ai, pedagogical-promptbook, ai-infused-assignment
 connected_concepts: [ai-literacy, critical-ai-literacy, learning-design, curriculum-design, process-oriented-assessment, assessment, authentic-assessment, academic-integrity, ai-detection, ai-use-disclosure, framing-ai-use-for-students, educational-policy-ai, educational-development, intelligent-tutoring, generative-ai, llm, agentic-ai, student-ai-interaction, privacy, scaffolding, metacognition, feedback, higher-ed]
 title: "GT Academic AI Playbook"
 summary: "喬治亞理工學院的一份開放取用文集，記錄 67 個課程專案如何運用 AI、教授 AI 並因應 AI 重新設計教學，隨後彙整四個主題下的 20 條綜合教訓。"
-updated: "2026-12-16T20:53:22-05:00"
+updated: "2026-12-19T13:30:44-05:00"
 translation_of: "resources/georgia-tech-academic-ai-playbook"
 source_updated: "2026-12-16T14:34:11-05:00"
 translation_note: "此頁面為英文頁面的機器翻譯，尚未經母語者審閱。"
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: translation
+    date: "2026-12-19"
+    agent: hermes-agent
   - model: deepseek/deepseek-v4.1-flash-1214
     role: translation
     date: "2026-12-16"

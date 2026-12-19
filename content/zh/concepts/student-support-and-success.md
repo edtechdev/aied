@@ -1,7 +1,7 @@
 ---
 title: 学生支持与成功
 created: "2026-10-01T20:31:35-04:00"
-updated: "2026-12-12T12:21:57-05:00"
+updated: "2026-12-19T13:30:44-05:00"
 type: concept
 foundations: [ai-education, human-ai-collaboration]
 pedagogy: [help-seeking, student-experience, student-engagement]
@@ -15,10 +15,14 @@ level: [higher ed, undergraduate]
 confidence: high
 connected_faqs: [ai-agents-support-students-instructors, institutional-ai-policy]
 translation_of: concepts/student-support-and-success
-source_updated: "2026-12-12T11:40:00-05:00"
+source_updated: "2026-12-15T17:05:00-05:00"
 translation_note: "本页是英文页面的机器翻译，尚未经母语者审校。"
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: translation
+    date: "2026-12-19"
+    agent: hermes-agent
   - model: deepseek/deepseek-v4.1-flash-1017
     role: translation
     date: "2026-11-29"
@@ -58,9 +62,9 @@ connected_articles: [cefa-ai-learner-support-review-2026, mata-sustaining-ai-ena
 相关研究可归为五类职能，其边界之所以重要，是因为各类职能附带的证据强度不同。
 
 一项对 AI 赋能学习者支持的 61 项研究综述发现，该领域集中于[[adaptive-learning|自适应系统]]与[[personalized-learning|个性化]]（41 次使用）以及画像与预测（30 次），聊天机器人与推荐系统承担入学与日常询问。它同样发现了缺口：没有任何干预针对学习者过渡阶段，只有两项研究指明了学生子群，因此多数系统中的“通用学习者”只是一个统计平均值（[[cefa-ai-learner-support-review-2026|Cefa 等，2026]]）。
-使用通用聊天机器人寻求情感支持的学生，要求把升级机制设计成连接，而不是转介：23 位工作坊参与者指明了维持互动、可操作的指示、可触及的去处，以及校准过的紧迫感（[[beyond-helpline-number-students-safer-gpai-2026|Dash 等，2026]]）。
+使用通用聊天机器人寻求情感支持的学生，要求把升级机制设计成连接，而不是转介：23 位工作坊参与者指明了维持[[student-engagement|互动]]、可操作的指示、可触及的去处，以及校准过的紧迫感（[[beyond-helpline-number-students-safer-gpai-2026|Dash 等，2026]]）。
 
-**外展与沟通。** 机构面向学生大规模发送消息，而最强的评估检验的是消息是否真的改变了什么。一项针对加州州立大学北岭分校非生成式短信聊天机器人 CSUNny 的四年随机研究，跟踪了两个本科生队列（N = 8,708）共八个学期（[[mata-sustaining-ai-enabled-student-support-2026|Mata、Russell 与 Page（2026）]]）。2018 年 7 月 31 日发出的一条注册提醒，使受处理学生在 8 月 16 日前注册的可能性提高了 34 个百分点，而到 9 月 15 日只提高 2 个百分点；Early Start 提醒使 6 月 7 日前的注册率提高 11 个百分点、6 月 22 日提高 20 个百分点。学生的接受度保持稳定：年度退订率从未超过 4%。佐治亚州立大学一项预注册的多学期试验，每周向两门大型异步课程的学生（N = 1,568 与 N = 915）推送两到三条定制消息，使获得 A 或 B 的几率相对于 61% 的对照组提高 4 个百分点，并使两门课程的 DFW 率各变化约 3 个百分点（[[chatbot-outreach-course-performance-2026|Meyer 等（2026）]]）。
+**外展与沟通。** 机构面向学生大规模发送消息，而最强的评估检验的是消息是否真的改变了什么。一项针对加州州立大学北岭分校非生成式短信聊天机器人 CSUNny 的四年随机研究，跟踪了两个本科生队列（N = 8,708）共八个学期（[[mata-sustaining-ai-enabled-student-support-2026|Mata、Russell 与 Page（2026）]]）。2018 年 7 月 31 日发出的一条注册提醒，使受处理学生在 8 月 16 日前注册的可能性提高了 34 个百分点，而到 9 月 15 日只提高 2 个百分点；Early Start 提醒使 6 月 7 日前的注册率提高 11 个百分点、6 月 22 日提高 20 个百分点。学生的接受度保持稳定：年度退订率从未超过 4%。佐治亚州立大学一项预注册的多学期试验，每周向两门大型异步课程的学生（N = 1,568 与 N = 915）推送两到三条定制消息。这使获得 A 或 B 的几率相对于 61% 的对照组提高 4 个百分点，并使两门课程的 DFW 率各变化约 3 个百分点（[[chatbot-outreach-course-performance-2026|Meyer 等（2026）]]）。
 
 **学业指导与学业规划。** 课程与成绩预测提供规划所需输入——一个模型联合预测学生将选哪些课程以及会取得什么成绩（[[trace-course-grade-prediction-2026|Savala（2026）]]），另一个模型以内在可解释的决策树预测大型在线编程课程中模块层面的进度（[[zhang-ml-student-progress-programming-2026|Zhang、Jeffries 与 Koprinska（2026）]]）。转学分本身就是一个指导问题：CourseGraph 把课程内容建模为知识图谱，以评估流动学生的外部课程等效性（[[coursegraph-cs-course-comparison-2026|Nijdam 等（2026）]]）。在机构层面，一项对 155 项高等教育中 AI 与服务交付研究的综述发现，学习分析是最常见的应用，有 46 项研究（29.7%），超过聊天机器人与虚拟助手的 31 项（20.0%）和预测性分析的 29 项（18.7%）（[[ai-higher-ed-service-delivery-systematic-review-2026|Nyamboga（2026）]]）。
 
@@ -76,7 +80,7 @@ AI 支持渠道所取代的东西，值得同样的核算。在四项研究中�
 
 ## 从预测到支持
 
-风险预测——早期预警系统、流失模型、高风险分类器——在本知识库中属于 **[[learning-analytics|学习分析]]** 范畴，本页把 *predictive analytics*（预测性分析）视作同一件事。建模工作相当可观：有监督分类器从学业表现、人口统计与注册记录中识别出在退学之前的学生（[[at-risk-students-ml-prediction|Gheisari 与 Salarian（2026）]]）；一个双层框架把 Codeforces 行为日志（n = 1,816）与来自十所大学的心理画像问卷数据结合，预测竞赛编程中的流失（[[predicting-attrition-competitive-programming|Alam 等（2026）]]）；一个联邦架构在不共享原始学生数据的前提下跨机构预测表现与流失，在 OULAD 上达到 AUC = 0.918，而集中式为 0.925（[[villegas-ch-federated-explainable-learning-analytics-2026|Villegas-Ch 等（2026）]]）。一个精准教育愿景把这一逻辑延伸到学生数字孪生与"预防性学生成功"（[[precision-education-student-digital-twins-2026|Han 等（2026）]]）。预测也可以完全不用人口统计特征：在 Open University 的课程日志（28,785 名学生、22 门课程）上，一个仅使用资源交互计数的随机森林在课程最后阶段达到约 70% 的四分类准确率，而作者出于伦理理由刻意排除了人口统计表（[[martinez-martinez-valuable-resources-feature-selection-2026|Martínez-Martínez、Montoliu 与 Remolar（2026）]]）。
+风险预测——早期预警系统、流失模型、高风险分类器——在本知识库中属于 **[[learning-analytics|学习分析]]** 范畴，本页把 *predictive analytics*（预测性分析）视作同一件事。建模工作相当可观：[[machine-learning|有监督分类器]]从学业表现、人口统计与注册记录中识别出在退学之前的学生（[[at-risk-students-ml-prediction|Gheisari 与 Salarian（2026）]]）；一个双层框架把 Codeforces 行为日志（n = 1,816）与来自十所大学的心理画像问卷数据结合，预测竞赛编程中的流失（[[predicting-attrition-competitive-programming|Alam 等（2026）]]）；一个联邦架构在不共享原始学生数据的前提下跨机构预测表现与流失，在 OULAD 上达到 AUC = 0.918，而集中式为 0.925（[[villegas-ch-federated-explainable-learning-analytics-2026|Villegas-Ch 等（2026）]]）。一个精准教育愿景把这一逻辑延伸到[[simulating-students|学生数字孪生]]与"预防性学生成功"（[[precision-education-student-digital-twins-2026|Han 等（2026）]]）。预测也可以完全不用人口统计特征：在 Open University 的课程日志（28,785 名学生、22 门课程）上，一个仅使用资源交互计数的随机森林在课程最后阶段达到约 70% 的四分类准确率，而作者出于[[ethics|伦理]]理由刻意排除了人口统计表（[[martinez-martinez-valuable-resources-feature-selection-2026|Martínez-Martínez、Montoliu 与 Remolar（2026）]]）。
 
 取舍很鲜明——早期阶段的准确率接近 50%——因此一个不含人口统计特征的模型是一种治理成本更低的选项，而不是同等的替代品。
 
@@ -96,7 +100,7 @@ AI 支持渠道所取代的东西，值得同样的核算。在四项研究中�
 
 作者对这一模式的解释构成本页的核心论断：提醒作用于离散且近期的决策，而坚持就读与 GPA 是累积性的，受教学、经济状况、就业、家庭环境与先前准备共同塑造。他们得出结论：通过此类工具进行的沟通，**单独而言**，可能不足以改变它们——而这些零结果本身是精确的，并非功效不足。即便学习结果没有变化，提早注册在人员配置与空间规划上仍具有机构价值。
 
-一条支持渠道可以搬动机构的劳动量，却不动这座阶梯上的任何一级。在一门超过 800 名学生的工程一年级设计课中，人均求助表单提问从 1.16 降到 0.5，减少 57%，而问题类型构成保持不变：作业 29%、成绩 33%、软件 27%、其他 11%（[[gupta-ai-virtual-assistant-adoption-engineering-2026|Gupta 等，2026]]）。作者明确说这是一个工作量结果，而非成绩结果——支持类业务论证通常漏掉的那笔账。
+一条支持渠道可以搬动机构的劳动量，却不动这座阶梯上的任何一级。在一门超过 800 名学生的[[engineering-education|工程]]一年级设计课中，人均求助表单提问从 1.16 降到 0.5，减少 57%，而问题类型构成保持不变：作业 29%、成绩 33%、软件 27%、其他 11%（[[gupta-ai-virtual-assistant-adoption-engineering-2026|Gupta 等，2026]]）。作者明确说这是一个工作量结果，而非成绩结果——支持类业务论证通常漏掉的那笔账。
 
 ## 公平性与依据评分行动的风险
 
@@ -119,6 +123,18 @@ AI 支持渠道所取代的东西，值得同样的核算。在四项研究中�
 学生服务越来越多地通过对话式助手回应问题，而一项 2026 年的随机实验直接检验了这一权衡：299 名 18–25 岁的成年人通过大学网站或一个以项目 PDF 为依据的 GPT-4o 助手，查找五项项目信息。聊天机器人更快（312 秒对 505 秒）、更准确（95.6% 对 78.5%，OR = 7.84），并且在除行为意图之外的每一项感知测量上都评分更高，而行为意图没有差异。（[[ai-conversational-interfaces-information-seeking-2026|Goebert 等，2026]]）
 
 例外恰恰在操作上最重要：在"关于课程免修该联系谁"这个问题上，网站胜出，96.5% 对 85.2%。与具名的人或办公室绑定的信息，仍然是有导航的网站胜过生成式回答的地方，因此助手更适合作为网站之上的一层来部署，而不是它的替代品。
+
+## 实践启示
+
+管理者可以为按期完成与为坚持或毕业分别设定目标，并在消息项目只推动前者时如实报告后者。提醒作用于一个近期决策；已获得的学分与取得学位所需的年限，则受渠道之外的力量塑造。
+
+管理者可以把跨部门数据共享保留为一项有归属、有经费的服务，而不是假定它自然会发生。在所研究的项目中，一旦一个单位必须识别出子集、另一个单位必须把它传递过去，定向消息就减少了。
+
+项目负责人可以要求每个风险标记背后都有一份可行的计划，核查时机、预算、不可变性与可用性，因为一个无法执行的建议，会让分数停在支持本应出现的位置。
+
+教师可以提供一个与课程绑定的助手，让不愿找人开口的学生也能得到回答，然后检查最需要它的学生是否真的在用。来自小样本的高相关性评分，并不能表明帮助抵达了最不可能开口求助的人。
+
+管理者可以为任何接收困境或危机披露的渠道指派一名可问责的人。一个无法理解个案或把它转交给负责人的全天候回复，是一道筛子，而不是一项支持服务。
 
 ## 常见误解
 

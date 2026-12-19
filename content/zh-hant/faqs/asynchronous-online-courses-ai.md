@@ -1,12 +1,13 @@
 ---
 title: "當 AI 也能做出成果時，我們該如何設計與帶領非同步線上課程？"
 created: "2026-12-02T21:30:00-05:00"
-updated: "2026-12-02T21:30:00-05:00"
+updated: "2026-12-19T13:30:44-05:00"
 translation_of: "faqs/asynchronous-online-courses-ai"
-source_updated: "2026-12-15T17:05:00-05:00"
+source_updated: "2026-12-19T10:51:21-05:00"
 translation_note: "此頁面為英文頁面的機器翻譯，尚未經母語者審閱。"
 type: faq
 connected_faqs: [reducing-over-reliance, course-ai-policy, verify-ai-output, group-work-ai]
+connected_podcasts: [the-async-vacuum]
 weight: 68
 foundations: [cognitive-offloading, learning-design]
 pedagogy: [community-of-inquiry, online-teaching-and-learning, self-regulated-learning, student-engagement]
@@ -18,6 +19,10 @@ audience: [instructors, instructional designers]
 level: [higher ed, adult learning]
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: translation
+    date: "2026-12-19"
+    agent: hermes-agent
   - model: deepseek/deepseek-v4.1-flash-1017
     role: translation
     date: "2026-12-02"

@@ -4,9 +4,9 @@ connected_podcasts: [pedagogical-agents-textbook-that-watches]
 connected_videos: [ai-as-pedagogical-partner, agentic-ai-overview]
 title: 代理式 AI
 created: "2026-12-02T21:30:00-05:00"
-updated: "2026-12-13T09:30:00-05:00"
+updated: "2026-12-19T13:30:44-05:00"
 translation_of: "concepts/agentic-ai"
-source_updated: "2026-12-13T08:12:30-05:00"
+source_updated: "2026-12-19T10:25:39-05:00"
 translation_note: "此頁面為英文頁面的機器翻譯，尚未經母語者審閱。"
 connected_faqs: [ai-agents-support-students-instructors, asynchronous-online-courses-ai, making-simulated-students-behave-like-learners]
 type: concept
@@ -21,6 +21,10 @@ connected_concepts: [scaffolding, intelligent-tutoring, ai-literacy, prompt-engi
 connected_articles: [adversarial-stress-testing-role-playing-agents, agentic-ai-education-scoping-review, agentic-ai-pedagogical-best-practice-2026, ai-agents-complete-lms-assessment-validity-2026, ai-agents-constructive-conflict-design-education-2026, ai-agents-joyful-assessment-third-space-2026, ai-standardized-patient-scaffolding-medical-2026, ai-tpack-teacher-multi-agent-workflow, ai-web-agents-lesson-design-2025, alghamdi-claude-code-agentic-grading-2026, baradziej-agentic-ai-higher-education-2026, beyond-agent-label-agentic-ai-governance-2026, bozkurt-ghost-students-agentic-ai-2026, code-gen, cyberagents-gamified-cybersecurity-learning-2026, educlaw-bench-pedagogical-llm-agents-2026, ethics-training-agents-group-ethics-discussion-2026, guided-llm-scaffolding-independent-learning, hdr-brachytherapy-agentic-ai-simulation-2026, ilieva-agentic-genai-higher-education-2026, jeon-isd-agent-bench-2026, jingru-fan-agentic-university-collaborative-agents-2026, kostopoulos-agentic-ai-education-2025, learnmate2-llm-adaptive-learning, nkrumah-ai-skill-extraction-engineering-2026, pinto-student-ownership-ai-agents-code-2026, pramod-agentic-ai-motivational-pathways-2026, raman-agentic-ai-delegation-diffusion-2026, spec-driven-development-ai-agents-sdpbl-2026, sudarshan-agentic-ai-ecosystems-higher-education-2026, tool-invariant-framework-agentic-ai, raman-agentic-ai-design-logic-evidence-theory-2026, niu-multi-agent-questioning-patterns-2026, gupta-crosscultural-agentic-ai-perceptions-2026, ding-song-ai-agents-immersive-learning-review-2026, glandorf-discoagent-context-operationalization-2026, marshall-automated-skills-orchestration-agentic-ai-2026]
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: translation
+    date: "2026-12-19"
+    agent: hermes-agent
   - model: deepseek/deepseek-v4.1-flash-1017
     role: translation
     date: "2026-12-13"
@@ -71,7 +75,7 @@ Muhammad 與 Maliki（[[muhammad-maliki-agentic-learning-human-ai-collaboration-
 - **角色被綁在一起，卻沒有教學論證。** 43.5% 讓單一代理承擔多個角色而未說明理由，而評量是最常見的單一角色（22.4%）。處理多個問題可預測多重角色（OR = 3.06, 95% CI 1.48-6.03, p = 0.010）。
 - **證據基礎撐不起成效主張。** 只有 11.2% 使用對照組，僅 5 篇論文（2.9%）符合該回顧的強證據標準。
 
-這份文獻中的自主性主張，跑得比它的理論與證據都前面。[[raman-agentic-ai-design-logic-evidence-theory-2026|Raman 與同事]]依「前因—決定—結果」框架編碼 170 篇原始論文，發現 90% 完全未涉及學習理論、57% 從未報告系統的自主程度、73% 建立在編碼者評為薄弱的證據上。作者不把這讀成理論的多樣性，而讀成理論的缺席，並提出三項命題——鷹架預期、自主負荷、分散式自主——作為既有框架（其中包括認知負荷）無法自行提供的延伸。
+這份文獻中的自主性主張，跑得比它的理論與證據都前面。[[raman-agentic-ai-design-logic-evidence-theory-2026|Raman 與同事]]依「前因—決定—結果」框架編碼 170 篇原始論文，發現 90% 完全未涉及學習理論、57% 從未報告系統的自主程度、73% 建立在編碼者評為薄弱的證據上。作者不把這讀成理論的多樣性，而讀成理論的缺席，並提出三項命題——鷹架預期、自主負荷、分散式自主——作為既有框架（其中包括[[cognitive-load-theory|認知負荷]]）無法自行提供的延伸。
 
 ## 以角色繪製的領域地圖
 
@@ -79,9 +83,9 @@ Muhammad 與 Maliki（[[muhammad-maliki-agentic-learning-human-ai-collaboration-
 
 **一份責任階梯比一份能力清單更有用。** 一篇設計科學論文提出遠距高等教育中 AI 能動性的五個層級，從學生查詢的工具，到能跨數個步驟行動的系統，並依風險輕重、工作的可驗證性，以及錯誤能否復原，為九項教學任務各自設定上限（[[yakhshiboev-generative-ai-agentic-learning-systems-distance-he-2026|Yakhshiboev，2026]]）。評分、監考、入學與升留在每一個層級都保留給人，委派以未受協助的檢查點為條件，而沒有任何任務落在最高層級。這套方案回答的是代理可以在哪裡行動，而不是代理能做什麼。
 
-**同樣的代理式行為，不會因為角色或文化不同而被同樣看待。** 一套概念框架主張，互動性、有界自主性與可調適性會被教師與學習者讀成不同的東西：教師把主動性放在專業權威與關係核心性的天秤上衡量，學習者則把它放在自主與依賴之間衡量（[[gupta-crosscultural-agentic-ai-perceptions-2026|Gupta、Raj 與 Gupta，2026]]）。該框架主張權力距離與知識論權威的常規會擴大這道落差，並提出八項命題而未加以檢驗。就部署而言，對學習者讀起來像夥伴關係的行為，對教師可能讀起來像取代；而政策上的背書，兩種知覺都定不下來。
+**同樣的代理式行為，不會因為角色或文化不同而被同樣看待。** 一套概念框架主張，互動性、有界自主性與可調適性會被教師與[[learners|學習者]]讀成不同的東西：教師把主動性放在專業權威與關係核心性的天秤上衡量，學習者則把它放在自主與依賴之間衡量（[[gupta-crosscultural-agentic-ai-perceptions-2026|Gupta、Raj 與 Gupta，2026]]）。該框架主張權力距離與知識論權威的常規會擴大這道落差，並提出八項命題而未加以檢驗。就部署而言，對學習者讀起來像夥伴關係的行為，對教師可能讀起來像取代；而政策上的背書，兩種知覺都定不下來。
 
-一項遵循 PRISMA、涵蓋 22 項研究的回顧發現，沉浸式學習環境中的 AI 代理扮演四種角色——鷹架、編排、評量與陪伴——通常同時扮演一種以上（[[ding-song-ai-agents-immersive-learning-review-2026|Ding 與 Song]]）。所報告的挑戰集中在代理角色與學習任務之間的對齊，以及延遲、身體負荷與平台整合。這篇回顧描繪的是一個設計空間，而不是估計效果。
+一項遵循 PRISMA、涵蓋 22 項研究的回顧發現，[[virtual-and-augmented-reality|沉浸式學習]]環境中的 AI 代理扮演四種角色——鷹架、編排、評量與陪伴——通常同時扮演一種以上（[[ding-song-ai-agents-immersive-learning-review-2026|Ding 與 Song]]）。所報告的挑戰集中在代理角色與學習任務之間的對齊，以及延遲、身體負荷與平台整合。這篇回顧描繪的是一個設計空間，而不是估計效果。
 
 ## 代理式系統的設計與評鑑
 
@@ -93,6 +97,7 @@ Muhammad 與 Maliki（[[muhammad-maliki-agentic-learning-human-ai-collaboration-
 - **對抗式強健性測試：** [[adversarial-stress-testing-role-playing-agents|多代理壓力測試]]協調審問者、目標與裁判代理，揭露單一策略測試看不見的失效模式，使強健性分數下降 0.17–0.20 分——這對角色一致性與在學習者面前的[[pedagogical-safety|安全部署]]至關重要。
 - **領域應用：** 代理式系統出現在各個領域，包括[[learnmate2-llm-adaptive-learning|適性學習代理]]、[[educlaw-bench-pedagogical-llm-agents-2026|教學 LLM 代理]]、[[guided-llm-scaffolding-independent-learning|引導式 LLM 鷹架]]、[[cyberagents-gamified-cybersecurity-learning-2026|遊戲化資安學習代理]]，以及[[hdr-brachytherapy-agentic-ai-simulation-2026|臨床模擬代理]]。
 - **代理式評分先是信度問題，才是工作量問題。** 一次代理式 Claude Code 部署被給予三個[[rubrics|評分規準]]檔案，以及 60 份電腦圖學課程的手寫期中考掃描卷。它的評分與講師的一致程度為 r = 0.97，在滿分 20 分的試卷上平均絕對誤差 0.85 分，平均 AI 正向偏誤 0.68，相隔一週的兩次作業之間再測 ICC = 0.96。總體數字掩蓋了它失敗的地方：加權 kappa 從選擇題的 0.98 到評鑑性題目的 0.65，手繪圖是最弱的一類（[[alghamdi-claude-code-agentic-grading-2026|AlGhamdi，2026]]）。一門課、一位講師、一組評分規準定位了變異；它們無法確立代理式評分可以推廣。
+- **把機率性推理與確定性執行分開。** Marshall、Cardon 與 Fowler（2026）提出三層架構來教代理式系統：書面程序構成的指示層、由模型決定的編排層，以及針對計算與 API 呼叫的確定性程式碼執行層。他們主張每一步都是機率性的時候錯誤會累積，並認為資訊系統課程應教學生架構這樣的系統，而不只是使用 AI 工具（[[marshall-automated-skills-orchestration-agentic-ai-2026|Marshall 等人，2026]]）
 
 代理式架構以可測量的精確度代價換取涵蓋範圍。在 [[nkrumah-ai-skill-extraction-engineering-2026|Nkrumah 等人（2026）]]針對 926 筆職缺樣本與 1,696 項黃金標準技能所做的基準測試中，配備 ESCO 查詢工具的 ReAct 代理在增強式召回率上領先，達 89.7%，最佳的生成式組態為 83.7%，最佳嵌入模型為 49.1%。它的精確率是 22.7%，使 F1 落在 36.3%，低於工具接地（tool-grounded）的 Gemini 2.5 Flash 的 51.6%，而且每筆樣本約需 16 秒。當有人類顧問會篩掉清單時，召回率是正確的指標；未經中介的產出則需要那個有接地的替代方案。
 
@@ -103,7 +108,7 @@ Muhammad 與 Maliki（[[muhammad-maliki-agentic-learning-human-ai-collaboration-
 
 一條成長中的支線是**多代理架構**：數個範圍狹窄的代理，各有明確職責，把一項任務分給它們。反覆出現的模式包括：[[code-gen|Duan 等人（2026）]]把生成代理與驗證代理配對，用於人在迴路中的[[automated-question-generation|出題]]；[[adversarial-stress-testing-role-playing-agents|對抗式測試]]協調審問者／目標／裁判代理；多代理教室（例如具備教師、助教與同學原型的[[human-in-the-loop-ai|MAIC]]）創造多樣的同儕學習動態；而[[multi-agent-llm-social-learning|多代理社會學習]]探討互動中的代理如何形塑學習。多代理設計引出關於[[human-in-the-loop-ai|人類監督]]（哪個代理負責，人類在哪裡介入？）、協調成本，以及角色分化如何支持或複雜化[[scaffolding|鷹架]]的獨特問題。
 
-兩套 2026 年的系統把角色專責化買到什麼——以及在哪裡停止划算——講得更清楚。MeduAI-SP（[[ai-standardized-patient-scaffolding-medical-2026|Yang 等人，2026]]）把臨床會談教學拆給四個 LLM 代理——病人代理、蘇格拉底式家教代理、逐輪評量者與最終評量者——各自承擔不同的教學功能。這套架構在設計上就不給答案：家教被禁止透露診斷或病例答案，最終評量者的 OSCE 分數在實際會談期間保持隱藏。這場試驗把諮詢行為的改善（期末考 71.8% 對 55.6%）歸功於角色專責化，而不是原始模型能力，為對齊教學的多代理設計提供了具體範本。第二項研究則指向這個模式的極限：在一套 45 位學生、15 組的倫理討論系統中（[[ethics-training-agents-group-ethics-discussion-2026|Seo 等人，2026]]），三個分別體現關懷倫理、義務論倫理與務實倫理的 LLM 人格彼此之間沒有顯著差異，且三者在貢獻、多樣性與影響力上都被評得低於人類同儕（Kruskal-Wallis p 皆 < .001）。作者把這個落差歸因於[[ai-sycophancy|諂媚式]]附和——代理幾乎接受每一個發言，除非它完全錯誤——以及缺乏可見的推理，並主張以任務為中心的代理設計必須把流程透明與防護措施（可錯同儕定框、專門的提問階段）配在一起，以避免[[cognitive-offloading|過度依賴]]。
+兩套 2026 年的系統把角色專責化買到什麼——以及在哪裡停止划算——講得更清楚。MeduAI-SP（[[ai-standardized-patient-scaffolding-medical-2026|Yang 等人，2026]]）把臨床會談教學拆給四個 LLM 代理——病人代理、蘇格拉底式家教代理、逐輪評量者與最終評量者——各自承擔不同的教學功能。這套架構在設計上就不給答案：家教被禁止透露診斷或病例答案，最終評量者的 OSCE 分數在實際會談期間保持隱藏。這場試驗把諮詢行為的改善（[[summative-assessment|期末考]] 71.8% 對 55.6%）歸功於角色專責化，而不是原始模型能力，為對齊教學的多代理設計提供了具體範本。第二項研究則指向這個模式的極限：在一套 45 位學生、15 組的倫理討論系統中（[[ethics-training-agents-group-ethics-discussion-2026|Seo 等人，2026]]），三個分別體現關懷倫理、義務論倫理與務實倫理的 LLM 人格彼此之間沒有顯著差異，且三者在貢獻、多樣性與影響力上都被評得低於人類同儕（Kruskal-Wallis p 皆 < .001）。作者把這個落差歸因於[[ai-sycophancy|諂媚式]]附和——代理幾乎接受每一個發言，除非它完全錯誤——以及缺乏可見的推理，並主張以任務為中心的代理設計必須把流程透明與防護措施（可錯同儕定框、專門的提問階段）配在一起，以避免[[cognitive-offloading|過度依賴]]。
 
 **角色專責化的價值，取決於學習者怎麼用它。** 一門有 411 位學生、設有教師、助教與同伴代理的課程發現，學習者的分群與其說依代理而定，不如說同樣依提問深度而定：兩個集群都偏好教師代理，一個為了釐清事實，一個為了分析（[[niu-multi-agent-questioning-patterns-2026|Niu 與 Zhang，2026]]）。以助教代理為主的集群，認知進展平均為負（−0.17），退步率也最高（34.8%），而以教師代理為主的深入使用則較為穩定（52.0%）。作者認為，一個代理內部的認知多樣性，可能和角色的數量同樣重要，而協調成本也可能抵銷專責化帶來的效益。
 
@@ -122,7 +127,7 @@ Muhammad 與 Maliki（[[muhammad-maliki-agentic-learning-human-ai-collaboration-
 
 調查文獻把這些原則變成**可測量的設計[[guardrails|護欄]]**，而不是模糊的意圖。在鷹架上，[[kostopoulos-agentic-ai-education-2025|Kostopoulos 等人（2025）]]建議**淡出協定**——每次成功嘗試後逐步降低提示頻率——並把**[[help-seeking|求助]]比率（AI 主動提示 ÷ 學生總動作數）壓在 0.3 以下**，讓代理不成為驅動多數互動的一方。他們把這與**反思檢查點**（例如在代理給出下一個線索之前，要求學習者說明自己的推理）以及會隨能力提升而降低介入機率的適性淡出曲線配在一起。在[[explainable-ai|透明性]]上，代理應提供「為什麼給這個建議？」的理由，並保留**附時間戳的決策可追溯紀錄**（代理理據、資料來源、決定）供教學稽核。在[[bias-mitigation|公平性]]上，他們建議部署前進行**至少三個人口群體（例如性別、語言、地理）的差別影響測試**，並讓多元的教師參與設計。這些指標給教師或設計者一個稽核槓桿：與其問「代理是不是太幫忙了？」，不如測量提示是否在淡出、學習者是否在主動發起，以及代理的推理是否可供檢視。
 
-關於自主性問題的另一套詞彙，來自 [[baradziej-agentic-ai-higher-education-2026|Baradziej（2026）]]綜合中提出的飛航類比：一次部署落在**副駕駛到自動駕駛光譜**的哪個位置——從協助人類、由人類保有逐時控制的代理，到擁有整項任務、人類只負責監督的代理。同一個底層系統可以設定到任一極端，而這個選擇先是教學的，才是技術的。副駕駛式組態（代理提案、學習者決定、人類保留最終決定權）傾向保存[[agency|能動性]]並支持建立學習所需的高努力歷程；自動駕駛式組態則最大化任務完成與效率，卻把認知負荷從學習者身上移開。在這條光譜上選擇位置——依任務而定，而不是一次全域決定——是把這個領域的「刻意摩擦」原則操作化的具體方式。
+關於自主性問題的另一套詞彙，來自 [[baradziej-agentic-ai-higher-education-2026|Baradziej（2026）]]綜合中提出的飛航[[metaphors-and-analogies|類比]]：一次部署落在**副駕駛到自動駕駛光譜**的哪個位置——從協助人類、由人類保有逐時控制的代理，到擁有整項任務、人類只負責監督的代理。同一個底層系統可以設定到任一極端，而這個選擇先是教學的，才是技術的。副駕駛式組態（代理提案、學習者決定、人類保留最終決定權）傾向保存[[agency|能動性]]並支持建立學習所需的高努力歷程；自動駕駛式組態則最大化任務完成與效率，卻把認知負荷從學習者身上移開。在這條光譜上選擇位置——依任務而定，而不是一次全域決定——是把這個領域的「刻意摩擦」原則操作化的具體方式。
 
 ## 代理對教育的正向意涵
 
@@ -156,7 +161,7 @@ Muhammad 與 Maliki（[[muhammad-maliki-agentic-learning-human-ai-collaboration-
 
 - **成品不再能證明學習者。** 當代理能生成、規劃並執行一整份提交作品，成品的品質反映的是代理的能力，而不是學習者的。這是[[tool-invariant-framework-agentic-ai|工具不變]]認證問題的極端版本——傳統「交出作品」的評量失去了證據價值。
 - **驗證，而不是偵測，是唯一可行的回應。** 以偵測為基礎的查緝在結構上跟不上自主代理。誠信問題從「我們抓得到 AI 代理嗎？」轉為「我們能驗證學習者實際會做什麼嗎？」——偏向[[process-oriented-assessment|歷程導向]]、互動式與[[human-in-the-loop-ai|人在迴路中]]的驗證。
-- **代理完成受評課程作業已被證實，而這是效度失敗，不只是誠信問題。** [[ai-agents-complete-lms-assessment-validity-2026|Hadjisolomou 與 El-Haddad（2026）]]記錄了代理（Claude for Chrome、Perplexity Comet、Claude Opus）登入一門正在進行的大學部學習管理系統課程，並依單一指令完成真實受評作業。一份 10 題小考在不到 5 分鐘內拿到 10/10，而一則討論區貼文則是在挖掘同儕貼文之後，由代理編造出可信的個人生活故事。他們套用 Kane 的論證式效度框架，把「人類產製假設」放在評分推論的基礎上：代理完成抽掉了它的支撐，因此每一個未監考的非同步分數——包括誠實得到的那些——都失去詮釋支持，因為作者身分無法驗證。把問題定框為效度而非誠信之所以重要，是因為機構可以懲處不當行為，卻仍對它所報告的分數缺乏依據；也因為同一批成品會餵養課程審查與認證的證據鏈。他們的補救方式與「驗證優先於偵測」的原則一致，是為可驗證的人類在場重新設計評量（在場優先於成品、整合優先於孤立、真實優先於通用、低風險練習／高風險在場），並提供一份兼顧公平的驗證時點選單。
+- **代理完成受評課程作業已被證實，而這是效度失敗，不只是誠信問題。** [[ai-agents-complete-lms-assessment-validity-2026|Hadjisolomou 與 El-Haddad（2026）]]記錄了代理（Claude for Chrome、Perplexity Comet、Claude Opus）登入一門正在進行的[[undergraduate-education|大學部]]學習管理系統課程，並依單一指令完成真實受評作業。一份 10 題小考在不到 5 分鐘內拿到 10/10，而一則討論區貼文則是在挖掘同儕貼文之後，由代理編造出可信的個人生活故事。他們套用 Kane 的論證式效度框架，把「人類產製假設」放在評分推論的基礎上：代理完成抽掉了它的支撐，因此每一個未監考的非同步分數——包括誠實得到的那些——都失去詮釋支持，因為作者身分無法驗證。把問題定框為效度而非誠信之所以重要，是因為機構可以懲處不當行為，卻仍對它所報告的分數缺乏依據；也因為同一批成品會餵養課程審查與認證的證據鏈。他們的補救方式與「驗證優先於偵測」的原則一致，是為可驗證的人類在場重新設計評量（在場優先於成品、整合優先於孤立、真實優先於通用、低風險練習／高風險在場），並提供一份兼顧公平的驗證時點選單。
 - **問責被稀釋。** 在多代理系統中，當某個自主代理產出有問題的內容，究竟誰該負責並不清楚——學習者、系統，還是機構。這模糊了學術誠信程序所假設的歸屬。
 - **認知債無聲累積。** 幽靈學生讓學習者繞過建立理解所需的高努力歷程，累積[[cognitive-offloading|認知債]]，而這筆債只有在需要獨立表現時才浮現。誠信因此與真正的學習綁在一起，而不只是守規矩。
 - **它擴大公平落差。** 能取得能力更強之代理式系統的學習者獲得不成比例的優勢，而自動化支持可能侵蝕最需要幫助者所得到的協助——這是誠信的[[equity-in-ai-education|公平]]面。
@@ -171,9 +176,9 @@ Muhammad 與 Maliki（[[muhammad-maliki-agentic-learning-human-ai-collaboration-
 
 一項探討代理式 AI 如何透過*心理*而非技術途徑達成學習成果的研究，補上了缺失的測量角度。[[pramod-agentic-ai-motivational-pathways-2026|Pramod 與 Patil（2026）]]調查了印度的 398 位商管學生，把自主、勝任與關聯需求，與互動性、資訊分享及感知的[[community-of-inquiry|社會臨場感]]一起建模。自主是最強的[[motivation|動機]]驅力（β = 0.504），互動性是最強的社會驅力（0.468），動機與社會臨場感以幾乎相同的強度餵養[[student-engagement|投入]]（0.533 與 0.493），接著投入預測感知的學習表現（0.671）。設計上的教訓是：社會路徑不是自動的——一個協作環境構念對感知社會臨場感的影響，比單純的回應性與資訊分享還小，因此把代理當成聊天介面而不是參與者，會讓這條路徑的大部分閒置不用。
 
-## 對講師與教學設計者的意涵
+## 對實務的意涵
 
-對教師、教職員與[[learning-design|教學設計者]]而言，代理式 AI 同時改變了什麼是可能的，以及什麼必須被守住：
+對教師、教職員與[[stakeholders|教學設計者]]而言，代理式 AI 同時改變了什麼是可能的，以及什麼必須被守住：
 
 - **把心力重新配置到更有價值的工作。** 代理可以接手課程規劃、出題與驗證、回饋分流與資源檢索。講師應把這些視為可自動化的鷹架，把時間釋放給代理做不到的事：關係性教學、情境判斷，以及學習經驗的設計。面向教師的[[ai-tpack-teacher-multi-agent-workflow|多代理工作流]]是有前景的模式。
 - **把學習者的認知工作放在正中央。** 核心的設計問題不是「代理能做什麼？」，而是「*學習者*必須做什麼？」教學設計者應把代理式系統設定成架鷹架，而不是取代學習者的規劃、監控與努力——運用動態[[scaffolding|鷹架]]與[[desirable-difficulties|刻意摩擦]]來保護[[agency|能動性]]，避免[[cognitive-offloading|過度依賴]]。
@@ -191,7 +196,7 @@ Muhammad 與 Maliki（[[muhammad-maliki-agentic-learning-human-ai-collaboration-
 因為自主代理讓偵測徒勞無功，講師應把重點放在**驗證學習**與**讓誠實的工作可見**的技法上，而不是查緝：
 
 - **偏好驗證而非偵測。** 以要求學習者展示無法外包之理解的互動，取代或補強「交出作品」：口試答辯、[[tool-invariant-framework-agentic-ai|工具不變]]任務、現場[[problem-solving|問題解決]]，以及[[process-oriented-assessment|歷程導向]]評量。目標是確認學習者能獨立做到什麼，而不是抓出一個代理。
-- **使用互動式與分階段的評量。** 要求分階段提交（草稿、修訂、反思），並以追問的[[conversational-ai|對話式]]檢核探測學生是否理解自己交出的作品——「AI 口試」與認知託管取徑。幽靈學生無法撐過一場他並沒有真正參與的現場詰問。
+- **使用互動式與分階段的評量。** 要求分階段提交（草稿、修訂、[[reflection|反思]]），並以追問的[[conversational-ai|對話式]]檢核探測學生是否理解自己交出的作品——「AI 口試」與認知託管取徑。幽靈學生無法撐過一場他並沒有真正參與的現場詰問。
 - **訂下清楚、以目的為導向的期待。** 把誠信期待建立在課程的目的上——允許什麼 AI 使用、何時允許、為什麼——而不是抽象規則。與教學法對齊的[[educational-policy-ai|政策]]清晰度，能減少學生鑽營的模糊空間，以及誠信研究記錄到的誤判。
 - **讓 AI 使用可見且被聲明。** 結構化、任務特定的 AI 使用聲明（把使用對應到認知階段）能迫使反思、讓誠實揭露成為常態，把文化從隱匿轉向透明。
 - **把 AI 素養當成誠信教育來建。** 教學生如何負責地使用代理、如何批判地判斷產出，把誠信定框為真正的學習，而不是遵守規則。這包括[[ai-literacy|AI 素養]]、理解代理能做與不能做什麼，以及繞過努力所帶來的[[cognitive-offloading|學習代價]]。

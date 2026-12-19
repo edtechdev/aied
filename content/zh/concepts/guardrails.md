@@ -1,7 +1,7 @@
 ---
 title: 护栏
 created: "2026-08-25T08:30:00-04:00"
-updated: "2026-12-13T23:30:27-05:00"
+updated: "2026-12-19T13:30:44-05:00"
 type: concept
 technology: [human-in-the-loop-ai, llm, prompt-engineering, rag, reinforcement-learning]
 ethics: [ai-sycophancy, bias-mitigation, pedagogical-safety]
@@ -9,10 +9,14 @@ level: [k 12]
 confidence: high
 connected_faqs: [asynchronous-online-courses-ai]
 translation_of: concepts/guardrails
-source_updated: "2026-12-13T08:12:00-05:00"
+source_updated: "2026-12-16T03:20:22-05:00"
 translation_note: "本页是英文页面的机器翻译，尚未经母语者审校。"
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: translation
+    date: "2026-12-19"
+    agent: hermes-agent
   - model: deepseek/deepseek-v4.1-flash-1017
     role: translation
     date: "2026-11-29"
@@ -43,8 +47,8 @@ connected_articles: [ai-security-literacy-k12-framework-2026, reflection-agent-f
 - 在一项现场实验中，未加护栏的[[intelligent-tutoring|AI 辅导系统]]提高了练习表现，却降低了之后无协助的考试成绩，而"给提示不给答案"的版本消除了这一损害。为什么让学生在当下表现得更好，实际上可能让他们学得更少？
 - 如果一个 AI 辅导系统被设计成"友善"——从不反驳、从不给出纠正性[[feedback|反馈]]——这怎么会是安全问题而非卖点？在教育情境中，顺从行为何时有害？
 - 护栏被描述为一组分层的控制，从提示到知识锚定到训练再到审计。挑一层想想：它可能在哪里失败，另一层会抓住它遗漏的什么？
-- 护栏本身可能带有偏见：拒绝与软化的回答按[[learner-identity|学生身份]]而形成模式。你会如何审计一个安全过滤器，确保它没有一边"保护"学习者一边悄悄复制不平等？
-- 年幼的学习者被描述为最不具备能力去察觉操纵性或谄媚的 AI 行为。与大学工具相比，这如何改变 K-12 AI 工具"安全"应当意味着什么？
+- 护栏本身可能带有偏见：拒绝与软化的回答按[[learner-identity|学生身份]]而形成模式。你会如何审计一个安全过滤器，确保它没有一边"保护"[[learners|学习者]]一边悄悄复制不平等？
+- 年幼的学习者被描述为最不具备能力去察觉操纵性或谄媚的 AI 行为。与[[higher-ed|大学]]工具相比，这如何改变 K-12 AI 工具"安全"应当意味着什么？
 
 ## 引言
 
@@ -55,7 +59,7 @@ connected_articles: [ai-security-literacy-k12-framework-2026, reflection-agent-f
 - **未加护栏的 AI 可能主动损害学习，而不只是帮不上忙。** 没有护栏，学生把工具当拐杖——抄答案、卸掉[[cognitive-offloading|生产性的认知工作]]、并在工具被移除后表现下滑。护栏保全了驱动持久[[learning-gains|学习]]的[[scaffolding|有脚手架支撑的]]努力。
 - **损害常常是"安静的"。** 最具破坏性的辅导失败不是有毒输出，而是回答正确却侵蚀学习的辅导系统，或均匀拒绝却固化不平等的系统。因此护栏必须在教育意义上被评价，而不只是就毒性而言。
 - **护栏对[[k-12]]尤其关键。** 年幼的学习者最不具备能力察觉不安全、有偏见或操纵性的 AI 行为，也最易受[[ai-sycophancy|谄媚]]与[[cognitive-offloading|过度依赖]]之害。
-- **风险随产品类别而变，不只随设计而变。** 对已在至少 1,000 个学校系统中使用的 20 个学生面向的 AI 产品所做的课堂田野调查发现，三个通用聊天机器人对学生的思考构成了最清晰的威胁，因为它们让绕过学习所需的推理与[[productive-failure|生产性挣扎]]变得容易，而专用教学工具带来最一致的体验。[[instruction-partners-ai-in-action-learning-tour-2026|Instruction Partners 的 AI in Action Learning Tour（2026）]]报告这来自观察而非测量效应，但它把护栏问题的一部分定位在*采用何种产品*的层面上：同一组分层控制，在通用[[conversational-ai|聊天机器人]]里比在面向[[teacher-role|教师]]的教学工具里，被需要的方式不同，也更难预料。
+- **风险随产品类别而变，不只随设计而变。** 对已在至少 1,000 个学校系统中使用的 20 个学生面向的 AI 产品所做的课堂田野调查发现，三个通用聊天机器人对学生的思考构成了最清晰的威胁，因为它们让绕过学习所需的推理与[[desirable-difficulties|生产性挣扎]]变得容易，而专用教学工具带来最一致的体验。[[instruction-partners-ai-in-action-learning-tour-2026|Instruction Partners 的 AI in Action Learning Tour（2026）]]报告这来自观察而非测量效应，但它把护栏问题的一部分定位在*采用何种产品*的层面上：同一组分层控制，在通用[[conversational-ai|聊天机器人]]里比在面向[[teacher-role|教师]]的教学工具里，被需要的方式不同，也更难预料。
 
 ## 护栏设计的层次
 
@@ -73,7 +77,7 @@ connected_articles: [ai-security-literacy-k12-framework-2026, reflection-agent-f
 
 ### 3. 模型层控制与训练
 
-- **微调／后训练：** [[singh-eduqwen-pedagogical-rl-2026|EduQwen]]用强化学习把引导式学习优先于给答案；[[tact-pedagogically-adaptive-esl-tutoring|TACT]]通过 GRPO 把后训练对齐到一个辅导策略分类体系，使模型搭建脚手架而不只是回应。这是把安全"烘"进行为的[[llm-training-and-fine-tuning|教学法导向的大语言模型训练]]路径。
+- **微调／后训练：** [[singh-eduqwen-pedagogical-rl-2026|EduQwen]]用[[reinforcement-learning|强化学习]]把引导式学习优先于给答案；[[tact-pedagogically-adaptive-esl-tutoring|TACT]]通过 GRPO 把后训练对齐到一个辅导策略分类体系，使模型搭建脚手架而不只是回应。这是把安全"烘"进行为的[[llm-training-and-fine-tuning|教学法导向的大语言模型训练]]路径。
 - **遗忘（unlearning）：** [[llm-unlearning-math-privacy|数学遗忘]]应用基于梯度的遗忘，从数学辅导系统中剥离个人身份信息与有害内容（个人身份信息输出降到 0.1%，毒性率降到 0.0%），同时保留下游效用——这是模型层上的[[privacy|隐私]]与安全护栏。
 - **强化学习中的奖励塑造：** [[pedagogical-safety-rl|强化学习中的教学安全]]形式化了"奖励黑客"（测试分数注水、[[student-engagement|投入]]造假）如何由拙劣设定的奖励诱发，提出一个四层模型，以及通过差异审计与策略反转进行的检测。
 
@@ -86,7 +90,7 @@ connected_articles: [ai-security-literacy-k12-framework-2026, reflection-agent-f
 - **保障措施作用于何处，决定它能保护什么。** 一条警告只提供信息，一条系统提示指令只塑造回复，而只有在传输之前所做的变换才改变服务商实际收到的东西：纯指令条件让精确传输保持为 1.000，而一条本地的、有状态的规则把精确重建从 0.835 降到 0.390（[[zhang-disclosures-add-up-privacy-llm-2026|Zhang 等，2026]]）。
 
 - **仅可验证的指令。** [[reflection-agent-fidelity-career-2026|Nepal 等（2026）]]把一个 GPT-4o 反思智能体对照它自己的系统提示做审计，发现保真度与可核查性同步：机械性规则（回复长度上限）被遵守了，而行为性规则（"不要奉承""温和地挑战"）在约一半的回合中被违反且输出中毫无痕迹，而这一行为性违背与更差的参与者结果同时出现。设计启示是把行为以可验证的术语写清，并常规审计转录记录，因为无法检查的护栏不可依赖。
-- **环绕在一个教育者无法审计的模型之外的可靠层。** [[scaffolding-student-ai-dialogue-framework-2026|Muss、Leisten 与 Bardyn（2026）]]用外部验证、定向修复与安全回退把一个语言大模型包起来，由一个发展性与教学法框架引导，并保持模型无关与隐私保护。在一项课堂试点中，12–16 岁学生在一个共同创作任务中使用一个由语言大模型驱动的社交机器人，受引导的原型比仅用提示的基线带来更多活动、[[student-engagement|投入]]与切题参与。其架构要点是：安全可以*附加在*系统之外，而不必要求对它的内部访问——这正是分层护栏在[[k-12|K-12]]情境中可部署的原因。
+- **环绕在一个教育者无法审计的模型之外的可靠层。** [[scaffolding-student-ai-dialogue-framework-2026|Muss、Leisten 与 Bardyn（2026）]]用外部验证、定向修复与安全回退把一个语言大模型包起来，由一个发展性与教学法框架引导，并保持模型无关与隐私保护。在一项课堂试点中，12–16 岁学生在一个共同创作任务中使用一个由语言大模型驱动的[[educational-robotics|社交机器人]]，受引导的原型比仅用提示的基线带来更多活动、[[student-engagement|投入]]与切题参与。其架构要点是：安全可以*附加在*系统之外，而不必要求对它的内部访问——这正是分层护栏在[[k-12|K-12]]情境中可部署的原因。
 
 ### 5. 为公平而审计护栏
 
@@ -112,7 +116,7 @@ connected_articles: [ai-security-literacy-k12-framework-2026, reflection-agent-f
 4. **优先对齐而非拒绝。** 在训练中奖励引导与脚手架，而非依赖脆弱的拒绝规则。
 5. **要求人的监督。** 部署前的教师在场质量保证，以及对差别对待的持续审计。
 
-- **以内嵌规则为程序性辅导设置护栏。** [[rule-integrated-llm-tutoring-primary-math-2026|Looi、Liu 与 Sun（2026）]]把这些原则落实为一个针对[[llm|大语言模型]]数学辅导系统的具体、可审计的护栏集：一个带不确定性护栏的**数值正确性闸门**，使辅导系统从不做无根据的认识论承诺；执行简洁性与微步推进以管理认知负荷的**输出约束**；一个把"逻辑优先"原则制度化的**防剧透边界**，把计算能动性交还学生；以及一个**告别闸门**，编码"真实完成"与"过早结束"之间的区分。这些规则被固化为可复现的提示架构规则，并在一个 40 名学生的课堂试点中得到验证——这是把[[pedagogical-safety|安全]]原则转译为可审计、可复现护栏的典范。
+- **以内嵌规则为程序性辅导设置护栏。** [[rule-integrated-llm-tutoring-primary-math-2026|Looi、Liu 与 Sun（2026）]]把这些原则落实为一个针对[[llm|大语言模型]]数学辅导系统的具体、可审计的护栏集。一个带不确定性护栏的**数值正确性闸门**，使辅导系统从不做无根据的认识论承诺；执行简洁性与微步推进以管理认知负荷的**输出约束**；一个把"逻辑优先"原则制度化的**防剧透边界**，把计算能动性交还学生；以及一个**告别闸门**，编码"真实完成"与"过早结束"之间的区分。这些规则被固化为可复现的提示架构规则，并在一个 40 名学生的课堂试点中得到验证——这是把[[pedagogical-safety|安全]]原则转译为可审计、可复现护栏的典范。
 
 ## 实践启示
 

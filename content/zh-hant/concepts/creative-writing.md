@@ -1,9 +1,9 @@
 ---
 title: 創意寫作
 created: "2026-12-12T12:24:47-05:00"
-updated: "2026-12-12T12:24:47-05:00"
+updated: "2026-12-19T13:30:44-05:00"
 translation_of: "concepts/creative-writing"
-source_updated: "2026-12-12T04:07:28-05:00"
+source_updated: "2026-12-15T17:05:00-05:00"
 translation_note: "此頁面為英文頁面的機器翻譯，尚未經母語者審閱。"
 type: concept
 foundations: [ai-literacy]
@@ -17,6 +17,10 @@ connected_concepts: [writing-education, composition, technical-and-professional-
 connected_articles: [chatgpt-authorship-creative-writing-2024, creative-ai-writing-japanese-fiction-2026, online-poetry-writing-secondary-2024, handwritten-diary-ai-companions-2026]
 confidence: medium
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: translation
+    date: "2026-12-19"
+    agent: hermes-agent
   - model: deepseek/deepseek-v4.1-flash-1017
     role: translation
     date: "2026-12-12"
@@ -37,11 +41,11 @@ ai_assist:
 
 ## 引言
 
-創意寫作是技藝的教學：小說、詩，以及回應兩者的工作坊；它是[[writing-education|寫作教育]]的一個分支，評量所依據的證據與其他分支不同。它的評量與[[composition|寫作課]]的差異，在這裡正好要緊。論說文評判的是論證是否站得住；一首詩評判的是那些選擇是否出自寫作者，以及是否成立。兩種判斷都由讀者做出，但只有第二種會在讀者分不清自己讀的是誰的選擇時崩塌。
+創意寫作是技藝的教學：小說、詩，以及回應兩者的工作坊；它是[[writing-education|寫作教育]]的一個分支，[[assessment|評量]]所依據的證據與其他分支不同。它的評量與[[composition|寫作課]]的差異，在這裡正好要緊。論說文評判的是論證是否站得住；一首詩評判的是那些選擇是否出自寫作者，以及是否成立。兩種判斷都由讀者做出，但只有第二種會在讀者分不清自己讀的是誰的選擇時崩塌。
 
 技藝也是[[creativity|創造力]]裡課程教得動的那一部分，這就是為什麼一個能提供技藝的工具，對這個文類的擾動比其他文類更大。那正是以下證據不斷找到的斷層。[[generative-ai|生成式 AI]] 非常擅長文類的慣例表面——短篇小說的語域、抒情詩的形狀——而那恰恰是工作坊裡經驗最少的寫作者掙扎的層次，也恰恰是最不能區分寫作者彼此的層次。結果就是一個 AI 提高了被評判的品質、卻壓平了讓寫作值得一讀的變異的文類。
 
-這裡的四項研究有三項涉及學齡寫作者，而不是大學工作坊。那是證據的限制，不是框架的選擇，並且在文末明白寫出。
+這裡的四項研究有三項涉及學齡寫作者，而不是[[higher-ed|大學]]工作坊。那是證據的限制，不是框架的選擇，並且在文末明白寫出。
 
 ## 證據顯示什麼
 

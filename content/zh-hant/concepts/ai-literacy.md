@@ -1,9 +1,9 @@
 ---
 title: AI 素養
 created: "2026-12-02T21:30:00-05:00"
-updated: "2026-12-15T20:30:00-05:00"
+updated: "2026-12-19T13:30:44-05:00"
 translation_of: "concepts/ai-literacy"
-source_updated: "2026-12-13T08:09:00-05:00"
+source_updated: "2026-12-17T09:01:06-05:00"
 translation_note: "此頁面為英文頁面的機器翻譯，尚未經母語者審閱。"
 type: concept
 foundations: [ai-education, ai-literacy, educational-development]
@@ -13,6 +13,10 @@ audience: [faculty developers, instructors, learners]
 level: [higher ed, k 12]
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: translation
+    date: "2026-12-19"
+    agent: hermes-agent
   - model: deepseek/deepseek-v4.1-flash-1017
     role: translation
     date: "2026-12-13"
@@ -39,16 +43,18 @@ connected_articles: [ago-prompt-literacy-allied-health-2026, ai-competence-frame
 - 自陳的 AI 素養與實測表現並不一致。你對自己的 AI 技能有多大信心，而什麼樣的證據——證明你能評判一份產出——你才會接受用來檢驗那份信心？
 - AI 素養被描述為一種後設認知的社會實踐，而不是一張技能清單。由於 LLM 是機率性且不透明的，當你看不見模型內部時，「批判性地評估」產出究竟意味著什麼？
 - 學術情境所需的批判使用素養，與就業所需的工作流程整合素養之間存在張力——教育者與雇主看重不同的技能。你所在的脈絡實際上在教哪一種 AI 素養？
-- 單靠技術性的 AI 素養訓練，若沒有自我效能與自我調節的支持，反而可能增加對 AI 的依賴。學會使用 AI，怎麼會讓你更依賴它，而不是更有能力？
-- AI 素養也是一種辨識能力：分辨 AI 是在附和你，因為它在諂媚，還是因為你是對的。你有沒有察覺過 AI 只是在說你想聽的話？
+- 單靠技術性的 AI 素養訓練，若沒有自我效能與[[self-regulated-learning|自我調節]]的支持，反而可能增加對 AI 的依賴。學會使用 AI，怎麼會讓你更依賴它，而不是更有能力？
+- AI 素養也是一種辨識能力：分辨 AI 是在附和你，因為它在[[ai-sycophancy|諂媚]]，還是因為你是對的。你有沒有察覺過 AI 只是在說你想聽的話？
 
 ## 導論
 
-AI 素養已迅速成為學習者、教育者與機構的核心能力，因為 [[generative-ai|生成式 AI]] 正嵌入教育之中。不同於一般的數位素養，AI 素養要求理解會產生幻覺、展現 [[bias-mitigation|偏誤]]，並把 [[agency|能動性]] 從人轉移到機器的機率性系統——這使得 [[critical-thinking|批判性思考]] 與 [[cognitive-offloading|過度依賴]] 成為這個構念的核心。這個能力框架是否足夠，或者它是否強加了一種把 AI 當成消費品的取向，則是在 [[critiques-of-ai-in-education|對教育中 AI 的批判]] 之下持續發展的批判。
+AI 素養已迅速成為[[learners|學習者]]、教育者與機構的核心能力，因為 [[generative-ai|生成式 AI]] 正嵌入教育之中。不同於一般的數位素養，AI 素養要求理解會產生幻覺、展現 [[bias-mitigation|偏誤]]，並把 [[agency|能動性]] 從人轉移到機器的機率性系統——這使得 [[critical-thinking|批判性思考]] 與 [[cognitive-offloading|過度依賴]] 成為這個構念的核心。這個能力框架是否足夠，或者它是否強加了一種把 AI 當成消費品的取向，則是在 [[critiques-of-ai-in-education|對教育中 AI 的批判]] 之下持續發展的批判。
+
+這個詞本身，在那些被期待要教授它的人之間是有爭議的。在加州州立大學（California State University）各校區 46 場編碼訪談中，MacDougall 與 Ruediger（2026）發現，使用 AI 與判斷其產出構成一個實務核心，但學生常把 AI 素養定義為正確地使用 AI，而教師則更看重批判性評估與模型如何運作。有些受訪者認為這個標籤偏向鼓勵採用；作者主張，素養應該也包含在知情之後選擇不使用 AI（[[macdougall-negotiating-ai-literacy-csu-2026|MacDougall 與 Ruediger（2026）]]）。
 
 ## 教師會遇到的詞彙
 
-廠商資料與政策文件會鬆散地使用一小組技術詞彙，而教師最常提出的實務問題——為什麼一個工具不可能知道這學期的班級、為什麼它會捏造引文、為什麼同一個提示兩次給出不同答案——都源自這些詞彙，而不是源自任何教學法上的問題。
+廠商資料與政策文件會鬆散地使用一小組技術詞彙，而教師最常提出的實務問題——為什麼一個工具不可能知道這學期的班級、為什麼它會捏造引文、為什麼同一個提示兩次給出不同答案——都源自這些詞彙，而不是源自任何[[pedagogy|教學法]]上的問題。
 
 - **模型。** 一個受過訓練的模式辨識系統，把輸入轉為輸出。多數課堂工具背後的 [[llm|語言模型]] 是在非常龐大的文本集合上訓練的。
 - **訓練資料。** 模型學習所依據的內容；它決定了模型能表徵什麼，並帶著那些材料的缺口與過時的內容，因此除非產品會檢索，模型不可能知道它未被訓練過的課程大綱。
@@ -84,13 +90,13 @@ AI 素養的 [[research-methods-aied|研究]] 橫跨四個相互連結的向度�
 
 **實務能力：** 有效使用 AI 工具的能力——從 [[prompt-engineering|提示工程]] 到詮釋產出。關於 [[genai-usage-design-students-survey|學生 GenAI 使用模式]] 的研究顯示，光是能取得工具並不會產生能力；結構化的練習與 [[scaffolding|鷹架]] 不可或缺。[[gaide-vibe-coding-k12-teachers|氛圍編程框架]] 顯示 [[k-12|K-12 教師]] 如何透過引導式的工具創造來發展實務的 AI 素養。[[miles-prompt-literacy-human-centered-genai-framework-2026|Miles、Haber-Curran 與 Arar（2026）]] 主張這個向度有一部分是優化取向的訓練所遺漏的：提示素養有別於提示工程，它把提示視為一種修辭與倫理行為，因此只為求更好表現而調整產出的教學，會讓 LLM 使用的倫理與知識論向度原封不動。
 
-**批判性評估：** 評估 AI 產出在準確性、偏誤與適切性上的能力。[[ai-literacy-assessment-misalignment|關於素養評量的研究]] 發現自陳與表現本位的測量出現分歧，並以剖面分析把高估者與準確、低估的學習者分開。這個落差是這批文獻中，[[self-report-measures|自陳量表]] 無法追蹤它所命名之能力的最清楚案例。這連結到 [[cognitive-offloading|過度依賴]] 的研究，顯示不加批判地 [[trust|信任]] AI 的學生學得更少。近期的概念工作把評估推向 *查證*：[[pearls-epistemic-verification-2026|PEARLS 框架]]（Wang）把 AI 產出視為一項暫時性的知識主張，其理據必須在六個向度（歷程、證據、取用、可重製性、正當性、來源）上被組裝與檢視，並提出 **查證驅動的學習** 作為學習者在核對 AI 主張的同時建立專業知能的機制。與此互補，[[student-centered-genai-responsible-framework-2026|以學生為中心的負責任使用框架]]（Alsammani）提供十條面向學生的指引，分屬學習與成長、倫理與誠信、覺察與安全三大支柱，在決策發生的當下把 [[metacognition|後設認知]] 提示外顯化。對 [[k-12|中等教育]] 學習者而言，[[aarc-ai-research-competency-2026|AI 協助研究能力（AARC）框架]]（Beau、Flaquière 與 Lazar 2026）把這一點扎根於德性知識論與 AI 直覺，把研究素養界定為：在運用 AI 進行探究時，不放棄 [[agency|作者身分]]、判斷、查證或責任——並操作化為一份分析性的 [[rubrics|評分規準]] 與一套「查證—引用—反思」的承諾常規。在 [[assessment|評量]] 這一端，[[human-capability-test-learning-outcomes-ai-2026|Saleh（2026）]] 提出一套 *人類能力測驗*，把評估變成設計原則：追問學生必須獨立展現什麼、什麼可以透過 AI 增強而強化，以及學生必須查證、辯護並承擔責任的是什麼。
+**批判性評估：** 評估 AI 產出在準確性、偏誤與適切性上的能力。[[ai-literacy-assessment-misalignment|關於素養評量的研究]] 發現自陳與表現本位的測量出現分歧，並以剖面分析把高估者與準確、低估的學習者分開。這個落差是這批文獻中，[[self-report-measures|自陳量表]] 無法追蹤它所命名之能力的最清楚案例。這連結到 [[cognitive-offloading|過度依賴]] 的研究，顯示不加批判地 [[trust|信任]] AI 的學生學得更少。近期的概念工作把評估推向 *查證*：[[pearls-epistemic-verification-2026|PEARLS 框架]]（Wang）把 AI 產出視為一項暫時性的知識主張，其理據必須在六個向度（歷程、證據、取用、可重製性、正當性、來源）上被組裝與檢視，並提出 **查證驅動的學習** 作為學習者在核對 AI 主張的同時建立專業知能的機制。與此互補，[[student-centered-genai-responsible-framework-2026|以學生為中心的負責任使用框架]]（Alsammani）提供十條面向學生的指引，分屬學習與成長、倫理與誠信、覺察與安全三大支柱，在決策發生的當下把 [[metacognition|後設認知]] 提示外顯化。對 [[secondary-education|中等教育]] 學習者而言，[[aarc-ai-research-competency-2026|AI 協助研究能力（AARC）框架]]（Beau、Flaquière 與 Lazar 2026）把這一點扎根於德性知識論與 AI 直覺，把研究素養界定為：在運用 AI 進行探究時，不放棄 [[academic-integrity|作者身分]]、判斷、查證或責任——並操作化為一份分析性的 [[rubrics|評分規準]] 與一套「查證—引用—反思」的承諾常規。在 [[assessment|評量]] 這一端，[[human-capability-test-learning-outcomes-ai-2026|Saleh（2026）]] 提出一套 *人類能力測驗*，把評估變成設計原則：追問學生必須獨立展現什麼、什麼可以透過 AI 增強而強化，以及學生必須查證、辯護並承擔責任的是什麼。
 
 學科性的查證把門檻再往上推。[[vega-baudrit-genai-university-chemistry-education-review-2026|Vega-Baudrit 與 Rivera Alvarez（2026）]] 主張，在大學 [[chemistry-education|化學]] 中，核心的 AI 素養需求是跨越 Johnstone 的巨觀、次微觀與符號三個領域的表徵轉譯，因為一項產出可能在某個領域中局部地說服人，卻在另一個領域中與電荷平衡、機制或安全限值相矛盾。他們的補救之道是以查證為中心的整合：把查證做成被評量的活動，把提示紀錄與修訂歷程保留為推理痕跡，並把提示視為一種知識論行為——明確指出限制條件、假設與適足性判準，讓學生找出錯誤假設，或為拒絕某個生成的答案提出理由。
 
 **倫理與機構意識：** 理解 AI 更廣泛的影響——從 [[academic-integrity|學術誠信]] 到 [[equity-in-ai-education|公平]] 到 [[privacy|隱私]]。機構層次的 AI 素養涉及政策制定、[[educational-development|教育發展]] 與 [[governance|治理框架]]——機構的 AI 素養既是 [[educational-policy-ai|政策]] 問題，也同樣是教學法問題。[[sangwa-epiq-ai-faculty-readiness-2026|EPIQ-AI 框架]] 把機構的 AI 素養界定為一項社會技術對齊的挑戰，而不只是個別訓練。
 
-**倫理被普遍宣稱，卻是最少被整合的向度。** Aslam 對 22 份高等教育文獻的回顧發現，每一個框架都包含倫理，但講師對全部三個倫理題項的評分最低，而「缺乏倫理指引」是訪談中最常出現的顧慮（[[aslam-ai-literacy-frameworks-university-curricula-2026|Aslam，2026]]）。
+**倫理被普遍宣稱，卻是最少被整合的向度。** Aslam 對 22 份高等教育文獻的回顧發現，每一個框架都包含倫理，但[[teacher-role|講師]]對全部三個倫理題項的評分最低，而「缺乏倫理指引」是訪談中最常出現的顧慮（[[aslam-ai-literacy-frameworks-university-curricula-2026|Aslam，2026]]）。
 
 **安全本身就是一個素養領域。** Yocam、Vaidyan 與 Kalathas（2026）主張，AI 素養框架與網路安全框架都沒有把「在 AI 中介的學校中安全地運作」當成一項獨立的能力，而只有 34.5% 的美國教師回報學校有 AI 政策（[[ai-security-literacy-k12-framework-2026|Yocam 等人，2026]]）。
 
@@ -99,9 +105,9 @@ AI 素養的 [[research-methods-aied|研究]] 橫跨四個相互連結的向度�
 
 **各面向不會預測同一個結果。** 在一項涵蓋歐洲、亞洲與澳洲 475 名設計系學生的 PLS-SEM 調查中，倫理意識預測學業 [[well-being|幸福感]]（β = 0.324），卻沒有預測知覺到的學習表現；而情緒調適力是表現的最強直接預測因子（β = 0.322）（[[liang-ai-literacy-facets-creative-higher-education-2026|Liang 等人，2026]]）。
 
-**向度組合取決於教的是誰。** [[feng-ai-literacy-psychological-dimensions-2026|Feng 與 Carolus（2026）]] 從 2,642 筆紀錄篩到 58 項學校教育研究，發現同一個名稱之下有三個構念：教師有六個向度、學生有八個、行政人員則是一組決策取向的組合。AI 知識與技能、倫理與社會影響、生成式 AI 能力，以及一個心理向度，是三者共有的。心理向度又分成認知成分——推理見於 20 項研究、[[metacognition|後設認知]] 見於 8 項、認知準備度見於 7 項——與非認知成分，其中態度見於 16 項、[[self-efficacy|自我效能]] 見於 9 項、動機 9 項、情緒準備度 6 項。
+**向度組合取決於教的是誰。** [[feng-ai-literacy-psychological-dimensions-2026|Feng 與 Carolus（2026）]] 從 2,642 筆紀錄篩到 58 項學校教育研究，發現同一個名稱之下有三個構念：教師有六個向度、學生有八個、[[administrator|行政人員]]則是一組決策取向的組合。AI 知識與技能、倫理與社會影響、生成式 AI 能力，以及一個心理向度，是三者共有的。心理向度又分成認知成分——推理見於 20 項研究、[[metacognition|後設認知]] 見於 8 項、認知準備度見於 7 項——與非認知成分，其中態度見於 16 項、[[self-efficacy|自我效能]] 見於 9 項、動機 9 項、情緒準備度 6 項。
 
-一項近期的調節式中介分析為那項發展主張提供了機制。[[yan-genai-use-critical-thinking-feedback-literacy-2026|Yan、Fang 與 Zou]] 調查 421 名大學生，發現 [[feedback|回饋]] 素養承載了 GenAI 使用與自陳批判性思考之間關聯的 71.98%，而在中介變項進入後，直接路徑變得不顯著。反思性思考調節了這個結構：在高反思時，效果幾乎完全經由 [[feedback-literacy|回饋素養]] 運作；在低反思時，使用則與批判性思考直接相關——這種型態會被純技能論的解釋誤讀為效益。
+一項近期的調節式中介分析為那項發展主張提供了機制。[[yan-genai-use-critical-thinking-feedback-literacy-2026|Yan、Fang 與 Zou]] 調查 421 名大學生，發現 [[feedback|回饋]] 素養承載了 GenAI 使用與自陳批判性思考之間關聯的 71.98%，而在中介變項進入後，直接路徑變得不顯著。反思性思考調節了這個結構：在高[[reflection|反思]]時，效果幾乎完全經由 [[feedback-literacy|回饋素養]] 運作；在低反思時，使用則與批判性思考直接相關——這種型態會被純技能論的解釋誤讀為效益。
 
 校準還有第二個對象：不只是該信任一項產出到什麼程度，還包括證據的匱乏足以支持什麼。一個新穎性判定——「我沒有找到先前有作品提出這個論證；它看起來是新穎的」——把一次檢索、一次比較，以及一個從未偵測到而來的推論綁在一起，而這三者可以各自獨立失敗，因此同一句話可能在檢索上校準良好，在主張上卻校準很差（[[bellingham-novelty-assessment-ai-literacy-2026|Bellingham 與 Alrofiai，2026]]）。他們由此導出的紀律是主張校準：多檢索一些，或少主張一些——這把一項提示技巧轉變成關於「答案背後的探究能支撐什麼」的判斷。
 
@@ -111,13 +117,15 @@ AI 素養的 [[research-methods-aied|研究]] 橫跨四個相互連結的向度�
 
 發展出來的並不是單一階梯。[[guo-ai-literacy-developmental-paces-2026|Guo、Ali 與 Wong]]把 K-12 實作從感官遊戲與故事，依序排到類比與具體器物、參與式模擬，再到團隊專題，並把這個順序呈現為跨世代推論出的路徑圖，而不是已被證明的序列。[[zhang-ai-literacy-continuum-agentic-2026|Zhang 等人]]則主張，發展的是情境對學習者提出的要求，因此一門課安排的是各種要求的配置，而不是成就的階段。
 
+簡短的整合式課程序列會移動部分向度，而非全部。經過三堂整合 GenAI 的科學課後，[[park-ai-literacy-genai-scientific-practices-2026|Park 等人（2026）]]發現知覺到的 AI 素養只透過認知與行為向度從 3.51 上升到 3.71；情意向度的分數沒有顯著改變，倫理分數則維持在 4.06 不變。因此，短暫的整合移動的是知識與使用，而不是性情或倫理。
+
 動機與立場隨技能同行。在一項為期一年的 AI 課程中，2,086 名中學生裡，進入或維持在自我決定動機剖面的學生增益最大（[[liang-ai-learning-motivation-sdt-2026|Liang 等人，2026]]）；在 320 名大學生中，關於模型限制、批判評估與倫理的教學，在一項以客觀方式評分的圖像任務上勝過技能導向的提示教學，9.21 對 7.69（[[yu-designing-ai-literacy-self-determination-2026|Yu、Lin 與 Chen，2026]]）。使用比謹慎更早到來：在一份 1,598 名學生的確切年齡樣本中，使用率從 12 歲到 17 歲年年上升，而知覺到的可靠性並未變動（[[cuenca-rodriguez-genai-use-caution-trajectories-2026|Cuenca-Rodriguez 等人，2026]]）。
 
-**知識可能與使用背道而馳。** 在 7432 名愛沙尼亞高中生參加的一項 18 題客觀知識測驗中，得分與自報的 LLM 使用呈負相關：一般使用為 −.16，學校使用為 −.19（[[genait-genai-literacy-test-high-school-2026|Puppart, Laak and Aru, 2026]]）。
+**知識可能與使用背道而馳。** 在 7432 名愛沙尼亞[[secondary-education|高中生]]參加的一項 18 題客觀知識測驗中，得分與自報的 LLM 使用呈負相關：一般使用為 −.16，學校使用為 −.19（[[genait-genai-literacy-test-high-school-2026|Puppart, Laak and Aru, 2026]]）。
 
-三項課程設計顯示，這樣建起來的課長什麼樣。[[dumancic-tool-to-method-ai-literacy-history-2026|Dumančič 與 Stickle（2026）]]把一門 14 週的俄羅斯史課程安排成三模組的弧線——先寫一篇不用 AI 的論文，再在引導下把工具當思考夥伴來實驗，最後寫一篇可選擇是否使用 AI 的比較論文——15 位學生從猶豫或不加批判的使用，轉向針對任務而行的使用。[[stillman-dear-gemini-pairr-critical-ai-literacies-2026|Stillman 等人（2026）]]透過同儕評閱、AI 評閱與反思，把聊天機器人放在 13 個寫作班（654 位學生）的邊緣位置。[[lindsay-ai-power-up-ai-literacy-resource-2025|Lindsay、Cutcliffe 與 Mears]]描述一所以線上為主的大學如何大規模做同樣的轉譯：依 UNESCO 學生框架建構的四個非序列模組，以設計案例的形式記錄，而未經檢驗。
+三項課程設計顯示，這樣建起來的課長什麼樣。[[dumancic-tool-to-method-ai-literacy-history-2026|Dumančič 與 Stickle（2026）]]把一門 14 週的俄羅斯史課程安排成三模組的弧線——先寫一篇不用 AI 的論文，再在引導下把工具當思考夥伴來實驗，最後寫一篇可選擇是否使用 AI 的比較論文——15 位學生從猶豫或不加批判的使用，轉向針對任務而行的使用。[[stillman-dear-gemini-pairr-critical-ai-literacies-2026|Stillman 等人（2026）]]透過同儕評閱、AI 評閱與反思，把[[conversational-ai|聊天機器人]]放在 13 個[[writing-education|寫作]]班（654 位學生）的邊緣位置。[[lindsay-ai-power-up-ai-literacy-resource-2025|Lindsay、Cutcliffe 與 Mears]]描述一所以線上為主的大學如何大規模做同樣的轉譯：依 UNESCO 學生框架建構的四個非序列模組，以設計案例的形式記錄，而未經檢驗。
 
-在沒有課程的地方，學生自己摸索。在一所迦納大學的 417 位醫事健康大學部學生中，76.3% 表示先前未受過負責任使用 AI 的訓練，而 40.8% 說他們從教職員得到的指引不足（[[ago-prompt-literacy-allied-health-2026|Ago、Kwao 與 Quranchie，2026]]）。
+在沒有課程的地方，學生自己摸索。在一所迦納大學的 417 位醫事健康大學部學生中，76.3% 表示先前未受過[[ethics|負責任使用 AI]]的訓練，而 40.8% 說他們從教職員得到的指引不足（[[ago-prompt-literacy-allied-health-2026|Ago、Kwao 與 Quranchie，2026]]）。
 
 兩項發現界定了教學能主張的範圍。一場兩小時的工作坊改變了法國八、九年級學生兩天後調節提示的方式，而那是一種調節立場，不是持久性的證據（[[clerc-ai-literacy-workshop-llm-regulation-2026|Clerc 等人，2026]]）。一項多輪諂媚研究則發現，提示與 AI 素養的介入並未能阻止參與者自己的錯誤被帶進模型的建議或他們最終的答案，雖然它減少了位置上的模仿；預測完成品質的是基線正確率，而不是訓練。
 
@@ -125,21 +133,27 @@ AI 素養的 [[research-methods-aied|研究]] 橫跨四個相互連結的向度�
 
 ## 批判性 AI 素養
 
-批判性 AI 素養把 AI 視為一種被設計出來的權力安排，而不只是一件供人操作的工具：系統是誰打造的、它承載了誰的知識、誰被監控，以及學習者可以拒絕什麼。那條取向有[[critical-ai-literacy|自己的頁面]]，涵蓋意識覺醒、抵抗、隱喻、作文與政策批判。這樣的分工是刻意的：這裡談的是素養是什麼、如何測量、為何重要；批判的論述談的是素養在政治上應該做什麼，以及它自身的證據基礎能支持什麼。
+批判性 AI 素養把 AI 視為一種被設計出來的權力安排，而不只是一件供人操作的工具：系統是誰打造的、它承載了誰的知識、誰被監控，以及學習者可以拒絕什麼。那條取向有[[critical-ai-literacy|自己的頁面]]，涵蓋意識覺醒、抵抗、[[metaphors-and-analogies|隱喻]]、[[composition|作文]]與政策批判。這樣的分工是刻意的：這裡談的是素養是什麼、如何測量、為何重要；批判的論述談的是素養在政治上應該做什麼，以及它自身的證據基礎能支持什麼。
 
 這種分離是分析性的。社會物質批判橫切過技能框架：[[schlauch-sociomaterial-literacy-postdigital-design-2026|Schlauch（2026）]]主張 LLM 讓素養的分散特性變得可見，而以個人為中心的能力框架無處安放基礎設施。[[wang-jin-anthropocentrism-learnification-ai-education-2026|Wang 與 Jin（2026）]]主張，「學習 AI」的要求本身可以規訓那些拒絕的人。只查核正確性的學生仍接受概念上被壓平的作品，而判斷細微差異與聲音的學生則重新改寫了它（[[obyrne-co-constructing-ai-boundaries-agency-judgment-2026|O'Byrne，2026]]）。
+
+**無障礙是批判性 AI 素養的一部分，而不是一個獨立的法遵題目。** Teach Access（2025）主張，學生與教育者應該學習 AI 工具如何讓身心障礙使用者被排除、如何評估 AI 生成的字幕、替代文字與描述，以及如何判斷一項 AI 政策或工具何時讓參與變得更加困難（[[teach-access-ai-accessibility-higher-education-2025|Teach Access，2025]]）。這份報告是一套實務者的工具包，而不是一項成效研究，但它點出了一個缺口：AI 素養框架談論偏誤與隱私，卻不問誰無法操作這個介面。
 
 ## AI 素養在 STEM 教育中
 
 關於 AI 素養、發展最完整的學科證據基礎來自 [[stem-education|STEM 教育]]，而 [[hallstrom-ai-literacy-stem-education-frontiers-2026|Hallström、Chiu、Ding、Koretsky 與 Li（2026）]] 綜合其被引用最多的十項研究（2022–2026），同時顯示基線與其限制。在本文回顧的研究中，AI 素養透過六個彼此重疊的構念來界定——知識／技能／態度（Su 與 Yang 2024）、概念—程序—脈絡知識（Stolpe 與 Hallström 2024）、知道—理解／使用—應用／評估—創造／倫理（Ng 等人 2022），以及 Long 與 Magerko 的使用—溝通—評估框架（Hornberger 等人 2023）——因此這個領域的「概念模糊」其實是一個測量問題：兩項研究可以都評估「AI 素養」，卻不是在評估同一個構念。十項研究中只有兩項提供完整框架。該回顧最銳利的發現是一項不對稱：被回顧的研究幾乎全都在測量 *學生* 的素養，而幾乎沒有任何一項在發展 *教師* 的素養。這個缺口使以教師為對象的 AI 素養介入建立在假設而非證據之上，而作者把它連到一項實務要求：教師本身必須具備 AI 素養，才能執行這類介入。（[[hallstrom-ai-literacy-stem-education-frontiers-2026|Hallström 等人，2026]]）
 
-那些研究中的聊天機器人證據，與以流暢度為本的訓練相左。Ding 等人（2023）發現，大學物理中的 ChatGPT 輔導提升了信心與知識，卻強化了對 AI「超人且不會出錯」的 [[misconceptions|迷思概念]]，結論是 AI 素養教育「首要之務是增進學生評估資訊的批判性思考能力」。Xu 等人（2026）發現 ChatGPT 支持的 STEM 程式設計提升了信心與知識，卻讓運算思維與獨立思考維持不變——流暢度的增益與思考上毫無增益並存。這兩項發現都呼應這批文獻他處提出的 [[trust-calibration|信任校準]] 與 [[cognitive-offloading|過度依賴]] 顧慮：一個從不反駁學生的家教，可能教出自信卻無法評估的學習者。在 STEM 大學生中，實際使用 AI 工具的最強決定因素是態度，而非準備度或自我效能（Falebita 與 Kok 2025）；該回顧也指出，STEM 的學科涵蓋偏向 [[biology-education|生物]] 與物理，而科技作為一個科目幾乎缺席。對於 [[discipline-specific-aied|學科專屬]] 的設計，該回顧的實務警示是：全面的能力框架（UNESCO、EU/OECD）「往往缺乏與實證研究的連結，或缺乏足夠的理論基礎」，而少有能在課堂上直接使用的。
+那些研究中的聊天機器人證據，與以流暢度為本的訓練相左。Ding 等人（2023）發現，大學[[physics-education|物理]]中的 ChatGPT 輔導提升了信心與知識，卻強化了對 AI「超人且不會出錯」的 [[misconceptions|迷思概念]]，結論是 AI 素養教育「首要之務是增進學生評估資訊的批判性思考能力」。Xu 等人（2026）發現 ChatGPT 支持的 STEM [[cs-education|程式設計]]提升了信心與知識，卻讓[[computational-thinking|運算思維]]與獨立思考維持不變——流暢度的增益與思考上毫無增益並存。這兩項發現都呼應這批文獻他處提出的 [[trust-calibration|信任校準]] 與 [[cognitive-offloading|過度依賴]] 顧慮：一個從不反駁學生的家教，可能教出自信卻無法評估的學習者。在 STEM 大學生中，實際使用 AI 工具的最強決定因素是態度，而非準備度或自我效能（Falebita 與 Kok 2025）；該回顧也指出，STEM 的學科涵蓋偏向 [[biology-education|生物]] 與物理，而科技作為一個科目幾乎缺席。對於 [[discipline-specific-aied|學科專屬]] 的設計，該回顧的實務警示是：全面的能力框架（UNESCO、EU/OECD）「往往缺乏與實證研究的連結，或缺乏足夠的理論基礎」，而少有能在課堂上直接使用的。
+
+場域的分布本身也是一項發現。在 2015 至 2025 年間 32 項 STEAM AI 素養的實證研究中，[[chasanidou-ai-literacy-steam-review-2026|Chasanidou 等人（2026）]]發現 21 項介入位於非正規場域、10 項位於正規場域，非正式場域則掛零；其中 20 項出現在 2024–2025 年。目標聚類為五組，社會—倫理與公民目標落後於技術目標。
 
 ## 誰的 AI 技能才算數？講師與雇主的框架分歧
 
-AI 素養中一個核心的未解問題是：*哪些* 技能重要，以及對誰重要。一份 Ithaka S+R 的研究比較美國講師與雇主如何排序 HiBob AI Skills Framework 的 26 項技能，發現他們只在一項技能的重要性上有共識（為 AI 增強的工作設定務實的期待）。講師重視 **批判性、負責任使用的取向**——辨識 AI 的限制、[[explainable-ai|透明性]] 與署名、人類課責、主動檢視產出——這與學術界重視署名、審閱與資訊素養的價值一致。雇主重視 **生產力取向的技能**——工作流程評估與重新設計、自動化，以及 [[human-ai-collaboration|人機協作]]——反映以團隊為基礎的職場效率。由於 26 項技能中只有三項由半數以上的講師教授，而被教的多偏向批判使用類別，該報告指出了一個具體的 **AI 技能落差**：雇主重視的整個類別，既未被優先考慮，也未被大學課程教授。（[[ithaka-sr-ai-skills-college-graduates-2026|Fried，2026]]）這個分歧把 AI 素養框架為一個有爭議的構念——學術情境的批判使用素養，對上就業的工作流程整合素養——這個張力與 [[framing-ai-use-for-students|為學生形塑 AI 使用]]、[[curriculum-design|課程設計]] 與 [[professional-training|專業訓練]] 相關。
+AI 素養中一個核心的未解問題是：*哪些* 技能重要，以及對誰重要。一份 Ithaka S+R 的研究比較美國講師與雇主如何排序 HiBob AI Skills Framework 的 26 項技能，發現他們只在一項技能的重要性上有共識（為 AI 增強的工作設定務實的期待）。講師重視 **批判性、負責任使用的取向**——辨識 AI 的限制、[[explainable-ai|透明性]] 與署名、人類課責、主動檢視產出——這與學術界重視署名、審閱與[[information-and-media-literacy|資訊素養]]的價值一致。雇主重視 **生產力取向的技能**——工作流程評估與重新設計、自動化，以及 [[human-ai-collaboration|人機協作]]——反映以團隊為基礎的職場效率。由於 26 項技能中只有三項由半數以上的講師教授，而被教的多偏向批判使用類別，該報告指出了一個具體的 **AI 技能落差**。雇主重視的整個類別，既未被優先考慮，也未被大學課程教授。（[[ithaka-sr-ai-skills-college-graduates-2026|Fried，2026]]）這個分歧把 AI 素養框架為一個有爭議的構念——學術情境的批判使用素養，對上就業的工作流程整合素養——這個張力與 [[framing-ai-use-for-students|為學生形塑 AI 使用]]、[[curriculum-design|課程設計]] 與 [[professional-training|專業訓練]] 相關。
 
-學生自己的評分說出一個相關但排序不同的故事。[[elsayary-ai-literacy-employability-competencies-2026|ElSayary 與 Ragab（2026）]] 調查 380 名大學生（多為 STEM 主修、經常使用 AI），發現自陳的 AI 素養承擔了就業準備度知覺的大部分解釋力：四個素養向度在僅值 0.054 的背景控制變項之上，額外貢獻 ΔR² = 0.554（p < .001），完整模型達到變異量的 60.8%。在素養組合中，評估向度最強（分析與評估，β = 0.286），其次是情意向度（態度與心態，β = 0.266），實作使用（β = 0.217）與基礎知識（β = 0.187）居後；就知覺到的 [[career-development-and-readiness|職涯準備度]] 而言，只有分析與評估（β = 0.216, p < .001）與態度與心態（β = 0.192, p = .004）顯著相關。對照 Ithaka 的分歧來看，學生自己對職場準備度的感受偏向講師重視的批判評估取向，而不是雇主重視的工作流程整合技能。該設計是單次自陳調查，平均值普遍偏高（五點量表 4.17 到 4.57），且沒有任何雇主或就業測量，因此它顯示的是 [[self-assessment|自評]] 的 AI 素養與自評的就業能力同向變動、且以評估與性情部分為主，而不是這些學生已被證明具備職場即戰力。
+學生自己的評分說出一個相關但排序不同的故事。[[elsayary-ai-literacy-employability-competencies-2026|ElSayary 與 Ragab（2026）]] 調查 380 名大學生（多為 STEM 主修、經常使用 AI），發現自陳的 AI 素養承擔了就業準備度知覺的大部分解釋力：四個素養向度在僅值 0.054 的背景控制變項之上，額外貢獻 ΔR² = 0.554（p < .001），完整模型達到變異量的 60.8%。在素養組合中，評估向度最強（分析與評估，β = 0.286），其次是情意向度（態度與心態，β = 0.266），實作使用（β = 0.217）與基礎知識（β = 0.187）居後。就知覺到的 [[career-development-and-readiness|職涯準備度]] 而言，只有分析與評估（β = 0.216, p < .001）與態度與心態（β = 0.192, p = .004）顯著相關。對照 Ithaka 的分歧來看，學生自己對職場準備度的感受偏向講師重視的批判評估取向，而不是雇主重視的工作流程整合技能。該設計是單次自陳調查，平均值普遍偏高（五點量表 4.17 到 4.57），且沒有任何雇主或就業測量，因此它顯示的是 [[self-assessment|自評]] 的 AI 素養與自評的就業能力同向變動、且以評估與性情部分為主，而不是這些學生已被證明具備職場即戰力。
+
+- **評估是與投入和創新最相關的素養向度。** 在一項 561 名職業護理學生的調查中，[[zheng-ai-literacy-nursing-students-2026|Zheng 等人（2026）]]發現，判斷 AI 產出（而非覺察或例行使用）是與學習投入和創新行為最相關的素養向度。
 
 ## 測量 AI 素養
 
@@ -151,11 +165,13 @@ AI 素養中一個核心的未解問題是：*哪些* 技能重要，以及對�
 
 - **以評分規準編碼的成品測量顯示，各元素不會加成。** [[huang-ai-literacy-preservice-academic-performance-2026|Huang 等人（2026）]]對一門 16 週課程中 98 位職前教師的期末論文，就六項 AI 素養元素編碼，再以它們迴歸期末考分數。應用是唯一有主效果的要素（係數 0.03, p = 0.024），保留的模型解釋了 36% 的變異，而三個三階交互作用中有兩個為負，因此學生可以展現更多被編碼的能力卻得到較低分數。編碼記錄的是論文中的證據，而不是能力；元素檢定在 98 名學生間未經校正，因此交互作用的正負號是假設，而不是課程結論。
 
+**訓練所遺漏的一步，是外部的比較。** 問模型某個答案為何如此，或是否還有其他解釋，都只讓學生留在模型的答案空間裡；要讓這場詰問產生意義，得把回應與一堂課、一本教科書或第二個來源相比（[[jabali-palestinian-chatgpt-critical-thinking-2026|Jabali 與 Alawneh，2026]]）。提示技巧不教這一步，模型端的事實性也不會提供它。
+
 ## 素養帶來什麼，又有什麼代價
 
-AI 素養的論據建立在它下游的成果上，而那些成果比倡議所說的更為具體。素養本身不會產生批判性思考：在[[davor-ai-supported-learning-higher-order-outcomes-2026|Davor、Larbi 與 Boateng（2026）]]對 533 名迦納大學生的調查中，查證素養對批判性思考或技術性問題解決沒有直接效果，只透過[[metacognition|後設認知自我調節]]到達兩者（beta = .167）。它也透過認知動作到達問題解決：一份對廣東[[vocational-education|職業院校]] 784 名學生的三波調查，把 AI 素養與自評複雜問題解決的總關聯估為 0.480，其中 0.248 為直接、0.232 經由系統性思考與認知負荷（[[huang-ai-literacy-vocational-problem-solving-2026|Huang 等人，2026]]）。
+AI 素養的論據建立在它下游的成果上，而那些成果比倡議所說的更為具體。素養本身不會產生批判性思考：在[[davor-ai-supported-learning-higher-order-outcomes-2026|Davor、Larbi 與 Boateng（2026）]]對 533 名迦納大學生的調查中，查證素養對批判性思考或技術性[[problem-solving|問題解決]]沒有直接效果，只透過[[metacognition|後設認知自我調節]]到達兩者（beta = .167）。它也透過認知動作到達問題解決：一份對廣東[[vocational-education|職業院校]] 784 名學生的三波調查，把 AI 素養與自評複雜問題解決的總關聯估為 0.480，其中 0.248 為直接、0.232 經由系統性思考與[[cognitive-load-theory|認知負荷]]（[[huang-ai-literacy-vocational-problem-solving-2026|Huang 等人，2026]]）。
 
-當成果是學業表現時，證據是有條件的。在一項 1,206 名機械工程學生的研究中，所報告的查核行為與任務表現相關（beta = 0.400），但對同一種素養的自評只與情境測驗共享約 7% 的變異，而自評素養最高的學生從查核中獲益最少（[[liu-perceived-demonstrated-genai-literacy-engineering-2026|Liu、Zhang 與 Pan，2026]]）。這條路徑是經由[[feedback-literacy|回饋素養]]，而不是經由工具本身：一旦那個中介變項進入模型，從使用到批判性思考的直接路徑就變得不顯著（[[yan-genai-use-critical-thinking-feedback-literacy-2026|Yan、Fang 與 Zou，2026]]）。
+當成果是[[learning-gains|學業表現]]時，證據是有條件的。在一項 1,206 名機械[[engineering-education|工程]]學生的研究中，所報告的查核行為與任務表現相關（beta = 0.400），但對同一種素養的自評只與情境測驗共享約 7% 的變異，而自評素養最高的學生從查核中獲益最少（[[liu-perceived-demonstrated-genai-literacy-engineering-2026|Liu、Zhang 與 Pan，2026]]）。這條路徑是經由[[feedback-literacy|回饋素養]]，而不是經由工具本身：一旦那個中介變項進入模型，從使用到批判性思考的直接路徑就變得不顯著（[[yan-genai-use-critical-thinking-feedback-literacy-2026|Yan、Fang 與 Zou，2026]]）。
 
 幸福感是這份文獻中最強的關聯，也是最不具因果性的。在一所中國研究型大學的 502 位教師中，AI 素養是 AI 幸福感最強的預測因子（beta = 0.713），對照之下技術自我效能的路徑很小（[[faculty-ai-well-being-social-supports-2026|Liu 等人，2026]]）；在 475 名設計系學生中，倫理意識預測了學業幸福感（beta = 0.324），卻未預測知覺到的學習表現（[[liang-ai-literacy-facets-creative-higher-education-2026|Liang 等人，2026]]）。兩者都是橫斷面研究，因此素養與幸福感可能因為兩項研究都無法分離的原因而一起變動。
 
@@ -175,9 +191,9 @@ AI 素養的論據建立在它下游的成果上，而那些成果比倡議所�
 
 ## 實務意涵
 
-教師可以透過要求判斷的任務、而不是透過講解，來教 AI 素養。設計提示、比較產出、辯論一個帶有倫理爭議的案例、修改一個薄弱的答案，都會把學習者放在 ICAP 研究認為與持久學習相關的建構與互動模式中。一場關於語言模型如何運作的講授屬於被動模式，而那正是學生已經從工具本身得到的東西。
+教師可以透過要求判斷的任務、而不是透過講解，來教 AI 素養。設計提示、比較產出、辯論一個帶有倫理爭議的案例、修改一個薄弱的答案，都會把學習者放在 [[icap-framework|ICAP]] 研究認為與持久學習相關的建構與互動模式中。一場關於語言模型如何運作的講授屬於被動模式，而那正是學生已經從工具本身得到的東西。
 
-課程與課綱設計者可以採用一個框架的詞彙與順序，再依學科調整其向度的權重。SAIL 框架的四個層級與 AI 素養七邊形的七個向度，給了學程可以對映的東西，而兩個來源都強調技術類學程與人文學程不應對同樣的向度給予相同權重。把框架當成清單使用，會產出涵蓋面而沒有能力。
+課程與課綱設計者可以採用一個框架的詞彙與順序，再依學科調整其向度的權重。SAIL 框架的四個層級與 AI 素養七邊形的七個向度，給了學程可以對映的東西，而兩個來源都強調技術類學程與[[humanities-education|人文]]學程不應對同樣的向度給予相同權重。把框架當成清單使用，會產出涵蓋面而沒有能力。
 
 評量設計者可以測量表現而不是信心，並且應該撤下一個文獻並不支持的數字。所謂教師高估自己技能 40%、表現測量與課堂整合的相關為 .72 而信心調查為 .31 的說法，在這份文獻裡並沒有任何工具作為依據；研究顯示的更窄，也更有用。所調查的 33 份教師工具中，沒有一份要求教師展現任務；31 份測量自陳、兩份測量知識（[[assessing-teachers-ai-literacy-measurement-tools-2026|Zainal 等人，2026]]）。一份 20 題知識測驗預測了一項學生任務的表現，而自評沒有增加任何東西（[[jin-glat-genai-literacy-assessment|Jin 等人，2025]]）。一個讓學生評估有缺陷產出的簡短任務，比一份準備度問卷說得更多。
 
@@ -202,6 +218,8 @@ AI 素養的論據建立在它下游的成果上，而那些成果比倡議所�
 [[tedre-workflow-k12-ai-literacy-2026|Tedre 等人（2026）]]主張，K–12 的 AI 素養通常被教成概念、工具使用或孤立的機制，而這些都無法顯示資料、模型與產出如何相連。他們的替代方案圍繞工作流程與視線建立：學習者應能把系統的行為追溯回產生它的資料與決策。承載這項論證的三個設計案例都是成品建構平台，而那正是該文對設計導向取徑提出的批評。
 
 一項對修過創業課程的中國學生的調查發現，AI 素養與創業心理韌性相關，且主要經由直接路徑，而不是其標題所暗示的中介路徑（[[chen-yang-ai-literacy-entrepreneurial-resilience-2026|Chen 與 Yang]]）。其成果是一份職業韌性量表，而不是學習測量，而橫斷面設計無法為這項關聯排序。
+
+**一次課堂重新設計與短期的素養增益相關。** 在一項針對荷蘭某大學 51 名心理系三年級學生的無控制組前後測研究中，兩項作業要求學生查證來源，並把 GenAI 文本與課程文獻相比較。自陳的 ChatGPT 素養量表分數從 79.88 上升到 93.76，批判性評估從 19.27 上升到 23.45，且原本經驗較少的學生整體增益較大（[[toffolo-critical-ai-engagement-sotl-2026|Toffolo 等人（2026）]]）。該量表是由 ChatGPT 改編為 GenAI，且沒有控制組，因此這些增益只是與作業同時出現的關聯，而不是持久能力的證據。
 
 ## 常見迷思
 

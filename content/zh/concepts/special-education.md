@@ -2,7 +2,7 @@
 connected_resources: [teacherserver]
 title: 特殊教育
 created: "2026-08-09T07:47:05-04:00"
-updated: "2026-12-10T17:44:52-05:00"
+updated: "2026-12-19T13:30:44-05:00"
 type: concept
 foundations: [ai-education]
 ethics: [equity-in-ai-education, inclusive-learning, neurodiversity]
@@ -10,10 +10,14 @@ connected_faqs: [ai-disabled-neurodivergent-learners]
 level: [special education, k 12, higher ed]
 confidence: high
 translation_of: concepts/special-education
-source_updated: "2026-12-09T09:07:00-05:00"
+source_updated: "2026-12-15T09:33:29-05:00"
 translation_note: "本页是英文页面的机器翻译，尚未经母语者审校。"
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: translation
+    date: "2026-12-19"
+    agent: hermes-agent
   - model: deepseek/deepseek-v4.1-flash-1017
     role: translation
     date: "2026-11-29"
@@ -32,7 +36,7 @@ connected_articles: [tutor-case-bench-challenging-behaviors-2026, seung-basham-c
 
 *本页是英文页面的机器翻译，尚未经母语者审校。*
 
-> **特殊教育（Special Education）** — 面向残障学习者——涵盖认知、身体、感官与神经发育差异——的教学设计与交付。[[ai-education|教育中的 AI]][[research-methods-aied|研究]]探索 AI 工具如何通过 [[personalized-learning|个性化]]、[[scaffolding|自适应支架]]与无障碍界面支持多样的学习者需求——同时考察那些忽视或边缘化残障学习者的 [[ai-technologies|AI 系统]]的风险。
+> **特殊教育（Special Education）** — 面向残障[[learners|学习者]]——涵盖认知、身体、感官与神经发育差异——的教学设计与交付。[[ai-education|教育中的 AI]][[research-methods-aied|研究]]探索 AI 工具如何通过 [[personalized-learning|个性化]]、[[scaffolding|自适应支架]]与无障碍界面支持多样的学习者需求——同时考察那些忽视或边缘化残障学习者的 [[ai-technologies|AI 系统]]的风险。
 
 > ⚠️ **特殊教育主要是一个 [[k-12]] 术语。** 它植根于美国的《残障个体教育法》（IDEA）以及管辖中小学特殊教育服务的个人教育计划（IEP）的权利授予体系。在 [[higher-ed|高等教育]]中——K-12 也日益如此——更常见的框定是**[[universal-design-for-learning|通用学习设计]]**（一种惠及所有学习者的前瞻性设计框架），以及 [[accessibility|可及性]] 与 [[assistive-technology|辅助技术]]，而非"特殊教育"。一篇 K-12 特殊教育文章与一篇大学 UDL 文章论的是重叠但不同的情境；两者都予以保留，因为研究文献横跨两者。当一处来源涉及高等教育与残障学习者时，通常更适合链接到 [[universal-design-for-learning|通用学习设计]]、[[accessibility|可及性]] 或 [[inclusive-learning|包容性学习]] 而非 special-education。
 
@@ -58,14 +62,16 @@ connected_articles: [tutor-case-bench-challenging-behaviors-2026, seung-basham-c
 
 **该领域六十年的图谱。** 一项对 1964 至 2024 年间 977 篇被 Scopus 收录的文献所做的文献计量分析发现，产出在 2010 年后急剧加速，集中于美国（12.4%）与中国（9.0%），且技术导向的聚类比教学法导向的聚类更为密集（[[nzeyimana-ai-special-education-bibliometric-2026|Nzeyimana 与 Hussein，2026]]）。
 
-**学习障碍学生（SWLD）的认知卸载。** [[seung-basham-cognitive-offloading-swld-2026|Seung & Basham (2026)]] 是 *Learning Disability Quarterly* 一期"AI 与 LD 学生"专辑中的概念性综述，透过 [[cognitive-offloading|认知外包]] 透镜重构了生成式 [[generative-ai|AI]] 在 SWLD 中的使用。他们论证，生成式 AI 可以是一种**补偿性辅助或一条捷径**，取决于卸载决策如何与 SWLD 的认知与 [[motivation|动机]]画像（执行功能与工作记忆的挑战、升高的认知负荷、回避努力的表现目标、较低的学业自我效能感、以及对生成式 AI 的膨胀期望）及教学设计互动。对阅读与写作，生成式 AI 可以支架式地打开通道（文本分级、摘要、[[multimodal|多模态人工智能]] 输出、规划、起草、修改反馈），同时保全更高阶的 [[student-engagement|参与]]——但过度卸载有绕过理解、规划与监控过程的风险，而这对这些学习者本就脆弱，会助长"[[metacognition|元认知]]懒惰"并跨领域加重读写困难。该论文把**教学 [[guardrails|护栏]]** 定位为关键的调节因素，并建议 [[teacher-role|教授]]策略性卸载、构建 [[ai-literacy|AI 素养]] 以校准工具信任、编排掌控体验以建立 [[self-efficacy|自我效能]]、以及使任务与评估对齐于优先技能发展而非替代的 IEP 目标。这把特殊教育的证据扩展到卸载的公平维度：同一把降低准入门槛的工具，若无护栏，会替代 SWLD 最需要的练习。
+**学习障碍学生（SWLD）的认知卸载。** [[seung-basham-cognitive-offloading-swld-2026|Seung & Basham (2026)]] 是 *Learning Disability Quarterly* 一期"AI 与 LD 学生"专辑中的概念性综述，透过 [[cognitive-offloading|认知外包]] 透镜重构了生成式 [[generative-ai|AI]] 在 SWLD 中的使用。他们论证，生成式 AI 可以是一种**补偿性辅助或一条捷径**，取决于卸载决策如何与 SWLD 的认知与 [[motivation|动机]]画像（执行功能与工作记忆的挑战、升高的认知负荷、回避努力的表现目标、较低的学业自我效能感、以及对生成式 AI 的膨胀期望）及教学设计互动。对阅读与写作，生成式 AI 可以支架式地打开通道（文本分级、摘要、[[multimodal|多模态人工智能]] 输出、规划、起草、修改反馈），同时保全更高阶的 [[student-engagement|参与]]——但过度卸载有绕过理解、规划与监控过程的风险，而这对这些学习者本就脆弱，会助长"[[metacognition|元认知]]懒惰"并跨领域加重读写困难。该论文把**教学 [[guardrails|护栏]]** 定位为关键的调节因素，并建议 [[teacher-role|教授]]策略性卸载、构建 [[ai-literacy|AI 素养]] 以校准工具[[trust|信任]]、编排掌控体验以建立 [[self-efficacy|自我效能]]、以及使任务与[[assessment|评估]]对齐于优先技能发展而非替代的 IEP 目标。这把特殊教育的证据扩展到卸载的公平维度：同一把降低准入门槛的工具，若无护栏，会替代 SWLD 最需要的练习。
 **AI 生成的干预内容需要预生成控制，而不只是审查。** [[adapted-stories-social-story-intervention-2026|Enkhjargal et al. (2026)]] 发现，从业者对共同设计的 Social Story 工具给出很高的可用性评价（SUS 86.8），却指出其图像泛西式、其行为追踪器与目标挂钩的临床判断不匹配——这些是他们本会在生成前就设下的约束。
 
+**在调整材料时，约束需要被重新陈述，而不是被假定。** Wang 等（2026）把 20 节课翻译成六份由教师撰写的特殊教育画像，发现以画像为基础的约束把规则验证的合规率从 0.56 提高到 0.99，而一个丢掉这些约束的修订回合从 0.97 降到 0.79（[[wang-llm-special-education-materials-2026|Wang 等（2026）]]）。重新陈述约束使合规率回到 0.96，这表明 AI 调整材料中的保障是一个显式的约束循环，而非额外的模型能力。
+
 [[vlm-task-planning-humanoid-robot-autism-education-2026|Kudláčková（2026）]]从材料而非对话出发：一个视觉-语言模型读取 Shoebox Tasks 的照片（其设计使目标在物体中可见），并把它们转化为一个由 Nao 人形机器人执行或演示的计划，报告了跨六项任务的计划准确率，且没有学习者数据。
-- **策略教学可迁移到模型生成的文本。** 四名有残疾的高中学生在接受 SRSD 教学后，在主题识别与证据引用上从约 28% 提升到 98% 以上，而在 AI 生成文本上的表现与已发表的文本相当（[[disciplinary-literacy-srsd-ai-generated-texts-2026|Pardue 与 Beach（2026）]]）。
+- **策略教学可迁移到模型生成的文本。** 四名有残疾的高[[secondary-education|中学生]]在接受 SRSD 教学后，在主题识别与证据引用上从约 28% 提升到 98% 以上，而在 AI 生成文本上的表现与已发表的文本相当（[[disciplinary-literacy-srsd-ai-generated-texts-2026|Pardue 与 Beach（2026）]]）。
 - **挑战性行为是辅导者[[benchmark|基准]]止步之处。**在取自特殊教育与教育心理学文献的 923 段基于案例的对话中，11 个模型中最好的一个在 55.8% 的开放式案例与 43.3% 的长期计划中满足了一项有记录的干预（[[tutor-case-bench-challenging-behaviors-2026|Park 等（2026）]]）。
 
-## 对特殊教育教师的启示
+## 实践意涵
 
 - **与目标学习者及其社群共同设计 AI。** [[llm-question-generation-deaf-hard-of-hearing-2026|面向聋人/重听学习者的题目生成]]显示了与社群迭代细化 AI 以弥合文本型提示与手语第一语言之间鸿沟的价值——让学习者及其社群参与设计，而非假定 AI 适合他们。
 - **把 AI 匹配到特定残障画像，而非通用无障碍。** [[special-r1-rl-special-education|Special-R1]] 跨残障画像建模认知与沟通多样性；[[dyslexlens-dyslexic-learners-ai|DysLexLens]] 记录了阅读障碍学习者所获的读写价值与持续的无障碍障碍——选择与每位学习者画像对齐的工具，并警惕未满足的障碍。
@@ -76,9 +82,9 @@ connected_articles: [tutor-case-bench-challenging-behaviors-2026, seung-basham-c
 
 [[randolph-ai-special-education-replication-2026|Randolph 等（2026）]]重复了那项关于 IEP 目标的 AI 研究，发现平均优势在被试内模型中不再成立，且 ChatGPT 与人类评分之间一致性很差，这提醒人们不要把由 AI 起草的目标当作等同于人类撰写的目标。
 
-**参与度是智能体最先改变的东西，也可能它是唯一改变的东西。** 丹麦一间特殊教育教室里的八名神经多样学生在一次数学课中使用了一个生成式智能体，记录了应用内事件，并回答了一份十二题的问卷，但没有对照条件，也没有学习测量（[[gorczyca-khalid-generative-ai-agent-special-needs-2026|Gorczyca 与 Khalid，2026]]）。学生保持任务的时间更长，求助也更频繁。值得保留的设计要点是：对一个异质性群体而言，智能体在网络或格式故障下的脆弱性是一项无障碍属性，而不是工程上的小麻烦。
+**参与度是智能体最先改变的东西，也可能它是唯一改变的东西。** 丹麦一间特殊教育教室里的八名神经多样学生在一次[[math-education|数学]]课中使用了一个生成式智能体，记录了应用内事件，并回答了一份十二题的问卷，但没有对照条件，也没有学习测量（[[gorczyca-khalid-generative-ai-agent-special-needs-2026|Gorczyca 与 Khalid，2026]]）。学生保持任务的时间更长，求助也更频繁。值得保留的设计要点是：对一个异质性群体而言，智能体在网络或格式故障下的脆弱性是一项无障碍属性，而不是工程上的小麻烦。
 
-**教导 AI，而不只是从它那里获得帮助。** 在一项小规模的非课堂研究中，十名处于融合型高等教育项目中的智力与发展性障碍（IDD）青年，把一个由 LLM 驱动的机器人当作可教导的伙伴，在它失败时调整指令并利用环境线索（[[jin-neurodivergent-teachers-llm-robot-2026|Jin 等，2026]]）。对转衔与特殊教育项目而言，设计上的含义是去检验那些保全学习者能动性的角色，同时测量该研究没有收集的结果。
+**教导 AI，而不只是从它那里获得帮助。** 在一项小规模的非课堂研究中，十名处于融合型高等教育项目中的智力与发展性障碍（IDD）青年，把一个由 LLM 驱动的[[educational-robotics|机器人]]当作可教导的伙伴，在它失败时调整指令并利用环境线索（[[jin-neurodivergent-teachers-llm-robot-2026|Jin 等，2026]]）。对转衔与特殊教育项目而言，设计上的含义是去检验那些保全[[agency|学习者能动性]]的角色，同时测量该研究没有收集的结果。
 
 ## 常见误解
 

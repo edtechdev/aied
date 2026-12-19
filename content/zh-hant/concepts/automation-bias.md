@@ -1,12 +1,16 @@
 ---
 title: 自動化偏誤
 created: "2026-12-09T04:28:17-05:00"
-updated: "2026-12-12T12:24:23-05:00"
+updated: "2026-12-19T13:30:44-05:00"
 translation_of: "concepts/automation-bias"
-source_updated: "2026-12-11T13:05:00-05:00"
+source_updated: "2026-12-17T20:22:47-05:00"
 translation_note: "此頁面為英文頁面的機器翻譯，尚未經母語者審閱。"
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: translation
+    date: "2026-12-19"
+    agent: hermes-agent
   - model: deepseek/deepseek-v4.1-flash-1017
     role: translation
     date: "2026-12-09"
@@ -20,9 +24,13 @@ confidence: high
 connected_faqs: [reducing-over-reliance, verify-ai-output]
 connected_concepts: [trust-calibration, bias-mitigation, cognitive-offloading, human-in-the-loop-ai, explainable-ai, learning-analytics, recommender-systems-and-learning-paths, automated-assessment, scaffolding, self-efficacy, ai-detection, remote-proctoring, ai-literacy]
 connected_articles: [shi-human-ai-complementarity-safety-2026, hoppe-teachers-diagnostic-skills-ai-formative-assessment-2026, human-in-the-loop-ai-scoring-national-assessment-2026, in-the-loop-educational-ai-learning-sciences-2026, factria-responsible-institutional-analytics-2026, ludia-udl-ai-thought-partner-2026, extended-minds-coupling-flexibility-2026, ground-truth-reliability-aied, polished-artifacts-fragile-engagement-2026, page-cognitive-partnership-cycle-human-ai-2026, eight-mode-ai-engagement-typology-2026, assessing-student-drive-framework-2025, sun-llm-nursing-education-professional-identity-2026, geoscience-field-learning-genai-2026, ahmadfard-interactive-oer-review-2026, alshahrani-health-sciences-ai-use-2026, ai-literacy-legal-translation-2026, morales-cevallos-ai-forensic-science-education-2026, rana-genai-design-thinking-2025, kim-overtrust-ai-literacy-2026, haiml-human-centered-ai-metacognitive-model-2026, muniz-samayoa-genai-erosion-critical-democratic-citizenship-2026, academic-erasure-complexity-ai-writing-2026, llm-fallacy-misattribution, surdilovic-diagnostic-deference-ai-faculty-2026, liu-teachers-detect-ai-factual-errors-2026, automation-bias-human-ai-review-2025]
+connected_podcasts: [the-leaderboard-illusion]
+connected_videos: [ai-tutor-buyers-guide]
 ---
 
 *此頁面為英文頁面的機器翻譯，尚未經母語者審閱。*
+
+> **自動化偏誤** —— 一種人們信任自動化建議勝於自身判斷，且未對照可得證據加以查核的模式。它關乎自動化決策中「人」的那一側，尤其是在有人被期待審查結果的地方。
 
 > **綜述：** 自動化偏誤是一種人的失誤模式，它讓 AI 輔助的決策出錯——即使系統本身是對的。人們會接受一項自動化建議，而同樣的結論若是自己得出，他們原本會質疑它；他們也不再去找那些會推翻它的證據。在教育裡，決定性的判斷早已在好幾個環節上被自動化——分數、就緒度標記、監考判定、基準真值標籤、提示——因此這項偏誤附著在每一個對輸出簽核的人身上。它與其說是一種人格特質，不如說是工作流程的一種屬性：它出現在驗證是可選的地方、出現在輸出流暢的地方，也出現在查核者懷疑必須付出代價的地方。
 
@@ -92,11 +100,11 @@ connected_articles: [shi-human-ai-complementarity-safety-2026, hoppe-teachers-di
 
 對學生而言，這個機制關乎思考的功勞歸給誰。[[polished-artifacts-fragile-engagement-2026|關於打磨成品的一項 CSCL 分析（2026）]]把它的社會認知主軸建立在自動化偏誤上——把比情境所能支持的更高的知識論能力歸給 AI——並搭配第二條主軸：打磨過的外部成品會誘發封閉。[[page-cognitive-partnership-cycle-human-ai-2026|認知夥伴關係循環（2026）]]把自動化偏誤列為四種讓反覆迭代取代思考的失誤模式之一，與[[cognitive-offloading|卸載]]、理解的錯覺及遞迴式錯誤放大並列。[[eight-mode-ai-engagement-typology-2026|互動型態分類（2026）]]則把它視為八種模式之一：問模型文獻怎麼說，是一個「神諭」動作，其典型風險就是接受那個答案。
 
-有兩篇論文主張，抗衡之道是一種傾向，而不是一條規則。[[assessing-student-drive-framework-2025|Drive 架構（2025）]]提出主動的[[agency|人的能動性]]作為認知層面的防護，用以對抗自動化偏誤，以及卸載之後隨之而來的[[deskilling|技能退化]]。[[sun-llm-nursing-education-professional-identity-2026|護理教育回顧（2026）]]以 Benner 的技能習得、認知負荷理論、自動化偏誤與 Wenger 的身分形成，閱讀了涵蓋 47 個國家的 489 項研究，結論是：同一件工具有助或有害，取決於它取代的是與能力無關的工作，還是構成能力本身的工作。
+有兩篇論文主張，抗衡之道是一種傾向，而不是一條規則。[[assessing-student-drive-framework-2025|Drive 架構（2025）]]提出主動的[[agency|人的能動性]]作為認知層面的防護，用以對抗自動化偏誤，以及卸載之後隨之而來的[[deskilling|技能退化]]。[[sun-llm-nursing-education-professional-identity-2026|護理教育回顧（2026）]]以 Benner 的技能習得、[[cognitive-load-theory|認知負荷理論]]、自動化偏誤與 Wenger 的身分形成，閱讀了涵蓋 47 個國家的 489 項研究，結論是：同一件工具有助或有害，取決於它取代的是與能力無關的工作，還是構成能力本身的工作。
 
 ### 當偏誤只被列為風險而未經測量
 
-文獻中有很大一部分把自動化偏誤列進威脅模型，卻沒有加以檢驗；這項區別關係到這個概念能承擔多少分量。[[ahmadfard-interactive-oer-review-2026|互動式 OER 回顧（2026）]]把它列在侵蝕學習者與教師能動性的反覆出現風險之中，是列出而非測量。[[alshahrani-health-sciences-ai-use-2026|健康科學調查（2026）]]把 310 位學生的[[ethics|倫理]]顧慮解讀為一個理由，支持開設明確涵蓋自動化偏誤的[[professional-training|專業訓練]]。[[ai-literacy-legal-translation-2026|法律翻譯研究（2026）]]要求把譯後編輯與驗證當成需要評分的技能來教，並指陳自動化偏誤與品質錯覺這兩股壓力，如何讓誤譯容易被忽略。[[morales-cevallos-ai-forensic-science-education-2026|鑑識科學回顧（2026）]]發現自動化偏誤在其納入的研究中已有記錄，並提議以已報導的失誤為素材設計案例式練習。[[rana-genai-design-thinking-2025|設計思考研究（2025）]]則把它變成一項設計要求：讓[[scaffolding|鷹架]]把人為判斷留在中心，同時對抗卸載與自動化偏誤。
+文獻中有很大一部分把自動化偏誤列進威脅模型，卻沒有加以檢驗；這項區別關係到這個概念能承擔多少分量。[[ahmadfard-interactive-oer-review-2026|互動式 OER 回顧（2026）]]把它列在侵蝕[[learners|學習者]]與教師能動性的反覆出現風險之中，是列出而非測量。[[alshahrani-health-sciences-ai-use-2026|健康科學調查（2026）]]把 310 位學生的[[ethics|倫理]]顧慮解讀為一個理由，支持開設明確涵蓋自動化偏誤的[[professional-training|專業訓練]]。[[ai-literacy-legal-translation-2026|法律翻譯研究（2026）]]要求把譯後編輯與驗證當成需要評分的技能來教，並指陳自動化偏誤與品質錯覺這兩股壓力，如何讓誤譯容易被忽略。[[morales-cevallos-ai-forensic-science-education-2026|鑑識科學回顧（2026）]]發現自動化偏誤在其納入的研究中已有記錄，並提議以已報導的失誤為素材設計案例式練習。[[rana-genai-design-thinking-2025|設計思考研究（2025）]]則把它變成一項設計要求：讓[[scaffolding|鷹架]]把人為判斷留在中心，同時對抗卸載與自動化偏誤。
 
 另一種偏誤不在使用者身上，而在輸出之中。在厄瓜多的艾斯梅拉達斯，90 位教育與社群行動者描述影像工具改變了非裔厄瓜多參與者的膚色、髮質與面部特徵，其中一位稱之為「一種種族歧視，即使它是數位的」——這是沒有任何準確度指標會記錄下來的再現性傷害（[[medranda-morales-ethnoeducation-ai-literacy-ecuador-2026|Medranda Morales 與 García Iturralde，2026]]）。
 
@@ -127,5 +135,5 @@ connected_articles: [shi-human-ai-complementarity-safety-2026, hoppe-teachers-di
 - **「它只在 AI 出錯時才重要。」** 它運作得最乾淨的時候，正是 AI 正確、而人停止查核的時候；野外研究中的那些機制並不需要錯誤的輸出。
 - **「它就等於低信任或高信任。」** 校準是一種狀態；自動化偏誤是校準失準的工作流程所容許的錯誤。信任不足也會產生它自己的失誤——否決好的建議。
 - **「只要有人在迴路中就解決了。」** 迴路的好壞取決於介入機會的好壞，而評分研究尚未測量錨定。
-- **「這是學生的問題。」** 在文獻描述的每一個設計裡，簽核的人是教師、評分者、標註者與行政人員。
+- **「這是學生的問題。」** 在文獻描述的每一個設計裡，簽核的人是教師、評分者、標註者與[[administrator|行政人員]]。
 - **「它是更好的訓練就能移除的人格缺陷。」** 訓練有幫助，但同一個人的行為會因驗證是否廉價、輸出是否流暢、以及表達異議是否要付出代價而不同。

@@ -1,7 +1,7 @@
 ---
 title: 公平性
 created: "2026-05-08T10:44:35-04:00"
-updated: "2026-12-09T17:00:00-05:00"
+updated: "2026-12-19T13:30:44-05:00"
 type: concept
 foundations: [ai-literacy, teacher-role]
 technology: [generative-ai, intelligent-tutoring]
@@ -11,13 +11,17 @@ audience: [learners, instructors]
 level: [higher ed, k 12]
 confidence: high
 connected_faqs: [research-gaps-aied, designing-educational-ai-software, equity-ethics-pedagogical-safety-research, how-ai-impacts-students, ai-guidance-children-under-13, ai-disabled-neurodivergent-learners, ai-bias-fairness-education, ai-inclusive-equitable-teaching]
-connected_podcasts: [compressed-to-the-middle]
-connected_videos: [demystifying-ai-grading]
+connected_podcasts: [compressed-to-the-middle, the-illusion-of-universal-access]
+connected_videos: [demystifying-ai-grading, ai-in-education-equity]
 translation_of: concepts/equity-in-ai-education
-source_updated: "2026-12-08T05:40:00-05:00"
+source_updated: "2026-12-17T20:22:47-05:00"
 translation_note: "本页是英文页面的机器翻译，尚未经母语者审校。"
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: translation
+    date: "2026-12-19"
+    agent: hermes-agent
   - model: deepseek/deepseek-v4.1-flash-1017
     role: translation
     date: "2026-11-29"
@@ -40,7 +44,7 @@ connected_articles: [nakata-cultural-interface-ai-education-2026, abikhair-expla
 
 *本页是英文页面的机器翻译，尚未经母语者审校。*
 
-> **公平性（equity）** —— AI 应当公平服务所有学习者的原则，以及关于获取 AI 教育工具、在其中的代表性、从其获益方面存在系统性差距的研究。公平[[research-methods-aied|研究]]考察获取差距与数字鸿沟、[[ai-technologies|AI 系统]]中的偏见与公平、文化响应性与语言包容性设计、残障学习者的无障碍性，以及 AI 的收益与危害在各群体间的分布。它把技术性的（偏见缓解、公平算法）、结构性的（基础设施、政策）与[[pedagogy|教学性]]的（文化相关的[[teacher-role|教学]]）连接起来。
+> **公平性（equity）** —— AI 应当公平服务所有[[learners|学习者]]的原则，以及关于获取 AI 教育工具、在其中的代表性、从其获益方面存在系统性差距的研究。公平[[research-methods-aied|研究]]考察获取差距与数字鸿沟、[[ai-technologies|AI 系统]]中的偏见与公平、文化响应性与语言包容性设计、残障学习者的无障碍性，以及 AI 的收益与危害在各群体间的分布。它把技术性的（偏见缓解、公平算法）、结构性的（基础设施、政策）与[[pedagogy|教学性]]的（文化相关的[[teacher-role|教学]]）连接起来。
 
 ## 值得思考的问题
 
@@ -56,8 +60,9 @@ connected_articles: [nakata-cultural-interface-ai-education-2026, abikhair-expla
 ## 获取与基础设施公平
 
 - **数字鸿沟：**[[digital-divide|获取不均]]跨越社会经济线、地区与国家地制约着 AI 驱动的学习工具，这是一个基础性障碍。证据记录了[[generative-ai|生成式 AI]]的收益如何不均等地分布于各国与各机构。
-- **工具质量是鸿沟的一部分，而不仅是工具获取：**[[canonigo-teacher-mediation-generative-ai-mathematics-2026|Canonigo（2026）]]把 50 条数学提示各三次提交给同一模型的免费层与高级层，发现免费层在其 150 条回应中有 49 条不准确（**32.7%**），而高级层为 150 条中 18 条（**12%**）（χ2(1) = 17.5, p < 0.001）；两所研究学校中资源不足那所的教师称免费模型"对数学几乎无用"。作者将其解读为一种算法鸿沟，它把[[digital-divide|数字鸿沟]]从设备获取扩展到工具本身的质量，因此一所"有 AI 获取"的学校仍可能把一台实质上更不可靠的导师交到学生手中——作者自己告诫，该比较是探索性的，且提示未经随机化，使差距的大小只是指示性的而非已定的。同一研究还显示差距的走向并非由工具固定：在教师要求学生把 AI 输出与自己的作业比较、并预先提示模型不要给出解法的地方，输出变成了可供批评的工件；而在无中介的课堂里，学生先求教于算法、教师沦为验证者（"我不再是神谕，我是编辑"）。
+- **工具质量是鸿沟的一部分，而不仅是工具获取：**[[canonigo-teacher-mediation-generative-ai-mathematics-2026|Canonigo（2026）]]把 50 条数学提示各三次提交给同一模型的免费层与高级层。研究发现，免费层在其 150 条回应中有 49 条不准确（**32.7%**），而高级层为 150 条中 18 条（**12%**）（χ2(1) = 17.5, p < 0.001）。两所研究学校中资源不足那所的教师称免费模型"对数学几乎无用"。作者将其解读为一种算法鸿沟，它把[[digital-divide|数字鸿沟]]从设备获取扩展到工具本身的质量。因此，一所"有 AI 获取"的学校仍可能把一台实质上更不可靠的导师交到学生手中——作者自己告诫，该比较是探索性的，且提示未经随机化，使差距的大小只是指示性的而非已定的。同一研究还显示差距的走向并非由工具固定。在教师要求学生把 AI 输出与自己的作业比较、并预先提示模型不要给出解法的地方，输出变成了可供批评的工件；而在无中介的课堂里，学生先求教于算法、教师沦为验证者（"我不再是神谕，我是编辑"）。
 - **获取并不够：**[[access-not-enough-ai-tutoring-2026|提供 AI 工具而不解决结构性障碍]]并不能缩小差距——获取必须与技能、支持以及使真实使用成为可能的条件配对。
+- **获取平等不等于融合平等。** [[campos-singleton-ai-diffusion-gaps-k12-2026|Campos 与 Singleton（2026）]]发现，美国 90% 的学校有教师使用 AI，而一项涵盖政策、培训、指导与工具配置的指数，在学校劣势每增加一个标准差的水平上下降 0.07–0.11 个标准差。成绩一侧则指向相反方向：在采购研究中，收益并未随贫困生比例或基线成绩而显著不同（[[campos-teacher-facing-genai-district-achievement-2026|Campos 等人（2026）]]）。
 
 差异化支持并非公平受益的证据：一项对[[math-education|数学]]中 AI 辅导的综述发现，包容性的主张缺乏支持，因为研究很少检验收益是否一致地分布于能力、性别、社会经济、语言、残疾与地理群体之间，从而未能确立这些系统缩小了成绩差距（[[intelligent-tutoring-mathematics-education-review-2026|Ogunsakin 等人（2026）]]）。
 
@@ -87,7 +92,7 @@ connected_articles: [nakata-cultural-interface-ai-education-2026, abikhair-expla
 
 - **生成的图像重复主导的视觉规范，这使批判性使用成为一种能力而非附加项。**Jiang 等人（2026）观察到，生成式 AI 图像生成再现了视觉偏见等主导的多模态规范，并警告忽视这一点的多模态评估有自动化并再生产不平等之虞；他们面向第二语言教师的框架因此要求具备帮助学生察觉、评估与反叙事有偏见模型输出的能力（[[multimodal-assessment-literacy-l2-teachers-genai-2026|Jiang 等人，2026]]）。
 
-- **代表性适用于证据，而不只适用于学习者。** [[bulut-technology-supported-formative-assessment-2026|Bulut（2026）]]论证，技术支持型评估中的公平涵盖支撑某项设计的知识的语境可迁移性，因此一个在资源充足场景中被验证的系统，在别处携带着未经检验的假设。
+- **代表性适用于证据，而不只适用于学习者。** [[bulut-technology-supported-formative-assessment-2026|Bulut（2026）]]论证，技术支持型[[assessment|评估]]中的公平涵盖支撑某项设计的知识的语境可迁移性，因此一个在资源充足场景中被验证的系统，在别处携带着未经检验的假设。
 
 - **良好表现的表模板成为文化资本。**[[watson-generative-ai-meaning-mediating-infrastructure-2026|Watson、Morgner 与 Brezovec（2026）]]表明，生成式 AI 把提示、[[rubrics|评分量规]]与体裁重构为交际上貌似可信的形式，这能让一项贡献更容易被处理，却把学习者引向主流模板，因此包容变得以同化于可识别的体裁为条件。
 
@@ -104,28 +109,28 @@ connected_articles: [nakata-cultural-interface-ai-education-2026, abikhair-expla
 - **在最关乎命运的决策上，选择错误并不均衡。**在 Civan 所梳理的招生研究中，准确率为 87–89% 的分类器对非白人申请者带有 8.9% 的特异度差距与 8.1% 的敏感度差距，对第一代申请者则有 9.7 个百分点的差距。这是总体准确率旁边的不对等错误，而且是在一个录取或拒绝一个人、而非将其标记为需要支持的决策中。第二种机制经由写作本身起作用：Alvero 等人发现，AI 生成的入学申请文书与来自社会经济优势阶层的男性申请者所写的文书相似，因此生成式协助把表达标准化为一种已然享有特权的风格，而这是[[ai-detection|检测]]无法处理的（[[civan-ai-higher-education-admissions-review-2026|Civan，2026]]）。
 
 - **差异化影响：**若无公平透镜而设计，AI 工具可能扩大差距——[[genai-higher-education-systematic-review-2026|系统综述]]与[[ai-scoring-language-bias-physics|评分偏见研究]]显示了收益与危害在学习者群体间的不均分布。收益的合并证据带有同样的边界：[[jing-genai-learning-outcomes-higher-ed-meta-analysis-2026|Jing 等人（2026）]]在 35 项研究上估计本科生的总体中到大的收益（g=0.53, 95% CI [0.48, 0.64]），同时指出高成本工具的不公平获取是这些效应量无法捕捉的风险之一，学业表现与专业技能上显著的 Egger 检验使漏斗图不对称与小研究效应悬而未决。
-- **跨越两个数量级成本的等效学习。**StudentBench 发现 AI 辅导与专家人类辅导在统计上等效，而导师之间的成本差从每百分点学习收益 \$0.005 到 \$1.40，且一个开放模型以 918× 更低的每点成本达到人类收益（\$0.0052 对 \$4.81），使单位学习的成本成为一个获取变量而不仅是质量变量（[[studentbench-ai-human-tutoring-gre-2026|Northcutt 等人（2026）]]）。
+- **跨越两个数量级成本的等效学习。**StudentBench 发现 AI 辅导与专家人类辅导在统计上等效，而导师之间的成本差从每百分点学习收益 \$0.005 到 \$1.40，且一个开放模型以 918× 更低的每点成本达到人类收益（\$0.0052 对 \$4.81）。这使单位学习的成本成为一个获取变量而不仅是质量变量（[[studentbench-ai-human-tutoring-gre-2026|Northcutt 等人（2026）]]）。
 - **偏见放大：**AI 建议与[[ai-feedback-quality|自动反馈]]可能强化（而非挑战）既有的教师与系统性偏见。[[marked-pedagogies-linguistic-bias-writing-feedback|Marked Pedagogies]]表明，LLM 写作反馈工具在反馈按学生的种族、语言、残疾、成绩或动机个性化时，系统性地滑向符合刻板印象的赞扬与被保留的批评——即使在完全相同的作文上——使"[[personalized-learning|个性化]]"成为自动反馈中一个具体的偏见载体。
 - **公平性感知系统：**[[bias-mitigation|偏见缓解]]与[[ground-truth-reliability-aied|真值可靠性]]研究开发检测与纠正 AI 导师、评分器与推荐器中偏见的方法。
 - **公平性正则化器未必泛化到新学习者：**[[student-attention-estimation-fairness-2026|Fragkiadakis 等人（2026）]]在一个预测实时学生注意力的[[multimodal|多模态人工智能]]transformer 上加入了针对性别与年龄的误差差距正则化，发现它缩小了*验证*数据上的人口差距，但这些收益并未一致地迁移到留出被试或重复的被试级切分（正则化模型只在 10 次训练运行中的 4 次缩小了差距）。因此，在单一切分上认证的公平可能在真正的新学习者身上蒸发——教育 AI 需要留被试、重复种子的评估，而非仅聚合指标。
 
 - **差异化分布的下一个机会决策。**逐案看似站得住的偏见仍可能系统性地给学习者排序：[[genai-social-bias-software-engineering-education-2026|Entezami 等人（2026）]]让三个 LLM 在软件工程课上安排 11,200 个团队作业，其中男性比女性至少低 80% 的概率被分到界面设计而非核心开发（GPT-5.2 OR < 0.01），且国籍独立于能力地移动分配。技能并未解决问题——99.2% 的基于技能分配匹配了两种有效团队之一，而性别仍在同等有效的选项间做出选择，因此只有聚合统计才能揭示模式；单人课程意象偏男性与浅肤色（数据库、调试与个人编程提示中超过 95% 为浅肤色），而多人图像相对多样。
 - **学生能动性：**确保 AI 赋能而非取代[[student-experience|学生声音]]与[[agency|学习者自主性]]，尤其对历史上被边缘化的学习者。
-- **心理公平与认知公平：**[[school-ai-education-readiness-gaps-agency-2026|Liang 等人（2026）]]发现，香港中学一年的学校 AI 教学**缩小了心理 AI 准备度差距（信心、[[motivation|动机]]、[[ethics|伦理]]意识），但没有缩小认知差距**——自主发起（"高能动性"）学习者与其同伴之间的客观[[ai-literacy|AI 素养]]差距持续存在，这是一种马太效应模式，课程"抬高了地板，却没有拉平赛场"。仅有课程获取、而没有持续的自主发起[[student-engagement|投入]]，可能培养心理而非完整的认知对等。
-- **自动评分、学业表现与语言。**[[opraise-automated-marking-ai-assessment-2026|对 761 篇真实作文上三个前沿模型的 OpRaise 比较]]发现，AI 与人类的不一致随学生的学业水平与表层语言特征（词汇范围、连接词、句子复杂度）变化，其方式是人类评分所没有的，且准确度在三个队列不同的英国机构间不同——作者把这直接连接到这些机构在《英国平等法》下的义务，理由是某些学生群体可能比其他人受影响更大，并指出在自动评分决定影响学生之处，GDPR 第 22 条下的解释权。由于 AI 评分向分布中部压缩，暴露最多的学生是学业范围顶端与底端的那些。
-- **评估规则能把语言劣势转化为诚信风险。**[[li-genai-assessment-language-equity-2026|Li（2026）]]认为，把生成式 AI 当作单一类别未经授权协助的诚信规则，对把英语作为附加语言的学生施加了更高的合规负担，因为他们对语言支持的合法使用更频繁且迭代，并使怀疑集中于表层流利度变化最大的写作者——这是一个规则设计问题而非行为问题，且带来在薄弱证据上选择性执法的风险。提出的边界以目的与构念为基础而非以工具为基础：语法、标点与句子层面清晰度的编辑、为理解而做的翻译、以及由学生实质性重写的初稿起草，都算作许可的支持，因为它们不添加新想法、新来源，也不实质重排分析，而生成论点或反驳、把学科规则应用于事实、重排分析序列或生成引用则算作替代。由于构念陈述常奖励流利与习语作为推理的代理，EAL 学生在分数中遇到构念无关方差；补救办法是：事前明确许可与禁止的功能、校准[[ai-use-disclosure|披露]]使常规支持的申报成本低于一条文献条目、分阶段提交与来源轨迹而非[[ai-detection|以检测为导向]]的推断，以及对转介与处分的班级级监测。该框架是规范性的且未经检验——Li 未对 EAL 学生的生成式 AI 使用率做任何主张。
+- **心理公平与认知公平：**[[school-ai-education-readiness-gaps-agency-2026|Liang 等人（2026）]]发现，香港中学一年的学校 AI 教学**缩小了心理 AI 准备度差距（信心、[[motivation|动机]]、[[ethics|伦理]]意识），但没有缩小认知差距**。自主发起（"高能动性"）学习者与其同伴之间的客观[[ai-literacy|AI 素养]]差距持续存在，这是一种马太效应模式，课程"抬高了地板，却没有拉平赛场"。仅有课程获取、而没有持续的自主发起[[student-engagement|投入]]，可能培养心理而非完整的认知对等。
+- **自动评分、学业表现与语言。**[[opraise-automated-marking-ai-assessment-2026|对 761 篇真实作文上三个前沿模型的 OpRaise 比较]]发现，AI 与人类的不一致随学生的学业水平与表层语言特征（词汇范围、连接词、句子复杂度）变化，其方式是人类评分所没有的，且准确度在三个队列不同的英国机构间不同。作者把这直接连接到这些机构在《英国平等法》下的义务，理由是某些学生群体可能比其他人受影响更大，并指出在自动评分决定影响学生之处，GDPR 第 22 条下的解释权。由于 AI 评分向分布中部压缩，暴露最多的学生是学业范围顶端与底端的那些。
+- **评估规则能把语言劣势转化为诚信风险。**[[li-genai-assessment-language-equity-2026|Li（2026）]]认为，把生成式 AI 当作单一类别未经授权协助的诚信规则，对把英语作为附加语言的学生施加了更高的合规负担，因为他们对语言支持的合法使用更频繁且迭代，并使怀疑集中于表层流利度变化最大的写作者。这是一个规则设计问题而非行为问题，且带来在薄弱证据上选择性执法的风险。提出的边界以目的与构念为基础而非以工具为基础。语法、标点与句子层面清晰度的编辑、为理解而做的翻译、以及由学生实质性重写的初稿起草，都算作许可的支持，因为它们不添加新想法、新来源，也不实质重排分析。生成论点或反驳、把学科规则应用于事实、重排分析序列或生成引用则算作替代。由于构念陈述常奖励流利与习语作为推理的代理，EAL 学生在分数中遇到构念无关方差。补救办法是：事前明确许可与禁止的功能、校准[[ai-use-disclosure|披露]]使常规支持的申报成本低于一条文献条目、分阶段提交与来源轨迹而非[[ai-detection|以检测为导向]]的推断，以及对转介与处分的班级级监测。该框架是规范性的且未经检验——Li 未对 EAL 学生的生成式 AI 使用率做任何主张。
 - **学生自己准确地判断支持—替代界线，但犹豫。**[[reed-ai-literacy-ethical-judgment-scenarios-2026|Reed 等人（2026）]]向 531 名本科生提出六个伦理情境，发现 57.6% 全部六个分类正确（均值 88.54%）：经核验支持的使用被广泛接受——经教授核验总结笔记（91.7%）、对自写论文做语法改进（84.9%）、AI 生成检索词后独立文献综述（91.1%）——而替代性使用被压倒性地拒绝。不确定性集中于规则必须真正解决的案例上，即无法核验的 AI 生成引用（9.9% "不确定"）与经极少编辑的 AI 生成文本（9.6%），作者把这解读为协助与有意义作者身份之间的界线对学生并不清晰的证据。客观[[ai-literacy|AI 素养]]只能弱预测分类准确性（Spearman's ρ = 0.234），样本以一所中西部公立大学的白人、女性、一年级学生为主，且作者强调正确的判断不等于伦理的行为。
 - **提示特权：**[[prompt-privilege-equitable-ai-access-2026|Jin 等人]]记录了"提示特权"——善于措辞提出请求的用户系统性地获得比表达同一意图而欠技巧的用户更好的 LLM 输出——使[[prompt-engineering|提示]]技能成为一种悄然不均的资源。他们的提示公平转换器（Prompt Equity Transformer）把提示优化移入系统，把公平输出当作一项无障碍属性，而非要求新手做出专家级提示。
 
 - **差距重新打开的地方是能力，而不是获取。** 在 380 名本科生中，家庭数字资本与感知学业收益的关联在很大程度上经由提示工程能力传导，后者与这些收益的相关为 .793（[[li-who-benefits-llms-prompt-engineering-equity-2026|Li 等（2026）]]）。
 
-- **交互管理差距。**[[brunnstrom-ai-interaction-literacy-srl-2026|Brunnström 与 Palmqvist（2026）]]对生成式 AI 作为均衡器得出一个矛盾结论：因为生产性使用要求识别过于抽象的答案、请求简化、并把一次会话围绕小目标来组织，无指导的生成式 AI"可能对已处优势的学生最有益"——那些有强学习习惯与指导 AI 之信心的学生——而学习技能较弱或学业[[self-efficacy|自我效能]]较低的学生会遇到额外的复杂与挫败。该工具不是替代缺失的学业对话伙伴，而是引入了一种新能力，其习得本身制造了差距；作者结论，教授它的责任不能只落在学生身上（[[ai-literacy|AI 素养]]、[[self-regulated-learning|自我调节学习]]）。
+- **交互管理差距。**[[brunnstrom-ai-interaction-literacy-srl-2026|Brunnström 与 Palmqvist（2026）]]对生成式 AI 作为均衡器得出一个矛盾结论。因为生产性使用要求识别过于抽象的答案、请求简化、并把一次会话围绕小目标来组织，无指导的生成式 AI"可能对已处优势的学生最有益"——那些有强学习习惯与指导 AI 之信心的学生——而学习技能较弱或学业[[self-efficacy|自我效能]]较低的学生会遇到额外的复杂与挫败。该工具不是替代缺失的学业对话伙伴，而是引入了一种新能力，其习得本身制造了差距；作者结论，教授它的责任不能只落在学生身上（[[ai-literacy|AI 素养]]、[[self-regulated-learning|自我调节学习]]）。
 
 - **技能差距与资源差距不是同一个问题。**[[kumar-genai-computing-education-systematic-review-2026|Kumar、Wongsirichot 与 Nanthaamornphong（2026）]]把他们[[meta-analysis-systematic-review|对 72 项计算教育研究的系统综述]]发现文献倾向于混同的两种机制分开。**技能差距**在单个教室内运作：[[prior-knowledge|先前知识]]较强的学生把 AI 协助转化为持久技能，而挣扎的学生把它当作移除[[desirable-difficulties|生产性挣扎]]的拐杖，到学期末扩大能力分布——以与已证明能力挂钩的分级获取来应对。**资源差距**跨机构与国家语境运作：可靠的网络与付费 API 订阅支撑更有能力的工具使用，而无此条件的学生则不然——以机构对共享工具获取的投资和不假设普遍可用性的政策来应对。公平性是该综述三个框架要求中最薄的一项（六项研究），作者把这种稀薄本身解读为发现：缺少以公平为中心的干预研究，本身就是公平性问题（[[assessment-validity|评估效度]]、[[scaffolding|脚手架]]）。
 
-- **证据最充分的方法是最不可规模化的那些。**在一个有 73 名计算教育者的工作坊中，口头与互动评估被报告为个体理解之最强可得的证据，也是最不可规模化的补救——在一个同时有四百多名学生和少数助教的房间里被提出——因此与已核验学习联系最清晰的策略，位于教着最少学生的机构中，这是机构之间而非班级之内的公平差距（[[computing-assessment-genai-workshop-report-2026|Akbar 等人，2026]]）。
+- **证据最充分的方法是最不可规模化的那些。**在一个有 73 名计算教育者的工作坊中，口头与互动评估被报告为个体理解之最强可得的证据，也是最不可规模化的补救——在一个同时有四百多名学生和少数助教的房间里被提出。因此与已核验学习联系最清晰的策略，位于教着最少学生的机构中，这是机构之间而非班级之内的公平差距（[[computing-assessment-genai-workshop-report-2026|Akbar 等人，2026]]）。
 
-- **辅导质量随学习者人口统计而变。**EduFair-Bench 把固定的[[simulating-students|LLM 学生]]与每个导师配对，横跨性别、移民背景、第一语言与社会经济地位九个人口层级，并对五个回合级教学指标评分。在[[intelligent-tutoring|LLM 辅导]]中，最大的偏离出现在明确的人口条件下——数学中步骤支架的相关高达 |r| = 0.144，纠正语气在[[chemistry-education|化学]]中每个模型都超过 0.10（0.102-0.168），在[[physics-education|物理]]中为（0.129-0.294）——且在 15 个模型×领域单元中的 11 个，答错条件得分高于答对条件，表明语气追踪的是学生的人口标签而非其推理质量。教学特定的[[reinforcement-learning|强化学习]]重新分配了这些差距，而非消除了它们。（[[edufair-bench-pedagogical-fairness-llm-tutors-2026|Zhao et al. (2026)]]）
+- **辅导质量随学习者人口统计而变。**EduFair-Bench 把固定的[[simulating-students|LLM 学生]]与每个导师配对，横跨性别、移民背景、第一语言与社会经济地位九个人口层级，并对五个回合级教学指标评分。在[[intelligent-tutoring|LLM 辅导]]中，最大的偏离出现在明确的人口条件下——数学中步骤支架的相关高达 |r| = 0.144，纠正语气在[[chemistry-education|化学]]中每个模型都超过 0.10（0.102-0.168），在[[physics-education|物理]]中为（0.129-0.294）。在 15 个模型×领域单元中的 11 个，答错条件得分高于答对条件，表明语气追踪的是学生的人口标签而非其推理质量。教学特定的[[reinforcement-learning|强化学习]]重新分配了这些差距，而非消除了它们。（[[edufair-bench-pedagogical-fairness-llm-tutors-2026|Zhao et al. (2026)]]）
 
 - **隐含的人口信号是比明示属性更不可控的偏见渠道。**[[demographic-signals-llm-student-assessment-2026|Rooein、Benedetto 与 Hovy（2026）]]固定每个任务的输入，只在六个指令调优[[llm|LLM]]与三个教育任务上改变人口语境，产生 192,480 次推断调用，并把*明示*信号（陈述的学生属性）与*隐含*信号（由十次提示的[[conversational-ai|对话]]历史携带的）分开。在[[automated-essay-scoring|自动作文评分]]中，多数模型在明示条件下相对稳定，而隐含条件抬高了分数——Llama-70B 比自身默认高出 1.57 分（p < 0.001）。在元语言问答中，隐含条件反向漂移：较低[[education-levels|教育水平]]的回应得到较少正面情感，在 0-4 量表上最低与较高教育水平间平均差 0.3，而项内标准差为 0.07。公平性困难是结构性的——线索不是政策能禁止的明示属性、也不是审计能检查的提示字段，而是交互本身的性质。
 
@@ -139,6 +144,8 @@ connected_articles: [nakata-cultural-interface-ai-education-2026, abikhair-expla
 - **检测在多语言写作者身上最容易误伤。**由于检测器依据文本可预测性而非来源进行分类，它们标记的低困惑度与公式化密度同样也是附加语言[[writing-education|写作]]的特征；已有研究发现 GPT 检测器把非母语英语使用者写的大量真实 TOEFL 作文误判，这是一种差异性影响风险，先于它是一种技术风险（[[angelier-ai-detection-pitfalls-inclusive-assessment-2026|Angelier（2026）]]）。
 - **其机制是语言润色，而非作者身份。**编辑一份非母语作者的手稿使检测器的判定双向移动：MAGE 把文本标记为 AI 的可能性降低 10.7 个百分点，LastDE+ 则升高 5.8 个百分点，且这一移动随编辑修改幅度增大而增大（[[park-style-confound-ai-detection-non-native-writing-2026|Park、Jeong 与 Kim（2026）]]）。由于作者身份未变，这些工具读到的是润色，而非机器介入。
 - **识别，而不只是获取：AI 的文化扁平作为一项公平发现：** 在一项对五名有色人种中学学徒的为期 9 个月的叙事探究中，[[gyekye-selves-apprenticeship-2026|Gyekye（2026）]]发现学生把公平等同于*可见偏见的缺席*——一种"文化扁平"，即身份特定的经验与文化标记在 AI 回应中得不到表征——并通过拒绝（不把使用作为制度对齐）与协商（使 AI 产出在制度上可读）来建构能动性。该研究的"识别带宽"概念命名了学习者在 AI 产出中看见自己的空间，而"制度 AI 素养"则是在制度期望内驾驭 AI 的能力。这是一项五名单项目质性研究；其公平贡献在于表明"作为公平的中立"本身就可以是排除机制。
+
+- **情感推断可以安装一种主导表达规范，并把它当作中立。** Tettegah（2026）主张情感是一种共享的基底，但其表达受文化中介，因此训练来读取一种文化的面部、声音与手势的系统，可能把另一种表达风格当作噪音或偏差（[[tettegah-lived-affective-ethical-ai-2026|Tettegah，2026]]）。公平性的伤害不仅在于内容缺失；它还在情感通道内部建构了误认。
 - **谁从一个 AI 导师中受益——探索性的田野证据：** 在一次全区铺开的教师中介 AI 数学平台中，[[alam-goblins-math-platform-2026|Goblins（Alam 等 2026）]]发现，有 IEP 的学生（+0.122 SD）、英语学习者（+0.191 SD）与西班牙裔学生（+0.084 SD）的成绩关联大于对照组，这与其多模态输入和七语言语音支持降低参与障碍相一致。作者明确指出，这些探索性的、功效不足的亚组无法确立无障碍特性造成了这一差异——它是一个早期的、生成假设的信号，而非一项公平发现。
 - **文化：**[[culturally-relevant-pedagogy|文化相关教学法]]与[[culturally-aware-aied-community-learning|以社区为中心的 AIED]]呼吁 AI 反映学习者的文化语境，而非强加主导规范。
 - **残障与神经多样性：**[[accessibility|无障碍学习]]、[[universal-design-for-learning|通用设计]]、[[neurodiversity|神经多样性]]与[[special-education|特殊教育]]研究考察 AI 如何支持或排斥残障学习者——[[neurodivergent-computing-students|神经多样性的计算学生]]、[[dyslexlens-dyslexic-learners-ai|阅读障碍学习者]]与[[inclusive-learning|无障碍教育材料]]是例证。
@@ -146,19 +153,22 @@ connected_articles: [nakata-cultural-interface-ai-education-2026, abikhair-expla
 
 [[nakata-cultural-interface-ai-education-2026|Nakata 与 Biggs（2026）]]把排斥定位在架构，而不是内容。他们的论点是：近四十年澳大利亚原住民教育政策针对的是缺失的文化内容或意识，却留下了一套为标准化而建的教育架构，它无法识别在原住民与西方知识体系之间的文化界面处发展起来的专长。他们的提议用 AI 来绘制、认证并延展原住民巡护员（Indigenous Rangers）已经在土地与海洋管理中展示的能力——这是对"什么算作成就"的重构，而不是给课程做加法。这是一篇立场论文：作者提出的是一个设计论证，没有任何实施数据。
 
+- **一项实地审计测量了多语言缺口。** 在 137 篇教育 NLP 论文中，多语言公平指数平均为 0.126，而南亚语言在每一篇论文中都得到 0.0 分；同一项审计发现效度缺口为 0.927，部署就绪度为 0.126。因此语言覆盖是一项可测量的设计与评估缺口，而不仅是一种愿景（[[zahid-quantitative-gap-audit-nlp-education-2026|Zahid 等人（2026）]]）。
+
 ## 特殊群体与全球公平
 
-- **特殊群体：**[[special-education|特殊教育]]、[[neurodivergent-computing-students|神经多样性学习者]]、[[dyslexlens-dyslexic-learners-ai|阅读障碍学习者]]与[[inclusive-learning|残障学习者]]代表其需求常被 AI 系统设计忽视的群体。
+- **AI 教育的公共优先事项因国家收入而异。** 在 Handa 等人（2026）对 180 个国家近五十万人的调查中，教育与学习是非洲、南亚、拉丁美洲、中东、中亚与东欧受访者最希望 AI 改变的领域。高收入国家更常要求更安全的 AI，低收入国家则要求更便宜、更易获取的 AI（[[handa-half-million-people-want-ai-2026|Handa 等人（2026）]]）。这是需求侧的证据：在低收入环境中，界定公平 AI 含义的不仅是设计，还有获取。
+- **特殊群体：**[[special-education|特殊教育]]、[[neurodivergent-computing-students|神经多样性学习者]]、[[dyslexlens-dyslexic-learners-ai|阅读障碍学习者]]与[[special-education|残障学习者]]代表其需求常被 AI 系统设计忽视的群体。
 - **全球南方视角：**[[suacode-african-students-motivations|非洲学生动机]]、[[connected-ai-lesson-planning-vietnam|越南 AI 课程规划]]与[[pre-service-science-teachers-ai-perceptions-2026|加纳教师接受度]]提供了西方中心 AIED 研究中常缺席的全球南方视角。在机构层面，[[adeniranye-ai-integration-nigerian-higher-education-2026|Adeniranye 等人（2026）]]表明，45 所尼日利亚大学的 AI 整合由机构年龄与地理而非治理类型驱动，强化的网络联系让连接良好的机构复合优势——证明公平差距是结构性再生产的，而非仅经由个体获取。
 - **全球能力：**证据记录了生成式 AI 收益如何不均等地分布于各国与机构，[[ai-lifelong-learning-policy|AI 与终身学习政策]]应对结构性的社会经济梯度。
 - 一项对 72 项高等教育评估研究的 PRISMA 综述发现，证据基础在地理上集中：澳大利亚与英国合计贡献了 72 项中的 31 项，且未识别出来自南美的研究（[[higher-ed-assessments-genai-systematic-review|Crompton 与 Burke（2026）]]）。
 - **残障与全球南方的交叉：**[[khlaif-assistive-genai-visually-impaired-2026|Khlaif 等人（2026）]]——一项在三所巴勒斯坦大学对 21 名视障本科生的[[qualitative-research|质性]]个案研究——表明生成式 AI 弥合数字、地理与社会经济鸿沟，同时把[[technology-acceptance-model|技术接受模型]]扩展到残障语境，其中[[usability-research|可用性]]、可负担性与无障碍性相互强化。
-- **计算中的性别公平：**面向公平的[[generative-ai|生成式 AI]]用途仍探索不足。[[all-girls-genai-makerspace-gender-equity-2026|欧洲一项全女生生成式 AI 创客空间倡议]]把两个生成式 AI 工具与女性主义教学法结合，应对女生在计算中代表性的持续性别不平等，从业者采取具体步骤支持女生的参与与投入——这是面向公平的生成式 AI 设计的一个例证。刻意性别的 AI 也能充当*干预本身*：[[ada-female-coded-chatbot-gender-stereotypes-2026|Rücker 与 Becker-Genschow（2026）]]表明，一个以女性编码、以 Ada Lovelace 人物为原型的[[discipline-specific-aied|学科特定]]数学[[conversational-ai|聊天机器人]]（既作榜样又作[[intelligent-tutoring|学习助手]]），在九年级学生中显著减少了对数学能力与[[math-education|数学]]作为男性领域的性别刻板信念——在*两种*性别中都是，且技术接受度高且性别中立。这把代表性重新框定为一种设计杠杆，而不只是待审计的偏见：系统设计的 AI 人格可以对抗而非仅仅避免再生产[[gender-bias-transfer-llm-writing|性别偏见]]。
+- **计算中的性别公平：**面向公平的[[generative-ai|生成式 AI]]用途仍探索不足。[[all-girls-genai-makerspace-gender-equity-2026|欧洲一项全女生生成式 AI 创客空间倡议]]把两个生成式 AI 工具与女性主义教学法结合，应对女生在计算中代表性的持续性别不平等，从业者采取具体步骤支持女生的参与与投入——这是面向公平的生成式 AI 设计的一个例证。刻意性别的 AI 也能充当*干预本身*。[[ada-female-coded-chatbot-gender-stereotypes-2026|Rücker 与 Becker-Genschow（2026）]]表明，一个以女性编码、以 Ada Lovelace 人物为原型的[[discipline-specific-aied|学科特定]]数学[[conversational-ai|聊天机器人]]（既作榜样又作[[intelligent-tutoring|学习助手]]），在九年级学生中显著减少了对数学能力与[[math-education|数学]]作为男性领域的性别刻板信念——在*两种*性别中都是，且技术接受度高且性别中立。这把代表性重新框定为一种设计杠杆，而不只是待审计的偏见：系统设计的 AI 人格可以对抗而非仅仅避免再生产[[gender-bias-transfer-llm-writing|性别偏见]]。
 
 - **农村与偏远地区学校教育：**距离、连通性与教师供给构成一种独特的公平情境，且跨越国界；参见[[rural-education|农村教育]]。
 - **移除受保护属性是一种权衡，而非修复。**[[abikhair-explainable-ai-educational-inequality-2026|Abikhair 与 Huang（2026）]]去掉了性别、居住地与财富五分位变量以避免目标泄漏与模型偏见，随后发现剩余的预测因子是区域性与时间性的，而非人口性的，因此模型预测的差距只是排除之后幸存的那部分。
 
-## 对教育中 AI 的意涵
+## 实践指引
 
 - **公平是设计，而非事后补救：**[[bias-mitigation|偏见缓解]]与公平性感知算法必须内建于 AI 导师、评分器与推荐器，并与准确度一同接受公平性评估。
 - **基础设施就是公平：**应对[[digital-divide|数字鸿沟]]与代表性不足语言的基础设施，是公平 AI 的前提，而非次要关注。
@@ -168,7 +178,7 @@ connected_articles: [nakata-cultural-interface-ai-education-2026, abikhair-expla
 - **触及正规教育遗漏的受众：**[[ai-literacies-young-adults-2025|面向公共服务媒体的 AI 素养框架]]认为，除非另行设计，供给会持续只到达已处优势者，把在数字或其他方面被边缘化的年轻人命名为经由正规教育机会最少者，并提出有针对性的伙伴关系加上全国触达的供给——而非普遍发布——作为补救。
 - **政策与治理：**机构 AI 政策（[[educational-policy-ai|教育人工智能政策]]、[[governance|AI 治理]]）必须把公平嵌入为指导原则。
 
-公平还有一个环境与计算维度：对计算密集型模型的不平等获取可能扩大学生之间以及资源丰富与资源不足机构之间的差距，而部署大模型的巨大能耗与碳足迹与高等教育的可持续性目标相冲突（[[large-language-models-teaching-learning-higher-ed|Li 等人（2026）]]）。
+公平还有一个环境与计算维度：对计算密集型模型的不平等获取可能扩大学生之间以及资源丰富与资源不足机构之间的差距，而部署大模型的巨大能耗与碳足迹与高等教育的[[sustainability|可持续性]]目标相冲突（[[large-language-models-teaching-learning-higher-ed|Li 等人（2026）]]）。
 
 ## 常见误解
 

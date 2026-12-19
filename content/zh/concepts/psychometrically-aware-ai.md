@@ -1,16 +1,20 @@
 ---
 title: 具备心理测量意识的 AI
 created: "2026-07-28T16:52:03-04:00"
-updated: "2026-12-09T17:00:00-05:00"
+updated: "2026-12-19T13:30:44-05:00"
 type: concept
 technology: [llm]
 assessment: [assessment-validity, automated-assessment, educational-measurement, item-response-theory]
 confidence: medium
 translation_of: concepts/psychometrically-aware-ai
-source_updated: "2026-12-04T10:35:49-05:00"
+source_updated: "2026-12-15T17:05:00-05:00"
 translation_note: "本页是英文页面的机器翻译，尚未经母语者审校。"
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: translation
+    date: "2026-12-19"
+    agent: hermes-agent
   - model: deepseek/deepseek-v4.1-flash-1017
     role: translation
     date: "2026-11-29"
@@ -48,7 +52,7 @@ connected_articles: [genai-reliance-scale-problem-solving-2026, human-in-the-loo
 
 - **校准与置信度：**[[automated-assessment|具备置信度意识的评估]]和 [[llm-psychometric-calibration-cdp|LLM 心理测量校准]]确保 AI 报告有意义、具有不确定性意识的分数，而非过度自信的点估计。
 - **模型置信度不够用。**在 SciEntsBank 上，语言化、潜在和基于一致性的置信度，都未能把正确的简答与错误的分开；最好的校准来自加入数据集衍生的偶然不确定性——嵌入回答的簇内熵——通过随机森林加 Platt 缩放实现，从而支持选择性自动评分和[[human-in-the-loop-ai|人工复核]]（[[cong-confidence-asag-2026|Cong et al.（2026）]]）。
-- **置信度标记的是分诊复核，而非接受。**在高利害手写物理评分中，AI 置信度标记在高置信度部分上对应远更低的分数误差，但仍有若干被标记为高置信度、未被标记的部分与官方评分不一致，因此这些标记对排定阅卷人复核的优先级有用，而非授权自动接受（[[ai-grading-handwritten-physics-2026|Pathak et al.（2026）]]）。
+- **置信度标记的是分诊复核，而非接受。**在高利害手写[[physics-education|物理]]评分中，AI 置信度标记在高置信度部分上对应远更低的分数误差，但仍有若干被标记为高置信度、未被标记的部分与官方评分不一致，因此这些标记对排定阅卷人复核的优先级有用，而非授权自动接受（[[ai-grading-handwritten-physics-2026|Pathak et al.（2026）]]）。
 - **难度预测：**[[llm-item-difficulty-prediction|题目难度预测]]显示，基于 LLM 的估计必须对照心理测量模型加以验证（见[[item-response-theory|项目反应理论]]）。[[razavi-powers-item-difficulty-llm-2026|Razavi 与 Powers（2026）]]提供了一个大规模演示：在 5,170 道按 Rasch IRT 模型校准的 K-5 数学与阅读题上，GPT-4o 的零样本难度评级与真实难度呈中到强的相关（r = 0.83 数学，r = 0.81 阅读），但在各年级之间不均，而基于特征的方法（把 LLM 提取的特征输入树模型）达到高达 r = 0.87 的相关。该研究可解释的[[explainable-ai|特征重要性]]（年级和词数为首要预测因子）及其务实的七步工作流，展示了具备心理测量意识的 AI 如何被落地——而其低年级区间受限的发现和可推广性告诫，凸显了必须把 LLM 估计对照已拟合的心理测量参数来验证。
 - **恢复出一条曲线不等于恢复出每一个参数。**一个被微调为[[simulating-students|模拟作答者]]的[[multimodal|多模态]]模型，对留出题的难度估计为 r = 0.85，猜猜参数恢复为 0.48，但区分度只有 0.31 的弱水平——因此一个方法恢复了哪个参数，本身就是发现（[[multimodal-item-parameter-estimation-2026|Ormerod & Kim，2026]]。
 - **测量效度：**该概念连接到[[assessment-validity|评估效度]]和[[educational-measurement|教育测量]]，这两个框架定义了何为有效、可信的 AI 评估。
@@ -56,11 +60,25 @@ connected_articles: [genai-reliance-scale-problem-solving-2026, human-in-the-loo
 - **一个标签可以测量得比它名字所暗示的更多，或更少。**把 12 个 [[ai-literacy|AI 素养]]工具的 55 个构念和 272 个题项嵌入后，浮现出 jangle 对（同一标签、不同测量）和 jingle 对（不同标签、措辞近乎相同），信度恢复为 r = 0.49，这是一项采集前的检验，看构念区分能否存活到题项措辞（[[ai-literacy-measurement-conceptual-landscape-llm-2026|He et al.（2026）]]）。
 - **一个拒绝结果锚定的依赖量表。**四个因子——反思性使用、谨慎使用、无思使用与协作性使用——从 800 份作答中出现，并在一项形态不同的任务上保持稳定（CFI = .91），它按每个任务时刻测量行为，而不是把行为贴上好或坏的标签（[[genai-reliance-scale-problem-solving-2026|Hou et al.（2025）]]）。
 - **潜在能力流水线与标准设定：**[[human-in-the-loop-ai-scoring-national-assessment-2026|Curi et al.（2026）]]为国家考试中具备心理测量意识的评分提供了一个具体模板：[[rubrics|量规]]各题得分从不直接相加，而是输入一个[[item-response-theory|IRT]]模型，其潜在能力估计用 Bookmark 标准设定方法切分为"达标 / 接近达标 / 不足"，且通过要求至少两节"达标"、其余一节至少"接近达标"。作者把该流水线以自动化形式复现（下切线为至少正确回答 7 道评分表题的概率 67%，上切线为至少 10 道），使 AI 与人工题项得分可以对照同一套判定标准比较，而非仅凭原始一致性。
-- **一个模型可以看起来已校准，却主要只在预测一个标签。**让 GPT-4o 与 Gemini 2.0 Flash 从 153 名[[undergraduate-education|本科生]]的对话推断学习风格维度，产生了中等准确率，而按类别的召回率显示那其实是主导标签预测：Intuitive 与 Global 学习者被识别不足，少样本[[prompt-engineering|提示]]有时反而放大了偏差而非消除它（[[learning-style-inference-bias-student-ai-dialogues-2026|Zamanifard、Goudarzi 与 Robb（2026）]]）。
+- **一个模型可以看起来已校准，却主要只在预测一个标签。**让 GPT-4o 与 Gemini 2.0 Flash 从 153 名[[undergraduate-education|本科生]]的对话推断学习风格维度，产生了中等准确率，而按类别的召回率显示那其实是主导标签预测：Intuitive 与 Global [[learners|学习者]]被识别不足，少样本[[prompt-engineering|提示]]有时反而放大了偏差而非消除它（[[learning-style-inference-bias-student-ai-dialogues-2026|Zamanifard、Goudarzi 与 Robb（2026）]]）。
 
 ## 关联
 
 具备心理测量意识的 AI 位于[[educational-measurement|教育测量]]、[[assessment-validity|评估效度]]、[[item-response-theory|项目反应理论]]与[[automated-assessment|Confidence Aware AI Assessment]]的交叉点上。它对[[ai-ed-evaluation|人工智能教育评价]]（AI 评估是否可信）至关重要，并连接到基于[[llm|大语言模型（LLM）]]的[[automated-assessment|自动化评估]]和[[automated-assessment|Automated Grading]]。它对效度的强调也论及[[ai-education|AIED]]研究的[[limitations-in-aied-research|测量局限]]。
+
+## 实践意涵
+
+管理者可以在 AI 评分器取代人工评分之前，向供应商索取构念层面的证据，因为在同一工具上分数匹配并不能证明模型测量的是该工具所要测量的东西。
+
+评价设计者可以把置信度标记导向考官队列，而不是用它们来放行成绩，因为未被标记的高置信度部分仍与官方分数不一致。
+
+评价设计者可以在把预测难度用于组卷之前，用自己的总体校准其与拟合项目参数的对应关系，因为 LLM 的准确性因年级段而异。
+
+教学设计者可以在分类器用于学生数据之前，与总体准确率一并报告平衡的每类指标，因为聚合准确率掩盖了学习风格模型中的主导标签模式。
+
+项目负责人可以采用项目反应与标准设定流程作为比较人工与自动项目评分的共同框架，因为它为两者给出相同的决策标准，而不是原始一致率。
+
+教师发展者可以运行一项收集前检查，把每个构念标签与它的项目措辞配对，因为该领域综述发现相同标签测量着不同的东西，而不同标签却有着几乎相同的项目。
 
 ## 常见误解
 

@@ -1,7 +1,7 @@
 ---
 title: 变革管理
 created: "2026-08-29T12:55:12-04:00"
-updated: "2026-12-09T17:00:00-05:00"
+updated: "2026-12-19T13:30:44-05:00"
 type: concept
 foundations: [ai-education]
 connected_faqs: [institutional-ai-policy, faculty-development-ai]
@@ -10,10 +10,14 @@ confidence: medium
 institutions: [change-management]
 connected_resources: [campus-ai-framework, institutional-ai-readiness-pack]
 translation_of: concepts/change-management
-source_updated: "2026-11-30T08:20:44-05:00"
+source_updated: "2026-12-15T07:57:47-05:00"
 translation_note: "本页是英文页面的机器翻译，尚未经母语者审校。"
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: translation
+    date: "2026-12-19"
+    agent: hermes-agent
   - model: deepseek/deepseek-v4.1-flash-1017
     role: translation
     date: "2026-11-29"
@@ -47,7 +51,7 @@ connected_articles: [ding-genai-colleague-teacher-depletion-2026, mata-sustainin
 
 实证文献一致地表明，有效的 AI 变革管理是一项社会技术工程，而非仅仅是技术工程。[[institutional-change-framework-ai|机构变革框架]]把经典变革模型适配到生成式 AI，主张机构"不能等待最佳实践，但不能负责任地扩张没有依据的创新"，呼吁谦逊的本地探究、围绕教学取向而非昙花一现的工具来组织改革，并把学生作为改革的伙伴纳入进来。这一框架与 [[leveraging-complex-systems-leading-for-transformative-change|复杂系统领导力]]论点共鸣：教育是一个复杂适应系统，领导者必须判断何时强化行政稳定性、何时开辟"适应空间"——通过可信的社会网络（复杂传染）扩散像 AI 这样的高风险创新，而非线性知识流。
 
-变革的一个反复出现的障碍是自上而下的政策意图与课堂现实之间的差距。[[genai-policies-higher-ed-computing|比较政策分析]]发现，尽管 63% 的美国 R1 大学政策鼓励使用 GenAI，一半的计算机课程大纲却完全禁止它，把教师留给不一致的本地规则。类似地，[[ai-uk-higher-education-policy-2026|英国高等教育政策评审]]记录了研究密集型与教学主导型机构之间的分歧，国家指导因缺乏具体性和执行力而受到批评；而 [[institutional-governance-ai-universities|机构治理分析]]显示，校级政策强调数据安全与风险缓解，而 [[k-12|学校]]层面的政策（如果存在的话）聚焦教学法——这是一种结构性错位，未达认证对 [[curriculum-design|课程]]、政策、评估和基础设施统一整合的期望。
+变革的一个反复出现的障碍是自上而下的政策意图与课堂现实之间的差距。[[genai-policies-higher-ed-computing|比较政策分析]]发现，尽管 63% 的美国 R1 大学政策鼓励使用 GenAI，一半的计算机课程大纲却完全禁止它，这使教师只能在不一致的本地规则下即兴发挥。类似地，[[ai-uk-higher-education-policy-2026|英国高等教育政策评审]]记录了研究密集型与教学主导型机构之间的分歧，国家指导因缺乏具体性和执行力而受到批评。[[institutional-governance-ai-universities|机构治理分析]]显示，校级政策强调数据安全与风险缓解，而 [[k-12|学校]]层面的政策（如果存在的话）聚焦教学法。这种结构性错位未达认证对 [[curriculum-design|课程]]、政策、评估和基础设施统一整合的期望。
 
 一篇针对一项护理研究的公开回应把分析单位说清楚了：[[shankar-institutional-ecosystems-ai-nursing-2026|Shankar（2026）]] 论证，像 [[tpack|技术教学内容知识（TPACK）]] 这样的框架捕捉的是个体教育者，却把机构留在了模型之外。用实施科学的视角来读，采用同时取决于四个层面：干预本身、内部组织环境、外部政策环境，以及参与其中的个人。具体的提议是把实施研究整合框架（Consolidated Framework for Implementation Research）操作化为一份准备度清单，在采用任何工具之前覆盖领导层参与、可用基础设施与教师能力——这就把问题从"谁需要培训"移到了"组织是否准备好部署"。
 
@@ -61,24 +65,24 @@ connected_articles: [ding-genai-colleague-teacher-depletion-2026, mata-sustainin
 
 **机构转型案例研究**展示这些杠杆在实践中如何展开。[[ai-digital-transformation-liberal-arts-lingnan-2026|Qin (2026)]] 分析了岭南大学在四个维度上的战略变革——通过 AI 进行教学升级、优先发展不可替代的人类胜任力、课程更新、伦理/文化价值的保留——说明一所历史悠久的老牌机构如何能在不放弃自身身份的情况下管理 [[generative-ai|GenAI]]驱动的变革。它把这种转型框定为智识性的而非技术中心论的，为机构领导者提供了一个分阶段模型，在推行 AI 素养的同时保全人文使命。
 
-**学校系统实施证据**把问题从采用哪个产品转向它如何被使用。[[instruction-partners-ai-in-action-learning-tour-2026|Instruction Partners]]的实地工作——7 个州 16 个学校系统中的 32 间教室——发现同一个产品落地得好或坏，取决于教师如何框定目的、如何查看仪表盘、如何根据它的报告行动；在缺少常规和明确的"范围与序列"位置之处，十分钟的活动被拉长成一整节课。在采用过程中指定了教师行动的产品，被使用得更接近其预期方式，且教师需要持续的辅导而非一次性铺开；在领导者熟悉一个产品的地方，教师更频繁地采取预期行动。
+**学校系统实施证据**把问题从采用哪个产品转向它如何被使用。[[instruction-partners-ai-in-action-learning-tour-2026|Instruction Partners]]的实地工作——7 个州 16 个学校系统中的 32 间教室——发现同一个产品落地得好或坏，取决于教师如何框定目的、如何查看仪表盘、如何根据它的报告行动。在缺少常规和明确的"范围与序列"位置之处，十分钟的活动被拉长成一整节课。在采用过程中指定了教师行动的产品，被使用得更接近其预期方式，且教师需要持续的辅导而非一次性铺开；在领导者熟悉一个产品的地方，教师更频繁地采取预期行动。
 **可持续性是组织的属性，而非工具的。** 对加州州立大学北岭分校一个非生成式 AI 短信[[conversational-ai|聊天机器人]]的四年随机评估，把持久性追溯到一处行政归属（本科生学习办公室与注册主任办公室的联合监督）、一位为统一口吻撰写每轮活动的传播专员，以及消息组合中足以吸收 COVID-19 冲击的灵活性——而为定向外展进行的跨办公室数据共享，其负担之重使定向活动在年度总量中的占比从 36% 跌到 6%（[[mata-sustaining-ai-enabled-student-support-2026|Mata, Russell & Page 2026]]，一篇工作论文，其实施发现基于系统观察与管理者讨论而非试验）。其投入结果强化了同一教训：四年间年度选择退出率从未超过 4%，作者将其读作由机构如何调整实施所维持的接受度，而非技术本身。
 
-**评估改革**是变革管理的主战场。[[ai-assessment-scale-reform|AI 评估量表研究]]显示，框架实施受部门不一致、工作负荷压力和不确定性阻碍，工作人员把这一过程描述为"有点混乱和疯狂"。[[ethical-ai-higher-ed-game-theory|协调博弈模型]]对"仅靠政策声明为何失败"给出了正式解释：学生的 AI 使用是一个集体规范形成过程，对反思性评估激励做小而校准精准的调整，可以触发整个群体快速转向负责任的使用，而薄弱或错位的激励会让机会主义行为存续。这支持以教学法为主导的治理，而非监控。[[ai-adaptation-gap-higher-education-2026|AI 适应差距调查]]增加了一个 [[stakeholders|利益相关者]]维度：学生报告的 AI 使用强度和感知有用性高于教师和行政人员，而后者报告更强的 [[academic-integrity|学术诚信]]担忧——且感知有用性驱动 [[trust|信任]]（β = 0.402）的强度超过机构政策清晰度（β = 0.223）。
+**评估改革**是变革管理的主战场。[[ai-assessment-scale-reform|AI 评估量表研究]]显示，框架实施受部门不一致、工作负荷压力和不确定性阻碍，工作人员把这一过程描述为"有点混乱和疯狂"。[[ethical-ai-higher-ed-game-theory|协调博弈模型]]对"仅靠政策声明为何失败"给出了正式解释。学生的 AI 使用是一个集体规范形成过程，对反思性评估激励做小而校准精准的调整，可以触发整个群体快速转向负责任的使用，而薄弱或错位的激励会让机会主义行为存续。这支持以教学法为主导的治理，而非监控。[[ai-adaptation-gap-higher-education-2026|AI 适应差距调查]]增加了一个 [[stakeholders|利益相关者]]维度：学生报告的 AI 使用强度和感知有用性高于教师和行政人员，而后者报告更强的 [[academic-integrity|学术诚信]]担忧——且感知有用性驱动 [[trust|信任]]（β = 0.402）的强度超过机构政策清晰度（β = 0.223）。
 
-一场有 73 名计算教育工作者参加的评估实践工作坊提供了来自课堂一侧的对应物。参与者描述的几乎每一项变革，都是单个教师在一门课程中、在无机构协调的情况下做出的——同一系内的同事立场相反，没有任何东西调和它们——而报告主张的课程层面的回应来不及帮助现已注册的学生；作业难度也被观察到大约以一个学期为周期过期，这使得对照当前模型能力进行校准成为一种易腐的机构资产，而非一次性决定（[[computing-assessment-genai-workshop-report-2026|Akbar et al., 2026]]）。
+一场有 73 名计算教育工作者参加的评估实践工作坊提供了来自课堂一侧的对应物。参与者描述的几乎每一项变革，都是单个教师在一门课程中、在无机构协调的情况下做出的，同一系内的同事立场相反，没有任何东西调和它们。报告主张的课程层面的回应来不及帮助现已注册的学生。作业难度也被观察到大约以一个学期为周期过期，这使得对照当前模型能力进行校准成为一种易腐的机构资产，而非一次性决定（[[computing-assessment-genai-workshop-report-2026|Akbar et al., 2026]]）。
 
-**同一种工具使用既可以创新，也可以耗竭，而机构决定走向哪一条。** [[ding-genai-colleague-teacher-depletion-2026|Ding 等人（2026）]]调查了 436 名大学设计教师，发现生成式 AI 使用通往两条显著路径。一条经由教学[[self-efficacy|自我效能]]（β = 0.322）与幸福感（β = 0.300）通向更多的创新工作与更少的退缩；另一条经由 AI 焦虑（β = 0.268）与工作压力（β = 0.262）通向相反的方向。感知到的组织支持强化了赋能性的链接（b = 0.153 与 b = 0.176），而心理契约违背强化了耗竭性的链接（b = 0.171 与 b = 0.194）。支持不是士气上的额外赠品：它参与决定一次部署走哪条路。
+**同一种工具使用既可以创新，也可以耗竭，而机构决定走向哪一条。** [[ding-genai-colleague-teacher-depletion-2026|Ding 等人（2026）]]调查了 436 名大学设计教师，发现生成式 AI 使用通往两条显著路径。一条经由教学[[self-efficacy|自我效能]]（β = 0.322）与[[well-being|幸福感]]（β = 0.300）通向更多的创新工作与更少的退缩；另一条经由 [[anxiety-and-stress|AI 焦虑]]（β = 0.268）与工作压力（β = 0.262）通向相反的方向。感知到的组织支持强化了赋能性的链接（b = 0.153 与 b = 0.176），而心理契约违背强化了耗竭性的链接（b = 0.171 与 b = 0.194）。支持不是士气上的额外赠品：它参与决定一次部署走哪条路。
 
-## 启示
+## 实践启示
 
 AI 教育中的变革管理兼具正面与负面含义。**正面**来看，结构化框架给机构提供了一条从被动危机管理走向主动、参与式治理的路径；[[crompton-governing-genai-higher-ed-delphi-2026|德尔菲共识]]与 [[baroudi-anticipatory-governance-ai-higher-ed-2026|前瞻性治理]]都支持把 [[ai-literacy|AI 素养]]和 [[ethics|伦理]]当作跨领域的机构能力，而非孤立的规则。**负面**来看，碎片化的采用会扩大既有的差距：[[adarkwah-genai-unesco-policy-2026|UNESCO 框架分析]]对 30 所领先大学的分析发现，核心伦理与 [[governance|AI 治理]]原则被广泛拥抱，但 [[inclusive-learning|包容性]]、公平和 [[sustainability|可持续性]]（互联网接入、性别均等、环境影响）常被忽视——且国家层面的 AI 准备度排名并不能预测稳健的机构政策。[[league-ethical-governance-student-data-2026|LEAGUE 框架]]把这一关切延伸到 [[learning-analytics|学习分析]]，主张治理必须超越合规（FERPA/GDPR），走向合法、公平、[[agency|学习者自主性]]、效用和设计即伦理，以透明且具教育意义的方式评审学生数据实践。
 
 在战略跑在基础设施之前的机构里，这项工作会层层加码：两所南非历史上处于劣势的机构的学术发展者把 AI 战略称为"表演多于实践"，该论文坚持把[[digital-divide|数字不平等]]——一个分配性问题——与算法殖民性区分开来，后者是一个即便在完全接入之后依然存续的认识论问题（[[beyond-the-algorithm-academic-developers-digital-mediators-2026|Sithole, 2026]]）。
 
-**对于 [[administrator|管理者]]和 [[educational-policy-ai|政策制定者]]**，证据支持参与式治理、基础设施投资和能力建设，而非抱负式战略文件；支持把国家政策转化为具体的教师支持，而非发布自上而下的命令。**对于教师**，变革管理意味着从采用者转变为探究驱动的实验者，让 [[pedagogical-partnerships|学生作为伙伴]]参与进来，把改革锚定在持久的教学法原则上，而非可能在几个月内过时的工具——但有一项告诫：专业发展必须瞄准完整的设计周期（需求评估、反馈），而不仅仅是工具使用，正如 [[dot-framework-survey-2026|DOT 框架调查]]所证明的。
+**对于 [[administrator|管理者]]和 [[educational-policy-ai|政策制定者]]**，证据支持参与式治理、基础设施投资和能力建设，而非抱负式战略文件；支持把国家政策转化为具体的教师支持，而非发布自上而下的命令。**对于教师**，变革管理意味着从采用者转变为探究驱动的实验者，让 [[pedagogical-partnerships|学生作为伙伴]]参与进来，把改革锚定在持久的教学法原则上，而非可能在几个月内过时的工具。这项告诫是：专业发展必须瞄准完整的设计周期（需求评估、反馈），而不仅仅是工具使用，正如 [[dot-framework-survey-2026|DOT 框架调查]]所证明的。
 
-一个机构案例研究追溯了本科数学中长达十年的扩散弧线，从个人倡议和同伴工作坊，到教师联合授权和中心资助（[[flipped-classroom-ai-assessment-math-2026|Law, 2026]]）。
+一个机构案例研究追溯了本科[[math-education|数学]]中长达十年的扩散弧线，从个人倡议和同伴工作坊，到教师联合授权和中心资助（[[flipped-classroom-ai-assessment-math-2026|Law, 2026]]）。
 
 [[learning-environments-as-systems|作为系统的学习环境]]为这一点提供了分析工具：针对某一层面发起的变革会在其他层面产生效应，因此一项从未触及工作量、采购或政策的教师发展计划，改变的恰恰是决定新实践能否存活的条件。
 

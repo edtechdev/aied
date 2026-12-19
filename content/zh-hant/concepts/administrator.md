@@ -1,12 +1,16 @@
 ---
 title: 行政人員
 created: "2026-12-09T03:55:14-05:00"
-updated: "2026-12-09T03:55:14-05:00"
+updated: "2026-12-19T13:30:44-05:00"
 translation_of: "concepts/administrator"
-source_updated: "2026-11-14T08:32:58-05:00"
+source_updated: "2026-12-15T07:57:47-05:00"
 translation_note: "此頁面為英文頁面的機器翻譯，尚未經母語者審閱。"
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: translation
+    date: "2026-12-19"
+    agent: hermes-agent
   - model: deepseek/deepseek-v4.1-flash-1017
     role: translation
     date: "2026-12-09"
@@ -34,7 +38,7 @@ connected_articles: [sposato-ai-educational-leadership-taxonomy-2025, baroudi-an
 - 研究發現高層政策的企圖與日常落實之間反覆出現落差。你在哪裡見過一份立意良善的 AI 政策沒能走到課堂，而你認為它為什麼沒能做到？
 - 行政人員必須在[[pedagogy|教學]]機會與風險、公平、資源之間取得平衡。如果你必須在資助一項新的 AI 計畫，與鞏固資料治理和教師訓練之間做選擇，你會選哪一個，為什麼？
 - 在機構層級做出的採購決定，可以促動、也可以限制教師與學生實際能做的事。在貴機構簽下 AI 教育科技平台合約之前，你會希望先得到哪些問題的答案？
-- 機構把 AI 能力轉譯為可接受使用框架與資料標準。你如何權衡創新的承諾，與這些工具所蒐集之資料的隱私及公平意涵？
+- 機構把 AI 能力轉譯為可接受使用框架與資料標準。你如何權衡創新的承諾，與這些工具所蒐集之資料的[[privacy|隱私]]及公平意涵？
 - 行政人員對 AI [[well-being|身心福祉]]工具的選擇，直接形塑學生經驗。在部署一項旨在支持——而非監控——學生的 AI 工具之前，你會希望看到什麼證據？
 
 ## 引言
@@ -51,7 +55,7 @@ connected_articles: [sposato-ai-educational-leadership-taxonomy-2025, baroudi-an
 
 - **領導結構落後於策略意圖。** [[baroudi-anticipatory-governance-ai-higher-ed-2026|Baroudi（2026）]]發現僅 7% 的機構已設立資深 AI 領導職位，儘管 49% 把 AI 視為策略優先事項；賦權式與分布式領導風格與較高的教師投入相關，而理論與落實的落差在政策與基礎設施薄弱之處最大。
 - **身心福祉與學生經驗：** [[ai-campus-wellbeing-tools|AI 校園身心福祉工具]]檢視機構如何部署 AI 以支持[[student-support-and-success|學生支持]]，把行政人員的選擇連結到[[student-experience|學生經驗]]成果。
-- **治理與法規：** 行政人員的決定與[[educational-policy-ai|教育 AI 政策]]、[[governance|治理]]與[[regulation|法規]]相互作用——機構把 AI 能力轉譯為可接受使用框架、評量規則與資料治理標準（見[[genai-policies-higher-ed-computing|機構 GenAI 政策分析]]）。
+- **治理與法規：** 行政人員的決定與[[educational-policy-ai|教育 AI 政策]]、[[governance|治理]]與[[regulation|法規]]相互作用——機構把 AI 能力轉化為可接受使用框架、[[assessment|評量]]規則與資料治理標準（見[[genai-policies-higher-ed-computing|機構 GenAI 政策分析]]）。
 
 ## 連結
 

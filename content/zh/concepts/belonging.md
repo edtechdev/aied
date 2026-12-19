@@ -9,12 +9,16 @@ confidence: medium
 connected_concepts: [learner-identity, student-engagement, well-being, motivation, collaborative-learning, group-work, equity-in-ai-education, student-support-and-success, human-ai-collaboration, anxiety-and-stress]
 connected_articles: [genai-student-belonging-mathematics-2026, xu-ses-ai-schoolwork-adolescents-2026, nixon-social-cost-ai-teammate-2026, studente-chatbot-design-international-students-2026, ampt-math-personalization-genai-2026, vu-perceived-tutor-identity-ai-human-2026, kondrashev-educator-ai-agent-communication-2026, liu-genai-sel-mapping-review-2026, folk-dunn-chatbot-companionship-loneliness-2026, ai-chatbot-collective-efficacy-collaborative-learning]
 created: "2026-11-28T18:50:00-05:00"
-updated: "2026-11-28T18:50:00-05:00"
+updated: "2026-12-19T13:30:44-05:00"
 translation_of: concepts/belonging
-source_updated: "2026-11-28T16:10:00-05:00"
+source_updated: "2026-12-15T07:57:47-05:00"
 translation_note: "本页是英文页面的机器翻译，尚未经母语者审校。"
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: translation
+    date: "2026-12-19"
+    agent: hermes-agent
   - model: deepseek/deepseek-v4.1-flash-1017
     role: translation
     date: "2026-11-28"
@@ -73,7 +77,7 @@ ai_assist:
 
 ## 实践启示
 
-- **为人际接触预留预算。** 把关系性工作——反馈对话、小组问候、叫出学生的名字——视为课程中 AI 不得吸收的部分，并在决定自动化什么时明确说出来。
+- **为人际接触预留预算。** 把关系性工作——[[feedback|反馈]]对话、小组问候、叫出学生的名字——视为课程中 AI 不得吸收的部分，并在决定自动化什么时明确说出来。
 - **在材料中表征学生。** 个性化的题目情境与取自学生自身生活的例子，能完成泛泛表扬做不到的归属感工作。
 - **保护小组合作中的互惠。** 如果模型加入一个小组，给它一个有限的角色，并检查学生是否仍在彼此承接，而不只是在产出。
 - **关注第一个月。** 把精力投入到早期的共同体形成，尤其是对国际学生与走读学生，而不是等待孤立迹象出现。

@@ -1,12 +1,16 @@
 ---
 title: 強化學習
 created: "2026-12-09T03:55:14-05:00"
-updated: "2026-12-09T03:55:14-05:00"
+updated: "2026-12-19T13:30:44-05:00"
 translation_of: "concepts/reinforcement-learning"
-source_updated: "2026-11-14T08:32:58-05:00"
+source_updated: "2026-12-15T07:57:47-05:00"
 translation_note: "此頁面為英文頁面的機器翻譯，尚未經母語者審閱。"
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: translation
+    date: "2026-12-19"
+    agent: hermes-agent
   - model: deepseek/deepseek-v4.1-flash-1017
     role: translation
     date: "2026-12-09"
@@ -23,7 +27,7 @@ connected_articles: [history-aware-student-simulation, q-learning-lab-rl-teachin
 ---
 *此頁面為英文頁面的機器翻譯，尚未經母語者審閱。*
 
-> **強化學習** —— 透過獎勵訊號訓練 AI 家教與代理：[[special-r1-rl-special-education|Lee et al., 2026]]、[[singh-eduqwen-pedagogical-rl-2026|Singh et al., 2026]]、[[pedagogical-safety-rl|Olukolaa et al. (2026)]] 與 [[ai-coaching-rl-skill-development|Wang et al. (2026)]] 讓 RL 對齊[[pedagogy|教學]]目標，包括安全與技能遷移（[[intelligent-tutoring|AI 家教]]、[[agentic-ai|代理式 AI]]）。
+> **強化學習** —— 透過獎勵訊號訓練 AI 家教與代理：[[special-r1-rl-special-education|Lee et al., 2026]]、[[singh-eduqwen-pedagogical-rl-2026|Singh et al., 2026]]、[[pedagogical-safety-rl|Olukolaa et al. (2026)]] 與 [[ai-coaching-rl-skill-development|Wang et al. (2026)]] 讓 RL 對齊[[pedagogy|教學]]目標，包括安全與[[transfer-of-learning|技能遷移]]（[[intelligent-tutoring|AI 家教]]、[[agentic-ai|代理式 AI]]）。
 
 ## 值得思考的問題
 
@@ -56,6 +60,20 @@ connected_articles: [history-aware-student-simulation, q-learning-lab-rl-teachin
 ## 與 AIED 設計的關聯
 
 RL 支撐了許多現代[[agentic-ai|代理式 AI]] 與[[intelligent-tutoring|AI 家教]]的設計，因為代理必須最佳化長期的學習，而不是單一正確回應。它連結到[[llm-training-and-fine-tuning|LLM 訓練與微調]]（RL 作為一種訓練方法）、[[scaffolding|鷹架]]（保住合意困難的獎勵設計），以及[[self-regulated-learning|自我調節學習]]（幫助學習者調節自身策略的代理）。由於獎勵設計編碼了教育價值，AIED 中的 RL 研究與[[pedagogical-safety|教學安全]]、以及家教行為是否[[equity-in-ai-education|公平]]的考量，緊密相連。
+
+## 對實務的意涵
+
+課程主管可以詢問供應商或開發團隊，家教的獎勵分數評的是哪些行為，因為獎勵陳述了設計重視什麼、忽略了什麼。
+
+教學設計者可以把目標錨定在學習增益，而不是完成度或時間效率，並指明該政策應保留的建構性活動。
+
+課程主管可以依先備知識檢查安置效果，因為以分數與速度為獎勵的政策，可能把支持導向原本就表現良好的學生。
+
+教師可以把安全限制留在家教獲得報酬的條件之中，使投入增益不能凌駕於學習者的身心福祉。
+
+教學設計者可以在政策訓練所用的整個序列上評估它，因為目標即使在短期分數看起來正確時，也可能在長時程上被錯誤設定。
+
+研究者可以要求研究報告其獎勵條件並加以檢驗，因為該領域的回顧發現許多研究略過了統計檢定。
 
 ## 常見誤解
 

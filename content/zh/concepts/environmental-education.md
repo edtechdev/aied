@@ -1,7 +1,7 @@
 ---
 title: 环境教育
 created: "2026-09-20T12:40:00-04:00"
-updated: "2026-12-09T17:00:00-05:00"
+updated: "2026-12-19T13:30:44-05:00"
 type: concept
 foundations: [ai-education]
 pedagogy: [inquiry-based-learning, situated-learning, critical-pedagogy]
@@ -11,10 +11,14 @@ institutions: [educational-policy-ai, governance]
 discipline: [environmental education]
 confidence: medium
 translation_of: concepts/environmental-education
-source_updated: "2026-12-04T10:35:49-05:00"
+source_updated: "2026-12-15T07:57:47-05:00"
 translation_note: "本页是英文页面的机器翻译，尚未经母语者审校。"
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: translation
+    date: "2026-12-19"
+    agent: hermes-agent
   - model: deepseek/deepseek-v4.1-flash-1017
     role: translation
     date: "2026-11-29"
@@ -38,13 +42,13 @@ connected_articles: [daniel-ai-sustainability-scoping-review-2026, ai-assisted-i
 ## 值得思考的问题
 
 - "AI 与环境教育"可以指两件非常不同的事：用 AI 来教*关于*气候与可持续性的内容，以及减少*使用 AI* 于课堂的环境成本。在你的机构里你听到的是哪一个——而哪一个有预算项目挂着？
-- 如果一所大学在每个学生笔记本上用耗能巨大的 [[llm|大语言模型]] 来教气候科学，它是推进了环境教育还是削弱了它？要让答案是"两者皆有"，需要什么条件？
+- 如果一所[[higher-ed|大学]]在每个学生笔记本上用耗能巨大的 [[llm|大语言模型]] 来教气候科学，它是推进了环境教育还是削弱了它？要让答案是"两者皆有"，需要什么条件？
 - [[ai-assisted-inquiry-ssi-climate|一项实验]] 发现 AI 辅助的[[inquiry-based-learning|探究]]比单纯探究更能改善气候决策，增益集中在最弱的步骤上。你会在自己的课堂里信任一个 AI 支持的气候单元吗，而你首先需要看到什么？
 - 几乎没有 [[ai-education|AIED]] 论文报告它们的算力或碳足迹。未报告的 [[sustainability|可持续性]]影响，是一个研究问题、一个采购问题、一个教学问题，还是都不是？
 
 ## 引言
 
-**环境教育** 发展学习者对生态系统、气候以及人与环境相互依存的理解，连同据此行动的性情与能力——在制度上常被框定为可持续发展教育（ESD）或"绿色教育"。在 AI 教育的语境下，这个词承载着语料库经常碰到却并不总是说出的一个张力：**AI 作为环境教育的工具**（用生成式工具教气候与可持续性内容）与 **AI 自身的环境足迹**（机构部署的模型所耗的碳、水与能源）。这是有着不同证据、不同行动者、不同补救办法的不同问题；把它们混为一谈——像几篇论文和大多数战略文件所做的那样——使得无法说清谁为什么负责。（[[daniel-ai-sustainability-scoping-review-2026|Daniel (2026)]]）（[[aied-carbon-footprint-reporting|Eimler (2026)]]）
+**环境教育** 发展[[learners|学习者]]对生态系统、气候以及人与环境相互依存的理解，连同据此行动的性情与能力——在制度上常被框定为可持续发展教育（ESD）或"绿色教育"。在 AI 教育的语境下，这个词承载着语料库经常碰到却并不总是说出的一个张力：**AI 作为环境教育的工具**（用[[generative-ai|生成式]]工具教气候与可持续性内容）与 **AI 自身的环境足迹**（机构部署的模型所耗的碳、水与能源）。这是有着不同证据、不同行动者、不同补救办法的不同问题；把它们混为一谈——像几篇论文和大多数战略文件所做的那样——使得无法说清谁为什么负责。（[[daniel-ai-sustainability-scoping-review-2026|Daniel (2026)]]）（[[aied-carbon-footprint-reporting|Eimler (2026)]]）
 
 ## 被叫作"AI 环境教育"的两件事
 
@@ -80,12 +84,12 @@ connected_articles: [daniel-ai-sustainability-scoping-review-2026, ai-assisted-i
 ## 证据尚未确立的部分
 
 - **没有专门针对环境教育的足迹证据。** 碳与能源数字来自一般的 LLM 研究和一个 CS 语境基准；没有任何东西测量一个 AI 支持的气候或 ESD 课程的环境成本。
-- **没有足迹干预的学习增益证据。** 生态反馈在一个偏实验室的研究里改变了选择；没有任何东西表明它改变了习惯、评估结果或采购。
+- **没有足迹干预的学习增益证据。** 生态反馈在一个偏实验室的研究里改变了选择；没有任何东西表明它改变了习惯、[[assessment|评估]]结果或采购。
 - **课程框架没有因果证据。** AI-SEE 是一个单站点自报案例，E3-HOT 是一个没有实施研究的设计蓝图；SDP 课程设计的结果没有对照组。
 - **没有大规模或跨情境的证据。** 这里每项实证结果都是单站点的，教师研究则依赖小的目的性样本与薄弱的工具。
 - **两半很少被一起研究**，尽管两者都作用于同一间课堂。
 
-## 对教育中 AI 的启示
+## 实践启示
 
 1. **说明你在回答哪个问题。** 把"可持续性"同时用于 AI 教气候与 AI 自身足迹的战略，隐藏了 [[daniel-ai-sustainability-scoping-review-2026|Daniel 等人（2026）]] 指出的问责缺口；把两套议程分开，各有各的负责人。
 2. **把足迹披露当作领域基础设施。** 在准确性旁边报告算力与碳——即便测量不完美也给出可持续性声明——是走出指标互不兼容困境的唯一出路。

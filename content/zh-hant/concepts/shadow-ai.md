@@ -1,12 +1,16 @@
 ---
 title: 影子 AI
 created: "2026-12-09T04:04:59-05:00"
-updated: "2026-12-12T12:21:08-05:00"
+updated: "2026-12-19T13:30:44-05:00"
 translation_of: "concepts/shadow-ai"
-source_updated: "2026-12-11T18:44:48-05:00"
+source_updated: "2026-12-15T07:57:47-05:00"
 translation_note: "此頁面為英文頁面的機器翻譯，尚未經母語者審閱。"
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: translation
+    date: "2026-12-19"
+    agent: hermes-agent
   - model: deepseek/deepseek-v4.1-flash-1017
     role: translation
     date: "2026-12-09"
@@ -37,7 +41,7 @@ connected_articles: [robert-educause-impact-ai-work-higher-education-2026, rames
 
 採用相關的研究文獻不斷回到同一個缺口。在[[robert-educause-impact-ai-work-higher-education-2026|EDUCAUSE 2026 年對 1,960 位教職員的調查]]中，94% 在過去六個月曾為工作使用 AI 工具，但只有 54% 知道那些本應指引此類使用的政策。幾乎所有受訪者所屬機構（92%）都表示有與工作相關的 AI 策略，而只有 13% 在衡量其投資報酬。超過半數（56%）表示他們使用機構並未提供的工具。
 
-這樣的組合描繪出一個只存在於紙上的治理面，以及一套存在於別處的實務。人們沒有在等許可，而在許多機構裡，也沒有人要求他們等。策略文件與教室之間的那段空間由什麼填補，影子 AI 就是它的名字。
+這樣的組合描繪出一個只存在於紙上的[[governance|治理]]面，以及一套存在於別處的實務。人們沒有在等許可，而在許多機構裡，也沒有人要求他們等。策略文件與教室之間的那段空間由什麼填補，影子 AI 就是它的名字。
 
 文獻使道德框架變得複雜。[[rameskumar-shadow-ai-legitimized-higher-education-2027|Rameskumar 與同事]]訪談了德國 20 位學術教育者，發現非正式使用並非隱藏的犬儒心態，而是教育者以專業理由向自己正當化的實務。[[kelso-unsanctioned-technology-use-educational-institutes-2025|Kelso 與同事]]調查 375 位教育者，他們共指出 1,373 個應用程式與服務，其中 494 個是唯一的。[[dangol-relief-or-displacement-teachers-generative-ai-2026|Dangol 與同事]]追蹤美國一個在制定規則前便已背書 AI 的學區中的 22 位教師，發現他們自行劃定界線。根據這些證據，影子 AI 是供給缺口從內部看起來的樣貌。
 
@@ -47,7 +51,7 @@ connected_articles: [robert-educause-impact-ai-work-higher-education-2026, rames
 
 結構性原因是速度。採購週期與政策委員會以機構的步調前進；模型發布則以供應商的步調前進。同事週一示範的工具，週五就可能已經在用，而本可攔下它的核准流程根本還沒開始。
 
-[[motivation|動機]]層面的原因是實用性，而且差距懸殊。在 ASU 調查中，教育者選擇工具的理由裡，[[pedagogy|教學]]實用性占 213 項，功能便利占 155 項，無障礙性占 187 項，成本占 164 項。安全只在 375 人中被提及 24 次。發現管道是透過人而非採購：290 人從專業同儕得知工具，141 人從行政人員，100 人從搜尋，100 人從廣告。
+[[motivation|動機]]層面的原因是實用性，而且差距懸殊。在 ASU 調查中，教育者選擇工具的理由裡，[[pedagogy|教學]]實用性占 213 項，功能便利占 155 項，無障礙性占 187 項，成本占 164 項。安全只在 375 人中被提及 24 次。發現管道是透過人而非採購：290 人從專業同儕得知工具，141 人從[[administrator|行政人員]]，100 人從搜尋，100 人從廣告。
 
 成本與取用值得獨立成段。免費方案是許多教育者得以試用工具的原因，也是機構看不見那次試用的原因。當核准的替代方案是一個要排隊的授權席次，免費工具就會在教師當天下午唯一衡量的那個標準上勝出。
 
@@ -95,14 +99,6 @@ IT 與政策人員可以把核准變成一項路由決定。一個列出已核�
 
 系主任可以建立同儕支持，讓某些教師得以發展出界線，而另一些人則沒有。起於人力的缺口，會變成學生被要求做什麼的差異。
 
-## 相關資源
-有三個來源直接處理影子 AI，但無法在此納入：兩篇閉鎖取用的研究與一篇產業文章。它們以連結而非收錄的方式呈現，因此本頁沒有任何主張依賴其發現。
-
-- [Beyond Curiosity: Habit and Organizational Learning Capability as Predictors of Shadow AI](https://doi.org/10.1016/j.chb.2026.109243) —— Lovett 與 Yang，*Computers in Human Behavior*，文章 109243，2026 年 11 月。來自在職 AI 使用者的調查證據，其中習慣具有最大的相對重要性權重，而自費購買工具與較高的影子 AI 相關。
-- [Shadow AI Isn't a Threat: It's a Signal](https://campustechnology.com/articles/2026/02/04/shadow-ai-isnt-a-threat-its-a-signal.aspx) —— Damien Eversmann，*Campus Technology*，2026 年 2 月。一篇實務論述，主張未經授權的使用反映的是未滿足的需求：教師起草教案、研究人員用系上經費卡開雲端 GPU，以及員工因核准路徑較慢而把敏感資料貼進消費級工具。
-
-- [Shadow AI, Human Oversight, and Institutional Trust: A Socio-technical Model of Responsible AI Governance in the Public Sector](https://doi.org/10.1007/978-3-032-38498-0_11) —— Jonathan 與同事，Springer，2026。對 214 位公部門員工的 PLS-SEM，把影子 AI 視為連結治理條件與負責任使用的機制。
-
 ## 常見誤解
 
 **「影子 AI 只是換個名字的影子 IT。」** 德國研究劃出差別：影子 IT 的風險附著於基礎設施，而影子 AI 的風險附著於內容、判斷，以及關於產出了什麼的紀錄。
@@ -114,3 +110,10 @@ IT 與政策人員可以把核准變成一項路由決定。一個列出已核�
 **學生是以不同的方式接觸到它的。** 在利物浦的訪談中，學生把 Grammarly 說成文法與潤飾工具，而非[[generative-ai|AI 工具]]，報告並指出許多學生可能完全不知道這類軟體內含 AI，因此一項會觸發[[ai-use-disclosure|揭露]]義務的使用，可能在沒有人意識到那是 AI 使用的情況下發生。七場訪談與 331 則自由回應無法衡量問題的規模；它們定位的是機制，而那是一個定義上的缺口，而非隱匿。這個工具從未被核准，也沒有人決定要藏起它（[[hands-ai-or-nay-student-benefits-limitations-2026|Hands et al., 2026]]）。
 
 **「宣導訓練就能解決。」** 94% 使用了工具，54% 知道政策，而這 40 個百分點的落差在人們被告知後並沒有縮小。能縮小它的是可用的替代方案，以及通往核准的短路徑。
+## 相關資源
+有三個來源直接處理影子 AI，但無法在此納入：兩篇閉鎖取用的研究與一篇產業文章。它們以連結而非收錄的方式呈現，因此本頁沒有任何主張依賴其發現。
+
+- [Beyond Curiosity: Habit and Organizational Learning Capability as Predictors of Shadow AI](https://doi.org/10.1016/j.chb.2026.109243) —— Lovett 與 Yang，*Computers in Human Behavior*，文章 109243，2026 年 11 月。來自在職 AI 使用者的調查證據，其中習慣具有最大的相對重要性權重，而自費購買工具與較高的影子 AI 相關。
+- [Shadow AI Isn't a Threat: It's a Signal](https://campustechnology.com/articles/2026/02/04/shadow-ai-isnt-a-threat-its-a-signal.aspx) —— Damien Eversmann，*Campus Technology*，2026 年 2 月。一篇實務論述，主張未經授權的使用反映的是未滿足的需求：教師起草教案、研究人員用系上經費卡開雲端 GPU，以及員工因核准路徑較慢而把敏感資料貼進消費級工具。
+
+- [Shadow AI, Human Oversight, and Institutional Trust: A Socio-technical Model of Responsible AI Governance in the Public Sector](https://doi.org/10.1007/978-3-032-38498-0_11) —— Jonathan 與同事，Springer，2026。對 214 位公部門員工的 PLS-SEM，把影子 AI 視為連結治理條件與負責任使用的機制。

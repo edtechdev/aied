@@ -1,7 +1,7 @@
 ---
 title: "AI 如何辅助教育研究？"
 created: "2026-10-05T11:23:36-04:00"
-updated: "2026-11-15T15:40:39-05:00"
+updated: "2026-12-19T13:30:44-05:00"
 weight: 72
 type: faq
 connected_faqs: [evaluating-ai-interventions-methods, reporting-interpreting-aied-research, research-gaps-aied, equity-ethics-pedagogical-safety-research]
@@ -20,6 +20,10 @@ source_updated: "2026-12-15T17:05:00-05:00"
 translation_note: "本页是英文页面的机器翻译，尚未经母语者审校。"
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: translation
+    date: "2026-12-19"
+    agent: hermes-agent
   - model: deepseek/deepseek-v4.1-flash-1017
     role: translation
     date: "2026-10-29"

@@ -1,7 +1,7 @@
 ---
 title: "PAUSE：AI 使用模式自我检视"
 created: "2026-09-20T13:49:11-04:00"
-updated: "2026-10-24T08:38:48-04:00"
+updated: "2026-12-19T13:30:44-05:00"
 type: resource
 summary: "一个十分钟、纯浏览器端运行的自我检查，检视你把什么任务交给了 AI，每个条目都可追溯到其背后的研究论文。"
 url: https://anondo1969.github.io/pause/
@@ -23,6 +23,10 @@ source_updated: "2026-10-24T08:37:08-04:00"
 translation_note: "本页是英文页面的机器翻译，尚未经母语者审校。"
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: translation
+    date: "2026-12-19"
+    agent: hermes-agent
   - model: stepfun/step-5-preview:free
     role: translation
     date: "2026-10-09"

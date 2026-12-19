@@ -1,7 +1,7 @@
 ---
 title: "在 AI 已成常态的职业里，学生该学什么？"
 created: "2026-10-30T16:00:00-04:00"
-updated: "2026-12-16T21:11:41-05:00"
+updated: "2026-12-19T13:30:44-05:00"
 type: faq
 connected_faqs: [incorporating-ai-literacy, ai-anxiety-wellbeing, reducing-over-reliance, does-ai-help-students-learn]
 connected_resources: [ai-ready-learning-pathways]
@@ -18,6 +18,10 @@ translation_of: faqs/prepare-students-ai-careers
 translation_note: "本页是英文页面的机器翻译，尚未经母语者审校。"
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: translation
+    date: "2026-12-19"
+    agent: hermes-agent
   - model: deepseek/deepseek-v4.1-flash-1017
     role: translation
     date: "2026-10-30"

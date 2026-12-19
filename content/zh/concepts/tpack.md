@@ -1,7 +1,7 @@
 ---
 title: 技术教学内容知识（TPACK）
 created: "2026-08-14T10:37:25-04:00"
-updated: "2026-12-09T13:50:00-05:00"
+updated: "2026-12-19T13:30:44-05:00"
 type: concept
 foundations: [ai-literacy, curriculum-design, educational-development, learning-design, teacher-role, teacher-ai-competency]
 technology: [generative-ai]
@@ -10,10 +10,14 @@ audience: [faculty developers, instructors]
 confidence: high
 pedagogy: [tpack]
 translation_of: concepts/tpack
-source_updated: "2026-12-09T13:50:00-05:00"
+source_updated: "2026-12-18T10:30:00-05:00"
 translation_note: "本页是英文页面的机器翻译，尚未经母语者审校。"
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: translation
+    date: "2026-12-19"
+    agent: hermes-agent
   - model: deepseek/deepseek-v4.1-flash-1017
     role: translation
     date: "2026-11-29"
@@ -27,7 +31,7 @@ ai_assist:
     date: "2026-11-18"
     agent: hermes-agent
 connected_concepts: [teacher-ai-competency, educational-development, teacher-role, generative-ai, learning-design, ai-literacy, scaffolding, metacognition, higher-ed, k-12, meta-analysis-systematic-review, teacher-education]
-connected_articles: [riandi-chatbot-tpack-ecopedagogy-green-energy-2026, ai-literacy-tpack-preservice-2026, wu-li-evaluation-indicator-ai-certificate-programs-2026, pedagogy-first-technology-second-teacher-knowledge-2026, tpack-genai-inservice-teachers-mediation-2026, reclaiming-epistemic-agency-co-agency-2026, crompton-faculty-technology-integration-standards-2026, edurev-100741-tpack-genai-review, ai-tpack-teacher-multi-agent-workflow, ai-tpack-preservice-math-teachers, choi-teacher-ai-interaction-lesson-design-2026, genai-pd-ai-pck-learning-gain-2026, teacher-ai-teaming-five-levels, teacher-ai-adoption-confidence, teacher-education-ai-literacy-sdt-2026, genai-literacy-training-teacher-education-dbr-2026, rail-ed-genai-literacy-teacher-education, sec-ai-literacy-narrative-review-2026, genai-runaway-object-math-higher-ed, ai-changing-teaching-workflows, sutedjo-faculty-genai-tpack-21-2026, ethically-mediated-ai-tpack-china-2026, ai-training-science-teacher-tpack-distance-2026, ai-literacy-ai-integrated-inquiry-science-teaching-2026, chen-osman-preservice-physics-tpack-ctd-pbl-2026, intelligent-tpack-pd-intervention-hongkong-2025, human-ai-collaboration-design-education-rubric-2026, capability-decision-model-teacher-readiness-2026, digital-competence-ai-responsive-pedagogy-2026, khalil-tpack-preservice-genai-attitudes-2026, shenoy-genai-teacher-professional-development-framework-2026, wang-faculty-aitpack-support-2026, cho-beyond-content-delivery-lesson-planning-2026, ma-teacher-ai-anxiety-tpack-2026]
+connected_articles: [riandi-chatbot-tpack-ecopedagogy-green-energy-2026, ai-literacy-tpack-preservice-2026, wu-li-evaluation-indicator-ai-certificate-programs-2026, pedagogy-first-technology-second-teacher-knowledge-2026, tpack-genai-inservice-teachers-mediation-2026, reclaiming-epistemic-agency-co-agency-2026, crompton-faculty-technology-integration-standards-2026, edurev-100741-tpack-genai-review, ai-tpack-teacher-multi-agent-workflow, ai-tpack-preservice-math-teachers, choi-teacher-ai-interaction-lesson-design-2026, genai-pd-ai-pck-learning-gain-2026, teacher-ai-teaming-five-levels, teacher-ai-adoption-confidence, teacher-education-ai-literacy-sdt-2026, genai-literacy-training-teacher-education-dbr-2026, rail-ed-genai-literacy-teacher-education, sec-ai-literacy-narrative-review-2026, genai-runaway-object-math-higher-ed, ai-changing-teaching-workflows, sutedjo-faculty-genai-tpack-21-2026, ethically-mediated-ai-tpack-china-2026, ai-training-science-teacher-tpack-distance-2026, ai-literacy-ai-integrated-inquiry-science-teaching-2026, chen-osman-preservice-physics-tpack-ctd-pbl-2026, intelligent-tpack-pd-intervention-hongkong-2025, human-ai-collaboration-design-education-rubric-2026, capability-decision-model-teacher-readiness-2026, digital-competence-ai-responsive-pedagogy-2026, khalil-tpack-preservice-genai-attitudes-2026, shenoy-genai-teacher-professional-development-framework-2026, wang-faculty-aitpack-support-2026, cho-beyond-content-delivery-lesson-planning-2026, ma-teacher-ai-anxiety-tpack-2026, sims-ai-lesson-planning-coach-2026]
 ---
 
 *本页是英文页面的机器翻译，尚未经母语者审校。*
@@ -72,7 +76,7 @@ AI 时代把框架推向"技术内蕴智能"的读法。生成式 AI 不是被�
 - **超越离散知识。** [[ai-tpack-teacher-multi-agent-workflow|AI-TPACK 研究]]认为，有效的 AI 整合不源于分别拥有各个域，而源于**[[learning-environments-as-systems|系统思维]]**、**教学法信念**与**[[self-efficacy|自我效能]]**的动态相互作用——挑战了教师 AI 胜任力的静态、清单式模型。教师原型（系统优化者、高产创造者、被动观察者）从教师如何设计多智能体教学工作流中涌现。
 
 - **整合框架遗漏了什么。** 一种共同能动性（co-agency）批评认为，TPACK 与 [[samr-model|SAMR]] 处理了教师知识和采用层级，却未触及权力、数据所有权与问责，因此整合知识需要一个显式的伦理边界，而非又一个知识域（[[reclaiming-epistemic-agency-co-agency-2026|Poudyal（2026）]]）。
-- HACC 把 TPACK 交给教师教学法承担的整合工作改派给学习者自身的[[metacognition|元认知]]，因此学习者一侧的整合落在 TPACK 的范围之外（[[dang-human-ai-collaboration-competency-2026|Dang 等（2026）]]）。
+- HACC 把 TPACK 交给教师教学法承担的整合工作改派给[[learners|学习者]]自身的[[metacognition|元认知]]，因此学习者一侧的整合落在 TPACK 的范围之外（[[dang-human-ai-collaboration-competency-2026|Dang 等（2026）]]）。
 - **教学法核心的跨层证据。** [[pedagogy-first-technology-second-teacher-knowledge-2026|一项对 46 名教师和 2,832 名中学生的多层研究]]发现，仅技术性 AI 知识是不够的——它甚至轻微压低了学生对"AI 向善"的看法——而教学法性 AI 知识（TPAIK）才培养了学生对 AI 的看法和学习 AI 的行为意向。结果可提炼为一条 **"教学法先行、技术其次"** 的指南，与上述中介角色发现相呼应。
 - **[[ethics|伦理]]作为整合性中介而非边界。** 在一项对 454 名大学教师的调查中，孤立的技术性 AI 知识与整合的 AI-TPACK 呈*负*直接关联（β = −0.303），而其总效应仍为正（β = 0.639），经由教学法、内容和伦理知识传导（[[ethically-mediated-ai-tpack-china-2026|Chen 等（2026）]]）。伦理知识还将效应继续传导，同时预测教学法知识（β = 0.353）和内容知识（β = 0.269）。
 - **审视整个领域的透镜。** [[edurev-100741-tpack-genai-review|一项从 TPACK 视角出发的系统综述]]（Liu & Zhong，2025）分析了 71 项关于 GenAI 用于学生学习的实证研究，发现总体为正效应（Hedges' g = 0.752），并识别出学生的 GenAI 素养与**面向教师的 GenAI-TPACK 专业发展**为领域的两大关键优先项。
@@ -80,11 +84,12 @@ AI 时代把框架推向"技术内蕴智能"的读法。生成式 AI 不是被�
 - **[[teacher-education|教师教育]]情境。** TPACK 对培养教师将技术整合进[[curriculum-design|课程]]特定教学的能力至关重要，这正是教师教育与 PD 研究（如[[genai-pd-ai-pck-learning-gain-2026|密集 GenAI PD 项目]]、[[ai-tpack-preservice-math-teachers|职前教师的 AI-TPACK 准备度]]）日益将其作为关注结果来测量的原因。
 - **教学法知识中介 GenAI 整合。** [[tpack-genai-inservice-teachers-mediation-2026|Mohebi 与 ElSayary（2026）]]调查了**来自 26 个国家的 325 名在职教师**并访谈了七人，使用解释性序列[[mixed-methods-research|混合方法]]设计建模 TPACK-GenAI。技术知识（TK）、教学法知识（PK）和教学法内容知识（PCK）各自与总体 TPACK-GenAI 相关，但**技术教学法知识（TPK）中介**了这些联系——证据表明"从熟练度到教学法"的转向至关重要：把 GenAI 技能转化为稳健的课堂使用，走的是教学法—技术整合知识之路，而非仅凭对工具的熟悉。
 - **在[[higher-ed|高等教育]]中，内容专长不会自动转化为 GenAI 整合。** [[sutedjo-faculty-genai-tpack-21-2026|Sutedjo、Chowdhury 与 Liu（2026）]]改编了[[ai-literacy|TPACK-21]]量表，调查了美国一所研究型大学的 **127 名教师**关于用 GenAI 教授 21 世纪技能的情况。教师报告了较强的 CK（M = 5.15）和 PCK（M = 4.70），但技术整合知识偏低——TPK（M = 2.62）、TCK（M = 2.75）以及总体 TPACK（M = 2.55，最低的域）——而 CK 与 TK 或任何技术整合域**均无显著相关**（r = .11–.15，ns）。三个技术整合域之间相互关联如此之强（r = .81–.91），以至于它们可能作为一个单一的 GenAI 整合因子起作用。结果强化了*训练交集*这一设计原则：[[educational-development|教师发展]]必须通过[[discipline-specific-aied|学科特定]]的活动刻意建构 GenAI 整合知识，而非假定学科专长会自动迁移，并应把技术整合域当作共享的 GenAI 素养基础来对待。
-- **机构模式与培训水平相互作用。** [[ai-training-science-teacher-tpack-distance-2026|Mnguni 等（2026）]]比较了一所南非校园型大学的 186 名科学专业毕业年级师范生（n = 85）和一所[[online-teaching-and-learning|远程教育]]大学的学生（n = 97）。校园的自我报告 TPACK 更高（64.0% 对 47.4%），教学法知识是两组中报告最少的域（校园为 53%），且 AI 培训水平只在远程机构与自我报告 TPACK 相关：完成一门五学分短课程者自报的 TPACK 反而*弱于*完全未受训者（p = .039，而校园 p = .607）。因此准备度追踪的是机构供给情境，而不只是培训小时数；作者提醒，[[self-report-measures|自我报告]]的准备度不能替代表现证据。
+- **机构模式与培训水平相互作用。** [[ai-training-science-teacher-tpack-distance-2026|Mnguni 等（2026）]]比较了一所南非校园型大学的 186 名科学专业毕业年级师范生（n = 85）和一所[[online-teaching-and-learning|远程教育]]大学的学生（n = 97）。校园的自我报告 TPACK 更高（64.0% 对 47.4%），教学法知识是两组中报告最少的域（校园为 53%）。AI 培训水平只在远程机构与自我报告 TPACK 相关：完成一门五学分短课程者自报的 TPACK 反而*弱于*完全未受训者（p = .039，而校园 p = .607）。因此准备度追踪的是机构供给情境，而不只是培训小时数；作者提醒，[[self-report-measures|自我报告]]的准备度不能替代表现证据。
 
-同一位作者的能力—决策模型给出了补充性测量警告：当 TPACK 为自报且把[[theory-of-planned-behavior|感知行为控制]]测量为[[self-efficacy|自我效能]]时，二者在经验上可能无法区分，因此研究无法判断是能力还是一般信心在预测意向（[[capability-decision-model-teacher-readiness-2026|Mnguni（2026）]]）。
+同一位作者的能力—决策模型给出了补充性[[educational-measurement|测量]]警告：当 TPACK 为自报且把[[theory-of-planned-behavior|感知行为控制]]测量为[[self-efficacy|自我效能]]时，二者在经验上可能无法区分，因此研究无法判断是能力还是一般信心在预测意向（[[capability-decision-model-teacher-readiness-2026|Mnguni（2026）]]）。
 
 - **当 AI 被支架于真实的基于项目的任务内部时，整合的 TPACK 提升最大。** [[chen-osman-preservice-physics-tpack-ctd-pbl-2026|Chen 与 Osman（2026）]]为 **130 名物理教育专业三年级职前教师**（[[physics-education|物理]]教育）比较了为期八周、AI 支持的 CTD-PBL 模块与传统教学，采用整班准实验设计（每组 65 人），各组通过任务特定提示模板使用 DeepSeek，且每个 AI 输出在进入教学制品前都必须通过人工验证。模块组报告了更高的后测 TPACK（M = 4.04 对 3.40，p < 0.001，d = 1.02）和更高的感知[[problem-solving|协作问题解决]]能力（M = 3.62 对 3.05，d = 0.88），两项结果上均有显著的组别 × 时间交互。增益落在何处才是与 TPACK 相关的细节：最大的维度效应出现在整合域——TPCK（d = 1.21）、PCK（d = 1.06）和 TPK（d = 0.95）——而[[collaborative-learning|协作]]增益在共享知识建构和社会调节上最明显，即那些交集而非基础域。作者把这些呈现为与整合性教学条件相关的差异变化，而非 AI 效应：AI 从未与 PBL 任务链、结构化协作、教师脚手架、[[peer-assessment|同伴反馈]]或反思性修订分离，且两项结果都是[[self-report-measures|基于问卷]]的胜任力感知，而非被展示的课堂表现。
+- **对方案的反馈可以具体推动技术域。** 在一项准实验比较中，27 名接受理论依据的 AI 教案辅导的职前教师，在 TPACK 自我效能（调整后 d = 0.69）与信心（d = 0.86）上的增益超过 35 名同伴。增益落在 TK、TPK、TCK 与 TPCK，而 PK、CK 与 PCK 没有差异（[[sims-ai-lesson-planning-coach-2026|Sims、Vernholz 与 Treagust，2026]]）。
 - **干预可以先动基础域。** 一项直接建于 Intelligent-TPACK 框架之上的六个月专业发展项目，技术性 AI 知识提升最多（AITK：3.92 到 4.43，t(63) = 3.856，p < .001，d = .48），技术教学法知识次之（AITPK：d = .33），整合的 AITPACK 最少（d = .26），而伦理意识相对停滞（[[intelligent-tpack-pd-intervention-hongkong-2025|Tan、Cheng 与 Ling，2025]]）。这一顺序与 Chen 和 Osman 的整合域增益恰好相反，而两者又都是[[self-report-measures|自报]]。
 
 **AI-TPACK 作为素养与课堂整合之间的中介。** 一个关于中国职前科学教师（[[ai-literacy-ai-integrated-inquiry-science-teaching-2026|Zou、Li、Wang 与 Du，2026]]）的结构方程模型把 AI-TPACK 定位为一般[[ai-literacy|AI 素养]]转化为教学实践的传导机制，而非一项平行胜任力。AI 素养强烈预测 AI-TPACK，AI-TPACK 继而预测[[science-education|科学教学]][[self-efficacy|自我效能]]，而教学效能感是通过 AI 整合的[[inquiry-based-learning|探究]]进行教学之意向的最强单一预测因子。
@@ -93,7 +98,7 @@ AI 时代把框架推向"技术内蕴智能"的读法。生成式 AI 不是被�
 
 - **作为第四种胜任力的验证。** [[human-ai-collaboration-design-education-rubric-2026|Orhon、Cekerol 与 Ugur（2026）]]扩展该模型，加入 **AI 验证知识** — 在把概率性的 AI 输出当作正当决策的证据之前，先对其进行学科特定的核验——并配以一个面向过程的[[design-education|设计教育]][[rubrics|量规]]。
 
-一种反立场认为，生成式 AI 改变的是填进 TPACK 各范畴的内容，而非范畴本身，因此不需要新的域（Mair，2026）。照此说法，一个编码了教学内容知识、并针对学生实际遭遇的误解反复修订的提示，累积的是教学知识，而不是要求一套新框架（[[mair-designed-not-delegated-prompt-engineering-2026|Mair，2026]]）。
+一种反立场认为，生成式 AI 改变的是填进 TPACK 各范畴的内容，而非范畴本身，因此不需要新的域（Mair，2026）。照此说法，一个编码了教学内容知识、并针对学生实际遭遇的[[misconceptions|误解]]反复修订的提示，累积的是教学知识，而不是要求一套新框架（[[mair-designed-not-delegated-prompt-engineering-2026|Mair，2026]]）。
 
 该框架也进入专业学习，成为设计约束而非结果。[[riandi-chatbot-tpack-ecopedagogy-green-energy-2026|Riandi 及其同事（2026）]]为印尼[[secondary-education|初中]]科学教师构建了一个[[conversational-ai|聊天机器人]]，它必须把适应性 TPACK 与关于绿色能源的生态教学法反思维系在一起，同时把准确性、适切性与伦理的裁定权留给教师。评估是初步的——单一队列、53 名教师和 64 名学生、无对照组——因此它表明的是这三条线索可以被设计进同一个模块，而不是该设计改善了教学。
 
@@ -108,9 +113,11 @@ TPACK 是知识库证据基础中教师侧的组织性框架。它解释了为�
 
 **执行而非修订，在资源约束之下。** 一所索马里兰大学的讲师所描述的用法，受机构支持、缺位的政策以及他们自掏腰包支付的每月 20 美元订阅塑造——这是 TPACK 能够容纳而不必改变其组件的情境（[[negash-genai-lecturers-somaliland-2026|Negash（2026）]]）。
 
-- **自我效能不等于胜任力。** 一项针对 29 名教师教育学生的 GenAI 素养培训设计本位研究发现，单次工作坊提升了 AI 胜任力的自我效能，却未提升教学法或评估胜任力；按 TPACK 量规评分的教案在创造性 GenAI 应用上得分最低（M = 1.64）（[[genai-literacy-training-teacher-education-dbr-2026|Le 等（2026）]]）。
+- **自我效能不等于胜任力。** 一项针对 29 名教师教育学生的 GenAI 素养培训[[design-based-research|设计本位]]研究发现，单次工作坊提升了 AI 胜任力的自我效能，却未提升教学法或[[assessment|评估]]胜任力；按 TPACK 量规评分的教案在[[creativity|创造性]] GenAI 应用上得分最低（M = 1.64）（[[genai-literacy-training-teacher-education-dbr-2026|Le 等（2026）]]）。
 
-- **TPACK 指明了备课变成 AI 辅助时究竟改变了什么。** 在一门数学与科学整合教学法课程中，34 名小学职前教师先用传统方式、再用生成式 AI 设计同一节 5E 课，Cho（2026）以 TPACK、技术接受模型与活动理论解读他们的反思（[[cho-beyond-content-delivery-lesson-planning-2026|Cho（2026）]]）。参与者描述自己从“内容传递者”转为“学习促进者”，同时坚持判断跨学科联系是否真实、差异化变式是否适切仍属于他们——正是教学知识与内容知识决定技术产出的价值。该研究报告的是体验，而非教案质量。
+- **焦虑侵蚀 TPACK 自我效能；支持并不能缓冲这一联系。** 在郑州三所学校的 538 名教师中，[[ma-teacher-ai-anxiety-tpack-2026|Ma（2026）]]发现 AI 教学焦虑预测较低的 TPACK 自我效能，后者又预测更多创新教学行为（间接 ab = −0.166）。学校数字文化直接预测效能（b = 0.421），但并不调节焦虑这一联系，且两波间接效应不显著。
+
+- **TPACK 指明了备课变成 AI 辅助时究竟改变了什么。** 在一门[[math-education|数学]]与科学整合教学法课程中，34 名[[primary-education|小学]]职前教师先用传统方式、再用生成式 AI 设计同一节 5E 课，Cho（2026）以 TPACK、技术接受模型与[[activity-theory-aied|活动理论]]解读他们的[[reflection|反思]]（[[cho-beyond-content-delivery-lesson-planning-2026|Cho（2026）]]）。参与者描述自己从“内容传递者”转为“学习促进者”，同时坚持判断跨学科联系是否真实、差异化变式是否适切仍属于他们——正是教学知识与内容知识决定技术产出的价值。该研究报告的是体验，而非教案质量。
 
 ## 设计启示
 

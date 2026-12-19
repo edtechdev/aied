@@ -1,7 +1,7 @@
 ---
 title: "Education Agent Skills"
 created: "2026-12-02T21:30:00-05:00"
-updated: "2026-12-02T21:30:00-05:00"
+updated: "2026-12-19T13:30:44-05:00"
 type: resource
 summary: "一套包含 165 項有證據依據的代理技能庫，涵蓋教學法、學習科學、課程與評量，並打包供 Claude、Codex 與 Hermes 使用。"
 url: https://github.com/GarethManning/education-agent-skills
@@ -23,6 +23,10 @@ source_updated: "2026-10-24T08:37:08-04:00"
 translation_note: "此頁面為英文頁面的機器翻譯，尚未經母語者審閱。"
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: translation
+    date: "2026-12-19"
+    agent: hermes-agent
   - model: deepseek/deepseek-v4.1-flash-1017
     role: translation
     date: "2026-12-02"

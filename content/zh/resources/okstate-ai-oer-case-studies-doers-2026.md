@@ -1,7 +1,7 @@
 ---
 title: "AI + OER Case Studies: A DOERS Project"
 created: "2026-11-02T15:30:00-05:00"
-updated: "2026-11-02T15:30:00-05:00"
+updated: "2026-12-19T13:30:44-05:00"
 type: resource
 summary: "一部开放文集，收录 11 个案例，考察生成式 AI 与高等教育中开放教育资源的交汇之处；全书分三部分，对应四项政策优先事项，涵盖系统级指引、专业发展、教材修订与课堂实践。"
 url: https://open.library.okstate.edu/ai-oercasestudies/
@@ -21,6 +21,10 @@ source_updated: "2026-10-28T19:59:58-04:00"
 translation_note: "本页是英文页面的机器翻译，尚未经母语者审校。"
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: translation
+    date: "2026-12-19"
+    agent: hermes-agent
   - model: deepseek/deepseek-v4.1-flash-1017
     role: translation
     date: "2026-11-02"

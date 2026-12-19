@@ -1,12 +1,16 @@
 ---
 title: 學生經驗
 created: "2026-12-09T04:35:19-05:00"
-updated: "2026-12-09T04:35:19-05:00"
+updated: "2026-12-19T13:30:44-05:00"
 translation_of: "concepts/student-experience"
-source_updated: "2026-12-07T09:50:00-05:00"
+source_updated: "2026-12-15T08:33:13-05:00"
 translation_note: "此頁面為英文頁面的機器翻譯，尚未經母語者審閱。"
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: translation
+    date: "2026-12-19"
+    agent: hermes-agent
   - model: deepseek/deepseek-v4.1-flash-1017
     role: translation
     date: "2026-12-09"
@@ -24,7 +28,7 @@ connected_articles: [shame-guilt-ai-regulation-computing-education, t2i-competen
 ---
 *此頁面為英文頁面的機器翻譯，尚未經母語者審閱。*
 
-> **學生經驗** —— 學習者在教育情境中如何知覺 AI 工具、如何與之互動，以及如何被它們影響。學生經驗涵蓋超過 85 項研究，是[[ai-education|教育中的 AI]] 中被研究最多的向度之一。AI 對學生的影響同時有正面與負面方向，而同一項工具可能既幫上忙也造成傷害，取決於它如何被設計與使用。
+> **學生經驗** —— [[learners|學習者]]在教育情境中如何知覺 AI 工具、如何與之互動，以及如何被它們影響。學生經驗涵蓋超過 85 項研究，是[[ai-education|教育中的 AI]] 中被研究最多的向度之一。AI 對學生的影響同時有正面與負面方向，而同一項工具可能既幫上忙也造成傷害，取決於它如何被設計與使用。
 
 ## 值得思考的問題
 
@@ -43,8 +47,9 @@ connected_articles: [shame-guilt-ai-regulation-computing-education, t2i-competen
 - **互動模式：** [[tracing-genai-literacy-interaction-patterns|追蹤 GenAI 素養]]描繪學生在各項作業中如何與 AI 互動。[[misiejuk-cognitive-offloading-prompting-2026|提示分析]]透過提示結構揭示認知投入的程度。
 - **動機與能動性：** [[ai-availability-student-motivation|AI 可用性與動機]]檢視知道 AI 可用是否會改變學生的努力。[[aied-unfinished-mission-bypass|AIED 未完成的任務]]把[[agency|能動性]]與[[motivation|動機]]框定為核心挑戰。
 - **知覺與態度：** [[genai-usage-design-students-survey|GenAI 使用調查]]與[[student-mental-models-genai|心智模型研究]]探究學生如何理解與信任 AI。
+- **被評價的是誰的使用，會改變結論。** 在 Handa 等人（2026）涵蓋近 50 萬名 Claude 使用者的調查中，學生對自己 AI 使用經驗的第一手敘述有 74% 為正面，相較之下，[[parents-and-families|家長]]描述其子女的使用為 62%、學生描述同學的使用為 34%、教師描述學生的使用為 14%（[[handa-half-million-people-want-ai-2026|Handa 等人（2026）]]）。這個差距是學生經驗如何被報告時的角色與視角效應，而不是測量到的學習差異。
 - **公平向度：** 學生經驗與[[equity-in-ai-education|公平]]交會——AI 的取用機會與有效性在不同學生群體之間有所差異。
-- 量與涵蓋範圍是兩回事。一項 2026 年研究以五組三人友誼團體為對象，其背後的文獻回顧發現，[[academic-integrity|學術誠信]]與表現吸收了 GenAI 研究的大多數注意力，而目的、歸屬、投入、關係與自我尊重——[[well-being|身心福祉]]框架視為大學生活實質的那些條件——大多未被檢視。這種失衡在實務上有影響：一門課程會據以設計的面向，正是研究最少的；而證據最多的，則是評量政策已經在處理的（[[beckingham-techno-wellbeing-student-experiences-generative-ai-2026|Beckingham et al., 2026]]）。
+- 量與涵蓋範圍是兩回事。一項 2026 年研究以五組三人友誼團體為對象，其背後的文獻回顧發現，[[academic-integrity|學術誠信]]與表現吸收了 GenAI 研究的大多數注意力，而目的、[[belonging|歸屬]]、投入、關係與自我尊重——[[well-being|身心福祉]]框架視為大學生活實質的那些條件——大多未被檢視。這種失衡在實務上有影響：一門課程會據以設計的面向，正是研究最少的；而證據最多的，則是評量政策已經在處理的（[[beckingham-techno-wellbeing-student-experiences-generative-ai-2026|Beckingham et al., 2026]]）。
 
 ## AI 影響學生的方式
 
@@ -66,7 +71,7 @@ AI 對學生的影響橫跨認知、動機、[[affective-computing|情意]]、�
 ### 情意與身心福祉層面的影響
 
 - **正面：** AI 能提供低壓力、隨需的協助，並減少提問的焦慮，支持[[well-being|身心福祉]]與信心。
-- **負面：** AI 使用與[[anxiety-and-stress|焦慮與壓力]]相關，包括對被取代的恐懼、不確定的評量，以及跟上的壓力。[[kim-ai-anxiety-comprehensive-analysis|AI 焦慮的綜合分析]]與[[aivaluate-anxiety-assessment-2026|AIvaluate]]等研究記錄了這些情意成本。圍繞 AI 使用的[[shame-guilt-ai-regulation-computing-education|羞恥與罪疚]]，可能導致隱藏與選擇性揭露，傷害誠實的投入與[[social-emotional-learning|社會情緒]]福祉。這些壓力是局部而社會性的，而不是明文寫下來的：見[[social-norms-ai-use|AI 使用的社會規範]]。評量情境還加上自己的壓力：[[harerimana-remote-proctoring-nursing-scoping-2026|一篇關於護理評量中遠距監考的範疇回顧]]發現，學生對連線品質與被誤指作弊感到焦慮，首次使用監考應用程式的人形容它令人焦慮，並表示在被監看時難以專注，而儘管有準備資源，仍有約五分之一遇到瀏覽器擴充功能或連線失敗。
+- **負面：** AI 使用與[[anxiety-and-stress|焦慮與壓力]]相關，包括對被取代的恐懼、不確定的[[assessment|評量]]，以及跟上的壓力。[[kim-ai-anxiety-comprehensive-analysis|AI 焦慮的綜合分析]]與[[aivaluate-anxiety-assessment-2026|AIvaluate]]等研究記錄了這些情意成本。圍繞 AI 使用的[[shame-guilt-ai-regulation-computing-education|羞恥與罪疚]]，可能導致隱藏與選擇性揭露，傷害誠實的投入與[[social-emotional-learning|社會情緒]]福祉。這些壓力是局部而社會性的，而不是明文寫下來的：見[[social-norms-ai-use|AI 使用的社會規範]]。評量情境還加上自己的壓力：[[harerimana-remote-proctoring-nursing-scoping-2026|一篇關於護理評量中遠距監考的範疇回顧]]發現，學生對連線品質與被誤指作弊感到焦慮，首次使用監考應用程式的人形容它令人焦慮，並表示在被監看時難以專注，而儘管有準備資源，仍有約五分之一遇到瀏覽器擴充功能或連線失敗。
 
 ### 身分認同層面的影響
 
@@ -76,10 +81,10 @@ AI 對學生的影響橫跨認知、動機、[[affective-computing|情意]]、�
 ### 學術誠信與公平層面的影響
 
 - **負面：** AI 促成新的[[academic-integrity|學術不端]]形式（AI 生成的文章、未經授權的完成），引發關於[[reduce-ai-cheating|偵測與減少]]的辯論。這與[[equity-in-ai-education|公平]]相互作用：對 AI 工具取用機會與理解的不平等，可能擴大學生之間的差距。
-- **某項使用是否算作弊，取決於學科。** 一篇涵蓋 89 項研究的[[meta-analysis-systematic-review|系統性回顧]]發現，[[stem-education|STEM]]學生對「AI 能改善表現」的淨同意度為 +42%，而[[humanities-education|人文]]學生對「AI 使用構成作弊」的淨同意度最高（+44%），對「引發倫理顧慮」亦然（+58%）（[[ai-tools-academic-work-cheating-2026|Padhy (2026)]]）。因此，一門課程的誠信問題，有一部分是學科判斷，而不是固定標準——這也是為什麼學生遇到的規則，會因系所而有差異，其程度不亞於因政策而有差異。
+- **某項使用是否算作弊，取決於學科。** 一篇涵蓋 89 項研究的[[meta-analysis-systematic-review|系統性回顧]]發現，[[stem-education|STEM]]學生對「AI 能改善表現」的淨同意度為 +42%，而[[humanities-education|人文]]學生對「AI 使用構成作弊」的淨同意度最高（+44%），對「引發[[ethics|倫理]]顧慮」亦然（+58%）（[[ai-tools-academic-work-cheating-2026|Padhy (2026)]]）。因此，一門課程的誠信問題，有一部分是學科判斷，而不是固定標準——這也是為什麼學生遇到的規則，會因系所而有差異，其程度不亞於因政策而有差異。
 - **正面／建設性：** AI 能支持[[authentic-assessment|真實]]、[[process-oriented-assessment|歷程導向]]的評量與[[reflection|反思實作]]（例如[[pedlow-genai-selfassessment-2026|引導式自我評量]]），把誠信顧慮轉化為[[ai-literacy|AI 素養]]與責任感的機會。
 
-學生對誠信的理解，比不端行為的框架所暗示的更不穩定。[[mulisa-students-genai-integrity-perspectives-2026|Mulisa 與 Mezgebu（2026）]]訪談一所衣索比亞大學的 27 位大學部學生，發現學生群體自身意見分歧：幾乎所有人都使用 GenAI，或看過同儕使用，且多數認為它提升了他們的成績。少數人把課程作業上的使用稱為不端行為，而最尖銳、也最普遍共享的抱怨是公平——使用 AI 的人分數高於誠實做作業的學生。這讓一些人形容它扼殺了自己的勤勉感，而一位參與者不確定「我們到底是在從 AI 的使用中受益，還是在受害」。程序面也很重要：[[munoz-misconduct-allegation-evidence-2026|Munoz 等人（2026）]]編碼 1,162 件 GenAI 不端案例，發現最常被引用的證據——偵測器輸出、相似度報告、AI 典型內容模式——證明力最弱，而且在流程中沒有最低證據門檻的情況下，證據單薄的學生被推向申訴。過度涵蓋的定義會擴大這種暴露：[[wright-transcription-not-generation-2026|Wright（2026）]]顯示，針對「[[generative-ai|生成式 AI]]」的禁令，可能捕捉到只是轉換學生自己已撰寫作品格式的工具，而這種過度涵蓋對身心障礙學生與[[equity-in-ai-education|公平]]上處於弱勢的學生衝擊最大。[[sharma-judgment-visible-genai-assessment-2026|Sharma（2026）]]指出了建設性的出路，把誠信視為一種[[pedagogy|教學]]實作，透過[[evaluative-judgment|評價判斷]]來實踐——附註解的決策軌跡、驗證、[[oral-assessment|口試答辯]]、版本歷史——而不是透過監控取得的遵從。
+學生對誠信的理解，比不端行為的框架所暗示的更不穩定。[[mulisa-students-genai-integrity-perspectives-2026|Mulisa 與 Mezgebu（2026）]]訪談一所衣索比亞[[higher-ed|大學]]的 27 位[[undergraduate-education|大學部學生]]，發現學生群體自身意見分歧：幾乎所有人都使用 GenAI，或看過同儕使用，且多數認為它提升了他們的成績。少數人把課程作業上的使用稱為不端行為，而最尖銳、也最普遍共享的抱怨是公平——使用 AI 的人分數高於誠實做作業的學生。這讓一些人形容它扼殺了自己的勤勉感，而一位參與者不確定「我們到底是在從 AI 的使用中受益，還是在受害」。程序面也很重要：[[munoz-misconduct-allegation-evidence-2026|Munoz 等人（2026）]]編碼 1,162 件 GenAI 不端案例，發現最常被引用的證據——偵測器輸出、相似度報告、AI 典型內容模式——證明力最弱，而且在流程中沒有最低證據門檻的情況下，證據單薄的學生被推向申訴。過度涵蓋的定義會擴大這種暴露：[[wright-transcription-not-generation-2026|Wright（2026）]]顯示，針對「[[generative-ai|生成式 AI]]」的禁令，可能捕捉到只是轉換學生自己已撰寫作品格式的工具，而這種過度涵蓋對身心障礙學生與[[equity-in-ai-education|公平]]上處於弱勢的學生衝擊最大。[[sharma-judgment-visible-genai-assessment-2026|Sharma（2026）]]指出了建設性的出路，把誠信視為一種[[pedagogy|教學]]實作，透過[[evaluative-judgment|評價判斷]]來實踐——附註解的決策軌跡、驗證、[[oral-assessment|口試答辯]]、版本歷史——而不是透過監控取得的遵從。
 
 驗證能改變學生對這個問題的體驗：一個要求他們解釋自己作業的請求，起初被讀成指控，但一旦課程大綱事先把它框定為教學法而非監控，他們就更開放地揭露 AI 使用，並把作業當成學習任務——而這一切發生在五到十分鐘的對話裡（[[best-response-student-ai-dialog-2026|Mandernach, 2026]]）。
 
@@ -93,7 +98,7 @@ AI 對學生的影響橫跨認知、動機、[[affective-computing|情意]]、�
 - **正面：** AI 能幫助學生建立可在 AI 整合職場中遷移的技能——[[lodge-adaptive-capabilities-genai-future-2026|適應性能力]]，例如[[ai-literacy|AI 素養]]、[[distributed-cognition|分散式認知]]與[[metacognition|後設認知]]——並提高對 AI 技能準備度的期待（[[ithaka-sr-ai-skills-college-graduates-2026|對畢業生 AI 技能的期待]]）。
 - **負面：** 過度依賴或未加反思的 AI 經驗，可能讓學生在沒有 AI 時能力更差、獨立推理的練習更少，並對自己的能力感到不確定（見[[ai-misuse-learning-harm|AI 誤用與學習傷害]]）。
 
-**整體而言：** 同一項 AI 工具可能支持學生，也可能削弱學生，取決於設計與使用。貫穿其中的護欄，是讓學習者持續做認知上重要的工作，同時把 AI 用於支援（[[scaffolding|鷹架，而非替代]]），並關注影響的完整範圍——而不只是表現。有一種配置改變了經驗的起點：當 AI 生成的是課程讀物本身，而不是協助作業時，學生成為自己[[curriculum-design|課程]]的稽核者。在[[sidorkin-ai-generated-course-readings-2026|Sidorkin（2026）]]的研究所課程中，學生重視生成文本的脈絡特異性與可調整性，75% 同意自己學到的比在沒有 AI 夥伴的類似課程中更多，然而他們必須從脈絡推斷來源品質，因為維基百科連結與同儕審查引用出現在同一份清單裡卻沒有標示，而 24 位調查受訪者中有四位使用依賴性的語言，其中一位形容自己「有點在依賴 AI 來獲得安心感與結構」。
+**整體而言：** 同一項 AI 工具可能支持學生，也可能削弱學生，取決於設計與使用。貫穿其中的護欄，是讓學習者持續做認知上重要的工作，同時把 AI 用於支援（[[scaffolding|鷹架，而非替代]]），並關注影響的完整範圍——而不只是表現。有一種配置改變了經驗的起點：當 AI 生成的是課程讀物本身，而不是協助作業時，學生成為自己[[curriculum-design|課程]]的稽核者。在[[sidorkin-ai-generated-course-readings-2026|Sidorkin（2026）]]的研究所課程中，學生重視生成文本的脈絡特異性與可調整性，75% 同意自己學到的比在沒有 AI 夥伴的類似課程中更多。然而他們必須從脈絡推斷來源品質，因為維基百科連結與同儕審查引用出現在同一份清單裡卻沒有標示，而 24 位調查受訪者中有四位使用依賴性的語言，其中一位形容自己「有點在依賴 AI 來獲得安心感與結構」。
 
 學生所經歷的最長期成果——下學期是否回來、是否累積學分、是否畢業——屬於機構層面而非教學層面，而[[student-support-and-success|學生支持與成功]]追蹤 AI 支持如何影響它們：任務完成度容易移動，持續就學與畢業則遠不然。
 

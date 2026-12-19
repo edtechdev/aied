@@ -1,11 +1,14 @@
 ---
 title: "AI 如何支持我課程中的身心障礙與神經多樣學習者？"
 created: "2026-12-02T21:30:00-05:00"
-updated: "2026-12-16T21:11:41-05:00"
+updated: "2026-12-19T13:30:44-05:00"
 translation_of: "faqs/ai-disabled-neurodivergent-learners"
-source_updated: "2026-12-16T03:20:22-05:00"
+source_updated: "2026-12-18T15:17:04-05:00"
 translation_note: "此頁面為英文頁面的機器翻譯，尚未經母語者審閱。"
 connected_faqs: [equity-ethics-pedagogical-safety-research, reducing-over-reliance]
+connected_concepts: [ocr-handwriting-recognition]
+connected_podcasts: [the-illusion-of-universal-access]
+connected_videos: [ai-in-education-equity]
 weight: 65
 type: faq
 methods: [meta-analysis-systematic-review]
@@ -15,6 +18,10 @@ audience: [instructors, instructional designers]
 level: [higher ed, k 12, special education]
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: translation
+    date: "2026-12-19"
+    agent: hermes-agent
   - model: deepseek/deepseek-v4.1-flash-1017
     role: translation
     date: "2026-12-02"
@@ -33,7 +40,7 @@ ai_assist:
 
 學習調整通知書上寫著一位學生、一門課，和一個你從沒聽過的工具。或者，有位學生合理地問：在計時考試裡，他能不能繼續用他的語音轉文字軟體，而你課程的 AI 規則寫的是任何 AI 一律不准。又或者，無障礙辦公室希望週五前得到答覆：要不要採購一套閱讀工具，而廠商的證據是另一所校園的一句推薦。
 
-能在這三種情況下都站得住的答案：從任務本身製造的障礙出發，使用真正被測量過的工具，並且把你採用的任何東西教會。有兩條規則比任何產品選擇都重要。在 AI 政策裡把語音轉文字與 OCR 明確列為獨立的調整措施，並且給作業結構，而不是要學生自己揣摩。對證據要保持清醒：最強的數字來自 PK-12 特殊教育情境，且多為生成式 AI 之前的工具，而高等教育文獻則是一張「試過什麼」的地圖。
+能在這三種情況下都站得住的答案：從任務本身製造的障礙出發，使用真正被測量過的工具，並且把你採用的任何東西教會。有兩條規則比任何產品選擇都重要。在 AI 政策裡把語音轉文字與 [[ocr-handwriting-recognition|OCR]] 明確列為獨立的調整措施，並且給作業結構，而不是要學生自己揣摩。對證據要保持清醒：最強的數字來自 PK-12 特殊教育情境，且多為生成式 AI 之前的工具，而高等教育文獻則是一張「試過什麼」的地圖。
 
 ## 簡短版
 
@@ -101,7 +108,7 @@ ai_assist:
 
 因此一條寫成「不得使用 AI」的規則，可能收回學生產出可辨識作品的主要手段。目前沒有人測量過這種取代的規模，而這正是要把話講清楚、而不是等數字的理由。在政策裡把轉錄與 OCR 列為獨立的調整措施，與起草禁令並列，讓這兩個問題分開決定。這對機構造成的風險，屬於[[legal-issues-and-risks|法律議題與風險]]。
 
-在多數文件裡，這是改一行就能解決的事，而它是政策裡後果最重的一行。
+把這條規則套在實際的作業上試試看。學生能不能把一段手寫文字轉成文字、聽它、改正一個被誤讀的字，然後在關閉改寫的情況下提交？如果軟體把這些功能綁在一起，就提供一個可用的方式讓學生提交原始版本。
 
 ## 在作業預設了結構的地方，把結構給出來
 

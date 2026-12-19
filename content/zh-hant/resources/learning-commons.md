@@ -1,9 +1,9 @@
 ---
 title: "Learning Commons"
 created: "2026-12-02T21:30:00-05:00"
-updated: "2026-12-02T21:30:00-05:00"
+updated: "2026-12-19T13:30:44-05:00"
 translation_of: "resources/learning-commons"
-source_updated: "2026-11-05T02:05:00-05:00"
+source_updated: "2026-12-17T13:51:04-05:00"
 translation_note: "此頁面為英文頁面的機器翻譯，尚未經母語者審閱。"
 type: resource
 summary: "為教育產品提供的開放 AI 基礎設施：涵蓋標準與課程的知識圖譜、為 LLM 輸出打分的評估器、供教師工作流程使用且不綁定模型的代理技能，以及可把課程載入學習管理系統的 Curriculum Sync。"
@@ -22,6 +22,10 @@ level: [k 12]
 confidence: high
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: translation
+    date: "2026-12-19"
+    agent: hermes-agent
   - model: deepseek/deepseek-v4.1-flash-1017
     role: translation
     date: "2026-12-02"
@@ -39,7 +43,7 @@ connected_concepts: [curriculum-design, open-source, educational-nlp, agentic-ai
 
 **在學生看到之前先為生成輸出打分。** **Evaluators** 量測 [[llm|LLM 輸出]]的各種屬性——文本複雜度、[[feedback|回饋]]、標準對齊與可遷移能力（durable skills）——並以 Python 與 TypeScript SDK 的形式發布於 npm 與 PyPI。實務上，它們可在提示或模型更動時作為回歸檢查、在候選模型之間做比較，或作為生成題目與說明的過濾器。
 
-**把教師工作流程打包。** **Agent Skills** 以開放、不綁定模型的格式，打包指示、參考資料與[[guardrails|護欄]]：理解檢核、分層的課程差異化、符合標準的教案，以及備課。它們可以直接放進代理框架，也可以當作現成的範本，用來了解一套可靠的課堂工作流程需要多少結構。
+**用 Agent Skills 打包教師工作流程。** Learning Commons 發布 [Agent Skills](https://github.com/learning-commons-org/agent-skills)：開放、不綁定模型的技能，透過為特定教師工作流程打包指示、參考資料與[[guardrails|護欄]]，幫助 AI 助理產出符合標準的 K-12 教材。目前這套技能涵蓋五項工作：產生簡短的數學理解檢核、依現有教案所引用的標準稽核並修正它、把一課差異化為低於／達到／高於精熟三個層級、建立符合標準的教案，以及讓教師預先設想現有課程中學生可能遇到的困難。這些技能採用開放的 Agent Skills 格式——可用 `npx skills add learning-commons-org/agent-skills` 安裝，並在 Claude Code、Cursor 或 Codex 中使用——還能透過選用的 MCP 伺服器取用知識圖譜。儲存庫在 `evals/` 中附有評估規準，而[文件](https://docs.learningcommons.org/agent-skills/understanding-agent-skills/introduction)說明了這些技能與使用情境；最初的技能與規準是與 Anthropic 共同開發的。
 
 **把課程搬進學習管理系統。** Curriculum Sync 是平台端的步驟，把一份標準對照圖變成課程在 LMS 裡真正可用的東西。
 

@@ -1,7 +1,7 @@
 ---
 title: "Playlab"
 created: "2026-09-22T12:00:00-04:00"
-updated: "2026-11-29T16:25:00-05:00"
+updated: "2026-12-19T13:30:44-05:00"
 type: resource
 summary: "一个非营利的创作平台：教育者在这里构建、分享和评估自己的 AI 应用，应用扎根于自己的课程、运行在自己选择的模型上，并内置了教师可见性。"
 url: https://www.playlab.ai/
@@ -22,6 +22,10 @@ translation_of: resources/playlab
 translation_note: "本页是英文页面的机器翻译，尚未经母语者审校。"
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: translation
+    date: "2026-12-19"
+    agent: hermes-agent
   - model: deepseek/deepseek-v4.1-flash
     role: translation
     date: "2026-09-22"

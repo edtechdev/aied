@@ -1,17 +1,21 @@
 ---
 title: 具身学习
 created: "2026-08-13T18:49:42-04:00"
-updated: "2026-11-29T14:08:06-05:00"
+updated: "2026-12-19T13:30:44-05:00"
 type: concept
 foundations: [computational-thinking]
 pedagogy: [active-learning, embodied-learning, situated-learning]
 technology: [educational-robotics]
 confidence: high
 translation_of: concepts/embodied-learning
-source_updated: "2026-11-21T13:30:00-05:00"
+source_updated: "2026-12-15T17:05:00-05:00"
 translation_note: "本页是英文页面的机器翻译，尚未经母语者审校。"
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: translation
+    date: "2026-12-19"
+    agent: hermes-agent
   - model: deepseek/deepseek-v4.1-flash-1017
     role: translation
     date: "2026-11-29"
@@ -65,9 +69,24 @@ connected_articles: [fonteles-embodied-learning-human-in-the-loop-multimodal-202
 
 - **AI 大多是在观看身体，而不是加入身体。** 在一项对 23 项 AI 用于具身学习研究的 PRISMA 综述中，40 个被编码的 AI 角色以感知为主：分析与评价占 40.0%，识别与检测占 22.5%，而在活动内部行动的角色只占 35.0%（反馈与教练 15.0%、互动 12.5%、内容创作 7.5%）。剔除三篇低评级与四篇无法评估的论文后，互动降至 6.7%，内容创作降至 3.3%，因此 AI 加入具身回路的证据建立在最弱的论文之上（[[kim-ai-embodied-learning-review-2026|Kim 与 Han（2026）]]）。
 
-- **最具身体性的文献最少测量身体。** 在 32 个结果标签中，认知结果占 43.8%，情感结果占 34.4%，心理运动结果占 21.9%，这一排序在 16 篇评级较高的论文中依然成立（25 个标签中的 24.0%）。作者归咎于选择心理运动测量的困难，以及优先重视认知增益的习惯，而不是身体技能上的效应微弱。所综述的系统没有一个是为学习者共同行动而设计的；出现的协作是[[teacher-role|教师]]与 AI 之间的合作（[[kim-ai-embodied-learning-review-2026|Kim 与 Han（2026）]]）。
+- **最具身体性的文献最少测量身体。** 在 32 个结果标签中，认知结果占 43.8%，情感结果占 34.4%，心理运动结果占 21.9%，这一排序在 16 篇评级较高的论文中依然成立（25 个标签中的 24.0%）。作者归咎于选择心理运动测量的困难，以及优先重视认知增益的习惯，而不是身体技能上的效应微弱。所综述的系统没有一个是为[[learners|学习者]]共同行动而设计的；出现的协作是[[teacher-role|教师]]与 AI 之间的合作（[[kim-ai-embodied-learning-review-2026|Kim 与 Han（2026）]]）。
 
 具身学习连接到[[educational-robotics|教育机器人（Robots in education）]]、[[educational-robotics|教育机器人（Robots in education）]]、[[educational-robotics|教育机器人（Robots in education）]]、[[active-learning|主动学习]]、[[experiential-learning|体验式学习]]、[[situated-learning|情境学习]]、[[distributed-cognition|分布式认知]]、[[computational-thinking|计算思维]]和[[social-emotional-learning|社会情感学习]]。
+
+## 实践启示
+
+教师可以让学生在仅处理语言的 AI 促进者加入之前先搭建一个物理模型，然后用促进者把该模型应用到一个新现象。
+
+课程设计者可以围绕活动及其分组来组织一堂具身课，因为机器人特征并未调节学习，而小组形式胜过一对一安排。
+
+测评设计者可以在判断概念理解时，把手势或动作证据与言语一并收集，并可以在用于有后果的决定之前先验证编码方案。
+
+教学设计师可以指定一个参与活动的 AI 角色，而不是只感知或评估学习者，因为观察者角色在被综述的系统中占主导。
+
+研究者可以加入心理运动结果测量以及学习者共同行动的设计，因为认知结果占据了大多数标签，而同伴协作几乎缺席。
+
+教师教育者可以培养教师注意到一个流畅的促进者何时发明了未被测量的数值，或完成了没有身体参与的物理循环，并坚持以动手探究为先。
+
 
 ## 常见误解
 

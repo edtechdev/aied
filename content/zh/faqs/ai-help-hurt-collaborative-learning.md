@@ -1,7 +1,7 @@
 ---
 title: "在我的课程中，AI如何帮助或损害协作学习？"
 created: "2026-11-24T08:05:00-05:00"
-updated: "2026-11-29T04:35:00-05:00"
+updated: "2026-12-19T13:30:44-05:00"
 type: faq
 connected_faqs: [group-work-ai, asynchronous-online-courses-ai]
 weight: 80
@@ -18,6 +18,10 @@ translation_of: faqs/ai-help-hurt-collaborative-learning
 source_updated: "2026-11-26T04:20:00-05:00"
 translation_note: "本页是英文页面的机器翻译，尚未经母语者审校。"
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: translation
+    date: "2026-12-19"
+    agent: hermes-agent
   - model: meituan/longcat-2.5:free
     role: translation
     date: "2026-11-24"

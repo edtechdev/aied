@@ -1,9 +1,9 @@
 ---
 title: 科技採用模式
 created: "2026-12-09T04:44:03-05:00"
-updated: "2026-12-13T23:27:15-05:00"
+updated: "2026-12-19T13:30:44-05:00"
 translation_of: "concepts/technology-acceptance-model"
-source_updated: "2026-12-13T11:40:00-05:00"
+source_updated: "2026-12-16T13:41:20-05:00"
 translation_note: "此頁面為英文頁面的機器翻譯，尚未經母語者審閱。"
 contributors: [editor]
 type: concept
@@ -16,6 +16,10 @@ methods: [research-methods-aied]
 connected_concepts: [business-education, generative-ai, ai-literacy, student-experience, higher-ed, critical-thinking, ethics, trust, cognitive-offloading, self-determination-theory, research-methods-aied, student-modeling, framing-ai-use-for-students]
 connected_articles: [wang-ai-avatars-tam-doi-adoption-2026, high-school-genai-acceptance-tam-physics-2026, dai-genai-frenemy-teaching-autonomy-2026, akbaba-nursing-ai-experiences-tam-2026, saihi-ahmed-genai-adoption-personas-higher-ed-2026, tian-genai-learning-adoption-pathways-2026, lee-wu-gender-motivation-genai-achievement-2026, alrahmi-org-drivers-ai-adoption-he-2026, tam-critical-use-genai-engineering-2026, socio-cognitive-genai-adoption-engineering-2026, ai-anxiety-strategic-regulation-writing-2026, genai-reliance-types-scale, llm-reliance-types-undergrad, acceptance-ai-english-tools-2026, genai-chatgpt-adoption-ethics-students-2026, mathematics-teachers-chatbot-motivation-2026, pre-service-science-teachers-ai-perceptions-2026, chen-preservice-teachers-chatgpt-lpa-2026, teo-ai-adoption-tertiary-meta-analysis-2026, determinants-chatgpt-use-higher-education-2026, jacome-vasconez-chatgpt-adoption-xai-2026, xai-teachers-trust-edtech-recommendations-2026, age-tiered-ai-literacy-guidebooks-2026, risk-perception-genai-perceived-benefits-2026, capability-decision-model-teacher-readiness-2026, teachers-ai-belief-profiles-talis-2024-2026, genai-learning-procrastination-planned-behavior-2026, kim-overtrust-ai-literacy-2026, isbulan-ai-self-efficacy-acceptance-literacy-2026, chu-design-students-ai-agent-tam-ttf-2026, zhang-ai-enhanced-systems-adoption-ann-nca-2026, pinedo-genai-adoption-marketing-students-2026, stalboerger-faculty-perceptions-2026, reding-discussion-boards-tam-ai-analytics-2026, ai-conversational-interfaces-information-seeking-2026, emadeldeen-ai-intention-business-tam-2026, liu-genai-learning-satisfaction-chain-mediation-2026, rosli-genz-ai-adoption-self-efficacy-trust-2026, de-la-cruz-ai-adoption-supported-learning-2026, lu-genai-acceptance-disciplinary-contexts-2026, mahande-multidimensional-ai-literacy-tam-2026, tang-acceptance-genai-institution-wide-2026, course-chatbot-sport-science-seldom-used-2026, yu-ma-cognitive-outsourcing-teacher-identity-2026]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: translation
+    date: "2026-12-19"
+    agent: hermes-agent
   - model: deepseek/deepseek-v4.1-flash-1017
     role: translation
     date: "2026-12-09"
@@ -27,7 +31,7 @@ ai_assist:
 ---
 *此頁面為英文頁面的機器翻譯，尚未經母語者審閱。*
 
-> **科技採用模式** —— 解釋與預測個人及機構為何接受、採用並持續使用新[[ai-technologies|科技]]的理論家族，其中以**科技接受模式（TAM）**應用最廣。在[[ai-education|教育中的 AI]]裡，它們是追問學習者、教師與組織為何採用[[generative-ai|生成式 AI]]工具的標準透鏡；這些理論最好合在一起處理，因為生成式 AI 採用研究援引的是這個家族中的好幾位成員，而不是單一一個。
+> **科技採用模式** —— 解釋與預測個人及機構為何接受、採用並持續使用新[[ai-technologies|科技]]的理論家族，其中以**科技接受模式（TAM）**應用最廣。在[[ai-education|教育中的 AI]]裡，它們是追問[[learners|學習者]]、教師與組織為何採用[[generative-ai|生成式 AI]]工具的標準透鏡；這些理論最好合在一起處理，因為生成式 AI 採用研究援引的是這個家族中的好幾位成員，而不是單一一個。
 
 ## 值得思考的問題
 
@@ -49,11 +53,11 @@ ai_assist:
 TAM 由 Davis（1989）提出，透過兩個核心信念——**知覺有用性（PU）**與**知覺易用性（PEOU）**——來解釋採用，這兩個信念形塑使用者的**態度（ATT）**，再形塑**行為意圖（BI）**，最後才是實際使用。TAM 立基於資訊[[learning-environments-as-systems|系統理論]]（改編自理性行動理論），已成為教育中[[generative-ai|生成式 AI]]採用的主流架構。在教育領域的生成式 AI 研究中，它經常被延伸加入[[ai-literacy|AI 素養]]、[[trust|信任]]、社會影響、[[self-determination-theory|自我決定]]與**批判性使用**，以捕捉超越單純採用的採用複雜度。
 
 ### UTAUT / UTAUT2 / UTAUT3
-**整合型科技接受與使用理論**將 TAM 與先前八個模式整合為四個核心決定因素——績效期望、努力期望、社會影響與便利條件（UTAUT2 另加入享樂動機、價格價值與習慣；UTAUT3 再加入個人創新性）。UTAUT 被應用於教師與學生族群：[[mathematics-teachers-chatbot-motivation-2026|奧地利中學數學教師]]（448 位教師的 UTAUT）、[[pre-service-science-teachers-ai-perceptions-2026|迦納的職前科學教師]]（UTAUT + TPB），以及[[tian-genai-learning-adoption-pathways-2026|賴索托的學生]]（UTAUT3 + ARCS，使用 PLS-SEM 與 fsQCA）。[[jacome-vasconez-chatgpt-adoption-xai-2026|Jácome-Vásconez 等人]]以可解釋 AI（隨機森林、SHAP、NCA、IPMA、K-Means）延伸 UTAUT2，對象為 522 位大學生，發現**習慣**是 ChatGPT 意圖的最強預測因子，並顯示**努力期望是必要條件，而非線性驅動因子**——唯有當 XAI 補足迴歸分析時，這個結果才看得見。
+**整合型科技接受與使用理論**將 TAM 與先前八個模式整合為四個核心決定因素——績效期望、努力期望、社會影響與便利條件（UTAUT2 另加入享樂動機、價格價值與習慣；UTAUT3 再加入個人創新性）。UTAUT 被應用於教師與學生族群：[[mathematics-teachers-chatbot-motivation-2026|奧地利中學數學教師]]（448 位教師的 UTAUT）、[[pre-service-science-teachers-ai-perceptions-2026|迦納的職前科學教師]]（UTAUT + TPB），以及[[tian-genai-learning-adoption-pathways-2026|賴索托的學生]]（UTAUT3 + ARCS，使用 PLS-SEM 與 fsQCA）。[[jacome-vasconez-chatgpt-adoption-xai-2026|Jácome-Vásconez 等人]]以可解釋 AI（隨機森林、SHAP、NCA、IPMA、K-Means）延伸 UTAUT2，對象為 522 位[[higher-ed|大學生]]，發現**習慣**是 ChatGPT 意圖的最強預測因子，並顯示**努力期望是必要條件，而非線性驅動因子**——唯有當 XAI 補足迴歸分析時，這個結果才看得見。
 
 **在已採用的樣本中，習慣撐起整個模式，期望因素則沉寂下來。** [[pinedo-genai-adoption-marketing-students-2026|Pinedo 等人（2026）]]在兩所拉丁美洲大學的 310 位[[business-education|行銷系學生]]身上檢驗 UTAUT2：習慣對意圖的預測為 β = 0.426、對使用的預測為 β = 0.412，意圖對使用的預測為 0.324。績效期望（0.037）、努力期望（0.054）與社會影響（0.048）皆不顯著，而該模式解釋了意圖 R² = 0.665、使用 0.707 的變異量。作者將這些虛無路徑解讀為該族群已採用工具所造成的變異數限制；結果變項是[[self-report-measures|自陳]]使用，而非記錄下來的行為。
 
-**在資源匱乏的環境中，撐起情感路徑的是焦慮，而不是社會影響。** 一項以 350 位迦納人文領域[[undergraduate-education|大學部學生]]為對象的 UTAUT 延伸研究發現，績效期望是意圖的最強預測因子（β = 0.377），努力期望居次（β = 0.281），社會影響為虛無（β = −0.038），數位學習焦慮則為 β = −0.281（[[davor-digital-learning-anxiety-utaut-genai-ghana-2026|Davor 等人，2026]]）。努力期望同時降低了焦慮（β = −0.126），因此易用性有一部分是透過降低焦慮而發揮作用。
+**在資源匱乏的環境中，撐起情感路徑的是焦慮，而不是社會影響。** 一項以 350 位迦納[[humanities-education|人文]]領域[[undergraduate-education|大學部學生]]為對象的 UTAUT 延伸研究發現，績效期望是意圖的最強預測因子（β = 0.377），努力期望居次（β = 0.281），社會影響為虛無（β = −0.038），數位學習焦慮則為 β = −0.281（[[davor-digital-learning-anxiety-utaut-genai-ghana-2026|Davor 等人，2026]]）。努力期望同時降低了焦慮（β = −0.126），因此易用性有一部分是透過降低焦慮而發揮作用。
 
 ### 計畫行為理論（TPB）
 TPB 透過態度、主觀規範與知覺行為控制來解釋意圖。在 AI 採用研究中，它經常與 TAM／UTAUT 搭配使用——例如[[genai-chatgpt-adoption-ethics-students-2026|Rizun 等人]]整合 TAM、TPB、UTAUT 與 FATE（[[bias-mitigation|公平性]]、問責、透明、倫理）架構，以建模學生採用 ChatGPT 的行為與[[ethics|倫理]]驅動因素。
@@ -77,7 +81,7 @@ TOE 將採用置於科技、組織與環境脈絡的形塑之下——是研究�
 - **以個人為中心的剖面：** 有別於以變項為中心的模式，[[saihi-ahmed-genai-adoption-personas-higher-ed-2026|Saihi 與 Ahmed]]將生成式 AI 採用者分群為不同的人物誌，而[[chen-preservice-teachers-chatgpt-lpa-2026|Chen 等人]]使用[[latent-profile-analysis|潛在剖面分析]]，在職前教師中辨識出四種 ChatGPT 接受剖面——顯示這個領域已走出單一模式、線性解釋的框架。
 - **跨文化驗證：** [[motivation-shape-future-education-ai-switzerland-china|Martínez-Moreno 等人]]在瑞士與中國之間跨文化驗證與採用相關的動機構念。
 - **與期望中介並列的一條知識中介：** [[isbulan-ai-self-efficacy-acceptance-literacy-2026|İşbulan 等人（2026）]]在土耳其 622 位大學部學生中，把[[ai-literacy|AI 素養]]置於[[self-efficacy|AI 自我效能]]與接受之間。間接路徑顯著（B = 0.15，95% CI [0.12, 0.19]），並保留了一條直接路徑（B = 0.43，R² = 0.29）；接受也與[[anxiety-and-stress|AI 焦慮]]呈微弱負相關（B = -0.34，R² = 0.05）。下文關於[[trust-calibration|過度信任]]的研究是把信心導經績效期望，這項研究則是導經學生對這項科技的所知。
-- **心理相關因素：** [[acceptance-ai-english-tools-2026|Wu 等人]]延伸 TAM，將動機、[[self-efficacy|自我效能]]、焦慮與風險知覺連結到對 AI 輔助英語學習的接受。
+- **心理相關因素：** [[acceptance-ai-english-tools-2026|Wu 等人]]延伸 TAM，將動機、[[self-efficacy|自我效能]]、焦慮與風險知覺連結到對 AI 輔助[[language-learning|英語]]學習的接受。
 - **[[regulation|調節]]能力的批評：** [[ai-anxiety-strategic-regulation-writing-2026|Kim]]主張，以採用為中心的 TAM 模式把使用當成一個穩定的決定，然而有效的 AI 使用是持續判斷、修正與選擇性採用的過程——從而把[[ai-literacy|AI 素養]]重新框定為調節能力與[[critical-thinking|批判性思考]]，而不是接受。
 - **採用之後，接受序列可以反向運行，但結果仍然是知覺性的。** 在一項對 467 名工程大學生的橫斷面調查中，以共變異數結構方程模型分析，[[de-la-cruz-ai-adoption-supported-learning-2026|De La Cruz Mendoza 等人，2026]] 發現既有的 AI 使用與知覺有用性相關（0.935），有用性與投入相關（0.521），投入與知覺學業表現相關（0.257），序列間接關聯為 0.093。使用頻率與知覺表現的總關聯最大（0.558），而被解釋的 91.7% 變異量，是一個同一場次一次性收集的三題自評的變異量。0.935 這條路徑也是論文自己提出的警告：異質—同質特質比（HTMT）為 0.908，意味著這兩個構念幾乎無法區分，因此該模型讀起來是評價如何圍繞學生已在使用的工具彼此聚合，而不是使用為成就帶來了什麼。
 
@@ -86,7 +90,7 @@ TOE 將採用置於科技、組織與環境脈絡的形塑之下——是研究�
 - **ChatGPT 採用的機器學習決定因素：** 一套探索性機器學習方法檢視學生的知覺與人口背景如何與預期中的學術 ChatGPT 使用相關，並以 SHAP 分析辨識關鍵的學習相關構念——優先考量教育意義，而非極大化演算法表現（[[determinants-chatgpt-use-higher-education-2026|Verma 等人，2026]]）。
 
 - **[[explainable-ai|可解釋性]]與領域相關性作為教師接受的槓桿：** [[xai-teachers-trust-edtech-recommendations-2026|Feldman-Maggor 等人（2025）]]將自動化信任理論調適到教師對 AI 建議的接受，發現可理解性（由可解釋 AI 提升）與對某項 AI 分組工具的信任及接受皆呈正相關，而以[[curriculum-design|課程]]語言表達的領域驅動解釋，在三項指標上都優於資料驅動的特徵重要性解釋。接受另外也受到[[pedagogy|教學]]對齊與減輕工作負荷的潛力所驅動——這些是標準 TAM／UTAUT 構念鮮少捕捉的情境因素，更加強化了以脈絡與可解釋性延伸採用模式的理由。
-- **在教材層次測量接受（2026）。** [[age-tiered-ai-literacy-guidebooks-2026|Wang、Chuang 與 Wu（2026）]]將績效期望、努力期望、知覺趣味性與行為意圖操作化，用於 794 位[[k-12]]學生與 37 位教師使用的兩套分齡 AI 素養指南，以分樣本 EFA 與 CFA 驗證四因子結構，並支持 9-12 歲與 13-18 歲版本之間的測量恆等性。較年幼的學習者在這四個構念上都回報較高的水準，而趣味性是兩個族群中與意圖關聯最強的變項——在較年幼組中，趣味性對意圖的標準化係數超過 1.00，兩個構念之間的 HTMT 為 .950。作者將其解讀為構念重疊與可能的壓抑效果，而非巨大的效果量；這也提醒我們，套用到教材上的接受測量工具可能產生實證上糾纏不清的因子，使結構解釋變得複雜。
+- **在教材層次測量接受（2026）。** [[age-tiered-ai-literacy-guidebooks-2026|Wang、Chuang 與 Wu（2026）]]將績效期望、努力期望、知覺趣味性與行為意圖操作化，用於 794 位[[k-12]]學生與 37 位教師使用的兩套分齡 AI 素養指南，以分樣本 EFA 與 CFA 驗證四因子結構，並支持 9-12 歲與 13-18 歲版本之間的[[educational-measurement|測量]]恆等性。較年幼的學習者在這四個構念上都回報較高的水準，而趣味性是兩個族群中與意圖關聯最強的變項——在較年幼組中，趣味性對意圖的標準化係數超過 1.00，兩個構念之間的 HTMT 為 .950。作者將其解讀為構念重疊與可能的壓抑效果，而非巨大的效果量；這也提醒我們，套用到教材上的接受測量工具可能產生實證上糾纏不清的因子，使結構解釋變得複雜。
 
 在一項針對 22 位教師的兩波訪談研究中，對 AI 知道得更多，反而讓部分人更謹慎而非更接受，逆轉了模式所假設「從經驗到易用性」的方向（[[stalboerger-faculty-perceptions-2026|Stalboerger 等人，2026]]）。
 
@@ -97,6 +101,8 @@ TOE 將採用置於科技、組織與環境脈絡的形塑之下——是研究�
 TAM 偏重認知，也使其未能充分捕捉 AI 使用的情感與關係面向。一項[[akbaba-nursing-ai-experiences-tam-2026|針對護理系學生與教師的質性研究]]發現，除了 TAM 的四個經典構念之外，參與者——主要是學生——還把 AI 描述為心理社會支持的來源：壓力下的情緒慰藉，以及一個可供反思的保密空間。這把知覺有用性從表現增益延伸到[[well-being|身心福祉]]，而且是在高壓的[[professional-training|專業訓練]]情境之中，顯示採用模式應關注情感與心理社會因素，而不只是工具性效用。
 
 **[[agency|自主性]]知覺與風險趨避作為工具特定的延伸。** 一項涵蓋 27 個國家與地區、287 位有生成式 AI 經驗教師的[[mixed-methods-research|混合方法]]調查（[[dai-genai-frenemy-teaching-autonomy-2026|Dai 等人（2026）]]）把 TAM 延伸到模式家族幾乎未曾觸及的方向：工具本身的知覺*自主性*。在經典構念之外加入知覺人工自主性（教師相信生成式 AI 能多獨立地完成一項指定教學任務）與風險趨避後，其精煉後的結構模式解釋了行為意圖 79.8% 的變異量（χ²(97) = 202.597，CFI =.963，TLI =.954，RMSEA =.062，SRMR =.041），知覺有用性依然居於主導（PU → BI β =.832，p <.001），而易用性則回饋到有用性（PEU → PU β =.479）。真正有啟發性的是那些繞道。人工自主性並未直接作用於意圖（β =.026，ns），而是經由有用性發揮作用（AA → PU β =.188，p <.001；間接 AA → PU → BI =.156，95% CI [.082,.240]）——把生成式 AI 看得更有能力的教師，認為它更有用，而不是更可直接採用。風險趨避降低了意圖（RA → BI β = −.163，p <.001），卻沒有降低知覺有用性（RA → PU ns），因為教師的顧慮集中在*學生*的使用——作弊與[[academic-integrity|誠信]]、基礎知識與高階思考被削弱、[[hallucination-risk|幻覺]]、人際互動減少，以及倫理、法律與[[equity-in-ai-education|公平]]風險——而不是他們自己的使用。易用性整體上不顯著（PEU → BI β =.068），但在 225 位實際曾在教學中使用 AI 的教師之間顯著（β =.138，p <.05），這是熟悉的模式：努力只有在真正遭遇之後才會留下紀錄；態度則因與意圖的相關（r =.929）破壞區辨效度而必須被刪除。教師把生成式 AI 放在半自主的層級（130 位選第 2 級「教師協助」；94 位選第 3 級「部分自動化」；一位選第 6 級），並堅持採用決定應個案判斷。TAM 仍能很好地預測意圖，但對面向教師的 AI 而言，真正能推動結果的構念是工具特定的：工具看起來有多自主，以及風險附著在誰的使用上。作者的「亦敵亦友」標籤——作為支持工具而受重視，作為自主代理而被不信任——正是上述學生端延伸的教師端對應物。
+
+**從採用轉向讓渡模式。** [[yu-ma-cognitive-outsourcing-teacher-identity-2026|Yu 與 Ma（2026）]]把 AIDUA 延伸到 452 位中國大學教師，將其中的態度前因替換為認知外包，並把評估替換為知覺到的認知所有權與後設認知怠惰。外包程度越高，所有權越低（β = −0.41）、怠惰越高（β = 0.44），而這兩個評估變項與科技焦慮及職業自我效能的關係方向相反。結果變項是專業身分與教學創新行為，而不是使用意圖，且兩條間接路徑沒有顯著差異。
 
 **風險知覺作為依構面而異的延伸。** 一份針對 814 位中國大學生的調查（[[risk-perception-genai-perceived-benefits-2026|Du、Ning、Shi 與 Chen（2026）]]）把認知評價理論與保護動機理論納入 TAM／UTAUT2，問的不是學生是否採用[[generative-ai|生成式 AI]]，而是他們從中獲得什麼。模式家族「風險一律抑制採用」的假設並不成立：風險知覺分裂為資訊、安全、技術、[[ethics|倫理]]與法律等構面，而這些構面對獲益的作用方向相反。安全風險——學生相信自己能透過[[privacy|隱私實務]]加以管理的威脅——與知覺到的學業協助及技能發展呈*正*相關，符合問題導向因應；而學習者難以查核的資訊風險，則透過迴避侵蝕了心理與情緒支持、日常生活與休閒方面的獲益。門檻分析進一步顯示，效果會在特定構面的切點之外改變正負號，而使用經驗獨立發揮作用：使用生成式 AI 超過一年的學生，在四個領域都回報較高的獲益。對接受研究而言，實務意涵是「知覺風險」作為構念太過粗略，無法建模——決定學生投入或退出的，是可控制性，而不是風險本身的存在。
 
@@ -124,7 +130,7 @@ TAM 偏重認知，也使其未能充分捕捉 AI 使用的情感與關係面向
 
 一項 2026 年的延伸加入了一個模式家族無處安放的預測因子：所在環境。在英國 245 位中國國際學生中，持續使用意圖如模式所預期般由滿意度與知覺有用性預測，但也直接由[[anxiety-and-stress|學業壓力]]、語言能力不足與社會孤立預測——這三者作為獨立路徑進入，未經由「確認」中介。壓力與滿意度是兩個各自獨立的加項，因此即使工具並未評價更好，意圖仍可能上升（[[zou-continuance-intention-speaking-practice-ai-2026|Zou 等人，2026]]）。
 
-一項採用測量可能配適良好，卻完全不含它看似要解釋的結果。在一項 1,828 位中國大學生的調查中，[[liu-genai-learning-satisfaction-chain-mediation-2026|Liu 及其同事]]發現生成式 AI 採用傾向對學習滿意度沒有直接路徑，該路徑估計值為 0.039 且不顯著，而總效果為 0.834。關聯是透過 AI 風險規避與自我調節學習，以及兩者之間的序列鏈來傳遞。對接受研究而言，後果是：一份通過驗證的工具可以預測某項科技的採用，卻對這項科技對學習有何助益一無所說，因為中介變項承載了全部效果，而接受構念一點也沒有承擔。
+一項採用測量可能配適良好，卻完全不含它看似要解釋的結果。在一項 1,828 位中國大學生的調查中，[[liu-genai-learning-satisfaction-chain-mediation-2026|Liu 及其同事]]發現生成式 AI 採用傾向對學習滿意度沒有直接路徑，該路徑估計值為 0.039 且不顯著，而總效果為 0.834。關聯是透過 AI 風險規避與[[self-regulated-learning|自我調節學習]]，以及兩者之間的序列鏈來傳遞。對接受研究而言，後果是：一份通過驗證的工具可以預測某項科技的採用，卻對這項科技對學習有何助益一無所說，因為中介變項承載了全部效果，而接受構念一點也沒有承擔。
 
 **自我效能與信任的影響可能凌駕經典 UTAUT 預測因子。** 在一項以馬來西亞 349 位 Z 世代大學生為對象的兩批樣本調查中，Rosli 及其同事在 UTAUT 中加入[[self-efficacy|自我效能]]與知覺[[trust|信任]]。自我效能是行為意圖的最強預測因子（β = 0.362），領先績效期望（0.292）與信任（0.141），而社會影響（0.041）與努力期望（0.163）不顯著（[[rosli-genz-ai-adoption-self-efficacy-trust-2026|Rosli 等人，2026]]）。意圖對使用的預測為 0.739，模式解釋了意圖 75.1%、使用 54.5% 的變異量。性別未調節任何受檢路徑；主修科系調節了績效期望與信任，兩者在非工程領域學生中都較強。
 
@@ -134,11 +140,23 @@ TAM 偏重認知，也使其未能充分捕捉 AI 使用的情感與關係面向
 
 **學習者能力可以作為位於信念上游的單一構念進入。** 大多數學習者側的擴充都是在 TAM 構念旁邊增加一個獨立變項。一項對印尼三所大學 528 位學生的調查則檢驗了 AI 素養的四個面向是否作為位於全部三項評價之前的單一反映性高階能力發揮作用（[[mahande-multidimensional-ai-literacy-tam-2026|Mahande 等（2026）]]）。覺察、使用技能、批判性理解與倫理覺察在一個非連通的兩階段 PLS-SEM 中，於單一構念上的負荷介於 .860 與 .884 之間。此共享能力與知覺易用性的關聯最強（β = .777, f² = 1.519），其次是知覺有用性（.406, f² = .182）與態度（.276, f² = .062）。
 
-在 TAM 鏈條內部，態度承擔了通往意圖的直接路徑（.510, f² = .333），而有用性只保留了一條很小的直接路徑（.110, p = .028, f² = .013）。作者將此解讀為：學生認為工具有用，但在評量規則與隱私問題仍未解決時，並不打算日常使用。易用性路徑也是該研究的薄弱之處：其素養與易用性之間的異質—單質比率（HTMT）為 .880，兩個構念都來自同一次施測的同一份自陳量表，只有縱貫性或基於表現的研究才能把能力與共同方法變異分開。該論文是預印本，其係數是橫斷面關聯而非效果。
+在 TAM 鏈條內部，態度承擔了通往意圖的直接路徑（.510, f² = .333），而有用性只保留了一條很小的直接路徑（.110, p = .028, f² = .013）。作者將此解讀為：學生認為工具有用，但在[[assessment|評量]]規則與隱私問題仍未解決時，並不打算日常使用。易用性路徑也是該研究的薄弱之處：其素養與易用性之間的異質—單質比率（HTMT）為 .880，兩個構念都來自同一次施測的同一份自陳量表，只有[[longitudinal-research|縱貫性]]或基於表現的研究才能把能力與共同方法變異分開。該論文是預印本，其係數是橫斷面關聯而非效果。
 
 **鏈條的中間環節取決於要求學生判斷什麼。** 前述 Mahande 研究發現態度承載了意圖，而有用性幾乎不起作用。美國一所大學的全校性調查則反轉了這一點：在 189 位由九位 AI 教學研究員授課的學生中，有用性對態度的預測強到使易用性通往態度的直接路徑不顯著（[[tang-acceptance-genai-institution-wide-2026|Tang 等（2026）]]）。兩個樣本都處於教師已把 AI 建入課程的課堂，因此這不是母體上的對比，而是判斷對象上的對比：一般性能力對比特定課程的整合，而後者使價值、而不是便利，成為決定性的信念。Tang 的樣本也把易用性評得最高、變異最小，一旦工具變得熟悉，這會把所有接受路徑壓平。
 
 **課程聊天機器人可以拉高每一項意圖測量，卻仍舊乏人使用。** [[course-chatbot-sport-science-seldom-used-2026|Ng、Wagstaff 與 Naval（2026）]]追蹤 85 位運動科學學生六週；41 位選擇課程專屬的聊天機器人，44 位照常上課。41 位全都試用過，46% 只用過一次，使用次數的中位數是兩次。在聊天機器人組內，信心、成功期望、成就價值、社會影響與歸屬感全都上升，但在前測調整之後，只有成就價值在組間有差異，而那項差異在 15 項成果的校正後並不成立。使用 AI 的意圖沒有改變。模型那條「信念到意圖再到使用」的鏈條，描述的是學生說了什麼，而不是他們做了什麼。
+
+## 實務意涵
+
+教師可以把採用調查讀成關於表示意圖的陳述，而不是關於學習或持續使用的陳述。一個課程聊天機器人提升了自願者每一項意圖測量，而其中多數人仍然只打開過一次。
+
+師資培育者可以提醒教職員：對 AI 知道得更多，可能讓某些同事變得更謹慎而非更願意接受，因此同儕支持應預期這種轉向。
+
+教師可以在重新設計軟體之前，先修改交給學生的題目，因為一個只要求重述的任務，無論由哪個平台承載，都會被讀成無意義的雜務。
+
+評量設計者可以在從工具中刪去某項之前，先問某個因子是必要條件，還只是一項優勢。門檻條件與排名很高的預測因子是不同的主張，而權重最強的一項不必正好標記出採用不可或缺的那個信念。
+
+行政人員可以停止把合併的採用係數當成對自己學生的描述。在那項跨大學調查中，知覺風險在一個領域略為負向，在另一個領域則為正向，因此系所層級的報告才是更有用的單位。
 
 ## 常見誤解
 

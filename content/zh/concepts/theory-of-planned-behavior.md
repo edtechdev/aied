@@ -9,12 +9,16 @@ confidence: high
 connected_concepts: [technology-acceptance-model, motivation, academic-integrity, ai-misuse-learning-harm, self-efficacy, social-norms-ai-use, trust, student-ai-interaction, psychology-education, anxiety-and-stress]
 connected_articles: [gomargana-tpb-ethical-genai-use-indonesia-2026, zhang-ai-learning-tools-tpb-high-school-2026, liu-genai-truthful-declaration-tpb-deterrence-2026, genai-learning-procrastination-planned-behavior-2026, gonsalves-student-non-compliance-ai-declarations-2025, intentions-academic-misconduct-gait-2026, genai-chatgpt-adoption-ethics-students-2026, sheridan-teaching-academics-genai-plans-2026, xiong-teachers-ai-attitudes-chinese-higher-ed-2026, capability-decision-model-teacher-readiness-2026, feng-ai-literacy-psychological-dimensions-2026]
 created: "2026-11-28T18:50:00-05:00"
-updated: "2026-11-28T18:50:00-05:00"
+updated: "2026-12-19T13:30:44-05:00"
 translation_of: concepts/theory-of-planned-behavior
-source_updated: "2026-11-28T16:10:00-05:00"
+source_updated: "2026-12-15T07:57:47-05:00"
 translation_note: "本页是英文页面的机器翻译，尚未经母语者审校。"
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: translation
+    date: "2026-12-19"
+    agent: hermes-agent
   - model: deepseek/deepseek-v4.1-flash-1017
     role: translation
     date: "2026-11-28"
@@ -43,11 +47,11 @@ ai_assist:
 
 **态度**是这个人自己的评价，在这一文献中通常是最强的预测因素。[[liu-genai-truthful-declaration-tpb-deterrence-2026|Liu 及其同事（2026）]]发现，认为如实申报 AI 使用是件好事的学生最可能有意申报，其作用超过社会压力与感知控制。实践上的解读并不光鲜：如果一条披露规则被体验为一个陷阱，再多的执行机制也不会让学生愿意遵守它。
 
-**主观规范**是这个人认为别人期待什么，而对学龄学生而言，传得最远的期待往往来自某位成年人。在[[zhang-ai-learning-tools-tpb-high-school-2026|Zhang（2026）对高中生的调查]]中，教师、[[parents-and-families|家长]]与同伴的期待对意向的预测强于学生对自己技能的自信。因此，一个对 AI 保持沉默的教师办公室，或一位把它当作作弊的家长，无论学校有没有政策，都在做规范性的工作。
+**主观规范**是这个人认为别人期待什么，而对学龄学生而言，传得最远的期待往往来自某位成年人。在[[zhang-ai-learning-tools-tpb-high-school-2026|Zhang（2026）对高中生的调查]]中，教师、[[parents-and-families|家长]]与同伴的期待对意向的预测强于学生对自己技能的自信。因此，一个对 AI 保持沉默的教师办公室，或一位把它当作[[academic-integrity|作弊]]的家长，无论学校有没有政策，都在做规范性的工作。
 
 **感知行为控制**是相信自己能够执行该行为——不是技能本身，而是拥有该技能并使用它的余地之感。[[gonsalves-student-non-compliance-ai-declarations-2025|Gonsalves 及其同事（2025）]]把不申报描述为大体上有意为之而非出于无知，其驱动是对后果的恐惧，以及怀疑申报会被公平处理。相信自己无法安全披露的学生不会披露，无论他们在抽象层面如何看待诚实。
 
-次序并不固定。[[gomargana-tpb-ethical-genai-use-indonesia-2026|Gomargana 及其同事（2026）]]对 560 名已经使用[[generative-ai|生成式 AI]]的印度尼西亚大学生的调查，把感知行为控制置于态度之前，在两者都进入模型之后主观规范不再有显著的独立关联，并发现伦理关切只轻微削减意向。在学生拥有工具并觉得自己能胜任的地方，能力承载着模型；在成年人控制接触与许可的学校情境中，规范路径则更宽。因此，教师能推动的杠杆往往就是决定谁被允许行动的那一个。
+次序并不固定。[[gomargana-tpb-ethical-genai-use-indonesia-2026|Gomargana 及其同事（2026）]]对 560 名已经使用[[generative-ai|生成式 AI]]的印度尼西亚[[higher-ed|大学生]]的调查，把感知行为控制置于态度之前，在两者都进入模型之后主观规范不再有显著的独立关联，并发现[[ethics|伦理]]关切只轻微削减意向。在学生拥有工具并觉得自己能胜任的地方，能力承载着模型；在成年人控制接触与许可的学校情境中，规范路径则更宽。因此，教师能推动的杠杆往往就是决定谁被允许行动的那一个。
 
 ## 当意向与行为分道而行
 
@@ -69,10 +73,10 @@ ai_assist:
 
 有两条限制约束着它的使用。大多数检验是横断面的且为[[self-report-measures|自我报告]]，因此它们确立的是关联而非因果，也无法显示是态度产生了行为，还是行为产生了态度。而意向恰恰是在实践者最关心的地方对行动构成糟糕的代理：焦虑的学生、被处分过的学生与害怕被评判的学生，都报告着与自己行为不相符的意向。
 
-## 实践启示
+## 对实践的启示
 
 - **先诊断，再宣布。** 如果一项政策被忽视，先问学生是认为这一行为没有意义、预期同伴与教职员会无视它，还是怀疑自己无法在不受惩罚的情况下遵守。这些需要不同的回应。
-- **让规范可见，且来自成年人。** 既然在高中数据中成年人的期待重于自我评估的技能，教职员就应在课堂上表明自己的立场，而不是留给学生彼此揣测。
+- **让规范可见，且来自成年人。** 既然在[[secondary-education|高中]]数据中成年人的期待重于自我评估的技能，教职员就应在课堂上表明自己的立场，而不是留给学生彼此揣测。
 - **把披露设计得不像一次忏悔。** 关于公平处理的信念比惩罚的力度更有分量，而更重的惩罚与更差的态度同时出现。
 - **追踪使用，而非意向。** 止于意愿的调查会高估作业中实际发生的事，对焦虑的学生尤其如此。
 

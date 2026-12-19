@@ -1,7 +1,7 @@
 ---
 title: "应当如何为人工智能设计真正改变教学实践的教师发展项目？"
 created: "2026-09-22T19:49:53-04:00"
-updated: "2026-11-29T04:35:00-05:00"
+updated: "2026-12-19T13:30:44-05:00"
 weight: 65
 type: faq
 foundations: [educational-development, teacher-role, teacher-ai-competency]
@@ -20,6 +20,10 @@ translation_of: faqs/faculty-development-ai
 translation_note: "本页是英文页面的机器翻译，尚未经母语者审校。"
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: translation
+    date: "2026-12-19"
+    agent: hermes-agent
   - model: deepseek/deepseek-v4.1-flash-1017
     role: translation
     date: "2026-10-29"

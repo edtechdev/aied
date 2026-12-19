@@ -1,17 +1,21 @@
 ---
 title: 利益相关者
 created: "2026-08-19T17:50:00-04:00"
-updated: "2026-12-09T17:00:00-05:00"
+updated: "2026-12-19T13:30:44-05:00"
 type: concept
 foundations: [ai-literacy, learning-design, teacher-role]
 audience: [instructors, learners, administrators]
 level: [higher ed, k 12]
 confidence: high
 translation_of: concepts/stakeholders
-source_updated: "2026-12-04T10:35:49-05:00"
+source_updated: "2026-12-15T07:57:47-05:00"
 translation_note: "本页是英文页面的机器翻译，尚未经母语者审校。"
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: translation
+    date: "2026-12-19"
+    agent: hermes-agent
   - model: stepfun/step-5-preview:free
     role: translation
     date: "2026-10-09"
@@ -26,7 +30,7 @@ connected_articles: [genai-student-experiences-uk-he-survey-2026, ai-uk-higher-e
 
 *本页是英文页面的机器翻译，尚未经母语者审校。*
 
-> **利益相关者** —— 参与[[ai-education|AI 教育]]、受其影响并对其负责的人类利益相关者的全谱，也是本知识库关于"行动者是谁"之覆盖的伞形概念。[[ai-education|AI 教育]]是一个多利益相关者的领域：使用 AI 的学习者、把 AI 整合进教学的[[teacher-role|教师]]与[[educational-development|教师群体]]、治理它的[[administrator|管理者]]、围绕它构建学习体验的教学设计者，以及监管它的政策制定者。每个受众都有不同的需求、能力、角色与视角，而本知识库把它们当作 AI 工具被设计、部署与评估的人性语境。
+> **利益相关者** —— 参与[[ai-education|AI 教育]]、受其影响并对其负责的人类利益相关者的全谱，也是本知识库关于"行动者是谁"之覆盖的伞形概念。[[ai-education|AI 教育]]是一个多利益相关者的领域：使用 AI 的[[learners|学习者]]、把 AI 整合进教学的[[teacher-role|教师]]与[[educational-development|教师群体]]、治理它的[[administrator|管理者]]、围绕它构建学习体验的教学设计者，以及监管它的政策制定者。每个受众都有不同的需求、能力、角色与视角，而本知识库把它们当作 AI 工具被设计、部署与评估的人性语境。
 
 ## 值得思考的问题
 
@@ -67,7 +71,7 @@ connected_articles: [genai-student-experiences-uk-he-survey-2026, ai-uk-higher-e
 
 身份是利益相关者全景的人性锚：它是 AI 必须为每个受众支持（而非侵蚀）之物，也是把原本彼此分离的角色页面——尤其[[learner-identity|学习者身份]]、[[agency|学习者自主性]]与[[teacher-role|教师角色]]——连接起来的构念。能动性关乎*控制*，而身份关乎*自我*，AI 设计必须同时保全两者：对自己学习的控制，以及对本领域中"自己是谁"的健全的作者性感知。
 
-## 对 AI 教育的启示
+## 实践指引
 
 - **为完整的利益相关者集合设计：** 有效的[[ai-education|AI 教育]]必须服务学习者、支持教师、告知管理者、并与政策对齐——而不只是优化一个受众。
 - **建立面向特定角色的能力：** 教师、学生、设计师与领导者各自需要量身定制的 AI 素养与支持（参见[[ai-literacy|AI 素养]]、[[teacher-ai-competency|教师 AI 素养]]、[[educational-development|教育发展]]）。
@@ -76,7 +80,7 @@ connected_articles: [genai-student-experiences-uk-he-survey-2026, ai-uk-higher-e
 
 ## 常见误解
 
-**“教育中 AI 的利益相关者共享同一个结果上的利益。”** 他们的利益经常直接冲突，而同一个功能在不同角色眼中读法不同：学生的“个性化支持”同时可以是教师的“诚信风险”。假定存在共同目标的设计流程，会以谁的声音最大谁就赢的方式意外地化解这一张力。
+**“教育中 AI 的利益相关者共享同一个结果上的利益。”** 他们的利益经常直接冲突，而同一个功能在不同角色眼中读法不同。学生的“个性化支持”同时可以是教师的“诚信风险”。假定存在共同目标的设计流程，会以谁的声音最大谁就赢的方式意外地化解这一张力。
 
 **“让每个利益相关者群体发声就能化解冲突。”** 咨询不等于加权。本页自身的框架把设计问题放在如何让每一种关切获得**真正的权重，而不是让最大的声音获胜**，这是一个程序问题，即谁来决定、依据什么证据、有什么申诉途径，而不是沟通问题。
 

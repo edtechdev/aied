@@ -1,7 +1,7 @@
 ---
 title: "Master Instructional Design"
 created: "2026-09-24T05:08:48-04:00"
-updated: "2026-10-09T19:11:13-04:00"
+updated: "2026-12-19T13:30:44-05:00"
 type: resource
 summary: "一个 Claude 技能，将一位资深教学设计者的方法论打包为十五种参与模式与三十一份按需加载的参考文件，覆盖学习与发展的完整领域。"
 url: https://github.com/narosemena/master-instructional-design
@@ -26,6 +26,10 @@ translation_of: resources/master-instructional-design
 source_updated: "2026-09-24T05:08:48-04:00"
 translation_note: "本页是英文页面的机器翻译，尚未经母语者审校。"
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: translation
+    date: "2026-12-19"
+    agent: hermes-agent
   - model: stepfun/step-5-preview:free
     role: translation
     date: "2026-10-09"

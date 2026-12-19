@@ -1,7 +1,7 @@
 ---
 title: "如何训练 AI 导师引导学生，而不是直接给出答案？"
 created: "2026-10-02T08:07:09-04:00"
-updated: "2026-11-07T17:27:43-05:00"
+updated: "2026-12-19T13:30:44-05:00"
 connected_faqs: [making-ai-better-at-supporting-learning, checking-whether-educational-ai-works, developing-ai-tutor, ai-agents-support-students-instructors]
 weight: 72
 type: faq
@@ -20,6 +20,10 @@ translation_of: faqs/training-ai-tutors-to-guide-rather-than-answer
 translation_note: "本页是英文页面的机器翻译，尚未经母语者审校。"
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: translation
+    date: "2026-12-19"
+    agent: hermes-agent
   - model: deepseek/deepseek-v4.1-flash-1017
     role: translation
     date: "2026-10-29"

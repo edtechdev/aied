@@ -1,7 +1,7 @@
 ---
 title: "OmniEdu"
 created: "2026-11-29T11:25:55-05:00"
-updated: "2026-11-29T11:25:55-05:00"
+updated: "2026-12-19T13:30:44-05:00"
 type: resource
 summary: "开源的 K–12 基础模型，规模为 4B、9B 和 27B，随指令混合数据、数据流水线、微调配置和一套评估工具包一同发布。"
 url: https://github.com/haolpku/Omni-Edu
@@ -26,6 +26,10 @@ translation_of: resources/omniedu
 source_updated: "2026-11-29T02:30:00-05:00"
 translation_note: "本页是英文页面的机器翻译，尚未经母语者审校。"
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: translation
+    date: "2026-12-19"
+    agent: hermes-agent
   - model: deepseek/deepseek-v4.1-flash-1017
     role: translation
     date: "2026-11-29"

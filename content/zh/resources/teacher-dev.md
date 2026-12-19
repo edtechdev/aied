@@ -1,7 +1,7 @@
 ---
 title: "teacher.dev"
 created: "2026-10-24T13:38:00-04:00"
-updated: "2026-10-24T13:38:00-04:00"
+updated: "2026-12-19T13:30:44-05:00"
 type: resource
 summary: "一家非营利工作室，在一段公开的开发连续记录中，每个教学日上线一款免费课堂应用，从可打印的图形生成器到安静时间的 safari 游戏，再到本地优先的通行证。"
 url: https://www.teacher.dev/
@@ -25,6 +25,10 @@ translation_of: resources/teacher-dev
 translation_note: "本页是英文页面的机器翻译，尚未经母语者审校。"
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: translation
+    date: "2026-12-19"
+    agent: hermes-agent
   - model: meituan/longcat-2.5-preview:free
     role: translation
     date: "2026-10-24"

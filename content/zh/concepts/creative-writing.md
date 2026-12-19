@@ -1,7 +1,7 @@
 ---
 title: 创意写作
 created: "2026-12-12T12:25:00-05:00"
-updated: "2026-12-12T12:25:00-05:00"
+updated: "2026-12-19T13:30:44-05:00"
 type: concept
 foundations: [ai-literacy]
 pedagogy: [scaffolding]
@@ -13,10 +13,14 @@ contributors: [editor]
 connected_concepts: [writing-education, composition, technical-and-professional-writing, creativity, feedback, assessment, academic-integrity, ai-literacy, generative-ai]
 connected_articles: [chatgpt-authorship-creative-writing-2024, creative-ai-writing-japanese-fiction-2026, online-poetry-writing-secondary-2024, handwritten-diary-ai-companions-2026]
 confidence: medium
-source_updated: "2026-12-12T04:07:28-05:00"
+source_updated: "2026-12-15T17:05:00-05:00"
 translation_of: "concepts/creative-writing"
 translation_note: "本页是英文页面的机器翻译，尚未经母语者审校。"
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: translation
+    date: "2026-12-19"
+    agent: hermes-agent
   - model: deepseek/deepseek-v4.1-flash-1017
     role: translation
     date: "2026-12-12"
@@ -37,11 +41,11 @@ ai_assist:
 
 ## 引言
 
-创意写作是技艺的教学：小说、诗歌，以及回应两者的工作坊，是 [[writing-education|写作教育]] 的一个分支，其评估所依据的证据与其余分支不同。它的评估与 [[composition|大学写作]] 的差别在此处很要紧。一篇论证性文章按推理是否成立来评判；一首诗按选择是否属于写作者、以及这些选择是否奏效来评判。两种判断都由读者作出，但只有当读者分不清自己读到的是谁的选择时，第二种判断才会崩塌。
+创意写作是技艺的教学：小说、诗歌，以及回应两者的工作坊，是 [[writing-education|写作教育]] 的一个分支，其[[assessment|评估]]所依据的证据与其余分支不同。它的评估与 [[composition|大学写作]] 的差别在此处很要紧。一篇论证性文章按推理是否成立来评判；一首诗按选择是否属于写作者、以及这些选择是否奏效来评判。两种判断都由读者作出，但只有当读者分不清自己读到的是谁的选择时，第二种判断才会崩塌。
 
 技艺也是 [[creativity|创造力]] 中课程可以教的那一部分，这就是为什么一个提供技艺的工具比其他文类更扰动这一门。以下证据不断发现的正是这条断层。[[generative-ai|生成式 AI]] 非常擅长一个文类的常规表面 —— 短篇小说的语域、抒情诗的形态 —— 而这恰恰是工作坊中最没经验的写作者挣扎的那一层，也恰恰是最不能把一位写作者与另一位区分开的那一层。结果是一个 AI 抬高了被评判的质量、却抹平了使写作值得一读的那种差异的文类。
 
-这里的四项研究中有三项涉及学龄写作者，而非大学工作坊。这是证据的限度，不是框架的选择，并在文末明说。
+这里的四项研究中有三项涉及学龄写作者，而非[[higher-ed|大学]]工作坊。这是证据的限度，不是框架的选择，并在文末明说。
 
 ## 证据显示什么
 

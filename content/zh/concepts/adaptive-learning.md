@@ -1,16 +1,20 @@
 ---
 title: 自适应学习
 created: "2026-08-09T10:44:35-04:00"
-updated: "2026-12-13T23:48:47-05:00"
+updated: "2026-12-19T13:30:44-05:00"
 type: concept
 pedagogy: [scaffolding]
 technology: [cognitive-diagnosis, intelligent-tutoring, knowledge-tracing, learning-analytics, llm, personalized-learning, student-modeling]
 confidence: high
 translation_of: concepts/adaptive-learning
-source_updated: "2026-12-09T12:30:00-05:00"
+source_updated: "2026-12-15T17:05:00-05:00"
 translation_note: "本页是英文页面的机器翻译，尚未经母语者审校。"
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: translation
+    date: "2026-12-19"
+    agent: hermes-agent
   - model: deepseek/deepseek-v4.1-flash-1017
     role: translation
     date: "2026-11-29"
@@ -50,13 +54,13 @@ connected_articles: [adapt-adaptive-lesson-plan-transformer, adaptive-ai-scaffol
 - **智能导学系统整合：**[[intelligent-tutoring|智能导学系统]]是典范的自适应[[edtech-platform|学习平台]]，把诊断与适应结合在一起。
 - **AutoML 驱动的画像与诊断：**传统的教育模型难以处理多来源、异质的学习行为数据，这限制了学习者画像与诊断模型的开发。一个由自动化[[machine-learning|机器学习]]驱动的个性化神经认知架构搜索框架，把[[multimodal|多模态]]教育数据与异质方法整合，生成针对异质学习者画像量身定制的诊断模型，并支持对学习过程的动态而非静态分析。
 
-- **覆盖是一项设计约束，而非副作用。** [[ayasrah-adaptive-assessment-conceptual-mastery-2026|一项带基于模拟的设计检验的整群随机试验方案]]发现，以先修条件为门控的自适应排序在 8 个概念中覆盖到 6.3 个，而固定序列为 8.0 个，因此该方案把课程覆盖设为一项显式下限，而不是让先修门控来决定它。
+- **覆盖是一项设计约束，而非副作用。** [[ayasrah-adaptive-assessment-conceptual-mastery-2026|一项带基于模拟的设计检验的整群随机试验方案]]发现，以先修条件为门控的自适应排序在 8 个概念中覆盖到 6.3 个，而固定序列为 8.0 个，因此该方案把[[curriculum-design|课程]]覆盖设为一项显式下限，而不是让先修门控来决定它。
 
 ## 有效性证据
 
 本知识库记录的证据是混合的：当适应建立在可靠的[[student-modeling|学生模型]]上时，自适应系统改善结果，但校准不良的适应可能损害学习。[[personalized-learning|个性化研究]]区分有效的适应与表面的定制。[[khalifeh-redefining-personalized-learning-ai-2026|系统综述]]发现，“自适应”“个性化”“个体化”与“定制化”学习的使用并不一致——因此效应量在很大程度上取决于适应如何被操作化，而该领域呼吁一个统一的框架。
 
-对状态感知式适应性的综述也应当以同样的方式去读。在工程教育中 17 个直接的生成式 AI 加数字孪生系统中，有 11 个达到了状态感知的耦合，然而可行性与感知类结果远远多于关于学业成就、保持或迁移的证据（[[xu-simulation-adaptive-tutoring-digital-twins-2026|Xu 等（2026）]]）。
+对状态感知式适应性的综述也应当以同样的方式去读。在[[engineering-education|工程教育]]中 17 个直接的生成式 AI 加数字孪生系统中，有 11 个达到了状态感知的耦合，然而可行性与感知类结果远远多于关于学业成就、保持或[[transfer-of-learning|迁移]]的证据（[[xu-simulation-adaptive-tutoring-digital-twins-2026|Xu 等（2026）]]）。
 
 一项遵循 PRISMA 2020 的综述把 959 条记录筛到 22 项高等教育干预，把自适应路径与[[recommender-systems-and-learning-paths|推荐系统]]算作主要的人工智能应用，但多数研究改善的是既有实践而非变革它（[[alsheikh-mapping-ai-integration-higher-education-2026|AlSheikh 等（2026）]]）。
 
@@ -64,11 +68,11 @@ connected_articles: [adapt-adaptive-lesson-plan-transformer, adaptive-ai-scaffol
 
 在一项为期两年的学区 RCT 中，约束性的瓶颈是采用率而非适应机制：把报名压缩为一步，仅凭设计变更就把首次会话的采用率从约 45% 提到 83%，而意向处理增益随采用率上升而增长（[[virtual-tutoring-computer-assisted-learning-takeup-2026|Oreopoulos 等（2026）]]）。
 
-- **在把功劳归于适应性之前，先匹配反事实。** 在一项注册的 [[rct|随机对照试验]]中，覆盖中国农村 105 所小学的 8,647 名学生，一个由 AI 驱动的[[adaptive-learning|自适应]]计算机辅助学习（CAL）项目在内容、硬件、时间安排、游戏化与反馈上都与一个非自适应版本相匹配。单靠适应性相对于常规 CAL 得到 −0.037 个标准差，其区间排除了有意义的正向效应（[[ma-ai-cal-rct-rural-china-2026|Ma 等，2026]]）。
+- **在把功劳归于适应性之前，先匹配反事实。** 在一项注册的 [[rct|随机对照试验]]中，覆盖中国农村 105 所小学的 8,647 名学生，一个由 AI 驱动的自适应计算机辅助学习（CAL）项目在内容、硬件、时间安排、游戏化与反馈上都与一个非自适应版本相匹配。单靠适应性相对于常规 CAL 得到 −0.037 个标准差，其区间排除了有意义的正向效应（[[ma-ai-cal-rct-rural-china-2026|Ma 等，2026]]）。
 
-一项遵循 PRISMA 的、覆盖 44 项研究的综述发现，参与度文献偏向[[student-engagement|行为参与]]、在智能体参与上最薄，并报告了一种新奇效应——在关于 ALEKS 与 W-Pal 的纵向研究中，一旦工具的新鲜感消退，参与度随时间下降（[[simon-student-engagement-adaptive-learning-2026|Simon、Zeng 与 Fryer（2026）]]）。
+一项遵循 PRISMA 的、覆盖 44 项研究的综述发现，参与度文献偏向[[student-engagement|行为参与]]、在智能体参与上最薄，并报告了一种新奇效应——在关于 ALEKS 与 W-Pal 的[[longitudinal-research|纵向研究]]中，一旦工具的新鲜感消退，参与度随时间下降（[[simon-student-engagement-adaptive-learning-2026|Simon、Zeng 与 Fryer（2026）]]）。
 
-- **参与量追踪了增益，但该设计无法说明箭头指向哪一边。** Ding（2026）对 312 名高中学生开展了一项为期八周的单组前后测研究，学生在每周三次、每次 30 分钟的监督式会话中使用一个 AI 自适应素养平台。素养从 68.4 升至 76.9，[[self-efficacy|学业自我效能感]]从 4.43 升至 5.15，职业选择信心从 3.38 升至 3.76。平台记录的参与度与素养增益相关，β = 0.53；在纳入协变量后，与自我效能感的相关为 0.37、与职业信心为 0.43，但由于没有对照组、平行版本也未做等值化，这些只是关联而非效应（[[ding-adaptive-learning-engagement-career-2026|Ding，2026]]）。该复合指标统计的是活跃时间与完成任务数，而不是学生有多专注地学习；论文的延伸之处在于把动机与职业构念视为自适应练习的结果，而不仅是学业成就。
+- **参与量追踪了增益，但该设计无法说明箭头指向哪一边。** Ding（2026）对 312 名[[secondary-education|高中]]学生开展了一项为期八周的单组前后测研究，学生在每周三次、每次 30 分钟的监督式会话中使用一个 AI 自适应素养平台。素养从 68.4 升至 76.9，[[self-efficacy|学业自我效能感]]从 4.43 升至 5.15，职业选择信心从 3.38 升至 3.76。平台记录的参与度与素养增益相关，β = 0.53；在纳入协变量后，与自我效能感的相关为 0.37、与职业信心为 0.43，但由于没有对照组、平行版本也未做等值化，这些只是关联而非效应（[[ding-adaptive-learning-engagement-career-2026|Ding，2026]]）。该复合指标统计的是活跃时间与完成任务数，而不是学生有多专注地学习；论文的延伸之处在于把[[motivation|动机]]与职业构念视为自适应练习的结果，而不仅是学业成就。
 
 ## 人工智能时代：基于 LLM 的适应及其风险
 
@@ -92,7 +96,7 @@ connected_articles: [adapt-adaptive-lesson-plan-transformer, adaptive-ai-scaffol
 
 - **掌握的一连串答对并不是持久的学习。**在一项有 6,000 名中学生的实地实验中，一个人工智能支持的“三连对”掌握规则把平台定义的达成度提高了约 28.7 个百分点，却没有改善一周后的延迟测验，因此掌握指标需要对照延迟学习来验证，而不能代替它（[[making-ai-tutoring-productive-mastery-math-2026|Oreopoulos 等（2026）]]）。
 
-- **由后测计算出的指数，测的就是后测。** Ulloa-Zamora 等人（2026）提出 Pi–IMI，一套用于评估 AI 支持的自适应环境的六项标准评分细则，并把其算术应用于哥伦比亚一个在线硕士项目的 185 条记录。复合 IMI 与它所依据的后测相关为 0.9197 和 0.9504，而在 44 种权重配置下，自适应组的均值只在 0.307948 与 0.315847 之间变动。作者明确指出，这次应用没有检验任何东西：两个条件使用了不同且未做等值化的题库，基线差距约为 44 分，而专家评审覆盖的是学生从未作答的 24 条感知陈述（[[ulloa-zamora-pi-imi-adaptive-assessment-2026|Ulloa-Zamora 等，2026]]）。这篇论文的贡献在于一份权重明确、可复现的规格，以及一次示范：由学习测量构建的复合指标不能充当独立的[[assessment-validity|效度]]证据。
+- **由后测计算出的指数，测的就是后测。** Ulloa-Zamora 等人（2026）提出 Pi–IMI，一套用于评估 AI 支持的自适应环境的六项标准[[rubrics|评分细则]]，并把其算术应用于哥伦比亚一个在线硕士项目的 185 条记录。复合 IMI 与它所依据的后测相关为 0.9197 和 0.9504，而在 44 种权重配置下，自适应组的均值只在 0.307948 与 0.315847 之间变动。作者明确指出，这次应用没有检验任何东西：两个条件使用了不同且未做等值化的题库，基线差距约为 44 分，而专家评审覆盖的是学生从未作答的 24 条感知陈述（[[ulloa-zamora-pi-imi-adaptive-assessment-2026|Ulloa-Zamora 等，2026]]）。这篇论文的贡献在于一份权重明确、可复现的规格，以及一次示范：由学习测量构建的复合指标不能充当独立的[[assessment-validity|效度]]证据。
 
 - **适应认知参与的*类型*，而不只是难度。**[[adaptive-scaffolding-cognitive-engagement-its|Tithi 等（2026）]]发现，BKT 与深度强化学习策略分配引导式（主动）或含错（建构）[[worked-examples|样例]]，在一个 113 名学生的逻辑导学系统中都胜过随机分配（后测 72.3 与 72.5 对 65.7），其中 BKT 对低[[prior-knowledge|先前知识]]的学生最有利，而深度强化学习对高的最有利。
 
@@ -114,7 +118,7 @@ connected_articles: [adapt-adaptive-lesson-plan-transformer, adaptive-ai-scaffol
 
 - **从过程序列适应，而非聚合分数。**[[adaptive-ai-scaffold-collaborative-problem-solving-2026|Wong、Bulathwela 与 Cukurova（2026）]]通过挖掘 65 名学生三人组对话轮次的*顺序*导出脚手架规则，把自适应学习从聚合的行为或表现测量移向个体过程序列；最大化的脚手架提高了任务内行为，但也带来了脚本化，且该设计尚未被检验。
 
-- **识别快于实施。**在 90 名教育者中，74 名（82.2%）识别出需要适应的学习者，但只有 50 名（55.6%）实施了任何适应措施；真正的障碍是关于学习者的信息，而非技术，只有 12% 提及技术（[[hilali-adaptive-learning-challenges-2026|Hilali 与 Chergui（2026）]]）。
+- **识别快于实施。**在 90 名[[teacher-role|教育者]]中，74 名（82.2%）识别出需要适应的学习者，但只有 50 名（55.6%）实施了任何适应措施；真正的障碍是关于学习者的信息，而非技术，只有 12% 提及技术（[[hilali-adaptive-learning-challenges-2026|Hilali 与 Chergui（2026）]]）。
 
 - **控制权是处理的一部分。**谁控制适应与适应什么同样重要：在 83 项研究中，系统控制在知识上产生 g = 1.05（95% CI [.65, 1.45]），教师控制为 g = .86 [.46, 1.26]，而学习者控制仅达 g = .31 [−.44, 1.05]（[[gao-adaptive-support-collaborative-learning-meta-2026|Gao 等，2026]]）。
 

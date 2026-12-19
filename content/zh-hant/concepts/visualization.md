@@ -1,12 +1,16 @@
 ---
 title: 視覺化
 created: "2026-12-09T04:04:59-05:00"
-updated: "2026-12-09T04:04:59-05:00"
+updated: "2026-12-19T13:30:44-05:00"
 translation_of: "concepts/visualization"
-source_updated: "2026-11-22T12:10:00-05:00"
+source_updated: "2026-12-18T06:13:28-05:00"
 translation_note: "此頁面為英文頁面的機器翻譯，尚未經母語者審閱。"
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: translation
+    date: "2026-12-19"
+    agent: hermes-agent
   - model: deepseek/deepseek-v4.1-flash-1017
     role: translation
     date: "2026-12-09"
@@ -16,11 +20,11 @@ type: concept
 technology: [ai-technologies, learning-analytics, multimodal, visualization]
 confidence: medium
 connected_concepts: [learning-analytics, multimodal, generative-ai, ai-technologies, ai-literacy, storytelling-in-education, learning-design, assessment-validity, virtual-and-augmented-reality]
-connected_articles: [interactive-learning-dashboards-engagement, mllm-scientific-visualization-literacy, nuclear-diffusion-text-to-image-learning-2026, data-comics-for-education-evaluating-effectiveness-benefits-ethics, cfes-p24-multimodal-slide-auditing-2026, mejia-domenzain-ml-findings-teachers-blended-2026, genai-visualization-education-framework-2026, maitra-next-gen-literature-reviews-ai-guide-2026]
+connected_articles: [interactive-learning-dashboards-engagement, mllm-scientific-visualization-literacy, nuclear-diffusion-text-to-image-learning-2026, data-comics-for-education-evaluating-effectiveness-benefits-ethics, cfes-p24-multimodal-slide-auditing-2026, mejia-domenzain-ml-findings-teachers-blended-2026, genai-visualization-education-framework-2026, maitra-next-gen-literature-reviews-ai-guide-2026, beerwinkle-prism-tutor-science-reading-2026]
 ---
 *此頁面為英文頁面的機器翻譯，尚未經母語者審閱。*
 
-> **視覺化** —— 運用資料視覺化、資訊圖表、儀表板、圖表、示意圖與其他圖形表徵，讓資訊在學習與分析中變得可理解。在教育各領域，視覺化日益既由 AI 生成（文字轉圖像、[[multimodal|多模態]]投影片與圖表分析），也作為學習者、教師與分析系統對共享資料進行推理的介面。
+> **視覺化** —— 運用資料視覺化、資訊圖表、儀表板、圖表、示意圖與其他圖形表徵，讓資訊在學習與分析中變得可理解。在教育各領域，視覺化日益既由 AI 生成（文字轉圖像、[[multimodal|多模態]]投影片與圖表分析），也作為[[learners|學習者]]、教師與分析系統對共享資料進行推理的介面。
 
 ## 值得思考的問題
 
@@ -37,11 +41,13 @@ connected_articles: [interactive-learning-dashboards-engagement, mllm-scientific
 
 ## 視覺化作為學習介面
 
-視覺化在教育中最成熟的角色是學習分析儀表板。在標準形式中，學習分析儀表板（LADs）把行為指標放進圖表讓學習者被動觀看，運作於「顯示資料 → 期待洞察」的模式。關於[[interactive-learning-dashboards-engagement|Graf 等人，2026]]的研究挑戰這個範式：當儀表板加上一個[[llm|LLM]]驅動的[[pedagogical-agent|教學代理]]與互動式的學習判斷[[self-assessment|自評]]，「引出」條件——學習者在看到指標前先回答關於自身資料的問題——所產生的反思更多，精熟度校準也比被動儀表板或「告知式」代理更準確。教訓是：學習者如何與視覺化互動，比單純看見它們更重要。這連結到[[learning-analytics|學習分析]]與[[self-regulated-learning|自我調節學習]]，其中視覺回饋支持[[metacognition|後設認知]]判斷的校準，而不只是資訊顯示。
+視覺化在教育中最成熟的角色是學習分析儀表板。在標準形式中，學習分析儀表板（LADs）把行為指標放進圖表讓學習者被動觀看，運作於「顯示資料 → 期待洞察」的模式。關於[[interactive-learning-dashboards-engagement|Graf 等人，2026]]的研究挑戰這個範式。當儀表板加上一個[[llm|LLM]]驅動的[[pedagogical-agent|教學代理]]與互動式的學習判斷[[self-assessment|自評]]，「引出」條件——學習者在看到指標前先回答關於自身資料的問題——所產生的[[reflection|反思]]更多，精熟度校準也比被動儀表板或「告知式」代理更準確。教訓是：學習者如何與視覺化互動，比單純看見它們更重要。這連結到[[learning-analytics|學習分析]]與[[self-regulated-learning|自我調節學習]]，其中視覺回饋支持[[metacognition|後設認知]]判斷的校準，而不只是資訊顯示。
 
 面向[[teacher-role|教師]]的儀表板，另有一組設計教訓。[[mejia-domenzain-ml-findings-teachers-blended-2026|Mejia-Domenzain 等人（2026）]]發現，教師系統性地偏好更簡單、更傳統的視覺化（長條圖、圓餅圖、圖例），即使更複雜的設計（例如熱圖）能帶來更細緻的洞察——視覺偏好並不總是與資訊量一致，這也呼應了關於圓餅圖比較可讀性的爭論。視覺化素養（VL）並未驅動設計偏好，但 VL 較高的教師產出更深、更細緻的詮釋（例如較多人辨識出時間序列資料中的趨勢），確認 VL 是衡量教師如何閱讀分析設計時的一項[[research-methods-aied|混淆因素]]。在群組比較上，教師強烈偏好疊加而非並置，並偏好顯示完整資訊的圖（例如納入「未觀看的學生」組）而非明確的差異編碼，儘管年輕教師對差異圖的評價較高。這些發現主張，儀表板設計必須在教師陳述的偏好，與更複雜編碼所能提供的詮釋深度之間取得平衡。
 
-儀表板也作為銜接人類與 AI 推理的共享表徵。CLARA 系統使用 LLM 生成的產物——概念圖與七向度的協作評量——作為儀表板使用者與[[agentic-ai|AI 代理]]之間的共同基礎，並把它們索引到各自的向量集合，使雙方對同一份可見、可查詢的素材進行推理。同樣地，專家認知儀表板把分析重新界定為「認知智慧」，將原始的學習者行為轉化為可詮釋的認知結構，涵蓋個人、班級與 AI 分身專家三個層次。這些系統把視覺化定位為[[ai-technologies|AI 技術]]原生教育中的嵌入式推理基礎設施，而不是一項輸出。
+一個課堂設計案例把同樣的互動問題帶到靜態科學圖解上。在 PRISM 這個中學智慧個別指導系統中，[[beerwinkle-prism-tutor-science-reading-2026|Beerwinkle 等人（2026）]]圍繞五項原則建構圖解選擇與審閱：展示主要觀點、移除誘人細節、適配 6–8 年級的理解水準、使圖解與文字結構對齊，並保留支持解碼提示的慣例。經過四輪審閱，教師要求在元素圖解上顯示化學符號，並對術語提出疑問；內部審閱把一台桌上型電腦改成筆記型電腦，並替換了一種誤導性的骨骼顏色。該案例把視覺化理解當作透過明確解碼提示與教師審閱的設計來教導的東西，而不只是供觀看的展示。
+
+儀表板也作為銜接人類與 AI 推理的共享表徵。CLARA 系統使用 LLM 生成的產物——概念圖與七向度的協作[[assessment|評量]]——作為儀表板使用者與[[agentic-ai|AI 代理]]之間的共同基礎，並把它們索引到各自的向量集合，使雙方對同一份可見、可查詢的素材進行推理。同樣地，專家認知儀表板把分析重新界定為「認知智慧」，將原始的學習者行為轉化為可詮釋的認知結構，涵蓋個人、班級與 AI 分身專家三個層次。這些系統把視覺化定位為[[ai-technologies|AI 技術]]原生教育中的嵌入式推理基礎設施，而不是一項輸出。
 
 ## AI 生成與多模態視覺內容
 
@@ -55,9 +61,9 @@ connected_articles: [interactive-learning-dashboards-engagement, mllm-scientific
 
 ## 實務中的投影片、漫畫與多視圖工具
 
-實務系統把這些原則規模化地應用。AISSA 結合 LLM 的[[rubrics|評分規準]]評分與學習分析儀表板，對學生的簡報投影片提供自動化、迭代的回饋，每份以 1–3 分鐘處理 90 份簡報，每次評估計費僅數美分，且感知[[usability-research|可用性]]很高——不過學生會選擇性地採用回饋，有時忽略與其視覺設計相衝突的建議。在[[cs-education|程式設計教育]]中，Flowcode 把程式結構流程圖與導向學習的聊天功能配對，幫助新手創意程式設計者理解並延伸既有的範例，其中視覺化與[[desirable-difficulties|有生產力的摩擦]]把 AI 使用導向學習，而非繞過學習。然而視覺[[scaffolding|鷹架]]並非普遍有效：[[code-anchor-multi-view-visualization|Sibia 等人（2026）]]發現，儘管有視覺鷹架，學生的凝視時間仍有約 47% 落在程式碼上，其驅動因素包括能動性、表徵契合度，以及隱喻式視圖被感知的正當性。這些[[student-experience|學習者經驗]]的發現提醒，視覺化設計必須關注[[affective-computing|情感]]與社會因素，而不只是認知可供性。
+實務系統把這些原則規模化地應用。AISSA 結合 LLM 的[[rubrics|評分規準]]評分與學習分析儀表板，對學生的簡報投影片提供自動化、迭代的[[feedback|回饋]]，每份以 1–3 分鐘處理 90 份簡報，每次評估計費僅數美分，且感知[[usability-research|可用性]]很高——不過學生會選擇性地採用回饋，有時忽略與其視覺設計相衝突的建議。在[[cs-education|程式設計教育]]中，Flowcode 把程式結構流程圖與導向學習的聊天功能配對，幫助新手創意程式設計者理解並延伸既有的範例，其中視覺化與[[desirable-difficulties|有生產力的摩擦]]把 AI 使用導向學習，而非繞過學習。然而視覺[[scaffolding|鷹架]]並非普遍有效：[[code-anchor-multi-view-visualization|Sibia 等人（2026）]]發現，儘管有視覺鷹架，學生的凝視時間仍有約 47% 落在程式碼上，其驅動因素包括[[agency|能動性]]、表徵契合度，以及隱喻式視圖被感知的正當性。這些[[student-experience|學習者經驗]]的發現提醒，視覺化設計必須關注[[affective-computing|情感]]與社會因素，而不只是認知可供性。
 
-## 意涵
+## 對實務的意涵
 
 在本文討論的各項研究中，視覺化呈現為一種雙用途媒介：AI 日益生成並詮釋視覺化，而儀表板與互動式視覺內容則作為人機意義建構的共享表面。生成式的文字轉圖像與多模態分析，把視覺化的觸角延伸到專門的 [[stem-education|STEM]] 內容與[[ai-feedback-quality|自動化回饋]]，但不均勻的模型能力、嚴重度校準的失敗，以及對錯假訊息與作者身分的[[ethics|倫理]]顧慮，都要求謹慎、分層的驗證。對設計者與教育者而言，最強的結論是：互動性與投入——引出學習者對視覺資料的推理、讓使用者控制認知努力，並把 AI 產製的視覺內容當作共享基礎設施而非終點——比圖表本身的傳真度更重要。
 

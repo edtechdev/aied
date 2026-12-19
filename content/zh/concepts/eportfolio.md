@@ -1,7 +1,7 @@
 ---
 title: 电子档案袋
 created: "2026-08-20T09:00:00-04:00"
-updated: "2026-11-29T14:08:06-05:00"
+updated: "2026-12-19T13:30:44-05:00"
 type: concept
 pedagogy: [student-engagement]
 technology: [generative-ai]
@@ -10,10 +10,14 @@ discipline: [language learning]
 level: [higher ed]
 confidence: high
 translation_of: concepts/eportfolio
-source_updated: "2026-11-22T12:10:00-05:00"
+source_updated: "2026-12-15T07:57:47-05:00"
 translation_note: "本页是英文页面的机器翻译，尚未经母语者审校。"
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: translation
+    date: "2026-12-19"
+    agent: hermes-agent
   - model: deepseek/deepseek-v4.1-flash-1017
     role: translation
     date: "2026-11-29"
@@ -32,7 +36,7 @@ connected_articles: [ni-lam-multiliteracies-ai-portfolio-2026, sutama-chatgpt-ep
 
 *本页是英文页面的机器翻译，尚未经母语者审校。*
 
-> **电子档案袋（E-Portfolio / e-portfolio）** — 学习者作品、反思与成就证据的数字合集，用于 [[assessment|评估]]、学习与评价。在 AI 时代，电子档案袋已成为一种相对**抗 AI 且受 AI 辅助**的评估形式：它捕捉学习的*过程*（推理、起草、反思），而非只捕捉最终制品，这使它对抗"制品即代理"的崩塌格外有价值，且 [[generative-ai|生成式 AI]]可以支持其创建、[[feedback|反馈]] 与评价。
+> **电子档案袋（E-Portfolio / e-portfolio）** — [[learners|学习者]]作品、反思与成就证据的数字合集，用于 [[assessment|评估]]、学习与评价。在 AI 时代，电子档案袋已成为一种相对**抗 AI 且受 AI 辅助**的评估形式：它捕捉学习的*过程*（推理、起草、反思），而非只捕捉最终制品，这使它对抗"制品即代理"的崩塌格外有价值，且 [[generative-ai|生成式 AI]]可以支持其创建、[[feedback|反馈]] 与评价。
 
 ## 值得思考的问题
 
@@ -50,7 +54,7 @@ connected_articles: [ni-lam-multiliteracies-ai-portfolio-2026, sutama-chatgpt-ep
 研究表明，电子档案袋日益成为生产性 AI 整合与评估重构的核心。
 
 - **档案袋评估相对抗生成式 AI。** [[zhan-boud-du-authentic-assessment-scoping-review-2025|Zhan, Boud & Du (2025)]] 将**社会贡献型档案袋**与带有可审计来源链的共同创建制品识别为最抗生成式 AI 的真实评估形式之一。[[beyond-detection-authentic-assessment-ai-2025|Beyond detection (2025)]] 同样推荐**带注释的档案袋 / 口头答辩 / 录制走查**，以实时探测推理，镜像专业实践。
-- **AI 辅助的档案袋评估。** [[ni-lam-multiliteracies-ai-portfolio-2026|Ni & Lam (2026)]] 研究学生对用于多元读写发展的**AI 辅助档案袋评估**的看法，显示 AI 可以支持档案袋*过程*（反馈、起草、反思）并在学生批判性评价[[ai-feedback-quality|AI 反馈]]的同时提升参与。
+- **AI 辅助的档案袋评估。** [[ni-lam-multiliteracies-ai-portfolio-2026|Ni & Lam (2026)]] 研究学生对用于多元读写发展的**AI 辅助档案袋评估**的看法，显示 AI 可以支持档案袋*过程*（反馈、起草、反思）并在学生批判性评价[[ai-feedback-quality|AI 反馈]]的同时提升[[student-engagement|参与]]。
 - **ChatGPT + 电子档案袋用于[[language-learning|语言学习]]。** [[sutama-chatgpt-eportfolio-speaking-2026|Laksana et al. (2026)]] 将 ChatGPT 与电子档案袋评估（CEA 模型）结合用于 EFL 口语：MANOVA 显示口语表现有显著增益（F(1)=48.554, p<.001）且 [[feedback-literacy|反馈素养]]有显著增益（F(1)=16.135, p<.001），电子档案袋同时支持口语能力与有效运用反馈的[[metacognition|元认知]]能力。
 - **作为 AI 时代评估策略的档案袋。** [[responsible-assessment-ai-era-stanford-2026|Responsible assessment (2026)]] 论证从一次性测试转向**以档案袋与能力本位方法的持续嵌入式评估**。[[pbl-structural-conditions-ai-2026|Rowe (2026)]] 把档案袋（连同口试与观察到的实践）命名为制品代理崩塌后"规模化评估"这一开放问题的部分答案。
 - **作为可评估学习痕迹的档案袋。** [[learn-framework-responsible-genai-pbl-2026|Uden & Hwang (2026)]] 使用**个人学习档案袋**作为 LEARN 框架的机制——可评估的学习痕迹（档案袋、AI 使用披露），使 AI 依赖透明且可审计。

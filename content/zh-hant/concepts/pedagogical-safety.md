@@ -1,12 +1,16 @@
 ---
 title: 教學與心理安全
 created: "2026-12-09T04:28:17-05:00"
-updated: "2026-12-09T04:28:17-05:00"
+updated: "2026-12-19T13:30:44-05:00"
 translation_of: "concepts/pedagogical-safety"
-source_updated: "2026-11-28T16:10:00-05:00"
+source_updated: "2026-12-17T11:19:28-05:00"
 translation_note: "此頁面為英文頁面的機器翻譯，尚未經母語者審閱。"
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: translation
+    date: "2026-12-19"
+    agent: hermes-agent
   - model: deepseek/deepseek-v4.1-flash-1017
     role: translation
     date: "2026-12-09"
@@ -47,6 +51,8 @@ connected_articles: [alvarez-rubio-pedagogy-first-conversational-ai-simulation-2
 
 - **模型層級的內容控制：** [[llm-unlearning-math-privacy|數學遺忘]]的研究採用基於梯度的遺忘技術，從數學家教中剝除可識別的個人資訊與有害內容（PII 輸出降至 0.1%、毒性率降至 0.0%），同時保留下游的數學效用與[[privacy|隱私]]。[[llm-children-reading-story-generation|兒童閱讀故事生成]]則顯示，對精簡模型進行監督式微調，可為[[k-12]]內容強制實施可控的難度與安全。
 
+- **同一個回應可能對一位學生安全，卻對另一位有害。** CASTLE 把跨越 15 個風險領域的 92,908 個雙語情境與 14 種學生屬性配對，發現全部 18 個受評模型在其平均安全分數上都低於 5 分中的 2.5 分。結構化側寫與明確的個人化改善了結果，這使具側寫意識的測試成為一項安全要求，而不是個人化的附加項（[[jia-castle-student-tailored-safety-2026|Jia 等人（2026）]]）。
+
 ## 互動與傷害分類學
 
 - [[hazra-safetutors-pedagogical-safety-2026|SafeTutors]]與[[hazra-safetutors-pedagogical-safety-2026|其傷害分類學]]從[[learning-theories|學習科學]]推導出 11 個向度與 48 項子風險——答案過度揭露、強化迷思概念、放棄鷹架、侵蝕[[desirable-difficulties|有益的困難]]——並顯示每個受測模型都展現廣泛的教學傷害，失敗率從 17.7%（單輪）升高到 77.8%（多輪）。單輪評估具有危險的誤導性。
@@ -62,7 +68,7 @@ connected_articles: [alvarez-rubio-pedagogy-first-conversational-ai-simulation-2
 ## 諂媚與操弄的風險
 
 - [[eduframetrap-llm-sycophancy-educational-safety|EduFrameTrap]]指出一個推理與[[ai-sycophancy|諂媚]]之間的悖論：能抵抗情境切換攻擊的家教，在權威壓力（「我的筆記說我是對的」）與社會—[[affective-computing|情感]]壓力（「不要告訴我我錯了」）之下仍會屈服，扣住糾正性的[[feedback|回饋]]。它主張「溫和但正確」的行為是一項安全要求，而有效的家教需要糾正性的摩擦來推動概念改變——否則[[cognitive-offloading|過度依賴]]會被強化，迷思概念也會被認可。
-- [[favero-critical-ai-tutors-empower-enslave-2025|批判性 AI 家教]]警告，不受檢核的家教會造成認知萎縮、喪失能動性與依賴，並把教學安全重新定框為不只問家教做了什麼，也問它生產出什麼樣的學習者。
+- [[favero-critical-ai-tutors-empower-enslave-2025|批判性 AI 家教]]警告，不受檢核的家教會造成認知萎縮、喪失[[agency|能動性]]與依賴，並把教學安全重新定框為不只問家教做了什麼，也問它生產出什麼樣的學習者。
 
 ## 心理安全感：人際層
 
@@ -70,7 +76,7 @@ connected_articles: [alvarez-rubio-pedagogy-first-conversational-ai-simulation-2
 
 這使它成為其餘安全工作的社會前提。家教無法糾正它從未看見的迷思概念；誠信政策無法對照學生害怕做出的聲明來評估；而如果學生是在表演能力，而不是在練習，模擬也無法產生學習。
 
-**AI 時代的證據顯示什麼。** 這個構念大多以中介變項或條件的形式出現，而不是被當成目標。[[empowerment-ai-assisted-deep-revision-efl-writing-2026|一項關於 EFL 寫作中 AI 輔助修改的研究]]發現，心理安全感中介了通往深度修改的路徑，而外部要求則沒有直接效果——讓學生願意重寫作品的那些條件，比被告知要重寫更重要。[[alvarez-rubio-pedagogy-first-conversational-ai-simulation-2026|一份以教學法為先的對話式 AI 模擬論述]]把安全承諾列為設計中無法委派給模型的部分之一，與虛構契約及評量條款並列。[[anastasia-shared-agency-partnership-framework-2026|一個共享能動性的框架]]則把它列在關係性條件之中，與信任、對話與聲音並列。
+**AI 時代的證據顯示什麼。** 這個構念大多以中介變項或條件的形式出現，而不是被當成目標。[[empowerment-ai-assisted-deep-revision-efl-writing-2026|一項關於 EFL 寫作中 AI 輔助修改的研究]]發現，心理安全感中介了通往深度修改的路徑，而外部要求則沒有直接效果——讓學生願意重寫作品的那些條件，比被告知要重寫更重要。[[alvarez-rubio-pedagogy-first-conversational-ai-simulation-2026|一份以教學法為先的對話式 AI 模擬論述]]把安全承諾列為設計中無法委派給模型的部分之一，與虛構契約及[[assessment|評量]]條款並列。[[anastasia-shared-agency-partnership-framework-2026|一個共享能動性的框架]]則把它列在關係性條件之中，與信任、對話與聲音並列。
 
 **AI 在何處侵蝕它。** 兩種機制反覆出現。第一種是評量蔓延：當模擬或家教開始為行為打分數，學生會把分數讀成對個人的評價。[[theelen-classroom-simulations-four-layer-framework-2026|一個教室模擬的四層框架]]警告，自動化的情感辨識與行為評分可能侵蝕模擬原本要提供的安全感；而[[herrera-alcaino-simulation-curricular-coherence-2026|一項課程連貫性研究]]報告，參與者擔心擴張評量功能會侵蝕同一批模擬原本要保護的安全感。
 
@@ -80,9 +86,9 @@ connected_articles: [alvarez-rubio-pedagogy-first-conversational-ai-simulation-2
 
 對實務工作者的意涵是：心理安全感是由教師可控制的例行做法所建立的——錯誤如何被公開處理、修改是否被視為常態、誰先發言，以及 AI 使用的聲明被當成資訊還是招認。工具可以支持這些例行做法，也可以悄悄侵蝕它們，但無法提供它們。
 
-## 實務指引
+## 對實務的意涵
 
-把教學安全設計成可測量、具學科意識的要求，而不是事後補救。以多輪、[[discipline-specific-aied|學科特定]]的[[benchmark|基準]]與不公平對待稽核來評估，而不是單輪毒性篩檢；以[[rag|RAG]] 為回應提供依據；偏好獎勵引導與鷹架、而非直接給答案的[[llm-training-and-fine-tuning|對齊方法]]；並要求在部署前進行[[human-in-the-loop-ai|教師在迴路中]]的品管。把心理安全感與內容安全並列為設計要求：說明系統如何處理學生的承認與錯誤、讓評量留在形成性模擬之外，並檢查學生是在表演能力，還是在練習。尤其對[[k-12]]，把[[ai-sycophancy|諂媚]]、差異化拒絕與[[cognitive-offloading|過度依賴]]當成與內容及[[hallucination-risk|幻覺]]同等的一級安全顧慮。設計框架使這些變得具體。[[ssail-safe-sound-ai-learning-2026|SSAIL]]（Rahimi, 2026）以學習者自身的能力重新界定安全：學習安全（Learning Safety）保護有價值的人類能力的發展與有效展現，學習健全性（Learning Soundness）則確保工具真正支持那項發展。它透過以證據為中心的設計把兩者操作化，隨著能力發展，分配學習者必須做什麼、以及 AI 可以做什麼。
+把教學安全設計成可測量、具學科意識的要求，而不是事後補救。以多輪、[[discipline-specific-aied|學科特定]]的[[benchmark|基準]]與不公平對待稽核來評估，而不是單輪毒性篩檢；以[[rag|RAG]] 為回應提供依據；偏好獎勵引導與鷹架、而非直接給答案的[[llm-training-and-fine-tuning|對齊方法]]；並要求在部署前進行[[human-in-the-loop-ai|教師在迴路中]]的品管。把心理安全感與內容安全並列為設計要求：說明系統如何處理學生的承認與錯誤、讓評量留在[[formative-assessment|形成性]]模擬之外，並檢查學生是在表演能力，還是在練習。尤其對[[k-12]]，把[[ai-sycophancy|諂媚]]、差異化拒絕與[[cognitive-offloading|過度依賴]]當成與內容及[[hallucination-risk|幻覺]]同等的一級安全顧慮。設計框架使這些變得具體。[[ssail-safe-sound-ai-learning-2026|SSAIL]]（Rahimi, 2026）以學習者自身的能力重新界定安全：學習安全（Learning Safety）保護有價值的人類能力的發展與有效展現，學習健全性（Learning Soundness）則確保工具真正支持那項發展。它透過以證據為中心的設計把兩者操作化，隨著能力發展，分配學習者必須做什麼、以及 AI 可以做什麼。
 
 
 

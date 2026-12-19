@@ -2,12 +2,16 @@
 connected_resources: [student-guide-to-ai]
 title: 後設認知
 created: "2026-12-09T03:26:58-05:00"
-updated: "2026-12-09T03:26:58-05:00"
+updated: "2026-12-19T13:30:44-05:00"
 translation_of: "concepts/metacognition"
-source_updated: "2026-12-04T10:35:49-05:00"
+source_updated: "2026-12-19T10:51:21-05:00"
 translation_note: "此頁面為英文頁面的機器翻譯，尚未經母語者審閱。"
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: translation
+    date: "2026-12-19"
+    agent: hermes-agent
   - model: deepseek/deepseek-v4.1-flash-1017
     role: translation
     date: "2026-12-09"
@@ -23,6 +27,7 @@ level: [k 12, higher ed]
 confidence: high
 connected_concepts: [pedagogical-patterns, learners, self-regulated-learning, self-assessment, cognitive-offloading, scaffolding, agentic-ai, formative-assessment, ai-literacy, retrieval-spacing-interleaving, cognitive-surrender, reflection, executive-function]
 connected_articles: [agentic-ai-pedagogical-best-practice-2026, ai-advice-suppresses-ikt-suspension-2026, ai-cognitive-partner-reflective-thought-2026, ai-making-us-stupid, ai-metacognition-stem-review, ai-metacognition-three-level-meta-analysis-2026, alatoai-ai-learning-environments-self-regulation-2026, braun-cognitive-dormancy-ai-affordances-2026, chen-automated-scoring-interpreting-self-regulated-learning-2026, clerc-ai-literacy-workshop-llm-regulation-2026, cognitive-offloading-metacognitive-review-2026, cognitive-offloading-speedup-illusion, cui-motivation-roles-metacognitive-genai-2026, dang-human-ai-collaboration-competency-2026, davor-ai-supported-learning-higher-order-outcomes-2026, du-yuan-epistemic-dependence-2026, fan-metacognitive-offloading-sync-model-2026, guo-overreliance-genai-feedback-2026, haiml-human-centered-ai-metacognitive-model-2026, hoppe-teachers-diagnostic-skills-ai-formative-assessment-2026, huang-multi-agent-self-regulated-learning-cs-2026, idea-framework-metacognitive-genai-2026, iqbal-human-genai-support-essay-revision-2026, karaki-think-aloud-ethical-genai-2026, kim-ai-productive-failure-adult-2026, layer-sensitive-cognitive-offloading-writing-2026, llm-interaction-depth-task-quality-recall-2026, lodge-loble-cognitive-offloading-2026, lukesova-clue-before-correction-2026, melanou-genai-learning-dynamics-longitudinal-2026, metacognitive-ownership-human-ai-regulation-2026, metacognitive-processes-genai-interaction-logs-2026, metacognitive-training-ai-socratic-scaffolding-preservice-2026, metacognitive-training-optimal-cognitive-offloading-2026, metacognitively-discordant-completion-genai-2026, miles-prompt-literacy-human-centered-genai-framework-2026, pedagogy-ai-mistakes, ren-metacognitive-awareness-genai-reliance-2026, roberts-triggers-regulation-agent-supported-collaborative-learning-2026, sidorkin-extended-executive-cognition-2025, skill-sustaining-reliance-reflective-ai-engagement-2026, stanford-evidence-base-ai-k12-2026, student-ai-interaction-consecutive-interpreting-2026, viberg-efficiency-effectiveness-srl-llm-help-seeking-2026, wang-genai-novice-learner-learning-by-teaching-2026, wilder-adhd-ai-interview-eye-tracking-2025, xiao-metacognitive-disengagement-knowledge-innovation-2026, yu-verification-without-criteria-2026, liu-xin-cai-genai-self-explanation-2026]
+connected_podcasts: [the-async-vacuum]
 ---
 *此頁面為英文頁面的機器翻譯，尚未經母語者審閱。*
 
@@ -38,7 +43,7 @@ connected_articles: [agentic-ai-pedagogical-best-practice-2026, ai-advice-suppre
 
 ## 引言
 
-教育情境中的後設認知，指的是學習者對自身認知歷程的覺察、監控與[[regulation|調節]]：
+教育情境中的後設認知，指的是[[learners|學習者]]對自身認知歷程的覺察、監控與[[regulation|調節]]：
 
 - **後設認知知識：** 了解自己知道什麼、有哪些策略可用，以及何時該運用它們
 - **後設認知調節：** 即時規劃、監控與評估自己的學習
@@ -61,12 +66,12 @@ connected_articles: [agentic-ai-pedagogical-best-practice-2026, ai-advice-suppre
 
 當 AI 替學生完成推理任務——解數學題、寫文章、產生程式碼——學生就失去了監控自身理解與選擇策略的練習。（[[stanford-evidence-base-ai-k12-2026|Walker et al. (2026)]]）
 
-依賴不等於失敗：[[du-yuan-epistemic-dependence-2026|Du 與 Yuan（2026）]]以六項診斷判準評估 AI 中介的學習——可爭議性、可回復性、遷移、可追溯性、分散式責任與知識多元性——並區分工具性協助（協助產出成果）與承載判斷的協助（提供判斷成果所依據的標準）。
+依賴不等於失敗：[[du-yuan-epistemic-dependence-2026|Du 與 Yuan（2026）]]以六項診斷判準評估 AI 中介的學習——可爭議性、可回復性、[[transfer-of-learning|遷移]]、可追溯性、分散式責任與知識多元性——並區分工具性協助（協助產出成果）與承載判斷的協助（提供判斷成果所依據的標準）。
 **為治理問題命名。** [[metacognitive-ownership-human-ai-regulation-2026|Lin 與 Chang（2026）]]提出**後設認知所有權**——學習者對 AI 所參與之標準、[[evaluative-judgment|評價判斷]]與行動的治理——區分標準的取用、監控判斷的治理與控制的授權，並要求學習者必須有真正付諸不同行動的機會。
 
 關鍵發現：
 - **Kosmyna et al. (2025)：** 使用 AI 協助寫論文的學生，有 **83% 無法回想起**自己文章中的引文，未使用 AI 者則為 11%——顯示他們在產出過程中並未投入內容。
-- **Stadler et al. (2024)：** 通用型 AI 降低了認知負荷，但相較於傳統搜尋，產出的**推理品質較低**，顯示後設認知投入被移走了。
+- **Stadler et al. (2024)：** 通用型 AI 降低了[[cognitive-load-theory|認知負荷]]，但相較於傳統搜尋，產出的**推理品質較低**，顯示後設認知投入被移走了。
 - **Lehmann et al. (2025)：** 用於[[cs-education|程式設計]]的通用 AI 損害了[[prior-knowledge|先備知識]]不足學生的理解——最需要後設認知鷹架的學生，得到的卻是答案。
 - **後設認知怠惰。** 這個領域為一種特定的失敗模式命名：學習者把後設認知責任讓渡給工具——並以*後設認知怠惰*一詞指稱由此產生的能力錯覺，同時警告其認知風險對新手與自我調節能力較弱者打擊最大（[[lodge-loble-cognitive-offloading-2026|Lodge & Loble (2026)]]）。
 
@@ -85,7 +90,7 @@ connected_articles: [agentic-ai-pedagogical-best-practice-2026, ai-advice-suppre
 當 AI 的設計是支持反思而非取代反思時，後設認知可以被強化：
 
 - **學習日誌**是經典的後設認知練習：透過反思學習歷程，學生提升對自身認知的覺察
-- **結構化提示**要求學生自我解釋、評估策略或找出知識缺口，因而保住後設認知需求。CoMeT（Hou et al. 2026）為這個說法提供了定義與實證依據：它把後設認知需求視為一個有別於[[cognitive-offloading|認知負荷]]的量——即學習者在獲得協助之前必須自行決定、陳述或判斷的內容，而不只是抽掉協助後剩下的東西——並證明它在統計上等同於一個刻意不給答案的教學者（p_TOST = .004），而它自身的支持則一階一階地升高與淡出。當學習者的發話指向受支持的那個決定時，淡出才站得住：指向他處的發話，之後有 40.3% 換來讓步，指向目標的發話則為 28.8%，相差 11.5 個百分點；因此教學者該讀的是學習者的注意力落在哪裡，而不是這一輪發話展現了多少努力。
+- **結構化提示**邀請學生自我解釋、權衡策略或指出欠缺的知識，能讓後設認知的需求保持活躍。CoMeT（Hou et al. 2026）為這個說法提供了定義與實證依據。它把後設認知需求視為一個有別於[[cognitive-load-theory|認知負荷]]的量：學習者在獲得協助之前必須自行決定、陳述或判斷的內容，而不只是抽掉協助後剩下的東西。它證明這個需求在統計上等同於一個刻意不給答案的教學者（p_TOST = .004），而它自身的支持則一階一階地升高與淡出。當學習者的發話指向受支持的那個決定時，淡出才站得住：指向他處的發話，之後有 40.3% 換來讓步，指向目標的發話則為 28.8%，相差 11.5 個百分點；因此教學者該讀的是學習者的注意力落在哪裡，而不是這一輪發話展現了多少努力。
 
 - **為每項任務指定 AI 使用層級。** HAIML 將其三個層次搭配「四種 AI 使用層級」——從完全不使用 AI，經過腦力激盪，到 AI 協作，以及帶有成果評估的 AI 整合創作——讓教師為任務設定層級，並在每個層級都讓後設認知反思保持核心地位（[[haiml-human-centered-ai-metacognitive-model-2026|Reardon, 2026]]）。
 - Scheu et al. 的[[conversational-ai|聊天機器人]]中的**範例導向課程**提升了**自覺能力**（一種後設認知的[[self-assessment|自我評量]]），即使單獨使用 [[llm|LLM]] 助理時並沒有這種效果
@@ -95,14 +100,14 @@ connected_articles: [agentic-ai-pedagogical-best-practice-2026, ai-advice-suppre
 
 [[marrone-genai-qualitative-coding-metacognitive-reflections-2026|Marrone et al. (2026)]]微調 GPT-4o-mini，在 14,100 則課堂反思中以句子為單位辨識四項後設認知子元素——目標設定、策略選擇、對學習的反思與努力調節。人類評分者的一致性構成了上限：初期雙編碼的同意度為 κ = 0.32 至 0.51，經校準後提升到 κ = 0.52 至 1.00；模型準確率也呈現相同排序——目標設定 91.28%、對學習的反思 67.44%、努力調節 60.74%——涵蓋 18,883 筆標註樣本。
 
-**在綜合分析層級，模式依然成立，但隨著測量變得更精細而變薄。** 一項涵蓋 54 項（準）實驗研究（121 個效果量、7,431 位學習者）的三層次統合分析，把 AI 對後設認知的效果估計為 g = 0.624（95% CI [0.431, 0.817]），其中 121 個效果有 107 個為正向，且增益隨接觸時間上升，從一週以下的 g = 0.381 升到 15 至 20 週的 g = 1.638（[[ai-metacognition-three-level-meta-analysis-2026|Li et al. (2026)]]）。測量來源是決定性的調節變項：自我報告 g = 0.776、行為觀察 g = 0.514，而準確度評分（判斷表現與實際表現之間的落差）為 g = 0.035 且不顯著。增益最大的地方，正是最容易宣稱的地方；而當監控是對照實際表現來評分時，增益幾近於零——這正是前述研究反覆遭遇的自我報告問題。
+**在綜合分析層級，模式依然成立，但隨著測量變得更精細而變薄。** 一項涵蓋 54 項（準）實驗研究（121 個效果量、7,431 位學習者）的三層次統合分析，把 AI 對後設認知的效果估計為 g = 0.624（95% CI [0.431, 0.817]），其中 121 個效果有 107 個為正向，且增益隨接觸時間上升，從一週以下的 g = 0.381 升到 15 至 20 週的 g = 1.638（[[ai-metacognition-three-level-meta-analysis-2026|Li et al. (2026)]]）。[[educational-measurement|測量來源]]是決定性的調節變項：自我報告 g = 0.776、行為觀察 g = 0.514，而準確度評分（判斷表現與實際表現之間的落差）為 g = 0.035 且不顯著。增益最大的地方，正是最容易宣稱的地方；而當監控是對照實際表現來評分時，增益幾近於零——這正是前述研究反覆遭遇的自我報告問題。
 
 **後設認知是最少被研究的成果之一。** 在一項涵蓋 394 項生成式 AI 高等教育研究的範疇回顧中，後設認知與自我調節學習屬於最少被鎖定的成果，與[[ethics|倫理]]和[[creativity|創造力]]並列（[[mapping-genai-higher-ed-scoping-review|Lin et al. (2026)]]）。
 
 - **讓學習者看不見的互動模式浮現。** [[student-ai-interaction-consecutive-interpreting-2026|Kuang、Li 與 Weng（2026）]]在 22 位口譯實習生使用語音辨識與機器翻譯系統工作時，追蹤其眼動、筆記與口語，發現學生如何在 AI 輸出與自己的筆記之間分配[[cognitive-psychology|注意力]]，對他們自己而言並不可見：58.3% 的人在不同任務階段之間改變了型態，而閱讀 AI 輸出最多的人，在口譯流暢度與目標語品質上得分最低。其教學意涵是：反思必須由外部證據來搭鷹架，因為學習者的策略無法靠內省取得——作者主張引導學生描述並評估自己在每個階段為何採取某種做法。
 
 - **歷程證據會隨管道而異。** 在 79 位使用[[generative-ai|生成式 AI]]的大學部學生中，較深層的監控與規劃較常出現在放聲思考的單位裡，而較深層的調節較常出現在互動紀錄中，因此單一紀錄會低估某些歷程（[[metacognitive-processes-genai-interaction-logs-2026|Li and Liu (2026)]]）。
-- **反思實踐可以從尋常的學科使用中浮現。** 在丹麥八所高中裡，把[[generative-ai|生成式 AI]]當作認知夥伴使用的學生發展出四種實踐——解釋、創造、啟發與改進，並展開為十一項歷程——反思在其中同時出現在學科語域與歷程語域，儘管每一種實踐也同樣可能只被用來替代原有學習（[[ai-cognitive-partner-reflective-thought-2026|Dalsgaard & Prilop, 2026]]）。
+- **反思實踐可以從尋常的學科使用中浮現。** 在丹麥八所[[secondary-education|高中]]裡，把[[generative-ai|生成式 AI]]當作認知夥伴使用的學生發展出四種實踐——解釋、創造、啟發與改進，並展開為十一項歷程——反思在其中同時出現在學科語域與歷程語域，儘管每一種實踐也同樣可能只被用來替代原有學習（[[ai-cognitive-partner-reflective-thought-2026|Dalsgaard & Prilop, 2026]]）。
 - **反思鷹架可能因習慣化而反過來取代它所保護的自我監控。** [[skill-sustaining-reliance-reflective-ai-engagement-2026|de Jong（2026）]]警告，反覆要求反思的提示可能因習慣化而失效——正如反覆出現的警告會被自動忽略——因此只在系統要求時才反思的專業人士，最後可能既失去工具、也失去自我監控的習慣；該文主張應把反思提示視為會逐漸淡出的技能建構介入，並檢驗使用者在沒有提示時是否仍會反思。
 - **一種選擇性的增益：有後設認知知識，卻沒有規劃與監控。** [[wang-genai-novice-learner-learning-by-teaching-2026|Wang et al. (2026)]]把 68 位[[teacher-education|師資生]]分成兩組：一組向生成式 AI 新手學習者解釋翻轉教室（n=33），另一組向生成式 AI 教師提問（n=35）。新手學習者組在後設認知知識與學習策略上得分較高（p < 0.001，Cohen's *d* = 0.41），但在規劃與監控上沒有差異（M = 4.01 vs. 3.78，p = 0.062），儘管同一組的解釋與應用分數也上升（r = 0.474 與 r = 0.642），而事實記憶並未區分兩組（p = 0.416）。這樣的分裂正好對應引言中的兩個成分：向一個會反問的對象解釋，建立了「知道自己知道什麼」的陳述性覺察，但設計中沒有任何環節讓學習者設定路線或檢查進度，作者將此歸因於任務設計與認知負荷，而非角色本身。因此，與 AI 一起[[learning-by-teaching|透過教學來學習]]是影響後設認知知識的槓桿，卻不自動影響[[self-regulated-learning|調節]]；作者建議加入明確的規劃提示與進度回饋。
 - **放聲思考支持早期覺察，但不支持深層評估。** [[karaki-think-aloud-ethical-genai-2026|Karaki 與 Baroudi（2026）]]進行了一項[[mixed-methods-research|混合方法]]行動研究，對象為 44 位一年級創業課程學生，他們在 AI 支援的課程作業中使用放聲思考法。放聲思考讓學生的提示建構、查核實作與倫理決策變得更可見，但對 AI 輸出的[[critical-thinking|批判性評估]]「往往停留在表面層次，尤其是在需要額外支持的學生身上」——學生能看出泛泛或偏離的回應，卻仍高度依賴它們。自陳的後設認知覺察是三項調查構念中最高者（M = 3.79），但僅有一次的介入後調查無法區分知覺與實際改變。作者的結論——放聲思考並非獨立解方，必須搭配對 AI 素養、提示建構與查核策略的明確教學——把前述歷程證據的論點從*紀錄能捕捉到什麼*推進到*單靠口語化能改變什麼*。
@@ -125,7 +130,7 @@ connected_articles: [agentic-ai-pedagogical-best-practice-2026, ai-advice-suppre
 
 **外部提示能啟動監控，卻很少完成它。** 在 14 個由代理提示的組別中，組別在 55% 的提示之後啟動了調節，但 58 個案例中只有 9 個（16%）隨後出現共享的策略改變，另有 7% 為部分改變（[[roberts-triggers-regulation-agent-supported-collaborative-learning-2026|Roberts et al. (2026)]]）。個人的監控不會自動變成共享的調適，除非團隊共同承擔所有權；而指出缺乏共享性的提示，反而讓學生產生防衛。
 
-在 65 項研究中，監控與評估各在 93.85% 的研究中被報告，規劃則為 78.46%；然而在報告了[[metacognition|後設認知]]怠惰的地方，規劃落在該群集之外——作者將這種組態命名為*沒有判準的查核*：一個從未完成的預思階段，而不是表現的衰退（[[yu-verification-without-criteria-2026|Yu et al. (2026)]]）。
+在 65 項研究中，監控與評估各在 93.85% 的研究中被報告，規劃則為 78.46%；然而在報告了後設認知怠惰的地方，規劃落在該群集之外——作者將這種組態命名為*沒有判準的查核*：一個從未完成的預思階段，而不是表現的衰退（[[yu-verification-without-criteria-2026|Yu et al. (2026)]]）。
 
 調查研究為這項略過給出了數字。[[najib-scaffolding-metacognition-offloading-writing-2026|Najib（2026）]]以 248 位使用生成式 AI 進行學術寫作的印尼大學生之問卷回應建立模型，發現後設認知覺察是通往 AI 引發之認知卸載最強的負向路徑，強度超過教學鷹架。卸載接著預測較低的自評獨立寫作能力，兩條間接路徑皆顯著。所有構念都來自同一份自我報告工具，因此應把這個排序讀成學生自己對「監控在哪裡失靈」的陳述，而不是經過測量的寫作成果。
 
@@ -163,7 +168,7 @@ Scheu et al. (2026) 發現一項關鍵的分裂：
 
 教師對後設認知的陳述，需要與學生的自我報告接受同樣的檢視。在 25 位中國大學教師中，每一例都出現了一條關於 AI 做不到什麼的共享界線——情緒、具身性、後設認知、默會知識、判斷——而查核在 25 例中有 24 例帶有明確證據。但這兩類編碼都出現在一個關於「AI 無法取代什麼」的直接提問之後，因此這樣的一致性描述的是教師如何回答那個問題，而不是他們主動提出的關切。對於訪談綱要提出的「智能退化」命題，九位表示贊同，十一位附帶條件。這項發現是一則測量上的警示：在提示下看似普遍的信念，可能只是提示的產物（[[qiang-teachers-metacognitive-defense-offloading-2026|Qiang & Wang, 2026]]）。
 
-## 對工具設計的意涵
+## 實務意涵
 
 1. **保住思考的「摩擦力」：** 如果由 AI 寫反思，學生就無法建立後設認知技能。日誌助理應該搭鷹架，而不是代筆。
 2. **示範後設認知語言：** 範例導向課程之所以有效，部分是因為它讓學生接觸到熟練者的後設認知自我對話。

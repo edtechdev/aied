@@ -1,7 +1,7 @@
 ---
 title: "我們該如何撰寫並落實機構的 AI 政策？"
 created: "2026-12-02T21:30:00-05:00"
-updated: "2026-12-12T12:20:20-05:00"
+updated: "2026-12-19T13:30:44-05:00"
 translation_of: "faqs/institutional-ai-policy"
 source_updated: "2026-12-15T17:05:00-05:00"
 translation_note: "此頁面為英文頁面的機器翻譯，尚未經母語者審閱。"
@@ -17,6 +17,10 @@ level: [higher ed]
 institutions: [change-management, educational-policy-ai, governance]
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: translation
+    date: "2026-12-19"
+    agent: hermes-agent
   - model: deepseek/deepseek-v4.1-flash-1017
     role: translation
     date: "2026-12-02"

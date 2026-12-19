@@ -1,7 +1,7 @@
 ---
 title: 可用性研究
 created: "2026-08-24T02:15:00-04:00"
-updated: "2026-12-09T17:00:00-05:00"
+updated: "2026-12-19T13:30:44-05:00"
 type: concept
 connected_faqs: [designing-educational-ai-software]
 research_method: [system development, user study, interviews]
@@ -9,10 +9,14 @@ page_kind: [evaluation]
 confidence: high
 methods: [usability-research]
 translation_of: concepts/usability-research
-source_updated: "2026-12-05T05:43:16-05:00"
+source_updated: "2026-12-15T07:57:47-05:00"
 translation_note: "本页是英文页面的机器翻译，尚未经母语者审校。"
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: translation
+    date: "2026-12-19"
+    agent: hermes-agent
   - model: deepseek/deepseek-v4.1-flash-1017
     role: translation
     date: "2026-11-29"
@@ -31,7 +35,7 @@ connected_articles: [icub-humanoid-storytelling-llm-hri-2025, rhaimi-productivem
 
 *本页是英文页面的机器翻译，尚未经母语者审校。*
 
-> **可用性研究（Usability research）** — 对用户如何与一个软件系统互动、以及该系统的可用性、有用性与用户体验（UX）的实证研究。借自人机交互（HCI），可用性研究评估一个 AI 教育工具是否可用、可学、高效且令人满意——这些品质决定了学习者是否真正采纳它并从中受益。它与对学习现象的 [[qualitative-research|质性探究]]和 [[quantitative-research|量化效能]]不同但互补：可用性研究关注*人与系统之间的互动*，而非学习结果本身。
+> **可用性研究（Usability research）** — 对用户如何与一个软件系统互动、以及该系统的可用性、有用性与用户体验（UX）的实证研究。借自人机交互（HCI），可用性研究评估一个 AI 教育工具是否可用、可学、高效且令人满意——这些品质决定了[[learners|学习者]]是否真正采纳它并从中受益。它与对学习现象的 [[qualitative-research|质性探究]]和 [[quantitative-research|量化效能]]不同但互补：可用性研究关注*人与系统之间的互动*，而非学习结果本身。
 
 ## 值得思考的问题
 
@@ -44,13 +48,13 @@ connected_articles: [icub-humanoid-storytelling-llm-hri-2025, rhaimi-productivem
 
 ## 引言
 
-可用性与 UX 研究回答这样的问题：学生能弄明白如何使用这个 AI 辅导者吗？这个 AI 工具是否令人困惑、受挫或易出错？它是否适合教师或学习者的工作流？这些问题是效能研究中所测 [[learning-gains|学习增益]]（或其缺失）的前提——有时是其隐藏的原因。一个教学法健全但不可用的 AI 工具会在实践中失败；可用性证据解释了原因。
+可用性与 UX 研究回答这样的问题：学生能弄明白如何使用这个 AI 辅导者吗？这个 AI 工具是否令人困惑、受挫或易出错？它是否适合[[teacher-role|教师]]或学习者的工作流？这些问题是效能研究中所测 [[learning-gains|学习增益]]（或其缺失）的前提——有时是其隐藏的原因。一个教学法健全但不可用的 AI 工具会在实践中失败；可用性证据解释了原因。
 
 ## 核心方法
 
-- **出声思维协议。** 用户在完成任务时口头表达其想法，实时揭示理解、困惑与心智模型。[[code-anchor-multi-view-visualization|一项多视图代码可视化研究]]与 [[learn-framework-responsible-genai-pbl-2026|LEARN 框架]]使用出声思维来理解学习者如何理解 AI 辅助工具；[[feedback-futures-genai|feedback futures]] 考察学习者如何处理 AI 生成的反馈。
+- **出声思维协议。** 用户在完成任务时口头表达其想法，实时揭示理解、困惑与心智模型。[[code-anchor-multi-view-visualization|一项多视图代码可视化研究]]与 [[learn-framework-responsible-genai-pbl-2026|LEARN 框架]]使用出声思维来理解学习者如何理解 AI 辅助工具；[[feedback-futures-genai|feedback futures]] 考察学习者如何处理 AI 生成的[[feedback|反馈]]。
 - **用户研究。** 结构化的基于任务的评价测量效率、错误率、满意度与完成度。[[rhaimi-productivemath-2025|ProductiveMath]] 评价一个[[generative-ai|生成式 AI]] 应用在支持[[productive-failure|生产性失败]]教学中的可用性；[[supplynet-visual-exploratory-learning|SupplyNet]] 对一个视觉探究式学习工具运行用户研究；[[llm-chatbots-cs-multiple-choice|LLM chatbots for CS multiple-choice]] 评估互动质量。
-- **访谈与观察。** 质性可用性访谈与观察捕捉用户体验、偏好与痛点。[[icub-humanoid-storytelling-llm-hri-2025|A usability study of a storytelling humanoid robot]] 使用结构化评价来询问[[parents-and-families|家长]]是否会让孩子与该机器人互动；[[genai-architectural-design-studios|AI in design studios]] 观察并访谈在真实设计工作中使用 AI 的学生。
+- **访谈与观察。** 质性可用性访谈与观察捕捉用户体验、偏好与痛点。[[icub-humanoid-storytelling-llm-hri-2025|A usability study of a storytelling humanoid robot]] 使用结构化评价来询问[[parents-and-families|家长]]是否会让[[educational-robotics|机器人]]与孩子互动；[[genai-architectural-design-studios|AI in design studios]] 观察并访谈在真实设计工作中使用 AI 的学生。
 - **系统性可用性评价。** 启发式评价、认知走查与基于问卷的 UX 测量（如 SUS）依既定标准系统评估可用性。
 
 ## 可用性研究如何出现在本知识库中
@@ -70,6 +74,19 @@ connected_articles: [icub-humanoid-storytelling-llm-hri-2025, rhaimi-productivem
 
 - **优势：** 直接识别阻碍采纳与学习的可用性障碍；产出可操作的设计指引；通过解释一个工具*为何*在使用中奏效或失败来补充效能与质性研究；相对大实验更快、更便宜。
 - **局限：** 可用性发现不确立学习效应（可用的工具仍可能教不会）；小样本与任务特定情境限制可推广性；自陈满意度可能与客观表现脱节；依赖研究者与任务设计。
+
+## 实践启示
+
+教学设计师可以在概念仍然开放时，与真实用户进行一次简短的出声思维会话。在决策锁定之后才到达的发现，往往会以仓促的补丁或搁置告终。
+
+教师可以依据学习证据而非认可度来评判一个工具。可用性调查的高分与热情的学生评论描述的是互动，二者都不表明理解发生了改变。
+
+教师发展人员可以把弃用读作对界面的反馈，而不是动机问题，因为一个没有人打开的工具无法产生任何可测量的效应。一个在可避免的成本后放弃的学生，正在告诉设计师调查所遗漏的东西。
+
+研究者可以在运行比较之前设定等价边界，因为跨情境的非显著差异并不能确立这些情境是等价的。在合并一致性之外报告评审者层面的方差，能让专家小组的数字保持诚实。
+
+评估负责人可以把可用性与学习测量保留在同一项研究中并报告两者，因为可用性证据解释了效应为何出现或没有出现。
+
 
 ## 常见误解
 

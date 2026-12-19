@@ -1,16 +1,20 @@
 ---
 title: 分布式认知
 created: "2026-08-16T09:22:41-04:00"
-updated: "2026-12-09T17:00:00-05:00"
+updated: "2026-12-19T13:30:44-05:00"
 type: concept
 foundations: [agency, cognitive-offloading, human-ai-collaboration]
 pedagogy: [distributed-cognition, embodied-learning, learning-theories, metacognition, situated-learning]
 confidence: high
 translation_of: concepts/distributed-cognition
-source_updated: "2026-12-04T10:35:49-05:00"
+source_updated: "2026-12-15T17:05:00-05:00"
 translation_note: "本页是英文页面的机器翻译，尚未经母语者审校。"
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: translation
+    date: "2026-12-19"
+    agent: hermes-agent
   - model: stepfun/step-5-preview:free
     role: translation
     date: "2026-10-14"
@@ -25,7 +29,7 @@ connected_articles: [hao-human-ai-collaborative-problem-solving-cognition, niari
 
 *本页是英文页面的机器翻译，尚未经母语者审校。*
 
-> **分布式认知** — 一种理论视角：认知并不局限于个体心智，而是分布在人、工具、制品与环境之中。在 AI 教育的 [[research-methods-aied|研究]]中，这一框架已成为理解 [[human-ai-collaboration|人机协作]]的核心：与其把 AI 看作支撑一个原本自足的学习者的中立工具，分布式认知把思维视为在学习者、AI 系统、同伴及其共享情境的相互作用中涌现。它把 [[agency|学习者自主性]]、责任与 [[learning-gains|学习成果]]的问题，重新框定为认知工作如何在人—AI 系统中分配的问题。
+> **分布式认知** — 一种理论视角：认知并不局限于个体心智，而是分布在人、工具、制品与环境之中。在 AI 教育的 [[research-methods-aied|研究]]中，这一框架已成为理解 [[human-ai-collaboration|人机协作]]的核心：与其把 AI 看作支撑一个原本自足的学习者的中立工具，分布式认知把思维视为在[[learners|学习者]]、AI 系统、同伴及其共享情境的相互作用中涌现。它把 [[agency|学习者自主性]]、责任与 [[learning-gains|学习成果]]的问题，重新框定为认知工作如何在人—AI 系统中分配的问题。
 
 ## 值得思考的问题
 
@@ -50,12 +54,14 @@ connected_articles: [hao-human-ai-collaborative-problem-solving-cognition, niari
 - **效率—调节张力。** 实证研究显示了一种权衡：最高效地分配推理的人—AI 系统（例如通过委托推理）取得了更高的任务表现，但可能降低学习者的自我调节性 [[student-engagement|参与]]。([[hao-human-ai-collaborative-problem-solving-cognition|Hao, 2026]]) 这正是 [[cognitive-offloading|认知卸载]] 与 [[cognitive-offloading|过度依赖]]风险的实证面孔。
 - **协作中的中介。** AI 可以充当 [[pedagogy|教学法]]意义上的*中介者*，在 [[collaborative-learning|协作学习]]中编排互动、认识论意义上的意义建构与调节过程，把能动性、权威与责任重新分配给人类与非人类行动者。([[niari-ai-pedagogical-mediator-collaborative-learning|Niari, 2026]])
 - **访问配置在群体内部分配认知。** [[xu-genai-collaborative-space-2026|Xu 等（2026）]]表明，一个团队*如何*共享 GenAI 决定了认知的分布：在单一共享界面上同步工作维持着共同的认知模型（集体提示、共享的外部记忆），而异步的私人使用会使之碎片化，输出被选择性重新标注后才共享。GenAI 由此既是分布式的认知参与者，也是一个交互式协作空间，其渗透性必须加以设计（共享情境流入，私人洞见不会自动回流）。
-- **教师同样经历 AI 主导型与互补型的分布。** 同样的效率—调节逻辑也适用于课程设计的[[teacher-role|教师]]一侧：[[choi-teacher-ai-interaction-lesson-design-2026|Choi 等（2026）]]发现，新手教师把很大一部分教学设计认知负荷委托给 AI 系统（AI 主导型分布，大多接受回应），而有经验、精通 AI 的教师则达到互补型分布，其中教学专业能力与 AI 的计算支持相互增强。因为 [[generative-ai|GenAI]] 是生成并共同建构信息，而非仅仅存储信息，他们把它框定为*参与式共享认知*，而非单纯的工具使用。
+- **教师同样经历 AI 主导型与互补型的分布。** 同样的效率—调节逻辑也适用于课程设计的[[teacher-role|教师]]一侧：[[choi-teacher-ai-interaction-lesson-design-2026|Choi 等（2026）]]发现，新手教师把很大一部分教学设计[[cognitive-load-theory|认知负荷]]委托给 AI 系统（AI 主导型分布，大多接受回应），而有经验、精通 AI 的教师则达到互补型分布，其中教学专业能力与 AI 的计算支持相互增强。因为 [[generative-ai|GenAI]] 是生成并共同建构信息，而非仅仅存储信息，他们把它框定为*参与式共享认知*，而非单纯的工具使用。
 - **以互动类型而非结果为单位。** [[cognitive-distribution-student-genai-interaction-2026|Willcox、Lane 与 Arikan（2026）]]从 53 份[[self-directed-learning|自主]]使用 ChatGPT 的日志中构建了**认知分布框架**：五种互动类型（扩展、外包、对齐、转化、解耦）与四种用户角色，使同一个学生可以在一次交换中卸责，在下一次交换中共同思考。
 
-- **交互记忆为这种分布提供了可测量的机制。** 在美国与土耳其的 891 名大学生中，自我评价的思维能力与对 AI 伙伴的信心都没有直接预测[[critical-thinking|批判性思维]]。两者都经由积累的 GenAI 经验起作用，而这一经验只通过劳动的专业化与协调（b = 0.636）以及对输出的反思性转化（b = 0.367）才产生影响（[[akgun-toker-genai-critical-thinking-transactive-memory-2026|Akgun & Toker, 2026]]）。这两个中介随后预测了批判性思维（b = 0.230 与 0.175），不再留下直接路径，因此人—AI 系统用来思考的是工作的安排，而不是使用的数量。
+- **交互记忆为这种分布提供了可测量的机制。** 在美国与土耳其的 891 名[[higher-ed|大学生]]中，自我评价的思维能力与对 AI 伙伴的信心都没有直接预测[[critical-thinking|批判性思维]]。两者都经由积累的 GenAI 经验起作用，而这一经验只通过劳动的专业化与协调（b = 0.636）以及对输出的反思性转化（b = 0.367）才产生影响（[[akgun-toker-genai-critical-thinking-transactive-memory-2026|Akgun & Toker, 2026]]）。这两个中介随后预测了批判性思维（b = 0.230 与 0.175），不再留下直接路径，因此人—AI 系统用来思考的是工作的安排，而不是使用的数量。
 
-- **延展认知是设计选择，而非工具属性。** [[rivera-novoa-genai-extended-cognition-2026|Rivera-Novoa 与 Duarte Arias（2026）]]主张，生成式 AI 默认是替代性的，因为它执行了认知任务，但同一个系统在批评草稿或提供学习者必须评价的反馈时，就变成了互补性的。他们的延展心智框架把制品及其使用作为分析单位，这是本页分布问题的规范性版本。
+- **延展认知是设计选择，而非工具属性。** [[rivera-novoa-genai-extended-cognition-2026|Rivera-Novoa 与 Duarte Arias（2026）]]主张，生成式 AI 默认是替代性的，因为它执行了认知任务，但同一个系统在批评草稿或提供学习者必须评价的[[feedback|反馈]]时，就变成了互补性的。他们的延展心智框架把制品及其使用作为分析单位，这是本页分布问题的规范性版本。
+
+**LLM 作为延展心智的极限案例。** [[grechkosei-cognitive-offloading-llms-2027|Grechkosei（2027）]]论证，LLM 满足一个延展认知资源的可得性、访问与认可条件，但与 Clark 和 Chalmers 的笔记本不同：它们的内容在查询时生成，而不是事先被认可，而且它们可能自己执行推理步骤。这使 LLM 成为一种质性断裂还是又一个耦合资源，仍是一个解释性问题；该文把任务被交出的替代性使用，当作对使用者自身推理更锐利的检验。
 
 ## 分布式认知及相关视角
 
@@ -68,7 +74,7 @@ connected_articles: [hao-human-ai-collaborative-problem-solving-cognition, niari
 
 ## 谁的认知？分析单位问题
 
-[[schlauch-sociomaterial-literacy-postdigital-design-2026|Schlauch（2026）]]比这一传统中的多数工作更用力地推进了分析单位问题。他的主张是，素养不是个人的占有物，而是与材料和机器一起被施行出来的，这使个体学习者成为错误的分析单位。以人为中心的素养框架因此无法登记基础设施或非人类的贡献，于是这个领域不断命名分布，却又把它化解回学习者身上。其公平维度是他的困难论证：反身性依赖亲身经验与权力关系，因此语言或写作实践离编码规范最远的学生承担最大的代价。该论证是理论性的，没有报告数据集，其设计取向仍未经检验的提议。
+[[schlauch-sociomaterial-literacy-postdigital-design-2026|Schlauch（2026）]]比这一传统中的多数工作更用力地推进了分析单位问题。他的主张是，素养不是个人的占有物，而是与材料和机器一起被施行出来的，这使个体学习者成为错误的分析单位。以人为中心的素养框架因此无法登记基础设施或非人类的贡献，于是这个领域不断命名分布，却又把它化解回学习者身上。其[[equity-in-ai-education|公平]]维度是他的困难论证：反身性依赖亲身经验与权力关系，因此语言或写作实践离编码规范最远的学生承担最大的代价。该论证是理论性的，没有报告数据集，其设计取向仍未经检验的提议。
 
 ## 为何它对 AI 设计与评估重要
 
@@ -77,6 +83,20 @@ connected_articles: [hao-human-ai-collaborative-problem-solving-cognition, niari
 Fowlin 等（2026）把这种分配操作化为一个两阶段序列：先在没有 AI 的情况下建立核心能力，再把 AI 作为认知伙伴引入，让学生批判性地评估其建议，以防止与自动化相关的[[deskilling|技能退化]]（[[fowlin-operationalizing-learning-principles-ai|Fowlin 等（2026）]]）。
 
 **内化精通与分布式精通。** 认知公地框架（[[cognitive-commons-ai-expertise-regeneration|Lovett（2026）]]）区分了内化精通（个体头脑中的深层领域知识）与分布式精通（编排人—AI 系统），并论证后者通过一条"验证系绳"依赖前者：对分布式/AI 系统的有效监督，以这些系统可能正在侵蚀的内化专业知识为前提。这使 DCog 的设计问题更加锐利——认知的分布不能以牺牲验证它的专业知识为代价。
+
+## 实践启示
+
+- 教学设计者可以选择是让 AI 执行任务，还是批评学习者的草稿，因为默认配置替代了认知，而不是补充它。
+
+- 教师可以让团队在一个共享界面上同步工作——当共同认知模型要紧时，并明确哪些贡献保持私人。
+
+- 项目负责人可以要求一个序列：先在没有 AI 的情况下建立核心能力，再把工具作为伙伴引入，其建议被评价。
+
+- 评估设计者可以查看互动日志与劳动分工，而不是使用量，使专业化与反思性转化承载证据。
+
+- 教师发展者可以帮助教师从把大部分教学设计委托给系统，转向一种互补的分布，把他们的教学专业知识与 AI 的计算支持一起使用。
+
+- 研究者可以在每一次交换中编码分布式工作的形式，如扩展、外包或转化，而不是把工具使用当作单一行为。
 
 ## 常见误解
 

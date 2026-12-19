@@ -1,9 +1,9 @@
 ---
 title: 评估效度
 created: "2026-08-09T10:44:35-04:00"
-updated: "2026-12-13T23:26:34-05:00"
+updated: "2026-12-19T13:30:44-05:00"
 connected_faqs: [redesign-assessment-ai-era, reporting-interpreting-aied-research, asynchronous-online-courses-ai, checking-whether-educational-ai-works, choosing-and-testing-educational-ai-models]
-connected_podcasts: [compressed-to-the-middle, photo-at-the-finish-line]
+connected_podcasts: [compressed-to-the-middle, photo-at-the-finish-line, the-async-vacuum]
 connected_videos: [authentic-assessment-ai, demystifying-ai-grading]
 type: concept
 connected_resources: [vfwa]
@@ -12,10 +12,14 @@ ethics: [bias-mitigation, equity-in-ai-education]
 confidence: high
 methods: [rct]
 translation_of: concepts/assessment-validity
-source_updated: "2026-12-13T10:35:00-05:00"
+source_updated: "2026-12-19T10:51:21-05:00"
 translation_note: "本页是英文页面的机器翻译，尚未经母语者审校。"
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: translation
+    date: "2026-12-19"
+    agent: hermes-agent
   - model: stepfun/step-5-preview:free
     role: translation
     date: "2026-10-09"
@@ -28,7 +32,7 @@ ai_assist:
     role: translation
     date: "2026-11-18"
     agent: hermes-agent
-connected_concepts: [pedagogical-patterns, interpreting-and-applying-aied-research, authentic-assessment, automated-assessment, formative-assessment, academic-integrity, rct, bias-mitigation, equity-in-ai-education, ai-ed-evaluation, educational-measurement, legal-issues-and-risks, llm, feedback, self-report-measures, prior-knowledge, student-engagement, assessment]
+connected_concepts: [pedagogical-patterns, interpreting-and-applying-aied-research, authentic-assessment, automated-assessment, formative-assessment, academic-integrity, rct, bias-mitigation, equity-in-ai-education, ai-ed-evaluation, educational-measurement, legal-issues-and-risks, llm, feedback, self-report-measures, prior-knowledge, student-engagement, assessment, ocr-handwriting-recognition]
 connected_articles: [le-cognitive-offloading-competence-assessment-2026, ai-agents-complete-lms-assessment-validity-2026, ai-agents-joyful-assessment-third-space-2026, ai-assisted-physics-lab-report-assessment-2026, ai-particle-physics-education-redesign-2026, ai-scoring-language-bias-physics, ansari-policing-provenance-designing-for-evidence-2026, assessing-quality-ai-generated-exams-field-2025, assessment-latent-structure-human-llm-2026, bayraktar-beyond-ai-proofing-assessment-validity-2026, black-box-assessment-winstone-2026, brunnstrom-ai-interaction-literacy-srl-2026, can-ai-evaluate-assessment-llm-meta-assessment-2026, chen-pbl-pjbl-genai-meta-analysis-2026, chirikov-ai-grade-inflation-2026, corbin-ai-glasses-wearable-ai-assessment-2026, edubehaviors-auditable-coding-educational-dialogues-2026, el-salvador-ai-tutoring-selection-claim-2026, embedding-similarity-clustering-handwritten-physics-2026, end-of-assessment-ai-disruption-transformation-2026, falahat-chatgpt-grading-pharmacy-exams-2026, genai-english-proficiency-validity-2026, genai-performance-vs-learning, gifted-potential-ai-assisted-work-attributional-validity-2026, guo-aicg-ai-aware-cognitive-supervision-math-grading-2026, hadra-ai-detector-accuracy-efl-2026, human-in-the-loop-ai-scoring-national-assessment-2026, islam-human-vs-ai-sba-dental-2026, ivory-psychology-assessment-integrity-2026, koretsky-genai-stem-assessment-2026, kumar-genai-computing-education-systematic-review-2026, liu-argumentative-work-visible-genai-assessment-2026, llm-grade-bands-calibration-bias-2026, llm-grading-assistants-public-health-2026, llm-tutor-pedagogical-metric-degradation-2026, luo-dawson-value-judgments-grading-2026, making-ai-work-for-students-ofs-2026, mohamed-temimi-assessment-imperfect-information-disclosure-2026, multimodal-embodied-cognition-oral-explanations-2026, munoz-misconduct-allegation-evidence-2026, nissan-nursing-empathy-computer-vision-2026, opraise-automated-marking-ai-assessment-2026, performance-without-capability-genai-assessment-validity-2026, porcaro-ai-grader-reliability-2026, porcaro-ai-grading-benchmark-2026, rodemer-ai-generated-mcq-chemistry-assessment-2026, rodriguez-longarela-genai-unsupervised-assessment-finance-2026, roy-premise-rubrics-llm-judges-2026, semantic-variability-llm-conversation-assessment-2026, sharma-judgment-visible-genai-assessment-2026, smith-online-pretests-generative-ai-physics-2026, student-llm-use-ai-question-difficulty-data-science-2026, student-perspectives-ai-writing-grading-2026, teichmann-detecting-undetectable-misconduct-2026, varia-construct-equivalent-assessment-variant-generation-2026, villanueva-ai-vulnerability-assessment-audit-2026, vogt-ai-mcq-recognition-medical-assessment-2026, webb-davies-voice-first-written-assessment-2026, weidlich-inference-at-risk-assessment-validity-2026, williams-coding-curriculum-critique-2026, wood-learning-consequential-assessment-2026, wright-transcription-not-generation-2026, xu-ai-teaching-evaluation-systematic-review-2026, zammel-mllm-kinematics-graph-grading-2026, zou-is-this-a-trap-student-teachers-genai-2026, cassano-llm-mcq-video-transcripts-2026, illmann-log-data-critical-online-reasoning-validation-2026, liang-correct-answer-unaided-performance-2026, qureshi-better-writing-greater-suspicion-ai-authorship-2026, how-llms-distort-written-language-2026, du-code-similarity-ai-programming-2026, ragusa-explainability-contestability-automated-assessment-2026, pugh-cognitive-model-mcq-clinical-reasoning-2026, budhiraja-automated-quizzing-outsourced-writing-2026, balcerzak-genai-task-performance-decision-making-2025]
 ---
 
@@ -51,20 +55,21 @@ connected_articles: [le-cognitive-offloading-competence-assessment-2026, ai-agen
 
 - **构念效度：** 当学生在评估中使用人工智能时，分数反映的是学生的知识还是人工智能的能力？[[genai-performance-vs-learning|表现与学习]] [[research-methods-aied|研究]]直接回应了这一点。一项重建测量可以对正确性敏感，而不本身就是一个正确性分数：[[seeing-cognitive-representations-eeg-reconstruction|Su 等人（2026）]]发现正确题目的 EEG 重建相似度（M = 71.43，SD = 4.61）高于错误题目（M = 62.30，SD = 5.91），然而一名学习者的高质量重建却伴随一个错误答案。
 - **对话式评估中跨大语言模型的与构念无关变异：** [[semantic-variability-llm-conversation-assessment-2026|Hao（2026）]]表明，即使对单个对话轮次，[[llm|大语言模型（LLM）]]生成回答的语义内容也会随模型和对话语境条件而变化。模型内相似度始终高于模型间相似度（0.715–0.795 对 0.443–0.604），而加入聊天历史会显著改变回答内容（跨历史相似度中位数约 0.40–0.45）。由于相同的学习者输入会因底层模型不同而收到语义不同的回答，仅靠提问与语境无法保持回答的一致性 — 从而引入了潜在的**与构念无关的变异**，威胁效度、可靠性与公平性。因此，在大语言模型不断演进的过程中维持一致的评估条件是一个*基础设施*层面的挑战（符号规则、回答模板、验证层），而不仅仅是[[prompt-engineering|提示工程]]层面的问题。
-- **存在却从未到达评分者的证据：** [[ai-assisted-physics-lab-report-assessment-2026|Abreu、Stari 与 Martí（2026）]]提出了一种先于任何推理的与构念无关的威胁：在人工智能审阅实验[[physics-education|物理]]实验报告时，一个公式、图表、表格或单位可能已正确出现在报告中，却没有被从模型实际处理的加工内容中检索出来；由于符号、数值或单位的改变会改变物理解释，与教师的分歧未必意味着推理错误。他们的补救措施是程序性的 — 使用高分辨率 PDF 而非翻拍的扫描件、用公式编辑器书写公式、图内坐标轴与单位清晰可辨，以及要求每个分数附有具体引证 — 因为文档质量决定了由此产生的分数所能支撑的任何效度主张的上限。
+- **存在却从未到达评分者的证据：** [[ai-assisted-physics-lab-report-assessment-2026|Abreu、Stari 与 Martí（2026）]]提出了一种先于任何推理的与构念无关的威胁。在人工智能审阅实验[[physics-education|物理]]实验报告时，一个公式、图表、表格或单位可能已正确出现在报告中，却没有被从模型实际处理的加工内容中检索出来。由于符号、数值或单位的改变会改变物理解释，与教师的分歧未必意味着推理错误。他们的补救措施是程序性的 — 使用高分辨率 PDF 而非翻拍的扫描件、用公式编辑器书写公式、图内坐标轴与单位清晰可辨，以及要求每个分数附有具体引证 — 因为文档质量决定了由此产生的分数所能支撑的任何效度主张的上限。
 - **人类与大语言模型之间的潜在结构效度：** [[assessment-latent-structure-human-llm-2026|Strugatski 等人（2026）]]补充了一个更深的效度条件：即使大语言模型得分良好，要把人的评分解释迁移过来，也要求回答在*潜在结构*上相似。他们将六个[[multimodal|多模态人工智能]]大语言模型与人类被试群体在[[chemistry-education|化学]]与[[quantitative-research|定量]]推理测验上比较，发现大语言模型与人类之间的因子结构持续分歧（大语言模型—人类一致性低于人类—人类基线），因此在一个以人为常模的考试上的表现，对于大语言模型在这些题目所设计测量的构念上的能力而言，是薄弱的证据。
 - **后果效度：** 由人工智能中介的评估是否有公平的后果？[[ai-scoring-language-bias-physics|语言偏差研究]]表明，人工智能评分可能使非母语者处于不利地位。
-- **过程数据指标需要自身的效度证据。** 在 26 名学生的[[sensor-and-gaze-analytics|眼动追踪]]中，结果页面的停留时间与滚动行为追踪了学生检视了多少条搜索结果摘要，而游移（fluttering）与特定信息指标与他们的注视测量并不收敛（[[illmann-log-data-critical-online-reasoning-validation-2026|Illmann 等人，2026]]）。对临床行为的自动观察要通过同样的检验：在护理学生的录像模拟中，一个微笑检测器的移动方向与观察者评定的共情相反，而眼神接触与热力图测量与受训评分者之间没有可靠关联（[[nissan-nursing-empathy-computer-vision-2026|Nissan 等人（2026）]]）。一种可见行为在被评分者在情境中校准之前，并不等同于它所代表的构念。
-- **语言测试中移动的靶子。** 托福 iBT、雅思、PTE Academic 和多邻国英语测试这类高风险考试，仍要求学生完成无辅助、限时的阅读与写作，而学生如今在学业生活中已用生成式 AI 来做这些任务，因此受外推推理——从无辅助的分数外推到真实学业表现——影响最大的是这一步（[[genai-english-proficiency-validity-2026|Gonulal（2026）]]）。
-- **规则适用范围本身就是一项效度属性：** [[wright-transcription-not-generation-2026|Wright（2026）]]认为，自 2023 年以来遍及[[higher-ed|高等教育]]的禁令禁止“生成式人工智能”，却缺乏将“受评内容的生成”与“格式的转换”区分开来的技术精度，因为光学字符识别、手写文字识别与语音转文字都是识别[[ai-technologies|技术]]，它们推断的是已经存在的内容，而非产生新内容。当一条规则附着于平台身份而非功能时，它因定义上的偶然而过度涵盖：它捕获了对多功能工具的纯转写用途，并处罚了并未做出该规则旨在防止之行为的学生，而这最沉重地落在依赖这些工具实现无障碍的[[learners|学习者]]身上 — 这是评估无法就其声称测量的构念作出的推断。他提出基于功能的起草，并为边界情形提出四项操作标准（保真度、非增强、可追溯性、声明确认），同时把对检测器输出与风格启发式的依赖视为该规则自身证据基础薄弱的证据。
-- **代理式完成取消了“人类产出”假设：** [[ai-agents-complete-lms-assessment-validity-2026|Hadjisolomou 与 El-Haddad（2026）]]将效度分析从生成式*协助*扩展到代理式*完成*：自主[[agentic-ai|人工智能代理]]现在可以登录学习管理系统（LMS）、阅读材料，并端到端地完成无监考的异步作业（已在一门真实课程上演示 — 一个测验在 5 分钟内以 10/10 完成，以及一篇可信但虚构的讨论板反思）。他们把“人类产出假设”置于 Kane 论证式推理链的底部，表明代理完成悄无声息地取消了*评分*推理的支撑，而概化、外推与决策推理全都建立在这一评分推理之上 — 因此每一项无监考异步分数（包括诚实获得的分数）都失去了其解释支撑，因为作者身份无法核验。他们决定性的一步是把这归类为**效度失败而非诚信失败**：一所机构可以惩处不当行为，却仍然缺乏报告其所给分数的依据。检测在结构上是不充分的（分类器不可靠且有偏差；LMS 监控看到的点击与学生看到的相同），因此补救办法是面向已验证人类在场的评估重新设计（简短的口头环节、过程可见的草稿、与具体课堂相关的引用），并以保全公平的选项菜单取代强制监考的要求。
+- **过程数据指标需要自身的效度证据。** 在 26 名学生的[[sensor-and-gaze-analytics|眼动追踪]]中，结果页面的停留时间与滚动行为追踪了学生检视了多少条搜索结果摘要，而游移（fluttering）与特定信息指标与他们的注视测量并不收敛（[[illmann-log-data-critical-online-reasoning-validation-2026|Illmann 等人，2026]]）。对临床行为的自动观察要通过同样的检验：在护理学生的录像[[simulation|模拟]]中，一个微笑检测器的移动方向与观察者评定的共情相反，而眼神接触与热力图测量与受训评分者之间没有可靠关联（[[nissan-nursing-empathy-computer-vision-2026|Nissan 等人（2026）]]）。一种可见行为在被评分者在情境中校准之前，并不等同于它所代表的构念。
+- **语言测试中移动的靶子。** 托福 iBT、雅思、PTE Academic 和多邻国英语测试这类高风险考试，仍要求学生完成无辅助、限时的阅读与[[writing-education|写作]]，而学生如今在学业生活中已用生成式 AI 来做这些任务，因此受外推推理——从无辅助的分数外推到真实学业表现——影响最大的是这一步（[[genai-english-proficiency-validity-2026|Gonulal（2026）]]）。
+- **这条规则禁止了什么？** [[wright-transcription-not-generation-2026|Wright（2026）]]认为，在[[higher-ed|高等教育]]中全面禁止[[generative-ai|生成式人工智能]]，可能无意中涵盖[[ocr-handwriting-recognition|手写文字识别]]与[[speech-and-voice-technologies|语音转文字]]。如果一名学生用其中一种工具提交了一篇自己写的说明，什么证据能支持指控是别人撰写的呢？对于依赖这些软件实现[[accessibility|无障碍]]的[[learners|学习者]]，这一区分尤其重要。Wright 建议在案件不明确时检查保真度、非增强、可追溯性与声明确认。
+- **代理式完成取消了“人类产出”假设：** [[ai-agents-complete-lms-assessment-validity-2026|Hadjisolomou 与 El-Haddad（2026）]]将效度分析从生成式*协助*扩展到代理式*完成*：自主[[agentic-ai|人工智能代理]]现在可以登录学习管理系统（LMS）、阅读材料，并端到端地完成无监考的异步作业（已在一门真实课程上演示 — 一个测验在 5 分钟内以 10/10 完成，以及一篇可信但虚构的讨论板反思）。他们把“人类产出假设”置于 Kane 论证式推理链的底部，表明代理完成悄无声息地取消了*评分*推理的支撑，而概化、外推与决策推理全都建立在这一评分推理之上 — 因此每一项无监考异步分数（包括诚实获得的分数）都失去了其解释支撑，因为作者身份无法核验。他们决定性的一步是把这归类为**效度失败而非诚信失败**。一所机构可以惩处不当行为，却仍然缺乏报告其所给分数的依据。检测在结构上是不充分的（分类器不可靠且有偏差；LMS 监控看到的点击与学生看到的相同），因此补救办法是面向已验证人类在场的评估重新设计（简短的口头环节、过程可见的草稿、与具体课堂相关的引用），并以保全公平的选项菜单取代强制监考的要求。
 - **人类对[[generative-ai|GenAI]]协助作业评分中的与构念无关变异：** [[luo-dawson-value-judgments-grading-2026|Luo 与 Dawson（2026）]]提供了直接的实证演示，表明人类对 GenAI 协助作业的评分充斥着与构念无关的变异。在对 33 名大学教师的基于情境的访谈中，评分决策由面向人的（学生诚实、勤奋）、面向能力的（独立于人工智能、GenAI 技能、学科掌握）、面向关系的（与学生建立的信任）和面向正义的（公平、有益）价值观驱动 — 所有这些都可能在与受评结果无关的因素上改变分数。他们认为，压低 GenAI 协助作业的分数只有在且仅在人工智能的使用妨碍了学生展示受评结果时才成立；否则由价值观驱动的评分会威胁效度。该研究把效度框架置于真实[[teacher-role|教师]]实践之上，并呼吁“双向[[explainable-ai|透明度]]” — 教师说明 GenAI 的使用将如何影响分数，而不只是要求学生声明使用。
 - **规模化变异要求生成构念等价的变式：** [[varia-construct-equivalent-assessment-variant-generation-2026|VARIA（Lee 2026）]]对人工智能整合的真实评估（AIAA）的“规模化变异”前提 — 用按学生变化的任务取代监控式监考 — 进行了可证伪的实证检验。由于每名考生收到一个独特但等价的表现任务，其诚信保证取决于大语言模型生成的变式是否同时表面不同、构念等价、[[rubrics|可应用评分规则]]且难度匹配。VARIA 在四种提问策略下对三个前沿模型族生成 600 个变式进行[[benchmark|基准测试]]，发现前沿生成器仅在勉强满足联合诚信标准（联合得分 0.81–0.88），而非前沿参照模型则崩塌（0.50–0.55），且没有任何单一的提问策略在四项属性上全面占优 — 因此，如果多样性阈值设定得激进，“规模化变异无法仅靠提问解决”，各机构必须验证自己特定的模型—提示组合。
-- **人机协同人工智能评分中的低评偏差是一项效度特性，而非缺陷：** [[human-in-the-loop-ai-scoring-national-assessment-2026|Curi 等人（2026）]]表明，在一项大规模国家级写作评估中，大语言模型评分者系统性的保守（低评）偏差虽然作为最终决定是有问题的，却恰恰是安全委派得以实现的原因：被人工智能标记为“通过”的回答可以有信心地接受，而被标记为“不通过”的回答（占 15.3–16.5% 的案例）则被转交专家复核 — 从而把人工智能错误的效度威胁挡在最终结果之外。他们的[[item-response-theory|IRT]]—Bookmark 流水线使人工智能评分对[[educational-measurement|能力水平]]的影响变得可读，而不是把原始分数一致性当作唯一的效度信号。
+- **人机协同人工智能评分中的低评偏差是一项效度特性，而非缺陷：** [[human-in-the-loop-ai-scoring-national-assessment-2026|Curi 等人（2026）]]表明，在一项大规模国家级写作评估中，大语言模型评分者系统性的保守（低评）偏差虽然作为最终决定是有问题的，却恰恰是安全委派得以实现的原因。被人工智能标记为“通过”的回答可以有信心地接受，而被标记为“不通过”的回答（占 15.3–16.5% 的案例）则被转交专家复核 — 从而把人工智能错误的效度威胁挡在最终结果之外。他们的[[item-response-theory|IRT]]—Bookmark 流水线使人工智能评分对[[educational-measurement|能力水平]]的影响变得可读，而不是把原始分数一致性当作唯一的效度信号。
 - **人工智能驱动的分数膨胀是一项效度威胁：** [[chirikov-ai-grade-inflation-2026|Chirikov（2026）]]提出了一种新颖的、技术驱动的[[summative-assessment|分数]]膨胀机制，它运行在评分*上游* — 作用于受评分作业的产出。在一项覆盖 319 门课程（2018–2025）、50 万+ 个分数的双重差分研究中，人工智能暴露任务（写作、编程）更多的课程在 ChatGPT 发布后 A 等比例上升了 13 个百分点，并伴随分数分布压缩。三重差分分析显示该效应集中在作业繁重的课程 — 证据表明人工智能的**任务替代**（人工智能在教师观察到之前就完成了受评分任务）在没有相应技能提升的情况下推高了分数。这降低了跨课程分数的可比性，并侵蚀了成绩单的信息价值，而这些难以仅从分数分布中察觉。
 - **无法迁移的无监督增益是工具的效度失败，而不只是诚信失败。** 在八个队列、75,404 个题目评分中，[[rodriguez-longarela-genai-unsupervised-assessment-finance-2026|Rodríguez Longarela 与 McGrath（2026）]]发现 ChatGPT 之后测验与考试的差距翻倍 — 这是在 0.090 的前生成式人工智能优势上产生的 0.089 交互效应 — 而受监督题目维持在 −0.002，没有学习的证据。相对于剩余的空间，无监督化实现了其可能实现的 60%，2024 年队列升至 70%，且增益集中于理论题（25.1 分）而非计算题（4.9 分）。作者给由此产生的测验分数的名称是“虚荣指标”（vanity metrics）。
-- **在有助手在场时，练习中的正确答案对下一道无辅助题目的预测力大幅下降。**[[liang-correct-answer-unaided-performance-2026|Liang（2026）]]重新分析了来自 839 名高中生的 11,596 对匹配的练习—测验配对。在保留部分给分的条件下，正确（而非错误）的练习在教科书与笔记支持下与高出 18.83 分的无辅助成绩相关，但在通用型人工智能下只高出 5.89 分，相差 −12.94 分（95% CI −16.90 至 −8.97）。面向辅导的人工智能把正确的练习回答提高到 67.0%，却未在正确性所揭示的内容上确立优势（21.6% 对 16.2%，区间跨零）。一个正确答案所证明的东西是其产生条件的属性，因此练习分数可以上升，同时携带的关于无辅助能力的证据却更少。
-- **项目层面及格/不及格的易感性，以及决定它的评分标准：** [[ivory-psychology-assessment-integrity-2026|Ivory 等人（2026）]]用二元的及格/不及格 — 即评分者第一眼实际作出的决定 — 评判了一个三年制心理学学位的每项课程作业评估（40 项评估、16 种类型）中 ChatGPT 的输出：40 项中有 36 项通过。由此得出两点效度含义。第一，起作用的变量是及格线而非检测 — 奖励结构流畅性和正确选择分析方法却容忍错误数值的评分标准，会让伪造的统计数据和幻觉出的参考文献通过及格，因此该评估因其评分方式（而非因为有人被骗）就把工具的输出认证为学生的理解。第二，选择题泄漏了自己的答案：ChatGPT 在不向学生展示数字或输出表的情况下正确回答了统计题，因为题干和选项暗示了答案 — 这使得选项设计成为题目本身的一项效度属性，而不是人工智能的属性。
+- **AI 可及性可以提高分数，同时侵蚀它们所测量的东西。** [[balcerzak-genai-task-performance-decision-making-2025|Balcerzak et al. (2025)]]让经济学学生在允许使用 AI 的情况下重考同一份试卷，结果平均分从 56% 升到 87%，而分数离散度与内部一致性崩塌；该测验不再能区分独立推理。
+- **在有助手在场时，练习中的正确答案对下一道无辅助题目的预测力大幅下降。**[[liang-correct-answer-unaided-performance-2026|Liang（2026）]]重新分析了来自 839 名[[secondary-education|高中]]生的 11,596 对匹配的练习—测验配对。在保留部分给分的条件下，正确（而非错误）的练习在教科书与笔记支持下与高出 18.83 分的无辅助成绩相关，但在通用型人工智能下只高出 5.89 分，相差 −12.94 分（95% CI −16.90 至 −8.97）。面向辅导的人工智能把正确的练习回答提高到 67.0%，却未在正确性所揭示的内容上确立优势（21.6% 对 16.2%，区间跨零）。一个正确答案所证明的东西是其产生条件的属性，因此练习分数可以上升，同时携带的关于无辅助能力的证据却更少。
+- **项目层面及格/不及格的易感性，以及决定它的评分标准：** [[ivory-psychology-assessment-integrity-2026|Ivory 等人（2026）]]用二元的及格/不及格 — 即评分者第一眼实际作出的决定 — 评判了一个三年制心理学学位的每项课程作业评估（40 项评估、16 种类型）中 ChatGPT 的输出：40 项中有 36 项通过。由此得出两点效度含义。第一，起作用的变量是及格线而非检测。奖励结构流畅性和正确选择分析方法却容忍错误数值的评分标准，会让伪造的统计数据和幻觉出的参考文献通过及格，因此该评估因其评分方式（而非因为有人被骗）就把工具的输出认证为学生的理解。第二，选择题泄漏了自己的答案：ChatGPT 在不向学生展示数字或输出表的情况下正确回答了统计题，因为题干和选项暗示了答案 — 这使得选项设计成为题目本身的一项效度属性，而不是人工智能的属性。
 - **准确性与一致性是两种不同的效度信号：** [[falahat-chatgpt-grading-pharmacy-exams-2026|Falahat、Das、Bhaumik 与 Thambi（2026）]]用 ChatGPT-5 评阅了一份 21 题药学考试，发现中等百分比的准确率常常与低的一致性—相关系数并存 — 这是*评分准确性*与*一致性*之间的方法论区分，即便原始准确率看起来尚可，它也限制了人工智能作为评分替代物的可靠性。在客观题上一致性很强（CCC 0.935–1.000），但在简答题上几乎为零、在论文题上也只是中等（0.341–0.854），而提供评分规则并未一致地缩小这一差距。
 - **一致可以与可被利用并存。** [[roy-premise-rubrics-llm-judges-2026|Roy 等人（2026）]]审计了四个偏好数据集上的六种评分规则来源，发现没有一种同时做到可靠、能预测偏好且对对抗扰动稳健：评分者可以在一份有缺陷的解读上达成一致，而评分规则的措辞容许那些靠违反构念获得高分的回答（经核实的可利用案例占 46.4%，经改进后降至 36.0%）。
 - **人工智能生成题目的效度：** [[assessing-quality-ai-generated-exams-field-2025|评估人工智能生成的考试]]表明，通过贝叶斯[[item-response-theory|IRT]]验证的人工智能生成题目，其难度与区分度可与专家编写的标准化考试题目相当（信度 0.79 对 0.72） — 支持了以心理测量评估为后盾的、按课程定制的人工智能生成评估的效度。
@@ -78,12 +83,12 @@ connected_articles: [le-cognitive-offloading-competence-assessment-2026, ai-agen
 - **当模型能解出任务时，作业就不再证明能力：** [[ai-particle-physics-education-redesign-2026|Mikhasenko 等人（2026）]]记录了波鸿一门粒子[[physics-education|物理]]课程中作业作为能力测量的具体失效：一旦[[generative-ai|生成模型]]能给出正确解答，一份提交的推导就不再确立学生能独立解题。他们的回应把两种功能分开 — 研究式的、允许人工智能的作业保留为探索性、可加分的作业，而无工具的书面考试成为最终成绩的唯一决定因素 — 这是一种效度驱动的分工，而非检测制度。
 - **人工智能大规模评分的决策导向效度：** [[human-in-the-loop-ai-scoring-national-assessment-2026|Curi 等人（2026）]]在 Acredita EB 国家级写作评估中阐释了效度的决策导向观点：他们不问[[automated-assessment|人工智能分数]]是否与人类一致，而问人工智能的错误能否改变一项认证决定。自动化的[[item-response-theory|IRT/Bookmark]]切分分数线密切复现了操作性分数线，而系统性的低评通过把不通过的人工智能结果转交[[human-in-the-loop-ai|人工复核]]得以中和 — 值得注意的是，这发生在一个本身就有争议的参照标准之上，因为十名专家评分者对同样 50 篇文本在任何一个评分项上都从未达成一致。
 - **学生一方对人工智能作为评分者的效度关切：** [[student-perspectives-ai-writing-grading-2026|AlGhamdi（2026）]]把学习者的声音加入效度问题：13 名计算专业学生的手写写作任务由 ChatGPT 评分，他们质疑人工智能评分者能否有效地解释意图、努力与机构评分规范 — 其中一人尖锐地问道：“如果 ChatGPT 来考我们，我们为什么还要上大学？”
-- **许可本身不会使任务退化，而使用率是错误的效度信号：** [[zou-is-this-a-trap-student-teachers-genai-2026|Zou 等人（2026）]]调查了 85 名其评估明确允许使用生成式人工智能的师范生，发现评估投入度很高，且不受学生是否使用它的统计影响（均值 4.21/5，SD 0.46；Mann–Whitney U = 781.5，r = 0.07，p = 0.536）。在 62.4%（53 人）完全不用生成式人工智能、而采用者的使用主要限于校对（43.8%）与清晰度检查（34.4%）的情况下，采用率几乎不包含关于该评估是否仍能支持关于学习的推理的信息 — 而由对被错误指控抄袭的恐惧（占未采用者的 41.5%）驱动的不用，同样不是效度的证据。
+- **许可本身不会使任务退化，而使用率是错误的效度信号：** [[zou-is-this-a-trap-student-teachers-genai-2026|Zou 等人（2026）]]调查了 85 名其评估明确允许使用生成式人工智能的师范生，发现评估投入度很高，且不受学生是否使用它的统计影响（均值 4.21/5，SD 0.46；Mann–Whitney U = 781.5，r = 0.07，p = 0.536）。在 62.4%（53 人）完全不用生成式人工智能、而采用者的使用主要限于校对（43.8%）与清晰度检查（34.4%）的情况下，采用率几乎不包含关于该评估是否仍能支持关于学习的推理的信息。由对被错误指控抄袭的恐惧（占未采用者的 41.5%）驱动的不用，同样不是效度的证据。
 - **一项设计本已提供、却未被分析的比较。** 57 名三年级[[arts-and-media-education|数字媒体艺术]]学生在十二个制作小组中工作，六个小组被教导把扩散模型构建进项目工作，六个被告知使用传统方法，全部遵循同一份任务书与同样的三项评分标准。每个项目都被评了分，然而论文中没有出现任何项目分数、量规总分，也没有实验组与对照组作品的比较；摘要中“结果有所改善”的主张依托的是关于重复性工作与工具可用性的调查分布。在相同标准已经产出可比较的评分作品之处，成绩比较是一项分析决定，而不是一次重新设计（[[leng-digital-art-education-computational-art-module-2026|Leng，2026]]）。
 
-- **当校级测试被当作系统证据时的抽样框效度：** [[el-salvador-ai-tutoring-selection-claim-2026|Restrepo Morales 等人（2026）]]对从分数到关于*系统*的主张的推理给出了定量处理。一项对 171 所萨尔瓦多学校中 1,198 名志愿学生的试点评估使用基于 PISA 的校本测验（Test for Schools），其结果被宣布为可与德国和瑞典相比，但该工具产出的是学校的估计值，且并未在国家抽样框及其回应率标准、排除限制和加权条件下施测 — 因此校级估计值与国别均值之间的比较至少带有三个未报告的不确定性来源（校级抽样误差、国别均值抽样误差以及量表等值的链接误差）。作者并未检验学习主张，而是给它设定了边界：在零学习的条件下，萨尔瓦多[[math-education|数学]]分布中前 5.5% 的学生与德国均值相当，而自愿参与被理解为使[[learning-gains|学业成就]]测试向上偏倚，因此公开的证据无法把真实效应与选择性样本分开。这是比较的效度推理的失败，而不是学生或工具的失败。
+- **当校级测试被当作系统证据时的抽样框效度：** [[el-salvador-ai-tutoring-selection-claim-2026|Restrepo Morales 等人（2026）]]对从分数到关于*系统*的主张的推理给出了定量处理。一项对 171 所萨尔瓦多[[k-12|学校]]中 1,198 名志愿学生的试点评估使用基于 PISA 的校本测验（Test for Schools），其结果被宣布为可与德国和瑞典相比。但该工具产出的是学校的估计值，且并未在国家抽样框及其回应率标准、排除限制和加权条件下施测。因此校级估计值与国别均值之间的比较至少带有三个未报告的不确定性来源（校级抽样误差、国别均值抽样误差以及量表等值的链接误差）。作者并未检验学习主张，而是给它设定了边界：在零学习的条件下，萨尔瓦多[[math-education|数学]]分布中前 5.5% 的学生与德国均值相当，而自愿参与被理解为使[[learning-gains|学业成就]]测试向上偏倚，因此公开的证据无法把真实效应与选择性样本分开。这是比较的效度推理的失败，而不是学生或工具的失败。
 
-一个概念性提案提出了适用于本页每项人工智能中介评估的效度边界：[[ai-agents-joyful-assessment-third-space-2026|El Khoury 与 Ma（2026）]]认为，速度不是效度，人工智能生成的提示、示例与基于转录的报告仍须就准确性、文化响应性、[[accessibility|无障碍]]、可解释性以及与课程成果的对齐接受检验。他们还扩大了什么算作证据：当对话成为被评估的对象时，转录本是过程记录，判断、[[empathy|共情]]、澄清与共同决策在其中依情境展开，设计问题就变成：这份证据是否支持从它得出的推理 — 这正是自动评分面临的同一问题，其答案在于任务、反馈与学习证据之间的对齐，而非技术上的新奇。
+一个概念性提案提出了适用于本页每项人工智能中介评估的效度边界：[[ai-agents-joyful-assessment-third-space-2026|El Khoury 与 Ma（2026）]]认为，速度不是效度，人工智能生成的提示、示例与基于转录的报告仍须就准确性、文化响应性、[[accessibility|无障碍]]、可解释性以及与课程成果的对齐接受检验。他们还扩大了什么算作证据：当对话成为被评估的对象时，转录本是过程记录，判断、[[empathy|共情]]、澄清与共同决策在其中依情境展开，设计问题就变成：这份证据是否支持从它得出的推理 — 这正是自动评分面临的同一问题，其答案在于任务、[[feedback|反馈]]与学习证据之间的对齐，而非技术上的新奇。
 
 - **人工智能分配的题目元数据不是心理测量证据。** 在一项为期 10 周、涉及 311 道已部署选择题的[[statistics-and-data-science-education|数据科学]]研究中，大语言模型给出的难度评级与模型自身的 Bloom 标签相关（rho = 0.90），但与经验题目难度不相关（rho = 0.06），因此题目难度必须从回答数据中建立，而非从生成模型的标签中建立（[[student-llm-use-ai-question-difficulty-data-science-2026|An 与 Wang（2026）]]）。
 - **学生对课程对齐的评判跟随难度而非内容。** [[vogt-ai-mcq-recognition-medical-assessment-2026|Vogt 等人（2026）]]让学生评判一份已评分 60 题考试中每道题目是否与课程[[curriculum-design|课程]]对齐，发现评分与题目难度相关（rho = 0.762：容易的题被判为对齐，难的题被判为不对齐，rho = −0.762，p < 0.001），而评分不因题目来源而异。当一个工具让学生评判评估的课程适切性时，所得分数部分是一项难度评级，不能被读作对齐的独立证据。
@@ -127,7 +132,7 @@ AI 感知的评分在重新设计与检测之间走第三条路。AICG 估计每
 
 **当人工智能生成受评对象时。** [[kumar-genai-computing-education-systematic-review-2026|Kumar、Wongsirichot 与 Nanthaamornphong（2026）]]给出了效度问题最锐利的学科案例：在[[cs-education|计算教育]]中，人工智能产出的是被评分的对象 — 源代码 — 因此工具使用、学习与评估融合为单一互动，提交的代码库不再能把学习与委托区分开。在 72 项研究中，他们发现效率提升并未迁移到无辅助表现（21 项研究）、[[prior-knowledge|先备知识]]调节人工智能帮助是否转化为技能（6 项研究）、检测研究实质上缺席于证据基础（3 项研究），而评估重新设计则有相对充分的证据（25 项研究）。他们对实践的结论是具体且低技术的：在每门课程中至少为一项高风险评估加入口头环节或其他过程可见的元素 — 这是综述中杠杆最高的单一干预 — 并要求把对人工智能输出的批判性[[student-engagement|参与]]作为可评分的、可观察的组成部分，而非可选的倾向（[[academic-integrity|学术诚信]]、[[assessment|评估]]）。
 
-[[correnti-erevise-validity-argument-formative-assessment-2026|Correnti 等（2026）]]在路易斯安那州八个教区的 34 名教师与 609 名学生中，复制并扩展了 eRevise 的效度论证，eRevise 是一个面向小学高年级论证写作的[[automated-essay-scoring|自动写作评价]]系统，检验的是同一组[[sociocultural-learning|社会文化]]机制是否在三种不同的写作结果上成立，而不是只在一种上成立。
+[[correnti-erevise-validity-argument-formative-assessment-2026|Correnti 等（2026）]]在路易斯安那州八个教区的 34 名教师与 609 名学生中，复制并扩展了 eRevise 的效度论证，eRevise 是一个面向[[primary-education|小学]]高年级论证写作的[[automated-essay-scoring|自动写作评价]]系统，检验的是同一组[[sociocultural-learning|社会文化]]机制是否在三种不同的写作结果上成立，而不是只在一种上成立。
 
 自动化教学评估是同一问题的机构版本。[[xu-ai-teaching-evaluation-systematic-review-2026|Xu 及其同事]]评述了 2015 至 2025 年间的 60 项实证研究，并筛选出 19 项报告了信度、效度或展示了教育影响的研究；其余研究展示的只是一种技术。他们的发现是：与人类评分者的一致性被当作验证，偏差被讨论的频率远高于被检验是否在不同教师群体之间造成差异表现，而人机分工是被断言出来的，而不是被设计出来的。由于学生评教本身已带有已知的分数偏差，再加入一个模型只会继承这种偏差，并把它藏在一个数字后面。
 
@@ -145,13 +150,13 @@ AI 感知的评分在重新设计与检测之间走第三条路。AICG 估计每
 
 评分规则中的数值标准可能无法由它所评的作品充分确定。在一项经过压力测试的运动学图表评分中，一个多模态评分者给一幅迹线分叉、零速度参照不清晰的失真速度—时间图打了 10/10，并在指出未标数字的坐标轴使数值测量无法进行的情况下仍给出了部分曲率得分 — 它援引了提示中从未定义的网格间距约定（[[zammel-mllm-kinematics-graph-grading-2026|Zammel 等人，2026]]）。以阈值形式写成的标准本身承载着一个隐含的坐标系，而让它隐而不显会使确切的给分无法核验，而不只是不够精确。
 
-同一证据库的该节还提供了卷宗一侧的对应物，它比仅看检测文献更令人不安。[[munoz-misconduct-allegation-evidence-2026|Munoz 等人（2026）]]编目了澳大利亚一所地区性大学三年内的每一个生成式人工智能违规案例 — 1,162 个案例、1,855 个离散证据项 — 并按相关性、可信度与推理力对每项证据评定其证明价值。最强的类别是那些不依赖文本概率分类的类别（学生自认、观察到的违规考试行为，以及经独立核验的伪造参考文献），而[[ai-detection|检测器]]输出在所有类别中评分最弱：相似度或 Turnitin 报告在推理力上完全薄弱，独立检测器输出在可信度上完全低下，从 2024 年占证据项的 8.8% 降至 2025 年的 0.5%。这一效度失败既是工具性的也是程序性的 — 流水线的任何阶段都没有设定最低证据门槛，也没有要求调查者在推进一项指控前权衡其证明价值，因此证据质量与案件结果之间没有可靠关系，这正是在[[legal-issues-and-risks|法律问题与风险]]上编目的证据标准问题。他们提出在*指控*时而非仅在裁定时应用凭证框架，这是一项效度要求：一项指控是关于作品证明了什么的主张，它应当由能够支撑它的材料来保证。[[hadra-ai-detector-accuracy-efl-2026|Hadra、Cambridge 与 Mesbah（2026）]]表明该工具离这一标准有多远：192 篇文本上宏平均准确率 0.69（Originality）对 0.61（Turnitin），在人—人工智能混合写作上近乎完全失效（敏感度 0.02 与 0.31），准确率随文本长度与科学写作下降，并有一种把 EFL 学生写作误判为人工智能的边界倾向 — 因此检测器分数无法确立违规认定所断言的事实。
+同一证据库的该节还提供了卷宗一侧的对应物，它比仅看检测文献更令人不安。[[munoz-misconduct-allegation-evidence-2026|Munoz 等人（2026）]]编目了澳大利亚一所地区性大学三年内的每一个生成式人工智能违规案例 — 1,162 个案例、1,855 个离散证据项 — 并按相关性、可信度与推理力对每项证据评定其证明价值。最强的类别是那些不依赖文本概率分类的类别（学生自认、观察到的违规考试行为，以及经独立核验的伪造参考文献），而[[ai-detection|检测器]]输出在所有类别中评分最弱。相似度或 Turnitin 报告在推理力上完全薄弱，独立检测器输出在可信度上完全低下，从 2024 年占证据项的 8.8% 降至 2025 年的 0.5%。这一效度失败既是工具性的也是程序性的 — 流水线的任何阶段都没有设定最低证据门槛，也没有要求调查者在推进一项指控前权衡其证明价值，因此证据质量与案件结果之间没有可靠关系，这正是在[[legal-issues-and-risks|法律问题与风险]]上编目的证据标准问题。他们提出在*指控*时而非仅在裁定时应用凭证框架，这是一项效度要求：一项指控是关于作品证明了什么的主张，它应当由能够支撑它的材料来保证。[[hadra-ai-detector-accuracy-efl-2026|Hadra、Cambridge 与 Mesbah（2026）]]表明该工具离这一标准有多远：192 篇文本上宏平均准确率 0.69（Originality）对 0.61（Turnitin）。在人—人工智能混合写作上近乎完全失效（敏感度 0.02 与 0.31），准确率随文本长度与科学写作下降，并有一种把 EFL 学生写作误判为人工智能的边界倾向 — 因此检测器分数无法确立违规认定所断言的事实。
 
 ### 人类评分基准及其上限
 
-[[opraise-automated-marking-ai-assessment-2026|OpRaise 对三个前沿模型与三所英国大学 761 篇真实论文的比较]]把基准本身变成效度论证的一部分。人类分数被用作基准真值，其明确理由是学术判断是社会公认的标准，而作者承认人类评分者之间只有中等程度的一致 — 这为可合理要求的人工智能—人类一致性设定了上限，也意味着相关系数不能在没有参照点的情况下被读作“准备好与否”。在这一框架内，失败表现为系统性结构而非随机误差：分数向量表中部压缩，因此最好的与最差的论文被误判得最多；一致性在分数边界处最弱；人工智能分数追踪词汇范围、连接词与句子复杂度，而人类分数对它们大体不敏感。其实际教训是双刃的，因为同一研究发现可靠性极佳 — 跨时间重复评分一致，且模型之间一致性高。因此，自动评分的效度论证不能建立在稳定性或平均一致性之上；它必须表明系统性偏离的缺席，而这恰恰是这份证据没有发现的。
+[[opraise-automated-marking-ai-assessment-2026|OpRaise 对三个前沿模型与三所英国大学 761 篇真实论文的比较]]把基准本身变成效度论证的一部分。人类分数被用作基准真值，其明确理由是学术判断是社会公认的标准，而作者承认人类评分者之间只有中等程度的一致。这为可合理要求的人工智能—人类一致性设定了上限，也意味着相关系数不能在没有参照点的情况下被读作“准备好与否”。在这一框架内，失败表现为系统性结构而非随机误差：分数向量表中部压缩，因此最好的与最差的论文被误判得最多；一致性在分数边界处最弱；人工智能分数追踪词汇范围、连接词与句子复杂度，而人类分数对它们大体不敏感。其实际教训是双刃的，因为同一研究发现可靠性极佳 — 跨时间重复评分一致，且模型之间一致性高。因此，自动评分的效度论证不能建立在稳定性或平均一致性之上；它必须表明系统性偏离的缺席，而这恰恰是这份证据没有发现的。
 
-合并的一致性可能掩盖决定该主张的那个维度。两名评分者对二十篇[[undergraduate-education|本科]]工程论文按五个[[rubrics|量规]]维度重新评分；组内相关系数总体为 0.784，而批判性思维为 0.471（95% CI -0.394 至 0.794），信息素养为 0.706。论文报告为显著的差异落在两名受训评分者无法一致评分的那个维度上，而它的另一处差异落在他们能够一致评分的维度上。一个合并系数无法告诉读者，在同时存在的若干差异中，该工具能支撑哪一项（[[pang-transferable-skills-academic-integrity-genai-2025|Pang 等人，2025]]）。
+合并的一致性可能掩盖决定该主张的那个维度。两名评分者对二十篇[[undergraduate-education|本科]][[engineering-education|工程]]论文按五个[[rubrics|量规]]维度重新评分；组内相关系数总体为 0.784，而[[critical-thinking|批判性思维]]为 0.471（95% CI -0.394 至 0.794），[[information-and-media-literacy|信息素养]]为 0.706。论文报告为显著的差异落在两名受训评分者无法一致评分的那个维度上，而它的另一处差异落在他们能够一致评分的维度上。一个合并系数无法告诉读者，在同时存在的若干差异中，该工具能支撑哪一项（[[pang-transferable-skills-academic-integrity-genai-2025|Pang 等人，2025]]）。
 
 提供人类分数与评分者的反馈修正的是平均值，而不是恢复排序：[[kay-genai-mimic-human-markers-2026|Kay 等人（2026）]]发现校准斜率为 0.038，而完全一致时为 1，因此情境内校准无法突破该基准的上限。
 
@@ -183,13 +188,15 @@ Winstone、Gravett 与 Elkington 把 GenAI 评估问题框定为 Rittel 与 Webb
 
 逐年的比较可能在读到任何后测之前就已通不过其等价性检验。一个三年级免疫学课程的两个连续队列参加了基于同一份命题蓝图的一份[[summative-assessment|闭卷测验]]；在作出任何使用生成式人工智能的鼓励之前，较晚的队列平均分已达 15.12（满分 20），对照 14.19。在鼓励之后的那次测验中，差距缩小到 14.60 对 14.31，两处差异都不显著。由于干预前的差距大于干预后的差距，较晚的分数不能被归因于该工具，而一个没有这一基线的设计会把同样的数字读成增益（[[zhang-closed-book-test-preparation-genai-2026|Zhang 等人，2026]]）。
 
-**八年的考试记录使效度问题成为经验问题。** 一所克罗地亚商学院在 2017/18 至 2025/26 年间保存了一门统计学课程的笔试与口试结果，ChatGPT 出现后，第一次期中考试的笔试分数从 0.684 降到 0.462，而口试从 0.600 升到 0.704（[[ivankovic-cognitive-offloading-statistics-exams-chatgpt-2026|Ivanković，2026]]）。2022 年末之前一切未动，而差距出现在发布日，而不是逐渐漂移。笔试表现相对于一个未受保护的口试条件下降，这正是与构念无关的偏移的样子。
+**八年的考试记录使效度问题成为经验问题。** 一所克罗地亚[[business-education|商学院]]在 2017/18 至 2025/26 年间保存了一门统计学课程的笔试与口试结果，ChatGPT 出现后，第一次期中考试的笔试分数从 0.684 降到 0.462，而口试从 0.600 升到 0.704（[[ivankovic-cognitive-offloading-statistics-exams-chatgpt-2026|Ivanković，2026]]）。2022 年末之前一切未动，而差距出现在发布日，而不是逐渐漂移。笔试表现相对于一个未受保护的口试条件下降，这正是与构念无关的偏移的样子。
 
-**高可见度、高责任的那一角有一个经过实践的设计。** 一门印度尼西亚的本科课程把过程档案袋、AI 审计日志与五分钟口头答辩结合起来，使任何单件制品都无法承载一个被委托的论证：草稿显示一项主张如何改变，日志记录了什么被核查，答辩检验学生能无辅助地解释什么（[[huda-formative-assessment-cognitive-offloading-2026|Huda 与 Syafira，2026]]）。教师的基线是两年的论文，它们越来越流利却越来越浅，参考文献并不存在。在这里，效度不是任务类型的属性，而是课程所要求的证据链的属性。
+**高可见度、高责任的那一角有一个经过实践的设计。** 一门印度尼西亚的本科课程把过程[[eportfolio|档案袋]]、AI 审计日志与五分钟口头答辩结合起来，使任何单件制品都无法承载一个被委托的论证：草稿显示一项主张如何改变，日志记录了什么被核查，答辩检验学生能无辅助地解释什么（[[huda-formative-assessment-cognitive-offloading-2026|Huda 与 Syafira，2026]]）。教师的基线是两年的论文，它们越来越流利却越来越浅，参考文献并不存在。在这里，效度不是任务类型的属性，而是课程所要求的证据链的属性。
 
 **AI 生成的文本可能比它所取代的文本更难读，而那是一个效度问题。** 在一项随机比较中，110 名大学生把一篇关于库尔斯克号潜艇灾难的 ChatGPT 文章评为比同一事件的一篇人类撰写的 BBC 文章更有负担：在一个六条目合成量表上为 3.20 对 2.05，38.2% 报告精神疲劳，对照 10.9%（[[haguma-reader-burden-ai-text-2026|Haguma 等人，2026]]）。语言差异按语域朝不同方向移动，因此没有任何单一的易读性公式能捕捉这一效应。一份由流利的模型输出拼装而成的测验，可能测量的是阅读耐力，而不是它所命名的构念。
 
 **题目质量不是一个分数，而生成的题目会在它上面分化。** [[pugh-cognitive-model-mcq-clinical-reasoning-2026|Pugh、Guo 与 Alves（2026）]]在一份 115 题的预备考试中发现，人工智能生成的题目在难度与区分度上与人类题目相当，却在效度被决定的地方更弱：带有单一最佳答案的更少，干扰项合理的更少，内部一致性从人类题目的 0.782 降到混合题目的 0.639 与纯提示题目的 0.563。作者预计，按同样方式拼装的一份 30 题测验会降到 0.596 与 0.563。
+
+**筛查准确性不是裁决证据。** Budhiraja 及其同事报告了一个筛查测验要可用所需的敏感性与特异性，然后说明为什么二者都不足以支持一项认定：在一个 50 人的班级中按 15% 的流行率，他们自己的示例漏掉了 8 份外包提交中的 3 份，并标记了 42 名学生中 9 名自己写作的学生（[[budhiraja-automated-quizzing-outsourced-writing-2026|Budhiraja et al., 2026]]）。他们把确定性测试放在 0.90–1.00 的范围内，远高于其工具达到的 0.71 至 0.79。
 
 ## 近期证据
 
@@ -197,11 +204,11 @@ Winstone、Gravett 与 Elkington 把 GenAI 评估问题框定为 Rittel 与 Webb
 
 **一致性是评分的一致性，而不是效度。** 一项关于生成式 AI 在数学评估中的系统综述（[[genai-mathematics-assessment-systematic-review-2026|Mensah 等人，2026]]）发现，在狭窄条件下取得的高一致性数字，与 28 项研究中 13 项里的错误计算和误读符号并存；人工核验是最一致的缓解条件，但多半是作为预防措施，而非已被证明的必要条件。
 
-**与一段 AI 对话的相似度不是一个能力分数。** 一项针对一门本科 AI 课程的纵向研究把 203 名学生发出的 16,851 次聊天互动与 156 名学生提交的 921 份编程作业关联起来（[[du-code-similarity-ai-programming-2026|Du，2026]]）。学生自己的代码与其自身助手对话的重叠多于与作业匹配同伴代码的重叠——在一个词汇测量上平均差 21.5 个百分点，在一个结构测量上差 20.1——因此一个学生特异的关系是可观察的。但相似的程度并不能可靠地预测课程分数：合并关联为负（−0.106），而学生内估计为 −0.047，置信区间跨过零。与随后考试的完全调整关联为 0.034（95% CI [−0.084, 0.151]），而把相似度加入一个按学生分组的预测模型，并未改善留出 R²（0.359 对 0.356）。
+**与一段 AI 对话的相似度不是一个能力分数。** 一项针对一门本科 AI 课程的[[longitudinal-research|纵向]]研究把 203 名学生发出的 16,851 次聊天互动与 156 名学生提交的 921 份编程作业关联起来（[[du-code-similarity-ai-programming-2026|Du，2026]]）。学生自己的代码与其自身助手对话的重叠多于与作业匹配同伴代码的重叠——在一个词汇测量上平均差 21.5 个百分点，在一个结构测量上差 20.1——因此一个学生特异的关系是可观察的。但相似的程度并不能可靠地预测课程分数：合并关联为负（−0.106），而学生内估计为 −0.047，置信区间跨过零。与随后考试的完全调整关联为 0.034（95% CI [−0.084, 0.151]），而把相似度加入一个按学生分组的预测模型，并未改善留出 R²（0.359 对 0.356）。
 
 效度上的教训是：对话与制品的匹配可以支撑关于有辅助表现的主张，而不能支撑关于无辅助理解的主张；它无法把核验与改编同不加批判的接受区分开来，也无法确立来源。
 
-**一次语法编辑可以改变论证。** 在一项非教育的随机研究中，100 名美国成年人就“金钱是否带来幸福”写了一篇文章；重度 LLM 使用者更可能以中立作结（66.7% 对 39.5%），并在满意度相同的情况下报告更少的声音感与创造力。对 86 篇 LLM 之前的文章所作的反事实分析发现，即便是仅作语法的提示也移动了结论，并把文本推向一个共同的语义方向（[[how-llms-distort-written-language-2026|Abdulhai 等人，2026]]）。对效度而言，提交的制品可能不再支撑“作者作出了该论证”这一主张；那一教育推断是我们的，而不是该研究的。
+**一次语法编辑可以改变论证。** 在一项非教育的随机研究中，100 名美国成年人就“金钱是否带来幸福”写了一篇文章；重度 LLM 使用者更可能以中立作结（66.7% 对 39.5%），并在满意度相同的情况下报告更少的声音感与[[creativity|创造力]]。对 86 篇 LLM 之前的文章所作的反事实分析发现，即便是仅作语法的提示也移动了结论，并把文本推向一个共同的语义方向（[[how-llms-distort-written-language-2026|Abdulhai 等人，2026]]）。对效度而言，提交的制品可能不再支撑“作者作出了该论证”这一主张；那一教育推断是我们的，而不是该研究的。
 
 ## 有表现而无能力
 
@@ -214,6 +221,22 @@ Winstone、Gravett 与 Elkington 把 GenAI 评估问题框定为 Rittel 与 Webb
 这一差距正是一篇 2026 年关于人工智能中介评估的概念论文的全部论证。[[le-cognitive-offloading-competence-assessment-2026|Le]]区分了对产物的接受、学习机会与对能力的承认，并表明一个可靠的检查器可以支撑接受某个结果，却不支撑任何关于理解的推理 — 而一个设计良好的错误分析任务可以创造真正的学习机会，却没有学习确实发生的证据。该论文没有提供数据；它的价值在于命名了一份提交物常常被要求同时承载的三种推理。
 
 同一主张的作答层面版本，来自对 Bastani 等人（2025）背后数学实验的一项再分析。[[liang-correct-answer-unaided-performance-2026|Liang（2026）]]关联了 11,596 对练习—测验配对，发现通用型 AI 下的正确练习之后，在匹配的无辅助问题上获得满分的比例为 16.2%，而使用教科书与笔记时为 36.8%。
+
+## 对实践的启示
+
+- 教师可以在高风险任务中加入一个口头答辩或过程可见的组成部分，因为设计上的改变可以恢复检测器分数从未支持的推理。
+
+- **教师。** 把评分者读到的工作与原件对照，即便你同意那个分数。一项[[sun-edu-circuit-hw-handwritten-solutions-2026|关于手写电路题的研究]]发现，一个落在评分标准之外的错误可能未被发现。你会信任同一个系统来评论那一步吗？
+
+- 评估设计者可以写出要求正确数值与已核实参考文献的及格标准，因为只奖励结构的评分让伪造的统计数字与编造的引文通过了及格。
+
+- 教师发展者可以带领课程团队走一遍评估三角形，检查认知、观察与解释三者是否一起重新对齐，而不是只修补其中一个顶点。
+
+- 管理者可以用基于功能的规则与保全公平的替代方案菜单，取代对具名工具的禁令，这样转写或无障碍用途就不会与生成一并被扫入。
+
+- 研究者可以在任何人工智能—人类一致性统计量旁报告人类评分者一致性上限，因为中等程度的人类一致性限制了该比较所能证明的东西。
+
+- 政策制定者可以要求项目展示系统性偏离的缺席，而不只是稳定性或平均一致性，然后才让自动化分数计入资格认定。
 
 ## 常见误解
 

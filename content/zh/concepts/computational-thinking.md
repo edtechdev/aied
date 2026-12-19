@@ -1,7 +1,7 @@
 ---
 title: 计算思维
 created: "2026-08-09T10:44:35-04:00"
-updated: "2026-12-12T14:35:00-05:00"
+updated: "2026-12-19T13:30:44-05:00"
 type: concept
 foundations: [ai-literacy]
 technology: [adaptive-learning, generative-ai, llm, prompt-engineering]
@@ -9,10 +9,14 @@ discipline: [cs education, stem education]
 level: [k 12]
 confidence: high
 translation_of: concepts/computational-thinking
-source_updated: "2026-12-12T14:20:00-05:00"
+source_updated: "2026-12-15T17:05:00-05:00"
 translation_note: "本页是英文页面的机器翻译，尚未经母语者审校。"
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: translation
+    date: "2026-12-19"
+    agent: hermes-agent
   - model: stepfun/step-5-preview:free
     role: translation
     date: "2026-10-09"
@@ -38,8 +42,8 @@ connected_articles: [ai-pbl-computational-thinking-2026, computational-thinking-
 - 当你通过把问题拆成部分、发现模式、抽象出本质、并设计步骤来解题时——即使没有计算机，你已经在做计算思维。你最近在哪里这样做过？
 - 一个常见假设是计算思维等同于编程或"计算机素养"。它们可能有何不同？这一差异对你如何教它又为何重要？
 - 研究表明，限制学生评判AI建议能力的，是他们在基本概念上的欠缺——而非AI工具本身。学习者在能够批判性地评估AI产出之前，必须已经理解什么？
-- 有人主张计算思维应把学习者从被动消费AI产出，引向与AI一同构建、批判和设计。一间把学生当作生产者而非消费者的课堂，实际会是什么样子？
-- 生成式AI现在能为学生的计算思维成长打分——然而人类与AI在最难的构念"系统思维"上都力不从心。你认为评估的自动化应止于何处，为什么？
+- 有人主张计算思维应把[[learners|学习者]]从被动消费AI产出，引向与AI一同构建、批判和设计。一间把学生当作生产者而非消费者的课堂，实际会是什么样子？
+- 生成式AI现在能为学生的计算思维成长打分——然而人类与AI在最难的构念"系统思维"上都力不从心。你认为[[assessment|评估]]的自动化应止于何处，为什么？
 - 机器人研究发现，只有当概念被显式化并映射到[[curriculum-design|课程]]时，计算思维才会发展，而不能当作孤立的技术练习。教"技术技能"而不点名其下的思维，风险是什么？
 
 ## 引言
@@ -48,20 +52,20 @@ connected_articles: [ai-pbl-computational-thinking-2026, computational-thinking-
 
 本知识库的关联文章汇聚于一个核心主张：计算思维（CT）是学生批判性地与AI打交道所必需的概念基石，它也是被良好设计的AI支持学习最直接加深的技能。下文的证据按四个主题分组，均扎根于所链接的文章。
 
-- **CT作为AI素养与批判性参与的基础。** 若干研究表明，正是CT让学习者能够评估而非仅仅消费AI产出。[[chat-debugging-human-ai-collaboration-circuits|聊天式调试研究]]发现，当本科生借助LLM调试模拟电路时，其*基本概念与批判性思维的欠缺*——而非工具——才是限制因素，因为学生缺乏评判AI建议所需的核心观念。[[llm-intervention-design-cs-review|一项关于LLM干预设计的综述]]同样得出结论：[[cs-education|计算机科学教育]]界从精通语法转向计算思维的推动，正是有效干预与"工具挫败"之间的分水岭。在[[early-childhood-elementary-ai-education|幼儿阶段]]，[[ai-play-framework-early-childhood-2026|AI-Play框架]]通过教孩子"AI是由部件构成的系统"与"AI从例子中学习"，建立起不插电、基于游戏的[[ai-literacy|AI 素养]]——这是CT的发展适宜性第一层。而[[academic-league-of-ai-2026|一个AI学术联盟]]通过[[project-based-learning|基于项目的学习（Project-Based learning）]]把CT连接到真实的公民AI项目，把[[ai-literacy|AI 素养]]嵌入实践。综合来看，这些表明CT是AI素养的可迁移认知内核。
+- **CT作为AI素养与批判性参与的基础。** 若干研究表明，正是CT让学习者能够评估而非仅仅消费AI产出。[[chat-debugging-human-ai-collaboration-circuits|聊天式调试研究]]发现，当[[undergraduate-education|本科生]]借助LLM调试模拟电路时，其*基本概念与批判性思维的欠缺*——而非工具——才是限制因素，因为学生缺乏评判AI建议所需的核心观念。[[llm-intervention-design-cs-review|一项关于LLM干预设计的综述]]同样得出结论：[[cs-education|计算机科学教育]]界从精通语法转向计算思维的推动，正是有效干预与"工具挫败"之间的分水岭。在[[early-childhood-elementary-ai-education|幼儿阶段]]，[[ai-play-framework-early-childhood-2026|AI-Play框架]]通过教孩子"AI是由部件构成的系统"与"AI从例子中学习"，建立起不插电、基于游戏的[[ai-literacy|AI 素养]]——这是CT的发展适宜性第一层。而[[academic-league-of-ai-2026|一个AI学术联盟]]通过[[project-based-learning|基于项目的学习（Project-Based learning）]]把CT连接到真实的公民AI项目，把[[ai-literacy|AI 素养]]嵌入实践。综合来看，这些表明CT是AI素养的可迁移认知内核。
 - **教育机器人作为CT的载体。** 机器人是在[[k-12]]与[[stem-education|STEM 教育]]各阶段发展CT方面研究得最多的情境。[[computational-thinking-educational-robotics-secondary-2026|中学研究]]主张，只有当CT概念被显式化并映射到[[stem-education|STEAM]]课程，而非被当作孤立的技术练习时，教育机器人才能提升[[problem-solving|问题解决]]与批判性思维。一项对95项研究的[[game-based-gamified-robotics-education-review-2026|系统综述]]确认，机器人培养了CT、[[creativity|创造力]]与问题解决，且[[game-based-learning|游戏化学习]]适合非正式情境，而游戏化则在正式课堂中占主导并支持项目式学习。[[microbit-robotics-machine-learning-teacher-training-2026|教师培训证据]]显示，一项整合的Micro:bit + 机器人 + [[machine-learning|机器学习]]干预在初始教师教育中产生了显著的CT知识增益（d = 0.638），据此主张机器人应被嵌入，以便未来的教师能够教授CT。LLM可以进一步降低门槛：[[edusim-llm-robotic-simulation-education-2026|EduSim-LLM]]把LLM与机器人仿真耦合，使初学者能通过自然语言控制机器人，让嵌入CT的机器人无需低级编程即可触及。
-- **作为"更有能力的同伴"，AI可以在资源不足的机器人课程中承载CT。** 一项针对尼日利亚103名一年级本科生的为期14周准实验发现，AI支持的[[problem-based-learning|问题式学习]]（将ChatGPT与Teachable Machine置于[[sociocultural-learning|最近发展区]]之内）在后测的计算思维与机器人编程成绩上优于常规教学，且不存在性别调节效应（[[ai-pbl-computational-thinking-2026|AI-PBL机器人研究（2026）]]）。
+- **作为"更有能力的同伴"，AI可以在资源不足的机器人课程中承载CT。** 一项针对尼日利亚103名一年级本科生的为期14周准实验发现，AI支持的[[problem-based-learning|问题式学习]]（将ChatGPT与Teachable Machine置于[[sociocultural-learning|最近发展区]]之内）在后测的计算思维与机器人编程[[learning-gains|成绩]]上优于常规教学，且不存在性别调节效应（[[ai-pbl-computational-thinking-2026|AI-PBL机器人研究（2026）]]）。
 
-- **LLM作为CT评估与发展的工具。** [[generative-ai|生成式AI]]提供了可扩展的方式来测量CT并为之提供支架。[[llm-computational-thinking-physics-2026|物理CT评估研究]]表明，LLM在大班[[physics-education|物理教育]]课程中能够镜像人类评分者，为"数据实践"与"计算性问题解决实践"的成长打分——而人类与LLM在更复杂的"系统思维"构念上都感到吃力，这为自动化标出一条清晰的边界。[[visual-query-tracer-declarative-logic-learning|可视化查询追踪]]展示了[[visualization|可视化]]如何为抽象计算提供支架，建构支持CT发展的直觉。[[student-misconceptions-conditionals-loops-taxonomy|条件与循环迷思的分类法]]为[[scaffolding|脚手架]]和自动化的迷思检测提供了细粒度的目标，并与[[misconceptions|关于 AI 的误解]]相连。然而，这些工具只有在[[pedagogy|教学设计]]领衔时才能发挥最好：[[llm-intervention-design-cs-review|该CS综述]]发现，配有支架式反馈、贯穿整个学期的"虚拟导师"设计持续改善了CT，而无结构的工具接触则加剧了挫败感。
+- **LLM作为CT评估与发展的工具。** [[generative-ai|生成式AI]]提供了可扩展的方式来测量CT并为之提供支架。[[llm-computational-thinking-physics-2026|物理CT评估研究]]表明，LLM在大班[[physics-education|物理教育]]课程中能够镜像人类评分者，为"数据实践"与"计算性问题解决实践"的成长打分——而人类与LLM在更复杂的"系统思维"构念上都感到吃力，这为自动化标出一条清晰的边界。[[visual-query-tracer-declarative-logic-learning|可视化查询追踪]]展示了[[visualization|可视化]]如何为抽象计算提供支架，建构支持CT发展的直觉。[[student-misconceptions-conditionals-loops-taxonomy|条件与循环迷思的分类法]]为[[scaffolding|脚手架]]和自动化的迷思检测提供了细粒度的目标，并与[[misconceptions|关于 AI 的误解]]相连。然而，这些工具只有在[[pedagogy|教学设计]]领衔时才能发挥最好：[[llm-intervention-design-cs-review|该CS综述]]发现，配有支架式[[feedback|反馈]]、贯穿整个学期的"虚拟导师"设计持续改善了CT，而无结构的工具接触则加剧了挫败感。
 
 一旦实现被自动化，持久的素养便发生位移：一份工作坊报告把抽象、计算思维与一个"验证谱"列为应教的技能，并引用了一项近1,000名学生的试验——无限制地接触GPT-4使练习表现提高48%，但在AI撤出后考试成绩下降17%（[[reshaping-cs-education-genai|Lee等人（2026）]]）。
 
-- **CT横跨K-12、教师教育与评估再设计。** CT跨越从[[k-12]]到[[higher-ed|高等教育]]的整个谱系，并正在重塑评估。在幼儿一端，AI-Play把CT与AI素养延伸到学前至K2学习者及非技术家庭；在大学一端，[[genai-oop-programming-assessments-2026|OOP评估研究]]发现2026年的GenAI系统在真实编程考试上优于一般学生，却仍在接口、抽象类与继承上失败——这些反复出现的概念缺口，恰好标出了CT在何处仍难以自动化。[[solving-vs-evaluating-genai-solutions|一项随机A/B交叉研究]]表明，评估与批判任务能产生与生成任务相当的结果，这说明CT可以通过评判有缺陷的AI解法来锻炼，尽管增益需要刻意的支架。支撑这一切的是教师：microbit研究把CT教学直接与[[teacher-education|教师教育]]相连，而[[hashmi-socratic-physics-chatbot-2025|苏格拉底聊天机器人研究]]把CT所要求的精确问题表述与可测量的课程成绩联系起来。
+- **CT横跨K-12、教师教育与评估再设计。** CT跨越从[[k-12]]到[[higher-ed|高等教育]]的整个谱系，并正在重塑评估。在幼儿一端，AI-Play把CT与AI素养延伸到学前至K2学习者及非技术家庭。在大学一端，[[genai-oop-programming-assessments-2026|OOP评估研究]]发现2026年的GenAI系统在真实编程考试上优于一般学生，却仍在接口、抽象类与继承上失败——这些反复出现的概念缺口，恰好标出了CT在何处仍难以自动化。[[solving-vs-evaluating-genai-solutions|一项随机A/B交叉研究]]表明，评估与批判任务能产生与生成任务相当的结果，这说明CT可以通过评判有缺陷的AI解法来锻炼，尽管增益需要刻意的支架。支撑这一切的是教师：microbit研究把CT教学直接与[[teacher-education|教师教育]]相连，而[[hashmi-socratic-physics-chatbot-2025|苏格拉底聊天机器人研究]]把CT所要求的精确问题表述与可测量的课程成绩联系起来。
 
 - **一份经验证的工具定位了CT最难之处。** 一项用证据中心设计构建、并通过461名AI编程学生的项目反应理论加以验证的34题计算思维测验，把难度集中在数据表示、逻辑运算符排序与循环结构上，而非均匀分布在整个教学大纲中（[[zhang-ct-ai-training-test-2026|Zhang 与 Zhang（2026）]]）。
 
 - 测量选择改变了结论：在 23 对同构念配对中，计算思维与批判思维的条目有 13 对给出了不一致或混合的结论，因此自报式计算思维问卷与任务式测量常常彼此不符（[[same-construct-same-conclusion-self-report-vs-performance-2026|Fan 等（2026）]]）。
-- 计算思维也被作为一种倾向来测量：在一项为期三周的五年级游戏研究中，校正后的自报计算思维倾向偏向GenAI班，为 4.325 对 4.037（p = .046，偏 eta 方 = .052，n = 78）。算法知识测验却并未区分二者（80.7 对 74.9），因此倾向测量与知识测量追踪的是不同的构念（[[zhou-genai-contextual-games-computational-thinking-2026|Zhou 等，2026]]）。
+- 计算思维也被作为一种倾向来测量：在一项为期三周的五年级游戏研究中，校正后的[[self-report-measures|自报]]计算思维倾向偏向GenAI班，为 4.325 对 4.037（p = .046，偏 eta 方 = .052，n = 78）。算法知识测验却并未区分二者（80.7 对 74.9），因此倾向测量与知识测量追踪的是不同的构念（[[zhou-genai-contextual-games-computational-thinking-2026|Zhou 等，2026]]）。
 
 子技能画像使前后测设计所报告的那个单一CT分数变得复杂。[[koraneekij-codecraft-computational-thinking-2026|Koraneekij 与 Khlaisang（2026）]]让 28 名非计算机专业的泰国本科生上了八周、每次三小时的课程，把五步[[design-thinking|设计思维]]循环与低代码应用搭建配对，并以三点[[rubrics|量表]]为项目作品评分。平均计算思维从第一次课的 1.13 升到 1.80，再到 2.49，其中算法思维是最强的一支，为 2.08，轨迹为 1.46 到 1.93 再到 2.86。逻辑思维平均为 1.54，在最初两次课之间几乎没有移动（1.04 到 1.29），到第三次课才达到 2.29——这提醒我们，某一个成分的提升并不意味着其余成分也随之提升。
 
@@ -83,13 +87,13 @@ CT在AI时代的一个核心目标，是让学生与教师超越对AI产出的*�
 
 实际的结论是：CT教学应被设计为让学习者*用AI造物*——创作模型、构建智能体、构造成果物、批判AI产出——而非接收现成的解法。这既加深了CT，也使[[ai-literacy|AI 素养]]成为参与式的、创造性的，而非仅是概念性的。反过来，教师需要支持，以从使用AI工具走向设计AI增强的学习活动（参见[[teacher-role|教师角色]]与[[professional-training|专业培训]]）。
 
-CT 1.0 与 CT 2.0 的区分可以作为这类课程的设计检查。Tedre 等人（2021）的框架保留了规则性的核心——抽象、分解、算法——并加入数据驱动的实践：清洗和标注数据，然后按特定目的训练模型。[[kaya-preservice-elementary-ai-teaching-efficacy-2026|Kaya 等（2026）]]构建了一个覆盖这两部分、包含十项活动（Scratch 与 Zoombinis、Finch 机器人、Code.org 的 AI for Oceans、Teachable Machine、伦理讨论）的为期五周教师教育模块，结果显著提高了 39 名职前小学教师教授人工智能的信心，却没有改变他们“教学会影响学生学习结果”的信念。训练出一个模型，与教别人训练模型，是两种不同的能力；一个模块可以只提供前者。
+CT 1.0 与 CT 2.0 的区分可以作为这类课程的设计检查。Tedre 等人（2021）的框架保留了规则性的核心——抽象、分解、算法——并加入数据驱动的实践：清洗和标注数据，然后按特定目的训练模型。[[kaya-preservice-elementary-ai-teaching-efficacy-2026|Kaya 等（2026）]]构建了一个覆盖这两部分、包含十项活动（Scratch 与 Zoombinis、Finch 机器人、Code.org 的 AI for Oceans、Teachable Machine、[[ethics|伦理]]讨论）的为期五周教师教育模块，结果显著提高了 39 名职前[[primary-education|小学]]教师教授人工智能的信心，却没有改变他们“教学会影响学生学习结果”的信念。训练出一个模型，与教别人训练模型，是两种不同的能力；一个模块可以只提供前者。
 
 复用他人的模型属于生产者立场：实现一个已发表的 AI 模型——选择、安装、运行并验证它——可以作为一门可学习的、结构化的技能来教授，为每一个可预见的失败配一条回退路径，且三名没有编程背景的[[chemistry-education|化学]]专业本科生在四个月内复现并扩展了一个酶—底物预测模型（[[praise-non-programmer-ai-model-implementation-2026|Achterweust 等（2026）]]）。
 
-## 实践指引
+## 实践意涵
 
-对教育者而言，一致的信息是：CT通过*显式、有支架、可观察*的参与而发展，而非通过被动的AI使用。把机器人与对课程的显式CT概念映射相配对；用LLM做[[simulation|模拟]]、自然语言控制以及对CT成长的可扩展评估，同时为"系统思维"这类构念保留人类判断；并重新设计评估，使其强调对AI产出的评估与诊断，而非原始生成。无论在何种情境——幼儿的不插电游戏、中学[[stem-education|STEM 教育]]的机器人，还是[[higher-ed|高等教育]]的虚拟导师——都应把活动构造为让学生必须对分解、模式、抽象与算法进行推理，而非接收现成解法。
+对教育者而言，一致的信息是：CT通过*显式、有支架、可观察*的参与而发展，而非通过被动的AI使用。把机器人与对课程的显式CT概念映射相配对；用LLM做[[simulation|模拟]]、自然语言控制以及对CT成长的可扩展评估，同时为"系统思维"这类构念保留人类判断；并重新设计评估，使其强调对AI产出的评估与诊断，而非原始生成。无论在何种情境——幼儿的不插电游戏、[[secondary-education|中学]][[stem-education|STEM 教育]]的机器人，还是[[higher-ed|高等教育]]的虚拟导师——都应把活动构造为让学生必须对分解、模式、抽象与算法进行推理，而非接收现成解法。
 
 ## 与相关概念的联系
 

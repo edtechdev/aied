@@ -1,11 +1,12 @@
 ---
 title: "我可以用 AI 公平、可靠地给学生作业评分吗？"
 created: "2026-10-30T16:00:00-04:00"
-updated: "2026-12-02T20:30:00-05:00"
+updated: "2026-12-19T13:30:44-05:00"
 type: faq
 connected_faqs: [redesign-assessment-ai-era, ai-feedback-at-scale, should-we-use-ai-detectors, checking-whether-educational-ai-works, ai-bias-fairness-education]
 connected_videos: [demystifying-ai-grading]
 connected_podcasts: [compressed-to-the-middle]
+connected_concepts: [ocr-handwriting-recognition]
 weight: 84
 technology: [generative-ai, llm, human-in-the-loop-ai]
 assessment: [automated-assessment, assessment-validity, ai-feedback-quality, summative-assessment, feedback]
@@ -13,11 +14,15 @@ methods: [quantitative-research, mixed-methods-research]
 research_method: [experiment, case study]
 audience: [instructors, assessment designers, assessment professionals, administrators]
 level: [higher ed]
-source_updated: "2026-12-02T10:05:00-05:00"
+source_updated: "2026-12-18T11:04:00-05:00"
 translation_of: faqs/ai-grading-fairness-reliability
 translation_note: "本页是英文页面的机器翻译，尚未经母语者审校。"
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: translation
+    date: "2026-12-19"
+    agent: hermes-agent
   - model: deepseek/deepseek-v4.1-flash-1017
     role: translation
     date: "2026-11-29"
@@ -73,6 +78,8 @@ ai_assist:
 ## 在它碰到任何成绩之前先验证流程
 
 在以前评过的、适当脱敏的作业上走一遍，样本要覆盖你实际收到的各种作答：强的、弱的、临界的、不完整的、结构异常的，以及用不熟悉的方式表达的正确答案。
+
+**如果作业是扫描的，先检查有没有漏掉的答案。** 一个[[ocr-handwriting-recognition|手写识别]]系统在一批编程考试试卷上[[chowdhury-rubric-grading-handwritten-programming-2026|丢失或错放了 13% 的答案]]。把一道正确答案写在样卷的背面，并画一个箭头指向它。评分者会给分吗？在学生拿到零分之前，由谁来核对？
 
 **1. 明确标准并要求证据。** 把作业、量规、评分规则，以及合法的替代答案如何得分的示例一并给出。要求给出简明的、绑定到可识别段落的分项理由。然后你自己拿这些理由对着作业核查。
 

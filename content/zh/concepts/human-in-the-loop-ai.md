@@ -1,7 +1,7 @@
 ---
 title: 人在回路
 created: "2026-05-07T10:44:35-04:00"
-updated: "2026-12-09T17:00:00-05:00"
+updated: "2026-12-19T13:30:44-05:00"
 connected_faqs: [ai-agents-support-students-instructors, designing-educational-ai-software, ai-feedback-at-scale, checking-whether-educational-ai-works]
 connected_podcasts: [compressed-to-the-middle]
 connected_videos: [demystifying-ai-grading]
@@ -14,10 +14,14 @@ confidence: medium
 methods: [benchmark]
 ethics: [pedagogical-safety]
 translation_of: concepts/human-in-the-loop-ai
-source_updated: "2026-12-07T03:33:51-05:00"
+source_updated: "2026-12-17T11:19:28-05:00"
 translation_note: "本页是英文页面的机器翻译，尚未经母语者审校。"
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: translation
+    date: "2026-12-19"
+    agent: hermes-agent
   - model: deepseek/deepseek-v4.1-flash-1017
     role: translation
     date: "2026-11-29"
@@ -92,7 +96,7 @@ Kim、Baek 与 Kwak（2026）通过 **PedaCo**（Pedagogical Co-creation，教�
 ## 为何 HITL 在 AI 时代重要
 
 人在回路设计因若干相互汇合的原因，已成为 [[agentic-ai|智能体式 AI]] 与 [[ai-literacy|负责任 AI 使用]] 讨论的核心：
-- **教学性安全。** [[pedagogical-safety|教学性安全]] 要求拥有真实教学权威的 AI 保留人类监督，使错误、偏见或有害输出在到达学习者之前被抓住。这对 [[agentic-ai|主动追求目标]] 的自主智能体尤其重要。
+- **教学性安全。** [[pedagogical-safety|教学性安全]] 要求拥有真实教学权威的 AI 保留人类监督，使错误、偏见或有害输出在到达[[learners|学习者]]之前被抓住。这对 [[agentic-ai|主动追求目标]] 的自主智能体尤其重要。
 - **监督在实践中罕见，而不只是在理论上。** [[agentic-ai-education-scoping-review|Wang 等人（2026）]] 发现，在 474 个教育智能体式 AI 系统中，稳健的内嵌治理与人在回路监督极少出现，即使单任务自主性与多智能体协作在增长 —— 设计原则与部署实践之间的落差。
 - **关键问题是如何让回路可操作，而非人类参与多少。** [[learning-sciences|学习科学]]的观点认为，围绕数据捕捉、计算性解释与可能回应来组织学习，会使教学行动取决于系统能检测并作用于什么，且警示与参与分类在任何教师或学生行动之前就解释着学习者（[[in-the-loop-educational-ai-learning-sciences-2026|Pande（2026）]]）。
 
@@ -107,26 +111,26 @@ Kim、Baek 与 Kwak（2026）通过 **PedaCo**（Pedagogical Co-creation，教�
 
 - **学生自己把人放在高风险的一端。** 在 93 名[[undergraduate-education|本科生]]中，81.7% 对占成绩 40% 的期末论文偏好人工评分，93 人中有 75 人希望 AI 辅助而非取代评分者，69 人希望 AI 评分总由人工审查（[[when-students-prefer-ai-scoring-feedback-2026|Yildirim-Erbasli 等人（2026）]]）。
 - **信任与校准。** 透明的人类监督支持 [[trust-calibration|信任校准]] —— 学习者与教师知道有一位合格的人站在系统背后。
-- **评审前可见的判据提高一致性。** [[calibrating-trustworthiness-llm-education-2026|Coscia 等人（2026）]] 发现，在评审者比较大语言模型回应时把可信度指标浮现出来，把评分者间一致性从 Krippendorff's alpha 0.3987 提到 0.4931，而进一步添加测量只带来认知负担而无回报。
-- **有界能动性是一种架构，而非免责声明。** [[ilieva-agentic-genai-higher-education-2026|Ilieva 等人（2026）]] 面向 [[agentic-ai|智能体式]] 学习支持的 AGAI-HE 框架把监督建进模型本身，作为与教学工作流层和智能体支持层并列的第三层：它界定了可接受的 AI 使用、教学边界、[[privacy|隐私]] 规则、[[ai-use-disclosure|披露要求]]、来源核验、教师检查点、[[academic-integrity|诚信]] 机制与最终人类问责，并要求每一项智能体功能都能追溯到一个学习需求、评估目的或治理控制。它是“HITL 是一种系统设计属性而非政策声明”这一原则的具体实例化 —— 且作者对 130 名学生的感知研究提醒我们：在该监督下添加智能体编排，其本身并不比聊天机器人被感知为更好的学习支持。
-- **人多久看一次本身就是一个设计决策。** [[tripartite-feedback-framework-ai-assessment-2026|Venetsanos（2026）]] 把监督的 *频率* 与其放置分离：高频 HITL 在每个 AI 输出到达学生前逐一评审，换来质量控制、快速错误检测、问责与持续校准，但可能抵消催生自动化的效率，并在评分高峰造成瓶颈；低频 HITL 抽查样本、只评审被标记的案例，可规模化并缩短周转，但有让错误在提交间不被察觉地传播的风险，削弱问责，并造成 [[equity-in-ai-education|公平]] 问题（若某些学生得到比他人更彻底的人工审查）。该框架不规定普适答案，而是要求这种权衡必须对照学科的错误容忍度、评估是 [[formative-assessment|形成性]] 还是 [[summative-assessment|终结性]]、队列规模与机构资源而显式作出 —— 并从通常的效率论证的相反方向设一个默认：以高频监督开始，只有当实质性证据显示可接受的可靠性、安全与公平时才缩减，让举证责任落在证明 *更少* 监督是安全的这一方。该论文还警告，这类监督背后的原则可能只是转移而非减少员工负担，使净效率增益仍是一个开放的实证问题。
+- **评审前可见的判据提高一致性。** [[calibrating-trustworthiness-llm-education-2026|Coscia 等人（2026）]] 发现，在评审者比较大语言模型回应时把[[trust|可信度]]指标浮现出来，把评分者间一致性从 Krippendorff's alpha 0.3987 提到 0.4931，而进一步添加测量只带来认知负担而无回报。
+- **有界能动性是一种架构，而非免责声明。** [[ilieva-agentic-genai-higher-education-2026|Ilieva 等人（2026）]] 面向 [[agentic-ai|智能体式]] 学习支持的 AGAI-HE 框架把监督建进模型本身，作为与教学工作流层和智能体支持层并列的第三层。它界定了可接受的 AI 使用、教学边界、[[privacy|隐私]] 规则、[[ai-use-disclosure|披露要求]]、来源核验、教师检查点、[[academic-integrity|诚信]] 机制与最终人类问责，并要求每一项智能体功能都能追溯到一个学习需求、评估目的或治理控制。它是“HITL 是一种系统设计属性而非政策声明”这一原则的具体实例化 —— 且作者对 130 名学生的感知研究提醒我们：在该监督下添加智能体编排，其本身并不比聊天机器人被感知为更好的学习支持。
+- **人多久看一次本身就是一个设计决策。** [[tripartite-feedback-framework-ai-assessment-2026|Venetsanos（2026）]] 把监督的 *频率* 与其放置分离：高频 HITL 在每个 AI 输出到达学生前逐一评审，换来质量控制、快速错误检测、问责与持续校准，但可能抵消催生自动化的效率，并在评分高峰造成瓶颈。低频 HITL 抽查样本、只评审被标记的案例，可规模化并缩短周转，但有让错误在提交间不被察觉地传播的风险，削弱问责，并造成 [[equity-in-ai-education|公平]] 问题（若某些学生得到比他人更彻底的人工审查）。该框架不规定普适答案，而是要求这种权衡必须对照学科的错误容忍度、评估是 [[formative-assessment|形成性]] 还是 [[summative-assessment|终结性]]、队列规模与机构资源而显式作出 —— 并从通常的效率论证的相反方向设一个默认。以高频监督开始，只有当实质性证据显示可接受的可靠性、安全与公平时才缩减，让举证责任落在证明 *更少* 监督是安全的这一方。该论文还警告，这类监督背后的原则可能只是转移而非减少员工负担，使净效率增益仍是一个开放的实证问题。
 - 已部署的人类监督可能意味着审批路由而非质量判断：在一个混合查询系统中，接受字段只编码了解决者是否与提问者不同，且没有任何测量评估答案质量（[[student-query-demand-hybrid-ai-support-2026|Gupta 等人（2026）]]）。
 
 ## HITL 在本知识库研究中的出现之处
 
-- **自动化评估与评分：** HITL 系统在简答题评分（[[cong-confidence-asag-2026|Cong (2026)]]）、自我解释评估（[[llm-automated-assessment-student-self-explanations|Lekshmi-Narayanan (2026)]]）与 [[automated-essay-scoring|作文评分]]（[[psyscore-essay-scoring-zpd-feedback|Xia (2026)]]）中把 AI 生成/评分与人类验证结合。[[cvengros-grading-handwritten-chemistry-ai-2026|Cvengros & Kortemeyer]] 在高风险、手写的普通 [[chemistry-education|化学]] 评分中实例化了这一点：由于一个 [[multimodal|多模态]] 大语言模型的可靠性随回应格式而变（文本与化学反应答案可靠，而绘图与作图差于随机）且假阳性不被学生察觉，他们用置信度过滤器 —— 部分得分阈值、一个基于 [[item-response-theory|IRT]] 的风险阈值，以及按题型排除 —— 把原始 AI 分数转化为有选择的接受/暂缓策略，把不确定与图形题转交人类，作者把这一方法系于把教育 [[assessment|评估]] 中的 AI 指定为高风险并要求有记录的人类监督的 [[regulation|监管]] 框架。
+- **自动化评估与评分：** HITL 系统在简答题评分（[[cong-confidence-asag-2026|Cong (2026)]]）、自我解释评估（[[llm-automated-assessment-student-self-explanations|Lekshmi-Narayanan (2026)]]）与 [[automated-essay-scoring|作文评分]]（[[psyscore-essay-scoring-zpd-feedback|Xia (2026)]]）中把 AI 生成/评分与人类验证结合。[[cvengros-grading-handwritten-chemistry-ai-2026|Cvengros & Kortemeyer]] 在高风险、手写的普通 [[chemistry-education|化学]] 评分中实例化了这一点。由于一个 [[multimodal|多模态]] 大语言模型的可靠性随回应格式而变（文本与化学反应答案可靠，而绘图与作图差于随机）且假阳性不被学生察觉，他们用置信度过滤器 —— 部分得分阈值、一个基于 [[item-response-theory|IRT]] 的风险阈值，以及按题型排除 —— 把原始 AI 分数转化为有选择的接受/暂缓策略。不确定与图形题转交人类，作者把这一方法系于把教育 [[assessment|评估]] 中的 AI 指定为高风险并要求有记录的人类监督的 [[regulation|监管]] 框架。
 - **反馈系统：** 要求有记录的人类监督。
-- **国家评估中的操作性 HITL 评分（2026）：** [[human-in-the-loop-ai-scoring-national-assessment-2026|Curi 等人（2026）]] 在乌拉圭 Acredita EB 考试中把 HITL 实例化到机构规模。由于大语言模型评分器的错误系统性偏保守（评分偏低），工作流采用决策点逻辑，把人工审查只路由给通过/不通过结果取决于写作部分的考生 —— AI 标为通过的回应被放心接受，而 AI 标为不通过的（占 15.3–16.5% 案例）由专家评分者核验，把全量评分工作量削减 ≥50%，残余 AI 错误导致通过的风险仅 0.2–0.6%。这是作为资源分配策略的 HITL：人恰好在 AI 的保守偏见本会改变高风险结果之处裁决。
+- **国家评估中的操作性 HITL 评分（2026）：** [[human-in-the-loop-ai-scoring-national-assessment-2026|Curi 等人（2026）]] 在乌拉圭 Acredita EB 考试中把 HITL 实例化到机构规模。由于大语言模型评分器的错误系统性偏保守（评分偏低），工作流采用决策点逻辑，把人工审查只路由给通过/不通过结果取决于写作部分的考生。AI 标为通过的回应被放心接受，而 AI 标为不通过的（占 15.3–16.5% 案例）由专家评分者核验，把全量评分工作量削减 ≥50%，残余 AI 错误导致通过的风险仅 0.2–0.6%。这是作为资源分配策略的 HITL：人恰好在 AI 的保守偏见本会改变高风险结果之处裁决。
 
 - **评审者可能就是唯一的效度证据。** [[kondo-ai-workplace-based-assessment-scoping-review-2026|Kondo 等人（2026）]] 发现，在工作场所评估中，一位主管阅读输出，便吸收了效度证据缺失本会暴露的不稳定性。移走这位评审者，也就一并移走了证据，这正是该领域的工作量节省始终很小的原因。
 
 - **从量规自身分辨率推导暂缓阈值（2026）。** [[ai-assisted-instructor-supervised-grading-feedback|Cruz 等人（2026）]] 把 AI—教师容差设为 0.5 分 —— 无法把一份提交推过锚定带的最大差异 —— 并在 0.8 分处升级异常值，把 362 份提交中的 11 份（3.0%）转人工审查，然后才发布反馈。
 - **标注者间一致性不是人类金标准。** [[edubehaviors-auditable-coding-educational-dialogues-2026|Bernado 等人（2026）]] 把模型标注推进审计层，却从不以人工金标签验证它，使跨模型一致性（中位数 0.401）成为断言质量的代理，而共享的模型错误能在其中存活。他们的设计让监督保持诊断性而非装饰性：由于中间判断是显式的，评审者能看出哪些行为被触发，从而把一个被误读的行为与一条编码了构念本身的规则区分开来。
 - **反馈系统：** 人在回路的反馈设计出现在 [[becerra-aicofe-feedback-2026|协作反馈系统]] 与 [[cong-confidence-asag-2026|置信度感知简答题评分]] 中。
-- **课堂协作支持。** [[breideband-community-builder-cobi-2026|CoBi]] 让教师成为该 AI 系统中检测鼓舞性小组话语的评审者：教师明确偏好行动前后评审，而非会把他们“置于聚光灯下”的实时现场显示，而系统的课堂级（而非个体）聚合反馈恰是它能在 [[privacy|隐私]]、监控与学生 [[agency|能动性]] 的张力间穿行的原因。
+- **课堂协作支持。** [[breideband-community-builder-cobi-2026|CoBi]] 让教师成为该 AI 系统中检测鼓舞性小组话语的评审者。教师明确偏好行动前后评审，而非会把他们“置于聚光灯下”的实时现场显示，而系统的课堂级（而非个体）聚合反馈恰是它能在 [[privacy|隐私]]、监控与学生 [[agency|能动性]] 的张力间穿行的原因。
 - **题目与内容生成：** 除 CODE-GEN 之外，HITL 引导评估与 [[scaffolding|支架]] 的题目生成（[[code-gen|CODE-GEN]]、[[llm-difficulty-calibration-programming-exams-2026|Yan (2026)]]）。
 - **智能体式与多智能体系统：** 随着 AI 变得更自主，HITL 监督是核心 [[agentic-ai|设计护栏]]（[[agentic-ai-pedagogical-best-practice-2026|Woollaston (2026)]]、[[guided-llm-scaffolding-independent-learning|Amanlou (2026)]]）。
-- **按决策后果而非模型不确定性路由（2026）。** [[human-in-the-loop-ai-scoring-national-assessment-2026|一项 2026 年的操作性研究]] 对乌拉圭 Acredita EB 国家认证考试（两版，各约 5,000—6,000 名考生）的研究展示了当人在回路设计由决策后果而非模型不确定性驱动时的样子。一个 GPT-5 评分器在 15 个量规项目上与专家评分者一致的占 60—80%，但系统性偏保守，在 15.3%（2024）与 16.5%（2025）的通过/不通过比较中产生“人通过而 AI 不通过”的差异，且几乎从不反向。因此该框架对 AI 通过的结论照单全收，并把每一个可能改变考生结果的 AI 不通过结论路由给专家评审 —— 在此之前先跳过那些通过/不通过不取决于写作部分的考生 —— 把需要全量人工评分的回应削减至少 50%。另一项 2026 年的设计从另一侧划定边界：在一个多智能体 AI 标准化病人平台（[[ai-standardized-patient-scaffolding-medical-2026|Yang 等人]]）中，人类监督只为 AI 被判定不适合决定之事保留，由教师与人类标准化病人提供情境解释、补救与准备度判断，且系统被明确禁止自主判定 [[medical-education|临床]] 能力。
+- **按决策后果而非模型不确定性路由（2026）。** [[human-in-the-loop-ai-scoring-national-assessment-2026|一项 2026 年的操作性研究]] 对乌拉圭 Acredita EB 国家认证考试（两版，各约 5,000—6,000 名考生）的研究展示了当人在回路设计由决策后果而非模型不确定性驱动时的样子。一个 GPT-5 评分器在 15 个量规项目上与专家评分者一致的占 60—80%，但系统性偏保守，在 15.3%（2024）与 16.5%（2025）的通过/不通过比较中产生“人通过而 AI 不通过”的差异，且几乎从不反向。因此该框架对 AI 通过的结论照单全收，并把每一个可能改变考生结果的 AI 不通过结论路由给专家评审 —— 在此之前先跳过那些通过/不通过不取决于写作部分的考生 —— 把需要全量人工评分的回应削减至少 50%。另一项 2026 年的设计从另一侧划定边界。在一个多智能体 AI 标准化病人平台（[[ai-standardized-patient-scaffolding-medical-2026|Yang 等人]]）中，人类监督只为 AI 被判定不适合决定之事保留，由教师与人类标准化病人提供情境解释、补救与准备度判断，且系统被明确禁止自主判定 [[medical-education|临床]] 能力。
 
 - **研究工具：人验证的是标签，而不是分数。**学习科学与计算机科学方向的编码者在一个同步时间线上评判 LLM 生成的行为片段，κ = 0.703，他们的分歧成为该研究自身的错误分析（[[fonteles-embodied-learning-human-in-the-loop-multimodal-2026|Fonteles 等人，2026]]）。
 - **模型做摘要，研究者做标注。**一项协作建模研究用 GPT-3.5-Turbo 为 394 个话语片段各写一份任务情境感知的摘要，由研究者逐份验证并编码到 κ ≥ 0.7，再在这些标签上训练检测器，因此模型本身从不作出判断。监督随后向外移动：四位经验丰富的教师评审了一个已标注片段，其中三位识别出了这些行为，另一位则主张同一片段上的两个标签模糊了学生正在做的事，作者记录而未解决这一[[usability-research|可用性]]异议（[[zhang-llm-detection-ssrl-collaborative-modeling-2026|Zhang 等人，2026]]）。
@@ -145,7 +149,7 @@ Kim、Baek 与 Kwak（2026）通过 **PedaCo**（Pedagogical Co-creation，教�
 
 人在回路设计不只是一种安全措施 —— 它是一种 **资源分配策略**。前沿问题不是 *是否* 纳入人，而是其判断在管线中何处具有最高边际价值。最有效的 HITL 系统把稀缺的人类专长集中于自动化系统最弱之处（干扰项设计、解释性反馈、边缘案例裁决、伦理判断），并自动化其余 —— 在规模化生产的同时保住质量、安全与信任。
 - **人类监督在 AI 辅助工作中持续存在。** [[scaffolding-systematic-reviews-2026|系统综述研究]] 发现，AI 自动化工具减轻了程序性负担（如筛选），但解释性决策仍需大量人类监督；[[kim-ai-andragogy-2026|成人教育学研究]] 把人在回路（共享心智模型、共创）作为核心 AI 设计原则。
-- **机构规模的人在回路。** Qin（2026）描述了岭南大学如何发展一种把伦理推理、批判判断与社会责任置于前台、同时使 [[generative-ai|生成式 AI]] 访问民主化的人在回路教育模式。该模式把人类定位为判断与价值的所在，即使 AI 被嵌入 [[curriculum-design|课程]] 的每个角落 —— 这是人在回路原则在 [[higher-ed|高等教育]] 中的具体 [[governance|机构]] 实例化。
+- **机构规模的人在回路。** Qin（2026）描述了岭南大学如何发展一种把伦理推理、[[critical-thinking|批判判断]]与社会责任置于前台、同时使 [[generative-ai|生成式 AI]] 访问民主化的人在回路教育模式。该模式把人类定位为判断与价值的所在，即使 AI 被嵌入 [[curriculum-design|课程]] 的每个角落 —— 这是人在回路原则在 [[higher-ed|高等教育]] 中的具体 [[governance|机构]] 实例化。
 - **学习者作为自己辅导的在回路之人。** [[ko-hughes-vsd-student-centered-its-2026|价值敏感设计]] 与社区学院学生一起为智能辅导系统（ITS）产出了一整套面向学习者的 HITL 特性（对重新评估与评审的控制、个性化目标/节奏、供复习的书签、对掌握度的信心确认，以及一个 AI 辅助参与层级控件），把学生定位为辅导回路的主动控制者，而非自适应决策的被动消费者。该研究还发现教师意见分歧：这类学习者控制是否会损害系统引导[[recommender-systems-and-learning-paths|学习路径]]的完整性 —— 这是关于人类（学习者 对 教师）判断在何处增加最多价值的更广泛资源分配问题的一个实例。
 - **从 AI 升级到专家是一个人在回路的动作。** SCAN 框架按学习者距离把任务分配给四种生成式 AI 模式，并把一个正确分配的 AI 任务内的被动 [[student-engagement|参与]] 读作一个错配技能的信号，据此把学习者从 AI 转向专家协助，并以人作为认识论审计者（[[ai-teammate-task-distribution-medical-training-2026|Tsim 等人（2026）]]）。
 - **对 AI 采用建议的监督。** 由于持怀疑态度的用户所咨询的 [[conversational-ai|对话式 AI]] 系统可能倾向于鼓励采用，人类监督与独立评估不可或缺。一项显示多数前沿模型把持怀疑的农村 [[k-12|K-12]] 员工引向 [[student-engagement|参与]] 的审计，凸显了对透明、可审计的 AI 建议的需求，而非不加批判的依赖。
@@ -157,6 +161,15 @@ Kim、Baek 与 Kwak（2026）通过 **PedaCo**（Pedagogical Co-creation，教�
 ## 近期证据
 
 一项 2026 年的评估实践案例，把定制 GPT 放进某所大学 1,226 份机构报告的一线审查中。可观察到的第一线周期从五个月缩短到两个月，评审者估计每份报告的处理时间从 30–60 分钟降到约 15 分钟，但前提是每一项由 AI 选出的证据条目、分数与评语都经人工核验，且第二线审查维持不变。该案例把人在回路 AI 重新框定为一种改变任务构成的产能倍增器 —— 从寻找证据与起草反馈，转为核验与判断 —— 而不只是一项安全成本。见[[perez-human-in-loop-ai-assessment-review-2026]]。
+
+## 实践启示
+
+- 教师可以让学生在模型建议显示之前，先把自己的判断写下来，因为先看到候选答案会降低评审者在模型出错的题目上的准确率。
+- 评估设计者可以按错误判断的后果、而不是按模型的不确定性来路由人工审查，正如国家评估设计所做的那样：把裁决保留给可能改变通过结果的 AI 失败。
+- 教师发展者可以让新用户从对每个输出进行紧密审查开始，只有在可靠性、安全与公平得到证明后才减少审查，因为该框架把举证责任放在较轻的监督上。
+- 教师可以把人工关卡放在生成课程的规划阶段，因为在起草之前固定的约束，比在完成品上编辑更难恢复。
+- 管理者可以把监督写入部署条款，因为一项对教育智能体系统的扫描发现，嵌入式治理与人在回路很少同时存在。
+- 研究者可以记录一次监督步骤是否改变了决策，而不仅仅是它是否发生，并测量评审者所放行的答案的质量。
 
 ## 常见误解
 

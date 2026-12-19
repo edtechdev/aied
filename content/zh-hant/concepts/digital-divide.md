@@ -1,12 +1,16 @@
 ---
 title: 數位落差
 created: "2026-12-09T04:58:19-05:00"
-updated: "2026-12-13T23:32:24-05:00"
+updated: "2026-12-19T13:30:44-05:00"
 translation_of: "concepts/digital-divide"
-source_updated: "2026-12-13T11:40:00-05:00"
+source_updated: "2026-12-17T20:22:47-05:00"
 translation_note: "此頁面為英文頁面的機器翻譯，尚未經母語者審閱。"
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: translation
+    date: "2026-12-19"
+    agent: hermes-agent
   - model: deepseek/deepseek-v4.1-flash-1017
     role: translation
     date: "2026-12-09"
@@ -19,6 +23,8 @@ ethics: [accessibility, equity-in-ai-education]
 confidence: high
 connected_concepts: [differential-effects-across-learner-groups, remote-proctoring, equity-in-ai-education, ai-literacy, ethics, bias-mitigation, ai-education, higher-ed, student-experience, parents-and-families, rural-education]
 connected_articles: [aaai2026-prompting-literacy-k12, adeniranye-ai-integration-nigerian-higher-education-2026, ai-divide-ses-personality-primary-education-2026, ai-science-chemistry-education-systematic-review-2025, amol-ai-egovernance-digital-inclusion-2026, arc-hubs-k12-ai-robotics-rural-2026, beyond-the-algorithm-academic-developers-digital-mediators-2026, bilingual-llm-lecture-companion-srl-2026, caee-digital-twins-stem-education-systematic-review-2026, llmersion-local-first-language-learning-2026, lodge-loble-cognitive-offloading-2026, mechanical-compliance-human-flourishing-ai-literacy-2026, multilingual-adaptive-learning-nigeria-2026, oecd-digital-education-outlook-2026, prompt-privilege-equitable-ai-access-2026, raut-ai-rural-education-india-2026, rodrigues-aied-unplugged-numeracy-2026, school-ai-education-readiness-gaps-agency-2026, sec-ai-literacy-narrative-review-2026, structural-silence-underrepresented-language-ai-2026, the-scaffolded-ai-literacy-sail-framework-results-of-a-delphi-study-for-equitabl, unesco-ai-guidelines-chemical-education-2026, watanabe-genai-education-gap-europe-2026, ma-ai-medical-education-lmic-2026, kreutz-media-repertoires-2026, offline-llm-math-tutors-low-resource-2026, campos-singleton-ai-diffusion-gaps-k12-2026]
+connected_podcasts: [the-illusion-of-universal-access]
+connected_videos: [ai-in-education-equity]
 ---
 *此頁面為英文頁面的機器翻譯，尚未經母語者審閱。*
 
@@ -34,9 +40,9 @@ connected_articles: [aaai2026-prompting-literacy-k12, adeniranye-ai-integration-
 
 ## 引言
 
-數位落差通常被理解為運作於**三個層次**（van Deursen & van Dijk, 2014）：*第一層*落差涉及技術與基礎設施的取用（連線、裝置、支持性環境）；*第二層*落差涉及技能與能力（有效且有意義地使用工具的能力不均）；*第三層*落差涉及結果與效益（誰真正從技術使用中受益，而 AI 可能加劇社會、文化與經濟的差距）。透過這個視角[[framing-ai-use-for-students|為 AI 定框]]來理解素養，便清楚顯示公平所需的遠不止於弭平裝置與基礎設施的缺口——它需要培養有效且批判地使用 AI 的技能，使效益被公平分配，而不是強化既有的不平等。
+數位落差通常被理解為運作於**三個層次**（van Deursen & van Dijk, 2014）。*第一層*落差涉及技術與基礎設施的取用（連線、裝置、支持性環境）；*第二層*落差涉及技能與能力（有效且有意義地使用工具的能力不均）；*第三層*落差涉及結果與效益（誰真正從技術使用中受益，而 AI 可能加劇社會、文化與經濟的差距）。透過這個視角[[framing-ai-use-for-students|為 AI 定框]]來理解素養，便清楚顯示公平所需的遠不止於弭平裝置與基礎設施的缺口——它需要培養有效且批判地使用 AI 的技能，使效益被公平分配，而不是強化既有的不平等。
 
-邊緣推論的轉向，為第一層落差增添了硬體向度。當課業輔導在瀏覽器而非雲端執行——透過 WebLLM 的[[browser-sized-agents-slm-webllm-tutor-2026|瀏覽器端小型語言模型家教]]——訂閱成本的障礙消失了，但取而代之的是能力障礙：在一台消費級筆電上，同一套系統每次嘗試約需 180 秒，而遠端 API 只需 10–58 秒，且 Chromebook 等級的裝置根本無法執行 8B 模型。擁有現代硬體的學生獲得快速、順暢的生成，而使用較舊裝置的學生則面臨延遲或記憶體耗盡，因此「本地且便宜」並不自動等同於「公平」。
+邊緣推論的轉向，為第一層落差增添了硬體向度。當課業輔導在瀏覽器而非雲端執行——透過 WebLLM 的[[browser-sized-agents-slm-webllm-tutor-2026|瀏覽器端小型語言模型家教]]——訂閱成本的障礙消失了，但取而代之的是能力障礙。在一台消費級筆電上，同一套系統每次嘗試約需 180 秒，而遠端 API 只需 10–58 秒，且 Chromebook 等級的裝置根本無法執行 8B 模型。擁有現代硬體的學生獲得快速、順暢的生成，而使用較舊裝置的學生則面臨延遲或記憶體耗盡，因此「本地且便宜」並不自動等同於「公平」。
 
 ## 數位落差在研究中的樣貌
 
@@ -54,7 +60,7 @@ connected_articles: [aaai2026-prompting-literacy-k12, adeniranye-ai-integration-
 
 - **要拆解的是使用，而不只是取用。** [[raut-ai-rural-education-india-2026|Raut 的整合性回顧]]報告，印度鄉村 14–16 歲青少年中，85.5% 的男孩與 79.4% 的女孩表示自己能使用智慧型手機，因此家戶是否擁有裝置，低估了實際使用上的性別差距。
 
-- **資源水準決定哪一種 AI 能進入教室。** 一項關於醫學教育中 AI 的範疇回顧發現，低所得環境回報的是易取得的對話式工具，例如用 Snapchat AI 完成作業與準備考試，而資源較高的環境則部署了產前篩檢工具、虛擬病例教學平台與臨床支援系統等專門系統（[[ma-ai-medical-education-lmic-2026|Ma 等人（2026）]]）。所回報的障礙——包括基礎設施可得性、網路取用、資料隱私與語言調適——落在落差的第一與第二層，而非僅在模型能力，這使此議題既屬技術問題，也同樣是[[equity-in-ai-education|公平]]問題。
+- **資源水準決定哪一種 AI 能進入教室。** 一項關於[[medical-education|醫學教育]]中 AI 的範疇回顧發現，低所得環境回報的是易取得的對話式工具，例如用 Snapchat AI 完成作業與準備考試，而資源較高的環境則部署了產前篩檢工具、虛擬病例教學平台與臨床支援系統等專門系統（[[ma-ai-medical-education-lmic-2026|Ma 等人（2026）]]）。所回報的障礙——包括基礎設施可得性、網路取用、[[privacy|資料隱私]]與語言調適——落在落差的第一與第二層，而非僅在模型能力，這使此議題既屬技術問題，也同樣是[[equity-in-ai-education|公平]]問題。
 
 ## AI 加深（也能彌平）落差
 
@@ -66,14 +72,16 @@ AI 為技術的公平意涵增添了新的層次。演算法偏誤可能不成�
 
 **落差還有一層[[metacognition|後設認知]]層。** 由於要生產性地運用 AI 需要[[prior-knowledge|先備知識]]與[[self-regulated-learning|自我調節]]，原本就具備這些能力的學生獲益最多，而最需要練習的學生反而把學習本身外包出去——這是一種「後設認知公平差距」，即使在取用相等的情況下也可能擴大成就落差（[[lodge-loble-cognitive-offloading-2026|Lodge 與 Loble（2026）]]）。
 
-結構化的學校 AI 教學是心理催化劑，卻不是認知平等化器：在 752 位香港初中學生中，為期一年的[[curriculum-design|課程]]縮小了信心與動機的差距，卻讓高能動性與低能動性學習者之間客觀的 AI 素養差異維持不變（[[school-ai-education-readiness-gaps-agency-2026|Liang 等人（2026）]]）。
+結構化的[[k-12|學校]] AI 教學是心理催化劑，卻不是認知平等化器：在 752 位香港[[secondary-education|初中]]學生中，為期一年的[[curriculum-design|課程]]縮小了信心與[[motivation|動機]]的差距，卻讓[[agency|高能動性]]與低能動性學習者之間客觀的 AI 素養差異維持不變（[[school-ai-education-readiness-gaps-agency-2026|Liang 等人（2026）]]）。
 **落差也在機構層次運作。** [[adeniranye-ai-integration-nigerian-higher-education-2026|Adeniranye 等人（2026）]]顯示，在奈及利亞的高等教育體系中，AI 整合能力集中於歷史較久、位於西南地區的機構，並透過相互強化的網絡連結（國際合作 × 產業夥伴關係，r = 0.74）而累積——這意味機構層級的「弱勢者」（通常是較新的州立大學）在進入那些本可幫它們追上的網絡時，面臨結構性障礙。因此，數位不平等不僅在個別學習者之間被再生產，也在形塑誰能參與 AI 轉型知識經濟的[[governance|機構]]結構之間被再生產。
 
-**落差也有地理向度，而導師指導是其機制。** [[arc-hubs-k12-ai-robotics-rural-2026|Jacobson 等人（2026）]]記錄印第安納州 FIRST LEGO League 參與的復原不對稱：2020 年遠距賽季中，城市與鄉村參與都下降，但只有城市參與復原，鄉村參與在 2025–2026 年間仍維持在 2020 年後的水準附近。他們指名的機制是取得技術導師指導——具備足夠程式設計與[[educational-robotics|機器人]]知識、能創立並維持一支隊伍的人——而鄉村學校即使學生與教師有興趣，也可能缺乏這樣的人，這使它成為機器人與 AI 途徑的前提條件，而非其特色之一。他們的回應是把這種導師指導的擴散工程化：大學主樞紐培訓大學生並舉辦工作坊，成熟的學校方案成為次級樞紐、指導鄰近學校，而一項針對印第安納州 1,925 所公立學校的空間馬可夫模擬，在中等假設下預測 40 年後將有 992 個方案，相較於沒有 ARC 的 161 個，其中包含 341 個鄉村方案，對比 60 個。與上述機構網絡的結果並讀，模式是：落差透過*「誰能在哪裡提供專業知能」的結構*而持續，而刻意供給這類知能——而不是假設鄰近一所大學——才是政策槓桿。
+**落差已部分從取用轉移到機構能力。** [[campos-singleton-ai-diffusion-gaps-k12-2026|Campos 與 Singleton（2026）]]調查 1,254 位美國校長，發現到 2025 年教師的 AI 使用已近乎普及，達 90%，但支持卻落後：58% 表示沒有書面的 AI 政策，76% 表示沒有 AI 家教的授權。學校劣勢每增加一個標準差，整合分數就低 0.07–0.11 個標準差；在特許學校與私立學校則低 0.23–0.44。
 
-**取用與知識論階層是兩個不同的問題。** [[beyond-the-algorithm-academic-developers-digital-mediators-2026|Sithole（2026）]]透過對南非兩所歷史上處於弱勢之機構的[[educational-development|教學專業發展人員]]所做的訪談，把兩者的區別刻劃得很清楚：數位不平等是分配性的——裝置、連線、預算、數位素養——原則上可透過重分配來回應，而**演算法殖民主義**是知識論性的，即使在全然取用的條件下仍然存在，因為它內在於系統所編碼的內容，以及它所中心的知識。研究參與者同時經歷兩者，被形容為「被要求在類比的地基上建造數位未來」：地基指涉落差的物質層面，而進口的未來則預先載入了設計它的那些脈絡的知識論假設。對公平工作而言，實務意涵是：弭平取用差距本身並不會鬆動這個階層——這兩種現象在不同層面運作，需要不同的回應。
+**落差也有地理向度，而導師指導是其機制。** [[arc-hubs-k12-ai-robotics-rural-2026|Jacobson 等人（2026）]]記錄印第安納州 FIRST LEGO League 參與的復原不對稱：2020 年遠距賽季中，城市與鄉村參與都下降，但只有城市參與復原，鄉村參與在 2025–2026 年間仍維持在 2020 年後的水準附近。他們指名的機制是取得技術導師指導——具備足夠[[cs-education|程式設計]]與機器人知識、能創立並維持一支隊伍的人——而鄉村學校即使學生與教師有興趣，也可能缺乏這樣的人，這使它成為機器人與 AI 途徑的前提條件，而非其特色之一。他們的回應是把這種導師指導的擴散工程化。大學主樞紐培訓[[undergraduate-education|大學生]]並舉辦工作坊，成熟的學校方案成為次級樞紐、指導鄰近學校，而一項針對印第安納州 1,925 所公立學校的空間馬可夫模擬，在中等假設下預測 40 年後將有 992 個方案，相較於沒有 ARC 的 161 個，其中包含 341 個鄉村方案，對比 60 個。與上述機構網絡的結果並讀，模式是：落差透過*「誰能在哪裡提供專業知能」的結構*而持續，而刻意供給這類知能——而不是假設鄰近一所大學——才是政策槓桿。
 
-**設計可以繞過裝置落差，而不必等它縮小。** [[rodrigues-aied-unplugged-numeracy-2026|Rodrigues 等人（2026）]]測試從不碰電腦的學生是否仍能獲得[[intelligent-tutoring|智慧型家教]]式的支持，採用一種他們稱為「AIED unplugged」的範式，由教師作為學習者與系統之間的中介。學生持續以紙筆作答，教師用手機拍下他們的解法，系統回傳個人化練習清單、[[automated-assessment|自動評分]]與針對錯誤的回饋。他們在巴西 19 個公立學校班級進行的群集準實驗，依其所述，是此類系統在真實教室（而非原型）中的首次準實驗評估，而應用程式在教師自己的手機上執行，處於那些學校典型的間歇性連線環境。因此，這個設計與上述策略不同：它不是先弭平裝置與頻寬的第一層落差、讓 AI 家教得以觸及任何人，也不是把提升第二層技能當作入場券，而是觸及 AI 從未直接互動的學生。然而同一項研究也顯示，這條路徑並未擺脫它所繞過的落差。相對於慣常做法的學習優勢可追溯至[[teacher-education|教師培訓]]，而非技術——培訓組與完整系統組的增益並無差異——而系統對學習的正向間接效果是透過*降低教師投入*而運作，工作量較重與增益較低相關。因此，繞過取用差距並未消解公平問題；它把關鍵限制重新定位到教師的能力與時間。
+**取用與知識論階層是兩個不同的問題。** [[beyond-the-algorithm-academic-developers-digital-mediators-2026|Sithole（2026）]]透過對南非兩所歷史上處於弱勢之機構的[[educational-development|教學專業發展人員]]所做的訪談，把兩者的區別刻劃得很清楚。數位不平等是分配性的——裝置、連線、預算、數位素養——原則上可透過重分配來回應，而**演算法殖民主義**是知識論性的，即使在全然取用的條件下仍然存在，因為它內在於系統所編碼的內容，以及它所中心的知識。研究參與者同時經歷兩者，被形容為「被要求在類比的地基上建造數位未來」：地基指涉落差的物質層面，而進口的未來則預先載入了設計它的那些脈絡的知識論假設。對公平工作而言，實務意涵是：弭平取用差距本身並不會鬆動這個階層——這兩種現象在不同層面運作，需要不同的回應。
+
+**設計可以繞過裝置落差，而不必等它縮小。** [[rodrigues-aied-unplugged-numeracy-2026|Rodrigues 等人（2026）]]測試從不碰電腦的學生是否仍能獲得[[intelligent-tutoring|智慧型家教]]式的支持，採用一種他們稱為「AIED unplugged」的範式，由教師作為學習者與系統之間的中介。學生持續以紙筆作答，教師用手機拍下他們的解法，系統回傳個人化練習清單、[[automated-assessment|自動評分]]與針對錯誤的[[feedback|回饋]]。他們在巴西 19 個公立學校班級進行的群集準實驗，依其所述，是此類系統在真實教室（而非原型）中的首次準實驗評估，而應用程式在教師自己的手機上執行，處於那些學校典型的間歇性連線環境。因此，這個設計與上述策略不同：它不是先弭平裝置與頻寬的第一層落差、讓 AI 家教得以觸及任何人，也不是把提升第二層技能當作入場券，而是觸及 AI 從未直接互動的學生。然而同一項研究也顯示，這條路徑並未擺脫它所繞過的落差。相對於慣常做法的學習優勢可追溯至[[teacher-education|教師培訓]]，而非技術——培訓組與完整系統組的增益並無差異——而系統對學習的正向間接效果是透過*降低教師投入*而運作，工作量較重與增益較低相關。因此，繞過取用差距並未消解公平問題；它把關鍵限制重新定位到教師的能力與時間。
 - **硬體限制可能正在消解，但取用差距並未縮小。** [[llmersion-local-first-language-learning-2026|Guo 等人（2026）]]主張，[[equity-in-ai-education|公平]]的[[language-learning|語言學習]]如今真正的關鍵限制是軟體而非硬體。完整的合成—辨識—翻譯堆疊可容於 4 GB 以內，社群測量顯示 3B 模型在 \$80 的單板電腦上每秒可達 4–9 個 token，而五年的每日練習約需 \$18 的電力，相較於雲端訂閱的 \$1,200 與每週家教輔導的 \$2,600。
 
 - **模型壓縮是通往受限硬體的另一條路。** 一套以 416,343 筆資料微調的奈及利亞洋涇英語適性家教，在 8 位元下維持了語意結構與連貫性，而 4 位元與 5 位元版本則在教學品質僅有極小退化的情況下降低了推論延遲，並由母語者檢查文化可接受性，而非只靠指標（[[multilingual-adaptive-learning-nigeria-2026|Nwogo 等人，2026]]）。
@@ -91,7 +99,7 @@ AI 為技術的公平意涵增添了新的層次。演算法偏誤可能不成�
 
 數位落差是[[equity-in-ai-education|公平]]研究的核心關切，與[[ai-literacy|AI 素養]]（被定位為處理結構性障礙的核心機制）密切相關，也與[[ethics|倫理]]和[[bias-mitigation|偏誤緩解]]相關（因為演算法偏誤不成比例地影響邊緣化群體）。它連結到[[ai-education|教育中的 AI]]與[[higher-ed|高等教育]]，因為那是取用與能力差距顯現的場域，並與[[student-experience|學生經驗]]相關，因為它形塑誰能有意義地參與 AI 形塑的學習。鄉村與偏遠學校是這些差距疊加的一種場域；見[[rural-education|鄉村教育]]。
 
-**離線模型現在是一項技術選項，而不只是政策願景。** [[offline-llm-math-tutors-low-resource-2026|Cervera（2026）]]在 MathDial-Bridge 上評估八個開放模型（11 億至 70 億參數、壓縮至 4 位元精度）作為離線數學家教，並以已解範例的檢索作為增強。這些量化模型能在沒有網路連線的情況下運行，而檢索層改變了它們的教學行為，不過評估對象是模擬的教學對話，而不是學生。這項區別對公平性主張很重要：硬體障礙顯然可以被克服，而對沒有連線的學生而言，學習效益仍未被測量。
+**離線模型現在是一項技術選項，而不只是政策願景。** [[offline-llm-math-tutors-low-resource-2026|Cervera（2026）]]在 MathDial-Bridge 上評估八個[[open-source|開放模型]]（11 億至 70 億參數、壓縮至 4 位元精度）作為離線數學家教，並以已解範例的檢索作為增強。這些量化模型能在沒有網路連線的情況下運行，而檢索層改變了它們的教學行為，不過評估對象是模擬的教學對話，而不是學生。這項區別對公平性主張很重要：硬體障礙顯然可以被克服，而對沒有連線的學生而言，學習效益仍未被測量。
 
 ## 對實務的意涵
 

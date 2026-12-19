@@ -1,7 +1,7 @@
 ---
 title: "Gemini Notebook"
 created: "2026-09-22T02:55:00-04:00"
-updated: "2026-10-09T19:11:12-04:00"
+updated: "2026-12-19T13:30:44-05:00"
 type: resource
 summary: "Google 的基于来源的笔记本助手（2026 年 7 月前名为 NotebookLM）：上传一组文档，即可提问、生成学习辅助材料，并产出基于这些来源的音频、视频和幻灯片。"
 url: https://notebook.google/
@@ -22,6 +22,10 @@ translation_of: resources/gemini-notebook
 source_updated: "2026-12-16T14:34:11-05:00"
 translation_note: "本页是英文页面的机器翻译，尚未经母语者审校。"
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: translation
+    date: "2026-12-19"
+    agent: hermes-agent
   - model: stepfun/step-5-preview:free
     role: translation
     date: "2026-10-09"

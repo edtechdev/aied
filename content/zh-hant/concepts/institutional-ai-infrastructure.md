@@ -1,12 +1,16 @@
 ---
 title: 機構 AI 基礎設施
 created: "2026-12-09T03:18:34-05:00"
-updated: "2026-12-10T17:46:28-05:00"
+updated: "2026-12-19T13:30:44-05:00"
 translation_of: "concepts/institutional-ai-infrastructure"
-source_updated: "2026-12-09T18:25:00-05:00"
+source_updated: "2026-12-15T17:05:00-05:00"
 translation_note: "此頁面為英文頁面的機器翻譯，尚未經母語者審閱。"
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: translation
+    date: "2026-12-19"
+    agent: hermes-agent
   - model: deepseek/deepseek-v4.1-flash-1017
     role: translation
     date: "2026-12-09"
@@ -34,7 +38,7 @@ connected_articles: [huijts-suilen-institutional-ai-sovereignty-gateway-2025, ro
 - 若百分之九十的使用量來自百分之十的使用者，按席位授權或計量閘道哪一種更符合你的預算？而你知道自己的使用屬於哪一種形態嗎？
 - 政策文件寫著請求不得離開司法管轄區。你的技術堆疊中有什麼在執行這件事，而不是要求人們自行記得？
 - 當一項課程銜接建議出錯時，誰該負責？你的基礎設施是否記錄了足夠的資訊，讓日後能回答這個問題？
-- 對一所小學而言，當模型很小、在校舍內執行，而非前沿規模且位於遠端時，什麼會改變？
+- 對一所[[primary-education|小學]]而言，當模型很小、在校舍內執行，而非前沿規模且位於遠端時，什麼會改變？
 
 ## 引言
 
@@ -42,7 +46,7 @@ connected_articles: [huijts-suilen-institutional-ai-sovereignty-gateway-2025, ro
 
 把 AI 當成基礎設施來處理，就是回應。它意味著共用的服務層、對每個請求套用機構規則的閘道，以及足以看見成本、負載與故障的遙測。文獻中的主張並不是這麼做比較便宜，而是它讓機構成為做決定的那一方——這是另一種主張，也是更難檢驗的一種。
 
-在教學端，機構層主要表現為阻礙。在 31 項關於大學英語教師的研究中，機構的不足產生 68 筆編碼為能力挫折的指涉，學生端則為 51 筆。機構支持佔 23 筆能力滿足的指涉，關係需求則為 5 筆；[[educational-policy-ai|政策]] 不明確或付之闕如，是該回顧指名的四項限制之一，另外三項是止於工具功能的訓練，以及薄弱的同儕支持。一個尚未做決定的機構，被體驗為對能力的威脅，而不是被保留的許可，而這正是「基礎設施讓機構成為做決定的那一方」這項主張的成本面。這些計數反映的是文獻中的關注比重，而不是教師（[[lin-contextual-factors-language-teachers-genai-2026|Lin 等人，2026]]）。
+在教學端，機構層主要表現為阻礙。在 31 項關於大學[[language-learning|英語]]教師的研究中，機構的不足產生 68 筆編碼為能力挫折的指涉，學生端則為 51 筆。機構支持佔 23 筆能力滿足的指涉，關係需求則為 5 筆；[[educational-policy-ai|政策]] 不明確或付之闕如，是該回顧指名的四項限制之一，另外三項是止於工具功能的訓練，以及薄弱的同儕支持。一個尚未做決定的機構，被體驗為對能力的威脅，而不是被保留的許可，而這正是「基礎設施讓機構成為做決定的那一方」這項主張的成本面。這些計數反映的是文獻中的關注比重，而不是教師（[[lin-contextual-factors-language-teachers-genai-2026|Lin 等人，2026]]）。
 
 此處蒐集的論文也擴大了什麼算得上基礎設施。其中兩篇涉及聊天與教學的推論，一篇關於註冊組，一篇關於評量紀錄。一旦課程銜接、工作量 [[learning-analytics|分析]] 與證據累積都依賴嵌入向量與模型呼叫，後勤辦公室就和 GPU 機架一樣是堆疊的一部分。論點是：機構在哪裡悄悄把一項決定委派給模型，那裡就是基礎設施。
 
@@ -50,7 +54,7 @@ connected_articles: [huijts-suilen-institutional-ai-sovereignty-gateway-2025, ro
 
 這個領域描述的是六種形態，不是兩種。它們的差別在於誰持有資料、誰能改變模型，以及誰吸收失敗。
 
-**免費外包工具。** 教職員或學生免費使用供應商的服務。加拿大 Contact North 的 [[intelligent-tutoring|AI Tutor]] Pro 是最清楚的案例：免費、匿名、無需帳號，具備討論、[[self-assessment|自我檢查]] 與學習指南建構等模式。Playlab 屬於同一區間，讓教育者建構以自身 [[curriculum-design|課程]] 為基礎的應用程式，而由供應商代管模型。成本不是零，而是遞延的：沒有機構稽核軌跡、沒有配額控制，條款還可能未經通知就變更。這是適合試辦、卻不適合定居的位置。
+**免費外包工具。** 教職員或學生免費使用供應商的服務。加拿大 Contact North 的 [[intelligent-tutoring|AI Tutor]] Pro 是最清楚的案例：免費、匿名、無需帳號，具備討論、[[self-assessment|自我檢查]] 與學習指南建構等模式。Playlab 屬於同一區間，讓[[teacher-role|教育者]]建構以自身 [[curriculum-design|課程]] 為基礎的應用程式，而由供應商代管模型。成本不是零，而是遞延的：沒有機構稽核軌跡、沒有配額控制，條款還可能未經通知就變更。這是適合試辦、卻不適合定居的位置。
 
 **商業教育租戶上的席位。** 學區或大學購買 ChatGPT Edu、Microsoft 365 Copilot、Google Gemini for Education 或類似的租戶。採購快速，SSO 與管理主控台隨附在內，而供應商掌握模型選擇與資料保留。機構獲得身分整合，卻失去繞過供應商路由的能力。
 
@@ -60,7 +64,7 @@ connected_articles: [huijts-suilen-institutional-ai-sovereignty-gateway-2025, ro
 
 **你自己的推論。** GPU、排程器、模型伺服器，以及操作它們的人。愛達荷大學的 MindRouter 是參考案例；喬治亞理工學院的 SPIN 是在 HPC 中心內部下的同一個賭注。這是唯一一種機構不必徵求任何人同意，就能回應傳票、監管者或供應商調價的形態。
 
-**你已在運行的工具裡的 AI。** 一個 Moodle 題型、一個討論平台的 AI 夥伴、一個論文回饋工具。組織負擔小，改變一門課一門課地到來，而這也正是它的極限：中心沒有任何東西從中學習。
+**你已在運行的工具裡的 AI。** 一個 Moodle 題型、一個討論平台的 AI 夥伴、一個論文[[feedback|回饋]]工具。組織負擔小，改變一門課一門課地到來，而這也正是它的極限：中心沒有任何東西從中學習。
 
 這些形態彼此嵌套。閘道可以架在代管平台之前；代管平台可以呼叫本地模型；免費工具可以是那個無法為上述任何一項提供理由的試辦。有用的問題不是哪種形態最好，而是每種形態默默替你做了哪個決定。
 
@@ -88,7 +92,7 @@ SPIN 的負載測試給出圖像的另一半。面對一個模擬引擎、每秒
 
 ## 邊緣改變了論證
 
-[[zulfiqar-iqbal-local-ai-infrastructure-slms-primary-2026|Zulfiqar 與 Iqbal]] 描述一種學校規模的替代方案：一台翻新的桌上型電腦或迷你 PC，搭配入門級 GPU，代管一個 1B 到 13B 參數的模型，每台伺服器的指示性價格為數百到數千澳元。他們的經濟論證是一所 400 名學生的學校，無法吸收跨教室累積的雲端 API 成本。他們的誠實之處在於承認並不存在全面的生命週期成本比較，因此這項節省是假設，而不是發現。
+[[zulfiqar-iqbal-local-ai-infrastructure-slms-primary-2026|Zulfiqar 與 Iqbal]] 描述一種[[k-12|學校]]規模的替代方案：一台翻新的桌上型電腦或迷你 PC，搭配入門級 GPU，代管一個 1B 到 13B 參數的模型，每台伺服器的指示性價格為數百到數千澳元。他們的經濟論證是一所 400 名學生的學校，無法吸收跨教室累積的雲端 API 成本。他們的誠實之處在於承認並不存在全面的生命週期成本比較，因此這項節省是假設，而不是發現。
 
 在課程規模上，[[on-premises-rag-tutoring-business-education-2026|CourseChat]] 在不同限制下展現同樣的邏輯：保留一個 8B 的正式環境模型，而捨棄無法通過課堂延遲門檻的更大候選模型。[[guadalupe-academic-chatbot-local-llm-2026|Guadalupe、Topón 與 Iza]] 以 3.57 秒達到 5 秒的中位數目標，卻在 p95 以 6.47 秒未達標，並將約 96% 的端到端時間追溯到生成。
 

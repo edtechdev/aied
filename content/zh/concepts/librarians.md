@@ -1,7 +1,7 @@
 ---
 title: 图书馆员
 created: "2026-09-20T12:40:00-04:00"
-updated: "2026-12-09T17:00:00-05:00"
+updated: "2026-12-19T13:30:44-05:00"
 type: concept
 foundations: [ai-literacy, critical-thinking, human-ai-collaboration]
 pedagogy: [scaffolding, inquiry-based-learning, collaborative-learning, metacognition]
@@ -13,10 +13,14 @@ audience: [librarians, learners]
 level: [higher ed, k 12]
 confidence: medium
 translation_of: concepts/librarians
-source_updated: "2026-12-04T12:16:56-05:00"
+source_updated: "2026-12-15T07:57:47-05:00"
 translation_note: "本页是英文页面的机器翻译，尚未经母语者审校。"
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: translation
+    date: "2026-12-19"
+    agent: hermes-agent
   - model: stepfun/step-5-preview:free
     role: translation
     date: "2026-10-09"
@@ -33,14 +37,14 @@ connected_articles: [ai-assisted-seminar-learning-information-literacy-2026, gen
 
 > **图书馆员** —— 那些教授信息素养、承担研究咨询、建设馆藏与检索系统，并日益作为 AI 搜索与推荐工具的人类对应方的图书馆与信息专业人员。在研究中，他们是这样一些人：处理模型无法裁定的可信性问题——一项专利、一份技术标准或一份行业报告是否值得被依赖——并作为课程与政策共同设计的伙伴。他们在 [[ai-education|教育中的 AI]] 的位置因此是双重的：既是教授来源评价与检索策略的教育者，又是构建于 AI 检索之上的系统内部的 [[human-in-the-loop-ai|人类层]]。
 
-选文是这项工作的一部分，而如今已经有了一件工具。Bird 的无代码界面把一个微调过的 Transformer 与计算语言学特征融合，为粘贴进来的文本返回 Key Stage、阅读年龄与按难度排序的词汇，F1 达到 0.996，而没有任何单一模型族接近这一水平（[[bird-multimodal-educational-literature-2026|Bird，2026]]）。
+选文是这项工作的一部分，而如今已经有了一件工具。Bird 的无代码界面把一个微调过的 Transformer 与[[educational-nlp|计算语言学]]特征融合，为粘贴进来的文本返回 Key Stage、阅读年龄与按难度排序的词汇，F1 达到 0.996，而没有任何单一模型族接近这一水平（[[bird-multimodal-educational-literature-2026|Bird，2026]]）。
 
 ## 值得思考的问题
 
 - AI 现在能在几秒内回答图书馆员过去要受理的事实性参考问题。那份工作里哪一部分曾经是*那个答案*——哪一部分又是关于一个来源是否值得被相信的判断？
 - 在嵌入式图书馆员研究中，来源评价问题恰好在 AI 最不自信的那些案例里主导了咨询（38.5%）。这是一个要修的设计失败，还是可信性判断抗拒自动化的证据？
-- [[genai-academic-search-workshop|CHIIR 2026 研讨会]] 报告了一个信任缺口——学生对 GenAI 过度 [[trust-calibration|信任]]，而教师不信任它。谁来弥合这样的缺口：图书馆员、教师，还是一个展示其来源与信心的界面？
-- [[ithaka-sr-ai-skills-college-graduates-2026|Ithaka S+R]] 发现，机构既缺乏关于什么是 AI 技能的共识，也缺乏评估它们的框架。信息素养教学是这项工作天然的归宿吗——这样说，是否是在要求图书馆承担一份与其人员编制不匹配的负荷？
+- [[genai-academic-search-workshop|CHIIR 2026 研讨会]] 报告了一个[[trust|信任]]缺口——学生对 GenAI 过度 [[trust-calibration|信任]]，而教师不信任它。谁来弥合这样的缺口：图书馆员、教师，还是一个展示其来源与信心的界面？
+- [[ithaka-sr-ai-skills-college-graduates-2026|Ithaka S+R]] 发现，机构既缺乏关于什么是 AI 技能的共识，也缺乏评估它们的框架。信息素养教学是这项工作天然的归宿吗——这样说，是否是在要求[[libraries|图书馆]]承担一份与其人员编制不匹配的负荷？
 
 ## 引言
 
@@ -50,7 +54,7 @@ connected_articles: [ai-assisted-seminar-learning-information-literacy-2026, gen
 
 ## 信息素养作为教学，而不只是协助
 
-关于这个角色最详细的证据来自 [[ai-assisted-seminar-learning-information-literacy-2026|Huang 的嵌入式图书馆员研讨平台]]，它为一支准实验中的工程研究团队而建，60 名来自三个项目的学生、历时八周（30 人在整合平台上，30 人接受常规图书馆教学）。整合组在一份基于 ACRL 的五点信息素养量表上增益 0.78 分，对照组 0.25 分，组内最大增益在检索技能（+0.87）与来源评价（+0.83），其次为信息综合（+0.73）与伦理使用意识（+0.70）。值得注意的是，仅表现型题目也产生了大效应，所以增益不纯粹是信心。所教的内容映射到图书馆工作：检索策略形成、来源鉴定、引用与知识库导航——正是后来主导咨询记录的四个类别。
+关于这个角色最详细的证据来自 [[ai-assisted-seminar-learning-information-literacy-2026|Huang 的嵌入式图书馆员研讨平台]]，它为一支准实验中的工程研究团队而建，60 名来自三个项目的学生、历时八周（30 人在整合平台上，30 人接受常规图书馆教学）。整合组在一份基于 ACRL 的五点信息素养量表上增益 0.78 分，对照组 0.25 分，组内最大增益在检索技能（+0.87）与来源评价（+0.83），其次为信息综合（+0.73）与[[ethics|伦理]]使用意识（+0.70）。值得注意的是，仅表现型题目也产生了大效应，所以增益不纯粹是信心。所教的内容映射到图书馆工作：检索策略形成、来源鉴定、引用与知识库导航——正是后来主导咨询记录的四个类别。
 
 更广的文献补上了一个人员编制与交付问题。[[genai-academic-search-workshop|CHIIR 2026 研讨会报告]] 描述了一位图书馆员基于对 2,076 名学生与 101 名图书馆员的调查而建的长 15 周的数字素养 [[curriculum-design|课程]]，并记录了报告人的判断：单次研讨会给学生留下一个被误解的基础；同一报告把一位图书馆员的教学覆盖计为约 1,700 名一年级学生。
 
@@ -62,13 +66,13 @@ connected_articles: [ai-assisted-seminar-learning-information-literacy-2026, gen
 
 ## 共同设计、伙伴关系，以及谁来为验证付费
 
-图书馆员也作为共同设计者而非服务提供者出现。[[maybee-disruptive-partnerships-sap-2025|Maybee、LeGrand 与 Fundator]] 记录了普渡大学的 Algorithmic Literacy Partners——一个由学术图书馆员促成、为期六周的学生—教师学习共同体，[[undergraduate-education|本科生]]与教师在此共同产出 AI 课程 [[educational-policy-ai|政策]]和 AI 整合的 [[group-work|小组项目]]。作者把它框定为针对学生 [[ai-misuse-learning-harm|AI 滥用]]之缺陷叙事的替代方案，而 SPIRaL 项目的学生反思显示出信息素养被重新学习：参与者起初把它等同于来源评价，随后转向把它读作一种与 [[agency|主体性]]相连的分层学术实践。那个转变——从检查来源到判断知识生产——正是图书馆员被定位去促成的。
+图书馆员也作为共同设计者而非服务提供者出现。[[maybee-disruptive-partnerships-sap-2025|Maybee、LeGrand 与 Fundator]] 记录了普渡大学的 Algorithmic Literacy Partners——一个由学术图书馆员促成、为期六周的学生—教师学习共同体，[[undergraduate-education|本科生]]与教师在此共同产出 AI 课程 [[educational-policy-ai|政策]]和 AI 整合的 [[group-work|小组项目]]。作者把它框定为针对学生 [[ai-misuse-learning-harm|AI 滥用]]之缺陷叙事的替代方案，而 SPIRaL 项目的学生[[reflection|反思]]显示出信息素养被重新学习：参与者起初把它等同于来源评价，随后转向把它读作一种与 [[agency|主体性]]相连的分层学术实践。那个转变——从检查来源到判断知识生产——正是图书馆员被定位去促成的。
 
-另外两条线索设定了这个角色的边界。[[pearls-epistemic-verification-2026|PEARLS 框架]] 把获取（Access）、正当性（Legitimacy）与来源（Source）列为其六个验证维度之三，并指出验证要消耗数据库访问、学科语言，有时还有付费工具——因此资源较少的学习者要为证明负责任的使用承担更重的负担，而图书馆员被点名为共同设计所需要的各方之一。[[aarc-ai-research-competency-2026|AARC 框架]] 把教学目标讲得明确：验证、引用与反思，作为通过研究过程来评估的反复承诺——包括检出捏造与偏见——而不是通过制品。[[hingle-collaborative-ai-literacy-2025|Hingle 与 Johri]] 的综述显示，图书馆已经在用的那些设计同样可迁移：小组工作对信息素养的益处在 [[ai-literacy|AI 素养]]学习中泛化，包括与 [[agentic-ai|AI 智能体]]作为伙伴的情形。
+另外两条线索设定了这个角色的边界。[[pearls-epistemic-verification-2026|PEARLS 框架]] 把获取（Access）、正当性（Legitimacy）与来源（Source）列为其六个验证维度之三，并指出验证要消耗数据库访问、学科语言，有时还有付费工具——因此资源较少的[[learners|学习者]]要为证明负责任的使用承担更重的负担，而图书馆员被点名为共同设计所需要的各方之一。[[aarc-ai-research-competency-2026|AARC 框架]] 把教学目标讲得明确：验证、引用与反思，作为通过研究过程来评估的反复承诺——包括检出捏造与偏见——而不是通过制品。[[hingle-collaborative-ai-literacy-2025|Hingle 与 Johri]] 的综述显示，图书馆已经在用的那些设计同样可迁移：[[collaborative-learning|小组工作]]对信息素养的益处在 [[ai-literacy|AI 素养]]学习中泛化，包括与 [[agentic-ai|AI 智能体]]作为伙伴的情形。
 
 这个角色还有一个上述研究没有测量到的劳动力侧面。Murph 论证，这个行业对生成式 AI 的回应几乎全部朝向学生——一次性的提示演练、给一年级写作者看的伦理幻灯片——而工具对图书馆员自身任务做了什么，却无人过问。这种暴露集中在专业线以下：被要求试用 Copilot 的支持人员，以及图书馆的工时所依赖的学生雇员。工作中最培养判断力的那些部分，也恰恰是最容易被交出去的部分，这是一项先于任何人员编制决策的[[deskilling|去技能化]]风险。图书馆员中 82.5% 是女性，这使得行业始终未曾培训的那一层成为一个分配问题，而不是一个排班问题（[[murph-ai-labor-academic-libraries-2025|Murph，2025]]）。
 
-## 对教育中 AI 的启示
+## 实践意涵
 
 - **在可信性决策点上保留人类。** 约 0.68 的精确率留下大约三分之一的被呈现材料未经核对，而来源评价是最常被请求的咨询类型——这是任何 AI 搜索或推荐层的一条设计线索。
 - **把信息素养当作教学。** 在表现型题目上站得住的增益是检索策略与来源鉴定，这正是教学馆员已经在教的，也是归因与验证 AI 输出所需要的（[[academic-integrity|学术诚信]]、[[critical-thinking|批判性思维]]）。

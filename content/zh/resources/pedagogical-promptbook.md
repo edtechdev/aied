@@ -1,7 +1,7 @@
 ---
 title: "The Pedagogical Promptbook"
 created: "2026-09-24T05:37:41-04:00"
-updated: "2026-11-29T16:25:00-05:00"
+updated: "2026-12-19T13:30:44-05:00"
 type: resource
 summary: "一本开放获取的经评估提示之书，面向循证教学与教学设计实践，每章都公布提示本身、其开发过程及其评估结果。"
 url: https://edtechbooks.org/promptbook
@@ -23,6 +23,10 @@ source_updated: "2026-09-24T05:37:41-04:00"
 translation_note: "本页是英文页面的机器翻译，尚未经母语者审校。"
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: translation
+    date: "2026-12-19"
+    agent: hermes-agent
   - model: stepfun/step-5-preview:free
     role: translation
     date: "2026-10-09"

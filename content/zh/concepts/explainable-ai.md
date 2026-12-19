@@ -1,7 +1,7 @@
 ---
 title: 可解释 AI
 created: "2026-09-07T10:15:00-04:00"
-updated: "2026-12-15T20:30:00-05:00"
+updated: "2026-12-19T13:30:44-05:00"
 type: concept
 foundations: [ai-literacy]
 pedagogy: [metacognition]
@@ -11,10 +11,14 @@ ethics: [bias-mitigation, trust-calibration, pedagogical-safety]
 audience: [learners, researchers, instructional designers, instructors]
 confidence: high
 translation_of: concepts/explainable-ai
-source_updated: "2026-12-11T13:05:00-05:00"
+source_updated: "2026-12-18T09:44:42-05:00"
 translation_note: "本页是英文页面的机器翻译，尚未经母语者审校。"
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: translation
+    date: "2026-12-19"
+    agent: hermes-agent
   - model: deepseek/deepseek-v4.1-flash-1017
     role: translation
     date: "2026-11-29"
@@ -32,7 +36,7 @@ ai_assist:
     date: "2026-11-18"
     agent: hermes-agent
 connected_concepts: [trust-calibration, trust, ai-literacy, learning-analytics, automated-assessment, student-modeling, intelligent-tutoring, knowledge-tracing, bias-mitigation, human-in-the-loop-ai, pedagogical-safety, metacognition, self-regulated-learning, cognitive-offloading, privacy, regulation, recommender-systems-and-learning-paths]
-connected_articles: [kares-xai-evaluation-alignment-2027, lund-socially-accountable-data-science-xai-2026, ko-hughes-vsd-student-centered-its-2026, xai-teachers-trust-edtech-recommendations-2026, student-perspectives-ai-writing-grading-2026, huang-interpretable-knowledge-tracing-2026, explainable-probabilistic-kt, neural-symbolic-knowledge-tracing, distilling-self-explaining-lm-learning-analytics-2026, villegas-ch-federated-explainable-learning-analytics-2026, sc2r-counterfactual-recourse-educational-2026, fair-explainable-edu-recommendations, multimodal-affective-its-presentation, li-explainable-trustworthy-llm-teacher-assessment-2025, humble-prompt-injection-ai-grading-red-team-2026, bloom-classifier-ai-assisted-questions-2026, decision-making-agent-student-decision-acceptance-2026, tuo-armada-multi-agent-debate-overreliance-2026, hooshyar-responsible-trustworthy-educational-data-mining-2026, liu-teachers-detect-ai-factual-errors-2026, boujmiraz-student-performance-prediction-review-2026, karran-multi-stakeholder-responsible-ai-2025]
+connected_articles: [kares-xai-evaluation-alignment-2027, lund-socially-accountable-data-science-xai-2026, ko-hughes-vsd-student-centered-its-2026, xai-teachers-trust-edtech-recommendations-2026, student-perspectives-ai-writing-grading-2026, huang-interpretable-knowledge-tracing-2026, explainable-probabilistic-kt, neural-symbolic-knowledge-tracing, distilling-self-explaining-lm-learning-analytics-2026, villegas-ch-federated-explainable-learning-analytics-2026, sc2r-counterfactual-recourse-educational-2026, fair-explainable-edu-recommendations, multimodal-affective-its-presentation, li-explainable-trustworthy-llm-teacher-assessment-2025, humble-prompt-injection-ai-grading-red-team-2026, bloom-classifier-ai-assisted-questions-2026, decision-making-agent-student-decision-acceptance-2026, tuo-armada-multi-agent-debate-overreliance-2026, hooshyar-responsible-trustworthy-educational-data-mining-2026, liu-teachers-detect-ai-factual-errors-2026, boujmiraz-student-performance-prediction-review-2026, karran-multi-stakeholder-responsible-ai-2025, cai-eduagent-visual-feedback-python-2026]
 ---
 
 *本页是英文页面的机器翻译，尚未经母语者审校。*
@@ -63,7 +67,11 @@ connected_articles: [kares-xai-evaluation-alignment-2027, lund-socially-accounta
 ## 谁需要解释：多利益相关者设计
 
 - **学习者**需要支持他们自己学习和自我调节的解释——为什么给出这条提示、为什么他们的答案被判错、为什么推荐这个资源（支持[[self-regulated-learning|自我调节学习]]）。[[student-perspectives-ai-writing-grading-2026|学生视角的证据]]表明，学习者在接受 AI *反馈*（对修改有用）与让渡*评分权*（保留给人类教师）之间划出一条清晰的界线——这是一种经校准的、功能匹配的立场，由对 AI 参与的透明化所激活。[[ko-hughes-vsd-student-centered-its-2026|与社区学院学生的价值敏感设计研究]]把这一点说得更尖锐：学生偏好*协作式、拟人化*的解释（例如"AI 在这里可能不太确定，我们一起核对一下"），胜过原始的模型置信度或技术透明性，因为透明本身价值有限，除非它直接支持他们的学习。该研究浮现出一种透明性与可解释性之间的张力，它把解释设计推向面向学习者的语义，而不是特征重要性的输出。
-- **教师**需要能指导干预的解释——哪些学生处于风险之中，以及*为什么*，依据什么证据。[[xai-teachers-trust-edtech-recommendations-2026|面向教师的可解释性研究]]显示，[[discipline-specific-aied|学科特定]]、[[curriculum-design|课程]]语言式的解释，比通用的特征重要性解释更能有效地建立接纳和经校准的信任，然而教师仍然希望先有真实的课堂经验才完全依赖——单靠解释并不能赋予[[trust-calibration|校准]]。
+
+EduAgent 提供了一个面向学习者的解释的实例，这种解释内建于辅导之中，而不是事后附加。在其 Python 导师中，Cai 等（2026）向学生展示一条 83 个概念的知识图谱路径，以及一份排序的、可追溯的检索来源列表，与每条回复并列，因此一条提示背后的证据可以在同一界面中检视（[[cai-eduagent-visual-feedback-python-2026|Cai 等，2026]]）。这项六人试点对界面的评价是正面的，但它没有检验学生是否良好地使用了证据、或者学到了更多；可见的来源是一项关于解释质量的设计假设，而不是它能够校准信任的证据。
+- **教师**需要能指导干预的解释——哪些学生处于风险之中，以及*为什么*，依据什么证据。[[xai-teachers-trust-edtech-recommendations-2026|面向教师的可解释性研究]]显示，[[discipline-specific-aied|学科特定]]、[[curriculum-design|课程]]语言式的解释，比通用的特征重要性解释更能有效地建立接纳和经校准的[[trust|信任]]，然而教师仍然希望先有真实的课堂经验才完全依赖——单靠解释并不能赋予[[trust-calibration|校准]]。
+
+- **可解释性通过感知收益起作用，且只在部分场景中。** 在 Karran 等（2025）的四场景情境调查中，可解释性在那些中介模型里并不直接预测使用意向（[[karran-multi-stakeholder-responsible-ai-2025|Karran 等，2025]]）。它提高了感知的总体效用与有用性——对评分中的教师与情感支持中的学生——而在导师场景中没有效果，因此解释的受众与应用比其可得性更重要。
 - **开发者与研究者**需要解释来调试模型行为并发现[[bias-mitigation|偏见]]——即浮现出是哪些特征在驱动预测。
 - **管理者与政策制定者**需要解释用于问责、[[privacy|隐私]]和[[regulation|教育中的人工智能监管]]合规（例如解释权），并审查 AI 驱动的决策是否公平、是否[[equity-in-ai-education|公正]]。
 
@@ -77,6 +85,7 @@ XAI-ED 框架编目了主要的解释模态：**视觉式**（热力图、决策
 
 具体的 AIED 证据基础横跨以上全部。**可解释的[[knowledge-tracing|知识追踪]]**让学习者知识模型可直接检视（[[huang-interpretable-knowledge-tracing-2026|Huang (2026)]]、[[explainable-probabilistic-kt|Wu et al. (2026)]]、[[neural-symbolic-knowledge-tracing|Hooshyar (2026)]]）。**自我解释的替代模型**把黑箱模型蒸馏成一个小的、可解释的[[llm|语言模型]]用于[[learning-analytics|学习分析]]（[[distilling-self-explaining-lm-learning-analytics-2026|Pan (2026)]]）。**反事实解释**——"要得到不同结果需要改变什么"——支持教育决策支持与补救（[[sc2r-counterfactual-recourse-educational-2026|Le (2026)]]）。**联邦化 + 可解释的学习分析**表明，即使排序稳定性保持不变，解释质量也可能漂移（校准退化），这强调解释不是固定属性，而是一个有待测量的系统输出（[[villegas-ch-federated-explainable-learning-analytics-2026|Villegas-Ch (2026)]]）。而**可解释的[[affective-computing|情感]]ITS**在[[affective-tutoring|情绪感知]]辅导中展示了解释（[[multimodal-affective-its-presentation|Suen and Hung (2026)]]）。
 
+- **该领域自己的预测文献几乎不解释任何东西。** 一项对 72 项学生表现预测研究的 [[meta-analysis-systematic-review|PRISMA 综述]] 在那些构建了神经网络或集成模型的研究中只数出 6 项事后解释，占 14%，其中 5 项使用 SHAP、1 项使用 LIME，没有任何一项使用 Anchors 或积分梯度（[[boujmiraz-student-performance-prediction-review-2026|Boujmiraz 等，2026]]）。该综述把这个缺口读作组织性的：解释是在单一机构内部构建的，而可解释性并不能修复一个不平衡的数据集或一个不公平的标签。
 - **外部测量绕开了不忠实叙述的问题。** 过滤决策日志把工具轨迹重建为来源树，并用四项确定性信号为证据排序，因此影响分数可以独立于推荐被验证，而反事实移除工具确认了该排序追踪的是依赖关系（[[filtered-decision-logs-transparency-genai-2026|Anbalagan 等人（2026）]]）。
 
 ## 解释的质量，而非有无
@@ -91,7 +100,7 @@ XAI-ED 框架编目了主要的解释模态：**视觉式**（热力图、决策
 
 解释质量还有一个公平维度：一个技术上存在但对某个利益相关者不可读——或掩盖了预测中的[[bias-mitigation|偏见]]——的解释，就未能实现其目的。这就是为什么设计问题是*质量与契合*，也为什么以人为中心、针对具体利益相关者的解释设计与解释的技术生成密不可分。有效的 XAI 是一种为受众的认知需求而设计的沟通行为，而不只是一个技术人工物。
 
-解释并不总是一种拉平器。在一项有 250 名七年级学生参与的 2 × 2 情境实验中，为数学分数提供的书面理由在两种条件下都提高了接受度和感知公平性，却扩大而非缩小了[[teacher-role|教师]]评分与 AI 评分之间的差距（[[decision-making-agent-student-decision-acceptance-2026|Zhang 等人（2026）]]）。
+解释并不总是一种拉平器。在一项有 250 名七年级学生参与的 2 × 2 情境实验中，为[[math-education|数学]]分数提供的书面理由在两种条件下都提高了接受度和感知公平性，却扩大而非缩小了[[teacher-role|教师]]评分与 AI 评分之间的差距（[[decision-making-agent-student-decision-acceptance-2026|Zhang 等人（2026）]]）。
 
 引用表现为一种可信度线索，而非正确性的证据：把引用与权威信号附加到一个辩论界面上，使放弃正确判断而采纳 AI 立场的比例从 15.0% 升至 31.8%，且被引用的案例有时被误归属或是虚构的（[[tuo-armada-multi-agent-debate-overreliance-2026|Tuo 等人，2026]]）。
 
@@ -101,7 +110,7 @@ XAI-ED 框架编目了主要的解释模态：**视觉式**（热力图、决策
 
 **设计即可解释**是对事后方法不忠实问题的一种回答。[[li-explainable-trustworthy-llm-teacher-assessment-2025|Li, Yang 和 Fang（2025）]]用一个与决定[[assessment|评估]]判断的融合表征和预测分数相同的表征来参数化一个解释解码器，使得[[formative-assessment|形成性]]提问上的低分能产出一份指明提问不足的理由，并配以跨课程标准与学科特定[[rubrics|评分量规]]动作的双透镜注意力。注意力与量规的对齐度达到 78.0%，而 GPT-4 零样本为 41.7%、BERT 为 32.1%；忠实性则通过对量规关键片段的反事实删除，加上在量规锚定清单上的人工评分来检验，得到 0.78 的解释可信度分数——比 BERT-base 提高 0.31。审计也显示出架构主张在何处变薄：在情绪线索上，模型分配了 28.4% 的注意力权重，而专家为 15.2%（对齐度 0.53），其中一个失败案例把 28% 的权重给了 token "frustrated"，作者把这解读为对情绪的过拟合、而非教学，并列为需要改进的领域。把解释嵌入决策路径使它们比事后理由更忠实；但这并不使它们正确。
 
-Kainth（2026）主张，一项决定能否被质疑，在任何解释被写出之前就已经确定了：仅用某位教育者本人评分训练的逐题分类器，其训练数据完全可以被指定、输出可重复，而被提示的生成式评分器两者皆无（[[kainth-classification-vs-generative-ai-grading-2026|Kainth（2026）]]）。问责于是成为一个架构选择，而不是一个沟通问题；他为生成式模型找到的位置，是撰写评分者已经认可过的评语。
+Kainth（2026）主张，一项决定能否被质疑，在任何解释被写出之前就已经确定了：仅用某位教育者本人评分训练的逐题分类器，其训练数据完全可以被指定、输出可重复，而被提示的[[generative-ai|生成式]]评分器两者皆无（[[kainth-classification-vs-generative-ai-grading-2026|Kainth（2026）]]）。问责于是成为一个架构选择，而不是一个沟通问题；他为生成式模型找到的位置，是撰写评分者已经认可过的评语。
 
 **模型说自己用了什么，既取决于数据，也取决于模型家族。** 在同一批学生上比较七个模型，[[hooshyar-responsible-trustworthy-educational-data-mining-2026|Hooshyar 等（2026）]]发现符号方法倚重认知与[[motivation|动机]]因素，子符号模型倚重认知层面、习得知识与性别，而两者都大体忽略了元认知因素，神经符号模型则使用了更为整合的一组因素。同样的学生、同样的指标，产生了关于"什么重要"的不同说法，因此与[[learning-theories|学习理论]]的一致性，成为一个关于归因的主张，而不是关于准确率的主张。
 
@@ -111,7 +120,7 @@ Kainth（2026）主张，一项决定能否被质疑，在任何解释被写出�
 
 检验的标准不是解释是否被信任，而是它是否促成了纠正。Vasconcelos 等（2023）把高亮区域与成文理由作了比较，发现高亮在中等难度任务上把过度依赖降低了 1.63 个点，在困难任务上降低了 1.632 个点，而在困难条件下，显著错误把过度依赖的均值压到 0%；参与者更偏好的成文路径解释，带来的变化更小。这里的解释质量指的是对具体案例的可核查性，而不是理由的流畅度。
 
-## 把可解释性作为问责实践来教
+## 实践启示
 
 如果解释质量决定 XAI 是否有用，那么产出解释就必须作为一种职业习惯被教授，而不是作为一种能力被演示。[[lund-socially-accountable-data-science-xai-2026|Lund 及其同事（2026）]]提出围绕四大支柱来做这件事——**可回答性**（向受影响者给出理由的义务）、**责任性**（在生命周期中预期危害，而非事后辩护）、**执行性**（课程内部的后果）和**自反性**（对自身假设的成文检视）——每一根支柱都有自己的作业和自己的课堂成本。
 

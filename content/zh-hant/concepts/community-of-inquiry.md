@@ -1,12 +1,16 @@
 ---
 title: 探究社群
 created: "2026-12-09T03:55:14-05:00"
-updated: "2026-12-09T03:55:14-05:00"
+updated: "2026-12-19T13:30:44-05:00"
 translation_of: "concepts/community-of-inquiry"
-source_updated: "2026-12-04T10:35:49-05:00"
+source_updated: "2026-12-15T07:57:47-05:00"
 translation_note: "此頁面為英文頁面的機器翻譯，尚未經母語者審閱。"
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: translation
+    date: "2026-12-19"
+    agent: hermes-agent
   - model: deepseek/deepseek-v4.1-flash-1017
     role: translation
     date: "2026-12-09"
@@ -35,7 +39,7 @@ connected_articles: [doo-genai-community-of-inquiry-scoping-review-2026, genai-s
 
 ## 引言
 
-探究社群架構把有價值的線上學習經驗描述為三種互動臨場的產物：認知臨場（學習者透過持續反思與論述建構並確認意義）、社會臨場（參與者在社會與情感上展現自我），以及教學臨場（對過程的設計、促進與引導）。它奠基於[[constructivist|建構主義]]與杜威傳統，把探究視為社會性與迭代性的歷程，如今則作為 AI 中介課程的設計與評估視角——在這些課程中，一個[[pedagogical-agent|教學代理]]可能支持某一種臨場，卻悄悄侵蝕另一種。
+探究社群架構把有價值的線上學習經驗描述為三種互動臨場相互作用的產物：認知臨場（[[learners|學習者]]透過持續[[reflection|反思]]與論述建構並確認意義）、社會臨場（參與者在社會與情感上展現自我），以及教學臨場（對過程的設計、促進與引導）。它奠基於[[constructivist|建構主義]]與杜威傳統，把探究視為社會性與迭代性的歷程，如今則作為 AI 中介課程的設計與評估視角——在這些課程中，一個[[pedagogical-agent|教學代理]]可能支持某一種臨場，卻悄悄侵蝕另一種。
 
 ## 三種臨場
 
@@ -58,9 +62,9 @@ GenAI 動搖了「臨場的指標主要可歸因於人類學習者與[[teacher-r
 - **重新分配教學臨場** —— 設計、促進與直接教學成為分散的成就，教師示範如何審問生成產出、偵測幻覺引文。
 - **過於急切地介入** —— 在一項線上討論研究中，專家促進者一貫比 LLM 評判者更謹慎於介入，而後者過度急切地想促進；即使是最佳訓練的分類器，仍撞上現有資料集所施加的低天花板（[[llm-facilitation-timing-online-discussions|Tsirmpas、Korre 與 Pavlopoulos（2026）]]）。因此，重新分配的教學臨場改變了介入門檻，模型會在人原本會等待的地方插話——這正是討論區會察覺到的失效模式。
 
-一項涵蓋 21 項研究的範疇回顧發現，三種臨場的證據並不均衡：社會臨場在 13 項研究中被檢視，認知臨場 10 項，教學臨場僅 5 項，而且每一項教學臨場研究都把它與另一種臨場並置檢視。認知臨場集中在探索與整合，解決最少見，而討論或任務導向設計與認知臨場相關，教學代理與社會表現型設計則與社會臨場相關（[[doo-genai-community-of-inquiry-scoping-review-2026|Doo 與 Park（2026）]]）。
+一項涵蓋 21 項研究的[[meta-analysis-systematic-review|範疇回顧]]發現，三種臨場的證據並不均衡：社會臨場在 13 項研究中被檢視，認知臨場 10 項，教學臨場僅 5 項，而且每一項教學臨場研究都把它與另一種臨場並置檢視。認知臨場集中在探索與整合，解決最少見，而討論或任務導向設計與認知臨場相關，教學代理與社會表現型設計則與社會臨場相關（[[doo-genai-community-of-inquiry-scoping-review-2026|Doo 與 Park（2026）]]）。
 
-實證網絡證據如今支撐這些主張：在一項準實驗中，63 位中國[[undergraduate-education|大學生]]（33 位有 GPT-4o mini 聊天機器人、30 位沒有）在五項每週任務中，於 CollaboRead 上標註共享讀物。[[network-analysis|知識網絡分析]]顯示，實驗班把社會臨場連結到整合與解決，對照班則把社會臨場連結到觸發與探索（X 軸 U = 25.00，p = 0.01，r = 1.00；Y 軸 U = 13.00，p = 1.00，r = 0.04）。[[self-report-measures|自我報告]]的認知與情緒投入在實驗班較高。於是臨場是在條件*內部*分化，而非條件*之間*：高成就組在 2319 則標註中發起 1407 次回饋請求（60.7%），低成就組則在 2167 則中發起 737 次（34.0%），後者停留在自我指涉的迴圈中，對鷹架的運用薄弱。（[[genai-social-annotation-epistemic-network-analysis-2026|Pan 等人（2026）]]）
+實證網絡證據如今支撐這些主張：在一項準實驗中，63 位中國[[undergraduate-education|大學生]]（33 位有 GPT-4o mini 聊天機器人、30 位沒有）在五項每週任務中，於 CollaboRead 上標註共享讀物。[[network-analysis|知識網絡分析]]顯示，實驗班把社會臨場連結到整合與解決，對照班則把社會臨場連結到觸發與探索（X 軸 U = 25.00，p = 0.01，r = 1.00；Y 軸 U = 13.00，p = 1.00，r = 0.04）。[[self-report-measures|自我報告]]的認知與情緒投入在實驗班較高。於是臨場是在條件*內部*分化，而非條件*之間*：高成就組在 2319 則標註中發起 1407 次[[feedback|回饋]]請求（60.7%），低成就組則在 2167 則中發起 737 次（34.0%），後者停留在自我指涉的迴圈中，對鷹架的運用薄弱。（[[genai-social-annotation-epistemic-network-analysis-2026|Pan 等人（2026）]]）
 
 生成式 AI 與其說是工具、對話夥伴或一個臆測性的「第四種臨場」，不如理解為一種**知識論條件**——一種瀰漫性的影響，透過可見的產出與不可見的訓練資料、演算法與平台邏輯，重新配置臨場如何被行使、詮釋、舉證與治理。
 
@@ -69,7 +73,7 @@ GenAI 動搖了「臨場的指標主要可歸因於人類學習者與[[teacher-r
 ## 實務意涵
 
 - 生成式 AI 涉入與探究品質之間的關係**取決於人類問責**，而非線性：當問責強時，高或低的 GenAI 涉入都能出現強臨場；當問責弱時，兩者都對應弱臨場。
-- 探究的[[assessment|評量]]應從打磨過的期末產出，轉向**對過程敏感的證據**——[[prompt-engineering|提示]]與修訂軌跡、揭露與署名實務、驗證動作與互動紀錄。這與更廣泛地走向[[authentic-assessment|真實]]、[[process-oriented-assessment|顯現過程]]的評量、遠離以偵測為基礎的回應一致。
+- 探究的[[assessment|評量]]應從打磨過的期末產出，轉向**對過程敏感的證據**——[[prompt-engineering|提示]]與修訂軌跡、揭露與署名實務、驗證動作與互動紀錄。這與更廣泛地走向[[authentic-assessment|真實]]、[[process-oriented-assessment|顯現過程]]的評量、遠離以[[ai-detection|偵測]]為基礎的回應一致。
 - 在教學上，學習者往往需要明確訓練（例如[[simulation|模擬式]]練習，含腳本化角色與 GenAI 決策點），才能在 GenAI 條件下維持真誠的探究——而教師應示範如何審問生成產出，這有賴於建立[[ai-literacy|AI 素養]]、[[critical-thinking|批判性評估]]與校準過的[[trust-calibration|信任]]。
 
 ## 常見誤解

@@ -1,7 +1,7 @@
 ---
 title: "影子 AI"
 created: "2026-11-18T03:22:59-05:00"
-updated: "2026-12-12T12:20:10-05:00"
+updated: "2026-12-19T13:30:44-05:00"
 type: concept
 technology: [generative-ai, llm]
 ethics: [privacy, equity-in-ai-education]
@@ -11,12 +11,16 @@ discipline: [information technology]
 confidence: high
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: translation
+    date: "2026-12-19"
+    agent: hermes-agent
   - model: deepseek/deepseek-v4.1-flash-1017
     role: translation
     date: "2026-11-18"
     agent: hermes-agent
 translation_of: concepts/shadow-ai
-source_updated: "2026-12-11T18:44:48-05:00"
+source_updated: "2026-12-15T07:57:47-05:00"
 translation_note: "本页是英文页面的机器翻译，尚未经母语者审校。"
 connected_concepts: [governance, institutional-ai-infrastructure, privacy, legal-issues-and-risks, academic-integrity, ai-literacy, administrator, equity-in-ai-education, human-ai-collaboration]
 connected_articles: [robert-educause-impact-ai-work-higher-education-2026, rameskumar-shadow-ai-legitimized-higher-education-2027, kelso-unsanctioned-technology-use-educational-institutes-2025, dangol-relief-or-displacement-teachers-generative-ai-2026, zimmer-ai-intrapreneurship-faculty-innovation-2026]
@@ -38,7 +42,7 @@ connected_articles: [robert-educause-impact-ai-work-higher-education-2026, rames
 
 采用研究文献反复回到同一个缺口。在 [[robert-educause-impact-ai-work-higher-education-2026|EDUCAUSE 对 1,960 名教职员工的 2026 年调查]]中，94% 在过去六个月里曾把 AI 工具用于工作，而只有 54% 知道本应用于指导这类使用的政策。几乎所有受访者所在的机构——92%——报告制定了与工作相关的 AI 战略，而只有 13% 在衡量它的投资回报。超过一半（56%）表示他们使用过机构并不提供的工具。
 
-这一组合描述的是一种存在于纸面上的治理界面，以及一种发生在别处的实践。人们并没有在等待许可，而在许多机构里，也没有人要求他们等待。影子 AI 就是用来命名战略文件与课堂之间那片空白的词。
+这一组合描述的是一种存在于纸面上的[[governance|治理]]界面，以及一种发生在别处的实践。人们并没有在等待许可，而在许多机构里，也没有人要求他们等待。影子 AI 就是用来命名战略文件与课堂之间那片空白的词。
 
 文献使道德化的框架变得复杂。[[rameskumar-shadow-ai-legitimized-higher-education-2027|Rameskumar 及同事]]访谈了德国的 20 位学术教育者，发现非正式使用并非隐秘的犬儒，而是教育者以专业语汇向自己证明其正当性的实践。[[kelso-unsanctioned-technology-use-educational-institutes-2025|Kelso 及同事]]调查了 375 位教育者，他们共列出 1,373 个应用与服务，其中 494 个独一无二。[[dangol-relief-or-displacement-teachers-generative-ai-2026|Dangol 及同事]]追踪了美国一个学区的 22 位教师——该学区在制定规则之前就已认可 AI——发现他们自己划定了边界。以此证据看，影子 AI 是一个供给缺口从内部看来的样子。
 
@@ -48,7 +52,7 @@ connected_articles: [robert-educause-impact-ai-work-higher-education-2026, rames
 
 结构性原因是速度。采购周期与政策委员会按机构的节奏运转；模型发布按供应商的节奏推进。同事周一演示的工具，到周五就可能已经在使用，而本可以拦下它的审批流程还没有启动。
 
-[[motivation|动机]]层面的原因是实用性，而且差距并不接近。在 ASU 的调查中，[[pedagogy|教学法]]实用性占教育者给出的选工具理由中的 213 项，功能便利 155 项，可及性 187 项，成本 164 项。安全只被 375 人中的 24 人提及。发现渠道经由人而非采购：290 人从专业同行处听说工具，141 人来自管理者，100 人来自搜索，100 人来自广告。
+[[motivation|动机]]层面的原因是实用性，而且差距并不接近。在 ASU 的调查中，[[pedagogy|教学法]]实用性占教育者给出的选工具理由中的 213 项，功能便利 155 项，可及性 187 项，成本 164 项。安全只被 375 人中的 24 人提及。发现渠道经由人而非采购：290 人从专业同行处听说工具，141 人来自[[administrator|管理者]]，100 人来自搜索，100 人来自广告。
 
 成本与可及性值得单独一条。免费层级是许多教育者能够试用某个工具的原因，也是机构看不到这次试用的原因。当获准的替代方案是一个需要排队的许可席位时，免费工具就在教师当天下午唯一在衡量的那个标准上胜出。
 
@@ -96,14 +100,6 @@ IT 与政策人员可以把批准变成一项路由决定。一个列出获准�
 
 系主任可以建立起那种让一部分教师形成边界、而另一部分教师缺失的同事支持。以人员配置起步的差距，会变成学生被要求做什么的差异。
 
-## 关联资源
-有三份来源直接讨论影子 AI，且无法在此收录：两项闭源获取的研究与一篇行业文章。它们以链接而非收录的形式存在，因此此处的任何论断都不依赖其发现。
-
-- [Beyond Curiosity: Habit and Organizational Learning Capability as Predictors of Shadow AI](https://doi.org/10.1016/j.chb.2026.109243) —— Lovett 与 Yang，*Computers in Human Behavior*，文章编号 109243，2026 年 11 月。对近期职场 AI 使用者的调查证据，其中习惯的相对重要性权重最大，而为工具自掏腰包与更高的影子 AI 相关。
-- [Shadow AI Isn't a Threat: It's a Signal](https://campustechnology.com/articles/2026/02/04/shadow-ai-isnt-a-threat-its-a-signal.aspx) —— Damien Eversmann，*Campus Technology*，2026 年 2 月。一篇实践者论证：未经批准的使用报告了一种未被满足的需求——教师起草教案，研究者用系里的经费卡在云端开 GPU，员工把敏感数据粘贴进消费级工具，只因为获准的路径更慢。
-
-- [Shadow AI, Human Oversight, and Institutional Trust: A Socio-technical Model of Responsible AI Governance in the Public Sector](https://doi.org/10.1007/978-3-032-38498-0_11) —— Jonathan 及同事，Springer，2026 年。对 214 名公共部门员工所做的 PLS-SEM，把影子 AI 视为连接治理条件与负责任使用的机制。
-
 ## 常见误解
 
 **"影子 AI 只是换了个名字的影子 IT。"** 德国研究划出了区别：影子 IT 的风险附着于基础设施，而影子 AI 的风险附着于内容、判断以及关于产出何物的记录。
@@ -115,3 +111,11 @@ IT 与政策人员可以把批准变成一项路由决定。一个列出获准�
 **学生从另一条路径抵达它。** 在利物浦的访谈中，学生把 Grammarly 称为语法与润色工具，而不是一种 AI 工具；报告指出，许多学生可能根本不知道这类软件内含 AI，因此一项会触发 [[ai-use-disclosure|披露]] 义务的使用，可能在无人将其认作 AI 使用的情况下发生。七次访谈与 331 条自由文本评论无法估量问题的规模；它们定位的是机制，而这是一个定义上的缺口，而非隐瞒。该工具从未获得批准，也没有任何人决定要把它藏起来（[[hands-ai-or-nay-student-benefits-limitations-2026|Hands 等，2026]]）。
 
 **"意识培训就能解决。"** 94% 使用过这些工具，54% 知道政策，而当人们被告知时，这 40 个百分点的差距并没有缩小。缩小它的是一个可用的替代方案，以及一条通往批准的短路径。
+
+## 关联资源
+有三份来源直接讨论影子 AI，且无法在此收录：两项闭源获取的研究与一篇行业文章。它们以链接而非收录的形式存在，因此此处的任何论断都不依赖其发现。
+
+- [Beyond Curiosity: Habit and Organizational Learning Capability as Predictors of Shadow AI](https://doi.org/10.1016/j.chb.2026.109243) —— Lovett 与 Yang，*Computers in Human Behavior*，文章编号 109243，2026 年 11 月。对近期职场 AI 使用者的调查证据，其中习惯的相对重要性权重最大，而为工具自掏腰包与更高的影子 AI 相关。
+- [Shadow AI Isn't a Threat: It's a Signal](https://campustechnology.com/articles/2026/02/04/shadow-ai-isnt-a-threat-its-a-signal.aspx) —— Damien Eversmann，*Campus Technology*，2026 年 2 月。一篇实践者论证：未经批准的使用报告了一种未被满足的需求——教师起草教案，研究者用系里的经费卡在云端开 GPU，员工把敏感数据粘贴进消费级工具，只因为获准的路径更慢。
+
+- [Shadow AI, Human Oversight, and Institutional Trust: A Socio-technical Model of Responsible AI Governance in the Public Sector](https://doi.org/10.1007/978-3-032-38498-0_11) —— Jonathan 及同事，Springer，2026 年。对 214 名公共部门员工所做的 PLS-SEM，把影子 AI 视为连接治理条件与负责任使用的机制。

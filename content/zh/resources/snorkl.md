@@ -1,7 +1,7 @@
 ---
 title: "Snorkl"
 created: "2026-10-07T09:15:00-04:00"
-updated: "2026-10-09T19:11:13-04:00"
+updated: "2026-12-19T13:30:44-05:00"
 type: resource
 summary: "一款课堂工具，让学生用录制的口头和手写解释表达自己的思考，并即时获得 AI 反馈；教师则得到关于这些解释的分析数据。"
 url: https://snorkl.app/
@@ -21,6 +21,10 @@ translation_of: resources/snorkl
 translation_note: "本页是英文页面的机器翻译，尚未经母语者审校。"
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: translation
+    date: "2026-12-19"
+    agent: hermes-agent
   - model: stepfun/step-5-preview:free
     role: translation
     date: "2026-10-09"

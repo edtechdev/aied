@@ -1,7 +1,7 @@
 ---
 title: "edrys-Lite"
 created: "2026-12-02T20:45:00-05:00"
-updated: "2026-12-02T20:45:00-05:00"
+updated: "2026-12-19T13:30:44-05:00"
 type: resource
 summary: "一个开源、基于浏览器的远程实验室课堂：学生通过链接加入，在工位上共享真实设备，并在房间中协作，配有本地开发服务器，可让 AI 智能体搭建实验，并让辅导智能体在学生实验过程中答疑。"
 url: https://edrys-labs.github.io/
@@ -25,6 +25,10 @@ connected_videos: [edrys-lite-ai-agent-remote-lab]
 connected_concepts: [virtual-labs, simulation, learning-design, active-learning, experiential-learning, open-source, llm, agentic-ai, cs-education]
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: translation
+    date: "2026-12-19"
+    agent: hermes-agent
   - model: deepseek/deepseek-v4.1-flash-1017
     role: translation
     date: "2026-12-02"

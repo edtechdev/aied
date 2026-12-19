@@ -11,12 +11,16 @@ connected_concepts: [scaffolding, desirable-difficulties, prior-knowledge, cogni
 connected_faqs: [when-should-an-ai-tutor-help]
 connected_articles: [hahn-ai-worked-examples-physics-undergraduate-2026, rachatasumrit-example-problem-ratio-2026, yusuf-genai-expertise-reversal-cognitive-load-2026, adaptive-scaffolding-cognitive-engagement-its, llm-adaptive-programming-error-explanations-2026, naim-bypass-offload-scaffold-llm-learning-2026, ai-particle-physics-education-redesign-2026, helpcoach-ai-help-seeking-scaffolding-2026, zhang-perceptual-scaffolding-desirable-difficulties-math-2026]
 created: "2026-11-28T18:50:00-05:00"
-updated: "2026-12-15T20:30:00-05:00"
+updated: "2026-12-19T13:30:44-05:00"
 translation_of: concepts/worked-examples
-source_updated: "2026-11-28T16:10:00-05:00"
+source_updated: "2026-12-17T11:19:28-05:00"
 translation_note: "本页是英文页面的机器翻译，尚未经母语者审校。"
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: translation
+    date: "2026-12-19"
+    agent: hermes-agent
   - model: deepseek/deepseek-v4.1-flash-1017
     role: translation
     date: "2026-11-28"
@@ -25,7 +29,7 @@ ai_assist:
 
 *本页是英文页面的机器翻译，尚未经母语者审校。*
 
-> **解题示例** —— 学习者先研究、再独立尝试同类问题的那种完全或部分解答的问题。其教学主张是：新手把工作记忆花在把题目陈述转化为解题路径上，而一个示例展示这条路径，于是努力用于理解它，而不是用于寻找它。这一主张主要适用于尚不具备相关[[prior-knowledge|先备知识]]的学习者，也主要适用于技能而非事实，这就是为什么解题示例作为一项被安排的脚手架，比作为教学的默认配置更有效。
+> **解题示例** —— [[learners|学习者]]先研究、再独立尝试同类问题的那种完全或部分解答的问题。其教学主张是：新手把工作记忆花在把题目陈述转化为解题路径上，而一个示例展示这条路径，于是努力用于理解它，而不是用于寻找它。这一主张主要适用于尚不具备相关[[prior-knowledge|先备知识]]的学习者，也主要适用于技能而非事实，这就是为什么解题示例作为一项被安排的脚手架，比作为教学的默认配置更有效。
 
 ## 值得思考的问题
 
@@ -43,7 +47,7 @@ ai_assist:
 
 ## 它们为何有效，以及对谁有效
 
-机制关乎注意。当学习者没有相关先备知识时，题目陈述加一张白纸会把注意消耗在程序选择上，留给理解结构的就很少了。示例提供了结构，于是同样的注意可以投入每一步为何成立。
+机制关乎[[cognitive-psychology|注意]]。当学习者没有相关先备知识时，题目陈述加一张白纸会把注意消耗在程序选择上，留给理解结构的就很少了。示例提供了结构，于是同样的注意可以投入每一步为何成立。
 
 [[yusuf-genai-expertise-reversal-cognitive-load-2026|Yusuf 关于 GenAI 支持的实验]]清晰地显示了这一边界。支持降低了外在负荷，并最显著地提高了低专长学习者的无支持表现，而详细的指导对他们有帮助。对高专长学习者，同样的高指导却提高了外在负荷并降低了得分，因为指导已变成需要加工的材料，而不是可以借用的结构。这就是专长反转效应，也是任何想要在一个群体中统一示例的人最重要的一条告诫。
 
@@ -67,9 +71,9 @@ AI 支持课程中的实践风险在于，示例会成为对任何困难的第�
 
 两条设计规则由上列研究得出。第一，把示例绑定到所学的知识上——技能用示例，事实用练习与提取。第二，把撤除做成一条可见的规则，而不是一次判断，这样不再需要示例的学生不会继续收到它。
 
-更难的一条规则关乎时机。尚未尝试过的学生不知道在示例中该看什么，而已经进行过生产性挣扎的学生则准备好去看结构。把示例放在一次尝试之后——即使是一次不成功的尝试——保住了示例本要照亮的[[productive-failure|生产性挣扎]]。
+更难的一条规则关乎时机。尚未尝试过的学生不知道在示例中该看什么，而已经进行过生产性挣扎的学生则准备好去看结构。把示例放在一次尝试之后——即使是一次不成功的尝试——保住了示例本要照亮的[[desirable-difficulties|生产性挣扎]]。
 
-获得一个生成式求解器，与呈现一个静态示例是不同的设计问题。[[chiappe-productive-cognitive-latency-2026|Chiappe、Ortega González 与 Dans Álvarez de Sotomayor（2026）]]提出*生产性认知延迟*：在系统解决问题之前，一项具有形成性价值的操作仍必须由学习者完成的受调节的间隔。他们命名的悖论正是支配示例使用的同一种不对称：知识更多的学习者能更好地评估辅助，因此未受调节的可得性会扩大它本应缩小的差距。他们的规则是，这一间隔应被设计，而不是交给一个固定的延迟。
+获得一个[[generative-ai|生成式求解器]]，与呈现一个静态示例是不同的设计问题。[[chiappe-productive-cognitive-latency-2026|Chiappe、Ortega González 与 Dans Álvarez de Sotomayor（2026）]]提出*生产性认知延迟*：在系统解决问题之前，一项具有形成性价值的操作仍必须由学习者完成的受调节的间隔。他们命名的悖论正是支配示例使用的同一种不对称：知识更多的学习者能更好地评估辅助，因此未受调节的可得性会扩大它本应缩小的差距。他们的规则是，这一间隔应被设计，而不是交给一个固定的延迟。
 
 ## 实践启示
 

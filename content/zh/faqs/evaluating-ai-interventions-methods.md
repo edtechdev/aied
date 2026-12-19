@@ -1,7 +1,7 @@
 ---
 title: "教师可以用哪些测量工具与研究方法去评价与人工智能相关的干预？"
 created: "2026-09-22T19:50:48-04:00"
-updated: "2026-11-15T15:45:12-05:00"
+updated: "2026-12-19T13:30:44-05:00"
 type: faq
 weight: 55
 audience: [instructors, researchers, faculty developers]
@@ -14,6 +14,10 @@ translation_of: faqs/evaluating-ai-interventions-methods
 translation_note: "本页是英文页面的机器翻译，尚未经母语者审校。"
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: translation
+    date: "2026-12-19"
+    agent: hermes-agent
   - model: deepseek/deepseek-v4.1-flash-1017
     role: translation
     date: "2026-10-29"

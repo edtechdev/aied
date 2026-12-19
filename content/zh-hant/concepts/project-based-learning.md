@@ -1,12 +1,16 @@
 ---
 title: 專題式學習
 created: "2026-12-09T04:04:59-05:00"
-updated: "2026-12-09T04:04:59-05:00"
+updated: "2026-12-19T13:30:44-05:00"
 translation_of: "concepts/project-based-learning"
-source_updated: "2026-12-04T10:35:49-05:00"
+source_updated: "2026-12-15T17:05:00-05:00"
 translation_note: "此頁面為英文頁面的機器翻譯，尚未經母語者審閱。"
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: translation
+    date: "2026-12-19"
+    agent: hermes-agent
   - model: deepseek/deepseek-v4.1-flash-1017
     role: translation
     date: "2026-12-09"
@@ -22,7 +26,7 @@ connected_faqs: [ai-help-hurt-collaborative-learning]
 ---
 *此頁面為英文頁面的機器翻譯，尚未經母語者審閱。*
 
-> **專題式學習（PBL）** —— 一種主動、以學習者為中心的[[pedagogy|教學法]]，學生透過投入延伸性、真實世界的專題來學習；這些專題要求探究、問題解決，以及將知識應用於產出可觸及的成果。專題式學習強調學生的[[agency|自主性]]、協作與[[authentic-assessment|真實性任務]]，並廣泛搭配科技使用——包括[[educational-robotics|教育機器人]]與 AI——讓學習者進行動手做、有意義的專題。它與純理論或講授式教學形成對比。
+> **專題式學習（PBL）** —— 一種主動、以學習者為中心的[[pedagogy|教學法]]，學生透過投入延伸性、真實世界的專題來學習；這些專題要求探究、問題解決，以及將知識應用於產出可觸及的成果。專題式學習強調學生的[[agency|自主性]]、協作與[[authentic-assessment|真實性任務]]，並廣泛搭配科技使用——包括[[educational-robotics|教育機器人]]與 AI——讓[[learners|學習者]]進行動手做、有意義的專題。它與純理論或講授式教學形成對比。
 
 ## 值得思考的問題
 
@@ -42,7 +46,7 @@ connected_faqs: [ai-help-hurt-collaborative-learning]
 ### 專題式學習在研究中的樣貌
 
 - **機器人專題：** [[bots-blocks-project-based-robotics-education-2026|Bots and Blocks]] 提出一個敏捷、橫跨整個學期的專題式取徑，在應用性的[[cs-education|資訊工程]]學程中教授機器人，處理理論與實務的落差。
-- **幼兒教育中結合 AI 代理的專題取徑：** [[creative-project-approach-ai-early-childhood-2025|Yang, Li and Lee (2025)]] 把專題式學習的基礎形式——專題取徑（Project Approach，Katz & Chard），一種對真實世界主題的延伸性協作探究——延伸進[[early-childhood-elementary-ai-education|幼兒教育]]，提出一套五步驟的**創意專題取徑**（Creative Project Approach），把[[agentic-ai|AI 代理]]與[[educational-robotics|機器人]]（編程機器人與生成式社交機器人）整合進專題，以培養幼兒的[[creativity|創造性學習]]。這五個步驟——辨識學習需求、促成[[teacher-role|教師]]引導的兒童–機器人互動、把 AI 置於情境中、校準自動化與創造性的平衡，以及評估成果——讓教師維持引導探究的促進者角色，把專題式學習定位為與最年幼學習者進行適齡 AI 使用的自然載體。
+- **幼兒教育中結合 AI 代理的專題取徑：** [[creative-project-approach-ai-early-childhood-2025|Yang, Li and Lee (2025)]] 把專題式學習的基礎形式——專題取徑（Project Approach，Katz & Chard），一種對真實世界主題的延伸性協作探究——延伸進[[early-childhood-elementary-ai-education|幼兒教育]]。他們提出一套五步驟的**創意專題取徑**（Creative Project Approach），把[[agentic-ai|AI 代理]]與[[educational-robotics|機器人]]（編程機器人與生成式社交機器人）整合進專題，以培養幼兒的[[creativity|創造性學習]]。這五個步驟——辨識學習需求、促成[[teacher-role|教師]]引導的兒童–機器人互動、把 AI 置於情境中、校準自動化與創造性的平衡，以及評估成果——讓教師維持引導探究的促進者角色，把專題式學習定位為與最年幼學習者進行適齡 AI 使用的自然載體。
 - **遊戲化耦合：** [[game-based-gamified-robotics-education-review-2026|一項系統性回顧]]發現機器人教育中的[[game-based-learning|遊戲化]]強烈偏好專題式學習（p = .009）。
 
 針對此配對唯一的[[meta-analysis-systematic-review|三層次統合分析]]彙整 22 項對照研究（66 個效果量，2023 年 1 月至 2026 年 4 月），估計生成式 AI 支持的專題式學習／PjBL 具有大效果，g = 0.819，95% CI [0.655, 0.983]。然而作者的 PET-PEESE 敏感度分析把估計值降至 g = 0.378，因此標題數字應被理解為可能被高估（[[chen-pbl-pjbl-genai-meta-analysis-2026|Chen et al. 2026]]）。工具類型顯著調節了效果（QM = 14.301, p < .001）：直接使用通用聊天機器人得分 g = 0.970，而內建於課程平台、虛擬病人或代理的系統則為 g = 0.455——這顯示工具如何被嵌入比選擇哪個模型更重要。
@@ -50,12 +54,12 @@ connected_faqs: [ai-help-hurt-collaborative-learning]
 - **AI 素養與共創設計：** 專題式學習是許多[[ai-literacy|AI 素養]]與[[teacher-education|師資培育]]介入的基礎，學習者在其中共創 AI 工具或資源。
 - **學生作為大規模的代理設計者：** [[zangari-student-created-ai-agents-codesigned-instruction-2026|Zangari et al. (2026)]] 讓一門 700 人軟體設計課程中的 345 位[[undergraduate-education|大學生]]各自建構一個[[conversational-ai|對話式代理]]，向同儕解釋三種設計模式——A 部分是鷹架化的 Dialogflow CX 教學，B 部分是開放式設計任務。開放性是最大的正面主題（22.3%），而指示不清則居負面之首（23.7%），且知覺學習與測驗分數僅呈中度相關（r = 0.161–0.315）。對專題式學習的設計啟示是：學生自創的成品能把自我翻轉教室的所有權效益帶進 AI 工具情境，但這批探索性、無對照組的證據支持的是投入主張，而非因果上的優越性。
 - **AI 代理支援的軟體專題式學習：** [[spec-driven-development-ai-agents-sdpbl-2026|Tanaka et al. (2026)]] 把搭配[[agentic-ai|AI 代理]]的規格驅動開發嵌入一門團隊式的大學軟體專題式學習課程，把專題結構化為調查、規劃、實作與審查階段，並搭配教師進行的理解檢核。
-- **內嵌教學代理的沉浸式 VR 工作室：** [[ai-ive-pbl-vocational-design-creativity-2026|Jin et al. (2026)]] 為職業[[design-education|設計教育]]提出 **AI-IVE-PBL** 模型，把專題式學習與一個 AI 賦能的沉浸式虛擬環境（[[virtual-and-augmented-reality|VR]] 頭戴裝置加上一個[[llm|LLM]] 支援的教學助理）配對。專題式學習對職業學習者慣有的限制——設備有限、情境難以複製、教師[[scaffolding|鷹架]]延遲——由沉浸感加上課堂當下的代理吸納，而該模型被陳述為一個五階段迴圈（探索、構想、建模、溝通、精修），每階段各有具名的行動者與成品，並由持續發展想法的對話驅動。在一項 12 週的準實驗（n = 63）中，該條件提升了設計能力與創造能力，也提升了認知與行為[[student-engagement|投入]]，但構想新穎性（創新思考）與情意投入沒有改變——這提醒我們，專題價值中設計特定的部分與構想性的部分並不會同步移動。
+- **內嵌教學代理的沉浸式 VR 工作室：** [[ai-ive-pbl-vocational-design-creativity-2026|Jin et al. (2026)]] 為[[vocational-education|職業]][[design-education|設計教育]]提出 **AI-IVE-PBL** 模型，把專題式學習與一個 AI 賦能的沉浸式虛擬環境（[[virtual-and-augmented-reality|VR]] 頭戴裝置加上一個[[llm|LLM]] 支援的教學助理）配對。專題式學習對職業學習者慣有的限制——設備有限、情境難以複製、教師[[scaffolding|鷹架]]延遲——由沉浸感加上課堂當下的代理吸納，而該模型被陳述為一個五階段迴圈（探索、構想、建模、溝通、精修），每階段各有具名的行動者與成品，並由持續發展想法的對話驅動。在一項 12 週的準實驗（n = 63）中，該條件提升了設計能力與創造能力，也提升了認知與行為[[student-engagement|投入]]，但構想新穎性（創新思考）與情意投入沒有改變——這提醒我們，專題價值中設計特定的部分與構想性的部分並不會同步移動。
 - **擾動計畫以測試理解。** 在一門 96 小時的軟體開發管理課程中，教師在每次短衝展示時提出一項未預告的需求，理由是一個無法在剩餘短衝中吸收轉向的團隊，尚未理解其[[agentic-ai|代理]]所建構的架構。作者稱這項變更請求是他們最有效的工具之一：生成一個可運作的系統很容易，圍繞突如其來的範圍變更進行重構則不然。這項檢核由短衝節奏本身承載，而非在成品完成後才追加，因此一個團隊在最終答辯前會遇到它七次（[[fontela-schenone-ai-tools-software-development-management-2026|Fontela and Schenone, 2026]]）。
 
 專題式學習連結到[[active-learning|主動學習]]、[[experiential-learning|經驗學習]]、[[collaborative-learning|協作學習]]、[[educational-robotics|教育機器人]]、[[game-based-learning|遊戲式學習]]、[[computational-thinking|運算思維]]，以及[[higher-ed|高等教育]]／[[k-12]] 教學法。
 
-- **專題式學習支持 AI 驅動的機器人學習。** [[educational-robotics-pathways-2026|Pathways 研究]]顯示，專題式的機器人＋AI 課程讓高中生透過投入真實世界實務、設計與遊戲性的創造表達來學習。
+- **專題式學習支持 AI 驅動的機器人學習。** [[educational-robotics-pathways-2026|Pathways 研究]]顯示，專題式的機器人＋AI 課程讓[[secondary-education|高中]]生透過投入真實世界實務、設計與遊戲性的創造表達來學習。
 
 ## AI 素養課程中的專題式學習
 

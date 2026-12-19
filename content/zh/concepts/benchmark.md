@@ -1,7 +1,7 @@
 ---
 title: 基准
 created: "2026-08-09T16:52:03-04:00"
-updated: "2026-11-29T14:08:06-05:00"
+updated: "2026-12-19T13:30:44-05:00"
 type: concept
 technology: [generative-ai, llm]
 assessment: [assessment]
@@ -10,10 +10,14 @@ page_kind: [evaluation]
 confidence: high
 methods: [ai-ed-evaluation, benchmark]
 translation_of: concepts/benchmark
-source_updated: "2026-11-27T06:02:00-05:00"
+source_updated: "2026-12-17T20:22:47-05:00"
 translation_note: "本页是英文页面的机器翻译，尚未经母语者审校。"
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: translation
+    date: "2026-12-19"
+    agent: hermes-agent
   - model: deepseek/deepseek-v4.1-flash-1017
     role: translation
     date: "2026-11-29"
@@ -29,6 +33,8 @@ ai_assist:
 connected_concepts: [ai-ed-evaluation, bias-mitigation, human-in-the-loop-ai, formative-assessment, knowledge-tracing, generative-ai, automated-essay-scoring]
 connected_articles: [tutor-case-bench-challenging-behaviors-2026, standardized-assessment-llm-english-proficiency-2026, omniphys-multimodal-physics-benchmark-2026, assessment-latent-structure-human-llm-2026, cdpk-pedagogy-benchmark-llms, jeon-isd-agent-bench-2026, shen-sustainable-ai-knowledge-base-cs-education-2026, authentic-products-authenticated-processes-2026, llm-cognitive-diagnosis-handwritten-math, educlaw-bench-pedagogical-llm-agents-2026, responsible-assessment-ai-era-stanford-2026, anvil-ai-educational-animations, icle-plus-plus-essay-scoring, teaching-monster-pck-benchmark-2026, cfes-p24-multimodal-slide-auditing-2026, diagramir-educational-math-diagram-evaluation, eeg-familiarity-automated-assessment-2026, algorag-rag-theoretical-cs-education-2026, muse-vlm-artistic-image-benchmark-2026, studentbench-ai-human-tutoring-gre-2026, bloom-classifier-ai-assisted-questions-2026, llm-benchmark-secondary-science-topics-2026, llm-tutor-pedagogical-metric-degradation-2026, nkrumah-ai-skill-extraction-engineering-2026, yu-cc-eval-tcsol-benchmark-2026, chowdhury-geodial-multimodal-tutoring-dataset-2026, jia-castle-student-tailored-safety-2026, sun-rubric-spans-short-answer-scoring-2026, schorr-human-llm-disagreement-learner-intent-2026, pal-dice-intervention-necessity-tutoring-2026, edgell-l2-bench-second-language-evaluation-2026]
 connected_resources: [gradebench, raid-benchmark-leaderboard, fab-ai-benchmark-leaderboard]
+connected_podcasts: [the-leaderboard-illusion]
+connected_videos: [ai-tutor-buyers-guide]
 ---
 
 *本页是英文页面的机器翻译，尚未经母语者审校。*
@@ -66,17 +72,22 @@ connected_resources: [gradebench, raid-benchmark-leaderboard, fab-ai-benchmark-l
 - **把[[hallucination-risk|幻觉]]与能耗放进评估，而非只有准确率。** [[shen-sustainable-ai-knowledge-base-cs-education-2026|Shen et al.（2026）]]把幻觉按检索到的开源许可片段做蕴含式评分（与专家判断 κ = 0.76），并记录每次查询 1.8 mWh，其消融把检索排在第一：一个不带检索的本地 LLM 得 52.3%，低于 55.4% 的 TF-IDF 基线。
 - **在生成内容上，验证可以胜过判断。** [[diagramir-educational-math-diagram-evaluation|Kumar et al.（2025）]]把生成的数学图表回译为一个受模式约束的中间表示，并运行确定性规则检查，与人工评分者的一致率（Cohen's κ 0.48–0.56）高于 LLM-as-a-Judge（0.39–0.47），并让一个小模型以 10 倍低的成本达到最佳评判者的水平。
 - **生理学基准中的试验独立评估。** [[eeg-familiarity-automated-assessment-2026|Nanayakkara 与 Halloluwa（2026）]]为基于 EEG 的熟悉度预测基准测试了 15 个 ML/DL 模型，并显示验证方案的选择剧烈改变头条结果：标准分层交叉验证允许时间泄漏，报告高达 0.9853 F1，而试验独立的 Group K-Fold 验证把峰值降到 0.6038 F1。其教训——时序/泄漏感知的评估对可信的教育基准至关重要——延伸到 EEG 之外，适用于任何使用序列或时间结构数据的基准。
-- **分布偏移是泄漏之外的第二条基准轴。** 一个同时报告分类器分布内分数与其迁移分数的基准，报告的是两个不同的量：一个 Bloom 层级分类器在其精编题库上维持 macro F1 0.88，在两套 AI 生成题集上落到 0.48 与 0.20，而在带标注的分布外数据上重训恢复到 0.82，于是单一的分布内排行榜数字高估了部署后工具的实际表现（[[bloom-classifier-ai-assisted-questions-2026|Castanares et al.，2026]]）。
+- **分布偏移是泄漏之外的第二条基准轴。** 一个同时报告分类器分布内分数与其迁移分数的基准，报告的是两个不同的量。一个 Bloom 层级分类器在其精编题库上维持 macro F1 0.88，在两套 [[automated-question-generation|AI 生成题集]] 上落到 0.48 与 0.20，而在带标注的分布外数据上重训恢复到 0.82，于是单一的分布内排行榜数字高估了部署后工具的实际表现（[[bloom-classifier-ai-assisted-questions-2026|Castanares et al.，2026]]）。
+- **评分规则结构是评分基准的一条迁移轴。** RUSPAN 在一次遍历中为所有评分规则层级打分，并遮蔽各评分规则片段使它们不能相互注意；没有这个遮蔽，当语言与评分规则结构同时变化时，表现会下降。在 PT-ASAG 上，遮蔽模型恢复了持续的增益，显示一个评分基准的迁移既取决于语言，也取决于评分规则的措辞（[[sun-rubric-spans-short-answer-scoring-2026|Sun 等（2026）]]）。
 - **一个为测试跨语料迁移而建的语料。** ICLE++ 为议论文标注整体分与十项特质分，以暴露 [[automated-essay-scoring|AES]] 研究对 ASAP 的依赖——其限时的、仅母语者的作文把长度与质量混为一谈；在特质标注上训练的模型比仅在整体分上训练的模型跨语料迁移更好（[[icle-plus-plus-essay-scoring|Li & Ng，2026]]）。
 - **一个以人为常模的基准，可能对 LLM 测的不是同一个构念。** [[assessment-latent-structure-human-llm-2026|Strugatski et al.（2026）]]比较了人与[[multimodal|多模态]] LLM 在一份[[chemistry-education|化学]]诊断与一项[[quantitative-research|定量]]推理考试上的反应结构；LLM 与人之间的因子一致性低于人–人基线，平行分析保留出不同的因子数。
 - **可靠性是一条基准轴：重复运行与跨模型一致性把可解题与模型特异题分开。** [[croteau-mllm-visual-math-reasoning-refusal-2025|Croteau 与 Heffernan（2025）]]让六个模型各自在 376 道需要图像输入的数学题上运行三次，并发布了共识测试台。
 题目层面的运行稳定性保持在 79.0%–85.4% 的一致率，跨模型族的平均两两 Cohen's kappa 为 0.54，而六个模型都在多数正确下解出的 76 道题（“金标”）加上 3/3 解出的 61 道题（“超金标”）成为可复现的基准子集——单次运行的准确率是部署决策的薄弱依据。
-- **视野（horizon）是一条基准轴，而非细节。** [[educlaw-bench-pedagogical-llm-agents-2026|Lee et al.（2026）]]把一个[[pedagogical-agent|导师智能体]]放进与一个模拟学习者持续 30 天的关系中，发现每个适配器都在第 5–10 天前触顶，没有一个适配器在超过一个基础模型层级上引领学习增益，且五个评分轴大体相互独立。
-- **一个与人类导师对照、而非与排行榜对照的辅导基准。** StudentBench 把 2,383 名成人随机分配到 AI 辅导、真人专家辅导与一个视频对照组，使用新写的 GRE 题目，发现汇总后的 AI 辅导在统计上与人类辅导等价（p=.015），并高出对照 5.5–6.9 个百分点；其教学质量排行榜由 2,028 次专家两两比较构建，排名的是教案与会话行为，而非学生学了多少（[[studentbench-ai-human-tutoring-gre-2026|Northcutt et al.（2026）]]）。
+- **一个基准的人类参照本身就是一个可靠性估计。** 在一项学习者意图标注基准中，两个零样本 LLM 的一致度接近人类—人类水平（κ 0.67 对 0.73），但它们与人类参照的一致度仅为 κ ≤ 0.53；驱动分歧的是模糊性与相互竞争的解释，而不只是模型错误（[[schorr-human-llm-disagreement-learner-intent-2026|Schorr 等（2026）]]）。
+- **视野（horizon）是一条基准轴，而非细节。** [[educlaw-bench-pedagogical-llm-agents-2026|Lee et al.（2026）]]把一个[[pedagogical-agent|导师智能体]]放进与一个[[simulating-students|模拟学习者]]持续 30 天的关系中，发现每个适配器都在第 5–10 天前触顶，没有一个适配器在超过一个基础模型层级上引领学习增益，且五个评分轴大体相互独立。
+- **一个与人类导师对照、而非与排行榜对照的辅导基准。** StudentBench 把 2,383 名成人随机分配到 AI 辅导、真人专家辅导与一个视频对照组，使用新写的 GRE 题目，发现汇总后的 AI 辅导在统计上与人类辅导等价（p=.015），并高出对照 5.5–6.9 个百分点。其教学质量排行榜由 2,028 次专家两两比较构建，排名的是教案与会话行为，而非学生学了多少（[[studentbench-ai-human-tutoring-gre-2026|Northcutt et al.（2026）]]）。
 - **审计基准本身如今已是一项独立的研究贡献。** 三项 2026 年的产物把基准工作推过了排行榜聚合。EduFair-Bench 固定一个模拟学生、改变人口学属性，把辅导基准变成一次公平性审计，带回合级教学指标（[[edufair-bench-pedagogical-fairness-llm-tutors-2026|Zhao et al. (2026)]]）。GeoVAD-Bench 诊断中间视觉建构——感知、辅助线质量、利用——而非 600 道 [[math-education|几何]]题上的最终正确性（[[geovad-bench-visual-chain-of-thought-geometry-2026]]）。对六个 [[physics-education|物理]]基准的专家重新评分，量化了这类分数携带的误差：被审计的拒绝中 57.20% 是题目缺陷，38.00% 是评分者错误，只有 4.80% 是真正的模型失败（[[frontier-models-physics-benchmark-audit-2026|Ansari (2026)]]）。三者共同论证：一个基准分数应始终连同它自身被审计过的误差预算来读，这与 [[assessment-validity|评估效度]] 对课堂工具所要求的同一门纪律。
+- **安全基准可以把学生画像纳入构念。** CASTLE 包含 92,908 个双语场景，横跨 15 个风险领域与 14 项学生属性，而全部 18 个受评模型在其平均安全度量上得分低于 5 分中的 2.5。因此同一个答案可能对一个学习者安全、对另一个有害，所以一个一般性的安全分数并不确立针对学生的安全（[[jia-castle-student-tailored-safety-2026|Jia 等（2026）]]）。
+- **基准可以跨资源与年龄情境审计表现。** L2-Bench 在一套经效度验证的能力分类法上给第二语言学习设计任务打分，再按资源水平与学习者年龄的组合作交叉表。若干模型在低资源任务与较年轻学习者上得分更低，而每个模型都违反了普遍标准，如文化敏感性、CEFR 级别、资源意识或数据隐私；负面标准容易被一个聚合分数隐藏（[[edgell-l2-bench-second-language-evaluation-2026|Edgell 等（2026）]]）。
+- **会话层面的基准需要匹配的问题变体。** DICE-Bench 配对 10,273 个简单、来源与困难变体，保持相同的数学技能，然后在共享的轮次预算下为成功、轮数、过度干预与不安全接受打分。这一设计使克制变得可测量：一个经过校准的行动策略把过度干预从 0.420 降到 0.028，同时比 SocraticLM 更经常解出全部三种变体（[[pal-dice-intervention-necessity-tutoring-2026|Pal 等（2026）]]）。
 - **把标注与问题生成解耦，作为一种建构范式。** 多数基准为每个条目或图像构建任务专属的问题–答案对，这使扩展到新任务昂贵、使数据难以跨任务复用，并对问题形式与复杂度只留有限控制。MUSE 颠倒顺序：把每件艺术品一次性标注为一份可复用的、关于其视觉与语义内容的结构化表示，然后由预定义的生成规则实例出 12 项任务，于是一张图产出一个多视角评估实例，难度与格式被当作显式设计变量，而非副产品（[[muse-vlm-artistic-image-benchmark-2026|Zhu (2026)]]）。其相关性证据是该设计的第二重论证——12 项任务测量相关但不冗余的能力（Jigsaw Puzzle 与多数其他任务弱相关，ρ = 0.25 到 −0.10），而在六个外部基准上，通用多模态分数不均匀地迁移到艺术性教育图像（BLINK Jigsaw 对 MUSE Jigsaw ρ = −0.20），这是反对把任何单一聚合分数读作教育相关能力代理的构念覆盖论证（[[muse-vlm-artistic-image-benchmark-2026|Zhu (2026)]]）。
-- **多模态产出生成是多数基准遗漏的那条轴。** [[omniphys-multimodal-physics-benchmark-2026|Chen et al.（2026）]]给 15,246 道从[[k-12|初中]]到大学的物理题与 19,850 张图像评分，含一个图表编辑子集：合成或编辑结构化物理图被证明比答题更难，领先模型严格掌握率仍低于 70%。
-- **K-12 科学覆盖与饱和问题。** 一个 NGSS 对齐的中学科学基准（1,078 + 1,150 个合成条目，三评审验证）发现九个开放权重模型单次准确率高于 90%，而经典题目统计却显示高难度值与低区分度：模型大小不预测表现，作者追问这份试卷是否太容易（[[llm-benchmark-secondary-science-topics-2026|Schroeder (2026)]]）。这是"把基准自身的题目统计与排行榜并读"的领域特定案例。
+- **多模态产出生成是多数基准遗漏的那条轴。** [[omniphys-multimodal-physics-benchmark-2026|Chen et al.（2026）]]给 15,246 道从[[secondary-education|初中]]到[[higher-ed|大学]]的物理题与 19,850 张图像评分，含一个图表编辑子集：合成或编辑结构化物理图被证明比答题更难，领先模型严格掌握率仍低于 70%。
+- **K-12 科学覆盖与饱和问题。** 一个 NGSS 对齐的[[secondary-education|中学]]科学基准（1,078 + 1,150 个合成条目，三评审验证）发现九个开放权重模型单次准确率高于 90%，而经典题目统计却显示高难度值与低区分度：模型大小不预测表现，作者追问这份试卷是否太容易（[[llm-benchmark-secondary-science-topics-2026|Schroeder (2026)]]）。这是"把基准自身的题目统计与排行榜并读"的领域特定案例。
 - **一个平凡基线与 IRT 真值，作为对头条准确率的检验。** [[worden-foundationalassist-knowledge-tracing-dataset-2026|Worden et al.（2026）]]从 1,722,169 次 ASSISTments 互动构建 FoundationalASSIST，保留题目文本与学生真实回答，把[[knowledge-tracing|知识追踪]]任务对一个 51.3 百分比的"总是正确"基线评分，并依据在同一数据上拟合的二参数 IRT 估计来读模型能力。四个前沿模型只比平凡基线高约五个点（最佳 56.2 百分点），在判断题目区分度上低于随机，而且——一个为此目的而建的基准能看见的失败——在正确答案上预测正确率 85.4%，在错误答案上只有 12.6%，所以它们的表面技能是乐观偏误。
 - **评分者的配置本身就是一个变量。** [[llm-graders-computer-science-exams-2026|Habibullah et al.（2026）]]在一场双评的 570 人考试上扫过 171 种评分配置，发现一段简短的"严格评分者"前言把 17 个开放权重模型中的 14 个推出评分带，然后在一场独立的 1,038 人考试上用 162 种配置复现，结果复现了脆弱性但未复现其方向。最佳配置（MAE 1.64/35，低于人工评分者相互之间达到的 2.61/35）因此并不证明 LLM 评分可行——不过一个在汇总人工标签上训练的 LoRA 适配器，把五个小模型带到与人类持平，同时几乎抹去了画像敏感性。
 - **约束语料，使能力主张可归因。** [[li-littlelearner-pedagogically-controlled-knowledge-exposure-2026|Li et al.（2026）]]把 FineWeb-Edu 过滤为 880 亿 token 的美国 K–5 材料，并从头在其上训练一个 5B 模型，然后通过行为探针而非分数检查接缝：在 Beyond-K–5 段落上的保持接近零，在 Beyond-K–5 的 Jeopardy 条目上崩塌，即便在 pass@1024 下解出的 Grade 8 MathCAMPS 题也少了一半以上。因为先前暴露是已知的，在扩展、[[llm-training-and-fine-tuning|后训练]]或上下文示例之后出现的能力便可归因于干预；作者还报告，这条界线不是人形塑造的，因为模型有时在一项下游技能上胜过人类，却在它的先决条件上失败。
@@ -93,15 +104,29 @@ connected_resources: [gradebench, raid-benchmark-leaderboard, fab-ai-benchmark-l
 
 排行榜把一个基准变成一场持续的比较。[GradeBench](/resources/gradebench/) 以 45 门大学课程的 464 份手写 STEM 作答为对象，对照教师实际选用的评分细则题项给前沿模型打分，最佳模型达到 57.3% 的细则精确匹配。成本轴比排名更重要：一个落后 0.8 分的模型，每千份作答的成本约为其七分之一。它测量的是评分，而不是学习。
 
-检测器排行榜回答的是另一个问题。[RAID 排行榜](/resources/raid-benchmark-leaderboard/) 跨领域、解码设置与对抗攻击给检测模型打分，而在 1% 假阳性率下的真阳性率才是机构规模下真正重要的那一列——在那里，1% 就是几百名学生。
+检测器排行榜回答的是另一个问题。[RAID 排行榜](/resources/raid-benchmark-leaderboard/) 跨领域、解码设置与对抗攻击给[[ai-detection|检测]]模型打分，而在 1% 假阳性率下的真阳性率才是机构规模下真正重要的那一列——在那里，1% 就是几百名学生。
 
 有些基准的存在是为了比较可及性而非能力。[Fab AI](/resources/fab-ai-benchmark-leaderboard/) 从教学法、基础读写、SEND 与视觉推理四个方面评估面向中低收入国家教育的模型，并在分数旁列出价格、参数量与开放权重栏目。这一分布——前沿模型在九十几的低段，低于 20 亿参数的开放模型在 21% 到 43% 之间——把部署上的取舍摆得明明白白。
 
-这一区分值得保留。排行榜分数是关于一个固定题目集合的主张，而从来不是关于一间教室的主张，而这三种工具对教育测量究竟为了什么并不一致。
+这一区分值得保留。排行榜分数是关于一个固定题目集合的主张，而从来不是关于一间教室的主张，而这三种工具对[[educational-measurement|教育测量]]究竟为了什么并不一致。
 
 任务构成正是排行榜可以隐藏的那部分。[[yu-cc-eval-tcsol-benchmark-2026|Yu 的 CC-Eval]]在六项等权重的教学任务上给十一个免费或轻量级模型打分，发现模型内部的跨任务差异大于模型之间的差异：文化与语用一项从 70.5 到 94.9，而最佳模型在"定位一段文字所违反的课程标准"上只达到 8.9%。
 
 [[chowdhury-geodial-multimodal-tutoring-dataset-2026|Chowdhury 等人（2026）]]发布了 GeoDial，包含 1,341 段师生几何对话，其中约 45% 的回合带有图示高亮；微调后的模型改善了措辞，却没有改善视觉高亮。
+
+## 实践启示
+
+- 教师可以在信任一个排行榜名次之前，先在自身的学生与任务上试用一个工具，因为分布内分数会夸大一个部署后的工具在课堂上的表现。
+
+- 管理者可以向供应商索取试验独立的验证，因为一个容易泄漏的划分把一个模型所报告的表现从合理水平提升到近乎完美。
+
+- 研究者可以在单次分数旁公布运行间的稳定性与跨模型一致性，因为单次运行会把题目误标为已解出。
+
+- 评估设计者可以为一个基准结果附带一份经过审计的错误预算，因为专家重新评分把多数驳回追溯到有缺陷的题目与评分者。
+
+- 课程设计者可以在采纳一个基准关于某个模型或课程的结论之前，先检查该基准自身的题目统计，因为一个测验可以在模型通过它的同时太容易或区分度太弱。
+
+- 教学设计者可以用可逆的构念层面变换来探查一个模型，看它是识别了一条原则，还是只是给出了看似合理的评分。
 
 ## 常见误解
 

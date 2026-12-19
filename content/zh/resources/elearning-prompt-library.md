@@ -1,7 +1,7 @@
 ---
 title: "eLearning 提示库和 ActionMap Prompt Studio"
 created: "2026-11-23T09:12:00-05:00"
-updated: "2026-11-28T17:52:00-05:00"
+updated: "2026-12-19T13:30:44-05:00"
 type: resource
 summary: "Sunil Iyer 的两个教学设计仓库：一个收录 22 条现成 AI 提示、每条都标注所应用学习理论的提示库，以及 ActionMap Prompt Studio——一个纯浏览器构建器，把绩效目标和 SOP 变成 JSON 提示，并用固定的无障碍外壳渲染模型的回复。"
 url: https://github.com/linuxsunil/elearning-prompt-library
@@ -22,6 +22,10 @@ source_updated: "2026-11-28T17:58:00-05:00"
 translation_note: "本页是英文页面的机器翻译，尚未经母语者审校。"
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: translation
+    date: "2026-12-19"
+    agent: hermes-agent
   - model: meituan/longcat-2.5:free
     role: translation
     date: "2026-11-28"

@@ -1,12 +1,16 @@
 ---
 title: 研究所教育
 created: "2026-12-09T04:28:17-05:00"
-updated: "2026-12-12T12:20:31-05:00"
+updated: "2026-12-19T13:30:44-05:00"
 translation_of: "concepts/graduate-education"
-source_updated: "2026-12-11T18:44:48-05:00"
+source_updated: "2026-12-15T07:57:47-05:00"
 translation_note: "此頁面為英文頁面的機器翻譯，尚未經母語者審閱。"
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: translation
+    date: "2026-12-19"
+    agent: hermes-agent
   - model: deepseek/deepseek-v4.1-flash-1017
     role: translation
     date: "2026-12-09"
@@ -21,7 +25,9 @@ connected_articles: [genai-medical-education-transformation-review-2026, packard
 ---
 *此頁面為英文頁面的機器翻譯，尚未經母語者審閱。*
 
-> **綜合：** 研究所教育是這樣一個層級：AI 不再只是學習輔助，而開始與學位所認證的成品競爭——論文的一章、診斷判讀、臨床會談、入學申請文章。既有的研究集中在專業與臨床學程，其中輔導、模擬病人與決策支援帶來短期增益；也集中在[[assessment]] 文獻，其中同樣的工具削弱了無人監督文本的證據價值。指導是研究最少、後果最大的情境，其證據如今雖已可測量，但仍屬相關性證據，而多數指引仍屬設計論證。
+> **研究所教育** —— 學士學位之後的高等學習，在碩士、博士或專業學程中，候選人學習提出問題、產出證據，並為自己的結論辯護。
+
+> **綜合：** 研究所教育是這樣一個層級：AI 不再只是學習輔助，而開始與學位所認證的成品競爭——論文的一章、診斷判讀、臨床會談、入學申請文章。既有的研究集中在專業與臨床學程，其中輔導、[[simulation|模擬病人]]與決策支援帶來短期增益；也集中在[[assessment]] 文獻，其中同樣的工具削弱了無人監督文本的證據價值。指導是研究最少、後果最大的情境，其證據如今雖已可測量，但仍屬相關性證據，而多數指引仍屬設計論證。
 
 ## 值得思考的問題
 
@@ -41,7 +47,7 @@ connected_articles: [genai-medical-education-transformation-review-2026, packard
 
 一份打磨過的成品，過去是相當合理的證據，說明其作者理解這份工作。[[generative-ai|生成式 AI]] 打斷了這個推論，因此回應的方式，是重新設計那些讓推理變得可見的情境，而不是去稽查成品。
 
-- **研究會議可以被設計成讓推理浮現。** Prunuske 與 Adams-Phillips 為實驗室會議提出三個窗口：[[metacognition|後設認知]] 校準、概念解釋與協作意義建構，各搭配診斷性問題。他們的示例個案是一份從未看過培養箱紀錄的 AI 摘要，以及一位保持沉默的技術員。這是一篇沒有資料的觀點文章（[[prunuske-cognitive-windows-research-meetings-2026]]）。
+- **研究會議可以被設計成讓推理浮現。** Prunuske 與 Adams-Phillips 為實驗室會議提出三個窗口：[[metacognition|後設認知]] 校準、概念解釋與[[collaborative-learning|協作]]意義建構，各搭配診斷性問題。他們的示例個案是一份從未看過培養箱紀錄的 AI 摘要，以及一位保持沉默的技術員。這是一篇沒有資料的觀點文章（[[prunuske-cognitive-windows-research-meetings-2026]]）。
 
 - **揭露記錄的是使用，並不確立正當性。** Mirończuk 把例行委派與[[cognitive-offloading|認知委派]] 區分開來——後者指某項輸出形塑了哪些主張或方法算數。約 70% 受分析的期刊有[[educational-policy-ai|AI 政策]]，然而自 2023 年以來，明確的揭露只出現在約 0.1% 的出版品中（[[authorial-warrant-ai-supported-scholarship-2026]]）。
 
@@ -55,13 +61,13 @@ connected_articles: [genai-medical-education-transformation-review-2026, packard
 
 ## 指導關係承載了什麼
 
-指導是 AI 準備度要麼變成研究能力、要麼停留在個人特質的地方。在一項涵蓋中國 19 所大學 425 位碩士生的調查中（全數為規律的 AI 使用者），準備度的促進因素並非直接、而是透過知覺到的指導者支持與 AI 信任，抵達[[self-efficacy|研究自我效能]]。指導者支持路徑為 β = 0.201，直接的準備度路徑並不顯著，而指導者支持與自我效能有最強的直相關（[[luo-ai-readiness-graduate-research-self-efficacy-2026|Luo 等人（2026）]]）。擔心可靠性與過度依賴的學生回報了更高的 AI 信任，作者將此解讀為批判性審視而非迴避。研究設計為橫斷面且自陳，因此這條路徑是關聯，不是因果。
+指導是 AI 準備度要麼變成研究能力、要麼停留在個人特質的地方。在一項涵蓋中國 19 所大學 425 位碩士生的調查中（全數為規律的 AI 使用者），準備度的促進因素並非直接、而是透過知覺到的指導者支持與[[trust|AI 信任]]，抵達[[self-efficacy|研究自我效能]]。指導者支持路徑為 β = 0.201，直接的準備度路徑並不顯著，而指導者支持與自我效能有最強的直相關（[[luo-ai-readiness-graduate-research-self-efficacy-2026|Luo 等人（2026）]]）。擔心可靠性與過度依賴的學生回報了更高的 AI 信任，作者將此解讀為批判性審視而非迴避。研究設計為橫斷面且自陳，因此這條路徑是關聯，不是因果。
 
-原創研究中的倫理界線穿過的是任務，不是工具。[[guanilo-pareja-genai-doctoral-supervision-2026|Guanilo Pareja 等人（2026）]] 主張，文法協助與腦力激盪不同於未經承認的分析或綜合，因此以工具而非以功能為名的規則會失準。他們對 61 份來源的回顧認為揭露是必要但不充分：申報的使用，在候選人無法為文本背後的推理辯護時仍然不成立。機器評論在設計上就是暫定的，而作者提出把治理當作一個在博士里程碑上被檢視的循環。他們的命題屬於詮釋性主張，是提出來供檢驗，而非已測量的效果。
+原創研究中的倫理界線穿過的是任務，不是工具。[[guanilo-pareja-genai-doctoral-supervision-2026|Guanilo Pareja 等人（2026）]] 主張，文法協助與腦力激盪不同於未經承認的分析或綜合，因此以工具而非以功能為名的規則會失準。他們對 61 份來源的回顧認為揭露是必要但不充分：申報的使用，在候選人無法為文本背後的推理辯護時仍然不成立。機器評論在設計上就是暫定的，而作者提出把[[governance|治理]]當作一個在博士里程碑上被檢視的循環。他們的命題屬於詮釋性主張，是提出來供檢驗，而非已測量的效果。
 
-一個單組研討會顯示這類增益多容易被誇大。十三位研究生在 16 週課程中，在自我導向學習上從 80.62 升至 87.38（以所有回應計算），但只有八筆紀錄可以配對，也沒有進行無輔助的測驗（[[chen-genai-self-directed-learning-graduate-seminar-2026|Chen（2026）]]）。該論文可用的建議是程序性的：在使用工具之前先陳述目標與初步判斷，然後說明接受了什麼、拒絕了什麼，以及在不靠輔助的情況下可以做什麼。
+一個單組研討會顯示這類增益多容易被誇大。十三位研究生在 16 週課程中，在[[self-directed-learning|自我導向學習]]上從 80.62 升至 87.38（以所有回應計算），但只有八筆紀錄可以配對，也沒有進行無輔助的測驗（[[chen-genai-self-directed-learning-graduate-seminar-2026|Chen（2026）]]）。該論文可用的建議是程序性的：在使用工具之前先陳述目標與初步判斷，然後說明接受了什麼、拒絕了什麼，以及在不靠輔助的情況下可以做什麼。
 
-層級落差在多數研究省略的比較中最清楚。在一所科技大學的 381 位學生中，研究生在倫理與學術自主上領先大學部學生 d = 1.47，在 AI 使用上領先 d = 1.29，而一旦倫理與自我調節進入模型，使用頻率就不再預測能力（[[zaripova-genai-self-regulation-neuroai-competence-2026|Zaripova 等人（2026）]]）。因此，一個學程能為研究生設計的目標是判斷，而不是曝光。
+層級落差在多數研究省略的比較中最清楚。在一所科技大學的 381 位學生中，研究生在倫理與學術[[agency|自主]]上領先大學部學生 d = 1.47，在 AI 使用上領先 d = 1.29，而一旦倫理與[[self-regulated-learning|自我調節]]進入模型，使用頻率就不再預測能力（[[zaripova-genai-self-regulation-neuroai-competence-2026|Zaripova 等人（2026）]]）。因此，一個學程能為研究生設計的目標是判斷，而不是曝光。
 
 ## 專業與臨床學程
 
@@ -91,7 +97,7 @@ connected_articles: [genai-medical-education-transformation-review-2026, packard
 
 就業力文獻大多只是承諾。一篇彙整 46 份出版品的綜合，透過認知投入、[[self-efficacy]] 與[[career-development-and-readiness|職涯調適力]] 來組織從 AI 輔助學習到就業的路徑，然後發現幾乎所有被測量的東西都停在近端：投入、信心、知覺就業力。很少有研究真正測量了就業（[[kong-ai-employability-cognitive-engagement-2026]]）。
 
-素養構念的界定，比它的測量來得好。Zhi、Yang 與 Huang 訪談 14 位指導碩士與博士生的教授，導出五個向度，從認知基礎與操作技能，到[[critical-thinking|高階思考]]、後設認知反思與倫理責任。他們的 15 題量表適配 308 位研究生，但每一項指標都是單一自陳題項（[[zhi-modeling-measuring-graduate-genai-literacy-2026]]）。
+素養構念的界定，比它的測量來得好。Zhi、Yang 與 Huang 訪談 14 位指導碩士與博士生的教授，導出五個向度，從認知基礎與操作技能，到[[critical-thinking|高階思考]]、後設認知[[reflection|反思]]與倫理責任。他們的 15 題量表適配 308 位研究生，但每一項指標都是單一自陳題項（[[zhi-modeling-measuring-graduate-genai-literacy-2026]]）。
 
 兩項[[curriculum-design|課程]] 發現對指導者要緊。在 36 個美國健康 AI 學程中，80.6% 教授[[ethics|倫理]]，22.2% 在作者設定的層次上教授資料來源出處，而具名教師中有 76.1% 來自運算學科，相對於 3.3% 來自社會科學或[[humanities-education|人文]]。在中國 1,157 位研究生中，功能性 GenAI 依賴與較高的[[self-report-measures|自陳]] 研究[[creativity|創造力]] 相關（β = 0.457），遠強於存在性依賴（β = 0.147），而批判性思考承載了功能性路徑的約 85%。
 

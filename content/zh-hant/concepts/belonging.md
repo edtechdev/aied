@@ -1,12 +1,16 @@
 ---
 title: 歸屬
 created: "2026-12-09T03:55:14-05:00"
-updated: "2026-12-09T03:55:14-05:00"
+updated: "2026-12-19T13:30:44-05:00"
 translation_of: "concepts/belonging"
-source_updated: "2026-11-28T16:10:00-05:00"
+source_updated: "2026-12-15T07:57:47-05:00"
 translation_note: "此頁面為英文頁面的機器翻譯，尚未經母語者審閱。"
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: translation
+    date: "2026-12-19"
+    agent: hermes-agent
   - model: deepseek/deepseek-v4.1-flash-1017
     role: translation
     date: "2026-12-09"
@@ -70,9 +74,9 @@ connected_articles: [genai-student-belonging-mathematics-2026, xu-ses-ai-schoolw
 
 第三個是時機。[[studente-chatbot-design-international-students-2026|Studente 的訪談]]把社群形成放在最初的幾週，在學業壓力達到高峰之前。安排在學期中的歸屬介入，對準的是錯誤的月份。
 
-## 實務建議
+## 實務意涵
 
-- **為人際接觸編列預算。** 把關係性工作——回饋對話、小組關懷、叫出學生的名字——視為 AI 不該吸收的那部分課程，並在決定要自動化什麼時把這一點說出來。
+- **為人際接觸編列預算。** 把關係性工作——[[feedback|回饋]]對話、小組關懷、叫出學生的名字——視為 AI 不該吸收的那部分課程，並在決定要自動化什麼時把這一點說出來。
 - **讓學生出現在教材裡。** 個人化的題目情境與取材自學生自身生活的例子，能做到一般性讚美做不到的歸屬工作。
 - **保護小組工作的互惠性。** 如果模型加入小組，給它一個有界限的角色，並檢查學生是否仍在彼此接續建構，而不只是產出。
 - **注意第一個月。** 把心力投注在早期的社群形成，尤其是國際學生與通勤學生，而不是等到出現孤立跡象。

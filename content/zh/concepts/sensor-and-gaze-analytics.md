@@ -1,7 +1,7 @@
 ---
 title: 传感器与注视分析
 created: "2026-11-04T19:42:56-05:00"
-updated: "2026-12-09T17:00:00-05:00"
+updated: "2026-12-19T13:30:44-05:00"
 type: concept
 foundations: [ai-education, limitations-in-aied-research]
 pedagogy: [student-engagement, self-regulated-learning, embodied-learning]
@@ -13,6 +13,10 @@ level: [higher ed, k 12]
 confidence: medium
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: translation
+    date: "2026-12-19"
+    agent: hermes-agent
   - model: deepseek/deepseek-v4.1-flash-1017
     role: translation
     date: "2026-11-29"
@@ -26,7 +30,7 @@ ai_assist:
     date: "2026-11-18"
     agent: hermes-agent
 translation_of: concepts/sensor-and-gaze-analytics
-source_updated: "2026-12-04T11:30:18-05:00"
+source_updated: "2026-12-16T10:25:44-05:00"
 translation_note: "本页是英文页面的机器翻译，尚未经母语者审校。"
 connected_concepts: [student-modeling, learning-analytics, multimodal, affective-computing, student-engagement, self-regulated-learning, embodied-learning, educational-measurement, automated-assessment, assessment-validity, remote-proctoring, academic-integrity, privacy, bias-mitigation, neurodiversity, equity-in-ai-education, accessibility, machine-learning, cognitive-psychology, intelligent-tutoring]
 connected_articles: [bodonhelyi-automatic-mind-wandering-detection-benchmark-2027, nissan-nursing-empathy-computer-vision-2026, gaze-informed-ai-children, e3sense-multimodal-learner-engagement-sensing-2026, engagement-assessment-video, student-attention-estimation-fairness-2026, corbin-ai-glasses-wearable-ai-assessment-2026, eeg-familiarity-automated-assessment-2026, seeing-cognitive-representations-eeg-reconstruction, physiological-signals-exam-outcomes-ml, affective-text-wearable-student-health, tutorloop-sensor-cognitive-feedback-2026, arif-automated-online-proctoring-yolov11-2026, your-brain-on-chatgpt-cognitive-debt-essay-writing, kim-ai-embodied-learning-review-2026, bodonhelyi-mind-wandering-observability-2026]
@@ -34,24 +38,24 @@ connected_articles: [bodonhelyi-automatic-mind-wandering-detection-benchmark-202
 
 *本页是英文页面的机器翻译，尚未经母语者审校。*
 
-> **传感器与注视分析** —— 使用眼动追踪、脑电图、皮肤电活动、心率变异性以及由摄像头推导的姿态，来推断注意、参与、认知负荷与情感等学习者状态。在[[ai-education|教育中的 AI]]里，这些信号承诺提供测验与自我报告无法给出的、连续的、非言语的学习视角。它们也处在这一领域最难的推断问题的中心：传感器记录的是身体，不是心智，而每一项关于学习者思考或感受的主张，都是叠在那份记录之上的一种解释（[[kim-ai-embodied-learning-review-2026|Kim 与 Han，2026]]）。
+> **传感器与注视分析** —— 使用眼动追踪、脑电图、皮肤电活动、心率变异性以及由摄像头推导的姿态，来推断[[cognitive-psychology|注意]]、[[student-engagement|参与]]、[[cognitive-load-theory|认知负荷]]与情感等学习者状态。在[[ai-education|教育中的 AI]]里，这些信号承诺提供测验与自我报告无法给出的、连续的、非言语的学习视角。它们也处在这一领域最难的推断问题的中心：传感器记录的是身体，不是心智，而每一项关于学习者思考或感受的主张，都是叠在那份记录之上的一种解释（[[kim-ai-embodied-learning-review-2026|Kim 与 Han，2026]]）。
 
 ## 值得思考的问题
 
 - 一个网络摄像头可以显示你的眼睛在整堂课期间都停留在视频播放器内。这是否意味着你在注意？
 - 如果一个导师能实时估计你的认知负荷，它应当不问你就据此行动吗？
 - 学生的注视可能因为抽动、视觉障碍或文化规范而离开屏幕。对这名学生来说，一个“低注意”标记意味着什么？
-- 大学是否应被允许为改进课程而收集大脑与心脏数据，而真正的知情同意需要什么？
+- [[higher-ed|大学]]是否应被允许为改进课程而收集大脑与心脏数据，而真正的知情同意需要什么？
 - “75% 的参与度准确率”听起来很精确。传感器实际触及了参与的哪一层，又漏掉了哪一层？
 - 监考如今读取姿态与头部运动。检测不当行为与评判一具身体之间的界线在哪里？
 
 ## 引言
 
-传感器与注视分析描述了一类把学习者的物理测量转化为教育推断的方法。这些测量包括眼睛停留的位置与时长、头皮的脑电活动、汗腺反应、心率逐拍变化，以及头部与躯干的位置和运动。这些推断包括注意、参与、认知负荷、困惑、压力，以及在评估情境中的疑点。本页关注的正是这一测量层：关于更宏大的计划及其主张，见[[affective-computing|情感计算]]；关于导师在获得一项推断后应当如何基于它行动，见[[affective-tutoring|情感辅导]]。
+传感器与注视分析描述了一类把学习者的物理测量转化为教育推断的方法。这些测量包括眼睛停留的位置与时长、头皮的脑电活动、汗腺反应、心率逐拍变化，以及头部与躯干的位置和运动。这些推断包括注意、参与、认知负荷、困惑、压力，以及在[[assessment|评估]]情境中的疑点。本页关注的正是这一测量层：关于更宏大的计划及其主张，见[[affective-computing|情感计算]]；关于导师在获得一项推断后应当如何基于它行动，见[[affective-tutoring|情感辅导]]。
 
 其吸引力很直接。[[self-report-measures|自我报告]]是回溯性的且粗糙，测验只在少数时刻采样学习。传感器连续运行，且几乎不占用学习者的意识努力。这种组合使传感成为[[learning-analytics|学习分析]]与[[student-modeling|学生建模]]的核心，也催生了大量文献 —— 其中传感在技术上令人印象深刻，而解释却很单薄。
 
-一项把 AI 与[[embodied-learning|具身学习]]配对的、涵盖 23 项研究的[[meta-analysis-systematic-review|系统综述]]把这种失衡具体化。分析与评价占编码 AI 角色的 40.0%，识别与检测占 22.5%，而反馈与教练仅占 15.0%。传感类角色占角色标签的 62.5%，参与式角色占 35.0%（[[kim-ai-embodied-learning-review-2026|Kim 与 Han，2026]]）。这一领域更擅长观察学习者，而非改变接下来发生的事。
+一项把 AI 与[[embodied-learning|具身学习]]配对的、涵盖 23 项研究的[[meta-analysis-systematic-review|系统综述]]把这种失衡具体化。分析与评价占编码 AI 角色的 40.0%，识别与检测占 22.5%，而反馈与教练仅占 15.0%。传感类角色占角色标签的 62.5%，参与式角色占 35.0%（[[kim-ai-embodied-learning-review-2026|Kim 与 Han，2026]]）。这一领域更擅长观察[[learners|学习者]]，而非改变接下来发生的事。
 
 ## 每种信号实际测量什么
 
@@ -93,6 +97,8 @@ connected_articles: [bodonhelyi-automatic-mind-wandering-detection-benchmark-202
 
 **这种膨胀是系统性的，而不是某个实验室的失误。** 把 14 个数据集放在同一个与个体无关的协议下重新运行，把该领域报告的准确率压向机会水平。在中国 EEG 数据集上，原始的用户相关评估给出的 87.6% AUC，在测试学习者变为未见过的之后变成 59.1%，而没有任何一种模态——EEG、面部视频、眼动追踪或生理信号——明显超过机会水平（[[bodonhelyi-automatic-mind-wandering-detection-benchmark-2027|Bodonhelyi 等人，2027]]）。更简单的分类器匹配或胜过了深度模型与联邦模型，这正是信号单薄时的样子。走神是这一测试案例；协议才是论证本身，因为每一项主张传感器读取了某种心理状态的说法，都是关于泛化到模型从未见过的学习者这一主张。
 
+**走神检测器可以命中其指标却什么也没检测到。** Bodonhelyi 等人（2026）表明，当阈值在不平衡数据上调参时，少数类 F1 有一个下限：把每个片段都标注为走神会得到 F1 = 2p/(1+p)。一个广泛的网络摄像头流水线在两个参与度数据集上越过了这个下限，达到 91.2 AUROC，但在三个走神基准上没有任何配置显著超过它，而且两名对标签盲评的人类评分者处于随机水平。他们得出结论：视频可能只看见那些在行为中显现出来的注意解耦片段（[[bodonhelyi-mind-wandering-observability-2026|Bodonhelyi 等，2026]]）。
+
 神经相关物不是分数。由 EEG 重建的图像在 55 个参与者—视频观测上与测验成绩相关，R² = 0.79。正确作答的项目也比错误项目表现出更高的语义相似度。然而有一名参与者产出了高质量的重建却作答错误，因此重建质量不能被读作正确性（[[seeing-cognitive-representations-eeg-reconstruction|Su 等人，2026]]）。
 
 注意不是学习。在 TutorLoop 中，注意与学习的相关为 r = 0.017，而工作负荷呈负相关，r = -0.168（[[tutorloop-sensor-cognitive-feedback-2026|TutorLoop，2026]]）。一个最大化注意信号的系统所优化的东西，接近于噪声。
@@ -113,11 +119,20 @@ connected_articles: [bodonhelyi-automatic-mind-wandering-detection-benchmark-202
 
 **功能蔓延是常态路径。** 福祉监测变成风险标记，风险标记变成评分证据。Corbin 及其同事展示了这种漂移的评估版本：一旦物理隔离失效，检查就从作品转向身体，学生必须证明自己的眼镜是矫正性的、设备是治疗性的（[[corbin-ai-glasses-wearable-ai-assessment-2026|Corbin 等人，2026]]）。
 
-**[[equity-in-ai-education|公平性]]失败聚集在彼此不同的身体上。** 基于面部的注意估计依赖肤色、眼镜与光照。基于注视的注意惩罚回避目光接触的学习者，包括一些自闭症与[[neurodiversity|神经多样性]]学生。基于姿态的监考会标记抽动、自我刺激行为与文化性的运动规范。那项监考研究并未检验被标记的姿态是否对应不当行为，也未检验检测器是否公平地对待[[inclusive-learning|残障学生]]或注视上的文化差异（[[arif-automated-online-proctoring-yolov11-2026|Arif 等人，2026]]）。在这里，监管不是修复；它是把错误洗白成规则的一种方式。
+**[[equity-in-ai-education|公平性]]失败聚集在彼此不同的身体上。** 基于面部的注意估计依赖肤色、眼镜与光照。基于注视的注意惩罚回避目光接触的学习者，包括一些自闭症与[[neurodiversity|神经多样性]]学生。基于姿态的监考会标记抽动、自我刺激行为与文化性的运动规范。那项监考研究并未检验被标记的姿态是否对应不当行为，也未检验检测器是否公平地对待[[special-education|残障学生]]或注视上的文化差异（[[arif-automated-online-proctoring-yolov11-2026|Arif 等人，2026]]）。在这里，[[regulation|监管]]不是修复；它是把错误洗白成规则的一种方式。
 
-**公平性主张需要受试者层面的证据。** 一个针对性的性别正则项把验证 MAE 差距从 0.02 降到 0.005，随后却在留出的受试者上同时提高了差距与最差组误差（[[student-attention-estimation-fairness-2026|Fragkiadakis 等人，2026]]）。把单次划分报告为公平性的证明，是一种带有公平代价的设计失败。
+**公平性主张需要受试者层面的证据。** 一个针对性的性别正则项把验证 MAE 差距从 0.02 降到 0.005，随后却在留出的受试者上同时提高了差距与最差组误差（[[student-attention-estimation-fairness-2026|Fragkiadakis 等人，2026]]）。把单次划分报告为[[bias-mitigation|公平性]]的证明，是一种带有公平代价的设计失败。
 
 **隐私可以被设计进去。** TutorLoop 在客户端运行 WebGazer，使原始注视数据从不离开浏览器（[[tutorloop-sensor-cognitive-feedback-2026|TutorLoop，2026]]）。这一选择表明，部分成本是架构性的而非固有的。更难的问题是：这种推断是否应当存在。
+
+## 实践启示
+
+- 教师可以不再把注视、姿态或面部标记当作注意或不当行为的证据，因为该信号记录的是身体而非心智状态。
+- 评估设计者可以要求在让任何基于传感器的检测器影响成绩之前，先在模型从未见过的学习者上验证。
+- 管理员可以在学生无法拒绝而不受学业惩罚时，拒绝把生物特征传感设为课程要求，并可以防止健康监测变成通往评分证据的路径。
+- 研究者可以在发表的每一个准确率数字旁报告标签来源、留出划分，以及随机或更简单模型的基线。
+- 教师发展者可以向教学团队简报哪些信号会误分类自闭症、残障与文化上不同的学习者，使标记永远不会被读作裁决。
+- 教学设计者可以在推断允许时把原始传感器数据保留在设备上，并首先追问该推断是否应当存在。
 
 ## 常见误解
 

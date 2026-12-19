@@ -1,7 +1,7 @@
 ---
 title: "Writing and Rhetoric Studies in the Loop: A GenAI Prompt Library"
 created: "2026-09-24T05:36:18-04:00"
-updated: "2026-10-09T19:11:12-04:00"
+updated: "2026-12-19T13:30:44-05:00"
 type: resource
 summary: "一部经同行评审的开放获取合集，收录十六个经过测试的 GenAI 提示，每个提示都由写作与修辞专家撰写，使专业的学科判断保持在提示回路之内。"
 url: https://wacclearinghouse.org/books/wac-repository/wrstl/
@@ -25,6 +25,10 @@ source_updated: "2026-09-24T05:36:18-04:00"
 translation_note: "本页是英文页面的机器翻译，尚未经母语者审校。"
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: translation
+    date: "2026-12-19"
+    agent: hermes-agent
   - model: stepfun/step-5-preview:free
     role: translation
     date: "2026-10-09"

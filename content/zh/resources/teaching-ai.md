@@ -21,12 +21,16 @@ connected_resources: [pedagogical-promptbook, ai-infused-assignment-playbook]
 connected_concepts: [ai-literacy, critical-ai-literacy, writing-education, teacher-education, higher-ed, curriculum-design, pedagogical-patterns, academic-integrity, generative-ai, assessment, professional-training]
 title: "教授 AI：高等教育中的教学大纲、教学法与最佳实践"
 summary: "EdTech Books 的开放获取编著文集，收录 50 个高等教育 AI 课程章节，涵盖教学大纲、教学法、伦理与诚信政策、作业、评估、逐周大纲、最佳实践与未来计划，横跨 AI 素养、写作、教师培养与学科实践。"
-updated: "2026-12-16T20:53:22-05:00"
+updated: "2026-12-19T13:30:44-05:00"
 translation_of: "resources/teaching-ai"
 source_updated: "2026-12-16T10:58:00-05:00"
 translation_note: "本页是英文页面的机器翻译，尚未经母语者审校。"
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: translation
+    date: "2026-12-19"
+    agent: hermes-agent
   - model: deepseek/deepseek-v4.1-flash-1214
     role: translation
     date: "2026-12-16"

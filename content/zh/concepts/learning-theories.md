@@ -1,7 +1,7 @@
 ---
 title: 学习理论
 created: "2026-08-16T03:36:31-04:00"
-updated: "2026-11-29T14:05:37-05:00"
+updated: "2026-12-19T13:30:44-05:00"
 type: concept
 foundations: [learning-design]
 pedagogy: [behaviorism, learning-theories, metacognition, self-regulated-learning]
@@ -10,10 +10,14 @@ level: [higher ed]
 confidence: high
 connected_faqs: [research-gaps-aied]
 translation_of: concepts/learning-theories
-source_updated: "2026-11-24T01:20:00-05:00"
+source_updated: "2026-12-16T03:20:22-05:00"
 translation_note: "本页是英文页面的机器翻译，尚未经母语者审校。"
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: translation
+    date: "2026-12-19"
+    agent: hermes-agent
   - model: deepseek/deepseek-v4.1-flash-1017
     role: translation
     date: "2026-11-29"
@@ -32,7 +36,7 @@ connected_articles: [yan-agentivism-learning-theory-ai-2026, deceptive-overgener
 
 *本页是英文页面的机器翻译，尚未经母语者审校。*
 
-> **学习理论**——解释学习如何发生的框架家族，也是与理论相关之观念的总括概念。在[[ai-education|人工智能教育]]中，学习理论既塑造人工智能系统的设计方式（它们所体现的教学法），也塑造这个领域如何解读人工智能是否"起作用"：同一个工具，在[[constructivist|建构主义]]建构主义假设下可以是支架，在[[behaviorism|行为主义]]行为主义假设下可以是强化引擎，在认知负荷理论下可以是认知负荷隐患。
+> **学习理论**——解释学习如何发生的框架家族，也是与理论相关之观念的总括概念。在[[ai-education|人工智能教育]]中，学习理论既塑造人工智能系统的设计方式（它们所体现的教学法），也塑造这个领域如何解读人工智能是否"起作用"：同一个工具，在[[constructivist|建构主义]]建构主义假设下可以是支架，在[[behaviorism|行为主义]]行为主义假设下可以是强化引擎，在[[cognitive-load-theory|认知负荷理论]]下可以是认知负荷隐患。
 
 ## 值得思考的问题
 
@@ -41,7 +45,7 @@ connected_articles: [yan-agentivism-learning-theory-ai-2026, deceptive-overgener
 - 同一个人工智能工具，在一种理论下看起来是成功，在另一种理论下是失败——虚高的作业分数，在行为主义下被读作学习，在建构主义下却被读作未能建立持久理解。评判学生是否真的学到了，哪一种透镜更公平？
 - 因为每个人工智能辅导系统都嵌着一套理论——无论其设计者是否明言——"它起作用吗？"可能是错误的问题。考虑到一个教育人工智能可能体现的理论，更好的问题是什么？
 - 生成式人工智能正促使教育者考虑新的理论——例如把学习当作人与人工智能之间迭代的共同建构，或把人工智能当作贯穿一生的认知伙伴。人工智能的兴起真的需要新的学习理论吗，还是现有的理论仍然够用？
-- 学习增益的测量本身是"负载理论的"：建立在一种理论上的工具，可能捕捉不到另一种理论所预测的增益。两位理论立场不同的研究者，会如何看着同一份数据，对某个人工智能工具是否奏效得出相反的结论？
+- 学习增益的[[educational-measurement|测量]]本身是"负载理论的"：建立在一种理论上的工具，可能捕捉不到另一种理论所预测的增益。两位理论立场不同的研究者，会如何看着同一份数据，对某个人工智能工具是否奏效得出相反的结论？
 
 ## 引言
 
@@ -54,18 +58,18 @@ connected_articles: [yan-agentivism-learning-theory-ai-2026, deceptive-overgener
 - **经典学习理论。**[[behaviorism|行为主义]]（学习即通过强化与操练练习产生的可观察行为改变）与[[constructivist|建构主义]]（学习即主动的知识建构）是在人工智能研究中出现最频繁的两个极点。该领域频繁呈现"名义上是建构主义、实践上是行为主义"的缺口：话语倡导建构，而人工智能实现默认了操练–反馈的机制。（[[ai-vocational-education-training-review|Deutscher 等，2026]]）[[cognitive-psychology|认知主义]]是第三个经典极点——学习即内部心理表征的改变——也是对人工智能教育（AIED）标志性贡献（[[knowledge-tracing|知识追踪]]、[[cognitive-diagnosis|认知诊断]]、[[student-modeling|学习者建模与自适应教学]]、[[intelligent-tutoring|智能辅导]]）负有最大责任的理论。
 - **社会文化与发展理论。**[[sociocultural-learning|社会文化学习]]主张学习与发展经由社会参与产生，并由文化工具与更有知识的他人中介——横跨[[sociocultural-learning|最近发展区]]、[[scaffolding|脚手架]]、学徒制、实践共同体与[[distributed-cognition|分布式认知]]。在人工智能时代，[[generative-ai|生成式人工智能]]日益被框定为一个*中介代理*（mediational agent），它既中介活动，又对互动生成依情境而变的贡献。（[[generative-ai-mediational-agent-sociocultural-2026|Warschauer 等，2026]]）
 - **认知与认知架构。**[[cognitive-psychology|认知心理学 / 认知主义]]是这一家族的总括：认知负荷理论（工作记忆的限度如何塑造教学）、双过程理论（快速直觉对缓慢审慎的加工）与[[metacognition|元认知]]（监控并调节自己的学习）解释了人工智能工具所启用或绕过的*内部*机制。
-- **动机与自主性。**[[self-determination-theory|自我决定理论]]（自主、胜任、关联）、[[self-efficacy|自我效能]]（对自己能力的信心）、[[self-regulated-learning|自我调节学习]]（目标设定、监控与调整）与[[motivation|动机]]解释了学习者为何以某种方式与人工智能投入。
+- **动机与自主性。**[[self-determination-theory|自我决定理论]]（自主、胜任、关联）、[[self-efficacy|自我效能]]（对自己能力的信心）、[[self-regulated-learning|自我调节学习]]（目标设定、监控与调整）与[[motivation|动机]]解释了[[learners|学习者]]为何以某种方式与人工智能投入。
 - **学习情境与活动。**[[experiential-learning|体验式学习]]、[[active-learning|主动学习]]、[[project-based-learning|基于项目的学习（Project-Based learning）]]、[[collaborative-learning|协作学习]]、[[transfer-of-learning|学习迁移]]、[[desirable-difficulties|可取的困难]]与[[embodied-learning|具身学习]]描述了产生持久学习的那类活动与情境。
 
 一项 2026 年对 163 项生成式人工智能研究的系统综述把文献映射到五种理论传统，发现建构主义与联结主义设计占主导，行为主义的强化设计则大体局限于小学阶段的自适应平台（[[saranya-pedagogical-practices-genai-learning-theories-2026|Saranya 与 Saravanan，2026]]）。其综述者是从研究所描述的做法中推断每一项研究的理论的，因为原始研究很少点明所用理论——这本身就是关于该领域如何报告理论的一项发现。
 
-一旦智能体开始在不被要求的情况下行动，理论缺口就进一步扩大。[[raman-agentic-ai-design-logic-evidence-theory-2026|Raman 等人（2026）]]编码了 170 篇智能体式人工智能教育论文，发现 153 篇（90.0%）不涉及任何学习理论，6 篇（3.5%）指名一种理论，164 篇（96.5%）除浅层提及之外没有任何整合。核心框架几乎缺席：[[cognitive-offloading|认知负荷]]只在一篇论文中出现，而图式理论与[[sociocultural-learning|社会文化理论]]一篇都没有——尽管这三者都直接关乎一个智能体应如何安排节奏、组织结构并中介教学。该综述提出支架预期、自主性负荷与分布式自主，作为把既有框架扩展到会主动发起行动的智能体之上的构念。
+一旦智能体开始在不被要求的情况下行动，理论缺口就进一步扩大。[[raman-agentic-ai-design-logic-evidence-theory-2026|Raman 等人（2026）]]编码了 170 篇[[agentic-ai|智能体式人工智能]]教育论文，发现 153 篇（90.0%）不涉及任何学习理论，6 篇（3.5%）指名一种理论，164 篇（96.5%）除浅层提及之外没有任何整合。核心框架几乎缺席：[[cognitive-load-theory|认知负荷]]只在一篇论文中出现，而图式理论与[[sociocultural-learning|社会文化理论]]一篇都没有——尽管这三者都直接关乎一个智能体应如何安排节奏、组织结构并中介教学。该综述提出支架预期、自主性负荷与分布式自主，作为把既有框架扩展到会主动发起行动的智能体之上的构念。
 
 ## 学习理论与学习增益
 
 学习理论最终由其结果来评价，而[[learning-gains|学习增益]]正是理论遇上证据之处。每种理论对*什么算作*学习、以及如何测量它，都有不同的预测：行为主义预测在操练–反馈任务上的可观察表现增益；建构主义预测可迁移到新问题的更深理解；社会文化理论预测参与与中介式[[problem-solving|问题解决]]上的增益；而认知负荷理论预测只有教学尊重工作记忆限度时才有增益。因此，测量选择决定了评价能够确认哪一种理论的预测。在人工智能时代，人工智能辅助的表现与无辅助[[learning-gains|学习增益]]之间的显著分歧（参见[[generative-ai-reduced-study-time-math|Rismanchian 等（2026）]]、[[stromberg-generative-ai-learning-penalty-secondary-2026|Strömberg 等（2026）]]）可以通过这一透镜来读：行为主义的读法把虚高的作业分数视为成功，而聚焦持久理解的建构主义读法，把同样的证据视为学习的失败。
 
-**汇总证据是正面的，而它测量的构念比各理论更窄。** 一项对 53 项研究的 PRISMA [[meta-analysis-systematic-review|元分析]]给出 GenAI 辅助在学业成就上 g = 0.40、在[[critical-thinking|高阶思维]]上 0.72、在写作上 0.76、在动机上 0.81，其中 GenAI 反馈是最大的机制，g = 1.27（[[genai-educational-outcomes-meta-analysis|Dong（2026）]]）。这些都是纳入研究所选用的工具上的增益，因此它们了结了行为主义或认知主义意义上"它有效"的问题，却让建构主义关于持久、可迁移理解的预测仍未被检验。国家子组也出现分歧，从中国的 g = 0.71 到土耳其不显著的 g = 0.01，因此汇总估计是一个要在本地检验的平均值，而不是工具本身的属性。
+**汇总证据是正面的，而它测量的构念比各理论更窄。** 一项对 53 项研究的 PRISMA [[meta-analysis-systematic-review|元分析]]给出 GenAI 辅助在学业成就上 g = 0.40、在[[critical-thinking|高阶思维]]上 0.72、在[[writing-education|写作]]上 0.76、在动机上 0.81，其中 GenAI 反馈是最大的机制，g = 1.27（[[genai-educational-outcomes-meta-analysis|Dong（2026）]]）。这些都是纳入研究所选用的工具上的增益，因此它们了结了行为主义或认知主义意义上"它有效"的问题，却让建构主义关于持久、可迁移理解的预测仍未被检验。国家子组也出现分歧，从中国的 g = 0.71 到土耳其不显著的 g = 0.01，因此汇总估计是一个要在本地检验的平均值，而不是工具本身的属性。
 
 ## 学习理论为何对人工智能教育重要
 
@@ -79,10 +83,10 @@ connected_articles: [yan-agentivism-learning-theory-ai-2026, deceptive-overgener
 
 近期的理论工作朝几个方向扩展了经典线索，每一个都把人–人工智能关系重新置于中心，而不是把人工智能当作中性工具：
 
-- **人–人工智能共同[[regulation|教育中的人工智能监管]]。**一个发展性框架把人工智能定位为**认知伙伴**而非外部工具，它在整个一生中共同调节思维、学习与自我控制。（[[ai-cognitive-partner-co-regulation-learning|S (2026)]]）它借助执行功能、[[metacognition|元认知]]、分布式认知与社会文化发展，赋予人工智能四种角色——支架、元认知支持、外部记忆 / [[cognitive-offloading|认知外包]]系统与决策伙伴——该框架从童年中期往后最为相关。
+- **人–人工智能共同[[regulation|教育中的人工智能监管]]。**一个发展性框架把人工智能定位为**认知伙伴**而非外部工具，它在整个一生中共同调节思维、学习与自我控制。（[[ai-cognitive-partner-co-regulation-learning|S (2026)]]）它借助[[executive-function|执行功能]]、[[metacognition|元认知]]、分布式认知与社会文化发展，赋予人工智能四种角色——支架、元认知支持、外部记忆 / [[cognitive-offloading|认知外包]]系统与决策伙伴——该框架从童年中期往后最为相关。
 - **集合认知（Ensemble Cognition）。**一个[[philosophy-of-ai-in-education|哲学]]框架把思维重新概念化为从人与人工代理之间的动态互动中涌现，而非只居于个体心智之中。（[[ensemble-cognition-philosophy-ai-education|Jho 等，2026]]）它挑战"意识范式"（自主性、意识与稳定性的假设），并阐明五个特征——分布式能动性、动态中心性、认知编排、多表征整合与依情境切换——同时把人工智能的**功能能动性**与道德责任区分开来。
 - **[[self-directed-learning|自主]]成长 / A2PL。**[[self-directed-learning|自主学习]]的一个扩展，把生成式人工智能与[[learning-analytics|学习分析]]结合起来培养**自主成长**，并通过"学习者潜力模型"（Aspire to Potentials for Learners，A2PL）付诸操作。（[[self-directed-growth-generative-ai-learning-analytics|Mao，2025]]）它把学习者的抱负（人本主义）、复杂思维（建构主义）与[[self-assessment|自我评估]]（实用主义）重构成单一胜任力，把 GAI 定位为非规定性的协作支架，而非内容提供者。
-- **欺骗性过度泛化。**[[deceptive-overgeneralization-adaptive-learning-2026|An、McLaren 与 Stamper（2026）]]扩展了 ACT-R / 知识–学习–教学（Knowledge-Learning-Instruction）传统，理论化了"观察到的正确性掩盖不完全的条件性理解"发生在何时：学习者编译出一个过度泛化的产生式规则，遗漏了某条应用约束，却仍然表现正确——这种失败模式，自适应掌握系统、乃至传统教学，都可能错过，除非它们检验*何时应当克制*某个行动。
+- **欺骗性过度泛化。**[[deceptive-overgeneralization-adaptive-learning-2026|An、McLaren 与 Stamper（2026）]]扩展了 ACT-R / 知识–学习–教学（Knowledge-Learning-Instruction）传统，理论化了"观察到的正确性掩盖不完全的条件性理解"发生在何时。学习者编译出一个过度泛化的产生式规则，遗漏了某条应用约束，却仍然表现正确——这种失败模式，自适应掌握系统、乃至传统教学，都可能错过，除非它们检验*何时应当克制*某个行动。
 - **可执行的 KLI 理论。**[[rachatasumrit-example-problem-ratio-2026|Rachatasumrit、Koedinger 与 Carvalho（2025）]]把知识–学习–教学框架扎根于一个可执行的计算模型（带 ACT-R 式记忆机制的学徒学习者框架），它复现了人类数据中的一个交叉交互：纯练习有助于逐字事实记忆（通过延迟遗忘），而范例整合练习有助于可泛化技能的归纳。由于 KLI 把常量（事实）知识系于记忆过程、把变量（技能）知识系于归纳，其结果是一个被预测的内容–处理交互，而非"测试与范例建议"之间的矛盾——而该模型只在有记忆机制在场时才成功，这证明了练习与范例扮演着各不相同、互补的角色。
 - **具身性作为对人工智能范式的本体论挑战。**[[videla-embodied-ai-education-choreography|Videla、Penny 与 Ross（2026）]]论证，一道本体论的鸿沟把具身的、生成（enactive）的认知与人工智能所体现的表征性语汇分离开来，因此人工智能应当被移出认识中心的位置，而非被当作中性工具对待。
 

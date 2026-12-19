@@ -1,12 +1,16 @@
 ---
 title: 心態
 created: "2026-12-09T03:55:14-05:00"
-updated: "2026-12-09T03:55:14-05:00"
+updated: "2026-12-19T13:30:44-05:00"
 translation_of: "concepts/mindset"
-source_updated: "2026-11-28T16:10:00-05:00"
+source_updated: "2026-12-15T07:57:47-05:00"
 translation_note: "此頁面為英文頁面的機器翻譯，尚未經母語者審閱。"
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: translation
+    date: "2026-12-19"
+    agent: hermes-agent
   - model: deepseek/deepseek-v4.1-flash-1017
     role: translation
     date: "2026-12-09"
@@ -49,7 +53,7 @@ AI 改變了這個構念所描述的困難地貌。當模型能在第一次嘗�
 
 **它能緩衝一種 AI 特有的威脅。**[[ai-employment-threat-career-anxiety-2026|Chen（2026）對中國大學部學生的調查]]發現，把 AI 視為對自己未來職涯的威脅，與較低的就業力知覺相關，而對自陳成長心態較強的學生而言，這個關聯基本上消失。該研究是橫斷面、[[self-report-measures|自陳式]]的，因此它顯示的是一個模式而不是一根槓桿，但它指出了最需要支持的學生：威脅感高、就業力知覺低、成長信念較弱。
 
-**它往往沒有調節倡議者所期待的東西。**[[ai-literacy-graduate-employability-2026|一項關於 AI 素養與就業力的研究]]假設成長心態會強化從[[ai-literacy|AI 素養]]到[[career-development-and-readiness|職涯調適力]]的路徑，結果完全沒有發現調節效果。[[kestin-ai-tutoring-outperforms-active-learning-rct-2025|一項把 AI 家教與主動學習隨機對照的比較]]發現，AI 組的學生投入與動機較高，而享受感與成長心態在兩組之間沒有差異。工具可以提高學習與投入，卻不觸動那個信念。
+**它往往沒有調節倡議者所期待的東西。**[[ai-literacy-graduate-employability-2026|一項關於 AI 素養與就業力的研究]]假設成長心態會強化從[[ai-literacy|AI 素養]]到[[career-development-and-readiness|職涯調適力]]的路徑，結果完全沒有發現調節效果。[[kestin-ai-tutoring-outperforms-active-learning-rct-2025|一項把 AI 家教與主動學習隨機對照的比較]]發現，AI 組的學生[[student-engagement|投入]]與動機較高，而享受感與成長心態在兩組之間沒有差異。工具可以提高學習與投入，卻不觸動那個信念。
 
 **它以設計成分的形式出現，而不是被測量的成果。**[[levonian-safe-relevant-generative-chats-math-its-2025|一個中學數學家教系統]]在練習開始前，先由系統發起一段簡短的成長心態對話，上限為八輪。[[ada-female-coded-chatbot-gender-stereotypes-2026|一項關於女性化聊天機器人的研究]]把成長心態語言編進系統提示中，作為數種榜樣機制之一；而[[suartama-cafe-ai-pedagogy-technology-ai-literacy-2026|CAFE-AI 架構]]則把 AI 素養與成長心態並列為共同的課程目標。[[tran-preservice-genai-lesson-planning-mindset-2026|一項職前教師研究]]在一場兩小時的[[educational-development|專業發展]]課程中，把成長心態內容與[[pedagogy|教學法]]、[[ethics|倫理]]並置。
 
@@ -65,7 +69,7 @@ AI 改變了這個構念所描述的困難地貌。當模型能在第一次嘗�
 
 AI 可以服務這個目標，也可以侵蝕它。當它讓學生能用快速、低風險的方式看見另一種做法行得通，當它讓修改比從頭來過更便宜，它就在服務這個目標。當工具的能耐移除了任務的中段，讓學生只剩下對一份自己沒有參與建造的成品做「接受或拒絕」的判斷，它就在侵蝕這個目標。這條界線是可設計的：在答案之前先要求推理、要求一份修改紀錄，或者評的是過程而不是成品。
 
-## 實務指引
+## 實務意涵
 
 - **瞄準解讀，而不是鼓舞。**當學生卡住時，說明這個卡住是關於什麼的證據——關於策略、關於[[prior-knowledge|先備知識]]、關於題目的措辭——而不是關於他們的資質。
 - **讓修改成為常態且廉價。**在一門把第二次嘗試當成日常的課程裡，不論它口頭上怎麼說心態，它都在透過[[assessment|評量設計]]教導可塑性。

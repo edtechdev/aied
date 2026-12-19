@@ -1,7 +1,7 @@
 ---
 title: 管理者
 created: "2026-05-09T10:44:35-04:00"
-updated: "2026-11-18T03:05:49-05:00"
+updated: "2026-12-19T13:30:44-05:00"
 type: concept
 foundations: [ai-literacy]
 pedagogy: [scaffolding]
@@ -13,10 +13,14 @@ level: [higher ed]
 confidence: medium
 institutions: [educational-policy-ai]
 translation_of: concepts/administrator
-source_updated: "2026-11-14T08:32:58-05:00"
+source_updated: "2026-12-15T07:57:47-05:00"
 translation_note: "本页是英文页面的机器翻译，尚未经母语者审校。"
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: translation
+    date: "2026-12-19"
+    agent: hermes-agent
   - model: stepfun/step-5-preview:free
     role: translation
     date: "2026-10-09"
@@ -39,7 +43,7 @@ connected_articles: [sposato-ai-educational-leadership-taxonomy-2025, baroudi-an
 - 研究发现，高层政策雄心与日常实施之间存在反复出现的落差。你在哪里见过一项用心良苦的 AI 政策没能落实到课堂？你认为它为什么没做到？
 - 管理者必须在[[pedagogy|教学]]机会与风险、公平和资源之间取得平衡。如果只能二选一，是资助一项新的 AI 计划，还是补强数据治理与教师培训？你会选哪个，为什么？
 - 机构层面的采购决定，可以放大或限制教师和学生实际能做的事。在你的机构与某个 AI 教育技术平台签约之前，你希望先弄清哪些问题？
-- 机构会把 AI 能力转化为可接受使用框架与数据标准。面对创新的前景，你会如何权衡这些工具所收集数据涉及的隐私与公平问题？
+- 机构会把 AI 能力转化为可接受使用框架与数据标准。面对创新的前景，你会如何权衡这些工具所收集数据涉及的[[privacy|隐私]]与公平问题？
 - 管理者对 AI [[well-being|身心健康]]工具的选择，直接塑造学生的体验。在部署一个旨在"支持"而非"监控"学生的 AI 工具之前，你希望看到什么证据？
 
 ## 引言
@@ -58,7 +62,7 @@ connected_articles: [sposato-ai-educational-leadership-taxonomy-2025, baroudi-an
 
 - **身心健康与学生体验：** [[ai-campus-wellbeing-tools|AI 校园身心健康工具]]考察了机构如何部署 AI 以提供 [[student-support-and-success|学生支持]]，把管理者的选择与 [[student-experience|学生体验]] 结果联系起来。
 
-- **治理与监管：** 管理者的决定与 [[educational-policy-ai|教育人工智能政策]]、[[governance|AI 治理]] 和 [[regulation|教育中的人工智能监管]] 相互作用——机构将 AI 能力转化为可接受使用框架、评估规则和数据治理标准（见 [[genai-policies-higher-ed-computing|机构 GenAI 政策分析]]）。
+- **治理与监管：** 管理者的决定与 [[educational-policy-ai|教育人工智能政策]]、[[governance|AI 治理]] 和 [[regulation|教育中的人工智能监管]] 相互作用——机构将 AI 能力转化为可接受使用框架、[[assessment|评估]]规则和数据治理标准（见 [[genai-policies-higher-ed-computing|机构 GenAI 政策分析]]）。
 
 ## 关联
 

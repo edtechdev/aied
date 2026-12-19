@@ -19,12 +19,16 @@ connected_resources: [experience-ai, learning-design-wiki]
 connected_concepts: [ai-literacy, pedagogical-patterns, secondary-education, k-12, curriculum-design, scaffolding, metacognition, authentic-assessment, career-development-and-readiness, formative-assessment]
 title: "AI 就緒學習路徑"
 summary: "Digital Promise 的免費 K-12 計畫，把八套用於規劃學生與 AI 互動的 AI Interaction Routines，與一套協助在現有課程中融入 AI 素養和產業對齊證書的教育者工具包配在一起。"
-updated: "2026-12-16T20:53:22-05:00"
+updated: "2026-12-19T13:30:44-05:00"
 translation_of: "resources/ai-ready-learning-pathways"
 source_updated: "2026-12-16T08:25:18-05:00"
 translation_note: "此頁面為英文頁面的機器翻譯，尚未經母語者審閱。"
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: translation
+    date: "2026-12-19"
+    agent: hermes-agent
   - model: deepseek/deepseek-v4.1-flash-1214
     role: translation
     date: "2026-12-16"

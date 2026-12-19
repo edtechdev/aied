@@ -1,12 +1,16 @@
 ---
 title: 先備知識
 created: "2026-12-09T04:04:59-05:00"
-updated: "2026-12-09T04:04:59-05:00"
+updated: "2026-12-19T13:30:44-05:00"
 translation_of: "concepts/prior-knowledge"
-source_updated: "2026-11-28T16:25:00-05:00"
+source_updated: "2026-12-19T10:04:58-05:00"
 translation_note: "此頁面為英文頁面的機器翻譯，尚未經母語者審閱。"
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: translation
+    date: "2026-12-19"
+    agent: hermes-agent
   - model: deepseek/deepseek-v4.1-flash-1017
     role: translation
     date: "2026-12-09"
@@ -35,14 +39,14 @@ connected_articles: [agentic-ai-pedagogical-best-practice-2026, genai-mindtool-g
 
 ## 引言
 
-先備知識的活化是[[learning-sciences|學習科學]] 中最穩健的發現之一：學習者不是在真空中吸收新材料，而是把它對映到既有的基模上，而這個對映的品質決定了保留與[[transfer-of-learning|遷移]]。這個概念支撐了 Ausubel 的前導組織、在新教學前活化先備知識、作為活化並強化已知之事的提取練習，以及對學習者已知內容的診斷式[[assessment|評量]]。在 AI 時代，先備知識有了新的急迫性，因為[[generative-ai|生成式 AI]] 既能*支持*活化（[[prompt-engineering|提示]] 學習者回想並連結他們所知），也能完全*繞過*它（立即提供答案或預先抓取的內容，使學習者從未必須提取或整合）。
+先備知識的活化是[[learning-sciences|學習科學]] 中最穩健的發現之一：[[learners|學習者]]不是在真空中吸收新材料，而是把它對映到既有的基模上，而這個對映的品質決定了保留與[[transfer-of-learning|遷移]]。這個概念支撐了 Ausubel 的前導組織、在新教學前活化先備知識、作為活化並強化已知之事的提取練習，以及對學習者已知內容的診斷式[[assessment|評量]]。在 AI 時代，先備知識有了新的急迫性，因為[[generative-ai|生成式 AI]] 既能*支持*活化（[[prompt-engineering|提示]] 學習者回想並連結他們所知），也能完全*繞過*它（立即提供答案或預先抓取的內容，使學習者從未必須提取或整合）。
 
 ## 先備知識的角色
 
 - **它是學習最強的預測因子。** 數十年的[[research-methods-aied|研究]] 顯示，學習者已知的事物與[[learning-gains|學習成果]] 的相關，比幾乎任何其他因素都強，因為新資訊是相對於既有的心智模型編碼的。因此，能調適到每位學習者先備知識狀態的 AI 系統，在效率與[[transfer-of-learning|遷移]] 上特別有前景。
-- **強多少：一項隨機比較。** 兩個其他條件完全相同的二年級數學家教，唯一的差別在於任務選擇是否依循貝氏知識追蹤的精熟估計，結果在後測分數上沒有任何差異。先備知識對這些分數的預測力為 η²p = .63（F(1, 124) = 206.99, p < .001），而調適性順序解釋了 η²p = .00（[[adaptive-intelligent-tutoring-primary-mathematics-2026|Sibley、Berner 與 Schmalfeldt（2026）]]）。調適重排了練習的順序；學習者帶進來的東西仍然承擔了結果。
+- **強多少：一項隨機比較。** 兩個其他條件完全相同的二年級[[math-education|數學]][[intelligent-tutoring|家教]]，唯一的差別在於任務選擇是否依循貝氏知識追蹤的精熟估計，結果在後測分數上沒有任何差異。先備知識對這些分數的預測力為 η²p = .63（F(1, 124) = 206.99, p < .001），而調適性順序解釋了 η²p = .00（[[adaptive-intelligent-tutoring-primary-mathematics-2026|Sibley、Berner 與 Schmalfeldt（2026）]]）。調適重排了練習的順序；學習者帶進來的東西仍然承擔了結果。
 - **重要的是活化，不只是擁有。** 擁有先備知識並不夠——它必須被主動提取並與新材料連結。這就是為什麼「活化先備知識」是標準的[[pedagogy|教學]] 動作，也是為什麼提取練習（在添加新內容之前回想已知）能比單純重新接觸更增進學習。
-- **它並不總是預測誰去做驅動學習的工作。** 在一項為期五天、23 位國中家教參與的[[learning-by-teaching|教學中學習]] 研究中，先前測驗分數並未預測一位家教產出知識建構回應的比例，而建立知識的低先備家教，最終表現與高先備同儕在統計上相當（[[knowledge-building-tutor-learning-2026|Ameen 等人，2026]]）。
+- **它並不總是預測誰去做驅動學習的工作。** 在一項為期五天、23 位[[k-12|國中]]家教參與的[[learning-by-teaching|教學中學習]] 研究中，先前測驗分數並未預測一位家教產出知識建構回應的比例，而建立知識的低先備家教，最終表現與高先備同儕在統計上相當（[[knowledge-building-tutor-learning-2026|Ameen 等人，2026]]）。
 - **它形塑詮釋。** 學習者透過自己既有的信念來詮釋新資訊。當這些信念是錯的（[[misconceptions|迷思概念]]），先備知識就會*干擾*學習，這就是為什麼教學必須浮現並處理迷思概念，而不是假設一個中性的起點。
 - **它驅動學生建模。** 為了個人化，AI 系統必須估計學習者的先備知識狀態——這是[[knowledge-tracing|知識追蹤]]、學生建模與調適性[[scaffolding|鷹架]] 的基礎。這些估計的品質，決定了調適究竟真正有幫助，還是造成誤導。
 - **知識內容決定練習招募哪一種歷程。** 學習取決於記憶還是歸納，是由目標的先備知識結構所設定。[[rachatasumrit-example-problem-ratio-2026|Rachatasumrit、Koedinger 與 Carvalho（2025）]] 依循 KLI 框架，區分條件與反應恆定的知識元件（事實，透過記憶與提取練習習得）與條件與反應可變的知識元件（技能，透過歸納與對新輸入的類化習得）。這項區別正是[[worked-examples|範例]] 與練習的最佳配比，在事實內容與技能內容上有所不同之原因。
@@ -60,7 +64,9 @@ connected_articles: [agentic-ai-pedagogical-best-practice-2026, genai-mindtool-g
 - **先備知識是唯一調節調適性支持效果的學習者特徵。** 已掌握內容的學習者獲益更多（g = .74，95% CI [.42, 1.05]），未掌握的則為（g = .63 [.46, .80]），而兩者都受益，這符合[[adaptive-learning|調適性]] 撤除多餘協助的解釋，而不是專長反轉（[[gao-adaptive-support-collaborative-learning-meta-2026|Gao 等人，2026]]）。
 - **一個從落差出發的框架。** 一套數學的[[bridging-instructional-design-framework-math|橋接教學設計框架]] 把缺失的教學準則、而非缺失的工具，當成問題所在，並依每項數位資源預期建立的先備知識來排序。
 
-## 對設計教育中 AI 的意涵
+- **在委派之前先驗證基礎。** Soobedar de Villeneuve（2026）主張，AI 增強任務預設了課程很少驗證的先備知識，並把學生提交的作品與其理解之間的落差稱為能力落差。知識優先的排序要求在 AI 任務開始之前，先對任務所依賴的概念進行低風險檢核，形式例如簡短的口頭解釋、混合的閉卷與開卷任務，或附有註解的範例解題。這項提案是一個論證加上一個擬議的試驗，而不是已檢驗的介入（[[soobedar-de-villeneuve-knowledge-first-sequencing-2026|Soobedar de Villeneuve，2026]]）。
+
+## 對實務的意涵
 
 1. **先活化，再供應。** 設計 AI 互動時，先提示學習者提取並陳述已知，再提供新內容或答案——保住提取練習，而不是繞過它。
 2. **為學習者的先備知識狀態建模。** 把學生建模與調適建立在估計的先備知識（及其迷思概念）上，而不是假設的一致性上，使個人化真正有回應性。

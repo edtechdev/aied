@@ -2,7 +2,7 @@
 connected_resources: [clarity, pedagogical-promptbook, snorkl]
 title: 反馈
 created: "2026-08-15T19:02:13-04:00"
-updated: "2026-12-12T12:23:22-05:00"
+updated: "2026-12-19T13:30:44-05:00"
 type: concept
 assessment: [ai-feedback-quality, assessment, automated-assessment, feedback, feedback-literacy, formative-assessment, peer-assessment]
 connected_faqs: [developing-ai-tutor, ai-feedback-at-scale]
@@ -10,10 +10,14 @@ connected_podcasts: [correct-answer-trap]
 connected_videos: [ai-in-the-feedback-loop]
 confidence: high
 translation_of: concepts/feedback
-source_updated: "2026-12-10T19:20:01-05:00"
+source_updated: "2026-12-15T17:05:00-05:00"
 translation_note: "本页是英文页面的机器翻译，尚未经母语者审校。"
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: translation
+    date: "2026-12-19"
+    agent: hermes-agent
   - model: deepseek/deepseek-v4.1-flash-1017
     role: translation
     date: "2026-11-29"
@@ -40,14 +44,14 @@ connected_articles: [morris-same-feedback-different-source-2026, meyer-teacher-a
 - 学生对于反馈来自 AI 还是人类的感知，会改变他们从中学到多少。你认为为什么反馈的*来源*如此重要——这对你所在情境中的 AI 生成反馈意味着什么？
 - 即时反馈可能是个陷阱："正确答案陷阱"表明，只是照抄订正的学生学得更少。即时反馈何时有帮助，何时又会短路掉它本想支持的学习？
 - 研究甚至发现，一段精心设计的反馈序列——鼓励、提示、答案——本意是培养自主性，却尽管提升了[[student-engagement|投入度]]而实际*损害*了学习。如果学生对让他们学得更少的反馈感觉良好，我们该优化什么？
-- 反馈被描述为一个有组成部分的系统：反馈回路、提供质量、学习者的接收能力，以及评估情境。如果你想改进自己课程中的反馈，你会先修哪一部分，为什么？
+- 反馈被描述为一个有组成部分的系统：反馈回路、提供质量、学习者的接收能力，以及[[assessment|评估]]情境。如果你想改进自己课程中的反馈，你会先修哪一部分，为什么？
 
 ## 引言
 
 这是知识库中所有反馈相关概念的总括概念。反馈位于评估与学习的交汇处：没有反馈，评估只能测量表现而不能改进表现；有了有效的反馈，评估本身便成为一次学习事件。知识库将反馈视为一个具有多个侧面的**系统**——反馈自身的质量（[[ai-feedback-quality|AI 反馈质量]]）、弥合学习差距的回路、学习者使用反馈的能力（[[feedback-literacy|反馈素养]]），以及反馈所处的评估情境（[[formative-assessment|形式性评估]]、[[peer-assessment|同伴互评]]、[[automated-assessment|自动化评估]]）。
 
 - **[[yilmaz-genai-feedback-srl-online-higher-ed-2026|Yilmaz 等人]]**表明，学生对反馈*来源*（AI 与人类）的感知塑造了从[[generative-ai|生成式 AI]]反馈中的自我调节学习——这是对反馈有效性论断的一个关键限定。
-- **[[nazaretsky-feedback-source-bias-2025|Nazaretsky 等人（2025）]]**将来源与内容分离：472 名洛桑联邦理工学院（EPFL）学生先盲评自己作品上内容可比的人类反馈与 GPT-4.0 反馈，在来源披露后再评一次，多数人无法可靠区分两者（472 人中 287 人猜对）。标签揭示后，AI 版本评分下降而人类版本上升——在真实性（Genuineness）上差异显著（p < .01）——提供者可信度也清晰分离（人类 μ = 3.28，AI μ = 2.25，Cohen's d = 0.57）。由于两个版本在正确性与认知质量上可比，这一偏见附着于提供者而非文本。[[chatgpt-feedback-credibility-perceived-learning|Pérez-López 等人（2026）]]把反馈可信度一路传导到学习：在一篇 AI 辅助的文章之后，对 230 名商科学生而言，可信度预测了感知到的学习，其先行因素是感知能力与类人共情。
+- **[[nazaretsky-feedback-source-bias-2025|Nazaretsky 等人（2025）]]**将来源与内容分离：472 名洛桑联邦理工学院（EPFL）学生先盲评自己作品上内容可比的人类反馈与 GPT-4.0 反馈，在来源披露后再评一次，多数人无法可靠区分两者（472 人中 287 人猜对）。标签揭示后，AI 版本评分下降而人类版本上升——在真实性（Genuineness）上差异显著（p < .01）——提供者可信度也清晰分离（人类 μ = 3.28，AI μ = 2.25，Cohen's d = 0.57）。由于两个版本在正确性与认知质量上可比，这一偏见附着于提供者而非文本。[[chatgpt-feedback-credibility-perceived-learning|Pérez-López 等人（2026）]]把反馈可信度一路传导到学习：在一篇 AI 辅助的文章之后，对 230 名商科学生而言，可信度预测了感知到的学习，其先行因素是感知能力与类人[[empathy|共情]]。
 
 ## 反馈系统
 
@@ -65,7 +69,7 @@ connected_articles: [morris-same-feedback-different-source-2026, meyer-teacher-a
 
 反馈回路是 AI 系统评估学生作业、递送反馈、观察学生反应并据此调整后续教学的循环过程。AI 介导的反馈回路在多个时间尺度上运作：
 
-- **即时反馈：**[[automated-assessment|自动评分系统]]与[[intelligent-tutoring|AI 导师]]在[[problem-solving|问题解决]]过程中提供实时纠错。[[correct-answer-trap-ai-tutor|正确答案陷阱研究]]表明，如果学生只是照抄订正，即时反馈会使学习短路。在导师内部用 LLM 生成这种即时纠错反馈是可行但不完美的：在 Apprentice Tutor 大学代数平台的 6,926 条记录事务中，[[reddig-maclellan-personalized-feedback-llm-2026|Reddig、Arora 与 MacLellan（2025）]]发现 GPT-4 生成的提示约 66% 的时间针对学生具体错误，但约 35% 的提示过于笼统、不正确，或过早泄露答案，且基于 LLM 的自动质量检查与人类判断错位——这印证了未加审核的 AI 反馈在即时回路中存在真实的短路风险。
+- **即时反馈：**[[automated-assessment|自动评分系统]]与[[intelligent-tutoring|AI 导师]]在[[problem-solving|问题解决]]过程中提供实时纠错。[[correct-answer-trap-ai-tutor|正确答案陷阱研究]]表明，如果学生只是照抄订正，即时反馈会使学习短路。导师可以用 LLM 生成这种即时纠错反馈，但这一过程仍不完美。在 Apprentice Tutor 大学代数平台的 6,926 条记录事务中，[[reddig-maclellan-personalized-feedback-llm-2026|Reddig、Arora 与 MacLellan（2025）]]发现 GPT-4 生成的提示约 66% 的时间针对学生具体错误，但约 35% 的提示过于笼统、不正确，或过早泄露答案，且基于 LLM 的自动质量检查与人类判断错位——这印证了未加审核的 AI 反馈在即时回路中存在真实的短路风险。
 - **作业层面的反馈：**[[formative-assessment|形式性评估]]系统与[[ai-feedback-quality|AI 反馈质量研究]]考察 AI 生成的作业反馈能否改进后续作业。[[sequenced-ai-feedback-learning|序列化反馈研究]]检验反馈的顺序是否重要。
 - **课程层面的回路：**[[learning-analytics|学习分析仪表盘]]与[[edtech-platform|教育平台]]跨作业聚合反馈，以识别模式并推荐干预。
 
@@ -77,7 +81,7 @@ connected_articles: [morris-same-feedback-different-source-2026, meyer-teacher-a
 
 接收者评判的是安排，而非来源。在三所校区用七点量表测量，教职员工对"AI 反馈单独起作用"的舒适度为 2.857，学生为 3.179，两者都低于中点。先由 AI 反馈、再由教师反馈得到教职员工 4.912、学生 5.316，是两组都置于中立以上的唯一配置；题项计数为 34 名教职员工与 234 或 235 名学生。未报告差异检验，因此这一差距是描述性的（[[roe-genai-future-feedback-student-staff-perspectives-2024|Roe 等人，2024]]）。
 
-Luo 与 Eaton 的政策评论强化了同一点：50 所排名最前的大学中只有 14 所对教师用 AI 做反馈有具体指引，而学生将未披露的 AI 反馈描述为"不真诚"，使透明度与同意成为伦理实践的前提而非礼数（[[luo-eaton-ai-student-feedback-ethics-2026|Luo & Eaton（2026）]]）。
+Luo 与 Eaton 的[[educational-policy-ai|政策]]评论强化了同一点：50 所排名最前的大学中只有 14 所对教师用 AI 做反馈有具体指引，而学生将未披露的 AI 反馈描述为"不真诚"，使透明度与同意成为[[ethics|伦理]]实践的前提而非礼数（[[luo-eaton-ai-student-feedback-ethics-2026|Luo & Eaton（2026）]]）。
 
 LearnLens 把这种介导变成了一种机制：它把教师的编辑视为不满的信号而非订正，将额外的算力用于更深入的反思，而不是返回快速答案，其教师每次作业的中位时间从 10–30 分钟降到五分钟以下（[[zhao-learnlens-feedback-educators-loop|Zhao 等人（2025）]]）。
 
@@ -89,7 +93,7 @@ LearnLens 把这种介导变成了一种机制：它把教师的编辑视为不�
 
 AI 在三个有影响的方向上改变反馈，每一个都提高了其他侧面的风险：
 
-- **体量与即时性。**AI 可以即时、大规模地生成反馈，大幅增加学生收到的反馈量。[[genai-feedback-design-multisite-experiment|多站点生成式 AI 反馈研究]]与[[ai-generated-feedback-higher-ed|高等教育中的 AI 反馈]]记录了 AI 反馈在可接受性与支持性上被体验为与教师反馈相当。一项遵循 PRISMA 的[[meta-analysis-systematic-review|系统综述]]（2023–2025 年 42 项实证研究）印证了这一规模效益——LLM 能加速评分并大规模递送快速、个性化的反馈，尤其在大型或[[higher-ed|高等教育]]班级中——同时提醒这类反馈有时过于泛泛或与所给分数不一致，且在较长、[[multilingual-learning|多语言]]或细微的任务上可靠性下降（[[jukiewicz-chatgpt-teacher-assessment-feedback-2026|Jukiewicz and Wyrwa (2026)]]）。
+- **体量与即时性。**AI 可以即时、大规模地生成反馈，大幅增加学生收到的反馈量。[[genai-feedback-design-multisite-experiment|多站点生成式 AI 反馈研究]]与[[ai-generated-feedback-higher-ed|高等教育中的 AI 反馈]]记录了 AI 反馈在可接受性与支持性上被体验为与教师反馈相当。一项遵循 PRISMA 的[[meta-analysis-systematic-review|系统综述]]（2023–2025 年 42 项实证研究）印证了这一规模效益——LLM 能加速评分并大规模递送快速、个性化的反馈，尤其在大型或[[higher-ed|高等教育]]班级中。它提醒，这类反馈有时过于泛泛或与所给分数不一致，且在较长、[[multilingual-learning|多语言]]或细微的任务上可靠性下降（[[jukiewicz-chatgpt-teacher-assessment-feedback-2026|Jukiewicz and Wyrwa (2026)]]）。
 - **解释必须被检验，不能被信任。** 对基于量规的教学质量评分，模型无关的 SHAP 归因被证明比 LLM 生成的理由更忠实：删除排名最靠前的句子使预测的移动更为连贯，且 SHAP 可跨架构迁移，而 LLM 的自我解释则不能（[[shap-llm-rationales-teaching-quality-assessment|Bueno 等，2026]]）。
 - **有用性与权威是两个分开的裁决。** 13 名被告知 ChatGPT 已为自己的写作打过分的[[undergraduate-education|本科生]]觉得反馈清晰有用，却几乎都把这一判断与接受系统作为评分者分开——一种双裁决的信任分裂，使透明度成为一项教学干预（[[student-perspectives-ai-writing-grading-2026|AlGhamdi，2026]]）。
 - **对机器草稿做量规批评造就了评判者。** 在一次二年级心理学评估中，学生先对照评分[[rubrics|量规]]给一份由 ChatGPT 起草的媒体稿打分，然后再修改它：94% 的人把其对目标与方法的覆盖评为及格档或更低，而 92% 认为其文风通过，且越早投入量规，剧本修改越好（d = 0.36）（[[richmond-nicholls-genai-psych-feedback-ai-literacies|Richmond 与 Nicholls，2025]]）。
@@ -104,13 +108,13 @@ AI 在三个有影响的方向上改变反馈，每一个都提高了其他侧�
 
 - **是信任与关怀而非准确性制约接收。**17 名 EFL 学生给 AI 写作助手很高的专业评价，却因其数据处理而怀疑其可信度，并将其善意评为最低，只授权它处理宽泛的语言问题；还有人认为其建议数量多到难以应付（[[bounded-reliance-ai-writing-feedback-2026|Serpil & Mor，2026]]）。
 
-- **任务层面的适配性：按认识状态给反馈分类。**[[tripartite-feedback-framework-ai-assessment-2026|Venetsanos（2026）]]认为，该领域依赖的框架——Hattie 与 Timperley 的层次、Boud 与 Molloy 的设计原则——解释的是反馈在学习中的*作用位置*，而非一项给定的反馈任务是否涉及规则核查、事实核验或解释性判断，而恰恰是后一种区分决定了自动化是否站得住脚。提出的三分法是：低层的结构与呈现反馈（格式、引用、语法、句子层面的清晰度——对照明确标准的规则判断，可安全自动化）、中层的事实与程序核验（一次计算是否正确使用了规定方法、一个陈述的事实是否与权威来源相符——与既有知识比较，而非对推理的判断）、高层的[[critical-thinking|批判性评估]]与综合，其判断是解释性的、必须保留给人。这些层次是维度而非阶梯：一次计算可以呈现正确、算术错误、同时方法上不恰当，并同时引来核验、过程反馈与自我调节反馈。该框架最尖锐的边界案例是清晰度：句子层面的清晰度属于表层，但*论证性*的不清晰往往意味着概念把握不完整，因此被标记的实例应升级为人工审阅，而非当作文字来订正——修改文字会放过真正的问题。
+- **任务层面的适配性：按认识状态给反馈分类。**[[tripartite-feedback-framework-ai-assessment-2026|Venetsanos（2026）]]认为，该领域依赖的框架——Hattie 与 Timperley 的层次、Boud 与 Molloy 的设计原则——解释的是反馈在学习中的*作用位置*，而非一项给定的反馈任务是否涉及规则核查、事实核验或解释性判断，而恰恰是后一种区分决定了自动化是否站得住脚。提出的三分法是：低层的结构与呈现反馈（格式、引用、语法、句子层面的清晰度——对照明确标准的规则判断，可安全自动化）。第二层是中层的事实与程序核验（一次计算是否正确使用了规定方法、一个陈述的事实是否与权威来源相符——与既有知识比较，而非对推理的判断）。第三层是高层的[[critical-thinking|批判性评估]]与综合，其判断是解释性的、必须保留给人。这些层次是维度而非阶梯：一次计算可以呈现正确、算术错误、同时方法上不恰当，并同时引来核验、过程反馈与自我调节反馈。该框架最尖锐的边界案例是清晰度：句子层面的清晰度属于表层，但*论证性*的不清晰往往意味着概念把握不完整，因此被标记的实例应升级为人工审阅，而非当作文字来订正——修改文字会放过真正的问题。
 
 - **角色感知的反馈。**[[yasar-llms-iterative-pedagogical-design-2026|Yaşar 等人（2026）]]表明，[[prompt-engineering|提示]]同一个 LLM 以不同角色——教师、同伴审稿人、基金评审人——评估同一件学生作品，会产生性质上截然不同的反馈：教师式的鼓励且面向过程，同伴式的支持且对话式，基金评审人式的正式且面向结果。这些差异是认识上的，而非仅是风格上的，凸显了设计实践的不同侧面——证明角色感知的提示可以生成对角色敏感的评估性反馈，而非单一的泛泛回应。
 
-- **分工依阶段而异。**在一项随机的设计思维实验中，生成式 AI 反馈在"共情"阶段带来更大的收益，因为学生看重及时性与[[privacy|隐私]]；而教师在"原型"阶段带来的收益更大，因为情境锚定更重要（[[fei-hybrid-intelligence-feedback-design-thinking-2026|Fei，2026]]）。
+- **分工依阶段而异。**在一项随机的[[design-thinking|设计思维]]实验中，生成式 AI 反馈在"共情"阶段带来更大的收益，因为学生看重及时性与[[privacy|隐私]]；而教师在"原型"阶段带来的收益更大，因为情境锚定更重要（[[fei-hybrid-intelligence-feedback-design-thinking-2026|Fei，2026]]）。
 
-- **教师的反馈可以用实证方法归为十类。**[[lee-feedback-taxonomy-math-data-mining-2025|Lee 等人（2025）]]由六名专家编码者对 100 条教师就中学数学开放性回答撰写的反馈信息进行编码。
+- **教师的反馈可以用实证方法归为十类。**[[lee-feedback-taxonomy-math-data-mining-2025|Lee 等人（2025）]]由六名专家编码者对 100 条教师就[[secondary-education|中学]]数学开放性回答撰写的反馈信息进行编码。
 对 108 个非空变量做 Promax 旋转的 12 因子最小秩因子分析，并用轮廓系数选取 K 均值聚类，得到 10 个类型——直接订正、针对性肯定、提示、非言语肯定、反问、展示过程、泛泛评论、直接批评、示例演示与非特定性积极评价。
 在最大的几个类簇中，出现次数分别为 26、16、4、2 与 1。
 
@@ -137,7 +141,7 @@ AI 在三个有影响的方向上改变反馈，每一个都提高了其他侧�
 
 - **形成性反馈**是反馈促学习（feedback-for-learning）的经典场所——[[formative-assessment|形成性评估]]通过学习仍在进行时抵达的反馈，滋养[[self-regulated-learning|自我调节学习]]（[[automated-formative-assessments-a-level-sciences|自动化形成性评估]]、[[ai-feedback-enactment-workflow-2026|反馈落实]]）。
 - **总结性反馈**是附于[[summative-assessment|总结性评估]]的反馈——单元末测试、[[oral-assessment|口试]]以及监考/闭卷考试。在 AI 时代，总结性情境是 AI 抵抗性最重要的地方（见[[summative-assessment|终结性评价]]）：对监考口试或闭卷评估的反馈检验的是真实学习，而对 AI 辅助作业的反馈可能被夸大。[[fenton-oral-exams-ai-authentic-assessment-2025|口头评估]]把反馈时刻重新框定为一场现场互动的对话——反馈变得即时、对话化，并与评估本身不可分离，这正是它们抵抗 AI 替代的原因。
-- **同伴反馈**增添了一个社会层——[[peer-assessment|同伴反馈]]培养反馈素养，并日益被 AI 增强（[[becerra-aicofe-feedback-2026|AI 同伴反馈]]、[[irwin-muller-efl-peer-feedback-literacy|EFL 同伴反馈中的生成式 AI]]）。然而同伴反馈的好坏取决于它的实际递送：在一项为期一学期的田野实验中，被分配同伴反馈的学生中不到三分之二完全没有收到任何文字反馈，而所递送的多半是非针对性的赞扬——因此当个别的 GPT-4 反馈取代不可靠的同伴时，学生维持了最高的参与度并取得了最大的内容[[learning-gains|学习收益]]（[[gpt4-feedback-student-activation-2026|Geschwind 等人，2026]]），这证明 AI 的优势是*可靠性*优势，而非固有的优越性。
+- **同伴反馈**增添了一个社会层——[[peer-assessment|同伴反馈]]培养反馈素养，并日益被 AI 增强（[[becerra-aicofe-feedback-2026|AI 同伴反馈]]、[[irwin-muller-efl-peer-feedback-literacy|EFL 同伴反馈中的生成式 AI]]）。然而同伴反馈的好坏取决于它的实际递送。在一项为期一学期的田野实验中，被分配同伴反馈的学生中不到三分之二完全没有收到任何文字反馈，而所递送的多半是非针对性的赞扬——因此当个别的 GPT-4 反馈取代不可靠的同伴时，学生维持了最高的参与度并取得了最大的内容[[learning-gains|学习收益]]（[[gpt4-feedback-student-activation-2026|Geschwind 等人，2026]]），这证明 AI 的优势是*可靠性*优势，而非固有的优越性。
 - **提示支架把生成式 AI 变成反馈的促进者。**[[chang-genai-peer-feedback-collaborative-argumentation-2026|Chang 等人（2026）]]发现，获得结构化提示（情境、目标、角色）来做同伴反馈的学生产出了更多解释与建议，且只有该组在反驳数据与回应对立观点上表现出色。
 - **自动化反馈**规模化地递送——从作文评分到简答评分的[[automated-assessment|自动评分与反馈]]。[[yin-arthur-ai-teaching-assistant-engineering-econ-2026|Arthur（Yin 等人 2026）]]将其扩展到非结构化的[[quantitative-research|定量]]问题：一个逐题的[[machine-learning|XGBoost]]诊断主干，从学生提交的数值答案推断带评分标签的错误，在工程经济计算题上把它们变成自然语言反馈，而一套基于对话的方案只在置信度低时索取中间答案——在反馈准确性与学生的作答负担之间取得平衡。
 
@@ -163,7 +167,7 @@ AI 在三个有影响的方向上改变反馈，每一个都提高了其他侧�
 
 学生关于来源的信念会改变他们拿同样的文字做什么。在一项三条件实验中，148 名成年人收到由同一个模型就其自己的 p5.js 代码撰写的反馈，标注为 AI 生成或已由助教审阅，递送时间固定为 60 秒。那些相信自己作业被人读过的参与者留在任务上的时间更长（948 秒对 741 秒，d = 0.61），教程窗口保持聚焦的时间也更长（850 秒对 662 秒，d = 0.56），而有用性评分没有变化，代码质量也没有提升。被标注为人类的那一组中近半数并不相信该标签，这些参与者写出的程序比公开标注为 AI 的那一组更短、更简单。来源可信度是接收的一部分，而且很脆弱：被错误归属的来源可能使投入度低于如实披露（[[morris-same-feedback-different-source-2026|Morris 与 Maes，2026]]）。
 
-一个双层模型展示了这种配对如何围绕机器组织，而又不把判断委托给它。在[[ai-agents-joyful-assessment-third-space-2026|El Khoury 与 Ma 的示例]]中，一个[[agentic-ai|智能体]]对每份成绩单生成一份基于评分量规的草稿证据报告，每个评分都附有引文摘录，然后教师审阅该报告、主持汇报，并决定证据对这名学生意味着什么——作者把这一分工总结为：AI 组织证据，教师解释证据。他们关于接收的主张是评价性的：发生在学生与同伴、教师所处的社会等级之外的反馈与迭代更容易尝试，而按学生自己的节奏排练，正是他们认为把偶然的信心变成据反馈投入的稳定习惯的东西。
+一个双层模型展示了这种配对如何围绕机器组织，而又不把判断委托给它。在[[ai-agents-joyful-assessment-third-space-2026|El Khoury 与 Ma 的示例]]中，一个[[agentic-ai|智能体]]对每份成绩单生成一份基于评分量规的草稿证据报告，每个评分都附有引文摘录，然后教师审阅该报告、主持汇报，并决定证据对这名学生意味着什么。作者把这一分工总结为：AI 组织证据，教师解释证据。他们关于接收的主张是评价性的：发生在学生与同伴、教师所处的社会等级之外的反馈与迭代更容易尝试，而按学生自己的节奏排练，正是他们认为把偶然的信心变成据反馈投入的稳定习惯的东西。
 
 **接收能力制约 AI 反馈能带来什么。**在 486 名 EFL 学生中，AI 反馈使用与自主性之间的关联，在建模的 AI 素养均值以上一个标准差处为 0.48，在其以下为 0.23，并延伸出一条通往深度认知投入的 0.10 序列间接路径（[[he-ai-feedback-deep-engagement-efl-2026|He 等人（2026）]]）。
 
@@ -188,6 +192,20 @@ AI 在三个有影响的方向上改变反馈，每一个都提高了其他侧�
 二语（L2）综合为这一层级提供了一个实证锚点。在 48 项受控研究中，作为反馈与评估提供者部署的生成式 AI 产生了最大的效应（g = 1.15，剔除离群值后降至 g = 0.83），超过其作为互动伙伴（g = 0.81）或教学整合者（g = 0.28）的用法（[[zhang-genai-l2-learning-meta-analysis-2026|Zhang 等人，2026]]）。
 
 **接收反馈是情绪劳动，而且这种劳动随来源而变。**在对 29 名新加坡中学生的访谈中，他们处理假设的教师反馈、同伴反馈与 AI 反馈，从收到一条评语到使用它之间出现了六种调节策略：情境修正、注意部署、认知改变、反应调节、能力修正与寻求社会支持（[[rasooli-emotional-regulation-feedback-teachers-peers-ai-2026|Rasooli 等人，2026]]）。哪一种出现取决于学习者、反馈、关系、任务、教师与文化情境，且并不一致：任务价值决定 AI 反馈是否被阅读，而对和谐的顾虑几乎只出现在学生如何控制其可见反应上。把接收者当作理性的信息应用者的反馈设计，跳过了情绪先被处理的那一步。
+
+## 实践指引
+
+教师可以告诉学生哪些评语来自 AI，并在序列中靠后保留教师回应，因为来源标签与来源安排都塑造学生的回应方式。
+
+评估设计者可以把自动化评语限定在基于规则的呈现性与事实核验任务上，把论证性不清晰与解释性判断上交给人类评审。
+
+教师可以要求学生在看到反馈之前记录一个预测，因为与先前估计相连的真实性反馈能改善校准与行为。
+
+教师发展者可以在课程中发展反馈素养与校准活动，而不是假定更清晰的评语就会被使用，因为学习者在是否据反馈行动上存在差异。
+
+管理者可以要求披露 AI 反馈并在这些评语到达学生之前设置教师中介步骤，因为隐藏的机器反馈损害信任。
+
+教学设计者可以把自动化写作反馈嵌入结构化的起草与修订循环中，而不是把它作为独立辅助提供。
 
 ## 常见误解
 

@@ -1,7 +1,7 @@
 ---
 title: 减少 AI 滥用
 created: "2026-08-12T19:13:02-04:00"
-updated: "2026-12-09T17:00:00-05:00"
+updated: "2026-12-19T13:30:44-05:00"
 connected_faqs: [reduce-ai-cheating, should-we-use-ai-detectors, designing-ai-into-learning, addressing-common-misconceptions-ai-education, course-ai-policy, reducing-over-reliance]
 type: concept
 foundations: [ai-literacy]
@@ -10,10 +10,14 @@ technology: [generative-ai, prompt-engineering]
 assessment: [assessment, academic-integrity]
 confidence: high
 translation_of: concepts/reducing-ai-misuse
-source_updated: "2026-12-04T10:35:49-05:00"
+source_updated: "2026-12-15T17:05:00-05:00"
 translation_note: "本页是英文页面的机器翻译，尚未经母语者审校。"
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: translation
+    date: "2026-12-19"
+    agent: hermes-agent
   - model: meituan/longcat-2.5:free
     role: translation
     date: "2026-11-23"
@@ -34,7 +38,7 @@ connected_podcasts: [design-dont-detect]
 
 *本页是英文页面的机器翻译，尚未经母语者审校。*
 
-> **减少 AI 滥用（reducing AI misuse）**——一系列设计、[[pedagogy|教学法]]与[[educational-policy-ai|政策]]杠杆，它们防止学生用[[generative-ai|生成式 AI]]替代自己的[[cognitive-offloading|认知工作]]，转而把他们引向[[ethics|合乎伦理的]]、富有成效的使用。有效的方法按影响力而非流行度排序，而最强证据支持**结构性杠杆**——工具[[guardrails|护栏]]与评估重构——它们改变环境，使滥用在学生动机如何的情况下都更难发生，胜过依赖建立持久能力与[[framing-ai-use-for-students|学生认同]]的**教育性杠杆**。
+> **减少 AI 滥用（reducing AI misuse）**——一系列设计、[[pedagogy|教学法]]与[[educational-policy-ai|政策]]杠杆，它们防止学生用[[generative-ai|生成式 AI]]替代自己的[[cognitive-offloading|认知工作]]，转而把他们引向[[ethics|合乎伦理的]]、富有成效的使用。有效的方法按影响力而非流行度排序，而最强证据支持**结构性杠杆**——工具[[guardrails|护栏]]与[[assessment|评估]]重构——它们改变环境，使滥用在学生动机如何的情况下都更难发生，胜过依赖建立持久能力与[[framing-ai-use-for-students|学生认同]]的**教育性杠杆**。
 
 ## 值得思考的问题
 
@@ -49,11 +53,11 @@ connected_podcasts: [design-dont-detect]
 
 这一概念建立在"AI 滥用会主动损害持久学习"的证据之上——即[[ai-misuse-learning-harm|表现—学习差距]]所记录的——即便它在即时提升表现。干预因此瞄准这一损害的机制：抄答案、[[cognitive-offloading|认知卸载]]、动机侵蚀与学习替代。这些干预并不互斥；一种稳健的做法把结构性底线与教育性的能力建设结合起来。
 
-滥用得以形成的机制，现在有了一条被测量过的链条。[[guo-overreliance-genai-feedback-2026|Guo 与 Dong（2026）]]调查了 600 名[[undergraduate-education|本科生]]，发现感知认知负荷在低监控组预测认知卸载 β = 0.844，在高监控组为 β = 0.840。卸载随后分别以 β = 0.396 与 β = 0.506 预测对 AI 反馈的过度依赖，间接效应为 0.335 [0.069, 0.611] 与 0.426 [0.149, 0.648]。负荷也直接预测过度依赖（β = 0.560 与 0.419），因此卸载是一个部分中介，而结构性杠杆可以攻击的前因是负荷本身。
+滥用得以形成的机制，现在有了一条被测量过的链条。[[guo-overreliance-genai-feedback-2026|Guo 与 Dong（2026）]]调查了 600 名[[undergraduate-education|本科生]]，发现感知[[cognitive-load-theory|认知负荷]]在低监控组预测认知卸载 β = 0.844，在高监控组为 β = 0.840。卸载随后分别以 β = 0.396 与 β = 0.506 预测对 AI 反馈的过度依赖，间接效应为 0.335 [0.069, 0.611] 与 0.426 [0.149, 0.648]。负荷也直接预测过度依赖（β = 0.560 与 0.419），因此卸载是一个部分中介，而结构性杠杆可以攻击的前因是负荷本身。
 
 ## 为什么结构性杠杆最重要
 
-干预可按**因果证据 × 结构性覆盖面 × 可扩展性 ×[[sustainability|可持续性]]**排序。在此基础上，两项*结构性*杠杆排名最高，因为它们无论学生是否选择正确行为都起作用——它们约束环境，而不依赖内部动机。*教育性*杠杆必不可少，但只在学生认同时才有效，因此尽管概念上前途可期，仍被归为第二层级。[[coates-governing-academic-integrity-indicators-2025|Coates、Croucher 与 Calderon（2025）]]把结构性论证又推高一层，把治理而非学生行为视为约束条件，并提出一个 130 项的诚信指标框架，让学术治理者得以看到：评估是否真实、学生是否为评价他们的教师所个别地了解、诚信是否出现在入学教育与入学指导中。他们的改革瞄准治理架构、人员以及[[ai-technologies|技术与资源]]，并提议从网络安全领域借来[[guardrails|红队测试]]，在学生发现之前暴露评估的脆弱之处——这提醒我们，结构性底线由机构维护，而机构需要维护它所需的信息与意愿。
+干预可按**因果证据 × 结构性覆盖面 × 可扩展性 ×[[sustainability|可持续性]]**排序。在此基础上，两项*结构性*杠杆排名最高，因为它们无论学生是否选择正确行为都起作用——它们约束环境，而不依赖内部动机。*教育性*杠杆必不可少，但只在学生认同时才有效，因此尽管概念上前途可期，仍被归为第二层级。[[coates-governing-academic-integrity-indicators-2025|Coates、Croucher 与 Calderon（2025）]]把结构性论证又推高一层：治理而非学生行为，才是约束条件。他们接着提出一个 130 项的[[academic-integrity|诚信]]指标框架，让学术治理者得以看到：评估是否真实、学生是否为评价他们的教师所个别地了解、诚信是否出现在入学教育与入学指导中。他们的改革瞄准治理架构、人员以及[[ai-technologies|技术与资源]]，并提议从网络安全领域借来[[guardrails|红队测试]]，在学生发现之前暴露评估的脆弱之处——这提醒我们，结构性底线由机构维护，而机构需要维护它所需的信息与意愿。
 负责任使用的文献本身就很少检验这一排序所假定的链条。在取自 31 项研究的 122 条方法记录中，有 51 条既被实施又被评估，且多以[[self-report-measures|自我报告]]的方式评估，而只有四项研究界定了一条边界、围绕它设计了一项干预，并检验了学生的决定是否与之相符（[[tie-responsible-genai-use-academic-writing-review-2026|Tie、Gil Ortega 与 Zhao（2026）]]）。
 
 ## 第一层级——已被直接证明能减少学习损害
@@ -62,7 +66,7 @@ connected_podcasts: [design-dont-detect]
 
 **保留答案只在课堂内起保护作用，却没有建立技能。**[[tuo-armada-multi-agent-debate-overreliance-2026|Tuo 等（2026）]]在一场[[agentic-ai|多智能体]]辩论中扣留了聚合立场，把转向错误 AI 立场的比例由 42% 至 60.5% 降至 5.7% 至 8.2%，但在会话内没有发现学习效应（β = 0.03，p = 0.18）：护栏在位时保持了效果，却未改变无协助时的判断。
 
-**评估重构（抗 AI 的、无协助的测量）。** 因为滥用的损害依评估而定——它在有监考的、闭卷的、无协助的测量上显现，却在普通评分课程作业上抬高分数——改变"什么算作成就"既能阻止滥用，也能使它显形。具体做法包括：无协助的随堂考试与口头答辩、要求过程性成果（草稿、反思、带批注的推理）、奖励推理而非表层流畅、划定无 AI 区。[[ivory-psychology-assessment-integrity-2026|Ivory 等（2026）]]给过程性成果要求提供了一件具体工具：强制的版本历史与可复现的分析文档，于是一份可疑的提交物可以作为该作品如何展开的时间线来检查，而学生要生成的虚构材料的数量将远超外包所节省的。大规模现场证据强化了这一点：[[stromberg-generative-ai-learning-penalty-secondary-2026|Strömberg、Lei 与 Wu（2026）]]发现作业外包使作业分数提高 18%，却使闭卷考试分数*降低* 20%——这正是无协助、有监考的测量所要揭示的信号，而该研究建议给闭卷的现场评估更高的权重。[[leaton-gray-ai-digital-cheating-ethical-pedagogies-2025|Leaton Gray、Edsall 与 Parapadakis（2025）]]给同一逻辑给出了最明确的情境犯罪预防表述，论证失败属于那些模型能令人信服地回答的评估，而非属于学生，并报告了一个案例：25 项预防技术应用于一门澳大利亚商业顶点课程——追踪学生互动、对过于专业的作品作红旗检测、随机重编小组、每周随堂监考测试、对学生已发布的课程材料发出下架通知——据称一年内把违纪案例从 183 起降到 27 起。他们的处方是动机性的而非调查性的：提高评估的被感知目的、建立[[self-efficacy|自我效能]]、提高作弊的被感知社会成本，同时作者警告只处理三者中的一两项将会失败，并以五项学科特定的重构作支撑——把限时解题考试变成开卷的[[problem-solving|问题解决]]加一份对自身过程的书面反思，把总结性论文变成[[collaborative-learning|协作式]]档案研究项目，把[[eportfolio|档案袋]]变成迭代的、经同伴评阅的设计过程。
+**评估重构（抗 AI 的、无协助的测量）。** 因为滥用的损害依评估而定——它在有监考的、闭卷的、无协助的测量上显现，却在普通评分课程作业上抬高分数——改变"什么算作成就"既能阻止滥用，也能使它显形。具体做法包括：无协助的随堂考试与口头答辩、要求过程性成果（草稿、反思、带批注的推理）、奖励推理而非表层流畅、划定无 AI 区。[[ivory-psychology-assessment-integrity-2026|Ivory 等（2026）]]给过程性成果要求提供了一件具体工具：强制的版本历史与可复现的分析文档，于是一份可疑的提交物可以作为该作品如何展开的时间线来检查，而学生要生成的虚构材料的数量将远超外包所节省的。大规模现场证据强化了这一点：[[stromberg-generative-ai-learning-penalty-secondary-2026|Strömberg、Lei 与 Wu（2026）]]发现作业外包使作业分数提高 18%，却使闭卷考试分数*降低* 20%——这正是无协助、有监考的测量所要揭示的信号，而该研究建议给闭卷的现场评估更高的权重。[[leaton-gray-ai-digital-cheating-ethical-pedagogies-2025|Leaton Gray、Edsall 与 Parapadakis（2025）]]给同一逻辑给出了最明确的情境犯罪预防表述，论证失败属于那些模型能令人信服地回答的评估，而非属于学生。他们报告了一个案例：25 项预防技术应用于一门澳大利亚商业顶点课程——追踪学生互动、对过于专业的作品作红旗检测、随机重编小组、每周随堂监考测试、对学生已发布的课程材料发出下架通知——据称一年内把违纪案例从 183 起降到 27 起。他们的处方是动机性的而非调查性的：提高评估的被感知目的、建立[[self-efficacy|自我效能]]、提高作弊的被感知社会成本。作者警告只处理三者中的一两项将会失败，并以五项学科特定的重构作支撑——把限时解题考试变成开卷的[[problem-solving|问题解决]]加一份对自身过程的书面反思，把总结性论文变成[[collaborative-learning|协作式]]档案研究项目，把[[eportfolio|档案袋]]变成迭代的、经同伴评阅的设计过程。
 
 结构性杠杆有一只执法的手臂，而其证据基础比它的覆盖面所暗示的要弱。[[munoz-misconduct-allegation-evidence-2026|Munoz 等（2026）]]编码了 1,162 起生成式 AI 违纪案例，发现在指控时点最常被引用的证据——[[ai-detection|检测器]]输出、相似度报告、AI 典型的内容模式——证明力最弱，而供认、被观察到的考试行为与经独立核实的虚构参考文献最强；由于机构程序未设定最低证据门槛，证据质量与案例结果之间没有可靠关系，而那些证据薄弱的案例中的学生主要只能诉诸申诉。[[wright-transcription-not-generation-2026|Wright（2026）]]展示了同一不精确性的第二种代价：围绕"生成式 AI"而非围绕功能写成的禁令，会把只是转换学生已经写就的作品之格式的工具一并捕获，于是纯转录式的使用也可能被当作违纪惩处——这是一种过度涵盖，对残障学生和面临[[equity-in-ai-education|公平]]风险的[[learners|学习者]]打击最重，且对[[assessment-validity|效度]]毫无帮助。[[harerimana-remote-proctoring-nursing-scoping-2026|Harerimana、Mtshali 与 Mchunu（2026）]]补充说，[[remote-proctoring|远程监考]]这一采用最广的诚信控制，其威慑论证建立在学生自称的感受上，而非建立在违纪减少之上，并带来[[anxiety-and-stress|焦虑]]、注意力损失和与基础设施相关的排斥，而低误用率并未被证明能回应这些问题。[[li-genai-assessment-language-equity-2026|Li（2026）]]补充了规则设计的维度：因为同一个界面既执行被许可的语言编辑、又执行被禁止的实质性起草，不加区分的生成式 AI 规则给把英语作为附加语言的学生施加了偏向特定群体的合规负担，因此更站得住的预防是基于目的的支持—替代区分、分阶段提交与短小的、与构念对齐的口头核实、以批评为基础的问题，去做检测所做不到的工作。预防还必须覆盖评分者本身：[[humble-prompt-injection-ai-grading-red-team-2026|Humble（2026）]]的红队评估发现，嵌入提交文件中的五种间接提示注入策略有两种能把一篇不及格的文章未被察觉地提升为及格，报告成功率分别为 100% 和 94%，因此在 AI 工具为学生作业打分的地方，[[human-in-the-loop-ai|人工审查]]、指令与所提交内容之间更清晰的分离以及韧性测试，属于结构性底线，而不属于可选的层级。
 

@@ -1,7 +1,7 @@
 ---
 title: 学习收益
 created: "2026-08-09T16:52:03-04:00"
-updated: "2026-12-13T23:32:03-05:00"
+updated: "2026-12-19T13:30:44-05:00"
 type: concept
 assessment: [assessment]
 audience: [learners]
@@ -13,10 +13,14 @@ connected_videos: [ai-performance-gap]
 confidence: high
 methods: [ai-ed-evaluation]
 translation_of: concepts/learning-gains
-source_updated: "2026-12-13T11:45:00-05:00"
+source_updated: "2026-12-15T07:57:47-05:00"
 translation_note: "本页是英文页面的机器翻译，尚未经母语者审校。"
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: translation
+    date: "2026-12-19"
+    agent: hermes-agent
   - model: deepseek/deepseek-v4.1-flash-1017
     role: translation
     date: "2026-11-29"
@@ -62,19 +66,19 @@ connected_articles: [absent-cognitive-baseline-2026, ai-assisted-collaborative-l
 - **[[lak2026-hint-button-unproductive-use|提示按钮研究]]**表明提示滥用与学习收益之间的负向关联——提示越多，学习越少。
 - **[[instructional-guidance-genai-learning|教学指导]]研究证明，学习收益取决于 AI 如何被使用，而非仅仅是它是否可用。
 - **[[burneo-can-edtech-close-learning-gaps-2026|世界银行元分析]]**合并 14 项 RCT 的 191 个效应量，估计自适应与 AI 赋能的教育科技平均把学习提高约 0.125 个标准差——高于教育 RCT 的中位数——同时发现生成式 AI 相对早期自适应工具没有优势。
-- **收益是内容—处理交互，而非常数。**[[rachatasumrit-example-problem-ratio-2026|Rachatasumrit 等人（2025）]]表明，最优的例题—问题比取决于知识内容：纯粹的[[retrieval-spacing-interleaving|提取练习]]对逐字事实产生更高收益，而例题整合练习（例题与问题交替）对可泛化技能产生更高收益——这直接证明"多练"并不总是更好，收益取决于训练安排与被学知识成分的匹配。
+- **收益是内容—处理交互，而非常数。**[[rachatasumrit-example-problem-ratio-2026|Rachatasumrit 等人（2025）]]表明，最优的例题—问题比取决于知识内容。纯粹的[[retrieval-spacing-interleaving|提取练习]]对逐字事实产生更高收益，而例题整合练习（[[worked-examples|例题]]与问题交替）对可泛化技能产生更高收益——这直接证明"多练"并不总是更好，收益取决于训练安排与被学知识成分的匹配。
 
 ## AI 时代的测量问题
 
 学习收益研究的一个中心主题是，**生成式 AI 能不产生学习收益而抬高表面表现**——而结果测量的选择决定了这种差距是否显现。[[generative-ai-reduced-study-time-math|研究]]与[[stromberg-generative-ai-learning-penalty-secondary-2026|大规模田野数据]]显示一个鲜明分歧：AI 使用改进 AI 辅助作业上的分数，同时*拉低*监考、闭卷、无辅助测量上的分数。[[genai-performance-vs-learning|表现对学习研究]]与[[young-people-learning-generative-ai-rapid-review-2026|快速综述]]因此区分 AI 支持的即时表现与持久学习，并把无辅助的总结性测量（见[[summative-assessment|终结性评价]]）当作真实学习收益的可靠信号。
 
-基线也可能被抬高。在 39 道物理前测题中，正确作答自 2024 年秋季起上升最多达 36%——平均约 15%——而在该工具答错的题目上则出现下降，因此前后测比较可能记录下教学从未产生的增益（[[smith-online-pretests-generative-ai-physics-2026|Smith 等人（2026）]]）。用来固定起点的前测，需要与后测相同的无辅助条件。
+基线也可能被抬高。在 39 道[[physics-education|物理]]前测题中，正确作答自 2024 年秋季起上升最多达 36%——平均约 15%——而在该工具答错的题目上则出现下降，因此前后测比较可能记录下教学从未产生的增益（[[smith-online-pretests-generative-ai-physics-2026|Smith 等人（2026）]]）。用来固定起点的前测，需要与后测相同的无辅助条件。
 
 ## 效力研究显示了什么
 
 在[[rct|RCT]]、[[meta-analysis-systematic-review|元分析]]与田野研究中，浮现出一幅一致的**学习效力**图景（哪些 AI 干预真正产生学习收益，以及有多大）：
 
-- **元分析证据大体为正但有条件。**[[genai-educational-outcomes-meta-analysis|对 53 项研究的综合元分析]]（Dong 2026）发现，生成式 AI 在学业成就、[[critical-thinking|高阶思维]]与写作上总体优于传统方法——[[ai-feedback-quality|AI 反馈]]尤其有效——尽管游戏辅助的生成式 AI 没有显著附加收益，且收益随国家与结果而异。[[genai-meta-analysis-programming-learning|生成式 AI 与编程的元分析]]发现大的生产力收益但没有显著学习收益（g ≈ 0），把任务效率与持久学习分开。[[robot-assisted-language-learning-meta-analysis-2026|一项语言学习元分析]]发现 AI 增强的[[embodied-learning|具身]]机器人带来正向但适度的学习收益。就[[ai-literacy|AI 素养]]而言，[[liu-ai-literacy-interventions-meta-analysis-2026|对 59 项研究的三层元分析]]估计一个大的总效应（g = 0.837）——但宽的预测区间，以及知识导向干预优于针对技能、态度或[[ethics|伦理]]的干预这一发现告诫：*所测的结果*塑造了表面收益，呼应了 AI 相关收益取决于你测什么、怎么测这一更广的观点。
+- **元分析证据大体为正但有条件。**[[genai-educational-outcomes-meta-analysis|对 53 项研究的综合元分析]]（Dong 2026）报告生成式 AI 在学业成就、[[critical-thinking|高阶思维]]与[[writing-education|写作]]上相对传统教学有增益——[[ai-feedback-quality|AI 反馈]]尤其强——不过游戏辅助的生成式 AI 没有显著附加收益，且结果因国家与结果而异。[[genai-meta-analysis-programming-learning|编程元分析]]报告了大的生产力效应，同时没有显著学习收益（g ≈ 0），使任务效率与持久学习保持区分。[[robot-assisted-language-learning-meta-analysis-2026|一项语言学习元分析]]发现 AI 增强的[[embodied-learning|具身]][[educational-robotics|机器人]]带来正向但适度的学习收益。就[[ai-literacy|AI 素养]]而言，[[liu-ai-literacy-interventions-meta-analysis-2026|对 59 项研究的三层元分析]]估计了一个大的总效应（g = 0.837）。宽的预测区间，以及知识导向干预优于针对技能、态度或[[ethics|伦理]]的干预这一发现，告诫：*所测的结果*塑造了表面收益——呼应了 AI 相关收益取决于你测什么、怎么测这一更广的观点。
 - **设计良好的[[intelligent-tutoring|AI 导师]]产生真实收益。**一项为期两年的整群 RCT（[[one-click-away-khanmigo-two-year-school-experiment-2026|Khanmigo]]）发现，AI 辅导每学期把数学成就提高约 1.3 个国家百分位（约 0.06–0.08 SD/学年，全年约 0.14 SD），收益与不用 AI 的练习相似——证明*投入度*而非模型能力是约束因素。[[making-ai-tutoring-productive-mastery-math-2026|NUMI]]表明，AI 支持改进了犯错后的下一次尝试正确率，并给每道题更多时间——一种"生产性放缓"建立持久掌握。[[virtual-tutoring-computer-assisted-learning-takeup-2026|虚拟辅导]]发现约束因素是采纳与持续参与，而非导师质量。
 - **一门从班级自身教学法构建的导师打败了[[active-learning|主动学习]]，而非仅讲课。**在哈佛物理导论课的一项交叉[[rct|随机对照试验]]中，从定制 AI 导师学习的学生后测中位数为 4.5，对课程课堂主动学习课的 3.5（基线中位数 2.75），线性回归效应量为 0.63，任务上花的中位时间为 49 分钟对课堂 60 分钟（[[kestin-ai-tutoring-outperforms-active-learning-rct-2025|Kestin 等人，2025]]）。由于对照是基于研究的主动学习而非讲授，该试验是在与一个严苛的对照比较中测量导师——作者归功的设计是把导师从与班级相同的基于研究实践工程化，加上按需的个性化反馈与自定步调。
 - **AI 可以比肩人类帮助。**[[chatgpt-hints-human-tutor-learning-gains-2024|ChatGPT 生成的帮助]]在[[math-education|数学]]技能上产生与人类导师撰写的帮助等效的学习收益——证据表明，生成式 AI 在恰当时使用可与人类[[scaffolding|脚手架]]一样有效。
@@ -86,7 +90,7 @@ connected_articles: [absent-cognitive-baseline-2026, ai-assisted-collaborative-l
 - **收益可以来自重配教师时间，而非来自[[automated-assessment|AI 评分]]。**在一项横跨 178 所巴西学校（约 19,000 名高三学生）的随机实验中，AI 与人工[[automated-essay-scoring|作文评分]]产生相同的考试收益，但 AI 课堂多了约 35% 关于写作的一对一师生对话，且最底四分位在两种条件下都没有改善（[[ai-changing-teaching-workflows|Ler，2026]]）。
 - **在教师中介的 AI 中，移动收益的是备课，而不是工具本身。**在巴西 19 个公立学校的算术课堂中，由受过培训的教师授课的学生优于对照组，但在该培训之上加入 AIED-U 系统并未带来进一步的学习收益，且教师工作量与收益呈负相关（[[rodrigues-aied-unplugged-numeracy-2026|Rodrigues 等（2026）]]）。
 
-- **报告中的支持可能与实测成绩分道扬镳。** 在越南一所大学两个完整的英语专业班级中，[[chatgpt-writing-feedback-english-majors-2027|Dinh（2027）]]发现，使用 ChatGPT 获取写作反馈的班级与常规授课班级在课程结束时没有可测的差异，而反思日志与访谈则描述了在语法、组织、修订以及对建议作选择性评价方面的帮助，同时也提到了笼统的输出与习惯性依赖。该研究每班一个条件、使用先后课程的成绩，因此这一关联是探索性的——但学生所报告的内容与成绩所显示的内容之间的落差，正是这一测量问题的缩影。
+- **报告中的支持可能与实测成绩分道扬镳。** 在越南一所[[higher-ed|大学]]两个完整的[[language-learning|英语专业]]班级中，[[chatgpt-writing-feedback-english-majors-2027|Dinh（2027）]]发现，使用 ChatGPT 获取写作反馈的班级与常规授课班级在课程结束时没有可测的差异，而[[reflection|反思]]日志与访谈则描述了在语法、组织、修订以及对建议作选择性评价方面的帮助，同时也提到了笼统的输出与习惯性依赖。该研究每班一个条件、使用先后课程的成绩，因此这一关联是探索性的——但学生所报告的内容与成绩所显示的内容之间的落差，正是这一测量问题的缩影。
 
 **要点：**证据的分量支持来自 AI 的**适度、有条件、依设计而定的学习收益**——当 AI 被结构化为教练而非答案、带护栏、并与无辅助结果测量配对时是真实的，而当它替代学习者自身努力时则缺席或为负。这就是为何学习收益作为结果必须用有效的、抗 AI 的工具测量，以及为何[[ai-ed-evaluation|人工智能教育评价]]把效力主张与[[research-methods-aied|方法性]]审视配对。
 
@@ -101,7 +105,7 @@ connected_articles: [absent-cognitive-baseline-2026, ai-assisted-collaborative-l
 - **辅导专用 AI 可靠地优于通用 AI。**[[stanford-evidence-base-ai-k12-2026|斯坦福 SCALE 综述]]与伞形综述（[[genai-higher-education-systematic-review-2026|Rathnayake (2026)]]）趋同：带提示与分步支架的教学性设计智能体产生真实收益，而开放的[[conversational-ai|聊天机器人]]往往不能。
 - **设计良好的 AI 导师产生真实、可测量的收益。**为期两年的 Khanmigo RCT（[[one-click-away-khanmigo-two-year-school-experiment-2026|Oreopoulos and Low (2026)]]）每学期把数学成就提高约 1.3 个国家百分位；[[making-ai-tutoring-productive-mastery-math-2026|NUMI]]改进了犯错后的下一次尝试正确率；[[virtual-tutoring-computer-assisted-learning-takeup-2026|虚拟辅导]]表明采纳是约束因素。
 - **AI 可以比肩人类帮助。**[[chatgpt-hints-human-tutor-learning-gains-2024|ChatGPT 生成的帮助]]在数学技能上产生与人类导师撰写的帮助等效的学习收益。
-- **以反馈为中心的 AI 有效。**[[genai-educational-outcomes-meta-analysis|AI 反馈]]是最有效的生成式 AI 应用之一；[[ai-feedback-critical-thinking-writing-2026|用于写作的 AI 反馈]]在与教学结合时改进批判性思维。在一项田野实验中，[[gpt4-feedback-student-activation-2026|Geschwind 等人（2026）]]发现，收到个别 GPT-4 反馈的学生在开放式任务上显示了最大的内容学习收益（约 0.11, p < 0.10；在真正收到先前反馈者中升至 0.16）——这一效应由 AI 供应的可靠、一致驱动，而非固有优越性，因为当高质量[[peer-assessment|同伴反馈]]真正被递送时同伴结果与 AI 匹配。写作中的 LLM 批评伙伴把这扩展到迭代、协作的反馈：[[oppenheimer-llms-collaborative-learning-partners-2026|Oppenheimer、Cash 与 Connell Pensky（2025）]]发现，在一学期中论证写作、[[prompt-engineering|提示工程]]与对 AI 反馈的回应质量上都有显著收益（全部 p < .001，每维度约一个标准差），且收益甚至在不用 LLM 支持写的作文上出现——这是持久技能而非单纯工具依赖的证据，尽管缺少对照条件限制了因果归因。
+- **以反馈为中心的 AI 有效。**[[genai-educational-outcomes-meta-analysis|AI 反馈]]是最有效的生成式 AI 应用之一；[[ai-feedback-critical-thinking-writing-2026|用于写作的 AI 反馈]]在与教学结合时改进批判性思维。在一项田野实验中，[[gpt4-feedback-student-activation-2026|Geschwind 等人（2026）]]发现，收到个别 GPT-4 反馈的学生在开放式任务上显示了最大的内容学习收益（约 0.11, p < 0.10；在真正收到先前反馈者中升至 0.16）——这一效应由 AI 供应的可靠、一致驱动，而非固有优越性，因为当高质量[[peer-assessment|同伴反馈]]真正被递送时同伴结果与 AI 匹配。写作中的 LLM 批评伙伴把这扩展到迭代、协作的反馈。[[oppenheimer-llms-collaborative-learning-partners-2026|Oppenheimer、Cash 与 Connell Pensky（2025）]]发现，在一学期中论证写作、[[prompt-engineering|提示工程]]与对 AI 反馈的回应质量上都有显著收益（全部 p < .001，每维度约一个标准差），且收益甚至在不用 LLM 支持写的作文上出现。这是持久技能而非单纯工具依赖的证据，尽管缺少对照条件限制了因果归因。
 - **结构化支架产生收益。**[[scaffolding-srl-feedback-genai-human-peers|支架化的自我调节反馈]]与[[learner-ai-interaction-patterns-oop|交互设计]]显示，当 AI 被设计为教练时有小但显著的收益。
 - **AI 在协作与问题本位情境中有结构时有益。**[[ai-enhanced-pbl-chatgpt-scaffolding-2026|AI 增强的 PBL]]、[[ai-assisted-collaborative-learning-model-dbr|AI 辅助的协作学习]]与[[ccct-cooperative-learning-technique|AI 设计的合作技术]]报告了有意义的收益。
 
@@ -119,7 +123,7 @@ connected_articles: [absent-cognitive-baseline-2026, ai-assisted-collaborative-l
 **有条件与混合效应（语境决定方向）：**
 - **设计是决定性的。**同一类工具依配置之不同可能是强的收益或净损害（[[generative-ai-guardrails-harm-learning|Bastani (2025)]]、[[stanford-evidence-base-ai-k12-2026|Walker (2026)]]）。
 - **AI 如何使用比是否可用更重要。**[[jost-llm-programming-education-learning-outcomes|用于解释是无害的；用于代码生成是有害的]]；[[genai-over-reliance-learning-2026|过度依赖]]侵蚀收益。
-- **时长与自我[[regulation|调节]]调节效应。**[[zhao-genai-higher-order-thinking-meta-2026|效应在 8–16 周时最强]]，对[[self-regulated-learning|自我调节学习]]较高的学习者亦然。
+- **时长与自我[[regulation|调节]]调节效应。**[[zhao-genai-higher-order-thinking-meta-2026|效应在 8–16 周时最强]]，对[[self-regulated-learning|自我调节学习]]较高的[[learners|学习者]]亦然。
 - **[[computational-thinking|计算思维]]水平调节 AI 辅助的收益。**在一项为期四周的八年级 AI 编程助手课程中，高 CT 学生在后测上超过低 CT 同伴（72.54 对 61.73, p = .031），尽管先前编程知识相当，高 CT 学生用助手理解代码，而低 CT 学生用它检索答案（[[computational-thinking-aica-2026|Zhao 等人（2026）]]）。
 - **AI-IBL 支持创造力但不必然支持问题解决。**[[mujib-ai-ibl-creative-math-2026|Mujib 等人]]改进了创造表现与态度，但没有改进批判性问题解决。
 - **[[student-experience|学生体验]]与测得收益分岔。**[[absent-cognitive-baseline-2026|AI 原住民学生高估自己的学习]]，[[ai-literacy-assessment-misalignment|自报与表现错位]]——对收益的感知不是其可靠证据。
@@ -130,7 +134,7 @@ connected_articles: [absent-cognitive-baseline-2026, ai-assisted-collaborative-l
 
 - [[bartos-ai-learning-meta-meta-analysis-2026|一项对 67 项元分析中 1,840 个效应量的研究级元元分析]]发现，经发表偏见校正的平均 AI 效应约为所报幅度的**三分之一**（SMD ≈ 0.196，对中位数 0.67），预测区间横跨大损害到大收益，且没有任何调节变量产生一致的收益。即使单个极端研究，在如此异质性下也几乎不贡献信息——这意味着*更多同类型的当前研究不会解决问题*；只有高质量、预注册、面向复现的试验才会。
 - **对合成层本身的二阶元分析。**[[ai-education-effects-second-order-meta-analysis-2026|Emslander 等人（2026）]]反转了通常的分析单位：把 45 项元分析当作数据，并校正研究重叠（818 项独有初级研究，按独有权而非丢弃来加权），把 129 个元分析效应量合并为 g = .57 [.50, .65]，结果簇从 STEM 表现的 .35 到一般学业结果的 .68。两个结果与上面的数字相关。AI 类型没有调节效应（p = .63）——[[intelligent-tutoring|智能辅导系统]]、[[conversational-ai|聊天机器人]]与 ChatGPT 在这一层上统计不可区分，因此该领域的合并收益并非由生成式 AI 本身驱动——而唯一清晰的调节变量是教育层次（高等教育 .61 对较年轻样本 .30），这部分是研究设计的人工产物，因为合并研究的 74% 检验了高等教育学生，而[[k-12|K-12]]证据相对稀薄。其质量评估是文献中最锐利的：45 项元分析在 AMSTAR 改编的 17 分量表上平均 9.3 分，无一预注册，只有 23/45 有 80% 功效检测出它们自己所报的效应。其两个发表偏见检验也不一致——对称漏斗图（Kendall's τ = −.01, p = .868）对 PET-PEESE（B = 0.9, p = .009）指示夸大——因此该 SOMA 自身的中等效应带着一个未解决的偏见疑云到来。
-- [[oneill-presumed-effective-meta-analysis-2026|对 14 项高影响 AIED 元分析的法证审计]]发现，无一为其合并学习收益主张提供了有效依据：无一有连贯的结果构念，全部有未解决的极端异质性（I² 在报告它的 13 项元分析中从 77.2% 到 94.4%，其中 12/13 超过 80%），十二项把相依效应量当作独立处理，且无一有效评估发表偏见。随机抽查的初级研究多数与元分析主张不匹配。错误波及政策：两项被审计的元分析把研究样本量当作班级规模，并凭一项算错的初级研究，断定 21 到 40 名学生是理想干预规模，并建议生成式 AI 干预按该数字设计。
+- [[oneill-presumed-effective-meta-analysis-2026|对 14 项高影响 AIED 元分析的法证审计]]发现，无一为其合并学习收益主张提供了有效依据。无一有连贯的结果构念，全部有未解决的极端异质性（I² 在报告它的 13 项元分析中从 77.2% 到 94.4%，其中 12/13 超过 80%），十二项把相依效应量当作独立处理，且无一有效评估发表偏见。随机抽查的初级研究多数与元分析主张不匹配。错误波及政策：两项被审计的元分析把研究样本量当作班级规模，并凭一项算错的初级研究，断定 21 到 40 名学生是理想干预规模，并建议生成式 AI 干预按该数字设计。
 - **一项修正了被审计缺陷中两项的 2026 年[[stem-education|STEM]]综合——却仍例证了第三项。**[[ai-supported-instruction-stem-meta-analysis-2026|Doğan 及其同事（2026）]]合并 35 项实验与准实验 STEM 研究，每研究一个效应量以避免相依效应量问题，并跑了全套发表偏见检验（漏斗图、Begg 与 Egger 检验、剪补法、Rosenthal 失效安全数 N = 2404）而非断言对称——正是上面审计在它所检的每项元分析中发现的两个捷径。两项告诫存活。第一，作者未做正式质量评估，把纳入标准当作了严谨门槛，因此设计迥异的研究未经质量加权进入合并。第二，标题的异质性完全取决于你读的是哪个模型：同样 35 项研究在固定效应模型下报为 I² = 82.98%，在随机效应模型下为 I² = 15.75%，因此遇到无模型标签的数字的读者，可以在证据非同质时断定它是同质的。其合并估计（g = 0.670, 95% CI [0.491, 0.848]）因而是上一节所描述的那类数字：建构得比多数好，仍是一个上界。
 - [[weidlich-chatgpt-effect-search-cause-2025|一项媒体/方法批评]]表明，许多"学习收益"并未被有效测量——结果往往是自报技能，或在 AI 协助*期间*测得的表现，而非持久的、无辅助的学习。
 - **第一波 ChatGPT 综合测量的是表现，而非学习。**[[epistemological-audit-genai-meta-analyses-2026|Fütterer 等人（2026）]]重建了汇总 ChatGPT 教育效应的五篇元分析的证据基础：在 69 项可分类的初级研究中，79.7% 只测量了表现，只有 11.6% 测量了学习。他们复现的合并估计（g = 0.83，95% CI [0.68, 0.97]，I² = 94.06%）因此描述的是测试表现，其预测区间 [−0.75, 2.41] 跨越零。
@@ -150,12 +154,12 @@ connected_articles: [absent-cognitive-baseline-2026, ai-assisted-collaborative-l
 **面向教师**
 
 - 把给出的分数与作出的主张分开。AI 辅助的课程作业可以公平地评估产品质量，却对无辅助能力什么也说明不了；如果你需要后者，就必须单独测量它。
-- 让练习形式与知识类型匹配。对事实使用提取练习，对可迁移的程序使用范例交替，而不是对两者都用同一个默认做法。
+- 让练习形式与知识类型匹配。对事实使用提取练习，对[[transfer-of-learning|可迁移]]的程序使用范例交替，而不是对两者都用同一个默认做法。
 - 把提示使用量当作诊断信号，而不只是支持。提示使用上升而无辅助表现持平，是"看起来富有成效的依赖"的标志。
 
 **面向开发者**
 
-- 把生产力结果与学习结果作为不同指标分别报告，因为研究反复发现前者而未能发现后者（编程元分析中 g ≈ 0）。把二者混为一谈的仪表盘会被读作学习的证据。
+- 把生产力结果与学习结果作为不同指标分别报告，因为研究反复发现前者而未能发现后者（[[cs-education|编程]]元分析中 g ≈ 0）。把二者混为一谈的仪表盘会被读作学习的证据。
 - 不要假设你的系统能跨知识组件泛化。例题与习题比例的结果意味着，最优安排是内容的属性，而不是平台的属性。
 - 让提示与脚手架的使用对教师可见，因为使用量是少数在实证上与较差结果相关联的行为信号之一。
 

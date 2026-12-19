@@ -1,7 +1,7 @@
 ---
 title: 学习者身份
 created: "2026-08-27T08:10:00-04:00"
-updated: "2026-12-09T17:00:00-05:00"
+updated: "2026-12-19T13:30:44-05:00"
 type: concept
 foundations: [agency, learner-identity]
 discipline: [stem education]
@@ -11,10 +11,14 @@ connected_faqs: [how-ai-impacts-students]
 connected_resources: [learncard]
 level: [adult learning]
 translation_of: concepts/learner-identity
-source_updated: "2026-12-06T09:17:55-05:00"
+source_updated: "2026-12-15T07:57:47-05:00"
 translation_note: "本页是英文页面的机器翻译，尚未经母语者审校。"
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: translation
+    date: "2026-12-19"
+    agent: hermes-agent
   - model: stepfun/step-5-preview:free
     role: translation
     date: "2026-10-09"
@@ -29,7 +33,7 @@ connected_articles: [ting-ai-learning-ownership-purpose-2026, guarded-adoption-g
 
 *本页是英文页面的机器翻译，尚未经母语者审校。*
 
-> **学习者身份** —— 作为学习者，一个人是谁（以及正在成为谁）的那种演进中的自我感，包含学科身份、职业身份、创造身份和学术身份。在[[ai-education|AI 的教育应用]]中，[[generative-ai|生成式 AI]]同时从两个方向挤压学习者身份：它既能*支持*身份形成（[[scaffolding|脚手架]]学科归属感和信心），也能*威胁*它（侵蚀被感知的作者身份、能力和真实学习）。理解学习者身份，是设计那种肯定而非消解学习者自我感的 AI 的核心。
+> **学习者身份** —— 作为学习者，一个人是谁（以及正在成为谁）的那种演进中的自我感，包含学科身份、职业身份、创造身份和学术身份。在[[ai-education|AI 的教育应用]]中，[[generative-ai|生成式 AI]]同时从两个方向挤压学习者身份：它既能*支持*身份形成（[[scaffolding|脚手架]]学科归属感和信心），也能*威胁*它（侵蚀被感知的作者身份、能力和真实学习）。理解学习者身份，是设计那种肯定而非消解[[learners|学习者]]的自我感的 AI 的核心。
 
 ## 值得思考的问题
 
@@ -60,18 +64,18 @@ connected_articles: [ting-ai-learning-ownership-purpose-2026, guarded-adoption-g
 ## 研究中的身份
 
 - **创造身份：** **[[t2i-competence-paradox-2026|T2I 能力悖论]]**捕捉了易用性如何侵蚀艺术与设计学生的基于技艺的身份。
-- **科学身份是领域特定的——而且工具本身可以成为承认者。** 一项对 19 项 AI 聊天机器人在[[science-education|科学教育]]中应用的实证研究的系统综述发现，多数设计针对学生对科学的兴趣，而该领域精炼后的科学身份模型还加入了学科性的认识情感、科学实践中的能力，以及被同伴与聊天机器人承认为"科学人"。所综述的研究中没有一项训练聊天机器人以这种方式承认学生，尽管承认正是使该工具成为身份形成参与者、而不只是内容来源的那个成分（[[cheung-science-identity-ai-chatbots-systematic-review-2026|Cheung，2026]]）。
+- **科学身份是领域特定的——而且工具本身可以成为承认者。** 一项[[meta-analysis-systematic-review|系统综述]]对 19 项 AI [[conversational-ai|聊天机器人]]在[[science-education|科学教育]]中应用的实证研究发现，多数设计针对学生对科学的兴趣，而该领域精炼后的科学身份模型还加入了学科性的认识情感、科学实践中的能力，以及被同伴与聊天机器人承认为"科学人"。所综述的研究中没有一项训练聊天机器人以这种方式承认学生，尽管承认正是使该工具成为身份形成参与者、而不只是内容来源的那个成分（[[cheung-science-identity-ai-chatbots-systematic-review-2026|Cheung，2026]]）。
 - **感知的作者身份可以与实际原创性脱钩。** 用 AI 建网站的设计学生把自己作品的作者身份评得很高（67/100，满意度 6.4/7，感知质量 6.1/7），然而这些评分与任何可测的东西都不相关：他们的设计比不用 AI 时更同质，且感知作者身份与测量的原创性的相关性仅为 r ≤ +0.13（[[vibe-coding-design-diversity-2026|Boussioux 等，2026]]）。
 - **职业身份：** 多项研究处理 AI 对**职业身份**的影响 —— 例如，**[[lodge-adaptive-capabilities-genai-future-2026|Lodge 等（2026）]]**主张，毕业生需要*自适应能力*（[[ai-literacy|AI 素养]]、[[distributed-cognition|分布式认知]]、[[metacognition|元认知]]），正是为了在 AI 融入的未来中维持一个可行的职业身份，而不是被他们的工具定义 —— 或被其排除。生成式人工智能的判断也可以依时间情境以及作者身份而分裂：受访者认为人工智能用于学习是不恰当的，却在未来职业工作中合法或可预期 —— “As a student I must learn, as a professional I must produce”（[[sun-governing-genai-policy-cross-national-2026|Sun 等（2026）]]）。
 - **后人类与混合身份：** **[[elsayed-pedagogical-symbiosis-posthuman-learner|Elsayed（2026）]]**构想**后人类学习者**，其认知真正地混合并分布于[[biology-education|生物]]与人工系统之间 —— 在认知 AI 时代对身份形成本身的重构。
 - **学生与学术身份：** **[[zhan-boud-du-authentic-assessment-scoping-review-2025|真实评估]]**[[research-methods-aied|研究]]与身份相关，因为要求真实、个人化表现的[[assessment|评估]]任务帮助学生把自己看作有能力的从业者；**[[paternalistic-filter-llm-history-education|历史教育研究]]**展示了家长式的 AI 使用如何塑造学生作为学科探究者的身份建构。
-- **学生如何框定工具，塑造了他们的职业生成。** 仅把生成式 AI 当作社会情感伙伴的学生，对其专业学习产出的反思不如那些同时也把它框定为技术、学习材料或结构的学生那样有区分度（[[genai-professionalization-metaphors-2026|Bohmer 等，2026]]）。
+- **学生如何框定工具，塑造了他们的职业生成。** 仅把生成式 AI 当作社会情感伙伴的学生，对其专业学习产出的[[reflection|反思]]不如那些同时也把它框定为技术、学习材料或结构的学生那样有区分度（[[genai-professionalization-metaphors-2026|Bohmer 等，2026]]）。
 
 - **有保留的采纳：有选择的 AI 使用作为身份保护。** [[guarded-adoption-genai-higher-education-2026|Zagami（2026）]]在一所澳大利亚大学调查了 484 名学生，发现成绩更高的学生报告的*更低*的主动[[generative-ai|生成式 AI]]参与、更低的对 AI 的积极情感、更低的[[self-report-measures|感知学习]]影响和更低的 AI 相关脱离，最强关联出现在感知学习影响的 rho = -0.395 和积极情感的 rho = -0.359。他们的开放回答描述了一种有选择的（澄清、摘要、工作流支持）、经过核验的、并从属于自身判断的使用方式，而项目层面结果显示，对"依赖 AI 会妨碍[[critical-thinking|批判性思维]]和独立[[problem-solving|解决问题]]"有更高的同意度。作者把这读作身份工作：对那些"自己是成功学习者"的自我感建立在自身努力和判断之上的学生，为 AI 使用设界是在守护身份所依赖的[[agency|认识能动性]] —— 这也意味着该模式既不是技术恐惧，也不是低参与。
-- **声明了目的，并不必然支配一次 AI 决定。** [[ting-ai-learning-ownership-purpose-2026|Ting 等（2026）]] 访谈了 14 名本科生，并对每份访谈编码，考察学生的[[self-determination-theory|目的]]——一种有个人意义、要超越自我作出贡献的意向——与其 AI 选择之间的关系。只有部分人建立了这种联系：一人因为 AI 的环境与人力成本与她的目的相悖而拒绝 AI，三人让未来的职业身份塑造了他们的选择（"contributes to the psychologist that I will be out in the world one day"）。另一些同样有清晰目的的人却没有建立这种联系，把目的与 AI 描述为"算是分开的"，因此有一个可保护的身份，并不等于会动用它。论文还把学生为自己的工作保留给自己的理由分开——技能发展、[[evaluative-judgment|所有权与自豪]]、道德反对——它们经由不同机制到来，不应被并入一种动机。
+- **声明了目的，并不必然支配一次 AI 决定。** [[ting-ai-learning-ownership-purpose-2026|Ting 等（2026）]] 访谈了 14 名[[undergraduate-education|本科生]]，并对每份访谈编码，考察学生的[[self-determination-theory|目的]]——一种有个人意义、要超越自我作出贡献的意向——与其 AI 选择之间的关系。只有部分人建立了这种联系：一人因为 AI 的环境与人力成本与她的目的相悖而拒绝 AI，三人让未来的职业身份塑造了他们的选择（"contributes to the psychologist that I will be out in the world one day"）。另一些同样有清晰目的的人却没有建立这种联系，把目的与 AI 描述为"算是分开的"，因此有一个可保护的身份，并不等于会动用它。论文还把学生为自己的工作保留给自己的理由分开——技能发展、[[evaluative-judgment|所有权与自豪]]、道德反对——它们经由不同机制到来，不应被并入一种动机。
 
 - **能力可以在归属感之前到来。** 一份为期 73 天的自我民族志记录了一位生物信息学教育者在陌生领域构建一款游戏的经历，发现[[generative-ai|GenAI]]提供了能力，却没有提供身份：归属感来自实践共同体的参与与反复的意义建构，而获得它需要以人的节奏（[[kim-solo-game-development-autoethnography-2026|Kim，2026]]）。
-- 拒绝同样是一种身份工作：在五名有色人种中等学徒中，不使用 AI 或是在主张控制，或是在遵守制度规则，或是在标示认识论价值，而中立的 AI 回应制造了一种"文化扁平"，让他们的经验未被看见（[[gyekye-selves-apprenticeship-2026|Gyekye，2026]]）。
+- 拒绝同样是一种身份工作：在五名有色人种[[secondary-education|中等]]学徒中，不使用 AI 或是在主张控制，或是在遵守制度规则，或是在标示认识论价值，而中立的 AI 回应制造了一种"文化扁平"，让他们的经验未被看见（[[gyekye-selves-apprenticeship-2026|Gyekye，2026]]）。
 
 ## 与学习者能动性的关系
 
@@ -91,6 +95,15 @@ connected_articles: [ting-ai-learning-ownership-purpose-2026, guarded-adoption-g
 ## 关联
 
 学习者身份关联于[[agency|学习者自主性]]（身份经由能动的创作得以践行）、[[self-efficacy|自我效能]]（支撑身份的能力信念）、[[motivation|动机]]和[[self-determination-theory|自我决定理论]]（身份形成满足自主和能力的需要）、[[student-experience|学生体验]]和[[student-engagement|学生参与]]，以及[[stem-education|STEM 教育]]（那里学科身份是坚持性的关键结果和预测因子）。它也受[[situated-learning|情境学习]]和[[critical-pedagogy|批判教育学]]塑造（身份作为参与、作为充满权力的协商），并关联于[[authentic-assessment|真实性评估]]（让学习者表演从而主张身份的任务）。它的[[higher-ed|高等教育]]和[[k-12]]相关性横跨学校教育和专业准备。有两个概念与它最为贴近：[[belonging|归属感]]——学生是否被视为其所获身份所属共同体的一员——以及[[mindset|思维模式]]——身份所依托的能力是否被视为可发展的。
+
+## 实践启示
+
+- 教师可以要求学生解释一件作品背后的选择，因为使用 AI 的设计学生把自己的作者身份评得很高，而他们的产出却变得更相似。
+- 教师可以在每项作业上说明 AI 的边界并指出它保护什么，因为模糊的规则导致学生把学位本身描述为贬值了。
+- 教师可以要求学生说出工具在任务中扮演什么角色，因为那些把它框定为不只是伙伴的学生更深入地反思了自己的专业学习。
+- 教师发展者可以为教职员腾出空间，检视生成式工具如何改变他们自己的学科作者身份，因为身份未定的教师更无力支持学生的身份。
+- 项目负责人可以设立认可活动，让学生在共同体面前展示作品，因为身份通过参与与被记名的贡献而形成，其程度不亚于通过内容表征。
+- 教师可以邀请学生把一次 AI 决定与他们持有的更大目的联系起来，因为许多学生会把这两个承诺分开，除非被问及。
 
 ## 常见误解
 

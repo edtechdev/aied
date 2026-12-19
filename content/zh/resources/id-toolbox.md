@@ -1,7 +1,7 @@
 ---
 title: "The ID Toolbox"
 created: "2026-09-20T13:49:11-04:00"
-updated: "2026-10-24T08:38:48-04:00"
+updated: "2026-12-19T13:30:44-05:00"
 type: resource
 summary: "五十多个面向教学设计者的免费单用途浏览器工具：范围界定、估算、字幕与翻译工具、可读性与一致性检查。"
 url: https://nextgenailearning.com/
@@ -22,6 +22,10 @@ translation_of: resources/id-toolbox
 translation_note: "本页是英文页面的机器翻译，尚未经母语者审校。"
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: translation
+    date: "2026-12-19"
+    agent: hermes-agent
   - model: stepfun/step-5-preview:free
     role: translation
     date: "2026-10-09"

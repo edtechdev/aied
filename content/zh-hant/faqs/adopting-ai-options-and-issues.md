@@ -1,7 +1,7 @@
 ---
 title: "採用 AI 工具時，有哪些選項與該留意的問題？"
 created: "2026-12-02T21:30:00-05:00"
-updated: "2026-12-02T21:30:00-05:00"
+updated: "2026-12-19T13:30:44-05:00"
 translation_of: "faqs/adopting-ai-options-and-issues"
 source_updated: "2026-11-14T04:15:00-05:00"
 translation_note: "此頁面為英文頁面的機器翻譯，尚未經母語者審閱。"
@@ -17,6 +17,10 @@ level: [higher ed, k 12]
 institutions: [governance, institutional-ai-infrastructure, shadow-ai]
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: translation
+    date: "2026-12-19"
+    agent: hermes-agent
   - model: deepseek/deepseek-v4.1-flash-1017
     role: translation
     date: "2026-12-02"

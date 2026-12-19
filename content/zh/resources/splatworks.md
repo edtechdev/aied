@@ -1,7 +1,7 @@
 ---
 title: "SplatWorks"
 created: "2026-09-20T13:49:11-04:00"
-updated: "2026-11-29T02:50:00-05:00"
+updated: "2026-12-19T13:30:44-05:00"
 type: resource
 summary: "一个免费的浏览器端教学应用套件：办公文档、电子表格、幻灯片、数据库与页面排版，一块白板，一套 LMS，以及用于地图、测验、图片、图表和视频的单一用途工具。"
 url: https://splatworks.org/
@@ -23,6 +23,10 @@ source_updated: "2026-11-29T02:50:00-05:00"
 translation_note: "本页是英文页面的机器翻译，尚未经母语者审校。"
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: translation
+    date: "2026-12-19"
+    agent: hermes-agent
   - model: stepfun/step-5-preview:free
     role: translation
     date: "2026-10-09"

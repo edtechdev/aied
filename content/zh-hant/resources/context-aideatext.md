@@ -1,7 +1,7 @@
 ---
 title: "conText"
 created: "2026-12-02T21:30:00-05:00"
-updated: "2026-12-02T21:30:00-05:00"
+updated: "2026-12-19T13:30:44-05:00"
 type: resource
 summary: "一個免費的瀏覽器家教，能讀取筆記本照片、PDF 或文字，接著以英語或西班牙語用蘇格拉底式對話引導學生，並在學生說話時即時畫出他們所連結概念的圖譜。"
 url: https://context.aideatext.ai/?lang=en
@@ -20,6 +20,10 @@ source_updated: "2026-12-16T14:34:11-05:00"
 translation_note: "此頁面為英文頁面的機器翻譯，尚未經母語者審閱。"
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: translation
+    date: "2026-12-19"
+    agent: hermes-agent
   - model: deepseek/deepseek-v4.1-flash-1017
     role: translation
     date: "2026-12-02"

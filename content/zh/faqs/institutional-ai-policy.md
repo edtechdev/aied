@@ -1,7 +1,7 @@
 ---
 title: "我们如何撰写并落实一项机构层面的人工智能政策？"
 created: "2026-09-22T20:06:03-04:00"
-updated: "2026-12-12T12:20:57-05:00"
+updated: "2026-12-19T13:30:44-05:00"
 connected_podcasts: [the-policy-cascade]
 connected_videos: [ai-in-ed-panic-to-policy]
 weight: 65
@@ -17,6 +17,10 @@ translation_of: faqs/institutional-ai-policy
 translation_note: "本页是英文页面的机器翻译，尚未经母语者审校。"
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: translation
+    date: "2026-12-19"
+    agent: hermes-agent
   - model: deepseek/deepseek-v4.1-flash-1017
     role: translation
     date: "2026-11-29"

@@ -1,16 +1,20 @@
 ---
 title: 认知心理学
 created: "2026-08-27T10:52:12-04:00"
-updated: "2026-12-09T17:00:00-05:00"
+updated: "2026-12-19T13:30:44-05:00"
 type: concept
 pedagogy: [cognitive-psychology, learning-theories, metacognition]
 technology: [generative-ai, intelligent-tutoring, knowledge-tracing]
 confidence: high
 translation_of: concepts/cognitive-psychology
-source_updated: "2026-12-04T11:30:18-05:00"
+source_updated: "2026-12-15T07:57:47-05:00"
 translation_note: "本页是英文页面的机器翻译，尚未经母语者审校。"
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: translation
+    date: "2026-12-19"
+    agent: hermes-agent
   - model: stepfun/step-5-preview:free
     role: translation
     date: "2026-10-09"
@@ -32,13 +36,13 @@ connected_articles: [bodonhelyi-automatic-mind-wandering-detection-benchmark-202
 - 当你想到"学习"，你想象的是某人*所做*的改变，还是他们所知所能提取的改变？这一区分可能如何改变你判断一个AI辅导工具是否真正有效的标准？
 - AI辅导建立在一个"计算机隐喻"之上 —— 把心智当作一个有记忆限制的信息处理系统。这个隐喻在哪里感觉有力，又可能遗漏了关于人类如何学习的什么重要之处？
 - 一个AI工具让一项任务感觉毫不费力：它解释下一步、减少摩擦，而学习者在使用它时表现出色。这算成功的[[teacher-role|教学]]吗？你会怎么知道学习者现在没有工具也能做？
-- 认知负荷理论区分内在、外在与关联负荷。如果你在设计一个AI助手，你会刻意减少哪一种负荷，又会小心不去移除哪一种？
+- [[cognitive-load-theory|认知负荷理论]]区分内在、外在与关联负荷。如果你在设计一个AI助手，你会刻意减少哪一种负荷，又会小心不去移除哪一种？
 - 如果一个学习者知道自己可以把记忆和推理卸载给AI，什么时候这是明智的策略，什么时候又是悄悄阻止学习的捷径？是什么决定了二者的区别？
 - 认知主义假定知识可被分解为成分并被随时间追踪。当我们把一个学习者的理解归结为一组可追踪的知识成分时，可能丢失什么？
 
 ## 引言
 
-认知心理学是这样一种学习理论传统：它把学习视为内部心理表征 —— 记忆中持有的概念、图式与程序 —— 的改变，而非可观察行为的改变。其信息处理词汇（注意、编码、提取、有限的工作记忆）既为学习困难提供了诊断语言，也为[[intelligent-tutoring|智能辅导]]和[[knowledge-tracing|知识追踪]]背后的架构提供了基础：推断学习者内部状态并对其作出适应的系统。它仍是本知识库中[[metacognition|元认知]]、[[desirable-difficulties|可取的困难]]与[[self-regulated-learning|自我调节学习]]的参照框架。
+认知心理学是这样一种[[learning-theories|学习理论]]传统：它把学习视为内部心理表征 —— 记忆中持有的概念、图式与程序 —— 的改变，而非可观察行为的改变。其信息处理词汇（注意、编码、提取、有限的工作记忆）既为学习困难提供了诊断语言，也为[[intelligent-tutoring|智能辅导]]和[[knowledge-tracing|知识追踪]]背后的架构提供了基础：推断学习者内部状态并对其作出适应的系统。它仍是本知识库中[[metacognition|元认知]]、[[desirable-difficulties|可取的困难]]与[[self-regulated-learning|自我调节学习]]的参照框架。
 
 [[seeing-cognitive-representations-eeg-reconstruction|Su 等（2026）]]从学习者在科学视频中的 EEG 重建图像，发现表征保真度追踪测试表现（回归系数 0.8481，R² = 0.79），即内部表征的测量可以指示编码的直接证据
 
@@ -62,7 +66,7 @@ connected_articles: [bodonhelyi-automatic-mind-wandering-detection-benchmark-202
 
 负荷追踪的是努力如何被组织，而非付出了多少：在 67 名用 GenAI 设计教案的职前教师中，质量更高的那一组在自陈努力上没有差异（2.85 对 3.26），却报告了更低的心智需求（3.09 对 4.03）与挫折感（2.12 对 3.82）（[[fang-human-ai-collaboration-patterns-instructional-design-2026|Fang 等（2026）]]）。
 
-Mayer的多媒体学习认知理论（CTML）把同样的工作记忆假设应用于材料本身，其处方异常具体：词与图结合比只有词效果更好，当排除外在材料时、当一课被分段且由用户掌握节奏而非作为一个连续单元呈现时、当对应的词与图邻近且同时出现时、以及当叙述是对话式的且用友好的真人嗓音而非正式或机器生成时，学习者表现更好。
+Mayer的多媒体学习认知理论（CTML）把同样的工作记忆假设应用于材料本身。其处方异常具体：词与图结合比只有词效果更好，当排除外在材料时、当一课被分段且由用户掌握节奏而非作为一个连续单元呈现时、当对应的词与图邻近且同时出现时。当叙述是对话式的且用友好的真人嗓音而非正式或机器生成时，他们表现也更好。
 
 ### 注意：被持续测量，却鲜有定义
 
@@ -70,7 +74,7 @@ Mayer的多媒体学习认知理论（CTML）把同样的工作记忆假设应�
 
 走神检测显示了这种松散的代价。Bodonhelyi 与同事们回顾了 60 项研究，随后在一种与个体无关的统一协议下重跑了 14 个数据集：平均 AUC 从报告中的 87.6% 降至 59.1%，一旦模型在未见过的学习者上接受测试（[[bodonhelyi-automatic-mind-wandering-detection-benchmark-2027|Bodonhelyi 等（2027）]]）。每一种模态都高于随机水平，也没有一种高出多少，这就是课堂中[[sensor-and-gaze-analytics|感知注意]]的诚实技术水平。
 
-注意也是人工智能使用被指会削弱的一项结果，而证据按机制分化。在 530 名大学生中，与更低数字分心共同出现的策略是自我调节策略——目标设定、环境组织、时间管理——而不是意志力（[[decreasing-digital-distraction-college-online-learning-2026|Shi 等（2026）]]）。13 名 6 至 7 岁儿童与 16 名成年人在扫描仪中分别与 ChatGPT 进行了同样的五分钟对话；成年人在额顶网络（F(1,27) = 8.77，P = 0.006）与突显网络（F(1,27) = 5.65，P = 0.025）上表现出更强的网络内连接，而儿童没有（[[horowitz-kraus-children-chatgpt-cognitive-control-2026|Horowitz-Kraus 等（2026）]]）。这是在一项任务上的一个小的发展差异，而不是关于注意广度的定论。
+注意也是人工智能使用被指会削弱的一项结果，而证据按机制分化。在 530 名[[higher-ed|大学生]]中，与更低数字分心共同出现的策略是自我调节策略——目标设定、环境组织、时间管理——而不是意志力（[[decreasing-digital-distraction-college-online-learning-2026|Shi 等（2026）]]）。13 名 6 至 7 岁儿童与 16 名成年人在扫描仪中分别与 ChatGPT 进行了同样的五分钟对话；成年人在额顶网络（F(1,27) = 8.77，P = 0.006）与突显网络（F(1,27) = 5.65，P = 0.025）上表现出更强的网络内连接，而儿童没有（[[horowitz-kraus-children-chatgpt-cognitive-control-2026|Horowitz-Kraus 等（2026）]]）。这是在一项任务上的一个小的发展差异，而不是关于注意广度的定论。
 
 就实践而言，这一区分很重要：一个报告"注意"的工具通常报告的只是视线，或一个判断是否偏离任务的分类器，而两者都不足以支持"学习者正在投入或正在学习"的主张。结果一侧见 [[student-engagement|学生参与]]。
 
@@ -84,9 +88,9 @@ Mayer的多媒体学习认知理论（CTML）把同样的工作记忆假设应�
 
 [[generative-ai|生成式AI]]既延伸又挑战认知主义。它通过使知识表征更强大（作为知识引擎、可经[[knowledge-tracing|知识追踪]]追踪并经[[student-modeling|学习者建模与自适应教学]]适应的LLM）延伸它。它通过复杂化认知"所在何处"挑战它：当AI执行推理、记忆乃至类元认知功能时，"学习是发生在个体心智中的内部处理"这一认知主义假设便不稳了 —— 正如[[distributed-cognition|分布式认知]]、[[ai-cognitive-partner-co-regulation-learning|共同调节]]与后人本框架所主张的，认知可以分布于人与人工系统之间。然而认知主义问题仍是本领域的核心问题：*学习者内化了知识，还是工具持有它？* 这是认知外包与表现-学习落差问题的最纯粹形式。
 
-一项 2026 年实验为那条边界的记忆一侧给出了具体的失效模式。在 328 名成年人中，读过误导性 AI 摘要的人后来只有 44.8% 正确识别出视频中的一处细节，而读过一致摘要的人为 83.6%。摘要标注为 AI 还是人类没有造成差别，自陈的对 AI 的信任也没有（[[sim-ai-summary-memory-distortion-2026|Sim、Eiger 与 Kohno，2026]]）。这属于来源记忆而非课堂学习，但一段流畅的摘要可以覆写学习者对来源的记录，这对学习与评估都有影响。
+一项 2026 年实验为那条边界的记忆一侧给出了具体的失效模式。在 328 名成年人中，读过误导性 AI 摘要的人后来只有 44.8% 正确识别出视频中的一处细节，而读过一致摘要的人为 83.6%。摘要标注为 AI 还是人类没有造成差别，自陈的对 AI 的[[trust|信任]]也没有（[[sim-ai-summary-memory-distortion-2026|Sim、Eiger 与 Kohno，2026]]）。这属于来源记忆而非课堂学习，但一段流畅的摘要可以覆写学习者对来源的记录，这对学习与评估都有影响。
 
-## 对设计与研究的启示
+## 实践指引
 
 1. **为内化而设计，不只是为表现。** 认知主义AIED应以学习者能否*在没有工具的情况下*提取并应用知识来评估 —— 而不是以受助表现。这就是[[ai-misuse-learning-harm|表现-学习落差]]，也是测量无助[[transfer-of-learning|迁移]]的理由。
 2. **表征学习者，而不只是回应。** 把结构化[[student-modeling|学习者建模与自适应教学]]与[[knowledge-tracing|知识追踪]]挂接到AI对话上，使系统适应推断出的知识，而非流利却盲目地回应。([[educlaw-bench-pedagogical-llm-agents-2026|Lee, 2026]])

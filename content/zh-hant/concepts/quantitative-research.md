@@ -1,12 +1,16 @@
 ---
 title: 量化研究
 created: "2026-12-09T04:04:59-05:00"
-updated: "2026-12-09T04:04:59-05:00"
+updated: "2026-12-19T13:30:44-05:00"
 translation_of: "concepts/quantitative-research"
-source_updated: "2026-12-02T19:05:00-05:00"
+source_updated: "2026-12-15T07:57:47-05:00"
 translation_note: "此頁面為英文頁面的機器翻譯，尚未經母語者審閱。"
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: translation
+    date: "2026-12-19"
+    agent: hermes-agent
   - model: deepseek/deepseek-v4.1-flash-1017
     role: translation
     date: "2026-12-09"
@@ -28,7 +32,7 @@ connected_articles: [access-not-enough-ai-tutoring-2026, genai-can-harm-teaching
 - 「使用[[intelligent-tutoring|AI 家教]]的學生成績更高」——在閱讀之前，這是關於因果還是相關的主張？哪一項證據能讓其中一方轉變成另一方？
 - 橫斷面調查可以檢驗複雜的中介模型，卻永遠無法確立因果。為什麼兩個變項在調查中可能彼此相關，即使誰都不是對方的原因？你能想到在教育中，自己真的被這種相關誤導的方式嗎？
 - 量化工具的價值取決於它所測量的東西，而工具可能測量錯誤的構念。當你填寫一份關於「信心」或「投入」的自我報告調查時，它實際上可能捕捉到什麼？你又會如何查明？
-- 隨機對照試驗（RCT）隨機把學習者分派到不同條件，以估計因果效果。隨機分派為什麼有力？而當「處理」是一項可能有所幫助的 AI 工具、且有部分學生被拒絕使用時，會出現哪些實務與倫理問題？
+- 隨機對照試驗（RCT）隨機把[[learners|學習者]]分派到不同條件，以估計因果效果。隨機分派為什麼有力？而當「處理」是一項可能有所幫助的 AI 工具、且有部分學生被拒絕使用時，會出現哪些實務與[[ethics|倫理]]問題？
 - 縱貫設計追蹤同一批學習者一段時間——這對於區辨被 AI 撐高的表現與持久的學習至關重要。為什麼單一時間點的高分快照，無法顯示學習是否真的發生？
 - 量化研究提供廣度與因果力，質性研究提供深度與意義。在閱讀後面的配對之前，你認為數字單獨最可能在哪個學習主張上誤導過你？你又會加上哪種方法來檢查？
 
@@ -54,7 +58,7 @@ connected_articles: [access-not-enough-ai-tutoring-2026, genai-can-harm-teaching
 ### 實驗與準實驗研究
 實驗隨機把學習者分派到不同條件（例如 AI 家教 vs. 人類家教，或 AI 鷹架 vs. 無協助），以估計對結果的因果效果。**隨機對照試驗（[[rct]]）**是內部效度的黃金標準。[[access-not-enough-ai-tutoring-2026|一項結合人類支持與 AI 家教的隨機田野研究]]與[[genai-can-harm-teaching-rct-2026|一項關於教學中生成式 AI 的 RCT]]，都以分派來分離因果效果。**準實驗**設計（前後測、無隨機化的配對組）在原班教室中更可行，但因果主張較弱。
 
-[[kestin-ai-tutoring-outperforms-active-learning-rct-2025|Kestin 等人（2025）]]改採受試者內交叉設計：每位學生兩次接觸同樣的物理內容，一次是在課堂上的[[active-learning|主動學習]]課程，一次是透過課程自己的 AI 家教，兩次前後都施測，因此每位學習者都是自己的對照，人與人之間的差異會抵銷。
+[[kestin-ai-tutoring-outperforms-active-learning-rct-2025|Kestin 等人（2025）]]改採受試者內交叉設計：每位學生兩次接觸同樣的[[physics-education|物理]]內容，一次是在課堂上的[[active-learning|主動學習]]課程，一次是透過課程自己的 AI 家教，兩次前後都施測，因此每位學習者都是自己的對照，人與人之間的差異會抵銷。
 
 - **優勢：** 因果推論最強；結果測量乾淨；支持效果量估計與效能主張。
 - **限制：** 成本高、速度慢；人工條件降低生態效度；快速變動的 AI 工具使實驗很快過時；小樣本對效果偵測力不足；扣留有幫助的工具存在倫理限制。
@@ -63,7 +67,7 @@ connected_articles: [access-not-enough-ai-tutoring-2026, genai-can-harm-teaching
 ### 縱貫研究
 縱貫設計追蹤同一批學習者一段時間，捕捉單一時點測量會漏掉的變化、成長與持久學習。[[ai-lms-middle-school-longitudinal|一項縱貫 LMS 研究]]追蹤學生一整個學年。縱貫設計對於區辨被 AI 撐高的表現與[[genai-performance-vs-learning|持久學習]]至關重要。
 
-跨資料集的比較需要一個固定的工作點：一項對合成教育資料的結構檢查發現，以各資料集自己的閾值分析，會逆轉在共同工作點上成立的對比；而其替代比較只需要合成資料本身及其自身的置換——一種以置換為基礎的虛無模型，而非絕對閾值（[[synthetic-educational-data-structural-fidelity-2026|Inoue 與 Yasutake（2026）]]）。
+跨資料集的比較需要一個固定的工作點。一項對合成教育資料的結構檢查發現，以各資料集自己的閾值分析，會逆轉在共同工作點上成立的對比；而其替代比較只需要合成資料本身及其自身的置換——一種以置換為基礎的虛無模型，而非絕對閾值（[[synthetic-educational-data-structural-fidelity-2026|Inoue 與 Yasutake（2026）]]）。
 
 ### 計算與心理計量量化
 量化方法也包括以工具直接測量構念——這是[[educational-measurement|教育測量]]與[[item-response-theory|項目反應理論]]的領域。[[jin-glat-genai-literacy-assessment|GLAT]] 是一份 20 題、以 IRT 驗證的量化工具；[[educational-measurement|測量工具]]橫跨[[ai-literacy|AI 素養]]、接受度與自我效能，提供了調查與實驗研究所依賴的經驗證量表。
@@ -77,16 +81,31 @@ connected_articles: [access-not-enough-ai-tutoring-2026, genai-can-harm-teaching
 - **預註冊與複製。** [[chatbot-outreach-course-performance-2026|Meyer 等人（2026）]]在試驗前就陳明假設與分析計畫，並把隨機化比較彙整跨越兩個學期與兩門大型非同步課程，因此估計值建立在一個固定計畫與一次複製之上，而不是單一樣本。
 - **機制建模。** SEM/PLS-SEM 檢驗 AI 採用與學習的中介與調節變項（[[tian-genai-learning-adoption-pathways-2026|Tian 等人（2026）]]、[[acceptance-ai-english-tools-2026|Wu 等人（2026）]]、[[teacher-education-ai-literacy-sdt-2026|Chiu 等人（2026）]]）。
 
-- **區分個體內與個體間效果的面板模型。** [[genai-reliance-human-agency-collaborative-learning-2026|Wu 與 Lu（2026）]]在三波協作寫作資料上估計隨機截距交叉延遲面板模型，把學生之間穩定的差異與個體內的時間順序分開——這項區分才使得「依賴升高先於感知能動性下降」的讀法成立，而不只是兩者同時發生。
+- **區分個體內與個體間效果的面板模型。** [[genai-reliance-human-agency-collaborative-learning-2026|Wu 與 Lu（2026）]]在三波協作寫作資料上估計隨機截距交叉延遲面板模型，把學生之間穩定的差異與個體內的時間順序分開——這項區分才使得「依賴升高先於感知[[agency|能動性]]下降」的讀法成立，而不只是兩者同時發生。
 - **測量與量表發展。** 量化工具的發展與驗證已有充分記載（[[jin-glat-genai-literacy-assessment|GLAT]]、[[educational-measurement|教育測量]]）。
 
 - **表現與持久學習之別。** [[barcaui-chatgpt-cognitive-crutch-knowledge-retention-2025|Barcaui（2025）]]把 120 名學生隨機分派到 AI 輔助或傳統學習，並在介入後 45 天以一份突擊的 20 題測驗測量保留，因此結果是延遲之後仍存活的部分，而不是課程結束時出現的部分。
+
+## 對實務的意涵
+
+研究者可以在招募前登記主要結果以及該設計能偵測到的最小效果，因為這項承諾決定了幾個相關結果中的哪一個會被相信。
+
+研究者可以在意向治療估計旁，報告有多少被分派者曾經使用該工具，使提供存取不被讀成使用的效果。
+
+研究者可以在延遲後測驗學習，而不只在會話結束時測驗，因為有這樣做的設計把表現與持久保留分開了。
+
+研究者可以偏好有測量基線或隨機順序的設計，而非單一波次共變數模型，因為完全參數化的模型依其建構方式就會重現資料。
+
+政策制定者在一項數千名學生的研究被稱為大型時，可以要求提供叢集數與採用率，因為依講師分派會使有效樣本只剩幾十人。
+
+研究者可以在比較資料集之前先固定一個工作點，因為以各資料集自己的閾值分析，會逆轉在共同工作點上成立的對比。
+
 
 ## 優勢與限制
 
 - **優勢：** 精確度與統計檢定力；可推論到界定的人口；因果推論（配合實驗設計）；高效率的大樣本涵蓋；可累積且跨研究可比較。
 - **限制：** 只捕捉可測量的部分，常漏掉過程、意義與情境（見[[qualitative-research|質性研究]]）；自我報告偏誤；工具可能測量錯誤的構念（見[[educational-measurement|測量問題]]）；相關不等於因果；相對於 AI 的變化速度，可能顯得人工且緩慢。
-- **彙整在回顧尺度上可能失效。** 一項涵蓋 103 項研究的 PRISMA 回顧，因為設計、對照組與測量過於異質而沒有進行後設分析，改為報告結果類型學的一致性 κ = 0.781（[[hawi-genai-higher-ed-uses-outcomes-risks-2026|Hawi 與 Samaha（2026）]]）。
+- **彙整在回顧尺度上可能失效。** 一項涵蓋 [[higher-ed|高等教育]]中 [[generative-ai|GenAI]] 的 103 項研究 PRISMA 回顧，因為設計、對照組與測量過於異質而沒有進行[[meta-analysis-systematic-review|後設分析]]，改為報告結果類型學的一致性 κ = 0.781（[[hawi-genai-higher-ed-uses-outcomes-risks-2026|Hawi 與 Samaha（2026）]]）。
 
 量化與[[qualitative-research|質性]]方法是互補的——量化研究提供廣度與因果力，質性研究提供深度與意義。[[mixed-methods-research|混合方法設計]]把兩者結合。完整的各方法比較，以及實驗、調查、質性與其他設計之間的對照，見[[research-methods-aied|研究方法]]。
 

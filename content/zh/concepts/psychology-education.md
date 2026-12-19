@@ -1,7 +1,7 @@
 ---
 title: "心理学教育"
 created: "2026-11-18T03:22:45-05:00"
-updated: "2026-12-09T17:00:00-05:00"
+updated: "2026-12-19T13:30:44-05:00"
 type: concept
 foundations: [ai-literacy, critical-thinking]
 pedagogy: [student-ai-interaction]
@@ -12,6 +12,10 @@ confidence: medium
 audience: [instructors, curriculum designers, faculty developers]
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: translation
+    date: "2026-12-19"
+    agent: hermes-agent
   - model: deepseek/deepseek-v4.1-flash-1017
     role: translation
     date: "2026-11-29"
@@ -21,7 +25,7 @@ ai_assist:
     date: "2026-11-18"
     agent: hermes-agent
 translation_of: concepts/psychology-education
-source_updated: "2026-12-04T10:35:49-05:00"
+source_updated: "2026-12-15T17:05:00-05:00"
 translation_note: "本页是英文页面的机器翻译，尚未经母语者审校。"
 connected_concepts: [social-sciences-education, humanities-education, ai-literacy, assessment-validity, feedback, self-efficacy, student-ai-interaction]
 connected_articles: [richmond-nicholls-genai-psych-feedback-ai-literacies, baudin-ai-generated-mcq-psychology-exams-2025, ai-tutor-statistical-programming-adoption-2026, akkurt-counselor-trainees-chatgpt-simulated-client-2025, armagan-bogatekin-ai-attitudes-psychology-trainees-2026, mental-health-literacy-students-llms-2026, reed-ai-literacy-ethical-judgment-scenarios-2026, critical-genai-use-predictors, hu-psychological-predictors-continued-chatgpt-use-2026, hawkins-feedback-literacy-ai-essay-writing, burke-ai-proliferation-college-students-replication-2026, integrating-generative-ai-in-psychology-courses, bernal-suarez-virtual-patient-suicide-risk-assessment-2026, toffolo-critical-ai-engagement-sotl-2026, li-resistance-feedback-counselor-training-2026]
@@ -34,7 +38,7 @@ connected_resources: [integrating-generative-ai-in-psychology-courses]
 
 ## 值得思考的问题
 
-- 心理学专业学生在高等教育中最容易招募，因此大多数关于"学生与人工智能"的研究实际上是关于心理学专业学生的研究。一个来自参与者池的发现能告诉你关于你自己课程的什么，又不能告诉你什么？
+- 心理学专业学生在高等教育中最容易招募，因此大多数关于"[[student-ai-interaction|学生与人工智能]]"的研究实际上是关于心理学专业学生的研究。一个来自参与者池的发现能告诉你关于你自己课程的什么，又不能告诉你什么？
 - 一个生成的题库可以可靠到可接受的标准，却几乎不测回忆以上的任何东西。就你的学生所得的成绩而言，哪个更重要：分数是一致的，还是题目测量了学位所声称的东西？
 - R-Tutor 研究提示模型在一门统计学课程中引导而非作答。如果导师扣留答案，它教了什么是一个会作答的[[conversational-ai|聊天机器人]]没有教的？
 - 咨询受训者用一位随和、情绪平淡、文化中立的模拟来访者进行了练习。这三者中哪一个最让你在受训者的第一次真实会谈中担忧，为什么？
@@ -48,7 +52,7 @@ connected_resources: [integrating-generative-ai-in-psychology-courses]
 
 ## 为什么心理学主导了这批文献
 
-三个条件解释了这一体量。心理学系办参与者池，因此招募几百名[[undergraduate-education|本科生]]完成一份问卷几乎没有成本。教学与学习的学术在该学科中根基深厚，这给教师一条发表课程层面工作的路径，而医学与法学主要通过认证来走这条路。而该领域所研究的构念——动机、自我效能、反馈、[[critical-thinking|批判性思维]]——正是人工智能文献想要测量的构念，这使心理学成为开发与验证测量工具的自然场所。
+三个条件解释了这一体量。心理学系办参与者池，因此招募几百名[[undergraduate-education|本科生]]完成一份问卷几乎没有成本。教学与学习的学术在该学科中根基深厚，这给[[teacher-role|教师]]一条发表课程层面工作的路径，而医学与法学主要通过认证来走这条路。而该领域所研究的构念——动机、自我效能、反馈、[[critical-thinking|批判性思维]]——正是人工智能文献想要测量的构念，这使心理学成为开发与验证测量工具的自然场所。
 
 结果是一个学科作为场景而非主体的文献。一项对五所大学 991 名本科生的调查——其中 300 名是心理学专业——告诉你一般学生如何使用人工智能；它不告诉你心理学学位是否应当要求一门禁用该工具的统计学课程。两个问题都值得问，而第二个才是这一区分存在的理由。
 
@@ -60,6 +64,8 @@ connected_resources: [integrating-generative-ai-in-psychology-courses]
 
 统计学是第三条，也是证据最扎实的干预。[[ai-tutor-statistical-programming-adoption-2026|Préau 及同事]]在蒂宾根一门为期一学期、面向心理学本科生的 R 编程课程内部署了专门构建的"R-Tutor"，采用预注册的[[longitudinal-research|纵向设计]]，并提示导师去引导而非作答。
 
+**本科课程中以验证为中心的重设计。** Toffolo、Vaassens 与 Hargis（2026）重新设计了三年级心理学课程中的两项作业，让学生生成一篇学术文本，对照课程阅读核查其来源，并反思自己的使用。在 51 名学生中，自报的 GenAI 素养从 79.88 升至 93.76，批判性评价从 19.27 升至 23.45，经验较少的用户总增益更大；这项无对照的前后测设计无法显示因果或持久效应（[[toffolo-critical-ai-engagement-sotl-2026|Toffolo 等（2026）]]）。
+
 一本编辑文集按课程而非按研究来探讨同一个问题。[[integrating-generative-ai-in-psychology-courses|在心理学课程中整合生成式 AI]]汇集了心理教学学会（Society for the Teaching of Psychology）的二十一篇报告，按教师即将执教的课程编排：基础与跨领域、临床与咨询，以及含统计学的[[research-methods-aied|研究方法]]。其各章是从业者的报告，不是研究，证据质量参差不齐。但它们提供了这里的实验文献无法提供的东西，即在具体课堂中运行过的教学设计。三条主张反复出现：分阶段开放使用权限，让学生有东西可以据此评判工具；要求验证并让验证可见；并把教师关于何时不应使用工具的判断当作预期成果。
 
 ## 临床与咨询训练
@@ -70,13 +76,15 @@ connected_resources: [integrating-generative-ai-in-psychology-courses]
 
 [[armagan-bogatekin-ai-attitudes-psychology-trainees-2026|Armagan-Bogatekin]]对六个领域中的 286 名心理学专业学生与心理治疗受训者建模，在每个领域都发现了三到四个潜在类别。不存在"平均的受训者"：怀疑、学习焦虑、职业焦虑与风险担忧构成彼此不同的剖面，而这些剖面随该工具是反馈辅助还是治疗推荐器而变化。
 
-第二项模拟来访者研究从焦虑转向评估。[[bernal-suarez-virtual-patient-suicide-risk-assessment-2026|Bernal-Suárez 与 González-Martín（2026）]]让 21 名毕业年级学生访谈一位大语言模型病人，并对其做哥伦比亚筛查量表评分：信心上升了，但 38.1% 的学生把该病人置于高风险类别之下，而转录编码把错误分到两类——从未提出的问题，以及后来被撤回的披露。
+第二项模拟来访者研究从焦虑转向评估。[[bernal-suarez-virtual-patient-suicide-risk-assessment-2026|Bernal-Suárez 与 González-Martín（2026）]]让 21 名毕业年级学生访谈一位[[llm|大语言模型]]病人，并对其做哥伦比亚筛查量表评分：信心上升了，但 38.1% 的学生把该病人置于高风险类别之下，而转录编码把错误分到两类——从未提出的问题，以及后来被撤回的披露。
+
+**导师反馈可以用微调的开源模型来规模化。** Li、Xie 与 Lan（2026）在专家标注的咨询师回应上训练了一个抗阻性反馈督导器，并在与执业咨询师的随机三组试验中检验它；完整的结构化反馈改善了全部四个由督导评定的实践维度，而单独的分数则没有（[[li-resistance-feedback-counselor-training-2026|Li 等（2026）]]）。该试验检验的是继续职业培训而非职前课程，其结果是督导对书面回应的评分，而非来访者结果。
 
 ## 心理学专业学生知道什么、相信什么、做了什么
 
 学生一侧的证据是文献中最大的部分，也是对学科最不具体的。
 
-知识与判断：[[mental-health-literacy-students-llms-2026|Richter 及同事]]让 150 名心理学专业学生对 30 条心理健康陈述进行分类，并把结果与四个大语言模型各 80 次运行的结果相比较；[[reed-ai-literacy-ethical-judgment-scenarios-2026|Reed 及同事]]用六个情境检验[[ai-literacy|人工智能素养]]能否预测 531 名本科生应用层面的伦理判断。
+知识与判断：[[mental-health-literacy-students-llms-2026|Richter 及同事]]让 150 名心理学专业学生对 30 条心理健康陈述进行分类，并把结果与四个大语言模型各 80 次运行的结果相比较；[[reed-ai-literacy-ethical-judgment-scenarios-2026|Reed 及同事]]用六个情境检验[[ai-literacy|人工智能素养]]能否预测 531 名本科生应用层面的[[ethics|伦理]]判断。
 
 倾向：[[critical-genai-use-predictors|Hefter、Paaßen 与 Berthold]]发现批判性的 GenAI 使用由知识预测，而知识既通过[[self-report-measures|自我报告]]也通过客观测验来测量。认识取向与智识价值观承载了其余部分；[[hu-psychological-predictors-continued-chatgpt-use-2026|Hu]]发现持续使用由[[trust|信任]]与学业[[self-efficacy|自我效能]]中介，而[[anxiety-and-stress|人工智能焦虑]]削弱了第一段路径；[[hawkins-feedback-literacy-ai-essay-writing|Hawkins 及同事]]在一项模拟的人工智能辅助写作任务中发现，反馈素养是论文成绩唯一的显著预测因子（β = 0.46）。
 
@@ -98,7 +106,7 @@ connected_resources: [integrating-generative-ai-in-psychology-courses]
 
 当一篇论文说"支架"或"批判性思维"时，问清它指的是哪个理论的版本：这个词在每一处所做的工作都不同。
 
-## 对心理学教师的启示
+## 实践启示
 
 - **先决定学位是为了什么，再决定人工智能可以做什么。** 心理学毕业生需要评估证据、设计研究、解读统计量。如果这些就是成果，评估问题就是哪些任务仍能为它们提供证据。
 - **把统计学课程当作检验案例。** 它在该学科中拥有最强的干预证据（R-Tutor），也最明显地诱惑人把人工智能当作计算器而非导师来用。

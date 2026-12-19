@@ -1,7 +1,7 @@
 ---
 title: AI 教育
 created: "2026-09-22T14:35:06-04:00"
-updated: "2026-12-12T12:24:41-05:00"
+updated: "2026-12-19T13:30:44-05:00"
 type: concept
 foundations: [ai-education, ai-literacy, teacher-role]
 technology: [generative-ai, intelligent-tutoring, llm]
@@ -13,10 +13,14 @@ connected_faqs: [top-10-findings-ai-education-instructors]
 confidence: high
 institutions: [educational-policy-ai]
 translation_of: concepts/ai-education
-source_updated: "2026-12-11T21:48:23-05:00"
+source_updated: "2026-12-15T17:05:00-05:00"
 translation_note: "本页是英文页面的机器翻译，尚未经母语者审校。"
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: translation
+    date: "2026-12-19"
+    agent: hermes-agent
   - model: deepseek/deepseek-v4.1-flash
     role: translation
     date: "2026-09-22"
@@ -56,7 +60,7 @@ connected_notebooks:
 - 这一领域的历史被概括为“控制”与“学习者自主性”之间反复出现的张力。在你观察人工智能工具被采用的过程中，你在哪里注意到同样的张力正在当下上演？
 - 教育中的人工智能处在技术、学习科学、政策、伦理与公平的交汇处。在评价一个人工智能工具时，你会自然地运用其中哪些视角，又可能忘记哪些？
 - 本知识库把这一领域组织为若干条脉络：教学法、学习理论、技术、学科、评估、反馈、相关人群与治理。如果要为你自己使用人工智能的方式画一张地图，你会处在哪条脉络之中？
-- AIED 把“教会学生批判性地使用人工智能”本身作为一个目标。在你的情境中，人工智能更多被当作一门要教的科目，还是一件要用的工具？这一侧重是否反映了学习者真正需要的东西？
+- AIED 把“教会学生批判性地使用人工智能”本身作为一个目标。在你的情境中，人工智能更多被当作一门要教的科目，还是一件要用的工具？这一侧重是否反映了[[learners|学习者]]真正需要的东西？
 - 学生或许是通过批判性地使用人工智能来习得人工智能素养，而不只是通过“学习关于人工智能的知识”。动手而带有批判性的使用，如何建立被动讲授无法给予的理解？
 
 ## 引言
@@ -166,7 +170,7 @@ AI 既改变了我们评价学习者的方式，也改变了我们评价 AI 系�
 
 ## 机构与政策
 
-制度层是人工智能决策真正被作出并为之辩护的地方：[[administrator|管理者]]与机构领导者、[[educational-policy-ai|教育人工智能政策]]、[[governance|人工智能治理]]、作为“让采用真正落地”之工作的[[change-management|变革管理]]、[[regulation|人工智能监管]]，以及由[[technology-acceptance-model|技术采纳]]、[[open-source|开源]]与[[edtech-platform|教育技术平台]]引出的采购与平台问题，此外还有[[lifelong-learning|职业与终身学习]]与[[professional-training|专业培训]]。
+制度层是人工智能决策真正被作出并为之辩护的地方。它涵盖[[administrator|管理者]]与机构领导者、[[educational-policy-ai|教育人工智能政策]]、[[governance|人工智能治理]]、作为“让采用真正落地”之工作的[[change-management|变革管理]]、[[regulation|人工智能监管]]，以及由[[technology-acceptance-model|技术采纳]]、[[open-source|开源]]与[[edtech-platform|教育技术平台]]引出的采购与平台问题，此外还有[[lifelong-learning|职业与终身学习]]与[[professional-training|专业培训]]。
 
 ## 公平、伦理与负责任的使用
 
@@ -194,6 +198,15 @@ AI 既改变了我们评价学习者的方式，也改变了我们评价 AI 系�
 ## 关联
 
 教育中的人工智能与本知识库中的每一个概念都相连，因为正是这一领域由所有其他概念页面共同界定。把本页当作起点，去浏览整个知识库。
+
+## 实践启示
+
+- 课程设计者可以按层级编排 AI 使用顺序，在中学学生与工具之间保留教师，同时为研究生学习者提供可问责的人类伙伴与导师支持。
+- 教师可以设计让学生把 AI 输出与自己推理进行比较的任务，因为当工具代为完成工作时增益会消退。
+- 管理员可以用工具是否推动坚持与完成来评判它，而不只是任务完成，并追问一项发现描述的是哪个项目与层级。
+- 决策者可以在扩大工具规模之前要求来自相关学科与层级的证据，因为一条脉络的发现不会跨层级或学科迁移。
+- 教师发展者可以建设教师用课程语言解释 AI 建议的能力，因为领域驱动的解释比特征重要性输出赢得更多信任。
+- 教师教育者可以把动手的批判性使用与关于 AI 的教学配对，因为该领域的两个维度彼此丰富。
 
 ## 常见误解
 

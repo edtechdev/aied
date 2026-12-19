@@ -1,14 +1,15 @@
 ---
 title: "我可以用 AI 公平且可靠地評分學生作品嗎？"
 created: "2026-12-02T21:30:00-05:00"
-updated: "2026-12-02T21:30:00-05:00"
+updated: "2026-12-19T13:30:44-05:00"
 translation_of: "faqs/ai-grading-fairness-reliability"
-source_updated: "2026-12-02T10:05:00-05:00"
+source_updated: "2026-12-18T11:04:00-05:00"
 translation_note: "此頁面為英文頁面的機器翻譯，尚未經母語者審閱。"
 type: faq
 connected_faqs: [redesign-assessment-ai-era, ai-feedback-at-scale, should-we-use-ai-detectors, checking-whether-educational-ai-works, ai-bias-fairness-education]
 connected_podcasts: [compressed-to-the-middle]
 connected_videos: [demystifying-ai-grading]
+connected_concepts: [ocr-handwriting-recognition]
 weight: 84
 technology: [generative-ai, llm, human-in-the-loop-ai]
 assessment: [automated-assessment, assessment-validity, ai-feedback-quality, summative-assessment, feedback]
@@ -18,6 +19,10 @@ audience: [instructors, assessment designers, assessment professionals, administ
 level: [higher ed]
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: translation
+    date: "2026-12-19"
+    agent: hermes-agent
   - model: deepseek/deepseek-v4.1-flash-1017
     role: translation
     date: "2026-12-02"
@@ -69,6 +74,8 @@ ai_assist:
 ## 在它碰到任何分數之前，先驗證流程
 
 用先前已評過、保護措施適當的提交來走一遍這套流程，涵蓋你實際會收到的各種作答：強、弱、邊界、未完成、結構異常，以及用不熟悉方式表達的正確答案。
+
+**如果作品是掃描的，先檢查有沒有漏掉的答案。** 一套[[ocr-handwriting-recognition|手寫辨識]]系統在一批程式考試中[[chowdhury-rubric-grading-handwritten-programming-2026|漏掉或錯置了 13% 的答案]]。在一份樣卷的背面寫上一個正確答案，再畫個箭頭指向它。評分器會給分嗎？在學生拿到零分之前，誰會檢查？
 
 **1. 明定規準並要求證據。** 給作業、評分規準、計分規則，以及合法替代答案如何得分的範例。要求簡潔、對應到可辨識段落的規準層級論證。然後自己拿那些論證對照提交內容。
 

@@ -1,7 +1,7 @@
 ---
 title: "高等教育中 AI 素養介入的證據是什麼？"
 created: "2026-12-02T21:30:00-05:00"
-updated: "2026-12-16T21:11:41-05:00"
+updated: "2026-12-19T13:30:44-05:00"
 translation_of: "faqs/ai-literacy-evidence"
 source_updated: "2026-12-15T10:02:30-05:00"
 translation_note: "此頁面為英文頁面的機器翻譯，尚未經母語者審閱。"
@@ -15,6 +15,10 @@ level: [higher ed]
 audience: [instructors, researchers, administrators]
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: translation
+    date: "2026-12-19"
+    agent: hermes-agent
   - model: deepseek/deepseek-v4.1-flash-1017
     role: translation
     date: "2026-12-02"

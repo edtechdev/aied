@@ -1,7 +1,7 @@
 ---
 title: 活动理论
 created: "2026-08-26T08:20:00-04:00"
-updated: "2026-11-29T14:05:13-05:00"
+updated: "2026-12-19T13:30:44-05:00"
 type: concept
 foundations: [teacher-role]
 pedagogy: [activity-theory-aied, learning-theories, sociocultural-learning]
@@ -10,10 +10,14 @@ audience: [instructors]
 level: [higher ed, k 12]
 confidence: high
 translation_of: concepts/activity-theory-aied
-source_updated: "2026-11-23T11:40:00-05:00"
+source_updated: "2026-12-15T07:57:47-05:00"
 translation_note: "本页是英文页面的机器翻译，尚未经母语者审校。"
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: translation
+    date: "2026-12-19"
+    agent: hermes-agent
   - model: deepseek/deepseek-v4.1-flash-1017
     role: translation
     date: "2026-11-29"
@@ -76,7 +80,7 @@ AI 把新的**工具/中介制品**引入既有的教育活动系统，这同时
 
 ## 活动理论与相关框架
 
-活动理论属于[[sociocultural-learning|社会文化]]家族，常与其他框架配对或被用来对比：**[[distributed-cognition|分布式认知]]**与**[[situated-learning|情境学习]]**共享其对情境与中介的强调；**[[community-of-inquiry|探究共同体]]**与实践共同体共享其集体取向；而**技术接受**模型（如[[technology-acceptance-model|TAM]]）提供了一种对比性的、更个体信念式的采纳解释，活动理论批评它抹平了集体与结构维度。在 AIED 研究中，活动理论常与其他理论结合 —— 例如在教师专业发展干预设计中与[[self-determination-theory|自我决定理论]]配对，或在情境化 AI 伦理框架中与生态系统理论结合[[raffaghelli-situated-ai-ethics-2026|（Raffaghelli 等，2026）]]。
+活动理论属于[[sociocultural-learning|社会文化]]家族，常与其他框架配对或被用来对比：**[[distributed-cognition|分布式认知]]**与**[[situated-learning|情境学习]]**共享其对情境与中介的强调；**[[community-of-inquiry|探究共同体]]**与实践共同体共享其集体取向；而**技术接受**模型（如[[technology-acceptance-model|TAM]]）提供了一种对比性的、更个体信念式的采纳解释。活动理论批评这一解释抹平了集体与结构维度。在 AIED 研究中，活动理论常与其他理论结合 —— 例如在教师专业发展干预设计中与[[self-determination-theory|自我决定理论]]配对，或在情境化 AI 伦理框架中与生态系统理论结合[[raffaghelli-situated-ai-ethics-2026|（Raffaghelli 等，2026）]]。
 
 活动理论是[[learning-environments-as-systems|作为系统的学习环境]]所依托的系统传统之一。它的活动系统——主体、客体、工具、共同体、规则与劳动分工——是规定得最完整的部件与互动模型，而它坚持矛盾推动发展，这使它成为一种诊断工具，而不只是一种描述。
 
@@ -95,7 +99,7 @@ AI 把新的**工具/中介制品**引入既有的教育活动系统，这同时
 
 ## 常见误解
 
-**"教师对 AI 的采纳是个体态度问题。"** 活动理论把它重构为整个活动系统的属性，即主体、工具、规则、共同体与劳动分工，因此抗拒常常是对一个尚未改变的系统所作的理性回应。一位教师若拒绝某个增加了工作量、糟糕地重新分配了其注意力、或与院系规范相冲突的工具，那他是在正确地读这个系统；态度调查会把这一点记成一种性情，却错过原因。
+**"教师对 AI 的采纳是个体态度问题。"** 活动理论把它重构为整个活动系统的属性，即主体、工具、规则、共同体与劳动分工，因此抗拒常常是对一个尚未改变的系统所作的理性回应。一位教师若拒绝某个增加了工作量、糟糕地重新分配了其注意力、或与院系规范相冲突的工具，那他是在正确地读这个系统；态度[[self-report-measures|调查]]会把这一点记成一种性情，却错过原因。
 
 **"只要改变教师的信念，实践就会跟上。"** 变革的单位大于个人。改变规范、工作量分配与共享规则的干预，比针对个体信念的干预更可靠地改变实践，因为活动的客体是集体生产出来的。这也解释了为什么个体上热情高涨的采纳者，在所在院系不随之移动时会退回原状。
 

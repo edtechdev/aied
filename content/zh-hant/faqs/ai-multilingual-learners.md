@@ -1,14 +1,14 @@
 ---
 title: "AI 如何支持多語學習者，同時不誤判他們的知識、也不抹去他們的聲音？"
 created: "2026-12-02T21:30:00-05:00"
-updated: "2026-12-02T21:30:00-05:00"
+updated: "2026-12-19T13:30:44-05:00"
 translation_of: "faqs/ai-multilingual-learners"
-source_updated: "2026-12-02T10:35:00-05:00"
+source_updated: "2026-12-17T20:22:47-05:00"
 translation_note: "此頁面為英文頁面的機器翻譯，尚未經母語者審閱。"
 type: faq
 connected_faqs: [ai-disabled-neurodivergent-learners, writing-instruction-ai-best-practices, redesign-assessment-ai-era, verify-ai-output, ai-support-reading-comprehension]
-connected_podcasts: [photo-at-the-finish-line]
-connected_videos: [authentic-assessment-ai]
+connected_podcasts: [photo-at-the-finish-line, the-illusion-of-universal-access]
+connected_videos: [authentic-assessment-ai, ai-in-education-equity]
 weight: 72
 foundations: [ai-literacy, theories-and-frameworks]
 technology: [generative-ai, llm, conversational-ai]
@@ -19,6 +19,10 @@ audience: [instructors, instructional designers, assessment designers]
 level: [higher ed, secondary]
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: translation
+    date: "2026-12-19"
+    agent: hermes-agent
   - model: deepseek/deepseek-v4.1-flash-1017
     role: translation
     date: "2026-12-02"

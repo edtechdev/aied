@@ -1,12 +1,16 @@
 ---
 title: 可用性研究
 created: "2026-12-09T03:18:34-05:00"
-updated: "2026-12-09T03:18:34-05:00"
+updated: "2026-12-19T13:30:44-05:00"
 translation_of: "concepts/usability-research"
-source_updated: "2026-12-05T05:43:16-05:00"
+source_updated: "2026-12-15T07:57:47-05:00"
 translation_note: "此頁面為英文頁面的機器翻譯，尚未經母語者審閱。"
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: translation
+    date: "2026-12-19"
+    agent: hermes-agent
   - model: deepseek/deepseek-v4.1-flash-1017
     role: translation
     date: "2026-12-09"
@@ -22,7 +26,7 @@ connected_articles: [icub-humanoid-storytelling-llm-hri-2025, rhaimi-productivem
 ---
 *此頁面為英文頁面的機器翻譯，尚未經母語者審閱。*
 
-> **可用性研究** —— 對使用者如何與軟體系統互動，以及該系統的可用性、有用性與使用者經驗（UX）的實證研究。可用性研究取材自人機互動（HCI），評估一個 AI 教育工具是否好用、易學、有效率且令人滿意——這些品質決定學習者是否真的採用它並從中受益。它與針對學習現象的[[qualitative-research|質性探究]]，以及[[quantitative-research|量化效能]]研究不同，但彼此互補：可用性研究聚焦於*人與系統之間的互動*，而不是學習成果本身。
+> **可用性研究** —— 對使用者如何與軟體系統互動，以及該系統的可用性、有用性與使用者經驗（UX）的實證研究。可用性研究取材自人機互動（HCI），評估一個 AI 教育工具是否好用、易學、有效率且令人滿意——這些品質決定[[learners|學習者]]是否真的採用它並從中受益。它與針對學習現象的[[qualitative-research|質性探究]]，以及[[quantitative-research|量化效能]]研究不同，但彼此互補：可用性研究聚焦於*人與系統之間的互動*，而不是學習成果本身。
 
 ## 值得思考的問題
 
@@ -35,13 +39,13 @@ connected_articles: [icub-humanoid-storytelling-llm-hri-2025, rhaimi-productivem
 
 ## 引言
 
-可用性與 UX 研究回答這類問題：學生能不能弄懂怎麼使用這個 AI 教學系統？這個 AI 工具是否令人困惑、挫折或容易出錯？它是否符合教師或學習者的工作流程？這些問題是效能研究所測[[learning-gains|學習增益]]（或其缺乏）的前提——有時也是其隱藏的成因。一個教學上站得住腳卻無法使用的 AI 工具，在實務上會失敗；可用性證據說明了原因。
+可用性與 UX 研究回答這類問題：學生能不能弄懂怎麼使用這個 AI 教學系統？這個 AI 工具是否令人困惑、挫折或容易出錯？它是否符合[[teacher-role|教師]]或學習者的工作流程？這些問題是效能研究所測[[learning-gains|學習增益]]（或其缺乏）的前提——有時也是其隱藏的成因。一個教學上站得住腳卻無法使用的 AI 工具，在實務上會失敗；可用性證據說明了原因。
 
 ## 核心方法
 
-- **放聲思考法。** 使用者在執行任務時說出自己的想法，即時顯露理解、困惑與心智模型。[[code-anchor-multi-view-visualization|一項關於多視圖程式碼視覺化的研究]]與[[learn-framework-responsible-genai-pbl-2026|LEARN 框架]]用放聲思考來理解學習者如何弄懂 AI 輔助工具；[[feedback-futures-genai|回饋的未來]]檢視學習者如何處理 AI 生成的回饋。
+- **放聲思考法。** 使用者在執行任務時說出自己的想法，即時顯露理解、困惑與心智模型。[[code-anchor-multi-view-visualization|一項關於多視圖程式碼視覺化的研究]]與[[learn-framework-responsible-genai-pbl-2026|LEARN 框架]]用放聲思考來理解學習者如何弄懂 AI 輔助工具；[[feedback-futures-genai|回饋的未來]]檢視學習者如何處理 AI 生成的[[feedback|回饋]]。
 - **使用者研究。** 結構化的任務導向評估測量效率、錯誤率、滿意度與完成度。[[rhaimi-productivemath-2025|ProductiveMath]] 評估一個[[generative-ai|生成式 AI]] 應用程式在支持[[productive-failure|生產性失敗]]教學上的可用性；[[supplynet-visual-exploratory-learning|SupplyNet]] 對一個視覺探索學習工具進行使用者研究；[[llm-chatbots-cs-multiple-choice|CS 選擇題的 LLM 聊天機器人]]評估互動品質。
-- **訪談與觀察。** 質性可用性訪談與觀察捕捉使用者經驗、偏好與痛點。[[icub-humanoid-storytelling-llm-hri-2025|一項說故事人形機器人的可用性研究]]以結構化評估詢問[[parents-and-families|家長]]是否願意讓機器人與孩子互動；[[genai-architectural-design-studios|設計工作室中的 AI]] 在真實設計工作中觀察並訪談使用 AI 的學生。
+- **訪談與觀察。** 質性可用性訪談與觀察捕捉使用者經驗、偏好與痛點。[[icub-humanoid-storytelling-llm-hri-2025|一項說故事人形機器人的可用性研究]]以結構化評估詢問[[parents-and-families|家長]]是否願意讓[[educational-robotics|機器人]]與孩子互動；[[genai-architectural-design-studios|設計工作室中的 AI]] 在真實設計工作中觀察並訪談使用 AI 的學生。
 - **系統性可用性評估。** 啟發式評估、認知走查，以及問卷式的 UX 測量（例如 SUS），依既定準則系統性地評估可用性。
 
 ## 可用性研究在文獻中的樣貌
@@ -61,6 +65,18 @@ connected_articles: [icub-humanoid-storytelling-llm-hri-2025, rhaimi-productivem
 
 - **優勢：** 直接辨識出阻礙採用與學習的可用性障礙；產出可據以行動的設計指引；透過解釋工具在使用中*為何*有效或失敗，補足效能研究與質性研究；相較於大型實驗，相對快速且便宜。
 - **限制：** 可用性發現不確立學習效果（好用的工具仍可能教不會）；樣本小且情境特定，限制了可推廣性；自陳滿意度可能與客觀表現分歧；依賴研究者與任務設計。
+
+## 對實務的意涵
+
+教學設計者可以在概念仍開放時，先與真實使用者進行一次簡短的放聲思考。在決策鎖定之後才到的發現，往往以匆忙的補丁或束之高閣作結。
+
+教師可以依學習證據而非贊同評分來判斷一項工具。可用性調查的高分與溫暖的學生評語描述的是互動，兩者都沒有顯示理解發生了改變。
+
+教師發展人員可以把棄用讀成對介面的回饋，而不是動機問題，因為沒有人打開的工具不可能產生任何可測量的效果。一個在可避免的成本之後退出的學生，正是在告訴設計者某些調查測不到的事。
+
+研究者可以在進行比較之前先設定等效邊際，因為跨情境的不顯著差異不能確立各情境等效。與合併一致性並列報告審查者層級的變異，可以保全專家小組數字的誠實。
+
+評鑑主持人可以把可用性與學習測量留在同一項研究中並兩者都報告，因為可用性證據解釋了效果為何出現或未出現。
 
 ## 常見誤解
 

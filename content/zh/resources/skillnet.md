@@ -1,7 +1,7 @@
 ---
 title: "SkillNet"
 created: "2026-12-04T10:43:15-05:00"
-updated: "2026-12-04T10:43:15-05:00"
+updated: "2026-12-19T13:30:44-05:00"
 type: resource
 summary: "开源、可自托管的课程构建器，把一个主题或上传的文档变成课节、练习、有来源依据的导师，以及用 OpenUI 即时生成的界面。"
 url: https://skillnet.es/
@@ -22,6 +22,10 @@ translation_of: resources/skillnet
 source_updated: "2026-12-16T14:34:11-05:00"
 translation_note: "本页是英文页面的机器翻译，尚未经母语者审校。"
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: translation
+    date: "2026-12-19"
+    agent: hermes-agent
   - model: deepseek/deepseek-v4.1-flash-1017
     role: translation
     date: "2026-12-05"

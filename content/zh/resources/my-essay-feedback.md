@@ -1,7 +1,7 @@
 ---
 title: "MyEssayFeedback"
 created: "2026-11-12T11:32:00-05:00"
-updated: "2026-11-16T19:31:20-05:00"
+updated: "2026-12-19T13:30:44-05:00"
 type: resource
 summary: "一个由教师掌控的大学作文 AI 反馈平台：反馈提示词取自 200 多种类型的 OER 库，学生对每条 AI 建议做结构化反思，教师仪表盘带 AI 班级摘要，并与 Canvas、Blackboard 和 Moodle 做 LTI 集成。"
 url: https://myessayfeedback.ai/
@@ -20,6 +20,10 @@ translation_of: resources/my-essay-feedback
 translation_note: "本页是英文页面的机器翻译，尚未经母语者审校。"
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: translation
+    date: "2026-12-19"
+    agent: hermes-agent
   - model: deepseek/deepseek-v4.1-flash-1017
     role: translation
     date: "2026-11-16"

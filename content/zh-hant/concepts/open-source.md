@@ -1,12 +1,16 @@
 ---
 title: 開放原始碼
 created: "2026-12-09T04:28:17-05:00"
-updated: "2026-12-15T20:30:00-05:00"
+updated: "2026-12-19T13:30:44-05:00"
 translation_of: "concepts/open-source"
-source_updated: "2026-11-29T02:35:00-05:00"
+source_updated: "2026-12-15T20:30:00-05:00"
 translation_note: "此頁面為英文頁面的機器翻譯，尚未經母語者審閱。"
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: translation
+    date: "2026-12-19"
+    agent: hermes-agent
   - model: deepseek/deepseek-v4.1-flash-1017
     role: translation
     date: "2026-12-09"
@@ -44,15 +48,15 @@ connected_articles: [shen-sustainable-ai-knowledge-base-cs-education-2026, singh
 
 ## 開放模型與開放權重
 
-開放權重最重要的時候，就是學生資料不能離開校園的時候。[[lata-ferpa-compliant-local-llm-autograder|LaTA]]是一套可即插即用的 FERPA 合規本地[[llm|LLM]]自動評分器，用於高年級[[stem-education|STEM]]課程作業，建立在講師撰寫的[[rubrics|評分規準]]與參考解答之上，每份提交作品的邊際成本為零。[[programming-its|SCRIPT]]是比勒費爾德大學的 Python [[intelligent-tutoring|家教系統]]，刻意**避開商用 LLM API**，自行代管開放權重的 Llama-70B 模型，以符合 GDPR 與歐盟 AI 法案（該法案把某些教育中的 AI 用途列為高風險）。它把 IP 紀錄與家教系統分離、使用化名使用者名稱，並只在明確同意下記錄鍵擊——作者也把這項選擇歸功於較低的環境衝擊與更好的可複製性。
+開放權重最重要的時候，就是學生資料不能離開校園的時候。[[lata-ferpa-compliant-local-llm-autograder|LaTA]]是一套可即插即用的 FERPA 合規本地[[llm|LLM]][[automated-assessment|自動評分器]]，用於高年級[[stem-education|STEM]]課程作業，建立在講師撰寫的[[rubrics|評分規準]]與參考解答之上，每份提交作品的邊際成本為零。[[programming-its|SCRIPT]]是比勒費爾德大學的 Python [[intelligent-tutoring|家教系統]]，刻意**避開商用 LLM API**，自行代管開放權重的 Llama-70B 模型，以符合 GDPR 與歐盟 AI 法案（該法案把某些教育中的 AI 用途列為高風險）。它把 IP 紀錄與家教系統分離、使用化名使用者名稱，並只在明確同意下記錄鍵擊——作者也把這項選擇歸功於較低的環境衝擊與更好的可複製性。
 
 品質不再是開放自動付出的代價。[[singh-eduqwen-pedagogical-rl-2026|EduQwen]]把[[reinforcement-learning|強化學習]]（DAPO）與監督式微調套用到一個開放模型家族，挖掘 440 個困難負例、生成 40,000 則合成回應並篩選為 1,050 個依難度排序的範例，在教學基準上達到 **96.52%**——高於 Gemini-3 Pro 的 90.55%——而模型是 32B 稠密參數。[[aiawe-automated-writing-evaluation|AiAWE]]對[[automated-essay-scoring|自動寫作評量]]得到類似結論：一個經 LoRA 調整的開放權重 Gemma-3-27B-it 在 480 篇 TOEFL 論文上勝過 LLaMA-3.3-70B 與一個微調過的 GPT-3.5 基線，並可跑在消費級伺服器上，而其引人注目的附帶發現是：在 LoRA 調整之下，參數量*不是*下游表現的可靠預測因子。反向證據應獲得同等篇幅：[[mllm-scientific-visualization-literacy|一項六個 MLLM 的基準]]（三個閉源、三個開源）發現，每一個開源模型在科學[[visualization|視覺化]]素養上都低於人類基線，而 Gemini 在數個子集上超過人類平均。開放性提高的是控制的上限，不是能力的上限。
 
-OmniEdu 釋出整條流程，而不只是權重：在 69,999 個範例的混合資料上進行能力平衡的監督，提升了開放 4B/9B/27B K–12 家族每一個規模的表現——調整後的 4B 模型在 MathTutorBench 的鷹架勝率上比其基線增加 55 分——而知識狀態診斷仍是最弱的能力，為 54.04%（[[omniedu-open-educational-foundation-models-2026|Liang 等人，2026]]）。
+OmniEdu 釋出整條流程，而不只是權重：在 69,999 個範例的混合資料上進行能力平衡的監督，提升了開放 4B/9B/27B [[k-12|K–12]] 家族每一個規模的表現——調整後的 4B 模型在 MathTutorBench 的鷹架勝率上比其基線增加 55 分——而知識狀態診斷仍是最弱的能力，為 54.04%（[[omniedu-open-educational-foundation-models-2026|Liang 等人，2026]]）。
 
 ## 開放工具、家教系統與研究基礎設施
 
-開放程式碼最清楚的論據是可複製性。OATutor——第一個依 ITS 原則打造、完全開放的適性家教系統——把**MIT 授權的程式碼庫**與來自 OpenStax 代數教科書的 **Creative Commons（CC BY）內容庫**配在一起，再加上[[knowledge-tracing|知識追蹤]]、A/B 測試與 LTI 支援。它明確的設計目標是：研究者能執行一項實驗，然後把整條端到端的框架、內容與平台以一個儲存庫連結發布。[[stanbkt-bayesian-knowledge-tracing|StanBKT]]在方法層提出同樣的主張，以完整的貝氏推論（HMC、變分推論、Pathfinder、最佳化）取代期望最大化點估計，放在一個開放的 Python 套件裡，揭露適性介入之 A/B 比較所依賴的不確定性。[[deeptutor]]以 Apache 2.0 釋出一套完整的[[agentic-ai|代理式]]家教框架，具備追蹤森林式的學習者記憶，而到 2026 年底，它已是完整的學習工作區，而不只是其論文所基準測試的流程。[[mooc-to-maic|MAIC]]的課堂生成器 OpenMAIC 以 MIT 釋出，並與評估它的研究一同發布，因此一門課可以被生成、自行代管與檢視，而不是只能讀到二手描述。[[vismatic-secure-sandbox-cs-education|VISMATIC]]公開其用於過程導向監控的容器化沙盒，讓其他機構能採用那套誠信模型，而不是廠商版本。開放程式碼也承擔透明度的負擔：[[kar-mathbuddy-affective-math-tutoring-2025|MathBuddy]]情緒感知家教提示的腳本被公開，以供檢視與進一步的[[llm-training-and-fine-tuning|教學訓練]]工作。開放基礎設施設定了教育代理應該做什麼的參考點：[[agentic-ai-education-scoping-review|474 項代理式 AI 研究的範疇回顧]]以一個快速成長的開源代理專案作為其「前沿代理範式」基準，並發現教育系統仍缺乏受治理的工具編排、持久記憶、長時程規劃與可稽核的行動。
+開放程式碼最清楚的論據是可複製性。OATutor——第一個依 ITS 原則打造、完全開放的[[adaptive-learning|適性]]家教系統——把**MIT 授權的程式碼庫**與來自 OpenStax 代數教科書的 **Creative Commons（CC BY）內容庫**配在一起，再加上[[knowledge-tracing|知識追蹤]]、A/B 測試與 LTI 支援。它明確的設計目標是：研究者能執行一項實驗，然後把整條端到端的框架、內容與[[edtech-platform|平台]]以一個儲存庫連結發布。[[stanbkt-bayesian-knowledge-tracing|StanBKT]]在方法層提出同樣的主張，以完整的貝氏推論（HMC、變分推論、Pathfinder、最佳化）取代期望最大化點估計，放在一個開放的 Python 套件裡，揭露適性介入之 A/B 比較所依賴的不確定性。[[deeptutor]]以 Apache 2.0 釋出一套完整的[[agentic-ai|代理式]]家教框架，具備追蹤森林式的學習者記憶，而到 2026 年底，它已是完整的學習工作區，而不只是其論文所基準測試的流程。[[mooc-to-maic|MAIC]]的課堂生成器 OpenMAIC 以 MIT 釋出，並與評估它的研究一同發布，因此一門課可以被生成、自行代管與檢視，而不是只能讀到二手描述。[[vismatic-secure-sandbox-cs-education|VISMATIC]]公開其用於過程導向監控的容器化沙盒，讓其他機構能採用那套誠信模型，而不是廠商版本。開放程式碼也承擔透明度的負擔：[[kar-mathbuddy-affective-math-tutoring-2025|MathBuddy]]情緒感知家教提示的腳本被公開，以供檢視與進一步的[[llm-training-and-fine-tuning|教學訓練]]工作。開放基礎設施設定了教育代理應該做什麼的參考點：[[agentic-ai-education-scoping-review|474 項代理式 AI 研究的範疇回顧]]以一個快速成長的開源代理專案作為其「前沿代理範式」基準，並發現教育系統仍缺乏受治理的工具編排、持久記憶、長時程規劃與可稽核的行動。
 
 [[zhao-deeptutor-agentic-personalized-tutoring-2026|DeepTutor]]是已釋出基礎設施的案例：Apache 2.0，到 2026 年底已過 v1.6，透過 `deeptutor` CLI、可檢視的追蹤森林與 EduHub 技能散布揭露同樣的能力，而不只是一篇論文。
 
@@ -70,9 +74,9 @@ OmniEdu 釋出整條流程，而不只是權重：在 69,999 個範例的混合�
 
 ## 效益與負擔
 
-- **負擔。** 本地代管需要許多機構沒有的硬體與專業能力；品質與[[pedagogical-safety|安全]]並非開箱即得——開放模型在特定素養上可能落後人類基線（[[mllm-scientific-visualization-literacy|Phuoc 等人，2026]]），而量化會提高幻覺率，除非加以緩解（[[shen-sustainable-ai-knowledge-base-cs-education-2026|Shen 等人（2026）]]）；發布之後必須有人維護系統（[[programming-its|Deriyeva 等人（2026）]]記錄了一個小型博士生團隊、工作進行中即已存在的安全暴露，以及可觀的合規負擔）；而開放授權是一項許可，不是一個可用的產品——讓已釋出的系統維持可用的維護工作，落在打造它的[[educational-technology-developers|教育科技開發者]]身上，而他們的經費與誘因，決定機構在補助結束時繼承的是一個可分叉的儲存庫、一個持續維護的產品，還是兩者皆無。
+- **負擔。** 本地代管需要許多機構沒有的硬體與專業能力；品質與[[pedagogical-safety|安全]]並非開箱即得——開放模型在特定素養上可能落後人類基線（[[mllm-scientific-visualization-literacy|Phuoc 等人，2026]]），而量化會提高幻覺率，除非加以緩解（[[shen-sustainable-ai-knowledge-base-cs-education-2026|Shen 等人（2026）]]）；發布之後必須有人維護系統（[[programming-its|Deriyeva 等人（2026）]]記錄了一個小型博士生團隊、工作進行中即已存在的安全暴露，以及可觀的合規負擔）；而開放授權是一項許可，不是一個可用的產品。讓已釋出的系統維持可用的維護工作，落在打造它的[[educational-technology-developers|教育科技開發者]]身上，而他們的經費與誘因，決定機構在補助結束時繼承的是一個可分叉的儲存庫、一個持續維護的產品，還是兩者皆無。
 
-## 將開放付諸實踐
+## 對實務的意涵
 
 - **對講師與機構：** 採用一套系統之前，除了程式碼，也要檢查*內容*的授權——MIT 程式碼配 CC BY 教科書是可重用的，但寬鬆授權並不保證家教路徑、題庫或翻譯存在。當學生資料在法律上不能離開校園時，優先選用開放模型（[[lata-ferpa-compliant-local-llm-autograder|Rodríguez（2026）]]、[[programming-its|Deriyeva 等人（2026）]]），但要*在你的*任務上對模型做基準測試，而不是信任通用排行榜（[[cdpk-pedagogy-benchmark-llms|Lelièvre 等人，2025]]）。要為試行之後有人執行與評估系統編列預算。
 - **對開發者與研究者：** 把整套東西釋出——OATutor 的端到端發布（程式碼、內容、實驗工具）是這批文獻不斷獎勵的可複製性標準。把提示與抽取結構描述和權重一起釋出（[[programming-its|Deriyeva 等人（2026）]]、[[kar-mathbuddy-affective-math-tutoring-2025|Kar 等人（2025）]]）。報告運算與碳排（[[aied-carbon-footprint-reporting|Eimler 等人，2026]]）。讓助理立基於開放授權的語料，使來源可查、調整合法（[[shen-sustainable-ai-knowledge-base-cs-education-2026|Shen 等人（2026）]]）。若準確率與能耗都重要，使用量化感知微調而非單純量化，並保持程式碼與內容授權相容。

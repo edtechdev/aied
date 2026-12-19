@@ -1,7 +1,7 @@
 ---
 title: "开放教育"
 created: "2026-10-28T20:30:00-04:00"
-updated: "2026-11-29T14:08:50-05:00"
+updated: "2026-12-19T13:30:44-05:00"
 type: concept
 technology: [open-source, generative-ai]
 pedagogy: [active-learning, collaborative-learning]
@@ -13,10 +13,14 @@ level: [higher ed, adult learning]
 confidence: high
 connected_resources: [okstate-ai-oer-case-studies-doers-2026]
 translation_of: concepts/open-education
-source_updated: "2026-11-22T12:10:00-05:00"
+source_updated: "2026-12-15T17:05:00-05:00"
 translation_note: "本页是英文页面的机器翻译，尚未经母语者审校。"
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: translation
+    date: "2026-12-19"
+    agent: hermes-agent
   - model: deepseek/deepseek-v4.1-flash-1017
     role: translation
     date: "2026-11-29"
@@ -55,9 +59,9 @@ connected_articles: [beznosko-local-ai-rag-physics-oer-2026, powell-chatbot-enha
 
 ## 开放究竟覆盖了什么
 
-开放教育资源是在允许再利用、修订、改写与再分发的许可下发布的内容。这一领域其余的一切都处于这项许可、以及为其署名之义务的下游。[[gonzalez-miy-active-learning-mentoring-ai-oer-2026|González Miy（2026）]]展示了一个小项目里这项义务的样子：11 名参与者在线上工作两周，产出一个 6 页的网站、一个[[conversational-ai|聊天机器人]]、一本手册与 5 个视频教程，以 CC BY-NC-SA 发布；成品的资源包在透明性上得分很高，而在许可、可复现性、可适配性与可访问性上只得中等。名义上开放，使用上部分开放。
+开放教育资源是在允许再利用、修订、改写与再分发的许可下发布的内容。这一领域其余的一切都处于这项许可、以及为其署名之义务的下游。[[gonzalez-miy-active-learning-mentoring-ai-oer-2026|González Miy（2026）]]展示了一个小项目里这项义务的样子：11 名参与者在线上工作两周，产出一个 6 页的网站、一个[[conversational-ai|聊天机器人]]、一本手册与 5 个视频教程，以 CC BY-NC-SA 发布；成品的资源包在透明性上得分很高，而在许可、可复现性、可适配性与[[accessibility|可访问性]]上只得中等。名义上开放，使用上部分开放。
 
-许可文献之所以细密，是因为失败也细密。[[ryu-developing-ai-literacy-oer-2026|Ryu（2026）]]依据一个目的抽样的语料——16 篇核心论文、17 篇扩展论文与 36 条定向参考文献——为评审开放许可的 AI 素养材料构建了一套 7 原则[[rubrics|评分标准]]。[[atenas-oer-digital-public-goods-2026|Atenas、Farrow、Caldwell、Costello 与 Havemann（2026）]]主张，治理的单位应当从资源移到承载资源的基建设施，因为一堆没有受维护平台支撑的单个文件构成的公地，是碎片化问题而不是公地。
+许可文献之所以细密，是因为失败也细密。[[ryu-developing-ai-literacy-oer-2026|Ryu（2026）]]依据一个目的抽样的语料——16 篇核心论文、17 篇扩展论文与 36 条定向参考文献——为评审开放许可的 AI 素养材料构建了一套 7 原则[[rubrics|评分标准]]。[[atenas-oer-digital-public-goods-2026|Atenas、Farrow、Caldwell、Costello 与 Havemann（2026）]]主张，[[governance|治理]]的单位应当从资源移到承载资源的基建设施，因为一堆没有受维护平台支撑的单个文件构成的公地，是碎片化问题而不是公地。
 
 ## 生成成本崩塌与数字公共产品的转向
 
@@ -65,7 +69,7 @@ connected_articles: [beznosko-local-ai-rag-physics-oer-2026, powell-chatbot-enha
 
 [[tlili-double-edged-sword-oer-generative-ai-2026|Tlili、Farrow、Bozkurt、Amiel、Wiley 与 Downes（2026）]]把这一转向组织在 5 个框定问题周围，并得出一个令人不安的法律读法。由于美国版权局认为仅有提示词不足以构成作者身份，一份纯由 AI 生成的资源可能落入公有领域，按严格读法便默认合格为开放。他们对相反方向的失败所用的词是 openwashing（开放洗白）：一份人工制品被呈现为开放，而其训练数据、流水线或许可不开放。作者身份问题在成为许可问题之前先是一个法律问题，而[[legal-issues-and-risks|法律与版权的一面]]既贯穿所有权，也同样贯穿不当行为。
 
-这批文献中的政策回应是重新分类。Atenas 及其同事提议把 OER 当作数字公共产品，这就把补救办法从生产更多内容，转向建设受公共治理的非商业基础设施。他们用 ROAM-X 原则与 FAIR 数据标准来衡量这套基础设施，并描绘了一个已经容纳逾 20 亿件开放许可作品与 303 项互联网普遍性指标的图景。对于一个在内容生产上花掉二十年的运动来说，这是一次站得住脚的转向。
+这批文献中的[[educational-policy-ai|政策]]回应是重新分类。Atenas 及其同事提议把 OER 当作数字公共产品，这就把补救办法从生产更多内容，转向建设受公共治理的非商业基础设施。他们用 ROAM-X 原则与 FAIR 数据标准来衡量这套基础设施，并描绘了一个已经容纳逾 20 亿件开放许可作品与 303 项互联网普遍性指标的图景。对于一个在内容生产上花掉二十年的运动来说，这是一次站得住脚的转向。
 
 开放的制度理由也从自主性一面提出。[[panda-editorial-digital-transformation-open-education-2026|Panda（2026）]]在一篇社论中主张，开放与灵活学习中的数字化转型是教学转型而非技术采纳，一项技术只有与本地语境中恰当的教学法相契合时才赢得可信度。[[rodes-paragarino-oer-generative-ai-framework-2026|Rodés-Paragarino 与 Atenas（2026）]]把它变成一套 7 支柱框架，用于 OER 与生成式 AI 的负责任整合，其构建依据是文献分析加上专家验证，以及 2025 年 12 月在毕尔巴鄂与 81 名参与者共同进行的参与式工作坊。
 
@@ -92,6 +96,10 @@ connected_articles: [beznosko-local-ai-rag-physics-oer-2026, powell-chatbot-enha
 本批次有两篇论文谈的是生产系统而非政策。[[peng-personalized-recommendation-oer-2026|Peng（2026）]]为 OER 开发了一个混合深度推荐器，在 2,400 条交互记录上报告 93.6% 的准确率、92.5% 的精确率、91.0% 的召回率与 90.2 的 F1 值。它自己的对比表显示，BERT4Rec 基线在召回率相同的情况下 F1 为 90.8，而数据集一节把用户数、条目数与稀疏度留作占位符。建模上的主张是克制的；这个模式却似曾相识——相对一个强基线的改进，比标题所暗示的要小。
 
 第二篇提醒我们，一个生成系统可以是开放的，而它的内容是封闭的。OATutor 把一个 MIT 代码库与 CC BY 的 OpenStax 代数教材配对，这意味着代码与内容的许可必须靠设计保持兼容。这一条技术义务，正是开源与开放教育关系最清晰的实践形态：对象不同，法律机制相同，而兼容性约束落在同时组装两者的人身上。
+
+## 实践启示
+
+教师在使用 AI 构建资源时，可以把有许可的层次与模型生成的层次分开，因为生成的文本可能并不具备许可所需依附的作者身份。项目负责人可以把一个受训助手保留在课程内，以一本开放教材及其文档为依据，让工具扩展资源而不是取代资源。政策制定者可以资助受维护的公共基础设施，而不是资助更多内容，把开放资源当作需要治理者的数字公共产品，而不是又一个由拨款资助的文件。管理者在宣称开放带来益处时，可以报告改编与再利用，与完成率和满意度并列，因为改编正是许可证所增加、而证据很少检验的东西。研究者可以检验第二家机构能否修订、翻译或本地化一份资源，因为“开放会重新分配能力”这类主张被断言得多、被证明得少。教学设计师可以在作业开始前就商定谁拥有学生已发表的作品、谁同意其发布，并把这两项都记录下来。
 
 ## 常见误解
 

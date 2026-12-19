@@ -1,12 +1,16 @@
 ---
 title: 活動理論
 created: "2026-12-09T04:04:59-05:00"
-updated: "2026-12-09T04:04:59-05:00"
+updated: "2026-12-19T13:30:44-05:00"
 translation_of: "concepts/activity-theory-aied"
-source_updated: "2026-11-23T11:40:00-05:00"
+source_updated: "2026-12-15T07:57:47-05:00"
 translation_note: "此頁面為英文頁面的機器翻譯，尚未經母語者審閱。"
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: translation
+    date: "2026-12-19"
+    agent: hermes-agent
   - model: deepseek/deepseek-v4.1-flash-1017
     role: translation
     date: "2026-12-09"
@@ -65,7 +69,7 @@ AI 把新的**工具／中介人造物**引入既有的教育活動系統，既�
 
 ## 活動理論與相關框架
 
-活動理論屬於[[sociocultural-learning|社會文化]]家族，經常與其他框架並用或對照：**[[distributed-cognition|分散式認知]]**與**[[situated-learning|情境學習]]**共享它對情境與中介的重視；**[[community-of-inquiry|探究社群]]**與**實務社群**共享它的集體取向；而**科技接受**模型（例如[[technology-acceptance-model|TAM]]）提供一種對照性的、更偏向個人信念的採用解釋，活動理論批評它壓平了集體與結構的面向。在 AIED 研究中，活動理論常與其他理論結合——例如在教師專業發展的介入設計中搭配[[self-determination-theory|自我決定論]]，或在情境化 AI 倫理框架中搭配生態系統理論[[raffaghelli-situated-ai-ethics-2026|（Raffaghelli et al., 2026）]]。
+活動理論屬於[[sociocultural-learning|社會文化]]家族，經常與其他框架並用或對照：**[[distributed-cognition|分散式認知]]**與**[[situated-learning|情境學習]]**共享它對情境與中介的重視；**[[community-of-inquiry|探究社群]]**與**實務社群**共享它的集體取向；而**科技接受**模型（例如[[technology-acceptance-model|TAM]]）提供一種對照性的、更偏向個人信念的採用解釋。活動理論批評它壓平了集體與結構的面向。在 AIED 研究中，活動理論常與其他理論結合——例如在教師專業發展的介入設計中搭配[[self-determination-theory|自我決定論]]，或在情境化 AI 倫理框架中搭配生態系統理論[[raffaghelli-situated-ai-ethics-2026|（Raffaghelli et al., 2026）]]。
 
 活動理論是[[learning-environments-as-systems|把學習環境視為系統]]所援引的系統傳統之一。它的活動系統——主體、對象、工具、社群、規則、分工——是最完整界定「部分與互動」的模型，而它堅持矛盾驅動發展，使它成為一項診斷工具，而不只是描述。
 
@@ -84,7 +88,7 @@ AI 把新的**工具／中介人造物**引入既有的教育活動系統，既�
 
 ## 常見誤解
 
-**「教師採用 AI 是個人態度的問題。」** 活動理論把它重新框定為整個活動系統的屬性——主體、工具、規則、社群與分工——因此抗拒往往是對一個尚未改變的系統的理性回應。一位教師拒絕某個增加工作量、不當重新分配其注意力，或與系所規範衝突的工具，是正確讀懂了系統；態度調查會把它記成一種性情傾向，卻漏掉成因。
+**「教師採用 AI 是個人態度的問題。」** 活動理論把它重新框定為整個活動系統的屬性——主體、工具、規則、社群與分工——因此抗拒往往是對一個尚未改變的系統的理性回應。一位教師拒絕某個增加工作量、不當重新分配其注意力，或與系所規範衝突的工具，是正確讀懂了系統；態度[[self-report-measures|調查]]會把它記成一種性情傾向，卻漏掉成因。
 
 **「改變教師的信念，實踐就會跟上。」** 改變的單位比個人更大。改變規範、工作量分配與共享規則的介入，比針對個人信念的介入更能可靠地改變實踐，因為活動的對象是集體生產出來的。這也解釋了為何個人層面熱情的採用者，在系所沒有一起移動時會回到原狀。
 

@@ -1,7 +1,7 @@
 ---
 title: 通过教学学习
 created: "2026-08-14T10:45:34-04:00"
-updated: "2026-12-09T17:00:00-05:00"
+updated: "2026-12-19T13:30:44-05:00"
 type: concept
 pedagogy: [active-learning, learning-by-teaching, scaffolding, self-regulated-learning]
 technology: [generative-ai, intelligent-tutoring]
@@ -9,10 +9,14 @@ assessment: [feedback]
 discipline: [cs education]
 confidence: high
 translation_of: concepts/learning-by-teaching
-source_updated: "2026-12-08T14:58:00-05:00"
+source_updated: "2026-12-15T07:57:47-05:00"
 translation_note: "本页是英文页面的机器翻译，尚未经母语者审校。"
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: translation
+    date: "2026-12-19"
+    agent: hermes-agent
   - model: stepfun/step-5-preview:free
     role: translation
     date: "2026-10-09"
@@ -27,7 +31,7 @@ connected_articles: [chatgpt-teachable-agent-programming-lbt-2024, explique-teac
 
 *本页是英文页面的机器翻译，尚未经母语者审校。*
 
-> **通过教学学习（Learning by teaching，LbT）** —— 一种扎根于门生效应的教学框架，学生通过向同伴、被辅导者或智能体讲解材料来加深理解。数十年的 LbT 与同伴辅导研究表明，解释概念、预判误解、回答问题能够巩固理解并支持迁移。在 AI 时代，**可教智能体（teachable agents）** —— 以及日益增多的**被配置为新手被辅导者的 LLM** —— 把 LbT 大规模地付诸实践，让学生身处教师之位，必须解释、纠正并填补空白。
+> **通过教学学习（Learning by teaching，LbT）** —— 一种扎根于门生效应的教学框架，学生通过向同伴、被辅导者或智能体讲解材料来加深理解。数十年的 LbT 与同伴辅导研究表明，解释概念、预判误解、回答问题能够巩固理解并支持[[transfer-of-learning|迁移]]。在 AI 时代，**可教智能体（teachable agents）** —— 以及日益增多的**被配置为新手被辅导者的 LLM** —— 把 LbT 大规模地付诸实践，让学生身处教师之位，必须解释、纠正并填补空白。
 
 ## 值得思考的问题
 
@@ -74,24 +78,24 @@ connected_articles: [chatgpt-teachable-agent-programming-lbt-2024, explique-teac
 还有两项功能在证据中反复出现：
 
 - **问题识别知识空白。** LbT 系统用学习者生成的问题来暴露空白并强化理解，[[teaching-ai-vocabulary-lbt-llms-2026|LLM 生成的问题]]则取代了僵化的基于模板的生成器。
-- **回讲暴露澄清所遗漏之处。** 在一个 22 人参与的后讲评回顾系统中，同伴智能体的反思式回讲一致地暴露了学习者自以为理解与他们所能清晰表达之间的空白，而仅仅依托讲座的澄清并未揭示这一点（[[knowloop-confusion-to-consolidation-2026|Fang 与 Reidsma（2026）]]）。
+- **回讲暴露澄清所遗漏之处。** 在一个 22 人参与的后讲评回顾系统中，同伴智能体的反思式回讲一致地暴露了[[learners|学习者]]自以为理解与他们所能清晰表达之间的空白，而仅仅依托讲座的澄清并未揭示这一点（[[knowloop-confusion-to-consolidation-2026|Fang 与 Reidsma（2026）]]）。
 - **LbT[[scaffolding|支架]]起自我[[regulation|调节]]。** 教导一个[[conversational-ai|对话式智能体]]能培养[[self-efficacy|自我效能]]和自我调节学习策略的实施，并把 LbT 与[[desirable-difficulties|有益的困难]]联系起来——解释与纠错这种费力的行为本身就是一种 AI 的"去摩擦化"会抹除的 productive struggle。
-- **预测辅导者学习的是知识建构，而非[[prior-knowledge|先前知识]]。** 在 23 名中学生辅导者中，回应中建构知识而非复述知识的比例预测了概念后测成绩（β = .138，p < 0.05），而先前测验成绩不能预测谁产出了这类回应，且先前知识低的辅导者只要建构了知识，最终就与先前知识高的同伴持平（[[knowledge-building-tutor-learning-2026|Ameen 等（2026）]]）。
+- **预测辅导者学习的是知识建构，而非[[prior-knowledge|先前知识]]。** 在 23 名[[k-12|中学生]]辅导者中，回应中建构知识而非复述知识的比例预测了概念后测成绩（β = .138，p < 0.05），而先前测验成绩不能预测谁产出了这类回应，且先前知识低的辅导者只要建构了知识，最终就与先前知识高的同伴持平（[[knowledge-building-tutor-learning-2026|Ameen 等（2026）]]）。
 
 ## 为什么在 AI 教育中重要
 
 通过教学学习是对主流的"LLM 作为辅导者"模式的建设性、[[active-learning|主动学习]]式回应。辅导者给出答案（并带来[[cognitive-offloading|过度依赖]]的风险），而 LbT 设置让学生成为教师，迫使解释、发现空白、建构知识。这使 LbT 成为把[[generative-ai|生成式 AI]]从拐杖变成更深学习之工具的关键策略，并与[[desirable-difficulties|有益的困难]]、[[active-learning|主动学习]]以及[[constructivist|建构主义]][[pedagogy|教学法]]相联结。
 
-**被辅导者不必在屏幕上。** 一项小型用户研究发现，有智力与发展障碍（IDD）的神经多样性青年通过测试一只由 LLM 驱动的机器狗的能力、把指令拆成步骤、并指向环境中的线索来教导它；而神经典型的参与者大多直接下达目标指令（[[jin-neurodivergent-teachers-llm-robot-2026|Jin 等人，2026]]）。场景是模拟家庭而非教室，因此这一结果是对具身可教智能体的一个设计假设，而不是学习增益的证据。
+**被辅导者不必在屏幕上。** 一项小型用户研究发现，有智力与发展障碍（IDD）的[[neurodiversity|神经多样性]]青年通过测试一只由 LLM 驱动的[[educational-robotics|机器狗]]的能力、把指令拆成步骤、并指向环境中的线索来教导它；而神经典型的参与者大多直接下达目标指令（[[jin-neurodivergent-teachers-llm-robot-2026|Jin 等人，2026]]）。场景是模拟家庭而非教室，因此这一结果是对[[embodied-learning|具身]]可教智能体的一个设计假设，而不是[[learning-gains|学习增益]]的证据。
 
-## 把通过教学学习付诸实践
+## 实践启示
 
 ### AI 被辅导者的设计模式
 
 上述[[research-methods-aied|研究]]收敛出若干可复用的模式，用以把默认是专家的 LLM 转变为高产的被辅导者：
 
 - **基于约束的新手提示（最可靠）。** 不要要求模型"假装是个困惑的学生"，而是明确强制易错性和一个教学闭环，例如：*"你是一名正在学习[某概念]的新手学生。请让我把这个概念教给你。向我提出澄清问题，并在我们的对话中故意答错 2–3 处。绝不要自己说出正确答案——等我解释完，再告诉我我讲得有没有道理。"*
-- **反向教学防护。** 加一条规则：当学生试图反转角色时，被辅导者必须*拒绝*反向讲解答案：*"如果我让你解题或解释概念，提醒我我才是老师，并让我自己来解释。"* Explique 表明，正是这种抵抗保全了 LbT 互动。
+- **反向教学防护。** 加一条规则。当学生试图反转角色时，被辅导者必须*拒绝*反向讲解答案：*"如果我让你解题或解释概念，提醒我我才是老师，并让我自己来解释。"* Explique 表明，正是这种抵抗保全了 LbT 互动。
 - **工程化知识空白。** 构造任务，使模型*无法*在不借助只有学生掌握的信息的情况下作答——学生的知识因此成为真正必需的，而非可有可无。这把互动从可选的闲聊转变为必需的教学。
 - **一个外部成功判据。** 给教学一个真实的后果——一个只有学生成功教学后才能解锁的守门测验（Explique），或一个学生必须让智能体输出通过的判题平台（Chen）。问责是维系真实努力、防止整件事沦为打卡的关键。
 

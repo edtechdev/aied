@@ -1,12 +1,16 @@
 ---
 title: 學習歷程檔案
 created: "2026-12-09T03:55:14-05:00"
-updated: "2026-12-09T03:55:14-05:00"
+updated: "2026-12-19T13:30:44-05:00"
 translation_of: "concepts/eportfolio"
-source_updated: "2026-11-22T12:10:00-05:00"
+source_updated: "2026-12-15T07:57:47-05:00"
 translation_note: "此頁面為英文頁面的機器翻譯，尚未經母語者審閱。"
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: translation
+    date: "2026-12-19"
+    agent: hermes-agent
   - model: deepseek/deepseek-v4.1-flash-1017
     role: translation
     date: "2026-12-09"
@@ -23,7 +27,7 @@ connected_articles: [ni-lam-multiliteracies-ai-portfolio-2026, sutama-chatgpt-ep
 ---
 *此頁面為英文頁面的機器翻譯，尚未經母語者審閱。*
 
-> **學習歷程檔案** —— 學習者作品、反思與成就證據的數位集合，用於[[assessment|評量]]、學習與評鑑。在 AI 時代，學習歷程檔案已成為一種相對**耐得住 AI、也能接受 AI 協助**的評量形式：它們捕捉學習的*過程*（推理、草擬、反思），而不只是最終成品，因此在「成品作為代理指標」崩解之際更顯價值；而[[generative-ai|生成式 AI]] 也能支持其建構、[[feedback|回饋]]與評鑑。
+> **學習歷程檔案** —— [[learners|學習者]]作品、反思與成就證據的數位集合，用於[[assessment|評量]]、學習與評鑑。在 AI 時代，學習歷程檔案已成為一種相對**耐得住 AI、也能接受 AI 協助**的評量形式：它們捕捉學習的*過程*（推理、草擬、反思），而不只是最終成品，因此在「成品作為代理指標」崩解之際更顯價值；而[[generative-ai|生成式 AI]] 也能支持其建構、[[feedback|回饋]]與評鑑。
 
 ## 值得思考的問題
 
@@ -41,7 +45,7 @@ connected_articles: [ni-lam-multiliteracies-ai-portfolio-2026, sutama-chatgpt-ep
 研究顯示，學習歷程檔案在有效的 AI 整合與評量重新設計中日益居於核心。
 
 - **歷程檔案評量相對能耐得住生成式 AI。** [[zhan-boud-du-authentic-assessment-scoping-review-2025|Zhan, Boud & Du（2025）]] 指出，**社會貢獻歷程檔案**與具有可稽核來源鏈的共創成品，是對生成式 AI 最具抵抗力的真實性評量形式之一。[[beyond-detection-authentic-assessment-ai-2025|Beyond detection（2025）]] 同樣建議以**附註解的歷程檔案／口試／錄影走查**即時探問推理，仿效專業實務。
-- **AI 協助的歷程檔案評量。** [[ni-lam-multiliteracies-ai-portfolio-2026|Ni & Lam（2026）]] 研究學生對**AI 協助的歷程檔案評量**用於多元識讀發展的知覺，顯示 AI 能支持歷程檔案的*過程*（回饋、草擬、反思）並提升投入，而學生也會批判地評估[[ai-feedback-quality|AI 回饋]]。
+- **AI 協助的歷程檔案評量。** [[ni-lam-multiliteracies-ai-portfolio-2026|Ni & Lam（2026）]] 研究學生對**AI 協助的歷程檔案評量**用於多元識讀發展的知覺，顯示 AI 能支持歷程檔案的*過程*（回饋、草擬、反思）並提升[[student-engagement|投入]]，而學生也會批判地評估[[ai-feedback-quality|AI 回饋]]。
 - **ChatGPT ＋學習歷程檔案用於[[language-learning|語言學習]]。** [[sutama-chatgpt-eportfolio-speaking-2026|Laksana et al. (2026)]] 把 ChatGPT 與歷程檔案評量（CEA 模式）結合，用於 EFL 口說：MANOVA 顯示口說表現（F(1)=48.554, p<.001）與[[feedback-literacy|回饋素養]]（F(1)=16.135, p<.001）皆有顯著增益，歷程檔案同時支持口說能力，以及有效運用回饋所需的[[metacognition|後設認知]]能力。
 - **歷程檔案作為 AI 時代的評量策略。** [[responsible-assessment-ai-era-stanford-2026|Responsible assessment（2026）]] 主張從一次性測驗轉向**運用歷程檔案的持續嵌入式評量**與能力本位取徑。[[pbl-structural-conditions-ai-2026|Rowe（2026）]] 指出，歷程檔案（搭配口試與受觀察的實作）是「成品作為代理指標已崩解」時，如何大規模評量這個未解問題的部分答案。
 - **歷程檔案作為可評判的學習軌跡。** [[learn-framework-responsible-genai-pbl-2026|Uden & Hwang（2026）]] 把**個人學習歷程檔案**當作 LEARN 架構的一項機制——可評判的學習軌跡（歷程檔案、AI 使用揭露），使對 AI 的依賴變得透明可稽核。

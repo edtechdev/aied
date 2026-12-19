@@ -1,16 +1,20 @@
 ---
 title: 技术
 created: "2026-08-19T18:10:00-04:00"
-updated: "2026-12-12T12:21:12-05:00"
+updated: "2026-12-19T13:30:44-05:00"
 type: concept
 foundations: [agentic-ai]
 technology: [ai-technologies, educational-nlp, educational-robotics, generative-ai, knowledge-graph, llm, multimodal, prompt-engineering, rag, reinforcement-learning, simulation]
 confidence: high
 translation_of: concepts/ai-technologies
-source_updated: "2026-12-11T21:48:23-05:00"
+source_updated: "2026-12-15T17:05:00-05:00"
 translation_note: "本页是英文页面的机器翻译，尚未经母语者审校。"
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: translation
+    date: "2026-12-19"
+    agent: hermes-agent
   - model: stepfun/step-5-preview:free
     role: translation
     date: "2026-10-09"
@@ -32,7 +36,7 @@ connected_articles: [beyond-chatgpt-stem-ai-tool-mapping-2026, agentic-ai-educat
 - 你可以是一位出色的教育者而不必能构建一个 LLM——但本页论证，你的技术选择仍然塑造 AI 在你的课堂上能与不能做什么。底层技术可能在哪些方面悄悄改变学生的学习，即便你从不看代码？
 - 一个常见假设是，模型就是全部——但检索增强生成（RAG）与提示工程这类技术，正是为控制与锚定 LLM 产出而存在。在往下读之前，当你要求一个 AI"更准确"或"用这个来源"时，你认为引擎盖下实际发生的是什么？
 - RAG 被描述为一项减少幻觉、提升安全的核心技术。为何你认为，把相关知识取回来给 AI 的答案"锚定"，对教育比对比如闲聊更重要——而这种锚定失败时会出什么问题？
-- 本页声称，技术选择体现教学假设：一个建立在苏格拉底式提示上的导师与学习者一起推理，而一个答案生成模型可能只是交出解答。你能想起一个似乎"预设"了某种教学哲学的 AI 工具吗——而它与你实际想教或想学的方式是否契合？
+- 本页声称，技术选择体现教学假设：一个建立在苏格拉底式提示上的导师与[[learners|学习者]]一起推理，而一个答案生成模型可能只是交出解答。你能想起一个似乎"预设"了某种教学哲学的 AI 工具吗——而它与你实际想教或想学的方式是否契合？
 - 除原始准确率之外，本页建议 AI 系统应在可靠性、教学法与公平上受评。你怀疑多数人（包括许多教育者）在判断一个 AI 工具是否"好用"时，默认用的是哪个头条指标，而它为何可能藏得比揭示的多？
 - 智能体式 AI 被描述为把 AI 从"一个响应提示的工具"移向"一个主动的协作者"。一个自行发起并编排多步工作流的系统，可能如何改变你作为教师或学习者所负责的东西——而谁对它问责？
 
@@ -50,7 +54,7 @@ connected_articles: [beyond-chatgpt-stem-ai-tool-mapping-2026, agentic-ai-educat
 - **模拟环境与远程实验室。** [[simulation|模拟]]与[[virtual-and-augmented-reality|沉浸式环境]]提供那些否则昂贵、危险或不可得的练习；[[virtual-labs|虚拟与远程实验室]]是实验室的情形，在这里软件必须复现器材，以及器材本应教会的那套推理。
 - **基于知识的系统。** [[knowledge-graph|知识图谱]]与 [[educational-nlp|教育 NLP]]表征并处理领域知识，日益与 LLM 结合，用于有锚定、可解释的辅导。
 
-一种以功能为单位的分类法，比一列模型架构更能走进教师[[educational-development|专业发展]]。[[jaksic-engaging-high-school-teachers-ai-2025|Jaksic、Ansaf 与 Massey（2025）]]为九名高中教师组织了一场为期一天的工作坊，围绕六类 AI 应用——分类、识别、记忆、决策、优化与预测——每一类都配上教师已经在用的一个应用，从垃圾邮件过滤到信用评分。教师入场时对 AI 是否是威胁意见分裂，40% 认为是，40% 尚未决定，而每一位参与者都报告学到了新东西。组织单位是系统做什么，这是教师在课堂工具中能认出来的，而不必知道它是如何被训练的。
+一种以功能为单位的分类法，比一列模型架构更能走进教师[[educational-development|专业发展]]。[[jaksic-engaging-high-school-teachers-ai-2025|Jaksic、Ansaf 与 Massey（2025）]]为九名[[secondary-education|高中]]教师组织了一场为期一天的工作坊，围绕六类 AI 应用——分类、识别、记忆、决策、优化与预测——每一类都配上教师已经在用的一个应用，从垃圾邮件过滤到信用评分。教师入场时对 AI 是否是威胁意见分裂，40% 认为是，40% 尚未决定，而每一位参与者都报告学到了新东西。组织单位是系统做什么，这是教师在课堂工具中能认出来的，而不必知道它是如何被训练的。
 
 ## 技术与方法
 
@@ -71,7 +75,7 @@ connected_articles: [beyond-chatgpt-stem-ai-tool-mapping-2026, agentic-ai-educat
 
 **研究注意力集中在一个狭窄的工具生态切片上。** 把 85 款 AI 工具与 STEM 与工程文献对照映射，[[beyond-chatgpt-stem-ai-tool-mapping-2026|Terkowsky 等（2026）]]发现只有 36 款在研究里可见，而[[conversational-ai|对话式 AI]]/LLM 占 927 条论文—工具连接中的 73.7%，另有 23 篇出版物处于一个既有的实验室情境中。
 
-## 对 AI 教育的含义
+## 实践启示
 
 - **技术素养支持批判性使用：**理解底层模型与技术，帮助教育者与学习者用好 AI 并批判地评估它（见 [[ai-literacy|AI 素养]]）。
 - **按教学意图选择技术：** AI 系统与技术应跟随 [[pedagogy|教学策略]]，而非相反。

@@ -1,12 +1,16 @@
 ---
 title: 利害關係人
 created: "2026-12-09T03:18:34-05:00"
-updated: "2026-12-09T03:18:34-05:00"
+updated: "2026-12-19T13:30:44-05:00"
 translation_of: "concepts/stakeholders"
-source_updated: "2026-12-04T10:35:49-05:00"
+source_updated: "2026-12-15T07:57:47-05:00"
 translation_note: "此頁面為英文頁面的機器翻譯，尚未經母語者審閱。"
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: translation
+    date: "2026-12-19"
+    agent: hermes-agent
   - model: deepseek/deepseek-v4.1-flash-1017
     role: translation
     date: "2026-12-09"
@@ -21,7 +25,7 @@ connected_articles: [genai-student-experiences-uk-he-survey-2026, ai-uk-higher-e
 ---
 *此頁面為英文頁面的機器翻譯，尚未經母語者審閱。*
 
-> **利害關係人** —— 參與[[ai-education|教育中的 AI]]、受其影響，並對其負有責任的各方人員，也是界定「有哪些行動者」的傘形概念。[[ai-education|教育中的 AI]] 是一個多重利害關係人的領域：使用 AI 的學習者、把 AI 整合進教學的[[teacher-role|教師]]與[[educational-development|教職員]]、治理 AI 的[[administrator|行政人員]]、圍繞 AI 打造學習經驗的教學設計者，以及監管 AI 的政策制定者。每個群體都有各自的需求、能力、角色與視角，而這些群體正是 AI 工具被設計、部署與評估時所處的人性脈絡。
+> **利害關係人** —— 參與[[ai-education|教育中的 AI]]、受其影響，並對其負有責任的各方人員，也是界定「有哪些行動者」的傘形概念。[[ai-education|教育中的 AI]] 是一個多重利害關係人的領域：使用 AI 的[[learners|學習者]]、把 AI 整合進教學的[[teacher-role|教師]]與[[educational-development|教職員]]、治理 AI 的[[administrator|行政人員]]、圍繞 AI 打造學習經驗的教學設計者，以及監管 AI 的政策制定者。每個群體都有各自的需求、能力、角色與視角，而這些群體正是 AI 工具被設計、部署與評估時所處的人性脈絡。
 
 ## 值得思考的問題
 
@@ -62,7 +66,7 @@ connected_articles: [genai-student-experiences-uk-he-survey-2026, ai-uk-higher-e
 
 身分認同是利害關係人版圖的人性錨點：它是 AI 對每個群體都必須支持（而非侵蝕）的東西，也是把原本各自分立的角色頁面串連起來的構念——尤其是[[learner-identity|學習者身分認同]]、[[agency|能動性]]與[[teacher-role|教師角色]]。能動性關乎*控制*，身分認同關乎*自我*，因此 AI 設計必須同時保住兩者：對自身學習的控制，以及在該領域中穩固而具作者性的自我感。
 
-## 對教育中 AI 的意涵
+## 對實務的啟示
 
 - **為完整的利害關係人集合而設計：** 有效的[[ai-education|教育中的 AI]] 必須服務學習者、支持教師、為行政人員提供資訊，並與政策對齊——而不只是最佳化單一群體。
 - **建立依角色而異的能力：** 教師、學生、設計者與領導者各自需要量身打造的 AI 素養與支持（見[[ai-literacy|AI 素養]]、[[teacher-ai-competency|教師 AI 能力]]、[[educational-development|教學專業發展]]）。
@@ -71,7 +75,7 @@ connected_articles: [genai-student-experiences-uk-he-survey-2026, ai-uk-higher-e
 
 ## 常見誤解
 
-**「教育中 AI 的利害關係人對同一個結果有共同利益。」** 他們的利益經常直接衝突，而同一個功能依角色而有不同讀法：學生的「個人化支持」可能同時是教師的「誠信風險」。假設有共同目標的設計流程，會在不經意間偏袒說話最大聲的人，把這個張力「解決」掉。
+**「教育中 AI 的利害關係人對同一個結果有共同利益。」** 他們的利益經常直接衝突，而同一個功能依角色而有不同讀法。學生的「個人化支持」可能同時是教師的「誠信風險」。假設有共同目標的設計流程，會在不經意間偏袒說話最大聲的人，把這個張力「解決」掉。
 
 **「讓每個利害關係人團體都有發言權就能解決衝突。」** 諮詢不等於加權。設計問題在於如何讓每一項關切獲得**真正的份量，而不是讓最大聲者勝出**，這是程序問題：誰做決定、憑什麼證據、有何申訴途徑，而不是溝通問題。
 

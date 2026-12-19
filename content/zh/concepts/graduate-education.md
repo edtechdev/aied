@@ -1,7 +1,7 @@
 ---
 title: "研究生教育"
 created: "2026-11-18T03:23:01-05:00"
-updated: "2026-12-12T12:20:19-05:00"
+updated: "2026-12-19T13:30:44-05:00"
 type: concept
 pedagogy: [professional-training, self-regulated-learning, scaffolding, metacognition, collaborative-learning]
 technology: [generative-ai, llm, simulation, intelligent-tutoring, learning-analytics]
@@ -9,6 +9,10 @@ level: [graduate, higher ed]
 confidence: medium
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: translation
+    date: "2026-12-19"
+    agent: hermes-agent
   - model: deepseek/deepseek-v4.1-flash-1017
     role: translation
     date: "2026-11-29"
@@ -18,7 +22,7 @@ ai_assist:
     date: "2026-11-18"
     agent: hermes-agent
 translation_of: concepts/graduate-education
-source_updated: "2026-12-11T18:44:48-05:00"
+source_updated: "2026-12-15T07:57:47-05:00"
 translation_note: "本页是英文页面的机器翻译，尚未经母语者审校。"
 connected_concepts: [academic-integrity, assessment-validity, ai-literacy, cognitive-offloading, evaluative-judgment, professional-training, medical-education, business-education, career-development-and-readiness, oral-assessment]
 connected_articles: [genai-medical-education-transformation-review-2026, packard-thinking-partner-framework-adult-learners-2026, issa-teamwork-framework-academic-integrity-2024, genai-dependence-research-creativity-2026, giancotti-data-provenance-health-ai-curricula-2026, ai-tutor-modality-randomized-field-experiment-2026, assigned-ai-preclass-student-engagement-2026, llm-grading-assistants-public-health-2026, genai-cognitive-offloading-learner-agency-review-2026, patrick-ai-higher-order-thinking-systematic-review-2025, morales-cevallos-ai-forensic-science-education-2026, luo-ai-readiness-graduate-research-self-efficacy-2026, guanilo-pareja-genai-doctoral-supervision-2026, chen-genai-self-directed-learning-graduate-seminar-2026, zaripova-genai-self-regulation-neuroai-competence-2026, idea-model-doctoral-education-genai-2026]
@@ -26,7 +30,9 @@ connected_articles: [genai-medical-education-transformation-review-2026, packard
 
 *本页是英文页面的机器翻译，尚未经母语者审校。*
 
-> **综合**：研究生教育是这样一个层次：AI 不再只是学习辅助，而开始与学位所认证的作品相竞争——学位论文的一章、一次诊断判读、一次临床接诊、一篇招生文书。现有的研究集中于专业与临床项目，在那里，辅导、模拟病人与决策支持带来短期收益；也集中于[[assessment|评估]]文献，在那里，同样的工具削弱了无人监督文本的证据价值。导师指导是研究最少、后果却最重大的情境，其证据如今虽有测量但仍属相关性证据，多数指导仍是设计论证。
+> **研究生教育** —— 学士学位之后的高级学习，涵盖硕士、博士或专业学位项目，候选者在其中学习提出问题、产出证据并为自己的结论辩护。
+
+> **综合**：研究生教育是这样一个层次：AI 不再只是学习辅助，而开始与学位所认证的作品相竞争——学位论文的一章、一次诊断判读、一次临床接诊、一篇招生文书。现有的研究集中于专业与临床项目，在那里，辅导、[[simulation|模拟病人]]与决策支持带来短期收益；也集中于[[assessment|评估]]文献，在那里，同样的工具削弱了无人监督文本的证据价值。导师指导是研究最少、后果却最重大的情境，其证据如今虽有测量但仍属相关性证据，多数指导仍是设计论证。
 
 ## 值得思考的问题
 
@@ -46,7 +52,7 @@ connected_articles: [genai-medical-education-transformation-review-2026, packard
 
 一件打磨光洁的成品，过去是作者理解了这项工作的合理证据。[[generative-ai|生成式 AI]] 打破了这一推断，因此回应之道是重新设计那些让推理变得可见的情境，而不是去监管成品本身。
 
-- **研究会议可以被设计成暴露推理的场域。** Prunuske 与 Adams-Phillips 为实验室会议提出三个窗口：[[metacognition|元认知]]校准、概念解释与协作意义建构，每个窗口都配有诊断性问题。他们的示例案例是一份从未见过培养箱日志的 AI 摘要，以及一位保持沉默的技术员。这是一篇没有任何数据的观点文章（[[prunuske-cognitive-windows-research-meetings-2026|Prunuske and Adams-Phillips (2026)]]）。
+- **研究会议可以被设计成暴露推理的场域。** Prunuske 与 Adams-Phillips 为实验室会议提出三个窗口：[[metacognition|元认知]]校准、概念解释与[[collaborative-learning|协作]]意义建构，每个窗口都配有诊断性问题。他们的示例案例是一份从未见过培养箱日志的 AI 摘要，以及一位保持沉默的技术员。这是一篇没有任何数据的观点文章（[[prunuske-cognitive-windows-research-meetings-2026|Prunuske and Adams-Phillips (2026)]]）。
 
 - **披露记录的是使用，并不确立担保。** Mirończuk 把例行委托与[[cognitive-offloading|认知委托]]区分开来：后者的产出会决定哪些主张或方法算数。约 70% 被分析的期刊设有 [[educational-policy-ai|AI 政策]]，然而自 2023 年以来，明确披露只出现在约 0.1% 的出版物中（[[authorial-warrant-ai-supported-scholarship-2026|Mirończuk (2026)]]）。
 
@@ -60,13 +66,13 @@ connected_articles: [genai-medical-education-transformation-review-2026, packard
 
 ## 导师指导关系承载着什么
 
-导师指导是 AI 就绪要么变成研究能力、要么停留在个人倾向的地方。在一项对 19 所中国大学 425 名硕士生的调查中，受试者全是 AI 常规使用者，就绪促进因素经由感知到的导师支持与 AI 信任抵达[[self-efficacy|研究自我效能]]，而非直接影响。导师支持路径为 β = 0.201，就绪的直接路径不显著，导师支持与自我效能有最强的直接关联（[[luo-ai-readiness-graduate-research-self-efficacy-2026|Luo 等（2026）]]）。担心可靠性与过度依赖的学生报告了更高的 AI 信任，作者把这一点解读为批判性审视而非回避。该设计为横断面自陈，因此这条路径是关联而非因果。
+导师指导是 AI 就绪要么变成研究能力、要么停留在个人倾向的地方。在一项对 19 所中国大学 425 名硕士生的调查中，受试者全是 AI 常规使用者，就绪促进因素经由感知到的导师支持与 [[trust|AI 信任]]抵达[[self-efficacy|研究自我效能]]，而非直接影响。导师支持路径为 β = 0.201，就绪的直接路径不显著，导师支持与自我效能有最强的直接关联（[[luo-ai-readiness-graduate-research-self-efficacy-2026|Luo 等（2026）]]）。担心可靠性与过度依赖的学生报告了更高的 AI 信任，作者把这一点解读为批判性审视而非回避。该设计为横断面自陈，因此这条路径是关联而非因果。
 
-原创研究中的伦理边界穿过任务，而不是工具。[[guanilo-pareja-genai-doctoral-supervision-2026|Guanilo Pareja 等（2026）]]论证，语法帮助与头脑风暴不同于未加说明的分析或综合，因此按工具而非按功能命名的规则会误伤。他们对 61 份文献的综述认为披露必要但不充分：如果候选人无法为文本背后的推理辩护，即使声明了使用仍然不成立。机器评语按设计就是暂定的，作者提出把治理作为一个在博士各里程碑上复审的循环。他们的主张是解释性的，供检验而非作为已测量的效应提出。
+原创研究中的伦理边界穿过任务，而不是工具。[[guanilo-pareja-genai-doctoral-supervision-2026|Guanilo Pareja 等（2026）]]论证，语法帮助与头脑风暴不同于未加说明的分析或综合，因此按工具而非按功能命名的规则会误伤。他们对 61 份文献的综述认为披露必要但不充分：如果候选人无法为文本背后的推理辩护，即使声明了使用仍然不成立。机器评语按设计就是暂定的，作者提出把[[governance|治理]]作为一个在博士各里程碑上复审的循环。他们的主张是解释性的，供检验而非作为已测量的效应提出。
 
-一项单组研讨课显示这类收益多么容易被夸大。13 名研究生在一门 16 周课程中，在所有应答上自我导向学习从 80.62 升至 87.38，但只有八份记录可以匹配，且没有运行无辅助测试（[[chen-genai-self-directed-learning-graduate-seminar-2026|Chen（2026）]]）。该文可用的建议是程序性的：在使用工具之前陈述目标与初始判断，然后解释接受或拒绝了什么，以及在没有辅助的情况下能做到什么。
+一项单组研讨课显示这类收益多么容易被夸大。13 名研究生在一门 16 周课程中，在所有应答上[[self-directed-learning|自我导向学习]]从 80.62 升至 87.38，但只有八份记录可以匹配，且没有运行无辅助测试（[[chen-genai-self-directed-learning-graduate-seminar-2026|Chen（2026）]]）。该文可用的建议是程序性的：在使用工具之前陈述目标与初始判断，然后解释接受或拒绝了什么，以及在没有辅助的情况下能做到什么。
 
-层次差异在多数研究省略的那项比较中最为清楚。在一所技术大学的 381 名学生中，研究生在伦理与学术自主性上领先本科生 d = 1.47，在 AI 使用上领先 d = 1.29，而一旦伦理与自我调节进入模型，使用频率便不再预测能力（[[zaripova-genai-self-regulation-neuroai-competence-2026|Zaripova 等（2026）]]）。因此，一个项目可以为研究生设计的培养目标是判断力，而不是接触量。
+层次差异在多数研究省略的那项比较中最为清楚。在一所技术大学的 381 名学生中，研究生在伦理与学术[[agency|自主性]]上领先本科生 d = 1.47，在 AI 使用上领先 d = 1.29，而一旦伦理与[[self-regulated-learning|自我调节]]进入模型，使用频率便不再预测能力（[[zaripova-genai-self-regulation-neuroai-competence-2026|Zaripova 等（2026）]]）。因此，一个项目可以为研究生设计的培养目标是判断力，而不是接触量。
 
 ## 专业与临床项目
 
@@ -96,7 +102,7 @@ connected_articles: [genai-medical-education-transformation-review-2026, packard
 
 就业能力文献大体上是一种承诺。一项对 46 份出版物的综合，通过认知投入、[[self-efficacy|自我效能]]与[[career-development-and-readiness|职业适应力]]来组织从 AI 支持的学习到就业的路径，随后发现几乎一切被测量的东西都位于近端：投入、信心、感知到的就业能力。很少有研究真正测量就业（[[kong-ai-employability-cognitive-engagement-2026|Kong and Zhang (2026)]]）。
 
-素养构念的界定好于它的测量。Zhi、Yang 与 Huang 访谈了 14 位指导硕士与博士生的教授，推导出五个维度：从认知基础与操作技能，到[[critical-thinking|高阶思维]]、元认知反思与伦理责任。他们的 15 题量表对 308 名研究生做了拟合，但每个指标都只是单一的自陈条目（[[zhi-modeling-measuring-graduate-genai-literacy-2026|Zhi (2026)]]）。
+素养构念的界定好于它的测量。Zhi、Yang 与 Huang 访谈了 14 位指导硕士与博士生的教授，推导出五个维度：从认知基础与操作技能，到[[critical-thinking|高阶思维]]、元认知[[reflection|反思]]与伦理责任。他们的 15 题量表对 308 名研究生做了拟合，但每个指标都只是单一的自陈条目（[[zhi-modeling-measuring-graduate-genai-literacy-2026|Zhi (2026)]]）。
 
 两项[[curriculum-design|课程]]发现对导师很重要。在 36 个美国健康 AI 项目中，按作者设定的标准，80.6% 教授[[ethics|伦理]]、22.2% 教授数据来源，且 76.1% 的具名授课者来自计算学科，来自社会科学或[[humanities-education|人文学科]]的仅占 3.3%。在中国 1,157 名研究生中，功能性 GenAI 依赖与更高的[[self-report-measures|自陈]]研究[[creativity|创造力]]相关（β = 0.457），远强于存在性依赖（β = 0.147），其中批判性思维承载了功能性路径约 85% 的效应。
 

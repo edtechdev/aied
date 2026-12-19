@@ -1,7 +1,7 @@
 ---
 title: 教学伙伴关系
 created: "2026-08-31T09:45:00-04:00"
-updated: "2026-12-09T17:00:00-05:00"
+updated: "2026-12-19T13:30:44-05:00"
 type: concept
 foundations: [agency, curriculum-design, learning-design, teacher-role]
 pedagogy: [collaborative-learning, pedagogical-partnerships, pedagogy, student-engagement]
@@ -10,10 +10,14 @@ audience: [instructors, learners, instructional designers, administrators]
 level: [higher ed, k 12]
 confidence: high
 translation_of: concepts/pedagogical-partnerships
-source_updated: "2026-12-04T10:35:49-05:00"
+source_updated: "2026-12-15T07:57:47-05:00"
 translation_note: "本页是英文页面的机器翻译，尚未经母语者审校。"
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: translation
+    date: "2026-12-19"
+    agent: hermes-agent
   - model: deepseek/deepseek-v4.1-flash-1017
     role: translation
     date: "2026-11-29"
@@ -37,7 +41,7 @@ connected_articles: [guided-inquiry-genai-course-policy-2026, lo-co-creating-cus
 ## 值得思考的问题
 
 - 当你设计一门课、一份作业或一项政策时，通常由谁来做决定——谁的视角被排除在外？如果受这些决定影响最大的人是真正的协作者而非接受者，会有什么不同？
-- 一个常见假设是学生缺乏为教学设计作贡献的专长。然而伙伴关系 [[research-methods-aied|研究]]认为，学生是自己作为学习者之经验的专家。在一个学生正当的经验性专长与教师的学科专长之间，界线在哪里？
+- 一个常见假设是学生缺乏为教学设计作贡献的专长。然而伙伴关系 [[research-methods-aied|研究]]认为，学生是自己作为[[learners|学习者]]之经验的专家。在一个学生正当的经验性专长与教师的学科专长之间，界线在哪里？
 - "伙伴关系"这个词可以掩盖真实的权力差异——一个被要求"共同设计"课程的学生，仍然依赖教师给成绩和推荐信。什么条件使伙伴关系是真实的而非表演性的？
 - 在生成式 AI 时代，学生常被框定为作弊者或受害者。把他们重新框定为设计 AI 使用与政策的伙伴，会怎样改变被造出的工具，以及教育者与学生之间的对话？
 - 伙伴关系可以延伸到整班、小组或个人。哪种形式最公平，又有哪些实际与资源约束限制了更广泛的参与？
@@ -85,7 +89,7 @@ connected_articles: [guided-inquiry-genai-course-policy-2026, lo-co-creating-cus
 教学伙伴关系与若干相邻概念相关但不同：
 
 - **[[agency|学习者主体性]]与 [[self-directed-learning|自我导向学习]]：** 伙伴关系通过让学生对学什么、怎么学有发言权来支持学习者主体性，并与自我导向学习重叠。然而伙伴关系根本上是*关系性的*——主体性与方向是通过师生关系而非在孤立中涌现的。有些框架把这概念化为存在于学生与教师之间关系中的"共享主体性"，而不是单独存在于任何一方之内。
-- Anastasia（2026）命名了这种伙伴关系所需的八个条件——教师在场、信任、心理安全、对话、声音与选择、有意义的反馈、反思与共同责任——并论证选择本身不创造自主：学生可能被递上一堆选项，却缺乏运用它们的信息、信心或心理安全（[[anastasia-shared-agency-partnership-framework-2026|Anastasia（2026）]]）。
+- Anastasia（2026）命名了这种伙伴关系所需的八个条件——教师在场、信任、心理安全、对话、声音与选择、有意义的[[feedback|反馈]]、[[reflection|反思]]与共同责任——并论证选择本身不创造自主：学生可能被递上一堆选项，却缺乏运用它们的信息、信心或心理安全（[[anastasia-shared-agency-partnership-framework-2026|Anastasia（2026）]]）。
 - **[[collaborative-learning|协作学习]]：** 两者都涉及一起工作，但协作学习通常指学生在一项设计好的活动中*彼此*学习，而教学伙伴关系则以学生和教师共同协作教育本身的*设计*为中心。
 - **[[student-engagement|学生参与]]：** 伙伴关系是一种深度参与形式，但参与描述的是学生对学习的卷入，而伙伴关系描述的是一种改变了的权力关系，学生在其中分担塑造那种学习的责任。
 - **[[teacher-role|教师角色]]：** 伙伴关系把教师的角色从唯一权威与知识守门人，重新定义为共同设计者与智识向导，而不削弱教师专长。

@@ -1,7 +1,7 @@
 ---
 title: "Repertoire"
 created: "2026-11-19T10:52:00-05:00"
-updated: "2026-11-19T10:52:00-05:00"
+updated: "2026-12-19T13:30:44-05:00"
 type: resource
 summary: "一个用于构建分步式 AI 作业的 Web 应用：教师设定模型的角色以及学生使用的门槛，学生身份则被排除在模型的上下文之外。"
 url: https://repertoirebuilder.org/
@@ -21,6 +21,10 @@ translation_of: resources/repertoire
 source_updated: "2026-11-19T10:52:00-05:00"
 translation_note: "本页是英文页面的机器翻译，尚未经母语者审校。"
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: translation
+    date: "2026-12-19"
+    agent: hermes-agent
   - model: qwen/qwen4-max:free
     role: translation
     date: "2026-11-19"

@@ -16,12 +16,16 @@ verified: [citation]
 connected_concepts: [ai-literacy, cognitive-psychology, early-childhood-elementary-ai-education, parents-and-families, metacognition, limitations-in-aied-research, k-12, adult-learning]
 title: "Compass Collaborative"
 summary: "哈佛教育研究院的一項計畫，把關於 AI 與人類發展的研究與實務連結起來，提供涵蓋 0–2 歲至 26–40 歲九個年齡層的 AI 依年齡指引，以及一幅收錄 1,965 篇論文的 Explore the Evidence 證據地圖。"
-updated: "2026-12-16T20:53:22-05:00"
+updated: "2026-12-19T13:30:44-05:00"
 translation_of: "resources/ai-guidance-by-age"
 source_updated: "2026-12-16T14:34:11-05:00"
 translation_note: "此頁面為英文頁面的機器翻譯，尚未經母語者審閱。"
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: translation
+    date: "2026-12-19"
+    agent: hermes-agent
   - model: deepseek/deepseek-v4.1-flash-1017
     role: translation
     date: "2026-12-02"

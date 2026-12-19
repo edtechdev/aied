@@ -1,9 +1,9 @@
 ---
 title: 學習者身分
 created: "2026-12-02T21:30:00-05:00"
-updated: "2026-12-09T17:00:00-05:00"
+updated: "2026-12-19T13:30:44-05:00"
 translation_of: "concepts/learner-identity"
-source_updated: "2026-12-06T09:17:55-05:00"
+source_updated: "2026-12-15T07:57:47-05:00"
 translation_note: "此頁面為英文頁面的機器翻譯，尚未經母語者審閱。"
 type: concept
 foundations: [agency, learner-identity]
@@ -17,6 +17,10 @@ connected_concepts: [learners, agency, self-efficacy, motivation, self-determina
 connected_articles: [ting-ai-learning-ownership-purpose-2026, guarded-adoption-genai-higher-education-2026, t2i-competence-paradox-2026, shame-guilt-ai-regulation-computing-education, lodge-adaptive-capabilities-genai-future-2026, elsayed-pedagogical-symbiosis-posthuman-learner, ai-pedagogical-accompaniment-amico, zhan-boud-du-authentic-assessment-scoping-review-2025, paternalistic-filter-llm-history-education, laidlaw-genai-identity-crisis-faculty-2026, teaching-the-teachers-genai-tpk-review-2026, genai-professionalization-metaphors-2026, synthetic-position-self-authorship-2026, vibe-coding-design-diversity-2026, kim-solo-game-development-autoethnography-2026, cheung-science-identity-ai-chatbots-systematic-review-2026]
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: translation
+    date: "2026-12-19"
+    agent: hermes-agent
   - model: deepseek/deepseek-v4.1-flash-1017
     role: translation
     date: "2026-12-02"
@@ -25,7 +29,7 @@ ai_assist:
 
 *此頁面為英文頁面的機器翻譯，尚未經母語者審閱。*
 
-> **學習者身分** —— 學習者對自己是誰（以及自己正在成為誰）持續演變的理解，涵蓋學科、專業、創作與學術身分。在[[ai-education|教育中的 AI]]裡，[[generative-ai|生成式 AI]]同時從兩個方向壓向學習者身分：它既能*支持*身分形塑（[[scaffolding|鷹架]]出學科歸屬感與信心），也能*威脅*它（侵蝕自認的作者身分、能力感與真實的學習）。理解學習者身分，是設計出肯定而非磨蝕學習者自我感的 AI 的核心。
+> **學習者身分** —— 學習者對自己是誰（以及自己正在成為誰）持續演變的理解，涵蓋學科、專業、創作與學術身分。在[[ai-education|教育中的 AI]]裡，[[generative-ai|生成式 AI]]同時從兩個方向壓向學習者身分：它既能*支持*身分形塑（[[scaffolding|鷹架]]出學科歸屬感與信心），也能*威脅*它（侵蝕自認的作者身分、能力感與真實的學習）。理解學習者身分，是設計出肯定而非磨蝕[[learners|學習者]]自我感的 AI 的核心。
 
 ## 值得思考的問題
 
@@ -56,18 +60,18 @@ ai_assist:
 ## 研究中的身分
 
 - **創作身分：** **[[t2i-competence-paradox-2026|文字轉圖像的能力悖論]]**捕捉了易用性如何侵蝕藝術與設計學生以工藝為基礎的身分。
-- **科學身分具領域特定性——而工具本身也能成為認可者。** 一項涵蓋 19 項 AI 聊天機器人應用於[[science-education|科學教育]]之實證研究的系統性回顧發現，多數設計以學生對科學的興趣為目標，而該領域精煉後的科學身分模型另外加入學科的認識論情意、科學實踐中的能力，以及被同儕與聊天機器人認可為「科學人」這一項。沒有任何受回顧的研究訓練聊天機器人以這種方式辨識學生，儘管認可正是使工具成為身分形塑參與者、而不只是內容來源的成分（[[cheung-science-identity-ai-chatbots-systematic-review-2026|Cheung，2026]]）。
+- **科學身分具領域特定性——而工具本身也能成為認可者。** 一項涵蓋 19 項 AI [[conversational-ai|聊天機器人]]應用於[[science-education|科學教育]]之實證研究的[[meta-analysis-systematic-review|系統性回顧]]發現，多數設計以學生對科學的興趣為目標，而該領域精煉後的科學身分模型另外加入學科的認識論情意、科學實踐中的能力，以及被同儕與聊天機器人認可為「科學人」這一項。沒有任何受回顧的研究訓練聊天機器人以這種方式辨識學生，儘管認可正是使工具成為身分形塑參與者、而不只是內容來源的成分（[[cheung-science-identity-ai-chatbots-systematic-review-2026|Cheung，2026]]）。
 - **感受到的作者身分可以與實際原創性脫鉤。** 使用 AI 架設網站的設計學生把自己的作者身分評得很高（67/100，滿意度 6.4/7，自評品質 6.1/7），但這些評分沒有對應到任何可測量的東西：他們的設計比沒有 AI 時更同質，而感受到的作者身分與測得的原創性相關僅 r ≤ +0.13（[[vibe-coding-design-diversity-2026|Boussioux 等人，2026]]）。
 - **專業身分：** 多項研究處理 AI 對**專業身分**的影響——例如 **[[lodge-adaptive-capabilities-genai-future-2026|Lodge 等人（2026）]]**主張，畢業生需要*調適能力*（[[ai-literacy|AI 素養]]、[[distributed-cognition|分散式認知]]、[[metacognition|後設認知]]），正是為了在 AI 整合的未來維持可行的專業身分，而不是被自己的工具所定義——或因工具而被排除在外。對生成式 AI 的判斷會依時間脈絡分裂，正如它也會依作者身分分裂：受訪者認為 AI 用於學習並不恰當，用於未來的專業工作卻正當或屬預期——「當學生時我必須學習，當專業人士時我必須產出」（[[sun-governing-genai-policy-cross-national-2026|Sun 等人（2026）]]）。
 - **後人類與混合身分：** **[[elsayed-pedagogical-symbiosis-posthuman-learner|Elsayed（2026）]]**理論化**後人類學習者**，其認知確實是混合的，並分散於[[biology-education|生物]]系統與人工系統之間——這是對認知 AI 時代身分形塑本身的重新框定。
 - **學生身分與學術身分：** **[[zhan-boud-du-authentic-assessment-scoping-review-2025|真實性評量]]**的[[research-methods-aied|研究]]與身分相關，因為要求真實、個人化表現的[[assessment|評量]]任務，能幫助學生把自己看成有能力的實作者；**[[paternalistic-filter-llm-history-education|歷史教育研究]]**則顯示家長式的 AI 使用如何形塑學生在建構自己作為學科探究者身分時的方式。
-- **學生如何框定工具，形塑了他們正在成為的專業者。** 只把生成式 AI 描述為社會情緒夥伴的學生，其對專業學習的反思比那些同時把它框定為技術、學習材料或結構的學生更不細緻（[[genai-professionalization-metaphors-2026|Bohmer 等人，2026]]）。
+- **學生如何框定工具，形塑了他們正在成為的專業者。** 只把生成式 AI 描述為社會情緒夥伴的學生，其對專業學習的[[reflection|反思]]比那些同時把它框定為技術、學習材料或結構的學生更不細緻（[[genai-professionalization-metaphors-2026|Bohmer 等人，2026]]）。
 
 - **審慎採用：把選擇性的 AI 使用當成身分保護。** [[guarded-adoption-genai-higher-education-2026|Zagami（2026）]]調查澳洲某大學的 484 名學生，發現成就較高的學生回報*較低*的主動[[generative-ai|生成式 AI]]投入、對 AI 較低的正面情感、較低的[[self-report-measures|自評學習]]影響，以及較低的 AI 相關疏離，其中關聯最強的是自評學習影響 rho = -0.395、正面情感 rho = -0.359。他們的開放式回答描述的使用是選擇性的（釐清、摘要、工作流程支援）、經過查核的，並且從屬於自己的判斷；題項層級的結果也顯示，他們更同意依賴 AI 會妨礙[[critical-thinking|批判性思考]]與獨立的[[problem-solving|問題解決]]。作者把這讀成身分工作：對那些把自己看成成功學習者的自我理解建立在自身努力與判斷上的學生而言，為 AI 使用劃界，是在保衛身分所依賴的[[agency|認知能動性]]——這也意味著這個模式既不是科技恐懼，也不是低度投入。
-- **宣稱的目的不一定能支配一項 AI 決定。** [[ting-ai-learning-ownership-purpose-2026|Ting 等人（2026）]]訪談 14 名大學生，並逐份編碼學生的[[self-determination-theory|目的]]——一種對自身之外有所貢獻、對個人有意義的意向——與其 AI 選擇之間的關係。只有部分人建立了連結：一位拒絕 AI，因為其環境與人力成本與她的目的相衝突；三位讓未來的專業身分形塑選擇（「這對有一天將走上社會的那個心理師的我有所貢獻」）。其他同樣有清楚目的感的人並未建立這種連結，把目的與 AI 描述成「有點是分開的」，因此，擁有一個要保護的身分，並不等於會去動用它。該論文也區分了學生讓作品保留為己有的理由——技能發展、[[evaluative-judgment|擁有感與自豪]]、道德上的反對——這些理由透過不同機制而來，不應被併成單一動機。
+- **宣稱的目的不一定能支配一項 AI 決定。** [[ting-ai-learning-ownership-purpose-2026|Ting 等人（2026）]]訪談 14 名[[undergraduate-education|大學生]]，並逐份編碼學生的[[self-determination-theory|目的]]——一種對自身之外有所貢獻、對個人有意義的意向——與其 AI 選擇之間的關係。只有部分人建立了連結：一位拒絕 AI，因為其環境與人力成本與她的目的相衝突；三位讓未來的專業身分形塑選擇（「這對有一天將走上社會的那個心理師的我有所貢獻」）。其他同樣有清楚目的感的人並未建立這種連結，把目的與 AI 描述成「有點是分開的」，因此，擁有一個要保護的身分，並不等於會去動用它。該論文也區分了學生讓作品保留為己有的理由——技能發展、[[evaluative-judgment|擁有感與自豪]]、道德上的反對——這些理由透過不同機制而來，不應被併成單一動機。
 
 - **能力可以先於歸屬感出現。** 一項為期 73 天的自我民族誌顯示，一位生物資訊教育者在陌生領域中打造遊戲時，[[generative-ai|生成式 AI]]提供了能力，卻沒有提供身分：歸屬感來自實踐社群的參與與反覆的意義建構，而取得它以人類的步調進行（[[kim-solo-game-development-autoethnography-2026|Kim，2026]]）。
-- 拒絕也是身分工作：在五位有色人種的中學學徒中，不使用 AI 是為了宣示控制、遵循機構規定，或表達認知價值，而中性的 AI 回應則產生一種「文化扁平」，使他們的經驗不被看見（[[gyekye-selves-apprenticeship-2026|Gyekye，2026]]）。
+- 拒絕也是身分工作：在五位有色人種的[[secondary-education|中學]]學徒中，不使用 AI 是為了宣示控制、遵循機構規定，或表達認知價值，而中性的 AI 回應則產生一種「文化扁平」，使他們的經驗不被看見（[[gyekye-selves-apprenticeship-2026|Gyekye，2026]]）。
 
 ## 與學習者能動性的關係
 
@@ -87,6 +91,15 @@ ai_assist:
 ## 與相關概念的連結
 
 學習者身分連結到[[agency|能動性]]（身分透過能動的作者實踐而體現）、[[self-efficacy|自我效能]]（支撐身分的能力信念）、[[motivation|動機]]與[[self-determination-theory|自我決定論]]（身分形塑滿足了自主與能力的需求）、[[student-experience|學生經驗]]與[[student-engagement|學生投入]]，以及[[stem-education|STEM 教育]]（學科身分在其中既是關鍵成果，也是持續就讀的預測因子）。它也受[[situated-learning|情境學習]]與[[critical-pedagogy|批判教育學]]形塑（身分作為參與，也作為充滿權力關係的協商），並連結到[[authentic-assessment|真實性評量]]（讓學習者得以實際表現、從而主張某種身分的任務）。它在[[higher-ed|高等教育]]與[[k-12]]的相關性，橫跨學校教育與專業準備。有兩個構念與它最接近：[[belonging|歸屬感]]，即學生是否算得上其所提供之身分的那個社群的一員；以及[[mindset|心態]]，即身分所依賴的能力是否被視為可發展的。
+
+## 對實務的意涵
+
+- 教師可以要求學生解釋一件成品背後的選擇，因為使用 AI 的設計學生雖然對自己的作者身分評價很高，產出卻變得更相似。
+- 教師可以在每份作業上明確說明 AI 的界線，並點名它保護的是什麼，因為含糊的規定讓學生把學位本身描述為貶值了。
+- 教師可以要求學生說出工具在任務中扮演什麼角色，因為把它框定為不只是夥伴的學生，對自己專業學習的反思更深入。
+- 教師發展人員可以為教師挪出空間，檢視生成式工具如何改變他們自身的學科作者身分，因為身分未定的教師較無法支持學生的身分。
+- 學程主任可以安排在社群面前展示作品的認可活動，因為身分透過參與與被記名的貢獻而形成，程度不下於透過內容表徵。
+- 教師可以邀請學生把一項 AI 決定連結到他們所抱持的更大目的，因為許多學生除非被問，會把那兩項承諾分開。
 
 ## 常見誤解
 

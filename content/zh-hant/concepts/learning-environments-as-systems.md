@@ -1,9 +1,9 @@
 ---
 title: 學習環境作為系統
 created: "2026-12-02T21:30:00-05:00"
-updated: "2026-12-02T21:30:00-05:00"
+updated: "2026-12-19T13:30:44-05:00"
 translation_of: "concepts/learning-environments-as-systems"
-source_updated: "2026-11-30T07:47:13-05:00"
+source_updated: "2026-12-17T09:52:30-05:00"
 translation_note: "此頁面為英文頁面的機器翻譯，尚未經母語者審閱。"
 type: concept
 foundations: [ai-education, learning-design]
@@ -18,6 +18,10 @@ connected_faqs: [ai-inclusive-equitable-teaching]
 connected_articles: [teeni-control-ai-by-design-human-learning-2026, mishra-control-vs-agency-history-2025, leveraging-complex-systems-leading-for-transformative-change, new-systems-of-learning-for-distance-learning-institutions-a-six-study-review-of, gnadlinger-educator-perspectives-its-design-2026, assessment-feedback-trilemma-model-2026, trikonet-trivalence-co-creativity-2026, pandey-davies-he-governance-administrative-ai-2026, ai-higher-ed-service-delivery-systematic-review-2026, nyale-ai-integrated-workplaces-digital-capability-2026, metacognitive-learning-scenarios-taxonomy, in-the-loop-educational-ai-learning-sciences-2026, videla-why-education-cannot-be-automated-2026, watson-generative-ai-meaning-mediating-infrastructure-2026, zhao-genai-literacy-administrative-work-2026, learner-agency-ai-simulation-2026, cheeseman-human-in-the-loop-humanness-higher-ed-2026, activity-theory-teachers-adoption-ai-sem-2026]
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: translation
+    date: "2026-12-19"
+    agent: hermes-agent
   - model: deepseek/deepseek-v4.1-flash-1017
     role: translation
     date: "2026-12-02"
@@ -30,16 +34,16 @@ ai_assist:
 
 ## 值得思考的問題
 
-- 某門課程引入聊天機器人，該處的成果改善，但整個學程沒有。是哪個層級產生了效果？而評量測量的又是哪個層級？
+- 某門課程引入[[conversational-ai|聊天機器人]]，該處的成果改善，但整個學程沒有。是哪個層級產生了效果？而評量測量的又是哪個層級？
 - 教師對 AI 工具的抗拒，是教師、課程還是機構的屬性？每一種答案對「你會改變什麼」分別意味著什麼？
 - [[teeni-control-ai-by-design-human-learning-2026|Te'eni 與同事]] 要求每個系統層級都有各自獨立的控制—回饋迴路。在你的情境中，這種迴路會在哪裡缺席？
-- [[new-systems-of-learning-for-distance-learning-institutions-a-six-study-review-of|Rienties 與同事]] 在開放大學耗時 18 個月、進行六個設計本位研究循環，才宣稱有成效。這個時間軸告訴你教育 AI 的改變發生在哪個層級？
+- [[new-systems-of-learning-for-distance-learning-institutions-a-six-study-review-of|Rienties 與同事]] 在開放大學耗時 18 個月、進行六個[[design-based-research|設計本位研究]]循環，才宣稱有成效。這個時間軸告訴你教育 AI 的改變發生在哪個層級？
 - 儀表板向教師報告，卻未提供任何據以行動的方式。那是回饋迴路嗎？缺少了什麼？
 - [[leveraging-complex-systems-leading-for-transformative-change|Dawson 與 Pardo]] 將生成式 AI 視為複雜性問題，而非推廣問題。在你的機構裡，是什麼決定了一個成功的試辦會擴散還是夭折？
 
 ## 引言
 
-大多數關於教育中 AI 的研究都寫在單一層級上。一項研究測量學習者、或一門課程、或一個機構，而層級通常是以方法上的便利出現：那是剛好可用的人、那是工具能觸及的範圍、那是預算所在之處。此處描述的立場將這個選擇視為理論性的。學習環境是一個由巢狀層級構成的系統——正在做任務的學習者、承載期望與評量的課程、有規則與工作負荷的機構，以及設定何者被允許與資助的政策環境——而這些層級相互作用。在某一層級引入的事物會傳播到其他層級，而在某一層級觀察到的事物，可能是在另一層級產生的。
+大多數關於教育中 AI 的研究都寫在單一層級上。一項研究測量[[learners|學習者]]、或一門課程、或一個機構，而層級通常是以方法上的便利出現：那是剛好可用的人、那是工具能觸及的範圍、那是預算所在之處。此處描述的立場將這個選擇視為理論性的。學習環境是一個由巢狀層級構成的系統——正在做任務的學習者、承載期望與評量的課程、有規則與工作負荷的機構，以及設定何者被允許與資助的政策環境——而這些層級相互作用。在某一層級引入的事物會傳播到其他層級，而在某一層級觀察到的事物，可能是在另一層級產生的。
 
 這個主張並不新。它是若干彼此並不互相引用的研究領域中的共同線索。它們包括 [[teeni-control-ai-by-design-human-learning-2026|Te'eni、Yahav 與 Schwartz（2026）]] 對系統理論的引入、[[mishra-control-vs-agency-history-2025|教育中 AI 的歷史即控制史]]、[[leveraging-complex-systems-leading-for-transformative-change|教育中的複雜性領導]]、對行政 AI 的社會技術解讀（[[pandey-davies-he-governance-administrative-ai-2026|Pandey 與 Davies]]），以及對教育科技的活動理論與行動者網路分析。缺少的是一個把這個共同動作放在一處的頁面：**指認層級、說明什麼跨越層級，並據此設計或測量。**
 
@@ -51,7 +55,7 @@ ai_assist:
 
 在**學習者與任務層級**，單位是與教材、工具或模型互動的個人。多數證據位於此層級：學習者的[[agency|能動性]]、[[self-regulated-learning|自我調節]]、[[help-seeking|求助]]、工具提供的[[scaffolding|鷹架]]，以及一則[[feedback|回饋]]訊息是否改變學習者下一步的行動。這也是工具效果最易測量、最難歸因的層級，因為學習者帶著[[prior-knowledge|先備知識]]、與該科目的歷史，以及參與或不參與的理由而來。
 
-在**課程層級**，單位是一段設計好的序列：學習成果、活動、評量、評分規準、節奏，以及教學大綱悄然設定的期望。這才是[[assessment|評量設計]]實際發生的地方，也是效度、信度與可行性之間的[[assessment-feedback-trilemma-model-2026|三難]]被解決或懸而未決的地方。[[gnadlinger-educator-perspectives-its-design-2026|Gnadlinger 與 Kriglstein（2026）]] 說明這個層級為何容易被描述得規格不足：[[intelligent-tutoring|智慧型家教系統]]的標準藍圖——領域、學習者、家教與介面——描述的是一個為學習者而建、卻遺漏了必須操作它的教育者的系統。在 21 項課堂 ITS 研究中，他們以五個視角萃取出 435 項陳述，而教育者視角產出最多。
+在**課程層級**，單位是一段設計好的序列：學習成果、活動、評量、評分規準、節奏，以及教學大綱悄然設定的期望。這才是[[assessment|評量設計]]實際發生的地方，也是[[assessment-validity|效度]]、信度與可行性之間的[[assessment-feedback-trilemma-model-2026|三難]]被解決或懸而未決的地方。[[gnadlinger-educator-perspectives-its-design-2026|Gnadlinger 與 Kriglstein（2026）]] 說明這個層級為何容易被描述得規格不足：[[intelligent-tutoring|智慧型家教系統]]的標準藍圖——領域、學習者、家教與介面——描述的是一個為學習者而建、卻遺漏了必須操作它的教育者的系統。在 21 項課堂 ITS 研究中，他們以五個視角萃取出 435 項陳述，而教育者視角產出最多。
 
 在**機構層級**，單位是一個組織：工作負荷、規則、採購、[[governance|治理]]、學術與專業人員之間的勞動分工，以及工具必須在其中存續的基礎設施。這是[[change-management|變革]]發生或不發生的地方，也是[[shadow-ai|影子 AI]]——未經機構知情而採用的工具——作為治理徵候而非紀律問題浮現的地方。[[institutional-ai-infrastructure|機構基礎設施]]與[[educational-policy-ai|政策]]設定了課程層級決定被做出的限制條件。
 
@@ -65,13 +69,13 @@ ai_assist:
 
 **一般系統理論與控制論。** [[teeni-control-ai-by-design-human-learning-2026|Te'eni、Yahav 與 Schwartz（2026）]] 引入系統理論——von Bertalanffy、Simon 的《人工科學》、Churchman 的探究系統——以使監督變得明確。在他們的論述中，人—AI 系統有三個角色：其價值由系統服務的委託人、在人與機器之間委派的系統管理者，以及固定結構與規則的設計者。控制因此不是單一迴路，而是數個：每個系統層級與每種運作模式都需要自己的控制—回饋迴路，而這些迴路必須與上一層級的目標與價值對齊。他們的示範是一個設計案例，而非測量過的評估——Fusion，一個論壇訊息分類器，在八次迭代後達到人機一致，卻未報告任何比較結果。[[mishra-control-vs-agency-history-2025|Mishra 與同事（2025）]] 提供了歷史依據，將教育中的 AI 追溯至控制論與達特茅斯會議，並將該領域反覆出現的爭論框定為控制與能動性之爭，而非工具與無工具之爭。
 
-**複雜性與複雜調適系統。** [[leveraging-complex-systems-leading-for-transformative-change|Dawson 與 Pardo（2026）]] 主張生成式 AI 正促成範式轉型，而非一時風潮，而官僚式領導不適合其步調、規模與社會技術性質。他們的 SPARK 架構（系統、問題、分析、研究、知識仲介）將複雜性領導理論操作化，以同時維持機構穩定與系統性創新，其目標是從孤立的試辦走向能存續的東西。可遷移的相關主張是：在複雜系統中，控制與湧現並非對立；領導者的工作是創造有利於生產性湧現的條件，而非指定結果。
+**複雜性與複雜調適系統。** [[leveraging-complex-systems-leading-for-transformative-change|Dawson 與 Pardo（2026）]] 主張[[generative-ai|生成式 AI]] 正促成範式轉型，而非一時風潮，而官僚式領導不適合其步調、規模與社會技術性質。他們的 SPARK 架構（系統、問題、分析、研究、知識仲介）將複雜性領導理論操作化，以同時維持機構穩定與系統性創新，其目標是從孤立的試辦走向能存續的東西。可遷移的相關主張是：在複雜系統中，控制與湧現並非對立；領導者的工作是創造有利於生產性湧現的條件，而非指定結果。
 
 **社會技術系統。** [[pandey-davies-he-governance-administrative-ai-2026|Pandey 與 Davies]] 透過社會技術系統理論解讀行政 AI 採用的五項驅動因素，並結論行政 AI 是[[governance|治理]]問題，而非技術問題。這個傳統之所以重要，是因為它拒絕將社會與技術分離：招生處的聊天機器人同時是工作流程的改變、人力的改變與正當性的改變。
 
 **活動理論。** [[activity-theory-aied|活動理論]]（CHAT）將學習與工作分析為工具中介、對象導向、集體的活動系統，由主體、對象、工具、社群、規則與勞動分工構成。它的獨特貢獻在於，**活動系統內部的矛盾是發展的驅動力**，而非待消除的缺陷——這使它成為診斷工具，用來找出 AI 工具在無人同意的情況下移動了勞動分工的地方。
 
-**行動者網路理論。** [[trikonet-trivalence-co-creativity-2026|TriKoNet]] 將非人類製品視為構成網路的參與者，而非人類使用的工具，並將創造力建模為社會技術網路的湧現效果——穩定化、不穩定化與再穩定化的三元交互作用，透過問題化、利益化、招募與動員追溯。它在這裡的貢獻是堅持 AI 代理是網路中的行動者，而非某人手中的工具，且其效果透過網路的再穩定化顯現，而非透過其功能。
+**行動者網路理論。** [[trikonet-trivalence-co-creativity-2026|TriKoNet]] 將非人類製品視為構成網路的參與者，而非人類使用的工具，並將[[creativity|創造力]]建模為社會技術網路的湧現效果——穩定化、不穩定化與再穩定化的三元交互作用，透過問題化、利益化、招募與動員追溯。它在這裡的貢獻是堅持[[agentic-ai|AI 代理]]是網路中的行動者，而非某人手中的工具，且其效果透過網路的再穩定化顯現，而非透過其功能。
 
 一個學習空間是被生產出來的，而非給定的，而其生產橫跨各層級。Dyer 與同事以 Lefebvre 的三元辯證閱讀 22 位年輕人的 16 次會談，將模型的訓練預設與其對身心障礙的假設放在構想空間，將一位學習者希望自己在圖像中被看見的願望放在生活空間，將他點擊「重新產生」放在空間實踐。排除出現在三者的碰撞中，因此在一項專門打造的圖像工具抹除那位要求看見自己與朋友的孩子之前，課程或機構層級什麼都沒有改變。再現的預設是環境的屬性，可在[[learning-design|學習設計]]中檢驗，而非僅靠[[bias-mitigation|偏誤稽核]]（[[dyer-young-people-generative-ai-learning-spaces-2026|Dyer 等人，2026]]）。
 
@@ -83,11 +87,11 @@ ai_assist:
 
 [[new-systems-of-learning-for-distance-learning-institutions-a-six-study-review-of|Rienties 與同事（2026）]] 是在其宣稱層級上進行研究的最清楚例子。他們在開放大學——橫跨 50 多國、200,000 名以上學習者——以 Sharples 的嵌入式系統取徑設計、實施並評估一個 AI 數位助理：工具被建入學習環境，而非在其旁提供。18 個月內六個設計本位研究循環、498 位學生與 20 位教職員，發現嵌入環境中的專門生成式 AI 工具能提升[[student-engagement|參與]]，前提是開發具參與性且治理到位。選擇在機構規模上運作，以及 18 個月的時間跨度，本身就是論證的一部分，與效果量同等重要。
 
-[[ai-higher-ed-service-delivery-systematic-review-2026|Nyamboga 的系統性回顧]] 將 2019 至 2024 年的 155 項研究組織為五個領域——AI 整合、調適性領導、基礎設施準備度、服務遞送轉型，以及永續性的障礙——並發現證據指向同一方向：高等教育中的 AI 與教學、學習及行政效率的改善相關，其中 AI 整合與數位基礎設施是最強的領域。若讀作層級分析，該回顧的五個領域就是同一環境的各個層級，而其「基礎設施準備度決定其餘一切」的發現，正是互動主張的彙總形式。
+[[ai-higher-ed-service-delivery-systematic-review-2026|Nyamboga 的系統性回顧]] 將 2019 至 2024 年的 155 項研究組織為五個領域——AI 整合、調適性領導、基礎設施準備度、服務遞送轉型，以及永續性的障礙——並發現證據指向同一方向。[[higher-ed|高等教育]]中的 AI 與教學、學習及行政效率的改善相關，其中 AI 整合與數位基礎設施是最強的領域。若讀作層級分析，該回顧的五個領域就是同一環境的各個層級，而其「基礎設施準備度決定其餘一切」的發現，正是互動主張的彙總形式。
 
 [[gnadlinger-educator-perspectives-its-design-2026|Gnadlinger 與 Kriglstein（2026）]] 提供了警示案例。他們的四模型 ITS 藍圖是一份遺漏了行動者的系統描述，而他們的回顧顯示這個遺漏是系統性的而非偶然的：教育者視角之所以產出最多陳述，正因為它最未被設計考量。一項未指明由誰操作的系統描述，將會測量錯的東西。
 
-[[metacognitive-learning-scenarios-taxonomy|一份後設認知學習情境的分類法]] 將系統理論與實證限制整合為一個六節點的開放系統模型——這是該傳統最字面的用法，將情境本身建模為與環境交換的開放系統。而 [[in-the-loop-educational-ai-learning-sciences-2026|Pande（2026）]] 主張，慣常的「人在迴路中」爭論問錯了問題——不是人類參與得夠不夠，而是如何讓教育迴路變得可行動，因為圍繞資料擷取、運算詮釋與可能回應之循環組織的教學，會依系統能偵測到什麼來重構教學行動。
+[[metacognitive-learning-scenarios-taxonomy|一份後設認知學習情境的分類法]] 將系統理論與實證限制整合為一個六節點的開放系統模型——這是該傳統最字面的用法，將情境本身建模為與環境交換的開放系統。而 [[in-the-loop-educational-ai-learning-sciences-2026|Pande（2026）]] 主張，慣常的「人在迴路中」爭論問錯了問題——不是人類參與得夠不夠，而是如何讓教育迴路變得可行動，因為圍繞資料擷取、運算詮釋與可能回應之循環組織的[[pedagogy|教學]]，會依系統能偵測到什麼來重構教學行動。
 
 ## 在設計與實施中使用這個立場
 
@@ -99,7 +103,7 @@ ai_assist:
 
 [[nyale-ai-integrated-workplaces-digital-capability-2026|Nyale（2026）]] 提出一個六階段、學程層級的流程，將勞動市場證據轉化為因應 AI 整合工作場域的[[curriculum-design|課程]]變革，每個階段都有人類決策關卡，AI 可以提供資訊但不能通過。它是一個概念架構而非評估——沒有樣本、資料集或結果——但其形狀就是層級主張：單位是學程，而關卡的存在是為了讓迴路與上一層級保持對齊。
 
-[[zhao-genai-literacy-administrative-work-2026|Zhao（2026）]] 顯示當各層級被分開研究時會發生什麼。該研究調查中國東北職業院校的行政人員，將生成式 AI 素養連結到創新工作行為——一項個人層級的發現——而讓這種行為得以可能的條件位於機構層級。兩者之間的落差，就是實施失敗之處。
+[[zhao-genai-literacy-administrative-work-2026|Zhao（2026）]] 顯示當各層級被分開研究時會發生什麼。該研究調查中國東北[[vocational-education|職業院校]]的行政人員，將[[ai-literacy|生成式 AI 素養]]連結到創新工作行為——一項個人層級的發現——而讓這種行為得以可能的條件位於機構層級。兩者之間的落差，就是實施失敗之處。
 
 [[watson-generative-ai-meaning-mediating-infrastructure-2026|Watson、Morgner 與 Brezovec（2026）]] 主張，生成式 AI 的意義不在於孤立的產出，而在於作為**意義中介的基礎設施**：透過語意轉導，它將提示、[[rubrics|評分規準]]、回饋與學科文類重新格式化為溝通上看似合理的形態，改變誰能被認可為正當的參與者。這是關於環境而非關於工具的系統主張，並將這個立場連結到[[equity-in-ai-education|公平]]——包容與排除成為選擇性的溝通過程，而非個別能力的屬性。
 

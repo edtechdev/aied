@@ -1,12 +1,16 @@
 ---
 title: 分散式認知
 created: "2026-12-09T04:04:59-05:00"
-updated: "2026-12-09T04:04:59-05:00"
+updated: "2026-12-19T13:30:44-05:00"
 translation_of: "concepts/distributed-cognition"
-source_updated: "2026-12-04T10:35:49-05:00"
+source_updated: "2026-12-15T17:05:00-05:00"
 translation_note: "此頁面為英文頁面的機器翻譯，尚未經母語者審閱。"
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: translation
+    date: "2026-12-19"
+    agent: hermes-agent
   - model: deepseek/deepseek-v4.1-flash-1017
     role: translation
     date: "2026-12-09"
@@ -20,7 +24,7 @@ connected_articles: [hao-human-ai-collaborative-problem-solving-cognition, niari
 ---
 *此頁面為英文頁面的機器翻譯，尚未經母語者審閱。*
 
-> **分散式認知** —— 一種理論視角，主張認知並不侷限於個別心智，而是分散於人、工具、人造物與環境之間。在 AI 教育[[research-methods-aied|研究]]中，這個框架已成為理解[[human-ai-collaboration|人機協作]]的核心：分散式認知不把 AI 視為支持一個原本自足的學習者的中性工具，而是把思考視為從學習者、AI 系統、同儕與其共享情境之間的交互作用中湧現。它把[[agency|能動性]]、責任與[[learning-gains|學習成果]]的問題，重新框定為認知工作如何在人–AI 系統中被分配。
+> **分散式認知** —— 一種理論視角，主張認知並不侷限於個別心智，而是分散於人、工具、人造物與環境之間。在 AI 教育[[research-methods-aied|研究]]中，這個框架已成為理解[[human-ai-collaboration|人機協作]]的核心：分散式認知不把 AI 視為支持一個原本自足的學習者的中性工具，而是把思考視為從[[learners|學習者]]、AI 系統、同儕與其共享情境之間的交互作用中湧現。它把[[agency|能動性]]、責任與[[learning-gains|學習成果]]的問題，重新框定為認知工作如何在人–AI 系統中被分配。
 
 ## 值得思考的問題
 
@@ -44,11 +48,13 @@ connected_articles: [hao-human-ai-collaborative-problem-solving-cognition, niari
 - **效率與調節的張力。** 實證研究顯示一項取捨：最能有效分配推理的人–AI 系統（例如透過委派推理）可達到更高的任務表現，卻可能降低學習者自我調節的[[student-engagement|投入]]。（[[hao-human-ai-collaborative-problem-solving-cognition|Hao et al., 2026]]）這是[[cognitive-offloading|認知卸載]]與[[cognitive-offloading|過度依賴]]風險的實證面貌。
 - **協作中的中介。** AI 可以扮演*[[pedagogy|教學]]中介者*，在[[collaborative-learning|協作學習]]中編排互動、知識論的意義建構與調節歷程，把能動性、權威與責任重新分配於人類與非人類行動者之間。（[[niari-ai-pedagogical-mediator-collaborative-learning|Niari, 2026]]）
 - **取用方式會在群體內部分配認知。** [[xu-genai-collaborative-space-2026|Xu et al. (2026)]] 顯示團隊*如何*共享 GenAI 決定了認知的分布：在單一共享介面上同步工作，能維持共同的認知模型（集體提示、共享的外部記憶），而非同步的私下使用則使其碎裂，產出在分享之前被選擇性地重新標記。GenAI 因此同時是分散式認知的參與者與互動式協作空間，而其通透性必須被設計（共享情境流入，私下的洞見不會自動流回）。
-- **教師同樣會經歷 AI 主導與互補式的分布。** 同樣的效率與調節邏輯也適用於課堂設計的[[teacher-role|教師]]端：[[choi-teacher-ai-interaction-lesson-design-2026|Choi et al. (2026)]] 發現新手教師把教學設計認知負荷的很大一部分委派給 AI 系統（一種 AI 主導的分布，大致上接受系統回應），而經驗豐富、AI 熟練的教師則達到互補式分布，教學專業與 AI 的運算支援彼此強化。由於[[generative-ai|生成式 AI]]會生成並共同建構、而非僅儲存資訊，他們把這稱為*參與式共享認知*，而不只是工具使用。
+- **教師同樣會經歷 AI 主導與互補式的分布。** 同樣的效率與調節邏輯也適用於課堂設計的[[teacher-role|教師]]端：[[choi-teacher-ai-interaction-lesson-design-2026|Choi et al. (2026)]] 發現新手教師把教學設計[[cognitive-load-theory|認知負荷]]的很大一部分委派給 AI 系統（一種 AI 主導的分布，大致上接受系統回應），而經驗豐富、AI 熟練的教師則達到互補式分布，教學專業與 AI 的運算支援彼此強化。由於[[generative-ai|生成式 AI]]會生成並共同建構、而非僅儲存資訊，他們把這稱為*參與式共享認知*，而不只是工具使用。
 - **以互動類型而非結果作為單位。** [[cognitive-distribution-student-genai-interaction-2026|Willcox, Lane and Arikan (2026)]] 從 53 份[[self-directed-learning|自主]]使用 ChatGPT 的日誌建構了**認知分布框架**：五種互動類型（延伸、外包、對齊、轉化、脫鉤）與四種使用者角色，因此同一位學生可以在某一次往來中卸載，在下一次共同思考。
-- **交互記憶為這種分布提供了可測量的機制。** 在美國與 Türkiye 的 891 位大學學生中，自我評估的思考能力與對 AI 夥伴關係的信心，都不直接預測[[critical-thinking|批判性思考]]。兩者都透過累積的 GenAI 經驗發揮作用，而這份經驗只透過分工的專門化與協調（b = 0.636）以及對產出的反思性轉化（b = 0.367）才產生作用（[[akgun-toker-genai-critical-thinking-transactive-memory-2026|Akgun & Toker, 2026]]）。這兩個中介變項接著預測批判性思考（b = 0.230 與 0.175），且沒有留下直接路徑，因此人–AI 系統用來思考的東西，是工作的安排，而不是使用的量。
+- **交互記憶為這種分布提供了可測量的機制。** 在美國與 Türkiye 的 891 位[[higher-ed|大學學生]]中，自我評估的思考能力與對 AI 夥伴關係的信心，都不直接預測[[critical-thinking|批判性思考]]。兩者都透過累積的 GenAI 經驗發揮作用，而這份經驗只透過分工的專門化與協調（b = 0.636）以及對產出的反思性轉化（b = 0.367）才產生作用（[[akgun-toker-genai-critical-thinking-transactive-memory-2026|Akgun & Toker, 2026]]）。這兩個中介變項接著預測批判性思考（b = 0.230 與 0.175），且沒有留下直接路徑，因此人–AI 系統用來思考的東西，是工作的安排，而不是使用的量。
 
-- **延伸認知是設計選擇，不是工具屬性。** [[rivera-novoa-genai-extended-cognition-2026|Rivera-Novoa and Duarte Arias (2026)]] 主張生成式 AI 預設是替代性的，因為它執行了認知任務；但同一個系統在評論草稿，或提供學習者必須評估的回饋時，就變成互補性的。他們的延伸心智框架把人造物加上其使用方式當作分析單位，這是分布問題的規範性版本。
+- **延伸認知是設計選擇，不是工具屬性。** [[rivera-novoa-genai-extended-cognition-2026|Rivera-Novoa and Duarte Arias (2026)]] 主張生成式 AI 預設是替代性的，因為它執行了認知任務；但同一個系統在評論草稿，或提供學習者必須評估的[[feedback|回饋]]時，就變成互補性的。他們的延伸心智框架把人造物加上其使用方式當作分析單位，這是分布問題的規範性版本。
+
+**LLM 作為延伸心智的極限案例。** [[grechkosei-cognitive-offloading-llms-2027|Grechkosei（2027）]]主張，LLM 滿足一項延伸認知資源的可取得性、取用性與認可條件，卻與 Clark 和 Chalmers 的筆記本不同：它們的內容是在查詢時生成的，而不是事先被認可的，而且它們可能自行執行推論那一步。這使 LLM 成為一種質性的斷裂，還是又一個耦合的資源，仍是一個詮釋性的問題；該論文把任務被交出去的替代性使用，當成檢驗使用者自身推理更銳利的測試。
 
 ## 分散式認知與相關視角
 
@@ -61,7 +67,7 @@ connected_articles: [hao-human-ai-collaborative-problem-solving-cognition, niari
 
 ## 誰的認知？分析單位的問題
 
-[[schlauch-sociomaterial-literacy-postdigital-design-2026|Schlauch (2026)]] 把這個分析單位的問題推得比這個傳統中的多數研究更用力。他的主張是：素養不是個人的所有物，而是在與材料及機器一起運作中被實踐出來的，這使個別學習者成為錯誤的分析單位。以人為中心的能力框架因此無法登錄基礎設施或非人類的貢獻，於是這個領域不斷命名「分布」，卻又把它解回學習者身上。公平性的意涵則落在他的困難論證上：反思性取決於生活經驗與權力關係，因此語言或寫作實踐離編碼規範最遠的學生，承擔最大的成本。這個論證是理論性的、未報告任何資料集，其設計取向仍是未經檢驗的提案。
+[[schlauch-sociomaterial-literacy-postdigital-design-2026|Schlauch (2026)]] 把這個分析單位的問題推得比這個傳統中的多數研究更用力。他的主張是：素養不是個人的所有物，而是在與材料及機器一起運作中被實踐出來的，這使個別學習者成為錯誤的分析單位。以人為中心的能力框架因此無法登錄基礎設施或非人類的貢獻，於是這個領域不斷命名「分布」，卻又把它解回學習者身上。[[equity-in-ai-education|公平性]]的意涵則落在他的困難論證上：反思性取決於生活經驗與權力關係，因此語言或寫作實踐離編碼規範最遠的學生，承擔最大的成本。這個論證是理論性的、未報告任何資料集，其設計取向仍是未經檢驗的提案。
 
 ## 為何它對 AI 設計與評鑑重要
 
@@ -70,6 +76,20 @@ connected_articles: [hao-human-ai-collaborative-problem-solving-cognition, niari
 Fowlin et al. (2026) 把這種分配操作化為兩階段的序列：先不靠 AI 建立核心能力，再把 AI 作為認知夥伴引入，讓學生批判性地評估其建議，以防止與自動化相關的[[deskilling|技能退化]]（[[fowlin-operationalizing-learning-principles-ai|Fowlin et al. (2026)]]）。
 
 **內化的精熟與分散的精熟。** 認知共有財框架（[[cognitive-commons-ai-expertise-regeneration|Lovett 2026]]）區分內化精熟（個別心智中的深厚領域知識）與分散精熟（編排人–AI 系統），並主張後者透過一條「驗證繫繩」依賴前者：對分散式／AI 系統的有效監督，預設了那些系統可能侵蝕的內化專業。這使 DCog 的設計問題更為尖銳——認知的分布不能以驗證它的專業為代價。
+
+## 實務意涵
+
+- 教學設計者可以選擇要讓 AI 執行任務，還是批判學習者的草稿，因為預設的配置是在替代認知，而不是補充認知。
+
+- 教師可以在需要共同認知模型時，讓團隊同步在一個共享介面上工作，並明確說明哪些貢獻保持私有。
+
+- 學程負責人可以要求一個順序：先在不使用 AI 的情況下建立核心能力，然後工具才以夥伴的身分進入，其建議須被評估。
+
+- 評量設計者可以檢視互動紀錄與分工，而不是使用量，讓專門化與反思性轉化成為證據。
+
+- 師資培育者可以協助教師從把大部分教學設計委派給系統，轉向一種互補的分布：同時運用他們的教學專業與 AI 的運算支持。
+
+- 研究者可以在每一次交流中編碼分布工作的形式，例如延伸、外包或轉化，而不是把工具使用當成單一行為。
 
 ## 常見誤解
 

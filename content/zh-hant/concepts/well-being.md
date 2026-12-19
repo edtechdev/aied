@@ -1,12 +1,16 @@
 ---
 title: 身心福祉
 created: "2026-12-09T04:51:19-05:00"
-updated: "2026-12-13T02:08:57-05:00"
+updated: "2026-12-19T13:30:44-05:00"
 translation_of: "concepts/well-being"
-source_updated: "2026-12-12T17:12:00-05:00"
+source_updated: "2026-12-15T17:05:00-05:00"
 translation_note: "此頁面為英文頁面的機器翻譯，尚未經母語者審閱。"
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: translation
+    date: "2026-12-19"
+    agent: hermes-agent
   - model: deepseek/deepseek-v4.1-flash-1017
     role: translation
     date: "2026-12-09"
@@ -24,7 +28,7 @@ connected_articles: [kayali-ai-literacy-tpack-wellbeing-2026, ai-chatbots-emotio
 ---
 *此頁面為英文頁面的機器翻譯，尚未經母語者審閱。*
 
-> **身心福祉** —— 在心理、生理與社會層面皆健康的正向狀態，涵蓋情緒、心理與社會向度。在教育中的 AI 領域，身心福祉已成為核心關切，因為[[generative-ai|生成式 AI]] 快速整合進學習環境，可能影響學生與教育者的心理健康、動機、歸屬、焦慮與能動感——從而引出 AI 究竟支持或侵蝕學習者身心福祉的問題。
+> **身心福祉** —— 在心理、生理與社會層面皆健康的正向狀態，涵蓋情緒、心理與社會向度。在教育中的 AI 領域，身心福祉已成為核心關切，因為[[generative-ai|生成式 AI]] 快速整合進學習環境，可能影響學生與教育者的心理健康、動機、歸屬、焦慮與能動感——從而引出 AI 究竟支持或侵蝕[[learners|學習者]]身心福祉的問題。
 
 ## 值得思考的問題
 
@@ -43,13 +47,13 @@ connected_articles: [kayali-ai-literacy-tpack-wellbeing-2026, ai-chatbots-emotio
 
 - **[[ai-literacy|AI 素養]]與社會情緒學習：** [[sec-ai-literacy-narrative-review-2026|把社會情緒能力（SEC）整合進 AI 素養的研究]]主張，培養教育者與學生的情緒智能與身心福祉，是航行於 AI [[sociocultural-learning|中介]]學習環境的必要條件，並連結到[[social-emotional-learning|社會情緒學習]]與 AI 的情感向度。
 - **多數使用者回報沒有影響，傷害集中在少數人身上。** 一項檢視 AI 對人影響之八個問題的回顧發現，沒有證據顯示心理健康存在普遍損害，同時記錄了過度使用、對陪伴型應用程式的情感依賴，以及易受傷害使用者中與 AI 相關的精神病案例（[[summerfield-empirical-evidence-eight-ways-ai-impacting-2026|Summerfield 等人（2026）]]）。其立場是：AI 應對所有使用者安全，而不是對平均使用者安全。
-- **AI 焦慮與學生經驗：** 關於學生與 AI 互動的研究（例如[[students-engagement-with-generative-ai-in-academic-learning-a-self-determination|以自我決定理論為基礎的研究]]）發現，AI 使用與焦慮、信任與自信交纏，學生的身心福祉受到對學術誠信、[[creativity|創造力]]與[[cognitive-offloading|過度依賴]]之關切的影響。
+- **AI 焦慮與學生經驗：** 關於學生與 AI 互動的研究（例如[[students-engagement-with-generative-ai-in-academic-learning-a-self-determination|以自我決定理論為基礎的研究]]）發現，AI 使用與焦慮、[[trust|信任]]與自信交纏，學生的身心福祉受到對學術誠信、[[creativity|創造力]]與[[cognitive-offloading|過度依賴]]之關切的影響。
 - **考試焦慮被重新分配，而不是被移除。** [[mulvenon-test-anxiety-ai-accountability-2026|Mulvenon (2026)]] 主張，當[[assessment|評量]]從偶發性的高利害測驗轉向持續、資料驅動的評量，演算法問責就加上了一套新的壓力系統，其機制——即時性、可見性與資料永久性——把急性的考試壓力轉變成瀰漫、持續且很少被回報的表現警戒。
 - **降低焦慮並非一律有益。** 在一項 35 位準大學生、採對抗平衡的受試者內設計研究中，一個以 LLM 增強的對話代理讓[[self-report-measures|自陳]]焦慮在[[oral-assessment|口試]]期間下降（平靜度 6.50 對 5.86，p = .028），但作者提醒適度焦慮可能具有促進作用，且研究並未記錄成就分數（[[aivaluate-anxiety-assessment-2026|Yusuf, Money and Daylamani-Zad (2026)]]）。
 - **高度認可可以與壓力並存，而 AI 任務壓力會削弱效益。** 在 551 位大一學生中，82.76% 認可數位與智慧內容的整合，卻有 69.51% 回報[[anxiety-and-stress|焦慮]]或緊張；隨著 AI 任務壓力上升，AI 能力到適應的斜率從 0.42 降到 0.20（[[ai-enabled-course-development-first-year-adjustment-2026|Zhang & Yin (2026)]]）。
 - **知覺到的 AI 能力可以透過目標進展提升心理健康。** [[perceived-ai-intelligence-medical-students-mental-health-2026|Chen et al. (2026)]] 發現，從知覺到的助理智能到心理健康的序列路徑顯著（B = 0.098），且在[[ai-literacy|AI 素養]]高（0.124）時強於低（0.072）時，不過所有結果都是在短暫任務後立即測量。
-- **情感支持型家教並不自動對身心福祉更好。** 在代數家教系統中加入 LLM 正念層，降低了兩組的情境數學焦慮，但幅度不超過僅有認知提示與回饋的條件，儘管學生認為正念代理更具支持性——這提醒我們不要把知覺到的關懷當成身心福祉的結果（[[mindful-llm-math-tutoring-2026|Rief et al., 2026]]）。
-- **AI 焦慮、適應與依賴作為身心福祉訊號：** [[zhang-ai-anxiety-academic-motivation-emotion-2026|Zhang et al. (2026)]] 在一個大型中國樣本中發現，AI 焦慮與學業動機呈負向關聯，部分透過[[metacognition|情緒調節]]下降（受性別調節）；[[wu-psychological-adaptation-ai-japanese-learning-2026|Wu (2026)]] 顯示[[language-learning|日語]]學習者會分成適應不良、中等與正向心理適應三種樣態，由技術壓力與韌性所驅動，並在一個學期內朝更好的適應移動；而 [[yan-conversational-ai-engagement-dependence-synthesis-2026|Yan (2026)]] 提醒，[[conversational-ai|對話式 AI]] 參與度的橫斷面相關（孤獨感、焦慮、低身心福祉）不應被讀成後果，而支持性與傷害性的經驗是並存的。
+- **情感支持型家教並不自動對身心福祉更好。** 在代數家教系統中加入 LLM 正念層，降低了兩組的情境數學焦慮，但幅度不超過僅有認知提示與[[feedback|回饋]]的條件，儘管學生認為正念代理更具支持性——這提醒我們不要把知覺到的關懷當成身心福祉的結果（[[mindful-llm-math-tutoring-2026|Rief et al., 2026]]）。
+- **AI 焦慮、適應與依賴作為身心福祉訊號：** [[zhang-ai-anxiety-academic-motivation-emotion-2026|Zhang et al. (2026)]] 在一個大型中國樣本中發現，AI 焦慮與學業動機呈負向關聯，部分透過[[metacognition|情緒調節]]下降（受性別調節）。[[wu-psychological-adaptation-ai-japanese-learning-2026|Wu (2026)]] 顯示[[language-learning|日語]]學習者會分成適應不良、中等與正向心理適應三種樣態，由技術壓力與韌性所驅動，並在一個學期內朝更好的適應移動。[[yan-conversational-ai-engagement-dependence-synthesis-2026|Yan (2026)]] 提醒，[[conversational-ai|對話式 AI]] 參與度的橫斷面相關（孤獨感、焦慮、低身心福祉）不應被讀成後果，而支持性與傷害性的經驗是並存的。
 
 **一項為期四週的[[rct|隨機試驗]]發現，設計選擇並沒有改變身心福祉，時間卻有影響。** [[fang-chatbot-psychosocial-extended-use-2025|Fang et al. (2025)]] 把 981 位成人分派到介面（文字、中性語音、富吸引力語音）與主題（開放式、非個人、個人）的九種組合之一，進行 28 天的 GPT-4o 使用。兩項操弄都沒有顯著改變孤獨感、真實世界社交、情感依賴或問題性使用，這是對 Yan 所提醒之相關性迄今最強的實驗檢驗。自願的每日使用時長以有害的方向預測了全部四項結果，而信任機器人或把它當成朋友的用戶依賴程度最高；由於使用時長並未隨機分派，因果方向仍未有定論。
 
@@ -73,7 +77,7 @@ connected_articles: [kayali-ai-literacy-tpack-wellbeing-2026, ai-chatbots-emotio
 
 一份青少年心理健康回顧提供了同一幅圖像的設計面。一份遵循 PRISMA、涵蓋 57 項研究、針對馬來西亞青少年與年輕成人 AI 數位心理健康介入的系統性回顧指出，在一項研究中接受度在使用後從 8.3% 上升到 36.8%，在另一項研究中則從 53.19 下降到 44.62。它把這樣的分歧解讀為互動設計而非暴露量決定了採用，其餘部分則圍繞參與度、治療同盟、成效與倫理來組織（Mohd Shah & Mohd Zaharim, 2026, [*AI-enabled digital mental health interventions for youth: A systematic review of AI readiness, user engagement, and wellbeing*](https://doi.org/10.1016/j.chbah.2026.100403)）。在用它來正當化一項校園服務之前，有兩點保留。這份回顧沒有檢視任何教育場域，也沒有檢視任何學習成果，因此它說明的是學生會去尋求的支持，而不是教學；而其六項評讀工具把全部 57 項納入研究都評為 100%，因此無法區分較強與較弱的證據。
 
-一份涵蓋 28 項高等教育對話式 AI 研究的範疇回顧發現，數位身心福祉很少被當成明確的設計目標，多數研究改為評估學習表現、可用性、滿意度或技術接受度。這就是證據留下的評估缺口，而該回顧的第四項原則——負責任的 AI 使用與數位身心福祉——之所以存在，正是因為被回顧的設計並沒有提供它（[[akhtar-compassionate-conversational-ai-sdt-2026|Akhtar, 2026]]）。
+一份涵蓋 28 項高等教育對話式 AI 研究的範疇回顧發現，數位身心福祉很少被當成明確的設計目標，多數研究改為評估學習表現、[[usability-research|可用性]]、滿意度或[[technology-acceptance-model|技術接受度]]。這就是證據留下的評估缺口，而該回顧的第四項原則——負責任的 AI 使用與數位身心福祉——之所以存在，正是因為被回顧的設計並沒有提供它（[[akhtar-compassionate-conversational-ai-sdt-2026|Akhtar, 2026]]）。
 
 在基礎設施崩解的情況下，身心福祉的問題變成潛能究竟能否被啟動。[[al-hroub-gaza-faculty-ai-trauma-underachievement-2026|Al-Hroub 與 Shuayb]] 訪談加薩九位教師，發現他們把高潛力學生成績下滑解讀為路徑受阻，而不是能力喪失，並且只在電力、裝置、連線與導師指導等條件具備時，才接受 AI 支持的學習作為引導式增能。身心福祉文獻關注的是運作中的機構內部的壓力與歸屬。這份敘述補上了機構本身已受損、而需要電力與頻寬的工具不可能成為介入手段的情況。
 
@@ -85,17 +89,29 @@ AI 使用與身心福祉的關係可能不是單調的。[[yang-ai-empowerment-p
 
 生成式 AI 是支持還是侵蝕身心福祉，也許無法在單一行動的層次上回答。在五組三人友誼中，學生依利害與任務劃界，把解讀作業說明當成準備、把文章起草當成取代，而作者把同一個要求逐步說明的請求，解讀為當學生自己去做下一題時的增能，以及當他們等待模型時的取代。這些敘述依「繁盛量表」（Flourishing Scale）的八個元素編碼，但未計算分數，因此這是關於[[self-efficacy|能力]]與[[deskilling|萎縮]]的證詞，而不是身心福祉的結果。它補充的是：使用頻率無法區分這兩者（[[beckingham-techno-wellbeing-student-experiences-generative-ai-2026|Beckingham et al., 2026]]）。
 
-**社會情緒的證據基礎並沒有說明該由誰行動。** 一份[[meta-analysis-systematic-review|系統性回顧]]涵蓋 65 項研究，位於 AI 與[[social-emotional-learning|社會情緒學習]]的交集，發現將近四分之三完全沒有提及政策意涵，而提到的那少數，對於隱私、[[teacher-education|師資培育]]或資源分配也幾乎沒有提供特定行動者的指引（[[policy-deficit-ai-sel-2026|Tran, Liu and Nguyen (2026)]]）。因此，作為設計考量的身心福祉，有關於效果的證據，卻幾乎沒有關於責任的證據，這使「誰來為它設計」的問題落在機構身上，而不是落在文獻裡。
+**社會情緒的證據基礎並沒有說明該由誰行動。** 一份[[meta-analysis-systematic-review|系統性回顧]]涵蓋 65 項研究，位於 AI 與[[social-emotional-learning|社會情緒學習]]的交集，發現將近四分之三完全沒有提及政策意涵，而提到的那少數，對於[[privacy|隱私]]、[[teacher-education|師資培育]]或資源分配也幾乎沒有提供特定行動者的指引（[[policy-deficit-ai-sel-2026|Tran, Liu and Nguyen (2026)]]）。因此，作為設計考量的身心福祉，有關於效果的證據，卻幾乎沒有關於責任的證據，這使「誰來為它設計」的問題落在機構身上，而不是落在文獻裡。
 
 一項概念上的重新框定，把[[self-regulated-learning|情緒調節]]支持建立在身體活動與校園生態上，而不只是情感偵測。沒有任何單一表達管道能在缺乏情境下辨識痛苦，因此 AI 應透過運動支持調節，同時把詮釋留給教師與諮商師。情感監測一旦與出缺席或評分綁在一起，就變得具強制性（[[ai-emotion-regulation-sport-exercise-2026|Zhang et al. (2026)]]）。
 
 ## 與相關概念的連結
 
-身心福祉連結到[[student-experience|學生經驗]]（作為學習者整體經驗的一個向度）、[[social-emotional-learning|社會情緒學習]]與[[affective-computing|情感運算]]（AI 所交會的情緒能力）、[[ethics|倫理]]（作為核心倫理考量）、[[motivation|動機]]與[[self-regulated-learning|自我調節學習]]（身心福祉支持它們、也被它們支持）、[[teacher-ai-competency|教師 AI 能力]]（教育者的能力與身心福祉），以及作為 AI 形塑身心福祉之場域的[[higher-ed|高等教育]]與[[k-12]]。
+身心福祉連結到[[student-experience|學生經驗]]（作為學習者整體經驗的一個向度）、[[social-emotional-learning|社會情緒學習]]與[[affective-computing|情感運算]]（AI 所交會的情緒能力）、以及[[ethics|倫理]]（作為核心倫理考量）。它也連結到[[motivation|動機]]與[[self-regulated-learning|自我調節學習]]（身心福祉支持它們、也被它們支持）、[[teacher-ai-competency|教師 AI 能力]]（教育者的能力與身心福祉），以及作為 AI 形塑身心福祉之場域的[[higher-ed|高等教育]]與[[k-12]]。
 
 **摩擦、意義與孤獨作為一種訊號。** [[zohar-bloom-inzlicht-against-frictionless-ai-2026|Zohar, Bloom and Inzlicht (2026)]] 為身心福祉的論點提供了一個機制：努力會告訴我們的行動有意義，因此朝任務付出的人會覺得自己更有能力、更看重成品、也認為它更有目的性——即使在客觀上無意義的任務上，加入摩擦也會提高評價到的意義。在關係方面，他們不只把孤獨當成一種折磨（與心血管疾病、失智、中風與早逝相關），也把它當成類似飢餓或疼痛的**[[biology-education|生物性]]訊號**：一種促使人主動聯繫、接受邀約、投資既有關係並容忍困難對話的不適。AI 陪伴者能撫平這種不適——作者認為在某些情況下這是真實的進展——卻也同時讓驅動連結的訊號靜音；他們依階段緩和這個論點，主張對於因處境而非選擇而孤立的人，拒絕其取得這類技術「會很殘酷」（[[motivation|動機]]、[[social-emotional-learning|社會情緒學習]]）。
 
 情感支持與連結可以在同一個樣本中朝相反方向移動。在 819 位沙烏地高等教育學生中，對聊天機器人的滿意度平均為 4.29，對工具的體驗為 4.19，而「聊天機器人削弱人際連結」的擔憂是評價最高的構念，達 4.36（[[ai-chatbots-emotional-support-human-connection-2025|Al-Zahrani (2025)]]）。這項擔憂隨經驗而上升，並未隨滿意度下降（標準化係數 .64 對 .11）。
+
+## 對實務的意涵
+
+行政主管可以預期，已有可見比例的學生會把心理健康問題帶給一般助理，並應把這視為一條需要設計的支持路徑。一份單一校園調查發現，這個習慣集中在身心福祉分數最低的學生身上。
+
+行政主管可以在任何對教職員的 AI 推行中，同步追蹤技術壓力與知覺到的支持，因為單是採用與職業身心福祉無關，而壓力會降低它。
+
+教師發展者可以把 AI 素養設為教職員發展的目標，而不只是建立信心。在一項針對大學教師的結構模型中，教職員對 AI 所知的程度，對其技術健康感的影響遠大於他們對工具的信心。
+
+講師可以直接測量身心福祉，而不是從學生說自己感受到多少支持來推論。增加的覺察層降低了數學焦慮，但幅度不超過一般提示，儘管學生把它評得更溫暖。
+
+方案主持人可以依是否強化信任、導師制、同儕支持與協作，而非依工具使用，來評判一項 AI 支持之教職員發展工作。關係，而非接觸，才是這類工作算不算專業支持的判準。
 
 ## 常見誤解
 

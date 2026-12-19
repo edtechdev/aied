@@ -1,7 +1,7 @@
 ---
 title: "LearnCard"
 created: "2026-12-13T15:00:00-05:00"
-updated: "2026-12-16T20:53:48-05:00"
+updated: "2026-12-19T13:30:44-05:00"
 type: resource
 summary: "一套面向 W3C Verifiable Credentials 的开源钱包、SDK 与网络，配有用于颁发徽章的 CLI 和代理技能，以及一个 MCP 连接器，可让 Claude 或 ChatGPT 读取学习者的凭证，并把会话摘要存回为可验证记录。"
 url: https://learncard.com/
@@ -22,6 +22,10 @@ translation_note: "本页是英文页面的机器翻译，尚未经母语者审�
 source_updated: "2026-12-16T03:20:22-05:00"
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: translation
+    date: "2026-12-19"
+    agent: hermes-agent
   - model: deepseek/deepseek-v4.1-flash-1017
     role: translation
     date: "2026-12-13"

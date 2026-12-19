@@ -1,7 +1,7 @@
 ---
 title: 教育技术平台
 created: "2026-08-09T07:47:05-04:00"
-updated: "2026-12-15T20:30:00-05:00"
+updated: "2026-12-19T13:30:44-05:00"
 connected_faqs: [designing-educational-ai-software]
 type: concept
 foundations: [ai-education]
@@ -12,10 +12,14 @@ level: [k 12, higher ed]
 confidence: high
 connected_resources: [lesson-md, liascript, onmicro-ai, teacher-dev]
 translation_of: concepts/edtech-platform
-source_updated: "2026-12-04T14:25:00-05:00"
+source_updated: "2026-12-15T20:30:00-05:00"
 translation_note: "本页是英文页面的机器翻译，尚未经母语者审校。"
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: translation
+    date: "2026-12-19"
+    agent: hermes-agent
   - model: deepseek/deepseek-v4.1-flash-1017
     role: translation
     date: "2026-11-29"
@@ -34,7 +38,7 @@ connected_articles: [typology-generative-ai-tools-education-2026, making-ai-tuto
 
 *本页是英文页面的机器翻译，尚未经母语者审校。*
 
-> **教育技术平台** —— AI借此交付给学习者与教育者的数字系统、学习管理系统（LMS）、辅导系统与[[online-teaching-and-learning|在线学习]]环境。在[[ai-education|教育中的AI]]领域，平台是*基础设施层*，决定了一项AI能力能否抵达学生、如何被部署（开放对专有、集成对独立），以及谁能访问、改造和评估它。本知识库中的研究从多个角度考察平台：其设计、其采用与投入的约束、其机构治理，以及其公平含义。([[access-not-enough-ai-tutoring-2026|Robinson, 2026]])(Pardos, 2023)
+> **教育技术平台** —— AI借此交付给[[learners|学习者]]与教育者的数字系统、学习管理系统（LMS）、辅导系统与[[online-teaching-and-learning|在线学习]]环境。在[[ai-education|教育中的AI]]领域，平台是*基础设施层*，决定了一项AI能力能否抵达学生、如何被部署（开放对专有、集成对独立），以及谁能访问、改造和评估它。本知识库中的研究从多个角度考察平台：其设计、其采用与投入的约束、其机构治理，以及其公平含义。([[access-not-enough-ai-tutoring-2026|Robinson, 2026]])(Pardos, 2023)
 
 ## 值得思考的问题
 
@@ -46,7 +50,7 @@ connected_articles: [typology-generative-ai-tools-education-2026, making-ai-tuto
 
 ## 引言
 
-平台位于AI模型或能力与学习者之间。它是把辅导、评估、反馈与管理打包成可用之物的容器 —— 而且关键的是，它通过自己的设计选择、可及性与底层商业模式塑造学习结果。这一概念涵盖Moodle这样的学习管理系统、MOOC这样的大规模在线平台、专门的[[intelligent-tutoring|智能辅导]]系统，以及新兴的智能体化或AI原生课程平台。命名容器不等于命名它的作者：平台是被部署的系统，而决定它做什么的利益相关方是[[educational-technology-developers|教育技术开发者]] —— 这一点在此重要，因为下述采用、公平偏向与采购的发现，通常是平台触及课堂之前所作设计选择的后果。
+平台位于AI模型或能力与学习者之间。它是把辅导、[[assessment|评估]]、反馈与管理打包成可用之物的容器 —— 而且关键的是，它通过自己的设计选择、可及性与底层商业模式塑造学习结果。这一概念涵盖Moodle这样的学习管理系统、MOOC这样的大规模在线平台、专门的[[intelligent-tutoring|智能辅导]]系统，以及新兴的智能体化或AI原生课程平台。命名容器不等于命名它的作者：平台是被部署的系统，而决定它做什么的[[stakeholders|利益相关方]]是[[educational-technology-developers|教育技术开发者]] —— 这一点在此重要，因为下述采用、公平偏向与采购的发现，通常是平台触及课堂之前所作设计选择的后果。
 
 ## 平台在教育中的AI里做什么
 
@@ -62,7 +66,7 @@ connected_articles: [typology-generative-ai-tools-education-2026, making-ai-tuto
 
 ### 采用率而非能力，常常是绑定约束
 
-一个平台原则上可以有效却在实践中失败，如果学习者不使用它。对一个[[ai-literacy|AI素养]]（阅读）辅导平台的两项[[rct|随机对照试验]]发现，**近半对照组学生从未使用该平台**，用户平均每周仅使用2–5分钟 —— 远低于产生阅读增益所需的剂量。一位面对面的投入辅导师显著提高了使用率与投入度，却仍未产生成绩增益，且平台用户偏向高成就学生，引发公平关切。([[access-not-enough-ai-tutoring-2026|Robinson, 2026]])
+一个平台原则上可以有效却在实践中失败，如果学习者不使用它。对一个[[ai-literacy|AI素养]]（阅读）辅导平台的两项[[rct|随机对照试验]]发现，**近半对照组学生从未使用该平台**，用户平均每周仅使用2–5分钟 —— 远低于产生阅读增益所需的剂量。一位面对面的投入辅导师显著提高了使用率与投入度，却仍未产生[[learning-gains|成绩增益]]，且平台用户偏向高成就学生，引发公平关切。([[access-not-enough-ai-tutoring-2026|Robinson, 2026]])
 
 顺序与能力同样重要：一项对100多项AI-in-教育研究（2020–2025）的综述把端到端平台置于采用栈的顶端，论证机构应先奠定形成性评估、领导力容量与共享规范，再去购买把它们规模化的平台（[[raza-farooq-aied-review-2020-2025|Raza与Farooq（2025）]]）。
 
@@ -88,24 +92,24 @@ connected_articles: [typology-generative-ai-tools-education-2026, making-ai-tuto
 
 ### AI原生平台正在重塑在线教育
 
-平台范式本身在演进。**MAIC**（Massive AI-empowered Course，大规模AI赋能课程）用[[llm|大语言模型（LLM）]]驱动的多智能体课堂 —— "N个智能体对1个学生" —— 取代了MOOC的"N个学生一个视频"模式，用专门的[[teacher-role|教师]]、助手、同学和分析智能体交付规模化的个性化自适应学习，它把课程制作从约\$25K/60小时降到不足\$2/30分钟。([[mooc-to-maic|Yu, 2024]]) 类似地，AI集成的LMS设计提出超越仅工作流型平台，走向带策略门控（有界）AI、形成性提示、间隔复习与教师[[visualization|仪表盘]]的实时教学支持。([[ai-lms-middle-school-longitudinal|Etchie and Olutosin, 2026]]) 在部署谱的另一端，课堂嵌入的AI必须在真实物理环境中证明可行。Community Builder（[[breideband-community-builder-cobi-2026|CoBi]]）—— 一个用[[speech-and-voice-technologies|语音识别]]与语言理解来可视化小组协作话语的全班平台 —— 借助商用麦克风与可扩展的云流水线在嘈杂的初中课堂成功部署，显示实时语音-AI基础设施能在真实的[[k-12|K-12]]环境中运作，即便界面错配（教师与学生视角对反馈是组级还是班级级的分歧）造成了部署摩擦。
+平台范式本身在演进。**MAIC**（Massive AI-empowered Course，大规模AI赋能课程）用[[llm|大语言模型（LLM）]]驱动的多智能体课堂 —— "N个智能体对1个学生" —— 取代了MOOC的"N个学生一个视频"模式，用专门的[[teacher-role|教师]]、助手、同学和分析智能体交付规模化的[[personalized-learning|个性化]]自适应学习，它把课程制作从约\$25K/60小时降到不足\$2/30分钟。([[mooc-to-maic|Yu, 2024]]) 类似地，AI集成的LMS设计提出超越仅工作流型平台，走向带策略门控（有界）AI、形成性提示、间隔复习与教师[[visualization|仪表盘]]的实时教学支持。([[ai-lms-middle-school-longitudinal|Etchie and Olutosin, 2026]]) 在部署谱的另一端，课堂嵌入的AI必须在真实物理环境中证明可行。Community Builder（[[breideband-community-builder-cobi-2026|CoBi]]）—— 一个用[[speech-and-voice-technologies|语音识别]]与语言理解来可视化小组协作话语的全班平台 —— 借助商用麦克风与可扩展的云流水线在嘈杂的初中课堂成功部署，显示实时语音-AI基础设施能在真实的[[k-12|K-12]]环境中运作，即便界面错配（教师与学生视角对反馈是组级还是班级级的分歧）造成了部署摩擦。
 
 ### 基于兴趣与上下文感知的平台功能
 
-平台可以超越表现数据实现个性化。**Taklif.AI**是一个基于学生的**课外兴趣与文化背景**生成大学作业的LLM平台，与[[culturally-relevant-pedagogy|文化相关教学法]]对齐，从一刀切的作业转向兴趣驱动的投入。([[taklif-ai-interest-based-personalized-assignments|Kurdya, 2026]])
+平台可以超越表现数据实现个性化。**Taklif.AI**是一个基于学生的**课外兴趣与文化背景**生成[[higher-ed|大学]]作业的LLM平台，与[[culturally-relevant-pedagogy|文化相关教学法]]对齐，从一刀切的作业转向兴趣驱动的投入。([[taklif-ai-interest-based-personalized-assignments|Kurdya, 2026]])
 
 ### 建立在通用模型之上的专用层
 
 平台的贡献往往是通用模型所缺乏的结构。[[learnmate2-llm-adaptive-learning|LearnMate^2]] 把一个 LLM 包裹在学习规划、情境内帮助与表现响应式活动中，在一项 16 名参与者的比较中，它在测验上同时胜过与 Gemini 2.5 Pro 配对的 Khan Academy（M = 13.375 对 10.875，p = .0126；7.875 对 5.875，p = .0012）。[[edusim-llm-robotic-simulation-education-2026|EduSim-LLM]] 把自然语言指令转化为面向初学者的 CoppeliaSim 机器人行为，在 108 个案例中对 100% 的简单任务与 88.9% 的复杂任务取得成功。
 
-## 对设计与研究的启示
+## 实践启示
 
 1. **为采用率而设计，不只是为能力。** 一个平台的有效性取决于学习者是否真的投入其中；支持结构、上手引导与排程与AI本身同样重要。([[access-not-enough-ai-tutoring-2026|Robinson, 2026]])
 2. **把平台结构当作公平杠杆对待。** 谁从平台受益取决于访问、基础设施与投入约束 —— 平台设计必须经[[equity-in-ai-education|公平性]]视角检视。([[access-not-enough-ai-tutoring-2026|Robinson, 2026]])
 3. **研究优先用开放、可复现的平台。** OATutor这样的开源平台使可复现的适应性学习研究和共享证据基础成为可能。(Pardos, 2023)
 4. **以治理与边界设计AI原生平台。** 隐私优先的架构、数据最小化、可审计日志与基于角色的访问，随着平台走向AI集成而至关重要 —— 连接到[[privacy|隐私]]与[[governance|AI 治理]]关切。([[ai-lms-middle-school-longitudinal|Etchie and Olutosin, 2026]])
 隐私可以被建进流水线而非政策：一个在匿名姿态轨迹上训练的课堂事件检测器，让未成年人的面部与外貌线索不进入系统，尽管每种方法在零样本迁移到真实课堂时都损失了准确率，所提出模型的最佳准确率为63.41%（[[privacy-aware-classroom-incident-recognition-2026|Parmar等人（2026）]]）。
-5. **用教师的领域语言解释推荐。** 当一个平台的AI功能其解释可理解且有教学意义时，它赢得信任与采用：在一项使用AI分组推荐工具（GrouPer）的被试内实验中，[[xai-teachers-trust-edtech-recommendations-2026|Feldman-Maggor等人（2025）]]发现，以课程语言框定的领域驱动解释，比原始特征重要性解释更显著地提升了教师的可理解性、信任与接受度 —— 且真实课堂使用对完全接受仍然重要。([[xai-teachers-trust-edtech-recommendations-2026|Feldman-Maggor, 2025]])
+5. **用教师的领域语言解释推荐。** 当一个平台的AI功能其解释可理解且有教学意义时，它赢得[[trust|信任]]与采用：在一项使用AI分组推荐工具（GrouPer）的被试内实验中，[[xai-teachers-trust-edtech-recommendations-2026|Feldman-Maggor等人（2025）]]发现，以课程语言框定的领域驱动解释，比原始特征重要性解释更显著地提升了教师的可理解性、信任与接受度 —— 且真实课堂使用对完全接受仍然重要。([[xai-teachers-trust-edtech-recommendations-2026|Feldman-Maggor, 2025]])
 6. **把产出证据的系统与评分它的系统分开。** 当智能体能替学习者完成一门课程时，[[credentials-carry-evidence-ai-agents-2026|Srivastava（2026）]]论证，平台必须发出关于学习者推理的同期、可检视的证据，且不能是唯一的评分者 —— 环境、颁发方与验证方应当独立。([[credentials-carry-evidence-ai-agents-2026|Srivastava, 2026]])
 7. **在设计时而非运行时生成表征。** [[edtech-design-time-generative-ui|Neshaei等人（2026）]]论证运行时适配无法规模化验证，提出把内容编码为模态无关的语义卡片，再由之在发布前生成并经教师批准交互式、音频、简化文本与低带宽变体 —— 消除每学习者的推断成本，尽管未报告原型。
 

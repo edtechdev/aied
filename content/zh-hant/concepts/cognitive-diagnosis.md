@@ -1,12 +1,16 @@
 ---
 title: 認知診斷
 created: "2026-12-09T04:28:17-05:00"
-updated: "2026-12-10T17:46:28-05:00"
+updated: "2026-12-19T13:30:44-05:00"
 translation_of: "concepts/cognitive-diagnosis"
-source_updated: "2026-12-10T09:15:41-05:00"
+source_updated: "2026-12-18T11:04:00-05:00"
 translation_note: "此頁面為英文頁面的機器翻譯，尚未經母語者審閱。"
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: translation
+    date: "2026-12-19"
+    agent: hermes-agent
   - model: deepseek/deepseek-v4.1-flash-1017
     role: translation
     date: "2026-12-09"
@@ -15,7 +19,7 @@ type: concept
 technology: [intelligent-tutoring, knowledge-tracing, learning-analytics, student-modeling]
 assessment: [assessment, educational-measurement, psychometrically-aware-ai]
 confidence: high
-connected_concepts: [knowledge-tracing, knowledge-graph, student-modeling, educational-measurement, item-response-theory, assessment, intelligent-tutoring, adaptive-learning, personalized-learning, automated-assessment, learning-analytics]
+connected_concepts: [knowledge-tracing, knowledge-graph, student-modeling, educational-measurement, item-response-theory, assessment, intelligent-tutoring, adaptive-learning, personalized-learning, automated-assessment, learning-analytics, ocr-handwriting-recognition]
 connected_faqs: [ai-diagnosing-student-misconceptions]
 connected_articles: [llm-cognitive-diagnosis-handwritten-math, correct-answer-trap-misconceptions, llm-misconception-difficulty-easy-trap, llm-student-misconception-identification, student-math-competence-clustering, moon-cognitive-agent-compilation-problem-solver-modeling-2026, educlaw-bench-pedagogical-llm-agents-2026, huang-interpretable-knowledge-tracing-2026, xie-hillm-cd-2026, yasir-llm-tutoring-agents-2026, zhang-ct-ai-training-test-2026, bayesian-cognitive-diagnosis-personalized-learning-paths, personalized-neural-cognitive-architecture-search-2026, pradeesh-outcome-knowledge-tracing-affinity-2026, privacy-preserving-multi-llm-federated-cognitive-diagnosis-2026, llm-common-modeling-mistakes-formalisms-2026, mechanics-cognitive-diagnostic-physics-2026, exrec-exercise-recommendation-knowledge-tracing-2025, llm-distractor-generation-student-reasoning-2026, misconception-acquisition-dynamics-llms-2026, pivot-generative-video-tutors-stem-2026, colearn-agentic-tutor-co-learning-loop-2026, omniedu-open-educational-foundation-models-2026, culturally-embedded-ai-diagnostic-assessment-2026]
 ---
@@ -41,15 +45,16 @@ connected_articles: [llm-cognitive-diagnosis-handwritten-math, correct-answer-tr
 - **診斷模型：** 心理計量模型（通常屬於[[item-response-theory|項目反應理論]]與[[educational-measurement|教育測量]]）從正確與錯誤作答的模式推論潛在技能狀態，有時透過把題目對應到多個知識成分的認知診斷模型。
 - **自動化模型搜尋：** 由於沒有單一診斷模型能適用於每位學習者，[[machine-learning|AutoML]] 驅動的取徑（例如個人化神經認知架構搜尋）為異質的學習者側寫生成診斷模型——整合[[multimodal|多模態]]教育資料，以實現學習過程的動態分析與逐位學習者的認知診斷，而不是依賴靜態的[[summative-assessment|考試]]結果與簡單的統計指標（[[personalized-neural-cognitive-architecture-search-2026|Jia 等人，2026]]）。
 - **作答資料：** 診斷取材於評量作答、提示、[[help-seeking|求助行為]]與任務時間——比原始分數更豐富的訊號。
-- **以 LLM 為基礎的診斷：** 較新的取徑使用[[llm|大型語言模型]]從開放式或手寫作品進行診斷，並辨識錯誤背後的特定[[misconceptions|迷思概念]]（例如「正確答案陷阱」，即正確答案掩蓋了有瑕疵的推理）。兩項 2026 年的結果界定了這種診斷能達到多遠。[[omniedu-open-educational-foundation-models-2026|OmniEdu（Liang 等人，2026）]]把診斷推理作為一個開放 4B/9B/27B 模型家族四項能力之一加以監督訓練，而知識狀態診斷仍是其測得最弱的能力——27B 為 54.04%，9B 為 53.55%，兩者接近到即使參數增加三倍也無法縮小差距——而[[colearn-agentic-tutor-co-learning-loop-2026|CoLearn（He 等人，2026）]]的 LLM 評分器在合併作答上與真實精熟度的相關為 r = 0.68，但在最弱能力層級內僅有 r ≈ 0.15（混合層級 r ≈ 0.48，強層級 0.41），因此診斷的信賴度既取決於學習者的能力水準，也取決於模型。
-- **生成的精熟度剖面不會自動是穩定的。** 三個 LLM 針對 69 位學生估計 12 項程式設計技能的精熟度，其剖面與 DINA 參照只呈弱一致，平均絕對誤差為 13.18 至 14.58 個百分點——比一個對每位學生都預測 DINA 中位數的常數基線（9.01 個百分點）還差（[[mrittika-llm-programming-skill-profiles-stability-2026|Mrittika 等人，2026]]）。重複同一個提示使 10% 至 34% 的精熟度判定跨越 50% 門檻，因此單次生成的剖面應被視為一筆雜訊觀測，而不是學習者狀態。
+- **以 LLM 為基礎的診斷：** 較新的取徑使用[[llm|大型語言模型]]從開放式或手寫作品進行診斷，並辨識錯誤背後的特定[[misconceptions|迷思概念]]（例如「正確答案陷阱」，即正確答案掩蓋了有瑕疵的推理）。兩項 2026 年的結果界定了這種診斷能達到多遠。[[omniedu-open-educational-foundation-models-2026|OmniEdu（Liang 等人，2026）]]把診斷推理作為四項技能之一加以訓練，模型是一個包含 4B、9B 與 27B 變體的開放家族。知識狀態診斷在這些能力中墊底，27B 為 54.04%，9B 為 53.55%，兩者接近到即使參數增加三倍也無法縮小差距。[[colearn-agentic-tutor-co-learning-loop-2026|CoLearn（He 等人，2026）]]的 LLM 評分器在合併作答上與真實精熟度的相關為 r = 0.68，但在最弱能力層級內僅有 r ≈ 0.15（混合層級 r ≈ 0.48，強層級 0.41）。診斷的信賴度既取決於學習者的能力水準，也取決於模型。
+- **這是誰的錯？** 如果[[ocr-handwriting-recognition|手寫辨識]]軟體把被劃掉的答案讀成最終答案，家教可能診斷出學生剛剛更正的[[misconceptions|迷思概念]]。在更新其[[student-modeling|學習者剖面]]之前，先問學生保留了哪個答案以及為什麼。
+- **生成的精熟度剖面不會自動是穩定的。** 三個 LLM 針對 69 位學生估計 12 項[[cs-education|程式設計]]技能的精熟度，其剖面與 DINA 參照只呈弱一致，平均絕對誤差為 13.18 至 14.58 個百分點——比一個對每位學生都預測 DINA 中位數的常數基線（9.01 個百分點）還差（[[mrittika-llm-programming-skill-profiles-stability-2026|Mrittika 等人，2026]]）。重複同一個提示使 10% 至 34% 的精熟度判定跨越 50% 門檻，因此單次生成的剖面應被視為一筆雜訊觀測，而不是學習者狀態。
 - **在整個群體規模上診斷常見錯誤，而非一次一則作答。** [[llm-common-modeling-mistakes-formalisms-2026|Killich 等人（2026）]]把通常的方向倒轉過來：不是診斷單一學習者的錯誤，而是由[[llm|LLM]]提出候選的錯誤修正轉換，把不正確的形式化對應到正確的形式化，橫跨整個教育資料集，而每個候選在保留之前都先以演算法驗證。在 6,106 對正確與不正確的命題邏輯形式化上，這套流程發現 248 個轉換叢集，解釋了 5,156 對（84.44%），對照前一最佳狀態由人工挑選的錯誤為 4,370 對（71.57%），而它也找回了領域專家在文獻中手動指認的錯誤。分群把候選排序為單一轉換、等價轉換與階層群組，所得的相關圖可視覺化供講師使用；同一套流程也移轉到模態邏輯與正規表達式，其中單一個「析取換合取」轉換就涵蓋了其 334 對叢集的 98.80%。這是通往診斷模型在能夠配適之前所需的迷思概念清冊的一條路。
 
 - **正確解答的復原，而非錯誤模擬，才是瓶頸。** 模型在 95.2% 的干擾項軌跡中建構出解答，並以 0.92 的準確率模擬某一特定的 Eedi 迷思概念，然而提供正確答案仍只把與人類干擾項的吻合度從 0.52 提高到 0.56——失敗位於上游，在於復原解答（[[llm-distractor-generation-student-reasoning-2026|Zengaffinen 等人（2026）]]）。
-- **OBE 課程中的成果層級診斷：** [[pradeesh-outcome-knowledge-tracing-affinity-2026|Pradeesh 等人（2026）]]在成果導向教育（OBE）中診斷學習者達成了哪些課程成果，做法是把成果當作知識概念、透過專家驗證的 OBE 親和對應提供課程與學程成果之間的概念關係（這是相對於隱式學習的注意力或圖關係的明確替代方案），並使用記憶增強模組估計某一成果的達成如何影響其他成果——在真實工程學程資料上勝過 DKT、DKVMN、EKT 與 SimpleKT 基線（89.81% AUC）。
+- **OBE 課程中的成果層級診斷：** [[pradeesh-outcome-knowledge-tracing-affinity-2026|Pradeesh 等人（2026）]]在成果導向教育（OBE）中診斷學習者達成了哪些課程成果，做法是把成果當作知識概念、透過專家驗證的 OBE 親和對應提供課程與學程成果之間的概念關係（這是相對於隱式學習的注意力或圖關係的明確替代方案）。他們使用記憶增強模組估計某一成果的達成如何影響其他成果，在真實工程學程資料上勝過 DKT、DKVMN、EKT 與 SimpleKT 基線（89.81% AUC）。
 
-- **從為其他目的而建的測量工具進行診斷。** [[mechanics-cognitive-diagnostic-physics-2026|Le 等人（2026）]]顯示，一個 CD 模型能從從不為診斷而寫的題目擷取目標層級的資訊。把 FCI、FMCE 與 EMCS 的題目對應到入門力學的 14 項細緻學習目標，並在來自 807 門課程的 24,394 份後測作答上配適 DINA，他們發現三項工具中有兩項配適良好（FCI RMSEA² = 0.033；EMCS = 0.022），而在 22 個目標—評量組合中，有 19 個的分類準確率達到或高於低風險形成性評量的基準。限制不在題目品質，而在屬性結構：專家編碼幾乎原封不動地通過模型檢驗——DINA 僅建議修訂 754 個題目—目標編碼中的 14%，而編碼者採納了其中 20 個（2.7%）——然而模型無法分離三個*概念上嵌套*的能量目標（位能 0.675、能量守恆 0.705、動能 0.745），因為任兩者共享約 70% 的題目（Jaccard 重疊 0.67–0.73），違反了 DINA 的合取獨立假設，而同一份工具上的動量目標則達到 0.820–0.917。更細緻的屬性反而配適得更好：14 目標結構在三項工具上都改善了同一團隊先前四項廣泛技能結構的模型配適。限制精熟度能被分離到多細的，是題目重疊，而不是編碼錯誤。
-- **用於個人化學習路徑的貝氏 DINA：** [[bayesian-cognitive-diagnosis-personalized-learning-paths|Feng 與 Huang（2026）]]把一個貝氏 DINA 模型（以 EdNet 資料集訓練，N=5,000）與知識空間理論及最短路徑補救演算法整合，以生成個人化學習路徑，並透過隱馬可夫模型的狀態轉移實證檢驗[[cognitive-offloading|認知負荷]]的中介角色（在 120 位學生上驗證）——同時處理傳統 DINA 模型由稀疏性驅動的收斂問題，以及個人化路徑有效性背後未被檢驗的心理機制。
+- **從為其他目的而建的測量工具進行診斷。** [[mechanics-cognitive-diagnostic-physics-2026|Le 等人（2026）]]顯示，一個 CD 模型能從從不為診斷而寫的題目擷取目標層級的資訊。把 FCI、FMCE 與 EMCS 的題目對應到入門力學的 14 項細緻學習目標，並在來自 807 門課程的 24,394 份後測作答上配適 DINA，他們發現三項工具中有兩項配適良好（FCI RMSEA² = 0.033；EMCS = 0.022）。分類準確率在 22 個目標—評量組合中，有 19 個達到或高於低風險[[formative-assessment|形成性]]評量的基準。限制不在題目品質，而在屬性結構：專家編碼幾乎原封不動地通過模型檢驗——DINA 僅建議修訂 754 個題目—目標編碼中的 14%，而編碼者採納了其中 20 個（2.7%）。然而模型無法分離三個*概念上嵌套*的能量目標（位能 0.675、能量守恆 0.705、動能 0.745），因為任兩者共享約 70% 的題目（Jaccard 重疊 0.67–0.73），違反了 DINA 的合取獨立假設，而同一份工具上的動量目標則達到 0.820–0.917。更細緻的屬性反而配適得更好：14 目標結構在三項工具上都改善了同一團隊先前四項廣泛技能結構的模型配適。限制精熟度能被分離到多細的，是題目重疊，而不是編碼錯誤。
+- **用於個人化學習路徑的貝氏 DINA：** [[bayesian-cognitive-diagnosis-personalized-learning-paths|Feng 與 Huang（2026）]]把一個貝氏 DINA 模型（以 EdNet 資料集訓練，N=5,000）與知識空間理論及最短路徑補救演算法整合，以生成個人化學習路徑，並透過隱馬可夫模型的狀態轉移實證檢驗[[cognitive-load-theory|認知負荷]]的中介角色（在 120 位學生上驗證）——同時處理傳統 DINA 模型由稀疏性驅動的收斂問題，以及個人化路徑有效性背後未被檢驗的心理機制。
 - **以語言為依據的診斷，取代 ID 嵌入。** [[process-grounded-language-cognitive-diagnosis-2026|Liu 等人（2026）]]以 LLM 建構的概念綱要與過程依據的證據，取代離散的學生、練習與概念識別碼，並從作答紀錄校準每位學生的後驗狀態。在三個[[math-education|數學]][[online-teaching-and-learning|平台]]資料集上，該架構在 XES3G5M 達到 83.51% ACC / 85.37% AUC，在 MOOC 達到 87.16% ACC，增益恰好集中在古典認知診斷模型退化的地方：新概念（較 KCD 高 +4.60 ACC）與缺失的 Q 矩陣條目（+4.52）。消融結構化證據會使 MOOC 準確率從 87.16% 崩落至 78.95%，因此改善來自語言衍生的結構，而非模型規模。（[[process-grounded-language-cognitive-diagnosis-2026|Liu 等人，2026]]）
 - **文化嵌入的任務可以先於 AI 分析。** [[culturally-embedded-ai-diagnostic-assessment-2026|Anggara 等人（2026）]]讓印尼 178 位國中生在 AI 作答分析之前完成具文化脈絡的開放式任務；AI 診斷與專家評量一致（ICC = 0.81），而文化嵌入與符號數學表現（β = 0.42）及投入（β = 0.37）相關。
 - **可被診斷的不只是知識狀態，還包括策略配置。** 從 36,234 次文法遊戲動作估計的五個向度，在排除當前錯誤計數的情況下，以 AUC 0.826 預測下一次成功，且變異存在於學生之內（ICC = 0.14），而非學生之間（[[configuration-aware-diagnostic-adaptive-scaffolding-2026|Geoffre 等人（2026）]]）。
@@ -57,7 +62,7 @@ connected_articles: [llm-cognitive-diagnosis-handwritten-math, correct-answer-tr
 
 ## 為何重要
 
-準確的診斷讓教學能針對實際的缺口，而不是一個整體的「能力」分數——促成能解釋學生*為何*犯錯的[[automated-assessment|自動評量]]，以及由[[feedback|回饋迴圈]]補救特定[[student-modeling|知識狀態]]的系統。診斷不良則產生相反的結果：教學指向錯誤的概念。這就是為什麼[[psychometrically-aware-ai|具心理計量意識的 AI]] 在預測準確之外，同樣強調診斷效度。
+準確的診斷讓教學能針對實際的缺口，而不是一個整體的「能力」分數——促成能解釋學生*為何*犯錯的[[automated-assessment|自動評量]]，以及由[[feedback|回饋迴圈]]補救特定[[student-modeling|知識狀態]]的系統。診斷不良則產生相反的結果：教學指向錯誤的概念。這就是為什麼[[psychometrically-aware-ai|具心理計量意識的 AI]] 在預測準確之外，同樣強調[[assessment-validity|診斷效度]]。
 
 ### 與知識追蹤及智慧家教的關係
 

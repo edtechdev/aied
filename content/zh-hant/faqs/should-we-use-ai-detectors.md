@@ -1,13 +1,13 @@
 ---
 title: "我們該使用 AI 偵測器嗎？"
 created: "2026-12-02T21:30:00-05:00"
-updated: "2026-12-02T21:30:00-05:00"
+updated: "2026-12-19T13:30:44-05:00"
 translation_of: "faqs/should-we-use-ai-detectors"
-source_updated: "2026-12-15T17:05:00-05:00"
+source_updated: "2026-12-19T10:51:21-05:00"
 translation_note: "此頁面為英文頁面的機器翻譯，尚未經母語者審閱。"
 type: faq
 connected_faqs: [redesign-assessment-ai-era, course-ai-policy, reduce-ai-cheating, addressing-common-misconceptions-ai-education]
-connected_podcasts: [design-dont-detect]
+connected_podcasts: [design-dont-detect, the-async-vacuum]
 weight: 85
 assessment: [ai-detection, assessment-validity, academic-integrity]
 ethics: [equity-in-ai-education, trust, privacy, ai-use-disclosure]
@@ -16,6 +16,10 @@ audience: [instructors, administrators, assessment professionals]
 institutions: [educational-policy-ai, governance]
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: translation
+    date: "2026-12-19"
+    agent: hermes-agent
   - model: deepseek/deepseek-v4.1-flash-1017
     role: translation
     date: "2026-12-02"

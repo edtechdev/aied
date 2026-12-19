@@ -1,12 +1,16 @@
 ---
 title: 技術
 created: "2026-12-09T03:55:14-05:00"
-updated: "2026-12-12T12:24:07-05:00"
+updated: "2026-12-19T13:30:44-05:00"
 translation_of: "concepts/ai-technologies"
-source_updated: "2026-12-11T21:48:23-05:00"
+source_updated: "2026-12-15T17:05:00-05:00"
 translation_note: "此頁面為英文頁面的機器翻譯，尚未經母語者審閱。"
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: translation
+    date: "2026-12-19"
+    agent: hermes-agent
   - model: deepseek/deepseek-v4.1-flash-1017
     role: translation
     date: "2026-12-09"
@@ -27,7 +31,7 @@ connected_articles: [beyond-chatgpt-stem-ai-tool-mapping-2026, agentic-ai-educat
 - 教得好不需要自己打造 LLM，但 AI 工具底下的模型與檢索選擇，仍決定它能在你的課堂上做什麼。即使你從未看過程式碼，AI 工具的底層技術可能以哪一種方式悄悄改變學生的學習？
 - 常見的假設是「模型就是全部」——但檢索增強生成（RAG）與提示工程之類的技術，存在的目的正是控制並支撐 LLM 的輸出。在你繼續閱讀之前，當你要求 AI「更準確一點」或「用這份資料」，你認為背後實際上發生了什麼？
 - RAG 被描述為降低幻覺、提升安全性的核心技術。你認為為什麼把相關知識抓進來「支撐」AI 的答案，對教育會比對一般閒聊更重要——而如果這種支撐失效，可能出什麼問題？
-- 技術選擇體現教學假設：以蘇格拉底式提示打造的導師，會與學習者一起推理，而生成答案的模型可能直接把解答交出去。你能不能想起某個用過的 AI 工具，似乎「假定」了某種教學哲學——而那與你真正想教或想學的方式一致嗎？
+- 技術選擇體現教學假設：以蘇格拉底式提示打造的導師，會與[[learners|學習者]]一起推理，而生成答案的模型可能直接把解答交出去。你能不能想起某個用過的 AI 工具，似乎「假定」了某種教學哲學——而那與你真正想教或想學的方式一致嗎？
 - 除了單純的準確率，AI 系統還應在可靠性、教學法與公平性上被評估。你猜多數人（包括許多教育者）在判斷 AI 工具「有沒有用」時，預設看的是哪一個最醒目的指標——而為什麼那項指標可能掩蓋的比揭露的多？
 - 代理式 AI 被描述為把 AI「從回應提示的工具，轉變為主動的協作者」。一個會自行啟動並編排多步驟工作流程的系統，可能如何改變你（身為講師或學習者）要負責的事——而誰來對它問責？
 
@@ -45,7 +49,7 @@ connected_articles: [beyond-chatgpt-stem-ai-tool-mapping-2026, agentic-ai-educat
 - **模擬環境與遠端實驗室。** [[simulation|模擬]]與[[virtual-and-augmented-reality|沉浸式環境]]提供原本昂貴、危險或不可得的練習；[[virtual-labs|虛擬與遠端實驗室]]是實驗室的情形，軟體必須同時重現儀器本身，以及儀器原本要教的推理。
 - **知識本位系統。** [[knowledge-graph|知識圖譜]] 與 [[educational-nlp|教育自然語言處理]] 表徵並處理領域知識，日益與 LLM 結合，以實現有依據、可解釋的個別指導。
 
-以功能為本的分類法，比一列模型架構更能走進教師[[educational-development|專業發展]]。[[jaksic-engaging-high-school-teachers-ai-2025|Jaksic、Ansaf 與 Massey（2025）]] 為九位高中教師規劃了一日工作坊，圍繞六類 AI 應用——分類、辨識、記憶、決策、最佳化與預測——每一類都搭配教師早已在用的應用，從垃圾郵件過濾到信用評分。教師一開始對 AI 是否構成威脅意見分歧：40% 認為是，40% 尚未決定，而每位參與者都回報學到了新東西。分類的組織單位是系統「做什麼」——這是教師即使不知道工具如何被訓練，也能在課堂工具中辨認出來的。
+以功能為本的分類法，比一列模型架構更能走進教師[[educational-development|專業發展]]。[[jaksic-engaging-high-school-teachers-ai-2025|Jaksic、Ansaf 與 Massey（2025）]] 為九位[[secondary-education|高中]]教師規劃了一日工作坊，圍繞六類 AI 應用——分類、辨識、記憶、決策、最佳化與預測——每一類都搭配教師早已在用的應用，從垃圾郵件過濾到信用評分。教師一開始對 AI 是否構成威脅意見分歧：40% 認為是，40% 尚未決定，而每位參與者都回報學到了新東西。分類的組織單位是系統「做什麼」——這是教師即使不知道工具如何被訓練，也能在課堂工具中辨認出來的。
 
 ## 技術與方法
 
@@ -66,7 +70,7 @@ connected_articles: [beyond-chatgpt-stem-ai-tool-mapping-2026, agentic-ai-educat
 
 **研究關注集中在工具生態系中很窄的一片。** 把 85 項 AI 工具對照 STEM 與工程文獻後，[[beyond-chatgpt-stem-ai-tool-mapping-2026|Terkowsky 等人（2026）]] 發現只有 36 項在任何程度上可見於研究，而[[conversational-ai|對話式 AI]]／LLM 佔 927 條論文—工具連結中的 73.7%，其中 23 篇發表於既有的實驗室情境。
 
-## 對教育中 AI 的意涵
+## 對實務的意涵
 
 - **技術素養支持批判性使用：** 理解底層的模型與技術，能幫助教育者與學習者妥善使用 AI，並批判性地評估它（見[[ai-literacy|AI 素養]]）。
 - **依教學意圖選擇技術：** AI 系統與技術應跟隨[[pedagogy|教學策略]]，而不是反過來。

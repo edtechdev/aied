@@ -1,9 +1,9 @@
 ---
 title: 教育中 AI 的哲學
 created: "2026-12-02T21:30:00-05:00"
-updated: "2026-12-02T21:30:00-05:00"
+updated: "2026-12-19T13:30:44-05:00"
 translation_of: "concepts/philosophy-of-ai-in-education"
-source_updated: "2026-12-02T10:20:00-05:00"
+source_updated: "2026-12-16T03:20:22-05:00"
 translation_note: "此頁面為英文頁面的機器翻譯，尚未經母語者審閱。"
 connected_podcasts: [learnification-trap]
 connected_videos: [critiques-of-ai-in-education]
@@ -14,6 +14,10 @@ ethics: [ethics]
 confidence: high
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: translation
+    date: "2026-12-19"
+    agent: hermes-agent
   - model: deepseek/deepseek-v4.1-flash-1017
     role: translation
     date: "2026-12-02"
@@ -24,7 +28,7 @@ connected_articles: [genai-chinese-higher-education-integrity-2026, ensemble-cog
 
 *此頁面為英文頁面的機器翻譯，尚未經母語者審閱。*
 
-> **教育中 AI 的哲學** —— 教育哲學的一個分支，檢視人工智慧在 [[teacher-role|教學]] 與學習中提出的根本概念問題：當機器參與其中，知識與思考的本質是什麼？當認知分布於人類與人工系統之間，學習者是什麼？哪些形式的 [[agency|能動性]]、責任與人格適用於 AI，而教育在一個由 AI 中介的世界裡，對學習者負有什麼義務？它有別於（但相連於）[[learning-theories|學習理論]]——後者彙整的是 *學習如何發生* 的理論——教育中 AI 的哲學追問更深的問題：在 AI 中介的條件下，*學習、心智與學習者根本上究竟是什麼*。
+> **教育中 AI 的哲學** —— 教育哲學的一個分支，檢視人工智慧在 [[teacher-role|教學]] 與學習中提出的根本概念問題：當機器參與其中，知識與思考的本質是什麼？當認知分布於人類與人工系統之間，學習者是什麼？哪些形式的 [[agency|能動性]]、責任與人格適用於 AI，而教育在一個由 AI 中介的世界裡，對[[learners|學習者]]負有什麼義務？它有別於（但相連於）[[learning-theories|學習理論]]——後者彙整的是 *學習如何發生* 的理論——教育中 AI 的哲學追問更深的問題：在 AI 中介的條件下，*學習、心智與學習者根本上究竟是什麼*。
 
 ## 值得思考的問題
 
@@ -37,7 +41,7 @@ connected_articles: [genai-chinese-higher-education-integrity-2026, ensemble-cog
 
 ## 引言
 
-這是一頁關於 [[ai-education|教育中 AI]] 之哲學與理論基礎的概念頁。[[learning-theories|學習理論]] 記錄的是實證與設計導向的理論（[[behaviorism|行為主義]]、[[constructivist|建構主義]]、[[cognitive-offloading|認知負荷]]、[[self-regulated-learning|自我調節學習]] 等），而哲學這條軸線處理的是那些理論所預設的本體論、知識論與倫理問題。兩者緊密相連：哲學立場形塑了哪些學習理論顯得合理、哪些教育目標值得追求。這項工作中的規範性軸線——關於教育中的 AI 正把教育變成什麼的論證——彙整於 [[critiques-of-ai-in-education|對教育中 AI 的批判]]。
+這是一頁關於 [[ai-education|教育中 AI]] 之哲學與理論基礎的概念頁。[[learning-theories|學習理論]] 記錄的是實證與設計導向的理論（[[behaviorism|行為主義]]、[[constructivist|建構主義]]、[[cognitive-load-theory|認知負荷]]、[[self-regulated-learning|自我調節學習]] 等），而哲學這條軸線處理的是那些理論所預設的本體論、知識論與倫理問題。兩者緊密相連：哲學立場形塑了哪些學習理論顯得合理、哪些教育目標值得追求。這項工作中的規範性軸線——關於教育中的 AI 正把教育變成什麼的論證——彙整於 [[critiques-of-ai-in-education|對教育中 AI 的批判]]。
 
 ## 關鍵哲學問題
 
@@ -71,7 +75,7 @@ connected_articles: [genai-chinese-higher-education-integrity-2026, ensemble-cog
 
 **給講師**
 
-- 在你採用一項工具之前，先決定你願意把什麼算作學生自己的成就。如果系統產出的一份精美作業就能滿足你的評量，你已經回答了「什麼都不算」——而之後任何 [[rubrics|評分規準]] 的調整都無法挽回這個問題。
+- 在你採用一項工具之前，先決定你願意把什麼算作學生自己的[[learning-gains|成就]]。如果系統產出的一份精美作業就能滿足你的評量，你已經回答了「什麼都不算」——而之後任何 [[rubrics|評分規準]] 的調整都無法挽回這個問題。
 - 設計任務時認真看待封閉性論證：如果提供現成成果的生成式 AI 不只是卸載思考，而是封閉思考，那麼「負責任地使用」就不是充分的防護，因為周遭的場域會獎勵產出。設計任務時，讓思考的證據在工具可用之前就被產出。
 - 追問你的課程編碼了誰的學習觀。不加批判地採用一個架構，就會輸入它關於學習者是什麼的假設，而那些假設是可以爭議的。
 

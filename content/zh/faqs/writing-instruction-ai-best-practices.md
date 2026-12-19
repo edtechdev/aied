@@ -1,7 +1,7 @@
 ---
 title: "在人工智能语境下，写作教学的最佳实践是什么？"
 created: "2026-09-22T19:41:09-04:00"
-updated: "2026-11-15T15:41:03-05:00"
+updated: "2026-12-19T13:30:44-05:00"
 type: faq
 foundations: [cognitive-offloading]
 assessment: [ai-feedback-quality, assessment-validity, evaluative-judgment, feedback-literacy, peer-assessment, academic-integrity]
@@ -15,6 +15,10 @@ translation_of: faqs/writing-instruction-ai-best-practices
 translation_note: "本页是英文页面的机器翻译，尚未经母语者审校。"
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: translation
+    date: "2026-12-19"
+    agent: hermes-agent
   - model: deepseek/deepseek-v4.1-flash-1017
     role: translation
     date: "2026-10-29"

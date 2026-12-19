@@ -1,12 +1,16 @@
 ---
 title: 設計本位研究
 created: "2026-12-09T04:04:59-05:00"
-updated: "2026-12-09T04:04:59-05:00"
+updated: "2026-12-19T13:30:44-05:00"
 translation_of: "concepts/design-based-research"
-source_updated: "2026-12-04T10:35:49-05:00"
+source_updated: "2026-12-15T07:57:47-05:00"
 translation_note: "此頁面為英文頁面的機器翻譯，尚未經母語者審閱。"
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: translation
+    date: "2026-12-19"
+    agent: hermes-agent
   - model: deepseek/deepseek-v4.1-flash-1017
     role: translation
     date: "2026-12-09"
@@ -38,7 +42,7 @@ DBR 是一種*設計*傳統，而不是資料傳統：它無法單純歸入[[qua
 
 DBR 不是單一次設計，而是一個反覆的迴圈，通常包括：
 
-1. **需求分析** —— 在真實情境中理解問題、脈絡與學習者。
+1. **需求分析** —— 在真實情境中理解問題、脈絡與[[learners|學習者]]。
 2. **設計** —— 闡明某項介入及其背後的理論理據。
 3. **實施** —— 在真實課堂或方案中部署該介入。
 4. **精進** —— 分析資料、修訂設計並反覆迭代（通常跨多個循環）。
@@ -53,10 +57,10 @@ AIEd 的典型案例是[[ai-assisted-collaborative-learning-model-dbr|AI 輔助�
 - **設計[[governance|機構]]標準。** [[crompton-faculty-technology-integration-standards-2026|Crompton 等人]]運用 DBR，跨兩個反覆迭代的宏觀循環與 114 位參與者，發展出六項教師科技融入標準。
 - **反覆的系統實施。** [[new-systems-of-learning-for-distance-learning-institutions-a-six-study-review-of|Rienties 等人]]描述六項反覆迭代的 DBR 研究（18 個月、498 位參與者），以嵌入式系統取徑實施開放大學的 AIDA AI 助理。
 - **[[scaffolding|鷹架]]與介入設計。** [[critical-thinking-genai-scaffolding|GenAI 批判性思考鷹架]]與其他介入發展研究運用 DBR 設計並精進以 AI 為基礎的鷹架。
-- **青年與專家引導的[[curriculum-design|課程設計]]。** [[science-integrated-ai-literacy-curriculum-dbr-2026|Moore 等人（2026）]]運用為期兩年的 DBR 流程，與青年及 AI 專家諮詢委員會合作，為高中設計科學整合的[[ai-literacy|AI 素養]]／ML 課程，跨不同梯次精進設計並測量 ML 知識增益——這是 DBR 作為參與式共同設計、把青年聲音納入設計循環的範例。
-- **以反覆共同精進[[rubrics|評分規準]]作為 DBR。** [[yasar-llms-iterative-pedagogical-design-2026|Yaşar 等人（2026）]]體現了 DBR 的反覆精進特性，只是把對象放在評量工具本身。他們把評分規準視為可修訂的設計成品，並與[[llm|LLM]]反覆共同精進——釐清表現描述語，並明確接受隱含的學習指標——使 LLM 與人類對 80 張學生設計海報的評分一致率從 54.75% 提升到 81.25%（Cronbach's Alpha 0.393 → 0.798）。該研究把評分規準定位為人類教學意圖與機器推論之間的中介介面，而其依角色調整的[[prompt-engineering|提示]]（講師、同儕審查者、補助審查者）顯示設計選擇如何形塑評價性輸出——這是 DBR 式的示範：評量工具本身、而不只是介入，也是設計物件。
-- **共同設計幼兒 AI 素養。** [[play-ai-pre-k-kindergarten-ai-literacy-2026|Lee（2026）]]運用 DBR，與兩位學前與兩位[[early-childhood-elementary-ai-education|幼兒園]]教師跨反覆循環共同設計、試辦並精進「Play With AI（PL-AI）」課程，資料來源包括教師問卷、32 小時課堂影片、現場筆記與設計會議逐字稿。該研究記錄 DBR 如何支持對適齡 AI 素養活動的反覆精進，並產出可移轉的設計原則（[[embodied-learning|具身]]遊戲、實體程式設計、引導式對話、教師共同設計）。
-- **專家審查作為精進證據——以及誠實的範圍陳述。** [[teaching-rl-humanoid-robotics-high-school-2026|Dong 等人（2026）]]把初版四軌機器人課程送交五位專家，依八個向度評分，再據以修訂：獨立的 PPO 實作改列為延伸內容，並在五位專家中有四位指出認知負荷後，加入 Python 先修要求。離散程度與平均數一樣驅動了修訂——動機相關脈絡平均 4.00、SD = 1.73，且出現一筆 1/5 的評分——作者也明白表示，修訂後的架構在取得學生資料前仍未經評估。
+- **青年與專家引導的[[curriculum-design|課程設計]]。** [[science-integrated-ai-literacy-curriculum-dbr-2026|Moore 等人（2026）]]運用為期兩年的 DBR 流程，與青年及 AI 專家諮詢委員會合作，為[[secondary-education|高中]]設計科學整合的[[ai-literacy|AI 素養]]／ML 課程，跨不同梯次精進設計並測量 ML 知識增益——這是 DBR 作為參與式共同設計、把青年聲音納入設計循環的範例。
+- **以反覆共同精進[[rubrics|評分規準]]作為 DBR。** [[yasar-llms-iterative-pedagogical-design-2026|Yaşar 等人（2026）]]體現了 DBR 的反覆精進特性，只是把對象放在[[assessment|評量]]工具本身。他們把評分規準視為可修訂的設計成品，並與[[llm|LLM]]反覆共同精進——釐清表現描述語，並明確接受隱含的學習指標——使 LLM 與人類對 80 張學生設計海報的評分一致率從 54.75% 提升到 81.25%（Cronbach's Alpha 0.393 → 0.798）。該研究把評分規準定位為人類教學意圖與機器推論之間的中介介面，而其依角色調整的[[prompt-engineering|提示]]（講師、同儕審查者、補助審查者）顯示設計選擇如何形塑評價性輸出——這是 DBR 式的示範：評量工具本身、而不只是介入，也是設計物件。
+- **共同設計幼兒 AI 素養。** [[play-ai-pre-k-kindergarten-ai-literacy-2026|Lee（2026）]]運用 DBR，與兩位學前與兩位[[early-childhood-elementary-ai-education|幼兒園]]教師跨反覆循環共同設計、試辦並精進「Play With AI（PL-AI）」課程，資料來源包括教師[[self-report-measures|問卷]]、32 小時課堂影片、現場筆記與設計會議逐字稿。該研究記錄 DBR 如何支持對適齡 AI 素養活動的反覆精進，並產出可移轉的設計原則（[[embodied-learning|具身]]遊戲、實體程式設計、引導式對話、教師共同設計）。
+- **專家審查作為精進證據——以及誠實的範圍陳述。** [[teaching-rl-humanoid-robotics-high-school-2026|Dong 等人（2026）]]把初版四軌[[educational-robotics|機器人]]課程送交五位專家，依八個向度評分，再據以修訂：獨立的 PPO 實作改列為延伸內容，並在五位專家中有四位指出[[cognitive-load-theory|認知負荷]]後，加入 Python 先修要求。離散程度與平均數一樣驅動了修訂——動機相關脈絡平均 4.00、SD = 1.73，且出現一筆 1/5 的評分——作者也明白表示，修訂後的架構在取得學生資料前仍未經評估。
 - **三角檢證，以及它無法跨越的界線。** [[kenzhebayeva-ai-role-rotation-pedagogical-model-2026|Kenzhebayeva 等人（2026）]]以八週、62 位參與者，讓一個角色輪替模型走過五個 DBR 階段——問題分析、教學設計、實施、評估、精進——並以成員檢核三角檢證[[reflection|反思日誌]]、訪談、觀察筆記與學生產出。設計上的教訓在於作者為它主張了什麼：在沒有前後測能力測量、也沒有對照組的情況下，他們把證據呈現為介入期間的投入，而非已證實的能力增益——這正是多重來源 DBR 設計能與不能跨越的界線。
 
 ## 優勢與限制
@@ -69,6 +73,20 @@ DBR 以[[rct|實驗]]的因果控制，換取生態真實性與反覆精進：�
 ## 與其他方法的關係
 
 DBR 是[[learning-sciences|學習科學]]的招牌方法——這個跨領域學科研究學習與學習環境的設計，並把打造介入與研究介入視為同一件事，而不是兩件事。它與其他研究方法互補，而非相互競爭（完整地景見[[research-methods-aied|研究方法]]）。[[rct|實驗]]確立因果、[[quantitative-research|調查]]確立廣度，而 DBR 確立的是*可行性與設計知識*——某項介入能否被打造到在真實實務中可行，以及有哪些設計原則支撐它。它經常與[[usability-research|可用性評鑑]]（精進介面）及[[qualitative-research|質性方法]]（理解學習者如何經歷該介入）搭配使用。成熟的 DBR 方案通常以[[rct|效能試驗]]或[[educational-measurement|測量]]研究作結，在規模上檢驗所發展之介入的因果效果。它的循環也是[[learning-environments-as-systems|學習環境作為系統]]的自然工具：在某個層級引入的介入，必須在其他層級重新研究。
+
+## 對實務的意涵
+
+- 研究者可以報告哪一個設計修訂產生了哪一項成果，因為多循環研究否則就會對數個不同介入提出主張。
+
+- 研究者可以在聲稱學習增益之前，於最後一個循環建入無工具或延遲的成果測量，因為受協助的表現可以上升，而無輔助的能力則維持不變。
+
+- 課程主管可以委託設計本位工作以在某一情境中確立可行性與設計原則，然後在需要因果主張時資助一項獨立試驗。
+
+- 教師可以讓將維持這項創新的教師與學生參與其設計循環，並記錄為其情境所做的調適。
+
+- 師資培育者可以把評分規準等評量工具視為可修訂的成品，讓描述語與證據循環，直到人類與模型的判斷匯聚。
+
+- 行政主管可以在其他地方採用一項設計之前，索取其背後的修訂史與情境條件，因為在地的可行性不是可轉移的保證。
 
 ## 常見誤解
 

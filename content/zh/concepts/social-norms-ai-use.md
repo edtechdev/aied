@@ -1,7 +1,7 @@
 ---
 title: AI 使用的社会规范
 created: "2026-09-23T09:54:12-04:00"
-updated: "2026-12-15T20:30:00-05:00"
+updated: "2026-12-19T13:30:44-05:00"
 connected_faqs: [course-ai-policy, reduce-ai-cheating, should-we-use-ai-detectors]
 type: concept
 foundations: [framing-ai-use-for-students, learner-identity]
@@ -13,10 +13,14 @@ audience: [instructors, administrators]
 level: [higher ed]
 confidence: medium
 translation_of: concepts/social-norms-ai-use
-source_updated: "2026-12-04T10:35:49-05:00"
+source_updated: "2026-12-15T20:30:00-05:00"
 translation_note: "本页是英文页面的机器翻译，尚未经母语者审校。"
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: translation
+    date: "2026-12-19"
+    agent: hermes-agent
   - model: stepfun/step-5-preview:free
     role: translation
     date: "2026-10-09"
@@ -31,7 +35,7 @@ connected_articles: [student-perception-ai-use-collaboration, shame-guilt-ai-reg
 
 *本页是英文页面的机器翻译，尚未经母语者审校。*
 
-> **AI 使用的社会规范** —— 那些决定学习者和教师何时可以使用生成式 AI、能多公开地承认这一点、以及实际上什么算 [[academic-integrity|作弊]]（而非政策上什么算作弊）的非正式、由本地执行的规则。语料库把规范作为主题的材料很薄，把产生规范的机制材料堆得很厚。学习者无法可靠地推断彼此的 AI 使用：感知者估计与其[[self-report-measures|自报]]使用画像之间的中位相关在两个时点都是 r = .73，而第二时点上对 AI 使用*种类*的排序准确度为 r = .34。[[shame-guilt-ai-regulation-computing-education|羞耻与内疚调节的是可见性而非使用]]，产生的是隐藏和选择性披露，而不是行为改变。学科规范差异极大：在 31,000 门课程中，商科教学大纲里出现了 27% 的 AI 整合作业，而人文科只有 5%。而正式的 [[ethics|伦理]] 文献把最少、最不可操作的规范推给最终用户，这意味着受课堂规范约束的人，在很大程度上缺席于讨论他们的文件。
+> **AI 使用的社会规范** —— 那些决定[[learners|学习者]]和[[teacher-role|教师]]何时可以使用生成式 AI、能多公开地承认这一点、以及实际上什么算 [[academic-integrity|作弊]]（而非政策上什么算作弊）的非正式、由本地执行的规则。语料库把规范作为主题的材料很薄，把产生规范的机制材料堆得很厚。学习者无法可靠地推断彼此的 AI 使用：感知者估计与其[[self-report-measures|自报]]使用画像之间的中位相关在两个时点都是 r = .73，而第二时点上对 AI 使用*种类*的排序准确度为 r = .34。[[shame-guilt-ai-regulation-computing-education|羞耻与内疚调节的是可见性而非使用]]，产生的是隐藏和选择性披露，而不是行为改变。学科规范差异极大：在 31,000 门课程中，商科教学大纲里出现了 27% 的 AI 整合作业，而[[humanities-education|人文科]]只有 5%。而正式的 [[ethics|伦理]] 文献把最少、最不可操作的规范推给最终用户，这意味着受课堂规范约束的人，在很大程度上缺席于讨论他们的文件。
 
 ## 值得思考的问题
 
@@ -45,7 +49,7 @@ connected_articles: [student-perception-ai-use-collaboration, shame-guilt-ai-reg
 
 ## 引言
 
-[[ai-education|教育中 AI]] 的正式 [[regulation|规制]]以政策形式到来：可接受使用声明、教学大纲条款、[[ai-detection|检测]]程序、[[remote-proctoring|监考]]系统、荣誉守则。而学生真正经历的一切，都位于那层之下。一个从不提自己用 ChatGPT 的同学，一个说"我不在乎你怎么写"然后在教学大纲里禁止它的教师，一个悄悄就什么算公平达成一致的读书小组，一个所有人都假定评分曲线已经改变的系。这些就是规范：关于可接受行为的共享期望，由赞许、不赞许和被看见的风险来执行。
+[[ai-education|教育中 AI]] 的正式 [[regulation|规制]]以[[educational-policy-ai|政策]]形式到来：可接受使用声明、教学大纲条款、[[ai-detection|检测]]程序、[[remote-proctoring|监考]]系统、荣誉守则。而学生真正经历的一切，都位于那层之下。一个从不提自己用 ChatGPT 的同学，一个说"我不在乎你怎么写"然后在教学大纲里禁止它的教师，一个悄悄就什么算公平达成一致的读书小组，一个所有人都假定评分曲线已经改变的系。这些就是规范：关于可接受行为的共享期望，由赞许、不赞许和被看见的风险来执行。
 
 本页汇集证据基础关于那一层所说的话。这一点值得仔细区分，因为"隐性[[curriculum-design|课程]]"常被宽松地用来指任何非官方的东西。这里的主题更窄：关于 AI 使用的实际生效规则，它们如何形成、如何被执行，以及它们与成文规则之间的联系有多弱。语料库几乎没有直接测量规范的研究，这本身就是一个发现。它有的是关于机制的反复证据：推断、披露、情绪，以及塑造任何本地规范能成为什么的学科差异。
 
@@ -79,7 +83,7 @@ connected_articles: [student-perception-ai-use-collaboration, shame-guilt-ai-reg
 
 ## 正式伦理，活生生的规范
 
-关于 AI 伦理的专业文献，与它本该抵达的课堂规范正在彼此漂移，这个缺口是有记录的。[[agarwal-ethical-values-norms-aied-2026|一项关于伦理价值与规范的系统综述]] 从 15 篇文章中提取规范，并把它们映射到 Smuha（2022）的四组利益相关者上。开发者收到最多的规范，其次是教育机构与监管者。最终用户收到的最少也最不可操作，没有规范直接就非歧视、数据管理或教育适当性向学生发话，而学生的声音几乎从材料中缺席。
+关于 AI 伦理的专业文献，与它本该抵达的课堂规范正在彼此漂移，这个缺口是有记录的。[[agarwal-ethical-values-norms-aied-2026|一项关于伦理价值与规范的系统综述]] 从 15 篇文章中提取规范，并把它们映射到 Smuha（2022）的四组[[stakeholders|利益相关者]]上。开发者收到最多的规范，其次是教育机构与监管者。最终用户收到的最少也最不可操作，没有规范直接就非歧视、数据管理或教育适当性向学生发话，而学生的声音几乎从材料中缺席。
 
 其结果是一部为建造和采购 AI 的人规定义务、却把在课堂里与它共存的人留给自行摸索规则的文献。这为一项观察提供了一个说得通的解释：为什么学生所描述的规范——如羞耻与内疚研究中的——往往关乎可见性与声誉，而非伦理文件所指名的那些价值。两个系统在调节不同的东西。
 
@@ -95,7 +99,7 @@ connected_articles: [student-perception-ai-use-collaboration, shame-guilt-ai-reg
 
 ## 这对实践意味着什么
 
-- **让使用可见，而不是去推断它。** 学生无法准确判断彼此，反复协作也不能修正。轻量的 AI 支持工作共享记录、标注或提示历史，给小组一些可以据以推理的事实。
+- **让使用可见，而不是去推断它。** 学生无法准确判断彼此，反复[[collaborative-learning|协作]]也不能修正。轻量的 AI 支持工作共享记录、标注或提示历史，给小组一些可以据以推理的事实。
 - **预期口头的规范胜过成文的。** 如果课堂上说的与教学大纲矛盾，学生会跟着课堂走。两者之间的一致，比更严格的条款更值钱。
 - **把披露当作设计问题，而非美德问题。** 当报告比隐藏更安全或更有价值时，披露才变得可能。这意味着在评估本身中让披露的使用可读，而不是把诚实当作一种品格来索取。
 - **尊重学科差异。** 跨系从 27% 到 5% 的差距，不是要被抹平的 inconsistency，而是关于这个证书认证什么的不同判断。全机构范围的强制令，往往是针对一个并不存在的学科写的。

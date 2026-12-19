@@ -1,7 +1,7 @@
 ---
 title: "RAID 基准排行榜"
 created: "2026-11-18T03:23:03-05:00"
-updated: "2026-11-18T03:23:03-05:00"
+updated: "2026-12-19T13:30:44-05:00"
 type: resource
 summary: "一份 AI 文本检测器的公开排行榜，其分数来自 RAID——一个为测试模型、领域、解码设置与对抗攻击下的稳健性而构建的基准。"
 url: https://raid-bench.xyz/leaderboard
@@ -14,6 +14,10 @@ audience: [researchers, administrators, instructors]
 level: [higher ed]
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: translation
+    date: "2026-12-19"
+    agent: hermes-agent
   - model: deepseek/deepseek-v4.1-flash-1017
     role: translation
     date: "2026-11-18"

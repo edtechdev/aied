@@ -1,20 +1,27 @@
 ---
 title: "人工智能如何在我的课程中支持残障学习者与神经多样性学习者？"
 created: "2026-09-22T19:41:09-04:00"
-updated: "2026-12-16T21:11:41-05:00"
+updated: "2026-12-19T13:30:44-05:00"
 weight: 65
 type: faq
 methods: [meta-analysis-systematic-review]
 connected_faqs: [equity-ethics-pedagogical-safety-research, reducing-over-reliance]
+connected_concepts: [ocr-handwriting-recognition]
+connected_podcasts: [the-illusion-of-universal-access]
+connected_videos: [ai-in-education-equity]
 ethics: [accessibility, assistive-technology, equity-in-ai-education, inclusive-learning, neurodiversity, universal-design-for-learning]
 research_method: [case study]
 audience: [instructors, instructional designers]
 level: [higher ed, k 12, special education]
-source_updated: "2026-12-16T03:20:22-05:00"
+source_updated: "2026-12-18T15:17:04-05:00"
 translation_of: faqs/ai-disabled-neurodivergent-learners
 translation_note: "本页是英文页面的机器翻译，尚未经母语者审校。"
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: translation
+    date: "2026-12-19"
+    agent: hermes-agent
   - model: deepseek/deepseek-v4.1-flash-1017
     role: translation
     date: "2026-10-29"
@@ -41,7 +48,7 @@ ai_assist:
 
 一封便利函上写着一个学生、一门课，和一个你从没听过的工具。或者有学生合情合理地问，能不能在限时考试里继续用他的语音转文字软件，而你的课程 AI 规则说任何形式的 AI 都禁止。或者无障碍办公室周五之前就要答复：要不要采购一款阅读工具，而供应商给的证据是另一个校区的一句好评。
 
-能同时撑住这三种情况的答案是：从任务制造的那道障碍出发，使用真正被测量过的工具，并且无论采纳什么都教。有两条规则比任何产品选择都重要。在 AI 政策里把转录和 OCR 单独列为便利措施本身，并且给作业以结构，而不是让学生去推断结构。对证据要保持清醒：最强的数字来自 PK-12 特殊教育情境，且大多用的是生成式 AI 之前的 AI，而高等教育文献是一张“试过什么”的地图。
+能同时撑住这三种情况的答案是：从任务制造的那道障碍出发，使用真正被测量过的工具，并且无论采纳什么都教。有两条规则比任何产品选择都重要。在 AI 政策里把转录和 [[ocr-handwriting-recognition|OCR]] 单独列为便利措施本身，并且给作业以结构，而不是让学生去推断结构。对证据要保持清醒：最强的数字来自 PK-12 特殊教育情境，且大多用的是生成式 AI 之前的 AI，而高等教育文献是一张“试过什么”的地图。
 
 ## 简要版
 
@@ -109,7 +116,7 @@ ai_assist:
 
 因此，一条写成“禁止 AI”的规则，可能撤掉学生产出可辨认作品的主要手段。还没有人测量过这种替代的规模，这正是要明确写出、而不是等那个数字的理由。在政策里把转录和 OCR 作为便利措施与写作禁令并列写明，让这两个问题分开决定。这给机构带来的风险属于[[legal-issues-and-risks|法律问题与风险]]。
 
-在多数文件里这是一行字的修补，而它是政策里后果最重的一行。
+把这条规则放到真实的作业上试一遍。学生能不能把手写的一段话转成文字、听它、改掉一个读错的词，然后在关闭改写功能的情况下提交？如果软件把这些功能捆绑在一起，就提供一种无障碍的方式来提交原件。
 
 ## 在作业默认有结构的地方给出结构
 

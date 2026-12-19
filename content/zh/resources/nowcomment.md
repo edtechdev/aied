@@ -1,7 +1,7 @@
 ---
 title: "NowComment"
 created: "2026-11-12T11:34:00-05:00"
-updated: "2026-11-16T19:31:20-05:00"
+updated: "2026-12-19T13:30:44-05:00"
 type: resource
 summary: "一个免费的、基于账号的标注平台，串式讨论可以附着在具体句子、图像区域和视频时间戳上；基于 OpenAI 的“AI 思考伙伴”可以就选中的段落起草一条回复，供学生编辑后再发布。"
 url: https://nowcomment.com/
@@ -20,6 +20,10 @@ translation_of: resources/nowcomment
 translation_note: "本页是英文页面的机器翻译，尚未经母语者审校。"
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: translation
+    date: "2026-12-19"
+    agent: hermes-agent
   - model: deepseek/deepseek-v4.1-flash-1017
     role: translation
     date: "2026-11-16"

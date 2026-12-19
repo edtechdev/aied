@@ -2,7 +2,7 @@
 connected_resources: [mglearn]
 title: 包容性学习
 created: "2026-08-09T07:47:05-04:00"
-updated: "2026-11-24T02:05:00-05:00"
+updated: "2026-12-19T13:30:44-05:00"
 type: concept
 foundations: [ai-education, learning-design]
 ethics: [equity-in-ai-education, inclusive-learning, neurodiversity, universal-design-for-learning]
@@ -10,10 +10,14 @@ connected_faqs: [ai-disabled-neurodivergent-learners, ai-inclusive-equitable-tea
 level: [special education, higher ed]
 confidence: high
 translation_of: concepts/inclusive-learning
-source_updated: "2026-11-14T08:32:58-05:00"
+source_updated: "2026-12-17T20:22:47-05:00"
 translation_note: "本页是英文页面的机器翻译，尚未经母语者审校。"
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: translation
+    date: "2026-12-19"
+    agent: hermes-agent
   - model: meituan/longcat-2.5:free
     role: translation
     date: "2026-11-24"
@@ -28,15 +32,17 @@ ai_assist:
     agent: hermes-agent
 connected_concepts: [differential-effects-across-learner-groups, equity-in-ai-education, accessibility, assistive-technology, special-education, learning-design, universal-design-for-learning, neurodiversity, student-experience, ai-literacy, higher-ed, k-12, cs-education, assessment, academic-integrity, privacy, generative-ai, ai-education, educational-robotics, educational-nlp, sociocultural-learning, adaptive-learning, speech-and-voice-technologies]
 connected_articles: [prompt-privilege-equitable-ai-access-2026, adhd-video-segmentation-computing-education, llm-question-generation-deaf-hard-of-hearing-2026, text-simplification-its, kutti-ai-voice-first-learning-companion, tactile-statistical-graphs-accessibility, pepper-robot-sign-language-lis-2025, behaviorally-adaptive-visual-diversion-assessment-2026, dyslexlens-dyslexic-learners-ai, neurodivergent-computing-students, genai-minoritized-knowledges-disability, embodied-string-learning-blindness-low-vision-musicians, suacode-african-students-motivations, ludia-udl-ai-thought-partner-2026, special-r1-rl-special-education, gemini-lualatex-physics-video-transcription-2026, khlaif-assistive-genai-visually-impaired-2026, assistive-tech-neurodivergent-higher-ed-review-2026]
+connected_podcasts: [the-illusion-of-universal-access]
+connected_videos: [ai-in-education-equity]
 ---
 
 *本页是英文页面的机器翻译，尚未经母语者审校。*
 
-> **包容性学习** —— 那些容纳多元学习者需求的教育体验的设计与交付，涵盖身体、认知、感官与情境上的差异。在人工智能教育中，包容性学习[[research-methods-aied|研究]]既考察 AI 工具如何为残障与神经多样性学习者消除障碍，也考察[[ai-technologies|AI 系统]]本身如何必须被设计成避免制造新的可及性鸿沟。
+> **包容性学习** —— 那些容纳多元[[learners|学习者]]需求的教育体验的设计与交付，涵盖身体、认知、感官与情境上的差异。在人工智能教育中，包容性学习[[research-methods-aied|研究]]既考察 AI 工具如何为残障与神经多样性学习者消除障碍，也考察[[ai-technologies|AI 系统]]本身如何必须被设计成避免制造新的可及性鸿沟。
 
 ## 值得思考的问题
 
-- 一个可及的工具并不保证包容的教学，辅助技术也不保证有意义的能动性。消除一种格式上的障碍，与设计出让每个人都能有意义地参与的教育，其区别何在？
+- 一个可及的工具并不保证包容的教学，辅助技术也不保证有意义的[[agency|能动性]]。消除一种格式上的障碍，与设计出让每个人都能有意义地参与的教育，其区别何在？
 - 本页区分了包容性学习、可及性、辅助技术、特殊教育与通用设计。AI 在你自己的情境中属于哪一类——而你真正想回答的又是哪个问题？
 - 一项研究发现，带固定停顿的 AI 切分视频消除了 ADHD 学习者与非 ADHD 学习者之间的表现差距。为某一群体的需求设计，何以可能改善每个人的学习？
 - AI 系统被描述为在消除旧鸿沟的同时制造新的可及性鸿沟。一个基于文本、依赖视觉、始终在线的 AI 工具，会静默地排除哪一类学习者？
@@ -67,17 +73,17 @@ connected_articles: [prompt-privilege-equitable-ai-access-2026, adhd-video-segme
 
 **AI 驱动的内容可及性**展示了自动化流水线如何减少障碍。**[[adhd-video-segmentation-computing-education|Pimenova 等]]**表明，带固定停顿的 AI 切分[[video-education|教学视频]]消除了 ADHD 与非 ADHD 学习者之间的表现差距——这是经由自动化内容转换实现通用学习设计的有力证据。该研究与[[neurodivergent-computing-students|Zastudil et al. (2026)]]研究相连，探讨[[collaborative-learning|协作学习]]结构如何影响神经多样性者的舒适度。**[[llm-question-generation-deaf-hard-of-hearing-2026|Chen 等]]**为聋人与听障学习者设计了一个由[[llm|大语言模型（LLM）]]驱动的问题生成系统，引入针对视频中视觉或情感困难时刻的视觉与情感问题策略——同时揭示了基于文本的 AI 提示与 DHH 学习者以手语为第一语言之间持续的错配，凸显了语言与文化感知的 AI 设计之必要。**[[text-simplification-its|MuTSE]]**处理一个互补的障碍——阅读水平——通过为[[intelligent-tutoring|智能辅导]]评估基于 LLM 的文本简化，以[[human-in-the-loop-ai|人在环路]]的评估框架把内容复杂度匹配到每位学习者当前的水平，而非依赖会漏掉[[pedagogy|教学]]质量的语言学指标。
 
-公式密集的视频也可以被做成可及的，而无需人工转写：一条 Gemini 加 LuaLaTeX 的流水线把 16 段物理教学视频转成通过 PDF/UA-2 与 ISO 32005 验证的 PDF，只有一段视频需要第二次尝试（[[gemini-lualatex-physics-video-transcription-2026|Looney 与 Duston（2026）]]）。
+公式密集的视频也可以被做成可及的，而无需人工转写：一条 Gemini 加 LuaLaTeX 的流水线把 16 段[[physics-education|物理]]教学视频转成通过 PDF/UA-2 与 ISO 32005 验证的 PDF，只有一段视频需要第二次尝试（[[gemini-lualatex-physics-video-transcription-2026|Looney 与 Duston（2026）]]）。
 
-**感官可及性：盲人、低视力与聋人学习者。** 有若干文章颠翻了 edtech 必须是视觉化的假设。**[[kutti-ai-voice-first-learning-companion|Kutti AI]]**把口语对话作为视障儿童首要且充分的模态——实时困难检测、[[multilingual-learning|多语言]]答案匹配，以及离线优先的端侧 ASR，同时消除了对视觉与联网的依赖。**[[tactile-statistical-graphs-accessibility|Obiuwevwi 等]]**构建了一条可复用的流水线，在不到 250ms 内为盲人/低视力学生生成可触摸的 3D 打印统计图，并提供可选的、基于 LLM 的图像图表提取。**[[pepper-robot-sign-language-lis-2025|Bolla 等]]**探索 Pepper 社交机器人能否产出可懂的意大利手语，与一位聋人学生和专家口译员共同设计了 52 个手语——把[[educational-robotics|教育机器人（Robots in education）]]延伸到聋人学习者的交际可及性，同时凸显了复现对面部表情、姿态等意义关键的非手部成分的挑战。**[[khlaif-assistive-genai-visually-impaired-2026|Khlaif 等（2026）]]**把这条工作线延伸到高等教育，在一项对 21 名巴勒斯坦视障本科生的[[qualitative-research|质性]]案例研究中发现，GenAI 依个人画像调适节奏、内容与呈现方式，并在不同模态间转换复杂的学术文本——而学习者视 GenAI 为对教师的补充而非替代，在维持人际联结的同时促成参与。
+**感官可及性：盲人、低视力与聋人学习者。** 有若干文章颠翻了 edtech 必须是视觉化的假设。**[[kutti-ai-voice-first-learning-companion|Kutti AI]]**把口语对话作为视障儿童首要且充分的模态——实时困难检测、[[multilingual-learning|多语言]]答案匹配，以及离线优先的端侧 ASR，同时消除了对视觉与联网的依赖。**[[tactile-statistical-graphs-accessibility|Obiuwevwi 等]]**构建了一条可复用的流水线，在不到 250ms 内为盲人/低视力学生生成可触摸的 3D 打印统计图，并提供可选的、基于 LLM 的图像图表提取。**[[pepper-robot-sign-language-lis-2025|Bolla 等]]**探索 Pepper 社交机器人能否产出可懂的意大利手语，与一位聋人学生和专家口译员共同设计了 52 个手语——把[[educational-robotics|教育机器人（Robots in education）]]延伸到聋人学习者的交际可及性，同时凸显了复现对面部表情、姿态等意义关键的非手部成分的挑战。**[[khlaif-assistive-genai-visually-impaired-2026|Khlaif 等（2026）]]**把这条工作线延伸到高等教育，在一项对 21 名巴勒斯坦视障[[undergraduate-education|本科生]]的[[qualitative-research|质性]]案例研究中发现，GenAI 依个人画像调适节奏、内容与呈现方式，并在不同模态间转换复杂的学术文本——而学习者视 GenAI 为对教师的补充而非替代，在维持人际联结的同时促成参与。
 
 **包容性评估设计**在安全性与可及性的张力中摸索。**[[behaviorally-adaptive-visual-diversion-assessment-2026|BAVD]]**提出一个自适应视觉分流的理论框架，在抵制截屏作弊的同时容纳有视觉处理需求的学习者——显式建模反作弊措施与包容性学习原则之间的权衡。这与更广泛的[[academic-integrity|学术诚信]]与[[assessment|评估]]关切相连。
 
 **神经多样性学习者的经验**把残障与神经多样性学生的声音放在中心。**[[neurodivergent-computing-students|Zastudil 等]]**发现，神经多样性计算机专业学生需要结构化的作业、小而稳定的团队、以及明确的角色定义——这些偏好是[[intelligent-tutoring|AI 辅导]]与协作工具必须容纳的。**[[dyslexlens-dyslexic-learners-ai|DysLexLens]]**分析了阅读障碍学习者的论坛讨论，揭示出尽管他们重视 AI 在读写支持上的帮助，却面临来自输出质量不稳定与辅助安排不公平的显著可及性障碍。两者都与[[special-education|特殊教育]]和[[student-experience|学生体验]]相连。
 
-**[[cognitive-offloading|认知外包]]与"接入 vs. 发展"的权衡。** [[seung-basham-cognitive-offloading-swld-2026|Seung 与 Basham（2026）]]表明，对有学习障碍的学生而言，同一个降低了读写接入障碍（文本分级、摘要、起草支持）的 GenAI，如果不受约束，可能替代这些学习者最需要的理解、规划与监控练习——这是包容性学习中一个核心的公平性张力。因此，包容性设计必须考量的不只是工具是否*可及*，还包括它是否保全了学习者发展那些"接入"本应促成之能力的机会。
+**[[cognitive-offloading|认知外包]]与"接入 vs. 发展"的权衡。** [[seung-basham-cognitive-offloading-swld-2026|Seung 与 Basham（2026）]]表明，对有学习障碍的学生而言，同一个降低了[[writing-education|读写]]接入障碍（文本分级、摘要、起草支持）的 GenAI，如果不受约束，可能替代这些学习者最需要的理解、规划与监控练习——这是包容性学习中一个核心的公平性张力。因此，包容性设计必须考量的不只是工具是否*可及*，还包括它是否保全了学习者发展那些"接入"本应促成之能力的机会。
 
-**阅读障碍支持：检测、辅助与[[personalized-learning|个性化]]。** 一项 2026 年的跨学科[[meta-analysis-systematic-review|系统综述]]（Dabaghi、D'Urso 与 Sciarrone，遵循 PRISMA，2018–2024，n=72）发现 AI 在检测、辅助支持与个性化学习三方面支持阅读障碍学生——但这些线索并行演进而非整合，更多由技术机会而非整合的教育理论驱动。基于 ML 的帮助教育工具横跨五个领域（特定应用、[[student-engagement|投入]]、个性化、推荐、通用支持），却强调技术表现与分类准确率，而忽视了生态效度与实际课堂部署。检测研究（[[sensor-and-gaze-analytics|EEG]]、眼动追踪、ML 模型）显示出对早期干预的诊断前景，但往往需要专门设备与受控环境，限制了在典型学校情境中的可扩展性与可及性。开放的挑战包括实验验证有限、可扩展性、敏感学生数据的[[ethics|伦理]]/隐私问题、有限的[[teacher-role|教师]]支持与培训，以及语言/文化障碍（多数研究面向英语人群）——这凸显了包容性学习必须把技术能力与经过验证、可扩展、且合乎伦理的部署配对起来。
+**阅读障碍支持：检测、辅助与[[personalized-learning|个性化]]。** 一项 2026 年的跨学科[[meta-analysis-systematic-review|系统综述]]（Dabaghi、D'Urso 与 Sciarrone，遵循 PRISMA，2018–2024，n=72）发现 AI 在检测、辅助支持与个性化学习三方面支持阅读障碍学生——但这些线索并行演进而非整合，更多由技术机会而非整合的教育理论驱动。基于 ML 的帮助教育工具横跨五个领域（特定应用、[[student-engagement|投入]]、个性化、推荐、通用支持），却强调技术表现与分类准确率，而忽视了生态效度与实际课堂部署。检测研究（[[sensor-and-gaze-analytics|EEG]]、眼动追踪、ML 模型）显示出对早期干预的诊断前景，但往往需要专门设备与受控环境，限制了在典型学校情境中的可扩展性与可及性。开放的挑战包括实验验证有限、可扩展性、敏感学生数据的[[ethics|伦理]]/[[privacy|隐私]]问题、有限的[[teacher-role|教师]]支持与培训，以及语言/文化障碍（多数研究面向英语人群）——这凸显了包容性学习必须把技术能力与经过验证、可扩展、且合乎伦理的部署配对起来。
 
 **以残障为中心的 AI 批判**考察 AI 系统如何排斥而非包容。**[[genai-minoritized-knowledges-disability|Tali-Otmani]]**主张，高等教育中的[[generative-ai|生成式 AI]]系统因以英语为中心、西方中心的训练数据而主动边缘化了以残障为中心的认识方式——这与[[equity-in-ai-education|公平性]]关于认识论正义的关切相连。
 
@@ -91,7 +97,7 @@ connected_articles: [prompt-privilege-equitable-ai-access-2026, adhd-video-segme
 
 包容性学习与[[equity-in-ai-education|公平性]]深度相连——可及性不只是技术关切，而是谁能参与学习的问题。它与[[accessibility|可及性]]作为其具体接入层相连，与[[assistive-technology|辅助技术]]作为其工具层相连，与[[universal-design-for-learning|通用学习设计]]作为其理论基础相连，与[[special-education|特殊教育]]作为残障特定方法相连，与[[learning-design|学习设计]]作为课程与工具的结构方式相连，与[[neurodiversity|神经多样性]]作为把差异重构为多样性而非缺陷的透镜相连。手语机器人与触觉工具的工作把可及性与[[educational-robotics|教育机器人（Robots in education）]]和[[educational-nlp|教育NLP]]联系起来，而文本简化把它与[[sociocultural-learning|社会文化学习]]和[[adaptive-learning|自适应学习]]联系起来。与[[ai-education|AI 教育]]和[[generative-ai|生成式人工智能]]的关联既凸显了承诺（自动化内容适配）也凸显了危险（再生产排斥的 AI 系统）。
 
-## 对设计包容性学习的教学者的启示
+## 实践启示
 
 - **最先为被排除的模态设计，而非最后。** 从一开始就为盲人/低视力用户构建（[[kutti-ai-voice-first-learning-companion|Kutti AI]]、[[tactile-statistical-graphs-accessibility|触觉图]]）能产出同样在离线与低资源情境中可用的工具——可及性是催化剂，而非事后补丁。
 - **与目标社群共同设计。** [[pepper-robot-sign-language-lis-2025|手语机器人]]与[[llm-question-generation-deaf-hard-of-hearing-2026|DHH 问题生成]]表明，社群的参与能浮现设计师预见不到的障碍（例如以手语为第一语言）——让学习者与社群参与设计。

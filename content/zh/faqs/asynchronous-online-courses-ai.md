@@ -1,11 +1,12 @@
 ---
 title: "当人工智能能够完成作业时，我们应当如何设计与促进异步在线课程？"
 created: "2026-09-22T19:41:47-04:00"
-updated: "2026-11-07T17:27:43-05:00"
+updated: "2026-12-19T13:30:44-05:00"
 weight: 68
 type: faq
 foundations: [cognitive-offloading, learning-design]
 connected_faqs: [reducing-over-reliance, course-ai-policy, verify-ai-output, group-work-ai]
+connected_podcasts: [the-async-vacuum]
 pedagogy: [community-of-inquiry, online-teaching-and-learning, self-regulated-learning, student-engagement]
 technology: [generative-ai]
 assessment: [assessment, academic-integrity]
@@ -13,11 +14,15 @@ methods: [meta-analysis-systematic-review, rct, mixed-methods-research, design-b
 ethics: [guardrails]
 audience: [instructors, instructional designers]
 level: [higher ed, adult learning]
-source_updated: "2026-12-15T17:05:00-05:00"
+source_updated: "2026-12-19T10:51:21-05:00"
 translation_of: faqs/asynchronous-online-courses-ai
 translation_note: "本页是英文页面的机器翻译，尚未经母语者审校。"
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: translation
+    date: "2026-12-19"
+    agent: hermes-agent
   - model: deepseek/deepseek-v4.1-flash-1017
     role: translation
     date: "2026-10-29"

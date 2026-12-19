@@ -1,7 +1,7 @@
 ---
 title: "我应当如何用人工智能来有效地学习？"
 created: "2026-09-22T19:50:48-04:00"
-updated: "2026-12-12T12:20:57-05:00"
+updated: "2026-12-19T13:30:44-05:00"
 connected_podcasts: [the-performance-gap]
 connected_videos: [ai-performance-gap]
 weight: 60
@@ -19,6 +19,10 @@ translation_of: faqs/study-with-ai
 translation_note: "本页是英文页面的机器翻译，尚未经母语者审校。"
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: translation
+    date: "2026-12-19"
+    agent: hermes-agent
   - model: deepseek/deepseek-v4.1-flash-1017
     role: translation
     date: "2026-10-29"

@@ -1,12 +1,16 @@
 ---
 title: 大型語言模型的訓練與微調
 created: "2026-12-09T03:55:14-05:00"
-updated: "2026-12-09T10:20:00-05:00"
+updated: "2026-12-19T13:30:44-05:00"
 translation_of: "concepts/llm-training-and-fine-tuning"
-source_updated: "2026-12-09T10:20:00-05:00"
+source_updated: "2026-12-15T10:02:30-05:00"
 translation_note: "此頁面為英文頁面的機器翻譯，尚未經母語者審閱。"
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: translation
+    date: "2026-12-19"
+    agent: hermes-agent
   - model: deepseek/deepseek-v4.1-flash-1017
     role: translation
     date: "2026-12-09"
@@ -33,7 +37,7 @@ connected_articles: [singh-eduqwen-pedagogical-rl-2026, learnlm-improving-gemini
 
 - 如果你的家教任務裡，通用模型太急著給答案，你的第一步會是寫更好的提示、在你自己的教材上做檢索，還是訓練？你需要量測什麼，才能分辨是哪一個奏效？
 - 微調需要資料。你專案的訓練範例會從哪裡來、由誰擁有，而在可以使用之前，它們需要什麼樣的隱私審查？
-- 這裡有項研究發現，用評量資料微調模型改善了*格式與相似度*，但另一項微調在生成回饋時徹底失敗。這對「把訓練方法配對到任務」有什麼啟示？
+- 這裡有項研究發現，用[[assessment|評量]]資料微調模型改善了*格式與相似度*，但另一項微調在生成[[feedback|回饋]]時徹底失敗。這對「把訓練方法配對到任務」有什麼啟示？
 - 用強化學習做後訓練，可以教會模型引導而不是回答。你會寫什麼獎勵來捕捉「引導得好」，而模型又會如何鑽這個獎勵的漏洞？
 - LLM 與學生[[learning-gains|學習增益]]之間大部分的落差，來自模型或提示以外的東西。如果這是對的，它應該如何改變你「自建或採購」的決定？
 - 一個微調後準確的模型，在長對話中仍可能不安全。在讓它未經監督地與學生對話之前，你會測試什麼？
@@ -64,9 +68,10 @@ connected_articles: [singh-eduqwen-pedagogical-rl-2026, learnlm-improving-gemini
 
 在提示與訓練被正面對比的地方，結果取決於任務，這正是為什麼這個決定應該被量測，而不是被假定：
 
-- **當目標是穩定的輸出格式或可控制的屬性時，訓練勝出。** 在 L2 聽力評量的自動題項生成上，迭代式提示精煉會停滯，而接著*在最佳化後的提示上*微調 GPT-4.1，讓生成品質超越單純提示——這把剩下的增益單獨歸因於模型調適，而不是提示設計（[[gpt-item-generation-l2-listening-2026|Aryadoust et al., 2026]]）。
+- **當目標是穩定的輸出格式或可控制的屬性時，訓練勝出。** 在 L2 聽力評量的[[automated-question-generation|自動題項生成]]上，迭代式提示精煉會停滯，而接著*在最佳化後的提示上*微調 GPT-4.1，讓生成品質超越單純提示——這把剩下的增益單獨歸因於模型調適，而不是提示設計（[[gpt-item-generation-l2-listening-2026|Aryadoust et al., 2026]]）。
 - **當目標是帶有判斷成分的文字時，提示勝出。** 同一個系統在*評分*上微調成功，在*回饋*上卻失敗：在 WrAFT 中，一個微調後的 GPT-4o 模組在 360 篇保留的 TOEFL 作文上達到 QWK 0.84 與 RMSE 0.44，但為生成回饋而做的監督式微調卻產出被截斷、無法解析的輸出，而直接提示 Claude 3.7 則產出教師評價最好的回饋（[[wraft-automated-writing-evaluation-argumentative-2026|Labib et al., 2026]]）。微調教會了模型命中分數；它沒有教會模型寫作。
-- **當目標是一個人設或一份評分規準時，提示層面的形塑可以替代訓練。** 經迭代共同精煉的評分規準引導式提示，把 LLM 與人類在學生設計作品上的一致度從 **54.75%** 提升到 **81.25%**（Cronbach's Alpha 0.393 → 0.798），完全沒有微調（[[yasar-llms-iterative-pedagogical-design-2026|Yaşar et al., 2026]]）；而一段有文獻根據的 custom-GPT 提示，讓目標數學[[misconceptions|迷思概念]]的出現率達到 **0.98**，相對於寬泛提示的 **0.40**（[[zhuang-zhang-chatgpt-math-teacher-education-2026|Zhuang et al., 2025]]）。
+- **當目標是一個人設或一份評分規準時，提示層面的形塑可以替代訓練。** 經迭代共同精煉的評分規準引導式提示，把 LLM 與人類在學生設計作品上的一致度從 **54.75%** 提升到 **81.25%**（Cronbach's Alpha 0.393 → 0.798），完全沒有微調（[[yasar-llms-iterative-pedagogical-design-2026|Yaşar et al., 2026]]）；而一段有文獻根據的 custom-GPT 提示，讓目標[[math-education|數學]][[misconceptions|迷思概念]]的出現率達到 **0.98**，相對於寬泛提示的 **0.40**（[[zhuang-zhang-chatgpt-math-teacher-education-2026|Zhuang et al., 2025]]）。
+- **當任務資料存在時，一個小型微調編碼器可以勝過受提示的較大模型。** 在評量八年級科學解釋時，微調後的 RoBERTa 在六個內容單元上達到 0.86–0.92 的 F1，而少樣本 Llama 3 的準確率高於隨機但 F1 偏弱（[[karumbaiah-feature-engineered-language-models-science-explanations-2026|Karumbaiah 與 Ganesh（2026）]]）。在現有資料量下，微調並未幫助 8B 的 Llama 3，而特徵工程分類器在四個單元上維持第二；取捨在於標註成本與任務鎖定，對上提示的彈性。
 - **這一切都有一個上限。** Hardy 與 Kim（2026）估計，模型與提示的選擇合起來只解釋 LLM 與學生學習增益之間約 **15%** 的錯位，其餘由各模型分攤；他們還發現，基準加權與全體一致的集成投票反而讓對齊*更差*（[[educational-llm-alignment|Hardy et al. (2026)]]）。如果預訓練資料是主要槓桿，而它正是你拉不動的那一根，那麼對這些技術能達成什麼的期待，就應該相應校準。
 
 ## 微調帶來什麼：可控性勝過規模
@@ -76,10 +81,10 @@ connected_articles: [singh-eduqwen-pedagogical-rl-2026, learnlm-improving-gemini
 這個模式在非常不同的任務上反覆出現：
 
 - **課程接地。** 一個以印度知識體系（Indian Knowledge Systems）為基礎、包含 24,795 個範例的多語言指令資料集，訓練出的 7B 微調模型在五位評審的外部小組上得到 **6.39** 分（1,201 個分層題項的中位數）。這與一個強大的通用參考模型相差在 **0.15** 之內，部署成本卻只是其中一小部分——而同一個基礎模型在沒有微調時，於 IKS 特定面向上的得分**接近零**（[[iks-instruct-dataset-indian-knowledge|Singaravelu et al., 2026]]）。「通用上稱職」與「在此稱職」之間的這個落差，就是領域調適的全部理由。也請注意作者報告的反直覺細節：品質並**沒有**隨著資料整理而單調上升。
-- **[[curriculum-design|課程]]結構化的資料具有樣本效率。** 在約 2,300 個樣本的對等預算下，以取自人民教育出版社教科書的 K–12 [[knowledge-graph|知識圖譜]]所衍生的問答對進行微調，勝過八個主流指令資料集中同等大小的切片，而且增益轉移到訓練科目之外，證明課程結構正是教育訓練資料的區別所在（[[liang-k12-kgraph-curriculum-knowledge-graph-2026|Liang et al. (2026)]]）。
+- **[[curriculum-design|課程]]結構化的資料具有樣本效率。** 在約 2,300 個樣本的對等預算下，以取自人民教育出版社教科書的 [[k-12|K–12]] [[knowledge-graph|知識圖譜]]所衍生的問答對進行微調，勝過八個主流指令資料集中同等大小的切片，而且增益轉移到訓練科目之外，證明課程結構正是教育訓練資料的區別所在（[[liang-k12-kgraph-curriculum-knowledge-graph-2026|Liang et al. (2026)]]）。
 - **便宜地取得評量可靠性。** 單一 LoRA 適配器以約 **3,900** 個彙整的已評分範例訓練後，讓五個小型開源模型（4B–30B）在兩場電腦科學考試上達到與人類評分者相當或更好的水準，並幾乎消除人設敏感度（漂移 ≤ 0.32 MAE）（[[llm-graders-computer-science-exams-2026|Habibullah et al., 2026]]）。一個適配器、一份資料集、數個基礎模型——這就是實務部署的形狀。
 - **選擇性自動化。** 信心是評分錯誤的可靠預測因子（β = −0.602，p < .001）。把信心最低的 **20%** 回應轉給人工審查，讓一個微調後的 GPT-3.5 模型從 r = 0.781 提升到 **r = 0.822**（RMSE 0.5990 → 0.5544），同時把人工評分工作量削減約 **80%**（[[know-when-to-trust-ai-scoring-reliability-2026|Organisciak et al., 2026]]）。這裡的微調不是取代人，而是讓人的人力注意力變得可負擔。
-- **量測你原本得人工評分的構念。** 微調後的匈牙利語 transformer（hubert-base-cc、PULI-BERT-Large）在[[reflection|反思寫作]]評分上——用於[[teacher-education|師資培育]]——被拿來與 TF-IDF 特徵及 Qwen3 嵌入比較（[[reflection-level-classification-hungarian-essays-2026|Csibi et al., 2026]]）；而一個微調後的[[multimodal|多模態]]模型（基於 Qwen3.5）被證明能重建選擇題的題項特徵曲線，學到 3PL 與 MCM 曲線所編碼的回應型態，而不是被告知這些型態（[[multimodal-item-parameter-estimation-2026|Ormerod et al., 2026]]）。
+- **量測你原本得人工評分的構念。** 微調後的匈牙利語 transformer（hubert-base-cc、PULI-BERT-Large）在[[reflection|反思寫作]]評分上——用於[[teacher-education|師資培育]]——以[[benchmark|基準測試]]與 TF-IDF 特徵及 Qwen3 嵌入比較（[[reflection-level-classification-hungarian-essays-2026|Csibi et al., 2026]]）。一個微調後的[[multimodal|多模態]]模型（基於 Qwen3.5）被證明能重建選擇題的題項特徵曲線，學到 3PL 與 MCM 曲線所編碼的回應型態，而不是被告知這些型態（[[multimodal-item-parameter-estimation-2026|Ormerod et al., 2026]]）。
 - **穩健性訓練只能買回部署落差的一部分。** 以模型自身驗證過的答案加上人工退化的視圖做自對齊訓練，在乾淨圖像與拍照圖像之間 33.9 個百分點的平均落差上收回了 7.0 到 9.0 個百分點，代價是乾淨圖像準確率下降 2 到 3 個百分點（[[gao-homework-in-the-wild-mllm-perception-2026|Gao 等，2026]]）。朝模型真正會遇到的資料分布訓練值得做，但這個取捨是明確的，不是免費的。
 
 ## 實務中的參數高效調適
@@ -90,7 +95,7 @@ LoRA 及其同類方法，是多數教育團隊真正會工作的地方，而文
 
 **規模不能預測成功，而相同的設定在不同架構上行為不同。** AiAWE 是一個建構在經 LoRA 調適的 Gemma-3-27B-it 上的開源自動寫作評量系統，達到 RMSE 0.474、QWK 0.828，且在 360 篇評量作文中有 **90.56%** 與人類分數的差距在 ±0.5 之內，勝過 LLaMA-3.3-70B 與一個微調後的 GPT-3.5 基線——而且跑在消費級伺服器上。有三個更廣泛的發現比這個分數更重要：模型規模**不是** LoRA 調適下下游表現的可靠預測因子；**相同的 LoRA 超參數在不同架構上產生了質性不同的調適行為**；而一個調得好的中型開源模型，可以與專有系統競爭（[[aiawe-automated-writing-evaluation|Gayed, 2026]]）。
 
-**要調適哪些層，是一個真實的決定。** 在一個英語教學的語篇分析系統中，只更新**最後四層 Transformer** 來微調一個截斷的 BERT，勝過另外兩種做法：只調適頂層的上限較低，而完整 12 層微調則過擬合並震盪（[[bert-discourse-english-teaching-2026|Wang et al., 2026]]）。
+**要調適哪些層，是一個真實的決定。** 在一個[[language-learning|英語]]教學的語篇分析系統中，只更新**最後四層 Transformer** 來微調一個截斷的 BERT，勝過另外兩種做法：只調適頂層的上限較低，而完整 12 層微調則過擬合並震盪（[[bert-discourse-english-teaching-2026|Wang et al., 2026]]）。
 
 **基礎架構可能比參數量更重要。** 以 1,000 張附有說明的核工程圖像微調三個開源文生圖模型，大幅改善了 Stable Diffusion XL，對 SD-v3.5-Medium 只有有限增益，而對 flow-matching 的 Flux.1 模型**完全沒有可測得的改善**（[[nuclear-diffusion-text-to-image-learning-2026|Radaideh et al., 2026]]）。微調配方無法跨架構移植，這與 AiAWE 從另一個方向報告的是同一個教訓。
 
@@ -116,13 +121,13 @@ LoRA 及其同類方法，是多數教育團隊真正會工作的地方，而文
 
 訓練資料本身也是模型可以整理的對象：Edu-QuRating 把偏好蒸餾調適到教育資料整理上，用 20 個評分規準面向（涵蓋事實準確性、教學結構與程度適切性）取代單一的「這有教育性嗎？」分數（[[garrod-edu-qurating-educational-data-curation-2026|Garrod et al., 2026]]）。
 
-**理論可以是訓練的鷹架。** 對自動化[[learning-design|教學系統設計]]的代理而言，把古典 ADDIE 與 Dick & Carey 架構的混合體搭配 ReAct 式推理，勝過純理論（結構化但不靈活）與純技術代理（靈活但無根據）；該研究涵蓋來自 51 變數情境矩陣的 **25,795** 個情境，並採用多評審協定以降低 LLM 即評審的偏誤（[[jeon-isd-agent-bench-2026|Jeon et al., 2026]]）。另一項關於監督*標籤*的研究發現，為每一筆訓練範例指定一個目標行為——學科能力、課程接地、診斷推理或[[scaffolding|鷹架]]——提升了所有受測的模型規模，其中增益最大的是鷹架與運用學習者歷史，而知識狀態診斷仍最弱，為 **54.04%**（[[omniedu-open-educational-foundation-models-2026|Liang et al., 2026]]）。
+**理論可以是訓練的鷹架。** 對自動化[[learning-design|教學系統設計]]的[[agentic-ai|代理]]而言，把古典 ADDIE 與 Dick & Carey 架構的混合體搭配 ReAct 式推理，勝過純理論（結構化但不靈活）與純技術代理（靈活但無根據）；該研究涵蓋來自 51 變數情境矩陣的 **25,795** 個情境，並採用多評審協定以降低 LLM 即評審的偏誤（[[jeon-isd-agent-bench-2026|Jeon et al., 2026]]）。另一項關於監督*標籤*的研究發現，為每一筆訓練範例指定一個目標行為——學科能力、課程接地、診斷推理或[[scaffolding|鷹架]]——提升了所有受測的模型規模，其中增益最大的是鷹架與運用學習者歷史，而知識狀態診斷仍最弱，為 **54.04%**（[[omniedu-open-educational-foundation-models-2026|Liang et al., 2026]]）。
 
 ## 也訓練學習者端，不只訓練家教
 
-同一套機制愈來愈常被指向模擬學生，這改變了評估家教的經濟學：不必招募學習者，你直接生成他們。
+同一套機制愈來愈常被指向模擬學生，這改變了評估家教的經濟學：不必招募[[learners|學習者]]，你直接生成他們。
 
-要注意的是，模擬學生必須像任何其他工具一樣被驗證。以最大的公開真實學生–家教數學對話集當中的 **382 段保留對話**為基準，橫跨語言、行為與認知三個面向的七項指標，對微調與提示模型做基準測試，構成了這個領域對「模擬學生是否表現得像學生」最直接的檢驗（[[simulated-students-tutoring-dialogues-2026|Scarlatos et al., 2026]]）。另有兩種取徑在推進逼真度。INSIDE 微調 LLM，讓它既*扮演*學生也*思考*得像學生，並在認知、情意與行動三個面向的[[bloom-taxonomy|布魯姆分類]]基礎上生成內在對話（[[inside-llm-student-simulator-reasoning-2026|Niousha et al., 2026]]）。具歷史意識的側寫則不以靜態人設、而以學生先前的軌跡作為模擬的條件（[[history-aware-student-simulation|Duan et al., 2026]]）。對開發者而言，實務教訓是：模擬器是一種量測工具，因而繼承了那隨之而來的每一個效度問題。
+要注意的是，模擬學生必須像任何其他工具一樣被[[assessment-validity|驗證]]。以最大的公開真實學生–家教數學對話集當中的 **382 段保留對話**為基準，橫跨語言、行為與認知三個面向的七項指標，對微調與提示模型做基準測試，構成了這個領域對「模擬學生是否表現得像學生」最直接的檢驗（[[simulated-students-tutoring-dialogues-2026|Scarlatos et al., 2026]]）。另有兩種取徑在推進逼真度。INSIDE 微調 LLM，讓它既*扮演*學生也*思考*得像學生，並在認知、情意與行動三個面向的[[bloom-taxonomy|布魯姆分類]]基礎上生成內在對話（[[inside-llm-student-simulator-reasoning-2026|Niousha et al., 2026]]）。具歷史意識的側寫則不以靜態人設、而以學生先前的軌跡作為模擬的條件（[[history-aware-student-simulation|Duan et al., 2026]]）。對開發者而言，實務教訓是：模擬器是一種[[educational-measurement|量測]]工具，因而繼承了那隨之而來的每一個效度問題。
 
 從 Mistral-7B 遺忘 16 個 Python 知識元件，會把準確率降到目標水準，而教練引導的重新學習能把它恢復，這讓模擬器擁有一個可調的知識狀態，而不是一個靠提示塑造的人設（[[simulating-novice-students-machine-unlearning-2026|Song, Guo & Lin (2026)]]）。
 
@@ -132,11 +137,11 @@ LoRA 及其同類方法，是多數教育團隊真正會工作的地方，而文
 
 **訓練無法讓模型在長對話中保持安全。** SafeTutors 顯示，即使是專門的教學模型也會在持續對話中退化，並可能造成答案過度揭露的傷害（[[hazra-safetutors-pedagogical-safety-2026|Hazra et al. (2026)]]），因此[[pedagogical-safety|教學安全]]必須在對話長度上測試，而不是只測單一輪。
 
-**驗證可以替代訓練——或者被要求取代訓練。** 一個未經訓練的前沿 GPT-4 在為智慧教學系統撰寫回饋時，產出約 **35%** 過於籠統、錯誤或洩漏答案的教學提示，而它自己的自動品質檢查與人類判斷不一致；作者結論是 LLM 缺乏內在的教學模型，在未經監督的面對學習者使用之前，需要穩健的驗證或領域特定訓練（[[reddig-maclellan-personalized-feedback-llm-2026|Reddig et al., 2025]]）。實務意涵是雙向的：有時正確答案是驗證層而不是一次訓練，而有時驗證正是告訴你某次訓練失敗的方法。
+**驗證可以替代訓練——或者被要求取代訓練。** 一個未經訓練的前沿 GPT-4 在為智慧教學系統撰寫回饋時，產出約 **35%** 過於籠統、錯誤或洩漏答案的教學提示，而它自己的自動品質檢查與人類判斷不一致。作者結論是 LLM 缺乏內在的教學模型，在未經監督的面對學習者使用之前，需要穩健的驗證或領域特定訓練（[[reddig-maclellan-personalized-feedback-llm-2026|Reddig et al., 2025]]）。實務意涵是雙向的：有時正確答案是驗證層而不是一次訓練，而有時驗證正是告訴你某次訓練失敗的方法。
 
 **你的評估可能量錯了東西。** 這是這裡微調文獻最常見的陷阱。ROUGE-L 與 QWK 量的是相似度與排序，不是推導正確性（[[lora-finetuned-control-systems-course-qa-2026|Lu et al., 2026]]）；一次微調可以達到極佳的 QWK，而同一系統的回饋卻無法解析（[[wraft-automated-writing-evaluation-argumentative-2026|Labib et al., 2026]]）；一個模型可以把學生排序正確，卻對每位學生需要幫助的可能性判斷錯誤。當目標是一個構念時，微調應該搭配一個能量測該構念的工具——信心路由的結果就是一個好範本，因為它把一個準確度數字轉換成一套有[[human-in-the-loop-ai|人在迴路中]]的運作政策（[[know-when-to-trust-ai-scoring-reliability-2026|Organisciak et al., 2026]]）。
 
-## 給教育開發者的實務順序
+## 對實務的意涵
 
 從上述證據濃縮而來，依避免浪費算力的順序排列：
 

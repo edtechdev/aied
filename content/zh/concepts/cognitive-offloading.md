@@ -1,7 +1,7 @@
 ---
 title: 认知外包
 created: "2026-08-09T07:47:05-04:00"
-updated: "2026-12-15T20:30:00-05:00"
+updated: "2026-12-19T13:30:44-05:00"
 type: concept
 foundations: [ai-literacy, cognitive-offloading]
 pedagogy: [metacognition, self-regulated-learning]
@@ -12,10 +12,14 @@ connected_faqs: [top-10-findings-ai-education-instructors, does-ai-help-students
 confidence: high
 connected_resources: [pause-ai-use-self-examination, student-guide-to-ai]
 translation_of: concepts/cognitive-offloading
-source_updated: "2026-12-12T18:55:00-05:00"
+source_updated: "2026-12-15T20:30:00-05:00"
 translation_note: "本页是英文页面的机器翻译，尚未经母语者审校。"
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: translation
+    date: "2026-12-19"
+    agent: hermes-agent
   - model: stepfun/step-5-preview:free
     role: translation
     date: "2026-10-09"
@@ -68,7 +72,7 @@ connected_podcasts: [cognitive-offloading-and-surrender]
 
 **能力并不等同于已被观察到的损失。** 关于自主性的综述划出了过度依赖主张所系于的那条区分。在一项涵盖 2018 至 2025 年 48 项研究的综合中，自主性更高的系统被编码为带有调节替代风险，然而没有任何纳入的研究满足“观察到替代”的严格判据，即学习者调节被削减、被推迟或被交出的原始证据（[[ismailov-ai-agents-agentic-ai-ile-srl-2026|Ismailov 等，2026]]）。这一缺口首先是一个测量问题，然后才是一种安慰，它正是风险与被证实的损失之间的差别。
 
-[[performance-without-capability-genai-assessment-validity-2026|Kearney（2026）]] 提供了评估一侧的补充：当与学习相关的思考责任已经转移到工具上、而过程没有变得可见时，外包最为危险——该框架把这种情形称为认知替代（cognitive substitute），因为制品被能干地生产出来，而证据中没有任何东西表明能力已经消失。
+[[performance-without-capability-genai-assessment-validity-2026|Kearney（2026）]] 提供了[[assessment|评估]]一侧的补充：当与学习相关的思考责任已经转移到工具上、而过程没有变得可见时，外包最为危险——该框架把这种情形称为认知替代（cognitive substitute），因为制品被能干地生产出来，而证据中没有任何东西表明能力已经消失。
 
 ### 认知外包在 AIED 研究中的表现
 
@@ -77,9 +81,9 @@ connected_podcasts: [cognitive-offloading-and-surrender]
 
 **提示模式作为外包的痕迹。** [[misiejuk-cognitive-offloading-prompting-2026|Misiejuk 等（2026）]]运用共现[[network-analysis|网络分析]]表明，反应式提示（缺少领域背景的质疑）指示更高的外包程度，而嵌入指令、富含背景的提示则反映了投入的认知。AI 使用的*方式* —— 而不只是是否使用 —— 决定了外包的程度。
 
-**提示量并不能识别被外包的是什么。**[[cognitive-offloading-llm-synthesis-writing|Poquet 等（2026）]]按提示量把 97 名学习者聚类，发现各提示量聚类在局部对全局、主动角色提示上并无显著差异：同样的提示量既描述了有方向的委派（12.9 条提示，36% 为主动），也描述了几乎没有方向（4% 为主动）。
+**提示量并不能识别被外包的是什么。**[[cognitive-offloading-llm-synthesis-writing|Poquet 等（2026）]]按提示量把 97 名[[learners|学习者]]聚类，发现各提示量聚类在局部对全局、主动角色提示上并无显著差异：同样的提示量既描述了有方向的委派（12.9 条提示，36% 为主动），也描述了几乎没有方向（4% 为主动）。
 
-**自然情境下消息级的大规模证据 —— 外包是被观察到的，而非被假定的。** [[student-cognitive-offloading-ai-higher-ed-2026|Piatnitckaia 等（2026）]]使用 GPT-4o-mini（强制附带思维链推理）编码了来自一所欧洲大学 46 名本科生、横跨七周备考窗口的 3,047 条[[conversational-ai|ChatGPT]]消息，并在一名受过训练的人工评定者身上以 200 条消息验证了该流水线（问题类型的 Cohen's κ = 0.76，布鲁姆层级为 0.75）。在该分布中居首的是 Analyze，占 27.28%（831 条），其后是 Understand 的 23.76%，这是首份细粒度证据，表明自然情境下的[[student-ai-interaction|学生–AI 使用]]常规地瞄准的是更高阶的工作，而非记忆。一个包含 16 名学生、其 1,140 条消息被人工编码的子样本（附有成绩数据），提供了提示级痕迹无法提供的东西：125 段对话中有 49.6% 未出现外包，34.4% 为轻度、16.0% 为重度；按[[rubrics|一份量表]]，其中*重度*保留给 AI 生成初稿并构建核心智力成果的情形。重度外包压倒性地是一种 Create 现象（20 段重度对话中的 80%，全部 Create 对话中的 42%），作者据此认为外包程度与布鲁姆层级是值得分别测量的两个维度。成绩模式仅具描述性 —— 顶层为 17.6%，中间层 17.5%，底层 5.9%（χ² = 5.80，df = 4，p = 0.215）—— 且部分依赖于一名以编程为主的学生，将其剔除后顶层比例降至 8.9%，因此作者主张学科对委派习惯的塑造强于成绩，并建议对实际使用模式提供[[metacognition|元认知]]反馈，而非加以禁止。
+**自然情境下消息级的大规模证据 —— 外包是被观察到的，而非被假定的。** [[student-cognitive-offloading-ai-higher-ed-2026|Piatnitckaia 等（2026）]]使用 GPT-4o-mini（强制附带思维链推理）编码了来自一所欧洲大学 46 名[[undergraduate-education|本科生]]、横跨七周备考窗口的 3,047 条[[conversational-ai|ChatGPT]]消息，并在一名受过训练的人工评定者身上以 200 条消息验证了该流水线（问题类型的 Cohen's κ = 0.76，布鲁姆层级为 0.75）。在该分布中居首的是 Analyze，占 27.28%（831 条），其后是 Understand 的 23.76%，这是首份细粒度证据，表明自然情境下的[[student-ai-interaction|学生–AI 使用]]常规地瞄准的是更高阶的工作，而非记忆。一个包含 16 名学生、其 1,140 条消息被人工编码的子样本（附有成绩数据），提供了提示级痕迹无法提供的东西：125 段对话中有 49.6% 未出现外包，34.4% 为轻度、16.0% 为重度；按[[rubrics|一份量表]]，其中*重度*保留给 AI 生成初稿并构建核心智力成果的情形。重度外包压倒性地是一种 Create 现象（20 段重度对话中的 80%，全部 Create 对话中的 42%），作者据此认为外包程度与布鲁姆层级是值得分别测量的两个维度。成绩模式仅具描述性 —— 顶层为 17.6%，中间层 17.5%，底层 5.9%（χ² = 5.80，df = 4，p = 0.215）—— 且部分依赖于一名以编程为主的学生，将其剔除后顶层比例降至 8.9%，因此作者主张学科对委派习惯的塑造强于成绩，并建议对实际使用模式提供[[metacognition|元认知]]反馈，而非加以禁止。
 
 **加速错觉。** [[cognitive-offloading-speedup-illusion|关于加速错觉的研究]]表明，AI 辅助的工作*感觉*更快、更轻松，造成一种具有误导性的高效印象，掩盖了学习上的减损。学生把任务完成的速度与学习混为一谈，这是一种元认知盲区。
 
@@ -89,7 +93,7 @@ connected_podcasts: [cognitive-offloading-and-surrender]
 
 **在 45 天延迟上对外包预测的随机检验 —— 且这一差距不只是省下的时间。** [[barcaui-chatgpt-cognitive-crutch-knowledge-retention-2025|Barcaui（2025）]]将 120 名本科生随机分组，分别以不受限的 ChatGPT（GPT-4 网页界面，无提示指导）或传统非 AI 方法学习 AI/机器学习主题，45 天后进行了一次突击式的 20 题概念测试。AI 辅助组得分 57.5% 对 68.5%（t(83) = −3.19，p = .002，Cohen's d = 0.68），且这一劣势在把自陈学习时间控制为常量的 ANCOVA 中依然成立（F(1, 82) = 7.89，p = .006；调整后均值 6.50 对 5.85），因此它不只是时间数量的产物。该文的外包论证是：ChatGPT 直接提供了综合与解释，这使它成为一种性质上不同于计算器的委派形式 —— 它可以吸收理解，而不只是检索。
 
-**外包并非总是有害的 —— “教练”这一边界条件。** [[coach-not-crutch-ai-writing|Lira 等（2025）]]表明，AI 可以既降低练习投入、又改善学习环境，实现“做得更少，学得更多”。用 AI 工具练习写作的成年人，写出比独自练习者更好的无 AI 书信 —— 甚至优于人类编辑给出的个性化反馈 —— 且没有出现掌握错觉的膨胀。与上述危害的和解在于**外包的形式**：Lira 等的 AI 是*搭脚手架*（呈现范例与反馈，同时让学习者保持参与），而非*替代*认知行为本身。[[ai-making-us-stupid|技能与基本能力视角]]收敛于同一边界：**充当教练的 AI 保持甚至提升技能，取而代之的 AI 则带来衰退的风险。**[[caeai-ai-scaffolding-inquiry-profiles-middle-school-2026|Kilinc 等（2026）]]在一间中学农业 STEM 课堂里为这一边界给出了数字。在 12 个小组的 42 名八年级学生中，模型采纳占 Most Improved 剖面中编码协作参与回合的 74.1%，而认知外包与协作僵局在 Struggling 剖面中合计达 80.8%。因此外包对学习的影响是有条件的，而非固有的。
+**外包并非总是有害的 —— “教练”这一边界条件。** [[coach-not-crutch-ai-writing|Lira 等（2025）]]表明，AI 可以既降低练习投入、又改善学习环境，实现“做得更少，学得更多”。用 AI 工具练习写作的成年人，写出比独自练习者更好的无 AI 书信 —— 甚至优于人类编辑给出的个性化反馈 —— 且没有出现掌握错觉的膨胀。与上述危害的和解在于**外包的形式**：Lira 等的 AI 是*搭脚手架*（呈现范例与反馈，同时让学习者保持参与），而非*替代*认知行为本身。[[ai-making-us-stupid|技能与基本能力视角]]收敛于同一边界：**充当教练的 AI 保持甚至提升技能，取而代之的 AI 则带来衰退的风险。**[[caeai-ai-scaffolding-inquiry-profiles-middle-school-2026|Kilinc 等（2026）]]在一间[[k-12|中学]]农业 STEM 课堂里为这一边界给出了数字。在 12 个小组的 42 名八年级学生中，模型采纳占 Most Improved 剖面中编码协作参与回合的 74.1%，而认知外包与协作僵局在 Struggling 剖面中合计达 80.8%。因此外包对学习的影响是有条件的，而非固有的。
 
 **批判性[[student-engagement|参与]]对外包。** [[favero-critical-ai-tutors-empower-enslave-2025|Favero 等]]把[[intelligent-tutoring|AI 导学系统]]框架为赋权型（支持主动认知）或奴役型（促成被动外包），连接到[[critical-thinking|批判性思维]][[research-methods-aied|研究]]。
 
@@ -97,21 +101,21 @@ connected_podcasts: [cognitive-offloading-and-surrender]
 
 **具身智能作为外包之外的选择。** [[zhu-e3-hot-embodied-intelligence-sustainable-learning|E3-HOT 框架]]主张，为对抗 AI 诱发的认知外包和与真实情境脱节的学习，AI 应围绕*具身智能*来设计（情境嵌入、具身参与、认知创造），使学习者保持认知能动性与高阶思维，而不是将其外包出去。这把具身的、[[situated-learning|情境化的]] AI 设计框定为外包风险的积极对应物，连接到[[distributed-cognition|分布式认知]]与[[embodied-learning|具身学习]]。
 
-**分布式认知的效率–[[regulation|调节]]权衡。** [[hao-human-ai-collaborative-problem-solving-cognition|Hao 等]]表明，在人机协作中，向 AI 外包最多的模式（委派式推理）在任务上表现最好，却与自我调节的降低相关 —— 这是外包的效率增益以学习者调节性参与为代价的实证证据，与[[self-regulated-learning|自我调节学习]]的关注点相收敛。
+**分布式认知的效率–[[regulation|调节]]权衡。** [[hao-human-ai-collaborative-problem-solving-cognition|Hao 等]]表明，在人机[[collaborative-learning|协作]]中，向 AI 外包最多的模式（委派式推理）在任务上表现最好，却与自我调节的降低相关 —— 这是外包的效率增益以学习者调节性参与为代价的实证证据，与[[self-regulated-learning|自我调节学习]]的关注点相收敛。
 
 **疲劳与认知负担。** [[ai-fatigue-academic-contexts|AI 疲劳研究]]记录了持续的[[student-ai-interaction|AI 交互]]如何造成其自身的认知负担 —— 这是一种悖论：外包一项任务反而增加了管理 AI 输出的认知负荷。
 
-**节省精力是学生自己给出的理由，且只有部分学生这么给出。** [[le-cunff-neurodivergent-students-genai-higher-ed-2027|Le Cunff、Dommett 与 Compton（2027）]]报告，神经多样性学生把阅读描述为令人疲惫，并把这一点称作 AI 的好处，而明确谈到节省精力只出现在他们的叙述中；他们的神经典型同伴则用时间的口径来描述同样的摘要与改写动作。作者把这一差异读作需求之别而非勤勉之别，并把该模式视为样本特有的，而非群体差异。
+**节省精力是学生自己给出的理由，且只有部分学生这么给出。** [[le-cunff-neurodivergent-students-genai-higher-ed-2027|Le Cunff、Dommett 与 Compton（2027）]]报告，[[neurodiversity|神经多样性学生]]把阅读描述为令人疲惫，并把这一点称作 AI 的好处，而明确谈到节省精力只出现在他们的叙述中；他们的神经典型同伴则用时间的口径来描述同样的摘要与改写动作。作者把这一差异读作需求之别而非勤勉之别，并把该模式视为样本特有的，而非群体差异。
 
 **元认知信念与经验框架。** [[cognitive-offloading-metacognitive-review-2026|Guo 与 Ye（2026）]]运用 Nelson 与 Naren 的动态元认知模型来调和该领域相互矛盾的干预发现。他们区分元认知*信念*（稳定的、自我指涉的自我概念，在任务前锚定外包选择）与元认知*经验*（任务特定的、动态的感受，在任务中驱动信念更新），由此得出**时机–成分匹配**原则：针对信念的反馈在任务前最有效，而针对经验的反馈（即时正确性指示）在任务中最有效。他们还将**替代式外包**（以外源辅助替代内部加工）与**重复式外包**（对其进行补充）形式化 —— 当外部存储消失时，替代式外包者大幅下滑，而重复式外包者仍保持准确 —— 并用**提醒偏差**量化对最优外包的偏离。这与上述“教练对拐杖”的边界相收敛：搭脚手架的外包保持技能，取而代之的外包则带来衰退的风险。
 
-**针对学术写作中 AI 依赖的形式化问题性使用模型（I-PACE）。** [[ai-dependence-academic-writing-ipace-2026|Liu、Zhuang 与 Wang（2026）]]把成瘾性技术使用的 I-PACE 模型扩展到高校[[writing-education|学术写作]]中的生成式 AI 依赖。在一个[[mixed-methods-research|混合方法]]中国样本中，[[anxiety-and-stress|学业压力]]是 AI 依赖最强的预测因子，[[ai-literacy|AI 素养]]是保护性因素（素养越低 → 心理依赖越多），而感知到的信任中介了从社会影响到依赖的路径 —— 因此依赖通过“社会影响 → 信任 → 行为”的路径形成，而不只是个人工具使用。他们的[[qualitative-research|定性]]数据补充了一个政策维度：学生报告了策略性地规避[[ai-detection|抄袭检测]]，并把“何种 AI 使用算合规”规则模糊作为临时应付的诱因，把外包连接到[[academic-integrity|学术诚信]]。
+**针对学术写作中 AI 依赖的形式化问题性使用模型（I-PACE）。** [[ai-dependence-academic-writing-ipace-2026|Liu、Zhuang 与 Wang（2026）]]把成瘾性技术使用的 I-PACE 模型扩展到高校[[writing-education|学术写作]]中的生成式 AI 依赖。在一个[[mixed-methods-research|混合方法]]中国样本中，[[anxiety-and-stress|学业压力]]是 AI 依赖最强的预测因子，[[ai-literacy|AI 素养]]是保护性因素（素养越低 → 心理依赖越多），而感知到的[[trust|信任]]中介了从社会影响到依赖的路径 —— 因此依赖通过“社会影响 → 信任 → 行为”的路径形成，而不只是个人工具使用。他们的[[qualitative-research|定性]]数据补充了一个[[educational-policy-ai|政策]]维度：学生报告了策略性地规避[[ai-detection|抄袭检测]]，并把“何种 AI 使用算合规”规则模糊作为临时应付的诱因，把外包连接到[[academic-integrity|学术诚信]]。
 
 **压力经由委派的动机抵达依赖，而批判性思维可以削弱第一环。** 在一项对 1,178 名中国大学生的调查中，学业压力既直接地、也经由认知外包动机与 AI 依赖相关联（[[li-academic-stress-ai-dependence-2026|Li 与 Xu，2026]]）。AI 情境下的批判性思维调节了压力到外包的关联（交互项 b = -0.210），条件间接关联从低批判性思维得分时的 0.138 降至高分时的 0.046。该设计是横断面的，且所有测量都是自陈，因此这是一个有待检验的模型，而不是被观察到的序列。
 
 ### 效应如何聚合，以及何时相互抵消
 
-**认知债务与偶发式–习惯性外包之分。** [[critical-thinking-paradox-genai-learning-2026|Lin 与 Al-Hada（2026）]]把“批判性思维悖论” —— 成果改善而认知参与下降 —— 通过一个分化的三层框架（表层/中间/深层 AI 角色）和*认知债务*构念形式化：元认知校准与无辅助高阶表现的潜在累积性下降，并在 AI 辅助事件之后持续存在。其关键概念进展在于区分**偶发式外包**（有意为之、任务特定的委派，且保留觉察）与**习惯性外包**（例行、监控薄弱的依赖），并预测后者在深度加工任务上会产生成果–过程分离 —— 评分更高的作业，但无辅助的延迟迁移表现更低。
+**认知债务与偶发式–习惯性外包之分。** [[critical-thinking-paradox-genai-learning-2026|Lin 与 Al-Hada（2026）]]把“批判性思维悖论” —— 成果改善而认知参与下降 —— 通过一个分化的三层框架（表层/中间/深层 AI 角色）和*认知债务*构念形式化：元认知校准与无辅助高阶表现的潜在累积性下降，并在 AI 辅助事件之后持续存在。其关键概念进展在于区分**偶发式外包**（有意为之、任务特定的委派，且保留觉察）与**习惯性外包**（例行、监控薄弱的依赖），并预测后者在深度加工任务上会产生成果–过程分离 —— 评分更高的作业，但无辅助的延迟[[transfer-of-learning|迁移]]表现更低。
 
 **相反的路径可以在总体上相互抵消。** 在一项针对 378 名中国本科生的研究中，生成式 AI 使用与自我报告的批判性思维没有直接关联，但通过[[self-regulated-learning|自我调节]]（+0.147）与外包（−0.148）存在大小相等、方向相反的间接路径（[[zhang-genai-critical-thinking-cognitive-pathways-2026|Zhang，2026]]）。
 
@@ -134,6 +138,8 @@ connected_podcasts: [cognitive-offloading-and-surrender]
 **外包是基于价值的决策，而某些学生比其他人更脆弱。**[[seung-basham-cognitive-offloading-swld-2026|Seung 与 Basham（2026）]]是一篇发表于 *Learning Disability Quarterly* 的概念综述，综合认知科学、[[special-education|特殊教育]]与教育技术，把 GenAI 外包建模为由绩效目标、任务难度、学业自我效能与对工具的感知所塑造的成本–收益决策。他们认为**有学习障碍的学生（SWLDs）**尤其易受次优外包之害 —— 因为升高的认知负荷、避努力的绩效目标、较低的学业自我效能与对 GenAI 的过高期望，使过早或过度的委派更有可能。GenAI 被框定为**补偿性辅助或捷径，取决于外包决策如何与学习者画像及[[learning-design|教学设计]]互动**，而教学上的[[guardrails|护栏]]是关键调节因素（教授元认知自我调节、培养[[ai-literacy|AI 素养]]以校准对工具的信任、编排掌握经验、不仅评价成果也评价过程）。这扩展了外包的公平维度：同一个降低准入障碍的工具，若无护栏，可能替代 SWLDs 最需要的练习本身。
 
 **外包风险是发展性的。**[[niu-genai-children-creative-thinking-cognitive-development-review-2026|Niu 等（2026）]]梳理了关于[[generative-ai|GenAI]]与儿童[[creativity|创造力]]的 24 项证据来源，发现过度依赖与提示依赖是反复出现的风险，在较低年级最强，同时存在基于模板的思维，以及儿童难以判断某个 AI 建议是否原创的问题；一项 fMRI 比较记录到，在与 ChatGPT 互动时认知控制与注意网络的参与低于人际对话。由于更年幼的儿童缺乏文本式提示所要求的语言与元认知技能，作者建议把[[ai-literacy|AI 素养]]、作者身份与无辅助的构思保持在活动本身之内，并独立于 AI 辅助成果单独测量原创创造力。这为上述脆弱模式增加了一个年龄维度。
+
+**客观应用使用也在青春期发现认知差距。** 在来自 ABCD 队列的 780 名美国青少年中（平均 16 岁），被动记录的 Android 教育 AI 聊天机器人使用与较低的年龄校正综合、晶体与流体认知相关联；通用与陪伴型聊天机器人使用则不然（[[nagata-ai-chatbot-cognitive-outcomes-adolescents-2026|Nagata 等（2026）]]）。由于该设计是横断面的，表现较低的学生可能采用了这些应用；认知外包没有被测量，因此该模式并未确立其机制。
 
 **“思考更少还是学习不同”的问题是有条件的。**[[nesnin-cognitive-offloading-ai-students-2026|Nesnin 等（2026）]]提供了一篇更宽的分析综述，结论是 AI **不必然使学生思考得更少，而是改变了他们学习的方式** —— 结果取决于使用。澄清、验证与引导的 AI 增强学习，替代独立思考的 AI 则产生被动依赖。这收敛于本知识库无处不在的“脚手架对替代”边界，以及对外包危害的有条件观点。
 
@@ -182,6 +188,8 @@ connected_podcasts: [cognitive-offloading-and-surrender]
 **撤回调节器会提高外包并降低产出质量。** 在四项合计 728 名成年人的实验中，实验诱导的[[metacognition|元认知]]脱离提高了认知外包（间接效应 0.51，占总效应的 58.0%），并把专家评定的创新质量从 4.78 降到 3.95，其中 57.8% 的下降经由外包（[[xiao-metacognitive-disengagement-knowledge-innovation-2026|Xiao、Men 与 Zhang（2026）]]）。任务复杂度增强了这条路径，而[[ai-literacy|AI 素养]]削弱了它。两条限制界定了这一主张：助手是研究者编写的回答库，而不是实时模型；职业与学生身份未报告，因此这既不是课堂发现，也不是职场发现。
 
 ### 过度依赖如何在数据中显现
+
+**在大规模人群中，过度依赖是一个被点名的担忧，而不只是实验室构念。** 在 Handa 等（2026）对提到过度依赖的 Claude 用户调查中，有 215,038 人，其中 62% 说他们见过它：30% 只在自己身上，22% 只在别人身上，10% 两者都有，而 38% 担心它可能发生（[[handa-half-million-people-want-ai-2026|Handa 等（2026）]]）。人们描述说，在尝试一项任务之前就默认使用模型，并让它写消息，而不是用自己的话撰写。在同一调查中，“失去技能或思考更少”的提及从 2025 年 12 月的 16% 上升到 2026 年 10 月的 29%，不过 2026 年的问题更直接地询问担忧，且两个样本不可直接比较。
 
 **依赖有一条轨迹，而且并非单调。**在 18 个月的四波调查中（n = 524），[[technology-acceptance-model|被感知的有用性]]预测了*更低*的后续学业依赖，而非更高，因此一个围绕“学生觉得工具多有用”展开的升级叙事把方向弄反了（[[zhang-usefulness-dependence-genai-2026|Zhang，2026]]）。**注意力控制是从依赖到成绩的已测量路径。**
 在 1,461 名中国青少年中，生成式 AI 依赖预测了更低的注意力控制，而这条路径承载了与考试成绩之总间接关联的 76.19%，高于身体健康（[[su-genai-dependence-academic-performance-adolescents-2026|Su 等，2026]]）。
@@ -258,7 +266,7 @@ connected_podcasts: [cognitive-offloading-and-surrender]
 
 解释不是万灵药，但也并非全然无效。Vasconcelos 等（2023）发现，高亮式解释在困难迷宫任务上把过度依赖降低了 1.74 分，在简单任务上降低了 0.164 分，因此关键在于解释能否让人在行动之前核查某个具体错误。一个仅仅显示能力水平的理由，会在各处抬高接受度，却在任何地方都不带来纠正。
 
-[[learner-ai-dependence-fatigue-ai-literacy-2025|Tian 与 Zhang（2025）]]为从依赖到结果的路径提供了一种机制。在大学生样本中，依赖与认知疲劳相关，疲劳与更弱的批判性思维相关，而从依赖到批判性思维的直接路径仍然显著，因此耗竭只是其中一条通道，而非全部。他们的调节变量是对 IT 能力的自评，而不是经过检验的素养，这意味着他们所发现的缓冲作用更多说明的是对工具的信心，而非受训的判断力。
+[[learner-ai-dependence-fatigue-ai-literacy-2025|Tian 与 Zhang（2025）]]为从依赖到结果的路径提供了一种机制。在大学生样本中，依赖与认知疲劳相关，疲劳与更弱的批判性思维相关，而从依赖到批判性思维的直接路径仍然显著，因此耗竭只是其中一条通道，而非全部。他们的调节变量是对 IT 能力的[[self-assessment|自评]]，而不是经过检验的素养，这意味着他们所发现的缓冲作用更多说明的是对工具的信心，而非受训的判断力。
 
 ### 这些研究借鉴的框架
 
@@ -271,6 +279,8 @@ connected_podcasts: [cognitive-offloading-and-surrender]
 一项新工具的第一项任务所测量的，既是它的认知成本，也是它的运行成本。在一项有香港 100 名[[secondary-education|中一]]学生的三臂写作试验中，GenAI 组在第一篇文章上得分 13.87，而过程教学对照组为 16.61（偏 η² = 0.15），且写得更少（481.74 词对 576.34 词）。到第二篇文章时，差距收窄至 15.93 对 16.23，此时平台已稳定、各阶段流程也已熟悉。作者把这一赤字归因于同时运行写作过程与聊天机器人，然而工具熟悉度与普通的测验–重测增益也能预测同样的回升，因此相对于一个被强化的对照组所出现的早期赤字，只是关于该工具替代了什么的一项弱证据（[[lau-genai-secondary-writing-cognitive-processes-2026|Lau 等，2026]]）。
 
 **外包在职业层面的利害。**认知公地框架（[[cognitive-commons-ai-expertise-regeneration|Lovett，2026]]）把外包从个体层面扩展到集体层面：当 AI 让初级从业者跳过建构深层专长的认知奋斗时，它可能随时间耗竭一个职业共享的专长池 —— “验证系绳”意味着有效的 AI 监督恰恰依赖 AI 采用可能损害的那种精通。这把个体层面的外包与技能衰退重新框定为具有[[governance|治理]]意涵的系统性再生问题。
+
+**扩展心智的一个极限案例。** Grechkosei（2027）论证 LLM 满足扩展认知资源的可获得性、可访问性与认可条件，但使 Clark 与 Chalmers 的论述承压：生成内容并未事先被认可，而模型可以自行完成推断步骤。该文区分替代性使用（把任务交出去）与脚手架性使用（让用户保持为主要推理者），并在行为、认知、元认知与神经层面上映射主张。它判定证据对搜索等数字工具最强，对 LLM 元认知为初步，对持久神经改变基本缺失，并把其 2030 情景标为推测性的（[[grechkosei-cognitive-offloading-llms-2027|Grechkosei（2027）]]）。
 
 ## 当外包建构技能
 
@@ -318,6 +328,10 @@ connected_podcasts: [cognitive-offloading-and-surrender]
 
 依赖也有过程，而不只有水平。在对 15 名挪威大学生的访谈中，[[traberg-help-becomes-habit-genai-reliance-2026|Traberg 等（2026）]]发现，情境性的帮助会在没有做出依赖该工具的决定的情况下变得反复发生：摩擦触发使用，累积的有用性降低了斟酌，AI 辅助的练习改变了对独立工作的体感成本。参与者自己划出了边界，并描述了守护一个思考的自我；这意味着课程可以通过控制工具何时可及来支持同样的做法，而不是要求自我克制。
 
+**延长机器话轮的功能在不测量学习者保留了什么的情况下重新分配工作。** 既无推理展示也无网络搜索时，机器在编码互动时间中的占比为 49.1%，仅有搜索时为 60.8%，仅有推理展示时为 65.8%，两者都有时为 86.7%（[[xiao-division-epistemic-work-genai-2026|Xiao 等，2026]]）。在没有这些功能的合格周期中，答案后的第一个学生行动在 69.8% 的周期中是审阅，有推理展示时为 55.1%——作者称这些估计并不精确。
+
+- **互动日志可以索引外包，而不只是自我报告它。** [[laroiya-cognitive-offloading-index-ai-pbl-2026|Laroiya（2026）]]从五年的[[graduate-education|研究生]] IT 项目记录中，由 AI 使用与工作指标推导出一个自适应外包指数；使用量只与外包弱相关，而中等外包追踪了最好的结果。
+
 ## 哪些仍未被测量
 
 更长程的问题——一个学期的委派之后，能力还剩下什么——属于[[deskilling|去技能化]]。
@@ -332,6 +346,20 @@ connected_podcasts: [cognitive-offloading-and-surrender]
 ## 与相关概念的关联
 
 认知外包（及其有害形式过度依赖）从根本上连接到[[trust-calibration|信任校准]]—— 知道何时信任、何时质疑 AI —— 以及[[ai-literacy|AI 素养]]，后者包含知道何时外包、识别自身依赖模式的元认知技能。它连接到[[scaffolding|脚手架]]（降低负荷而不消除认知需求的结构性支持）与[[prompt-engineering|提示工程]]（外包在 LLM 交互中得以实施的首要机制）。它与[[metacognition|元认知]]和[[self-regulated-learning|自我调节学习]]相交 —— 有效的学习者校准其外包决策 —— 并与[[critical-thinking|批判性思维]]、[[agency|能动性]]和[[student-experience|学生体验]]相交。[[online-teaching-and-learning|在线教学与学习]]是一个尤其脆弱的情境：该媒介本就使学习者远离即时问责，而自定进度、基于屏幕的工作诱发了外包研究所识别的核心危害机制 —— “索要答案”的捷径（参见[[ai-misuse-learning-harm|AI 误用与学习危害]]）。
+
+## 实践启示
+
+- 教师可以在学生咨询工具之前，要求一次无辅助的首次尝试并对它的准确性做简短预测，然后立即就预测与结果之间的差距给出反馈。
+
+- 评估设计者可以收集过程证据与一项无辅助检查，而不是依赖提交的产物，因为一份流畅的制品既不能了结练习了什么，也不能了结学到了什么。
+
+- 教学设计者可以编写要求对模型输出作出论证或评价的提示，因为这一转变在所综述的研究中降低了外包。
+
+- 项目负责人可以把监控与反思建入课程任务，而不是给工具使用时长设上限，因为与批判性思维负相关的是依赖而非频率。
+
+- 管理者可以先把 AI 支持交到教师手中，再面向学生提供辅导者，因为收益追踪的是先备知识与元认知，而这些本就处于优势的学生已经具备。
+
+- 研究者可以测量助手被撤回之后的表现，因为撤用数据几乎缺席，而撤用应当与采纳享有同等地位。
 
 ## 常见误解
 

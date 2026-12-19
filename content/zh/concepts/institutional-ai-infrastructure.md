@@ -1,7 +1,7 @@
 ---
 title: "机构 AI 基础设施"
 created: "2026-11-18T03:23:01-05:00"
-updated: "2026-12-10T17:44:17-05:00"
+updated: "2026-12-19T13:30:44-05:00"
 type: concept
 connected_resources: [mindrouter, amplify-genai, canvas-mcp]
 technology: [llm, generative-ai, open-source, edtech-platform]
@@ -12,6 +12,10 @@ discipline: [information technology]
 confidence: high
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: translation
+    date: "2026-12-19"
+    agent: hermes-agent
   - model: deepseek/deepseek-v4.1-flash-1017
     role: translation
     date: "2026-11-29"
@@ -21,7 +25,7 @@ ai_assist:
     date: "2026-11-18"
     agent: hermes-agent
 translation_of: concepts/institutional-ai-infrastructure
-source_updated: "2026-12-09T18:25:00-05:00"
+source_updated: "2026-12-15T17:05:00-05:00"
 translation_note: "本页是英文页面的机器翻译，尚未经母语者审校。"
 connected_concepts: [open-source, rag, privacy, governance, edtech-platform, llm, digital-divide, assessment, shadow-ai, critiques-of-ai-in-education]
 connected_articles: [huijts-suilen-institutional-ai-sovereignty-gateway-2025, rodenbeck-purdue-on-prem-genai-inference-2025, rahaman-soa-on-prem-ai-gateway-2026, sheneman-mindrouter-institutional-ai-sovereignty-2026, guadalupe-academic-chatbot-local-llm-2026, zulfiqar-iqbal-local-ai-infrastructure-slms-primary-2026, pardos-borchers-institutional-workflows-oecd-2026, mcnamara-aim-cai-continuous-assessment-2026, on-premises-rag-tutoring-business-education-2026, lata-ferpa-compliant-local-llm-autograder, making-ai-work-for-students-ofs-2026, watson-generative-ai-meaning-mediating-infrastructure-2026]
@@ -38,7 +42,7 @@ connected_articles: [huijts-suilen-institutional-ai-sovereignty-gateway-2025, ro
 - 如果九成的使用量来自一成的用户，按席位授权与计量网关哪一种更合你的预算，你知道自己的使用属于哪种形态吗？
 - 一份政策文件写明请求不得离开本辖区。你的技术栈中有什么在强制执行这一点，而不是请人们记住它？
 - 当一条课程衔接建议是错的，谁负其责，你的基础设施是否记录了足以日后回答这一问题的信息？
-- 对一所小学而言，当模型是小型的、运行在楼内，而非前沿规模且远程时，什么会改变？
+- 对一所[[primary-education|小学]]而言，当模型是小型的、运行在楼内，而非前沿规模且远程时，什么会改变？
 
 ## 引言
 
@@ -46,7 +50,7 @@ connected_articles: [huijts-suilen-institutional-ai-sovereignty-gateway-2025, ro
 
 把 AI 当作基础设施来对待就是回应。它意味着一个共享的服务层、一个对每个请求施加机构规则的网关，以及足以看见成本、负载与故障的遥测。文献中的主张并不是这样更便宜，而是它使机构成为那个做决定的一方——这是一种不同性质的主张，也更难检验。
 
-在教学一侧，机构层主要表现为障碍。在 31 项针对大学英语教师的研究中，机构的不足产生了 68 处被编码的胜任感受挫引用，而学生一侧为 51 处。机构支持对应 23 处胜任感满足的引用，归属感为 5 处；不清晰或缺失的[[educational-policy-ai|政策]]是该综述列出的四项约束之一，其余是止步于工具功能的培训与薄弱的同伴支持。一个尚未做出决定的机构被体验为对胜任感的威胁，而不是一种被暂扣的许可——这正是"基础设施使机构成为那个做决定的一方"这一主张的成本面。这些计数衡量的是文献中的关注度，而不是教师（[[lin-contextual-factors-language-teachers-genai-2026|Lin 等，2026]]）。
+在教学一侧，机构层主要表现为障碍。在 31 项针对大学[[language-learning|英语]]教师的研究中，机构的不足产生了 68 处被编码的胜任感受挫引用，而学生一侧为 51 处。机构支持对应 23 处胜任感满足的引用，归属感为 5 处；不清晰或缺失的[[educational-policy-ai|政策]]是该综述列出的四项约束之一，其余是止步于工具功能的培训与薄弱的同伴支持。一个尚未做出决定的机构被体验为对胜任感的威胁，而不是一种被暂扣的许可——这正是"基础设施使机构成为那个做决定的一方"这一主张的成本面。这些计数衡量的是文献中的关注度，而不是教师（[[lin-contextual-factors-language-teachers-genai-2026|Lin 等，2026]]）。
 
 这里汇集的文章还拓宽了什么算作基础设施。两项关乎聊天与教学的推理，一项关乎注册办公室，一项关乎评估记录。一旦课程衔接、工作量[[learning-analytics|分析]]与证据积累依赖嵌入与模型调用，后台就与 GPU 机架一样是技术栈的一部分。其论点是：基础设施就在机构悄然把某项决定委托给模型的地方。
 
@@ -54,7 +58,7 @@ connected_articles: [huijts-suilen-institutional-ai-sovereignty-gateway-2025, ro
 
 该领域描述的是六种形态，而非两种。它们的区别在于谁持有数据、谁能更改模型，以及谁承担失败。
 
-**免费的外包工具。** 员工或学生免费使用供应商的服务。加拿大 Contact North 的 [[intelligent-tutoring|AI Tutor]] Pro 是最清楚的例子：免费、匿名、无需账户，具备讨论、[[self-assessment|自检]]与学习指南构建等模式。Playlab 属于同一档，让教育者构建以自身[[curriculum-design|课程]]为依据的应用，而模型由供应商托管。成本并非为零，而是被推迟：没有机构审计轨迹、没有配额控制，条款可以不经通知而变更。这是可以站得住脚的试点之处，也是糟糕的长期立足之地。
+**免费的外包工具。** 员工或学生免费使用供应商的服务。加拿大 Contact North 的 [[intelligent-tutoring|AI Tutor]] Pro 是最清楚的例子：免费、匿名、无需账户，具备讨论、[[self-assessment|自检]]与学习指南构建等模式。Playlab 属于同一档，让[[teacher-role|教育者]]构建以自身[[curriculum-design|课程]]为依据的应用，而模型由供应商托管。成本并非为零，而是被推迟：没有机构审计轨迹、没有配额控制，条款可以不经通知而变更。这是可以站得住脚的试点之处，也是糟糕的长期立足之地。
 
 **商业教育租户上的席位。** 学区或大学购买 ChatGPT Edu、Microsoft 365 Copilot、Google Gemini for Education 或类似的租户。采购迅速，SSO 与管理控制台随附，而模型选择与数据保留由供应商掌握。机构获得了身份集成，却失去了绕开某一供应商的能力。
 
@@ -64,7 +68,7 @@ connected_articles: [huijts-suilen-institutional-ai-sovereignty-gateway-2025, ro
 
 **你自己的推理。** GPU、调度器、模型服务器与运行它们的人。爱达荷大学的 MindRouter 是参照案例；佐治亚理工的 SPIN 是在 HPC 中心内部下的同一注。这是唯一一种机构无需请求许可就能回应传票、监管者或供应商价格变动的形态。
 
-**你已在运行的工具中的 AI。** 一个 Moodle 题型、一个讨论平台的 AI 伙伴、一个作文反馈工具。组织层面的抬升很小，变化逐课到来，这同时也是它的局限：中心对此学不到任何东西。
+**你已在运行的工具中的 AI。** 一个 Moodle 题型、一个讨论平台的 AI 伙伴、一个作文[[feedback|反馈]]工具。组织层面的抬升很小，变化逐课到来，这同时也是它的局限：中心对此学不到任何东西。
 
 这些形态彼此嵌套。网关可以为托管平台充当门面；托管平台可以调用本地模型；免费工具可以是那个无法为上述任何一项提供理由的试点。有用的问题不是哪种形态最好，而是每种形态在无声地为你做了哪一个决定。
 
@@ -92,7 +96,7 @@ SPIN 的负载测试给出图景的另一半。针对模拟引擎、每秒 1000 
 
 ## 边缘改变了论证
 
-[[zulfiqar-iqbal-local-ai-infrastructure-slms-primary-2026|Zulfiqar 与 Iqbal]] 描述了一种学校规模的替代方案：一台翻新的台式机或迷你 PC，配一块入门级 GPU，托管 1B 至 13B 参数之间的模型，每台服务器的指示性价格为数百至数千澳元。他们的经济论证针对的是一所 400 名学生的学校，它无法在多个教室之间承担累计的云 API 成本。他们的诚实之处在于承认并不存在全面的生命周期成本比较，因此这项节省是假设而非发现。
+[[zulfiqar-iqbal-local-ai-infrastructure-slms-primary-2026|Zulfiqar 与 Iqbal]] 描述了一种学校规模的替代方案：一台翻新的台式机或迷你 PC，配一块入门级 GPU，托管 1B 至 13B 参数之间的模型，每台服务器的指示性价格为数百至数千澳元。他们的经济论证针对的是一所 400 名学生的[[k-12|学校]]，它无法在多个教室之间承担累计的云 API 成本。他们的诚实之处在于承认并不存在全面的生命周期成本比较，因此这项节省是假设而非发现。
 
 在课程规模上，[[on-premises-rag-tutoring-business-education-2026|CourseChat]] 在不同约束下展现了同样的逻辑：保留一个 8B 的生产模型，而不是那些未通过课堂延迟门槛的更大候选模型。[[guadalupe-academic-chatbot-local-llm-2026|Guadalupe、Topón 与 Iza]] 达到了 3.57 秒的中位数成绩（目标 5 秒），但在 p95 上以 6.47 秒未达标，并把端到端时间约 96% 归因于生成。
 

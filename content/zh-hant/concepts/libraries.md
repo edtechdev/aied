@@ -1,12 +1,16 @@
 ---
 title: 圖書館
 created: "2026-12-09T03:55:14-05:00"
-updated: "2026-12-09T03:55:14-05:00"
+updated: "2026-12-19T13:30:44-05:00"
 translation_of: "concepts/libraries"
-source_updated: "2026-11-30T07:52:09-05:00"
+source_updated: "2026-12-15T07:57:47-05:00"
 translation_note: "此頁面為英文頁面的機器翻譯，尚未經母語者審閱。"
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: translation
+    date: "2026-12-19"
+    agent: hermes-agent
   - model: deepseek/deepseek-v4.1-flash-1017
     role: translation
     date: "2026-12-09"
@@ -35,7 +39,7 @@ connected_articles: [kolawole-ai-library-employment-competencies-review-2026, og
 - 參考櫃檯曾經負責回答事實性問題。當[[conversational-ai|聊天機器人]]幾秒鐘就能回答，這項服務是為了什麼——而原本負責的人員應該改做什麼？
 - 系統性回顧發現 AI 採用集中在參考服務與編目，而經費是最常被提及的障礙。真正的限制是金錢、館員技能，還是還沒有一項關於「圖書館是為了什麼」的決定？
 - 圖書館系統看見的是課程層級工具永遠看不到的整體人口：借閱者、非借閱者、社區成員。這讓圖書館成為提供公共 AI 取用的正確場所，還是集中監控的錯誤場所？
-- [[ai-literacy|AI 素養]]與資訊素養都由圖書館員教授，且兩者都缺乏定論的評量。圖書館應將它們合併為單一計畫，還是讓兩套框架各自獨立？
+- [[ai-literacy|AI 素養]]與資訊素養都由圖書館員教授，且兩者都缺乏定論的[[assessment|評量]]。圖書館應將它們合併為單一計畫，還是讓兩套框架各自獨立？
 
 ## 引言
 
@@ -47,13 +51,13 @@ connected_articles: [kolawole-ai-library-employment-competencies-review-2026, og
 
 一項涵蓋 2020 至 2024 年間發表的 29 項研究的[[meta-analysis-systematic-review|系統性回顧]]，把 AI 採用整理為六個向度——技術服務、參考與資訊服務、行政服務與流通、館藏發展、資訊素養與使用者教育，以及[[educational-development|專業發展]]與協作——並發現重心落在參考服務：用於回答指引性與即時參考問題的 AI 出現在 34.48% 的回顧研究中，編目與聊天轉錄的參考服務各以 27.58% 居次（[[ayinde-ai-academic-libraries-systematic-review-2026|Ayinde、Ebiefung 與 Oladokun，2026]]）。同一篇回顧也記錄了採用文獻通常會淡化的部分：經費在 48.28% 的研究中被列為關鍵障礙，技術技能落差與資料品質不佳占 58.62%，對失業的恐懼占 13.79%。
 
-這樣的分佈之所以重要，是因為它描述的是一個正在自動化其工作中原本就屬交易性部分的圖書館——指引性問題、編目紀錄、聊天轉錄——而仰賴判斷的工作仍由人負責。這與教學面的證據一致：當推薦系統的信心最低時，被諮詢的嵌入式圖書館員處理的多是來源評估問題，而非查找問題（[[ai-assisted-seminar-learning-information-literacy-2026|Huang，2026]]）。
+這樣的分佈之所以重要，是因為它描述的是一個正在自動化其工作中原本就屬交易性部分的圖書館——指引性問題、編目紀錄、聊天轉錄——而仰賴判斷的工作仍由人負責。這與教學面的證據一致：當[[recommender-systems-and-learning-paths|推薦系統]]的信心最低時，被諮詢的嵌入式圖書館員處理的多是來源評估問題，而非查找問題（[[ai-assisted-seminar-learning-information-literacy-2026|Huang，2026]]）。
 
 一項為期十年的整合性回顧梳理公開取用出版品，把這股移動描繪為從任務特定的自動化，轉向對話式協助與可問責的服務。[[ogungbo-ai-library-services-integrative-review-2026|Ogungbo（2026）]] 報告五項趨勢：應用範圍持續擴大、對對話式協助的期待升高、館員與使用者對 AI 素養的需求增強、不同區域與機構間的取用不均，以及對可靠性的檢視日益增加。這些趨勢背後的成果證據薄弱——大多建立在少數幾項小型服務評估上——而該回顧採整合性取徑，並未宣稱提供新的資料庫匯出或引文網路。
 
 ## 搜尋層正在移動
 
-圖書館的探索系統不再是通往紀錄的唯一路徑。在一項針對 236 位美國大學生的調查中，搜尋引擎在學術檢索上仍居主導，但生成式 AI 已成為重要的來源，年輕與國際學生更可能使用它，而重度使用者對答案更滿意（[[lund-ai-information-seeking-chatbots-libraries-2026|Lund 等人，2026]]）。行為資料使這份[[self-report-measures|自我報告]] 更為複雜：在一所中國大學，涵蓋 320 萬筆交易的九年借閱紀錄顯示，在 2023 年 1 月的生成式 AI 斷點上既無水準值變化，也無趨勢變化，儘管一項 368 位學生的平行調查發現，替代性的 AI 使用與「繼續使用紙本的意願降低」呈弱相關（[[huang-genai-academic-information-resources-2026|Huang 等人，2026]]）。誠實的解讀是：替代在表述的偏好中確實存在，在行為中則不均勻——而這正是一種圖書館有能力測量、課程則否的落差。
+圖書館的探索系統不再是通往紀錄的唯一路徑。在一項針對 236 位美國[[higher-ed|大學生]]的調查中，搜尋引擎在學術檢索上仍居主導，但生成式 AI 已成為重要的來源，年輕與國際學生更可能使用它，而重度使用者對答案更滿意（[[lund-ai-information-seeking-chatbots-libraries-2026|Lund 等人，2026]]）。行為資料使這份[[self-report-measures|自我報告]] 更為複雜：在一所中國大學，涵蓋 320 萬筆交易的九年借閱紀錄顯示，在 2023 年 1 月的生成式 AI 斷點上既無水準值變化，也無趨勢變化，儘管一項 368 位學生的平行調查發現，替代性的 AI 使用與「繼續使用紙本的意願降低」呈弱相關（[[huang-genai-academic-information-resources-2026|Huang 等人，2026]]）。誠實的解讀是：替代在表述的偏好中確實存在，在行為中則不均勻——而這正是一種圖書館有能力測量、課程則否的落差。
 
 ## 教學、人力與研究基礎
 
@@ -63,7 +67,7 @@ connected_articles: [kolawole-ai-library-employment-competencies-review-2026, og
 
 人力配置正是回顧與替代敘事分歧之處。[[kolawole-ai-library-employment-competencies-review-2026|Kolawole 與 Osuagwu（2026）]] 執行一次 PRISMA 檢索，把 1,684 筆紀錄縮減為 42 項研究，發現的是角色轉型而非取代：專責的 AI 圖書館員職位、AI 職責被吸收進參考、教學、中介資料與管理工作，以及五個反覆出現的能力叢集，以 AI 與[[statistics-and-data-science-education|資料素養]] 及對機器產出的[[critical-thinking|批判性評估]] 為首。他們關於培訓的發現最為務實——文獻期待[[professional-training|技能再培訓]]，卻很少報告有結構化的支持。
 
-那批文獻把技能再培訓計為可用或不存在；一篇單一機構的評論則追問誰被算在其中。Murph 主張，為圖書館人員設計的計畫指的是行政人員與[[librarians|圖書館員]]，而處理工具如今觸及之大量工作的支援人員與工讀學生員工卻被留在外面——這些學生是依修訂後 1938 年《公平勞動基準法》的受僱者，而圖書館正依賴他們低薪的工時。要求那些最沒有能力拒絕的人試用 AI 工具的主管，把採用變成對最沒有地位者的一場測試，這使培訓落差在成為工時問題之前，先是一個「誰才算館員」的問題（[[murph-ai-labor-academic-libraries-2025|Murph，2025]]）。
+那批文獻把技能再培訓計為可用或不存在；一篇單一機構的評論則追問誰被算在其中。Murph 主張，為圖書館人員設計的計畫指的是[[administrator|行政人員]]與[[librarians|圖書館員]]，而處理工具如今觸及之大量工作的支援人員與工讀學生員工卻被留在外面——這些學生是依修訂後 1938 年《公平勞動基準法》的受僱者，而圖書館正依賴他們低薪的工時。要求那些最沒有能力拒絕的人試用 AI 工具的主管，把採用變成對最沒有地位者的一場測試，這使培訓落差在成為工時問題之前，先是一個「誰才算館員」的問題（[[murph-ai-labor-academic-libraries-2025|Murph，2025]]）。
 
 ## 公共取用作為 AI 問題
 

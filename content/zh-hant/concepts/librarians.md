@@ -1,12 +1,16 @@
 ---
 title: 圖書館員
 created: "2026-12-09T04:04:59-05:00"
-updated: "2026-12-09T04:04:59-05:00"
+updated: "2026-12-19T13:30:44-05:00"
 translation_of: "concepts/librarians"
-source_updated: "2026-12-04T12:16:56-05:00"
+source_updated: "2026-12-15T07:57:47-05:00"
 translation_note: "此頁面為英文頁面的機器翻譯，尚未經母語者審閱。"
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: translation
+    date: "2026-12-19"
+    agent: hermes-agent
   - model: deepseek/deepseek-v4.1-flash-1017
     role: translation
     date: "2026-12-09"
@@ -28,14 +32,14 @@ connected_articles: [ai-assisted-seminar-learning-information-literacy-2026, gen
 
 > **圖書館員** —— 教授資訊素養、提供研究諮詢、建置館藏與探索系統，並日益成為 AI 搜尋與推薦工具之人類對應角色的圖書館與資訊專業人員。在研究裡，他們是處理模型無法解決之可信度問題的人——某項專利、技術標準或產業報告是否值得信賴——也是課程與政策共同設計的夥伴。因此他們在[[ai-education|教育中的 AI]] 中的位置是雙重的：既是教導來源評價與搜尋策略的教育者，也是圍繞 AI 檢索所建系統中的[[human-in-the-loop-ai|人類層]]。
 
-選文是這份工作中如今已有工具可用的其中一環。Bird 的無程式碼介面把一個微調過的 transformer 與計算語言學特徵融合，對貼上的文本回傳 Key Stage、閱讀年齡與排序後的詞彙，達到 F1 為 0.996，而沒有任何單一模型家族能接近（[[bird-multimodal-educational-literature-2026|Bird，2026]]）。
+選文是這份工作中如今已有工具可用的其中一環。Bird 的無程式碼介面把一個微調過的 transformer 與[[educational-nlp|計算語言學]]特徵融合，對貼上的文本回傳 Key Stage、閱讀年齡與排序後的詞彙，達到 F1 為 0.996，而沒有任何單一模型家族能接近（[[bird-multimodal-educational-literature-2026|Bird，2026]]）。
 
 ## 值得思考的問題
 
 - AI 如今能在幾秒內回答圖書館員過去要處理的事實性參考問題。那份工作中，哪一部分曾經是*答案*——又有哪一部分是關於某個來源是否值得相信的判斷？
 - 在嵌入式圖書館員研究中，來源評價問題在諮詢中占最多（38.5%），而這恰恰發生在 AI 最沒有把握的案例上。這是該修復的設計失誤，還是可信度判斷抗拒自動化的證據？
-- [[genai-academic-search-workshop|CHIIR 2026 工作坊]]報告了一個信任落差——學生[[trust-calibration|過度信任]]生成式 AI，而教師不信任它。這樣的落差由誰來彌補：圖書館員、講師，還是一個會顯示來源與信心的介面？
-- [[ithaka-sr-ai-skills-college-graduates-2026|Ithaka S+R]]發現，機構既缺乏關於 AI 技能是什麼的共識，也缺乏評估它們的架構。資訊素養教學是這項工作的自然歸宿嗎——而這樣說，是否等於要求圖書館承擔其人力配置無法負荷的負擔？
+- [[genai-academic-search-workshop|CHIIR 2026 工作坊]]報告了一個[[trust|信任]]落差——學生[[trust-calibration|過度信任]]生成式 AI，而教師不信任它。這樣的落差由誰來彌補：圖書館員、講師，還是一個會顯示來源與信心的介面？
+- [[ithaka-sr-ai-skills-college-graduates-2026|Ithaka S+R]]發現，機構既缺乏關於 AI 技能是什麼的共識，也缺乏評估它們的架構。資訊素養教學是這項工作的自然歸宿嗎——而這樣說，是否等於要求[[libraries|圖書館]]承擔其人力配置無法負荷的負擔？
 
 ## 引言
 
@@ -45,7 +49,7 @@ connected_articles: [ai-assisted-seminar-learning-information-literacy-2026, gen
 
 ## 資訊素養作為教學，而不只是協助
 
-關於這個角色最詳盡的證據，來自[[ai-assisted-seminar-learning-information-literacy-2026|Huang 的嵌入式圖書館員研討課平台]]，它是為工程研究團隊打造，並以三個學程、為期八週、60 位學生的準實驗進行（30 位使用整合平台，30 位接受傳統圖書館教學）。整合組在以 ACRL 為基礎的五點資訊素養量表上進步 0.78 分，對照組為 0.25 分，組內增益最大的是搜尋技能（+0.87）與來源評價（+0.83），其次是資訊綜合（+0.73）與倫理使用意識（+0.70）。值得注意的是，僅看表現本位的題項仍產生大的效果，因此這些增益不純粹是信心。所教的內容對應到圖書館工作：搜尋策略的形成、來源評鑑、引註與典藏庫導航——這四類後來在諮詢紀錄中占了主導地位。
+關於這個角色最詳盡的證據，來自[[ai-assisted-seminar-learning-information-literacy-2026|Huang 的嵌入式圖書館員研討課平台]]，它是為工程研究團隊打造，並以三個學程、為期八週、60 位學生的準實驗進行（30 位使用整合平台，30 位接受傳統圖書館教學）。整合組在以 ACRL 為基礎的五點資訊素養量表上進步 0.78 分，對照組為 0.25 分，組內增益最大的是搜尋技能（+0.87）與來源評價（+0.83），其次是資訊綜合（+0.73）與[[ethics|倫理使用]]意識（+0.70）。值得注意的是，僅看表現本位的題項仍產生大的效果，因此這些增益不純粹是信心。所教的內容對應到圖書館工作：搜尋策略的形成、來源評鑑、引註與典藏庫導航——這四類後來在諮詢紀錄中占了主導地位。
 
 更廣的文獻補上了一個人力與傳遞的問題。[[genai-academic-search-workshop|CHIIR 2026 工作坊報告]]描述一位圖書館員以 2,076 位學生與 101 位圖書館員的調查為基礎，建構為期 15 週的數位素養[[curriculum-design|課程]]，並記錄了講者們的判斷：單次工作坊會讓學生帶著被誤解的基礎離開；同一份報告也計入一位圖書館員的教學觸及人數約為 1,700 位大一學生。
 
@@ -57,13 +61,13 @@ connected_articles: [ai-assisted-seminar-learning-information-literacy-2026, gen
 
 ## 共同設計、夥伴關係，以及誰來支付驗證的成本
 
-圖書館員也以共同設計者、而非服務提供者的身分出現。[[maybee-disruptive-partnerships-sap-2025|Maybee、LeGrand 與 Fundator]]記錄了普渡大學的「演算法素養夥伴」（Partners for Algorithmic Literacy）——一個由學術圖書館員促成的六週師生學習社群，[[undergraduate-education|大學部學生]]與教師在其中共同產製 AI 課程[[educational-policy-ai|政策]]與 AI 整合的[[group-work|小組專案]]。作者把它框定為對「學生[[ai-misuse-learning-harm|誤用 AI]]」這類缺陷敘事的替代方案，而 SPIRaL 方案的學生反思顯示資訊素養正被重新學習：參與者起初把它等同於來源評價，後來轉向把它讀成一種分層的學術實務，與[[agency|能動性]]相連。那個轉變——從檢查來源到判斷知識的產製——正是圖書館員所處位置能夠促成的轉變。
+圖書館員也以共同設計者、而非服務提供者的身分出現。[[maybee-disruptive-partnerships-sap-2025|Maybee、LeGrand 與 Fundator]]記錄了普渡大學的「演算法素養夥伴」（Partners for Algorithmic Literacy）——一個由學術圖書館員促成的六週師生學習社群，[[undergraduate-education|大學部學生]]與教師在其中共同產製 AI 課程[[educational-policy-ai|政策]]與 AI 整合的[[group-work|小組專案]]。作者把它框定為對「學生[[ai-misuse-learning-harm|誤用 AI]]」這類缺陷敘事的替代方案，而 SPIRaL 方案的學生[[reflection|反思]]顯示資訊素養正被重新學習：參與者起初把它等同於來源評價，後來轉向把它讀成一種分層的學術實務，與[[agency|能動性]]相連。那個轉變——從檢查來源到判斷知識的產製——正是圖書館員所處位置能夠促成的轉變。
 
-另外兩條線索界定了這個角色的極限。[[pearls-epistemic-verification-2026|PEARLS 架構]]在其六個驗證向度中列出取用（Access）、正當性（Legitimacy）與來源（Source），並指出驗證會消耗資料庫取用權、學科語言，有時還有付費工具——因此資源較少的學習者，要證明自己負責地使用，承受的負擔更大，而圖書館員被列為共同設計所需的各方之一。[[aarc-ai-research-competency-2026|AARC 架構]]把教學目標講明白：驗證、引註與反思是反覆出現的承諾，透過研究歷程來評量——包括偵測捏造與偏誤——而不是透過成品。[[hingle-collaborative-ai-literacy-2025|Hingle 與 Johri]]的回顧顯示，圖書館已在使用的相同設計可以移轉：小組工作對資訊素養的好處可類推到[[ai-literacy|AI 素養]]學習，包括以[[agentic-ai|AI 代理]]作為夥伴的情況。
+另外兩條線索界定了這個角色的極限。[[pearls-epistemic-verification-2026|PEARLS 架構]]在其六個驗證向度中列出取用（Access）、正當性（Legitimacy）與來源（Source），並指出驗證會消耗資料庫取用權、學科語言，有時還有付費工具——因此資源較少的[[learners|學習者]]，要證明自己負責地使用，承受的負擔更大，而圖書館員被列為共同設計所需的各方之一。[[aarc-ai-research-competency-2026|AARC 架構]]把教學目標講明白：驗證、引註與反思是反覆出現的承諾，透過研究歷程來評量——包括偵測捏造與偏誤——而不是透過成品。[[hingle-collaborative-ai-literacy-2025|Hingle 與 Johri]]的回顧顯示，圖書館已在使用的相同設計可以移轉：[[collaborative-learning|小組工作]]對資訊素養的好處可類推到[[ai-literacy|AI 素養]]學習，包括以[[agentic-ai|AI 代理]]作為夥伴的情況。
 
 這個角色還有一個上述研究沒有測量的勞動力面向。Murph 主張，這個專業對生成式 AI 的回應幾乎完全朝向學生——一次性的提示工作坊、給大一寫作者的倫理簡報——而工具對圖書館員自身任務做了什麼，卻沒有人問。這種暴露集中在專業線以下：被要求試用 Copilot 的支援人員，以及圖書館仰賴其工時的學生雇員。工作中最需要建立判斷的部分，也恰恰是最容易被交出去的——這是先於任何人力配置決定的[[deskilling|技能退化]]風險。圖書館專業有 82.5% 為女性，這使得這個專業留置未受訓的那一層，成為分配問題，而不是排班問題（[[murph-ai-labor-academic-libraries-2025|Murph，2025]]）。
 
-## 對教育中 AI 的意涵
+## 對實務的意涵
 
 - **在可信度決策點上保留人類。** 精確率約 0.68 使大約三分之一的檢出素材無法匹配，而來源評價是最多人請求的諮詢類型——這是給任何 AI 搜尋或推薦層的設計提示。
 - **把資訊素養當作教學。** 在表現本位題項上站得住腳的增益，是搜尋策略與來源評鑑，而這些是教學館員本來就在教的，也是歸屬與驗證 AI 產出同樣需要的（[[academic-integrity|學術誠信]]、[[critical-thinking|批判性思考]]）。

@@ -1,7 +1,7 @@
 ---
 title: "教育工作者使用 AI 時應該避免哪些做法？"
 created: "2026-12-02T21:30:00-05:00"
-updated: "2026-12-12T12:20:20-05:00"
+updated: "2026-12-19T13:30:44-05:00"
 translation_of: "faqs/what-not-to-do-ai-education"
 source_updated: "2026-12-11T20:45:19-05:00"
 translation_note: "此頁面為英文頁面的機器翻譯，尚未經母語者審閱。"
@@ -16,6 +16,10 @@ ethics: [privacy, pedagogical-safety, equity-in-ai-education, accessibility, aut
 audience: [instructors, learners, parents and families, faculty developers, software developers, administrators, researchers]
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: translation
+    date: "2026-12-19"
+    agent: hermes-agent
   - model: deepseek/deepseek-v4.1-flash-1017
     role: translation
     date: "2026-12-02"

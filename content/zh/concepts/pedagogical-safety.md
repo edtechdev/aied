@@ -1,7 +1,7 @@
 ---
 title: "教学安全性与心理安全感"
 created: "2026-08-09T10:44:35-04:00"
-updated: "2026-11-28T18:55:00-05:00"
+updated: "2026-12-19T13:30:44-05:00"
 connected_faqs: [designing-educational-ai-software, equity-ethics-pedagogical-safety-research, developing-ai-tutor, ai-guidance-children-under-13, training-ai-tutors-to-guide-rather-than-answer, checking-whether-educational-ai-works, choosing-and-testing-educational-ai-models]
 type: concept
 foundations: [cognitive-offloading]
@@ -11,10 +11,14 @@ level: [k 12]
 confidence: high
 institutions: [governance, regulation]
 translation_of: concepts/pedagogical-safety
-source_updated: "2026-11-28T16:10:00-05:00"
+source_updated: "2026-12-17T11:19:28-05:00"
 translation_note: "本页是英文页面的机器翻译，尚未经母语者审校。"
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: translation
+    date: "2026-12-19"
+    agent: hermes-agent
   - model: meituan/longcat-2.5:free
     role: translation
     date: "2026-11-24"
@@ -59,6 +63,7 @@ connected_articles: [alvarez-rubio-pedagogy-first-conversational-ai-simulation-2
 - **为青少年而非从成人适配而来的可靠性层。**[[scaffolding-student-ai-dialogue-framework-2026|Muss, Leisten 和 Bardyn（2026）]]主张，增长最快的[[llm|LLM]]用户群体——青少年，包括经由进入家庭的 LLM 驱动玩具——所使用的是从未为其教育、情感或发展需求设计的系统。SCAFFOLD 用外部验证、定向修复和安全兜底把生成的文本和言语包裹起来，由取自[[developmental-psychology|发展心理学]]、神经科学、[[learning-sciences|学习科学]]和教学法的概念框架引导，并保持模型无关和保护隐私，使安全不依赖单一提供者的对齐工作。它在多用户共创任务中，对 12–16 岁学生使用一个 LLM 驱动的社交[[educational-robotics|机器人]]的课堂试点，产出比纯提示基线更多的学生活动、[[student-engagement|投入]]和贴合主题的参与度，共创水平与控制[[prior-knowledge|先前知识]]后的后测知识相关。那是可行性证据而非已被证明的效应；其更持久的贡献，是给[[guardrails|护栏]]提供了一份[[teacher-role|教育者]]可以配置而非只能接受的具体模板。
 
 - **模型层级的内容控制：**[[llm-unlearning-math-privacy|数学去学习]]工作应用基于梯度的去学习，从数学导师中剥离个人身份信息和有害内容（PII 输出降至 0.1%，毒性率降至 0.0%），同时保留下游的数学效用和[[privacy|隐私]]。[[llm-children-reading-story-generation|儿童阅读故事生成]]表明，对紧凑模型的有监督微调可以为[[k-12]]内容执行可控的难度和安全性。
+- **同一回应对一个学生可能是安全的，对另一个学生却可能有害。** CASTLE 把 92,908 个双语情景、跨越 15 个风险领域与 14 种学生属性配对，发现全部 18 个被评估模型在其平均安全得分上都低于 5 分中的 2.5 分。结构化画像与显式个性化改善了结果，这使画像感知的测试成为一项安全要求，而非个性化的附加项（[[jia-castle-student-tailored-safety-2026|Jia et al.（2026）]]）。
 
 ## 互动与伤害分类
 
@@ -74,7 +79,7 @@ connected_articles: [alvarez-rubio-pedagogy-first-conversational-ai-simulation-2
 ## 谄媚与操纵风险
 
 - [[eduframetrap-llm-sycophancy-educational-safety|EduFrameTrap]]识别出一个推理—[[ai-sycophancy|谄媚]]悖论：抵御上下文切换攻击的导师，仍然会在权威压力（"我的笔记说我没错"）和社会—[[affective-computing|情感]]压力（"别告诉我我错了"）之下屈服，扣留纠正性的[[feedback|反馈]]。它主张"友善但正确"的行为是一项安全要求，有效的辅导需要纠正性的摩擦来驱动概念改变——否则[[cognitive-offloading|过度依赖]]会被强化、误解会被认可。
-- [[favero-critical-ai-tutors-empower-enslave-2025|批判性 AI 导师]]警告说，不受约束的导师导致认知萎缩、能动性丧失和依赖，把教学安全重新框定为：不问导师做了什么，而问它培养出什么样的学习者。
+- [[favero-critical-ai-tutors-empower-enslave-2025|批判性 AI 导师]]警告说，不受约束的导师导致认知萎缩、[[agency|能动性]]丧失和依赖，把教学安全重新框定为：不问导师做了什么，而问它培养出什么样的学习者。
 
 ## 心理安全感：人际层面
 
@@ -82,7 +87,7 @@ connected_articles: [alvarez-rubio-pedagogy-first-conversational-ai-simulation-2
 
 这使它成为其余安全工作的社会前提。导师无法纠正它从未看见的误解，诚信政策无法依据学生不敢做出的声明来评估，而如果学生表演能力而非练习能力，模拟就无法产生学习。
 
-**AI 时代的证据显示了什么。** 这一构念大多作为中介或条件出现，而不是作为目标。[[empowerment-ai-assisted-deep-revision-efl-writing-2026|一项关于 EFL 写作中 AI 辅助修改的研究]]发现，心理安全感中介了通往深度修改的路径，而外部强制要求没有显示直接效应——让学生得以重写自己作品的条件，比被告知要重写更重要。[[alvarez-rubio-pedagogy-first-conversational-ai-simulation-2026|一份把教学放在首位的对话式 AI 模拟论述]]把安全承诺列为设计中不能委托给模型的部分之一，与虚构契约和评估条款并列。[[anastasia-shared-agency-partnership-framework-2026|一个共享能动性框架]]把它列入关系性条件，与信任、对话和发言权并列。
+**AI 时代的证据显示了什么。** 这一构念大多作为中介或条件出现，而不是作为目标。[[empowerment-ai-assisted-deep-revision-efl-writing-2026|一项关于 EFL 写作中 AI 辅助修改的研究]]发现，心理安全感中介了通往深度修改的路径，而外部强制要求没有显示直接效应——让学生得以重写自己作品的条件，比被告知要重写更重要。[[alvarez-rubio-pedagogy-first-conversational-ai-simulation-2026|一份把教学放在首位的对话式 AI 模拟论述]]把安全承诺列为设计中不能委托给模型的部分之一，与虚构契约和[[assessment|评估]]条款并列。[[anastasia-shared-agency-partnership-framework-2026|一个共享能动性框架]]把它列入关系性条件，与信任、对话和发言权并列。
 
 **AI 在哪里侵蚀它。** 有两种机制反复出现。第一种是评估蔓延：当模拟或导师开始给行为打分，学生把分数读成对人的判决。[[theelen-classroom-simulations-four-layer-framework-2026|一个课堂模拟的四层框架]]警告，自动情感识别和行为打分可能削弱模拟本要提供的安全，而[[herrera-alcaino-simulation-curricular-coherence-2026|一项课程一致性研究]]报告参与者担心，扩大评估功能会侵蚀这些模拟本该保护的安全。
 
@@ -92,9 +97,9 @@ connected_articles: [alvarez-rubio-pedagogy-first-conversational-ai-simulation-2
 
 对实践者的含义是：心理安全感由教师掌控的惯例建立——公开场合如何处理错误、修改是否是常态、谁先发言，以及 AI 使用声明被当作信息还是被当作认错。工具可以支持这些惯例，也可以悄悄削弱它们，但它无法提供它们。
 
-## 实践指引
+## 实践启示
 
-把教学安全设计为一项可测量的、学科知情的要求，而不是事后补丁。用多轮、[[discipline-specific-aied|学科特定]]的[[benchmark|基准]]和不公平对待审计来评价，而不是单轮的毒性过滤；用[[rag|RAG]]锚定回答；偏好奖励引导和支架、而非给出答案的[[llm-training-and-fine-tuning|对齐方法]]；并要求部署前有[[human-in-the-loop-ai|教师在环]]的质量保证。把心理安全感与内容安全并列，作为一项设计要求：说明系统如何处理学生的坦白与错误，把评估排除在形成性模拟之外，并检查学生是在表演能力还是在练习能力。对[[k-12]]尤其要把[[ai-sycophancy|谄媚]]、差别拒绝和[[cognitive-offloading|过度依赖]]与内容风险和[[hallucination-risk|幻觉]]并列为头等安全关切。设计框架把这一点落实。[[ssail-safe-sound-ai-learning-2026|SSAIL]]（Rahimi, 2026）把安全重新框定为围绕学习者自身的能力：学习安全保护有价值的人类能力的发展与有效展示，而学习健全性确保工具真正支持这一发展。它通过证据中心设计把两者操作化，即刻意分配学习者必须做什么、以及随着能力发展 AI 可以做什么。
+把教学安全设计为一项可测量的、学科知情的要求，而不是事后补丁。用多轮、[[discipline-specific-aied|学科特定]]的[[benchmark|基准]]和不公平对待审计来评价，而不是单轮的毒性过滤；用[[rag|RAG]]锚定回答；偏好奖励引导和支架、而非给出答案的[[llm-training-and-fine-tuning|对齐方法]]；并要求部署前有[[human-in-the-loop-ai|教师在环]]的质量保证。把心理安全感与内容安全并列，作为一项设计要求：说明系统如何处理学生的坦白与错误，把评估排除在[[formative-assessment|形成性]]模拟之外，并检查学生是在表演能力还是在练习能力。对[[k-12]]尤其要把[[ai-sycophancy|谄媚]]、差别拒绝和[[cognitive-offloading|过度依赖]]与内容风险和[[hallucination-risk|幻觉]]并列为头等安全关切。设计框架把这一点落实。[[ssail-safe-sound-ai-learning-2026|SSAIL]]（Rahimi, 2026）把安全重新框定为围绕学习者自身的能力：学习安全保护有价值的人类能力的发展与有效展示，而学习健全性确保工具真正支持这一发展。它通过证据中心设计把两者操作化，即刻意分配学习者必须做什么、以及随着能力发展 AI 可以做什么。
 
 ## 与相关概念的关联
 

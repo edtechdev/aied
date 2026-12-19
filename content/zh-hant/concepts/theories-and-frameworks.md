@@ -1,9 +1,9 @@
 ---
 title: 理論與架構
 created: "2026-12-02T21:30:00-05:00"
-updated: "2026-12-12T12:23:09-05:00"
+updated: "2026-12-19T13:30:44-05:00"
 translation_of: "concepts/theories-and-frameworks"
-source_updated: "2026-12-11T16:40:00-05:00"
+source_updated: "2026-12-15T07:57:47-05:00"
 translation_note: "此頁面為英文頁面的機器翻譯，尚未經母語者審閱。"
 type: concept
 foundations: [ai-education, theory-development-aied, philosophy-of-ai-in-education]
@@ -15,6 +15,10 @@ connected_concepts: [bloom-taxonomy, item-response-theory, learning-sciences, le
 connected_articles: [genai-chatbots-language-learning-affordances-review-2026, ai-game-based-learning-systematic-review-2026, rismanchian-ai-education-four-decades-aixed-2026, educating-minds-generative-ai-2026, activity-theory-teacher-pd-ai-agent-design-2026, activity-theory-teachers-adoption-ai-sem-2026, generativism-learning-theory, learning-with-machines-toward-a-theory-of-epistemic-co-agency, absent-cognitive-baseline-2026, yan-agentivism-learning-theory-ai-2026, ai-literacy-instrument-development-systematic-review-2026, mishra-control-vs-agency-history-2025, wells-genai-research-assistant-sociology-2026, gavrilas-kotsis-ai-frameworks-integrative-review-2026, dawson-owl-assessment-frameworks-tasks-ai-2026]
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: translation
+    date: "2026-12-19"
+    agent: hermes-agent
   - model: deepseek/deepseek-v4.1-flash-1017
     role: translation
     date: "2026-12-02"
@@ -36,13 +40,13 @@ ai_assist:
 
 ## 引言
 
-每一個 AI 家教、回饋系統與儀表板，都內嵌了關於人如何學習的假設，無論設計者是否把它們說出來。這份清單蒐集了那些假設所出自的理論、架構與模型，大致依當前研究文獻對它們的依賴程度排序，並簡短說明每一項擅長什麼。三個標籤之間的區別真實但細微，因此它們在接近末尾處被摘要處理，而不是當作主題本身。實務上要緊的是：某項主張立足於哪個視角，以及那個視角是否撐得住這項主張。
+每一個 AI 家教、[[feedback|回饋]]系統與儀表板，都內嵌了關於人如何學習的假設，無論設計者是否把它們說出來。這份清單蒐集了那些假設所出自的理論、架構與模型，大致依當前研究文獻對它們的依賴程度排序，並簡短說明每一項擅長什麼。三個標籤之間的區別真實但細微，因此它們在接近末尾處被摘要處理，而不是當作主題本身。實務上要緊的是：某項主張立足於哪個視角，以及那個視角是否撐得住這項主張。
 
 ## 文獻所套用的學習理論
 
 這些理論解釋機制：它們指出發揮作用的部件，並預測當那些部件改變時會發生什麼。在 AI 文獻中，它們大多是從心理學與 [[learning-sciences|學習科學]] 借來的，被當作圍繞新工具的解釋架構使用。
 
-- **[[learning-theories|學習理論（總類）]]** —— 整個家族，包括 [[behaviorism|行為主義]] 與 [[constructivist|建構主義]] 這兩個古典極端，以及在 AI 實作中反覆出現的「名為建構主義、實作為行為主義」落差。連結主義與認知負荷理論也涵蓋於此。
+- **[[learning-theories|學習理論（總類）]]** —— 整個家族，包括 [[behaviorism|行為主義]] 與 [[constructivist|建構主義]] 這兩個古典極端，以及在 AI 實作中反覆出現的「名為建構主義、實作為行為主義」落差。連結主義與[[cognitive-load-theory|認知負荷理論]]也涵蓋於此。
 - **[[constructivist|建構主義]]** —— 學習作為主動的知識建構。它支撐了 [[project-based-learning|專題導向]] 的工作、對話式的 [[intelligent-tutoring|AI 家教]]，以及「演練—回饋系統違背自身宣稱的教學法」這項批判。
 - **[[sociocultural-learning|社會文化理論]]** —— 學習由工具與社會互動中介，這正是為什麼 AI 被理論化為中介性的人工製品，而不只是輔助物。
 
@@ -60,7 +64,7 @@ ai_assist:
 
 - **[[self-regulated-learning|自我調節學習]]** —— 規劃、監控與評估自己的學習。用來追問 AI 支持是否觸及真正要緊的階段、或只觸及執行階段的主力構念。
 - **[[metacognition|後設認知]]** —— 對自己思考的思考，也是當 AI 被指控替學生思考時最常被點名的構念。
-- **[[motivation|動機]]** —— 學習者為何投入，也是 AI 研究中把投入與學習區分開來的構念。
+- **[[motivation|動機]]** —— [[learners|學習者]]為何投入，也是 AI 研究中把投入與學習區分開來的構念。
 - **[[self-efficacy|自我效能]]** —— 對自身能力的信念，與能力不同，且是 AI 使用與結果之間常見的中介變項。
 - **[[agency|能動性]]** —— 由誰主導工作：這個領域「控制 vs. 自主」張力背後的構念，也是最新理論中委派能動性機制背後的構念。
 - **[[desirable-difficulties|合意困難]]**、**[[retrieval-spacing-interleaving|提取、間隔與交錯]]** 以及 **[[refutation-text|駁斥式文本]]** —— 讓摩擦在教學上有價值的發現，被應用於「AI 應該做多少」的決定。
@@ -111,7 +115,7 @@ ai_assist:
 
 鄰近的兩個頁面刻意談的是別的事。[[philosophy-of-ai-in-education|教育中的 AI 哲學]] 追問規範性與概念性的問題——教育*為了什麼*、機器能否教學——並不預測效果量；一項研究可以在哲學上天真而在理論上嚴謹，或反之。[[theory-development-aied|理論發展]] 是建立、借用與修訂理論的後設活動，包括那項長期批判：許多 [[ai-education|AIED]] 工作是在套用既有理論，而不是檢驗它。蒐集架構是一項編目工作；理論發展則關乎生產與修訂它們。[[learning-environments-as-systems|學習環境作為系統]] 是第三個鄰居。它不是學習理論，也不預測效果量，而是一種關於分析單位的立場：學習環境是一個多層次系統，其各部分相互作用，因此一項研究測量哪個層次是理論決定，而不是取樣上的便利。
 
-## 在問題是實務問題時挑選視角
+## 對實務的意涵
 
 - **教師** 從一個問題出發時可以反推：如果學習者不投入，[[icap-framework|ICAP]] 與 [[self-determination-theory|SDT]] 指出不同的原因、建議不同的解方；如果問題是要不要採用某項工具，[[technology-acceptance-model|採納模型]] 與 [[samr-model|SAMR]] 對它問的是不同的事。
 - **學習設計者** 從設計架構獲益最多——[[universal-design-for-learning|UDL]]、[[learning-design|學習設計]] 與 [[scaffolding|鷹架]]——並搭配一個能預測鷹架撤除後會發生什麼的理論。
@@ -125,6 +129,8 @@ ai_assist:
 機制與理論的對齊仍可能具有決定性：一項涵蓋 55 篇 AI 支持 [[game-based-learning|遊戲式學習]] 研究的主題綜整發現，成效取決於 AI 機制是否落實了它本該服務的教學法，而不是取決於演算法的精巧程度（[[ai-game-based-learning-systematic-review-2026|Kaşarcı 與 Yurt（2026）]]）。
 
 一篇批判性的整合性回顧，把教育架構吸收 AI 的方式整理成五種模式：應用、情境特定化、構念延伸、關係重構，以及 AI 專屬的綜合（[[gavrilas-kotsis-ai-frameworks-integrative-review-2026|Gavrilas 與 Kotsis]]）。支持隨著主張擴張而變薄。前兩種建立在示範與重新定義之上，構念延伸建立在量表發展與專家共識之上，而後兩種僅建立在論證之上。
+
+**架構不會自行轉譯成任務。** [[dawson-owl-assessment-frameworks-tasks-ai-2026|Dawson 等人（2026）]]把 33 項[[higher-ed|大學]][[assessment|評量]]設計對照澳洲國家 AI 評量架構進行編碼，發現當要求符合熟悉的任務常規時對齊會匯聚，而當可攜式的術語需要本地詮釋或課程權威時則幾乎消失。他們呼籲的是實際的轉譯範例，而不是更嚴格的定義。
 
 ## 常見誤解
 

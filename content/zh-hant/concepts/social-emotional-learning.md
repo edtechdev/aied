@@ -1,12 +1,16 @@
 ---
 title: 社會情緒學習
 created: "2026-12-09T04:35:19-05:00"
-updated: "2026-12-15T20:30:00-05:00"
+updated: "2026-12-19T13:30:44-05:00"
 translation_of: "concepts/social-emotional-learning"
-source_updated: "2026-12-04T10:35:49-05:00"
+source_updated: "2026-12-15T20:30:00-05:00"
 translation_note: "此頁面為英文頁面的機器翻譯，尚未經母語者審閱。"
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: translation
+    date: "2026-12-19"
+    agent: hermes-agent
   - model: deepseek/deepseek-v4.1-flash-1017
     role: translation
     date: "2026-12-09"
@@ -25,7 +29,7 @@ connected_articles: [liu-genai-sel-mapping-review-2026, sec-ai-literacy-narrativ
 ---
 *此頁面為英文頁面的機器翻譯，尚未經母語者審閱。*
 
-> **社會情緒學習（SEL）** —— 發展一組能力的歷程，使人得以統整思緒、情緒與行動，以促成與自己及他人的正向互動：自我覺察、自我管理、社會覺察、人際關係技能與負責任的決策（CASEL 架構）。在 AI 教育中，SEL 日益被視為關鍵，因為[[generative-ai|生成式 AI]] 快速整合進學習，引發了關於學生[[well-being|身心福祉]]、社交性、同理心與信任的疑問；也因為單靠技術性的 AI 素養，不足以在 AI 中介的學習環境中導航。
+> **社會情緒學習（SEL）** —— 發展一組能力的歷程，使人得以統整思緒、情緒與行動，以促成與自己及他人的正向互動：自我覺察、自我管理、社會覺察、人際關係技能與負責任的決策（CASEL 架構）。在 AI 教育中，SEL 日益被視為關鍵，因為[[generative-ai|生成式 AI]] 快速整合進學習，引發了關於學生[[well-being|身心福祉]]、社交性、同理心與[[trust|信任]]的疑問；也因為單靠技術性的 AI 素養，不足以在 AI 中介的學習環境中導航。
 
 ## 值得思考的問題
 
@@ -37,16 +41,16 @@ connected_articles: [liu-genai-sel-mapping-review-2026, sec-ai-literacy-narrativ
 
 ## 引言
 
-社會情緒學習與情緒智力（EI）密切相關但彼此不同：SEL／SEC（社會情緒能力）涵蓋統整思緒、情緒與行動以促成正向互動的能力，而 EI 是個人處理情緒資訊的能力（可透過能力模型——推理與[[problem-solving|問題解決]]——或特質模型——情緒傾向與行為——來概念化）。在 AI 時代，SEL 之所以重要，是因為 AI 重塑學習的方式會影響學生的關係與情緒發展，也因為教育者需要同時具備技術能力與情緒智力，才能有效支持學習者。
+社會情緒學習與情緒智力（EI）密切相關但彼此不同：SEL／SEC（社會情緒能力）涵蓋統整思緒、情緒與行動以促成正向互動的能力，而 EI 是個人處理情緒資訊的能力（可透過能力模型——推理與[[problem-solving|問題解決]]——或特質模型——情緒傾向與行為——來概念化）。在 AI 時代，SEL 之所以重要，是因為 AI 重塑學習的方式會影響學生的關係與情緒發展，也因為教育者需要同時具備技術能力與情緒智力，才能有效支持[[learners|學習者]]。
 
 ### SEL 在研究中的樣貌
 
-- **同理心是 SEL 的情意前沿，也是最難評量的一環。** [[empathy]] 彙整了教導與測量同理心的證據：角色扮演、VR 與 LLM 對話都能提高自陳分數，觀察者評分彼此一致，而電腦視覺代理指標在「微笑」上出現反轉。在把同理心提升當作方案有效的證據之前，請先讀過這些證據。
+- **同理心是 SEL 的情意前沿，也是最難評量的一環。** [[empathy]] 彙整了教導與測量同理心的證據：角色扮演、VR 與 [[llm|LLM]] 對話都能提高[[self-report-measures|自陳]]分數，觀察者評分彼此一致，而電腦視覺代理指標在「微笑」上出現反轉。在把同理心提升當作方案有效的證據之前，請先讀過這些證據。
 - **把 SEC 整合進 AI 素養：** [[sec-ai-literacy-narrative-review-2026|Palmquist 等人的敘事性回顧]]提出一個整合框架，把 AI 素養與社會情緒能力結合，主張單有技術熟練並不足夠——教育者與學生都需要技術與情緒兩方面的智能，才能在 AI 中介的學習環境中導航，並培育[[personalized-learning|個人化學習]]、協作與合乎倫理的[[student-engagement|投入]]。
 
 - **教師與關係性實務：** 關於[[the-scaffolded-ai-literacy-sail-framework-results-of-a-delphi-study-for-equitabl|AI 素養框架]]與[[mind-the-trust-gap-teacher-student-views-control-agency-k12-classroom-ai|師生信任]]的研究強調，SEL 支持學習的關係面向（師生關係與生生關係），而 AI 必須補足而非取代這些面向。
 
-- **[[pedagogical-agent|教學代理]]在 SEL 中能承擔與不能承擔的事。** 在 108 次盲評觀察中，生成式 AI 教學代理在維持尊重語氣與例行程序性鷹架上比教育者更一致，而教育者在引導反思與促進社會情緒知識上表現更好——這支持的是分工，而非取代（[[human-ai-complementarity-social-emotional-learning-2026|Raave 等，2026]]）。
+- **[[pedagogical-agent|教學代理]]在 SEL 中能承擔與不能承擔的事。** 在 108 次盲評觀察中，生成式 AI 教學代理在維持尊重語氣與例行程序性鷹架上比教育者更一致，而教育者在引導[[reflection|反思]]與促進社會情緒知識上表現更好——這支持的是分工，而非取代（[[human-ai-complementarity-social-emotional-learning-2026|Raave 等，2026]]）。
 
 - **身心福祉與 AI 的情意影響：** 研究檢視生成式 AI 使用日增，如何影響學生的社會情緒技能、身心福祉、社交性，以及信任感與同理心——這些關切促成了 OECD 呼籲以人本、社會與情緒價值為基礎的 AI 素養。
 
@@ -72,7 +76,7 @@ connected_articles: [liu-genai-sel-mapping-review-2026, sec-ai-literacy-narrativ
 ### 羞恥、罪惡感與對 AI 使用的情緒反應
 情緒調節了學生*如何*讓 AI 使用被看見。[[shame-guilt-ai-regulation-computing-education|「陷入螺旋」]]（19 位資訊領域學生）發現，羞恥與罪惡感作為 AI 使用的社會調節機制，驅動隱藏行為與選擇性揭露，並造成能動性下降的循環。[[ai-anxiety-strategic-regulation-writing-2026|AI 焦慮]]可以被轉化為把 AI 當作學習資源的策略性調節。這些把 SEL 的社會覺察與自我管理連結到[[academic-integrity|學術誠信]]與負責任的 AI 使用。
 
-### 信任與[[belonging|歸屬]]
+### 信任與歸屬
 SEL 支持關係性學習與社會凝聚。[[finkelstein-principled-ai-education-2025|有原則的 AI 教育]]與[[ai-chatbot-collective-efficacy-collaborative-learning|用於協作學習的 AI 聊天機器人]]連結到**歸屬**與集體效能——即團隊能完成任務的共享信念。Brookings 的事前驗屍強調，對 AI 的過度依賴威脅社會情緒福祉、教師同儕關係，以及學生的[[privacy|隱私]]／安全——這些都是歸屬與連結感的面向。[[mind-the-trust-gap-teacher-student-views-control-agency-k12-classroom-ai|師生信任]]是 AI 是否被知覺為支持性的核心。
 
 這裡的歸屬還有一個更銳利的面向：向 AI 尋求同理心可能反遭懲罰。[[shastry-gray-empathy-offloading-2026|Shastry 與 Gray（2026）]]讓參與者閱讀一位身心不適的學生去找[[conversational-ai|聊天機器人]]、朋友、治療師或誰都沒找的描述。在聊天機器人情境中，參與者私下表示最不願意把同理心外包，卻對該名學生使用了最多漠不關心的詞彙，並把他評為更陌生、更絕望。同儕對「求助於 AI」這條路徑的評價，加重了前述的隱藏行為，這也是為什麼揭露規範應納入 SEL 設計，而不只放在誠信政策裡。
@@ -82,7 +86,7 @@ SEL 支持關係性學習與社會凝聚。[[finkelstein-principled-ai-education
 ### 持續性、心態與有生產力的掙扎
 SEL 與學習的努力面向重疊。[[framing-5-percent-problem-teachers-persistence|為 5% 問題定框]]指出[[student-support-and-success|學生持續性]]偏低是教育科技中反覆出現的挑戰，受動機／認同、認知路障、挑戰下的韌性與連結感所形塑。[[substitution-to-scaffolding-ai-harm-cycle-2026|Favero 等]]警告，取代努力的 AI 會侵蝕教育所建立的能力本身——這與[[metacognition|後設認知]]及「有生產力的掙扎優於[[cognitive-offloading|過度依賴]]」的觀點一致。
 
-## 對教師與教學設計的意涵
+## 實務意涵
 
 - **把 SEL 當作第一等的設計目標，而非附加物。** 把社會情緒能力整合進[[ai-literacy|AI 素養]]課程（依[[sec-ai-literacy-narrative-review-2026|Palmquist 等]]），讓學生不只學到*如何*使用 AI，也學到*何時*與*為何*使用——並關注自己的情緒、努力與人際關係。
 - **為自我效能與能動性而設計。** 由於以技能為基礎的 AI 素養可能*增加*依賴，而[[self-efficacy|自我效能]]與努力調節能防止依賴，教學應刻意在技術技能之外建立學生的信心與自我管理——例如鷹架式練習、低風險的成功經驗，以及要求學生驗證並承擔 AI 產出責任的提示。
@@ -102,7 +106,7 @@ SEL 與學習的努力面向重疊。[[framing-5-percent-problem-teachers-persis
 
 ### 與相關概念的關聯
 
-SEL 連結到[[ai-literacy|AI 素養]]（作為一種補足，使 AI 素養具關係性與倫理性）、[[affective-computing|情意運算]]與[[well-being|身心福祉]]（AI 的情意面向）、[[self-regulated-learning|自我調節學習]]（自我管理與努力調節）、[[self-efficacy|自我效能]]與[[motivation|動機]]（調節[[student-ai-interaction|AI 互動]]的學習者信念）、[[agency|能動性]]（在依賴之下保護學習者的控制權）、[[ethics|倫理]]（負責任的決策）、[[teacher-ai-competency|教師 AI 能力]]（教育者支持 SEL 的能力）、[[student-experience|學生經驗]]（身心福祉與歸屬）與[[learning-gains|學習成效]]（SEL 支持成就的證據）。它也與[[higher-ed|高等教育]]及[[k-12]]相關，因為這些是培育融入 SEL 之 AI 素養的場域。
+SEL 連結到[[ai-literacy|AI 素養]]（作為一種補足，使 AI 素養具關係性與倫理性）、[[affective-computing|情意運算]]與[[well-being|身心福祉]]（AI 的情意面向）、[[self-regulated-learning|自我調節學習]]（自我管理與努力調節）。它也連結到[[self-efficacy|自我效能]]與[[motivation|動機]]（調節[[student-ai-interaction|AI 互動]]的學習者信念）、[[agency|能動性]]（在依賴之下保護學習者的控制權）、[[ethics|倫理]]（負責任的決策）、[[teacher-ai-competency|教師 AI 能力]]（教育者支持 SEL 的能力）、[[student-experience|學生經驗]]（身心福祉與歸屬）與[[learning-gains|學習成效]]（SEL 支持成就的證據）。它也與[[higher-ed|高等教育]]及[[k-12]]相關，因為這些是培育融入 SEL 之 AI 素養的場域。
 
 ## 常見誤解
 

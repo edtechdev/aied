@@ -2,12 +2,16 @@
 connected_resources: [matt-pocock-skills]
 title: 自我導向學習
 created: "2026-12-09T03:55:14-05:00"
-updated: "2026-12-13T23:47:51-05:00"
+updated: "2026-12-19T13:30:44-05:00"
 translation_of: "concepts/self-directed-learning"
-source_updated: "2026-12-09T12:30:00-05:00"
+source_updated: "2026-12-16T17:44:59-05:00"
 translation_note: "此頁面為英文頁面的機器翻譯，尚未經母語者審閱。"
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: translation
+    date: "2026-12-19"
+    agent: hermes-agent
   - model: deepseek/deepseek-v4.1-flash-1017
     role: translation
     date: "2026-12-09"
@@ -23,7 +27,7 @@ connected_articles: [scherer-self-directed-genai-use-secondary-2026, genai-thoug
 ---
 *此頁面為英文頁面的機器翻譯，尚未經母語者審閱。*
 
-> **自我導向學習（SDL）** —— 學習者主動承擔責任、診斷自身的學習需求、設定目標、辨識資源、選擇並實施策略、評估成果的過程，且通常只有有限的外部結構。在 AI 時代，SDL 既是一項關鍵成果（使用 AI 究竟支持還是侵蝕學習者主導自身學習的能力？），也是一處脆弱環節（生成式 AI 的便利性可能削弱 SDL 所需要的自主與[[self-efficacy|自我效能]]）。
+> **自我導向學習（SDL）** —— [[learners|學習者]]主動承擔責任、診斷自身的學習需求、設定目標、辨識資源、選擇並實施策略、評估成果的過程，且通常只有有限的外部結構。在 AI 時代，SDL 既是一項關鍵成果（使用 AI 究竟支持還是侵蝕學習者主導自身學習的能力？），也是一處脆弱環節（生成式 AI 的便利性可能削弱 SDL 所需要的自主與[[self-efficacy|自我效能]]）。
 
 ## 值得思考的問題
 
@@ -43,16 +47,17 @@ connected_articles: [scherer-self-directed-genai-use-secondary-2026, genai-thoug
 研究記錄了 GenAI 與 SDL 關係的兩面。
 
 - **AI 可以支持 SDL。** [[ai-lifelong-learning-policy|AI 與終身學習]]及[[self-directed-growth-generative-ai-learning-analytics|以 GenAI 與學習分析促進自我導向成長]]顯示，AI 工具能以強化學習者自主的方式[[scaffolding|鷹架]]獨立探究、提供隨需資源，並個人化學習路徑。關於生成式 AI 教育成果的[[genai-educational-outcomes-meta-analysis|統合分析證據]]與[[conversational-ai-informal-learning|非正式學習中的對話式 AI]]也指出，當 AI 被當成由學習者主導的資源時具有正面潛力。
-- **學習者想要的是思考夥伴，而不是神諭。** 受訪的成人學習者希望 AI 促使他們反思與查核，而不是直接給答案，並讓他們保有對[[recommender-systems-and-learning-paths|學習路徑]]的控制，而不是被規定路徑（[[kim-ai-andragogy-2026|Kim 等人（2026）]]）。
+- **教師中介的鷹架可以搭起 SDL 的結構，卻不保證它發生。** Lee 等人（2026）在一項為期一年、涵蓋六位新加坡中學教師的質性多重個案研究中發展出 CRAFT（[[lee-craft-scaffolding-self-directed-learning-2026|Lee 等人，2026]]）。它的五個階段——內容（Content）、回應（Response）、AI 與同儕（AI and peers）、融合（Fusion）與反思（reflecT）——為目標設定、想法生成與回饋搭建了結構，但沒有刻意的教師中介，後設認知與反思仍未充分發展。
+- **學習者想要的是思考夥伴，而不是神諭。** 受訪的成人學習者希望 AI 促使他們[[reflection|反思]]與查核，而不是直接給答案，並讓他們保有對[[recommender-systems-and-learning-paths|學習路徑]]的控制，而不是被規定路徑（[[kim-ai-andragogy-2026|Kim 等人（2026）]]）。
 - **委派目標選擇不等於支持目標選擇。** 設定目標是學習者的核心行動，而標竿證據顯示模型的做法不同。相對於 175 位人類，GPT-5、Claude Sonnet 4.5 與 Qwen3 32B 在 0.93、0.93 與 0.94 的試驗比例上重新選用了先前的目標，而人類為 0.54 ± 0.18。目標熵為 0.12 至 0.20，人類則為 1.67 ± 0.14，而思維鏈與角色設定提示都無法縮小差距。一個會建議「下一步學什麼」的系統，複製的是比它所替代的學習者更狹窄的搜尋（[[llm-goal-selection-self-directed-learning-2026|Molinaro 等人，2026]]）。
 
 - **不加思索的使用會削弱 SDL。** [[genai-thoughtless-use-self-directed-learning-2026|Zhao 與 Gu（2026）]]顯示，使用 GenAI 而不評估其回傳內容，會在兩個方向上造成傷害：它直接降低了[[undergraduate-education|大學部學生]]的 SDL，也侵蝕了[[self-efficacy|自我效能]]與[[motivation|動機]]（該模型解釋了 SDL 變異的 75.3%；TUGA β = −0.42）。對動機的負向效果在男學生身上較強，對自我效能則在女學生身上較強。這與更廣泛的[[cognitive-offloading|過度依賴]]風險相關。
 
-- **回答與核驗之間的成本落差，被視為那種漂移背後的機制。** Wang（2026）主張，介面讓取得答案幾乎免費，而核驗始終昂貴，並把這項差異命名為互動成本不對稱——在同一任務內比較時間、操作與主觀努力（[[wang-genai-self-directed-learning-hci-2026|Wang（2026）]]）。該論文是一項涵蓋 31 份來源的敘事性回顧，本身沒有資料，並提出三項可證偽的命題：預期核驗成本越高，未經核驗的採用越多；介面內建的出處查找能改善日後無 AI 輔助的表現；評量規則會調節這項選擇。對本頁而言，其後果是侵蝕位於介面與評分規則之中，而不只取決於學習者是否願意核驗。
+- **回答與核驗之間的成本落差，被視為那種漂移背後的機制。** Wang（2026）主張，介面讓取得答案幾乎免費，而核驗始終昂貴，並把這項差異命名為互動成本不對稱——在同一任務內比較時間、操作與主觀努力（[[wang-genai-self-directed-learning-hci-2026|Wang（2026）]]）。該論文是一項涵蓋 31 份來源的敘事性回顧，本身沒有資料，並提出三項可證偽的命題：預期核驗成本越高，未經核驗的採用越多；介面內建的出處查找能改善日後無 AI 輔助的表現；[[assessment|評量]]規則會調節這項選擇。對本頁而言，其後果是侵蝕位於介面與評分規則之中，而不只取決於學習者是否願意核驗。
 
-- **大規模的無引導使用。** 在 136 所德國中學的 4,062 名學生中，以完成任務為導向與以學習為導向的 GenAI 使用在一個學年內雙雙上升（d = 0.35 與 0.33），只有 5% 的學生從未使用這些工具；先備成就較低者在全部六個科目中都預測了後續更多的使用，然而兩種使用形式都未預測後續成就（[[scherer-self-directed-genai-use-secondary-2026|Scherer 等人（2026）]]）。
+- **大規模的無引導使用。** 在 136 所德國[[k-12|中學]]的 4,062 名學生中，以完成任務為導向與以學習為導向的 GenAI 使用在一個學年內雙雙上升（d = 0.35 與 0.33），只有 5% 的學生從未使用這些工具。先備成就較低者在全部六個科目中都預測了後續更多的使用，然而兩種使用形式都未預測後續成就（[[scherer-self-directed-genai-use-secondary-2026|Scherer 等人（2026）]]）。
 
-- **通用工具被當作自我導向的學習輔具。** 在一項涵蓋低與中等收入國家[[medical-education|醫學教育]]中 AI 應用的範疇回顧裡，中低收入與中高收入情境的學習者使用 ChatGPT、Google Bard 與 Perplexity 進行自我導向學習、案例情境分析、題目生成、語言任務與教育溝通（[[ma-ai-medical-education-lmic-2026|Ma 等人（2026）]]）。低收入學習者則求助於 Snapchat AI 等容易取得的對話工具，用於作業、考試準備與學術寫作。
+- **通用工具被當作自我導向的學習輔具。** 在一項涵蓋低與中等收入國家[[medical-education|醫學教育]]中 AI 應用的[[meta-analysis-systematic-review|範疇回顧]]裡，中低收入與中高收入情境的學習者使用 ChatGPT、Google Bard 與 Perplexity 進行自我導向學習、案例情境分析、題目生成、語言任務與教育溝通（[[ma-ai-medical-education-lmic-2026|Ma 等人（2026）]]）。低收入學習者則求助於 Snapchat AI 等容易取得的對話工具，用於作業、考試準備與學術寫作。
 
 - **認知卸載與委派。** [[andragogy-cognitive-delegation-genai-2026|成人教育學與認知委派]]及[[learning-by-chatting-genai-impact|透過與 GenAI 對話學習]]檢視學習者如何把認知工作委派給 AI，因而繞過 SDL 所需的費力處理——這是原本支持自主的工具的一種失效模式。[[critical-thinking-genai-scaffolding|以 GenAI 鷹架批判性思考]]與[[test-driven-ai-assisted-learning|測試驅動的 AI 輔助學習]]則示範了更具生產力的設計。
 
@@ -62,7 +67,7 @@ connected_articles: [scherer-self-directed-genai-use-secondary-2026, genai-thoug
 
 ## AI 擷取如何鷹架研究本位學習
 
-- **AI 擷取作為研究本位學習的鷹架。** An 與同事（2026）設計了一套 AI 驅動的資訊擷取系統，把研究出版品轉換為結構化、可追溯的資料集，以支持[[stem-education|STEM]] 領域的大學部論文完成，並將其定位為**知識論鷹架**，讓學生得以檢視證據與主張之間的關係，同時降低低階資料處理的負擔。在一項涵蓋 80 份文件、20 名學生的[[mixed-methods-research|混合方法]]先導研究中，學生擷取了超過 90% 的目標參數，[[self-report-measures|自陳]]的文獻回顧時間下降約 65%，而他們辨識關鍵變項的能力提升了 50%——支持了「[[generative-ai|AI]] 能把認知負荷重新平衡到更高階、自我導向的研究推理，而非例行摘要」這一想法。
+- **AI 擷取作為研究本位學習的鷹架。** An 與同事（2026）設計了一套 AI 驅動的資訊擷取系統，把研究出版品轉換為結構化、可追溯的資料集，以支持[[stem-education|STEM]] 領域的大學部論文完成，並將其定位為**知識論鷹架**，讓學生得以檢視證據與主張之間的關係，同時降低低階資料處理的負擔。在一項涵蓋 80 份文件、20 名學生的[[mixed-methods-research|混合方法]]先導研究中，學生擷取了超過 90% 的目標參數，[[self-report-measures|自陳]]的文獻回顧時間下降約 65%，而他們辨識關鍵變項的能力提升了 50%——支持了「[[generative-ai|AI]] 能把[[cognitive-load-theory|認知負荷]]重新平衡到更高階、自我導向的研究推理，而非例行摘要」這一想法。
 
 ## 對實務的意涵
 

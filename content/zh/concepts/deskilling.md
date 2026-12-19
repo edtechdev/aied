@@ -10,12 +10,16 @@ confidence: medium
 connected_concepts: [cognitive-offloading, cognitive-surrender, prior-knowledge, transfer-of-learning, metacognition, mastery-learning, professional-training, lifelong-learning, vocational-education, empathy, evaluative-judgment, automation-bias]
 connected_articles: [akcaoglu-offloading-ladder-experience-2026, metacognitive-feedback-anti-deskilling-offloading-2026, cognitive-washout-ai-skill-decay-2026, diener-incentivizing-learning-ai-assisted-work-2026, ai-teammate-task-distribution-medical-training-2026, shastry-gray-empathy-offloading-2026, chatgpt-programming-performance-retention-ownership-2026, cognitive-commons-ai-expertise-regeneration, favero-critical-ai-tutors-empower-enslave-2025, davor-ai-supported-learning-higher-order-outcomes-2026, helpcoach-ai-help-seeking-scaffolding-2026, hahn-ai-worked-examples-physics-undergraduate-2026, zhao-genai-techno-efficacy-stress-cognitive-crafting-2026, ai-induced-deskilling-medicine-review-2025, surgical-trainees-ai-override-2026, summerfield-empirical-evidence-eight-ways-ai-impacting-2026]
 created: "2026-11-28T18:50:00-05:00"
-updated: "2026-12-15T20:30:00-05:00"
+updated: "2026-12-19T13:30:44-05:00"
 translation_of: concepts/deskilling
-source_updated: "2026-12-12T17:12:00-05:00"
+source_updated: "2026-12-15T20:30:00-05:00"
 translation_note: "本页是英文页面的机器翻译，尚未经母语者审校。"
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: translation
+    date: "2026-12-19"
+    agent: hermes-agent
   - model: deepseek/deepseek-v4.1-flash-1017
     role: translation
     date: "2026-11-28"
@@ -35,7 +39,7 @@ ai_assist:
 
 ## 引言
 
-大多数 AI 教育指南问的是学习者可以把什么交给机器。去技能化问的是另一个问题：在一个学期或一段职业生涯的交付之后，人身上还剩下什么。
+大多数[[ai-education|AI 教育]]指南问的是学习者可以把什么交给机器。去技能化问的是另一个问题：在一个学期或一段职业生涯的交付之后，人身上还剩下什么。
 
 这一区分之所以重要，是因为两个问题可以指向相反的方向。把常规步骤外包出去，会为更难的工作腾出容量。把学习者尚未掌握的步骤外包出去，则移除了本可建构该能力的练习。同一次委托是好是坏，取决于这个人已经掌握了什么。
 
@@ -47,17 +51,17 @@ ai_assist:
 
 **角色。** 一项工作被重新分类，以致需要判断的部分转移到机器，而人保留残余。在[[professional-training|职场学习]]与[[vocational-education|职业教育与培训]]中，损失不是遗忘，而是角色日常所练习内容的变化。
 
-学术人员从内部描述了角色层面。在一项覆盖某英国管理学院全部 205 名教职员的开放式问卷中，43 名受访者保留了对自己案例的解读、情境化与最终署名，而把起草、摘要与题目编写交了出去。他们把这称为认知性的而非编辑性的损失：摘要移除了据以维持学科判断的那部分阅读，而习惯性使用会抑制这项工作所依赖的反思（[[enang-educators-perspectives-chatgpt-professional-identity-2026|Enang 与 Christopoulou，2026]]）。这是对担忧中的损失而非观察到的损失的自我报告，因此它标出的是受访者预期将不再练习的实践。在角色层面，损失也可以表现为一种扁平化：在一项对 904 名中国大学教师的调查中，高频使用生成式 AI 削弱了技术效能感与预测教学创新的认知重塑之间的联系（[[zhao-genai-techno-efficacy-stress-cognitive-crafting-2026|Xie 与 Zhao，2026]]）。
+学术人员从内部描述了角色层面。在一项覆盖某英国管理学院全部 205 名教职员的开放式问卷中，43 名受访者保留了对自己案例的解读、情境化与最终署名，而把起草、摘要与题目编写交了出去。他们把这称为认知性的而非编辑性的损失：摘要移除了据以维持学科判断的那部分阅读，而习惯性使用会抑制这项工作所依赖的反思（[[enang-educators-perspectives-chatgpt-professional-identity-2026|Enang 与 Christopoulou，2026]]）。这是对担忧中的损失而非观察到的损失的自我报告，因此它标出的是受访者预期将不再练习的实践。在角色层面，损失也可以表现为一种扁平化：在一项对 904 名中国[[higher-ed|大学]]教师的调查中，高频使用生成式 AI 削弱了技术效能感与预测教学创新的认知重塑之间的联系（[[zhao-genai-techno-efficacy-stress-cognitive-crafting-2026|Xie 与 Zhao，2026]]）。
 
 **专业。** 初级成员跳过了过去用来生产资深专业能力的那种艰难历程，于是该领域中能够核查机器的人才存量变薄。这是一个集体行动问题，而非个人失败。
 
-各层级相互作用。一个不再生产专家的专业，会失去那些本会注意到个体去技能化的督导者。这就是为什么[[lifelong-learning|终身学习]]的议题最终成为一个治理问题，而不是课程问题。
+各层级相互作用。一个不再生产专家的专业，会失去那些本会注意到个体去技能化的督导者。这就是为什么[[lifelong-learning|终身学习]]的议题最终成为一个[[governance|治理]]问题，而不是课程问题。
 
 ## 关于个体技能，证据显示了什么
 
 有两项研究直接检验了保持。[[chatgpt-programming-performance-retention-ownership-2026|一项以 55 名计算机科学专业本科生为对象的对照实验]]比较了在有与没有 ChatGPT-4.5 的情况下学习 C 语言入门。受辅助组在编程测评中得分 89%，未受辅助组为 69%，但随后对同一材料的即时回忆更少（41% 对 53%），48 小时后也更少（39% 对 52%）。他们还把自己提交代码的 45% 归功于自己，而未受辅助组为 81%。由于 48 小时内的遗忘在两种条件下并无差异，这一差距应读作[[cognitive-offloading|AI 辅助工作]]期间编码更弱，而不是之后衰退更快。这是[[transfer-of-learning|学习迁移]]的镜像：从未被编码的东西无法迁移。
 
-第二项研究规模更大，也更具诊断性。一项有 704 名参与者练习分数算术的预注册实验发现，被外包的学习项目每增加十个百分点，之后正确回答某道测题的几率就降低 32%。外包还具有粘性：在把一道题外包之后，参与者在 69.7% 的情况下会把下一道题也外包。[[metacognitive-feedback-anti-deskilling-offloading-2026|Maier 等（2026）]]通过在每次选择之前让后果变得可见（作为[[metacognition|元认知]]反馈），把外包的几率降到 0.47，并把之后独立成功的几率提高到 1.51。以努力为基础的奖励对两者都没有改变。
+第二项研究规模更大，也更具诊断性。一项有 704 名参与者练习分数算术的预注册实验发现，被外包的学习项目每增加十个百分点，之后正确回答某道测题的几率就降低 32%。外包还具有粘性：在把一道题外包之后，参与者在 69.7% 的情况下会把下一道题也外包。[[metacognitive-feedback-anti-deskilling-offloading-2026|Maier 等（2026）]]通过在每次选择之前让后果变得可见（作为[[metacognition|元认知]][[feedback|反馈]]），把外包的几率降到 0.47，并把之后独立成功的几率提高到 1.51。以努力为基础的奖励对两者都没有改变。
 
 这一对研究是现有最强的证据，值得说明它的局限。两者都是短周期的、任务特定的，两者关涉的都是练习而非专业工作，也都没有对任何人追踪到测试环节之后。
 
@@ -67,7 +71,7 @@ ai_assist:
 
 [[prior-knowledge|先备知识]]决定一项任务对执行者而言是更高阶的还是常规的。[[akcaoglu-offloading-ladder-experience-2026|Akcaoglu（2026）]]在这一观察上构建了*外包阶梯*：随着经验积累，更多步骤变得常规、可以委托，从而为教育所看重的工作腾出时间。阶梯止步于一个人为了对工具的输出形成[[evaluative-judgment|评价性判断力]]而必须继续亲自去做的核心部分。
 
-两项发现确定了其中的利害。获得 GPT-4 练习支持的学生在练习中得分高出 48%，但在闭卷考试中低 17%，而单次 10–15 分钟的会话就足以降低之后的表现。在每位做过 2,000 例以上结肠镜检查的内镜医师中，AI 辅助到位后，无辅助检出率从 28.4% 降至 22.4%。
+两项发现确定了其中的利害。获得 GPT-4 练习支持的学生在练习中得分高出 48%，但在[[summative-assessment|闭卷考试]]中低 17%，而单次 10–15 分钟的会话就足以降低之后的表现。在每位做过 2,000 例以上结肠镜检查的内镜医师中，AI 辅助到位后，无辅助检出率从 28.4% 降至 22.4%。
 
 内镜这个案例是适合用来教学的。那些临床医师无论以何种标准衡量都是专家，而常规工作仍然萎缩了。“专家可以外包更多”就阶梯而言是真的，就结果而言是假的。
 
@@ -75,7 +79,7 @@ ai_assist:
 
 技能损失并不限于操作程序。[[shastry-gray-empathy-offloading-2026|Shastry 与 Gray（2026）]]检验了“相信 AI 能提供[[empathy|共情]]”是否会降低提供共情的意愿。在四项研究（N = 249、494、743 与 737）中，感知到的 AI 共情能力与外包意愿的关联为 b = 0.44，而操纵这一信念仅通过感知能力就改变了意愿。
 
-他们的第四项研究让这份安心变得复杂。当被直接询问时，参与者说他们会向 AI 外包的程度低于向朋友外包，因为他们对 AI 的共情能力评价很低。而在行为测量中，同样的参与者使用了更少的共情词与更多的冷漠词，并把一名求助于 AI 的学生评判为更陌生、更绝望。自我报告与行为不一致，这是关于“靠询问来测量去技能化”的一条普遍警示。
+他们的第四项研究让这份安心变得复杂。当被直接询问时，参与者说他们会向 AI 外包的程度低于向朋友外包，因为他们对 AI 的共情能力评价很低。而在行为测量中，同样的参与者使用了更少的共情词与更多的冷漠词，并把一名求助于 AI 的学生评判为更陌生、更绝望。[[self-report-measures|自我报告]]与行为不一致，这是关于“靠询问来测量去技能化”的一条普遍警示。
 
 ## 集体层面的问题
 
@@ -89,13 +93,13 @@ Rinta-Kahila 等（2023）追踪了一家公司内部的那个循环。软件悄
 
 ## 测量的空白
 
-[[cognitive-washout-ai-skill-decay-2026|Yajee（2026）]]指出了几乎无人测量过的问题：在助手被撤走数日或数周之后会发生什么。该文提出一条带有可估计参数的洗脱曲线、四种定性结局（弹性回弹、部分平台期、潜在脚手架、过度恢复）与六项可证伪的预测。它本身没有报告任何数据。[[favero-critical-ai-tutors-empower-enslave-2025|Favero（2025）的立场论文]]设定了后来研究去检验的那套词汇，警告会出现一代认知上萎缩的学习者，却没有提供任何一个的证据。
+[[cognitive-washout-ai-skill-decay-2026|Yajee（2026）]]指出了几乎无人测量过的问题：在助手被撤走数日或数周之后会发生什么。该文提出一条带有可估计参数的洗脱曲线、四种定性结局（弹性回弹、部分平台期、潜在脚手架、过度恢复）与六项可证伪的预测。它本身没有报告任何数据。[[favero-critical-ai-tutors-empower-enslave-2025|Favero（2025）的立场论文]]设定了后来研究去检验的那套词汇，警告会出现一代认知上萎缩的[[learners|学习者]]，却没有提供任何一个的证据。
 
 在那些工作出现之前，应把关于永久性损失的断言当作预测。“辅助取代了建构技能的练习”得到的支持远多于“技能永久消失了”。
 
 ## AI 能建构技能，而不是移除它吗？
 
-方向不由工具决定，而由互动模式决定。在一项对 533 名大学生的调查中，[[davor-ai-supported-learning-higher-order-outcomes-2026|AI 任务脚手架]]与批判性思维（.185）和技术性问题解决（.170）呈正相关。同一模型中的认知外包则方向相反，为 −.240 与 −.312。该设计是横断面的且为自我报告，因此这是一个相关性。它仍然是这些研究中最清晰的陈述：结果的符号取决于学生用工具做了什么。
+方向不由工具决定，而由互动模式决定。在一项对 533 名大学生的调查中，[[davor-ai-supported-learning-higher-order-outcomes-2026|AI 任务脚手架]]与[[critical-thinking|批判性思维]]（.185）和[[problem-solving|技术性问题解决]]（.170）呈正相关。同一模型中的认知外包则方向相反，为 −.240 与 −.312。该设计是横断面的且为自我报告，因此这是一个相关性。它仍然是这些研究中最清晰的陈述：结果的符号取决于学生用工具做了什么。
 
 有两种机制是可检验的，而不只是愿景。在每次选择之前让后果可见，降低了外包并提高了之后的独立成功，这使决定本身成为一课。要求提出具体的请求是另一种：[[helpcoach-ai-help-seeking-scaffolding-2026|HelpCoach]]只在问题过于笼统时才介入，并以学生所需的知识成分和他们想要的脚手架类型来定义有针对性的[[help-seeking|求助行为]]。
 

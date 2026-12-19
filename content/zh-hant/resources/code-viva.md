@@ -1,7 +1,7 @@
 ---
 title: "Code Viva"
 created: "2026-12-02T21:30:00-05:00"
-updated: "2026-12-02T21:30:00-05:00"
+updated: "2026-12-19T13:30:44-05:00"
 type: resource
 summary: "一個免費的瀏覽器工具，能為程式設計課程的每位學生進行書面、限時版的程式碼口試，提出分數並附上引用的證據，供教師核可。"
 url: https://code-viva.hintwise.org/
@@ -19,6 +19,10 @@ source_updated: "2026-11-04T17:55:00-05:00"
 translation_note: "此頁面為英文頁面的機器翻譯，尚未經母語者審閱。"
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: translation
+    date: "2026-12-19"
+    agent: hermes-agent
   - model: deepseek/deepseek-v4.1-flash-1017
     role: translation
     date: "2026-12-02"

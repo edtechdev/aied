@@ -1,7 +1,7 @@
 ---
 title: "Learning Commons"
 created: "2026-11-04T19:42:56-05:00"
-updated: "2026-11-07T17:17:38-05:00"
+updated: "2026-12-19T13:30:44-05:00"
 type: resource
 summary: "由 Mark Zuckerberg 与 Priscilla Chan 的教育计划提供的开放人工智能基础设施：标准、课程与学习科学数据的知识图谱，用于评判大语言模型输出的评估器，以及面向教师工作流、与模型无关的 agent skills。"
 url: https://learningcommons.org/
@@ -18,10 +18,14 @@ audience: [software developers, educational technology developers, curriculum de
 level: [k 12]
 confidence: high
 translation_of: resources/learning-commons
-source_updated: "2026-11-05T02:05:00-05:00"
+source_updated: "2026-12-17T13:51:04-05:00"
 translation_note: "本页是英文页面的机器翻译，尚未经母语者审校。"
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: translation
+    date: "2026-12-19"
+    agent: hermes-agent
   - model: deepseek/deepseek-v4.1-flash-1017
     role: translation
     date: "2026-11-04"
@@ -39,7 +43,7 @@ connected_concepts: [curriculum-design, open-source, educational-nlp, agentic-ai
 
 **在学生看到之前给生成输出打分。** **Evaluators** 衡量 [[llm|大语言模型输出]]的各项属性——文本复杂度、[[feedback|反馈]]、标准对齐度与持久技能——并以 Python 与 TypeScript SDK 的形式发布在 npm 与 PyPI 上。在实践中，它们可用于提示或模型变更时的回归检查、候选模型之间的比较，或对生成条目与解释的过滤。
 
-**打包一个教师工作流。** **Agent Skills** 以开放、与模型无关的格式把指令、参考资料与[[guardrails|护栏]]打包起来：理解程度检查、分层式课程差异化、对齐标准的教案，以及备课。它们可以被放进一个智能体框架，也可以被当作现成的模板来阅读，看看一个可靠的课堂工作流需要多少结构。
+**用 Agent Skills 打包教师工作流。** Learning Commons 发布 [Agent Skills](https://github.com/learning-commons-org/agent-skills)，这些开放、与模型无关的技能为特定的教师工作流把指令、参考资料与[[guardrails|护栏]]打包在一起，帮助 AI 助手产出对齐标准的 K-12 教学材料。当前这套技能覆盖五项工作：生成一个简短的数学理解程度检查；对照一份现有教案所引用的标准来审查并修正它；把一堂课分化为低于、达到与高于熟练水平的三个层级；创建一份对齐标准的教案；以及帮助教师预判一节现有课程中学生可能遇到的困难。这些技能采用开放的 Agent Skills 格式——可用 `npx skills add learning-commons-org/agent-skills` 安装，并可在 Claude Code、Cursor 或 Codex 中使用——还能通过一个可选的 MCP 服务器调用 Knowledge Graph。仓库在 `evals/` 中附有评估量规，[文档](https://docs.learningcommons.org/agent-skills/understanding-agent-skills/introduction)介绍了这些技能与使用场景；最初的技能与量规是与 Anthropic 共同开发的。
 
 **把一门课程移入学习管理系统。** Curriculum Sync 是平台层面的那一步，它把一张标准地图变成一门课程在学习管理系统中真正可用的东西。
 

@@ -1,7 +1,7 @@
 ---
 title: 社会情感学习
 created: "2026-08-13T18:30:57-04:00"
-updated: "2026-12-15T20:30:00-05:00"
+updated: "2026-12-19T13:30:44-05:00"
 type: concept
 foundations: [ai-literacy, teacher-ai-competency]
 pedagogy: [self-regulated-learning, well-being]
@@ -12,10 +12,14 @@ audience: [learners]
 level: [higher ed]
 confidence: high
 translation_of: concepts/social-emotional-learning
-source_updated: "2026-12-04T10:35:49-05:00"
+source_updated: "2026-12-15T20:30:00-05:00"
 translation_note: "本页是英文页面的机器翻译，尚未经母语者审校。"
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: translation
+    date: "2026-12-19"
+    agent: hermes-agent
   - model: stepfun/step-5-preview:free
     role: translation
     date: "2026-10-09"
@@ -30,7 +34,7 @@ connected_articles: [liu-genai-sel-mapping-review-2026, sec-ai-literacy-narrativ
 
 *本页是英文页面的机器翻译，尚未经母语者审校。*
 
-> **社会情感学习（social-emotional learning, SEL）** —— 发展那些使个体得以同步思想、情感与行动、从而促进与自身及他人积极互动的能力的过程：自我觉察、自我管理、社会觉察、关系技能与负责任的决策（CASEL 框架）。在人工智能教育中，SEL 日益被承认为至关重要，因为[[generative-ai|生成式 AI]]迅速融入学习，引发了关于学生[[well-being|幸福感（Well-Being）]]、社交性、共情与信任的问题——也因为单有技术性的 AI 素养不足以驾驭由 AI 中介的学习环境。
+> **社会情感学习（social-emotional learning, SEL）** —— 发展那些使个体得以同步思想、情感与行动、从而促进与自身及他人积极互动的能力的过程：自我觉察、自我管理、社会觉察、关系技能与负责任的决策（CASEL 框架）。在人工智能教育中，SEL 日益被承认为至关重要，因为[[generative-ai|生成式 AI]]迅速融入学习，引发了关于学生[[well-being|幸福感（Well-Being）]]、社交性、共情与[[trust|信任]]的问题——也因为单有技术性的 AI 素养不足以驾驭由 AI 中介的学习环境。
 
 ## 值得思考的问题
 
@@ -42,16 +46,16 @@ connected_articles: [liu-genai-sel-mapping-review-2026, sec-ai-literacy-narrativ
 
 ## 引言
 
-社会情感学习与情绪智力（EI）密切相关但彼此有别：SEL/SEC（社会情感能力）涵盖使思想、情感与行动同步以促成积极互动的能力，而 EI 是个体加工情绪信息的容量（经由能力模型——推理与[[problem-solving|问题解决]]——或特质模型——情绪倾向与行为——来概念化）。在 AI 时代，SEL 之所以重要，是因为 AI 能够以影响学生关系与情感发展的方式重塑学习，也因为教育者需要同时具备技术技能与情绪智力，才能有效地支持学习者。
+社会情感学习与情绪智力（EI）密切相关但彼此有别：SEL/SEC（社会情感能力）涵盖使思想、情感与行动同步以促成积极互动的能力，而 EI 是个体加工情绪信息的容量（经由能力模型——推理与[[problem-solving|问题解决]]——或特质模型——情绪倾向与行为——来概念化）。在 AI 时代，SEL 之所以重要，是因为 AI 能够以影响学生关系与情感发展的方式重塑学习，也因为教育者需要同时具备技术技能与情绪智力，才能有效地支持[[learners|学习者]]。
 
 ### SEL 在研究中如何呈现
 
-- **共情是 SEL 的情感边缘，也是最难评估的部分。** [[empathy|共情]] 汇集了关于如何教授与测量共情的证据：角色扮演、VR 与 LLM 对话都能提高自陈分数，观察者评分彼此一致，而基于计算机视觉的代理指标在微笑上出现反转。在把共情增益当作项目有效的证据之前，先读这些证据。
+- **共情是 SEL 的情感边缘，也是最难评估的部分。** [[empathy|共情]] 汇集了关于如何教授与测量共情的证据：角色扮演、VR 与 [[llm|LLM]] 对话都能提高[[self-report-measures|自陈]]分数，观察者评分彼此一致，而基于计算机视觉的代理指标在微笑上出现反转。在把共情增益当作项目有效的证据之前，先读这些证据。
 - **把 SEC 整合进 AI 素养：** [[sec-ai-literacy-narrative-review-2026|Palmquist 等的叙述性综述]]提出了一个把 AI 素养与社会情感能力相结合的整合框架，主张仅有技术熟练是不够的——教育者与学生既需要技术性的也需要情绪性的智力，才能驾驭由 AI 中介的学习环境，促成[[personalized-learning|个性化学习]]、协作与合乎伦理的[[student-engagement|投入]]。
 
 - **教师与关系性实践：** 关于[[the-scaffolded-ai-literacy-sail-framework-results-of-a-delphi-study-for-equitabl|AI 素养框架]]与[[mind-the-trust-gap-teacher-student-views-control-agency-k12-classroom-ai|师生信任]]的研究强调，SEL 支持着学习的关系维度（师生关系与生生关系），那是 AI 必须补充而非取代的。
 
-- **一个[[pedagogical-agent|教学代理]]在 SEL 中能承载什么、不能承载什么。** 在 108 次盲评观察中，一个生成式 AI 教学代理在维持尊重的语气与常规的程序性支架上比教育者更一致，而教育者在引导反思与促进社会情感知识上胜过它——这支持分工而非取代（[[human-ai-complementarity-social-emotional-learning-2026|Raave 等，2026]]）。
+- **一个[[pedagogical-agent|教学代理]]在 SEL 中能承载什么、不能承载什么。** 在 108 次盲评观察中，一个生成式 AI 教学代理在维持尊重的语气与常规的程序性支架上比教育者更一致，而教育者在引导[[reflection|反思]]与促进社会情感知识上胜过它——这支持分工而非取代（[[human-ai-complementarity-social-emotional-learning-2026|Raave 等，2026]]）。
 
 - **幸福感与 AI 的情感影响：** 研究考察生成式 AI 日益增多的使用如何影响学生的社会情感技能、幸福感、社交性以及信任感与共情——正是这些关切促成了 OECD 关于把 AI 素养扎根于人文、社会与情感价值的呼吁。
 
@@ -77,7 +81,7 @@ connected_articles: [liu-genai-sel-mapping-review-2026, sec-ai-literacy-narrativ
 ### 羞耻、内疚与对 AI 使用的情绪反应
 情绪调节着学生*如何*让 AI 使用变得可见。[[shame-guilt-ai-regulation-computing-education|"陷入螺旋"]]（19 名计算机专业学生）发现，羞耻与内疚充当 AI 使用的社会调节器，驱动隐藏行为与选择性披露，并制造能动性递减的循环。[[ai-anxiety-strategic-regulation-writing-2026|AI 焦虑]]可以被转化为把 AI 作为学习资源的策略性调节。这些把 SEL 的社会觉察与自我管理连接到[[academic-integrity|学术诚信]]与负责任的 AI 使用。
 
-### 信任与[[belonging|归属]]
+### 信任与归属
 SEL 支持关系性学习与社会凝聚。[[finkelstein-principled-ai-education-2025|原则性的 AI 教育]]与[[ai-chatbot-collective-efficacy-collaborative-learning|用于协作学习的 AI 聊天机器人]]连接到**归属**与集体效能——对一个团队完成任务能力的共同信念。Brookings 的"事前检验"强调，对 AI 的过度依赖威胁着社会情感幸福感、教师—同伴关系以及学生的[[privacy|隐私]]/安全——这些是归属与联结的维度。[[mind-the-trust-gap-teacher-student-views-control-agency-k12-classroom-ai|师生信任]]是 AI 是否被视为支持性的关键。
 
 归属在这里有一个更锋利的边缘：向 AI 寻求的共情可能被惩罚。[[shastry-gray-empathy-offloading-2026|Shastry 与 Gray（2026）]]让参与者读到一个处于痛苦中的学生去找[[conversational-ai|聊天机器人]]、找朋友、找治疗师或谁都不找。在聊天机器人条件中，参与者私下报告了最低的外包意愿，随后对该学生使用了最多的漠然词汇，并把他们评为更陌生、更绝望。同伴对寻求 AI 这条路径的判断，与上文记录的隐瞒相互叠加，这就是为什么披露规范应当属于 SEL 设计，而不只是属于诚信政策。
@@ -87,7 +91,7 @@ SEL 支持关系性学习与社会凝聚。[[finkelstein-principled-ai-education
 ### 坚持、心态与有益的挣扎
 SEL 与学习中费力的维度交叠。[[framing-5-percent-problem-teachers-persistence|把 5% 的问题框定出来]]把[[student-support-and-success|学生坚持度]]低指认为教育技术中反复出现的挑战，它由动机/认同、认知障碍、挑战下的韧性以及联结所塑造。[[substitution-to-scaffolding-ai-harm-cycle-2026|Favero 等]]警告，替代努力的 AI 会侵蚀教育本要构建的那些能力——这与[[metacognition|元认知]]以及有益的挣扎胜于[[cognitive-offloading|过度依赖]]的价值一致。
 
-## 对教学者与教学设计的启示
+## 实践启示
 
 - **把 SEL 当作一流的设计目标，而非附加物。** 把社会情感能力整合进[[ai-literacy|AI 素养]]课程（依[[sec-ai-literacy-narrative-review-2026|Palmquist 等]]），使学生学到的不只是*如何*用 AI，还有*何时*与*为何*——并留意自己的情绪、努力与人际关系。
 - **为自我效能与能动性而设计。** 由于基于技能的 AI 素养可能*增加*依赖，而[[self-efficacy|自我效能]]与努力调节防范着依赖，教学应当刻意地在技术技能之外建立学生的信心与自我管理——例如有支架的练习、低风险的成败，以及要求学生核查并对 AI 产出负责的提示。
@@ -107,7 +111,7 @@ SEL 与学习中费力的维度交叠。[[framing-5-percent-problem-teachers-per
 
 ### 关联概念
 
-SEL 与[[ai-literacy|AI 素养]]相连（作为使 AI 素养关系化、伦理化的补充），与[[affective-computing|情感计算]]和[[well-being|幸福感（Well-Being）]]相连（AI 的情感维度），与[[self-regulated-learning|自我调节学习]]相连（自我管理与努力调节），与[[self-efficacy|自我效能]]和[[motivation|动机]]相连（调节[[student-ai-interaction|AI 互动]]的学习者信念），与[[agency|学习者自主性]]相连（针对依赖保护学习者控制），与[[ethics|伦理]]相连（负责任决策），与[[teacher-ai-competency|教师 AI 素养]]相连（教育者支持 SEL 的能力），与[[student-experience|学生体验]]相连（幸福感与归属），以及与[[learning-gains|学习收益]]相连（SEL 支持成就的证据）。它与[[higher-ed|高等教育]]和[[k-12]]相关，作为 SEL 浸润的 AI 素养得以培育的情境。
+SEL 与[[ai-literacy|AI 素养]]相连（作为使 AI 素养关系化、伦理化的补充），与[[affective-computing|情感计算]]和[[well-being|幸福感（Well-Being）]]相连（AI 的情感维度），与[[self-regulated-learning|自我调节学习]]相连（自我管理与努力调节）。它还与[[self-efficacy|自我效能]]和[[motivation|动机]]相连（调节[[student-ai-interaction|AI 互动]]的学习者信念），与[[agency|学习者自主性]]相连（针对依赖保护学习者控制），与[[ethics|伦理]]相连（负责任决策），与[[teacher-ai-competency|教师 AI 素养]]相连（教育者支持 SEL 的能力），与[[student-experience|学生体验]]相连（幸福感与归属），以及与[[learning-gains|学习收益]]相连（SEL 支持成就的证据）。它与[[higher-ed|高等教育]]和[[k-12]]相关，作为 SEL 浸润的 AI 素养得以培育的情境。
 
 ## 常见误解
 

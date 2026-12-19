@@ -1,7 +1,7 @@
 ---
 title: "Claw-ED"
 created: "2026-12-02T21:30:00-05:00"
-updated: "2026-12-02T21:30:00-05:00"
+updated: "2026-12-19T13:30:44-05:00"
 type: resource
 summary: "一個本地優先的 AI 教學助理，能把你自己的課程材料轉化為可編輯的教案草稿、學生教材與投影片，並由你自行選擇模型。"
 url: https://sirhanmacx.github.io/Claw-ED
@@ -24,6 +24,10 @@ source_updated: "2026-12-16T14:34:11-05:00"
 translation_note: "此頁面為英文頁面的機器翻譯，尚未經母語者審閱。"
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: translation
+    date: "2026-12-19"
+    agent: hermes-agent
   - model: deepseek/deepseek-v4.1-flash-1017
     role: translation
     date: "2026-12-02"

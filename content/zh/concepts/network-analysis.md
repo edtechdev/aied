@@ -1,16 +1,20 @@
 ---
 title: 网络分析（Network Analysis）
 created: "2026-08-22T01:40:00-04:00"
-updated: "2026-11-29T14:08:50-05:00"
+updated: "2026-12-19T13:30:44-05:00"
 type: concept
 technology: [knowledge-graph, learning-analytics]
 confidence: high
 methods: [network-analysis, research-methods-aied]
 translation_of: concepts/network-analysis
-source_updated: "2026-11-23T11:40:00-05:00"
+source_updated: "2026-12-15T07:57:47-05:00"
 translation_note: "本页是英文页面的机器翻译，尚未经母语者审校。"
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: translation
+    date: "2026-12-19"
+    agent: hermes-agent
   - model: deepseek/deepseek-v4.1-flash-1017
     role: translation
     date: "2026-11-29"
@@ -29,7 +33,7 @@ connected_articles: [caeai-response-length-ai-ethics-education-2026, penny-trans
 
 *本页是英文页面的机器翻译，尚未经母语者审校。*
 
-> **网络分析** — 一类[[research-methods-aied|研究方法]]，把实体（人、概念、行为或编码）建模为**节点**，以代表关系或转移的**边**相连，然后分析由此得到的网络的结构与动力学，以揭示频次统计或两两比较无法显现的模式。在 AI 教育研究中，网络分析被用于描绘学习者与 AI 工具之间的互动模式、建模知识或话语元素的共现，以及追踪行为的时间序列。它包含若干不同变体——**认知网络分析**（ENA，建模编码/构念的共现）、**社会网络分析**（SNA，建模人与人之间的关系）和**转移网络分析**（TNA，建模状态的时间序列）——每一种都以不同方式把"学习即连接"操作化。([[tracing-genai-literacy-interaction-patterns|Chen and Jia, 2026]]) ([[penny-transition-network-analysis-efl-writing-2026|Woollaston, 2026]]) ([[misiejuk-cognitive-offloading-prompting-2026|Misiejuk, 2026]])
+> **网络分析** — 一类[[research-methods-aied|研究方法]]，把实体（人、概念、行为或编码）建模为**节点**，以代表关系或转移的**边**相连，然后分析由此得到的网络的结构与动力学，以揭示频次统计或两两比较无法显现的模式。在 AI 教育研究中，网络分析被用于描绘[[learners|学习者]]与 AI 工具之间的互动模式、建模知识或话语元素的共现，以及追踪行为的时间序列。它包含若干不同变体——**认知网络分析**（ENA，建模编码/构念的共现）、**社会网络分析**（SNA，建模人与人之间的关系）和**转移网络分析**（TNA，建模状态的时间序列）——每一种都以不同方式把"学习即连接"操作化。([[tracing-genai-literacy-interaction-patterns|Chen and Jia, 2026]]) ([[penny-transition-network-analysis-efl-writing-2026|Woollaston, 2026]]) ([[misiejuk-cognitive-offloading-prompting-2026|Misiejuk, 2026]])
 
 ## 值得思考的问题
 
@@ -41,7 +45,7 @@ connected_articles: [caeai-response-length-ai-ethics-education-2026, penny-trans
 
 ## 引言
 
-网络分析方法共享一个核心前提：连接的结构——而不只是其存在或频次——承载意义。它们不问"X 出现了多少"，而问"元素是如何连接的，这种连接性揭示了关于[[metacognition|认知]]、[[collaborative-learning|协作]]或学习过程的什么？"这使它们在 AI 教育中尤为有价值，因为研究者日益希望理解学习者—[[student-ai-interaction|AI 互动]]的*过程*（学习者如何穿行于[[feedback|反馈]]、对话与修订），而不只是产物（最终分数、错误率）。
+网络分析方法共享一个核心前提：连接的结构——而不只是其存在或频次——承载意义。它们不问"X 出现了多少"，而问元素是如何连接的，以及这种连接性揭示了关于[[metacognition|认知]]、[[collaborative-learning|协作]]或学习过程的什么。这使它们在 AI 教育中尤为有价值，因为研究者日益希望理解学习者—[[student-ai-interaction|AI 互动]]的*过程*（学习者如何穿行于[[feedback|反馈]]、对话与修订），而不只是产物（最终分数、错误率）。
 
 ## 研究中使用的变体
 
@@ -61,7 +65,7 @@ connected_articles: [caeai-response-length-ai-ethics-education-2026, penny-trans
 - **追踪 AI 素养与互动特征。** 对互动日志的 ENA 识别出[[llm|LLM]]使用的不同模式（迭代性策略细化对线性命令），区分学习者[[ai-literacy|熟练度]]和发展。([[tracing-genai-literacy-interaction-patterns|Chen and Jia, 2026]])
 - **分析话语与框架。** ENA 被应用于[[qualitative-research|质性]]和[[multimodal|多模态人工智能]]数据（如 YouTube 上关于教育中 [[generative-ai|ChatGPT]] 的框架），以揭示公共话语或学科话语的结构。([[youtube-frames-chatgpt-education|Chen, 2026]])
 - **补充[[self-report-measures|自报]]与产物指标。** 由于网络方法使用观察到的行为数据，它们能暴露学习者所声称与其实际所做之间的差距——这是反馈采用文献中一个反复出现的发现。
-- **图结构作为验证量而非描述性摘要。** [[synthetic-educational-data-structural-fidelity-2026|Inoue 与 Yasutake（2026）]]追踪 β0——在固定欧氏阈值下学习者每周邻近图的连通分量数——以检验合成队列是否复现真实队列，偏好它是因为它只由图决定、不像模块度最大化那样需要优化或随机种子，且在七分之一到三分之一的学习者孤处一个分量时仍有定义。
+- **图结构作为验证量而非描述性摘要。** [[synthetic-educational-data-structural-fidelity-2026|Inoue 与 Yasutake（2026）]]追踪 β0——在固定欧氏阈值下学习者每周邻近图的连通分量数——以检验合成队列是否复现真实队列。他们偏好它是因为它只由图决定、不像模块度最大化那样需要优化或随机种子，且在七分之一到三分之一的学习者孤处一个分量时仍有定义。
 
 ## 方法学考量
 
@@ -71,10 +75,10 @@ connected_articles: [caeai-response-length-ai-ethics-education-2026, penny-trans
 - **群体差异需要统计比较。** 卡方检验或置换检验被用来确证观察到的网络差异（如按熟练度）不是偶然造成的。[[caeai-response-length-ai-ethics-education-2026|Shao 等（2026）]]表明，零假设必须与文本匹配。在一个有二十名跨学科[[higher-ed|研究生]]的案例讨论中，大小为 3 的共享术语占比从 5.2% 升到 8.0%，而内容词元下降到其读后水平的约 0.65 倍。整体袋置换检验会认为这一上升显著；他们的长度条件化词元置换检验则不认为（Q6 p = .62，Q7 p = .15）。
 - **在读取其网络之前先验证量表。** [[alatoai-ai-learning-environments-self-regulation-2026|Alatoai 与 Alshahri（2026）]]通过完整的量表开发路径构建了 45 项的 AI-STEM-MLCS——专家内容效度比、探索性再验证性因子分析（CFI = 0.983，RMSEA = 0.019）、McDonald's ω 为 0.888–0.905、两周重测 ICC 为 0.751–0.900——再用探索性图分析建模四个维度。从节点为未验证量表分数的网络推导结构，正是这一顺序所防范的，作者也把沙特特定验证命名为结构可迁移性的边界。
 - **谨慎解读。** 节点粒度（如粗粒度的"聊天"节点）可能遮蔽意图；自动分类带有一定歧义；横截面网络结构不能确立因果性。
-- **暴露聚合所掩盖之物的网络。** [[genai-social-annotation-epistemic-network-analysis-2026|Pan 等（2026）]]发现，使用 GenAI 做批注的班级在成绩和参与上都超过对照组，随后按中位表现拆分实验班，显示增益并未被共享：高成就小组在其批注中发起了 60.7% 的反馈请求，低成就小组为 34.0%，后者停留在自我指涉循环中（分组在 ENA 的 X 轴上显著，U = 25.00，p = 0.01）。设计教训是：一个组级效应可能概括了两种不同的互动结构——而两组都是整班，因此该比较识别的是模式，而不归因因果。
+- **暴露聚合所掩盖之物的网络。** [[genai-social-annotation-epistemic-network-analysis-2026|Pan 等（2026）]]发现，使用 GenAI 做批注的班级在成绩和参与上都超过对照组，随后按中位表现拆分实验班，显示增益并未被共享。高成就小组在其批注中发起了 60.7% 的反馈请求，低成就小组为 34.0%，后者停留在自我指涉循环中（分组在 ENA 的 X 轴上显著，U = 25.00，p = 0.01）。设计教训是：一个组级效应可能概括了两种不同的互动结构——而两组都是整班，因此该比较识别的是模式，而不归因因果。
 - **共词与共同作者聚类记录的既是出版实践，也是思想亲缘。** [[bulut-technology-supported-formative-assessment-2026|Bulut（2026）]]警告，书目计量的中心性与聚类反映的是哪些刊物、语言与地区被收录，因此一个领域的图谱不是对它的中性测量。
 
-## 对 AI 教育研究的启示
+## 实践启示
 
 1. **偏好过程方法而非仅产物指标。** 要评估 AI 工具是否支持学习，就用序列/网络方法建模学习者如何实际参与（采用、对话、修订），而不只依赖最终分数。
 2. **用 ENA 比较认知结构。** 当要问不同学习者或模式（人对 AI）如何结构其推理时，ENA 提供了共现网络的直接、可视化比较——这项技术非常适合[[student-modeling|学生建模]]学习者如何连接观念。
@@ -84,7 +88,7 @@ connected_articles: [caeai-response-length-ai-ethics-education-2026, penny-trans
 
 ## ENA 对仿真协作对话的验证
 
-- **ENA 作为仿真对话的验证。** Fang（2026）将认知网络分析用于评估微调过的 LLM 智能体是否复现真实协作[[problem-solving|问题解决]]对话的结构。比较仿真邻接向量与经验网络，他报告 ENA 距离为 0.17——落在零分布的第 95 百分位阈值之内，置换 p 值为 0.65——展示了 ENA 作为对话生成式[[simulation|仿真]]保真度的[[quantitative-research|量化]]检验的效力，以及 ENA/SNA/TNA 在教育研究中其他应用。
+- **ENA 作为仿真对话的验证。** Fang（2026）将认知网络分析用于评估微调过的 LLM [[agentic-ai|智能体]]是否复现真实协作[[problem-solving|问题解决]]对话的结构。比较仿真邻接向量与经验网络，他报告 ENA 距离为 0.17——落在零分布的第 95 百分位阈值之内，置换 p 值为 0.65——展示了 ENA 作为对话生成式[[simulation|仿真]]保真度的[[quantitative-research|量化]]检验的效力，以及 ENA/SNA/TNA 在教育研究中其他应用。
 
 ## 常见误解
 

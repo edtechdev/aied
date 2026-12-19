@@ -1,7 +1,7 @@
 ---
 title: "本科教育"
 created: "2026-11-18T03:22:56-05:00"
-updated: "2026-12-09T17:00:00-05:00"
+updated: "2026-12-19T13:30:44-05:00"
 type: concept
 pedagogy: [scaffolding, self-regulated-learning, prior-knowledge]
 assessment: [formative-assessment, assessment, learning-gains]
@@ -10,12 +10,16 @@ level: [undergraduate, higher ed]
 confidence: medium
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: translation
+    date: "2026-12-19"
+    agent: hermes-agent
   - model: deepseek/deepseek-v4.1-flash-1017
     role: translation
     date: "2026-11-18"
     agent: hermes-agent
 translation_of: concepts/undergraduate-education
-source_updated: "2026-12-04T10:35:49-05:00"
+source_updated: "2026-12-16T03:20:22-05:00"
 translation_note: "本页是英文页面的机器翻译，尚未经母语者审校。"
 connected_concepts: [scaffolding, help-seeking, feedback-literacy, self-regulated-learning, desirable-difficulties, process-oriented-assessment, self-report-measures, ai-detection, learning-analytics, student-support-and-success, equity-in-ai-education, writing-education, stem-education]
 connected_articles: [guardrails-ai-teaching-assistants-programming-2026, genai-use-changing-institutional-policy-physics-2026, caeai-chatgpt-interdisciplinary-stem-nonstem-2026, patrick-ai-higher-order-thinking-systematic-review-2025, genai-reliance-human-agency-collaborative-learning-2026, genai-cognitive-offloading-learner-agency-review-2026, ai-enabled-course-development-first-year-adjustment-2026, thulin-chatbot-mental-health-students-2026, torres-peralta-perceived-learning-engagement-homework-2026, kumar-chatgpt-academic-assignments-2025, zaripova-genai-self-regulation-neuroai-competence-2026]
@@ -23,15 +27,17 @@ connected_articles: [guardrails-ai-teaching-assistants-programming-2026, genai-u
 
 *本页是英文页面的机器翻译，尚未经母语者审校。*
 
-> **综述：** 本科教育是 AI 遭遇最大班级与最标准化[[assessment|评估]]的场域：一、二年级的基础课程里，一位教师面对数百名学生，按共同的[[rubrics|评分量表]]授课。这一层级的试验按设计而非模型分野。以课程自身教学法构建的辅导系统胜过了课堂内的[[active-learning|主动学习]]；一个扎根于课程、却未做教学整合的课程助手则拉低了成绩与参与度。最强的证据关乎规模化的[[feedback|反馈]]、[[help-seeking|求助]]的[[scaffolding|支架]]、经核实的学习材料，以及能推动行政截止日期的外展联络；最弱的证据关乎"通用助手能提升学生在无辅助条件下所能做到的事"这一主张。
+> **本科教育** —— 高等教育中通向学士学位的阶段，通常以大班入门课程与持续性评估来教授。它关注 AI 辅导、反馈与学习支持如何能在保持学生在无辅助条件下所能做到的事情的同时大规模运作。
+
+> **综述：** 本科教育是 AI 遭遇最大班级与最标准化[[assessment|评估]]的场域：一、二年级的基础课程里，一位教师面对数百名学生，按共同的[[rubrics|评分量表]]授课。这一层级的试验按设计而非模型分野。以课程自身教学法构建的[[intelligent-tutoring|辅导系统]]胜过了课堂内的[[active-learning|主动学习]]；一个扎根于课程、却未做教学整合的课程助手则拉低了成绩与参与度。最强的证据关乎规模化的[[feedback|反馈]]、[[help-seeking|求助]]的[[scaffolding|支架]]、经核实的学习材料，以及能推动行政截止日期的外展联络；最弱的证据关乎"通用助手能提升学生在无辅助条件下所能做到的事"这一主张。
 
 ## 值得思考的问题
 
 - 如果辅导系统把作业分数提高了两分半，而考试分数没有变化，这门课究竟买到了什么？
 - 在一门七名学生中有六人从未打开[[conversational-ai|聊天机器人]]的课程里，成绩下降了。仅仅"可用"改变了什么？
 - 在一门 600 人的课程中，哪一种做法更站得住脚：检测 AI 代写的提交，还是改变提交物必须包含的内容？
-- 一门一年级课程能对学生在中小学养成的 AI 使用习惯做何假定？
-- 当设计单位是 900 人的一届学生而非单个学习者时，哪些[[personalized-learning|个性化]]主张仍然成立？
+- 一门一年级课程能对学生在[[secondary-education|中学]]养成的 AI 使用习惯做何假定？
+- 当设计单位是 900 人的一届学生而非单个[[learners|学习者]]时，哪些[[personalized-learning|个性化]]主张仍然成立？
 
 ## 引言
 
@@ -79,15 +85,15 @@ connected_articles: [guardrails-ai-teaching-assistants-programming-2026, genai-u
 
 这一层级的调查问学生收获了什么，而他们的回答与他们自述的行为之间关系松散。[[torres-peralta-perceived-learning-engagement-homework-2026|Torres-Peralta 等（2026）]]调查了墨西哥索诺拉州的 1,477 名受访者，其中包括 765 名大学生。他们的投入指数依赖三种自述行为——阅读、修改、添加自己的想法——而它与单一 0–10 的学习自评几乎不相关，合并相关系数为 0.052。大学生比高中生更多使用 ChatGPT，对自身学习的评价却只略高。作者把这一结果读作关于 [[assessment-validity|评估效度]] 的警告，而非对学习的裁决，因为没有测量任何结果变量。
 
-当预测变量同样是自报时，一个模型描述的是一种心态，而非一种机制。[[kumar-chatgpt-academic-assignments-2025|Kumar 等（2025）]]为卡纳塔克邦两所大学的 304 名学生建模了通往自评作业表现的路径。数字素养达到 β = 0.393，感知有用性 β = 0.259，而伦理意识不能预测表现（β = −0.006，p = .924）。表现、素养与伦理均为自评，因此最强的那条路径只说明：自评数字素养高的学生也把自己的作业评得更高。伦理一项的零结果仍是有用的发现：作者将其解读为伦理影响的是行为而非分数，并建议直接评估披露与引用。
+当预测变量同样是自报时，一个模型描述的是一种心态，而非一种机制。[[kumar-chatgpt-academic-assignments-2025|Kumar 等（2025）]]为卡纳塔克邦两所大学的 304 名学生建模了通往自评作业表现的路径。数字素养达到 β = 0.393，[[technology-acceptance-model|感知有用性]] β = 0.259，而[[ethics|伦理意识]]不能预测表现（β = −0.006，p = .924）。表现、素养与伦理均为自评，因此最强的那条路径只说明：自评数字素养高的学生也把自己的作业评得更高。伦理一项的零结果仍是有用的发现：作者将其解读为伦理影响的是行为而非分数，并建议直接评估披露与引用。
 
-层级比较让本科生这一侧显得参差，而非一致偏低。[[zaripova-genai-self-regulation-neuroai-competence-2026|Zaripova 等（2026）]]比较了乌兹别克斯坦一所技术大学的 381 名学生，在 302 人的平衡子样本上进行分析。本科生在伦理量表上的平均分为 3.527，研究生为 4.627，伦理与学术自主性的 d = 1.47。感知认知负荷未因层级而异（p = .296）。分布本身说明了设计要点：研究生在伦理与自我调节上的标准差约为本科生数值的三分之一，而本科生触及了量表下限。因此，一年级新生群体中既有能批判性评估输出的学生，也有几乎不具备这种倾向的学生。
+层级比较让本科生这一侧显得参差，而非一致偏低。[[zaripova-genai-self-regulation-neuroai-competence-2026|Zaripova 等（2026）]]比较了乌兹别克斯坦一所技术大学的 381 名学生，在 302 人的平衡子样本上进行分析。本科生在伦理量表上的平均分为 3.527，研究生为 4.627，伦理与学术自主性的 d = 1.47。感知[[cognitive-load-theory|认知负荷]]未因层级而异（p = .296）。分布本身说明了设计要点：研究生在伦理与[[self-regulated-learning|自我调节]]上的标准差约为本科生数值的三分之一，而本科生触及了量表下限。因此，一年级新生群体中既有能批判性评估输出的学生，也有几乎不具备这种倾向的学生。
 
 合起来看，这些调查显示了 [[self-report-measures|自报测量]] 能确立什么、不能确立什么。它们确立的是分布与自我概念——一个新生群体有多分散、学生如何评价自己——而不是学习。上文的表现证据正是区分两者的关键，从 57.5% 对 68.5% 的保持性测验，到撤除聊天机器人后消失的 0.54 SD 增益。因此，自报的增益与自报的预测变量需要以相反方向的同等审慎对待。由自评测得的增益可能是能力，也可能是信心；以同样方式测得的预测变量之所以与结果相关，可能只是因为同一件工具产生了二者。检验的标准是：某个设计是否改变了学生的行为——一份修订过的草稿、一个经核实的来源、一次披露的使用。
 
 ## 写作、反馈与诚信
 
-写作是 AI 使用最显眼、评估契约最薄弱的地方，因为一篇流畅的提交不会留下任何过程痕迹。
+[[writing-education|写作]]是 AI 使用最显眼、评估契约最薄弱的地方，因为一篇流畅的提交不会留下任何过程痕迹。
 
 - **[[ai-feedback-quality|AI 反馈]]在论文上与教师持平，在关系上失分。** 在 312 名一年级写作者中，AI 反馈使修订后论文质量提升 d = 0.60，教师反馈为 d = 0.59，在预设裕度内等效。[[motivation|内在动机]]为 4.90 对 5.16，d = 0.31 的差距由感知关联性中介（[[liu-ai-generated-teacher-feedback-writing-motivation-rct-2026|Liu and Shi (2026)]]）。
 
@@ -95,7 +101,7 @@ connected_articles: [guardrails-ai-teaching-assistants-programming-2026, genai-u
 
 - **检测输出可用作初筛，而非裁决。** Argus 对普渡大学 CS2 课程的六个开课班次评分：H 分数均值 2020 年为 1.1，2026 年为 11.9；经人工复核后，584 名学生中有 45.7% 被标记。被标记学生在监考考试中平均得分 61.9%，未被标记者为 73.5%，每名学生平均耗费 1.5 分钟的教职员复核时间（[[argus-academic-integrity-genai-2026|Racovan (2026)]]）。
 
-- **检测器误差使裁决不成立。** 七种检测器用于 91 篇非英语母语者撰写的 TOEFL 作文，平均假阳性率为 61.22%，97% 的作文至少被一种检测器标记（[[ragab-ai-integrity-verification-model-2026|Ragab (2026)]]）。由此得出的做法是在进阶节点进行有监督的能力评估，把负担转移到 [[academic-integrity|学术诚信]] 政策而非软件上。
+- **检测器误差使裁决不成立。** 七种[[ai-detection|检测器]]用于 91 篇非英语母语者撰写的 TOEFL 作文，平均假阳性率为 61.22%，97% 的作文至少被一种检测器标记（[[ragab-ai-integrity-verification-model-2026|Ragab (2026)]]）。由此得出的做法是在进阶节点进行有监督的能力评估，把负担转移到 [[academic-integrity|学术诚信]] 政策而非软件上。
 
 ## 第一年：过渡、学业指导与支持
 

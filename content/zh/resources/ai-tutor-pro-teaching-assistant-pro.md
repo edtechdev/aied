@@ -1,7 +1,7 @@
 ---
 title: "AI Tutor Pro 与 AI Teaching Assistant Pro"
 created: "2026-11-10T23:05:00-05:00"
-updated: "2026-11-10T23:40:54-05:00"
+updated: "2026-12-19T13:30:44-05:00"
 type: resource
 summary: "Contact North 的两款免费、无需注册的人工智能网页应用：AI Tutor Pro 供学生学习与练习，AI Teaching Assistant Pro 供教师生成题目、教学大纲、学习短片和幻灯片。"
 url: https://www.aitutorpro.ca/
@@ -20,6 +20,10 @@ source_updated: "2026-11-10T23:40:54-05:00"
 translation_note: "本页是英文页面的机器翻译，尚未经母语者审校。"
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: translation
+    date: "2026-12-19"
+    agent: hermes-agent
   - model: deepseek/deepseek-v4.1-flash-1017
     role: translation
     date: "2026-11-10"

@@ -1,7 +1,7 @@
 ---
 title: 技术与专业写作
 created: "2026-12-12T12:25:00-05:00"
-updated: "2026-12-12T12:25:00-05:00"
+updated: "2026-12-19T13:30:44-05:00"
 type: concept
 foundations: [ai-literacy]
 pedagogy: [scaffolding]
@@ -13,10 +13,14 @@ connected_concepts: [writing-education, engineering-education, assessment, feedb
 connected_articles: [student-chatgpt-engineering-report-2024, uses-misuses-ai-writing-engineering-reports-2024, chatgpt-technical-writing-chemeng-lab-2025, student-adoption-genai-technical-communication-2025, adoption-genai-engineering-education-2025, ai-resilient-communication-udl-2026, genai-writing-framework-technical-comm-2025, dialogic-science-communication-llm-2026, chatgpt-software-documentation-audience-2025]
 confidence: high
 contributors: [editor]
-source_updated: "2026-12-12T04:07:28-05:00"
+source_updated: "2026-12-15T17:05:00-05:00"
 translation_of: "concepts/technical-and-professional-writing"
 translation_note: "本页是英文页面的机器翻译，尚未经母语者审校。"
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: translation
+    date: "2026-12-19"
+    agent: hermes-agent
   - model: deepseek/deepseek-v4.1-flash-1017
     role: translation
     date: "2026-12-12"
@@ -76,13 +80,13 @@ Cavanaugh 的结果补充了另一半：可委托性是成功标准的属性，�
 ## 实践启示
 
 - **实验课教师。** 在报告量规中把参考文献、不确定性与数据解释的权重置于格式之上。这些是 AI 填不了的章节，而提高它们的权重，正是恢复成绩作为证据的办法。
-- **课程协调人。** 如在 Cavanaugh 的课程中那样，要求在接触 AI 之前先写人工草稿，并收集比较。反思正是学生显示自己能否分辨哪些决定属于他们的地方。
+- **课程协调人。** 如在 Cavanaugh 的课程中那样，要求在接触 AI 之前先写人工草稿，并收集比较。[[reflection|反思]]正是学生显示自己能否分辨哪些决定属于他们的地方。
 - **项目负责人。** 审计你的课程把哪些文类送往业界。备忘录、说明与规格书是雇主真正会读的，也是 AI 草稿最不够用的。
 - **写作中心与 [[feedback|反馈]] 人员。** 在草稿之前先要提示。在 Das 的班级中，提示的具体程度比模型选择更能区分强使用者与弱使用者。
 
 ## 证据薄弱之处
 
-这里没有任何研究对报告质量做过盲评，也没有任何研究追踪学生进入职业实践。采用调查测量的是学生说自己做什么，而不是他们的文档显示什么。本应承载修辞一侧的专业沟通文献 —— 受众理论、技术编辑、说明设计 —— 在该领域的期刊中被引用，但尚未被本知识库纳入。
+这里没有任何研究对报告质量做过盲评，也没有任何研究追踪学生进入职业实践。[[self-report-measures|采用调查]]测量的是学生说自己做什么，而不是他们的文档显示什么。本应承载修辞一侧的专业沟通文献 —— 受众理论、技术编辑、说明设计 —— 在该领域的期刊中被引用，但尚未被本知识库纳入。
 
 ## 常见误解
 

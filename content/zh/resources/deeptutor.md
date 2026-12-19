@@ -1,7 +1,7 @@
 ---
 title: "DeepTutor"
 created: "2026-09-20T17:30:00-04:00"
-updated: "2026-10-09T19:11:12-04:00"
+updated: "2026-12-19T13:30:44-05:00"
 type: resource
 summary: "DeepTutor 智能体辅导框架的开源版本：一个工作空间同时承载辅导、题目生成、掌握度练习、研究与可视化，学习者记忆可见可编辑。"
 url: https://github.com/HKUDS/DeepTutor
@@ -24,6 +24,10 @@ source_updated: "2026-09-20T17:30:00-04:00"
 translation_note: "本页是英文页面的机器翻译，尚未经母语者审校。"
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: translation
+    date: "2026-12-19"
+    agent: hermes-agent
   - model: stepfun/step-5-preview:free
     role: translation
     date: "2026-10-09"

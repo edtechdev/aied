@@ -2,12 +2,16 @@
 connected_resources: [vibes-diy]
 title: 建構主義
 created: "2026-12-09T04:35:19-05:00"
-updated: "2026-12-09T04:35:19-05:00"
+updated: "2026-12-19T13:30:44-05:00"
 translation_of: "concepts/constructivist"
-source_updated: "2026-12-04T10:35:49-05:00"
+source_updated: "2026-12-15T17:05:00-05:00"
 translation_note: "此頁面為英文頁面的機器翻譯，尚未經母語者審閱。"
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: translation
+    date: "2026-12-19"
+    agent: hermes-agent
   - model: deepseek/deepseek-v4.1-flash-1017
     role: translation
     date: "2026-12-09"
@@ -22,7 +26,7 @@ connected_articles: [lee-learner-question-types-ai-education-2026, mishra-contro
 ---
 *此頁面為英文頁面的機器翻譯，尚未經母語者審閱。*
 
-> **建構主義** —— 一種[[learning-theories|學習理論]]，主張知識是由學習者透過經驗、反思與互動主動建構而成，而不是被動地從教師或系統接收。在[[ai-education|教育中的 AI]] 中，建構主義支撐著一項設計承諾：AI 工具應支持學習者自己的知識建構——[[prompt-engineering|提示]]、提問與[[scaffolding|鷹架]]——而不是替他們完成[[cognitive-offloading|認知工作]]。（[[ai-vocational-education-training-review|Deutscher et al., 2026]]）（[[genai-mindtool-generative-learning|Dabbagh et al. (2026)]]）
+> **建構主義** —— 一種[[learning-theories|學習理論]]，主張知識是由[[learners|學習者]]透過經驗、[[reflection|反思]]與互動主動建構而成，而不是被動地從教師或系統接收。在[[ai-education|教育中的 AI]] 中，建構主義支撐著一項設計承諾：AI 工具應支持學習者自己的知識建構——[[prompt-engineering|提示]]、提問與[[scaffolding|鷹架]]——而不是替他們完成[[cognitive-offloading|認知工作]]。（[[ai-vocational-education-training-review|Deutscher et al., 2026]]）（[[genai-mindtool-generative-learning|Dabbagh et al. (2026)]]）
 
 ## 值得思考的問題
 
@@ -56,7 +60,7 @@ connected_articles: [lee-learner-question-types-ai-education-2026, mishra-contro
 - **通往現代[[edtech-platform|教育科技]] 的譜系。** Logo 對創造性、動手建構的重視，支撐了[[game-based-learning|遊戲式學習]]、[[project-based-learning|專題式學習]]、[[educational-robotics|機器人]]（LEGO Mindstorms、[[cs-education|Scratch]]、可程式化積木），以及更廣泛的自造者運動。
 - **建造主義在 AI 中的遺產。** 建造主義意味著 AI 工具應作為**用來建構的材料**——由學習者主導的思考工具與創造性共同建構者——而不是提供答案的教師。這正是生成式 AI 的[[genai-mindtool-generative-learning|心智工具]] 框架的直接源頭，也是那些在學習過程中保住[[agency|學習者能動性]] 的設計承諾的直接源頭。（[[educational-robotics-pathways-2026|McLaughlin et al., 2026]]）
 
-- **生成式 AI 時代的建造主義：學的是寫模型，不是寫程式碼。** 會產生程式碼的 AI 問世，反而讓建造主義作為一種設計回應被*重新活化*，而不是被削弱。Gousopoulos 的**以生成式 AI 從程式碼走向學習（Code-to-Learn with Generative AI, CtL-GenAI）** 框架，為以 AI 打造軟體的高中階段學生，整合了建造主義、認知負荷理論、[[self-regulated-learning|自我調節學習]]、[[icap-framework|ICAP]] 投入模型、[[productive-failure|有生產力的失敗]] 與[[sociocultural-learning|社會文化]] 鷹架。它的組織性命題——**「AI 寫程式碼，但學生寫模型」**——重新界定了建構的標的：當生成式 AI 承擔了寫程式碼的語法工作，學習者的建構就轉向打造並除錯程式碼所表達的*概念模型*。CtL-GenAI 把模型作者身分界定為一個具有四個面向與有序層級、並帶有可觀察指標的構念，並形式化一套部分計分、可否證的測量模型，以檢驗這樣的學習是否真的發生。（[[code-to-learn-genai-artifact-construction-2026|Gousopoulos, 2026]]）（[[ai-writes-code-student-writes-model-2026|Gousopoulos, 2026]]）這是建造主義經典的「做出可分享之物並加以除錯」的更新版：學生做出並反思的成品，是一個被化為可見的心智模型，而不只是原始碼——它並把這套理論扣上一套明確的測量方案，使這項主張得以在實證上被檢驗。
+- **生成式 AI 時代的建造主義：學的是寫模型，不是寫程式碼。** 會產生程式碼的 AI 問世，反而讓建造主義作為一種設計回應被*重新活化*，而不是被削弱。Gousopoulos 的**以生成式 AI 從程式碼走向學習（Code-to-Learn with Generative AI, CtL-GenAI）** 框架，為以 AI 打造軟體的[[secondary-education|高中階段]]學生，整合了建造主義、[[cognitive-load-theory|認知負荷理論]]、[[self-regulated-learning|自我調節學習]]、[[icap-framework|ICAP]] 投入模型、[[productive-failure|有生產力的失敗]] 與[[sociocultural-learning|社會文化]] 鷹架。它的組織性命題——**「AI 寫程式碼，但學生寫模型」**——重新界定了建構的標的：當生成式 AI 承擔了寫程式碼的語法工作，學習者的建構就轉向打造並除錯程式碼所表達的*概念模型*。CtL-GenAI 把模型作者身分界定為一個具有四個面向與有序層級、並帶有可觀察指標的構念。它形式化一套部分計分、可否證的測量模型，以檢驗這樣的學習是否真的發生。（[[code-to-learn-genai-artifact-construction-2026|Gousopoulos, 2026]]）（[[ai-writes-code-student-writes-model-2026|Gousopoulos, 2026]]）這是建造主義經典的「做出可分享之物並加以除錯」的更新版：學生做出並反思的成品，是一個被化為可見的心智模型，而不只是原始碼。它把這套理論扣上一套明確的測量方案，使這項主張得以在實證上被檢驗。
 
 因此，建造主義既是學習理論，也是一種批判：它堅持教育的目的不是複製既有的知識結構，而是讓學習者有能力建構並轉化它們——這個立場對於「教育中的 AI 是強化還是挑戰既有的階層」有明確的意涵。
 
@@ -102,14 +106,14 @@ connected_articles: [lee-learner-question-types-ai-education-2026, mishra-contro
 
 ## 建構主義與「關於 AI 的教育」
 
-建構主義也形塑 AI 素養本身該怎麼教。如果知識是被建構的，那麼 AI 素養就不是靠講述模型而習得，而是靠主動使用 AI、批判 AI、與 AI 一起動手建構——生成成品、詰問產出，並反思整個互動。（[[hingle-collaborative-ai-literacy-2025|Hingle et al., 2025]]）這把[[ai-literacy|AI 素養]] 定位為一種主動、參與式的能力，而不是一套被動的知識，也把建構主義連結到[[critical-thinking|批判性思考]]，以及學習者與 AI 相遇時的[[agency|能動性]]。
+建構主義也形塑 AI 素養本身該怎麼教。如果知識是被建構的，那麼 AI 素養就不是靠講述模型而習得，而是靠主動使用 AI、批判 AI、與 AI 一起動手建構——生成成品、詰問產出，並反思整個互動。（[[hingle-collaborative-ai-literacy-2025|Hingle et al., 2025]]）這把[[ai-literacy|AI 素養]] 定位為一種主動、參與式的能力，而不是一套被動的知識。它把建構主義連結到[[critical-thinking|批判性思考]]，以及學習者與 AI 相遇時的[[agency|能動性]]。
 
-## 對設計與研究的意涵
+## 實務意涵
 
 1. **保住建構活動。** AI 應該鷹架學習者自己的思考——提示、提問、支持——而不是代替它。設計者應自問：這項工具增加了學習者的建構心力，還是取代了它。（[[generative-refusal-ai-tools-for-thought|Kang, 2026]]）
 2. **用[[icap-framework|ICAP]] 的透鏡。** ICAP 把投入分為建構式、互動式、主動式與被動式——用它來評估 AI 互動是否真的引出建構式與互動式模式，而不是被動消費。在學習目標需要時，設計者應偏好較深（建構式與互動式）的模式。（[[hingle-collaborative-ai-literacy-2025|Hingle et al., 2025]]）
 3. **讓理論與實作對齊。** 研究者應超越「AI 有沒有用」，追問它*如何*體現一套學習理論，並檢查是否存在「名為建構主義、實為行為主義」的落差。（[[ai-vocational-education-training-review|Deutscher et al., 2026]]）
-4. **研究學習者能動性與遷移。** 建構主義的承諾意味著，評估不該只看眼前的測驗增益，還要看學習者能否遷移並獨立運用他們所建構的理解。（[[research-methods-aied|研究方法]]）
+4. **研究學習者能動性與[[transfer-of-learning|遷移]]。** 建構主義的承諾意味著，評估不該只看眼前的測驗增益，還要看學習者能否遷移並獨立運用他們所建構的理解。（[[research-methods-aied|研究方法]]）
 
 ## 常見誤解
 

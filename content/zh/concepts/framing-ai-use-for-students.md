@@ -1,7 +1,7 @@
 ---
 title: 面向学生的 AI 使用框架
 created: "2026-08-19T08:05:00-04:00"
-updated: "2026-12-09T17:00:00-05:00"
+updated: "2026-12-19T13:30:44-05:00"
 type: concept
 foundations: [ai-literacy]
 pedagogy: [collaborative-learning, motivation]
@@ -12,9 +12,13 @@ confidence: high
 institutions: [educational-policy-ai, governance]
 assessment: [academic-integrity]
 translation_of: concepts/framing-ai-use-for-students
-source_updated: "2026-12-04T10:35:49-05:00"
+source_updated: "2026-12-15T07:57:47-05:00"
 translation_note: "本页是英文页面的机器翻译，尚未经母语者审校。"
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: translation
+    date: "2026-12-19"
+    agent: hermes-agent
   - model: meituan/longcat-2.5:free
     role: translation
     date: "2026-11-23"
@@ -35,7 +39,7 @@ connected_podcasts: [say-why-framing-ai-use]
 
 *本页是英文页面的机器翻译，尚未经母语者审校。*
 
-> **面向学生的 AI 使用框架（framing AI use for students）** —— 塑造学习者如何理解 AI 工具与政策的价值、目的与边界的说服性与沟通性技艺，使他们采纳有成效的、[[ethics|合乎伦理的]]使用，而非拒绝、回避或钻空子。它是 [[reducing-ai-misuse|减少 AI 滥用]] 的教育性干预所依赖的"认同"杠杆：结构性 [[guardrails|护栏]]改变环境，但 [[scaffolding|脚手架]]、素养培训与 AI 使用政策只有在学生真正被其意义说服时才起作用。
+> **面向学生的 AI 使用框架（framing AI use for students）** —— 塑造[[learners|学习者]]如何理解 AI 工具与政策的价值、目的与边界的说服性与沟通性技艺，使他们采纳有成效的、[[ethics|合乎伦理的]]使用，而非拒绝、回避或钻空子。它是 [[reducing-ai-misuse|减少 AI 滥用]] 的教育性干预所依赖的"认同"杠杆：结构性 [[guardrails|护栏]]改变环境，但 [[scaffolding|脚手架]]、素养培训与 AI 使用政策只有在学生真正被其意义说服时才起作用。
 
 ## 值得思考的问题
 
@@ -51,9 +55,9 @@ connected_podcasts: [say-why-framing-ai-use]
 
 ## 为何框架重要
 
-框架之所以重要，是因为**政策与规则本身并不能可靠地改变行为**。对 [[regulation|监管]]认知的[[research-methods-aied|研究]]发现，学生对机构 GenAI 规则的认识与其实际行为仅有弱至中度的关联（[[student-regulatory-awareness-genai|Bischof (2026)]]）。知道规则是必要的，但不充分；信息必须*说服*，而不仅是告知。
+框架之所以重要，是因为**政策与规则本身并不能可靠地改变行为**。对 [[regulation|监管]]认知的[[research-methods-aied|研究]]发现，学生对[[governance|机构]] GenAI 规则的认识与其实际行为仅有弱至中度的关联（[[student-regulatory-awareness-genai|Bischof (2026)]]）。知道规则是必要的，但不充分；信息必须*说服*，而不仅是告知。
 
-差异化的框架可以源于单一政策内部，而不仅存在于各个场所之间：一项对 36 所大学政策的[[affective-computing|情感分析]]发现，教学声明被正面框定，而 GenAI 与伦理声明被负面框定，于是学生在同一份文件中同时遇到鼓励与约束（[[sun-governing-genai-policy-cross-national-2026|Sun 等人（2026）]]）。
+差异化的框架可以源于单一政策内部，而不仅存在于各个场所之间：一项对 36 所[[higher-ed|大学]]政策的[[affective-computing|情感分析]]发现，教学声明被正面框定，而 GenAI 与伦理声明被负面框定，于是学生在同一份文件中同时遇到鼓励与约束（[[sun-governing-genai-policy-cross-national-2026|Sun 等人（2026）]]）。
 
 框架也塑造学生把 AI 体验为**要回避或规避的威胁**还是**可刻意使用的资源**。当机构以恐惧与谴责回应 AI——一条研究工作线称之为反复出现的"道德恐慌"——他们把学生推入隐藏或合理化其使用，而非学会用好它。([[moral-panic-genai-classroom|Krebsbach and Cross, 2026]]) 把焦虑与谴责重新框定为结构化的机会，改变了学生与 AI 之间 [[student-engagement|参与]]的整个动态。
 
@@ -81,7 +85,7 @@ connected_podcasts: [say-why-framing-ai-use]
 
 小型、设计良好的信息可以改变行为。一则关于 ChatGPT 易错性的**接种信息（inoculation message）**提高了学生核验 AI 提供信息的意图及其实际核验行为。([[chatgpt-inoculation-training-verification-2026|Vu, 2026]]) 同样，仅仅警告学生 AI 的易错性，就提高了 [[help-seeking|求助行为]]在 [[intelligent-tutoring|智能导师系统]]中的出现——一种*校准的谨慎*框架，而非一概的怀疑。([[ai-fallibility-warning-help-seeking|Nagashima, 2026]]) 这些指向一个一般原则：诚实地框定工具的局限，学生便会相应地校准行为，而非要么过度信任要么拒绝。
 
-一句两句话的提醒，就足以改变学生问什么，而且这种改变比课程更持久。在一项为期一学期、涉及 1,024 名一年级编程学生的随机试验中，仅仅读到"生成式 AI 应当充当导师而非答案来源"这一说明——没有练习、反馈或强化环节——就使以学习为导向的提示在即时测量中提高了 8 个百分点，并在六周后的期末考试中也提高了 6 个百分点。增益恰好落在该信息点名的那些成分上：护栏上升了 21.7 个百分点，辅导协议上升了 22.3 个百分点，而其余四个成分几乎没有变化（[[xiao-brief-instruction-prompting-skills-2026|Xiao 等，2026]]）。
+一句两句话的提醒，就足以改变学生问什么，而且这种改变比课程更持久。在一项为期一学期、涉及 1,024 名一年级[[cs-education|编程]]学生的[[rct|随机试验]]中，仅仅读到"生成式 AI 应当充当导师而非答案来源"这一说明——没有练习、反馈或强化环节——就使以学习为导向的提示在即时测量中提高了 8 个百分点，并在六周后的[[summative-assessment|期末考试]]中也提高了 6 个百分点。增益恰好落在该信息点名的那些成分上：护栏上升了 21.7 个百分点，辅导协议上升了 22.3 个百分点，而其余四个成分几乎没有变化（[[xiao-brief-instruction-prompting-skills-2026|Xiao 等，2026]]）。
 
 这项研究也为该主张划定了边界。显式教授那六个成分带来了 39 到 51 个百分点的增益，而四种条件在期末考试成绩上并无差异，因此一条框架信息只是学生如何向工具提问的持久下限，而不是通往成绩提升的途径。它改变的是默认的理解方式——把工具当作答案来源还是当作导师——这也是该信息的最小版本依然有效的原因。
 
@@ -99,12 +103,12 @@ connected_podcasts: [say-why-framing-ai-use]
 
 这种框定也会在事后为学历定价：在对约 1,750 名美国招聘人员的研究中，把学生的 AI 使用描述为"替代"而非"辅助"，会降低面试机会与薪资谈判意愿，对高 GPA 申请者影响最大（[[boyd-swan-employer-responses-genai-2026|Boyd-Swan 与 Reynolds，2026]]）。
 
-## 实践指引
+## 实践启示
 
 - **把 AI 定位为生产性资源**，显式地教授*何时*与*如何*使用它，而非禁止或无视——整合式框架胜过谴责与放任两者。
 - **从每个"场所"反复传达期望** —— 教学大纲、作业提示、[[feedback|反馈]]与同伴规范应讲述一致的故事，使学生不去发明自己的合理化。
 - **把焦虑导入评价。** 把对准确性的不确定性框定为核验与修订的理由，而非回避或作弊的理由。
-- **使用诚实的、有针对性的信息**（如接种信息与易错性警告），建立校准的谨慎，而非一概的信任或不信任。
+- **使用诚实的、有针对性的信息**（如接种信息与易错性警告），建立校准的谨慎，而非一概的[[trust|信任]]或不信任。
 - **把工具按学习阶段排序。** 那份 30 位专家共识报告的核心实践主张是一个顺序：先不用 GenAI 获取想法，再用它强化与巩固已学内容，然后在新情境中应用这些想法时优先自己的思考（[[genai-support-threaten-learning-k20-expert-consensus-2026|Kendeou、Greene 与 Nixon 等，2026]]）。它对学生的建议更直白：短期表现增益会绕过长期成功所需的学习。
 - **推销目的。** 把 AI 使用与持久学习和学习者 [[agency|能动性]]联系起来，并把信息与把意图转化为采用的支持配对。
 - **把顺序本身当作框架。** 把授权放在一份 16 步指南的第 1 步，就把 AI 使用框定为学生在开始之前先请求许可的事，而不是在提交时才做出的[[ai-use-disclosure|披露]]；而在同一份六节文档中把每一项机会与它的风险配对，使任何一份清单都不至于变成信息本身。这个顺序是从学习者的困惑中修订出来的，而非一次写就：报告"不确定需要核查多少产出"的一分钟小论文催生了核查与伦理考量这两步，而 22 位会议参会者希望有可以在任务中途快速查阅的东西，催生了一张浓缩第 1–8 步与第 9–16 步的信息图（[[khan-student-guide-responsible-genai-2026|Khan 等，2026]]）。

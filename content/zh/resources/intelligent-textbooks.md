@@ -1,7 +1,7 @@
 ---
 title: "构建智能教科书"
 created: "2026-10-10T11:10:00-04:00"
-updated: "2026-10-10T12:03:06-04:00"
+updated: "2026-12-19T13:30:44-05:00"
 type: resource
 summary: "Dan McCreary 的开源指南，讲解如何构建智能教科书——具备搜索、导航、术语表、测验、概念图和嵌入式仿真的在线教科书——使用 MkDocs Material 和生成式 AI，并配有一个由 AI 生成的交互式 MicroSims 库。"
 url: https://dmccreary.github.io/intelligent-textbooks/
@@ -25,6 +25,10 @@ source_updated: "2026-10-10T11:10:00-04:00"
 translation_note: "本页是英文页面的机器翻译，尚未经母语者审校。"
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: translation
+    date: "2026-12-19"
+    agent: hermes-agent
   - model: stepfun/step-5-preview:free
     role: translation
     date: "2026-10-10"

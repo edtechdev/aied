@@ -1,12 +1,16 @@
 ---
 title: 教育中的說故事
 created: "2026-12-09T03:55:14-05:00"
-updated: "2026-12-09T03:55:14-05:00"
+updated: "2026-12-19T13:30:44-05:00"
 translation_of: "concepts/storytelling-in-education"
-source_updated: "2026-11-30T07:23:40-05:00"
+source_updated: "2026-12-15T07:57:47-05:00"
 translation_note: "此頁面為英文頁面的機器翻譯，尚未經母語者審閱。"
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: translation
+    date: "2026-12-19"
+    agent: hermes-agent
   - model: deepseek/deepseek-v4.1-flash-1017
     role: translation
     date: "2026-12-09"
@@ -22,7 +26,7 @@ connected_articles: [motibo-digital-storytelling-robots-motivation-2026, robobud
 ---
 *此頁面為英文頁面的機器翻譯，尚未經母語者審閱。*
 
-> **教育中的說故事** —— 以敘事作為[[pedagogy|教學]]工具，用以吸引學習者、傳達意義，並支持知識建構、創造力與情感連結。說故事是學習者理解世界的一種自然且具動機性的方式，而且日益與科技結合——包括 AI 與[[educational-robotics|社交機器人]]——以創造互動、適性的敘事經驗。數位與機器人中介的說故事能增添互動性、[[personalized-learning|個人化]]與具身性，這是傳統（紙本或投影片）說故事所欠缺的。
+> **教育中的說故事** —— 以敘事作為[[pedagogy|教學]]工具，用以吸引[[learners|學習者]]、傳達意義，並支持知識建構、創造力與情感連結。說故事是學習者理解世界的一種自然且具動機性的方式，而且日益與科技結合——包括 AI 與[[educational-robotics|社交機器人]]——以創造互動、適性的敘事經驗。數位與機器人中介的說故事能增添互動性、[[personalized-learning|個人化]]與具身性，這是傳統（紙本或投影片）說故事所欠缺的。
 
 ## 值得思考的問題
 
@@ -38,7 +42,7 @@ connected_articles: [motibo-digital-storytelling-robots-motivation-2026, robobud
 
 ## 說故事在研究中的樣貌
 
-- **機器人中介的說故事：** [[motibo-digital-storytelling-robots-motivation-2026|MotiBo]] 使用類人的互動式數位說故事機器人，發現行為與認知投入相較紙本與 PowerPoint 方法有顯著提升；[[robobuddy-llm-social-robots-classroom-2025|RoboBuddy]] 讓教師從[[curriculum-design|課程]]內容建立 LLM 驅動的情境式說故事活動。
+- **機器人中介的說故事：** [[motibo-digital-storytelling-robots-motivation-2026|MotiBo]] 使用類人的互動式數位說故事機器人，發現行為與認知投入相較紙本與 PowerPoint 方法有顯著提升；[[robobuddy-llm-social-robots-classroom-2025|RoboBuddy]] 讓[[teacher-role|教師]]從[[curriculum-design|課程]]內容建立 LLM 驅動的情境式說故事活動。
 - **投入的增益有大小，而動機沒有跟上。** MotiBo 在行為與認知投入上分別領先紙本與 PowerPoint 27.06% 與 30.00%（兩者 p < .05），而內在動機上升 20.21%，卻未達顯著（p = .07）。投入移動了，動機沒有跨過門檻，而為期五天的準實驗並未測量學習成果（[[motibo-digital-storytelling-robots-motivation-2026|Fung & Lui，2026]]）。
 - **共創敘事的人機互動（HRI）：** [[icub-humanoid-storytelling-llm-hri-2025|iCub 敘事研究]]探索人類與機器人共創故事，整合生成模型以產生切合情境的互動。
 - **敘事與創造力：** 說故事支持[[creativity|創造力]]與[[language-learning|語言]]發展，並用於提升[[k-12]]場域中的動機與投入。
@@ -49,6 +53,15 @@ connected_articles: [motibo-digital-storytelling-robots-motivation-2026, robobud
 - **故事是評價的框架，而不只是輸出的終點。** 在土耳其一所幼兒園，22 位兒童與一位親自撰寫所有圖像提示的教師一起製作繪本。他們對生成圖像的判斷關乎故事契合度——四個候選中全班會留下哪一個、「像飛行員」這樣多出來的物件是否屬於其中、某張圖很醜是否是因為要求的花不見了——並與「戴眼鏡的蝴蝶不可能存在」這類合理性判斷並置（[[konca-preschool-genai-storytelling-ai-literacy-2026|Konca & Yigit-Gencten，2026]]）。說故事給了全班一個理由，去逐一檢視輸出的各個特徵，而這正是讓她們的推理得以顯現的原因。
 
 說故事連結到[[student-engagement|學生投入]]、[[motivation|動機]]、[[creativity|創造力]]、[[educational-robotics|教育機器人]]、[[language-learning|語言學習]]、[[social-emotional-learning|社會情緒學習]]與[[educational-robotics|教育機器人]]。
+
+## 實務意涵
+
+- 講師可以讓建議工具提供細節，而把順序與強調的選擇留給學生，因為句子層次的作者身分在共創中存活，但敘事結構沒有。
+- 教學設計者可以檢查生成故事的結構與連貫性，而不是其打磨程度或長度，生成小說在此得分最弱。
+- 課程設計者可以把故事本身當成測驗，要求學習者判斷某個圖像或情節轉折是否適合敘事，這給他們仔細檢查產出的理由。
+- 教師發展者可以先向教師展示口述、繪畫與聽寫這些保留作者身分的途徑，再為寫作困難的學生預設使用生成文本。
+- 行政人員可以在購買說故事機器人前，要求超越投入的學習測量，因為目前報告的投入增益並沒有搭配這樣的測量。
+- 研究者可以在投入之外報告敘事性與理解，並把不顯著的動機結果視為發現的一部分。
 
 ## 常見誤解
 

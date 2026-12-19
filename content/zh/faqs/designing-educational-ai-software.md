@@ -1,7 +1,7 @@
 ---
 title: "设计有效的教育人工智能软件有哪些最佳实践与技巧？"
 created: "2026-09-22T19:51:12-04:00"
-updated: "2026-11-29T04:35:00-05:00"
+updated: "2026-12-19T13:30:44-05:00"
 type: faq
 weight: 64
 audience: [educational technology developers, software developers, instructional designers]
@@ -15,6 +15,10 @@ translation_of: faqs/designing-educational-ai-software
 translation_note: "本页是英文页面的机器翻译，尚未经母语者审校。"
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: translation
+    date: "2026-12-19"
+    agent: hermes-agent
   - model: deepseek/deepseek-v4.1-flash-1017
     role: translation
     date: "2026-10-29"

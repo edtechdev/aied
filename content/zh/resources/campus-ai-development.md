@@ -1,7 +1,7 @@
 ---
 title: "Campus AI Development"
 created: "2026-10-24T13:40:00-04:00"
-updated: "2026-10-24T13:40:00-04:00"
+updated: "2026-12-19T13:30:44-05:00"
 type: resource
 summary: "一本面向高校的免费实地指南：如何决定用 AI 构建软件——从氛围编程到受治理的多智能体开发，并为每种路径配套评审路线、数据上限与控制措施。"
 url: https://campusaidev.com/home.dc
@@ -22,6 +22,10 @@ source_updated: "2026-10-24T05:15:17-04:00"
 translation_note: "本页是英文页面的机器翻译，尚未经母语者审校。"
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: translation
+    date: "2026-12-19"
+    agent: hermes-agent
   - model: meituan/longcat-2.5-preview:free
     role: translation
     date: "2026-10-24"

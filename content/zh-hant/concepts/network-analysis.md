@@ -1,12 +1,16 @@
 ---
 title: 網路分析
 created: "2026-12-09T04:04:59-05:00"
-updated: "2026-12-09T04:04:59-05:00"
+updated: "2026-12-19T13:30:44-05:00"
 translation_of: "concepts/network-analysis"
-source_updated: "2026-11-23T11:40:00-05:00"
+source_updated: "2026-12-15T07:57:47-05:00"
 translation_note: "此頁面為英文頁面的機器翻譯，尚未經母語者審閱。"
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: translation
+    date: "2026-12-19"
+    agent: hermes-agent
   - model: deepseek/deepseek-v4.1-flash-1017
     role: translation
     date: "2026-12-09"
@@ -20,7 +24,7 @@ connected_articles: [caeai-response-length-ai-ethics-education-2026, penny-trans
 ---
 *此頁面為英文頁面的機器翻譯，尚未經母語者審閱。*
 
-> **網路分析** —— 一類[[research-methods-aied|研究方法]]，把實體（人、概念、行動或代碼）建模為**節點**，並以代表關係或轉移的**邊**加以連接，再分析所得網路的結構與動態，以揭示頻次計數或成對比較所看不見的模式。在教育中的 AI 研究裡，網路分析用來描繪學習者與 AI 工具之間的互動模式、建模知識或論述元素如何共現，並追蹤行為的時間序列。它包含幾種彼此不同的變體——**認識論網路分析**（ENA，建模代碼／構念的共現）、**社會網路分析**（SNA，建模人與人之間的關係），以及**轉移網路分析**（TNA，建模狀態的時間序列）——每一種都以不同方式操作化「學習即連結」。（[[tracing-genai-literacy-interaction-patterns|Chen 等人（2026）]]）（[[penny-transition-network-analysis-efl-writing-2026|Woollaston 等人，2026]]）（[[misiejuk-cognitive-offloading-prompting-2026|Misiejuk 等人，2026]]）
+> **網路分析** —— 一類[[research-methods-aied|研究方法]]，把實體（人、概念、行動或代碼）建模為**節點**，並以代表關係或轉移的**邊**加以連接，再分析所得網路的結構與動態，以揭示頻次計數或成對比較所看不見的模式。在教育中的 AI 研究裡，網路分析用來描繪[[learners|學習者]]與 AI 工具之間的互動模式、建模知識或論述元素如何共現，並追蹤行為的時間序列。它包含幾種彼此不同的變體——**認識論網路分析**（ENA，建模代碼／構念的共現）、**社會網路分析**（SNA，建模人與人之間的關係），以及**轉移網路分析**（TNA，建模狀態的時間序列）——每一種都以不同方式操作化「學習即連結」。（[[tracing-genai-literacy-interaction-patterns|Chen 等人（2026）]]）（[[penny-transition-network-analysis-efl-writing-2026|Woollaston 等人，2026]]）（[[misiejuk-cognitive-offloading-prompting-2026|Misiejuk 等人，2026]]）
 
 ## 值得思考的問題
 
@@ -66,7 +70,7 @@ connected_articles: [caeai-response-length-ai-ethics-education-2026, penny-trans
 - **揭露聚合所隱藏之物的網路。** [[genai-social-annotation-epistemic-network-analysis-2026|Pan 等人（2026）]] 發現，以生成式 AI 標註的班級成績與投入都高於對照班，接著依中位表現切開實驗班，顯示增益並未共享：高成就組在其標註中發起 60.7% 的回饋請求，低成就組為 34.0%，後者停留在自我指涉的迴圈中（群體分離在 ENA X 軸顯著，U = 25.00, p = 0.01）。設計教訓是：一個群體層級的效果可以概括兩種不同的互動結構——而這兩組是原封不動的班級，因此該比較指認了模式，卻未將其歸因於因果。
 - **共詞與共作者叢集記錄的是出版實務，不只是智識親近性。** [[bulut-technology-supported-formative-assessment-2026|Bulut（2026）]] 警告，書目計量的中心性與叢集反映哪些場次、語言與區域被索引，因此一個領域的地圖並不是對它的中立測量。
 
-## 對教育中的 AI 研究的意涵
+## 實務意涵
 
 1. **偏好過程方法，而非只看成品的指標。** 要評估 AI 工具是否支持學習，應以序列／網路方法建模學習者實際如何投入（採納、對話、修訂），而不是只依賴最終分數。
 2. **用 ENA 比較認知結構。** 當問題是不同學習者或模式（人類 vs. AI）如何組織其推理時，ENA 提供共現網路的直接、視覺化比較——這項技術很適合[[student-modeling|學生建模]]，用以呈現學習者如何連結概念。
@@ -76,7 +80,7 @@ connected_articles: [caeai-response-length-ai-ethics-education-2026, penny-trans
 
 ## 模擬協作對話的 ENA 驗證
 
-- **以 ENA 驗證模擬對話。** Fang（2026）應用認識論網路分析，評估微調後的 LLM 代理人是否重現真實協作[[problem-solving|問題解決]]對話的結構。他把模擬的鄰接向量與實證網路相比，報告 ENA 距離為 0.17——落在虛無分布的 95 百分位閾值之內，置換檢定 p 值為 0.65——顯示 ENA 作為[[quantitative-research|量化]]檢核的能耐，可用來檢驗論述之生成式[[simulation|模擬]]的保真度，並與 ENA／SNA／TNA 在教育研究中的其他應用並列。
+- **以 ENA 驗證模擬對話。** Fang（2026）應用認識論網路分析，評估微調後的 LLM [[agentic-ai|代理人]]是否重現真實協作[[problem-solving|問題解決]]對話的結構。他把模擬的鄰接向量與實證網路相比，報告 ENA 距離為 0.17——落在虛無分布的 95 百分位閾值之內，置換檢定 p 值為 0.65——顯示 ENA 作為[[quantitative-research|量化]]檢核的能耐，可用來檢驗論述之生成式[[simulation|模擬]]的保真度，並與 ENA／SNA／TNA 在教育研究中的其他應用並列。
 
 ## 常見誤解
 

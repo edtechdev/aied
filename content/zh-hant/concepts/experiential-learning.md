@@ -1,12 +1,16 @@
 ---
 title: 經驗學習
 created: "2026-12-09T04:04:59-05:00"
-updated: "2026-12-09T04:04:59-05:00"
+updated: "2026-12-19T13:30:44-05:00"
 translation_of: "concepts/experiential-learning"
-source_updated: "2026-12-04T12:18:03-05:00"
+source_updated: "2026-12-15T07:57:47-05:00"
 translation_note: "此頁面為英文頁面的機器翻譯，尚未經母語者審閱。"
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: translation
+    date: "2026-12-19"
+    agent: hermes-agent
   - model: deepseek/deepseek-v4.1-flash-1017
     role: translation
     date: "2026-12-09"
@@ -20,7 +24,7 @@ connected_articles: [zwolinski-teaching-empathy-real-virtual-ai-2026, genai-coun
 ---
 *此頁面為英文頁面的機器翻譯，尚未經母語者審閱。*
 
-> **經驗學習** —— 透過直接經驗、反思，以及在真實或動手情境中應用知識的學習（「從做中學」）。經驗取徑汲取 Kolb 的經驗學習循環（具體經驗、反思觀察、抽象概念化、主動實驗），強調學習者在行動、觀察結果並反思時，學習得最深刻。在[[ai-education|AI 教育]] 中，經驗學習包括動手實驗室、專題式工作、[[educational-robotics|機器人]]、[[simulation|模擬]] 與真實世界的[[problem-solving|問題解決]]。
+> **經驗學習** —— 透過直接經驗、[[reflection|反思]]，以及在真實或動手情境中應用知識的學習（「從做中學」）。經驗取徑汲取 Kolb 的經驗學習循環（具體經驗、反思觀察、抽象概念化、主動實驗），強調[[learners|學習者]]在行動、觀察結果並反思時，學習得最深刻。在[[ai-education|AI 教育]] 中，經驗學習包括動手實驗室、專題式工作、[[educational-robotics|機器人]]、[[simulation|模擬]] 與真實世界的[[problem-solving|問題解決]]。
 
 ## 值得思考的問題
 
@@ -48,9 +52,9 @@ connected_articles: [zwolinski-teaching-empathy-real-virtual-ai-2026, genai-coun
 
 ## 在 AI 支援課程中，動手學習的兩種形式
 
-一篇針對 AI 支援的[[design-education|設計教育]] 中動手學習、涵蓋 32 項同儕審查研究的主題回顧（[[hands-on-learning-necessity-age-of-ai-review-2026|Yu、Liu 與 Zhu，2026]]）主張，AI 是重組而非取代經驗學習，並提出一項其他文獻傾向於抹平的區分：*具身動手*，依賴身體動作、工具與材料；以及*認知動手*，透過持續操作、判斷與調整 AI 生成的產出而發展。兩者都經歷同樣的行動—回饋—反思—精煉循環，但從不同來源取得回饋——前者是真實世界的材料阻力，後者是語言與視覺成果——因此不應被視為等價或互為替代。該回顧的告誡是，生成效率可能壓縮探索階段：多項納入研究報告探索性草圖與逐步試誤減少，因此 AI 帶來的更多迭代未必意味著更深的迭代，學生也可能錯過那些使動手工作具有教育性的失敗與材料限制遭遇。與此一致的是，單靠[[prompt-engineering|提示]] 在回顧的研究中並未提升[[creativity|創造力]]，而多步驟操作（生成、修改、挑選）則有——再次把學習定位在學習者的判斷，而不是生成。
+一篇針對 AI 支援的[[design-education|設計教育]] 中動手學習、涵蓋 32 項同儕審查研究的主題回顧（[[hands-on-learning-necessity-age-of-ai-review-2026|Yu、Liu 與 Zhu，2026]]）主張，AI 是重組而非取代經驗學習，並提出一項其他文獻傾向於抹平的區分：*具身動手*，依賴身體動作、工具與材料；以及*認知動手*，透過持續操作、判斷與調整 AI 生成的產出而發展。兩者都經歷同樣的行動—[[feedback|回饋]]—反思—精煉循環，但從不同來源取得回饋——前者是真實世界的材料阻力，後者是語言與視覺成果——因此不應被視為等價或互為替代。該回顧的告誡是，生成效率可能壓縮探索階段：多項納入研究報告探索性草圖與逐步試誤減少，因此 AI 帶來的更多迭代未必意味著更深的迭代，學生也可能錯過那些使動手工作具有教育性的失敗與材料限制遭遇。與此一致的是，單靠[[prompt-engineering|提示]] 在回顧的研究中並未提升[[creativity|創造力]]，而多步驟操作（生成、修改、挑選）則有——再次把學習定位在學習者的判斷，而不是生成。
 
-當構念是同理心時，這個排序依然成立：在三種教導碩士生的方式中，使用輪椅與老化體驗裝的真實角色扮演產生最大的前後測增益，VR 次之，純對話式的 ChatGPT 角色練習殿後（[[zwolinski-teaching-empathy-real-virtual-ai-2026|Zwoliński 等人（2026）]]）。接觸時間也依同樣順序下降，作者承認這使比較帶有混淆。
+當構念是[[empathy|同理心]]時，這個排序依然成立：在三種教導碩士生的方式中，使用輪椅與老化體驗裝的真實角色扮演產生最大的前後測增益，VR 次之，純對話式的 ChatGPT 角色練習殿後（[[zwolinski-teaching-empathy-real-virtual-ai-2026|Zwoliński 等人（2026）]]）。接觸時間也依同樣順序下降，作者承認這使比較帶有混淆。
 
 經驗學習連結到[[active-learning|主動學習]]、[[project-based-learning|專題式學習]]、[[embodied-learning|具身學習]]、[[simulation|模擬]]、[[educational-robotics|教育機器人]] 與[[higher-ed|高等教育]] 的專業養成。
 
@@ -63,7 +67,7 @@ connected_articles: [zwolinski-teaching-empathy-real-virtual-ai-2026, genai-coun
 **給講師**
 
 - 結構化循環，而不是活動：做、然後反思、然後概念化、然後在新情境中測試。一場在「做」之後就停下來的課程，產生的是熟悉感，不是學習。
-- 在概念抽象的地方加入實作成分，在實作已變成整門課的地方移除它。動手是手段，有時間成本、有遷移效益，而這個比例是設計決定。
+- 在概念抽象的地方加入實作成分，在實作已變成整門課的地方移除它。動手是手段，有時間成本、有[[transfer-of-learning|遷移]]效益，而這個比例是設計決定。
 - 把 AI 保留給反思階段，也就是學習者正在理解發生了什麼事的時候。
 
 **給開發者**

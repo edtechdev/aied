@@ -2,12 +2,16 @@
 connected_resources: [playlab]
 title: 教育科技開發者
 created: "2026-12-09T04:13:18-05:00"
-updated: "2026-12-15T20:30:00-05:00"
+updated: "2026-12-19T13:30:44-05:00"
 translation_of: "concepts/educational-technology-developers"
-source_updated: "2026-11-30T06:42:37-05:00"
+source_updated: "2026-12-15T20:30:00-05:00"
 translation_note: "此頁面為英文頁面的機器翻譯，尚未經母語者審閱。"
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: translation
+    date: "2026-12-19"
+    agent: hermes-agent
   - model: deepseek/deepseek-v4.1-flash-1017
     role: translation
     date: "2026-12-09"
@@ -24,19 +28,19 @@ connected_articles: [moodle-ai-tutoring-deep-learning, learnlm-improving-gemini-
 ---
 *此頁面為英文頁面的機器翻譯，尚未經母語者審閱。*
 
-> **教育科技開發者** —— 建構教育科技的人與組織：產品設計師、軟體開發者、學習工程師、學習分析設計者，以及他們所屬的教育科技公司、大學實驗室與[[open-source|開源]]專案。在[[ai-education|教育中的 AI]] 裡，這是把模型能力變成[[teacher-role|教師]]或學習者真正用得上的東西的那個角色。它承擔了後續任何階段都無法逆轉的決定：一項設計主張建立在什麼證據之上、一條[[learning-analytics|學習分析]]管線或一套[[intelligent-tutoring|個別指導]]系統在多大程度上立基於機構自身取得授權的素材，以及教師與學習者是否被納入設計。它也固定了哪些[[learning-design|教學設計]]假設被寫進預設值，以及資金停止之後產品會變成什麼。從系統報告與部署研究來看，反覆出現的教訓是：關鍵限制通常來自部署脈絡，而不是模型。
+> **教育科技開發者** —— 建構教育科技的人與組織：產品設計師、軟體開發者、學習工程師、學習分析設計者，以及他們所屬的教育科技公司、[[higher-ed|大學]]實驗室與[[open-source|開源]]專案。在[[ai-education|教育中的 AI]] 裡，這是把模型能力變成[[teacher-role|教師]]或學習者真正用得上的東西的那個角色。它承擔了後續任何階段都無法逆轉的決定：一項設計主張建立在什麼證據之上、一條[[learning-analytics|學習分析]]管線或一套[[intelligent-tutoring|個別指導]]系統在多大程度上立基於機構自身取得授權的素材，以及教師與[[learners|學習者]]是否被納入設計。它也固定了哪些[[learning-design|教學設計]]假設被寫進預設值，以及資金停止之後產品會變成什麼。從系統報告與部署研究來看，反覆出現的教訓是：關鍵限制通常來自部署脈絡，而不是模型。
 
 ## 值得思考的問題
 
 - 如果「AI 能提升學習」的統合分析其實建立在無效的方法論上——正如 [[oneill-presumed-effective-meta-analysis-2026]] 中的稽核所發現的——那麼一份產品路線圖究竟被允許建立在什麼證據之上？
 - 當演算法的解釋必須用教師的課程語言來寫，而這麼做的設計成本高於直接揭露特徵重要性時，該不該做——又該由誰負擔這份成本？
 - 當一項工具是與學生共同設計的，該以誰的判斷為準：測量到的[[learning-gains|學習增益]]，還是那 96% 說希望保留它的人？
-- 地端、開放授權的部署是技術選擇還是治理選擇——而透明度要求該不該成為採購條件？
+- 地端、開放授權的部署是技術選擇還是[[governance|治理]]選擇——而透明度要求該不該成為採購條件？
 - 當補助結束時，開發者欠機構什麼：一個持續維護的產品、一個可分支的程式庫，還是一份坦白說明「這套系統從未是被驗證的介入方案」的聲明？
 
 ## 引言
 
-開發者位於平台下一層。[[edtech-platform|教育科技平台]]描述的是已部署的系統，以及它進入學校或大學之後所成為的利害關係人；開發者則決定這套系統要做什麼。這個區別之所以重要，是因為平台層級的發現——採用率低、[[equity-in-ai-education|公平]]性偏斜、採購摩擦——通常是更早的設計選擇所造成的後果，而做出那些選擇的人從未見過學習者。
+開發者位於平台下一層。[[edtech-platform|教育科技平台]]描述的是已部署的系統，以及它進入學校或大學之後所成為的[[stakeholders|利害關係人]]；開發者則決定這套系統要做什麼。這個區別之所以重要，是因為平台層級的發現——採用率低、[[equity-in-ai-education|公平]]性偏斜、採購摩擦——通常是更早的設計選擇所造成的後果，而做出那些選擇的人從未見過學習者。
 
 這個角色也與鄰近角色不同。[[learning-design|學習設計]]與[[curriculum-design|課程設計]]是為一個已知的學習群體設計課程；科技開發者設計的產品，則會被許多課程使用，而那些課程的授課者他從未見過——這就是為什麼預設值、可配置性與文件說明都帶有教學重量。[[educational-development|教學專業發展]]是在機構內部支援其教師；開發者站在外部或旁邊，提供那些教師接著被要求採用的工具。而[[design-based-research|設計本位研究]]正是這類開發者愈來愈被要求達到的證據標準：迭代、貼近脈絡，並且連同其自身限制一併報告。
 
@@ -70,7 +74,7 @@ connected_articles: [moodle-ai-tutoring-deep-learning, learnlm-improving-gemini-
 
 ## 採購、開放性，以及補助結束之後
 
-[[shen-sustainable-ai-knowledge-base-cs-education-2026|Shen et al.（2026）]]提供了採購決定所需的輸入：12 GB VRAM 的硬體門檻、7B 級模型的準確率上限、每次查詢的能耗，以及一組選項排序——先做檢索（沒有檢索時模型得分 52.3%，低於 TF-IDF 基線），再做微調，最後做量化感知壓縮。開放授權是在地端服務語料庫的前提。[[reclaiming-epistemic-agency-co-agency-2026|Poudyal（2026）]]把同一個決定框定為治理問題：透明度要求把採購變成認識論層次的治理，可爭議性與來源出處成為條件，而資源能力最弱的學區面對最高的門檻。[[credential-cognitive-stewardship-ai-assessment|Yao（2026）]]補充，在 30 份受稽核的政策套件中，僅 29% 出現供應商治理；這些套件對「AI 可以做什麼」的規定，遠比對「還剩下什麼學習證據」來得明確。[[genai-mindtool-generative-learning|Dabbagh et al.（2026）]]提出那個設計問題——產品是鼓勵*用*工具學習，還是把認知工作卸載出去——而[[vocabulary-difficulty-prediction|Nohejl et al.（2026）]]以一個縮影展示其中的取捨：得分最高的[[explainable-ai|黑箱模型]]（r > 0.91）可解釋性低於那個可解釋的模型（r > 0.77）。
+[[shen-sustainable-ai-knowledge-base-cs-education-2026|Shen et al.（2026）]]提供了採購決定所需的輸入：12 GB VRAM 的硬體門檻、7B 級模型的準確率上限、每次查詢的能耗，以及一組選項排序——先做檢索（沒有檢索時模型得分 52.3%，低於 TF-IDF 基線），再做微調，最後做量化感知壓縮。開放授權是在地端服務語料庫的前提。[[reclaiming-epistemic-agency-co-agency-2026|Poudyal（2026）]]把同一個決定框定為治理問題：透明度要求把採購變成認識論層次的治理，可爭議性與來源出處成為條件，而資源能力最弱的學區面對最高的門檻。[[credential-cognitive-stewardship-ai-assessment|Yao（2026）]]補充，在 30 份受稽核的[[educational-policy-ai|政策]]套件中，僅 29% 出現供應商治理；這些套件對「AI 可以做什麼」的規定，遠比對「還剩下什麼學習證據」來得明確。[[genai-mindtool-generative-learning|Dabbagh et al.（2026）]]提出那個設計問題——產品是鼓勵*用*工具學習，還是把認知工作卸載出去——而[[vocabulary-difficulty-prediction|Nohejl et al.（2026）]]以一個縮影展示其中的取捨：得分最高的[[explainable-ai|黑箱模型]]（r > 0.91）可解釋性低於那個可解釋的模型（r > 0.77）。
 
 ## 對實務的意涵
 
@@ -90,5 +94,5 @@ connected_articles: [moodle-ai-tutoring-deep-learning, learnlm-improving-gemini-
 
 - **「統合分析支持這項產品主張。」** 並不支持，而且理由很具體，不是程度問題。一項稽核針對 **14 篇統合分析**——它們都主張 AI 能改善教育——發現**沒有一篇能證成其主張**——除兩篇之外全都在方法論上失守——而一篇**已被撤回的統合分析，在抽樣的後續論文中仍有 60% 被引為權威**。撤回傳播得比更正快，這意味著一份路線圖最可能引用的文獻裡，含有該領域早已撤回的主張。
 - **「加入引用與來源出處會讓系統更可信。」** 在[[agentic-ai|多代理]]辯論情境中，對 AI 的立場加入引用與權威訊號，**使人放棄正確判斷的比例從 15.0% 升到 31.8%**。來源出處不是中性的資訊：它讓錯誤答案更有說服力。可信度線索必須是正確性的證據，而不是包在一項主張外面的裝飾。
-- **「與使用者共同設計就能驗證設計。」** 共同設計回答的是與效能不同的問題。當一項工具與學生共同設計、而 **96% 表示希望保留**時，那是關於可接受性的發現。學習是否改善是另一項測量，兩者可以指向相反方向，而任何一方都不算錯。
+- **「與使用者共同設計就能驗證設計。」** 共同設計回答的是與效能不同的問題。當一項工具與學生共同設計、而 **96% 表示希望保留**時，那是關於可接受性的發現。學習是否改善是另一項[[educational-measurement|測量]]，兩者可以指向相反方向，而任何一方都不算錯。
 - **「代理是下一個能力層級。」** [[instructional-agents-multi-agent-course-gen|Instructional Agents]] 的消融實驗是有用的反例：單一代理基線得分**最差**，而完整 Co-Pilot 組態**勝過** Autonomous 組態。更高的自主性不是更好的設計；co-pilot 的安排才是。架構選擇必須被評估，不能假設它會隨能力提升而變好。

@@ -1,9 +1,9 @@
 ---
 title: AI 治理
 created: "2026-12-09T03:55:14-05:00"
-updated: "2026-12-10T17:46:28-05:00"
+updated: "2026-12-19T13:30:44-05:00"
 translation_of: "concepts/governance"
-source_updated: "2026-12-10T09:15:41-05:00"
+source_updated: "2026-12-16T09:12:00-05:00"
 translation_note: "此頁面為英文頁面的機器翻譯，尚未經母語者審閱。"
 contributors: [editor]
 type: concept
@@ -17,6 +17,10 @@ connected_resources: [institutional-ai-readiness-pack, campus-ai-framework, camp
 connected_concepts: [pedagogical-partnerships, ai-use-disclosure, remote-proctoring, ethics, higher-ed, privacy, bias-mitigation, academic-integrity, ai-literacy, learning-analytics, student-experience, educational-policy-ai, regulation, summative-assessment, ai-misuse-learning-harm, trust-calibration, generative-ai, stakeholders, student-support-and-success]
 connected_articles: [jabeen-trust-but-verify-ai-governance-libraries-2026, chew-ai-content-governance-medical-education-2026, kaze-ai-management-higher-ed-2026, jones-care-ethics-ai-governance-higher-education-2026, generative-ai-governance-education-scoping-review-2026, ai-literacy-sdg-governance-framework-2026, tan-aigem-ai-educational-management-2026, institutional-ai-policy-health-informatics-2026, guided-inquiry-genai-course-policy-2026, learning-analytics-to-educational-interventions-2026, gonsalves-student-non-compliance-ai-declarations-2025, vetter-hidden-cost-disclosure-genai-2026, chang-should-i-tell-my-teacher-ai-disclosure-2026, weidlich-inference-at-risk-assessment-validity-2026, crompton-governing-genai-higher-ed-delphi-2026, qian-governing-genai-higher-ed-policy-2026, gutowski-hurley-genai-policy-legal-education-2025, wright-transcription-not-generation-2026, ai-refusal-higher-education-diagnostic-non-use-2026, baroudi-anticipatory-governance-ai-higher-ed-2026, new-systems-of-learning-for-distance-learning-institutions-a-six-study-review-of, leveraging-complex-systems-leading-for-transformative-change, students-engagement-with-generative-ai-in-academic-learning-a-self-determination, beyond-detection-authentic-assessment-ai-2025, genai-policies-higher-ed-computing, genai-declaration-frameworks-higher-education, genai-assessment-governance, ai-uk-higher-education-policy-2026, raza-farooq-aied-review-2020-2025, cognitive-commons-ai-expertise-regeneration, policy-deficit-ai-sel-2026, agarwal-ethical-values-norms-aied-2026, perrotta-zero-shot-governance-2026, genai-higher-ed-agency-responsibility-discourse-2026, instructional-governance-design-computing-education-2026, genai-governance-australian-higher-ed-2026, wong-sun-agentic-ai-assessment-governance-2026, williamson-experimental-futuring-ai-prototyping-governance-2026, li-su-teacher-genai-decision-making-2026, pandey-davies-he-governance-administrative-ai-2026, chan-ai-policy-gap-2026, kaziya-learner-data-privacy-governance-2026, tian-transnational-faculty-development-governance-2027, rodafinos-llm-curriculum-audit-2026, isaifan-ai-governance-quality-assurance-accreditation-2026, sigalapalli-childai-gov-edtech-policy-2026, yarwood-assessment-policy-power-cda-2026, wu-governance-course-policy-2026, tarabasz-missing-middle-ai-governance-2026, thompson-ethics-ai-assessment-data-governance-2026, cunska-regulatory-institutional-ai-integration-2026, chan-child-rights-aiedtech-audit-2026]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: translation
+    date: "2026-12-19"
+    agent: hermes-agent
   - model: deepseek/deepseek-v4.1-flash-1017
     role: translation
     date: "2026-12-09"
@@ -53,7 +57,7 @@ ai_assist:
 
 - **大規模的機構採用：** [[new-systems-of-learning-for-distance-learning-institutions-a-six-study-review-of|開放大學的 AIDA 研究]]顯示一個機構如何設計、實施並評估生成式 AI 助理，並指出負責任的系統層級部署需要治理結構（AI 指導小組）、高階領導的贊助，以及與機構策略的對齊——而不只是技術能力。
 - **治理是層級問題，不只是規則問題。** [[learning-environments-as-systems|學習環境作為系統]]把問題界定為跨層級的控制對齊：在課程層級正確的規則，可能與機構的誘因或政策環境所允許的範圍不一致，這也是為什麼相同的指引在不同系所會產生不同的行為。
-- **中觀層級是政策成為實踐的地方。** 一項針對阿拉伯聯合大公國某大學的縱貫性文件個案研究發現，學院層級的學術主管把全校性的生成式 AI 政策轉譯為教學、評量與研究的指引，並把在地知識往上回饋，治理也從遵循轉向能力建構（[[tarabasz-missing-middle-ai-governance-2026|Tarabasz，2026]]）。
+- **中觀層級是政策成為實踐的地方。** 一項針對阿拉伯聯合大公國某大學的[[longitudinal-research|縱貫]]性文件個案研究發現，學院層級的學術主管把全校性的生成式 AI 政策轉譯為教學、評量與研究的指引，並把在地知識往上回饋，治理也從遵循轉向能力建構（[[tarabasz-missing-middle-ai-governance-2026|Tarabasz，2026]]）。
 
 - **領導與系統性變革：** [[leveraging-complex-systems-leading-for-transformative-change|SPARK]]在複雜性領導理論的框架下理解治理，主張領導者必須在行政穩定與萌現式創新之間取得平衡，把治理機制（政策、評量制度、問責架構）嵌入其中，使調適空間中的創新得以維持與擴散。
 
@@ -77,9 +81,11 @@ ai_assist:
 
 - **倫理、隱私與偏誤：** 治理機制把常被承認卻未被落實的倫理原則（[[ethics|倫理]]、[[privacy|隱私]]、[[bias-mitigation|偏誤緩解]]）操作化，並連結到教育中的負責任 AI 與[[regulation|法規]]辯論。
 
-- **治理的價值／規範矩陣。** [[agarwal-ethical-values-norms-aied-2026|Agarwal 等（2026）]]是一項涵蓋 25 篇文章的[[meta-analysis-systematic-review|系統性回顧]]，把 AIED 倫理整合為六項主要倫理價值（不歧視、資料善治、[[human-in-the-loop-ai|人類監督]]、善意、可解釋性、教育適切性），並把文獻中萃取的倫理規範對映到「利害關係人 × 價值」矩陣上。這樣的對映使規範成為實現特定價值的可操作規則，並為建立 AIED 的詳細倫理框架與法規奠定基礎——為教育機構、開發者與監管者提供可落實的具體規範。人類監督的規範集中於教育機構與終端使用者，教育適切性集中於教育機構與監管者，而以監管者為對象的善意規範數量遠多於其他任何一組（九項），顯示監管者透過政策與立法確保 AIED 造福學習者的角色。
+- **治理的價值／規範矩陣。** [[agarwal-ethical-values-norms-aied-2026|Agarwal 等（2026）]]是一項涵蓋 25 篇文章的[[meta-analysis-systematic-review|系統性回顧]]，把 AIED 倫理整合為六項主要倫理價值（不歧視、資料善治、[[human-in-the-loop-ai|人類監督]]、善意、可解釋性、教育適切性），並把文獻中萃取的倫理規範對映到「利害關係人 × 價值」矩陣上。這樣的對映使規範成為實現特定價值的可操作規則，並為建立 AIED 的詳細倫理框架與法規奠定基礎——為教育機構、開發者與監管者提供可落實的具體規範。人類監督的規範集中於教育機構與終端使用者，教育適切性集中於教育機構與監管者，而以監管者為對象的善意規範數量遠多於其他任何一組（九項），顯示監管者透過政策與立法確保 AIED 造福[[learners|學習者]]的角色。
 
 - **兒童權利作為審核維度。** [[sigalapalli-childai-gov-edtech-policy-2026|Sigalapalli、Liang 與 Crivellaro（2026）]]建構 ChildAI-Gov，依五項兒童權利維度為教育科技工具的隱私或 AI 政策評分，並把每一項分數建立在取自歐盟《AI 法》與 UNICEF 指引的條文之上。在 57 份真實的教育科技政策中，沒有一份完全符合（33 份不符合、24 份部分符合），而條文依據使評分更嚴格，同時維持了原有排序。
+
+- **實際稽核，而非政策文字。** [[chan-child-rights-aiedtech-audit-2026|Chan 與 Franqueira（2026）]]把稽核從文件延伸到實際行為：透過文件審閱、操作演練與行為測試，把一套 35 項標準的兒童權利與 AI 治理框架套用到五個面向教師的 K-12 工具。可觀察的可靠性並沒有延伸到文化中立性、面向兒童的 AI 揭露、隱私預設值或人類監督，而且沒有任何工具提出可供公開驗證的證據，證明兒童曾參與設計或治理。
 
 ### 治理教育
 
@@ -109,7 +115,7 @@ AI 治理在多個層級運作——從**國家／監管**（政府政策、OECD
 
 在全校層次，**AIGEM 框架**（[[tan-aigem-ai-educational-management-2026|Tan 等 2026]]）把負責任 AI 定位為教育管理的策略性組織能力，整合 AI 策略領導、負責任治理、決策智慧、人機協作智慧、能力發展與永續價值創造——並把負責任的實施連結到永續發展目標。它強調治理不只是疊在教學之上的一層遵循，而是教育機構的[[executive-function|執行功能]]。
 
-**關懷倫理把責任放在採用該工具的機構身上。** [[jones-care-ethics-ai-governance-higher-education-2026|Jones（2026）]]把責任歸於選擇該系統的機構，而非供應商或注意到該模式的老師，並追問同一套規則是否同樣約束制定規則的行政人員與生活在規則之下的學生。
+**關懷倫理把責任放在採用該工具的機構身上。** [[jones-care-ethics-ai-governance-higher-education-2026|Jones（2026）]]把責任歸於選擇該系統的機構，而非供應商或注意到該模式的老師，並追問同一套規則是否同樣約束制定規則的[[administrator|行政人員]]與生活在規則之下的學生。
 
 **多數機構指不出誰在負責 AI。** 在 13 個國家的機構中，387 位學生與職員裡只有 17% 知道有指定的 AI 管理職責，而其餘 71% 希望有這樣的職責，並期待它結合訓練、倫理監督、資料安全與策略（[[kaze-ai-management-higher-ed-2026|Kaže 等（2026）]]）。
 
@@ -138,7 +144,7 @@ AI 治理連結到[[ethics|倫理]]（它所操作化的原則）、[[higher-ed|
 
 治理條文只出現在一般政策文件中，從未出現在約束申請者的經費特定工具裡，因此資助者可以在原則上治理 AI，卻對它出資的研究不施加任何要求（[[chan-ai-policy-gap-2026|Chan，2026]]）。
 
-2026 年的一項論點把治理延伸到學習者使用之外，及於教材本身的生產。Chew（2026）區分再現性內容（圖像、圖表）、推理性內容（案例、模擬病人）與評量性內容（題項、評分規準、回饋）。每一類都有其特徵性失誤與不同的查核者：參考標準、能在無協助下得出結論的專家，或某項工具測量什麼的證據。由於課程內容中看似合理的錯誤會到達每一位學習者，且可能永遠不會浮現為訊號，他把問責定位在機構，並指明四項能力：知道正在使用什麼、使用前先測試、依發現採取行動（包括下架），以及監測已核准工具是否漂移（[[chew-ai-content-governance-medical-education-2026|Chew，2026]]）。
+2026 年的一項論點把治理延伸到學習者使用之外，及於教材本身的生產。Chew（2026）區分再現性內容（圖像、圖表）、推理性內容（案例、模擬病人）與評量性內容（題項、評分規準、[[feedback|回饋]]）。每一類都有其特徵性失誤與不同的查核者：參考標準、能在無協助下得出結論的專家，或某項工具測量什麼的證據。由於課程內容中看似合理的錯誤會到達每一位學習者，且可能永遠不會浮現為訊號，他把問責定位在機構，並指明四項能力：知道正在使用什麼、使用前先測試、依發現採取行動（包括下架），以及監測已核准工具是否漂移（[[chew-ai-content-governance-medical-education-2026|Chew，2026]]）。
 
 認證是另一條操作路徑：[[isaifan-ai-governance-quality-assurance-accreditation-2026|Isaifan 與 Hasna（2026）]]把十階段審查週期對映到四種 AI 允許層級，並把遵循發現、評級與決定本身保留給人類。
 
@@ -160,6 +166,20 @@ UNESCO IESALC 對拉丁美洲與加勒比地區 19 個國家、200 所高等教�
 - **把法規落差量化。** 在拉脫維亞，116 名受訪者中有 97 人（83.6%）曾用生成式 AI 準備學習材料，44 人（37.9%）不知道校內是否存在相關制度，46 人（39.7%）表示機構沒有提供任何工具，只有 5 人（4.3%）表示學校就哪些工具可用給了詳細指引（[[cunska-regulatory-institutional-ai-integration-2026|Cunska、Java 與 Jurāne-Brēmane（2026）]]）。作者提出的四步序列——機構審查、風險敏感的工具治理、教學與指導、監測與評估——把《歐盟人工智慧法案》與國內法當作需要轉化為具名職責的義務，而不是需要轉發的文本。
 
 - **供應商案例研究對「負責任實施」這一層披露不足。** 在 OpenAI、Anthropic、Microsoft 與 Google Cloud 發表的 78 個教育生成式 AI 實施案例中，影響評估出現在 56%，以使用者為中心的設計出現在 54%，但偏誤緩解只出現在兩個案例，且從未附有強證據（[[gamachchi-genai-implementation-success-factors-2026|Gamachchi 等人，2026]]）。這些是供應商撰寫的成功案例，因此這種不對稱描述的是供應商選擇記錄什麼；對採購審查而言，一個報告學習增益的案例，仍可能對偏誤評估、隱私，以及部署要能持續所需的組織能力保持沉默。
+
+## 實務意涵
+
+行政人員可以為 AI 使用指定單一負責人與一套監督程序，因為很少有教職員能指出誰承擔這項責任，而課責陳述往往沒有指明行為者。
+
+政策制定者可以把指引轉化為對採購與資料流具有約束力的工具，因為多數教育治理採行的形式是指引，而不是可執行的規則。
+
+教師可以在課程層次公布明確的許可範圍，並說明學生應如何申報 AI 使用，因為政策的模糊會形塑學生的實踐，而各課程文件所規定的內容並不一致。
+
+評量設計者可以把任何偵測規則搭配一項評量重新設計，以及一套針對有爭議案例的明訂複審程序，讓偵測分數永遠不會單獨成為理由。
+
+師資培育者可以讓系所主管做好準備，把中央規則轉化為課程程序，因為轉譯發生在機構與課堂之間。
+
+研究者可以檢驗倫理委員會是否握有實際的決定權限，因為已公布的承諾可以與分散的責任及倫理漂白並存。
 
 ## 常見誤解
 

@@ -1,9 +1,9 @@
 ---
 title: 教育中的 AI
 created: "2026-12-02T21:30:00-05:00"
-updated: "2026-12-12T12:23:37-05:00"
+updated: "2026-12-19T13:30:44-05:00"
 translation_of: "concepts/ai-education"
-source_updated: "2026-12-11T21:48:23-05:00"
+source_updated: "2026-12-15T17:05:00-05:00"
 translation_note: "此頁面為英文頁面的機器翻譯，尚未經母語者審閱。"
 type: concept
 foundations: [ai-education, ai-literacy, teacher-role]
@@ -24,6 +24,10 @@ connected_notebooks:
 
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: translation
+    date: "2026-12-19"
+    agent: hermes-agent
   - model: deepseek/deepseek-v4.1-flash-1017
     role: translation
     date: "2026-12-02"
@@ -40,7 +44,7 @@ ai_assist:
 - 這個領域的歷史被描述為掌控與學習者能動性之間反覆出現的張力。當你看著 AI 工具被採用時，你在哪裡注意到同樣的張力正在今天上演？
 - 教育中的 AI 位於科技、學習科學、政策、倫理與公平的交會處。評估一項 AI 工具時，你會自然套用哪些視角——又有哪些你很可能忘記？
 - 這個領域分為若干支線：教學法、學習理論、技術、學科、評量、回饋、利害關係人與治理。如果你要描繪自己使用 AI 的方式，你會發現自己落在哪一條支線？
-- AIED 把教學生批判性地使用 AI 本身當作一個目標。在你的情境中，AI 比較被當成一門要教的科目，還是一項要用的工具——而那樣的平衡是否反映了學習者真正需要的東西？
+- AIED 把教學生批判性地使用 AI 本身當作一個目標。在你的情境中，AI 比較被當成一門要教的科目，還是一項要用的工具——而那樣的平衡是否反映了[[learners|學習者]]真正需要的東西？
 - 學生可能透過批判性地使用 AI 來學習 AI 素養，而不只是透過認識 AI。動手做的批判性使用，如何建立被動教學無法建立的理解？
 
 ## 引言
@@ -150,7 +154,7 @@ AI 同時轉化我們如何評量學習者，以及我們如何評估 AI 系統�
 
 ## 機構與政策
 
-機構層是 AI 決策實際被做出與被辯護的地方：[[administrator|行政人員]]與機構領導者、[[educational-policy-ai|教育 AI 政策]]、[[governance|AI 治理]]、作為讓採用得以持續之工作的[[change-management|變革管理]]、[[regulation|AI 法規]]，以及由[[technology-acceptance-model|科技採用]]、[[open-source|開源]]與[[edtech-platform|教育科技平台]]而來的採購與平台問題，並與[[lifelong-learning|專業與終身學習]]及[[professional-training|專業訓練]]並列。
+機構層是 AI 決策實際被做出與被辯護的地方。它涵蓋[[administrator|行政人員]]與機構領導者、[[educational-policy-ai|教育 AI 政策]]、[[governance|AI 治理]]、作為讓採用得以持續之工作的[[change-management|變革管理]]、[[regulation|AI 法規]]，以及由[[technology-acceptance-model|科技採用]]、[[open-source|開源]]與[[edtech-platform|教育科技平台]]而來的採購與平台問題，並與[[lifelong-learning|專業與終身學習]]及[[professional-training|專業訓練]]並列。
 
 ## 公平、倫理與負責任的使用
 
@@ -179,6 +183,15 @@ AI 同時轉化我們如何評量學習者，以及我們如何評估 AI 系統�
 ## 連結
 
 教育中的 AI 連結到這個領域中的每一個其他概念，因為它們每一個都描述了它的一部分。它是導覽整套概念的有用起點。
+
+## 對實務的意涵
+
+- 課程設計者可以依層級安排 AI 使用的順序，在中學學生與工具之間保留教師，同時給予研究生學習者一個可問責的人類夥伴與督導支持。
+- 教師可以設計讓學生比較 AI 產出與自己推理的任務，因為當工具代替學生產出作品時，增益就會消退。
+- 管理者可以用一項工具是否改善了堅持度與完成率、而非僅是任務完成，來評判它，並追問一項發現描述的是哪個學程與哪個層級。
+- 政策制定者可以在擴大實施一項工具之前，要求來自相關學科與層級的證據，因為某個取徑的發現不會跨層級或學科移轉。
+- 教師發展人員可以建立教師以課程語言解釋 AI 建議的能力，因為領域驅動的解釋比特徵重要性輸出贏得更多信任。
+- 教師教育者可以把動手做的批判性使用與關於 AI 的教學配對，因為這個領域的這兩個面向會相互豐富。
 
 ## 常見誤解
 

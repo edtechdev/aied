@@ -2,12 +2,16 @@
 connected_resources: [mglearn]
 title: 多語言學習
 created: "2026-12-09T03:55:14-05:00"
-updated: "2026-12-13T23:33:32-05:00"
+updated: "2026-12-19T13:30:44-05:00"
 translation_of: "concepts/multilingual-learning"
-source_updated: "2026-12-13T10:20:00-05:00"
+source_updated: "2026-12-15T07:57:47-05:00"
 translation_note: "此頁面為英文頁面的機器翻譯，尚未經母語者審閱。"
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: translation
+    date: "2026-12-19"
+    agent: hermes-agent
   - model: deepseek/deepseek-v4.1-flash-1017
     role: translation
     date: "2026-12-09"
@@ -50,23 +54,23 @@ connected_articles: [ai-scoring-language-bias-physics, bilingual-llm-lecture-com
 
 多語言 AI 必須超越翻譯，反映[[culturally-relevant-pedagogy|文化回應教學]]——生成在語言與情境上都恰當的內容。關於[[llm-cultural-relevance-k12|K-12 中 LLM 文化相關性]]與[[scaffolding-critical-engagement-genai-minority-students|少數群體學生對 GenAI 的批判性投入]]的研究顯示，語言與文化的對齊，決定學生是否真的受益。若未處理，AI 的單語偏誤會加深[[digital-divide|數位落差]]，並侵蝕[[equity-in-ai-education|公平]]在[[global-south|全球南方]]各地的落實。
 
-一項針對 28 所澳洲大學教育相關 AI 原則的稽核發現，這 28 所中沒有任何一所處理非英語背景的學生。唯一提到語言的地方，是伊迪斯科文大學（Edith Cowan）允許的一項使用，以及邦德大學（Bond）對 AI 翻譯的禁止；這使該問題留給個別課程，而非機構原則（[[gu-cultural-sensitivity-ai-principles-2026|Gu，2026]]）。
+一項針對 28 所澳洲[[higher-ed|大學]]教育相關 AI 原則的稽核發現，這 28 所中沒有任何一所處理非英語背景的學生。唯一提到語言的地方，是伊迪斯科文大學（Edith Cowan）允許的一項使用，以及邦德大學（Bond）對 AI 翻譯的禁止；這使該問題留給個別課程，而非機構原則（[[gu-cultural-sensitivity-ai-principles-2026|Gu，2026]]）。
 
-跨語言實踐（translanguaging）是生成式[[conversational-ai|聊天機器人]]新增、而較早的語言工具所欠缺的一項可供性。在一項涵蓋 24 項研究的[[meta-analysis-systematic-review|系統性回顧]]中，學習者要求以自身語言提供情境化的片語與解釋，作為通往目標語言的橋樑——回顧者把這種用法歸類為新的子可供性，而非舊做法的重新包裝（[[genai-chatbots-language-learning-affordances-review-2026|Lopez 與 Arabadzhy（2026）]]）。
+跨語言實踐（translanguaging）是生成式[[conversational-ai|聊天機器人]]新增、而較早的語言工具所欠缺的一項可供性。在一項涵蓋 24 項研究的[[meta-analysis-systematic-review|系統性回顧]]中，學習者要求以自身語言提供情境化的片語與解釋，作為通往[[language-learning|目標語言]]的橋樑——回顧者把這種用法歸類為新的子可供性，而非舊做法的重新包裝（[[genai-chatbots-language-learning-affordances-review-2026|Lopez 與 Arabadzhy（2026）]]）。
 
-工具入門的語言成本是可測量的：[[zangari-student-created-ai-agents-codesigned-instruction-2026|Zangari 等人（2026）]] 發現，英語學習者在有鷹架輔助的代理建置教學上花的時間顯著多於母語者，而在開放式設計任務上則沒有差異。
+工具入門的語言成本是可測量的：[[zangari-student-created-ai-agents-codesigned-instruction-2026|Zangari 等人（2026）]] 發現，英語學習者在有鷹架輔助的[[agentic-ai|代理建置]]教學上花的時間顯著多於母語者，而在開放式設計任務上則沒有差異。
 
 即使在四種語言日常並用的地方，英語仍占主導。在古拉索與阿魯巴的 42 名學生中，三分之二表示英語是他們使用 AI 時偏好的語言，而只有在 GPT 的場次中，當對話轉向在地內容時，才轉向帕皮阿門托語（[[bush-quadrilingual-code-switching-conversational-ai-2026|Bush 等人（2026）]]）。
 
-**缺乏支援的語言是一道結構性的牆，而不是提示的問題。** 在對南非、台灣與美國 30 位 K-12 教師的訪談中，有八位無法取得可用的塞佩迪語、塞索托語或南非荷蘭語輸出，而一位台灣教師則完全無法取得兩種本地語言中的任何一種（[[xiao-k12-teachers-genai-cultural-distance-2026|Xiao 等人（2026）]]）。作者把模型預設的文化儲備與教室需求之間的落差稱為**文化距離**，並依教師投入的努力、以及該努力能否產出可用結果來分級。小幅修改代表低距離，持續重新提示代表中距離，而缺乏語言、未數位化的知識與內容過濾則代表高距離，任何教師的努力都無法跨越。距離附著在任務上，而不是工具或文化上，因此同一位教師會落在好幾個層級。
+**缺乏支援的語言是一道結構性的牆，而不是提示的問題。** 在對南非、台灣與美國 30 位 [[k-12|K-12]] [[teacher-role|教師]]的訪談中，有八位無法取得可用的塞佩迪語、塞索托語或南非荷蘭語輸出，而一位台灣教師則完全無法取得兩種本地語言中的任何一種（[[xiao-k12-teachers-genai-cultural-distance-2026|Xiao 等人（2026）]]）。作者把模型預設的文化儲備與教室需求之間的落差稱為**文化距離**，並依教師投入的努力、以及該努力能否產出可用結果來分級。小幅修改代表低距離，持續重新提示代表中距離，而缺乏語言、未數位化的知識與內容過濾則代表高距離，任何教師的努力都無法跨越。距離附著在任務上，而不是工具或文化上，因此同一位教師會落在好幾個層級。
 
 ## 評量偏誤
 
 多語言的顧慮也影響[[automated-assessment|自動評量]]：[[ai-scoring-language-bias-physics|AI 評分可能帶有語言偏誤]]（例如在[[physics-education|物理]]中），懲罰非母語者。確保評量工具在各語言間公平，是[[assessment-validity|評量效度]]的一部分。
 
-以 LLM 進行的比較判斷，是一個偏誤追隨人類基準而非模型的案例：針對 3–6 年級說明文的評分，與研究者的[[rubrics|評分規準]]收斂（r = .59–.73），並在多語言學習者身上顯示出與人類評分相似的預測性偏誤模式，且沒有證據顯示更高的模型能力或成本能改善效度（[[llm-comparative-judgment-writing-screening-2026|Mercer 與 Reed（2026）]]）。
+以 LLM 進行的比較判斷，是一個偏誤追隨人類基準而非模型的案例：針對 3–6 年級[[writing-education|說明文]]的評分，與研究者的[[rubrics|評分規準]]收斂（r = .59–.73），並在多語言學習者身上顯示出與人類評分相似的預測性偏誤模式，且沒有證據顯示更高的模型能力或成本能改善效度（[[llm-comparative-judgment-writing-screening-2026|Mercer 與 Reed（2026）]]）。
 
-## 對多語言情境中講師的意涵
+## 實務意涵
 
 - **把 AI 延伸到學習者自己的語言，而不只是英語。** 為低資源與非主流語言微調或配置模型（[[multilingual-adaptive-learning-nigeria-2026|奈及利亞洋涇浜英語平台]]），而不是強迫使用僅支援英語的工具；盡可能讓 AI 搭配 [[rag|RAG]] 與在地語料。
 - **保護評量不受語言偏誤影響。** [[ai-scoring-language-bias-physics|AI 評分]]可能懲罰非母語者——採用語言感知或由人主持的評量，以保住[[assessment-validity|評量效度]]與[[equity-in-ai-education|公平性]]。

@@ -1,12 +1,16 @@
 ---
 title: 文化回應教學
 created: "2026-12-09T04:04:59-05:00"
-updated: "2026-12-09T04:04:59-05:00"
+updated: "2026-12-19T13:30:44-05:00"
 translation_of: "concepts/culturally-relevant-pedagogy"
-source_updated: "2026-11-22T12:23:33-05:00"
+source_updated: "2026-12-17T20:22:47-05:00"
 translation_note: "此頁面為英文頁面的機器翻譯，尚未經母語者審閱。"
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: translation
+    date: "2026-12-19"
+    agent: hermes-agent
   - model: deepseek/deepseek-v4.1-flash-1017
     role: translation
     date: "2026-12-09"
@@ -20,6 +24,8 @@ level: [k 12, higher ed]
 confidence: high
 connected_concepts: [equity-in-ai-education, curriculum-design, ai-literacy, k-12, teacher-ai-competency, teacher-role, bias-mitigation, critical-pedagogy, human-in-the-loop-ai, student-experience, higher-ed, language-learning, cs-education, pedagogy]
 connected_articles: [zhai-science-literacy-generative-ai-coherence-2026, llm-cultural-relevance-k12, civic-education-ai-lesson-plans, ojeda-ramirez-community-based-ai-learning, genai-minoritized-knowledges-disability, nsmq-riddles-science-math-benchmark, cross-cultural-student-perceptions-genai-computing, international-students-conversational-ai-adaptation, connected-ai-lesson-planning-vietnam, culturally-aware-student-stress-chatbot-2026]
+connected_podcasts: [the-illusion-of-universal-access]
+connected_videos: [ai-in-education-equity]
 ---
 *此頁面為英文頁面的機器翻譯，尚未經母語者審閱。*
 
@@ -30,7 +36,7 @@ connected_articles: [zhai-science-literacy-generative-ai-coherence-2026, llm-cul
 - 文化回應教學建立在學業成就、文化能力與社會政治意識之上。這三大支柱中，哪一根最難用 AI 工具達成——為什麼？
 - 一項研究發現，94% 的 AI 生成教案不含任何可辨識的多元文化內容，且幾乎沒有達到轉化或社會行動的層次。如果 AI 預設產出單一文化內容，那麼補上缺失視角是誰的責任？
 - AI 訓練資料以西方與英語圈為主。一個系統「主動邊緣化」某些認識世界的方式，是什麼意思——而這與單純缺乏取用機會有何不同？
-- 社群本位 AI 學習主張，學習者自身的生活認識論應作為評估 AI 產出的標準，並把拒絕與不使用視為有效的回應。你會如何把社群知識置於核心，作為判斷 AI 相關性與傷害的依據？
+- 社群本位 AI 學習主張，[[learners|學習者]]自身的生活認識論應作為評估 AI 產出的標準，並把拒絕與不使用視為有效的回應。你會如何把社群知識置於核心，作為判斷 AI 相關性與傷害的依據？
 - 具文化根基的資料能大幅提升 AI 的相關性——一個印度知識資料集讓小型模型從接近零，進步到足以與大上許多的通用模型匹敵。如果更好的資料就是解方，那麼該由誰來建構與擁有它？
 - 一項跨文化研究發現，相同的 AI 使用行為在一個國家被判定為[[ethics|合乎倫理]]，在另一個國家則不道德，無論書面政策怎麼寫。這對「用一致規則治理 AI 使用」這件事說明了什麼？
 
@@ -48,8 +54,8 @@ AI 可以支持教師讓教學具文化回應性，但若未經提示，其預�
 
 除了教案生成之外，文化回應教學還連結到一個更深的批判：AI 的訓練資料與設計流程編碼了西方、英語圈的認識論框架，邊緣化了其他認識世界的方式。
 
-- **認識論殖民性：** Tali-Otmani（2026）主張，生成式 AI 系統並非認識論上中立——以西方為主的訓練資料**主動邊緣化少數群體的知識**，對[[inclusive-learning|身心障礙學習者]]造成「雙重邊緣化」：他們的認識論既在訓練資料中代表性不足，也被排除於設計之外。這把[[equity-in-ai-education|公平]]議題從*取用*延伸到*誰的知識被認可*。
-- **重新分配認識論權威：** [[ojeda-ramirez-community-based-ai-learning|Ojeda-Ramirez, Gyles & Peppler (2026)]] 提出**社群本位 AI 學習**，一個把學習者生活化與社群本位的認識論重新定位為評估 AI 產出之標準的框架。其三項承諾——**認識論[[llm-training-and-fine-tuning|微調]]**、**權威的重新分配**，以及**[[situated-learning|情境化]]的辨識力**——以地方歷史與社群專業來校準信任，並把拒絕與策略性不使用視為對 AI 有效的文化回應教學回應。
+- **認識論殖民性：** Tali-Otmani（2026）主張，生成式 AI 系統並非認識論上中立——以西方為主的訓練資料**主動邊緣化少數群體的知識**，對[[special-education|身心障礙學習者]]造成「雙重邊緣化」：他們的認識論既在訓練資料中代表性不足，也被排除於設計之外。這把[[equity-in-ai-education|公平]]議題從*取用*延伸到*誰的知識被認可*。
+- **重新分配認識論權威：** [[ojeda-ramirez-community-based-ai-learning|Ojeda-Ramirez, Gyles & Peppler (2026)]] 提出**社群本位 AI 學習**，一個把學習者生活化與社群本位的認識論重新定位為評估 AI 產出之標準的框架。其三項承諾——**認識論[[llm-training-and-fine-tuning|微調]]**、**權威的重新分配**，以及**[[situated-learning|情境化]]的辨識力**——以地方歷史與社群專業來校準[[trust|信任]]，並把拒絕與策略性不使用視為對 AI 有效的文化回應教學回應。
 
 ## 具文化根基的資料與評估
 
@@ -59,7 +65,7 @@ AI 可以支持教師讓教學具文化回應性，但若未經提示，其預�
 - **[[global-south|全球南方]][[benchmark|基準]]：** **NSMQ Riddles** 基準從迦納全國科學與數學競賽 11 年的題目中蒐羅 1.8K 道科學／數學謎題——是首批全球南方教育基準之一——並發現頂尖 LLM 的表現**不如最優秀的學生參賽者**，暴露了模型評估方式中的地理偏誤。
 - **文化重於政策：** 一項針對加拿大與韓國[[cs-education|資訊工程]]學生的跨文化調查發現，**驅動 AI 使用倫理判斷的是文化，而非政策文本**——相同行為在不同學生群體間被判定不同，這強化了以具文化意識的溝通取代抽象規則的需要。
 - **文化導航是 AI 支援最弱的一環：** 國際學生對對話式 AI 的評分以文法、結構與摘要最高（平均 4.27），文化導航最低（平均 3.49）（[[international-students-conversational-ai-adaptation|Nourian et al. (2026)]]）。
-- **文化調適作為設計動作：** [[culturally-aware-student-stress-chatbot-2026|Bashir 與 Afzal（2026）]] 在一個 AI [[well-being|身心福祉]]支持系統（[[culturally-aware-student-stress-chatbot-2026|Sukoon]]）中，透過三個動作把文化相關性操作化：一份雙語的 20 題評估，附有平行的英文與烏爾都文標籤；一段系統提示，指示模型以符合巴基斯坦社會與文化規範的方式回應，並在適當時使用烏爾都文與羅馬烏爾都文表達；以及對當地顯著壓力源（家庭期待、經濟壓力、階層化的師生關係）的明確敏感度。其理由既是倫理也是實證的——[[explainable-ai|特徵重要性]]把師生關係列為壓力預測因子第二名——但他們承認，調適存在於提示之中而非 NLP 流程裡，且文化適切性僅以非正式測試評估，並未由該系統所服務的學生評估。
+- **文化調適作為設計動作：** [[culturally-aware-student-stress-chatbot-2026|Bashir 與 Afzal（2026）]] 在一個 AI [[well-being|身心福祉]]支持系統（[[culturally-aware-student-stress-chatbot-2026|Sukoon]]）中，透過三個動作把文化相關性操作化。第一，一份雙語的 20 題評估，附有平行的英文與烏爾都文標籤；第二，一段系統提示，指示模型以符合巴基斯坦社會與文化規範的方式回應，並在適當時使用烏爾都文與羅馬烏爾都文表達；以及第三，對當地顯著壓力源（家庭期待、經濟壓力、階層化的師生關係）的明確敏感度。其理由既是倫理也是實證的——[[explainable-ai|特徵重要性]]把師生關係列為壓力預測因子第二名——但他們承認，調適存在於提示之中而非 NLP 流程裡，且文化適切性僅以非正式測試評估，並未由該系統所服務的學生評估。
 
 ## 實務指引
 

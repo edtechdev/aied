@@ -1,7 +1,7 @@
 ---
 title: "采用 AI 工具时，有哪些选项和问题需要考虑？"
 created: "2026-11-12T11:20:00-05:00"
-updated: "2026-11-14T04:15:00-05:00"
+updated: "2026-12-19T13:30:44-05:00"
 type: faq
 connected_faqs: [institutional-ai-policy, course-ai-policy, checking-whether-educational-ai-works, what-not-to-do-ai-education]
 weight: 88
@@ -17,6 +17,10 @@ translation_of: faqs/adopting-ai-options-and-issues
 translation_note: "本页是英文页面的机器翻译，尚未经母语者审校。"
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: translation
+    date: "2026-12-19"
+    agent: hermes-agent
   - model: deepseek/deepseek-v4.1-flash-1017
     role: translation
     date: "2026-11-12"

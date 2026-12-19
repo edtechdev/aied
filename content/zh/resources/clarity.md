@@ -1,7 +1,7 @@
 ---
 title: "Clarity"
 created: "2026-09-24T05:29:55-04:00"
-updated: "2026-10-09T19:11:12-04:00"
+updated: "2026-12-19T13:30:44-05:00"
 type: resource
 summary: "一套开源 Agent Skill 与本地浏览器编辑器，把十八条让写作『值得读者读』的规则变成草稿、改写和审阅三种模式的写作辅助工具。"
 url: https://clarity.addy.ie/
@@ -25,6 +25,10 @@ translation_of: resources/clarity
 source_updated: "2026-09-24T05:29:55-04:00"
 translation_note: "本页是英文页面的机器翻译，尚未经母语者审校。"
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: translation
+    date: "2026-12-19"
+    agent: hermes-agent
   - model: stepfun/step-5-preview:free
     role: translation
     date: "2026-10-09"

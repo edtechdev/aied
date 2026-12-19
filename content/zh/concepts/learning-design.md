@@ -1,7 +1,7 @@
 ---
 title: 学习设计
 created: "2026-08-09T07:47:05-04:00"
-updated: "2026-12-15T20:30:00-05:00"
+updated: "2026-12-19T13:30:44-05:00"
 type: concept
 foundations: [ai-literacy, curriculum-design, educational-development, learning-design, teacher-role]
 pedagogy: [scaffolding]
@@ -12,10 +12,14 @@ connected_faqs: [top-10-findings-ai-education-instructors, incorporating-ai-lite
 confidence: high
 connected_resources: [claw-ed, education-agent-skills, eduprompts, id-toolbox, idstack, lesson-md, liascript, master-instructional-design, onmicro-ai, pedagogical-promptbook, playlab, vibes-diy, intelligent-textbooks, learning-design-wiki, repertoire, elearning-prompt-library, georgia-tech-academic-ai-playbook]
 translation_of: concepts/learning-design
-source_updated: "2026-12-12T18:25:00-05:00"
+source_updated: "2026-12-16T11:29:00-05:00"
 translation_note: "本页是英文页面的机器翻译，尚未经母语者审校。"
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: translation
+    date: "2026-12-19"
+    agent: hermes-agent
   - model: deepseek/deepseek-v4.1-flash-1017
     role: translation
     date: "2026-11-29"
@@ -56,7 +60,7 @@ connected_podcasts: [friction-is-your-friend]
 
 这种设计工作在实践中究竟涉及什么，本身是一个经验问题。[[tang-chatbots-learning-design-2026|Tang 等人（2026）]]编目了五名新手学习设计者与嵌入设计工具的聊天机器人之间的 1,378 个设计者—机器人轮次，发现对话聚集在预期学习成果与教学方法上，而非内容生成上。设计者在把课程成分转化为具体任务时，反复回到成果作为对齐检查，而助手的角色在不同阶段间转移 — 从澄清术语，到支持任务设计，再到截止前跑一遍核验。按这一证据，设计支持与其说是产出材料，不如说是保持设计意图的连贯。
 
-[[learning-analytics|学习分析]]与生成式人工智能支持设计的不同部分：在一所澳大利亚大学的 11 个焦点小组中，分析话语与情境和课程层面的[[problem-solving|问题解决]]共现最多（0.32），而 GenAI 话语集中于[[assessment|评估设计]]（0.26）与为学生自主性而设计（0.15）（[[claassen-learning-analytics-genai-learning-design-2026|Claassen 等人（2026）]]）。
+[[learning-analytics|学习分析]]与生成式人工智能支持设计的不同部分：在一所澳大利亚[[higher-ed|大学]]的 11 个焦点小组中，分析话语与情境和课程层面的[[problem-solving|问题解决]]共现最多（0.32），而 GenAI 话语集中于[[assessment|评估设计]]（0.26）与为学生自主性而设计（0.15）（[[claassen-learning-analytics-genai-learning-design-2026|Claassen 等人（2026）]]）。
 
 ## 关键研究主题
 
@@ -72,13 +76,13 @@ Aila 试验为这一模式给出了一个备课时间的数字。在其随机化
 
 **有教学依据的人工智能辅导**把教学设计原则应用于人工智能系统设计。**[[didactical-teacher-assistant-dimensional-modeling|Brisson 等人]]**构建了一个教学法驱动的[[llm|大语言模型（LLM）]]教师助手，其辅导策略被编码在一个显性的外部层 — 使内容选择与教学法结构化可追溯、可复现，直接回应了[[rethinking-scaffolding-llm-tutors|Neagu et al. (2026)]]中的不透明关切。**[[instructional-guidance-genai-learning|Hou 等人]]**证明了一个基于生成式[[learning-theories|学习理论]]的五步[[prompt-engineering|提问]]框架显著改善了高阶认知结果，表明教学指导 — 而非只是人工智能可得性 — 决定学习效果。两者都连接到[[scaffolding|脚手架]]与[[intelligent-tutoring|智能辅导]]。
 
-**框架与评价**提供了结构化的方法。**[[bridging-instructional-design-framework-math|Ventura et al. (2026)]]**与**[[cotal-formative-assessment-scoring-2026|CoTAL]]**示范了[[human-in-the-loop-ai|人在环]]设计原则。**[[genai-mindtool-generative-learning|Dabbagh and Fake (2026)]]**把人工智能定位为“心智工具” — 一个延伸而非取代学习者思维的认知伙伴 — 直接把教学设计理论应用于人工智能整合。**[[ludia-udl-ai-thought-partner-2026|LUDIA]]**应用通用学习设计原则，为教育者创建一个无障碍的人工智能思考伙伴，把教学设计连接到[[inclusive-learning|包容性学习]]。**[[airis-cognitively-activated-ai-physics-2026|AIRIS]]**（激活—探询—反思）是一个任务结构化框架，用于认知激活的人工智能使用，它界定人工智能的贡献，使预测、解释与评价仍属学习者 — 这是扎根于[[self-regulated-learning|自我调节学习]]、认知负荷理论与[[human-ai-collaboration|人机协作]]的探询循环的人工智能特定改编。与这些设计框架互补，[[dohn-boundary-object-classifying-genai-learning-activities-2026|Dohn 等人（2026）的分类法]]提供的是*分类*而非设计方法：六个类别（学习目标、内容、表征形式、认识论[[student-engagement|参与]]、社会设计、产物）让设计者与[[research-methods-aied|研究者]]通过显明学习者为何、以何、如何、用什么、与谁接触 GenAI，来描述、比较并设想 GenAI 学习活动 — 它是作为边界对象经后数字对话构建的。智慧课堂框架把它延伸到[[teacher-education|教师教育]]：[[instructional-design-proficiency-masters-math-2026|Zhu、Liang、Mao 与 Wang（2026）]]为智慧教育提出一个三维框架 — 学习效果、信息与通信技术（ICT）与课堂组织 — 并在一门[[math-education|数学]]教育硕士课程中实例化之，该课程整合了[[automated-assessment|自动评分]]、个性化推荐与课前、课中、课后阶段的多元[[ai-feedback-quality|人工智能反馈]]。一项准实验显示，学生制定精确、有专业依据的教学目标的能力有显著提升，产生了可迁移的**D-T-E 模型**（学科需求—技术赋能—评价循环） — 这是面向把智慧教育概念付诸实际教学设计实践的[[educational-development|教师教育者]]的[[discipline-specific-aied|学科特定]]指导。
+**框架与评价**提供了结构化的方法。**[[bridging-instructional-design-framework-math|Ventura et al. (2026)]]**与**[[cotal-formative-assessment-scoring-2026|CoTAL]]**示范了[[human-in-the-loop-ai|人在环]]设计原则。**[[genai-mindtool-generative-learning|Dabbagh and Fake (2026)]]**把人工智能定位为“心智工具” — 一个延伸而非取代学习者思维的认知伙伴 — 直接把教学设计理论应用于人工智能整合。**[[ludia-udl-ai-thought-partner-2026|LUDIA]]**应用通用学习设计原则，为教育者创建一个无障碍的人工智能思考伙伴，把教学设计连接到[[inclusive-learning|包容性学习]]。**[[airis-cognitively-activated-ai-physics-2026|AIRIS]]**（激活—探询—反思）是一个任务结构化框架，用于认知激活的人工智能使用，它界定人工智能的贡献，使预测、解释与评价仍属学习者 — 这是扎根于[[self-regulated-learning|自我调节学习]]、[[cognitive-load-theory|认知负荷理论]]与[[human-ai-collaboration|人机协作]]的探询循环的人工智能特定改编。与这些设计框架互补，[[dohn-boundary-object-classifying-genai-learning-activities-2026|Dohn 等人（2026）的分类法]]提供的是*分类*而非设计方法：六个类别（学习目标、内容、表征形式、认识论[[student-engagement|参与]]、社会设计、产物）让设计者与[[research-methods-aied|研究者]]通过显明[[learners|学习者]]为何、以何、如何、用什么、与谁接触 GenAI，来描述、比较并设想 GenAI 学习活动 — 它是作为边界对象经后数字对话构建的。智慧课堂框架把它延伸到[[teacher-education|教师教育]]：[[instructional-design-proficiency-masters-math-2026|Zhu、Liang、Mao 与 Wang（2026）]]为智慧教育提出一个三维框架 — 学习效果、信息与通信技术（ICT）与课堂组织 — 并在一门[[math-education|数学]]教育硕士课程中实例化之，该课程整合了[[automated-assessment|自动评分]]、个性化推荐与课前、课中、课后阶段的多元[[ai-feedback-quality|人工智能反馈]]。一项准实验显示，学生制定精确、有专业依据的教学目标的能力有显著提升，产生了可迁移的**D-T-E 模型**（学科需求—技术赋能—评价循环） — 这是面向把智慧教育概念付诸实际教学设计实践的[[educational-development|教师教育者]]的[[discipline-specific-aied|学科特定]]指导。
 
 **为触及而设计。** Halani 的七杠杆框架对每个课程情境提问：当学生独自面对人工智能时，其中哪些仍然运作？像改变分数认证什么、或没有思考就无法完成的任务这样的结构性举措，比告诉学生过程要紧走得更远（[[halani-designing-for-reach-2026|Halani，2026]]）。
 
-**约束工具以保护思维。** 一个为期九周的论辩写作设计编排了由教师界定范围的[[conversational-ai|聊天机器人]] — 它们提问并拒绝生成学生散文 — 而四名高中生从被动的人工智能消费者转变为敢于反驳输出的评价者；与增益同步的是策略性约束，而非不受限制的生成能力（[[making-ai-annoying-constrained-writing-2026|Konradt、Boote 与 Taub（2026）]]）。
+**约束工具以保护思维。** 一个为期九周的[[writing-education|论辩写作]]设计编排了由教师界定范围的[[conversational-ai|聊天机器人]] — 它们提问并拒绝生成学生散文 — 而四名高中生从被动的人工智能消费者转变为敢于反驳输出的评价者；与增益同步的是策略性约束，而非不受限制的生成能力（[[making-ai-annoying-constrained-writing-2026|Konradt、Boote 与 Taub（2026）]]）。
 
-**评分规则引导的提问作为设计杠杆。** [[yasar-llms-iterative-pedagogical-design-2026|Yaşar 等人（2026）]]证明[[rubrics|评分规则]]充当人类教学意图与机器推断之间的中介界面：把评估标准当作可修订的设计制品 — 而非固定工具 — 并与大语言模型迭代地共同精炼它们，使学生设计工作上的大语言模型—人类一致性从 54.75% 提高到 81.25%。为大语言模型设计的评分规则必须平衡精确与灵活 — 太含糊引来自由解释，太僵化则把模型沦为模式匹配 — 而角色感知的提问（教师、同侪评审、基金评审）产生各异的评价性反馈。这把评分规则工程定位为塑造人工智能评价行为的具体学习设计实践，人在环监督仍不可或缺。
+**评分规则引导的提问作为设计杠杆。** [[yasar-llms-iterative-pedagogical-design-2026|Yaşar 等人（2026）]]证明[[rubrics|评分规则]]充当人类教学意图与机器推断之间的中介界面：把评估标准当作可修订的设计制品 — 而非固定工具 — 并与大语言模型迭代地共同精炼它们，使学生设计工作上的大语言模型—人类一致性从 54.75% 提高到 81.25%。为大语言模型设计的评分规则必须平衡精确与灵活 — 太含糊引来自由解释，太僵化则把模型沦为模式匹配 — 而角色感知的提问（教师、同侪评审、基金评审）产生各异的评价性[[feedback|反馈]]。这把评分规则工程定位为塑造人工智能评价行为的具体学习设计实践，人在环监督仍不可或缺。
 
 **面向教学设计的人工智能代理**把该领域延伸到[[agentic-ai|代理式人工智能]]。**[[jeon-isd-agent-bench-2026|ISD-Agent-Bench]]**是第一个标准化的、有理论依据的基准，用于评价基于大语言模型的教学设计代理 — 其 25,795 个情境的情境矩阵（51 个情境变量 × 33 个来自 ADDIE 的 ISD 子步骤）表明，扎根于经典 ISD 框架（ADDIE、Dick & Carey、快速原型 ISD）的代理优于无理论代理，经验地验证了教学设计是一个结构化纪律，而非通用提问任务。代理不只是设计的*构建者*，也是*批评者*：[[ai-web-agents-lesson-design-2025|Wang、Mitchell 与 Piech（2025）]]使用一个自主网络代理，像学生一样浏览一个多步骤的在线课程，在真实学习者参与*之前*评价一个学习设计 — 它对[[student-experience|学生体验]]的描述预测新手将在哪里流失，并浮现可行动的设计反馈，优于每个基线乃至一个模拟的学生群体（在一门全局 CS1 课程上）。这把上线前的、代理式评价框定为人类设计迭代的低成本补充。**[[wang-multi-agent-systems-learning-designers-2025|Wang (2025)]]**与**[[instructional-agents-multi-agent-course-gen|Instructional Agents]]**探索围绕教学设计模型编排基于角色的代理的多代理框架，而**[[ai-tpack-teacher-multi-agent-workflow|AI-TPACK]]**考察教师与代理如何共同应用技术—教学—内容知识。这项工作把教学设计连接到[[benchmark|基准测试]]、[[ai-ed-evaluation|人工智能教育评价]]与大规模[[curriculum-design|课程]]的设计。
 
@@ -104,7 +108,7 @@ Aila 试验为这一模式给出了一个备课时间的数字。在其随机化
 
 设计杠杆实际被使用的频率是可以测量的：一项对 2019 至 2023 年间 71 项教育聊天机器人实证研究的系统综述发现，82% 的部署并未将其设计锚定在任何正式的教育理论或学习理论之上。这使无根基的设计成为已部署领域的属性，而非个别产品的属性——这也正是在工作流中编码教学法、而不是把它留给模型自行裁量的理由（[[tan-learning-companion-critical-reasoning-2026|Tan，2026]]）。
 
-## 面向设计者与开发者的实践指导
+## 实践启示
 
 对教学设计者、课程开发者以及构建人工智能辅助学习体验的工程师而言，知识库的发现转化为可行动的实践。在实践本身之前值得标出一条边界：本页所描述的学习设计是为已知队列设计一门课程，而同样原则被烤进一个将由许多课程 — 由设计者永远不会遇见的人讲授 — 使用的产品中，则是[[educational-technology-developers|教育技术开发者]]的工作，在那里默认值、可配置性与文档承载教学分量：
 
@@ -142,7 +146,7 @@ Fowlin 等人（2026）为决定人工智能在哪里进场增加了一个操作
 
 在 Zhang 及其同事的综述中，设计对效应的调节作用大于技术本身：同样的生成式 AI 能力，在学习者主导时产生 g = 0.92，在自主运行时产生 g = 0.34。因此交互模式是一项设计决策，而不是工具的一项属性（[[zhang-genai-l2-learning-meta-analysis-2026|Zhang 等人，2026]]）。
 
-**一个反思性学习的设计与审计循环。** [[bubnys-sustainable-ai-reflective-learning-2026|Bubnys 等人（2026）]] 提出 SAREL——规定所要的反思能力与一个非 AI 对照项；分配[[agency|学习者控制]]以及一条等效的可及路径；要求反思与核验；在学习之外连同公平、工作量与资源使用一起评价；把证据回灌进重新设计——以此把 AI 支持的反思保持为一个比较性的设计问题，而不是采用所带来的假定收益。这五个阶段是一份未经检验的作者提议，用于提出正确的问题，而不是一种被检验过的方法。
+**一个反思性学习的设计与审计循环。** [[bubnys-sustainable-ai-reflective-learning-2026|Bubnys 等人（2026）]] 提出 SAREL——规定所要的反思能力与一个非 AI 对照项；分配[[agency|学习者控制]]以及一条等效的可及路径；要求[[reflection|反思]]与核验；在学习之外连同公平、工作量与资源使用一起评价；把证据回灌进重新设计——以此把 AI 支持的反思保持为一个比较性的设计问题，而不是采用所带来的假定收益。这五个阶段是一份未经检验的作者提议，用于提出正确的问题，而不是一种被检验过的方法。
 
 **为课程之上与之下的层次而设计。** 一门课程是一个更大系统中的一个层次：其中的学习者带着[[prior-knowledge|先备知识]]与课外义务进入，而周围的机构设定工作量、采购与评估规则。[[learning-environments-as-systems|作为系统的学习环境]]命名了那种把这些层次当作相互作用来对待的立场，于是课程层面所选的工具要对照机构的约束与学习者的实际情况来核查，而不是仿佛课程是封闭的来评价它。
 

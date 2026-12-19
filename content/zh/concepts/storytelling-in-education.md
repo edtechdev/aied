@@ -1,7 +1,7 @@
 ---
 title: 教育中的讲故事
 created: "2026-08-13T18:49:42-04:00"
-updated: "2026-12-09T17:00:00-05:00"
+updated: "2026-12-19T13:30:44-05:00"
 type: concept
 pedagogy: [creativity, motivation, storytelling-in-education, student-engagement]
 technology: [educational-robotics]
@@ -9,10 +9,14 @@ discipline: [language learning]
 level: [k 12]
 confidence: high
 translation_of: concepts/storytelling-in-education
-source_updated: "2026-11-30T07:23:40-05:00"
+source_updated: "2026-12-15T07:57:47-05:00"
 translation_note: "本页是英文页面的机器翻译，尚未经母语者审校。"
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: translation
+    date: "2026-12-19"
+    agent: hermes-agent
   - model: stepfun/step-5-preview:free
     role: translation
     date: "2026-10-09"
@@ -27,7 +31,7 @@ connected_articles: [motibo-digital-storytelling-robots-motivation-2026, robobud
 
 *本页是英文页面的机器翻译，尚未经母语者审校。*
 
-> **教育中的讲故事（Storytelling in education）** — 把叙事作为一种 [[pedagogy|pedagogical]] 工具使用，以吸引学习者、传达意义，并支持知识建构、创造力与情感联结。讲故事是学习者理解世界的一种自然而富有动机的方式，它正日益与技术——包括 AI 与 [[educational-robotics|social robots]]——结合，以创造交互的、自适应的叙事体验。数字的与由机器人中介的讲故事，可以增添传统（纸本或幻灯片）讲故事所不具备的交互性、[[personalized-learning|personalization]] 与具身性。
+> **教育中的讲故事（Storytelling in education）** — 把叙事作为一种 [[pedagogy|pedagogical]] 工具使用，以吸引[[learners|学习者]]、传达意义，并支持知识建构、创造力与情感联结。讲故事是学习者理解世界的一种自然而富有动机的方式，它正日益与技术——包括 AI 与 [[educational-robotics|social robots]]——结合，以创造交互的、自适应的叙事体验。数字的与由机器人中介的讲故事，可以增添传统（纸本或幻灯片）讲故事所不具备的交互性、[[personalized-learning|personalization]] 与具身性。
 
 ## 值得思考的问题
 
@@ -43,7 +47,7 @@ connected_articles: [motibo-digital-storytelling-robots-motivation-2026, robobud
 
 ## 讲故事如何出现在本知识库的研究中
 
-- **机器人中介的讲故事：** [[motibo-digital-storytelling-robots-motivation-2026|MotiBo]] 使用一台类人的交互式数字讲故事机器人，发现其行为与认知投入相比纸本与 PowerPoint 方法有显著提升；[[robobuddy-llm-social-robots-classroom-2025|RoboBuddy]] 让教师用 [[curriculum-design|curriculum]] 内容创建由 LLM 驱动的、基于情境的讲故事活动。
+- **机器人中介的讲故事：** [[motibo-digital-storytelling-robots-motivation-2026|MotiBo]] 使用一台类人的交互式数字讲故事机器人，发现其行为与认知投入相比纸本与 PowerPoint 方法有显著提升；[[robobuddy-llm-social-robots-classroom-2025|RoboBuddy]] 让[[teacher-role|教师]]用 [[curriculum-design|curriculum]] 内容创建由 LLM 驱动的、基于情境的讲故事活动。
 
 - **投入增益有大小，而动机并未跟上。** MotiBo 在行为投入与认知投入上分别比纸本与 PowerPoint 领先 27.06% 与 30.00%（两者 p < .05），而内在动机上升 20.21%，未达到显著（p = .07）。投入动了，动机没有越过门槛，而且这项为期五天的准实验没有测量学习结果（[[motibo-digital-storytelling-robots-motivation-2026|Fung & Lui, 2026]]）。
 
@@ -60,6 +64,15 @@ connected_articles: [motibo-digital-storytelling-robots-motivation-2026, robobud
 - **故事是评价的框架，而不只是输出的归宿。**在一所土耳其幼儿园，22 名儿童与一位替他们写下每一条图像提示的教师一起制作图画书。他们对生成图像的判断关乎故事契合——四张候选里班级要留下哪一张、"像飞行员"这样的额外物件是否该有、某张图是否因为缺少所要求的某朵花而难看——这些判断与"戴眼镜的蝴蝶不可能存在"这类合理性判断并列（[[konca-preschool-genai-storytelling-ai-literacy-2026|Konca 与 Yigit-Gencten，2026]]）。讲故事给了这个班级逐个特征检视输出的理由，也正是这一点，让他们的推理对工具变得可见。
 
 讲故事与 [[student-engagement|学生参与]]、[[motivation|动机]]、[[creativity|创造力]]、[[educational-robotics|教育机器人（Robots in education）]]、[[language-learning|语言学习]]、[[social-emotional-learning|社会情感学习]] 以及 [[educational-robotics|教育机器人（Robots in education）]] 相连。
+
+## 对实践的启示
+
+- 教师可以让学生保留顺序与强调的选择，而让建议工具提供细节，因为句子层面的作者身份在共创后保留了下来，但叙事结构没有。
+- 教学设计者可以检查生成故事的结构与连贯性，而不是其打磨程度或长度，生成小说正是在这些方面得分最弱。
+- 课程设计者可以让故事本身成为检验，要求学生判断一幅图像或一个情节转折是否适合叙事，这给了他们一个仔细检视输出的理由。
+- 教师发展者可以向教师展示口述、绘画与听写的保作者身份路线，然后再为写作困难的学生默认使用生成文本。
+- 管理者可以在购买机器人讲故事者之前要求一个超出参与度的学习测量，因为迄今报告的参与增益没有伴随这样的测量。
+- 研究者可以同时报告叙事性与理解以及参与度，并把一个不显著的动机结果当作发现的一部分。
 
 ## 常见误解
 

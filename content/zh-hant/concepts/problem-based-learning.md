@@ -1,9 +1,9 @@
 ---
 title: 問題導向學習
 created: "2026-12-09T04:13:18-05:00"
-updated: "2026-12-09T04:13:18-05:00"
+updated: "2026-12-19T13:30:44-05:00"
 translation_of: "concepts/problem-based-learning"
-source_updated: "2026-11-29T09:15:00-05:00"
+source_updated: "2026-12-15T07:57:47-05:00"
 translation_note: "此頁面為英文頁面的機器翻譯，尚未經母語者審閱。"
 contributors: [editor]
 type: concept
@@ -17,6 +17,10 @@ connected_concepts: [project-based-learning, case-based-learning, active-learnin
 connected_articles: [chen-pbl-pjbl-genai-meta-analysis-2026, pbl-structural-conditions-ai-2026, educators-engagement-ai-pbl-review-2026, genai-simulate-patient-history-pbl-2026, learn-framework-responsible-genai-pbl-2026, ai-enhanced-pbl-chatgpt-scaffolding-2026, pbl-biomedical-engineering-genai-2026, ai-pbl-computational-thinking-2026, genai-counter-learner-groupthink-2025, dai-chatbots-problem-posing-primary-2026, jiang-chatgpt-inquiry-steam-review-2026, kim-ai-productive-failure-adult-2026, puech-pedagogical-steering-llm-productive-failure-2025, rhaimi-productivemath-2025, genai-scenario-based-healthcare-education-2026, chen-osman-preservice-physics-tpack-ctd-pbl-2026, facilitator-vs-ai-mediated-pbl-pharmacology-2026]
 connected_faqs: [ai-help-hurt-collaborative-learning]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: translation
+    date: "2026-12-19"
+    agent: hermes-agent
   - model: deepseek/deepseek-v4.1-flash-1017
     role: translation
     date: "2026-12-09"
@@ -49,10 +53,10 @@ PBL 起源於醫學教育（McMaster University，1960 年代），此後擴展�
 - **AI 提高了問題複雜度的上限。** 同一論證也主張，AI 擴大了 PBL 所能觸及的問題類別，使「棘手問題」與複雜的真實世界案例對過去無法觸及的學生成為可及。
 - **成品即代理的問題。** AI 切斷了所繳交成品與產出它的[[student-engagement|學生投入]]之間的連結——這正是 PBL 擅長處理的問題，因為它評量的是*歷程*與所展現的理解，而不只是成品。這把 PBL 連接到[[authentic-assessment|真實性評量]]與[[process-oriented-assessment|歷程本位評量]]，也連接到[[cognitive-offloading|過度依賴]]的文獻。
 
-把生成式 AI 支持的 PBL 與專題導向學習合併考量的三層次統合分析，刻意把成品與解題表現放在另一個獨立的模型中，正因為它衡量的是人機協作的產出，而不是內化的學習；而該估計值是回顧者所報告的最大值（g = 1.958），卻只建立在六項研究之上，且其近似 95% 預測區間為 [−0.740, 4.656]、跨越零——這正是上述「成品即代理」告誡的[[quantitative-research|量化]]形態（[[chen-pbl-pjbl-genai-meta-analysis-2026|Chen et al. 2026]]）。
+把生成式 AI 支持的 PBL 與專題導向學習合併考量的三層次統合分析，刻意把成品與解題表現放在另一個獨立的模型中，正因為它衡量的是人機協作的產出，而不是內化的學習。該估計值是回顧者所報告的最大值（g = 1.958），卻只建立在六項研究之上，且其近似 95% 預測區間為 [−0.740, 4.656]、跨越零——這正是上述「成品即代理」告誡的[[quantitative-research|量化]]形態（[[chen-pbl-pjbl-genai-meta-analysis-2026|Chen et al. 2026]]）。
 - **ChatGPT 作為[[scaffolding|適性鷹架]]。** [[ai-enhanced-pbl-chatgpt-scaffolding-2026|La Sunra 等人（2026）]]顯示，ChatGPT 在 AI 增強的 PBL 架構中被整合為適性鷹架，以改善 K-12（120 位八年級學生）的[[critical-thinking|批判性思考]]與[[personalized-learning|個人化學習]]。這種做法把 AI 視為 PBL 內部的支持，而不是答案機器。
 - **能注入爭議的代理可反制團體迷思。** 一個生成式 AI 代理在跨專業 PBL 課程的三個設定時點發聲，引入具爭議性的觀點，學生表示反駁它讓他們有一種社會上可被接受的發言方式，而即使他們拒絕代理的回應，這種分歧仍激發了反思（[[genai-counter-learner-groupthink-2025|Wiss 等人（2025）]]）。
-- **職前師資培育的準實驗證據。** [[chen-osman-preservice-physics-tpack-ctd-pbl-2026|Chen 與 Osman（2026）]]比較為期八週的 AI 支持 CTD-PBL 模組與傳統教學，對象是 130 位三年級職前[[physics-education|物理]]教師（每組 65 位），DeepSeek 透過任務特定的提示範本作為有界的鷹架——生成課堂構想、組織資源、比較解釋、提供同儕回饋提示與規劃修訂——且每一項 AI 產出都必須通過內容正確性、教學適切性、可行性與[[ethics|倫理]]的查核，才能進入教學成品。修習該模組的組別在後測的[[tpack|TPACK]]較高（M = 4.04 vs. 3.40，d = 1.02），知覺的[[problem-solving|協作問題解決]]也較高（M = 3.62 vs. 3.05，d = 0.88），而最大的交互作用效果落在共享知識建構與社會調節上——正是上述結構論證預期 AI 應予強化而非繞過的協作歷程面向。作者明確指出，AI 並未被隔離為獨變項：差異化的改變附著於整個條件，即問題導向任務、結構化協作、[[teacher-role|教師]]鷹架、[[peer-assessment|同儕回饋]]與反思性修訂的組合，而兩項結果都是[[self-report-measures|自陳]]的知覺，而非觀察到的實務。
+- **職前師資培育的準實驗證據。** [[chen-osman-preservice-physics-tpack-ctd-pbl-2026|Chen 與 Osman（2026）]]比較為期八週的 AI 支持 CTD-PBL 模組與傳統教學，對象是 130 位三年級職前[[physics-education|物理]]教師（每組 65 位），DeepSeek 透過任務特定的提示範本作為有界的鷹架——生成課堂構想、組織資源、比較解釋、提供同儕[[feedback|回饋]]提示與規劃修訂。每一項 AI 產出都必須通過內容正確性、教學適切性、可行性與[[ethics|倫理]]的查核，才能進入教學成品。修習該模組的組別在後測的[[tpack|TPACK]]較高（M = 4.04 vs. 3.40，d = 1.02），知覺的[[problem-solving|協作問題解決]]也較高（M = 3.62 vs. 3.05，d = 0.88），而最大的交互作用效果落在共享知識建構與社會調節上——正是上述結構論證預期 AI 應予強化而非繞過的協作歷程面向。作者明確指出，AI 並未被隔離為獨變項：差異化的改變附著於整個條件，即問題導向任務、結構化協作、[[teacher-role|教師]]鷹架、[[peer-assessment|同儕回饋]]與反思性修訂的組合，而兩項結果都是[[self-report-measures|自陳]]的知覺，而非觀察到的實務。
 - **負責任使用架構。** [[learn-framework-responsible-genai-pbl-2026|Uden & Hwang（2026）]]提出受神經科學啟發的 **LEARN** 架構（[[lifelong-learning|終身學習]]、投入、主動處理、反思、神經科學本位設計），為 PBL 內的生成式 AI 使用提供倫理基礎，以反制[[cognitive-offloading|認知卸載]]與誠信的侵蝕。
 - **領域實作。** 針對[[engineering-education|生醫工程]]的 PBL 架構運用生成式 AI 於摘要與程式撰寫支援，並附上可重製的套件（[[pbl-biomedical-engineering-genai-2026|Nnamdi 等人 2026]]）；AI 支持的 PBL 增強[[computational-thinking|運算思維]]，其應用場景為[[educational-robotics|教育機器人]]（[[ai-pbl-computational-thinking-2026|AI 支持的 PBL 與運算思維]]）；生成式 AI 驅動的虛擬病人支持病史詢問教學（[[genai-simulate-patient-history-pbl-2026|Mool 等人 2026]]）。
 - **證據綜整。** [[educators-engagement-ai-pbl-review-2026|Amdan 等人（2026）]][[meta-analysis-systematic-review|系統性回顧]] 50 項研究（2015–2024），探討教育者在 PBL 中與 AI 的互動，並以[[human-ai-collaboration|人機互動]]架構為框架。
@@ -77,6 +81,21 @@ PBL 與[[project-based-learning|專題導向學習]]密切相關——兩者都�
 ### 生產性失敗與 PBL
 
 [[productive-failure|生產性失敗（PF）]]與 PBL 共享[[constructivist|建構主義]]核心——[[learners|學習者]]在教學之前先接觸問題——但結構不同：PF 刻意保留教學與鷹架，直到學習者費力生成解決方案*之後*才提供，而 PBL 則在整個過程中嵌入促進。AI 時代的 PF 文獻直接說明 AI 在問題導向情境中應如何行事：[[kim-ai-productive-failure-adult-2026|Kim 等人（2026）]]顯示，AI 應在 PF 各階段以非指令式支持保留[[desirable-difficulties|生產性掙扎]]；[[puech-pedagogical-steering-llm-productive-failure-2025|Puech 等人（2025）]]證明[[llm|LLM]] [[intelligent-tutoring|家教]]可被引導為保留答案並引出多次解題嘗試；而 [[rhaimi-productivemath-2025|ProductiveMath]] 運用 AI 協助設計高品質的 PF／PBL 式問題。這項設計問題——AI 何時該給出問題、提示或答案——為兩種[[pedagogy|教學法]]所共享。
+
+## 對實務的意涵
+
+教師可以在學生打開 AI 之前先設定評量標準，並在最後的選擇階段撤除工具，使在候選解法之間做選擇成為被評量的任務，而不是生成其中一個解法。
+
+當 AI 承擔內容傳遞時，教師可以指派一位促進者明確負責團體動力與批判性思考，因為在藥理學試驗中，與 AI 中介條件不相符的正是這些結果。
+
+教學設計者可以用任務特定的範本與一個驗證步驟來界定助理的範圍，使生成的課堂構想、資源或解釋在進入成品之前，必須通過正確性、教學適切性與可行性檢查。
+
+評量設計者可以評分探究紀錄、提示、修訂與逐次嘗試，而不只是提交的成品，因為打磨好的成品不再顯示產出它的努力。
+
+課程設計者可以把共享知識建構與社會調節任務寫進小組序列，因為職前物理研究發現其最大的效果落在那些歷程向度上。
+
+師資發展人員可以訓練促進者判斷助理何時該提供問題、提示或答案，借重生產性失敗的發現——非指令式支持保住了生產性掙扎。
+
 
 ## 常見誤解
 

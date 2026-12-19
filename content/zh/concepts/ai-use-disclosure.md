@@ -1,7 +1,7 @@
 ---
 title: AI 使用与披露声明
 created: "2026-08-27T11:17:52-04:00"
-updated: "2026-12-13T23:30:50-05:00"
+updated: "2026-12-19T13:30:44-05:00"
 type: concept
 technology: [generative-ai]
 assessment: [assessment, academic-integrity]
@@ -11,10 +11,14 @@ level: [higher ed]
 confidence: high
 institutions: [educational-policy-ai]
 translation_of: concepts/ai-use-disclosure
-source_updated: "2026-12-13T09:55:00-05:00"
+source_updated: "2026-12-15T17:05:00-05:00"
 translation_note: "本页是英文页面的机器翻译，尚未经母语者审校。"
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: translation
+    date: "2026-12-19"
+    agent: hermes-agent
   - model: meituan/longcat-2.5:free
     role: translation
     date: "2026-11-24"
@@ -33,7 +37,7 @@ connected_articles: [liu-genai-truthful-declaration-tpb-deterrence-2026, wu-lam-
 
 *本页是英文页面的机器翻译，尚未经母语者审校。*
 
-> **AI 使用与披露声明（AI use and disclosure statements）** — 通过这些政策、声明与实践，学习者被要求（或选择）披露他们在学术工作中对 [[generative-ai|生成式 AI]] 的使用。也被称为 AI 使用声明、AI 披露声明或 [[explainable-ai|透明性]]声明，这些机制位于 [[academic-integrity|学术诚信]]、[[ethics|伦理]]、[[trust|信任]] 与 AI 时代的 [[assessment|评估]] 的交叉点上。本知识库的 [[research-methods-aied|研究]]表明，披露远非中立的管理手续：它受惩罚恐惧、模糊政策、执行不一致、同伴规范、污名与自我控告的心理代价所塑造，并与 [[self-regulated-learning|自我调节学习]] 与 [[help-seeking|求助行为（Help-Seeking）]] 深度纠缠。
+> **AI 使用与披露声明（AI use and disclosure statements）** — 通过这些政策、声明与实践，[[learners|学习者]]被要求（或选择）披露他们在学术工作中对 [[generative-ai|生成式 AI]] 的使用。也被称为 AI 使用声明、AI 披露声明或 [[explainable-ai|透明性]]声明，这些机制位于 [[academic-integrity|学术诚信]]、[[ethics|伦理]]、[[trust|信任]] 与 AI 时代的 [[assessment|评估]] 的交叉点上。本知识库的 [[research-methods-aied|研究]]表明，披露远非中立的管理手续：它受惩罚恐惧、模糊政策、执行不一致、同伴规范、污名与自我控告的心理代价所塑造，并与 [[self-regulated-learning|自我调节学习]] 与 [[help-seeking|求助行为（Help-Seeking）]] 深度纠缠。
 
 ## 值得思考的问题
 
@@ -56,11 +60,11 @@ AI 使用声明要求或邀请学生陈述是否以及如何在某次作业中�
 
 披露是使 AI 辅助工作*可见*从而可治理的机制——它是 [[academic-integrity|学术诚信]] 的对位面，也是师生之间 [[trust|信任]] 的前提。没有关于 AI 使用的透明度，教育者无法区分正当支持与不当行为、校准 [[feedback|反馈]]、或察觉公平缺口。但研究表明，披露同时也是一个**[[affective-computing|情感]]与社会过程**，而不只是政策过程。
 
-另一条轴线来自语言教师教育：那里要问的不是使用是否被声明，而是生成的形式是否被置于可供检验的位置。Tafazoli 与 Stockwell（2026）区分了公开生成性（public generativity）——一项贡献保持可见、对修订开放——与隐性生成性（hidden generativity）——生成的形式在没有可问责披露的情况下，悄然替代了学习者具有后果的推理（[[tafazoli-humanising-genai-language-teacher-education-2026|Tafazoli 与 Stockwell，2026]]）。他们有意把它与隐私和许可分开：私下的起草可以是发展性的，而当输出未经质询就被接受时，一间课堂同样可以容纳隐性生成性。按这种读法，声明是可问责性的证据，而不是可问责性本身。
+另一条轴线来自语言[[teacher-education|教师教育]]：那里要问的不是使用是否被声明，而是生成的形式是否被置于可供检验的位置。Tafazoli 与 Stockwell（2026）区分了公开生成性（public generativity）——一项贡献保持可见、对修订开放——与隐性生成性（hidden generativity）——生成的形式在没有可问责披露的情况下，悄然替代了学习者具有后果的推理（[[tafazoli-humanising-genai-language-teacher-education-2026|Tafazoli 与 Stockwell，2026]]）。他们有意把它与隐私和许可分开：私下的起草可以是发展性的，而当输出未经质询就被接受时，一间课堂同样可以容纳隐性生成性。按这种读法，声明是可问责性的证据，而不是可问责性本身。
 
 ## 研究显示了什么
 
-- **价值与低报并存。** 在一项 La Trobe 的调查中，50 名受访者中有 64% 认为申报 AI 使用有价值，55 人中有 60% 表示它促使了反思，然而 50 人中有 38% 承认自己低报了使用（[[ai-declarations-education-scoping-2026|Bellamy、Ross 与 Harris，2026]]）。
+- **价值与低报并存。** 在一项 La Trobe 的调查中，50 名受访者中有 64% 认为申报 AI 使用有价值，55 人中有 60% 表示它促使了[[reflection|反思]]，然而 50 人中有 38% 承认自己低报了使用（[[ai-declarations-education-scoping-2026|Bellamy、Ross 与 Harris，2026]]）。
 - **披露罕见且由焦虑驱动。** 跨研究来看，多数学生不向教师披露 AI 使用。[[kirsanov-beyond-detection-ai-online-assessments-2026|Kirsanov et al. (2026)]] 发现只有约 34% 的经济学学生承认使用 AI，披露更为罕见，由"惩罚焦虑"驱动。[[vetter-hidden-cost-disclosure-genai-2026|Vetter et al. (2026)]] 发现 66% 的学生从不或很少披露，首要原因是学业受罚的恐惧。[[gonsalves-student-non-compliance-ai-declarations-2025|Gonsalves (2025)]] 记录了国王学院 [[business-education|商学院]]对强制性声明的 **74% 不遵从**。
 - **模糊与惩罚性政策驱动隐瞒。** 当 AI 使用政策不清、无执行或为禁令时，学生隐藏使用而非参与。"特定情境下有限使用"的政策最能预测披露；"不允许"或"不知道有政策"的政策预测隐瞒。研究反复呼吁清晰、一致、协作共建的政策。
 - **重要之处是义务，而不只是罚则。**两条意图相同的规则把披露与隐瞒分开：[[mehreen-genai-policy-wording-2026|Mehreen 等（2026）]]发现，以"不诚实"作框定的措辞与学生隐藏其使用相关，而让学生对不准确的输出负责，则与所有权和透明相关。
@@ -68,7 +72,7 @@ AI 使用声明要求或邀请学生陈述是否以及如何在某次作业中�
 - **披露与自我调节学习纠缠在一起。** [[chang-should-i-tell-my-teacher-ai-disclosure-2026|Chang et al. (2026)]] 把教师导向的披露解读为适应性求助——使帮助可见并引来外部校准——而隐瞒（尤其在重度 AI 使用者中）类似于适应不良的调节。结构化的形成性披露可以促进有效自我调节所特有的 [[metacognition|元认知]]反思与伦理推理。
 - **威慑结构因对象而分裂。** 在 466 名学生中，确信不披露会被发现与更有利的态度相关（β = 0.643），而确信声明会暴露不当使用则与更不利的态度相关（β = −2.175），且更重的不披露惩罚与态度和控制感均呈负相关。关于不当使用的估计建立在共线预测变量之上（方差膨胀高于 9），因此并不稳定（[[liu-genai-truthful-declaration-tpb-deterrence-2026|Liu 等，2026]]）。
 - **披露规范因学科、语言与情境而异。** 教育、社科与 [[stem-education|STEM]]/健康学科学生比商科学生披露更多；单语学生可能比 [[multilingual-learning|多语]]学生披露更少。一项研究中国际学生披露更少，引发 [[equity-in-ai-education|公平]]关切。披露规范不会随学业进展自动形成。
-- **披露规范在专业项目中尚未定局。** [[gutowski-hurley-genai-policy-legal-education-2025|Gutowski and Hurley (2025)]] 报告，ABA 认可的美国法学院对是否任何 AI 使用都必须披露意见不一，描述了学生提交给教师的披露表格，并发现对学术或课堂写作应如何引用 AI 无共识——《蓝皮书》本身保持沉默。他们还预言，披露最终会像指出学生用过搜索引擎一样显得无意义，这是对当下所写规则保质期的告诫，并将规范问题扎根于 [[legal-education|法律教育]]。
+- **披露规范在专业项目中尚未定局。** [[gutowski-hurley-genai-policy-legal-education-2025|Gutowski and Hurley (2025)]] 报告，ABA 认可的美国法学院对是否任何 AI 使用都必须披露意见不一，描述了学生提交给教师的披露表格，并发现对学术或课堂[[writing-education|写作]]应如何引用 AI 无共识——《蓝皮书》本身保持沉默。他们还预言，披露最终会像指出学生用过搜索引擎一样显得无意义，这是对当下所写规则保质期的告诫，并将规范问题扎根于 [[legal-education|法律教育]]。
 
 ### 披露不是检测机制
 
@@ -82,7 +86,7 @@ AI 使用声明要求或邀请学生陈述是否以及如何在某次作业中�
 
 [[student-perspectives-ai-writing-grading-2026|AlGhamdi (2026)]] 对披露效应本身提供了一个暗示性的检验。同一门课程进行了一项盲法研究（AlGhamdi 2024）与一项透明研究，只有透明组明确限定了 AI 的角色并质疑评价权威。由于组别与年份不同，作者称这一对照是暗示性的而非因果的，但论证披露充当了教学提示而非免责声明——它把反馈从理所当然的行为转变为反思的对象，且没有脱离或抗拒的迹象。
 
-通过调查最具创新性的 50 所美国大学的生成式 AI 指引，[[qian-governing-genai-higher-ed-policy-2026|Qian (2026)]] 把披露定位在帮助与虚假陈述的边界上：在 AI 被允许之处，机构指示学生承认、引用或以其他方式记录 AI 协助，而非把输出呈现为完全自产，而掌握引用与来源规范权威的是图书馆——而非诚信办公室。MIT 图书馆的"AI 不是作者、作者有责任记录工具如何贡献"的框定即体现了这一模式，Qian 同时把披露读作一种诚信规范、一种在提交前降低模糊性的设计原则，以及与问责、[[equity-in-ai-education|公平]]、[[privacy|隐私]] 并列的四大诚信支柱之一。这正是上文所述的非司法鉴证式用途，也是 Qian 建议把图书馆制度化为引用权威、而非扩大检测的原因。
+通过调查最具创新性的 50 所美国[[higher-ed|大学]]的生成式 AI 指引，[[qian-governing-genai-higher-ed-policy-2026|Qian (2026)]] 把披露定位在帮助与虚假陈述的边界上：在 AI 被允许之处，机构指示学生承认、引用或以其他方式记录 AI 协助，而非把输出呈现为完全自产，而掌握引用与来源规范权威的是[[libraries|图书馆]]——而非诚信办公室。MIT 图书馆的"AI 不是作者、作者有责任记录工具如何贡献"的框定即体现了这一模式，Qian 同时把披露读作一种诚信规范、一种在提交前降低模糊性的设计原则，以及与问责、[[equity-in-ai-education|公平]]、[[privacy|隐私]] 并列的四大诚信支柱之一。这正是上文所述的非司法鉴证式用途，也是 Qian 建议把图书馆制度化为引用权威、而非扩大检测的原因。
 
 - **披露带有信任惩罚，合法性是所论证的机制。** 在十三项实验中，多数为美国在线小组成员并汇总为 4,093 个观测（θ = 0.81, z = 10.52, 95% CI [0.66, 0.96]），披露 AI 使用的行为者比保持沉默者更不受信任（[[obhdp-ai-disclosure-erodes-trust-2025|Schilke and Reimann (2025)]]）。该效应在六种披露框定、一位已知 AI 已被使用的评价者、以及强制与自愿两种制度下均存活。它是上文调查发现——总是披露的学生面临高出三倍的被指控几率——的实验对应面：透明本身使披露者付出代价。该论文唯一面向学生的结果是，当教授披露用[[automated-assessment|AI 评分]]时，学生对该教授的信任更低。
 
@@ -105,6 +109,15 @@ AI 使用声明要求或邀请学生陈述是否以及如何在某次作业中�
 ## 关联
 
 AI 使用与披露位于 [[academic-integrity|学术诚信]]（其母关切）、[[ethics|伦理]]、[[trust|信任]] 与 [[trust-calibration|信任校准]]（披露作为一种脆弱性的行动）、[[governance|AI 治理]] 与 [[educational-policy-ai|教育人工智能政策]]（制度政策框架）、以及 [[assessment|评估]]（披露被操作化之处）的交叉点。它连接到 [[ai-literacy|AI 素养]]（学生需要理解披露什么、如何披露）、[[self-regulated-learning|自我调节学习]] 与 [[help-seeking|求助行为（Help-Seeking）]]（披露作为可见的求助）、以及 [[equity-in-ai-education|公平性]]（差异化披露）。它与 [[ai-misuse-learning-harm|AI 误用与学习损害]]（披露意在使之可见的伤害）和 [[ai-detection|人工智能检测]]（披露框架日益取代的检测式替代方案）不同但相关。
+
+## 实践启示
+
+- 教师可以把授权放在提交之前，请学生在使用 AI 之前先咨询自己，这样后来的声明记录的是一个获批的计划，而不是一次招供。
+- 管理者可以发布可接受使用及其声明方式的具体示例，并在各门课程之间保持一致，让学生不再把许可读作陷阱。
+- 考核设计者可以以对模型、输入与评价的结构化声明取代复选框表格，让表格用于引发反思，而不是用于抓出滥用。
+- 教师发展者可以培训教职员把已声明的使用当作对话的背景，而不是不当行为的证据，因为检测的承诺超出了它所能兑现的。
+- 教师可以清楚地说明披露会如何影响评分，并向学生保证诚实的报告不会受罚，因为对制裁的恐惧驱动了隐藏。
+- 政策制定者可以把引用与来源标准交给图书馆，并要求机构在学生接受 AI 协助的考核时告知学生并征得同意。
 
 ## 常见误解
 

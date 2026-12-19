@@ -1,12 +1,16 @@
 ---
 title: 教學法與教學策略
 created: "2026-12-09T04:28:17-05:00"
-updated: "2026-12-12T12:21:14-05:00"
+updated: "2026-12-19T13:30:44-05:00"
 translation_of: "concepts/pedagogy"
-source_updated: "2026-12-11T21:48:23-05:00"
+source_updated: "2026-12-15T07:57:47-05:00"
 translation_note: "此頁面為英文頁面的機器翻譯，尚未經母語者審閱。"
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: translation
+    date: "2026-12-19"
+    agent: hermes-agent
   - model: deepseek/deepseek-v4.1-flash-1017
     role: translation
     date: "2026-12-09"
@@ -30,7 +34,7 @@ connected_articles: [genai-didactic-pedagogical-mediator-2026, pedagogy-first-te
 - 任何 AI 工具都編碼了一套教學法，不管設計者有沒有說出來。拿一個只會回答問題的[[conversational-ai|聊天機器人]]來看——它正在悄悄實施什麼教學法，而那是有意的嗎？
 - 同一個[[generative-ai|生成式 AI]] 在一種教學法下可以是鷹架，在另一種下是蘇格拉底式夥伴，在第三種下是答案產生器。你能描述一個工具被這樣三種不同用法使用的樣子嗎？
 - 證據顯示，AI *如何*被使用，和它*是否*被使用一樣要緊。你觀察過同一個 AI 幫助一個班、卻傷害另一個班嗎？差別在哪裡？
-- 如果你要建議一所學校採購 AI 工具，你會問哪些問題，來挖出它內建的教學法——而不只是它的功能清單？
+- 如果你要建議一所[[k-12|學校]]採購 AI 工具，你會問哪些問題，來挖出它內建的教學法——而不只是它的功能清單？
 - 想一個你試過的學習者中心策略（主動、協作、專案式）。它為什麼奏效，或為什麼失敗，而一個 AI 工具可能怎麼改變那個結果？
 
 ## 引言
@@ -44,7 +48,7 @@ connected_articles: [genai-didactic-pedagogical-mediator-2026, pedagogy-first-te
 - **學習者中心與主動取徑。** [[active-learning|主動學習]]（學生投入做與想，而非被動接收）、[[project-based-learning|專案式學習]]（透過延伸專案學習）、[[experiential-learning|體驗式學習]]（透過直接經驗學習）與[[learning-by-teaching|以教促學]]（透過向他人解釋來學習）。
 - **協作與社會取徑。** [[collaborative-learning|協作學習]]（透過[[group-work|小組工作]]學習）、[[sociocultural-learning|社會文化學習]]（透過社會參與與中介學習）與[[socratic-method|蘇格拉底式提問]]（透過引導式對話與提問學習）。
 - **經驗本位取徑。** [[experiential-learning|體驗式學習]]（透過直接經驗與反思學習）、[[situated-learning|情境學習]]（在真實脈絡中學習）與[[embodied-learning|具身學習]]（透過身體／具身互動學習）。
-- **結構化與引導式取徑。** [[scaffolding|鷹架]]（暫時、逐漸撤除的支援）、[[learning-design|學習設計]]（系統性的教學設計）、[[self-regulated-learning|自我調節學習]]（學習者主導自己的學習）與[[sociocultural-learning|社會文化學習]]（包含結構化、教師引導的社會文化支持）。
+- **結構化與引導式取徑。** [[scaffolding|鷹架]]（暫時、逐漸撤除的支援）、[[learning-design|學習設計]]（系統性的教學設計）、[[self-regulated-learning|自我調節學習]]（[[learners|學習者]]主導自己的學習）與[[sociocultural-learning|社會文化學習]]（包含結構化、教師引導的社會文化支持）。
 - **線上與遠距教學法。** [[online-teaching-and-learning|線上教學與學習]] 本身就是一種教學脈絡，而不只是傳遞管道：媒介形塑了哪些策略可行（[[active-learning|主動學習]]為非同步論壇重新構想、[[collaborative-learning|協作學習]]透過數位討論、[[intelligent-tutoring|家教代理]]取代面對面互動）。在這個媒介中，AI 同時帶來新機會（可規模化的[[personalized-learning|個人化]]、隨時在線的支援）與新風險（[[academic-integrity|學術誠信]]、[[cognitive-offloading|認知卸載]]），使教學意圖成為決定性的因素。
 - **動機與[[student-engagement|投入]]取徑。** [[game-based-learning|遊戲式學習]]（透過遊戲學習）、[[self-determination-theory|自我決定論]]（支持自主、勝任與關聯）與[[motivation|動機]]導向策略。
 - **[[equity-in-ai-education|公平]]意識的教學法。** [[culturally-relevant-pedagogy|文化回應教學]]、[[universal-design-for-learning|通用學習設計]]、[[critical-pedagogy|批判教學法]]與[[inclusive-learning|融合學習]]，確保策略服務多元學習者。
@@ -57,11 +61,11 @@ connected_articles: [genai-didactic-pedagogical-mediator-2026, pedagogy-first-te
 
 [[research-methods-aied|研究]] 從幾個方向檢視 AI 與教學交會處的教學法：
 
-- **AI 作為教學代理。** AI 工具體現教學法——一個[[intelligent-tutoring|家教]]若建立在[[socratic-method|蘇格拉底式提問]]上，會促使學習者推理，而一個產生答案的聊天機器人可能預設直接提供（關於教學立場為何要緊，見[[reducing-ai-misuse|減少 AI 誤用]]）。[[agentic-ai|代理式 AI]] 文獻顯示，把代理扎根於教學設計理論，表現優於原始的[[prompt-engineering|提示]]。[[genai-didactic-pedagogical-mediator-2026|Moganadas 等人（2026）]] 正式重新界定這個角色：他們不採「教師—[[student-modeling|學生模型]]」的二元關係、把 GenAI 當成外部補充或威脅，而是提出嵌套的**教師—學生—GenAI 三元模型**，其中 GenAI 在由機構與利害關係人治理的共享教學中介空間內，扮演有界的*教學中介者*——由此得出五項可研究的命題：學習中介、教師角色轉變、AI 素養與學習者能動性、AI 透明的[[process-oriented-assessment|過程導向評量]]，以及機構[[governance|治理]]。
+- **AI 作為教學代理。** AI 工具體現教學法——一個[[intelligent-tutoring|家教]]若建立在[[socratic-method|蘇格拉底式提問]]上，會促使學習者推理，而一個產生答案的聊天機器人可能預設直接提供（關於教學立場為何要緊，見[[reducing-ai-misuse|減少 AI 誤用]]）。[[agentic-ai|代理式 AI]] 文獻顯示，把代理扎根於教學設計理論，表現優於原始的[[prompt-engineering|提示]]。[[genai-didactic-pedagogical-mediator-2026|Moganadas 等人（2026）]] 正式重新界定這個角色。他們不採「教師—[[student-modeling|學生模型]]」的二元關係、把 GenAI 當成外部補充或威脅，而是提出嵌套的**教師—學生—GenAI 三元模型**，其中 GenAI 在由機構與[[stakeholders|利害關係人]]治理的共享教學中介空間內，扮演有界的*教學中介者*。這由此得出五項可研究的命題：學習中介、教師角色轉變、AI 素養與學習者能動性、AI 透明的[[process-oriented-assessment|過程導向評量]]，以及機構[[governance|治理]]。
 - **扎根是結構性的，不是文體性的。** 在 [[jeon-isd-agent-bench-2026|ISD-Agent-Bench]] 的 25,795 個生成教學設計情境中，結合古典 ISD 架構與推理的代理，表現優於只有理論或只有技法的配置，顯示教學扎根是架構上的優勢，而不是一種提示文體。
 - **教學法決定 AI 的效果。** 一個反覆出現的發現是，AI *如何*被使用，和它*是否*被使用一樣要緊。[[instructional-guidance-genai-learning|教學引導研究]] 與[[generative-ai-guardrails-harm-learning|有護欄家教的隨機對照試驗]] 顯示，同一個 AI 會因教學包裝而傷人或助人（提示對比答案、結構化對比開放使用）。
 - **教學知識重於技術知識。** 在 46 位教師與 2,832 位學生中，教師的教學性 AI 知識預測了學生對 AI 促進社會公益的知覺，以及他們學習 AI 的意圖，而單靠技術知識並不足夠——且兩者都無法預測學生的 AI 知識（[[pedagogy-first-technology-second-teacher-knowledge-2026|Shen 等人（2026）]]）。
-- **卸載行政工作，是 AI 貢獻最清楚之處。** 一項涵蓋 28 項研究的 PRISMA 回顧發現，AI 最常強化教學規劃與[[assessment|評量設計]]，其中最常被報告的效益是評分、回饋與進度監控的自動化（18 項研究，64.2%）——而教學對齊則是最常被提及的挑戰（14 項）（[[kibar-ilgaz-ai-instructional-design-review-2026|Kibar 與 Ilgaz（2026）]]）。
+- **卸載行政工作，是 AI 貢獻最清楚之處。** 一項涵蓋 28 項研究的 PRISMA 回顧發現，AI 最常強化教學規劃與[[assessment|評量設計]]，其中最常被報告的效益是評分、[[feedback|回饋]]與進度監控的自動化（18 項研究，64.2%）——而教學對齊則是最常被提及的挑戰（14 項）（[[kibar-ilgaz-ai-instructional-design-review-2026|Kibar 與 Ilgaz（2026）]]）。
 - 一項 108 校群組[[rct|隨機對照試驗]]為那個主張設下界線：Aila 在 7% 的課程覆蓋率下每週減少 0.81 小時的備課時間，使用率在十週內下降，且未測量學生成效（[[roy-aila-lesson-planning-teacher-choices-2026|Roy 等人（2026）]]）。
 **自動化與學習直接取捨。** [[agentic-ai-pedagogical-best-practice-2026|Woollaston 等人（2026）]] 讓六項教學原則——[[prior-knowledge|先備知識]]啟動、[[collaborative-learning|協作學習]]、[[problem-based-learning|問題導向學習]]、[[formative-assessment|形成性評量]]、[[scaffolding|鷹架]]、[[metacognition|後設認知]]——逐一檢視主動式代理的作為對每一項原則造成什麼影響，主張代理自動化得越多，學習者做的認知工作就越少，除非把摩擦、動態撤除與[[human-in-the-loop-ai|人類監督]]設計進去。
 - **反思是一種 AI 既促成又威脅的教學法。** 結構化提示、日誌與[[eportfolio|作品集]]評註，是把經驗變成學習的機制，而[[reflection|反思]]頁面承載了證據。一項預註冊實驗發現，提示使花在回饋上的時間加倍、練習量減少 40%，卻沒有提升每題增益。對一個 AI 反思夥伴的編碼稽核發現，它違反了每一條行為指令，卻不留下可見痕跡。把提示設計在一個已完成的嘗試之上，並要求留下軌跡，而不是交出打磨過的成品。
@@ -85,15 +89,15 @@ connected_articles: [genai-didactic-pedagogical-mediator-2026, pedagogy-first-te
 - **協作與社會文化策略**（[[collaborative-learning|協作學習]]、[[sociocultural-learning|社會文化學習]]）的增益由互動品質中介，而 AI 作為夥伴或同儕的研究日益增加。
 - **蘇格拉底式與對話本位策略**（[[socratic-method|蘇格拉底式方法]]）鎖定高階思考與推理——這些增益比技能增益更難測量，卻是[[critical-thinking|批判性思考]]的核心。
 
-關鍵的橫向發現與[[learning-gains|學習增益]]研究一致：**策略對學習的效果，更取決於它如何保住學習者的努力與有生產力的掙扎，而不是它掛哪個標籤**——任何教學法，即使是「好」的教學法，若 AI 被配置成繞過它原本要引出的認知工作，就會失敗（見[[cognitive-offloading|認知卸載]]、[[desirable-difficulties|合意困難]]）。
+關鍵的橫向發現與[[learning-gains|學習增益]]研究一致：**策略對學習的效果，更取決於它如何保住學習者的努力與有生產力的掙扎，而不是它掛哪個標籤**。任何教學法，即使是「好」的教學法，若 AI 被配置成繞過它原本要引出的認知工作，就會失敗（見[[cognitive-offloading|認知卸載]]、[[desirable-difficulties|合意困難]]）。
 
-一個依與課堂授課相同的七項研究實證實務打造的家教，表現優於那堂課：在哈佛的入門物理課程中，194 位學生的學習增益中位數是主動學習班的兩倍以上，且花費時間更少，作者將此歸功於隨需的個人化回饋與自訂步調（[[kestin-ai-tutoring-outperforms-active-learning-rct-2025|Kestin（2025）]]）。
+一個依與課堂授課相同的七項研究實證實務打造的家教，表現優於那堂課：在哈佛的入門[[physics-education|物理]]課程中，194 位學生的學習增益中位數是主動學習班的兩倍以上，且花費時間更少，作者將此歸功於隨需的個人化回饋與自訂步調（[[kestin-ai-tutoring-outperforms-active-learning-rct-2025|Kestin（2025）]]）。
 
 學生與[[student-ai-interaction|AI 的互動]]，讀成一個不斷變動的認知分布過程，比讀成固定的依賴更恰當：在一門跨領域[[engineering-education|工程]]課程的 53 段 ChatGPT 對話中，延伸（緊密、迭代的共同思考）是最常見的互動類型，占 321 個提示層級編碼的 53.3%，高於外包的 29.6%（[[cognitive-distribution-student-genai-interaction-2026|Willcox、Lane 與 Arikan（2026）]]）。
 
 這種對保住努力的重視並非絕對：一項四研究[[mixed-methods-research|混合方法]]設計（N = 912）發現，把 GenAI 框定為教學夥伴，會同時啟動批判性警覺與策略性卸載，而超過某個門檻的卸載會釋放容量給更高階的反思，而不是侵蝕它（[[wang-zhang-pedagogical-partnerships-genai-2026|Wang 與 Zhang（2026）]]）。
 
-## 對教育中 AI 的意涵
+## 對實務的啟示
 
 - **刻意地選擇教學法：** 教學策略決定 AI 工具是支持還是削弱學習，因此教學意圖應主導 AI 工具的選擇與配置。
 - **把學習者能動性放在中心：** 主動、蘇格拉底式與鷹架式教學法保住 AI 否則可能侵蝕的有生產力掙扎與[[agency|能動性]]（見[[cognitive-offloading|認知卸載]]、[[desirable-difficulties|合意困難]]）。

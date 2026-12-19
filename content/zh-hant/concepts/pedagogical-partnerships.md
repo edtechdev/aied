@@ -1,12 +1,16 @@
 ---
 title: 教學夥伴關係
 created: "2026-12-09T04:20:46-05:00"
-updated: "2026-12-09T04:20:46-05:00"
+updated: "2026-12-19T13:30:44-05:00"
 translation_of: "concepts/pedagogical-partnerships"
-source_updated: "2026-12-04T10:35:49-05:00"
+source_updated: "2026-12-15T07:57:47-05:00"
 translation_note: "此頁面為英文頁面的機器翻譯，尚未經母語者審閱。"
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: translation
+    date: "2026-12-19"
+    agent: hermes-agent
   - model: deepseek/deepseek-v4.1-flash-1017
     role: translation
     date: "2026-12-09"
@@ -28,7 +32,7 @@ connected_articles: [guided-inquiry-genai-course-policy-2026, lo-co-creating-cus
 ## 值得思考的問題
 
 - 當你設計一門課程、一份作業或一項政策時，通常由誰做決定——而誰的視角被漏掉了？如果受這些決定影響最深的人是真誠的協作者，而不是接受者，會有什麼不同？
-- 一個常見的假設是學生缺乏足以貢獻教學設計的專業。然而夥伴關係[[research-methods-aied|研究]]主張，學生是自己學習經驗的專家。學生的經驗性專業與教師的學科專業之間，界線在哪裡？
+- 一個常見的假設是學生缺乏足以貢獻教學設計的專業。然而夥伴關係[[research-methods-aied|研究]]主張，學生是自己作為[[learners|學習者]]的經驗專家。學生的經驗性專業與教師的學科專業之間，界線在哪裡？
 - 「夥伴關係」一詞可能掩蓋真實的權力差異——被要求「共同設計」一門課的學生，成績與推薦信仍掌握在教師手中。什麼條件能讓夥伴關係是真誠的，而不是表演性的？
 - 在生成式 AI 的時代，學生常被框定為作弊者或受害者。把他們重新框定為設計 AI 使用與政策的夥伴，可能如何同時改變所打造的工具，以及教育者與學生之間的對話？
 - 夥伴關係可以延伸到整門課、小組或個人。哪一種形式最公平，而哪些實務與資源限制阻礙了更廣泛的參與？
@@ -75,7 +79,7 @@ connected_articles: [guided-inquiry-genai-course-policy-2026, lo-co-creating-cus
 教學夥伴關係與若干鄰近概念相關，但有別於它們：
 
 - **[[agency|學習者能動性]]與[[self-directed-learning|自主學習]]：** 夥伴關係透過讓學生對學什麼與如何學有發言權來支持學習者能動性，並與自主學習重疊。然而夥伴關係本質上是*關係性的*——能動性與方向是透過師生關係而浮現，而不是在孤立中產生。部分架構把這概念化為「共享能動性」，存在於學生與教師之間的關係中，而不在任一方身上。
-- Anastasia（2026）指出這樣的夥伴關係需要八項條件——教師在場、信任、心理安全、對話、聲音與選擇、有意義的回饋、反思與共享責任——並主張單有選擇不構成自主：學生可能被交予選項，卻缺乏資訊、信心或心理安全去行使它們（[[anastasia-shared-agency-partnership-framework-2026|Anastasia (2026)]]）。
+- Anastasia（2026）指出這樣的夥伴關係需要八項條件——教師在場、信任、心理安全、對話、聲音與選擇、有意義的[[feedback|回饋]]、[[reflection|反思]]與共享責任——並主張單有選擇不構成自主：學生可能被交予選項，卻缺乏資訊、信心或心理安全去行使它們（[[anastasia-shared-agency-partnership-framework-2026|Anastasia (2026)]]）。
 - **[[collaborative-learning|協作學習]]：** 兩者都涉及共同合作，但協作學習通常指學生在一個設計好的活動中*彼此*學習，而教學夥伴關係則以學生與教職員共同協作教育本身的*設計*為核心。
 - **[[student-engagement|學生投入]]：** 夥伴關係是投入的一種深層形式，但投入描述的是學生對學習的涉入，夥伴關係描述的則是一種改變了的權力關係，學生在其中分擔形塑該學習的責任。
 - **[[teacher-role|教師角色]]：** 夥伴關係把教師的角色從唯一的權威與知識守門人，重新定義為共同設計者與智識引導者，而不減損教師的專業。
@@ -93,7 +97,7 @@ connected_articles: [guided-inquiry-genai-course-policy-2026, lo-co-creating-cus
 - 夥伴關係如何關聯於去殖民、批判與[[critical-pedagogy|批判教學法]]，這些取向挑戰傳統階層並以多元的認識方式為核心。
 - **指導可以雙向進行。** 在橫跨 14 個 Columbia 系所、20 位研究員與 15 位實習生的方案中，實習生教教師使用 AI 工具，教師則教他們學科標準，多數配對最後落在「翻譯者」模式（[[learning-by-collaborating-ai-research-mentorship-2026|Zheng (2026)]]）。
 
-## 實務意涵
+## 對實務的意涵
 
 對希望採用教學夥伴關係的教育者與機構，研究建議：
 

@@ -1,7 +1,7 @@
 ---
 title: "EduPrompts"
 created: "2026-09-20T13:49:11-04:00"
-updated: "2026-11-29T16:25:00-05:00"
+updated: "2026-12-19T13:30:44-05:00"
 type: resource
 summary: "Eric Curts 的免费 AI 提示库，收录 160 多条面向学校的现成提示，按教学任务组织，并正从 Gemini Gems 转向 Gemini Skills。"
 url: https://www.eduprompts.ai/
@@ -22,6 +22,10 @@ source_updated: "2026-11-11T00:15:00-05:00"
 translation_note: "本页是英文页面的机器翻译，尚未经母语者审校。"
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: translation
+    date: "2026-12-19"
+    agent: hermes-agent
   - model: deepseek/deepseek-v4.1-flash-1017
     role: translation
     date: "2026-11-11"

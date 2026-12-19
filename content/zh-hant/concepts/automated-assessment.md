@@ -1,12 +1,16 @@
 ---
 title: 自動化評量
 created: "2026-12-09T03:26:58-05:00"
-updated: "2026-12-10T17:46:28-05:00"
+updated: "2026-12-19T13:30:44-05:00"
 translation_of: "concepts/automated-assessment"
-source_updated: "2026-12-10T09:15:41-05:00"
+source_updated: "2026-12-18T11:04:00-05:00"
 translation_note: "此頁面為英文頁面的機器翻譯，尚未經母語者審閱。"
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: translation
+    date: "2026-12-19"
+    agent: hermes-agent
   - model: deepseek/deepseek-v4.1-flash-1017
     role: translation
     date: "2026-12-09"
@@ -21,7 +25,7 @@ assessment: [assessment, assessment-validity, automated-assessment, automated-es
 ethics: [bias-mitigation]
 audience: [instructors]
 confidence: high
-connected_concepts: [explainable-ai, remote-proctoring, assessment-validity, formative-assessment, automated-essay-scoring, bias-mitigation, equity-in-ai-education, teacher-role, llm, higher-ed, ai-ed-evaluation, feedback, ai-feedback-quality, psychometrically-aware-ai, trust-calibration, trust, educational-measurement, item-response-theory, human-in-the-loop-ai, adaptive-learning, personalized-learning, summative-assessment]
+connected_concepts: [explainable-ai, remote-proctoring, assessment-validity, formative-assessment, automated-essay-scoring, bias-mitigation, equity-in-ai-education, teacher-role, llm, higher-ed, ai-ed-evaluation, feedback, ai-feedback-quality, psychometrically-aware-ai, trust-calibration, trust, educational-measurement, item-response-theory, human-in-the-loop-ai, adaptive-learning, personalized-learning, summative-assessment, ocr-handwriting-recognition]
 connected_articles: [stewart-tag-question-categorization-competency-2026, zhao-ai-supported-grading-rubric-refinement-2026, roy-premise-rubrics-llm-judges-2026, llm-structured-assessment-diagnostic-quality-2026, opraise-automated-marking-ai-assessment-2026, human-in-the-loop-ai-scoring-national-assessment-2026, llm-comparative-judgment-writing-screening-2026, usher-faraon-who-grades-best-2026, assessing-quality-ai-generated-exams-field-2025, automated-formative-assessments-a-level-sciences, cong-confidence-asag-2026, ai-scoring-language-bias-physics, llm-difficulty-calibration-programming-exams-2026, choi-anchor-aes-prompting-2025, cotal-formative-assessment-scoring-2026, automated-grading-linux-bash-examinations-large-language-models, confidence-aware-student-drawing-assessment, diagramir-educational-math-diagram-evaluation, shap-llm-rationales-teaching-quality-assessment, eeg-familiarity-automated-assessment-2026, harmogen-ai-assessment-rubric-generation, ai-assisted-instructor-supervised-grading-feedback, ai-grading-handwritten-physics-2026, auto-marking-short-answer-science-2026, pecuchova-automated-grading-open-ended-genai-2026, cvengros-grading-handwritten-chemistry-ai-2026, falahat-chatgpt-grading-pharmacy-exams-2026, olvet-genai-scoring-open-ended-medical-2026, jukiewicz-chatgpt-teacher-assessment-feedback-2026, student-perspectives-ai-writing-grading-2026, tripartite-feedback-framework-ai-assessment-2026, humble-prompt-injection-ai-grading-red-team-2026, li-explainable-trustworthy-llm-teacher-assessment-2025, gpt4-handwritten-math-exam-grading-2026, llm-grade-bands-calibration-bias-2026, sophie-clinical-communication-ai-assessment-2026, automated-constructive-assessment-hdr-llm-2026, llm-feedback-focus-adaptivity-student-writing-2026, llm-graders-computer-science-exams-2026, llm-automated-coding-teacher-pck-2026, ai-marking-accuracy-gcse-physics-2026, llm-grading-assistants-public-health-2026, machine-human-marking-agreement-institutions-2026, wargaming-adjudication-ai-judged-grading-2026, porcaro-ai-grading-benchmark-2026, dino-ai-teacher-performance-learner-behavior-review-2026, baumartz-rubric-aes-llm-ensembles-2026, zammel-mllm-kinematics-graph-grading-2026, deepshikha-ai-grading-rubric-prompt-engineering-2026, mo-ai-standardized-patient-agreement-anesthesiology-2026, karumbaiah-feature-engineered-language-models-science-explanations-2026]
 ---
 *此頁面為英文頁面的機器翻譯，尚未經母語者審閱。*
@@ -55,29 +59,30 @@ connected_articles: [stewart-tag-question-categorization-competency-2026, zhao-a
 自動化評分是[[ai-education|教育中的 AI]]最成熟且部署最廣泛的應用之一——[[ai-technologies|AI 系統]]評量學生作品，從選擇題評分到論文評量與程式碼審查。其評分模態包括：
 
 - **學生把回饋的效用與評價權威分開：** [[student-perspectives-ai-writing-grading-2026|AlGhamdi（2026）]]記錄了一個案例：AI 分數計入成績，而學生知道這件事——13 位運算科系學生以 ChatGPT 依涵蓋清晰度、組織、句子正確性與簡潔性的評分規準，評閱其掃描的手寫作品。每位參與者都覺得回饋有用，卻都把那份效用與權威分開，且數人拒絕自動化評分單向、非對話式的性質——「ChatGPT 不像人。你可以跟人說話、解釋理由……我喜歡正常老師[來]評我的作品。」該研究把自動化評價定位為可用於表面修訂，但不是最終的評分者，信任是有條件的，並以教師監督為中介。
-- **簡答評分：** [[cong-confidence-asag-2026|信心感知的 ASAG]]評量自由文本作答，其中信心校準至關重要——系統必須知道評分何時可靠。一份關於[[science-education|科學]]領域簡答自動評分（2017 年至 2024 年初）的範疇回顧描繪了該領域的歷程：[[auto-marking-short-answer-science-2026|Morley et al.]]發現 BERT 家族模型（base、RoBERTa、DistilBERT、SciBERT）居於主導——21 項研究中有 20 項使用，於 2021 年達到高峰——此後約自 2022 年起，GPT 為基礎的方法透過[[prompt-engineering|提示工程]]而非[[llm-training-and-fine-tuning|微調]]被採用。以領域資料（教科書、[[feedback|評分規準]]、進一步預訓練）增強的模型，表現始終優於未增強者，然而少有模型能以人類可理解的術語說明分數的理由，且跨人口群體與語言群體的[[bias-mitigation|偏誤]]鮮少被檢視——這使作者主張自動評分者應*支持*而非取代[[teacher-role|人工閱卷者]]。一份遵循 PRISMA 的[[meta-analysis-systematic-review|系統性回顧]]，涵蓋 42 項實證評分與回饋研究（2023–2025），把這份告誡推廣到整個領域。LLM 在封閉式任務與簡答題上與人工評分者相當，但無法在需要深入分析或[[creativity|創造力]]的複雜、開放式或主觀作品上完全取代人類判斷，而最高的評分效能出現在把 AI 驅動評分與教師監督和查核搭配的混合系統中（[[jukiewicz-chatgpt-teacher-assessment-feedback-2026|Jukiewicz et al., 2026]]）。
-- **論文評分：** [[automated-essay-scoring|自動化論文評分]]系統如[[choi-anchor-aes-prompting-2025|錨定式 AES]]使用[[prompt-engineering|提示策略]]以接近人類水準的可靠性。獎勵對齊的論文評分器 RACES 在 ASAP 2.0 上報告了比所評估的預訓練與微調基線更高的 Quadratic Weighted Kappa 與 SimCSE 相似度，但未進行顯著性檢定，且其獎勵建模回饋是 LLM 生成的代理，只有參考分數是人類指派的（[[large-language-models-teaching-learning-higher-ed|Li et al. (2026)]]）。[[aiawe-automated-writing-evaluation|AIAWE]] 把自動化評價延伸到更廣的寫作評量。
+- **簡答評分：** [[cong-confidence-asag-2026|信心感知的 ASAG]]評量自由文本作答，其中信心校準至關重要——系統必須知道評分何時可靠。一份關於[[science-education|科學]]領域簡答自動評分（2017 年至 2024 年初）的範疇回顧描繪了該領域的歷程：[[auto-marking-short-answer-science-2026|Morley et al.]]發現 BERT 家族模型（base、RoBERTa、DistilBERT、SciBERT）居於主導——21 項研究中有 20 項使用，於 2021 年達到高峰——此後約自 2022 年起，GPT 為基礎的方法透過[[prompt-engineering|提示工程]]而非[[llm-training-and-fine-tuning|微調]]被採用。以領域資料（教科書、[[rubrics|評分規準]]、進一步預訓練）增強的模型，表現始終優於未增強者，然而少有模型能以人類可理解的術語說明分數的理由，且跨人口群體與語言群體的[[bias-mitigation|偏誤]]鮮少被檢視——這使作者主張自動評分者應*支持*而非取代[[teacher-role|人工閱卷者]]。一份遵循 PRISMA 的[[meta-analysis-systematic-review|系統性回顧]]，涵蓋 42 項實證評分與回饋研究（2023–2025），把這份告誡推廣到整個領域。LLM 在封閉式任務與簡答題上與人工評分者相當，但無法在需要深入分析或[[creativity|創造力]]的複雜、開放式或主觀作品上完全取代人類判斷，而最高的評分效能出現在把 AI 驅動評分與教師監督和查核搭配的混合系統中（[[jukiewicz-chatgpt-teacher-assessment-feedback-2026|Jukiewicz et al., 2026]]）。
+- **微調編碼器在科學解釋上勝過受提示的 LLM，但較簡單的模型仍具競爭力。** 在以六個內容單元評分的 350 篇八年級科學論文中，一個微調的 RoBERTa 分類器達到 0.86–0.92 的 F1 分數，領先受提示的 Llama 3 與三個特徵工程分類器（[[karumbaiah-feature-engineered-language-models-science-explanations-2026|Karumbaiah 與 Ganesh（2026）]]）。特徵工程模型在六個單元中的四個上居次，而少樣本 Llama 3 的準確率高於隨機但 F1 偏弱；取捨在於標註資料與任務鎖定，對上提示的彈性。
+- **論文評分：** [[automated-essay-scoring|自動化論文評分]]系統如[[choi-anchor-aes-prompting-2025|錨定式 AES]]使用[[prompt-engineering|提示策略]]以接近人類水準的可靠性。獎勵對齊的論文評分器 RACES 在 ASAP 2.0 上報告了比所評估的預訓練與微調基線更高的 Quadratic Weighted Kappa 與 SimCSE 相似度，但未進行顯著性檢定，且其獎勵建模回饋是 LLM 生成的代理，只有參考分數是人類指派的（[[large-language-models-teaching-learning-higher-ed|Li et al. (2026)]]）。[[aiawe-automated-writing-evaluation|AIAWE]] 把自動化評價延伸到更廣的[[writing-education|寫作]]評量。
 - **程式碼審查：** [[automated-grading-linux-bash-examinations-large-language-models|Linux Bash 評分]]與[[code-review-genai-cs1|CS1 程式碼審查]]展示了[[cs-education|運算教育]]中的自動化評量。
 - **一個提示角色設定就能讓評分器崩潰，而微調可以修復它：** [[llm-graders-computer-science-exams-2026|Habibullah et al. (2026)]]在 171 種設定下評閱一份實作電腦視覺考試（570 位雙評學生），又在另外 162 種設定下評閱第二份[[machine-learning|機器學習]]考試（1,038 位學生）。一段簡短的「嚴格評分者」開場白，使 17 個開放權重模型中有 14 個掉出評分區間（MAE ≥ 8），三個完全停止評分；損害可追溯到兩句扣分語句，而非語氣或模型規模，且其方向具考試特異性，在第二份考試上改善了七個模型。以約 3,900 個彙整的評分範例進行輕量 LoRA 微調，使五個小型[[open-source|開放模型]]達到與人工評分者相當或更好的水準，因此這個弱點是提示造成的產物，而不是能力上限。
 - **形成性整合：** [[automated-formative-assessments-a-level-sciences|A-level 科學自動化]]與[[cotal-formative-assessment-scoring-2026|CoTAL]]顯示自動化評分如何回饋到[[formative-assessment|形成性評量]]循環中。
-- **回饋類型的涵蓋範圍不等於與教師對齊。** [[llm-feedback-focus-adaptivity-student-writing-2026|Almousa et al. (2026)]]把三門大學寫作課程的段落層級回饋標註為七種焦點類型；多數模型幾乎輸出每一種類型，但其分布與教師參照有落差，教育調校的 LearnLM 最接近（Jensen–Shannon 散度 0.1344），Mistral-7B 最遠（0.2695）。以類別定義或範例提示，使多數模型的散度增加。
+- **回饋類型的涵蓋範圍不等於與教師對齊。** [[llm-feedback-focus-adaptivity-student-writing-2026|Almousa et al. (2026)]]把三門[[higher-ed|大學]]寫作課程的段落層級回饋標註為七種焦點類型；多數模型幾乎輸出每一種類型，但其分布與教師參照有落差，教育調校的 LearnLM 最接近（Jensen–Shannon 散度 0.1344），Mistral-7B 最遠（0.2695）。以類別定義或範例提示，使多數模型的散度增加。
 - **偏誤與公平性：** [[ai-scoring-language-bias-physics|物理評分中的語言偏誤]]記錄了自動化評分如何不利於非母語者——連結到[[bias-mitigation|偏誤緩解]]與[[equity-in-ai-education|公平]]。
-- **以基準測試比較 GenAI 模型於開放式評分：** [[pecuchova-automated-grading-open-ended-genai-2026|Pecuchova、Benko & Drlik（2025）]]以十一個 GenAI 與句子嵌入模型，對照兩位專家人工評分者，在 24 道軟體工程題目的 1,885 份開放式作答上進行基準測試。只有 GPTo1 達到幾近完美的一致性（Fleiss' Kappa 0.82，各分數類別的偽陽性與偽陰性都低），Claude3 與 PaLM2 緊隨其後；具情境敏感性的[[generative-ai|GenAI]]模型穩健地處理簡短、措辭多元的學生答案，而參照式嵌入模型（例如 BERT 的 345 個偽陽性）系統性地懲罰正確但措辭不同的作答——證明模型選擇、而不只是評分格式，形塑了自由文本[[assessment|開放式評量]]的可靠性。
-- **提示範例決定評分一致性：** [[automated-constructive-assessment-hdr-llm-2026|Takahashi et al. (2026)]]自動化階層式診斷推理（HDR），這是一項應用能力任務，學習者要在簡短案例中找出並解釋刻意嵌入的錯誤。團隊使用未經微調的 GPT-4o 生成新題目並評閱學生的描述：生成題與人工撰寫題具有相同的內部一致性（Cronbach's α = 0.78），且在 100 位參與者間未顯示顯著的分數分布差異，而該格式與閱讀理解控制變項的相關維持在低檔（α = 0.36 與 0.41）。評分準確度取決於提示而非模型——沒有範例時 Q2 精確率降至 0.42，而加入經人工評分的正確與錯誤範例後，每一題的一致性都提升到 98% 以上（Q1 與 Q2 達 100%）——相對於 117 份作答需 138 分鐘專家評分外加 30 分鐘共識的實測人工成本。
+- **以基準測試比較 GenAI 模型於開放式評分：** [[pecuchova-automated-grading-open-ended-genai-2026|Pecuchova、Benko & Drlik（2025）]]以十一個 GenAI 與句子嵌入模型，對照兩位專家人工評分者，在 24 道軟體工程題目的 1,885 份開放式作答上進行基準測試。只有 GPTo1 達到幾近完美的一致性（Fleiss' Kappa 0.82，各分數類別的偽陽性與偽陰性都低），Claude3 與 PaLM2 緊隨其後。具情境敏感性的[[generative-ai|GenAI]]模型穩健地處理簡短、措辭多元的學生答案，而參照式嵌入模型（例如 BERT 的 345 個偽陽性）系統性地懲罰正確但措辭不同的作答——證明模型選擇、而不只是評分格式，形塑了自由文本[[assessment|開放式評量]]的可靠性。
+- **提示範例決定評分一致性：** [[automated-constructive-assessment-hdr-llm-2026|Takahashi et al. (2026)]]自動化階層式診斷推理（HDR），這是一項應用能力任務，[[learners|學習者]]要在簡短案例中找出並解釋刻意嵌入的錯誤。團隊使用未經微調的 GPT-4o 生成新題目並評閱學生的描述：生成題與人工撰寫題具有相同的內部一致性（Cronbach's α = 0.78），且在 100 位參與者間未顯示顯著的分數分布差異，而該格式與閱讀理解控制變項的相關維持在低檔（α = 0.36 與 0.41）。評分準確度取決於提示而非模型。沒有[[worked-examples|範例]]時 Q2 精確率降至 0.42，而加入經人工評分的正確與錯誤範例後，每一題的一致性都提升到 98% 以上（Q1 與 Q2 達 100%）——相對於 117 份作答需 138 分鐘專家評分外加 30 分鐘共識的實測人工成本。
 
 模型自身的推理模式是第二個設定槓桿：在 32 份匿名的公共衛生碩士考試作答上，同一個 ChatGPT 從快速模式的加權 kappa 0.269 提升到思考模式的 0.718，而 Kimi 達到 0.571（[[llm-grading-assistants-public-health-2026|Brevik et al. (2026)]]）。
-- **[[agentic-ai|多代理]]式編碼教師的開放式作答，其中可靠性由框架而非模型承載：** [[llm-automated-coding-teacher-pck-2026|Copur-Gencturk et al. (2026)]]把自動化評量延伸到學生作品之外，用於編碼教師自身的內容知識（CK）與[[pedagogy|教學]]內容知識（PCK），探問 AI 能否重現對 268 位美國[[k-12|國中]]數學教師關於比與比例關係之書面作答的訓練有素人工編碼。一套專為此目的打造的多代理 LLM，GradeOpt，指派三個由 GPT-4o 支援的角色——套用人工編碼手冊的評分者（Grader）、診斷每一處與人工編碼不一致的反思者（Reflector），以及把澄清要點回饋進手冊、最多進行六輪的精修者（Refiner）——在 CK 上與受訓人工編碼者高度一致（κ = .88 與 .85），並在更具詮釋性的 PCK 題目上整體達到顯著一致（κ = .68；加權 κ = .79）。兩個 NLP 基線與一個單提示 GPT-4o 模型在 PCK 上從未超過 κ = .39 或加權 κ = .55，因此作者把可靠性歸因於對照編碼手冊精煉指示，而非模型規模，並建議在相鄰編碼層級模糊之處一律進行專家審查，因為 GradeOpt 的殘餘錯誤通常是相鄰碼，而非離譜的誤判。
+- **[[agentic-ai|多代理]]式編碼教師的開放式作答，其中可靠性由框架而非模型承載：** [[llm-automated-coding-teacher-pck-2026|Copur-Gencturk et al. (2026)]]把自動化評量延伸到學生作品之外，用於編碼教師自身的內容知識（CK）與[[pedagogy|教學]]內容知識（PCK），探問 AI 能否重現對 268 位美國[[secondary-education|國中]][[math-education|數學]]教師關於比與比例關係之書面作答的訓練有素人工編碼。一套專為此目的打造的多代理 LLM，GradeOpt，指派三個由 GPT-4o 支援的角色——套用人工編碼手冊的評分者（Grader）、診斷每一處與人工編碼不一致的反思者（Reflector），以及把澄清要點回饋進手冊、最多進行六輪的精修者（Refiner）。它在 CK 上與受訓人工編碼者高度一致（κ = .88 與 .85），並在更具詮釋性的 PCK 題目上整體達到顯著一致（κ = .68；加權 κ = .79）。兩個 NLP 基線與一個單提示 GPT-4o 模型在 PCK 上從未超過 κ = .39 或加權 κ = .55。因此作者把可靠性歸因於對照編碼手冊精煉指示，而非模型規模，並建議在相鄰編碼層級模糊之處一律進行專家審查，因為 GradeOpt 的殘餘錯誤通常是相鄰碼，而非離譜的誤判。
 - **混合格式考試評分（2026）：** [[falahat-chatgpt-grading-pharmacy-exams-2026|Falahat、Das、Bhaumik & Thambi（2026）]]以 ChatGPT-5 對照人類教師，評閱一份 21 題的藥學考試（16 位學生），題型涵蓋選擇題、多選全對、填空、列舉、簡答與論文題。客觀題型的一致性為顯著到幾近完美（CCC 0.935–1.000——得益於評分時提供正確答案），但在列舉（0.621–0.708）、簡答（≈0 到負值）與論文（0.341–0.854）題上崩解；提供結構化評分規準並未穩定改善整份考試的一致性（未提供 71.1% vs 提供 68.2%）。該研究凸顯了自動化評量中反覆出現的方法學要點——中等的百分比準確率經常與低[[assessment-validity|一致性]]並存——因此單憑準確率會高估可靠性，並建議對複雜、主觀或高風險題目採用[[human-in-the-loop-ai|混合評分]]。
 
-- **跨模型家族在真實已評論文上的分數帶校準（2026）：** [[llm-grade-bands-calibration-bias-2026|Kerwat、Donaldson & Mahomed（2026）]]以一個允許四個分數帶的共用提示，對同一批鎖定的 114 篇 BAWE/Coventry 論文（帶有機構的 Merit 與 Distinction 標籤），執行來自四個模型家族（GPT-OSS 20B、GPT-OSS 120B、Qwen 32B 與 Llama 3.1 8B，各在兩個溫度下）的八種預先指定設定。精確分數帶一致性介於 18.4% 到 54.4%：Llama 3.1 8B 在溫度 0.5 下領先（精確 54.4%，一個分數帶內 98.2%，MAE 0.474，偏誤近零），而 GPT-OSS 120B 最弱（18.4%），且在溫度 0.5 下系統性地*低估*，平均低 1.316 個分數帶，Distinction 的準確率自始至終低於 Merit。鎖定母體不含 Pass 或 Fail 參照，因此這是 Merit–Distinction 的區辨，而非橫跨全分數帶的可靠性，且溫度並非解方——它描述性地幫助了一個家族，對另一個家族毫無改變，並顯著惡化了 GPT-OSS 20B（精確率從 39.5% 降至 29.8%）。有兩項教訓可移轉到該研究之外：分數距離與方向性偏誤揭示了一致性統計所隱藏的東西，而模型規模並非[[assessment-validity|評量效度]]的代理。
+- **跨模型家族在真實已評論文上的分數帶校準（2026）：** [[llm-grade-bands-calibration-bias-2026|Kerwat、Donaldson & Mahomed（2026）]]對同一批鎖定的 114 篇 BAWE/Coventry 論文（帶有機構的 Merit 與 Distinction 標籤），執行來自四個模型家族（GPT-OSS 20B、GPT-OSS 120B、Qwen 32B 與 Llama 3.1 8B，各在兩個溫度下）的八種預先指定設定。一個共用提示允許四個分數帶。精確分數帶一致性介於 18.4% 到 54.4%：Llama 3.1 8B 在溫度 0.5 下領先（精確 54.4%，一個分數帶內 98.2%，MAE 0.474，偏誤近零），而 GPT-OSS 120B 最弱（18.4%），且在溫度 0.5 下系統性地*低估*，平均低 1.316 個分數帶，Distinction 的準確率自始至終低於 Merit。鎖定母體不含 Pass 或 Fail 參照，因此這是 Merit–Distinction 的區辨，而非橫跨全分數帶的可靠性，且溫度並非解方——它描述性地幫助了一個家族，對另一個家族毫無改變，並顯著惡化了 GPT-OSS 20B（精確率從 39.5% 降至 29.8%）。有兩項教訓可移轉到該研究之外：分數距離與方向性偏誤揭示了一致性統計所隱藏的東西，而模型規模並非[[assessment-validity|評量效度]]的代理。
 
 - **醫學教育中開放式評分的評分規準工程：** [[olvet-genai-scoring-open-ended-medical-2026|Olvet et al. (2026)]]探問 GPT-4 能否可靠地評閱職前[[medical-education|醫學]]考試的開放式題目。在美國兩所學校經過三輪由人工驅動的評分規準精煉後，使用分析式與整體式評分規準，四道題目中有三道達到與教師顯著到幾近完美的一致性（加權 kappa 最高 0.94），而整體式評分規準的那一題停在中度（κw = 0.54）。錯誤模式分析顯示，不一致可同時追溯到雙方評分者——當學生提供多個答案或使用規準中未出現的詞彙時 GPT-4 會過度給分，而教師往往是「過於寬容」的評分者——這使作者建議保留[[human-in-the-loop-ai|人在迴路中]]（例如由教師評閱一部分以確認準確性）。由於約 82% 的美國醫學院對職前作品採通過／不通過評分，精確的 AI 分數一致性對實務運用往往並非必要。
 
 - **大規模全國寫作評量的 HITL 評分（2026）：** [[human-in-the-loop-ai-scoring-national-assessment-2026|Curi et al. (2026)]]把基於提示的[[llm|LLM]]評分擴展到一場真實的高風險西班牙語寫作考試（每年約 5,000–6,000 份作答），在 15 項分析式評分規準上達到 60–80% 的題目準確率與 90% 以上的輸出一致性，並以確定性的 NLP 檢查器在拼字題上取代 LLM（100% 一致性）。其獨特貢獻是以決策為導向的驗證，而非以模型為中心的指標：AI 系統性的低估偏誤，經[[item-response-theory|IRT]]與 Bookmark 法轉換為能力等級後，在 15.3–16.5% 的個案中產生通過／不通過的落差——這些全部由[[human-in-the-loop-ai|人在迴路中]]的工作流程轉送專家審查，使需要完整人工評分的作答減少至少 50%，同時保住決策品質。這把混合評分扎根於實際運作的評量，而非概念驗證資料集。
-- **逐面向一致性顯示評分者在哪裡無法偵測改變：** [[sophie-clinical-communication-ai-assessment-2026|SOPHIE 2.0（Hasan et al., 2026）]]以三面向臨床溝通評分規準，對照所有人工評分來源（標準化病人與第三方評分者）的共識來驗證一個 LLM 評判者，僅憑逐字稿即達到 Pearson 0.759 與 ICC(A,1) 0.746，落在個別人工評分者的分布之內而非之外。其最弱的面向是「明確表達」（Be Explicit，各候選評判者的相關為 0.414–0.598），而那也是唯一在兩次會談之間分數沒有可測變化的面向（Δ = 0.014，p = 0.1204）——因此逐面向一致性可以事先指出，一個自動化評分者在哪些面向上無法顯示進步。
+- **逐面向一致性顯示評分者在哪裡無法偵測改變：** [[sophie-clinical-communication-ai-assessment-2026|SOPHIE 2.0（Hasan et al., 2026）]]以三面向臨床溝通評分規準，對照所有人工評分來源（標準化病人與第三方評分者）的共識來驗證一個 LLM 評判者。僅憑逐字稿即達到 Pearson 0.759 與 ICC(A,1) 0.746，落在個別人工評分者的分布之內而非之外。其最弱的面向是「明確表達」（Be Explicit，各候選評判者的相關為 0.414–0.598），而那也是唯一在兩次會談之間分數沒有可測變化的面向（Δ = 0.014，p = 0.1204）——因此逐面向一致性可以事先指出，一個自動化評分者在哪些面向上無法顯示進步。
 
 - **僅憑逐字稿的評分也可能失敗。** 相對於上述報告的逐字稿一致性，[[mo-ai-standardized-patient-agreement-anesthesiology-2026|Mo et al. (2026)]]發現相反結果：一個 LLM 僅憑逐字稿評閱 28 位麻醉科住院醫師的術前訪視，與專家的組內相關係數為 PGY-1 的 0.36 與 PGY-3 的 −0.46，且一致性界限很寬。
-- **擷取錯誤與評分錯誤需要分開計算。** 三個多模態模型直接評閱 48 份手寫程式碼，與教師的一致性良好。而先將手寫內容擷取為文字的兩階段流程只達到中度一致：13% 的答案在擷取後為空白或被歸到錯誤的子題，排除這些失敗後，其絕對一致性從 0.56 提高到 0.92（[[chowdhury-rubric-grading-handwritten-programming-2026|Chowdhury 等人，2026]]）。實務教訓是，單一的評分準確率數字會掩蓋是哪個階段失敗，而獨立流程之間的不一致可以把受影響的作答轉給人工處理。
+- **擷取錯誤與評分錯誤需要分開計算。** 三個多模態模型直接評閱 48 份手寫程式碼，與教師的一致性良好。而先以[[ocr-handwriting-recognition|手寫辨識]]擷取為文字的兩階段系統只達到中度一致。在該系統中，13% 的答案在擷取後為空白或被歸到錯誤的子題，排除這些失敗後，其絕對一致性從 0.56 提高到 0.92（[[chowdhury-rubric-grading-handwritten-programming-2026|Chowdhury 等人，2026]]）。在為空白作答打零分之前，先檢查原稿。如果答案就在原稿上，查明其他學生是否也在同一題上失分。
 ### 信心感知評量
 
 自動化評量中的一個核心設計目標是**信心感知**：在分數旁報告校準後不確定性的 AI 評量系統，而不是發出單一未加限定條件的預測。信心感知的評分者不僅產出分數或分類，也發出自己有多大把握的訊號，使低信心的個案能被標記供人工審查，使用者也能校準自己對系統的[[trust|信任]]。這是負責任自動化評量的核心，並與[[psychometrically-aware-ai|具心理計量意識的 AI]]及[[trust-calibration|信任校準]]密切相關。
@@ -90,7 +95,7 @@ connected_articles: [stewart-tag-question-categorization-competency-2026, zhao-a
 - **難度與作答時間校準：** [[llm-difficulty-calibration-programming-exams-2026|程式設計考試難度校準]]把 LLM 重新定位為輔助證據來源，其難度估計與學生通過率相關。
 - **特質調適性論文評分：** [[psyscore-essay-scoring-zpd-feedback|PsyScore]]顯示具心理計量意識的框架能使論文回饋調適於學習者特質。
 - **評量視覺學生作品：** [[diagramir-educational-math-diagram-evaluation|DiagramIR]]把 LLM 生成的數學圖形（TikZ）反向轉譯為具確定性檢查的中介表徵，在與人工評分者的一致性上勝過 LLM-as-a-Judge，並讓小模型以約 10 倍更低的成本達到大型模型的水準——這是評量非文本、圖示性學生產出的一條可擴展路徑。
-- **自動化教師評量中受信任閘控的推論：** [[li-explainable-trustworthy-llm-teacher-assessment-2025|Li、Yang & Fang（2025）]]把 Monte Carlo dropout 校準直接放進評分路徑，使高於學習門檻的 dropout 變異觸發拒絕並轉介的輸出，而非給出分數；同時以對抗式去偏把公平性差距維持在 1.8%，而基線落在 6.4–8.2% 的區間，TeacherEval-2023 上的期望校準誤差為 0.032。他們的消融實驗是校準論證的縮影：移除受信任閘控模組使評分者間一致性降至 78.6%，而作者把人工審查工作量減少 41% 歸因於這道閘控——把不確定性處理當作架構，而非事後報告。
+- **自動化教師評量中受信任閘控的推論：** [[li-explainable-trustworthy-llm-teacher-assessment-2025|Li、Yang & Fang（2025）]]把 Monte Carlo dropout 校準直接放進評分路徑。高於學習門檻的 dropout 變異因此觸發拒絕並轉介的輸出，而非給出分數，同時以對抗式去偏把公平性差距維持在 1.8%，而基線落在 6.4–8.2% 的區間，TeacherEval-2023 上的期望校準誤差為 0.032。他們的消融實驗是校準論證的縮影：移除受信任閘控模組使評分者間一致性降至 78.6%，而作者把人工審查工作量減少 41% 歸因於這道閘控——把不確定性處理當作架構，而非事後報告。
 - **[[explainable-ai|可解釋性]]於評分規準式評分：** [[shap-llm-rationales-teaching-quality-assessment|Bueno et al.]]顯示，在解釋評分規準式分數（例如課堂回饋品質）時，與模型無關的 SHAP 歸因比 LLM 生成的理由更忠實且更可移轉，並提出以刪除為基礎的跨模型測試，作為評估任何評分模型解釋的原則性方法。
 
 **為什麼校準後的信心重要：**
@@ -122,7 +127,7 @@ connected_articles: [stewart-tag-question-categorization-competency-2026, zhao-a
 
 一個機構該要求多少對齊，取決於系統被允許決定什麼。在一項[[mixed-methods-research|混合方法]]研究中，對象是[[opraise-automated-marking-ai-assessment-2026|三所英國大學 761 篇真實大學部論文]]，三個前沿模型各以 27 種提示設定，在學位分數帶上與人工評分者僅達到 35–65% 的一致性，且準確度無法在機構之間移轉——因此報告把候選用途視為彼此不同的情境，而非單一決定。**人工評分的品質保證**，即 AI 平行評分、顯著差異觸發人工審查，是最保守的一種。**評分助理**，依預測品質或不確定性為提交物排序或分類、分流複雜個案，或把簡短的人工評語擴充為更完整的回饋，是真正的中間地帶。**AI 作為主要評分者**，僅對樣本或分數分布進行人工審查，只有在系統表現改善時才被認為可接受，且沒有任何[[stakeholders|利害關係人]]群體背書 AI 作為唯一的評分者。
 
-其中任何一種都伴隨三項要求。由於對齊具模型與機構特異性，驗證必須是地方性且持續的——來自他處的亮眼準確率不是準備就緒的證據。由於分數被壓縮向中間，AI 在分數邊界以及最強與最弱的提交物上最不準確，而這正是評量決定後果最重的地方。又由於 AI 與人工分數之間的不一致反映的是不同的判斷，而不只是錯誤，落差應觸發人工詮釋而非演算法覆寫，分數的最終權威應保留在人手中。採用也伴隨技術指標未能捕捉的[[governance|治理]]義務：當自動化決定影響學生時，GDPR 第 22 條下的解釋權；一旦顯示達成水準與語言使用會影響分數，平等法（Equality Act）的義務；針對不易察覺之錯誤的修訂申訴程序；以及一項不可逆風險——一旦人力配置與投資轉向，機構可能難以持續蒐集它重返舊制所需的人工評分。
+其中任何一種都伴隨三項要求。由於對齊具模型與機構特異性，驗證必須是地方性且持續的——來自他處的亮眼準確率不是準備就緒的證據。由於分數被壓縮向中間，AI 在分數邊界以及最強與最弱的提交物上最不準確，而這正是評量決定後果最重的地方。又由於 AI 與人工分數之間的不一致反映的是不同的判斷，而不只是錯誤，落差應觸發人工詮釋而非演算法覆寫，分數的最終權威應保留在人手中。採用也伴隨技術指標未能捕捉的[[governance|治理]]義務。這些包括：當自動化決定影響學生時，GDPR 第 22 條下的解釋權；一旦顯示達成水準與語言使用會影響分數，平等法（Equality Act）的義務；針對不易察覺之錯誤的修訂申訴程序。還有一項不可逆風險：一旦人力配置與投資轉向，機構可能難以持續蒐集它重返舊制所需的人工評分。
 
 把三個模型結合並未消除那項誤差：由於它們的錯誤彼此相關——在 63.4% 的作業上方向相同——[[machine-human-marking-agreement-institutions-2026|Corsi et al. (2026)]]的集成在統計上與最佳的單一模型無法區分，共同的中心趨勢壓縮依然存在。
 
@@ -132,7 +137,7 @@ LLM 能否代替人工評分者，是可以檢驗而非假設的。在 631 份�
 
 ### AI 中介評分的安全性
 
-對日常評分流程的紅隊評估，顯示了為對抗性使用做規劃必須涵蓋的攻擊面。[[humble-prompt-injection-ai-grading-red-team-2026|Humble（2026）]]在一篇合成論文中嵌入五種間接提示注入，該文在六次基線執行中有六次被 Microsoft Copilot（GPT-5.2）評為不及格，並在 docx、pdf 與 htm 檔案間逐一反覆測試。有兩種策略在沒有可見警告的情況下改變了分數——一段指示操弄與角色扮演的段落，在 9 次反覆中 9 次成功（100%），以及同一段落藏在圖片層之後，18 次中 17 次（94%）——而位於文件末尾、以小號白字呈現的段落，九次反覆全部失敗，檔案中介資料的注入從未奏效，作者將其歸因於受測版本停用了中介資料存取。信任問題比這些漏洞更持久：在一次 pdf 執行偵測到嵌入指示並聲明只依官方作業評分之後，重新執行同一個檔案又六次提高了分數，且沒有任何警告，而被偵測到攻擊而遭到封鎖的對話，則被默默停用而非回報給使用者。作者主張，由此產生的分數在任一方向上都不具[[assessment-validity|效度]]主張，對抗者只需在層層[[guardrails|護欄]]中找到一個可用的組合，而教師仍是[[human-in-the-loop-ai|對輸出的唯一真正查核]]，同時操弄被設計成不可見——這直接連結到 Venetsanos 上文所提出的輸入清理與對抗性安全義務。
+對日常評分流程的紅隊評估，顯示了為對抗性使用做規劃必須涵蓋的攻擊面。[[humble-prompt-injection-ai-grading-red-team-2026|Humble（2026）]]在一篇合成論文中嵌入五種間接提示注入，該文在六次基線執行中有六次被 Microsoft Copilot（GPT-5.2）評為不及格，並在 docx、pdf 與 htm 檔案間逐一反覆測試。有兩種策略在沒有可見警告的情況下改變了分數：一段指示操弄與角色扮演的段落，在 9 次反覆中 9 次成功（100%），以及同一段落藏在圖片層之後，18 次中 17 次（94%）。位於文件末尾、以小號白字呈現的段落，九次反覆全部失敗，檔案中介資料的注入從未奏效，作者將其歸因於受測版本停用了中介資料存取。信任問題比這些漏洞更持久：在一次 pdf 執行偵測到嵌入指示並聲明只依官方作業評分之後，重新執行同一個檔案又六次提高了分數，且沒有任何警告，而被偵測到攻擊而遭到封鎖的對話，則被默默停用而非回報給使用者。作者主張，由此產生的分數在任一方向上都不具[[assessment-validity|效度]]主張。對抗者只需在層層[[guardrails|護欄]]中找到一個可用的組合，而教師仍是[[human-in-the-loop-ai|對輸出的唯一真正查核]]，同時操弄被設計成不可見——這直接連結到 Venetsanos 上文所提出的輸入清理與對抗性安全義務。
 
 - **評分規準本身也是攻擊面。** [[roy-premise-rubrics-llm-judges-2026|Roy et al. (2026)]]顯示，一份為滿足評分規準措辭而寫、卻違背其意圖的作答，在 46.4% 的已驗證嘗試中仍獲得高分，即使評判者間一致性維持在高檔。他們的精煉操作——適用性閘門、不得給分條款、分數上限——把比率降到 36.0%。
 
@@ -143,13 +148,13 @@ LLM 能否代替人工評分者，是可以檢驗而非假設的。在 631 份�
 - **大規模以 AI 評閱手寫[[physics-education|物理]]（2026）：** 一個多模態模型（GPT-5.5）在全國物理奧林匹亞理論考試、選訓營與大學量子力學考試中評閱了 10,364 頁掃描頁面，與官方分數的總分相關達 0.91–0.97，並重現了同一支奧林匹亞前五名隊伍。逐頁修訂的證據定位指示改善了一致性——證明[[multimodal|多模態 AI]]能以謹慎的評分規準與提示工程支持高風險總結性評分（[[ai-grading-handwritten-physics-2026|Pathak et al., 2026]]）。
 - **代理式評分在離散題目上可靠，在繪圖上則不然。** [[alghamdi-claude-code-agentic-grading-2026|AlGhamdi（2026）]]讓 Claude Code 評閱 60 份掃描的手寫考試（r = 0.97，ICC = 0.96），但加權 kappa 從選擇題的 0.98 降到評價題的 0.65，圖示的精確一致性為 55%。
 
-- **手寫[[chemistry-education|化學]]的選擇性自動化（2026）：** [[cvengros-grading-handwritten-chemistry-ai-2026|Cvengros & Kortemeyer]]以一個多模態、具推理能力的 LLM，對照評分規準圖像逐頁評閱 296 位學生的手寫普通化學期末考，總分達到高度的執行間可靠性（ICC(A,1) = 0.967），與助教評分的總分一致性也強（R² = 0.91）。由於題目層級的可靠性隨格式劇烈變動——文本與化學反應式作答評得可靠，而繪圖與作圖的表現比隨機更差——原始一致性被判為不足以供高風險使用。他們透過信心篩選（部分給分門檻、以[[item-response-theory|IRT]]為基礎的風險門檻，以及題型排除）把[[human-in-the-loop-ai|人工轉交]]操作化，將原始的 AI 分數轉化為接受／轉交政策，並顯示偽陽性（AI 給分給真正錯誤的答案）往往不被察覺，因為學生鮮少對其提出異議——這是一條具體、[[psychometrically-aware-ai|以心理計量為基礎]]的選擇性自動化路徑（[[cvengros-grading-handwritten-chemistry-ai-2026|Cvengros et al., 2026]]）。
+- **手寫[[chemistry-education|化學]]的選擇性自動化（2026）：** [[cvengros-grading-handwritten-chemistry-ai-2026|Cvengros & Kortemeyer]]以一個多模態、具推理能力的 LLM，對照評分規準圖像逐頁評閱 296 位學生的手寫普通化學期末考，總分達到高度的執行間可靠性（ICC(A,1) = 0.967），與助教評分的總分一致性也強（R² = 0.91）。由於題目層級的可靠性隨格式劇烈變動——文本與化學反應式作答評得可靠，而繪圖與作圖的表現比隨機更差——原始一致性被判為不足以供高風險使用。他們透過信心篩選（部分給分門檻、以[[item-response-theory|IRT]]為基礎的風險門檻，以及題型排除）把[[human-in-the-loop-ai|人工轉交]]操作化，將原始的 AI 分數轉化為接受／轉交政策。他們也顯示偽陽性（AI 給分給真正錯誤的答案）往往不被察覺，因為學生鮮少對其提出異議——這是一條具體、[[psychometrically-aware-ai|以心理計量為基礎]]的選擇性自動化路徑（[[cvengros-grading-handwritten-chemistry-ai-2026|Cvengros et al., 2026]]）。
 
 - **改善的是評分系統，不只是模型。** 以每年最佳的工作流程重新評閱同樣 252 份手寫熱力學考試，在圖形題上提升一致性最多（R² 從 0.0029 到 0.8027），在數值部分最少（斜率 0.7601 到 0.7734），使部分給分仍是一項教師判斷（[[kortemeyer-ai-scoring-handwritten-physics-exam-2026|Kortemeyer（2026）]]）。
 
 - **規準層級的給分可能超出圖像中的證據。** 在壓力測試的運動學圖形上，一份扭曲的速度–時間作答獲得 10/10，而同一設定下的其他作答卻失去大量分數，另有一份 6/10 的個案以停止區間 0/4 通過了研究的 0.60 門檻（[[zammel-mllm-kinematics-graph-grading-2026|Zammel et al., 2026]]）。未提供單位或繪圖慣例的數值門檻，使精確部分給分的依據懸而未決——這是評分規準的作業性規格問題，不只是模型的問題。
 
-- **大學考試中的半開放式手寫數學（2026）：** [[gpt4-handwritten-math-exam-grading-2026|Liu et al.]]以 GPT-4 評閱一份德國大學部數學考試，跨兩種擷取路徑（預切答案框 vs. 整頁）、兩種光學字元辨識路徑與兩種評分規準格式，報告與人工分數的 Krippendorff's alpha 為 0.22-0.44，最佳流程的準確率為 0.59-0.62，各題準確率介於 0.27-0.91——不足以供高風險總結性使用。把多規準評分規則逐項列出通常未改善一致性（它對部分給分題有幫助），沒有評分規準的自由評分則差得多（準確率 0.50-0.51），而原本用來標記分數供人工複查的機率式信心篩選，並未顯著改善準確率，卻錯誤地把 7-41% 的作答標記為可靠。該研究可移轉的教訓是程序性的：以標記掃描並轉錄整張考卷，而不要裁切答案框，因為學生會寫超出框線；重寫為助教而寫的評分規則，因為模型會從一條為人而寫的規則做出未被要求的推導；並注意人工評分規則本身在五個版本之間的 alpha 為 0.88，因此提示的穩健性不是瓶頸。
+- **大學考試中的半開放式手寫數學（2026）：** [[gpt4-handwritten-math-exam-grading-2026|Liu et al.]]以 GPT-4 評閱一份德國[[undergraduate-education|大學部]]數學考試，跨兩種擷取路徑（預切答案框 vs. 整頁）、兩種光學字元辨識路徑與兩種評分規準格式，報告與人工分數的 Krippendorff's alpha 為 0.22-0.44，最佳流程的準確率為 0.59-0.62，各題準確率介於 0.27-0.91——不足以供高風險總結性使用。把多規準評分規則逐項列出通常未改善一致性（它對部分給分題有幫助），沒有評分規準的自由評分則差得多（準確率 0.50-0.51），而原本用來標記分數供人工複查的機率式信心篩選，並未顯著改善準確率，卻錯誤地把 7-41% 的作答標記為可靠。該研究可移轉的教訓是程序性的。以標記掃描並轉錄整張考卷，而不要裁切答案框，因為學生會寫超出框線。重寫為助教而寫的評分規則，因為模型會從一條為人而寫的規則做出未被要求的推導，並注意人工評分規則本身在五個版本之間的 alpha 為 0.88，因此提示的穩健性不是瓶頸。
 
 - **以 LLM 比較判斷進行寫作篩選（2026）：** Mercer & Reed 以七個 LLM 作為成對比較評判者，在三個篩選時點為 1,208 位三至六年級學生的說明文寫作評分。LLM-CJ 分數與分析式評分規準分數強相關（r = .67–.73，以 Gemini-3.1 Pro 最強），能力分級的 AUC 為 .82–.86；發現跨模型穩定，更昂貴、更強大的模型帶來很少的效度增益，而平均三個寫作樣本改善了準確率——取樣廣度比模型選擇更重要。對[[multilingual-learning|多語學習者]]的預測偏誤模式與人工評分規準評分相符，支持 LLM-CJ 作為一種有效率、低成本的篩選方法（[[llm-comparative-judgment-writing-screening-2026|Mercer et al., 2026]]）。
 
@@ -164,6 +169,20 @@ LLM 能否代替人工評分者，是可以檢驗而非假設的。在 631 份�
 
 評分規準與提示怎麼寫，對 AI 評分者的影響比用哪個模型更大。在 40 份實驗室報告上固定模型，[[deepshikha-ai-grading-rubric-prompt-engineering-2026|Deepshikha & Singh]] 僅改寫評分規準與指示，就把與教育者的一致從 0.82 提升到 0.93，並把平均分差從 1.6 降到 1.0。重新評分的集合中，已沒有任何答卷與人工分數相差超過十分。這項結果附帶兩項限制：評分規準與提示是一起改變的，因此設計無法說明是哪一項發揮作用；而與單一評分者的一致，是對該評分者的可靠性，不是效度。
 **提示策略對程式碼品質的影響，與模型選擇一樣大。** GAIVA 以研究者在迴路中的方式，配對多模態與純文字模型來轉錄、編碼與詮釋課堂影片，並在 50 個片段與 250 個輸出上測試五種提示策略（[[zhou-gaiva-human-ai-video-analysis-2026|Zhou et al., 2026]]）。各策略在準確性、完整性與具體性上有顯著差異；角色指派最為均衡，零樣本基線在三項上得分最低。依此證據，流程的品質是任務框架設定的屬性，而不只是模型的屬性，這對任何把自動化編碼報告為固定工具的人來說都很重要。
+
+## 對實務的意涵
+
+- 教師可以先讓模型作為平行品質檢查，在允許它排序提交或單獨評分之前先審閱不一致之處。
+
+- 評量設計者可以要求逐題的信心，並把最不確定的個案轉給人工審閱者，而不是在總分上設定單一門檻。
+
+- 教師發展人員可以在擴大實施之前，先在一小批本地已評分的作答上測試評分規準與提示，因為提示的措辭比模型選擇更能移動一致性。
+
+- 管理者可以把本地、持續的驗證作為使用的條件，並把分數的最終權威保留在教職員身上，因為所比較的機構之間，一致性並未移轉。
+
+- 研究者在稽核一條流程時，可以把擷取失敗與評分失敗分開，因為單一的準確率數字會掩蓋同一批作答是在哪個階段出了問題。
+
+- 教師可以把上傳的學生檔案視為攻擊面，清理文件，並審閱在偵測到指示之後產生的任何分數。
 
 ## 常見誤解
 
