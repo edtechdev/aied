@@ -1,0 +1,47 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import Subscribe from '../../components/Subscribe.astro';
+import siteConfig from '../../config/siteConfig';
+import { dayEntry, enabled, since, type Change } from '../../lib/standardSite';
+import { standardContent } from '../../lib/standardContent';
+
+export async function getStaticPaths() {
+  if (!enabled) return [];
+  const { days } = await standardContent();
+  // Keep previously linked dates reachable even when all their revisions
+  // move to a later day. Empty dates never produce new AT records.
+  const last = [new Date().toISOString().slice(0, 10), ...days.keys()].sort().at(-1)!;
+  const paths = [];
+  for (let date = Date.parse(since); date <= Date.parse(last); date += 86400000) {
+    const day = new Date(date).toISOString().slice(0, 10);
+    paths.push({ params: { day }, props: { items: days.get(day) ?? [] } });
+  }
+  return paths;
+}
+interface Props { items: Change[] }
+const { items } = Astro.props;
+const { day } = Astro.params;
+const { title, description } = dayEntry(day, items);
+const base = siteConfig.basePath;
+---
+<BaseLayout title={title} description={description}>
+  <p><a href={`${base}/journal/`}>← All journal entries</a></p>
+  <h1>{title}</h1>
+  <p>Each page keeps its original publication date and its most recent revision date.
+     When a page changes again, its revision moves to the newer date.</p>
+  {!items.length && <p>No pages currently list this date.</p>}
+  {[false, true].map(revised => {
+    const group = items.filter(item => item.revised === revised);
+    return group.length > 0 && (
+      <section>
+        <h2>{revised ? 'Revised' : 'New'} ({group.length})</h2>
+        <ul>
+          {group.map(item => (
+            <li>{item.kind} · <a href={base + item.route}>{item.title}</a></li>
+          ))}
+        </ul>
+      </section>
+    );
+  })}
+  <Subscribe channel="site" />
+</BaseLayout>

@@ -9,7 +9,7 @@
 // Labels are existing chrome strings, so every locale that translates the shell
 // gets translated buttons without a new copy key.
 import PageTypeIcon from './PageTypeIcon.astro';
-import { aiIcon, searchIcon } from '../lib/pageTypeIcons';
+import { aiIcon, rssIcon, searchIcon } from '../lib/pageTypeIcons';
 import { localizeHref } from '../i18n/config';
 import { strings } from '../i18n';
 
@@ -46,6 +46,12 @@ const buttons = [
       <span class="type-button-label">{b.label}</span>
     </a>
   ))}
+  {locale === 'en' && (
+    <a class="type-button" href="#feeds-heading">
+      <span class="type-button-icon"><Fragment set:html={rssIcon(22)} /></span>
+      <span class="type-button-label">Subscribe</span>
+    </a>
+  )}
 </nav>
 
 <style>

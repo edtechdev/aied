@@ -1,0 +1,54 @@
+---
+import { enabled, publicationFor, type Channel } from '../lib/standardSite';
+
+interface Props {
+  channel: Channel;
+  compact?: boolean;
+}
+const { channel, compact = false } = Astro.props;
+const pub = publicationFor(channel);
+// The URL intent discovers the section's first RSS alternate until the
+// publisher is enabled. The AT intent pins this exact publication once live.
+const webnerd = enabled ? pub.webnerd : `https://webnerd.ai/subscribe?url=${encodeURIComponent(pub.url + '/')}`;
+---
+<div class:list={['subscribe', { compact }]} data-pagefind-ignore role="group"
+  aria-label={`Subscribe to ${pub.name}`}>
+  {!compact && <span>{enabled ? 'Subscribe with Bluesky or RSS' : 'Subscribe via RSS'}</span>}
+  <a href={webnerd} rel="noopener noreferrer" aria-label={`Subscribe to ${pub.name} with WebNerd`}>{enabled ? 'WebNerd' : 'WebNerd (RSS)'}</a>
+  {enabled && <a href={pub.leaflet} rel="noopener noreferrer" aria-label={`Subscribe to ${pub.name} with Leaflet`}>Leaflet</a>}
+  {!compact && (
+    <a href={`${pub.url}/rss.xml`} aria-label={`${pub.name} RSS feed`}>{channel === 'audio' ? 'Podcast RSS' : 'RSS'}</a>
+  )}
+</div>
+<style>
+  .subscribe {
+    display: flex;
+    align-items: center;
+    gap: 0.45rem;
+    flex-wrap: wrap;
+    margin: 0.8rem 0 1.15rem;
+    font-size: 0.9rem;
+  }
+  .subscribe.compact { margin: 0; }
+  .subscribe span { flex-basis: 100%; font-weight: 600; }
+  .subscribe a {
+    display: inline-flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 2.35rem;
+    padding: 0.28rem 0.85rem;
+    font-size: 0.86rem;
+    font-weight: 600;
+    line-height: 1.3;
+    color: var(--pf-text);
+    background: var(--pf-hover);
+    border: 1px solid var(--primary);
+    border-radius: 2rem;
+    text-decoration: none;
+  }
+  .subscribe a:hover, .subscribe a:focus-visible {
+    background: var(--primary-focus);
+    text-decoration: underline;
+  }
+  .subscribe a:focus-visible { outline: 2px solid var(--primary); outline-offset: 2px; }
+</style>

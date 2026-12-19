@@ -6,6 +6,7 @@
 // than duplicating a 3,000-word text twice on the same site.
 import { getCollection } from 'astro:content';
 import BaseLayout from '../../layouts/BaseLayout.astro';
+import Subscribe from '../../components/Subscribe.astro';
 import AudioPlayer from '../../components/AudioPlayer.astro';
 import SourceButtons from '../../components/SourceButtons.astro';
 import ConnectedList from '../../components/ConnectedList.astro';
@@ -80,6 +81,8 @@ const toc = [{ text: 'Transcript', slug: 'transcript', depth: 2 }];
     duration={episode.data.duration}
     eyebrow={`Episode ${episode.data.episode}`}
   />
+
+  <Subscribe channel="audio" />
 
   <p class="episode-download">
     <a href={transcriptAssetUrl(episode.data.transcript_file)}>Download the transcript (.txt)</a>

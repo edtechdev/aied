@@ -193,13 +193,23 @@
   },
   "url": "https://edtechdev.github.io/aied",
   "basePath": "/aied",
+  "standardSite": {
+    "handle": "edtechdev.bsky.social",
+    "did": "did:plc:agqcfbroaqcwgesbh2s26v44",
+    "since": "2026-12-13",
+    "keys": {
+      "site": "3n4za4nppb22f",
+      "news": "3n4za4nppb32f",
+      "audio": "3n4za4nppb42f"
+    }
+  },
   "repoUrl": "https://github.com/edtechdev/aied",
   "issuesUrl": "https://github.com/edtechdev/aied/issues",
   "offlineBaseUrl": "https://github.com/edtechdev/aied/releases/download/offline-latest",
   "offlineReleaseTag": "offline-latest",
   "editor": {
     "name": "Doug Holton",
-    "contactUrl": "https://mastodon.social/@dougholton"
+    "contactUrl": "https://bsky.app/profile/edtechdev.bsky.social"
   },
   "contributors": [
     {
@@ -207,7 +217,7 @@
       "kind": "human",
       "role": "editor",
       "name": "Doug Holton",
-      "contactUrl": "https://mastodon.social/@dougholton"
+      "contactUrl": "https://bsky.app/profile/edtechdev.bsky.social"
     }
   ],
   "aiDisclosure": {
