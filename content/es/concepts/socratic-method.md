@@ -2,7 +2,7 @@
 connected_resources: [matt-pocock-skills, context-aideatext]
 title: Método socrático
 created: "2026-09-28T20:10:39-04:00"
-updated: "2026-12-17T04:24:11-05:00"
+updated: "2026-12-19T12:36:06-05:00"
 type: concept
 foundations: [ai-education, critical-thinking]
 pedagogy: [metacognition, scaffolding]
@@ -12,12 +12,16 @@ audience: [learners]
 level: [higher ed]
 confidence: high
 connected_concepts: [pedagogical-patterns, scaffolding, intelligent-tutoring, learning-analytics, stem-education, student-modeling, student-experience, agentic-ai, metacognition, knowledge-tracing, adaptive-learning, generative-ai, cognitive-offloading, self-regulated-learning, formative-assessment, ai-literacy, agency, critical-thinking, pedagogy, productive-failure]
-connected_articles: [agent-type-feedback-style-self-directed-learning-2026, ai-standardized-patient-scaffolding-medical-2026, hashmi-socratic-physics-chatbot-2025, ai-agents-constructive-conflict-design-education-2026, syal-multimodal-dialogue-stem-2026, retrieval-augmented-tutoring-algorithm-kite, genai-performance-vs-learning, embodied-inquiry-ai-facilitator-physics-2026, prober-ai-inquiry-writing, generative-ai-guardrails-harm-learning, stanford-evidence-base-ai-k12-2026, puech-pedagogical-steering-llm-productive-failure-2025, wang-safety-gap-productive-struggle-2026, rhaimi-productivemath-2025, lukesova-clue-before-correction-2026, socratic-nuclear-ai-learning, lftutor-logical-fallacy-education-2026, guardrails-ai-teaching-assistants-programming-2026, genai-socratic-tutor-biology-argumentation-2026, etq-ai-conversational-teacher-training-2026, socratic-probing-agent-physics-cave-detection-2026, jackson-ai-chatbots-learning-assistants-cs-2026, mikaelyan-socratic-challenger-2026]
+connected_articles: [agent-type-feedback-style-self-directed-learning-2026, ai-standardized-patient-scaffolding-medical-2026, hashmi-socratic-physics-chatbot-2025, ai-agents-constructive-conflict-design-education-2026, syal-multimodal-dialogue-stem-2026, retrieval-augmented-tutoring-algorithm-kite, genai-performance-vs-learning, embodied-inquiry-ai-facilitator-physics-2026, prober-ai-inquiry-writing, generative-ai-guardrails-harm-learning, stanford-evidence-base-ai-k12-2026, puech-pedagogical-steering-llm-productive-failure-2025, wang-safety-gap-productive-struggle-2026, rhaimi-productivemath-2025, lukesova-clue-before-correction-2026, socratic-nuclear-ai-learning, lftutor-logical-fallacy-education-2026, guardrails-ai-teaching-assistants-programming-2026, genai-socratic-tutor-biology-argumentation-2026, etq-ai-conversational-teacher-training-2026, socratic-probing-agent-physics-cave-detection-2026, jackson-ai-chatbots-learning-assistants-cs-2026, mikaelyan-socratic-challenger-2026, tavakoli-tibot-custom-gpt-competency-2026]
 translation_of: concepts/socratic-method
-source_updated: "2026-12-15T17:05:00-05:00"
+source_updated: "2026-12-18T06:13:28-05:00"
 translation_note: "Traducción automática de la página en inglés, todavía sin revisar por una persona hablante nativa."
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: translation
+    date: "2026-12-19"
+    agent: hermes-agent
   - model: deepseek/deepseek-v4.1-flash-1214
     role: translation
     date: "2026-12-17"
@@ -66,6 +70,8 @@ El enfoque socrático encarna directamente el principio de [[llm-training-and-fi
 El diseño de pistas tiene una forma documentada en un dominio distinto. En una tarea de revisión en una segunda lengua con 58 estudiantes [[higher-ed|universitarios]] de nivel A1–B1 del MCER, el diseño ofrecía pistas guiadas y exigía a quienes aprendían inferir la corrección en lugar de recibirla ([[lukesova-clue-before-correction-2026|Lukešová y Jennings, 2026]]). La reducción de la [[cognitive-load-theory|carga cognitiva]] y las rutas de revisión personalizadas se informaron sobre todo para quienes aprendían que ya poseían conocimientos previos suficientes para actuar a partir de una pista, y la profundidad de la retroalimentación varió según lo bien que el estudiante formulaba sus peticiones. Retener la corrección tiene, por tanto, un umbral de competencia, que es el problema de calibración en una forma que un estudio puede medir.
 
 La capa dialógica puede constreñirse a citar evidencia en lugar de afirmar: cuando ETQ-AI invita al profesorado a discutir un ítem sobre una concepción errónea, el desacuerdo es la respuesta prevista y lo que cuenta es sostener el argumento ([[etq-ai-conversational-teacher-training-2026|Miranda y Calvani, 2026]]).
+
+Un caso de diseño en un programa de licenciatura docente basado en competencias hizo explícita la secuencia socrática como un protocolo de prompt de cuatro pasos: hacer una pregunta abierta, esperar la respuesta del estudiantado, involucrarse afirmando o reconduciendo suavemente la interpretación y, por último, explicar brevemente a partir de los documentos del programa ([[tavakoli-tibot-custom-gpt-competency-2026|Tavakoli y Fiock Brown, 2026]]). Las pruebas formativas con dos estudiantes, dos ayudantes y dos docentes sobre tres competencias encontraron que el asistente a menudo preguntaba primero pero a veces explicaba demasiado pronto o suministraba formulaciones reutilizables; reescribir los prompts de sugerencias a preguntas ayudó, pero las instrucciones por sí solas no podían garantizar la secuencia. El caso ilustra que la IA socrática es una superficie de diseño instruccional, no solo un prompt de persona.
 
 ## Evidencia de efectividad
 

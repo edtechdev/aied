@@ -1,7 +1,7 @@
 ---
 title: Trabajo en grupo
 created: "2026-09-28T21:09:40-04:00"
-updated: "2026-12-17T04:24:11-05:00"
+updated: "2026-12-19T12:36:06-05:00"
 type: concept
 foundations: [agency]
 pedagogy: [collaborative-learning]
@@ -12,6 +12,10 @@ audience: [instructors, learners]
 level: [higher ed]
 confidence: high
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: translation
+    date: "2026-12-19"
+    agent: hermes-agent
   - model: deepseek/deepseek-v4.1-flash-1214
     role: translation
     date: "2026-12-17"
@@ -39,7 +43,7 @@ ai_assist:
 connected_concepts: [pedagogical-patterns, ai-education, collaborative-learning, assessment, peer-assessment, academic-integrity, agency, authentic-assessment, ai-use-disclosure, higher-ed, teacher-education, formative-assessment, student-engagement, learning-design, problem-based-learning, sociocultural-learning]
 connected_articles: [nixon-social-cost-ai-teammate-2026, chen-zou-genai-group-assessment-agency-2026, jin-emergent-learner-agency-implicit-hai-2026, genai-counter-learner-groupthink-2025, xu-genai-collaborative-space-2026, hao-human-ai-collaborative-problem-solving-cognition, golrang-propact-pair-programming-2026, spritz-ai-disciplinary-mediation-student-teams-2026, oppenheimer-llms-collaborative-learning-partners-2026, polished-artifacts-fragile-engagement-2026, breideband-community-builder-cobi-2026, niari-ai-pedagogical-mediator-collaborative-learning, neurodivergent-computing-students, academic-league-of-ai-2026, teacher-student-agency-orchestration, dollinger-equitable-assessment-ai-2026, ethics-training-agents-group-ethics-discussion-2026, rothwell-ai-interpersonal-skills-undergraduate-teams-2026]
 translation_of: concepts/group-work
-source_updated: "2026-12-15T07:57:47-05:00"
+source_updated: "2026-12-19T10:05:25-05:00"
 translation_note: "Esta es una traducción automática de la página en inglés y todavía no ha sido revisada por una persona hablante nativa."
 contributors: [editor]
 ---
@@ -110,7 +114,7 @@ Una segunda línea de investigación trata la IA como participante y no como her
 
 ### El riesgo epistémico de un producto pulido
 
-[[polished-artifacts-fragile-engagement-2026|Kimmerle]] conceptualiza el riesgo de un menor esfuerzo epistémico cuando quienes aprenden usan IA para producir artefactos de conocimiento pulidos: [[automation-bias|sesgo de automatización]] en el lado sociocognitivo y cierre epistémico inducido por el artefacto acabado en el otro. El remedio es estructurar la IA como interlocutora argumentativa o cuestionadora que preserve el conflicto. El contrapunto viene de [[oppenheimer-llms-collaborative-learning-partners-2026|Oppenheimer et al.]], que encontraron que cuando los LLM actúan como compañeros críticos y el estudiantado refuta activamente sus afirmaciones, quienes aprenden se comportan como consumidores críticos que preservan en lugar de [[cognitive-surrender|rendir]] el conflicto cognitivo de la crítica. La diferencia entre un compañero que da respuestas y un interlocutor que desafía es lo que determina si el trabajo en grupo con IA construye el pensamiento o lo elude.
+[[polished-artifacts-fragile-engagement-2026|Cress y Kimmerle]] conceptualiza el riesgo de un menor esfuerzo epistémico cuando quienes aprenden usan IA para producir artefactos de conocimiento pulidos: [[automation-bias|sesgo de automatización]] en el lado sociocognitivo y cierre epistémico inducido por el artefacto acabado en el otro. El remedio es estructurar la IA como interlocutora argumentativa o cuestionadora que preserve el conflicto. El contrapunto viene de [[oppenheimer-llms-collaborative-learning-partners-2026|Oppenheimer et al.]], que encontraron que cuando los LLM actúan como compañeros críticos y el estudiantado refuta activamente sus afirmaciones, quienes aprenden se comportan como consumidores críticos que preservan en lugar de [[cognitive-surrender|rendir]] el conflicto cognitivo de la crítica. La diferencia entre un compañero que da respuestas y un interlocutor que desafía es lo que determina si el trabajo en grupo con IA construye el pensamiento o lo elude.
 
 ### Apoyo a nivel de aula y no evaluativo
 

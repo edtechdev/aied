@@ -10,11 +10,15 @@ level: [higher ed]
 confidence: high
 connected_resources: [process-feedback, code-viva, vfwa, georgia-tech-academic-ai-playbook]
 translation_of: concepts/process-oriented-assessment
-updated: "2026-12-17T04:24:11-05:00"
-source_updated: "2026-12-16T11:29:00-05:00"
+updated: "2026-12-19T12:36:06-05:00"
+source_updated: "2026-12-19T10:51:21-05:00"
 translation_note: "Traducción automática de la página en inglés, todavía sin revisar por una persona hablante nativa."
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: translation
+    date: "2026-12-19"
+    agent: hermes-agent
   - model: deepseek/deepseek-v4.1-flash-1214
     role: translation
     date: "2026-12-17"
@@ -36,7 +40,7 @@ ai_assist:
     date: "2026-10-14"
     agent: hermes-agent
 connected_concepts: [pedagogical-patterns, assessment, authentic-assessment, ai-detection, assessment-validity, evaluative-judgment, formative-assessment, summative-assessment, feedback, self-assessment, oral-assessment, eportfolio, ai-use-disclosure, self-regulated-learning, academic-integrity, equity-in-ai-education]
-connected_podcasts: [photo-at-the-finish-line]
+connected_podcasts: [photo-at-the-finish-line, the-async-vacuum]
 connected_videos: [authentic-assessment-ai]
 connected_articles: [ahmed-ai-programmatic-assessment-cognitive-development-2026, alam-process-oriented-collaborative-essays-2026, authentic-products-authenticated-processes-2026, beyond-detection-authentic-assessment-ai-2025, black-box-assessment-winstone-2026, drafttrace-ai-writing-analytics-2026, epistemic-ownership-ai-mediated-education-2026, fenton-oral-exams-ai-authentic-assessment-2025, francis-pace-framework-genai-assessment-2026, genai-performance-vs-learning, human-centered-ai-teacher-educators-2026, jelson-students-chatgpt-essay-writing-2026, lasekan-making-learning-visible-genai-assessment-2026, metacognitive-processes-genai-interaction-logs-2026, munoz-misconduct-allegation-evidence-2026, packard-thinking-partner-framework-adult-learners-2026, performance-without-capability-genai-assessment-validity-2026, pinto-student-ownership-ai-agents-code-2026, rubrics-genai-process-based-assessment-2026, salameh-critical-thinking-crisis-higher-ed-review-2026, sharma-judgment-visible-genai-assessment-2026, stepwise-teacher-diagnosis-math-2026, thapa-lewis-process-oriented-assessment-2026, webb-davies-voice-first-written-assessment-2026, weidlich-inference-at-risk-assessment-validity-2026, xian-process-visualization-feedback-news-translation-2026, yan-accountable-judgement-language-assessment-2026, dawson-owl-assessment-frameworks-tasks-ai-2026]
 ---

@@ -1,7 +1,7 @@
 ---
 title: Educación en artes y medios
 created: "2026-09-28T19:10:33-04:00"
-updated: "2026-12-17T04:24:11-05:00"
+updated: "2026-12-19T12:36:06-05:00"
 type: concept
 foundations: [design-thinking]
 pedagogy: [creativity, embodied-learning, project-based-learning]
@@ -11,10 +11,14 @@ confidence: medium
 audience: [instructors, learners, instructional designers, curriculum designers]
 level: [higher ed]
 translation_of: concepts/arts-and-media-education
-source_updated: "2026-12-15T17:05:00-05:00"
+source_updated: "2026-12-18T04:12:50-05:00"
 translation_note: "Esta es una traducción automática de la página en inglés y todavía no ha sido revisada por una persona hablante nativa."
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: translation
+    date: "2026-12-19"
+    agent: hermes-agent
   - model: deepseek/deepseek-v4.1-flash-1214
     role: translation
     date: "2026-12-17"
@@ -28,7 +32,7 @@ ai_assist:
     date: "2026-09-28"
     agent: hermes-agent
 connected_concepts: [creativity, design-thinking, generative-ai, project-based-learning, embodied-learning, authentic-assessment, ai-literacy, equity-in-ai-education, virtual-and-augmented-reality, discipline-specific-aied, design-education, music-education, humanities-education]
-connected_articles: [project-based-digital-storytelling-art-design-2026, t2i-competence-paradox-2026, luminote-llm-vr-stage-lighting-education-2026, playing-bias-epistemic-games-text-to-image-2026, zhu-creative-agency-trust-genai-art-2026]
+connected_articles: [project-based-digital-storytelling-art-design-2026, t2i-competence-paradox-2026, luminote-llm-vr-stage-lighting-education-2026, playing-bias-epistemic-games-text-to-image-2026, zhu-creative-agency-trust-genai-art-2026, chasanidou-ai-literacy-steam-review-2026]
 ---
 *Esta es una traducción automática de la página en inglés y todavía no ha sido revisada por una persona hablante nativa.*
 
@@ -45,6 +49,8 @@ connected_articles: [project-based-digital-storytelling-art-design-2026, t2i-com
 Lo que estas disciplinas comparten es el taller o la sala de ensayo como escenario del aprendizaje, con un artefacto producido y el proceso que hay detrás como objeto de evaluación. La IA entra de varias formas: un generador de imágenes en el taller de arquitectura y diseño de interiores, una herramienta de composición y análisis en música, un socio espacial dentro de entornos inmersivos, un calificador automático de análisis escritos y —en la iluminación escénica— una ayuda orientada al docente que convierte la intención pedagógica hablada en demostraciones ejecutables. Las secciones siguientes recorren lo que informan los estudios y después extraen las preguntas transversales de oficio, evaluación y acceso.
 
 La disciplina misma es la educación en talleres y artes escénicas, más estrecha que sus vecinas. [[discipline-specific-aied|La IA educativa específica de cada disciplina]] sostiene el argumento general de que la investigación sobre [[ai-education|IA en la educación]] debe ser consciente del dominio en todas las asignaturas; lo específico del hacer es el tema. [[creativity|La creatividad]] cubre el constructo cognitivo allí donde aparece, incluidos el pensamiento divergente, el riesgo de homogeneización de la asistencia con un único modelo, la protección del acto generativo de quien aprende y su papel en [[math-education|matemáticas]] y en la programación creativa; la educación artística cubre las disciplinas en las que la producción creativa *es* el [[curriculum-design|currículo]]. [[design-thinking|El pensamiento de diseño]] cubre la ideación y el encuadre de problemas centrado en las personas como pedagogía general; la educación de taller cubre los talleres donde ese proceso se enseña, se supervisa y se juzga. La [[humanities-education|educación en humanidades]] trata la interpretación, la autoría y la argumentación en campos centrados en el texto y enumera las artes entre sus áreas constitutivas; la educación en artes y medios las saca de ese marco interpretativo y las centra en la práctica material, espacial, sonora y performativa. La [[design-education|educación en diseño]] separa de este mismo territorio la mitad profesional, y ahora es dueña de los talleres de arquitectura, espaciales y de interiores, del argumento de la crítica de taller, del estudio GenARch de realidad extendida, del estudio [[longitudinal-research|longitudinal]] de taller y del caso de formación profesional en diseño de interiores. Lo que queda aquí es arte visual, medios digitales y tecnología escénica. Los talleres y las artes escénicas comparten el hacer como rasgo definitorio. La educación en diseño sigue, en cambio, la trayectoria formativa más estrecha de quienes diseñan productos, servicios, interacciones, interiores y arquitectura —[[eportfolio|evaluación por portafolio]], expectativas de acreditación, [[career-development-and-readiness|empleabilidad]]—. También trata el proceso de taller detrás de un artefacto, y no el artefacto mismo, como objeto de evaluación.
+
+La frontera entre las artes como asignatura y las artes como servicio es también un hallazgo empírico. En una revisión sistemática de 32 estudios STEAM, [[chasanidou-ai-literacy-steam-review-2026|Chasanidou et al. (2026)]] encontraron que el aprendizaje basado en artes estaba presente en la mayoría de las intervenciones pero rara vez se evaluaba como un resultado distinto, pues las artes solían apoyar objetivos de STEM o de IA. Ese patrón deja abierta la pregunta central del campo: cuando hacer es una vía hacia otra asignatura, ¿qué evidencia queda de que las propias artes se enseñaron?
 
 ## Artes visuales, generación de imágenes y medios digitales
 

@@ -1,8 +1,11 @@
 ---
 title: "¿Cómo puede la IA apoyar al estudiantado con discapacidad y neurodivergente en mi curso?"
 created: "2026-09-22T18:32:58-04:00"
-updated: "2026-12-16T21:11:41-05:00"
+updated: "2026-12-19T12:36:06-05:00"
 connected_faqs: [equity-ethics-pedagogical-safety-research, reducing-over-reliance]
+connected_concepts: [ocr-handwriting-recognition]
+connected_podcasts: [the-illusion-of-universal-access]
+connected_videos: [ai-in-education-equity]
 weight: 65
 type: faq
 methods: [meta-analysis-systematic-review]
@@ -10,11 +13,15 @@ ethics: [accessibility, assistive-technology, equity-in-ai-education, inclusive-
 research_method: [case study]
 audience: [instructors, instructional designers]
 level: [higher ed, k 12, special education]
-source_updated: "2026-12-16T03:20:22-05:00"
+source_updated: "2026-12-18T15:17:04-05:00"
 translation_of: faqs/ai-disabled-neurodivergent-learners
 translation_note: "Esta es una traducción automática de la página en inglés y todavía no ha sido revisada por una persona hablante nativa."
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: translation
+    date: "2026-12-19"
+    agent: hermes-agent
   - model: deepseek/deepseek-v4.1-flash-1017
     role: translation
     date: "2026-11-07"
@@ -41,7 +48,7 @@ ai_assist:
 
 La carta de ajustes razonables nombra a un estudiante, un curso y una herramienta de la que usted nunca ha oído hablar. O un estudiante ha preguntado, con razón, si puede seguir usando su software de voz a texto en un examen cronometrado, y la norma de IA de su curso prohíbe cualquier tipo de IA. O la oficina de accesibilidad quiere una respuesta para el viernes sobre si licenciar una herramienta de lectura, y la evidencia del proveedor es el testimonio de otro campus.
 
-La respuesta que sobrevive a los tres casos: empiece por la barrera que crea la tarea, use las herramientas que realmente se midieron y enseñe lo que adopte. Dos reglas importan más que cualquier elección de producto. Nombre la transcripción y el OCR en su política de IA como ajustes por derecho propio, y dé estructura a la tarea en lugar de pedir a los estudiantes que la infieran. Sea realista con la evidencia: la cifra más sólida procede de entornos de educación especial de PK-12 que usaban sobre todo IA anterior a la generativa, y la literatura sobre educación superior es un mapa de lo que se ha probado.
+La respuesta que sobrevive a los tres casos: empiece por la barrera que crea la tarea, use las herramientas que realmente se midieron y enseñe lo que adopte. Dos reglas importan más que cualquier elección de producto. Nombre la transcripción y el [[ocr-handwriting-recognition|OCR]] en su política de IA como ajustes por derecho propio, y dé estructura a la tarea en lugar de pedir a los estudiantes que la infieran. Sea realista con la evidencia: la cifra más sólida procede de entornos de educación especial de PK-12 que usaban sobre todo IA anterior a la generativa, y la literatura sobre educación superior es un mapa de lo que se ha probado.
 
 ## La versión breve
 
@@ -109,7 +116,7 @@ Lo que la evidencia no puede darle es un protocolo de formación. No existen gu�
 
 Una norma redactada como "nada de IA" puede por tanto retirar el principal medio del estudiante para producir trabajo legible. Nadie ha medido todavía la escala de ese desplazamiento, lo que es una razón para ser explícito en lugar de esperar la cifra. Nombre la transcripción y el OCR como ajustes en la política, junto a las prohibiciones de redacción, para que las dos cuestiones se decidan por separado. La exposición que esto crea para la institución corresponde a [[legal-issues-and-risks|cuestiones]].
 
-Es una corrección de una línea en la mayoría de los documentos y es la línea de mayores consecuencias de la política.
+Pruebe la regla en la tarea real. ¿Puede un estudiante convertir un párrafo manuscrito a texto, escucharlo, corregir una palabra mal leída y enviarlo con la reescritura desactivada? Si el programa agrupa estas funciones, ofrezca una forma accesible de enviar el original.
 
 ## Dé estructura donde la tarea la da por supuesta
 

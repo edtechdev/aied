@@ -1,7 +1,7 @@
 ---
 title: Supervisión remota de exámenes
 created: "2026-09-28T19:10:33-04:00"
-updated: "2026-12-17T04:24:11-05:00"
+updated: "2026-12-19T12:36:06-05:00"
 type: concept
 pedagogy: [online-teaching-and-learning]
 assessment: [process-oriented-assessment, remote-proctoring, summative-assessment, academic-integrity]
@@ -9,10 +9,14 @@ ethics: [equity-in-ai-education, privacy]
 level: [higher ed]
 confidence: high
 translation_of: concepts/remote-proctoring
-source_updated: "2026-12-15T20:30:00-05:00"
+source_updated: "2026-12-19T10:25:39-05:00"
 translation_note: "Esta es una traducción automática de la página en inglés y todavía no ha sido revisada por una persona hablante nativa."
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: translation
+    date: "2026-12-19"
+    agent: hermes-agent
   - model: deepseek/deepseek-v4.1-flash-1214
     role: translation
     date: "2026-12-17"
@@ -70,6 +74,7 @@ La supervisión remota existe en un espectro. La **supervisión en línea** impl
 - **El profesorado no ve ningún beneficio en supervisar los exámenes hechos fuera del aula.** [[biology-degree-integrity-genai-cheating-2026|Chan et al. (2026)]] encuestaron a 56 docentes (tasa de respuesta del 47%) de un departamento de [[biology-education|biología]] tras codificar los 38 programas de sus asignaturas troncales obligatorias, y les pidieron que valoraran cada categoría calificada que usan según su vulnerabilidad a la deshonestidad académica (0 = mínimamente a 4 = muy vulnerable). Los exámenes fuera del aula supervisados y no supervisados se valoraron *de forma idéntica*, con una mediana de 3 (moderadamente vulnerables), mientras que los exámenes presenciales supervisados fueron la única categoría valorada como mínimamente vulnerable (mediana 0) y eran significativamente menos vulnerables que todas las demás categorías (p_adj < 0,01). Como había navegadores bloqueados disponibles para los exámenes fuera del aula, el resultado es una percepción de que las herramientas no redujeron la exposición, en consonancia con la evidencia de revisión anterior de que la supervisión en línea solo es eficaz de forma desigual, y con los costes documentados de ansiedad, privacidad y acusaciones falsas que hacen que el equilibrio sea discutido. La importancia relativa se ve en el recuento de puntos del mismo estudio: los exámenes fuera del aula representaban una media del 54,2% de la nota en los cursos presenciales que los usaban y del 59,2% en los cursos en línea, donde todas las ediciones dependían de ellos.
 - Una revisión de alcance de la supervisión remota en la [[assessment|evaluación del estudiantado]] de [[nursing-education|enfermería]] traza un espectro de modalidades más que una práctica única —vigilancia humana en directo (ProctorU), supervisión con extensión de navegador de IA con webcam, micrófono y señalización de conducta (Honorlock), vigilancia con webcam más navegador bloqueado (Respondus Monitor), una aplicación móvil de vigilancia desplegada institucionalmente, y ordenadores fijos de centro de pruebas bajo vigilancia central— y sostiene que la diversidad refleja disparidades de infraestructura y capacidad institucional y no un estándar compartido. Solo seis estudios cumplieron sus criterios de inclusión (1.567 estudiantes de enfermería en Estados Unidos, Reino Unido, África austral y Egipto), y ninguno se publicó antes de 2021. Lo que la revisión establece es que la vigilancia produce *percepciones* de disuasión y una pesada carga de revisión para el profesorado: el 98–100% de acuerdo en que la vigilancia por webcam y los navegadores bloqueados disuaden de hacer trampas es [[self-report-measures|autoinformado]] por un programa de posgrado de enfermería de práctica avanzada, las alertas de IA de alto riesgo eran raras, con un máximo del 5%, pero las alertas menores frecuentes producían falsos positivos que exigían una revisión intensiva, y el profesorado sudafricano informó de deshonestidad continuada bajo vigilancia activa. El único estudio comparativo de rendimiento apunta en la dirección contraria —una cohorte con supervisión presencial obtuvo puntuaciones significativamente más altas en el HESI Exit Exam y en la preparación para el NCLEX que la cohorte de ProctorU— y la revisión trata el vínculo entre vigilancia y aprendizaje más honesto como una pregunta abierta y no como un beneficio demostrado.([[harerimana-remote-proctoring-nursing-scoping-2026|Harerimana et al., 2026]])
 - **Un examen presencial y supervisado produjo igualmente un 44,2% de estudiantes de alto riesgo.** En un curso de [[cs-education|Introducción a la Programación]] en una universidad pública turca, 23 de 52 estudiantes de primer año fueron etiquetados como de alto riesgo a partir de registros del examen que capturaban eventos de copia, pérdida de foco y clic derecho, aunque el examen fue supervisado y realizado en un laboratorio de informática; el mismo estudio predice ese riesgo a partir de los rastros del LMS de las primeras semanas del semestre y no del comportamiento durante el examen.([[akcapinar-ai-cheating-risk-lms-prediction-2026|Akçapınar, 2026]])
+- **La coordinación agéntica se propone como una capa de supervisión, no como un reemplazo del juicio humano.** Chibwinja y Mtonga (2026) revisan la evidencia sobre la supervisión con IA y proponen un modelo de cuatro capas en el que agentes de vigilancia especializados, un agente de accesibilidad y equidad y un agente orquestador preparan la evidencia para el personal supervisor humano, que conserva la autoridad de decisión final. La revisión señala que las alertas automatizadas pueden malinterpretar ajustes de accesibilidad o fallos de conectividad como mala conducta y que la supervisión agéntica sigue sin probarse en exámenes reales ([[chibwinja-agentic-ai-exam-proctoring-2026|Chibwinja y Mtonga, 2026]]).
 
 ## Direcciones recomendadas
 

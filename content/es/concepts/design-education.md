@@ -1,7 +1,7 @@
 ---
 title: "Educación en diseño"
 created: "2026-09-28T18:18:41-04:00"
-updated: "2026-12-17T04:24:11-05:00"
+updated: "2026-12-19T12:36:06-05:00"
 type: concept
 foundations: [ai-literacy, design-thinking]
 pedagogy: [creativity, professional-training]
@@ -12,12 +12,16 @@ audience: [instructors, instructional designers, curriculum designers, faculty d
 level: [higher ed]
 confidence: high
 connected_concepts: [design-thinking, creativity, generative-ai, ai-literacy, higher-ed, arts-and-media-education, engineering-education, professional-training, assessment-validity, assessment, cognitive-offloading, critical-thinking, scaffolding, desirable-difficulties, human-in-the-loop-ai, curriculum-design, teacher-role, equity-in-ai-education, discipline-specific-aied, regulation]
-connected_articles: [ai-agents-constructive-conflict-design-education-2026, ai-mediated-cognitive-divergence-2026, ai-interior-design-malaysia-2026, genai-architecture-education, genai-architectural-design-studios, genai-usage-design-students-survey, project-based-digital-storytelling-art-design-2026, t2i-competence-paradox-2026, same-ai-different-pathways, yasar-llms-iterative-pedagogical-design-2026, rana-genai-design-thinking-2025, critsly-design-education-ai-critique-2026, caeai-genai-architectural-design-creative-self-efficacy-2026, human-ai-collaboration-design-education-rubric-2026, wang-ai-disruption-design-innovation-competence-2026, chu-design-students-ai-agent-tam-ttf-2026, han-prompt-literacy-ai-dependence-design-2026, mokryn-ai-anchor-synthetic-stakeholders-2026, tang-leong-cultural-analysis-workflow-design-quality-2026]
+connected_articles: [ai-agents-constructive-conflict-design-education-2026, ai-mediated-cognitive-divergence-2026, ai-interior-design-malaysia-2026, genai-architecture-education, genai-architectural-design-studios, genai-usage-design-students-survey, project-based-digital-storytelling-art-design-2026, t2i-competence-paradox-2026, same-ai-different-pathways, yasar-llms-iterative-pedagogical-design-2026, rana-genai-design-thinking-2025, critsly-design-education-ai-critique-2026, caeai-genai-architectural-design-creative-self-efficacy-2026, human-ai-collaboration-design-education-rubric-2026, wang-ai-disruption-design-innovation-competence-2026, chu-design-students-ai-agent-tam-ttf-2026, han-prompt-literacy-ai-dependence-design-2026, mokryn-ai-anchor-synthetic-stakeholders-2026, tang-leong-cultural-analysis-workflow-design-quality-2026, gong-task-augmentation-design-learning-2026]
 translation_of: concepts/design-education
-source_updated: "2026-12-15T07:57:47-05:00"
+source_updated: "2026-12-18T09:44:42-05:00"
 translation_note: "Esta es una traducción automática de la página en inglés y todavía no ha sido revisada por una persona hablante nativa."
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: translation
+    date: "2026-12-19"
+    agent: hermes-agent
   - model: deepseek/deepseek-v4.1-flash-1214
     role: translation
     date: "2026-12-17"
@@ -69,6 +73,9 @@ También es distinta del [[design-thinking|pensamiento de diseño]], un método 
 - **El tipo de dependencia decide si la capacidad de prompting se convierte en implicación.** [[han-prompt-literacy-ai-dependence-design-2026|Han y Cao (2026)]] encuestaron a 829 estudiantes de diseño en 40 clases intactas: la alfabetización en prompts autoinformada predijo la [[student-engagement|implicación]] en el aprendizaje (β = 0,539), y la implicación predijo la [[self-efficacy|autoeficacia creativa]] (0,618) con más fuerza que la identidad personal creativa (0,474). El vínculo entre alfabetización e implicación solo se debilitó bajo dependencia cognitiva (B = −0,155), con pendientes simples de 0,607 y 0,297; la dependencia funcional (p = 0,396) y la emocional (p = 0,941) no lo moderaron.
 
 - **El efecto neto es divergencia, no mejora general.** [[ai-mediated-cognitive-divergence-2026|Crolla, Xia y Jiang (2026)]] se basaron en 24 entrevistas y una encuesta a 32 docentes de una facultad de entorno construido para describir la *divergencia cognitiva*: la IA amplifica las diferencias previas, de modo que el estudiantado más fuerte amplía su razonamiento mientras el más débil delega el trabajo formativo y produce resultados coherentes sin comprenderlos, una «falsa sensación de capacidad» que se derrumba al ser interrogada. La pérdida de visibilidad del proceso, en un campo que se apoyaba en el proceso visible como su principal evidencia de aprendizaje, y la erosión de las etapas de fricción que actúan como [[desirable-difficulties|dificultades deseables]] lo agravan. La actitud positiva del profesorado se asoció a la [[pedagogy|relevancia pedagógica]] (β = 0,534, p = 0,004), no a la antigüedad, y las medidas paliativas de la facultad no escalan más allá de cohortes del tamaño de un taller, lo que aboga por requisitos institucionalizados de evidencia de proceso. Límites: una sola institución, n = 32, percepción del profesorado.
+
+Las preocupaciones del estudiantado sobre la IA no son todas preocupaciones sobre la calidad de la salida. Gong y Huang (2026) encuestaron a 290 estudiantes de diseño sobre una tarea reciente de un curso asistida por IA generativa y separaron la incertidumbre sobre la salida de la IA de la inquietud de que la práctica iterativa —bocetar, recibir crítica, revisar— esté siendo comprimida. La preocupación por la práctica se asoció con la amenaza a la identidad de diseñador más de tres veces más fuertemente que la incertidumbre sobre la salida, y el entusiasmo por explorar coexistió a menudo con ella ([[gong-task-augmentation-design-learning-2026|Gong y Huang, 2026]]). La distinción sitúa el riesgo en el trabajo formativo que el taller existe para producir, y no solo en la fiabilidad de la herramienta.
+
 - **La conciencia de la disrupción no es solo desmoralizadora.** Entre 568 estudiantes chinos de diseño, la conciencia de que la IA puede sustituir partes del trabajo de diseño se asoció positivamente con la competencia innovadora autoevaluada (β = 0,375), mediante una vía de enfoque de promoción de 0,0929 y otra de prevención de -0,0884 que casi se anularon ([[wang-ai-disruption-design-innovation-competence-2026|Wang et al. (2026)]]). Todas las medidas procedían de una sola oleada de [[self-report-measures|autoinforme]].
 
 - **Las disciplinas difieren en qué comportamientos rinden.** [[same-ai-different-pathways|Shen (2026)]] comparó a 221 estudiantes de diseño con 222 de empresa y encontró que la [[ai-literacy|alfabetización en IA]] predecía tanto la competencia en la [[prompt-engineering|formulación de prompts]] como el comportamiento de verificación (p < 0,001). La verificación predecía directamente la calidad de la tarea en la cohorte de diseño y la precisión de la calibración en la de empresa —ideación abierta frente a estándares analíticos de tipo auditoría—, y la verificación funcionó como salvaguarda [[metacognition|metacognitiva]] frente a la [[cognitive-offloading|descarga cognitiva]].

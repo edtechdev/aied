@@ -1,7 +1,7 @@
 ---
 title: Rúbricas
 created: "2026-11-23T14:15:00-05:00"
-updated: "2026-12-17T04:24:11-05:00"
+updated: "2026-12-19T12:36:06-05:00"
 type: concept
 foundations: [critical-thinking]
 pedagogy: [metacognition, self-regulated-learning, scaffolding]
@@ -12,6 +12,10 @@ level: [higher ed]
 confidence: high
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: translation
+    date: "2026-12-19"
+    agent: hermes-agent
   - model: deepseek/deepseek-v4.1-flash-1214
     role: translation
     date: "2026-12-17"
@@ -29,9 +33,9 @@ ai_assist:
     date: "2026-12-05"
     agent: hermes-agent
 connected_concepts: [assessment, assessment-validity, authentic-assessment, automated-assessment, automated-essay-scoring, ai-feedback-quality, formative-assessment, summative-assessment, peer-assessment, self-assessment, evaluative-judgment, feedback, feedback-literacy, process-oriented-assessment, educational-measurement, human-in-the-loop-ai, prompt-engineering, scaffolding, academic-integrity, equity-in-ai-education, cognitive-offloading, curriculum-design, metacognition, teacher-ai-competency, ai-literacy]
-connected_articles: [rubrics-genai-process-based-assessment-2026, zhao-ai-supported-grading-rubric-refinement-2026, deepshikha-ai-grading-rubric-prompt-engineering-2026, harmogen-ai-assessment-rubric-generation, human-ai-collaboration-design-education-rubric-2026, rubric-aware-grading-rec-cbm, cotal-formative-assessment-scoring-2026, olvet-genai-scoring-open-ended-medical-2026, pecuchova-automated-grading-open-ended-genai-2026, corbin-essay-time-genai-2026, ai-generated-feedback-higher-ed, yasar-llms-iterative-pedagogical-design-2026, zhang-teachers-judge-creativity-genai-2026, jukiewicz-chatgpt-teacher-assessment-feedback-2026, walton-bearman-assessment-judgment-2025, auto-marking-short-answer-science-2026, lasekan-making-learning-visible-genai-assessment-2026, sharma-judgment-visible-genai-assessment-2026, usher-faraon-who-grades-best-2026, nerantzi-traffic-light-assessment-genai-2026, mccorkle-aligned-genai-course-policy-2025, estaphan-ai-aware-rubric-transition-2026]
+connected_articles: [rubrics-genai-process-based-assessment-2026, zhao-ai-supported-grading-rubric-refinement-2026, deepshikha-ai-grading-rubric-prompt-engineering-2026, harmogen-ai-assessment-rubric-generation, human-ai-collaboration-design-education-rubric-2026, rubric-aware-grading-rec-cbm, cotal-formative-assessment-scoring-2026, olvet-genai-scoring-open-ended-medical-2026, pecuchova-automated-grading-open-ended-genai-2026, corbin-essay-time-genai-2026, ai-generated-feedback-higher-ed, yasar-llms-iterative-pedagogical-design-2026, zhang-teachers-judge-creativity-genai-2026, jukiewicz-chatgpt-teacher-assessment-feedback-2026, walton-bearman-assessment-judgment-2025, auto-marking-short-answer-science-2026, lasekan-making-learning-visible-genai-assessment-2026, sharma-judgment-visible-genai-assessment-2026, usher-faraon-who-grades-best-2026, nerantzi-traffic-light-assessment-genai-2026, mccorkle-aligned-genai-course-policy-2025, estaphan-ai-aware-rubric-transition-2026, vo-meta-memoria-genai-vr-interior-design-2026]
 translation_of: concepts/rubrics
-source_updated: "2026-12-15T17:05:00-05:00"
+source_updated: "2026-12-18T06:13:28-05:00"
 translation_note: "Esta es una traducción automática de la página en inglés y todavía no ha sido revisada por una persona hablante nativa."
 ---
 
@@ -60,6 +64,8 @@ Las rúbricas siempre han tenido un doble papel. Son un instrumento de medición
 La premisa que una rúbrica de producto asume en silencio es que el artefacto lleva la evidencia de la persona que lo hizo. [[rubrics-genai-process-based-assessment-2026|Oviedo y Díaz (2026)]] sostienen que la [[generative-ai|IA generativa]] rompe exactamente esa premisa: como un modelo puede producir por sí solo un resultado fluido y bien estructurado, una puntuación asociada al resultado ya no distingue la competencia de la persona estudiante de la contribución del modelo. Su respuesta es desplazar el objeto de la evaluación del producto al proceso, leyendo el modelo 3P de Biggs de modo que la fase de proceso —antes la menos medida— se convierta en lo principal que una rúbrica tiene que capturar. Se siguen tres dimensiones: la agencia humana y la supervisión crítica, el [[scaffolding|andamiaje]] dialógico ligado al [[prompt-engineering|diseño de prompts]] y la soberanía cognitiva fundamentada en la [[academic-integrity|integridad]] y la transparencia.
 
 [[guo-sophistication-without-clarity-genai-delegation-2026|Guo y sus colegas (2026)]] sitúan la pérdida en un único criterio: la escritura de su estudiantado ganó 14,9 puntos Flesch de legibilidad a lo largo de dos semestres sin intervención de la IA, mientras que respuestas zero-shot del modelo, emparejadas en longitud, a las mismas consignas puntuaron 22,9 puntos por debajo de los textos del estudiantado. Una celda de rúbrica que premia el vocabulario sofisticado paga, por tanto, lo que la delegación sin edición aporta gratis y penaliza la claridad que el curso estaba construyendo, lo que convierte ese criterio en un interruptor de delegación y no en una señal de calidad.
+
+Un caso de diseño muestra cómo una rúbrica ponderada por el producto puede hacer que la exploración sea opcional aunque el curso pretenda iteración. En un estudio de diseño de interiores de 15 semanas, [[vo-meta-memoria-genai-vr-interior-design-2026|Vo (2026)]] ponderó los criterios ligados a la IA generativa al 64% de la nota del primer proyecto y los criterios ligados a la RV al 59% de la del segundo, pero ninguno de ellos premiaba la calidad de la iteración dentro de esos criterios. El estudiantado podía reutilizar un único enfoque de prompt que funcionara y tratar las iteraciones exigidas como casillas que marcar; Vo identificó la rúbrica como la principal restricción y propuso puntos de referencia explícitos que separaran la ejecución básica de la exploración sustantiva. El caso respalda el argumento de proceso frente a producto desde otra dirección: lo que una rúbrica no premia desaparece del esfuerzo del estudiantado, incluso cuando la herramienta está presente.
 
 Dónde se sitúan los pesos de una rúbrica decide qué puede ganar un modelo a bajo coste, así que los pesos son una propiedad de integridad y no una escala neutra. El rediseño de High para estudios cinematográficos los movió: la rúbrica de ensayo retirada ponderaba el resumen al 20% y la discusión al 25%, y la que la sustituye pone un 10% en un título, un 25% en una sinopsis y un 15% en un póster. Añade además la [[creativity|novedad]] del título, la sinopsis y el póster como criterio cuya función es separar el trabajo por encima de la media del trabajo medio en lugar de recompensar la calidad, lo que convierte un criterio en un discriminador entre bandas y no en una señal de calidad ([[david-high-film-studies-assessment-genai-2026|High, 2026]]).
 

@@ -1,7 +1,7 @@
 ---
 title: "¿Cuáles son las principales conclusiones de la investigación sobre IA en educación y qué deberíamos hacer de otra manera?"
 created: "2026-12-11T20:33:00-05:00"
-updated: "2026-12-12T08:44:00-05:00"
+updated: "2026-12-19T12:36:06-05:00"
 type: faq
 weight: 110
 connected_faqs: [top-10-findings-ai-education-instructors, addressing-common-misconceptions-ai-education, does-ai-help-students-learn, study-with-ai, redesign-assessment-ai-era, what-not-to-do-ai-education]
@@ -12,12 +12,16 @@ assessment: [assessment-validity, academic-integrity, self-report-measures]
 methods: [ai-ed-evaluation]
 ethics: [trust-calibration, privacy]
 audience: [learners, instructors, parents and families, instructional designers, faculty developers, educational technology developers, administrators, policymakers, researchers]
-source_updated: "2026-12-12T08:44:00-05:00"
+source_updated: "2026-12-18T09:45:11-05:00"
 translation_of: faqs/takeaways
 translation_note: "Esta es una traducción automática de la página en inglés y todavía no ha sido revisada por una persona hablante nativa."
 contributors: [editor]
 confidence: high
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: translation
+    date: "2026-12-19"
+    agent: hermes-agent
   - model: "openai/gpt-6"
     role: drafting
     date: "2026-12-11"
@@ -36,7 +40,7 @@ Probablemente la conclusión más importante de [[ai-education|la investigación
 
 También puede ayudarle a aprender a hacer cosas que antes no podía hacer.
 
-Por ejemplo, suponga que dio a casi 1.000 estudiantes de [[secondary-education|secundaria]] algunos problemas de matemáticas para practicar. Algunos estudiantes podían usar sus libros de texto y sus apuntes, otros podían usar además un [[conversational-ai|chatbot]] de propósito general, y un tercer grupo tenía acceso a un [[intelligent-tutoring|tutor de IA]] diseñado con la ayuda de sus docentes.
+Por ejemplo, suponga que dio a casi 1.000 estudiantes de [[secondary-education|secundaria]] algunos problemas de matemáticas para practicar. Algunos estudiantes podían usar sus libros de texto y sus apuntes, otros podían usar además un [[conversational-ai|chatbot]] de IA de propósito general, y un tercer grupo tenía acceso a un [[intelligent-tutoring|tutor de IA]] diseñado con la ayuda de sus docentes.
 
 **¿Qué grupo esperaría que tuviera el mejor desempeño en un examen posterior en el que ningún estudiante pudiera usar IA?**
 
@@ -70,20 +74,34 @@ Si tuviera que reducir las implicaciones de miles de artículos de investigació
 
 ## ¿Quién es usted?
 
-- [Soy estudiante](#si-es-estudiante)
-- [Soy docente o profesor](#si-es-docente-o-profesor)
-- [Soy madre, padre o cuidador](#si-es-madre-padre-o-cuidador)
-- [Soy diseñador instruccional](#si-es-diseñador-instruccional)
-- [Ofrezco desarrollo profesional o de la facultad](#si-ofrece-desarrollo-profesional-o-de-la-facultad)
-- [Desarrollo software educativo o herramientas de IA](#si-desarrolla-software-educativo-o-herramientas-de-ia)
-- [Soy administrador educativo o responsable de políticas](#si-es-administrador-educativo-o-responsable-de-políticas)
-- [Investigo en educación](#si-investiga-en-educación)
+- [Soy estudiante](#si-es-estudiante) · [Folleto para estudiantes](#folleto-para-el-estudiantado-que-usa-ia-para-estudiar)
+- [Soy docente o profesor](#si-es-docente-o-profesor) · [Folleto para docentes](#folleto-para-el-profesorado-que-ayuda-al-estudiantado-a-aprender-con-ia)
+- [Soy madre, padre o cuidador](#si-es-madre-padre-o-cuidador) · [Folleto para familias](#folleto-para-madres-padres-y-cuidadores-que-ayudan-a-sus-hijos-a-aprender-con-ia)
+- [Soy diseñador instruccional](#si-es-diseñador-instruccional) · [Folleto para diseño instruccional](#folleto-para-diseñadores-instruccionales-que-deciden-qué-debe-hacer-la-ia)
+- [Ofrezco desarrollo profesional o de la facultad](#si-ofrece-desarrollo-profesional-o-de-la-facultad) · [Folleto para desarrollo de la facultad](#folleto-para-desarrolladores-de-la-facultad-que-ayudan-al-profesorado-a-tomar-decisiones-sobre-ia)
+- [Desarrollo software educativo o herramientas de IA](#si-desarrolla-software-educativo-o-herramientas-de-ia) · [Folleto para desarrolladores](#folleto-para-desarrolladores-de-software-educativo-que-diseñan-herramientas-de-ia)
+- [Soy administrador educativo o responsable de políticas](#si-es-administrador-educativo-o-responsable-de-políticas) · [Folleto para administradores](#folleto-para-administradores-educativos-y-responsables-de-políticas-que-toman-decisiones-sobre-ia)
+- [Investigo en educación](#si-investiga-en-educación) · [Folleto para investigadores](#folleto-para-investigadores-que-estudian-si-la-ia-mejora-el-aprendizaje)
 
-También puede encontrar útiles algunas de las sugerencias para los otros grupos.
+Si solo tiene un par de minutos, pruebe el folleto para su rol. Cada uno incluye un hallazgo de investigación, algunas prácticas que vale la pena reconsiderar y sugerencias que puede usar de inmediato. La discusión más extensa sigue a cada folleto.
 
 ## Si es estudiante
 
-**La versión breve.** Algunas de las formas más tentadoras de usar la IA para facilitar la escuela también pueden dificultarle el éxito en cursos posteriores y en su carrera profesional. Por suerte, hay maneras relativamente sencillas de usar la IA que sí pueden ayudarle a aprender más y a aprovechar mejor su tiempo de estudio.
+### Folleto para el estudiantado que usa IA para estudiar
+
+**La versión breve.** Puede pasar una hora estudiando con IA, entender todo lo que le dice y aun así obtener un mal resultado en el examen. ¿Cuánto de esa hora dedicó a intentar recordar, explicar o usar algo usted mismo? Para variar, pida a la IA que le haga algunas de las preguntas.
+
+En [[kreijkes-llm-note-taking-reading-comprehension-2026|un experimento en siete escuelas secundarias]], el estudiantado generalmente prefirió usar un chatbot a tomar apuntes. Tres días después, el estudiantado obtuvo puntuaciones más altas en las tres medidas de aprendizaje después de tomar apuntes que después de usar solo el chatbot.
+
+**Cómo usaría la IA para estudiar**
+
+- **Antes de pedir una explicación, intente dar una.** Cierre el libro. Anote lo que recuerda. Dibuje un diagrama. Empiece el problema. Ahora tiene una idea mucho mejor de qué preguntar.
+- **Si está perdido, pida ayuda.** Pida un ejemplo resuelto de un problema *similar*. Tape el paso siguiente y compruebe si puede averiguar qué hacer y por qué.
+- **Pida a la IA que le tome un cuestionario.** «Hazme una pregunta a la vez. Haz que use lo que he aprendido en una situación nueva. Espera mi respuesta. Pregúntame por qué otra respuesta podría parecer correcta.»
+- **No deje que la IA tenga la última palabra.** Cuando esté de acuerdo con usted, compruebe la parte de la que está menos seguro con los materiales del curso. Si no puede resolver un desacuerdo, muestre ambas explicaciones a su docente o a un tutor.
+- **Averigüe qué está permitido en cada tarea.** Si va atrasado, pregunte a su docente qué abordar primero. Que la IA le termine el trabajo de esta semana puede hacer que el de la próxima sea considerablemente más difícil.
+
+**Antes de su próximo examen**, prediga cuántas de diez preguntas de práctica responderá correctamente. Inténtelo en condiciones de examen. Unos días después, intente preguntas distintas sobre lo que falló. ¿Qué hábitos de estudio vale la pena conservar?
 
 ### ¿Cuánto está aprendiendo en realidad?
 
@@ -192,7 +210,20 @@ Puede que aprenda algo mucho más útil sobre cómo prepararse para su examen de
 
 ## Si es docente o profesor
 
-**La versión breve.** Si hay una sola cosa que recomendaría hacer frente a la IA, sería reconsiderar qué tiene que hacer realmente el estudiantado para tener éxito en su curso. ¿Qué tan bien se corresponde eso con lo que usted quiere que aprenda?
+### Folleto para el profesorado que ayuda al estudiantado a aprender con IA
+
+**La versión breve.** Suponga que pudiera impedir que cada estudiante de su curso use IA para hacer trampa. ¿Empezarían ahora antes, leerían con más cuidado, pedirían ayuda y usarían su retroalimentación? Cree esas oportunidades dentro de su curso. Por ejemplo, deje que el estudiantado use su retroalimentación para mejorar su calificación.
+
+En [[generative-ai-guardrails-harm-learning|un experimento de matemáticas en secundaria]], el estudiantado con un chatbot de propósito general obtuvo **48% más en los problemas de práctica y 17% menos en un examen posterior sin IA** que el grupo de comparación. El estudiantado que usó un tutor de IA diseñado con la ayuda de docentes no mostró una diferencia significativa en el examen respecto del grupo de comparación.
+
+**Qué reconsideraría en mi propio curso**
+
+- **¿Qué gana los puntos?** Pruebe una tarea con IA. ¿Por qué podría obtener puntaje completo sin saber cómo hacerla? Si se espera que el estudiantado evalúe evidencia, otorgue puntos por explicar por qué rechazó una fuente verosímil.
+- **¿Cuándo debería usar IA el estudiantado?** Distinga lo que tendrá que hacer de forma independiente, lo que hará con IA y cuándo tendrá que cuestionarla. Dé ejemplos con cada tarea. «Puedes pedirle a la IA objeciones a tu argumento. Tú decides cuál merece una respuesta y explicas por qué.»
+- **¿Por qué el estudiantado le entrega el trabajo a la IA?** Pregúnteles. Si están esperando hasta la medianoche para empezar, hagan juntos los primeros cinco minutos una semana antes. Si no saben cómo empezar, acompáñenlos con un ejemplo.
+- **¿Para qué está usando usted la IA?** Pida a la IA que redacte ejemplos contrastantes para su discusión. Revíselos usted. Revise cualquier retroalimentación generada por IA antes de pasársela. No use una [[should-we-use-ai-detectors|puntuación de detector]] como prueba de trampa.
+
+**Compruebe una semana después.** ¿Puede el estudiantado evaluar una fuente nueva, explicar un resultado sorprendente o adaptar una solución? Mantenga los ajustes razonables. Si el objetivo es juzgar recomendaciones de IA, incluya algunas recomendaciones cuestionables.
 
 ### Un pequeño experimento mental
 
@@ -381,7 +412,20 @@ Después pregúntese lo siguiente.
 
 ## Si es madre, padre o cuidador
 
-**La versión breve.** Preste al menos tanta atención a lo que su hijo se está volviendo capaz de hacer como a sus calificaciones y a si ha completado la tarea.
+### Folleto para madres, padres y cuidadores que ayudan a sus hijos a aprender con IA
+
+**La versión breve.** No hace falta saber la respuesta para ser útil. Si usa IA, pídale formas de averiguar qué está pensando su hijo. Dé a su hijo la oportunidad de enseñarle algo.
+
+Piense en la última vez que ayudó a su hijo. ¿Quién leyó las instrucciones, decidió qué probar, notó un error y averiguó cómo corregirlo? ¿Usted? ¿Su hijo? ¿El chatbot?
+
+En [[paratutor-parent-child-tutoring|un pequeño estudio con 23 familias que trabajaban en problemas de matemáticas]], los niños de 10 a 12 años permanecieron más involucrados en el razonamiento cuando la IA ayudaba a los padres a guiarlos que cuando las familias usaban un chatbot de propósito general. Los investigadores estudiaron las conversaciones. No establecieron cuánto recordaban los niños después.
+
+- **Sí, pregunte: «Muéstrame dónde te atascaste».** Dé a su hijo tiempo para explicar. Pregúntele si quiere una pista, un ejemplo o alguien que lo escuche mientras piensa.
+- **No tome el control cuando tenga prisa.** Eso incluye pedir a la IA que reescriba la historia de su hijo o que termine los últimos problemas. Si esto sigue ocurriendo, dígale al docente cuánto tiempo está tomando el trabajo.
+- **Sí, use la IA juntos cuando sea apropiado.** Elijan algo que le despierte curiosidad a su hijo. Pida a la IA una predicción que puedan probar juntos. «¿Cuál de estos objetos flotará?» Revisen juntos sus sugerencias. Pregunte: «¿Cómo podríamos averiguar si eso es cierto?»
+- **No suponga que aplican las mismas reglas en todas partes.** Consulte con el docente qué está permitido. Elija herramientas apropiadas para la edad y mantenga los nombres, las calificaciones y la información privada de la familia fuera de las conversaciones.
+
+**¿Qué elogia?** Si lo primero que preguntamos cada día es «¿Terminaste?», no deberíamos sorprendernos demasiado si terminar se convierte en la meta. De vez en cuando pruebe: «¿Qué puedes mostrarme cómo hacer ahora que no podías hacer la semana pasada?»
 
 ### ¿Cuándo debería preocuparse?
 
@@ -447,7 +491,22 @@ Y si su hijo está volviéndose demasiado dependiente de la IA, trate de averigu
 
 ## Si es diseñador instruccional
 
-**La versión breve.** Al incorporar IA a una actividad de aprendizaje, identifique exactamente qué actividades intelectuales está trasladando a la IA y cuáles está dejando para quien aprende.
+### Folleto para diseñadores instruccionales que deciden qué debe hacer la IA
+
+**La versión breve.** Encuentre los verbos en sus objetivos de aprendizaje. Ahora mire la actividad. ¿Quién *compara*, *diagnostica*, *interpreta*, *diseña* o *defiende* algo en realidad? Deje que la IA elimine los obstáculos para practicar esas habilidades. Deje la práctica.
+
+Un estudiante puede sostener una conversación extensa con un tutor de IA contribuyendo muy poco pensamiento original. Contar el número de interacciones no le dirá cuán involucrado intelectualmente estaba el estudiante.
+
+En [[kestin-ai-tutoring-outperforms-active-learning-rct-2025|dos lecciones de física universitaria]], el estudiantado obtuvo ganancias inmediatas mayores con un tutor de IA diseñado especialmente que en una clase de aprendizaje activo. Eso nos dice algo sobre esas lecciones. No nos dice qué ocurrirá si ponemos una ventana de chat junto a una lectura asignada.
+
+**Cuatro decisiones de diseño que vale la pena revisitar**
+
+- **¿Qué dificultades deberían desaparecer?** Deje que la IA ayude al estudiantado a navegar por materiales, escuchar un pasaje o traducir instrucciones. Si el objetivo es conciliar relatos en conflicto, deje el desacuerdo para que el estudiantado lo resuelva.
+- **¿Qué aporta quien aprende?** Si el estudiantado hace clic para ver una explicación, pruebe a pedirle que escriba la suya primero. Después haga que parejas resuelvan una diferencia entre sus explicaciones. Véase el [[icap-framework|marco ICAP]].
+- **¿Quién necesita cuánta ayuda?** Dé a los principiantes un ejemplo resuelto. Deje parte del siguiente para que lo terminen. Ponga pistas disponibles a solicitud. Retire gradualmente las pistas a medida que el estudiantado mejora. Mantenga disponibles los subtítulos, los lectores de pantalla y otros ajustes razonables.
+- **¿Qué ocurre después de la retroalimentación?** Dé al estudiantado la oportunidad de revisar, explicar una decisión y volver a intentarlo en una situación distinta. Una explicación en la última pantalla de una lección puede llegar demasiado tarde para ser muy útil.
+
+**Añada dos columnas a su guion gráfico.** «¿Qué hace quien aprende?» y «¿Qué hace la IA?» Si un verbo de su objetivo aparece solo en la columna de la IA, ha encontrado un buen lugar para empezar a rediseñar.
 
 ### ¿Quién está aprendiendo?
 
@@ -550,7 +609,21 @@ Si la mayoría de los verbos de sus objetivos de aprendizaje se han trasladado a
 
 ## Si ofrece desarrollo profesional o de la facultad
 
-**La versión breve.** Considere dedicar menos tiempo de su desarrollo profesional a mostrar lo que la IA puede hacer y más tiempo a ayudar al profesorado a reconsiderar lo que le pide al estudiantado.
+### Folleto para desarrolladores de la facultad que ayudan al profesorado a tomar decisiones sobre IA
+
+**La versión breve.** Si el profesorado sale de un taller más cómodo usando IA, ¿es eso necesariamente una buena noticia para el estudiantado? Pida al profesorado que traiga algo que enseñe, lo revise, lo pruebe y regrese con evidencia de lo que aprendió su estudiantado.
+
+En [[ai-literacy-assessment-misalignment|un preprint con 288 docentes de K–12]], 43 docentes calificaron sistemáticamente su alfabetización en IA como relativamente alta y tuvieron un desempeño menor en una evaluación. Otros 59 mostraron el patrón opuesto. Algunos de nosotros quizá necesitemos un poco *menos* confianza en cómo estamos usando la IA.
+
+**Qué cambiaría en el desarrollo de la facultad**
+
+- **Empiece con un problema que el profesorado esté teniendo.** ¿El estudiantado entrega trabajos que no puede explicar? ¿Ignora la retroalimentación? ¿Espera demasiado para pedir ayuda? Esos problemas exigen cambios distintos en la enseñanza. Algunos no requerirán IA.
+- **Deje que las personas descubran qué están suponiendo.** Antes de mostrar los resultados de un estudio, pida a los participantes que los predigan. Antes de demostrar una herramienta, pregunte qué creen que un estudiante podría saltarse si la usara en una de sus tareas.
+- **Haga que los participantes practiquen la toma de decisiones.** Déles una explicación de IA verosímil pero engañosa, una retroalimentación que pasa por alto una concepción errónea o una acusación de trampa disputada. ¿Qué harían después? ¿Qué evidencia les cambiaría de opinión?
+- **Dé a sus colegas tiempo para trabajar en sus propios cursos.** Junte a personas que enseñan habilidades similares. Pídales que revisen una tarea, diseñen práctica o planifiquen una comprobación de comprensión. Déles tiempo para probar las revisiones de los demás.
+- **Haga seguimiento después de que hayan impartido la lección.** Pida a sus colegas que comparen algunos trabajos anonimizados del estudiantado. ¿Qué hizo el estudiantado de manera diferente? ¿Quién seguía teniendo dificultades? ¿Qué cambiaría la próxima vez?
+
+**Un cambio en su formulario de evaluación.** Pregunte: «¿Qué va a poder practicar su estudiantado que antes no practicaba?» Ponga una fecha en el calendario para averiguar qué ocurrió.
 
 ### ¿Qué tan eficaz fue su último taller sobre IA?
 
@@ -646,7 +719,20 @@ Yo convertiría esos temas en ejes recurrentes de todo un programa de desarrollo
 
 ## Si desarrolla software educativo o herramientas de IA
 
-**La versión breve.** Una de las características más importantes de una herramienta educativa de IA puede ser aquello que ayuda a quien aprende a llegar a ser capaz de hacer sin esa herramienta.
+### Folleto para desarrolladores de software educativo que diseñan herramientas de IA
+
+**La versión breve.** Una función puede funcionar exactamente como se diseñó y facilitar que el estudiantado evite aprender. Antes de lanzarla, pregunte qué practicará *más* el estudiantado y qué practicará *menos*.
+
+Dicho sea de paso, la persona que mejor podría aprovechar su función de IA quizá sea un docente o un tutor. En [[wang-tutor-copilot-human-ai-live-tutoring-rct-2024|un estudio aleatorizado de Tutor CoPilot]], 66% del estudiantado cuyos tutores humanos tenían acceso a sugerencias de IA aprobó una comprobación al final de la sesión, frente a 62% del grupo de comparación. No hubo una diferencia significativa en las pruebas de matemáticas de fin de año.
+
+**Decisiones que revisar antes de su próximo lanzamiento**
+
+- **Mire la acción predeterminada.** ¿«Mejorar mi escritura» reemplaza un párrafo? Pruebe señalar una oración ambigua y dejar que quien escribe la revise. Si escribir con el teclado es el obstáculo, ofrezca dictado.
+- **No suponga que sabe por qué alguien cometió un error.** Podría malinterpretar el concepto, las instrucciones o la interfaz. Haga una pregunta que distinga esas posibilidades. Deje que las personas corrijan los supuestos de la herramienta.
+- **Dé a quien aprende control sobre la ayuda.** Ofrezca ejemplos, pistas, deshacer y una forma de empezar de nuevo. No atrape a un principiante en una serie interminable de preguntas. Deje terminar a un estudiante que dice «Espera, ya lo veo».
+- **Pruebe qué podría salir mal para distintos usuarios.** Pruebe una respuesta correcta con un razonamiento defectuoso y una solución válida ausente de la clave de respuestas. ¿Puede un estudiante que usa lector de pantalla revisar y corregir la retroalimentación? Dé al estudiantado una forma de comunicarse con una persona. ¿Puede la función trabajar sin almacenar sus conversaciones?
+
+**¿Qué le convencería de que la función ayudó?** Pruebe una tarea nueva más adelante. Informe por separado qué puede hacer el estudiantado de forma independiente, qué puede hacer con ayuda y si puede reconocer un error de IA. Una sola puntuación de «dominio» puede ocultar esas tres distinciones.
 
 ### ¿Su producto pasaría esta prueba?
 
@@ -749,7 +835,21 @@ Y dé al profesorado y al estudiantado un control real sobre cómo funciona el s
 
 ## Si es administrador educativo o responsable de políticas
 
-**La versión breve.** Antes de gastar una suma importante de dinero en IA, identifique el problema educativo que intenta resolver y cómo determinará si lo ha resuelto. Incluya la posibilidad de que algo distinto de la IA sea una mejor inversión.
+### Folleto para administradores educativos y responsables de políticas que toman decisiones sobre IA
+
+**La versión breve.** Si todo el mundo en su institución usara IA el doble de veces el próximo año, ¿lo consideraría un éxito? Decida qué resultado del estudiantado quiere mejorar. Pruebe un piloto pequeño y compárelo con la ayuda que el estudiantado ya recibe.
+
+**Si el estudiantado no está recibiendo ayuda, averigüe por qué.** Un chatbot disponible a medianoche podría ayudar a un estudiante que trabaja por las noches. Puede hacer muy poco por alguien que no reconoce que se está atrasando.
+
+**Antes de adoptar, exigir o renovar una herramienta**
+
+- **Compare formas de resolver el mismo problema.** ¿Qué compraría el mismo dinero en horas de tutoría, asesoría, materiales accesibles o tiempo del profesorado para mejorar cursos? Incluya la capacitación, el soporte técnico y el tiempo dedicado a corregir errores.
+- **Pregunte qué mejoró y para quién.** Solicite una comparación con lo que el estudiantado hace ahora. Observe el aprendizaje posterior, la finalización y el acceso a ayuda. Averigüe quién dejó de usar el servicio y por qué.
+- **Pruebe su política con decisiones reales.** Pregunte por separado al estudiantado, al profesorado y a los asesores si traducir instrucciones, revisar un borrador y generar una solución están permitidos. Si sus respuestas difieren, dé ejemplos y aclare quién decide.
+- **Dé al estudiantado una forma de impugnar errores.** En [[ai-scoring-language-bias-physics|un estudio de 116 explicaciones de física]], los 11 enfoques automatizados tendían a subestimar la comprensión cuando el estudiantado se expresaba con menos claridad. Compruebe los errores entre grupos. Nombre a una persona que pueda revertir una decisión a tiempo para que importe.
+- **Proteja el acceso y la privacidad.** Averigüe qué se guarda, quién puede verlo y qué ocurre cuando el estudiantado no puede pagar, no puede usar la interfaz o se niega a proporcionar información personal. Ofrezca otra forma de obtener la misma ayuda sin penalización ni una espera más larga.
+
+**Acuerde una razón para cambiar de rumbo antes de empezar.** Por ejemplo: «Si obtenemos respuestas más rápidas pero menos estudiantes resuelven sus problemas antes de la fecha límite, restableceremos el personal vespertino». Dé al estudiantado voz en esa decisión.
 
 ### Suponga que dispone de \$100,000 adicionales para mejorar el éxito estudiantil.
 
@@ -858,7 +958,23 @@ Una inversión en la capacidad del profesorado para diseñar experiencias de apr
 
 ## Si investiga en educación
 
-**La versión breve.** Nos vendría muy bien bastante más investigación sobre cómo aprenden las personas, desarrollan experiencia, cambian su comportamiento e interactúan entre sí en entornos que involucran IA. Ya hay bastantes estudios que demuestran que la IA puede generar algo.
+### Folleto para investigadores que estudian si la IA mejora el aprendizaje
+
+**La versión breve.** ¿Podría el estudiantado entregar mejores trabajos, obtener calificaciones más altas e informar que aprendió más, todo mientras aprende menos? Incluya una tarea que muestre qué puede hacer el estudiantado con lo aprendido una semana o un mes después.
+
+En [[generative-ai-guardrails-harm-learning|un experimento de matemáticas en secundaria]], el estudiantado que usó un chatbot de propósito general rindió mejor durante la práctica y peor en un examen sin asistencia que el estudiantado sin IA. En [[kestin-ai-tutoring-outperforms-active-learning-rct-2025|dos lecciones de física universitaria]], el estudiantado que usó un tutor diseñado especialmente obtuvo ganancias inmediatas mayores que el estudiantado de una clase de aprendizaje activo. ¿Qué estudio nos dice si la IA funciona?
+
+Ninguno responde esa pregunta en general. Me interesaría más *qué hicieron de manera diferente el estudiantado y los docentes* y cómo eso podría explicar los resultados.
+
+**Preguntas que vale la pena resolver antes de recopilar datos**
+
+- **¿Qué capacidad está estudiando?** Distinga hacer el trabajo de forma independiente, hacerlo bien con IA y reconocer cuándo cuestionar a la IA. Cada una exige una evaluación distinta.
+- **¿Qué está comparando?** Si solo un grupo recibe práctica, pistas y oportunidades de revisar, está comparando dos enfoques instruccionales. Añada un grupo con apoyo similar si quiere aislar qué aporta la IA.
+- **¿Qué ocurrió realmente?** Documente el modelo, las instrucciones, los materiales y la participación del profesorado. Examine cómo el estudiantado buscó ayuda, usó la retroalimentación o desestimó consejos. Dos estudiantes con acceso a la misma herramienta pueden haber tenido experiencias muy distintas.
+- **¿Qué perduró?** Incluya una tarea desconocida y una comprobación diferida. Si la meta es la colaboración con IA, incluya situaciones en las que sus sugerencias sean verosímiles pero incorrectas.
+- **¿De quién falta la experiencia?** Busque diferencias por conocimiento previo y acceso. Informe quién abandonó y cuán inciertas son las estimaciones. Proteja la privacidad al informar sobre grupos pequeños.
+
+**Antes de enviar el artículo**, reemplace «la IA mejoró el aprendizaje» por una oración que nombre a quien aprende, la actividad, la comparación, qué mejoró, cuándo lo midió y qué ayuda estaba disponible.
 
 ### ¿Qué estaría justificado concluir de su estudio?
 

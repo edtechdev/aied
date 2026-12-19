@@ -1,7 +1,7 @@
 ---
 title: "Enseñanza de la lectura"
 created: "2026-11-05T02:16:00-05:00"
-updated: "2026-12-17T04:24:11-05:00"
+updated: "2026-12-19T12:36:06-05:00"
 type: concept
 foundations: [ai-education]
 pedagogy: [scaffolding, motivation, cognitive-psychology]
@@ -14,6 +14,10 @@ connected_faqs: [ai-support-reading-comprehension]
 confidence: medium
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: translation
+    date: "2026-12-19"
+    agent: hermes-agent
   - model: deepseek/deepseek-v4.1-flash-1214
     role: translation
     date: "2026-12-17"
@@ -35,9 +39,9 @@ ai_assist:
     date: "2026-12-07"
     agent: hermes-agent
 connected_concepts: [ai-education, language-learning, writing-education, english-education, educational-nlp, assessment, motivation, scaffolding, neurodiversity, accessibility, generative-ai]
-connected_articles: [air-scale-motivations-ai-reading-2026, almirabi-ai-reading-assessment-motivation-2026, genai-differentiated-eap-reading-materials-2026, llm-children-reading-story-generation, text-simplification-its, clara-developmental-appropriateness-children-stories-2026, bird-multimodal-educational-literature-2026, clark-ai-generated-language-readability-2026, sidorkin-ai-generated-course-readings-2026, airri-machine-resistant-reading-interface-2026, chatgpt-feedback-orientation-chinese-reading-2026, dabaghi-ai-dyslexia-education-review-2026, kreijkes-llm-note-taking-reading-comprehension-2026, afonso-reading-with-ai-northern-ireland-2026, robledo-ai-tutoring-foundational-literacy-2026]
+connected_articles: [air-scale-motivations-ai-reading-2026, almirabi-ai-reading-assessment-motivation-2026, genai-differentiated-eap-reading-materials-2026, llm-children-reading-story-generation, text-simplification-its, clara-developmental-appropriateness-children-stories-2026, bird-multimodal-educational-literature-2026, clark-ai-generated-language-readability-2026, sidorkin-ai-generated-course-readings-2026, airri-machine-resistant-reading-interface-2026, chatgpt-feedback-orientation-chinese-reading-2026, dabaghi-ai-dyslexia-education-review-2026, kreijkes-llm-note-taking-reading-comprehension-2026, afonso-reading-with-ai-northern-ireland-2026, robledo-ai-tutoring-foundational-literacy-2026, beerwinkle-prism-tutor-science-reading-2026]
 translation_of: "concepts/reading-education"
-source_updated: "2026-12-15T07:57:47-05:00"
+source_updated: "2026-12-18T06:13:28-05:00"
 translation_note: "Esta es una traducción automática de la página en inglés y todavía no ha sido revisada por una persona hablante nativa."
 ---
 
@@ -67,6 +71,8 @@ Aparecen cuatro líneas de trabajo:
 ## Apoyar a los lectores mientras leen
 
 Leer con [[generative-ai|IA generativa]] produce resultados inconsistentes en comprensión —ganancias en un estudio, ninguna [[transfer-of-learning|transferencia del aprendizaje]] en otro— y el instrumento AIR se construyó sobre la hipótesis de que la varianza está en por qué los lectores recurren a la herramienta. Brann, Etgar y Sidi desarrollaron y validaron una escala de 21 ítems con cuatro motivos: orientado a la tarea, sentirse bien, traducción y bajo esfuerzo ([[air-scale-motivations-ai-reading-2026|Brann et al., 2026]]). Su evidencia proviene de 425 estudiantes británicos de [[higher-ed|educación superior]] en la muestra exploratoria y 414 en la confirmatoria, con índices de ajuste de CFI 0,95 y RMSEA 0,056. La distinción importa para la práctica: un lector que usa la herramienta para terminar una tarea está en una postura distinta de quien la usa para evitar el esfuerzo, y el bajo esfuerzo es el motivo que los autores señalan como el que hay que vigilar por el procesamiento superficial.
+
+Una ruta distinta enseña las estrategias de forma explícita en lugar de asistir a quien lee en el acto. PRISM, un tutor inteligente web para secundaria, combina el marco Knowledge Acquisition and Transformation (KAT) con el Integrated Model of Text and Picture Comprehension y asigna cada lección a un estándar de ciencias de Texas que se evalúa con frecuencia y a una estructura textual. En un caso de diseño, [[beerwinkle-prism-tutor-science-reading-2026|Beerwinkle et al. (2026)]] documentan cuatro ciclos de revisión de profesionales en ejercicio y una revisión interna que dieron forma a pasajes, diagramas y preguntas; no se recopilaron datos de resultados del estudiantado, y la retroalimentación directa del estudiantado quedaba fuera de la aprobación del IRB del proyecto. El caso muestra lo que exige la enseñanza explícita de la comprensión y la visualización a nivel de diseño de lecciones, no si PRISM mejora la lectura.
 
 Ese es un resultado de medición, no un estudio de resultados, y la distinción importa. Ningún [[rct|ensayo controlado]] de un compañero de lectura muestra aún ganancias duraderas de comprensión.
 

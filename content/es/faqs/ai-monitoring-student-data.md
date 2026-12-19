@@ -1,10 +1,10 @@
 ---
 title: "¿Qué deben saber los educadores sobre la vigilancia con IA y la recopilación de datos del estudiantado?"
 created: "2026-12-17T11:55:55-05:00"
-updated: "2026-12-17T11:55:55-05:00"
+updated: "2026-12-19T12:36:06-05:00"
 type: faq
 connected_faqs: [ai-bias-fairness-education, ai-anxiety-wellbeing, institutional-ai-policy, equity-ethics-pedagogical-safety-research, checking-whether-educational-ai-works, should-we-use-ai-detectors, adopting-ai-options-and-issues]
-connected_concepts: [learning-analytics, privacy, trust, ethics, affective-computing, sensor-and-gaze-analytics, remote-proctoring, governance]
+connected_concepts: [learning-analytics, privacy, trust, ethics, affective-computing, sensor-and-gaze-analytics, remote-proctoring, governance, ocr-handwriting-recognition]
 weight: 70
 foundations: [ai-education, agency]
 pedagogy: [help-seeking, student-engagement]
@@ -13,11 +13,15 @@ assessment: [assessment-validity, remote-proctoring, ai-detection]
 ethics: [privacy, trust, ethics, equity-in-ai-education, bias-mitigation, pedagogical-safety]
 institutions: [governance, regulation, educational-policy-ai]
 audience: [instructors, instructional designers, faculty developers, educational technology developers, learning analytics designers, administrators, policymakers, researchers]
-source_updated: "2026-12-17T09:45:30-05:00"
+source_updated: "2026-12-18T11:04:00-05:00"
 translation_of: faqs/ai-monitoring-student-data
 translation_note: "Esta es una traducción automática de la página en inglés y todavía no ha sido revisada por una persona hablante nativa."
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: translation
+    date: "2026-12-19"
+    agent: hermes-agent
   - model: deepseek/deepseek-v4.1-flash-1214
     role: translation
     date: "2026-12-17"
@@ -77,6 +81,7 @@ Lo que una herramienta concreta **observa, infiere, guarda y comparte** pueden s
 | Actividad del curso | Inicios de sesión, clics, tiempo en una página, pausas de vídeo, asistencia y publicaciones en debates. | Dejar una página abierta puede parecer horas de estudio. Pida a los estudiantes que apliquen una idea de la lectura. |
 | Trabajo y práctica del estudiantado | Respuestas, intentos incorrectos, peticiones de pistas, borradores, revisiones, código y retroalimentación. | Contar cada error en contra del estudiante le da un incentivo bastante bueno para practicar en otro sitio. Diga qué intentos cuentan y mantenga la práctica separada de la calificación. |
 | Conversaciones y archivos | Prompts, respuestas, títulos de chat, audio, transcripciones, trabajos subidos, fotos y documentos. | Un estudiante puede mencionar una discapacidad, un problema familiar o información personal de otra persona. Deje que el estudiante comparta un intercambio seleccionado. Compruebe quién puede recuperar el resto. |
+| Trabajo manuscrito y pizarras digitales | Fotos de una página, texto de [[ocr-handwriting-recognition|OCR]] o una repetición de trazos de bolígrafo, pausas y borrados. | ¿Puede un estudiante enviar un solo problema sin compartir todo el cuaderno? Pregunte si eliminar la foto elimina también la transcripción y cualquier repetición. |
 | Escritura y actividad informática | Ritmo de escritura, pausas, texto pegado, ediciones, cambios de ventana y capturas de pantalla. | Un estudiante puede redactar sin conexión, usar dictado o pasar a una referencia aprobada. Pregunte por el trabajo antes de sacar conclusiones sobre la autoría. |
 | Información de cuenta, dispositivo y ubicación | Direcciones de correo electrónico, direcciones IP, identificadores de dispositivo, cookies, horas de inicio de sesión y, a veces, registros de ubicación o de Wi-Fi del campus. | Los registros recogidos para solucionar un problema de conexión pueden combinarse para rastrear los movimientos de alguien. Limite el acceso y descarte usos no relacionados. |
 | Entorno del examen | Grabaciones de cámara web y micrófono, escaneos de la habitación, voces de fondo y otras personas que estén en casa. | Un compañero de habitación nunca se matriculó en su curso. Considere una opción supervisada en el campus u otra forma de demostrar la destreza. |

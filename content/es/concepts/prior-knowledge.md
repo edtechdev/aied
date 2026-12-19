@@ -1,8 +1,8 @@
 ---
 title: Conocimiento previo
 created: "2026-09-28T21:12:05-04:00"
-updated: "2026-12-17T11:55:55-05:00"
-source_updated: "2026-12-17T11:19:28-05:00"
+updated: "2026-12-19T12:36:06-05:00"
+source_updated: "2026-12-19T10:04:58-05:00"
 type: concept
 foundations: [learning-design]
 pedagogy: [constructivist, learning-theories, metacognition, prior-knowledge, scaffolding]
@@ -15,6 +15,10 @@ translation_of: concepts/prior-knowledge
 translation_note: "Esta es una traducción automática de la página en inglés y todavía no ha sido revisada por una persona hablante nativa."
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: translation
+    date: "2026-12-19"
+    agent: hermes-agent
   - model: deepseek/deepseek-v4.1-flash-1214
     role: translation
     date: "2026-12-17"
@@ -68,6 +72,7 @@ La IA generativa ha convertido el conocimiento previo en una consideración de d
 - **Una palanca de adaptación personalizada.** Como el estudiantado difiere mucho en conocimiento previo, la adaptación debe ajustarse a cada persona: un argumento central a favor del [[personalized-learning|aprendizaje personalizado]] y del [[scaffolding|andamiaje]] adaptativo que reciben a quienes aprenden en su estado actual real y no en un supuesto promedio de clase.
 - **El conocimiento previo fue la única característica de quien aprende que moderó el apoyo adaptativo.** Quienes ya dominaban el contenido ganaron más (g = 0,74; IC del 95 % [0,42; 1,05]) que quienes no lo dominaban (g = 0,63 [0,46; 0,80]), y ambos se beneficiaron, lo que encaja con una [[adaptive-learning|adaptación]] que retira la ayuda redundante más que con una inversión de la pericia ([[gao-adaptive-support-collaborative-learning-meta-2026|Gao et al., 2026]]).
 - **Un marco que parte de la brecha.** [[bridging-instructional-design-framework-math|Un marco de diseño instruccional puente]] para matemáticas trata los criterios pedagógicos ausentes, y no las herramientas ausentes, como el problema, y secuencia los recursos digitales en función del conocimiento previo que cada uno debe construir.
+- **Verifique la base antes de la delegación.** Soobedar de Villeneuve (2026) sostiene que las tareas aumentadas con IA dan por supuesto un conocimiento previo que los cursos rara vez verifican, y llama «brecha de competencia» a la distancia entre lo que un estudiante entrega y lo que entiende. La secuenciación centrada en el conocimiento pide una comprobación de bajo riesgo de los conceptos de los que depende la tarea antes de que empiece la tarea con IA, mediante formatos como una breve explicación oral, una tarea mixta con libro cerrado y abierto, o un ejemplo resuelto anotado. La propuesta es un argumento con un ensayo propuesto, aún no una intervención probada ([[soobedar-de-villeneuve-knowledge-first-sequencing-2026|Soobedar de Villeneuve, 2026]]).
 
 ## Implicaciones para la práctica
 
