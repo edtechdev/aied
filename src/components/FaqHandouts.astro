@@ -61,18 +61,21 @@ if (!ui) console.warn('Missing handout labels for ' + locale + ' in ' + slug);
     border: 1px solid var(--muted-border-color, rgba(127, 127, 127, 0.4));
     border-radius: 4px;
     background: var(--card-background-color, rgba(127, 127, 127, 0.1));
-    color: var(--color);
+    /* Pico sets --color on buttons for a filled background. Use the surrounding text color on cards. */
+    color: inherit;
     cursor: pointer;
     text-decoration: none;
   }
   .takeaway-action:hover,
   .takeaway-action:focus-visible {
     border-color: var(--primary, #6b4fbb);
-    color: var(--primary);
+    color: var(--primary-hover);
     text-decoration: none;
   }
   .takeaway-action:disabled {
-    opacity: 0.5;
+    opacity: 1;
+    color: var(--muted-color);
+    border-style: dashed;
     cursor: default;
   }
   .prediction {
