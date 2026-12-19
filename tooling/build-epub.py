@@ -43,6 +43,7 @@ sys.path.insert(0, os.path.join(WIKI, 'tooling', 'scripts'))
 import content_paths  # noqa: E402
 from wikilink_text import smart_title, WIKILINK_RE  # noqa: E402
 from faq_handouts import BookHandouts  # noqa: E402
+from book_feeds import separate_book_links  # noqa: E402
 import pdf_parallel  # noqa: E402  (parallel chunked parse, see tooling/pdf_parallel.py)
 
 # How many parallel chunks the pandoc parse is split into. 1 (or 0) keeps the
@@ -845,6 +846,7 @@ def astro_body_markdown(astro_path, chapter_h1, locale=None, anchor=None):
         return ''.join(part if i % 2 else re.sub(r'(?m)^[ \t]+', '', part)
                        for i, part in enumerate(parts))
     body = _deindent(body)
+    body = separate_book_links(body)
 
     # <details>/<summary> (collapsible sections): keep the summary text as a
     # bold lead-in line, drop the disclosure wrapper.
