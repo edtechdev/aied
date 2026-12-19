@@ -1,7 +1,7 @@
 ---
 title: Educación en ingeniería
 created: "2026-09-28T18:15:33-04:00"
-updated: "2026-12-17T04:24:11-05:00"
+updated: "2026-12-19T12:36:06-05:00"
 type: concept
 foundations: [ai-literacy, educational-development]
 assessment: [assessment]
@@ -14,10 +14,14 @@ confidence: high
 connected_concepts: [problem-based-learning, stem-education, cs-education, design-education, math-education, physics-education, professional-training, educational-development, assessment, ethics, higher-ed, ai-education, generative-ai]
 connected_articles: [apostolakis-trusstutor-bench-statics-2026, mechanical-engineering-ai-curriculum-2026, pbl-biomedical-engineering-genai-2026, engineering-faculty-metaphors-ai-understanding-2026, tam-critical-use-genai-engineering-2026, socio-cognitive-genai-adoption-engineering-2026, ethical-use-ai-engineering-education-review-2026, multimodal-embodied-cognition-oral-explanations-2026, ai-engineering-computing-workforce-grey-literature-2026, ai-engineering-education-balancing-act, structured-ai-demonstrations-engineering-mechanics, isaza-chatgpt-engineering-prompting-2026, liu-ai-sustainable-engineering-education-2026, yin-arthur-ai-teaching-assistant-engineering-econ-2026, genai-xr-architectural-design-education-2026, habit-over-intention-genai-help-seeking-engineering-2026, chiguer-re-tutor-engineering-diagnostic-reasoning-2026, olanipekun-ai-construction-education-2026]
 translation_of: concepts/engineering-education
-source_updated: "2026-12-16T03:20:22-05:00"
+source_updated: "2026-12-19T09:52:53-05:00"
 translation_note: "Esta es una traducción automática de la página en inglés y todavía no ha sido revisada por una persona hablante nativa."
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: translation
+    date: "2026-12-19"
+    agent: hermes-agent
   - model: deepseek/deepseek-v4.1-flash-1214
     role: translation
     date: "2026-12-17"
@@ -67,6 +71,7 @@ La investigación sobre educación en ingeniería es peculiar porque se sitúa e
 - **Integrar la IA en la disciplina, no al lado de ella:** un [[curriculum-design|currículo]] de ingeniería térmica basado en proyectos incorporó el aprendizaje automático a los temas térmicos existentes en los niveles introductorio, de aplicación y avanzado, en lugar de añadir asignaturas de informática, y el [[undergraduate-education|estudiantado de grado]] que solo cumplía los requisitos de entrada mínimos produjo proyectos más débiles que sus pares de posgrado ([[mechanical-engineering-ai-curriculum-2026|Li et al. (2026)]]).
 - **[[intelligent-tutoring|Tutoría con IA]] y retroalimentación para cursos de ingeniería [[quantitative-research|cuantitativos]]:** [[yin-arthur-ai-teaching-assistant-engineering-econ-2026|Yin et al. (2026)]] presentan a Arthur, un asistente docente de IA que ofrece retroalimentación personalizada y en tiempo real sobre preguntas de fórmula calculada en un curso universitario de economía de la ingeniería, un ámbito donde las soluciones manuscritas y no estructuradas habían bloqueado el apoyo previo con IA. Su cadena de procesamiento de ciclo completo (curar entregas manuscritas ya calificadas, [[machine-learning|aumento de datos]] con enmascaramiento aleatorio, motores de diagnóstico XGBoost por pregunta y una interfaz web de banco de preguntas basada en diálogo) ofrece una vía escalable para la [[ai-feedback-quality|retroalimentación con IA]] en cursos de ingeniería que carecen de datos digitales estructurados, y el marco está diseñado para generalizarse a preguntas de fórmula calculada de otras disciplinas de la ingeniería.
 - **La tutoría restringida por prompts puede llevar al estudiantado de las correcciones a los mecanismos.** En un estudio [[design-based-research|de diseño]] de un solo brazo, 18 estudiantes de último año de ingeniería que trabajaron con un asistente guiado por prompts [[socratic-method|socráticos]] se desplazaron hacia explicaciones de causa raíz en escenarios de energía renovable, sin condición de comparación ni prueba de retención ([[chiguer-re-tutor-engineering-diagnostic-reasoning-2026|Chiguer et al., 2026]]).
+- **La educación en construcción tiene un mapa sistemático, y es sobre todo de módulos.** Una revisión sistemática de 65 estudios sobre IA en la educación y la formación en construcción encontró un crecimiento anual del 28,5%, el 60% de los estudios de intervención en programas de EE. UU., el dominio de la IA generativa y la visión por computadora, y una IA casi siempre incorporada como un módulo breve y no como un curso independiente. El estudiantado informó de relevancia profesional y entusiasmo, pero las [[learning-gains|ganancias de aprendizaje]] medidas siguieron siendo escasas y la retroalimentación de la IA fue más débil en contenido técnico que en la forma de la escritura ([[olanipekun-ai-construction-education-2026|Olanipekun y Abraham, 2026]]).
 - **IA para la sostenibilidad, integrada y no modular.** El marco AI-SEE de cuatro pilares (impulsado por la inteligencia, capacitado para lo verde, guiado por la responsabilidad e integrado en la práctica) distribuye la IA por los cursos de ingeniería; en un caso de ingeniería del transporte con 144 estudiantes, el estudiantado informó de implicación en los niveles personal, académico, profesional y social, con el razonamiento sobre sostenibilidad trasladado a las familias y a las redes de pares ([[liu-ai-sustainable-engineering-education-2026|Liu et al. (2026)]]).
 - **Un taller con muchas herramientas puede deprimir la autoeficacia sin mejorar el producto.** En un [[design-education|taller de diseño arquitectónico]] con 27 estudiantes, los equipos que usaron un flujo de IA generativa más [[virtual-and-augmented-reality|XR]] mostraron mayores descensos antes y después en la [[self-efficacy|autoeficacia]] de diseño (β = −1,675) y en la expectativa de resultado (β = −2,088) que los controles, mientras que un visor por estudiante no produjo ninguna colaboración coordinada ([[genai-xr-architectural-design-education-2026|Xiao et al., 2026]]).
 

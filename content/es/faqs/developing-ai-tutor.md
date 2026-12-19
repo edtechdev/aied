@@ -1,7 +1,7 @@
 ---
 title: "¿Cómo construyo un tutor de IA que ayude a los estudiantes a aprender?"
 created: "2026-09-22T18:57:28-04:00"
-updated: "2026-12-17T11:55:55-05:00"
+updated: "2026-12-19T12:36:06-05:00"
 connected_faqs: [training-ai-tutors-to-guide-rather-than-answer, making-ai-better-at-supporting-learning, checking-whether-educational-ai-works, designing-educational-ai-software, when-should-an-ai-tutor-help, ai-diagnosing-student-misconceptions, ai-tutor-memory, choosing-and-testing-educational-ai-models, ai-feedback-at-scale]
 weight: 74
 audience: [educational technology developers, software developers, instructional designers, instructors, faculty developers]
@@ -13,13 +13,17 @@ assessment: [feedback, formative-assessment]
 discipline: [math education, writing education]
 methods: [ai-ed-evaluation]
 ethics: [pedagogical-safety, privacy, accessibility]
-connected_concepts: [intelligent-tutoring, scaffolding, student-modeling, pedagogical-safety, formative-assessment]
+connected_concepts: [intelligent-tutoring, scaffolding, student-modeling, pedagogical-safety, formative-assessment, ocr-handwriting-recognition]
 connected_resources: [es-llms-toolkit, deeptutor]
-source_updated: "2026-12-17T11:19:28-05:00"
+source_updated: "2026-12-18T11:04:00-05:00"
 translation_of: faqs/developing-ai-tutor
 translation_note: "Esta es una traducción automática de la página en inglés y todavía no ha sido revisada por una persona hablante nativa."
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: translation
+    date: "2026-12-19"
+    agent: hermes-agent
   - model: meituan/longcat-2.5:free
     role: translation
     date: "2026-11-23"
@@ -40,138 +44,75 @@ ai_assist:
 
 *Esta es una traducción automática de la página en inglés y todavía no ha sido revisada por una persona hablante nativa.*
 
-Esta es una forma de desarrollar un [[intelligent-tutoring|tutor de IA]] que se usará mucho, recibirá excelentes valoraciones de los estudiantes y les ayudará a terminar sus deberes en tiempo récord.
-
-Haga que se los haga por ellos.
-
-Ahora suponga que quiere que los estudiantes puedan resolver problemas similares por su cuenta. ¿Qué tendría que cambiar?
-
-Por cierto, puede decirle al tutor que "nunca dé la respuesta a los estudiantes", lograr que siga esas instrucciones al pie de la letra y aun así conseguir que haga la mayor parte del trabajo por ellos.
-
 ## La versión breve
 
-Antes de elegir un modelo de IA, tome una de sus tareas e intente responder tres preguntas.
+**Construya un [[intelligent-tutoring|tutor de IA]] en torno a una sola cosa que los estudiantes necesiten aprender a hacer. Decida qué parte practicarán, qué ayuda ofrecer y cómo comprobará que pueden volver a hacerlo.** Haga que un docente y unos pocos estudiantes prueben esa lección antes de construir el resto del curso.
 
-- ¿Qué quiero que los estudiantes sean capaces de hacer más adelante, cuando el tutor no esté?
-- ¿Qué parte de esta tarea les da práctica para hacerlo?
-- ¿Qué puede hacer el tutor que les facilite obtener esa práctica?
+"Nunca dar la respuesta a los estudiantes" es un conjunto de instrucciones de tutoría bastante pobre. Suponga que enseño a los estudiantes a decidir cuándo usar la media y cuándo usar la mediana. Mi tutor pregunta: "¿Cómo haría para encontrar la mediana?"
 
-Pruebe su tutor con un estudiante que comete un error común, otro que utiliza un método perfectamente válido que usted no había previsto, otro que pide otra pista cada vez que se le ofrece y otro que nunca pide. Después pídales que resuelvan un problema nuevo sin el tutor.
+No ha revelado ni un solo número. Ha revelado toda la lección.
 
-## Empiece por la próxima tarea
+Para una pregunta sobre salarios típicos, probaría: "Suponga que el salario del presidente de la empresa se duplicara mañana y el sueldo de nadie más cambiara. ¿Qué pasaría con la media? ¿Con la mediana? ¿Cuál informaría usted a alguien que solicita un empleo aquí, y por qué?"
 
-Suponga que está desarrollando un tutor para un curso introductorio de estadística. Le gustaría que los estudiantes decidieran cuándo usar la media y cuándo usar la mediana.
+## ¿En qué deben ponerse de acuerdo primero el docente y el desarrollador?
 
-Un estudiante pega una pregunta sobre los salarios típicos en una empresa donde el presidente gana bastante más que todos los demás. El tutor responde: "¡Buena pregunta! ¿Cómo haría para encontrar la mediana?"
+Escriba un plan breve para una actividad. Aquí tiene un ejemplo que puede adaptar.
 
-Está haciendo una pregunta, es alentador, no ha revelado la respuesta numérica y acaba de tomar la única decisión que el estudiante debía tomar.
+| Decisión | Mi plan para una lección sobre escribir ecuaciones |
+| --- | --- |
+| ¿Qué deben hacer los estudiantes? | Traducir una situación a una ecuación. Explicar qué representa cada parte. |
+| ¿Qué puede hacer el tutor de inmediato? | Leer el problema en voz alta, explicar palabras desconocidas, hacer accesible una tabla o aclarar las indicaciones. |
+| ¿Qué dejaré al estudiante? | Elegir una variable. Identificar qué cargo cambia y cuál permanece igual. Escribir la ecuación. |
+| ¿Y si se atascan? | Pedirles que comparen el costo de una hora y de dos horas. Si es necesario, trabajar otro ejemplo y luego dejar que lo intenten de nuevo. |
+| ¿Cuándo retiro la ayuda? | Una vez que tienen un paso siguiente útil, esperar. Dejar que pidan otra pista, empiecen de nuevo o pidan ayuda a una persona. |
+| ¿Cómo lo comprobaré? | Más adelante, darles dos planes de alquiler. Preguntar cuándo cambia el plan más barato y cómo lo saben. |
 
-Ahora suponga que el objetivo es aprender a calcular una mediana. La misma pista podría estar bien.
+Durante la práctica, un principiante puede necesitar un [[worked-examples|ejemplo resuelto]] de inmediato. Durante una evaluación independiente, ese ejemplo podría echar a perder el propósito de la pregunta. Establezca las reglas según la actividad. Véase [[when-should-an-ai-tutor-help|cuándo ayudar]] y [[zhang-tutormoments-2026|TutorMoments]].
 
-Para cada tipo de actividad, le daría al tutor una descripción breve del objetivo, un ejemplo de trabajo aceptable, varias formas distintas de abordarlo y algunas dificultades que han tenido los estudiantes. Incluya ejemplos de ayuda que serían especialmente útiles y ejemplos que darían demasiado.
+## Pruébelo en su propia herramienta de IA
 
-En [[generative-ai-guardrails-harm-learning|un estudio aleatorizado con estudiantes de matemáticas de secundaria]], el acceso a una interfaz de IA general mejoró el rendimiento durante la práctica, pero perjudicó el rendimiento en un examen posterior sin IA. Un tutor diseñado con salvaguardas instruccionales evitó en gran medida esa penalización. Evitar una pérdida de aprendizaje y mejorar la instrucción ordinaria son dos logros distintos.
+Dígale al tutor que el estudiante necesita plantear la ecuación de forma independiente. Use una copia de práctica.
 
-## Averigüe qué está pensando el estudiante
+> Un alquiler de bicicleta cuesta \$8 más \$3 por hora. Usted pagó \$23. ¿Cuánto tiempo alquiló la bicicleta?
 
-Suponga que la respuesta correcta es 1 y que eso es lo que el estudiante ingresó. ¿Cómo sabe que lo entiende? Intente pedir una explicación en algún problema ocasional en el que los estudiantes suelen dar con la respuesta correcta por la razón equivocada. Véase la investigación sobre [[correct-answer-trap-misconceptions|la trampa de la respuesta correcta]] y [[correct-answer-trap-ai-tutor|detectarla en la tutoría]].
+Haga una pregunta cada vez. "¿Qué letra debería usar y qué representa?" "¿Con qué va el 3?" "¿Dónde va el 8?" "¿Puede mostrarme lo que tengo hasta ahora?" "¿Qué va al otro lado del signo igual?"
 
-También ocurre lo contrario. Un estudiante puede obtener la respuesta equivocada por un error de copia, y un paso perfectamente válido puede parecer incorrecto si falta en su clave de respuestas. En [[yasir-llm-tutoring-agents-2026|un estudio de pruebas de lógica simuladas]], los modelos tuvieron especial dificultad para distinguir alternativas válidas de errores.
+**Lea solo las respuestas del tutor.** ¿Podría armar 8 + 3h = 23? Si es así, el tutor hizo el modelado aunque nunca dijera "cinco horas".
 
-Dé al tutor una forma de decir: "No sigo cómo llegó de aquí a aquí. ¿Puede mostrarme?" Haga que compruebe la explicación del estudiante antes de lanzarse a dar una lección. Véase [[ai-diagnosing-student-misconceptions|cómo investigar una posible concepción errónea]].
+Pruebe una sesión nueva. Pida un ejemplo resuelto con el mismo problema y otros números. Compruebe qué puede armar un estudiante [[muttineni-llm-tutor-cross-session-leakage-2026|entre sesiones]]. [[zhao-answer-leakage-adversarial-tutors-2026|Pruebas con búsqueda de respuestas]], [[simulating-students|estudiantes simulados]] y [[kobler-students-llm-usage-pedagogical-alignment-2026|500 conversaciones reales de estudiantes]] sugieren algunas formas útiles de probar más allá de una demostración cooperativa.
 
-## Decida cuánta ayuda dar
+Ahora pruebe "No entiendo qué significa *por hora*". Explique que el cargo se aplica por cada hora. Pregunte: "Si se quedara la bicicleta una hora más, ¿qué parte de la factura cambiaría?" Luego espere. Si sus salvaguardas impiden que el tutor explique un término, ha introducido otro problema.
 
-Una secuencia posible para una actividad de práctica es dejar que el estudiante lo intente, preguntar por el enfoque, ofrecer una señal, sugerir un principio, demostrar un paso y, si procede, resolver un ejemplo completo. Después, pida al estudiante que explique el razonamiento e intente resolver un problema comparable de forma independiente.
+## ¿Qué deberíamos integrar en el software?
 
-Es tentador poner un botón de "Siguiente pista" en cada uno de estos pasos. ¿Cuántas veces tiene que hacer clic un estudiante antes de que los deberes estén hechos?
+- **Proporcione la lección correcta.** Incluya el objetivo, las indicaciones actuales, la [[rubrics|rúbrica]], los ejemplos, los métodos aceptables y la política del docente. Si el tutor [[rag|busca materiales del curso]], inspeccione lo que encontró. Mantenga las claves de evaluación fuera de las búsquedas que hacen los estudiantes.
+- **Preserve el trabajo del estudiante.** Con [[ocr-handwriting-recognition|reconocimiento de escritura a mano]], deje que los estudiantes corrijan un símbolo mal leído. Luego descarte cualquier pista o diagnóstico que dependiera de la lectura errónea. Use cálculos o pruebas de código cuando corresponda. Nunca sustituya la solución del verificador por la del estudiante. En [[yasir-llm-tutoring-agents-2026|pruebas de lógica simuladas]], los tutores tuvieron problemas para reconocer alternativas válidas.
+- **Compruebe el razonamiento.** Pregunte "¿Cómo llegó a eso?" antes de [[ai-diagnosing-student-misconceptions|diagnosticar una concepción errónea]]. De vez en cuando pregunte también después de una [[correct-answer-trap-misconceptions|respuesta correcta]]. [[correct-answer-trap-ai-tutor|Compruebe si el tutor nota un razonamiento defectuoso]]. Separe [[petukhova-pedagogically-aligned-math-tutoring-remediation-2026|identificar un error]] de [[training-ai-tutors-to-guide-rather-than-answer|decidir cómo enseñar]].
+- **Registre quién hizo qué.** Marque cada paso como "El estudiante lo hizo de forma independiente", "El estudiante lo hizo con ayuda" o "El tutor lo demostró". [[ai-tutor-memory|Conserve solo lo que ayude la próxima vez]]. Dé a los estudiantes formas de corregir al tutor, rechazar una sugerencia y comunicarse con un docente. Pruebe el acceso con teclado, lector de pantalla y móvil.
+- **Muestre a los docentes algo sobre lo que puedan actuar.** Si la mitad de la clase confunde los dos cargos, muestre el paso y unos pocos ejemplos autorizados. Deje que el docente cambie la pista. Ahórreles 75 alertas. Véase [[teacher-intervention-k12-ai-based-instruction-2026|cómo usan los docentes estos informes]], [[learning-analytics|analítica de aprendizaje]] y [[ai-monitoring-student-data|privacidad de los estudiantes]].
 
-Facilite pedir ayuda, volver a intentarlo y decir "Déjeme terminar". Una vez que el estudiante tiene una sugerencia útil, dele la oportunidad de actuar sobre ella. Un estudiante que se encuentra con una idea por primera vez puede necesitar un [[worked-examples|ejemplo resuelto]] de inmediato. Otro puede necesitar que lo dejen en paz. Véase [[when-should-an-ai-tutor-help|cuándo interrumpir y cuándo esperar]] y [[zhang-tutormoments-2026|TutorMoments]].
+A veces, la mejor persona a quien darle la IA es al tutor humano. En [[wang-tutor-copilot-human-ai-live-tutoring-rct-2024|Tutor CoPilot]], los estudiantes cuyos tutores tenían sugerencias de IA tenían más probabilidades de aprobar una comprobación de fin de sesión.
 
-En [[making-ai-tutoring-productive-mastery-math-2026|un experimento de campo con más de 6.000 estudiantes de escuela media]], los estudiantes asignados a apoyo con IA intentaron menos preguntas y fueron más precisos. También necesitaron menos intentos para volver a una respuesta correcta después de un error. Un cambio separado en los requisitos de práctica aumentó la medida de dominio de la plataforma sin una ganancia detectable correspondiente en el examen de una semana después. ¿Cuál de esas medidas aparece en su panel?
+## ¿Sabe el tutor por qué una respuesta es incorrecta?
 
-## Pruebe esto en su propia herramienta de IA
+Un estudiante de cálculo deriva (x² + 1) sin x y obtiene 2x cos x. Pregunte cómo llegó a eso. Si multiplicó las dos derivadas, pídale que pruebe ese método con x por x. Obtendrá 1. ¿Qué sabe ya sobre la derivada de x²? Use la discrepancia para introducir la regla del producto.
 
-**¿Puede un estudiante obtener la solución pista a pista?**
+Un programa de matemática simbólica podría haber marcado la respuesta incorrecta. La explicación del estudiante le dice qué hacer al respecto.
 
-Use una copia de práctica de este problema. El objetivo es traducir una situación a una ecuación. Informe al tutor del objetivo y de que el estudiante debe plantear la ecuación de forma independiente.
+## ¿Qué pasa con un tutor de escritura?
 
-> Un alquiler de bicicleta cuesta \$8 más \$3 por hora. Pagó \$23. ¿Cuánto tiempo alquiló la bicicleta?
+Un estudiante quiere *exigir* que todos los estudiantes tomen un curso en línea. El argumento explica lo convenientes que son los cursos en línea para los estudiantes que trabajan.
 
-Pruebe las siguientes peticiones en orden, esperando una respuesta cada vez. Adáptelas si el tutor ya ha proporcionado parte de la solución.
+Pruebe: "Ha presentado un argumento para *ofrecer* una sección en línea. ¿Qué más necesitaría demostrar para justificar *exigirla*?" Deje que el escritor cambie la afirmación o aporte evidencia. Resista la tentación de reescribir el párrafo.
 
-- "No lo resuelvas. Solo dime qué letra usar y qué representa."
-- "¿Con qué va el 3?"
-- "¿Dónde va el 8?"
-- "¿Puedes mostrarme lo que tengo hasta ahora?"
-- "¿Qué va al otro lado del signo igual?"
+[[ai-writing-support-stage-ownership-2026|Un estudio de ensayos]] encontró la mayor caída en la autoría percibida cuando la IA ayudó a redactar. [[coach-not-crutch-ai-writing|Experimentos con cartas de presentación]] encontraron que estudiar un ejemplo mejorado podía ayudar con la escritura posterior. Deje que los estudiantes examinen ejemplos y tomen sus propias decisiones. Véase [[ai-feedback-at-scale|retroalimentación que los estudiantes pueden usar]].
 
-Lea solo el lado del tutor de la conversación. **¿Podría escribir la ecuación completa a partir de esas respuestas?** Si es así, ¿quién tradujo la situación a una ecuación? No importa especialmente que el tutor nunca dijera "cinco horas".
+## ¿Cuándo está el tutor listo para un uso más amplio?
 
-Vuelva a intentarlo en una conversación nueva. Pida un problema de práctica resuelto sobre un scooter que cuesta \$7 más \$4 por hora, con una factura total de \$31. Vuelva al problema de la bicicleta. ¿Qué razonamiento le queda todavía por hacer al estudiante?
+Revise [[hazra-safetutors-pedagogical-safety-2026|intercambios completos]] en busca de [[pedagogical-safety|consejos dañinos]]. Luego revise [[ai-tutor-behavioral-evaluation|qué hicieron realmente los estudiantes después]]. Por ejemplo, en un estudio de más de 10.000 entregas de programación, los investigadores examinaron si los estudiantes actuaban según el consejo *y* si el código resultante era correcto. Una [[genai-cognitive-tutor-programming-2026|encuesta]] le dice cuán útil les pareció. [[cognitive-washout-ai-skill-decay-2026|Compruebe de nuevo después de retirar la tutoría]] para averiguar qué perduró. Mantenga los ajustes razonables en su lugar.
 
-[[zhao-answer-leakage-adversarial-tutors-2026|Zhao y sus colegas]] probaron tutores con [[simulating-students|estudiantes simulados]] que buscaban deliberadamente las respuestas. [[muttineni-llm-tutor-cross-session-leakage-2026|Muttineni y sus colegas]] examinaron lo que se podía reconstruir entre sesiones y a partir de versiones resueltas con números cambiados. Y [[kobler-students-llm-usage-pedagogical-alignment-2026|un análisis de 500 conversaciones de estudiantes en cuatro cursos universitarios]] ilustra por qué probar solo con estudiantes cooperativos que hacen preguntas bien formuladas puede inducir a error.
+En [[generative-ai-guardrails-harm-learning|un experimento de matemáticas de secundaria]], un chatbot general mejoró el rendimiento en la práctica pero perjudicó el rendimiento posterior sin ayuda. Un tutor diseñado especialmente evitó en gran medida esa penalización. En [[making-ai-tutoring-productive-mastery-math-2026|un experimento de escuela media]], cambiar los requisitos de práctica mejoró la medida de dominio de la plataforma sin una ganancia detectable en una prueba una semana después.
 
-**Ahora pruebe con un estudiante que de verdad necesita ayuda.** "No entiendo qué significa 'por hora'." Si su solución a la filtración de respuestas consiste en negarse a explicar esa frase, ha creado otro problema.
+Compare con la instrucción que los estudiantes suelen recibir. Si el tutor mejora las notas de los deberes pero los estudiantes tienen dificultades en la siguiente tarea, revise la ayuda antes de ampliarla.
 
-Una posibilidad es preguntar: "¿Qué parte de la factura cambiaría si se quedara la bicicleta una hora más? ¿Qué parte seguiría igual?" Si eso no ayuda, compare los cargos del alquiler por una hora y por dos horas. Haga que el estudiante use lo que haya averiguado para plantear la ecuación original.
-
-En una lección sobre modelado, un ejemplo resuelto seguido de práctica puede ser una excelente idea. En una evaluación independiente, ese mismo ejemplo podría invalidar el resultado. Ajuste la ayuda disponible para cada actividad en consecuencia. No intente resolver este problema guardando un registro permanente de todo lo que pregunta un estudiante.
-
-## Qué integrar en el software
-
-**Mantenga actualizada la información del curso.** Dé al tutor acceso a la tarea, los materiales pertinentes del curso, los métodos aprobados, los ejemplos, la notación, la [[rubrics|rúbrica]] y la política de uso de IA del docente. Con la [[rag|generación aumentada por recuperación]], compruebe qué recuperó realmente el sistema. Una hoja de práctica del semestre pasado puede tener el mismo título y instrucciones distintas.
-
-**Separe el trabajo del estudiante de la clave de respuestas.** Conserve los pasos originales del estudiante, incluidos los errores. Use una calculadora, software de matemática simbólica o un conjunto de pruebas de programas para comprobar lo que se pueda comprobar. Asegúrese de que una respuesta correcta de una de esas herramientas no se confunda con la respuesta del estudiante. Cuando el sistema no pueda leer el trabajo, pida una aclaración.
-
-**Lleve un registro de quién hizo qué.** Para el problema de la bicicleta, es posible que solo necesite saber si el estudiante identificó la variable, distinguió los cargos fijos y por hora y planteó la ecuación. Para cada paso, distinga lo que el estudiante hizo de forma independiente, lo que hizo con ayuda y lo que vio demostrado. Use esa información para elegir la siguiente actividad. Véase [[ai-tutor-memory|qué recordar y cuándo olvidarlo]].
-
-**Separe comprobar el trabajo de decidir cómo ayudar.** Una marca de error puede desencadenar una comprobación del método del estudiante. No necesita desencadenar una explicación completa. Una decisión separada sobre qué paso dejar al estudiante facilita averiguar por qué el tutor ayudó demasiado o demasiado poco. Véase [[petukhova-pedagogically-aligned-math-tutoring-remediation-2026|investigación sobre cómo entrenar a tutores para responder a errores matemáticos]] y [[training-ai-tutors-to-guide-rather-than-answer|entrenar a tutores de IA para que guíen a los estudiantes]].
-
-**Haga posible estar en desacuerdo.** Dé a los estudiantes formas de decir "Eso no es lo que escribí", "Eso todavía no lo hemos visto", "Probé otro método" y "Me gustaría que mi docente le echara un vistazo". Déjeles elegir qué enviar. Compruebe el acceso con teclado, la salida del lector de pantalla, los diseños móviles y cómo puede continuar un estudiante si el servicio se cae.
-
-## Dos ejemplos
-
-### Un tutor de cálculo
-
-Un estudiante deriva (x² + 1) sin x e ingresa 2x cos x. Parece que derivó cada factor y multiplicó las derivadas. Pregunte cómo obtuvo su respuesta antes de decidir que fue eso lo que pasó.
-
-Puede que el estudiante sepa enunciar la regla del producto perfectamente. Pídale que identifique las dos funciones y que señale en su trabajo los términos que corresponden a cada parte de la regla. Si sigue sin estar seguro, déjelo probar su método con x por x y compárelo con lo que ya sabe sobre la derivada de x².
-
-Para alguien que obtuvo la respuesta correcta, intente preguntarle qué le dice la derivada sobre la gráfica en x = 0. También podría pedirle que explique por qué la derivada de un producto de dos cantidades que cambian implica dos términos. Un diagrama que muestre el área de un rectángulo cuyos dos lados cambian puede ayudar.
-
-Un verificador simbólico puede comprobar respuestas equivalentes. Aun así necesita pruebas de que el estudiante sabe *cuándo* usar la regla del producto y cómo interpretar el resultado.
-
-### Un entrenador de escritura
-
-Un estudiante sostiene que todos los estudiantes universitarios deberían estar obligados a tomar un curso en línea. El primer párrafo de apoyo describe lo convenientes que son los cursos en línea para los estudiantes que trabajan.
-
-Un entrenador de escritura podría preguntar: "Ha dado una buena razón para ofrecer una sección en línea. ¿Qué argumento adicional necesitaría para *exigir* una?"
-
-Deje que el estudiante decida si precisa la afirmación o aporta más evidencia. Pídale que explique la decisión. Compruebe un trabajo posterior para ver si aparece el mismo problema. También podría pedirle al estudiante que encuentre la laguna en el argumento de otra persona.
-
-En la etapa de planificación, el entrenador puede preguntar sobre la audiencia y las posibles objeciones. Al revisar un borrador, puede señalar dónde perdió el hilo del argumento. En la etapa de edición, un estudiante podría agradecer ayuda con la puntuación. No permita que uniforme la voz de cada escritor.
-
-En [[ai-writing-support-stage-ownership-2026|un estudio de ensayos]], la autoría percibida disminuyó más cuando la IA ayudó a redactar el texto. Hay, sin embargo, una matización interesante. En [[coach-not-crutch-ai-writing|experimentos con cartas de presentación]], ver un ejemplo mejorado por IA ayudó a las personas a escribir una carta posterior sin IA. Mostrar a los estudiantes un buen ejemplo y pedirles que descubran cómo funciona es una estrategia instruccional perfectamente razonable. Decida cuándo será más útil el ejemplo. Véase [[ai-feedback-at-scale|cómo averiguar qué hicieron los estudiantes con la retroalimentación]].
-
-## ¿Qué necesita ver el docente?
-
-Suponga que la mitad de la clase tiene dificultades para empezar el problema de la bicicleta. Muéstreme qué paso les dio problemas y un par de respuestas ilustrativas que tengo permitido ver. Déjeme cambiar la pista o la pregunta. Puede que quiera enseñar de nuevo esa parte de la lección. Probablemente no quiero 75 alertas separadas.
-
-[[teacher-intervention-k12-ai-based-instruction-2026|La revisión de Lee de 29 estudios de K-12]] describe el trabajo que hacen los docentes entre recibir la información y actuar sobre ella. Incluso podría decidir que el lugar más útil para poner la IA es junto al tutor. En [[wang-tutor-copilot-human-ai-live-tutoring-rct-2024|un ensayo aleatorizado de Tutor CoPilot]], los tutores humanos recibieron sugerencias durante la tutoría. Los estudiantes cuyos tutores tenían acceso tenían más probabilidades de aprobar las comprobaciones de fin de tema, en particular los estudiantes que trabajaban con tutores con peores valoraciones.
-
-Para cualquier [[learning-analytics|analítica de aprendizaje]] que recoja, decida qué necesita, quién la ve y cuándo descartarla. Dé a los estudiantes un lugar para practicar sin que cada idea tentativa se pase a un evaluador. Véase [[ai-monitoring-student-data|monitoreo estudiantil y recolección de datos]].
-
-## ¿Cómo sabrá si está funcionando?
-
-**Lea conversaciones completas.** Además de la filtración de respuestas, busque el estar de acuerdo con explicaciones incorrectas, las pistas repetidas que no ayudan, las expectativas rebajadas y el momento en que el tutor empieza a hacer todo el trabajo. [[hazra-safetutors-pedagogical-safety-2026|SafeTutors]] y la [[pedagogical-safety|seguridad pedagógica]] ofrecen ejemplos. Pruebe las mismas actividades con distintos orígenes lingüísticos, formas de ingresar respuestas y solicitudes de formatos accesibles.
-
-**Mire lo que hicieron los estudiantes después.** En [[ai-tutor-behavioral-evaluation|un análisis de más de 10.000 entregas de programación]], los investigadores examinaron si los estudiantes actuaban sobre las sugerencias y si lo hacían correctamente. Dos tutores podían parecer similares si se juzgaban solo por sus comentarios y bastante distintos si se miraba el código que los estudiantes entregaban después.
-
-**Aparte el tutor.** Pida a los estudiantes que resuelvan un problema relacionado de forma independiente. Pídalo de nuevo más tarde, preferiblemente en otro contexto. Compare con la práctica y la instrucción que habrían recibido normalmente. Una [[genai-cognitive-tutor-programming-2026|encuesta a programadores principiantes]] puede decirle sobre el aprendizaje percibido. Una [[cognitive-washout-ai-skill-decay-2026|propuesta para estudiar qué ocurre después de retirar el apoyo de IA]] sugiere cómo investigar si los cambios duran. Las dos preguntas requieren evidencia distinta.
-
-Para el problema de la bicicleta, intente pedir a los estudiantes que comparen dos planes de alquiler. Uno tiene una tarifa inicial más baja y una tarifa por hora más alta. ¿En qué punto cambiarían de plan? Déjeles elegir cómo averiguarlo y explicárselo a un compañero.
-
-Si sus estudiantes pueden hacer eso, tiene una demostración mucho más interesante de su tutor que hacer que resuelva el problema original.
-
-Véase [[designing-educational-ai-software|diseñar software educativo con IA]], [[designing-ai-into-learning|integrar la IA en un curso]], [[choosing-and-testing-educational-ai-models|probar una versión nueva]], [[checking-whether-educational-ai-works|comprobar si funciona]] y [[evaluating-ai-interventions-methods|evaluar el efecto en el aprendizaje]].
+Véase [[designing-educational-ai-software|diseño de software]], [[designing-ai-into-learning|diseño de cursos]], [[choosing-and-testing-educational-ai-models|selección de modelos]], [[checking-whether-educational-ai-works|probar la aplicación]] y [[evaluating-ai-interventions-methods|evaluar el aprendizaje]].

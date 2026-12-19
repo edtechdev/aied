@@ -6,15 +6,19 @@ technology: [generative-ai]
 discipline: [science education, stem education]
 confidence: medium
 created: "2026-09-28T21:09:18-04:00"
-updated: "2026-12-17T11:55:55-05:00"
+updated: "2026-12-19T12:36:06-05:00"
 connected_resources: [teacher-dev]
 connected_concepts: [stem-education, physics-education, chemistry-education, biology-education, inquiry-based-learning, misconceptions, simulation, generative-ai]
 connected_articles: [zhai-science-literacy-generative-ai-coherence-2026, ai-methodologies-science-education-research-2026, ai-science-chemistry-education-systematic-review-2025, jiang-chatgpt-inquiry-steam-review-2026, ai-supported-inquiry-photosynthesis-respiration-2026, akdogan-heat-temperature-conceptual-change-thesis-2025, ai-grading-handwritten-physics-2026, avraamidou-ai-colonization-science-education, pre-service-science-teachers-ai-perceptions-2026, ai-assisted-inquiry-ssi-climate, auto-marking-short-answer-science-2026, an-goel-self-directed-modeling-2026, cvengros-grading-handwritten-chemistry-ai-2026, karaismailoglu-ai-lesson-plans-science-experts-2026, ai-tutoring-micro-rct-gcse-science-2026, llm-benchmark-secondary-science-topics-2026, nature-of-science-generative-ai-2026, ai-university-physics-education-review-2026, genai-learning-motivation-meta-analysis-2026, laiskhanov-ai-gis-geography-education-2026, cheung-science-identity-ai-chatbots-systematic-review-2026, ugras-chatgpt-early-childhood-science-2025, batzos-primary-science-teachers-genai-readiness-2026]
 translation_of: concepts/science-education
-source_updated: "2026-12-17T06:06:33-05:00"
+source_updated: "2026-12-19T10:25:39-05:00"
 translation_note: "Esta es una traducción automática de la página en inglés y todavía no ha sido revisada por una persona hablante nativa."
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: translation
+    date: "2026-12-19"
+    agent: hermes-agent
   - model: deepseek/deepseek-v4.1-flash-1214
     role: translation
     date: "2026-12-17"
@@ -95,6 +99,8 @@ La preparación del profesorado es decisiva. [[pre-service-science-teachers-ai-p
 **El profesorado de educación infantil ve una solución parcial y un riesgo.** Entre 33 docentes de ciencias de educación infantil en Türkiye, 22 de ellos en escuelas rurales, [[ugras-chatgpt-early-childhood-science-2025|Uğraş et al. (2025)]] encontraron que sus opiniones pasaron de 30 de 33 negativas antes de la formación a un optimismo cauteloso después. El profesorado dijo que ChatGPT aportaba alternativas de bajo coste para materiales escasos y actividades para niveles de desarrollo mixtos, aunque temía que la dependencia excesiva desplazara su labor de mentoría y su papel emocional. Esto añade la perspectiva del profesorado de preescolar, ausente de las muestras de secundaria, formación inicial y universidad anteriores.
 
 **La soltura general con la IA no se transfirió a las herramientas propias de la disciplina.** Entre 100 estudiantes de geografía de una universidad kazaja, la disposición a enseñar con IA y SIG siguió a la familiaridad con los SIG (ρ = 0,508) y al conocimiento de GeoAI (ρ = 0,425), pero no a la familiaridad general con la IA (ρ = 0,071, p = 0,485), una lección para la [[teacher-education|formación docente]] en cualquier disciplina configurada por herramientas ([[laiskhanov-ai-gis-geography-education-2026|Laiskhanov et al. (2026)]]). El 67% se declaró preparado en alguna forma, pero solo el 6% había usado la combinación en la práctica y el 43% juzgó adecuada la instrucción disponible. La evaluación es [[self-report-measures|autoinformada]] y no validada, así que describe lo que estos estudiantes dicen de sí mismos.
+
+**El profesorado de primaria ve la IA generativa principalmente como herramienta de preparación.** Entre 319 docentes de primaria en formación y en servicio de Grecia, Batzos et al. (2026) encontraron competencia y actitudes percibidas moderadas, pero puntuaciones de formación por debajo del punto medio de la escala y barreras percibidas considerables. Las entrevistas con 18 docentes se centraron en la planificación de lecciones y otras tareas orientadas al profesorado, y solo unos pocos participantes mencionaron posibilidades y riesgos específicos de las ciencias ([[batzos-primary-science-teachers-genai-readiness-2026|Batzos et al., 2026]]).
 
 [[llm-benchmark-secondary-science-topics-2026|Schroeder et al. (2026)]] preguntan hasta qué punto los modelos generales dominan el contenido científico en sí: en conjuntos de ítems alineados con NGSS para [[secondary-education|secundaria]] (1.078 ítems) y bachillerato (1.150 ítems), nueve modelos de pesos abiertos superaron en su mayoría el 90%, con el tamaño del modelo sin relación con la precisión, y un docente de ciencias juzgó 236 de 240 ítems muestreados (98,3%) como alineados, a la vez que señalaba la ausencia de diagramas, interpretación de datos y representación matemática —los ítems solo de texto no pueden ejercitar todas las expectativas de desempeño de NGSS. La alta [[item-response-theory|dificultad de los ítems]] y la baja discriminación dejan abierto si estos necesitan mejora o si las ciencias de secundaria se han vuelto tratables para esta clase de modelos, y los autores reclaman la [[feedback|retroalimentación]] de varios turnos basada en evidencia como el estándar que falta.
 

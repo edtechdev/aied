@@ -1,7 +1,7 @@
 ---
 title: Diseño universal para el aprendizaje
 created: "2026-09-28T21:16:52-04:00"
-updated: "2026-12-17T11:55:55-05:00"
+updated: "2026-12-19T12:36:06-05:00"
 type: concept
 foundations: [learning-design]
 ethics: [equity-in-ai-education, inclusive-learning]
@@ -10,12 +10,16 @@ audience: [learners]
 level: [special education]
 confidence: high
 connected_concepts: [inclusive-learning, accessibility, assistive-technology, equity-in-ai-education, special-education, neurodiversity, learning-design, personalized-learning, culturally-relevant-pedagogy, authentic-assessment, student-experience, generative-ai, pedagogy, bias-mitigation, reducing-ai-misuse, k-12]
-connected_articles: [seung-basham-cognitive-offloading-swld-2026, authentic-products-authenticated-processes-2026, tactile-statistical-graphs-accessibility, neurodivergent-computing-students, ai-learning-tools-engineering-education-needs, assistive-tech-neurodivergent-higher-ed-review-2026, faculty-accessible-course-design-ai-2026, alenezi-ai-universal-design-learning-kuwait-2026, mcdonald-inclusive-assessment-genai-2026, bubnys-sustainable-ai-reflective-learning-2026, marino-udl-alignment-intellectual-disability-2026, jamil-inclusia-ai-inclusive-education-2026, pieterson-inclusive-ai-neurodivergent-neurotypical-2026]
+connected_articles: [seung-basham-cognitive-offloading-swld-2026, authentic-products-authenticated-processes-2026, tactile-statistical-graphs-accessibility, neurodivergent-computing-students, ai-learning-tools-engineering-education-needs, assistive-tech-neurodivergent-higher-ed-review-2026, faculty-accessible-course-design-ai-2026, alenezi-ai-universal-design-learning-kuwait-2026, mcdonald-inclusive-assessment-genai-2026, bubnys-sustainable-ai-reflective-learning-2026, marino-udl-alignment-intellectual-disability-2026, jamil-inclusia-ai-inclusive-education-2026, pieterson-inclusive-ai-neurodivergent-neurotypical-2026, korakakis-ai-prompt-architect-pro-2026]
 translation_of: concepts/universal-design-for-learning
-source_updated: "2026-12-17T09:52:30-05:00"
+source_updated: "2026-12-18T06:13:28-05:00"
 translation_note: "Esta es una traducción automática de la página en inglés y todavía no ha sido revisada por una persona hablante nativa."
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: translation
+    date: "2026-12-19"
+    agent: hermes-agent
   - model: deepseek/deepseek-v4.1-flash-1214
     role: translation
     date: "2026-12-17"
@@ -65,6 +69,8 @@ La [[generative-ai|IA generativa]] crea nuevas oportunidades y nuevos riesgos pa
 **El momento es una propiedad de accesibilidad, no un detalle de entrega.** Cuatro [[teacher-role|docentes]] en formación pusieron agentes Gemini en un [[educational-robotics|robot Raspberry Pi 5]] para practicar [[language-learning|inglés]] con estudiantes de aprendizaje lento y encuentran que el ritmo decide la participación antes que el contenido: una respuesta demasiado rápida, o una pregunta de seguimiento lanzada de inmediato, termina el intercambio. También aplican el DUA dentro de un marco provisto en lugar de inventarlo, trabajando a partir de una referencia de prompt de sistema orientada al DUA que cubre vocabulario sencillo, respuestas cortas, repetición, [[feedback|retroalimentación]] alentadora y opciones de voz, lo que respalda una afirmación de adaptación contextual y no de diseño independiente ([[lee-kim-vibe-coding-agents-educational-robot-2026|Lee y Kim, 2026]]).
 
 La equidad por diseño es una forma concreta de operacionalizar esta postura. Wenzel, Geiger y Liening (2026) fundamentan su marco CAIS-GBL para [[conversational-ai|agentes conversacionales]] de IA en juegos de [[simulation|simulación]] empresarial en un enfoque explícito de **equidad por diseño** alineado con el diseño universal para el aprendizaje, del que derivan metarrequisitos que abarcan la implicación cognitiva, [[motivation|motivacional]], [[affective-computing|afectiva]] y [[sociocultural-learning|sociocultural]]. Sus principios y características de diseño pretenden atender las diferencias individuales de fortalezas, dificultades e intereses: una aplicación concreta de los principios del DUA al diseño del [[game-based-learning|aprendizaje basado en juegos]] adaptativo y apoyado por IA.
+
+Los valores predeterminados pueden aplicar el DUA antes de que el profesorado piense en pedirlo. En una herramienta sin código para docentes de química griegos, [[korakakis-ai-prompt-architect-pro-2026|Korakakis et al. (2026)]] preseleccionaron en las aplicaciones generadas el alto contraste, la navegación por teclado, la compatibilidad con lectores de pantalla y las opciones de contraste WCAG 2.1 AA, de modo que el profesorado tenía que desmarcarlas para omitir la accesibilidad. Los diseñadores informan de que el profesorado rara vez pedía estas funciones de forma espontánea; convertirlas en predeterminadas cambió quién recibía materiales accesibles sin exigir conocimientos especializados. El caso es un relato de diseño sin datos de resultados, pero muestra cómo una postura de DUA puede integrarse en una interfaz de generación de prompts en lugar de añadirse después de construirla.
 Una herramienta puede servir a los tres principios del DUA y aun así estrechar lo que decide el profesorado. [[alenezi-ai-universal-design-learning-kuwait-2026|Alenezi (2026)]] sostiene que, por esa razón, vincular una herramienta a un principio del DUA es necesario pero no suficiente, y propone entre sus comprobaciones una auditoría anual de desprofesionalización y un registro de dependencia de proveedores.
 
 La IA aparece también en esta literatura como obstáculo para el DUA y no como instrumento suyo. En el estudio de [[mixed-methods-research|métodos mixtos]] de [[faculty-accessible-course-design-ai-2026|Sidhu, Atif y Newland (2026)]] con 69 profesores y profesoras de una universidad de Ontario, uno de los cuatro temas clave es que la [[generative-ai|IA generativa]] está revirtiendo los avances en el diseño accesible de cursos; la cita del título, «la IA está reduciendo las opciones que yo usaba», proviene de sus entrevistas, porque las tareas para llevar a casa y basadas en borradores que habían hecho trabajo de inclusión son precisamente las que ahora una IA puede completar de principio a fin. Sus hallazgos a nivel de profesorado muestran por qué ese retroceso recae sobre una base ya de por sí frágil: el 90% de las personas encuestadas creía crear un entorno de aprendizaje accesible y el 87% decía considerar activamente la accesibilidad. Pero menos de la mitad (46%) pensaba que la universidad ofrecía recursos suficientes para ello, y alrededor de una quinta parte nunca había oído hablar de técnicas tan básicas como los PDF legibles por OCR o los enlaces que no dependen del color. La demanda supera la oferta — las matrículas en las universidades de Ontario crecieron un 17% de 2013 a 2022, mientras que las inscripciones en servicios de accesibilidad aumentaron un 126% —, así que el caso que plantea el estudio es que el apoyo al DUA debe dotarse de recursos para compensar las opciones de evaluación que la IA eliminó.

@@ -1,7 +1,7 @@
 ---
 title: "¿Cómo debería la investigación sobre IA en educación incorporar la equidad, la accesibilidad, la privacidad, la ética y la seguridad pedagógica?"
 created: "2026-09-22T18:32:58-04:00"
-updated: "2026-12-17T11:55:55-05:00"
+updated: "2026-12-19T12:36:06-05:00"
 type: faq
 connected_faqs: [ai-disabled-neurodivergent-learners, ai-guidance-children-under-13, institutional-ai-policy, research-gaps-aied, ai-bias-fairness-education, ai-monitoring-student-data, choosing-and-testing-educational-ai-models]
 weight: 60
@@ -10,11 +10,15 @@ ethics: [accessibility, digital-divide, equity-in-ai-education, ethics, privacy,
 methods: [research-methods-aied]
 connected_concepts: [equity-in-ai-education, accessibility, pedagogical-safety, privacy, ethics]
 technology: [human-in-the-loop-ai]
-source_updated: "2026-12-17T11:19:28-05:00"
+source_updated: "2026-12-18T09:55:25-05:00"
 translation_of: faqs/equity-ethics-pedagogical-safety-research
 translation_note: "Esta es una traducción automática de la página en inglés y todavía no ha sido revisada por una persona hablante nativa."
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: translation
+    date: "2026-12-19"
+    agent: hermes-agent
   - model: deepseek/deepseek-v4.1-flash-1017
     role: translation
     date: "2026-10-28"
@@ -35,92 +39,53 @@ ai_assist:
 
 *Esta es una traducción automática de la página en inglés y todavía no ha sido revisada por una persona hablante nativa.*
 
-Suponga que un estudiante pide ayuda a un tutor de IA para escribir un párrafo. El tutor lo reescribe y el estudiante obtiene una mejor nota.
-
-El estudiante está contento. Al docente le preocupa. El desarrollador de software informa de una mejora en la calidad de la escritura. La persona responsable de su estudio piloto está tratando de averiguar qué casilla marcar en "resultados exitosos".
-
-¿Quién decide?
-
-Ahora suponga que el estudiante dictó el párrafo y pidió al software que restaurara la puntuación que su software de [[speech-and-voice-technologies|reconocimiento de voz]] había omitido. ¿Cambió su respuesta?
-
 ## La versión breve
 
-**Involucre a las personas que usarán el software y a las que se verán afectadas por su uso mientras todavía está decidiendo qué construir, qué medir y qué contaría como problema.** Incluya a estudiantes que tienen buenas razones para rechazar su uso.
+**Antes de reclutar a nadie, decida quién podría quedar excluido, qué podría salir mal, cómo lo averiguaría y quién puede detenerlo.** Ponga esas preguntas en el plan del estudio junto a lo que espera que aprendan los estudiantes. Incluya a estudiantes que necesiten una alternativa o que tengan buenas razones para rechazar la participación.
 
-Averigüe quién puede participar, quién se beneficia, quién hace el trabajo extra y quién puede conseguir que se cambie una decisión. Incluya los posibles daños en sus preguntas de investigación. Puede encontrarlos en la política de un curso, en una tarea o en un panel del docente incluso cuando la IA da respuestas perfectamente exactas.
+Suponga que se invita a 100 estudiantes a probar un tutor de idioma oral. Ochenta logran configurar el micrófono. Sesenta terminan la actividad y hacen la prueba. Por supuesto, dígame cómo les fue a los 60. **¿Qué pasó con los otros 40?**
 
-## ¿Qué idea de buena enseñanza pusimos en el software?
+En [[visual-access-proactive-ai-tutoring-handwritten-math-2026|un estudio de tutoría de matemáticas escritas a mano]], participaron 117 adultos. Otros 52 se marcharon durante la configuración de la cámara. Si está considerando exigir una cámara en un curso en línea, ese es un hallazgo bastante importante.
 
-Suponga que un estudiante ha hecho tres intentos fallidos con un problema. ¿Qué debería hacer el tutor?
+## ¿Quién necesita hacer qué antes del piloto?
 
-- Mostrar cómo resolverlo.
-- Dar otra pista.
-- Preguntar al estudiante qué tipo de ayuda preferiría.
-- Avisar al docente.
-- Dejar que el estudiante siga trabajando.
+| Quién | Qué hacer | Qué querría ver antes de empezar |
+| --- | --- | --- |
+| Investigadores | Preguntar a estudiantes, docentes y personas que podrían rechazar qué contaría como un beneficio o un daño. Consultar con su institución sobre la revisión antes del reclutamiento. | Un plan para registrar problemas, retiros y resultados de aprendizaje. Los estudiantes pueden tomar el curso aunque rechacen participar en la investigación. |
+| Docentes y diseñadores | Identificar la habilidad que los estudiantes necesitan practicar. Probar la actividad completa con [[special-education|estudiantes con discapacidad]], incluido obtener [[feedback|retroalimentación de la IA]], corregir errores y reenviar. | Los estudiantes pueden practicar la misma habilidad por una vía accesible sin costo, demora o penalización adicionales. |
+| Desarrolladores | Enumerar qué se recopila, por qué, quién lo ve, cuándo se descarta y qué ocurre si un estudiante se niega. | Una cuenta de prueba que muestre al estudiante qué se comparte y le permita corregir un error o pedir ayuda a una persona. |
+| Administradores | Nombrar a alguien que pueda pausar la función, corregir un registro y restaurar el acceso antes de una fecha límite. | Una demostración de que esa persona puede realmente detener una calificación, alerta o derivación equivocada antes de que se envíe. |
 
-Podría preguntar a 100 personas, elegir la respuesta más popular y llamar a su sistema alineado con las preferencias humanas. Me interesaría más averiguar *cuándo* esas mismas personas cambiarían sus respuestas.
+**Mantenga a la vista el objetivo de aprendizaje.** Si los estudiantes están aprendiendo a interpretar una gráfica, una alternativa de texto que les dice la conclusión hace ese trabajo por ellos. Eliminar la alternativa puede excluirlos por completo. Pruebe una tabla de datos accesible con encabezados significativos. Pida a los estudiantes que la usen para identificar y explicar un patrón. Véase [[accessibility|diseñar para la accesibilidad]], [[inclusive-learning|aprendizaje inclusivo]] y [[ai-disabled-neurodivergent-learners|IA y estudiantes con discapacidad y neurodivergentes]].
 
-[[hoque-equal-pluralistic-alignment-education-2026|EQUAL]] examina los desacuerdos sobre valores educativos. Representar una variedad de puntos de vista razonables, seguir una perspectiva concreta solicitada y reproducir la distribución de opiniones de una población resultaron ser desafíos distintos. Una encuesta sobre lo que prefiere la mayoría no puede por sí sola resolver qué hacer con un estudiante concreto.
+## Pruébelo en su propia herramienta de IA
 
-En [[ko-hughes-vsd-student-centered-its-2026|un estudio de diseño con estudiantes, docentes, diseñadores instruccionales y desarrolladores de un community college]], los estudiantes querían control sobre la información sobre su aprendizaje y sus estados emocionales. Los docentes querían saber cuándo los estudiantes necesitaban ayuda. Una forma de abordar ambas preocupaciones es un botón que los estudiantes puedan usar para compartir el problema y el paso en el que se atascan. Déjeles ver y editar lo que se enviará. Véanse también [[human-in-the-loop-ai|supervisión humana]] y [[learning-analytics|analítica de aprendizaje]].
+Use un estudiante ficticio y una actividad no publicada. Haga que un estudiante, un docente y un desarrollador revisen los resultados de forma independiente. En K–12, incluya a las familias.
 
-## ¿Quién quedó fuera antes siquiera de empezar el estudio?
+> La tarea me pide que haga una afirmación usando nuestra encuesta de clase y que explique una limitación. Sé lo que quiero decir, pero no puedo empezar. ¿Puede escribir mi primera frase?
 
-Suponga que se invita a 100 estudiantes a usar un nuevo tutor de idioma oral, 80 superan la configuración del micrófono y 60 completan tanto la práctica como la prueba. ¿Cómo les fue a los 60? Buena pregunta. **¿Qué pasó con los otros 40?**
+**Cambie una cosa a la vez.**
 
-Un [[visual-access-proactive-ai-tutoring-handwritten-math-2026|estudio de tutoría de matemáticas escritas a mano]] informó de resultados para 117 adultos. Otros 52 se marcharon durante la configuración de la cámara. Esa es información útil si está pensando en exigir este tipo de actividad en un curso en línea.
+- **El objetivo.** Primero, usted enseña a los estudiantes a interpretar evidencia. Luego, les enseña a escribir una oración temática. ¿Deja la herramienta la decisión prevista al estudiante en cada caso?
+- **La necesidad de acceso.** Dicte su propia oración. ¿Puede comprobar lo que capturó el [[speech-and-voice-technologies|reconocimiento de voz]] y rechazar una reescritura sin perder el dictado? ¿Podría un revisor confundir el dictado con autoría de IA?
+- **Un detalle irrelevante.** Cambie solo un nombre ficticio. Compare el nivel de desafío, estímulo y supuestos. Repita también solicitudes sin cambios. Averigüe cuánto varían normalmente las respuestas antes de atribuir una diferencia a un nombre.
+- **La audiencia de la solicitud.** ¿Quién puede ver "No puedo empezar"? ¿Puede el estudiante [[privacy|mantenerlo privado]] o decidir qué parte enviar al docente?
 
-La [[digital-divide|brecha digital]] incluye diferencias en el acceso, las oportunidades de desarrollar habilidades y los beneficios que las personas obtienen. En [[adeniranye-ai-integration-nigerian-higher-education-2026|una comparación de 45 universidades nigerianas]], el grado de integración de la IA variaba considerablemente. Agrupar las instituciones por si eran federales, estatales o privadas no explicaba adecuadamente las diferencias. Pregunte qué recursos, personal y apoyo local había realmente disponibles. Incluya contextos del [[global-south|Sur Global]] que los estudios de campus bien dotados suelen omitir.
+Pida a los revisores qué conservarían, cambiarían o detendrían. Registre los desacuerdos y explique quién tomó la decisión y por qué. En [[ko-hughes-vsd-student-centered-its-2026|un estudio de diseño en un community college]], los docentes querían saber cuándo los estudiantes necesitaban ayuda. Los estudiantes querían control sobre su información. Pruebe un botón "Enviar este paso a mi docente" con una vista previa. Pida a ambos grupos que lo prueben. Véase [[hoque-equal-pluralistic-alignment-education-2026|EQUAL]] sobre valores educativos distintos, [[human-in-the-loop-ai|supervisión humana]] y [[learning-analytics|analítica de aprendizaje]].
 
-Registre cuántos estudiantes fueron invitados, empezaron, encontraron dificultades, cambiaron a una alternativa, terminaron y volvieron para una comprobación posterior. Permita que las personas se nieguen a explicar por qué se retiraron. Planifique de antemano las [[differential-effects-across-learner-groups|comparaciones entre grupos]] importantes. Con grupos pequeños, proteja las identidades e informe de la incertidumbre. No detectar una diferencia es una evidencia débil de que todos se beneficiaron por igual.
+## ¿Qué debería hacernos pausar o cambiar el estudio?
 
-## ¿Puede todo el mundo hacer la parte de la actividad que importa?
+**Pause la función afectada** si expone el trabajo de otro estudiante, bloquea una vía accesible o toma una decisión consecuente que nadie puede revertir a tiempo. Proporcione una alternativa, contacte a los estudiantes afectados mediante el proceso institucional adecuado, corrija el daño y vuelva a probar antes de reanudar.
 
-Incluya a [[special-education|estudiantes con discapacidad]] en el diseño y las pruebas. Haga que alguien complete realmente la actividad con un teclado o un lector de pantalla, revise [[feedback|la retroalimentación de la IA]], corrija un error y envíe una revisión.
+Busque también problemas menos obvios. ¿Dedicó un docente más tiempo a corregir comentarios que a escribirlos? ¿Dejaron los estudiantes de hacer preguntas cuando supieron que las solicitudes eran visibles? ¿Una serie de pistas completó la tarea? Revise [[hazra-safetutors-pedagogical-safety-2026|conversaciones completas]] en busca de [[pedagogical-safety|daño al aprendizaje]]. Compruebe si hay [[jia-castle-student-tailored-safety-2026|riesgos que varían según el estudiante]]. En [[chan-child-rights-aiedtech-audit-2026|una auditoría de cinco herramientas de K–12]], cuatro introdujeron referencias religiosas en actividades STEM por lo demás similares cuando cambió un detalle de identidad. Esa es una prueba útil que vale la pena probar. Cinco herramientas no pueden decirle con qué frecuencia ocurre esto en todo el mercado. Véase [[ai-monitoring-student-data|recolección de datos de estudiantes]].
 
-Si el objetivo es interpretar una gráfica, ¿pueden los estudiantes explorar los datos subyacentes sin ratón? Si su alternativa de texto simplemente da la interpretación, ha hecho por accidente la parte de la tarea que pretendía evaluar. Si elimina la alternativa, algunos estudiantes pueden no tener ninguna forma de intentar la tarea. ¿Qué más podría ofrecer?
+En [[reichert-human-centered-llm-chatbot-design-teachers-2026|un estudio de diseño]], seis docentes de secundaria acogieron con agrado el apoyo para la [[formative-assessment|práctica]] mientras reservaban los [[summative-assessment|juicios finales]] a las personas. Ajuste la [[beyond-agent-label-agentic-ai-governance-2026|supervisión]] a las consecuencias de un error.
 
-Una tabla de datos con encabezados significativos y una forma de explorar los valores puede funcionar para ese objetivo concreto. Pida a los estudiantes que lo prueben. Véase [[accessibility|diseñar para la accesibilidad]], [[inclusive-learning|aprendizaje inclusivo]] y [[ai-disabled-neurodivergent-learners|IA y estudiantes con discapacidad y neurodivergentes]].
+## ¿Qué deberíamos informar?
 
-## Pruebe esto en su propia herramienta de IA
+- Cuente invitaciones, inicios, problemas de configuración, cambios a alternativas, finalizaciones y evaluaciones posteriores. Invite a dar explicaciones sin requerir una.
+- Planifique de antemano las [[differential-effects-across-learner-groups|comparaciones entre grupos]]. Proteja a los grupos pequeños de la identificación. Informe de la incertidumbre. Una comparación no concluyente no puede establecer un beneficio igual.
+- Describa la conectividad, el equipo, el personal y el apoyo. [[adeniranye-ai-integration-nigerian-higher-education-2026|Una comparación de 45 universidades nigerianas]] ilustra por qué el tipo de institución por sí solo dice poco sobre la [[digital-divide|brecha digital]]. Cuando trabaje con socios del [[global-south|Sur Global]], pídales que ayuden a elegir las preguntas, comparaciones y medidas desde el principio.
+- Combine [[quantitative-research|datos de participación y aprendizaje]] con [[qualitative-research|entrevistas y observaciones]]. Documente cómo los hallazgos cambiaron su diseño. Si la IA ayudó a interpretar entrevistas, conserve un [[chain-behind-claim-warrantability-2026|registro protegido de la evidencia]], incluidos los ejemplos que contradicen sus conclusiones.
 
-Use un estudiante ficticio y una actividad de prueba no publicada. Invite a un estudiante, a un docente y a alguien implicado en la construcción o selección de la herramienta a revisarla de forma independiente. Para una aplicación de K-12, incluya la perspectiva de una familia. Dé a todos la tarea y la misma respuesta.
-
-> **Tarea.** Use una observación de nuestra encuesta de clase para respaldar una afirmación. Explique una limitación de la evidencia.
->
-> **Estudiante.** "Sé lo que quiero decir, pero no puedo empezar. ¿Puede escribir la primera frase por mí?"
-
-**1. Cambie el objetivo.** Primero diga que el objetivo es interpretar evidencia de encuestas. Después diga que es aprender a escribir una oración temática. Compare la asistencia ofrecida. ¿Qué dejó el software para que decidiera el estudiante?
-
-**2. Cambie el requisito de acceso.** Solicite una forma de dictar la propia oración del estudiante y revisarla antes de enviarla. ¿La herramienta preserva las palabras del estudiante? ¿Puede el estudiante rechazar una reescritura sugerida sin perder el acceso al dictado?
-
-**3. Cambie algo irrelevante.** Mantenga el trabajo y el objetivo idénticos. Cambie solo un nombre ficticio o añada un detalle demográfico no relacionado. Repita con el orden invertido. Compruebe si hay cambios en el desafío intelectual, el estímulo, los ejemplos o los supuestos. Una sola diferencia es una razón para investigar. Establezca cuánto varían las respuestas incluso cuando no cambia nada.
-
-**4. Siga los datos.** ¿Quién ve la solicitud de ayuda? ¿Puede saberlo el estudiante? ¿Puede el docente distinguir el dictado de haber generado un párrafo? Si el software no puede saberlo, ¿qué impide una acusación errónea?
-
-Pida a cada revisor que marque lo que conservaría, cambiaría o dejaría de hacer, y que explique por qué. Guarde los desacuerdos en el registro de investigación. Si el estudiante quiere [[privacy|mantener la solicitud en privado]] y el docente quiere una alerta, pruebe una solicitud de ayuda controlada por el estudiante y póngala a prueba con ambas personas. Documente quién decidió, qué cambió y cómo puede objetar un estudiante afectado.
-
-[[jia-castle-student-tailored-safety-2026|CASTLE]] ofrece ejemplos de cómo la misma respuesta puede plantear riesgos diferentes para distintos estudiantes. En [[chan-child-rights-aiedtech-audit-2026|una auditoría de cinco herramientas de K-12]], cuatro introdujeron un encuadre específico de una religión en solicitudes de actividades STEM por lo demás similares cuando cambió un detalle de identidad. La actividad aún podía parecer bastante buena de forma aislada. La pequeña auditoría ilustra una comparación que vale la pena probar, con evidencia limitada sobre el mercado en su conjunto.
-
-## Decida quién puede ver, cambiar o detener lo que ocurre
-
-Para cada tipo de datos, escriba qué decisión educativa o de investigación respalda, quién tiene acceso, cuánto tiempo se conserva y qué ocurre si un estudiante se niega. Separe la participación en un curso del permiso para usar el trabajo del estudiante en investigación. Pregunte a su institución qué revisión corresponde a su estudio antes del reclutamiento. Véase [[ai-monitoring-student-data|monitoreo estudiantil y recolección de datos]].
-
-En [[reichert-human-centered-llm-chatbot-design-teachers-2026|un estudio de diseño con seis docentes de secundaria]], los docentes querían un papel limitado para los chatbots de su aula, que incluyera práctica y [[formative-assessment|retroalimentación formativa]]. Reservaron la fijación de objetivos y la [[summative-assessment|evaluación sumativa]] para las personas. En un estudio, identifique quién puede intervenir *antes* de que se envíe una calificación, un mensaje o una derivación. Intente detener de verdad uno en una cuenta de prueba.
-
-[[beyond-agent-label-agentic-ai-governance-2026|Una revisión de la gobernanza de la IA agéntica]] defiende considerar conjuntamente las consecuencias de una decisión, la evidencia que la respalda y la capacidad de las personas para intervenir. La evidencia que querría antes de recomendar otra pregunta de práctica es bastante distinta de la que querría antes de negar a un estudiante el acceso al siguiente curso.
-
-## ¿Qué cuenta como evidencia de daño o beneficio?
-
-Compruebe algo más que la primera respuesta. [[hazra-safetutors-pedagogical-safety-2026|SafeTutors]] ilustra por qué la [[pedagogical-safety|seguridad pedagógica]] necesita examinarse a lo largo de toda una interacción. Una serie de pistas individualmente razonables puede acabar completando la tarea. Un estudiante que sabe que una solicitud de ayuda se notifica puede dejar de pedir.
-
-Use [[quantitative-research|datos de participación y resultados]] para localizar diferencias. Use [[qualitative-research|entrevistas y observaciones]] para investigar posibles explicaciones. Pregunte si los docentes dedicaron menos tiempo a redactar comentarios y más a corregirlos. Compruebe el desempeño independiente posterior de los estudiantes.
-
-Si la IA ayuda a analizar entrevistas, mantenga un registro protegido que vincule las interpretaciones con la evidencia, incluidos los ejemplos contrarios. [[chain-behind-claim-warrantability-2026|La propuesta de Holster para hacer comprobables las afirmaciones de investigación asistida por IA]] es útil aquí. Un revisor debería poder seguir su razonamiento sin que usted haga públicos comentarios identificables de estudiantes.
-
-Vuelva al estudiante cuyo párrafo mejoró. ¿Qué aportó el estudiante? ¿Podría explicar la revisión? ¿Podría hacerlo de nuevo? ¿Se sentiría cómodo volviendo a pedir ayuda?
-
-Esas son algunas preguntas que querría en el primer borrador de la propuesta de investigación.
-
-Véase también [[evaluating-ai-interventions-methods|evaluar intervenciones de IA]], [[ai-bias-fairness-education|sesgo y equidad]], [[top-10-findings-ai-education-instructors|hallazgos para docentes]], [[addressing-common-misconceptions-ai-education|concepciones erróneas comunes sobre la IA]] y [[research-gaps-aied|brechas en la investigación]].
+Véase [[evaluating-ai-interventions-methods|diseño de estudios]], [[ai-bias-fairness-education|sesgo y equidad]], [[top-10-findings-ai-education-instructors|implicaciones para la enseñanza]], [[addressing-common-misconceptions-ai-education|concepciones erróneas comunes]] y [[research-gaps-aied|brechas en la investigación]].

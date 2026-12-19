@@ -2,7 +2,7 @@
 connected_resources: [deeptutor, openmaic, learnharness, ai-tutor-pro-teaching-assistant-pro]
 title: Tutoría inteligente
 created: "2026-09-25T03:07:36-04:00"
-updated: "2026-12-17T11:55:55-05:00"
+updated: "2026-12-19T12:36:06-05:00"
 connected_faqs: [ai-agents-support-students-instructors, developing-ai-tutor, training-ai-tutors-to-guide-rather-than-answer, checking-whether-educational-ai-works, making-simulated-students-behave-like-learners, when-should-an-ai-tutor-help, ai-tutor-memory]
 type: concept
 pedagogy: [scaffolding]
@@ -12,6 +12,10 @@ discipline: [stem education]
 level: [higher ed, k 12]
 confidence: high
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: translation
+    date: "2026-12-19"
+    agent: hermes-agent
   - model: deepseek/deepseek-v4.1-flash-1214
     role: translation
     date: "2026-12-17"
@@ -64,10 +68,10 @@ ai_assist:
     role: translation
     date: "2026-12-12"
     agent: hermes-agent
-connected_concepts: [scaffolding, adaptive-learning, cognitive-diagnosis, llm, student-modeling, knowledge-tracing, feedback, ai-feedback-quality, socratic-method, personalized-learning, self-regulated-learning, generative-ai, ai-education, metacognition, pedagogical-safety, privacy, educational-policy-ai, guardrails, k-12, speech-and-voice-technologies]
+connected_concepts: [scaffolding, adaptive-learning, cognitive-diagnosis, llm, student-modeling, knowledge-tracing, feedback, ai-feedback-quality, socratic-method, personalized-learning, self-regulated-learning, generative-ai, ai-education, metacognition, pedagogical-safety, privacy, educational-policy-ai, guardrails, k-12, speech-and-voice-technologies, ocr-handwriting-recognition]
 connected_articles: [tararina-its-educational-achievement-systematic-review-2026, rai-calibrating-tutor-initiation-2026, rotter-access-timing-scaffolding-2026, west-spark-support-clarity-asynchronous-2026, owston-ai-tutor-pro-pedagogy-privacy-trust-2026, leite-its-k12-meta-analysis-2025, learnlm-eedi-expanded-rct-2026, cen-sonkar-muse-llm-tutors-multi-solution-2026, ai-proof-learning-cognitive-offloading-2026, tutor-case-bench-challenging-behaviors-2026, visual-access-proactive-ai-tutoring-handwritten-math-2026, rho-disengaged-conversational-behaviors-2026, kestin-ai-tutoring-outperforms-active-learning-rct-2025, ai-standardized-patient-scaffolding-medical-2026, ko-hughes-vsd-student-centered-its-2026, prompt-engineering-personalization-ai-teaching-assistant-2026, deceptive-overgeneralization-adaptive-learning-2026, turano-ai-tutoring-not-a-monolith-2026, real-time-ai-feedback-technical-skills-2026, mishra-control-vs-agency-history-2025, making-ai-tutoring-productive-mastery-math-2026, one-click-away-khanmigo-two-year-school-experiment-2026, yasir-llm-tutoring-agents-2026, instructor-designed-ai-tutors-foreign-language-sdt-2026, measuring-llm-tutors-teach-vs-solve, ai-tutoring-quality-k12-methodologies-2026, zhang-tutormoments-2026, graph-its-adaptive-algorithms-2026, adaptive-scaffolding-cognitive-engagement-its, stanford-evidence-base-ai-k12-2026, hazra-safetutors-pedagogical-safety-2026, kar-mathbuddy-affective-math-tutoring-2025, virtual-tutoring-computer-assisted-learning-takeup-2026, learnlm-improving-gemini-learning, teachlm-post-training-llms-education, pradeesh-outcome-knowledge-tracing-affinity-2026, reddig-maclellan-personalized-feedback-llm-2026, schuetze-knowledge-tracing-forgetting-2026, riedmann-reinforcement-learning-education-review-2026, yin-arthur-ai-teaching-assistant-engineering-econ-2026, ai-tutoring-micro-rct-gcse-science-2026, misconception-acquisition-dynamics-llms-2026, studentbench-ai-human-tutoring-gre-2026, guardrails-ai-teaching-assistants-programming-2026, liu-course-integrated-ai-tutoring-rct-2026, guided-ai-tutor-impasse-resolution-2026, lyu-data-driven-redesign-tutoring-2026, regulatutor-long-term-personalized-tutoring-2026, alam-goblins-math-platform-2026, llm-tutors-process-synthesis-2026, worden-foundationalassist-knowledge-tracing-dataset-2026, multi-sourced-ai-tutor-non-native-english-2026, wu-hybrid-human-ai-tutoring-architecture-2026, gnadlinger-educator-perspectives-its-design-2026, asher-llm-tutoring-scaffolded-error-correction-2026, muttineni-llm-tutor-cross-session-leakage-2026, li-ai-vs-human-tutor-mathematics-2026, robledo-ai-tutoring-foundational-literacy-2026, hooshyar-neuro-symbolic-ai-education-third-wave-2026, nguyen-deepe-f-vietnamese-agentic-llm-2026, watanabe-dialogue-format-learner-characteristics-2026, li-tutor-engagement-rl-2026, lyu-ai-learning-modes-gemini-2026]
 translation_of: concepts/intelligent-tutoring
-source_updated: "2026-12-17T11:19:28-05:00"
+source_updated: "2026-12-18T11:04:00-05:00"
 translation_note: "Esta es una traducción automática de la página en inglés y todavía no ha sido revisada por una persona hablante nativa."
 contributors: [editor]
 ---
@@ -185,7 +189,7 @@ Para los docentes que despliegan tutores de IA y los desarrolladores que los con
 
 **Las barreras de seguridad solo se sostienen si están fuera del modelo.** Un despliegue de física impuso su escalera de pistas con un clasificador barato que rechazaba los mensajes fuera de tema antes de que se ejecutara el modelo caro. Rechazaba de plano las preguntas sobre tareas o exámenes recogidos, pausaba el tutor durante el resto del día tras tres rechazos y bloqueaba la resolución de problemas en las fechas de examen calculadas a partir del calendario del curso y no de lo que dijera el estudiante ([[benslama-depthstem-misconception-anchored-physics-2026|Benslama, 2026]]). Su anclaje era la lista de clases, el catálogo de [[misconceptions|concepciones erróneas]] y la hoja de fórmulas impresa que el estudiantado podía llevar a los exámenes, de modo que lo que podía consultarse en el aula y lo que el tutor podía citar eran un mismo documento, y no se almacenaba ninguna transcripción en el servidor.
 - **Las referencias que solo dan un número derrotan la recuperación.** En un tutor RAG bilingüe para un curso de ciencia de datos de 400 estudiantes, las publicaciones que citaban "P2 Q10" se recuperaban mal hasta que una etapa de extracción las reescribió como preguntas autónomas, tras lo cual se resolvió el 97,46% de las referencias de programación ([[multi-sourced-ai-tutor-non-native-english-2026|Shen et al. (2026)]]).
-
+- **Deje que el estudiantado termine una línea.** Pruebe a escribir una fracción en una pizarra digital compartida. Haga una pausa después de dibujar la raya. Si el tutor pone objeciones al denominador que falta, dé al estudiantado una forma de señalar cuándo hay que comprobar el trabajo. Vuelva a probar el [[ocr-handwriting-recognition|reconocimiento de escritura]] cuando la fracción esté completa.
 - **Un canal visual desplaza la tutoría hacia la comprobación del trabajo y la proactividad hacia la reparación.** Con la cámara del teléfono sobre la página, la retroalimentación de corrección subió del 40% de los mensajes del tutor al 63-69% y la identificación de errores del 20-22% al 41%, mientras que un tutor proactivo que esperaba después del 96% de 5.047 análisis en papel fue valorado como comprensivo (5,53 de 7) y no como interruptor (2,45) ([[visual-access-proactive-ai-tutoring-handwritten-math-2026|Kotalwar et al. (2026)]]).
 
 **Separe el diagnóstico de la retroalimentación.** Los tutores LLM confirman de forma fiable los pasos correctos, pero rechazan en exceso el razonamiento válido aunque subóptimo y validan en exceso las soluciones incorrectas, y un diagnóstico exacto no produce de forma fiable retroalimentación accionable.([[yasir-llm-tutoring-agents-2026|Yasir et al., 2026]]) El acoplamiento también corta en la otra dirección: [[reddig-maclellan-personalized-feedback-llm-2026|Reddig et al. (2025)]] encontraron que GPT-4 seguía elaborando retroalimentación pertinente, general pero correcta, en ~74% de los casos incluso después de diagnosticar mal un error (reformulando el concepto o el formato de respuesta esperado), pero casi toda la retroalimentación factualmente incorrecta seguía a un diagnóstico equivocado, así que la identificación de errores sigue siendo el nudo de una tutoría accionable. Una arquitectura híbrida funciona mejor: deje que un clasificador fundamentado en conocimiento se encargue del diagnóstico de la solución mientras el LLM se centra en el andamiaje abierto y el diálogo.

@@ -4,7 +4,7 @@ connected_podcasts: [pedagogical-agents-textbook-that-watches]
 connected_videos: [ai-as-pedagogical-partner, agentic-ai-overview]
 title: IA agéntica
 created: "2026-09-28T18:19:10-04:00"
-updated: "2026-12-17T04:24:11-05:00"
+updated: "2026-12-19T12:36:06-05:00"
 connected_faqs: [ai-agents-support-students-instructors, asynchronous-online-courses-ai, making-simulated-students-behave-like-learners]
 type: concept
 foundations: [agency, agentic-ai, ai-literacy, cognitive-offloading]
@@ -17,10 +17,14 @@ confidence: high
 connected_concepts: [scaffolding, intelligent-tutoring, ai-literacy, prompt-engineering, curriculum-design, metacognition, adaptive-learning, educational-development, human-in-the-loop-ai, agency, cognitive-offloading, desirable-difficulties, sociocultural-learning, simulation, pedagogical-safety, ai-education, equity-in-ai-education, authentic-assessment, teacher-role, learning-design, teacher-ai-competency, academic-integrity, online-teaching-and-learning, educational-policy-ai]
 connected_articles: [adversarial-stress-testing-role-playing-agents, agentic-ai-education-scoping-review, agentic-ai-pedagogical-best-practice-2026, ai-agents-complete-lms-assessment-validity-2026, ai-agents-constructive-conflict-design-education-2026, ai-agents-joyful-assessment-third-space-2026, ai-standardized-patient-scaffolding-medical-2026, ai-tpack-teacher-multi-agent-workflow, ai-web-agents-lesson-design-2025, alghamdi-claude-code-agentic-grading-2026, baradziej-agentic-ai-higher-education-2026, beyond-agent-label-agentic-ai-governance-2026, bozkurt-ghost-students-agentic-ai-2026, code-gen, cyberagents-gamified-cybersecurity-learning-2026, educlaw-bench-pedagogical-llm-agents-2026, ethics-training-agents-group-ethics-discussion-2026, guided-llm-scaffolding-independent-learning, hdr-brachytherapy-agentic-ai-simulation-2026, ilieva-agentic-genai-higher-education-2026, jeon-isd-agent-bench-2026, jingru-fan-agentic-university-collaborative-agents-2026, kostopoulos-agentic-ai-education-2025, learnmate2-llm-adaptive-learning, nkrumah-ai-skill-extraction-engineering-2026, pinto-student-ownership-ai-agents-code-2026, pramod-agentic-ai-motivational-pathways-2026, raman-agentic-ai-delegation-diffusion-2026, spec-driven-development-ai-agents-sdpbl-2026, sudarshan-agentic-ai-ecosystems-higher-education-2026, tool-invariant-framework-agentic-ai, raman-agentic-ai-design-logic-evidence-theory-2026, niu-multi-agent-questioning-patterns-2026, gupta-crosscultural-agentic-ai-perceptions-2026, ding-song-ai-agents-immersive-learning-review-2026, glandorf-discoagent-context-operationalization-2026, marshall-automated-skills-orchestration-agentic-ai-2026]
 translation_of: concepts/agentic-ai
-source_updated: "2026-12-16T03:20:22-05:00"
+source_updated: "2026-12-19T10:25:39-05:00"
 translation_note: "Esta es una traducción automática de la página en inglés y todavía no ha sido revisada por una persona hablante nativa."
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: translation
+    date: "2026-12-19"
+    agent: hermes-agent
   - model: deepseek/deepseek-v4.1-flash-1214
     role: translation
     date: "2026-12-17"
@@ -116,6 +120,7 @@ La [[research-methods-aied|investigación]] abarca el diseño y la evaluación:
 - **Pruebas de robustez adversarial:** [[adversarial-stress-testing-role-playing-agents|las pruebas de estrés multiagente]] coordinan agentes interrogador, objetivo y juez para revelar modos de fallo invisibles a las pruebas de una sola estrategia, y reducen las puntuaciones de robustez en 0,17–0,20 puntos, algo crítico para la consistencia de la persona y el [[pedagogical-safety|despliegue seguro]] con quien aprende.
 - **Aplicaciones de dominio:** los sistemas agénticos aparecen en diversos dominios, como los [[learnmate2-llm-adaptive-learning|agentes de aprendizaje adaptativo]], los [[educlaw-bench-pedagogical-llm-agents-2026|agentes pedagógicos con LLM]], el [[guided-llm-scaffolding-independent-learning|andamiaje guiado con LLM]], los [[cyberagents-gamified-cybersecurity-learning-2026|agentes de aprendizaje gamificado en ciberseguridad]] y los [[hdr-brachytherapy-agentic-ai-simulation-2026|agentes de simulación clínica]].
 - **La calificación agéntica es una cuestión de fiabilidad antes que de carga de trabajo.** Un despliegue agéntico de Claude Code recibió tres archivos de [[rubrics|rúbrica]] y 60 exámenes parciales manuscritos y escaneados de un curso de gráficos por computadora. Sus calificaciones coincidieron con las del instructor en r = 0,97, con un error absoluto medio de 0,85 puntos sobre 20, un sesgo medio positivo de la IA de 0,68 y un ICC de test-retest de 0,96 entre dos sesiones separadas por una semana. El agregado oculta dónde falla: el kappa ponderado fue de 0,98 en opción múltiple y de 0,65 en los ítems evaluativos, con los diagramas dibujados a mano como el caso más débil ([[alghamdi-claude-code-agentic-grading-2026|AlGhamdi, 2026]]). Un curso, un instructor y un conjunto de rúbricas localizan la varianza; no establecen que la calificación agéntica se generalice.
+- **Separe el razonamiento probabilístico de la ejecución determinista.** Marshall, Cardon y Fowler (2026) proponen una arquitectura de tres capas para enseñar sistemas agénticos: una capa directiva de procedimientos escritos, una capa de orquestación donde el modelo decide y una capa de ejecución de código determinista para el cálculo y las llamadas a API. Sostienen que los errores se acumulan cuando cada paso es probabilístico, y que el currículo de sistemas de información debería enseñar al estudiantado a diseñar este tipo de sistemas en lugar de solo usar herramientas de IA ([[marshall-automated-skills-orchestration-agentic-ai-2026|Marshall et al., 2026]]).
 
 La arquitectura agéntica compra cobertura a un coste medible en precisión. Sobre el [[nkrumah-ai-skill-extraction-engineering-2026|benchmark de Nkrumah et al. (2026)]] con 926 muestras de ofertas de empleo y 1.696 competencias de referencia, un agente ReAct con una herramienta de consulta a ESCO lideró la recuperación ampliada con un 89,7%, frente al 83,7% de la mejor configuración generativa y el 49,1% del mejor modelo de embeddings. Su precisión fue del 22,7%, lo que dejó el F1 en 36,3%, por debajo de un Gemini 2.5 Flash ancorado en herramientas con un 51,6%, y tardó unos 16 segundos por muestra. La recuperación es la métrica correcta cuando una persona asesora poda la lista; la salida sin mediación necesita la alternativa ancorada.
 

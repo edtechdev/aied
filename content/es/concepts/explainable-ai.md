@@ -1,7 +1,7 @@
 ---
 title: "IA explicable"
 created: "2026-09-28T19:10:33-04:00"
-updated: "2026-12-17T11:55:55-05:00"
+updated: "2026-12-19T12:36:06-05:00"
 type: concept
 foundations: [ai-literacy]
 pedagogy: [metacognition]
@@ -11,8 +11,12 @@ ethics: [bias-mitigation, trust-calibration, pedagogical-safety]
 audience: [learners, researchers, instructional designers, instructors]
 confidence: high
 connected_concepts: [trust-calibration, trust, ai-literacy, learning-analytics, automated-assessment, student-modeling, intelligent-tutoring, knowledge-tracing, bias-mitigation, human-in-the-loop-ai, pedagogical-safety, metacognition, self-regulated-learning, cognitive-offloading, privacy, regulation, recommender-systems-and-learning-paths]
-connected_articles: [kares-xai-evaluation-alignment-2027, lund-socially-accountable-data-science-xai-2026, ko-hughes-vsd-student-centered-its-2026, xai-teachers-trust-edtech-recommendations-2026, student-perspectives-ai-writing-grading-2026, huang-interpretable-knowledge-tracing-2026, explainable-probabilistic-kt, neural-symbolic-knowledge-tracing, distilling-self-explaining-lm-learning-analytics-2026, villegas-ch-federated-explainable-learning-analytics-2026, sc2r-counterfactual-recourse-educational-2026, fair-explainable-edu-recommendations, multimodal-affective-its-presentation, li-explainable-trustworthy-llm-teacher-assessment-2025, humble-prompt-injection-ai-grading-red-team-2026, bloom-classifier-ai-assisted-questions-2026, decision-making-agent-student-decision-acceptance-2026, tuo-armada-multi-agent-debate-overreliance-2026, hooshyar-responsible-trustworthy-educational-data-mining-2026, liu-teachers-detect-ai-factual-errors-2026, boujmiraz-student-performance-prediction-review-2026, karran-multi-stakeholder-responsible-ai-2025]
+connected_articles: [kares-xai-evaluation-alignment-2027, lund-socially-accountable-data-science-xai-2026, ko-hughes-vsd-student-centered-its-2026, xai-teachers-trust-edtech-recommendations-2026, student-perspectives-ai-writing-grading-2026, huang-interpretable-knowledge-tracing-2026, explainable-probabilistic-kt, neural-symbolic-knowledge-tracing, distilling-self-explaining-lm-learning-analytics-2026, villegas-ch-federated-explainable-learning-analytics-2026, sc2r-counterfactual-recourse-educational-2026, fair-explainable-edu-recommendations, multimodal-affective-its-presentation, li-explainable-trustworthy-llm-teacher-assessment-2025, humble-prompt-injection-ai-grading-red-team-2026, bloom-classifier-ai-assisted-questions-2026, decision-making-agent-student-decision-acceptance-2026, tuo-armada-multi-agent-debate-overreliance-2026, hooshyar-responsible-trustworthy-educational-data-mining-2026, liu-teachers-detect-ai-factual-errors-2026, boujmiraz-student-performance-prediction-review-2026, karran-multi-stakeholder-responsible-ai-2025, cai-eduagent-visual-feedback-python-2026]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: translation
+    date: "2026-12-19"
+    agent: hermes-agent
   - model: deepseek/deepseek-v4.1-flash-1214
     role: translation
     date: "2026-12-17"
@@ -42,7 +46,7 @@ ai_assist:
     date: "2026-12-12"
     agent: hermes-agent
 translation_of: concepts/explainable-ai
-source_updated: "2026-12-17T08:05:15-05:00"
+source_updated: "2026-12-18T09:44:42-05:00"
 translation_note: "Esta es una traducción automática de la página en inglés y todavía no ha sido revisada por una persona hablante nativa."
 contributors: [editor]
 ---
@@ -75,6 +79,9 @@ La distinción importa porque sirven a partes interesadas distintas y con propó
 ## Quién necesita explicaciones: diseño con múltiples partes interesadas
 
 - **Estudiantes:** necesitan explicaciones que apoyen su propio aprendizaje y su autorregulación: por qué se dio una pista, por qué su respuesta se marcó como incorrecta, por qué se recomienda este recurso (apoyando el [[self-regulated-learning|aprendizaje autorregulado]]). La [[student-perspectives-ai-writing-grading-2026|evidencia sobre la perspectiva del estudiantado]] muestra que los estudiantes trazan una línea nítida entre aceptar la *retroalimentación* de la IA (útil para revisar) y ceder la *autoridad de calificación* (reservada al docente humano), una postura calibrada y ajustada a la función que se activa con la transparencia sobre la participación de la IA. El [[ko-hughes-vsd-student-centered-its-2026|trabajo de diseño sensible a los valores con estudiantes de colegios comunitarios]] afina el punto: los estudiantes preferían explicaciones *colaborativas y humanizadas* (por ejemplo, "la IA puede estar insegura aquí, así que vamos a comprobarlo juntos") a la confianza bruta del modelo o a la transparencia técnica, porque la transparencia por sí sola tiene poco valor si no apoya directamente su aprendizaje. El estudio sacó a la superficie una tensión entre transparencia e interpretabilidad que empuja el diseño de explicaciones hacia una semántica dirigida al estudiante y no hacia la salida de importancia de características.
+
+EduAgent ofrece un ejemplo elaborado de explicación orientada al estudiantado integrada en la tutoría y no añadida después. En su tutor de Python, Cai et al. (2026) muestran al estudiantado una ruta de grafo de conocimiento de 83 conceptos y una lista jerarquizada y trazable de fuentes recuperadas junto a cada respuesta, de modo que la evidencia detrás de una pista se puede inspeccionar en la misma interfaz ([[cai-eduagent-visual-feedback-python-2026|Cai et al., 2026]]). El piloto con seis personas valoró positivamente la interfaz, pero no probó si el estudiantado usaba bien la evidencia ni si aprendía más; una procedencia visible es una hipótesis de diseño sobre la calidad de la explicación, no evidencia de que calibre la confianza.
+
 - **Docentes:** necesitan explicaciones que informen la intervención: qué estudiantes están en riesgo y *por qué*, con qué evidencia. [[xai-teachers-trust-edtech-recommendations-2026|Los estudios sobre explicabilidad con docentes]] muestran que las explicaciones [[discipline-specific-aied|específicas del dominio]], en lenguaje [[curriculum-design|curricular]], construyen aceptación y [[trust|confianza]] calibrada con más eficacia que las genéricas de importancia de características; aun así, los docentes quieren experiencia real de aula antes de confiar del todo, y la explicación por sí sola no confiere [[trust-calibration|calibración]].
 
 - **La explicabilidad funciona a través del beneficio percibido, y solo en algunos escenarios.** En la encuesta de viñetas de cuatro escenarios de Karran et al. (2025), la explicabilidad no predijo directamente la intención de uso en los modelos de mediación ([[karran-multi-stakeholder-responsible-ai-2025|Karran et al., 2025]]). Elevó la utilidad global percibida y la utilidad para el profesorado en la calificación y para el estudiantado en el apoyo emocional, y no tuvo efecto en el escenario del tutor, de modo que la audiencia y la aplicación de la explicación importan más que su disponibilidad.

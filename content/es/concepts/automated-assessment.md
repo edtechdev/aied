@@ -1,7 +1,7 @@
 ---
 title: Evaluación automatizada
 created: "2026-09-28T18:17:50-04:00"
-updated: "2026-12-17T04:24:11-05:00"
+updated: "2026-12-19T12:36:06-05:00"
 type: concept
 connected_faqs: [ai-save-instructor-time, ai-feedback-at-scale]
 connected_podcasts: [compressed-to-the-middle]
@@ -13,6 +13,10 @@ ethics: [bias-mitigation]
 audience: [instructors]
 confidence: high
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: translation
+    date: "2026-12-19"
+    agent: hermes-agent
   - model: deepseek/deepseek-v4.1-flash-1214
     role: translation
     date: "2026-12-17"
@@ -37,11 +41,11 @@ ai_assist:
     role: revision
     date: "2026-12-05"
     agent: hermes-agent
-connected_concepts: [explainable-ai, remote-proctoring, assessment-validity, formative-assessment, automated-essay-scoring, bias-mitigation, equity-in-ai-education, teacher-role, llm, higher-ed, ai-ed-evaluation, feedback, ai-feedback-quality, psychometrically-aware-ai, trust-calibration, trust, educational-measurement, item-response-theory, human-in-the-loop-ai, adaptive-learning, personalized-learning, summative-assessment]
+connected_concepts: [explainable-ai, remote-proctoring, assessment-validity, formative-assessment, automated-essay-scoring, bias-mitigation, equity-in-ai-education, teacher-role, llm, higher-ed, ai-ed-evaluation, feedback, ai-feedback-quality, psychometrically-aware-ai, trust-calibration, trust, educational-measurement, item-response-theory, human-in-the-loop-ai, adaptive-learning, personalized-learning, summative-assessment, ocr-handwriting-recognition]
 connected_articles: [stewart-tag-question-categorization-competency-2026, zhao-ai-supported-grading-rubric-refinement-2026, roy-premise-rubrics-llm-judges-2026, llm-structured-assessment-diagnostic-quality-2026, opraise-automated-marking-ai-assessment-2026, human-in-the-loop-ai-scoring-national-assessment-2026, llm-comparative-judgment-writing-screening-2026, usher-faraon-who-grades-best-2026, assessing-quality-ai-generated-exams-field-2025, automated-formative-assessments-a-level-sciences, cong-confidence-asag-2026, ai-scoring-language-bias-physics, llm-difficulty-calibration-programming-exams-2026, choi-anchor-aes-prompting-2025, cotal-formative-assessment-scoring-2026, automated-grading-linux-bash-examinations-large-language-models, confidence-aware-student-drawing-assessment, diagramir-educational-math-diagram-evaluation, shap-llm-rationales-teaching-quality-assessment, eeg-familiarity-automated-assessment-2026, harmogen-ai-assessment-rubric-generation, ai-assisted-instructor-supervised-grading-feedback, ai-grading-handwritten-physics-2026, auto-marking-short-answer-science-2026, pecuchova-automated-grading-open-ended-genai-2026, cvengros-grading-handwritten-chemistry-ai-2026, falahat-chatgpt-grading-pharmacy-exams-2026, olvet-genai-scoring-open-ended-medical-2026, jukiewicz-chatgpt-teacher-assessment-feedback-2026, student-perspectives-ai-writing-grading-2026, tripartite-feedback-framework-ai-assessment-2026, humble-prompt-injection-ai-grading-red-team-2026, li-explainable-trustworthy-llm-teacher-assessment-2025, gpt4-handwritten-math-exam-grading-2026, llm-grade-bands-calibration-bias-2026, sophie-clinical-communication-ai-assessment-2026, automated-constructive-assessment-hdr-llm-2026, llm-feedback-focus-adaptivity-student-writing-2026, llm-graders-computer-science-exams-2026, llm-automated-coding-teacher-pck-2026, ai-marking-accuracy-gcse-physics-2026, llm-grading-assistants-public-health-2026, machine-human-marking-agreement-institutions-2026, wargaming-adjudication-ai-judged-grading-2026, porcaro-ai-grading-benchmark-2026, dino-ai-teacher-performance-learner-behavior-review-2026, baumartz-rubric-aes-llm-ensembles-2026, zammel-mllm-kinematics-graph-grading-2026, deepshikha-ai-grading-rubric-prompt-engineering-2026, mo-ai-standardized-patient-agreement-anesthesiology-2026, karumbaiah-feature-engineered-language-models-science-explanations-2026]
 contributors: [editor]
 translation_of: concepts/automated-assessment
-source_updated: "2026-12-16T03:20:22-05:00"
+source_updated: "2026-12-18T11:04:00-05:00"
 translation_note: "Traducción automática de la página en inglés, todavía sin revisar por una persona hablante nativa."
 ---
 
@@ -100,7 +104,7 @@ El propio modo de razonamiento de un modelo es una segunda palanca de configurac
 - **La concordancia por dimensión muestra dónde un evaluador no puede detectar cambios:** [[sophie-clinical-communication-ai-assessment-2026|SOPHIE 2.0 (Hasan et al., 2026)]] validaron un juez LLM frente al consenso de todas las fuentes humanas de calificación —pacientes estandarizados y evaluadores externos— en una rúbrica de comunicación clínica de tres dimensiones, alcanzando una Pearson de 0,759 y una ICC(A,1) de 0,746 solo a partir de las transcripciones, dentro de la dispersión de los evaluadores humanos individuales y no fuera de ella. Su dimensión más débil fue «Ser explícito» (correlaciones de 0,414–0,598 entre los jueces candidatos), y también fue la única dimensión cuyas puntuaciones no se movieron de forma medible entre los dos encuentros (Δ = 0,014, p = 0,1204), de modo que la concordancia por dimensión puede indicar de antemano en qué dimensiones un evaluador automatizado es incapaz de mostrar mejoras.
 - **La puntuación solo con transcripción también puede fallar.** Frente a la concordancia de transcripción informada más arriba, [[mo-ai-standardized-patient-agreement-anesthesiology-2026|Mo et al. (2026)]] encontraron lo contrario: un LLM puntuó las visitas preoperatorias de 28 residentes de anestesiología solo a partir de transcripciones y coincidió con las personas expertas en una correlación intraclase de 0,36 para PGY-1 y de −0,46 para PGY-3, con amplios límites de concordancia.
 
-- **Los errores de extracción y los de calificación necesitan contabilidad separada.** Tres modelos multimodales calificaron directamente 48 guiones de programación manuscritos y concordaron bien con la docente. Una canalización de dos etapas que primero extraía la escritura como texto concordó solo moderadamente: el 13 por ciento de las respuestas quedaron vacías o asignadas a la subpregunta equivocada tras la extracción, y excluir esos fallos elevó su concordancia absoluta de 0,56 a 0,92 ([[chowdhury-rubric-grading-handwritten-programming-2026|Chowdhury et al., 2026]]). La lección práctica es que una única cifra de exactitud de calificación oculta qué etapa falló, y que el desacuerdo entre canalizaciones independientes puede derivar los guiones afectados a una persona.
+- **Los errores de extracción y los de calificación necesitan contabilidad separada.** Tres modelos multimodales calificaron directamente 48 guiones de programación manuscritos y concordaron bien con la docente. Un sistema de dos etapas que primero usaba [[ocr-handwriting-recognition|reconocimiento de escritura]] concordó solo moderadamente. En ese sistema, el 13 por ciento de las respuestas quedaron vacías o asignadas a la subpregunta equivocada tras la extracción, y excluir esos fallos elevó su concordancia absoluta de 0,56 a 0,92 ([[chowdhury-rubric-grading-handwritten-programming-2026|Chowdhury et al., 2026]]). Antes de poner un cero a una respuesta en blanco, compruebe el original. Si la respuesta está ahí, averigüe si otro estudiantado perdió puntos en la misma pregunta.
 
 ### Evaluación consciente de la confianza
 

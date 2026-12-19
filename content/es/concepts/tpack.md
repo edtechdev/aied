@@ -1,7 +1,7 @@
 ---
 title: Conocimiento Tecnológico, Pedagógico y de Contenido (TPACK)
 created: "2026-09-28T20:10:26-04:00"
-updated: "2026-12-17T04:24:11-05:00"
+updated: "2026-12-19T12:36:06-05:00"
 type: concept
 foundations: [ai-literacy, curriculum-design, educational-development, learning-design, teacher-role, teacher-ai-competency]
 technology: [generative-ai]
@@ -10,8 +10,12 @@ audience: [faculty developers, instructors]
 confidence: high
 pedagogy: [tpack]
 connected_concepts: [teacher-ai-competency, educational-development, teacher-role, generative-ai, learning-design, ai-literacy, scaffolding, metacognition, higher-ed, k-12, meta-analysis-systematic-review, teacher-education]
-connected_articles: [riandi-chatbot-tpack-ecopedagogy-green-energy-2026, ai-literacy-tpack-preservice-2026, wu-li-evaluation-indicator-ai-certificate-programs-2026, pedagogy-first-technology-second-teacher-knowledge-2026, tpack-genai-inservice-teachers-mediation-2026, reclaiming-epistemic-agency-co-agency-2026, crompton-faculty-technology-integration-standards-2026, edurev-100741-tpack-genai-review, ai-tpack-teacher-multi-agent-workflow, ai-tpack-preservice-math-teachers, choi-teacher-ai-interaction-lesson-design-2026, genai-pd-ai-pck-learning-gain-2026, teacher-ai-teaming-five-levels, teacher-ai-adoption-confidence, teacher-education-ai-literacy-sdt-2026, genai-literacy-training-teacher-education-dbr-2026, rail-ed-genai-literacy-teacher-education, sec-ai-literacy-narrative-review-2026, genai-runaway-object-math-higher-ed, ai-changing-teaching-workflows, sutedjo-faculty-genai-tpack-21-2026, ethically-mediated-ai-tpack-china-2026, ai-training-science-teacher-tpack-distance-2026, ai-literacy-ai-integrated-inquiry-science-teaching-2026, chen-osman-preservice-physics-tpack-ctd-pbl-2026, intelligent-tpack-pd-intervention-hongkong-2025, human-ai-collaboration-design-education-rubric-2026, capability-decision-model-teacher-readiness-2026, digital-competence-ai-responsive-pedagogy-2026, khalil-tpack-preservice-genai-attitudes-2026, shenoy-genai-teacher-professional-development-framework-2026, wang-faculty-aitpack-support-2026, cho-beyond-content-delivery-lesson-planning-2026, ma-teacher-ai-anxiety-tpack-2026]
+connected_articles: [riandi-chatbot-tpack-ecopedagogy-green-energy-2026, ai-literacy-tpack-preservice-2026, wu-li-evaluation-indicator-ai-certificate-programs-2026, pedagogy-first-technology-second-teacher-knowledge-2026, tpack-genai-inservice-teachers-mediation-2026, reclaiming-epistemic-agency-co-agency-2026, crompton-faculty-technology-integration-standards-2026, edurev-100741-tpack-genai-review, ai-tpack-teacher-multi-agent-workflow, ai-tpack-preservice-math-teachers, choi-teacher-ai-interaction-lesson-design-2026, genai-pd-ai-pck-learning-gain-2026, teacher-ai-teaming-five-levels, teacher-ai-adoption-confidence, teacher-education-ai-literacy-sdt-2026, genai-literacy-training-teacher-education-dbr-2026, rail-ed-genai-literacy-teacher-education, sec-ai-literacy-narrative-review-2026, genai-runaway-object-math-higher-ed, ai-changing-teaching-workflows, sutedjo-faculty-genai-tpack-21-2026, ethically-mediated-ai-tpack-china-2026, ai-training-science-teacher-tpack-distance-2026, ai-literacy-ai-integrated-inquiry-science-teaching-2026, chen-osman-preservice-physics-tpack-ctd-pbl-2026, intelligent-tpack-pd-intervention-hongkong-2025, human-ai-collaboration-design-education-rubric-2026, capability-decision-model-teacher-readiness-2026, digital-competence-ai-responsive-pedagogy-2026, khalil-tpack-preservice-genai-attitudes-2026, shenoy-genai-teacher-professional-development-framework-2026, wang-faculty-aitpack-support-2026, cho-beyond-content-delivery-lesson-planning-2026, ma-teacher-ai-anxiety-tpack-2026, sims-ai-lesson-planning-coach-2026]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: translation
+    date: "2026-12-19"
+    agent: hermes-agent
   - model: deepseek/deepseek-v4.1-flash-1214
     role: translation
     date: "2026-12-17"
@@ -37,7 +41,7 @@ ai_assist:
     date: "2026-12-05"
     agent: hermes-agent
 translation_of: concepts/tpack
-source_updated: "2026-12-16T12:10:37-05:00"
+source_updated: "2026-12-18T10:30:00-05:00"
 translation_note: "Esta es una traducción automática de la página en inglés y todavía no ha sido revisada por una persona hablante nativa."
 contributors: [editor]
 ---
@@ -97,6 +101,8 @@ La era de la IA ha empujado el marco hacia una lectura de la tecnología con int
 
 Una advertencia de [[educational-measurement|medición]] complementaria procede del Modelo de Capacidad–Decisión del mismo autor: cuando el TPACK es autoinformado y el [[theory-of-planned-behavior|control conductual percibido]] se mide como [[self-efficacy|autoeficacia]], ambos pueden no ser empíricamente distinguibles, por lo que un estudio no puede saber si lo que predice la intención es la capacidad o la confianza general ([[capability-decision-model-teacher-readiness-2026|Mnguni (2026)]]).
 - **El TPACK integrado avanza más cuando la IA se integra con andamiaje dentro de tareas auténticas de resolución de problemas.** [[chen-osman-preservice-physics-tpack-ctd-pbl-2026|Chen y Osman (2026)]] compararon un módulo CTD-PBL de ocho semanas apoyado por IA con la enseñanza convencional en **130 futuros docentes de [[physics-education|física]] de tercer año** mediante un diseño cuasiexperimental con clases intactas (65 por condición), con grupos que usaban DeepSeek a través de plantillas de prompts específicas de la tarea y con la exigencia de que toda salida de la IA pasara una verificación humana antes de entrar en un artefacto instruccional. El grupo del módulo declaró un TPACK posterior más alto (M = 4,04 frente a 3,40; p < 0,001; d = 1,02) y una mayor [[problem-solving|resolución colaborativa de problemas]] percibida (M = 3,62 frente a 3,05; d = 0,88), con interacciones significativas grupo × tiempo en ambos resultados. Dónde se produjeron las ganancias es el detalle relevante para el TPACK: los mayores efectos dimensionales estuvieron en los dominios integrados —TPCK (d = 1,21), PCK (d = 1,06) y TPK (d = 0,95)—, y las ganancias de [[collaborative-learning|colaboración]] fueron más claras en la construcción compartida de conocimiento y la regulación social, es decir, en las intersecciones y no en los dominios base. Los autores presentan esto como un cambio diferencial asociado a una condición instruccional integrada y no como un efecto de la IA: la IA nunca se aisló de la cadena de tareas PBL, de la colaboración estructurada, del andamiaje del profesorado, de la [[peer-assessment|retroalimentación entre pares]] ni de la revisión reflexiva, y ambos resultados eran percepciones de competencia [[self-report-measures|basadas en cuestionarios]] y no desempeño demostrado en el aula.
+
+- **La retroalimentación sobre los planes puede mover específicamente los dominios tecnológicos.** En una comparación cuasiexperimental, 27 docentes en formación que contaban con un orientador de planificación de lecciones con IA informado por la teoría superaron a 35 pares en autoeficacia TPACK (d ajustada = 0,69) y en confianza (d = 0,86). Las ganancias se situaron en TK, TPK, TCK y TPCK, mientras que PK, CK y PCK no difirieron ([[sims-ai-lesson-planning-coach-2026|Sims, Vernholz y Treagust, 2026]]).
 
 - **Una intervención puede mover primero el dominio base.** Un programa de desarrollo profesional de seis meses construido directamente sobre el marco Intelligent-TPACK elevó sobre todo el conocimiento técnico de la IA (AITK: 3,92 a 4,43; t(63) = 3,856; p < 0,001; d = 0,48), después el conocimiento tecnológico-pedagógico (AITPK: d = 0,33) y menos el AITPACK integrado (d = 0,26), mientras que la conciencia ética quedó comparativamente estancada ([[intelligent-tpack-pd-intervention-hongkong-2025|Tan, Cheng y Ling, 2025]]). El orden es la imagen especular de las ganancias en los dominios integrados de Chen y Osman, y ambas son [[self-report-measures|autoinformadas]].
 

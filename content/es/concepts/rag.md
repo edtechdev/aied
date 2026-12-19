@@ -1,7 +1,7 @@
 ---
 title: RAG (Generación Aumentada por Recuperación)
 created: "2026-09-28T18:15:22-04:00"
-updated: "2026-12-17T04:24:11-05:00"
+updated: "2026-12-19T12:36:06-05:00"
 type: concept
 connected_faqs: [making-ai-better-at-supporting-learning]
 technology: [generative-ai, intelligent-tutoring, knowledge-graph, llm, llm-training-and-fine-tuning, edtech-platform]
@@ -9,6 +9,10 @@ ethics: [hallucination-risk, pedagogical-safety]
 confidence: high
 connected_resources: [gemini-notebook]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: translation
+    date: "2026-12-19"
+    agent: hermes-agent
   - model: deepseek/deepseek-v4.1-flash-1214
     role: translation
     date: "2026-12-17"
@@ -38,9 +42,9 @@ ai_assist:
     date: "2026-12-05"
     agent: hermes-agent
 connected_concepts: [llm, generative-ai, hallucination-risk, knowledge-graph, edtech-platform, intelligent-tutoring, llm-training-and-fine-tuning, pedagogical-safety, k-12, higher-ed, ai-technologies]
-connected_articles: [beznosko-local-ai-rag-physics-oer-2026, hughes-rag-ai-feedback-implementation-2026, roy-aila-lesson-planning-teacher-choices-2026, eduguard-safe-rag-llm-tutor, eduzone-llm-safety-k12, retrieval-augmented-tutoring-algorithm-kite, structrag-diagram-reasoning-ai-tutoring, book-level-synthetic-textbook-organization, veriforge-narrative-drafting-scaffolding-2026, pchl-he-framework-genai-content-creation-2026, algorag-rag-theoretical-cs-education-2026, course-specific-rag-help-seeking-higher-ed-2026, wiki-llm-indexing-ml-classes-2026, on-premises-rag-tutoring-business-education-2026, gupta-ai-virtual-assistant-adoption-engineering-2026, ai-multifactorial-virology-lab-teaching-2026, henriksen-rucai-local-first-teaching-assistant-2026, yan-domain-grounded-heritage-chatbot-2026, wright-llm-compiled-wiki-vs-rag-2026]
+connected_articles: [beznosko-local-ai-rag-physics-oer-2026, hughes-rag-ai-feedback-implementation-2026, roy-aila-lesson-planning-teacher-choices-2026, eduguard-safe-rag-llm-tutor, eduzone-llm-safety-k12, retrieval-augmented-tutoring-algorithm-kite, structrag-diagram-reasoning-ai-tutoring, book-level-synthetic-textbook-organization, veriforge-narrative-drafting-scaffolding-2026, pchl-he-framework-genai-content-creation-2026, algorag-rag-theoretical-cs-education-2026, course-specific-rag-help-seeking-higher-ed-2026, wiki-llm-indexing-ml-classes-2026, on-premises-rag-tutoring-business-education-2026, gupta-ai-virtual-assistant-adoption-engineering-2026, ai-multifactorial-virology-lab-teaching-2026, henriksen-rucai-local-first-teaching-assistant-2026, yan-domain-grounded-heritage-chatbot-2026, wright-llm-compiled-wiki-vs-rag-2026, tavakoli-tibot-custom-gpt-competency-2026]
 translation_of: concepts/rag
-source_updated: "2026-12-16T17:44:59-05:00"
+source_updated: "2026-12-18T06:13:14-05:00"
 translation_note: "Esta es una traducción automática de la página en inglés y todavía no ha sido revisada por una persona hablante nativa."
 contributors: [editor]
 ---
@@ -77,6 +81,7 @@ Una variante local del patrón está documentada para la [[physics-education|ens
 - **La recuperación fundamentada en el currículo no se distinguió en tiempo.** Aila recupera de los planes de estudio con garantía de calidad de Oak National Academy, y el profesorado de su ensayo dedicó 0,76 del tiempo de preparación de clases del grupo de comparación ([[roy-aila-lesson-planning-teacher-choices-2026|Roy et al., 2026]]). El informe lo lee como similar al 0,69 del ensayo general con [[generative-ai|ChatGPT]], así que fundamentar en contenido curricular verificado no fue lo que los separó.
 - **Indexación de libros de texto y materiales:** [[book-level-synthetic-textbook-organization|La organización sintética de libros de texto]] indexa contenido educativo para su recuperación. [[structrag-diagram-reasoning-ai-tutoring|StructRAG]] extiende la recuperación a diagramas estructurados.
 - **Integración en el pipeline de entrenamiento:** [[llm-training-and-fine-tuning|El entrenamiento pedagógico de LLM]] usa RAG para fundamentar el entrenamiento de tutores en las mejores prácticas educativas.
+- **Los documentos reescritos con fines instruccionales son la superficie de diseño.** En un programa de licenciatura docente basado en competencias, [[tavakoli-tibot-custom-gpt-competency-2026|Tavakoli y Fiock Brown (2026)]] subieron a un Custom GPT un documento de referencia para el estudiantado por competencia, después de reescribir rúbricas densas como prompts explicativos y recordatorios de «no completes esto por el estudiante». Describen la configuración como una configuración aumentada por recuperación y fundamentada en documentos, no como entrenamiento; el estudiantado seguía necesitando orientación sobre cómo preguntar, y las instrucciones del prompt no podían garantizar el rol socrático pretendido.
 - **[[student-support-and-success|Apoyo académico]] específico de cada curso:** [[course-specific-rag-help-seeking-higher-ed-2026|Beacon]] recupera de los materiales didácticos aprobados de un único módulo de programación para atender a estudiantes que dudan en acudir a un docente, y el 89% de los 15 estudiantes evaluadores calificó sus respuestas como muy alineadas con los materiales del curso. El punto de diseño es que la fundamentación es una respuesta institucional al desajuste entre los [[llm|LLM]] de propósito general y las expectativas a nivel de módulo.
 - **El trabajo de despliegue es la curación del índice y la fijación del alcance.** Gupta y sus colegas (2026) configuraron un asistente de curso subiendo materiales con metadatos claros y fijando un prompt de persona cuyo alcance mantenía las respuestas dentro de la base de conocimiento del curso, y la inexactitud fue la principal preocupación para el 54% de los 294 usuarios que respondieron a las preguntas abiertas ([[gupta-ai-virtual-assistant-adoption-engineering-2026|Gupta et al. (2026)]]).
 - **Estructura en el momento de la ingesta frente a recuperación en el momento de la consulta:** [[wiki-llm-indexing-ml-classes-2026|Wright (2026)]] compiló los mismos materiales del curso de [[machine-learning|aprendizaje automático]] DS3001 en siete páginas wiki de conceptos interconectadas con citas de fuentes, y lo contrastó con una línea base de RAG vectorial ajustada, basada en recuperación por fragmentos con embeddings. Sobre 59 preguntas escritas por personas, el wiki compilado respondió mejor que el índice ajustado, 9,95 frente a 9,05 de 10, con un intervalo de confianza bootstrap de la diferencia que excluye el cero. También estuvo más a menudo fundamentado en el material que quien respondía realmente veía (98% frente a 81%), con ambas brechas casi triplicándose en las preguntas que necesitaban material de más de una página (puntuaciones entre páginas de 9,93 frente a 8,14, donde la tasa de fundamentación de RAG cayó del 87% al 64%). La brecha de fundamentación no fue un fallo de recuperación: solo 2 de las 11 respuestas no fundamentadas del RAG vectorial fueron fallos de recuperación, mientras que las otras 9 tenían los extractos relevantes en contexto y aun así añadieron detalle no respaldado —evidencia de que la estructura en la ingesta restringe la elaboración, no solo el acceso.

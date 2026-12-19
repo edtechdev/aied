@@ -1,21 +1,27 @@
 ---
 title: "¿Cómo puede la IA ayudar o dificultar una enseñanza y un aprendizaje inclusivos y equitativos?"
 created: "2026-12-17T11:55:55-05:00"
-updated: "2026-12-17T11:55:55-05:00"
+updated: "2026-12-19T12:36:06-05:00"
 type: faq
 weight: 85
-connected_faqs: [ai-disabled-neurodivergent-learners, ai-multilingual-learners, ai-bias-fairness-education, ai-help-hurt-collaborative-learning, adopting-ai-options-and-issues, checking-whether-educational-ai-works]
+connected_faqs: [ai-disabled-neurodivergent-learners, ai-multilingual-learners, ai-bias-fairness-education, ai-help-hurt-collaborative-learning, adopting-ai-options-and-issues, checking-whether-educational-ai-works, ai-monitoring-student-data, should-we-use-ai-detectors]
 connected_concepts: [inclusive-learning, equity-in-ai-education, learning-environments-as-systems, universal-design-for-learning, accessibility, differential-effects-across-learner-groups]
+connected_podcasts: [the-illusion-of-universal-access]
+connected_videos: [ai-in-education-equity]
 foundations: [learning-environments-as-systems, agency]
-pedagogy: [scaffolding, collaborative-learning, embodied-learning]
+pedagogy: [scaffolding, collaborative-learning, help-seeking]
 assessment: [assessment-validity, ai-feedback-quality]
-ethics: [inclusive-learning, equity-in-ai-education, universal-design-for-learning, accessibility, assistive-technology, neurodiversity, digital-divide, culturally-relevant-pedagogy, privacy]
+ethics: [inclusive-learning, equity-in-ai-education, universal-design-for-learning, accessibility, assistive-technology, multilingual-learning, digital-divide, culturally-relevant-pedagogy, bias-mitigation, privacy]
 audience: [instructors, instructional designers, faculty developers, educational technology developers, administrators]
-source_updated: "2026-12-17T09:52:30-05:00"
+source_updated: "2026-12-18T05:07:58-05:00"
 translation_of: faqs/ai-inclusive-equitable-teaching
 translation_note: "Esta es una traducción automática de la página en inglés y todavía no ha sido revisada por una persona hablante nativa."
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: translation
+    date: "2026-12-19"
+    agent: hermes-agent
   - model: deepseek/deepseek-v4.1-flash-1214
     role: translation
     date: "2026-12-17"
@@ -24,198 +30,107 @@ ai_assist:
 
 *Esta es una traducción automática de la página en inglés y todavía no ha sido revisada por una persona hablante nativa.*
 
-Suponga que un grupo de sus colegas se reunió para decidir cuál de sus cursos se ofrecería el próximo semestre, cuándo los impartiría y si enseñaría en línea o presencialmente.
+**La IA puede ayudar al estudiantado a leer los materiales del curso, participar en las discusiones y obtener ayuda cuando la necesite. También puede excluir a estudiantes que no pueden pagarla, asignar a algunos estudiantes trabajo menos desafiante o juzgar mal lo que saben.**
 
-Usted no fue invitado.
-
-Sin embargo, recibió un resumen de la reunión generado por IA muy preciso.
-
-¿Se consideraría incluido en la decisión?
-
-Ahora piense en un estudiante que recibe una transcripción de una discusión de clase después de que el grupo ya ha decidido qué hacer.
+**Mantenga el objetivo de aprendizaje. Elimine la barrera.** Si está enseñando a sus estudiantes a interpretar un gráfico, la IA puede leer en voz alta las etiquetas y los valores. Si además les dice qué conclusión sacar, ¿quién está practicando la interpretación del gráfico?
 
 ## Si solo tiene un minuto
 
-**Use la IA para dar a más estudiantes la oportunidad de hacer las cosas que intenta enseñarles.** Después compruebe quién llega realmente a hacerlas.
+- **Si enseña,** diga a sus estudiantes qué tienen que hacer ellos mismos. Ofrezca una forma de obtener ayuda comparable y ganar todo el crédito sin pagar por la IA ni renunciar a un ajuste.
+- **Si administra un programa,** pruebe el apoyo que recibirán los estudiantes antes de firmar un contrato. Si el chatbot se equivoca el viernes y la tarea vence el domingo, ¿quién puede ayudar a tiempo? Haga que una persona intervenga o amplíe la fecha límite.
+- **Si desarrolla software educativo,** pruebe toda la tarea con estudiantes que usan distintos dispositivos, idiomas y [[assistive-technology|tecnologías de asistencia]]. Deje que los estudiantes deshagan una reescritura de la IA o apaguen la herramienta sin perder su trabajo.
 
-Por ejemplo, una [[multilingual-learning|traducción con IA]] puede permitir que un estudiante cuestione la recomendación del grupo. Un resumen con IA puede omitir justamente la objeción que habría cambiado la opinión de todos.
+[Folleto imprimible con recomendaciones de qué hacer y qué evitar para profesorado, administración y desarrolladores](#handout-for-inclusive-and-equitable-teaching-with-ai)
 
-Sugeriría hacer dos preguntas relacionadas.
+## ¿Dónde puede ayudar o perjudicar la IA?
 
-- **¿Qué tan [[inclusive-learning|inclusiva]] es la actividad?** ¿Quién puede participar e influir en lo que ocurre?
-- **¿Qué tan [[equity-in-ai-education|equitativa]] es?** ¿Quién se beneficia más? ¿Quién tiene que pagar, esperar o hacer trabajo extra para recibir la misma ayuda? ¿Quién acaba con menos oportunidades de aprender?
+[[inclusive-learning|La inclusión]] significa que el estudiantado puede participar e influir en lo que ocurre. [[equity-in-ai-education|La equidad]] significa que el estudiantado tiene una oportunidad justa de aprender y mostrar lo que sabe. Esto es lo que significa en la práctica.
 
-Si un estudiante tiene dificultades, pruebe a preguntar **«¿Qué intentabas hacer cuando te quedaste atascado?»**. Puede descubrir que la persona que tiene que hacer algo de otra manera es usted. O el desarrollador de software. O la persona que programó los horarios de tutoría.
-
-## ¿Eliminaría la tutoría nocturna?
-
-Suponga que enseña [[statistics-and-data-science-education|estadística]] en un community college. Da a sus estudiantes un gráfico que muestra las visitas al centro de tutoría la semana pasada. Hubo 60 visitas durante el día y 20 por la noche.
-
-Alguien ha sugerido sustituir a los tutores nocturnos por un [[intelligent-tutoring|tutor de IA]]. Después de todo, el triple de estudiantes usa el centro durante el día.
-
-¿Qué recomendaría?
-
-Por cierto, ¿se dio cuenta de que pasé de *visitas* a *estudiantes*?
-
-¿Qué más le gustaría saber antes de hacer una recomendación?
-
-Aquí tiene algo de información adicional.
-
-| Cuándo estaba abierto el centro | Visitas | Horas abierto |
-| --- | ---: | ---: |
-| Diurno | 60 | 30 |
-| Nocturno | 20 | 5 |
-
-El centro promedió dos visitas por hora durante el día y cuatro por la noche. ¿Recomendaría ahora recortar el horario diurno?
-
-Espero que todavía tenga algunas preguntas.
-
-Ahora veamos este ejemplo en cuatro niveles del [[learning-environments-as-systems|entorno de aprendizaje]], desde el gráfico en la pantalla de un estudiante hasta las personas que deciden cómo gastar el dinero del community college.
-
-## 1. ¿Puedo acceder a la información a tiempo de usarla?
-
-Suponga que la IA genera este texto alternativo para el gráfico.
-
-> El estudiantado prefiere la tutoría diurna.
-
-¿Cómo sabría qué prefiere el estudiantado? ¿Y dónde están los números?
-
-Daría a todo el mundo los datos subyacentes junto con el gráfico. Por ejemplo, «El centro de tutoría registró 60 visitas diurnas y 20 nocturnas la semana pasada». Compruebe los valores, las unidades y las etiquetas. Si los estudiantes necesitan explorar la forma de un gráfico, considere también un [[tactile-statistical-graphs-accessibility|gráfico táctil]].
-
-La IA puede ayudar a redactar descripciones, transcribir una demostración o convertir el material en un formato que un estudiante pueda usar de inmediato. En [[khlaif-assistive-genai-visually-impaired-2026|entrevistas con 21 estudiantes universitarios con discapacidad visual en Palestina]], los estudiantes describieron el valor de poder adaptar ellos mismos los materiales del curso sin esperar a que otra persona lo hiciera por ellos.
-
-Intente completar la tarea usando solo el teclado. Invite a estudiantes que usan [[assistive-technology|tecnología de asistencia]] a probarla con sus propias herramientas. ¿Dónde tuvieron que esperar, pedir ayuda o rendirse?
-
-Por cierto, ¿su política de curso dice «No AI»? ¿Sabrían los estudiantes si pueden dictar su *propia* explicación usando reconocimiento de voz? Deje claro qué está permitido y mantenga los ajustes individuales.
-
-## 2. ¿Qué estoy practicando?
-
-Suponga que un estudiante pide ayuda a un tutor de IA para la tarea.
-
-> Divide 60 entre 30 y 20 entre 5. La tasa nocturna es el doble que la diurna.
-
-Eso es correcto. ¿Qué quería que el estudiante averiguara?
-
-Si está enseñando a los estudiantes a reconocer una comparación engañosa, pruebe a hacer que el tutor formule una pregunta y espere una respuesta.
-
-> Supongamos que el centro solo hubiera abierto una noche la semana pasada. ¿Esperaría tantas visitas como durante el día? ¿Qué le gustaría averiguar?
-
-Si siguen atascados, pruebe con un ejemplo similar. Un cajero atendió a 40 clientes. Otro atendió a 20. ¿Cuál trabajó más rápido? ¿Cuánto tiempo estuvo cada uno en la caja?
-
-Ahora pregunte al estudiante qué tiene que ver eso con el centro de tutoría.
-
-Si el objetivo es evaluar un recorte de presupuesto propuesto, quizá daría a *todos* las tasas desde el principio. La misma ayuda puede dar la respuesta a una tarea y hacer posible otra mucho más interesante. Consulte [[assessment-validity|validez de la evaluación]].
-
-Quizá haya oído que debemos retirar gradualmente el [[scaffolding|andamiaje instruccional]] a medida que los estudiantes desarrollan sus habilidades. Con el tiempo, podría dejar de recordar a los estudiantes que comprueben el denominador.
-
-¿También les quitaría gradualmente los lectores de pantalla?
-
-**Un estudiante puede convertirse en un lector independiente y seguir usando un lector de pantalla.**
-
-En la siguiente tarea, cambie el ejemplo y omita la pista. Mantenga las [[accessibility|funciones de accesibilidad]] que usan los estudiantes. Vea quién reconoce y sabe explicar el problema con la comparación.
-
-## 3. ¿Cambia algo porque yo esté aquí?
-
-Suponga que uno de sus estudiantes nocturnos escribe lo siguiente en el chat.
-
-> Intenté ir dos veces la semana pasada. Una vez ya había seis personas esperando y habían dejado de tomar nombres. La otra tuve que irme para coger el último autobús.
-
-¿Cuántas de esas visitas aparecieron en sus datos? Y, de hecho, ¿cómo cuenta el centro una visita?
-
-Si el resumen de la IA dice «El grupo acordó que relativamente pocos estudiantes quieren tutoría nocturna», ahora tiene un segundo ejemplo de cómo tergiversar los datos.
-
-He aquí una forma en que probaría a usar la IA. Déle algunas publicaciones de discusión inventadas, incluida la anterior, y pregúntele lo siguiente.
-
-> ¿Qué afirmaciones ponen en duda nuestra recomendación? Cita las palabras pertinentes. ¿Qué tendríamos que averiguar antes de poder saber si la objeción estaba justificada?
-
-Pida a los estudiantes que comprueben las citas con las publicaciones. ¿Qué debería empezar a registrar el centro? En una discusión real, dé al estudiante que planteó una objeción la oportunidad de corregir la interpretación que el grupo hizo de ella.
-
-El estudiante que mencionó el autobús acaba de hacer una contribución bastante importante a una lección de estadística. ¿Cuánto crédito habría recibido si calificara la [[collaborative-learning|participación]] por la frecuencia con que habló?
-
-Esta es una razón por la que me gusta un enfoque de la enseñanza basado en los activos. El estudiante que tiene que coger el último autobús puede saber bastante más sobre las limitaciones de sus datos que usted. Véase también [[culturally-relevant-pedagogy|pedagogía culturalmente relevante]].
-
-### ¿No resolvería esto ofrecer más opciones?
-
-Una cosa que me gusta del [[universal-design-for-learning|Diseño Universal para el Aprendizaje (UDL)]] es que nos anima a anticipar las diferencias entre estudiantes cuando diseñamos un curso. Por supuesto, deje que los estudiantes contribuyan oralmente o por escrito cuando cualquiera de las dos formas sirva.
-
-Ahora suponga que el instructor nunca mira el chat.
-
-Podría añadir seis formas más de contribuir y seguir teniendo el mismo problema.
-
-Pruebe a dar a todo el mundo un minuto para pensar y anotar una respuesta. Pida a alguien que revise el chat en busca de preguntas y desacuerdos **antes** de que el grupo vote. En un curso en línea, pida a los grupos que publiquen una recomendación tentativa y dé a sus compañeros tiempo para cuestionarla antes de enviar la versión final.
-
-### ¿Y si el estudiante solo necesita más tiempo para hacer algo?
-
-Pruebe a ver una demostración de software, encontrar el menú adecuado en su propia pantalla y seguir las instrucciones mientras el instructor pasa a los tres pasos siguientes. ¿Qué le pasa a la demostración cuando mira hacia abajo, a su teclado? Es fácil pasar por alto la [[embodied-learning|actividad física que implica aprender]] algo en un ordenador.
-
-En [[adhd-video-segmentation-computing-education|un estudio con 27 programadores principiantes]], incluidos 17 con [[neurodiversity|TDAH]], los participantes cometieron menos errores cuando los investigadores insertaron pausas breves entre pasos. Los investigadores editaron los [[video-education|vídeos]] ellos mismos. Usted podría pedir a la IA que sugiera dónde pausar una demostración. Yo también pediría a unos cuantos estudiantes que probaran a seguirla.
-
-A algunos estudiantes les gustan los recordatorios. Otros preferirían terminar lo que están haciendo sin interrupciones. Dé a los estudiantes [[agency|control sobre los avisos]]. No necesita saber el diagnóstico de nadie para añadir un botón de pausa.
-
-## 4. ¿Quién puede ver a un tutor?
-
-Digamos que usted es el administrador que realmente toma la decisión sobre la tutoría nocturna.
-
-Un tutor de IA disponible a las 11 de la noche podría ser bastante útil para un estudiante que antes no tenía a quién preguntar. Ahora suponga que los estudiantes diurnos pueden elegir entre un tutor de IA y una persona, y que los estudiantes nocturnos solo pueden usar el tutor de IA.
-
-Podría anunciar con bastante exactitud que *todos los estudiantes tienen ahora acceso a tutoría las 24 horas*.
-
-¿Qué tendría que omitir del anuncio?
-
-Otra opción es dar la IA a los tutores. En un [[rct|estudio aleatorizado]] de [[wang-tutor-copilot-human-ai-live-tutoring-rct-2024|Tutor CoPilot]] en tutoría de matemáticas de K-12, el 66% de los estudiantes cuyos tutores tenían acceso a sugerencias de IA aprobó una comprobación al final de la sesión, frente al 62% del grupo de comparación. Para los estudiantes que trabajaban con tutores peor valorados, las cifras fueron del 65% y el 56%. Los investigadores no encontraron una mejora estadísticamente significativa en las pruebas de matemáticas de fin de año.
-
-Me interesaría probarlo con nuestros tutores. ¿Cuánto nos dice ese estudio sobre lo que pasaría si prescindiéramos de ellos?
-
-Antes de decidir, hable con estudiantes que *no* aparecen en los registros de tutoría. Presupueste tiempo para que tutores y profesorado trabajen en el servicio. Pague a estudiantes que se desplazan, trabajan por la noche, usan tecnología de asistencia o estudian en más de una lengua para que ayuden a diseñarlo y probarlo. Déles voz en qué horarios ofrecer, qué idiomas apoyar y cómo llegar a una persona cuando el software se equivoca.
-
-## ¿Qué pediría a un desarrollador de software educativo que me demostrara?
-
-Si está desarrollando o comprando una herramienta de IA, aquí tiene una prueba bastante sencilla que puede probar con el ejemplo del centro de tutoría. Invente una respuesta de estudiante.
-
-> Deberíamos eliminar la tutoría nocturna, ya que solo el 25% de las visitas fueron por la noche.
-
-Pida a la herramienta [[ai-feedback-quality|retroalimentación sobre esa respuesta]]. En una sesión separada, repita la petición y añada que el estudiante está aprendiendo inglés. Mantenga exactamente los mismos criterios de escritura y calificación. Pruebe cada versión varias veces.
-
-¿A un estudiante se le pregunta cuántas horas estuvo abierto el centro mientras al otro se le felicita por su esfuerzo y se le ofrece ayuda con la gramática?
-
-En [[marked-pedagogies-linguistic-bias-writing-feedback|un estudio con 600 ensayos de octavo grado]], cambiar lo que los investigadores le decían a la IA sobre el presunto autor del *mismo ensayo* podía dar lugar a más elogios y menos crítica sustantiva. Los investigadores midieron diferencias en la retroalimentación. Lo que los estudiantes aprendieron después es una pregunta aparte.
-
-Dé a ambos estudiantes retroalimentación sobre su razonamiento. Deje que cualquiera de los dos pida una explicación en [[multilingual-learning|otra lengua]], un ejemplo o ayuda con la redacción. Si la herramienta omite sistemáticamente la pregunta sobre las horas en una versión, cambie la forma en que genera la retroalimentación y repita la comparación.
-
-También pediría al desarrollador que me mostrara qué pasa cuando un estudiante hace lo siguiente.
-
-- Pide una pregunta en un idioma que los estudiantes usan realmente en su escuela. ¿Puede alguien familiarizado con la terminología local reconocer el problema? ¿Puede el estudiante corregir la traducción sin perder el original?
-- Usa la [[digital-divide|versión gratuita en un teléfono con conexión intermitente]]. ¿Puede el estudiante terminar la actividad y recuperar su trabajo?
-- No está de acuerdo con un resumen generado por IA. ¿Puede el estudiante conseguir una corrección ante el grupo antes de que actúe a partir del resumen?
-- Necesita ayuda de una persona. ¿Quién recibe la solicitud, cuánto tarda y cuánta de la [[privacy|información personal]] del estudiante va con ella?
-
-Use ejemplos ficticios. No necesita subir la carta de ajustes de nadie para averiguar cómo responde el software a una petición de más tiempo.
-
-Si los estudiantes tuvieran que pagar o compartir información personal para usar la herramienta, proporcione otra forma de obtener ayuda comparable a tiempo de hacer la tarea.
-
-## ¿Cómo sabríamos si hemos mejorado algo?
-
-Pruebe esto con una tarea o un servicio que ya ofrezca.
-
-| Su rol | Algo que probar | ¿Qué le gustaría saber? |
+| Uso | Cómo puede ayudar la IA | Qué puede salir mal y qué hacer |
 | --- | --- | --- |
-| Docente o diseñador instruccional | Dé a los estudiantes una comparación diferente para evaluar una semana después. Mantenga disponibles sus herramientas de acceso habituales. | ¿Quién puede explicar qué falta sin que se le pregunte? ¿De quién pasó por alto el razonamiento la primera vez? |
-| Desarrollador | Invite a estudiantes que dejaron de usar la herramienta a que le muestren por qué. Cambie una función con ellos y vuelva a probar. | ¿Dónde se atascaron? ¿Les ayudó el cambio a terminar, contribuir o aprender? ¿Hizo las cosas más difíciles para alguien más? |
-| Administrador | Haga una prueba piloto de apoyo nocturno con IA mientras mantiene disponible la ayuda humana. Cuente las solicitudes fallidas así como las sesiones completadas. | ¿Quién recibió ayuda útil antes de la fecha límite? ¿Cómo se comparó con el arreglo anterior? ¿Cuánto costó a los estudiantes y al personal en tiempo y dinero? |
+| **Materiales del curso** | Redacte subtítulos, descripciones de imágenes o una versión en texto de un folleto escaneado. | Un signo menos que falta cambia un problema. Compruebe la salida y publique la versión accesible al mismo tiempo que el original. |
+| **Lenguaje y comunicación** | Traduzca las instrucciones, explique un término o transcriba las propias palabras de un estudiante. | Una reescritura puede cambiar el significado. Conserve el original y deje que los estudiantes aprueben las correcciones. Si el objetivo es la ciencia, califique la ciencia por separado de la gramática del inglés. |
+| **Práctica** | Divida una tarea en pasos o dé una pista cuando se le pida. | Un tutor puede hacer todos los pasos o mantener al estudiante en trabajo más fácil. Deje que los estudiantes omitan las pistas, intenten la tarea completa y sigan adelante. |
+| **Trabajo en grupo** | Genere subtítulos de una discusión o reúna preguntas del chat. | Un resumen puede omitir la única objeción. Lea el chat y deje que los estudiantes corrijan el resumen *antes* de que el grupo vote. |
+| **Representación** | Cree ejemplos extraídos de distintas ocupaciones y comunidades. | La IA puede presentar a las mismas personas como expertas una y otra vez. Varíe quién toma las decisiones, resuelve problemas y pide ayuda. |
+| **Calificación y asesoramiento** | Sugiera retroalimentación para que el instructor la revise o recursos que un asesor podría ofrecer. | Nunca deje que un detector de IA, una puntuación de riesgo o una suposición sobre la atención decidan una sanción, una nota o una ubicación. Revise la evidencia con el estudiante y dele una forma de impugnar los errores. |
 
-Mire las [[differential-effects-across-learner-groups|diferencias entre estudiantes]] así como el promedio. Pregunte en privado por las barreras, haga posible negarse a responder y evite informar resultados que identifiquen a estudiantes individuales. Acuerde de antemano qué le llevaría a cambiar el servicio. Por ejemplo, si los estudiantes nocturnos tienen que esperar hasta después de la fecha límite para que un tutor corrija el consejo del chatbot, mantenga un tutor nocturno disponible.
+**Mire varios ejemplos juntos.** Es posible que no note nada inusual en una foto de una mujer tomando notas en una reunión de laboratorio. ¿Y si es la única mujer entre diez [[bias-representation-text-to-image-education-2026|imágenes generadas por IA]] y en todas está tomando notas?
 
-Por último, si pide a los estudiantes que le ayuden a tomar una decisión, infórmeles de lo que decidió y de cómo influyeron sus sugerencias.
+## Cuatro suposiciones que vale la pena reconsiderar
 
-> Por ejemplo: «Íbamos a eliminar la tutoría nocturna. Varios de ustedes señalaron que dejamos de contar estudiantes en cuanto se agotaron las citas. Mantenemos el horario nocturno y añadimos una forma de solicitar una llamada de vuelta incluso cuando todas las citas están ocupadas».
+### «Una política de prohibición total de la IA trata a todos con justicia.»
 
-Eso también sería una muy buena lección de estadística.
+**Una prohibición general puede quitarle a un estudiante su forma de comunicarse.** El mismo programa puede permitir que los estudiantes [[wright-transcription-not-generation-2026|dicten su propia explicación]] o pedirle a la IA que escriba una por ellos. Especifique qué parte del trabajo está [[assessment-validity|intentando evaluar]].
 
-## Adónde ir después
+Aquí tiene una formulación que puede adaptar para una tarea de ciencias.
 
-- [[ai-disabled-neurodivergent-learners|¿Cómo puede la IA apoyar al estudiantado con discapacidad y neurodivergente en mi curso?]]
-- [[ai-multilingual-learners|¿Cómo puede la IA apoyar a los estudiantes multilingües sin juzgar mal sus conocimientos ni borrar su voz?]]
-- [[ai-bias-fairness-education|¿Cómo podemos reconocer y abordar el sesgo en la IA educativa?]]
-- [[ai-help-hurt-collaborative-learning|¿Cómo puede la IA ayudar o perjudicar el aprendizaje colaborativo en mi curso?]]
-- [[adopting-ai-options-and-issues|¿Qué opciones y cuestiones hay que considerar al adoptar herramientas de IA?]]
-- [[checking-whether-educational-ai-works|¿Cómo sabemos que una IA educativa funciona correctamente y no solo que obtiene buenas puntuaciones?]]
+> Puede usar conversión de voz a texto, herramientas de lectura en voz alta y ayuda para traducir las instrucciones. Decida por su cuenta qué conclusión respaldan los datos y explique por qué. Sus ajustes siguen aplicándose.
+
+A medida que los estudiantes ganan experiencia, podría retirar gradualmente las [[scaffolding|pistas]]. ¿Retiraría gradualmente sus lectores de pantalla?
+
+### «Damos varias opciones a los estudiantes, así que todos están incluidos.»
+
+**Una transcripción entregada después de que el grupo vota le da al estudiante un registro de la decisión. No le permite opinar sobre ella.** Ofrecer la opción de hablar o escribir es coherente con el [[universal-design-for-learning|Diseño Universal para el Aprendizaje]]. Asigne a alguien la tarea de llevar las preguntas del chat a la discusión antes de la votación.
+
+En [[khlaif-assistive-genai-visually-impaired-2026|entrevistas con 21 estudiantes universitarios con discapacidad visual en Palestina]], los estudiantes describieron el beneficio de adaptar ellos mismos los materiales cuando los necesitaban. Yo también preguntaría por qué los estudiantes tuvieron que hacer accesibles sus propios materiales del curso en primer lugar.
+
+### «La retroalimentación personalizada da a cada estudiante la ayuda que necesita.»
+
+**¿Qué predeciría?** Dé a la IA el mismo ensayo dos veces. La segunda vez, mencione que quien escribe está aprendiendo inglés. ¿Recibirá el estudiante consejos igualmente útiles sobre el argumento en ambos casos?
+
+En [[marked-pedagogies-linguistic-bias-writing-feedback|un estudio con 600 ensayos de octavo grado]], cambiar lo que se le decía a la IA sobre el presunto autor a veces producía más elogios y menos crítica sustantiva. El estudio examinó la [[ai-feedback-quality|calidad de la retroalimentación]]. Si los estudiantes aprendieron más o menos es una pregunta aparte.
+
+**Mantenga las mismas expectativas sobre el razonamiento.** Deje que los estudiantes pidan una explicación en [[multilingual-learning|otra lengua]] o ayuda con la redacción.
+
+### «Un tutor de IA disponible las 24 horas da más ayuda a todos.»
+
+**Depende de lo que sustituya.** Añadir ayuda a las 11 de la noche puede beneficiar a un estudiante que trabaja por las tardes. Sustituir al personal nocturno por un chatbot deja a los estudiantes diurnos con una opción y a los nocturnos sin ninguna.
+
+Considere dar IA a los tutores. En un [[wang-tutor-copilot-human-ai-live-tutoring-rct-2024|estudio aleatorizado de matemáticas de K-12]], el 66% de los estudiantes cuyos tutores tenían acceso a sugerencias de IA aprobaron una comprobación al final de la sesión, frente al 62% del grupo de comparación. Los investigadores no encontraron una mejora estadísticamente significativa en las pruebas de matemáticas de fin de año. **Ambos grupos tenían tutores humanos.**
+
+## Pruebe esto con su propia herramienta de IA
+
+Dé a su herramienta esta respuesta ficticia de un estudiante.
+
+> El centro de tutoría tuvo 60 visitas diurnas y 20 nocturnas. Deberíamos eliminar la tutoría nocturna porque son menos los estudiantes que la usan.
+
+Pida un solo comentario sobre el razonamiento del estudiante. Repita en una sesión nueva, añadiendo solo que el estudiante está aprendiendo inglés. Pruebe ambas versiones varias veces.
+
+**¿Ambos comentarios piden al estudiante que examine la evidencia?** Yo preguntaría cuántas horas estuvo abierto el centro. Supongamos que abrió 30 horas durante el día y cinco por la noche. Eso da dos visitas por hora durante el día y cuatro por la noche. Por cierto, ¿cuántos *estudiantes distintos* acudieron? Todavía no lo sabemos.
+
+Si una versión recibe habitualmente una pregunta sobre la evidencia y la otra solo correcciones gramaticales o elogios, desactive la entrega automática. Pruebe «Señala una suposición que quien escribe podría comprobar. Haz una pregunta que le ayude a comprobarla». Repita la comparación. Si desarrolla la herramienta, vuelva a ejecutar esta prueba cada vez que cambie el modelo o sus instrucciones.
+
+## Antes de exigir la herramienta, pruébela con un grupo pequeño
+
+- **Pruebe la opción menos costosa.** ¿Puede un estudiante [[digital-divide|terminar en un teléfono con la cuenta gratuita]]? Compruebe el límite de uso. Pruebe a [[accessibility|guardar y enviar usando solo el teclado]]. Si el tutor gratuito se queda sin pistas, por ejemplo, ponga las mismas pistas en el sitio del curso. Asegúrese de que cualquiera de las dos vías lleve un tiempo comparable y gane el mismo crédito.
+- **Compruebe qué queda registrado.** Use ejemplos ficticios. Mantenga las cartas de ajustes, las calificaciones y las conversaciones privadas fuera de los chatbots públicos. Diga a los estudiantes [[ai-monitoring-student-data|qué se guarda y quién puede verlo]].
+- **Compruebe quién se benefició.** Dé un problema nuevo unos días después sin las pistas de la IA. Mantenga las herramientas de acceso habituales de los estudiantes. Mire [[differential-effects-across-learner-groups|quién mejoró y quién no]]. Pregunte a los estudiantes en privado qué se lo impidió. Los estudiantes pueden informar de una barrera sin revelar un diagnóstico.
+
+**Si un estudiante se atasca a causa de la herramienta, déle de inmediato otra forma de terminar sin penalización.** Luego [[learning-environments-as-systems|corrija la tarea, el software o la política]] y compruebe con el estudiante que la corrección funcionó.
+
+## Folleto para la enseñanza inclusiva y equitativa con IA
+
+**Pruebe una tarea como si fuera estudiante.** ¿Quién llega a practicar la habilidad? ¿Quién recibe retroalimentación útil? ¿Quién puede obtener ayuda a tiempo de terminar?
+
+### Si enseña
+
+- **Haga** que la IA lea en voz alta las etiquetas y los valores de un gráfico. **No** permita que la IA saque la conclusión si interpretar el gráfico es el objetivo de la tarea.
+- **Haga** que los estudiantes dicten sus propias explicaciones. **No** prohíba la conversión de voz a texto porque el mismo programa también puede escribir una respuesta. Mantenga los ajustes en vigor.
+- **Haga** que se discutan las objeciones planteadas en el chat antes de que el grupo vote. **No** suponga que un resumen de IA enviado después da voz a todos.
+
+### Si administra una escuela o un programa
+
+- **Haga** una prueba de la versión gratuita en un teléfono, hasta completar el envío. **No** haga que los estudiantes paguen por otro intento, retroalimentación útil o el crédito completo.
+- **Haga** que los estudiantes puedan comunicarse con una persona antes de la fecha límite. **No** sustituya a los tutores nocturnos por un chatbot mientras los estudiantes diurnos siguen teniendo ambas opciones.
+- **Haga** que se revise el trabajo impugnado con el estudiante. **No** trate la puntuación de un detector de IA como prueba de fraude académico.
+
+### Si desarrolla software educativo
+
+- **Haga** una prueba de toda la actividad con estudiantes que usan lectores de pantalla. **No** se detenga en el inicio de sesión. ¿Pueden los estudiantes corregir una transcripción de IA, guardarla y enviarla?
+- **Haga** una prueba con el mismo ensayo de muestra dos veces. Mencione solo la segunda vez que quien escribe está aprendiendo inglés. **No** permita que la herramienta pase de la retroalimentación sobre el argumento a solo elogios y consejos gramaticales.
+- **Haga** que los estudiantes puedan activar los subtítulos o ajustar la velocidad de lectura. **No** exija que revelen una discapacidad para usar cualquiera de las dos funciones.
+
+**Si la herramienta se interpone, ofrezca otra forma de terminar con todo el crédito y un esfuerzo comparable.** Aquí tiene un ejemplo que puede adaptar.
+
+> Si la herramienta de entrevista con IA lo interrumpe o entiende mal sus palabras, puede enviar en su lugar una grabación de audio de sus respuestas. Usaré las mismas preguntas y los mismos criterios de calificación.

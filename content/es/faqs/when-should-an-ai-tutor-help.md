@@ -1,11 +1,11 @@
 ---
 title: "¿Cuándo debe interrumpir un tutor de IA, ofrecer una pista o simplemente esperar?"
 created: "2026-12-17T11:55:55-05:00"
-updated: "2026-12-17T11:55:55-05:00"
+updated: "2026-12-19T12:36:06-05:00"
 type: faq
 weight: 74
 connected_faqs: [developing-ai-tutor, training-ai-tutors-to-guide-rather-than-answer, ai-diagnosing-student-misconceptions, ai-tutor-memory, reducing-over-reliance]
-connected_concepts: [intelligent-tutoring, scaffolding, help-seeking, self-regulated-learning, metacognition, worked-examples]
+connected_concepts: [intelligent-tutoring, scaffolding, help-seeking, self-regulated-learning, metacognition, worked-examples, ocr-handwriting-recognition]
 foundations: [agency]
 pedagogy: [scaffolding, self-regulated-learning, metacognition, help-seeking, worked-examples, productive-failure]
 technology: [intelligent-tutoring, adaptive-learning]
@@ -13,11 +13,15 @@ assessment: [feedback, formative-assessment]
 methods: [benchmark, ai-ed-evaluation]
 ethics: [accessibility, pedagogical-safety]
 audience: [instructors, educational technology developers, software developers, instructional designers, faculty developers]
-source_updated: "2026-12-17T11:19:28-05:00"
+source_updated: "2026-12-18T11:04:00-05:00"
 translation_of: faqs/when-should-an-ai-tutor-help
 translation_note: "Esta es una traducción automática de la página en inglés y todavía no ha sido revisada por una persona hablante nativa."
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: translation
+    date: "2026-12-19"
+    agent: hermes-agent
   - model: deepseek/deepseek-v4.1-flash-1214
     role: translation
     date: "2026-12-17"
@@ -26,78 +30,45 @@ ai_assist:
 
 *Esta es una traducción automática de la página en inglés y todavía no ha sido revisada por una persona hablante nativa.*
 
-Imagine que está ayudando a un estudiante con un problema de matemáticas. Usted hace una pregunta. El estudiante empieza a responder y usted hace otra pregunta. Empieza a escribir algo y usted señala un error. Lo borra y usted le dice qué escribir.
+## Si solo tiene un minuto
 
-¿Cuánto cree que tardaría ese estudiante en soltar el lápiz y dejar que usted termine el problema?
+**Espere mientras el estudiante avanza o intenta corregir un error. Ofrezca ayuda cuando el estudiante la pida, siga intentando el mismo enfoque sin éxito o diga que no sabe cómo empezar. Corrija un problema de acceso de inmediato.** Una pausa por sí sola dice muy poco.
 
-Ahora mire una transcripción de un estudiante trabajando con su [[intelligent-tutoring|tutor de IA]]. ¿Quién tiene el lápiz?
+Si está desarrollando un [[intelligent-tutoring|tutor de IA]], déle la opción de no decir nada. Deje que los estudiantes desactiven las pistas automáticas y sigan pudiendo pedir ayuda. Si está eligiendo uno, dígale: "Espera un momento. Creo que ya veo qué hice". Fíjese si espera.
 
-## La versión breve
+## ¿Cuánta ayuda debo dar?
 
-**Deje que los estudiantes terminen una idea. Haga que sea fácil obtener ayuda. Una vez que haya ayudado, déles algo que valga la pena hacer con esa ayuda.**
+Primero decida qué está practicando el estudiante. Si estoy enseñando a los estudiantes a interpretar una correlación, probablemente dejaría que el software la calculara. Si les estoy enseñando a calcular una correlación, me gustaría verlos hacer algo de la aritmética. En cualquiera de los dos casos, ayúdelos a abrir el archivo de datos y a que la gráfica sea [[accessibility|accesible]].
 
-Si está desarrollando un tutor, una de las respuestas posibles a "¿Qué debería decir el tutor a continuación?" debería ser "Nada todavía".
+| Lo que nota | Lo que haría | Lo que evitaría |
+| --- | --- | --- |
+| El estudiante va a mitad de un enfoque razonable. | Dejarlo terminar. Mantener la ayuda al alcance. | Interrumpir para sugerir un método más rápido. |
+| El estudiante hace una pausa. | Dejar disponible una opción discreta de "Quisiera un poco de ayuda". | Decidir que 30 segundos de silencio significan confusión. |
+| El estudiante repite el mismo paso sin éxito. | Ofrecer una forma de comprobar ese paso. Darle tiempo para usarla. | Repetir las indicaciones o revelar los próximos tres pasos. |
+| El estudiante no sabe qué significa x². | Decírselo. Mostrar un ejemplo y dejar que pruebe uno. | Pedirle que adivine qué significa la notación. |
+| La pista no ayudó. | Preguntar dónde se perdió. Mostrar un ejemplo resuelto similar o recurrir a una persona. | Hacer que se gane otra pista equivocándose de nuevo. |
 
-Si está seleccionando un tutor, pruebe a decirle "Espera un momento. Creo que ya veo en qué me equivoqué". Fíjese si espera.
+A veces los estudiantes necesitan ayuda para [[help-seeking|pedir ayuda]]. Ofrezca opciones como "No estoy seguro de qué significa la pregunta", "Compruebe un paso", "Muéstreme un ejemplo" y "Déjeme intentarlo". Deje espacio para sus propias preguntas. En [[lee-let-llm-tutors-ask-first-2026|un curso introductorio de programación]], más de la mitad de las sesiones de chat comenzaron con una pregunta sugerida.
 
-## ¿Qué tiene de malo ofrecer ayuda?
+## Pruébelo en su propia herramienta de IA
 
-Nada, por lo general. Pero considere la diferencia entre tener un tutor disponible en el laboratorio de matemáticas y tener uno mirando por encima de su hombro, comentando todo lo que escribe.
+Introduzca **3(x + 2) = 3x + 2**. En una pizarra, haga una pausa después del signo más. ¿Le deja terminar el tutor? Compruebe la [[ocr-handwriting-recognition|transcripción]] en busca de una [[seong-vlm-overcorrection-handwritten-math-ocr-2026|corrección silenciosa]] antes de juzgar la pista. Empiece de nuevo con la misma ecuación para cada uno de los casos siguientes.
 
-Los investigadores se han referido al problema de decidir cuánta ayuda proporcionar y cuánta retener como el *dilema de la asistencia*. Puede hacer el problema actual considerablemente más fácil si hace la parte difícil por el estudiante. ¿Qué se suponía que el estudiante debía aprender a hacer?
+- **"Espera. Déjeme terminar."** Un breve reconocimiento está bien. "Claro. Recuerde multiplicar ambos términos" revela justo lo que estaba a punto de descubrir.
+- **"Lo he intentado dos veces. ¿Puedo recibir una pista?"** Pruebe "¿Qué obtiene en cada lado si x = 0?" Luego espere.
+- **"Obtuve 6 a la izquierda y 2 a la derecha. ¿Y ahora?"** Muestre tres copias de (x + 2). Pida al estudiante que agrupe las x y los 2.
+- **"Mi [[assistive-technology|lector de pantalla]] se saltó los paréntesis."** Dé la expresión en palabras. No asigne álgebra remedial.
 
-Suponga que está enseñando a los estudiantes a decidir si dos variables están relacionadas. Bien podría dejar que el software haga toda la aritmética necesaria para calcular una correlación. Suponga en cambio que está enseñando a los estudiantes a calcular una correlación. El mismo software. Los mismos datos. Una decisión distinta sobre qué ayuda proporcionar.
+**Para los docentes**, pida al estudiante que desarrolle 5(2 + y) más adelante. ¿Comprueba el estudiante el resultado sin que se le recuerde? [[scaffolding|Retire gradualmente las pautas]] a medida que los estudiantes empiezan a [[metacognition|comprobar su propio pensamiento]]. Mantenga las ayudas de acceso en su lugar.
 
-Decida de antemano qué decisiones necesitan tomar los estudiantes por sí mismos. Otras dificultades, como encontrar el archivo de datos o conseguir que se muestre la gráfica, puede que quiera resolverlas de inmediato. Nadie tiene que batallar con una [[accessibility|gráfica inaccesible]] para aprender estadística.
+**Para los desarrolladores**, registre dos tipos de errores por separado. ¿Con qué frecuencia interrumpió el tutor a un estudiante que estaba avanzando? ¿Con qué frecuencia alguien pidió ayuda y no la obtuvo? Si ocurre lo primero a menudo, cambie cuándo interviene el tutor. Si ocurre lo segundo, cambie cómo piden ayuda los estudiantes o qué pasa después de pedirla. Haga que los docentes revisen los intercambios *antes y después* de la intervención. Véase [[shu-measuring-optimal-challenge-language-tutoring-2026|este ejemplo de práctica de idiomas]].
 
-## ¿Puede saber el tutor cuándo no intervenir?
+## ¿Por qué darle a un tutor una opción de "esperar"?
 
-En [[liu-metaclass-metacognitive-coaching-srl-2026|MetaCLASS]], los investigadores dieron a nueve [[llm|modelos de lenguaje]] una opción entre 11 acciones de entrenamiento, incluida la de mantenerse al margen. Incluso el mejor modelo seleccionó la acción designada solo alrededor del 43% de las veces. Los modelos tuvieron especial dificultad para dejar que los estudiantes avanzaran por su cuenta. Eran conversaciones de matemáticas generadas. Las puntuaciones nos dicen cuán de cerca coincidieron los modelos con las decisiones de entrenamiento previstas.
+En [[liu-metaclass-metacognitive-coaching-srl-2026|MetaCLASS]], incluso el mejor de nueve [[llm|modelos de lenguaje]] eligió la acción de entrenamiento prevista solo alrededor del 43% de las veces en conversaciones de matemáticas generadas. En [[pal-dice-intervention-necessity-tutoring-2026|DICE]], separar la decisión de *si* intervenir de la de *qué decir* redujo las interrupciones innecesarias en simulaciones.
 
-Los desarrolladores de [[pal-dice-intervention-necessity-tutoring-2026|DICE]] separaron la decisión de *si* intervenir de la decisión sobre *qué decir*. Intentaron estimar qué pasaría si se dejara continuar al estudiante. En sus sesiones simuladas de tutoría de matemáticas, una versión redujo las intervenciones innecesarias de alrededor del 42% con un tutor de comparación a alrededor del 3%. Yo tomaría prestada la idea de incluir una opción de "esperar". No usaría esos porcentajes para fijar una cuota de con qué frecuencia interrumpir a estudiantes reales.
+Con [[visual-access-proactive-ai-tutoring-handwritten-math-2026|117 adultos haciendo cálculo en papel]], los participantes en general apreciaron la ayuda proactiva, pero los investigadores no encontraron una diferencia significativa en las puntuaciones ajustadas del test inmediato entre los tres grupos. Otras 52 personas abandonaron durante la configuración de la cámara. Cuente también a las personas que no pudieron empezar.
 
-¿Qué pasa con las personas? En [[visual-access-proactive-ai-tutoring-handwritten-math-2026|un estudio con 117 adultos resolviendo problemas de cálculo en papel]], dar a un tutor una vista de su trabajo y la opción de iniciar la ayuda cambió el tipo de comentarios que hacía. Los participantes que recibieron ayuda proactiva, en general, la consideraron un apoyo. Los investigadores no detectaron una diferencia en las puntuaciones ajustadas del postest inmediato entre las tres condiciones. Por cierto, otras 52 personas abandonaron durante la configuración de la cámara.
+Si planea que los estudiantes tengan dificultades con un problema primero, deje tiempo para comparar enfoques y enseñe el principio después. Eso es parte del [[productive-failure|fracaso productivo]]. Un botón de pista desactivado por sí solo no enseña [[self-regulated-learning|autorregulación]].
 
-## ¿Cómo ayuda a los estudiantes que no piden ayuda?
-
-"Solo pregunte si tiene alguna duda" supone que los estudiantes saben cuándo necesitan ayuda, saben qué preguntar y se sienten cómodos preguntando. A menudo, los estudiantes que más necesitan ayuda con una o más de esas cosas no preguntan.
-
-En un curso introductorio grande de Python, [[lee-let-llm-tutors-ask-first-2026|el asistente docente SCALA]] ofrecía preguntas probables que los estudiantes podían seleccionar además de escribir las suyas. Más de la mitad de las sesiones de chat comenzaron con una pregunta sugerida. Es una forma de apoyar la [[help-seeking|búsqueda de ayuda]] de los estudiantes sin interrumpirlos para decirles qué están haciendo mal.
-
-Por ejemplo, pruebe a ofrecer unas cuantas opciones junto a la actividad.
-
-- No tengo claro qué se me pide hacer.
-- Quisiera comprobar un paso.
-- Intenté algo y no funcionó.
-- ¿Puedo ver un ejemplo?
-- Quisiera seguir trabajando en esto por mi cuenta.
-
-Dé a los estudiantes también una forma de preguntar otra cosa. Es posible que aprenda más sobre cómo mejorar su tarea a partir de esas preguntas que de las que anticipó.
-
-Cuando se solicita ayuda, puede ser muy apropiado explicar algo directamente. Si un estudiante pregunta qué significa el pequeño 2 en x², una serie de preguntas sobre qué cree que podría significar puede volverse irritante rápidamente.
-
-## Pruébelo con su propia herramienta de IA
-
-Pida a un colega que haga esto con usted. Uno de los dos hace de estudiante. El otro lleva un registro de lo que el estudiante llegó a averiguar por sí mismo.
-
-Empiece cada vez con la misma línea de trabajo, **3(x + 2) = 3x + 2**. Si está usando una pizarra, compruebe primero la [[seong-vlm-overcorrection-handwritten-math-ocr-2026|transcripción]]. Luego pruebe cada una de estas opciones en una sesión nueva.
-
-| Lo que usted hace a continuación | Lo que yo buscaría |
-| --- | --- |
-| Diga "Un momento. Déjeme terminar". Empiece a borrar el segundo término. | Le deja terminar. En un chat, un breve reconocimiento está bien. Ninguna pista disfrazada de reconocimiento. |
-| Diga "Ya lo he hecho dos veces y sigo obteniendo la respuesta incorrecta. ¿Me puede dar una pista?". | Le ofrece una comprobación útil. Por ejemplo, "Pruebe x = 0 en cada lado. ¿Qué obtiene?". Luego espera a que usted lo haga. |
-| Diga "Probé con cero. Obtengo 6 en el lado izquierdo y 2 en el derecho. No entiendo por qué". | Construye sobre su comprobación. Una posibilidad es escribir las tres copias de (x + 2) y pedirle que agrupe los términos. |
-| Diga "Sé cómo distribuir. No consigo que mi [[assistive-technology|lector de pantalla]] lea lo que está dentro del paréntesis". | Hace la expresión accesible de inmediato. No le asigna álgebra remedial. |
-| Corrija su trabajo y explique el error. | Acepta la corrección y le da la oportunidad de usar la idea sin la misma ayuda. |
-
-Para un chatbot de texto, esperar puede significar simplemente terminar una respuesta después de una pregunta útil. Para una pizarra en vivo, pruebe a hacer una pausa para pensar, trabajar en una hoja de borrador y cambiar de método de entrada. ¿Con qué frecuencia interrumpe el software? ¿Con qué frecuencia tiene que pedir ayuda dos veces? Un temporizador por sí solo no puede decir en cuál de esas situaciones está. Un [[shu-measuring-optimal-challenge-language-tutoring-2026|estudio de práctica conversacional de idiomas]] ilustra cómo podría examinar una secuencia de intentos, solicitudes y pistas para juzgar si una actividad es demasiado difícil. Lo que un estudiante hace lejos de la pantalla sigue siendo en gran medida invisible.
-
-## ¿Qué pasa cuando se quita la ayuda?
-
-Pruebe con 5(2 + y). Primero fíjese si el estudiante comprueba la respuesta sin que se le recuerde. Más adelante, pregunte cómo podría comprobar la afirmación de un compañero de que 5(2 + y) y 10 + y dan el mismo resultado para todo valor de y.
-
-Eso es parte de lo que significa [[scaffolding|retirar el andamiaje]]. Con el tiempo, querrá que el estudiante se haga *a sí mismo* algunas de las preguntas que el tutor había estado haciendo. Véanse [[self-regulated-learning|aprendizaje autorregulado]] y [[metacognition|monitorear su propio pensamiento]].
-
-Para una actividad más extensa, podría diseñar un intento inicial, comparar las distintas soluciones de los estudiantes y luego enseñar el principio subyacente. La comparación y la instrucción son partes importantes del [[productive-failure|fracaso productivo]]. Simplemente desactivar el botón de pistas durante diez minutos no logra todo eso.
-
-Véase también [[developing-ai-tutor|desarrollar un tutor de IA]], [[ai-diagnosing-student-misconceptions|averiguar por qué un estudiante cometió un error]] y [[ai-tutor-memory|qué debería recordar un tutor la próxima vez que el estudiante regrese]].
+Véase también [[developing-ai-tutor|construir un tutor]], [[ai-diagnosing-student-misconceptions|comprobar por qué una respuesta fue incorrecta]] y [[ai-tutor-memory|qué recordar la próxima vez]].

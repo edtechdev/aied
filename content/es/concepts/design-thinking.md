@@ -2,7 +2,7 @@
 connected_resources: [vibes-diy]
 title: "Pensamiento de diseño"
 created: "2026-09-28T20:20:21-04:00"
-updated: "2026-12-17T04:24:11-05:00"
+updated: "2026-12-19T12:36:06-05:00"
 type: concept
 foundations: [ai-education]
 technology: [generative-ai]
@@ -10,12 +10,16 @@ audience: [learners]
 level: [higher ed]
 confidence: low
 connected_concepts: [ai-education, generative-ai, agentic-ai, higher-ed, student-experience, scaffolding, feedback, socratic-method, creativity, agency, human-ai-collaboration, teacher-role, ai-literacy, equity-in-ai-education, educational-development, human-in-the-loop-ai, ai-ed-evaluation, k-12, professional-training, academic-integrity, open-source, arts-and-media-education]
-connected_articles: [design-thinking-aigc-fashion-film-2026, genai-architecture-education, genai-architectural-design-studios, social-robot-study-companions, gaide-vibe-coding-k12-teachers, dot-framework-survey-2026, ai-agents-constructive-conflict-design-education-2026, genai-usage-design-students-survey]
+connected_articles: [design-thinking-aigc-fashion-film-2026, genai-architecture-education, genai-architectural-design-studios, social-robot-study-companions, gaide-vibe-coding-k12-teachers, dot-framework-survey-2026, ai-agents-constructive-conflict-design-education-2026, genai-usage-design-students-survey, gong-task-augmentation-design-learning-2026]
 translation_of: concepts/design-thinking
-source_updated: "2026-12-16T03:20:22-05:00"
+source_updated: "2026-12-18T09:44:42-05:00"
 translation_note: "Esta es una traducción automática de la página en inglés y todavía no ha sido revisada por una persona hablante nativa."
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: translation
+    date: "2026-12-19"
+    agent: hermes-agent
   - model: deepseek/deepseek-v4.1-flash-1214
     role: translation
     date: "2026-12-17"
@@ -48,6 +52,8 @@ El pensamiento de diseño se sitúa en la intersección de la creatividad, el of
 - **La IA generativa en talleres de diseño y arquitectura.** Dos estudios centrados en arquitectura anclan el concepto en la [[design-education|pedagogía de taller]]. [[genai-architecture-education|Gen-AI-tecture]] encontró que una [[discipline-specific-aied|herramienta específica de la disciplina]] ejecutada localmente ejecutada localmente mejoraba la fluidez creativa, ampliaba la participación entre perfiles diversos de estudiantes y reforzaba la confianza en flujos de trabajo apoyados por IA, una señal importante para [[equity-in-ai-education|la equidad en la educación con IA]] a medida que el diseño visual y espacial se vuelve más accesible. [[genai-architectural-design-studios|La IA generativa en los talleres de diseño arquitectónico]] encontró igualmente que el estudiantado la usaba como estímulo visual y recurso inspiracional en la ideación temprana y como método combinatorio para ampliar el espacio de soluciones durante el desarrollo. Lo crucial es que ambos advierten de que, sin discernimiento crítico, el estudiantado corre el riesgo de caer en la **fijación en el diseño** o el bloqueo estético, lo que reformula el [[teacher-role|rol docente]] en [[higher-ed|la educación superior]]: de transmitir oficio a acompañar cómo, cuándo y por qué delegar la exploración creativa en modelos generativos. La [[creativity|creatividad]] se preserva así e incluso se amplifica, pero solo bajo una orquestación pedagógica cuidadosa.
 
 - **Agentes de IA adversarios que provocan la reconsideración.** [[ai-agents-constructive-conflict-design-education-2026|Los conflictos constructivos con agentes de IA]] llevan el pensamiento de diseño hacia [[agentic-ai|la IA agéntica]] al poner a prueba roles de IA adversarios frente a cooperativos con diseñadores noveles de interacción (N=48). La condición adversaria produjo significativamente más iteraciones de diseño, una exploración más amplia de alternativas y diseños finales mejor valorados; las personas participantes encontraron frustrante al agente de conflicto, pero finalmente útil. Esta dinámica de fricción productiva, que resuena con el [[socratic-method|método socrático]] y el [[scaffolding|andamiaje]], muestra que el pensamiento de diseño se beneficia del desafío y no de la mera asistencia, un hallazgo con implicaciones para cómo se diseña la [[student-experience|experiencia del estudiantado]] en entornos de taller aumentados por IA.
+
+- **La preocupación por la formación es un eje distinto de la calidad de la salida.** Entre 290 estudiantes de diseño que informaron sobre una tarea de un curso asistida por IA generativa, la preocupación de que la práctica iterativa se estuviera comprimiendo se asoció con la amenaza a la identidad de diseñador más de tres veces más fuertemente que la incertidumbre sobre la salida de la IA, y la exploración alta y la preocupación alta coexistieron ([[gong-task-augmentation-design-learning-2026|Gong y Huang, 2026]]). Para el pensamiento de diseño, el riesgo no es solo una salida equivocada o pulida, sino el acortamiento del ciclo de bocetar, criticar y revisar mediante el cual se aprende el proceso.
 
 - **El pensamiento de diseño como habilidad del estudiantado en desarrollo.** [[genai-usage-design-students-survey|El uso de IA generativa por parte del estudiantado de diseño]] en el Politecnico di Milano registró un uso muy frecuente concentrado en las etapas tempranas de ideación; sin embargo, la alta adopción no redujo la sensación de autoría ni la creatividad percibida del proyecto, lo que alimenta directamente los debates sobre [[ai-literacy|alfabetización en IA]] y [[academic-integrity|integridad académica]] en torno a la autoría y la transparencia del proceso.
 

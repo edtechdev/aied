@@ -2,7 +2,7 @@
 connected_resources: [clarity, writing-rhetoric-studies-in-the-loop, teaching-ai]
 title: "Escritura"
 created: "2026-09-28T19:10:33-04:00"
-updated: "2026-12-17T04:24:11-05:00"
+updated: "2026-12-19T12:36:06-05:00"
 type: concept
 foundations: [ai-literacy, cognitive-offloading]
 pedagogy: [metacognition]
@@ -13,6 +13,10 @@ connected_faqs: [writing-instruction-ai-best-practices, developing-ai-tutor]
 connected_videos: [does-ai-make-you-a-better-writer]
 confidence: high
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: translation
+    date: "2026-12-19"
+    agent: hermes-agent
   - model: deepseek/deepseek-v4.1-flash-1214
     role: translation
     date: "2026-12-17"
@@ -52,7 +56,7 @@ ai_assist:
 connected_concepts: [automated-essay-scoring, ai-feedback-quality, academic-integrity, cognitive-offloading, ai-literacy, language-learning, higher-ed, metacognition, llm, generative-ai, formative-assessment, peer-assessment, self-regulated-learning, student-experience, feedback-literacy, feedback, discipline-specific-aied, english-education, assessment, agency, reflection, technical-and-professional-writing, speaking-and-presentation, composition, creative-writing]
 connected_articles: [powell-chatbot-enhanced-oer-composition-2026, gunay-ozden-process-genre-ai-writing-2026, wu-lam-genai-writing-assessment-professors-2026, genai-l2-written-feedback-scoping-review-2026, nash-preservice-teachers-classroom-ai-policies-2026, human-in-the-loop-ai-scoring-national-assessment-2026, llm-comparative-judgment-writing-screening-2026, layer-sensitive-cognitive-offloading-writing-2026, coach-not-crutch-ai-writing, llms-do-not-grade-essays-like-humans-2026, pairr-ai-peer-review-2025, posthumanist-ai-literacy-2025, choi-anchor-aes-prompting-2025, aiawe-automated-writing-evaluation, agency-gap-ai-writing, ai-writing-support-stage-ownership-2026, genai-teacher-feedback-comparison, student-rationalization-ai-writing, care-full-feedback-genai, self-referential-l2-writing-llm-assessment, repeated-ai-writing-feedback-semester, ai-feedback-critical-thinking-writing-2026, marked-pedagogies-linguistic-bias-writing-feedback, bassett-ai-detectors-education-2026, academic-erasure-complexity-ai-writing-2026, lu-ai-multimodal-writing-critical-thinking-2026, student-genai-use-views-writing, genai-writing-program-primary-l2-motivation-engagement, automated-scoring-marketing-posts-agreement-2026, empowerment-ai-assisted-deep-revision-efl-writing-2026, llm-feedback-focus-adaptivity-student-writing-2026, teacher-vs-ai-peer-feedback-l2-writing-2026, genai-writing-performance-meta-analysis-2026, customizing-ai-writing-pedagogy-systematic-review-2026, human-ai-collaboration-academic-writing-2026, zhao-ji-appraisal-human-ai-revisions-2026, engage-to-unlock-productive-friction-genai-2026, genai-srl-l2-writing-scale-2026, ai-peer-feedback-l2-writing-engagement-2026, when-students-prefer-ai-scoring-feedback-2026, biology-undergraduates-ai-enabled-feedback-scientific-writing-2026, tie-responsible-genai-use-academic-writing-review-2026, porcaro-ai-grading-benchmark-2026, porcaro-ai-grader-reliability-2026, jelson-students-chatgpt-essay-writing-2026, al-nafjan-genai-eap-writing-engagement-2026, stillman-dear-gemini-pairr-critical-ai-literacies-2026, alam-process-oriented-collaborative-essays-2026, webb-davies-voice-first-written-assessment-2026, black-box-assessment-winstone-2026, dumin-ai-research-projects-first-year-writing-2026, malik-chatgpt-cognitive-tool-sociology-writing-2025, lewin-appreciation-struggle-academic-writing-2026, tan-llm-homogenization-teaching-2026, christenson-varying-llm-access-essay-writing-2026, wu-narrativebench-chinese-essays-2026, zhang-collaborative-coregulated-writing-genai-2026]
 translation_of: concepts/writing-education
-source_updated: "2026-12-16T16:20:00-05:00"
+source_updated: "2026-12-19T10:25:39-05:00"
 translation_note: "Esta es una traducción automática de la página en inglés y todavía no ha sido revisada por una persona hablante nativa."
 contributors: [editor]
 ---
@@ -111,6 +115,8 @@ La literatura se organiza en seis hilos, que responden a preguntas distintas. La
 **El volumen de indicaciones sigue a la autoría.** La autoría del ensayo en una tarea de síntesis se situó en el 80% del texto escrito por quien aprende en el grupo de indicaciones mínimas frente al 2% en el de indicaciones más intensas, mientras que la densidad de conectores correlacionó negativamente con el [[prior-knowledge|conocimiento previo]] y no con el número de indicaciones (r = -0,30, p = 0,007; [[cognitive-offloading-llm-synthesis-writing|Poquet et al., 2026]]).
 
 **La regulación es un constructo medible.** Una validación de dos olas con estudiantes chinos de inglés como lengua extranjera (EFA N = 305; CFA N = 342) separa seis dimensiones regulatorias y añade la *regulación ambiental* —comprobar el contenido generado, filtrar los recursos sugeridos y limitar la dependencia—, una faceta que las escalas anteriores de escritura en L2 no incluían ([[genai-srl-l2-writing-scale-2026|Wang, Zhang y Zhang, 2026]]).
+
+**La corregulación con IA generativa es desigual entre las etapas de la escritura.** Zhang, Zhou y Dai (2026) combinaron registros de interacción con entrevistas de recuerdo estimulado de 20 estudiantes de grado de una universidad de enseñanzas en inglés. Los intercambios de prompt y respuesta se concentraron en la etapa de escritura, con muchos menos en la preescritura y la posescritura, y el estudiantado informó de seis estrategias correguladas a lo largo de las etapas. Los autores describen un modelo preliminar en el que la IA generativa puede andamiar la planificación, el análisis y la revisión cuando el estudiantado evalúa su salida frente a sus objetivos ([[zhang-collaborative-coregulated-writing-genai-2026|Zhang et al., 2026]]).
 
 **El apoyo al razonamiento y la producción de texto son separables.** Maike, un chatbot [[socratic-method|socrático]] que diagnostica argumentos y orienta las preguntas sin generar el texto del ensayo, produjo más diálogo a nivel de ideas (56% frente a 44% de los turnos) que un chatbot de control ([[favero-thinking-not-writing-chatbot-2026|Favero et al., 2026]]). Las transiciones de las ideas discutidas a las ediciones se asociaron positivamente con las ganancias de puntuación, y alrededor del 40% de los 65 estudiantes de secundaria mejoraron sus ensayos.
 

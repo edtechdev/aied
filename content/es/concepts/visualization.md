@@ -5,12 +5,16 @@ type: concept
 technology: [ai-technologies, learning-analytics, multimodal, visualization]
 confidence: medium
 created: "2026-09-28T18:15:22-04:00"
-updated: "2026-12-17T04:24:11-05:00"
+updated: "2026-12-19T12:36:06-05:00"
 translation_of: concepts/visualization
-source_updated: "2026-12-15T07:57:47-05:00"
+source_updated: "2026-12-18T06:13:28-05:00"
 translation_note: "Traducción automática de la página en inglés, todavía sin revisar por una persona hablante nativa."
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: translation
+    date: "2026-12-19"
+    agent: hermes-agent
   - model: deepseek/deepseek-v4.1-flash-1214
     role: translation
     date: "2026-12-17"
@@ -28,7 +32,7 @@ ai_assist:
     date: "2026-11-23"
     agent: hermes-agent
 connected_concepts: [learning-analytics, multimodal, generative-ai, ai-technologies, ai-literacy, storytelling-in-education, learning-design, assessment-validity, virtual-and-augmented-reality]
-connected_articles: [interactive-learning-dashboards-engagement, mllm-scientific-visualization-literacy, nuclear-diffusion-text-to-image-learning-2026, data-comics-for-education-evaluating-effectiveness-benefits-ethics, cfes-p24-multimodal-slide-auditing-2026, mejia-domenzain-ml-findings-teachers-blended-2026, genai-visualization-education-framework-2026, maitra-next-gen-literature-reviews-ai-guide-2026]
+connected_articles: [interactive-learning-dashboards-engagement, mllm-scientific-visualization-literacy, nuclear-diffusion-text-to-image-learning-2026, data-comics-for-education-evaluating-effectiveness-benefits-ethics, cfes-p24-multimodal-slide-auditing-2026, mejia-domenzain-ml-findings-teachers-blended-2026, genai-visualization-education-framework-2026, maitra-next-gen-literature-reviews-ai-guide-2026, beerwinkle-prism-tutor-science-reading-2026]
 ---
 
 *Traducción automática de la página en inglés, todavía sin revisar por una persona hablante nativa.*
@@ -53,6 +57,8 @@ La visualización es el uso de la representación gráfica — paneles, gráfico
 El papel más consolidado de la visualización en la educación es el panel de analíticas de aprendizaje. En su forma estándar, los paneles de analíticas de aprendizaje (LAD) colocan métricas de comportamiento en gráficos que el estudiantado ve pasivamente, con un modelo de «mostrar los datos → esperar el insight». La investigación sobre [[interactive-learning-dashboards-engagement|Graf (2026)]] desafía este paradigma: cuando un panel añade un [[pedagogical-agent|agente pedagógico]] impulsado por [[llm|grandes modelos de lenguaje]] y una [[self-assessment|autoevaluación]] interactiva del juicio de aprendizaje, la condición de «elicitación» — donde los estudiantes responden preguntas sobre sus datos antes de ver las métricas — produjo más [[reflection|reflexión]] y una calibración del dominio más precisa que un panel pasivo o un agente «que dice las cosas». La lección es que cómo interactúan los estudiantes con las visualizaciones importa más que simplemente verlas. Esto conecta con [[learning-analytics|analítica del aprendizaje]] y el [[self-regulated-learning|aprendizaje autorregulado]], donde la retroalimentación visual apoya la calibración del juicio [[metacognition|metacognitivo]] en lugar de la simple visualización de información.
 
 Los paneles orientados al [[teacher-role|docente]] añaden un conjunto distinto de lecciones de diseño. [[mejia-domenzain-ml-findings-teachers-blended-2026|Mejia-Domenzain et al. (2026)]] hallaron que los docentes preferían sistemáticamente visualizaciones más simples y tradicionales (diagramas de barras, gráficos circulares, leyendas) incluso cuando diseños más complejos (p. ej., mapas de calor) proporcionaban información más detallada: la preferencia visual no siempre se alineaba con la informatividad, haciendo eco de los debates sobre la legibilidad comparativa de los gráficos circulares. La alfabetización visual (VL) no determinaba las preferencias de diseño, pero los docentes con mayor VL producían interpretaciones más profundas y detalladas (p. ej., más de ellos identificaron tendencias en datos de series temporales), confirmando la VL como un [[research-methods-aied|factor de confusión]] para calibrar cómo leen los docentes los diseños de analítica. Para la comparación de grupos, los docentes prefirieron claramente la superposición sobre la yuxtaposición, y prefirieron gráficos que mostraban la información completa (p. ej., incluyendo un grupo de «estudiantes que no vieron» la clase) frente a una codificación explícita de las diferencias, aunque los docentes más jóvenes valoraron más los gráficos de diferencias. Estos hallazgos sugieren que el diseño de paneles debe equilibrar las preferencias declaradas de los docentes con la profundidad interpretativa que permiten las codificaciones más complejas.
+
+Un caso de diseño de lecciones lleva la misma pregunta de interacción a los diagramas científicos estáticos. En PRISM, un tutor inteligente de secundaria, [[beerwinkle-prism-tutor-science-reading-2026|Beerwinkle et al. (2026)]] construyeron la selección y revisión de diagramas en torno a cinco principios: mostrar la idea principal, eliminar los detalles seductores, ajustarse a la comprensión de los grados 6 a 8, alinear el diagrama con la estructura textual y preservar las convenciones que sustentan una pista de decodificación. A lo largo de cuatro ciclos de revisión, el profesorado pidió símbolos químicos en los diagramas de elementos y cuestionó la jerga; la revisión interna cambió un ordenador de sobremesa por un portátil y sustituyó un color de hueso engañoso. El caso trata la comprensión de la visualización como algo que se enseña mediante pistas de decodificación explícitas y diseño revisado por el profesorado, no solo como una pantalla que hay que ver.
 
 Los paneles también funcionan como representaciones compartidas que tienden un puente entre el razonamiento humano y el de la IA. El sistema CLARA usa artefactos generados por LLM — mapas conceptuales y [[assessment|evaluaciones]] de colaboración de siete dimensiones — como terreno común entre los usuarios del panel y los [[agentic-ai|agentes de IA]], indexándolos en colecciones vectoriales separadas para que ambas partes razonen sobre el mismo material visible y consultable. De forma similar, el Expert Cognition Dashboard replantea la analítica como «inteligencia de la cognición», transformando los comportamientos crudos de los estudiantes en estructuras cognitivas interpretables a nivel individual, de clase y de experto con Gemelo de IA. Estos sistemas posicionan la visualización no como un resultado sino como infraestructura de razonamiento embebida en una educación nativa de [[ai-technologies|tecnologías]].
 

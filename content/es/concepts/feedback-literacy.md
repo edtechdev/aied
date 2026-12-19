@@ -1,7 +1,7 @@
 ---
 title: Alfabetización en retroalimentación
 created: "2026-09-28T19:12:31-04:00"
-updated: "2026-12-17T11:55:55-05:00"
+updated: "2026-12-19T12:36:06-05:00"
 type: concept
 connected_faqs: [writing-instruction-ai-best-practices, ai-feedback-at-scale]
 connected_podcasts: [correct-answer-trap]
@@ -14,10 +14,14 @@ confidence: high
 connected_concepts: [pedagogical-patterns, eportfolio, ai-feedback-quality, feedback, formative-assessment, self-regulated-learning, ai-literacy, peer-assessment, self-assessment, writing-education, metacognition, trust-calibration, cognitive-offloading, higher-ed, reflection]
 connected_articles: [yu-ai-recommendation-disagreement-revision-2026, ai-feedback-literacy-agentic-engagement-panel-2026, ai-feedback-literacy-assessment-as-learning-2026, ai-peer-feedback-stem-teacher-education-2026, brunnstrom-ai-interaction-literacy-srl-2026, sutama-chatgpt-eportfolio-speaking-2026, mendoza-ai-feedback-feedback-literacy-srl, hawkins-feedback-literacy-ai-essay-writing, liu-deris-ai-feedback-literacy-uptake, zhan-boud-dawson-genai-feedback-engagement, rethinking-ai-writing-feedback-literacy, feedback-literacy-scripts-eap-writing, irwin-muller-efl-peer-feedback-literacy, scaffolding-srl-feedback-genai-human-peers, jin-genai-learning-analytics-feedback-literacy, richmond-nicholls-genai-psych-feedback-ai-literacies, learner-centered-feedback-ai, care-full-feedback-genai, ai-generated-feedback-higher-ed, ai-feedback-ecosystem-higher-education-2026, ai-feedback-critical-thinking-writing-2026, repeated-ai-writing-feedback-semester, student-perspectives-ai-writing-grading-2026, yan-genai-use-critical-thinking-feedback-literacy-2026, automated-scoring-learning-diagnosis-mechanism-2026, stillman-dear-gemini-pairr-critical-ai-literacies-2026, yuan-genai-feedback-writing-self-regulation-2026, hwang-ai-feedback-literacy-behavior-scale-2026, cao-one-layer-two-layer-ai-feedback-2026, nguyen-human-ai-collaborative-assessment-transfer-2026]
 translation_of: concepts/feedback-literacy
-source_updated: "2026-12-17T09:30:00-05:00"
+source_updated: "2026-12-19T10:25:39-05:00"
 translation_note: "Esta es una traducción automática de la página en inglés y todavía no ha sido revisada por una persona hablante nativa."
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: translation
+    date: "2026-12-19"
+    agent: hermes-agent
   - model: deepseek/deepseek-v4.1-flash-1214
     role: translation
     date: "2026-12-17"
@@ -108,6 +112,8 @@ La alfabetización en retroalimentación se enmarca ampliamente como un conjunto
 La IA cambia la retroalimentación en dos direcciones que elevan a la vez lo que está en juego con la alfabetización en retroalimentación. En primer lugar, la IA aumenta drásticamente el *volumen y la inmediatez* de la retroalimentación ([[ai-feedback-quality|calidad de la retroalimentación con IA]], [[feedback|bucle de retroalimentación]]), de modo que el estudiantado se enfrenta a mucha más retroalimentación que debe clasificar y evaluar. En segundo lugar, la retroalimentación generada por IA conlleva riesgos propios —la inexactitud, la [[hallucination-risk|alucinación]] y la «ilusión de dominio»— que exigen habilidades de [[critical-thinking|evaluación crítica]] y que plantean riesgos de dependencia excesiva y de [[llm-fallacy-misattribution|falacia del LLM y atribución errónea]]. La alfabetización en retroalimentación se convierte así en un componente central de la [[ai-literacy|alfabetización en IA]]: saber no solo cómo pedir retroalimentación a una IA, sino cómo juzgar si merece la pena actuar sobre ella y cómo convertirla en aprendizaje genuino en lugar de en la simple finalización de la tarea.
 
 [[ai-feedback-ecosystem-higher-education-2026|Bearman y sus colegas (2026)]] añaden una exigencia más a esa lista. En su estudio de taller, el estudiantado no gestionaba una sola fuente de retroalimentación, sino una red: sopesaba los comentarios del docente frente a la salida de la IA, las rúbricas, los materiales del curso y sus pares, y cuando la retroalimentación humana tardaba seguía trabajando con la IA como compás de espera, y revisaba después si esta le había llevado a error. Los autores sugieren que el estudiantado puede actuar como su propio «humano en el bucle» gestionando esas relaciones desde la tarea concreta hasta la trayectoria más amplia, lo que es en sí mismo una capacidad de alfabetización en retroalimentación. Su advertencia es que son los comentarios escasos o tardíos del docente los que empujan al estudiantado hacia fuentes no verificadas.
+
+- **La calidad de la evaluación siguió dos rutas distintas.** Nguyen (2026) siguió a 556 estudiantes universitarios a lo largo de tres oleadas y encontró que una mayor calidad de la evaluación colaborativa entre personas e IA se asociaba con una alfabetización en retroalimentación más sólida, que a su vez se asociaba con el aprendizaje autorregulado y con la transferencia tanto percibida como puntuada objetivamente. La misma valoración de la calidad también se asoció con una menor dependencia excesiva de la IA. El diseño es observacional, así que estas asociaciones siguen siendo un modelo contrastable y no evidencia de un efecto ([[nguyen-human-ai-collaborative-assessment-transfer-2026|Nguyen, 2026]]).
 
 ## Conexiones con conceptos relacionados
 

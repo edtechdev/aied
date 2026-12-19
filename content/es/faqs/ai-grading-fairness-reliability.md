@@ -1,11 +1,12 @@
 ---
 title: "¿Puedo usar la IA para calificar el trabajo de los estudiantes de forma justa y fiable?"
 created: "2026-10-30T16:00:00-04:00"
-updated: "2026-12-02T20:30:00-05:00"
+updated: "2026-12-19T12:36:06-05:00"
 type: faq
 connected_faqs: [redesign-assessment-ai-era, ai-feedback-at-scale, should-we-use-ai-detectors, checking-whether-educational-ai-works, ai-bias-fairness-education]
 connected_videos: [demystifying-ai-grading]
 connected_podcasts: [compressed-to-the-middle]
+connected_concepts: [ocr-handwriting-recognition]
 weight: 84
 technology: [generative-ai, llm, human-in-the-loop-ai]
 assessment: [automated-assessment, assessment-validity, ai-feedback-quality, summative-assessment, feedback]
@@ -13,11 +14,15 @@ methods: [quantitative-research, mixed-methods-research]
 research_method: [experiment, case study]
 audience: [instructors, assessment designers, assessment professionals, administrators]
 level: [higher ed]
-source_updated: "2026-12-02T10:05:00-05:00"
+source_updated: "2026-12-18T11:04:00-05:00"
 translation_of: faqs/ai-grading-fairness-reliability
 translation_note: "Esta es una traducción automática de la página en inglés y todavía no ha sido revisada por una persona hablante nativa."
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: translation
+    date: "2026-12-19"
+    agent: hermes-agent
   - model: deepseek/deepseek-v4.1-flash-1017
     role: translation
     date: "2026-11-29"
@@ -81,6 +86,8 @@ Consistencia y buen juicio divergen. Un modelo puede devolver puntuaciones casi 
 ## Valide el procedimiento antes de que toque una nota
 
 Trabaje esto con envíos ya evaluados y debidamente protegidos que cubran las respuestas que recibe de verdad: sólidas, débiles, limítrofes, incompletas, con una estructura poco habitual y respuestas correctas expresadas de forma desconocida.
+
+**Si el trabajo está escaneado, compruebe primero si faltan respuestas.** Un sistema de [[ocr-handwriting-recognition|reconocimiento de escritura a mano]] [[chowdhury-rubric-grading-handwritten-programming-2026|perdió o colocó mal el 13% de las respuestas]] en un conjunto de exámenes de programación. Ponga una respuesta correcta en el reverso de un examen de muestra y dibuje una flecha hacia ella. ¿Concede crédito el calificador? ¿Quién comprueba antes de que un estudiante reciba un cero?
 
 **1. Especifique criterios y exija evidencia.** Dé el encargo, la rúbrica, las reglas de puntuación y ejemplos de cómo las respuestas alternativas legítimas obtienen crédito. Pida justificaciones concisas por criterio, ligadas a pasajes identificables. Después revise usted mismo esas justificaciones contra el envío.
 

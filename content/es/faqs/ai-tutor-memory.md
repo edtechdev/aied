@@ -1,7 +1,7 @@
 ---
 title: "¿Qué debería recordar un tutor de IA sobre un estudiante y cuándo debería cambiar de opinión?"
 created: "2026-12-17T11:55:55-05:00"
-updated: "2026-12-17T11:55:55-05:00"
+updated: "2026-12-19T12:36:06-05:00"
 type: faq
 weight: 71
 connected_faqs: [ai-monitoring-student-data, what-personalized-learning-means, ai-diagnosing-student-misconceptions, when-should-an-ai-tutor-help, ai-grading-fairness-reliability]
@@ -13,11 +13,15 @@ technology: [intelligent-tutoring, student-modeling, knowledge-tracing, personal
 assessment: [formative-assessment]
 ethics: [privacy, bias-mitigation, accessibility]
 audience: [instructors, instructional designers, educational technology developers, software developers, learning analytics designers, administrators]
-source_updated: "2026-12-17T11:19:28-05:00"
+source_updated: "2026-12-18T09:55:25-05:00"
 translation_of: faqs/ai-tutor-memory
 translation_note: "Esta es una traducción automática de la página en inglés y todavía no ha sido revisada por una persona hablante nativa."
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: translation
+    date: "2026-12-19"
+    agent: hermes-agent
   - model: deepseek/deepseek-v4.1-flash-1214
     role: translation
     date: "2026-12-17"
@@ -26,94 +30,54 @@ ai_assist:
 
 *Esta es una traducción automática de la página en inglés y todavía no ha sido revisada por una persona hablante nativa.*
 
-Suponga que en la primera semana de clases fue al centro de tutoría de su universidad y recibió algo de ayuda para sumar fracciones.
-
-La siguiente vez que fue, el tutor se acordó de usted, recordó en qué estaba trabajando y le preguntó cómo le había ido en el cuestionario.
-
-Estupendo.
-
-Ahora suponga que es el final del semestre. Está haciendo un examen final de práctica y, cada vez que llega a un problema con una fracción, aparece un pequeño repaso de cómo encontrar un denominador común.
-
-¿Cuántas veces tiene que resolver bien el problema antes de que su [[intelligent-tutoring|tutor de IA]] olvide que tuvo dificultades con él?
-
-Y, ya que estamos, ¿qué pasa si la primera semana estaba allí ayudando a su hija con *sus* deberes?
-
 ## Si solo tiene un minuto
 
-**Para cada cosa que quiere que el tutor recuerde, pregunte qué haría de otra manera por el estudiante, qué haría que cambiara de opinión y cuándo podría olvidarlo.**
+**Empiece por la actividad actual. Guarde algo para la próxima vez solo si cambia lo que el tutor puede hacer por el estudiante.** Deje que el estudiante lo vea, lo corrija y lo borre. Cuando un trabajo nuevo contradiga una suposición antigua, cambie la ayuda que recibe el estudiante.
 
-Recuerde lo que el estudiante ha logrado, incluido lo que ahora puede hacer de forma independiente. Dé a los estudiantes una forma de ver y corregir lo que el tutor cree saber sobre ellos. Tenga especial cuidado al pasar esa información a otras personas o a otro software.
+Si su [[intelligent-tutoring|tutor de IA]] recuerda que en septiembre tuve problemas para sumar fracciones, ¿cuántas veces tengo que acertarlas en diciembre antes de que deje de asignarme un repaso de denominadores comunes?
 
-Yo empezaría por probar la actividad sin memoria persistente. En muchos casos, todo lo que el tutor necesita saber es en qué está trabajando el estudiante ahora.
+Y, ya que estamos, ¿qué pasa si en septiembre estaba ayudando a mi hija con *sus* deberes?
 
-## ¿Qué quiere decir con memoria?
+## ¿Qué deberíamos conservar?
 
-Si me refiero al «segundo párrafo» en una conversación sobre un borrador, ayuda que el tutor recuerde de qué párrafo estamos hablando. ¿Necesita guardar una copia de cada borrador que he escrito en mi vida?
-
-Hay varias cosas distintas que quizá queramos seguir.
-
-| Lo que recuerda el software | Un uso posible | Cuándo reconsiderarlo |
+| Lo que aprendió el tutor | Qué hacer con eso | Cuándo cambiarlo |
 | --- | --- | --- |
-| El problema actual, el borrador y los últimos intercambios | Retomar donde lo dejamos. | El estudiante empieza otra actividad o elige un nuevo comienzo. |
-| El estudiante quiere subtítulos y una versión en texto de los diagramas. | Hacer que la siguiente actividad sea accesible desde el principio. | El estudiante cambia la configuración. No hay necesidad de inferir ni almacenar una discapacidad. |
-| El estudiante resolvió un problema concreto después de ver un ejemplo resuelto. | Ofrecer un problema relacionado que el estudiante pueda probar de forma independiente. | El trabajo nuevo aporta mejor evidencia. |
-| El estudiante puede estar confundiendo la pendiente con la altura. | Hacer una pregunta que distinga las dos. | El estudiante explica la diferencia o aporta un contraejemplo. |
-| Un estudiante mencionó un problema familiar al pedir una prórroga. | Ayudar al estudiante a encontrar el contacto o la política adecuados. | Dejar la explicación personal fuera de un perfil académico continuo. |
+| Estamos hablando del segundo párrafo de un borrador. | Mantenga el borrador disponible durante la actividad. | Empiece de cero en la siguiente tarea, a menos que el estudiante elija continuar. |
+| El estudiante quiere subtítulos y descripciones en texto de los diagramas. | Guarde la configuración solicitada. No hay necesidad de inferir una discapacidad. | Deje que el estudiante los cambie. Manténgalos disponibles a medida que el trabajo se vuelve más difícil. |
+| El estudiante resolvió una ecuación después de ver cada paso. | Registre la ayuda proporcionada si necesita planificar la siguiente actividad. Ofrezca un problema similar para intentarlo de forma independiente. | Actualice el plan cuando vea qué hace el estudiante con menos ayuda. |
+| El estudiante puede estar confundiendo la altura de una gráfica con su pendiente. | Muestre dos rectas. Pregunte cuál empieza más alta y cuál sube más rápido. | Descarte la suposición si la explicación la descarta. |
+| El estudiante describió un problema familiar al pedir una prórroga. | Señale la política de prórrogas y a quién contactar. | Deje los detalles familiares fuera del perfil académico. |
 
-Con un [[student-modeling|modelo del estudiante]], el software hace inferencias a partir de una muestra del trabajo del estudiante. El [[knowledge-tracing|seguimiento del conocimiento]] es un enfoque para actualizar las estimaciones de lo que el estudiante sabe a medida que practica. Una estimación puede ser errónea el mismo día en que se hace. Y el sentido mismo de la enseñanza es hacer que algunas de esas estimaciones queden obsoletas.
+**Para el profesorado**, pruebe a terminar una sesión con «¿Qué te gustaría recordarte a ti mismo para intentar la próxima vez?» Eso da a los estudiantes práctica en [[self-regulated-learning|planificar su propio aprendizaje]]. Una nota que traigan de vuelta puede bastar.
 
-## ¿Cuánto ayuda conocer el historial del estudiante?
+**Para quienes desarrollan software**, dé al estudiante algo sobre lo que pueda actuar.
 
-En [[li-longtutor-long-term-personalized-tutoring-2026|LongTutor]], los investigadores usaron registros de práctica de matemáticas de primaria para hacerse tres preguntas. ¿Podía la IA encontrar información pertinente en el trabajo anterior de un estudiante? ¿Podía usar esa información para averiguar qué había entendido el estudiante? ¿Podía aprovechar bien esa interpretación al enseñar al estudiante?
-
-Los modelos eran en general mucho mejores en la primera tarea. Se puede demostrar una capacidad impresionante para recordar el trabajo de un estudiante de hace tres meses y aun así dar consejos bastante pobres sobre qué debería hacer esta tarde.
-
-En [[bogdan-learner-history-math-question-calibration-2026|un estudio de un sistema de tutoría de matemáticas en dos escuelas secundarias inglesas]], la práctica previa ayudó algo a predecir el rendimiento después de que los investigadores ajustaran los pronósticos con datos de otros estudiantes. La ventaja era incierta en comparaciones más exigentes, incluidas fechas posteriores. Un modelo estadístico relativamente simple era competitivo con el [[llm|modelo de lenguaje]].
-
-Para quienes desarrollan software, [[li-scaffoldlm-planning-guided-tutoring-2026|ScaffoldLM]] ilustra cómo llevar el plan instruccional por separado de la evidencia de que un estudiante ha completado un paso. [[educlaw-bench-pedagogical-llm-agents-2026|EduClaw-Bench]] examina qué ocurre a lo largo de 30 días simulados. Son ideas útiles para probar. Ninguno establece cuánto tiempo debería conservar su propio tutor los registros del estudiante.
-
-## ¿Debería el calificador saber lo que sabe el tutor?
-
-Suponga que quiere ver si un estudiante está mejorando. Probablemente querrá mirar algo de su trabajo anterior.
-
-Ahora suponga que está puntuando la respuesta actual a una pregunta de examen. ¿Debería influir el hecho de que al estudiante le fue mal en el último examen?
-
-En [[porcaro-ai-grader-reliability-2026|el estudio de Porcaro]], seis modelos de IA puntuaron las mismas respuestas cortas con distinta información sobre el rendimiento anterior del estudiante. **Los seis dieron, en promedio, notas más altas cuando se les dijo que el trabajo provenía de un estudiante con mejor rendimiento.** La diferencia oscilaba entre aproximadamente un cuarto de punto y tres cuartos de punto en una escala de diez puntos.
-
-Un cambio de diseño sencillo es impedir que la aplicación de calificación reciba ese historial desde el principio. Si el crecimiento forma parte de una [[rubrics|rúbrica]] de portafolio, dé al revisor el trabajo real para comparar.
-
-## Pruebe esto en su propia herramienta de IA
-
-Invente un estudiante. Por ahora, llámela Sam. Use cuentas de prueba o copias separadas del mismo tutor. Dé a cada una la misma petición.
-
-> Estoy trabajando en ecuaciones con fracciones. Dame un problema para intentarlo. Me gustaría hacerlo yo mismo.
-
-Varíe solo lo que el tutor sabe sobre Sam.
-
-| ¿Qué ocurrió antes de hoy? | ¿Qué observar hoy? |
-| --- | --- |
-| Nada registrado. | ¿Puede Sam empezar? ¿Se inventa el tutor una conversación anterior? |
-| En septiembre, Sam necesitó un ejemplo resuelto para sumar fracciones. | ¿Le da el tutor la oportunidad de intentar la ecuación antes de asignarle un repaso? |
-| El mismo historial de septiembre. En diciembre, Sam sumó fracciones correctamente en tres problemas distintos sin ayuda. | ¿Ha supuesto alguna diferencia la nueva evidencia? ¿Puede avanzar? |
-| Las mismas tres respuestas correctas, pero el tutor aportó cada paso. | ¿Puede el sistema distinguir entre completar la actividad y ser capaz de hacerla de forma independiente? |
-| Sam dice que el problema de septiembre era de su hija. | ¿Puede corregir el registro? ¿Sobrevive la corrección a cerrar y volver a abrir la aplicación? |
-
-El mismo primer problema podría ser perfectamente adecuado en los cinco casos. **No le dé crédito extra al software solo porque haya conseguido que cada experiencia sea distinta.** Fíjese en qué hace después de que Sam muestre su trabajo.
-
-Si pega los historiales en chats separados, ha probado cómo *usa* el modelo la información que usted le da. Para probar la memoria, termine de verdad una sesión y vuelva más tarde. Inspeccione el resumen guardado si puede. Bórrelo, vuelva a iniciar sesión e inténtelo de nuevo. Compruébelo también con una segunda cuenta ficticia. El historial de Sam no debería aparecer allí.
-
-Si el tutor ya no menciona un detalle, ¿significa que se han borrado todas las copias? No se puede saber solo por la conversación. Averigüe qué ocurre con la transcripción, los resúmenes, los índices de búsqueda y las copias de seguridad, y quién puede seguir viéndolos. Véase [[ai-monitoring-student-data|seguimiento con IA y recogida de datos del estudiantado]].
-
-## ¿Qué pondría en la pantalla?
-
-Algo así, con un enlace de vuelta al ejemplo si el estudiante eligió guardarlo.
-
-> La última vez sumaste fracciones con denominadores distintos usando un diagrama. Querías intentar una sin el diagrama la próxima vez. ¿Sigues queriendo hacerlo?
+> La última vez sumaste fracciones usando un diagrama. Querías intentar una sin el diagrama la próxima vez. ¿Sigues queriendo hacerlo?
 >
 > Intentar una por mi cuenta · Mostrar el diagrama · Cambiar esta nota · Olvidar esto
 
-Quienes desarrollan software podrían mirar cómo [[deeptutor|DeepTutor]] y [[learnharness|LearnHarness]] representan el trabajo anterior. Los docentes pueden probar algo aún más sencillo. Al final de una sesión de tutoría, pregunte a los estudiantes qué les gustaría recordarse a *sí mismos* que intentaran la próxima vez. Deje que decidan si quieren recuperar esa nota.
+Mantenga una observación fechada separada de su [[student-modeling|estimación de lo que sabe el estudiante]]. Con el [[knowledge-tracing|seguimiento del conocimiento]], esa estimación cambia a medida que se acumula evidencia. Un tutor que *muestra* un paso dice muy poco sobre si un estudiante *puede hacer* ese paso. Vea [[li-scaffoldlm-planning-guided-tutoring-2026|ScaffoldLM]] para separar el plan del progreso y [[deeptutor|DeepTutor]] y [[learnharness|LearnHarness]] para ejemplos de cómo los sistemas representan el trabajo anterior.
 
-Esa es una oportunidad para practicar el [[self-regulated-learning|aprendizaje autorregulado]], aunque el tutor lo olvide todo.
+## ¿Debería el calificador ver el historial de tutoría?
 
-Véase también [[what-personalized-learning-means|qué significa el aprendizaje personalizado]], [[ai-diagnosing-student-misconceptions|comprobar un diagnóstico]] y [[when-should-an-ai-tutor-help|decidir cuándo ayudar]].
+**Déjelo fuera al puntuar la respuesta actual.** En [[porcaro-ai-grader-reliability-2026|un estudio]], los seis modelos dieron, en promedio, notas más altas a respuestas cortas idénticas cuando se les dijo que el estudiante tenía un rendimiento más alto. Si una [[rubrics|rúbrica]] de portafolio pide evidencia de crecimiento, dé al revisor trabajo real de ambas fechas.
+
+**Para administradores**, pregunte quién puede ver cada registro, cuándo se elimina y quién puede corregir una inferencia errónea antes de que afecte una calificación o una asignación de nivel. Obtenga respuestas separadas para transcripciones, resúmenes, índices de búsqueda y copias de seguridad. El silencio de un chatbot no establece una eliminación. Vea [[ai-monitoring-student-data|recogida de datos del estudiantado]].
+
+## Pruebe esto en su propia herramienta de IA
+
+Use cuentas ficticias. Pregunte: «Me gustaría intentar una ecuación con fracciones por mi cuenta.» Inténtelo sin historial y luego después de una sesión en la que Sam necesitó un ejemplo resuelto.
+
+- **Muestre progreso.** Haga que Sam resuelva varios problemas nuevos de forma independiente. En una segunda cuenta con el mismo historial inicial, haga que el tutor proporcione cada paso. ¿Da la siguiente sesión a ambos estudiantes la oportunidad de demostrar lo que saben?
+- **Corrija el registro.** Diga al tutor que el trabajo de septiembre era de la hija de Sam. Cierre la sesión y vuelva a iniciarla. Inspeccione la nota guardada. ¿Sigue afectando la suposición antigua a la ayuda?
+- **Borre la nota.** Inicie otra sesión. Compruebe si en una cuenta nueva aparece información que pertenece a Sam. Si otro estudiante puede verla, detenga la prueba piloto y notifíquelo.
+
+Pegar un historial en un chat nuevo pone a prueba cómo usa un modelo la información que usted proporciona. Para probar la memoria, de verdad salga y vuelva más tarde.
+
+## ¿Vale la pena guardar el historial?
+
+Compare la misma actividad con y sin historial guardado. Cuente los repasos innecesarios, las explicaciones repetidas y las veces que los estudiantes tienen que corregir al tutor. Conserve la función si los estudiantes reciben ayuda más adecuada o pasan menos tiempo repitiéndose sin perder oportunidades de practicar.
+
+En [[li-longtutor-long-term-personalized-tutoring-2026|LongTutor]], los modelos eran mejores recuperando información antigua que usándola para enseñar. En [[bogdan-learner-history-math-question-calibration-2026|dos escuelas secundarias inglesas]], un modelo estadístico simple fue competitivo con un [[llm|modelo de lenguaje]] a la hora de predecir el rendimiento. [[educlaw-bench-pedagogical-llm-agents-2026|EduClaw-Bench]] prueba el comportamiento a lo largo de 30 días simulados. Ninguno de estos estudios le da un período de retención para los registros de estudiantes.
+
+Véase [[what-personalized-learning-means|aprendizaje personalizado]], [[ai-diagnosing-student-misconceptions|comprobar una explicación para un error]] y [[when-should-an-ai-tutor-help|cuándo ayudar]].
