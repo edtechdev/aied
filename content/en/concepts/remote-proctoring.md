@@ -1,7 +1,7 @@
 ---
 title: Remote Proctoring
 created: "2026-08-20T04:50:00-04:00"
-updated: "2026-12-15T20:30:00-05:00"
+updated: "2026-12-19T10:25:39-05:00"
 type: concept
 pedagogy: [online-teaching-and-learning]
 assessment: [process-oriented-assessment, remote-proctoring, summative-assessment, academic-integrity]
@@ -10,11 +10,15 @@ level: [higher ed]
 confidence: high
 reviewed_by: [editor]
 connected_concepts: [anxiety-and-stress, academic-integrity, summative-assessment, assessment, automated-assessment, online-teaching-and-learning, ai-misuse-learning-harm, privacy, equity-in-ai-education, digital-divide, student-experience, trust, governance, legal-issues-and-risks, higher-ed]
-connected_articles: [corbin-ai-glasses-wearable-ai-assessment-2026, automated-online-exam-proctoring-decade-review-2026, academic-dishonesty-automated-proctoring-ai-2026, biology-degree-integrity-genai-cheating-2026, harerimana-remote-proctoring-nursing-scoping-2026, akcapinar-ai-cheating-risk-lms-prediction-2026]
+connected_articles: [corbin-ai-glasses-wearable-ai-assessment-2026, automated-online-exam-proctoring-decade-review-2026, academic-dishonesty-automated-proctoring-ai-2026, biology-degree-integrity-genai-cheating-2026, harerimana-remote-proctoring-nursing-scoping-2026, akcapinar-ai-cheating-risk-lms-prediction-2026, chibwinja-agentic-ai-exam-proctoring-2026]
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1214
     role: revision
     date: "2026-12-15"
+    agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: revision
+    date: "2026-12-19"
     agent: hermes-agent
 ---
 
@@ -60,6 +64,7 @@ Remote proctoring exists on a spectrum. **Online proctoring** typically involves
 - **Instructors see no benefit from proctoring exams taken outside class.** [[biology-degree-integrity-genai-cheating-2026|Chan et al. (2026)]] surveyed 56 instructors (47% response rate) in one [[biology-education|biology]] department after coding all 38 syllabi of its core required courses, and asked them to rate each graded category they use for vulnerability to academic dishonesty (0 = minimally to 4 = highly vulnerable). Proctored and unproctored outside-of-class exams were rated *identically* at a median of 3 (moderately vulnerable), while in-person proctored exams were the only category rated minimally vulnerable (median 0) and were significantly less vulnerable than every other category (p_adj < .01). Because lockdown browsers were available for outside-of-class exams, the result is a perception that the tools did not reduce exposure — consistent with the review evidence above that online proctoring is effective only unevenly, and with the documented anxiety, privacy, and false-accusation costs that make the trade-off contested. The stakes are visible in the same study's point accounting: outside-of-class exams carried a mean of 54.2% of the grade in the in-person courses that used them and 59.2% in online courses, where every offering relied on them.
 - A scoping review of remote proctoring in [[nursing-education|nursing]] [[assessment|student assessment]] maps a spectrum of modalities rather than a single practice — live human invigilation (ProctorU), AI browser-extension proctoring with webcam, microphone and behavior flagging (Honorlock), webcam-plus-lockdown-browser monitoring (Respondus Monitor), an institutionally deployed mobile invigilation app, and fixed test-center desktops under central surveillance. The review argues the diversity reflects disparities in infrastructure and institutional capacity rather than a shared standard. Only six studies met its inclusion criteria (1,567 nursing students in the USA, the UK, Southern Africa and Egypt), and none was published before 2021. What the review establishes is that surveillance produces deterrence *perceptions* and a heavy faculty review burden. The 98–100% agreement that webcam monitoring and lockdown browsers deter cheating is [[self-report-measures|self-report]] from one graduate nurse practitioner program, high-risk AI alerts were rare at no more than 5%, yet frequent minor alerts produced false positives requiring time-intensive review, and South African lecturers reported continued dishonesty under active monitoring. The one comparative performance study points the other way — an in-person proctored cohort scored significantly higher on the HESI Exit Exam and NCLEX readiness than the ProctorU cohort — and the review treats the link between surveillance and more honest learning as an open question rather than a settled benefit.([[harerimana-remote-proctoring-nursing-scoping-2026|Harerimana et al., 2026]])
 - **A proctored, face-to-face exam still produced 44.2% high-risk students.** In an [[cs-education|Introduction to Programming]] course at a Turkish public university, 23 of 52 first-year students were labeled high-risk from exam logs recording copy, focus-loss and right-click events, although the exam was proctored and taken in a computer laboratory; the same study predicts that risk from early-semester LMS traces rather than from in-exam behavior.([[akcapinar-ai-cheating-risk-lms-prediction-2026|Akçapınar, 2026]])
+- **Agentic coordination is proposed as an oversight layer, not a replacement for human judgment.** Chibwinja and Mtonga (2026) review AI proctoring evidence and propose a four-layer model in which specialized monitoring agents, an accessibility and fairness agent, and an orchestrating agent prepare evidence for human invigilators, who keep final decision authority. The review notes that automated alerts can misread accommodations or connectivity failures as misconduct and that agentic monitoring remains untested in real examinations ([[chibwinja-agentic-ai-exam-proctoring-2026|Chibwinja and Mtonga, 2026]]).
 
 ## Recommended directions
 
