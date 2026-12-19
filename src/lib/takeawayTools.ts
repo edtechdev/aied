@@ -1,16 +1,16 @@
 // The opening prediction belongs to takeaways. All FAQs use faqHandouts for printing.
 const OPTIONS = [
-  'The general-purpose chatbot group would outperform both other groups.',
-  'The specially designed AI tutor group would outperform the no-AI group.',
-  'Both AI groups would score significantly lower than the no-AI group.',
-  'The general-purpose chatbot group would score lower than the no-AI group, with no significant difference between the specially designed tutor and no-AI groups.',
+  'The chatbot group would score higher than the no-AI group. The tutor group would show no significant difference.',
+  'The tutor group would score higher than the no-AI group. The chatbot group would show no significant difference.',
+  'The tutor group would score lower than the no-AI group. The chatbot group would show no significant difference.',
+  'The chatbot group would score lower than the no-AI group. The tutor group would show no significant difference.',
 ];
 
 const FEEDBACK = [
-  'Practice scores made the chatbot look strong. On the exam without AI it scored 17 percent below the group that never used AI, so completing the problems did not carry over.',
-  'The tutor group gained 127 percent on practice and then did not differ significantly from the group that never used AI. Better practice alone cannot show an independent gain.',
-  'Only the general chatbot group fell below the no-AI group. The tutor group was statistically indistinguishable from it on the exam.',
-  'That is what happened: the chatbot group scored 17 percent below the no-AI group, and the tutor group showed no significant difference. Same model, different design. Which part of your own assignment would you still be practicing?',
+  'The chatbot group scored 48 percent higher than the no-AI group on practice problems but 17 percent lower on the exam. The tutor group showed no significant difference on the exam.',
+  'The tutor group scored 127 percent higher than the no-AI group on practice problems. On the exam, that difference was no longer significant, and the chatbot group scored 17 percent lower than the no-AI group.',
+  'The tutor group’s exam scores did not differ significantly from the no-AI group’s. The chatbot group scored 17 percent lower than the no-AI group on the exam.',
+  'That is what happened. The chatbot group scored 17 percent lower than the no-AI group on the exam. The tutor group showed no significant difference. Both tools used the same model. Which parts of your own assignment would each tool let you practice?',
 ];
 
 function el<K extends keyof HTMLElementTagNameMap>(tag: K, props: Record<string, string> = {}, text?: string) {
