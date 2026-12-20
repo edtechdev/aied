@@ -1,7 +1,7 @@
 ---
 title: "The generative AI learning penalty: Evidence from Chinese secondary education"
 created: "2026-08-19T17:12:00-04:00"
-updated: "2026-12-20T12:49:00-05:00"
+updated: "2026-12-20T13:23:00-05:00"
 type: article
 foundations: [cognitive-offloading, reducing-ai-misuse]
 pedagogy: [active-learning]
@@ -30,7 +30,24 @@ ai_assist:
 ---
 > **Synthesis:** Strömberg, Lei, and Wu (2026) provide large-scale quasi-experimental evidence of a **"[[generative-ai|generative AI]] learning penalty."** Using a multi-year panel of tens of thousands of Chinese secondary students in grades 7–12, they exploit staggered generative-AI adoption in a difference-in-differences design. AI adoption raises homework scores and cuts homework completion time, but *lowers* monthly [[summative-assessment|closed-book exam]] scores within six months, and high-stakes entrance-exam scores only after about two years. The learning losses are concentrated among the large majority of AI users whose behavior indicates **homework outsourcing**; AI users who keep homework time comparable to non-users learn as efficiently.
 
-> **Availability note (2026-12-20):** This working paper is no longer available on SSRN and is currently under review. SSRN's record states that the paper is under review or has been removed at the request of the author, SSRN, or the rights holder; no public statement explaining the review has been found. Other versions remain available as a CEPR discussion paper, the authors' VoxEU column (4 September 2026), and a PDF in the NBER conference archive. An asterisk (*) after a mention of this article elsewhere on the site marks that it is currently unavailable.
+## Availability notice
+
+The SSRN working paper is no longer available and is currently under review. SSRN's record states that the paper is under review or has been removed at the request of the author, SSRN, or the rights holder; no public statement explaining the review has been found. Other versions remain available as [CEPR discussion paper](https://cepr.org/publications/dp21577), the authors' [VoxEU column (4 September 2026)](https://cepr.org/voxeu/columns/generative-ai-learning-penalty-secondary-school), and a [PDF in the NBER conference archive](https://conference.nber.org/conf_papers/f240545.pdf). An asterisk (*) after a mention of this article elsewhere on the site marks that it is currently unavailable.
+
+### Similar studies in the knowledge base
+
+1. [Generative AI without guardrails can harm learning: Evidence from high school mathematics](https://edtechdev.github.io/aied/articles/generative-ai-guardrails-harm-learning/) — Nearly a thousand high-school students; unguarded GPT-4 practice raised practice scores but left students worse on the unassisted closed-book exam, while guardrailed hint-only tutoring removed the harm.
+2. [ChatGPT as a cognitive crutch: Evidence from a randomized controlled trial on knowledge retention](https://edtechdev.github.io/aied/articles/barcaui-chatgpt-cognitive-crutch-knowledge-retention-2025/) — Undergraduates; the ChatGPT group scored lower than traditional learners on a surprise retention test weeks later.
+3. [Faster Completion, Less Learning: Generative AI Reduced Study Time on Math Problems and the Knowledge They Build](https://edtechdev.github.io/aied/articles/generative-ai-reduced-study-time-math/) — Millions of ALEKS interactions; proctored retention odds declined while AI-susceptible study time fell.
+4. [Your Programming Students’ Cognition with ChatGPT: Higher Performance, Lower Retention, and Reduced Ownership](https://edtechdev.github.io/aied/articles/chatgpt-programming-performance-retention-ownership-2026/) — AI-assisted students scored much higher on coding but recalled less immediately and two days later.
+5. [Fast and Forgettable: A Controlled Study of Novices’ Performance, Learning, Workload, and Emotion in AI-Assisted and Human Pair Programming Paradigms](https://edtechdev.github.io/aied/articles/gardella-copilot-fast-forgettable-2026/) — Novices; Copilot made them faster in the session, but a week later they learned less than peers who paired with a human.
+6. [Effects of LLM use and note-taking on reading comprehension and memory: A randomized experiment in secondary schools](https://edtechdev.github.io/aied/articles/kreijkes-llm-note-taking-reading-comprehension-2026/) — Seven English secondary schools; note-taking beat the chatbot on every closed-book test three days later, even though students preferred the chatbot.
+7. [Layer-sensitive cognitive offloading in generative AI-assisted writing: Supported performance and independent no-AI outcomes](https://edtechdev.github.io/aied/articles/layer-sensitive-cognitive-offloading-writing-2026/) — Chinese undergraduates; open AI collaboration produced the highest supported-writing scores but the lowest end-of-term independent no-AI performance.
+8. [Do AI Learning Modes Improve Learning Outcomes? An Empirical Study in AI Education](https://edtechdev.github.io/aied/articles/lyu-ai-learning-modes-gemini-2026/) — Students using Gemini’s Guided Learning completed more while the tool was available but scored lower on an immediate individual post-test taken without it.
+9. [The impact of large language models on programming education and student learning outcomes](https://edtechdev.github.io/aied/articles/jost-llm-programming-education-learning-outcomes/) — Students; LLM use was negatively correlated with grades on a later assignment where LLM use was prohibited.
+10. [Examining the Usage of Generative AI Models in Student Learning Activities for Software Programming](https://edtechdev.github.io/aied/articles/chen-genai-programming-understanding-2026/) — Beginners using ChatGPT passed more generated tests but gave weak explanations of their own solutions.
+11. [Exploring a possible algorithmic fluency illusion in AI-assisted L2 writing](https://edtechdev.github.io/aied/articles/almashour-algorithmic-fluency-illusion-l2-writing-2026/) — AI-supported revision raised rubric scores, but students’ confidence outran their writing produced independently 7–14 days later.
+12. [The Effects of Course-Integrated AI Tutoring on Student Performance and Engagement: A Randomized University Trial](https://edtechdev.github.io/aied/articles/liu-course-integrated-ai-tutoring-rct-2026/) — Undergraduates; access to a course-integrated AI tutor lowered final grades in matched-course sections, though this is a course-grade outcome rather than a no-AI post-test.
 
 ## Key Findings
 - **Task productivity diverges sharply from learning:** generative AI boosts homework performance (scores +18%, completion time −30%, from 64 to 45 min) while *reducing* closed-book exam performance (−20% of baseline mean, ≈1.4 SD) within six months.
