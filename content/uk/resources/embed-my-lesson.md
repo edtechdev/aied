@@ -8,7 +8,7 @@ url: https://embed-my.org/
 source_code: https://github.com/embed-my/website
 author: "Missing Elements"
 author_url: https://embed-my.org/support/
-resource_type: [application]
+resource_type: [application, developer tool]
 access: [free]
 license: "MIT (site and H5P Toolkit); the H5P runtime the play page loads is GPL-3.0, and each H5P library keeps its own license"
 last_verified: "2026-12-13"

@@ -6,7 +6,7 @@ type: resource
 summary: "انتشار متن‌باز MAIC: یک کلاس چندعاملی که یک موضوع یا سند را به اسلاید، آزمون، شبیه‌سازی تعاملی و فعالیت پروژه‌محور بدل می‌کند و آن را با معلمان و هم‌کلاسی‌های AI عرضه می‌کند."
 url: https://github.com/THU-MAIC/OpenMAIC
 author: "Tsinghua University MAIC team"
-resource_type: [custom app builder, developer tool, collection of tools]
+resource_type: [custom app builder, developer tool, collection of tools, agent skill]
 access: [free]
 license: "MIT"
 last_verified: "2026-09-20"

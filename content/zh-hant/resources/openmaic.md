@@ -9,7 +9,7 @@ type: resource
 summary: "MAIC 的開源釋出版本：一套多代理教室，能把一個主題或文件變成投影片、測驗、互動式模擬與專題式活動，並由 AI 教師與 AI 同學實際授課。"
 url: https://github.com/THU-MAIC/OpenMAIC
 author: "Tsinghua University MAIC team"
-resource_type: [custom app builder, developer tool, collection of tools]
+resource_type: [custom app builder, developer tool, collection of tools, agent skill]
 access: [free]
 license: "MIT"
 last_verified: "2026-09-20"

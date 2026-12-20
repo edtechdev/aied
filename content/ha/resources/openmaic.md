@@ -9,7 +9,7 @@ type: resource
 summary: "Sakin buɗaɗɗen tushen MAIC: aji mai wakilai da yawa wanda ke juya wani batu ko daftarin aiki zuwa faifai, tambayoyi, kwaikwayo masu muʼamala da ayyukan da suka dogara kan aiki, wanda malamai na AI da abokan karatu ke gabatarwa."
 url: https://github.com/THU-MAIC/OpenMAIC
 author: "Tsinghua University MAIC team"
-resource_type: [custom app builder, developer tool, collection of tools]
+resource_type: [custom app builder, developer tool, collection of tools, agent skill]
 access: [free]
 license: "MIT"
 last_verified: "2026-09-20"

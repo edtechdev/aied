@@ -5,7 +5,7 @@ type: resource
 summary: "Versiunea open-source a MAIC: o clasă multi-agent care transformă un subiect sau un document în slide-uri, quiz-uri, simulări interactive și activități pe proiect, predate de profesori și colegi IA."
 url: https://github.com/THU-MAIC/OpenMAIC
 author: "Tsinghua University MAIC team"
-resource_type: [custom app builder, developer tool, collection of tools]
+resource_type: [custom app builder, developer tool, collection of tools, agent skill]
 access: [free]
 license: "MIT"
 last_verified: "2026-09-20"

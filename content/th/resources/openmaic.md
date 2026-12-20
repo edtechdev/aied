@@ -6,7 +6,7 @@ type: resource
 summary: "การเปิดเผยซอร์สโค้ดของ MAIC ห้องเรียนหลายเอเจนต์ที่เปลี่ยนหัวข้อหรือเอกสารให้เป็นสไลด์ แบบทดสอบ การจำลองแบบโต้ตอบ และกิจกรรมแบบโครงงาน ซึ่งส่งมอบโดยครู AI และเพื่อนร่วมชั้น AI"
 url: https://github.com/THU-MAIC/OpenMAIC
 author: "Tsinghua University MAIC team"
-resource_type: [custom app builder, developer tool, collection of tools]
+resource_type: [custom app builder, developer tool, collection of tools, agent skill]
 access: [free]
 license: "MIT"
 last_verified: "2026-09-20"

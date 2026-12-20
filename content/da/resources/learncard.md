@@ -8,7 +8,7 @@ url: https://learncard.com/
 source_code: https://github.com/learningeconomy/LearnCard
 author: "Learning Economy Foundation"
 author_url: https://www.learningeconomy.io/
-resource_type: [application, developer tool]
+resource_type: [application, developer tool, agent skill]
 access: [free]
 license: "MIT (LearnCard SDK and app)"
 last_verified: "2026-12-13"
