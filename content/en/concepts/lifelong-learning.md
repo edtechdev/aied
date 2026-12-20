@@ -1,7 +1,7 @@
 ---
 title: Lifelong Learning
 created: "2026-05-09T10:44:35-04:00"
-updated: "2026-12-15T07:57:47-05:00"
+updated: "2026-12-20T17:09:15-05:00"
 type: concept
 pedagogy: [lifelong-learning, professional-training, scaffolding]
 technology: [adaptive-learning, generative-ai, intelligent-tutoring, llm, personalized-learning]
@@ -9,11 +9,15 @@ level: [higher ed, k 12]
 confidence: medium
 reviewed_by: [editor]
 connected_concepts: [self-directed-learning, adult-learning, professional-training, personalized-learning, adaptive-learning, self-regulated-learning, metacognition, equity-in-ai-education, higher-ed, educational-development, scaffolding, intelligent-tutoring, cognitive-offloading]
-connected_articles: [ai-adult-learning-guidelines-dis2026, ai-guided-learning-audiovideo-2026, learnity-graphs-lifelong-learning-framework-2026, andragogy-cognitive-delegation-genai-2026, ai-lifelong-learning-policy, community-centered-ai-education-adults, cognitive-commons-ai-expertise-regeneration, kim-ai-andragogy-2026]
+connected_articles: [ai-adult-learning-guidelines-dis2026, ai-guided-learning-audiovideo-2026, learnity-graphs-lifelong-learning-framework-2026, andragogy-cognitive-delegation-genai-2026, ai-lifelong-learning-policy, community-centered-ai-education-adults, cognitive-commons-ai-expertise-regeneration, kim-ai-andragogy-2026, paul-mediated-intergenerational-skill-transfer-enhancing-2026]
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1214
     role: revision
     date: "2026-12-15"
+    agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-20"
     agent: hermes-agent
 ---
 
@@ -32,6 +36,8 @@ ai_assist:
 Lifelong learning refers to continuous education throughout life — upskilling, reskilling, [[educational-development|professional development]], and informal learning beyond formal degrees. AI is increasingly central to this, both as a tool that supports adult learners and as a force that changes the skills adults must continually update.
 
 Whether adults keep what they learn is the [[deskilling|deskilling]] question asked across a career.
+
+[[paul-mediated-intergenerational-skill-transfer-enhancing-2026|Paul et al. (2026)]] extend that lifespan picture to older adults as mentors. In interviews with 14 participants aged 60 to 75 in Indian metropolitan cities, willingness to mentor younger learners was widespread, while some hesitation about sustained digital use reflected health and energy constraints rather than literacy alone. The proposed AI-mediated hub was not tested with younger learners, so the contribution is a mentor-side design brief for intergenerational learning rather than evidence of skill transfer.
 
 ## How lifelong learning appears in the research
 

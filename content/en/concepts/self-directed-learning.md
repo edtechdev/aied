@@ -2,7 +2,7 @@
 connected_resources: [matt-pocock-skills]
 title: Self-Directed Learning
 created: "2026-08-20T06:35:00-04:00"
-updated: "2026-12-20T14:59:56-05:00"
+updated: "2026-12-20T17:09:15-05:00"
 source_updated: "2026-12-09T12:30:00-05:00"
 type: concept
 foundations: [agency]
@@ -12,7 +12,7 @@ level: [higher ed, adult learning]
 confidence: high
 reviewed_by: [editor]
 connected_concepts: [self-regulated-learning, agency, self-efficacy, motivation, metacognition, cognitive-offloading, ai-misuse-learning-harm, ai-literacy, adult-learning, lifelong-learning, higher-ed]
-connected_articles: [scherer-self-directed-genai-use-secondary-2026, genai-thoughtless-use-self-directed-learning-2026, ai-lifelong-learning-policy, self-directed-growth-generative-ai-learning-analytics, genai-educational-outcomes-meta-analysis, andragogy-cognitive-delegation-genai-2026, kim-ai-andragogy-2026, an-goel-self-directed-modeling-2026, llm-goal-selection-self-directed-learning-2026, ma-ai-medical-education-lmic-2026, wang-genai-self-directed-learning-hci-2026, lee-craft-scaffolding-self-directed-learning-2026, pereira-genai-adoption-heis-curriculum-pedagogical-practice-2026, alakabawy-genai-self-directed-learning-design-thinking-2026]
+connected_articles: [scherer-self-directed-genai-use-secondary-2026, genai-thoughtless-use-self-directed-learning-2026, ai-lifelong-learning-policy, self-directed-growth-generative-ai-learning-analytics, genai-educational-outcomes-meta-analysis, andragogy-cognitive-delegation-genai-2026, kim-ai-andragogy-2026, an-goel-self-directed-modeling-2026, llm-goal-selection-self-directed-learning-2026, ma-ai-medical-education-lmic-2026, wang-genai-self-directed-learning-hci-2026, lee-craft-scaffolding-self-directed-learning-2026, pereira-genai-adoption-heis-curriculum-pedagogical-practice-2026, alakabawy-genai-self-directed-learning-design-thinking-2026, eyal-self-regulated-self-determined-learning-2026]
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1214
     role: revision
@@ -70,6 +70,8 @@ The research documents both sides of the GenAI–SDL relationship.
 ## The SDL–SRL distinction in practice
 
 Because SDL emphasizes learner-initiated direction, interventions to protect it focus on preserving [[agency|agency]] and self-efficacy rather than merely regulating moment-to-moment behavior. The evidence that thoughtless AI use erodes motivation and self-efficacy — the psychological resources SDL depends on — suggests that promoting [[ai-literacy|responsible AI use]] is not just an integrity issue but a developmental one: protecting students' capacity to direct their own learning.
+
+[[eyal-self-regulated-self-determined-learning-2026|Eyal and Koloshi-Minsker (2026)]] add a heutagogical distinction to that SDL–SRL boundary. In a qualitative secondary analysis of 304 reflection units from 75 preservice teachers in an asynchronous course, most learners regulated their work inside an instructor-defined structure while still depending on the instructor for goals, pathways, products and evaluative criteria. They map those gaps to differentiated GenAI scaffold roles, including a strategic planner, Socratic tutor, simulated peer and resilience coach, and treat the framework as a design output rather than tested evidence.
 
 ## AI Extraction Scaffolding Research-Based Learning
 

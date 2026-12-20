@@ -1,7 +1,7 @@
 ---
 title: "Retrieval, Spacing and Interleaving"
 created: "2026-09-18T12:20:00-04:00"
-updated: "2026-12-15T17:05:00-05:00"
+updated: "2026-12-20T17:09:15-05:00"
 type: concept
 pedagogy: [desirable-difficulties, metacognition, self-regulated-learning, mastery-learning, prior-knowledge, transfer-of-learning]
 foundations: [cognitive-offloading]
@@ -13,11 +13,15 @@ page_kind: [synthesis]
 confidence: high
 reviewed_by: [editor]
 connected_concepts: [pedagogical-patterns, desirable-difficulties, cognitive-psychology, prior-knowledge, metacognition, self-regulated-learning, mastery-learning, knowledge-tracing, cognitive-offloading, transfer-of-learning, formative-assessment, productive-failure, learners]
-connected_articles: [adaptive-pretesting-retention, memdora-ai-spaced-repetition, llm-interaction-depth-task-quality-recall-2026, rachatasumrit-example-problem-ratio-2026, schuetze-knowledge-tracing-forgetting-2026, bilingual-llm-lecture-companion-srl-2026, student-cheat-sheets-make-or-take, knowloop-confusion-to-consolidation-2026, simulating-learner-task-selection, nie-personavlm-long-term-personalization-2026, learning-to-learn-in-the-age-of-generative-ai-a-scoping-review-and-conceptual-fr, agentic-ai-pedagogical-best-practice-2026, ai-tutor-modality-randomized-field-experiment-2026, pan-chatgpt-prequestions-memory-comprehension-2026]
+connected_articles: [adaptive-pretesting-retention, memdora-ai-spaced-repetition, llm-interaction-depth-task-quality-recall-2026, rachatasumrit-example-problem-ratio-2026, schuetze-knowledge-tracing-forgetting-2026, bilingual-llm-lecture-companion-srl-2026, student-cheat-sheets-make-or-take, knowloop-confusion-to-consolidation-2026, simulating-learner-task-selection, nie-personavlm-long-term-personalization-2026, learning-to-learn-in-the-age-of-generative-ai-a-scoping-review-and-conceptual-fr, agentic-ai-pedagogical-best-practice-2026, ai-tutor-modality-randomized-field-experiment-2026, pan-chatgpt-prequestions-memory-comprehension-2026, karrar-automating-language-input-investigating-effect-2026]
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1214
     role: revision
     date: "2026-12-15"
+    agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-20"
     agent: hermes-agent
 ---
 
@@ -63,6 +67,8 @@ Two further findings sharpen what spacing does and does not yet get right. [[sch
 ### What the evidence does not yet show
 
 Neither applied system has produced retention evidence of its own: the Memdora article reports improved retention relative to traditional spaced-repetition tools, but describes no delayed-interval outcome study behind that claim, and the bilingual lecture companion — which generates flashcards automatically to remove the authoring cost that blocks evidence-based retrieval and spaced practice, while simplifying scheduling to a binary "know it / still learning" rating rather than the graded SM-2 and FSRS algorithms — states plainly that **no learning-outcomes study has been run**, only a pre-registered protocol. The scheduling machinery is better evidenced than the learning it is meant to produce.
+
+[[karrar-automating-language-input-investigating-effect-2026|Karrar et al. (2026)]] test that generation claim directly in a six-week quasi-experiment with 60 EFL undergraduates in Libya. Students who practiced with AI-generated contextual sentence cards in Anki improved more on an analytic speaking test than a control group receiving vocabulary lists, with the advantage attributed to contextualized input plus spaced retrieval. The study is small, bundles generation with spacing and sentence-level retrieval, and reports inconsistent effect sizes, but it shifts the evidence from vocabulary recognition toward productive sentence use.
 
 ## Interleaving
 

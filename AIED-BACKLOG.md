@@ -7,7 +7,7 @@
 > **Scope of this file:** it lists work in progress only — articles whose full text is still being sought, and pages waiting on a source before their practice and limitations sections can be written. Candidates appear here only while they are being pursued, and no outcome is recorded; items judged unsuitable for the knowledge base are tracked outside this repository.
 
 **Last updated:** 2026-12-20
-**Total backlog:** 7 articles awaiting a full text · 589 candidates ranked for a later run · 52 truncated source texts awaiting PDFs · 19 pages awaiting a full text before their practice and limitations sections can be written
+**Total backlog:** 7 articles awaiting a full text · 579 candidates ranked for a later run · 52 truncated source texts awaiting PDFs · 19 pages awaiting a full text before their practice and limitations sections can be written
 
 ## Awaiting full text
 
@@ -54,7 +54,7 @@ pages still need a PDF supplied. They are left intact rather than being declined
 
 ## Ranked for a later run — 2026-12-20 (open-access scan)
 
-Open-access candidates from the 2026-12-20 scan, screened against the wiki and the existing backlog. All 596 candidates are queued here; no per-run cap limits how many may be added to the backlog.
+Open-access candidates from the 2026-12-20 scan, screened against the wiki and the existing backlog. All 586 candidates are queued here; no per-run cap limits how many may be added to the backlog.
 
 - [Automated scoring of constructed responses: BERT performance on near- and far-transfer biochemistry problems](https://doi.org/10.1007/s10956-026-10362-0) — DOI: 10.1007/s10956-026-10362-0
 - [Developing computational thinking in teacher education: a brief experience with coding, robotics, and machine learning](https://doi.org/10.1007/s11423-026-10744-6) — DOI: 10.1007/s11423-026-10744-6
@@ -82,19 +82,9 @@ Open-access candidates from the 2026-12-20 scan, screened against the wiki and t
 - [Changing Student Perceptions and Adoption Readiness for Generative AI Chatbots in Sino-British STEM Education: A Two-Wave Repeated Cross-Sectional Study (2023–2025)](https://doi.org/10.3390/educsci16091358) — DOI: 10.3390/educsci16091358
 - [AI-enhanced legal pedagogy: a case study of generative AI integration in property law courses](https://doi.org/10.1007/s11423-026-10698-9) — DOI: 10.1007/s11423-026-10698-9
 - [Beyond AI Literacy: Exploring Pre-Service Teachers’ Pedagogical and Ethical Reasoning in Generative AI Integration in Education](https://doi.org/10.1177/07356331261479569) — DOI: 10.1177/07356331261479569
-- [Perceptions of artificial intelligence in university student affairs management: a quantitative study at Panzhihua University, China](https://doi.org/10.3389/feduc.2026.1920133) — DOI: 10.3389/feduc.2026.1920133
-- [From self-regulated to self-determined learning: identifying the heutagogical gap and designing GenAI scaffolds in asynchronous higher education](https://doi.org/10.3389/feduc.2026.1895481) — DOI: 10.3389/feduc.2026.1895481
-- [From benchmarking to human–AI collaboration: a systematic review of ChatGPT in translation studies (2022–2025)](https://doi.org/10.3389/feduc.2026.1847081) — DOI: 10.3389/feduc.2026.1847081
-- [Examining AI-assisted writing revision through assignment design and implementation in an undergraduate course](https://doi.org/10.3389/feduc.2026.1879758) — DOI: 10.3389/feduc.2026.1879758
-- [Generative LLMs for educational recommendation](https://doi.org/10.3389/frai.2026.1827553) — DOI: 10.3389/frai.2026.1827553
-- [AI-mediated intergenerational skill transfer: enhancing ESG literacy and sustainable consumption among aging populations](https://doi.org/10.3389/frai.2026.1857373) — DOI: 10.3389/frai.2026.1857373
-- [The illusion of teaching competence in AI-mediated education](https://doi.org/10.3389/feduc.2026.1872857) — DOI: 10.3389/feduc.2026.1872857
-- [Automating language input: investigating the effect of AI-generated contextual flashcards delivered via Anki on EFL learners’ sentence-level fluency](https://doi.org/10.3389/feduc.2026.1862047) — DOI: 10.3389/feduc.2026.1862047
 - [Exploring student use of generative AI in higher education: A dual-institutional study](https://doi.org/10.1007/s10639-026-14100-2) — DOI: 10.1007/s10639-026-14100-2
 - [Performance, interaction, and ethical evaluation in the use of generative artificial intelligence in engineering education](https://doi.org/10.1007/s10639-026-14112-y) — DOI: 10.1007/s10639-026-14112-y
 - [From Experimentation to Integration: How Professional Learning Groups Supported Independent School Teachers’ Use of Generative AI](https://doi.org/10.3390/educsci16081302) — DOI: 10.3390/educsci16081302
-- [AI literacy and subject specialization in pre-service teacher education: a mixed-methods study of dimensional profiles and perceived pedagogical challenges](https://doi.org/10.3389/feduc.2026.1876627) — DOI: 10.3389/feduc.2026.1876627
-- [Pedagogical prompting rather than technical mastery: Generative AI use by English and English-medium instruction teachers](https://doi.org/10.3389/feduc.2026.1901680) — DOI: 10.3389/feduc.2026.1901680
 - [Neither Luddite nor enthusiast: interpreting teachers’ AI use in teaching](https://doi.org/10.3389/feduc.2026.1883017) — DOI: 10.3389/feduc.2026.1883017
 - [How consistent is the algorithm? Examining the intra- and inter-rater reliability of LLM-based writing assessment](https://doi.org/10.3389/feduc.2026.1861960) — DOI: 10.3389/feduc.2026.1861960
 - [From avoidance to adoption: strategies for integrating AI in higher education contexts](https://doi.org/10.3389/feduc.2026.1869723) — DOI: 10.3389/feduc.2026.1869723
