@@ -16,7 +16,7 @@ internal anchors so navigation works inside the reader.
 """
 import argparse
 import os
-import sys, re, glob, subprocess, datetime, json, sys, unicodedata
+import sys, re, glob, subprocess, datetime, json, sys, unicodedata, tempfile
 
 WIKI = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 
@@ -687,6 +687,8 @@ _LOCALIZED_MONTHS = {
            'août', 'septembre', 'octobre', 'novembre', 'décembre'],
     'zh': ['1月', '2月', '3月', '4月', '5月', '6月', '7月',
            '8月', '9月', '10月', '11月', '12月'],
+    'zh-hant': ['1月', '2月', '3月', '4月', '5月', '6月', '7月',
+                '8月', '9月', '10月', '11月', '12月'],
     # Malay and Tagalog write the month in their own language; the order differs,
     # so each gets its own template below rather than the Spanish one.
     'ms': ['Januari', 'Februari', 'Mac', 'April', 'Mei', 'Jun', 'Julai',
@@ -696,7 +698,7 @@ _LOCALIZED_MONTHS = {
 }
 if LOCALE in _LOCALIZED_MONTHS:
     _d = datetime.date.today()
-    if LOCALE == 'zh':
+    if LOCALE in ('zh', 'zh-hant'):
         # Chinese writes the year first: 2026年10月9日, not 10月9日, 2026.
         GENERATED_DATE = f'{_d.year}年{_d.month}月{_d.day}日'
     elif LOCALE == 'fr':
@@ -2002,11 +2004,23 @@ PDF_CSS = os.path.join(os.path.dirname(os.path.abspath(__file__)), 'pdf-style.cs
 # when no glyph is used: naming the CJK faces in the shared sheet added three
 # unused CJK subsets to the English PDF (+208 KB).
 PDF_CSS_ARGS = ['--css=' + PDF_CSS]
-if LOCALE in ('zh', 'ja', 'ko'):
+if LOCALE in ('zh', 'zh-hant', 'ja', 'ko'):
     cjk_css = os.path.join(os.path.dirname(os.path.abspath(__file__)),
                            'pdf-style.cjk.css')
     if os.path.exists(cjk_css):
-        PDF_CSS_ARGS.append('--css=' + cjk_css)
+        # The shared print stack names SC first; swap in this locale's regional
+        # face so zh-hant does not inherit Simplified Chinese glyph shapes.
+        with open(cjk_css, encoding='utf-8') as fh:
+            cjk_text = fh.read()
+        cjk_text = cjk_text.replace('"Noto Serif CJK SC"',
+                                    f'"Noto Serif CJK {CJK_FACE_CODE}"')
+        cjk_text = cjk_text.replace('"Noto Sans CJK SC"',
+                                    f'"Noto Sans CJK {CJK_FACE_CODE}"')
+        local_css = os.path.join(tempfile.gettempdir(),
+                                 f'aied-pdf-style-cjk-{LOCALE}.css')
+        with open(local_css, 'w', encoding='utf-8') as fh:
+            fh.write(cjk_text)
+        PDF_CSS_ARGS.append('--css=' + local_css)
 
 
 def build_pdf():
