@@ -284,6 +284,18 @@ export const VIDEOS: Video[] = [
     articles: [],
   },
   {
+    slug: 'learnharness-github-explained',
+    youtubeId: 'JHiMDvnFQIw',
+    title: 'LearnHarness GitHub Explained: How Deterministic AI Tutoring Forces Active Learning',
+    summary:
+      'A walkthrough of LearnHarness\'s repository and design: a deterministic state machine that probes, plans, teaches and requires learners to explain before advancing, with local sessions, knowledge-graph extraction and the API cost of continuous auditing.',
+    seconds: 420,
+    concepts: [],
+    faqs: [],
+    resources: ['learnharness'],
+    articles: [],
+  },
+  {
     slug: 'omniedu-explained',
     youtubeId: '-tcxhpEET8s',
     title: 'Teaching AI Models to Be Tutors | OmniEdu Explained (arXiv 2609.23088)',
