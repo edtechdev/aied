@@ -6,8 +6,8 @@
 >
 > **Scope of this file:** it lists work in progress only — articles whose full text is still being sought, and pages waiting on a source before their practice and limitations sections can be written. Candidates appear here only while they are being pursued, and no outcome is recorded; items judged unsuitable for the knowledge base are tracked outside this repository.
 
-**Last updated:** 2026-12-18
-**Total backlog:** 7 articles awaiting a full text · 36 candidates ranked for a later run · 52 truncated source texts awaiting PDFs · 19 pages awaiting a full text before their practice and limitations sections can be written
+**Last updated:** 2026-12-20
+**Total backlog:** 7 articles awaiting a full text · 51 candidates ranked for a later run · 52 truncated source texts awaiting PDFs · 19 pages awaiting a full text before their practice and limitations sections can be written
 
 ## Awaiting full text
 
@@ -51,6 +51,26 @@ was either supplied as a PDF and ingested, or logged in the local-only declined-
 The two sections after this note are **not** an article backlog: they track pages already in the
 knowledge base whose saved source text is truncated or missing, and they stay because those
 pages still need a PDF supplied. They are left intact rather than being declined.
+
+## Ranked for a later run — 2026-12-20 (Meet2Learn scan)
+
+Open-access candidates from the 2026-12-20 Meet2Learn scan, screened against the wiki and the existing backlog. Selected as high-value reviews, meta-analyses, and experimental studies; full texts are retrievable but held back by the per-run cap.
+
+- [The design and impacts of collaborative learning analytics dashboards: a systematic review and meta-analysis](https://doi.org/10.1007/s11423-026-10729-5) — DOI: 10.1007/s11423-026-10729-5
+- [From Rationale to Integration: A Systematic Review of Indicators in Student-Facing Learning Analytics Systems in Higher Education](https://doi.org/10.1007/s10758-026-10047-y) — DOI: 10.1007/s10758-026-10047-y
+- [Mapping AI Literacy and AI Teaching Competence for Higher Education Instructors: A Scoping Review of Models, Frameworks, Scales, and Competency Domains](https://doi.org/10.1007/s10758-026-10049-w) — DOI: 10.1007/s10758-026-10049-w
+- [Technology-enhanced and AI-supported instruction: a meta-analysis of student learning outcomes with implications for writing development](https://doi.org/10.3389/feduc.2026.1913614) — DOI: 10.3389/feduc.2026.1913614
+- [AI-assisted data extraction for systematic reviews in education](https://doi.org/10.1007/s11423-026-10710-2) — DOI: 10.1007/s11423-026-10710-2
+- [Enhancing pre-service teachers' GenAI literacy and teaching self-efficacy through teacher-guided GenAI use: a quasi-experimental study](https://doi.org/10.3389/feduc.2026.1955702) — DOI: 10.3389/feduc.2026.1955702
+- [Do Undergraduates Trust Information More from Humans or GenAI? An Experimental Study](https://doi.org/10.55982/openpraxis.18.4.1271) — DOI: 10.55982/openpraxis.18.4.1271
+- [Artificial intelligence-supported flipped learning in information technology education: quasi-experimental evidence on programming performance, learning autonomy, reflective learning, and digital competence](https://doi.org/10.3389/feduc.2026.1907387) — DOI: 10.3389/feduc.2026.1907387
+- [Developing pre-service EFL teachers’ professional competences for digital adaptive learning: a quasi-experimental validation of a training model](https://doi.org/10.3389/feduc.2026.1902394) — DOI: 10.3389/feduc.2026.1902394
+- [Storytelling and educational robotics in literature education: a quasi-experimental study](https://doi.org/10.1007/s10639-026-14096-9) — DOI: 10.1007/s10639-026-14096-9
+- [Exploring the effects of generative AI (GenAI) on learning outcomes: A scoping review](https://doi.org/10.58459/rptel.2027.22022) — DOI: 10.58459/rptel.2027.22022
+- [AI-affordance alignment drives authentic learning gains without foundational erosion: a quasi-experimental pilot study from an environmental data science course](https://doi.org/10.3389/feduc.2026.1834090) — DOI: 10.3389/feduc.2026.1834090
+- [Exploring the impact of ChatGPT on college students’ mathematical creativity: A quasi-experimental study](https://doi.org/10.14742/ajet.10564) — DOI: 10.14742/ajet.10564
+- [Scaffolding Generative AI as a Tutor: A Quasi-Experimental Study of Learning Outcomes and Motivational, Cognitive and Metacognitive Processes](https://doi.org/10.3390/educsci16040651) — DOI: 10.3390/educsci16040651
+- [Through the looking glass: a synthesis of systematic reviews and meta-analyses on pedagogy paradigms facilitated by large language models](https://doi.org/10.1186/s40561-026-00449-x) — DOI: 10.1186/s40561-026-00449-x
 
 ## Ranked for a later run — 2026-12-04
 
