@@ -100,6 +100,16 @@ const categories = faqCategories
     count: items.filter((item) => item.categories.some((tag) => tag.key === category.key)).length,
   }))
   .filter((category) => category.count > 0);
+const audienceCounts = new Map<string, number>();
+for (const item of items) {
+  for (const value of item.audience) {
+    audienceCounts.set(value, (audienceCounts.get(value) ?? 0) + 1);
+  }
+}
+const audienceLabel = (value: string) => value.charAt(0).toUpperCase() + value.slice(1);
+const audiences = Array.from(audienceCounts.entries())
+  .map(([key, count]) => ({ key, label: audienceLabel(key), count }))
+  .sort((a, b) => b.count - a.count || a.label.localeCompare(b.label, locale));
 
 const total = items.length;
 const displaySections = [
@@ -158,6 +168,26 @@ const toc = displaySections.map((section) => ({ text: section.heading, slug: sec
               <label for={`faq-category-${index}`} class="faq-pill">
                 {category.label}{' '}
                 <span class="faq-pill-count">({category.count})</span>
+              </label>
+            </>
+          ))}
+        </div>
+      </fieldset>
+      <fieldset class="faq-field faq-audience-field">
+        <legend>{ui.chrome.metadataLabels.audience}</legend>
+        <div class="faq-category-pills">
+          {audiences.map((audience, index) => (
+            <>
+              <input
+                type="checkbox"
+                name="faq-audience"
+                id={`faq-audience-${index}`}
+                value={audience.key}
+                class="faq-pill-input"
+              />
+              <label for={`faq-audience-${index}`} class="faq-pill">
+                {audience.label}{' '}
+                <span class="faq-pill-count">({audience.count})</span>
               </label>
             </>
           ))}
@@ -225,11 +255,12 @@ const toc = displaySections.map((section) => ({ text: section.heading, slug: sec
 
     const toolbar = app.querySelector<HTMLDivElement>('#faq-toolbar');
     const categoryInputs = Array.from(app.querySelectorAll<HTMLInputElement>('input[name="faq-category"]'));
+    const audienceInputs = Array.from(app.querySelectorAll<HTMLInputElement>('input[name="faq-audience"]'));
     const searchInput = app.querySelector<HTMLInputElement>('#faq-search');
     const sortSelect = app.querySelector<HTMLSelectElement>('#faq-sort');
     const clearButton = app.querySelector<HTMLButtonElement>('#faq-clear');
     const status = app.querySelector<HTMLParagraphElement>('#faq-status');
-    if (!toolbar || categoryInputs.length === 0 || !searchInput || !sortSelect || !clearButton || !status) return;
+    if (!toolbar || categoryInputs.length === 0 || audienceInputs.length === 0 || !searchInput || !sortSelect || !clearButton || !status) return;
 
     const cards = Array.from(app.querySelectorAll<HTMLElement>('.faq-card'));
     if (cards.length === 0) return;
@@ -319,11 +350,17 @@ const toc = displaySections.map((section) => ({ text: section.heading, slug: sec
 
     const update = () => {
       const query = normalize(searchInput.value.trim());
+      const selectedAudiences = new Set(
+        audienceInputs.filter((input) => input.checked).map((input) => input.value),
+      );
       let shown = 0;
       for (const item of items) {
         const matchQuery = !query || item.search.includes(query);
         const matchCategory = !selectedCategory || item.categories.includes(selectedCategory);
-        const visible = matchQuery && matchCategory;
+        const matchAudience =
+          selectedAudiences.size === 0 ||
+          item.audience.some((value) => selectedAudiences.has(value));
+        const visible = matchQuery && matchCategory && matchAudience;
         item.el.hidden = !visible;
         if (visible) shown += 1;
       }
@@ -334,7 +371,7 @@ const toc = displaySections.map((section) => ({ text: section.heading, slug: sec
       status.textContent = shown
         ? showingTemplate.replace(/\{shown\}/g, String(shown)).replace(/\{total\}/g, String(items.length))
         : emptyText;
-      clearButton.hidden = !(query || selectedCategory);
+      clearButton.hidden = !(query || selectedCategory || selectedAudiences.size > 0);
     };
 
     searchInput.addEventListener('input', update);
@@ -346,6 +383,9 @@ const toc = displaySections.map((section) => ({ text: section.heading, slug: sec
         }
       });
     });
+    audienceInputs.forEach((input) => {
+      input.addEventListener('change', update);
+    });
     sortSelect.addEventListener('change', () => {
       sortItems();
       update();
@@ -353,6 +393,9 @@ const toc = displaySections.map((section) => ({ text: section.heading, slug: sec
     clearButton.addEventListener('click', () => {
       searchInput.value = '';
       setCategory('');
+      audienceInputs.forEach((input) => {
+        input.checked = false;
+      });
       update();
       searchInput.focus();
     });
@@ -432,7 +475,8 @@ const toc = displaySections.map((section) => ({ text: section.heading, slug: sec
     font-size: 0.95rem;
     min-height: 2.75rem;
   }
-  .faq-category-field {
+  .faq-category-field,
+  .faq-audience-field {
     grid-column: 1 / -1;
     min-width: 0;
     margin: 0;
