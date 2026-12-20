@@ -7,7 +7,7 @@
 > **Scope of this file:** it lists work in progress only — articles whose full text is still being sought, and pages waiting on a source before their practice and limitations sections can be written. Candidates appear here only while they are being pursued, and no outcome is recorded; items judged unsuitable for the knowledge base are tracked outside this repository.
 
 **Last updated:** 2026-12-20
-**Total backlog:** 7 articles awaiting a full text · 609 candidates ranked for a later run · 52 truncated source texts awaiting PDFs · 19 pages awaiting a full text before their practice and limitations sections can be written
+**Total backlog:** 7 articles awaiting a full text · 599 candidates ranked for a later run · 52 truncated source texts awaiting PDFs · 19 pages awaiting a full text before their practice and limitations sections can be written
 
 ## Awaiting full text
 
@@ -54,13 +54,12 @@ pages still need a PDF supplied. They are left intact rather than being declined
 
 ## Ranked for a later run — 2026-12-20 (open-access scan)
 
-Open-access candidates from the 2026-12-20 scan, screened against the wiki and the existing backlog. All 616 candidates are queued here; no per-run cap limits how many may be added to the backlog.
+Open-access candidates from the 2026-12-20 scan, screened against the wiki and the existing backlog. All 606 candidates are queued here; no per-run cap limits how many may be added to the backlog.
 
 - [Automated scoring of constructed responses: BERT performance on near- and far-transfer biochemistry problems](https://doi.org/10.1007/s10956-026-10362-0) — DOI: 10.1007/s10956-026-10362-0
 - [Developing computational thinking in teacher education: a brief experience with coding, robotics, and machine learning](https://doi.org/10.1007/s11423-026-10744-6) — DOI: 10.1007/s11423-026-10744-6
 - [Reimagining Inquiry Through AI: Emerging Technologies for Scalable Complex Problem-Solving](https://doi.org/10.1007/s10758-026-10034-3) — DOI: 10.1007/s10758-026-10034-3
 - [Beyond the AI spotlight: Mapping the broader landscape of educational technology research](https://doi.org/10.14742/ajet.13765) — DOI: 10.14742/ajet.13765
-- [Artificial intelligence, explainable deep learning, and generative models for osteoporosis and bone disease prediction: a systematic review and future research roadmap](https://doi.org/10.3389/frai.2026.1930437) — DOI: 10.3389/frai.2026.1930437
 - [Exploring learner–parent–AI interaction patterns in an AI-supported EFL learning game during informal learning: insights from sequence and epistemic network analyses](https://doi.org/10.1186/s40561-026-00472-y) — DOI: 10.1186/s40561-026-00472-y
 - [“Help-seeking 2.0”: exploring how expectancy-value-cost profiles relate to GenAI help-seeking tendencies among STEM undergraduates](https://doi.org/10.1007/s12528-026-09504-5) — DOI: 10.1007/s12528-026-09504-5
 - [The Effectiveness of the ARAI-Land (AR-AI for Wetland Ecosystem) e-Module to Improve Students’ 6 C Skills in Chemistry Learning](https://doi.org/10.1007/s10956-026-10363-z) — DOI: 10.1007/s10956-026-10363-z
@@ -71,23 +70,14 @@ Open-access candidates from the 2026-12-20 scan, screened against the wiki and t
 - [Integrating generative AI chatbot beyond classrooms: Exploring students’ interactions with chatbot and competencies in systems thinking](https://doi.org/10.14742/ajet.10804) — DOI: 10.14742/ajet.10804
 - [Extending the theory of planned behaviour to explain contract cheating in the age of generative AI: evidence from Australian higher education](https://doi.org/10.1007/s10639-026-14145-3) — DOI: 10.1007/s10639-026-14145-3
 - [The influence of socratic dialogue within GenAI on critical thinking and technology perception](https://doi.org/10.1007/s11423-026-10693-0) — DOI: 10.1007/s11423-026-10693-0
-- [Understanding artificial intelligence adoption among university students in South African higher education: a technology acceptance model approach](https://doi.org/10.3389/feduc.2026.1917699) — DOI: 10.3389/feduc.2026.1917699
-- [The impact of artificial intelligence with multi-head self-attention based deep learning model for students' academic performance monitoring](https://doi.org/10.3389/frai.2026.1904923) — DOI: 10.3389/frai.2026.1904923
-- [Integrating AI into pre-service teacher training for reflective interpretation of fine art: a qualitative study in Kazakhstan](https://doi.org/10.3389/feduc.2026.1873675) — DOI: 10.3389/feduc.2026.1873675
-- [Artificial intelligence in higher education: reconfiguring metacognition in unequal contexts](https://doi.org/10.3389/feduc.2026.1918374) — DOI: 10.3389/feduc.2026.1918374
 - [Fostering SCALE habits of mind through AI-empowered arts-based pedagogy](https://doi.org/10.1007/s44436-026-00043-5) — DOI: 10.1007/s44436-026-00043-5
 - [What drives Generation Z pre-service teachers’ acceptance of ChatGPT-assisted teaching practicum? The roles of enjoyment and trust](https://doi.org/10.24059/olj.v30i3.5273) — DOI: 10.24059/olj.v30i3.5273
-- [The paradox of AI cognitive substitution: a moderated mediation model of the relationship between teacher support and student creativity](https://doi.org/10.3389/feduc.2026.1902745) — DOI: 10.3389/feduc.2026.1902745
 - [The impact of embodied learning activities on young children’s AI ethical decision-making: a study based on the stroop task](https://doi.org/10.1007/s44436-026-00042-6) — DOI: 10.1007/s44436-026-00042-6
 - [Reducing learner disorientation in MOOC learning paths: Evidence from a hybrid recommender system](https://doi.org/10.24059/olj.v30i3.4956) — DOI: 10.24059/olj.v30i3.4956
 - [Exploring EFL students’ use of generative AI for academic writing: An extension of the UTAUT2 model](https://doi.org/10.24059/olj.v30i3.5326) — DOI: 10.24059/olj.v30i3.5326
 - [Empowering educators: A pilot study on AI literacy in K–12 professional development](https://doi.org/10.24059/olj.v30i3.5251) — DOI: 10.24059/olj.v30i3.5251
 - [Emotion-related responses in VR classroom simulations: An AI-based analysis of preservice teachers’ conflict management](https://doi.org/10.1007/s10639-026-14140-8) — DOI: 10.1007/s10639-026-14140-8
 - [Eliciting Student Authority over AI Feedback: The AI as Critic Mechanism in SAGE-Based Systems Analysis and Design Education](https://doi.org/10.1007/s10758-026-10022-7) — DOI: 10.1007/s10758-026-10022-7
-- [Deficiency of value-navigation in AI-augmented English instruction and resolution to practice](https://doi.org/10.3389/feduc.2026.1883065) — DOI: 10.3389/feduc.2026.1883065
-- [A framework for integrating large language models in secondary physics education: practical design, opportunities, risks, and pedagogical principles](https://doi.org/10.3389/feduc.2026.1874510) — DOI: 10.3389/feduc.2026.1874510
-- [The network structure of research on artificial intelligence in school leadership and management: insights from a multi-method approach](https://doi.org/10.3389/feduc.2026.1877606) — DOI: 10.3389/feduc.2026.1877606
-- [Required functions of AI technologies for students who are hard of hearing: perspectives of special education faculty in Saudi Arabia](https://doi.org/10.3389/feduc.2026.1901716) — DOI: 10.3389/feduc.2026.1901716
 - [Applying Generative AI to the Learning Analytics Cycle to Support Competency Development in Health Professions Education](https://doi.org/10.18608/jla.2026.9145) — DOI: 10.18608/jla.2026.9145
 - [Integrating AI-supported project-based inquiry to foster mathematical connections in elementary education: a learning innovation framework](https://doi.org/10.3389/feduc.2026.1818575) — DOI: 10.3389/feduc.2026.1818575
 - [Ethical implications of artificial intelligence-based academic integrity systems in Palestinian higher education: a systematic review](https://doi.org/10.3389/feduc.2026.1905889) — DOI: 10.3389/feduc.2026.1905889

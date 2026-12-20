@@ -1,7 +1,7 @@
 ---
 title: Arts and Media Education
 created: "2026-09-16T14:29:36-04:00"
-updated: "2026-12-18T04:12:50-05:00"
+updated: "2026-12-20T16:53:24-05:00"
 type: concept
 foundations: [design-thinking]
 pedagogy: [creativity, embodied-learning, project-based-learning]
@@ -12,7 +12,7 @@ audience: [instructors, learners, instructional designers, curriculum designers]
 level: [higher ed]
 reviewed_by: [editor]
 connected_concepts: [creativity, design-thinking, generative-ai, project-based-learning, embodied-learning, authentic-assessment, ai-literacy, equity-in-ai-education, virtual-and-augmented-reality, discipline-specific-aied, design-education, music-education, humanities-education]
-connected_articles: [project-based-digital-storytelling-art-design-2026, t2i-competence-paradox-2026, luminote-llm-vr-stage-lighting-education-2026, playing-bias-epistemic-games-text-to-image-2026, zhu-creative-agency-trust-genai-art-2026, chasanidou-ai-literacy-steam-review-2026]
+connected_articles: [project-based-digital-storytelling-art-design-2026, t2i-competence-paradox-2026, luminote-llm-vr-stage-lighting-education-2026, playing-bias-epistemic-games-text-to-image-2026, zhu-creative-agency-trust-genai-art-2026, chasanidou-ai-literacy-steam-review-2026, rustemova-integrating-pre-service-teacher-training-2026]
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1214
     role: revision
@@ -21,6 +21,10 @@ ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1214
     role: revision
     date: "2026-12-18"
+    agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-20"
     agent: hermes-agent
 ---
 
@@ -39,6 +43,8 @@ What these disciplines share is the studio or the rehearsal room as the setting 
 The discipline itself is studio and performing-arts education, narrower than its neighbors. [[discipline-specific-aied|Discipline-specific AIEd]] holds the general argument that [[ai-education|AI in education]] research must be domain-aware across all subjects; what is specific to making is the subject. [[creativity]] covers the cognitive construct wherever it appears, including divergent thinking, the homogenization risk of single-model assistance, protecting the learner's generative act, and its role in [[math-education|mathematics]] and creative coding; arts education covers the disciplines in which creative production *is* the [[curriculum-design|curriculum]]. [[design-thinking|Design thinking]] covers ideation and user-centered problem framing as a general pedagogy; studio education covers the studios where that process is taught, supervised and judged. [[humanities-education|humanities education]] treats interpretation, authorship and argument in text-centered fields and lists the arts among its constituent areas; arts and media education lifts them out of that interpretive frame and centers them on material, spatial, sonic and performative practice. [[design-education|Design education]] carves the professional half out of this same territory, and it now owns the architecture, spatial and interior studios, the studio-critique argument, the GenARch XR study, the [[longitudinal-research|longitudinal]] studio study and the interior-design professional-formation case. What remains here is visual art, digital media and performance technology. The studio and performing arts share making as their defining feature. Design education instead follows the narrower formation pipeline for product, service, interaction, interior and architectural designers — [[eportfolio|portfolio assessment]], accreditation expectations, [[career-development-and-readiness|employability]]. It also treats the studio process behind an artifact, rather than the artifact itself, as the object of assessment.
 
 The boundary between arts as subject and arts as service is also an empirical finding. In a systematic review of 32 STEAM studies, [[chasanidou-ai-literacy-steam-review-2026|Chasanidou et al. (2026)]] found arts-based learning present in most interventions yet rarely assessed as a distinct outcome, with arts usually supporting STEM or AI objectives. That pattern leaves the field's core question open: when making is a route to another subject, what evidence remains that the arts themselves were taught?
+
+[[rustemova-integrating-pre-service-teacher-training-2026|Rustemova et al. (2026)]] press on that boundary from the interpretive side: in a qualitative study of 28 pre-service teachers in Kazakhstan, AI-generated readings of paintings helped students move from naming visual features to explaining composition, color and spatial depth, but added little to culturally grounded and symbolic meaning. The finding gives the field a dimension-specific test for arts learning: the framework and comparison did pedagogical work, while the model's generic account of a Kazakh painting could not supply the cultural knowledge on which interpretation depended.
 
 ## Visual Arts, Image Generation and Digital Media
 

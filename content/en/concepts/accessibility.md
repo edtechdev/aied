@@ -2,7 +2,7 @@
 connected_resources: [splatworks, fpds-apps-and-resources, id-toolbox, idstack, teacher-dev]
 title: Accessibility
 created: "2026-08-23T12:00:00-04:00"
-updated: "2026-12-20T14:18:42-05:00"
+updated: "2026-12-20T16:53:24-05:00"
 connected_podcasts: [the-illusion-of-universal-access]
 connected_videos: [ai-in-education-equity]
 connected_faqs: [designing-educational-ai-software, equity-ethics-pedagogical-safety-research, ai-disabled-neurodivergent-learners, ai-inclusive-equitable-teaching]
@@ -13,7 +13,7 @@ level: [special education]
 confidence: high
 reviewed_by: [editor]
 connected_concepts: [differential-effects-across-learner-groups, inclusive-learning, special-education, universal-design-for-learning, equity-in-ai-education, educational-policy-ai, neurodiversity, assistive-technology, learning-design, generative-ai, educational-robotics, intelligent-tutoring, adaptive-learning, agency, virtual-and-augmented-reality, speech-and-voice-technologies, legal-issues-and-risks, arts-and-media-education, ocr-handwriting-recognition]
-connected_articles: [chan-ai-institutionalization-index-global-universities-2026, shin-ai-policies-sld-2026, zhang-ai-students-disabilities-meta-analysis-2024, adhd-video-segmentation-computing-education, text-simplification-its, llm-question-generation-deaf-hard-of-hearing-2026, kutti-ai-voice-first-learning-companion, tactile-statistical-graphs-accessibility, pepper-robot-sign-language-lis-2025, genai-minoritized-knowledges-disability, gemini-lualatex-physics-video-transcription-2026, khlaif-assistive-genai-visually-impaired-2026, assistive-tech-neurodivergent-higher-ed-review-2026, wright-transcription-not-generation-2026, ad4edu-lecture-audio-description-2026, airri-machine-resistant-reading-interface-2026, teach-access-ai-accessibility-higher-education-2025, ghanbar-ai-accessibility-deaf-efl-iran-2026]
+connected_articles: [chan-ai-institutionalization-index-global-universities-2026, shin-ai-policies-sld-2026, zhang-ai-students-disabilities-meta-analysis-2024, adhd-video-segmentation-computing-education, text-simplification-its, llm-question-generation-deaf-hard-of-hearing-2026, kutti-ai-voice-first-learning-companion, tactile-statistical-graphs-accessibility, pepper-robot-sign-language-lis-2025, genai-minoritized-knowledges-disability, gemini-lualatex-physics-video-transcription-2026, khlaif-assistive-genai-visually-impaired-2026, assistive-tech-neurodivergent-higher-ed-review-2026, wright-transcription-not-generation-2026, ad4edu-lecture-audio-description-2026, airri-machine-resistant-reading-interface-2026, teach-access-ai-accessibility-higher-education-2025, ghanbar-ai-accessibility-deaf-efl-iran-2026, alanazi-required-functions-technologies-students-hard-2026]
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1214
     role: revision
@@ -31,6 +31,10 @@ ai_assist:
     role: revision
     date: "2026-12-18"
     agent: "Codex"
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-20"
+    agent: hermes-agent
   - model: deepseek/deepseek-v4.1-flash-1214
     role: revision
     date: "2026-12-20"
@@ -61,6 +65,8 @@ A video with accurate captions and a properly tagged transcript is *accessible*;
 **Format accessibility: captions, transcripts, and text.** **[[adhd-video-segmentation-computing-education|AI-segmented instructional videos]]** with fixed pauses eliminated the performance gap between ADHD and non-ADHD learners — accessibility as a catalyst that benefits everyone. **[[text-simplification-its|MuTSE]]** evaluates [[llm|LLM]]-based [[intelligent-tutoring|text simplification]] to match content complexity to each learner's reading level, a [[human-in-the-loop-ai|human-in-the-loop]] accessibility layer. **[[llm-question-generation-deaf-hard-of-hearing-2026|Chen et al.]]** build LLM [[automated-question-generation|question generation]] for Deaf and Hard of Hearing learners, confronting the mismatch between text-based AI prompts and sign-based first languages.
 
 **AI can be a conditional accessibility resource for Deaf learners.** [[ghanbar-ai-accessibility-deaf-efl-iran-2026|Ghanbar et al. (2026)]] interviewed 12 instructors of Deaf and hard-of-hearing students in Tehran and found that text-heavy AI tools helped only when paired with visual pedagogy, interpreter mediation and checks by Deaf colleagues. Speech-first tools excluded students, and visible text was not assumed to be accessible.
+
+[[alanazi-required-functions-technologies-students-hard-2026|Alanazi (2026)]] sharpens that conditional account for students who are hard of hearing rather than Deaf: interviews with 10 Saudi special-education faculty produced four required function domains covering hearing, visual, instructional and communicative supports. Participants argued that tools built for Deaf learners or hearing populations transfer poorly to students who rely on residual hearing and spoken language. The specification treats visual supports as an access modality rather than a supplement and makes Arabic speech and mainstream placement first-order design constraints.
 
 **Sensory access: non-visual and tactile output.** **[[kutti-ai-voice-first-learning-companion|Kutti AI]]** makes spoken conversation the primary modality for visually impaired children, removing visual dependency. **[[tactile-statistical-graphs-accessibility|Tactile 3D-printed graphs]]** turn visual statistical data into touchable output for blind and low-vision students. **[[pepper-robot-sign-language-lis-2025|Sign-language robots]]** extend [[educational-robotics|educational robotics]] into communicative accessibility for Deaf learners.
 
