@@ -1,7 +1,7 @@
 ---
 title: "Vocational Education and Training"
 created: "2026-09-17T14:04:23-04:00"
-updated: "2026-12-15T17:05:00-05:00"
+updated: "2026-12-20T10:49:27-05:00"
 type: concept
 technology: [human-in-the-loop-ai, intelligent-tutoring, simulation]
 assessment: [authentic-assessment]
@@ -13,11 +13,15 @@ confidence: high
 reviewed_by: [editor]
 connected_resources: [unesco-2026-integrating-ai-in-tvet-guide]
 connected_concepts: [professional-training, adult-learning, higher-ed, career-development-and-readiness, simulation, authentic-assessment, intelligent-tutoring, human-in-the-loop-ai, cognitive-offloading, self-efficacy]
-connected_articles: [wang-legacy-curriculum-ai-cte-renewal-2026, ai-vocational-education-training-review, ai-ive-pbl-vocational-design-creativity-2026, ai-supported-oral-assessment-tvet-2026, ai-pedagogical-accompaniment-amico, ai-autonomous-learning-accomplishment-2026, astra-atco-training-simulator, crewscaler-ai-upskilling-framework, genai-xr-architectural-design-education-2026, huang-ai-literacy-vocational-problem-solving-2026]
+connected_articles: [wang-legacy-curriculum-ai-cte-renewal-2026, ai-vocational-education-training-review, ai-ive-pbl-vocational-design-creativity-2026, ai-supported-oral-assessment-tvet-2026, ai-pedagogical-accompaniment-amico, ai-autonomous-learning-accomplishment-2026, astra-atco-training-simulator, crewscaler-ai-upskilling-framework, genai-xr-architectural-design-education-2026, huang-ai-literacy-vocational-problem-solving-2026, cao-ai-curriculum-reform-vocational-2026]
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1214
     role: revision
     date: "2026-12-15"
+    agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-20"
     agent: hermes-agent
 ---
 
@@ -40,6 +44,8 @@ Its neighboring concepts differ chiefly in scope. [[professional-training|Profes
 What is distinctive about AI in VET is a gap between what the sector says it wants and what it builds: [[constructivist|constructivist theory]] is widely espoused while behaviorist drill-and-practice systems dominate and [[agency|learner-agency]] designs remain rare. The recurring design question is not whether AI can deliver instruction, but whether it can absorb the parts of vocational learning that are expensive to staff — realistic scenarios, timely [[feedback|feedback]], role-played counterparts, oral evidence — without displacing the practice that produces competence.
 
 A curriculum that follows whatever the tool now performs risks [[deskilling|deskilling]] the trade it means to modernize.
+
+Cao, Jia and Ye (2026) trace AI curriculum reform through actor-network theory and show that platform routines, dashboards and industry-education interfaces become the carriers of policy, while institutionalization remains provisional and dependent on governance capacity and teacher engagement ([[cao-ai-curriculum-reform-vocational-2026|Cao et al., 2026]]).
 
 ## How AI appears in vocational education and training
 

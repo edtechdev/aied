@@ -7,7 +7,7 @@
 > **Scope of this file:** it lists work in progress only — articles whose full text is still being sought, and pages waiting on a source before their practice and limitations sections can be written. Candidates appear here only while they are being pursued, and no outcome is recorded; items judged unsuitable for the knowledge base are tracked outside this repository.
 
 **Last updated:** 2026-12-20
-**Total backlog:** 7 articles awaiting a full text · 708 candidates ranked for a later run · 52 truncated source texts awaiting PDFs · 19 pages awaiting a full text before their practice and limitations sections can be written
+**Total backlog:** 7 articles awaiting a full text · 698 candidates ranked for a later run · 52 truncated source texts awaiting PDFs · 19 pages awaiting a full text before their practice and limitations sections can be written
 
 ## Awaiting full text
 
@@ -54,21 +54,11 @@ pages still need a PDF supplied. They are left intact rather than being declined
 
 ## Ranked for a later run — 2026-12-20 (Meet2Learn scan)
 
-Open-access candidates from the 2026-12-20 Meet2Learn scan, screened against the wiki and the existing backlog. All 715 candidates are queued here; no per-run cap limits how many may be added to the backlog.
+Open-access candidates from the 2026-12-20 Meet2Learn scan, screened against the wiki and the existing backlog. All 705 candidates are queued here; no per-run cap limits how many may be added to the backlog.
 
 - [Applying the human-centric AI pedagogy framework: a collaborative self-study on a writing chatbot design in literacy education](https://doi.org/10.1080/10494820.2026.2754923) — DOI: 10.1080/10494820.2026.2754923
 - [Exploring student and teacher perspectives on critical thinking with generative AI: early insights from the EduPartnerAI platform](https://doi.org/10.1186/s40561-026-00475-9) — DOI: 10.1186/s40561-026-00475-9
-- [Greening GenAI: sustainable solutions for higher education](https://doi.org/10.3389/frai.2026.1961109) — DOI: 10.3389/frai.2026.1961109
-- [Governing the hybrid writer: ethics-washing discourse and algorithmic governmentality in academic AI platforms](https://doi.org/10.3389/feduc.2026.1953367) — DOI: 10.3389/feduc.2026.1953367
-- [Artificial intelligence as the More Knowledgeable Other (MKO) 2.0: metadata-driven adaptive scaffolding for narrative comprehension](https://doi.org/10.3389/frai.2026.1933178) — DOI: 10.3389/frai.2026.1933178
 - [Artificial intelligence and empathetic communication to enhance learning engagement, motivation, and effectiveness](https://doi.org/10.1007/s11423-026-10720-0) — DOI: 10.1007/s11423-026-10720-0
-- [What should students not yet delegate to AI? Toward a theory of cognitive delegation boundaries in higher education](https://doi.org/10.3389/feduc.2026.1982690) — DOI: 10.3389/feduc.2026.1982690
-- [From policy framing to platform routines: AI-integrated curriculum reform in higher vocational education](https://doi.org/10.3389/feduc.2026.1936993) — DOI: 10.3389/feduc.2026.1936993
-- [A collaborative multi-LLM framework with self-reflection iterative prompting for automated essay scoring](https://doi.org/10.3389/frai.2026.1930428) — DOI: 10.3389/frai.2026.1930428
-- [Intentional translanguaging and generative AI for metacognitive EFL writing: reflective scaffolding and implications for Latin America](https://doi.org/10.3389/feduc.2026.1971754) — DOI: 10.3389/feduc.2026.1971754
-- [A workflow-aligned framework for AI literacy in materials-informatics education: scientific judgment, equity, and curriculum design](https://doi.org/10.3389/feduc.2026.1957429) — DOI: 10.3389/feduc.2026.1957429
-- [Teachers' artificial intelligence self-efficacy: development and validation of a multidimensional scale grounded in social cognitive theory](https://doi.org/10.3389/feduc.2026.1948951) — DOI: 10.3389/feduc.2026.1948951
-- [An ODeL-based teacher professional development framework for teacher-facilitated human–AI collaboration in primary mathematics problem-solving: a conceptual analysis](https://doi.org/10.3389/frai.2026.1970792) — DOI: 10.3389/frai.2026.1970792
 - [AI governance readiness as institutional capital: a capability-orchestration framework for student retention intentions in Kazakhstan's higher education](https://doi.org/10.3389/feduc.2026.2002812) — DOI: 10.3389/feduc.2026.2002812
 - [The new constructionism. Papert after Peirce: indexicality, navigational thinking, and learning in the age of generative AI](https://doi.org/10.3389/feduc.2026.1902338) — DOI: 10.3389/feduc.2026.1902338
 - [Quality assurance 5.0: reframing quality management in higher education through artificial intelligence and continuous institutional learning](https://doi.org/10.3389/feduc.2026.1962474) — DOI: 10.3389/feduc.2026.1962474
