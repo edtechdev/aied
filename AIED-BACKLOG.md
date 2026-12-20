@@ -7,7 +7,7 @@
 > **Scope of this file:** it lists work in progress only — articles whose full text is still being sought, and pages waiting on a source before their practice and limitations sections can be written. Candidates appear here only while they are being pursued, and no outcome is recorded; items judged unsuitable for the knowledge base are tracked outside this repository.
 
 **Last updated:** 2026-12-20
-**Total backlog:** 7 articles awaiting a full text · 735 candidates ranked for a later run · 52 truncated source texts awaiting PDFs · 19 pages awaiting a full text before their practice and limitations sections can be written
+**Total backlog:** 7 articles awaiting a full text · 741 candidates ranked for a later run · 52 truncated source texts awaiting PDFs · 19 pages awaiting a full text before their practice and limitations sections can be written
 
 ## Awaiting full text
 
@@ -761,6 +761,17 @@ Open-access candidates from the 2026-12-20 Meet2Learn scan, screened against the
 - [Artificial intelligence and learner autonomy: a meta-analysis of self-regulated and self-directed learning](https://doi.org/10.3389/feduc.2025.1738751) — DOI: 10.3389/feduc.2025.1738751
 - [ABii at School: Findings from a Long-Term In-School Field Study with a Commercial Robot-Assisted Learning System](https://doi.org/10.1007/s10639-025-13865-2) — DOI: 10.1007/s10639-025-13865-2
 - [EvalYaks: Instruction tuning datasets and LoRA fine-tuned models for automated scoring of CEFR B2 speaking assessment transcripts](https://doi.org/10.1016/j.caeai.2025.100539) — DOI: 10.1016/j.caeai.2025.100539
+
+## Ranked for a later run — 2026-12-20 (weekly RSS scan)
+
+Open-access candidates from the 2026-12-20 weekly journal RSS scan, screened against the wiki and the existing backlog. Their full texts are open access but ScienceDirect blocked scripted retrieval, so they wait for a later run.
+
+- [Privacy-preserving multimodal learning analytics for predicting cognitive engagement and emotional states](https://doi.org/10.1016/j.caeai.2026.100704) — DOI: 10.1016/j.caeai.2026.100704
+- [Exploring the validity and usability of ai-assisted writing analytics for formative assessment](https://doi.org/10.1016/j.caeo.2026.100442) — DOI: 10.1016/j.caeo.2026.100442
+- [Fostering flow experience in programming education based on a dynamic LLM agent](https://doi.org/10.1016/j.caeo.2026.100441) — DOI: 10.1016/j.caeo.2026.100441
+- [Bridging the domain gap for VLMs: A scientific fine-tuning framework for precision and pedagogy in astronomical image understanding](https://doi.org/10.1016/j.caeai.2026.100673) — DOI: 10.1016/j.caeai.2026.100673
+- [Enhancing domain adaptation of LLM via model composition in solving medical exam questions](https://doi.org/10.1016/j.caeai.2026.100638) — DOI: 10.1016/j.caeai.2026.100638
+- [Artificial intelligence in history education. Linguistic content and complexity analyses of student writings in the CAHisT project (Computational assessment of historical thinking)](https://doi.org/10.1016/j.caeai.2021.100038) — DOI: 10.1016/j.caeai.2021.100038
 
 ## Ranked for a later run — 2026-12-04
 

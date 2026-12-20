@@ -1,7 +1,7 @@
 ---
 title: Theory of Planned Behavior
 created: "2026-11-28T14:35:00-05:00"
-updated: "2026-12-20T06:42:07-05:00"
+updated: "2026-12-20T08:17:12-05:00"
 type: concept
 technology: [generative-ai]
 assessment: [academic-integrity]
@@ -9,7 +9,7 @@ audience: [instructors, administrators, researchers]
 level: [higher ed, secondary]
 confidence: high
 connected_concepts: [technology-acceptance-model, motivation, academic-integrity, ai-misuse-learning-harm, self-efficacy, social-norms-ai-use, trust, student-ai-interaction, psychology-education, anxiety-and-stress]
-connected_articles: [gomargana-tpb-ethical-genai-use-indonesia-2026, zhang-ai-learning-tools-tpb-high-school-2026, liu-genai-truthful-declaration-tpb-deterrence-2026, genai-learning-procrastination-planned-behavior-2026, gonsalves-student-non-compliance-ai-declarations-2025, intentions-academic-misconduct-gait-2026, genai-chatgpt-adoption-ethics-students-2026, sheridan-teaching-academics-genai-plans-2026, xiong-teachers-ai-attitudes-chinese-higher-ed-2026, capability-decision-model-teacher-readiness-2026, feng-ai-literacy-psychological-dimensions-2026, hoya-preservice-teachers-ai-usage-tam-2026]
+connected_articles: [gomargana-tpb-ethical-genai-use-indonesia-2026, zhang-ai-learning-tools-tpb-high-school-2026, liu-genai-truthful-declaration-tpb-deterrence-2026, genai-learning-procrastination-planned-behavior-2026, gonsalves-student-non-compliance-ai-declarations-2025, intentions-academic-misconduct-gait-2026, genai-chatgpt-adoption-ethics-students-2026, sheridan-teaching-academics-genai-plans-2026, xiong-teachers-ai-attitudes-chinese-higher-ed-2026, capability-decision-model-teacher-readiness-2026, feng-ai-literacy-psychological-dimensions-2026, hoya-preservice-teachers-ai-usage-tam-2026, yang-ai-dialogue-agents-educational-games-2026]
 contributors: [editor]
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
@@ -19,6 +19,10 @@ ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1214
     role: revision
     date: "2026-12-15"
+    agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-20"
     agent: hermes-agent
   - model: deepseek/deepseek-v4.1-flash-1214
     role: revision
@@ -53,6 +57,7 @@ The theory of planned behavior answers that question with three beliefs and one 
 
 The ordering is not fixed. A survey of 560 Indonesian [[higher-ed|university]] students who already used [[generative-ai|generative AI]], by [[gomargana-tpb-ethical-genai-use-indonesia-2026|Gomargana and colleagues (2026)]], put perceived behavioral control ahead of attitude, left subjective norms with no significant unique association once both were in the model, and found [[ethics|ethical]] concern trimming intention only slightly. Where students have the tool and feel competent with it, capability carries the model; in school settings where an adult controls access and permission, the normative path widens. The lever a teacher can move is therefore often the one that decides who is allowed to act.
 
+The three levers are not always the whole story. In [[yang-ai-dialogue-agents-educational-games-2026|Yang, Zhang, and Qiao's (2026) extension]] to 408 Chinese university students, the strongest direct predictor of intention to use AI dialogue agents in an educational game was the agent's aesthetics (β = 0.315), ahead of the three core constructs. Awareness of AI worked through perceived behavioral control, while evaluation of AI and perceived strengths reached intention only through attitude and control.
 
 ## When intention and behavior come apart
 
