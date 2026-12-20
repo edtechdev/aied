@@ -7,7 +7,7 @@
 > **Scope of this file:** it lists work in progress only — articles whose full text is still being sought, and pages waiting on a source before their practice and limitations sections can be written. Candidates appear here only while they are being pursued, and no outcome is recorded; items judged unsuitable for the knowledge base are tracked outside this repository.
 
 **Last updated:** 2026-12-20
-**Total backlog:** 7 articles awaiting a full text · 599 candidates ranked for a later run · 52 truncated source texts awaiting PDFs · 19 pages awaiting a full text before their practice and limitations sections can be written
+**Total backlog:** 7 articles awaiting a full text · 589 candidates ranked for a later run · 52 truncated source texts awaiting PDFs · 19 pages awaiting a full text before their practice and limitations sections can be written
 
 ## Awaiting full text
 
@@ -54,7 +54,7 @@ pages still need a PDF supplied. They are left intact rather than being declined
 
 ## Ranked for a later run — 2026-12-20 (open-access scan)
 
-Open-access candidates from the 2026-12-20 scan, screened against the wiki and the existing backlog. All 606 candidates are queued here; no per-run cap limits how many may be added to the backlog.
+Open-access candidates from the 2026-12-20 scan, screened against the wiki and the existing backlog. All 596 candidates are queued here; no per-run cap limits how many may be added to the backlog.
 
 - [Automated scoring of constructed responses: BERT performance on near- and far-transfer biochemistry problems](https://doi.org/10.1007/s10956-026-10362-0) — DOI: 10.1007/s10956-026-10362-0
 - [Developing computational thinking in teacher education: a brief experience with coding, robotics, and machine learning](https://doi.org/10.1007/s11423-026-10744-6) — DOI: 10.1007/s11423-026-10744-6
@@ -79,18 +79,8 @@ Open-access candidates from the 2026-12-20 scan, screened against the wiki and t
 - [Emotion-related responses in VR classroom simulations: An AI-based analysis of preservice teachers’ conflict management](https://doi.org/10.1007/s10639-026-14140-8) — DOI: 10.1007/s10639-026-14140-8
 - [Eliciting Student Authority over AI Feedback: The AI as Critic Mechanism in SAGE-Based Systems Analysis and Design Education](https://doi.org/10.1007/s10758-026-10022-7) — DOI: 10.1007/s10758-026-10022-7
 - [Applying Generative AI to the Learning Analytics Cycle to Support Competency Development in Health Professions Education](https://doi.org/10.18608/jla.2026.9145) — DOI: 10.18608/jla.2026.9145
-- [Integrating AI-supported project-based inquiry to foster mathematical connections in elementary education: a learning innovation framework](https://doi.org/10.3389/feduc.2026.1818575) — DOI: 10.3389/feduc.2026.1818575
-- [Ethical implications of artificial intelligence-based academic integrity systems in Palestinian higher education: a systematic review](https://doi.org/10.3389/feduc.2026.1905889) — DOI: 10.3389/feduc.2026.1905889
-- [Assessment of anxiety detection in students using machine learning and wearable sensors during virtual and in-person laboratory sessions](https://doi.org/10.3389/feduc.2026.1892138) — DOI: 10.3389/feduc.2026.1892138
-- [Artificial intelligence and the high-quality development of higher education in Shandong province: mechanisms, challenges, and policy pathways](https://doi.org/10.3389/feduc.2026.1849910) — DOI: 10.3389/feduc.2026.1849910
-- [Applications, multidimensional challenges, and innovative pedagogical practices of generative AI in mathematics education: a systematic review 2022–2026](https://doi.org/10.3389/feduc.2026.1931535) — DOI: 10.3389/feduc.2026.1931535
-- [Learner cognition and behavioral engagement in GenAI-mediated professional language education: a critical integrative review](https://doi.org/10.3389/feduc.2026.1909485) — DOI: 10.3389/feduc.2026.1909485
-- [How preservice teachers evaluated the accuracy of ChatGPT-generated solutions of curriculum-based mathematical word problems in a self-directed context](https://doi.org/10.3389/feduc.2026.1783496) — DOI: 10.3389/feduc.2026.1783496
-- [Healthcare sciences lecturers' views on the use of artificial intelligence for patient diagnosis in Gauteng province, South Africa: qualitative study](https://doi.org/10.3389/feduc.2026.1843750) — DOI: 10.3389/feduc.2026.1843750
 - [Changing Student Perceptions and Adoption Readiness for Generative AI Chatbots in Sino-British STEM Education: A Two-Wave Repeated Cross-Sectional Study (2023–2025)](https://doi.org/10.3390/educsci16091358) — DOI: 10.3390/educsci16091358
 - [AI-enhanced legal pedagogy: a case study of generative AI integration in property law courses](https://doi.org/10.1007/s11423-026-10698-9) — DOI: 10.1007/s11423-026-10698-9
-- [AI self-efficacy as a predictor of satisfaction with studies: the mediating role of research motivation among Peruvian University students](https://doi.org/10.3389/feduc.2026.1897704) — DOI: 10.3389/feduc.2026.1897704
-- [A stylometric machine learning framework for authorship attribution of ChatGPT and student generated texts](https://doi.org/10.3389/frai.2026.1921847) — DOI: 10.3389/frai.2026.1921847
 - [Beyond AI Literacy: Exploring Pre-Service Teachers’ Pedagogical and Ethical Reasoning in Generative AI Integration in Education](https://doi.org/10.1177/07356331261479569) — DOI: 10.1177/07356331261479569
 - [Perceptions of artificial intelligence in university student affairs management: a quantitative study at Panzhihua University, China](https://doi.org/10.3389/feduc.2026.1920133) — DOI: 10.3389/feduc.2026.1920133
 - [From self-regulated to self-determined learning: identifying the heutagogical gap and designing GenAI scaffolds in asynchronous higher education](https://doi.org/10.3389/feduc.2026.1895481) — DOI: 10.3389/feduc.2026.1895481
