@@ -1,7 +1,7 @@
 ---
 title: Social Science Education
 created: "2026-11-16T22:30:00-05:00"
-updated: "2026-12-15T07:57:47-05:00"
+updated: "2026-12-20T10:58:10-05:00"
 type: concept
 foundations: [ai-literacy, critical-thinking]
 technology: [generative-ai]
@@ -19,8 +19,12 @@ ai_assist:
     role: revision
     date: "2026-12-15"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-20"
+    agent: hermes-agent
 connected_concepts: [discipline-specific-aied, humanities-education, stem-education, business-education, civic-and-political-education, environmental-education, assessment-validity, research-methods-aied]
-connected_articles: [civic-education-ai-lesson-plans, nkalanga-digital-borders-civic-literacy-2026, csaszar-ai-management-education-2026, espino-ai-business-education-review-2026, drummond-genai-business-schools-framework-2026, mesny-innovative-assessment-grading-management-2026, automated-scoring-marketing-posts-agreement-2026, daniel-ai-sustainability-scoping-review-2026, aied-carbon-footprint-reporting, ai-assisted-inquiry-ssi-climate, hawkins-feedback-literacy-ai-essay-writing, critical-genai-use-predictors, student-genai-use-views-writing, wells-genai-research-assistant-sociology-2026, farazouli-navigating-uncertainty-teachers-genai-2026, richmond-nicholls-genai-psych-feedback-ai-literacies, ai-tutor-statistical-programming-adoption-2026, mental-health-literacy-students-llms-2026, reed-ai-literacy-ethical-judgment-scenarios-2026, adaptive-virtual-patient-psychotherapy-training, burke-ai-proliferation-college-students-replication-2026, baudin-ai-generated-mcq-psychology-exams-2025, akkurt-counselor-trainees-chatgpt-simulated-client-2025, armagan-bogatekin-ai-attitudes-psychology-trainees-2026, dixon-buchmann-llm-reliability-sociology-quiz-2026, malik-chatgpt-cognitive-tool-sociology-writing-2025, garcia-alonso-chatgpt-acceptance-social-science-students-2024]
+connected_articles: [civic-education-ai-lesson-plans, nkalanga-digital-borders-civic-literacy-2026, csaszar-ai-management-education-2026, espino-ai-business-education-review-2026, drummond-genai-business-schools-framework-2026, mesny-innovative-assessment-grading-management-2026, automated-scoring-marketing-posts-agreement-2026, daniel-ai-sustainability-scoping-review-2026, aied-carbon-footprint-reporting, ai-assisted-inquiry-ssi-climate, hawkins-feedback-literacy-ai-essay-writing, critical-genai-use-predictors, student-genai-use-views-writing, wells-genai-research-assistant-sociology-2026, farazouli-navigating-uncertainty-teachers-genai-2026, richmond-nicholls-genai-psych-feedback-ai-literacies, ai-tutor-statistical-programming-adoption-2026, mental-health-literacy-students-llms-2026, reed-ai-literacy-ethical-judgment-scenarios-2026, adaptive-virtual-patient-psychotherapy-training, burke-ai-proliferation-college-students-replication-2026, baudin-ai-generated-mcq-psychology-exams-2025, akkurt-counselor-trainees-chatgpt-simulated-client-2025, armagan-bogatekin-ai-attitudes-psychology-trainees-2026, dixon-buchmann-llm-reliability-sociology-quiz-2026, malik-chatgpt-cognitive-tool-sociology-writing-2025, garcia-alonso-chatgpt-acceptance-social-science-students-2024, suing-genai-social-science-ecuador-2026]
 ---
 
 > **Social science education** — the teaching of disciplines that study people in aggregate: politics and civics, economics and management, sociology, geography and environmental studies. AI enters these fields twice over, as an instrument that changes the methods students learn and as an object of study, because algorithmic systems now govern the institutions the disciplines describe. The cluster sits under [[discipline-specific-aied|AI in the disciplines]] beside [[humanities-education|humanities education]] and [[stem-education|STEM education]]. Coverage is thin and uneven: business and management has the largest literature, civic education has sources but almost no measured learning, and environmental education is split between AI as a teaching aid and AI as a cost.
@@ -54,6 +58,8 @@ The cluster's internal variation is large, and the literature follows it. Manage
 The cluster's weakest evidence is its most politically consequential. Civic education supplies the clearest account of what AI could damage — democratic competence, shared factual ground, the ability to reason about institutions — and almost no evidence that any intervention improves it. Business education supplies the most studies and the least agreement on what should be graded. Environmental education supplies effect sizes for inquiry and disclosure audits for footprints, but rarely both in one course.
 
 The honest reading is that this cluster knows more about how AI is being used in its classrooms than about what students learn. The [[research-methods-aied|research methods]] needed to close that gap are ordinary: pre-registered comparisons, outcome measures that are not self-report, and designs that survive the objection that the treatment and the assessment were both written by a model.
+
+Suing et al. (2026) combine interviews, a student survey and seven sets of university regulations in Ecuador and find moderate-to-high AI use alongside a gap between demand for AI competence and formal policy; the study argues that social science teaching needs critical engagement with generated content, not only access to tools ([[suing-genai-social-science-ecuador-2026|Suing et al., 2026]]).
 
 ## Where the cluster is thin
 

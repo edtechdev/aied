@@ -7,7 +7,7 @@
 > **Scope of this file:** it lists work in progress only — articles whose full text is still being sought, and pages waiting on a source before their practice and limitations sections can be written. Candidates appear here only while they are being pursued, and no outcome is recorded; items judged unsuitable for the knowledge base are tracked outside this repository.
 
 **Last updated:** 2026-12-20
-**Total backlog:** 7 articles awaiting a full text · 698 candidates ranked for a later run · 52 truncated source texts awaiting PDFs · 19 pages awaiting a full text before their practice and limitations sections can be written
+**Total backlog:** 7 articles awaiting a full text · 688 candidates ranked for a later run · 52 truncated source texts awaiting PDFs · 19 pages awaiting a full text before their practice and limitations sections can be written
 
 ## Awaiting full text
 
@@ -54,22 +54,12 @@ pages still need a PDF supplied. They are left intact rather than being declined
 
 ## Ranked for a later run — 2026-12-20 (Meet2Learn scan)
 
-Open-access candidates from the 2026-12-20 Meet2Learn scan, screened against the wiki and the existing backlog. All 705 candidates are queued here; no per-run cap limits how many may be added to the backlog.
+Open-access candidates from the 2026-12-20 Meet2Learn scan, screened against the wiki and the existing backlog. All 695 candidates are queued here; no per-run cap limits how many may be added to the backlog.
 
 - [Applying the human-centric AI pedagogy framework: a collaborative self-study on a writing chatbot design in literacy education](https://doi.org/10.1080/10494820.2026.2754923) — DOI: 10.1080/10494820.2026.2754923
 - [Exploring student and teacher perspectives on critical thinking with generative AI: early insights from the EduPartnerAI platform](https://doi.org/10.1186/s40561-026-00475-9) — DOI: 10.1186/s40561-026-00475-9
 - [Artificial intelligence and empathetic communication to enhance learning engagement, motivation, and effectiveness](https://doi.org/10.1007/s11423-026-10720-0) — DOI: 10.1007/s11423-026-10720-0
-- [AI governance readiness as institutional capital: a capability-orchestration framework for student retention intentions in Kazakhstan's higher education](https://doi.org/10.3389/feduc.2026.2002812) — DOI: 10.3389/feduc.2026.2002812
-- [The new constructionism. Papert after Peirce: indexicality, navigational thinking, and learning in the age of generative AI](https://doi.org/10.3389/feduc.2026.1902338) — DOI: 10.3389/feduc.2026.1902338
-- [Quality assurance 5.0: reframing quality management in higher education through artificial intelligence and continuous institutional learning](https://doi.org/10.3389/feduc.2026.1962474) — DOI: 10.3389/feduc.2026.1962474
-- [AI-supported activities for social inclusion: pre-service teachers’ perceptions of opportunities and challenges in special education](https://doi.org/10.3389/feduc.2026.1913331) — DOI: 10.3389/feduc.2026.1913331
-- [AI self-efficacy and satisfaction with studies among Peruvian university students: the indirect role of language learning strategies](https://doi.org/10.3389/feduc.2026.1978846) — DOI: 10.3389/feduc.2026.1978846
-- [How L2 selves shape attitudes toward AI-assisted language learning: the mediating roles of intrinsic and extrinsic motivation in cross-cultural Asian contexts](https://doi.org/10.3389/feduc.2026.1924557) — DOI: 10.3389/feduc.2026.1924557
-- [Artificial intelligence-enabled practices and management and digitalization of higher institutions in a changing world](https://doi.org/10.3389/feduc.2026.1950231) — DOI: 10.3389/feduc.2026.1950231
-- [Toward an AI- and learning-analytics-enabled inclusive support framework for students with learning difficulties in Kuwait's higher education institutions](https://doi.org/10.3389/feduc.2026.1931442) — DOI: 10.3389/feduc.2026.1931442
-- [Perceptions, practices and governance of generative AI in university social science teaching in Ecuador](https://doi.org/10.3389/feduc.2026.1948805) — DOI: 10.3389/feduc.2026.1948805
 - [Automated scoring of constructed responses: BERT performance on near- and far-transfer biochemistry problems](https://doi.org/10.1007/s10956-026-10362-0) — DOI: 10.1007/s10956-026-10362-0
-- [Context sensitivity in ChatGPT–generated peer review: evaluative alignment across positive and negative user-provided contexts](https://doi.org/10.3389/feduc.2026.2003621) — DOI: 10.3389/feduc.2026.2003621
 - [Automatic Assessment of UML Models with Neural Networks: A Case Study for Software Engineering Education](https://doi.org/10.3390/computers15100724) — DOI: 10.3390/computers15100724
 - [Rethinking AI integration in African higher education: a mixed-methods investigation of capacity, equity, and governance across sub-Saharan Africa](https://doi.org/10.3389/feduc.2026.1968304) — DOI: 10.3389/feduc.2026.1968304
 - [Institutional policies for responsible generative AI use in Saudi higher education: a policy review and gap analysis of national-to-institutional implementation](https://doi.org/10.3389/feduc.2026.1917686) — DOI: 10.3389/feduc.2026.1917686
