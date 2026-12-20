@@ -7,7 +7,7 @@
 > **Scope of this file:** it lists work in progress only — articles whose full text is still being sought, and pages waiting on a source before their practice and limitations sections can be written. Candidates appear here only while they are being pursued, and no outcome is recorded; items judged unsuitable for the knowledge base are tracked outside this repository.
 
 **Last updated:** 2026-12-20
-**Total backlog:** 7 articles awaiting a full text · 718 candidates ranked for a later run · 52 truncated source texts awaiting PDFs · 19 pages awaiting a full text before their practice and limitations sections can be written
+**Total backlog:** 7 articles awaiting a full text · 708 candidates ranked for a later run · 52 truncated source texts awaiting PDFs · 19 pages awaiting a full text before their practice and limitations sections can be written
 
 ## Awaiting full text
 
@@ -54,20 +54,10 @@ pages still need a PDF supplied. They are left intact rather than being declined
 
 ## Ranked for a later run — 2026-12-20 (Meet2Learn scan)
 
-Open-access candidates from the 2026-12-20 Meet2Learn scan, screened against the wiki and the existing backlog. All 725 candidates are queued here; no per-run cap limits how many may be added to the backlog.
+Open-access candidates from the 2026-12-20 Meet2Learn scan, screened against the wiki and the existing backlog. All 715 candidates are queued here; no per-run cap limits how many may be added to the backlog.
 
-- [Reimagining built environment education in Malaysia: an AI-enhanced BIM teaching and learning framework](https://doi.org/10.3389/feduc.2026.1954644) — DOI: 10.3389/feduc.2026.1954644
-- [Knowledge, perceptions, attitudes, and practices regarding artificial intelligence among Paraguayan medical students: a multicenter cross-sectional study](https://doi.org/10.3389/feduc.2026.1908486) — DOI: 10.3389/feduc.2026.1908486
-- [AI-assisted apps versus retrieval-based digital flashcards: Effects on EFL learners’ receptive vocabulary development](https://doi.org/10.1017/s0958344026100615) — DOI: 10.1017/s0958344026100615
 - [Applying the human-centric AI pedagogy framework: a collaborative self-study on a writing chatbot design in literacy education](https://doi.org/10.1080/10494820.2026.2754923) — DOI: 10.1080/10494820.2026.2754923
 - [Exploring student and teacher perspectives on critical thinking with generative AI: early insights from the EduPartnerAI platform](https://doi.org/10.1186/s40561-026-00475-9) — DOI: 10.1186/s40561-026-00475-9
-- [Effects of prompt instruction on EFL learners’ willingness to communicate with generative AI and peers in a human–GAI–human learning cycle](https://doi.org/10.1017/s0958344026100585) — DOI: 10.1017/s0958344026100585
-- [Self-reported artificial intelligence use, knowledge, and perceptions among undergraduate medical students at a Peruvian university](https://doi.org/10.3389/frai.2026.1940222) — DOI: 10.3389/frai.2026.1940222
-- [Integrating generative AI and reference management tools in assignment writing: insights from an ODeL context](https://doi.org/10.3389/frai.2026.1954585) — DOI: 10.3389/frai.2026.1954585
-- [From disengagement to re-engagement: behavioral evidence for AI-driven adaptive tutoring interventions in intelligent tutoring systems](https://doi.org/10.3389/frai.2026.1936771) — DOI: 10.3389/frai.2026.1936771
-- [Do large language models hallucinate more in Uzbek? A cross-lingual measurement of factual reliability and its implications for non-English higher education](https://doi.org/10.3389/feduc.2026.1929327) — DOI: 10.3389/feduc.2026.1929327
-- [The ability of an artificial intelligence tool to recognise types of triangles in mathematics: an analysis based on the Toulmin model](https://doi.org/10.3389/feduc.2026.1942554) — DOI: 10.3389/feduc.2026.1942554
-- [Large language model-assisted modern programming pedagogy model: a perspective on teaching programming in the era of LLMs](https://doi.org/10.3389/frai.2026.1945247) — DOI: 10.3389/frai.2026.1945247
 - [Greening GenAI: sustainable solutions for higher education](https://doi.org/10.3389/frai.2026.1961109) — DOI: 10.3389/frai.2026.1961109
 - [Governing the hybrid writer: ethics-washing discourse and algorithmic governmentality in academic AI platforms](https://doi.org/10.3389/feduc.2026.1953367) — DOI: 10.3389/feduc.2026.1953367
 - [Artificial intelligence as the More Knowledgeable Other (MKO) 2.0: metadata-driven adaptive scaffolding for narrative comprehension](https://doi.org/10.3389/frai.2026.1933178) — DOI: 10.3389/frai.2026.1933178

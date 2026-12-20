@@ -1,7 +1,7 @@
 ---
 title: Math Education
 created: "2026-08-09T07:47:05-04:00"
-updated: "2026-12-18T11:04:00-05:00"
+updated: "2026-12-20T10:38:55-05:00"
 type: concept
 pedagogy: [scaffolding]
 technology: [generative-ai, intelligent-tutoring]
@@ -12,7 +12,7 @@ confidence: high
 connected_resources: [teacher-dev]
 reviewed_by: [editor]
 connected_concepts: [stem-education, intelligent-tutoring, scaffolding, affective-computing, affective-tutoring, k-12, higher-ed, ai-literacy, metacognition, self-regulated-learning, personalized-learning, adaptive-learning, help-seeking, learning-analytics, knowledge-tracing, assessment-validity, multimodal, hallucination-risk, cognitive-offloading, teacher-role, educational-development, generative-ai, discipline-specific-aied, teacher-education, ocr-handwriting-recognition]
-connected_articles: [ledezma-geometry-task-design-genai-preservice-2026, llm-math-homework-offloading-traces-2026, ai-proof-learning-cognitive-offloading-2026, preservice-math-teachers-genai-communication-2026, ai-scaffolding-symbolic-obstacles-calculus-2026, manto-ai-integration-mathematics-education-systematic-review-2026, ai-mathematics-education-prisma-review-2026, automated-scoring-economics-math-items-nigeria-2026, mindful-llm-math-tutoring-2026, making-ai-tutoring-productive-mastery-math-2026, chudziak-ai-math-tutoring-platform, kar-mathbuddy-affective-math-tutoring-2025, zhang-tutormoments-2026, lak2026-hint-button-unproductive-use, llm-cognitive-diagnosis-handwritten-math, representation-robustness-llm-math-problem-solving, epistemic-proactivity-math, ai-powered-personalized-learning-elementary-fractions-2026, teacher-control-ai-generation-math-visuals, genai-runaway-object-math-higher-ed, generative-ai-reduced-study-time-math, puech-pedagogical-steering-llm-productive-failure-2025, instructional-design-proficiency-masters-math-2026, rule-integrated-llm-tutoring-primary-math-2026, razavi-powers-item-difficulty-llm-2026, zhuang-zhang-chatgpt-math-teacher-education-2026, genai-practice-platform-maths-feedback-2026, ai-generated-responses-achievement-self-efficacy-2026, teachers-instrumental-orchestration-ai-math-2026, decision-making-agent-student-decision-acceptance-2026, genai-learning-motivation-meta-analysis-2026, jita-ai-mathematics-classrooms-inclusion-2026, kaya-ssrl-sdt-chatgpt-mathematical-modeling-2026, ma-ai-cal-rct-rural-china-2026, astafieva-ai-mathematical-training-2026, davies-undergraduate-mathematics-research-priorities-genai-2026, chiotis-human-ai-workflow-math-lecture-2026]
+connected_articles: [ledezma-geometry-task-design-genai-preservice-2026, llm-math-homework-offloading-traces-2026, ai-proof-learning-cognitive-offloading-2026, preservice-math-teachers-genai-communication-2026, ai-scaffolding-symbolic-obstacles-calculus-2026, manto-ai-integration-mathematics-education-systematic-review-2026, ai-mathematics-education-prisma-review-2026, automated-scoring-economics-math-items-nigeria-2026, mindful-llm-math-tutoring-2026, making-ai-tutoring-productive-mastery-math-2026, chudziak-ai-math-tutoring-platform, kar-mathbuddy-affective-math-tutoring-2025, zhang-tutormoments-2026, lak2026-hint-button-unproductive-use, llm-cognitive-diagnosis-handwritten-math, representation-robustness-llm-math-problem-solving, epistemic-proactivity-math, ai-powered-personalized-learning-elementary-fractions-2026, teacher-control-ai-generation-math-visuals, genai-runaway-object-math-higher-ed, generative-ai-reduced-study-time-math, puech-pedagogical-steering-llm-productive-failure-2025, instructional-design-proficiency-masters-math-2026, rule-integrated-llm-tutoring-primary-math-2026, razavi-powers-item-difficulty-llm-2026, zhuang-zhang-chatgpt-math-teacher-education-2026, genai-practice-platform-maths-feedback-2026, ai-generated-responses-achievement-self-efficacy-2026, teachers-instrumental-orchestration-ai-math-2026, decision-making-agent-student-decision-acceptance-2026, genai-learning-motivation-meta-analysis-2026, jita-ai-mathematics-classrooms-inclusion-2026, kaya-ssrl-sdt-chatgpt-mathematical-modeling-2026, ma-ai-cal-rct-rural-china-2026, astafieva-ai-mathematical-training-2026, davies-undergraduate-mathematics-research-priorities-genai-2026, chiotis-human-ai-workflow-math-lecture-2026, alan-ai-recognise-triangles-toulmin-2026]
 ai_assist:
   - model: meituan/longcat-2.5:free
     role: drafting
@@ -25,6 +25,10 @@ ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1214
     role: revision
     date: "2026-12-18"
+    agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-20"
     agent: hermes-agent
 
   - model: deepseek/deepseek-v4.1-flash-1214
@@ -114,6 +118,8 @@ Prompt design is itself a measurable lever: on the MathDial benchmark a pedagogi
 ### Connections to related concepts
 
 Math education sits within the broader [[stem-education|STEM education]] domain with distinctive connections to [[intelligent-tutoring|intelligent tutoring]] and [[intelligent-tutoring|AI Tutoring]] through the strong tradition of cognitive tutors and ITS research in mathematics. It connects to [[scaffolding|scaffolding]] through the productive struggle and hint-use literature, to [[affective-computing|affective computing]] through math anxiety and emotion-aware tutoring, to [[knowledge-tracing|knowledge tracing]] and [[assessment-validity|assessment validity]] through cognitive diagnosis and assessment research, and to [[teacher-role|teacher role]] through teacher-AI collaboration in math instruction. The [[k-12]] connection is particularly strong — many of the math articles involve K-12 contexts — while [[higher-ed|higher education]] connections emerge in teacher preparation and advanced math practice.
+
+Alan and Ertem Akbaş (2026) use Toulmin's model to show that Gemini generates rule-based warrants but rarely supplies Data, Rebuttal or Qualifier spontaneously, and can fall into repetitive justification loops; the tool is therefore useful as a simulated student only when a teacher scaffolds the argument ([[alan-ai-recognise-triangles-toulmin-2026|Alan & Ertem Akbaş, 2026]]).
 
 ## Implications for Practice
 
