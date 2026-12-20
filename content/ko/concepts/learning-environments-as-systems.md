@@ -1,7 +1,7 @@
 ---
 title: 학습 환경을 시스템으로 보기
 created: "2026-11-23T11:20:00-05:00"
-updated: "2026-12-10T18:59:24-05:00"
+updated: "2026-12-20T03:18:51-05:00"
 type: concept
 foundations: [ai-education, learning-design]
 pedagogy: [learning-theories, activity-theory-aied, sociocultural-learning, distributed-cognition]
@@ -20,7 +20,7 @@ connected_concepts: [ai-education, learning-design, curriculum-design, learning-
 connected_faqs: [ai-inclusive-equitable-teaching]
 connected_articles: [teeni-control-ai-by-design-human-learning-2026, mishra-control-vs-agency-history-2025, leveraging-complex-systems-leading-for-transformative-change, new-systems-of-learning-for-distance-learning-institutions-a-six-study-review-of, gnadlinger-educator-perspectives-its-design-2026, assessment-feedback-trilemma-model-2026, trikonet-trivalence-co-creativity-2026, pandey-davies-he-governance-administrative-ai-2026, ai-higher-ed-service-delivery-systematic-review-2026, nyale-ai-integrated-workplaces-digital-capability-2026, metacognitive-learning-scenarios-taxonomy, in-the-loop-educational-ai-learning-sciences-2026, videla-why-education-cannot-be-automated-2026, watson-generative-ai-meaning-mediating-infrastructure-2026, zhao-genai-literacy-administrative-work-2026, learner-agency-ai-simulation-2026, cheeseman-human-in-the-loop-humanness-higher-ed-2026, activity-theory-teachers-adoption-ai-sem-2026]
 translation_of: concepts/learning-environments-as-systems
-source_updated: "2026-11-30T07:47:13-05:00"
+source_updated: "2026-12-17T09:52:30-05:00"
 translation_note: "영어 페이지의 자동 번역이며, 아직 원어민의 검수를 받지 않았습니다."
 ---
 
@@ -30,16 +30,16 @@ translation_note: "영어 페이지의 자동 번역이며, 아직 원어민의 
 
 ## 생각해 볼 질문들
 
-- 챗봇이 한 강좌에 도입되어 그 강좌에서는 성과가 개선되었지만 프로그램 전체에서는 그렇지 않습니다. 어느 층위가 효과를 만들었고, 평가는 어느 층위를 측정했습니까?
+- [[conversational-ai|챗봇]]이 한 강좌에 도입되어 그 강좌에서는 성과가 개선되었지만 프로그램 전체에서는 그렇지 않습니다. 어느 층위가 효과를 만들었고, 평가는 어느 층위를 측정했습니까?
 - 교사가 AI 도구에 저항하는 것은 교사의 속성입니까, 강좌의 속성입니까, 아니면 기관의 속성입니까? 각각의 답은 여러분이 무엇을 바꿀지를 어떻게 함의합니까?
 - [[teeni-control-ai-by-design-human-learning-2026|Te'eni와 동료들]]은 모든 시스템 층위에 별도의 통제-피드백 순환을 요구합니다. 여러분의 현장에서 그런 순환이 빠져 있는 곳은 어디입니까?
-- [[new-systems-of-learning-for-distance-learning-institutions-a-six-study-review-of|Rienties와 동료들]]은 오픈 대학(Open University)에서 효과를 주장하기 전에 18개월에 걸쳐 설계 기반 연구(design-based research) 순환 여섯 차례를 수행했습니다. 그 시간 범위는 교육 AI가 변화시키는 층위에 대해 무엇을 말해 줍니까?
+- [[new-systems-of-learning-for-distance-learning-institutions-a-six-study-review-of|Rienties와 동료들]]은 오픈 대학(Open University)에서 효과를 주장하기 전에 18개월에 걸쳐 [[design-based-research|설계 기반 연구]](design-based research) 순환 여섯 차례를 수행했습니다. 그 시간 범위는 교육 AI가 변화시키는 층위에 대해 무엇을 말해 줍니까?
 - 대시보드가 교사에게 보고하지만 그것이 보여 주는 것에 대응할 방법을 제공하지 않습니다. 그것이 피드백 순환입니까? 무엇이 빠져 있습니까?
-- [[leveraging-complex-systems-leading-for-transformative-change|Dawson과 Pardo]]는 생성형 AI를 보급(rollout) 문제가 아니라 복잡성 문제로 다룹니다. 여러분 기관에서 성공적인 시범(pilot)이 퍼져 나가는가, 아니면 사라지는가를 결정하는 것은 무엇입니까?
+- [[leveraging-complex-systems-leading-for-transformative-change|Dawson과 Pardo]]는 [[generative-ai|생성형 AI]]를 보급(rollout) 문제가 아니라 복잡성 문제로 다룹니다. 여러분 기관에서 성공적인 시범(pilot)이 퍼져 나가는가, 아니면 사라지는가를 결정하는 것은 무엇입니까?
 
 ## 들어가며
 
-AI 교육에 관한 대부분의 연구는 하나의 층위에서 쓰입니다. 연구가 학습자를 측정하거나, 강좌를 측정하거나, 기관을 측정하며, 그 층위는 대개 방법론적 편의로서 도착합니다. 그곳에 누가 있었고, 도구가 닿는 곳이 거기가 있으며, 예산이 놓인 곳이 거기라는 식입니다. 여기서 서술하는 입장은 그 선택을 이론적 선택으로 봅니다. 학습 환경은 중첩된 층위의 시스템입니다 — 과제에 몰입하는 학습자, 기대와 평가를 담지하는 강좌, 규칙과 업무량을 가진 기관, 허용되고 자금이 지원되는 것을 정하는 정책 환경 — 그리고 이 층위들은 서로 작용합니다. 한 층위에 도입된 무언가는 다른 층위로 전파되고, 한 층위에서 관찰된 무언가는 다른 층위에서 생산되었을 수 있습니다.
+AI 교육에 관한 대부분의 연구는 하나의 층위에서 쓰입니다. 연구가 [[learners|학습자]]를 측정하거나, 강좌를 측정하거나, 기관을 측정하며, 그 층위는 대개 방법론적 편의로서 도착합니다. 그곳에 누가 있었고, 도구가 닿는 곳이 거기가 있으며, 예산이 놓인 곳이 거기라는 식입니다. 여기서 서술하는 입장은 그 선택을 이론적 선택으로 봅니다. 학습 환경은 중첩된 층위의 시스템입니다 — 과제에 몰입하는 학습자, 기대와 평가를 담지하는 강좌, 규칙과 업무량을 가진 기관, 허용되고 자금이 지원되는 것을 정하는 정책 환경 — 그리고 이 층위들은 서로 작용합니다. 한 층위에 도입된 무언가는 다른 층위로 전파되고, 한 층위에서 관찰된 무언가는 다른 층위에서 생산되었을 수 있습니다.
 
 그 주장은 새로운 것이 아닙니다. 서로 인용하지 않는 여러 연구 몸통에 공통으로 깔린 실입니다. 여기에는 [[teeni-control-ai-by-design-human-learning-2026|Te'eni, Yahav, Schwartz (2026)]]의 시스템 이론 도입, [[mishra-control-vs-agency-history-2025|AI 교육의 역사를 통제의 역사로 읽은 것]], [[leveraging-complex-systems-leading-for-transformative-change|교육에서의 복잡성 리더십]], 행정 AI의 사회-기술적 해독([[pandey-davies-he-governance-administrative-ai-2026|Pandey와 Davies]]), 그리고 교육 기술에 대한 활동 이론적·행위자-연결망 분석이 포함됩니다. 빠진 것은 그 공통된 움직임을 한곳에 담은 페이지입니다: **층위를 명명하고, 무엇이 그것을 가로지르는지 진술하고, 그에 따라 설계하거나 측정하라.**
 
@@ -51,7 +51,7 @@ AI 교육에 관한 대부분의 연구는 하나의 층위에서 쓰입니다. 
 
 **학습자-과업 층위**에서는 단위가 자료, 도구, 모델과 상호작용하는 한 사람입니다. 증거의 대부분이 이 층위에 놓여 있습니다. 학습자의 [[agency|주체성]], [[self-regulated-learning|자기조절학습]], [[help-seeking|도움 요청]], 도구가 제공하는 [[scaffolding|비계]], 그리고 [[feedback|피드백]] 메시지가 학습자가 다음에 하는 행동을 바꾸는지 여부가 그것입니다. 동시에 이 층위는 도구의 효과를 측정하기엔 가장 쉽고 귀속하기엔 가장 어려운 층위이기도 합니다. 학습자는 [[prior-knowledge|사전 지식]], 학문에 대한 역사, 그리고 참여할 이유나 참여하지 않을 이유를 가지고 도착하기 때문입니다.
 
-**강좌 층위**에서는 단위가 설계된 수열, 즉 학습 성과, 활동, 평가, 루브릭, 진도, 교수요목이 조용히 설정하는 기대입니다. [[assessment|평가 설계]]가 실제로 일어나는 곳이 여기이고, 타당도·신뢰도·실현 가능성 사이의 [[assessment-feedback-trilemma-model-2026|딜레마]]가 해소되거나 미해결로 남는 곳도 여기입니다. [[gnadlinger-educator-perspectives-its-design-2026|Gnadlinger와 Kriglstein (2026)]]은 이 층위가 왜 명세화되기 쉬운지를 보여 줍니다. [[intelligent-tutoring|지능형 튜터링 시스템]]의 표준적인 청사진 — 영역(Domain), 학습자(Learner), 튜터(Tutor), 인터페이스(Interface) — 은 학습자를 위해 만들어진 시스템을 서술하면서 그것을 운영해야 하는 교육자를 빠뜨립니다. 21개의 교실 ITS 연구에서 그들은 다섯 가지 관점 아래 435개의 진술을 추출했는데, 교육자 관점이 가장 많은 진술을 산출했습니다.
+**강좌 층위**에서는 단위가 설계된 수열, 즉 학습 성과, 활동, 평가, 루브릭, 진도, 교수요목이 조용히 설정하는 기대입니다. [[assessment|평가 설계]]가 실제로 일어나는 곳이 여기이고, [[assessment-validity|타당도]]·신뢰도·실현 가능성 사이의 [[assessment-feedback-trilemma-model-2026|딜레마]]가 해소되거나 미해결로 남는 곳도 여기입니다. [[gnadlinger-educator-perspectives-its-design-2026|Gnadlinger와 Kriglstein (2026)]]은 이 층위가 왜 명세화되기 쉬운지를 보여 줍니다. [[intelligent-tutoring|지능형 튜터링 시스템]]의 표준적인 청사진 — 영역(Domain), 학습자(Learner), 튜터(Tutor), 인터페이스(Interface) — 은 학습자를 위해 만들어진 시스템을 서술하면서 그것을 운영해야 하는 교육자를 빠뜨립니다. 21개의 교실 ITS 연구에서 그들은 다섯 가지 관점 아래 435개의 진술을 추출했는데, 교육자 관점이 가장 많은 진술을 산출했습니다.
 
 **기관 층위**에서는 단위가 조직입니다. 업무량, 규칙, 조달, [[governance|거버넌스]], 학문직과 전문직 사이의 노동 분업, 그리고 도구가 생존해야 하는 인프라가 그것입니다. [[change-management|변화]]가 일어나거나 일어나지 않는 곳이 여기이며, 기관의 인지 없이 채택되는 도구인 [[shadow-ai|그림자 AI]]가 규율 문제가 아니라 거버넌스 증상으로 드러나는 곳도 여기입니다. [[institutional-ai-infrastructure|기관 인프라]]와 [[educational-policy-ai|정책]]은 강좌 수준의 결정이 이루어지는 제약을 설정합니다.
 
@@ -71,7 +71,7 @@ AI 교육에 관한 대부분의 연구는 하나의 층위에서 쓰입니다. 
 
 **활동 이론.** [[activity-theory-aied|활동 이론]](CHAT)은 학습과 일을 주체, 대상, 도구, 공동체, 규칙, 노동 분업으로 이루어진 도구 매개적·대상 지향적·집단적 활동 시스템으로 분석합니다. 이 전통의 특유한 기여는 **활동 시스템 내부의 모순이 결함이 아니라 발전의 원동력**이라는 것입니다. 이는 누구도 이동에 동의하지 않은 채 AI 도구가 노동 분업을 바꾸었는지를 찾아내는 진단 도구가 되게 합니다.
 
-**행위자-연결망 이론.** [[trikonet-trivalence-co-creativity-2026|TriKoNet]]은 비인간 산출물을 인간이 쓰는 도구가 아니라 구성적 네트워크 참여자로 다루고, 창의성을 사회-기술 네트워크의 창발적 효과로 모델링합니다. 안정화, 불안정화, 재안정화의 삼원적(triadic) 상호작용이 문제화(problematization), 이해 유도(interessement), 등록(enrollment), 동원(mobilization)을 통해 추적됩니다. 여기서의 기여는 AI 에이전트가 네트워크의 행위자지 어떤 행위자의 도구가 아니며, 그 효과가 도구의 기능이 아니라 네트워크의 재안정화를 통해 나타난다는 주장입니다.
+**행위자-연결망 이론.** [[trikonet-trivalence-co-creativity-2026|TriKoNet]]은 비인간 산출물을 인간이 쓰는 도구가 아니라 구성적 네트워크 참여자로 다루고, [[creativity|창의성]]을 사회-기술 네트워크의 창발적 효과로 모델링합니다. 안정화, 불안정화, 재안정화의 삼원적(triadic) 상호작용이 문제화(problematization), 이해 유도(interessement), 등록(enrollment), 동원(mobilization)을 통해 추적됩니다. 여기서의 기여는 [[agentic-ai|AI 에이전트]]가 네트워크의 행위자지 어떤 행위자의 도구가 아니며, 그 효과가 도구의 기능이 아니라 네트워크의 재안정화를 통해 나타난다는 주장입니다.
 
 학습 공간은 주어지는 것이 아니라 생산되는 것이며, 그 생산은 층위를 가로지릅니다. 르페브르(Lefebvre)의 삼원 개념으로 22명의 청소년과의 16회 세션을 읽으면서, Dyer와 동료들은 모델의 훈련 기본값과 장애에 관한 가정을 구상 공간(conceived space)에, 사진에 자신의 모습이 나오기를 바라는 학습자의 소망을 생활 공간(lived space)에, 그가 "다시 만들기(recreate)"를 클릭한 행위를 공간적 실천(spatial practice)에 놓습니다. 배제는 이 셋이 충돌하는 지점에서 나타나므로, 목적 설계된 이미지 도구가 자신과 친구의 모습을 요청한 아이를 지워 버리기 전까지는 강좌나 기관 층위에서 아무것도 바뀌지 않습니다. 표상의 기본값은 [[bias-mitigation|편향 감사]]만으로가 아니라 [[learning-design|학습 설계]]에서 검증할 수 있는 환경의 속성입니다([[dyer-young-people-generative-ai-learning-spaces-2026|Dyer et al., 2026]]).
 
@@ -83,11 +83,11 @@ AI 교육에 관한 대부분의 연구는 하나의 층위에서 쓰입니다. 
 
 [[new-systems-of-learning-for-distance-learning-institutions-a-six-study-review-of|Rienties와 동료들 (2026)]]은 자신들이 주장하는 층위에서 수행된 연구의 가장 분명한 사례입니다. 50여 개국에 걸쳐 200,000명 이상의 학습자가 있는 오픈 대학에서, 그들은 Sharples의 내장형 시스템 접근법으로 AI 디지털 어시스턴트를 설계·구현·평가했습니다. 도구는 곁에 제공되는 것이 아니라 학습 환경에 내장되었습니다. 18개월의 설계 기반 연구 순환 여섯 차례, 학생 498명과 직원 20명, 그리고 환경에 내장된 목적 설계형 생성형 AI 도구가 참여적 개발과 거버넌스가 갖춰질 때 [[student-engagement|참여]]를 높일 수 있다는 결과였습니다. 기관 규모에서 작업하겠다는 설계 결정과 18개월이라는 지평이 효과 크기만큼이나 논쟁입니다.
 
-[[ai-higher-ed-service-delivery-systematic-review-2026|Nyamboga의 체계적 검토]]는 2019년에서 2024년 사이의 연구 155편을 다섯 영역 — AI 통합, 적응적 리더십, 인프라 준비, 서비스 전달 변혁, 지속 가능성의 장애물 — 로 조직하고, 증거가 한 방향을 가리킨다고 밝힙니다. 고등교육에서 AI는 교수·학습과 행정 효율의 개선과 관련되어 있고, AI 통합과 디지털 인프라가 가장 강한 영역이라는 것입니다. 층위 분석으로 읽으면, 이 검토의 다섯 영역은 같은 환경의 층위들이며, 인프라 준비가 나머지를 관문한다는 그 발견은 집약된 형태의 상호작용 주장입니다.
+[[ai-higher-ed-service-delivery-systematic-review-2026|Nyamboga의 체계적 검토]]는 2019년에서 2024년 사이의 연구 155편을 다섯 영역 — AI 통합, 적응적 리더십, 인프라 준비, 서비스 전달 변혁, 지속 가능성의 장애물 — 로 조직하고, 증거가 한 방향을 가리킨다고 밝힙니다. [[higher-ed|고등교육]]에서 AI는 교수·학습과 행정 효율의 개선과 관련되어 있고, AI 통합과 디지털 인프라가 가장 강한 영역이라는 것입니다. 층위 분석으로 읽으면, 이 검토의 다섯 영역은 같은 환경의 층위들이며, 인프라 준비가 나머지를 관문한다는 그 발견은 집약된 형태의 상호작용 주장입니다.
 
 [[gnadlinger-educator-perspectives-its-design-2026|Gnadlinger와 Kriglstein (2026)]]은 경고의 사례를 제공합니다. 그들의 네 모델 ITS 청사진은 빠진 행위자가 있는 시스템 서술이고, 그들의 검토는 그 누락이 우연이 아니라 체계적임을 보여 줍니다. 교육자 관점이 가장 많은 진술을 낳은 것은 바로 그것이 가장 설계되지 않았기 때문입니다. 자신의 시스템을 명세하면서 그것을 운영할 사람을 명세하지 않는 연구는 엉뚱한 것을 측정할 것입니다.
 
-[[metacognitive-learning-scenarios-taxonomy|초인지 학습 시나리오 분류체계]]는 시스템 이론과 경험적 제약을 여섯 노드의 개방 시스템 모델로 통합합니다. 시나리오 그 자체를 환경과 교류하는 개방 시스템으로 모델링하는, 이 전통을 가장 문자 그대로 쓴 사례입니다. 그리고 [[in-the-loop-educational-ai-learning-sciences-2026|Pande (2026)]]는 통상적인 인-더-루프(in-the-loop) 논쟁이 엉뚱한 질문을 하고 있다고 주장합니다. 인간이 충분히 참여하는가가 아니라, 교육적 순환이 어떻게 실천 가능하게 만들어지는가라는 질문입니다. 데이터 포착, 계산적 해석, 개연적 반응의 순환을 중심으로 조직된 교수는 시스템이 탐지할 수 있는 것을 중심으로 교수학적 행동을 재구성하기 때문입니다.
+[[metacognitive-learning-scenarios-taxonomy|초인지 학습 시나리오 분류체계]]는 시스템 이론과 경험적 제약을 여섯 노드의 개방 시스템 모델로 통합합니다. 시나리오 그 자체를 환경과 교류하는 개방 시스템으로 모델링하는, 이 전통을 가장 문자 그대로 쓴 사례입니다. 그리고 [[in-the-loop-educational-ai-learning-sciences-2026|Pande (2026)]]는 통상적인 인-더-루프(in-the-loop) 논쟁이 엉뚱한 질문을 하고 있다고 주장합니다. 인간이 충분히 참여하는가가 아니라, 교육적 순환이 어떻게 실천 가능하게 만들어지는가라는 질문입니다. 데이터 포착, 계산적 해석, 개연적 반응의 순환을 중심으로 조직된 교수는 시스템이 탐지할 수 있는 것을 중심으로 [[pedagogy|교수학적]] 행동을 재구성하기 때문입니다.
 
 ## 설계와 구현에서 이 입장 쓰기
 
@@ -99,9 +99,9 @@ AI 교육에 관한 대부분의 연구는 하나의 층위에서 쓰입니다. 
 
 [[nyale-ai-integrated-workplaces-digital-capability-2026|Nyale (2026)]]는 노동시장 증거를 AI 통합 직장(workplace)을 위한 [[curriculum-design|교육과정]] 변화로 전환하기 위한 여섯 단계의 프로그램 수준 절차를 제안합니다. 각 단계에는 AI가 정보를 제공할 수 있지만 통과시킬 수는 없는 인간 결정 관문이 있습니다. 이는 평가가 아니라 개념적 프레임워크입니다 — 표본, 데이터셋, 결과가 없습니다 — 그러나 그 모양은 층위 주장입니다. 단위는 프로그램이고, 관문은 순환이 위 층위와 정렬을 유지하도록 존재합니다.
 
-[[zhao-genai-literacy-administrative-work-2026|Zhao (2026)]]는 층위를 따로따로 연구할 때 일어나는 일을 보여 줍니다. 중국 동북부 직업 대학의 행정 직원을 조사한 이 연구는 생성형 AI 리터러시와 혁신적 직무 행동 — 개인 수준의 발견 — 을 잇는 반면, 그런 행동이 가능한 조건은 기관 수준에 놓여 있습니다. 둘 사이의 간격이 구현이 실패하는 지점입니다.
+[[zhao-genai-literacy-administrative-work-2026|Zhao (2026)]]는 층위를 따로따로 연구할 때 일어나는 일을 보여 줍니다. 중국 동북부 [[vocational-education|직업]] 대학의 행정 직원을 조사한 이 연구는 생성형 [[ai-literacy|AI 리터러시]]와 혁신적 직무 행동 — 개인 수준의 발견 — 을 잇는 반면, 그런 행동이 가능한 조건은 기관 수준에 놓여 있습니다. 둘 사이의 간격이 구현이 실패하는 지점입니다.
 
-[[watson-generative-ai-meaning-mediating-infrastructure-2026|Watson, Morgner, Brezovec (2026)]]는 생성형 AI가 고립된 출력보다 **의미 매개 인프라(meaning-mediating infrastructure)**로서 더 중요하다고 주장합니다. 의미 전환(semantic transduction)을 통해 프롬프트, [[rubrics|루브릭]], 피드백, 학문 분야의 장르를 의사소통상 개연성 있는 형식으로 재형식화함으로써, 누가 정당한 참여자로 인정될 수 있는지를 바꿉니다. 이는 도구가 아니라 환경에 관한 시스템 주장이며, [[equity-in-ai-education|형평성]]과 이 입장을 잇습니다 — 포용과 배제가 개별 능력의 속성이 아니라 선택적 의사소통 과정이 됩니다.
+[[watson-generative-ai-meaning-mediating-infrastructure-2026|Watson, Morgner, and Brezovec (2026)]]는 생성형 AI가 고립된 출력보다 **의미 매개 인프라(meaning-mediating infrastructure)**로서 더 중요하다고 주장합니다. 의미 전환(semantic transduction)을 통해 프롬프트, [[rubrics|루브릭]], 피드백, 학문 분야의 장르를 의사소통상 개연성 있는 형식으로 재형식화함으로써, 누가 정당한 참여자로 인정될 수 있는지를 바꿉니다. 이는 도구가 아니라 환경에 관한 시스템 주장이며, [[equity-in-ai-education|형평성]]과 이 입장을 잇습니다 — 포용과 배제가 개별 능력의 속성이 아니라 선택적 의사소통 과정이 됩니다.
 
 ## 이웃 개념과의 경계
 

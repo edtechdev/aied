@@ -1,8 +1,9 @@
 ---
 title: "AI が仕事をこなせる時代に、非同期オンラインコースはどう設計し、どう進行させるべきか？"
 created: "2026-10-10T22:54:48-04:00"
-updated: "2026-11-07T20:21:19-05:00"
+updated: "2026-12-20T03:18:51-05:00"
 connected_faqs: [reducing-over-reliance, course-ai-policy, verify-ai-output, group-work-ai]
+connected_podcasts: [the-async-vacuum]
 weight: 68
 type: faq
 foundations: [cognitive-offloading, learning-design]
@@ -14,7 +15,7 @@ ethics: [guardrails]
 audience: [instructors, instructional designers]
 level: [higher ed, adult learning]
 translation_of: faqs/asynchronous-online-courses-ai
-source_updated: "2026-12-15T17:05:00-05:00"
+source_updated: "2026-12-19T10:51:21-05:00"
 translation_note: "英語ページの自動翻訳です。母語話者による確認はまだ行われていません。"
 contributors: [editor]
 ai_assist:

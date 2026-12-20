@@ -1,7 +1,7 @@
 ---
 title: 自動化バイアス
 created: "2026-11-04T19:42:56-05:00"
-updated: "2026-12-12T14:25:05-05:00"
+updated: "2026-12-20T03:18:51-05:00"
 type: concept
 foundations: [cognitive-offloading, human-ai-collaboration, ai-literacy]
 pedagogy: [metacognition]
@@ -10,7 +10,7 @@ audience: [instructors, learners, administrators, software developers]
 confidence: high
 connected_faqs: [reducing-over-reliance, verify-ai-output]
 translation_of: concepts/automation-bias
-source_updated: "2026-12-11T13:05:00-05:00"
+source_updated: "2026-12-17T20:22:47-05:00"
 translation_note: "英語ページの自動翻訳です。母語話者による確認はまだ行われていません。"
 contributors: [editor]
 ai_assist:
@@ -28,9 +28,13 @@ ai_assist:
     agent: hermes-agent
 connected_concepts: [trust-calibration, bias-mitigation, cognitive-offloading, human-in-the-loop-ai, explainable-ai, learning-analytics, recommender-systems-and-learning-paths, automated-assessment, scaffolding, self-efficacy, ai-detection, remote-proctoring, ai-literacy]
 connected_articles: [shi-human-ai-complementarity-safety-2026, hoppe-teachers-diagnostic-skills-ai-formative-assessment-2026, human-in-the-loop-ai-scoring-national-assessment-2026, in-the-loop-educational-ai-learning-sciences-2026, factria-responsible-institutional-analytics-2026, ludia-udl-ai-thought-partner-2026, extended-minds-coupling-flexibility-2026, ground-truth-reliability-aied, polished-artifacts-fragile-engagement-2026, page-cognitive-partnership-cycle-human-ai-2026, eight-mode-ai-engagement-typology-2026, assessing-student-drive-framework-2025, sun-llm-nursing-education-professional-identity-2026, geoscience-field-learning-genai-2026, ahmadfard-interactive-oer-review-2026, alshahrani-health-sciences-ai-use-2026, ai-literacy-legal-translation-2026, morales-cevallos-ai-forensic-science-education-2026, rana-genai-design-thinking-2025, kim-overtrust-ai-literacy-2026, haiml-human-centered-ai-metacognitive-model-2026, muniz-samayoa-genai-erosion-critical-democratic-citizenship-2026, academic-erasure-complexity-ai-writing-2026, llm-fallacy-misattribution, surdilovic-diagnostic-deference-ai-faculty-2026, liu-teachers-detect-ai-factual-errors-2026, automation-bias-human-ai-review-2025]
+connected_podcasts: [the-leaderboard-illusion]
+connected_videos: [ai-tutor-buyers-guide]
 ---
 
 *英語ページの自動翻訳です。母語話者による確認はまだ行われていません。*
+
+> **自動化バイアス** — 人々が自分の判断よりも自動化された推薦を信頼し、利用可能な証拠に照らしてそれを確認しないパターン。自動化された決定の人間側に関わるものであり、とくに、誰かがその結果をレビューすることが期待されている場面で重要です。
 
 > **総合:** 自動化バイアスは、システムが正しいときでさえAI支援の判断を誤らせる、人間側の失敗様式です。人は、自分で同じ結論に達していたなら疑問に思ったはずの自動推薦を受け入れ、それに反する証拠を探すのをやめます。教育では、決定的な判断がすでにいくつかの地点で自動化されています——点数、準備性のフラグ、監督の判定、グラウンドトゥルースのラベル、ヒント——そのためバイアスは、その出力を承認する者に付着します。コーパスはこれを人格特性としてよりも、ワークフローの性質として扱います。検証が任意であり、出力が流暢であり、疑うことに検査者が代価を払うところに現れるのです。
 
@@ -100,11 +104,11 @@ connected_articles: [shi-human-ai-complementarity-safety-2026, hoppe-teachers-di
 
 学生にとって、このメカニズムは誰が思考の功績を得るかに関わります。[[polished-artifacts-fragile-engagement-2026|洗練された成果物についての CSCL 分析(2026年)]]は、その社会認知的側面を自動化バイアス——状況が正当化する以上に大きな認識的能力をAIに帰属させること——に基礎づけ、洗練された外部の成果物が閉鎖感を誘う第2の側面と対にします。[[page-cognitive-partnership-cycle-human-ai-2026|認知パートナーシップの循環(2026年)]]は、反復が思考の代わりになる4つの失敗様式の中に自動化バイアスを挙げ、[[cognitive-offloading|オフローディング]]、理解の錯覚、再帰的な誤差増幅と並べます。[[eight-mode-ai-engagement-typology-2026|エンゲージメントの類型(2026年)]]はそれを8つのモードの1つとして扱います。モデルに文献が何を言うかを尋ねるのは Oracle の動きであり、その特徴的なリスクは答えを受け入れることです。
 
-2つの論文は、対抗手段が規則ではなく性向だと論じます。[[assessing-student-drive-framework-2025|Drive 枠組み(2025年)]]は、自動化バイアスとオフローディングに続く[[deskilling|技能喪失]]に対する認知的な安全策として、能動的な[[agency|人間の主体性]]を提案します。[[sun-llm-nursing-education-professional-identity-2026|看護のレビュー(2026年)]]は、47か国の489の研究を Benner の技能獲得、認知負荷理論、自動化バイアス、Wenger のアイデンティティ形成を通して読み、同じ道具が、能力にとって外在的な作業を置き換えるのか、それを構成する作業を置き換えるのかによって、助けにも害にもなると結論します。
+2つの論文は、対抗手段が規則ではなく性向だと論じます。[[assessing-student-drive-framework-2025|Drive 枠組み(2025年)]]は、自動化バイアスとオフローディングに続く[[deskilling|技能喪失]]に対する認知的な安全策として、能動的な[[agency|人間の主体性]]を提案します。[[sun-llm-nursing-education-professional-identity-2026|看護のレビュー(2026年)]]は、47か国の489の研究を Benner の技能獲得、[[cognitive-load-theory|認知負荷理論]]、自動化バイアス、Wenger のアイデンティティ形成を通して読み、同じ道具が、能力にとって外在的な作業を置き換えるのか、それを構成する作業を置き換えるのかによって、助けにも害にもなると結論します。
 
 ### バイアスが測定ではなくリスクとして言及されるとき
 
-コーパスの大きな部分は、自動化バイアスを検証せずに脅威モデルに列挙しており、その区別はこの概念がどれだけの重みを担えるかに影響します。[[ahmadfard-interactive-oer-review-2026|対話型OERのレビュー(2026年)]]は、学習者と教師の主体性を侵食する反復的なリスクの中にそれを含め、測定せずに列挙しています。[[alshahrani-health-sciences-ai-use-2026|健康科学の調査(2026年)]]は、310人の学生の[[ethics|倫理]]的懸念を、自動化バイアスを明示的に扱う[[professional-training|専門的訓練]]の根拠として読みます。[[ai-literacy-legal-translation-2026|法的翻訳の研究(2026年)]]は、ポストエディティングと検証を採点される技能として教えることを求め、誤訳を見逃しやすくする自動化バイアスと品質の錯覚の圧力を名指しします。[[morales-cevallos-ai-forensic-science-education-2026|法科学のレビュー(2026年)]]は、含まれた研究で自動化バイアスが記録されていることを見出し、報告された失敗から構築するケースベースの演習を提案します。[[rana-genai-design-thinking-2025|デザイン思考の研究(2025年)]]はそれを設計要件に変えます。人間の判断を中心に保つ[[scaffolding|足場かけ]]であり、オフローディングと自動化バイアスの双方に対抗します。
+コーパスの大きな部分は、自動化バイアスを検証せずに脅威モデルに列挙しており、その区別はこの概念がどれだけの重みを担えるかに影響します。[[ahmadfard-interactive-oer-review-2026|対話型OERのレビュー(2026年)]]は、[[learners|学習者]]と教師の主体性を侵食する反復的なリスクの中にそれを含め、測定せずに列挙しています。[[alshahrani-health-sciences-ai-use-2026|健康科学の調査(2026年)]]は、310人の学生の[[ethics|倫理]]的懸念を、自動化バイアスを明示的に扱う[[professional-training|専門的訓練]]の根拠として読みます。[[ai-literacy-legal-translation-2026|法的翻訳の研究(2026年)]]は、ポストエディティングと検証を採点される技能として教えることを求め、誤訳を見逃しやすくする自動化バイアスと品質の錯覚の圧力を名指しします。[[morales-cevallos-ai-forensic-science-education-2026|法科学のレビュー(2026年)]]は、含まれた研究で自動化バイアスが記録されていることを見出し、報告された失敗から構築するケースベースの演習を提案します。[[rana-genai-design-thinking-2025|デザイン思考の研究(2025年)]]はそれを設計要件に変えます。人間の判断を中心に保つ[[scaffolding|足場かけ]]であり、オフローディングと自動化バイアスの双方に対抗します。
 
 別のバイアスは、利用者ではなく出力の側にあります。エクアドルのエスメラルダスでは、90名の教育関係者と地域の関係者が、画像ツールがアフロ・エクアドル系の参加者の肌の色、髪の質感、顔の特徴を変えると述べ、ある人はそれを「たとえデジタルであっても、これは人種差別の一形態だ」と呼びました——どの正確さの指標にも記録されない表象上の害です（[[medranda-morales-ethnoeducation-ai-literacy-ecuador-2026|Medranda Morales & García Iturralde（2026）]]）。
 
@@ -135,5 +139,5 @@ connected_articles: [shi-human-ai-complementarity-safety-2026, hoppe-teachers-di
 - **「AIが間違っているときだけ問題になる。」** それはAIが正しく、人間がチェックをやめるときに最もきれいに働きます。実地研究のメカニズムは虚偽の出力を必要としません。
 - **「低い信頼や高い信頼と同じものである。」** 較正は状態であり、自動化バイアスは較正を誤ったワークフローが許す誤りです。信頼の不足はそれ自身の失敗を生みます——よい推薦を退けることです。
 - **「ループの中の人間がいれば直る。」** ループは介入の機会と同じだけしかよくありません。そして採点の研究はアンカリングを測定していません。
-- **「学生の問題である。」** 教師、評価者、注釈者、管理者が、コーパスが描写するあらゆる設計における承認者です。
+- **「学生の問題である。」** 教師、評価者、注釈者、[[administrator|管理者]]が、コーパスが描写するあらゆる設計における承認者です。
 - **「よりよい訓練が取り除く性格の欠陥である。」** 訓練は助けになりますが、同じ人が、検証が安価かどうか、出力が流暢かどうか、不同意にコストが伴うかどうかによって異なる振る舞いをします。

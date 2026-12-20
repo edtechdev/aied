@@ -1,7 +1,7 @@
 ---
 title: プロンプトエンジニアリング
 created: "2026-10-10T22:45:39-04:00"
-updated: "2026-12-12T14:25:05-05:00"
+updated: "2026-12-20T03:18:51-05:00"
 type: concept
 connected_faqs: [making-ai-better-at-supporting-learning, training-ai-tutors-to-guide-rather-than-answer]
 foundations: [ai-literacy]
@@ -12,7 +12,7 @@ level: [higher ed]
 confidence: high
 connected_resources: [eduprompts, matt-pocock-skills, pedagogical-promptbook, writing-rhetoric-studies-in-the-loop, elearning-prompt-library]
 translation_of: concepts/prompt-engineering
-source_updated: "2026-12-11T16:40:00-05:00"
+source_updated: "2026-12-18T06:13:28-05:00"
 translation_note: "英語ページの自動翻訳です。母語話者による確認はまだ行われていません。"
 contributors: [editor]
 ai_assist:
@@ -25,7 +25,7 @@ ai_assist:
     date: "2026-10-10"
     agent: hermes-agent
 connected_concepts: [pedagogical-patterns, vibe-coding, guardrails, scaffolding, ai-literacy, agentic-ai, metacognition, curriculum-design, cognitive-offloading, writing-education, k-12, generative-ai, learning-design, cs-education, higher-ed, ai-technologies]
-connected_articles: [ali-grip-goal-responsive-prompting-2026, li-who-benefits-llms-prompt-engineering-equity-2026, lei-fan-genai-prompting-strategies-2026, wang-teacher-student-centered-agents-physics-2026, gpt-item-generation-l2-listening-2026, llm-interaction-depth-task-quality-recall-2026, ye-arpg-real-time-coaching-llm-prompting-2026, dierickx-taxonomy-llm-tasks-critical-ai-literacy-journalism-2026, prompt-privilege-equitable-ai-access-2026, principal-trait-analysis-human-ai-skills-2026, llms-text-linguistics-teaching-2026, idea-framework-metacognitive-genai-2026, lin-llm-interactive-lesson-generation, aaai2026-prompting-literacy-k12, ase-26-agentic-software-engineering-curriculum, choi-anchor-aes-prompting-2025, guided-llm-scaffolding-independent-learning, learning-to-prompt-adaptive-tutoring, misiejuk-cognitive-offloading-prompting-2026, tracing-genai-literacy-interaction-patterns, unesco-ai-guidelines-chemical-education-2026, isaza-chatgpt-engineering-prompting-2026, student-ai-conversations-cognitive-engagement-2026, yasar-llms-iterative-pedagogical-design-2026, luo-tahir-chatgpt-steam-lesson-planning-2026, miles-prompt-literacy-human-centered-genai-framework-2026, teacher-ai-literacy-prompt-feedback-quality-2026, llm-feedback-focus-adaptivity-student-writing-2026, middle-school-genai-steam-interactions-2026, ecd-prompts-automated-essay-scoring-2026, fang-human-ai-collaboration-patterns-instructional-design-2026, han-prompt-literacy-ai-dependence-design-2026, gold-genai-curriculum-design-preservice-2026, kumar-picprompt-game-prompt-engineering-k12-2026, rakhmetov-prompt-literacy-cs-teachers-2026, aribe-vibe-coding-computing-education-2026]
+connected_articles: [ali-grip-goal-responsive-prompting-2026, li-who-benefits-llms-prompt-engineering-equity-2026, lei-fan-genai-prompting-strategies-2026, wang-teacher-student-centered-agents-physics-2026, gpt-item-generation-l2-listening-2026, llm-interaction-depth-task-quality-recall-2026, ye-arpg-real-time-coaching-llm-prompting-2026, dierickx-taxonomy-llm-tasks-critical-ai-literacy-journalism-2026, prompt-privilege-equitable-ai-access-2026, principal-trait-analysis-human-ai-skills-2026, llms-text-linguistics-teaching-2026, idea-framework-metacognitive-genai-2026, lin-llm-interactive-lesson-generation, aaai2026-prompting-literacy-k12, ase-26-agentic-software-engineering-curriculum, choi-anchor-aes-prompting-2025, guided-llm-scaffolding-independent-learning, learning-to-prompt-adaptive-tutoring, misiejuk-cognitive-offloading-prompting-2026, tracing-genai-literacy-interaction-patterns, unesco-ai-guidelines-chemical-education-2026, isaza-chatgpt-engineering-prompting-2026, student-ai-conversations-cognitive-engagement-2026, yasar-llms-iterative-pedagogical-design-2026, luo-tahir-chatgpt-steam-lesson-planning-2026, miles-prompt-literacy-human-centered-genai-framework-2026, teacher-ai-literacy-prompt-feedback-quality-2026, llm-feedback-focus-adaptivity-student-writing-2026, middle-school-genai-steam-interactions-2026, ecd-prompts-automated-essay-scoring-2026, fang-human-ai-collaboration-patterns-instructional-design-2026, han-prompt-literacy-ai-dependence-design-2026, gold-genai-curriculum-design-preservice-2026, kumar-picprompt-game-prompt-engineering-k12-2026, rakhmetov-prompt-literacy-cs-teachers-2026, aribe-vibe-coding-computing-education-2026, korakakis-ai-prompt-architect-pro-2026]
 ---
 
 *英語ページの自動翻訳です。母語話者による確認はまだ行われていません。*
@@ -43,7 +43,7 @@ connected_articles: [ali-grip-goal-responsive-prompting-2026, li-who-benefits-ll
 
 ## はじめに
 
-プロンプトエンジニアリングは、教育における効果的な[[generative-ai|生成AI]]の利用の中心です。従来のプログラミングのインターフェースとは異なり、LLMは自然言語に応答します。しかし、その応答の質、正確さ、[[pedagogy|教授法的]]な価値は、プロンプトの設計に大きく依存します。この知識ベースの研究は、プロンプトを書くことは中立な行為ではないことを明らかにしています。それは、生徒がどう考え、計画し、認知的労力を配分するかを反映するのです。[[miles-prompt-literacy-human-centered-genai-framework-2026|Miles, Haber-Curran and Arar（2026年）]]は、この用語が何を覆うかを鋭くし、性能のための入力の技術的な最適化であるプロンプトエンジニアリングと、目的を明確化し、出力を批判的に読み、理由を述べて改訂する、修辞的・倫理的・内省的な仕事であるプロンプトリテラシーとを区別しています。彼らのプロンプトリテラシー・サイクル（目的の明確化、プロンプトの作成、出力と向き合う、プロンプトの洗練、省察）と、手順の見本となる[[rubrics|ルーブリック]]は、この区別を教えうるものにしており、出力だけを最適化する指導は、LLM利用の倫理的・認識論的な次元に手を触れないままだと論じています。
+プロンプトエンジニアリングは、教育における効果的な[[generative-ai|生成AI]]の利用の中心です。従来のプログラミングのインターフェースとは異なり、LLMは自然言語に応答します。しかし、その応答の質、正確さ、[[pedagogy|教授法的]]な価値は、プロンプトの設計に大きく依存します。この知識ベースの研究は、プロンプトを書くことは中立な行為ではないことを明らかにしています。それは、生徒がどう考え、計画し、認知的労力を配分するかを反映するのです。[[miles-prompt-literacy-human-centered-genai-framework-2026|Miles, Haber-Curran, and Arar (2026)]]は、この用語が何を覆うかを鋭くし、性能のための入力の技術的な最適化であるプロンプトエンジニアリングと、目的を明確化し、出力を批判的に読み、理由を述べて改訂する、修辞的・倫理的・内省的な仕事であるプロンプトリテラシーとを区別しています。彼らのプロンプトリテラシー・サイクル（目的の明確化、プロンプトの作成、出力と向き合う、プロンプトの洗練、省察）と、手順の見本となる[[rubrics|ルーブリック]]は、この区別を教えうるものにしており、出力だけを最適化する指導は、LLM利用の倫理的・認識論的な次元に手を触れないままだと論じています。
 
 ## プロンプトエンジニアリングが研究に現れる仕方
 
@@ -61,7 +61,7 @@ connected_articles: [ali-grip-goal-responsive-prompting-2026, li-who-benefits-ll
 - **K–12では、最初の目標はとにかくプロンプトを試してみることである。** プレイ前には、2年生から9年生までの児童生徒22名のうち36.4%がAI向けのプロンプトを書いた経験がなく、3回のセッション後も尺度の最下位にとどまったのは1名だけであった([[kumar-picprompt-game-prompt-engineering-k12-2026|Kumar et al. (2026)]])。
 - **曖昧なプロンプトは対話に痕跡を残す。** 低品質群の特徴は自己反復的な明確化ループ(IC→IC、Z = 3.25)であり、これは曖昧なプロンプトとAIの誤読に起因し、研究内で最大のフラストレーションの差(2.12対3.82)を伴っていた。実際のログを用いたプロンプト・デバッグは、それが生じているその場で対処する([[fang-human-ai-collaboration-patterns-instructional-design-2026|Fang et al. (2026)]])。
 
-- **教員がプロンプトの模範を示すと、生徒はそれをそのまま再利用する。** 12の中学校STEAMグループから記録された310件のプロンプトのうち、教員の指示を一字一句そのままコピーするものが47.1%で最も頻度の高い生徒のスタンスであり、28.7%の自発的な探究を上回った([[middle-school-genai-steam-interactions-2026|Zhao & Li (2026)]])。
+- **教員がプロンプトの模範を示すと、生徒はそれをそのまま再利用する。** 12の[[k-12|中学校]]STEAMグループから記録された310件のプロンプトのうち、教員の指示を一字一句そのまま複製するものが47.1%で最も頻度の高い生徒のスタンスであり、28.7%の自発的な探究を上回った([[middle-school-genai-steam-interactions-2026|Zhao & Li (2026)]])。
 
 - **自己調整のサイクルはプロンプトの定型に勝る。** 学部生42名を対象とした準実験的パイロット研究では、IDEAサイクル（Intent、Deconstruction、Expression、Adaptation）を学んだ学生が、Role–Task–Context–Format型のプロンプト作成を学んだ学生よりも、5つの課題カテゴリすべてで高品質なプロンプトと出力を生成した（調整後のプロンプト得点の伸びは+11.77〜+29.19点）（[[idea-framework-metacognitive-genai-2026|Wang et al., 2026]]）。
 - **システム設計としてのプロンプト作成:** [[cotal-formative-assessment-scoring-2026|CoTAL]]は[[formative-assessment|形成的評価]]の採点に[[human-in-the-loop-ai|ヒューマン・イン・ザ・ループ]]型のプロンプトエンジニアリングを用いる。[[choi-anchor-aes-prompting-2025|アンカーに基づくプロンプト作成]]は[[automated-essay-scoring|自動エッセイ採点]]を改善する
@@ -81,16 +81,17 @@ connected_articles: [ali-grip-goal-responsive-prompting-2026, li-who-benefits-ll
 - **プロンプト改良は頭打ちになり、そこから先はファインチューニングが引き継ぐ。** 反復的なプロンプト設計ではL2リスニングの[[assessment|評価]]項目の質の向上が逓減したが、最適化されたプロンプトでGPT-4.1をファインチューニングすると——プロンプトは固定したまま——より文脈に根ざしたバランスのよい項目が生成され、次の手立てはプロンプトの技巧ではなく[[llm-training-and-fine-tuning|モデルの適応]]であることが切り分けられた（[[gpt-item-generation-l2-listening-2026|Aryadoust & Wong, 2026]]）。
 - **プロンプト履歴を記録とすると、改良はほぼ全員に見られる。** プロンプト履歴を収集した[[teacher-education|教師教育]]の学生70名のうち67名が、1レッスンにつき2〜4回の改良を行い、大まかな冒頭の依頼に5Eモデル、グループ内の役割、差異化指導を付け加えていった（[[gold-genai-curriculum-design-preservice-2026|Gold, Winn and Marshall Arnold (2026)]]）。
 
-- **[[situated-learning|状況的]]な専門的判断としてのプロンプティング。** リテラシーやシステム設計を超えて、プロンプティングは*専門分野の実践*として位置づけることができる。ジャーナリズム向けの[[dierickx-taxonomy-llm-tasks-critical-ai-literacy-journalism-2026|Dierickxらの分類法]]は、タスク定義とプロンプティングを、ある領域の認識論的・倫理的規範の中で行使される専門的判断の一形態として扱う——ジャーナリズムの仕事を明示的なタスク(取材→意味づけ→編集→公開/配信)へと翻訳することで、前提、優先順位、[[ethics|倫理的配慮]]が可視化され、プロンプティングが批判的AIリテラシーのための教育的ツールとなる。その論理は、他の知識集約的な専門職(法律、医療、公共政策)にも移転できる。
+- **[[situated-learning|状況的]]な専門的判断としてのプロンプティング。** リテラシーやシステム設計を超えて、プロンプティングは*専門分野の実践*として位置づけることができる。ジャーナリズム向けの[[dierickx-taxonomy-llm-tasks-critical-ai-literacy-journalism-2026|Dierickxらの分類法]]は、タスク定義とプロンプティングを、ある領域の認識論的・倫理的規範の中で行使される専門的判断の一形態として扱う——ジャーナリズムの仕事を明示的なタスク(取材→意味づけ→編集→公開/配信)へと翻訳することで、前提、優先順位、[[ethics|倫理的配慮]]が可視化され、プロンプティングが[[critical-ai-literacy|批判的AIリテラシー]]のための教育的ツールとなる。その論理は、他の知識集約的な専門職(法律、医療、公共政策)にも移転できる。
+- **ツールの失敗を中心にプロンプトを構造化する。** [[korakakis-ai-prompt-architect-pro-2026|Korakakis et al. (2026)]]は、教師向けのプロンプト生成器における自由記述の要求を、構造化された選択チェックボックスと完全で自己完結したプロンプトテンプレートに置き換えました。会話的な反復が要件を失わせ、機能の回帰を招いたからです。彼らのテンプレートは、JSONスキーマ、明示的な「MUST INCLUDE」機能リスト、UTF-8宣言、マウスとタッチの二重ハンドラ、そしてLLMで教育用HTMLアプリを生成する際に観察された失敗のためのフェーズ停止を備えています。この事例は、プロンプトエンジニアリングを単なる文言ではなく、仕様と文書化として扱っています。
 - **指導仕様としてのプロンプト設計。** Netoら(2026)は、医療系教育におけるGenAIの[[meta-analysis-systematic-review|システマティックレビュー]]において、プロンプト設計が指導仕様の一形態として機能し、専門家による作成に暗黙的に含まれる認知的目標と品質基準を符号化していることを見いだした——しかし、生成内容を指導フレームワークに整合させていた研究は34.8%にとどまり、再現に足る詳細さでプロンプティングを報告した研究も34.8%のみであった。Looi、Liu、Sun(2026)はさらに、プロンプトのアーキテクチャに教育的ルール(正解判定ゲート、ネタバレ防止の境界、終了ゲート)を埋め込むことで、手続き的領域における[[llm|LLM]]の指導行動を制約できることを示している。
-- **ルーブリック誘導型および役割認識型プロンプティング。** [[yasar-llms-iterative-pedagogical-design-2026|Yaşarら(2026)]]は、ルーブリックを人間の教育的意図と機械の推論の間の意味的インターフェースとして扱うルーブリック誘導型プロンプティングが、学生のデザイン作品に関するLLMと人間の一致率を54.75%から81.25%へ高めたことを示した(Cronbach's Alpha 0.393→0.798)。LLM向けに設計されたルーブリックは、精密さと柔軟性のバランスを取る必要がある。曖昧すぎれば自由な解釈を招き、硬直的すぎればモデルをパターンマッチングに退化させる。役割認識型プロンプティング——同一の成果物を教員、ピア査読者、研究費審査者のプロンプトで評価すること——は、質的に異なり認識論的にも異なるフィードバックを生み出し、プロンプト設計が精度だけでなく出力の評価的スタンスをも形づくることを示した。
+- **ルーブリック誘導型および役割認識型プロンプティング。** [[yasar-llms-iterative-pedagogical-design-2026|Yaşarら(2026)]]は、ルーブリックを人間の教育的意図と機械の推論の間の意味的インターフェースとして扱うルーブリック誘導型プロンプティングが、学生のデザイン作品に関するLLMと人間の一致率を54.75%から81.25%へ高めたことを示した(Cronbach's Alpha 0.393→0.798)。LLM向けに設計されたルーブリックは、精密さと柔軟性のバランスを取る必要がある。曖昧すぎれば自由な解釈を招き、硬直的すぎればモデルをパターンマッチングに退化させる。役割認識型プロンプティング——同一の成果物を教員、ピア査読者、研究費審査者のプロンプトで評価すること——は、質的に異なり認識論的にも異なる[[feedback|フィードバック]]を生み出し、プロンプト設計が精度だけでなく出力の評価的スタンスをも形づくることを示した。
 - 役割プロンプティングには境界がある。モデルに力の弱い学習者を演じさせるとモデル自身の能力が漏れ出すが、その学習者の次の一手を予測させると実際の誤りをはるかに良く再現する([[hachimi-ii-learner-behavior-modeling-student-simulation-2026|Jiangら、2026]])。
-- **プロンプトの足場かけはモデルを教師からさらに遠ざけることがある。** [[llm-feedback-focus-adaptivity-student-writing-2026|Almousaら(2026)]]は、7つのモデルに3種類のプロンプティング戦略の下で段落レベルの作文フィードバックを生成させ、カテゴリ名や[[worked-examples|例題]]を加えるとほとんどのモデルで教師の分布からの乖離が増し、改善したのはMistral-7Bのみであったことを見いだした(0.2695から0.2398)。ゼロショットのベースラインが最も近いままであったため、焦点タイプの指示は想定するのではなく検証すべきものである。
+- **プロンプトの足場かけはモデルを教師からさらに遠ざけることがある。** [[llm-feedback-focus-adaptivity-student-writing-2026|Almousaら(2026)]]は、7つのモデルに3種類のプロンプティング戦略の下で段落レベルの[[writing-education|作文]]フィードバックを生成させ、カテゴリ名や[[worked-examples|例題]]を加えるとほとんどのモデルで教師の分布からの乖離が増し、改善したのはMistral-7Bのみであったことを見いだした(0.2695から0.2398)。ゼロショットのベースラインが最も近いままであったため、焦点タイプの指示は想定するのではなく検証すべきものである。
 - **評価のための文脈認識型プロンプティング。** 事前学習済み言語モデルへの文脈認識型プロンプティングは、プロセスデータからの[[collaborative-learning|協同的問題解決]]スキルのコーディングを自動化し、行動コード間の依存関係をモデル化して認知的能力と社会的能力を融合する。これにより、大規模かつリアルタイムな構造化されたCPS分析が可能となり、手作業のコーディング手法が伴う労働集約性を克服できる。
 - **教員の授業準備のための役割ベースのテンプレートと品質ルーブリック。** [[luo-tahir-chatgpt-steam-lesson-planning-2026|LuoとTahir(2025)]]は、子どものSTEAMアート[[curriculum-design|授業計画]]のためのプロンプト枠組みを実証的に構築した。これはRole(R)–Instructions(I)–End Goal(E)というテンプレート(RISENを改変したもの)と、「四点一線」の最適化ルーブリック——標準化されている、実践的である、魅力的である、完結している、という4点に拡張の1次元を加えたもの——を組み合わせるものである。このルーブリックをプロンプトの批評と改善に適用することで、生成された計画は現職の美術教員にとって受け入れ可能な水準を保ち(平均評価は5点中4点以上)、同時に、単純なワンショットのプロンプティングでは対処されないままだった反復的な欠落([[personalized-learning|パーソナライゼーション]]、[[pedagogical-safety|子どもの安全]]上の制約、文化的バイアス)が明らかになった——これは、プロンプトテンプレートと明示的な評価基準の組み合わせが、授業での生成に対する品質管理の足場として機能することを示している。
 - **4つのモデルファミリーで検証された5要素の足場。** Role–Goal–Input–Process–Outputのプロンプトは、400組の対応ペアにおいて出力品質の評価を3.318から4.603へ引き上げ(Δ = +1.285)、すべてのファミリーが改善し、ベースラインが最も弱いものが最大の伸びを示した([[li-who-benefits-llms-prompt-engineering-equity-2026|Liら(2026)]])。
 
-- **独立変数としての役割・制約設計。** [[wang-teacher-student-centered-agents-physics-2026|Wang et al. (2026)]] は、同一のモデルとプラットフォーム上で temperature 0.3 で構築された二つのエージェントを比較しており、両者の唯一の違いはプロンプトが役割・技能・制約をどう指定するかである。すなわち、限定された教科書知識源に基づいて回答する熟練教師エージェントと、[[misconceptions|誤概念]]を診断し理解度を確認するよう記述された共感的な学習者中心エージェントである。役割の違いのみが学習成績、認知負荷、フロー体験、知覚された[[empathy|共感]]を変化させ、役割の指定が文体上の飾りではなく測定可能な効果をもつ教授設計上の意思決定であることを示した（[[pedagogical-agent|教育エージェント]]）。
+- **独立変数としての役割・制約設計。** [[wang-teacher-student-centered-agents-physics-2026|Wang et al. (2026)]] は、同一のモデルとプラットフォーム上で temperature 0.3 で構築された二つのエージェントを比較しており、両者の唯一の違いはプロンプトが役割・技能・制約をどう指定するかである。すなわち、限定された教科書知識源に基づいて回答する熟練教師エージェントと、[[misconceptions|誤概念]]を診断し理解度を確認するよう記述された共感的な学習者中心エージェントである。役割の違いのみが学習成績、[[cognitive-load-theory|認知負荷]]、フロー体験、知覚された[[empathy|共感]]を変化させ、役割の指定が文体上の飾りではなく測定可能な効果をもつ教授設計上の意思決定であることを示した（[[pedagogical-agent|教育エージェント]]）。
 - **評価設計としてのプロンプティング。** [[ecd-prompts-automated-essay-scoring-2026|Xiong et al. (2026)]] は、Evidence-Centered Design の生徒モデル、証拠モデル、課題モデルを採点プロンプトの各構成要素に対応づけ、五つの原理——意図性、追跡可能性、説明責任、反復、公平性——を導出した。ECD に基づいて構築されたプロンプトは、zero-shot、few-shot、chain-of-thought のベースラインよりも物語的エッセイを正確に採点した。
 
 - **LLM と人間のコーディングの一致を左右するのは、プロンプトの文言ではなくモデルの同一性である。**[[keith-llm-prompting-human-coding-theory-concepts-essays-2026|Keith et al. (2026)]] の統制された分解分析では、プロンプトの種類は有意ではなく(F = 1.77、p = 0.136、部分 η² = .03)、モデル要因が部分 η² = .19 を担っていた。定義や詳細な指示を追加すると、正しい定義の判断における誤りは減少した一方で、列挙の検出は損なわれた。また価格は品質と連動せず、Gemini 2.5 Pro は \$178.13 を要しながら、\$56.77 の GPT-4.1 Full を下回った。
@@ -107,12 +108,26 @@ connected_articles: [ali-grip-goal-responsive-prompting-2026, li-who-benefits-ll
 
 - **執筆の技能はプロンプトを駆動し、両者とも[[vibe-coding|ヴァイブコーディング]]の成功を予測する。** 事前登録されたCHI 2026年の研究（N=100）で、[[vibe-coding-writing-cs-achievement-2026|Thorgeirsson, Weidmann & Su]]は、書かれたコミュニケーションの熟達度がGUI指向のヴァイブコーディングの性能を予測することを見出しました（r = .29）。人間が評価したプロンプトの質がその結びつきを*媒介*していました。明確で構造化された散文が、より良い自然言語プログラミングのプロンプトに翻訳されることを示す、反応過程の証拠です。執筆の技能と[[cs-education|CSの成績]]はともに独立した予測変数であり、CSの成績（r = .39）はおよそ2倍の固有分散を持ちました。したがって、プロンプトを改善するだけでは、LLMネイティブな開発においてプログラミングの基礎を十分に代替することはおそらくできません。
 - **プロンプトの方略は性能を予測する。** [[isaza-chatgpt-engineering-prompting-2026|工学部学生128名を対象とした実証研究]]では、AIクエリ効率（明確で構造化されたプロンプト）とAIによる[[problem-solving|問題解決]]の駆動（AIの出力を推論に戦略的に組み込むこと）が、学業上の成功の最も強い予測変数であることが分かりました。GPAを統制した後でもそうでした。プロンプトは、生徒がAIとどれだけ効果的に学ぶかを形づくる、教えうる技能であることを示しています。
-- **プロンプトの質だけでなく、プロンプトの様式が成果を追跡する。** 1,540のチュータリング・セッションから得られた特性は、概念的な問いかけを試験の成績に結びつけ、課題を委ねる行動とは負の相関を持ちました。しかし同じ特性は次の学期には再現せず、それらは安定した技能ではなく行動のパターンなのです（[[principal-trait-analysis-human-ai-skills-2026|McNichols, Du and Lan（2026年）]]）。
+- **プロンプトの質だけでなく、プロンプトの様式が成果を追跡する。** 1,540のチュータリング・セッションから得られた特性は、概念的な問いかけを試験の成績に結びつけ、課題を委ねる行動とは負の相関を持ちました。しかし同じ特性は次の学期には再現せず、それらは安定した技能ではなく行動のパターンなのです（[[principal-trait-analysis-human-ai-skills-2026|McNichols, Du, and Lan (2026)]]）。
 - **使える分類体系と、実際に効果のあるプロンプトのカテゴリー。** [[teacher-ai-literacy-prompt-feedback-quality-2026|Jacobsen et al.（2026年）]]は、技術的な方略を3Kモデル（*Kontext, Kernauftrag, Klarheit* — 文脈、核心の課題、明快さ）に翻訳しています。実践指向の11のカテゴリーがあり、それぞれに良い／並／不適切のルーブリックがあり、それぞれが、教職志望の教師の学習目標に向けて生成されたフィードバックに対する実験的な変異として検証されました。分野特有の専門用語が決定的なカテゴリーでした。専門用語を日常的な言い換えに置き換えると、3つのモデルすべてで[[ai-feedback-quality|フィードバックの質]]が有意に低下しました（β = −0.412）。一方、具体例を加えることと連鎖思考の教示を除くことは、最初の研究ではベースラインからの有意な差を生じませんでした。例は、最も成績の良いモデルとプロンプトの組み合わせで分析をやり直したところ、初めて効果を上げました（β = 0.52）。プロンプトの質とモデルの選択を合わせると、評価されたフィードバックの質の分散の42.8%を説明しました。これは、プロンプトエンジニアリングは測定可能で教えうる能力であり、様式上の好みではないという論文の主張であり、またそのカテゴリーは効果量において互換ではないという主張です。
 - **より良いプロンプトは、出力の質を上げずに反復を減らした。** 授業準備の実験の前に AI 訓練を受けた教師は、より長く詳細なプロンプトを書き、洗練をあまり必要としませんでした。一方、訓練を受けなかった教師はより短いプロンプトを使い、その後の反復をより多く必要としましたが、結果として得られた教材の盲検の専門家評価は同等でした（[[appel-genai-teacher-lesson-preparation-experiment-2026|Appel et al., 2026]]）。ここでのプロンプトの技は、より強い初稿ではなく、より少ない修正の回数を買ったのです。
 
-- **学生が難しさとして挙げるのは、構文ではなく意図の整合である。** 234 人の中国の大学生を調査した[[lei-fan-genai-prompting-strategies-2026|Fan and Liu（2026）]]は、貧しい出力の後の洗練が最も支持された能力（72.2%）であり、出力の制約の設定が最も支持されなかった（66.2%、22.2% が中立）ことを見出しました。方略の選好は、研究課題と創造的なブリーフの間でほとんど動きませんでした。4 つの対応する組のうち、修正後に差があったのは出力形式の指定だけでした（0.26 点、dz = 0.233、BH 調整済み p = .002）。固定の役割–課題–形式のテンプレートは、あらゆる一般的方略の中で最も弱い支持（59.4%）を集めました。自由記述に答えた 12.8% のうち、プロンプトの意図の整合はコメントの 40.0% に現れ、詳細を加えても行き詰まったやりとりが確実に直るわけではありませんでした。そのすべては 1 つの質問紙による[[self-report-measures|自己申告]]です。
-- **その論理は、目標がどれだけ固まっているかで変わる。** Ali、Muneeb、Wong（2026年）による108件の研究のレビューは、30のプロンプトの論理を三つの機能的なファミリー——zero-shot を構成要素、few-shot を任意の足場かけ、chain-of-thought を設計図として——に整理し、柔軟な目標にはパートナー的な反復が、特定された目標には道具的なプロンプトがふさわしいと論じています（[[ali-grip-goal-responsive-prompting-2026|GRIP]]）。その対応を欠いたまま方法だけを教えると、学習者はそれらを選び分けられないままになります。
+- **学生が難しさとして挙げるのは、構文ではなく意図の整合である。** 234 人の中国の[[higher-ed|大学生]]を調査した[[lei-fan-genai-prompting-strategies-2026|Fan and Liu（2026）]]は、貧しい出力の後の洗練が最も支持された能力（72.2%）であり、出力の制約の設定が最も支持されなかった（66.2%、22.2% が中立）ことを見出しました。方略の選好は、研究課題と創造的なブリーフの間でほとんど動きませんでした。4 つの対応する組のうち、修正後に差があったのは出力形式の指定だけでした（0.26 点、dz = 0.233、BH 調整済み p = .002）。固定の役割–課題–形式のテンプレートは、あらゆる一般的方略の中で最も弱い支持（59.4%）を集めました。自由記述に答えた 12.8% のうち、プロンプトの意図の整合はコメントの 40.0% に現れ、詳細を加えても行き詰まったやりとりが確実に直るわけではありませんでした。そのすべては 1 つの質問紙による[[self-report-measures|自己申告]]です。
+- **その論理は、目標がどれだけ固まっているかで変わる。** Ali, Muneeb, and Wong (2026)による108件の研究のレビューは、30のプロンプトの論理を三つの機能的なファミリー——zero-shot を構成要素、few-shot を任意の足場かけ、chain-of-thought を設計図として——に整理し、柔軟な目標にはパートナー的な反復が、特定された目標には道具的なプロンプトがふさわしいと論じています（[[ali-grip-goal-responsive-prompting-2026|GRIP]]）。その対応を欠いたまま方法だけを教えると、[[learners|学習者]]はそれらを選び分けられないままになります。
+
+## 実践への含意
+
+教員は、プロンプティングを暗記すべきテンプレートではなく、目的の明確化、作成、出力の読み取り、洗練、省察の循環として教えることができる。調整の過程が、課題カテゴリを超えて固定の公式を上回ったからである。
+
+教員は、強いプロンプトの形を示したうえで、学生に異なる内容で作らせることができる。模範を示された学生は、それを変えずに再利用したからである。
+
+授業設計者は、評価基準をプロンプトの内側に入れ、それを版管理された成果物として保つことができる。ルーブリック誘導型プロンプティングは、モデルと教師の判断の一致を高めたからである。
+
+授業設計者は、弱い答えを書き直す前に、学習者に診断させることができる。初心者は例示に手を伸ばすことがまれで、ツールのせいにする傾向があるからである。
+
+カリキュラム設計者は、学生に完成した作品と並べてプロンプトと改訂を記録するよう求めることができる。そうすれば、推論を検討でき、プロンプトを再現できる。
+
+教員開発担当者は、プロンプトを一度も書いたことのない学生に構造化されたプロンプティングの指導を提供できる。コンピテンスが利得の大半を担い、その指導を誰が受けるかは分配の決定だからである。
 
 ## よくある誤解
 

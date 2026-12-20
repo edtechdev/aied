@@ -1,7 +1,7 @@
 ---
 title: 교육에서의 스토리텔링
 created: "2026-08-13T18:49:42-04:00"
-updated: "2026-12-10T20:07:26-05:00"
+updated: "2026-12-20T03:18:51-05:00"
 type: concept
 pedagogy: [creativity, motivation, storytelling-in-education, student-engagement]
 technology: [educational-robotics]
@@ -9,7 +9,7 @@ discipline: [language learning]
 level: [k 12]
 confidence: high
 translation_of: concepts/storytelling-in-education
-source_updated: "2026-11-30T07:23:40-05:00"
+source_updated: "2026-12-15T07:57:47-05:00"
 translation_note: "영어 페이지의 자동 번역이며, 아직 원어민의 검수를 받지 않았습니다."
 contributors: [editor]
 ai_assist:
@@ -23,7 +23,7 @@ connected_articles: [motibo-digital-storytelling-robots-motivation-2026, robobud
 
 *영어 페이지의 자동 번역이며, 아직 원어민의 검수를 받지 않았습니다.*
 
-> **교육에서의 스토리텔링** — 학습자의 참여를 끌어내고, 의미를 전달하며, 지식 구성, 창의성, 정서적 연결을 지원하기 위한 [[pedagogy|교수학적]] 도구로서 서사의 활용을 말합니다. 스토리텔링은 학습자가 세상을 이해하는 자연스럽고 동기를 부여하는 방식이며, 상호작용적이고 적응적인 서사 경험을 만들기 위해 AI와 [[educational-robotics|사회적 로봇]]을 포함한 기술과 점점 더 결합되고 있습니다. 디지털 및 로봇 매개 스토리텔링은 전통적인(종이 기반 또는 슬라이드 기반) 스토리텔링이 갖지 못하는 상호작용성, [[personalized-learning|개인화]], 구체화를 더할 수 있습니다.
+> **교육에서의 스토리텔링** — [[learners|학습자]]의 참여를 끌어내고, 의미를 전달하며, 지식 구성, 창의성, 정서적 연결을 지원하기 위한 [[pedagogy|교수학적]] 도구로서 서사의 활용을 말합니다. 스토리텔링은 학습자가 세상을 이해하는 자연스럽고 동기를 부여하는 방식이며, 상호작용적이고 적응적인 서사 경험을 만들기 위해 AI와 [[educational-robotics|사회적 로봇]]을 포함한 기술과 점점 더 결합되고 있습니다. 디지털 및 로봇 매개 스토리텔링은 전통적인(종이 기반 또는 슬라이드 기반) 스토리텔링이 갖지 못하는 상호작용성, [[personalized-learning|개인화]], 구체화를 더할 수 있습니다.
 
 ## 생각해 볼 질문들
 
@@ -39,7 +39,7 @@ connected_articles: [motibo-digital-storytelling-robots-motivation-2026, robobud
 
 ## 스토리텔링이 지식 기반의 연구에 나타나는 방식
 
-- **로봇 매개 스토리텔링:** [[motibo-digital-storytelling-robots-motivation-2026|MotiBo]]는 인간과 같은 상호작용형 디지털 스토리텔링 로봇을 사용하여, 종이와 파워포인트 방식에 비해 행동적·인지적 참여의 유의미한 향상을 발견했습니다. [[robobuddy-llm-social-robots-classroom-2025|RoboBuddy]]는 교사가 [[curriculum-design|커리큘럼]] 콘텐츠로부터 LLM 기반 시나리오 중심의 스토리텔링 활동을 만들 수 있게 합니다.
+- **로봇 매개 스토리텔링:** [[motibo-digital-storytelling-robots-motivation-2026|MotiBo]]는 인간과 같은 상호작용형 디지털 스토리텔링 로봇을 사용하여, 종이와 파워포인트 방식에 비해 행동적·인지적 참여의 유의미한 향상을 발견했습니다. [[robobuddy-llm-social-robots-classroom-2025|RoboBuddy]]는 [[teacher-role|교사]]가 [[curriculum-design|커리큘럼]] 콘텐츠로부터 LLM 기반 시나리오 중심의 스토리텔링 활동을 만들 수 있게 합니다.
 
 - **참여 이득에는 크기가 있고, 동기는 따라오지 않았습니다.** MotiBo는 행동적·인지적 참여에서 종이와 파워포인트보다 27.06%와 30.00% 앞섰고(둘 다 p < .05), 내재적 동기는 20.21% 올랐지만 유의성에 이르지 못했습니다(p = .07). 참여는 움직였고 동기는 역치를 넘지 못했으며, 5일 준실험은 학습 결과를 측정하지 않았습니다([[motibo-digital-storytelling-robots-motivation-2026|Fung & Lui, 2026]]).
 
@@ -53,6 +53,15 @@ connected_articles: [motibo-digital-storytelling-robots-motivation-2026, robobud
 - **이야기는 평가의 틀이지, 단지 산출물의 목적지가 아닙니다.** 터키의 한 유치원에서 22명의 어린이가 모든 이미지 프롬프트를 작성하는 교사와 함께 그림책을 만들었습니다. 생성된 이미지에 대한 그들의 판단은 이야기 적합성에 관한 것이었습니다. 네 후보 중 어느 것을 반이 남길지, "조종사 같은" 추가 사물이 어울리는지, 요청한 꽃이 빠져서 그 이미지가 못생겼는지 — 그리고 "안경을 쓴 나비는 있을 수 없어" 같은 개연성 판단과 나란히 놓였습니다([[konca-preschool-genai-storytelling-ai-literacy-2026|Konca & Yigit-Gencten, 2026]]). 스토리텔링은 반이 산출물을 특징별로 점검할 이유를 주었으며, 그것이 도구에 대한 그들의 추론을 비로소 가시화한 것입니다.
 
 스토리텔링은 [[student-engagement|학생 참여]], [[motivation|동기]], [[creativity|창의성]], [[educational-robotics|교육에서의 로봇]], [[language-learning|언어 학습]], [[social-emotional-learning|사회정서학습]], 그리고 [[educational-robotics|교육에서의 로봇]]와 연결됩니다.
+
+## 실천을 위한 함의
+
+- 교수자는 제안 도구가 세부를 공급하게 하되 순서와 강조의 선택은 학생에게 남길 수 있습니다. 문장 수준의 저자성은 공동 창작에서 살아남았지만 서사 구조는 그렇지 않았기 때문입니다.
+- 교수 설계자는 생성된 이야기의 구조와 일관성을 점검하고 광택이나 길이를 보지 않을 수 있습니다. 생성된 소설이 가장 약한 점수를 나온 곳이 바로 그곳입니다.
+- 교육과정 설계자는 이야기 자체를 시험으로 만들 수 있습니다. 이미지나 플롯 전환이 서사에 맞는지 학습자에게 판단하게 하면, 산출물을 들여다볼 이유가 생깁니다.
+- 교수진 개발자는 쓰기에 어려움을 겪는 학생을 위해 생성 텍스트로 기본값을 두기 전에 구술 서사, 그림 그리기, 받아쓰기 같은 저자성을 보존하는 경로를 교사에게 보여줄 수 있습니다.
+- 관리자는 로봇 이야기꾼을 구매하기 전에 참여도 너머의 학습 측정치를 요구할 수 있습니다. 지금까지 보고된 참여 이득은 그것 없이 얻어졌기 때문입니다.
+- 연구자는 참여도와 함께 서사성과 이해를 보고하고, 유의미하지 않은 동기 결과도 발견의 일부로 다룰 수 있습니다.
 
 ## 흔한 오해
 

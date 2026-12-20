@@ -1,10 +1,10 @@
 ---
 title: "교육자들은 AI 모니터링과 학생 데이터 수집에 대해 무엇을 알아야 할까요?"
 created: "2026-12-17T18:06:00-05:00"
-updated: "2026-12-17T18:06:00-05:00"
+updated: "2026-12-20T03:18:51-05:00"
 type: faq
 connected_faqs: [ai-bias-fairness-education, ai-anxiety-wellbeing, institutional-ai-policy, equity-ethics-pedagogical-safety-research, checking-whether-educational-ai-works, should-we-use-ai-detectors, adopting-ai-options-and-issues]
-connected_concepts: [learning-analytics, privacy, trust, ethics, affective-computing, sensor-and-gaze-analytics, remote-proctoring, governance]
+connected_concepts: [learning-analytics, privacy, trust, ethics, affective-computing, sensor-and-gaze-analytics, remote-proctoring, governance, ocr-handwriting-recognition]
 weight: 70
 foundations: [ai-education, agency]
 pedagogy: [help-seeking, student-engagement]
@@ -14,7 +14,7 @@ ethics: [privacy, trust, ethics, equity-in-ai-education, bias-mitigation, pedago
 institutions: [governance, regulation, educational-policy-ai]
 audience: [instructors, instructional designers, faculty developers, educational technology developers, learning analytics designers, administrators, policymakers, researchers]
 translation_of: faqs/ai-monitoring-student-data
-source_updated: "2026-12-17T09:45:30-05:00"
+source_updated: "2026-12-18T11:04:00-05:00"
 translation_note: "영어 페이지의 자동 번역이며, 아직 원어민의 검수를 받지 않았습니다."
 contributors: [editor]
 ai_assist:
@@ -77,6 +77,7 @@ ai_assist:
 | 교과 활동 | 로그인, 클릭, 페이지 체류 시간, 동영상 일시정지, 출석, 토론 게시글. | 페이지를 열어 둔 것을 몇 시간 공부한 것으로 볼 수 있습니다. 학생들에게 읽기에서 얻은 아이디어를 적용해 보라고 하십시오. |
 | 학생 작업과 연습 | 답안, 오답 시도, 힌트 요청, 초안, 수정본, 코드, 피드백. | 모든 실수를 학생에게 불리하게 세면, 학생들이 다른 곳에서 연습할 유인이 생깁니다. 어떤 시도가 성적에 반영되는지 알려 주고 연습을 성적과 분리하십시오. |
 | 대화와 파일 | 프롬프트, 응답, 채팅 제목, 오디오, 전사본, 업로드한 논문, 사진, 문서. | 학생이 장애, 가족 문제, 또는 다른 사람의 개인정보를 언급할 수 있습니다. 학생이 선택한 대화만 공유하게 하십시오. 나머지를 누가 조회할 수 있는지 확인하십시오. |
+| 필기 작업물과 디지털 화이트보드 | 페이지 사진, [[ocr-handwriting-recognition]]에서 추출한 텍스트, 또는 펜의 획·멈춤·지우기를 재생한 기록. | 학생이 공책 전체를 공유하지 않고 문제 하나만 보낼 수 있습니까? 사진을 삭제하면 전사본과 재생 기록도 삭제되는지 물어보십시오. |
 | 필기와 컴퓨터 활동 | 타이핑 리듬, 멈춤, 붙여넣은 텍스트, 편집, 창 전환, 화면 캡처. | 학생이 오프라인에서 작성하거나, 받아쓰기를 사용하거나, 허용된 참고 자료로 전환할 수 있습니다. 필자 추정을 내리기 전에 작업 과정을 물어보십시오. |
 | 계정, 기기, 위치 정보 | 이메일 주소, IP 주소, 기기 식별자, 쿠키, 로그인 시간, 때로는 위치나 캠퍼스 Wi-Fi 기록. | 연결 문제를 해결하려고 수집한 기록이 결합되어 누군가의 이동을 추적할 수 있습니다. 접근을 제한하고 무관한 용도를 배제하십시오. |
 | 시험 환경 | 웹캠·마이크 녹음, 방 스캔, 배경 소리, 마침 집에 있는 다른 사람들. | 룸메이트는 강좌에 등록한 적이 없습니다. 감독관이 있는 캠퍼스 응시 방법이나 역량을 보여 줄 다른 방법을 고려하십시오. |

@@ -1,7 +1,7 @@
 ---
 title: 学習者集団間で異なる効果
 created: "2026-10-10T22:31:18-04:00"
-updated: "2026-12-12T21:57:18-05:00"
+updated: "2026-12-20T03:18:51-05:00"
 type: concept
 ethics: [equity-in-ai-education, inclusive-learning, digital-divide, accessibility, neurodiversity, multilingual-learning, bias-mitigation, culturally-relevant-pedagogy]
 technology: [personalized-learning]
@@ -13,7 +13,7 @@ page_kind: [evaluation, synthesis]
 confidence: medium
 connected_faqs: [equity-ethics-pedagogical-safety-research, research-gaps-aied, ai-bias-fairness-education, ai-inclusive-equitable-teaching]
 translation_of: concepts/differential-effects-across-learner-groups
-source_updated: "2026-12-12T18:25:00-05:00"
+source_updated: "2026-12-17T20:22:47-05:00"
 translation_note: "英語ページの自動翻訳です。母語話者による確認はまだ行われていません。"
 contributors: [editor]
 ai_assist:
@@ -31,18 +31,20 @@ ai_assist:
     agent: hermes-agent
 connected_concepts: [equity-in-ai-education, inclusive-learning, digital-divide, neurodiversity, accessibility, special-education, multilingual-learning, language-learning, bias-mitigation, culturally-relevant-pedagogy, universal-design-for-learning, assistive-technology, global-south, personalized-learning, learners, learner-identity, interpreting-and-applying-aied-research]
 connected_articles: [ada-female-coded-chatbot-gender-stereotypes-2026, adhd-video-segmentation-computing-education, ai-divide-ses-personality-primary-education-2026, ai-tutoring-micro-rct-gcse-science-2026, all-girls-genai-makerspace-gender-equity-2026, arc-hubs-k12-ai-robotics-rural-2026, assistive-tech-neurodivergent-higher-ed-review-2026, bjet-genai-engagement-minority-ethnic-students-2026, caeai-chatgpt-interdisciplinary-stem-nonstem-2026, demographic-signals-llm-student-assessment-2026, edufair-bench-pedagogical-fairness-llm-tutors-2026, fairness-theatre-early-warning-systems-2026, genai-minoritized-knowledges-disability, gender-bias-transfer-llm-writing, hadra-ai-detector-accuracy-efl-2026, international-students-conversational-ai-adaptation, liu-course-integrated-ai-tutoring-rct-2026, marked-pedagogies-linguistic-bias-writing-feedback, nagy-ai-use-domestic-international-students-2026, neurodivergent-computing-students, petricini-ai-literacy-communication-equity-2026, porcaro-ai-grader-reliability-2026, porcaro-ai-grading-benchmark-2026, robot-assisted-language-learning-meta-analysis-2026, structural-silence-underrepresented-language-ai-2026, student-ai-inquiry-types-cs2-2026, student-attention-estimation-fairness-2026, wang-genai-metacognitive-prompting-preconceptions-2026, zhang-ai-students-disabilities-meta-analysis-2024, li-visual-ai-equity-tension-2026, sultana-ai-attitudes-competence-academic-tracks-2027, lu-genai-acceptance-disciplinary-contexts-2026]
+connected_podcasts: [the-illusion-of-universal-access]
+connected_videos: [ai-in-education-equity]
 ---
 
 *英語ページの自動翻訳です。母語話者による確認はまだ行われていません。*
 
-> **学習者集団間で異なる効果**——[[ai-education|教育における AI]]研究が、AI の*利用*とその*効果*がどのような学習者の間でどう異なるかについて見出したものです。[[inclusive-learning|障害のある学生]]と[[neurodiversity|神経多様性のある学生]]、第二言語および[[multilingual-learning|多言語の学習者]]、女子と男子、少数化された学生、低所得層の出身学生、地方の学生、第一世代の学生、留学生、そして[[adult-learning|成人学習者]]です。持ち帰る価値のあるパターンは、同時に二つの方向に一様でないものです。いくつかの流れには本物の証拠があり（障害、言語）、他はほぼ空っぽです（第一世代、留学生、難民）、そして強い流れでさえ、*集団*が異なることをめったに立証しません——それらが立証するのは、ツールがその集団の標本を助けたか害したかということであり、それは別の主張です。このページは、何が存在するか、それが何を示すか、そして集団の平均が一人の学習者についての予測ではない方法的な理由を写像します。
+> **学習者集団間で異なる効果**——[[ai-education|教育における AI]]研究が、AI の*利用*とその*効果*がどのような[[learners|学習者]]の間でどう異なるかについて見出したものです。[[special-education|障害のある学生]]と[[neurodiversity|神経多様性のある学生]]、第二言語および[[multilingual-learning|多言語の学習者]]、女子と男子、少数化された学生、低所得層の出身学生、地方の学生、第一世代の学生、留学生、そして[[adult-learning|成人学習者]]です。持ち帰る価値のあるパターンは、同時に二つの方向に一様でないものです。いくつかの流れには本物の証拠があり（障害、言語）、他はほぼ空っぽです（第一世代、留学生、難民）、そして強い流れでさえ、*集団*が異なることをめったに立証しません——それらが立証するのは、ツールがその集団の標本を助けたか害したかということであり、それは別の主張です。このページは、何が存在するか、それが何を示すか、そして集団の平均が一人の学習者についての予測ではない方法的な理由を写像します。
 
 ## 検討すべき問い
 
 - あなたのツールはおおむねクラスの学生には機能し、5 人の下位集団が苦労しました。その規模の下位集団差は、この種の研究でそもそも検出可能でしょうか——そしてあなたはその証拠だけでクラス全体のツールを変えたいと思うでしょうか。
 - 障害のある学生に関する研究は、障害のカテゴリによって異なる効果を報告しています。同じ[[meta-analysis-systematic-review|メタ分析]]の中で二つのカテゴリが非常に異なる効果量に位置するなら、「障害」を設計決定における一つの集団として扱うことについて、それは何を教えるでしょうか。
 - いくつかの研究は、その効果が性別によって異ならない AI ツールを見出し、別の研究は[[ai-feedback-quality|AI フィードバック]]と AI 支援の執筆が、ペルソナやプロンプトがそれらを帯びているときに性別のステレオタイプを*再現する*ことを示しています。どうしてその両方が同時に真でありうるでしょうか。
-- ほとんどの公正性研究は本物の学習者ではなく模擬された学生ペルソナをテストします。なぜなら、ほとんどの展開では推論時にモデルが本物の人口統計的属性を利用できないからです。反事実的なペルソナ監査は何を確立でき、何を確立できないでしょうか。
+- ほとんどの[[bias-mitigation|公正性]]研究は本物の学習者ではなく[[simulating-students|模擬された学生]]ペルソナをテストします。なぜなら、ほとんどの展開では推論時にモデルが本物の人口統計的属性を利用できないからです。反事実的なペルソナ監査は何を確立でき、何を確立できないでしょうか。
 - このページの流れを検討して、あなたのツールの検証の背後にある研究に実際に代表されているのはどの学習者集団でしょうか——そして欠けている集団についてあなたはどうするでしょうか。
 - 全員の成果を上げながら隔たりを縮める（最も遅れていた学生を最も助ける）介入は、平均を上げるものとは異なる公正性の物語を持ちます。パイロットを評価するとき、あなたは隔たりを測っているのでしょうか、それとも平均を測っているのでしょうか。
 
@@ -58,11 +60,11 @@ connected_articles: [ada-female-coded-chatbot-gender-stereotypes-2026, adhd-vide
 
 **下位集団分析はたいてい、その問いに答えるには小さすぎます。** [[ai-tutoring-micro-rct-gcse-science-2026|GCSE 理科のマイクロ RCT]]は例外的に明示的です。その処置×状況の交互作用は 0.57 点（95% CI −2.25〜3.39）で、層別推定値は一方の集団で g = 0.28（95% CI −0.04〜0.59）、他方の集団で g = 0.35（95% CI 0.18〜0.52）でした。ゼロと重なる下位集団の区間は、学級全体の規則の基盤ではなく、地域のパイロットにとっての問いです。
 
-**平均は改善しても、分布は分かれることがある。** [[li-visual-ai-equity-tension-2026|Li et al.（2026）]]は、構造化された視覚的 AI チューターが、テキストのチャットボットよりもユーザビリティと知覚された有効性で高く評価されることを見出しました。しかし同じデータは、以前のチャットボット体験に不快感を持つ学習者や、ノート PC ではなくタブレットやスマートフォンで作業する学習者からの評価がより低いことも示していました。
+**平均は改善しても、分布は分かれることがある。** [[li-visual-ai-equity-tension-2026|Li et al.（2026）]]は、構造化された視覚的 AI チューターが、テキストのチャットボットよりも[[usability-research|ユーザビリティ]]と知覚された有効性で高く評価されることを見出しました。しかし同じデータは、以前のチャットボット体験に不快感を持つ学習者や、ノート PC ではなくタブレットやスマートフォンで作業する学習者からの評価がより低いことも示していました。
 
 学習者集団の差の大きさは、どの関与の次元を測ったかによって変わります。412 名の学生から抽出された 3 つの潜在的なパーソナリティ・プロファイルは、認知的、行動的、感情的の[[student-engagement|関与]]において同一の順序を示しましたが、両極の間の距離は行動で最も広く（標準化平均 −1.32 から 0.39、omnibus χ² = 211.70）、認知で最も狭かった（−0.91 から 0.29、χ² = 75.99）。したがって下位集団の対比は、選んだ測定器によって大きくも中程度にも見えるため、関与を異なる仕方で操作化した研究の間で差の大きさは比較できず、次元は分析の細部ではなく主張の一部になります（[[xia-personality-profiles-ai-engagement-2026|Xia et al., 2026]]）。
 
-**人口統計的属性はたいてい模擬されます。** 本物の学習者の人口統計はめったにモデルの入力に付加されないため、監査は代わりにペルソナを供給します。[[demographic-signals-llm-student-assessment-2026|Rooein, Benedetto and Hovy（2026）]]は、三つの教育課題について、モデル既定・明示的ペルソナ・暗黙の履歴の条件のもとで 6 つのインストラクション調整済みモデルを実行しました——192,480 回の推論呼び出し——そして、明示的なペルソナも*暗黙の*会話履歴もモデルの行動を動かすことを見出しました。彼らの区別は保つ価値があります。学習者の差異についての自覚は望ましくありえます（学習者の第一言語に合わせてフィードバックを調整すること）が、同じ感受性は、同一の課題の判定を移すときには害です。
+**人口統計的属性はたいてい模擬されます。** 本物の学習者の人口統計はめったにモデルの入力に付加されないため、監査は代わりにペルソナを供給します。[[demographic-signals-llm-student-assessment-2026|Rooein, Benedetto, and Hovy（2026）]]は、三つの教育課題について、モデル既定・明示的ペルソナ・暗黙の履歴の条件のもとで 6 つのインストラクション調整済みモデルを実行しました——192,480 回の推論呼び出し——そして、明示的なペルソナも*暗黙の*会話履歴もモデルの行動を動かすことを見出しました。彼らの区別は保つ価値があります。学習者の差異についての自覚は望ましくありえます（学習者の第一言語に合わせてフィードバックを調整すること）が、同じ感受性は、同一の課題の判定を移すときには害です。
 
 **実学習者の監査は存在し、交差的な主張を支えうる。** [[stinar-fairness-unmodeled-reading-skills-adaptive-learning-2026|Stinar et al.（2026）]]は、8,549人の学生による2年分のMATHiaログを分析し、模擬ペルソナの監査では供給できない証拠を見いだしました。2021〜2022年の女子学生の内部における創発的読者と非創発的読者の基準率の差0.1007、2022〜2023年のヒスパニック系学生の内部での差0.0926、そして非創発的読者の間では12のうち8つの人種×読解群の統計が有意であったのに対し、創発的読者の間では12のうち1つだけでした。
 
@@ -86,23 +88,23 @@ connected_articles: [ada-female-coded-chatbot-gender-stereotypes-2026, adhd-vide
 
 論文数ではこれが最大の流れであり、ツールの効果とツールの害にきれいに分かれます。
 
-- **ツールの効果は有望で、ノイズが多いです。** [[robot-assisted-language-learning-meta-analysis-2026|Wang, Zhang and Zou（2026）]]は、ロボット支援の[[language-learning|言語学習]]に関する 11 件の研究（17 個の効果量、N = 595）をメタ分析し、全体的な正の効果（g = 0.83, 95% CI [0.46, 1.21]）を高い異質性とともに見出しました（I² = 84.4%）。検討された 6 つの調節変数のうち、ロボットと学習者の相互作用の種類だけが有意でした。この規模の証拠基盤は、調達決定ではなく暫定的な[[benchmark|ベンチマーク]]を支えます。
+- **ツールの効果は有望で、ノイズが多いです。** [[robot-assisted-language-learning-meta-analysis-2026|Wang, Zhang, and Zou（2026）]]は、ロボット支援の[[language-learning|言語学習]]に関する 11 件の研究（17 個の効果量、N = 595）をメタ分析し、全体的な正の効果（g = 0.83, 95% CI [0.46, 1.21]）を高い異質性とともに見出しました（I² = 84.4%）。検討された 6 つの調節変数のうち、ロボットと学習者の相互作用の種類だけが有意でした。この規模の証拠基盤は、調達決定ではなく暫定的な[[benchmark|ベンチマーク]]を支えます。
 - **インフラ自体が、どんなツールが使われるよりも前に一様ではありません。** [[structural-silence-underrepresented-language-ai-2026|Roy and Roy（2026）]]はベンガル語を事例としてコーパスの隔たりを記録しています。英語のおよそ 49.5% に対して、グローバルなウェブコンテンツの 0.5% 未満であり、ベンガル語話者は世界人口のほぼ 4% を占めるにもかかわらず。
 - **教授言語が 294 名の高等教育の学生の成果を変えます。** 同じレビューは、外国語の内容が母語の教授よりも低い成果をもたらし、二言語の[[cs-education|プログラミング]]教授が英語のみの教授を上回ったと報告しています。
-- **検出器は第二言語の書き手を罰します。** [[hadra-ai-detector-accuracy-efl-2026|Hadra, Cambridge and Mesbah（2026）]]は Turnitin と Originality を 192 件のテキストに対してテストしました。ある検出器は専門家が書いた 48 件中 48 件を正しく分類しましたが、EFL 学生のテキスト 48 件中 4 件を誤分類しました（91.6%）。非対称性が要点です——誤りは、すでに書かれたものを精査されている集団に降りかかるのです。
+- **検出器は第二言語の書き手を罰します。** [[hadra-ai-detector-accuracy-efl-2026|Hadra, Cambridge, and Mesbah（2026）]]は Turnitin と Originality を 192 件のテキストに対してテストしました。ある検出器は専門家が書いた 48 件中 48 件を正しく分類しましたが、EFL 学生のテキスト 48 件中 4 件を誤分類しました（91.6%）。非対称性が要点です——誤りは、すでに書かれたものを精査されている集団に降りかかるのです。
 
 ## 性別
 
 ここでの性別研究は、ツールが学習者を異なる形で扱うかどうかと、学習者がステレオタイプを帯びた道具にさらされるかどうかに分かれます。
 
-- **意図的に性別中立の設計は性別差を示しませんでした。** [[ada-female-coded-chatbot-gender-stereotypes-2026|195 名の 9 年生の準実験的研究]]は、Ada Lovelace に基づく女性コードの[[conversational-ai|チャットボット]]である ADA をテストしました。状況的関心は両性で上昇し、感情的な応答、認知的負荷、学業成績に性別差はありませんでした。ロールモデルのペルソナは、ステレオタイプの脅威を引き起こさずに構築できます。
+- **意図的に性別中立の設計は性別差を示しませんでした。** [[ada-female-coded-chatbot-gender-stereotypes-2026|195 名の 9 年生の準実験的研究]]は、Ada Lovelace に基づく女性コードの[[conversational-ai|チャットボット]]である ADA をテストしました。状況的関心は両性で上昇し、感情的な応答、[[cognitive-load-theory|認知的負荷]]、学業成績に性別差はありませんでした。ロールモデルのペルソナは、ステレオタイプの脅威を引き起こさずに構築できます。
 - **しかしプロンプトの内容はバイアスを学生の仕事に移します。** [[gender-bias-transfer-llm-writing|123 名の参加者による対照研究]]は、性別のみが異なる対になったプロフィールについて、AI なし・中立的な AI・性別バイアスのある AI の条件のもとで、学生に進路計画のエッセイを書かせました。バイアスのある条件は、性別で差別化された言語を学生の執筆に移し、女性の[[agency|エージェンシー]]を非対称に抑制しました。研究者らはまず 1,600 本の生成されたエッセイでこの効果を確認しました。
 - **空間と枠づけはツールと同じくらい重要です。** [[all-girls-genai-makerspace-gender-equity-2026|女子のみの生成的 AI メイカースペースの事例研究]]は、女子が単一性別の環境をより安全でくつろげると評価したことを見出し、「少女化」——権力関係に触れない表面的な適応——に警告しています。
 - **モデルの感受性はモデルの属性であり、定数ではありません。** [[edufair-bench-pedagogical-fairness-llm-tutors-2026|EduFair-Bench]]では、7B から 70B までの 5 つの家庭教師が 9 つの人口統計水準にわたって監査されました。Qwen2.5-7B は 12 個の領域×次元セルのうち 7 個で |r| ≥ 0.10 のバイアスしきい値を超え、LLaMA-3.1-8B は 1 回だけ超えました。教授法特有の訓練は一部のバイアスを減らし、他を増やしました。
 - **単一軸の修正は集団をより悪い状態に残しえます。** 「不明な性別」というカテゴリに押し込められた性別多様な学生は、すべての公正性手法の下で最も低い真陽性率を示し、単一軸の手法はどれも彼らの扱いを改善しませんでした——上の集団ラベルの変動が、家庭教師ではなく予測的な早期警戒モデルの中で現れたものです（[[fairness-theatre-early-warning-systems-2026|McConvey ら（2026）]]）。
 
-低リスクの AI リテラシー活動を 1 学期にわたって行うと、自信の変化は集団によって異なりえます。[[petricini-ai-literacy-communication-equity-2026|Petricini と Cruz（2026）]]は、非同期のパブリックスピーキング科目の第 2 週から第 11 週にかけて 10 個の活動を組み込み、履修者 200 名から得られた 133 件の有効回答を分析しました。知覚された有能感は全体として 1–7 の尺度で 5.63 から 5.12 に低下し、その低下は一様ではありませんでした。女性として自己同一化する学生は有能感の 2 項目で事前から事後にかけて有意に低下し、男性として自己同一化する学生は 1 項目で低下した一方で、科目の価値については上昇しました。また男性として自己同一化する学生は、科目内で新しいツールを使うことについて事後テストの自己評価がより高くなりました（p = .02）。同じ介入により、白人として自己同一化する学生はプレッシャーと緊張に関する 3 項目すべてで有意に低下し、そのうち成績についての心配は 2.67 から 1.90 に下がりましたが、他の人種・民族・出自のアイデンティティを持つ学生は、いずれの項目でも有意な変化を示しませんでした。
-- **フィードバックはテキストではなく、書き手を位置づける。** 250,368 組のフィードバック・スパン対のスパン水準監査（[[gender-agentic-writer-llm-feedback-2026|Du and Cukurova, 2026]]）では、女性プロファイルが GPT-4o-mini からより多くの課題水準の判断とより少ないプロセス水準の指導を引き出しており、その変化は回答全体のスコアでは見えず、フィードバックのモジュールを一定に保つと反転しました。
+低リスクの [[ai-literacy|AI リテラシー]]活動を 1 学期にわたって行うと、自信の変化は集団によって異なりえます。[[petricini-ai-literacy-communication-equity-2026|Petricini と Cruz（2026）]]は、非同期の[[speaking-and-presentation|パブリックスピーキング]]科目の第 2 週から第 11 週にかけて 10 個の活動を組み込み、履修者 200 名から得られた 133 件の有効回答を分析しました。知覚された有能感は全体として 1–7 の尺度で 5.63 から 5.12 に低下し、その低下は一様ではありませんでした。女性として自己同一化する学生は有能感の 2 項目で事前から事後にかけて有意に低下し、男性として自己同一化する学生は 1 項目で低下した一方で、科目の価値については上昇しました。また男性として自己同一化する学生は、科目内で新しいツールを使うことについて事後テストの自己評価がより高くなりました（p = .02）。同じ介入により、白人として自己同一化する学生はプレッシャーと緊張に関する 3 項目すべてで有意に低下し、そのうち成績についての心配は 2.67 から 1.90 に下がりましたが、他の人種・民族・出自のアイデンティティを持つ学生は、いずれの項目でも有意な変化を示しませんでした。
+- **フィードバックはテキストではなく、書き手を位置づける。** 250,368 組の[[feedback|フィードバック]]・スパン対のスパン水準監査（[[gender-agentic-writer-llm-feedback-2026|Du and Cukurova, 2026]]）では、女性プロファイルが GPT-4o-mini からより多くの課題水準の判断とより少ないプロセス水準の指導を引き出しており、その変化は回答全体のスコアでは見えず、フィードバックのモジュールを一定に保つと反転しました。
 
 ## 人種、民族、少数化された学生
 
@@ -116,10 +118,10 @@ connected_articles: [ada-female-coded-chatbot-gender-stereotypes-2026, adhd-vide
 ## 社会経済的地位、地理、年齢
 
 - **媒介するのはデジタルリテラシーであり、AI の利用ではありません。** [[ai-divide-ses-personality-primary-education-2026|Wang および同僚ら（2026）]]は、オランダの 6 年生 4,497 名の調査と全国登録データをモデル化し、性格特性と学業成績のつながりが AI の利用強度ではなくデジタルリテラシーを通じて走ることを見出しました。デジタルリテラシーの差は社会経済的地位よりも性格によってより強く動かされ、SES の利点は AI への関与とは独立に作用しました。古典的な SES のみの枠づけは不完全です。
-- **地理が拘束条件になりえます。** [[arc-hubs-k12-ai-robotics-rural-2026|ARC の記述]]は、[[k-12]]のロボット工学と AI 教育について、地方の FIRST LEGO League への参加が 2020 年の遠隔シーズンに落ち込み、都市の参加が徐々に回復する中で決して回復しなかったと報告し、地理的に分布している拘束条件はキットや[[curriculum-design|カリキュラム]]ではなく持続的な地域の技術的メンターシップであると特定しています。
+- **地理が拘束条件になりえます。** [[arc-hubs-k12-ai-robotics-rural-2026|ARC の記述]]は、[[k-12]]の[[educational-robotics|ロボット工学]]と AI 教育について、地方の FIRST LEGO League への参加が 2020 年の遠隔シーズンに落ち込み、都市の参加が徐々に回復する中で決して回復しなかったと報告し、地理的に分布している拘束条件はキットや[[curriculum-design|カリキュラム]]ではなく持続的な地域の技術的メンターシップであると特定しています。
 - **成人学習者は別の設計事例です。** [[adult-learning|成人学習]]と、K-12 の研究ではなく、ナレッジベースのアンドラゴジー研究が扱います。
 - **アクセスは他のすべてをなお規定しています：** [[digital-divide|デジタルディバイド]]と、[[pedagogy|教授法的]]な統合なしには[[access-not-enough-ai-tutoring-2026|AI 家庭教師へのアクセスは十分ではない]]という発見を参照。
-- 教育段階は、この地図がまだ担っていない差別的な軸です。生成AIを用いた執筆研究の大学の標本は概して利得を報告する一方、香港の中学 1 年生 100 名を対象とした 2 か月の試行では、段階に合わせたチャットボットが、その代わりに例題（worked example）とグループワークを用いたプロセス指導の統制群と同等で、最初のエッセイでは劣っていました（15.93 対 16.23、13.87 対 16.61）。著者らはこの対比を[[self-regulated-learning|自己調整学習]]とツール利用における成熟として読み、それによって教育段階は、一人の学生の結果を予測する人口統計的なカテゴリではなく、学習者ごとに検証可能な調整能力についての仮説になります（[[lau-genai-secondary-writing-cognitive-processes-2026|Lau et al., 2026]]）。
+- 教育段階は、この地図がまだ担っていない差別的な軸です。生成AIを用いた執筆研究の[[higher-ed|大学]]の標本は概して利得を報告する一方、香港の中学 1 年生 100 名を対象とした 2 か月の試行では、段階に合わせたチャットボットが、その代わりに[[worked-examples|例題]]（worked example）と[[group-work|グループワーク]]を用いたプロセス指導の統制群と同等で、最初のエッセイでは劣っていました（15.93 対 16.23、13.87 対 16.61）。著者らはこの対比を[[self-regulated-learning|自己調整学習]]とツール利用における成熟として読み、それによって教育段階は、一人の学生の結果を予測する人口統計的なカテゴリではなく、学習者ごとに検証可能な調整能力についての仮説になります（[[lau-genai-secondary-writing-cognitive-processes-2026|Lau et al., 2026]]）。
 
 ## 専門的な背景
 
@@ -127,7 +129,11 @@ connected_articles: [ada-female-coded-chatbot-gender-stereotypes-2026, adhd-vide
 
 - **一つの道具がある分野では関与を高め、別の分野では関与を下げうる。** 混合分野のチームに属する 130 名の[[undergraduate-education|学部生]]を対象とした 2 週間の準実験では、[[generative-ai|ChatGPT]]は STEM の学生にとって身体的な[[student-engagement|関与]]を高め、非 STEM の学生にとっては下げました（Q = 9.87, p < .05）。そして ChatGPT なしで書かれたノートは、専門的なアイデアの多様性と統合においてより高く採点されました（[[caeai-chatgpt-interdisciplinary-stem-nonstem-2026|Zhu et al. (2026)]]）。
 - **能力ではなく、学業トラック。** 1,025 名の[[secondary-education|中等教育]]の学生からなる 3 トラックの標本では、AI 態度から知覚された能力への経路は社会科学で最も強く（β = 0.611、95% CI 0.518〜0.697、R² = 0.374）、技術で最も弱かった（β = 0.463、95% CI 0.358〜0.644、R² = 0.214）。普通科学はその間に位置しました（β = 0.488、95% CI 0.410〜0.564、R² = 0.238）。有意だったのは社会科学と普通科学の差のみであり（0.123、p = 0.041）、著者らはこの順序を能力ではなくカリキュラムへの曝露として読みます（[[sultana-ai-attitudes-competence-academic-tracks-2027|Sultana et al. (2027)]]）。
-- **専攻分野は、採用を予測する理由を変える。** ベトナムの6大学の学生と職員605名をコミュニケーション、工学、経済に分けた調査では、学習教材の設計に生成AIを用いる意図の有意な先行要因が分野によって異なりました。コミュニケーションでは社会的影響、経済では知覚された有用性、工学では知覚されたリスクです。知覚された有用性は分野間で -0.012 から 0.344 まで幅があり、標本をプールすると有意ではありませんでした。知覚されたリスクは -0.037 から 0.214 まで幅があり、3分野すべてで意図と正に相関していました。著者らは分野間の差を探索的なものとして報告しています。いずれも Holm 補正を生き延びなかったからです（[[lu-genai-acceptance-disciplinary-contexts-2026|Lu et al., 2026]]）。
+- **専攻分野は、採用を予測する理由を変える。** ベトナムの6大学の学生と職員605名をコミュニケーション、工学、経済に分けた調査では、学習教材の設計に生成AIを用いる意図の有意な先行要因が分野によって異なりました。コミュニケーションでは社会的影響、経済では[[technology-acceptance-model|知覚された有用性]]、工学では知覚されたリスクです。知覚された有用性は分野間で -0.012 から 0.344 まで幅があり、標本をプールすると有意ではありませんでした。知覚されたリスクは -0.037 から 0.214 まで幅があり、3分野すべてで意図と正に相関していました。著者らは分野間の差を探索的なものとして報告しています。いずれも Holm 補正を生き延びなかったからです（[[lu-genai-acceptance-disciplinary-contexts-2026|Lu et al., 2026]]）。
+
+## 実践への含意
+
+教員は、ツールが包摂的に見えるかを、自分のような学習者がその検証標本に含まれていたかどうかを問うことで確認できます。開発における代表性は例外であり、原則ではないからです。評価設計者は、証拠が許すところでは隔たりを閉じる一般的な変更を選べます。普遍的な修正は、集団を標的にした追加よりも混成の教室に適合するからです。管理者は、下位集団の発見を、学級全体の規則の根拠ではなく地域パイロットのための仮説として扱い、評価するときは平均ではなく隔たりを読むことができます。授業設計者は、個別化されたフィードバックやウェルビーイングのチェックインから人口統計的属性を外すことができます。その機構が同一の課題に関するコメントを動かしたからです。研究者は、ツールなしで成果を測ることができます。支援ありで推定された効果は、それが取り除かれると反転しうるからです。プログラム責任者は、事前知識で群を構成できます。それは最も直接的なプロセスの証拠を持つからですが、単一の短い課題からの仮説として扱うべきです。
 
 ## 証拠が欠けているところ
 

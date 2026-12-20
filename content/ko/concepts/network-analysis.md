@@ -1,13 +1,13 @@
 ---
 title: 네트워크 분석
 created: "2026-08-22T01:40:00-04:00"
-updated: "2026-11-29T16:08:00-05:00"
+updated: "2026-12-20T03:18:51-05:00"
 type: concept
 technology: [knowledge-graph, learning-analytics]
 confidence: high
 methods: [network-analysis, research-methods-aied]
 translation_of: concepts/network-analysis
-source_updated: "2026-11-23T11:40:00-05:00"
+source_updated: "2026-12-15T07:57:47-05:00"
 translation_note: "영어 페이지의 자동 번역이며, 아직 원어민의 검수를 받지 않았습니다."
 contributors: [editor]
 ai_assist:
@@ -25,7 +25,7 @@ connected_articles: [caeai-response-length-ai-ethics-education-2026, penny-trans
 
 *영어 페이지의 자동 번역이며, 아직 원어민의 검수를 받지 않았습니다.*
 
-> **네트워크 분석** — 개체(사람, 개념, 행동, 또는 코드)를 관계나 전이를 나타내는 **간선**으로 연결된 **노드**로 모형화한 뒤, 결과로 생기는 네트워크의 구조와 역학을 분석하여 빈도 계수나 쌍별 비교에는 보이지 않는 패턴을 드러내는 [[research-methods-aied|연구 방법]]의 가족입니다. AI 교육 연구에서 네트워크 분석은 학습자와 AI 도구 사이의 상호작용 패턴을 매핑하고, 지식이나 담론 요소가 어떻게 공동으로 나타나는지를 모형화하며, 행동의 시간적 서열을 추적하는 데 사용됩니다. 이것은 서로 구별되는 변형들을 포함합니다 — **Epistemic Network Analysis**(ENA, 코드/구성개념의 공동 발생을 모형화), **Social Network Analysis**(SNA, 사람들 사이의 관계를 모형화), 그리고 **Transition Network Analysis**(TNA, 상태의 시간적 서열을 모형화) — 이들은 각각 "학습을 연결로 보기"를 다른 방식으로 운영화합니다. ([[tracing-genai-literacy-interaction-patterns|Chen and Jia, 2026]]) ([[penny-transition-network-analysis-efl-writing-2026|Woollaston, 2026]]) ([[misiejuk-cognitive-offloading-prompting-2026|Misiejuk, 2026]])
+> **네트워크 분석** — 개체(사람, 개념, 행동, 또는 코드)를 관계나 전이를 나타내는 **간선**으로 연결된 **노드**로 모형화한 뒤, 결과로 생기는 네트워크의 구조와 역학을 분석하여 빈도 계수나 쌍별 비교에는 보이지 않는 패턴을 드러내는 [[research-methods-aied|연구 방법]]의 가족입니다. AI 교육 연구에서 네트워크 분석은 [[learners|학습자]]와 AI 도구 사이의 상호작용 패턴을 매핑하고, 지식이나 담론 요소가 어떻게 공동으로 나타나는지를 모형화하며, 행동의 시간적 서열을 추적하는 데 사용됩니다. 이것은 서로 구별되는 변형들을 포함합니다 — **Epistemic Network Analysis**(ENA, 코드/구성개념의 공동 발생을 모형화), **Social Network Analysis**(SNA, 사람들 사이의 관계를 모형화), 그리고 **Transition Network Analysis**(TNA, 상태의 시간적 서열을 모형화) — 이들은 각각 "학습을 연결로 보기"를 다른 방식으로 운영화합니다. ([[tracing-genai-literacy-interaction-patterns|Chen and Jia, 2026]]) ([[penny-transition-network-analysis-efl-writing-2026|Woollaston, 2026]]) ([[misiejuk-cognitive-offloading-prompting-2026|Misiejuk, 2026]])
 
 ## 생각해 볼 질문들
 
@@ -37,7 +37,7 @@ connected_articles: [caeai-response-length-ai-ethics-education-2026, penny-trans
 
 ## 들어가며
 
-네트워크 분석 방법들은 하나의 핵심 전제를 공유합니다. 연결의 구조 — 그것의 존재나 빈도만이 아닌 — 가 의미를 담고 있다는 것입니다. "X가 얼마나 많이 발생했는가"라고 묻는 대신, 그것들은 "요소들이 어떻게 연결되며, 그 연결성이 [[metacognition|인지]], [[collaborative-learning|협력]], 또는 학습 과정에 관해 무엇을 드러내는가?"라고 묻습니다. 이것은 AI 교육에서 특히 가치 있습니다. 연구자들이 점점 더 제품(최종 점수, 오류율)만이 아닌 학습자–[[student-ai-interaction|AI 상호작용]]의 *과정*(학습자가 [[feedback|피드백]], 대화, 수정을 어떻게 항해하는지)을 이해하고자 하기 때문입니다.
+네트워크 분석 방법들은 하나의 핵심 전제를 공유합니다. 연결의 구조 — 그것의 존재나 빈도만이 아닌 — 가 의미를 담고 있다는 것입니다. "X가 얼마나 많이 발생했는가"라고 묻는 대신, 그것들은 요소들이 어떻게 연결되며 그 연결성이 [[metacognition|인지]], [[collaborative-learning|협력]], 또는 학습 과정에 관해 무엇을 드러내는지 묻습니다. 이것은 AI 교육에서 특히 가치 있습니다. 연구자들이 점점 더 제품(최종 점수, 오류율)만이 아닌 학습자–[[student-ai-interaction|AI 상호작용]]의 *과정*(학습자가 [[feedback|피드백]], 대화, 수정을 어떻게 항해하는지)을 이해하고자 하기 때문입니다.
 
 ## 연구에서 사용되는 변형들
 
@@ -71,7 +71,7 @@ connected_articles: [caeai-response-length-ai-ethics-education-2026, penny-trans
 - **집합적 지표가 숨기는 것을 드러내는 네트워크들.** [[genai-social-annotation-epistemic-network-analysis-2026|Pan et al. (2026)]]은 GenAI 주석을 다는 집단이 통제 집단을 능가하고 더 많이 참여했음을 발견한 뒤, 실험 집단을 중위수 수행으로 나누어 그 향상이 공유되지 않았음을 보여주었습니다. 고성취 집단은 자신들의 주석에 걸친 피드백 요청의 60.7 퍼센트를 개시한 반면, 저성취 집단은 34.0 퍼센트였고 이들은 자기 지시적 순환 안에 머물렀습니다(집단 분리는 ENA X축에서 유의, U = 25.00, p = 0.01). 설계의 교훈은 하나의 집단 수준 효과가 두 가지 다른 상호작용 구조를 요약할 수 있다는 것이며 — 그리고 두 집단이 온전한 학급들이었으므로, 그 비교는 인과적으로 귀속하지 않고 패턴을 확인합니다.
 - **공동 단어 및 공동 저자 군집은 지적 친화성만큼 출판 관행을 기록합니다.** [[bulut-technology-supported-formative-assessment-2026|Bulut(2026)]]는 서지 중심성과 군집화가 어떤 학술지, 언어, 지역이 색인되는지를 반영하므로 분야의 지도가 그 분야의 중립적 측정은 아니라고 경고합니다.
 
-## AI 교육 연구를 위한 함의
+## 실천을 위한 함의
 
 1. **제품 전용 지표보다 과정 방법을 선호하십시오.** AI 도구가 학습을 지원하는지를 평가하기 위해, 최종 점수에만 의존하기보다 서열/네트워크 방법으로 학습자들이 실제로 어떻게 참여하는지(수용, 대화, 수정)를 모형화하십시오.
 2. **ENA를 사용하여 인지적 구조화를 비교하십시오.** 서로 다른 학습자들이나 방식(인간 대 AI)이 자신의 추론을 어떻게 구조화하는지를 물을 때, ENA는 공동 발생 네트워크의 직접적이고 시각적인 비교를 제공합니다 — 이것은 학습자들이 생각들을 어떻게 연결하는지에 관한 [[student-modeling|학생 모형화]]에 잘 맞는 기법입니다.
@@ -81,7 +81,7 @@ connected_articles: [caeai-response-length-ai-ethics-education-2026, penny-trans
 
 ## 시뮬레이션된 협력적 대화의 ENA 검증
 
-- **시뮬레이션된 대화를 위한 검증으로서의 ENA.** Fang (2026)은 미세 조정된 LLM 에이전트가 실제 협력적 [[problem-solving|문제 해결]] 대화의 구조를 재현하는지를 평가하기 위해 Epistemic Network Analysis를 적용합니다. 시뮬레이션된 인접 벡터를 경험적 네트워크와 비교하여, ENA 거리 0.17을 보고합니다 — 귀무 분포의 95번째 백분위수 임계값 안에 있으며, 치환 p값은 0.65입니다 — 이는 담론의 생성적 [[simulation|시뮬레이션]]의 충실도에 관한 [[quantitative-research|양적]] 점검으로서의 ENA의 힘을 입증하며, 교육 연구에서의 ENA/SNA/TNA의 다른 응용들과 나란히 놓입니다.
+- **시뮬레이션된 대화를 위한 검증으로서의 ENA.** Fang (2026)은 미세 조정된 LLM [[agentic-ai|에이전트]]가 실제 협력적 [[problem-solving|문제 해결]] 대화의 구조를 재현하는지를 평가하기 위해 Epistemic Network Analysis를 적용합니다. 시뮬레이션된 인접 벡터를 경험적 네트워크와 비교하여, ENA 거리 0.17을 보고합니다 — 귀무 분포의 95번째 백분위수 임계값 안에 있으며, 치환 p값은 0.65입니다 — 이는 담론의 생성적 [[simulation|시뮬레이션]]의 충실도에 관한 [[quantitative-research|양적]] 점검으로서의 ENA의 힘을 입증하며, 교육 연구에서의 ENA/SNA/TNA의 다른 응용들과 나란히 놓입니다.
 
 ## 흔한 오해
 

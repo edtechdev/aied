@@ -1,7 +1,7 @@
 ---
 title: 사회정서학습
 created: "2026-08-13T18:30:57-04:00"
-updated: "2026-12-15T20:30:00-05:00"
+updated: "2026-12-20T03:18:51-05:00"
 type: concept
 foundations: [ai-literacy, teacher-ai-competency]
 pedagogy: [self-regulated-learning, well-being]
@@ -12,7 +12,7 @@ audience: [learners]
 level: [higher ed]
 confidence: high
 translation_of: concepts/social-emotional-learning
-source_updated: "2026-12-04T10:35:49-05:00"
+source_updated: "2026-12-15T20:30:00-05:00"
 translation_note: "영어 페이지의 자동 번역이며, 아직 원어민의 검수를 받지 않았습니다."
 contributors: [editor]
 ai_assist:
@@ -25,7 +25,7 @@ connected_articles: [liu-genai-sel-mapping-review-2026, sec-ai-literacy-narrativ
 ---
 *영어 페이지의 자동 번역이며, 아직 원어민의 검수를 받지 않았습니다.*
 
-> **사회정서학습(SEL)** — 개인이 자신과 타인과의 긍정적 상호작용을 촉진하기 위해 생각, 감정, 행동을 동기화할 수 있게 하는 역량들을 발달시키는 과정입니다. 즉 자기 인식, 자기 관리, 사회적 인식, 관계 기술, 책임 있는 의사 결정입니다(CASEL 틀). AI 교육에서 SEL은 [[generative-ai|generative AI]]가 학습에 빠르게 통합되면서 학생들의 [[well-being|웰빙]], 사교성, 공감, 신뢰에 관한 질문들을 제기하기 때문에, 그리고 기술적 AI 리터러시만으로는 AI가 매개되는 학습 환경을 항해하기에 불충분하기 때문에 점점 더 중대한 것으로 인식되고 있습니다.
+> **사회정서학습(SEL)** — 개인이 자신과 타인과의 긍정적 상호작용을 촉진하기 위해 생각, 감정, 행동을 동기화할 수 있게 하는 역량들을 발달시키는 과정입니다. 즉 자기 인식, 자기 관리, 사회적 인식, 관계 기술, 책임 있는 의사 결정입니다(CASEL 틀). AI 교육에서 SEL은 [[generative-ai|generative AI]]가 학습에 빠르게 통합되면서 학생들의 [[well-being|웰빙]], 사교성, 공감, [[trust|신뢰]]에 관한 질문들을 제기하기 때문에, 그리고 기술적 AI 리터러시만으로는 AI가 매개되는 학습 환경을 항해하기에 불충분하기 때문에 점점 더 중대한 것으로 인식되고 있습니다.
 
 ## 생각해 볼 질문들
 
@@ -37,14 +37,14 @@ connected_articles: [liu-genai-sel-mapping-review-2026, sec-ai-literacy-narrativ
 
 ## 들어가며
 
-사회정서학습은 정서 지능(EI)과 밀접하게 관련되지만 구분됩니다. SEL/SEC(사회정서 역량)는 긍정적 상호작용을 위해 생각, 감정, 행동을 동기화하는 능력을 포괄하는 반면, EI는 정서적 정보를 처리하는 개인의 역량입니다(능력 모형 — 추론과 [[problem-solving|문제 해결]] — 또는 특성 모형 — 정서적 경향과 행동 — 을 통해 개념화됩니다). AI 시대에 SEL은 AI가 학생들의 관계적·정서적 발달에 영향을 미치는 방식으로 학습을 재형성할 수 있고, 교육자가 학습자를 효과적으로 지원하기 위해 기술과 정서 지능이 모두 필요하기 때문에 중요합니다.
+사회정서학습은 정서 지능(EI)과 밀접하게 관련되지만 구분됩니다. SEL/SEC(사회정서 역량)는 긍정적 상호작용을 위해 생각, 감정, 행동을 동기화하는 능력을 포괄하는 반면, EI는 정서적 정보를 처리하는 개인의 역량입니다(능력 모형 — 추론과 [[problem-solving|문제 해결]] — 또는 특성 모형 — 정서적 경향과 행동 — 을 통해 개념화됩니다). AI 시대에 SEL은 AI가 학생들의 관계적·정서적 발달에 영향을 미치는 방식으로 학습을 재형성할 수 있고, 교육자가 [[learners|학습자]]를 효과적으로 지원하기 위해 기술과 정서 지능이 모두 필요하기 때문에 중요합니다.
 
 ### SEL이 연구에 나타나는 방식
 
-- **공감은 SEL의 정서적 측면이자, 평가하기 가장 어려운 대상입니다.** [[empathy|공감]] 문서는 그것을 가르치고 측정하는 일에 관한 증거를 다룹니다. 역할극, VR, LLM 대화는 모두 자기 보고 점수를 높이고, 관찰자 평정은 일관성을 유지하며, 컴퓨터 비전 대리 지표는 미소 앞에서 반대로 뒤집힙니다. 공감 향상을 프로그램이 작동했다는 증거로 취급하기 전에 그 증거를 읽으십시오.
+- **공감은 SEL의 정서적 측면이자, 평가하기 가장 어려운 대상입니다.** [[empathy|공감]] 문서는 그것을 가르치고 측정하는 일에 관한 증거를 다룹니다. 역할극, VR, [[llm|LLM]] 대화는 모두 [[self-report-measures|자기 보고]] 점수를 높이고, 관찰자 평정은 일관성을 유지하며, 컴퓨터 비전 대리 지표는 미소 앞에서 반대로 뒤집힙니다. 공감 향상을 프로그램이 작동했다는 증거로 취급하기 전에 그 증거를 읽으십시오.
 - **AI 리터러시에 SEC 통합하기:** [[sec-ai-literacy-narrative-review-2026|The narrative review by Palmquist et al.]]는 AI 리터러시와 사회정서 역량을 결합한 통합 틀을 제안하며, 기술적 숙련도만으로는 불충분하다고 논증합니다. 교육자와 학생 모두 AI가 매개되는 학습 환경을 항해하기 위해 기술적 지능과 정서적 지능이 모두 필요하며, 이는 [[personalized-learning|personalized learning]], 협력, 윤리적 [[student-engagement|engagement]]를 촉진합니다.
 - **교사와 관계적 실천:** [[the-scaffolded-ai-literacy-sail-framework-results-of-a-delphi-study-for-equitabl|AI literacy frameworks]]과 [[mind-the-trust-gap-teacher-student-views-control-agency-k12-classroom-ai|teacher-student trust]]에 관한 연구는 SEL이 학습의 관계적 차원들(교사–학생 관계와 학생–학생 관계)을 뒷받침하며, AI가 그것을 보완해야지 대체해서는 안 된다고 강조합니다.
-- **교수법적 에이전트가 SEL에서 나를 수 있는 것과 나를 수 없는 것.** 맹점 평가된 관찰 108건에 걸쳐, 생성 AI [[pedagogical-agent|교수법적 에이전트]]는 존중하는 어조와 일상적인 절차적 비계를 유지하는 데 교육자보다 더 일관적이었으나, 성찰을 안내하고 사회정서적 지식을 촉진하는 데서는 교육자에게 뒤졌습니다. 이는 대체가 아닌 노동 분업을 뒷받침합니다([[human-ai-complementarity-social-emotional-learning-2026|Raave et al., 2026]]).
+- **교수법적 에이전트가 SEL에서 나를 수 있는 것과 나를 수 없는 것.** 맹점 평가된 관찰 108건에 걸쳐, 생성 AI [[pedagogical-agent|교수법적 에이전트]]는 존중하는 어조와 일상적인 절차적 비계를 유지하는 데 교육자보다 더 일관적이었으나, [[reflection|성찰]]을 안내하고 사회정서적 지식을 촉진하는 데서는 교육자에게 뒤졌습니다. 이는 대체가 아닌 노동 분업을 뒷받침합니다([[human-ai-complementarity-social-emotional-learning-2026|Raave et al., 2026]]).
 - **웰빙과 AI의 정서적 영향:** 연구는 생성 AI의 사용 증가가 학생들의 사회정서 기술, 웰빙, 사교성, 신뢰와 공감의 감각에 어떤 영향을 미치는지를 살핍니다. 이는 인문주의적·사회적·정서적 가치에 뿌리둔 AI 리터러시에 대한 OECD의 요청을 촉발한 우려들입니다.
 - **AI의 정서적 차원:** SEL은 AI 체계가 정서적·관계적 학습을 지원하거나 손상시킬 수 있는 방식을 살피는 [[affective-computing|정서 컴퓨팅]] 및 [[well-being|웰빙]] 연구에 연결됩니다.
 - **AI × SEL에서의 정책 결손:** [[meta-analysis-systematic-review|systematic review]] 65편([[policy-deficit-ai-sel-2026|Tran, Liu & Nguyen 2026]])은 상당한 "정책 결손"을 발견합니다. 연구의 거의 4분의 3이 정책적 함의를 제시하지 않으며, 제시하는 소수의 경우에도 종종 행위자 특수적 안내가 결여되어 있습니다. 이 검토는 정책 참여를 출판 매체와 연결하고, 기술적 가능성이 부각되는 반면 책임 있는 이행을 위한 제도적 조건은 미명시된 채 남는 "기술 해결주의"의 덫을 경고합니다. 이는 "함의를 사후 덧붙임"에서 "함의를 방법론"으로 옮기기 위한 "WH 질문" 틀(Who, What, Why, When/Where, How)을 제안하여, [[ai-education|AI-for-SEL]] 혁신을 [[educational-policy-ai|educational policy]]과 [[governance|AI 거버넌스]]에 연결합니다.
@@ -67,7 +67,7 @@ connected_articles: [liu-genai-sel-mapping-review-2026, sec-ai-literacy-narrativ
 ### AI 사용에 대한 수치심, 죄책감, 정서적 반응들
 감정은 학생들이 AI 사용을 *어떻게* 가시화하는지를 규제합니다. [[shame-guilt-ai-regulation-computing-education|"Stuck in a Spiral"]](컴퓨팅 학생 19명)은 수치심과 죄책감이 AI 사용의 사회적 규제자로 작용하여, 숨기기 행동과 선택적 공개를 추동하고 행위성이 축소되는 순환을 만들어냄을 발견했습니다. [[ai-anxiety-strategic-regulation-writing-2026|AI anxiety]]은 AI를 학습 자원으로 전략적으로 규제하는 것으로 전환될 수 있습니다. 이것들은 SEL의 사회적 인식과 자기 관리를 [[academic-integrity|학문적 진실성]]과 책임 있는 AI 사용에 연결합니다.
 
-### 신뢰와 [[belonging|소속감]]
+### 신뢰와 소속감
 SEL은 관계적 학습과 사회적 응집을 뒷받침합니다. [[finkelstein-principled-ai-education-2025|Principled AI education]]과 [[ai-chatbot-collective-efficacy-collaborative-learning|AI chatbots for collaborative learning]]은 **소속감**과 집단 효능감 — 팀이 과제를 수행할 수 있다는 공유된 믿음 — 에 연결됩니다. 브루킹스 사전 검토(premortem)는 AI에 대한 과잉 의존이 사회정서적 웰빙, 교사–동료 관계, 학생 [[privacy|프라이버시]]/안전을 위협한다고 강조합니다. 이는 소속감과 연결감의 차원들입니다. [[mind-the-trust-gap-teacher-student-views-control-agency-k12-classroom-ai|Teacher-student trust]]는 AI가 지원적으로 지각되는지의 중심에 있습니다.
 
 여기 소속감에는 더 날카로운 모서리가 있습니다. AI에게 구하는 공감은 벌을 받을 수 있습니다. [[shastry-gray-empathy-offloading-2026|Shastry and Gray (2026)]]는 참가자들에게 고통받는 학생이 [[conversational-ai|챗봇]], 친구, 치료자, 혹은 아무에게도 가지 않은 이야기를 읽게 했습니다. 챗봇 조건에서 참가자들은 사적으로는 공감을 위임하겠다는 의지가 가장 낮다고 보고했지만, 그 학생에 대해 가장 많은 무관심 단어를 사용하고 그를 더 낯설고 더 절박한 사람으로 평가했습니다. AI를 찾는 경로에 대한 또래의 판단은 위에서 기록된 은폐를 더합니다. 그래서 공개 규범은 무결성 정책만이 아니라 SEL 설계에도 속합니다.
@@ -77,7 +77,7 @@ SEL은 관계적 학습과 사회적 응집을 뒷받침합니다. [[finkelstein
 ### 끈기, 심성, 생산적 투쟁
 SEL은 학습의 노력적 차원과 겹칩니다. [[framing-5-percent-problem-teachers-persistence|Framing the 5% problem]]는 동기/몰입, 인지적 장벽, 도전 아래의 회복탄력성, 연결에 의해 형성되는 교육 기술에서 반복되는 과제로서 [[student-support-and-success|학생의 낮은 끈기]]를 확인합니다. [[substitution-to-scaffolding-ai-harm-cycle-2026|Favero et al.]]은 노력을 대체하는 AI가 교육이 구축하는 바로 그 역량들을 침식한다고 경고하며, [[metacognition|메타인지]]와 [[cognitive-offloading|over-reliance]]에 맞선 생산적 투쟁의 가치와 일치합니다.
 
-## 교사와 교수 설계를 위한 함의
+## 실천을 위한 함의
 
 - **SEL을 덧붙임이 아니라 일급 설계 목표로 취급하십시오.** 사회정서 역량을 [[ai-literacy|AI 리터러시]] 교육과정에 통합하십시오([[sec-ai-literacy-narrative-review-2026|Palmquist et al.]]에 따름). 그래야 학생들이 AI를 *어떻게* 쓰는지뿐 아니라 *언제, 왜* 쓰는지를 자신의 감정, 노력, 관계에 주의를 기울이며 배웁니다.
 - **자기효능감과 행위성을 위해 설계하십시오.** 기술 기반 AI 리터러시가 의존을 *증가*시킬 수 있는 반면 [[self-efficacy|자기효능감]]과 노력 규제는 그것으로부터 보호하기 때문에, 수업은 기술과 함께 학생들의 자신감과 자기 관리를 의도적으로 구축해야 합니다. 예를 들어 비계화된 연습, 낮은 위험의 성공, AI 산출물을 검증하고 자신의 것으로 만들 것을 요구하는 프롬프트입니다.
@@ -97,7 +97,7 @@ SEL은 학습의 노력적 차원과 겹칩니다. [[framing-5-percent-problem-t
 
 ### 관련 개념들과의 연결
 
-SEL은 [[ai-literacy|AI 리터러시]](AI 리터러시를 관계적이고 윤리적으로 만드는 보완물로서), [[affective-computing|정서 컴퓨팅]]과 [[well-being|웰빙]](AI의 정서적 차원들), [[self-regulated-learning|자기조절 학습]](자기 관리와 노력 규제), [[self-efficacy|자기효능감]]과 [[motivation|동기]]([[student-ai-interaction|AI interaction]]을 조절하는 학습자의 믿음들), [[agency|학습자 주체성]](의존에 맞선 학습자 통제의 보호), [[ethics|윤리]](책임 있는 의사 결정), [[teacher-ai-competency|교수자의 AI 역량]](SEL을 지원하는 교육자의 역량), [[student-experience|학생 경험]](웰빙과 소속감), [[learning-gains|학습 성과]](SEL이 성취를 뒷받침한다는 증거)에 연결됩니다. SEL이 주입된 AI 리터러시가 길러지는 환경으로서 [[higher-ed|고등 교육]]과 [[k-12]]와도 관련됩니다.
+SEL은 [[ai-literacy|AI 리터러시]](AI 리터러시를 관계적이고 윤리적으로 만드는 보완물로서), [[affective-computing|정서 컴퓨팅]]과 [[well-being|웰빙]](AI의 정서적 차원들), [[self-regulated-learning|자기조절 학습]](자기 관리와 노력 규제)에 연결됩니다. 또한 [[self-efficacy|자기효능감]]과 [[motivation|동기]]([[student-ai-interaction|AI 상호작용]]을 조절하는 학습자의 믿음들), [[agency|학습자 주체성]](의존에 맞선 학습자 통제의 보호), [[ethics|윤리]](책임 있는 의사 결정), [[teacher-ai-competency|교수자의 AI 역량]](SEL을 지원하는 교육자의 역량), [[student-experience|학생 경험]](웰빙과 소속감), [[learning-gains|학습 성과]](SEL이 성취를 뒷받침한다는 증거)에 연결됩니다. SEL이 주입된 AI 리터러시가 길러지는 환경으로서 [[higher-ed|고등 교육]]과 [[k-12]]와도 관련됩니다.
 
 ## 흔한 오해
 

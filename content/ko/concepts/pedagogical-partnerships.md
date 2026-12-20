@@ -1,7 +1,7 @@
 ---
 title: 교육학적 동반자 관계
 created: "2026-08-31T09:45:00-04:00"
-updated: "2026-12-10T20:57:11-05:00"
+updated: "2026-12-20T03:18:51-05:00"
 type: concept
 foundations: [agency, curriculum-design, learning-design, teacher-role]
 pedagogy: [collaborative-learning, pedagogical-partnerships, pedagogy, student-engagement]
@@ -10,7 +10,7 @@ audience: [instructors, learners, instructional designers, administrators]
 level: [higher ed, k 12]
 confidence: high
 translation_of: concepts/pedagogical-partnerships
-source_updated: "2026-12-04T10:35:49-05:00"
+source_updated: "2026-12-15T07:57:47-05:00"
 translation_note: "영어 페이지의 자동 번역이며, 아직 원어민의 검수를 받지 않았습니다."
 contributors: [editor]
 ai_assist:
@@ -33,7 +33,7 @@ connected_articles: [guided-inquiry-genai-course-policy-2026, lo-co-creating-cus
 ## 생각해 볼 질문들
 
 - 강좌, 과제, 정책을 설계할 때 누가 전형적으로 결정을 내리나요 — 그리고 누구의 관점이 배제되나요? 그 결정의 가장 큰 영향을 받는 사람들이 진정한 협력자이지 수령자가 아니라면 무엇이 달라질까요?
-- 흔한 가정은 학생들이 교수 설계에 기여할 전문성을 결여하고 있다는 것입니다. 그러나 동반자 관계 [[research-methods-aied|연구]]는 학생들이 자신의 학습자로서의 경험에 관해서는 전문가라고 주장합니다. 학생의 정당한 경험적 전문성과 교수진의 학문적 전문성 사이의 선은 어디일까요?
+- 흔한 가정은 학생들이 교수 설계에 기여할 전문성을 결여하고 있다는 것입니다. 그러나 동반자 관계 [[research-methods-aied|연구]]는 학생들이 자신의 [[learners|학습자]]로서의 경험에 관해서는 전문가라고 주장합니다. 학생의 정당한 경험적 전문성과 교수진의 학문적 전문성 사이의 선은 어디일까요?
 - "동반자 관계"라는 말은 실제 권력 차이를 덮을 수 있습니다 — 강좌를 "공동 설계"하도록 요청받은 학생도 여전히 성적과 추천서를 교수에게 의존합니다. 어떤 조건이 동반자 관계를 진정한 것으로, 연극적(performative)이지 않게 만드나요?
 - 생성형 AI의 시대에 학생들은 흔히 부정행위자나 피해자로 규정됩니다. AI 사용과 정책의 설계자로서 그들을 재규정하는 것이 만들어지는 도구와 교육자들이 학생들과 나누는 대화를 어떻게 바꿀 수 있을까요?
 - 동반자 관계는 학급 전체, 소집단, 개인으로 확장될 수 있습니다. 어떤 형태가 가장 공평하며, 더 넓은 참여를 제한하는 실천적·자원적 제약은 무엇인가요?
@@ -81,7 +81,7 @@ connected_articles: [guided-inquiry-genai-course-policy-2026, lo-co-creating-cus
 교육학적 동반자 관계는 여러 인접 개념들과 관련되면서도 구별됩니다.
 
 - **[[agency|학습자 주도성]]과 [[self-directed-learning|자기주도 학습]]:** 동반자 관계는 학생들에게 무엇을, 어떻게 배울지에 대한 발언권을 주어 학습자 주도성을 뒷받침하며, 자기 주도 학습과 겹칩니다. 그러나 동반자 관계는 근본적으로 *관계적*입니다 — 주도성과 방향은 고립 속이 아니라 교수-학생 관계를 통해 드러납니다. 일부 틀은 이를 학생과 교수 양자 어느 한쪽 안에 있지 않고 그들 사이의 관계에 존재하는 "공유 주도성"으로 개념화합니다.
-- Anastasia (2026)는 그러한 동반자 관계가 요구하는 여덟 가지 조건 — 교수 존재감, 신뢰, 심리적 안전, 대화, 발언권과 선택, 의미 있는 피드백, 성찰, 공유 책임 — 을 명명하며, 선택만으로는 자율성이 생기지 않는다고 주장합니다. 학생들은 선택지를 건네받으면서도 그것을 행사할 정보, 자신감, 심리적 안전을 결여할 수 있습니다([[anastasia-shared-agency-partnership-framework-2026|Anastasia (2026)]]).
+- Anastasia (2026)는 그러한 동반자 관계가 요구하는 여덟 가지 조건 — 교수 존재감, 신뢰, 심리적 안전, 대화, 발언권과 선택, 의미 있는 [[feedback|피드백]], [[reflection|성찰]], 공유 책임 — 을 명명하며, 선택만으로는 자율성이 생기지 않는다고 주장합니다. 학생들은 선택지를 건네받으면서도 그것을 행사할 정보, 자신감, 심리적 안전을 결여할 수 있습니다([[anastasia-shared-agency-partnership-framework-2026|Anastasia (2026)]]).
 - **[[collaborative-learning|협력 학습]]:** 둘 다 함께 일하는 것을 포함하지만, 협력 학습은 전형적으로 설계된 활동 안에서 학생들이 *서로 함께* 배우는 것을 가리키는 반면, 교육학적 동반자 관계는 학생과 교직원이 교육 자체의 *설계*에 협력하는 것을 중심에 둡니다.
 - **[[student-engagement|학생 참여]]:** 동반자 관계는 깊은 형태의 참여이지만, 참여는 학습에 대한 학생의 관여를 묘사하는 반면, 동반자 관계는 학생들이 그 학습을 형성하는 책임을 공유하는 변화된 권력 관계를 묘사합니다.
 - **[[teacher-role|교수]]:** 동반자 관계는 교사의 역할을 지식의 유일한 권위자이자 관리자에서 공동 설계자이자 지적 안내자로 재정의하되, 교수진의 전문성을 훼손하지 않습니다.
@@ -100,7 +100,7 @@ connected_articles: [guided-inquiry-genai-course-policy-2026, lo-co-creating-cus
 
 - **멘토링은 양방향으로 흐를 수 있습니다.** Columbia의 14개 학과에 걸친 펠로 20명, 인턴 15명 프로그램에서 인턴은 교수진에게 AI 도구를 가르쳤고 교수진은 학문적 표준을 가르쳤으며, 대부분의 짝은 번역가(Translator) 모형에 자리 잡았습니다([[learning-by-collaborating-ai-research-mentorship-2026|Zheng (2026)]]).
 
-## 실천적 시사점
+## 실천을 위한 함의
 
 교육학적 동반자 관계를 채택하려는 교육자와 기관을 위해 지식 기반의 연구가 제시하는 바:
 

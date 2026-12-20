@@ -1,7 +1,7 @@
 ---
 title: 文化的に関連する教育学
 created: "2026-10-10T22:31:18-04:00"
-updated: "2026-11-24T02:05:00-05:00"
+updated: "2026-12-20T03:18:51-05:00"
 type: concept
 foundations: [ai-literacy, curriculum-design]
 technology: [generative-ai, intelligent-tutoring, llm]
@@ -10,7 +10,7 @@ audience: [learners]
 level: [k 12, higher ed]
 confidence: high
 translation_of: concepts/culturally-relevant-pedagogy
-source_updated: "2026-11-22T12:23:33-05:00"
+source_updated: "2026-12-17T20:22:47-05:00"
 translation_note: "英語ページの自動翻訳です。母語話者による確認はまだ行われていません。"
 contributors: [editor]
 ai_assist:
@@ -24,6 +24,8 @@ ai_assist:
     agent: hermes-agent
 connected_concepts: [equity-in-ai-education, curriculum-design, ai-literacy, k-12, teacher-ai-competency, teacher-role, bias-mitigation, critical-pedagogy, human-in-the-loop-ai, student-experience, higher-ed, language-learning, cs-education, pedagogy]
 connected_articles: [zhai-science-literacy-generative-ai-coherence-2026, llm-cultural-relevance-k12, civic-education-ai-lesson-plans, ojeda-ramirez-community-based-ai-learning, genai-minoritized-knowledges-disability, nsmq-riddles-science-math-benchmark, cross-cultural-student-perceptions-genai-computing, international-students-conversational-ai-adaptation, connected-ai-lesson-planning-vietnam, culturally-aware-student-stress-chatbot-2026]
+connected_podcasts: [the-illusion-of-universal-access]
+connected_videos: [ai-in-education-equity]
 ---
 
 *英語ページの自動翻訳です。母語話者による確認はまだ行われていません。*
@@ -35,7 +37,7 @@ connected_articles: [zhai-science-literacy-generative-ai-coherence-2026, llm-cul
 - 文化的に関連する教育学は、学業上の成功、文化的コンピテンス、社会政治的意識に依っています。これらの柱のうち、AI ツールで達成するのが最も難しいのはどれでしょうか、そしてそれはなぜでしょうか。
 - ある研究では、AI が生成した授業案の 94% に識別可能な多文化的内容が含まれておらず、変革や社会的行動の水準に達したものはほぼ皆無でした。AI が既定で単一文化的な出力を生むのであれば、欠けている視点を注入する責任は誰にあるでしょうか。
 - AI の訓練データは主に欧米で英語圏のものです。システムが知の様式を「積極的に周縁化する」とは何を意味するのでしょうか、そしてそれは単にアクセスがないこととどう違うでしょうか。
-- コミュニティベースの AI 学習は、学習者自身の生活に根ざした認識論を AI 出力を評価する基準とし、拒否や非使用も有効な応答として扱うことを提案しています。AI の関連性と害を判断する審判として、コミュニティの知識を中心に据えるにはどうしたらよいでしょうか。
+- コミュニティベースの AI 学習は、[[learners|学習者]]自身の生活に根ざした認識論を AI 出力を評価する基準とし、拒否や非使用も有効な応答として扱うことを提案しています。AI の関連性と害を判断する審判として、コミュニティの知識を中心に据えるにはどうしたらよいでしょうか。
 - 文化的に根ざしたデータは AI の関連性を劇的に改善できます——あるインド知識データセットが、小さなモデルをゼロに近い状態から、はるかに大きな汎用モデルに匹敵する水準まで押し上げました。より良いデータが解決策なのであれば、それを誰が構築し所有すべきでしょうか。
 - 異文化間の研究では、同一の AI 利用行動が、成文化された方針に関係なく、ある国では[[ethics|倫理的]]と判断され、別の国では非倫理的と判断されました。統一された規則で AI 利用を統治しようとすることについて、それは何を教えてくれるでしょうか。
 
@@ -53,8 +55,8 @@ AI は教師が教授を文化的に応答的にするのを支えることが�
 
 授業生成を超えて、CRP はより深い批判につながります。AI の訓練データと設計プロセスは、他の知の様式を周縁化する欧米で英語圏の認識論的枠組みを符号化しています。
 
-- **認識論的植民地性：** Tali-Otmani（2026）は、GenAI システムは認識論的に中立ではないと論じます。欧米中心の訓練データが主流のものによって**少数化された知識を積極的に周縁化**し、[[inclusive-learning|障害のある学習者]]に対しては、その認識論が訓練データで過小代表であると同時に設計から排除されることで「二重の周縁化」を生み出しています。これは[[equity-in-ai-education|公正]]の議論を*アクセス*から*誰の知識が検証されるか*へと拡張します。
-- **認識論的権威の再配分：** [[ojeda-ramirez-community-based-ai-learning|Ojeda-Ramirez, Gyles & Peppler（2026）]]は **コミュニティベースの AI 学習**を提案します。学習者の生活に根ざしたコミュニティベースの認識論を、AI 出力に対する評価基準として位置づけ直す枠組みです。その三つの約束——**認識論的[[llm-training-and-fine-tuning|微調整]]**、**権威の再配分**、**[[situated-learning|状況づけられた]]識別**——は、信頼を地域の歴史とコミュニティの専門性に対して較正し、拒否と戦略的非使用を AI への有効な CRP 応答として扱います。
+- **認識論的植民地性：** Tali-Otmani（2026）は、GenAI システムは認識論的に中立ではないと論じます。欧米中心の訓練データが主流のものによって**少数化された知識を積極的に周縁化**し、[[special-education|障害のある学習者]]に対しては、その認識論が訓練データで過小代表であると同時に設計から排除されることで「二重の周縁化」を生み出しています。これは[[equity-in-ai-education|公正]]の議論を*アクセス*から*誰の知識が検証されるか*へと拡張します。
+- **認識論的権威の再配分：** [[ojeda-ramirez-community-based-ai-learning|Ojeda-Ramirez, Gyles & Peppler（2026）]]は **コミュニティベースの AI 学習**を提案します。学習者の生活に根ざしたコミュニティベースの認識論を、AI 出力に対する評価基準として位置づけ直す枠組みです。その三つの約束——**認識論的[[llm-training-and-fine-tuning|微調整]]**、**権威の再配分**、**[[situated-learning|状況づけられた]]識別**——は、[[trust|信頼]]を地域の歴史とコミュニティの専門性に対して較正し、拒否と戦略的非使用を AI への有効な CRP 応答として扱います。
 
 ## 文化的に根ざしたデータと評価
 

@@ -7,8 +7,8 @@ technology: [adaptive-learning, generative-ai, learning-analytics, llm, multimod
 audience: [instructors, instructional designers]
 level: [higher ed, k 12]
 confidence: high
-updated: "2026-12-10T20:01:38-05:00"
-source_updated: "2026-12-04T10:35:49-05:00"
+updated: "2026-12-20T03:18:51-05:00"
+source_updated: "2026-12-15T17:05:00-05:00"
 translation_of: concepts/video-education
 translation_note: 英語ページの自動翻訳です。母語話者による確認はまだ行われていません。
 contributors:
@@ -24,11 +24,11 @@ connected_articles: [bespoke-industry-personalized-lecture-videos-2026, wang-cha
 
 *英語ページの自動翻訳です。母語話者による確認はまだ行われていません。*
 
-> **教育における動画** — 動画を[[teacher-role|教授]]と学習の媒体として用いること、そして[[generative-ai|生成的AI]]がそれをどう再形成しているか。AI生成・AI[[personalized-learning|パーソナライズ]]された教授動画、AI[[ai-avatars-and-synthetic-instructors|アバター]]とプレゼンター、適応的な動画生成、動画ベースの[[learning-analytics|学習分析]]と注意・[[student-engagement|関与]]の感知、講義動画の消費へのAI支援などが含まれます。ナレッジベースは動画を、確立したオンライン学習の媒体であると同時にAI革新の急速に進化する場として扱い、[[online-teaching-and-learning|オンライン]]、ハイブリッド、対面の教授にわたって扱います。
+> **教育における動画** — 動画を[[teacher-role|教授]]と学習の媒体として用いること、そして[[generative-ai|生成的AI]]がそれをどう再形成しているか。AI生成・AI[[personalized-learning|パーソナライズ]]された教授動画、AI[[ai-avatars-and-synthetic-instructors|アバター]]とプレゼンター、[[adaptive-learning|適応的な]]動画生成、動画ベースの[[learning-analytics|学習分析]]と注意・[[student-engagement|関与]]の感知、講義動画の消費へのAI支援などが含まれます。ナレッジベースは動画を、確立したオンライン学習の媒体であると同時にAI革新の急速に進化する場として扱い、[[online-teaching-and-learning|オンライン]]、ハイブリッド、対面の教授にわたって扱います。
 
 ## 考えるべき問い
 
-- 教育動画は長らく「万人向け一規格」の資源でした——すべての学習者に同一の内容。生成的AIは今や学習者ごとの動画を実現可能にし、[[research-methods-aied|研究]]は学生がそのパーソナライズを高く評価することを示唆しています。パーソナライズは関連性を超えて何を加えるでしょうか——そしてそれは何を犠牲にしかねないでしょうか。
+- 教育動画は長らく「万人向け一規格」の資源でした——すべての[[learners|学習者]]に同一の内容。生成的AIは今や学習者ごとの動画を実現可能にし、[[research-methods-aied|研究]]は学生がそのパーソナライズを高く評価することを示唆しています。パーソナライズは関連性を超えて何を加えるでしょうか——そしてそれは何を犠牲にしかねないでしょうか。
 - 学生はしばしば動画における人間の教員の存在と真正性を今も重視すると言います。しかし正面向きの選好比較では、パーソナライズされたAI動画が汎用の人間収録講義に勝つことがあります。学習者は実際に何をトレードオフしているのでしょうか、それはどれほど持続的でしょうか。
 - 教員からクローンされたAIアバターは動画を規模をもって生成できます——しかし「不気味の谷」の不快感や[[ethics|倫理的]]な異論（環境影響、労働、学術的誠実性）を引き起こすこともあります。AIプレゼンターがいつ許容でき、いつ技術的な修正では対処できない線を越えるでしょうか。
 - 動画研究の多くは学生の選好と[[self-report-measures|自己申告]]に依拠しています。表明された選好は実際の[[learning-gains|学習成果]]をどれほど予測するでしょうか——そして「心地よく感じる」動画が、そうでない動画より教え方が劣ることはいつありうるでしょうか。
@@ -46,11 +46,11 @@ connected_articles: [bespoke-industry-personalized-lecture-videos-2026, wang-cha
 - **動画エンコードの神経的な読み出し。** 視聴した動画フレームの[[sensor-and-gaze-analytics|EEG]]再構成は、正答した問題（M = 71.43）のほうが誤答（M = 62.30、p < .001）よりも意味的に類似しており、体系的な時間的ずれ（再構成がより早いフレームに似ること）は、成績と関連する分散の測度として定量化できました（[[seeing-cognitive-representations-eeg-reconstruction|Suら（2026）]]）。
 - **動画学習分析と注意。** 動画に計測を施すことで、学習者がどう関与するかが明らかになります。[[engagement-assessment-video|動画学習における関与の評価]]と[[savvy-student-attention-video-learning|SAVVY]]は、動画ベースの学習中の学生の注意を可視化し、[[learning-analytics|学習分析]]、[[self-regulated-learning|自己調整学習]]、関与低下の早期警戒を支援します。分割の研究（例：[[adhd-video-segmentation-computing-education|時間的な動画分割]]）は、動画を個人差に合わせて調整します。
 
-- [[zhou-gaiva-human-ai-video-analysis-2026|Zhou、Kang、Nguyen（2026年）]]は、GAIVA において MLLM による文字起こしの段階と、テキストのみの LLM による符号化の段階を組み合わせ、教室動画の分析に人間水準の信頼性をもたらします。役割割り当てのプロンプトが最も均衡の取れた文字起こしを生み（精度 M = 3.24、完全性 M = 3.86）、評価者の二重符号化は ICC 0.89 から 0.99 に達し、GPT-4o の文字起こしに基づく符号化は協調的協働で κ = 0.91 に達しました——人間同士の κ = 0.83 を上回っています。
+- [[zhou-gaiva-human-ai-video-analysis-2026|Zhou、Kang、Nguyen（2026年）]]は、GAIVA において MLLM による文字起こしの段階と、テキストのみの[[llm|LLM]] による符号化の段階を組み合わせ、教室動画の分析に人間水準の信頼性をもたらします。役割割り当てのプロンプトが最も均衡の取れた文字起こしを生み（精度 M = 3.24、完全性 M = 3.86）、評価者の二重符号化は ICC 0.89 から 0.99 に達し、GPT-4o の文字起こしに基づく符号化は協調的協働で κ = 0.91 に達しました——人間同士の κ = 0.83 を上回っています。
 
 - **アバターと存在。** AIアバター——仮想プレゼンターと教育学的エージェント——は、アイデンティティ、[[community-of-inquiry|社会的存在]]、信頼の問いを提起します。[[face-value-how-avatar-identity-shapes-epistemic-trust-in-ai-mediated-learning|アバターのアイデンティティと認識論的な信頼]]は、プレゼンターの見かけのアイデンティティが学習者の信頼をどう形作るかを調べ、[[ai-psychotherapy-training-avatars|訓練におけるAIアバター]]はそのパターンを専門職の実践にまで広げます。
 - **動画内のスキャフォールディングコメント——そしてAIが今も間違えること。** [[wang-chatgpt-comments-video-learning-scaffolding-2026|Wang、Du、Jin（2026）]]は、動画フレーム内に描画され内容と同期した[[scaffolding|スキャフォールディング]]メッセージ*i-Comments*を、フレームレベルのエントロピーを計算し情報の少ない間隔にのみ支援を挿入することで生成します。経験豊富な教員からの120件のコメントとベンチマーク比較されたChatGPTの1,000件のコメントは、より濃密で、構造的な多様性がはるかに低く（POS 3-gramの多様性が5.5〜6.2%対25.1〜38.5%）、すべての読みやすさ指標で読みにくく、話題的な整合性が低く（感情的サポートのBERTScoreが0.317対0.574）なりました。40人の学習者は、人間のコメントをタイミングと有益さで有意に高く評価しましたが、新しいモデルはその差を縮めました。この論証は自動化の論証であると同時にデザインの論証です。媒体に埋め込まれた支援は、別の[[conversational-ai|チャットボット]]に問い合わせるために一時停止する注意と認知のコストを避けるのです（[[ai-feedback-quality|フィードバックの質]]、[[social-emotional-learning|感情的サポート]]）。
-- **講義動画の消費へのAI支援。** 生成を超えて、AIは学習者と教師が既存の動画を扱うのを助けます。[[bilingual-llm-lecture-companion-srl-2026|バイリンガルLLM講義コンパニオン]]は録画講義で自己調整学習を支援し、[[gemini-lualatex-physics-video-transcription-2026|文字起こしパイプライン]]は講義動画をアクセシブルなテキストに変換します。
+- **講義動画の消費へのAI支援。** 生成を超えて、AIは学習者と教師が既存の動画を扱うのを助けます。[[bilingual-llm-lecture-companion-srl-2026|バイリンガルLLM講義コンパニオン]]は録画講義で自己調整学習を支援し、[[gemini-lualatex-physics-video-transcription-2026|文字起こしパイプライン]]は講義動画を[[accessibility|アクセシブルな]]テキストに変換します。
 
 - **文字起こしの忠実性が、テキストが動画の代わりにどこまで担えるかを決める。** [[wang-educational-video-transcripts-llm-analysis-2026|Wang、Pritchard、Rosenberg（2026年）]]は、Crash Course のアメリカ史のエピソードで、5 つの ASR システムを人間の参照文字起こしと比較し、単語誤り率は 2.43%（TurboScribe）から 15.32%（Vosk）に及びました。48 の文字起こしに対する GPT-5.5 の符号化では、PERSON が最も頻繁な固有表現の範疇であり（合計 2,033、1 エピソードあたり M = 42.35）、事前に定義した K スキャンが K = 5 を選び、そこでは LLM による参照の拡張が ASR のベースラインよりも明確な話題の分離を生みました。
 

@@ -1,7 +1,7 @@
 ---
 title: 기술적 교수 내용 지식(TPACK)
 created: "2026-08-14T10:37:25-04:00"
-updated: "2026-12-10T18:31:30-05:00"
+updated: "2026-12-20T03:18:51-05:00"
 type: concept
 foundations: [ai-literacy, curriculum-design, educational-development, learning-design, teacher-role, teacher-ai-competency]
 technology: [generative-ai]
@@ -9,7 +9,7 @@ connected_faqs: [faculty-development-ai]
 audience: [faculty developers, instructors]
 confidence: high
 translation_of: concepts/tpack
-source_updated: "2026-12-09T13:50:00-05:00"
+source_updated: "2026-12-18T10:30:00-05:00"
 translation_note: "영어 페이지의 자동 번역이며, 아직 원어민의 검수를 받지 않았습니다."
 contributors: [editor]
 ai_assist:
@@ -19,7 +19,7 @@ ai_assist:
     agent: hermes-agent
 pedagogy: [tpack]
 connected_concepts: [teacher-ai-competency, educational-development, teacher-role, generative-ai, learning-design, ai-literacy, scaffolding, metacognition, higher-ed, k-12, meta-analysis-systematic-review, teacher-education]
-connected_articles: [riandi-chatbot-tpack-ecopedagogy-green-energy-2026, ai-literacy-tpack-preservice-2026, wu-li-evaluation-indicator-ai-certificate-programs-2026, pedagogy-first-technology-second-teacher-knowledge-2026, tpack-genai-inservice-teachers-mediation-2026, reclaiming-epistemic-agency-co-agency-2026, crompton-faculty-technology-integration-standards-2026, edurev-100741-tpack-genai-review, ai-tpack-teacher-multi-agent-workflow, ai-tpack-preservice-math-teachers, choi-teacher-ai-interaction-lesson-design-2026, genai-pd-ai-pck-learning-gain-2026, teacher-ai-teaming-five-levels, teacher-ai-adoption-confidence, teacher-education-ai-literacy-sdt-2026, genai-literacy-training-teacher-education-dbr-2026, rail-ed-genai-literacy-teacher-education, sec-ai-literacy-narrative-review-2026, genai-runaway-object-math-higher-ed, ai-changing-teaching-workflows, sutedjo-faculty-genai-tpack-21-2026, ethically-mediated-ai-tpack-china-2026, ai-training-science-teacher-tpack-distance-2026, ai-literacy-ai-integrated-inquiry-science-teaching-2026, chen-osman-preservice-physics-tpack-ctd-pbl-2026, intelligent-tpack-pd-intervention-hongkong-2025, human-ai-collaboration-design-education-rubric-2026, capability-decision-model-teacher-readiness-2026, digital-competence-ai-responsive-pedagogy-2026, khalil-tpack-preservice-genai-attitudes-2026, shenoy-genai-teacher-professional-development-framework-2026, wang-faculty-aitpack-support-2026, cho-beyond-content-delivery-lesson-planning-2026, ma-teacher-ai-anxiety-tpack-2026]
+connected_articles: [riandi-chatbot-tpack-ecopedagogy-green-energy-2026, ai-literacy-tpack-preservice-2026, wu-li-evaluation-indicator-ai-certificate-programs-2026, pedagogy-first-technology-second-teacher-knowledge-2026, tpack-genai-inservice-teachers-mediation-2026, reclaiming-epistemic-agency-co-agency-2026, crompton-faculty-technology-integration-standards-2026, edurev-100741-tpack-genai-review, ai-tpack-teacher-multi-agent-workflow, ai-tpack-preservice-math-teachers, choi-teacher-ai-interaction-lesson-design-2026, genai-pd-ai-pck-learning-gain-2026, teacher-ai-teaming-five-levels, teacher-ai-adoption-confidence, teacher-education-ai-literacy-sdt-2026, genai-literacy-training-teacher-education-dbr-2026, rail-ed-genai-literacy-teacher-education, sec-ai-literacy-narrative-review-2026, genai-runaway-object-math-higher-ed, ai-changing-teaching-workflows, sutedjo-faculty-genai-tpack-21-2026, ethically-mediated-ai-tpack-china-2026, ai-training-science-teacher-tpack-distance-2026, ai-literacy-ai-integrated-inquiry-science-teaching-2026, chen-osman-preservice-physics-tpack-ctd-pbl-2026, intelligent-tpack-pd-intervention-hongkong-2025, human-ai-collaboration-design-education-rubric-2026, capability-decision-model-teacher-readiness-2026, digital-competence-ai-responsive-pedagogy-2026, khalil-tpack-preservice-genai-attitudes-2026, shenoy-genai-teacher-professional-development-framework-2026, wang-faculty-aitpack-support-2026, cho-beyond-content-delivery-lesson-planning-2026, ma-teacher-ai-anxiety-tpack-2026, sims-ai-lesson-planning-coach-2026]
 ---
 
 *영어 페이지의 자동 번역이며, 아직 원어민의 검수를 받지 않았습니다.*
@@ -32,7 +32,7 @@ connected_articles: [riandi-chatbot-tpack-ecopedagogy-green-energy-2026, ai-lite
 - '기술에 능숙한' 교수자라면 AI로 가르칠 준비가 된 것이라는 것은 흔한 가정입니다. 그 가정은 어디에서 무너질 수 있을까요? 예를 들어 기술적으로 유창한 교수자가 AI를 교수법적으로 피상적이거나 내용적으로 부정확한 방식으로 쓰는 경우가 그렇습니다. 단순한 기술 검사가 놓치는 '역량'은 어떤 모습일까요?
 - AI 시대는 TPACK에서 기술의 의미를 수동적인 도구에서 계획하고, 생성하고, 지도할 수 있는 능동적인 행위자로 다시 틀 짓습니다. 교수자의 일이 도구를 조작하는 것에서 스스로 행동하는 AI를 오케스트레이션하는 것으로 옮겨간다면, 이것은 어떤 새로운 지식을 요구할까요? 그리고 어떤 정적인 체크리스트가 그것을 포착할 수 있을까요?
 - 이 페이지는 전문적 개발이 도구만이 아니라 교차점을 훈련해야 한다고 제안합니다. 여러분이 참여했거나 설계한 최근의 기술 교육을 떠올려 보십시오. 그것은 대체로 '소프트웨어 사용법'이었습니까, 아니면 기술과 함께 내용과 교수법을 쌓았습니까? 어느 접근이 교실의 실천을 더 많이 바꿀 것 같으며, 그 이유는 무엇입니까?
-- 연구는 서로 다른 '교수자 유형'인 최적화자, 창작자, 수동적 관찰자가 서로 다른 종류의 지원의 도움을 받는다는 것을 발견했습니다. 교수에서 AI를 사용할 때 여러분은 어떤 유형에 가장 가깝고, 어떤 [[scaffolding|스캐폴딩]]가 가장 도움이 될 것 같습니까? 학습자들은 여러분을 여러분이 생각하는 것과 같은 모습으로 기술할까요?
+- 연구는 서로 다른 '교수자 유형'인 최적화자, 창작자, 수동적 관찰자가 서로 다른 종류의 지원의 도움을 받는다는 것을 발견했습니다. 교수에서 AI를 사용할 때 여러분은 어떤 유형에 가장 가깝고, 어떤 [[scaffolding|스캐폴딩]]가 가장 도움이 될 것 같습니까? [[learners|학습자]]들은 여러분을 여러분이 생각하는 것과 같은 모습으로 기술할까요?
 - 일부 [[research-methods-aied|연구자]]들은 효과적인 AI 통합이 교수자의 지식만이 아니라 믿음과 효능감에서 나온다고 주장합니다. 학습에서 AI의 역할에 관해 여러분은 무엇을 믿으며, 그 믿음이 기술적 기술보다 여러분이 실제로 AI를 통합하는 방식과 여부를 어떻게 규정할 수 있을까요?
 
 ## 들어가며
@@ -70,21 +70,22 @@ AI 시대는 이 프레임워크를 지능을 지닌 기술로 읽는 쪽으로 
 - **[[teacher-education|교사 교육]] 맥락.** TPACK은 기술을 [[curriculum-design|교육과정]] 특정 교수에 통합하는 교수자의 역량을 기르는 데 기여합니다. 이것이 교사 교육과 전문적 개발 연구(예: [[genai-pd-ai-pck-learning-gain-2026|집중적인 GenAI 전문적 개발 프로그램]], [[ai-tpack-preservice-math-teachers|예비 교사의 AI-TPACK 준비도]])가 점점 더 그것을 관심 결과로 측정하는 이유입니다.
 - **교수법 지식이 GenAI 통합을 매개합니다.** [[tpack-genai-inservice-teachers-mediation-2026|Mohebi와 ElSayary (2026)]]는 **26개국의 재직 교사 325명**을 설문하고 일곱 명을 인터뷰하여, 설명적 순차 [[mixed-methods-research|혼합 방법]] 설계로 TPACK-GenAI를 모형화했습니다. 기술 지식(TK), 교수법 지식(PK), 교수법적 내용 지식(PCK)은 각각 전반적 TPACK-GenAI와 연관되었으나, **기술적 교수법 지식(TPK)이 이 연결을 매개했습니다**. 이는 '숙련에서 교수법으로'의 이동이 중요하다는 근거입니다. GenAI 기술을 건전한 교실 사용으로 옮기는 것은 도구에 대한 익숙함만이 아니라 교수법-기술 통합 지식을 통해 작동합니다.
 - **[[higher-ed|고등교육]]에서는 내용 전문성이 GenAI 통합으로 이어지지 않습니다.** [[sutedjo-faculty-genai-tpack-21-2026|Sutedjo, Chowdhury & Liu (2026)]]은 [[ai-literacy|TPACK-21]] 도구를 변용하여 21세기 역량을 가르치는 데 GenAI를 사용하는 미국 연구중심대학의 **교수진 127명**을 조사했습니다. 교수진은 강한 CK(M = 5.15)와 PCK(M = 4.70)를 보고한 반면 기술이 통합된 지식은 낮았습니다. TPK(M = 2.62), TCK(M = 2.75), 전반적 TPACK(M = 2.55, 가장 낮은 영역)가 그것이며, CK는 TK나 기술이 통합된 어떤 영역과도 **유의미한 상관이 없었습니다**(r = .11–.15, ns). 기술이 통합된 세 영역은 서로 매우 강하게 상관되어(r = .81–.91) 단일한 GenAI 통합 요인으로 기능할 수 있습니다. 이 결과는 *교차점을 훈련하기*라는 설계 원칙을 강화합니다. [[educational-development|교수진 개발]]은 교과 내용 전문성이 저절로 이어질 것이라고 가정하기보다 [[discipline-specific-aied|전공 분야별]] 활동을 통해 GenAI 통합 지식을 의도적으로 쌓아야 하며, 기술이 통합된 영역을 공유된 GenAI 리터러시 기반으로 다루어야 합니다.
-- **기관의 양태와 교육 수준이 상호작용합니다.** [[ai-training-science-teacher-tpack-distance-2026|Mnguni 등(2026)]]은 남아프리카 캠퍼스 기반 대학(n = 85)과 [[online-teaching-and-learning|원격 교육]] 대학(n = 97)의 졸업 연도인 과목 학생 교사 186명을 비교했습니다. 자기보고된 TPACK는 캠퍼스에서 더 높았고(64.0% 대 47.4%), 교수법 지식은 두 집단 모두에서 가장 덜 보고된 영역이었으며(캠퍼스에서 53%), AI 교육의 수준은 원격 기관에서만 자기보고된 TPACK와 연관되었습니다. 거기서는 5학점 단기 강좌를 이수한 것이 교육을 전혀 받지 않은 것보다 *더 낮은* 보고된 TPACK를 예측했습니다(p = .039, 캠퍼스에서는 p = .607). 따라서 준비도는 교육 시간만이 아니라 기관의 제공 맥락을 따르며, 저자들은 [[self-report-measures|자기보고된]] 준비도가 수행 근거를 대신할 수 없다고 경계합니다.
+- **기관의 양태와 교육 수준이 상호작용합니다.** [[ai-training-science-teacher-tpack-distance-2026|Mnguni 등(2026)]]은 남아프리카 캠퍼스 기반 대학(n = 85)과 [[online-teaching-and-learning|원격 교육]] 대학(n = 97)의 졸업 연도인 과목 학생 교사 186명을 비교했습니다. 자기보고된 TPACK는 캠퍼스에서 더 높았고(64.0% 대 47.4%), 교수법 지식은 두 집단 모두에서 가장 덜 보고된 영역이었으며(캠퍼스에서 53%). AI 교육의 수준은 원격 기관에서만 자기보고된 TPACK와 연관되었습니다. 거기서는 5학점 단기 강좌를 이수한 것이 교육을 전혀 받지 않은 것보다 *더 낮은* 보고된 TPACK를 예측했습니다(p = .039, 캠퍼스에서는 p = .607). 따라서 준비도는 교육 시간만이 아니라 기관의 제공 맥락을 따르며, 저자들은 [[self-report-measures|자기보고된]] 준비도가 수행 근거를 대신할 수 없다고 경계합니다.
 
-같은 저자의 Capability–Decision 모형에서 오는 상보적 측정 경고도 있습니다. TPACK가 자기보고되고 [[theory-of-planned-behavior|지각된 행동 통제]]가 [[self-efficacy|자기효능감]]로 측정될 때, 둘은 경험적으로 구분되지 않을 수 있으므로, 어떤 연구도 의도를 예측하는 것이 역량인지 일반적 자신감인지를 판단할 수 없습니다([[capability-decision-model-teacher-readiness-2026|Mnguni (2026)]]).
+같은 저자의 Capability–Decision 모형에서 오는 상보적 [[educational-measurement|측정]] 경고도 있습니다. TPACK가 자기보고되고 [[theory-of-planned-behavior|지각된 행동 통제]]가 [[self-efficacy|자기효능감]]로 측정될 때, 둘은 경험적으로 구분되지 않을 수 있으므로, 어떤 연구도 의도를 예측하는 것이 역량인지 일반적 자신감인지를 판단할 수 없습니다([[capability-decision-model-teacher-readiness-2026|Mnguni (2026)]]).
 - **AI가 실제의 문제 기반 과제 안에서 스캐폴딩될 때 통합된 TPACK가 가장 크게 움직입니다.** [[chen-osman-preservice-physics-tpack-ctd-pbl-2026|Chen과 Osman (2026)]]은 8주 AI 지원 CTD-PBL 모듈과 전통적 교수를 **3학년 예비 [[physics-education|물리]] 교사 130명**(각 조건 65명, 온전한 학급 준실험 설계)에게 비교했습니다. 집단은 과제 특정 프롬프트 템플릿을 통해 DeepSeek을 사용했고, 모든 AI 산출물은 수업 산출물로 들어가기 전에 인간의 검증을 거쳐야 했습니다. 모듈 집단은 사후 검사에서 더 높은 TPACK(M = 4.04 대 3.40, p < 0.001, d = 1.02)와 더 높은 지각된 [[problem-solving|협력적 문제 해결]](M = 3.62 대 3.05, d = 0.88)을 보고했으며, 두 결과 모두에서 집단 × 시점의 유의미한 상호작용이 나타났습니다. 향상이 나타난 지점이 TPACK 관련 세부 사항입니다. 차원별 효과가 가장 컸던 곳은 통합된 영역, 즉 TPCK(d = 1.21), PCK(d = 1.06), TPK(d = 0.95)였으며, [[collaborative-learning|협력]] 향상은 공유된 지식 구성과 사회적 규율에서 가장 뚜렷했습니다. 즉 교차점이었습니다. 저자들은 이것을 통합된 교수 조건과 연관된 차별적 변화로 제시하며 AI 효과로 제시하지 않습니다. AI는 문제 기반 과제의 사슬, 구조화된 협력, 강사의 스캐폴딩, [[peer-assessment|동료 피드백]], 반성적 수정과 결코 분리되지 않았으며, 두 결과 모두 역량에 대한 [[self-report-measures|설문 기반]] 지각이었지 실증된 교실 수행은 아니었습니다.
 
+- **계획에 대한 피드백은 특히 기술 영역을 움직일 수 있습니다.** 준실험 비교에서, 이론에 근거한 AI 수업 계획 코치를 받은 예비 교사 27명은 TPACK 자기효능감(조정 d = 0.69)과 자신감(d = 0.86)에서 35명의 동료보다 더 많이 향상되었습니다. 이득은 TK, TPK, TCK, TPCK에 있었고 PK, CK, PCK는 다르지 않았습니다([[sims-ai-lesson-planning-coach-2026|Sims, Vernholz & Treagust, 2026]]).
 - **개입은 기반 영역을 먼저 움직일 수 있습니다.** Intelligent-TPACK 프레임워크에 직접 기반한 6개월 전문적 개발 프로그램은 기술적 AI 지식을 가장 크게 높였고(AITK: 3.92에서 4.43, t(63) = 3.856, p < .001, d = .48), 기술-교수법 지식이 그다음(AITPK: d = .33), 통합된 AITPACK가 가장 적게(d = .26) 움직였으며, 윤리적 인식은 비교적 정체로 남았습니다([[intelligent-tpack-pd-intervention-hongkong-2025|Tan, Cheng & Ling, 2025]]). 이 순서는 Chen과 Osman의 통합 영역 향상과 거울상이며, 둘 모두 [[self-report-measures|자기보고]]입니다.
 
 **리터러시와 교실 통합 사이의 매개자로서의 AI-TPACK.** 중국의 예비 과학 교사를 대상으로 한 구조방정식 모형([[ai-literacy-ai-integrated-inquiry-science-teaching-2026|Zou, Li, Wang & Du, 2026)]]은 AI-TPACK를 나란한 역량이 아니라 일반적인 [[ai-literacy|AI 리터러시]]가 교수 실천이 되는 전달 메커니즘으로 위치 짓습니다. AI 리터러시는 AI-TPACK를 강하게 예측했고, AI-TPACK는 차례로 [[science-education|과학 교수]] [[self-efficacy|자기효능감]]를 예측했으며, 교수 자기효능감은 AI가 통합된 [[inquiry-based-learning|탐구]]를 통해 가르치려는 의도의 가장 강한 단일 예측 요인이었습니다.
 
 전체의 연쇄(AI 리터러시 → AI-TPACK → 자기효능감 → 의도)는 유의미했으며, AI-TPACK를 통한 경로와 자기효능감을 통한 경로도 각각 유의미했습니다. 종합하면 AI 리터러시와 의도의 연관은 대부분 직접이 아니라 이 매개자들을 통해 작동했으며, 이 결과는 성별, 학년, 전공, AI 사용 빈도를 통제한 뒤에도 유지되었습니다. 이 모형의 실천적 주장은 진입점을 지닌 순서입니다. AI 리터러시는 필요하지만 불충분하며, 통합의 작업은 기술적, 교수법적, 내용 지식이 결합하는 곳에서 이루어집니다. 이곳은 또한 교수자가 그 교과를 가르치는 자신감이 쌓이는 곳입니다.
-- **네 번째 역량으로서의 검증.** [[human-ai-collaboration-design-education-rubric-2026|Orhon, Cekerol, Ugur (2026)]]은 모형에 **AI 검증 지식**, 즉 확률적인 AI 산출물을 정당한 결정의 근거로 다루기 전에 전공 분야별 검증에 붙이는 지식을 더하고, [[design-education|설계 교육]]을 위한 과정 중심의 [[rubrics|루브릭]]과 짝을 이룹니다.
+- **네 번째 역량으로서의 검증.** [[human-ai-collaboration-design-education-rubric-2026|Orhon, Cekerol, and Ugur (2026)]]은 모형에 **AI 검증 지식**, 즉 확률적인 AI 산출물을 정당한 결정의 근거로 다루기 전에 전공 분야별 검증에 붙이는 지식을 더하고, [[design-education|설계 교육]]을 위한 과정 중심의 [[rubrics|루브릭]]과 짝을 이룹니다.
 
 이 프레임워크는 결과가 아니라 설계 제약으로서 전문적 학습 속으로도 들어갑니다. [[riandi-chatbot-tpack-ecopedagogy-green-energy-2026|Riandi와 동료들 (2026)]]은 인도네시아 [[secondary-education|중학교]] 과학 교사를 위한 [[conversational-ai|챗봇]]을 만들어, 적응적 TPACK과 그린 에너지에 관한 생태교육적 성찰을 함께 유지하면서 정확성, 적절성, 윤리에 대한 권한은 교사에게 남겨 두어야 했습니다. 평가는 예비적입니다. 코호트 하나, 교사 53명과 학생 64명, 비교 집단 없음이므로, 세 가닥이 하나의 모듈로 설계될 수 있음을 보여줄 뿐 그 설계가 교수를 개선한다는 것은 아닙니다.
 
-반대 입장은 생성형 AI가 TPACK의 범주를 채우는 내용을 바꿀 뿐 범주 자체를 바꾸지는 않으므로 새로운 영역이 필요 없다고 봅니다(Mair, 2026). 그 견해에 따르면, 교수법적 내용 지식을 부호화하고 학생들이 실제로 마주치는 오해에 비추어 수정한 프롬프트는 새로운 프레임워크를 요구하는 대신 교수 지식을 축적합니다([[mair-designed-not-delegated-prompt-engineering-2026|Mair, 2026]]).
+반대 입장은 생성형 AI가 TPACK의 범주를 채우는 내용을 바꿀 뿐 범주 자체를 바꾸지는 않으므로 새로운 영역이 필요 없다고 봅니다(Mair, 2026). 그 견해에 따르면, 교수법적 내용 지식을 부호화하고 학생들이 실제로 마주치는 [[misconceptions|오해]]에 비추어 수정한 프롬프트는 새로운 프레임워크를 요구하는 대신 교수 지식을 축적합니다([[mair-designed-not-delegated-prompt-engineering-2026|Mair, 2026]]).
 
 ## AI 교육에서 이것이 중요한 이유
 
@@ -96,10 +97,11 @@ TPACK은 이 지식베이스 근거 기반의 교수자 측을 조직하는 프�
 
 **자원 제약 아래에서는 개정이 아니라 실행입니다.** 소말릴란드 한 대학의 강사들은 기관의 지원, 부재한 정책, 그리고 스스로 지불한 월 \$20 구독료에 의해 형성된 사용을 기술했습니다. TPACK은 구성요소를 바꾸지 않고도 수용하는 맥락입니다([[negash-genai-lecturers-somaliland-2026|Negash (2026)]]).
 
-- **자기효능감은 역량이 아닙니다.** 교사 교육 학생 29명을 대상으로 한 GenAI 리터러시 교육의 설계 기반 연구에서 한 차례의 워크숍은 AI 역량 자기효능감을 높였지만 교수법이나 평가 역량은 높이지 못했고, TPACK 루브릭으로 채점한 수업 계획은 창의적 GenAI 적용에서 가장 낮은 점수(M = 1.64)를 받았습니다([[genai-literacy-training-teacher-education-dbr-2026|Le 등, 2026]]).
-- **TPACK은 계획이 AI 지원을 받게 될 때 무엇이 달라지는지를 지명합니다.** 초등 예비 교사 34명은 통합 수학·과학 교수법 강좌에서 같은 5E 수업을 전통적으로 계획한 뒤 생성형 AI로 다시 계획했고, Cho(2026)는 그들의 성찰을 TPACK, 기술 수용 모델, 활동 이론을 통해 읽었습니다([[cho-beyond-content-delivery-lesson-planning-2026|Cho, 2026]]). 참가자들은 내용 전달자에서 학습 촉진자로 이동했다고 서술하면서도, 교과 간 연결이 진정한지 또는 차별화된 변형이 적절한지를 판단하는 일은 여전히 자신의 몫이라고 주장했습니다. 기술적 산출물이 어떤 가치를 지니는지를 결정하는 것은 교수법적·내용적 요소라는 것입니다. 이 연구는 계획의 질이 아니라 경험을 보고합니다.
+- **자기효능감은 역량이 아닙니다.** 교사 교육 학생 29명을 대상으로 한 GenAI 리터러시 교육의 [[design-based-research|설계 기반]] 연구에서 한 차례의 워크숍은 AI 역량 자기효능감을 높였지만 교수법이나 [[assessment|평가]] 역량은 높이지 못했고, TPACK 루브릭으로 채점한 수업 계획은 [[creativity|창의적]] GenAI 적용에서 가장 낮은 점수(M = 1.64)를 받았습니다([[genai-literacy-training-teacher-education-dbr-2026|Le 등, 2026]]).
+- **불안은 TPACK 자기효능감을 약화시키며, 지원은 그 연결을 완충하지 못합니다.** 정저우의 세 학교에 있는 교사 538명 가운데, [[ma-teacher-ai-anxiety-tpack-2026|Ma (2026)]]는 AI 교수 불안이 더 낮은 TPACK 자기효능감을 예측하고, 그것이 다시 더 혁신적인 교수 행동을 예측함을 발견했습니다(간접 ab = −0.166). 학교 디지털 문화는 효능감을 직접 예측했지만(b = 0.421) 불안 연결을 조절하지 못했고, 두 시점의 간접 효과는 유의하지 않았습니다.
+- **TPACK은 계획이 AI 지원을 받게 될 때 무엇이 달라지는지를 지명합니다.** [[primary-education|초등]] 예비 교사 34명은 통합 [[math-education|수학]]·과학 교수법 강좌에서 같은 5E 수업을 전통적으로 계획한 뒤 생성형 AI로 다시 계획했고, Cho(2026)는 그들의 [[reflection|성찰]]을 TPACK, 기술 수용 모델, [[activity-theory-aied|활동 이론]]을 통해 읽었습니다([[cho-beyond-content-delivery-lesson-planning-2026|Cho, 2026]]). 참가자들은 내용 전달자에서 학습 촉진자로 이동했다고 서술하면서도, 교과 간 연결이 진정한지 또는 차별화된 변형이 적절한지를 판단하는 일은 여전히 자신의 몫이라고 주장했습니다. 기술적 산출물이 어떤 가치를 지니는지를 결정하는 것은 교수법적·내용적 요소라는 것입니다. 이 연구는 계획의 질이 아니라 경험을 보고합니다.
 
-## 설계 함의
+## 실천을 위한 함의
 
 1. **도구만이 아니라 교차점을 훈련합니다.** 전문적 개발은 고립된 도구 교육을 제공하기보다 기술적, 교수법적, 내용 지식을 함께 쌓아야 합니다. 이것이 핵심 TPACK 설계 원칙입니다.
 2. **AI를 기계가 아니라 행위자로 다룹니다.** AI-TPACK는 이 프레임워크를 [[agentic-ai|AI 에이전트]]의 오케스트레이션으로 확장하여, AI가 언제 행동해야 하는지에 관한 시스템 사고와 교수법적 판단을 요구합니다.

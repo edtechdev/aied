@@ -8,9 +8,9 @@ confidence: medium
 connected_concepts: [motivation, self-efficacy, anxiety-and-stress, career-development-and-readiness, feedback, metacognition, learner-identity, psychology-education, ai-literacy, reflection]
 connected_articles: [ai-employment-threat-career-anxiety-2026, ai-literacy-graduate-employability-2026, suartama-cafe-ai-pedagogy-technology-ai-literacy-2026, levonian-safe-relevant-generative-chats-math-its-2025, kestin-ai-tutoring-outperforms-active-learning-rct-2025, alatoai-ai-learning-environments-self-regulation-2026, ada-female-coded-chatbot-gender-stereotypes-2026, tran-preservice-genai-lesson-planning-mindset-2026, ai-literacy-determinants-university-students-2026, ai-mindset-psychological-framework-2026]
 created: "2026-11-28T18:50:00-05:00"
-updated: "2026-11-28T18:50:00-05:00"
+updated: "2026-12-20T03:18:51-05:00"
 translation_of: concepts/mindset
-source_updated: "2026-11-28T16:10:00-05:00"
+source_updated: "2026-12-15T07:57:47-05:00"
 translation_note: "英語ページの自動翻訳です。母語話者による確認はまだ行われていません。"
 contributors: [editor]
 ai_assist:
@@ -50,7 +50,7 @@ AIはこの構成概念が記述する困難の風景を変える。モデルが
 
 **AI特有の脅威を緩衝しうる。** [[ai-employment-threat-career-anxiety-2026|Chen（2026）の中国の学部生調査]]では、AIを自分の将来のキャリアへの脅威と知覚することが、知覚された雇用可能性の低さと関連し、その関連はより強い成長マインドセットを報告する学生ではほぼ消えた。この研究は横断的で[[self-report-measures|自己報告]]なので、てこではなくパターンを示すが、最も支援を必要とする学生を特定する。高い脅威、低い知覚された雇用可能性、弱い成長信念である。
 
-**擁護者が期待するものを調整しないことが多い。** [[ai-literacy-graduate-employability-2026|AIリテラシーと雇用可能性の研究]]は、成長マインドセットが[[ai-literacy|AIリテラシー]]から[[career-development-and-readiness|キャリア適応力]]への経路を強めるという仮説を立て、調整効果をまったく見出さなかった。[[kestin-ai-tutoring-outperforms-active-learning-rct-2025|AIチューターとアクティブラーニングのランダム化比較]]では、AI条件でエンゲージメントと動機づけが高かったが、楽しさと成長マインドセットは群間で変わらなかった。ツールは信念に触れずに学習とエンゲージメントを高めうる。
+**擁護者が期待するものを調整しないことが多い。** [[ai-literacy-graduate-employability-2026|AIリテラシーと雇用可能性の研究]]は、成長マインドセットが[[ai-literacy|AIリテラシー]]から[[career-development-and-readiness|キャリア適応力]]への経路を強めるという仮説を立て、調整効果をまったく見出さなかった。[[kestin-ai-tutoring-outperforms-active-learning-rct-2025|AIチューターとアクティブラーニングのランダム化比較]]では、AI条件で[[student-engagement|エンゲージメント]]と動機づけが高かったが、楽しさと成長マインドセットは群間で変わらなかった。ツールは信念に触れずに学習とエンゲージメントを高めうる。
 
 **測定された結果としてではなく、設計の材料として現れる。** [[levonian-safe-relevant-generative-chats-math-its-2025|中学校の数学チューター]]は練習の前に短い、システム主導の成長マインドセットの会話を開き、八ターンに制限した。[[ada-female-coded-chatbot-gender-stereotypes-2026|女性コードのチャットボットの研究]]は成長マインドセットの言葉を、いくつかのロールモデル機構の一つとしてシステムプロンプトに符号化し、[[suartama-cafe-ai-pedagogy-technology-ai-literacy-2026|CAFE-AI枠組み]]はAIリテラシーと成長マインドセットを共同のプログラム目標として対にする。[[tran-preservice-genai-lesson-planning-mindset-2026|教員養成の学生の研究]]は、二時間の[[educational-development|専門職開発]]セッションに、[[pedagogy|教授法]]と[[ethics|倫理]]と並べて成長マインドセットの内容を含めた。
 
@@ -66,7 +66,7 @@ AIはこの構成概念が記述する困難の風景を変える。モデルが
 
 AIはその目的に役立つことも、それを損なうこともある。学生に、別のアプローチがうまくいくことを速く低リスクに見せるとき、修正をやり直すより安くするとき、それは役立つ。ツールのコンピテンスが課題の途中を取り除き、学生に自分が築いていない成果物についての受容か拒否かの判断だけを残すとき、それは損なう。区別は設計可能である。答えの前に理由を求め、修正ログを要求し、成果物ではなく過程を評価してください。
 
-## 実践的な指針
+## 実践への含意
 
 - **励ましではなく解釈を狙う。** 学生が苦戦するとき、その苦戦が何についての証拠かを名指してください。方略、[[prior-knowledge|事前知識]]、課題の文言であり、その人の適性ではない。
 - **修正を当たり前に、安くする。** 二度目の試行が日常である授業は、マインドセットについて何と言おうと、[[assessment|評価の設計]]を通じて可変性を教える。

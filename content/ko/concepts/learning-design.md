@@ -1,7 +1,7 @@
 ---
 title: 학습 설계
 created: "2026-08-09T07:47:05-04:00"
-updated: "2026-12-15T20:30:00-05:00"
+updated: "2026-12-20T03:18:51-05:00"
 type: concept
 foundations: [ai-literacy, curriculum-design, educational-development, learning-design, teacher-role]
 pedagogy: [scaffolding]
@@ -12,7 +12,7 @@ connected_faqs: [top-10-findings-ai-education-instructors, incorporating-ai-lite
 confidence: high
 connected_resources: [claw-ed, education-agent-skills, eduprompts, id-toolbox, idstack, lesson-md, liascript, master-instructional-design, onmicro-ai, pedagogical-promptbook, playlab, vibes-diy, intelligent-textbooks, learning-design-wiki, repertoire, elearning-prompt-library, georgia-tech-academic-ai-playbook]
 translation_of: concepts/learning-design
-source_updated: "2026-12-12T18:25:00-05:00"
+source_updated: "2026-12-16T11:29:00-05:00"
 translation_note: "영어 페이지의 자동 번역이며, 아직 원어민의 검수를 받지 않았습니다."
 contributors: [editor]
 ai_assist:
@@ -60,7 +60,7 @@ connected_podcasts: [friction-is-your-friend]
 
 설계 작업이 실제로 무엇을 수반하는지는 그 자체로 경험적 질문입니다. 설계 도구에 내장된 챗봇과 함께 작업한 신진 학습 설계자 5명의 설계자-챗봇 대화 1,378회를 분석한 [[tang-chatbots-learning-design-2026|Tang 등(2026)]]은 대화가 의도한 학습 결과와 교수법적 접근에 집중되고 콘텐츠 생성에 집중되지 않음을 발견했습니다. 설계자들은 교육과정 구성 요소를 구체적인 과제로 바꾸는 동안 정렬을 확인하는 차원에서 학습 결과에 반복해서 되돌아갔고, 조력자의 역할은 용어를 분명히 하는 것에서 과제 설계를 지원하는 것으로, 그리고 마감 전 검증 점검을 수행하는 것으로 단계에 따라 옮겨갔습니다. 이러한 근거에 따르면 설계 지원은 자료를 만들어 내는 것보다 설계 의도의 일관성을 유지하는 데 더 가깝습니다.
 
-[[learning-analytics|학습 분석]]과 생성형 AI는 설계의 서로 다른 부분을 뒷받침합니다. 한 호주 대학의 포커스 그룹 11개를 대상으로 한 조사에서 분석에 관한 담론은 맥락과 강좌 차원의 [[problem-solving|문제 해결]]과 가장 많이 함께 나타났고(0.32), GenAI에 관한 담론은 [[assessment|평가 설계]](0.26)와 학습자 자기결정을 위한 설계(0.15)에 집중되었습니다([[claassen-learning-analytics-genai-learning-design-2026|Claassen 등(2026)]]).
+[[learning-analytics|학습 분석]]과 생성형 AI는 설계의 서로 다른 부분을 뒷받침합니다. 한 호주 [[higher-ed|대학]]의 포커스 그룹 11개를 대상으로 한 조사에서 분석에 관한 담론은 맥락과 강좌 차원의 [[problem-solving|문제 해결]]과 가장 많이 함께 나타났고(0.32), GenAI에 관한 담론은 [[assessment|평가 설계]](0.26)와 학습자 자기결정을 위한 설계(0.15)에 집중되었습니다([[claassen-learning-analytics-genai-learning-design-2026|Claassen 등(2026)]]).
 
 ## 주요 연구 주제
 
@@ -76,13 +76,13 @@ Aila 시험은 그 양상에 계획 시간 수치를 붙입니다. 무작위 배
 
 **교수법에 기반한 AI 튜터링**은 수업 설계 원칙을 AI 시스템 설계에 적용합니다. **[[didactical-teacher-assistant-dimensional-modeling|Brisson 등]]**은 교수 전략이 명시적인 외부 층위에 부호화된 교수법 중심의 [[llm|LLM]] 교수 조력자를 만들었습니다. 이로써 콘텐츠 선택과 교수법적 구조화가 추적 가능하고 재현 가능해져, [[rethinking-scaffolding-llm-tutors|LLM 튜터 재고]]의 불투명성 우려를 직접적으로 다룹니다. **[[instructional-guidance-genai-learning|Hou 등]]**은 생성형 [[learning-theories|학습 이론]]에 기반한 5단계 [[prompt-engineering|프롬프트 설계]] 프레임워크가 상위 수준의 인지적 성과를 유의미하게 개선했음을 보여 주며, 학습 효과를 결정하는 것이 AI에의 접근이 아니라 교수적 안내임을 드러냈습니다. 이 둘은 [[scaffolding|비계]]와 [[intelligent-tutoring|AI 튜터]]과 연결됩니다.
 
-**프레임워크와 평가**는 구조화된 접근을 제공합니다. **[[bridging-instructional-design-framework-math|Castillo Ventura 등 (2026)]]**와 **[[cotal-formative-assessment-scoring-2026|CoTAL]]**는 [[human-in-the-loop-ai|인간 참여형]] 설계 원칙을 보여 줍니다. **[[genai-mindtool-generative-learning|마인드툴로서의 GenAI]]**은 AI를 '마음도구'로, 즉 학습자의 사고를 대체하기보다 확장하는 인지적 동반자로 위치 짓고, 수업 설계 이론을 AI 통합에 직접 적용합니다. **[[ludia-udl-ai-thought-partner-2026|LUDIA]]**는 보편적 학습 설계 원칙을 적용하여 교육자를 위한 접근 가능한 AI 사고 동반자를 만들고, 수업 설계를 [[inclusive-learning|포용]]에 연결합니다. **[[airis-cognitively-activated-ai-physics-2026|AIRIS]]**(Activate–Inquire–Reflect)는 인지적으로 활성화된 AI 활용을 위한 과제 구조화 프레임워크로, 예측, 해석, 평가가 학습자의 몫으로 남도록 AI의 기여를 제한합니다. 이는 [[self-regulated-learning|자기조절 학습]], 인지 부하 이론, [[human-ai-collaboration|인간-AI 협업]]에 기반한 탐구 순환의 AI 특정 변형입니다. 이러한 설계 프레임워크를 보완하여, [[dohn-boundary-object-classifying-genai-learning-activities-2026|Dohn 등(2026)의 분류]]는 설계 방법이 아니라 *분류*를 제공합니다. 여섯 개의 범주(학습 목표, 콘텐츠, 표상 형식, 인식론적 [[student-engagement|참여]], 사회적 설계, 산출물)로 설계자와 [[research-methods-aied|연구자]]가 학습자가 GenAI에 왜, 무엇을, 어떻게, 무엇으로, 누구와 함께 참여하는지를 명시적으로 드러냄으로써 GenAI 학습 활동을 기술하고 비교하고 상상할 수 있게 합니다. 포스트디지털 대화를 통해 경계 대상으로 만들어졌습니다. 스마트 교실 프레임워크는 이를 [[teacher-education|교사 교육]]으로 확장합니다. [[instructional-design-proficiency-masters-math-2026|Zhu, Liang, Mao, Wang(2026)]]는 학습 효과, 정보통신기술(ICT), 교실 조직이라는 스마트 교육을 위한 3차원 프레임워크를 제안하고, 이를 [[math-education|수학]] 교육학 석사 강좌에 구현합니다. 이 강좌는 [[automated-assessment|자동 채점]], 개인화된 권고, 다중 [[ai-feedback-quality|AI 피드백]]을 수업 전·중·후 단계에 걸쳐 통합합니다. 준실험에서 학생들이 전문적으로 근거 있는 수업 목표를 정밀하게 수립하는 능력에서 유의미한 향상이 나타나, 이식 가능한 **D-T-E 모형**(Disciplinary Demand–Technological Empowerment–Evaluation Loop)을 산출했습니다. 이는 스마트 교육 개념을 실제 수업 설계 실천으로 옮기려는 [[educational-development|교사 교육자]]를 위한 [[discipline-specific-aied|전공 분야별]] 지침입니다.
+**프레임워크와 평가**는 구조화된 접근을 제공합니다. **[[bridging-instructional-design-framework-math|Castillo Ventura 등 (2026)]]**와 **[[cotal-formative-assessment-scoring-2026|CoTAL]]**는 [[human-in-the-loop-ai|인간 참여형]] 설계 원칙을 보여 줍니다. **[[genai-mindtool-generative-learning|마인드툴로서의 GenAI]]**은 AI를 '마음도구'로, 즉 학습자의 사고를 대체하기보다 확장하는 인지적 동반자로 위치 짓고, 수업 설계 이론을 AI 통합에 직접 적용합니다. **[[ludia-udl-ai-thought-partner-2026|LUDIA]]**는 보편적 학습 설계 원칙을 적용하여 교육자를 위한 접근 가능한 AI 사고 동반자를 만들고, 수업 설계를 [[inclusive-learning|포용]]에 연결합니다. **[[airis-cognitively-activated-ai-physics-2026|AIRIS]]**(Activate–Inquire–Reflect)는 인지적으로 활성화된 AI 활용을 위한 과제 구조화 프레임워크로, 예측, 해석, 평가가 학습자의 몫으로 남도록 AI의 기여를 제한합니다. 이는 [[self-regulated-learning|자기조절 학습]], [[cognitive-load-theory|인지 부하 이론]], [[human-ai-collaboration|인간-AI 협업]]에 기반한 탐구 순환의 AI 특정 변형입니다. 이러한 설계 프레임워크를 보완하여, [[dohn-boundary-object-classifying-genai-learning-activities-2026|Dohn 등(2026)의 분류]]는 설계 방법이 아니라 *분류*를 제공합니다. 여섯 개의 범주(학습 목표, 콘텐츠, 표상 형식, 인식론적 [[student-engagement|참여]], 사회적 설계, 산출물)로 설계자와 [[research-methods-aied|연구자]]가 [[learners|학습자]]가 GenAI에 왜, 무엇을, 어떻게, 무엇으로, 누구와 함께 참여하는지를 명시적으로 드러냄으로써 GenAI 학습 활동을 기술하고 비교하고 상상할 수 있게 합니다. 포스트디지털 대화를 통해 경계 대상으로 만들어졌습니다. 스마트 교실 프레임워크는 이를 [[teacher-education|교사 교육]]으로 확장합니다. [[instructional-design-proficiency-masters-math-2026|Zhu, Liang, Mao, Wang(2026)]]는 학습 효과, 정보통신기술(ICT), 교실 조직이라는 스마트 교육을 위한 3차원 프레임워크를 제안하고, 이를 [[math-education|수학]] 교육학 석사 강좌에 구현합니다. 이 강좌는 [[automated-assessment|자동 채점]], 개인화된 권고, 다중 [[ai-feedback-quality|AI 피드백]]을 수업 전·중·후 단계에 걸쳐 통합합니다. 준실험에서 학생들이 전문적으로 근거 있는 수업 목표를 정밀하게 수립하는 능력에서 유의미한 향상이 나타나, 이식 가능한 **D-T-E 모형**(Disciplinary Demand–Technological Empowerment–Evaluation Loop)을 산출했습니다. 이는 스마트 교육 개념을 실제 수업 설계 실천으로 옮기려는 [[educational-development|교사 교육자]]를 위한 [[discipline-specific-aied|전공 분야별]] 지침입니다.
 
 **도달 범위를 염두에 둔 설계.** Halani의 7개 지렛대 프레임워크는 각 강좌 환경에서 학생이 AI와 단둘인 상황에서도 여전히 작동하는 것은 어느 것인지를 묻습니다. 성적이 증명하는 것을 바꾸거나, 사유 없이는 완수할 수 없는 과제를 두는 것과 같은 구조적 조치는 과정이 중요하다고 말하는 것보다 더 멀리 도달합니다([[halani-designing-for-reach-2026|Halani, 2026]]).
 
-**사고를 보호하도록 도구를 제약하기.** 9주에 걸친 논증적 글쓰기 설계는 질문을 던지고 학생의 산문 작성을 거부하는 교수자가 경계를 정한 [[conversational-ai|챗봇]]을 순차적으로 배치했습니다. 고등학생 네 명이 AI의 수동적 소비자에서 산출물에 이의를 제기하는 평가자로 옮겨갔으며, 향상을 이끈 것은 무제한적 생성성이 아니라 전략적 제약이었습니다([[making-ai-annoying-constrained-writing-2026|Konradt, Boote & Taub (2026)]]).
+**사고를 보호하도록 도구를 제약하기.** 9주에 걸친 [[writing-education|논증적 글쓰기]] 설계는 질문을 던지고 학생의 산문 작성을 거부하는 교수자가 경계를 정한 [[conversational-ai|챗봇]]을 순차적으로 배치했습니다. 고등학생 네 명이 AI의 수동적 소비자에서 산출물에 이의를 제기하는 평가자로 옮겨갔으며, 향상을 이끈 것은 무제한적 생성성이 아니라 전략적 제약이었습니다([[making-ai-annoying-constrained-writing-2026|Konradt, Boote & Taub (2026)]]).
 
-**설계 지렛대로서의 루브릭 기반 프롬프트 설계.** [[yasar-llms-iterative-pedagogical-design-2026|Yaşar 등(2026)]]은 [[rubrics|루브릭]]이 인간의 교수법적 의도와 기계의 추론 사이의 매개 인터페이스로 기능함을 보여 주었습니다. 평가 기준을 고정된 도구가 아니라 수정 가능한 설계 산출물로 다루고 LLM과 반복적으로 함께 다듬었을 때, 학생 설계 과제에 대한 LLM-인간 일치도가 54.75%에서 81.25%로 높아졌습니다. LLM용으로 설계된 루브릭은 정밀성과 유연성 사이의 균형을 잡아야 합니다. 너무 모호하면 자유로운 해석을 부르고, 너무 경직되면 모델을 패턴 매칭으로 전락시킵니다. 역할을 인식하는 프롬프트 설계(강사, 동료 검토자, 연구비 검토자)는 서로 다른 평가적 피드백을 산출했습니다. 이는 루브릭 엔지니어링이 AI 평가 행위를 규정하는 구체적인 학습 설계 실천임을 뜻하며, 인간 참여형 감독은 필수적으로 남습니다.
+**설계 지렛대로서의 루브릭 기반 프롬프트 설계.** [[yasar-llms-iterative-pedagogical-design-2026|Yaşar 등(2026)]]은 [[rubrics|루브릭]]이 인간의 교수법적 의도와 기계의 추론 사이의 매개 인터페이스로 기능함을 보여 주었습니다. 평가 기준을 고정된 도구가 아니라 수정 가능한 설계 산출물로 다루고 LLM과 반복적으로 함께 다듬었을 때, 학생 설계 과제에 대한 LLM-인간 일치도가 54.75%에서 81.25%로 높아졌습니다. LLM용으로 설계된 루브릭은 정밀성과 유연성 사이의 균형을 잡아야 합니다. 너무 모호하면 자유로운 해석을 부르고, 너무 경직되면 모델을 패턴 매칭으로 전락시킵니다. 역할을 인식하는 프롬프트 설계(강사, 동료 검토자, 연구비 검토자)는 서로 다른 평가적 [[feedback|피드백]]을 산출했습니다. 이는 루브릭 엔지니어링이 AI 평가 행위를 규정하는 구체적인 학습 설계 실천임을 뜻하며, 인간 참여형 감독은 필수적으로 남습니다.
 
 **수업 설계를 위한 AI 에이전트**는 이 분야를 [[agentic-ai|에이전트형 AI]]로 확장합니다. **[[jeon-isd-agent-bench-2026|ISD-Agent-Bench]]**는 LLM 기반 수업 설계 에이전트를 평가하기 위한 최초의 표준화되고 이론에 기반한 벤치마크입니다. 그 25,795개 시나리오로 이루어진 Context Matrix(51개 맥락 변수 × ADDIE의 33개 ISD 하위 단계)는 고전적 ISD 프레임워크(ADDIE, Dick & Carey, Rapid Prototyping ISD)에 기반한 에이전트가 이론에 기반하지 않은 에이전트를 능가함을 보여 주며, 수업 설계가 일반적인 프롬프트 과제가 아니라 구조화된 학문 분야임을 경험적으로 검증합니다. 에이전트는 설계의 *제작자*일 뿐 아니라 *비평가*이기도 합니다. [[ai-web-agents-lesson-design-2025|Wang, Mitchell & Piech (2025)]]는 학생처럼 다단계 온라인 수업을 탐색하는 단일 자율 웹 에이전트를 사용하여 실제 학습자가 참여하기 *전에* 학습 설계를 평가합니다. 이 에이전트가 기술한 [[student-experience|학습자 경험]]은 초보자가 이탈할 지점을 예측하고 실행 가능한 설계 피드백을 드러내며, 모든 기준선은 물론 시뮬레이션된 학습자 집단보다도 뛰어난 성과를 냈습니다. 이는 출시 전 에이전트 평가를 인간의 설계 반복에 대한 저비용 보완으로 자리매김합니다. **[[wang-multi-agent-systems-learning-designers-2025|Wang 등 (2025)]]**와 **[[instructional-agents-multi-agent-course-gen|Instructional Agents]]**는 수업 설계 모형을 중심으로 역할 기반 에이전트를 조율하는 다중 에이전트 프레임워크를 탐구하고, **[[ai-tpack-teacher-multi-agent-workflow|AI-TPACK]]**는 교수자와 에이전트가 기술적·교수법적·내용 지식을 어떻게 함께 적용하는지를 살핍니다. 이 작업은 수업 설계를 [[benchmark|벤치마킹]], [[ai-ed-evaluation|평가]], 그리고 대규모의 [[curriculum-design|교육과정]] 설계에 연결합니다.
 
@@ -108,7 +108,7 @@ Aila 시험은 그 양상에 계획 시간 수치를 붙입니다. 무작위 배
 
 설계 지렛대가 실제로 얼마나 사용되는지는 측정할 수 있습니다. 2019년부터 2023년까지 교육용 챗봇에 관한 71편의 실증 연구를 체계적으로 검토한 결과, 82%가 자신의 설계를 공식적인 교육 이론이나 학습 이론에 닻을 대지 않은 채 배포되었습니다. 이는 근거 없는 설계가 고립된 제품의 속성이 아니라 배포된 분야의 속성임을 뜻하며, 교수법을 모형의 재량에 맡기는 대신 작업 흐름에 부호화해야 하는 이유가 됩니다([[tan-learning-companion-critical-reasoning-2026|Tan, 2026]]).
 
-## 설계자와 개발자를 위한 실천적 지침
+## 실천을 위한 함의
 
 AI 지원 학습 경험을 만드는 수업 설계자, 강좌 개발자, 엔지니어에게 이 지식베이스의 발견은 실행 가능한 실천으로 옮겨집니다. 실천 자체에 앞서 하나의 경계를 표시할 가치가 있습니다. 이 페이지가 말하는 학습 설계는 알려진 학습자 집단을 위한 강좌의 설계이며, 설계자가 만나 보지 못할 사람들이 가르치는 많은 강좌가 사용할 제품에 같은 원칙을 새기는 일은 [[educational-technology-developers|교육 소프트웨어 개발자]]의 작업입니다. 거기서는 기본값, 설정 가능성, 문서화가 교수법적 무게를 지닙니다.
 
@@ -130,7 +130,7 @@ AI 지원 학습 경험을 만드는 수업 설계자, 강좌 개발자, 엔지�
 Fowlin 등(2026)은 AI가 어디에 들어갈지를 결정하는 실행적 방법을 더합니다. 활동을 독립적으로 하는 편이 나은 부분과 AI와 결합하는 편이 나은 부분으로 풀어 헤치고, 그 분할에서 교육자의 판단을 중심에 남겨 두는 것입니다([[fowlin-operationalizing-learning-principles-ai|Fowlin 등(2026)]]).
 
 **콘텐츠를 추적 가능하고 검토 가능하게 만듭니다.** AI의 산출물이 학습자에게 닿기 전에 인간 설계자가 검토하고 바로잡을 수 있게 하고, 왜 이 콘텐츠를 이 순서에 두는지라는 교수법적 근거를 살펴볼 수 있도록 AI 생성을 구조화하십시오. 이는 품질과 [[trust|신뢰]]를 잠식하는 생성식 교수의 불투명성 우려를 함께 다룹니다.([[bridging-instructional-design-framework-math|Castillo Ventura 등, 2026]])([[cotal-formative-assessment-scoring-2026|CoTAL]])
-- **AI가 생성한 미디어는 합성 후가 아니라 대본 단계에서 검토합니다.** PedaCo는 렌더링 이전에 교수법적 오류를 고치기 쉬운 대본에 교육자의 검토를 놓습니다. 수업적 타당성 평점은 3.07에서 3.86으로 높아졌고, 자동화된 합성 후 층위는 다섯 가지 차원 중 두 가지만 개선했습니다([[ai-video-dual-gatekeeping-2026|Kim, Baek & Kwak (2026)]]).
+- **AI가 생성한 미디어는 합성 후가 아니라 대본 단계에서 검토합니다.** PedaCo는 렌더링 이전에 교수법적 오류를 고치기 쉬운 대본에 교육자의 검토를 놓습니다. 수업적 타당성 평점은 3.07에서 3.86으로 높아졌고, 자동화된 합성 후 층위는 다섯 가지 차원 중 두 가지만 개선했습니다([[ai-video-dual-gatekeeping-2026|Kim, Baek, and Kwak (2026)]]).
 
 **처음부터 [[accessibility|접근성]]를 염두에 두고 설계합니다.** 다양한 학습자를 섬기도록 AI 도구와 AI가 생성한 자료를 만들 때 [[universal-design-for-learning|UDL]] 원칙을 적용하고, 접근성을 사후에 덧붙이지 마십시오.([[ludia-udl-ai-thought-partner-2026|LUDIA]])
 
@@ -147,7 +147,7 @@ Fowlin 등(2026)은 AI가 어디에 들어갈지를 결정하는 실행적 방�
 
 Zhang과 동료들의 종합에서 기술보다 설계가 효과를 더 크게 조절합니다. 같은 GenAI 역량이 학습자가 주도할 때 g = 0.92를, 그것이 자율적으로 작동할 때 g = 0.34를 냈습니다. 따라서 상호작용 방식은 도구의 속성이 아니라 설계 결정입니다([[zhang-genai-l2-learning-meta-analysis-2026|Zhang 등, 2026]]).
 
-**성찰 학습 설계-감사 순환.** [[bubnys-sustainable-ai-reflective-learning-2026|Bubnys et al. (2026)]]은 SAREL을 제안합니다. 성찰할 역량과 AI가 아닌 비교 조건을 명세하고, [[agency|학습자의 통제]]와 동등한 접근 가능한 경로를 배정하고, 성찰과 검증을 요구하고, 형평성·작업량·자원 사용과 함께 학습을 평가하고, 그 증거를 재설계로 되돌리는 것입니다. 이는 AI 지원 성찰을 채택의 가정된 이득이 아니라 비교적 설계 문제로 유지하는 방법입니다. 다섯 단계는 검증되지 않은 저자 제안으로, 시험된 방법이 아니라 올바른 질문을 구성하기 위해 제시됩니다.
+**성찰 학습 설계-감사 순환.** [[bubnys-sustainable-ai-reflective-learning-2026|Bubnys et al. (2026)]]은 SAREL을 제안합니다. 성찰할 역량과 AI가 아닌 비교 조건을 명세하고, [[agency|학습자의 통제]]와 동등한 접근 가능한 경로를 배정하고, [[reflection|성찰]]과 검증을 요구하고, 형평성·작업량·자원 사용과 함께 학습을 평가하고, 그 증거를 재설계로 되돌리는 것입니다. 이는 AI 지원 성찰을 채택의 가정된 이득이 아니라 비교적 설계 문제로 유지하는 방법입니다. 다섯 단계는 검증되지 않은 저자 제안으로, 시험된 방법이 아니라 올바른 질문을 구성하기 위해 제시됩니다.
 
 **강좌 위와 아래의 수준을 위해 설계하십시오.** 강좌는 더 큰 시스템 속의 한 수준입니다. 그 안의 학습자들은 [[prior-knowledge|선행 지식]]과 교실 밖의 의무를 가지고 도착하고, 그것을 둘러싼 기관은 작업량·조달·평가 규칙을 정합니다. [[learning-environments-as-systems|학습 환경으로서의 시스템]]은 그 수준들을 상호작용하는 것으로 다루는 태도를 가리키므로, 강좌 수준에서 고른 도구는 마치 강좌가 닫혀 있는 것처럼 평가되지 않고 기관의 제약과 학습자의 실제 상황에 대고 점검됩니다.
 

@@ -1,7 +1,7 @@
 ---
 title: "창의적 글쓰기"
 created: "2026-12-11T14:35:00-05:00"
-updated: "2026-12-12T14:33:10-05:00"
+updated: "2026-12-20T03:18:51-05:00"
 type: concept
 foundations: [ai-literacy]
 pedagogy: [scaffolding]
@@ -14,7 +14,7 @@ connected_concepts: [writing-education, composition, technical-and-professional-
 connected_articles: [chatgpt-authorship-creative-writing-2024, creative-ai-writing-japanese-fiction-2026, online-poetry-writing-secondary-2024, handwritten-diary-ai-companions-2026]
 confidence: medium
 translation_of: concepts/creative-writing
-source_updated: "2026-12-12T04:07:28-05:00"
+source_updated: "2026-12-15T17:05:00-05:00"
 translation_note: "영어 페이지의 자동 번역이며, 아직 원어민의 검수를 받지 않았습니다."
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
@@ -37,11 +37,11 @@ ai_assist:
 
 ## 들어가며
 
-창의적 글쓰기는 기법의 교육입니다. 소설, 시, 그리고 둘 모두에 응답하는 워크숍이며, 다른 것들과는 다른 증거로 평가가 이루어지는 [[writing-education|쓰기]] 교육의 한 갈래입니다. 그 평가는 [[composition|작문]]과 다른 방식으로 이루어지며, 그 차이가 여기서 중요합니다. 논증적 에세이는 추론이 성립하는지로 판정되고, 시는 선택이 작가 자신의 것인지 그리고 그것이 작동하는지로 판정됩니다. 두 판정 모두 독자가 내리지만, 독자가 누구의 선택을 읽고 있는지 알 수 없을 때 무너지는 것은 두 번째뿐입니다.
+창의적 글쓰기는 기법의 교육입니다. 소설, 시, 그리고 둘 모두에 응답하는 워크숍이며, 다른 것들과는 다른 증거로 [[assessment|평가]]가 이루어지는 [[writing-education|쓰기]] 교육의 한 갈래입니다. 그 평가는 [[composition|작문]]과 다른 방식으로 이루어지며, 그 차이가 여기서 중요합니다. 논증적 에세이는 추론이 성립하는지로 판정되고, 시는 선택이 작가 자신의 것인지 그리고 그것이 작동하는지로 판정됩니다. 두 판정 모두 독자가 내리지만, 독자가 누구의 선택을 읽고 있는지 알 수 없을 때 무너지는 것은 두 번째뿐입니다.
 
 기법은 또한 교과목이 가르칠 수 있는 [[creativity|창의성]]의 일부이며, 그래서 기법을 공급하는 도구가 다른 장르보다 이 장르를 더 흔듭니다. 아래의 증거가 계속해서 찾아내는 단층선이 바로 이것입니다. [[generative-ai|생성형 AI]]는 장르의 관습적 표면 — 단편소설의 문체, 서정시의 형태 — 에 매우 능하며, 그것은 워크숍에서 가장 경험이 적은 작가들이 씨름하는 층이자 작가와 작가를 가장 적게 구별하는 층입니다. 그 결과는 판정된 품질은 높이면서 글쓰기를 읽을 만하게 만들었던 변이를 평평하게 만드는 장르입니다.
 
-여기 있는 네 연구 중 셋은 대학 워크숍이 아니라 학령기 작가를 다룹니다. 그것은 틀 짓기의 선택이 아니라 증거의 한계이며, 글의 끝에서 분명히 밝힙니다.
+여기 있는 네 연구 중 셋은 [[higher-ed|대학]] 워크숍이 아니라 학령기 작가를 다룹니다. 그것은 틀 짓기의 선택이 아니라 증거의 한계이며, 글의 끝에서 분명히 밝힙니다.
 
 ## 증거가 보여 주는 것
 

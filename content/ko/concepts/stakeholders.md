@@ -1,14 +1,14 @@
 ---
 title: AI 교육의 이해관계자
 created: "2026-08-19T17:50:00-04:00"
-updated: "2026-12-10T19:06:17-05:00"
+updated: "2026-12-20T03:18:51-05:00"
 type: concept
 foundations: [ai-literacy, learning-design, teacher-role]
 audience: [instructors, learners, administrators]
 level: [higher ed, k 12]
 confidence: high
 translation_of: concepts/stakeholders
-source_updated: "2026-12-04T10:35:49-05:00"
+source_updated: "2026-12-15T07:57:47-05:00"
 translation_note: "영어 페이지의 자동 번역이며, 아직 원어민의 검수를 받지 않았습니다."
 contributors: [editor]
 ai_assist:
@@ -26,7 +26,7 @@ connected_articles: [genai-student-experiences-uk-he-survey-2026, ai-uk-higher-e
 
 *영어 페이지의 자동 번역이며, 아직 원어민의 검수를 받지 않았습니다.*
 
-> **이해관계자** — [[ai-education|교육에서의 인공지능]]에 참여하고, 그 영향을 받으며, 그에 대해 책임을 지는 다양한 인간 이해관계자를 가리키며, 이 지식베이스가 '행위자가 누구인지'를 다루는 상위 개념입니다. [[ai-education|교육에서의 인공지능]]은 다중 이해관계자 분야입니다. AI를 사용하는 학습자, AI를 교수에 접목하는 [[teacher-role|교수자]]와 [[educational-development|교수진]], AI를 관리하는 [[administrator|관리자]], AI를 중심으로 학습 경험을 설계하는 수업 설계자, 그리고 AI를 규제하는 정책 입안자가 여기에 해당합니다. 각 집단은 서로 다른 요구, 역량, 역할, 관점을 지니며, 지식베이스는 이들을 AI 도구가 설계되고 도입되고 평가되는 인간적 맥락으로 다룹니다.
+> **이해관계자** — [[ai-education|교육에서의 인공지능]]에 참여하고, 그 영향을 받으며, 그에 대해 책임을 지는 다양한 인간 이해관계자를 가리키며, 이 지식베이스가 '행위자가 누구인지'를 다루는 상위 개념입니다. [[ai-education|교육에서의 인공지능]]은 다중 이해관계자 분야입니다. AI를 사용하는 [[learners|학습자]], AI를 교수에 접목하는 [[teacher-role|교수자]]와 [[educational-development|교수진]], AI를 관리하는 [[administrator|관리자]], AI를 중심으로 학습 경험을 설계하는 수업 설계자, 그리고 AI를 규제하는 정책 입안자가 여기에 해당합니다. 각 집단은 서로 다른 요구, 역량, 역할, 관점을 지니며, 지식베이스는 이들을 AI 도구가 설계되고 도입되고 평가되는 인간적 맥락으로 다룹니다.
 
 ## 생각해 볼 질문들
 
@@ -67,7 +67,7 @@ connected_articles: [genai-student-experiences-uk-he-survey-2026, ai-uk-higher-e
 
 정체성은 이해관계자 지형의 인간적 닻입니다. 즉 각 집단에 대해 AI가 지탱해야 할(무너뜨려서는 안 될) 것이며, 서로 별개인 듯한 역할 페이지들을 연결하는 구성 개념입니다. 특히 [[learner-identity|학습자 정체성]], [[agency|학습자 주체성]], [[teacher-role|교수]]가 그렇습니다. agency가 *통제*의 문제이고 정체성이 *자아*의 문제인 만큼, AI 설계는 둘 다를 보존해야 합니다. 곧 자신의 학습에 대한 통제와, 그 분야에서 자신이 누구인지에 대한 저자로서의 확고한 감각을 말입니다.
 
-## 교육에서의 인공지능을 위한 함의
+## 실천을 위한 함의
 
 - **전체 이해관계자 집합을 염두에 두고 설계하기:** 효과적인 [[ai-education|교육에서의 인공지능]]은 학습자를 섬기고, 교수자를 지원하며, 관리자에게 정보를 제공하고, 정책과 조화를 이루어야 합니다. 한 집단만 최적화해서는 안 됩니다.
 - **역할별 역량을 쌓기:** 교수자, 학생, 설계자, 리더는 각자에 맞춘 AI 리터러시와 지원이 필요합니다([[ai-literacy|AI 리터러시]], [[teacher-ai-competency|교수자의 AI 역량]], [[educational-development|교육 개발]] 참고).

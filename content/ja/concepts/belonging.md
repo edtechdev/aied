@@ -9,9 +9,9 @@ confidence: medium
 connected_concepts: [learner-identity, student-engagement, well-being, motivation, collaborative-learning, group-work, equity-in-ai-education, student-support-and-success, human-ai-collaboration, anxiety-and-stress]
 connected_articles: [genai-student-belonging-mathematics-2026, xu-ses-ai-schoolwork-adolescents-2026, nixon-social-cost-ai-teammate-2026, studente-chatbot-design-international-students-2026, ampt-math-personalization-genai-2026, vu-perceived-tutor-identity-ai-human-2026, kondrashev-educator-ai-agent-communication-2026, liu-genai-sel-mapping-review-2026, folk-dunn-chatbot-companionship-loneliness-2026, ai-chatbot-collective-efficacy-collaborative-learning]
 created: "2026-11-28T18:50:00-05:00"
-updated: "2026-11-28T18:50:00-05:00"
+updated: "2026-12-20T03:18:51-05:00"
 translation_of: concepts/belonging
-source_updated: "2026-11-28T16:10:00-05:00"
+source_updated: "2026-12-15T07:57:47-05:00"
 translation_note: "英語ページの自動翻訳です。母語話者による確認はまだ行われていません。"
 contributors: [editor]
 ai_assist:
@@ -71,9 +71,9 @@ ai_assist:
 
 第三はタイミングである。[[studente-chatbot-design-international-students-2026|Studenteのインタビュー]]は共同体の形成を、学業の圧力がピークになる前の最初の数週間に置く。学期の中頃に予定された所属感への介入は、間違った月を狙っている。
 
-## 実践的な指針
+## 実践への含意
 
-- **人間的接触に予算を割く。** フィードバックの会話、少人数グループの声かけ、学生の名前を呼ぶことといった関係的な仕事を、AIが吸収してはならない授業の部分として扱い、何を自動化するかを決めるときにそう明言してください。
+- **人間的接触に予算を割く。** [[feedback|フィードバック]]の会話、少人数グループの声かけ、学生の名前を呼ぶことといった関係的な仕事を、AIが吸収してはならない授業の部分として扱い、何を自動化するかを決めるときにそう明言してください。
 - **教材に学生を表象する。** 個別化された問題の文脈と、学生自身の生活から引いた事例は、一般的な褒め言葉がしない所属感の仕事をする。
 - **グループワークの相互性を守る。** モデルがグループに加わるなら、限定された役割を与え、学生がただ生産しているだけでなく、互いに積み上げているかを確認してください。
 - **最初の一か月を見る。** 孤立の兆候を待つのではなく、とりわけ留学生と通学生のために、早い段階の共同体形成に労力を振り向けてください。

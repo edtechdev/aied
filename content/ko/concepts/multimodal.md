@@ -2,7 +2,7 @@
 connected_resources: [splatworks]
 title: 멀티모달 AI
 created: "2026-08-09T07:47:05-04:00"
-updated: "2026-12-12T14:22:51-05:00"
+updated: "2026-12-20T03:18:51-05:00"
 type: concept
 foundations: [ai-education, ai-literacy]
 technology: [generative-ai, intelligent-tutoring, llm, multimodal]
@@ -11,7 +11,7 @@ discipline: [stem education]
 level: [higher ed]
 confidence: high
 translation_of: concepts/multimodal
-source_updated: "2026-12-11T17:25:00-05:00"
+source_updated: "2026-12-18T11:04:00-05:00"
 translation_note: "영어 페이지의 자동 번역이며, 아직 원어민의 검수를 받지 않았습니다."
 contributors: [editor]
 ai_assist:
@@ -23,13 +23,13 @@ ai_assist:
     role: translation
     date: "2026-10-11"
     agent: hermes-agent
-connected_concepts: [generative-ai, llm, knowledge-graph, intelligent-tutoring, ai-literacy, prompt-engineering, feedback, assessment, educational-measurement, item-response-theory, student-modeling, socratic-method, scaffolding, ai-ed-evaluation, benchmark, higher-ed, equity-in-ai-education, privacy, stem-education, inclusive-learning, ai-technologies, virtual-and-augmented-reality, speech-and-voice-technologies, arts-and-media-education, sensor-and-gaze-analytics]
+connected_concepts: [generative-ai, llm, knowledge-graph, intelligent-tutoring, ai-literacy, prompt-engineering, feedback, assessment, educational-measurement, item-response-theory, student-modeling, socratic-method, scaffolding, ai-ed-evaluation, benchmark, higher-ed, equity-in-ai-education, privacy, stem-education, inclusive-learning, ai-technologies, virtual-and-augmented-reality, speech-and-voice-technologies, arts-and-media-education, sensor-and-gaze-analytics, ocr-handwriting-recognition]
 connected_articles: [elkington-human-centred-assessment-value-2026, burriss-multimodal-composition-critical-ai-literacy-2026, student-attention-estimation-fairness-2026, omniphys-multimodal-physics-benchmark-2026, drawedumath-vlm-struggling-students-2026, multimodal-learning-genai, syal-multimodal-dialogue-stem-2026, multimodal-ai-feedback-learning, multimodal-prompting-ai-literacy, multimodal-item-parameter-estimation-2026, ai-guided-learning-audiovideo-2026, multimodal-knowledge-graph-educational-reasoning, mllm-scientific-visualization-literacy, multimodal-affective-its-presentation, kar-mathbuddy-affective-math-tutoring-2025, llm-cognitive-diagnosis-handwritten-math, nuclear-diffusion-text-to-image-learning-2026, privacy-aware-classroom-incident-recognition-2026, genai-cybersecurity-ocr-multimodal-instruction-2025, cfes-p24-multimodal-slide-auditing-2026, ai-grading-handwritten-physics-2026, lu-ai-multimodal-writing-critical-thinking-2026, cvengros-grading-handwritten-chemistry-ai-2026, geovad-bench-visual-chain-of-thought-geometry-2026, muse-vlm-artistic-image-benchmark-2026, ai-assisted-physics-lab-report-assessment-2026, kim-ai-embodied-learning-review-2026, gao-homework-in-the-wild-mllm-perception-2026]
 ---
 
 *영어 페이지의 자동 번역이며, 아직 원어민의 검수를 받지 않았습니다.*
 
-> **멀티모달 AI** — 텍스트, 이미지, 오디오, 비디오, 구조화된 데이터를 아우르는 여러 양식의 내용을 처리하고, 이해하고, 생성하는 [[ai-technologies|AI 시스템]], 그리고 이 시스템들이 제기하는 교육적 질문들. [[ai-education|교육에서의 AI]]에서 멀티모달 AI는 서로 구별되는 세 가지 역할로 나타납니다. 학습자가 만들고 참여하는 *학습 내용*으로([[multimodal-learning-genai|멀티모달 학습]]), 도표와 그래프를 해석해야 하는 튜터링 시스템의 *능력 경계*로([[syal-multimodal-dialogue-stem-2026|멀티모달 튜터링]]), 그리고 이해를 평가하는 데 쓰이는 *평가 신호*로([[multimodal-item-parameter-estimation-2026|멀티모달 측정]]).
+> **멀티모달 AI** — 텍스트, 이미지, 오디오, 비디오, 구조화된 데이터를 아우르는 여러 양식의 내용을 처리하고, 이해하고, 생성하는 [[ai-technologies|AI 시스템]], 그리고 이 시스템들이 제기하는 교육적 질문들. [[ai-education|교육에서의 AI]]에서 멀티모달 AI는 서로 구별되는 세 가지 역할로 나타납니다. [[learners|학습자]]가 만들고 참여하는 *학습 내용*으로([[multimodal-learning-genai|멀티모달 학습]]), 도표와 그래프를 해석해야 하는 튜터링 시스템의 *능력 경계*로([[syal-multimodal-dialogue-stem-2026|멀티모달 튜터링]]), 그리고 이해를 평가하는 데 쓰이는 *평가 신호*로([[multimodal-item-parameter-estimation-2026|멀티모달 측정]]).
 
 ## 생각해 볼 질문들
 
@@ -52,10 +52,10 @@ AI에서 멀티모달성이란 텍스트만이 아니라 서로 다른 표상 �
 
 - **멀티모달 맥락에서의 [[ai-literacy|AI 리터러시]]**는 층을 이룹니다. 멀티모달 플랫폼에 대한 기초적 인식, 출력물의 중급적 공동 창작과 [[critical-thinking|비판적 평가]], 멀티모달 활동과 평가의 고급적 설계입니다.([[multimodal-learning-genai|Varga-Atkins et al., 2026]])
 - **멀티모달 프롬프트**는 그 자체로 요구가 큰 인식론적 실천입니다. 이미지뿐 아니라 텍스트에 프롬프트를 내는 학생들은 "텍스트에 내는 프롬프트 리터러시는 그림에 내는 것과 다르다"는 것을 발견합니다. 추상적 의미를 기계가 읽을 수 있는 멀티모달 프롬프트로 옮기는 것은 정밀한 시각 어휘를 요구하고, 시스템의 한계와 편향을 드러냅니다.([[multimodal-prompting-ai-literacy|Sofkova Hashemi, 2026]])
-- **멀티모달 평가**는 에세이에서 텍스트, 이미지, 오디오, 비디오를 결합한 결과물로 옮아가며, 교육자들은 학습자 자신의 생산을 대체하기보다 창작과 피드백에 AI로 [[scaffolding|비계]]를 댑니다.([[multimodal-learning-genai|Varga-Atkins et al., 2026]])
+- **멀티모달 평가**는 에세이에서 텍스트, 이미지, 오디오, 비디오를 결합한 결과물로 옮아가며, 교육자들은 학습자 자신의 생산을 대체하기보다 창작과 [[feedback|피드백]]에 AI로 [[scaffolding|비계]]를 댑니다.([[multimodal-learning-genai|Varga-Atkins et al., 2026]])
 - **양식 선택은 교육적 판단이며, 담는 그릇이 아니다.** [[elkington-human-centred-assessment-value-2026|Elkington (2026)]]은 서면, 구두, 디지털, 멀티모달 형식 가운데 선택하는 것이 학습자에게 무엇이 가능해지고 평가자에게 무엇이 보이게 되는지를 결정한다고 주장하며, 양식들 사이의 통제된 선택을 행정적 세부가 아니라 생성적 제약으로 간주합니다.
-- **학습자의 멀티모달 작성을 비판적 사고의 비계로 삼는 것은 상충 관계를 안습니다.** [[lu-ai-multimodal-writing-critical-thinking-2026|Lu et al. (2027)]]는 고학년 초등 학생들에게 서면 이야기를 AI가 생성한 이미지와 짧은 영상으로 바꾸게 한 것이 해석, 분석, 평가, 설명에서 지속적인 향상을 지원했지만 추론에서는 그렇지 않았음을 보여줍니다. 시각물이 이야기의 의미를 명시적으로 만들었기 때문에, 학생들은 텍스트만으로 암묵적 의미를 추론할 필요가 줄었다고 보고했습니다. 추론의 기회를 되살린 것은 멀티모달 도구가 아니라 또래 협력이었습니다. 멀티모달 AI가 의미 구성 파트너로서 지니는 가치는 따라서 차원에 특수하며, 외현화가 우회할 수 있는 추론적·[[self-regulated-learning|자기조절적]] 작업을 의도적으로 되돌려놓는 [[learning-design|교수 설계]]에 달려 있습니다.
-- **학습자의 멀티모달 [[composition|작성]]을 비판적 AI 리터러시로.** [[burriss-multimodal-composition-critical-ai-literacy-2026|Burriss et al. (2026)]]는 학생 22명(11학년)이 스스로 고른 AI [[ethics|윤리]] 문제에 대해 만든 90초에서 3분 길이의 영상 공익 광고를 분석합니다. 학교가 규제하는 노트북과 전자 "화장실 출입증"을 통한 감시, [[privacy|충분한 정보에 기반한 동의]], 그리고 처벌적 알고리즘적 고발입니다. 움직이는 이미지, 소리, 텍스트, 그리고 학생들 자신의 몸에 걸친 작성을 통해 실현된 [[critical-ai-literacy|비판적 AI 리터러시]]로서 말입니다. 일곱 편의 영상 모두에서 해악은 도구 단독이 아니라 인간-기계의 얽힘에서 비롯되는 것으로 그려졌습니다(의인화된 "AI 스토커"는 일곱 편 중 세 편에서 인간 배우가 연기했습니다). 그리고 18개의 단원 종료 응답 중 15개가 작성을 통해 AI 윤리에 대한 이해가 바뀌었다고 답했습니다. 저자들은 멀티모달 결과물이 비판적 역량을 *보여줄* 뿐 아니라 *전달*한다고 주장합니다. 생산적인 결과물, 성찰, 시민적 담론은 텍스트 전용 리터러시가 구조적으로 놓치는 [[assessment|평가]] 증거로 쓰일 수 있습니다.
+- **학습자의 멀티모달 작성을 비판적 사고의 비계로 삼는 것은 상충 관계를 안습니다.** [[lu-ai-multimodal-writing-critical-thinking-2026|Lu et al. (2027)]]는 고학년 초등 학생들에게 서면 이야기를 AI가 생성한 이미지와 짧은 영상으로 바꾸게 한 것이 해석, 분석, 평가, 설명에서 지속적인 향상을 지원했지만 추론에서는 그렇지 않았음을 보여줍니다. 시각물이 이야기의 의미를 명시적으로 만들었기 때문에, 학생들은 텍스트만으로 암묵적 의미를 추론할 필요가 줄었다고 보고했습니다. 추론의 기회를 되살린 것은 멀티모달 도구가 아니라 [[collaborative-learning|또래 협력]]이었습니다. 멀티모달 AI가 의미 구성 파트너로서 지니는 가치는 따라서 차원에 특수하며, 외현화가 우회할 수 있는 추론적·[[self-regulated-learning|자기조절적]] 작업을 의도적으로 되돌려놓는 [[learning-design|교수 설계]]에 달려 있습니다.
+- **학습자의 멀티모달 [[composition|작성]]을 비판적 AI 리터러시로.** [[burriss-multimodal-composition-critical-ai-literacy-2026|Burriss et al. (2026)]]는 학생 22명(11학년)이 스스로 고른 AI [[ethics|윤리]] 문제에 대해 만든 90초에서 3분 길이의 영상 공익 광고를 분석합니다. 학교가 규제하는 노트북과 전자 "화장실 출입증"을 통한 감시, [[privacy|충분한 정보에 기반한 동의]], 그리고 처벌적 알고리즘적 고발입니다. 움직이는 이미지, 소리, 텍스트, 그리고 학생들 자신의 몸에 걸친 작성을 통해 실현된 [[critical-ai-literacy|비판적 AI 리터러시]]로서 말입니다. 일곱 편의 영상 모두에서 해악은 도구 단독이 아니라 인간-기계의 얽힘에서 비롯되는 것으로 그려졌습니다(의인화된 "AI 스토커"는 일곱 편 중 세 편에서 인간 배우가 연기했습니다). 그리고 18개의 단원 종료 응답 중 15개가 작성을 통해 AI 윤리에 대한 이해가 바뀌었다고 답했습니다. 저자들은 멀티모달 결과물이 비판적 역량을 *보여줄* 뿐 아니라 *전달*한다고 주장합니다. 생산적인 결과물, [[reflection|성찰]], 시민적 담론은 텍스트 전용 리터러시가 구조적으로 놓치는 [[assessment|평가]] 증거로 쓰일 수 있습니다.
 
 ### 2. 멀티모달 튜터링과 능력 경계
 
@@ -87,10 +87,10 @@ LLM 기반 튜터가 의미가 그래프, 힘의 도표, 개요도, 또는 표�
 - **구성 인식과 비교 판단은 분리 가능한 기술입니다.** [[cfes-p24-multimodal-slide-auditing-2026|Ma et al. (2026)]]는 멀티미디어 학습 원리 여섯 개를 가역적인 슬라이드 수정과 시각적 등가성 대조군으로 표현하고, 두 모델이 모든 연산, 원리, 수리를 복원했으나(8/8) 심각도 보정은 완전히 실패했다는 사실을 발견합니다(0/8) — 종합 점수는 어느 층이 실패하는지를 감춥니다.
 
 - **공정성 향상은 검증을 통해 존재하게 될 수 있습니다.** 멀티모달 주의 추정기는 시각 전용 기준선을 겨우 근소하게 이겼고, 그것의 성별 표적 MAE-격차 정규화 장치는 검증 격차를 0.02에서 0.005로 줄였으나 보류된 피험자에서는 격차와 최악 집단 오류를 늘렸습니다 — 따라서 배치 전에 하위집단 인식적이고 반복되는 피험자 수준의 검증이 요구됩니다([[student-attention-estimation-fairness-2026|Fragkiadakis et al. (2026)]]).
-- **멀티모달 채점은 문항 수준 채점이 뒤처지는 곳에서도 선발 결과를 재현할 수 있습니다.** 손으로 쓴 올림피아드와 대학 페이지 10,364장을 채점하며, 한 LLM은 심사위원 총점과 r = 0.93–0.96으로 일치했고 같은 다섯 학생을 올림피아드 팀에 배치했으나, 부분 일치는 70%에 이르렀습니다. 기록된 채점자가 아니라 제2 독자의 증거입니다([[ai-grading-handwritten-physics-2026|Pathak et al. (2026)]]).
+- **멀티모달 채점은 문항 수준 채점이 뒤처지는 곳에서도 선발 결과를 재현할 수 있습니다.** 손으로 쓴 올림피아드와 [[higher-ed|대학]] 페이지 10,364장을 채점하며, 한 LLM은 심사위원 총점과 r = 0.93–0.96으로 일치했고 같은 다섯 학생을 올림피아드 팀에 배치했으나, 부분 일치는 70%에 이르렀습니다. 기록된 채점자가 아니라 제2 독자의 증거입니다([[ai-grading-handwritten-physics-2026|Pathak et al. (2026)]]).
 - **도표 생성은 능력의 최전선이지 해결된 것이 아닙니다.** 멀티모달 출력을 채점하는 15,246문항 물리 벤치마크에서 구조화된 물리 도표를 합성하거나 수정하는 것이 답변하는 것보다 더 어웠고, 주요 모델들은 엄격한 숙달의 70% 아래에 머물렀습니다 — 이는 시각적 *생산*이 시각적 *이해*에 뒤처진다는 증거입니다([[omniphys-multimodal-physics-benchmark-2026|Chen et al., 2026]]).
 
-멀티모달성에는 두 번째 의미가 있습니다. 내용이 아니라 학습자의 몸에서 오는 신호를 융합하는 것입니다. 시선 추적, EEG, 피부 전도 활동, 심박 변이도, 카메라 자세가 주의, 참여, 인지 부하의 추정치에 입력됩니다. 그 감지 갈래는 [[sensor-and-gaze-analytics|센서 및 시선 분석]]에 있으며, 그 타당성과 동의 문제는 멀티모달 내용이 제기하는 것과 같지 않습니다.
+멀티모달성에는 두 번째 의미가 있습니다. 내용이 아니라 학습자의 몸에서 오는 신호를 융합하는 것입니다. 시선 추적, EEG, 피부 전도 활동, 심박 변이도, 카메라 자세가 주의, 참여, [[cognitive-load-theory|인지 부하]]의 추정치에 입력됩니다. 그 감지 갈래는 [[sensor-and-gaze-analytics|센서 및 시선 분석]]에 있으며, 그 타당성과 동의 문제는 멀티모달 내용이 제기하는 것과 같지 않습니다.
 
 ## 언어와 접근 가능한 학습을 위한 멀티모달 AI
 
@@ -103,8 +103,12 @@ LLM 기반 튜터가 의미가 그래프, 힘의 도표, 개요도, 또는 표�
 3. **인간의 의미 구성을 보존하기.** 멀티모달 AI는 학습자 자신이 양식에 걸쳐 의미를 구성하고 평가하는 것을 증강해야지 대체해서는 안 됩니다.([[multimodal-learning-genai|Varga-Atkins et al., 2026]])
 4. **평가를 멀티모달 타당성으로 확장하기.** AI가 멀티모달 결과물을 채점하거나 생성할 때 [[assessment-validity|평가 타당성]], 편향, 신뢰성을 검토해야 합니다.([[multimodal-item-parameter-estimation-2026|Ormerod et al., 2026]])([[ai-ed-evaluation|교육 분야 AI 개입 평가]])
 5. **형평성과 프라이버시를 지켜보기.** 이미지가 풍부한 문제에서의 불안정한 지원과 멀티모달 감시의 데이터 요구는 모두 형평성과 프라이버시 함의를 안습니다.([[syal-multimodal-dialogue-stem-2026|Syal et al., 2026]])([[privacy-aware-classroom-incident-recognition-2026|Parmar et al., 2026]])
-6. **파이프라인을 내용에 맞추기.** 한 사이버보안 실험 도우미의 멀티모달 LLM은 밀도 높은 시각 슬라이드를 더 잘 다루었고, OCR+LLM 파이프라인은 텍스트 중심 슬라이드에서 현저히 낮은 계산 비용으로 비교 가능한 교수적 가치를 제공했습니다.([[genai-cybersecurity-ocr-multimodal-instruction-2025|Patel et al. (2025)]])
+6. **파이프라인을 내용에 맞추기.** 한 사이버보안 실험 도우미의 멀티모달 LLM은 밀도 높은 시각 슬라이드를 더 잘 다루었고, [[ocr-handwriting-recognition|OCR]]+LLM 파이프라인은 텍스트 중심 슬라이드에서 현저히 낮은 계산 비용으로 비교 가능한 교수적 가치를 제공했습니다.([[genai-cybersecurity-ocr-multimodal-instruction-2025|Patel et al. (2025)]])
 7. **여러 스트림을 모으는 것은 그것들을 통합하는 것이 아닙니다.** AI-[[embodied-learning|구현된 학습]] 연구 23편에 대한 검토는 멀티모달 작업을 세 수준으로 나눴습니다. 병렬로 수집된 스트림, 공유 타임라인에 정렬된 스트림, 학습자의 상태를 추정하는 하나의 모델 안에서 융합된 스트림입니다. 대부분의 연구는 첫 수준에 있었고, 이미지와 텍스트, 또는 움직임과 텍스트를 결합하면서도 둘을 실제로 잇지는 않았습니다. 한 연구는 얼굴 정서, 시선, 얼굴 탐지를 사후에 정렬했고, 융합에 가장 가까운 접근은 손목밴드와 골격 신호로부터 마르코프 과정으로 관절 상태를 모형화했으나 세션 이후에 실행되어 학습자가 받는 피드백에는 관여하지 않았습니다. 검토된 어떤 시스템도 사용 중에 입력을 융합하지 않았습니다([[kim-ai-embodied-learning-review-2026|Kim and Han (2026)]]).
+
+## 실천을 위한 함의
+
+교수자는 도표 중심 튜터링에서 시각적 근거 확인 지점을 요구할 수 있습니다. 시스템이 풀기 전에 무엇을 어디에서 보는지 서술하고 학생이 잘못 읽은 부분을 고치게 할 수 있습니다. 평가 설계자는 그림과 도표의 멀티모달 채점이 무작위보다 낮은 반면 텍스트 답안은 안정적으로 채점되므로, 그래픽 문항을 인간 검토로 보내고 최종 성적은 교수자가 갖게 할 수 있습니다. 교육과정 설계자는 한 분야의 깊은 개념 이해를 만드는 이미지 풍부한 문제에서 정확도가 떨어지므로 AI 지원이 가장 약한 지점을 표시할 수 있습니다. 교사 교육자는 양식별 프롬프팅, 즉 양식 간 일관성과 생성된 시각·청각 산출물의 비판적 평가를 가르칠 수 있습니다. 연구자는 전체 모델에 대한 집계 벤치마크 점수를 수입하기보다 강좌가 실제로 쓰는 이미지에 대해 차원 수준으로 멀티모달 도구를 검증할 수 있습니다. 관리자는 교실 감지의 타당성과 동의 문제가 멀티모달 내용이 제기하는 것과 다르므로, 도입 전에 동의와 프라이버시 검토를 요구할 수 있습니다.
 
 ## 흔한 오해
 
@@ -115,3 +119,5 @@ LLM 기반 튜터가 의미가 그래프, 힘의 도표, 개요도, 또는 표�
 **"멀티모달 능력은 하나의 사다리이므로, 전반적으로 최고인 모형이 이미지가 많은 과제에서도 최고다."** 능력은 과제 특수적이며, 일반 [[benchmark|벤치마크]]에서 앞서는 모형이 힘 도표에서는 뒤처질 수 있습니다. 이미지가 많은 학문에서 관련 시험은 의미가 그림에 담긴 시험입니다.
 
 **"텍스트 전용 튜터링의 한계는 [[curriculum-design|교육과정]] 문제가 아니라 성가신 일이다."** 도표가 곧 문제인 학문, 즉 물리, 화학, 기하, 공학, 의학에서 텍스트 전용 튜터의 역량 경계는 평가되는 내용의 가장자리가 아니라 그 내용을 가로질러 놓입니다.
+
+**"모델이 답을 맞혔으니 질문을 제대로 읽었을 것입니다."** 같은 문제를 깨끗한 디지털 사본과 학생의 휴대전화 사진으로 제시해 보십시오. 모델에게 어느 버전을 풀든 먼저 어떤 기호들이 함께 묶이는지 보여 달라고 요청하십시오. [[gao-homework-in-the-wild-mllm-perception-2026|Gao와 동료들]]은 모델이 사진 속 공간적 관계를 자주 오독한다는 것을 발견했습니다.

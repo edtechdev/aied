@@ -1,7 +1,7 @@
 ---
 title: メタ認知
 created: "2026-10-10T22:45:45-04:00"
-updated: "2026-12-10T20:01:30-05:00"
+updated: "2026-12-20T03:18:51-05:00"
 type: concept
 foundations: [ai-literacy]
 pedagogy: [metacognition, scaffolding, self-regulated-learning]
@@ -12,7 +12,7 @@ connected_resources: [student-guide-to-ai]
 audience: [learners]
 level: [k 12, higher ed]
 confidence: high
-source_updated: "2026-12-04T10:35:49-05:00"
+source_updated: "2026-12-19T10:51:21-05:00"
 translation_of: concepts/metacognition
 translation_note: "英語ページの自動翻訳です。母語話者による確認はまだ行われていません。"
 contributors: [editor]
@@ -27,6 +27,7 @@ ai_assist:
     agent: hermes-agent
 connected_concepts: [pedagogical-patterns, learners, self-regulated-learning, self-assessment, cognitive-offloading, scaffolding, agentic-ai, formative-assessment, ai-literacy, retrieval-spacing-interleaving, cognitive-surrender, reflection, executive-function]
 connected_articles: [agentic-ai-pedagogical-best-practice-2026, ai-advice-suppresses-ikt-suspension-2026, ai-cognitive-partner-reflective-thought-2026, ai-making-us-stupid, ai-metacognition-stem-review, ai-metacognition-three-level-meta-analysis-2026, alatoai-ai-learning-environments-self-regulation-2026, braun-cognitive-dormancy-ai-affordances-2026, chen-automated-scoring-interpreting-self-regulated-learning-2026, clerc-ai-literacy-workshop-llm-regulation-2026, cognitive-offloading-metacognitive-review-2026, cognitive-offloading-speedup-illusion, cui-motivation-roles-metacognitive-genai-2026, dang-human-ai-collaboration-competency-2026, davor-ai-supported-learning-higher-order-outcomes-2026, du-yuan-epistemic-dependence-2026, fan-metacognitive-offloading-sync-model-2026, guo-overreliance-genai-feedback-2026, haiml-human-centered-ai-metacognitive-model-2026, hoppe-teachers-diagnostic-skills-ai-formative-assessment-2026, huang-multi-agent-self-regulated-learning-cs-2026, idea-framework-metacognitive-genai-2026, iqbal-human-genai-support-essay-revision-2026, karaki-think-aloud-ethical-genai-2026, kim-ai-productive-failure-adult-2026, layer-sensitive-cognitive-offloading-writing-2026, llm-interaction-depth-task-quality-recall-2026, lodge-loble-cognitive-offloading-2026, lukesova-clue-before-correction-2026, melanou-genai-learning-dynamics-longitudinal-2026, metacognitive-ownership-human-ai-regulation-2026, metacognitive-processes-genai-interaction-logs-2026, metacognitive-training-ai-socratic-scaffolding-preservice-2026, metacognitive-training-optimal-cognitive-offloading-2026, metacognitively-discordant-completion-genai-2026, miles-prompt-literacy-human-centered-genai-framework-2026, pedagogy-ai-mistakes, ren-metacognitive-awareness-genai-reliance-2026, roberts-triggers-regulation-agent-supported-collaborative-learning-2026, sidorkin-extended-executive-cognition-2025, skill-sustaining-reliance-reflective-ai-engagement-2026, stanford-evidence-base-ai-k12-2026, student-ai-interaction-consecutive-interpreting-2026, viberg-efficiency-effectiveness-srl-llm-help-seeking-2026, wang-genai-novice-learner-learning-by-teaching-2026, wilder-adhd-ai-interview-eye-tracking-2025, xiao-metacognitive-disengagement-knowledge-innovation-2026, yu-verification-without-criteria-2026, liu-xin-cai-genai-self-explanation-2026]
+connected_podcasts: [the-async-vacuum]
 ---
 
 *英語ページの自動翻訳です。母語話者による確認はまだ行われていません。*
@@ -43,7 +44,7 @@ connected_articles: [agentic-ai-pedagogical-best-practice-2026, ai-advice-suppre
 
 ## はじめに
 
-教育におけるメタ認知とは、学習者が自らの認知過程を自覚し、監視し、[[regulation|教育における AI 規制]]することを指します。
+教育におけるメタ認知とは、[[learners|学習者]]が自らの認知過程を自覚し、監視し、[[regulation|教育における AI 規制]]することを指します。
 
 - **メタ認知的知識：** 自分が何を知っているか、どのような方略が利用可能か、いつそれを使うべきかを理解すること
 - **メタ認知的調整：** リアルタイムで自らの学習を計画し、監視し、評価すること
@@ -66,12 +67,12 @@ connected_articles: [agentic-ai-pedagogical-best-practice-2026, ai-advice-suppre
 
 AIが数学の問題を解く、エッセイを書く、コードを生成するといった推論タスクを学生のために完了させるとき、学生は自分の理解を監視し方略を選択する練習を失います。([[stanford-evidence-base-ai-k12-2026|Walker, 2026]])
 
-依存は失敗ではありません。[[du-yuan-epistemic-dependence-2026|DuとYuan（2026年）]]は、AIを介した学習を6つの診断基準 — 論争可能性、回復可能性、転移、追跡可能性、分散された責任、認識論的な多元性 — によって判断し、成果物の生成を助ける道具的支援と、成果物が判断される基準を供給する判断を伴う支援とを区別しています。
+依存は失敗ではありません。[[du-yuan-epistemic-dependence-2026|DuとYuan（2026年）]]は、AIを介した学習を6つの診断基準 — 論争可能性、回復可能性、[[transfer-of-learning|転移]]、追跡可能性、分散された責任、認識論的な多元性 — によって判断し、成果物の生成を助ける道具的支援と、成果物が判断される基準を供給する判断を伴う支援とを区別しています。
 **ガバナンスの問題に名をつけること。** [[metacognitive-ownership-human-ai-regulation-2026|LinとChang（2026年）]]は、**メタ認知的所有性** — AIが貢献する基準、[[evaluative-judgment|評価的判断]]、行為に対する学習者の統治 — を提唱し、基準の取得、監視・判断の統治、統制の権限付与を区別し、現実に異なる行動をとる機会の存在を要件としています。
 
 主要な知見：
 - **Kosmynaら（2025年）：** AIによるエッセイ執筆支援を用いた学生は、**83%が自分のエッセイからの引用を思い出せなかった**。非AI使用者では11%でした。これは、制作過程で内容に取り組んでいなかったことを示しています。
-- **Stadlerら（2024年）：** 汎用AIは認知的負荷を減らした一方、従来の検索と比較して**質の低い推論**を生み出し、メタ認知的関与が置き換えられていたことを示唆しています。
+- **Stadlerら（2024年）：** 汎用AIは[[cognitive-load-theory|認知的負荷]]を減らした一方、従来の検索と比較して**質の低い推論**を生み出し、メタ認知的関与が置き換えられていたことを示唆しています。
 - **Lehmannら（2025年）：** [[cs-education|プログラミング]]学習における汎用AIは、[[prior-knowledge|既有知識]]の少ない学生の理解を損ないました。メタ認知的足場を最も必要としていた学生が、代わりに答えを受け取ったのです。
 - **メタ認知的怠惰。** 当該分野は、学習者がメタ認知的な責任をツールに委ねるという独自の失敗モードに名をつけています。生じる有能感の錯覚に対して*メタ認知的怠惰*という用語を用い、その認知的リスクが初心者と自己調整力の弱い学習者に最も重くのしかかることを警告しています（[[lodge-loble-cognitive-offloading-2026|Lodge & Loble（2026年）]]）。
 
@@ -90,7 +91,7 @@ AIが数学の問題を解く、エッセイを書く、コードを生成する
 AIが内省を置き換えるのではなく支えるようにデザインされるとき、メタ認知は強化されうる。
 
 - **学習ジャーナル**は古典的なメタ認知的実践です。学習過程を振り返ることで、学生は自分の認知への自覚を高めます。
-- **構造化されたプロンプト**は、自己説明、方略の評価、知識ギャップの同定を学生に求めることで、メタ認知的な要求を保ちます。CoMeT（Houら、2026年）はその語に定義と実証的な裏付けを与えています。それはメタ認知的な要求を、[[cognitive-offloading|認知的負荷]]とは異なる量として扱います。すなわち、助けが差し控えられたときに残るものではなく、助けが到着する前に学習者が決定し、述べ、判断しなければならないものです。そしてそれを、設計上当てられた答えを差し控えた家庭教師と統計的に同等であると保ちました（p_TOST = .004）。一方で、その支援は段階的にエスカレートし、一段ずつフェードしました。フェードは、学習者の発話が支援対象となっている判断に向けられていたときに成立しました。他のものに向けられた発話は28.8%（向けられた発話）に対し40.3%の確率で後に譲歩を引き出しました。11.5ポイントの差です。したがって、家庭教師が読み取るべきなのは、その発話がどれだけの努力を示しているかではなく、学習者の注意がどこにあるかなのです。
+- **構造化されたプロンプト**は、自己説明、方略を検討し、欠けている知識を指摘することを学生に促すことで、メタ認知への要求を活性に保ちます。CoMeT（Houら、2026年）はその語に定義と実証的な裏付けを与えています。それはメタ認知的な要求を、[[cognitive-load-theory|認知的負荷]]とは異なる量として扱います。すなわち、助けが到着する前に学習者が決定し、述べ、判断しなければならないものであって、助けが差し控えられたときに単に残るものではありません。そしてその要求を、設計上答えを差し控える家庭教師と統計的に同等であると保ちました（p_TOST = .004）。一方で、その支援は段階的にエスカレートし、一段ずつフェードしました。フェードは、学習者の発話が支援対象となっている判断に向けられていたときに成立しました。他のものに向けられた発話は28.8%（向けられた発話）に対し40.3%の確率で後に譲歩を引き出しました。11.5ポイントの差です。したがって、家庭教師が読み取るべきなのは、その発話がどれだけの努力を示しているかではなく、学習者の注意がどこにあるかなのです。
 
 - **タスクごとにAI使用の水準を割り当てる。** HAIMLは3つの層を4つのAI使用水準と対にしています。すなわち、AI不使用から、ブレインストーミング、AIとの協働、出力評価を伴うAI統合的創造へと至るものです。これにより、教員はタスクに水準を設定し、あらゆる水準でメタ認知的な内省を中心に保つことができます（[[haiml-human-centered-ai-metacognitive-model-2026|Reardon、2026年]]）。
 - Scheuらの[[conversational-ai|チャットボット]]における**事例ベースのコース**は、[[llm|大規模言語モデル（LLM）]]アシスタント単独では生じなかったにもかかわらず、**知覚された有能感**（メタ認知的な[[self-assessment|自己評価]]）を高めました。
@@ -100,14 +101,14 @@ AIが内省を置き換えるのではなく支えるようにデザインされ
 
 [[marrone-genai-qualitative-coding-metacognitive-reflections-2026|Marroneら（2026年）]]は、GPT-4o-miniを微調整し、14,100件の教室での内省において、4つのメタ認知的下位要素 — 目標設定、方略選択、学習についての内省、努力の調整 — を文単位で同定しました。人間の信頼性が上限を定めました。初期の二重コーディングはκ = 0.32〜0.51で一致し、較正によって一致はκ = 0.52〜1.00に上がり、モデルの精度も同じ順序に従いました — 目標設定91.28%、学習についての内省67.44%、努力の調整60.74% — 18,883件のラベル付きサンプルにおいてです。
 
-**統合の規模でもこのパターンは保たれ、測定が精緻になるほど薄れます。** 54件の（準）実験研究（121の効果量、7,431名の学習者）の3水準メタ分析は、AIがメタ認知に与える効果を g = 0.624（95% CI [0.431, 0.817]）と推定し、121の効果のうち107が正で、利得は曝露とともに、1週間未満の g = 0.381 から15〜20週間の g = 1.638 へと上昇しました（[[ai-metacognition-three-level-meta-analysis-2026|Liら（2026年）]]）。決定的な調整変数は測定の情報源でした。自己報告 g = 0.776、行動観察 g = 0.514、そして正確さの評定 — 判断された成績と実際の成績の差 — は g = 0.035 で有意ではありませんでした。利得は、主張するのが最も容易なところで最大であり、監視が成績に対して採点されるところではほぼゼロです。これは、上記の研究が繰り返し突き当たっている自己報告の問題です。
+**統合の規模でもこのパターンは保たれ、測定が精緻になるほど薄れます。** 54件の（準）実験研究（121の効果量、7,431名の学習者）の3水準メタ分析は、AIがメタ認知に与える効果を g = 0.624（95% CI [0.431, 0.817]）と推定し、121の効果のうち107が正で、利得は曝露とともに、1週間未満の g = 0.381 から15〜20週間の g = 1.638 へと上昇しました（[[ai-metacognition-three-level-meta-analysis-2026|Liら（2026年）]]）。決定的な調整変数は[[educational-measurement|測定]]の情報源でした。自己報告 g = 0.776、行動観察 g = 0.514、そして正確さの評定 — 判断された成績と実際の成績の差 — は g = 0.035 で有意ではありませんでした。利得は、主張するのが最も容易なところで最大であり、監視が成績に対して採点されるところではほぼゼロです。これは、上記の研究が繰り返し突き当たっている自己報告の問題です。
 
 **メタ認知は最も研究の少ない成果の一つです。** 394 件の GenAI 高等教育研究のスコーピングレビューでは、メタ認知と自己調整学習は、[[ethics|倫理]]や[[creativity|創造性]]と並んで、最も標的にされることの少ない成果でした（[[mapping-genai-higher-ed-scoping-review|Lin et al. (2026)]]）。
 
 - **学習者自身には見えない相互作用のパターンを可視化する。** [[student-ai-interaction-consecutive-interpreting-2026|Kuang、Li、Weng(2026)]]は、22名の通訳訓練生が音声認識・機械翻訳システムを使って作業する際の眼球運動、ノートテイキング、発話を追跡し、AIの出力と自分のノートとの間で学生が[[cognitive-psychology|注意]]をどう配分しているかが、本人たちには見えていないことを明らかにした。58.3%の学生は課題の段階間でその配分プロファイルが変化しており、AI出力を最も多く読んだ学生は、発話の流暢性と目標言語の質の得点が最も低かった。ここから導かれる教育上の帰結は、学習者の方略は内省によって捉えられないため、振り返りは外部の証拠によって足場かけされなければならないということである。著者らは、各段階でなぜそのように作業したのかを学生自身が記述し評価できるよう導くことを主張している。
 
 - **プロセスの証拠はチャネル依存的である。**[[generative-ai|生成AI]]を用いて学んだ学部生79名では、深度の高いモニタリングと計画は思考発話(Think Aloud)の単位により多く現れ、深度の高い調整は相互作用ログにより多く現れたため、単一の記録だけでは一部のプロセスを過小に捉えることになる([[metacognitive-processes-genai-interaction-logs-2026|Li and Liu (2026)]])。
-- **内省的な実践は通常の教科内容の利用から生じうる。**デンマークの後期中等教育学校8校において、[[generative-ai|生成AI]]を認知的パートナーとして扱った生徒は、説明・創造・着想・改善という4つの実践(さらに11のプロセスへと展開する)を育み、その中で内省は教科内容的な語りとプロセス的な語りの両方に現れたが、どの実践も同じく代替として機能しうるものだった([[ai-cognitive-partner-reflective-thought-2026|Dalsgaard & Prilop, 2026]])。
+- **内省的な実践は通常の教科内容の利用から生じうる。**デンマークの後期[[secondary-education|中等教育学校]]8校において、[[generative-ai|生成AI]]を認知的パートナーとして扱った生徒は、説明・創造・着想・改善という4つの実践(さらに11のプロセスへと展開する)を育み、その中で内省は教科内容的な語りとプロセス的な語りの両方に現れたが、どの実践も同じく代替として機能しうるものだった([[ai-cognitive-partner-reflective-thought-2026|Dalsgaard & Prilop, 2026]])。
 - **内省の足場は慣れを生み、それが守るはずの自己モニタリングを置き換えてしまうことがある。**[[skill-sustaining-reliance-reflective-ai-engagement-2026|de Jong (2026)]]は、繰り返し与えられる内省の促しは、繰り返される警告が自動的に無視されるのと同じように、慣れによって効果が薄れうると警告する。そのため、システムに求められたときにだけ内省する専門職は、ツールも自己モニタリングの習慣も失った状態で終わりかねない。同論文は、内省を促すプロンプトは徐々に撤去していくスキル形成介入として扱い、ユーザーがそれなしでも内省するのかを検証すべきだと論じている。
 - **選択的な伸び:計画とモニタリングを伴わないメタ認知的知識。**[[wang-genai-novice-learner-learning-by-teaching-2026|Wang et al. (2026)]]は、[[teacher-education|教員養成課程の学生]]68名を、生成AIの初学者学習者に反転授業を説明する群(n=33)と、生成AIの教師に質問する群(n=35)に分けた。初学者学習者群はメタ認知的知識と学習方略で高い得点を示したが(p < 0.001、Cohen's *d* = 0.41)、計画とモニタリングでは差がなかった(M = 4.01 対 3.78、p = 0.062)。同じ群で説明と応用の得点は上昇しており(r = 0.474 および r = 0.642)、事実の再生では群間に差がなかった(p = 0.416)にもかかわらずである。この分かれ方は序論で示された2つの構成要素に対応する。問い返してくる相手に説明することで、自分が何を知っているかについての宣言的な気づきは育まれたが、学習者に経路を設定させたり進捗を確認させたりする仕掛けは設計の中に何もなかった。著者らはこれを役割そのものではなく、課題設計と認知負荷に帰している。したがって、AIを用いた[[learning-by-teaching|教えることによる学習]]はメタ認知的知識への手立てではあるが、[[self-regulated-learning|調整]]に自動的に働くわけではなく、著者らは明示的な計画の促しと進捗フィードバックを追加することを推奨している。
 - **Think Aloudは初期の気づきを支えるが、深い評価は支えない。**[[karaki-think-aloud-ethical-genai-2026|Karaki and Baroudi (2026)]]は、AI支援の課題に取り組むアントレプレナーシップ専攻の1年生44名を対象に、Think Aloud法を用いた[[mixed-methods-research|混合研究法]]のアクションリサーチを行った。Think Aloudは学生のプロンプト構築、検証の実践、倫理的な意思決定をより可視化したが、AI出力の[[critical-thinking|批判的評価]]は「しばしば表層的な水準にとどまり、特に追加の支援を必要とする学生でそうであった」——学生はありきたりな、あるいは意図とずれた応答を見抜いていたが、それでもそれらに大きく依存し続けていた。自己報告のメタ認知的気づきは調査された3つの構成概念のうち最も高かった(M = 3.79)が、介入後の1回の調査では知覚と実際の変化を切り分けられない。著者らの結論——Think Aloudは単独の解決策ではなく、AIリテラシー、プロンプト構築、検証方略に関する明示的な指導と組み合わせなければならない——は、上記のプロセス証拠の論点を、*記録が何を捉えるか*から*声に出すことだけが何を変えるか*へと拡張する。
@@ -130,7 +131,7 @@ AIが内省を置き換えるのではなく支えるようにデザインされ
 
 **外部からの促しは監視を始めるが、それを完成させることはまれです。** エージェントに促された14のグループでは、グループは促しの55%の後に調整を開始しましたが、共有された戦略的変更が続いたのは58件中9件（16%）のみで、部分的なものは7%でした（[[roberts-triggers-regulation-agent-supported-collaborative-learning-2026|Roberts ら（2026年）]]）。個人の監視は、グループが共同の所有権を取らない限り共有された適応にはならず、共有性の欠如についての促しは学生を防御的にしました。
 
-65研究を通じて、監視と評価はそれぞれ93.85%で報告され、計画は78.46%でした。しかし[[metacognition|メタ認知]]的な怠惰が報告されたところでは、計画はそのクラスターから離れて位置していました——著者らが*基準なき検証*と名づける配置です。すなわち、遂行の低下ではなく、決して完了されなかった予見の段階です（[[yu-verification-without-criteria-2026|Yu ら（2026年）]]）。
+65研究を通じて、監視と評価はそれぞれ93.85%で報告され、計画は78.46%でした。しかしメタ認知的な怠惰が報告されたところでは、計画はそのクラスターから離れて位置していました——著者らが*基準なき検証*と名づける配置です。すなわち、遂行の低下ではなく、決して完了されなかった予見の段階です（[[yu-verification-without-criteria-2026|Yu ら（2026年）]]）。
 
 調査研究は、その省略に数字を与えています。[[najib-scaffolding-metacognition-offloading-writing-2026|Najib（2026年）]]は、学術的なライティングに生成AIを使うインドネシアの大学生248名の質問紙回答をモデル化し、メタ認知的な意識が、教授的な足場かけよりも強く、AIによる認知的オフローディングへの最も強い負の経路であることを見出しました。オフローディングは次に、自己評定による独立したライティング能力の低さを予測し、両方の間接経路が有意でした。すべての構成概念が同じ自己報告尺度から来ているため、この順序は、測定されたライティングの成果ではなく、監視がどこで失敗するかについての学生自身の説明として読むべきです。
 
@@ -168,7 +169,7 @@ Scheuら（2026年）は決定的な分裂を見出しました。
 
 教師によるメタ認知の語りも、学生の自己報告と同様の精査を必要とする。中国の大学教員25名では、AIができないこと——感情、身体性、メタ認知、暗黙知、判断——をめぐる共通の境界がすべての事例に現れ、「検証」は25件中24件で明確な証拠を伴っていた。しかし両方のコードは、AIが何を代替できないかという直接的な質問の後に得られたものであり、この一致は、教師が自発的に提起した懸念ではなく、その質問にどう答えたかを記述しているにすぎない。プロトコルが提示した知的退化の命題については、9名が支持し、11名が条件付きとした。この知見が示すのは測定上の注意である。促しの下で普遍的に見える信念は、その促しが作り出したアーティファクトである可能性がある([[qiang-teachers-metacognitive-defense-offloading-2026|Qiang & Wang, 2026]])。
 
-## ツールデザインへの示唆
+## 実践への示唆
 
 1. **思考の「摩擦」を保つこと：** AIが内省を書くならば、学生はメタ認知的スキルを構築しません。ジャーナリングのアシスタントは、書くのではなく足場づけをすべきです。
 2. **メタ認知的な言語をモデル化すること：** 事例ベースのコースが機能したのは、部分的には、学生を熟達者のメタ認知的な自己語りに触れさせたためです。

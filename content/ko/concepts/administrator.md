@@ -1,7 +1,7 @@
 ---
 title: 관리자
 created: "2026-05-09T10:44:35-04:00"
-updated: "2026-11-07T23:52:36-05:00"
+updated: "2026-12-20T03:18:51-05:00"
 type: concept
 foundations: [ai-literacy]
 pedagogy: [scaffolding]
@@ -13,7 +13,7 @@ level: [higher ed]
 confidence: medium
 institutions: [educational-policy-ai]
 translation_of: concepts/administrator
-source_updated: "2026-11-14T08:32:58-05:00"
+source_updated: "2026-12-15T07:57:47-05:00"
 translation_note: "영어 페이지의 자동 번역이며, 아직 원어민의 검수를 받지 않았습니다."
 contributors: [editor]
 ai_assist:
@@ -35,7 +35,7 @@ connected_articles: [sposato-ai-educational-leadership-taxonomy-2025, baroudi-an
 - 연구는 상위 수준의 정책 의욕과 일상적 실행 사이의 반복되는 격차를 발견합니다. 선의로 마련된 AI 정책이 교실에 닿지 못하는 경우를 본 적이 있으신가요? 왜 부족했다고 생각하시나요?
 - 관리자는 [[pedagogy|교수법적]] 기회와 위험, 형평성, 자원 배분 사이에서 균형을 잡아야 합니다. 새로운 AI 사업 하나에 자금을 대는 것과 데이터 거버넌스와 교수자 교육을 튼튼히 하는 것 중 하나를 골라야 한다면 어느 쪽을 선택하시겠으며, 그 이유는 무엇인가요?
 - 기관 차원에서 내려지는 조달 결정은 교수자와 학생이 실제로 할 수 있는 것을 가능하게도 제약하기도 합니다. 기관이 AI 에드테크 플랫폼과 계약하기 전에 답을 얻고 싶은 질문은 무엇인가요?
-- 기관은 AI의 역량을 이용 규범과 데이터 기준으로 번역합니다. 이 도구들이 수집하는 데이터의 혁신에 대한 약속과 프라이버시·형평성 함의 사이에서 어떻게 저울질하시겠습니까?
+- 기관은 AI의 역량을 이용 규범과 데이터 기준으로 번역합니다. 이 도구들이 수집하는 데이터의 혁신에 대한 약속과 [[privacy|프라이버시]]·형평성 함의 사이에서 어떻게 저울질하시겠습니까?
 - AI [[well-being|웰빙]] 도구에 관한 관리자의 선택은 학습자 경험을 직접 규정합니다. 학생을 지원하기보다 감시하는 데 쓰이지 않을 AI 도구를 배치하기 전에 어떤 근거를 보고 싶으신가요?
 
 ## 들어가며
@@ -50,7 +50,7 @@ connected_articles: [sposato-ai-educational-leadership-taxonomy-2025, baroudi-an
 - **전체 구조를 정리하는 10개 영역의 분류.** [[sposato-ai-educational-leadership-taxonomy-2025|Sposato (2025)]]는 314편의 출판물을 행정 효율성에서 거버넌스와 DEI에 이르는 10개 영역으로 종합하여, 리더가 제시된 기관의 문제를 그것을 다루는 영역에 짝지을 공통 어휘를 제공합니다.
 - **리더십 구조는 전략적 의도에 뒤처진다.** [[baroudi-anticipatory-governance-ai-higher-ed-2026|Baroudi (2026)]]는 AI를 전략적 우선순위로 다루는 기관이 49%였음에도 고위 AI 리더십 직위를 마련한 기관은 7%에 불과했음을 발견했으며, 권한 위임형과 분산형 리더십 유형은 교수자의 참여도가 높은 것과 관련이 있고, 정책과 인프라가 취약한 곳에서 이론-실행 격차가 가장 크다고 보고합니다.
 - **웰빙과 학습자 경험:** [[ai-campus-wellbeing-tools|AI 캠퍼스 웰빙 도구]]는 기관이 [[student-support-and-success|학생 지원]]을 위해 AI를 배치하는 방식을 살피며, 관리자의 선택을 [[student-experience|학생 경험]] 결과에 연결합니다.
-- **거버넌스와 규제:** 관리자의 결정은 [[educational-policy-ai|교육 AI 정책]], [[governance|AI 거버넌스]], [[regulation|교육에서의 AI 규제]]과 맞물립니다. 기관은 AI의 역량을 이용 규범, 평가 규칙, 데이터 거버넌스 기준으로 번역합니다([[genai-policies-higher-ed-computing|기관의 GenAI 정책 분석]] 참고).
+- **거버넌스와 규제:** 관리자의 결정은 [[educational-policy-ai|교육 AI 정책]], [[governance|AI 거버넌스]], [[regulation|교육에서의 AI 규제]]과 맞물립니다. 기관은 AI의 역량을 이용 규범, [[assessment|평가]] 규칙, 데이터 거버넌스 기준으로 번역합니다([[genai-policies-higher-ed-computing|기관의 GenAI 정책 분석]] 참고).
 
 ## 연결
 

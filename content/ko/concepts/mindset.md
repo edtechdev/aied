@@ -8,9 +8,9 @@ confidence: medium
 connected_concepts: [motivation, self-efficacy, anxiety-and-stress, career-development-and-readiness, feedback, metacognition, learner-identity, psychology-education, ai-literacy, reflection]
 connected_articles: [ai-employment-threat-career-anxiety-2026, ai-literacy-graduate-employability-2026, suartama-cafe-ai-pedagogy-technology-ai-literacy-2026, levonian-safe-relevant-generative-chats-math-its-2025, kestin-ai-tutoring-outperforms-active-learning-rct-2025, alatoai-ai-learning-environments-self-regulation-2026, ada-female-coded-chatbot-gender-stereotypes-2026, tran-preservice-genai-lesson-planning-mindset-2026, ai-literacy-determinants-university-students-2026, ai-mindset-psychological-framework-2026]
 created: "2026-11-28T18:50:00-05:00"
-updated: "2026-11-28T18:50:00-05:00"
+updated: "2026-12-20T03:18:51-05:00"
 translation_of: concepts/mindset
-source_updated: "2026-11-28T16:10:00-05:00"
+source_updated: "2026-12-15T07:57:47-05:00"
 translation_note: "영어 페이지의 자동 번역이며, 아직 원어민의 검수를 받지 않았습니다."
 contributors: [editor]
 ai_assist:
@@ -50,7 +50,7 @@ AI는 이 구성개념이 서술하는 어려움의 지형을 바꿉니다. 모�
 
 **AI 특유의 위협을 완충할 수 있습니다.** [[ai-employment-threat-career-anxiety-2026|Chen(2026)의 중국 학부생 조사]]는 AI를 자신의 미래 경력에 대한 위협으로 지각하는 것이 더 낮은 지각된 취업 가능성과 함께 나타났으며, 이 연관이 더 강한 성장 마인드셋을 보고한 학생들에게서는 사실상 사라졌음을 발견했습니다. 이 연구는 횡단적이고 [[self-report-measures|자기보고]]이므로 지렛대가 아니라 패턴을 보여 주지만, 가장 많은 지원이 필요한 학생들을 지목합니다. 높은 위협, 낮은 지각된 취업 가능성, 더 약한 성장 신념입니다.
 
-**옹호자들이 기대하는 것을 조절하지 못하는 경우가 많습니다.** [[ai-literacy-graduate-employability-2026|AI 리터러시와 취업 가능성에 관한 연구]]는 성장 마인드셋이 [[ai-literacy|AI 리터러시]]에서 [[career-development-and-readiness|진로 적응성]]으로 가는 경로를 강화할 것이라고 가설을 세웠고, 조절 효과를 전혀 발견하지 못했습니다. [[kestin-ai-tutoring-outperforms-active-learning-rct-2025|AI 튜터와 능동 학습을 비교한 무작위 비교]]는 AI 조건에서 참여와 동기가 더 높은 반면 즐거움과 성장 마인드셋은 집단 간에 다르지 않았음을 발견했습니다. 도구는 신념을 건드리지 않고도 학습과 참여를 높일 수 있습니다.
+**옹호자들이 기대하는 것을 조절하지 못하는 경우가 많습니다.** [[ai-literacy-graduate-employability-2026|AI 리터러시와 취업 가능성에 관한 연구]]는 성장 마인드셋이 [[ai-literacy|AI 리터러시]]에서 [[career-development-and-readiness|진로 적응성]]으로 가는 경로를 강화할 것이라고 가설을 세웠고, 조절 효과를 전혀 발견하지 못했습니다. [[kestin-ai-tutoring-outperforms-active-learning-rct-2025|AI 튜터와 능동 학습을 비교한 무작위 비교]]는 AI 조건에서 [[student-engagement|참여]]와 동기가 더 높은 반면 즐거움과 성장 마인드셋은 집단 간에 다르지 않았음을 발견했습니다. 도구는 신념을 건드리지 않고도 학습과 참여를 높일 수 있습니다.
 
 **측정된 결과가 아니라 설계 재료로 나타납니다.** [[levonian-safe-relevant-generative-chats-math-its-2025|중학교 수학 튜터]]는 연습이 시작되기 전에 시스템이 시작하는 짧은 성장 마인드셋 대화로 열었고, 여덟 턴으로 제한했습니다. [[ada-female-coded-chatbot-gender-stereotypes-2026|여성으로 코딩된 챗봇에 관한 연구]]는 여러 역할 모델 메커니즘 가운데 하나로 성장 마인드셋 언어를 시스템 프롬프트에 넣었고, [[suartama-cafe-ai-pedagogy-technology-ai-literacy-2026|CAFE-AI 프레임워크]]는 AI 리터러시와 성장 마인드셋을 공동의 프로그램 목표로 짝짓습니다. [[tran-preservice-genai-lesson-planning-mindset-2026|예비 교사 연구]]는 두 시간짜리 [[educational-development|전문성 개발]] 회기에 [[pedagogy|교수법과 교수 전략]]와 [[ethics|윤리]]와 함께 성장 마인드셋 내용을 포함했습니다.
 
@@ -66,7 +66,7 @@ AI는 이 구성개념이 서술하는 어려움의 지형을 바꿉니다. 모�
 
 AI는 그 목표에 봉사할 수도 훼손할 수도 있습니다. 다른 접근이 통한다는 것을 학생이 빠르고 부담 없이 보게 해 줄 때, 그리고 처음부터 다시 하는 것보다 수정을 값싸게 만들 때 봉사합니다. 도구의 유능함이 과제의 중간을 없애 버려 학생에게 자신이 만들지 않은 산출물에 대한 수용 아니면 거부의 판단만 남길 때 훼손합니다. 그 구분은 설계할 수 있습니다. 답보다 먼저 추론을 요구하고, 수정 기록을 요구하고, 산출물이 아니라 과정을 채점하십시오.
 
-## 실천 지침
+## 실천을 위한 함의
 
 - **격려가 아니라 해석을 겨냥하십시오.** 학생이 어려워할 때 그 어려움이 무엇에 대한 증거인지 지목하십시오. 전략, [[prior-knowledge|사전 지식]], 과제의 표현 방식이지 학생의 적성이 아닙니다.
 - **수정을 일상적이고 값싼 것으로 만드십시오.** 두 번째 시도가 일상인 수업은 마인드셋에 관해 무엇이라고 말하든 [[assessment|평가 설계]]를 통해 가변성을 가르칩니다.

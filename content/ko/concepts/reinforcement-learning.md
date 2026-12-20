@@ -1,7 +1,7 @@
 ---
 title: 강화 학습
 created: "2026-07-28T10:44:35-04:00"
-updated: "2026-11-29T16:06:07-05:00"
+updated: "2026-12-20T03:18:51-05:00"
 type: concept
 connected_faqs: [training-ai-tutors-to-guide-rather-than-answer]
 pedagogy: [active-learning, scaffolding]
@@ -11,7 +11,7 @@ level: [special education, k 12, higher ed]
 confidence: medium
 
 translation_of: concepts/reinforcement-learning
-source_updated: "2026-11-14T08:32:58-05:00"
+source_updated: "2026-12-15T07:57:47-05:00"
 translation_note: "영어 페이지의 자동 번역이며, 아직 원어민의 검수를 받지 않았습니다."
 contributors: [editor]
 ai_assist:
@@ -29,7 +29,7 @@ connected_articles: [history-aware-student-simulation, q-learning-lab-rl-teachin
 
 *영어 페이지의 자동 번역이며, 아직 원어민의 검수를 받지 않았습니다.*
 
-> **강화 학습**은 보상 신호를 통해 AI 튜터와 에이전트를 훈련합니다. [[special-r1-rl-special-education|Lee (2026)]], [[singh-eduqwen-pedagogical-rl-2026|Singh (2026)]], [[pedagogical-safety-rl|Olukolaa and Rahimi (2026)]], [[ai-coaching-rl-skill-development|Wang (2026)]]는 RL을 안전과 기술 전이를 포함한 [[pedagogy|교수법적]] 목표에 정렬합니다([[intelligent-tutoring|지능형 튜터링]], [[agentic-ai|에이전틱 AI]]).
+> **강화 학습**은 보상 신호를 통해 AI 튜터와 에이전트를 훈련합니다. [[special-r1-rl-special-education|Lee (2026)]], [[singh-eduqwen-pedagogical-rl-2026|Singh (2026)]], [[pedagogical-safety-rl|Olukolaa and Rahimi (2026)]], [[ai-coaching-rl-skill-development|Wang (2026)]]는 RL을 안전과 기술 [[transfer-of-learning|전이]]를 포함한 [[pedagogy|교수법적]] 목표에 정렬합니다([[intelligent-tutoring|지능형 튜터링]], [[agentic-ai|에이전틱 AI]]).
 
 ## 생각해 볼 질문들
 
@@ -62,6 +62,20 @@ Riedmann, Schaper, Lugrin (2025)의 [[meta-analysis-systematic-review|PRISMA]] �
 ## AIED 설계와의 연결
 
 RL은 에이전트가 단일 정답이 아니라 장기적 학습을 최적화해야 하는 현대 [[agentic-ai|에이전틱 AI]]와 [[intelligent-tutoring|지능형 튜터링]] 설계의 기반이 됩니다. RL은 [[llm-training-and-fine-tuning|LLM 훈련과 미세 조정]](훈련 방법으로서의 RL), [[scaffolding|스캐폴딩]](생산적 고군분투를 보존하는 보상 설계), [[self-regulated-learning|자기조절 학습]](학습자가 자신의 전략을 조절하도록 돕는 에이전트)에 연결됩니다. 보상 설계가 교육적 가치를 내장하기 때문에, AIED의 RL 연구는 [[pedagogical-safety|교수법적 안전과 심리적 안전]]와 [[equity-in-ai-education|공정한]] 튜터 행동의 형평성 고려와 밀접하게 묶여 있습니다.
+
+## 실천을 위한 함의
+
+프로그램 책임자는 벤더나 개발팀에 튜터의 보상이 어떤 행동에 점수를 주는지 물어볼 수 있습니다. 보상은 그 설계가 무엇을 가치 있게 여기고 무엇을 무시하는지를 드러내기 때문입니다.
+
+교수 설계자는 목표를 완료나 시간 효율이 아니라 학습 이득에 고정하고, 그 정책이 보존해야 할 구성적 활동을 명시할 수 있습니다.
+
+프로그램 책임자는 사전 지식에 따른 배치 효과를 점검할 수 있습니다. 점수와 속도에 보상을 받는 정책은 이미 잘하는 학생에게 지원을 쏠리게 할 수 있기 때문입니다.
+
+교수자는 튜터가 보상을 받는 조건 안에 안전 제약을 포함시켜, 참여 이득이 학습자의 웰빙을 앞지르지 못하게 할 수 있습니다.
+
+교수 설계자는 훈련된 전체 시퀀스에 걸쳐 정책을 평가할 수 있습니다. 짧은 턴의 점수가 맞아 보여도 긴 지평에서는 목표가 잘못 규정될 수 있기 때문입니다.
+
+연구자는 연구가 보상 항목을 보고하고 그것을 검정하도록 요구할 수 있습니다. 분야 검토에서 많은 연구가 통계적 검정을 건너뛴 것으로 드러났기 때문입니다.
 
 ## 흔한 오해
 

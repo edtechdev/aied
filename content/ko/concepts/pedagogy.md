@@ -1,7 +1,7 @@
 ---
 title: 교수법과 교수 전략
 created: "2026-08-19T17:45:00-04:00"
-updated: "2026-12-12T14:22:20-05:00"
+updated: "2026-12-20T03:18:51-05:00"
 connected_faqs: [designing-ai-into-learning]
 type: concept
 foundations: [ai-education, learning-design]
@@ -9,7 +9,7 @@ pedagogy: [pedagogy]
 level: [higher ed, k 12]
 confidence: high
 translation_of: concepts/pedagogy
-source_updated: "2026-12-11T21:48:23-05:00"
+source_updated: "2026-12-15T07:57:47-05:00"
 translation_note: "영어 페이지의 자동 번역이며, 아직 원어민의 검수를 받지 않았습니다."
 contributors: [editor]
 ai_assist:
@@ -35,7 +35,7 @@ connected_articles: [genai-didactic-pedagogical-mediator-2026, pedagogy-first-te
 - 이 페이지는 모든 AI 도구가 설계자가 명시하든 그렇지 않든 '교수법적 가정을 내포한다'고 주장합니다. 질문에 답만 해 주는 [[conversational-ai|챗봇]]을 떠올려 보세요. 그것이 조용히 실행하고 있는 교수법은 무엇이며, 그것은 의도된 것인가요?
 - 같은 [[generative-ai|생성형 AI]]가 한 교수법에서는 스캐폴딩, 다른 교수법에서는 소크라테스식 파트너, 또 다른 교수법에서는 답안 생성기가 될 수 있습니다. 하나의 도구가 이런 세 가지 방식으로 쓰이는 모습을 설명할 수 있나요?
 - 증거에 따르면 AI를 *사용하는가* 하는 문제만큼 *어떻게* 사용하는가가 중요합니다. 같은 AI가 한 수업에서는 돕고 다른 수업에서는 해가 되는 것을 본 적이 있나요? 무엇이 달랐나요?
-- 학교에 AI 도구 구매를 조언해야 한다면, 기능 목록이 아니라 그 도구에 내재된 교수법을 드러내기 위해 어떤 질문을 하겠습니까?
+- [[k-12|학교]]에 AI 도구 구매를 조언해야 한다면, 기능 목록이 아니라 그 도구에 내재된 교수법을 드러내기 위해 어떤 질문을 하겠습니까?
 - 시도해 본 학습자 중심 전략(능동적, 협력적, 프로젝트 기반) 하나를 떠올려 보세요. 그것이 잘 작동했거나 무너진 이유는 무엇이며, AI 도구가 그 결과를 어떻게 바꿀 수 있었을까요?
 
 ## 들어가며
@@ -49,7 +49,7 @@ connected_articles: [genai-didactic-pedagogical-mediator-2026, pedagogy-first-te
 - **학습자 중심 및 능동적 접근.** [[active-learning|능동적 학습]](수동적으로 받아들이기보다 스스로 하고 사고하는 데 참여하는 학습), [[project-based-learning|프로젝트 기반 학습]](장기 프로젝트를 통해 이루어지는 학습), [[experiential-learning|경험 학습]](직접 경험을 통해 이루어지는 학습), [[learning-by-teaching|가르치며 배우기]](타인에게 설명함으로써 이루어지는 학습).
 - **협력적·사회적 접근.** [[collaborative-learning|협력 학습]]([[group-work|모둠 활동]]을 통해 이루어지는 학습), [[sociocultural-learning|사회문화적 학습]](사회적 참여와 매개를 통해 이루어지는 학습), [[socratic-method|소크라테스식 문답]](안내된 대화와 질문을 통해 이루어지는 학습).
 - **경험 기반 접근.** [[experiential-learning|경험 학습]](직접 경험과 성찰을 통한 학습), [[situated-learning|상황 학습]](실제적 맥락 안에서 이루어지는 학습), [[embodied-learning|구현된 학습]](신체적·체화된 상호작용을 통한 학습).
-- **구조화되고 안내된 접근.** [[scaffolding|스캐폴딩]](일시적이며 점차 줄어드는 지원), [[learning-design|학습 설계]](교수의 체계적 설계), [[self-regulated-learning|자기조절 학습]](학습자가 자신의 학습을 이끄는 것), [[sociocultural-learning|사회문화적 학습]](구조화되고 교수자가 안내하는 사회문화적 지원 포함).
+- **구조화되고 안내된 접근.** [[scaffolding|스캐폴딩]](일시적이며 점차 줄어드는 지원), [[learning-design|학습 설계]](교수의 체계적 설계), [[self-regulated-learning|자기조절 학습]]([[learners|학습자]]가 자신의 학습을 이끄는 것), [[sociocultural-learning|사회문화적 학습]](구조화되고 교수자가 안내하는 사회문화적 지원 포함).
 - **온라인 및 원격 교수법.** [[online-teaching-and-learning|온라인 교수와 학습]]은 단순한 전달 채널이 아니라 그 자체로 하나의 교수법적 맥락입니다. 매체가 어떤 전략이 가능한지를 규정하기 때문입니다([[active-learning|능동적 학습]]이 비동기 게시판을 염두에 두고 재구성되고, [[collaborative-learning|협력 학습]]이 디지털 토론으로 이루어지며, [[intelligent-tutoring|튜터링 에이전트]]가 대면 상호작용을 대신합니다). 이 매체에서 AI는 새로운 기회(확장 가능한 [[personalized-learning|개인화]], 상시 가용한 지원)와 새로운 위험([[academic-integrity|학문적 정직성]], [[cognitive-offloading|인지적 오프로딩]])을 함께 가져오므로, 교수법적 의도가 결정적입니다.
 - **동기 및 [[student-engagement|참여]] 중심 접근.** [[game-based-learning|게임 기반 학습]](게임을 통해 이루어지는 학습), [[self-determination-theory|자기결정이론]](자율성, 유능성, 관계성의 지지), 그리고 [[motivation|동기]] 중심 전략.
 - **[[equity-in-ai-education|형평성]]을 의식하는 교수법.** [[culturally-relevant-pedagogy|문화적으로 적합한 교수법]], [[universal-design-for-learning|보편적 학습 설계]], [[critical-pedagogy|비판적 교수법]], [[inclusive-learning|포용적 학습]]은 전략이 다양한 학습자를 섬기도록 보장합니다.
@@ -62,11 +62,11 @@ connected_articles: [genai-didactic-pedagogical-mediator-2026, pedagogy-first-te
 
 지식베이스의 [[research-methods-aied|연구]]는 AI와 교수가 만나는 지점에서 교수법을 여러 방식으로 살핍니다.
 
-- **교수법적 주체로서의 AI.** AI 도구는 교수법을 구현합니다. [[intelligent-tutoring|튜터]]를 [[socratic-method|소크라테스식 문답]]에 기반지우면 학습자가 추론하도록 촉구하는 반면, 답안을 생성하는 챗봇은 직접 제공으로 기본 설정되는 경향이 있습니다(교수법적 태도가 왜 중요한지는 [[reducing-ai-misuse|AI 오용의 감소]] 참고). [[agentic-ai|에이전트형 AI]] 문헌은 에이전트를 교수설계 이론에 근거지우는 것이 날것의 [[prompt-engineering|프롬프팅]]보다 성과가 높다는 것을 보여 줍니다. [[genai-didactic-pedagogical-mediator-2026|Moganadas 외(2026)]]는 이 역할을 형식적으로 재규정합니다. GenAI를 외부 보충물이나 위협으로 두는 교수자-[[student-modeling|학습자 모델]]의 이원적 관계 대신, GenAI가 기관과 이해관계자가 관장하는 공유된 교수적 매개 공간 안에서 경계 지어진 *교수법적-교수적 매개자*로 작동하는 **교수자–학습자–GenAI 삼원 모델**을 제안하며, 이를 통해 학습 매개, 교수자 역할의 전환, AI 리터러시와 학습자 주체성, AI 투명한 [[process-oriented-assessment|과정 중심 평가]], 제도적 [[governance|AI 거버넌스]]에 관한 다섯 가지 연구 가능한 명제를 도출합니다.
+- **교수법적 주체로서의 AI.** AI 도구는 교수법을 구현합니다. [[intelligent-tutoring|튜터]]를 [[socratic-method|소크라테스식 문답]]에 기반지우면 학습자가 추론하도록 촉구하는 반면, 답안을 생성하는 챗봇은 직접 제공으로 기본 설정되는 경향이 있습니다(교수법적 태도가 왜 중요한지는 [[reducing-ai-misuse|AI 오용의 감소]] 참고). [[agentic-ai|에이전트형 AI]] 문헌은 에이전트를 교수설계 이론에 근거지우는 것이 날것의 [[prompt-engineering|프롬프팅]]보다 성과가 높다는 것을 보여 줍니다. [[genai-didactic-pedagogical-mediator-2026|Moganadas 외(2026)]]는 이 역할을 형식적으로 재규정합니다. GenAI를 외부 보충물이나 위협으로 두는 교수자-[[student-modeling|학습자 모델]]의 이원적 관계 대신, GenAI가 기관과 [[stakeholders|이해관계자]]가 관장하는 공유된 교수적 매개 공간 안에서 경계 지어진 *교수법적-교수적 매개자*로 작동하는 **교수자–학습자–GenAI 삼원 모델**을 제안합니다. 이는 학습 매개, 교수자 역할의 전환, AI 리터러시와 학습자 주체성, AI 투명한 [[process-oriented-assessment|과정 중심 평가]], 제도적 [[governance|AI 거버넌스]]에 관한 다섯 가지 연구 가능한 명제를 도출합니다.
 - **근거지음은 양식이 아니라 구조입니다.** [[jeon-isd-agent-bench-2026|ISD-Agent-Bench]]의 생성된 교수설계 시나리오 25,795건에서, 고전적 ISD 프레임워크와 추론을 결합한 에이전트는 이론만 쓰거나 기법만 쓴 구성보다 더 나은 성과를 냈으며, 이는 교수법적 근거지음이 프롬프팅 양식이 아니라 아키텍처적 이점임을 보여 줍니다.
 - **교수법이 AI의 효과를 결정한다.** 되풀이되는 발견은 AI를 *사용하는가*만큼 *어떻게* 사용하는가가 중요하다는 것입니다. [[instructional-guidance-genai-learning|교수적 안내 연구]]와 [[generative-ai-guardrails-harm-learning|가드레일을 둔 튜터 RCT]]는 같은 AI가 교수법적 포장(답 대신 힌트, 구조화된 사용 대신 개방된 사용)에 따라 해가 되기도 하고 도움이 되기도 한다는 것을 보여 줍니다.
 - **교수법적 지식이 기술적 지식을 앞선다.** 교사 46명과 학생 2,832명을 대상으로 한 연구에서, 교사의 교수법적 AI 지식이 학생들이 AI를 사회적 선에 관해 어떻게 인식하는지와 AI를 배우려는 의도를 예측한 반면, 기술적 지식만으로는 불충분했습니다. 그리고 어느 쪽도 학생의 AI 지식을 예측하지 못했습니다([[pedagogy-first-technology-second-teacher-knowledge-2026|Shen 외(2026)]]).
-- **AI의 가장 분명한 기여는 행정 업무의 오프로딩이다.** 연구 28편에 대한 PRISMA 고찰은 AI가 가장 빈번히 수업 설계와 [[assessment|평가]] 설계를 향상시켰으며, 가장 많이 보고된 이점은 채점, 피드백, 진도 모니터링의 자동화(18편, 64.2%)였다고 밝혔습니다. 반면 교수법적 정합성이 가장 많이 지적된 난제였습니다(14편)([[kibar-ilgaz-ai-instructional-design-review-2026|Kibar & Ilgaz(2026)]]).
+- **AI의 가장 분명한 기여는 행정 업무의 오프로딩이다.** 연구 28편에 대한 PRISMA 고찰은 AI가 가장 빈번히 수업 설계와 [[assessment|평가]] 설계를 향상시켰으며, 가장 많이 보고된 이점은 채점, [[feedback|피드백]], 진도 모니터링의 자동화(18편, 64.2%)였다고 밝혔습니다. 반면 교수법적 정합성이 가장 많이 지적된 난제였습니다(14편)([[kibar-ilgaz-ai-instructional-design-review-2026|Kibar & Ilgaz(2026)]]).
 - 108개 학교의 군집 [[rct|무작위 대조 시험]]이 그 주장에 경계를 설정합니다. Aila는 수업 적용률 7%에서 주당 계획 시간을 0.81시간 줄였으며, 사용은 10주에 걸쳐 감소했고 학생 결과는 측정되지 않았습니다([[roy-aila-lesson-planning-teacher-choices-2026|Roy et al. (2026)]]).
 **자동화와 학습은 직접 상충합니다.** [[agentic-ai-pedagogical-best-practice-2026|Woollaston 외(2026)]]는 여섯 가지 교수법적 원칙 — [[prior-knowledge|선행 지식]] 활성화, [[collaborative-learning|협력 학습]], [[problem-based-learning|문제 기반 학습]], [[formative-assessment|형성평가]], [[scaffolding|스캐폴딩]], [[metacognition|메타인지]] — 을 따라가며, 능동적인 에이전트 주도성이 각 원칙에 무엇을 하는지 검토하고, 마찰과 동적 페이딩, [[human-in-the-loop-ai|인간 감독]]을 설계하지 않는 한 에이전트가 자동화하는 정도만큼 학습자가 하는 인지적 작업은 줄어든다고 주장합니다.
 
@@ -95,13 +95,13 @@ connected_articles: [genai-didactic-pedagogical-mediator-2026, pedagogy-first-te
 
 지식베이스의 [[learning-gains|학습 성과]] 연구와 일관되게 나타나는 관통하는 핵심 발견은, **전략이 학습에 미치는 효과는 그것이 붙이는 이름보다 학습자의 노력과 생산적 투쟁을 얼마나 보존하는가에 더 크게 좌우된다**는 것입니다. 즉 AI가 그것이 이끌어내려던 인지적 작업을 우회하도록 설정된다면, "좋은" 교수법조차 실패합니다([[cognitive-offloading|인지 부하 외주화]], [[desirable-difficulties|바람직한 어려움]] 참고).
 
-교실 수업과 동일한 일곱 가지 연구 기반 실천으로 공학적으로 만든 튜터가 그 수업을 능가했습니다. 하버드 입문 물리학 강좌에서 학생 194명의 학습 성과 중위값은 능동적 학습 수업의 두 배 이상이었고, 더 적은 시간에 이루어졌으며, 저자들은 요청 시 제공되는 맞춤 피드백과 자기 속도 조절을 그 공으로 돌렸습니다([[kestin-ai-tutoring-outperforms-active-learning-rct-2025|Kestin (2025)]]).
+교실 수업과 동일한 일곱 가지 연구 기반 실천으로 공학적으로 만든 튜터가 그 수업을 능가했습니다. 하버드 입문 [[physics-education|물리학]] 강좌에서 학생 194명의 학습 성과 중위값은 능동적 학습 수업의 두 배 이상이었고, 더 적은 시간에 이루어졌으며, 저자들은 요청 시 제공되는 맞춤 피드백과 자기 속도 조절을 그 공으로 돌렸습니다([[kestin-ai-tutoring-outperforms-active-learning-rct-2025|Kestin (2025)]]).
 
 학생과 [[student-ai-interaction|AI의 상호작용]]은 고정된 의존이 아니라 인지적 분배의 변화하는 과정으로 읽는 편이 낫습니다. 횡학문적 [[engineering-education|공학]] 강좌의 ChatGPT 대화 53개에서, 확장(긴밀하고 반복적인 공동 사고)이 321개의 프롬프트 수준 코드 가운데 53.3%로 가장 빈번한 상호작용 유형이었고, 아웃소싱이 29.6%로 그 뒤를 이었습니다([[cognitive-distribution-student-genai-interaction-2026|Willcox, Lane & Arikan (2026)]]).
 
 그러나 보존된 노력을 강조하는 것은 절대적이지 않습니다. 네 연구로 구성된 [[mixed-methods-research|혼합 방법]] 설계(N = 912)에서, GenAI를 교수법적 파트너로 틀짓는 것이 비판적 경계와 전략적 오프로딩을 함께 활성화했으며, 어떤 문턱을 넘는 오프로딩은 그것을 침식하기보다 고차원적 성찰을 위한 여유를 열어 주었습니다([[wang-zhang-pedagogical-partnerships-genai-2026|Wang과 Zhang(2026)]]).
 
-## 교육에서의 인공지능을 위한 함의
+## 실천을 위한 함의
 
 - **AI를 염두에 두고 교수법을 신중히 선택하십시오.** 교수 전략이 AI 도구가 학습을 뒷받침하는지 훼손하는지를 결정하므로, 교수법적 의도가 AI 도구의 선택과 설정을 이끌어야 합니다.
 - **학습자 주체성을 중심에 두십시오.** 능동적, 소크라테스식, 스캐폴딩 교수법은 AI가 그렇지 않으면 침식할 수 있는 생산적 투쟁과 [[agency|학습자 주체성]]을 보존합니다([[cognitive-offloading|인지 부하 외주화]], [[desirable-difficulties|바람직한 어려움]] 참고).

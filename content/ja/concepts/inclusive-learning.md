@@ -1,7 +1,7 @@
 ---
 title: インクルーシブ学習
 created: "2026-10-10T22:38:10-04:00"
-updated: "2026-11-24T02:05:00-05:00"
+updated: "2026-12-20T03:18:51-05:00"
 connected_resources: [mglearn]
 type: concept
 foundations: [ai-education, learning-design]
@@ -10,7 +10,7 @@ connected_faqs: [ai-disabled-neurodivergent-learners, ai-inclusive-equitable-tea
 level: [special education, higher ed]
 confidence: high
 translation_of: concepts/inclusive-learning
-source_updated: "2026-11-14T08:32:58-05:00"
+source_updated: "2026-12-17T20:22:47-05:00"
 translation_note: "英語ページの自動翻訳です。母語話者による確認はまだ行われていません。"
 contributors: [editor]
 ai_assist:
@@ -24,15 +24,17 @@ ai_assist:
     agent: hermes-agent
 connected_concepts: [differential-effects-across-learner-groups, equity-in-ai-education, accessibility, assistive-technology, special-education, learning-design, universal-design-for-learning, neurodiversity, student-experience, ai-literacy, higher-ed, k-12, cs-education, assessment, academic-integrity, privacy, generative-ai, ai-education, educational-robotics, educational-nlp, sociocultural-learning, adaptive-learning, speech-and-voice-technologies]
 connected_articles: [prompt-privilege-equitable-ai-access-2026, adhd-video-segmentation-computing-education, llm-question-generation-deaf-hard-of-hearing-2026, text-simplification-its, kutti-ai-voice-first-learning-companion, tactile-statistical-graphs-accessibility, pepper-robot-sign-language-lis-2025, behaviorally-adaptive-visual-diversion-assessment-2026, dyslexlens-dyslexic-learners-ai, neurodivergent-computing-students, genai-minoritized-knowledges-disability, embodied-string-learning-blindness-low-vision-musicians, suacode-african-students-motivations, ludia-udl-ai-thought-partner-2026, special-r1-rl-special-education, gemini-lualatex-physics-video-transcription-2026, khlaif-assistive-genai-visually-impaired-2026, assistive-tech-neurodivergent-higher-ed-review-2026]
+connected_podcasts: [the-illusion-of-universal-access]
+connected_videos: [ai-in-education-equity]
 ---
 
 *英語ページの自動翻訳です。母語話者による確認はまだ行われていません。*
 
-> **インクルーシブ学習**とは、身体的、認知的、感覚的、状況的な差異にわたって多様な学習者のニーズに応えるような、教育経験の設計と提供のことです。教育におけるAIでは、インクルーシブ学習の[[research-methods-aied|研究]]は、AIツールが障害のある学習者や神経多様性のある学習者の障壁をどのように取り除けるかと、[[ai-technologies|AIシステム]]自体が新しいアクセシビリティの格差を生まないようにどのように設計されなければならないかという、二つの側面を検討します。
+> **インクルーシブ学習**とは、身体的、認知的、感覚的、状況的な差異にわたって多様な学習者のニーズに応えるような、教育経験の設計と提供のことです。教育におけるAIでは、インクルーシブ学習の[[research-methods-aied|研究]]は、AIツールが障害のある[[learners|学習者]]や神経多様性のある学習者の障壁をどのように取り除けるかと、[[ai-technologies|AIシステム]]自体が新しいアクセシビリティの格差を生まないようにどのように設計されなければならないかという、二つの側面を検討します。
 
 ## 検討すべき問い
 
-- アクセシブルなツールが自動的にインクルーシブな指導を保証するわけではなく、支援技術が意味のある主体性を保証するわけではありません。形式の障壁を取り除くことと、誰もが意味ある形で参加できるように教育を設計することの違いは何でしょうか。
+- アクセシブルなツールが自動的にインクルーシブな指導を保証するわけではなく、支援技術が意味のある[[agency|主体性]]を保証するわけではありません。形式の障壁を取り除くことと、誰もが意味ある形で参加できるように教育を設計することの違いは何でしょうか。
 - 本ページはインクルーシブ学習、アクセシビリティ、支援技術、特別支援教育、ユニバーサルデザインを区別します。あなた自身の文脈における教育におけるAIはどこに位置するでしょうか。そして、あなたが実際に答えようとしている問いはどれでしょうか。
 - ある研究では、AIで区間分割され固定の休止を入れた動画によって、ADHDの学習者と非ADHDの学習者の間の成績差が解消されました。一つのグループのニーズに応える設計が、なぜすべての人の学習を改善しうるのでしょうか。
 - AIシステムは、古い障壁を取り除きながらも新しいアクセシビリティの格差を生むリスクがあると説明されています。テキスト中心で、視覚的で、常時オンラインを前提としたAIツールは、どんな学習者を静かに排除しうるでしょうか。
@@ -63,17 +65,17 @@ connected_articles: [prompt-privilege-equitable-ai-access-2026, adhd-video-segme
 
 **AIによる内容のアクセシビリティ化**は、自動化されたパイプラインが障壁を減らせることを示しています。**[[adhd-video-segmentation-computing-education|Pimenovaら]]**は、AIで区間分割し固定の休止を入れた[[video-education|教育動画]]によって、ADHDの学習者と非ADHDの学習者の間の成績差が解消されることを示しました——これは自動化された内容変換によるユニバーサルデザインラーニングの強力な証拠です。この研究は、[[collaborative-learning|協働的な学習]]の構造が神経多様性のある学習者の安心感にどう影響するかという[[neurodivergent-computing-students|Zastudilら(2026)]]の研究につながります。**[[llm-question-generation-deaf-hard-of-hearing-2026|Chenら]]**は、ろう者および難聴の学習者のために[[llm|LLM]]を活用した問題生成システムを設計し、動画の中で視覚的・感情的に難しい瞬間を狙う「視覚的」および「感情的」な問題方略を導入しました。同時に、テキスト中心のAIプロンプトとろう者・難聴の学習者の手話を母語とする言語との間の持続的な不整合を明らかにし、言語的・文化的に配慮したAI設計の必要性を示しました。**[[text-simplification-its|MuTSE]]**は、読みやすさという相補的な障壁に取り組み、[[intelligent-tutoring|知的個別指導]]のためのLLMによるテキスト平易化を評価し、[[pedagogy|教育的]]な質を見落とす言語的な指標に頼るのではなく[[human-in-the-loop-ai|人間が介在する]]評価の枠組みを通じて、内容の複雑さを各学習者の現在の水準に合わせています。
 
-数式の多い動画は、手作業で書き起こすのではなくアクセシブルにできます。GeminiとLuaLaTeXによるパイプラインは、教育用の物理学の動画16本をPDFに変換し、PDF/UA-2およびISO 32005の検証に合格しました。二度目の試行が必要だった動画は1本だけでした([[gemini-lualatex-physics-video-transcription-2026|Looney & Duston (2026)]])。
+数式の多い動画は、手作業で書き起こすのではなくアクセシブルにできます。GeminiとLuaLaTeXによるパイプラインは、教育用の[[physics-education|物理学]]の動画16本をPDFに変換し、PDF/UA-2およびISO 32005の検証に合格しました。二度目の試行が必要だった動画は1本だけでした([[gemini-lualatex-physics-video-transcription-2026|Looney & Duston (2026)]])。
 
-**感覚的なアクセシビリティ: 盲・弱視・ろうの学習者。** いくつかの記事は、教育技術は視覚的でなければならないという前提を覆しています。**[[kutti-ai-voice-first-learning-companion|Kutti AI]]**は、話し言葉による会話を視覚障害のある子どもたちにとって主要かつ十分な様態としています——リアルタイムの行き詰まり検出、[[multilingual-learning|多言語]]の回答照合、オフライン優先の端末内音声認識が、視覚への依存と接続性の要件の両方を取り除きます。**[[tactile-statistical-graphs-accessibility|Obiuwevwiら]]**は、盲・弱視の学生のために触覚的な3D印刷の統計グラフを250ミリ秒未満で生成する、再利用可能なパイプラインを構築し、画像からのLLMによる図表抽出を任意で備えました。**[[pepper-robot-sign-language-lis-2025|Bollaら]]**は、Pepperソーシャルロボットが理解可能なイタリア手話を生成できるかを探り、ろうの学生と専門の通訳者とともに52の手話を共同設計しました——[[educational-robotics|教育ロボティクス]]をろうの学習者のためのコミュニケーションのアクセシビリティへと広げるとともに、意味にとって重要な非手動要素(表情、姿勢)を再現することの難しさを浮き彫りにしました。**[[khlaif-assistive-genai-visually-impaired-2026|Khlaifら(2026)]]**は、この系譜の研究を高等教育に広げ、パレスチナの視覚障害のある学部学生21人を対象とした[[qualitative-research|質的]]事例研究から、生成AIが個人の特性に合わせて進度・内容・提示方法を調整し、複数の様態にわたって複雑な学術テキストを変換することを見出しました。学習者は生成AIを教師の代替ではなく補完と見なしており、人間的なつながりを保ちながら参加を可能にしています。
+**感覚的なアクセシビリティ: 盲・弱視・ろうの学習者。** いくつかの記事は、教育技術は視覚的でなければならないという前提を覆しています。**[[kutti-ai-voice-first-learning-companion|Kutti AI]]**は、話し言葉による会話を視覚障害のある子どもたちにとって主要かつ十分な様態としています——リアルタイムの行き詰まり検出、[[multilingual-learning|多言語]]の回答照合、オフライン優先の端末内音声認識が、視覚への依存と接続性の要件の両方を取り除きます。**[[tactile-statistical-graphs-accessibility|Obiuwevwiら]]**は、盲・弱視の学生のために触覚的な3D印刷の統計グラフを250ミリ秒未満で生成する、再利用可能なパイプラインを構築し、画像からのLLMによる図表抽出を任意で備えました。**[[pepper-robot-sign-language-lis-2025|Bollaら]]**は、Pepperソーシャルロボットが理解可能なイタリア手話を生成できるかを探り、ろうの学生と専門の通訳者とともに52の手話を共同設計しました——[[educational-robotics|教育ロボティクス]]をろうの学習者のためのコミュニケーションのアクセシビリティへと広げるとともに、意味にとって重要な非手動要素(表情、姿勢)を再現することの難しさを浮き彫りにしました。**[[khlaif-assistive-genai-visually-impaired-2026|Khlaifら(2026)]]**は、この系譜の研究を高等教育に広げ、パレスチナの視覚障害のある[[undergraduate-education|学部学生]]21人を対象とした[[qualitative-research|質的]]事例研究から、生成AIが個人の特性に合わせて進度・内容・提示方法を調整し、複数の様態にわたって複雑な学術テキストを変換することを見出しました。学習者は生成AIを教師の代替ではなく補完と見なしており、人間的なつながりを保ちながら参加を可能にしています。
 
 **インクルーシブな評価の設計**は、セキュリティとアクセシビリティの間の緊張に取り組んでいます。**[[behaviorally-adaptive-visual-diversion-assessment-2026|BAVD]]**は、画面キャプチャによるカンニングを防ぎつつ視覚処理にニーズを持つ学習者に配慮する、適応的な視覚的注意転換の理論的枠組みを提案し、不正行為対策とインクルーシブ学習の原則との間のトレードオフを明示的にモデル化しています。これはより広い[[academic-integrity|学術的誠実性]]および[[assessment|評価]]の関心につながります。
 
 **神経多様性のある学習者の経験**は、障害のある学習者や神経多様性のある学生の声を中心に据えます。**[[neurodivergent-computing-students|Zastudilら]]**は、神経多様性のあるコンピュータサイエンスの学生が、構造化された課題、小さく一貫したチーム、明確な役割定義を必要とすることを見出しました——[[intelligent-tutoring|AIによる個別指導]]や協働ツールが応えなければならない選好です。**[[dyslexlens-dyslexic-learners-ai|DysLexLens]]**は識字障害のある学習者のフォーラム上の議論を分析し、彼らが読み書きの支援のためにAIを評価する一方で、出力の質の不安定さと公平な配慮の欠如から大きなアクセシビリティの障壁に直面していることを明らかにしました。どちらも[[special-education|特別支援教育]]および[[student-experience|学生の経験]]につながります。
 
-**[[cognitive-offloading|認知的オフローディング]]と「アクセスか発達か」のトレードオフ。** [[seung-basham-cognitive-offloading-swld-2026|Seung & Basham (2026)]]は、学習障害のある学生にとって、読み書きへのアクセスの障壁を下げるのと同じ生成AI(テキストの水準調整、要約、執筆支援)が、もし無防備に使われれば、これらの学習者が最も必要とする理解・計画・モニタリングの練習を代替してしまいうることを示しました——これはインクルーシブ学習に中心的な公平性の緊張です。したがってインクルーシブな設計は、ツールが*アクセシブル*かどうかだけでなく、アクセスが可能にしようとしている技能そのものを発達させる学習者の機会を保つかどうかも考えなければなりません。
+**[[cognitive-offloading|認知的オフローディング]]と「アクセスか発達か」のトレードオフ。** [[seung-basham-cognitive-offloading-swld-2026|Seung & Basham (2026)]]は、学習障害のある学生にとって、読み書きへのアクセスの障壁を下げるのと同じ生成AI(テキストの水準調整、要約、[[writing-education|執筆]]支援)が、もし無防備に使われれば、これらの学習者が最も必要とする理解・計画・モニタリングの練習を代替してしまいうることを示しました——これはインクルーシブ学習に中心的な公平性の緊張です。したがってインクルーシブな設計は、ツールが*アクセシブル*かどうかだけでなく、アクセスが可能にしようとしている技能そのものを発達させる学習者の機会を保つかどうかも考えなければなりません。
 
-**識字障害への支援: 検出、支援、そして[[personalized-learning|パーソナライズ]]。** 2026年の学際的な[[meta-analysis-systematic-review|システマティックレビュー]](Dabaghi, D'Urso & Sciarrone、PRISMA準拠、2018–2024年、n=72)は、AIが検出、支援的な支援、パーソナライズされた学習にわたって識字障害のある学生を支えていることを見出しました——ただしこれらの流れは統合されるのではなく並行して進化しており、統合された教育理論よりも技術的な機会に駆動されています。機械学習に基づく教育支援ツールは五つの領域(特定の応用、[[student-engagement|関与]]、個人化、推薦、一般的な支援)にわたりますが、生態学的妥当性や教室での実践的な展開を見落としながら、技術的な性能と分類精度を重視しています。検出の研究([[sensor-and-gaze-analytics|脳波]]、視線追跡、機械学習モデル)は早期介入にとって診断的な見込みを示しますが、専門的な機器と統制された環境を必要とすることが多く、典型的な学校環境での拡張性とアクセシビリティを制限しています。未解決の課題には、実験的な検証の限界、拡張性、センシティブな学生データに関する[[ethics|倫理]]/プライバシーの懸念、[[teacher-role|教師]]の支援と研修の限界、そして言語的・文化的な障壁(研究の多くは英語圏を対象としている)が含まれます——これは、インクルーシブ学習が技術的な能力を、検証され拡張可能で倫理的に根拠のある展開と結びつけなければならないことを示しています。
+**識字障害への支援: 検出、支援、そして[[personalized-learning|パーソナライズ]]。** 2026年の学際的な[[meta-analysis-systematic-review|システマティックレビュー]](Dabaghi, D'Urso & Sciarrone、PRISMA準拠、2018–2024年、n=72)は、AIが検出、支援的な支援、パーソナライズされた学習にわたって識字障害のある学生を支えていることを見出しました——ただしこれらの流れは統合されるのではなく並行して進化しており、統合された教育理論よりも技術的な機会に駆動されています。機械学習に基づく教育支援ツールは五つの領域(特定の応用、[[student-engagement|関与]]、個人化、推薦、一般的な支援)にわたりますが、生態学的妥当性や教室での実践的な展開を見落としながら、技術的な性能と分類精度を重視しています。検出の研究([[sensor-and-gaze-analytics|脳波]]、視線追跡、機械学習モデル)は早期介入にとって診断的な見込みを示しますが、専門的な機器と統制された環境を必要とすることが多く、典型的な学校環境での拡張性とアクセシビリティを制限しています。未解決の課題には、実験的な検証の限界、拡張性、センシティブな学生データに関する[[ethics|倫理]]/[[privacy|プライバシー]]の懸念、[[teacher-role|教師]]の支援と研修の限界、そして言語的・文化的な障壁(研究の多くは英語圏を対象としている)が含まれます——これは、インクルーシブ学習が技術的な能力を、検証され拡張可能で倫理的に根拠のある展開と結びつけなければならないことを示しています。
 
 **障害を中心に据えたAI批判**は、AIシステムが含むのではなく周縁化しうる在り方を検討します。**[[genai-minoritized-knowledges-disability|Tali-Otmani]]**は、英語圏の欧米中心の訓練データのために、高等教育における[[generative-ai|生成AI]]システムが障害を中心に据えた知の様式を積極的に周縁化すると論じます——これは[[equity-in-ai-education|公平性]]の認識論的な正義に関する懸念につながります。
 
@@ -87,7 +89,7 @@ connected_articles: [prompt-privilege-equitable-ai-access-2026, adhd-video-segme
 
 インクルーシブ学習は[[equity-in-ai-education|公平性]]と深くつながっています——アクセシビリティは単なる技術的な関心事ではなく、誰が学習に参加できるかという問いなのです。それは、具体的なアクセスの層として[[accessibility|アクセシビリティ]]に、ツールの層として[[assistive-technology|支援技術]]に、理論的な基盤として[[universal-design-for-learning|ユニバーサルデザインラーニング]]に、障害特有のアプローチとして[[special-education|特別支援教育]]に、講座やツールがどう構造化されるかとして[[learning-design|学習設計]]に、そして差異を欠陥ではなく多様性として捉え直す枠組みとして[[neurodiversity|神経多様性]]につながります。手話ロボットや触覚的なツールに関する研究は、アクセシビリティを[[educational-robotics|教育ロボティクス]]や[[educational-nlp|教育NLP]]に結びつけ、テキストの平易化はそれを[[sociocultural-learning|社会文化的学習]]や[[adaptive-learning|適応的学習]]につなげます。[[ai-education|AI教育]]と[[generative-ai|生成AI]]のつながりは、約束(自動化された内容の適応)と危険(排除を再生産するAIシステム)の両方を浮き彫りにします。
 
-## インクルーシブ学習を設計する教育者への含意
+## 実践への含意
 
 - **除外された様態を最初に設計する。最後ではない。** 最初から盲・弱視の利用者に向けて作ること([[kutti-ai-voice-first-learning-companion|Kutti AI]]、[[tactile-statistical-graphs-accessibility|触覚グラフ]])は、オフラインでも資源の乏しい環境でも動くツールを生み出します——アクセシビリティは後付けではなく触媒です。
 - **対象となるコミュニティと共同設計する。** [[pepper-robot-sign-language-lis-2025|手話ロボット]]や[[llm-question-generation-deaf-hard-of-hearing-2026|ろう者・難聴の学習者の問題生成]]は、コミュニティの参加が設計者が予見できない障壁(たとえば手話を母語とすること)を明るみに出せることを示しています——学習者とコミュニティを設計に関わらせましょう。

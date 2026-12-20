@@ -1,7 +1,7 @@
 ---
 title: 웰빙
 created: "2026-08-13T18:30:57-04:00"
-updated: "2026-12-13T02:10:16-05:00"
+updated: "2026-12-20T03:18:51-05:00"
 type: concept
 foundations: [ai-literacy]
 pedagogy: [motivation, social-emotional-learning]
@@ -11,7 +11,7 @@ level: [higher ed]
 confidence: high
 connected_faqs: [how-ai-impacts-students, ai-anxiety-wellbeing]
 translation_of: concepts/well-being
-source_updated: "2026-12-12T17:12:00-05:00"
+source_updated: "2026-12-15T17:05:00-05:00"
 translation_note: "영어 페이지의 자동 번역이며, 아직 원어민의 검수를 받지 않았습니다."
 contributors: [editor]
 ai_assist:
@@ -48,15 +48,15 @@ connected_articles: [kayali-ai-literacy-tpack-wellbeing-2026, ai-chatbots-emotio
 
 - **[[ai-literacy|AI 리터러시]]와 사회정서 학습:** [[sec-ai-literacy-narrative-review-2026|SEC를 AI 리터러시에 통합하는 연구]]는 교육자와 학생의 정서 지능과 웰빙을 기르는 것이 AI-[[sociocultural-learning|매개 학습]] 환경을 항해하는 데 필수적이라고 논하며, [[social-emotional-learning|사회정서학습]]과 AI의 정서적 차원에 연결됩니다.
 - **대부분의 사용자는 효과를 보고하지 않으며, 해는 소수에 집중됩니다.** AI가 사람들에게 미치는 영향에 관한 여덟 가지 질문을 다룬 리뷰는 정신 건강에 대한 대규모의 해를 보여 주는 증거를 찾지 못하는 한편, 과도한 사용, 동반자 앱에 대한 정서적 의존, 취약한 사용자의 AI 연관 정신증 사례를 기록합니다([[summerfield-empirical-evidence-eight-ways-ai-impacting-2026|Summerfield et al., 2026]]). 그 틀은 AI가 평균적인 사용자가 아니라 모든 사용자에게 안전하게 만들어져야 한다는 것입니다.
-- **AI 불안과 학생 경험:** 학생의 AI 참여에 관한 연구들(예: [[students-engagement-with-generative-ai-in-academic-learning-a-self-determination|SDT 기반 연구]])은 AI 사용이 불안, 신뢰, 자신감과 얽혀 있으며, 학문적 정직성, [[creativity|창의성]], [[cognitive-offloading|과잉 의존]]에 대한 우려로 학생의 웰빙이 영향받음을 발견합니다.
+- **AI 불안과 학생 경험:** 학생의 AI 참여에 관한 연구들(예: [[students-engagement-with-generative-ai-in-academic-learning-a-self-determination|SDT 기반 연구]])은 AI 사용이 불안, [[trust|신뢰]], 자신감과 얽혀 있으며, 학문적 정직성, [[creativity|창의성]], [[cognitive-offloading|과잉 의존]]에 대한 우려로 학생의 웰빙이 영향받음을 발견합니다.
 - **시험 불안은 제거되는 것이 아니라 재분배됩니다.** [[mulvenon-test-anxiety-ai-accountability-2026|Mulvenon(2026)]]은 [[assessment|평가]]가 일회적 고부담 시험에서 지속적이고 자료 기반인 평가로 옮겨감에 따라, 알고리즘적 책무성이 새로운 압력 체계를 더한다고 논합니다. 그 기제, 즉 즉시성, 가시성, 자료의 영속성은 급성 시험 스트레스를 좀처럼 보고되지 않는 확산적이고 지속적인 수행 감시로 바꿉니다.
 - **불안 감소가 반드시 이로운 것은 아닙니다.** 대학 입학 전 학생 35명을 대상으로 한 균형설계 개인 내 연구에서, LLM 증강 대화형 에이전트는 [[oral-assessment|구술 평가]] 중 [[self-report-measures|자기보고]] 불안을 낮췄으나(차분함 6.50 대 5.86, p = .028), 저자들은 중간 수준의 불안이 촉진적일 수 있음을 경계하고 성취 점수는 기록하지 않았습니다([[aivaluate-anxiety-assessment-2026|Yusuf, Money와 Daylamani-Zad(2026)]]).
 
 - **높은 승인이 부담과 공존할 수 있으며, AI 과업 압력이 그 이익을 약화시킵니다.** 1학년 학생 551명 가운데 82.76%가 디지털·지능형 내용의 통합을 승인한 반면 69.51%는 [[anxiety-and-stress|불안]]이나 긴장을 보고했고, AI 숙련도-적응 기울기는 AI 과업 압력이 오르며 0.42에서 0.20으로 떨어졌습니다([[ai-enabled-course-development-first-year-adjustment-2026|Zhang & Yin(2026)]]).
 
 - **지각된 AI 역량이 목표 진행을 통해 정신 건강을 높일 수 있습니다.** [[perceived-ai-intelligence-medical-students-mental-health-2026|Chen 등(2026)]]은 지각된 보조 도구 지능에서 정신 건강으로 가는 직렬 경로가 유의함을(B = 0.098) 발견하고, [[ai-literacy|AI 리터러시]]가 높을 때(0.124) 낮을 때(0.072)보다 강함을 발견했으나, 모든 결과는 짧은 과업 직후에 측정되었습니다.
-- **정서적 지원 교습이 웰빙에 자동으로 더 좋은 것은 아닙니다.** 대수학 교사에 추가된 LLM 마음챙김 층위는 두 조건 모두에서 상태-수학 불안을 줄였으나 인지 전용 힌트와 되먹임보다 더 줄이지는 않았으며, 학생은 마음챙김 에이전트를 더 지원적으로 평가했습니다 — 지각된 배려를 웰빙 결과로 읽는 것에 대한 경계입니다([[mindful-llm-math-tutoring-2026|Rief 등, 2026]]).
-- **웰빙 신호로서의 AI 불안, 적응, 의존:** [[zhang-ai-anxiety-academic-motivation-emotion-2026|Zhang 등(2026)]]은 대규모 중국 표본에서 AI 불안이 감소된 [[metacognition|정서 규제]]를 통해 학업 동기와 부적으로 연결됨을(성별에 의해 조절됨) 발견합니다; [[wu-psychological-adaptation-ai-japanese-learning-2026|Wu(2026)]]는 [[language-learning|일본어]] 학습자가 기술스트레스와 회복탄력성에 의해 추동된 부적응, 중간, 긍정적 심리 적응 프로파일로 분류되며 한 학기 동안 더 나은 적응으로 옮겨감을 보여 줍니다; 그리고 [[yan-conversational-ai-engagement-dependence-synthesis-2026|Yan(2026)]]은 [[conversational-ai|대화형 AI]] 참여의 횡단면 상관(외로움, 불안, 낮은 웰빙)이 결과로 읽혀서는 안 되며, 지원적이고 해로운 경험이 공존함을 경계합니다.
+- **정서적 지원 교습이 웰빙에 자동으로 더 좋은 것은 아닙니다.** 대수학 교사에 추가된 LLM 마음챙김 층위는 두 조건 모두에서 상태-수학 불안을 줄였으나 인지 전용 힌트와 [[feedback|되먹임]]보다 더 줄이지는 않았으며, 학생은 마음챙김 에이전트를 더 지원적으로 평가했습니다 — 지각된 배려를 웰빙 결과로 읽는 것에 대한 경계입니다([[mindful-llm-math-tutoring-2026|Rief 등, 2026]]).
+- **웰빙 신호로서의 AI 불안, 적응, 의존:** [[zhang-ai-anxiety-academic-motivation-emotion-2026|Zhang 등(2026)]]은 대규모 중국 표본에서 AI 불안이 감소된 [[metacognition|정서 규제]]를 통해 학업 동기와 부적으로 연결됨을(성별에 의해 조절됨) 발견합니다. [[wu-psychological-adaptation-ai-japanese-learning-2026|Wu(2026)]]는 [[language-learning|일본어]] 학습자가 기술스트레스와 회복탄력성에 의해 추동된 부적응, 중간, 긍정적 심리 적응 프로파일로 분류되며 한 학기 동안 더 나은 적응으로 옮겨감을 보여 줍니다. 그리고 [[yan-conversational-ai-engagement-dependence-synthesis-2026|Yan(2026)]]은 [[conversational-ai|대화형 AI]] 참여의 횡단면 상관(외로움, 불안, 낮은 웰빙)이 결과로 읽혀서는 안 되며, 지원적이고 해로운 경험이 공존함을 경계합니다.
 
 **4주 [[rct|무작위 시험]]은 설계 선택이 아니라 시간이 웰빙을 움직였음을 발견했습니다.** [[fang-chatbot-psychosocial-extended-use-2025|Fang et al. (2025)]]은 성인 981명을 인터페이스(텍스트, 중립적 음성, 매력적인 음성)와 주제(개방형, 비개인적, 개인적)의 아홉 가지 조합 중 하나에 배정하여 28일간 GPT-4o를 사용하게 했습니다. 어느 조작도 외로움, 실제 세계 사회화, 정서적 의존, 문제적 사용을 유의하게 바꾸지 않았으며, 이는 Yan이 경계하는 상관들에 대한 가장 강한 실험적 점검입니다. 자발적 일일 사용 시간은 네 가지 결과 모두를 해로운 방향으로 예측했고, 봇을 신뢰하거나 친구로 보는 사용자가 가장 의존적이었습니다. 사용 시간은 무작위 배정되지 않았으므로 방향은 여전히 열려 있습니다.
 
@@ -73,7 +73,7 @@ connected_articles: [kayali-ai-literacy-tpack-wellbeing-2026, ai-chatbots-emotio
 
 **교사에게 역량은 직무 만족도를 통해서만 웰빙에 이릅니다.** [[kayali-ai-literacy-tpack-wellbeing-2026|Kayalı et al. (2026)]]은 현직 교사 350명을 모형화하여 [[ai-literacy|AI 리터러시]]가 모든 AI-[[tpack|TPACK]] 구성요소에 강하게 공급됨을(β = 0.65~0.73) 발견했으나, 구성요소들은 만족도에서 갈렸습니다. AI 기술적 내용 지식은 만족도를 높인 반면(β = 0.41) 기술 지식 단독은 낮췄습니다(β = −0.30). 그런 다음 만족도가 효과를 정서적, 심리적, 사회적 웰빙으로 날랐으며(β = 0.42, 0.68, 0.57) 직접 경로는 살아남지 못했습니다 — 다만 모형은 만족도의 11퍼센트만 설명합니다.
 
-고등 교육에서 대화형 AI에 관한 28개 연구를 대상으로 한 범위 검토는 디지털 웰빙이 명시적인 설계 목표로 고려되는 경우가 드물었고, 대부분의 연구가 학습 성과, 사용성, 만족도, 기술 수용성을 대신 평가했음을 발견했습니다. 이것이 증거가 남긴 평가 격차이며, 이 검토의 네 번째 원칙인 책임 있는 AI 사용과 디지털 웰빙은 검토 대상 설계들이 그것을 갖추지 못했기 때문에 존재합니다([[akhtar-compassionate-conversational-ai-sdt-2026|Akhtar, 2026]]).
+고등 교육에서 대화형 AI에 관한 28개 연구를 대상으로 한 범위 검토는 디지털 웰빙이 명시적인 설계 목표로 고려되는 경우가 드물었고, 대부분의 연구가 학습 성과, [[usability-research|사용성]], 만족도, [[technology-acceptance-model|기술 수용성]]을 대신 평가했음을 발견했습니다. 이것이 증거가 남긴 평가 격차이며, 이 검토의 네 번째 원칙인 책임 있는 AI 사용과 디지털 웰빙은 검토 대상 설계들이 그것을 갖추지 못했기 때문에 존재합니다([[akhtar-compassionate-conversational-ai-sdt-2026|Akhtar, 2026]]).
 
 기반시설 붕괴 아래에서 웰빙 질문은 잠재력이 아예 활성화될 수 있는지가 됩니다. [[al-hroub-gaza-faculty-ai-trauma-underachievement-2026|Al-Hroub과 Shuayb]]는 가자에서 교수진 아홉 명을 인터뷰하여, 그들이 고잠재력 학생의 성적 하락을 능력 상실이 아니라 막힌 경로로 읽고, AI 지원 학습을 전력, 기기, 연결성, 멘토링에 조건부인 안내된 증강으로만 받아들인다는 것을 발견했습니다. 웰빙 문헌은 작동하는 기관 안의 스트레스와 소속을 다룹니다. 이 설명은 기관 자체가 손상되어 전력과 대역폭이 필요한 도구가 개입이 될 수 없는 사례를 더합니다.
 
@@ -93,18 +93,29 @@ AI 사용과 웰빙의 관계는 단조롭지 않을 수 있습니다. [[yang-ai
 
 GenAI가 웰빙을 지원하는지 훼손하는지는 행위 수준에서 답할 수 없을 수 있습니다. 다섯 개의 친구 삼인조에서, 학생들은 이해관계와 과제에 따라 선을 그어 짧은 디코딩을 준비로, 에세이 초안 작성을 대체로 다루었고, 저자들은 같은 설명 요청도 학생이 다음 문제를 혼자 풀었을 때는 증강으로, 모형을 기다렸을 때는 대체로 읽었습니다. 기록은 점수 없이 여덟 가지 Flourishing Scale 요소에 비추어 코딩되었으므로, 이것은 [[self-efficacy|역량]]과 [[deskilling|위축]]에 관한 증언이지 웰빙 결과가 아닙니다. 그것이 더하는 것은 사용 빈도가 둘을 구별할 수 없다는 점입니다([[beckingham-techno-wellbeing-student-experiences-generative-ai-2026|Beckingham 외, 2026]]).
 
-**사회정서적 증거 기반은 누가 행동해야 하는지를 말하지 않습니다.** AI와 [[social-emotional-learning|사회정서 학습]]이 교차하는 지점의 65개 연구에 대한 [[meta-analysis-systematic-review|체계적 검토]]는 거의 4분의 3이 정책적 함의를 언급하지 않았고, 언급한 소수도 프라이버시, [[teacher-education|교사 훈련]], 자원 배분에 대해 행위자별 지침을 거의 제공하지 않았음을 발견했습니다([[policy-deficit-ai-sel-2026|Tran, Liu and Nguyen (2026)]]). 따라서 설계 고려사항으로서의 웰빙은 효과에 관한 증거는 있으나 책임에 관해서는 거의 없으며, 누가 그것을 위해 설계할 것인가라는 질문을 문헌이 아니라 기관에 남깁니다.
+**사회정서적 증거 기반은 누가 행동해야 하는지를 말하지 않습니다.** AI와 [[social-emotional-learning|사회정서 학습]]이 교차하는 지점의 65개 연구에 대한 [[meta-analysis-systematic-review|체계적 검토]]는 거의 4분의 3이 정책적 함의를 언급하지 않았고, 언급한 소수도 [[privacy|프라이버시]], [[teacher-education|교사 훈련]], 자원 배분에 대해 행위자별 지침을 거의 제공하지 않았음을 발견했습니다([[policy-deficit-ai-sel-2026|Tran, Liu and Nguyen (2026)]]). 따라서 설계 고려사항으로서의 웰빙은 효과에 관한 증거는 있으나 책임에 관해서는 거의 없으며, 누가 그것을 위해 설계할 것인가라는 질문을 문헌이 아니라 기관에 남깁니다.
 
 한 개념적 재틀짐은 [[self-regulated-learning|정서 규제]] 지원을 정서 탐지만이 아니라 신체 활동과 캠퍼스 생태에 근거시킵니다: 어떤 단일 표현 채널도 맥락 없이는 고통을 식별하지 못하므로, AI는 운동을 통해 규제를 지원하고 해석은 교사와 상담사가 유지해야 하며, 정서 감시는 출석이나 채점에 묶이는 순간 강제적이 됩니다([[ai-emotion-regulation-sport-exercise-2026|Zhang 등(2026)]]).
 
 ## 다른 개념들과의 연결
 
-웰빙은 [[student-experience|학생 경험]](학습자 전체 경험의 한 차원으로서), [[social-emotional-learning|사회정서학습]]과 [[affective-computing|정서 컴퓨팅]](AI가 교차하는 정서적 역량), [[ethics|윤리]](핵심 윤리적 고려사항으로서), [[motivation|동기]]와 [[self-regulated-learning|자기조절 학습]](웰빙이 이들을 뒷받침하고 이들에 의해 뒷받침됨), [[teacher-ai-competency|교수자의 AI 역량]](교육자의 역량과 웰빙), 그리고 AI가 웰빙을 형성하는 환경으로서의 [[higher-ed|고등 교육]]과 [[k-12]]에 연결됩니다.
+웰빙은 [[student-experience|학생 경험]]([[learners|학습자]] 전체 경험의 한 차원으로서), [[social-emotional-learning|사회정서학습]]과 [[affective-computing|정서 컴퓨팅]](AI가 교차하는 정서적 역량), 그리고 [[ethics|윤리]](핵심 윤리적 고려사항으로서). 웰빙은 또한 [[motivation|동기]]와 [[self-regulated-learning|자기조절 학습]](웰빙이 이들을 뒷받침하고 이들에 의해 뒷받침됨), [[teacher-ai-competency|교수자의 AI 역량]](교육자의 역량과 웰빙), 그리고 AI가 웰빙을 형성하는 환경으로서의 [[higher-ed|고등 교육]]과 [[k-12]]에 연결됩니다.
 
 **마찰, 의미, 외로움을 신호로.** [[zohar-bloom-inzlicht-against-frictionless-ai-2026|Zohar, Bloom과 Inzlicht(2026)]]는 웰빙 논증에 기제를 제공합니다: 노력은 우리의 행동이 중요하다는 신호이므로, 과업을 향해 일하는 사람은 더 역량 있다고 느끼고 산출물을 더 가치 있게 여기며 더 목적 있게 봅니다 — 객관적으로 무의미한 과업에서도 마찰을 더하면 평가된 의미가 높아집니다. 관계에 관해서는 이들이 외로움을 질병(심혈관 질환, 치매, 뇌졸중, 조기 사망과 연결됨)으로만이 아니라 허기나 고통과 같은 **[[biology-education|생물학적]] 신호**로 다룹니다: 다가가고, 초대를 받아들이고, 기존 관계에 투자하고, 어려운 대화를 참게 하는 불편함입니다. AI 동반자는 그 불편함을 달랠 수 있으며, 저자들은 이것을 어떤 경우에는 진정한 진전으로 여기면서도 연결을 이끄는 신호를 침묵시키기도 한다고 봅니다 — 그리고 이 논증을 단계별로 누그러뜨려, 상황이 아니라 선택에 의해 고립된 사람들에게 그러한 기술에의 접근을 거부하는 것은 "잔인할 것"이라고 말합니다([[motivation|동기]], [[social-emotional-learning|사회정서학습]]).
 
 정서적 지원과 연결감은 한 표본 안에서 반대 방향으로 움직일 수 있습니다. 사우디 고등 교육 학생 819명 사이에서 챗봇에 대한 만족도는 평균 4.29, 도구에 대한 경험은 4.19였던 반면, 챗봇이 인간 연결을 줄인다는 우려는 4.36으로 가장 높게 평가된 구인이었습니다([[ai-chatbots-emotional-support-human-connection-2025|Al-Zahrani(2025)]]). 그 우려는 만족도와 함께 떨어지기보다 경험과 함께 올라갔습니다(표준화 계수 .64 대 .11).
 
+## 실천을 위한 함의
+
+행정가는 상당한 비율의 학생이 이미 정신 건강 질문을 범용 비서에게 가져가고 있다는 점을 예상하고, 그것을 설계해야 할 지원 경로로 다루어야 합니다. 한 캠퍼스 설문은 그 습관이 웰빙 점수가 가장 낮은 사람들에게 집중되어 있음을 발견했습니다.
+
+행정가는 직원을 위한 AI 도입에서 기술스트레스와 지각된 지원을 함께 추적할 수 있습니다. 도입 자체는 직업적 웰빙과 무관했지만 긴장은 그것을 낮추었기 때문입니다.
+
+교수진 개발자는 AI 리터러시를 자신감 구축만이 아니라 직원 개발의 목표로 삼을 수 있습니다. 대학 교사를 대상으로 한 구조 모형에서, 직원들이 AI에 관해 아는 것은 도구에 대한 자신감보다 기술적 웰빙 감각을 훨씬 더 많이 이끌었습니다.
+
+강사는 학생들이 얼마나 지지받는다고 말하는지에서 웰빙을 추론하지 말고 직접 측정할 수 있습니다. 추가된 마음챙김 층위는 수학 불안을 낮추었지만 보통의 힌트보다 더 낮추지는 않았고, 학생들은 그것을 더 따뜻하다고 평정했습니다.
+
+프로그램 책임자는 AI 지원 직원 개발 노력이 도구 사용이 아니라 신뢰, 멘토링, 동료 지원, 협력을 강화하는지를 기준으로 판단할 수 있습니다. 그러한 작업이 전문적 지원으로 인정되는지의 기준은 노출이 아니라 관계입니다.
 ## 흔한 오해
 
 - **"학생의 승인은 웰빙이 뒷받침되고 있음을 보여 준다."** **1학년 학생 551명** 가운데 **82.76%가 디지털·지능형 내용의 통합을 승인**했으며, **높은 승인은 부담과 공존했고 AI 과업 압력은 그 이익을 약화시켰습니다**. 승인과 부담이 함께 오르므로, 만족도 조사는 바로 이 지점에서 오도합니다.

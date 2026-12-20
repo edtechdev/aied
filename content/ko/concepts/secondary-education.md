@@ -1,14 +1,14 @@
 ---
 title: 중등 교육
 created: "2026-11-15T00:10:00-05:00"
-updated: "2026-12-12T16:21:04-05:00"
+updated: "2026-12-20T03:18:51-05:00"
 type: concept
 pedagogy: [help-seeking, student-engagement, self-regulated-learning, metacognition]
 technology: [generative-ai, intelligent-tutoring, llm]
 level: [secondary, middle school, k 12]
 confidence: medium
 translation_of: concepts/secondary-education
-source_updated: "2026-12-12T15:30:00-05:00"
+source_updated: "2026-12-16T08:25:18-05:00"
 translation_note: "영어 페이지의 자동 번역이며, 아직 원어민의 검수를 받지 않았습니다."
 contributors: [editor]
 ai_assist:
@@ -18,9 +18,12 @@ ai_assist:
     agent: hermes-agent
 connected_concepts: [k-12, primary-education, undergraduate-education, intelligent-tutoring, academic-integrity, ai-detection, automated-assessment, assessment-validity, ai-literacy, help-seeking]
 connected_articles: [one-click-away-khanmigo-two-year-school-experiment-2026, ai-tutoring-micro-rct-gcse-science-2026, leite-its-k12-meta-analysis-2025, ai-supported-instruction-stem-meta-analysis-2026, genai-learning-motivation-meta-analysis-2026, kreijkes-llm-note-taking-reading-comprehension-2026, jansen-argumentative-writing-feedback-receptivity-2026, chang-shared-epistemic-agency-gai-scientific-writing-2026, clerc-ai-literacy-workshop-llm-regulation-2026, cuenca-rodriguez-genai-use-caution-trajectories-2026, schaller-ai-text-detection-authentic-writing-2026, chan-rethinking-aigiarism-secondary-integrity-2026, ai-marking-accuracy-gcse-physics-2026, porcaro-ai-grading-benchmark-2026, wu-genai-scientific-literacy-china-2026, student-motivation-need-satisfaction-genai-sdt-2026, perez-montesdeoca-genai-secondary-systematic-review-2026, wu-genai-secondary-innovation-digital-literacy-2026, zhang-ai-learning-tools-tpb-high-school-2026, schicchi-high-school-genai-attitudes-scale-2026, torres-peralta-perceived-learning-engagement-homework-2026, cho-chatgpt-high-school-gpa-2025, donate-beby-ai-literacy-academic-ai-use-secondary-2027, vals-ai-teen-conversation-safety-2026, nagata-ai-chatbot-cognitive-outcomes-adolescents-2026, worden-llm-hints-math-feedback-2026]
+connected_resources: [ai-ready-learning-pathways]
 ---
 
 *영어 페이지의 자동 번역이며, 아직 원어민의 검수를 받지 않았습니다.*
+
+> **중등 교육** — 초등학교와 대학 사이의 학교 단계로, 보통 11세에서 18세를 아우릅니다. 중학교와 고등학교를 포함하며, 교과 전문 교사, 외부 시험, 광범위한 학생 AI 사용이 교수와 평가를 형성합니다.
 
 > **종합:** 중등 교육은 [[generative-ai|생성형 AI]] 사용이 일상적이고 측정된 [[learning-gains|학습 성과]]가 그에 대한 주장보다 작은 구간입니다. 일반 중학교에서의 2년 시험은 연간 약 0.06–0.08 SD를 만들었고, K-12 [[intelligent-tutoring|지능형 튜터링]] [[meta-analysis-systematic-review|메타분석]]은 약 g = 0.27이었습니다. 모델 능력이 아니라 [[student-engagement|참여]]와 [[help-seeking|도움 요청]]이 효과를 제한하기 때문입니다. 학생들은 인지적 일을 더 많이 해 주는 도구를 선호하고, [[ai-detection|탐지기]]는 에세이 전체는 구분하지만 문장은 구분하지 못합니다. 증거는 시험 복습에서 [[writing-education|쓰기]]와 저작자성, 채점, 탐지, 그리고 사용이 회의심을 앞지르는 중학교 시절까지 이어집니다.
 
@@ -28,7 +31,7 @@ connected_articles: [one-click-away-khanmigo-two-year-school-experiment-2026, ai
 
 - 튜터가 클릭 한 번 거리에 있지만, 중앙값 학생은 실수가 포함된 세션의 17%에서만 도움을 요청했습니다. 여러분의 교실에서 건너뛰기보다 물어보는 것을 더 저렴하게 만드는 것은 무엇입니까?
 - 학생들은 노트 필기보다 [[conversational-ai|챗봇]]을 선호했지만 그것에서 더 적게 배웠습니다. 시험이 그 덫을 적발하기 전에 여러분은 어떻게 그것을 잡아내겠습니까?
-- 탐지기는 에세이 전체에서 F1 0.96, 문장에서 0.88에 도달하지만, 한 번 다시 쓰면 재현율의 3분의 1을 잃습니다. 어떤 진실성 정책이 그것을 견디겠습니까?
+- 탐지기는 에세이 전체에서 F1 0.96, 문장에서 0.88에 도달하지만, 한 번 다시 쓰면 재현율의 3분의 1을 잃습니다. 어떤 [[academic-integrity|진실성]] 정책이 그것을 견디겠습니까?
 - 거의 모든 중등 시험은 단원 평가로 4~12주간 진행됩니다. 무엇이 1년짜리 학과 단위 도입을 정당화하겠습니까?
 - 보고된 사용은 12에서 17로 늘어나지만 산출물에 대한 [[trust|신뢰]]는 제자리입니다. 6~9학년 어디에서 검증을 가르치겠습니까?
 
@@ -40,7 +43,7 @@ connected_articles: [one-click-away-khanmigo-two-year-school-experiment-2026, ai
 
 ## 연구가 측정하는 것
 
-- **지능형 튜터링의 이득은 소박하고 거리가 멀어질수록 줄어듭니다.** 11개 시스템에 관한 미국 실험 18건은 g = 0.271로 통합되었고, 초등(0.266)과 중학교(0.256)에서 거의 동일했습니다. 농촌 학교가 포함되면 효과는 0.146으로 떨어졌고 6개월이 지나면 유의미하지 않은 0.110이 되었습니다. 연말 결과(0.155)는 즉각적 사후 검사(0.460)의 3분의 1이었습니다([[leite-its-k12-meta-analysis-2025|Leite 외, 2025]]).
+- **지능형 튜터링의 이득은 소박하고 거리가 멀어질수록 줄어듭니다.** 11개 시스템에 관한 미국 실험 18건은 g = 0.271로 통합되었고, 초등(0.266)과 중학교(0.256)에서 거의 동일했습니다. [[rural-education|농촌 학교]]가 포함되면 효과는 0.146으로 떨어졌고 6개월이 지나면 유의미하지 않은 0.110이 되었습니다. 연말 결과(0.155)는 즉각적 사후 검사(0.460)의 3분의 1이었습니다([[leite-its-k12-meta-analysis-2025|Leite 외, 2025]]).
 
 - **STEM 검토는 더 약한 품질 통제 아래 더 큰 효과를 보고합니다.** 실험 및 준실험 연구 35건은 g = 0.670으로 통합되었고, 고등학교는 1.099, 중학교는 0.392였습니다. 저자들은 공식 평가 도구를 적용하지 않았고, 고정 효과 이질성은 I² = 82.98%에 달했습니다([[ai-supported-instruction-stem-meta-analysis-2026|Doğan 외, 2026]]).
 
@@ -51,6 +54,7 @@ connected_articles: [one-click-away-khanmigo-two-year-school-experiment-2026, ai
 ## 튜터링, 복습, 그리고 참여의 문제
 
 - **접근이 사용은 아닙니다.** 테네시 중학교 18곳에서 Khanmigo는 학생당 약 \$15로 수학 성취를 연간 0.06–0.08 SD 높였는데, 이는 AI 없는 같은 Khan Academy 연습의 이득과 비슷했습니다. 학생의 96%가 사용해 보았지만, 중앙값 학생은 실수가 포함된 세션의 17%에서만 메시지를 보냈습니다([[one-click-away-khanmigo-two-year-school-experiment-2026|Oreopoulos와 Low, 2026]]).
+- **오류 특화 힌트가 중학교 수학에서 교사 피드백을 확장합니다.** ASSISTments에서 7학년 학생 20,000명 이상을 대상으로 한 두 번의 무작위 시험에서, 흔한 오답에 대한 LLM 작성 힌트는 정확성 피드백만 제공한 것보다 교정과 다음 문제 성공을 완만하게 높였고, 이전 다섯 문제를 틀린 학생에게 가장 큰 이점을 보였습니다. 둘 다 존재하는 곳에서는 그 힌트가 교사가 쓴 메시지와 맞먹었습니다([[worden-llm-hints-math-feedback-2026|Worden et al. (2026)]]).
 
 - **교실에 있는 사람이 어려움의 경험을 바꿉니다.** 교육과정 수준 이상으로 학습하는 식스폼(sixth-form) 학생 149명에서, 스트레스는 개방 웹 검색자의 32.0%, 생성형 AI 튜터 사용자의 19.2%, 인간 튜터와 함께한 학생의 5.8%가 보고했습니다. 학습 결과는 측정되지 않았습니다([[ennion-human-tutoring-genai-tutoring-search-2026|Ennion과 McLellan, 2026]]).
 
@@ -80,9 +84,11 @@ connected_articles: [one-click-away-khanmigo-two-year-school-experiment-2026, ai
 
 이 검토가 확립하는 것은 조건부입니다. 피드백이 가장 강한 응용이었고, 포함된 한 연구에서는 맞춤 어휘 피드백이 점수를 거의 두 배로 올린 반면, 완전 위임은 학습을 좁혔고 산출물을 비교하거나 거부하는 것은 학습을 깊게 했습니다. 정확도는 과목보다 과제 난이도를 추적했습니다. BingChat과 Bard는 기초 생물학 문항에서 92.11%에 도달했지만, 모든 도구가 고차 문항에서는 20% 미만이었고, 자동 채점은 인간 평가자와 50.8% 일치에 도달했습니다. 설문 연구는 사용량보다 깊이를 가리킵니다. [[wu-genai-secondary-innovation-digital-literacy-2026|Wu와 Zhang(2025)]]은 횡단면 설계에서 사용 깊이가 자기 평정 혁신 역량을 추적한 반면 빈도는 그렇지 않음을 발견했으며, 그 경로들은 상관을 다시 진술합니다.
 
-**사용은 도입 의향이 아니라 인지적 외주화로 구조화됩니다.** 중등 학생 3,415명을 대상으로 한 설문에서, 인지적 외주화는 콘텐츠 생성 및 문제 해결(β = 0.615), 창의적 생산(β = 0.412), 프롬프트 작성(β = 0.407)과 가장 강하게 연관되었고, 조작적 생성형 AI 지식은 비판적 평가(β = 0.340)와 가장 강하게 연관되었습니다. 이 모형은 콘텐츠 생성 변량의 37.9%와 비판적 평가 변량의 17.9%를 설명했으며, 저자들은 이 경로들을 인과 효과가 아니라 방향성 있는 명세로 다룹니다([[donate-beby-ai-literacy-academic-ai-use-secondary-2027|Donate-Beby 외, 2027]]).
+**사용은 도입 의향이 아니라 인지적 외주화로 구조화됩니다.** 중등 학생 3,415명을 대상으로 한 설문에서, 인지적 외주화는 콘텐츠 생성 및 [[problem-solving|문제 해결]](β = 0.615), 창의적 생산(β = 0.412), 프롬프트 작성(β = 0.407)과 가장 강하게 연관되었고, 조작적 생성형 AI 지식은 [[critical-thinking|비판적 평가]](β = 0.340)와 가장 강하게 연관되었습니다. 이 모형은 콘텐츠 생성 변량의 37.9%와 비판적 평가 변량의 17.9%를 설명했으며, 저자들은 이 경로들을 인과 효과가 아니라 방향성 있는 명세로 다룹니다([[donate-beby-ai-literacy-academic-ai-use-secondary-2027|Donate-Beby 외, 2027]]).
 
-도입은 의향을 따릅니다. 불안은 이후에 작용합니다. [[zhang-ai-learning-tools-tpb-high-school-2026|Zhang과 An(2026)]]은 [[anxiety-and-stress|AI 불안]]이 의향과 무관하지만(β = 0.056, p = 0.123) 세 행동 모두에는 부적이며, 산출물 적용에서 가장 강하다는 것을 발견했습니다(β = −0.247). 유용성이 선행하고 성인 기대가 역량보다 상위인 모형에서였습니다. 측정도 파일럿 수준입니다. [[schicchi-high-school-genai-attitudes-scale-2026|Schicchi와 Taibi(2026)]]는 학생 93명의 19문항 태도 척도에서 세 요인을 유지했으며, 확인적 모형은 없었습니다.
+**객관적 사용 데이터가 인지적 주의를 더합니다.** 미국 청소년 780명(평균 16세)의 수동 Android 기록은 교육용 AI 챗봇 사용을 — 표본의 5.1% — 더 낮은 연령 보정 복합, 결정화 및 유동 점수와 연결했습니다; 일반 목적 및 동반자 사용은 유의한 연관을 보이지 않았습니다([[nagata-ai-chatbot-cognitive-outcomes-adolescents-2026|Nagata et al. (2026)]]). 횡단면 설계는 사용이 연습을 밀어냈는지, 더 낮은 인지 점수의 학생들이 그 앱들을 선택했는지 구분할 수 없으며, 앱 범주는 의도된 기능을 기록할 뿐 학생들이 무엇을 물었는지는 기록하지 않습니다.
+
+도입은 의향을 따릅니다. 불안은 이후에 작용합니다. [[zhang-ai-learning-tools-tpb-high-school-2026|Zhang과 An(2026)]]은 [[anxiety-and-stress|AI 불안]]이 의향과 무관하지만(β = 0.056, p = 0.123) 세 행동 모두에는 부적이며, 산출물 적용에서 가장 강하다는 것을 발견했습니다(β = −0.247). 유용성이 선행하고 성인 기대가 역량보다 상위인 모형에서였습니다. [[educational-measurement|측정]]도 파일럿 수준입니다. [[schicchi-high-school-genai-attitudes-scale-2026|Schicchi와 Taibi(2026)]]는 학생 93명의 19문항 태도 척도에서 세 요인을 유지했으며, 확인적 모형은 없었습니다.
 
 그래서 평가 질문은 완성된 산출물이 여전히 무엇을 보증하는가가 됩니다. [[torres-peralta-perceived-learning-engagement-homework-2026|Torres-Peralta 외(2026)]]는 지각된 학습이 산출물을 읽고, 수정하고, 덧붙이는 참여 지수와 거의 무관함을 발견했고(통합 상관 0.052), [[cho-chatgpt-high-school-gpa-2025|Cho(2025)]]는 쓰기 0.31, 수학 0.18의 GPA 연관을 검토했는데 대부분 사용자 대 비사용자 비교입니다. 프롬프트, 초안 응답, 수정을 수집하고, 완성된 제품이 아니라 과정을 채점하십시오.
 
@@ -100,7 +106,7 @@ connected_articles: [one-click-away-khanmigo-two-year-school-experiment-2026, ai
 
 ## 연결
 
-중등은 [[primary-education|초등 교육]]과 [[undergraduate-education|학부 교육]] 사이에 있으며, [[teacher-role|교사 역량]]과 [[equity-in-ai-education|형평성]]에 관한 [[k-12]]의 우려를 공유합니다. 구별되는 점은 외부 시험과 교과 전문가 교수의 결합으로, 이것이 AI를 복습, 채점, 과제 지원 쪽으로 밀어냅니다. 그래서 [[assessment-validity|타당도]]와 [[automated-assessment|자동 채점]]이, [[developmental-psychology|발달적합성]]이 지배하는 초등 시기보다 여기서 더 중심적입니다. 또 다른 구별되는 실마리는 [[self-regulated-learning|자기조절 학습]]입니다. 청소년은 그것을 사용할 판단을 갖추기 전에 도구를 갖게 되므로, [[metacognition|메타인지]]과 [[cognitive-offloading|외주화]]가 이득이 나타나는지를 결정합니다.
+중등은 [[primary-education|초등 교육]]과 [[undergraduate-education|학부 교육]] 사이에 있으며, [[teacher-role|교사 역량]]과 [[equity-in-ai-education|형평성]]에 관한 [[k-12]]의 우려를 공유합니다. 구별되는 점은 외부 시험과 교과 전문가 교수의 결합으로, 이것이 AI를 복습, 채점, 과제 지원 쪽으로 밀어냅니다. 그래서 [[assessment-validity|타당도]]와 [[automated-assessment|자동 채점]]이, [[developmental-psychology|발달적합성]]이 지배하는 초등 시기보다 여기서 더 중심적입니다. 또 다른 구별되는 실마리는 [[self-regulated-learning|자기조절 학습]]입니다. 청소년은 그것을 사용할 판단을 갖추기 전에 도구를 갖게 되므로, [[metacognition|메타인지]]과 [[cognitive-offloading|외주화]]가 이득이 나타나는지를 결정합니다. Digital Promise의 [AI-Ready Learning Pathways](/aied/resources/ai-ready-learning-pathways/)는 그 설계 문제를 여덟 가지 교실 AI 상호작용 루틴과 기존 고등학교 교과목을 위한 자격 경로로 바꿉니다.
 
 ## 실천을 위한 함의
 

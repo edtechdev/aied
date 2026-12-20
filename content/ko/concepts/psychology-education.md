@@ -1,7 +1,7 @@
 ---
 title: 심리학 교육
 created: "2026-11-17T06:03:44-05:00"
-updated: "2026-12-10T20:57:13-05:00"
+updated: "2026-12-20T03:18:51-05:00"
 type: concept
 foundations: [ai-literacy, critical-thinking]
 pedagogy: [student-ai-interaction]
@@ -12,7 +12,7 @@ confidence: medium
 audience: [instructors, curriculum designers, faculty developers]
 contributors: [editor]
 translation_of: concepts/psychology-education
-source_updated: "2026-12-04T10:35:49-05:00"
+source_updated: "2026-12-15T17:05:00-05:00"
 translation_note: "영어 페이지의 자동 번역이며, 아직 원어민의 검수를 받지 않았습니다."
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
@@ -34,7 +34,7 @@ connected_resources: [integrating-generative-ai-in-psychology-courses]
 
 ## 생각해 볼 질문들
 
-- 심리학 전공 학생들은 고등교육에서 모집하기 가장 쉬운 표본이므로, '학생과 AI'에 관한 대부분의 연구는 사실상 심리학 전공 학생에 관한 연구입니다. 참여자 풀에서 얻은 발견이 여러분의 강좌에 대해 말해 줄 수 있는 것은 무엇이며, 말해 줄 수 없는 것은 무엇입니까?
+- 심리학 전공 학생들은 고등교육에서 모집하기 가장 쉬운 표본이므로, '[[student-ai-interaction|학생과 AI]]'에 관한 대부분의 연구는 사실상 심리학 전공 학생에 관한 연구입니다. 참여자 풀에서 얻은 발견이 여러분의 강좌에 대해 말해 줄 수 있는 것은 무엇이며, 말해 줄 수 없는 것은 무엇입니까?
 - 생성된 문항 은행은 회상 수준 이상의 것을 거의 측정하지 못하면서도 허용 가능한 기준의 신뢰도를 갖출 수 있습니다. 학생들이 받는 성적에 더 중요한 것은 무엇입니까: 점수가 일관되게 매겨지는 것입니까, 아니면 문항이 학위가 표방하는 바를 측정하는 것입니까?
 - R-Tutor 연구는 통계 강좌 안에서 모델이 답을 주기보다 안내하도록 프롬프트를 설정합니다. 튜터가 답을 보류한다면, 답을 주는 [[conversational-ai|챗봇]]이 가르치지 못하는 무엇을 가르치고 있는 것입니까?
 - 상담 수련생들은 순응적이고, 감정적으로 평평하며, 문화적으로 중립적인 모의 내담자와 연습했습니다. 이 세 가지 중 수련생의 첫 실제 상담에서 가장 우려되는 것은 무엇이며, 그 이유는 무엇입니까?
@@ -60,7 +60,9 @@ connected_resources: [integrating-generative-ai-in-psychology-courses]
 
 통계가 세 번째이자 가장 증거가 탄탄한 개입입니다. [[ai-tutor-statistical-programming-adoption-2026|Préau와 동료들]]는 튀빙겐의 심리학 학부생을 위한 한 학기 길이 R 프로그래밍 강좌에 전용 'R-Tutor'를 배치했습니다. 사전 등록된 [[longitudinal-research|종단 설계]]로, 튜터는 답을 주기보다 안내하도록 프롬프트가 설정되었습니다.
 
-한 권의 편집 논문집이 연구별로가 아니라 강좌별로 같은 문제를 다룹니다. [[integrating-generative-ai-in-psychology-courses|심리학 강좌에 생성형 AI 통합하기]]는 Society for the Teaching of Psychology의 스물한 편의 보고를 모아, 교수자가 이제 가르칠 강좌에 따라 배열했습니다. 기초와 횡단, 임상 및 상담, 그리고 통계를 포함한 [[research-methods-aied|연구 방법]]입니다. 각 장은 연구가 아니라 실천자의 보고이며, 증거의 수준도 고르지 않습니다. 그러나 이 책은 여기의 실험 연구 문헌이 주지 못하는 것, 곧 특정 교실에서 실제로 운영된 설계를 제공합니다. 세 가지 약속이 반복해서 나타납니다. 학생들이 도구를 판단할 근거를 갖도록 접근을 단계적으로 마련하고, 검증을 요구하며 이를 드러내고, 그리고 교수자가 도구를 쓰지 말아야 할 때를 판단하는 것을 기대 결과로 다루는 것입니다.
+**학부 강좌에서의 검증 중심 재설계.** Toffolo, Vaassens, Hargis(2026)는 3학년 심리학 강좌의 두 과제를 재설계하여 학생들이 학술 텍스트를 생성하고, 그 출처를 강좌 읽기 자료와 대조하고, 자신의 사용을 성찰하게 했습니다. 학생 51명 가운데 자기보고 생성 AI 리터러시는 79.88에서 93.76으로, 비판적 평가는 19.27에서 23.45로 올랐으며, 경험이 적은 사용자의 전체 이득이 더 컸습니다. 통제되지 않은 사전–사후 설계는 인과적이거나 지속적인 효과를 보여 줄 수 없습니다([[toffolo-critical-ai-engagement-sotl-2026|Toffolo et al. (2026)]]).
+
+한 권의 편집 논문집이 연구별로가 아니라 강좌별로 같은 문제를 다룹니다. [[integrating-generative-ai-in-psychology-courses|심리학 강좌에 생성형 AI 통합하기]]는 Society for the Teaching of Psychology의 스물한 편의 보고를 모아, [[teacher-role|교수자]]가 이제 가르칠 강좌에 따라 배열했습니다. 기초와 횡단, 임상 및 상담, 그리고 통계를 포함한 [[research-methods-aied|연구 방법]]입니다. 각 장은 연구가 아니라 실천자의 보고이며, 증거의 수준도 고르지 않습니다. 그러나 이 책은 여기의 실험 연구 문헌이 주지 못하는 것, 곧 특정 교실에서 실제로 운영된 설계를 제공합니다. 세 가지 약속이 반복해서 나타납니다. 학생들이 도구를 판단할 근거를 갖도록 접근을 단계적으로 마련하고, 검증을 요구하며 이를 드러내고, 그리고 교수자가 도구를 쓰지 말아야 할 때를 판단하는 것을 기대 결과로 다루는 것입니다.
 
 ## 임상 및 상담 훈련
 
@@ -70,13 +72,15 @@ connected_resources: [integrating-generative-ai-in-psychology-courses]
 
 [[armagan-bogatekin-ai-attitudes-psychology-trainees-2026|Armagan-Bogatekin]]은 심리학 전공 학생과 심리치료 수련생 286명을 여섯 개 영역에 걸쳐 모델링했고, 모든 영역에서 3~4개의 잠재 클래스를 발견했습니다. 평균적인 수련생은 없습니다. 회의주의, 학습 불안, 직업 불안, 위험 우려가 서로 다른 프로필을 형성하며, 그 프로필은 도구가 피드백 보조인지 치료 권고 도구인지에 따라 달라집니다.
 
-두 번째 모의 내담자 연구는 불안에서 평가로 옮아갑니다. [[bernal-suarez-virtual-patient-suicide-risk-assessment-2026|Bernal-Suárez와 González-Martín(2026)]]은 최종 학년 학생 21명이 LLM 내담자를 면담하고 컬럼비아 선별 검사를 채점하게 했습니다. 확신은 올랐지만 38.1%가 내담자를 고위험 범주 아래로 배치했고, 전사록 코딩은 오류를 묻지 않은 질문과 나중에 철회된 공개 사이로 나누었습니다.
+두 번째 모의 내담자 연구는 불안에서 평가로 옮아갑니다. [[bernal-suarez-virtual-patient-suicide-risk-assessment-2026|Bernal-Suárez와 González-Martín(2026)]]은 최종 학년 학생 21명이 [[llm|LLM]] 내담자를 면담하고 컬럼비아 선별 검사를 채점하게 했습니다. 확신은 올랐지만 38.1%가 내담자를 고위험 범주 아래로 배치했고, 전사록 코딩은 오류를 묻지 않은 질문과 나중에 철회된 공개 사이로 나누었습니다.
+
+**감독자 피드백은 미세 조정된 개방형 모형으로 확장될 수 있습니다.** Li, Xie, Lan(2026)은 전문가가 주석을 단 상담자 응답으로 저항 인식 피드백 감독자를 훈련하고, 실무 상담자를 대상으로 한 무작위 3군 시험에서 시험했습니다. 완전한 구조화 피드백은 감독자가 평정한 실무의 네 차원을 모두 개선했지만, 점수만은 그렇지 않았습니다([[li-resistance-feedback-counselor-training-2026|Li et al. (2026)]]). 이 시험은 예비 과정이 아니라 계속 전문 훈련을 시험하며, 그 결과는 내담자 결과가 아니라 서면 응답에 대한 감독자 평정입니다.
 
 ## 심리학 전공 학생들이 알고, 믿고, 행동하는 것
 
 학생 측 증거는 이 문헌에서 가장 큰 비중을 차지하면서도 학문 특이성이 가장 낮은 부분입니다.
 
-지식과 판단: [[mental-health-literacy-students-llms-2026|Richter와 동료들]]는 심리학 전공 학생 150명에게 정신건강 진술문 30개를 분류하게 하고, 각 80회 실행에 걸친 네 개의 LLM과 비교했습니다. [[reed-ai-literacy-ethical-judgment-scenarios-2026|Reed와 동료들]]는 학부생 531명을 대상으로 여섯 개의 비네트를 사용하여 [[ai-literacy|AI 리터러시]]가 응용 윤리 판단을 예측하는지 검증했습니다.
+지식과 판단: [[mental-health-literacy-students-llms-2026|Richter와 동료들]]는 심리학 전공 학생 150명에게 정신건강 진술문 30개를 분류하게 하고, 각 80회 실행에 걸친 네 개의 LLM과 비교했습니다. [[reed-ai-literacy-ethical-judgment-scenarios-2026|Reed와 동료들]]는 학부생 531명을 대상으로 여섯 개의 비네트를 사용하여 [[ai-literacy|AI 리터러시]]가 응용 [[ethics|윤리]] 판단을 예측하는지 검증했습니다.
 
 성향: [[critical-genai-use-predictors|Hefter, Paaßen, Berthold]]은 [[self-report-measures|자기보고]]와 객관적 검사 모두로 측정한 지식이 비판적 GenAI 사용을 예측한다는 점을 발견했습니다. 인식론적 지향성과 지적 가치관이 나머지를 설명했습니다. [[hu-psychological-predictors-continued-chatgpt-use-2026|Hu]]는 지속 사용이 [[trust|신뢰]]와 학업 [[self-efficacy|자기효능감]]에 의해 매개되며, [[anxiety-and-stress|AI 불안]]이 첫 번째 연결을 약화시킨다는 점을 발견했습니다. [[hawkins-feedback-literacy-ai-essay-writing|Hawkins와 동료들]]는 모의 AI 보조 쓰기 과제에서 피드백 리터러시가 에세이 성적의 유일한 유의미한 예측변인(β = 0.46)임을 발견했습니다.
 
@@ -98,7 +102,7 @@ connected_resources: [integrating-generative-ai-in-psychology-courses]
 
 논문이 '스캐폴딩'이나 '비판적 사고'라고 말할 때, 어느 이론의 버전을 뜻하는지 물으십시오. 그 단어는 각 이론에서 서로 다른 일을 합니다.
 
-## 심리학 교수자를 위한 함의
+## 실천을 위한 함의
 
 - **AI가 무엇을 해도 되는지 정하기 전에 학위가 무엇을 위한 것인지 정하십시오.** 심리학 졸업생은 증거를 평가하고, 연구를 설계하고, 통계를 해석할 수 있어야 합니다. 그것이 성과라면, 평가의 질문은 어떤 과제가 여전히 그에 대한 증거를 제공할 수 있는가입니다.
 - **통계 강좌를 시험 사례로 삼으십시오.** 이 강좌는 학문 내에서 가장 강력한 개입 증거(R-Tutor)를 보유하고 있으며, AI를 튜터가 아니라 계산기로 쓰고 싶은 유혹이 가장 명확한 곳입니다.

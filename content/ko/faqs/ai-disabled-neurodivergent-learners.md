@@ -1,8 +1,11 @@
 ---
 title: "AI가 내 강좌의 장애와 신경다양성 학습자를 어떻게 지원할 수 있습니까?"
 created: "2026-09-16T15:58:20-04:00"
-updated: "2026-12-16T21:11:41-05:00"
+updated: "2026-12-20T03:18:51-05:00"
 connected_faqs: [equity-ethics-pedagogical-safety-research, reducing-over-reliance]
+connected_concepts: [ocr-handwriting-recognition]
+connected_podcasts: [the-illusion-of-universal-access]
+connected_videos: [ai-in-education-equity]
 weight: 65
 type: faq
 methods: [meta-analysis-systematic-review]
@@ -11,7 +14,7 @@ research_method: [case study]
 audience: [instructors, instructional designers]
 level: [higher ed, k 12, special education]
 translation_of: faqs/ai-disabled-neurodivergent-learners
-source_updated: "2026-12-16T03:20:22-05:00"
+source_updated: "2026-12-18T15:17:04-05:00"
 translation_note: "영어 페이지의 자동 번역이며, 아직 원어민의 검수를 받지 않았습니다."
 contributors: [editor]
 ai_assist:
@@ -37,7 +40,7 @@ ai_assist:
 
 편의 제공서에는 학생 한 명, 강좌 하나, 그리고 여러분이 한 번도 들어 본 적 없는 도구 하나가 적혀 있습니다. 아니면 학생이 시간 제한 시험에서 자신의 음성-텍스트 소프트웨어를 계속 사용해도 되는지 합리적으로 물어 왔는데, 여러분의 강좌 AI 규칙에는 어떤 종류의 AI도 금지한다고 쓰여 있을 수 있습니다. 또는 접근성 사무국이 금요일까지 읽기 도구를 라이선스할지에 대한 답을 원하는데, 공급업체가 내놓는 증거라고는 다른 캠퍼스의 추천사 하나뿐일 수도 있습니다.
 
-세 경우 모두에 견디는 답은 이렇습니다. 과제가 만들어 내는 장벽에서 시작하고, 실제로 측정된 도구를 사용하고, 채택하는 것은 무엇이든 가르치십시오. 어떤 제품 선택보다 중요한 두 가지 규칙이 있습니다. AI 정책에서 전사와 OCR을 그 자체로 하나의 편의로 명시하고, 과제의 구조는 학생이 추론하게 하지 말고 직접 주십시오. 증거를 똑바로 보십시오. 가장 강한 수치는 대부분 생성형 AI 이전의 AI를 사용한 PK-12 특수교육 환경에서 나왔고, 고등교육 문헌은 무엇이 시도되었는지를 그린 지도입니다.
+세 경우 모두에 견디는 답은 이렇습니다. 과제가 만들어 내는 장벽에서 시작하고, 실제로 측정된 도구를 사용하고, 채택하는 것은 무엇이든 가르치십시오. 어떤 제품 선택보다 중요한 두 가지 규칙이 있습니다. AI 정책에서 전사와 [[ocr-handwriting-recognition|OCR]]을 그 자체로 하나의 편의로 명시하고, 과제의 구조는 학생이 추론하게 하지 말고 직접 주십시오. 증거를 똑바로 보십시오. 가장 강한 수치는 대부분 생성형 AI 이전의 AI를 사용한 PK-12 특수교육 환경에서 나왔고, 고등교육 문헌은 무엇이 시도되었는지를 그린 지도입니다.
 
 ## 간략한 버전
 
@@ -105,7 +108,7 @@ ai_assist:
 
 그러므로 "AI 금지"라고 쓰인 규칙은 학생이 읽을 수 있는 작업물을 만들어 내는 주된 수단을 회수할 수 있습니다. 그 대체의 규모는 아직 아무도 측정하지 않았고, 그것이 숫자를 기다리기보다 명시적이어야 할 이유입니다. 정책에서 전사와 OCR을 초안 작성 금지 조항과 나란히 편의로 명시하여, 두 질문이 따로 결정되게 하십시오. 이것이 기관에 만드는 노출은 [[legal-issues-and-risks|법적 문제와 위험]]의 몫입니다.
 
-대부분의 문서에서 이것은 한 줄짜리 수정이며, 정책에서 결과가 가장 큰 한 줄입니다.
+실제 과제에 그 규칙을 적용해 보십시오. 학생이 손으로 쓴 문단을 텍스트로 변환하고, 듣고, 잘못 읽은 단어를 고쳐서, 다시 쓰기 기능을 끈 채 제출할 수 있습니까? 소프트웨어가 이런 기능을 묶어 제공한다면, 원본을 제출할 접근 가능한 방법을 마련하십시오.
 
 ## 과제가 전제하는 곳에 구조를 주십시오
 

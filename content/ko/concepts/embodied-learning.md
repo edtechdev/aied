@@ -1,14 +1,14 @@
 ---
 title: 구현된 학습
 created: "2026-08-13T18:49:42-04:00"
-updated: "2026-11-29T15:58:31-05:00"
+updated: "2026-12-20T03:18:51-05:00"
 type: concept
 foundations: [computational-thinking]
 pedagogy: [active-learning, embodied-learning, situated-learning]
 technology: [educational-robotics]
 confidence: high
 translation_of: concepts/embodied-learning
-source_updated: "2026-11-21T13:30:00-05:00"
+source_updated: "2026-12-15T17:05:00-05:00"
 translation_note: "영어 페이지의 자동 번역이며, 아직 원어민의 검수를 받지 않았습니다."
 contributors: [editor]
 ai_assist:
@@ -31,7 +31,7 @@ connected_articles: [fonteles-embodied-learning-human-in-the-loop-multimodal-202
 ## 생각해 볼 질문들
 
 - 우리는 종종 학습이 '머릿속에서' 일어나고 몸은 그저 뇌를 운반하는 것이라고 생각합니다. 학습이 실제로 신체적 경험과 환경과의 상호작용에 뿌리를 둔다면 어떨까요? 몸이 필요한 것처럼 보였던 주제를 하나 들어 본다면, 그것을 순전히 추상적으로 배울 수 있었을까요?
-- 구현된 접근은 물리적이고 조작 가능한 행위자가 학습자가 추상적 아이디어를 구체적 결과에 연결하도록 돕는다고 주장합니다 — 예를 들어 프로그램이 로봇을 움직이게 하는 것을 보는 것처럼 말입니다. 물리적인 무언가를 해보는 것이 추상적 개념을 마침내 '클릭'되게 했던 때가 언제였습니까?
+- 구현된 접근은 물리적이고 조작 가능한 행위자가 [[learners|학습자]]가 추상적 아이디어를 구체적 결과에 연결하도록 돕는다고 주장합니다 — 예를 들어 프로그램이 로봇을 움직이게 하는 것을 보는 것처럼 말입니다. 물리적인 무언가를 해보는 것이 추상적 개념을 마침내 '클릭'되게 했던 때가 언제였습니까?
 - 일부 [[research-methods-aied|연구자들]]은 제스처를 이해의 증거로 다룹니다 — 학생의 손 움직임을 말과 함께 추적하여 개념적 파악을 평가합니다. 학생의 손이 말보다 먼저 개념을 '알고' 있다면, 그것은 학습을 평가하는 방식에 대해 무엇을 시사할 수 있을까요?
 - 추상적 기호 위에서 작동하는 '비구현된' AI에 도전하는 새로운 비판은 학습자의 사고를 아웃소싱하기보다 지탱하도록 AI가 구현된 지능을 중심에 두고 설계되어야 한다고 주장합니다. 몸을 가져 본 적 없는 AI가 구현된 학습을 완전히 뒷받침할 수 있다고 생각하십니까?
 
@@ -55,7 +55,7 @@ connected_articles: [fonteles-embodied-learning-human-in-the-loop-multimodal-202
 
 - **설계 원리로서의 구현된 AI.** **E3-HOT 틀**은 ([[cognitive-offloading|인지적 아웃소싱]]을 부추리기보다) 학습자의 인지적 행위성과 [[critical-thinking|고차원적 사고]]를 지탱하기 위해, AI가 가상–실재 통합 학습 환경 안에서 *구현된 지능* — 상황적 내재화, 구현된 참여, 인지적 창조 — 을 중심에 두고 설계되어야 한다고 주장합니다.([[zhu-e3-hot-embodied-intelligence-sustainable-learning|Zhu, 2026]])
 - **비구현된 [[generative-ai|생성 AI]]의 한계.** 후인지주의 학술 연구는 현재의 GenAI 시스템에 고유감각, 멀티모달 행위성, 구현된 실천이 결여되어 있다고 주장하고, 상황성, 창발, 감각운동적 결합에 뿌리를 둔 "구현된 AI"를 옹호하며, 인간–[[student-ai-interaction|AI 상호작용]]을 위한 지각–[[affective-computing|정서]]적 안무를 제안합니다.([[videla-embodied-ai-education-choreography|Videla, 2026]])
-- **인액티비즘은 인지를 구조적 결합 속으로 옮깁니다.** [[videla-why-education-cannot-be-automated-2026|Videla, Ross, Aros(2026)]]는 인지가 표상적인 것이 아니라 구성적으로 세계에 속한다고 보는 급진적·확장적 인액티비즘을 전개하며, 따라서 교육 기술은 내용을 전달하는 인지 도구가 아니라 지각과 공동 행위를 확장하는 생태적 참여자가 됩니다.
+- **인액티비즘은 인지를 구조적 결합 속으로 옮깁니다.** [[videla-why-education-cannot-be-automated-2026|Videla, Ross, and Aros (2026)]]는 인지가 표상적인 것이 아니라 구성적으로 세계에 속한다고 보는 급진적·확장적 인액티비즘을 전개하며, 따라서 교육 기술은 내용을 전달하는 인지 도구가 아니라 지각과 공동 행위를 확장하는 생태적 참여자가 됩니다.
 - **구현, 상황성, 사회적 구성.** [[science-education|과학 학습]]에서 AI 도구는 디지털 실천 공동체와 경계 횡단을 가능하게 하는 "매개 산물"로 기능하며, 구현된 실제적 탐구를 실세계 및 학제간 맥락에 연결합니다.([[li-ai-science-situated-learning-teachers-2025|Li, 2025]]) 이것은 구현을 [[situated-learning|상황 학습]]과 [[distributed-cognition|분산 인지]]에 묶습니다.
 
 구현된 학습은 [[educational-robotics|교육에서의 로봇]], [[educational-robotics|교육에서의 로봇]], [[educational-robotics|교육에서의 로봇]], [[active-learning|능동적 학습]], [[experiential-learning|경험 학습]], [[situated-learning|상황 학습]], [[distributed-cognition|분산 인지]], [[computational-thinking|컴퓨팅 사고]], 그리고 [[social-emotional-learning|사회정서학습]]과 연결됩니다.
@@ -63,6 +63,20 @@ connected_articles: [fonteles-embodied-learning-human-in-the-loop-multimodal-202
 - **신체 추적은 조절을 측정 가능한 신호로 바꿉니다.** 움직임 태그가 학생 에이전트를 투사된 모형 위에서 이동시키는 혼합 현실 광합성 시뮬레이션에서, LLM 파이프라인이 40분 분량의 영상에서 자기조절 행동 470개 구간에 표지를 달았고, 지배하기가 66.4%를 차지했습니다([[fonteles-embodied-learning-human-in-the-loop-multimodal-2026|Fonteles 외, 2026]]).
 - **AI는 대체로 몸에 합류하기보다 몸을 지켜봅니다.** AI-구현 학습 연구 23편에 대한 PRISMA 검토에서 코딩된 AI 역할 40개는 감지가 지배했습니다: 분석과 평가 40.0%, 인식과 탐지 22.5%인 반면 활동 내부에서 행동하는 역할은 35.0%였습니다(되먹임과 코칭 15.0%, 상호작용 12.5%, 콘텐츠 생성 7.5%). 낮게 평정된 3편과 평정 불가능한 4편을 제외하면 상호작용은 6.7%, 콘텐츠 생성은 3.3%로 떨어지므로, AI가 구현된 순환에 합류한다는 증거는 가장 약한 논문들에 기대고 있습니다([[kim-ai-embodied-learning-review-2026|Kim과 Han(2026)]]).
 - **가장 신체적인 문헌이 몸을 가장 적게 측정합니다.** 결과 꼬리표 32개 중 인지 결과가 43.8%, 정의적 34.4%, 심리운동 21.9%를 차지했고, 이 순서는 더 높게 평정된 16편(꼬리표 25개 중 24.0%)에서도 유지되었습니다. 저자들은 심리운동 측정치를 고르는 어려움과 인지 이득을 우선하는 관행을 탓하며, 신체 기술에 대한 효과가 약해서라고 보지 않습니다. 검토된 어떤 시스템도 학습자들이 함께 행동하도록 설계되지 않았고, 나타나는 협력은 [[teacher-role|교사]]와 AI 사이의 협력입니다([[kim-ai-embodied-learning-review-2026|Kim과 Han(2026)]]).
+
+## 실천을 위한 함의
+
+강사는 언어 전용 AI 촉진자가 합류하기 전에 학생들이 물리적 모형을 만들게 한 뒤, 그 촉진자로 그 모형을 새로운 현상에 적용하게 할 수 있습니다.
+
+교육과정 설계자는 활동과 그 집단 구성을 중심으로 구현된 수업을 조직할 수 있습니다. 로봇 특성이 학습을 조절하지 않았고 집단 형식이 일대일 배치보다 우수했기 때문입니다.
+
+평가 설계자는 개념 이해를 판단할 때 발화와 함께 몸짓이나 움직임 증거를 수집하고, 중대한 결정에 사용하기 전에 부호화 체계를 타당화할 수 있습니다.
+
+교수 설계자는 학습자를 단지 감지하거나 평가하는 것이 아니라 활동에 참여하는 AI 역할을 명시할 수 있습니다. 검토된 시스템에서는 관찰자 역할이 지배적이었기 때문입니다.
+
+연구자는 정신운동 결과 측정과 학습자가 함께 행동하는 설계를 추가할 수 있습니다. 인지 결과가 태그의 대부분을 채우고 또래 협력은 거의 없기 때문입니다.
+
+교사 교육자는 촉진자가 유창할 때 측정되지 않은 값을 지어내거나 몸 없이 물리적 순환을 완료하는 경우를 알아차리도록, 그리고 직접 탐구를 먼저 두도록 교사를 준비시킬 수 있습니다.
 
 ## 흔한 오해
 

@@ -9,9 +9,9 @@ confidence: high
 connected_concepts: [technology-acceptance-model, motivation, academic-integrity, ai-misuse-learning-harm, self-efficacy, social-norms-ai-use, trust, student-ai-interaction, psychology-education, anxiety-and-stress]
 connected_articles: [gomargana-tpb-ethical-genai-use-indonesia-2026, zhang-ai-learning-tools-tpb-high-school-2026, liu-genai-truthful-declaration-tpb-deterrence-2026, genai-learning-procrastination-planned-behavior-2026, gonsalves-student-non-compliance-ai-declarations-2025, intentions-academic-misconduct-gait-2026, genai-chatgpt-adoption-ethics-students-2026, sheridan-teaching-academics-genai-plans-2026, xiong-teachers-ai-attitudes-chinese-higher-ed-2026, capability-decision-model-teacher-readiness-2026, feng-ai-literacy-psychological-dimensions-2026]
 created: "2026-11-28T18:50:00-05:00"
-updated: "2026-11-28T18:50:00-05:00"
+updated: "2026-12-20T03:18:51-05:00"
 translation_of: concepts/theory-of-planned-behavior
-source_updated: "2026-11-28T16:10:00-05:00"
+source_updated: "2026-12-15T07:57:47-05:00"
 translation_note: "영어 페이지의 자동 번역이며, 아직 원어민의 검수를 받지 않았습니다."
 contributors: [editor]
 ai_assist:
@@ -43,11 +43,11 @@ ai_assist:
 
 **태도**는 사람 자신의 평가이며, 이 문헌에서 보통 가장 강한 예측 변수입니다. [[liu-genai-truthful-declaration-tpb-deterrence-2026|Liu와 동료들(2026)]]은 AI 사용의 진실한 신고를 좋은 것으로 본 학생들이 사회적 압력과 느껴진 통제보다 앞서 그것을 의도할 가능성이 가장 높음을 발견했습니다. 실천적 해석은 화려하지 않습니다. 신고 규칙이 덫으로 경험된다면, 아무리 많은 집행 장치도 학생들이 그것을 따르고 싶게 만들지 못합니다.
 
-**주관적 규범**은 다른 사람들이 무엇을 기대한다고 그 사람이 믿는지이며, 학령기 학생에게 가장 멀리 가는 기대는 종종 성인의 것입니다. [[zhang-ai-learning-tools-tpb-high-school-2026|Zhang(2026)의 고등학생 조사]]에서 교사, [[parents-and-families|학부모]], 또래가 기대하는 바는 학생 자신의 기술에 대한 자신감보다 의도를 더 강하게 예측했습니다. 따라서 AI에 대해 침묵하는 교무실이나 그것을 부정행위로 다루는 학부모는 학교에 정책이 있든 없든 규범적 작업을 하고 있는 것입니다.
+**주관적 규범**은 다른 사람들이 무엇을 기대한다고 그 사람이 믿는지이며, 학령기 학생에게 가장 멀리 가는 기대는 종종 성인의 것입니다. [[zhang-ai-learning-tools-tpb-high-school-2026|Zhang(2026)의 고등학생 조사]]에서 교사, [[parents-and-families|학부모]], 또래가 기대하는 바는 학생 자신의 기술에 대한 자신감보다 의도를 더 강하게 예측했습니다. 따라서 AI에 대해 침묵하는 교무실이나 그것을 [[academic-integrity|부정행위]]로 다루는 학부모는 학교에 정책이 있든 없든 규범적 작업을 하고 있는 것입니다.
 
 **지각된 행동 통제**는 그 행동을 수행할 수 있다는 신념입니다. 기술 자체가 아니라 그 기술을 갖고 있고 그것을 사용할 재량이 있다는 느낌입니다. [[gonsalves-student-non-compliance-ai-declarations-2025|Gonsalves와 동료들(2025)]]은 미신고를 무지라기보다 대체로 의도적인 것으로, 결과에 대한 두려움과 신고가 공정하게 처리되리라는 의심에 의해 추동된다고 서술합니다. 안전하게 신고할 수 없다고 믿는 학생은 정직에 관해 추상적으로 어떻게 생각하든 신고하지 않습니다.
 
-순서는 고정되어 있지 않습니다. 이미 [[generative-ai|생성형 AI]]를 사용한 인도네시아 대학생 560명에 대한 [[gomargana-tpb-ethical-genai-use-indonesia-2026|Gomargana와 동료들(2026)]]의 조사는 지각된 행동 통제를 태도보다 앞에 두었고, 주관적 규범은 둘 다 모형에 들어온 뒤 유의한 고유 연관을 갖지 못하게 남겨 두었으며, 윤리적 우려가 의도를 아주 조금 깎는 것만 발견했습니다. 학생들이 도구를 갖고 있고 그것에 유능함을 느끼는 곳에서는 역량이 모형을 떠받칩니다. 성인이 접근과 허가를 통제하는 학교 환경에서는 규범적 경로가 넓어집니다. 따라서 교사가 움직일 수 있는 지렛대는 종종 누가 행동하도록 허용되는지를 결정하는 지렛대입니다.
+순서는 고정되어 있지 않습니다. 이미 [[generative-ai|생성형 AI]]를 사용한 인도네시아 [[higher-ed|대학생]] 560명에 대한 [[gomargana-tpb-ethical-genai-use-indonesia-2026|Gomargana와 동료들(2026)]]의 조사는 지각된 행동 통제를 태도보다 앞에 두었고, 주관적 규범은 둘 다 모형에 들어온 뒤 유의한 고유 연관을 갖지 못하게 남겨 두었으며, [[ethics|윤리적 우려]]가 의도를 아주 조금 깎는 것만 발견했습니다. 학생들이 도구를 갖고 있고 그것에 유능함을 느끼는 곳에서는 역량이 모형을 떠받칩니다. 성인이 접근과 허가를 통제하는 학교 환경에서는 규범적 경로가 넓어집니다. 따라서 교사가 움직일 수 있는 지렛대는 종종 누가 행동하도록 허용되는지를 결정하는 지렛대입니다.
 
 ## 의도와 행동이 갈라질 때
 
@@ -69,10 +69,10 @@ ai_assist:
 
 두 가지 한계가 그 사용을 묶습니다. 대부분의 검증은 횡단적이고 [[self-report-measures|자기보고]]이므로 인과가 아니라 연관을 확립하며, 태도가 행동을 낳았는지 그 반대인지 보여 주지 못합니다. 그리고 의도는 실무자가 가장 신경 쓰는 바로 그 지점에서 행동의 빈약한 대리물입니다. 불안한 학생, 제재를 받은 학생, 판단받는 것을 두려워하는 학생은 모두 자신의 행동과 맞지 않는 의도를 보고합니다.
 
-## 실천 지침
+## 실천을 위한 함의
 
 - **공지하기 전에 진단하십시오.** 정책이 무시되고 있다면, 학생들이 그 행위를 무의미하다고 판단하는지, 또래와 교직원이 그것을 무시할 것이라고 기대하는지, 아니면 벌점 없이 따를 수 있다고 의심하는지 물으십시오. 그것들은 서로 다른 대응을 필요로 합니다.
-- **규범을 가시적이고 성인의 것으로 만드십시오.** 고등학교 자료에서 성인의 기대가 자기평정 기술보다 무거웠으므로, 교직원은 학생들이 서로에게서 추론하게 두지 말고 수업에서 자신의 입장을 밝혀야 합니다.
+- **규범을 가시적이고 성인의 것으로 만드십시오.** [[secondary-education|고등학교]] 자료에서 성인의 기대가 자기평정 기술보다 무거웠으므로, 교직원은 학생들이 서로에게서 추론하게 두지 말고 수업에서 자신의 입장을 밝혀야 합니다.
 - **신고를 고백이 아니도록 설계하십시오.** 공정한 처리에 대한 신념이 처벌의 크기보다 무거웠고, 더 무거운 처벌은 더 나쁜 태도와 함께 나타났습니다.
 - **의도가 아니라 사용을 추적하십시오.** 의향에서 멈추는 설문은 과제에서 일어나는 일을 과대평가하며, 특히 불안한 학생의 경우 그렇습니다.
 

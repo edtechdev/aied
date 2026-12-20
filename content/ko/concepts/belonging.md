@@ -9,9 +9,9 @@ confidence: medium
 connected_concepts: [learner-identity, student-engagement, well-being, motivation, collaborative-learning, group-work, equity-in-ai-education, student-support-and-success, human-ai-collaboration, anxiety-and-stress]
 connected_articles: [genai-student-belonging-mathematics-2026, xu-ses-ai-schoolwork-adolescents-2026, nixon-social-cost-ai-teammate-2026, studente-chatbot-design-international-students-2026, ampt-math-personalization-genai-2026, vu-perceived-tutor-identity-ai-human-2026, kondrashev-educator-ai-agent-communication-2026, liu-genai-sel-mapping-review-2026, folk-dunn-chatbot-companionship-loneliness-2026, ai-chatbot-collective-efficacy-collaborative-learning]
 created: "2026-11-28T18:50:00-05:00"
-updated: "2026-11-28T18:50:00-05:00"
+updated: "2026-12-20T03:18:51-05:00"
 translation_of: concepts/belonging
-source_updated: "2026-11-28T16:10:00-05:00"
+source_updated: "2026-12-15T07:57:47-05:00"
 translation_note: "영어 페이지의 자동 번역이며, 아직 원어민의 검수를 받지 않았습니다."
 contributors: [editor]
 ai_assist:
@@ -71,9 +71,9 @@ ai_assist:
 
 셋째는 시점입니다. [[studente-chatbot-design-international-students-2026|Studente의 인터뷰]]는 공동체 형성을 학업 압박이 정점에 이르기 전인 첫 몇 주에 둡니다. 중간고사 즈음으로 예정된 소속감 개입은 잘못된 달을 겨냥한 것입니다.
 
-## 실천 지침
+## 실천을 위한 함의
 
-- **인간적 접촉에 예산을 배정하십시오.** 피드백 대화, 소집단 점검, 학생의 이름 부르기 같은 관계적 작업을 AI가 흡수해서는 안 되는 수업의 부분으로 다루고, 무엇을 자동화할지 결정할 때 그렇게 말하십시오.
+- **인간적 접촉에 예산을 배정하십시오.** [[feedback|피드백]] 대화, 소집단 점검, 학생의 이름 부르기 같은 관계적 작업을 AI가 흡수해서는 안 되는 수업의 부분으로 다루고, 무엇을 자동화할지 결정할 때 그렇게 말하십시오.
 - **자료 안에 학생을 대표하십시오.** 개인화된 문제 맥락과 학생 자신의 삶에서 가져온 예시는 일반적인 칭찬이 하지 못하는 소속감 작업을 합니다.
 - **모둠 활동에서 상호성을 보호하십시오.** 모델이 모둠에 들어온다면 경계가 정해진 역할을 주고, 학생들이 단지 산출하는 것이 아니라 여전히 서로 위에 쌓고 있는지 점검하십시오.
 - **첫 달을 지켜보십시오.** 고립의 징후를 기다리지 말고, 특히 유학생과 통학생을 위해 이른 공동체 형성에 노력을 배분하십시오.

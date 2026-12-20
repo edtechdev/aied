@@ -1,7 +1,7 @@
 ---
 title: 学生の経験
 created: "2026-10-10T22:54:27-04:00"
-updated: "2026-12-10T20:07:08-05:00"
+updated: "2026-12-20T03:18:51-05:00"
 type: concept
 foundations: [ai-literacy, cognitive-offloading]
 pedagogy: [well-being]
@@ -11,7 +11,7 @@ level: [higher ed, k 12]
 connected_faqs: [does-ai-help-students-learn, how-ai-impacts-students, ai-anxiety-wellbeing]
 confidence: high
 translation_of: concepts/student-experience
-source_updated: "2026-12-07T09:50:00-05:00"
+source_updated: "2026-12-15T08:33:13-05:00"
 translation_note: "英語ページの自動翻訳です。母語話者による確認はまだ行われていません。"
 contributors: [editor]
 ai_assist:
@@ -29,7 +29,7 @@ connected_articles: [shame-guilt-ai-regulation-computing-education, t2i-competen
 
 *英語ページの自動翻訳です。母語話者による確認はまだ行われていません。*
 
-> **学生の経験**——学習者が教育の場で AI の道具をどう知覚し、相互作用し、影響を受けるかです。このナレッジベースに 85 件を超える記事がある学生の経験は、[[ai-education|教育におけるAI]]の最も研究された次元の一つです。AI は学生にポジティブとネガティブの両方向に影響し、同じ道具が設計と利用の仕方に応じて助けにも害にもなりえます。
+> **学生の経験**——[[learners|学習者]]が教育の場で AI の道具をどう知覚し、相互作用し、影響を受けるかです。このナレッジベースに 85 件を超える記事がある学生の経験は、[[ai-education|教育におけるAI]]の最も研究された次元の一つです。AI は学生にポジティブとネガティブの両方向に影響し、同じ道具が設計と利用の仕方に応じて助けにも害にもなりえます。
 
 ## 検討すべき問い
 
@@ -48,8 +48,9 @@ connected_articles: [shame-guilt-ai-regulation-computing-education, t2i-competen
 - **相互作用のパターン：** [[tracing-genai-literacy-interaction-patterns|Tracing GenAI literacy]]は、学生が課題全体で AI とどう関わるかを写像します。[[misiejuk-cognitive-offloading-prompting-2026|プロンプトの分析]]は、プロンプトの構造を通じて認知的関与のレベルを明らかにします。
 - **動機づけと行為主体性：** [[ai-availability-student-motivation|AI の利用可能性と動機づけ]]は、AI が利用できると知ることが学生の努力を変えるかどうかを調べます。[[aied-unfinished-mission-bypass|AIED の未完成の使命]]は、[[agency|学習者の主体性]]と[[motivation|動機づけ]]を中心的な課題として枠づけます。
 - **知覚と態度：** [[genai-usage-design-students-survey|GenAI の利用の調査]]と[[student-mental-models-genai|心的モデルの研究]]は、学生が AI をどう理解し信頼するかを調べます。
+- **誰の利用が判定されるかで評決が変わる。** Handaら（2026）が約50万人のClaude利用者を対象に行った調査では、学生自身のAI利用についての直接の記述の74%が肯定的だったのに対し、子どもについて語る[[parents-and-families|親]]は62%、同級生の利用について語る学生は34%、学生の利用について語る教師は14%でした（[[handa-half-million-people-want-ai-2026|Handa et al.（2026）]]）。この隔たりは、学生の経験がどう報告されるかにおける役割と視点の効果であり、学習の測定された差ではありません。
 - **公平性の次元：** 学生の経験は[[equity-in-ai-education|公平性]]と交差します——AI へのアクセスと有効性は学生の集団によって異なります。
-- 量と範囲は別物である。友情の三組（トリオ）5組を対象とした2026年の研究の背景にあるレビューは、[[academic-integrity|学術的インテグリティ]]とパフォーマンスが生成AIへの注目の大半を吸収してきた一方、目的、帰属意識、関与、関係、自己尊重——[[well-being|ウェルビーイング]]の枠組みが大学生活の実質とみなす条件——はほとんど検討されてこなかったことを見出した。この不均衡は実践上重要である。コースが設計しようとする側面は最も研究が少なく、最も証拠がある側面は評価政策がすでに扱っているものだからだ（[[beckingham-techno-wellbeing-student-experiences-generative-ai-2026|Beckingham et al., 2026]]）。
+- 量と範囲は別物である。友情の三組（トリオ）5組を対象とした2026年の研究の背景にあるレビューは、[[academic-integrity|学術的インテグリティ]]とパフォーマンスが生成AIへの注目の大半を吸収してきた一方、目的、[[belonging|帰属意識]]、関与、関係、自己尊重——[[well-being|ウェルビーイング]]の枠組みが大学生活の実質とみなす条件——はほとんど検討されてこなかったことを見出した。この不均衡は実践上重要である。コースが設計しようとする側面は最も研究が少なく、最も証拠がある側面は評価政策がすでに扱っているものだからだ（[[beckingham-techno-wellbeing-student-experiences-generative-ai-2026|Beckingham et al., 2026]]）。
 
 ## AI が学生に影響する仕方
 
@@ -71,7 +72,7 @@ AI は、認知的、動機づけの、[[affective-computing|感情的]]、ア�
 ### 感情的・幸福への影響
 
 - **ポジティブ：** AI は、低圧の、求めに応じた助けを提供し、問いを尋ねることへの不安を減らし、[[well-being|ウェルビーイング（Well-Being）]]と自信を支えられます。
-- **ネガティブ：** AI の利用は[[anxiety-and-stress|不安とストレス]]と関連します——取って代わられることへの恐れ、不確実な評価、そして遅れまいとする圧力を含みます。[[kim-ai-anxiety-comprehensive-analysis|AI の不安の包括的な分析]]や[[aivaluate-anxiety-assessment-2026|AIvaluate]]のような研究は、こうした感情的な代償を記録します。AI の利用をめぐる[[shame-guilt-ai-regulation-computing-education|恥と罪悪感]]は、隠蔽と選択的な開示を招き、正直な関与と[[social-emotional-learning|社会情緒的な]]幸福を害しえます。こうした圧力は書き留められたものではなく、地域的で社会的です——[[social-norms-ai-use|AI 利用の社会的規範]]を参照。評価の条件はそれ自身の圧力を加えます——[[harerimana-remote-proctoring-nursing-scoping-2026|看護の評価における遠隔監督の範囲のレビュー]]は、接続性と不正の疑いをかけられることへの不安、見られている間の集中の困難を訴えた監視アプリの初回利用者、そして準備のための資料があったにもかかわらずおおよそ五分の一がブラウザ拡張機能や接続の障害に遭ったことを見出します。
+- **ネガティブ：** AI の利用は[[anxiety-and-stress|不安とストレス]]と関連します——取って代わられることへの恐れ、不確実な[[assessment|評価]]、そして遅れまいとする圧力を含みます。[[kim-ai-anxiety-comprehensive-analysis|AI の不安の包括的な分析]]や[[aivaluate-anxiety-assessment-2026|AIvaluate]]のような研究は、こうした感情的な代償を記録します。AI の利用をめぐる[[shame-guilt-ai-regulation-computing-education|恥と罪悪感]]は、隠蔽と選択的な開示を招き、正直な関与と[[social-emotional-learning|社会情緒的な]]幸福を害しえます。こうした圧力は書き留められたものではなく、地域的で社会的です——[[social-norms-ai-use|AI 利用の社会的規範]]を参照。評価の条件はそれ自身の圧力を加えます——[[harerimana-remote-proctoring-nursing-scoping-2026|看護の評価における遠隔監督の範囲のレビュー]]は、接続性と不正の疑いをかけられることへの不安、見られている間の集中の困難を訴えた監視アプリの初回利用者、そして準備のための資料があったにもかかわらずおおよそ五分の一がブラウザ拡張機能や接続の障害に遭ったことを見出します。
 
 ### アイデンティティへの影響
 
@@ -81,10 +82,10 @@ AI は、認知的、動機づけの、[[affective-computing|感情的]]、ア�
 ### 学問的誠実さと公平性への影響
 
 - **ネガティブ：** AI は[[academic-integrity|学問的な不正]]の新たな形（AI が生成した小論文、無断での完成）を可能にし、[[reduce-ai-cheating|検出と削減]]についての議論を駆り立てます。これは[[equity-in-ai-education|公平性]]と相互作用します——AI の道具への不平等なアクセスと理解が、学生の間の隔たりを広げうるのです。
-- **ある利用が不正行為に当たるかどうかは、学問分野によって決まる。** 89 の研究の[[meta-analysis-systematic-review|システマティックレビュー]]は、[[stem-education|STEM]] の学生が AI は成績を改善するとの純同意で +42% であった一方、[[humanities-education|人文科学]]の学生は AI 利用が不正行為に当たるとの純同意（+44%）と倫理的懸念（+58%）が最も高かったことを見出しました（[[ai-tools-academic-work-cheating-2026|Padhy (2026)]]）。したがって、あるコースの誠実さの問題は、固定された基準ではなく部分的には学問分野の判断であり、学生が出会う規則が政策と同じくらい学部によって異なる理由でもあります。
+- **ある利用が不正行為に当たるかどうかは、学問分野によって決まる。** 89 の研究の[[meta-analysis-systematic-review|システマティックレビュー]]は、[[stem-education|STEM]] の学生が AI は成績を改善するとの純同意で +42% であった一方、[[humanities-education|人文科学]]の学生は AI 利用が不正行為に当たるとの純同意（+44%）と[[ethics|倫理的]]懸念（+58%）が最も高かったことを見出しました（[[ai-tools-academic-work-cheating-2026|Padhy (2026)]]）。したがって、あるコースの誠実さの問題は、固定された基準ではなく部分的には学問分野の判断であり、学生が出会う規則が政策と同じくらい学部によって異なる理由でもあります。
 - **ポジティブ／建設的：** AI は[[authentic-assessment|真正の]]、[[process-oriented-assessment|過程志向の]]評価と[[reflection|振り返り]]の実践を支えられます（例：[[pedlow-genai-selfassessment-2026|ガイド付きの自己評価]]）、誠実さの懸念を[[ai-literacy|aIリテラシー]]と責任の機会に変えます。
 
-学生による誠実さの説明は、不正の枠づけが示唆するほど確定していません。[[mulisa-students-genai-integrity-perspectives-2026|Mulisa and Mezgebu (2026)]]はエチオピアの大学の 27 人の学部生にインタビューし、学生の集団が自身と対立していることを見出しました——ほとんど全員が GenAI を使うか、仲間が使うのを見ており、大多数が自分の達成を上げたと評価し、少数派はコースワークでの利用を明白な不正行為と呼び、そして最も鋭く最も広く共有された不満は公平性でした——正直に働いた学生よりも高い得点を取る AI の利用者。それは一部の人に勤勉さの感覚を殺していると表現され、ある参加者を「私たちは AI の利用から利益を受けているのか、それとも苦しんでいるのか」と確信できないままにしました。手続きの側面も重要です——[[munoz-misconduct-allegation-evidence-2026|Munoz et al. (2026)]]は 1,162 件の GenAI の不正事例を符号化し、最も多く引用される証拠——検出器の出力、類似性の報告、AI に典型的な内容のパターン——が最も弱い証明力を持つことを見出し、そしてその手順に最低限の証拠の閾値がないため、薄い事例の学生が上訴へと押しやられることを見出しました。過度に包括的な定義はその晒しを広げます——[[wright-transcription-not-generation-2026|Wright (2026)]]は、「[[generative-ai|生成AI]]」を対象とした禁止が、学生がすでに著作した仕事の形式を変換するだけの道具を捉えうることを示し、その過度の包括性は、障害のある学生と[[equity-in-ai-education|公平性]]に晒された学生に最も重くのしかかります。[[sharma-judgment-visible-genai-assessment-2026|Sharma (2026)]]は建設的な出口を指し示し、誠実さを、監視によって確保された服従ではなく、[[evaluative-judgment|判断]]を通じて実現される[[pedagogy|教育学的]]な実践として扱います——注釈の付いた決定の軌跡、検証、[[oral-assessment|口頭での弁明]]、版の歴史。
+学生による誠実さの説明は、不正の枠づけが示唆するほど確定していません。[[mulisa-students-genai-integrity-perspectives-2026|Mulisa and Mezgebu (2026)]]はエチオピアの[[higher-ed|大学]]の 27 人の[[undergraduate-education|学部生]]にインタビューし、学生の集団が自身と対立していることを見出しました——ほとんど全員が GenAI を使うか、仲間が使うのを見ており、大多数が自分の達成を上げたと評価し、少数派はコースワークでの利用を明白な不正行為と呼び、そして最も鋭く最も広く共有された不満は公平性でした——正直に働いた学生よりも高い得点を取る AI の利用者。それは一部の人に勤勉さの感覚を殺していると表現され、ある参加者を「私たちは AI の利用から利益を受けているのか、それとも苦しんでいるのか」と確信できないままにしました。手続きの側面も重要です——[[munoz-misconduct-allegation-evidence-2026|Munoz et al. (2026)]]は 1,162 件の GenAI の不正事例を符号化し、最も多く引用される証拠——検出器の出力、類似性の報告、AI に典型的な内容のパターン——が最も弱い証明力を持つことを見出し、そしてその手順に最低限の証拠の閾値がないため、薄い事例の学生が上訴へと押しやられることを見出しました。過度に包括的な定義はその晒しを広げます——[[wright-transcription-not-generation-2026|Wright (2026)]]は、「[[generative-ai|生成AI]]」を対象とした禁止が、学生がすでに著作した仕事の形式を変換するだけの道具を捉えうることを示し、その過度の包括性は、障害のある学生と[[equity-in-ai-education|公平性]]に晒された学生に最も重くのしかかります。[[sharma-judgment-visible-genai-assessment-2026|Sharma (2026)]]は建設的な出口を指し示し、誠実さを、監視によって確保された服従ではなく、[[evaluative-judgment|判断]]を通じて実現される[[pedagogy|教育学的]]な実践として扱います——注釈の付いた決定の軌跡、検証、[[oral-assessment|口頭での弁明]]、版の歴史。
 
 検証は、学生がその問いをどう経験するかを移せます——自分の仕事を説明するよう求めることは最初は告発として読まれましたが、一度シラバスがそれを監視ではなく教育法として前もって枠づけると、学生は AI の利用をより率直に開示し、課題を学習の課題として扱いました——五〜十分の会話の中で（[[best-response-student-ai-dialog-2026|Mandernach, 2026]]）。
 

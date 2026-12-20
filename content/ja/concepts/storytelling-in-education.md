@@ -1,7 +1,7 @@
 ---
 title: 教育におけるストーリーテリング
 created: "2026-10-10T22:54:28-04:00"
-updated: "2026-12-10T20:05:42-05:00"
+updated: "2026-12-20T03:18:51-05:00"
 type: concept
 pedagogy: [creativity, motivation, storytelling-in-education, student-engagement]
 technology: [educational-robotics]
@@ -9,7 +9,7 @@ discipline: [language learning]
 level: [k 12]
 confidence: high
 translation_of: concepts/storytelling-in-education
-source_updated: "2026-11-30T07:23:40-05:00"
+source_updated: "2026-12-15T07:57:47-05:00"
 translation_note: "英語ページの自動翻訳です。母語話者による確認はまだ行われていません。"
 contributors: [editor]
 ai_assist:
@@ -23,7 +23,7 @@ connected_articles: [motibo-digital-storytelling-robots-motivation-2026, robobud
 
 *英語ページの自動翻訳です。母語話者による確認はまだ行われていません。*
 
-> **教育におけるストーリーテリング**——学習者を引きつけ、意味を伝え、知識の構築・創造性・感情的なつながりを支えるための[[pedagogy|教育学的]]な道具としての物語の用い方です。ストーリーテリングは、学習者が世界を理解するための自然的で動機づけになる方法であり、次第に技術——AI や[[educational-robotics|社会的ロボット]]を含む——と結び付けられて、相互的で適応的な物語の体験をつくり出しています。デジタルおよびロボットを介したストーリーテリングは、従来型（紙ベースやスライドベース）のストーリーテリングが欠いている、相互性、[[personalized-learning|パーソナライゼーション]]、身体化を加えることができます。
+> **教育におけるストーリーテリング**——[[learners|学習者]]を引きつけ、意味を伝え、知識の構築・創造性・感情的なつながりを支えるための[[pedagogy|教育学的]]な道具としての物語の用い方です。ストーリーテリングは、学習者が世界を理解するための自然的で動機づけになる方法であり、次第に技術——AI や[[educational-robotics|社会的ロボット]]を含む——と結び付けられて、相互的で適応的な物語の体験をつくり出しています。デジタルおよびロボットを介したストーリーテリングは、従来型（紙ベースやスライドベース）のストーリーテリングが欠いている、相互性、[[personalized-learning|パーソナライゼーション]]、身体化を加えることができます。
 
 ## 検討すべき問い
 
@@ -39,7 +39,7 @@ connected_articles: [motibo-digital-storytelling-robots-motivation-2026, robobud
 
 ## 知識ベースの研究に現れるストーリーテリング
 
-- **ロボットを介したストーリーテリング：** [[motibo-digital-storytelling-robots-motivation-2026|MotiBo]]は人間らしい対話型デジタルストーリーテリングロボットを用い、紙やPowerPointによる手法に比べて行動的・認知的エンゲージメントに有意な向上を見出した。[[robobuddy-llm-social-robots-classroom-2025|RoboBuddy]]は、教師が[[curriculum-design|カリキュラム]]の内容からLLMを活用したシナリオベースのストーリーテリング活動を作成できるようにする。
+- **ロボットを介したストーリーテリング：** [[motibo-digital-storytelling-robots-motivation-2026|MotiBo]]は人間らしい対話型デジタルストーリーテリングロボットを用い、紙やPowerPointによる手法に比べて行動的・認知的エンゲージメントに有意な向上を見出した。[[robobuddy-llm-social-robots-classroom-2025|RoboBuddy]]は、[[teacher-role|教師]]が[[curriculum-design|カリキュラム]]の内容からLLMを活用したシナリオベースのストーリーテリング活動を作成できるようにする。
 - **エンゲージメントの向上には大きさがあり、動機づけは追随しなかった。** MotiBoは行動的および認知的エンゲージメントにおいて紙とPowerPointをそれぞれ27.06%と30.00%上回った（いずれもp < .05）が、内発的動機づけは20.21%上昇したものの有意水準には達しなかった（p = .07）。エンゲージメントは動いたが、動機づけは閾値を越えず、5日間の準実験では学習成果は測定されなかった（[[motibo-digital-storytelling-robots-motivation-2026|Fung & Lui, 2026]]）。
 - **共創的な物語HRI：** [[icub-humanoid-storytelling-llm-hri-2025|iCubの物語研究]]は、人間とロボットによる物語の共創を探り、文脈に適したインタラクションのために生成モデルを統合している。
 - **物語と創造性：** ストーリーテリングは[[creativity|創造性]]と[[language-learning|言語]]の発達を支え、[[k-12]]の環境において動機づけとエンゲージメントを高めるために用いられている。
@@ -50,6 +50,15 @@ connected_articles: [motibo-digital-storytelling-robots-motivation-2026, robobud
 - **物語は評価の枠組みであり、単なる出力の行き先ではない。** トルコの就学前教育の現場では、22人の子どもたちが、教師がすべての画像プロンプトを書く形で絵本を制作した。生成された画像に対する彼らの判断は物語との適合性に関するもの——4つの候補のうちどれをクラスとして残すか、「パイロットのような」追加のオブジェクトが場にふさわしいか、頼んだ花が描かれていないせいでその画像が醜いのか——であり、それが「眼鏡をかけた蝶なんてありえない」といった妥当性の判断と並べて置かれていた([[konca-preschool-genai-storytelling-ai-literacy-2026|Konca & Yigit-Gencten, 2026]])。物語作りは、クラスが出力を特徴ごとに吟味する理由を与え、まさにそれによって、ツールについての彼らの推論がそもそも見えるものになったのである。
 
 ストーリーテリングは、[[student-engagement|学生の関与]]、[[motivation|動機づけ]]、[[creativity|創造性]]、[[educational-robotics|教育におけるロボット]]、[[language-learning|言語学習]]、[[social-emotional-learning|社会情緒的学習]]、そして[[educational-robotics|教育におけるロボット]]につながります。
+
+## 実践への含意
+
+- 教員は、提案ツールに細部を供給させつつ、順序と強調の選択を学生に残せます。文レベルの著作性は共創の後も保たれましたが、物語の構造は保たれなかったからです。
+- インストラクショナル・デザイナーは、生成された物語の巧緻さや長さではなく、構造と一貫性を確認できます。生成されたフィクションが最も弱かったのはそこです。
+- カリキュラム設計者は、物語そのものを試験にできます。画像や筋の展開が物語に合うかを学習者に判断させることで、出力をよく見る理由を与えます。
+- ファカルティ・デベロッパーは、書くことに苦労する学生のために生成テキストを既定とする前に、口頭の語り、描画、口述という著作性を保つ経路を教師に示せます。
+- 管理者は、ロボットの語り手を購入する前に、エンゲージメントを超えた学習の測定を求められます。これまで報告されたエンゲージメントの利得は、それを伴わずに得られたものだからです。
+- 研究者は、エンゲージメントと並んで物語性と理解を報告し、有意でない動機づけの結果を発見の一部として扱えます。
 
 ## よくある誤解
 

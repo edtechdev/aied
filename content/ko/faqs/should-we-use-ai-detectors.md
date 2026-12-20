@@ -1,10 +1,10 @@
 ---
 title: "AI 탐지기를 사용해야 할까요?"
 created: "2026-09-17T09:21:00-04:00"
-updated: "2026-12-09T22:45:00-05:00"
+updated: "2026-12-20T03:18:51-05:00"
 type: faq
 connected_faqs: [redesign-assessment-ai-era, course-ai-policy, reduce-ai-cheating, addressing-common-misconceptions-ai-education]
-connected_podcasts: [design-dont-detect]
+connected_podcasts: [design-dont-detect, the-async-vacuum]
 audience: [instructors, administrators, assessment professionals]
 weight: 85
 assessment: [ai-detection, assessment-validity, academic-integrity]
@@ -12,7 +12,7 @@ ethics: [equity-in-ai-education, trust, privacy, ai-use-disclosure]
 level: [higher ed]
 institutions: [educational-policy-ai, governance]
 translation_of: faqs/should-we-use-ai-detectors
-source_updated: "2026-12-15T17:05:00-05:00"
+source_updated: "2026-12-19T10:51:21-05:00"
 translation_note: "영어 페이지의 자동 번역이며, 아직 원어민의 검수를 받지 않았습니다."
 contributors: [editor]
 ai_assist:

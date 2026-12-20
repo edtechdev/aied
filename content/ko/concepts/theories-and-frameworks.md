@@ -1,7 +1,7 @@
 ---
 title: 이론과 틀
 created: "2026-09-19T05:40:00-04:00"
-updated: "2026-12-12T14:24:40-05:00"
+updated: "2026-12-20T03:18:51-05:00"
 type: concept
 foundations: [ai-education, theory-development-aied, philosophy-of-ai-in-education]
 pedagogy: [learning-theories]
@@ -9,7 +9,7 @@ assessment: [assessment-validity, item-response-theory]
 methods: [research-methods-aied]
 confidence: high
 translation_of: concepts/theories-and-frameworks
-source_updated: "2026-12-11T16:40:00-05:00"
+source_updated: "2026-12-15T07:57:47-05:00"
 translation_note: "영어 페이지의 자동 번역이며, 아직 원어민의 검수를 받지 않았습니다."
 contributors: [editor]
 ai_assist:
@@ -39,13 +39,13 @@ connected_articles: [genai-chatbots-language-learning-affordances-review-2026, a
 
 ## 들어가며
 
-모든 AI 튜터, 피드백 시스템, 대시보드는 사람이 어떻게 학습하는지에 관한 가정을 내포하며, 설계자가 그것을 밝히든 그렇지 않든 마찬가지입니다. 이 페이지는 그 가정들이 비롯하는 이론·틀·모형을 수집하며, 대략 현재의 연구 문헌이 그것들에 얼마나 기대는지에 따라 배열하고, 각각이 무엇에 좋은지 간략히 말합니다. 이 세 낱말의 구별은 실재하지만 사소하며, 주제로 삼기보다는 마지막 부분에 요약됩니다. 실천적으로 중요한 것은 어떤 주장이 어떤 렌즈 위에 놓여 있는지, 그리고 그 렌즈가 그 주장을 떠받칠 수 있는지입니다.
+모든 AI 튜터, [[feedback|피드백]] 시스템, 대시보드는 사람이 어떻게 학습하는지에 관한 가정을 내포하며, 설계자가 그것을 밝히든 그렇지 않든 마찬가지입니다. 이 페이지는 그 가정들이 비롯하는 이론·틀·모형을 수집하며, 대략 현재의 연구 문헌이 그것들에 얼마나 기대는지에 따라 배열하고, 각각이 무엇에 좋은지 간략히 말합니다. 이 세 낱말의 구별은 실재하지만 사소하며, 주제로 삼기보다는 마지막 부분에 요약됩니다. 실천적으로 중요한 것은 어떤 주장이 어떤 렌즈 위에 놓여 있는지, 그리고 그 렌즈가 그 주장을 떠받칠 수 있는지입니다.
 
 ## 문헌이 적용하는 학습 이론
 
 이것들은 메커니즘을 설명합니다. 즉 일을 하는 부분들의 이름을 짓고, 그 부분들이 변할 때 무엇이 뒤따르는지를 예측합니다. AI 문헌에서 이것들은 대부분 심리학과 [[learning-sciences|학습과학]]에서 빌려 와서, 새로운 도구를 두르는 해석적 틀로 쓰입니다.
 
-- **[[learning-theories|학습 이론(총괄)]]** — 전체 계열로, [[behaviorism|행동주의]]와 [[constructivist|구성주의]]라는 고전적 두 극과 AI 구현에서 되풀이되는 "이름으로는 구성주의, 실천으로는 행동주의" 간극을 포함합니다. 연결주의와 인지 부하 이론도 여기서 다룹니다.
+- **[[learning-theories|학습 이론(총괄)]]** — 전체 계열로, [[behaviorism|행동주의]]와 [[constructivist|구성주의]]라는 고전적 두 극과 AI 구현에서 되풀이되는 "이름으로는 구성주의, 실천으로는 행동주의" 간극을 포함합니다. 연결주의와 [[cognitive-load-theory|인지 부하]] 이론도 여기서 다룹니다.
 - **[[constructivist|구성주의]]** — 능동적 지식 구성을 학습으로 봅니다. 이것은 [[project-based-learning|프로젝트 기반]] 작업, 대화 기반 [[intelligent-tutoring|AI 튜터링]], 그리고 연습-피드백 시스템이 자신이 표명한 교수법을 위반한다는 비판을 떠받칩니다.
 - **[[sociocultural-learning|사회문화 이론]]** — 학습을 도구와 사회적 상호작용에 의해 매개되는 것으로 보며, 이것이 AI가 단순한 보조물이 아니라 매개의 산출물로 이론화되는 이유입니다.
 - **[[mindset|마인드셋]]과 [[belonging|소속감]]** — 자신에 관한 두 가지 신념으로, 끈기를 설명합니다. 능력을 발달 가능한 것으로 보는지, 그리고 학생이 그 지식이 제공되는 집단의 구성원으로 간주되는지입니다. 어느 것도 도구의 속성이 아니므로, 어떤 기술을 쓰든 둘 다 적용됩니다.
@@ -62,7 +62,7 @@ connected_articles: [genai-chatbots-language-learning-affordances-review-2026, a
 
 - **[[self-regulated-learning|자기조절 학습]]** — 자신의 학습을 계획하고, 점검하고, 평가하기. AI 지원이 문제가 되는 국면에 도달하는지 아니면 실행에만 머무는지를 묻는 데 쓰이는 작업마적 구성 개념입니다.
 - **[[metacognition|메타인지]]** — 자신의 사유에 관한 사유이며, AI가 학생을 대신해 사유하고 있다고 비난받을 때 가장 자주 이름 불리는 구성 개념입니다.
-- **[[motivation|동기]]** — 학습자가 왜 참여하는가이며, AI 연구에서 참여를 학습과 갈라놓는 구성 개념입니다.
+- **[[motivation|동기]]** — [[learners|학습자]]가 왜 참여하는가이며, AI 연구에서 참여를 학습과 갈라놓는 구성 개념입니다.
 - **[[self-efficacy|자기효능감]]** — 자신의 능력에 대한 믿음으로, 유능감과 구별되며 AI 사용과 결과 사이에서 흔한 매개 변수입니다.
 - **[[agency|자율성]]** — 누가 그 일을 지휘하는가이며, 이 분야의 통제 대 자율 긴장 뒤에 놓인 구성 개념이자 최신 이론에서 위임된 자율성 메커니즘 뒤에 놓인 것입니다.
 - **[[desirable-difficulties|바람직한 어려움]]**, **[[retrieval-spacing-interleaving|인출, 간격 배치, 교차 연습]]**, and **[[refutation-text|반박 텍스트]]** — 마찰을 교수법적으로 가치 있게 만드는 발견들로, AI가 얼마나 많은 일을 해야 하는지에 관한 결정에 적용됩니다.
@@ -120,9 +120,11 @@ connected_articles: [genai-chatbots-language-learning-affordances-review-2026, a
 - **연구자**들은 한 연구가 어떤 노드를 주장하는지, 그리고 그 설계가 실제로 그것을 검정할 수 있는지를 밝혀야 하며, 측정 모형([[item-response-theory|IRT]], [[assessment-validity|평가 타당도]], [[self-report-measures|자기보고식 측정]])이 보고된 결과가 그 주장을 떠받치는지를 결정합니다.
 - **행정가**들은 이 틀들을 도입과 변화의 질문으로 만나며, 거기서 단계 모형은 흔히 기구가 아니라 성숙 서사로 쓰입니다.
 
-## 틀이 할 수 없는 것
+## 실천을 위한 함의
 
 틀은 증거가 아닙니다. 그것들은 대개 LLM 이전의 맥락에서 빌려 와서 적용하는 사람에 따라 현지화되고, 브랜딩으로 기능할 수 있으며, 단계 모형은 학습이 아니라 단계 사이의 이동을 보고하는 체크박스 채택을 부추깁니다. 틀에 기대는 주장은 [[limitations-in-aied-research|이 분야의 관통하는 한계]], 결과를 측정한 것의 [[assessment-validity|타당성]], 그리고 [[self-report-measures|자기보고]]의 알려진 한계와 나란히 읽혀야 합니다.
+
+**틀은 저절로 과제로 번역되지 않습니다.** [[dawson-owl-assessment-frameworks-tasks-ai-2026|Dawson et al. (2026)]]은 33개의 [[higher-ed|대학]] [[assessment|평가]] 설계를 호주의 국가 AI 평가 프레임워크에 비추어 코딩하여, 요구가 익숙한 과제 관행과 일치하는 곳에서는 정합성이 모이고 이전 가능한 용어에 현지적 해석이나 프로그램 권한이 필요했던 곳에서는 거의 사라짐을 발견했습니다. 그들은 더 엄격한 정의가 아니라, 작업된 번역을 촉구합니다.
 
 메커니즘-이론 정렬은 그럼에도 결정적일 수 있습니다. 즉 AI 지원 [[game-based-learning|게임 기반 학습]] 연구 55편에 대한 주제적 종합은 효과가 알고리즘의 정교함이 아니라 AI 메커니즘이 그것이 섬기기로 된 교수법을 실행했는지에 달려 있음을 발견했습니다([[ai-game-based-learning-systematic-review-2026|Kaşarcı and Yurt (2026)]]).
 

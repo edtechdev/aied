@@ -2,7 +2,7 @@
 title: 교육에서 AI에 대한 비판
 type: concept
 created: "2026-11-21T15:40:00-05:00"
-updated: "2026-12-10T19:06:17-05:00"
+updated: "2026-12-20T03:18:51-05:00"
 research_method: [literature review]
 confidence: high
 foundations: [ai-education, philosophy-of-ai-in-education, theories-and-frameworks]
@@ -13,7 +13,7 @@ ethics: [equity-in-ai-education, digital-divide, trust]
 methods: [meta-analysis-systematic-review, research-methods-aied]
 institutions: [institutional-ai-infrastructure, educational-policy-ai, governance]
 translation_of: concepts/critiques-of-ai-in-education
-source_updated: "2026-12-02T10:20:00-05:00"
+source_updated: "2026-12-15T07:57:47-05:00"
 translation_note: "영어 페이지의 자동 번역이며, 아직 원어민의 검수를 받지 못했습니다."
 contributors: [editor]
 ai_assist:
@@ -29,7 +29,7 @@ connected_articles: [watson-generative-ai-meaning-mediating-infrastructure-2026,
 
 *영어 페이지의 자동 번역이며, 아직 원어민의 검수를 받지 못했습니다.*
 
-> **교육에서 AI에 대한 비판** — 교육 속 AI가 작동하는지 여부가 아니라, 작동해야 하는지, 그리고 그것이 교육을 무엇으로 조용히 바꾸고 있는지를 묻는 학술적 논의의 묶음. 이들은 대개 실증적 주장이 아니라 개념적·규범적·정치적 주장이며, 교육철학, 비판 이론, 과학기술학, 장애 및 탈식민주의 연구에서 비롯된다. 반복적으로 겨냥하는 대상은 AI가 대체하기보다 확장하는 인지주의적 학습 모형, 교수를 최적화로 재정의하는 관행, 채택이 필연적이라는 전제, 그리고 교육적 결정권이 소수의 민간 제공자에게 집중되는 구조이다. 이 비판들은 하나의 대안을 공유하지 않는다. 그것들을 하나로 묶는 것은 문제가 이미 해결되었다고 간주하지 않으려는 태도와, 교육이 다른 곳에서 만들어진 기술에 적응하기보다 스스로의 의제를 설정해야 한다는 요구이다.
+> **교육에서 AI에 대한 비판** — 교육 속 AI가 작동하는지 여부가 아니라, 작동해야 하는지, 그리고 그것이 교육을 무엇으로 조용히 바꾸고 있는지를 묻는 학술적 논의의 묶음. 이들은 대개 실증적 주장이 아니라 개념적·규범적·정치적 주장이며, [[philosophy-of-ai-in-education|교육철학]], 비판 이론, 과학기술학, 장애 및 탈식민주의 연구에서 비롯된다. 반복적으로 겨냥하는 대상은 AI가 대체하기보다 확장하는 인지주의적 학습 모형, 교수를 최적화로 재정의하는 관행, 채택이 필연적이라는 전제, 그리고 교육적 결정권이 소수의 민간 제공자에게 집중되는 구조이다. 이 비판들은 하나의 대안을 공유하지 않는다. 그것들을 하나로 묶는 것은 문제가 이미 해결되었다고 간주하지 않으려는 태도와, 교육이 다른 곳에서 만들어진 기술에 적응하기보다 스스로의 의제를 설정해야 한다는 요구이다.
 
 ## 고려할 질문
 
@@ -42,7 +42,7 @@ connected_articles: [watson-generative-ai-meaning-mediating-infrastructure-2026,
 
 ## 서론
 
-교육 속 AI에 관한 대부분의 연구는 그것이 얼마나 잘 작동하는지 묻는다. 더 작고, 더 오래되었으며, 세기 어려운 연구 묶음은 다른 질문을 던진다. 우리가 그것을 측정하는 동안 그것이 교육에 무엇을 하고 있는가. 이것들을 합치면 전제로부터가 아니라 결과로부터 논하지 않는 독자적인 학술 영역이 형성된다. 하나의 학파가 아니다. 분석적 교육철학에서 비판적 교수법, 후인간주의 이론, 과학기술학, 그리고 장애·언어·글로벌 사우스 연구에 이르기까지 이어진다. 일부는 AI 시스템을 만드는 사람들이 쓰고, 일부는 만들기를 거부하는 사람들이 쓴다.
+[[ai-education|교육 속 AI]]에 관한 대부분의 연구는 그것이 얼마나 잘 작동하는지 묻는다. 더 작고, 더 오래되었으며, 세기 어려운 연구 묶음은 다른 질문을 던진다. 우리가 그것을 측정하는 동안 그것이 교육에 무엇을 하고 있는가. 이것들을 합치면 전제로부터가 아니라 결과로부터 논하지 않는 독자적인 학술 영역이 형성된다. 하나의 학파가 아니다. 분석적 교육철학에서 비판적 교수법, 후인간주의 이론, 과학기술학, 그리고 장애·언어·[[global-south|글로벌 사우스]] 연구에 이르기까지 이어진다. 일부는 AI 시스템을 만드는 사람들이 쓰고, 일부는 만들기를 거부하는 사람들이 쓴다.
 
 비판은 결과보다 전제를 다투기 때문에 연구 결과보다 요약하기 어렵다. 어떤 연구는 재현될 수 있지만, 교육이 측정 가능한 산출물의 생산으로 재정의되고 있다는 주장은 재현될 수 없다. 비판은 대상별로 배열하는 것이 가장 적합하며, 서로 일치만큼이나 자주 불일치한다.
 
@@ -54,17 +54,17 @@ connected_articles: [watson-generative-ai-meaning-mediating-infrastructure-2026,
 
 ## 학습화와 인간 중심 합의
 
-두 번째 무리는 기계보다 어휘를 공격한다. Wang과 Jin은 UNESCO, OECD, 몬트리올 선언의 정책 문서를 Gert Biesta의 "학습화(learnification)" 설명과 인간중심주의에 대한 후인간주의 비판과 함께 읽고, 교육 속 AI가 *인간 중심*이어야 한다는 주장이 중립적 윤리 기준이 아니라 비용을 수반하는 담론이라고 결론짓는다 ([[wang-jin-anthropocentrism-learnification-ai-education-2026|Wang과 Jin, 2026]]). 교육이 학습으로, 학습이 미리 규정된 성과의 획득으로 정의되는 순간, 교육이 무엇을 위한 것인가, 누가 결정하는가, 무엇이 좋은 삶인가 같은 흥미로운 질문들은 시야에서 사라진다. 유사한 주장은 [[critical-pedagogy|비판적 교수법]] 연구에서 나타나며, 거기서는 [[ai-literacy|AI 리터러시]]를 역량의 집합이 아니라 권력-지식의 실천으로 다룬다 ([[ai-literacy-power-knowledge|AI 리터러시: 권력-지식의 실천]]). 비판적 AI 리터러시 내에 "AI 저항"을 정당한 입장으로 추가하라는 호소 역시 그러하다 ([[li-mroziak-reorienting-critical-ai-literacy|Li와 Mroziak, 2026]]).
+두 번째 무리는 기계보다 어휘를 공격한다. Wang과 Jin은 UNESCO, OECD, 몬트리올 선언의 [[educational-policy-ai|정책 문서]]를 Gert Biesta의 "학습화(learnification)" 설명과 인간중심주의에 대한 후인간주의 비판과 함께 읽고, 교육 속 AI가 *인간 중심*이어야 한다는 주장이 중립적 윤리 기준이 아니라 비용을 수반하는 담론이라고 결론짓는다 ([[wang-jin-anthropocentrism-learnification-ai-education-2026|Wang과 Jin, 2026]]). 교육이 학습으로, 학습이 미리 규정된 성과의 획득으로 정의되는 순간, 교육이 무엇을 위한 것인가, 누가 결정하는가, 무엇이 좋은 삶인가 같은 흥미로운 질문들은 시야에서 사라진다. 유사한 주장은 [[critical-pedagogy|비판적 교수법]] 연구에서 나타나며, 거기서는 [[ai-literacy|AI 리터러시]]를 역량의 집합이 아니라 권력-지식의 실천으로 다룬다 ([[ai-literacy-power-knowledge|AI 리터러시: 권력-지식의 실천]]). [[critical-ai-literacy|비판적 AI 리터러시]] 내에 "AI 저항"을 정당한 입장으로 추가하라는 호소 역시 그러하다 ([[li-mroziak-reorienting-critical-ai-literacy|Li와 Mroziak, 2026]]).
 
 ## 인프라, 전도, 그리고 오인식
 
-세 번째 무리는 주목을 도구에서 그 주변 인프라로 돌린다. Watson, Morgner, Brezovec는 생성형 AI를 의미 매개 인프라로 다루고, 그 기제를 *의미 전도(semantic transduction)*라 명명한다. 즉 교육적 요구 — 프롬프트, 과제지, [[rubrics|루브릭]], 시험 문제, 장르, 정책 — 를 의사소통상 그럴듯한 형식으로 재포맷하는 것이다 ([[watson-generative-ai-meaning-mediating-infrastructure-2026|Watson, Morgner, Brezovec, 2026]]). 전도는 선택적이므로 포함하거나 배제할 수 있다. 세 가지 양상이 반복된다. 접근과 역량의 격차, 좋은 답안이나 좋은 학생이 어떤 말투를 가져야 하는지에 대한 템플릿을 통한 오인식, 그리고 교수법이 의미하는 바의 규범적 이탈. 배제는 금지보다 집게가 될 때가 많다. 기관이 속도, 다듬짐, 관용적 유창성에 대한 기대를 높이는 동시에 진정성 규제를 강화하기 때문이다.
+세 번째 무리는 주목을 도구에서 그 주변 인프라로 돌린다. Watson, Morgner, Brezovec는 [[generative-ai|생성형 AI]]를 의미 매개 인프라로 다루고, 그 기제를 *의미 전도(semantic transduction)*라 명명한다. 즉 교육적 요구 — 프롬프트, 과제지, [[rubrics|루브릭]], 시험 문제, 장르, 정책 — 를 의사소통상 그럴듯한 형식으로 재포맷하는 것이다 ([[watson-generative-ai-meaning-mediating-infrastructure-2026|Watson, Morgner, Brezovec, 2026]]). 전도는 선택적이므로 포함하거나 배제할 수 있다. 세 가지 양상이 반복된다. [[digital-divide|접근과 역량의 격차]], 좋은 답안이나 좋은 학생이 어떤 말투를 가져야 하는지에 대한 템플릿을 통한 오인식, 그리고 교수법이 의미하는 바의 규범적 이탈. 배제는 금지보다 집게가 될 때가 많다. 기관이 속도, 다듬짐, 관용적 유창성에 대한 기대를 높이는 동시에 진정성 규제를 강화하기 때문이다.
 
 이 비판에는 위 목록이 빠뜨린 물질적 표적이 있습니다. 자신의 학습 공간에서 무엇이 걸려 있는지를 물었을 때, 영국 세 지역의 청소년 22명은 시스템이 소비하는 에너지와 데이터, 훈련에서 창작물이 무단으로 사용되는 것, 일자리와 창작의 미래가 사라지는 것을 꼽았습니다. 그들은 이 셋을 [[sustainability|외부효과]]가 아니라 교육적 비용으로 다뤘고, "투명성, 자신이 무엇을 쓰고 있는지에 대한 완전한 이해"를 요구했습니다. 그들은 도구가 더하는 노동도 셈에 넣었습니다. 산출물이 어디서 왔는지, 원하는 것을 얻으려면 어떻게 프롬프트해야 하는지 확인하는 데 드는 시간을 효율의 약속과 견주었습니다. 표적은 교수법만이 아니라 시스템의 투입물입니다([[dyer-young-people-generative-ai-learning-spaces-2026|Dyer et al., 2026]]).
 
 ## 증거로 본 설계 근거
 
-이런 개념적 비판에 대응하는 실증적 연구는 제목과 초록을 기준으로 23개 차원에서 코딩된, 교육 분야 행위적 AI 논문 170편의 체계적 문헌고찰이다 ([[raman-agentic-ai-design-logic-evidence-theory-2026|Raman et al., 2026]]). 그 리뷰의 비판적 발견은 문서화된 필요가 아니라 기술적 역량에서 출발해 구축하는 분야를 묘사한다. 논문의 거의 절반이 AI 역량 활용(49.4%)이나 참여도 제고(47.6%)로 개발을 정당화하는 반면, 형평성은 9.4%에서만 나타난다. 이론은 대체로 부재하다. 90.0%는 어떤 학습 이론도 다루지 않는다.
+이런 개념적 비판에 대응하는 실증적 연구는 제목과 초록을 기준으로 23개 차원에서 코딩된, 교육 분야 행위적 AI 논문 170편의 [[meta-analysis-systematic-review|체계적 문헌고찰]]이다 ([[raman-agentic-ai-design-logic-evidence-theory-2026|Raman et al., 2026]]). 그 리뷰의 비판적 발견은 문서화된 필요가 아니라 기술적 역량에서 출발해 구축하는 분야를 묘사한다. 논문의 거의 절반이 AI 역량 활용(49.4%)이나 참여도 제고(47.6%)로 개발을 정당화하는 반면, [[equity-in-ai-education|형평성]]은 9.4%에서만 나타난다. 이론은 대체로 부재하다. 90.0%는 어떤 [[learning-theories|학습 이론]]도 다루지 않는다.
 
 증거의 질은 얇다. 실험이나 준실험 설계, 비교 집단, 적절한 표본이라는 강한 증거 기준을 충족하는 논문은 5편(2.9%)뿐이며, 73.5%는 약한 증거를 제공한다. 비교 집단은 논문의 11.2%에만 나타나고 효과 크기는 9.4%이며, 61.8%는 어떤 과제도 제시하지 않는다. 해결책을 제안하기 전에 선행 연구의 공백을 확인하는 논문은 18.2%뿐이고, 교사나 학생과 상담했다고 보고하는 논문은 23.5%이다.
 
@@ -72,15 +72,15 @@ connected_articles: [watson-generative-ai-meaning-mediating-infrastructure-2026,
 
 ## 의제 설정, 모의 혁신, 실험적 퓨처링
 
-다른 비평가들은 누가 조건을 정하는지 살핀다. Fajardo-Ramos, Chiappe, Martínez-Pérez는 교육 기술이 반복적으로 "모의 혁신(simulated innovation)" — 교수학적 방향 없는 상징적 근대화 — 을 산출한다고 주장하며, 교육이 계속 적응하기보다 AI에 대한 의제를 설정할 수 있는지 묻는다 ([[fajardo-ramos-teacher-education-ai-agenda-2026|Fajardo-Ramos, Chiappe, Martínez-Pérez, 2026]]). Williamson과 동료들은 교실보다 정책 기계를 연구하며, AI에 대한 미래 지향적 담론이 시범 사업, 프로토타입, 조달로 전환되는 예지적 거버넌스 방식을 "실험적 퓨처링(experimental futuring)"이라 명명한다 ([[williamson-experimental-futuring-ai-prototyping-governance-2026|Williamson 외, 2026]]). Tlili와 동료들은 개방형 교육 자원에 대한 기술 낙관주의 해석과 비판적 실재론 해석을 나란히 놓고, 둘 사이에서 선택을 유보한다 ([[tlili-double-edged-sword-oer-generative-ai-2026|Tlili 외, 2026]]).
+다른 비평가들은 누가 조건을 정하는지 살핀다. Fajardo-Ramos, Chiappe, Martínez-Pérez는 교육 기술이 반복적으로 "모의 혁신(simulated innovation)" — 교수학적 방향 없는 상징적 근대화 — 을 산출한다고 주장하며, 교육이 계속 적응하기보다 AI에 대한 의제를 설정할 수 있는지 묻는다 ([[fajardo-ramos-teacher-education-ai-agenda-2026|Fajardo-Ramos, Chiappe, Martínez-Pérez, 2026]]). Williamson과 동료들은 교실보다 정책 기계를 연구하며, AI에 대한 미래 지향적 담론이 시범 사업, 프로토타입, 조달로 전환되는 예지적 [[governance|거버넌스]] 방식을 "실험적 퓨처링(experimental futuring)"이라 명명한다 ([[williamson-experimental-futuring-ai-prototyping-governance-2026|Williamson 외, 2026]]). Tlili와 동료들은 [[open-education|개방형 교육 자원]]에 대한 기술 낙관주의 해석과 비판적 실재론 해석을 나란히 놓고, 둘 사이에서 선택을 유보한다 ([[tlili-double-edged-sword-oer-generative-ai-2026|Tlili 외, 2026]]).
 
-다른 이들은 시민적 관점을 제기한다. 지배적인 사용 패턴이 민주적 시민성이 필요로 하는 실천을 걷어 넘기고 있다는 점 ([[muniz-samayoa-genai-erosion-critical-democratic-citizenship-2026|Muniz Samayoa, 2026]]), 그리고 고등교육에서 행위적 AI에 대한 근거가 거버넌스 주장을 뒷받침할 만큼 아직 성숙하지 않다는 점이다 ([[beyond-agent-label-agentic-ai-governance-2026|Dey, 2026]]).
+다른 이들은 시민적 관점을 제기한다. 지배적인 사용 패턴이 민주적 시민성이 필요로 하는 실천을 걷어 넘기고 있다는 점 ([[muniz-samayoa-genai-erosion-critical-democratic-citizenship-2026|Muniz Samayoa, 2026]]), 그리고 [[higher-ed|고등교육]]에서 [[agentic-ai|행위적 AI]]에 대한 근거가 거버넌스 주장을 뒷받침할 만큼 아직 성숙하지 않다는 점이다 ([[beyond-agent-label-agentic-ai-governance-2026|Dey, 2026]]).
 
 ## 비판들이 공유하는 것과 갈라지는 지점
 
 공유하는 움직임은 채택을 기술적 결정이 아니라 정치적·철학적 결정으로 다루는 것이다. 공유하는 요구는 교육이 스스로의 의제를 설정해야 한다는 것이다. 비판들이 갈라지는 지점은 현재 배열을 무엇이 대체해야 하는가 하는 문제다. 체현주의적 관점은 신체화된 참여의 회복을 원하고, 비판적 교수법 관점은 권력의 가시화를 원하며, 인프라 관점은 선택의 이의 제기 가능성을 원하고, 지속가능성 관점은 효율보다 지속 가능한 학습 가치를 앞세우길 원한다 ([[komodromos-generative-ai-pedagogical-sustainability-2026|Komodromos, 2026]]).
 
-이 주장들은 이 분야 스스로의 자기 비판과도 긴장 관계에 놓여 있다. [[limitations-in-aied-research|AIEd 연구의 한계]]에 기록된 방법론적 문제 — 부풀려진 메타분석 효과 크기, 구성 개념의 비일관성, 연구 결과가 낡아가는 속도 — 는 근거의 질에 관한 것이다. 이 주장들은 근거가 어떤 목적에 봉사하는지에 관한 것이다. 잘못된 질문에 대한 엄밀한 연구는 그것에 답하지 못한다.
+이 주장들은 이 분야 스스로의 자기 비판과도 긴장 관계에 놓여 있다. [[limitations-in-aied-research|AIEd 연구의 한계]]에 기록된 [[research-methods-aied|방법론적]] 문제 — 부풀려진 메타분석 효과 크기, 구성 개념의 비일관성, 연구 결과가 낡아가는 속도 — 는 근거의 질에 관한 것이다. 이 주장들은 근거가 어떤 목적에 봉사하는지에 관한 것이다. 잘못된 질문에 대한 엄밀한 연구는 그것에 답하지 못한다.
 
 ## 실천을 위한 함의
 

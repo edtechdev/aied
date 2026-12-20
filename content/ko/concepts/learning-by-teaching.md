@@ -1,7 +1,7 @@
 ---
 title: 가르치며 배우기
 created: "2026-08-14T10:45:34-04:00"
-updated: "2026-12-10T20:57:11-05:00"
+updated: "2026-12-20T03:18:51-05:00"
 type: concept
 pedagogy: [active-learning, learning-by-teaching, scaffolding, self-regulated-learning]
 technology: [generative-ai, intelligent-tutoring]
@@ -9,7 +9,7 @@ assessment: [feedback]
 discipline: [cs education]
 confidence: high
 translation_of: concepts/learning-by-teaching
-source_updated: "2026-12-08T14:58:00-05:00"
+source_updated: "2026-12-15T07:57:47-05:00"
 translation_note: "영어 페이지의 자동 번역이며, 아직 원어민의 검수를 받지 않았습니다."
 contributors: [editor]
 ai_assist:
@@ -23,7 +23,7 @@ connected_articles: [chatgpt-teachable-agent-programming-lbt-2024, explique-teac
 
 *영어 페이지의 자동 번역이며, 아직 원어민의 검수를 받지 않았습니다.*
 
-> **가르치며 배우기(Learning by teaching, LbT)** — 학생이 또래, 학습자, 또는 에이전트에게 자료를 설명함으로써 자신의 이해를 심화시키는 교수 틀로, protégé effect에 근거합니다. 수십 년에 걸친 LbT와 또래 튜터링 연구는 개념 설명하기, 오해 예상하기, 질문에 답하기가 이해를 공고히 하고 전이를 뒷받침한다는 것을 보여줍니다. AI 시대에 **teachable agents** — 그리고 점점 더 많은 **초보자 학습자(tutee)로 설정된 LLM** — 은 LbT을 대규모로 작동시켜, 설명하고, 바로잡고, 빈틈을 메워야 하는 학생을 교수자로 위치시킵니다.
+> **가르치며 배우기(Learning by teaching, LbT)** — 학생이 또래, 학습자, 또는 에이전트에게 자료를 설명함으로써 자신의 이해를 심화시키는 교수 틀로, protégé effect에 근거합니다. 수십 년에 걸친 LbT와 또래 튜터링 연구는 개념 설명하기, 오해 예상하기, 질문에 답하기가 이해를 공고히 하고 [[transfer-of-learning|전이]]를 뒷받침한다는 것을 보여줍니다. AI 시대에 **teachable agents** — 그리고 점점 더 많은 **초보자 학습자(tutee)로 설정된 LLM** — 은 LbT을 대규모로 작동시켜, 설명하고, 바로잡고, 빈틈을 메워야 하는 학생을 교수자로 위치시킵니다.
 
 ## 생각해 볼 질문들
 
@@ -69,17 +69,17 @@ LLM 기반 teachable agents의 중심 설계 과제는, LLM이 기본적으로 �
 두 가지 추가적 가능성(affordance)이 지식 기반 전반에 걸쳐 되풀이됩니다.
 
 - **질문은 지식 격차를 식별합니다.** LbT 시스템은 학습자가 생성한 질문을 사용하여 격차를 드러내고 이해를 강화하며, [[teaching-ai-vocabulary-lbt-llms-2026|LLM 생성 질문]]은 경직된 템플릿 기반 생성기를 대체합니다.
-- **teach-back은 명확화가 놓치는 것을 표면화합니다.** 22명 참가자의 강의 후 복습 시스템에서, Peer 에이전트의 성찰적 teach-back은 학습자가 이해했다고 믿는 것과 그들이 명료하게 말할 수 있는 것 사이의 격차를 일관되게 드러냈는데, 강의에 기반한 명확화만으로는 드러나지 않았던 것입니다([[knowloop-confusion-to-consolidation-2026|Fang & Reidsma (2026)]]).
+- **teach-back은 명확화가 놓치는 것을 표면화합니다.** 22명 참가자의 강의 후 복습 시스템에서, Peer 에이전트의 성찰적 teach-back은 [[learners|학습자]]가 이해했다고 믿는 것과 그들이 명료하게 말할 수 있는 것 사이의 격차를 일관되게 드러냈는데, 강의에 기반한 명확화만으로는 드러나지 않았던 것입니다([[knowloop-confusion-to-consolidation-2026|Fang & Reidsma (2026)]]).
 - **LbT [[scaffolding|스캐폴딩]]은 자기-[[regulation|교육에서의 AI 규제]]을 조성합니다.** [[conversational-ai|대화형 에이전트]]를 가르치는 것은 [[self-efficacy|자기효능감]]과 자기조절 학습 전략의 실행을 북돋우고, LbT를 [[desirable-difficulties|바람직한 어려움]]에 연결합니다. 설명하고 바로잡는 노력의 행위 자체가 AI의 마찰 제거가 지워버릴 생산적인 투쟁입니다.
-- **학습자 학습을 예측하는 것은 [[prior-knowledge|사전 지식]]이 아니라 지식 구성입니다.** 중학교 학습자 23명에 걸쳐, 지식을 재진술하는 대신 지식을 구성하는 응답의 비율이 개념 후 검사 점수를 예측했으나(β = .138, p < 0.05), 사전 검사 점수는 누가 그것을 산출하는지를 예측하지 못했고, 지식을 구성한 저사전 학습자들은 고사전 또래와 같은 수준으로 마쳤습니다([[knowledge-building-tutor-learning-2026|Ameen et al., 2026]]).
+- **학습자 학습을 예측하는 것은 [[prior-knowledge|사전 지식]]이 아니라 지식 구성입니다.** [[k-12|중학교]] 학습자 23명에 걸쳐, 지식을 재진술하는 대신 지식을 구성하는 응답의 비율이 개념 후 검사 점수를 예측했으나(β = .138, p < 0.05), 사전 검사 점수는 누가 그것을 산출하는지를 예측하지 못했고, 지식을 구성한 저사전 학습자들은 고사전 또래와 같은 수준으로 마쳤습니다([[knowledge-building-tutor-learning-2026|Ameen et al., 2026]]).
 
 ## AI 교육에서 이것이 중요한 이유
 
 가르치며 배우기는 지배적인 LLM-튜터 패턴에 대한 구성주의적 [[active-learning|능동적 학습]] 대응물입니다. 학습자에게 답을 주는 곳에서는([[cognitive-offloading|과의존]]의 위험이 있음), LbT 구성은 학생을 교사로 만들어 설명, 격차 탐지, 지식 구성을 강제합니다. 이것은 LbT를 [[generative-ai|생성형 AI]]를 지팡이에서 더 깊은 학습을 위한 도구로 바꾸는 핵심 전략으로 위치시키며, [[desirable-difficulties|바람직한 어려움]], [[active-learning|능동적 학습]], 그리고 [[constructivist|구성주의]] [[pedagogy|교수법과 교수 전략]]과 연결됩니다.
 
-**학습자가 화면 속에 있을 필요는 없습니다.** 소규모 사용자 연구에서 IDD가 있는 신경다양성 청년들은 LLM 기반 로봇 개의 기능을 시험하고, 명령을 단계로 나누고, 환경적 단서를 가리키며 그 로봇 개를 가르쳤습니다. 신경전형 참가자들은 대부분 목표 명령을 내렸습니다([[jin-neurodivergent-teachers-llm-robot-2026|Jin et al., 2026]]). 이 설정은 교실이 아니라 모의 가정이었으므로, 이 결과는 구체화된 가르침 가능 에이전트를 위한 설계 가설이지 학습 이득의 증거가 아닙니다.
+**학습자가 화면 속에 있을 필요는 없습니다.** 소규모 사용자 연구에서 IDD가 있는 [[neurodiversity|신경다양성]] 청년들은 LLM 기반 [[educational-robotics|로봇 개]]의 기능을 시험하고, 명령을 단계로 나누고, 환경적 단서를 가리키며 그 로봇 개를 가르쳤습니다. 신경전형 참가자들은 대부분 목표 명령을 내렸습니다([[jin-neurodivergent-teachers-llm-robot-2026|Jin et al., 2026]]). 이 설정은 교실이 아니라 모의 가정이었으므로, 이 결과는 [[embodied-learning|구체화된]] 가르침 가능 에이전트를 위한 설계 가설이지 [[learning-gains|학습 이득]]의 증거가 아닙니다.
 
-## 가르치며 배우기를 실천에 옮기기
+## 실천을 위한 함의
 
 ### AI 학습자를 위한 설계 패턴
 

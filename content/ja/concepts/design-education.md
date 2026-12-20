@@ -1,7 +1,7 @@
 ---
 title: デザイン教育
 created: "2026-10-10T22:31:18-04:00"
-updated: "2026-12-10T20:18:43-05:00"
+updated: "2026-12-20T03:18:51-05:00"
 type: concept
 foundations: [ai-literacy, design-thinking]
 pedagogy: [creativity, professional-training]
@@ -12,7 +12,7 @@ audience: [instructors, instructional designers, curriculum designers, faculty d
 level: [higher ed]
 confidence: high
 translation_of: concepts/design-education
-source_updated: "2026-12-09T12:30:00-05:00"
+source_updated: "2026-12-18T09:44:42-05:00"
 translation_note: "英語ページの自動翻訳です。母語話者による確認はまだ行われていません。"
 contributors: [editor]
 ai_assist:
@@ -25,7 +25,7 @@ ai_assist:
     date: "2026-10-10"
     agent: hermes-agent
 connected_concepts: [design-thinking, creativity, generative-ai, ai-literacy, higher-ed, arts-and-media-education, engineering-education, professional-training, assessment-validity, assessment, cognitive-offloading, critical-thinking, scaffolding, desirable-difficulties, human-in-the-loop-ai, curriculum-design, teacher-role, equity-in-ai-education, discipline-specific-aied, regulation]
-connected_articles: [ai-agents-constructive-conflict-design-education-2026, ai-mediated-cognitive-divergence-2026, ai-interior-design-malaysia-2026, genai-architecture-education, genai-architectural-design-studios, genai-usage-design-students-survey, project-based-digital-storytelling-art-design-2026, t2i-competence-paradox-2026, same-ai-different-pathways, yasar-llms-iterative-pedagogical-design-2026, rana-genai-design-thinking-2025, critsly-design-education-ai-critique-2026, caeai-genai-architectural-design-creative-self-efficacy-2026, human-ai-collaboration-design-education-rubric-2026, wang-ai-disruption-design-innovation-competence-2026, chu-design-students-ai-agent-tam-ttf-2026, han-prompt-literacy-ai-dependence-design-2026, mokryn-ai-anchor-synthetic-stakeholders-2026, tang-leong-cultural-analysis-workflow-design-quality-2026]
+connected_articles: [ai-agents-constructive-conflict-design-education-2026, ai-mediated-cognitive-divergence-2026, ai-interior-design-malaysia-2026, genai-architecture-education, genai-architectural-design-studios, genai-usage-design-students-survey, project-based-digital-storytelling-art-design-2026, t2i-competence-paradox-2026, same-ai-different-pathways, yasar-llms-iterative-pedagogical-design-2026, rana-genai-design-thinking-2025, critsly-design-education-ai-critique-2026, caeai-genai-architectural-design-creative-self-efficacy-2026, human-ai-collaboration-design-education-rubric-2026, wang-ai-disruption-design-innovation-competence-2026, chu-design-students-ai-agent-tam-ttf-2026, han-prompt-literacy-ai-dependence-design-2026, mokryn-ai-anchor-synthetic-stakeholders-2026, tang-leong-cultural-analysis-workflow-design-quality-2026, gong-task-augmentation-design-learning-2026]
 ---
 
 *英語ページの自動翻訳です。母語話者による確認はまだ行われていません。*
@@ -52,30 +52,33 @@ connected_articles: [ai-agents-constructive-conflict-design-education-2026, ai-m
 
 - **[[discipline-specific-aied|分野固有]]のローカルツールは探索空間を広げ、参加を平準化した。** [[genai-architecture-education|Kapsalis (2026)]]は、Derbyの建築学生8名からなるフォーカスグループ2組に対して、ローカル実行のComfyUIワークフローを用いた90分のセッションを実施した。創造性のスコアはアイデア生成(4.5)と実験(4.2)で最も高く、決定の洗練(3.7)では低かった。一方、包摂性の項目は3.8–4.1で、事前のAI利用経験にかかわらず授業についていけることと相関していた(ρ = .81)。セッションで得られた自信は転移しなかった。これらの技能を職業的に使うことへの自信は2.6であり、著者はこのギャップをカリキュラムレベルの問題と呼んでいる。
 
-- **支援のない初心者は修正しない。敵対的エージェントがそれを変える。** [[ai-agents-constructive-conflict-design-education-2026|Han & Martelaro (2026)]]は、市民通報サイトを題材に、初心者のインタラクションデザイナー45名を対象とした被験者間実験を行った。Self Reflection群は一つのアイデアも修正・削除しなかった。エージェントと関わった学生は約3.6倍の編集を行い、他の群が見落としたステークホルダーの懸念([[accessibility|アクセシビリティ]]、[[privacy|プライバシー]]、自動化への抵抗感)に到達し、より強い提案を生み出した。エージェントは貢献したと評価された(M = 5.33)が、ある参加者は「あらゆる面で」批判されたと感じており、著者らはシミュレートされた反論は現実の公衆との関わりに取って代われないと強調する。
+- **支援のない初心者は修正しない。敵対的エージェントがそれを変える。** [[ai-agents-constructive-conflict-design-education-2026|Han & Martelaro (2026)]]は、市民通報サイトを題材に、初心者のインタラクションデザイナー45名を対象とした被験者間実験を行った。Self Reflection群は一つのアイデアも修正・削除しなかった。エージェントと関わった学生は約3.6倍の編集を行い、他の群が見落とした[[stakeholders|ステークホルダー]]の懸念([[accessibility|アクセシビリティ]]、[[privacy|プライバシー]]、自動化への抵抗感)に到達し、より強い提案を生み出した。エージェントは貢献したと評価された(M = 5.33)が、ある参加者は「あらゆる面で」批判されたと感じており、著者らはシミュレートされた反論は現実の公衆との関わりに取って代われないと強調する。
 - **順序が、合成的ステークホルダーが枠組みを与えるか確認に留まるかを決める。** 人間の前にAIがシミュレートしたステークホルダーにインタビューしたチームは、それを暫定的な枠組みとして扱った。人間から始めたチームは、それを検証のためだけに用いた([[mokryn-ai-anchor-synthetic-stakeholders-2026|Mokryn et al., 2026]])。
 
 - **構造化されたプロセスは、大規模でも作者性を学生の手元に残す。** [[project-based-digital-storytelling-art-design-2026|Tian et al. (2026)]]は、学部生426名とメンター48名(約1:9)が地域の遺産を[[multimodal|マルチモーダル]]な物語へと変換する、15週のストーリーテリング・キャップストーンを研究した。92作品に対する専門家評価は新規性(M = 4.21)で最も高く、全体性(M = 3.68)で最も低かった。アイデアは統合よりも容易に生まれるのである。学生31名のサブグループでは創造的思考のスコアが77.23から94.68へ上昇した(d = 0.82)。AIは情報を整理し編集を担い、学生は主題選択・解釈・最終決定を保持した。31作品が地域のCultural and Tourism Bureauに採用された。
 
-- **導入は頻繁だが、プロセス内で不均等であり、疑いを伴う。** [[genai-usage-design-students-survey|Broadbent et al. (2026)]]はPolitecnico di Milanoのデザイン学生280名を調査し、修士課程のAI利用日誌100件を読んだ。71%がGenAIを毎日または毎週使い、65%がそれを信用せず、85%がその出力を修正していた。利用は調査と執筆に集中しており、文章の編集77.5%、情報検索74.5%、ブレインストーミング68.0%で、課題全体への利用は稀だった(18.6%)。作者性はおおむね保たれた。31%が作者性や創造的主体性の喪失を報告したが、有意に関連したのはプロトタイプ生成のみだった。一次調査の計画と解釈は学生の側に残り、著者らはこれを、学生が調査を創造的プロセスの一部と数えていない可能性の証拠と読む。
+- **導入は頻繁だが、プロセス内で不均等であり、疑いを伴う。** [[genai-usage-design-students-survey|Broadbent et al. (2026)]]はPolitecnico di Milanoのデザイン学生280名を調査し、修士課程のAI利用日誌100件を読んだ。71%がGenAIを毎日または毎週使い、65%がそれを[[trust|信用]]せず、85%がその出力を修正していた。利用は調査と執筆に集中しており、文章の編集77.5%、情報検索74.5%、ブレインストーミング68.0%で、課題全体への利用は稀だった(18.6%)。作者性はおおむね保たれた。31%が作者性や創造的主体性の喪失を報告したが、有意に関連したのはプロトタイプ生成のみだった。一次調査の計画と解釈は学生の側に残り、著者らはこれを、学生が調査を創造的プロセスの一部と数えていない可能性の証拠と読む。
 
-- **意図は態度を関門とし、タスク適合によって形づくられる。** 中国の大学のデザイン系大学院生405名を対象とした調査は、[[technology-acceptance-model|TAM]]とTask–Technology Fitを統合した枠組みで意図をモデル化した([[chu-design-students-ai-agent-tam-ttf-2026|Chu & Liu (2026)]])。態度は意図の必要条件であり(d = 0.132, p < 0.001)、意図を80%に達させるには態度尺度の22.1%が必要だった。適合はβ = 0.224で態度に寄与し、知覚された有用性(0.376)と使いやすさ(0.185)と並んだ。適合を最も強く駆動したのはスタジオ課題の特性であり(β = 0.322)、これは上の各項目が質的に述べていることの測定された形である。学生が判断しているのは、ツールが目の前の作業に合うかどうかだ。知覚された楽しさは使いやすさを高めたが有用性は高めず(β = −0.033, p = 0.483)、モデルが説明できた意図の分散はR² = 0.150にとどまった。
+- **意図は態度を関門とし、タスク適合によって形づくられる。** 中国の[[higher-ed|大学]]のデザイン系大学院生405名を対象とした調査は、[[technology-acceptance-model|TAM]]とTask–Technology Fitを統合した枠組みで意図をモデル化した([[chu-design-students-ai-agent-tam-ttf-2026|Chu & Liu (2026)]])。態度は意図の必要条件であり(d = 0.132, p < 0.001)、意図を80%に達させるには態度尺度の22.1%が必要だった。適合はβ = 0.224で態度に寄与し、知覚された有用性(0.376)と使いやすさ(0.185)と並んだ。適合を最も強く駆動したのはスタジオ課題の特性であり(β = 0.322)、これは上の各項目が質的に述べていることの測定された形である。学生が判断しているのは、ツールが目の前の作業に合うかどうかだ。知覚された楽しさは使いやすさを高めたが有用性は高めず(β = −0.033, p = 0.483)、モデルが説明できた意図の分散はR² = 0.150にとどまった。
 
 - **依存のタイプが、プロンプト能力がエンゲージメントになるかを決める。** [[han-prompt-literacy-ai-dependence-design-2026|Han and Cao (2026)]]は既存の40クラスに所属するデザイン学生829名を調査した。自己報告のプロンプト・リテラシーは[[student-engagement|学習エンゲージメント]]を予測し(β = 0.539)、エンゲージメントは創造的パーソナル・アイデンティティ(0.474)よりも強く[[self-efficacy|創造的自己効力感]]を予測した(0.618)。リテラシーとエンゲージメントの結びつきは認知的依存の下でのみ弱まり(B = −0.155)、単純傾斜は0.607と0.297だった。機能的依存(p = 0.396)と情動的依存(p = 0.941)はこれを調整しなかった。
 
 - **正味の効果は底上げではなく分岐である。** [[ai-mediated-cognitive-divergence-2026|Crolla, Xia & Jiang (2026)]]は、建築環境系の学部における24件のインタビューと教員32名への調査に基づき、*認知的分岐*を記述した。AIは既存の差を増幅し、力の強い学生には推論を拡張させる一方で、弱い学生には形成的な作業を委ねさせ、理解を伴わない一貫した出力を生み出させる。これは問い詰められると崩れる「能力の誤った感覚」である。可視のプロセスを学習の第一の証拠として依拠してきた領域でのプロセス可視性の喪失と、[[desirable-difficulties|望ましい困難]]として働く摩擦的な段階の侵食が、これを複合させる。教員の肯定的態度は年功ではなく[[pedagogy|教育学的]]関連性に対応しており(β = 0.534, p = .004)、同学部の緩和策はスタジオ規模のコホートを超えて拡張しない。これはプロセス証拠の要件を制度化することを支持する。限界:単一機関、n = 32、教員の知覚。
+
+学生のAIへの懸念は、すべてが出力品質についての懸念ではありません。Gong and Huang（2026）は、最近のGenAI支援の科目課題について290名のデザイン学生を調査し、AI出力の不確実性と、反復的な実践——スケッチ、クリティーク、修正——が圧縮されているという懸念とを分けました。実践への懸念は、出力の不確実性よりも3倍以上強くデザイン・アイデンティティへの脅威と関連しており、探索への熱意もしばしばそれと共存していました（[[gong-task-augmentation-design-learning-2026|Gong & Huang, 2026]]）。この区別は、リスクをツールの信頼性だけでなく、スタジオが生み出すために存在する形成的な作業に位置づけます。
+
 - **破壊の認識は単純に士気を下げるものではない。** 中国のデザイン学生568名において、AIがデザイン業務の一部を代替しうるという認識は、自己評価のイノベーション能力と正に関連していた(β = 0.375)。ただしそれは促進焦点の経路0.0929と予防焦点の経路-0.0884がほぼ相殺した結果である([[wang-ai-disruption-design-innovation-competence-2026|Wang et al. (2026)]])。すべての測定は単一の[[self-report-measures|自己報告]]の一波から得られている。
 
 - **どの行動が報われるかは分野によって異なる。** [[same-ai-different-pathways|Shen (2026)]]はデザイン学生221名とビジネス学生222名を比較し、[[ai-literacy|AIリテラシー]]が[[prompt-engineering|プロンプト作成]]の熟達と検証行動の双方を予測することを見いだした(p < .001)。検証はデザイン群では課題の質を、ビジネス群では較正の正確さを直接予測した。自由な発想と監査的な分析基準という対照である。そして検証は[[cognitive-offloading|認知的オフローディング]]に対する[[metacognition|メタ認知]]的な安全装置として機能した。
 
-- **[[rubrics|ルーブリック]]が媒介するとき、スタジオの判断は近似できる。** [[yasar-llms-iterative-pedagogical-design-2026|Yaşar et al. (2026)]]は、ルーブリックの記述子を反復的に洗練することで、デザインポスター80点におけるLLMと人間の一致率を54.75%から81.25%へ高めた。教員、ピア査読者、助成審査者のプロンプトは、同じ作品に対して認識論的に異なるフィードバックを生んだ。著者らはルーブリックを、教育的意図と機械推論の間の修正可能なインターフェースとみなし、幻覚された根拠に対して[[human-in-the-loop-ai|人間による監督]]を保持する。
+- **[[rubrics|ルーブリック]]が媒介するとき、スタジオの判断は近似できる。** [[yasar-llms-iterative-pedagogical-design-2026|Yaşar et al. (2026)]]は、ルーブリックの記述子を反復的に洗練することで、デザインポスター80点におけるLLMと人間の一致率を54.75%から81.25%へ高めた。教員、ピア査読者、助成審査者のプロンプトは、同じ作品に対して認識論的に異なる[[feedback|フィードバック]]を生んだ。著者らはルーブリックを、教育的意図と機械推論の間の修正可能なインターフェースとみなし、幻覚された根拠に対して[[human-in-the-loop-ai|人間による監督]]を保持する。
 
-- **学生はツールを単に受け入れるのではなく、交渉する。** [[t2i-competence-paradox-2026|Liu, Meng & Zhang (2026)]]は美術・デザイン学生417名を調査した。性能期待、社会的影響、新規性価値、創造的能力はtext-to-imageツールの利用意図を予測したが、努力期待は負に予測しており、これは近道志向の課題利用と読まれる。彼らの言う能力のパラドックスは、創造的能力が意図を支える一方で、学生が作者性と技能の保持を天秤にかけるため、より選択的な利用を予測することである。プロセスが評価対象となるスタジオにおける[[assessment-validity|評価の妥当性]]の問題だ。[[rana-genai-design-thinking-2025|Rana et al. (2025)]]は12週の[[design-thinking|デザイン思考]]コースにおける112件のリフレクションから、整合的な結論に至った。便益が優勢であり(肯定的感情86%)、倫理的懸念が否定的感情の62%を駆動し、足場かけされた統合は学生を懐疑から72%の肯定的志向へ動かした。
-- **GenAIはワークフローを助ける一方で、創造的な自己信念を弱めうる。** 学生36名による建築デザインの実験では、DALL-E 3のワークフローは評価された遂行度と認知負荷において先行事例検索と同等だったが、課題固有の自信が保たれた一方で、一般的な創造的[[self-efficacy|自己効力感]]は低下した(DiD = −0.543)([[caeai-genai-architectural-design-creative-self-efficacy-2026|Xiao et al., 2026]])。
+- **学生はツールを単に受け入れるのではなく、交渉する。** [[t2i-competence-paradox-2026|Liu, Meng & Zhang (2026)]]は美術・デザイン学生417名を調査した。性能期待、社会的影響、新規性価値、創造的能力はtext-to-imageツールの利用意図を予測したが、努力期待は負に予測しており、これは近道志向の課題利用と読まれる。彼らの言う能力のパラドックスは、創造的能力が意図を支える一方で、学生が作者性と技能の保持を天秤にかけるため、より選択的な利用を予測することである。プロセスが評価対象となるスタジオにおける[[assessment-validity|評価の妥当性]]の問題だ。[[rana-genai-design-thinking-2025|Rana et al. (2025)]]は12週の[[design-thinking|デザイン思考]]コースにおける112件のリフレクションから、整合的な結論に至った。便益が優勢であり(肯定的感情86%)、[[ethics|倫理的]]懸念が否定的感情の62%を駆動し、足場かけされた統合は学生を懐疑から72%の肯定的志向へ動かした。
+- **GenAIはワークフローを助ける一方で、創造的な自己信念を弱めうる。** 学生36名による建築デザインの実験では、DALL-E 3のワークフローは評価された遂行度と[[cognitive-load-theory|認知負荷]]において先行事例検索と同等だったが、課題固有の自信が保たれた一方で、一般的な創造的[[self-efficacy|自己効力感]]は低下した(DiD = −0.543)([[caeai-genai-architectural-design-creative-self-efficacy-2026|Xiao et al., 2026]])。
 
 - **AIの批評はプロンプトではなく成果物に結びつけられる。** [[critsly-design-education-ai-critique-2026|Kadir (2026)]]は、デザイン・ノート・ピンを載せた共有ボードと五つの境界づけられた活動を通じてスタジオのフィードバックを流す。この研究が報告するのはシミュレートされた準備状態(109ラベルの78%がAnalyzing以上)であり、[[learning-gains|学習の伸び]]ではない。
 - **プロセスのルーブリックはAI検証を評価対象にできる。** [[human-ai-collaboration-design-education-rubric-2026|Orhon et al. (2026)]]はMerit Reportを提案する。これは四基準のルーブリック(文書化されたキュレーションの意志20%、テクトニックな翻訳20%、ルールベースの技術的検証40%、ピア監査20%)であり、成果物の仕上げではなく学生が文書化したAI検証プロセスを評価する。その基盤には、彼らがAI-Validation Knowledgeと呼ぶ[[tpack|TPACK]]の拡張がある。
-- **二段階の順序は、その段階を自らの根拠に照らして重みづける。** ある10週間の学部デザイン・コミュニケーションのモジュールは、個人での探究に6週間を割いてモジュールの評点の70%を、続く4週間をチーム統合に割いて30%を配分し、各段階を文章による[[reflection|省察]]で締めくくった。参加したのは48人である。自己申告の画像生成利用は、第1週の新規利用者74%から第10週の常用利用者41%へと移った。デザイン技能、プロジェクトの評点、比較群はいずれも測定されていないため、[[assessment-validity|評価の妥当性]]の問いは評点がどこに置かれるかにかかわる。すなわち、枠組みが中心に据える協働的で批判的に省察的な段階が、少数の半分なのだ（[[huang-dual-phase-design-learning-generative-ai-2026|Huang et al. (2026)]]）。
+- **二段階の順序は、その段階を自らの根拠に照らして重みづける。** ある10週間の[[undergraduate-education|学部]]デザイン・コミュニケーションのモジュールは、個人での探究に6週間を割いてモジュールの評点の70%を、続く4週間をチーム統合に割いて30%を配分し、各段階を文章による[[reflection|省察]]で締めくくった。参加したのは48人である。自己申告の画像生成利用は、第1週の新規利用者74%から第10週の常用利用者41%へと移った。デザイン技能、プロジェクトの評点、比較群はいずれも測定されていないため、[[assessment-validity|評価の妥当性]]の問いは評点がどこに置かれるかにかかわる。すなわち、枠組みが中心に据える協働的で批判的に省察的な段階が、少数の半分なのだ（[[huang-dual-phase-design-learning-generative-ai-2026|Huang et al. (2026)]]）。
 - **文化的分析をプロンプトに結合すると評定された質は上がったが、パッケージと来歴がその主張を制限する。** [[tang-leong-cultural-analysis-workflow-design-quality-2026|Tang and Leong (2026)]]は、ある文化的創造的デザインの授業で、Material–Behavior–Spiritカードのワークフローと自由形式のプロンプティングを比較した。8人の盲検化された評定者が170人の学生による199件の提出物を11の基準で評価し、評定は合計1,082件に及び、支援を受けた作品は7点尺度で平均4.37に対し3.64だった。0.73ポイントの差（CR1 95% CI [0.34, 1.12]）は10の副次基準すべてに及んだが、ルーブリックは一次元として振る舞った。基準間の相関は r = .77 で、1つの成分が分散の79.0%を担っていたため、評定者は全体的な印象を記録していた。割り当ては既存のクラス単位で行われ、支援を受けた提出物のうち文書化された生成セッションに遡れたのは42.9%にとどまった。したがってこれはワークフローをパッケージとして支持するものであり、効果をプロンプトの結合に位置づけるものではない。
 
 ## 生成AI下でのスタジオとクリティーク
@@ -84,13 +87,27 @@ connected_articles: [ai-agents-constructive-conflict-design-education-2026, ai-m
 
 ツールはプロセスの両端で扱いにくかった。初期には、チームはまだプロンプトに符号化できるアイデアを持っておらず、後半には概念が豊かになったことで[[prompt-engineering|プロンプト作成]]は容易になったものの、制約遵守への期待が高まり、精度が重要になると学生はSketchUpとRevitに戻った。彼らは寸法精度の破綻——「3Dモデルで10 feetの壁を作るよう頼んだのに、10 feetではなかった」——、数秒から数分に及ぶアセット生成の遅延、そしてチームメンバーがモデルの異なる部分を見ているときに共有注意がずれていくことを報告した。全参加者にヘッドセットを配るだけでは、それ自体では[[collaborative-learning|調整された協働]]は生まれなかった。
 
-スタジオにおける説明責任は確かに変化した。設計スタジオにおける生成モデルの縦断的研究で、[[genai-architectural-design-studios|Gül et al. (2026)]]は、初期のアイデア出しでGenAIを視覚的刺激として使うことと、発展段階で解空間を広げる組み合わせ的な利用とを区別し、[[pedagogy|教育上の]]問題をアクセスではなく能力に位置づける。すなわち、モデルを見分け、意図的に使い分ける識別力がなければ、豊富な出力は[[design-thinking|設計固着]]と美的ロックインを生み出す。彼らの結論は、[[teacher-role|指導者の役割]]を技能の伝授から、創造的探索をいつ、どのように、なぜ委ねるかをコーチングすることへと移すものである。
+スタジオにおける説明責任は確かに変化した。設計スタジオにおける生成モデルの[[longitudinal-research|縦断的研究]]で、[[genai-architectural-design-studios|Gül et al. (2026)]]は、初期のアイデア出しでGenAIを視覚的刺激として使うことと、発展段階で解空間を広げる組み合わせ的な利用とを区別し、[[pedagogy|教育上の]]問題をアクセスではなく能力に位置づける。すなわち、モデルを見分け、意図的に使い分ける識別力がなければ、豊富な出力は[[design-thinking|設計固着]]と美的ロックインを生み出す。彼らの結論は、[[teacher-role|指導者の役割]]を技能の伝授から、創造的探索をいつ、どのように、なぜ委ねるかをコーチングすることへと移すものである。
 
 コンペティションはスタジオとは別の道具であり、その違いは何を証拠立てできるかにある。2025年1月、リバプール建築学校の20人の学生が、最初のプロンプトから順位づけられ展示される作品までを3日間で仕上げる45分、75分、90分の3つの課題に取り組んだ。著者らはその困難をモデルではなく時計と課題に帰している。賞、目新しいツール、濃密な3日間、自己選択されたコホートは、それぞれ単独で熱意を説明しうる。したがってこの形式は、教育上の問いであると同時に[[assessment-validity|評価の妥当性]]の問いを提起する。すなわち、制約下で作品を生み出すが、その制約が何かを教えたことは示さないのだ（[[medel-vera-generative-ai-architectural-pedagogy-competition-2026|Medel-Vera and Britton (2026)]]）。
 
 ## 専門的形成と規制
 
-ここでの評価問題は専門的な問題と切り離せません。[[ai-interior-design-malaysia-2026|Syed Abdul Rahman（2026）]]は、マレーシアのインテリアデザイナーが第一義的な形の生成者から、機械の出力の批判的な媒介者・編集者へと移行していると描写します。[[visualization|可視化（Visualization）]]プラットフォームが時間軸を圧縮する一方、生成された案にはいまだに文化的な具体性、気候への応答性、信頼できる施工可能性が欠けています。そのカリキュラム提言は置き換えではなく順序付けです——生成的な探求の前に CAD/BIM、建設の知識、人間工学を置き、[[critical-thinking|批判的思考]]と倫理的考察に報いる基準を設けます。専門的な側面は未解決です。インテリアデザインの規制は建築ほど形式化されておらず、開示、アルゴリズムの誤りに対する責任、初期の実務家におけるスキル喪失の問いが開かれています。この分析は文書ベースで単一の国に基づくものです。
+ここでの評価問題は専門的な問題と切り離せません。[[ai-interior-design-malaysia-2026|Syed Abdul Rahman（2026）]]は、マレーシアのインテリアデザイナーが第一義的な形の生成者から、機械の出力の批判的な媒介者・編集者へと移行していると描写します。[[visualization|可視化（Visualization）]]プラットフォームが時間軸を圧縮する一方、生成された案にはいまだに文化的な具体性、気候への応答性、信頼できる施工可能性が欠けています。そのカリキュラム提言は置き換えではなく順序付けです——生成的な探求の前に CAD/BIM、建設の知識、人間工学を置き、[[critical-thinking|批判的思考]]と倫理的考察に報いる基準を設けます。専門的な側面は未解決です。インテリアデザインの[[regulation|規制]]は建築ほど形式化されておらず、開示、アルゴリズムの誤りに対する責任、初期の実務家における[[deskilling|スキル喪失]]の問いが開かれています。この分析は文書ベースで単一の国に基づくものです。
+
+## 実践への含意
+
+- 教員は、スケッチ、中間モデル、修正の履歴といったプロセス証拠を評点の一部として求めることができます。そうすれば、磨かれた成果物が学習の代わりに立つことはできません。
+
+- 評価設計者は、最終的な対象物の光沢ではなく、文書化された検証プロセスを明示的な基準で採点できます。それにより、検証は評価される能力になります。
+
+- プログラム責任者は、建設の知識、人間工学、手仕事を生成的な探求の前に順序づけ、生成された案はスタジオのより後の段階に取っておけます。
+
+- 教員は、実際の公衆と接触する前に、暫定的な枠組みとしてシミュレートされたステークホルダーを配置できますが、説明責任の源は現実の関与のままに保ちます。
+
+- ファカルティ・デベロッパーは、スタジオの教師が敵対的な批評を注意深く使うよう訓練できます。支えのない初心者は一度も修正しないことがあり、一部の学生は押し返しを個人的な批判として経験するからです。
+
+- 研究者は、自信の測定を、学生の作品の盲検評定と組み合わせられます。ツールへの自信を高めるセッションが、判定されたパフォーマンスを自動的に改善するわけではないからです。
 
 ## よくある誤解
 

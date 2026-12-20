@@ -1,7 +1,7 @@
 ---
 title: 학습자
 created: "2026-09-18T03:20:00-04:00"
-updated: "2026-12-10T19:15:26-05:00"
+updated: "2026-12-20T03:18:51-05:00"
 type: concept
 foundations: [agency, learner-identity, ai-literacy]
 pedagogy: [self-regulated-learning, motivation, metacognition, student-engagement, help-seeking, prior-knowledge, desirable-difficulties]
@@ -12,7 +12,7 @@ audience: [learners, instructors, researchers]
 connected_faqs: [how-ai-impacts-students, does-ai-help-students-learn, reducing-over-reliance, study-with-ai]
 confidence: high
 translation_of: concepts/learners
-source_updated: "2026-12-04T10:35:49-05:00"
+source_updated: "2026-12-15T07:57:47-05:00"
 translation_note: "영어 페이지의 자동 번역이며, 아직 원어민의 검수를 받지 않았습니다."
 contributors: [editor]
 ai_assist:
@@ -29,6 +29,8 @@ connected_articles: [uneven-impact-generative-ai-student-learning-2026, student-
 ---
 
 *영어 페이지의 자동 번역이며, 아직 원어민의 검수를 받지 않았습니다.*
+
+> **학습자** — 학습, 연습, 또는 교육을 통해 지식, 기술, 이해가 바뀌는 사람들로, 정규 강좌, 직장, 자기 주도 학습, 일상적 환경 어디에서나 해당합니다.
 
 > **종합:** 학습자는 [[ai-education|교육에서의 인공지능]]의 주된 독자입니다 — [[k-12]], [[higher-ed|고등 교육]], [[adult-learning|성인 학습]]의 학생으로서, AI가 이제 그들의 작업, 이해, 자기 감각을 형성하는 사람들입니다. 이 페이지는 지식베이스의 학습자 측 커버리지를 아우르는 상위 개념입니다: 학습자가 무엇을 경험하는지([[student-experience|학생 경험]]), 그들이 누가 되어 가는지([[learner-identity|학습자 정체성]]), 그들이 여전히 무엇을 선택하는지([[agency|학습자 주체성]]), 그들이 도구와 실제로 어떻게 상호작용하는지([[student-ai-interaction|학생-AI 상호작용]]), 그들의 노력과 [[self-regulated-learning|자기조절]]이 그 아래에서 버티는지([[cognitive-offloading|인지 부하 외주화]]), 그리고 AI 시스템이 그들을 어떻게 모형화하는지([[student-modeling|학습자 모델링과 적응형 수업]])가 그것입니다. 그 연구 전반에 걸쳐 되풀이되는 발견은, 같은 도구가 서로 다른 학습자를 서로 다르게 돕기도 하고 해치기도 한다는 것입니다 — 이득은 [[prior-knowledge|선행 지식]], [[ai-literacy|AI 리터러시]], 검증 습관이 이미 있는 곳에 집중되고, 역전은 AI가 과제가 기르려던 사고를 대신하는 곳에 집중됩니다.
 
@@ -61,11 +63,11 @@ connected_articles: [uneven-impact-generative-ai-student-learning-2026, student-
 
 ## 정체성, 주체성, 저자십
 
-학습자 측 연구는 결과만에 관한 것이 아닙니다. [[learner-identity|학습자 정체성]]는 한 분야와 AI에 관계하여 학습자가 누구가 되어 가는지를 묻고, 증거는 양방향으로 달립니다: 잘 설계된 사용은 분야적 소속을 비계로 세울 수 있는 반면, 외주화는 작업이 자신의 것이라는 감각을 침식할 수 있습니다. [[agency|학습자 주체성]]는 학습자가 여전히 통제하는 것을 묻습니다. 이 분야는 둘 모두를 성취에 대한 부드러운 덧붙임이 아니라 진정으로 걸린 것으로 다룹니다: AI와 함께 옳은 산출물을 만들어 내면서 그 뒤의 추론을 더는 알아보지 못하는 학습자는 성적이 기록하지 않는 무언가를 잃은 것입니다. 저자십 질문은 학습자 자신이 가장 분투하는 곳입니다: [[mulisa-students-genai-integrity-perspectives-2026|GenAI와 정직성에 관해 인터뷰한 학생들]]은 다른 저자가 존재하지 않았기에 독창성을 주장했습니다 — "내 독창적인 아이디어가 아니라면, 그럼 누구의 것인가?" — 한편 다른 이들은 그 작업이 자신을 표상하지 않는다고 결론 내렸고, 한 명은 AI가 사람이 아니므로 될 수 없는 공동 저자로서 도구를 인식하는 쪽으로 추론했습니다.
+학습자 측 연구는 결과만에 관한 것이 아닙니다. [[learner-identity|학습자 정체성]]는 한 분야와 AI에 관계하여 학습자가 누구가 되어 가는지를 묻고, 증거는 양방향으로 달립니다: 잘 설계된 사용은 분야적 [[belonging|소속]]을 비계로 세울 수 있는 반면, 외주화는 작업이 자신의 것이라는 감각을 침식할 수 있습니다. [[agency|학습자 주체성]]는 학습자가 여전히 통제하는 것을 묻습니다. 이 분야는 둘 모두를 성취에 대한 부드러운 덧붙임이 아니라 진정으로 걸린 것으로 다룹니다: AI와 함께 옳은 산출물을 만들어 내면서 그 뒤의 추론을 더는 알아보지 못하는 학습자는 성적이 기록하지 않는 무언가를 잃은 것입니다. 저자십 질문은 학습자 자신이 가장 분투하는 곳입니다: [[mulisa-students-genai-integrity-perspectives-2026|GenAI와 정직성에 관해 인터뷰한 학생들]]은 다른 저자가 존재하지 않았기에 독창성을 주장했습니다 — "내 독창적인 아이디어가 아니라면, 그럼 누구의 것인가?" — 한편 다른 이들은 그 작업이 자신을 표상하지 않는다고 결론 내렸고, 한 명은 AI가 사람이 아니므로 될 수 없는 공동 저자로서 도구를 인식하는 쪽으로 추론했습니다.
 
 ## AI와 상호작용하기: 학습자가 실제로 하는 것
 
-[[student-ai-interaction|학생-AI 상호작용]] 페이지는 학습자가 AI에게 무엇을 요청하는지, 그들의 프롬프트와 대화가 어떻게 진화하는지, 그리고 상호작용의 질이 왜 접근보다 [[learning-gains|학습 결과]]를 더 잘 예측하는지를 모읍니다. [[student-llm-interaction-taxonomy-review-2026|33개 연구에서 끌어낸 46개 분류에 관한 신속한 범위 검토]]는 그 증거 기반이 개념적으로 파편화되어 있음을 발견합니다 — 연구들이 자료 원천, 범주 체계, 분석 단위에서 다르므로, "질 높은 상호작용"은 아직 그것들 사이에서 비교 가능한 구인이 아니며, 그 검토의 요구는 하나가 존재한다는 주장이 아니라 학습 지향적 [[llm|대규모 언어 모델]] 사용의 수렴하는 분류입니다. [[student-ai-conversations-cognitive-engagement-2026|대화 내용에 관한 연구]]는 학생들이 특징적인 방식으로 자신을 절제함을 발견하며, 참여는 주장을 탐색하고 시험하는 데서부터 처음 그럴듯한 답을 받아들이는 데까지 이릅니다. [[help-seeking|도움 요청]]은 더 오래된 틀을 제공합니다: 도움을 요청하는 것은 하나의 기술이며, AI가 제거하지 않는 알려진 실패 양상이 잘못된 조력자에게 잘못된 방식으로 요청하는 것입니다.
+[[student-ai-interaction|학생-AI 상호작용]] 페이지는 학습자가 AI에게 무엇을 요청하는지, 그들의 프롬프트와 대화가 어떻게 진화하는지, 그리고 상호작용의 질이 왜 접근보다 [[learning-gains|학습 결과]]를 더 잘 예측하는지를 모읍니다. [[student-llm-interaction-taxonomy-review-2026|33개 연구에서 끌어낸 46개 분류에 관한 신속한 범위 검토]]는 그 증거 기반이 개념적으로 파편화되어 있음을 발견합니다 — 연구들이 자료 원천, 범주 체계, 분석 단위에서 다르므로, "질 높은 상호작용"은 아직 그것들 사이에서 비교 가능한 구인이 아니며, 그 검토의 요구는 하나가 존재한다는 주장이 아니라 학습 지향적 [[llm|대규모 언어 모델]] 사용의 수렴하는 분류입니다. [[student-ai-conversations-cognitive-engagement-2026|대화 내용에 관한 연구]]는 학생들이 특징적인 방식으로 자신을 절제함을 발견하며, [[student-engagement|참여]]는 주장을 탐색하고 시험하는 데서부터 처음 그럴듯한 답을 받아들이는 데까지 이릅니다. [[help-seeking|도움 요청]]은 더 오래된 틀을 제공합니다: 도움을 요청하는 것은 하나의 기술이며, AI가 제거하지 않는 알려진 실패 양상이 잘못된 조력자에게 잘못된 방식으로 요청하는 것입니다.
 
 ## 노력, 자기조절, 그리고 수행–학습 격차
 
@@ -75,7 +77,7 @@ connected_articles: [uneven-impact-generative-ai-student-learning-2026, student-
 
 ## 모형으로서의 학습자
 
-가장 긴 기술적 계보를 지닌 학습자 측 개념들은 학습자를 시스템에 표상하는 것들입니다. [[student-modeling|학습자 모델링과 적응형 수업]]은 그 계열을 아우릅니다: [[knowledge-tracing|지식 추적]]은 시간에 걸친 기술 습득을 추정하고, [[cognitive-diagnosis|인지 진단]]는 구체적 오개념을 위치짓고, 그 추정치들을 소비하는 적응적·[[personalized-learning|개인화된]] 시스템들이 있습니다. [[simulating-students|학생 시뮬레이션]]와 [[simulating-students-llm-review-2026|그것의 검토]]는 [[simulation|모의]]을 실제 학습자를 쓸 수 없을 때 [[intelligent-tutoring|튜터]]를 시험하고 자료를 생성하는 한 방식으로 다루며 — 명시적으로 임시적인 대리물이며 대체물은 아닙니다. 두 가지 경계가 이 문헌을 관통합니다: 모형 추정치는 문항과 인터페이스가 어떻게 구축되는지에 민감한 행동으로부터의 추론이며, [[demographic-signals-llm-student-assessment-2026|인구통계학적 신호에 관한 연구]]는 평가 시스템이 구인의 일부이도록 의도된 적 없는 학습자 정체성의 대리 지표(언어, 배경)를 포착할 수 있음을 보여 줍니다. [[self-report-measures|자기보고식 측정]]는 연구 쪽의 거울상 문제를 다룹니다: 학습자가 자신의 학습에 관해 말하는 것은 그들이 할 수 있는 것과 종종 갈라집니다.
+가장 긴 기술적 계보를 지닌 학습자 측 개념들은 학습자를 시스템에 표상하는 것들입니다. [[student-modeling|학습자 모델링과 적응형 수업]]은 그 계열을 아우릅니다: [[knowledge-tracing|지식 추적]]은 시간에 걸친 기술 습득을 추정하고, [[cognitive-diagnosis|인지 진단]]는 구체적 오개념을 위치짓고, 그 추정치들을 소비하는 [[adaptive-learning|적응적]]·[[personalized-learning|개인화된]] 시스템들이 있습니다. [[simulating-students|학생 시뮬레이션]]와 [[simulating-students-llm-review-2026|그것의 검토]]는 [[simulation|모의]]을 실제 학습자를 쓸 수 없을 때 [[intelligent-tutoring|튜터]]를 시험하고 자료를 생성하는 한 방식으로 다루며 — 명시적으로 임시적인 대리물이며 대체물은 아닙니다. 두 가지 경계가 이 문헌을 관통합니다: 모형 추정치는 문항과 인터페이스가 어떻게 구축되는지에 민감한 행동으로부터의 추론이며, [[demographic-signals-llm-student-assessment-2026|인구통계학적 신호에 관한 연구]]는 평가 시스템이 구인의 일부이도록 의도된 적 없는 학습자 정체성의 대리 지표(언어, 배경)를 포착할 수 있음을 보여 줍니다. [[self-report-measures|자기보고식 측정]]는 연구 쪽의 거울상 문제를 다룹니다: 학습자가 자신의 학습에 관해 말하는 것은 그들이 할 수 있는 것과 종종 갈라집니다.
 
 ## 학습자 전반에 걸친 형평성
 

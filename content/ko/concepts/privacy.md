@@ -2,7 +2,7 @@
 connected_resources: [splatworks]
 title: 프라이버시
 created: "2026-08-09T07:47:05-04:00"
-updated: "2026-12-13T23:20:00-05:00"
+updated: "2026-12-20T03:18:51-05:00"
 connected_faqs: [equity-ethics-pedagogical-safety-research, ai-guidance-children-under-13, institutional-ai-policy, ai-monitoring-student-data, ai-tutor-memory]
 type: concept
 technology: [learning-analytics, personalized-learning]
@@ -11,7 +11,7 @@ level: [k 12]
 confidence: high
 institutions: [educational-policy-ai, governance, regulation]
 translation_of: concepts/privacy
-source_updated: "2026-12-13T08:12:00-05:00"
+source_updated: "2026-12-18T11:04:00-05:00"
 translation_note: "영어 페이지의 자동 번역이며, 아직 원어민의 검수를 받지 않았습니다."
 contributors: [editor]
 ai_assist:
@@ -27,7 +27,7 @@ ai_assist:
     role: translation
     date: "2026-10-11"
     agent: hermes-agent
-connected_concepts: [remote-proctoring, learning-analytics, personalized-learning, k-12, ethics, regulation, equity-in-ai-education, governance, educational-policy-ai, pedagogical-safety, legal-issues-and-risks, student-experience, student-support-and-success]
+connected_concepts: [remote-proctoring, learning-analytics, personalized-learning, k-12, ethics, regulation, equity-in-ai-education, governance, educational-policy-ai, pedagogical-safety, legal-issues-and-risks, student-experience, student-support-and-success, ocr-handwriting-recognition]
 connected_articles: [stefanile-middle-secondary-ai-guidance-2026, bekos-contextual-leakage-ai-chat-platforms-2026, villegas-ch-federated-explainable-learning-analytics-2026, learning-analytics-to-educational-interventions-2026, automated-online-exam-proctoring-decade-review-2026, agentic-literacy-debt, ai-fatigue-academic-contexts, ai-lms-middle-school-longitudinal, child-safety-genai, eduzone-llm-safety-k12, spritz-ai-disciplinary-mediation-student-teams-2026, teachlm-post-training-llms-education, bassett-ai-detectors-education-2026, privacy-preserving-multi-llm-federated-cognitive-diagnosis-2026, agarwal-ethical-values-norms-aied-2026, harerimana-remote-proctoring-nursing-scoping-2026, edtech-privacy-deferral-2026, kaziya-learner-data-privacy-governance-2026, wells-genai-research-assistant-sociology-2026, li-authorship-attribution-risk-student-texts-2026, eze-anderson-worsley-cartoonification-visual-privacy-2026, zhang-disclosures-add-up-privacy-llm-2026, ironsi-emotional-data-privacy-ai-elt-2026, karran-multi-stakeholder-responsible-ai-2025]
 ---
 
@@ -54,6 +54,8 @@ connected_articles: [stefanile-middle-secondary-ai-guidance-2026, bekos-contextu
 
 - **동의와 투명성.** 학생과 [[parents-and-families|학부모]]는 AI 도구가 어떤 데이터를 수집하고, 어떻게 사용하며, 어디에 저장하는지 거의 이해하지 못합니다. 기관과 [[learners|학습자]] 사이의 이 권력 불균형은 반복되는 주제입니다. 학생은 의무화된 플랫폼을 쓰는 것 외에 의미 있는 선택이 없어 "동의"가 정보에 근거한 것이 아니라 형식적인 것이 될 수 있습니다. 지식베이스는 이를 [[trust-calibration|신뢰 보정]]과 [[ai-use-disclosure|AI 사용 공개]]에 연결합니다. 학습자의 AI 사용과 기관의 학습자 데이터 사용 모두 무엇이 왜 수집되는지에 관한 투명성에 달려 있기 때문입니다.
 
+- **정서 데이터는 공개가 아니라 추론됩니다.** Ironsi(2026)는 정동이 얼굴, 목소리, 상호작용 패턴에서 추론되어 스스로 제출한 것이 아니기 때문에 정서 데이터 프라이버시를 일반 데이터 프라이버시와 구별합니다([[ironsi-emotional-data-privacy-ai-elt-2026|Ironsi, 2026]]). 이 구인은 모니터링에 대한 인식, 지각된 통제, 경계 보호를 결합하며 심리적 안전과 같지 않고, 수집된 데이터에 대한 고지와 동의는 시스템이 추론하는 바를 규율하지 못합니다.
+- **프라이버시는 정서 지원 도구가 필요한 신호를 감출 수 있습니다.** 네 시나리오의 삽화 설문에서 Karran et al.(2025)은 Emotion-AI 시나리오에서 교사들이 프라이버시가 높을수록 투명성이 줄어들어 신뢰가 낮아진다고 평정했고, 낮아진 신뢰는 사용 의향을 줄였다고 발견했습니다([[karran-multi-stakeholder-responsible-ai-2025|Karran et al., 2025]]). 따라서 정서 시스템에서 프라이버시와 설명 가능성은 둘 다 단순히 신뢰를 높이는 것이 아니라 서로 맞바꿉니다.
 - **위임은 단순한 공개가 아니라 프라이버시 메커니즘입니다.** [[agentic-literacy-debt|Nama (2026)]]는 [[agentic-ai|자율 에이전트]]가 세션을 넘어 권한을 물려받고 좀처럼 이를 철회하지 않으므로, 불투명한 위임이 거듭될수록 사용자가 면밀히 살피지 않고 접근 권한을 부여하는 데 익숙해진다고 주장합니다. 따라서 *사람이 아니라 에이전트가 행동하는 때*에 관한 정보에 근거한 동의가 프라이버시 설계의 일부가 됩니다.
 
 - **자율성은 데이터 노출면을 넓힙니다.** 에이전트형 양식 작성 시스템은 기관 서비스 전반에 걸쳐 [[multimodal|멀티모달]] 개인 지식베이스를 유지하며, 44개 기업의 채용 사이트에서 가져온 1,301개의 고유 필드로 평가되었습니다. 저자들은 프라이버시를 보존하는 지식 관리, 접근 통제, 인간의 확인을 미해결 배포 요건으로 지목합니다([[large-language-models-teaching-learning-higher-ed|Li 외(2026)]]).
@@ -78,9 +80,9 @@ connected_articles: [stefanile-middle-secondary-ai-guidance-2026, bekos-contextu
 - **채팅 인터페이스는 대화 자체를 흘립니다.** 42개 AI 채팅 플랫폼을 감사한 [[bekos-contextual-leakage-ai-chat-platforms-2026|Bekos 외(2026)]]는 21개가 대화 제목을 제3자 추적기로 보내고 있음을 발견했고, 일곱 개 교육 플랫폼은 각각 평균 약 367건의 추적기 요청을 보냈으며 다섯 개는 맥락을 흘렸습니다.
 
 - **공개는 차례를 거치며 누적됩니다.** 6차례 상담 대화의 합성 벤치마크에서, 앞선 차례가 드러낸 것을 보존한 국소 안전장치는 준식별자와 제3자 신원의 정확한 재구성을 0.835에서 0.390으로 낮추면서도 교육 기록의 의미는 0.939로 복구 가능하게 유지했습니다([[zhang-disclosures-add-up-privacy-llm-2026|Zhang et al., 2026]]).
-- **역량과 권한은 따로 실패합니다.** 학습자 데이터 보호를 위한 가설-이론 틀은 두 가지 대조적인 실패를 지명합니다. 프라이버시 문제를 알아보지만 그에 대해 행동할 권한이나 승인된 대안이 없는 교사, 그리고 보호된 서비스를 제공하면서도 교사가 불필요한 정보를 공개하거나 근거 없는 추론을 받아들이는 기관입니다([[kaziya-learner-data-privacy-governance-2026|Kaziya & Lungu (2026)]]). 이 틀은 학습자 데이터를 수집, 전송, 추론, 공개하는 각 결정을 분석 단위로 다루며, 입증된 역량과 기관적 가능화를 따로 측정합니다.
+- **역량과 권한은 따로 실패합니다.** 학습자 데이터 보호를 위한 가설-이론 틀은 두 가지 대조적인 실패를 지명합니다. 프라이버시 문제를 알아보지만 그에 대해 행동할 권한이나 승인된 대안이 없는 [[teacher-role|교사]], 그리고 보호된 서비스를 제공하면서도 교사가 불필요한 정보를 공개하거나 근거 없는 추론을 받아들이는 기관입니다([[kaziya-learner-data-privacy-governance-2026|Kaziya & Lungu (2026)]]). 이 틀은 학습자 데이터를 수집, 전송, 추론, 공개하는 각 결정을 분석 단위로 다루며, 입증된 역량과 기관적 가능화를 따로 측정합니다.
 
-**교수진은 학생을 지켜보는 바로 그 시스템으로 감시받습니다.** 2026년 AAUP 설문은 AI가 DEI나 젠더 같은 용어를 찾아 강의계획서를 스캔한 사례, 외부 업체가 사용하는 대학 이메일 계정, 필수 플랫폼 안에 끌 수 있는 스위치 없이 들어간 챗봇 기능에 관한 진술을 수집했습니다([[aaup-state-of-ai-in-higher-education-2026|AAUP, 2026]]). 이 가운데 동의를 받았다고 서술된 것은 없었고, 응답자들은 어떤 보호 장치가 적용되는지 알 수 없다고 말했습니다. 이것은 원격 감독과 구분할 가치가 있습니다. 시스템이 시험을 치르는 학생을 지켜보는 것이 아니라, 기관이 통제하고 공급업체가 읽을 수 있는 인프라를 통해 가르치도록 고용된 사람을 지켜보고 있습니다.
+**교수진은 학생을 지켜보는 바로 그 시스템으로 감시받습니다.** 2026년 AAUP 설문은 AI가 DEI나 젠더 같은 용어를 찾아 강의계획서를 스캔한 사례, 외부 업체가 사용하는 [[higher-ed|대학]] 이메일 계정, 필수 플랫폼 안에 끌 수 있는 스위치 없이 들어간 챗봇 기능에 관한 진술을 수집했습니다([[aaup-state-of-ai-in-higher-education-2026|AAUP, 2026]]). 이 가운데 동의를 받았다고 서술된 것은 없었고, 응답자들은 어떤 보호 장치가 적용되는지 알 수 없다고 말했습니다. 이것은 원격 감독과 구분할 가치가 있습니다. 시스템이 시험을 치르는 학생을 지켜보는 것이 아니라, 기관이 통제하고 공급업체가 읽을 수 있는 인프라를 통해 가르치도록 고용된 사람을 지켜보고 있습니다.
 
 ## 아동 안전과 K-12 보호
 
@@ -88,10 +90,11 @@ connected_articles: [stefanile-middle-secondary-ai-guidance-2026, bekos-contextu
 
 - **연령 문턱은 계약이 아니라 법령에 정해져 있습니다.** 약관에 "13세 이상"이라고 적은 제품이 그것만으로 COPPA를 벗어나지는 않습니다. 이 규칙은 서비스가 아동을 대상으로 하거나 제공자가 사용자가 13세 미만임을 실제로 알고 있을 때 적용되므로, 연령 선별과 데이터 최소화는 판매업체의 문구가 아니라 배포 조건에 속합니다. GDPR 제8조와 제12조에서 이에 상응하는 하한은 검증 가능한 부모 동의에 대해 일반적으로 16세이며, 연령에 적합한 고지가 함께 요구됩니다([[stefanile-middle-secondary-ai-guidance-2026|Stefanile, 2026]]).
 
-## 실천에서의 프라이버시
+## 실천을 위한 함의
 
 - **프라이버시를 정책의 사후 대책이 아니라 설계 요건으로 다루십시오.** [[teachlm-post-training-llms-education|TeachLM]] 사례는 동의, 익명화, 안전한 데이터 취급이 데이터 파이프라인 자체에 내장될 수 있음을 보여 줍니다 — [[intelligent-tutoring|AI 튜터]]를 효과적으로 만드는 실제 데이터를 윤리적으로 확보하는 모형입니다.
 - **데이터 최소화를 위해 설계하십시오.** 상호작용 데이터를 기본으로 쌓아 두는 대신 적응이 요구하는 것만 수집하는 접근(엣지·연합 AI, 기기 내 처리)을 택하십시오. [[privacy-preserving-multi-llm-federated-cognitive-diagnosis-2026|Boyapati 외(2026)]]는 이것을 [[cognitive-diagnosis|인지 진단]]에 대해 구체적인 연합 형태로 보여 줍니다. 여러 상업용 [[llm|대규모 언어 모델]] API가 집계 전에 각 모형의 예측에 국소적으로 ε-국소 차등 프라이버시 노이즈를 더해 진단에 협력하므로, 어떤 제공업체도 원시 학생 데이터를 보지 못합니다 — 민감한 학습자 궤적을 중앙 집중화하지 않으면서 [[intelligent-tutoring|AI 튜터링]]을 작동 상태로 유지하는 프라이버시 보존 구조입니다. 연합 학습은 또한 **데이터 공유 없는 기관 간 분석**을 가능하게 합니다. [[villegas-ch-federated-explainable-learning-analytics-2026|Villegas-Ch 외(2026)]]는 연합 집계를 통해 기관들에 걸쳐 다중과업 학업 위험 모형을 훈련하여 원시 학습자 데이터는 로컬에 남고 모형 매개변수만 공유되게 합니다 — 중앙 집중식 [[learning-analytics|학습 분석]]에 대한 협력적이고 프라이버시를 보존하는 대안으로, 기관 간 패턴을 포착하면서 데이터 주권을 유지합니다.
+- **튜터가 볼 수 있는 것을 제한하십시오.** [[ocr-handwriting-recognition|필기 인식]]에서는 학생이 도움받고 싶은 문제 부분만 잘라 사진을 내도록 하십시오. 전체 카메라 화면에는 이름, 다른 학생의 시험지, 사적인 메모가 들어갈 수 있습니다. 사진, 추출된 텍스트, 펜 획 녹화가 어떻게 처리되는지도 따로 확인하십시오.
 - **정체성을 관리하기보다 제거하십시오.** [[intelligent-tutoring|AI Tutor Pro]]는 학생에게 계정이 필요 없고 프로필을 남기지 않도록 구축되었습니다. 이 프라이버시 모형은 정체성 위험을 사후에 통치하는 대신 제거하는 설계 선택입니다([[owston-ai-tutor-pro-pedagogy-privacy-trust-2026|Owston, 2026]]). 대부분의 프라이버시 조언은 기관에게 감사하고 최소화하고 동의하라고 요구합니다. 이것은 더 저렴한 구조적 대안이며, 도구가 학습자가 누구인지 알 필요가 없는 곳이라면 어디에나 적용됩니다.
 - **기록이 아니라 영상을 비식별화하십시오.** 민감한 주제를 다루는 토론 중 각 학생의 피드를 실시간으로 만화화하는 것은 식별 가능한 얼굴을 제거하면서 표현된 정서적 어조를 높였습니다. 이는 동의서가 제공하지 못하는 [[learning-analytics|학습 분석]] 신호를 지키는 수집 측면의 설계입니다([[eze-anderson-worsley-cartoonification-visual-privacy-2026|Eze, Anderson and Worsley, 2026]]).
 - **교수법보다 먼저 테넌시를 선택하십시오.** Wells(2026)는 공공 챗봇이 아니라 대학이 라이선스를 보유한 Copilot에서 사회학 연구 보조 파일럿을 운영하여 학생의 작업이 기관의 Microsoft 365 환경 안에 머물게 했고, 접근을 다섯 개 단위의 훈련 모듈과 80%를 통과 기준으로 하는 다섯 문항 퀴즈 뒤에 두었습니다([[wells-genai-research-assistant-sociology-2026|Wells (2026)]]). 프라이버시 통제와 역량 관문이 하나의 배포 결정으로 함께 출시되었습니다.

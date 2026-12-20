@@ -1,16 +1,16 @@
 ---
 title: "成績が、学生の知識や遂行能力について私が擁護できることをまだ教えてくれるように、評価を再設計するにはどうすればよいですか？"
 created: "2026-08-25T09:20:00-04:00"
-updated: "2026-12-16T21:11:41-05:00"
+updated: "2026-12-20T03:18:51-05:00"
 type: faq
 connected_faqs: [should-we-use-ai-detectors, reduce-ai-cheating, writing-instruction-ai-best-practices, course-ai-policy]
 connected_resources: [georgia-tech-academic-ai-playbook]
 audience: [instructors, assessment designers]
 connected_videos: [authentic-assessment-ai]
-connected_podcasts: [photo-at-the-finish-line]
+connected_podcasts: [photo-at-the-finish-line, the-async-vacuum]
 weight: 84
 assessment: [assessment, assessment-validity, authentic-assessment, academic-integrity]
-source_updated: "2026-12-16T11:29:00-05:00"
+source_updated: "2026-12-19T10:51:21-05:00"
 translation_of: faqs/redesign-assessment-ai-era
 translation_note: "英語ページの自動翻訳です。母語話者による確認はまだ行われていません。"
 contributors: [editor]

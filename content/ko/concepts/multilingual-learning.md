@@ -2,14 +2,14 @@
 title: 다중언어 학습
 connected_resources: [mglearn]
 created: "2026-08-19T09:55:00-04:00"
-updated: "2026-12-13T23:20:00-05:00"
+updated: "2026-12-20T03:18:51-05:00"
 type: concept
 technology: [llm]
 ethics: [culturally-relevant-pedagogy, digital-divide, equity-in-ai-education, global-south, inclusive-learning, multilingual-learning]
 discipline: [language learning]
 confidence: medium
 translation_of: concepts/multilingual-learning
-source_updated: "2026-12-13T10:20:00-05:00"
+source_updated: "2026-12-15T07:57:47-05:00"
 translation_note: "영어 페이지의 자동 번역이며, 아직 원어민의 검수를 받지 않았습니다."
 contributors: [editor]
 ai_assist:
@@ -59,23 +59,23 @@ connected_articles: [ai-scoring-language-bias-physics, bilingual-llm-lecture-com
 
 다중언어 AI는 번역을 넘어 [[culturally-relevant-pedagogy|문화적으로 관련된 교수법]] — 언어적으로 그리고 맥락적으로 적절한 콘텐츠를 생성하는 것 — 을 반영해야 합니다. [[llm-cultural-relevance-k12|K-12에서의 LLM 문화적 관련성]]과 [[scaffolding-critical-engagement-genai-minority-students|소수 학생들의 생성형 AI에 대한 비판적 참여]]에 대한 연구는 언어적, 문화적 정렬이 학생들이 실제로 혜택을 받는지를 규제한다는 것을 보여줍니다. 미해결된 채로 두면, AI의 단일언어 편향은 [[digital-divide|디지털 격차]]를 심화하고 [[global-south|남반구]] 전반에 걸쳐 [[equity-in-ai-education|형평성]]을 훼손합니다.
 
-호주 대학 28곳의 교육 관련 AI 원칙을 감사한 결과, 28곳 가운데 어디도 비영어권 배경 학생을 다루지 않았습니다. 언어가 언급된 곳은 Edith Cowan의 허용된 사용과 Bond의 AI 번역 금지뿐이어서, 이 문제는 기관의 원칙이 아니라 개별 강좌에 맡겨져 있습니다([[gu-cultural-sensitivity-ai-principles-2026|Gu(2026)]]).
+호주 [[higher-ed|대학]] 28곳의 교육 관련 AI 원칙을 감사한 결과, 28곳 가운데 어디도 비영어권 배경 학생을 다루지 않았습니다. 언어가 언급된 곳은 Edith Cowan의 허용된 사용과 Bond의 AI 번역 금지뿐이어서, 이 문제는 기관의 원칙이 아니라 개별 강좌에 맡겨져 있습니다([[gu-cultural-sensitivity-ai-principles-2026|Gu(2026)]]).
 
-언어 간 넘나듦(translanguaging)은 생성형 [[conversational-ai|챗봇]]이 더한 편의성으로, 이전의 언어 도구에는 없던 것입니다. 24편 연구의 [[meta-analysis-systematic-review|체계적 검토]]에서 학습자들은 목표 언어로 건너가기 위한 다리로서 자기 언어로 맥락화된 표현과 설명을 요청했고, 검토자들은 이 사용을 재포장된 것이 아니라 새로운 하위 편의성으로 분류합니다([[genai-chatbots-language-learning-affordances-review-2026|Lopez와 Arabadzhy(2026)]]).
+언어 간 넘나듦(translanguaging)은 생성형 [[conversational-ai|챗봇]]이 더한 편의성으로, 이전의 언어 도구에는 없던 것입니다. 24편 연구의 [[meta-analysis-systematic-review|체계적 검토]]에서 학습자들은 [[language-learning|목표 언어]]로 건너가기 위한 다리로서 자기 언어로 맥락화된 표현과 설명을 요청했고, 검토자들은 이 사용을 재포장된 것이 아니라 새로운 하위 편의성으로 분류합니다([[genai-chatbots-language-learning-affordances-review-2026|Lopez와 Arabadzhy(2026)]]).
 
-도구 온보딩의 언어 비용은 측정 가능합니다: [[zangari-student-created-ai-agents-codesigned-instruction-2026|Zangari 등(2026)]]은 영어 학습자들이 비계가 제공된 에이전트 제작 튜토리얼에서 원어민 화자보다 유의미하게 더 오랜 시간을 들인 반면, 개방형 설계 과제에서는 차이가 없음을 발견했습니다.
+도구 온보딩의 언어 비용은 측정 가능합니다: [[zangari-student-created-ai-agents-codesigned-instruction-2026|Zangari 등(2026)]]은 영어 학습자들이 비계가 제공된 [[agentic-ai|에이전트]] 제작 튜토리얼에서 원어민 화자보다 유의미하게 더 오랜 시간을 들인 반면, 개방형 설계 과제에서는 차이가 없음을 발견했습니다.
 
 네 개 언어가 일상적으로 사용되는 곳에서도 영어가 지배적입니다. 퀴라소와 아루바의 학생 42명 중 3분의 2가 AI에 사용할 선호 언어로 영어를 꼽았고, 대화가 지역 주제로 옮겨갈 때 파피아멘투어 쪽으로 이동한 것은 GPT 세션뿐이었습니다([[bush-quadrilingual-code-switching-conversational-ai-2026|Bush 등(2026)]]).
 
-**지원되지 않는 언어는 프롬프트 문제가 아니라 구조적 벽입니다.** 남아프리카, 대만, 미국에 걸친 K-12 교사 30명과의 면담에서, 여덟 명은 쓸 만한 세페디, 세소토, 아프리칸스어 산출물을 얻지 못했고, 대만의 한 교사는 두 지역 언어 중 어느 것도 전혀 얻지 못했습니다([[xiao-k12-teachers-genai-cultural-distance-2026|Xiao 등 (2026)]]). 저자들은 모형의 기본 문화적 레퍼토리와 교실의 요구 사이의 격차를 **문화적 거리**라고 부르고, 교사가 들이는 노력과 그 노력이 쓸 만한 산출물을 낳는지로 등급을 매깁니다. 작은 수정은 낮은 거리를, 지속적인 재프롬프트는 중간 거리를, 그리고 결여된 언어, 디지털화되지 않은 지식, 콘텐츠 필터는 어떤 교사의 노력으로도 닫히지 않는 높은 거리를 표시합니다. 거리는 도구나 문화가 아니라 과제에 붙으므로, 같은 교사가 여러 수준에 놓였습니다.
+**지원되지 않는 언어는 프롬프트 문제가 아니라 구조적 벽입니다.** 남아프리카, 대만, 미국에 걸친 [[k-12|K-12]] [[teacher-role|교사]] 30명과의 면담에서, 여덟 명은 쓸 만한 세페디, 세소토, 아프리칸스어 산출물을 얻지 못했고, 대만의 한 교사는 두 지역 언어 중 어느 것도 전혀 얻지 못했습니다([[xiao-k12-teachers-genai-cultural-distance-2026|Xiao 등 (2026)]]). 저자들은 모형의 기본 문화적 레퍼토리와 교실의 요구 사이의 격차를 **문화적 거리**라고 부르고, 교사가 들이는 노력과 그 노력이 쓸 만한 산출물을 낳는지로 등급을 매깁니다. 작은 수정은 낮은 거리를, 지속적인 재프롬프트는 중간 거리를, 그리고 결여된 언어, 디지털화되지 않은 지식, 콘텐츠 필터는 어떤 교사의 노력으로도 닫히지 않는 높은 거리를 표시합니다. 거리는 도구나 문화가 아니라 과제에 붙으므로, 같은 교사가 여러 수준에 놓였습니다.
 
 ## 평가 편향
 
 다중언어 문제는 [[automated-assessment|자동화된 평가]]에도 영향을 미칩니다: [[ai-scoring-language-bias-physics|AI 채점은 언어 편향]]을 보일 수 있어(예: [[physics-education|물리]]에서), 비원어민 화자에게 불리하게 작용합니다. 평가 도구가 여러 언어에 걸쳐 공정한지를 보장하는 것은 [[assessment-validity|평가 타당도]]의 일부입니다.
 
-LLM 기반 비교 판단은 편향이 모델이 아니라 인간 기준선을 따랐던 사례입니다: 3~6학년 정보성 글쓰기 점수는 연구자 [[rubrics|루브릭]]과 수렴했고(r = .59~.73), 인간 채점과 유사한 다중언어 학습자에 대한 예측 편향 패턴을 보였으며, 더 큰 모델 역량이나 비용이 타당성을 개선했다는 증거는 없었습니다 ([[llm-comparative-judgment-writing-screening-2026|Mercer & Reed (2026)]]).
+LLM 기반 비교 판단은 편향이 모델이 아니라 인간 기준선을 따랐던 사례입니다: 3~6학년 정보성 [[writing-education|글쓰기]] 점수는 연구자 [[rubrics|루브릭]]과 수렴했고(r = .59~.73), 인간 채점과 유사한 다중언어 학습자에 대한 예측 편향 패턴을 보였으며, 더 큰 모델 역량이나 비용이 타당성을 개선했다는 증거는 없었습니다 ([[llm-comparative-judgment-writing-screening-2026|Mercer & Reed (2026)]]).
 
-## 다중언어 맥락의 교수자를 위한 함의
+## 실천을 위한 함의
 
 - **영어뿐 아니라 학습자 자신의 언어로 AI를 확장하십시오.** 영어 전용 도구를 강요하기보다 저자원 및 비지배 언어에 모델을 파인튜닝하거나 구성하십시오([[multilingual-adaptive-learning-nigeria-2026|나이지리아 피진 플랫폼]]); 가능하면 AI를 [[rag|RAG]]와 지역 코퍼스와 결합하십시오.
 - **평가를 언어 편향으로부터 보호하십시오.** [[ai-scoring-language-bias-physics|AI 채점]]은 비원어민 화자에게 불리하게 작용할 수 있습니다 — [[assessment-validity|평가 타당도]]와 [[equity-in-ai-education|공정성]]을 보호하기 위해 언어를 인식하거나 인간이 중재하는 평가를 사용하십시오.

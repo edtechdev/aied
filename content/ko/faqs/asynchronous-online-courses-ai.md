@@ -1,8 +1,9 @@
 ---
 title: "AI가 작업을 대신할 수 있는 세상에서 비동기 온라인 강좌를 어떻게 설계하고 진행해야 합니까?"
 created: "2026-09-17T03:40:00-04:00"
-updated: "2026-11-07T23:52:37-05:00"
+updated: "2026-12-20T03:18:51-05:00"
 connected_faqs: [reducing-over-reliance, course-ai-policy, verify-ai-output, group-work-ai]
+connected_podcasts: [the-async-vacuum]
 weight: 68
 type: faq
 foundations: [cognitive-offloading, learning-design]
@@ -14,7 +15,7 @@ ethics: [guardrails]
 audience: [instructors, instructional designers]
 level: [higher ed, adult learning]
 translation_of: faqs/asynchronous-online-courses-ai
-source_updated: "2026-12-15T17:05:00-05:00"
+source_updated: "2026-12-19T10:51:21-05:00"
 translation_note: "영어 페이지의 자동 번역이며, 아직 원어민의 검수를 받지 않았습니다."
 contributors: [editor]
 ai_assist:

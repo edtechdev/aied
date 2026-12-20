@@ -9,9 +9,9 @@ confidence: high
 connected_concepts: [technology-acceptance-model, motivation, academic-integrity, ai-misuse-learning-harm, self-efficacy, social-norms-ai-use, trust, student-ai-interaction, psychology-education, anxiety-and-stress]
 connected_articles: [gomargana-tpb-ethical-genai-use-indonesia-2026, zhang-ai-learning-tools-tpb-high-school-2026, liu-genai-truthful-declaration-tpb-deterrence-2026, genai-learning-procrastination-planned-behavior-2026, gonsalves-student-non-compliance-ai-declarations-2025, intentions-academic-misconduct-gait-2026, genai-chatgpt-adoption-ethics-students-2026, sheridan-teaching-academics-genai-plans-2026, xiong-teachers-ai-attitudes-chinese-higher-ed-2026, capability-decision-model-teacher-readiness-2026, feng-ai-literacy-psychological-dimensions-2026]
 created: "2026-11-28T18:50:00-05:00"
-updated: "2026-11-28T18:50:00-05:00"
+updated: "2026-12-20T03:18:51-05:00"
 translation_of: concepts/theory-of-planned-behavior
-source_updated: "2026-11-28T16:10:00-05:00"
+source_updated: "2026-12-15T07:57:47-05:00"
 translation_note: "英語ページの自動翻訳です。母語話者による確認はまだ行われていません。"
 contributors: [editor]
 ai_assist:
@@ -43,11 +43,11 @@ ai_assist:
 
 **態度**はその人自身の評価であり、この文献では通常最も強い予測子である。[[liu-genai-truthful-declaration-tpb-deterrence-2026|Liuら（2026）]]は、AI利用の正直な申告を良いことと見なす学生がそれを最も意図しやすく、社会的圧力や感じられた制御より先行することを見出した。実践的な読みは華やかでない。開示規則が罠として経験されるなら、どれだけの執行機構も学生をそれに従いたい気にさせない。
 
-**主観的規範**はその人が他者が何を期待していると信じるかであり、学齢の学生では最も遠くまで届く期待はしばしば大人のものである。[[zhang-ai-learning-tools-tpb-high-school-2026|Zhang（2026）の高校生調査]]では、教師、[[parents-and-families|保護者]]、仲間が期待するものが、自分の技能への自信よりも強く意図を予測した。したがってAIについて沈黙する職員室や、それをカンニングと扱う保護者は、学校に方針があろうとなかろうと規範的な仕事をしている。
+**主観的規範**はその人が他者が何を期待していると信じるかであり、学齢の学生では最も遠くまで届く期待はしばしば大人のものである。[[zhang-ai-learning-tools-tpb-high-school-2026|Zhang（2026）の高校生調査]]では、教師、[[parents-and-families|保護者]]、仲間が期待するものが、自分の技能への自信よりも強く意図を予測した。したがってAIについて沈黙する職員室や、それを[[academic-integrity|カンニング]]と扱う保護者は、学校に方針があろうとなかろうと規範的な仕事をしている。
 
 **知覚された行動制御**は、その行動を遂行できたという信念である。技能そのものではなく、技能を持ち、それを使う余地があるという感覚である。[[gonsalves-student-non-compliance-ai-declarations-2025|Gonsalvesら（2025）]]は申告しないことを、無知というより大半が意図的であり、結果への恐れと、申告が公正に扱われるという疑いによって駆動されると記述する。安全に開示できないと信じる学生は、抽象的に正直さをどう考えようと開示しない。
 
-順序は固定されていない。すでに[[generative-ai|生成AI]]を使っていた560人のインドネシアの大学生の調査を[[gomargana-tpb-ethical-genai-use-indonesia-2026|Gomarganaら（2026）]]が行い、知覚された行動制御を態度より前に置き、主観的規範は両方がモデルに入ると有意な独自の関連を失い、倫理的懸念は意図をわずかに削るだけであることを見出した。学生がツールを持ち、それに有能だと感じるところでは、能力がモデルを担う。大人がアクセスと許可を制御する学校の場では、規範的な経路が広がる。だから教師が動かせるてこは、しばしば誰が行為を許されるかを決めるものになる。
+順序は固定されていない。すでに[[generative-ai|生成AI]]を使っていた560人のインドネシアの[[higher-ed|大学]]生の調査を[[gomargana-tpb-ethical-genai-use-indonesia-2026|Gomarganaら（2026）]]が行い、知覚された行動制御を態度より前に置き、主観的規範は両方がモデルに入ると有意な独自の関連を失い、[[ethics|倫理的]]懸念は意図をわずかに削るだけであることを見出した。学生がツールを持ち、それに有能だと感じるところでは、能力がモデルを担う。大人がアクセスと許可を制御する学校の場では、規範的な経路が広がる。だから教師が動かせるてこは、しばしば誰が行為を許されるかを決めるものになる。
 
 ## 意図と行動が分かれるとき
 
@@ -69,10 +69,10 @@ ai_assist:
 
 二つの限界がその使用を縛る。大半の検証は横断的で[[self-report-measures|自己報告]]なので、因果ではなく関連を確立し、態度が行動を生んだのかその逆かを示せない。そして意図は、実践者が最も気にするまさにその場所で、行動の貧弱な代理である。不安の高い学生、制裁を受けた学生、判断を恐れる学生は皆、自分の行動が一致しない意図を報告する。
 
-## 実践的な指針
+## 実践への含意
 
 - **告知する前に診断する。** 方針が無視されているなら、学生がその行為を無意味と判断しているのか、仲間や職員がそれを軽視すると予想しているのか、罰則なく従えると疑っているのかを尋ねてください。それぞれ異なる応答を要します。
-- **規範を見えるように、大人のものにする。** 高校のデータで大人の期待が自己評価された技能を上回ったので、職員は学生が互いから推測するのに任せず、クラスで自分の立場を述べるべきです。
+- **規範を見えるように、大人のものにする。** [[secondary-education|高校]]のデータで大人の期待が自己評価された技能を上回ったので、職員は学生が互いから推測するのに任せず、クラスで自分の立場を述べるべきです。
 - **開示を告白ではないように設計する。** 公正な扱いについての信念が罰則の大きさより重く、より重い罰則はより悪い態度と一致していた。
 - **意図ではなく利用を追跡する。** 意欲で止まる調査は、課題で実際に起きることを過大に述べる。とりわけ不安の高い学生について。
 

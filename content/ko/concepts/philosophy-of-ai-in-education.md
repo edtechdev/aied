@@ -1,14 +1,14 @@
 ---
 title: 교육에서의 AI의 철학
 created: "2026-08-16T09:22:41-04:00"
-updated: "2026-12-10T21:07:01-05:00"
+updated: "2026-12-20T03:18:51-05:00"
 type: concept
 foundations: [agency, ai-education, human-ai-collaboration, philosophy-of-ai-in-education]
 pedagogy: [learning-theories]
 ethics: [ethics]
 confidence: high
 translation_of: concepts/philosophy-of-ai-in-education
-source_updated: "2026-12-02T10:20:00-05:00"
+source_updated: "2026-12-16T03:20:22-05:00"
 translation_note: "영어 페이지의 자동 번역이며, 아직 원어민의 검수를 받지 않았습니다."
 contributors: [editor]
 ai_assist:
@@ -28,7 +28,7 @@ connected_articles: [genai-chinese-higher-education-integrity-2026, ensemble-cog
 
 *영어 페이지의 자동 번역이며, 아직 원어민의 검수를 받지 않았습니다.*
 
-> **교육에서의 AI의 철학** — 인공지능이 [[teacher-role|교수]]와 학습에 참여함으로써 제기되는 근본적인 개념적 질문들을 다루는 교육철학의 한 갈래입니다. 기계가 지식과 사유에 참여할 때 그것들의 본성은 무엇인가? 인지가 인간과 인공 시스템에 분산될 때 학습자는 무엇인가? AI에 어떤 형태의 [[agency|학습자 주체성]], 책임, 인격이 적용되며, AI가 매개하는 세계에서 교육은 학습자에게 무엇을 빚지고 있는가? 이 지식베이스의 [[learning-theories|학습 이론]] 페이지(*학습이 어떻게 일어나는가*에 관한 이론들을 목록화한다)와는 구별되면서도 연결되어 있으며, 교육에서의 AI의 철학은 AI가 매개하는 조건에서 *학습, 마음, 학습자가 근본적으로 무엇인가*라는 더 깊은 질문을 던집니다.
+> **교육에서의 AI의 철학** — 인공지능이 [[teacher-role|교수]]와 학습에 참여함으로써 제기되는 근본적인 개념적 질문들을 다루는 교육철학의 한 갈래입니다. 기계가 지식과 사유에 참여할 때 그것들의 본성은 무엇인가? 인지가 인간과 인공 시스템에 분산될 때 학습자는 무엇인가? AI에 어떤 형태의 [[agency|학습자 주체성]], 책임, 인격이 적용되며, AI가 매개하는 세계에서 교육은 [[learners|학습자]]에게 무엇을 빚지고 있는가? 이 지식베이스의 [[learning-theories|학습 이론]] 페이지(*학습이 어떻게 일어나는가*에 관한 이론들을 목록화한다)와는 구별되면서도 연결되어 있으며, 교육에서의 AI의 철학은 AI가 매개하는 조건에서 *학습, 마음, 학습자가 근본적으로 무엇인가*라는 더 깊은 질문을 던집니다.
 
 ## 생각해 볼 질문들
 
@@ -41,7 +41,7 @@ connected_articles: [genai-chinese-higher-education-integrity-2026, ensemble-cog
 
 ## 들어가며
 
-이것은 [[ai-education|교육에서의 AI]]의 철학적·이론적 토대를 위한 개념 페이지입니다. [[learning-theories|학습 이론]]가 경험적·설계 지향적인 이론들([[behaviorism|행동주의]], [[constructivist|구성주의]], [[cognitive-offloading|인지 부하]], [[self-regulated-learning|자기조절 학습]] 등)을 문서화하는 반면, 철학 갈래는 그 이론들이 전제하는 존재론적·인식론적·윤리적 질문에 관여합니다. 둘은 밀접히 연결되어 있습니다. 철학적 입장은 어떤 학습 이론이 그럴듯해 보이고 어떤 교육 목표가 추구할 만한지를 형성하기 때문입니다. 그 작업의 규범적 갈래, 즉 교육에서의 AI가 교육을 어떤 것으로 바꾸고 있는지에 관한 논증은 [[critiques-of-ai-in-education|교육에서의 AI에 대한 비판]]에 모아져 있습니다.
+이것은 [[ai-education|교육에서의 AI]]의 철학적·이론적 토대를 위한 개념 페이지입니다. [[learning-theories|학습 이론]]가 경험적·설계 지향적인 이론들([[behaviorism|행동주의]], [[constructivist|구성주의]], [[cognitive-load-theory|인지 부하]], [[self-regulated-learning|자기조절 학습]] 등)을 문서화하는 반면, 철학 갈래는 그 이론들이 전제하는 존재론적·인식론적·윤리적 질문에 관여합니다. 둘은 밀접히 연결되어 있습니다. 철학적 입장은 어떤 학습 이론이 그럴듯해 보이고 어떤 교육 목표가 추구할 만한지를 형성하기 때문입니다. 그 작업의 규범적 갈래, 즉 교육에서의 AI가 교육을 어떤 것으로 바꾸고 있는지에 관한 논증은 [[critiques-of-ai-in-education|교육에서의 AI에 대한 비판]]에 모아져 있습니다.
 
 ## 주요 철학적 질문
 
@@ -77,7 +77,7 @@ connected_articles: [genai-chinese-higher-education-integrity-2026, ensemble-cog
 
 **교수자를 위해**
 
-- 도구를 도입하기 전에 학생 자신의 성취로 무엇을 인정할지 결정하십시오. 시스템이 만든 매끄러운 제출물이 여러분의 평가를 만족시킨다면, 여러분은 "아무것도"라고 답한 것이며, 이후의 어떤 [[rubrics|루브릭]] 변경도 그 질문을 되찾지 못합니다.
+- 도구를 도입하기 전에 학생 자신의 [[learning-gains|성취]]로 무엇을 인정할지 결정하십시오. 시스템이 만든 매끄러운 제출물이 여러분의 평가를 만족시킨다면, 여러분은 "아무것도"라고 답한 것이며, 이후의 어떤 [[rubrics|루브릭]] 변경도 그 질문을 되찾지 못합니다.
 - 과제를 설계할 때 봉쇄 논증을 진지하게 다루십시오. 작업을 제공하는 생성형 AI가 사고를 단지 오프로딩하는 것이 아니라 봉쇄한다면 "책임 있게 쓰라"는 충분한 안전장치가 아닙니다. 주변의 장이 산출물에 보상을 주기 때문입니다. 사고의 증거가 도구를 쓰기 전에 생산되는 과제를 설계하십시오.
 - 여러분의 강좌가 누구의 학습 개념을 인코딩하는지 물으십시오. 틀을 비판 없이 도입하면 학습자가 무엇인지에 관한 그 가정을 함께 들여오며, 그 가정들은 논쟁의 대상입니다.
 

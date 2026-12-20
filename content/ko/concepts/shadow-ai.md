@@ -1,7 +1,7 @@
 ---
 title: 섀도 AI
 created: "2026-11-12T07:49:43-05:00"
-updated: "2026-12-12T15:12:00-05:00"
+updated: "2026-12-20T03:18:51-05:00"
 type: concept
 technology: [generative-ai, llm]
 ethics: [privacy, equity-in-ai-education]
@@ -10,7 +10,7 @@ level: [higher ed, k 12]
 discipline: [information technology]
 confidence: high
 translation_of: concepts/shadow-ai
-source_updated: "2026-12-11T18:44:48-05:00"
+source_updated: "2026-12-15T07:57:47-05:00"
 translation_note: "영어 페이지의 자동 번역이며, 아직 원어민의 검수를 받지 않았습니다."
 contributors: [editor]
 ai_assist:
@@ -38,7 +38,7 @@ connected_articles: [robert-educause-impact-ai-work-higher-education-2026, rames
 
 도입 문헌은 같은 공백으로 계속 돌아옵니다. [[robert-educause-impact-ai-work-higher-education-2026|1,960명 교직원과 교수진을 대상으로 한 EDUCAUSE의 2026년 설문]]에서 94%가 지난 6개월간 업무에 AI 도구를 사용한 반면, 그 사용을 안내하기 위한 정책을 알고 있는 사람은 54%뿐이었습니다. 응답자 기관의 거의 전부인 92%가 업무 관련 AI 전략을 보고했지만, 그 투자수익률을 측정하는 곳은 13%에 그쳤습니다. 절반이 넘는 56%는 기관이 제공하지 않는 도구를 사용한다고 답했습니다.
 
-그 조합은 서류 위에 존재하는 거버넌스 표면과 다른 곳에 존재하는 관행을 묘사합니다. 사람들은 허가를 기다리지 않으며, 많은 기관에서 허가를 요청받지도 않습니다. 섀도 AI는 전략 문서와 교실 사이의 공간을 메우는 것의 이름입니다.
+그 조합은 서류 위에 존재하는 [[governance|거버넌스]] 표면과 다른 곳에 존재하는 관행을 묘사합니다. 사람들은 허가를 기다리지 않으며, 많은 기관에서 허가를 요청받지도 않습니다. 섀도 AI는 전략 문서와 교실 사이의 공간을 메우는 것의 이름입니다.
 
 문헌은 도덕적 틀 짓기를 복잡하게 만듭니다. [[rameskumar-shadow-ai-legitimized-higher-education-2027|Rameskumar와 동료들]]은 독일의 학술 교육자 20명을 면접하여, 비공식적 사용이 숨겨진 냉소가 아니라 교육자가 전문적 용어로 스스로에게 정당화하는 관행임을 발견했습니다. [[kelso-unsanctioned-technology-use-educational-institutes-2025|Kelso와 동료들]]은 375명의 교육자를 설문했고, 그들은 1,373개 앱과 서비스를 언급했으며 그중 494개가 고유한 것이었습니다. [[dangol-relief-or-displacement-teachers-generative-ai-2026|Dangol과 동료들]]은 규칙을 작성하기 전에 AI를 지지한 미국의 한 교육구에서 교사 22명을 추적하여, 그들이 스스로 경계를 긋고 있음을 발견했습니다. 이 증거에 따르면 섀도 AI는 제공 공백을 내부에서 본 모습입니다.
 
@@ -48,7 +48,7 @@ connected_articles: [robert-educause-impact-ai-work-higher-education-2026, rames
 
 구조적 원인은 속도입니다. 조달 주기와 정책 위원회는 기관의 속도로 움직이고, 모델 출시는 공급업체의 속도로 움직입니다. 동료가 월요일에 시연한 도구가 금요일에는 사용 중일 수 있으며, 그것을 잡았을 승인 절차는 아직 열리지도 않았습니다.
 
-[[motivation|동기]]적 원인은 유용성이며, 격차가 큽니다. ASU 설문에서 교육자가 도구 선택 이유로 든 선택지 중 [[pedagogy|교수법적]] 유용성이 213건, 기능적 편리성이 155건, 접근성이 187건, 비용이 164건이었습니다. 보안은 375명 중 24명이 언급했습니다. 발견은 조달이 아니라 사람을 통해 이루어졌습니다. 290명이 전문적 동료에게서, 141명이 관리자에게서, 100명이 검색에서, 100명이 광고에서 도구를 알게 되었습니다.
+[[motivation|동기]]적 원인은 유용성이며, 격차가 큽니다. ASU 설문에서 교육자가 도구 선택 이유로 든 선택지 중 [[pedagogy|교수법적]] 유용성이 213건, 기능적 편리성이 155건, 접근성이 187건, 비용이 164건이었습니다. 보안은 375명 중 24명이 언급했습니다. 발견은 조달이 아니라 사람을 통해 이루어졌습니다. 290명이 전문적 동료에게서, 141명이 [[administrator|관리자]]에게서, 100명이 검색에서, 100명이 광고에서 도구를 알게 되었습니다.
 
 비용과 접근은 따로 한 줄을 둘 가치가 있습니다. 무료 등급은 많은 교육자가 도구를 써 볼 수 있게 하는 이유이자, 기관이 그 시도를 볼 수 없는 이유입니다. 승인된 대안이 대기자 명단이 있는 라이선스 좌석이라면, 무료 도구는 그날 오후 교사가 측정하는 유일한 기준에서 이깁니다.
 
@@ -96,15 +96,6 @@ IT와 정책 담당자는 승인을 라우팅 결정으로 바꿀 수 있습니�
 
 학과장은 일부 교사에게는 경계를 발전하게 하고 다른 교사에게는 그러지 못하게 한 동료 지원을 구축할 수 있습니다. 인력 배치로 시작하는 격차는 학생에게 무엇을 요구하는지의 차이가 됩니다.
 
-## 연결된 리소스
-
-섀도 AI를 직접 다루는 자료가 세 건 있지만 여기서는 수집할 수 없습니다. 폐쇄 접근 연구 두 건과 업계 기사 한 건입니다. 이들은 수집하는 대신 링크만 걸어 두었으므로, 여기의 어떤 주장도 그 발견에 의존하지 않습니다.
-
-- [Beyond Curiosity: Habit and Organizational Learning Capability as Predictors of Shadow AI](https://doi.org/10.1016/j.chb.2026.109243) — Lovett와 Yang, *Computers in Human Behavior*, 논문 109243, 2026년 11월. 최근 직장에서 AI를 사용한 사람들을 대상으로 한 설문 증거로, 습관이 상대적 중요도 가중치에서 가장 컸고 도구에 대한 개인 결제가 섀도 AI 상승과 연관되었습니다.
-- [Shadow AI Isn't a Threat: It's a Signal](https://campustechnology.com/articles/2026/02/04/shadow-ai-isnt-a-threat-its-a-signal.aspx) — Damien Eversmann, *Campus Technology*, 2026년 2월. 비승인 사용은 충족되지 않은 필요를 보고한다는 실무자의 논증입니다. 교수진이 수업안을 작성하고, 연구자가 학과 카드로 클라우드 GPU를 띄우고, 직원이 민감 데이터를 소비자용 도구에 붙여넣는 것은 승인된 경로가 더 느렸기 때문입니다.
-
-- [Shadow AI, Human Oversight, and Institutional Trust: A Socio-technical Model of Responsible AI Governance in the Public Sector](https://doi.org/10.1007/978-3-032-38498-0_11) — Jonathan과 동료들, Springer, 2026. 공공 부문 직원 214명에 대한 PLS-SEM으로, 섀도 AI를 거버넌스 조건과 책임 있는 사용을 잇는 기제로 다룹니다.
-
 ## 흔한 오해
 
 **"섀도 AI는 이름만 바뀐 섀도 IT다."** 독일 연구가 구별을 긋습니다. 섀도 IT의 위험은 인프라에 붙지만, 섀도 AI의 위험은 콘텐츠, 판단, 그리고 무엇이 생산되었는지의 기록에 붙습니다.
@@ -116,3 +107,11 @@ IT와 정책 담당자는 승인을 라우팅 결정으로 바꿀 수 있습니�
 **학생들은 그것에 다른 방식으로 도달합니다.** 리버풀 면담에서 학생들은 Grammarly를 [[generative-ai|AI 도구]]가 아니라 문법·교정 도구로 지목했으며, 보고서는 많은 학생이 그런 소프트웨어가 AI를 포함한다는 사실을 아예 모를 수 있다고 지적합니다. 그래서 [[ai-use-disclosure|공개]] 의무를 촉발하는 사용이 누구도 그것을 AI 사용으로 인식하지 않은 채 일어날 수 있습니다. 면담 일곱 건과 자유 응답 331건으로는 문제의 크기를 가늠할 수 없습니다. 그것들은 기제를 짚어 줄 뿐이며, 그 기제는 은폐가 아니라 정의의 격차입니다. 그 도구는 승인된 적이 없고, 아무도 그것을 숨기기로 결정하지 않았습니다([[hands-ai-or-nay-student-benefits-limitations-2026|Hands et al., 2026]]).
 
 **"인식 제고 훈련이 해결한다."** 94%가 도구를 사용했고 54%가 정책을 알았으며, 40포인트 격차는 사람들에게 알린다고 해서 좁혀지지 않았습니다. 그것을 좁히는 것은 승인까지의 경로가 짧은, 사용 가능한 대안입니다.
+
+## 연결된 리소스
+섀도 AI를 직접 다루는 자료가 세 건 있지만 여기서는 수집할 수 없습니다. 폐쇄 접근 연구 두 건과 업계 기사 한 건입니다. 이들은 수집하는 대신 링크만 걸어 두었으므로, 여기의 어떤 주장도 그 발견에 의존하지 않습니다.
+
+- [Beyond Curiosity: Habit and Organizational Learning Capability as Predictors of Shadow AI](https://doi.org/10.1016/j.chb.2026.109243) — Lovett와 Yang, *Computers in Human Behavior*, 논문 109243, 2026년 11월. 최근 직장에서 AI를 사용한 사람들을 대상으로 한 설문 증거로, 습관이 상대적 중요도 가중치에서 가장 컸고 도구에 대한 개인 결제가 섀도 AI 상승과 연관되었습니다.
+- [Shadow AI Isn't a Threat: It's a Signal](https://campustechnology.com/articles/2026/02/04/shadow-ai-isnt-a-threat-its-a-signal.aspx) — Damien Eversmann, *Campus Technology*, 2026년 2월. 비승인 사용은 충족되지 않은 필요를 보고한다는 실무자의 논증입니다. 교수진이 수업안을 작성하고, 연구자가 학과 카드로 클라우드 GPU를 띄우고, 직원이 민감 데이터를 소비자용 도구에 붙여넣는 것은 승인된 경로가 더 느렸기 때문입니다.
+
+- [Shadow AI, Human Oversight, and Institutional Trust: A Socio-technical Model of Responsible AI Governance in the Public Sector](https://doi.org/10.1007/978-3-032-38498-0_11) — Jonathan과 동료들, Springer, 2026. 공공 부문 직원 214명에 대한 PLS-SEM으로, 섀도 AI를 거버넌스 조건과 책임 있는 사용을 잇는 기제로 다룹니다.

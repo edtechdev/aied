@@ -2,14 +2,14 @@
 connected_resources: [vibes-diy]
 title: 구성주의
 created: "2026-07-28T10:44:35-04:00"
-updated: "2026-12-10T21:05:15-05:00"
+updated: "2026-12-20T03:18:51-05:00"
 type: concept
 foundations: [learning-design]
 pedagogy: [active-learning, collaborative-learning, experiential-learning, learning-theories, scaffolding, self-regulated-learning]
 technology: [generative-ai]
 confidence: high
 translation_of: concepts/constructivist
-source_updated: "2026-12-04T10:35:49-05:00"
+source_updated: "2026-12-15T17:05:00-05:00"
 translation_note: "영어 페이지의 자동 번역이며, 아직 원어민의 검수를 받지 않았습니다."
 contributors: [editor]
 ai_assist:
@@ -27,7 +27,7 @@ connected_articles: [lee-learner-question-types-ai-education-2026, mishra-contro
 
 *영어 페이지의 자동 번역이며, 아직 원어민의 검수를 받지 않았습니다.*
 
-> **구성주의** — 지식이 교수자나 시스템으로부터 수동적으로 전달되기보다 경험, 성찰, 상호작용을 통해 학습자에 의해 능동적으로 구축된다는 [[learning-theories|학습 이론]]입니다. [[ai-education|AI 교육]]에서 구성주의는 AI 도구가 학습자를 대신해 [[cognitive-offloading|인지적 작업]]을 수행하기보다, 학습자 자신의 지식 구성 — [[prompt-engineering|프롬프트 주기]], 질문하기, [[scaffolding|스캐폴딩]] — 을 뒷받침해야 한다는 설계 약속의 기반이 됩니다.([[ai-vocational-education-training-review|Deutscher, 2026]])([[genai-mindtool-generative-learning|Dabbagh and Fake, 2026]])
+> **구성주의** — 지식이 교수자나 시스템으로부터 수동적으로 전달되기보다 경험, [[reflection|성찰]], 상호작용을 통해 [[learners|학습자]]에 의해 능동적으로 구축된다는 [[learning-theories|학습 이론]]입니다. [[ai-education|AI 교육]]에서 구성주의는 AI 도구가 학습자를 대신해 [[cognitive-offloading|인지적 작업]]을 수행하기보다, 학습자 자신의 지식 구성 — [[prompt-engineering|프롬프트 주기]], 질문하기, [[scaffolding|스캐폴딩]] — 을 뒷받침해야 한다는 설계 약속의 기반이 됩니다.([[ai-vocational-education-training-review|Deutscher, 2026]])([[genai-mindtool-generative-learning|Dabbagh and Fake, 2026]])
 
 ## 생각해 볼 질문들
 
@@ -61,7 +61,7 @@ connected_articles: [lee-learner-question-types-ai-education-2026, mishra-contro
 - **현대 [[edtech-platform|edtech]]로의 계보.** Logo의 창조적이고 직접적인 구성에 대한 강조는 [[game-based-learning|게임 기반 학습]], [[project-based-learning|프로젝트 기반 학습]], [[educational-robotics|로보틱스]](LEGO Mindstorms, [[cs-education|Scratch]], 프로그래밍 가능한 브릭), 그리고 더 넓은 메이커 운동의 기반이 됩니다.
 - **AI에서의 구성주의 유산.** 구성주의는 AI 도구가 답을 제공하는 교수자보다 학습자가 지시하는 **만들기 위한 재료** — 사고 도구이자 창조적 공동 구성자 — 로 기능해야 함을 함의합니다. 이것은 이 위키의 생성형 AI에 대한 [[genai-mindtool-generative-learning|mindtool]] 틀과 학습 과정에 대한 [[agency|학습자 주체성]]을 보존하는 설계 약속의 직접적 조상입니다.([[educational-robotics-pathways-2026|McLaughlin, 2026]])
 
-- **GenAI 시대의 구성주의: 코드가 아니라 모형을 씀으로써 배우기.** 코드를 생성하는 AI의 도래는 구성주의를 약화시키기보다 설계 대응으로서 *되살렸습니다*. Gousopoulos의 **Code-to-Learn with Generative AI(CtL-GenAI)** 틀은 구성주의, 인지 부하 이론, [[self-regulated-learning|자기조절 학습]], [[icap-framework|ICAP]] 참여 모형, [[productive-failure|생산적 실패]], 그리고 AI로 소프트웨어를 만드는 고등학생을 위한 [[sociocultural-learning|사회문화적]] 비계를 종합합니다. 그것의 조직적 주장 — **"AI가 코드를 쓰지만, 학생이 모형을 쓴다"** — 은 구성 대상을 재규정합니다. GenAI가 코드를 쓰는 구문 작업을 할 때, 학습자의 구성은 코드가 표현하는 *개념적 모형*을 만들고 디버깅하는 것으로 이동합니다. CtL-GenAI는 모형 저작을 네 측면과 관찰 가능한 지표를 담은 순서가 있는 수준들을 가진 구성으로 정의하고, 그러한 학습이 실제로 일어나는지를 시험하기 위해 부분 학점의 반증 가능한 측정 모형을 공식화합니다.([[code-to-learn-genai-artifact-construction-2026|Gousopoulos, 2026]])([[ai-writes-code-student-writes-model-2026|Gousopoulos, 2026]]) 이것은 구성주의의 고전적인 '공유 가능한 무언가를 만들고 디버깅하라'가 학생이 만들고 성찰하는 산출물이 단순한 소스 코드가 아니라 가시화된 심성 모형이 되도록 갱신된 것이며 — 그리고 그 주장이 경험적으로 시험 가능해지도록 이론을 명시적 측정 프로그램과 결합합니다.
+- **GenAI 시대의 구성주의: 코드가 아니라 모형을 씀으로써 배우기.** 코드를 생성하는 AI의 도래는 구성주의를 약화시키기보다 설계 대응으로서 *되살렸습니다*. Gousopoulos의 **Code-to-Learn with Generative AI(CtL-GenAI)** 틀은 구성주의, [[cognitive-load-theory|인지 부하 이론]], [[self-regulated-learning|자기조절 학습]], [[icap-framework|ICAP]] 참여 모형, [[productive-failure|생산적 실패]], 그리고 AI로 소프트웨어를 만드는 [[secondary-education|고등학생]]을 위한 [[sociocultural-learning|사회문화적]] 비계를 종합합니다. 그것의 조직적 주장 — **"AI가 코드를 쓰지만, 학생이 모형을 쓴다"** — 은 구성 대상을 재규정합니다. GenAI가 코드를 쓰는 구문 작업을 할 때, 학습자의 구성은 코드가 표현하는 *개념적 모형*을 만들고 디버깅하는 것으로 이동합니다. CtL-GenAI는 모형 저작을 네 측면과 관찰 가능한 지표를 담은 순서가 있는 수준들을 가진 구성으로 정의하고, 그러한 학습이 실제로 일어나는지를 시험하기 위해 부분 학점의 반증 가능한 측정 모형을 공식화합니다.([[code-to-learn-genai-artifact-construction-2026|Gousopoulos, 2026]])([[ai-writes-code-student-writes-model-2026|Gousopoulos, 2026]]) 이것은 구성주의의 고전적인 '공유 가능한 무언가를 만들고 디버깅하라'가 학생이 만들고 성찰하는 산출물이 단순한 소스 코드가 아니라 가시화된 심성 모형이 되도록 갱신된 것이며 — 그리고 그 주장이 경험적으로 시험 가능해지도록 이론을 명시적 측정 프로그램과 결합합니다.
 
 구성주의는 따라서 학습 이론이자 동시에 비판입니다. 교육의 목적이 기존 지식 구조를 재현하는 것이 아니라 학습자들이 그것을 구성하고 변형할 수 있도록 권한을 부여하는 것이라고 주장합니다 — 이 입장은 AI 교육이 확립된 위계를 강화하는지 도전하는지에 대해 명확한 함의를 줍니다.
 
@@ -111,12 +111,12 @@ connected_articles: [lee-learner-question-types-ai-education-2026, mishra-contro
 
 구성주의는 AI 리터러시 자체가 어떻게 가르쳐지는지도 형성합니다. 지식이 구성되는 것이라면, AI 리터러시는 모형에 관해 강의함으로써 획득되지 않습니다 — AI를 능동적으로 사용하고, 비판하고, 함께 만듦으로써 획득됩니다. 산출물을 생성하고, 출력을 심문하고, 상호작용을 성찰하는 것입니다.([[hingle-collaborative-ai-literacy-2025|Hingle and Johri, 2025]]) 이것은 [[ai-literacy|AI 리터러시]]를 수동적 지식의 덩어리보다 능동적이고 참여적인 역량으로 자리매김하며, 구성주의를 [[critical-thinking|비판적 사고]]과 AI와의 만남에서 학습자의 [[agency|학습자 주체성]]에 연결합니다.
 
-## 설계와 연구에 대한 함의
+## 실천을 위한 함의
 
 1. **구성 활동을 보존하라.** AI는 학습자 자신의 사고를 비계로 세워야 합니다 — 촉구하고, 질문하고, 뒷받침하는 것이지 그것을 수행하는 것이 아니라. 설계자는 도구가 학습자의 구성적 노력을 증가시키는지 대체하는지를 물어야 합니다.([[generative-refusal-ai-tools-for-thought|Kang, 2026]])
 2. **[[icap-framework|ICAP]] 렌즈를 사용하라.** ICAP는 참여를 구성적, 상호작용적, 능동적, 수동적 양식으로 분류합니다 — AI 상호작용이 실제로 구성적이고 상호작용적 양식을 이끌어내는지 아니면 수동적 소비인지를 평가하는 데 사용하십시오. 설계자는 학습 목표가 요구하는 곳에서 더 깊은(구성적이고 상호작용적) 양식을 선호해야 합니다.([[hingle-collaborative-ai-literacy-2025|Hingle and Johri, 2025]])
 3. **이론과 구현을 정렬하라.** 연구자는 AI가 '작동하는지'를 넘어 그것이 학습 이론을 *어떻게* 구현하는지를 살피며, 명목상 구성주의, 실제 행동주의 격차를 확인해야 합니다.([[ai-vocational-education-training-review|Deutscher, 2026]])
-4. **학습자 주체성과 전이를 연구하라.** 구성주의적 약속은 즉각적 시험 향상뿐 아니라 학습자들이 구성한 이해를 전이하고 독립적으로 적용할 수 있는지를 평가함을 함의합니다.([[research-methods-aied|AIED 연구 방법]])
+4. **학습자 주체성과 [[transfer-of-learning|전이]]를 연구하라.** 구성주의적 약속은 즉각적 시험 향상뿐 아니라 학습자들이 구성한 이해를 전이하고 독립적으로 적용할 수 있는지를 평가함을 함의합니다.([[research-methods-aied|AIED 연구 방법]])
 
 ## 흔한 오해
 

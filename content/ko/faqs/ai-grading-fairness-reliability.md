@@ -1,11 +1,12 @@
 ---
 title: "AI로 학생 과제를 공정하고 신뢰롭게 채점할 수 있을까요?"
 created: "2026-10-30T16:00:00-04:00"
-updated: "2026-12-02T20:30:00-05:00"
+updated: "2026-12-20T03:18:51-05:00"
 type: faq
 connected_faqs: [redesign-assessment-ai-era, ai-feedback-at-scale, should-we-use-ai-detectors, checking-whether-educational-ai-works, ai-bias-fairness-education]
 connected_videos: [demystifying-ai-grading]
 connected_podcasts: [compressed-to-the-middle]
+connected_concepts: [ocr-handwriting-recognition]
 weight: 84
 technology: [generative-ai, llm, human-in-the-loop-ai]
 assessment: [automated-assessment, assessment-validity, ai-feedback-quality, summative-assessment, feedback]
@@ -13,7 +14,7 @@ methods: [quantitative-research, mixed-methods-research]
 research_method: [experiment, case study]
 audience: [instructors, assessment designers, assessment professionals, administrators]
 level: [higher ed]
-source_updated: "2026-12-02T10:05:00-05:00"
+source_updated: "2026-12-18T11:04:00-05:00"
 translation_of: faqs/ai-grading-fairness-reliability
 translation_note: "영어 페이지의 자동 번역이며, 아직 원어민의 검수를 받지 않았습니다."
 contributors: [editor]
@@ -73,6 +74,8 @@ ai_assist:
 ## 성적에 닿기 전에 절차를 타당화하십시오
 
 이것을 이전에 평가되었고 적절히 보호된 제출물, 즉 여러분이 실제로 받는 응답의 범위를 아우르는 제출물로 진행하십시오. 강한 답, 약한 답, 경계선 답, 미완성 답, 구조가 특이한 답, 그리고 정답이지만 낯선 방식으로 표현된 답입니다.
+
+**작업물이 스캔된다면 먼저 누락된 답안을 확인하십시오.** 한 [[ocr-handwriting-recognition|필기 인식]] 시스템이 프로그래밍 시험 답안에서 [[chowdhury-rubric-grading-handwritten-programming-2026|답안의 13%를 잃어버리거나 잘못 배치했습니다]]. 표본 시험지 뒷면에 정답을 쓰고 그곳으로 화살표를 그어 보십시오. 채점자가 점수를 줄까요? 학생이 0점을 받기 전에 누가 확인합니까?
 
 **1. 기준을 명시하고 증거를 요구하십시오.** 과제, 루브릭, 채점 규칙, 그리고 정당한 대안 답이 어떻게 점수를 얻는지에 대한 예시를 주십시오. 확인 가능한 구절에 연결된 간결한 기준 수준 근거를 요청하십시오. 그다음 그 근거를 제출물과 직접 대조해 확인하십시오.
 

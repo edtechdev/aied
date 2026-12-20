@@ -1,14 +1,14 @@
 ---
 title: 디지털 격차
 created: "2026-08-13T18:07:54-04:00"
-updated: "2026-12-13T23:20:00-05:00"
+updated: "2026-12-20T03:18:51-05:00"
 connected_faqs: [equity-ethics-pedagogical-safety-research, ai-guidance-children-under-13]
 type: concept
 foundations: [ai-education, ai-literacy]
 ethics: [accessibility, equity-in-ai-education]
 confidence: high
 translation_of: concepts/digital-divide
-source_updated: "2026-12-13T11:40:00-05:00"
+source_updated: "2026-12-17T20:22:47-05:00"
 translation_note: "영어 페이지의 자동 번역이며, 아직 원어민의 검수를 받지 않았습니다."
 contributors: [editor]
 ai_assist:
@@ -27,6 +27,8 @@ ai_assist:
 connected_concepts: [differential-effects-across-learner-groups, remote-proctoring, equity-in-ai-education, ai-literacy, ethics, bias-mitigation, ai-education, higher-ed, student-experience, parents-and-families, rural-education]
 connected_articles: [aaai2026-prompting-literacy-k12, adeniranye-ai-integration-nigerian-higher-education-2026, ai-divide-ses-personality-primary-education-2026, ai-science-chemistry-education-systematic-review-2025, amol-ai-egovernance-digital-inclusion-2026, arc-hubs-k12-ai-robotics-rural-2026, beyond-the-algorithm-academic-developers-digital-mediators-2026, bilingual-llm-lecture-companion-srl-2026, caee-digital-twins-stem-education-systematic-review-2026, llmersion-local-first-language-learning-2026, lodge-loble-cognitive-offloading-2026, mechanical-compliance-human-flourishing-ai-literacy-2026, multilingual-adaptive-learning-nigeria-2026, oecd-digital-education-outlook-2026, prompt-privilege-equitable-ai-access-2026, raut-ai-rural-education-india-2026, rodrigues-aied-unplugged-numeracy-2026, school-ai-education-readiness-gaps-agency-2026, sec-ai-literacy-narrative-review-2026, structural-silence-underrepresented-language-ai-2026, the-scaffolded-ai-literacy-sail-framework-results-of-a-delphi-study-for-equitabl, unesco-ai-guidelines-chemical-education-2026, watanabe-genai-education-gap-europe-2026, ma-ai-medical-education-lmic-2026, kreutz-media-repertoires-2026, offline-llm-math-tutors-low-resource-2026, campos-singleton-ai-diffusion-gaps-k12-2026]
 connected_resources: [public-ai-libraries]
+connected_podcasts: [the-illusion-of-universal-access]
+connected_videos: [ai-in-education-equity]
 ---
 
 *영어 페이지의 자동 번역이며, 아직 원어민의 검수를 받지 않았습니다.*
@@ -60,7 +62,7 @@ connected_resources: [public-ai-libraries]
 
 - **사용을 분해하되, 접근만이 아니라.** [[raut-ai-rural-education-india-2026|Raut의 통합적 고찰]]은 인도 농촌 14–16세 청소년 가운데 남학생의 85.5%와 여학생의 79.4%가 스마트폰을 사용할 수 있다고 답했다는 것을 보고하며, 가정 내 가용성이 실질적 사용에서의 성별 간극을 과소평가한다는 점을 시사합니다.
 
-- **자원 수준은 어떤 AI가 교실에 도달하는지를 규정합니다.** 의학교육에서의 AI에 관한 범위 검토는 저소득 환경이 과제와 시험 준비에 Snapchat AI 같은 접근 가능한 대화형 도구를 보고한 반면, 자원이 더 많은 환경은 산전 선별 도구, 가상 사례 교수 플랫폼, 임상 지원 시스템을 포함한 특수 시스템을 배포했음을 발견했습니다([[ma-ai-medical-education-lmic-2026|Ma et al. (2026)]]). 인프라 가용성, 네트워크 접근, 데이터 프라이버시, 언어 적응을 비롯해 보고된 장벽들은 모델 역량만이 아니라 격차의 제1수준과 제2수준에 놓여 있으며, 이는 이것을 기술적 문제만큼이나 [[equity-in-ai-education|형평성]] 문제로 만듭니다.
+- **자원 수준은 어떤 AI가 교실에 도달하는지를 규정합니다.** [[medical-education|의학]]교육에서의 AI에 관한 범위 검토는 저소득 환경이 과제와 시험 준비에 Snapchat AI 같은 접근 가능한 대화형 도구를 보고한 반면, 자원이 더 많은 환경은 산전 선별 도구, 가상 사례 교수 플랫폼, 임상 지원 시스템을 포함한 특수 시스템을 배포했음을 발견했습니다([[ma-ai-medical-education-lmic-2026|Ma et al. (2026)]]). 인프라 가용성, 네트워크 접근, 데이터 [[privacy|프라이버시]], 언어 적응을 비롯해 보고된 장벽들은 모델 역량만이 아니라 격차의 제1수준과 제2수준에 놓여 있으며, 이는 이것을 기술적 문제만큼이나 [[equity-in-ai-education|형평성]] 문제로 만듭니다.
 
 ## AI는 격차를 심화하고(때로는 좁힐 수 있습니다)
 
@@ -72,14 +74,16 @@ AI는 기술이 지니는 형평성 함의에 새로운 층위를 더합니다. 
 
 **이 격차에는 [[metacognition|메타인지]]적 층위가 있습니다.** AI를 생산적으로 활용하려면 [[prior-knowledge|선행 지식]]과 [[self-regulated-learning|자기조절]]이 필요한 까닭에, 이를 이미 갖춘 학생들이 가장 큰 혜택을 받는 반면 연습이 가장 필요한 학생들은 학습 자체를 위임해 버립니다. 이는 동일한 접근 조건에서도 성취 격차를 넓힐 수 있는 '메타인지 형평성 격차'입니다([[lodge-loble-cognitive-offloading-2026|Lodge & Loble (2026)]]).
 
-구조화된 학교 AI 수업은 심리적 촉매이지만 인지적 균등화 장치는 아닙니다. 홍콩 중학생 752명을 대상으로 한 1년 과정의 [[curriculum-design|교육과정]]에서 자신감과 동기의 격차는 좁아졌지만, 높은 주체성 학습자와 낮은 주체성 학습자 사이의 객관적 AI 리터러시 차이는 그대로 남았습니다([[school-ai-education-readiness-gaps-agency-2026|Liang et al. (2026)]]).
+구조화된 [[k-12|학교]] AI 수업은 심리적 촉매이지만 인지적 균등화 장치는 아닙니다. 홍콩 [[secondary-education|중학생]] 752명을 대상으로 한 1년 과정의 [[curriculum-design|교육과정]]에서 자신감과 [[motivation|동기]]의 격차는 좁아졌지만, [[agency|높은 주체성]] 학습자와 낮은 주체성 학습자 사이의 객관적 AI 리터러시 차이는 그대로 남았습니다([[school-ai-education-readiness-gaps-agency-2026|Liang et al. (2026)]]).
 **이 격차는 제도 수준에서도 작동합니다.** [[adeniranye-ai-integration-nigerian-higher-education-2026|Adeniranye et al. (2026)]]은 나이지리아 고등교육 체계에서 AI 통합 역량이 상대적으로 오래된 사우스웨스트 지역 기관에 집중되고, 상호 강화하는 네트워크 연결(국제 협력 × 산업 파트너십, r = 0.74)을 통해 증폭된다는 것을 보여 줍니다. 즉, 제도적 '못 가진 자'(대체로 신생 주립 대학)는 자신들이 따라잡는 데 도움이 될 바로 그 네트워크에 진입하는 데 구조적 장벽에 맞닥뜨린다는 것입니다. 디지털 불평등은 따라서 개별 학습자 사이에서뿐 아니라, AI로 전환된 지식경제에 누가 참여할 수 있는지를 규정하는 [[governance|제도적]] 구조 속에서도 재생산됩니다.
 
-**이 격차에는 지리적 차원이 있으며, 그 메커니즘이 멘토링입니다.** [[arc-hubs-k12-ai-robotics-rural-2026|Jacobson et al. (2026)]]은 인디애나 FIRST LEGO League 참여에서 회복의 비대칭성을 기록합니다. 도시와 농촌 참여가 2020년 원격 시즌에 모두 하락했지만, 도시 참여만 회복되었고 농촌 참여는 2025-2026년까지 2020년 이후 수준에 머물렀습니다. 이들이 지목하는 메커니즘은 팀을 시작하고 유지할 만한 프로그래밍 및 [[educational-robotics|로보틱스]] 지식을 갖춘 사람에 대한 접근, 즉 기술적 멘토링에의 접근입니다. 학생과 교사가 관심이 있더라도 농촌 학교에는 이것이 부족할 수 있어, 로보틱스와 AI 경로의 특징이라기보다는 그 전제 조건이 됩니다. 이에 대한 대응으로 이들은 그 멘토링의 확산을 의도적으로 설계합니다. 대학 1차 허브가 학부생을 양성하고 워크숍을 열며, 성숙한 학교 프로그램이 인근 학교를 멘토링하는 2차 허브가 되는 방식이며, 인디애나 공립학교 1,925곳을 대상으로 한 공간 마르코프 시뮬레이션은 보통 가정 하에 40년 뒤 프로그램 992개(ARC가 없으면 161개)를, 농촌 프로그램은 341개(없으면 60개)를 전망합니다. 위의 제도 네트워크 결과와 나란히 읽으면, 격차는 *누가 어디에서 전문성을 공급할 수 있는가의 구조*를 통해 지속되며, 대학과의 근접성을 가정하는 대신 그것을 의도적으로 공급하는 것이 정책 수단이라는 점이 드러납니다.
+**이 격차는 접근에서 제도 역량으로 부분적으로 옮겨갔습니다.** [[campos-singleton-ai-diffusion-gaps-k12-2026|Campos and Singleton (2026)]]는 미국 교장 1,254명을 설문하여 2025년까지 교사의 AI 사용이 90%로 거의 보편화되었지만 지원이 뒤처져 있음을 발견합니다: 58%는 서면 AI 정책이 없다고 보고하고 76%는 AI 튜터링 라이선스가 없다고 보고합니다. 통합 점수는 학교 불리도 1표준편차당 0.07–0.11 표준편차 낮고, 차터 및 사립 학교에서는 0.23–0.44 낮습니다.
+
+**이 격차에는 지리적 차원이 있으며, 그 메커니즘이 멘토링입니다.** [[arc-hubs-k12-ai-robotics-rural-2026|Jacobson et al. (2026)]]은 인디애나 FIRST LEGO League 참여에서 회복의 비대칭성을 기록합니다. 도시와 농촌 참여가 2020년 원격 시즌에 모두 하락했지만, 도시 참여만 회복되었고 농촌 참여는 2025-2026년까지 2020년 이후 수준에 머물렀습니다. 이들이 지목하는 메커니즘은 팀을 시작하고 유지할 만한 [[cs-education|프로그래밍]] 및 로보틱스 지식을 갖춘 사람에 대한 접근, 즉 기술적 멘토링에의 접근입니다. 학생과 교사가 관심이 있더라도 농촌 학교에는 이것이 부족할 수 있어, 로보틱스와 AI 경로의 특징이라기보다는 그 전제 조건이 됩니다. 이에 대한 대응으로 이들은 그 멘토링의 확산을 의도적으로 설계합니다. 대학 1차 허브가 [[undergraduate-education|학부생]]을 양성하고 워크숍을 열며, 성숙한 학교 프로그램이 인근 학교를 멘토링하는 2차 허브가 되는 방식이며, 인디애나 공립학교 1,925곳을 대상으로 한 공간 마르코프 시뮬레이션은 보통 가정 하에 40년 뒤 프로그램 992개(ARC가 없으면 161개)를, 농촌 프로그램은 341개(없으면 60개)를 전망합니다. 위의 제도 네트워크 결과와 나란히 읽으면, 격차는 *누가 어디에서 전문성을 공급할 수 있는가의 구조*를 통해 지속되며, 대학과의 근접성을 가정하는 대신 그것을 의도적으로 공급하는 것이 정책 수단이라는 점이 드러납니다.
 
 **접근과 인식론적 위계는 다른 문제입니다.** [[beyond-the-algorithm-academic-developers-digital-mediators-2026|Sithole (2026)]]은 남아공의 두 곳의 역사적으로 불리한 기관(HDI)에 속한 [[educational-development|교육 개발자]]들과의 인터뷰에서 이 구분을 선명하게 끌어냅니다. 디지털 불평등은 분배적인 것입니다. 기기, 연결성, 예산, 디지털 리터러시가 그것이며 원칙적으로 재분배를 통해 해답할 수 있습니다. 반면 **알고리즘 식민성**은 인식론적인 것으로, 시스템이 무엇을 부호화하고 누구의 지식을 중심에 두는가에 내재하기 때문에 완전한 접근 조건 아래에서도 지속됩니다. 연구 참여자들은 이 둘을 동시에 경험하며, 이를 '아날로그적 토대 위에 디지털 미래를 세우라는 요구를 받는 것'으로 표현했습니다. 토대는 격차의 물질적 측면을 가리키고, 수입된 미래는 그것을 설계한 맥락의 인식론적 가정을 이미 탑재한 채 도착합니다. 형평성 실천에 대한 실천적 함의는, 접근 격차를 메우는 것만으로는 위계가 저절로 흔들리지 않는다는 것입니다. 이 두 현상은 서로 다른 층위에서 작동하며 다른 대응을 요구합니다.
 
-**설계는 기기 격차가 해소되기를 기다리는 대신 이를 우회할 수 있습니다.** [[rodrigues-aied-unplugged-numeracy-2026|Rodrigues et al. (2026)]]는 컴퓨터를 한 번도 만져 본 적 없는 학생도 [[intelligent-tutoring|지능형 튜터링]] 방식의 지원을 받을 수 있는지를 시험합니다. 이들은 'AIED unplugged(오프라인 AIED)'라 부르는 패러다임을 쓰는데, 학습자와 시스템 사이의 매개자가 교사입니다. 학생들은 종이와 연필로 계속 풀고, 교사가 스마트폰으로 답안을 촬영하면, 시스템이 개인화된 연습 목록, [[automated-assessment|자동 채점]], 오류별 피드백을 돌려줍니다. 브라질 공립학교 19개 학급을 대상으로 한 집단 준실험은 저자들의 말에 따르면 프로토타입이 아닌 실제 교실에서 이러한 시스템을 검증한 최초의 준실험적 평가이며, 앱은 해당 학교들에서 흔한 간헐적 연결 환경에서 교사 자신의 휴대폰으로 실행되었습니다. 따라서 이 설계는 위의 것들과 구별되는 형평성 전략입니다. AI 튜터링이 누구에게도 닿기 전에 기기와 대역폭의 제1수준 격차를 메우거나, 입장권으로서 제2수준 능력을 높이는 대신, AI가 직접 상호작용하지 않는 학생들에게 닿습니다. 그러나 같은 연구는 이 우회 경로가 피하려 한 그 격차에서 자유롭지 않다는 것도 보여 줍니다. 평소 수업 대비 학습상의 이점은 기술이 아니라 [[teacher-education|교사 훈련]]에서 비롯되었으며, 훈련과 전면 시스템 조건 사이에는 성과 차이가 없었고, 이 시스템이 학습에 미치는 긍정적 간접 효과는 *교사 노동 부담의 감소*를 통해 작동했습니다. 업무 부담이 클수록 성과는 낮았습니다. 따라서 접근 격차를 우회한다고 해서 형평성 문제가 사라지지는 않으며, 구속 조건이 교사의 역량과 시간으로 옮겨갈 뿐입니다.
+**설계는 기기 격차가 해소되기를 기다리는 대신 이를 우회할 수 있습니다.** [[rodrigues-aied-unplugged-numeracy-2026|Rodrigues et al. (2026)]]는 컴퓨터를 한 번도 만져 본 적 없는 학생도 [[intelligent-tutoring|지능형 튜터링]] 방식의 지원을 받을 수 있는지를 시험합니다. 이들은 'AIED unplugged(오프라인 AIED)'라 부르는 패러다임을 쓰는데, 학습자와 시스템 사이의 매개자가 교사입니다. 학생들은 종이와 연필로 계속 풀고, 교사가 스마트폰으로 답안을 촬영하면, 시스템이 개인화된 연습 목록, [[automated-assessment|자동 채점]], 오류별 [[feedback|피드백]]을 돌려줍니다. 브라질 공립학교 19개 학급을 대상으로 한 집단 준실험은 저자들의 말에 따르면 프로토타입이 아닌 실제 교실에서 이러한 시스템을 검증한 최초의 준실험적 평가이며, 앱은 해당 학교들에서 흔한 간헐적 연결 환경에서 교사 자신의 휴대폰으로 실행되었습니다. 따라서 이 설계는 위의 것들과 구별되는 형평성 전략입니다. AI 튜터링이 누구에게도 닿기 전에 기기와 대역폭의 제1수준 격차를 메우거나, 입장권으로서 제2수준 능력을 높이는 대신, AI가 직접 상호작용하지 않는 학생들에게 닿습니다. 그러나 같은 연구는 이 우회 경로가 피하려 한 그 격차에서 자유롭지 않다는 것도 보여 줍니다. 평소 수업 대비 학습상의 이점은 기술이 아니라 [[teacher-education|교사 훈련]]에서 비롯되었으며, 훈련과 전면 시스템 조건 사이에는 성과 차이가 없었고, 이 시스템이 학습에 미치는 긍정적 간접 효과는 *교사 노동 부담의 감소*를 통해 작동했습니다. 업무 부담이 클수록 성과는 낮았습니다. 따라서 접근 격차를 우회한다고 해서 형평성 문제가 사라지지는 않으며, 구속 조건이 교사의 역량과 시간으로 옮겨갈 뿐입니다.
 - **하드웨어 제약은 사라지고 있을지 몰라도, 접근 격차가 좁혀지는 것은 아닙니다.** [[llmersion-local-first-language-learning-2026|Guo et al. (2026)]]은 [[equity-in-ai-education|형평성 있는]] [[language-learning|언어 학습]]의 구속 조건이 이제 하드웨어가 아니라 소프트웨어라고 주장합니다. 합성-인식-번역을 아우르는 전체 스택이 4GB 이하에 들어가고, 공동체 측정치에 따르면 3B 모델이 80달러짜저 싱글보드 컴퓨터에서 초당 4~9토큰을 내며, 5년간 매일 연습하는 데 드는 전기 요금은 약 18달러로 클라우드 구독의 1,200달러, 주간 과외의 2,600달러와 대비됩니다.
 
 - **모델 압축은 제약된 하드웨어로 가는 또 다른 길입니다.** 416,343개 항목의 코퍼스로 파인튜닝한 나이지리아 피진어 적응형 튜터는 8비트에서도 의미 구조와 응집성을 유지했으며, 4비트와 5비트 버전은 수업의 질을 최소한으로 떨어뜨리면서 추론 지연을 줄였고, 원어민들이 지표만이 아니라 문화적 수용 가능성을 점검했습니다([[multilingual-adaptive-learning-nigeria-2026|Nwogo et al., 2026]]).
@@ -94,7 +98,7 @@ AI는 기술이 지니는 형평성 함의에 새로운 층위를 더합니다. 
 
 디지털 격차는 [[equity-in-ai-education|형평성]] 연구의 핵심 관심사로, 구조적 장벽에 대응하는 중심 메커니즘으로 자리한 [[ai-literacy|AI 리터러시]]와, 또 알고리즘 편향이 소수 집단에 불균형적으로 영향을 미치는 까닭에 [[ethics|윤리]] 및 [[bias-mitigation|편향 완화]]과 밀접하게 연결됩니다. 이는 접근과 역량 격차가 드러나는 장소인 [[ai-education|교육에서의 인공지능]] 및 [[higher-ed|고등 교육]]와 이어지고, AI로 형성된 학습에 누가 의미 있게 참여할 수 있는지를 규정하는 [[student-experience|학생 경험]]와도 관련됩니다. 농촌과 원격 지역의 학교 교육은 그러한 격차가 겹쳐지는 장면 가운데 하나입니다. [[rural-education|농촌 교육]]을 참고하십시오.
 
-**오프라인 모형은 이제 정책적 염원만이 아니라 기술적 선택지입니다.** [[offline-llm-math-tutors-low-resource-2026|Cervera (2026)]]은 1.1B에서 7B에 이르는 개방 모형 여덟 개를 4비트 정밀도로 압축하여 MathDial-Bridge에서 오프라인 수학 튜터로 평가했고, 증강으로 풀이된 예시의 검색을 사용했습니다. 양자화된 모형은 네트워크 연결 없이 작동했고 검색 층이 그들의 교수 행동을 바꾸었지만, 평가는 학생이 아니라 시뮬레이션된 교수 대화에 대한 것입니다. 그 구분은 형평성 주장에 중요합니다. 하드웨어 장벽은 입증 가능하게 극복 가능한 반면, 연결이 없는 학생을 위한 학습 이득은 여전히 측정되지 않았습니다.
+**오프라인 모형은 이제 정책적 염원만이 아니라 기술적 선택지입니다.** [[offline-llm-math-tutors-low-resource-2026|Cervera (2026)]]은 1.1B에서 7B에 이르는 [[open-source|개방 모형]] 여덟 개를 4비트 정밀도로 압축하여 MathDial-Bridge에서 오프라인 수학 튜터로 평가했고, 증강으로 풀이된 예시의 검색을 사용했습니다. 양자화된 모형은 네트워크 연결 없이 작동했고 검색 층이 그들의 교수 행동을 바꾸었지만, 평가는 학생이 아니라 시뮬레이션된 교수 대화에 대한 것입니다. 그 구분은 형평성 주장에 중요합니다. 하드웨어 장벽은 입증 가능하게 극복 가능한 반면, 연결이 없는 학생을 위한 학습 이득은 여전히 측정되지 않았습니다.
 
 ## 실천을 위한 함의
 

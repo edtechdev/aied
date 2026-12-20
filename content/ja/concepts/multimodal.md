@@ -2,7 +2,7 @@
 connected_resources: [splatworks]
 title: マルチモーダルAI
 created: "2026-10-10T22:45:44-04:00"
-updated: "2026-12-12T14:22:31-05:00"
+updated: "2026-12-20T03:18:51-05:00"
 type: concept
 foundations: [ai-education, ai-literacy]
 technology: [generative-ai, intelligent-tutoring, llm, multimodal]
@@ -10,7 +10,7 @@ assessment: [assessment, educational-measurement]
 discipline: [stem education]
 level: [higher ed]
 confidence: high
-source_updated: "2026-12-11T17:25:00-05:00"
+source_updated: "2026-12-18T11:04:00-05:00"
 translation_of: concepts/multimodal
 translation_note: "英語ページの自動翻訳です。母語話者による確認はまだ行われていません。"
 contributors: [editor]
@@ -23,13 +23,13 @@ ai_assist:
     role: translation
     date: "2026-10-10"
     agent: hermes-agent
-connected_concepts: [generative-ai, llm, knowledge-graph, intelligent-tutoring, ai-literacy, prompt-engineering, feedback, assessment, educational-measurement, item-response-theory, student-modeling, socratic-method, scaffolding, ai-ed-evaluation, benchmark, higher-ed, equity-in-ai-education, privacy, stem-education, inclusive-learning, ai-technologies, virtual-and-augmented-reality, speech-and-voice-technologies, arts-and-media-education, sensor-and-gaze-analytics]
+connected_concepts: [generative-ai, llm, knowledge-graph, intelligent-tutoring, ai-literacy, prompt-engineering, feedback, assessment, educational-measurement, item-response-theory, student-modeling, socratic-method, scaffolding, ai-ed-evaluation, benchmark, higher-ed, equity-in-ai-education, privacy, stem-education, inclusive-learning, ai-technologies, virtual-and-augmented-reality, speech-and-voice-technologies, arts-and-media-education, sensor-and-gaze-analytics, ocr-handwriting-recognition]
 connected_articles: [elkington-human-centred-assessment-value-2026, burriss-multimodal-composition-critical-ai-literacy-2026, student-attention-estimation-fairness-2026, omniphys-multimodal-physics-benchmark-2026, drawedumath-vlm-struggling-students-2026, multimodal-learning-genai, syal-multimodal-dialogue-stem-2026, multimodal-ai-feedback-learning, multimodal-prompting-ai-literacy, multimodal-item-parameter-estimation-2026, ai-guided-learning-audiovideo-2026, multimodal-knowledge-graph-educational-reasoning, mllm-scientific-visualization-literacy, multimodal-affective-its-presentation, kar-mathbuddy-affective-math-tutoring-2025, llm-cognitive-diagnosis-handwritten-math, nuclear-diffusion-text-to-image-learning-2026, privacy-aware-classroom-incident-recognition-2026, genai-cybersecurity-ocr-multimodal-instruction-2025, cfes-p24-multimodal-slide-auditing-2026, ai-grading-handwritten-physics-2026, lu-ai-multimodal-writing-critical-thinking-2026, cvengros-grading-handwritten-chemistry-ai-2026, geovad-bench-visual-chain-of-thought-geometry-2026, muse-vlm-artistic-image-benchmark-2026, ai-assisted-physics-lab-report-assessment-2026, kim-ai-embodied-learning-review-2026, gao-homework-in-the-wild-mllm-perception-2026]
 ---
 
 *英語ページの自動翻訳です。母語話者による確認はまだ行われていません。*
 
-> **マルチモーダルAI** — テキスト、画像、音声、動画、構造化データといった複数のモダリティにわたってコンテンツを処理・理解・生成する[[ai-technologies|AIシステム]]、およびそれらのシステムが提起する教育的な問いです。[[ai-education|AI教育]]において、マルチモーダルAIは三つの異なる役割で現れます。学習者が作成し関わる*学習コンテンツ*として（[[multimodal-learning-genai|マルチモーダル学習]]）、図やグラフを解釈しなければならないチューターシステムの*能力境界*として（[[syal-multimodal-dialogue-stem-2026|マルチモーダルチューリング]]）、そして理解を評価するために用いられる*評価シグナル*として（[[multimodal-item-parameter-estimation-2026|マルチモーダル測定]]）です。
+> **マルチモーダルAI** — テキスト、画像、音声、動画、構造化データといった複数のモダリティにわたってコンテンツを処理・理解・生成する[[ai-technologies|AIシステム]]、およびそれらのシステムが提起する教育的な問いです。[[ai-education|AI教育]]において、マルチモーダルAIは三つの異なる役割で現れます。[[learners|学習者]]が作成し関わる*学習コンテンツ*として（[[multimodal-learning-genai|マルチモーダル学習]]）、図やグラフを解釈しなければならないチューターシステムの*能力境界*として（[[syal-multimodal-dialogue-stem-2026|マルチモーダルチューリング]]）、そして理解を評価するために用いられる*評価シグナル*として（[[multimodal-item-parameter-estimation-2026|マルチモーダル測定]]）です。
 
 ## 考えるべき問い
 
@@ -52,10 +52,10 @@ AIにおけるマルチモーダリティとは、テキストだけではなく
 
 - **マルチモーダル文脈における[[ai-literacy|AIリテラシー]]**は層をなしています。マルチモーダルなプラットフォームの基礎的な理解、出力の共同制作と[[critical-thinking|批判的評価]]の中間段階、そしてマルチモーダルな活動と評価の設計という上級段階です。([[multimodal-learning-genai|Varga-Atkins, 2026]])
 - **マルチモーダルプロンプティング**それ自体が、要求の高い認識論的な実践です。画像とテキストの両方に対してプロンプトを出す生徒は、「テキストに対するプロンプティングと、絵に対するプロンプティングではプロンプトリテラシーが異なる」ことを発見します — 抽象的な意味を機械可読なマルチモーダルプロンプトへ翻訳するには正確な視覚語彙が必要であり、それがシステムの限界とバイアスを露わにします。([[multimodal-prompting-ai-literacy|Hashemi, 2026]])
-- **マルチモーダル評価**は小論文から、テキスト・画像・音声・動画を組み合わせた成果物へと移行し、教育者は学習者自身の制作を置き換えるのではなく、制作とフィードバックを[[scaffolding|足場かけ]]するためにAIを用います。([[multimodal-learning-genai|Varga-Atkins, 2026]])
+- **マルチモーダル評価**は小論文から、テキスト・画像・音声・動画を組み合わせた成果物へと移行し、教育者は学習者自身の制作を置き換えるのではなく、制作と[[feedback|フィードバック]]を[[scaffolding|足場かけ]]するためにAIを用います。([[multimodal-learning-genai|Varga-Atkins, 2026]])
 - **様態の選択は教育上の判断であり、入れ物ではない。** [[elkington-human-centred-assessment-value-2026|Elkington（2026）]]は、書かれた、口頭の、デジタルの、マルチモーダルな形式のどれを選ぶかが、学習者にとって何が可能になり評価者に何が見えるようになるかを決めると論じ、様態間の統制された選択を、管理上の細部ではなく生成的な制約として数えています。
-- **学習者のマルチモーダル制作を批判的思考の足場かけとすることには、トレードオフが伴います。** [[lu-ai-multimodal-writing-critical-thinking-2026|Lu et al.（2027）]]は、小学校高学年の生徒に書かれた物語をAI生成画像と短編動画に変えることが、解釈、分析、評価、説明における持続的な向上を支えた — しかし推論においてはそうでなかったことを示しています。視覚表現が物語の意味を明示的にしたため、生徒はテキストだけから暗黙の意味を推論する必要性が低くなったと報告しました。推論の機会を回復したのは、マルチモーダルツールではなく仲間との協働でした。したがって、意味形成のパートナーとしてのマルチモーダルAIの価値は次元依存的であり、外在化が短絡してしまう推論的な作業と[[self-regulated-learning|自己調整的な]]作業を意図的に再導入する[[learning-design|指導設計]]に依存します。
-- **批判的なAIリテラシーとしての学習者のマルチモーダル[[composition|制作]]。** [[burriss-multimodal-composition-critical-ai-literacy-2026|Burriss et al.（2026）]]は、22人の11年生が自ら選んだAIの[[ethics|倫理]]課題 — 学校が管理するノートパソコンと電子「ホールパス」を通じた監視、[[privacy|インフォームド・コンセント]]、そして懲罰的なアルゴリズム的告発 — について制作した90秒から3分の公共サービス告知ビデオを、動く映像・音響・テキスト・生徒自身の身体にわたる制作によって実現される[[critical-ai-literacy|批判的なAIリテラシー]]として分析しています。7本の作品すべてで、害はツール単独ではなく人間と機械の絡み合いから生じるものとして描かれ（擬人化された「AIストーカー」は7本中3本で人間の俳優が演じました）、ユニット終了時の18件の回答のうち15件は、制作がAI倫理についての理解を変えたと述べました。著者らは、マルチモーダルな成果物が批判的な力量を*実証*すると同時に*伝達*もすると論じています — 生産的な成果物、省察、市民的議論は、テキストのみのリテラシーが構造的に見落とす[[assessment|評価]]の証拠として機能しうるのです。
+- **学習者のマルチモーダル制作を批判的思考の足場かけとすることには、トレードオフが伴います。** [[lu-ai-multimodal-writing-critical-thinking-2026|Lu et al.（2027）]]は、小学校高学年の生徒に書かれた物語をAI生成画像と短編動画に変えることが、解釈、分析、評価、説明における持続的な向上を支えた — しかし推論においてはそうでなかったことを示しています。視覚表現が物語の意味を明示的にしたため、生徒はテキストだけから暗黙の意味を推論する必要性が低くなったと報告しました。推論の機会を回復したのは、マルチモーダルツールではなく仲間との[[collaborative-learning|協働]]でした。したがって、意味形成のパートナーとしてのマルチモーダルAIの価値は次元依存的であり、外在化が短絡してしまう推論的な作業と[[self-regulated-learning|自己調整的な]]作業を意図的に再導入する[[learning-design|指導設計]]に依存します。
+- **批判的なAIリテラシーとしての学習者のマルチモーダル[[composition|制作]]。** [[burriss-multimodal-composition-critical-ai-literacy-2026|Burriss et al.（2026）]]は、22人の11年生が自ら選んだAIの[[ethics|倫理]]課題 — 学校が管理するノートパソコンと電子「ホールパス」を通じた監視、[[privacy|インフォームド・コンセント]]、そして懲罰的なアルゴリズム的告発 — について制作した90秒から3分の公共サービス告知ビデオを、動く映像・音響・テキスト・生徒自身の身体にわたる制作によって実現される[[critical-ai-literacy|批判的なAIリテラシー]]として分析しています。7本の作品すべてで、害はツール単独ではなく人間と機械の絡み合いから生じるものとして描かれ（擬人化された「AIストーカー」は7本中3本で人間の俳優が演じました）、ユニット終了時の18件の回答のうち15件は、制作がAI倫理についての理解を変えたと述べました。著者らは、マルチモーダルな成果物が批判的な力量を*実証*すると同時に*伝達*もすると論じています — 生産的な成果物、[[reflection|省察]]、市民的議論は、テキストのみのリテラシーが構造的に見落とす[[assessment|評価]]の証拠として機能しうるのです。
 
 ### 2. マルチモーダルチューリングと能力境界
 
@@ -87,10 +87,10 @@ LLMを基盤とするチューターが、グラフ、力の図、模式図、�
 - **手書きの[[chemistry-education|化学]]のマルチモーダル採点は、形式依存的である能力境界を露わにします。** [[cvengros-grading-handwritten-chemistry-ai-2026|Cvengros & Kortemeyer]]は、296人の生徒の手書きによる一般化学の期末試験を、マルチモーダルで推論するLLMを用いて、[[rubrics|ルーブリック]]画像と1ページずつ照合して採点しました。テキストによる解答と化学反応式は確実に採点されました（正規化F1が最高）が、作図とグラフ化は*ランダムより悪く* — 背景のグリッドがAIの視覚を視覚的に妨害し、科学的な図や化学構造式の解釈は依然として困難です — これは、マルチモーダルAIの視覚が表現の多い作業に対して頑健ではないことを裏付けており、図的な項目については[[human-in-the-loop-ai|人間への委譲]]とともに用いるのが最善です（[[cvengros-grading-handwritten-chemistry-ai-2026|Cvengros et al., 2026]]）。
 - **構成要素の認識と比較判定は、分離可能なスキルです。** [[cfes-p24-multimodal-slide-auditing-2026|Ma et al.（2026）]]は、六つのマルチメディア学習の原理を可逆的なスライド編集と視覚的等価性のあるシャム統制として表現し、両モデルがすべての操作、原理、修復を再現したこと（8/8）を発見しましたが、重大度の較正は完全に失敗しました（0/8）— 総合スコアではどの層が失敗するかが隠れてしまうでしょう。
 - **公平性の向上は、実在化するように検証されうるものです。** マルチモーダルな注意推定器は視覚のみのベースラインをわずかに上回ったにすぎず、その性別を対象としたMAEギャップ正則化器は検証ギャップを0.02から0.005に削減したにもかかわらず、ホールドアウトされた被験者におけるギャップと最悪群エラーを増大させました — そのため、展開前にサブグループを意識した被験者レベルの反復検証が必要です（[[student-attention-estimation-fairness-2026|Fragkiadakis et al., 2026]]）。
-- **マルチモーダル採点は、項目レベルの採点が遅れている場合でも、選抜の結果を再現しうます。** 10,364ページの手書きによるオリンピックおよび大学の答案を採点したところ、あるLLMは合計点で試験官と一致し（r = 0.93–0.96）、同じ5人の生徒をオリンピックチームに選びましたが、部分一致は70%に達しました：記録用の採点者ではなく、二次読者の証拠が必要です（[[ai-grading-handwritten-physics-2026|Pathak et al., 2026]]）。
+- **マルチモーダル採点は、項目レベルの採点が遅れている場合でも、選抜の結果を再現しうます。** 10,364ページの手書きによるオリンピックおよび[[higher-ed|大学]]の答案を採点したところ、あるLLMは合計点で試験官と一致し（r = 0.93–0.96）、同じ5人の生徒をオリンピックチームに選びましたが、部分一致は70%に達しました：記録用の採点者ではなく、二次読者の証拠が必要です（[[ai-grading-handwritten-physics-2026|Pathak et al., 2026]]）。
 - **図の生成は、解決されたものではなく能力のフロンティアです。** マルチモーダル出力を採点する15,246問の物理学ベンチマークでは、構造化された物理学の図を合成または編集することは、解答することよりも困難であることが判明し、主要なモデルは厳格な習熟度で70%を下回りました — これは視覚的な*制作*が視覚的な*理解*に遅れているという証拠です（[[omniphys-multimodal-physics-benchmark-2026|Chen et al., 2026]]）。
 
-マルチモーダリティには第二の意味があります。コンテンツからではなく、学習者の身体から信号を融合するという意味です。視線追跡、EEG、皮膚電気活動、心拍変動、カメラの姿勢が、注意、関与、認知的負荷の推定に供されます。そのセンシングの流れは[[sensor-and-gaze-analytics|センサーと視線分析]]にあり、その妥当性と同意の問題は、マルチモーダルなコンテンツが提起する問題とは異なります。
+マルチモーダリティには第二の意味があります。コンテンツからではなく、学習者の身体から信号を融合するという意味です。視線追跡、EEG、皮膚電気活動、心拍変動、カメラの姿勢が、注意、関与、[[cognitive-load-theory|認知負荷]]の推定に供されます。そのセンシングの流れは[[sensor-and-gaze-analytics|センサーと視線分析]]にあり、その妥当性と同意の問題は、マルチモーダルなコンテンツが提起する問題とは異なります。
 
 ## 言語学習とアクセシブルな学習のためのマルチモーダルAI
 
@@ -103,8 +103,12 @@ LLMを基盤とするチューターが、グラフ、力の図、模式図、�
 3. **人間の意味形成を保全する。** マルチモーダルAIは、学習者自身によるモードにわたる意味の構築と評価を、置き換えるのではなく増強すべきです。([[multimodal-learning-genai|Varga-Atkins, 2026]])
 4. **評価をマルチモーダルな妥当性へ拡張する。** AIがマルチモーダルな成果物を採点または生成する際には、[[assessment-validity|評価の妥当性]]、バイアス、信頼性を検討しなければなりません。([[multimodal-item-parameter-estimation-2026|Ormerod and Kim, 2026]])([[ai-ed-evaluation|AI教育の評価（AI ed evaluation）]])
 5. **公平性とプライバシーに注意する。** 画像が豊富な問題における信頼性の低い支援と、マルチモーダルなセンシングのデータ要求は、どちらも公平性とプライバシーの含意を伴います。([[syal-multimodal-dialogue-stem-2026|Syal, 2026]])([[privacy-aware-classroom-incident-recognition-2026|Parmar et al., 2026]])
-6. **パイプラインをコンテンツに合わせる。** サイバーセキュリティの実験支援システムのマルチモーダルLLMは、視覚的に密度の高いスライドをよりよく処理しましたが、OCRとLLMのパイプラインは、テキスト中心のスライドで大幅に低い計算コストで同等の教育的価値を提供しました。([[genai-cybersecurity-ocr-multimodal-instruction-2025|Patel et al.（2025）]])
+6. **パイプラインをコンテンツに合わせる。** サイバーセキュリティの実験支援システムのマルチモーダルLLMは、視覚的に密度の高いスライドをよりよく処理しましたが、[[ocr-handwriting-recognition|OCR]]と言語モデルの組み合わせは、テキスト中心のスライドで大幅に低い計算コストで同等の教育的価値を提供しました。([[genai-cybersecurity-ocr-multimodal-instruction-2025|Patel et al., 2025]])
 7. **複数の流れを集めることは、それらを統合することではない。** [[embodied-learning|身体化された学習]]のための AI に関する 23 研究のレビューは、マルチモーダルな仕事を 3 つの水準——並行して集められた流れ、共有されたタイムラインに揃えられた流れ、学習者の状態を推定する 1 つのモデルの中で融合された流れ——に分類し、ほとんどの研究を最初の水準に置きました。画像とテキスト、あるいは動作とテキストを、それらを決して結びつけることなく対にしていたのです。ある研究は事後的に顔の感情、視線、顔検出を揃えました。融合に最も近づいたのは、リストバンドと骨格の信号からマルコフ過程で結合状態をモデル化したもので、学習者が受け取るフィードバックに情報を与えるのではなく、セッションの後に走りました。レビューされたどのシステムも、使用中に入力を融合していませんでした（[[kim-ai-embodied-learning-review-2026|Kim and Han (2026)]]）。
+
+## 実践への含意
+
+教員は、図の多いチュータリングに視覚的な接地のチェックポイントを設けられます。システムが解く前に、何をどこで見ているかを描写し、学生が誤読を訂正する形です。評価設計者は、図やグラフのマルチモーダル採点がランダムを下回る一方でテキストの解答は信頼でき採点できるため、図の項目を人間のレビューに回し、最終評点を教員が持つことができます。カリキュラム設計者は、AI支援が最も弱い箇所を示せます。画像の豊富な問題では正確さが落ちるからです。教員養成者は、様態に固有のプロンプティングを教えられます。様態をまたぐ一貫性と、生成された視覚・音声出力の批判的評価を含みます。研究者は、コースが実際に使う画像について、次元の水準でマルチモーダルツールを検証でき、モデル全体の集約されたベンチマークスコアを持ち込む代わりになります。管理者は、教室センシングを採用する前に、同意とプライバシーの検討を求められます。その妥当性と同意の問題は、マルチモーダルなコンテンツが提起するものとは異なるからです。
 
 ## よくある誤解
 
@@ -115,3 +119,6 @@ LLMを基盤とするチューターが、グラフ、力の図、模式図、�
 **「マルチモーダルな能力は一本のはしごなので、総合で最良のモデルが画像の多い課題にも最良である。」** 能力は課題に特有であり、一般的な[[benchmark|ベンチマーク]]で先頭に立つモデルが力の図では後れを取ることがあります。画像の多い学科で関連する試験は、意味を図に埋め込んだものです。
 
 **「テキストのみのチュータリングの限界は厄介事であり、[[curriculum-design|カリキュラム]]の問題ではない。」** 図が問題そのものである学科、すなわち物理学、化学、幾何、工学、医学では、テキストのみのチューターの能力境界は、評価される内容の縁ではなく中ほどを横切ります。
+
+
+**「モデルは答えを正しく得たのだから、問題を正しく読んだはずだ。」** 同じ問題を、きれいなデジタルコピーと学生のスマホ写真として提示します。モデルには、どちらの版を解く前にも、どの記号が互いに対応するかを示すよう求めます。[[gao-homework-in-the-wild-mllm-perception-2026|Gao and colleagues]]は、モデルが写真の中の空間的な関係をしばしば誤読することを見出しました。

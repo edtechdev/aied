@@ -2,7 +2,7 @@
 connected_resources: [matt-pocock-skills]
 title: 자기주도 학습
 created: "2026-08-20T06:35:00-04:00"
-updated: "2026-12-10T20:41:48-05:00"
+updated: "2026-12-20T03:18:51-05:00"
 type: concept
 foundations: [agency]
 pedagogy: [lifelong-learning, motivation, self-efficacy, self-regulated-learning]
@@ -10,7 +10,7 @@ technology: [generative-ai]
 level: [higher ed, adult learning]
 confidence: high
 translation_of: concepts/self-directed-learning
-source_updated: "2026-12-09T12:30:00-05:00"
+source_updated: "2026-12-16T17:44:59-05:00"
 translation_note: "영어 페이지의 자동 번역이며, 아직 원어민의 검수를 받지 않았습니다."
 contributors: [editor]
 ai_assist:
@@ -28,7 +28,7 @@ connected_articles: [scherer-self-directed-genai-use-secondary-2026, genai-thoug
 
 *영어 페이지의 자동 번역이며, 아직 원어민의 검수를 받지 않았습니다.*
 
-> **자기주도 학습(SDL)** — 학습자가 자신의 학습 필요를 진단하고, 목표를 세우고, 자원을 파악하고, 전략을 선택하여 실행하고, 결과를 평가하는 일을 주도적으로 떠맡는 과정으로, 흔히 제한된 외적 구조 속에서 이루어집니다. AI 시대에 SDL은 핵심 산출물이면서(AI의 사용이 학습자가 자신의 학습을 스스로 이끌어 갈 역량을 뒷받침합니까, 아니면 그것을 잠식합니까?) 동시에 취약점입니다(생성형 AI의 편의가 SDL이 요구하는 자율성과 [[self-efficacy|자기효능감]] 자체를 약화시킬 수 있습니다).
+> **자기주도 학습(SDL)** — [[learners|학습자]]가 자신의 학습 필요를 진단하고, 목표를 세우고, 자원을 파악하고, 전략을 선택하여 실행하고, 결과를 평가하는 일을 주도적으로 떠맡는 과정으로, 흔히 제한된 외적 구조 속에서 이루어집니다. AI 시대에 SDL은 핵심 산출물이면서(AI의 사용이 학습자가 자신의 학습을 스스로 이끌어 갈 역량을 뒷받침합니까, 아니면 그것을 잠식합니까?) 동시에 취약점입니다(생성형 AI의 편의가 SDL이 요구하는 자율성과 [[self-efficacy|자기효능감]] 자체를 약화시킬 수 있습니다).
 
 ## 생각해 볼 질문들
 
@@ -48,16 +48,17 @@ connected_articles: [scherer-self-directed-genai-use-secondary-2026, genai-thoug
 지식베이스의 연구는 GenAI–SDL 관계의 양면을 기록합니다.
 
 - **AI는 SDL을 지원할 수 있습니다.** [[ai-lifelong-learning-policy|AI와 평생 학습]]과 [[self-directed-growth-generative-ai-learning-analytics|GenAI와 학습 분석을 통한 자기주도적 성장]]은 AI 도구가 독립적 탐구를 [[scaffolding|비계처럼 떠받치고]], 요청에 따른 자원을 제공하며, 학습 경로를 개인화하여 학습자의 자율성을 강화할 수 있다는 것을 보여 줍니다. 생성형 AI의 교육적 결과에 관한 [[genai-educational-outcomes-meta-analysis|메타분석적 근거]]와 [[conversational-ai-informal-learning|비형식 학습에서의 대화형 AI]]는 AI가 학습자가 주도하는 자원으로 쓰일 때 긍정적 잠재력이 있음을 시사합니다.
-- **학습자는 신탁이 아니라 생각하는 동료를 원합니다.** 면접한 성인 학습자들은 AI가 답을 공급하기보다 성찰을 촉진하고 검증하기를, 그리고 [[recommender-systems-and-learning-paths|학습 경로]]를 규정하기보다 스스로 통제할 수 있게 두기를 원했습니다([[kim-ai-andragogy-2026|Kim et al. (2026)]]).
+- **교사가 매개하는 비계는 SDL을 보장하지 않으면서 구조화할 수 있습니다.** Lee et al. (2026)은 싱가포르 중등 교사 여섯 명에 대한 1년간의 질적 다중 사례 연구를 통해 CRAFT를 개발했습니다([[lee-craft-scaffolding-self-directed-learning-2026|Lee et al., 2026]]). 그 다섯 단계 — Content, Response, AI and peers, Fusion, reflecT — 는 목표 설정, 아이디어 생성, 피드백을 구조화했지만, 메타인지와 성찰은 의도적인 교사 매개 없이는 덜 발달한 채 남았습니다.
+- **학습자는 신탁이 아니라 생각하는 동료를 원합니다.** 면접한 성인 학습자들은 AI가 답을 공급하기보다 [[reflection|성찰]]을 촉진하고 검증하기를, 그리고 [[recommender-systems-and-learning-paths|학습 경로]]를 규정하기보다 스스로 통제할 수 있게 두기를 원했습니다([[kim-ai-andragogy-2026|Kim et al. (2026)]]).
 - **목표 선택을 위임하는 것은 그것을 지원하는 것과 다릅니다.** 이 페이지는 목표를 세우는 일을 학습자의 핵심 행위로 다루며, 벤치마크 근거는 모형이 그것을 다르게 한다고 말합니다. 인간 175명과 비교해 GPT-5, Claude Sonnet 4.5, Qwen3 32B는 이전 목표를 시행의 0.93, 0.93, 0.94에서 다시 선택했으며, 사람은 0.54 ± 0.18이었습니다. 목표 엔트로피는 0.12에서 0.20인 반면 사람은 1.67 ± 0.14였고, 사고 연쇄와 페르소나 프롬프트는 격차를 좁히지 못했습니다. 다음에 무엇을 배울지 제안하는 시스템은 그것이 대신하는 학습자보다 더 좁은 탐색을 재현합니다([[llm-goal-selection-self-directed-learning-2026|Molinaro 등, 2026]]).
 
 - **무분별한 사용은 SDL을 약화시킵니다.** [[genai-thoughtless-use-self-directed-learning-2026|Zhao & Gu (2026)]]는 **GenAI의 무분별한 사용** — AI 산출물을 비판적 평가 없이 받아들이는 것 — 이 [[undergraduate-education|학부생]]의 SDL에 직접적으로, 그리고 [[self-efficacy|자기효능감]]과 [[motivation|동기]]의 잠식을 통해서도 유의미한 해를 끼친다는 것을 보여 줍니다(모형이 SDL 분산의 75.3%를 설명했습니다. TUGA β = −0.42). 동기에 대한 부정적 효과는 남학생에게서, 자기효능감에 대한 부정적 효과는 여학생에게서 더 강했습니다. 이것은 지식베이스에 기록된 더 넓은 [[cognitive-offloading|과의존]] 위험과 연결됩니다.
 
-- **답하는 것과 확인하는 것 사이의 비용 격차가 그 흐름의 기제로 제안됩니다.** Wang(2026)은 한 인터페이스가 답 획득을 거의 무료로 만드는 반면 검증은 비싸게 남는다고 주장하며, 그 차이를 상호작용 비용 비대칭이라 부릅니다 — 같은 과제 안에서 비교된 시간, 조작, 주관적 노력입니다([[wang-genai-self-directed-learning-hci-2026|Wang, 2026]]). 이 논문은 자체 데이터 없이 31개 출처를 다룬 서사적 검토이며, 세 가지 반증 가능한 명제를 제안합니다. 검증에 대한 기대 비용이 높을수록 검증 없는 채택이 늘고, 인터페이스에 내장된 출처 찾기가 이후 AI 없이 하는 수행을 개선하며, 평가 규칙이 그 선택을 조절한다는 것입니다. 그 귀결은 침식이 학습자의 확인 의향에만 있는 것이 아니라 인터페이스와 채점 규칙에 있다는 것입니다.
+- **답하는 것과 확인하는 것 사이의 비용 격차가 그 흐름의 기제로 제안됩니다.** Wang(2026)은 한 인터페이스가 답 획득을 거의 무료로 만드는 반면 검증은 비싸게 남는다고 주장하며, 그 차이를 상호작용 비용 비대칭이라 부릅니다 — 같은 과제 안에서 비교된 시간, 조작, 주관적 노력입니다([[wang-genai-self-directed-learning-hci-2026|Wang, 2026]]). 이 논문은 자체 데이터 없이 31개 출처를 다룬 서사적 검토이며, 세 가지 반증 가능한 명제를 제안합니다. 검증에 대한 기대 비용이 높을수록 검증 없는 채택이 늘고, 인터페이스에 내장된 출처 찾기가 이후 AI 없이 하는 수행을 개선하며, [[assessment|평가]] 규칙이 그 선택을 조절한다는 것입니다. 그 귀결은 침식이 학습자의 확인 의향에만 있는 것이 아니라 인터페이스와 채점 규칙에 있다는 것입니다.
 
-- **범용 도구는 자기주도적 학습 보조 수단으로 쓰입니다.** 저소득 및 중간소득 국가 전반의 [[medical-education|의학 및 보건 전문직 교육]]에서 AI를 다룬 범위 검토에서, 중하위 및 중상위 소득 국가의 학습자들은 자기주도 학습, 사례 시나리오 분석, 문항 생성, 언어 과제, 교육적 의사소통에 ChatGPT, Google Bard, Perplexity를 사용했습니다([[ma-ai-medical-education-lmic-2026|Ma et al. (2026)]]). 저소득 국가의 학습자들은 과제, 시험 준비, 학술 글쓰기를 위해 Snapchat AI 같은 접근 가능한 대화형 도구를 찾았습니다.
+- **범용 도구는 자기주도적 학습 보조 수단으로 쓰입니다.** 저소득 및 중간소득 국가 전반의 [[medical-education|의학 및 보건 전문직 교육]]에서 AI를 다룬 [[meta-analysis-systematic-review|범위 검토]]에서, 중하위 및 중상위 소득 국가의 학습자들은 자기주도 학습, 사례 시나리오 분석, 문항 생성, 언어 과제, 교육적 의사소통에 ChatGPT, Google Bard, Perplexity를 사용했습니다([[ma-ai-medical-education-lmic-2026|Ma et al. (2026)]]). 저소득 국가의 학습자들은 과제, 시험 준비, 학술 글쓰기를 위해 Snapchat AI 같은 접근 가능한 대화형 도구를 찾았습니다.
 
-- **대규모에서의 무지도 사용.** 독일 중등학교 136곳의 학생 4,062명을 대상으로 한 연구에서 과제 완수형과 학습 지향형 GenAI 사용은 한 학년 동안 모두 늘었고(d = 0.35와 0.33), 도구를 전혀 쓰지 않은 학생은 5%뿐이었습니다. 낮은 사전 성취는 여섯 교과 모두에서 이후의 더 많은 사용을 예측했지만, 어느 형태의 사용도 이후 성취를 예측하지 못했습니다([[scherer-self-directed-genai-use-secondary-2026|Scherer 등(2026)]]).
+- **대규모에서의 무지도 사용.** 독일 [[k-12|중등학교]] 136곳의 학생 4,062명을 대상으로 한 연구에서 과제 완수형과 학습 지향형 GenAI 사용은 한 학년 동안 모두 늘었고(d = 0.35와 0.33), 도구를 전혀 쓰지 않은 학생은 5%뿐이었습니다. 낮은 사전 성취는 여섯 교과 모두에서 이후의 더 많은 사용을 예측했지만, 어느 형태의 사용도 이후 성취를 예측하지 못했습니다([[scherer-self-directed-genai-use-secondary-2026|Scherer 등(2026)]]).
 
 - **인지적 전가와 위임.** [[andragogy-cognitive-delegation-genai-2026|성인교육학과 인지적 위임]]과 [[learning-by-chatting-genai-impact|GenAI와의 대화를 통한 학습]]은 학습자가 SDL이 요구하는 노력이 드는 처리를 우회하는 방식으로 인지적 작업을 AI에 위임할 수 있음을 검토합니다 — 달리 말하면 자율성을 지원하는 도구의 실패 양식입니다. [[critical-thinking-genai-scaffolding|GenAI로 비판적 사고를 비계처럼 떠받치기]]와 [[test-driven-ai-assisted-learning|테스트 주도 AI 지원 학습]]은 더 생산적인 설계를 모델링합니다.
 
@@ -67,7 +68,7 @@ SDL이 학습자가 주도하는 방향을 강조하기 때문에, 그것을 보
 
 ## 연구 기반 학습을 위한 AI 추출 비계
 
-- **연구 기반 학습을 위한 비계로서의 AI 추출.** An과 동료들(2026)은 연구 간행물을 구조화되고 추적 가능한 자료 집합으로 변환하는 AI 기반 정보 추출 시스템을 설계하여, [[stem-education|STEM]]에서 학부 논문 완성을 지원합니다. 이것은 증거-주장 관계를 검사할 수 있게 하면서 저수준의 자료 처리 부담을 줄이는 **인식론적 비계**로 자리매김됩니다. 80개의 문서에 걸친 20명의 학생 [[mixed-methods-research|혼합 방법]] 파일럿에서, 학생들은 목표로 한 매개변수의 90% 이상을 추출했고, [[self-report-measures|자기 보고된]] 문헌 검토 시간은 약 65% 감소했으며, 영향력 있는 변수를 파악하는 능력은 50% 향상되었습니다 — 이는 [[generative-ai|AI]]가 인지적 부하를 일상적인 요약이 아니라 고차원적이고 자기주도적인 연구 추론 쪽으로 재균형 잡을 수 있다는 생각을 뒷받침합니다.
+- **연구 기반 학습을 위한 비계로서의 AI 추출.** An과 동료들(2026)은 연구 간행물을 구조화되고 추적 가능한 자료 집합으로 변환하는 AI 기반 정보 추출 시스템을 설계하여, [[stem-education|STEM]]에서 학부 논문 완성을 지원합니다. 이것은 증거-주장 관계를 검사할 수 있게 하면서 저수준의 자료 처리 부담을 줄이는 **인식론적 비계**로 자리매김됩니다. 80개의 문서에 걸친 20명의 학생 [[mixed-methods-research|혼합 방법]] 파일럿에서, 학생들은 목표로 한 매개변수의 90% 이상을 추출했고, [[self-report-measures|자기 보고된]] 문헌 검토 시간은 약 65% 감소했으며, 영향력 있는 변수를 파악하는 능력은 50% 향상되었습니다 — 이는 [[generative-ai|AI]]가 [[cognitive-load-theory|인지적 부하]]를 일상적인 요약이 아니라 고차원적이고 자기주도적인 연구 추론 쪽으로 재균형 잡을 수 있다는 생각을 뒷받침합니다.
 
 ## 실천을 위한 함의
 

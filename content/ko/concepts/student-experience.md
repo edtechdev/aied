@@ -1,7 +1,7 @@
 ---
 title: 학생 경험
 created: "2026-08-09T10:44:35-04:00"
-updated: "2026-12-10T20:18:00-05:00"
+updated: "2026-12-20T03:18:51-05:00"
 type: concept
 foundations: [ai-literacy, cognitive-offloading]
 pedagogy: [well-being]
@@ -11,7 +11,7 @@ level: [higher ed, k 12]
 connected_faqs: [does-ai-help-students-learn, how-ai-impacts-students, ai-anxiety-wellbeing]
 confidence: high
 translation_of: concepts/student-experience
-source_updated: "2026-12-07T09:50:00-05:00"
+source_updated: "2026-12-15T08:33:13-05:00"
 translation_note: "영어 페이지의 자동 번역이며, 아직 원어민의 검수를 받지 않았습니다."
 contributors: [editor]
 ai_assist:
@@ -29,7 +29,7 @@ connected_articles: [shame-guilt-ai-regulation-computing-education, t2i-competen
 
 *영어 페이지의 자동 번역이며, 아직 원어민의 검수를 받지 않았습니다.*
 
-> **학생 경험** — 학습자들이 교육 환경에서 AI 도구를 어떻게 인식하고, 상호작용하고, 영향을 받는가. 지식베이스에 85편이 넘는 글이 있기에, 학생 경험은 [[ai-education|교육에서의 AI]]가 가장 많이 연구된 차원 중 하나입니다. AI는 학생에게 긍정적 방향과 부정적 방향 모두로 영향을 미치며, 같은 도구도 그것이 어떻게 설계되고 사용되는가에 따라 돕기도 하고 해치기도 합니다.
+> **학생 경험** — [[learners|학습자]]들이 교육 환경에서 AI 도구를 어떻게 인식하고, 상호작용하고, 영향을 받는가. 지식베이스에 85편이 넘는 글이 있기에, 학생 경험은 [[ai-education|교육에서의 AI]]가 가장 많이 연구된 차원 중 하나입니다. AI는 학생에게 긍정적 방향과 부정적 방향 모두로 영향을 미치며, 같은 도구도 그것이 어떻게 설계되고 사용되는가에 따라 돕기도 하고 해치기도 합니다.
 
 ## 생각해 볼 질문들
 
@@ -48,8 +48,9 @@ connected_articles: [shame-guilt-ai-regulation-computing-education, t2i-competen
 - **상호작용 양식:** [[tracing-genai-literacy-interaction-patterns|생성형 AI 리터러시 추적하기]]는 학생들이 과제에 걸쳐 AI와 어떻게 참여하는지를 조망합니다. [[misiejuk-cognitive-offloading-prompting-2026|프롬프트 분석]]은 프롬프트 구조를 통해 인지적 참여 수준을 드러냅니다.
 - **동기와 주체성:** [[ai-availability-student-motivation|AI 가용성과 동기]]는 AI를 사용할 수 있다는 것을 아는 것이 학생의 노력을 바꾸는지를 살핍니다. [[aied-unfinished-mission-bypass|AIED의 미완성 사명]]은 [[agency|학습자 주체성]]와 [[motivation|동기]]을 핵심 과제로 틀 짓습니다.
 - **인식과 태도:** [[genai-usage-design-students-survey|생성형 AI 사용 설문조사]]와 [[student-mental-models-genai|정신 모형 연구]]는 학생들이 AI를 어떻게 이해하고 신뢰하는지를 조사합니다.
+- **누구의 사용을 판단하느냐가 판정을 바꿉니다.** Handa et al.(2026)의 약 50만 명 Claude 사용자 설문에서, 학생들이 자신의 AI 사용을 직접 이야기한 사례의 74%가 긍정적이었습니다. 자녀의 사용을 설명한 [[parents-and-families|학부모]]의 62%, 급우의 사용을 설명한 학생들의 34%, 학생의 사용을 설명한 교사들의 14%와 대비됩니다([[handa-half-million-people-want-ai-2026|Handa et al. (2026)]]). 이 격차는 학생 경험이 보고되는 방식에서의 역할 및 관점 효과이지, 학습의 측정된 차이가 아닙니다.
 - **형평성 차원:** 학생 경험은 [[equity-in-ai-education|형평성]]과 교차합니다 — AI 접근과 효과는 학생 집단에 따라 다릅니다.
-- **분량과 범위는 다른 문제입니다.** 2026년에 다섯 친구 세쌍을 다룬 연구 뒤에 있는 고찰은 [[academic-integrity|학문적 진실성]]과 성과가 생성형 AI에 쏟아진 관심의 대부분을 흡수한 반면, 목적, 소속감, 참여, 관계, 자기 존중 — [[well-being|웰빙]] 프레임워크가 대학 생활의 실질로 다루는 조건들 — 은 거의 검토되지 않았음을 발견했습니다. 이 불균형은 실천적으로 중요합니다. 한 강좌가 설계하려는 측면들이 가장 연구가 적고, 근거가 가장 많은 측면들은 평가 정책이 이미 손대고 있는 것들이기 때문입니다([[beckingham-techno-wellbeing-student-experiences-generative-ai-2026|Beckingham et al., 2026]]).
+- **분량과 범위는 다른 문제입니다.** 2026년에 다섯 친구 세쌍을 다룬 연구 뒤에 있는 고찰은 [[academic-integrity|학문적 진실성]]과 성과가 생성형 AI에 쏟아진 관심의 대부분을 흡수한 반면, 목적, [[belonging|소속감]], 참여, 관계, 자기 존중 — [[well-being|웰빙]] 프레임워크가 대학 생활의 실질로 다루는 조건들 — 은 거의 검토되지 않았음을 발견했습니다. 이 불균형은 실천적으로 중요합니다. 한 강좌가 설계하려는 측면들이 가장 연구가 적고, 근거가 가장 많은 측면들은 평가 정책이 이미 손대고 있는 것들이기 때문입니다([[beckingham-techno-wellbeing-student-experiences-generative-ai-2026|Beckingham et al., 2026]]).
 
 ## AI가 학생에게 미치는 영향의 방식들
 
@@ -73,7 +74,7 @@ AI는 인지적, 동기적, [[affective-computing|정서적]], 정체성, 사회
 ### 정서적·웰빙 영향
 
 - **긍정적:** AI는 부담이 낮은 주문형 도움을 제공하고 질문을 하는 것에 대한 불안을 줄여, [[well-being|웰빙]]과 자신감을 지원할 수 있습니다.
-- **부정적:** AI 사용은 [[anxiety-and-stress|불안과 스트레스]]와 연관됩니다. 대체될지 모른다는 두려움, 불확실한 평가, 뒤처지지 않으려는 압박을 포함해서요. [[kim-ai-anxiety-comprehensive-analysis|AI 불안에 관한 종합 분석]]과 [[aivaluate-anxiety-assessment-2026|AIvaluate]] 같은 연구가 이 정서적 대가를 기록합니다. AI 사용을 둘러싼 [[shame-guilt-ai-regulation-computing-education|수치심과 죄의식]]은 숨기고 선택적으로 공개하게 만들어, 정직한 참여와 [[social-emotional-learning|사회정서적]] 웰빙을 해칠 수 있습니다. 이러한 압박은 적혀 있기보다 지역적이고 사회적입니다. [[social-norms-ai-use|AI 사용의 사회 규범]]을 보십시오. 평가 조건은 나름의 압박을 더합니다. [[harerimana-remote-proctoring-nursing-scoping-2026|간호 평가에서 원격 감독에 관한 범위 검토]]는 학생들이 연결성과 부정행위로 오해받을지 모른다는 점에 불안해하고, 감독 앱의 초보 사용자가 그것을 불안을 유발한다고 묘사하며 감시받는 동안 집중하기 어렵다고 보고하고, 준비 자료에도 불구하고 약 5분의 1이 브라우저 확장이나 연결 실패를 겪었음을 발견합니다.
+- **부정적:** AI 사용은 [[anxiety-and-stress|불안과 스트레스]]와 연관됩니다. 대체될지 모른다는 두려움, 불확실한 [[assessment|평가]], 뒤처지지 않으려는 압박을 포함해서요. [[kim-ai-anxiety-comprehensive-analysis|AI 불안에 관한 종합 분석]]과 [[aivaluate-anxiety-assessment-2026|AIvaluate]] 같은 연구가 이 정서적 대가를 기록합니다. AI 사용을 둘러싼 [[shame-guilt-ai-regulation-computing-education|수치심과 죄의식]]은 숨기고 선택적으로 공개하게 만들어, 정직한 참여와 [[social-emotional-learning|사회정서적]] 웰빙을 해칠 수 있습니다. 이러한 압박은 적혀 있기보다 지역적이고 사회적입니다. [[social-norms-ai-use|AI 사용의 사회 규범]]을 보십시오. 평가 조건은 나름의 압박을 더합니다. [[harerimana-remote-proctoring-nursing-scoping-2026|간호 평가에서 원격 감독에 관한 범위 검토]]는 학생들이 연결성과 부정행위로 오해받을지 모른다는 점에 불안해하고, 감독 앱의 초보 사용자가 그것을 불안을 유발한다고 묘사하며 감시받는 동안 집중하기 어렵다고 보고하고, 준비 자료에도 불구하고 약 5분의 1이 브라우저 확장이나 연결 실패를 겪었음을 발견합니다.
 
 ### 정체성 영향
 
@@ -84,11 +85,11 @@ AI는 인지적, 동기적, [[affective-computing|정서적]], 정체성, 사회
 
 - **부정적:** AI는 [[academic-integrity|학문적 부정행위]]의 새로운 형태(AI가 쓴 에세이, 허가받지 않은 과제 완수)를 가능하게 하여, [[reduce-ai-cheating|탐지와 억제]]에 관한 논쟁을 부추깁니다. 이것은 [[equity-in-ai-education|형평성]]과 상호작용합니다. AI 도구에 대한 불평등한 접근과 이해는 학생 사이 격차를 넓힐 수 있습니다.
 
-- **어떤 사용이 부정행위로 간주되는지는 학문 분야에 달려 있습니다.** 89개 연구에 대한 [[meta-analysis-systematic-review|체계적 고찰]]에서 [[stem-education|STEM]] 학생들은 AI가 수행을 향상시킨다는 데 순동의 +42%를 보인 반면, [[humanities-education|인문학]] 학생들은 AI 사용이 부정행위를 구성한다는 데(+44%)와 윤리적 우려를 제기한다는 데(+58%) 가장 높은 순동의를 보였습니다([[ai-tools-academic-work-cheating-2026|Padhy (2026)]]). 따라서 한 강좌의 진실성 문제는 고정된 기준이 아니라 부분적으로 학문적 판단이며, 학생들이 마주치는 규칙이 정책만큼이나 학과에 따라 달라지는 이유입니다.
+- **어떤 사용이 부정행위로 간주되는지는 학문 분야에 달려 있습니다.** 89개 연구에 대한 [[meta-analysis-systematic-review|체계적 고찰]]에서 [[stem-education|STEM]] 학생들은 AI가 수행을 향상시킨다는 데 순동의 +42%를 보인 반면, [[humanities-education|인문학]] 학생들은 AI 사용이 부정행위를 구성한다는 데(+44%)와 [[ethics|윤리적]] 우려를 제기한다는 데(+58%) 가장 높은 순동의를 보였습니다([[ai-tools-academic-work-cheating-2026|Padhy (2026)]]). 따라서 한 강좌의 진실성 문제는 고정된 기준이 아니라 부분적으로 학문적 판단이며, 학생들이 마주치는 규칙이 정책만큼이나 학과에 따라 달라지는 이유입니다.
 
 - **긍정적/건설적:** AI는 [[authentic-assessment|진정한]], [[process-oriented-assessment|과정 지향적]] 평가와 [[reflection|성찰적 실천]]을 지원할 수 있습니다([[pedlow-genai-selfassessment-2026|안내된 자기평가]] 등). 이것은 진실성 문제를 [[ai-literacy|AI 리터러시]]와 책임의 기회로 돌립니다.
 
-학생들이 진실성에 대해 하는 이야기는 부정행위 틀이 시사하는 것보다 덜 확정적입니다. [[mulisa-students-genai-integrity-perspectives-2026|Mulisa and Mezgebu (2026)]]는 에티오피아의 한 대학에서 학부생 27명을 인터뷰하여 학생 집단이 스스로에게 갈라져 있음을 발견했습니다. 거의 모두가 생성형 AI를 사용하거나 동료가 사용하는 것을 보았고 대다수가 그것이 성취를 높였다고 평가했으며, 소수는 과제에서의 사용을 명백한 비행이라고 불렀고, 가장 날카롭고 널리 공유된 불만은 공정성이었습니다 — 정직하게 일한 학생들 위로 AI 사용자가 점수를 따내는 것, 일부는 그것이 자신들의 성실감을 죽인다고 표현하고, 한 참가자는 "우리가 AI 사용으로 이득을 보고 있는지 고통받고 있는지" 확신하지 못했습니다. 절차 쪽도 중요합니다. [[munoz-misconduct-allegation-evidence-2026|Munoz et al. (2026)]]는 생성형 AI 비행 사건 1,162건을 코딩하여 가장 흔히 인용되는 증거 — 탐지기 출력, 유사도 보고서, AI 전형적 내용 양식 — 이 가장 약한 입증 가치를 지닌다는 사실과, 파이프라인에 최소 증거 임계값이 없어 사건이 빈약한 학생들이 항소 쪽으로 밀려났음을 발견했습니다. 지나치게 포괄적인 정의는 그 노출을 넓힙니다. [[wright-transcription-not-generation-2026|Wright (2026)]]는 "[[generative-ai|생성형 AI]]"를 겨냥한 금지가 학생이 이미 저술한 작업의 형식만 변환하는 도구까지 잡아챌 수 있음을 보여주는데, 이 지나친 포괄성은 장애를 지닌 학생과 [[equity-in-ai-education|형평성]]에 노출된 학생에게 가장 무겁게 떨어집니다. [[sharma-judgment-visible-genai-assessment-2026|Sharma (2026)]]는 건설적인 출구를 가리킵니다. 진실성을 [[evaluative-judgment|판단]]을 통해 실현되는 [[pedagogy|교수법적]] 실천으로 다루는 것입니다 — 주석이 달린 결정의 흔적, 검증, [[oral-assessment|구두 방어]], 버전 이력 — 감시를 통해 확보되는 순응이 아니라 말입니다.
+학생들이 진실성에 대해 하는 이야기는 부정행위 틀이 시사하는 것보다 덜 확정적입니다. [[mulisa-students-genai-integrity-perspectives-2026|Mulisa and Mezgebu (2026)]]는 에티오피아의 한 [[higher-ed|대학]]에서 [[undergraduate-education|학부생]] 27명을 인터뷰하여 학생 집단이 스스로에게 갈라져 있음을 발견했습니다. 거의 모두가 생성형 AI를 사용하거나 동료가 사용하는 것을 보았고 대다수가 그것이 성취를 높였다고 평가했으며, 소수는 과제에서의 사용을 명백한 비행이라고 불렀고, 가장 날카롭고 널리 공유된 불만은 공정성이었습니다 — 정직하게 일한 학생들 위로 AI 사용자가 점수를 따내는 것, 일부는 그것이 자신들의 성실감을 죽인다고 표현하고, 한 참가자는 "우리가 AI 사용으로 이득을 보고 있는지 고통받고 있는지" 확신하지 못했습니다. 절차 쪽도 중요합니다. [[munoz-misconduct-allegation-evidence-2026|Munoz et al. (2026)]]는 생성형 AI 비행 사건 1,162건을 코딩하여 가장 흔히 인용되는 증거 — 탐지기 출력, 유사도 보고서, AI 전형적 내용 양식 — 이 가장 약한 입증 가치를 지닌다는 사실과, 파이프라인에 최소 증거 임계값이 없어 사건이 빈약한 학생들이 항소 쪽으로 밀려났음을 발견했습니다. 지나치게 포괄적인 정의는 그 노출을 넓힙니다. [[wright-transcription-not-generation-2026|Wright (2026)]]는 "[[generative-ai|생성형 AI]]"를 겨냥한 금지가 학생이 이미 저술한 작업의 형식만 변환하는 도구까지 잡아챌 수 있음을 보여주는데, 이 지나친 포괄성은 장애를 지닌 학생과 [[equity-in-ai-education|형평성]]에 노출된 학생에게 가장 무겁게 떨어집니다. [[sharma-judgment-visible-genai-assessment-2026|Sharma (2026)]]는 건설적인 출구를 가리킵니다. 진실성을 [[evaluative-judgment|판단]]을 통해 실현되는 [[pedagogy|교수법적]] 실천으로 다루는 것입니다 — 주석이 달린 결정의 흔적, 검증, [[oral-assessment|구두 방어]], 버전 이력 — 감시를 통해 확보되는 순응이 아니라 말입니다.
 
 검증은 학생들이 그 질문을 경험하는 방식을 바꿀 수 있습니다. 자신의 작업을 먼저 설명해 달라는 요청은 처음에는 고발로 읽혔지만, 일단 교육과정이 그것을 감시가 아니라 교수법으로 미리 틀 지어 준 뒤에는 학생들이 AI 사용을 더 공개적으로 밝히고 과제를 학습 과제로 다루었습니다. 5–10분의 대화에서였습니다([[best-response-student-ai-dialog-2026|Mandernach, 2026]]).
 
@@ -108,7 +109,7 @@ AI는 인지적, 동기적, [[affective-computing|정서적]], 정체성, 사회
 
 두 학생이 동일한 AI 사용을 서술하면서도 서로 다른 의미를 부여할 수 있습니다. 라틴 아메리카 네 대학의 학부생 20명을 대상으로 한 [[rojas-estrada-zmet-student-perceptions-genai-2026|ZMET 연구]]에서, 학생들은 도구에 세 가지 역할 가운데 하나 — 도구, 대화 상대, 이미 알고 있는 권위 — 를 부여했고, 그 역할에 따라오는 느낌은 행동보다 더 크게 달랐습니다. 시작할 수 있다는 안도감은 선을 넘는다는 불편함과 나란히 있었고, 둘 다 그들이 하는 일을 바꾸지 않았습니다. 방법도 주목할 만합니다. 은유 유도는 빈도에 관한 리커트 문항이라면 평평하게 만들었을 역할 부여를 드러냈습니다.
 
-**종합:** 같은 AI 도구도 설계와 사용에 따라 학생을 뒷받침하거나 잠식할 수 있습니다. 이를 관통하는 안전장치는 AI를 지원에 쓰는 동안([[scaffolding|비계를 대되 대신하지 말 것]]) 인지적으로 중요한 작업을 학습자가 계속하게 하는 것이며, 수행만이 아니라 영향의 전 범위에 주의를 기울이는 것입니다. 하나의 구성은 경험이 시작되는 지점을 옮깁니다. AI가 숙제를 돕는 것이 아니라 교육과정 독서 자체를 생성할 때, 학생들은 자신의 [[curriculum-design|교육과정]]의 감사자가 됩니다. [[sidorkin-ai-generated-course-readings-2026|Sidorkin (2026)]]의 대학원 수업에서 학생들은 생성된 텍스트의 맥락 특수성과 조정 가능성을 가치 있게 여겼고, 75퍼센트가 AI 동반 없이 비교되는 수업보다 더 많이 배웠다고 동의했지만, Wikipedia 링크와 동료 검토 인용이 라벨 없이 같은 목록에 나타났기에 맥락으로부터 출처의 질을 추론해야 했고, 24명의 설문 응답자 중 4명이 의존의 언어를 사용했으며, 그중 한 명은 자신을 "안심과 구조를 위해 AI에 다소 공동의존적"이라고 묘사했습니다.
+**종합:** 같은 AI 도구도 설계와 사용에 따라 학생을 뒷받침하거나 잠식할 수 있습니다. 이를 관통하는 안전장치는 AI를 지원에 쓰는 동안([[scaffolding|비계를 대되 대신하지 말 것]]) 인지적으로 중요한 작업을 학습자가 계속하게 하는 것이며, 수행만이 아니라 영향의 전 범위에 주의를 기울이는 것입니다. 하나의 구성은 경험이 시작되는 지점을 옮깁니다. AI가 숙제를 돕는 것이 아니라 교육과정 독서 자체를 생성할 때, 학생들은 자신의 [[curriculum-design|교육과정]]의 감사자가 됩니다. [[sidorkin-ai-generated-course-readings-2026|Sidorkin (2026)]]의 대학원 수업에서 학생들은 생성된 텍스트의 맥락 특수성과 조정 가능성을 가치 있게 여겼고, 75퍼센트가 AI 동반 없이 비교되는 수업보다 더 많이 배웠다고 동의했습니다. 그러나 Wikipedia 링크와 동료 검토 인용이 라벨 없이 같은 목록에 나타났기에 맥락으로부터 출처의 질을 추론해야 했고, 24명의 설문 응답자 중 4명이 의존의 언어를 사용했으며, 그중 한 명은 자신을 "안심과 구조를 위해 AI에 다소 공동의존적"이라고 묘사했습니다.
 
 학생이 경험하는 가장 긴 호흡의 결과 — 다음 학기에 돌아오는지, 학점을 쌓는지, 졸업하는지 — 는 교수적이라기보다 제도적이며, [[student-support-and-success|학생 지원과 성공]]는 AI 지원이 그것에 어떤 영향을 미치는지를 추적합니다. 과제 완수는 손쉽게 움직이고, 지속과 졸업은 훨씬 덜 움직입니다.
 

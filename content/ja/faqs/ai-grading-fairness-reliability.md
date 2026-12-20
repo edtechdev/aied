@@ -1,11 +1,12 @@
 ---
 title: "AIを使って学生の作品を公平かつ信頼できる形で採点できますか？"
 created: "2026-10-30T16:00:00-04:00"
-updated: "2026-12-02T20:30:00-05:00"
+updated: "2026-12-20T03:18:51-05:00"
 type: faq
 connected_faqs: [redesign-assessment-ai-era, ai-feedback-at-scale, should-we-use-ai-detectors, checking-whether-educational-ai-works, ai-bias-fairness-education]
 connected_videos: [demystifying-ai-grading]
 connected_podcasts: [compressed-to-the-middle]
+connected_concepts: [ocr-handwriting-recognition]
 weight: 84
 technology: [generative-ai, llm, human-in-the-loop-ai]
 assessment: [automated-assessment, assessment-validity, ai-feedback-quality, summative-assessment, feedback]
@@ -13,7 +14,7 @@ methods: [quantitative-research, mixed-methods-research]
 research_method: [experiment, case study]
 audience: [instructors, assessment designers, assessment professionals, administrators]
 level: [higher ed]
-source_updated: "2026-12-02T10:05:00-05:00"
+source_updated: "2026-12-18T11:04:00-05:00"
 translation_of: faqs/ai-grading-fairness-reliability
 translation_note: "英語ページの自動翻訳です。母語話者による確認はまだ行われていません。"
 contributors: [editor]
@@ -73,6 +74,8 @@ ai_assist:
 ## 成績に触れる前に手順を検証する
 
 これを、以前に評価され、適切に保護された提出物——あなたが実際に受け取る回答の幅をカバーするもの——で進めてください。強いもの、弱いもの、境界線上のもの、不完全なもの、異常な構造のもの、そして慣れない言い方で表現された正解です。
+
+**作品がスキャンされる場合は、まず解答の欠落を確認する。** 1つの[[ocr-handwriting-recognition|手書き認識]]システムが、プログラミング試験のあるセットで[[chowdhury-rubric-grading-handwritten-programming-2026|解答の13%を見失ったり配置を誤ったりしました]]。見本の試験の裏に正しい解答を書き、そこへ矢印を引いてください。採点者はその解答に点を与えるでしょうか。学生が0点になる前に、誰が確認するのでしょうか。
 
 **1. 基準を特定し、証拠を求める。** 課題、ルーブリック、採点の規則、そして正当な別解がどう評価を得るかの例を与えてください。特定できる箇所に結びついた、観点ごとの簡潔な根拠を求めます。そのうえで、その根拠を提出物と突き合わせて自分で確認してください。
 

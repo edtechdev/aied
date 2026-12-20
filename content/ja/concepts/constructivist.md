@@ -1,14 +1,14 @@
 ---
 title: 構成主義
 created: "2026-10-10T21:53:11-04:00"
-updated: "2026-12-10T21:10:51-05:00"
+updated: "2026-12-20T03:18:51-05:00"
 type: concept
 foundations: [learning-design]
 pedagogy: [active-learning, collaborative-learning, experiential-learning, learning-theories, scaffolding, self-regulated-learning]
 technology: [generative-ai]
 confidence: high
 translation_of: concepts/constructivist
-source_updated: "2026-12-04T10:35:49-05:00"
+source_updated: "2026-12-15T17:05:00-05:00"
 translation_note: "英語ページの自動翻訳です。母語話者による確認はまだ行われていません。"
 contributors: [editor]
 ai_assist:
@@ -27,7 +27,7 @@ connected_resources: [vibes-diy]
 
 *英語ページの自動翻訳です。母語話者による確認はまだ行われていません。*
 
-> **構成主義(Constructivism)** — 知識は教授者やシステムから受動的に受け取られるのではなく、経験、省察、相互作用を通じて学習者自らによって能動的に構築される、という[[learning-theories|学習理論]]です。[[ai-education|教育におけるAI]]において、構成主義は、AIツールが学習者自身の知識構築 — [[prompt-engineering|プロンプトを出すこと]]、問いを立てること、[[scaffolding|足場をかけること]] — を支えるべきであり、学習者に代わって[[cognitive-offloading|認知的作業]]を行ってはならない、という設計上の確約の根底にあります。([[ai-vocational-education-training-review|Deutscher, 2026]])([[genai-mindtool-generative-learning|Dabbagh and Fake, 2026]])
+> **構成主義(Constructivism)** — 知識は教授者やシステムから受動的に受け取られるのではなく、経験、[[reflection|省察]]、相互作用を通じて[[learners|学習者]]自らによって能動的に構築される、という[[learning-theories|学習理論]]です。[[ai-education|教育におけるAI]]において、構成主義は、AIツールが学習者自身の知識構築 — [[prompt-engineering|プロンプトを出すこと]]、問いを立てること、[[scaffolding|足場をかけること]] — を支えるべきであり、学習者に代わって[[cognitive-offloading|認知的作業]]を行ってはならない、という設計上の確約の根底にあります。([[ai-vocational-education-training-review|Deutscher, 2026]])([[genai-mindtool-generative-learning|Dabbagh and Fake, 2026]])
 
 ## 考えるための問い
 
@@ -61,7 +61,7 @@ connected_resources: [vibes-diy]
 - **現代の[[edtech-platform|教育技術]]への系譜。** Logoの創造的で手を動かす構築の重視は、[[game-based-learning|ゲームに基づく学習]]、[[project-based-learning|プロジェクト基盤型学習]]、[[educational-robotics|ロボティクス]](LEGO Mindstorms、[[cs-education|Scratch]]、プログラマブルブロック)、そしてより広いメイカー運動を支えています。
 - **AIにおける構成主義の遺産。** 構成主義は、AIツールは**構築のための材料** — 学習者が方向づける思考道具と創造的な共構築者 — として機能すべきであり、答えを与える教授者としてではなく機能すべきだという含意を持ちます。これは、生成AIに対するナレッジベースの[[genai-mindtool-generative-learning|思考道具]]という捉え方と、学習過程に対する[[agency|学習者の主体性]]を保つ設計上の確約の直接の祖先です。([[educational-robotics-pathways-2026|McLaughlin, 2026]])
 
-- **GenAI時代の構成主義:コードではなくモデルを書くことで学ぶ。** コードを生成するAIの登場は、構成主義を弱めたのではなく、設計上の対応として*新たに活性化*させました。Gousopoulosの**GenAIによる学ぶためのコード(Code-to-Learn with Generative AI, CtL-GenAI)**フレームワークは、AIと共にソフトウェアを構築する上位中等教育の学生のために、構成主義、認知負荷理論、[[self-regulated-learning|自己調整学習]]、[[icap-framework|ICAP]]関与モデル、[[productive-failure|生産的失敗]]、[[sociocultural-learning|社会文化的]]な足場かけを統合しています。その組織化する主張 — **「AIがコードを書くが、学生がモデルを書く」** — は構築の標的を捉え直します。GenAIがコードを書く統語的な作業を担うとき、学習者の構築は、そのコードが表す*概念的モデル*を構築しデバッグすることへと移るのです。CtL-GenAIはモデル著者性を、観察可能な指標を伴う4つの側面と順序づけられた水準を持つ構成概念として定義し、そのような学習が実際に起きているかどうかを検証するための部分点付きで反証可能な測定モデルを定式化しています。([[code-to-learn-genai-artifact-construction-2026|Gousopoulos, 2026]])([[ai-writes-code-student-writes-model-2026|Gousopoulos, 2026]]) これは、構成主義の古典的な「共有可能な何かを作ってデバッグする」を、学生が作り省察する生成物が単なるソースコードではなく可視化された心的モデルとなるよう更新したものです。そして、主張を実証的に検証可能にするため、理論を明示的な測定プログラムに結びつけています。
+- **GenAI時代の構成主義:コードではなくモデルを書くことで学ぶ。** コードを生成するAIの登場は、構成主義を弱めたのではなく、設計上の対応として*新たに活性化*させました。Gousopoulosの**GenAIによる学ぶためのコード(Code-to-Learn with Generative AI, CtL-GenAI)**フレームワークは、AIと共にソフトウェアを構築する[[secondary-education|上位中等教育]]の学生のために、構成主義、[[cognitive-load-theory|認知負荷理論]]、[[self-regulated-learning|自己調整学習]]、[[icap-framework|ICAP]]関与モデル、[[productive-failure|生産的失敗]]、[[sociocultural-learning|社会文化的]]な足場かけを統合しています。その組織化する主張 — **「AIがコードを書くが、学生がモデルを書く」** — は構築の標的を捉え直します。GenAIがコードを書く統語的な作業を担うとき、学習者の構築は、そのコードが表す*概念的モデル*を構築しデバッグすることへと移るのです。CtL-GenAIはモデル著者性を、観察可能な指標を伴う4つの側面と順序づけられた水準を持つ構成概念として定義し、そのような学習が実際に起きているかどうかを検証するための部分点付きで反証可能な測定モデルを定式化しています。([[code-to-learn-genai-artifact-construction-2026|Gousopoulos, 2026]])([[ai-writes-code-student-writes-model-2026|Gousopoulos, 2026]]) これは、構成主義の古典的な「共有可能な何かを作ってデバッグする」を、学生が作り省察する生成物が単なるソースコードではなく可視化された心的モデルとなるよう更新したものです。そして、主張を実証的に検証可能にするため、理論を明示的な測定プログラムに結びつけています。
 
 こうして構成主義は、学習理論であると同時に批判でもあります。それは、教育の目的は既存の知識構造を再生産することではなく、学習者がそれらを構築し変容させる力を与えられることであると主張します。これは、教育におけるAIが確立された階層を強化するか挑戦するかについて、明確な含意を持つ立場です。
 
@@ -112,12 +112,12 @@ connected_resources: [vibes-diy]
 
 構成主義は、AIリテラシー自体の教え方も形作ります。もし知識が構築されるのなら、AIリテラシーはモデルについて講義することで獲得されるのではなく、AIを能動的に使うこと、批評すること、共に構築すること — 生成物を作り、出力を詰問し、相互作用を省察すること — によって獲得されます。([[hingle-collaborative-ai-literacy-2025|Hingle and Johri, 2025]]) これは、[[ai-literacy|aIリテラシー]]を受動的な知識の体系ではなく、能動的で参加型のコンピテンシーとして位置づけ、構成主義を[[critical-thinking|批判的思考]]と、学習者がAIと出会う際の[[agency|学習者の主体性]]に結びつけます。
 
-## 設計と研究への含意
+## 実践への含意
 
 1. **構築的活動を保つ。** AIは学習者自身の思考に — 促し、問い、支えることで — 足場をかけるべきであり、それを代行すべきではありません。設計者は、道具が学習者の構築的な努力を増やすのか置き換えるのかを問うべきです。([[generative-refusal-ai-tools-for-thought|Kang, 2026]])
 2. **[[icap-framework|ICAP]]のレンズを使う。** ICAPは関与を構築的、相互作用的、能動的、受動的という様式に分類します。AIの相互作用が実際に構築的・相互作用的な様式を引き出しているのか、それとも受動的な消費なのかを評価するためにそれを使いましょう。設計者は、学習目標がそれを正当化する場合、より深い(構築的・相互作用的な)様式を選ぶべきです。([[hingle-collaborative-ai-literacy-2025|Hingle and Johri, 2025]])
 3. **理論と実装を整合させる。** 研究者は、AIが「機能するか」どうかを超えて、それが学習理論を*どう*体現しているかを見るべきであり、名目上は構成主義、実際には行動主義という乖離を確認すべきです。([[ai-vocational-education-training-review|Deutscher, 2026]])
-4. **学習者の主体性と転移を研究する。** 構成主義的な確約は、即時のテストの得点だけでなく、学習者が構築した理解を転移させ、独立に応用できるかどうかを評価することを含意します。([[research-methods-aied|AIED における研究方法]])
+4. **学習者の主体性と転移を研究する。** 構成主義的な確約は、即時のテストの得点だけでなく、学習者が構築した理解を[[transfer-of-learning|転移]]させ、独立に応用できるかどうかを評価することを含意します。([[research-methods-aied|AIED における研究方法]])
 
 ## よくある誤解
 

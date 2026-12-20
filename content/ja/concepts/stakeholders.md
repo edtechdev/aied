@@ -1,14 +1,14 @@
 ---
 title: ステークホルダー
 created: "2026-10-10T22:54:28-04:00"
-updated: "2026-12-10T19:07:59-05:00"
+updated: "2026-12-20T03:18:51-05:00"
 type: concept
 foundations: [ai-literacy, learning-design, teacher-role]
 audience: [instructors, learners, administrators]
 level: [higher ed, k 12]
 confidence: high
 translation_of: concepts/stakeholders
-source_updated: "2026-12-04T10:35:49-05:00"
+source_updated: "2026-12-15T07:57:47-05:00"
 translation_note: "英語ページの自動翻訳です。母語話者による確認はまだ行われていません。"
 contributors: [editor]
 ai_assist:
@@ -22,7 +22,7 @@ connected_articles: [genai-student-experiences-uk-he-survey-2026, ai-uk-higher-e
 
 *英語ページの自動翻訳です。母語話者による確認はまだ行われていません。*
 
-> **ステークホルダー**——[[ai-education|教育におけるAI]]に関与し、影響を受け、責任を負う、人間の利害関係者の範囲、そして、行為者が誰であるかという知識ベースの扱いを包括する概念です。[[ai-education|教育におけるAI]]は多数の利害関係者にわたる領域です。AI を使う学習者、それを統合する[[teacher-role|教員]]と[[educational-development|学部の教員]]、それを統治する[[administrator|管理者]]、それを巡って学習経験を組み立てるインストラクショナルデザイナー、そしてそれを規制する政策立案者です。各主体はそれぞれに異なるニーズ、能力、役割、視点を持ち、知識ベースは彼らを、AI ツールが設計・導入・評価される人間的な文脈として扱います。
+> **ステークホルダー**——[[ai-education|教育におけるAI]]に関与し、影響を受け、責任を負う、人間の利害関係者の範囲、そして、行為者が誰であるかという知識ベースの扱いを包括する概念です。[[ai-education|教育におけるAI]]は多数の利害関係者にわたる領域です。AI を使う[[learners|学習者]]、それを統合する[[teacher-role|教員]]と[[educational-development|学部の教員]]、それを統治する[[administrator|管理者]]、それを巡って学習経験を組み立てるインストラクショナルデザイナー、そしてそれを規制する政策立案者です。各主体はそれぞれに異なるニーズ、能力、役割、視点を持ち、知識ベースは彼らを、AI ツールが設計・導入・評価される人間的な文脈として扱います。
 
 ## 検討すべき問い
 
@@ -63,7 +63,7 @@ connected_articles: [genai-student-experiences-uk-he-survey-2026, ai-uk-higher-e
 
 アイデンティティは、ステークホルダーの全体像における人間的な錨（いかり）です。それは AI が各主体のために支えなければならないもの（侵食してはならないもの）であり、そうでなければ別々の役割のページを結びつける構成概念です——とりわけ[[learner-identity|学習者アイデンティティ]]、[[agency|学習者の主体性]]、[[teacher-role|教授と教師の役割]]です。agency が*統制*に関わりアイデンティティが*自己*に関わる場所では、AI の設計はその両方を保たなければなりません。自分の学びに対する統制と、領域における自分が何者であるかについての robust で著述者らしい感覚です。
 
-## 教育における AI への示唆
+## 実践への含意
 
 - **ステークホルダー全体のために設計する。** 効果的な[[ai-education|教育におけるAI]]は、学習者に奉仕し、教員を支え、管理者に情報を与え、政策と整合しなければなりません——ただ一つの主体を最適化するのではありません。
 - **役割別の能力を築く。** 教員、学生、設計者、指導者はそれぞれ、自分に合わせた AI リテラシーと支援を必要とします（[[ai-literacy|aIリテラシー]]、[[teacher-ai-competency|教師の AI リテラシー]]、[[educational-development|教育開発]]を参照）。

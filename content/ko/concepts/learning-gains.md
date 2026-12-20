@@ -1,7 +1,7 @@
 ---
 title: 학습 성과
 created: "2026-08-09T16:52:03-04:00"
-updated: "2026-12-13T23:20:00-05:00"
+updated: "2026-12-20T03:18:51-05:00"
 type: concept
 assessment: [assessment]
 audience: [learners]
@@ -13,7 +13,7 @@ connected_videos: [ai-performance-gap]
 confidence: high
 methods: [ai-ed-evaluation]
 translation_of: concepts/learning-gains
-source_updated: "2026-12-13T11:45:00-05:00"
+source_updated: "2026-12-15T07:57:47-05:00"
 translation_note: "영어 페이지의 자동 번역이며, 아직 원어민의 검수를 받지 않았습니다."
 contributors: [editor]
 ai_assist:
@@ -54,19 +54,19 @@ connected_articles: [absent-cognitive-baseline-2026, ai-assisted-collaborative-l
 - **[[lak2026-hint-button-unproductive-use|힌트 버튼 연구]]**는 힌트 남용과 학습 성과 사이의 부정적 연관을 보여 줍니다. 힌트가 많을수록 학습은 적습니다.
 - **[[instructional-guidance-genai-learning|교수적 안내]]** 연구는 학습 성과가 AI가 *있는지*가 아니라 *어떻게* 사용되는지에 달려 있음을 보여 줍니다.
 - **[[burneo-can-edtech-close-learning-gaps-2026|세계은행 메타분석]]**은 14개 무작위 대조 시험의 효과 크기 191개를 종합하여, 적응형·AI 지원 에드테크가 학습을 평균 약 0.125 표준편차 높이며 — 이는 교육 무작위 대조 시험의 중위값보다 높은 값입니다 — 생성형 AI가 초기의 적응형 도구에 비해 이점이 없음을 추정합니다.
-- **성과는 상수값이 아니라 내용-처치 상호작용입니다.** [[rachatasumrit-example-problem-ratio-2026|Rachatasumrit 외(2025)]]는 최적의 예시-문제 비율이 지식 내용에 따라 달라짐을 보여 줍니다. 순수한 [[retrieval-spacing-interleaving|인출 연습]]은 축자적 사실에서 더 높은 성과를 내는 반면, 예시 통합 연습(풀이된 예시와 문제를 번갈아 제시하는 것)은 일반화 가능한 기술에서 더 높은 성과를 냅니다. 이는 "연습이 많으면 좋다"가 언제나 참은 아니며, 성과가 훈련 일정을 학습 중인 지식 구성요소에 맞추는 데 달려 있다는 직접적 증거입니다.
+- **성과는 상수값이 아니라 내용-처치 상호작용입니다.** [[rachatasumrit-example-problem-ratio-2026|Rachatasumrit 외(2025)]]는 최적의 예시-문제 비율이 지식 내용에 따라 달라짐을 보여 줍니다. 순수한 [[retrieval-spacing-interleaving|인출 연습]]은 축자적 사실에서 더 높은 성과를 내는 반면, 예시 통합 연습([[worked-examples|풀이된 예시]]와 문제를 번갈아 제시하는 것)은 일반화 가능한 기술에서 더 높은 성과를 냅니다. 이는 "연습이 많으면 좋다"가 언제나 참은 아니며, 성과가 훈련 일정을 학습 중인 지식 구성요소에 맞추는 데 달려 있다는 직접적 증거입니다.
 
 ## AI 시대의 측정 문제
 
 이 지식베이스의 학습 성과 연구에서 중심 주제는 **생성형 AI가 학습 성과를 내지 않고도 겉보기 수행을 부풀릴 수 있다**는 것이며, 그것이 보이는지 여부는 결과 측정치의 선택에 달려 있다는 것입니다. [[generative-ai-reduced-study-time-math|연구]]와 [[stromberg-generative-ai-learning-penalty-secondary-2026|대규모 현장 데이터]]는 뚜렷한 분기를 보여 줍니다. AI 사용은 AI 지원 숙제의 점수는 높이면서, 감독 하에 폐책으로 보조 없이 치르는 측정치의 점수는 *낮춥니다*. 따라서 [[genai-performance-vs-learning|수행 대 학습 연구]]와 [[young-people-learning-generative-ai-rapid-review-2026|신속 고찰]]은 AI가 지원하는 즉각적 수행과 지속적 학습을 구분하며, 보조 없는 총괄 측정치([[summative-assessment|총괄평가]] 참고)를 진정한 학습 성과의 신뢰할 만한 신호로 다룹니다.
 
-기준선도 부풀려질 수 있습니다. 물리 사전 검사 문항 39개에서 2024년 가을 이후 정답 응답이 최대 36%(평균 약 15%) 늘었고, 도구가 잘못 답한 문항에서는 오히려 감소했으므로, 사전/사후 비교는 교수가 만들어 내지 않은 향상을 기록할 수 있습니다([[smith-online-pretests-generative-ai-physics-2026|Smith et al., 2026]]). 시작점을 고정하는 사전 검사에는 사후 검사와 같은 보조 없는 조건이 필요합니다.
+기준선도 부풀려질 수 있습니다. [[physics-education|물리]] 사전 검사 문항 39개에서 2024년 가을 이후 정답 응답이 최대 36%(평균 약 15%) 늘었고, 도구가 잘못 답한 문항에서는 오히려 감소했으므로, 사전/사후 비교는 교수가 만들어 내지 않은 향상을 기록할 수 있습니다([[smith-online-pretests-generative-ai-physics-2026|Smith et al., 2026]]). 시작점을 고정하는 사전 검사에는 사후 검사와 같은 보조 없는 조건이 필요합니다.
 
 ## 효과 연구가 보여 주는 것
 
 이 지식베이스의 [[rct|무작위 대조 시험]], [[meta-analysis-systematic-review|메타분석]], 현장 연구에 걸쳐 **학습 효과**(어떤 AI 개입이 실제로 학습 성과를 내며 그 크기는 어느 정도인가)의 일관된 그림이 드러납니다.
 
-- **메타분석적 증거는 대체로 긍정적이나 조건적입니다.** [[genai-educational-outcomes-meta-analysis|53개 연구에 관한 종합적 메타분석]](Dong 2026)은 생성형 AI가 학업 성취, [[critical-thinking|고차원적 사고]], 쓰기에서 전통적 접근을 대체로 능가한다고 — 특히 [[ai-feedback-quality|AI 피드백]]이 효과적이라고 — 발견합니다. 다만 게임이 보조된 생성형 AI는 유의미한 추가 이점이 없었고, 성과는 국가와 결과에 따라 달랐습니다. [[genai-meta-analysis-programming-learning|생성형 AI와 프로그래밍에 관한 메타분석]]은 생산성의 큰 향상을 발견하지만 유의미한 학습 성과는 없었습니다(g ≈ 0). 이는 과제 효율성과 지속적 학습을 분리합니다. [[robot-assisted-language-learning-meta-analysis-2026|언어 학습에 관한 메타분석]]은 AI가 보강한 [[embodied-learning|체화형]] 로봇에서 긍정적이지만 미미한 학습 성과를 발견합니다. [[ai-literacy|AI 리터러시]]에 관해서는, [[liu-ai-literacy-interventions-meta-analysis-2026|59개 연구의 삼층 메타분석]]이 큰 전체 효과를 추정합니다(g = 0.837). 그러나 넓은 예측 구간과, 지식 중심 개입이 기술·태도·[[ethics|윤리]]를 겨냥한 개입보다 나았음은 *측정된 결과*가 겉보기 성과를 규정한다는 점을 경계합니다. 이는 AI 관련 성과가 무엇을 어떻게 평가하는지에 달려 있다는 더 넓은 지적과 울립니다.
+- **메타분석들은 대체로 긍정적이지만 조건적인 이야기를 합니다.** [[genai-educational-outcomes-meta-analysis|53개 연구에 관한 포괄적 종합]](Dong 2026)은 생성형 AI가 학업 성취, [[critical-thinking|고차원적 사고]], [[writing-education|쓰기]]에서 전통적 교수법에 비해 이득을 보고하며, [[ai-feedback-quality|AI 피드백]]이 특히 강하다고 합니다 — 다만 게임이 보조된 생성형 AI는 유의미한 것을 더하지 못했고, 결과는 국가와 결과 유형에 따라 다릅니다. [[genai-meta-analysis-programming-learning|프로그래밍 메타분석]]은 큰 생산성 효과를 보고하지만 유의미한 학습 이득은 없습니다(g ≈ 0). 이는 과제 효율성을 지속적 학습과 별개로 유지합니다. [[robot-assisted-language-learning-meta-analysis-2026|언어 학습 메타분석]]은 AI로 강화된 [[embodied-learning|체화형]] [[educational-robotics|로봇]]에서 긍정적이지만 완만한 학습 이득을 발견합니다. [[ai-literacy|AI 리터러시]]에 관해서는, [[liu-ai-literacy-interventions-meta-analysis-2026|59개 연구의 삼층 메타분석]]이 큰 전체 효과를 추정합니다(g = 0.837). 그러나 넓은 예측 구간과, 지식 중심 개입이 기술·태도·[[ethics|윤리]]를 겨냥한 개입보다 나았음은 *측정된 결과*가 겉보기 성과를 규정한다는 점을 경계합니다. 이는 AI 관련 성과가 무엇을 어떻게 평가하는지에 달려 있다는 더 넓은 지적과 울립니다.
 - **잘 설계된 [[intelligent-tutoring|AI 튜터]]는 진짜 성과를 냅니다.** 2년 학급 단위 무작위 대조 시험([[one-click-away-khanmigo-two-year-school-experiment-2026|Khanmigo]])은 AI 튜터링이 학기당 수학 성취를 국가 백분위 기준 약 1.3 향상시켰음을(학교연도당 약 0.06–0.08 SD, 1년간 약 0.14 SD) 발견했습니다. 이 성과는 AI 없는 연습의 것과 닮아, AI가 없이 하는 연습과 흡사하여 *모형 역량이 아니라 참여*가 구속 조건임을 보여 줍니다. [[making-ai-tutoring-productive-mastery-math-2026|NUMI]]는 AI 지원이 실수 이후 다음 시도의 정답률을 문항당 시간을 더 들여 향상시켰음을 보여 주었습니다. 이는 지속적인 숙달을 쌓는 "생산적 늦춤"입니다. [[virtual-tutoring-computer-assisted-learning-takeup-2026|가상 튜터링]]은 구속 조건이 튜터의 질이 아니라 도입률과 지속적 참여임을 발견했습니다.
 - **수업 자체의 교수법으로 만든 튜터가 강의가 아니라 능동적 학습을 이겼습니다.** 하버드 입문 물리학 강좌의 교차 [[rct|무작위 대조 시험]]에서, 커스텀 AI 튜터로 배운 학생은 사후 검사에서 중위수 4.5점을 받았고, 같은 강좌의 수업 내 [[active-learning|능동적 학습]] 수업은 3.5점(기준선 중위수 2.75), 선형회귀 효과 크기는 0.63, 과제 투입 시간 중위수는 수업의 60분 대비 49분이었습니다([[kestin-ai-tutoring-outperforms-active-learning-rct-2025|Kestin 외, 2025]]). 대조 조건이 강의가 아니라 연구에 기반한 능동적 학습이었으므로, 이 시험은 튜터를 요구가 높은 비교 대상에 맞춰 측정합니다. 저자들이 이 설계의 공을 돌기는 부분은 튜터를 수업과 같은 연구 기반 실천으로 공학적으로 만들고, 요청 시 맞춤 피드백과 자기 속도 조절을 더한 것입니다.
 - **AI는 인간의 도움과 맞먹을 수 있습니다.** [[chatgpt-hints-human-tutor-learning-gains-2024|ChatGPT가 생성한 도움]]은 [[math-education|수학]] 기술에서 인간 튜터가 작성한 도움과 동등한 학습 성과를 냅니다. 이는 생성형 AI가 적절히 사용될 때 인간 [[scaffolding|스캐폴딩]]만큼 효과적일 수 있다는 증거입니다.
@@ -78,7 +78,7 @@ connected_articles: [absent-cognitive-baseline-2026, ai-assisted-collaborative-l
 - **성과는 [[automated-assessment|AI 채점]]이 아니라 교사 시간의 재배치에서 올 수도 있습니다.** 브라질 학교 178개(졸업 예정 학생 약 19,000명)의 무작위 실험에서 AI와 인간의 [[automated-essay-scoring|에세이 채점]]은 동일한 시험 성과를 냈지만, AI 교실에서는 쓰기에 관한 교사와의 일대일 대화가 약 35% 더 많았고, 하위 사분위는 어느 조건에서도 향상되지 않았습니다([[ai-changing-teaching-workflows|Ler, 2026]]).
 - **교사가 매개하는 AI에서는 준비가 성과를 움직였고 도구는 그렇지 않았습니다.** 브라질 공립학교의 수리 문해 학급 19곳에서 훈련받은 교사가 가르친 학생들은 대조군을 앞질렀지만, 그 훈련에 AIED-U 체계를 더한 것은 추가적인 학습 성과를 낳지 않았으며, 교사의 업무량은 성과와 부적으로 연관되었습니다([[rodrigues-aied-unplugged-numeracy-2026|Rodrigues 외(2026)]]).
 
-- **보고된 지원은 측정된 성적과 갈라질 수 있습니다.** 베트남의 한 대학에서 두 개의 기존 영문학 전공 반을 대상으로, [[chatgpt-writing-feedback-english-majors-2027|Dinh (2027)]]은 쓰기 피드백에 ChatGPT를 사용한 반과 전통적으로 가르친 반 사이에 과정 말미의 측정 가능한 차이를 발견하지 못했지만, 성찰 일지와 면담은 문법, 조직, 수정, 제안의 선택적 평가에 도움이 되었다고 서술했으며, 동시에 일반적인 산출물과 습관적 의존도 언급했습니다. 이 연구는 조건당 한 반에 연속 강좌 성적을 사용하므로 그 연관은 탐색적이지만, 학생이 보고하는 것과 성적이 보여 주는 것 사이의 격차는 측정 문제의 축소판입니다.
+- **보고된 지원은 측정된 성적과 갈라질 수 있습니다.** 베트남의 한 [[higher-ed|대학]]에서 두 개의 기존 [[language-learning|영문학 전공]] 반을 대상으로, [[chatgpt-writing-feedback-english-majors-2027|Dinh (2027)]]은 쓰기 피드백에 ChatGPT를 사용한 반과 전통적으로 가르친 반 사이에 과정 말미의 측정 가능한 차이를 발견하지 못했지만, [[reflection|성찰 일지]]와 면담은 문법, 조직, 수정, 제안의 선택적 평가에 도움이 되었다고 서술했으며, 동시에 일반적인 산출물과 습관적 의존도 언급했습니다. 이 연구는 조건당 한 반에 연속 강좌 성적을 사용하므로 그 연관은 탐색적이지만, 학생이 보고하는 것과 성적이 보여 주는 것 사이의 격차는 측정 문제의 축소판입니다.
 
 **요약:** 증거의 전체 무게는 AI로부터의 **미미하고, 조건적이며, 설계에 의존하는 학습 성과**를 뒷받침합니다. AI가 답하기보다 코치하도록 구조화되고, 가드레일이 적용되며, 보조 없는 결과 측정과 짝을 이룰 때는 진짜이며, 학습자 자신의 노력을 대신할 때는 없거나 부정적입니다. 이것이 학습 성과를 결과로 삼을 때 타당하고 AI에 강한 도구로 측정해야 하며, [[ai-ed-evaluation|교육 분야 AI 개입 평가]]가 효과 주장을 [[research-methods-aied|방법론적]] 검토와 짝짓는 이유입니다.
 
@@ -111,7 +111,7 @@ connected_articles: [absent-cognitive-baseline-2026, ai-assisted-collaborative-l
 **조건적이고 혼합된 효과(맥락이 방향을 정한다):**
 - **설계가 결정적입니다.** 같은 부류의 도구도 구성 방식에 따라 강한 성과가 되거나 순 손해가 될 수 있습니다([[generative-ai-guardrails-harm-learning|Bastani, 2025]], [[stanford-evidence-base-ai-k12-2026|Walker (2026)]]).
 - **AI를 *어떻게* 쓰는지가 *쓰는지*보다 중요합니다.** [[jost-llm-programming-education-learning-outcomes|설명을 위해 쓰는 것은 무해했고, 코드 생성을 위해 쓰는 것은 해로웠습니다]]. [[genai-over-reliance-learning-2026|과잉 의존]]은 성과를 침식합니다.
-- **기간과 자기 [[regulation|교육에서의 AI 규제]]이 효과를 조절합니다.** [[zhao-genai-higher-order-thinking-meta-2026|효과는 8–16주에서]] 그리고 [[self-regulated-learning|자기조절 학습]] 수준이 높은 학습자에서 가장 강했습니다.
+- **기간과 자기 [[regulation|교육에서의 AI 규제]]이 효과를 조절합니다.** [[zhao-genai-higher-order-thinking-meta-2026|효과는 8–16주에서]] 그리고 [[self-regulated-learning|자기조절 학습]] 수준이 높은 [[learners|학습자]]에서 가장 강했습니다.
 - **[[computational-thinking|컴퓨팅 사고]] 수준이 AI 지원 성과를 조절합니다.** 4주간의 8학년 AI 코딩 보조 강좌에서, 고컴퓨팅 사고 학생은 사후 검사에서 저컴퓨팅 사고 또래를 앞질렀습니다(72.54 대 61.73, p = .031). 이는 비슷한 수준의 선행 코딩 지식에도 불구하고, 보조를 코드를 이해하는 데 쓴 반면 저컴퓨팅 사고 학생은 답을 찾아냈기 때문입니다([[computational-thinking-aica-2026|Zhao 외(2026)]]).
 - **AI-IBL은 창의성은 지원하지만 문제 해결은 반드시 그렇지 않습니다.** [[mujib-ai-ibl-creative-math-2026|Mujib 외]]는 창의적 수행과 태도를 향상시켰지만 비판적 문제 해결은 향상시키지 않았습니다.
 - **[[student-experience|학생 경험]]은 측정된 성과와 갈라집니다.** [[absent-cognitive-baseline-2026|AI 토착 학생들은 자신의 학습을 과대평가하고]], [[ai-literacy-assessment-misalignment|자기보고는 수행과 어긋납니다]]. 성과에 대한 지각은 그것의 신뢰할 만한 증거가 아닙니다.
@@ -142,12 +142,12 @@ connected_articles: [absent-cognitive-baseline-2026, ai-assisted-collaborative-l
 **교수자를 위해**
 
 - 주는 학점과 내리는 주장을 분리하십시오. AI 지원 과제물은 산출물의 품질을 공정하게 평가할 수 있지만 보조 없는 역량에 대해서는 아무것도 알려 주지 않습니다. 후자가 필요하다면 따로 측정해야 합니다.
-- 연습 형식을 지식 유형에 맞추십시오. 사실에는 인출을, 전이 가능한 절차에는 풀이된 예시의 교대를 쓰고, 둘 다에 하나의 기본값을 쓰지 마십시오.
+- 연습 형식을 지식 유형에 맞추십시오. 사실에는 인출을, [[transfer-of-learning|전이 가능한]] 절차에는 풀이된 예시의 교대를 쓰고, 둘 다에 하나의 기본값을 쓰지 마십시오.
 - 힌트의 양을 지원이 아니라 진단 지표로 보십시오. 보조 없는 수행은 그대로인데 힌트 사용이 늘어나는 것은 생산적으로 보이는 의존의 특징입니다.
 
 **개발자를 위해**
 
-- 생산성과 학습 결과를 별개의 지표로 보고하십시오. 이 말뭉치는 생산성은 거듭 발견하면서 학습 결과는 발견하지 못합니다(프로그래밍 메타분석에서 g ≈ 0). 둘을 뒤섞은 대시보드는 학습의 증거로 읽힐 것입니다.
+- 생산성과 학습 결과를 별개의 지표로 보고하십시오. 이 말뭉치는 생산성은 거듭 발견하면서 학습 결과는 발견하지 못합니다([[cs-education|프로그래밍]] 메타분석에서 g ≈ 0). 둘을 뒤섞은 대시보드는 학습의 증거로 읽힐 것입니다.
 - 체계가 지식 구성요소 전반으로 일반화된다고 가정하지 마십시오. 예시-문제 비율 결과는 최적의 일정이 플랫폼의 속성이 아니라 내용의 속성임을 함의합니다.
 - 힌트와 스캐폴딩 사용을 교수자에게 보이게 하십시오. 그 양은 더 약한 결과와 실증적으로 연결된 몇 안 되는 행동 신호입니다.
 

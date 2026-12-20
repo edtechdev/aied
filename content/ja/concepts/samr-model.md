@@ -1,7 +1,7 @@
 ---
 title: SAMR モデル
 created: "2026-10-10T23:16:00-04:00"
-updated: "2026-11-19T06:40:00-05:00"
+updated: "2026-12-20T03:18:51-05:00"
 type: concept
 foundations: [educational-development, learning-design, teacher-ai-competency]
 technology: [ai-technologies, technology-acceptance-model]
@@ -10,7 +10,7 @@ audience: [instructors, curriculum designers, researchers]
 level: [k 12, higher ed]
 confidence: high
 translation_of: concepts/samr-model
-source_updated: "2026-11-14T08:32:58-05:00"
+source_updated: "2026-12-18T10:30:00-05:00"
 translation_note: "英語ページの自動翻訳です。母語話者による確認はまだ行われていません。"
 contributors: [editor]
 ai_assist:
@@ -20,7 +20,7 @@ ai_assist:
     agent: hermes-agent
 pedagogy: [tpack]
 connected_concepts: [ai-education, tpack, technology-acceptance-model, icap-framework, ai-technologies, teacher-ai-competency, educational-development, learning-design, k-12, higher-ed, generative-ai]
-connected_articles: [alsheikh-mapping-ai-integration-higher-education-2026, thermomix-genai-education-analogy-2026, rewriting-curriculum-genai-pedagogy-2026, crompton-faculty-technology-integration-standards-2026, elsayed-pedagogical-symbiosis-posthuman-learner, reclaiming-epistemic-agency-co-agency-2026, genai-use-changing-institutional-policy-physics-2026, jita-ai-mathematics-classrooms-inclusion-2026]
+connected_articles: [alsheikh-mapping-ai-integration-higher-education-2026, thermomix-genai-education-analogy-2026, rewriting-curriculum-genai-pedagogy-2026, crompton-faculty-technology-integration-standards-2026, elsayed-pedagogical-symbiosis-posthuman-learner, reclaiming-epistemic-agency-co-agency-2026, genai-use-changing-institutional-policy-physics-2026, jita-ai-mathematics-classrooms-inclusion-2026, an-faculty-genai-adoption-samr-2026]
 ---
 
 *英語ページの自動翻訳です。母語話者による確認はまだ行われていません。*
@@ -37,7 +37,7 @@ connected_articles: [alsheikh-mapping-ai-integration-higher-education-2026, ther
 
 ## はじめに
 
-SAMR は、学習課題の技術的変容の深さを記述します。その 4 つの水準は、強化から変容への上昇する尺度を形づくります。**置き換え**（道具が機能的変化なしに別のものを置き換える——検索エンジンの代わりのチャットボット）、**拡張**（道具が置き換えて改善する——タイプライターに対するワープロのスペルチェック）、**修正**（課題が大幅に再設計される——共有された AI 生成の下書きにリアルタイムで協働する学生）、**再定義**（以前は想像もできなかった新しい課題が可能になる——学習者が、非 AI の類似物を持たない仕方で生成的モデルと共に創る）。このモデルは、技術統合を計画し評価するための語彙として、[[ai-technologies|教育技術]]の[[research-methods-aied|研究]]と[[educational-development|教員の専門的能力開発]]で広く用いられており、[[tpack|TPACK]]や[[technology-acceptance-model|技術受容]]の枠組みの標準的な伴走者です——ただし、どちらとも異なる問いに答えます。
+SAMR は、学習課題の技術的変容の深さを記述します。その 4 つの水準は、強化から変容への上昇する尺度を形づくります。**置き換え**（道具が機能的変化なしに別のものを置き換える——検索エンジンの代わりのチャットボット）および**拡張**（道具が置き換えて改善する——タイプライターに対するワープロのスペルチェック）。**修正**（課題が大幅に再設計される——共有された AI 生成の下書きにリアルタイムで協働する学生）および**再定義**（以前は想像もできなかった新しい課題が可能になる——学習者が、非 AI の類似物を持たない仕方で生成的モデルと共に創る）。このモデルは、技術統合を計画し評価するための語彙として、[[ai-technologies|教育技術]]の[[research-methods-aied|研究]]と[[educational-development|教員の専門的能力開発]]で広く用いられており、[[tpack|TPACK]]や[[technology-acceptance-model|技術受容]]の枠組みの標準的な伴走者です——ただし、どちらとも異なる問いに答えます。
 
 ## 4 つの水準が意味するもの
 
@@ -49,11 +49,12 @@ SAMR はしばしば[[icap-framework|ICAP 枠組み]]と対にされます。両
 ## ナレッジベースからのエビデンス
 
 - **高等教育における AI 統合は、主に漸進的であって、変容的ではない。** [[alsheikh-mapping-ai-integration-higher-education-2026|AlSheikh et al. (2026)]]は、959 件の記録から選別した 22 件の介入研究を対象とした PRISMA 系統的レビューにおいて、SAMR モデルで AI 統合を評定し、ほとんどの研究が**置き換えまたは拡張**の水準に集中し、修正はより少なく、再定義に近づいたのは 1 件のみであったことを見出しました。AI は典型的に、カリキュラムや[[learning-gains|学習成果]]を再概念化するのではなく、既存の実践を改善するために導入されました——[[automated-assessment|評価の自動化]]と[[personalized-learning|個別化学習の支援]]が支配的でした。
+- **AIの専門性を持つ教員も、ほとんどは拡張にとどまります。** AIの専門性に基づいて募集された米国の教員150人を対象とした調査では、彼らの自由記述の回答をSAMRでコード化すると、報告された利用の53.8%が拡張、23.7%が修正、4.8%が再定義に置かれました（[[an-faculty-genai-adoption-samr-2026|An, Oh & Schlitz, 2026]]）。
 - **SAMR は、生成 AI による[[curriculum-design|カリキュラム]]変革の一般的な分析のレンズである。** [[rewriting-curriculum-genai-pedagogy-2026|Sabani et al. (2026)]]は、5 つのカリキュラム上の転換（静的から動的へ、伝達から能力へ、局所から[[governance|制度的]]へ）を、SAMR や構成的整合を含む確立されたレンズに対応づけ、生成 AI がカリキュラムを再形成する[[pedagogy|教育学的]]メカニズムを明確にするためにこのモデルを用いています。
 - **SAMR と TPACK は、教員と技術の統合の基準を支える。** [[crompton-faculty-technology-integration-standards-2026|Crompton et al. (2026)]]は、6 つの教員の技術基準を既存の枠組み——[[tpack|技術的・教授法的・内容に関する知識（TPACK）]]、RAT、SAMR、SETI——と基準（ISTE、UNESCO、DigCompEdu）に対して位置づけています。それらの多くは[[k-12]]の教育者、または教員の役割の[[teacher-role|教授]]部分のみを対象としており、高等教育の教員開発に空白を残しています。
 - **SAMR は、ポストヒューマニズム批判の標的である。** [[elsayed-pedagogical-symbiosis-posthuman-learner|Elsayed (2026)]]は、TPACK、SAMR、[[ai-literacy|aIリテラシー]]モデルが、技術的な媒介によって根本的に変わらない有界の学習者を前提とするヒューマニズム的な存在論を共有していることを批判し、これらの道具主義的な枠組みは、認知における AI の構成的な役割に対処できないと論じています。
 - **統合のための枠組みであって、権力のための枠組みではない。** [[reclaiming-epistemic-agency-co-agency-2026|Poudyal (2026)]]は、SAMR を TPACK や他の統合の枠組みと並べて評価し、どれも公平な権力、データの所有、説明責任に対処していないことを見出し、代替的な生態学的共行為主体性の枠組みを動機づけています。
-- **学生の利用も SAMR に対応づけられ、フィードバックはすべての水準にわたる。** [[physics-education|物理学]]の単元における 31–36 人の学生の生成 AI の宣言をコーディングした結果、学習は置き換えから拡張に、書式設定は置き換えに、課題の遂行は修正から再定義に位置づけられ、一方、フィードバック——確認、明確化、検証——は 4 つの水準すべてに現れました（[[genai-use-changing-institutional-policy-physics-2026|Quince and Faulconer (2026)]]）。
+- **学生の利用も SAMR に対応づけられ、フィードバックはすべての水準にわたる。** [[physics-education|物理学]]の単元における 31–36 人の学生の生成 AI の宣言をコーディングした結果、学習は置き換えから拡張に、書式設定は置き換えに、課題の遂行は修正から再定義に位置づけられ、一方、[[feedback|フィードバック]]——確認、明確化、検証——は 4 つの水準すべてに現れました（[[genai-use-changing-institutional-policy-physics-2026|Quince and Faulconer (2026)]]）。
 
 - **深さと包摂は別の軸である。** [[jita-ai-mathematics-classrooms-inclusion-2026|Jita, Jita & Omoniyi (2026)]]は、SAMR を [[universal-design-for-learning|UDL]] と対にして 38 件の文献を検討し、再定義の水準にある課題であっても、言語、端末、接続性が設計に合わない学生を排除しうると論じています。
 
@@ -65,7 +66,7 @@ SAMR はしばしば[[icap-framework|ICAP 枠組み]]と対にされます。両
 - **[[tpack|TPACK]]**は、教師が技術を効果的に統合するために必要な*知識*を記述します——技術的、教育学的、内容の知識の相互働きで、AI 時代には AI-TPACK/生成 AI-TPACK に拡張されています。
 - **SAMR**は、技術が学習課題を*どれほど深く*変容させるかを、強化から再定義まで分類します。
 
-SAMR は、計画と評価に用いられる統合の深さのレンズとして最もよく理解されます。受容理論（導入を説明する）と TPACK（教師の能力を説明する）を補完するものです。AI 時代において、それは最も生産的に、生成 AI が既存の課題を強化するために適用されているのか、それとも本物に新しい課題を可能にするために適用されているのかを問うために用いられます——この区別は、このナレッジベースの評価とカリキュラムの研究全体を通じて流れています。
+SAMR は、計画と評価に用いられる統合の深さのレンズとして最もよく理解されます。受容理論（導入を説明する）と TPACK（教師の能力を説明する）を補完するものです。AI 時代において、それは最も生産的に、生成 AI が既存の課題を強化するために適用されているのか、それとも本物に新しい課題を可能にするために適用されているのかを問うために用いられます——この区別は、このナレッジベースの[[assessment|評価]]とカリキュラムの研究全体を通じて流れています。
 
 ## 実践への含意
 

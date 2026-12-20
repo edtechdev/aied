@@ -1,10 +1,10 @@
 ---
 title: "AIによる監視と学生データ収集について、教育者は何を知っておくべきでしょうか？"
 created: "2026-12-17T18:06:00-05:00"
-updated: "2026-12-17T18:06:00-05:00"
+updated: "2026-12-20T03:18:51-05:00"
 type: faq
 connected_faqs: [ai-bias-fairness-education, ai-anxiety-wellbeing, institutional-ai-policy, equity-ethics-pedagogical-safety-research, checking-whether-educational-ai-works, should-we-use-ai-detectors, adopting-ai-options-and-issues]
-connected_concepts: [learning-analytics, privacy, trust, ethics, affective-computing, sensor-and-gaze-analytics, remote-proctoring, governance]
+connected_concepts: [learning-analytics, privacy, trust, ethics, affective-computing, sensor-and-gaze-analytics, remote-proctoring, governance, ocr-handwriting-recognition]
 weight: 70
 foundations: [ai-education, agency]
 pedagogy: [help-seeking, student-engagement]
@@ -13,7 +13,7 @@ assessment: [assessment-validity, remote-proctoring, ai-detection]
 ethics: [privacy, trust, ethics, equity-in-ai-education, bias-mitigation, pedagogical-safety]
 institutions: [governance, regulation, educational-policy-ai]
 audience: [instructors, instructional designers, faculty developers, educational technology developers, learning analytics designers, administrators, policymakers, researchers]
-source_updated: "2026-12-17T09:45:30-05:00"
+source_updated: "2026-12-18T11:04:00-05:00"
 translation_of: faqs/ai-monitoring-student-data
 translation_note: "英語ページの自動翻訳です。母語話者による確認はまだ行われていません。"
 contributors: [editor]
@@ -77,6 +77,7 @@ ai_assist:
 | コースでの活動 | ログイン、クリック、ページ滞在時間、動画の一時停止、出席、ディスカッションへの投稿。 | ページを開いたままにすると、何時間も勉強したように見えることがあります。読み物の考えを応用するよう学生に求めてください。 |
 | 学生の課題と練習 | 解答、誤った試行、ヒントの求め、下書き、修正、コード、フィードバック。 | すべての誤りを学生の不利に数えれば、よその場で練習しようというかなり強い動機づけを与えることになります。どの試行が成績に数えられるかを伝え、練習は成績評価と切り離してください。 |
 | 会話とファイル | プロンプト、応答、チャットのタイトル、音声、文字起こし、アップロードされた論文、写真、文書。 | 学生が障害や家庭の問題、あるいは他人の個人情報を口にすることがあります。学生が選んだやり取りだけを共有できるようにしてください。それ以外を誰が取り出せるかを確認してください。 |
+| 手書きの作品とデジタルホワイトボード | ページの写真、[[ocr-handwriting-recognition]] からのテキスト、あるいはペンの動き・一時停止・消去の再生。 | 学生はノート全体を共有せずに、問題を1つだけ送れますか？ 写真を削除すると、文字起こしや再生も削除されるかを尋ねてください。 |
 | 執筆とコンピューターの操作 | タイピングのリズム、一時停止、貼り付けたテキスト、編集、ウィンドウの切り替え、画面キャプチャ。 | 学生はオフラインで書いたり、音声入力を使ったり、許可された参考資料に切り替えたりするかもしれません。執筆者について結論を出す前に、その成果物について本人に尋ねてください。 |
 | アカウント、端末、位置情報 | メールアドレス、IPアドレス、端末識別子、Cookie、ログイン時刻、時には位置情報やキャンパスのWi-Fi記録。 | 接続のトラブル対応のために集めた記録を組み合わせれば、ある人の行動を追跡できます。アクセスを制限し、無関係な用途を排除してください。 |
 | 試験中の周囲の環境 | ウェブカメラとマイクの録画、部屋のスキャン、背景の声、たまたま家にいる他の人。 | ルームメイトはあなたのコースに登録したわけではありません。監督者がいるキャンパスでの受験や、その技能を示す別の方法を検討してください。 |

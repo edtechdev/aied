@@ -1,7 +1,7 @@
 ---
 title: SAMR 모형
 created: "2026-09-10T09:50:00-04:00"
-updated: "2026-11-29T13:43:28-05:00"
+updated: "2026-12-20T03:18:51-05:00"
 type: concept
 foundations: [educational-development, learning-design, teacher-ai-competency]
 technology: [ai-technologies, technology-acceptance-model]
@@ -10,7 +10,7 @@ audience: [instructors, curriculum designers, researchers]
 level: [k 12, higher ed]
 confidence: high
 translation_of: concepts/samr-model
-source_updated: "2026-11-14T08:32:58-05:00"
+source_updated: "2026-12-18T10:30:00-05:00"
 translation_note: "영어 페이지의 자동 번역이며, 아직 원어민의 검수를 받지 않았습니다."
 contributors: [editor]
 ai_assist:
@@ -24,7 +24,7 @@ ai_assist:
     agent: hermes-agent
 pedagogy: [tpack]
 connected_concepts: [ai-education, tpack, technology-acceptance-model, icap-framework, ai-technologies, teacher-ai-competency, educational-development, learning-design, k-12, higher-ed, generative-ai]
-connected_articles: [alsheikh-mapping-ai-integration-higher-education-2026, thermomix-genai-education-analogy-2026, rewriting-curriculum-genai-pedagogy-2026, crompton-faculty-technology-integration-standards-2026, elsayed-pedagogical-symbiosis-posthuman-learner, reclaiming-epistemic-agency-co-agency-2026, genai-use-changing-institutional-policy-physics-2026, jita-ai-mathematics-classrooms-inclusion-2026]
+connected_articles: [alsheikh-mapping-ai-integration-higher-education-2026, thermomix-genai-education-analogy-2026, rewriting-curriculum-genai-pedagogy-2026, crompton-faculty-technology-integration-standards-2026, elsayed-pedagogical-symbiosis-posthuman-learner, reclaiming-epistemic-agency-co-agency-2026, genai-use-changing-institutional-policy-physics-2026, jita-ai-mathematics-classrooms-inclusion-2026, an-faculty-genai-adoption-samr-2026]
 ---
 
 *영어 페이지의 자동 번역이며, 아직 원어민의 검수를 받지 않았습니다.*
@@ -53,11 +53,12 @@ SAMR은 [[icap-framework|ICAP 프레임워크]]와 자주 짝지어지는데, �
 ## 연구에서 나온 증거
 
 - **고등교육에서의 AI 통합은 대체로 점진적이며 변혁적이지 않습니다.** 959건의 기록을 선별한 22개의 개입 연구에 대한 PRISMA 체계적 검토인 [[alsheikh-mapping-ai-integration-higher-education-2026|AlSheikh 외(2026)]]는 AI 통합을 SAMR 모형으로 채점하여 대부분의 연구가 **대체 또는 보강** 수준에 모여 있고 수정은 더 적으며 재정의에 근접한 것은 단 하나뿐임을 발견했습니다. AI는 통상적으로 [[automated-assessment|평가 자동화]]와 [[personalized-learning|개인화 학습 지원]]이 지배하는 기존 실행을 개선하기 위해 도입되었으며, 교과나 [[learning-gains|학습 결과]]를 재개념화하기 위해서가 아니었습니다.
+- **AI 전문성을 갖춘 교수진조차 대체로 보강에 머뭅니다.** AI 전문성으로 모집한 미국 교수진 150명의 설문에서, 개방형 서술을 SAMR로 코딩한 결과 보고된 활용의 53.8%가 보강, 23.7%가 수정, 4.8%가 재정의에 놓였습니다([[an-faculty-genai-adoption-samr-2026|An, Oh & Schlitz, 2026]]).
 - **SAMR은 생성 AI 기반 [[curriculum-design|교과]] 변화의 흔한 분석 렌즈입니다.** [[rewriting-curriculum-genai-pedagogy-2026|Sabani 외(2026)]]는 다섯 가지 교과적 전환(정적에서 동적으로, 전달에서 역량으로, 지역에서 [[governance|기관]]으로)을 SAMR과 구성적 정합을 포함한 확립된 렌즈들에 대응시키며, 생성 AI가 교과를 재구성하는 [[pedagogy|교수법적]] 메커니즘을 명확히 하는 데 이 모형을 사용합니다.
 - **SAMR과 TPACK은 교사–기술 통합 기준의 닻입니다.** [[crompton-faculty-technology-integration-standards-2026|Crompton 외(2026)]]는 여섯 가지 교수진 기술 기준을 기존 프레임워크 — [[tpack|기술적 교수 내용 지식]], RAT, SAMR, SETI — 및 기준(ISTE, UNESCO, DigCompEdu)에 맞추어 배치하는데, 이것들은 대부분 [[k-12]] 교육자나 교수진 역할의 [[teacher-role|교수]] 부분만을 겨냥하여 고등교육 교수진 개발에 공백을 남깁니다.
 - **SAMR은 포스트휴머니스트 비판의 대상입니다.** [[elsayed-pedagogical-symbiosis-posthuman-learner|Elsayed(2026)]]는 TPACK, SAMR, [[ai-literacy|AI 리터러시]] 모형들이 인지가 기술적 매개에 의해 근본적으로 변하지 않는 경계 지어진 학습자를 전제하는 휴머니스트 존재론을 공유한다고 비판하며, 이런 도구주의적 프레임워크들은 인지에 대한 AI의 구성적 역할을 다룰 수 없다고 주장합니다.
 - **통합을 위한 프레임워크이지, 권력을 위한 프레임워크가 아닙니다.** [[reclaiming-epistemic-agency-co-agency-2026|Poudyal(2026)]]는 SAMR을 TPACK 및 다른 통합 프레임워크와 함께 평가하여 어느 것도 공평한 권력, 데이터 소유, 책무를 다루지 않음을 발견하고, 대안적 생태학적 공동 에이전시 프레임워크를 동기로 삼습니다.
-- **학생 활용도 마찬가지로 SAMR에 대응되며, 피드백은 모든 수준에 걸칩니다.** [[physics-education|물리]] 단원에서 31–36명 학생의 생성 AI 선언을 코딩한 결과, 학습은 대체–보강에, 서식은 대체에, 과제 수행은 수정–재정의에 놓였으며, 한편 피드백 — 확인, 명료화, 검증 — 은 네 수준 모두에 나타났습니다([[genai-use-changing-institutional-policy-physics-2026|Quince and Faulconer(2026)]]).
+- **학생 활용도 마찬가지로 SAMR에 대응되며, 피드백은 모든 수준에 걸칩니다.** [[physics-education|물리]] 단원에서 31–36명 학생의 생성 AI 선언을 코딩한 결과, 학습은 대체–보강에, 서식은 대체에, 과제 수행은 수정–재정의에 놓였으며, 한편 [[feedback|피드백]] — 확인, 명료화, 검증 — 은 네 수준 모두에 나타났습니다([[genai-use-changing-institutional-policy-physics-2026|Quince and Faulconer(2026)]]).
 
 - **깊이와 포용은 별개의 축입니다.** [[jita-ai-mathematics-classrooms-inclusion-2026|Jita, Jita & Omoniyi (2026)]]는 38개 출처에 걸쳐 SAMR을 [[universal-design-for-learning|UDL]]과 짝지으며, 재정의 수준 과제도 언어, 기기, 연결성이 설계에 맞지 않는 학생을 여전히 배제할 수 있다고 주장합니다.
 
@@ -69,7 +70,7 @@ SAMR은 [[icap-framework|ICAP 프레임워크]]와 자주 짝지어지는데, �
 - **[[tpack|TPACK]]**은 교수가 기술을 효과적으로 통합하는 데 필요한 *지식*을 서술합니다 — 기술, 교수법, 내용 지식의 상호작용으로, AI 시대에는 AI-TPACK/GenAI-TPACK으로 확장됩니다.
 - **SAMR**은 기술이 학습 과제를 *얼마나 깊이* 변형하는지를 분류하며, 향상에서 재정의에 이릅니다.
 
-SAMR은 계획과 평가에 쓰이는 통합 깊이 렌즈로 이해하는 것이 가장 좋으며, (수용을 설명하는) 수용 이론과 (교수 역량을 설명하는) TPACK을 보완합니다. AI 시대에 그것은 생성 AI가 기존 과제를 향상하는 데 적용되는지, 아니면 진정으로 새로운 과제를 가능하게 하는 데 적용되는지를 묻는 데 가장 생산적으로 쓰이며 — 이 구분은 평가 및 교과 연구 전반에 걸쳐 나타납니다.
+SAMR은 계획과 평가에 쓰이는 통합 깊이 렌즈로 이해하는 것이 가장 좋으며, (수용을 설명하는) 수용 이론과 (교수 역량을 설명하는) TPACK을 보완합니다. AI 시대에 그것은 생성 AI가 기존 과제를 향상하는 데 적용되는지, 아니면 진정으로 새로운 과제를 가능하게 하는 데 적용되는지를 묻는 데 가장 생산적으로 쓰이며 — 이 구분은 [[assessment|평가]] 및 교과 연구 전반에 걸쳐 나타납니다.
 
 ## 실행을 위한 함의
 

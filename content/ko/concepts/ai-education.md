@@ -1,7 +1,7 @@
 ---
 title: 교육에서의 인공지능
 created: "2026-09-22T14:35:21-04:00"
-updated: "2026-12-12T15:20:00-05:00"
+updated: "2026-12-20T03:18:51-05:00"
 type: concept
 foundations: [ai-education, ai-literacy, teacher-role]
 technology: [generative-ai, intelligent-tutoring, llm]
@@ -13,7 +13,7 @@ connected_faqs: [top-10-findings-ai-education-instructors]
 confidence: high
 institutions: [educational-policy-ai]
 translation_of: concepts/ai-education
-source_updated: "2026-12-11T21:48:23-05:00"
+source_updated: "2026-12-15T17:05:00-05:00"
 translation_note: "영어 페이지의 자동 번역이며, 아직 원어민의 검수를 받지 않았습니다."
 contributors: [editor]
 ai_assist:
@@ -52,7 +52,7 @@ connected_notebooks:
 - 이 분야의 역사는 통제와 학습자 주체성 사이의 되풀이되는 긴장으로 서술됩니다. AI 도구가 도입되는 모습을 지켜보면서, 같은 긴장이 오늘날 어디에서 나타난다고 보시나요?
 - 교육에서의 인공지능은 기술, 학습과학, 정책, 윤리, 형평성이 만나는 지점에 있습니다. AI 도구를 평가하실 때 자연스럽게 적용하시는 관점은 어느 것이며, 잊기 쉬운 것은 어느 것인가요?
 - 이 지식베이스는 이 분야를 교수법, 학습 이론, 기술, 전공 분야, 평가, 피드백, 이해관계자, 거버넌스라는 갈래로 구성합니다. 직접 AI를 활용하시는 방식을 정리해 본다면, 어느 갈래에 속하게 되나요?
-- AIED는 학생들이 AI를 비판적으로 사용하도록 가르치는 것 자체를 목표로 삼습니다. 여러분의 맥락에서 AI는 가르쳐야 할 교과로 더 다루어지나요, 사용할 도구로 더 다루어지나요? 그리고 그 균형은 학습자가 실제로 필요로 하는 것을 반영하나요?
+- AIED는 학생들이 AI를 비판적으로 사용하도록 가르치는 것 자체를 목표로 삼습니다. 여러분의 맥락에서 AI는 가르쳐야 할 교과로 더 다루어지나요, 사용할 도구로 더 다루어지나요? 그리고 그 균형은 [[learners|학습자]]가 실제로 필요로 하는 것을 반영하나요?
 - 학생들은 AI에 대해 배우는 것만이 아니라 AI를 비판적으로 사용함으로써 AI 리터러시를 익힐 수 있습니다. 직접 해 보는 비판적 사용은 수동적인 강의가 줄 수 없는 이해를 어떻게 길러 줄 수 있을까요?
 
 ## 들어가며
@@ -179,7 +179,7 @@ AI가 효과가 있는지 우리가 어떻게 아는가는 그 자체로 하나�
 - **신뢰와 비판적 사용:** [[trust|신뢰]], [[trust-calibration|신뢰 보정]], [[ai-sycophancy|AI 아부]], [[critical-thinking|비판적 사고]], [[cognitive-offloading|인지적 오프로딩]], [[critical-pedagogy|비판적 교수법]], [[reducing-ai-misuse|AI 오용 줄이기]]입니다([[framing-ai-use-for-students|학생에게 AI 사용의 기준을 제시하기]]도 참고하십시오). 학습자와 교사가 AI를 어떻게 받아들이고 의존할지 결정하는 방식은 [[technology-acceptance-model|기술 수용]] 연구가 모형화하며, [[global-south|글로벌 사우스]] 연구는 수용에서 형평성과 문화적 맥락을 앞세웁니다. 경험적으로는 AI가 자신을 설명하는 방식이 이 신뢰를 형성합니다. [[xai-teachers-trust-edtech-recommendations-2026|Feldman-Maggor 외(2025)]]는 [[explainable-ai|설명 가능한 AI]]가 이해 가능성을 통해 교사의 AI 추천 신뢰를 높인다는 것을 보여 주었으며, 도메인 기반(교육과정 언어) 설명이 데이터 기반 특성 중요도 출력보다 더 신뢰받고 수용되었습니다.
 
 - **의도, 신념, 소속감:** 학생들이 자신이 중요하게 여긴다고 말하는 것에 따라 실제로 행동하는지는 태도, 사회적 기대, 지각된 통제를 구분하는 [[theory-of-planned-behavior|계획된 행동 이론]]으로 모형화됩니다. 어려움을 겪으면서도 계속 해나가는지는 [[mindset|마인드셋]]에, 해당 분야에 남아 있는지는 [[belonging|소속감]]에 달려 있습니다. 이 세 가지는 행동을 설계하는 데보다 이미 일어난 행동을 사후에 설명하는 데 더 자주 사용됩니다.
-- **AI가 상상되는 방식:** [[metaphors-and-analogies|은유와 유추]]는 교육자와 학생이 AI에 대해 기대하는 것을 형성하며, [[roe-perkins-furze-metaphors-critical-ai-literacy-2025|Roe, Perkins와 Furze(2025)]]가 보여 주듯 [[ai-literacy|AI 리터러시]]를 위한 교수 방법으로도 기능할 수 있습니다.
+- **AI가 상상되는 방식:** [[metaphors-and-analogies|은유와 유추]]는 교육자와 학생이 AI에 대해 기대하는 것을 형성하며, [[roe-perkins-furze-metaphors-critical-ai-literacy-2025|Roe, Perkins, and Furze (2025)]]가 보여 주듯 [[ai-literacy|AI 리터러시]]를 위한 교수 방법으로도 기능할 수 있습니다.
 - **분야의 진화:** 지식베이스는 교육에서의 인공지능을 초기의 [[intelligent-tutoring|지능형 튜터링 시스템]]과 [[knowledge-tracing|지식 추적]]에서 LLM 기반 [[intelligent-tutoring|튜터링]], [[pedagogical-agent|에이전트]], [[agentic-ai|에이전트형 AI]]로 이어지는 흐름으로 추적합니다. 도구 중심 연구에서 사회기술적 프레임워크([[design-thinking|디자인 사고]], [[curriculum-design|교육과정 설계]], [[institutional-change-framework-ai|기관 변화]])로, 그리고 직접 작성한 시스템에서 학습자나 [[teacher-role|비프로그래머]]가 자연어로 동작을 지정하는 사용자 주도 작업 흐름([[vibe-coding|바이브 코딩]])으로의 빠른 전환입니다. [[rismanchian-ai-education-four-decades-aixed-2026|Rismanchian과 Doroudi]]는 AI×Ed 프레임워크로 이 궤적을 형식화하며, 40년에 걸친 학회 논문집의 논문들을 추적해 이 분야가 다양한 구성(AI를 인간 지능과 학습에 대한 유추로 다루는 상당한 연구 포함)에서 응용적이고 데이터 기반이며 연구자 대상인 활용으로 거의 전적으로 옮겨 갔음을 보여 줍니다. 이 전환은 이제 [[llm|LLM]]의 부상으로 일부 되돌려지는 것으로 보입니다(AIED 2024의 "AI-as-analogy" 논문 네 편 중 세 편이 LLM 기반이었습니다).
 - **정서, 불안, 진로의 미래:** AI는 정서적 반응을 유발하고 형성합니다. 감독 감시, 정직성에 대한 두려움, 진로 상실을 아우르는 [[anxiety-and-stress|AI 불안과 스트레스]]가 그렇고, [[career-development-and-readiness|진로 개발과 준비]]는 AI로 뒤흔들린 노동 시장을 위해 교육이 학습자를 어떻게 준비시키는지를 다룹니다([[well-being|웰빙]]도 참고하십시오).
 
@@ -190,6 +190,15 @@ AI가 효과가 있는지 우리가 어떻게 아는가는 그 자체로 하나�
 ## 연결
 
 교육에서의 인공지능은 지식베이스의 모든 개념과 연결됩니다. 다른 모든 개념 페이지가 함께 정의하는 분야이기 때문입니다. 이 페이지를 지식베이스 전체를 탐색하는 출발점으로 삼으십시오.
+
+## 실천을 위한 함의
+
+- 교육과정 설계자는 수준별로 AI 사용을 순서화하여, 중등 학생과 도구 사이에 교사를 두면서 대학원 학습자에게는 책임 있는 인간 동반자와 지도 감독 지원을 제공할 수 있습니다.
+- 교수자는 학생이 AI 산출물을 자신의 추론과 비교하는 과제를 설계할 수 있습니다. 도구가 대신 작업을 산출하는 곳에서는 이득이 사라지기 때문입니다.
+- 관리자는 도구를 과제 완수만이 아니라 지속과 졸업을 움직이는지로 판단하고, 어떤 프로그램과 수준에 관한 발견인지 물을 수 있습니다.
+- 정책 입안자는 도구를 확장하기 전에 관련 전공 분야와 수준의 증거를 요구할 수 있습니다. 한 갈래의 발견이 수준이나 교과를 가로질러 전이되지 않기 때문입니다.
+- 교수진 개발자는 교사가 AI 권고를 교육과정 언어로 설명하는 역량을 기를 수 있게 할 수 있습니다. 영역 기반 설명이 특성 중요도 산출물보다 더 많은 신뢰를 얻기 때문입니다.
+- 교사 교육자는 직접 해 보는 비판적 사용을 AI에 관한 교수와 짝지을 수 있습니다. 이 분야의 두 차원이 서로를 풍부하게 하기 때문입니다.
 
 ## 흔한 오해
 

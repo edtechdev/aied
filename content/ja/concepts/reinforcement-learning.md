@@ -1,7 +1,7 @@
 ---
 title: 強化学習
 created: "2026-10-10T22:55:00-04:00"
-updated: "2026-11-19T06:40:00-05:00"
+updated: "2026-12-20T03:18:51-05:00"
 type: concept
 connected_faqs: [training-ai-tutors-to-guide-rather-than-answer]
 pedagogy: [active-learning, scaffolding]
@@ -10,7 +10,7 @@ ethics: [pedagogical-safety]
 level: [special education, k 12, higher ed]
 confidence: medium
 translation_of: concepts/reinforcement-learning
-source_updated: "2026-11-14T08:32:58-05:00"
+source_updated: "2026-12-15T07:57:47-05:00"
 translation_note: "英語ページの自動翻訳です。母語話者による確認はまだ行われていません。"
 contributors: [editor]
 ai_assist:
@@ -24,7 +24,7 @@ connected_articles: [history-aware-student-simulation, q-learning-lab-rl-teachin
 
 *英語ページの自動翻訳です。母語話者による確認はまだ行われていません。*
 
-> **強化学習**は、報酬信号を通じて AI チューターやエージェントを訓練します。[[special-r1-rl-special-education|Lee (2026)]]、[[singh-eduqwen-pedagogical-rl-2026|Singh (2026)]]、[[pedagogical-safety-rl|Olukolaa and Rahimi (2026)]]、[[ai-coaching-rl-skill-development|Wang (2026)]]は、安全性と技能転移（[[intelligent-tutoring|知的個別指導]]、[[agentic-ai|エージェンティックAI]]）を含む[[pedagogy|教育学的]]目標に強化学習を沿わせています。
+> **強化学習**は、報酬信号を通じて AI チューターやエージェントを訓練します。[[special-r1-rl-special-education|Lee (2026)]]、[[singh-eduqwen-pedagogical-rl-2026|Singh (2026)]]、[[pedagogical-safety-rl|Olukolaa and Rahimi (2026)]]、[[ai-coaching-rl-skill-development|Wang (2026)]]は、安全性と[[transfer-of-learning|技能転移]]（[[intelligent-tutoring|知的個別指導]]、[[agentic-ai|エージェンティックAI]]）を含む[[pedagogy|教育学的]]目標に強化学習を沿わせています。
 
 ## 検討すべき問い
 
@@ -57,6 +57,20 @@ connected_articles: [history-aware-student-simulation, q-learning-lab-rl-teachin
 ## ナレッジベースとのつながり
 
 RL は、エージェントが単一の正しい応答ではなく長期的な学習を最適化しなければならない、現代の[[agentic-ai|エージェンティックAI]]や[[intelligent-tutoring|知的個別指導]]設計の多くを支えています。RL は[[llm-training-and-fine-tuning|lLMの訓練とファインチューニング]]（訓練手法としての RL）、[[scaffolding|足場かけ]]（生産的な苦闘を保つ報酬設計）、[[self-regulated-learning|自己調整学習]]（学習者が自身の方略を調整するのを助けるエージェント）と結びついています。報酬の設計が教育的価値を符号化するため、AIED における RL 研究は[[pedagogical-safety|教授法的安全性と心理的安全性]]と、[[equity-in-ai-education|公平な]]チューター行動の公平性上の検討と緊密に結びついています。
+
+## 実践への含意
+
+プログラム責任者は、ベンダーや開発チームに、チューターの報酬がどの行動に点数を与えるのかを尋ねることができます。報酬は、その設計が何を重んじ、何を無視するかを示すからです。
+
+授業設計者は、目的を完了や時間効率ではなく学習の伸びに据え、その方策が保つべき建設的な活動を名指しできます。
+
+プログラム責任者は、事前知識による配置の効果を確かめられます。得点と速度に報酬を与えられた方策は、すでに成績のよい学生に支援を向けうるからです。
+
+教員は、安全の制約をチューターが報酬を受け取る条件の中に保てます。そうすれば、エンゲージメントの伸びが学習者のウェルビーイングを上回ることはできません。
+
+授業設計者は、その方策を訓練した全系列にわたって評価できます。短いターンの得点が正しく見えても、長い時間軸では目的が誤って指定されていることがあるからです。
+
+研究者は、研究が報酬の条件を報告し、それを検定することを求められます。分野のレビューは、多くの研究が統計的な検定を省いていたことを見出したからです。
 
 ## よくある誤解
 

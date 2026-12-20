@@ -1,11 +1,11 @@
 ---
 title: "AI検出ツールを使うべきですか?"
 created: "2026-10-10T22:57:00-04:00"
-updated: "2026-12-09T22:45:00-05:00"
+updated: "2026-12-20T03:18:51-05:00"
 type: faq
-source_updated: "2026-12-15T17:05:00-05:00"
+source_updated: "2026-12-19T10:51:21-05:00"
 connected_faqs: [redesign-assessment-ai-era, course-ai-policy, reduce-ai-cheating, addressing-common-misconceptions-ai-education]
-connected_podcasts: [design-dont-detect]
+connected_podcasts: [design-dont-detect, the-async-vacuum]
 audience: [instructors, administrators, assessment professionals]
 weight: 85
 assessment: [ai-detection, assessment-validity, academic-integrity]

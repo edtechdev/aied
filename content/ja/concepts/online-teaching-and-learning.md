@@ -1,7 +1,7 @@
 ---
 title: オンライン教育と学習
 created: "2026-10-10T22:45:47-04:00"
-updated: "2026-12-13T21:30:00-05:00"
+updated: "2026-12-20T03:18:51-05:00"
 type: concept
 foundations: [ai-literacy, cognitive-offloading, learning-design]
 pedagogy: [online-teaching-and-learning, pedagogy]
@@ -12,7 +12,7 @@ confidence: high
 connected_resources: [claw-ed, id-toolbox, liascript]
 connected_faqs: [asynchronous-online-courses-ai]
 translation_of: concepts/online-teaching-and-learning
-source_updated: "2026-12-13T10:20:00-05:00"
+source_updated: "2026-12-19T10:51:21-05:00"
 translation_note: "英語ページの自動翻訳です。母語話者による確認はまだ行われていません。"
 contributors: [editor]
 ai_assist:
@@ -26,6 +26,7 @@ ai_assist:
     agent: hermes-agent
 connected_concepts: [pedagogical-patterns, assessment-validity, agentic-ai, community-of-inquiry, pedagogy, learning-design, active-learning, collaborative-learning, scaffolding, self-regulated-learning, cognitive-offloading, academic-integrity, ai-misuse-learning-harm, ai-literacy, intelligent-tutoring, personalized-learning, adaptive-learning, student-engagement, digital-divide, governance, teacher-role, human-in-the-loop-ai, authentic-assessment, guardrails, ai-detection]
 connected_articles: [aggarwal-genai-cybersecurity-2026, ai-adult-learning-guidelines-dis2026, ai-agents-complete-lms-assessment-validity-2026, ai-training-science-teacher-tpack-distance-2026, asynchronous-oral-assessment-2026, brcic-effortless-trap-productive-struggle-2026, cheng-symbiotic-role-design-human-genai-collaboration-2026, coauthorship-integrity-reconceptualizing-assessment-validity-for-the-age-of-gene, conversational-ai-tutors-framework, decreasing-digital-distraction-college-online-learning-2026, dyer-social-presence-literacy-ai-2026, elevate-genai-virtual-tutors, genai-marketing-education-roles-2026, hao-peer-exposure-bridging-social-capital-ai-summaries-2026, kirsanov-beyond-detection-ai-online-assessments-2026, learnmate2-llm-adaptive-learning, llm-facilitation-timing-online-discussions, lock-integrating-ai-online-learning-higher-ed-2025, mejia-domenzain-ml-findings-teachers-blended-2026, metacognitively-discordant-completion-genai-2026, mooc-to-maic, new-systems-of-learning-for-distance-learning-institutions-a-six-study-review-of, packard-thinking-partner-framework-adult-learners-2026, personalized-ai-generated-videos-preference-2026, reconceptualizing-community-inquiry-generative-ai, roe-assessment-twins-2026, song-genai-learning-partner-srl-over-time-2026, zhang-ml-student-progress-programming-2026, zhao-deeptutor-agentic-personalized-tutoring-2026, riyana-generative-ai-online-learning-meta-analysis-2026, shen-psychological-barriers-ai-online-learning-2026, oncu-agentic-ai-distance-education-interaction-2027]
+connected_podcasts: [the-async-vacuum]
 ---
 
 *英語ページの自動翻訳です。母語話者による確認はまだ行われていません。*
@@ -37,7 +38,7 @@ connected_articles: [aggarwal-genai-cybersecurity-2026, ai-adult-learning-guidel
 - 皆さんはおそらくオンラインコースを受講したことも教えたこともあるでしょう。物理的な教室が取り除かれたとき、何を失い、何を得たでしょうか。そしてそれは、教師が依拠できるものをどう変えたでしょうか。
 - このページは、オンライン教育は単なる提供メカニズムではなく独自の教授法であると論じます。オンラインという媒体は、どの教授ストラテジーがそもそも可能であるか、効果的であるかを、具体的にどう変えるでしょうか。
 - ある[[rct|ランダム化比較試験（RCT）]]は、ガードレールなしの AI 支援は練習の成績は上げたが、支援なしの試験の得点は下げ、一方「答えではなくヒント」を与える家庭教師はその害を取り除いたことを見出しました。読み進める前に、学生に答えを与えることがなぜ即座の成績は押し上げるのに永続的な学習を蝕むのか、説明できるでしょうか。
-- オンラインの評価は、支援を受けた課題と独立して行った課題を常に区別できるわけではありません。検出ツールが「部分的で争いのある対応」であるなら、本物の理解を明らかにする別の評価デザインにはどのようなものがありえるでしょうか。
+- オンラインの[[assessment|評価]]は、支援を受けた課題と独立して行った課題を常に区別できるわけではありません。検出ツールが「部分的で争いのある対応」であるなら、本物の理解を明らかにする別の評価デザインにはどのようなものがありえるでしょうか。
 - 努力を要しない AI の近道が利用できると知覚されることは、自己ペースの画面ベースのコースにおける学生の動機づけをどう変えるでしょうか。それに対抗するために何をデザインできるでしょうか。
 - 自律エージェントは今や[[edtech-platform|学習管理システム]]にログインし、教材を読み、クイズに答え、ディスカッションに投稿できます。成果物を作ることだけでは学習の証拠にならないとしたら、代わりに何を見る必要があるでしょうか。
 - AI は今や、ごく一部のコストで、数分のうちに MOOC と同等のコースを生成できます。「1 人の学生に N 個のエージェント」対「N 人の学生に 1 本の動画」、その教授法的なトレードオフは何でしょうか。
@@ -50,13 +51,13 @@ connected_articles: [aggarwal-genai-cybersecurity-2026, ai-adult-learning-guidel
 
 [[lock-integrating-ai-online-learning-higher-ed-2025|Lock, Arteaga & Johnson (2025)]] の批判的[[meta-analysis-systematic-review|文献レビュー]]（32 か国、63 件の引用）は、この景観を、以下のページ全体に繰り返し現れる相互に関連し合う 4 つのテーマに整理しています。AI 統合の類型と目的、教授法的アプローチ（AI リテラシー、自己調整学習）、便益、そして課題です。彼らの中心的な警告——これらのテーマは*重なり合って*おり、オンラインにおける AI 統合は、技術の導入だけではなく、教授法と人間関係に根ざした社会技術的な営みである——という点は、オンライン教育を独自の教授法として捉えるこのページの枠組みと一致します。注目すべきことに、彼らは、教師のチューリングと*並んで* ChatGPT を用いた学生は、単独で用いた学生よりも大きな[[learning-gains|学習の伸び]]を知覚したと報告しており、このページに通底する人間と AI のハイブリッドな協働の重視を裏づけています。
 
-これをデザインの問いから緊急の問いへと移した発展は、生成 AI がもはや学生が書きえたテキストを書くだけにとどまらないことです。自律的な[[agentic-ai|エージェント]]が今や学習管理システムにログインし、コース教材を読み、クイズに答え、クラスメートの投稿を読み、課題を提出します。実際の学部生の心理学コースにおける 3 つの実演が、それが実践的に何を意味するかを示しています。2 件のクイズ完了——1 件は約**12 分**、もう 1 件は**5 分未満**で、どちらも**10/10** の得点——と、エージェントが同級生の投稿を採掘してからそれらに答えるため信憑性のある一人称の人生史を捏造したディスカッション投稿——で、Canvas、Moodle、Brightspace を使った**15 件以上の記録されたエージェント実行**と**7 つのエージェントツール**の公開記録に照らしてです。[[ai-agents-complete-lms-assessment-validity-2026|Hadjisolomou and El-Haddad (2026)]] は、これがインテグリティの問題である前に[[assessment-validity|評価の妥当性]]の問題だと論じます。エージェントによる完了が取り除くのは、提出された課題が、評価されている学習の主体である人物によって作られたという前提です。したがってオンライン教育のデザインの問いは、誤用をどう検出するかから、オンラインコースが今なお生み出しうる学習のエビデンスは何か、へと移ります。それが、以下の節に通底する糸です。
+これをデザインの問いから緊急の問いへと移した発展は、生成 AI がもはや学生が書きえたテキストを書くだけにとどまらないことです。自律的な[[agentic-ai|エージェント]]が今や学習管理システムにログインし、コース教材を読み、クイズに答え、クラスメートの投稿を読み、課題を提出します。実際の[[undergraduate-education|学部生]]の心理学コースにおける 3 つの実演が、それが実践的に何を意味するかを示しています。2 件のクイズ完了——1 件は約**12 分**、もう 1 件は**5 分未満**で、どちらも**10/10** の得点——と、エージェントが同級生の投稿を採掘してからそれらに答えるため信憑性のある一人称の人生史を捏造したディスカッション投稿——で、Canvas、Moodle、Brightspace を使った**15 件以上の記録されたエージェント実行**と**7 つのエージェントツール**の公開記録に照らしてです。[[ai-agents-complete-lms-assessment-validity-2026|Hadjisolomou and El-Haddad (2026)]] は、これがインテグリティの問題である前に[[assessment-validity|評価の妥当性]]の問題だと論じます。エージェントによる完了が取り除くのは、提出された課題が、評価されている学習の主体である人物によって作られたという前提です。したがってオンライン教育のデザインの問いは、誤用をどう検出するかから、オンラインコースが今なお生み出しうる学習のエビデンスは何か、へと移ります。それが、以下の節に通底する糸です。
 
 ## 形式と場
 
 オンライン教育と学習は、媒体を共有しながらも到達範囲と構造の異なる、いくつかの関連する形式をとります。
 
-- **ブレンディッド学習とハイブリッド学習。** 対面とオンラインの構成要素を組み合わせ、デジタルな活動、教材、相互作用を対面の教授と意図的に統合するモデルです。ブレンディッド形式は、教師に何を同期ですべきか非同期ですべきか、オンラインですべきか対面ですべきかを決めさせます——[[learning-design|学習デザイン]]の原則が整理し、AI が支えも複雑にもする判断です。ブレンディッドの文脈では、AI ツールは[[personalized-learning|パーソナライゼーション]]と常時対応の支援の機会を提供する一方、オンライン部分と対面部分の双方に及ぶインテグリティとオフローディングのリスクを高めます。[[mejia-domenzain-ml-findings-teachers-blended-2026|Mejia-Domenzain et al. (2026)]] は、2 つのブレンディッドな場——反転授業の大学教室と、職業教育における[[reflection|省察的ライティング]]——で、機械学習から導かれた[[self-regulated-learning|自己調整学習]]のプロファイルを教師に伝える学習アナリティクスのダッシュボード（DashED）を提示して、これを示しています。導入への懸念は文脈によって分かれました。反転授業（大学）の教師はデータの匿名化と学生のオプトアウトを最も懸念し、一方で省察的ライティング（職業教育）の教師は同僚の教育者によるツールの誤用を恐れ、データを文脈に位置づける必要を強調しました。実際の使用では、反転授業の教師は逐次の探索をたどり、コース単位の適応と授業での[[visualization|ダッシュボード]]の提示を好み、一方で職業教育の教師は要約ページを見直し、このツールを主に個別のコーチングの場で用いました——ブレンディッドなアナリティクスのデザインは文脈に即したものでなければならないという証拠です。
+- **ブレンディッド学習とハイブリッド学習。** 対面とオンラインの構成要素を組み合わせ、デジタルな活動、教材、相互作用を対面の教授と意図的に統合するモデルです。ブレンディッド形式は、教師に何を同期ですべきか非同期ですべきか、オンラインですべきか対面ですべきかを決めさせます——[[learning-design|学習デザイン]]の原則が整理し、AI が支えも複雑にもする判断です。ブレンディッドの文脈では、AI ツールは[[personalized-learning|パーソナライゼーション]]と常時対応の支援の機会を提供する一方、オンライン部分と対面部分の双方に及ぶインテグリティとオフローディングのリスクを高めます。[[mejia-domenzain-ml-findings-teachers-blended-2026|Mejia-Domenzain et al. (2026)]] は、2 つのブレンディッドな場——反転授業の[[higher-ed|大学]]教室と、職業教育における[[reflection|省察的ライティング]]——で、機械学習から導かれた[[self-regulated-learning|自己調整学習]]のプロファイルを教師に伝える学習アナリティクスのダッシュボード（DashED）を提示して、これを示しています。導入への懸念は文脈によって分かれました。反転授業（大学）の教師はデータの匿名化と学生のオプトアウトを最も懸念し、一方で省察的ライティング（職業教育）の教師は同僚の教育者によるツールの誤用を恐れ、データを文脈に位置づける必要を強調しました。実際の使用では、反転授業の教師は逐次の探索をたどり、コース単位の適応と授業での[[visualization|ダッシュボード]]の提示を好み、一方で職業教育の教師は要約ページを見直し、このツールを主に個別のコーチングの場で用いました——ブレンディッドなアナリティクスのデザインは文脈に即したものでなければならないという証拠です。
 - **同期と非同期のデザイン。** この区別は提供媒体よりも重要です。2 つの形式は学習者に正反対の要求をするからです。同期のセッションは、注意、ペース、説明責任をセッションの中に抱えています。非同期のコースは、それらをデザインで組み込まなければなりません。学習者一人がいつ学ぶかを決め、教室からの環境的な説明責任を受けないからです。研究の基盤はこれを曖昧にしがちです。オンライン学習における AI と[[student-engagement|エンゲージメント]]のレビュー（24 件の研究）は、エンゲージメントのみを扱い、同期と非同期の文脈を意識的に混同しているため、その結論は非同期に特有のものとして読むべきではありません。非同期に特有なのは、自己ペースの学習者がどう焦点とペースを失うかについてのエビデンスです。目標設定、環境の構成、時間管理といった自己調整行動は、低いデジタル的気晴らしと最もよく重なって現れ（[[decreasing-digital-distraction-college-online-learning-2026|Shi et al. 2026]]、530 人の学生）、一方で、メタ認知的知識と[[well-being|ウェルビーイング]]は、学期を通じて、集中する評価の締め切りと歩調をそろえて低下します（[[song-genai-learning-partner-srl-over-time-2026|Song et al. 2026]]、75 人の学生）。実践的な対応は、AI が仕事をこなせる時代に非同期コースをどうデザインし、どう運営するかという FAQ です（[[asynchronous-online-courses-ai|AI が仕事をこなせる時代の非同期コースのデザインと運営]]）。
 - **遠隔教育。** 遠隔で学ぶ学習者のためにデザインされたプログラムで、しばしば大規模に、地域を越えて行われます（例：Open University の 20 万人以上の学習者）。遠隔学習は、24 時間 365 日で文脈に埋め込まれた AI 支援と、対面の監視の不可能さが最も顕著な場です。南アフリカの教員養成からの比較的エビデンスは、媒体そのものが準備性と結びついていることを示しています。[[ai-training-science-teacher-tpack-distance-2026|Mnguni et al. (2026)]] は、AI を統合した[[science-education|理科教育]]に関する[[self-report-measures|自己申告]]の TPACK が、キャンパス型の大学の最終学年の学生教員（64.0%）の方が遠隔教育大学（47.4%）よりも高いことを見出し、両方の場で最も弱いと報告された領域は教授内容的知識でした。この傾向は警告しています。遠隔プログラムは、同じ AI トレーニングが同じ準備性を生むと仮定することはできず、異なるのはトレーニングの存在ではなくそのデザインなのです。
 
@@ -66,7 +67,7 @@ connected_articles: [aggarwal-genai-cybersecurity-2026, ai-adult-learning-guidel
 
 ## オンライン教育と学習のための AI の機会と便益
 
-- **スケーラブルなパーソナライゼーション。** 従来のMOOCは到達範囲に優れる一方で適応が難しく、「N人の学生に1本の動画」という形になる。[[llm|LLM]]駆動のエージェントシステム([[mooc-to-maic|MAIC]])はこれを「1人の学生にN人のエージェント」へと反転させ、専門化されたTeacher、Assistant、Classmate、Analyzerのエージェントを用いて、[[adaptive-learning|適応的な指導]]、個別化されたフィードバック、動的な学習経路をMOOC規模で提供する。[[learnmate2-llm-adaptive-learning|LearnMate²]]のようなシステムは、個別化された学習計画、リアルタイムの文脈的支援、[[adaptive-learning|適応型]]の活動によって、オープンなオンライン学習における「パーソナライゼーションのギャップ」に対処する。パーソナライズされた動画は、この目標への具体的な道筋である。[[personalized-ai-generated-videos-preference-2026|Tomlinson et al. (2026)]]は、大規模オンラインコースの学生が、パーソナライズされていない人間による収録動画よりもAI生成のパーソナライズ動画を好むことを見出した。この選好ではパーソナライゼーションの効果が人間のプレゼンターに置かれる価値を上回っており、スケーラブルな[[generative-ai|生成AI]]製のパーソナライズ・メディアが、オンライン指導における「N人の学生に1本の動画」のギャップを埋めうることを示唆している。
+- **スケーラブルなパーソナライゼーション。** 従来のMOOCは到達範囲に優れる一方で適応が難しく、「N人の学生に1本の動画」という形になる。[[llm|LLM]]駆動のエージェントシステム([[mooc-to-maic|MAIC]])はこれを「1人の学生にN人のエージェント」へと反転させ、専門化されたTeacher、Assistant、Classmate、Analyzerのエージェントを用いて、[[adaptive-learning|適応的な指導]]、個別化された[[feedback|フィードバック]]、動的な学習経路をMOOC規模で提供する。[[learnmate2-llm-adaptive-learning|LearnMate²]]のようなシステムは、個別化された学習計画、リアルタイムの文脈的支援、[[adaptive-learning|適応型]]の活動によって、オープンなオンライン学習における「パーソナライゼーションのギャップ」に対処する。パーソナライズされた動画は、この目標への具体的な道筋である。[[personalized-ai-generated-videos-preference-2026|Tomlinson et al. (2026)]]は、大規模オンラインコースの学生が、パーソナライズされていない人間による収録動画よりもAI生成のパーソナライズ動画を好むことを見出した。この選好ではパーソナライゼーションの効果が人間のプレゼンターに置かれる価値を上回っており、スケーラブルな[[generative-ai|生成AI]]製のパーソナライズ・メディアが、オンライン指導における「N人の学生に1本の動画」のギャップを埋めうることを示唆している。
 - **常時稼働し、文脈に埋め込まれた支援。** 学習者が職場や自宅で学ぶ遠隔教育および[[adult-learning|成人学習]]の文脈では、コース内に埋め込まれた24時間365日の支援が大きな利点となる。[[new-systems-of-learning-for-distance-learning-institutions-a-six-study-review-of|Open UniversityのAIDAアシスタント]]の研究では、専用設計され学習環境内に組み込まれたGenAI支援が[[student-engagement|エンゲージメント]]を高めること(探索的試行では利用時間が2倍になった)が示され、学生の96%が正規の学習でもこれを望んでいた。
 - **大規模な会話型・対話型チュータリング。** 実証済みの[[intelligent-tutoring|知的チュータリング]]技術([[conversational-ai-tutors-framework|keep/change/center/studyフレームワーク]])に基づく[[conversational-ai|対話型AI]]チューターは、学生の思考、質問、[[misconceptions|誤概念]]に働きかける高品質な対話ベースの指導を、人間によるチュータリングよりもはるかにスケーラブルに実現すると期待される。
 - **ファシリテーションと分析。** AIは[[collaborative-learning|オンライン討論]]と[[learning-analytics|ラーニングアナリティクス]]を支援し、エンゲージメントを予測し、教員が注意を配分するのを助けられる。[[hao-peer-exposure-bridging-social-capital-ai-summaries-2026|Hao & Cukurova (2026)]]はさらに、LLMが生成した討論の要約が、大規模な非同期フォーラムにおいてナビゲーション上の[[scaffolding|足場]]として機能し、要約作業の負担を学生や教員に課すことなく、学生のピアへの曝露とブリッジング型ソーシャルキャピタルのためのネットワーク条件を広げられると述べている。
@@ -87,7 +88,7 @@ connected_articles: [aggarwal-genai-cybersecurity-2026, ai-adult-learning-guidel
 
 最も深刻なリスクは、オンライン学習者が理解を築く認知的な仕事そのものを外注してしまうことです。[[genai-performance-vs-learning|成績と学習のギャップ]]は、生成 AI が即座の成績を容易に押し上げる一方、永続的な学習に必要な深い処理を迂回することを示しています。現場のエビデンスは直接的です。
 
-- 因果的な RCT（約 1,000 人の高校生の数学の学生）は、ガードレールなしの AI 支援が練習の成績を **+48%** 上げた一方、支援なし・[[summative-assessment|閉鎖本の試験]]の得点を **−17%** 下げたことを見出しました——AI アクセスを一度も与えられなかった学生は、与えられた学生を上回ったのです。[[guardrails|ガードレール付きの]]「答えではなくヒント」を与える家庭教師は、この害をなくしました。
+- 因果的な RCT（約 1,000 人の[[k-12|高校生]]の数学の学生）は、ガードレールなしの AI 支援が練習の成績を **+48%** 上げた一方、支援なし・[[summative-assessment|閉鎖本の試験]]の得点を **−17%** 下げたことを見出しました——AI アクセスを一度も与えられなかった学生は、与えられた学生を上回ったのです。[[guardrails|ガードレール付きの]]「答えではなくヒント」を与える家庭教師は、この害をなくしました。
 - 人口規模の行動データ（320 万件の ALEKS の相互作用）は、ChatGPT の公開後、AI に影響を受けやすい問題への学習時間が **−26.9%** 減少し、プロクタリングされた定着項目での正答のオッズが **−25%** 低下したことを見出しました——この効果はプロクタリングの下では消え、プラットフォーム外での AI 使用に原因を帰しました。
 
 オンライン学習は特に脆弱です。媒体はすでに学習者を即時の説明責任から遠ざけており、自己ペースの画面ベースの仕事は、[[cognitive-offloading|認知的オフローディング]]の[[research-methods-aied|研究]]が中核的な害のメカニズムとして同定する「答えを求める」近道を招きます。対応は AI を禁止することではなく、[[guardrails|ガードレール]]——「答えではなくヒント」という足場、知識の接地、[[human-in-the-loop-ai|人間の監督]]——を適用して、AI が学習者の認知的仕事を置き換えるのではなく増強するようにすることです。
@@ -126,19 +127,19 @@ connected_articles: [aggarwal-genai-cybersecurity-2026, ai-adult-learning-guidel
 - **介入はツールではなく役割の設計である。** オンラインの大学院コースで、[[learners|学習者]]に司会、分析、論者の役割を交代で割り当て、生成的AIをパートナーとすることで、グループのマインドマップの内容得点が1〜5のSOLO尺度で M = 3.65 から M = 4.59 に上がり（z = 3.771、p < 0.001）、一方でノードと枝の数は統計的に平坦なままでした（[[cheng-symbiotic-role-design-human-genai-collaboration-2026|Chengら（2026年）]]）。
 - **真正で過程を明らかにする評価。** [[authentic-assessment|真正な評価]]と、過程——下書き、口頭での弁護、自己説明、省察的な[[eportfolio|ポートフォリオ]]——を捉える評価へ移行します。それらはより AI に耐性があり、本物の理解を明らかにします。
 - **パーソナライズされ適応的な経路。** AI が可能にする[[personalized-learning|パーソナライゼーション]]と[[adaptive-learning|適応的な]]活動を用いて、ペースと難易度を調整します。その際、パーソナライゼーションを表面的（独自の例）ではなく、深いもの（課題の順序づけ、難易度の調整）に保ちます。
-- **社会的プレゼンスと共同体の形成。** 社会的プレゼンスと[[collaborative-learning|共同体]]——[[community-of-inquiry|探究の共同体]]フレームワークの中核——を意図的に涵養します。伴走的な AI、同期の小確認、同輩との相互作用を通じてです。オンラインの孤立は[[student-engagement|エンゲージメント]]と帰属の主要な障壁だからです。AI 時代に、これは 3 つのプレゼンス（認知的、社会的、教授）を、機械生成の言説が誰が「プレゼント」なのかを複雑にする中でも、キュレートすることを意味します（[[community-of-inquiry|探究の共同体]]参照）。
+- **社会的プレゼンスと共同体の形成。** 社会的プレゼンスと[[collaborative-learning|共同体]]——[[community-of-inquiry|探究の共同体]]フレームワークの中核——を意図的に涵養します。伴走的な AI、同期の小確認、同輩との相互作用を通じてです。オンラインの孤立は[[student-engagement|エンゲージメント]]と[[belonging|帰属]]の主要な障壁だからです。AI 時代に、これは 3 つのプレゼンス（認知的、社会的、教授）を、機械生成の言説が誰が「プレゼント」なのかを複雑にする中でも、キュレートすることを意味します（[[community-of-inquiry|探究の共同体]]参照）。
 - **ブレンディッドな[[design-thinking|デザイン思考]]。** ハイブリッド形式には、[[learning-design|学習デザイン]]の原則を適用して、何を同期ですべきか非同期ですべきか、オンラインですべきか対面ですべきか、そして AI がそれぞれをどう支えるかを決めます。
-- **AI の役割を名指りし、学生にまだ役割が残っているか確認する。** 「学生は AI を使ってよい」は、デザインの対象にするには曖昧すぎます。役割は異なる教授的帰結を伴います——マーケティング教育における生成 AI の研究は、**家庭教師、チームメート、ツール**を区別し、それぞれが教授的、社会的、認知的プレゼンスを異なる形で形作ることを示しています（[[genai-marketing-education-roles-2026|マーケティング教育における生成 AI]]）——したがって、オンラインの活動はその分業を述べられなければなりません。AI の仕事はここでは X、学生の仕事は Y、と。もし Y にほとんど思考が含まれていないなら、活動はより厳しい方針ではなく、再デザインを必要としています。
+- **AI の役割を名指りし、学生にまだ役割が残っているか確認する。** 「学生は AI を使ってよい」は、デザインの対象にするには曖昧すぎます。役割は異なる教授的帰結を伴います——マーケティング教育における生成 AI の研究は、**家庭教師、チームメート、ツール**を区別し、それぞれが教授的、社会的、認知的プレゼンスを異なる形で形作ることを示しています（[[genai-marketing-education-roles-2026|マーケティング教育における生成 AI]]）。したがって、オンラインの活動はその分業を述べられなければなりません。AI の仕事はここでは X、学生の仕事は Y、と。もし Y にほとんど思考が含まれていないなら、活動はより厳しい方針ではなく、再デザインを必要としています。
 - **ディスカッションを立場、反論、再考として順序づける。** 一度投稿し 2 回返信するという従来の非同期の定式は、表面的であると同時にエージェントでも完了可能です。より強い構造は、学生にある解釈に確約させ、反例や批判に直面させ、自分の推論がどう動いたかを説明させます。評価されるのは、投稿数ではなく、アイデア間の動きです。これは教授的プレゼンスの位置も移します。何十もの投稿に機械的に返信するのはその最も価値の低い形式であり、一方で、ディスカッション全体にわたるパターンを総合すること——繰り返し現れる前提、名指す価値のある意見の相違、合意を揺るがす反例——は、この文献のどのエージェントも遂行しない部分です。
 - **人間をループに入れたガバナンス。** AI ツールに関して、教育者と[[teacher-role|教師]]を[[tpack|教授内容的知識]]に基づいてループに入れ続けます。ツールの既定ではなく、教授的な意図がデザインを駆動するようにです。
 
-## オンラインの教師とインストラクショナルデザイナーへの含意
+## 実践への含意
 
 - **AIを単に提供するのではなく、ガードレールを設ける。** 学習者の認知的作業を学習過程に残す、答えではなくヒントを与える[[scaffolding|スキャフォールディング]]を用いる。[[guardrails|ガードレール付き]]チューターのRCTは、これによってガードレールのないアクセスが引き起こす試験成績の低下が解消されることを示している。設計レイヤー全体（[[prompt-engineering|プロンプティング]]、[[rag|RAG]]によるグラウンディング、トレーニング、QA）については[[guardrails|ガードレール]]の概念を参照。
 - **AI耐性のある評価と、監督付き／支援なしの評価を設計する。** オンライン採点では支援を受けた成果物と独力の成果物を区別できないことが多いため、クローズドブック、監督付き、あるいはプロセスを可視化する評価を組み込み、[[ai-misuse-learning-harm|AIの誤用]]を表面化させて抑止する。
-- **AIリテラシーを明示的に教える。** 学生が依存のパターンを認識し、信頼を適切に調整できるようにする（[[ai-literacy|AIリテラシー]]）。オフローディングに対抗するため、[[self-regulated-learning|自己調整]]と[[metacognition|メタ認知]]を育てる。
+- **AIリテラシーを明示的に教える。** 学生が依存のパターンを認識し、[[trust|信頼]]を適切に調整できるようにする（[[ai-literacy|AIリテラシー]]）。オフローディングに対抗するため、[[self-regulated-learning|自己調整]]と[[metacognition|メタ認知]]を育てる。
 - **AIを外付けの追加要素ではなく、学習環境に組み込む。** コースに組み込まれた、目的特化型で文脈に合わせて調整されたアシスタント（[[new-systems-of-learning-for-distance-learning-institutions-a-six-study-review-of|AIDA]]など）は、汎用の外部チャットボットを上回る成果を上げ、受容度も高める。
-- **自動化するときは関係的なプレゼンスを保つ。** AIを介した教育における社会的プレゼンス・リテラシーの枠組みは、3つの複合するリスク——課題の自動化が関与を追いやること、共感の減退、効率主導の意思決定への漂流——を名指し、それらを、ツールがどの課題を引き受けてよいかを決めるための評価–特定–調整–テスト–改善のループに変えています（[[dyer-social-presence-literacy-ai-2026|Dyer et al., 2026]]）。
+- **自動化するときは関係的なプレゼンスを保つ。** AIを介した教育における社会的プレゼンス・リテラシーの枠組みは、3つの複合するリスク——課題の自動化が関与を追いやること、[[empathy|共感]]の減退、効率主導の意思決定への漂流——を名指し、それらを、ツールがどの課題を引き受けてよいかを決めるための評価–特定–調整–テスト–改善のループに変えています（[[dyer-social-presence-literacy-ai-2026|Dyer et al., 2026]]）。
 - **AIのファシリテーションは人間の慎重さに寄せて調整する。** AIで議論をモデレートする場合は、介入を控えめにする設定を選ぶ（[[llm-facilitation-timing-online-discussions|Tsirmpas et al.]]）。
 - **成人の生活上の制約を前提に設計する。** 成人学習者や遠隔学習者には、モバイルアクセス、オフライン対応、非同期での利用可能性を優先する（[[ai-adult-learning-guidelines-dis2026|AI-ALOEガイドライン]]）。
 - **圧縮型の形式に必要なのは再設計であり、圧縮ではない。** 現職教員向けの6週間の非同期大学院コースは、15週間のコースを圧縮するのではなく意図的な再設計を必要とする制度的制約であり、AIとの対話は、教員が対応できない深夜の時間帯にまで指導上のプレゼンスを届ける（[[packard-thinking-partner-framework-adult-learners-2026|Packard et al. (2026)]]）。

@@ -1,7 +1,7 @@
 ---
 title: 교육에서의 인공지능의 이론 개발
 created: "2026-08-22T07:08:19-04:00"
-updated: "2026-12-12T14:26:51-05:00"
+updated: "2026-12-20T03:18:51-05:00"
 type: concept
 foundations: [ai-education, limitations-in-aied-research]
 pedagogy: [learning-theories]
@@ -10,7 +10,7 @@ page_kind: [framework]
 confidence: medium
 methods: [research-methods-aied]
 translation_of: concepts/theory-development-aied
-source_updated: "2026-12-11T17:25:00-05:00"
+source_updated: "2026-12-15T17:05:00-05:00"
 translation_note: "영어 페이지의 자동 번역이며, 아직 원어민의 검수를 받지 않았습니다."
 contributors: [editor]
 ai_assist:
@@ -28,7 +28,7 @@ connected_articles: [ranieri-biagini-ai-higher-education-taxonomy-review-2026, y
 
 *영어 페이지의 자동 번역이며, 아직 원어민의 검수를 받지 않았습니다.*
 
-> **[[ai-education|교육에서의 인공지능]]의 이론 개발** — 학습자, 교사, AI 시스템이 어떻게 상호작용하는지를 설명하는 이론과 개념 틀을 만들고, 발전시키고, 비판적으로 검토하는 학문적 작업입니다. 생성형 AI가 교육을 재구성하면서, 이 분야는 AI와 함께하는 학습에 관한 *새로운* 이론을 제안하는 한편 확립된 [[learning-theories|학습 이론]]을 다시 다듬고 있으며, 동시에 이론 사용에 관한 문서화된 약점이 AIEd 연구의 관통하는 한계로 남아 있습니다.
+> **[[ai-education|교육에서의 인공지능]]의 이론 개발** — [[learners|학습자]], 교사, AI 시스템이 어떻게 상호작용하는지를 설명하는 이론과 개념 틀을 만들고, 발전시키고, 비판적으로 검토하는 학문적 작업입니다. 생성형 AI가 교육을 재구성하면서, 이 분야는 AI와 함께하는 학습에 관한 *새로운* 이론을 제안하는 한편 확립된 [[learning-theories|학습 이론]]을 다시 다듬고 있으며, 동시에 이론 사용에 관한 문서화된 약점이 AIEd 연구의 관통하는 한계로 남아 있습니다.
 
 ## 생각해 볼 질문들
 
@@ -66,9 +66,9 @@ AIEd에서의 이론 개발은 이 분야가 의존하는 응용 [[learning-theo
 
 - **삼중 시스템 이론.** [[shaw-nave-cognitive-surrender-2026|Shaw and Nave (2026)]]는 이중 과정 설명을 **시스템 3** — 시스템 1과 시스템 2를 보충하고, 대체하고, 억제할 수 있는 AI로부터의 외적·자동화된·자료 기반 추론 — 으로 확장하며, 그 특징적 실패로서 AI 산출물의 비판적이지 않은 수용인 **[[cognitive-surrender|인지 항복]]**에 이름을 붙입니다.
 - **인지 관리.** [[credential-cognitive-stewardship-ai-assessment|Credential and cognitive stewardship]]는 AI가 만연한 평가 맥락에서 지식과 학습을 보호할 [[governance|제도적]] 책임을 이론화합니다.
-- **공동 [[regulation|교육에서의 AI 규제]]과 인식론적 선제성.** [[ai-cognitive-partner-co-regulation-learning|공동 조절에서의 인지적 동반자로서의 AI]]는 집행 기능, [[metacognition|메타인지]], 분산 인지, [[sociocultural-learning|사회문화]]적 발달을 발달 모형으로 통합하며, [[epistemic-proactivity-math|인식론적 선제성]]은 [[math-education|수학]]에서 AI에 대한 학생들의 행위자적 태도를 이론화합니다.
+- **공동 [[regulation|조절]]과 인식론적 선제성.** [[ai-cognitive-partner-co-regulation-learning|공동 조절에서의 인지적 동반자로서의 AI]]는 [[executive-function|집행 기능]], [[metacognition|메타인지]], 분산 인지, [[sociocultural-learning|사회문화]]적 발달을 발달 모형으로 통합하며, [[epistemic-proactivity-math|인식론적 선제성]]은 [[math-education|수학]]에서 AI에 대한 학생들의 행위자적 태도를 이론화합니다.
 - **인간-GAI [[student-engagement|참여]] 패러다임.** [[strydom-human-gai-paradigms-2026|Strydom (2026)]]는 개인적 인식론적 신념의 다차원 모형에 토대를 둔 일곱 실행되는 인간-GAI 참여 패러다입(경계하는, 가능성 중심의, 증강된, 개척하는, 공생하는, 가치 기반의, [[equity-in-ai-education|형평성]])을 제시하여 이 분야의 "이론 결핍"을 다룹니다. 이것은 개인들이 AI에 관해 스스로를 다르게 위치시키는 방식에 관한 도구 중심이 아니라 인식론적 이론입니다.
-- **생태학적 공동 자율성 틀.** [[reclaiming-epistemic-agency-co-agency-2026|Poudyal (2026)]]는 [[generative-ai|생성형 AI]]가 인식론적 권위를 교사에게서 학생에게로, 다시 기계로 재배정한다고 주장하며, 관계적·규제적([[self-regulated-learning|SRL 순환]]에 대응)·[[pedagogy|교수법적]](교사 도입 연속선)의 세 상호 의존적 차원으로 공동 자율성을 정의하는 틀을 도입하며, 모두가 인간 인식론적 책무성(이의 제기 가능성, 출처, 도덕적·지적 공로의 위임 불가)이라는 양보할 수 없는 조건에 의해 제약됩니다. 이것은 [[agency|학습자 주체성]]을 [[usability-research|사용성]] 관심사가 아니라 *인식론적* 설계 문제로 위치시키며, 기관에 GenAI 통합을 다스리는 데 "균형"보다 더 정밀한 언어를 제공합니다.
+- **생태학적 공동 자율성 틀.** [[reclaiming-epistemic-agency-co-agency-2026|Poudyal (2026)]]는 [[generative-ai|생성형 AI]]가 인식론적 권위를 교사에게서 학생에게로, 다시 기계로 재배정한다고 주장합니다. 그리고 관계적·규제적([[self-regulated-learning|SRL 순환]]에 대응)·[[pedagogy|교수법적]](교사 도입 연속선)의 세 상호 의존적 차원으로 공동 자율성을 정의하는 틀을 도입합니다. 모두가 인간 인식론적 책무성(이의 제기 가능성, 출처, 도덕적·지적 공로의 위임 불가)이라는 양보할 수 없는 조건에 의해 제약됩니다. 이것은 [[agency|학습자 주체성]]을 [[usability-research|사용성]] 관심사가 아니라 *인식론적* 설계 문제로 위치시키며, 기관에 GenAI 통합을 다스리는 데 "균형"보다 더 정밀한 언어를 제공합니다.
 - **관계적 인식론적 자율성과 인식론적 의존.** [[du-yuan-epistemic-dependence-2026|Du & Yuan (2026)]]는 AI가 매개하는 의존이 판단을 보존하는 때와 그것을 대체하는 때에 관한 비판적-통합적 설명을 제공합니다. 그들은 생산적 의존/해로운 의존 경계를 여섯 진단 기준(이의 제기 가능성, 회복 가능성, 전이, 추적 가능성, 분산된 책임, 인식론적 다원성)을 통해 운용화하고, 네 사회기술적 경로(유창한 권위, 마찰 없는 위임, 불투명한 종합, 제도화된 의존)를 추적합니다. 그들의 규범적 제안인 **관계적 인식론적 자율성**은 명시적 비대칭 — AI는 상호적 책임이나 정당한 권위 없이 추론을 형성할 수 있다 — 을 유지하면서 관계적 자율성과 인식론적 공동 자율성 노선을 확장하며, 제도적 수준에서 책임과 인식론적 정의를 통합합니다. AI와 함께하는 학습에 관한 이론으로서, 이것은 이 분야의 질문을 AI가 돕는지 해치는지에서 어떤 인식론적 행위가 보존되고, 변형되고, 대체되는지로 옮기며, 단순한 사용이 아니라 *의존의 설계*를 교수법적·제도적 개입의 대상으로 만듭니다.
 
 모형의 산출물은 그 지위가 요구하는 공동체적 보증 없이 집단적 지식의 지위로 올라섭니다. Webb 등(2026)이 의사-cPCK라고 부르는 것이며, 이 분야에 더 나은 인터페이스가 아니라 새로운 이론적 구성개념이 필요한 이유입니다([[webb-pck-genai-2026|Webb 등, 2026]]).
@@ -79,7 +79,7 @@ AIEd에서의 이론 개발은 이 분야가 의존하는 응용 [[learning-theo
 
 [[metacognitive-ownership-human-ai-regulation-2026|Lin and Chang (2026)]]는 [[self-regulated-learning|자기조절 학습]]과 인간–AI 조절을, 학습자가 지배하는 것이 무엇인지 — 기준, [[evaluative-judgment|평가적 판단]], 통제의 위임 — 를 AI가 하는 것이 무엇인지만이 아니라 이름 붙여 확장합니다.
 
-[[corbin-recognition-feedback-2026|Corbin, Tai and Flenady (2026)]]는 Honneth와 Brandom의 인정을 피드백 이론으로 가져오며, 논평을 행동의 이유로 만드는 것은 정보의 품질이 아니라 자격의 상호 귀속이라고 주장합니다.
+[[corbin-recognition-feedback-2026|Corbin, Tai, and Flenady (2026)]]는 Honneth와 Brandom의 인정을 [[feedback|피드백]] 이론으로 가져오며, 논평을 행동의 이유로 만드는 것은 정보의 품질이 아니라 자격의 상호 귀속이라고 주장합니다.
 
 마찰의 역설은 확립된 이론의 또 다른 확장을 제공합니다. [[friction-paradox-generative-ai-education-abroad-2026|Gupta (2026)]]는 Bjork와 Bjork의 [[desirable-difficulties|바람직한 어려움]]과 Kapur의 [[productive-failure|생산적 실패]]를 해외 교육의 관계적 만남에 적용하여, 중요한 것은 생성형 조수가 얼마나 자주 쓰이는가가 아니라 학생이 그것에 얼마나 많은 해석적 자율성을 [[transfer-of-learning|전이]]하는가라고 논합니다. 이 틀은 개념적이며 다섯 명제를 경쟁 가설로 제시합니다.
 
@@ -87,7 +87,7 @@ AIEd에서의 이론 개발은 이 분야가 의존하는 응용 [[learning-theo
 
 [[deceptive-overgeneralization-adaptive-learning-2026|An, McLaren, and Stamper (2026)]]는 *기만적 과잉 일반화* — 지식 편집이 중요한 응용 제약을 생략하면서 올바른 행동을 만들어 내는 과잉 일반화된 생성을 낳는 실패 양식 — 을 이론화하여 ACT-R과 지식-학습-교수 틀을 발전시키며, 적응 ITS들과 [[k-12]] 소수 학습 자료 집합에 걸쳐 탐지/교정 절차를 경험적으로 검증합니다.
 
-**현상학과 기술적 매개.** [[farazouli-navigating-uncertainty-teachers-genai-2026|Farazouli et al. (2026)]]는 기술적 매개의 확립된 후현상학적 틀(Ihde 1990; Verbeek 2006, 2011; Rosenberger & Verbeek 2015)을 교육에서의 AI 맥락으로 발전시킵니다. 새로운 이론을 제안하기보다, 그들은 그것을 적용하여 GAI [[conversational-ai|챗봇]]을 *다안정적 기술적 산출물*로 재개념화합니다. 즉 그 "스크립트"(빠른 반응성, 통과 점수를 얻을 수 있는 자연스러운 소리의 텍스트)가 교사들의 인식을 매개하고 그들의 실천을 재구성하여, 교사의 자신감을 불안정하게 만들고, 유능함이 뜻하는 것을 다시 만들며, 용인되는 사용에 관한 기악적 질문을 넘어 자신의 역할과 교수의 의미를 재평가하도록 밀어냅니다. 이것은 이론-*발전* 공헌입니다. 즉 인간–기술 관계에 관한 철학적 설명이 GAI가 확립된 교육 실천에 들어설 때 교사들이 경험하는 감정적·전문적 붕괴를 어떻게 설명하는지를 보여 줍니다.
+**현상학과 기술적 매개.** [[farazouli-navigating-uncertainty-teachers-genai-2026|Farazouli et al. (2026)]]는 기술적 매개의 확립된 후현상학적 틀(Ihde 1990; Verbeek 2006, 2011; Rosenberger & Verbeek 2015)을 교육에서의 AI 맥락으로 발전시킵니다. 새로운 이론을 제안하기보다, 그들은 그것을 적용하여 GAI [[conversational-ai|챗봇]]을 *다안정적 기술적 산출물*로 재개념화합니다. 즉 그 "스크립트"(빠른 반응성, 통과 점수를 얻을 수 있는 자연스러운 소리의 텍스트)가 교사들의 인식을 매개하고 그들의 실천을 재구성합니다. 이것은 교사의 자신감을 불안정하게 만들고, 유능함이 뜻하는 것을 다시 만들며, 용인되는 사용에 관한 기악적 질문을 넘어 자신의 역할과 교수의 의미를 재평가하도록 밀어냅니다. 이것은 이론-*발전* 공헌입니다. 즉 인간–기술 관계에 관한 철학적 설명이 GAI가 확립된 교육 실천에 들어설 때 교사들이 경험하는 감정적·전문적 붕괴를 어떻게 설명하는지를 보여 줍니다.
 
 추가의 틀 공헌은 [[rismanchian-ai-education-four-decades-aixed-2026|Rismanchian & Doroudi의 AI×Ed 유형론]]이며, 이것은 Kahn(1977)의 원래 "세 가지 상호작용"을 두 축 — AI의 역할(응용 도구 대 인간 지능에의 비유)과 최종 사용자(연구자에서 학습자까지) — 을 따라 확장하여 어떤 AIED 프로젝트든 위치시킵니다. 이 분야를 범주화하는 것을 넘어, 이것은 이론과 연구의 "인간 지능에의 비유로서의 AI" 노선을 되살릴 것을 주장하며, 학습의 계산적·에이전트 기반 모형(예컨대 그들 자신의 [[icap-framework|ICAP 틀]]의 계산적 모형)을 사용하여 현대 [[learning-theories|학습 이론]]과 계산적 모형화를 연결합니다. 이것은 이 분야가 응용적·자료 기반 작업으로 방향을 틀 때 대부분 버린 방법론적 방향입니다.
 
@@ -97,7 +97,7 @@ AIEd에서의 이론 개발은 이 분야가 의존하는 응용 [[learning-theo
 
 이 분야의 이론화는 고르지 못합니다. [[limitations-in-aied-research|AIEd 연구의 한계]]는 AIEd 연구가 이론을 흔히 빈약하거나 비판적이지 않게 사용함을 문서화합니다. 이것은 재현 가능성과 측정의 공백과 나란히 반복되는 방법론적 약점입니다. 고찰들은 많은 AIEd 논문이 이론을 피상적으로 또는 전혀 적용함을 발견합니다(예컨대 소수의 연구만이 개입을 학습 이론에 기반을 둔다고 지적하는 [[llm-critical-thinking-teamwork-review|문헌 고찰]]). 이것은 이론 *개발* — 그리고 이론 *사용* — 을 학문적 산출물만큼이나 질적 관심사로 만들며, [[research-methods-aied|연구 방법]]과 [[ai-ed-evaluation|교육 분야 AI 개입 평가]]에 연결됩니다.
 
-틀 개발에는 반증 이전의 단계가 있습니다. 적용할 사람들이 분류 체계의 범주를 같은 방식으로 읽는지입니다. 뉴질랜드의 한 직업·고등 교육 기관의 교직원 세 명이 AI-교사 교수 과제 스펙트럼(AI-Teacher Teaching Tasks Spectrum)의 분류 여덟 가지를 평정하여 Fleiss' kappa 0.73을 얻었고, 이는 상당한 일치로 읽혀 반복적인 [[ai-ed-evaluation|틀 평가]] 의제의 첫걸음으로 제시되었습니다. 이 점검에는 천장이 있습니다. 패널은 절차적 단계들은 승인했으나 공유 적용과 평가 단계는 판단하지 않았고, 창조적·영감적 작업에 대해서는 의견이 갈렸습니다. 따라서 세 명의 독자에게 읽힌다는 점은 확립되었지만 틀의 핵심 배분은 검정되지 않은 채 남습니다([[koh-ai-teacher-teaching-tasks-spectrum-practitioner-review-2025|Koh et al., 2025]]).
+틀 개발에는 반증 이전의 단계가 있습니다. 적용할 사람들이 분류 체계의 범주를 같은 방식으로 읽는지입니다. 뉴질랜드의 한 직업·[[higher-ed|고등 교육]] 기관의 교직원 세 명이 AI-교사 교수 과제 스펙트럼(AI-Teacher Teaching Tasks Spectrum)의 분류 여덟 가지를 평정하여 Fleiss' kappa 0.73을 얻었고, 이는 상당한 일치로 읽혀 반복적인 [[ai-ed-evaluation|틀 평가]] 의제의 첫걸음으로 제시되었습니다. 이 점검에는 천장이 있습니다. 패널은 절차적 단계들은 승인했으나 공유 적용과 평가 단계는 판단하지 않았고, 창조적·영감적 작업에 대해서는 의견이 갈렸습니다. 따라서 세 명의 독자에게 읽힌다는 점은 확립되었지만 틀의 핵심 배분은 검정되지 않은 채 남습니다([[koh-ai-teacher-teaching-tasks-spectrum-practitioner-review-2025|Koh et al., 2025]]).
 
 ## 교육에서의 AI의 철학과의 관계
 
