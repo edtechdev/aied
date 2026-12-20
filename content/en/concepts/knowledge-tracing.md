@@ -1,7 +1,7 @@
 ---
 title: Knowledge Tracing
 created: "2026-06-23T10:44:35-04:00"
-updated: "2026-12-17T11:19:28-05:00"
+updated: "2026-12-20T02:57:49-05:00"
 type: concept
 connected_faqs: [making-simulated-students-behave-like-learners, ai-tutor-memory]
 technology: [adaptive-learning, intelligent-tutoring, knowledge-tracing, learning-analytics, llm, personalized-learning, student-modeling]
@@ -9,7 +9,7 @@ audience: [learners]
 confidence: medium
 reviewed_by: [editor]
 connected_concepts: [learners, student-modeling, knowledge-graph, adaptive-learning, personalized-learning, intelligent-tutoring, learning-analytics, formative-assessment, ai-education, ai-ed-evaluation, multimodal, teacher-role, cognitive-offloading, llm, simulating-students, recommender-systems-and-learning-paths, student-support-and-success]
-connected_articles: [deceptive-overgeneralization-adaptive-learning-2026, huang-interpretable-knowledge-tracing-2026, thymen-temporal-hypergraph-knowledge-tracing-2026, skill-acquisition-without-temporal-info, xie-hillm-cd-2026, zerkouk-comprehensive-review-its-2025, graph-its-adaptive-algorithms-2026, pradeesh-outcome-knowledge-tracing-affinity-2026, schuetze-knowledge-tracing-forgetting-2026, exrec-exercise-recommendation-knowledge-tracing-2025, colearn-agentic-tutor-co-learning-loop-2026, crediting-assisted-work-inflates-mastery-2026, system-one-llm-knowledge-tracing-2026, knowledge-tracing-compression-math-2026, pitts-behavior-informed-student-modeling-programming-2026, zhou-knowledge-tracing-conversational-assessment-2026, mohammadi-care-kt-knowledge-tracing-2026]
+connected_articles: [deceptive-overgeneralization-adaptive-learning-2026, huang-interpretable-knowledge-tracing-2026, thymen-temporal-hypergraph-knowledge-tracing-2026, skill-acquisition-without-temporal-info, xie-hillm-cd-2026, zerkouk-comprehensive-review-its-2025, graph-its-adaptive-algorithms-2026, pradeesh-outcome-knowledge-tracing-affinity-2026, schuetze-knowledge-tracing-forgetting-2026, exrec-exercise-recommendation-knowledge-tracing-2025, colearn-agentic-tutor-co-learning-loop-2026, crediting-assisted-work-inflates-mastery-2026, system-one-llm-knowledge-tracing-2026, knowledge-tracing-compression-math-2026, pitts-behavior-informed-student-modeling-programming-2026, zhou-knowledge-tracing-conversational-assessment-2026, mohammadi-care-kt-knowledge-tracing-2026, archebasov-kc-kit-knowledge-components-2026]
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1214
     role: revision
@@ -17,11 +17,11 @@ ai_assist:
     agent: hermes-agent
   - model: deepseek/deepseek-v4.1-flash-1214
     role: revision
-    date: "2026-12-15"
+    date: "2026-12-17"
     agent: hermes-agent
   - model: deepseek/deepseek-v4.1-flash-1214
     role: revision
-    date: "2026-12-17"
+    date: "2026-12-20"
     agent: hermes-agent
 ---
 
@@ -59,6 +59,7 @@ Knowledge tracing transforms raw exercise responses into estimates of what a stu
 - **A single recency scalar captures most of what a sequence model buys.** Across 1,927,265 [[math-education|mathematics]] responses from 8,996 Finnish students, item identity by itself hit AUC .8362; one recency measure relative to [[item-response-theory|item difficulty]] lifted that to .8669, recovering 93.5% of a query-conditioned transformer's .8690 gain, while a 128-dimensional summary of history reached only .8687 ([[knowledge-tracing-compression-math-2026|Lahtinen & McMullen (2026)]]).
 - **Snapshot-only tracing.** [[skill-acquisition-without-temporal-info|Nagai et al. (2026)]] induce a pseudo-temporal order from inclusion relations among learners' skill sets, treating expanding skill sets as learning progression so single-time-point snapshots remain traceable — but the formulation assumes skills are never lost, so deployments for learners who regress need an explicit forgetting mechanism first.
 - **Knowledge-component granularity is itself a modeling decision.** [[elhefny-knowledge-component-granularity-language-tutoring-2026|El Hefny and Meurers (2026)]] compared 19 knowledge-component models across 11 levels of a language-tutoring hierarchy on 153,819 first-attempt responses from 1,059 seventh graders. The winner depends on the prediction target: fine-grained Actionable Element ID led student-blocked prediction (RMSE 0.4083), while the semantically grounded Property ID + Exercise Type led item-blocked prediction (RMSE 0.4243). Fine-grained identifiers also showed near-zero mean learning rates (Actionable Element ID 0.000).
+- **Refining a knowledge-component model can be tested for meaning as well as fit.** KC-Kit, an LLM agent, proposed KC splits and reassignments and accepted a change only when BIC fit and a separate rule-based reconstruction both improved. Across two DataShop datasets and nine searches, every model improved fit and six beat an LFA baseline; a circle example showed a split can lower BIC yet fail the rule gate ([[archebasov-kc-kit-knowledge-components-2026|Archebasov et al., 2026]]).
 
 - **Open-ended dialogue is the new test case.** [[zhou-knowledge-tracing-conversational-assessment-2026|Zhou and colleagues]] (2026) annotated 398 turn pairs from a [[graduate-education|postgraduate]] Data Science course (43 and 22 students across two semesters) and compared BKT, PFA, DKT, DKT-Sem and LLM-based models on four-level partial credit ([[zhou-knowledge-tracing-conversational-assessment-2026|Zhou et al., 2026]]). The partial-credit LLM-KT model led most metrics — RMSE 0.296, AUC 0.656, QWK 0.217 — against binary LLM-KT's AUC 0.603, but RMSE stayed within 0.296–0.313 against a constant-predictor baseline of 0.305, and [[help-seeking|help-seeking]] events added nothing. The semantic content of student turns, not the fact of asking for help, carried the signal.
 
