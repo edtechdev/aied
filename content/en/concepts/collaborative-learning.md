@@ -1,7 +1,7 @@
 ---
 title: Collaborative Learning
 created: "2026-08-09T07:47:05-04:00"
-updated: "2026-12-19T10:05:25-05:00"
+updated: "2026-12-20T04:20:18-05:00"
 connected_resources: [nowcomment]
 type: concept
 foundations: [ai-education]
@@ -13,10 +13,6 @@ level: [k 12, higher ed]
 confidence: high
 reviewed_by: [editor]
 ai_assist:
-  - model: deepseek/deepseek-v4.1-flash-1017
-    role: revision
-    date: "2026-12-13"
-    agent: hermes-agent
   - model: deepseek/deepseek-v4.1-flash-1017
     role: revision
     date: "2026-12-13"
@@ -49,9 +45,13 @@ ai_assist:
     role: revision
     date: "2026-12-19"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-20"
+    agent: hermes-agent
 
 connected_concepts: [pedagogical-patterns, pedagogical-partnerships, group-work, problem-based-learning, online-teaching-and-learning, active-learning, icap-framework, scaffolding, teacher-role, human-in-the-loop-ai, equity-in-ai-education, ai-literacy, k-12, higher-ed, inclusive-learning, neurodiversity, distributed-cognition, self-regulated-learning, project-based-learning, human-ai-collaboration, trust-calibration, pedagogical-agent, student-modeling, student-engagement, pedagogy]
-connected_articles: [nixon-social-cost-ai-teammate-2026, lin-ai-peer-collaborative-math-learning-2026, genai-support-threaten-learning-k20-expert-consensus-2026, chen-pbl-pjbl-genai-meta-analysis-2026, jin-emergent-learner-agency-implicit-hai-2026, adaptive-ai-scaffold-collaborative-problem-solving-2026, genai-counter-learner-groupthink-2025, polished-artifacts-fragile-engagement-2026, epistemic-emotions-collaborative-problem-solving, hingle-collaborative-ai-literacy-2025, neurodivergent-computing-students, teacher-student-agency-orchestration, niari-ai-pedagogical-mediator-collaborative-learning, hao-human-ai-collaborative-problem-solving-cognition, golrang-propact-pair-programming-2026, spritz-ai-disciplinary-mediation-student-teams-2026, academic-league-of-ai-2026, icap-cognitive-engagement-llm-agents, llm-facilitation-timing-online-discussions, ba-ai-agents-cscl-review-2026, wei-perkins-genai-student-collaboration-scoping-2026, astra-multi-agent-tutoring-benchmark-2026, xu-genai-collaborative-space-2026, breideband-community-builder-cobi-2026, oppenheimer-llms-collaborative-learning-partners-2026, hao-peer-exposure-bridging-social-capital-ai-summaries-2026, chen-zou-genai-group-assessment-agency-2026, ethics-training-agents-group-ethics-discussion-2026, chen-bertopic-ai-online-learning-research-topics-2026, wang-genai-metacognitive-prompting-preconceptions-2026, bjet-many-hands-make-light-work-2026, alam-process-oriented-collaborative-essays-2026, xu-llm-role-configurations-preservice-teachers-2026, roberts-triggers-regulation-agent-supported-collaborative-learning-2026, liu-psychological-needs-knowledge-practices-vocational-2026, zhang-collaborative-knowledge-construction-genai-2026, niu-multi-agent-questioning-patterns-2026, zhang-uptake-ai-trigger-feedback-collaborative-learning-2026, yan-tacit-regulation-ai-peer-personas-2027, chen-medium-composes-collaborative-learning-2026, juan-genai-social-interactivity-shared-agency-2026]
+connected_articles: [nixon-social-cost-ai-teammate-2026, lin-ai-peer-collaborative-math-learning-2026, genai-support-threaten-learning-k20-expert-consensus-2026, chen-pbl-pjbl-genai-meta-analysis-2026, jin-emergent-learner-agency-implicit-hai-2026, adaptive-ai-scaffold-collaborative-problem-solving-2026, genai-counter-learner-groupthink-2025, polished-artifacts-fragile-engagement-2026, epistemic-emotions-collaborative-problem-solving, hingle-collaborative-ai-literacy-2025, neurodivergent-computing-students, teacher-student-agency-orchestration, niari-ai-pedagogical-mediator-collaborative-learning, hao-human-ai-collaborative-problem-solving-cognition, golrang-propact-pair-programming-2026, spritz-ai-disciplinary-mediation-student-teams-2026, academic-league-of-ai-2026, icap-cognitive-engagement-llm-agents, llm-facilitation-timing-online-discussions, ba-ai-agents-cscl-review-2026, wei-perkins-genai-student-collaboration-scoping-2026, astra-multi-agent-tutoring-benchmark-2026, xu-genai-collaborative-space-2026, breideband-community-builder-cobi-2026, oppenheimer-llms-collaborative-learning-partners-2026, hao-peer-exposure-bridging-social-capital-ai-summaries-2026, chen-zou-genai-group-assessment-agency-2026, ethics-training-agents-group-ethics-discussion-2026, chen-bertopic-ai-online-learning-research-topics-2026, wang-genai-metacognitive-prompting-preconceptions-2026, bjet-many-hands-make-light-work-2026, alam-process-oriented-collaborative-essays-2026, xu-llm-role-configurations-preservice-teachers-2026, roberts-triggers-regulation-agent-supported-collaborative-learning-2026, liu-psychological-needs-knowledge-practices-vocational-2026, zhang-collaborative-knowledge-construction-genai-2026, niu-multi-agent-questioning-patterns-2026, zhang-uptake-ai-trigger-feedback-collaborative-learning-2026, yan-tacit-regulation-ai-peer-personas-2027, chen-medium-composes-collaborative-learning-2026, juan-genai-social-interactivity-shared-agency-2026, peng-collaborative-learning-analytics-dashboards-2026]
 ---
 
 > **Collaborative Learning** — instructional approaches where students work together to solve problems, complete tasks, or construct knowledge, supported or mediated by AI tools. In [[ai-education|AI in education]], collaborative learning [[research-methods-aied|research]] spans AI as a collaboration partner, AI as a mediator of human collaboration, and the design of collaborative AI tutoring systems.
@@ -80,6 +80,8 @@ Collaborative learning is grounded in [[sociocultural-learning|sociocultural the
 Facilitator endorsement is the strongest observed lever on whether students accept a contrarian agent: in twelve interprofessional teams, those whose faculty facilitator influenced their AI integration rated it more part of the team (M = 3.08 vs 2.64) and its [[feedback|feedback]] more helpful (M = 3.44 vs 2.93) ([[genai-counter-learner-groupthink-2025|Wiss et al. (2025)]]).
 
 **AI-mediated peer collaboration** examines how AI [[scaffolding|scaffolds]] human-to-human collaboration. **[[golrang-propact-pair-programming-2026|Golrang et al. (2026)]]** and **[[agent-voice-accents-k12-group-learning|Ravi et al. (2026)]]** explore how AI agent characteristics affect group dynamics. **[[ai-agents-peer-learning-discourse|Eason Chen et al. (2026)]]** documents how [[agentic-ai|AI agents]] teaching each other produce discourse patterns resembling human peer learning. Classroom-wide systems extend this to the *relational* dimension of collaboration: **[[breideband-community-builder-cobi-2026|CoBi]]** uses [[speech-and-voice-technologies|speech recognition]] and language understanding to detect "uplifting" small-group discourse (being respectful, equitable, committed to community, moving thinking forward) and returns non-evaluative, classroom-level [[visualization|visualization]]s to support community building and collaboration skills, deliberately withholding student- or group-level feedback to protect [[privacy|privacy]] and [[trust|trust]].
+
+Collaborative analytics dashboards are overwhelmingly teacher-facing: of 51 studies, 38 targeted teachers, four targeted students, and monitoring group processes was the most common goal. Across seven controlled studies, dashboard use produced a positive average effect on collaborative performance but a teaching-effectiveness effect indistinguishable from zero ([[peng-collaborative-learning-analytics-dashboards-2026|Peng et al., 2026]]).
 
 **Neurodivergent perspectives on collaboration** reveal critical design requirements. **[[neurodivergent-computing-students|Zastudil et al.]]** found that neurodivergent students need structured assignments, small consistent teams with explicitly defined roles, and predictable interaction patterns — requirements that AI collaboration tools must accommodate. This connects collaborative learning to [[inclusive-learning|inclusive learning]] and [[neurodiversity|neurodiversity]].
 

@@ -1,7 +1,7 @@
 ---
 title: Storytelling in Education
 created: "2026-08-13T18:49:42-04:00"
-updated: "2026-12-15T07:57:47-05:00"
+updated: "2026-12-20T04:20:18-05:00"
 type: concept
 pedagogy: [creativity, motivation, storytelling-in-education, student-engagement]
 technology: [educational-robotics]
@@ -10,11 +10,15 @@ level: [k 12]
 confidence: high
 reviewed_by: [editor]
 connected_concepts: [student-engagement, motivation, creativity, educational-robotics, language-learning, social-emotional-learning]
-connected_articles: [motibo-digital-storytelling-robots-motivation-2026, robobuddy-llm-social-robots-classroom-2025, icub-humanoid-storytelling-llm-hri-2025, remind-robot-mediated-roleplay-antibullying-2026, white-wu-robotics-ai-education-2026, ai-generated-interactive-fiction-education-2026, konca-preschool-genai-storytelling-ai-literacy-2026]
+connected_articles: [motibo-digital-storytelling-robots-motivation-2026, robobuddy-llm-social-robots-classroom-2025, icub-humanoid-storytelling-llm-hri-2025, remind-robot-mediated-roleplay-antibullying-2026, white-wu-robotics-ai-education-2026, ai-generated-interactive-fiction-education-2026, konca-preschool-genai-storytelling-ai-literacy-2026, palioura-storytelling-robotics-literature-2026]
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1214
     role: revision
     date: "2026-12-15"
+    agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-20"
     agent: hermes-agent
 ---
 
@@ -41,6 +45,7 @@ Storytelling is grounded in [[motivation|motivation]], [[student-engagement|stud
 - **Digital storytelling as a counterweight to AI:** As [[generative-ai|generative AI]] ascends, digital storytelling is reframed as a vehicle for the emotional, cultural, and narrative capacities that AI lacks. In a [[project-based-learning|project-based learning]] model for art and [[design-education|design education]], students translated local cultural heritage into [[multimodal|multimodal]] narratives across 92 digital storytelling works, demonstrating how storytelling sustains human creativity in the AI era.
 - **Generated narrative is easy to produce and hard to keep coherent.** With 22 STEM students, AI-generated interactive fiction rated well on narrative clarity (M = 4.11) and length (M = 4.14), but engagement sat at the neutral midpoint (M = 3.08) and story-content coherence was weakest (M = 2.92) ([[ai-generated-interactive-fiction-education-2026|Rogosch et al. (2026)]]). Co-creation inherits that weakness at the layer a story is supposed to do its work.
 - **The cost of co-creation lands on structure, not authorship.** Across two four-day workshops, 19 children aged 8–14 wrote with a suggestion button (10) or fixed prompts (9). The suggestion group modified 73% of what it accepted, accepted setting details 78% of the time and plot turns only 48%, and reported [[agency|ownership]] of 72.00 against 75.56. Their stories nonetheless scored 55.00 on narrativity against 70.22, a descriptive difference in a cohort comparison. Authorship at the sentence level survived; the structure that carries a story did not ([[han-ai-story-suggestions-childrens-writing-2026|Han et al., 2026]]).
+- Staging Odyssey episodes with a programmable robot alongside conventional storytelling raised 227 secondary students' recall and plot-comprehension scores above a storytelling-only control (partial eta squared = .256), while the control group's scores stayed flat. The test covered recall rather than interpretation, and the control came from a single school ([[palioura-storytelling-robotics-literature-2026|Palioura et al., 2026]]).
 
 - **The story is the evaluative frame, not just the destination for the output.** In a Turkish preschool, 22 children built picture books with a teacher who wrote every image prompt. Their judgments of the generated images were about story fit — which of four candidates the class would keep, whether an extra object "like a pilot" belonged, whether an image was ugly because a requested flower was missing — set alongside plausibility judgments such as "a butterfly with glasses cannot be" ([[konca-preschool-genai-storytelling-ai-literacy-2026|Konca & Yigit-Gencten, 2026]]). Storytelling gave the class a reason to inspect outputs feature by feature, which is what made their reasoning about the tool visible at all.
 

@@ -1,7 +1,7 @@
 ---
 title: "Information Technology Education"
 created: "2026-09-17T14:06:00-04:00"
-updated: "2026-12-15T07:57:47-05:00"
+updated: "2026-12-20T04:20:18-05:00"
 type: concept
 foundations: [ai-literacy, cognitive-offloading]
 ethics: [equity-in-ai-education]
@@ -14,11 +14,15 @@ institutions: [governance]
 assessment: [academic-integrity]
 reviewed_by: [editor]
 connected_concepts: [cs-education, stem-education, business-education, vocational-education, higher-ed, professional-training, ai-literacy, academic-integrity, governance, cognitive-offloading, equity-in-ai-education]
-connected_articles: [ai-gamification-security-education-2026, atif-dickson-deane-scaffold-shortcut-genai-srl-2026, genai-expertise-pathways-sysadmin, institutional-ai-policy-health-informatics-2026, lee-learner-question-types-ai-education-2026, student-mental-models-genai, student-regulatory-awareness-genai]
+connected_articles: [ai-gamification-security-education-2026, atif-dickson-deane-scaffold-shortcut-genai-srl-2026, genai-expertise-pathways-sysadmin, institutional-ai-policy-health-informatics-2026, lee-learner-question-types-ai-education-2026, student-mental-models-genai, student-regulatory-awareness-genai, bach-ai-flipped-learning-programming-2026]
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1214
     role: revision
     date: "2026-12-15"
+    agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-20"
     agent: hermes-agent
 ---
 
@@ -45,6 +49,7 @@ What is distinctive about AI in this field is that the same technology is both t
 - **[[game-based-learning|Gamified]] cybersecurity training.** Li and colleagues built several short, mobile-friendly games spanning password security through text and phone scam recognition, combining quiz-based, narrative-based, and [[simulation|simulation]]-based designs with interactive formats such as TikTok Mini-Games, motivated by the low engagement and limited effectiveness of conventional video training ([[ai-gamification-security-education-2026|Li et al., 2026]]). Their two-tier evaluation with 59 college students (9 technical experts, 50 general users) reports potential to improve engagement and attention to cybersecurity rather than demonstrated [[learning-gains|learning gains]].
 - **GenAI as scaffold or shortcut in [[self-regulated-learning|self-regulated learning]].** A [[mixed-methods-research|mixed-methods]] study of 267 [[graduate-education|postgraduate]] IT students in Australia distinguishes scaffolded [[cognitive-offloading|cognitive offloading]] ([[learners|learners]] clarify goals, generate ideas, obtain [[feedback|feedback]] they then critique and adapt, so [[agency|agency]] stays with them) from substitutional offloading (outputs accepted with minimal verification, control shifting to the tool) ([[atif-dickson-deane-scaffold-shortcut-genai-srl-2026|Atif et al., 2026]]). Confidence shaped orientation: confident students exercised autonomy in goal setting and monitoring, while less confident peers read GenAI as a shortcut or as [[academic-integrity|misconduct]]. The cohort was differentiated, not homogeneously AI-literate; the authors recommend requiring students to justify or adapt AI outputs as an explicit [[learning-design|learning design]] move.
 - **Compressed expertise pathways in professional practice.** Fourteen semi-structured interviews with IT professionals found GenAI acting as both a mentor-like tutor and a ladder-shortening tool in troubleshooting, scripting, and system verification ([[genai-expertise-pathways-sysadmin|Abou Khamis et al., 2026]]). Accelerated unfamiliar-domain performance reduces exposure to the build-fail-debug cycles that historically built expertise; AI-assisted speed also resets team and self-expectations, producing a two-speed culture and productivity guilt. The study carries classroom concerns about [[metacognition|metacognitive]] cost and [[deskilling|skill decay]] into [[professional-training|professional training]] and workplace learning.
+- A lecturer-monitored test of that justification requirement came in a 15-week Programming Techniques course: 120 IT undergraduates using ChatGPT, Quizizz AI, Copilot and Gemini across preparation, practice and review outscored an intact traditional flipped class on a rubric-scored posttest, 7.68 against 5.98 (d = 0.93). Self-reported autonomy, reflective learning and digital competence rose with it, though the authors read those gains as condition-linked perceptions rather than demonstrated competence ([[bach-ai-flipped-learning-programming-2026|Bach and Le, 2026]]).
 
 ## Assessment and the learner side of IT AI use
 

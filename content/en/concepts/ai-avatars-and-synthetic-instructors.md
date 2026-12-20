@@ -1,7 +1,7 @@
 ---
 title: AI Avatars and Synthetic Instructors
 created: "2026-11-04T15:58:10-05:00"
-updated: "2026-12-15T07:57:47-05:00"
+updated: "2026-12-20T04:20:18-05:00"
 type: concept
 foundations: [human-ai-collaboration, teacher-role]
 pedagogy: [professional-training, experiential-learning, situated-learning, video-education]
@@ -23,8 +23,12 @@ ai_assist:
     role: revision
     date: "2026-12-15"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-20"
+    agent: hermes-agent
 connected_concepts: [simulating-students, pedagogical-agent, simulation, virtual-and-augmented-reality, trust, trust-calibration, human-ai-collaboration, ai-use-disclosure, academic-integrity, teacher-education, teacher-role, professional-training, medical-education, assessment-validity, automated-assessment, bias-mitigation, inclusive-learning, embodied-learning, video-education, generative-ai, llm, conversational-ai, intelligent-tutoring, self-efficacy]
-connected_articles: [wang-ai-avatars-tam-doi-adoption-2026, face-value-how-avatar-identity-shapes-epistemic-trust-in-ai-mediated-learning, hauk-student-avatars-dialogue-teacher-education-2026, gender-differences-ai-literacy-deepfake, elevate-genai-virtual-tutors, sophie-clinical-communication-ai-assessment-2026, genai-simulate-patient-history-pbl-2026, ai-psychotherapy-training-avatars, aclime-pedagogical-agents-extended-reality-2026, remind-robot-mediated-roleplay-antibullying-2026, personalized-ai-generated-videos-preference-2026, theelen-classroom-simulations-four-layer-framework-2026, voice-based-ai-feedback-interviews-higher-ed-2026, trikonet-trivalence-co-creativity-2026, stillman-dear-gemini-pairr-critical-ai-literacies-2026, wu-singing-syllabus-avatars-2026]
+connected_articles: [wang-ai-avatars-tam-doi-adoption-2026, face-value-how-avatar-identity-shapes-epistemic-trust-in-ai-mediated-learning, hauk-student-avatars-dialogue-teacher-education-2026, gender-differences-ai-literacy-deepfake, elevate-genai-virtual-tutors, sophie-clinical-communication-ai-assessment-2026, genai-simulate-patient-history-pbl-2026, ai-psychotherapy-training-avatars, aclime-pedagogical-agents-extended-reality-2026, remind-robot-mediated-roleplay-antibullying-2026, personalized-ai-generated-videos-preference-2026, theelen-classroom-simulations-four-layer-framework-2026, voice-based-ai-feedback-interviews-higher-ed-2026, trikonet-trivalence-co-creativity-2026, stillman-dear-gemini-pairr-critical-ai-literacies-2026, wu-singing-syllabus-avatars-2026, mattison-undergraduates-trust-humans-genai-2026]
 ---
 
 > **AI Avatars and Synthetic Instructors** — human-looking [[generative-ai|AI]] systems that occupy a [[teacher-role|teaching role]], whether as a recorded lecturer, a spoken tutor, a [[pedagogical-agent|pedagogical agent]], a simulated patient or student, a role-play partner, or an examiner. The category is defined by a face and a voice standing in for a person, not by a single technology. That surface is what makes these systems engaging, and it is also where their distinctive problems concentrate: [[trust|trust]] attaches to identity cues, realism does not track effectiveness, and learners may not know a human is being simulated.
@@ -98,6 +102,8 @@ Learners do not uniformly want more realism. In [[trikonet-trivalence-co-creativ
 Across these accounts, disclosure appears as a design decision rather than a measured variable. Hauk's scenario sat on the edge of hate speech, and its safeguards were procedural. The design included orientation, moderation guidelines, continuous instructor monitoring, an option to stop immediately, structured debriefing, and pseudonymized aggregate analysis. ([[hauk-student-avatars-dialogue-teacher-education-2026|Hauk et al., 2026]]) Theelen's framework asks that learners and teacher educators know which parts of a [[simulation|simulation]] are controlled by people, scripts or AI, and treats that transparency as a condition of defensible adaptation.([[theelen-classroom-simulations-four-layer-framework-2026|Theelen et al., 2026]])
 
 The harder question is whether simulating a person is itself a small deception. A learner who believes a struggling patient is real may invest care a disclosed simulation would not elicit, then feel misled once told. Hauk's moderate authenticity ratings suggest participants were not fooled about the avatar's nature; SOPHIE's 47% empathy finding suggests some were engaged despite knowing. Neither study tests disclosure directly.
+
+Authorship disclosure moved trust even though the machine-made status of the material did not: students told humans wrote both scripts rated the two AI-generated videos above a no-information control, while attribution to GenAI placed trust below it. Both narrators were AI programs and both scripts were machine-written, so what carried the difference was the provenance label rather than a human-like surface ([[mattison-undergraduates-trust-humans-genai-2026|Mattison and Conrad, 2026]]).
 
 [[ai-use-disclosure|Disclosure]] also has a production side. Tomlinson's pipeline cloned the instructor's likeness and voice. A subset of students raised principled objections to GenAI — environmental cost, labor, automation, integrity — that better rendering would not answer.([[personalized-ai-generated-videos-preference-2026|Tomlinson et al., 2026]]) An instructor's consent to being cloned is a separate question from a student's consent to being taught by the clone, and no study here measures either.
 
