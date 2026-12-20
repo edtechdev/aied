@@ -7,7 +7,7 @@
 > **Scope of this file:** it lists work in progress only — articles whose full text is still being sought, and pages waiting on a source before their practice and limitations sections can be written. Candidates appear here only while they are being pursued, and no outcome is recorded; items judged unsuitable for the knowledge base are tracked outside this repository.
 
 **Last updated:** 2026-12-20
-**Total backlog:** 7 articles awaiting a full text · 678 candidates ranked for a later run · 52 truncated source texts awaiting PDFs · 19 pages awaiting a full text before their practice and limitations sections can be written
+**Total backlog:** 7 articles awaiting a full text · 668 candidates ranked for a later run · 52 truncated source texts awaiting PDFs · 19 pages awaiting a full text before their practice and limitations sections can be written
 
 ## Awaiting full text
 
@@ -54,30 +54,20 @@ pages still need a PDF supplied. They are left intact rather than being declined
 
 ## Ranked for a later run — 2026-12-20 (Meet2Learn scan)
 
-Open-access candidates from the 2026-12-20 Meet2Learn scan, screened against the wiki and the existing backlog. All 685 candidates are queued here; no per-run cap limits how many may be added to the backlog.
+Open-access candidates from the 2026-12-20 Meet2Learn scan, screened against the wiki and the existing backlog. All 675 candidates are queued here; no per-run cap limits how many may be added to the backlog.
 
 - [Applying the human-centric AI pedagogy framework: a collaborative self-study on a writing chatbot design in literacy education](https://doi.org/10.1080/10494820.2026.2754923) — DOI: 10.1080/10494820.2026.2754923
 - [Exploring student and teacher perspectives on critical thinking with generative AI: early insights from the EduPartnerAI platform](https://doi.org/10.1186/s40561-026-00475-9) — DOI: 10.1186/s40561-026-00475-9
 - [Artificial intelligence and empathetic communication to enhance learning engagement, motivation, and effectiveness](https://doi.org/10.1007/s11423-026-10720-0) — DOI: 10.1007/s11423-026-10720-0
 - [Automated scoring of constructed responses: BERT performance on near- and far-transfer biochemistry problems](https://doi.org/10.1007/s10956-026-10362-0) — DOI: 10.1007/s10956-026-10362-0
 - [Developing computational thinking in teacher education: a brief experience with coding, robotics, and machine learning](https://doi.org/10.1007/s11423-026-10744-6) — DOI: 10.1007/s11423-026-10744-6
-- [Teachers’ perceptions of artificial intelligence integration in education: a multi-campus cross-sectional study from Riphah International University, Pakistan](https://doi.org/10.3389/feduc.2026.1968743) — DOI: 10.3389/feduc.2026.1968743
-- [Explainable AI in educational data mining: LightGBM and SHAP for enhancing learner performance prediction](https://doi.org/10.3389/frai.2026.1954446) — DOI: 10.3389/frai.2026.1954446
-- [Dispositional foundations for AI-mediated learning: evidence from a latent profile analysis of grade-8 students in ICILS 2023](https://doi.org/10.3389/feduc.2026.1956540) — DOI: 10.3389/feduc.2026.1956540
-- [Between policy and pedagogy: writing teachers' perspectives on institutional AI policies and expectations](https://doi.org/10.3389/frai.2026.1926666) — DOI: 10.3389/frai.2026.1926666
-- [The access–conversion gap across countries: how generative AI adoption exceeds learning use](https://doi.org/10.3389/feduc.2026.1946943) — DOI: 10.3389/feduc.2026.1946943
-- [Technology acceptance of artificial intelligence for cognitive assessment in autism spectrum disorder: a structural equation modeling approach with robustness and predictive analytics](https://doi.org/10.3389/feduc.2026.1932937) — DOI: 10.3389/feduc.2026.1932937
 - [The potential of large language models for the assessment of cognitive engagement in informal online communities](https://doi.org/10.58459/rptel.2027.22034) — DOI: 10.58459/rptel.2027.22034
 - [Reimagining Inquiry Through AI: Emerging Technologies for Scalable Complex Problem-Solving](https://doi.org/10.1007/s10758-026-10034-3) — DOI: 10.1007/s10758-026-10034-3
 - [Proficiency informed knowledge tracing: Leveraging large language models to enhance predictive methods in mathematics learning](https://doi.org/10.58459/rptel.2027.22033) — DOI: 10.58459/rptel.2027.22033
 - [How generative artificial intelligence tools support self-directed learning: Implications for students’ learning motivation and design thinking](https://doi.org/10.58459/rptel.2027.22036) — DOI: 10.58459/rptel.2027.22036
-- [AI literacy development among special education graduate students: a mixed-methods exploration](https://doi.org/10.3389/feduc.2026.1967082) — DOI: 10.3389/feduc.2026.1967082
-- [A multifactor model for assessing programming knowledge based on the synchronization of AI analytics and expert evaluation](https://doi.org/10.3389/feduc.2026.1996990) — DOI: 10.3389/feduc.2026.1996990
-- [A multidimensional analysis of generative AI adoption in academia: synthesizing TAM3 and UTAUT2 frameworks to predict students’ attitudes and learning effectiveness](https://doi.org/10.3389/frai.2026.1897946) — DOI: 10.3389/frai.2026.1897946
 - [Beyond the AI spotlight: Mapping the broader landscape of educational technology research](https://doi.org/10.14742/ajet.13765) — DOI: 10.14742/ajet.13765
 - [Trust in AI-Mate: Higher Education Students’ Perception of Peers Using AI to Complete Assignments](https://doi.org/10.55982/openpraxis.18.4.1370) — DOI: 10.55982/openpraxis.18.4.1370
 - [The Dual-Edged Sword of Generative AI in Cambodian Higher Education: Modeling the Influence of Perceived Benefits and Risks on Strategic Writing Outcomes](https://doi.org/10.55982/openpraxis.18.4.1084) — DOI: 10.55982/openpraxis.18.4.1084
-- [The AI–UDL nexus in teacher education: designing inclusive learning for student variability](https://doi.org/10.3389/feduc.2026.1923954) — DOI: 10.3389/feduc.2026.1923954
 - [Motivation, Attitude, Behavioural Intention, and Actual Use of AI Writing Tools in EFL Academic Writing: A Cross-National Multi-Group SEM Study](https://doi.org/10.55982/openpraxis.18.4.1356) — DOI: 10.55982/openpraxis.18.4.1356
 - [Fragmented Yet Concentrated: Primary-Study Overlap in Meta-Analyses on Generative AI in Education](https://doi.org/10.55982/openpraxis.18.4.1297) — DOI: 10.55982/openpraxis.18.4.1297
 - [EFL Students’ Engagement, Technology Acceptance, and Self-Regulatory Experiences During ChatGPT-Assisted Presentation Preparation: A Mixed-Methods Study](https://doi.org/10.55982/openpraxis.18.4.1217) — DOI: 10.55982/openpraxis.18.4.1217

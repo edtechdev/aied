@@ -1,7 +1,7 @@
 ---
 title: Universal Design for Learning
 created: "2026-08-12T21:20:35-04:00"
-updated: "2026-12-20T10:13:49-05:00"
+updated: "2026-12-20T11:23:43-05:00"
 source_updated: "2026-12-09T12:30:00-05:00"
 type: concept
 foundations: [learning-design]
@@ -12,7 +12,7 @@ level: [special education]
 confidence: high
 reviewed_by: [editor]
 connected_concepts: [inclusive-learning, accessibility, assistive-technology, equity-in-ai-education, special-education, neurodiversity, learning-design, personalized-learning, culturally-relevant-pedagogy, authentic-assessment, student-experience, generative-ai, pedagogy, bias-mitigation, reducing-ai-misuse, k-12]
-connected_articles: [seung-basham-cognitive-offloading-swld-2026, authentic-products-authenticated-processes-2026, tactile-statistical-graphs-accessibility, neurodivergent-computing-students, ai-learning-tools-engineering-education-needs, assistive-tech-neurodivergent-higher-ed-review-2026, faculty-accessible-course-design-ai-2026, alenezi-ai-universal-design-learning-kuwait-2026, mcdonald-inclusive-assessment-genai-2026, bubnys-sustainable-ai-reflective-learning-2026, marino-udl-alignment-intellectual-disability-2026, jamil-inclusia-ai-inclusive-education-2026, pieterson-inclusive-ai-neurodivergent-neurotypical-2026, korakakis-ai-prompt-architect-pro-2026, horowitz-inclusive-critical-ai-literacy-udl-2026]
+connected_articles: [seung-basham-cognitive-offloading-swld-2026, authentic-products-authenticated-processes-2026, tactile-statistical-graphs-accessibility, neurodivergent-computing-students, ai-learning-tools-engineering-education-needs, assistive-tech-neurodivergent-higher-ed-review-2026, faculty-accessible-course-design-ai-2026, alenezi-ai-universal-design-learning-kuwait-2026, mcdonald-inclusive-assessment-genai-2026, bubnys-sustainable-ai-reflective-learning-2026, marino-udl-alignment-intellectual-disability-2026, jamil-inclusia-ai-inclusive-education-2026, pieterson-inclusive-ai-neurodivergent-neurotypical-2026, korakakis-ai-prompt-architect-pro-2026, horowitz-inclusive-critical-ai-literacy-udl-2026, mokhlesse-ai-udl-nexus-teacher-education-2026]
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1214
     role: revision
@@ -25,6 +25,10 @@ ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1214
     role: revision
     date: "2026-12-18"
+    agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-20"
     agent: hermes-agent
   - model: deepseek/deepseek-v4.1-flash-1214
     role: revision
@@ -76,6 +80,8 @@ A small qualitative test of an AI feedback tool built on an inclusive learning d
 ### Connections
 
 UDL connects to [[inclusive-learning|inclusive learning]], [[equity-in-ai-education|equity]], [[special-education|special education]], [[learning-design|learning design]], and [[culturally-relevant-pedagogy|culturally relevant pedagogy]]. In assessment, it intersects with [[authentic-assessment|authentic assessment]]'s emphasis on representational [[bias-mitigation|fairness]] and with [[reducing-ai-misuse|reducing AI misuse]] as a guardrail against tools that penalize particular communication styles. Because UDL is the framework most commonly invoked in higher-education disability contexts (where "special education" is a [[k-12]] term), it is often the right page to link for college and university disabled-learner research.
+
+Mokhlesse and Hafdi Idrissi (2026) found that pre-service EFL teachers who received UDL training supplemented with AI tools produced higher adjusted lesson-plan scores than a control group and a UDL-only group; the bundled condition included extra training and support, so the AI-specific contribution remains uncertain ([[mokhlesse-ai-udl-nexus-teacher-education-2026|Mokhlesse & Hafdi Idrissi, 2026]]).
 
 ## Implications for Practice
 

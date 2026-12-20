@@ -1,7 +1,7 @@
 ---
 title: Digital Divide
 created: "2026-08-13T18:07:54-04:00"
-updated: "2026-12-17T20:22:47-05:00"
+updated: "2026-12-20T11:23:43-05:00"
 connected_podcasts: [the-illusion-of-universal-access]
 connected_videos: [ai-in-education-equity]
 connected_faqs: [equity-ethics-pedagogical-safety-research, ai-guidance-children-under-13]
@@ -12,7 +12,7 @@ ethics: [accessibility, equity-in-ai-education]
 confidence: high
 reviewed_by: [editor]
 connected_concepts: [differential-effects-across-learner-groups, remote-proctoring, equity-in-ai-education, ai-literacy, ethics, bias-mitigation, ai-education, higher-ed, student-experience, parents-and-families, rural-education]
-connected_articles: [aaai2026-prompting-literacy-k12, adeniranye-ai-integration-nigerian-higher-education-2026, ai-divide-ses-personality-primary-education-2026, ai-science-chemistry-education-systematic-review-2025, amol-ai-egovernance-digital-inclusion-2026, arc-hubs-k12-ai-robotics-rural-2026, beyond-the-algorithm-academic-developers-digital-mediators-2026, bilingual-llm-lecture-companion-srl-2026, caee-digital-twins-stem-education-systematic-review-2026, llmersion-local-first-language-learning-2026, lodge-loble-cognitive-offloading-2026, mechanical-compliance-human-flourishing-ai-literacy-2026, multilingual-adaptive-learning-nigeria-2026, oecd-digital-education-outlook-2026, prompt-privilege-equitable-ai-access-2026, raut-ai-rural-education-india-2026, rodrigues-aied-unplugged-numeracy-2026, school-ai-education-readiness-gaps-agency-2026, sec-ai-literacy-narrative-review-2026, structural-silence-underrepresented-language-ai-2026, the-scaffolded-ai-literacy-sail-framework-results-of-a-delphi-study-for-equitabl, unesco-ai-guidelines-chemical-education-2026, watanabe-genai-education-gap-europe-2026, ma-ai-medical-education-lmic-2026, kreutz-media-repertoires-2026, offline-llm-math-tutors-low-resource-2026, campos-singleton-ai-diffusion-gaps-k12-2026]
+connected_articles: [aaai2026-prompting-literacy-k12, adeniranye-ai-integration-nigerian-higher-education-2026, ai-divide-ses-personality-primary-education-2026, ai-science-chemistry-education-systematic-review-2025, amol-ai-egovernance-digital-inclusion-2026, arc-hubs-k12-ai-robotics-rural-2026, beyond-the-algorithm-academic-developers-digital-mediators-2026, bilingual-llm-lecture-companion-srl-2026, caee-digital-twins-stem-education-systematic-review-2026, llmersion-local-first-language-learning-2026, lodge-loble-cognitive-offloading-2026, mechanical-compliance-human-flourishing-ai-literacy-2026, multilingual-adaptive-learning-nigeria-2026, oecd-digital-education-outlook-2026, prompt-privilege-equitable-ai-access-2026, raut-ai-rural-education-india-2026, rodrigues-aied-unplugged-numeracy-2026, school-ai-education-readiness-gaps-agency-2026, sec-ai-literacy-narrative-review-2026, structural-silence-underrepresented-language-ai-2026, the-scaffolded-ai-literacy-sail-framework-results-of-a-delphi-study-for-equitabl, unesco-ai-guidelines-chemical-education-2026, watanabe-genai-education-gap-europe-2026, ma-ai-medical-education-lmic-2026, kreutz-media-repertoires-2026, offline-llm-math-tutors-low-resource-2026, campos-singleton-ai-diffusion-gaps-k12-2026, achuthan-access-conversion-gap-genai-2026]
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
     role: revision
@@ -21,6 +21,10 @@ ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1214
     role: revision
     date: "2026-12-15"
+    agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-20"
     agent: hermes-agent
 
 ---
@@ -91,6 +95,8 @@ Structured [[k-12|school]] AI instruction is a psychological catalyst but not a 
 - A paid tier buys a better answer, not a different verdict, and a course chat server can share the difference. On one philosophy course's multiple-choice problem sets, ChatGPT-3.5, free throughout, scored C- to C+, while ChatGPT-4 scored A- to A across three quarters, a 16.25-point gap in the narrowest term. Because a posted answer serves everyone enrolled from one subscription, the paid-access divide bounds what a student can produce alone rather than what a cohort can submit ([[summative-assessment|summative assessment]]) ([[wood-genai-online-summative-assessment-discord-2025|Wood, 2025]]).
 
 [[kreutz-media-repertoires-2026|Kreutz (2026)]] reframes the third level as a property of repertoire structure: the AI gap is the unequal opportunity to build a learning-related media repertoire in which generative AI is combined with textbooks, specialist sources and social support for verification, rather than access or competence alone.
+
+Achuthan (2026) surveyed 14,653 computer science learners in 166 countries and found that everyday generative AI adoption was high across income levels, but conversion to any learning use was markedly lower for learners in low-income countries; the gap sits at the first learning use, not at access ([[achuthan-access-conversion-gap-genai-2026|Achuthan, 2026]]).
 
 ## Connections to related concepts
 
