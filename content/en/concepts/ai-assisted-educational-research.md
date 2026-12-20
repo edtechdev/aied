@@ -1,7 +1,7 @@
 ---
 title: AI-Assisted Educational Research
 created: "2026-10-05T10:45:00-04:00"
-updated: "2026-12-16T03:20:22-05:00"
+updated: "2026-12-20T14:18:42-05:00"
 type: concept
 foundations: [ai-literacy, human-ai-collaboration]
 technology: [generative-ai, llm, human-in-the-loop-ai, simulating-students, simulation]
@@ -29,8 +29,12 @@ ai_assist:
     role: revision
     date: "2026-12-16"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-20"
+    agent: hermes-agent
 connected_concepts: [research-methods-aied, ai-ed-evaluation, interpreting-and-applying-aied-research, limitations-in-aied-research, meta-analysis-systematic-review, qualitative-research, quantitative-research, mixed-methods-research, benchmark, educational-measurement, assessment-validity, learning-gains, simulating-students, simulation, student-modeling, knowledge-tracing, generative-ai, llm, human-in-the-loop-ai, ai-literacy, academic-integrity, ai-use-disclosure, hallucination-risk, trust, higher-ed, educational-development]
-connected_articles: [ai-methodologies-science-education-research-2026, scaffolding-systematic-reviews-2026, dai-chan-responsible-genai-research-ai-literacy-2026, citation-errors-hallucinations-computing-education-2026, prisma-llm-ai-assisted-systematic-reviews-2026, genai-academic-search-workshop, persistent-ai-agents-academic-research, ai-assisted-writing-research-teams, educlaw-bench-pedagogical-llm-agents-2026, beagle-grounded-learner-emulation-2026, llm-student-simulation-misconception-faithfulness, llm-judged-helpfulness-pedagogy-signal]
+connected_articles: [ai-methodologies-science-education-research-2026, scaffolding-systematic-reviews-2026, dai-chan-responsible-genai-research-ai-literacy-2026, citation-errors-hallucinations-computing-education-2026, prisma-llm-ai-assisted-systematic-reviews-2026, genai-academic-search-workshop, persistent-ai-agents-academic-research, ai-assisted-writing-research-teams, educlaw-bench-pedagogical-llm-agents-2026, beagle-grounded-learner-emulation-2026, llm-student-simulation-misconception-faithfulness, llm-judged-helpfulness-pedagogy-signal, okon-ai-tools-research-productivity-nigeria-2026]
 ---
 
 > **AI-Assisted Educational Research** — the use of AI tools to support any stage of educational scholarship, including finding sources, reviewing records, interpreting data, and preparing a paper. It also examines what these tools do to the credibility and authorship of the resulting knowledge.
@@ -63,6 +67,8 @@ Their participants were calibrated rather than credulous. They matched tools to 
 The [[educational-policy-ai|policy]] finding is the practical one. Existing institutional guidance addressed teaching, learning, and assessment, and participants experienced it as abstract and misaligned with research practice. The authors propose researcher-oriented guidelines, built on a four-dimensional [[ai-literacy|AI literacy]] framework, as a developmental scaffold rather than a rulebook.
 
 The study covers a single institution, a self-selected group of 28, and [[self-report-measures|self-reported]] accounts; students may have under-reported use for [[academic-integrity|integrity]] reasons. It describes how a capable group uses these tools, not what the use produces.
+
+**Phase-specific survey evidence from Nigerian public universities.** [[okon-ai-tools-research-productivity-nigeria-2026|Okon et al. (2026)]] surveyed postgraduate students at public universities in Nigeria about AI use in research preparation, analysis and dissemination. All three phases correlated with self-reported productivity, but only dissemination-phase tools retained a unique association; the study measures perceived progress rather than verified output.
 
 ## Literature search and retrieval
 

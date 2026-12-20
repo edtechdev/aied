@@ -7,7 +7,7 @@
 > **Scope of this file:** it lists work in progress only — articles whose full text is still being sought, and pages waiting on a source before their practice and limitations sections can be written. Candidates appear here only while they are being pursued, and no outcome is recorded; items judged unsuitable for the knowledge base are tracked outside this repository.
 
 **Last updated:** 2026-12-20
-**Total backlog:** 7 articles awaiting a full text · 645 candidates ranked for a later run · 52 truncated source texts awaiting PDFs · 19 pages awaiting a full text before their practice and limitations sections can be written
+**Total backlog:** 7 articles awaiting a full text · 634 candidates ranked for a later run · 52 truncated source texts awaiting PDFs · 19 pages awaiting a full text before their practice and limitations sections can be written
 
 ## Awaiting full text
 
@@ -54,7 +54,7 @@ pages still need a PDF supplied. They are left intact rather than being declined
 
 ## Ranked for a later run — 2026-12-20 (open-access scan)
 
-Open-access candidates from the 2026-12-20 scan, screened against the wiki and the existing backlog. All 652 candidates are queued here; no per-run cap limits how many may be added to the backlog.
+Open-access candidates from the 2026-12-20 scan, screened against the wiki and the existing backlog. All 641 candidates are queued here; no per-run cap limits how many may be added to the backlog.
 
 - [Automated scoring of constructed responses: BERT performance on near- and far-transfer biochemistry problems](https://doi.org/10.1007/s10956-026-10362-0) — DOI: 10.1007/s10956-026-10362-0
 - [Developing computational thinking in teacher education: a brief experience with coding, robotics, and machine learning](https://doi.org/10.1007/s11423-026-10744-6) — DOI: 10.1007/s11423-026-10744-6
@@ -67,17 +67,6 @@ Open-access candidates from the 2026-12-20 scan, screened against the wiki and t
 - [Exploring learner–parent–AI interaction patterns in an AI-supported EFL learning game during informal learning: insights from sequence and epistemic network analyses](https://doi.org/10.1186/s40561-026-00472-y) — DOI: 10.1186/s40561-026-00472-y
 - [“Help-seeking 2.0”: exploring how expectancy-value-cost profiles relate to GenAI help-seeking tendencies among STEM undergraduates](https://doi.org/10.1007/s12528-026-09504-5) — DOI: 10.1007/s12528-026-09504-5
 - [The Effectiveness of the ARAI-Land (AR-AI for Wetland Ecosystem) e-Module to Improve Students’ 6 C Skills in Chemistry Learning](https://doi.org/10.1007/s10956-026-10363-z) — DOI: 10.1007/s10956-026-10363-z
-- [Automated and AI-assisted assessment and perceived fairness in a polyethnic university: digitalization as a potential pathway to interethnic equity in Kazakhstan's higher education](https://doi.org/10.3389/feduc.2026.1967393) — DOI: 10.3389/feduc.2026.1967393
-- [AI as a conditional accessibility resource in deaf EFL higher education: instructor perceptions from an Iranian university context](https://doi.org/10.3389/feduc.2026.1951268) — DOI: 10.3389/feduc.2026.1951268
-- [AI and the future of teachers: predicting stakeholders’ expectations of teacher job loss from AI-related institutional conditions](https://doi.org/10.3389/frai.2026.1933015) — DOI: 10.3389/frai.2026.1933015
-- [A design-informed framework for integrating generative AI into IoT engineering education: a single-cycle technical implementation case study](https://doi.org/10.3389/feduc.2026.1919886) — DOI: 10.3389/feduc.2026.1919886
-- [Influence of AI tools across research processes on the research productivity of postgraduate students in Nigerian public universities](https://doi.org/10.3389/feduc.2026.1932631) — DOI: 10.3389/feduc.2026.1932631
-- [Generative AI as a catalyst for critical thinking: reframing students from consumers to co-creators](https://doi.org/10.3389/feduc.2026.1952725) — DOI: 10.3389/feduc.2026.1952725
-- [A methodology for AI-supported cross-level professional collaboration in computer science education using the AI-Ustaz platform](https://doi.org/10.3389/feduc.2026.1893468) — DOI: 10.3389/feduc.2026.1893468
-- [The B-AIMT: development and initial validation of a domain-specific instrument for assessing mathematics teachers’ beliefs about artificial intelligence](https://doi.org/10.3389/feduc.2026.1885959) — DOI: 10.3389/feduc.2026.1885959
-- [Problem solving and responsible GenAI use in assessment: students’ reported experiences in open and distance learning](https://doi.org/10.3389/feduc.2026.1889499) — DOI: 10.3389/feduc.2026.1889499
-- [Perceived educational value, ethical risk, and support for responsible AI governance in higher education: an embedded mixed-methods study](https://doi.org/10.3389/feduc.2026.1926201) — DOI: 10.3389/feduc.2026.1926201
-- [AI-TPACK readiness and generative AI integration among mathematics lecturers in Ghana's public colleges of education: predictors of AI-TPACK readiness](https://doi.org/10.3389/feduc.2026.1968113) — DOI: 10.3389/feduc.2026.1968113
 - [From enriched teaching to didactic-disciplinary-cultural symbiogenesis: a care-centered framework for health professions education in the age of artificial intelligence](https://doi.org/10.3389/feduc.2026.1949140) — DOI: 10.3389/feduc.2026.1949140
 - [Development and validation of Generative Artificial Intelligence Readiness and Perception (GenAI-RP) Scale for faculty and students in higher education](https://doi.org/10.1007/s11423-026-10713-z) — DOI: 10.1007/s11423-026-10713-z
 - [GenAI-mediated teacher licensure examination preparation: an activity theory analysis of pre-service teachers’ learning practices in Ghana](https://doi.org/10.3389/feduc.2026.1941201) — DOI: 10.3389/feduc.2026.1941201

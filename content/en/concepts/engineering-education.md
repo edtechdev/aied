@@ -1,7 +1,7 @@
 ---
 title: Engineering Education
 created: "2026-08-17T10:45:00-04:00"
-updated: "2026-12-20T10:38:55-05:00"
+updated: "2026-12-20T14:18:42-05:00"
 type: concept
 foundations: [ai-literacy, educational-development]
 assessment: [assessment]
@@ -13,7 +13,7 @@ level: [higher ed]
 confidence: high
 reviewed_by: [editor]
 connected_concepts: [problem-based-learning, stem-education, cs-education, design-education, math-education, physics-education, professional-training, educational-development, assessment, ethics, higher-ed, ai-education, generative-ai]
-connected_articles: [apostolakis-trusstutor-bench-statics-2026, mechanical-engineering-ai-curriculum-2026, pbl-biomedical-engineering-genai-2026, engineering-faculty-metaphors-ai-understanding-2026, tam-critical-use-genai-engineering-2026, socio-cognitive-genai-adoption-engineering-2026, ethical-use-ai-engineering-education-review-2026, multimodal-embodied-cognition-oral-explanations-2026, ai-engineering-computing-workforce-grey-literature-2026, ai-engineering-education-balancing-act, structured-ai-demonstrations-engineering-mechanics, isaza-chatgpt-engineering-prompting-2026, liu-ai-sustainable-engineering-education-2026, yin-arthur-ai-teaching-assistant-engineering-econ-2026, genai-xr-architectural-design-education-2026, habit-over-intention-genai-help-seeking-engineering-2026, chiguer-re-tutor-engineering-diagnostic-reasoning-2026, olanipekun-ai-construction-education-2026, preece-ai-bim-built-environment-education-2026]
+connected_articles: [apostolakis-trusstutor-bench-statics-2026, mechanical-engineering-ai-curriculum-2026, pbl-biomedical-engineering-genai-2026, engineering-faculty-metaphors-ai-understanding-2026, tam-critical-use-genai-engineering-2026, socio-cognitive-genai-adoption-engineering-2026, ethical-use-ai-engineering-education-review-2026, multimodal-embodied-cognition-oral-explanations-2026, ai-engineering-computing-workforce-grey-literature-2026, ai-engineering-education-balancing-act, structured-ai-demonstrations-engineering-mechanics, isaza-chatgpt-engineering-prompting-2026, liu-ai-sustainable-engineering-education-2026, yin-arthur-ai-teaching-assistant-engineering-econ-2026, genai-xr-architectural-design-education-2026, habit-over-intention-genai-help-seeking-engineering-2026, chiguer-re-tutor-engineering-diagnostic-reasoning-2026, olanipekun-ai-construction-education-2026, preece-ai-bim-built-environment-education-2026, bento-genai-iot-engineering-education-framework-2026]
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1214
     role: revision
@@ -26,6 +26,10 @@ ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
     role: revision
     date: "2026-12-19"
+    agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-20"
     agent: hermes-agent
   - model: deepseek/deepseek-v4.1-flash-1214
     role: revision
@@ -66,6 +70,7 @@ Engineering education research is distinctive because it sits at the intersectio
 
 - **AI for sustainability, integrated rather than modular.** The four-pillar AI-SEE framework (intelligence-driven, green-empowered, responsibility-leading, practice-integrated) distributes AI across engineering coursework; in a 144-student transportation-engineering case, students reported engagement across personal, academic, professional, and social levels, with sustainability reasoning carried into families and peer networks ([[liu-ai-sustainable-engineering-education-2026|Liu et al. (2026)]]).
 - **A tool-rich studio can depress efficacy without improving the product.** In a 27-student architectural [[design-education|design studio]], teams using a generative-AI plus [[virtual-and-augmented-reality|XR]] pipeline showed larger pre–post declines in design [[self-efficacy|self-efficacy]] (β = −1.675) and outcome expectancy (β = −2.088) than controls, while one headset per student produced no coordinated collaboration ([[genai-xr-architectural-design-education-2026|Xiao et al., 2026]]).
+- **A three-tier GenAI co-design stack for IoT projects.** [[bento-genai-iot-engineering-education-framework-2026|Bento et al. (2026)]] describe a ten-week undergraduate IoT course in which 14 teams used Gemini across mobile, web and embedded tiers to build prototypes aligned with at least one Sustainable Development Goal. All teams completed a functional prototype using free-tier tools, but the study reports technical feasibility rather than student learning outcomes.
 
 - **Model choice, not prompting, sets feedback reliability under pushback.** [[apostolakis-trusstutor-bench-statics-2026|Apostolakis et al. (2026)]] built 200 verified two-dimensional truss problems and put thirteen models through three postures: solve, confirm a correct solution the student insists is wrong, and locate an injected error. Solving accuracy ran from 64.5% to 97.0% and every model caught at least 90.4% of injected errors, so neither separated the field; resistance to pushback did, ranging from 46.5% to 98.5%. For a statics course the tutoring risk is not a wrong final answer but a model that agrees when a student wrongly doubts correct work, and the authors note that if reliability tracks paid tiers, the [[feedback|feedback]] students receive will vary with what their institution can license.
 

@@ -1,7 +1,7 @@
 ---
 title: Evaluative Judgment
 created: "2026-09-10T05:58:00-04:00"
-updated: "2026-12-17T11:19:28-05:00"
+updated: "2026-12-20T14:18:42-05:00"
 connected_podcasts: [photo-at-the-finish-line]
 connected_videos: [authentic-assessment-ai]
 type: concept
@@ -14,7 +14,7 @@ confidence: high
 reviewed_by: [editor]
 connected_faqs: [ai-feedback-at-scale]
 connected_concepts: [pedagogical-patterns, ai-education, assessment-validity, feedback, feedback-literacy, formative-assessment, self-assessment, authentic-assessment, academic-integrity, self-regulated-learning, metacognition, critical-thinking, assessment, ai-detection, agency, higher-ed]
-connected_articles: [ahman-thoren-processes-of-patterning-ai-literacy-2026, ai-internal-feedback-evaluative-judgments, ai-written-admissions-essays-penalized-2026, austin-ai-agents-assignment-redesign-2026, authentic-assessments-generative-ai-pilot-2026, beyond-detection-authentic-assessment-ai-2025, chatgpt-peer-feedback-evaluative-judgement-2025, coauthorship-integrity-reconceptualizing-assessment-validity-for-the-age-of-gene, du-yuan-epistemic-dependence-2026, elkington-human-centred-assessment-value-2026, fang-human-ai-collaboration-patterns-instructional-design-2026, genai-feedback-design-multisite-experiment, hadra-ai-detector-accuracy-efl-2026, judgment-centred-software-engineering-education-2026, learner-centered-feedback-ai, mohamed-temimi-assessment-imperfect-information-disclosure-2026, munoz-misconduct-allegation-evidence-2026, obyrne-co-constructing-ai-boundaries-agency-judgment-2026, pairr-ai-peer-review-2025, rethinking-ai-writing-feedback-literacy, sharma-judgment-visible-genai-assessment-2026, student-perspectives-ai-writing-grading-2026, teichmann-detecting-undetectable-misconduct-2026, valiassist-programming-feedback-validation-by-demonstration-2026, wright-transcription-not-generation-2026, wu-lam-genai-writing-assessment-professors-2026, yan-accountable-judgement-language-assessment-2026, yu-verification-without-criteria-2026, zhan-boud-dawson-genai-feedback-engagement, zhan-boud-du-authentic-assessment-scoping-review-2025, zhang-teachers-judge-creativity-genai-2026, wood-learning-orchestration-genai-2026, khamenehei-cognitive-debt-deskilling-critical-thinking-2026, ban-genai-suggestion-conflict-teacher-judgment-2026]
+connected_articles: [ahman-thoren-processes-of-patterning-ai-literacy-2026, ai-internal-feedback-evaluative-judgments, ai-written-admissions-essays-penalized-2026, austin-ai-agents-assignment-redesign-2026, authentic-assessments-generative-ai-pilot-2026, beyond-detection-authentic-assessment-ai-2025, chatgpt-peer-feedback-evaluative-judgement-2025, coauthorship-integrity-reconceptualizing-assessment-validity-for-the-age-of-gene, du-yuan-epistemic-dependence-2026, elkington-human-centred-assessment-value-2026, fang-human-ai-collaboration-patterns-instructional-design-2026, genai-feedback-design-multisite-experiment, hadra-ai-detector-accuracy-efl-2026, judgment-centred-software-engineering-education-2026, learner-centered-feedback-ai, mohamed-temimi-assessment-imperfect-information-disclosure-2026, munoz-misconduct-allegation-evidence-2026, obyrne-co-constructing-ai-boundaries-agency-judgment-2026, pairr-ai-peer-review-2025, rethinking-ai-writing-feedback-literacy, sharma-judgment-visible-genai-assessment-2026, student-perspectives-ai-writing-grading-2026, teichmann-detecting-undetectable-misconduct-2026, valiassist-programming-feedback-validation-by-demonstration-2026, wright-transcription-not-generation-2026, wu-lam-genai-writing-assessment-professors-2026, yan-accountable-judgement-language-assessment-2026, yu-verification-without-criteria-2026, zhan-boud-dawson-genai-feedback-engagement, zhan-boud-du-authentic-assessment-scoping-review-2025, zhang-teachers-judge-creativity-genai-2026, wood-learning-orchestration-genai-2026, khamenehei-cognitive-debt-deskilling-critical-thinking-2026, ban-genai-suggestion-conflict-teacher-judgment-2026, ngoveni-responsible-genai-assessment-odl-2026]
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1214
     role: revision
@@ -27,6 +27,10 @@ ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1214
     role: revision
     date: "2026-12-17"
+    agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-20"
     agent: hermes-agent
 ---
 
@@ -99,6 +103,7 @@ The [[collaborative-learning|collaborative]] and assessment literature supplies 
 - **The loop, not the checklist.** AI evaluative judgment runs recursively: evaluate against occupational criteria, accept, revise or reject and re-prompt, then verify and justify, returning to evaluation while the artifact is unfit ([[zheng-ai-evaluative-judgement-vocational-2026|Zheng and Tang (2026)]]).
 
 - **Documented coordination is not evidence of judgment.** Wood (2026) had 15 MA Education students complete a staged portfolio with human and AI support, then analyzed 15 final cover sheets alongside five stimulated-recall interviews and two closely examined contrasting portfolios ([[wood-learning-orchestration-genai-2026|Wood, 2026]]). Fourteen of fifteen cover sheets reported accept, adapt or reject decisions and twelve described conditional [[trust|trust]] in AI, yet the two contrasting portfolios showed that a student who thought through a suggestion and one who pasted it could write comparable accounts. The construct the analysis produced — Learning Orchestration — is learners' purposeful coordination of which intellectual work to commission, from whom, and on what grounds, spanning cognitive-metacognitive, epistemic and ethical judgment.
+- **Reported checking is not evidence of verification competence.** [[ngoveni-responsible-genai-assessment-odl-2026|Ngoveni (2026)]] analyzed 27 open-distance mathematics students’ accounts of preparing fraction portfolios with generative AI. Ten described concern about reliability or checking and adapting outputs, but the single questionnaire item could not confirm the quality of those practices.
 
 ## How misuse displaces judgment
 
