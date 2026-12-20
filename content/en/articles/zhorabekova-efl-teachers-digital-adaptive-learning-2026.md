@@ -1,7 +1,7 @@
 ---
 title: "Developing pre-service EFL teachers’ professional competences for digital adaptive learning: a quasi-experimental validation of a training model"
 created: "2026-12-20T04:05:00-05:00"
-updated: "2026-12-20T04:05:00-05:00"
+updated: "2026-12-20T12:25:00-05:00"
 published: "2026-07-14"
 type: article
 authors: ["Zhorabekova, A.", "Kurmasheva, M.", "Yesnazar, A.", "Nuraliyeva, A."]
@@ -25,11 +25,11 @@ ai_assist:
     role: drafting
     date: "2026-12-20"
     agent: hermes-agent
-connected_concepts: [adaptive-learning, assessment-validity, learning-analytics, personalized-learning, scaffolding, teacher-ai-competency, teacher-education]
+connected_concepts: [adaptive-learning, assessment, assessment-validity, higher-ed, learning-analytics, motivation, pedagogy, personalized-learning, scaffolding, teacher-ai-competency, teacher-education, teacher-role]
 source_depth: full text
 verified: [citation, numbers]
 ---
-> **Synthesis:** Zhorabekova et al. (2026) ask whether a structured training model can build the professional competences pre-service EFL teachers need for [[adaptive-learning]], and they test it in a 15-week quasi-experiment at one pedagogical university in Kazakhstan. The model treats competence as four interacting parts — conceptual, digital, methodical, and organizational — rather than as a bundle of platform skills, and it was taught through a new elective course. A total of 106 students took part, split between the experimental course and conventional methodology training. Both groups were assessed before and after on motivational, cognitive, and performance domains. The experimental group gained more on all three, with the performance domain showing by far the largest difference. The design cannot support causal claims: intact cohorts were used, assignment was not random, and the authors note that the unusually large effects may partly reflect close alignment between the coursework and the assessment tasks. The contribution is a replicable [[teacher-education]] model and evidence that this kind of preparation is associated with stronger [[teacher-ai-competency]], not proof that it transfers to classrooms.
+> **Synthesis:** Zhorabekova et al. (2026) ask whether a structured training model can build the professional competences pre-service EFL [[teacher-role|teachers]] need for [[adaptive-learning]], and they test it in a 15-week quasi-experiment at one [[pedagogy|pedagogical]] [[higher-ed|university]] in Kazakhstan. The model treats competence as four interacting parts — conceptual, digital, methodical, and organizational — rather than as a bundle of platform skills, and it was taught through a new elective course. A total of 106 students took part, split between the experimental course and conventional methodology training. Both groups were assessed before and after on [[motivation|motivational]], cognitive, and performance domains. The experimental group gained more on all three, with the performance domain showing by far the largest difference. The design cannot support causal claims: intact cohorts were used, assignment was not random, and the authors note that the unusually large effects may partly reflect close alignment between the coursework and the [[assessment|assessment]] tasks. The contribution is a replicable [[teacher-education]] model and evidence that this kind of preparation is associated with stronger [[teacher-ai-competency]], not proof that it transfers to classrooms.
 
 ## Key Findings
 1. **A four-part model, not a technology add-on.** The training model treats conceptual understanding, digital fluency, methodological adaptability, and organizational regulation as interacting dimensions of one professional competence.

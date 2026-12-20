@@ -1,7 +1,7 @@
 ---
 title: "Artificial intelligence and empathetic communication to enhance learning engagement, motivation, and effectiveness"
 created: "2026-12-20T11:30:00-05:00"
-updated: "2026-12-20T11:30:00-05:00"
+updated: "2026-12-20T12:25:00-05:00"
 published: "2026"
 type: article
 authors: ["Chih-Hung Wu", "Yi-Ting Lin", "Mei-Tzu Chou", "Chih-Hsing Liu"]
@@ -25,11 +25,11 @@ ai_assist:
     role: drafting
     date: "2026-12-20"
     agent: hermes-agent
-connected_concepts: [affective-computing, feedback, motivation, student-engagement]
+connected_concepts: [affective-computing, cs-education, feedback, generative-ai, learning-gains, motivation, student-engagement, teacher-role, undergraduate-education]
 source_depth: full text
 verified: [citation, numbers]
 ---
-> **Synthesis:** Wu et al. (2026) examine whether AI-generated empathetic communication is associated with students' learning emotions, motivation, engagement and perceived learning outcomes. The authors developed an AI-assisted learning system integrating KeyMoji, ChatGPT and Unity to analyze sentiment in real time and respond in an empathetic teacher's tone. The study recruited 303 undergraduate students in an introductory programming course for a 30-minute classroom activity, followed by a post-test questionnaire; the design was a single-group post-test, so the relationships are associational. Empathetic communication was positively associated with learning emotions, and learning emotions were associated with [[motivation|motivation]] and engagement. The direct association between learning emotions and perceived learning outcomes was not significant, but indirect paths through motivation and engagement were significant. The authors also note that the system was designed to supplement, not replace, teacher–student communication, and they call for research that examines whether empathetic AI responses change behavior or achievement over time. The study is preliminary.
+> **Synthesis:** Wu et al. (2026) examine whether AI-generated empathetic communication is associated with students' learning emotions, motivation, engagement and perceived learning outcomes. The authors developed an AI-assisted learning system integrating KeyMoji, [[generative-ai|ChatGPT]] and Unity to analyze sentiment in real time and respond in an empathetic [[teacher-role|teacher]]'s tone. The study recruited 303 [[undergraduate-education|undergraduate]] students in an [[cs-education|introductory programming]] course for a 30-minute classroom activity, followed by a post-test questionnaire; the design was a single-group post-test, so the relationships are associational. Empathetic communication was positively associated with learning emotions, and learning emotions were associated with [[motivation|motivation]] and engagement. The direct association between learning emotions and perceived learning outcomes was not significant, but indirect paths through motivation and engagement were significant. The authors also note that the system was designed to supplement, not replace, teacher–student communication, and they call for research that examines whether empathetic AI responses change behavior or [[learning-gains|achievement]] over time. The study is preliminary.
 
 ## Key Findings
 1. The system combined sentiment analysis, ChatGPT and Unity to provide empathetic responses to students' questions.

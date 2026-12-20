@@ -6,7 +6,7 @@ published: "2026"
 doi: "10.14434/ijdl.v17i3.42810"
 source_url: "https://doi.org/10.14434/ijdl.v17i3.42810"
 created: "2026-12-18T06:05:00-05:00"
-updated: "2026-12-18T06:05:00-05:00"
+updated: "2026-12-20T12:25:00-05:00"
 type: article
 sources: ['raw/papers/korakakis-ai-prompt-architect-pro-2026.md']
 source_depth: full text
@@ -31,7 +31,7 @@ ai_assist:
 verified: [citation, numbers]
 ---
 
-> **Synthesis:** Korakakis et al. (2026) describe AI Prompt Architect Pro, a client-side no-code web tool built with Greek secondary chemistry teachers so that educators can create interactive learning applications without programming. Three linked modules move from the official Grade 11 chemistry curriculum, through a menu of 21 pre-validated interaction types, to a prompt studio that configures design and [[accessibility|accessibility]] parameters and can execute the prompt through an optional Gemini API key. The design follows TPACK: the tool absorbs the technological knowledge teachers lack while they supply curriculum and pedagogy through structured selection. Accessibility options are on by default, each option carries a short explanation, and the output is a single HTML file that runs offline, with no student data leaving the machine. The case documents recurring failures in AI-generated code and the prompt rules written to prevent them. A classroom narrative drawn from a pilot with six teachers shows the workflow working, and its friction; the authors report no student outcome data.
+> **Synthesis:** Korakakis et al. (2026) describe AI Prompt Architect Pro, a client-side no-code web tool built with Greek [[secondary-education|secondary]] [[chemistry-education|chemistry]] teachers so that [[teacher-role|educators]] can create interactive learning applications without [[cs-education|programming]]. Three linked modules move from the official Grade 11 chemistry [[curriculum-design|curriculum]], through a menu of 21 pre-validated interaction types, to a prompt studio that configures design and [[accessibility|accessibility]] parameters and can execute the prompt through an optional Gemini API key. The design follows [[tpack|TPACK]]: the tool absorbs the technological knowledge teachers lack while they supply curriculum and [[pedagogy|pedagogy]] through structured selection. Accessibility options are on by default, each option carries a short explanation, and the output is a single HTML file that runs offline, with no student data leaving the machine. The case documents recurring failures in AI-generated code and the prompt rules written to prevent them. A classroom narrative drawn from a pilot with six teachers shows the workflow working, and its friction; the authors report no student outcome data.
 
 ## Key Findings
 
@@ -44,7 +44,7 @@ verified: [citation, numbers]
 
 ## Curriculum, interaction, prompt: three modules in sequence
 
-The first module presents the Greek Grade 11 chemistry curriculum in its official hierarchy of chapters, sections, subsections, and learning outcomes. Cascading dropdowns show one level at a time, a [[cognitive-load-theory|progressive disclosure]] pattern, and a chosen subsection displays its outcomes and the Ministry's suggested activity type — a specific [[chemistry-education|instructional target]]. The selection is saved to browser storage so later modules stay aligned.
+The first module presents the Greek Grade 11 chemistry curriculum in its official hierarchy of chapters, sections, subsections, and learning outcomes. Cascading dropdowns show one level at a time, a [[cognitive-load-theory|progressive disclosure]] pattern, and a chosen subsection displays its outcomes and the Ministry's suggested activity type — a specific instructional target. The selection is saved to browser storage so later modules stay aligned.
 
 The second module offers 21 interaction types in four groups: core tools, [[game-based-learning|gamification]], simulations, and advanced options such as adaptive testing; teachers may combine several. The third configures Nielsen's heuristics, Norman's principles, WCAG 2.1 Level AA criteria, style, palette, and scenario count, then assembles the prompt.
 

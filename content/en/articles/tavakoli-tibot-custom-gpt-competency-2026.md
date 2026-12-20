@@ -6,7 +6,7 @@ published: "2026"
 doi: "10.14434/ijdl.v17i3.42603"
 source_url: "https://doi.org/10.14434/ijdl.v17i3.42603"
 created: "2026-12-18T06:05:00-05:00"
-updated: "2026-12-18T06:05:00-05:00"
+updated: "2026-12-20T12:25:00-05:00"
 type: article
 sources: ['raw/papers/tavakoli-tibot-custom-gpt-competency-2026.md']
 source_depth: full text
@@ -30,7 +30,7 @@ ai_assist:
 verified: [citation, numbers]
 ---
 
-> **Synthesis:** Tavakoli and Fiock Brown (2026) describe how they configured TiBOT AI, a custom GPT for Purdue University's self-paced, competency-based TiBOT licensure program, where pre-service teachers submit artifacts and written reflections for ten core competencies. The program serves more than 900 students across four catalog years, and students got stuck interpreting sub-competency criteria or explaining how their work met them. They chose a document-grounded assistant with student-facing reference documents and instructions following a four-step pattern: ask, wait, engage, explain. The design tension is scaffold versus crutch: the assistant should surface evidence and ask questions without choosing artifacts, writing reflections, or evaluating submissions. The case reports configuration choices and formative testing with two students, two TAs, and two faculty on three competencies, not an outcome study. TiBOT AI is offered as an optional staff supplement; its value lies in the instructional decisions that turned [[rubrics|rubrics]] into guidance.
+> **Synthesis:** Tavakoli and Fiock Brown (2026) describe how they configured TiBOT AI, a custom GPT for Purdue [[higher-ed|University]]'s self-paced, competency-based TiBOT licensure program, where pre-service [[teacher-role|teachers]] submit artifacts and [[reflection|written reflections]] for ten core competencies. The program serves more than 900 students across four catalog years, and students got stuck interpreting sub-competency criteria or explaining how their work met them. They chose a document-grounded assistant with student-facing reference documents and instructions following a four-step pattern: ask, wait, engage, explain. The design tension is scaffold versus crutch: the assistant should surface evidence and ask questions without choosing artifacts, [[writing-education|writing]] reflections, or evaluating submissions. The case reports configuration choices and [[formative-assessment|formative]] testing with two students, two TAs, and two faculty on three competencies, not an outcome study. TiBOT AI is offered as an optional staff supplement; its value lies in the instructional decisions that turned [[rubrics|rubrics]] into guidance.
 
 ## Key Findings
 

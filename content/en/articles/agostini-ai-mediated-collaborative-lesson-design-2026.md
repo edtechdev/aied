@@ -1,7 +1,7 @@
 ---
 title: "When ChatGPT joins the team: a mixed-methods study of AI-mediated collaborative lesson design"
 created: "2026-12-20T05:03:18-05:00"
-updated: "2026-12-20T05:03:18-05:00"
+updated: "2026-12-20T12:25:00-05:00"
 published: "2026-03-25"
 type: article
 authors: ["Agostini, D.", "Serbati, A.", "Picasso, F.", "Lipnevich, A."]
@@ -26,11 +26,11 @@ ai_assist:
     role: drafting
     date: "2026-12-20"
     agent: hermes-agent
-connected_concepts: [generative-ai, group-work, human-in-the-loop-ai, prompt-engineering, reflection, self-regulated-learning]
+connected_concepts: [feedback, generative-ai, group-work, human-in-the-loop-ai, mixed-methods-research, prompt-engineering, qualitative-research, reflection, self-regulated-learning, special-education, teacher-role]
 source_depth: full text
 verified: [citation, numbers]
 ---
-> **Synthesis:** Agostini et al. (2026) report a mixed-methods quasi-experimental study of prospective special education teachers working in small groups who used ChatGPT as a "peer-like feedback provider" while designing inclusive lessons in a single long session. In a counterbalanced crossover, groups were randomly assigned to use [[generative-ai]] in the first task or the second, so each group completed one AI-supported and one unsupported design task, while a knowledge test was administered at three points and expert raters scored the lesson artifacts. Knowledge gains appeared in the AI-available phase and persisted into the following no-AI phase, a pattern the authors call post-withdrawal sustained performance, clearest for technology knowledge. Groups also refined how they queried and evaluated the model. The qualitative strand complicates the picture: some groups reported less peer idea-building and pressure toward conventional solutions. The study speaks only to short-term dynamics within one session, and it cannot address retention beyond that window.
+> **Synthesis:** Agostini et al. (2026) report a [[mixed-methods-research|mixed-methods]] quasi-experimental study of prospective [[special-education|special education]] [[teacher-role|teachers]] working in small groups who used ChatGPT as a "peer-like [[feedback|feedback]] provider" while designing inclusive lessons in a single long session. In a counterbalanced crossover, groups were randomly assigned to use [[generative-ai]] in the first task or the second, so each group completed one AI-supported and one unsupported design task, while a knowledge test was administered at three points and expert raters scored the lesson artifacts. Knowledge gains appeared in the AI-available phase and persisted into the following no-AI phase, a pattern the authors call post-withdrawal sustained performance, clearest for technology knowledge. Groups also refined how they queried and evaluated the model. The [[qualitative-research|qualitative]] strand complicates the picture: some groups reported less peer idea-building and pressure toward conventional solutions. The study speaks only to short-term dynamics within one session, and it cannot address retention beyond that window.
 
 ## Key Findings
 

@@ -1,7 +1,7 @@
 ---
 title: "Responsibility drift in AI-assisted scholarship: a systemic hypothesis and its implications for researcher AI literacy"
 created: "2026-12-20T07:43:00-05:00"
-updated: "2026-12-20T07:43:00-05:00"
+updated: "2026-12-20T12:25:00-05:00"
 published: "2026-11-23"
 type: article
 authors: ["Serpil, H."]
@@ -25,11 +25,11 @@ ai_assist:
     role: drafting
     date: "2026-12-20"
     agent: hermes-agent
-connected_concepts: [academic-integrity, ai-literacy, ai-use-disclosure, cognitive-offloading, critical-pedagogy]
+connected_concepts: [academic-integrity, ai-literacy, ai-use-disclosure, assessment, cognitive-offloading, critical-pedagogy, higher-ed]
 source_depth: full text
 verified: [citation, numbers]
 ---
-> **Synthesis:** Serpil (2026) argues that higher education has settled on an account of researcher [[ai-literacy]] that locates the problem in the individual, and can therefore diagnose only a deficit in competence, when responsibility for scholarly claims drifts downward from judgment to procedural compliance under conditions institutions set. The article is a hypothesis and theory paper, not an empirical study: it builds a descriptive framework, the Cognitive Offloading Ladder with Responsibility (COL-R), which crosses the degree of [[cognitive-offloading]] with ownership across five layers — procedural, epistemic, relational, moral, and principled — ordered by delegability. It then states a causal hypothesis, untested: that output-based evaluation, the falling cost of producing scholarship relative to verifying it, and unpaid review under deadlines explain drift better than deficits in individual competence. He notes two assessment studies are consistent with the framework's lowest boundary but were not designed to test it, treats individual expertise and disciplinary practice as live rivals, and sets out five propositions.
+> **Synthesis:** Serpil (2026) argues that [[higher-ed|higher education]] has settled on an account of researcher [[ai-literacy]] that locates the problem in the individual, and can therefore diagnose only a deficit in competence, when responsibility for scholarly claims drifts downward from judgment to procedural compliance under conditions institutions set. The article is a hypothesis and theory paper, not an empirical study: it builds a descriptive framework, the Cognitive Offloading Ladder with Responsibility (COL-R), which crosses the degree of [[cognitive-offloading]] with ownership across five layers — procedural, epistemic, relational, moral, and principled — ordered by delegability. It then states a causal hypothesis, untested: that output-based evaluation, the falling cost of producing scholarship relative to verifying it, and unpaid review under deadlines explain drift better than deficits in individual competence. He notes two [[assessment|assessment]] studies are consistent with the framework's lowest boundary but were not designed to test it, treats individual expertise and disciplinary practice as live rivals, and sets out five propositions.
 
 *This page summarizes a conceptual paper. It reports no new data: there is no methods section, sample, instrument or result, and every empirical claim in it is cited from other work or asserted.*
 

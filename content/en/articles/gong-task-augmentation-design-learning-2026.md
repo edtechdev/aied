@@ -1,7 +1,7 @@
 ---
 title: "Task augmentation and formation concerns in generative AI-assisted design learning: a task–trajectory perspective"
 created: "2026-12-18T09:35:00-05:00"
-updated: "2026-12-18T09:35:00-05:00"
+updated: "2026-12-20T12:25:00-05:00"
 type: article
 authors: ["Gong, W.", "Huang, M."]
 published: "2026-12-16"
@@ -30,7 +30,7 @@ ai_assist:
     agent: hermes-agent
 ---
 
-> **Synthesis:** Gong and Huang (2026) report a [[quantitative-research|quantitative survey]] of 290 [[design-education|design students]] in China about their most recent GenAI-assisted course task, arguing that [[generative-ai|generative AI]] raises two distinct concerns that prior work has folded into one. AI-output uncertainty (AUP) asks whether generated material is reliable and suitable for the task. Formative-practice compression concern (FPCC) asks whether the iterative [[design-thinking|design thinking]] work through which judgment develops — framing, sketching, critique, revision — has been shortened or bypassed. Using covariance-based structural equation modeling, the authors report that the two concerns are empirically separable and that FPCC is associated with design-identity threat more than three times as strongly as AUP, a contrast that holds under every adjustment they test. Enthusiasm and worry coexisted: 61.0% of students scored above the midpoint on both exploration-oriented positive experience and FPCC. The authors read this as a duality between the task horizon, where students appraise [[creativity|creative]] assistance, and the trajectory horizon, where they appraise their formation as [[professional-training|design professionals]]. Their proposals pair verification activities with protected independent attempts, and they leave the effect of both on independent performance for future [[human-ai-collaboration|human–AI collaboration]] research.
+> **Synthesis:** Gong and Huang (2026) report a [[quantitative-research|quantitative survey]] of 290 [[design-education|design students]] in China about their most recent GenAI-assisted course task, arguing that [[generative-ai|generative AI]] raises two distinct concerns that prior work has folded into one. AI-output uncertainty (AUP) asks whether generated material is reliable and suitable for the task. [[formative-assessment|Formative]]-practice compression concern (FPCC) asks whether the iterative [[design-thinking|design thinking]] work through which judgment develops — framing, sketching, critique, revision — has been shortened or bypassed. Using covariance-based structural equation modeling, the authors report that the two concerns are empirically separable and that FPCC is associated with design-identity threat more than three times as strongly as AUP, a contrast that holds under every adjustment they test. Enthusiasm and worry coexisted: 61.0% of students scored above the midpoint on both exploration-oriented positive experience and FPCC. The authors read this as a duality between the task horizon, where students appraise [[creativity|creative]] assistance, and the trajectory horizon, where they appraise their formation as [[professional-training|design professionals]]. Their proposals pair verification activities with protected independent attempts, and they leave the effect of both on independent performance for future [[human-ai-collaboration|human–AI collaboration]] research.
 
 ## Key Findings
 

@@ -1,7 +1,7 @@
 ---
 title: "Do large language models hallucinate more in Uzbek? A cross-lingual measurement of factual reliability and its implications for non-English higher education"
 created: "2026-12-20T10:36:41-05:00"
-updated: "2026-12-20T10:36:41-05:00"
+updated: "2026-12-20T12:25:00-05:00"
 published: "2026"
 type: article
 authors: ["Bekhzod Olimov", "Botirjon Axmedov", "Bakhtiyorjon Kh. Omonov", "Azizbek T. Begmatov", "Dildora S. Aliyeva", "Usmonkhuja T. Tursunkhujaev", "Alisher A. Parmonov", "Nigoraxon M. G’opporova", "Vazira Q. Abdullayeva", "Nilufarxon B. Xalilova"]
@@ -26,11 +26,11 @@ ai_assist:
     role: drafting
     date: "2026-12-20"
     agent: hermes-agent
-connected_concepts: [ai-literacy, critical-thinking, equity-in-ai-education, higher-ed]
+connected_concepts: [ai-literacy, critical-thinking, equity-in-ai-education, higher-ed, llm]
 source_depth: full text
 verified: [citation, numbers]
 ---
-> **Synthesis:** Olimov et al. (2026) measure factual reliability across languages by testing eight open-weight large language models on 100 verifiable factual questions in English, Russian and Uzbek. Responses were scored with a deterministic answer-key procedure. The factual error rate increased monotonically with the resource level of the query language: 3.5% in English, 10.9% in Russian and 15.9% in Uzbek. The gap appeared in nearly every model, though its size varied substantially: smaller models had much higher Uzbek error rates, while language-adapted checkpoints that were continued-pretrained or fine-tuned on Uzbek closed most of the gap. The authors argue that students querying off-the-shelf models in Uzbek are several times more likely to receive an incorrect fact than their English-speaking peers, and they call for auditing per-language reliability before classroom deployment. The authors also show that the language gap is not fixed: models adapted to Uzbek reduced it substantially, which makes language-specific evaluation a practical design requirement.
+> **Synthesis:** Olimov et al. (2026) measure factual reliability across languages by testing eight open-weight [[llm|large language models]] on 100 verifiable factual questions in English, Russian and Uzbek. Responses were scored with a deterministic answer-key procedure. The factual error rate increased monotonically with the resource level of the query language: 3.5% in English, 10.9% in Russian and 15.9% in Uzbek. The gap appeared in nearly every model, though its size varied substantially: smaller models had much higher Uzbek error rates, while language-adapted checkpoints that were continued-pretrained or fine-tuned on Uzbek closed most of the gap. The authors argue that students querying off-the-shelf models in Uzbek are several times more likely to receive an incorrect fact than their English-speaking peers, and they call for auditing per-language reliability before classroom deployment. The authors also show that the language gap is not fixed: models adapted to Uzbek reduced it substantially, which makes language-specific evaluation a practical design requirement.
 
 ## Key Findings
 1. Factual error rates increased as the resource level of the query language decreased: English, then Russian, then Uzbek.

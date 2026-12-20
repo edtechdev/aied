@@ -1,7 +1,7 @@
 ---
 title: "Fragmented Yet Concentrated: Primary-Study Overlap in Meta-Analyses on Generative AI in Education"
 created: "2026-12-20T12:05:00-05:00"
-updated: "2026-12-20T12:05:00-05:00"
+updated: "2026-12-20T12:25:00-05:00"
 published: "2026"
 type: article
 authors: ["Daniel Otto"]
@@ -25,11 +25,11 @@ ai_assist:
     role: drafting
     date: "2026-12-20"
     agent: hermes-agent
-connected_concepts: [interpreting-and-applying-aied-research, meta-analysis-systematic-review]
+connected_concepts: [higher-ed, interpreting-and-applying-aied-research, meta-analysis-systematic-review]
 source_depth: full text
 verified: [citation, numbers]
 ---
-> **Synthesis:** Otto (2026) examines how much primary evidence the growing number of meta-analyses on [[generative-ai|generative AI]] in education actually shares. The tertiary study maps bibliographic overlap across a set of ERIC-indexed meta-analyses, with a broader review corpus providing context. Most publications appeared in only one meta-analysis, but a small set recurs across several and one appears in eight. Overlap was at the slight-to-moderate boundary, and the production of syntheses was geographically concentrated, with all first authors affiliated with institutions in Asia. This is a bibliographic map, not a meta-analysis of learning effects. For [[meta-analysis-systematic-review]] and [[interpreting-and-applying-aied-research]], the findings caution against treating the number of syntheses as independent evidence. The analysis is descriptive: it does not estimate how much primary-study overlap changes pooled effects or their precision. Nor does it judge the methodological quality of the reviews it maps. Two limits remain: the map covers a defined corpus, and bibliographic overlap is not statistical dependence.
+> **Synthesis:** Otto (2026) examines how much primary evidence the growing number of meta-analyses on [[generative-ai|generative AI]] in education actually shares. The [[higher-ed|tertiary]] study maps bibliographic overlap across a set of ERIC-indexed meta-analyses, with a broader review corpus providing context. Most publications appeared in only one meta-analysis, but a small set recurs across several and one appears in eight. Overlap was at the slight-to-moderate boundary, and the production of syntheses was geographically concentrated, with all first authors affiliated with institutions in Asia. This is a bibliographic map, not a meta-analysis of learning effects. For [[meta-analysis-systematic-review]] and [[interpreting-and-applying-aied-research]], the findings caution against treating the number of syntheses as independent evidence. The analysis is descriptive: it does not estimate how much primary-study overlap changes pooled effects or their precision. Nor does it judge the methodological quality of the reviews it maps. Two limits remain: the map covers a defined corpus, and bibliographic overlap is not statistical dependence.
 
 ## Key Findings
 1. The study mapped bibliographic overlap across 11 ERIC-indexed meta-analyses of quantitative learning effects.

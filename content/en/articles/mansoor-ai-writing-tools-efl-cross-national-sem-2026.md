@@ -1,7 +1,7 @@
 ---
 title: "Motivation, Attitude, Behavioural Intention, and Actual Use of AI Writing Tools in EFL Academic Writing: A Cross-National Multi-Group SEM Study"
 created: "2026-12-20T12:05:00-05:00"
-updated: "2026-12-20T12:05:00-05:00"
+updated: "2026-12-20T12:25:00-05:00"
 published: "2026"
 type: article
 authors: ["Hafiza Sana Mansoor", "Bambang Sumardjoko", "Anam Sutopo"]
@@ -25,11 +25,11 @@ ai_assist:
     role: drafting
     date: "2026-12-20"
     agent: hermes-agent
-connected_concepts: [motivation, self-determination-theory, technology-acceptance-model, theory-of-planned-behavior, writing-education]
+connected_concepts: [higher-ed, motivation, self-determination-theory, self-report-measures, technology-acceptance-model, theory-of-planned-behavior, undergraduate-education, writing-education]
 source_depth: full text
 verified: [citation, numbers]
 ---
-> **Synthesis:** Mansoor, Sumardjoko and Sutopo (2026) compare the relationships among motivation, attitude, behavioral intention and actual use of AI writing tools in English academic writing among Indonesian and Pakistani undergraduates. They surveyed 361 EFL students across five universities and used confirmatory factor analysis, structural equation modeling, bootstrapped mediation and multi-group analysis. Intrinsic and extrinsic motivation predicted attitude; attitude predicted behavioral intention; and behavioral intention predicted actual use. Attitude mediated the effects of both motivations on intention, and intention mediated the relationship between attitude and use. Multi-group results showed stronger attitude-to-intention and attitude-to-use effects among Indonesian students, and stronger extrinsic-motivation-to-intention and intention-to-use effects among Pakistani students. The study also directly connects [[motivation]], [[self-determination-theory]] and [[theory-of-planned-behavior]] to [[technology-acceptance-model]] accounts of AI writing use. Because the design is cross-sectional and the sample covers two countries, the comparison identifies differences in path strength rather than causes of those differences. The model also relies on self-reported use, not observed writing.
+> **Synthesis:** Mansoor, Sumardjoko and Sutopo (2026) compare the relationships among motivation, attitude, behavioral intention and actual use of AI writing tools in English [[writing-education|academic writing]] among Indonesian and Pakistani [[undergraduate-education|undergraduates]]. They surveyed 361 EFL students across five [[higher-ed|universities]] and used confirmatory factor analysis, structural equation modeling, bootstrapped mediation and multi-group analysis. Intrinsic and extrinsic motivation predicted attitude; attitude predicted behavioral intention; and behavioral intention predicted actual use. Attitude mediated the effects of both motivations on intention, and intention mediated the relationship between attitude and use. Multi-group results showed stronger attitude-to-intention and attitude-to-use effects among Indonesian students, and stronger extrinsic-motivation-to-intention and intention-to-use effects among Pakistani students. The study also directly connects [[motivation]], [[self-determination-theory]] and [[theory-of-planned-behavior]] to [[technology-acceptance-model]] accounts of AI writing use. Because the design is cross-sectional and the sample covers two countries, the comparison identifies differences in path strength rather than causes of those differences. The model also relies on [[self-report-measures|self-reported]] use, not observed writing.
 
 ## Key Findings
 1. The sample included 361 undergraduate EFL learners from five universities in Indonesia and Pakistan.
@@ -46,7 +46,7 @@ For [[motivation]] and [[self-determination-theory]], the result highlights both
 ## Cross-national differences
 The multi-group analysis found that the model operated differently across the two contexts. Among Indonesian students, attitude had stronger effects on intention and actual use; among Pakistani students, extrinsic motivation had a stronger effect on intention, and intention had a stronger effect on use. The authors interpret these patterns cautiously, noting differences in educational context and access. They do not claim that nationality is a causal variable. Instead, the findings suggest that the same motivational model can have different weightings in different institutional settings.
 
-That is useful for [[writing-education]] and for [[technology-acceptance-model]] research. A curriculum packet or policy copied from one context to another may not produce the same response. Professional development should ask what motivates students in a particular setting—whether AI writing tools are seen as a route to better grades, to independence, or to language improvement—and should not assume that a single attitude campaign will work everywhere. The design also relies on self-reported use, so links to actual writing quality remain outside the study's scope.
+That is useful for Writing and for [[technology-acceptance-model]] research. A curriculum packet or policy copied from one context to another may not produce the same response. Professional development should ask what motivates students in a particular setting—whether AI writing tools are seen as a route to better grades, to independence, or to language improvement—and should not assume that a single attitude campaign will work everywhere. The design also relies on self-reported use, so links to actual writing quality remain outside the study's scope.
 
 ## What this means for practice
 

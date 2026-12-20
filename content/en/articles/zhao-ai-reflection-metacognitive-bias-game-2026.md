@@ -1,7 +1,7 @@
 ---
 title: "Effects of AI-supported reflection on metacognitive bias and learning performance across cognitive levels in a narrative educational game"
 created: "2026-12-20T04:38:46-05:00"
-updated: "2026-12-20T04:38:46-05:00"
+updated: "2026-12-20T12:25:00-05:00"
 published: "2026-12-17"
 type: article
 authors: ["Zhao, Y.", "Cao, Y.", "Gong, S.", "Tan, L.", "Huang, Z."]
@@ -24,11 +24,11 @@ ai_assist:
     role: drafting
     date: "2026-12-20"
     agent: hermes-agent
-connected_concepts: [cognitive-load-theory, feedback, game-based-learning, icap-framework, metacognition, reflection, self-assessment, self-regulated-learning, transfer-of-learning]
+connected_concepts: [adaptive-learning, cognitive-load-theory, feedback, game-based-learning, higher-ed, icap-framework, learners, llm, metacognition, motivation, reflection, regulation, self-assessment, self-regulated-learning, transfer-of-learning]
 source_depth: full text
 verified: [citation, numbers]
 ---
-> **Synthesis:** Zhao et al. (2026) ask whether the fluency of a [[game-based-learning|narrative educational game]] misleads learners about what they have learned, and whether [[reflection]] support, fixed or AI-driven, corrects that misjudgment. In a between-subjects experiment, 169 Chinese college students played a 30-minute emotion-regulation game and were randomly assigned to interactive reflection, static reflection or no reflection. Before each posttest section they rated their confidence; [[metacognition|metacognitive bias]] was the gap between that rating and actual score at the memory, understanding and transfer levels. All three groups overestimated memory; only the static group overestimated understanding; no group misjudged transfer. Interactive reflection, delivered through a large language model that asked follow-up questions about written answers, reduced memory overestimation and raised memory scores relative to both other conditions, but its advantage at understanding was limited to the comparison with static reflection and it showed none at transfer. Flow, motivation and [[cognitive-load-theory|cognitive load]] did not differ. The authors caution that feedback, adaptivity and time were bundled, so the active ingredient remains unidentified.
+> **Synthesis:** Zhao et al. (2026) ask whether the fluency of a [[game-based-learning|narrative educational game]] misleads [[learners|learners]] about what they have learned, and whether [[reflection]] support, fixed or AI-driven, corrects that misjudgment. In a between-subjects experiment, 169 Chinese [[higher-ed|college students]] played a 30-minute emotion-[[regulation|regulation]] game and were randomly assigned to interactive reflection, static reflection or no reflection. Before each posttest section they rated their confidence; [[metacognition|metacognitive bias]] was the gap between that rating and actual score at the memory, understanding and transfer levels. All three groups overestimated memory; only the static group overestimated understanding; no group misjudged transfer. Interactive reflection, delivered through a [[llm|large language model]] that asked follow-up questions about written answers, reduced memory overestimation and raised memory scores relative to both other conditions, but its advantage at understanding was limited to the comparison with static reflection and it showed none at transfer. Flow, [[motivation|motivation]] and [[cognitive-load-theory|cognitive load]] did not differ. The authors caution that [[feedback|feedback]], [[adaptive-learning|adaptivity]] and time were bundled, so the active ingredient remains unidentified.
 
 ## Key Findings
 
@@ -52,7 +52,7 @@ On the memory test all three groups gave confidence ratings that exceeded their 
 
 ## What the AI-supported reflection changed
 
-Memory performance followed the bias result: interactive reflection scored 5.67 out of 11, against 3.48 for static and 2.74 for no reflection, which did not differ significantly. At understanding the ordering shifted: interactive scored 2.20 out of 4 against 1.64 for static and 1.88 for no reflection; only the gap to static reflection was significant; the authors suggest the game's contextualized tasks and [[feedback]] already supported initial understanding. Transfer scores were nearly level, at 8.85, 8.71 and 8.66 out of 15. The authors attribute the flat [[transfer-of-learning|transfer]] result to reflection prompts that stayed tied to situations met in the game, leaving learners little practice reorganizing knowledge for new contexts.
+Memory performance followed the bias result: interactive reflection scored 5.67 out of 11, against 3.48 for static and 2.74 for no reflection, which did not differ significantly. At understanding the ordering shifted: interactive scored 2.20 out of 4 against 1.64 for static and 1.88 for no reflection; only the gap to static reflection was significant; the authors suggest the game's contextualized tasks and Feedback already supported initial understanding. Transfer scores were nearly level, at 8.85, 8.71 and 8.66 out of 15. The authors attribute the flat [[transfer-of-learning|transfer]] result to reflection prompts that stayed tied to situations met in the game, leaving learners little practice reorganizing knowledge for new contexts.
 
 The added dialogue did not cost the experience: flow means were 4.01, 4.14 and 4.12 on a five-point scale, intrinsic motivation 4.03, 4.10 and 3.96, and no cognitive-load dimension differed.
 

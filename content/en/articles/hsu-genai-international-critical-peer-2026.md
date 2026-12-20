@@ -1,7 +1,7 @@
 ---
 title: "GenAI as an International Critical Peer: Expanding Perspectives in Learning"
 created: "2026-12-20T07:43:00-05:00"
-updated: "2026-12-20T07:43:00-05:00"
+updated: "2026-12-20T12:25:00-05:00"
 published: "2026-11-19"
 type: article
 authors: ["Hsu, Y.", "Ching, Y."]
@@ -24,11 +24,11 @@ ai_assist:
     role: drafting
     date: "2026-12-20"
     agent: hermes-agent
-connected_concepts: [critical-thinking, culturally-relevant-pedagogy, evaluative-judgment, generative-ai]
+connected_concepts: [civic-and-political-education, critical-thinking, culturally-relevant-pedagogy, evaluative-judgment, generative-ai, higher-ed, teacher-role]
 source_depth: full text
 verified: [citation, numbers]
 ---
-> **Synthesis:** Hsu and Ching (2026) propose a role for [[generative-ai]] that stops short of answering questions: an international critical peer that helps an educator surface assumptions and find alternative interpretations when a decision crosses contexts. Their example: a U.S. instructor preparing a joint seminar with a Japanese partner university and asking whether criteria rewarding spontaneous whole-class speech measure engagement fairly. Drawing on global competence, intercultural competence and global citizenship education, the authors describe a guided inquiry cycle: start from a real question, ask GenAI where differences may matter, investigate the suggestions against evidence and people who know the setting, then return to the decision. The claim is procedural, not empirical; the tool widens possibilities while interpretation stays with the educator. It is a conceptual column with no sample or outcome and small cited studies. Its value is the discipline it imposes on culturally framed suggestions: prompts to check, not conclusions to act on.
+> **Synthesis:** Hsu and Ching (2026) propose a role for [[generative-ai]] that stops short of answering questions: an international critical peer that helps an educator surface assumptions and find alternative interpretations when a decision crosses contexts. Their example: a U.S. [[teacher-role|instructor]] preparing a joint seminar with a Japanese partner [[higher-ed|university]] and asking whether criteria rewarding spontaneous whole-class speech measure engagement fairly. Drawing on global competence, intercultural competence and global [[civic-and-political-education|citizenship education]], the authors describe a guided inquiry cycle: start from a real question, ask GenAI where differences may matter, investigate the suggestions against evidence and people who know the setting, then return to the decision. The claim is procedural, not empirical; the tool widens possibilities while interpretation stays with the educator. It is a conceptual column with no sample or outcome and small cited studies. Its value is the discipline it imposes on culturally framed suggestions: prompts to check, not conclusions to act on.
 
 *This page summarizes a conceptual paper. It reports no new data: there is no methods section, sample, instrument or result, and every empirical claim in it is cited from other work or asserted.*
 

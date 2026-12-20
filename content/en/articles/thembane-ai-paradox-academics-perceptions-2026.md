@@ -1,7 +1,7 @@
 ---
 title: "The AI Paradox: Academics’ Perceptions of Generative Artificial Intelligence as Threat and Opportunity at a South African University of Technology"
 created: "2026-12-20T05:34:00-05:00"
-updated: "2026-12-20T05:34:00-05:00"
+updated: "2026-12-20T12:25:00-05:00"
 published: "2026-12-14"
 type: article
 authors: ["Thembane, N.", "Jaya, Z. N.", "Tshibangu, R.", "Qwabe, L.", "Makua, M.", "Gumede, P. R."]
@@ -28,11 +28,11 @@ ai_assist:
     role: drafting
     date: "2026-12-20"
     agent: hermes-agent
-connected_concepts: [ai-literacy, assessment-validity, critical-thinking, equity-in-ai-education, generative-ai, governance, institutional-ai-infrastructure, qualitative-research]
+connected_concepts: [ai-literacy, assessment-validity, critical-thinking, educational-policy-ai, equity-in-ai-education, generative-ai, governance, higher-ed, institutional-ai-infrastructure, qualitative-research]
 source_depth: full text
 verified: [citation, numbers]
 ---
-> **Synthesis:** Thembane et al. (2026) ask how academics at a South African University of Technology read [[generative-ai]] as both threat and opportunity. The qualitative case study draws on interviews with seven lecturers in three faculties at one KwaZulu-Natal institution, conducted in 2025 and analyzed thematically through Beck's risk society thesis. Four themes emerge: opportunity and threat coexisted within six of the seven participants; orientations ranged from enthusiasm through balanced caution to skepticism and were rarely absolute; perceptions were shaped by cultural normalization, a perceived institutional policy vacuum and infrastructural constraints; and judgments tracked a tool's purpose, with tools that support comprehension viewed favorably and tools that can generate assessable work viewed with concern. The authors interpret lecturers setting their own rules as an individualization of risk, and argue that guidance should be purpose-based rather than permit-or-prohibit. The contribution is interpretive rather than novel: earlier studies in the same province found the same spectrum. The sample is seven, and the study captures reported perceptions, not observed practice; policy, infrastructure and effects on students' [[critical-thinking|critical thinking]] were not independently verified.
+> **Synthesis:** Thembane et al. (2026) ask how academics at a South African [[higher-ed|University]] of Technology read [[generative-ai]] as both threat and opportunity. The [[qualitative-research|qualitative]] case study draws on interviews with seven lecturers in three faculties at one KwaZulu-Natal institution, conducted in 2025 and analyzed thematically through Beck's risk society thesis. Four themes emerge: opportunity and threat coexisted within six of the seven participants; orientations ranged from enthusiasm through balanced caution to skepticism and were rarely absolute; perceptions were shaped by cultural normalization, a perceived [[educational-policy-ai|institutional policy]] vacuum and infrastructural constraints; and judgments tracked a tool's purpose, with tools that support comprehension viewed favorably and tools that can generate assessable work viewed with concern. The authors interpret lecturers setting their own rules as an individualization of risk, and argue that guidance should be purpose-based rather than permit-or-prohibit. The contribution is interpretive rather than novel: earlier studies in the same province found the same spectrum. The sample is seven, and the study captures reported perceptions, not observed practice; policy, infrastructure and effects on students' [[critical-thinking|critical thinking]] were not independently verified.
 
 ## Key Findings
 
@@ -46,7 +46,7 @@ verified: [citation, numbers]
 
 ## The setting and the design
 
-The study is framed as Scholarship of Teaching and Learning conducted by academics at the institution itself. Seven lecturers from Applied and Health Sciences, Engineering, and Management Sciences were purposively selected; all taught in 2025. Interviews ran between 1 February and 30 June 2025 in English, face to face or over Microsoft Teams. Analysis followed Braun and Clarke's six phases in a hybrid inductive–deductive design: preset code families covered opportunity, threat, orientation, contextual conditions and tool judgments, while open coding supplied data-near codes. Two team members coded independently, and the [[qualitative-research|qualitative]] report follows the SRQR standards.
+The study is framed as Scholarship of Teaching and Learning conducted by academics at the institution itself. Seven lecturers from Applied and Health Sciences, Engineering, and Management Sciences were purposively selected; all taught in 2025. Interviews ran between 1 February and 30 June 2025 in English, face to face or over Microsoft Teams. Analysis followed Braun and Clarke's six phases in a hybrid inductive–deductive design: preset code families covered opportunity, threat, orientation, contextual conditions and tool judgments, while open coding supplied data-near codes. Two team members coded independently, and the qualitative report follows the SRQR standards.
 
 South African conditions — historical inequality, uneven digital infrastructure, linguistic diversity — frame the study, with epistemological access, meaningful access to disciplinary knowledge, as the standard for judging GenAI use.
 

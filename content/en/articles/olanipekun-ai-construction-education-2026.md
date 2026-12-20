@@ -1,7 +1,7 @@
 ---
 title: "AI in Construction Education and Training: A Systematic Review of Trends, Applications, Use Cases, and Best Practices"
 created: "2026-12-19T09:49:48-05:00"
-updated: "2026-12-19T09:49:48-05:00"
+updated: "2026-12-20T12:25:00-05:00"
 type: article
 authors: ["Olanipekun, O.", "Abraham, Y."]
 published: "2026-12-18"
@@ -32,7 +32,7 @@ ai_assist:
     agent: hermes-agent
 ---
 
-> **Synthesis:** Olanipekun and Abraham (2026) systematically review 65 studies of AI in construction [[engineering-education|engineering education]] and workforce training through mid-2026. The field is young and growing quickly, most output appears in conference proceedings, and the co-authorship network is fragmented into disconnected clusters. Across the intervention studies, [[generative-ai|generative AI]] was the dominant technology, followed by computer vision and [[machine-learning|machine learning]], and AI usually entered as a short module inside an existing course rather than a standalone course. Applications concentrated on construction safety, estimating, scheduling, and structural behavior. The review finds widespread enthusiasm and perceived [[career-development-and-readiness|career relevance]], but effects on learning performance and [[critical-thinking|critical thinking]] were mostly self-reported rather than objectively measured, and [[feedback|feedback]] and grading tools were weaker on technical content than on writing form. To guide early integration, the authors propose a six-stage framework: Diagnose, Ground, Position, Motivate, Deliver, and Refine.
+> **Synthesis:** Olanipekun and Abraham (2026) [[meta-analysis-systematic-review|systematically review]] 65 studies of AI in construction [[engineering-education|engineering education]] and workforce training through mid-2026. The field is young and growing quickly, most output appears in conference proceedings, and the co-authorship network is fragmented into disconnected clusters. Across the intervention studies, [[generative-ai|generative AI]] was the dominant technology, followed by computer vision and [[machine-learning|machine learning]], and AI usually entered as a short module inside an existing course rather than a standalone course. Applications concentrated on construction safety, estimating, scheduling, and structural behavior. The review finds widespread enthusiasm and perceived [[career-development-and-readiness|career relevance]], but effects on learning performance and [[critical-thinking|critical thinking]] were mostly [[self-report-measures|self-reported]] rather than objectively measured, and [[feedback|feedback]] and grading tools were weaker on technical content than on [[writing-education|writing]] form. To guide early integration, the authors propose a six-stage framework: Diagnose, Ground, Position, Motivate, Deliver, and Refine.
 
 *This is a systematic literature review of 65 studies; it reports no new primary data, and its conclusions depend on the designs and self-reports of the included studies.*
 

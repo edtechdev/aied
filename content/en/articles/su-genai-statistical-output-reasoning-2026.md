@@ -1,7 +1,7 @@
 ---
 title: "Interpreting GenAI-Generated Statistical Output: University Students’ Statistical Reasoning Practices in Written Reflections"
 created: "2026-12-20T04:38:46-05:00"
-updated: "2026-12-20T04:38:46-05:00"
+updated: "2026-12-20T12:25:00-05:00"
 published: "2026-12-02"
 type: article
 authors: ["Su, P.", "Lin, Y.", "Lin, Q."]
@@ -25,11 +25,11 @@ ai_assist:
     role: drafting
     date: "2026-12-20"
     agent: hermes-agent
-connected_concepts: [critical-thinking, generative-ai, math-education, network-analysis, qualitative-research, reflection, statistics-and-data-science-education]
+connected_concepts: [critical-thinking, generative-ai, math-education, network-analysis, qualitative-research, reflection, statistics-and-data-science-education, undergraduate-education, writing-education]
 source_depth: full text
 verified: [citation, numbers]
 ---
-> **Synthesis:** Su et al. (2026) report a [[qualitative-research|qualitative case study]] of how mathematics education undergraduates in an elective [[statistics-and-data-science-education|statistics]] course reasoned about GenAI-generated statistical output. Across five individual writing assignments, the authors coded [[reflection|written reflections]] into meaning units and five practices: describing results, explaining variation, formal inference, methodological evaluation, and evidence-to-claim reasoning. Nearly all students described results, explained variation, and drew formal inferences; most evaluated methodological appropriateness, yet evaluation appeared in only about a third of reflections. [[network-analysis|Epistemic network analysis]] showed the largest local connections among description, explanation, and inference, with methodological evaluation more weakly connected. Presence of a reasoning practice did not guarantee claim accuracy, and evidence-to-claim reasoning was concentrated in one constrained assignment and showed weak coding reliability. With one intact class and no comparison condition, the study characterizes expressed reasoning rather than estimating an effect of [[generative-ai|GenAI]].
+> **Synthesis:** Su et al. (2026) report a [[qualitative-research|qualitative case study]] of how [[math-education|mathematics education]] [[undergraduate-education|undergraduates]] in an elective [[statistics-and-data-science-education|statistics]] course reasoned about GenAI-generated statistical output. Across five individual [[writing-education|writing]] assignments, the authors coded [[reflection|written reflections]] into meaning units and five practices: describing results, explaining variation, formal inference, methodological evaluation, and evidence-to-claim reasoning. Nearly all students described results, explained variation, and drew formal inferences; most evaluated methodological appropriateness, yet evaluation appeared in only about a third of reflections. [[network-analysis|Epistemic network analysis]] showed the largest local connections among description, explanation, and inference, with methodological evaluation more weakly connected. Presence of a reasoning practice did not guarantee claim accuracy, and evidence-to-claim reasoning was concentrated in one constrained assignment and showed weak coding reliability. With one intact class and no comparison condition, the study characterizes expressed reasoning rather than estimating an effect of [[generative-ai|GenAI]].
 
 ## Key Findings
 1. **All five reasoning practices appeared, but their reach differed from their frequency.** Descriptions of results and explanations of variation were expressed by every student; methodological evaluation was expressed by most, yet appeared in only 33.7% of reflections.
@@ -41,7 +41,7 @@ verified: [citation, numbers]
 
 ## Three measures of one corpus
 
-The study drew on 101 reflections produced by 21 students in a third-year [[math-education|mathematics education]] program across five assignments. Reflections were segmented into 494 meaning units; 223 (45.1%) contained none of the five reasoning codes and were retained. At the student level, description and explanation were each expressed by all 21 students, inference by 20, methodological evaluation by 18, and evidence-to-claim reasoning by 12. At the reflection level, methodological evaluation appeared in 34 of 101 reflections and evidence-to-claim reasoning in 12. At the meaning-unit level: description 162, explanation and inference 116 each, methodological evaluation 44, evidence-to-claim 19. The contrast is sharpest for methodological evaluation: 85.7% of students expressed it somewhere, but it appeared in 33.7% of reflections and 8.9% of meaning units. For [[statistics-and-data-science-education|statistics education]], prevalence says how widely a practice was represented, frequency says how often it was made explicit, and neither establishes ability.
+The study drew on 101 reflections produced by 21 students in a third-year mathematics education program across five assignments. Reflections were segmented into 494 meaning units; 223 (45.1%) contained none of the five reasoning codes and were retained. At the student level, description and explanation were each expressed by all 21 students, inference by 20, methodological evaluation by 18, and evidence-to-claim reasoning by 12. At the reflection level, methodological evaluation appeared in 34 of 101 reflections and evidence-to-claim reasoning in 12. At the meaning-unit level: description 162, explanation and inference 116 each, methodological evaluation 44, evidence-to-claim 19. The contrast is sharpest for methodological evaluation: 85.7% of students expressed it somewhere, but it appeared in 33.7% of reflections and 8.9% of meaning units. For [[statistics-and-data-science-education|statistics education]], prevalence says how widely a practice was represented, frequency says how often it was made explicit, and neither establishes ability.
 
 ## What the network connected
 

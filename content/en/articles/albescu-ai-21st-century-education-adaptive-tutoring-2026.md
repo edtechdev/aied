@@ -1,7 +1,7 @@
 ---
 title: "Artificial Intelligence in 21st-century education: adaptive learning, intelligent tutoring and human-Artificial Intelligence complementarity"
 created: "2026-12-20T10:03:00-05:00"
-updated: "2026-12-20T10:03:00-05:00"
+updated: "2026-12-20T12:25:00-05:00"
 published: "2026"
 type: article
 authors: ["Raluca Alexandra ALBESCU", "Carmen ROTUNĂ"]
@@ -27,11 +27,11 @@ ai_assist:
     role: drafting
     date: "2026-12-20"
     agent: hermes-agent
-connected_concepts: [adaptive-learning, ai-literacy, generative-ai, human-ai-collaboration, intelligent-tutoring, knowledge-tracing, personalized-learning]
+connected_concepts: [adaptive-learning, ai-education, ai-literacy, generative-ai, human-ai-collaboration, intelligent-tutoring, knowledge-tracing, llm, pedagogy, personalized-learning, teacher-role]
 source_depth: full text
 verified: [citation, numbers]
 ---
-> **Synthesis:** Albescu and Rotună (2026) present a critical narrative review of artificial intelligence in education, organized around [[personalized-learning|personalized learning]], [[adaptive-learning]], [[intelligent-tutoring|intelligent tutoring systems]] and [[human-ai-collaboration|human–AI complementarity]]. The authors searched Google Scholar and Scopus between June and October 2026, sorted the selected literature into four thematic dimensions, and compared conventional, AI-supported and human–AI collaborative models against six analytical dimensions. Their central claim is a distinction that everyday usage blurs: personalization is a pedagogical objective, while adaptation is only one mechanism for pursuing it, and the two tutor traditions — knowledge-tracing systems and large language model assistants — rest on different architectures, data requirements and limits. The review then offers that complementarity as a design principle, assigning computationally intensive work to machines and contextual judgment to teachers. The authors are explicit that this is a conceptual proposal drawn from the literature rather than an outcome the review measured, and that a narrative search without a predefined screening protocol cannot establish comparative effectiveness.
+> **Synthesis:** Albescu and Rotună (2026) present a critical narrative review of [[ai-education|artificial intelligence in education]], organized around [[personalized-learning|personalized learning]], [[adaptive-learning]], [[intelligent-tutoring|intelligent tutoring systems]] and [[human-ai-collaboration|human–AI complementarity]]. The authors searched Google Scholar and Scopus between June and October 2026, sorted the selected literature into four thematic dimensions, and compared conventional, AI-supported and human–AI collaborative models against six analytical dimensions. Their central claim is a distinction that everyday usage blurs: personalization is a [[pedagogy|pedagogical]] objective, while adaptation is only one mechanism for pursuing it, and the two tutor traditions — [[knowledge-tracing|knowledge-tracing]] systems and [[llm|large language model]] assistants — rest on different architectures, data requirements and limits. The review then offers that complementarity as a design principle, assigning computationally intensive work to machines and contextual judgment to [[teacher-role|teachers]]. The authors are explicit that this is a conceptual proposal drawn from the literature rather than an outcome the review measured, and that a narrative search without a predefined screening protocol cannot establish comparative effectiveness.
 
 *This page summarizes a review paper. It reports no new data: its method is a narrative literature search, there is no sample, instrument or result, and every empirical claim in it is cited from other work or asserted.*
 
@@ -52,7 +52,7 @@ Two constraints follow. Personalization driven by historical performance data ma
 
 ## Two tutor traditions, one feedback question
 
-Conventional intelligent tutoring systems, the review notes, have four components: a domain model, a student model, a tutoring model and an interface. Bayesian [[knowledge-tracing]], introduced in 1994, estimates mastery probabilistically from observed responses; deep knowledge tracing, from 2015, models sequences of interactions with recurrent networks. The two differ in assumptions, interpretability and data requirements, and [[generative-ai|generative AI]] assistants come from a different lineage that may carry no explicit knowledge-tracing model at all. Feedback is where the traditions are compared. The review treats timely, individualized feedback as the genuine strength of AI-supported systems where teachers face workload limits, then adds the counterweight: automated feedback that prioritizes answer correctness can overlook reasoning and the emotional and creative dimensions of learning. It also rejects the assumption that personalization automatically reduces teacher workload.
+Conventional intelligent tutoring systems, the review notes, have four components: a domain model, a student model, a tutoring model and an interface. Bayesian Knowledge Tracing, introduced in 1994, estimates mastery probabilistically from observed responses; deep knowledge tracing, from 2015, models sequences of interactions with recurrent networks. The two differ in assumptions, interpretability and data requirements, and [[generative-ai|generative AI]] assistants come from a different lineage that may carry no explicit knowledge-tracing model at all. Feedback is where the traditions are compared. The review treats timely, individualized feedback as the genuine strength of AI-supported systems where teachers face workload limits, then adds the counterweight: automated feedback that prioritizes answer correctness can overlook reasoning and the emotional and creative dimensions of learning. It also rejects the assumption that personalization automatically reduces teacher workload.
 
 ## Where the division of labor falls
 

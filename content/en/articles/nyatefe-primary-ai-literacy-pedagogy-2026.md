@@ -1,7 +1,7 @@
 ---
 title: "Primary AI Literacy Pedagogy before and after Generative AI: A Critical Review"
 created: "2026-12-20T10:03:00-05:00"
-updated: "2026-12-20T10:03:00-05:00"
+updated: "2026-12-20T12:25:00-05:00"
 published: "2026"
 type: article
 authors: ["Akorfa Aku Nyatefe", "Isaac Mawuena Agbogah", "Emmanuel Akwandoh", "Emmanuel Yeboah", "Enock Peprah", "Sitsofe Akosua Nyatefe", "Madeakpe Gertrude Nyatefe"]
@@ -27,11 +27,11 @@ ai_assist:
     role: drafting
     date: "2026-12-20"
     agent: hermes-agent
-connected_concepts: [ai-literacy, early-childhood-elementary-ai-education, generative-ai, misconceptions, primary-education, privacy, teacher-ai-competency]
+connected_concepts: [ai-literacy, conversational-ai, early-childhood-elementary-ai-education, generative-ai, misconceptions, primary-education, privacy, teacher-ai-competency, teacher-role]
 source_depth: full text
 verified: [citation, numbers]
 ---
-> **Synthesis:** Nyatefe and colleagues (2026) ask how teaching [[ai-literacy]] to primary-school children changed once [[generative-ai]] arrived in classrooms. Their critical review examines 20 empirical papers — eight from before 2023, two on children's conceptions of AI, and ten on generative AI from nine independent samples — screened by the author team without a second screener. The earlier studies mostly had children build, train or test a system, teaching them about AI; the newer studies mostly test learning with a chatbot in a school subject, so the bodies measure different things and cannot be read as a clean before-and-after. Controlled studies have appeared only recently, cluster in a few settings, and none reports a delayed follow-up. The authors' continuity-with-adaptation framework is offered as a hypothesis: hands-on, teacher-guided work is the common thread, and generative AI adds the need to judge fluent but unreliable output and to attend to privacy and age limits. Early childhood was underexplored.
+> **Synthesis:** Nyatefe and colleagues (2026) ask how teaching [[ai-literacy]] to primary-school children changed once [[generative-ai]] arrived in classrooms. Their critical review examines 20 empirical papers — eight from before 2023, two on children's conceptions of AI, and ten on generative AI from nine independent samples — screened by the author team without a second screener. The earlier studies mostly had children build, train or test a system, teaching them about AI; the newer studies mostly test learning with a [[conversational-ai|chatbot]] in a school subject, so the bodies measure different things and cannot be read as a clean before-and-after. Controlled studies have appeared only recently, cluster in a few settings, and none reports a delayed follow-up. The authors' continuity-with-adaptation framework is offered as a hypothesis: hands-on, [[teacher-role|teacher]]-guided work is the common thread, and generative AI adds the need to judge fluent but unreliable output and to attend to [[privacy|privacy]] and age limits. [[early-childhood-elementary-ai-education|Early childhood]] was underexplored.
 
 ## Key Findings
 1. **Twenty papers, two literatures that measure different things.** Pre-2023 studies had children build, train or test an AI system; newer studies test whether children do better in a subject with a chatbot.
@@ -55,7 +55,7 @@ Two controlled papers carry most of the evidence. Balantekin (2026) assigned fou
 
 [[teacher-ai-competency|Teacher preparation]] is the need most consistently reported: Alfarwan (2025), cited in the review, found about 90% of the generative-AI studies he analyzed emphasized professional development, and both full-text papers had an adult run it.
 
-Reliability of output is next: fluent text is sometimes wrong, and Balantekin's pilot had students test ChatGPT with questions whose answers they already knew before reading generated texts critically. That is an activity, not an outcome; no study tested whether judging output improved or lasted without support. [[privacy]] is the third challenge: OpenAI's terms effective 1 January 2026 set a minimum age of 13 or the national minimum, with parental permission under 18, and the two full-text studies relied on consent and supervision. [[early-childhood-elementary-ai-education|Early childhood]] was underexplored, and no study came from Africa, South Asia or Southeast Asia beyond Indonesia — a gap that may reflect databases, access and language.
+Reliability of output is next: fluent text is sometimes wrong, and Balantekin's pilot had students test ChatGPT with questions whose answers they already knew before reading generated texts critically. That is an activity, not an outcome; no study tested whether judging output improved or lasted without support. Privacy is the third challenge: OpenAI's terms effective 1 January 2026 set a minimum age of 13 or the national minimum, with parental permission under 18, and the two full-text studies relied on consent and supervision. Early childhood was underexplored, and no study came from Africa, South Asia or Southeast Asia beyond Indonesia — a gap that may reflect databases, access and language.
 
 Their reading is a proposal: hands-on, teacher-guided activity and positive affect form a shared core, while generative AI adds judging unreliable output, teacher mediation, privacy and age limits, and scaffolds for concrete reasoning. No newer study compares a hands-on approach with another, so continuity remains a hypothesis.
 

@@ -1,7 +1,7 @@
 ---
 title: "Self-reported artificial intelligence use, knowledge, and perceptions among undergraduate medical students at a Peruvian university"
 created: "2026-12-20T10:36:41-05:00"
-updated: "2026-12-20T10:36:41-05:00"
+updated: "2026-12-20T12:25:00-05:00"
 published: "2026"
 type: article
 authors: ["Karen Avilés-Antezana", "Alonso Soto", "Iván Hernández-Patiño", "José M. Vela-Ruiz", "Jaime Lama-Valdivia"]
@@ -24,11 +24,11 @@ ai_assist:
     role: drafting
     date: "2026-12-20"
     agent: hermes-agent
-connected_concepts: [ai-literacy, higher-ed, medical-education]
+connected_concepts: [ai-literacy, ai-technologies, curriculum-design, ethics, generative-ai, higher-ed, medical-education, self-report-measures, undergraduate-education]
 source_depth: full text
 verified: [citation, numbers]
 ---
-> **Synthesis:** Avilés-Antezana et al. (2026) examine self-reported artificial intelligence use, knowledge and perceptions among undergraduate medical students at a Peruvian university. The observational cross-sectional study collected online questionnaire responses in 2024; one respondent was excluded for not providing consent, leaving 278 participants. Most participants reported prior AI use for academic activities, most described basic knowledge of AI principles and awareness of AI in medicine, and ChatGPT and Canva were the most frequently reported tools. The authors describe the study as primarily descriptive, with exploratory analyses that should be interpreted cautiously because only a small number of students were non-users. They call for structured education in critical, ethical and [[ai-literacy|responsible AI use]] in undergraduate medical training; that is a curriculum priority, not an optional extra. The study also leaves open whether self-reported familiarity with AI translates into accurate verification or appropriate clinical use. Its main contribution is a descriptive baseline for curriculum planning, not a test of a training intervention.
+> **Synthesis:** Avilés-Antezana et al. (2026) examine [[self-report-measures|self-reported]] [[ai-technologies|artificial intelligence]] use, knowledge and perceptions among [[undergraduate-education|undergraduate]] medical students at a Peruvian [[higher-ed|university]]. The observational cross-sectional study collected online questionnaire responses in 2024; one respondent was excluded for not providing consent, leaving 278 participants. Most participants reported prior AI use for academic activities, most described basic knowledge of AI principles and awareness of AI in medicine, and [[generative-ai|ChatGPT]] and Canva were the most frequently reported tools. The authors describe the study as primarily descriptive, with exploratory analyses that should be interpreted cautiously because only a small number of students were non-users. They call for structured education in critical, [[ethics|ethical]] and [[ai-literacy|responsible AI use]] in undergraduate medical training; that is a [[curriculum-design|curriculum]] priority, not an optional extra. The study also leaves open whether self-reported familiarity with AI translates into accurate verification or appropriate clinical use. Its main contribution is a descriptive baseline for curriculum planning, not a test of a training intervention.
 
 ## Key Findings
 1. Most respondents reported prior use of AI tools for academic activities.
@@ -44,7 +44,7 @@ The paper is useful because it separates use, self-reported knowledge and percep
 The study also illustrates a measurement problem common to [[ai-literacy]] research. Self-reported knowledge is easy to collect but poorly aligned with performance. A yes/no question about previous AI use cannot distinguish a student who asked a model for a definition from one who used it to interpret a data set. The exploratory regressions are more cautiously framed than many studies of this kind: the authors acknowledge that only 21 participants were classified as non-users, which limits the power to detect associations and invites overinterpretation. For [[medical-education]], the result is a reminder that a curriculum should assess what students can do with AI under supervision, not only whether they have heard of it.
 
 ## What medical programs should do next
-For [[higher-ed]] programs, the practical response is a sequence rather than a single workshop. An introductory module can explain how language models generate text and why they hallucinate; a clinical module can ask students to compare an AI-generated differential with a supervisor's reasoning and identify missing evidence; an ethics module can examine consent, privacy and the risk of automation bias. That sequence would make the distinction between familiarity and competence visible in student work. It would also respond to the authors' call for critical, ethical and responsible use without treating AI as a separate subject detached from clinical reasoning.
+For Higher Education programs, the practical response is a sequence rather than a single workshop. An introductory module can explain how language models generate text and why they hallucinate; a clinical module can ask students to compare an AI-generated differential with a supervisor's reasoning and identify missing evidence; an ethics module can examine consent, privacy and the risk of automation bias. That sequence would make the distinction between familiarity and competence visible in student work. It would also respond to the authors' call for critical, ethical and responsible use without treating AI as a separate subject detached from clinical reasoning.
 
 The survey's strongest contribution may be its description of the gap between interest and structure. Students are using AI now, whether or not a program has approved it. A program that ignores that use leaves students to learn from peers and default product interfaces. A program that studies its own students, as this paper does, can design a more relevant curriculum and evaluate whether it changes practice. The next step is not another attitude survey; it is a study that measures what students do when asked to verify an AI answer in a clinical scenario.
 

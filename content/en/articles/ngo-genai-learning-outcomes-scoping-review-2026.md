@@ -1,7 +1,7 @@
 ---
 title: "Exploring the effects of generative AI (GenAI) on learning outcomes: A scoping review"
 created: "2026-12-20T04:38:46-05:00"
-updated: "2026-12-20T04:38:46-05:00"
+updated: "2026-12-20T12:25:00-05:00"
 published: "2026-06-26"
 type: article
 authors: ["Cong-Lem, N.", "Fan, H."]
@@ -26,11 +26,11 @@ ai_assist:
     role: drafting
     date: "2026-12-20"
     agent: hermes-agent
-connected_concepts: [ai-literacy, cognitive-offloading, critical-thinking, feedback, generative-ai, higher-ed, k-12, meta-analysis-systematic-review, process-oriented-assessment, scaffolding, self-efficacy, self-regulated-learning, student-ai-interaction]
+connected_concepts: [ai-literacy, cognitive-offloading, critical-thinking, feedback, generative-ai, higher-ed, k-12, learning-gains, meta-analysis-systematic-review, process-oriented-assessment, scaffolding, self-efficacy, self-regulated-learning, student-ai-interaction]
 source_depth: full text
 verified: [citation, numbers]
 ---
-> **Synthesis:** Cong-Lem and Fan (2026) ask what the empirical evidence shows about how [[generative-ai]] tools affect student learning. Their [[meta-analysis-systematic-review|scoping review]] screened empirical studies in Scopus and Web of Science published between 2022 and June 2024 and ended with 31 studies, most of them in [[higher-ed|higher education]]. The authors sort measured outcomes into four domains — achievement, dispositions, skills, and learning processes — and find that achievement is the most frequently measured and the most context-dependent, with reported effects ranging from significant gains to null results, while dispositional and skill outcomes are more consistently positive. Processes are the least measured, yet the review treats them as the best explanation for why outcomes vary. Its central proposal is a cognitive–affective–behavioral model with two pathways: a productive [[scaffolding]] cycle of explanation, [[feedback]] uptake, monitoring, and revision, and a risk cycle in which affective relief becomes [[cognitive-offloading]], over-reliance, and superficially improved work. Their main limit is most evidence is short-term and from higher education, so the review describes short-term potential, not durable impact.
+> **Synthesis:** Cong-Lem and Fan (2026) ask what the empirical evidence shows about how [[generative-ai]] tools affect student learning. Their [[meta-analysis-systematic-review|scoping review]] screened empirical studies in Scopus and Web of Science published between 2022 and June 2024 and ended with 31 studies, most of them in [[higher-ed|higher education]]. The authors sort measured outcomes into four domains — [[learning-gains|achievement]], dispositions, skills, and learning processes — and find that achievement is the most frequently measured and the most context-dependent, with reported effects ranging from significant gains to null results, while dispositional and skill outcomes are more consistently positive. Processes are the least measured, yet the review treats them as the best explanation for why outcomes vary. Its central proposal is a cognitive–affective–behavioral model with two pathways: a productive [[scaffolding]] cycle of explanation, [[feedback]] uptake, monitoring, and revision, and a risk cycle in which affective relief becomes [[cognitive-offloading]], over-reliance, and superficially improved work. Their main limit is most evidence is short-term and from higher education, so the review describes short-term potential, not durable impact.
 
 ## Key Findings
 

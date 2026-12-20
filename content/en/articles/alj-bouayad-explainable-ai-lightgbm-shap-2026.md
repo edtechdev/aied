@@ -1,7 +1,7 @@
 ---
 title: "Explainable AI in educational data mining: LightGBM and SHAP for enhancing learner performance prediction"
 created: "2026-12-20T11:22:00-05:00"
-updated: "2026-12-20T11:22:00-05:00"
+updated: "2026-12-20T12:25:00-05:00"
 published: "2026"
 type: article
 authors: ["Zakaria Alj", "Anas Bouayad"]
@@ -24,12 +24,12 @@ ai_assist:
     role: drafting
     date: "2026-12-20"
     agent: hermes-agent
-connected_concepts: [assessment, learning-analytics]
+connected_concepts: [assessment, item-response-theory, learning-analytics]
 source_depth: full text
 verified: [citation, numbers]
 technology: [learning-analytics]
 ---
-> **Synthesis:** Alj and Bouayad (2026) evaluate LightGBM for learner performance prediction within three established learner-modeling frameworks: Item Response Theory, Performance Factor Analysis and Dynamic Aspects of Student Skill with History. The study uses seven real-world educational datasets and compares LightGBM with traditional logistic regression using the area under the ROC curve and accuracy. It also applies SHapley Additive exPlanations (SHAP) to identify the contributions of user-, item- and skill-level features. The results show that LightGBM generally improves predictive performance compared with logistic regression, particularly in capturing nonlinear relationships, temporal patterns and skill-dependent learner behaviors. The SHAP analysis provides insight into the relative importance of different feature types. The authors also note that interpretability can help practitioners see which features drive a prediction, but a model's explanation is not a causal account of student learning. The study evaluates prediction and explanation, not instructional change. The study suggests that model design should serve the decisions it informs.
+> **Synthesis:** Alj and Bouayad (2026) evaluate LightGBM for learner performance prediction within three established learner-modeling frameworks: [[item-response-theory|Item Response Theory]], Performance Factor Analysis and Dynamic Aspects of Student Skill with History. The study uses seven real-world educational datasets and compares LightGBM with traditional logistic regression using the area under the ROC curve and accuracy. It also applies SHapley Additive exPlanations (SHAP) to identify the contributions of user-, item- and skill-level features. The results show that LightGBM generally improves predictive performance compared with logistic regression, particularly in capturing nonlinear relationships, temporal patterns and skill-dependent learner behaviors. The SHAP analysis provides insight into the relative importance of different feature types. The authors also note that interpretability can help practitioners see which features drive a prediction, but a model's explanation is not a causal account of student learning. The study evaluates prediction and explanation, not instructional change. The study suggests that model design should serve the decisions it informs.
 
 ## Key Findings
 1. LightGBM is evaluated within IRT, PFA and DAS3H learner-modeling frameworks.

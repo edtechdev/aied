@@ -1,7 +1,7 @@
 ---
 title: "The domestication of generative artificial intelligence in academic practice: a qualitative study of Chinese university students"
 created: "2026-12-20T05:34:00-05:00"
-updated: "2026-12-20T05:34:00-05:00"
+updated: "2026-12-20T12:25:00-05:00"
 published: "2026-12-17"
 type: article
 authors: ["Wang, X.", "Qian, Y.", "Yu, Q."]
@@ -26,11 +26,11 @@ ai_assist:
     role: drafting
     date: "2026-12-20"
     agent: hermes-agent
-connected_concepts: [academic-integrity, ai-detection, critical-ai-literacy, generative-ai, qualitative-research]
+connected_concepts: [academic-integrity, ai-detection, critical-ai-literacy, generative-ai, higher-ed, qualitative-research, teacher-role]
 source_depth: full text
 verified: [citation, numbers]
 ---
-> **Synthesis:** Wang et al. (2026) examine how Chinese university students take up and settle [[generative-ai]] into academic life, using domestication theory to organize a [[qualitative-research|qualitative interview study]] with 26 students at mainland institutions. Each was interviewed once, in Mandarin, about how they first encountered the tools, where they keep them, how they fold them into routines and how they account for use to teachers and peers. The four dimensions of domestication — appropriation, objectification, incorporation and conversion — serve as sensitizing concepts rather than a coding template, and the analysis is retrospective and abductive. Students mostly arrived at the tools through friends, classmates and platforms; cost and restricted access pushed them toward domestic services. They placed the tools inside private phone and laptop spaces and assigned them roles from research assistant to simulated peer, ran multi-platform repertoires rather than relying on one system, checked some outputs against sources, and kept the tool in a modest, selectively disclosed role. The authors argue that domesticating a continuously updated service differs from domesticating a device: conversion is never settled. The design is cross-sectional, with one interview per student.
+> **Synthesis:** Wang et al. (2026) examine how Chinese [[higher-ed|university]] students take up and settle [[generative-ai]] into academic life, using domestication theory to organize a [[qualitative-research|qualitative interview study]] with 26 students at mainland institutions. Each was interviewed once, in Mandarin, about how they first encountered the tools, where they keep them, how they fold them into routines and how they account for use to [[teacher-role|teachers]] and peers. The four dimensions of domestication — appropriation, objectification, incorporation and conversion — serve as sensitizing concepts rather than a coding template, and the analysis is retrospective and abductive. Students mostly arrived at the tools through friends, classmates and platforms; cost and restricted access pushed them toward domestic services. They placed the tools inside private phone and laptop spaces and assigned them roles from research assistant to simulated peer, ran multi-platform repertoires rather than relying on one system, checked some outputs against sources, and kept the tool in a modest, selectively disclosed role. The authors argue that domesticating a continuously updated service differs from domesticating a device: conversion is never settled. The design is cross-sectional, with one interview per student.
 
 ## Key Findings
 

@@ -1,7 +1,7 @@
 ---
 title: "MIRA-MINT: A German Benchmark for Generating and Checking STEM Teaching Material with Language Models"
 created: "2026-12-18T09:20:15-05:00"
-updated: "2026-12-18T09:51:30-05:00"
+updated: "2026-12-20T12:25:00-05:00"
 type: article
 authors: ["Pietrusky, S."]
 venue: "arXiv preprint (cs.CL)"
@@ -35,7 +35,7 @@ source_depth: full text
 verified: [citation, numbers]
 ---
 
-> **Synthesis:** Pietrusky (2026) built MIRA-MINT, an open German [[benchmark|benchmark]] of 280 reviewed items for secondary-school [[math-education|mathematics]], [[physics-education|physics]], [[chemistry-education|chemistry]], and [[biology-education|biology]], to measure how well [[llm|language models]] create and check teaching material. Models from a laptop-sized local system to commercial frontier systems answered without access to external sources, and a judge panel scored open-ended outputs, validated against human ratings and an error-injection test. Commercial models fully solved nearly all of the passages with false or outdated statements, local models 60 to 94%, and the best local model matched the leaders on misconception feedback. The validation work is as instructive as the ranking: rubric levels near the ceiling shifted by more than half a level for a single human rater within a few weeks, and a judge rubric that contradicted its own task silently distorted scores. The paper concludes that error rates belong to a concrete model and configuration, not to "AI" in general.
+> **Synthesis:** Pietrusky (2026) built MIRA-MINT, an open German [[benchmark|benchmark]] of 280 reviewed items for [[secondary-education|secondary]]-school [[math-education|mathematics]], [[physics-education|physics]], [[chemistry-education|chemistry]], and [[biology-education|biology]], to measure how well [[llm|language models]] create and check teaching material. Models from a laptop-sized local system to commercial frontier systems answered without access to external sources, and a judge panel scored open-ended outputs, validated against human ratings and an error-injection test. Commercial models fully solved nearly all of the passages with false or outdated statements, local models 60 to 94%, and the best local model matched the leaders on [[misconceptions|misconception]] [[feedback|feedback]]. The validation work is as instructive as the ranking: [[rubrics|rubric]] levels near the ceiling shifted by more than half a level for a single human rater within a few weeks, and a judge rubric that contradicted its own task silently distorted scores. The paper concludes that error rates belong to a concrete model and configuration, not to "AI" in general.
 
 ## Key Findings
 
@@ -49,7 +49,7 @@ verified: [citation, numbers]
 
 ## What the benchmark measures
 
-MIRA-MINT covers five task types across four subjects: creating a learning task at a given taxonomy level, explaining a concept, diagnosing a student [[misconceptions|misconception]] and giving feedback, flagging false or outdated statements in a textbook passage, and judging whether a task matches a learning objective. Items were drafted with a language model and then reviewed by a second model, with the author inspecting field-level change logs before marking each item reviewed; 40 items are held out and the remaining 240 are released. Student answers in the misconception items are synthetic, tied to documented reasoning patterns in the education literature. Authors designed the benchmark around the practical question a teacher faces: whether the material a specific model produces can be used as is, used after review, or should not be used.
+MIRA-MINT covers five task types across four subjects: creating a learning task at a given taxonomy level, explaining a concept, diagnosing a student misconception and giving feedback, flagging false or outdated statements in a textbook passage, and judging whether a task matches a learning objective. Items were drafted with a language model and then reviewed by a second model, with the author inspecting field-level change logs before marking each item reviewed; 40 items are held out and the remaining 240 are released. Student answers in the misconception items are synthetic, tied to documented reasoning patterns in the education literature. Authors designed the benchmark around the practical question a teacher faces: whether the material a specific model produces can be used as is, used after review, or should not be used.
 
 ## How the models performed
 

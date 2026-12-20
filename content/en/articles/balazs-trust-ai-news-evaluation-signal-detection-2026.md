@@ -1,7 +1,7 @@
 ---
 title: "Self-Reported Trust in AI Predicts the Response Criterion, Not Discriminative Sensitivity: A Signal Detection Analysis of Student News Evaluation"
 created: "2026-12-20T04:38:46-05:00"
-updated: "2026-12-20T04:38:46-05:00"
+updated: "2026-12-20T12:25:00-05:00"
 published: "2026-12-05"
 type: article
 authors: ["Balázs, L."]
@@ -26,11 +26,11 @@ ai_assist:
     role: drafting
     date: "2026-12-20"
     agent: hermes-agent
-connected_concepts: [ai-literacy, assessment-validity, critical-thinking, educational-measurement, information-and-media-literacy, self-report-measures, trust-calibration]
+connected_concepts: [ai-literacy, assessment-validity, critical-thinking, educational-measurement, higher-ed, information-and-media-literacy, reflection, secondary-education, self-report-measures, trust, trust-calibration]
 source_depth: full text
 verified: [citation, numbers]
 ---
-> **Synthesis:** Balázs (2026) reports an exploratory secondary analysis of survey data from 412 part-time and distance students at Hungarian higher education institutions, asking what [[self-report-measures|self-report measures]] of [[ai-literacy|AI literacy]] predict about how students judge doubtful claims. Participants rated ten news items, five verifiable and five fabricated, for credibility without using AI, and the ratings were decomposed with signal detection into discriminative sensitivity and a response criterion. Sensitivity was negligible, with a median of zero; the systematic variance lay in the criterion. In a [[trust-calibration|trust calibration]] frame, self-reported epistemic trust in AI predicted a more liberal acceptance threshold for all items and was unrelated to discrimination, an absence supported by an equivalence test and a Bayes factor. Measured cognitive reflection showed the reverse pattern, relating to discrimination rather than general credulity. About half of the trust–criterion association was attributable to acquiescent responding, though a keying-balanced score retained an independent effect. The task involved no AI, and the analysis was not preregistered.
+> **Synthesis:** Balázs (2026) reports an exploratory [[secondary-education|secondary]] analysis of survey data from 412 part-time and distance students at Hungarian [[higher-ed|higher education]] institutions, asking what [[self-report-measures|self-report measures]] of [[ai-literacy|AI literacy]] predict about how students judge doubtful claims. Participants rated ten news items, five verifiable and five fabricated, for credibility without using AI, and the ratings were decomposed with signal detection into discriminative sensitivity and a response criterion. Sensitivity was negligible, with a median of zero; the systematic variance lay in the criterion. In a [[trust-calibration|trust calibration]] frame, self-reported epistemic [[trust|trust in AI]] predicted a more liberal acceptance threshold for all items and was unrelated to discrimination, an absence supported by an equivalence test and a Bayes factor. Measured cognitive [[reflection|reflection]] showed the reverse pattern, relating to discrimination rather than general credulity. About half of the trust–criterion association was attributable to acquiescent responding, though a keying-balanced score retained an independent effect. The task involved no AI, and the analysis was not preregistered.
 
 ## Key Findings
 1. **Students barely discriminated true from fabricated news.** Sensitivity was negligible and its median was exactly zero.

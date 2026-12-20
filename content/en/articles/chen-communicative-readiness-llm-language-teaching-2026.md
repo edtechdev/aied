@@ -1,7 +1,7 @@
 ---
 title: "From AI interaction to human communication: a communicative readiness framework for LLM-mediated language teaching"
 created: "2026-12-20T05:57:00-05:00"
-updated: "2026-12-20T05:57:00-05:00"
+updated: "2026-12-20T12:25:00-05:00"
 published: "2026-12-03"
 type: article
 authors: ["Chen, Y.", "Faya-Ornia, M. G."]
@@ -24,11 +24,11 @@ ai_assist:
     role: drafting
     date: "2026-12-20"
     agent: hermes-agent
-connected_concepts: [collaborative-learning, language-learning, llm, reflection, scaffolding, self-efficacy, speaking-and-presentation, student-ai-interaction, transfer-of-learning]
+connected_concepts: [collaborative-learning, language-learning, learners, llm, pedagogy, reflection, scaffolding, self-efficacy, speaking-and-presentation, student-ai-interaction, transfer-of-learning]
 source_depth: full text
 verified: [citation, numbers]
 ---
-> **Synthesis:** Chen and Faya-Ornia (2026) ask a question that studies of AI speaking practice tend to leave open: when learners become more willing to talk with an [[llm|LLM]] partner in [[language-learning|language-learning]] practice, does that preparation carry over to talking with people? Their answer is a conceptual framework, not a test. It separates three elements usually conflated: willingness to communicate with AI as interlocutor, a provisional rehearsal orientation aimed at an identifiable human task, and situational willingness toward people measured after practice. The premise is partial decoupling: an LLM supplies contingent responses while altering accountability, reciprocity and relational consequence. Through a purposive synthesis of situated willingness research, [[transfer-of-learning|transfer theory]], capability judgments and [[speaking-and-presentation|L2 speaking]] pedagogy, the authors set out seven testable propositions and a classroom sequence that links AI rehearsal, peer interaction and separate evaluation of willingness, participation and task accomplishment. They are explicit that no learner data or validated scale are reported, so the framework remains a proposal awaiting test.
+> **Synthesis:** Chen and Faya-Ornia (2026) ask a question that studies of AI speaking practice tend to leave open: when [[learners|learners]] become more willing to talk with an [[llm|LLM]] partner in [[language-learning|language-learning]] practice, does that preparation carry over to talking with people? Their answer is a conceptual framework, not a test. It separates three elements usually conflated: willingness to communicate with AI as interlocutor, a provisional rehearsal orientation aimed at an identifiable human task, and situational willingness toward people measured after practice. The premise is partial decoupling: an LLM supplies contingent responses while altering accountability, reciprocity and relational consequence. Through a purposive synthesis of situated willingness research, [[transfer-of-learning|transfer theory]], capability judgments and [[speaking-and-presentation|L2 speaking]] [[pedagogy|pedagogy]], the authors set out seven testable propositions and a classroom sequence that links AI rehearsal, peer interaction and separate evaluation of willingness, participation and task accomplishment. They are explicit that no learner data or validated scale are reported, so the framework remains a proposal awaiting test.
 
 *This page summarizes a conceptual paper. It reports no new data: there is no methods section, sample, instrument or result, and every empirical claim in it is cited from other work or asserted.*
 

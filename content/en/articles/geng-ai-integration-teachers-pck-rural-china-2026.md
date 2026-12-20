@@ -1,7 +1,7 @@
 ---
 title: "An empirical longitudinal study of AI integration in transforming teachers’ pedagogical content knowledge: insights from language educators in rural China"
 created: "2026-12-20T05:03:18-05:00"
-updated: "2026-12-20T05:03:18-05:00"
+updated: "2026-12-20T12:25:00-05:00"
 published: "2026-02-25"
 type: article
 authors: ["Geng, G.", "Chen, J."]
@@ -26,11 +26,11 @@ ai_assist:
     role: drafting
     date: "2026-12-20"
     agent: hermes-agent
-connected_concepts: [generative-ai, personalized-learning, reflection, rural-education, scaffolding, teacher-ai-competency]
+connected_concepts: [assessment, generative-ai, learning-environments-as-systems, learning-gains, pedagogy, personalized-learning, reflection, rural-education, scaffolding, teacher-ai-competency, teacher-role, technology-acceptance-model]
 source_depth: full text
 verified: [citation, numbers]
 ---
-> **Synthesis:** Geng and Chen (2026) followed a cohort of English language teachers at one [[rural-education|rural]] school in Anhui Province, China, across 18 weeks to ask how sustained use of [[generative-ai]] tools changes their pedagogical content knowledge and their teaching. The study combines weekly recorded [[reflection|reflection]] meetings, classroom videos, interviews, student work and planning documents, read through Dynamic Systems Theory and the Concerns-Based Adoption Model. Teachers started with free tools for lesson planning, assessment and materials, and the analysis traces a movement from self-focused concerns about operating the tools, to task concerns about time and classroom management, to impact concerns about differentiation, peer collaboration and student response. The authors argue that change was non-linear and spread across five interacting knowledge domains, and they propose a DST-informed PCK model and a seven-stage AI-in-PCK framework. The evidence comes from a single school and a small volunteer cohort with no independent measure of student achievement, and the paper reports eight teachers in its abstract but nine in its methods section.
+> **Synthesis:** Geng and Chen (2026) followed a cohort of English language [[teacher-role|teachers]] at one [[rural-education|rural]] school in Anhui Province, China, across 18 weeks to ask how sustained use of [[generative-ai]] tools changes their [[pedagogy|pedagogical]] content knowledge and their teaching. The study combines weekly recorded [[reflection|reflection]] meetings, classroom videos, interviews, student work and planning documents, read through Dynamic [[learning-environments-as-systems|Systems Theory]] and the Concerns-Based [[technology-acceptance-model|Adoption Model]]. Teachers started with free tools for lesson planning, [[assessment|assessment]] and materials, and the analysis traces a movement from self-focused concerns about operating the tools, to task concerns about time and classroom management, to impact concerns about differentiation, peer collaboration and student response. The authors argue that change was non-linear and spread across five interacting knowledge domains, and they propose a DST-informed PCK model and a seven-stage AI-in-PCK framework. The evidence comes from a single school and a small volunteer cohort with no independent measure of [[learning-gains|student achievement]], and the paper reports eight teachers in its abstract but nine in its methods section.
 
 ## Key Findings
 

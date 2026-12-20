@@ -1,7 +1,7 @@
 ---
 title: "Attitudinal and Behavioral Correlates of Verbatim AI-Output Submission: A Survey of 535 Japanese University Students"
 created: "2026-12-18T09:07:00-05:00"
-updated: "2026-12-18T09:07:00-05:00"
+updated: "2026-12-20T12:25:00-05:00"
 type: article
 authors: ["Kimura, S.", "Ishikawa, S."]
 venue: "arXiv preprint (cs.CY)"
@@ -31,7 +31,7 @@ source_depth: full text
 verified: [citation, numbers]
 ---
 
-> **Synthesis:** Kimura and Ishikawa (2026) surveyed 535 Japanese university students who had used [[generative-ai|generative AI]] for [[language-learning|foreign language learning]] and found that 36.3% had submitted unedited AI output as an assignment answer at least once. In a logistic regression of complete cases, greater trust in AI output, more frequent comparison of outputs across tools, and anxiety when AI was unavailable were each independently associated with higher odds of verbatim submission, while usage volume was not. The comparison finding is the counterintuitive one: students who shopped across tools were more likely to trust AI and more likely to submit its output untouched, suggesting comparison can serve as output selection rather than [[critical-thinking|critical evaluation]]. Students explained the behavior by time pressure, the absence of an explicit prohibition, and difficulty doing the work independently, which points to assignment design, clear [[academic-integrity|AI-use rules]], and [[process-oriented-assessment|process-based assessment]] as levers against [[cognitive-offloading|offloading]] the assignment itself.
+> **Synthesis:** Kimura and Ishikawa (2026) surveyed 535 Japanese [[higher-ed|university]] students who had used [[generative-ai|generative AI]] for [[language-learning|foreign language learning]] and found that 36.3% had submitted unedited AI output as an assignment answer at least once. In a logistic regression of complete cases, greater [[trust|trust in AI]] output, more frequent comparison of outputs across tools, and [[anxiety-and-stress|anxiety]] when AI was unavailable were each independently associated with higher odds of verbatim submission, while usage volume was not. The comparison finding is the counterintuitive one: students who shopped across tools were more likely to trust AI and more likely to submit its output untouched, suggesting comparison can serve as output selection rather than [[critical-thinking|critical evaluation]]. Students explained the behavior by time pressure, the absence of an explicit prohibition, and difficulty doing the work independently, which points to assignment design, clear [[academic-integrity|AI-use rules]], and [[process-oriented-assessment|process-based assessment]] as levers against [[cognitive-offloading|offloading]] the assignment itself.
 
 ## Key Findings
 
@@ -45,7 +45,7 @@ verified: [citation, numbers]
 
 ## What the survey measured
 
-An anonymous online panel survey ran from August 1 to 5, 2025, through a Japanese research company, with 34 items covering AI use, acceptance, dependence, and study habits. Respondents were 535 Japanese [[higher-ed|university]] students who had used generative AI for language learning and were studying English plus at least one other foreign language; most were female (64.9%) and drawn from social sciences and humanities. The focal outcome was a single question: whether the respondent had ever submitted AI-generated output without modification as a foreign language assignment answer. The analysis paired exploratory cross-tabulations with a binary logistic regression on ten explanatory variables, which retained 296 complete cases. Because the instrument relied entirely on [[self-report-measures|self-report]], the authors note that a voluntary anonymous survey was the only feasible way to ask about conduct that may count as misconduct.
+An anonymous online panel survey ran from August 1 to 5, 2025, through a Japanese research company, with 34 items covering AI use, acceptance, dependence, and study habits. Respondents were 535 Japanese university students who had used generative AI for language learning and were studying English plus at least one other foreign language; most were female (64.9%) and drawn from social sciences and humanities. The focal outcome was a single question: whether the respondent had ever submitted AI-generated output without modification as a foreign language assignment answer. The analysis paired exploratory cross-tabulations with a binary logistic regression on ten explanatory variables, which retained 296 complete cases. Because the instrument relied entirely on [[self-report-measures|self-report]], the authors note that a voluntary anonymous survey was the only feasible way to ask about conduct that may count as misconduct.
 
 ## Trust, comparison, and anxiety
 

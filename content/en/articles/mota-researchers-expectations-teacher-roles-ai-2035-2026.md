@@ -1,7 +1,7 @@
 ---
 title: "Researchers’ expectations of higher education teachers’ roles in AI-enhanced education by 2035"
 created: "2026-12-20T06:44:00-05:00"
-updated: "2026-12-20T06:44:00-05:00"
+updated: "2026-12-20T12:25:00-05:00"
 published: "2026-11-28"
 type: article
 authors: ["Mota, F. B.", "Braga, L. A. M.", "Cabral, B. P.", "Pinto, C. D.", "Comarú, M. W.", "Lopes, R. M."]
@@ -27,11 +27,11 @@ ai_assist:
     role: drafting
     date: "2026-12-20"
     agent: hermes-agent
-connected_concepts: [ai-technologies, career-development-and-readiness, higher-ed, meta-analysis-systematic-review, quantitative-research, self-report-measures, social-emotional-learning, teacher-role]
+connected_concepts: [ai-technologies, career-development-and-readiness, feedback, higher-ed, meta-analysis-systematic-review, quantitative-research, self-report-measures, social-emotional-learning, teacher-role]
 source_depth: full text
 verified: [citation, numbers]
 ---
-> **Synthesis:** Mota et al. (2026) report a cross-sectional [[quantitative-research|survey]] of researchers who publish on AI and education, asking what roles they expect [[higher-ed|higher education]] teachers to play by 2035 as [[ai-technologies|AI]] becomes embedded in teaching. The respondents were 538 authors of peer-reviewed articles on AI and education, mostly professors or researchers with doctorates, who rated 15 statements on a five-point agreement scale. Invitations went by email and the response rate was 4.86%, so the authors present them as expectations of these respondents, not population estimates. The pattern is reconfiguration rather than replacement: respondents expected routine tasks such as grading, lecture delivery and feedback to be automated, doubted that AI would emulate core human teaching capacities, and anticipated a [[teacher-role|teaching role]] centered on facilitation and [[career-development-and-readiness|preparing students for AI-rich workplaces]]. They did not expect students or institutions to embrace fully AI-delivered instruction, and rejected the claim that only renowned teachers would be retained. Agreement was strongest on role change and weakest on replacement, where opinion split almost evenly.
+> **Synthesis:** Mota et al. (2026) report a cross-sectional [[quantitative-research|survey]] of researchers who publish on AI and education, asking what roles they expect [[higher-ed|higher education]] teachers to play by 2035 as [[ai-technologies|AI]] becomes embedded in teaching. The respondents were 538 authors of peer-reviewed articles on AI and education, mostly professors or researchers with doctorates, who rated 15 statements on a five-point agreement scale. Invitations went by email and the response rate was 4.86%, so the authors present them as expectations of these respondents, not population estimates. The pattern is reconfiguration rather than replacement: respondents expected routine tasks such as grading, lecture delivery and [[feedback|feedback]] to be automated, doubted that AI would emulate core human teaching capacities, and anticipated a [[teacher-role|teaching role]] centered on facilitation and [[career-development-and-readiness|preparing students for AI-rich workplaces]]. They did not expect students or institutions to embrace fully AI-delivered instruction, and rejected the claim that only renowned teachers would be retained. Agreement was strongest on role change and weakest on replacement, where opinion split almost evenly.
 
 ## Key Findings
 

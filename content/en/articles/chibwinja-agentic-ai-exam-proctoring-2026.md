@@ -1,7 +1,7 @@
 ---
 title: "Agentic Artificial Intelligence in Online Examination Proctoring: A Critical Review of Academic Integrity, Algorithmic Fairness and Human Oversight in Higher Education"
 created: "2026-12-19T10:21:21-05:00"
-updated: "2026-12-19T10:21:21-05:00"
+updated: "2026-12-20T12:25:00-05:00"
 type: article
 authors: ["Chibwinja, A.", "Mtonga, P."]
 published: "2026-12"
@@ -33,7 +33,7 @@ ai_assist:
     agent: hermes-agent
 ---
 
-> **Synthesis:** Chibwinja and Mtonga (2026) critically review research, technical evaluations, ethical analyses, and regulatory developments on AI-based online examination proctoring, with particular attention to resource-constrained higher education in Zambia. The review finds that proctoring can strengthen examination integrity but that automated alerts are unreliable, can misread disability accommodations or connection failures as misconduct, and raise [[privacy]], cybersecurity, and data-protection concerns. It then explores whether [[agentic-ai|agentic AI]] could coordinate specialized monitoring agents, interpret events over time, and organize evidence for human review. The authors propose the Responsible Agentic Examination Invigilation Framework, a four-layer model combining specialized monitoring agents, an accessibility and fairness agent, an orchestrating reasoning agent, and human oversight with institutional [[governance]]. The framework is conceptual and has not been implemented or empirically validated.
+> **Synthesis:** Chibwinja and Mtonga (2026) critically review research, technical evaluations, [[ethics|ethical]] analyses, and [[regulation|regulatory]] developments on AI-based online [[summative-assessment|examination]] proctoring, with particular attention to resource-constrained [[higher-ed|higher education]] in Zambia. The review finds that proctoring can strengthen examination integrity but that automated alerts are unreliable, can misread disability accommodations or connection failures as misconduct, and raise [[privacy]], cybersecurity, and data-protection concerns. It then explores whether [[agentic-ai|agentic AI]] could coordinate specialized monitoring agents, interpret events over time, and organize evidence for human review. The authors propose the Responsible Agentic Examination Invigilation Framework, a four-layer model combining specialized monitoring agents, an [[accessibility|accessibility]] and fairness agent, an orchestrating reasoning agent, and [[human-in-the-loop-ai|human oversight]] with institutional [[governance]]. The framework is conceptual and has not been implemented or empirically validated.
 
 *This is a structured narrative review and conceptual framework with no new data; the proposed framework has not been implemented or validated.*
 

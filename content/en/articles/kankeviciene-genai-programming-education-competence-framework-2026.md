@@ -1,7 +1,7 @@
 ---
 title: "How generative AI changes programming education: towards an AI-enabled programming competence framework"
 created: "2026-12-20T10:03:00-05:00"
-updated: "2026-12-20T10:03:00-05:00"
+updated: "2026-12-20T12:25:00-05:00"
 published: "2026"
 type: article
 authors: ["Lina Kankevičienė"]
@@ -26,11 +26,11 @@ ai_assist:
     role: drafting
     date: "2026-12-20"
     agent: hermes-agent
-connected_concepts: [academic-integrity, cognitive-offloading, computational-thinking, critical-thinking, cs-education, generative-ai, human-ai-collaboration, metacognition, problem-based-learning, prompt-engineering]
+connected_concepts: [academic-integrity, assessment, cognitive-offloading, computational-thinking, critical-thinking, cs-education, curriculum-design, ethics, generative-ai, human-ai-collaboration, metacognition, problem-based-learning, prompt-engineering, reflection, writing-education]
 source_depth: full text
 verified: [citation, numbers]
 ---
-> **Synthesis:** Kankevičienė (2026) asks how [[generative-ai]] has changed the teaching of programming and what competencies an AI-enabled curriculum should now build. The article is a conceptual framework paper: a thematic synthesis of 28 studies published between 2023 and 2026, selected from about 100 ScienceDirect records and supplemented from Google Scholar and reference lists. From that literature the author argues that [[cs-education|programming education]] is moving from writing code toward [[human-ai-collaboration|human–AI collaboration]] in which the learner acts as a high-level architect and quality evaluator, and proposes a framework of six complementary domains: programming knowledge, [[prompt-engineering|prompt engineering]], critical evaluation, debugging and testing, security and ethics, and reflection with [[metacognition|metacognitive regulation]]. The framework is offered as a basis for redesigning curricula and assessment. It is not validated: no sample, instrument or outcome data are reported, the domains are derived from a compact recent literature, and the benefits and risks it cites are attributed to other studies rather than tested here.
+> **Synthesis:** Kankevičienė (2026) asks how [[generative-ai]] has changed the teaching of programming and what competencies an AI-enabled [[curriculum-design|curriculum]] should now build. The article is a conceptual framework paper: a thematic synthesis of 28 studies published between 2023 and 2026, selected from about 100 ScienceDirect records and supplemented from Google Scholar and reference lists. From that literature the author argues that [[cs-education|programming education]] is moving from [[writing-education|writing]] code toward [[human-ai-collaboration|human–AI collaboration]] in which the learner acts as a high-level architect and quality evaluator, and proposes a framework of six complementary domains: programming knowledge, [[prompt-engineering|prompt engineering]], [[critical-thinking|critical evaluation]], debugging and testing, security and [[ethics|ethics]], and [[reflection|reflection]] with [[metacognition|metacognitive regulation]]. The framework is offered as a basis for redesigning curricula and [[assessment|assessment]]. It is not validated: no sample, instrument or outcome data are reported, the domains are derived from a compact recent literature, and the benefits and risks it cites are attributed to other studies rather than tested here.
 
 *This page summarizes a conceptual framework paper. It reports no new data: there is no sample, instrument or experiment, and its empirical claims are cited from other work or asserted. The framework was developed from a thematic synthesis of 28 published studies.*
 
@@ -57,7 +57,7 @@ Benefits are illustrated with numbers from other studies. AI is credited with ro
 
 ## What holds the framework together
 
-The integrating claim is that the six domains form one loop: the learner states a goal and constraints, checks what comes back against programming knowledge, tests it, and reflects on which contribution was theirs. Debugging shifts from fixing one's own errors to validating generated code under varied conditions, and the security and ethics domain assigns final liability to the programmer even when the code was generated. The paper is candid that the domains "should not be interpreted as isolated skills," and it places [[critical-thinking|critical thinking]] and responsible AI use with the lecturer, who becomes a mentor rather than a transmitter.
+The integrating claim is that the six domains form one loop: the learner states a goal and constraints, checks what comes back against programming knowledge, tests it, and reflects on which contribution was theirs. Debugging shifts from fixing one's own errors to validating generated code under varied conditions, and the security and ethics domain assigns final liability to the programmer even when the code was generated. The paper is candid that the domains "should not be interpreted as isolated skills," and it places critical thinking and responsible AI use with the lecturer, who becomes a mentor rather than a transmitter.
 
 ## What this means for practice
 

@@ -1,7 +1,7 @@
 ---
 title: "AI-affordance alignment drives authentic learning gains without foundational erosion: a quasi-experimental pilot study from an environmental data science course"
 created: "2026-12-20T04:38:46-05:00"
-updated: "2026-12-20T04:38:46-05:00"
+updated: "2026-12-20T12:25:00-05:00"
 published: "2026-05-29"
 type: article
 authors: ["Elshall, A. S.", "Badir, A.", "Gebremedhin, M. A."]
@@ -27,11 +27,11 @@ ai_assist:
     role: drafting
     date: "2026-12-20"
     agent: hermes-agent
-connected_concepts: [authentic-assessment, cognitive-offloading, critical-thinking, generative-ai, help-seeking, higher-ed, learning-gains, scaffolding, self-efficacy, self-regulated-learning, statistics-and-data-science-education, transfer-of-learning]
+connected_concepts: [assessment, authentic-assessment, cognitive-offloading, critical-thinking, generative-ai, help-seeking, higher-ed, learning-gains, pedagogy, scaffolding, self-efficacy, self-regulated-learning, self-report-measures, statistics-and-data-science-education, summative-assessment, teacher-role, transfer-of-learning, undergraduate-education]
 source_depth: full text
 verified: [citation, numbers]
 ---
-> **Synthesis:** Elshall et al. (2026) test whether upgrading a [[generative-ai]] toolset in an upper-level undergraduate and graduate environmental data science course improves [[learning-gains|learning gains]] without eroding foundational knowledge. The study is a quasi-experimental pilot comparing two consecutive cohorts — one using a GPT-3.5-era toolset, the next GPT-4o-era tools — with the same instructor, syllabus, and assessments; students were not randomly assigned. The authors report a significant gain on the [[authentic-assessment|authentic]], ill-structured semester project alongside unchanged scores on an AI-free final exam, plus a shift in self-reported [[help-seeking]] from classmates toward independent experimentation and more positive sentiment toward AI. They propose AI-affordance alignment: learning gains occur when AI capabilities match task authenticity, the [[self-regulated-learning]] phase, and pedagogical goals, with [[cognitive-offloading]] focused on procedural work. The authors are explicit that the single-site, short-term design with 25 students cannot establish causation or rule out erosion of [[critical-thinking|critical thinking]], which it did not directly measure.
+> **Synthesis:** Elshall et al. (2026) test whether upgrading a [[generative-ai]] toolset in an upper-level [[undergraduate-education|undergraduate]] and graduate environmental data science course improves [[learning-gains|learning gains]] without eroding foundational knowledge. The study is a quasi-experimental pilot comparing two consecutive cohorts — one using a GPT-3.5-era toolset, the next GPT-4o-era tools — with the same [[teacher-role|instructor]], syllabus, and [[assessment|assessments]]; students were not randomly assigned. The authors report a significant gain on the [[authentic-assessment|authentic]], ill-structured semester project alongside unchanged scores on an AI-free [[summative-assessment|final exam]], plus a shift in [[self-report-measures|self-reported]] [[help-seeking]] from classmates toward independent experimentation and more positive sentiment toward AI. They propose AI-affordance alignment: learning gains occur when AI capabilities match task authenticity, the [[self-regulated-learning]] phase, and [[pedagogy|pedagogical]] goals, with [[cognitive-offloading]] focused on procedural work. The authors are explicit that the single-site, short-term design with 25 students cannot establish causation or rule out erosion of [[critical-thinking|critical thinking]], which it did not directly measure.
 
 ## Key Findings
 

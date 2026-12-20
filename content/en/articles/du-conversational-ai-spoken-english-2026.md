@@ -1,7 +1,7 @@
 ---
 title: "Beyond oral expression: how digital gamification, conversational AI, virtual reality, and speech recognition may influence the cognitive and emotional processes of spoken English development"
 created: "2026-12-20T08:13:48-05:00"
-updated: "2026-12-20T08:13:48-05:00"
+updated: "2026-12-20T12:25:00-05:00"
 type: article
 published: "2026-12-18"
 authors: ["Du, J.", "Chen, S.", "Changyuan, L.", "Muthusamy, P.", "Mu, Q."]
@@ -27,7 +27,7 @@ ai_assist:
     agent: hermes-agent
 ---
 
-> **Synthesis:** Du and colleagues (2026) review whether gamified and technology-mediated speaking practice changes the cognitive and emotional processes behind spoken English development. Their structured narrative review screened 199 sources and retained 42 primary studies with a direct oral or oral-communicative outcome, classified by whether game elements were present and appraised for quality. The most consistent finding is affective: practice with [[conversational-ai|conversational AI]], [[virtual-and-augmented-reality|virtual reality]], or [[speech-and-voice-technologies|speech recognition]] lowers short-term speaking [[anxiety-and-stress|anxiety]] and raises self-reported willingness to communicate, though most evidence comes from small, short studies of [[higher-ed|university]] learners. Performance evidence is mixed, with most comparisons reporting gains and two finding affective benefits without a performance difference. Only seven of the 42 studies used explicit game elements or complete games, so the benefits are better attributed to the technologies accompanying the game than to points or leaderboards. No study observed whether confidence built with machines transfers to speaking with unfamiliar people. The authors propose the Affective-Cognitive Gamified Speaking framework, stated as nine testable propositions for how emotion regulates attention and how confidence must be deliberately transferred.
+> **Synthesis:** Du and colleagues (2026) review whether gamified and technology-mediated speaking practice changes the cognitive and emotional processes behind spoken English development. Their structured narrative review screened 199 sources and retained 42 primary studies with a direct oral or oral-communicative outcome, classified by whether game elements were present and appraised for quality. The most consistent finding is affective: practice with [[conversational-ai|conversational AI]], [[virtual-and-augmented-reality|virtual reality]], or [[speech-and-voice-technologies|speech recognition]] lowers short-term speaking [[anxiety-and-stress|anxiety]] and raises [[self-report-measures|self-reported]] willingness to communicate, though most evidence comes from small, short studies of [[higher-ed|university]] [[learners|learners]]. Performance evidence is mixed, with most comparisons reporting gains and two finding affective benefits without a performance difference. Only seven of the 42 studies used explicit game elements or complete games, so the benefits are better attributed to the technologies accompanying the game than to points or leaderboards. No study observed whether confidence built with machines transfers to speaking with unfamiliar people. The authors propose the Affective-Cognitive Gamified Speaking framework, stated as nine testable propositions for how emotion regulates attention and how confidence must be deliberately transferred.
 
 ## Key Findings
 
@@ -67,7 +67,7 @@ The authors propose the Affective-Cognitive Gamified Speaking (ACGS) framework, 
 - The review is a structured narrative synthesis with single-reviewer screening, extraction, coding and appraisal; record-level screening counts were not logged, so selection error cannot be assessed.
 - The 42 direct studies are mostly small, short and quasi-experimental, concentrated among intermediate university learners; individual differences such as [[self-efficacy|self-efficacy]] or gender appear in single studies only.
 - Most direct evidence concerns AI, virtual reality and speech recognition rather than game elements, and several propositions rest on one or two studies.
-- Findings about earlier chatbots may not generalize to contemporary [[llm|large language model]] agents, and speaking is often [[self-report-measures|self-reported]] or holistically rated rather than performance-tested.
+- Findings about earlier chatbots may not generalize to contemporary [[llm|large language model]] agents, and speaking is often self-reported or holistically rated rather than performance-tested.
 - No study was excluded on quality grounds, so the confidence ratings are reviewers' judgments applied to weight claims rather than a filter on evidence.
 
 ## Citation

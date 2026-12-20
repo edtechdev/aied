@@ -1,7 +1,7 @@
 ---
 title: "Structural model of artificial intelligence, organizational management, and institutional innovation in universities"
 created: "2026-12-20T06:44:00-05:00"
-updated: "2026-12-20T06:44:00-05:00"
+updated: "2026-12-20T12:25:00-05:00"
 published: "2026-11-30"
 type: article
 authors: ["Ultreras-Rodríguez, A.", "Hernández-Ramírez, J.", "De-La-Paz-Rosales, M. T. D. J.", "Beltrán-Zazueta, O. A.", "Llacsaguache-Calle, D. M. P.", "Garzón-González, R. E.", "Miranda-López, I.", "Arteaga-Pita, I. G.", "Moreira-Choez, J. S."]
@@ -26,11 +26,11 @@ ai_assist:
     role: drafting
     date: "2026-12-20"
     agent: hermes-agent
-connected_concepts: [ai-literacy, ai-literacy-development, change-management, generative-ai, governance, higher-ed, institutional-ai-infrastructure]
+connected_concepts: [ai-literacy, ai-literacy-development, change-management, ethics, generative-ai, governance, higher-ed, institutional-ai-infrastructure]
 source_depth: full text
 verified: [citation, numbers]
 ---
-> **Synthesis:** Ultreras-Rodríguez et al. (2026) test a structural model linking three AI-related capabilities — adoption and use, digital competencies, and [[governance|ethical governance]] — to perceived organizational management and perceived institutional innovation in two Latin American public universities. The cross-sectional survey analyzed 999 voluntary responses, 500 from the State University of Milagro in Ecuador and 499 from the Autonomous University of Sinaloa in Mexico, using a 45-item questionnaire and structural equation modeling. Six of the seven direct paths were significant. Organizational management had the largest reported coefficient for innovation (0.433), followed by ethical governance and AI adoption; digital competencies were associated with management but not directly with innovation. The authors read this as evidence that [[institutional-ai-infrastructure|organizational conditions]] matter beyond technical proficiency, and as a caution against treating [[generative-ai]] adoption, [[ai-literacy-development|digital skill]] and perceived innovation as the same thing. Two limits bound the claim: the design is cross-sectional and voluntary, and the paper itself reports that the correspondence of its fit statistics to the structural specification, and the scaling of its path coefficients, could not be verified from the available AMOS output.
+> **Synthesis:** Ultreras-Rodríguez et al. (2026) test a structural model linking three AI-related capabilities — adoption and use, digital competencies, and [[governance|ethical governance]] — to perceived organizational management and perceived institutional innovation in two Latin American public [[higher-ed|universities]]. The cross-sectional survey analyzed 999 voluntary responses, 500 from the State University of Milagro in Ecuador and 499 from the Autonomous University of Sinaloa in Mexico, using a 45-item questionnaire and structural equation modeling. Six of the seven direct paths were significant. Organizational management had the largest reported coefficient for innovation (0.433), followed by [[ethics|ethical]] governance and AI adoption; digital competencies were associated with management but not directly with innovation. The authors read this as evidence that [[institutional-ai-infrastructure|organizational conditions]] matter beyond technical proficiency, and as a caution against treating [[generative-ai]] adoption, [[ai-literacy-development|digital skill]] and perceived innovation as the same thing. Two limits bound the claim: the design is cross-sectional and voluntary, and the paper itself reports that the correspondence of its fit statistics to the structural specification, and the scaling of its path coefficients, could not be verified from the available AMOS output.
 
 ## Key Findings
 1. **Organizational management was the strongest reported correlate of perceived innovation.** It had the largest of the seven path coefficients.
@@ -43,7 +43,7 @@ verified: [citation, numbers]
 
 The analyzed dataset comprised 999 complete voluntary responses: 500 (50.1%) from the State University of Milagro and 499 (49.9%) from the Autonomous University of Sinaloa, drawn from a reported population of 9,873. The sample included undergraduate students (40.6%), graduate students (23.0%), faculty (20.2%), researchers (9.8%) and administrators (6.3%). A total of 60.1% reported prior participation in institutional innovation projects; 52.1% rated their [[ai-literacy|AI knowledge]] intermediate and 21.4% advanced; 41.7% said they frequently used AI tools and 19.3% always did.
 
-The 45 five-point items formed nine five-item dimensions: three for AI (adoption and use, digital competencies, ethical governance), three for perceived management (strategic leadership, process and resource management, organizational culture and [[change-management|change management]]), and three for perceived innovation. Voluntary electronic recruitment identified no random selection, invitation count or response rate; a finite-population calculation would give approximately 964 cases rather than 999. The observed count was retained, and seven direct paths were estimated in IBM SPSS AMOS for the [[higher-ed|higher education]] sample.
+The 45 five-point items formed nine five-item dimensions: three for AI (adoption and use, digital competencies, ethical governance), three for perceived management (strategic leadership, process and resource management, organizational culture and [[change-management|change management]]), and three for perceived innovation. Voluntary electronic recruitment identified no random selection, invitation count or response rate; a finite-population calculation would give approximately 964 cases rather than 999. The observed count was retained, and seven direct paths were estimated in IBM SPSS AMOS for the higher education sample.
 
 ## What the model reported
 

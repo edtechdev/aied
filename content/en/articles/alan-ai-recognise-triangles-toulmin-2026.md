@@ -1,7 +1,7 @@
 ---
 title: "The ability of an artificial intelligence tool to recognise types of triangles in mathematics: an analysis based on the Toulmin model"
 created: "2026-12-20T10:36:41-05:00"
-updated: "2026-12-20T10:36:41-05:00"
+updated: "2026-12-20T12:25:00-05:00"
 published: "2026"
 type: article
 authors: ["Kübra Alan", "Elif Ertem Akbaş"]
@@ -26,11 +26,11 @@ ai_assist:
     role: drafting
     date: "2026-12-20"
     agent: hermes-agent
-connected_concepts: [critical-thinking, scaffolding, teacher-education]
+connected_concepts: [critical-thinking, qualitative-research, scaffolding, simulating-students, teacher-education, teacher-role]
 source_depth: full text
 verified: [citation, numbers]
 ---
-> **Synthesis:** Alan and Ertem Akbaş (2026) analyze how Google Gemini 1.5 Flash recognises types of triangles when it acts as a simulated student in middle-school geometry argumentation. The qualitative single-case study uses directed qualitative content analysis and codes dialogue sequences with Toulmin's model of argumentation. The authors report that the AI tool generates rule-based warrants and proof schemes effectively, but that it shows limited spontaneous inclusion of Data, Rebuttal and Qualifier components. It also frequently becomes stuck in repetitive justification loops that require structured teacher interventions. The study argues that intentional teacher [[scaffolding|scaffolding]] is vital in AI-supported instruction and that an AI tool can serve as a simulated discussion partner for teacher preparation and task design. The paper's Toulmin analysis also gives teacher educators a way to discuss what a model omits, not only whether its answer is correct. The authors argue that the tool's value lies in the dialogue it provokes, not in its authority as a reasoner.
+> **Synthesis:** Alan and Ertem Akbaş (2026) analyze how Google Gemini 1.5 Flash recognises types of triangles when it acts as a [[simulating-students|simulated student]] in middle-school geometry argumentation. The [[qualitative-research|qualitative]] single-case study uses directed qualitative content analysis and codes dialogue sequences with Toulmin's model of argumentation. The authors report that the AI tool generates rule-based warrants and proof schemes effectively, but that it shows limited spontaneous inclusion of Data, Rebuttal and Qualifier components. It also frequently becomes stuck in repetitive justification loops that require structured teacher interventions. The study argues that intentional teacher [[scaffolding|scaffolding]] is vital in AI-supported instruction and that an AI tool can serve as a simulated discussion partner for teacher preparation and task design. The paper's Toulmin analysis also gives teacher [[teacher-role|educators]] a way to discuss what a model omits, not only whether its answer is correct. The authors argue that the tool's value lies in the dialogue it provokes, not in its authority as a reasoner.
 
 ## Key Findings
 1. The AI tool produced rule-based warrants and proof schemes when identifying types of triangles.

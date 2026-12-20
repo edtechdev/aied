@@ -1,7 +1,7 @@
 ---
 title: "Collaborative and co-regulated academic writing with GenAI: a sociocultural perspective"
 created: "2026-12-19T10:21:21-05:00"
-updated: "2026-12-19T10:21:21-05:00"
+updated: "2026-12-20T12:25:00-05:00"
 type: article
 authors: ["Zhang, Z.", "Zhou, S.", "Dai, Y."]
 published: "2026-12-14"
@@ -31,7 +31,7 @@ ai_assist:
     agent: hermes-agent
 ---
 
-> **Synthesis:** Zhang, Zhou, and Dai (2026) examine how 20 second- and third-year undergraduates at an English-medium university in China collaborate with [[generative-ai|GenAI]] across pre-writing, while-writing, and post-writing stages. Guided by [[sociocultural-learning|sociocultural theory]], the study combines writer–GenAI interaction logs with stimulated recall interviews. Logs show a sharp imbalance: most prompt–response exchanges occurred while writing, with far fewer during pre-writing and very few after drafting. Prompt functions also differed by stage, from information requests and structural guidance early on to reformulation and summarisation during drafting. Interview analysis identified six [[self-regulated-learning|co-regulated learning]] strategies through which students used GenAI as [[scaffolding]], negotiated control of the writing process, and worked toward more independent [[metacognition|metacognitive]] regulation. The authors propose a preliminary co-regulated writing model and caution that not all collaboration was co-regulatory.
+> **Synthesis:** Zhang, Zhou, and Dai (2026) examine how 20 second- and third-year [[undergraduate-education|undergraduates]] at an English-medium [[higher-ed|university]] in China collaborate with [[generative-ai|GenAI]] across pre-[[writing-education|writing]], while-writing, and post-writing stages. Guided by [[sociocultural-learning|sociocultural theory]], the study combines writer–GenAI interaction logs with stimulated recall interviews. Logs show a sharp imbalance: most prompt–response exchanges occurred while writing, with far fewer during pre-writing and very few after drafting. Prompt functions also differed by stage, from information requests and structural guidance early on to reformulation and summarisation during drafting. Interview analysis identified six [[self-regulated-learning|co-regulated learning]] strategies through which students used GenAI as [[scaffolding]], negotiated control of the writing process, and worked toward more independent [[metacognition|metacognitive]] [[regulation|regulation]]. The authors propose a preliminary co-regulated writing model and caution that not all collaboration was co-regulatory.
 
 ## Key Findings
 
@@ -52,7 +52,7 @@ Logging showed a strong imbalance across stages. The while-writing stage contain
 
 ## Co-regulated learning strategies
 
-The interview analysis identified two strategies in each stage. Before writing, students clarified tasks and adjusted goals with GenAI and co-structured ideas and logic. While writing, they used GenAI for strategic [[scaffolding]] of higher-order analysis and for co-solving language-related issues. After writing, they co-revised and evaluated the collaborative process. The authors connect these episodes to Vygotskian [[sociocultural-learning|mediation]] and the zone of proximal development: GenAI output could function as a scaffold when students evaluated it against their own goals, but the interviews also showed episodes of direct reliance. The resulting model is offered as a preliminary framework for [[writing-education|L2 writing]] pedagogy in GenAI-supported contexts.
+The interview analysis identified two strategies in each stage. Before writing, students clarified tasks and adjusted goals with GenAI and co-structured ideas and logic. While writing, they used GenAI for strategic [[scaffolding]] of higher-order analysis and for co-solving language-related issues. After writing, they co-revised and evaluated the collaborative process. The authors connect these episodes to Vygotskian [[sociocultural-learning|mediation]] and the zone of proximal development: GenAI output could function as a scaffold when students evaluated it against their own goals, but the interviews also showed episodes of direct reliance. The resulting model is offered as a preliminary framework for L2 writing pedagogy in GenAI-supported contexts.
 
 ## What this means for practice
 

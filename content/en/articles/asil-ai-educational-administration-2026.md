@@ -1,7 +1,7 @@
 ---
 title: "Harnessing artificial intelligence in educational administration: insights from school administrators"
 created: "2026-12-20T10:21:19-05:00"
-updated: "2026-12-20T10:21:19-05:00"
+updated: "2026-12-20T12:25:00-05:00"
 published: "2026"
 type: article
 authors: ["Abdurrahman Asil", "Ayşegül Ayyıldız Asil"]
@@ -26,11 +26,11 @@ ai_assist:
     role: drafting
     date: "2026-12-20"
     agent: hermes-agent
-connected_concepts: [administrator, educational-policy-ai, privacy]
+connected_concepts: [administrator, ai-technologies, educational-policy-ai, ethics, privacy, qualitative-research]
 source_depth: full text
 verified: [citation, numbers]
 ---
-> **Synthesis:** Asil and Ayyıldız Asil (2026) examine how school administrators in Türkiye understand and use artificial intelligence in educational administration. Their qualitative case study draws on semi-structured interviews and content analysis. Administrators described AI mainly as digital tools that analyze data, imitate human intelligence, and handle routine tasks. They reported using it most often for planning, communication and official correspondence, and data analysis, and they credited it with saving time, supporting decisions, reducing workload, and accelerating procedures. The same respondents identified data security, ethical concerns, and inaccurate or incomplete outputs as the main risks. They called for in-service training, national systems tailored to schools, stronger infrastructure, and better safeguards for data. The administrators’ accounts also show that AI adoption is entangled with data security and infrastructure, so the study treats school leadership as a [[governance|governance]] problem rather than a simple training problem. The authors argue that effective use depends on local training and systems designed around national needs.
+> **Synthesis:** Asil and Ayyıldız Asil (2026) examine how school [[administrator|administrators]] in Türkiye understand and use [[ai-technologies|artificial intelligence]] in educational administration. Their [[qualitative-research|qualitative]] case study draws on semi-structured interviews and content analysis. Administrators described AI mainly as digital tools that analyze data, imitate human intelligence, and handle routine tasks. They reported using it most often for planning, communication and official correspondence, and data analysis, and they credited it with saving time, supporting decisions, reducing workload, and accelerating procedures. The same respondents identified data security, [[ethics|ethical]] concerns, and inaccurate or incomplete outputs as the main risks. They called for in-service training, national systems tailored to schools, stronger infrastructure, and better safeguards for data. The administrators’ accounts also show that AI adoption is entangled with data security and infrastructure, so the study treats school leadership as a [[governance|governance]] problem rather than a simple training problem. The authors argue that effective use depends on local training and systems designed around national needs.
 
 ## Key Findings
 1. School administrators understood AI primarily as a set of digital tools for data analysis, human-like responses, and routine administrative work.
@@ -43,7 +43,7 @@ verified: [citation, numbers]
 ## What administrators value and fear
 The interviews show that AI enters school administration through mundane tasks: schedules, correspondence, reports, and the analysis of attendance or performance data. That is important because administrative AI can improve efficiency without directly changing classroom teaching. The paper's participants described a practical division of labor: the tool drafts, sorts, or summarizes, while the administrator decides what to do with the result. They did not describe AI as a replacement for professional judgment. Their concerns clustered around the conditions that make a decision trustworthy: whether the data are secure, whether the output is accurate, whether the tool reflects local rules, and whether anyone has the capacity to check it.
 
-For [[administrator]] preparation, the study suggests that AI training should include more than a tour of platforms. A school leader needs to know how to spot a fabricated citation or a missing case, how to judge whether a predictive summary is being used for a high-stakes decision, and how to set a rule about personal data in prompts. The administrators themselves named in-service training as a priority, which makes the paper a useful needs-assessment document for districts and ministries. It also shows why [[educational-policy-ai]] needs to address procurement and infrastructure, not only classroom guidance.
+For Administrators preparation, the study suggests that AI training should include more than a tour of platforms. A school leader needs to know how to spot a fabricated citation or a missing case, how to judge whether a predictive summary is being used for a high-stakes decision, and how to set a rule about personal data in prompts. The administrators themselves named in-service training as a priority, which makes the paper a useful needs-assessment document for districts and ministries. It also shows why [[educational-policy-ai]] needs to address procurement and infrastructure, not only classroom guidance.
 
 ## Where the paper's evidence stops
 The qualitative design is well suited to mapping the range of administrator views, but it does not establish how common those views are or how they vary by school type, budget, or training experience. The authors describe a case study in one national context, and the findings should be read as an account of the participants' meaning-making rather than a representative survey. The recommendation for national AI systems is a policy proposal; the study did not test whether such systems would produce the expected benefits.

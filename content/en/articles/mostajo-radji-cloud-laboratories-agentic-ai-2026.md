@@ -1,7 +1,7 @@
 ---
 title: "Cloud laboratories and agentic artificial intelligence for equitable science education"
 created: "2026-12-20T10:03:00-05:00"
-updated: "2026-12-20T10:03:00-05:00"
+updated: "2026-12-20T12:25:00-05:00"
 published: "2026"
 type: article
 authors: ["Mohammed A Mostajo-Radji"]
@@ -25,11 +25,11 @@ ai_assist:
     role: drafting
     date: "2026-12-20"
     agent: hermes-agent
-connected_concepts: [agentic-ai, equity-in-ai-education, icap-framework, intelligent-tutoring, open-source, science-education, virtual-labs]
+connected_concepts: [agentic-ai, equity-in-ai-education, icap-framework, intelligent-tutoring, open-source, science-education, sustainability, teacher-role, virtual-labs]
 source_depth: full text
 verified: [citation, numbers]
 ---
-> **Synthesis:** Mostajo-Radji (2026) argues, in a PNAS Nexus perspective, that the barrier to [[science-education|equitable science education]] is not content but the experimentation gap: students at under-resourced institutions meet the vocabulary of science without practicing it. [[virtual-labs|Cloud laboratories]] — internet-connected instruments run from a browser — decouple experimental access from local infrastructure, and the deployments reviewed have students on several continents generating real data; partner institutions get the same instruments and data quality. Those platforms do not supply mentorship, which is scarcest where equipment has just become available. The proposal is that [[agentic-ai]] systems could act as a first layer of guidance, able to see the experiment and route to human instructors the questions that need a person. The author maps the model onto the Sustainable Development Goals. The limit is explicit: the paper reports no new data, and evidence for agentic mentorship in live science comes from adjacent settings.
+> **Synthesis:** Mostajo-Radji (2026) argues, in a PNAS Nexus perspective, that the barrier to [[science-education|equitable science education]] is not content but the experimentation gap: students at under-resourced institutions meet the vocabulary of science without practicing it. [[virtual-labs|Cloud laboratories]] — internet-connected instruments run from a browser — decouple experimental access from local infrastructure, and the deployments reviewed have students on several continents generating real data; partner institutions get the same instruments and data quality. Those platforms do not supply mentorship, which is scarcest where equipment has just become available. The proposal is that [[agentic-ai]] systems could act as a first layer of guidance, able to see the experiment and route to human [[teacher-role|instructors]] the questions that need a person. The author maps the model onto the [[sustainability|Sustainable Development Goals]]. The limit is explicit: the paper reports no new data, and evidence for agentic mentorship in live science comes from adjacent settings.
 
 *This page summarizes a perspective paper. It reports no new data: the author states that no data were generated or analyzed, and the empirical claims it makes are cited from other work or asserted as an argument for the proposed model.*
 

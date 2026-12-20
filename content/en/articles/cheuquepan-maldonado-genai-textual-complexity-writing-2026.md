@@ -1,7 +1,7 @@
 ---
 title: "Exploring the Influence of Generative Artificial Intelligence on Textual Complexity in an Academic Writing Task Within a Virtual Forum"
 created: "2026-12-20T05:57:00-05:00"
-updated: "2026-12-20T05:57:00-05:00"
+updated: "2026-12-20T12:25:00-05:00"
 published: "2026-12-04"
 type: article
 authors: ["Cheuquepán-Maldonado, D.", "Chourio-Acevedo, L."]
@@ -27,11 +27,11 @@ ai_assist:
     role: drafting
     date: "2026-12-20"
     agent: hermes-agent
-connected_concepts: [ai-feedback-quality, cognitive-offloading, critical-thinking, educational-nlp, generative-ai, metacognition, online-teaching-and-learning, writing-education]
+connected_concepts: [ai-feedback-quality, cognitive-offloading, critical-thinking, educational-nlp, feedback, generative-ai, metacognition, online-teaching-and-learning, writing-education]
 source_depth: full text
 verified: [citation, numbers]
 ---
-> **Synthesis:** Cheuquepán-Maldonado and Chourio-Acevedo (2026) ask whether [[ai-feedback-quality|automated feedback]] from a [[generative-ai|GenAI]] assistant changes the textual complexity of student posts in an online course. In a quasi-experiment at a technical-professional institution in Chile, 105 students in an online communication skills course were assigned by intact section to a traditional forum or to a forum where a GenAI assistant, MentorU, gave feedback before posting; 52 received the feedback and 53 did not. Nine linguistic indicators were computed with a Spanish adaptation of Coh-Metrix. Four differed, all with small effects: supported posts used more text connectives and showed greater lexical diversity in all words, while scoring lower on two measures of referential cohesion; syntactic complexity and pattern density did not differ. Because sections were not randomly assigned and only one task, tool and institution were studied, the design cannot separate the tool's suggestions from students' uptake, or show that the indicators reflect better [[writing-education|writing]] or lasting skill.
+> **Synthesis:** Cheuquepán-Maldonado and Chourio-Acevedo (2026) ask whether [[ai-feedback-quality|automated feedback]] from a [[generative-ai|GenAI]] assistant changes the textual complexity of student posts in an online course. In a quasi-experiment at a technical-professional institution in Chile, 105 students in an online communication skills course were assigned by intact section to a traditional forum or to a forum where a GenAI assistant, MentorU, gave [[feedback|feedback]] before posting; 52 received the feedback and 53 did not. Nine linguistic indicators were computed with a Spanish adaptation of Coh-Metrix. Four differed, all with small effects: supported posts used more text connectives and showed greater lexical diversity in all words, while scoring lower on two measures of referential cohesion; syntactic complexity and pattern density did not differ. Because sections were not randomly assigned and only one task, tool and institution were studied, the design cannot separate the tool's suggestions from students' uptake, or show that the indicators reflect better [[writing-education|writing]] or lasting skill.
 
 ## Key Findings
 

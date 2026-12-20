@@ -1,7 +1,7 @@
 ---
 title: "Perceptions, practices and governance of generative AI in university social science teaching in Ecuador"
 created: "2026-12-20T10:56:03-05:00"
-updated: "2026-12-20T10:56:03-05:00"
+updated: "2026-12-20T12:25:00-05:00"
 published: "2026"
 type: article
 authors: ["Abel Suing", "José Marcelino Romero Gutiérrez", "Viviana Noemí Galarza-Ligña", "Ximena Coronado-Otavalo"]
@@ -26,11 +26,11 @@ ai_assist:
     role: drafting
     date: "2026-12-20"
     agent: hermes-agent
-connected_concepts: [critical-thinking, educational-policy-ai, governance, higher-ed]
+connected_concepts: [critical-thinking, educational-policy-ai, governance, higher-ed, mixed-methods-research, motivation, science-education, social-sciences-education]
 source_depth: full text
 verified: [citation, numbers]
 ---
-> **Synthesis:** Suing et al. (2026) examine the perceptions, practices and governance of [[generative-ai|generative AI]] in university social science teaching in Ecuador. The mixed-methods study combines semi-structured interviews with lecturers and students, a non-probabilistic survey of 200 students, and a content analysis of seven sets of university regulations. The analysis is framed by UNESCO-IESALC competency frameworks. The authors report a moderate-to-high level of AI use, explained by perceived usefulness and extrinsic motivation rather than ease of use, and a gap between the demand for AI competence and the policies currently in force. The paper is set in a context of weak institutional governance and an emerging national AI strategy, and it treats social science teaching as a site where critical interpretation is especially important. The authors also argue that the social sciences need a critical [[ai-literacy|AI literacy]] that helps students and lecturers question the authority and provenance of generated content, not simply use it.
+> **Synthesis:** Suing et al. (2026) examine the perceptions, practices and [[governance|governance]] of [[generative-ai|generative AI]] in [[higher-ed|university]] social [[science-education|science teaching]] in Ecuador. The [[mixed-methods-research|mixed-methods]] study combines semi-structured interviews with lecturers and students, a non-probabilistic survey of 200 students, and a content analysis of seven sets of university regulations. The analysis is framed by UNESCO-IESALC competency frameworks. The authors report a moderate-to-high level of AI use, explained by perceived usefulness and [[motivation|extrinsic motivation]] rather than ease of use, and a gap between the demand for AI competence and the policies currently in force. The paper is set in a context of weak institutional governance and an emerging national AI strategy, and it treats social science teaching as a site where critical interpretation is especially important. The authors also argue that the [[social-sciences-education|social sciences]] need a critical [[ai-literacy|AI literacy]] that helps students and lecturers question the authority and provenance of generated content, not simply use it.
 
 ## Key Findings
 1. Students reported moderate-to-high AI use, explained more by perceived usefulness and extrinsic motivation than by ease of use.
@@ -43,7 +43,7 @@ verified: [citation, numbers]
 ## Why social science teaching is a distinctive case
 The paper's premise is that the social sciences face a particular challenge from generative AI. A social science argument depends on interpretation, evidence, theoretical framing and the ability to question the categories a text uses. A model can generate a fluent summary or a plausible essay, but fluency is not the same as interpretive judgment. The authors therefore ask how lecturers and students in Ecuador perceive AI, what motivates its use, and what policies exist. Their finding that usefulness and extrinsic motivation explain use more than ease of use suggests that students are not simply attracted by a convenient interface; they see AI as relevant to getting academic work done.
 
-For [[higher-ed]] and [[critical-thinking]], the study makes a case for treating AI competence as part of the social science curriculum rather than as a separate technology module. Students need practice in interrogating an AI-generated claim, locating its sources and deciding whether it fits the theoretical framework of a course. Lecturers need support in designing assessments that make that inquiry visible. The paper also connects to [[governance]]: a university that has no clear policy leaves both students and instructors to improvise. The content analysis of seven sets of regulations suggests that Ecuadorian institutions are at different stages, which creates uneven conditions for teaching and assessment.
+For Higher Education and [[critical-thinking]], the study makes a case for treating AI competence as part of the social science curriculum rather than as a separate technology module. Students need practice in interrogating an AI-generated claim, locating its sources and deciding whether it fits the theoretical framework of a course. Lecturers need support in designing assessments that make that inquiry visible. The paper also connects to AI Governance: a university that has no clear policy leaves both students and instructors to improvise. The content analysis of seven sets of regulations suggests that Ecuadorian institutions are at different stages, which creates uneven conditions for teaching and assessment.
 
 ## What the study adds
 The mixed-methods design is a strength because it brings survey patterns together with interviews and policy documents. The survey describes the level and explanations of use; the interviews help explain how lecturers and students interpret AI; the policy analysis shows what institutions have actually written. The finding of a gap between demand and regulation is familiar from other contexts, but the Ecuadorian case is useful because it shows how a national AI strategy, accreditation requirements and university practice can be out of step. For [[educational-policy-ai]], the paper suggests that policy needs to address the classroom as well as the national strategy.

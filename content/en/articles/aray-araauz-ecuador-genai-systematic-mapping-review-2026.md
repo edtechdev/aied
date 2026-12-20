@@ -1,7 +1,7 @@
 ---
 title: "Higher education at the core of research on generative artificial intelligence referring to Ecuador: a systematic mapping review (2024–2026)"
 created: "2026-12-20T07:43:00-05:00"
-updated: "2026-12-20T07:43:00-05:00"
+updated: "2026-12-20T12:25:00-05:00"
 published: "2026-11-18"
 type: article
 authors: ["Aray-Arauz, R.", "Moreira Véliz, J. E.", "Cevallos-Macías, J. A.", "Legarda Albiño, A. C.", "Gómez Bravo, J. T.", "Flores Moreira, J. P."]
@@ -25,11 +25,11 @@ ai_assist:
     role: drafting
     date: "2026-12-20"
     agent: hermes-agent
-connected_concepts: [academic-integrity, generative-ai, governance, higher-ed, learning-gains, meta-analysis-systematic-review, network-analysis, self-report-measures, teacher-ai-competency, technology-acceptance-model]
+connected_concepts: [academic-integrity, generative-ai, governance, higher-ed, learning-gains, longitudinal-research, meta-analysis-systematic-review, mixed-methods-research, network-analysis, self-report-measures, teacher-ai-competency, technology-acceptance-model]
 source_depth: full text
 verified: [citation, numbers]
 ---
-> **Synthesis:** Aray-Arauz et al. (2026) map the peer-reviewed literature on [[generative-ai|generative artificial intelligence]] that explicitly refers to Ecuador, in order to establish how much of it concerns [[higher-ed|higher education]]. Searching Scopus and the Web of Science Core Collection for the last three years with no disciplinary filter, they applied [[meta-analysis-systematic-review|PRISMA]] to 57 records and mapped 32 documents; 20, or 63%, address higher education, and the 18 with primary data were synthesized and appraised with the Mixed Methods Appraisal Tool. Output is small, recent and dispersed. Within higher education, [[technology-acceptance-model|perceptions and acceptance]] of generative AI are studied far more often than [[learning-gains|learning outcomes]], which only two studies measure directly, and not one of the included studies is randomized or longitudinal. The authors stress two limits: universities produce most indexed research in any field, so that share shows where this literature sits rather than that adoption is more advanced there, and the survey evidence rests largely on non-representative samples.
+> **Synthesis:** Aray-Arauz et al. (2026) map the peer-reviewed literature on [[generative-ai|generative artificial intelligence]] that explicitly refers to Ecuador, in order to establish how much of it concerns [[higher-ed|higher education]]. Searching Scopus and the Web of Science Core Collection for the last three years with no disciplinary filter, they applied [[meta-analysis-systematic-review|PRISMA]] to 57 records and mapped 32 documents; 20, or 63%, address higher education, and the 18 with primary data were synthesized and appraised with the [[mixed-methods-research|Mixed Methods]] Appraisal Tool. Output is small, recent and dispersed. Within higher education, [[technology-acceptance-model|perceptions and acceptance]] of generative AI are studied far more often than [[learning-gains|learning outcomes]], which only two studies measure directly, and not one of the included studies is randomized or [[longitudinal-research|longitudinal]]. The authors stress two limits: universities produce most indexed research in any field, so that share shows where this literature sits rather than that adoption is more advanced there, and the survey evidence rests largely on non-representative samples.
 
 ## Key Findings
 1. **Higher education is where the corpus concentrates.** 20 of the 32 mapped documents address it, and a sensitivity search gave a similar share.

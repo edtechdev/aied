@@ -1,7 +1,7 @@
 ---
 title: "Obstacles facing faculty members in integrating artificial intelligence applications in Jadara University"
 created: "2026-12-20T07:43:00-05:00"
-updated: "2026-12-20T07:43:00-05:00"
+updated: "2026-12-20T12:25:00-05:00"
 published: "2026-11-17"
 type: article
 authors: ["Badarneh, H. A.", "Alrbaay, E.", "Dawoud, T. N.", "Ibrahim, R. N.", "issa, L. A. A.", "Obaidat, L. T."]
@@ -26,11 +26,11 @@ ai_assist:
     role: drafting
     date: "2026-12-20"
     agent: hermes-agent
-connected_concepts: [assessment, change-management, generative-ai, institutional-ai-infrastructure, self-report-measures, teacher-ai-competency, technology-acceptance-model]
+connected_concepts: [assessment, change-management, generative-ai, higher-ed, institutional-ai-infrastructure, self-report-measures, teacher-ai-competency, teacher-role, technology-acceptance-model]
 source_depth: full text
 verified: [citation, numbers]
 ---
-> **Synthesis:** Badarneh et al. (2026) surveyed 127 faculty members at Jadara University in Jordan to identify the obstacles they meet when integrating [[generative-ai]] applications into teaching and research, and to test whether those obstacles differ by gender, academic rank, and years of experience. The design is a descriptive survey: a short online questionnaire, circulated through official faculty WhatsApp channels in the second term of the academic year and open for three weeks, returned usable responses from 35.78% of the 355 faculty in the population. Obstacles were rated moderate overall, and university-related obstacles (a mean of 3.36) exceeded faculty-related ones (3.11). The highest-rated items were the university's lack of sufficient AI experts, few seminars and conferences on AI, resistance to change among faculty, and limited English proficiency. Responses differed by academic rank but not by gender or experience. The authors read the pattern as a shift from a technology deficit to an institutional-readiness problem, an interpretation that a single-university, single-semester [[self-report-measures|self-report survey]] of perceived barriers cannot confirm.
+> **Synthesis:** Badarneh et al. (2026) surveyed 127 [[teacher-role|faculty]] members at Jadara [[higher-ed|University]] in Jordan to identify the obstacles they meet when integrating [[generative-ai]] applications into teaching and research, and to test whether those obstacles differ by gender, academic rank, and years of experience. The design is a descriptive survey: a short online questionnaire, circulated through official faculty WhatsApp channels in the second term of the academic year and open for three weeks, returned usable responses from 35.78% of the 355 faculty in the population. Obstacles were rated moderate overall, and university-related obstacles (a mean of 3.36) exceeded faculty-related ones (3.11). The highest-rated items were the university's lack of sufficient AI experts, few seminars and conferences on AI, resistance to change among faculty, and limited English proficiency. Responses differed by academic rank but not by gender or experience. The authors read the pattern as a shift from a technology deficit to an institutional-readiness problem, an interpretation that a single-university, single-semester [[self-report-measures|self-report survey]] of perceived barriers cannot confirm.
 
 ## Key Findings
 

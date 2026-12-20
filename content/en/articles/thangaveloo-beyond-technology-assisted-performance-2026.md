@@ -1,7 +1,7 @@
 ---
 title: "Beyond Technology-Assisted Performance: Linking Competency Displacement, Assessment Validity and Sustainable Technology Adoption in STEM Education"
 created: "2026-12-20T10:03:00-05:00"
-updated: "2026-12-20T10:03:00-05:00"
+updated: "2026-12-20T12:25:00-05:00"
 published: "2026"
 type: article
 authors: ["Aneshkumar Thangaveloo"]
@@ -25,11 +25,11 @@ ai_assist:
     role: drafting
     date: "2026-12-20"
     agent: hermes-agent
-connected_concepts: [ai-ed-evaluation, assessment-validity, automation-bias, cognitive-offloading, generative-ai, tpack, transfer-of-learning, virtual-labs]
+connected_concepts: [ai-ed-evaluation, assessment-validity, automation-bias, cognitive-offloading, generative-ai, higher-ed, meta-analysis-systematic-review, pedagogy, stem-education, tpack, transfer-of-learning, virtual-labs]
 source_depth: full text
 verified: [citation, numbers]
 ---
-> **Synthesis:** Thangaveloo (2026) asks how schools and universities can distinguish technology-assisted performance from disciplinary competence, and how that distinction gets lost when classroom evidence travels into procurement. The article is a conceptual analysis rather than a systematic review: it integrates purposive literature on [[cognitive-offloading]], [[assessment-validity]], STEM pedagogy, technology evaluation and sustainable implementation into the Sustainable Technology Integration in STEM Education (STISE) framework. Its central construct is competency displacement, which occurs when a technology repeatedly performs an operation that is itself the learning objective while instruction offers too little opportunity to practice it. Thangaveloo connects that individual-level problem to [[assessment|assessment]] interpretation and then to institutional decisions, and states six propositions for empirical test. The distinctive claim is about sequencing: evaluation should ask first whether the available evidence represents the intended competency, and only then whether a commitment of a given scale is warranted. STISE is offered as an extension to existing [[ai-ed-evaluation|edtech evaluation]] approaches, including the 5Es indicators and the EdTech Viability Index, not as a replacement. Everything causal is a hypothesis: the author reports no new data.
+> **Synthesis:** Thangaveloo (2026) asks how schools and [[higher-ed|universities]] can distinguish technology-assisted performance from disciplinary competence, and how that distinction gets lost when classroom evidence travels into procurement. The article is a conceptual analysis rather than a [[meta-analysis-systematic-review|systematic review]]: it integrates purposive literature on [[cognitive-offloading]], [[assessment-validity]], STEM [[pedagogy|pedagogy]], technology evaluation and sustainable implementation into the Sustainable Technology Integration in [[stem-education|STEM Education]] (STISE) framework. Its central construct is competency displacement, which occurs when a technology repeatedly performs an operation that is itself the learning objective while instruction offers too little opportunity to practice it. Thangaveloo connects that individual-level problem to [[assessment|assessment]] interpretation and then to institutional decisions, and states six propositions for empirical test. The distinctive claim is about sequencing: evaluation should ask first whether the available evidence represents the intended competency, and only then whether a commitment of a given scale is warranted. STISE is offered as an extension to existing [[ai-ed-evaluation|edtech evaluation]] approaches, including the 5Es indicators and the EdTech Viability Index, not as a replacement. Everything causal is a hypothesis: the author reports no new data.
 
 *This page summarizes a conceptual paper. It reports no new data: there is no methods section, sample, instrument or result, and every empirical claim in it is cited from other work or asserted.*
 

@@ -1,7 +1,7 @@
 ---
 title: "Unveiling drivers of sustainable entrepreneurial intention in higher education: an explainable AI approach"
 created: "2026-12-20T05:34:00-05:00"
-updated: "2026-12-20T05:34:00-05:00"
+updated: "2026-12-20T12:25:00-05:00"
 published: "2026-12-17"
 type: article
 authors: ["Callejon-Gil, A. M.", "Serralvo-Aranda, C.", "Zerreouk, O.", "Radosavljevic, M."]
@@ -26,11 +26,11 @@ ai_assist:
     role: drafting
     date: "2026-12-20"
     agent: hermes-agent
-connected_concepts: [explainable-ai, machine-learning, self-efficacy, theory-of-planned-behavior]
+connected_concepts: [explainable-ai, higher-ed, machine-learning, self-efficacy, self-report-measures, theory-of-planned-behavior]
 source_depth: full text
 verified: [citation, numbers]
 ---
-> **Synthesis:** Callejon-Gil et al. (2026) ask which individual and contextual factors are the strongest predictors of sustainable entrepreneurial intention among university students, and whether [[explainable-ai]] methods can rank those predictors transparently. The study surveys 531 business and economics students at one Spanish university and models their responses in two stages: variational autoencoders build a latent score for each construct, and those scores then feed random forest, gradient boosting and support vector regression models compared against an ordinary linear regression. SHAP values rank the contribution of every variable. Contextual support dominates the ranking. Institutional support carries the largest share of total importance by a wide margin, educational support ranks second, and entrepreneurial passion is the strongest individual driver; the eight latent constructs absorb almost all of the explanatory weight while demographic variables contribute very little. The authors are explicit that a cross-sectional, self-reported survey at a single institution cannot establish causal mechanisms, and the flexible [[machine-learning|machine learning]] models did not beat the linear benchmark.
+> **Synthesis:** Callejon-Gil et al. (2026) ask which individual and contextual factors are the strongest predictors of sustainable entrepreneurial intention among [[higher-ed|university]] students, and whether [[explainable-ai]] methods can rank those predictors transparently. The study surveys 531 business and economics students at one Spanish university and models their responses in two stages: variational autoencoders build a latent score for each construct, and those scores then feed random forest, gradient boosting and support vector regression models compared against an ordinary linear regression. SHAP values rank the contribution of every variable. Contextual support dominates the ranking. Institutional support carries the largest share of total importance by a wide margin, educational support ranks second, and entrepreneurial passion is the strongest individual driver; the eight latent constructs absorb almost all of the explanatory weight while demographic variables contribute very little. The authors are explicit that a cross-sectional, [[self-report-measures|self-reported]] survey at a single institution cannot establish causal mechanisms, and the flexible [[machine-learning|machine learning]] models did not beat the linear benchmark.
 
 ## Key Findings
 

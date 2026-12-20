@@ -1,7 +1,7 @@
 ---
 title: "Learning Cannot Be Delegated: Why the Division of Cognitive Work Between Learners and Generative AI Should Shift Over Time"
 created: "2026-12-20T07:43:00-05:00"
-updated: "2026-12-20T07:43:00-05:00"
+updated: "2026-12-20T12:25:00-05:00"
 published: "2026-11-23"
 type: article
 authors: ["Faraon, M."]
@@ -25,11 +25,11 @@ ai_assist:
     role: drafting
     date: "2026-12-20"
     agent: hermes-agent
-connected_concepts: [desirable-difficulties, generative-ai, icap-framework, learning-analytics, metacognition, self-regulated-learning, transfer-of-learning]
+connected_concepts: [desirable-difficulties, generative-ai, icap-framework, learners, learning-analytics, metacognition, self-regulated-learning, transfer-of-learning]
 source_depth: full text
 verified: [citation, numbers]
 ---
-> **Synthesis:** Faraon (2026) argues that research on [[generative-ai]] in education has spent three years measuring acceptance and immediate performance while the processes that produce learning recede from view, repeating the founding mistake of [[learning-analytics]]. The paper is a critical review and conceptual framework, not an empirical study: its database counts map the vocabulary of titles, abstracts, and keywords rather than research designs, and the studies it reviews were chosen for significance rather than identified through a systematic search. Building on the COPES model of [[self-regulated-learning]], Faraon develops the gradual reduction of AI delegation (GRAD) framework, in which GenAI performs, proposes, or prompts at eight task stages. His thesis is that learning cannot be delegated, because performing the operations on which a goal depends is what learning is, though tools can support it when that support fades as learners improve. He offers four validity criteria for claims that GenAI improves learning and three design principles, presenting both as proposals for an agenda rather than findings.
+> **Synthesis:** Faraon (2026) argues that research on [[generative-ai]] in education has spent three years measuring acceptance and immediate performance while the processes that produce learning recede from view, repeating the founding mistake of [[learning-analytics]]. The paper is a critical review and conceptual framework, not an empirical study: its database counts map the vocabulary of titles, abstracts, and keywords rather than research designs, and the studies it reviews were chosen for significance rather than identified through a systematic search. Building on the COPES model of [[self-regulated-learning]], Faraon develops the gradual reduction of AI delegation (GRAD) framework, in which GenAI performs, proposes, or prompts at eight task stages. His thesis is that learning cannot be delegated, because performing the operations on which a goal depends is what learning is, though tools can support it when that support fades as [[learners|learners]] improve. He offers four validity criteria for claims that GenAI improves learning and three design principles, presenting both as proposals for an agenda rather than findings.
 
 *This page summarizes a conceptual paper. It reports no new data: there is no methods section, sample, instrument or result, and every empirical claim in it is cited from other work or asserted.*
 

@@ -1,7 +1,7 @@
 ---
 title: "Financial literacy in digital and AI-supported educational contexts: a bibliometric and PRISMA-based systematic review"
 created: "2026-12-20T11:08:00-05:00"
-updated: "2026-12-20T11:08:00-05:00"
+updated: "2026-12-20T12:25:00-05:00"
 published: "2026"
 type: article
 authors: ["Nika Drnovšek", "Stanislav Avsec", "Francka Lovšin Kozina"]
@@ -24,11 +24,11 @@ ai_assist:
     role: drafting
     date: "2026-12-20"
     agent: hermes-agent
-connected_concepts: [assessment, higher-ed]
+connected_concepts: [assessment, educational-measurement, higher-ed, learners, machine-learning, meta-analysis-systematic-review]
 source_depth: full text
 verified: [citation, numbers]
 ---
-> **Synthesis:** Drnovšek, Avsec and Lovšin Kozina (2026) examine financial literacy in digital and AI-supported educational contexts through a bibliometric analysis and a PRISMA-based systematic review. The bibliometric analysis covers 3,105 Web of Science and Scopus records and maps the field's conceptual structure; a thematic synthesis then examines 29 studies with educational relevance. Methodological quality was assessed with design-specific JBI critical appraisal tools. The findings show that measurement and diagnosis are central to financial literacy research, but their demonstrated contribution is primarily diagnostic rather than interventional. Large-scale testing, technology-based [[assessment|assessment]] and machine-learning-based prediction can identify financial-literacy profiles, areas of weakness and learners who may need additional support. The review notes that reviewed evidence does not yet establish strong intervention effects. The authors also note that financial literacy is shaped by family, school, confidence, reading and mathematical literacy and exposure to digital finance, so a single intervention is unlikely to address the whole construct.
+> **Synthesis:** Drnovšek, Avsec and Lovšin Kozina (2026) examine financial literacy in digital and AI-supported educational contexts through a bibliometric analysis and a PRISMA-based [[meta-analysis-systematic-review|systematic review]]. The bibliometric analysis covers 3,105 Web of Science and Scopus records and maps the field's conceptual structure; a thematic synthesis then examines 29 studies with educational relevance. Methodological quality was assessed with design-specific JBI critical appraisal tools. The findings show that [[educational-measurement|measurement]] and diagnosis are central to financial literacy research, but their demonstrated contribution is primarily diagnostic rather than interventional. Large-scale testing, technology-based [[assessment|assessment]] and [[machine-learning|machine-learning]]-based prediction can identify financial-literacy profiles, areas of weakness and [[learners|learners]] who may need additional support. The review notes that reviewed evidence does not yet establish strong intervention effects. The authors also note that financial literacy is shaped by family, school, confidence, reading and mathematical literacy and exposure to digital finance, so a single intervention is unlikely to address the whole construct.
 
 ## Key Findings
 1. The review combines a bibliometric analysis of 3,105 records with a PRISMA-based synthesis of 29 educationally relevant studies.

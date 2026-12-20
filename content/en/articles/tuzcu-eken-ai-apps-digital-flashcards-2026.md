@@ -1,7 +1,7 @@
 ---
 title: "AI-assisted apps versus retrieval-based digital flashcards: Effects on EFL learners’ receptive vocabulary development"
 created: "2026-12-20T10:36:41-05:00"
-updated: "2026-12-20T10:36:41-05:00"
+updated: "2026-12-20T12:25:00-05:00"
 published: "2026"
 type: article
 authors: ["Derya Tuzcu-Eken"]
@@ -26,11 +26,11 @@ ai_assist:
     role: drafting
     date: "2026-12-20"
     agent: hermes-agent
-connected_concepts: [feedback, language-learning]
+connected_concepts: [feedback, higher-ed, language-learning, learners, learning-gains, usability-research]
 source_depth: full text
 verified: [citation, numbers]
 ---
-> **Synthesis:** Tuzcu-Eken (2026) compares an AI-assisted multimedia vocabulary app with retrieval-based digital flashcards for university EFL learners. The study assigned 128 students from three classes to two experimental groups and a control group. One group used WordUp, an app with multimedia input and AI-supported output activities; another used Quizlet, a retrieval-based flashcard app; the control group received no intervention. Vocabulary tests were administered immediately and after a delay, and 20 students were interviewed about their experience. Both apps produced gains, but the WordUp group outperformed the Quizlet group on both tests. Interviews showed that Quizlet's simplicity and structured review were valued, while WordUp's contextualized multimedia and productive activities were appreciated despite interface and content complexity. The comparison also shows that the app with more features is not automatically easier to use; learning gains and usability need to be assessed together. The authors recommend balancing richness with cognitive readiness. The study's interviews help explain why the two apps were experienced differently.
+> **Synthesis:** Tuzcu-Eken (2026) compares an AI-assisted multimedia vocabulary app with retrieval-based digital flashcards for [[higher-ed|university]] EFL [[learners|learners]]. The study assigned 128 students from three classes to two experimental groups and a control group. One group used WordUp, an app with multimedia input and AI-supported output activities; another used Quizlet, a retrieval-based flashcard app; the control group received no intervention. Vocabulary tests were administered immediately and after a delay, and 20 students were interviewed about their experience. Both apps produced gains, but the WordUp group outperformed the Quizlet group on both tests. Interviews showed that Quizlet's simplicity and structured review were valued, while WordUp's contextualized multimedia and productive activities were appreciated despite interface and content complexity. The comparison also shows that the app with more features is not automatically easier to use; [[learning-gains|learning gains]] and [[usability-research|usability]] need to be assessed together. The authors recommend balancing richness with cognitive readiness. The study's interviews help explain why the two apps were experienced differently.
 
 ## Key Findings
 1. Both the AI-assisted multimedia app and the retrieval-based flashcard app improved receptive vocabulary knowledge.

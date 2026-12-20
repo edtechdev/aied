@@ -1,7 +1,7 @@
 ---
 title: "Artificial intelligence-supported flipped learning in information technology education: quasi-experimental evidence on programming performance, learning autonomy, reflective learning, and digital competence"
 created: "2026-12-20T04:05:00-05:00"
-updated: "2026-12-20T04:05:00-05:00"
+updated: "2026-12-20T12:25:00-05:00"
 published: "2026-08-26"
 type: article
 authors: ["Bach, N. D.", "Le, H. T."]
@@ -24,11 +24,11 @@ ai_assist:
     role: drafting
     date: "2026-12-20"
     agent: hermes-agent
-connected_concepts: [academic-integrity, active-learning, ai-literacy, cognitive-offloading, feedback, generative-ai, information-technology, learning-gains, reflection, scaffolding, self-regulated-learning, self-report-measures, teacher-role]
+connected_concepts: [academic-integrity, active-learning, ai-literacy, cognitive-offloading, cs-education, feedback, generative-ai, higher-ed, information-technology, learning-gains, reflection, rubrics, scaffolding, self-regulated-learning, self-report-measures, teacher-role, undergraduate-education]
 source_depth: full text
 verified: [citation, numbers]
 ---
-> **Synthesis:** Bach and Le (2026) ask whether lecturer-guided, AI-supported flipped learning improves programming outcomes and learning perceptions compared with a traditional flipped classroom. In a non-equivalent groups quasi-experiment, 120 third- and fourth-year [[information-technology]] undergraduates at a Vietnamese university took a Programming Techniques course in two intact classes: one used [[generative-ai]] tools across pre-class preparation, in-class practice, and post-class reflection under lecturer guidance, while the other followed the same flipped sequence without planned AI tasks. After 15 weeks, the AI-supported class scored higher on a rubric-scored programming posttest and reported higher learning autonomy, reflective learning, and digital competence. Interviews with students and lecturers described AI as useful for preparation, debugging feedback, and solution comparison while also raising over-reliance. The authors stress that intact classes and [[self-report-measures|self-report]] items referring to AI activities make these classroom-based group differences, not causal proof.
+> **Synthesis:** Bach and Le (2026) ask whether lecturer-guided, AI-supported flipped learning improves [[cs-education|programming]] outcomes and learning perceptions compared with a traditional flipped classroom. In a non-equivalent groups quasi-experiment, 120 third- and fourth-year [[information-technology]] [[undergraduate-education|undergraduates]] at a Vietnamese [[higher-ed|university]] took a Programming Techniques course in two intact classes: one used [[generative-ai]] tools across pre-class preparation, in-class practice, and post-class [[reflection|reflection]] under lecturer guidance, while the other followed the same flipped sequence without planned AI tasks. After 15 weeks, the AI-supported class scored higher on a [[rubrics|rubric]]-scored programming posttest and reported higher learning autonomy, reflective learning, and digital competence. Interviews with students and lecturers described AI as useful for preparation, debugging [[feedback|feedback]], and solution comparison while also raising over-reliance. The authors stress that intact classes and [[self-report-measures|self-report]] items referring to AI activities make these classroom-based group differences, not causal proof.
 
 ## Key Findings
 1. **The AI-supported class scored higher on the programming posttest.** Both classes took the same rubric-scored assessment without AI access.
@@ -43,7 +43,7 @@ verified: [citation, numbers]
 
 The study ran for 15 weeks at Dong A University in Vietnam, with third- and fourth-year Information Technology students in a Programming Techniques course during the first semester of 2025–2026. Both intact classes of 60 followed the same three-phase sequence — preparation before class, programming practice in class, review after — with the same content, objectives, duration and assessment. Class time for practice and discussion gave both groups the [[active-learning]] structure the authors call flipped learning; the comparison class used lecturer explanation, peer discussion and course materials rather than planned AI tasks.
 
-The AI-supported class additionally used ChatGPT and Quizizz AI for summaries, concept clarification and formative self-assessment; GitHub Copilot only in lecturer-guided coding demonstrations, debugging discussion and comparison of suggestions; and Gemini and ChatGPT for post-class comparison and revision. Copilot was not to be used for pre-class tasks or final assignment solutions. Across the cycle, AI functioned as [[scaffolding]] for preparation, [[feedback]], comparison and revision rather than as an autonomous tutor, and the framework draws on [[self-regulated-learning]] and [[ai-literacy]]. The authors state that the unit of analysis is the instructional design, not any single tool.
+The AI-supported class additionally used ChatGPT and Quizizz AI for summaries, concept clarification and formative self-assessment; GitHub Copilot only in lecturer-guided coding demonstrations, debugging discussion and comparison of suggestions; and Gemini and ChatGPT for post-class comparison and revision. Copilot was not to be used for pre-class tasks or final assignment solutions. Across the cycle, AI functioned as [[scaffolding]] for preparation, Feedback, comparison and revision rather than as an autonomous tutor, and the framework draws on [[self-regulated-learning]] and [[ai-literacy]]. The authors state that the unit of analysis is the instructional design, not any single tool.
 
 ## What the scores and self-reports showed
 
@@ -51,7 +51,7 @@ The classes started close: pretest means were 5.48 and 6.03 on the 10-point rubr
 
 ## What the interviews added
 
-Fifteen students and six lecturers were interviewed for 35–45 minutes in Vietnamese, with structured notes and summarized responses rather than full transcripts; the authors used the interviews to contextualize the scores. Four themes emerged: active learning and personalized preparation, interaction and feedback, digital competence and reflective thinking, and challenges of reliability, integrity and dependence. Students reported that AI shortened waits for explanations; one used ChatGPT to summarize lecture videos and list unclear algorithms to raise in class, and another compared AI suggestions with their own code instead of copying. Lecturers said AI absorbed routine syntax questions and freed time for reasoning and discussion, but reported that some students accepted AI answers too readily and did not fully understand the process. The authors tie this to students' [[ai-literacy]], to [[reflection]] and to [[academic-integrity]] requirements that students explain their code.
+Fifteen students and six lecturers were interviewed for 35–45 minutes in Vietnamese, with structured notes and summarized responses rather than full transcripts; the authors used the interviews to contextualize the scores. Four themes emerged: active learning and personalized preparation, interaction and feedback, digital competence and reflective thinking, and challenges of reliability, integrity and dependence. Students reported that AI shortened waits for explanations; one used ChatGPT to summarize lecture videos and list unclear algorithms to raise in class, and another compared AI suggestions with their own code instead of copying. Lecturers said AI absorbed routine syntax questions and freed time for reasoning and discussion, but reported that some students accepted AI answers too readily and did not fully understand the process. The authors tie this to students' [[ai-literacy]], to Reflection and to [[academic-integrity]] requirements that students explain their code.
 
 ## What the authors do and do not claim
 

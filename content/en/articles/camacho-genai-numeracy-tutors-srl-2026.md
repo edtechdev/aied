@@ -1,7 +1,7 @@
 ---
 title: "Can GenAI numeracy tutors support self-regulated learning?"
 created: "2026-12-20T10:03:00-05:00"
-updated: "2026-12-20T10:03:00-05:00"
+updated: "2026-12-20T12:25:00-05:00"
 published: "2026"
 type: article
 authors: ["Luis Camacho", "Christopher Bridge", "Birgit Loch"]
@@ -26,11 +26,11 @@ ai_assist:
     role: drafting
     date: "2026-12-20"
     agent: hermes-agent
-connected_concepts: [agency, cognitive-offloading, generative-ai, help-seeking, metacognition, scaffolding, self-efficacy, self-regulated-learning, socratic-method]
+connected_concepts: [agency, cognitive-offloading, generative-ai, help-seeking, higher-ed, metacognition, motivation, prompt-engineering, scaffolding, self-assessment, self-efficacy, self-regulated-learning, socratic-method]
 source_depth: full text
 verified: [citation, numbers]
 ---
-> **Synthesis:** Camacho, Bridge and Loch (2026) ask whether students' conversations with two [[generative-ai]] numeracy tutors show evidence of [[self-regulated-learning]] or the [[cognitive-offloading]] the surrounding literature warns about. They applied directed content analysis to 134 transcripts from 77 students at a regional Australian university who used NiNA, a medication-calculation tutor for nursing students, and EdNA, a numeracy tutor for education students, coding the text against Zimmerman and Moylan's three-phase self-regulated learning framework. Evidence was extensive for goal setting, strategic planning, task-specific strategies and [[help-seeking]] — every conversation was an instance of help-seeking — and for the tutors' modeling and positive [[feedback]]. It was thin for [[self-efficacy]], self-evaluation and causal attribution, and absent for goal orientation and self-consequence. The authors read the pattern as student [[agency]] in directing the interaction, and as a prompt-engineering opportunity: elements that surfaced only in trace form might be elicited more consistently. The limit is what a transcript can show. Coding rested on conversation text alone, no pre- and post-measures of self-regulated learning were taken, and the authors present this as early research at one institution.
+> **Synthesis:** Camacho, Bridge and Loch (2026) ask whether students' conversations with two [[generative-ai]] numeracy tutors show evidence of [[self-regulated-learning]] or the [[cognitive-offloading]] the surrounding literature warns about. They applied directed content analysis to 134 transcripts from 77 students at a regional Australian [[higher-ed|university]] who used NiNA, a medication-calculation tutor for nursing students, and EdNA, a numeracy tutor for education students, coding the text against Zimmerman and Moylan's three-phase self-regulated learning framework. Evidence was extensive for goal setting, strategic planning, task-specific strategies and [[help-seeking]] — every conversation was an instance of help-seeking — and for the tutors' modeling and positive [[feedback]]. It was thin for [[self-efficacy]], [[self-assessment|self-evaluation]] and causal attribution, and absent for [[motivation|goal orientation]] and self-consequence. The authors read the pattern as student [[agency]] in directing the interaction, and as a [[prompt-engineering|prompt-engineering]] opportunity: elements that surfaced only in trace form might be elicited more consistently. The limit is what a transcript can show. Coding rested on conversation text alone, no pre- and post-measures of self-regulated learning were taken, and the authors present this as early research at one institution.
 
 ## Key Findings
 

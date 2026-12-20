@@ -1,7 +1,7 @@
 ---
 title: "Accounting for GenAI: mandatory declarations and the attribution of academic authorship in higher education"
 created: "2026-12-20T05:34:00-05:00"
-updated: "2026-12-20T05:34:00-05:00"
+updated: "2026-12-20T12:25:00-05:00"
 published: "2026-12-16"
 type: article
 authors: ["Tyskbo, D."]
@@ -27,11 +27,11 @@ ai_assist:
     role: drafting
     date: "2026-12-20"
     agent: hermes-agent
-connected_concepts: [academic-integrity, ai-use-disclosure, assessment, assessment-validity, generative-ai, hallucination-risk, reflection]
+connected_concepts: [academic-integrity, ai-use-disclosure, assessment, assessment-validity, generative-ai, hallucination-risk, qualitative-research, reflection, summative-assessment, undergraduate-education]
 source_depth: full text
 verified: [citation, numbers]
 ---
-> **Synthesis:** Tyskbo (2026) asks how students account for [[generative-ai]] involvement and construct claims to academic authorship when [[ai-use-disclosure|disclosure]] is compulsory. The study analyzes 46 accounts in mandatory declarations attached to 24 bachelor's theses by 48 students in a Swedish undergraduate social science program, using qualitative document analysis and abductive reflexive thematic analysis informed by accounts theory. Four patterns recur: students position GenAI as subordinate support, reserve consequential scholarly judgment for themselves, describe critical verification, and acknowledge AI's influence while retaining final responsibility. Tyskbo treats the requirement as an institutionalized anticipatory account, submitted before examination rather than in response to suspicion, and names retained epistemic authority as the claim through which students reconcile acknowledged influence with ownership. The limit matters: the declarations show how authorship claims were built, not whether the reported practices occurred, whether disclosures were complete, or whether assessors accepted them. Mandatory declaration organizes accountability for [[academic-integrity]] rather than producing evidence about conduct.
+> **Synthesis:** Tyskbo (2026) asks how students account for [[generative-ai]] involvement and construct claims to academic authorship when [[ai-use-disclosure|disclosure]] is compulsory. The study analyzes 46 accounts in mandatory declarations attached to 24 bachelor's theses by 48 students in a Swedish [[undergraduate-education|undergraduate]] social science program, using [[qualitative-research|qualitative]] document analysis and abductive reflexive thematic analysis informed by accounts theory. Four patterns recur: students position GenAI as subordinate support, reserve consequential scholarly judgment for themselves, describe critical verification, and acknowledge AI's influence while retaining final responsibility. Tyskbo treats the requirement as an institutionalized anticipatory account, submitted before [[summative-assessment|examination]] rather than in response to suspicion, and names retained epistemic authority as the claim through which students reconcile acknowledged influence with ownership. The limit matters: the declarations show how authorship claims were built, not whether the reported practices occurred, whether disclosures were complete, or whether assessors accepted them. Mandatory declaration organizes accountability for [[academic-integrity]] rather than producing evidence about conduct.
 
 ## Key Findings
 

@@ -1,7 +1,7 @@
 ---
 title: "Pre-service Teachers’ AI Usage: The Role of Perceived Usefulness, Subjective Norm, Behavioral Intention, and Self-Efficacy"
 created: "2026-12-20T06:44:00-05:00"
-updated: "2026-12-20T06:44:00-05:00"
+updated: "2026-12-20T12:25:00-05:00"
 published: "2026-11-25"
 type: article
 authors: ["Hoya, F.", "Mah, D.", "Prilop, C. N.", "Jacobsen, L. J.", "Weber, K. E."]
@@ -27,11 +27,11 @@ ai_assist:
     role: drafting
     date: "2026-12-20"
     agent: hermes-agent
-connected_concepts: [ai-literacy, generative-ai, self-efficacy, self-report-measures, social-norms-ai-use, teacher-education, technology-acceptance-model, theory-of-planned-behavior]
+connected_concepts: [ai-literacy, generative-ai, higher-ed, self-efficacy, self-report-measures, social-norms-ai-use, teacher-education, teacher-role, technology-acceptance-model, theory-of-planned-behavior]
 source_depth: full text
 verified: [citation, numbers]
 ---
-> **Synthesis:** Hoya et al. (2026) ask which beliefs are associated with how much pre-service teachers in [[teacher-education]] actually use [[generative-ai|AI tools]], rather than only whether they intend to. In a cross-sectional survey of 931 pre-service teachers at 21 universities in Germany, they integrated the [[theory-of-planned-behavior]] with the [[technology-acceptance-model]] and estimated a structural equation model on 909 participants with complete covariate data. Perceived usefulness, [[social-norms-ai-use|subjective norm]] and AI-specific [[self-efficacy]] were each associated with behavioral intention, which together with self-efficacy was associated with self-reported weekly use; self-efficacy also showed an indirect association with use through intention. The authors report that their predictors explained 71% of the variance in intention but 26% of the variance in weekly use, and that participants on average used AI tools for less than one hour per week. Because the design is cross-sectional and every measure is self-reported, the study maps beliefs that covary with use in this sample; it cannot establish what changes over time or what causes what.
+> **Synthesis:** Hoya et al. (2026) ask which beliefs are associated with how much pre-service [[teacher-role|teachers]] in [[teacher-education]] actually use [[generative-ai|AI tools]], rather than only whether they intend to. In a cross-sectional survey of 931 pre-service teachers at 21 [[higher-ed|universities]] in Germany, they integrated the [[theory-of-planned-behavior]] with the [[technology-acceptance-model]] and estimated a structural equation model on 909 participants with complete covariate data. Perceived usefulness, [[social-norms-ai-use|subjective norm]] and AI-specific [[self-efficacy]] were each associated with behavioral intention, which together with self-efficacy was associated with [[self-report-measures|self-reported]] weekly use; self-efficacy also showed an indirect association with use through intention. The authors report that their predictors explained 71% of the variance in intention but 26% of the variance in weekly use, and that participants on average used AI tools for less than one hour per week. Because the design is cross-sectional and every measure is self-reported, the study maps beliefs that covary with use in this sample; it cannot establish what changes over time or what causes what.
 
 ## Key Findings
 1. **AI use was infrequent.** On average, pre-service teachers reported spending less than one hour per week using AI tools.
@@ -46,7 +46,7 @@ verified: [citation, numbers]
 
 Participants were 931 pre-service teachers from 21 universities in Germany: 192 men, 729 women, 7 identifying as diverse and 3 with missing gender data. Of these, 626 were enrolled in primary-education degrees, 58 in special education, 50 in lower secondary, 88 in secondary and 105 in vocational teaching programs; 4 had missing program data. Participants were on average in their fourth semester; 274 had no prior teaching experience, 487 had completed school practical phases and 131 had taught independently. Because 22 cases had missing covariate data, the structural model used 909 participants.
 
-The survey used six-point scales for perceived usefulness (four items), self-efficacy (four items), behavioral intention (three items) and subjective norm (two items), plus a single [[self-report-measures|self-report]] item for average weekly AI use, ranging from none to 15 hours or more. Use averaged in the below-one-hour band. The measure says nothing about which tools participants used, for what purpose or with what pedagogical quality.
+The survey used six-point scales for perceived usefulness (four items), self-efficacy (four items), behavioral intention (three items) and subjective norm (two items), plus a single self-report item for average weekly AI use, ranging from none to 15 hours or more. Use averaged in the below-one-hour band. The measure says nothing about which tools participants used, for what purpose or with what pedagogical quality.
 
 ## Which beliefs travel with use
 

@@ -1,7 +1,7 @@
 ---
 title: "Automated skills orchestration: Teaching agentic AI architecture through deterministic execution frameworks"
 created: "2026-12-19T10:21:21-05:00"
-updated: "2026-12-19T10:21:21-05:00"
+updated: "2026-12-20T12:25:00-05:00"
 type: article
 authors: ["Marshall, B.", "Cardon, P.", "Fowler, B."]
 published: "2026"
@@ -31,7 +31,7 @@ ai_assist:
     agent: hermes-agent
 ---
 
-> **Synthesis:** Marshall, Cardon, and Fowler (2026) propose a three-layer skills architecture for teaching [[agentic-ai|agentic AI]] in information systems programs: a Directive layer of Markdown standard operating procedures, an Orchestration layer where a [[llm|large language model]] makes decisions, and an Execution layer of deterministic Python that handles computation, API calls, and data processing. Their argument is that agentic AI systems must separate probabilistic reasoning from deterministic operations, because LLMs are stochastic while business processes require reproducibility. They apply the framework across database management, accounting, business intelligence, and project management, and describe a progressive curriculum in which students move from using instructor-built skills to modifying them to architecting new ones. The paper is a conceptual framework informed by practitioner methodology; it reports no empirical evaluation and proposes a quasi-experimental design for future work.
+> **Synthesis:** Marshall, Cardon, and Fowler (2026) propose a three-layer skills architecture for teaching [[agentic-ai|agentic AI]] in information systems programs: a Directive layer of Markdown standard operating procedures, an Orchestration layer where a [[llm|large language model]] makes decisions, and an Execution layer of deterministic Python that handles computation, API calls, and data processing. Their argument is that agentic AI systems must separate probabilistic reasoning from deterministic operations, because LLMs are stochastic while business processes require reproducibility. They apply the framework across database management, accounting, business intelligence, and project management, and describe a progressive [[curriculum-design|curriculum]] in which students move from using [[teacher-role|instructor]]-built skills to modifying them to architecting new ones. The paper is a conceptual framework informed by practitioner methodology; it reports no empirical evaluation and proposes a quasi-experimental design for future work.
 
 *This is a conceptual pedagogical framework with no empirical data; its claims about learning outcomes await the evaluation design the authors propose.*
 

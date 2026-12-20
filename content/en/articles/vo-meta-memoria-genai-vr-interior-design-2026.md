@@ -6,7 +6,7 @@ published: "2026"
 doi: "10.14434/ijdl.v17i3.42952"
 source_url: "https://doi.org/10.14434/ijdl.v17i3.42952"
 created: "2026-12-18T06:05:00-05:00"
-updated: "2026-12-18T06:05:00-05:00"
+updated: "2026-12-20T12:25:00-05:00"
 type: article
 sources: ['raw/papers/vo-meta-memoria-genai-vr-interior-design-2026.md']
 source_depth: full text
@@ -30,7 +30,7 @@ ai_assist:
 verified: [citation, numbers]
 ---
 
-> **Synthesis:** Vo (2026) designed Meta Memoria, a 15-week studio in an undergraduate [[design-education|interior design program]] at a research-intensive US university, where 15 juniors and seniors each built a memorial for a historic campus chapel while learning two technologies in sequence. In P1, five weeks of team-based work, students curated images of a chosen designer and fine-tuned a [[generative-ai|custom generative model]] to widen their early concept exploration. In P2, ten weeks of individual work, they moved into [[virtual-and-augmented-reality|virtual reality]] to judge a scoped part of their design from an immersive first-person view. Vo placed the two tools using Goel's design problem space: generative models for lateral [[creativity|creative]] exploration, immersive models for vertical spatial evaluation. All five teams succeeded in training a working custom model, but what they produced with it varied, and VR completion was uneven. Vo reports the case through [[rubrics|rubric scores]], design artifacts, and [[reflection|student reflections]]; she argues it is precedent, not a demonstration of efficacy.
+> **Synthesis:** Vo (2026) designed Meta Memoria, a 15-week studio in an [[undergraduate-education|undergraduate]] [[design-education|interior design program]] at a research-intensive US [[higher-ed|university]], where 15 juniors and seniors each built a memorial for a historic campus chapel while learning two technologies in sequence. In P1, five weeks of team-based work, students curated images of a chosen designer and fine-tuned a [[generative-ai|custom generative model]] to widen their early concept exploration. In P2, ten weeks of individual work, they moved into [[virtual-and-augmented-reality|virtual reality]] to judge a scoped part of their design from an immersive first-person view. Vo placed the two tools using Goel's design problem space: generative models for lateral [[creativity|creative]] exploration, immersive models for vertical spatial evaluation. All five teams succeeded in training a working custom model, but what they produced with it varied, and VR completion was uneven. Vo reports the case through [[rubrics|rubric scores]], design artifacts, and [[reflection|student reflections]]; she argues it is precedent, not a demonstration of efficacy.
 
 *(Design case: one studio, one instructor, no comparison group or pre/post measure; evidence is observation, rubric-scored artifacts, and student questionnaires.)*
 

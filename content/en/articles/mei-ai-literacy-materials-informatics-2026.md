@@ -1,7 +1,7 @@
 ---
 title: "A workflow-aligned framework for AI literacy in materials-informatics education: scientific judgment, equity, and curriculum design"
 created: "2026-12-20T10:47:06-05:00"
-updated: "2026-12-20T10:47:06-05:00"
+updated: "2026-12-20T12:25:00-05:00"
 published: "2026"
 type: article
 authors: ["Dongming Mei", "Katherine Moore", "Ben Sayler"]
@@ -25,11 +25,11 @@ ai_assist:
     role: drafting
     date: "2026-12-20"
     agent: hermes-agent
-connected_concepts: [cognitive-offloading, higher-ed, science-education, stem-education]
+connected_concepts: [ai-education, cognitive-offloading, cognitive-surrender, curriculum-design, ethics, feedback, higher-ed, learning-gains, physics-education, science-education, stem-education]
 source_depth: full text
 verified: [citation, numbers]
 ---
-> **Synthesis:** Mei, Moore and Sayler (2026) present a conceptual analysis of [[ai-literacy|AI literacy]] for materials-informatics education. They argue that AI education for AI-powered materials discovery must move beyond tool access and surface-level generative use toward a workflow-aligned model. The framework connects AI literacy to core materials-informatics competencies: data provenance, domain-specific featurization, model validation, uncertainty quantification, physics-informed reasoning, reproducibility and experimental feedback. It also advances an outcome-oriented [[equity-in-ai-education|equity]] perspective that evaluates not only access and participation but comparable learning gains, transfer, confidence calibration, persistence and research readiness across student subgroups. The article synthesizes evidence, identifies cognitive and ethical risks such as offloading and cognitive surrender, and proposes a dual-track curriculum model with implementation recommendations and testable propositions. The authors also argue that AI literacy should be judged by what students can do in research tasks, not by whether they have completed a tool tutorial. The dual-track curriculum is intended to serve both general students and more specialized computational pathways.
+> **Synthesis:** Mei, Moore and Sayler (2026) present a conceptual analysis of [[ai-literacy|AI literacy]] for materials-informatics education. They argue that [[ai-education|AI education]] for AI-powered materials discovery must move beyond tool access and surface-level generative use toward a workflow-aligned model. The framework connects AI literacy to core materials-informatics competencies: data provenance, domain-specific featurization, model validation, uncertainty quantification, [[physics-education|physics]]-informed reasoning, reproducibility and experimental [[feedback|feedback]]. It also advances an outcome-oriented [[equity-in-ai-education|equity]] perspective that evaluates not only access and participation but comparable [[learning-gains|learning gains]], transfer, confidence calibration, persistence and research readiness across student subgroups. The article synthesizes evidence, identifies cognitive and [[ethics|ethical]] risks such as offloading and [[cognitive-surrender|cognitive surrender]], and proposes a dual-track [[curriculum-design|curriculum]] model with implementation recommendations and testable propositions. The authors also argue that AI literacy should be judged by what students can do in research tasks, not by whether they have completed a tool tutorial. The dual-track curriculum is intended to serve both general students and more specialized computational pathways.
 
 ## Key Findings
 1. AI literacy in materials informatics must be aligned with the research workflow, not taught as a standalone tool.

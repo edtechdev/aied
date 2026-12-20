@@ -1,7 +1,7 @@
 ---
 title: "Associations of metacognition, self-directed learning ability, and AI literacy with academic achievement among university students predominantly enrolled in health-related majors: a cross-sectional study"
 created: "2026-12-20T12:05:00-05:00"
-updated: "2026-12-20T12:05:00-05:00"
+updated: "2026-12-20T12:25:00-05:00"
 published: "2026"
 type: article
 authors: ["Han-Mook Choi", "Ha-Kyeong Jo", "Young-Hun Kim", "Jung-Hee Park"]
@@ -26,11 +26,11 @@ ai_assist:
     role: drafting
     date: "2026-12-20"
     agent: hermes-agent
-connected_concepts: [ai-literacy, metacognition, self-directed-learning]
+connected_concepts: [ai-literacy, higher-ed, learning-gains, limitations-in-aied-research, metacognition, self-directed-learning, self-report-measures, undergraduate-education]
 source_depth: full text
 verified: [citation, numbers]
 ---
-> **Synthesis:** Choi, Jo, Kim and Park (2026) examined whether [[metacognition]], [[self-directed-learning]] ability and [[ai-literacy]] are associated with academic achievement among Korean university students. A cross-sectional survey collected data from 175 undergraduates at 11 universities; most were in health-related majors. Achievement was self-reported GPA. Metacognition and self-directed learning ability were positively correlated with GPA, while AI literacy was not. In an adjusted model, age, AI-related course experience and self-directed learning ability were independently associated with GPA; metacognition and AI literacy were not. The adjusted model explained a modest share of the variance. The study identifies self-directed learning as the only examined learner competency that remained associated with GPA after adjustment, while cautioning that the design cannot support causal or mediational claims. For [[ai-literacy]] and [[self-directed-learning]], it is a useful negative result: declared AI literacy did not predict grades in this sample. The largest limitation is the design: self-reported GPA and a cross-sectional survey cannot reveal whether self-directed learning or AI literacy develops over time.
+> **Synthesis:** Choi, Jo, Kim and Park (2026) examined whether [[metacognition]], [[self-directed-learning]] ability and [[ai-literacy]] are associated with [[learning-gains|academic achievement]] among Korean university students. A cross-sectional survey collected data from 175 [[undergraduate-education|undergraduates]] at 11 [[higher-ed|universities]]; most were in health-related majors. Achievement was [[self-report-measures|self-reported]] GPA. Metacognition and self-directed learning ability were positively correlated with GPA, while AI literacy was not. In an adjusted model, age, AI-related course experience and self-directed learning ability were independently associated with GPA; metacognition and AI literacy were not. The adjusted model explained a modest share of the variance. The study identifies self-directed learning as the only examined learner competency that remained associated with GPA after adjustment, while cautioning that the design cannot support causal or mediational claims. For [[ai-literacy]] and [[self-directed-learning]], it is a useful negative result: declared AI literacy did not predict grades in this sample. The largest [[limitations-in-aied-research|limitation]] is the design: self-reported GPA and a cross-sectional survey cannot reveal whether self-directed learning or AI literacy develops over time.
 
 ## Key Findings
 1. The survey included 175 undergraduates from 11 universities in the Republic of Korea; most were health-related majors.

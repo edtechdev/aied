@@ -1,7 +1,7 @@
 ---
 title: "What should students not yet delegate to AI? Toward a theory of cognitive delegation boundaries in higher education"
 created: "2026-12-20T10:47:06-05:00"
-updated: "2026-12-20T10:47:06-05:00"
+updated: "2026-12-20T12:25:00-05:00"
 published: "2026"
 type: article
 authors: ["Walid Salameh"]
@@ -25,12 +25,12 @@ ai_assist:
     role: drafting
     date: "2026-12-20"
     agent: hermes-agent
-connected_concepts: [assessment, cognitive-offloading, higher-ed, self-regulated-learning]
+connected_concepts: [assessment, cognitive-offloading, higher-ed, learning-theories, motivation, qualitative-research, reflection, self-determination-theory, self-regulated-learning, trust]
 source_depth: full text
 verified: [citation, numbers]
 foundations: [cognitive-offloading]
 ---
-> **Synthesis:** Salameh (2026) asks which academic tasks students should not yet delegate to [[generative-ai|generative AI]]. The qualitative critical review synthesizes 31 purposively identified sources from cognitive science, automation and trust theory, learning theory, self-determination theory, and empirical studies of generative AI in higher education. The central problem is what the author calls verification circularity: a student cannot reliably check an AI output on a skill they have not yet developed, because checking requires the competence being outsourced. Building on that problem and on automation-delegation theory, the paper proposes the [[cognitive-offloading|Cognitive Delegation Boundary]] Framework. It classifies a task for a given learner along two dimensions—skill-formation value and verification independence—and yields four zones: freely delegate, delegate with caution, delegate with reflection, and do not delegate yet. The paper also connects the framework to self-determination and trust theory, arguing that delegation is a motivational and relational act as well as a cognitive one. The paper offers a research agenda.
+> **Synthesis:** Salameh (2026) asks which academic tasks students should not yet delegate to [[generative-ai|generative AI]]. The [[qualitative-research|qualitative]] critical review synthesizes 31 purposively identified sources from cognitive science, automation and [[trust|trust]] theory, [[learning-theories|learning theory]], [[self-determination-theory|self-determination theory]], and empirical studies of generative AI in [[higher-ed|higher education]]. The central problem is what the author calls verification circularity: a student cannot reliably check an AI output on a skill they have not yet developed, because checking requires the competence being outsourced. Building on that problem and on automation-delegation theory, the paper proposes the [[cognitive-offloading|Cognitive Delegation Boundary]] Framework. It classifies a task for a given learner along two dimensions—skill-formation value and verification independence—and yields four zones: freely delegate, delegate with caution, delegate with [[reflection|reflection]], and do not delegate yet. The paper also connects the framework to self-determination and trust theory, arguing that delegation is a [[motivation|motivational]] and relational act as well as a cognitive one. The paper offers a research agenda.
 
 ## Key Findings
 1. The paper identifies verification circularity as a central problem: students cannot check an AI output on a skill they have not developed.
@@ -46,7 +46,7 @@ Much of higher education's response to generative AI asks whether a student may 
 The framework responds by treating delegation as developmental rather than as a binary policy. A task high in verification independence and low in skill-formation value can be freely delegated; a task central to the student's learning and hard to verify independently belongs in the "do not delegate yet" zone. That does not mean students should never use AI. It means the educational question is which part of the task should remain with the learner, and whether the assignment distinguishes the delegable parts from the learning-critical ones. This connects to [[cognitive-offloading]] and [[self-regulated-learning]]: the risk is not tool use but a pattern in which the student outsources the thinking that would build judgment.
 
 ## What the framework would need to be tested
-For [[assessment]] design, the framework suggests that instructors should identify the cognitive work they want to see and protect it. An essay assignment can allow AI for brainstorming, editing or translation while requiring students to defend their sources and reasoning in class. A problem set can allow a model to check a final calculation while requiring an independently written derivation or explanation. The two axes are useful because they make the distinction explicit and can be applied to a specific task and a specific learner. For [[higher-ed]], the framework also raises a policy question: a general permission statement cannot capture the developmental differences between first-year and capstone students or between a core course and an elective.
+For [[assessment]] design, the framework suggests that instructors should identify the cognitive work they want to see and protect it. An essay assignment can allow AI for brainstorming, editing or translation while requiring students to defend their sources and reasoning in class. A problem set can allow a model to check a final calculation while requiring an independently written derivation or explanation. The two axes are useful because they make the distinction explicit and can be applied to a specific task and a specific learner. For Higher Education, the framework also raises a policy question: a general permission statement cannot capture the developmental differences between first-year and capstone students or between a core course and an elective.
 
 The paper is a review and conceptual synthesis, not a test of the framework. The 31 sources were purposively identified, and the four zones have not been validated with student outcome data. The empirical studies the author cites suggest that heavy AI use is associated with reduced effort and some weaker performance, but the review does not establish lasting effects on learning. The framework's value is therefore as a design and research tool: it gives instructors a way to specify what should not be delegated and gives researchers testable hypotheses about which tasks belong in each zone.
 

@@ -1,7 +1,7 @@
 ---
 title: "Enhancing pre-service teachers' GenAI literacy and teaching self-efficacy through teacher-guided GenAI use: a quasi-experimental study"
 created: "2026-12-20T04:05:00-05:00"
-updated: "2026-12-20T04:05:00-05:00"
+updated: "2026-12-20T12:25:00-05:00"
 published: "2026-10-13"
 type: article
 authors: ["Wang, X.", "Chen, C.", "Li, S."]
@@ -26,11 +26,11 @@ ai_assist:
     role: drafting
     date: "2026-12-20"
     agent: hermes-agent
-connected_concepts: [ai-literacy, generative-ai, prompt-engineering, scaffolding, self-efficacy, teacher-education]
+connected_concepts: [ai-literacy, generative-ai, higher-ed, prompt-engineering, scaffolding, self-directed-learning, self-efficacy, teacher-education, teacher-role]
 source_depth: full text
 verified: [citation, numbers]
 ---
-> **Synthesis:** Wang et al. (2026) asked whether teacher-guided use of [[generative-ai|generative AI]] develops pre-service teachers' [[ai-literacy|GenAI literacy]] and [[self-efficacy|teaching self-efficacy]] more than self-directed use or traditional instruction. In a quasi-experimental pretest-posttest design at one Chinese [[teacher-education|teacher education]] college, 102 pre-service teachers in intact classes were assigned to a teacher-guided group, a self-directed group, or a no-GenAI comparison group; all three studied the same course content with the same instructor, and only the presence and structure of GenAI use differed. After controlling for pretest scores, the teacher-guided group scored higher than both other groups on a GenAI literacy test and on a self-efficacy scale, while self-directed use did not differ from traditional instruction on either outcome. Interviews with participants described prompt design, output evaluation, and revision as the practices that distinguished the guided condition. Because classes rather than individuals were assigned and the study ran at a single institution, the authors present the results as preliminary evidence about structured guidance, not tool access.
+> **Synthesis:** Wang et al. (2026) asked whether teacher-guided use of [[generative-ai|generative AI]] develops pre-service teachers' [[ai-literacy|GenAI literacy]] and [[self-efficacy|teaching self-efficacy]] more than [[self-directed-learning|self-directed]] use or traditional instruction. In a quasi-experimental pretest-posttest design at one Chinese [[teacher-education|teacher education]] [[higher-ed|college]], 102 pre-service teachers in intact classes were assigned to a teacher-guided group, a self-directed group, or a no-GenAI comparison group; all three studied the same course content with the same [[teacher-role|instructor]], and only the presence and structure of GenAI use differed. After controlling for pretest scores, the teacher-guided group scored higher than both other groups on a GenAI literacy test and on a self-efficacy scale, while self-directed use did not differ from traditional instruction on either outcome. Interviews with participants described [[prompt-engineering|prompt design]], output evaluation, and revision as the practices that distinguished the guided condition. Because classes rather than individuals were assigned and the study ran at a single institution, the authors present the results as preliminary evidence about structured guidance, not tool access.
 
 ## Key Findings
 
@@ -56,7 +56,7 @@ For Teaching Self-efficacy the effect was significant but smaller, F(2, 98) = 4.
 
 ## Guided practice, evaluative literacy, and confidence
 
-The interviews give the numbers a mechanism the design cannot. Traditional-group students relied on textbooks, lesson-plan examples, public-lesson videos, and peer discussion; their comments on GenAI benefits and risks were expectations, not experience. Self-directed students generated lesson-plan outlines, questions, introductions, activities, and explanations, and sometimes recognized unsuitable output — content too hard for primary pupils, or templates not adapted to pupils' progression. They rarely described systematic revision criteria; [[prompt-engineering|prompt design]] was a recurring obstacle, with trial and error and uneven awareness of privacy, copyright, and academic integrity.
+The interviews give the numbers a mechanism the design cannot. Traditional-group students relied on textbooks, lesson-plan examples, public-lesson videos, and peer discussion; their comments on GenAI benefits and risks were expectations, not experience. Self-directed students generated lesson-plan outlines, questions, introductions, activities, and explanations, and sometimes recognized unsuitable output — content too hard for primary pupils, or templates not adapted to pupils' progression. They rarely described systematic revision criteria; prompt design was a recurring obstacle, with trial and error and uneven awareness of privacy, copyright, and academic integrity.
 
 Teacher-guided students described more explicit procedures: they evaluated outputs against curriculum standards, pupils' age characteristics, and lesson objectives; specified grade level, objectives, duration, and interaction formats; and screened for cognitive suitability, logical flaws, and knowledge errors. Their confidence was tied to prompt strategies, output screening, revision, and teacher feedback, but stayed task-specific: one guided student was more confident about lesson planning than public lessons or unexpected problems. The authors note that interview data cannot establish a causal mechanism.
 

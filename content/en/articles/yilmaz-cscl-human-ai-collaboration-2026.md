@@ -1,7 +1,7 @@
 ---
 title: "From computer-supported collaborative learning to human–AI collaboration: CSCL research in fifty years of Computers & Education"
 created: "2026-12-20T10:03:00-05:00"
-updated: "2026-12-20T10:03:00-05:00"
+updated: "2026-12-20T12:25:00-05:00"
 published: "2026"
 type: article
 authors: ["Ramazan Yilmaz", "Fatma Gizem Karaoglan Yilmaz"]
@@ -26,11 +26,11 @@ ai_assist:
     role: drafting
     date: "2026-12-20"
     agent: hermes-agent
-connected_concepts: [activity-theory-aied, cognitive-offloading, collaborative-learning, design-based-research, generative-ai, group-work, human-ai-collaboration, learning-analytics]
+connected_concepts: [activity-theory-aied, cognitive-offloading, collaborative-learning, design-based-research, generative-ai, group-work, higher-ed, human-ai-collaboration, learning-analytics, meta-analysis-systematic-review]
 source_depth: full text
 verified: [citation, numbers]
 ---
-> **Synthesis:** Yilmaz and Karaoglan Yilmaz (2026) reconstruct the history of [[collaborative-learning|computer-supported collaborative learning]] (CSCL) in *Computers & Education* and ask how [[generative-ai|generative AI]] is entering it. A PRISMA screen of record databases selected 501 CSCL articles published between 1995 and April 2026; OpenAlex citation data were combined with manual coding of focus, method, context and outcomes. The review finds a field that moved from early conceptual work to methodologically diverse empirical study, with [[learning-analytics]] and process analytics increasingly used, a strong concentration in higher education and small groups, and Taiwan and the United States as the leading contributors. Publication output peaked in 2010–2014 and declined afterward while citation accumulation remained substantial. Thirteen articles focus on GenAI, none before 2025, and they place AI as a co-creator or coach rather than a mediating tool. The authors present this as an extension toward [[human-ai-collaboration|human–human–AI collaboration]] rather than an established paradigm, and they note that formal coding reliability was not established and the corpus is one journal.
+> **Synthesis:** Yilmaz and Karaoglan Yilmaz (2026) reconstruct the history of [[collaborative-learning|computer-supported collaborative learning]] (CSCL) in *Computers & Education* and ask how [[generative-ai|generative AI]] is entering it. A [[meta-analysis-systematic-review|PRISMA]] screen of record databases selected 501 CSCL articles published between 1995 and April 2026; OpenAlex citation data were combined with manual coding of focus, method, context and outcomes. The review finds a field that moved from early conceptual work to methodologically diverse empirical study, with [[learning-analytics]] and process analytics increasingly used, a strong concentration in [[higher-ed|higher education]] and small groups, and Taiwan and the United States as the leading contributors. Publication output peaked in 2010–2014 and declined afterward while citation accumulation remained substantial. Thirteen articles focus on GenAI, none before 2025, and they place AI as a co-creator or coach rather than a mediating tool. The authors present this as an extension toward [[human-ai-collaboration|human–human–AI collaboration]] rather than an established paradigm, and they note that formal coding reliability was not established and the corpus is one journal.
 
 ## Key Findings
 

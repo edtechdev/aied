@@ -1,7 +1,7 @@
 ---
 title: "Integrating Generative Artificial Intelligence in Science Education: An Investigation of Primary School Teachers’ Perceived Readiness and Views on Their Teaching Practices"
 created: "2026-12-19T10:21:21-05:00"
-updated: "2026-12-19T10:21:21-05:00"
+updated: "2026-12-20T12:25:00-05:00"
 type: article
 authors: ["Batzos, A.", "Peikos, G.", "Zoupidis, A.", "Markos, A."]
 published: "2026-11-26"
@@ -31,7 +31,7 @@ ai_assist:
     agent: hermes-agent
 ---
 
-> **Synthesis:** Batzos, Peikos, Zoupidis, and Markos (2026) examine how ready future and in-service primary school teachers in Greece feel to use [[generative-ai|generative AI]] in [[science-education|science education]]. A convergent mixed-methods design combined a [[technology-acceptance-model|Technology Acceptance Model]]-informed questionnaire with 319 future and in-service teachers and semi-structured interviews with 18. Participants reported moderately positive attitudes and moderate self-assessed competence, but rated their [[professional-training|training]] below the scale midpoint and agreed that considerable barriers exist. In interviews, respondents mainly described GenAI as a tool for teacher preparation such as lesson planning, and raised mostly domain-general opportunities and concerns; science-specific affordances and risks were mentioned by only a few. The authors argue that [[teacher-ai-competency|teacher AI competency]] and professional development need to address subject-specific uses, evaluation of generated content, and experiment design.
+> **Synthesis:** Batzos, Peikos, Zoupidis, and Markos (2026) examine how ready future and in-service [[primary-education|primary school]] [[teacher-role|teachers]] in Greece feel to use [[generative-ai|generative AI]] in [[science-education|science education]]. A convergent [[mixed-methods-research|mixed-methods]] design combined a [[technology-acceptance-model|Technology Acceptance Model]]-informed questionnaire with 319 future and in-service teachers and semi-structured interviews with 18. Participants reported moderately positive attitudes and moderate self-assessed competence, but rated their [[professional-training|training]] below the scale midpoint and agreed that considerable barriers exist. In interviews, respondents mainly described GenAI as a tool for teacher preparation such as lesson planning, and raised mostly domain-general opportunities and concerns; science-specific affordances and risks were mentioned by only a few. The authors argue that [[teacher-ai-competency|teacher AI competency]] and professional development need to address subject-specific uses, evaluation of generated content, and experiment design.
 
 ## Key Findings
 

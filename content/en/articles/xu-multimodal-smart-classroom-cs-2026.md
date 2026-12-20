@@ -1,7 +1,7 @@
 ---
 title: "Construction and Practice of a Multimodal Vision-Enabled Smart Classroom for Computer Science Education in Higher Education"
 created: "2026-12-19T10:21:21-05:00"
-updated: "2026-12-19T10:21:21-05:00"
+updated: "2026-12-20T12:25:00-05:00"
 type: article
 authors: ["Xu, X.", "Qin, W.", "Shen, S.", "Zhang, Z.", "Maaliw, R. R."]
 published: "2026-11-17"
@@ -31,7 +31,7 @@ ai_assist:
     agent: hermes-agent
 ---
 
-> **Synthesis:** Xu, Qin, Shen, Zhang, and Maaliw (2026) design and prototype a [[multimodal]] vision-enabled smart classroom framework for [[cs-education|computer science education]] in higher education. The framework combines RGB and depth video, facial landmarks, posture, hand-raising events, learning-management-system logs, code-operation traces, and quiz responses into feature vectors with missing-modality masks. A temporal encoder and attention-based fusion model estimate engagement, confusion, interaction intensity, and intervention priority, and a teacher-facing dashboard supports pre-class diagnosis, in-class regulation, and post-class reflection. Validation uses public engagement and facial-expression datasets plus a simulated Operating Systems teaching case. The authors report gains in engagement-state recognition, valid-frame coverage, and event detection, while describing the work as prototype-level validation that does not replace teacher judgment. No consent-approved classroom video was collected, and future field deployment is proposed.
+> **Synthesis:** Xu, Qin, Shen, Zhang, and Maaliw (2026) design and prototype a [[multimodal]] vision-enabled smart classroom framework for [[cs-education|computer science education]] in [[higher-ed|higher education]]. The framework combines RGB and depth video, facial landmarks, posture, hand-raising events, learning-management-system logs, code-operation traces, and quiz responses into feature vectors with missing-modality masks. A temporal encoder and attention-based fusion model estimate engagement, confusion, interaction intensity, and intervention priority, and a teacher-facing dashboard supports pre-class diagnosis, in-class [[regulation|regulation]], and post-class [[reflection|reflection]]. Validation uses public engagement and facial-expression datasets plus a simulated Operating Systems teaching case. The authors report gains in engagement-state recognition, valid-frame coverage, and event detection, while describing the work as prototype-level validation that does not replace teacher judgment. No consent-approved classroom video was collected, and future field deployment is proposed.
 
 *This is a prototype system and simulation study; it reports technical validation on public datasets and a simulated teaching case, not learning outcomes from a real classroom.*
 

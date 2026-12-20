@@ -1,7 +1,7 @@
 ---
 title: "Technology acceptance of artificial intelligence for cognitive assessment in autism spectrum disorder: a structural equation modeling approach with robustness and predictive analytics"
 created: "2026-12-20T11:22:00-05:00"
-updated: "2026-12-20T11:22:00-05:00"
+updated: "2026-12-20T12:25:00-05:00"
 published: "2026"
 type: article
 authors: ["Faisal Al Shraah", "Ahmad Khaled Mohammad Khazaleh", "Ayed Melhem", "Ekhlas Nawaf Albari"]
@@ -25,11 +25,11 @@ ai_assist:
     role: drafting
     date: "2026-12-20"
     agent: hermes-agent
-connected_concepts: [assessment, ethics, special-education, teacher-education]
+connected_concepts: [assessment, ethics, qualitative-research, special-education, teacher-education]
 source_depth: full text
 verified: [citation, numbers]
 ---
-> **Synthesis:** Al Shraah et al. (2026) examine healthcare and education professionals' perceptions of AI-based versus traditional cognitive [[assessment|assessment]] for autism spectrum disorder. The study uses a multi-method analytical framework, with a final sample of 77 participants after three outliers were removed. The analysis integrates partial least squares structural equation modeling, fuzzy-set qualitative comparative analysis, PLSpredict and robustness analyses. Participants perceived AI-based assessment as more accurate, time-efficient and user-friendly than traditional assessment. Perceived accuracy significantly predicted AI acceptance, and ease of use partially mediated the accuracy–acceptance relationship. Prior AI exposure and professional role influenced the relationships examined, and fsQCA identified three configurations associated with high AI acceptance. The authors also argue that perceived accuracy and ease of use are important implementation factors, but they caution that acceptance is not the same as clinical validity. The study calls for further validation of AI-based assessment in autism. The findings should be interpreted as perceptions from a small professional sample.
+> **Synthesis:** Al Shraah et al. (2026) examine healthcare and education professionals' perceptions of AI-based versus traditional cognitive [[assessment|assessment]] for autism spectrum disorder. The study uses a multi-method analytical framework, with a final sample of 77 participants after three outliers were removed. The analysis integrates partial least squares structural equation modeling, fuzzy-set [[qualitative-research|qualitative]] comparative analysis, PLSpredict and robustness analyses. Participants perceived AI-based assessment as more accurate, time-efficient and user-friendly than traditional assessment. Perceived accuracy significantly predicted AI acceptance, and ease of use partially mediated the accuracy–acceptance relationship. Prior AI exposure and professional role influenced the relationships examined, and fsQCA identified three configurations associated with high AI acceptance. The authors also argue that perceived accuracy and ease of use are important implementation factors, but they caution that acceptance is not the same as clinical validity. The study calls for further validation of AI-based assessment in autism. The findings should be interpreted as perceptions from a small professional sample.
 
 ## Key Findings
 1. Professionals perceived AI-based cognitive assessment as more accurate, time-efficient and user-friendly than traditional assessment.

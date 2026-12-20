@@ -1,7 +1,7 @@
 ---
 title: "Storytelling and educational robotics in literature education: a quasi-experimental study"
 created: "2026-12-20T04:05:00-05:00"
-updated: "2026-12-20T04:05:00-05:00"
+updated: "2026-12-20T12:25:00-05:00"
 published: "2026-07-15"
 type: article
 authors: ["Palioura, M.", "Sapounidis, T.", "Vaiopoulou, J."]
@@ -25,11 +25,11 @@ ai_assist:
     role: drafting
     date: "2026-12-20"
     agent: hermes-agent
-connected_concepts: [cognitive-load-theory, collaborative-learning, constructivist, educational-robotics, embodied-learning, experiential-learning, scaffolding, storytelling-in-education]
+connected_concepts: [cognitive-load-theory, collaborative-learning, constructivist, cs-education, educational-robotics, embodied-learning, experiential-learning, scaffolding, secondary-education, storytelling-in-education, teacher-role]
 source_depth: full text
 verified: [citation, numbers]
 ---
-> **Synthesis:** Palioura et al. (2026) test whether adding [[educational-robotics]] to [[storytelling-in-education]] improves literature learning more than storytelling alone. In a quasi-experiment across public secondary schools in Thessaloniki, Greece, 227 students studied Homer's Odyssey; the experimental group completed an eight-lesson course programming the DuckyCode robot to retell and stage episodes, while the control group covered the same texts through conventional teacher-led storytelling. The experimental group outperformed the control group at both the intermediate and final knowledge tests, and its scores rose steadily across all three test points while the control group's remained flat. The post-test difference was the largest the study reports. The comparison is storytelling plus robotics against storytelling alone, so the finding concerns the value added by the robot rather than the value of storytelling over no technology. The authors also acknowledge that the control condition was concentrated in one school.
+> **Synthesis:** Palioura et al. (2026) test whether adding [[educational-robotics]] to [[storytelling-in-education]] improves literature learning more than storytelling alone. In a quasi-experiment across public [[secondary-education|secondary]] schools in Thessaloniki, Greece, 227 students studied Homer's Odyssey; the experimental group completed an eight-lesson course [[cs-education|programming]] the DuckyCode robot to retell and stage episodes, while the control group covered the same texts through conventional [[teacher-role|teacher]]-led storytelling. The experimental group outperformed the control group at both the intermediate and final knowledge tests, and its scores rose steadily across all three test points while the control group's remained flat. The post-test difference was the largest the study reports. The comparison is storytelling plus robotics against storytelling alone, so the finding concerns the value added by the robot rather than the value of storytelling over no technology. The authors also acknowledge that the control condition was concentrated in one school.
 
 ## Key Findings
 

@@ -1,7 +1,7 @@
 ---
 title: "Redesigning collaborative teaching for human–AI partnership: a phase-based AI-constraint design principle in higher education"
 created: "2026-12-20T11:08:00-05:00"
-updated: "2026-12-20T11:08:00-05:00"
+updated: "2026-12-20T12:25:00-05:00"
 published: "2026"
 type: article
 authors: ["Felix Höpfl"]
@@ -25,11 +25,11 @@ ai_assist:
     role: drafting
     date: "2026-12-20"
     agent: hermes-agent
-connected_concepts: [assessment, collaborative-learning, learning-design, self-regulated-learning, teacher-ai-competency, teacher-education]
+connected_concepts: [assessment, collaborative-learning, design-based-research, desirable-difficulties, learning-design, pedagogy, self-regulated-learning, teacher-ai-competency, teacher-education, teacher-role]
 source_depth: full text
 verified: [citation, numbers]
 ---
-> **Synthesis:** Höpfl (2026) reports a design-based research program on phase-based AI constraints as a principle for structuring human–AI partnership in collaborative teaching. The wider program examined AI-augmented designs across six collaborative teaching methods, administered repeatedly to five student groups over two academic years; the phase-based AI-constraint principle reported here was developed through Think-Pair-Share, with the other methods contributing supporting evidence. The principle deliberately restricts AI access to specific phases of a collaborative activity rather than permitting or prohibiting it wholesale. The paper argues that the operative question is no longer whether to allow [[generative-ai|generative AI]] but when and how access should be structured within a learning activity. It is a design-based study of a pedagogical principle, not an experiment estimating a learning effect. The paper also argues that phase constraints let teachers preserve the productive struggle of a first attempt while still making AI available for comparison, challenge and revision. The design principle is offered for adaptation rather than as a fixed recipe.
+> **Synthesis:** Höpfl (2026) reports a [[design-based-research|design-based research]] program on phase-based AI constraints as a principle for structuring human–AI partnership in collaborative teaching. The wider program examined AI-augmented designs across six collaborative [[pedagogy|teaching methods]], administered repeatedly to five student groups over two academic years; the phase-based AI-constraint principle reported here was developed through Think-Pair-Share, with the other methods contributing supporting evidence. The principle deliberately restricts AI access to specific phases of a collaborative activity rather than permitting or prohibiting it wholesale. The paper argues that the operative question is no longer whether to allow [[generative-ai|generative AI]] but when and how access should be structured within a learning activity. It is a design-based study of a pedagogical principle, not an experiment estimating a learning effect. The paper also argues that phase constraints let [[teacher-role|teachers]] preserve the [[desirable-difficulties|productive struggle]] of a first attempt while still making AI available for comparison, challenge and revision. The design principle is offered for adaptation rather than as a fixed recipe.
 
 ## Key Findings
 1. Phase-based AI constraints restrict AI access to specific phases of a collaborative teaching method.

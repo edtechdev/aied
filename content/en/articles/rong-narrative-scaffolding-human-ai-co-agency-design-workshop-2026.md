@@ -1,7 +1,7 @@
 ---
 title: "Structuring Generative Possibilities: Narrative Scaffolding and Human-AI Co-Agency in a Multimodal Design Workshop"
 created: "2026-12-20T06:44:00-05:00"
-updated: "2026-12-20T06:44:00-05:00"
+updated: "2026-12-20T12:25:00-05:00"
 published: "2026-11-28"
 type: article
 authors: ["Rong, J.", "Liu, J.", "Malakuczi, V."]
@@ -27,11 +27,11 @@ ai_assist:
     role: drafting
     date: "2026-12-20"
     agent: hermes-agent
-connected_concepts: [agency, design-education, evaluative-judgment, generative-ai, prompt-engineering, scaffolding, storytelling-in-education]
+connected_concepts: [agency, design-education, evaluative-judgment, generative-ai, higher-ed, mixed-methods-research, multimodal, prompt-engineering, scaffolding, storytelling-in-education]
 source_depth: full text
 verified: [citation, numbers]
 ---
-> **Synthesis:** Rong et al. (2026) examine how [[scaffolding|narrative scaffolding]] shapes the [[agency|creative control]] that students negotiate with [[generative-ai|generative AI]] when producing a multimodal design video. The setting is a qualitatively driven mixed-methods case study: one workshop of approximately 5.5 hours at an Italian university, in which 17 master's students in product design planned, generated and edited a short video presenting an existing project. Questionnaires before and after, 13 retained final videos and the project worksheets provided context, while seven semi-structured interviews carried the interpretive weight. The scaffold — an outline, mood board, AIDA storyboard and scene descriptions — functioned as a revisable reference: students used it to place material, compare outputs with what they had envisioned and spot mismatches. Generated images could also redirect the story. Participants kept the right to select and reject outputs but often lacked a workable way to revise them, choosing manual editing, repeated generation, peer help or acceptance of barely usable results. The authors are explicit that the design does not isolate the scaffold's effect or measure learning.
+> **Synthesis:** Rong et al. (2026) examine how [[scaffolding|narrative scaffolding]] shapes the [[agency|creative control]] that students negotiate with [[generative-ai|generative AI]] when producing a [[multimodal|multimodal]] design video. The setting is a qualitatively driven [[mixed-methods-research|mixed-methods]] case study: one workshop of approximately 5.5 hours at an Italian [[higher-ed|university]], in which 17 master's students in product design planned, generated and edited a short video presenting an existing project. Questionnaires before and after, 13 retained final videos and the project worksheets provided context, while seven semi-structured interviews carried the interpretive weight. The scaffold — an outline, mood board, AIDA storyboard and scene descriptions — functioned as a revisable reference: students used it to place material, compare outputs with what they had envisioned and spot mismatches. Generated images could also redirect the story. Participants kept the right to select and reject outputs but often lacked a workable way to revise them, choosing manual editing, repeated generation, peer help or acceptance of barely usable results. The authors are explicit that the design does not isolate the scaffold's effect or measure learning.
 
 ## Key Findings
 

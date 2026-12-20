@@ -1,7 +1,7 @@
 ---
 title: "GenAI adoption in HEIs as a curriculum and pedagogical practice: a case study"
 created: "2026-12-20T07:43:00-05:00"
-updated: "2026-12-20T07:43:00-05:00"
+updated: "2026-12-20T12:25:00-05:00"
 published: "2026-11-13"
 type: article
 authors: ["Pereira, C.", "Aparicio, M."]
@@ -26,11 +26,11 @@ ai_assist:
     role: drafting
     date: "2026-12-20"
     agent: hermes-agent
-connected_concepts: [academic-integrity, assessment, curriculum-design, educational-policy-ai, generative-ai, governance, prior-knowledge, professional-training, self-directed-learning, technology-acceptance-model]
+connected_concepts: [academic-integrity, assessment, curriculum-design, educational-policy-ai, generative-ai, governance, higher-ed, prior-knowledge, professional-training, qualitative-research, regulation, self-directed-learning, teacher-role, technology-acceptance-model, undergraduate-education]
 source_depth: full text
 verified: [citation, numbers]
 ---
-> **Synthesis:** Pereira and Aparicio (2026) report a qualitative case study of how professors in a data science school at a Portuguese university integrated [[generative-ai]] as a transversal competency during the first semester of the first year of three bachelor's programs in the 2022/2023 academic year. The evidence is eight semi-structured interviews with professors from three disciplines, analyzed thematically against information systems theories, with the [[technology-acceptance-model|technology acceptance model]] among the lenses built into the interview guide. Prior exposure came from the job rather than from training: six of the eight had met GenAI before its public release, mostly through course content, research, or professional practice. Half received institutional briefings, and self-directed experimentation was the common route into use. Faculty changed [[assessment]] rather than banning tools, adding critical development questions, oral defenses, and network-free mini-tests. The authors describe practice as cautious, experimental, and uneven, and identify the regulatory vacuum of 2023 as the main obstacle. The limit is a single technology-mature school, eight interviews, and perceptions gathered in the year after ChatGPT appeared.
+> **Synthesis:** Pereira and Aparicio (2026) report a [[qualitative-research|qualitative]] case study of how professors in a data science school at a Portuguese [[higher-ed|university]] integrated [[generative-ai]] as a transversal competency during the first semester of the first year of three [[undergraduate-education|bachelor]]'s programs in the 2022/2023 academic year. The evidence is eight semi-structured interviews with professors from three disciplines, analyzed thematically against information systems theories, with the [[technology-acceptance-model|technology acceptance model]] among the lenses built into the interview guide. Prior exposure came from the job rather than from training: six of the eight had met GenAI before its public release, mostly through course content, research, or professional practice. Half received institutional briefings, and [[self-directed-learning|self-directed]] experimentation was the common route into use. [[teacher-role|Faculty]] changed [[assessment]] rather than banning tools, adding critical development questions, oral defenses, and network-free mini-tests. The authors describe practice as cautious, experimental, and uneven, and identify the [[regulation|regulatory]] vacuum of 2023 as the main obstacle. The limit is a single technology-mature school, eight interviews, and perceptions gathered in the year after ChatGPT appeared.
 
 ## Key Findings
 
@@ -44,7 +44,7 @@ verified: [citation, numbers]
 
 Six of the eight professors reported prior knowledge of GenAI before late 2022; two reported none. Where that knowledge came from is the telling detail: seven acquired early literacy through curricular content and teaching, four through scientific research, and three through professional or market practice. A professor who first met AI through an exam proctoring system in 2020 arrived at ChatGPT with working assumptions about usefulness; the authors argue that this group, through [[prior-knowledge|prior knowledge]], judged the tool against a functional benchmark rather than a novelty. The two without that background reported surprise at colleagues' hesitation.
 
-Provision was uneven: three described brief informal meetings or pedagogical council sessions, two a seminar or technical workshop, and five self-directed exploration, which the authors associate with [[self-directed-learning|self-directed learning]]. They read the split as a [[professional-training|professional training]] deficit that pushed the cost of a disruptive technology onto individual faculty.
+Provision was uneven: three described brief informal meetings or pedagogical council sessions, two a seminar or technical workshop, and five self-directed exploration, which the authors associate with self-directed learning. They read the split as a [[professional-training|professional training]] deficit that pushed the cost of a disruptive technology onto individual faculty.
 
 ## Assessment redesign and the regulatory gap
 

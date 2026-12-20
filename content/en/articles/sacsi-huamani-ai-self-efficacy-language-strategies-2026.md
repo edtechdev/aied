@@ -1,7 +1,7 @@
 ---
 title: "AI self-efficacy and satisfaction with studies among Peruvian university students: the indirect role of language learning strategies"
 created: "2026-12-20T10:56:03-05:00"
-updated: "2026-12-20T10:56:03-05:00"
+updated: "2026-12-20T12:25:00-05:00"
 published: "2026"
 type: article
 authors: ["Yurissa Sacsi-Huamani", "Royer Chusi-Pacco", "Yoni Zoraida Saire-Perez", "Yamilet Mendoza-Gutierrez", "Carlos Mediver Coaquira Tuco", "Willian Huamanttupa Mar"]
@@ -25,11 +25,11 @@ ai_assist:
     role: drafting
     date: "2026-12-20"
     agent: hermes-agent
-connected_concepts: [higher-ed, language-learning, self-efficacy, self-regulated-learning]
+connected_concepts: [higher-ed, language-learning, learning-gains, longitudinal-research, self-efficacy, self-regulated-learning]
 source_depth: full text
 verified: [citation, numbers]
 ---
-> **Synthesis:** Sacsi-Huamani et al. (2026) examine whether language learning strategies account for an indirect association between [[self-efficacy|AI self-efficacy]] and satisfaction with studies among Peruvian university students. The cross-sectional study surveyed 254 university students and analyzed the relationships among AI self-efficacy, language learning strategies and satisfaction. The authors frame AI self-efficacy as a technology-specific efficacy belief that may influence how actively students mobilise strategies to regulate their learning. The study reports an indirect association: students with stronger AI self-efficacy were more likely to report using language learning strategies, which in turn were associated with greater satisfaction with studies. The design is cross-sectional, so the pathways should be read as associations rather than as evidence of a causal sequence. The authors also note that the study does not measure actual language learning, so the model describes how confidence and strategies are associated with satisfaction rather than how they produce achievement. The study calls for longitudinal work.
+> **Synthesis:** Sacsi-Huamani et al. (2026) examine whether [[language-learning|language learning]] strategies account for an indirect association between [[self-efficacy|AI self-efficacy]] and satisfaction with studies among Peruvian [[higher-ed|university]] students. The cross-sectional study surveyed 254 university students and analyzed the relationships among AI self-efficacy, language learning strategies and satisfaction. The authors frame AI self-efficacy as a technology-specific efficacy belief that may influence how actively students mobilise strategies to regulate their learning. The study reports an indirect association: students with stronger AI self-efficacy were more likely to report using language learning strategies, which in turn were associated with greater satisfaction with studies. The design is cross-sectional, so the pathways should be read as associations rather than as evidence of a causal sequence. The authors also note that the study does not measure actual language learning, so the model describes how confidence and strategies are associated with satisfaction rather than how they produce [[learning-gains|achievement]]. The study calls for [[longitudinal-research|longitudinal]] work.
 
 ## Key Findings
 1. AI self-efficacy was associated with students' reported use of language learning strategies.
@@ -45,7 +45,7 @@ The paper starts from the idea that access to AI does not automatically improve 
 For [[self-efficacy]] and [[self-regulated-learning]], the model is plausible: efficacy beliefs can influence whether a learner attempts a strategy, persists with it and interprets the result as evidence of progress. But AI self-efficacy is not the same as language ability or AI literacy. A student may feel confident using a tool for a task while lacking the ability to judge whether the tool's answer is correct. The paper's measures are self-report, and it does not test whether the strategies students report are actually productive. The result is best read as a map of associations that can guide a more precise study of how AI confidence shapes learning behavior.
 
 ## What the findings mean for higher education
-For [[higher-ed]] in Peru and elsewhere, the study suggests that programs should not treat AI confidence as a standalone outcome. If AI self-efficacy matters partly because it supports strategy use, then an intervention that only increases confidence may miss the behavior that connects confidence to satisfaction. A course could combine AI tool practice with explicit instruction in planning, monitoring and language learning strategies, and then ask students to reflect on which strategies they used. That is a more integrated design than a generic "AI tools" workshop. It also gives teachers a way to talk about [[language-learning]] strategies without assuming that every student already knows how to plan and monitor their own learning.
+For Higher Education in Peru and elsewhere, the study suggests that programs should not treat AI confidence as a standalone outcome. If AI self-efficacy matters partly because it supports strategy use, then an intervention that only increases confidence may miss the behavior that connects confidence to satisfaction. A course could combine AI tool practice with explicit instruction in planning, monitoring and language learning strategies, and then ask students to reflect on which strategies they used. That is a more integrated design than a generic "AI tools" workshop. It also gives teachers a way to talk about Language Learning strategies without assuming that every student already knows how to plan and monitor their own learning.
 
 The study's limitations are significant. The survey is cross-sectional; the authors cannot show that AI self-efficacy precedes strategy use or satisfaction. The sample is from one country and university system, and satisfaction is a broad outcome that may reflect course quality, relationships and workload as well as learning. The measures are self-report, and the study does not observe strategy use or achievement. A longitudinal or experimental design could test whether a specific intervention raises AI self-efficacy, changes strategy use and improves satisfaction. Until then, the mediation model should be treated as a hypothesis.
 

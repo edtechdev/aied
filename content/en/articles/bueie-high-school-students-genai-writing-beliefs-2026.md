@@ -1,7 +1,7 @@
 ---
 title: "High school students' use and beliefs about generative artificial intelligence and writing: from 2023 to 2026"
 created: "2026-12-20T05:57:00-05:00"
-updated: "2026-12-20T05:57:00-05:00"
+updated: "2026-12-20T12:25:00-05:00"
 published: "2026-12-02"
 type: article
 authors: ["Bueie, A. A.", "Skar, G. B.", "Graham, S."]
@@ -26,11 +26,11 @@ ai_assist:
     role: drafting
     date: "2026-12-20"
     agent: hermes-agent
-connected_concepts: [ai-literacy, generative-ai, secondary-education, self-report-measures, writing-education]
+connected_concepts: [ai-literacy, generative-ai, secondary-education, self-report-measures, teacher-role, writing-education]
 source_depth: full text
 verified: [citation, numbers]
 ---
-> **Synthesis:** Bueie et al. (2026) ask whether high school students' use of and beliefs about [[generative-ai|generative AI]] for writing changed as the tools became ordinary. Their evidence is a repeated cross-sectional survey of 2,722 Norwegian [[secondary-education|high school]] students across four cohorts surveyed in language arts classes from 2023 to 2026. Reported use rose steeply, from 44.2% for schoolwork to 92.0% by the final cohort, and perceived readiness rose with it. Beliefs did not follow. Across the cohorts most students remained reticent about the value of GenAI for school [[writing-education|writing]], the characteristics of its text and teachers' use of it, and openness to using GenAI for writing was lower in the later cohorts than in the earlier ones. In regressions, readiness and attitude toward writing were associated with beliefs about GenAI's value, and readiness, value beliefs and attitude with openness. Because the design is cross-sectional and self-reported, and the samples are non-probability and from one country, the authors present these as associations, not effects.
+> **Synthesis:** Bueie et al. (2026) ask whether high school students' use of and beliefs about [[generative-ai|generative AI]] for writing changed as the tools became ordinary. Their evidence is a repeated cross-sectional survey of 2,722 Norwegian [[secondary-education|high school]] students across four cohorts surveyed in language arts classes from 2023 to 2026. Reported use rose steeply, from 44.2% for schoolwork to 92.0% by the final cohort, and perceived readiness rose with it. Beliefs did not follow. Across the cohorts most students remained reticent about the value of GenAI for school [[writing-education|writing]], the characteristics of its text and [[teacher-role|teachers]]' use of it, and openness to using GenAI for writing was lower in the later cohorts than in the earlier ones. In regressions, readiness and attitude toward writing were associated with beliefs about GenAI's value, and readiness, value beliefs and attitude with openness. Because the design is cross-sectional and [[self-report-measures|self-reported]], and the samples are non-probability and from one country, the authors present these as associations, not effects.
 
 ## Key Findings
 
@@ -53,7 +53,7 @@ Beliefs did not move with use. Acceptance of teacher use stayed near the same le
 
 ## What the regressions can and cannot show
 
-Four two-step regressions on Rasch scores controlled for cohort, gender and grade. Controls accounted for little variance in each outcome. Adding readiness and attitude toward writing added a larger share for the first three outcomes; readiness was positively associated and a positive attitude toward writing negatively associated with favorable views. For openness, the added block accounted for a substantial share; readiness, value beliefs, text characteristics and attitude were significant, detrimental-effects beliefs were not. These are cross-sectional associations among [[self-report-measures|self-report]] data, not causal estimates, and the authors say so.
+Four two-step regressions on Rasch scores controlled for cohort, gender and grade. Controls accounted for little variance in each outcome. Adding readiness and attitude toward writing added a larger share for the first three outcomes; readiness was positively associated and a positive attitude toward writing negatively associated with favorable views. For openness, the added block accounted for a substantial share; readiness, value beliefs, text characteristics and attitude were significant, detrimental-effects beliefs were not. These are cross-sectional associations among self-report data, not causal estimates, and the authors say so.
 
 ## What this means for practice
 

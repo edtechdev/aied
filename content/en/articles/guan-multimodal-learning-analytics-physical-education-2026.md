@@ -1,7 +1,7 @@
 ---
 title: "Using multimodal learning analytics as a formative assessment tool in AI-assisted physical education: a case study of Baduanjin teaching"
 created: "2026-12-20T05:03:18-05:00"
-updated: "2026-12-20T05:03:18-05:00"
+updated: "2026-12-20T12:25:00-05:00"
 published: "2026-03-23"
 type: article
 authors: ["Guan, T.", "Chew, R. S. Y.", "Wen, X.", "Huan, B."]
@@ -26,11 +26,11 @@ ai_assist:
     role: drafting
     date: "2026-12-20"
     agent: hermes-agent
-connected_concepts: [cognitive-load-theory, embodied-learning, feedback, formative-assessment, learning-analytics, mixed-methods-research]
+connected_concepts: [affective-computing, cognitive-load-theory, embodied-learning, feedback, formative-assessment, learning-analytics, mixed-methods-research, quantitative-research, teacher-role]
 source_depth: full text
 verified: [citation, numbers]
 ---
-> **Synthesis:** Guan et al. (2026) examine whether [[learning-analytics|multimodal learning analytics]] can serve as a [[formative-assessment]] tool for [[embodied-learning]] in physical education, using Baduanjin peer coaching as a case. In an explanatory [[mixed-methods-research|mixed-methods case study]], 40 physical education students — 20 instructors and 20 novices — were purposively assigned to instructional dyads and recorded during a lesson. Three synchronized streams were captured: pose estimation from video, speech transcription, and facial emotion recognition. Teaching effectiveness was a composite of novice skill gain and expert ratings of instruction. Quantitative analysis found that high-fidelity movement demonstration and fluent, concise speech were associated with effectiveness, while frequent corrective [[feedback]] was negatively associated; positive emotion showed no association. A micro-genetic analysis of two cases described a "Precision-Economy" pattern of accurate modeling with strategic silence. The authors are explicit that this is a small, cross-sectional, correlational case in one closed skill, so the signatures are hypotheses about instructional practice, not evidence that analytics improve teaching or learning.
+> **Synthesis:** Guan et al. (2026) examine whether [[learning-analytics|multimodal learning analytics]] can serve as a [[formative-assessment]] tool for [[embodied-learning]] in physical education, using Baduanjin peer coaching as a case. In an explanatory [[mixed-methods-research|mixed-methods case study]], 40 physical education students — 20 [[teacher-role|instructors]] and 20 novices — were purposively assigned to instructional dyads and recorded during a lesson. Three synchronized streams were captured: pose estimation from video, speech transcription, and facial [[affective-computing|emotion recognition]]. Teaching effectiveness was a composite of novice skill gain and expert ratings of instruction. [[quantitative-research|Quantitative]] analysis found that high-fidelity movement demonstration and fluent, concise speech were associated with effectiveness, while frequent corrective [[feedback]] was negatively associated; positive emotion showed no association. A micro-genetic analysis of two cases described a "Precision-Economy" pattern of accurate modeling with strategic silence. The authors are explicit that this is a small, cross-sectional, correlational case in one closed skill, so the signatures are hypotheses about instructional practice, not evidence that analytics improve teaching or learning.
 
 ## Key Findings
 1. **Accurate modeling was the clearest signature of effective instruction.** Instructors whose movements matched the expert template more closely had higher teaching-effectiveness scores, and the high-effectiveness group outperformed the low-effectiveness group on pose accuracy.

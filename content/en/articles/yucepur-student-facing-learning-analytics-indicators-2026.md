@@ -1,7 +1,7 @@
 ---
 title: "From Rationale to Integration: A Systematic Review of Indicators in Student-Facing Learning Analytics Systems in Higher Education"
 created: "2026-12-20T04:05:00-05:00"
-updated: "2026-12-20T04:05:00-05:00"
+updated: "2026-12-20T12:25:00-05:00"
 published: "2026-11-28"
 type: article
 authors: ["Yücepur, V.", "Misiejuk, K.", "Jivet, I."]
@@ -24,11 +24,11 @@ ai_assist:
     role: drafting
     date: "2026-12-20"
     agent: hermes-agent
-connected_concepts: [feedback, feedback-literacy, higher-ed, learning-analytics, privacy, self-regulated-learning, visualization]
+connected_concepts: [assessment, feedback, feedback-literacy, higher-ed, learning-analytics, meta-analysis-systematic-review, privacy, self-regulated-learning, visualization]
 source_depth: full text
 verified: [citation, numbers]
 ---
-> **Synthesis:** Yücepur et al. (2026) trace how indicators are selected, computed, and delivered in student-facing [[learning-analytics]] systems in [[higher-ed|higher education]]. Following PRISMA, they screen 5,402 records and analyze 38 distinct systems published over the past decade. Indicator selection is justified mainly by prior literature or not at all, with theory and human-centered design rare; most indicators are simple counts computed from log and assessment data and serve descriptive purposes; and dashboards are by far the dominant delivery route, with nudges, recommendations, rule-based [[feedback|feedback]], prediction, and early warnings used far less. The authors conclude that indicator development often lacks explicit theoretical grounding and a learner-centered perspective, and that more complex indicators must be balanced with transparency. The review is descriptive, mapping design choices across published systems without estimating their effects on learning, and it reports no inter-rater reliability for its coding. The authors also call for indicators more closely tied to learning constructs, though the review cannot show whether such indicators improve learning.
+> **Synthesis:** Yücepur et al. (2026) trace how indicators are selected, computed, and delivered in student-facing [[learning-analytics]] systems in [[higher-ed|higher education]]. Following [[meta-analysis-systematic-review|PRISMA]], they screen 5,402 records and analyze 38 distinct systems published over the past decade. Indicator selection is justified mainly by prior literature or not at all, with theory and human-centered design rare; most indicators are simple counts computed from log and [[assessment|assessment]] data and serve descriptive purposes; and dashboards are by far the dominant delivery route, with nudges, recommendations, rule-based [[feedback|feedback]], prediction, and early warnings used far less. The authors conclude that indicator development often lacks explicit theoretical grounding and a learner-centered perspective, and that more complex indicators must be balanced with transparency. The review is descriptive, mapping design choices across published systems without estimating their effects on learning, and it reports no inter-rater reliability for its coding. The authors also call for indicators more closely tied to learning constructs, though the review cannot show whether such indicators improve learning.
 
 ## Key Findings
 1. **Indicator selection is weakly justified.** More than a quarter of systems offered no explicit rationale, and prior literature was the most common justification when one was given.

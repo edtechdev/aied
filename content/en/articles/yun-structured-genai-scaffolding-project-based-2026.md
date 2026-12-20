@@ -1,7 +1,7 @@
 ---
 title: "Designing Structured Generative AI Scaffolding for Project-Based Learning: A Multi-Semester Instructional Design Study of Learning Outcomes and Human Judgment"
 created: "2026-12-20T10:03:00-05:00"
-updated: "2026-12-20T10:03:00-05:00"
+updated: "2026-12-20T12:25:00-05:00"
 published: "2026"
 type: article
 authors: ["Bong-Shik Yun", "So-Wol Yoo"]
@@ -27,11 +27,11 @@ ai_assist:
     role: drafting
     date: "2026-12-20"
     agent: hermes-agent
-connected_concepts: [design-based-research, design-thinking, generative-ai, group-work, human-ai-collaboration, learning-design, project-based-learning, rubrics, scaffolding]
+connected_concepts: [assessment, design-based-research, design-thinking, generative-ai, group-work, human-ai-collaboration, learning-design, project-based-learning, rubrics, scaffolding, teacher-role]
 source_depth: full text
 verified: [citation, numbers]
 ---
-> **Synthesis:** Yun and Yoo (2026) report a multi-semester [[learning-design|instructional design]] study of a structured [[generative-ai|generative AI]] [[scaffolding|scaffolding]] system for [[project-based-learning|project-based learning]] in a required general-education course in creative software. Seven instructors developed shared [[rubrics|rubrics]] and procedures, a pilot calibrated raters and materials, and the system ran for six semesters. Of the enrolled students, 383 were analyzable, nested in 87 project teams. Teams in the AI-supported condition received stage-aligned prompt scaffolds, an AI-use checklist and explicit human-verification requirements; comparison teams completed the same project sequence without generative AI. AI-supported teams scored higher on teamwork, creative outcome, project performance and digital-literacy gain, with large team-level differences and a student-level sensitivity analysis pointing the same way. The authors are explicit that the study did not test AI access alone: the condition bundles scaffolding, shared assessment and instructor calibration, assignment is not described as random, and one course limits transfer.
+> **Synthesis:** Yun and Yoo (2026) report a multi-semester [[learning-design|instructional design]] study of a structured [[generative-ai|generative AI]] [[scaffolding|scaffolding]] system for [[project-based-learning|project-based learning]] in a required general-education course in creative software. Seven [[teacher-role|instructors]] developed shared [[rubrics|rubrics]] and procedures, a pilot calibrated raters and materials, and the system ran for six semesters. Of the enrolled students, 383 were analyzable, nested in 87 project teams. Teams in the AI-supported condition received stage-aligned prompt scaffolds, an AI-use checklist and explicit human-verification requirements; comparison teams completed the same project sequence without generative AI. AI-supported teams scored higher on teamwork, creative outcome, project performance and digital-literacy gain, with large team-level differences and a student-level sensitivity analysis pointing the same way. The authors are explicit that the study did not test AI access alone: the condition bundles scaffolding, shared [[assessment|assessment]] and instructor calibration, assignment is not described as random, and one course limits transfer.
 
 ## Key Findings
 

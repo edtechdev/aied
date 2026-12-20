@@ -1,7 +1,7 @@
 ---
 title: "Research on the development of AI literacy among Chinese-major teachers in Thailand amid the AI era: a case study of Kasetsart University"
 created: "2026-12-20T05:57:00-05:00"
-updated: "2026-12-20T05:57:00-05:00"
+updated: "2026-12-20T12:25:00-05:00"
 published: "2026-12-14"
 type: article
 authors: ["Numtong, K.", "Lang, B."]
@@ -27,11 +27,11 @@ ai_assist:
     role: drafting
     date: "2026-12-20"
     agent: hermes-agent
-connected_concepts: [ai-literacy, assessment, generative-ai, learning-analytics, scaffolding, self-directed-learning, tpack]
+connected_concepts: [ai-literacy, assessment, generative-ai, governance, higher-ed, learning-analytics, learning-design, multimodal, pedagogy, qualitative-research, scaffolding, self-directed-learning, self-report-measures, teacher-role, tpack]
 source_depth: full text
 verified: [citation, numbers]
 ---
-> **Synthesis:** Numtong and Lang (2026) ask how [[ai-literacy|AI literacy]] is developing among in-service Chinese-language teachers at a Thai university and where integrating [[generative-ai|generative AI]] into teaching breaks down. The study is an interpretivist qualitative case study of the Chinese language program at Kasetsart University: all fourteen in-service teachers were interviewed one-on-one between September and December 2025, using a coding frame built from the 2025 digital literacy reference framework and [[tpack|TPACK]]. The authors describe three tensions. Teachers accept AI readily but integrate it shallowly, with acceptance ahead of pedagogical use. Practice concentrates in low-order text generation, while instructional design, multimodal resources and [[assessment|evaluation]] stay out of reach. Professional growth is individual, while institutional training and cross-institutional collaboration remain thin. The authors propose a three-tier green–amber–red governance model and a three-stage AI-TPACK pathway. Both are normative proposals, and the single-program sample, self-report data and the September–December 2025 window bound what they can support.
+> **Synthesis:** Numtong and Lang (2026) ask how [[ai-literacy|AI literacy]] is developing among in-service Chinese-language [[teacher-role|teachers]] at a Thai [[higher-ed|university]] and where integrating [[generative-ai|generative AI]] into teaching breaks down. The study is an interpretivist [[qualitative-research|qualitative]] case study of the Chinese language program at Kasetsart University: all fourteen in-service teachers were interviewed one-on-one between September and December 2025, using a coding frame built from the 2025 digital literacy reference framework and [[tpack|TPACK]]. The authors describe three tensions. Teachers accept AI readily but integrate it shallowly, with acceptance ahead of [[pedagogy|pedagogical]] use. Practice concentrates in low-order text generation, while [[learning-design|instructional design]], [[multimodal|multimodal]] resources and [[assessment|evaluation]] stay out of reach. Professional growth is individual, while institutional training and cross-institutional collaboration remain thin. The authors propose a three-tier green–amber–red [[governance|governance]] model and a three-stage AI-TPACK pathway. Both are normative proposals, and the single-program sample, [[self-report-measures|self-report data]] and the September–December 2025 window bound what they can support.
 
 ## Key Findings
 1. **High acceptance, shallow integration.** Every teacher used generative AI in lesson preparation, but use thinned sharply as tasks became more demanding.

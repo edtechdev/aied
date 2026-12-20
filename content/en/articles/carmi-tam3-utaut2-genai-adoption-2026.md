@@ -1,7 +1,7 @@
 ---
 title: "A multidimensional analysis of generative AI adoption in academia: synthesizing TAM3 and UTAUT2 frameworks to predict students’ attitudes and learning effectiveness"
 created: "2026-12-20T11:22:00-05:00"
-updated: "2026-12-20T11:22:00-05:00"
+updated: "2026-12-20T12:25:00-05:00"
 published: "2026"
 type: article
 authors: ["Golan Carmi"]
@@ -24,11 +24,11 @@ ai_assist:
     role: drafting
     date: "2026-12-20"
     agent: hermes-agent
-connected_concepts: [higher-ed, teacher-education]
+connected_concepts: [ethics, higher-ed, learning-gains, teacher-education, undergraduate-education]
 source_depth: full text
 verified: [citation, numbers]
 ---
-> **Synthesis:** Carmi (2026) develops and tests an integrative model of students' attitudes toward [[generative-ai|generative AI]] tools and their perceived learning effectiveness by synthesizing the TAM3 and UTAUT2 frameworks. Data were collected from 566 undergraduate students using a structured questionnaire. The findings indicate that prior experience, perceived merits and training in using generative AI tools are positively associated with, and strong predictors of, both attitudes toward GenAI use and perceived learning effectiveness. Ethical knowledge and technological orientation did not emerge as significant predictors. Perceived drawbacks were significant, suggesting that concerns and ambivalence can diminish positive attitudes and [[technology-acceptance-model|perceived usefulness]]. The authors also report gender differences, indicating that adoption processes vary with user characteristics. The authors also argue that institutions should provide structured training and ethical guidance alongside access, and that perceived drawbacks should be taken seriously rather than dismissed as resistance. The study calls for research on actual learning outcomes. The model offers a useful map of student perceptions.
+> **Synthesis:** Carmi (2026) develops and tests an integrative model of students' attitudes toward [[generative-ai|generative AI]] tools and their perceived [[learning-gains|learning effectiveness]] by synthesizing the TAM3 and UTAUT2 frameworks. Data were collected from 566 [[undergraduate-education|undergraduate]] students using a structured questionnaire. The findings indicate that prior experience, perceived merits and training in using generative AI tools are positively associated with, and strong predictors of, both attitudes toward GenAI use and perceived learning effectiveness. [[ethics|Ethical]] knowledge and technological orientation did not emerge as significant predictors. Perceived drawbacks were significant, suggesting that concerns and ambivalence can diminish positive attitudes and [[technology-acceptance-model|perceived usefulness]]. The authors also report gender differences, indicating that adoption processes vary with user characteristics. The authors also argue that institutions should provide structured training and ethical guidance alongside access, and that perceived drawbacks should be taken seriously rather than dismissed as resistance. The study calls for research on actual learning outcomes. The model offers a useful map of student perceptions.
 
 ## Key Findings
 1. Prior experience, perceived merits and training predict students' attitudes toward GenAI.

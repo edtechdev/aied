@@ -1,7 +1,7 @@
 ---
 title: "Learning or merely performing? Human–AI collaborative assessment and transferable competence in higher education: The roles of feedback literacy, self-regulated learning, AI overreliance, and AI literacy"
 created: "2026-12-19T10:21:21-05:00"
-updated: "2026-12-19T10:21:21-05:00"
+updated: "2026-12-20T12:25:00-05:00"
 type: article
 authors: ["Nguyen, D. P."]
 published: "2026-12"
@@ -32,7 +32,7 @@ ai_assist:
     agent: hermes-agent
 ---
 
-> **Synthesis:** Nguyen (2026) examines whether the quality of [[assessment|human–AI collaborative assessment]] predicts [[transfer-of-learning|transferable competence]] among 556 university students, using a three-wave, time-lagged, multi-source observational design. Human–AI Collaborative Assessment Quality (HACA) is defined as the transparent integration of AI diagnostic and [[feedback]] support with lecturer validation, student judgment, and evidence-based revision. Structural models suggest two pathways: higher HACA is associated with stronger [[feedback-literacy|feedback literacy]], which is associated with more [[self-regulated-learning|self-regulated learning]] and better perceived and independently assessed transfer; higher HACA is also associated with less [[cognitive-offloading|AI overreliance]], which itself predicts weaker outcomes. Perceived transferable competence did not predict objective performance, and [[ai-literacy|AI literacy]] only modestly moderated the overreliance path. The design is observational, so the study supports theory-consistent associations rather than causal claims.
+> **Synthesis:** Nguyen (2026) examines whether the quality of [[assessment|human–AI collaborative assessment]] predicts [[transfer-of-learning|transferable competence]] among 556 [[higher-ed|university]] students, using a three-wave, time-lagged, multi-source observational design. Human–AI [[group-work|Collaborative Assessment]] Quality (HACA) is defined as the transparent integration of AI diagnostic and [[feedback]] support with lecturer validation, student judgment, and evidence-based revision. Structural models suggest two pathways: higher HACA is associated with stronger [[feedback-literacy|feedback literacy]], which is associated with more [[self-regulated-learning|self-regulated learning]] and better perceived and independently assessed transfer; higher HACA is also associated with less [[cognitive-offloading|AI overreliance]], which itself predicts weaker outcomes. Perceived transferable competence did not predict objective performance, and [[ai-literacy|AI literacy]] only modestly moderated the overreliance path. The design is observational, so the study supports theory-consistent associations rather than causal claims.
 
 ## Key Findings
 

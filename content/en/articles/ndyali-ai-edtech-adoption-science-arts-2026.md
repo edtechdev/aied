@@ -1,7 +1,7 @@
 ---
 title: "Managing technological change: a comparative analysis of AI-EdTech adoption in science and arts departments"
 created: "2026-12-20T05:34:00-05:00"
-updated: "2026-12-20T05:34:00-05:00"
+updated: "2026-12-20T12:25:00-05:00"
 published: "2026-12-17"
 type: article
 authors: ["Ndyali, L."]
@@ -29,11 +29,11 @@ ai_assist:
     role: drafting
     date: "2026-12-20"
     agent: hermes-agent
-connected_concepts: [academic-integrity, change-management, creativity, critical-thinking, digital-divide, humanities-education, science-education, self-report-measures, technology-acceptance-model]
+connected_concepts: [academic-integrity, administrator, change-management, creativity, critical-thinking, digital-divide, educational-policy-ai, higher-ed, humanities-education, science-education, self-report-measures, teacher-role, technology-acceptance-model]
 source_depth: full text
 verified: [citation, numbers]
 ---
-> **Synthesis:** Ndyali (2026) compares how faculty in [[science-education|science]] and [[humanities-education|arts]] departments at four universities in Wuhan, China describe the adoption of AI educational technology, drawing on 32 semi-structured interviews with adopters, skeptics and academic administrators and reading the accounts through UTAUT and the Diffusion of Innovations. Science participants emphasized efficiency, time savings and compatibility with existing research and teaching; humanities participants questioned whether the same tools fit interpretive, [[creativity|creative]] work and worried about [[critical-thinking]], authentic expression and [[academic-integrity]]. Both groups also reported unclear institutional policy on AI use. The design limits the claim: the purposive sample holds more science adopters than skeptics and more humanities skeptics, interviews were not recorded or fully transcribed, and the study sits in one Chinese city. The author is explicit that the contrast is a disciplinary tendency in how the tools are described, not a measured adoption rate, and that institutional strategies should be discipline-informed rather than generic.
+> **Synthesis:** Ndyali (2026) compares how [[teacher-role|faculty]] in [[science-education|science]] and [[humanities-education|arts]] departments at four [[higher-ed|universities]] in Wuhan, China describe the adoption of AI educational technology, drawing on 32 semi-structured interviews with adopters, skeptics and academic [[administrator|administrators]] and reading the accounts through [[technology-acceptance-model|UTAUT]] and the Diffusion of Innovations. Science participants emphasized efficiency, time savings and compatibility with existing research and teaching; humanities participants questioned whether the same tools fit interpretive, [[creativity|creative]] work and worried about [[critical-thinking]], authentic expression and [[academic-integrity]]. Both groups also reported unclear [[educational-policy-ai|institutional policy]] on AI use. The design limits the claim: the purposive sample holds more science adopters than skeptics and more humanities skeptics, interviews were not recorded or fully transcribed, and the study sits in one Chinese city. The author is explicit that the contrast is a disciplinary tendency in how the tools are described, not a measured adoption rate, and that institutional strategies should be discipline-informed rather than generic.
 
 ## Key Findings
 
@@ -52,7 +52,7 @@ Experience modulated the pattern without reversing it. Junior science faculty we
 
 ## Adoption as a change-management problem
 
-The study uses UTAUT and the Diffusion of Innovations as [[technology-acceptance-model|qualitative frameworks]] rather than a model to test statistically. In the Chinese policy setting the author describes, the New Generation Artificial Intelligence Development Plan (2017) and the Education Informatization 2.0 Action Plan (2018) push AI into all levels of education from the top down, which the author argues pressures units to adopt regardless of disciplinary readiness. A cited mixed-methods study of 35 vocational colleges in Sichuan, with 1,085 respondents, found that about 70–75% of faculty and administrators reported adopting AI tools, against roughly 60% of students, while fewer than 10% had formal AI training (Yang and Balazon, 2026). Those are cited figures; this study's contribution is the mechanism, not the rate.
+The study uses UTAUT and the Diffusion of Innovations as qualitative frameworks rather than a model to test statistically. In the Chinese policy setting the author describes, the New Generation Artificial Intelligence Development Plan (2017) and the Education Informatization 2.0 Action Plan (2018) push AI into all levels of education from the top down, which the author argues pressures units to adopt regardless of disciplinary readiness. A cited mixed-methods study of 35 vocational colleges in Sichuan, with 1,085 respondents, found that about 70–75% of faculty and administrators reported adopting AI tools, against roughly 60% of students, while fewer than 10% had formal AI training (Yang and Balazon, 2026). Those are cited figures; this study's contribution is the mechanism, not the rate.
 
 The author reframes the [[digital-divide]] in higher education: it is less about whether a campus has tools than about whether the available tools are aligned with disciplinary practice. Generic, STEM-oriented platforms may raise the perceived effort of humanities faculty rather than lower it. Recommended responses include discipline-informed strategy, cross-functional partnerships among technology staff, human resources and academic leadership, and dialogue-based change anchored in disciplinary communities.
 

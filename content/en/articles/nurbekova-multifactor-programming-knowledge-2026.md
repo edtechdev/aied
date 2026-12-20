@@ -1,7 +1,7 @@
 ---
 title: "A multifactor model for assessing programming knowledge based on the synchronization of AI analytics and expert evaluation"
 created: "2026-12-20T11:22:00-05:00"
-updated: "2026-12-20T11:22:00-05:00"
+updated: "2026-12-20T12:25:00-05:00"
 published: "2026"
 type: article
 authors: ["Zhanat Nurbekova", "Maira Kemelbek", "Ainur Sagimbayeva", "Asset Zhaxylykov", "Aikenzhe Zhamkeeva", "Rakhimzhan Abduvaliyev"]
@@ -25,11 +25,11 @@ ai_assist:
     role: drafting
     date: "2026-12-20"
     agent: hermes-agent
-connected_concepts: [academic-integrity, assessment, feedback]
+connected_concepts: [academic-integrity, assessment, cs-education, feedback, higher-ed, llm, rubrics, teacher-role, undergraduate-education]
 source_depth: full text
 verified: [citation, numbers]
 ---
-> **Synthesis:** Nurbekova et al. (2026) propose a multifactor AI-assisted [[assessment|assessment]] model for programming courses and compare its alignment with instructor assessment. The study involved 187 undergraduate students from three universities in Kazakhstan. In Phase 1, student submissions were evaluated with a traditional one-dimensional approach focused on functional correctness, and instructor scores were compared with scores from three large language models. In Phase 2, the authors introduced a multifactor model incorporating functional correctness, explanation quality and AI-use level, and the same submissions were re-evaluated with all three models. The baseline analysis found that AI-assisted assessment assigned systematically higher scores than instructors and showed only moderate agreement with instructor evaluation. Under the multifactor model, agreement with instructor assessment improved significantly for one model, while a second model showed reduced prediction error without a change in correlation. The authors also argue that a multifactor rubric can make AI use visible as an assessed dimension, and that this is more useful than treating AI as an external threat to assessment.
+> **Synthesis:** Nurbekova et al. (2026) propose a multifactor AI-assisted [[assessment|assessment]] model for [[cs-education|programming]] courses and compare its alignment with instructor assessment. The study involved 187 [[undergraduate-education|undergraduate]] students from three [[higher-ed|universities]] in Kazakhstan. In Phase 1, student submissions were evaluated with a traditional one-dimensional approach focused on functional correctness, and instructor scores were compared with scores from three [[llm|large language models]]. In Phase 2, the authors introduced a multifactor model incorporating functional correctness, explanation quality and AI-use level, and the same submissions were re-evaluated with all three models. The baseline analysis found that AI-assisted assessment assigned systematically higher scores than [[teacher-role|instructors]] and showed only moderate agreement with instructor evaluation. Under the multifactor model, agreement with instructor assessment improved significantly for one model, while a second model showed reduced prediction error without a change in correlation. The authors also argue that a multifactor [[rubrics|rubric]] can make AI use visible as an assessed dimension, and that this is more useful than treating AI as an external threat to assessment.
 
 ## Key Findings
 1. The study compares instructor and AI assessment of 187 undergraduate programming submissions from three Kazakhstani universities.

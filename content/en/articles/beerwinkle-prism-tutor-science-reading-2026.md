@@ -6,7 +6,7 @@ published: "2026"
 doi: "10.14434/ijdl.v17i3.42093"
 source_url: "https://doi.org/10.14434/ijdl.v17i3.42093"
 created: "2026-12-18T06:05:00-05:00"
-updated: "2026-12-18T06:05:00-05:00"
+updated: "2026-12-20T12:25:00-05:00"
 type: article
 sources: ['raw/papers/beerwinkle-prism-tutor-science-reading-2026.md']
 source_depth: full text
@@ -30,7 +30,7 @@ ai_assist:
 verified: [citation, numbers]
 ---
 
-> **Synthesis:** Beerwinkle et al. (2026) describe how a transdisciplinary team built the first lessons for PRISM, a web-based intelligent tutor that teaches middle school students to read science texts and interpret the diagrams, graphs, and tables that carry scientific content. The lessons combine the Knowledge Acquisition and Transformation (KAT) reading framework with the Integrated Model of Text and Picture Comprehension, and align each passage to a frequently tested Texas science standard and a single text structure. Development proceeded through standards analysis, passage and diagram drafting, internal team review, four cycles of practitioner feedback with middle school teachers, and an expert physicist review. Teachers shaped the wording, visuals, and questions. The case documents design decisions and revisions only: no student outcome data were collected, and direct student feedback was outside the project's IRB approval. The team's central lessons are that heterogeneous expertise prevents wrong turns, that lessons aimed at a single idea resist pressure to cover a whole standard, and that adding depth trades against clarity and text-structure signaling. The case shows how the instruction was built, not whether it works.
+> **Synthesis:** Beerwinkle et al. (2026) describe how a transdisciplinary team built the first lessons for PRISM, a web-based intelligent tutor that teaches [[secondary-education|middle school]] students to read science texts and interpret the diagrams, graphs, and tables that carry scientific content. The lessons combine the Knowledge Acquisition and Transformation (KAT) reading framework with the Integrated Model of Text and Picture Comprehension, and align each passage to a frequently tested Texas science standard and a single text structure. Development proceeded through standards analysis, passage and diagram drafting, internal team review, four cycles of practitioner [[feedback|feedback]] with middle school [[teacher-role|teachers]], and an expert physicist review. Teachers shaped the wording, visuals, and questions. The case documents design decisions and revisions only: no student outcome data were collected, and direct student feedback was outside the project's IRB approval. The team's central lessons are that heterogeneous expertise prevents wrong turns, that lessons aimed at a single idea resist pressure to cover a whole standard, and that adding depth trades against clarity and text-structure signaling. The case shows how the instruction was built, not whether it works.
 
 ## Key Findings
 

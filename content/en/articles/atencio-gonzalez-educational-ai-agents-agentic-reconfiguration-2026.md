@@ -1,7 +1,7 @@
 ---
 title: "Educational AI Agents and Agentic Artificial Intelligence: Signals of Reconfiguration of Digital Pedagogies in Higher Education or Just Automation?"
 created: "2026-12-20T10:03:00-05:00"
-updated: "2026-12-20T10:03:00-05:00"
+updated: "2026-12-20T12:25:00-05:00"
 published: "2026"
 type: article
 authors: ["Rously Eedyah Atencio-González", "Aracelly Fernanda Núñez-Naranjo", "Dayron Rumbaut Rangel", "Carlos Enrique George-Reyes"]
@@ -27,11 +27,11 @@ ai_assist:
     role: drafting
     date: "2026-12-20"
     agent: hermes-agent
-connected_concepts: [agency, agentic-ai, higher-ed, intelligent-tutoring, learning-by-teaching, pedagogical-agent, personalized-learning, self-regulated-learning, teacher-role]
+connected_concepts: [agency, agentic-ai, feedback, higher-ed, intelligent-tutoring, learning-by-teaching, pedagogical-agent, pedagogy, personalized-learning, self-regulated-learning, teacher-role]
 source_depth: full text
 verified: [citation, numbers]
 ---
-> **Synthesis:** Atencio-González and colleagues (2026) ask whether the recent literature on educational [[pedagogical-agent|AI agents]] signals a reconfiguration of digital pedagogies in [[higher-ed|higher education]] or only faster automation. Their PRISMA-guided [[meta-analysis-systematic-review|systematic review]] drew 2,412 records from Scopus and Web of Science and included 198 documents, 63 in a higher education subcorpus, combining bibliometric mapping, keyword co-occurrence, reflexive thematic analysis and a design classification. The review sorts the corpus into five pedagogical dimensions, from adaptive tutoring and [[personalized-learning|personalization]] to [[ethics]], [[governance]] and human agency, and proposes an interpretive framework distinguishing three levels of delegated autonomy. Its central claim is analytical: an [[agentic-ai|agentic]] system does not by itself constitute pedagogical innovation. Reconfiguration is signaled only when delegation redistributes pedagogical functions among students, teachers and AI — who diagnoses, guides, gives feedback, assesses or regulates learning. By that criterion the field reports a functional and incipient shift rather than a paradigmatic change, and system proposals and conceptual papers predominate while experimental evidence is scarce. Because the synthesis reads titles, abstracts and keywords rather than full texts, the page reports what research claims and proposes, not verified classroom practice.
+> **Synthesis:** Atencio-González and colleagues (2026) ask whether the recent literature on educational [[pedagogical-agent|AI agents]] signals a reconfiguration of digital pedagogies in [[higher-ed|higher education]] or only faster automation. Their PRISMA-guided [[meta-analysis-systematic-review|systematic review]] drew 2,412 records from Scopus and Web of Science and included 198 documents, 63 in a higher education subcorpus, combining bibliometric mapping, keyword co-occurrence, reflexive thematic analysis and a design classification. The review sorts the corpus into five [[pedagogy|pedagogical]] dimensions, from adaptive tutoring and [[personalized-learning|personalization]] to [[ethics]], [[governance]] and human agency, and proposes an interpretive framework distinguishing three levels of delegated autonomy. Its central claim is analytical: an [[agentic-ai|agentic]] system does not by itself constitute pedagogical innovation. Reconfiguration is signaled only when delegation redistributes pedagogical functions among students, [[teacher-role|teachers]] and AI — who diagnoses, guides, gives [[feedback|feedback]], assesses or regulates learning. By that criterion the field reports a functional and incipient shift rather than a paradigmatic change, and system proposals and conceptual papers predominate while experimental evidence is scarce. Because the synthesis reads titles, abstracts and keywords rather than full texts, the page reports what research claims and proposes, not verified classroom practice.
 
 ## Key Findings
 
@@ -56,7 +56,7 @@ The interpretive framework separates three levels of delegated autonomy: assiste
 
 Within the 63-document subcorpus, adaptive tutoring and personalization leads with 17 documents, followed by ethics and governance (16), assessment and analytics (15), curriculum and teacher education (8), and co-agency (7). Forty of the 63 documents (63.5%) involve explicit agentic capabilities — LLM-based agentic AI, retrieval-augmented agents with tool use, or multi-agent systems — while 23 (36.5%) involve conversational, [[pedagogical-agent|pedagogical]] or teachable agents that do not necessarily plan or act autonomously. Teaching and learning in courses and programs is the largest application space (27 documents), followed by institutional governance and academic services (15).
 
-Universities adopt agents fastest in activities that are easy to operationalize and monitor, and more slowly where curricula, practice or collaboration models must change. Because the same architecture appears across functions, the authors read [[teacher-role|teacher]] intentionality, not the model, as deciding pedagogical meaning. They cite teachable-agent designs, including a course in which more than 500 students taught a teachable agent, as a different distribution of [[learning-by-teaching|learning by teaching]] that preserves student [[agency]]. China accounts for 76 documents, the United States 39 and India 21; Latin America contributes two documents associated with Mexico.
+Universities adopt agents fastest in activities that are easy to operationalize and monitor, and more slowly where curricula, practice or collaboration models must change. Because the same architecture appears across functions, the authors read teacher intentionality, not the model, as deciding pedagogical meaning. They cite teachable-agent designs, including a course in which more than 500 students taught a teachable agent, as a different distribution of [[learning-by-teaching|learning by teaching]] that preserves student [[agency]]. China accounts for 76 documents, the United States 39 and India 21; Latin America contributes two documents associated with Mexico.
 
 ## What this means for practice
 

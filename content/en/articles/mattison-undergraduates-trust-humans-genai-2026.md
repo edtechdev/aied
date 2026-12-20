@@ -1,7 +1,7 @@
 ---
 title: "Do Undergraduates Trust Information More from Humans or GenAI? An Experimental Study"
 created: "2026-12-20T04:05:00-05:00"
-updated: "2026-12-20T04:05:00-05:00"
+updated: "2026-12-20T12:25:00-05:00"
 published: "2026-10-05"
 type: article
 authors: ["Mattison, T.", "Conrad, J."]
@@ -24,11 +24,11 @@ ai_assist:
     role: drafting
     date: "2026-12-20"
     agent: hermes-agent
-connected_concepts: [ai-avatars-and-synthetic-instructors, generative-ai, open-education, self-report-measures, technology-acceptance-model, trust, video-education]
+connected_concepts: [ai-avatars-and-synthetic-instructors, generative-ai, higher-ed, open-education, self-report-measures, technology-acceptance-model, trust, undergraduate-education, video-education]
 source_depth: full text
 verified: [citation, numbers]
 ---
-> **Synthesis:** Mattison and Conrad (2026) ask whether undergraduates trust information more when they believe a human, rather than a [[generative-ai]] program, produced it. In a true experiment at a Midwestern four-year university, 79 first-year students watched the same two 10-minute documentaries — both actually scripted by an AI video generator — after hearing that humans wrote both scripts, that one was human and one machine-written, or nothing about authorship. Trust was measured with a 10-item scale of the authors' own design built on a developmental account of interpersonal [[trust]] rather than the [[technology-acceptance-model]], because they argue human-like sources call for human-like trust measures. Students told humans wrote both scripts reported significantly higher trust than students told nothing, while students told one script was human-written did not differ overall from the no-information group. The study is small and single-site, the sample was mostly White, non-Hispanic first-year students, and the scale fell just short of the conventional reliability threshold, so the result is preliminary evidence about trust in authorship, not about learning.
+> **Synthesis:** Mattison and Conrad (2026) ask whether [[undergraduate-education|undergraduates]] trust information more when they believe a human, rather than a [[generative-ai]] program, produced it. In a true experiment at a Midwestern four-year [[higher-ed|university]], 79 first-year students watched the same two 10-minute documentaries — both actually scripted by an [[video-education|AI video]] generator — after hearing that humans wrote both scripts, that one was human and one machine-written, or nothing about authorship. Trust was measured with a 10-item scale of the authors' own design built on a developmental account of interpersonal [[trust]] rather than the [[technology-acceptance-model]], because they argue human-like sources call for human-like trust measures. Students told humans wrote both scripts reported significantly higher trust than students told nothing, while students told one script was human-written did not differ overall from the no-information group. The study is small and single-site, the sample was mostly White, non-Hispanic first-year students, and the scale fell just short of the conventional reliability threshold, so the result is preliminary evidence about trust in authorship, not about learning.
 
 ## Key Findings
 1. **Disclosing human authorship raised trust above saying nothing.** Students told that humans wrote both scripts reported significantly more trust than the control group, which heard no authorship information.
@@ -39,7 +39,7 @@ verified: [citation, numbers]
 
 ## How the experiment worked
 
-The 79 participants came from three freshman course sections at a Midwestern four-year university, randomly assigned to conditions of 26, 26 and 27 students; they averaged 19 years old and 65 were White. Each section watched the same two 10-minute videos, on the history of paper and on bioluminescent jellyfish, both generated with Invideo AI. The authors treat the videos as [[open-education|open educational resources]] addressing whether universities could hand direct instruction to [[video-education|instructional video]] or [[ai-avatars-and-synthetic-instructors|synthetic instructors]]. The treatment was the disclosure, not the video: Treatment Group 1 heard that a GenAI program wrote one script and a human the other, Treatment Group 2 that humans wrote both, and the control heard nothing. Both treatments heard that the narrators were GenAI programs, and both scripts were machine-written, so both involved deception.
+The 79 participants came from three freshman course sections at a Midwestern four-year university, randomly assigned to conditions of 26, 26 and 27 students; they averaged 19 years old and 65 were White. Each section watched the same two 10-minute videos, on the history of paper and on bioluminescent jellyfish, both generated with Invideo AI. The authors treat the videos as [[open-education|open educational resources]] addressing whether universities could hand direct instruction to instructional video or [[ai-avatars-and-synthetic-instructors|synthetic instructors]]. The treatment was the disclosure, not the video: Treatment Group 1 heard that a GenAI program wrote one script and a human the other, Treatment Group 2 that humans wrote both, and the control heard nothing. Both treatments heard that the narrators were GenAI programs, and both scripts were machine-written, so both involved deception.
 
 Trust was measured with a 10-item, four-point [[self-report-measures|self-report]] scale built on a developmental framework of interpersonal trust, chosen over the [[technology-acceptance-model]] because the authors argue human-like sources call for human-like trust measures. Internal consistency was 0.697, just below the 0.70 threshold; removing item 10 raised it to 0.793 and removing item 18 to 0.814.
 

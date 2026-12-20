@@ -1,7 +1,7 @@
 ---
 title: "Bottleneck skills in the age of AI: a classification criterion for curricular design in higher education"
 created: "2026-12-20T05:57:00-05:00"
-updated: "2026-12-20T05:57:00-05:00"
+updated: "2026-12-20T12:25:00-05:00"
 published: "2026-12-14"
 type: article
 authors: ["Valenzuela-Ibarra, S."]
@@ -26,11 +26,11 @@ ai_assist:
     role: drafting
     date: "2026-12-20"
     agent: hermes-agent
-connected_concepts: [assessment, cognitive-load-theory, curriculum-design, deskilling, generative-ai, worked-examples]
+connected_concepts: [assessment, cognitive-load-theory, curriculum-design, deskilling, generative-ai, higher-ed, worked-examples]
 source_depth: full text
 verified: [citation, numbers]
 ---
-> **Synthesis:** Valenzuela-Ibarra (2026) asks which cognitive operations within a syllabus skill should be protected from [[generative-ai|generative AI]] substitution while students are still acquiring the capability those operations build. It is a curricular question: what do a program’s later courses require students to do? Drawing on [[cognitive-load-theory|cognitive load theory]] and research on generation and skill acquisition, the paper defines a bottleneck operation by two tests. The capability the operation develops must be needed while a later curricular capability is acquired, and an AI-supplied output must be competently checkable without re-performing the operation. Only then does substitution displace practice that later learning depends on. The author illustrates the criterion on five first-semester Business Administration courses at one Chilean university, classifying 124 operations and finding 27 that meet the bottleneck condition. The author is explicit that the application is documentary, that nine skills mix operations in different classes, and that the classifications await independent validation.
+> **Synthesis:** Valenzuela-Ibarra (2026) asks which cognitive operations within a syllabus skill should be protected from [[generative-ai|generative AI]] substitution while students are still acquiring the capability those operations build. It is a curricular question: what do a program’s later courses require students to do? Drawing on [[cognitive-load-theory|cognitive load theory]] and research on generation and skill acquisition, the paper defines a bottleneck operation by two tests. The capability the operation develops must be needed while a later curricular capability is acquired, and an AI-supplied output must be competently checkable without re-performing the operation. Only then does substitution displace practice that later learning depends on. The author illustrates the criterion on five first-semester Business Administration courses at one Chilean [[higher-ed|university]], classifying 124 operations and finding 27 that meet the bottleneck condition. The author is explicit that the application is documentary, that nine skills mix operations in different classes, and that the classifications await independent validation.
 
 *This page summarizes a conceptual paper. It reports no new data: there is no methods section, sample, instrument or result, and every empirical claim in it is cited from other work or asserted.*
 

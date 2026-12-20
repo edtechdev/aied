@@ -1,7 +1,7 @@
 ---
 title: "Artificial intelligence familiarity and use frequency are independently associated with artificial intelligence literacy among compulsory education teachers in Enshi Prefecture, China"
 created: "2026-12-20T06:44:00-05:00"
-updated: "2026-12-20T06:44:00-05:00"
+updated: "2026-12-20T12:25:00-05:00"
 published: "2026-11-25"
 type: article
 authors: ["Zou, Y.", "Ahmad, J. B.", "Alias, B. S."]
@@ -27,11 +27,11 @@ ai_assist:
     role: drafting
     date: "2026-12-20"
     agent: hermes-agent
-connected_concepts: [ai-literacy, ai-literacy-development, self-report-measures, teacher-ai-competency, tpack]
+connected_concepts: [ai-literacy, ai-literacy-development, ai-technologies, ethics, secondary-education, self-report-measures, teacher-ai-competency, teacher-role, tpack]
 source_depth: full text
 verified: [citation, numbers]
 ---
-> **Synthesis:** Zou et al. (2026) ask whether two experience indicators that teacher professional development often treats as interchangeable — how familiar teachers say they are with AI tools, and how often they report using them — are separately associated with [[ai-literacy|AI literacy]]. They surveyed 379 primary and lower-secondary teachers across all eight county-level areas of Enshi Prefecture, Hubei Province, using a Chinese adaptation of the Artificial Intelligence Literacy Scale for Teachers, with one item each for familiarity and use frequency. In this cross-sectional design, with no random assignment, both indicators retained positive associations with self-reported AI literacy after gender, school area, school stage and educational level were controlled, and together they added 27.3 percentage points of explained variance. Teachers scored comparatively higher on AI ethics and AI perception than on knowledge, skills and applications. The authors are careful: the associations are concurrent, common method bias cannot be excluded, and confirmatory factor analysis did not support the proposed four-factor structure. Their reading is that perceived acquaintance and repeated use carry different information about [[teacher-ai-competency|teacher AI competence]], and that professional development should build purposeful, reflective and ethically informed engagement rather than more tool exposure.
+> **Synthesis:** Zou et al. (2026) ask whether two experience indicators that teacher professional development often treats as interchangeable — how familiar [[teacher-role|teachers]] say they are with AI tools, and how often they report using them — are separately associated with [[ai-literacy|AI literacy]]. They surveyed 379 primary and lower-[[secondary-education|secondary]] teachers across all eight county-level areas of Enshi Prefecture, Hubei Province, using a Chinese adaptation of the [[ai-technologies|Artificial Intelligence]] Literacy Scale for Teachers, with one item each for familiarity and use frequency. In this cross-sectional design, with no random assignment, both indicators retained positive associations with [[self-report-measures|self-reported]] AI literacy after gender, school area, school stage and educational level were controlled, and together they added 27.3 percentage points of explained variance. Teachers scored comparatively higher on [[ethics|AI ethics]] and AI perception than on knowledge, skills and applications. The authors are careful: the associations are concurrent, common method bias cannot be excluded, and confirmatory factor analysis did not support the proposed four-factor structure. Their reading is that perceived acquaintance and repeated use carry different information about [[teacher-ai-competency|teacher AI competence]], and that professional development should build purposeful, reflective and ethically informed engagement rather than more tool exposure.
 
 ## Key Findings
 
@@ -52,7 +52,7 @@ Familiarity and use frequency were each measured with a single five-level item. 
 
 ## What the associations do and do not mean
 
-The demographic block explained 2.1 percent of the variance and was not statistically significant. Adding the two experience indicators raised explained variance to 29.4 percent, with each coefficient staying positive while the other was held constant. A dummy-coded sensitivity model reached 31.0 percent and reproduced the conclusion. A Harman-type check found that the first unrotated component accounted for 53.55 percent of the variance, which the authors refuse to treat as a clean bill of health for [[self-report-measures|self-report measurement]].
+The demographic block explained 2.1 percent of the variance and was not statistically significant. Adding the two experience indicators raised explained variance to 29.4 percent, with each coefficient staying positive while the other was held constant. A dummy-coded sensitivity model reached 31.0 percent and reproduced the conclusion. A Harman-type check found that the first unrotated component accounted for 53.55 percent of the variance, which the authors refuse to treat as a clean bill of health for self-report measurement.
 
 These are two different reports about experience, not two measures of one thing. The authors do not claim direction: teachers with stronger AI literacy may be the ones who explore AI more, and a cross-sectional design cannot distinguish that from the reverse. They also stress that frequency is the amount of reported engagement, not its quality — a teacher can use AI daily for routine material production without evaluating outputs or attending to privacy and bias. The high ethics score is a self-report of awareness, and recognizing a privacy risk does not show that a teacher acts on it.
 

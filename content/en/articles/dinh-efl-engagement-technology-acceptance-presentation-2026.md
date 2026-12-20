@@ -1,7 +1,7 @@
 ---
 title: "EFL Students’ Engagement, Technology Acceptance, and Self-Regulatory Experiences During ChatGPT-Assisted Presentation Preparation: A Mixed-Methods Study"
 created: "2026-12-20T12:05:00-05:00"
-updated: "2026-12-20T12:05:00-05:00"
+updated: "2026-12-20T12:25:00-05:00"
 published: "2026"
 type: article
 authors: ["Cao-Tuong Dinh"]
@@ -25,11 +25,11 @@ ai_assist:
     role: drafting
     date: "2026-12-20"
     agent: hermes-agent
-connected_concepts: [self-regulated-learning, student-engagement, technology-acceptance-model, writing-education]
+connected_concepts: [creativity, critical-thinking, generative-ai, problem-solving, self-regulated-learning, student-engagement, technology-acceptance-model, writing-education]
 source_depth: full text
 verified: [citation, numbers]
 ---
-> **Synthesis:** Dinh (2026) used a mixed-methods within-subject design to examine EFL students' experiences preparing presentations with ChatGPT. An intact class of 29 students took part in 20 instructional sessions covering five language areas; traditional and ChatGPT-assisted preparation were followed by structured peer review. Survey scores increased significantly for perceived usefulness, behavioral intention, behavioral engagement and cognitive engagement, while perceived ease of use stayed stable and emotional engagement and problem-solving/creativity did not change. Interviews showed that ChatGPT supported planning, idea generation, organization and confidence, but students also reported reduced group discussion, concerns about critical thinking and memory retention, and a need to verify AI-generated information. The study links [[technology-acceptance-model]], [[student-engagement]] and [[self-regulated-learning]] in a small but closely observed classroom. The small sample and single-course setting make the findings a rich hypothesis about tool-supported preparation rather than a general estimate of its effects. The [[mixed-methods-research|mixed methods]] design helps explain why the survey pattern was mixed.
+> **Synthesis:** Dinh (2026) used a mixed-methods within-subject design to examine EFL students' experiences preparing presentations with [[generative-ai|ChatGPT]]. An intact class of 29 students took part in 20 instructional sessions covering five language areas; traditional and ChatGPT-assisted preparation were followed by structured peer review. Survey scores increased significantly for perceived usefulness, behavioral intention, behavioral engagement and cognitive engagement, while perceived ease of use stayed stable and emotional engagement and [[problem-solving|problem-solving]]/[[creativity|creativity]] did not change. Interviews showed that ChatGPT supported planning, idea generation, organization and confidence, but students also reported reduced group discussion, concerns about [[critical-thinking|critical thinking]] and memory retention, and a need to verify AI-generated information. The study links [[technology-acceptance-model]], [[student-engagement]] and [[self-regulated-learning]] in a small but closely observed classroom. The small sample and single-course setting make the findings a rich hypothesis about tool-supported preparation rather than a general estimate of its effects. The [[mixed-methods-research|mixed methods]] design helps explain why the survey pattern was mixed.
 
 ## Key Findings
 1. The study involved 29 EFL university students across 20 instructional sessions and five language areas.

@@ -1,7 +1,7 @@
 ---
 title: "Calibrated cognitive offloading by teachers interacting with generative artificial intelligence: a conceptual framework and its relevance for the Republic of Moldova"
 created: "2026-12-20T10:03:00-05:00"
-updated: "2026-12-20T10:03:00-05:00"
+updated: "2026-12-20T12:25:00-05:00"
 published: "2026"
 type: article
 authors: ["Ludmila Peca", "Dina Barcari"]
@@ -25,11 +25,11 @@ ai_assist:
     role: drafting
     date: "2026-12-20"
     agent: hermes-agent
-connected_concepts: [formative-assessment, generative-ai, human-in-the-loop-ai, metacognition, teacher-ai-competency, transfer-of-learning, trust-calibration]
+connected_concepts: [educational-policy-ai, formative-assessment, generative-ai, human-in-the-loop-ai, metacognition, teacher-ai-competency, teacher-role, transfer-of-learning, trust-calibration]
 source_depth: full text
 verified: [citation, numbers]
 ---
-> **Synthesis:** Peca and Barcari (2026) develop the Teacher Calibrated Cognitive Offloading (TCCO) model, asking when a teacher's delegation of work to [[generative-ai]] — [[cognitive-offloading|cognitive offloading]] — puts too little weight on the formative value of doing that work internally. The paper is conceptual: a non-systematic critical synthesis of literature from 1983 to 2026, plus a document analysis of Moldovan education policy and European AI rules. The model links four components — appraisal of formative value, [[metacognition|metacognitive accuracy]], transfer of control and traceability of professional responsibility — and distinguishes three configurations of teacher–AI interaction, from operational automation with human verification to non-delegable professional judgment. It offers two trajectories, expertise drift and expertise augmentation, and six testable propositions. The Moldovan analysis finds indirect safeguards but no explicit criteria for delegating. The authors state that nothing is tested.
+> **Synthesis:** Peca and Barcari (2026) develop the [[teacher-role|Teacher]] Calibrated Cognitive Offloading (TCCO) model, asking when a teacher's delegation of work to [[generative-ai]] — [[cognitive-offloading|cognitive offloading]] — puts too little weight on the [[formative-assessment|formative]] value of doing that work internally. The paper is conceptual: a non-systematic critical synthesis of literature from 1983 to 2026, plus a document analysis of Moldovan [[educational-policy-ai|education policy]] and European AI rules. The model links four components — appraisal of formative value, [[metacognition|metacognitive accuracy]], transfer of control and traceability of professional responsibility — and distinguishes three configurations of teacher–AI interaction, from operational automation with human verification to non-delegable professional judgment. It offers two trajectories, expertise drift and expertise augmentation, and six testable propositions. The Moldovan analysis finds indirect safeguards but no explicit criteria for delegating. The authors state that nothing is tested.
 
 *This page summarizes a conceptual paper. It reports no new data: there is no methods section, sample, instrument or result, and every empirical claim in it is cited from other work or asserted.*
 
@@ -50,7 +50,7 @@ The synthesis assembles three strands: offloading, where subjective estimates an
 
 At the explanatory level, appraisal of formative value is the weight given to developing competence by doing the task; [[trust-calibration|metacognitive accuracy]] is how accurately they estimate their competence, AI reliability and the effects of delegation; transfer of control is how much operation and decision the system holds. The fourth component is normative: the teacher answers for use and verification, the institution for tools, rules, training and time, the provider for design and transparency. Without procurement, transparency and workload policies, the [[human-in-the-loop-ai|human in the loop]] becomes a euphemism for unfunded human liability.
 
-The paper applies this to instructional design, diagnosis, [[formative-assessment|assessment]] and adapting teaching; the last three are rated high in formative value, so teachers should judge before consulting it. Formal verification must also be distinguished from effective monitoring. Three configurations follow — operational automation with human verification, cognitive collaboration with human decision-making, and non-delegable professional judgment — as analytical types, not validated categories. [[teacher-ai-competency|Teacher AI competency]] is where this calibration would be learned.
+The paper applies this to instructional design, diagnosis, assessment and adapting teaching; the last three are rated high in formative value, so teachers should judge before consulting it. Formal verification must also be distinguished from effective monitoring. Three configurations follow — operational automation with human verification, cognitive collaboration with human decision-making, and non-delegable professional judgment — as analytical types, not validated categories. [[teacher-ai-competency|Teacher AI competency]] is where this calibration would be learned.
 
 ## Drift and the Moldovan frame
 

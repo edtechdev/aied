@@ -1,7 +1,7 @@
 ---
 title: "Towards responsible AI-augmented evidence synthesis in Open, Distance, and Digital Education (ODDE)"
 created: "2026-12-20T10:21:19-05:00"
-updated: "2026-12-20T10:21:19-05:00"
+updated: "2026-12-20T12:25:00-05:00"
 published: "2026"
 type: article
 authors: ["Olaf Zawacki-Richter", "Florence Martin", "Melissa Bond", "Richard E. West"]
@@ -26,11 +26,11 @@ ai_assist:
     role: drafting
     date: "2026-12-20"
     agent: hermes-agent
-connected_concepts: [assessment, governance, research-methods-aied]
+connected_concepts: [assessment, ethics, governance, research-methods-aied]
 source_depth: full text
 verified: [citation, numbers]
 ---
-> **Synthesis:** Zawacki-Richter et al. (2026) write as editors of a special issue on evidence synthesis in open, distance, and digital education (ODDE). Their editorial argues that AI can make systematic reviews faster and more reproducible, but only if the review process keeps human scholarly judgment in charge of the questions, criteria, and conclusions. Drawing on examples in the issue, including an AI-assisted screening study that used targeted human audits, they propose five principles for responsible AI-augmented evidence synthesis: methodological criteria before automation, transparency about the division of labor, systematic validation of AI decisions, substantive epistemic responsibility, and reproducibility and auditability. The editorial is a position and synthesis of current practice, not a new empirical study. The editorial’s examples show that automated screening can be paired with targeted human audits, and that the review’s reproducibility depends on documenting the model, prompts, and validation procedure. The authors argue that the division of labor should be designed before automation begins.
+> **Synthesis:** Zawacki-Richter et al. (2026) write as editors of a special issue on evidence synthesis in open, distance, and digital education (ODDE). Their editorial argues that AI can make systematic reviews faster and more reproducible, but only if the review process keeps human scholarly judgment in charge of the questions, criteria, and conclusions. Drawing on examples in the issue, including an AI-assisted screening study that used targeted human audits, they propose five principles for [[ethics|responsible AI]]-augmented evidence synthesis: methodological criteria before automation, transparency about the division of labor, systematic validation of AI decisions, substantive epistemic responsibility, and reproducibility and auditability. The editorial is a position and synthesis of current practice, not a new empirical study. The editorial’s examples show that automated screening can be paired with targeted human audits, and that the review’s reproducibility depends on documenting the model, prompts, and validation procedure. The authors argue that the division of labor should be designed before automation begins.
 
 ## Key Findings
 1. AI can support evidence synthesis by speeding up screening, coding, and organization, but those gains do not remove the need for human methodological judgment.

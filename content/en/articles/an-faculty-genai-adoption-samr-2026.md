@@ -1,7 +1,7 @@
 ---
 title: "Generative AI in higher education: faculty adoption, integration levels, perceptions, and pedagogical beliefs"
 created: "2026-12-18T09:20:15-05:00"
-updated: "2026-12-18T09:51:30-05:00"
+updated: "2026-12-20T12:25:00-05:00"
 type: article
 authors: ["An, Y.", "Oh, E. G.", "Schlitz, I. T."]
 venue: "Frontiers in Education"
@@ -34,7 +34,7 @@ source_depth: full text
 verified: [citation, numbers]
 ---
 
-> **Synthesis:** An, Oh, and Schlitz (2026) surveyed 150 U.S. faculty members recruited for their AI expertise about how they adopt and integrate [[generative-ai|generative AI]] into teaching and assessment. Nearly 70% perceived themselves as having adopted it in teaching, and when their open-ended descriptions were coded with the [[samr-model|SAMR framework]], Augmentation was the most common level, followed by Modification, with only a small share reaching Redefinition. Faculty held more positive attitudes toward GenAI in teaching than in [[assessment|assessment]], and their concerns clustered around plagiarism, [[academic-integrity|academic integrity]], and the difficulty of redesigning [[authentic-assessment|assessment]]. The authors conclude that meaningful [[pedagogical-partnerships|pedagogical integration]] and assessment redesign remain challenging even for faculty with AI expertise, and that institutions need to provide [[governance|clear policies]], discipline-specific guidance, and assessment-redesign support.
+> **Synthesis:** An, Oh, and Schlitz (2026) surveyed 150 U.S. [[teacher-role|faculty]] members recruited for their AI expertise about how they adopt and integrate [[generative-ai|generative AI]] into teaching and assessment. Nearly 70% perceived themselves as having adopted it in teaching, and when their open-ended descriptions were coded with the [[samr-model|SAMR framework]], Augmentation was the most common level, followed by Modification, with only a small share reaching Redefinition. Faculty held more positive attitudes toward GenAI in teaching than in [[assessment|assessment]], and their concerns clustered around plagiarism, [[academic-integrity|academic integrity]], and the difficulty of redesigning [[authentic-assessment|assessment]]. The authors conclude that meaningful [[pedagogical-partnerships|pedagogical integration]] and assessment redesign remain challenging even for faculty with AI expertise, and that institutions need to provide [[governance|clear policies]], discipline-specific guidance, and assessment-redesign support.
 
 ## Key Findings
 

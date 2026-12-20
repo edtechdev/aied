@@ -1,7 +1,7 @@
 ---
 title: "Between policy and pedagogy: writing teachers' perspectives on institutional AI policies and expectations"
 created: "2026-12-20T11:22:00-05:00"
-updated: "2026-12-20T11:22:00-05:00"
+updated: "2026-12-20T12:25:00-05:00"
 published: "2026"
 type: article
 authors: ["Mohammed Alzahrani", "Faris Aldubayyan", "Ibrahim Alshabi"]
@@ -25,12 +25,12 @@ ai_assist:
     role: drafting
     date: "2026-12-20"
     agent: hermes-agent
-connected_concepts: [educational-policy-ai, higher-ed, teacher-ai-competency, writing-education]
+connected_concepts: [educational-policy-ai, higher-ed, qualitative-research, teacher-ai-competency, teacher-role, writing-education]
 source_depth: full text
 verified: [citation, numbers]
 institutions: [educational-policy-ai]
 ---
-> **Synthesis:** Alzahrani, Aldubayyan and Alshabi (2026) explore how 10 writing teachers in Saudi Arabia view and navigate [[educational-policy-ai|institutional AI policies]] and expectations. The qualitative study used narrative frames and semi-structured interviews. The findings report that teachers expressed a lack of clear institutional guidance, leading them at times to navigate AI-related issues on their own. Teachers also said they were partially excluded from AI policy design, which mainly followed a top-down institutional approach. Despite these concerns, they perceived AI adoption as an inevitable development in higher education and a necessity they would need to adapt to in the future. The authors argue for clear AI policies tailored to writing teachers and for a bottom-up approach that involves teachers in policy drafting and implementation. The authors also argue that teachers' exclusion from policy design contributes to inconsistency between classrooms, and that a bottom-up process could make policies more usable. The study is qualitative and calls for further research.
+> **Synthesis:** Alzahrani, Aldubayyan and Alshabi (2026) explore how 10 [[writing-education|writing]] [[teacher-role|teachers]] in Saudi Arabia view and navigate [[educational-policy-ai|institutional AI policies]] and expectations. The [[qualitative-research|qualitative]] study used narrative frames and semi-structured interviews. The findings report that teachers expressed a lack of clear institutional guidance, leading them at times to navigate AI-related issues on their own. Teachers also said they were partially excluded from AI policy design, which mainly followed a top-down institutional approach. Despite these concerns, they perceived AI adoption as an inevitable development in [[higher-ed|higher education]] and a necessity they would need to adapt to in the future. The authors argue for clear AI policies tailored to writing teachers and for a bottom-up approach that involves teachers in policy drafting and implementation. The authors also argue that teachers' exclusion from policy design contributes to inconsistency between classrooms, and that a bottom-up process could make policies more usable. The study is qualitative and calls for further research.
 
 ## Key Findings
 1. Writing teachers reported a lack of clear institutional guidance on AI.
@@ -43,12 +43,12 @@ institutions: [educational-policy-ai]
 ## The gap between policy and pedagogy
 The paper's title captures a common experience: a policy exists at the institutional level, but a writing teacher still has to decide what to do on Monday. The teachers in this study reported that guidance was unclear, so they made individual judgments about student AI use, assignment design and feedback. That is a form of invisible labor. It also creates inconsistency: two teachers at the same institution may set different expectations because the policy does not address their classroom decisions. The authors' recommendation for clearer, writing-specific policies responds to that gap. A policy written for all disciplines may not answer a writing teacher's questions about authorship, revision or AI-assisted feedback.
 
-For [[writing-education]] and [[educational-policy-ai]], the study also raises a question about voice. The teachers felt excluded from policy design. That matters because writing teachers are close to the practices a policy regulates: how students draft, revise and cite. A top-down policy may be unintentionally misaligned with those practices. The authors argue for a bottom-up approach, not to replace institutional authority but to improve the fit between policy and pedagogy. That connects to [[teacher-ai-competency]]: policy implementation is a professional-learning task, not only a compliance task.
+For Writing and [[educational-policy-ai]], the study also raises a question about voice. The teachers felt excluded from policy design. That matters because writing teachers are close to the practices a policy regulates: how students draft, revise and cite. A top-down policy may be unintentionally misaligned with those practices. The authors argue for a bottom-up approach, not to replace institutional authority but to improve the fit between policy and pedagogy. That connects to [[teacher-ai-competency]]: policy implementation is a professional-learning task, not only a compliance task.
 
 ## What the study can show
 The study is qualitative and involves 10 teachers. It can describe how those teachers experienced policy and what they did in response; it cannot show how widespread those experiences are or whether a different policy would change practice. The use of narrative frames and interviews gives rich accounts of teachers' reasoning. The Saudi context is also important: the authors describe a setting where AI policies are emerging and where teachers are negotiating expectations. A reader should not assume the same pattern in systems with more established AI guidance.
 
-For [[higher-ed]], the study suggests three practical steps. First, make policy specific enough to answer classroom questions: What counts as AI-assisted writing? How should students disclose use? What is allowed in drafting and revision? Second, involve teachers in drafting and revising the policy. Third, provide professional development that helps teachers interpret the policy in their courses. The paper does not test these steps, but its accounts of teachers navigating alone make a plausible case for them. The contribution is a qualitative picture of the policy–pedagogy gap in writing instruction.
+For Higher Education, the study suggests three practical steps. First, make policy specific enough to answer classroom questions: What counts as AI-assisted writing? How should students disclose use? What is allowed in drafting and revision? Second, involve teachers in drafting and revising the policy. Third, provide professional development that helps teachers interpret the policy in their courses. The paper does not test these steps, but its accounts of teachers navigating alone make a plausible case for them. The contribution is a qualitative picture of the policy–pedagogy gap in writing instruction.
 
 ## What this means for practice
 - **Writing program leaders.** Write policies that address drafting, revision, feedback and disclosure, not only general AI use.

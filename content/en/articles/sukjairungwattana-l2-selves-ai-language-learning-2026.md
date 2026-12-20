@@ -1,7 +1,7 @@
 ---
 title: "How L2 selves shape attitudes toward AI-assisted language learning: the mediating roles of intrinsic and extrinsic motivation in cross-cultural Asian contexts"
 created: "2026-12-20T10:56:03-05:00"
-updated: "2026-12-20T10:56:03-05:00"
+updated: "2026-12-20T12:25:00-05:00"
 published: "2026"
 type: article
 authors: ["Paisan Sukjairungwattana", "Wanting Chen", "Ziyu Wang", "Wei Xu"]
@@ -25,11 +25,11 @@ ai_assist:
     role: drafting
     date: "2026-12-20"
     agent: hermes-agent
-connected_concepts: [language-learning, motivation]
+connected_concepts: [english-education, language-learning, learners, longitudinal-research, motivation, self-report-measures]
 source_depth: full text
 verified: [citation, numbers]
 ---
-> **Synthesis:** Sukjairungwattana et al. (2026) investigate how the L2 motivational self-system relates to attitudes toward AI-assisted second-language learning, and whether intrinsic and [[motivation|extrinsic motivation]] mediate those relationships. Questionnaire data were collected from 361 participants learning Chinese or English as a foreign language in Thailand, Macau and Mainland China. Correlational analysis, hierarchical regression and bootstrapping were used to test mediational relations. Both the ought-to L2 self and the ideal L2 self were significantly associated with attitudes toward AI-enhanced L2 learning, with the ideal L2 self showing the stronger association. In the overall sample and in the Thai and Mainland Chinese subsamples, intrinsic and extrinsic motivation mediated the relationships. The study is cross-sectional and uses self-report measures. The authors also argue that the L2 self is not a fixed trait; it can be supported through activities that help learners connect AI-assisted practice with their imagined future use of the language. The study is exploratory and calls for longitudinal work.
+> **Synthesis:** Sukjairungwattana et al. (2026) investigate how the L2 motivational self-system relates to attitudes toward AI-assisted second-[[language-learning|language learning]], and whether intrinsic and [[motivation|extrinsic motivation]] mediate those relationships. Questionnaire data were collected from 361 participants learning Chinese or [[english-education|English as a foreign language]] in Thailand, Macau and Mainland China. Correlational analysis, hierarchical regression and bootstrapping were used to test mediational relations. Both the ought-to L2 self and the ideal L2 self were significantly associated with attitudes toward AI-enhanced L2 learning, with the ideal L2 self showing the stronger association. In the overall sample and in the Thai and Mainland Chinese subsamples, intrinsic and extrinsic motivation mediated the relationships. The study is cross-sectional and uses [[self-report-measures|self-report measures]]. The authors also argue that the L2 self is not a fixed trait; it can be supported through activities that help [[learners|learners]] connect AI-assisted practice with their imagined future use of the language. The study is exploratory and calls for [[longitudinal-research|longitudinal]] work.
 
 ## Key Findings
 1. The ideal L2 self and ought-to L2 self were both associated with attitudes toward AI-assisted L2 learning.
@@ -42,7 +42,7 @@ verified: [citation, numbers]
 ## Why the L2 self matters
 The L2 motivational self-system describes how learners imagine their future language-using selves. The ideal L2 self is the person a learner wants to become as a language user; the ought-to L2 self reflects obligations and expectations that the learner feels they should meet. The paper asks whether these self-guides are associated with attitudes toward AI-assisted learning, and whether motivation helps explain the link. If a student imagines using English or Chinese in a future career, a tool that offers practice and feedback may feel relevant; if the tool feels disconnected from the learner's future self, it may be perceived as a generic add-on.
 
-For [[language-learning]], the study suggests that attitudes toward AI are not only a matter of perceived usefulness or ease of use. They are also shaped by the learner's sense of who they are becoming. That has practical implications: a teacher can connect AI practice to a learner's goals, use examples from their intended field and ask them to reflect on how a tool supports their own language trajectory. The mediating role of intrinsic and extrinsic motivation is also useful because it suggests that a tool's value is experienced through a learner's reasons for using it. For [[motivation]], the study treats AI acceptance as part of a longer motivational process rather than as a separate technology-adoption decision.
+For Language Learning, the study suggests that attitudes toward AI are not only a matter of perceived usefulness or ease of use. They are also shaped by the learner's sense of who they are becoming. That has practical implications: a teacher can connect AI practice to a learner's goals, use examples from their intended field and ask them to reflect on how a tool supports their own language trajectory. The mediating role of intrinsic and extrinsic motivation is also useful because it suggests that a tool's value is experienced through a learner's reasons for using it. For [[motivation]], the study treats AI acceptance as part of a longer motivational process rather than as a separate technology-adoption decision.
 
 ## What the mediation model adds
 The study's mediational analysis moves beyond a simple correlation between self-guides and attitudes. It proposes a path: self-guides are associated with motivation, and motivation is associated with attitudes. That is a plausible account, but the cross-sectional design cannot determine whether the self-guides come first, whether attitudes and motivation reinforce one another over time, or whether a third factor—prior language achievement, teacher support or access—explains the pattern. The authors are careful to describe associations; a reader should not infer that changing a student's L2 self will automatically change their attitude toward AI.

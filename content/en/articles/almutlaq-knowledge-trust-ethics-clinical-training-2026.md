@@ -1,7 +1,7 @@
 ---
 title: "Knowledge, trust, and ethics of AI in clinical training: a developing country perspective"
 created: "2026-12-20T05:34:00-05:00"
-updated: "2026-12-20T05:34:00-05:00"
+updated: "2026-12-20T12:25:00-05:00"
 published: "2026-12-17"
 type: article
 authors: ["AlMutlaq, A. J.", "Khabour, O. F.", "Alzoubi, K. H.", "Al-Delaimy, W. K."]
@@ -26,11 +26,11 @@ ai_assist:
     role: drafting
     date: "2026-12-20"
     agent: hermes-agent
-connected_concepts: [ai-literacy, equity-in-ai-education, ethics, human-in-the-loop-ai, medical-education, privacy, trust, trust-calibration]
+connected_concepts: [ai-literacy, equity-in-ai-education, ethics, higher-ed, human-in-the-loop-ai, learning-gains, medical-education, privacy, self-report-measures, trust, trust-calibration]
 source_depth: full text
 verified: [citation, numbers]
 ---
-> **Synthesis:** AlMutlaq et al. (2026) surveyed 699 [[medical-education|medical students]] in their clinical years at six Jordanian universities to describe their knowledge of medical AI, their [[trust]] in it for clinical training, and their [[ethics|ethical views]]. On a composite of self-rated knowledge, awareness and prior training, knowledge was moderate-to-low, with a mean of 2.66 out of 5. Ordinal regression associated higher knowledge with higher reported income and stronger academic performance, while gender, nationality and year of study showed no significant link. Trust was cautious: about one third of students expressed absolute trust across three items, and majorities agreed AI could cause medical errors or provide inaccurate information. Ethical concern was broad, with most agreeing that AI integration requires training and guidelines and that physicians should remain responsible for recommendations. Because the design is a cross-sectional convenience survey using self-report, the links are associations, and the authors stress that the ethical agreement reflects [[ai-literacy|awareness]] and support, not demonstrated competence.
+> **Synthesis:** AlMutlaq et al. (2026) surveyed 699 [[medical-education|medical students]] in their clinical years at six Jordanian [[higher-ed|universities]] to describe their knowledge of medical AI, their [[trust]] in it for clinical training, and their [[ethics|ethical views]]. On a composite of self-rated knowledge, awareness and prior training, knowledge was moderate-to-low, with a mean of 2.66 out of 5. Ordinal regression associated higher knowledge with higher reported income and stronger [[learning-gains|academic performance]], while gender, nationality and year of study showed no significant link. Trust was cautious: about one third of students expressed absolute trust across three items, and majorities agreed AI could cause medical errors or provide inaccurate information. Ethical concern was broad, with most agreeing that AI integration requires training and guidelines and that physicians should remain responsible for recommendations. Because the design is a cross-sectional convenience survey using [[self-report-measures|self-report]], the links are associations, and the authors stress that the ethical agreement reflects [[ai-literacy|awareness]] and support, not demonstrated competence.
 
 ## Key Findings
 

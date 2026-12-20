@@ -1,7 +1,7 @@
 ---
 title: "Interacting with AI dialogue agents in educational games: Chinese college students' behavioral intention based on an extended TPB model integrating AI awareness, evaluation, aesthetics, and perceived strengths"
 created: "2026-12-20T08:13:48-05:00"
-updated: "2026-12-20T08:13:48-05:00"
+updated: "2026-12-20T12:25:00-05:00"
 type: article
 published: "2026-12-18"
 authors: ["Yang, S.", "Zhang, X.", "Qiao, Y."]
@@ -30,7 +30,7 @@ ai_assist:
     agent: hermes-agent
 ---
 
-> **Synthesis:** Yang, Zhang, and Qiao (2026) surveyed 408 Chinese [[higher-ed|university]] students about whether they intend to use [[conversational-ai|AI dialogue agents]] in [[game-based-learning|educational games]], extending the [[theory-of-planned-behavior|theory of planned behavior]] with four AI-specific beliefs: awareness of AI, evaluation of AI, aesthetics, and perceived strengths. Participants first spent up to an hour with the dialogue agents in Aivilization, a social-simulation game, then rated the constructs on a questionnaire analyzed by covariance-based structural equation modeling. Attitude, subjective norms, and perceived behavioral control still predicted intention, but the added beliefs split along different routes: awareness of AI lifted perceived control and intention without changing attitude, while evaluation of AI and perceived strengths reached intention only through attitude and perceived control. The sharpest result was experiential — students' judgment of the agent's appearance and interaction quality was the strongest direct predictor of intention to use it. The mediation models accounted for about a fifth of the variance in intention, and female students reported more favorable ratings on most constructs. The authors read the pattern as a design signal: how an AI agent looks and feels can matter more than what students know about it.
+> **Synthesis:** Yang, Zhang, and Qiao (2026) surveyed 408 Chinese [[higher-ed|university]] students about whether they intend to use [[conversational-ai|AI dialogue agents]] in [[game-based-learning|educational games]], extending the [[theory-of-planned-behavior|theory of planned behavior]] with four AI-specific beliefs: awareness of AI, [[ai-ed-evaluation|evaluation of AI]], aesthetics, and perceived strengths. Participants first spent up to an hour with the dialogue agents in Aivilization, a social-simulation game, then rated the constructs on a questionnaire analyzed by covariance-based structural equation modeling. Attitude, subjective norms, and perceived behavioral control still predicted intention, but the added beliefs split along different routes: awareness of AI lifted perceived control and intention without changing attitude, while evaluation of AI and perceived strengths reached intention only through attitude and perceived control. The sharpest result was experiential — students' judgment of the agent's appearance and interaction quality was the strongest direct predictor of intention to use it. The mediation models accounted for about a fifth of the variance in intention, and female students reported more favorable ratings on most constructs. The authors read the pattern as a design signal: how an [[agentic-ai|AI agent]] looks and feels can matter more than what students know about it.
 
 ## Key Findings
 

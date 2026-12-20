@@ -1,7 +1,7 @@
 ---
 title: "Examining Temporality in Self-Regulated Writing Relative to Learners' Own Pace"
 created: "2026-12-20T02:47:48-05:00"
-updated: "2026-12-20T02:47:48-05:00"
+updated: "2026-12-20T12:25:00-05:00"
 type: article
 authors: ["Borchers, C.", "Ramazan, O.", "Li, T.", "Li, X.", "Raković, M.", "Gašević, D."]
 published: "2026"
@@ -29,7 +29,7 @@ source_depth: full text
 verified: [citation, numbers, links]
 ---
 
-> **Synthesis:** Borchers et al. (2026) ask whether the pace of a writing episode is local to the episodes around it. In [[writing-education|writing education]], [[learning-analytics|learning analytics]] usually summarizes time on task or average episode duration, collapsing how a session unfolds. Using 3,360 writing episodes from 407 secondary school learners, the authors compare each episode's duration with the same writer's typical pace, then compare the observed sequence with within-session random order. Nearby episodes are more similar in pace than chance, but the signal weakens quickly: it is strongest one and two episodes apart and gone by four or five. The pattern survives adjustment for common [[self-regulated-learning|self-regulated learning]] process patterns and session position. The study is an observational [[quantitative-research|quantitative research]] analysis with no learning outcome or intervention; it offers a short-horizon signal for [[research-methods-aied|research methods]] and adaptive support rather than a claim that slow episodes mean struggle.
+> **Synthesis:** Borchers et al. (2026) ask whether the pace of a writing episode is local to the episodes around it. In [[writing-education|writing education]], [[learning-analytics|learning analytics]] usually summarizes time on task or average episode duration, collapsing how a session unfolds. Using 3,360 writing episodes from 407 [[secondary-education|secondary school]] [[learners|learners]], the authors compare each episode's duration with the same writer's typical pace, then compare the observed sequence with within-session random order. Nearby episodes are more similar in pace than chance, but the signal weakens quickly: it is strongest one and two episodes apart and gone by four or five. The pattern survives adjustment for common [[self-regulated-learning|self-regulated learning]] process patterns and session position. The study is an observational [[quantitative-research|quantitative research]] analysis with no learning outcome or intervention; it offers a short-horizon signal for [[research-methods-aied|research methods]] and adaptive support rather than a claim that slow episodes mean struggle.
 
 ## Key Findings
 

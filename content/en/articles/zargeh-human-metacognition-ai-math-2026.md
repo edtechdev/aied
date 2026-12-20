@@ -1,7 +1,7 @@
 ---
 title: "Human metacognition and AI metacognitive-like behavior in mathematics learning"
 created: "2026-12-20T05:34:00-05:00"
-updated: "2026-12-20T05:34:00-05:00"
+updated: "2026-12-20T12:25:00-05:00"
 published: "2026-12-16"
 type: article
 authors: ["Zargeh, C."]
@@ -25,11 +25,11 @@ ai_assist:
     role: drafting
     date: "2026-12-20"
     agent: hermes-agent
-connected_concepts: [ai-sycophancy, cognitive-offloading, desirable-difficulties, distributed-cognition, generative-ai, intelligent-tutoring, math-education, metacognition, productive-failure, scaffolding, self-regulated-learning]
+connected_concepts: [ai-sycophancy, cognitive-offloading, desirable-difficulties, distributed-cognition, generative-ai, intelligent-tutoring, learners, math-education, metacognition, problem-solving, productive-failure, scaffolding, self-regulated-learning]
 source_depth: full text
 verified: [citation, numbers]
 ---
-> **Synthesis:** Zargeh (2026) analyzes how [[generative-ai|generative AI]] is reshaping cognitive and metacognitive activity in mathematics learning. The paper asks which metacognitive-like processes contemporary generative AI systems display during problem solving, how delegating mathematical activity redistributes the roles of learner and AI, and under what forms of human–AI interaction systems might substitute for, augment, or reconfigure students' engagement. It is a conceptual analysis that synthesizes literature on [[metacognition]], [[math-education|mathematics education]], [[cognitive-offloading]], [[distributed-cognition]] and [[intelligent-tutoring|intelligent tutoring]] rather than reporting new data. Its central argument is that the functional resemblance between human monitoring and AI self-correction is real but unreliable, so the educational question is not whether AI can perform these functions but which ones learners still need to exercise themselves. Zargeh proposes three interaction modes — substitution, augmentation and reconfiguration — and two design principles: progressive delegation of mathematical activity and progressive transfer of metacognitive responsibility. The framework is a theorized typology requiring empirical validation, not a tested model.
+> **Synthesis:** Zargeh (2026) analyzes how [[generative-ai|generative AI]] is reshaping cognitive and metacognitive activity in mathematics learning. The paper asks which metacognitive-like processes contemporary generative AI systems display during [[problem-solving|problem solving]], how delegating mathematical activity redistributes the roles of learner and AI, and under what forms of human–AI interaction systems might substitute for, augment, or reconfigure students' engagement. It is a conceptual analysis that synthesizes literature on [[metacognition]], [[math-education|mathematics education]], [[cognitive-offloading]], [[distributed-cognition]] and [[intelligent-tutoring|intelligent tutoring]] rather than reporting new data. Its central argument is that the functional resemblance between human monitoring and AI self-correction is real but unreliable, so the educational question is not whether AI can perform these functions but which ones [[learners|learners]] still need to exercise themselves. Zargeh proposes three interaction modes — substitution, augmentation and reconfiguration — and two design principles: progressive delegation of mathematical activity and progressive transfer of metacognitive responsibility. The framework is a theorized typology requiring empirical validation, not a tested model.
 
 *This page summarizes a conceptual paper. It reports no new data: there is no sample, instrument or result, and every empirical claim in it is cited from other work or asserted. Its method is a conceptual-analytical synthesis of 60 references, 26 of which form the core literature analyzed.*
 

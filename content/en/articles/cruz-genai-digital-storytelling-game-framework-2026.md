@@ -1,7 +1,7 @@
 ---
 title: "A pedagogical framework for generative AI–enabled digital storytelling for game: Case study in higher education"
 created: "2026-12-20T06:44:00-05:00"
-updated: "2026-12-20T06:44:00-05:00"
+updated: "2026-12-20T12:25:00-05:00"
 published: "2026-12-01"
 type: article
 authors: ["Cruz, S.", "Araújo, S."]
@@ -27,11 +27,11 @@ ai_assist:
     role: drafting
     date: "2026-12-20"
     agent: hermes-agent
-connected_concepts: [agency, game-based-learning, generative-ai, human-ai-collaboration, process-oriented-assessment, scaffolding, self-assessment, storytelling-in-education]
+connected_concepts: [agency, assessment, creativity, game-based-learning, generative-ai, higher-ed, human-ai-collaboration, mixed-methods-research, process-oriented-assessment, prompt-engineering, scaffolding, self-assessment, storytelling-in-education, undergraduate-education]
 source_depth: full text
 verified: [citation, numbers]
 ---
-> **Synthesis:** Cruz and Araújo (2026) examine how an AI-enabled [[storytelling-in-education|digital storytelling]] framework played out in a six-week undergraduate game-development project with 21 students at a Portuguese public university. The mixed-methods interpretive case study combined observation and field notes, a post-project questionnaire, reflective accounts, available AI-interaction records, and criterion-referenced assessment of the completed games. It asked how students used [[generative-ai]], how they perceived its contribution, and how those perceptions compared with observable features of their artifacts. The authors found that students rated both their games and the tool's contribution highly, but positive self-evaluation did not reliably track demonstrated creativity: the more original and coherent artifacts came from students who defined constraints, compared alternatives, tested outputs and transformed generated material, often prompted by tutor questioning. They describe [[human-ai-collaboration|co-creation]] as an observable sequence of prompting, inspection and revision rather than frequent use, and argue that [[agency|creative agency]] is preserved through documentation and [[process-oriented-assessment|process assessment]]. The main limit is the design: one cohort, one course, no comparison condition and no baseline, so the study supports analytical transferability rather than causal claims that the framework raised creativity.
+> **Synthesis:** Cruz and Araújo (2026) examine how an AI-enabled [[storytelling-in-education|digital storytelling]] framework played out in a six-week [[undergraduate-education|undergraduate]] game-development project with 21 students at a Portuguese public [[higher-ed|university]]. The [[mixed-methods-research|mixed-methods]] interpretive case study combined observation and field notes, a post-project questionnaire, reflective accounts, available AI-interaction records, and criterion-referenced [[assessment|assessment]] of the completed games. It asked how students used [[generative-ai]], how they perceived its contribution, and how those perceptions compared with observable features of their artifacts. The authors found that students rated both their games and the tool's contribution highly, but positive [[self-assessment|self-evaluation]] did not reliably track demonstrated [[creativity|creativity]]: the more original and coherent artifacts came from students who defined constraints, compared alternatives, tested outputs and transformed generated material, often prompted by tutor questioning. They describe [[human-ai-collaboration|co-creation]] as an observable sequence of [[prompt-engineering|prompting]], inspection and revision rather than frequent use, and argue that [[agency|creative agency]] is preserved through documentation and [[process-oriented-assessment|process assessment]]. The main limit is the design: one cohort, one course, no comparison condition and no baseline, so the study supports analytical transferability rather than causal claims that the framework raised creativity.
 
 ## Key Findings
 1. **High self-ratings did not establish creative gains.** Students placed their games near the top of a five-point scale on every dimension (median 4), and most rated the experience very positively.
@@ -51,7 +51,7 @@ Safeguards make generated material provisional: double-sourcing factual claims, 
 
 Students worked individually over six weeks, most on historical narratives about medicinal plants and pharmacopoeia; one addressed waste collection and recycling. Fourteen generated at least one visual asset — 13 settings, ten characters, nine objects, six covers or titles and four cards or interface elements — and 18 incorporated audio, five using generative tools. On a single item asking whether generative AI helped them think more creatively and adapt complex mechanics, the mean was 4.24 with a median of 4; 18 agreed or strongly agreed, ten strongly. At the end nine described the contribution as profound or transformative, 11 as significant and one as useful at key moments; 15 rated the experience “very positive” and six “positive”.
 
-Costs accompanied enthusiasm. Eighteen reported at least one limitation: 12 named time spent correcting or refining outputs, seven technical, access, language or rendering difficulties, six generic or poorly contextualized outputs, and four difficulty controlling visual or narrative style. Several students stressed retained judgment. The authors read the ceiling effects as a property of [[self-assessment|self-reports]].
+Costs accompanied enthusiasm. Eighteen reported at least one limitation: 12 named time spent correcting or refining outputs, seven technical, access, language or rendering difficulties, six generic or poorly contextualized outputs, and four difficulty controlling visual or narrative style. Several students stressed retained judgment. The authors read the ceiling effects as a property of self-reports.
 
 ## Perceived and demonstrated creativity
 

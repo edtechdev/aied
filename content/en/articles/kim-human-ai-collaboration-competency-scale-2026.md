@@ -1,7 +1,7 @@
 ---
 title: "Developing and validating the human-AI collaboration competency scale"
 created: "2026-12-20T10:21:19-05:00"
-updated: "2026-12-20T10:21:19-05:00"
+updated: "2026-12-20T12:25:00-05:00"
 published: "2026"
 type: article
 authors: ["Hyeeun Kim", "Eun Hye Ham", "Young Hoan Cho"]
@@ -25,11 +25,11 @@ ai_assist:
     role: drafting
     date: "2026-12-20"
     agent: hermes-agent
-connected_concepts: [ai-literacy, educational-measurement, human-ai-collaboration, self-report-measures]
+connected_concepts: [ai-literacy, collaborative-learning, educational-measurement, human-ai-collaboration, learners, learning-design, regulation, secondary-education, self-report-measures]
 source_depth: full text
 verified: [citation, numbers]
 ---
-> **Synthesis:** Kim, Ham, and Cho (2026) address a measurement gap in the growing literature on [[human-ai-collaboration]]: learners are often asked whether they work with AI, but rarely asked how competently they allocate roles, coordinate tasks, and integrate their contributions with a machine. The authors develop the Human–AI Collaboration Competency (HACC) Scale around five constructs—engagement, fluency, team bond, interdependence, and task regulation—and validate it with two independent samples of high school students. Exploratory factor analysis in one sample and confirmatory factor analysis in the other support a 25-item structure, and the scale correlates with digital literacy, [[ai-literacy|AI literacy]], AI attitude, and collaborative learning skills. The contribution is a usable self-report instrument rather than a claim that collaboration with AI can be reduced to a single score. The five-factor structure is a differentiated profile of how learners coordinate with AI, and the authors argue that the scale can support both future research and instructional design.
+> **Synthesis:** Kim, Ham, and Cho (2026) address a [[educational-measurement|measurement]] gap in the growing literature on [[human-ai-collaboration]]: [[learners|learners]] are often asked whether they work with AI, but rarely asked how competently they allocate roles, coordinate tasks, and integrate their contributions with a machine. The authors develop the Human–AI Collaboration Competency (HACC) Scale around five constructs—engagement, fluency, team bond, interdependence, and task [[regulation|regulation]]—and validate it with two independent samples of [[secondary-education|high school]] students. Exploratory factor analysis in one sample and confirmatory factor analysis in the other support a 25-item structure, and the scale correlates with digital literacy, [[ai-literacy|AI literacy]], AI attitude, and [[collaborative-learning|collaborative learning]] skills. The contribution is a usable [[self-report-measures|self-report]] instrument rather than a claim that collaboration with AI can be reduced to a single score. The five-factor structure is a differentiated profile of how learners coordinate with AI, and the authors argue that the scale can support both future research and [[learning-design|instructional design]].
 
 ## Key Findings
 1. The HACC Scale measures perceived competence across five distinct dimensions: engagement, fluency, team bond, interdependence, and task regulation.
@@ -47,7 +47,7 @@ The scale's five dimensions also make the construct teachable. Engagement and fl
 ## What the validation does and does not establish
 The two-sample design is the paper's main methodological strength. Using an exploratory sample and a separate confirmatory sample reduces the risk that the five-factor pattern is an artifact of one dataset. The reported convergent correlations are also sensible: students who report stronger digital and AI literacy, more favorable attitudes toward AI, and stronger collaborative learning skills tend to rate themselves higher on human–AI collaboration. That pattern is consistent with the authors' argument that the scale taps a competence rather than a preference, but it does not establish how the competency develops over time or whether it predicts actual performance.
 
-The page also has to keep the object of measurement clear. A self-report instrument can tell an instructor how students perceive their collaboration, not how well they collaborate on a demanding or ethically ambiguous task. The authors describe perceived competency, and the items should be read that way. For [[self-report-measures]], the contribution is a transparent domain-specific tool; for [[educational-measurement]], it is a reminder that factor structure and convergent correlations are only the first stages of a validity argument. Future work would need performance tasks, longitudinal evidence, and samples beyond high school to show whether the five dimensions hold across contexts and whether scores change in expected ways after instruction.
+The page also has to keep the object of measurement clear. A self-report instrument can tell an instructor how students perceive their collaboration, not how well they collaborate on a demanding or ethically ambiguous task. The authors describe perceived competency, and the items should be read that way. For Self-Report Measures, the contribution is a transparent domain-specific tool; for Educational Measurement, it is a reminder that factor structure and convergent correlations are only the first stages of a validity argument. Future work would need performance tasks, longitudinal evidence, and samples beyond high school to show whether the five dimensions hold across contexts and whether scores change in expected ways after instruction.
 
 ## What this means for practice
 - **Instructors.** Use the HACC profile as a formative conversation starter before group work with AI, not as a grade or a placement decision.

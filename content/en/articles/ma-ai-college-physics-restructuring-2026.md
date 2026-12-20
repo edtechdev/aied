@@ -1,7 +1,7 @@
 ---
 title: "Artificial intelligence in college physics education: A critical review and three-level instructional restructuring framework"
 created: "2026-12-19T09:49:48-05:00"
-updated: "2026-12-19T09:49:48-05:00"
+updated: "2026-12-20T12:25:00-05:00"
 type: article
 authors: ["Ma, X.-P.", "Li, H.", "Piao, H.-G.", "Cui, X.", "Zhang, S."]
 published: "2026-12-17"
@@ -31,7 +31,7 @@ ai_assist:
     agent: hermes-agent
 ---
 
-> **Synthesis:** Ma et al. (2026) critically review 29 peer-reviewed studies of AI in college [[physics-education|physics education]] and propose a three-level framework for instructional restructuring. The evidence they find is limited but consistent: [[llm|large language models]] handle routine physics computation at or above strong human benchmarks, yet still struggle with multi-step modeling and reasoning, and [[automated-assessment|AI grading]] agrees with human graders on computational items far more than on open-ended explanations. Across tutoring, laboratory, and [[teacher-ai-competency|faculty development]] studies, the authors argue that outcomes depend on interaction design rather than on the tool alone, while the laboratory literature remains the thinnest. Their framework moves from instrumental adjustment of teaching methods, to reorganization of teaching processes, to reexamination of teaching objectives, drawing on [[constructivist|constructivist learning theory]], [[cognitive-load-theory|cognitive load theory]], and [[tpack|TPACK]]. Institutional constraints such as large classes and closed-book examinations mediate whether any level translates into practice.
+> **Synthesis:** Ma et al. (2026) critically review 29 peer-reviewed studies of AI in [[higher-ed|college]] [[physics-education|physics education]] and propose a three-level framework for instructional restructuring. The evidence they find is limited but consistent: [[llm|large language models]] handle routine physics computation at or above strong human [[benchmark|benchmarks]], yet still struggle with multi-step modeling and reasoning, and [[automated-assessment|AI grading]] agrees with human graders on computational items far more than on open-ended explanations. Across tutoring, laboratory, and [[teacher-ai-competency|faculty development]] studies, the authors argue that outcomes depend on interaction design rather than on the tool alone, while the laboratory literature remains the thinnest. Their framework moves from instrumental adjustment of [[pedagogy|teaching methods]], to reorganization of teaching processes, to reexamination of teaching objectives, drawing on [[constructivist|constructivist learning theory]], [[cognitive-load-theory|cognitive load theory]], and [[tpack|TPACK]]. Institutional constraints such as large classes and closed-book examinations mediate whether any level translates into practice.
 
 *This is a critical literature review and framework proposal with no primary data; the authors state that the three-level framework awaits empirical validation.*
 

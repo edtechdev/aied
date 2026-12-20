@@ -1,7 +1,7 @@
 ---
 title: "Measuring attitudes of ethical use of GenAI in the work of university educators in Slovakia"
 created: "2026-12-20T12:05:00-05:00"
-updated: "2026-12-20T12:05:00-05:00"
+updated: "2026-12-20T12:25:00-05:00"
 published: "2026"
 type: article
 authors: ["Roman Chinoracky", "Natalia Stalmasekova", "Petra Holla Bachanova", "Margita Majercakova"]
@@ -25,11 +25,11 @@ ai_assist:
     role: drafting
     date: "2026-12-20"
     agent: hermes-agent
-connected_concepts: [educational-policy-ai, ethics, teacher-ai-competency]
+connected_concepts: [educational-policy-ai, ethics, governance, higher-ed, teacher-ai-competency, teacher-role]
 source_depth: full text
 verified: [citation, numbers]
 ---
-> **Synthesis:** Chinoracky et al. (2026) surveyed 388 university educators in Slovakia about 31 ethical dilemmas of [[generative-ai|generative AI]] use across seven domains of academic work. The survey asked educators to evaluate ethically safer versus riskier responses, allowing the authors to examine both absolute endorsement of safer options and relative priorities among dilemmas. Mean responses favored ethically safer alternatives for all 31 dilemmas. Differences between dilemmas were significant within every academic domain, indicating a differentiated hierarchy rather than a single attitude toward GenAI. The study links [[ethics]], [[teacher-ai-competency]] and institutional governance: it shows which concerns educators prioritize and where shared rules or dedicated guidance are needed. For universities and ethics committees, the results offer an empirical basis for prioritizing AI-governance provisions instead of treating "AI ethics" as one homogeneous issue. The dilemmas are hypothetical, so the results show perceived acceptability rather than how educators act when facing a real conflict. That gap is the study's main boundary.
+> **Synthesis:** Chinoracky et al. (2026) surveyed 388 university [[teacher-role|educators]] in Slovakia about 31 ethical dilemmas of [[generative-ai|generative AI]] use across seven domains of academic work. The survey asked educators to evaluate ethically safer versus riskier responses, allowing the authors to examine both absolute endorsement of safer options and relative priorities among dilemmas. Mean responses favored ethically safer alternatives for all 31 dilemmas. Differences between dilemmas were significant within every academic domain, indicating a differentiated hierarchy rather than a single attitude toward GenAI. The study links [[ethics]], [[teacher-ai-competency]] and institutional [[governance|governance]]: it shows which concerns educators prioritize and where shared rules or dedicated guidance are needed. For [[higher-ed|universities]] and ethics committees, the results offer an empirical basis for prioritizing AI-governance provisions instead of treating "AI ethics" as one homogeneous issue. The dilemmas are hypothetical, so the results show perceived acceptability rather than how educators act when facing a real conflict. That gap is the study's main boundary.
 
 ## Key Findings
 1. The sample comprised 388 educators at Slovak public and private universities.

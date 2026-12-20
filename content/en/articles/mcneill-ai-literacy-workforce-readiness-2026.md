@@ -1,7 +1,7 @@
 ---
 title: "Bridging the AI literacy gap: mixed-methods evidence from employers on workforce readiness and curriculum priorities"
 created: "2026-12-20T10:21:19-05:00"
-updated: "2026-12-20T10:21:19-05:00"
+updated: "2026-12-20T12:25:00-05:00"
 published: "2026"
 type: article
 authors: ["Laura McNeill", "Mohammad Mohi Uddin", "Stephen Abu", "Mengshi Pei", "Idowu David Awoyemi", "Lesley Regalado"]
@@ -26,12 +26,12 @@ ai_assist:
     role: drafting
     date: "2026-12-20"
     agent: hermes-agent
-connected_concepts: [ai-literacy, career-development-and-readiness, higher-ed, mixed-methods-research]
+connected_concepts: [ai-literacy, career-development-and-readiness, curriculum-design, ethics, higher-ed, human-in-the-loop-ai, mixed-methods-research, prompt-engineering, technical-and-professional-writing, undergraduate-education]
 source_depth: full text
 verified: [citation, numbers]
 pedagogy: [career-development-and-readiness]
 ---
-> **Synthesis:** McNeill et al. (2026) examine the gap between undergraduate preparation and workplace expectations through a mixed-methods study grounded in employers' perspectives. The design unfolds in four phases: a structured narrative review, industry focus groups and interviews, survey development, and a convenience sample of 110 predominantly U.S. employers. Employers described AI readiness as socio-technical: task-specific prompting and tool fluency matter, but so do professional communication, collaboration, human oversight, and judgment. They also rated recent graduates as underprepared in verifying AI output and in the ethics of AI use. The authors translate those findings into a workforce-informed competency framework and a set of curriculum priorities. The framework treats [[career-development-and-readiness|workforce readiness]] as a partnership between technical and human-centered competencies, and the authors recommend that verification and responsible use be core outcomes in undergraduate AI courses. The study is descriptive, but its four-phase design makes the employer perspective explicit. It also gives curriculum designers a way to connect tool training to professional judgment.
+> **Synthesis:** McNeill et al. (2026) examine the gap between [[undergraduate-education|undergraduate]] preparation and workplace expectations through a [[mixed-methods-research|mixed-methods]] study grounded in employers' perspectives. The design unfolds in four phases: a structured narrative review, industry focus groups and interviews, survey development, and a convenience sample of 110 predominantly U.S. employers. Employers described AI readiness as socio-technical: task-specific [[prompt-engineering|prompting]] and tool fluency matter, but so do [[technical-and-professional-writing|professional communication]], collaboration, [[human-in-the-loop-ai|human oversight]], and judgment. They also rated recent graduates as underprepared in verifying AI output and in the [[ethics|ethics of AI]] use. The authors translate those findings into a workforce-informed competency framework and a set of [[curriculum-design|curriculum]] priorities. The framework treats [[career-development-and-readiness|workforce readiness]] as a partnership between technical and human-centered competencies, and the authors recommend that verification and responsible use be core outcomes in undergraduate AI courses. The study is descriptive, but its four-phase design makes the employer perspective explicit. It also gives curriculum designers a way to connect tool training to professional judgment.
 
 ## Key Findings
 1. Employers defined AI readiness as a socio-technical capability that combines tool fluency with communication, collaboration, oversight, and judgment.
@@ -49,7 +49,7 @@ The competency framework is organized around five employer-informed areas and re
 ## Using the framework without overclaiming
 For [[higher-ed]] programs, the report is most useful as a design brief. Faculty can ask which assignments require students to verify AI output, which require them to explain the limits of a model's answer, and which require them to document their use in ways that a workplace would recognize. The framework does not specify a single course sequence, and its five competencies should be treated as a starting point for local negotiation rather than a universal taxonomy. The authors describe a convenience sample recruited through professional networks, so the percentages or ratings should be read as the views of this group, not as a representative survey of all employers.
 
-The study also illustrates a tension in [[mixed-methods-research]]: the phases inform one another, but they answer different questions. The narrative review identifies documented industry needs; the interviews explain how employers interpret those needs; the survey shows which priorities are shared across a larger group. A program that adopts the framework should keep those evidence types distinct when it evaluates its own curriculum. The strongest use of the paper is to raise the question of what graduates should be able to do with AI in a workplace, then to build assessments that require verification and responsible judgment rather than simple tool access.
+The study also illustrates a tension in Mixed-Methods Research: the phases inform one another, but they answer different questions. The narrative review identifies documented industry needs; the interviews explain how employers interpret those needs; the survey shows which priorities are shared across a larger group. A program that adopts the framework should keep those evidence types distinct when it evaluates its own curriculum. The strongest use of the paper is to raise the question of what graduates should be able to do with AI in a workplace, then to build assessments that require verification and responsible judgment rather than simple tool access.
 
 ## What this means for practice
 - **Curriculum designers.** Make verification and responsible AI use core requirements in AI courses, not optional modules appended to a prompting unit.

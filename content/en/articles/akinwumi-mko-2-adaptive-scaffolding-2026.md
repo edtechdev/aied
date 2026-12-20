@@ -1,7 +1,7 @@
 ---
 title: "Artificial intelligence as the More Knowledgeable Other (MKO) 2.0: metadata-driven adaptive scaffolding for narrative comprehension"
 created: "2026-12-20T10:47:06-05:00"
-updated: "2026-12-20T10:47:06-05:00"
+updated: "2026-12-20T12:25:00-05:00"
 published: "2026"
 type: article
 authors: ["Patrick O. Akinwumi", "Meihua Qian", "Itunu Olaniran Akande", "Oyinkansola A. Babatope"]
@@ -25,11 +25,11 @@ ai_assist:
     role: drafting
     date: "2026-12-20"
     agent: hermes-agent
-connected_concepts: [higher-ed, reading-education, scaffolding]
+connected_concepts: [higher-ed, reading-education, scaffolding, sociocultural-learning]
 source_depth: full text
 verified: [citation, numbers]
 ---
-> **Synthesis:** Akinwumi et al. (2026) introduce a framework they call AI as the More Knowledgeable Other (MKO) 2.0, which generates task-sensitive [[scaffolding|scaffolds]] from structured question metadata for narrative comprehension. Using the Quest Dataset of 6,989 questions, they operationalize three dimensions—comprehension attribute, explicit or implicit evidence status, and local or summary scope—into seven primary scaffold families and 28 surface realizations. A sample of 140 questions was then used to compare rule-based scaffolds with generic narrative-grounded and MKO-conditioned large-language-model scaffolds. The MKO-conditioned scaffolds were more elaborated, averaged more words, and contained more narrative-evidence and inference-oriented cues. The paper is a design and evaluation study of scaffolding prompts, not a test of student learning. The authors present the framework as a way to align AI scaffolds with established comprehension theory while acknowledging that the learning effect remains to be tested. The study's contribution is the metadata layer rather than a new model. It gives reading researchers a way to compare scaffold types systematically.
+> **Synthesis:** Akinwumi et al. (2026) introduce a framework they call AI as the [[sociocultural-learning|More Knowledgeable Other]] (MKO) 2.0, which generates task-sensitive [[scaffolding|scaffolds]] from structured question metadata for narrative comprehension. Using the Quest Dataset of 6,989 questions, they operationalize three dimensions—comprehension attribute, explicit or implicit evidence status, and local or summary scope—into seven primary scaffold families and 28 surface realizations. A sample of 140 questions was then used to compare rule-based scaffolds with generic narrative-grounded and MKO-conditioned large-language-model scaffolds. The MKO-conditioned scaffolds were more elaborated, averaged more words, and contained more narrative-evidence and inference-oriented cues. The paper is a design and evaluation study of scaffolding prompts, not a test of student learning. The authors present the framework as a way to align AI scaffolds with established comprehension theory while acknowledging that the learning effect remains to be tested. The study's contribution is the metadata layer rather than a new model. It gives reading researchers a way to compare scaffold types systematically.
 
 ## Key Findings
 1. The study turns question metadata into a rule-based system for generating task-sensitive narrative-comprehension scaffolds.

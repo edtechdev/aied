@@ -1,7 +1,7 @@
 ---
 title: "LLMs Are Not Oracles: Knowledge Graphs Map Logical Fallacies in GenAI Math Explanations Across AI Assistants and Human Shadows"
 created: "2026-12-20T07:43:00-05:00"
-updated: "2026-12-20T07:43:00-05:00"
+updated: "2026-12-20T12:25:00-05:00"
 published: "2026-11-18"
 type: article
 authors: ["Esposito, N.", "Aghazadeh Ardebili, A.", "Stella, M."]
@@ -25,11 +25,11 @@ ai_assist:
     role: drafting
     date: "2026-12-20"
     agent: hermes-agent
-connected_concepts: [ai-feedback-quality, ai-sycophancy, anxiety-and-stress, llm, network-analysis, prompt-engineering, trust-calibration]
+connected_concepts: [ai-feedback-quality, ai-sycophancy, anxiety-and-stress, llm, math-education, network-analysis, prompt-engineering, simulating-students, trust-calibration]
 source_depth: full text
 verified: [citation, numbers]
 ---
-> **Synthesis:** Esposito et al. (2026) ask whether casting a [[llm|large language model]] as a simulated learner persona changes how it explains mathematics. They analyze 28,000 runs from the Math Education Digital Shadows dataset across 14 models, comparing an ordinary AI-assistant mode with a human-shadow mode conditioned on sociodemographic and psychological traits, through word-association [[network-analysis|networks]], a fallacy classifier and an 18-item quiz. Persona conditioning changed network structure in model-dependent directions, human shadows produced broader aggregated vocabulary in most models, and the persona did not improve accuracy: assistants scored higher in 10 of 14 architectures. When the hardest prompt asked for a Principal Component Analysis explanation and asked whether the learner should be [[anxiety-and-stress|anxious]], appeal-to-emotion labels rose sharply, especially in assistant mode. Confidence exceeded accuracy in more assistant than shadow conditions. The authors are explicit about the limits: no measure tests whether an explanation is mathematically valid or useful [[ai-feedback-quality|teaching feedback]], the fallacy labels are not validated against human judgment, and the confidence gap is descriptive rather than a calibration measure.
+> **Synthesis:** Esposito et al. (2026) ask whether casting a [[llm|large language model]] as a [[simulating-students|simulated learner]] persona changes how it explains mathematics. They analyze 28,000 runs from the [[math-education|Math Education]] Digital Shadows dataset across 14 models, comparing an ordinary AI-assistant mode with a human-shadow mode conditioned on sociodemographic and psychological traits, through word-association [[network-analysis|networks]], a fallacy classifier and an 18-item quiz. Persona conditioning changed network structure in model-dependent directions, human shadows produced broader aggregated vocabulary in most models, and the persona did not improve accuracy: assistants scored higher in 10 of 14 architectures. When the hardest prompt asked for a Principal Component Analysis explanation and asked whether the learner should be [[anxiety-and-stress|anxious]], appeal-to-emotion labels rose sharply, especially in assistant mode. Confidence exceeded accuracy in more assistant than shadow conditions. The authors are explicit about the limits: no measure tests whether an explanation is mathematically valid or useful [[ai-feedback-quality|teaching feedback]], the fallacy labels are not validated against human judgment, and the confidence gap is descriptive rather than a calibration measure.
 
 ## Key Findings
 1. **Persona conditioning changed how models wrote, with no common direction.** Response-level networks grew, shrank or stayed level depending on the architecture.

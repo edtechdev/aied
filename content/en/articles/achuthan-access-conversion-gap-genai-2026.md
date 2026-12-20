@@ -1,7 +1,7 @@
 ---
 title: "The access–conversion gap across countries: how generative AI adoption exceeds learning use"
 created: "2026-12-20T11:22:00-05:00"
-updated: "2026-12-20T11:22:00-05:00"
+updated: "2026-12-20T12:25:00-05:00"
 published: "2026"
 type: article
 authors: ["Krishnashree Achuthan"]
@@ -26,11 +26,11 @@ ai_assist:
     role: drafting
     date: "2026-12-20"
     agent: hermes-agent
-connected_concepts: [digital-divide, educational-policy-ai, equity-in-ai-education, higher-ed]
+connected_concepts: [cs-education, digital-divide, educational-policy-ai, equity-in-ai-education, global-south, higher-ed, learners]
 source_depth: full text
 verified: [citation, numbers]
 ---
-> **Synthesis:** Achuthan (2026) examines whether [[generative-ai|generative AI]] adoption among learners converts into learning use. The study draws on a survey of 14,653 computer science learners across 166 countries, a population for whom first-level access is broadly shared. A two-part model separates whether an everyday user converts to any learning use from how widely converters then use the tool, estimated across World Bank income tiers. Everyday adoption is high across income levels and is not lower in poorer settings. The quantity that varies is conversion: among everyday users, those in low-income countries are markedly less likely to convert to any learning use. Breadth among converters does not differ by income tier, and disengaged learners appear across every income tier. The authors also note that the gap concerns learning use rather than simple access, and they argue that policy should distinguish between everyday adoption and use for learning. The study describes a connected population and does not test an intervention.
+> **Synthesis:** Achuthan (2026) examines whether [[generative-ai|generative AI]] adoption among [[learners|learners]] converts into learning use. The study draws on a survey of 14,653 [[cs-education|computer science]] learners across 166 countries, a population for whom first-level access is broadly shared. A two-part model separates whether an everyday user converts to any learning use from how widely converters then use the tool, estimated across World Bank income tiers. Everyday adoption is high across income levels and is not lower in poorer settings. The quantity that varies is conversion: among everyday users, those in [[global-south|low-income countries]] are markedly less likely to convert to any learning use. Breadth among converters does not differ by income tier, and disengaged learners appear across every income tier. The authors also note that the gap concerns learning use rather than simple access, and they argue that policy should distinguish between everyday adoption and use for learning. The study describes a connected population and does not test an intervention.
 
 ## Key Findings
 1. Everyday generative AI adoption is high across income levels in this connected sample.

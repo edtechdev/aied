@@ -1,7 +1,7 @@
 ---
 title: "Trust in AI-Mate: Higher Education Students’ Perception of Peers Using AI to Complete Assignments"
 created: "2026-12-20T12:05:00-05:00"
-updated: "2026-12-20T12:05:00-05:00"
+updated: "2026-12-20T12:25:00-05:00"
 published: "2026"
 type: article
 authors: ["Teguh Arie Sandy"]
@@ -25,11 +25,11 @@ ai_assist:
     role: drafting
     date: "2026-12-20"
     agent: hermes-agent
-connected_concepts: [academic-integrity, assessment, social-norms-ai-use, student-ai-interaction]
+connected_concepts: [academic-integrity, assessment, higher-ed, social-norms-ai-use, student-ai-interaction, trust]
 source_depth: full text
 verified: [citation, numbers]
 ---
-> **Synthesis:** Sandy (2026) surveyed 722 Indonesian university students and used partial least squares structural equation modeling to examine how they perceive classmates who use [[generative-ai|generative AI]] to complete assignments. The model linked perceptions of GenAI use, originality, acceptance of GenAI in the university, trust in classmates and concern about academic integrity. Perception for use, originality and acceptance were positively associated with trust in classmates. The academic-integrity path was significant but exploratory because discriminant validity was not established between perception for use and integrity concern. The study moves attention from the individual user to peer-relational judgment: students ask not only whether generative AI is useful, but whether classmates who use it remain fair and trustworthy. For [[academic-integrity]], [[assessment]] and [[social-norms-ai-use]], the paper provides evidence that the social meaning of AI use matters alongside formal rules. The study measures perceived fairness and does not observe actual grading or disclosure behavior. It also does not test whether any policy changes trust.
+> **Synthesis:** Sandy (2026) surveyed 722 Indonesian [[higher-ed|university]] students and used partial least squares structural equation modeling to examine how they perceive classmates who use [[generative-ai|generative AI]] to complete assignments. The model linked perceptions of GenAI use, originality, acceptance of GenAI in the university, [[trust|trust]] in classmates and concern about academic integrity. Perception for use, originality and acceptance were positively associated with trust in classmates. The academic-integrity path was significant but exploratory because discriminant validity was not established between perception for use and integrity concern. The study moves attention from the individual user to peer-relational judgment: students ask not only whether generative AI is useful, but whether classmates who use it remain fair and trustworthy. For [[academic-integrity]], [[assessment]] and [[social-norms-ai-use]], the paper provides evidence that the social meaning of AI use matters alongside formal rules. The study measures perceived fairness and does not observe actual grading or disclosure behavior. It also does not test whether any policy changes trust.
 
 ## Key Findings
 1. The sample comprised 722 valid online survey responses from Indonesian higher education students.

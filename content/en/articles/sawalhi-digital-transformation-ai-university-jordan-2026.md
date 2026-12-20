@@ -1,7 +1,7 @@
 ---
 title: "Exploring digital transformation in the age of AI: insights from the University of Jordan"
 created: "2026-12-20T06:44:00-05:00"
-updated: "2026-12-20T06:44:00-05:00"
+updated: "2026-12-20T12:25:00-05:00"
 published: "2026-11-25"
 type: article
 authors: ["Sawalhi, R.", "Al-Qora'n, L. F.", "Hatamleh, M. T.", "Alodat, A. M."]
@@ -27,11 +27,11 @@ ai_assist:
     role: drafting
     date: "2026-12-20"
     agent: hermes-agent
-connected_concepts: [academic-integrity, ai-literacy, change-management, critical-thinking, institutional-ai-infrastructure, technology-acceptance-model]
+connected_concepts: [academic-integrity, ai-literacy, ai-technologies, assessment, change-management, critical-thinking, higher-ed, institutional-ai-infrastructure, pedagogy, qualitative-research, teacher-role, technology-acceptance-model]
 source_depth: full text
 verified: [citation, numbers]
 ---
-> **Synthesis:** Sawalhi et al. (2026) ask how faculty members and academic leaders at the University of Jordan experienced barriers to digital transformation, and how artificial intelligence is reshaping that work. In a qualitative case study, they interviewed eight faculty members and academic leaders and analyzed the university's Digital Learning Content Project documents. Analysis followed reflexive thematic analysis, guided by the Unified Theory of Acceptance and Use of Technology ([[technology-acceptance-model|UTAUT]]) and educational leadership concepts. The central finding is that participants, like the institution's own documents, treated digitization mainly as compliance with standardized formats rather than as pedagogical change. Barriers clustered around workload and missing recognition, unreliable connectivity, a top-down process and student readiness. Participants saw AI as a productivity aid, used partly to meet template requirements faster, but insisted on human verification and raised concerns about [[academic-integrity]] and assessment. The authors argue that acceptance of digital and AI tools here cannot be understood apart from leadership and institutional conditions. The limit is scope: one university, eight self-selected participants and interview accounts only.
+> **Synthesis:** Sawalhi et al. (2026) ask how [[teacher-role|faculty]] members and academic leaders at the [[higher-ed|University]] of Jordan experienced barriers to digital transformation, and how [[ai-technologies|artificial intelligence]] is reshaping that work. In a [[qualitative-research|qualitative]] case study, they interviewed eight faculty members and academic leaders and analyzed the university's Digital Learning Content Project documents. Analysis followed reflexive thematic analysis, guided by the Unified Theory of Acceptance and Use of Technology ([[technology-acceptance-model|UTAUT]]) and educational leadership concepts. The central finding is that participants, like the institution's own documents, treated digitization mainly as compliance with standardized formats rather than as [[pedagogy|pedagogical]] change. Barriers clustered around workload and missing recognition, unreliable connectivity, a top-down process and student readiness. Participants saw AI as a productivity aid, used partly to meet template requirements faster, but insisted on human verification and raised concerns about [[academic-integrity]] and [[assessment|assessment]]. The authors argue that acceptance of digital and AI tools here cannot be understood apart from leadership and institutional conditions. The limit is scope: one university, eight self-selected participants and interview accounts only.
 
 ## Key Findings
 

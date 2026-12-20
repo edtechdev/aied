@@ -1,7 +1,7 @@
 ---
 title: "Scaffolding young children’s AI use: opening pedagogical black boxes in early childhood classrooms"
 created: "2026-12-20T10:21:19-05:00"
-updated: "2026-12-20T10:21:19-05:00"
+updated: "2026-12-20T12:25:00-05:00"
 published: "2026"
 type: article
 authors: ["Xinyun Hu", "Boris Wai Yan Choy"]
@@ -26,11 +26,11 @@ ai_assist:
     role: drafting
     date: "2026-12-20"
     agent: hermes-agent
-connected_concepts: [ai-literacy, critical-thinking, primary-education, scaffolding, teacher-ai-competency]
+connected_concepts: [agency, ai-literacy, critical-thinking, early-childhood-elementary-ai-education, evaluative-judgment, pedagogy, primary-education, qualitative-research, scaffolding, teacher-ai-competency, teacher-role]
 source_depth: full text
 verified: [citation, numbers]
 ---
-> **Synthesis:** Hu and Choy (2026) examine how AI becomes part of early childhood pedagogy by treating the classroom as a network of people, devices, and classroom routines rather than as a set of tool effects. In a qualitative case study of a plant-inquiry unit involving one teacher, four children aged five and six, and AI-integrated devices, the authors identify three pedagogical black boxes: operational boxes obscure technical constraints, epistemic boxes obscure how knowledge is constructed, and relational boxes obscure negotiations of agency and authority. The boxes open through distance, breakdown, and innovation. Teacher [[scaffolding]] is the key mediator: it translates children's open-ended questions into inputs the AI can use, turns model errors into opportunities for evaluative judgment, and recenters the activity on child-led inquiry. The case also shows that teacher mediation is not a temporary support to be removed but the condition that makes the device’s limits visible and useful.
+> **Synthesis:** Hu and Choy (2026) examine how AI becomes part of [[early-childhood-elementary-ai-education|early childhood]] pedagogy by treating the classroom as a network of people, devices, and classroom routines rather than as a set of tool effects. In a [[qualitative-research|qualitative]] case study of a plant-inquiry unit involving one [[teacher-role|teacher]], four children aged five and six, and AI-integrated devices, the authors identify three [[pedagogy|pedagogical]] black boxes: operational boxes obscure technical constraints, epistemic boxes obscure how knowledge is constructed, and relational boxes obscure negotiations of [[agency|agency]] and authority. The boxes open through distance, breakdown, and innovation. Teacher [[scaffolding]] is the key mediator: it translates children's open-ended questions into inputs the AI can use, turns model errors into opportunities for [[evaluative-judgment|evaluative judgment]], and recenters the activity on child-led inquiry. The case also shows that teacher mediation is not a temporary support to be removed but the condition that makes the device’s limits visible and useful.
 
 ## Key Findings
 1. AI-integrated devices can be understood through three pedagogical black boxes: operational, epistemic, and relational.

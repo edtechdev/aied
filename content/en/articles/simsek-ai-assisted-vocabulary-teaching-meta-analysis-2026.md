@@ -1,7 +1,7 @@
 ---
 title: "Artificial intelligence-assisted vocabulary teaching: a meta-analysis study"
 created: "2026-12-20T05:03:18-05:00"
-updated: "2026-12-20T05:03:18-05:00"
+updated: "2026-12-20T12:25:00-05:00"
 published: "2026-04-23"
 type: article
 authors: ["Şimşek, B.", "Direkci, B.", "Koparan, B.", "Akbulut, S.", "Şimşek, E. E.", "Gülmez, M.", "Ökmen, D. N."]
@@ -23,11 +23,11 @@ ai_assist:
     role: drafting
     date: "2026-12-20"
     agent: hermes-agent
-connected_concepts: [adaptive-learning, ai-technologies, cognitive-load-theory, english-education, language-learning, meta-analysis-systematic-review]
+connected_concepts: [adaptive-learning, ai-technologies, cognitive-load-theory, english-education, language-learning, meta-analysis-systematic-review, primary-education, teacher-role]
 source_depth: full text
 verified: [citation, numbers]
 ---
-> **Synthesis:** Şimşek, Direkci, and colleagues (2026) ask how well [[ai-technologies|AI-supported vocabulary teaching]] improves vocabulary learning performance, and which study or classroom features change that effect. The design is a [[meta-analysis-systematic-review|meta-analysis]]: 18 studies reporting 23 effect sizes and 1,823 participants, drawn from Web of Science, Scopus, and ERIC and pooled with a random-effects model using Hedges' g. The overall estimate was large, and the authors read it as evidence that AI-supported [[language-learning|vocabulary instruction]] outperforms comparison conditions — most clearly traditional teaching, less so multimedia-supported teaching. Effects were larger in second-language and English contexts, at primary school than at other levels, and in school settings; effects were significant at every level except preschool, and neither the teacher's role nor intervention duration changed the effect significantly. The honest limit is the variability behind the average: the studies disagreed so much that the authors call the pooled figure an average tendency, and the primary evidence has small samples, short durations, and limited reporting of randomization.
+> **Synthesis:** Şimşek, Direkci, and colleagues (2026) ask how well [[ai-technologies|AI-supported vocabulary teaching]] improves vocabulary learning performance, and which study or classroom features change that effect. The design is a [[meta-analysis-systematic-review|meta-analysis]]: 18 studies reporting 23 effect sizes and 1,823 participants, drawn from Web of Science, Scopus, and ERIC and pooled with a random-effects model using Hedges' g. The overall estimate was large, and the authors read it as evidence that AI-supported [[language-learning|vocabulary instruction]] outperforms comparison conditions — most clearly traditional teaching, less so multimedia-supported teaching. Effects were larger in second-language and English contexts, at [[primary-education|primary school]] than at other levels, and in school settings; effects were significant at every level except preschool, and neither the [[teacher-role|teacher]]'s role nor intervention duration changed the effect significantly. The honest limit is the variability behind the average: the studies disagreed so much that the authors call the pooled figure an average tendency, and the primary evidence has small samples, short durations, and limited reporting of randomization.
 
 ## Key Findings
 

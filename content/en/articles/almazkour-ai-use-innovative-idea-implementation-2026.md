@@ -1,7 +1,7 @@
 ---
 title: "How AI use translates into ChatGPT-based innovative idea implementation among pre-service teachers: the mediating roles of performance expectancy, perceived learning quality, and digital creativity in an Arab context"
 created: "2026-12-20T05:34:00-05:00"
-updated: "2026-12-20T05:34:00-05:00"
+updated: "2026-12-20T12:25:00-05:00"
 published: "2026-12-16"
 type: article
 authors: ["Al-Mazkour, M. A. A.", "Elwakil, F. R.", "Youns, M. A."]
@@ -27,11 +27,11 @@ ai_assist:
     role: drafting
     date: "2026-12-20"
     agent: hermes-agent
-connected_concepts: [ai-literacy, creativity, generative-ai, human-ai-collaboration, quantitative-research, self-report-measures, teacher-education, technology-acceptance-model]
+connected_concepts: [ai-literacy, creativity, educational-measurement, generative-ai, human-ai-collaboration, quantitative-research, self-report-measures, teacher-education, teacher-role, technology-acceptance-model]
 source_depth: full text
 verified: [citation, numbers]
 ---
-> **Synthesis:** Al-Mazkour et al. (2026) ask how [[generative-ai|ChatGPT]] use translates into the implementation of innovative educational ideas among [[teacher-education|pre-service teachers]], and whether [[technology-acceptance-model|performance expectancy]], perceived learning quality and [[creativity|digital creativity]] carry that translation. The study is a cross-sectional survey of 1,710 pre-service teachers in Egypt and Kuwait, analyzed with partial least squares structural equation modeling; there was no random assignment and no follow-up. Drawing on the unified theory of acceptance and use of technology and expectation-confirmation theory, the authors model AI use as strengthening performance expectancy, which in turn shapes perceived quality and digital creativity, both of which predict idea implementation. Every hypothesized direct path was positive and statistically significant. The model explained 0.62 of the variance in idea implementation but 0.15 in performance expectancy. Only the AI-use-to-expectancy direct path differed between countries, and it was stronger in Kuwait. The design cannot establish order or cause, all five constructs are self-reported, and measurement invariance was partial, so the sequence is a plausible account rather than a demonstrated mechanism.
+> **Synthesis:** Al-Mazkour et al. (2026) ask how [[generative-ai|ChatGPT]] use translates into the implementation of innovative educational ideas among [[teacher-education|pre-service teachers]], and whether [[technology-acceptance-model|performance expectancy]], perceived learning quality and [[creativity|digital creativity]] carry that translation. The study is a cross-sectional survey of 1,710 pre-service [[teacher-role|teachers]] in Egypt and Kuwait, analyzed with partial least squares structural equation modeling; there was no random assignment and no follow-up. Drawing on the unified theory of acceptance and use of technology and expectation-confirmation theory, the authors model AI use as strengthening performance expectancy, which in turn shapes perceived quality and digital creativity, both of which predict idea implementation. Every hypothesized direct path was positive and statistically significant. The model explained 0.62 of the variance in idea implementation but 0.15 in performance expectancy. Only the AI-use-to-expectancy direct path differed between countries, and it was stronger in Kuwait. The design cannot establish order or cause, all five constructs are [[self-report-measures|self-reported]], and [[educational-measurement|measurement]] invariance was partial, so the sequence is a plausible account rather than a demonstrated mechanism.
 
 ## Key Findings
 
@@ -65,7 +65,7 @@ The authors interpret the sequence as belief updating: AI use updates performanc
 ## Limitations
 
 - Cross-sectional and correlational: the sequence is a model fitted to one wave of data, not evidence that AI use produces the outcomes over time.
-- All five constructs were [[self-report-measures|self-reported]] by the same respondents, risking common method variance and inflated associations.
+- All five constructs were self-reported by the same respondents, risking common method variance and inflated associations.
 - AI use was measured with three items about ability to use AI tools and improve academic efficiency, not the quality, purpose or guidance surrounding use.
 - The sample is restricted to education faculties in Egypt and Kuwait; 91.17% were female, limiting generalization to other disciplines, institutions and national settings.
 - Measurement invariance was only partial, so latent mean comparisons were not interpreted; SRMR (0.04 saturated, 0.07 estimated) exceeded bootstrap reference quantiles despite falling below the 0.08 heuristic.

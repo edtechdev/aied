@@ -1,7 +1,7 @@
 ---
 title: "From disengagement to re-engagement: behavioral evidence for AI-driven adaptive tutoring interventions in intelligent tutoring systems"
 created: "2026-12-20T10:36:41-05:00"
-updated: "2026-12-20T10:36:41-05:00"
+updated: "2026-12-20T12:25:00-05:00"
 published: "2026"
 type: article
 authors: ["Joselin García-Ortiz", "Juan-Fernando Polanco"]
@@ -25,11 +25,11 @@ ai_assist:
     role: drafting
     date: "2026-12-20"
     agent: hermes-agent
-connected_concepts: [intelligent-tutoring, learning-analytics, self-regulated-learning]
+connected_concepts: [adaptive-learning, explainable-ai, intelligent-tutoring, learning-analytics, secondary-education, self-regulated-learning]
 source_depth: full text
 verified: [citation, numbers]
 ---
-> **Synthesis:** García-Ortiz and Polanco (2026) analyze behavioral evidence for re-engagement after disengagement in an [[intelligent-tutoring|intelligent tutoring system]]. Using 597,242 interaction records from 799 secondary-level students in ASSISTments over three academic years, the authors characterize cognitive-affective states and model transitions from negative episodes toward the concentrating state. Response time and hint-seeking behavior jointly accounted for most of the Random Forest feature importance in distinguishing states. Boredom was the least frequent negative state but had the lowest correct-response rate, while gaming was the most frequent and most resistant to spontaneous recovery at the item level. Recovery times differed substantially across negative states, and average hint use during a negative episode was the strongest behavioral predictor of fast recovery. The study's recovery analysis is particularly useful for adaptive systems because it treats the exit from a negative state as a design target rather than an afterthought. The authors note that the data predate current generative tutors, so the estimates need replication.
+> **Synthesis:** García-Ortiz and Polanco (2026) analyze behavioral evidence for re-engagement after disengagement in an [[intelligent-tutoring|intelligent tutoring system]]. Using 597,242 interaction records from 799 [[secondary-education|secondary]]-level students in ASSISTments over three academic years, the authors characterize cognitive-affective states and model transitions from negative episodes toward the concentrating state. Response time and hint-seeking behavior jointly accounted for most of the Random Forest [[explainable-ai|feature importance]] in distinguishing states. Boredom was the least frequent negative state but had the lowest correct-response rate, while gaming was the most frequent and most resistant to spontaneous recovery at the item level. Recovery times differed substantially across negative states, and average hint use during a negative episode was the strongest behavioral predictor of fast recovery. The study's recovery analysis is particularly useful for [[adaptive-learning|adaptive systems]] because it treats the exit from a negative state as a design target rather than an afterthought. The authors note that the data predate current generative tutors, so the estimates need replication.
 
 ## Key Findings
 1. The study analyzed 597,242 interaction records from 799 secondary-level students in an intelligent tutoring system.

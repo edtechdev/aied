@@ -1,7 +1,7 @@
 ---
 title: "Large language model-assisted modern programming pedagogy model: a perspective on teaching programming in the era of LLMs"
 created: "2026-12-20T10:36:41-05:00"
-updated: "2026-12-20T10:36:41-05:00"
+updated: "2026-12-20T12:25:00-05:00"
 published: "2026"
 type: article
 authors: ["Rex Bringula", "Fredrik Heintz"]
@@ -24,11 +24,11 @@ ai_assist:
     role: drafting
     date: "2026-12-20"
     agent: hermes-agent
-connected_concepts: [ai-literacy, cs-education]
+connected_concepts: [ai-literacy, assessment, cs-education, ethics, llm, pedagogy, teacher-role]
 source_depth: full text
 verified: [citation, numbers]
 ---
-> **Synthesis:** Bringula and Heintz (2026) propose the LLM-Assisted Modern Programming Pedagogy (LAMPP) model as a theory-informed framework for teaching programming with large language models. The authors argue that the literature offers many guidelines and recommendations, but few frameworks that connect those recommendations to a coherent pedagogy. LAMPP organizes integration around four design principles—teaching, lesson design, engagement and assessment—and adds ethics as a cross-cutting dimension. The model also proposes mechanisms to mitigate learning losses associated with inappropriate or excessive reliance on LLMs. This is a perspective paper: its contribution is a framework for educators, researchers and policymakers to test, not an evaluation of a deployed intervention. The paper's contribution is a design vocabulary that makes pedagogical choices explicit, not a claim that a particular sequence of tools will improve learning. The authors call for studies that test the proposed mechanisms and report how the framework is enacted in a course. That call is especially important for programming, where the final artifact can hide the reasoning behind it.
+> **Synthesis:** Bringula and Heintz (2026) propose the LLM-Assisted Modern [[cs-education|Programming]] Pedagogy (LAMPP) model as a theory-informed framework for teaching programming with [[llm|large language models]]. The authors argue that the literature offers many guidelines and recommendations, but few frameworks that connect those recommendations to a coherent pedagogy. LAMPP organizes integration around four design principles—teaching, lesson design, engagement and [[assessment|assessment]]—and adds [[ethics|ethics]] as a cross-cutting dimension. The model also proposes mechanisms to mitigate learning losses associated with inappropriate or excessive reliance on LLMs. This is a perspective paper: its contribution is a framework for [[teacher-role|educators]], researchers and policymakers to test, not an evaluation of a deployed intervention. The paper's contribution is a design vocabulary that makes [[pedagogy|pedagogical]] choices explicit, not a claim that a particular sequence of tools will improve learning. The authors call for studies that test the proposed mechanisms and report how the framework is enacted in a course. That call is especially important for programming, where the final artifact can hide the reasoning behind it.
 
 ## Key Findings
 1. LAMPP is a theory-informed framework for integrating large language models into programming pedagogy.
@@ -44,7 +44,7 @@ Programming education has a distinctive problem with LLMs. A student can generat
 LAMPP's four components give that design problem a structure. Teaching includes the routines and explanations a teacher provides; lesson design covers the sequence of examples, tasks and scaffolds; engagement concerns how students interact with the model and one another; and assessment asks what evidence shows that learning has occurred. Ethics cuts across all four: attribution, data privacy, reliance and the social consequences of generated code are not confined to a single lesson. The authors also discuss mechanisms for mitigating learning loss, which is useful because it moves the conversation beyond prohibitions. A ban may return the task to its pre-LLM form, but it does not teach students how to use a model responsibly in the work they will enter.
 
 ## From model to testable practice
-For [[cs-education]], LAMPP suggests that assessment is the hinge. If the assessment rewards only a correct final program, a student can outsource the reasoning. If it requires a design rationale, a test plan, an explanation of a bug or an oral defense of a modification, the model can become a resource for thinking rather than a substitute for it. For [[ai-literacy]], the ethics dimension should not be reduced to a warning about cheating. Students need practice in checking generated code, recognizing when a solution is incomplete and deciding whether a tool is appropriate for the task. Those are professional competencies in software work, not only academic ones.
+For CS Education, LAMPP suggests that assessment is the hinge. If the assessment rewards only a correct final program, a student can outsource the reasoning. If it requires a design rationale, a test plan, an explanation of a bug or an oral defense of a modification, the model can become a resource for thinking rather than a substitute for it. For [[ai-literacy]], the ethics dimension should not be reduced to a warning about cheating. Students need practice in checking generated code, recognizing when a solution is incomplete and deciding whether a tool is appropriate for the task. Those are professional competencies in software work, not only academic ones.
 
 The paper is a perspective, so its claims should be read as proposals. The authors do not report a classroom trial, a comparison with conventional instruction or a validated instrument. That is not a defect in the genre, but it does mean that the model's value depends on whether later studies specify which mechanisms are being tested and what outcome would count as success. A school that adopts LAMPP should begin with a small design cycle: define the learning outcome, choose one LLM-supported task, collect student work and revise. The framework is most useful when it guides that discipline of design and evidence.
 

@@ -1,7 +1,7 @@
 ---
 title: "Boundaries, Dimensions, and Gaps in the Academic Field: A Scoping Review of Critical Generative AI Literacy among Higher Education Faculty"
 created: "2026-12-20T10:03:00-05:00"
-updated: "2026-12-20T10:03:00-05:00"
+updated: "2026-12-20T12:25:00-05:00"
 published: "2026"
 type: article
 authors: ["Yingjin Zhang", "Dinara Yertargynkyzy"]
@@ -27,11 +27,11 @@ ai_assist:
     role: drafting
     date: "2026-12-20"
     agent: hermes-agent
-connected_concepts: [academic-integrity, critical-ai-literacy, higher-ed, longitudinal-research, meta-analysis-systematic-review, self-efficacy, self-report-measures, teacher-ai-competency, technology-acceptance-model]
+connected_concepts: [academic-integrity, critical-ai-literacy, hallucination-risk, higher-ed, librarians, longitudinal-research, meta-analysis-systematic-review, self-efficacy, self-report-measures, teacher-ai-competency, teacher-role, technology-acceptance-model]
 source_depth: full text
 verified: [citation, numbers]
 ---
-> **Synthesis:** Zhang and Yertargynkyzy (2026) map research on [[critical-ai-literacy|critical generative AI literacy]] among [[higher-ed|higher education]] faculty, asking how the construct is defined, which dimensions studies propose, how the literature is distributed and where the gaps lie. Their [[meta-analysis-systematic-review|scoping review]] followed PRISMA-ScR across two databases, searched 2021 to November 2026, and included 95 studies of faculty, lecturers, librarians and clinical instructors. One label covers three constructs: a [[teacher-ai-competency|tool-competence]] orientation equating literacy with use and self-efficacy, a critical-evaluation orientation centered on judging evidence and hallucination, and an [[academic-integrity|ethics and academic integrity]] orientation treating criticality as accountability. The authors derive five dimensions and show that literacy is almost always modeled as an antecedent predicting use, innovation or integrity rather than as an outcome, then name conceptual, methodological, geographic and institutional gaps. The review maps rather than appraises: it conducts no quality appraisal and pools no effects, so it reports what included studies claim, not how reliable those claims are. Two databases and English-only inclusion narrow what it can see.
+> **Synthesis:** Zhang and Yertargynkyzy (2026) map research on [[critical-ai-literacy|critical generative AI literacy]] among [[higher-ed|higher education]] faculty, asking how the construct is defined, which dimensions studies propose, how the literature is distributed and where the gaps lie. Their [[meta-analysis-systematic-review|scoping review]] followed PRISMA-ScR across two databases, searched 2021 to November 2026, and included 95 studies of faculty, lecturers, [[librarians|librarians]] and clinical [[teacher-role|instructors]]. One label covers three constructs: a [[teacher-ai-competency|tool-competence]] orientation equating literacy with use and [[self-efficacy|self-efficacy]], a critical-evaluation orientation centered on judging evidence and [[hallucination-risk|hallucination]], and an [[academic-integrity|ethics and academic integrity]] orientation treating criticality as accountability. The authors derive five dimensions and show that literacy is almost always modeled as an antecedent predicting use, innovation or integrity rather than as an outcome, then name conceptual, methodological, geographic and institutional gaps. The review maps rather than appraises: it conducts no quality appraisal and pools no effects, so it reports what included studies claim, not how reliable those claims are. Two databases and English-only inclusion narrow what it can see.
 
 ## Key Findings
 
@@ -48,7 +48,7 @@ The search covered the Web of Science Core Collection and Scopus from January 20
 
 ## One label, three placements of criticality
 
-Approach 1 equates literacy with knowledge, operational skills and [[self-efficacy|self-efficacy]]; items ask whether and how much someone uses AI, often inside a [[technology-acceptance-model|technology-acceptance model]] where literacy predicts behavioral intention, and criticality appears at most as a single risk-awareness item. Approach 2 centers judgment: weighing evidence sources, logical consistency and factual accuracy, and detecting hallucination, bias and overgeneralization. Lara Nieto-Marquez and colleagues' (2026) scale separates tool use, instructional design and critical thinking assessment. Approach 3 treats criticality as accountability: authorship, citation standards, review confidentiality and faculty oversight. In a survey of 109 academics, 35% worried AI undermines academic credibility, 26% felt they were cheating, and cluster analysis found four profiles from confident adopters to ethically troubled avoiders. The authors classify by what a scale measures, not by self-identification.
+Approach 1 equates literacy with knowledge, operational skills and self-efficacy; items ask whether and how much someone uses AI, often inside a [[technology-acceptance-model|technology-acceptance model]] where literacy predicts behavioral intention, and criticality appears at most as a single risk-awareness item. Approach 2 centers judgment: weighing evidence sources, logical consistency and factual accuracy, and detecting hallucination, bias and overgeneralization. Lara Nieto-Marquez and colleagues' (2026) scale separates tool use, instructional design and critical thinking assessment. Approach 3 treats criticality as accountability: authorship, citation standards, review confidentiality and faculty oversight. In a survey of 109 academics, 35% worried AI undermines academic credibility, 26% felt they were cheating, and cluster analysis found four profiles from confident adopters to ethically troubled avoiders. The authors classify by what a scale measures, not by self-identification.
 
 ## Five dimensions, the distribution, and the gaps
 

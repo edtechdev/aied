@@ -1,7 +1,7 @@
 ---
 title: "Knowledge, perceptions, attitudes, and practices regarding artificial intelligence among Paraguayan medical students: a multicenter cross-sectional study"
 created: "2026-12-20T10:36:41-05:00"
-updated: "2026-12-20T10:36:41-05:00"
+updated: "2026-12-20T12:25:00-05:00"
 published: "2026"
 type: article
 authors: ["Telmo Raul Aveiro-Róbalo", "Juan Manuel Invernizzi Prats", "Antonio Miguel Ruiz Díaz Oviedo", "Amanda Silvana Silvana Parri Contini", "Laura Soledad Samudio Sanchez", "Milka Araujo Benítez", "Arami Ortellado González", "Raquel Tejada Fernández", "María Victoria Benitez Pérez", "Anapaula Thaís Giménez", "Rania Baumann"]
@@ -24,11 +24,11 @@ ai_assist:
     role: drafting
     date: "2026-12-20"
     agent: hermes-agent
-connected_concepts: [ai-literacy, higher-ed, medical-education]
+connected_concepts: [ai-literacy, ai-technologies, curriculum-design, higher-ed, medical-education, self-report-measures]
 source_depth: full text
 verified: [citation, numbers]
 ---
-> **Synthesis:** Aveiro-Róbalo et al. (2026) surveyed medical students in Paraguay about their knowledge, perceptions, attitudes and practices regarding artificial intelligence. The descriptive cross-sectional study collected online responses from 558 medical students at multiple institutions. Most students correctly identified a definition of AI, and more than half reported prior AI training. A majority expressed a favorable attitude toward AI improving medical diagnosis, while most agreed that AI complements rather than replaces the physician. Most felt comfortable using AI tools in future practice and wanted specific training in AI in medicine. The authors conclude that knowledge and attitudes are broadly positive but that training gaps remain and should be addressed through structured curriculum content. The study also leaves open whether students' self-reported confidence predicts their ability to evaluate AI outputs or use them safely. Its main contribution is a baseline for planning structured training, not an evaluation of a curriculum. The authors call for AI content to be integrated into medical training.
+> **Synthesis:** Aveiro-Róbalo et al. (2026) surveyed medical students in Paraguay about their knowledge, perceptions, attitudes and practices regarding [[ai-technologies|artificial intelligence]]. The descriptive cross-sectional study collected online responses from 558 medical students at multiple institutions. Most students correctly identified a definition of AI, and more than half reported prior AI training. A majority expressed a favorable attitude toward AI improving medical diagnosis, while most agreed that AI complements rather than replaces the physician. Most felt comfortable using AI tools in future practice and wanted specific training in AI in medicine. The authors conclude that knowledge and attitudes are broadly positive but that training gaps remain and should be addressed through structured [[curriculum-design|curriculum]] content. The study also leaves open whether students' [[self-report-measures|self-reported]] confidence predicts their ability to evaluate AI outputs or use them safely. Its main contribution is a baseline for planning structured training, not an evaluation of a curriculum. The authors call for AI content to be integrated into medical training.
 
 ## Key Findings
 1. Most surveyed Paraguayan medical students correctly identified the definition of artificial intelligence.

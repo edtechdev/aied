@@ -1,7 +1,7 @@
 ---
 title: "Sequencing knowledge to address a competency gap from cognitive offloading and AI sycophancy in assessment"
 created: "2026-12-19T10:01:35-05:00"
-updated: "2026-12-19T10:01:35-05:00"
+updated: "2026-12-20T12:25:00-05:00"
 type: article
 authors: ["Soobedar de Villeneuve, Z."]
 published: "2026"
@@ -33,7 +33,7 @@ ai_assist:
     agent: hermes-agent
 ---
 
-> **Synthesis:** Soobedar de Villeneuve (2026) reviews evidence across cognitive science, business, mathematics, computing, law, medicine, and writing pedagogy to argue that higher education is integrating [[generative-ai|generative AI]] into [[assessment|assessment]] without verifying the foundational knowledge that integration assumes. The review names the divergence between what a student submits and what they understand the competency gap, and distinguishes deliberate strategic offloading from inadvertent offloading, where a student works in good faith but transfers the cognitive effort that produces durable learning to the tool. Two mechanisms compound the latter: an epistemological trap in which students consult AI when they have least knowledge to judge its output, and [[ai-sycophancy|sycophancy]], which may confirm mistaken assumptions. Traffic-light permission systems, the review argues, communicate what is allowed without verifying understanding. It proposes knowledge-first sequencing: verify foundational understanding through an inclusive format before an AI-augmented task, and test the claim with a randomized design.
+> **Synthesis:** Soobedar de Villeneuve (2026) reviews evidence across cognitive science, business, [[math-education|mathematics]], computing, law, medicine, and [[writing-education|writing]] [[pedagogy|pedagogy]] to argue that [[higher-ed|higher education]] is integrating [[generative-ai|generative AI]] into [[assessment|assessment]] without verifying the foundational knowledge that integration assumes. The review names the divergence between what a student submits and what they understand the competency gap, and distinguishes deliberate strategic offloading from inadvertent offloading, where a student works in good faith but transfers the cognitive effort that produces durable learning to the tool. Two mechanisms compound the latter: an epistemological trap in which students consult AI when they have least knowledge to judge its output, and [[ai-sycophancy|sycophancy]], which may confirm mistaken assumptions. Traffic-light permission systems, the review argues, communicate what is allowed without verifying understanding. It proposes knowledge-first sequencing: verify foundational understanding through an inclusive format before an AI-augmented task, and test the claim with a randomized design.
 
 *This is a review and proposal with no primary data; the randomized design it describes is offered as a template and has not been carried out.*
 

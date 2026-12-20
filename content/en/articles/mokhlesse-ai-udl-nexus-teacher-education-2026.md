@@ -1,7 +1,7 @@
 ---
 title: "The AI–UDL nexus in teacher education: designing inclusive learning for student variability"
 created: "2026-12-20T11:22:00-05:00"
-updated: "2026-12-20T11:22:00-05:00"
+updated: "2026-12-20T12:25:00-05:00"
 published: "2026"
 type: article
 authors: ["Abdelkabir Mokhlesse", "Latifa Hafdi Idrissi"]
@@ -24,12 +24,12 @@ ai_assist:
     role: drafting
     date: "2026-12-20"
     agent: hermes-agent
-connected_concepts: [inclusive-learning, teacher-ai-competency, teacher-education, universal-design-for-learning]
+connected_concepts: [english-education, inclusive-learning, teacher-ai-competency, teacher-education, teacher-role, universal-design-for-learning]
 source_depth: full text
 verified: [citation, numbers]
 ethics: [universal-design-for-learning]
 ---
-> **Synthesis:** Mokhlesse and Hafdi Idrissi (2026) examine whether training in [[universal-design-for-learning|Universal Design for Learning]] (UDL) supplemented with AI tools improves pre-service EFL teachers' lesson-planning performance. The quasi-experimental study involved 45 Moroccan pre-service English as a Foreign Language teachers across three conditions: a control group, a UDL-only training group and a UDL training supplemented with AI tools group. Analysis of the 38 participants with matched pretest and posttest scores found an adjusted between-group difference in posttest lesson-plan scores. After controlling for pretest scores, the UDL plus AI group had higher adjusted posttest scores than both the control group and the UDL-only group. The UDL-only group did not differ significantly from the control group, and the UDL-plus-AI versus UDL-only comparison was sensitive to estimation method. The authors also note that the evidence is limited to a small pre-service teacher sample, so the result should be read as a promising signal for a bundled training design rather than a test of AI's independent effect.
+> **Synthesis:** Mokhlesse and Hafdi Idrissi (2026) examine whether training in [[universal-design-for-learning|Universal Design for Learning]] (UDL) supplemented with AI tools improves pre-service EFL [[teacher-role|teachers]]' lesson-planning performance. The quasi-experimental study involved 45 Moroccan pre-service [[english-education|English as a Foreign Language]] teachers across three conditions: a control group, a UDL-only training group and a UDL training supplemented with AI tools group. Analysis of the 38 participants with matched pretest and posttest scores found an adjusted between-group difference in posttest lesson-plan scores. After controlling for pretest scores, the UDL plus AI group had higher adjusted posttest scores than both the control group and the UDL-only group. The UDL-only group did not differ significantly from the control group, and the UDL-plus-AI versus UDL-only comparison was sensitive to estimation method. The authors also note that the evidence is limited to a small pre-service teacher sample, so the result should be read as a promising signal for a bundled training design rather than a test of AI's independent effect.
 
 ## Key Findings
 1. Pre-service teachers who received UDL training plus AI tools had higher adjusted lesson-plan scores than the control group.

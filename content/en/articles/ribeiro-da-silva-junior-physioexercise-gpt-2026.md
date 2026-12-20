@@ -1,7 +1,7 @@
 ---
 title: "PhysioExercise GPT in exercise physiology education: cognitive-level performance and 6-month follow-up in a previously studied cohort"
 created: "2026-12-20T05:57:00-05:00"
-updated: "2026-12-20T05:57:00-05:00"
+updated: "2026-12-20T12:25:00-05:00"
 published: "2026-12-01"
 type: article
 authors: ["Ribeiro Da Silva Junior, R.", "Souza, L. N. d.", "Mota, M. B. A.", "Lima, G. B. S.", "Menezes Neto, C. C. d.", "Carvalho, A. E.", "Silva Júnior, J. A. D.", "Liberalino Fernandes, F.", "Aquino Cavalcante, G.", "Gurgel Hipólito, R.", "Figueirôa, L. V. d. A.", "Batista, J. S.", "Almeida, D. R. Q. d.", "Almeida, V. D. d.", "Soares, T. C. M.", "Morgan, D. A. d. R.", "Pereira, W. O.", "Guzen, F.", "Gurgel Cosme Do Nascimento, E.", "Fonseca Pinto, E.", "Knackfuss, M. I.", "Costa, A. V. d.", "Ribeiro, L. H. d. F.", "Fernandes, A. C. L.", "Allyrio Araújo De Medeiros Fernandes, T. A."]
@@ -27,11 +27,11 @@ ai_assist:
     role: drafting
     date: "2026-12-20"
     agent: hermes-agent
-connected_concepts: [bloom-taxonomy, feedback, generative-ai, hallucination-risk, learning-gains, longitudinal-research, motivation, problem-based-learning, self-report-measures, student-engagement]
+connected_concepts: [assessment, bloom-taxonomy, feedback, generative-ai, hallucination-risk, learning-gains, longitudinal-research, motivation, problem-based-learning, secondary-education, self-report-measures, student-engagement, summative-assessment]
 source_depth: full text
 verified: [citation, numbers]
 ---
-> **Synthesis:** Ribeiro Da Silva Junior and colleagues (2026) return to the 64 Physical Education students from their earlier PhysioExercise GPT evaluation, adding three- and six-month follow-up assessments to ask whether the higher examination scores held. The two groups of 32 were formed by a lottery-ordered alternating rule rather than simple randomization, and the [[generative-ai]] tutor was available from late July to late October 2024. Students sat the same examination at baseline, immediately after the intervention, and again at three and six months, with self-reported engagement and [[motivation]] as secondary outcomes; contrasts were run separately at each time point because the participant-level records needed for a [[longitudinal-research|longitudinal model]] were unavailable. The GPT group scored higher at baseline and at every follow-up, and reported higher absorption and intrinsic motivation. The authors, however, read the pattern as exploratory: without a baseline-adjusted repeated-measures analysis, higher observed scores do not show that AI caused better [[learning-gains|retention]]. The report also discloses that its cognitive-level heatmaps fail an arithmetic check against the reported means and treats them as provisional.
+> **Synthesis:** Ribeiro Da Silva Junior and colleagues (2026) return to the 64 Physical Education students from their earlier PhysioExercise GPT evaluation, adding three- and six-month follow-up [[assessment|assessments]] to ask whether the higher [[summative-assessment|examination]] scores held. The two groups of 32 were formed by a lottery-ordered alternating rule rather than simple randomization, and the [[generative-ai]] tutor was available from late July to late October 2024. Students sat the same examination at baseline, immediately after the intervention, and again at three and six months, with [[self-report-measures|self-reported]] engagement and [[motivation]] as [[secondary-education|secondary]] outcomes; contrasts were run separately at each time point because the participant-level records needed for a [[longitudinal-research|longitudinal model]] were unavailable. The GPT group scored higher at baseline and at every follow-up, and reported higher absorption and intrinsic motivation. The authors, however, read the pattern as exploratory: without a baseline-adjusted repeated-measures analysis, higher observed scores do not show that AI caused better [[learning-gains|retention]]. The report also discloses that its cognitive-level heatmaps fail an arithmetic check against the reported means and treats them as provisional.
 
 ## Key Findings
 1. **A follow-up, not a replication.** The participants were already reported in the companion study; no new cohort and no second intervention.
@@ -52,7 +52,7 @@ Assessment used a 10-item, five-option multiple-choice examination scored out of
 
 At baseline the GPT group already scored 3.88 out of 10 against 3.09, a gap that survived correction for the four time-point tests. Unadjusted means then rose to 7.25 against 5.06 immediately after the intervention, 7.02 against 4.88 at three months and 6.87 against 4.56 at six months, with the printed differences at 2.19, 2.14 and 2.31 points. Each is a separate contrast on rounded summaries: none estimates a group-by-time interaction, adjusts for the baseline gap, or shows that an individual student retained a score. The authors say the means are compatible with the anticipated direction without demonstrating maintained gain.
 
-Secondary measures were narrower. Among four engagement dimensions only absorption remained different after Holm correction, at 3.50 against 2.66; vigor, dedication and overall engagement did not. Intrinsic motivation was higher, 4.23 against 3.54, while extrinsic motivation was not distinguishable. The authors' explanation for the [[student-engagement|engagement]] result — that interactive guided questioning may hold attention — is labeled hypothetical; [[self-report-measures|self-reported]] scales cannot stand in for observed behavior.
+Secondary measures were narrower. Among four engagement dimensions only absorption remained different after Holm correction, at 3.50 against 2.66; vigor, dedication and overall engagement did not. Intrinsic motivation was higher, 4.23 against 3.54, while extrinsic motivation was not distinguishable. The authors' explanation for the [[student-engagement|engagement]] result — that interactive guided questioning may hold attention — is labeled hypothetical; self-reported scales cannot stand in for observed behavior.
 
 ## Why the authors call the results exploratory
 

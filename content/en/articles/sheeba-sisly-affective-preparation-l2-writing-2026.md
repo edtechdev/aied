@@ -1,7 +1,7 @@
 ---
 title: "Sequencing affective preparation before AI-mediated instruction: a quasi-experimental study of L2 writing outcomes and sustainability among multilingual undergraduate learners"
 created: "2026-12-20T05:03:18-05:00"
-updated: "2026-12-20T05:03:18-05:00"
+updated: "2026-12-20T12:25:00-05:00"
 published: "2026-04-20"
 type: article
 authors: ["Sheeba Sisly, S.", "Joseph, J. G.", "Raja, N."]
@@ -25,11 +25,11 @@ ai_assist:
     role: drafting
     date: "2026-12-20"
     agent: hermes-agent
-connected_concepts: [anxiety-and-stress, english-education, generative-ai, metacognition, mixed-methods-research, reflection, scaffolding, self-efficacy, self-regulated-learning, sociocultural-learning, transfer-of-learning, writing-education]
+connected_concepts: [anxiety-and-stress, engineering-education, english-education, feedback, generative-ai, higher-ed, metacognition, mixed-methods-research, multilingual-learning, qualitative-research, reflection, scaffolding, self-efficacy, self-regulated-learning, sociocultural-learning, transfer-of-learning, writing-education]
 source_depth: full text
 verified: [citation, numbers]
 ---
-> **Synthesis:** Sheeba Sisly et al. (2026) asked whether the order of instruction, rather than the tool itself, conditions what low-proficiency multilingual writers take from [[generative-ai|generative AI]] in [[writing-education|L2 writing]]. In a [[mixed-methods-research|convergent mixed-methods]] quasi-experiment, 60 first-year engineering students at a South Indian university spent eight weeks in an [[english-education|English for Academic Purposes]] course: one class received two weeks of affective preparation — [[anxiety-and-stress|writing anxiety]] management, low-stakes writing, goal setting and supportive feedback — before guided work with ChatGPT and Grammarly, while the other class received traditional process-oriented instruction with neither component. Writing performance, [[self-efficacy]] and [[metacognition]] all rose more in the prepared class, and most of that advantage was still present five weeks after AI access ended. The qualitative strand supplied the mechanism: students described lower fear of evaluation, which they said let them question AI suggestions rather than accept them. Two features bound the claim. Classes, not individuals, were assigned, and affective preparation was bundled with AI instruction, so the design cannot attribute the gain to either component. The authors read the pattern as [[sociocultural-learning|sociocultural]] internalization rather than tool dependence, within a short observation window.
+> **Synthesis:** Sheeba Sisly et al. (2026) asked whether the order of instruction, rather than the tool itself, conditions what low-proficiency [[multilingual-learning|multilingual]] writers take from [[generative-ai|generative AI]] in [[writing-education|L2 writing]]. In a [[mixed-methods-research|convergent mixed-methods]] quasi-experiment, 60 first-year [[engineering-education|engineering]] students at a South Indian [[higher-ed|university]] spent eight weeks in an [[english-education|English for Academic Purposes]] course: one class received two weeks of affective preparation — [[anxiety-and-stress|writing anxiety]] management, low-stakes writing, goal setting and supportive [[feedback|feedback]] — before guided work with ChatGPT and Grammarly, while the other class received traditional process-oriented instruction with neither component. Writing performance, [[self-efficacy]] and [[metacognition]] all rose more in the prepared class, and most of that advantage was still present five weeks after AI access ended. The [[qualitative-research|qualitative]] strand supplied the mechanism: students described lower fear of evaluation, which they said let them question AI suggestions rather than accept them. Two features bound the claim. Classes, not individuals, were assigned, and affective preparation was bundled with AI instruction, so the design cannot attribute the gain to either component. The authors read the pattern as [[sociocultural-learning|sociocultural]] internalization rather than tool dependence, within a short observation window.
 
 ## Key Findings
 

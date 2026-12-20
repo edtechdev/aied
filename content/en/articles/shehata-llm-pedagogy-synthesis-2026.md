@@ -1,7 +1,7 @@
 ---
 title: "Through the looking glass: a synthesis of systematic reviews and meta-analyses on pedagogy paradigms facilitated by large language models"
 created: "2026-12-20T04:38:46-05:00"
-updated: "2026-12-20T04:38:46-05:00"
+updated: "2026-12-20T12:25:00-05:00"
 published: "2026-03-23"
 type: article
 authors: ["Shehata, B.", "Huang, R.", "Kanwar, A.", "Liu, D.", "Zheng, L.", "Liu, Z."]
@@ -25,11 +25,11 @@ ai_assist:
     role: drafting
     date: "2026-12-20"
     agent: hermes-agent
-connected_concepts: [cognitive-load-theory, collaborative-learning, constructivist, feedback, llm, meta-analysis-systematic-review, scaffolding]
+connected_concepts: [cognitive-load-theory, collaborative-learning, constructivist, feedback, llm, meta-analysis-systematic-review, pedagogy, problem-solving, scaffolding]
 source_depth: full text
 verified: [citation, numbers]
 ---
-> **Synthesis:** Shehata et al. (2026) synthesize 50 systematic reviews and meta-analyses to ask how [[llm|large language models]] are framed by established pedagogy paradigms and what that literature leaves unexamined. Following PRISMA and the AMSTAR checklist, they coded reviews published through August 2025 for publication year, region, review type, question type, paradigm, learning outcome, and reported challenge. The [[constructivist]] frame was the most frequent, with cognitivism and connectivism close behind; the reviews most often cast LLMs as scaffolds for knowledge construction, tools for cognitive tasks such as problem solving, or connectors across networked knowledge. The authors name an "enhancement-dependence paradox": cognitive outcomes drew the most positive reports and also the most negative ones, largely concerning over-reliance, while evidence of dependence remained thin. The main limit is that the evidence base is 50 English-language reviews, predominantly hermeneutic rather than causal or economic, so the synthesis maps what reviews discuss rather than establishes what LLMs do.
+> **Synthesis:** Shehata et al. (2026) synthesize 50 systematic reviews and meta-analyses to ask how [[llm|large language models]] are framed by established [[pedagogy|pedagogy]] paradigms and what that literature leaves unexamined. Following [[meta-analysis-systematic-review|PRISMA]] and the AMSTAR checklist, they coded reviews published through August 2025 for publication year, region, review type, question type, paradigm, learning outcome, and reported challenge. The [[constructivist]] frame was the most frequent, with cognitivism and connectivism close behind; the reviews most often cast LLMs as [[scaffolding|scaffolds]] for knowledge construction, tools for cognitive tasks such as [[problem-solving|problem solving]], or connectors across networked knowledge. The authors name an "enhancement-dependence paradox": cognitive outcomes drew the most positive reports and also the most negative ones, largely concerning over-reliance, while evidence of dependence remained thin. The main limit is that the evidence base is 50 English-language reviews, predominantly hermeneutic rather than causal or economic, so the synthesis maps what reviews discuss rather than establishes what LLMs do.
 
 ## Key Findings
 1. **Constructivism and cognitivism dominate the framing.** Constructivism and cognitivism were the most frequently addressed paradigms, with connectivism next; behaviorism, social constructivism, and humanism were marginal.
@@ -41,11 +41,11 @@ verified: [citation, numbers]
 
 ## How the synthesis was built
 
-The review team searched Web of Science, ScienceDirect, Springer, Emerald, and IEEE Xplore through August 2025. The initial search returned 1,704 records; removing 82 duplicates left 1,622, and title and abstract screening set aside 1,532 as unrelated to education or general technology. A snowball pass added 32 papers to the 90 already under review, producing 122 full texts; 73 were excluded, leaving 50 reviews. Systematic reviews were the most common type (21), followed by papers described simply as "review" (12) and [[meta-analysis-systematic-review|meta-analyses]] (9). AMSTAR checks rated one review as high quality, 38 as moderate, and 10 as low. Only 19 of the 50 appraised the quality of the studies they included, and nine assessed publication bias.
+The review team searched Web of Science, ScienceDirect, Springer, Emerald, and IEEE Xplore through August 2025. The initial search returned 1,704 records; removing 82 duplicates left 1,622, and title and abstract screening set aside 1,532 as unrelated to education or general technology. A snowball pass added 32 papers to the 90 already under review, producing 122 full texts; 73 were excluded, leaving 50 reviews. Systematic reviews were the most common type (21), followed by papers described simply as "review" (12) and meta-analyses (9). AMSTAR checks rated one review as high quality, 38 as moderate, and 10 as low. Only 19 of the 50 appraised the quality of the studies they included, and nine assessed publication bias.
 
 ## Which pedagogy paradigms the reviews address
 
-Constructivism appeared in 18 reviews, cognitivism in 17, and connectivism in 12; behaviorism followed with 7, social constructivism with 5, and humanism with 2. Under constructivism, LLMs appear as discovery and [[scaffolding]] tools: guided prompts, adaptive hints, and learner-built knowledge. Under cognitivism, they are used to support memory, comprehension, and problem solving, including opportunities for students to examine and correct model output. Connectivist accounts describe LLMs linking learners to resources and each other, often through learning management systems. Behaviorist uses are largely drill, immediate feedback, and acceptance surveys of observable use. Social constructivism and humanism are thin, which the authors read as neglect of collaborative meaning-making and affective growth.
+Constructivism appeared in 18 reviews, cognitivism in 17, and connectivism in 12; behaviorism followed with 7, social constructivism with 5, and humanism with 2. Under constructivism, LLMs appear as discovery and Scaffolding tools: guided prompts, adaptive hints, and learner-built knowledge. Under cognitivism, they are used to support memory, comprehension, and problem solving, including opportunities for students to examine and correct model output. Connectivist accounts describe LLMs linking learners to resources and each other, often through learning management systems. Behaviorist uses are largely drill, immediate feedback, and acceptance surveys of observable use. Social constructivism and humanism are thin, which the authors read as neglect of collaborative meaning-making and affective growth.
 
 ## What the reviews ask, and what they miss
 

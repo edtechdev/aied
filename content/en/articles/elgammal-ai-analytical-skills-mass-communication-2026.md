@@ -1,7 +1,7 @@
 ---
 title: "The impact of using AI tools in enhancing the analytical skills of mass communication students: a quasi-experimental study"
 created: "2026-12-20T04:38:46-05:00"
-updated: "2026-12-20T04:38:46-05:00"
+updated: "2026-12-20T12:25:00-05:00"
 published: "2026-01-22"
 type: article
 authors: ["Elgammal, N.", "Fawzy, H. E.", "Elballat, B. A.", "Braimoh, J.", "Mosad, A."]
@@ -28,7 +28,7 @@ connected_concepts: [arts-and-media-education, critical-thinking, generative-ai,
 source_depth: full text
 verified: [citation, numbers]
 ---
-> **Synthesis:** Elgammal et al. (2026) ask whether training mass communication students to use AI tools improves their analysis of media content. In a quasi-experiment at October 6 University in Egypt, 55 fourth-year students in one course completed a pretest and posttest around approximately nine hours of training, spread over three days, in tools for transcribing, discussing, and interpreting two news bulletins from DW and BBC. There was no control group and no random assignment. The authors report that correct responses rose in every category they scored — topic, language, target audience, coverage, active forces, persuasion techniques, and balance — and that mean scores increased on both individual and combined bulletin tasks. They read the gains as evidence that [[generative-ai|AI tools]] help students move from descriptive to interpretive analysis, though the design cannot separate tool effects from practice, repetition, or the training itself. The limit is plain: one cohort, one university, one short intervention.
+> **Synthesis:** Elgammal et al. (2026) ask whether training mass communication students to use AI tools improves their analysis of media content. In a quasi-experiment at October 6 [[higher-ed|University]] in Egypt, 55 fourth-year students in one course completed a pretest and posttest around approximately nine hours of training, spread over three days, in tools for transcribing, discussing, and interpreting two news bulletins from DW and BBC. There was no control group and no random assignment. The authors report that correct responses rose in every category they scored — topic, language, target audience, coverage, active forces, persuasion techniques, and balance — and that mean scores increased on both individual and combined bulletin tasks. They read the gains as evidence that [[generative-ai|AI tools]] help students move from descriptive to interpretive analysis, though the design cannot separate tool effects from practice, repetition, or the training itself. The limit is plain: one cohort, one university, one short intervention.
 
 ## Key Findings
 1. **A specific tool pipeline, not generic chatbot use.** Training combined YouTube Scripter, Reader GPT, and NoteGPT for transcripts with ChatGPT for discussion and GPT for direct video interpretation.
@@ -40,7 +40,7 @@ verified: [citation, numbers]
 
 ## The training and the test
 
-The study ran in December 2024 at October 6 University in Egypt with 55 fourth-year [[higher-ed|higher education]] students enrolled in the course "international media and directed channels." Students analyzed two news bulletins, one from DW and one from BBC, and answered a questionnaire on seven [[information-and-media-literacy|media content analysis]] categories before and after training; the overall score drew on both channels. The training lasted approximately 9 hours over three days, three hours per day. Students learned to extract written transcripts with YouTube Scripter, Reader GPT, and NoteGPT, use ChatGPT to discuss and analyze the transcript, and rely on GPT to read and analyze video directly. This was [[student-ai-interaction|student–AI interaction]] designed around one task, not open-ended tool use.
+The study ran in December 2024 at October 6 University in Egypt with 55 fourth-year higher education students enrolled in the course "international media and directed channels." Students analyzed two news bulletins, one from DW and one from BBC, and answered a questionnaire on seven [[information-and-media-literacy|media content analysis]] categories before and after training; the overall score drew on both channels. The training lasted approximately 9 hours over three days, three hours per day. Students learned to extract written transcripts with YouTube Scripter, Reader GPT, and NoteGPT, use ChatGPT to discuss and analyze the transcript, and rely on GPT to read and analyze video directly. This was [[student-ai-interaction|student–AI interaction]] designed around one task, not open-ended tool use.
 
 The design was a pretest–posttest within-subject quasi-experiment in an [[arts-and-media-education|arts and media education]] setting: one group, no control group, and no random assignment. Participants volunteered from the course. An a priori power analysis in G*Power 3.1 justified the 55-student sample for an effect of roughly 0.51. Analysis used McNemar tests for paired binary responses and paired-samples t-tests for overall means.
 

@@ -1,7 +1,7 @@
 ---
 title: "Perceived learning empowerment in generative AI–supported study and deep study strategies among university students: the roles of extraneous cognitive load, intrinsic motivation, and achievement goals"
 created: "2026-12-18T09:20:15-05:00"
-updated: "2026-12-18T09:51:30-05:00"
+updated: "2026-12-20T12:25:00-05:00"
 type: article
 authors: ["Wang, C."]
 venue: "Frontiers in Psychology"
@@ -34,7 +34,7 @@ source_depth: full text
 verified: [citation, numbers]
 ---
 
-> **Synthesis:** Wang (2026) surveyed 568 Chinese university students who used [[generative-ai|generative AI]] for study, twice, to test whether feeling empowered by these tools is associated with deeper study strategies. Using partial least squares structural equation modeling, the study found that perceived learning empowerment was positively associated with deep study strategies both directly and through a sequence in which lower extraneous [[cognitive-load-theory|cognitive load]] went with stronger intrinsic [[motivation|motivation]]. Mastery-approach goals strengthened the link between empowerment and lower load, while performance-approach goals weakened it. Because the mediators and the outcome were measured in the same wave, and reversing their order also produced a significant indirect effect, the author presents the chain as a pattern of associations rather than an established sequence. The findings position empowerment as an appraisal whose consequences depend on the processes and goals that accompany it, not as a fixed good.
+> **Synthesis:** Wang (2026) surveyed 568 Chinese [[higher-ed|university]] students who used [[generative-ai|generative AI]] for study, twice, to test whether feeling empowered by these tools is associated with deeper study strategies. Using partial least squares structural equation modeling, the study found that perceived learning empowerment was positively associated with deep study strategies both directly and through a sequence in which lower extraneous [[cognitive-load-theory|cognitive load]] went with stronger intrinsic [[motivation|motivation]]. Mastery-approach goals strengthened the link between empowerment and lower load, while performance-approach goals weakened it. Because the mediators and the outcome were measured in the same wave, and reversing their order also produced a significant indirect effect, the author presents the chain as a pattern of associations rather than an established sequence. The findings position empowerment as an appraisal whose consequences depend on the processes and goals that accompany it, not as a fixed good.
 
 ## Key Findings
 
@@ -48,7 +48,7 @@ verified: [citation, numbers]
 
 ## What the study measured and how
 
-Data came from 568 students at Chinese [[higher-ed|universities]] who used GenAI for study, with a follow-up wave about a year later; students who dropped out did not differ from retained students on the first-wave variables. Perceived learning empowerment was modeled as a higher-order construct with four dimensions: meaning, competence, self-determination, and impact. Extraneous load, intrinsic motivation, deep study strategies (the deep strategy items of the R-SPQ-2F), and mastery- and performance-approach goals followed, with standard reliability and validity checks passing. The analysis used partial least squares structural equation modeling with bootstrapping, and tested a moderated serial mediation: empowerment to load to motivation to strategies, with the first link conditional on achievement goals. Common method bias checks were reported, including Harman's single-factor test at 37.5% and VIF ranges below common thresholds. The design is correlational and [[self-report-measures|self-reported]], with no behavioral or achievement outcome.
+Data came from 568 students at Chinese universities who used GenAI for study, with a follow-up wave about a year later; students who dropped out did not differ from retained students on the first-wave variables. Perceived learning empowerment was modeled as a higher-order construct with four dimensions: meaning, competence, self-determination, and impact. Extraneous load, intrinsic motivation, deep study strategies (the deep strategy items of the R-SPQ-2F), and mastery- and performance-approach goals followed, with standard reliability and validity checks passing. The analysis used partial least squares structural equation modeling with bootstrapping, and tested a moderated serial mediation: empowerment to load to motivation to strategies, with the first link conditional on achievement goals. Common method bias checks were reported, including Harman's single-factor test at 37.5% and VIF ranges below common thresholds. The design is correlational and [[self-report-measures|self-reported]], with no behavioral or achievement outcome.
 
 ## What the path model showed
 

@@ -1,7 +1,7 @@
 ---
 title: "Exploring the impact of ChatGPT on college students’ mathematical creativity: A quasi-experimental study"
 created: "2026-12-20T04:38:46-05:00"
-updated: "2026-12-20T04:38:46-05:00"
+updated: "2026-12-20T12:25:00-05:00"
 published: "2026-05-28"
 type: article
 authors: ["Liu, Z.", "Li, G.", "Zuo, H.", "Lu, Y.", "Feng, J."]
@@ -25,11 +25,11 @@ ai_assist:
     role: drafting
     date: "2026-12-20"
     agent: hermes-agent
-connected_concepts: [cognitive-offloading, creativity, math-education, metacognition, motivation, prompt-engineering, self-assessment, self-efficacy, student-ai-interaction]
+connected_concepts: [cognitive-offloading, creativity, generative-ai, higher-ed, math-education, metacognition, motivation, prompt-engineering, regulation, self-assessment, self-efficacy, student-ai-interaction, undergraduate-education]
 source_depth: full text
 verified: [citation, numbers]
 ---
-> **Synthesis:** Liu et al. (2026) asked whether using ChatGPT changes what college students produce on open-ended mathematical creativity tasks, and whether it also changes the confidence and self-evaluation that surround that work. The quasi-experiment compared 124 undergraduates who solved four geometry tasks with ChatGPT against peers who solved them with paper and pencil, and it measured [[creativity]] as fluency, flexibility and originality. Students with ChatGPT produced more varied, more numerous and rarer solutions, reported higher [[self-efficacy]] and [[motivation|interest]], and rated the task as easier and less effortful. The gains came with a calibration problem: within the ChatGPT group, self-ratings of performance bore no relationship to actual scores, and students who found the tool more useful tended to overestimate their work more. The between-group test of self-evaluation bias was not significant, so the overconfidence claim rests on exploratory correlations rather than a confirmed group difference. The authors read this through hybrid human–AI regulation: co-creation raises demands on [[metacognition]] even as it improves the product.
+> **Synthesis:** Liu et al. (2026) asked whether using [[generative-ai|ChatGPT]] changes what [[higher-ed|college students]] produce on open-ended mathematical creativity tasks, and whether it also changes the confidence and [[self-assessment|self-evaluation]] that surround that work. The quasi-experiment compared 124 [[undergraduate-education|undergraduates]] who solved four geometry tasks with ChatGPT against peers who solved them with paper and pencil, and it measured [[creativity]] as fluency, flexibility and originality. Students with ChatGPT produced more varied, more numerous and rarer solutions, reported higher [[self-efficacy]] and [[motivation|interest]], and rated the task as easier and less effortful. The gains came with a calibration problem: within the ChatGPT group, self-ratings of performance bore no relationship to actual scores, and students who found the tool more useful tended to overestimate their work more. The between-group test of self-evaluation bias was not significant, so the overconfidence claim rests on exploratory correlations rather than a confirmed group difference. The authors read this through hybrid human–[[regulation|AI regulation]]: co-creation raises demands on [[metacognition]] even as it improves the product.
 
 ## Key Findings
 
@@ -49,7 +49,7 @@ Controlling for prior ChatGPT experience, the tool produced large gains in flexi
 
 ## Confidence, calibration and the metacognitive cost
 
-Students using ChatGPT reported higher self-efficacy, and the same students were more confident with the tool than without it. The more interesting result concerns judgment. The bias index, which compares self-evaluation with scored performance, showed no significant difference between groups on flexibility, fluency or originality. Within the ChatGPT group, however, self-evaluations were essentially unrelated to actual scores, perceived usefulness was unrelated to performance, and perceived usefulness was positively associated with overestimation. Read together, the correlations suggest that students who leaned on the tool judged their work more generously without producing more. The authors connect this to hybrid human–AI regulation: co-creation demands monitoring, verification and self-assessment, and the tool may reduce the very [[self-assessment]] that keeps performance and confidence aligned. Because the correlations are cross-sectional and the group comparison null, the direction and size of the effect remain open.
+Students using ChatGPT reported higher self-efficacy, and the same students were more confident with the tool than without it. The more interesting result concerns judgment. The bias index, which compares self-evaluation with scored performance, showed no significant difference between groups on flexibility, fluency or originality. Within the ChatGPT group, however, self-evaluations were essentially unrelated to actual scores, perceived usefulness was unrelated to performance, and perceived usefulness was positively associated with overestimation. Read together, the correlations suggest that students who leaned on the tool judged their work more generously without producing more. The authors connect this to hybrid human–AI regulation: co-creation demands monitoring, verification and self-assessment, and the tool may reduce the very Self-Assessment that keeps performance and confidence aligned. Because the correlations are cross-sectional and the group comparison null, the direction and size of the effect remain open.
 
 ## A lighter task that took longer
 

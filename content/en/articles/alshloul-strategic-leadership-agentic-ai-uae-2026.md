@@ -1,7 +1,7 @@
 ---
 title: "Strategic leadership for agentic AI in education: a conceptual framework with reference to the United Arab Emirates"
 created: "2026-12-20T12:05:00-05:00"
-updated: "2026-12-20T12:05:00-05:00"
+updated: "2026-12-20T12:25:00-05:00"
 published: "2026"
 type: article
 authors: ["Tamara Alshloul", "Hosam R. I. Badawy", "Hesham R. I. Badawy", "Khawla Mahmoud Hassan Almaazmi", "Maram Al Hasan", "Shaikha AlZaabi"]
@@ -25,11 +25,11 @@ ai_assist:
     role: drafting
     date: "2026-12-20"
     agent: hermes-agent
-connected_concepts: [agentic-ai, educational-policy-ai, governance, guardrails]
+connected_concepts: [agentic-ai, educational-policy-ai, governance, guardrails, pedagogy]
 source_depth: full text
 verified: [citation, numbers]
 ---
-> **Synthesis:** Alshloul et al. (2026) offer a conceptual framework for leading [[agentic-ai]] in education. Their argument is that agentic systems shift leadership from deciding whether to adopt a tool to deciding which actions a configured system may take, under whose authority, and with what capacity for intervention and remedy. The paper develops "educational agentic alignment" as a relational judgment about whether delegated machine authority fits educational purposes, human decision rights, professional capabilities, safeguards, pedagogy and public-value obligations. Its focal unit is a dated and versioned delegation arrangement. The framework separates agentic capability, use-related exposure and usable governance capacity; organizes leadership decisions through seven domains across four levels; and proposes three mechanisms: safeguard shortfall, responsibility–capacity mismatch and evidence-linked realignment. It is a conceptual analysis, not an empirical validation. For [[governance]], [[educational-policy-ai]] and [[guardrails]], it offers a vocabulary for delegation. Because the paper is conceptual, its value lies in specifying what leaders must decide and how those decisions could be studied, not in reporting outcomes.
+> **Synthesis:** Alshloul et al. (2026) offer a conceptual framework for leading [[agentic-ai]] in education. Their argument is that agentic systems shift leadership from deciding whether to adopt a tool to deciding which actions a configured system may take, under whose authority, and with what capacity for intervention and remedy. The paper develops "educational agentic alignment" as a relational judgment about whether delegated machine authority fits educational purposes, human decision rights, professional capabilities, safeguards, [[pedagogy|pedagogy]] and public-value obligations. Its focal unit is a dated and versioned delegation arrangement. The framework separates agentic capability, use-related exposure and usable governance capacity; organizes leadership decisions through seven domains across four levels; and proposes three mechanisms: safeguard shortfall, responsibility–capacity mismatch and evidence-linked realignment. It is a conceptual analysis, not an empirical validation. For [[governance]], [[educational-policy-ai]] and [[guardrails]], it offers a vocabulary for delegation. Because the paper is conceptual, its value lies in specifying what leaders must decide and how those decisions could be studied, not in reporting outcomes.
 
 ## Key Findings
 1. The paper is a conceptual analysis of educational leadership for agentic AI.

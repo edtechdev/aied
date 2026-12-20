@@ -1,7 +1,7 @@
 ---
 title: "What Makes Learning with GenAI Effective? Text Support and Deeper Engagement are Associated with Higher Performance in an Ecology Context"
 created: "2026-12-20T10:21:19-05:00"
-updated: "2026-12-20T10:21:19-05:00"
+updated: "2026-12-20T12:25:00-05:00"
 published: "2026"
 type: article
 authors: ["Lars Dietrich", "Laura Fink", "Detlef Urhahne", "Kerstin Kremer"]
@@ -26,11 +26,11 @@ ai_assist:
     role: drafting
     date: "2026-12-20"
     agent: hermes-agent
-connected_concepts: [scaffolding, science-education, self-regulated-learning]
+connected_concepts: [higher-ed, learners, scaffolding, science-education, self-regulated-learning, teacher-role]
 source_depth: full text
 verified: [citation, numbers]
 ---
-> **Synthesis:** Dietrich et al. (2026) test a question that matters for [[science-education]]: when students use a [[generative-ai|generative AI]] tool, is the benefit in having the tool, or in how they use it? In a randomized experiment with 185 university students, the authors compared learners who worked on lake-eutrophication task sheets with two informational texts alone, with a ChatGPT tutor restricted to those texts, or with both texts and ChatGPT. Students who had only the generative tool performed worst on the later knowledge test, while text-only and text-plus-ChatGPT conditions performed best. The interaction analysis is the paper's most useful contribution: deeper questions and active steering of the AI were associated with stronger performance, while simply accepting generated answers was associated with weaker performance. The experiment also shows that a tool can be present, and actively used, without producing the epistemic engagement that supports learning. That finding is a warning to instructors who treat access as the intervention.
+> **Synthesis:** Dietrich et al. (2026) test a question that matters for [[science-education]]: when students use a [[generative-ai|generative AI]] tool, is the benefit in having the tool, or in how they use it? In a randomized experiment with 185 [[higher-ed|university]] students, the authors compared [[learners|learners]] who worked on lake-eutrophication task sheets with two informational texts alone, with a ChatGPT tutor restricted to those texts, or with both texts and ChatGPT. Students who had only the generative tool performed worst on the later knowledge test, while text-only and text-plus-ChatGPT conditions performed best. The interaction analysis is the paper's most useful contribution: deeper questions and active steering of the AI were associated with stronger performance, while simply accepting generated answers was associated with weaker performance. The experiment also shows that a tool can be present, and actively used, without producing the epistemic engagement that supports learning. That finding is a warning to [[teacher-role|instructors]] who treat access as the intervention.
 
 ## Key Findings
 1. Learners with access to the informational texts, with or without ChatGPT, performed better on a later knowledge test than learners who had only the chatbot.

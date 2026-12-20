@@ -1,7 +1,7 @@
 ---
 title: "Mapping AI Literacy and AI Teaching Competence for Higher Education Instructors: A Scoping Review of Models, Frameworks, Scales, and Competency Domains"
 created: "2026-12-20T04:05:00-05:00"
-updated: "2026-12-20T04:05:00-05:00"
+updated: "2026-12-20T12:25:00-05:00"
 published: "2026-11-23"
 type: article
 authors: ["Jochim, J.", "Lenz-Kesekamp, V. K.", "Mah, D."]
@@ -24,11 +24,11 @@ ai_assist:
     role: drafting
     date: "2026-12-20"
     agent: hermes-agent
-connected_concepts: [ai-literacy, ai-literacy-development, higher-ed, meta-analysis-systematic-review, teacher-ai-competency, tpack]
+connected_concepts: [ai-literacy, ai-literacy-development, higher-ed, meta-analysis-systematic-review, pedagogy, teacher-ai-competency, teacher-role, tpack]
 source_depth: full text
 verified: [citation, numbers]
 ---
-> **Synthesis:** Jochim et al. (2026) map what existing models, frameworks, and scales actually specify when they describe [[ai-literacy]] or [[teacher-ai-competency|AI teaching competence]] for [[higher-ed|higher education]] instructors. Their [[meta-analysis-systematic-review|scoping review]] moved from an initial database export to a final corpus of 46 sources and consolidated 355 coded competency units into synthesized domains. The pattern is convergence in content and divergence in form. Several AI literacy domains recur, and the teaching strand adds teaching-specific domains, with pedagogical integration of AI present in most teaching constructs. Yet the constructs differ widely in granularity, operationalization, and empirical grounding, and only a few, including work by Bai and Talin and by Majeed and Farooq, explicitly target higher education instructors. The authors are explicit that this is a conceptual mapping without quality appraisal or outcome evidence: a foundation for a higher-education-specific framework, not a validated instrument.
+> **Synthesis:** Jochim et al. (2026) map what existing models, frameworks, and scales actually specify when they describe [[ai-literacy]] or [[teacher-ai-competency|AI teaching competence]] for [[higher-ed|higher education]] [[teacher-role|instructors]]. Their [[meta-analysis-systematic-review|scoping review]] moved from an initial database export to a final corpus of 46 sources and consolidated 355 coded competency units into synthesized domains. The pattern is convergence in content and divergence in form. Several AI literacy domains recur, and the teaching strand adds teaching-specific domains, with [[pedagogy|pedagogical]] integration of AI present in most teaching constructs. Yet the constructs differ widely in granularity, operationalization, and empirical grounding, and only a few, including work by Bai and Talin and by Majeed and Farooq, explicitly target higher education instructors. The authors are explicit that this is a conceptual mapping without quality appraisal or outcome evidence: a foundation for a higher-education-specific framework, not a validated instrument.
 
 ## Key Findings
 

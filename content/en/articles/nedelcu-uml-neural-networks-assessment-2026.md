@@ -1,7 +1,7 @@
 ---
 title: "Automatic Assessment of UML Models with Neural Networks: A Case Study for Software Engineering Education"
 created: "2026-12-20T11:08:00-05:00"
-updated: "2026-12-20T11:08:00-05:00"
+updated: "2026-12-20T12:25:00-05:00"
 published: "2026"
 type: article
 authors: ["Irina-Gabriela Nedelcu", "Stefan Alexandru Mocanu", "Daniela Saru", "Elvira Popescu", "Anca Daniela Ionita"]
@@ -24,11 +24,11 @@ ai_assist:
     role: drafting
     date: "2026-12-20"
     agent: hermes-agent
-connected_concepts: [assessment, feedback]
+connected_concepts: [assessment, engineering-education, feedback]
 source_depth: full text
 verified: [citation, numbers]
 ---
-> **Synthesis:** Nedelcu et al. (2026) investigate neural-network classification of UML diagrams as a support for automated [[assessment|assessment]] in software engineering education. The software classifies student-submitted images into UML types—class, sequence, state and other UML—and detects diagrams that do not conform to the standard language. The model was trained on an independent dataset from public UML repositories and collected student models. The case study covers three cohorts totaling 237 students and evaluates 881 submissions; under imbalanced data, the assessment software achieved a macro average F1 score of 0.96 across the four evaluable ground-truth classes. The non-UML class was excluded from that average because the classroom dataset contained no ground-truth non-UML submissions. The authors present the result as evidence of feasibility and as a basis for identifying recurring errors and quality problems. The authors also note that the non-UML class was excluded from the classroom evaluation, so the system's ability to reject non-standard diagrams remains an open question for deployment.
+> **Synthesis:** Nedelcu et al. (2026) investigate neural-network classification of UML diagrams as a support for automated [[assessment|assessment]] in software [[engineering-education|engineering education]]. The software classifies student-submitted images into UML types—class, sequence, state and other UML—and detects diagrams that do not conform to the standard language. The model was trained on an independent dataset from public UML repositories and collected student models. The case study covers three cohorts totaling 237 students and evaluates 881 submissions; under imbalanced data, the assessment software achieved a macro average F1 score of 0.96 across the four evaluable ground-truth classes. The non-UML class was excluded from that average because the classroom dataset contained no ground-truth non-UML submissions. The authors present the result as evidence of feasibility and as a basis for identifying recurring errors and quality problems. The authors also note that the non-UML class was excluded from the classroom evaluation, so the system's ability to reject non-standard diagrams remains an open question for deployment.
 
 ## Key Findings
 1. A neural-network classifier can distinguish UML diagram types from student-submitted images.

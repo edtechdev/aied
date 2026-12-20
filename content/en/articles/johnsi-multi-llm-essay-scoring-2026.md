@@ -1,7 +1,7 @@
 ---
 title: "A collaborative multi-LLM framework with self-reflection iterative prompting for automated essay scoring"
 created: "2026-12-20T10:47:06-05:00"
-updated: "2026-12-20T10:47:06-05:00"
+updated: "2026-12-20T12:25:00-05:00"
 published: "2026"
 type: article
 authors: ["R. Johnsi", "G. Bharadwaja Kumar"]
@@ -25,11 +25,11 @@ ai_assist:
     role: drafting
     date: "2026-12-20"
     agent: hermes-agent
-connected_concepts: [assessment, automated-essay-scoring, higher-ed]
+connected_concepts: [assessment, automated-essay-scoring, feedback, higher-ed, llm, prompt-engineering, reflection, rubrics, teacher-role]
 source_depth: full text
 verified: [citation, numbers]
 ---
-> **Synthesis:** Johnsi and Kumar (2026) propose a Multi-LLM Self-Reflection Iterative Prompt Methodology (MSIPM) for [[automated-essay-scoring|automated essay scoring]]. The framework combines cooperative multi-LLM assessment with iterative rubric optimization and role-oriented prompting. It is evaluated on the publicly accessible Automated Student Assessment Prize (ASAP) dataset using Quadratic Weighted Kappa (QWK), a measure of agreement with human scores. Across the eight ASAP essay sets, the method reaches an average QWK of 0.71 and a peak of 0.86 in sets 1 and 3. The authors report that the scores correlate with human-assigned scores but vary across essay prompts. The contribution is a systematic framework for combining collaborative reasoning, rubric refinement and structured prompting in automated essay evaluation. The authors also discuss how prompt roles and iterative self-reflection can make the scoring rationale more transparent, which is important if a teacher is expected to interpret the result. The paper does not test whether the framework improves feedback or classroom learning.
+> **Synthesis:** Johnsi and Kumar (2026) propose a Multi-[[llm|LLM]] [[reflection|Self-Reflection]] Iterative Prompt Methodology (MSIPM) for [[automated-essay-scoring|automated essay scoring]]. The framework combines cooperative multi-LLM assessment with iterative [[rubrics|rubric]] optimization and role-oriented [[prompt-engineering|prompting]]. It is evaluated on the publicly accessible Automated Student Assessment Prize (ASAP) dataset using Quadratic Weighted Kappa (QWK), a measure of agreement with human scores. Across the eight ASAP essay sets, the method reaches an average QWK of 0.71 and a peak of 0.86 in sets 1 and 3. The authors report that the scores correlate with human-assigned scores but vary across essay prompts. The contribution is a systematic framework for combining collaborative reasoning, rubric refinement and structured prompting in automated essay evaluation. The authors also discuss how prompt roles and iterative self-reflection can make the scoring rationale more transparent, which is important if a [[teacher-role|teacher]] is expected to interpret the result. The paper does not test whether the framework improves [[feedback|feedback]] or classroom learning.
 
 ## Key Findings
 1. MSIPM combines multiple LLMs, self-reflection, iterative rubric optimization and role-oriented prompts for essay scoring.

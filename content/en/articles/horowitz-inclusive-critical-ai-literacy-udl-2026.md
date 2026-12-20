@@ -1,7 +1,7 @@
 ---
 title: "Building inclusive critical AI literacy: a case study of framework development using Universal Design for Learning"
 created: "2026-12-20T10:03:00-05:00"
-updated: "2026-12-20T10:03:00-05:00"
+updated: "2026-12-20T12:25:00-05:00"
 published: "2026"
 type: article
 authors: ["Heather Horowitz", "Jeff Foulkes"]
@@ -27,11 +27,11 @@ ai_assist:
     role: drafting
     date: "2026-12-20"
     agent: hermes-agent
-connected_concepts: [ai-use-disclosure, bias-mitigation, critical-ai-literacy, critical-pedagogy, equity-in-ai-education, feedback, inclusive-learning, learning-design, universal-design-for-learning]
+connected_concepts: [ai-use-disclosure, bias-mitigation, critical-ai-literacy, critical-pedagogy, design-thinking, equity-in-ai-education, ethics, feedback, inclusive-learning, learning-design, meta-analysis-systematic-review, teacher-role, universal-design-for-learning]
 source_depth: full text
 verified: [citation, numbers]
 ---
-> **Synthesis:** Horowitz and Foulkes (2026) describe the development of the Inclusive Critical AI Literacy (ICAIL) framework, a conceptual model that pairs [[critical-ai-literacy]] with [[universal-design-for-learning]] and [[critical-pedagogy]]. The authors built it through an iterative design process informed by a scoping review of English-language peer-reviewed literature published between 2020 and 2026, which they say showed an overemphasis on technical skills and little attention to learner variability, inclusion, or the social and ethical dimensions of AI. The framework has five domains: understanding AI, analyzing and critically evaluating AI, applying and collaborating with AI, digital citizenship, and social responsibility. Each domain carries learning outcomes and examples of how the three UDL principles — engagement, representation and expression — can be applied. The authors offer ICAIL as a practical tool for learning developers, educators and curriculum designers seeking [[inclusive-learning|inclusive]], justice-oriented [[ai-literacy|AI literacy]] education. It is a conceptual contribution: the review informed the design rather than standing as a study, and the framework has not been empirically tested.
+> **Synthesis:** Horowitz and Foulkes (2026) describe the development of the Inclusive Critical AI Literacy (ICAIL) framework, a conceptual model that pairs [[critical-ai-literacy]] with [[universal-design-for-learning]] and [[critical-pedagogy]]. The authors built it through an iterative [[design-thinking|design process]] informed by a [[meta-analysis-systematic-review|scoping review]] of English-language peer-reviewed literature published between 2020 and 2026, which they say showed an overemphasis on technical skills and little attention to learner variability, inclusion, or the social and [[ethics|ethical]] dimensions of AI. The framework has five domains: understanding AI, analyzing and critically evaluating AI, applying and collaborating with AI, digital citizenship, and social responsibility. Each domain carries learning outcomes and examples of how the three UDL principles — engagement, representation and expression — can be applied. The authors offer ICAIL as a practical tool for learning developers, [[teacher-role|educators]] and curriculum designers seeking [[inclusive-learning|inclusive]], justice-oriented [[ai-literacy|AI literacy]] education. It is a conceptual contribution: the review informed the design rather than standing as a study, and the framework has not been empirically tested.
 
 *This page summarizes a conceptual framework paper informed by a scoping review. It reports no new data: there is no sample, instrument or empirical result, and its recommendations are argued from the reviewed literature rather than tested.*
 

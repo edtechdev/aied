@@ -1,7 +1,7 @@
 ---
 title: "Technology-enhanced and AI-supported instruction: a meta-analysis of student learning outcomes with implications for writing development"
 created: "2026-12-20T04:05:00-05:00"
-updated: "2026-12-20T04:05:00-05:00"
+updated: "2026-12-20T12:25:00-05:00"
 published: "2026-10-13"
 type: article
 authors: ["Zhunusbekova, A.", "Tuyakov, Y.", "Ardabayeva, A.", "Karatayev, A."]
@@ -23,11 +23,11 @@ ai_assist:
     role: drafting
     date: "2026-12-20"
     agent: hermes-agent
-connected_concepts: [adaptive-learning, feedback, generative-ai, intelligent-tutoring, learning-gains, meta-analysis-systematic-review, writing-education]
+connected_concepts: [adaptive-learning, feedback, generative-ai, higher-ed, intelligent-tutoring, language-learning, learning-gains, meta-analysis-systematic-review, motivation, secondary-education, writing-education]
 source_depth: full text
 verified: [citation, numbers]
 ---
-> **Synthesis:** Zhunusbekova et al. (2026) set out to ask what the evidence says about AI-supported instruction for [[writing-education]], but the [[meta-analysis-systematic-review|meta-analysis]] they ended up conducting pools a broader outcome: [[learning-gains]] across academic achievement, literacy, vocabulary and language learning, digital literacy, and motivation. Eleven studies representing 477 participants in primary, secondary, and higher education met the inclusion criteria. Under a random-effects model, students taught with blended or technology-enhanced approaches outperformed peers receiving traditional instruction, with the authors describing the overall effect as large and every included study reporting a positive estimate. Exploratory moderator analyses favored primary and secondary over higher education, medium-length interventions of four to eight weeks, and interactive tools such as learning management systems and mobile applications over static or text-based components. The authors are careful about the reach of the claim: because outcomes were heterogeneous, the pooled figure is an overall effect on learning, not an estimate of writing proficiency, and only a few included studies tested explicitly AI-driven interventions.
+> **Synthesis:** Zhunusbekova et al. (2026) set out to ask what the evidence says about AI-supported instruction for [[writing-education]], but the [[meta-analysis-systematic-review|meta-analysis]] they ended up conducting pools a broader outcome: [[learning-gains]] across academic achievement, literacy, vocabulary and [[language-learning|language learning]], digital literacy, and [[motivation|motivation]]. Eleven studies representing 477 participants in primary, [[secondary-education|secondary]], and [[higher-ed|higher education]] met the inclusion criteria. Under a random-effects model, students taught with blended or technology-enhanced approaches outperformed peers receiving traditional instruction, with the authors describing the overall effect as large and every included study reporting a positive estimate. Exploratory moderator analyses favored primary and secondary over higher education, medium-length interventions of four to eight weeks, and interactive tools such as learning management systems and mobile applications over static or text-based components. The authors are careful about the reach of the claim: because outcomes were heterogeneous, the pooled figure is an overall effect on learning, not an estimate of writing proficiency, and only a few included studies tested explicitly AI-driven interventions.
 
 ## Key Findings
 

@@ -1,7 +1,7 @@
 ---
 title: "Generative AI use and academic achievement: a cross-sectional study of Czech seventh-grade students"
 created: "2026-12-20T05:03:18-05:00"
-updated: "2026-12-20T05:03:18-05:00"
+updated: "2026-12-20T12:25:00-05:00"
 published: "2026-04-16"
 type: article
 authors: ["Lintner, T.", "Juhaňák, L.", "Žáková, M.", "Plch, L.", "Ropovik, I."]
@@ -26,11 +26,11 @@ ai_assist:
     role: drafting
     date: "2026-12-20"
     agent: hermes-agent
-connected_concepts: [cognitive-offloading, generative-ai, item-response-theory, k-12, self-efficacy, self-report-measures]
+connected_concepts: [cognitive-offloading, generative-ai, item-response-theory, k-12, learning-gains, math-education, self-efficacy, self-report-measures]
 source_depth: full text
 verified: [citation, numbers]
 ---
-> **Synthesis:** Lintner et al. (2026) ask whether the academic achievement of Czech seventh-graders is associated with how often they use [[generative-ai]] or with their belief that knowing how to prompt it matters more than understanding the subject. They analyze cross-sectional survey data from a nationally stratified sample of 2,307 students, predicting test scores in mathematics and Czech language from a single frequency item and a single agreement item about reliance on GenAI over understanding, alongside four learning dispositions. Frequency of use was not positively associated with achievement in either subject. A stronger endorsement of reliance was negatively associated with achievement in both, more so in Czech language, and the authors read it as an epistemic stance close to [[cognitive-offloading]] rather than as a measure of tool use. Because both measures are single [[self-report-measures|self-report]] items from one wave, the design cannot say whether the belief lowers achievement, follows it, or marks an early stage of adoption. It suggests the question worth asking is not how much students use AI but on what terms they use it.
+> **Synthesis:** Lintner et al. (2026) ask whether the [[learning-gains|academic achievement]] of Czech seventh-graders is associated with how often they use [[generative-ai]] or with their belief that knowing how to prompt it matters more than understanding the subject. They analyze cross-sectional survey data from a nationally stratified sample of 2,307 students, predicting test scores in [[math-education|mathematics]] and Czech language from a single frequency item and a single agreement item about reliance on GenAI over understanding, alongside four learning dispositions. Frequency of use was not positively associated with achievement in either subject. A stronger endorsement of reliance was negatively associated with achievement in both, more so in Czech language, and the authors read it as an epistemic stance close to [[cognitive-offloading]] rather than as a measure of tool use. Because both measures are single [[self-report-measures|self-report]] items from one wave, the design cannot say whether the belief lowers achievement, follows it, or marks an early stage of adoption. It suggests the question worth asking is not how much students use AI but on what terms they use it.
 
 ## Key Findings
 1. **Frequency of GenAI use was not a positive predictor of achievement.** In mathematics the association was small and negative; in Czech language it was not significant, and Bayes factors did not support a meaningful effect in either subject.

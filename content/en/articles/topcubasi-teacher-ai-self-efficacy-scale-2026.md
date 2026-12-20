@@ -1,7 +1,7 @@
 ---
 title: "Teachers' artificial intelligence self-efficacy: development and validation of a multidimensional scale grounded in social cognitive theory"
 created: "2026-12-20T10:47:06-05:00"
-updated: "2026-12-20T10:47:06-05:00"
+updated: "2026-12-20T12:25:00-05:00"
 published: "2026"
 type: article
 authors: ["Tolga Topcubaşı", "Oğuz Keleş", "Serkan Demir", "Tuğçe Gamze İşçi"]
@@ -25,11 +25,11 @@ ai_assist:
     role: drafting
     date: "2026-12-20"
     agent: hermes-agent
-connected_concepts: [self-efficacy, teacher-ai-competency, teacher-education]
+connected_concepts: [ai-technologies, pedagogy, self-efficacy, teacher-ai-competency, teacher-education, teacher-role]
 source_depth: full text
 verified: [citation, numbers]
 ---
-> **Synthesis:** Topcubaşı et al. (2026) develop and validate the Artificial Intelligence [[self-efficacy|Self-Efficacy]] Scale for Teachers (AISES-T). The scale-development study began with a 50-item pool, reduced it to a 27-item trial form after expert review, and collected data from teachers in different regions of Türkiye. Exploratory factor analysis in a first sample of 313 teachers yielded a 22-item, three-factor structure: AI use and learning self-efficacy, pedagogical AI integration self-efficacy, and AI awareness and understanding self-efficacy. Confirmatory factor analysis in an independent sample of 559 teachers supported the three-factor model. The authors present the scale as a multidimensional measure grounded in social cognitive theory and argue that it can support research and professional development. The authors also argue that a multidimensional measure can help identify which aspects of self-efficacy change after professional development, and which remain stable. That distinction is useful for designing support that addresses use, pedagogy and awareness separately. It also offers researchers a common instrument for comparing teachers across contexts.
+> **Synthesis:** Topcubaşı et al. (2026) develop and validate the [[ai-technologies|Artificial Intelligence]] [[self-efficacy|Self-Efficacy]] Scale for [[teacher-role|Teachers]] (AISES-T). The scale-development study began with a 50-item pool, reduced it to a 27-item trial form after expert review, and collected data from teachers in different regions of Türkiye. Exploratory factor analysis in a first sample of 313 teachers yielded a 22-item, three-factor structure: AI use and learning self-efficacy, [[pedagogy|pedagogical]] AI integration self-efficacy, and AI awareness and understanding self-efficacy. Confirmatory factor analysis in an independent sample of 559 teachers supported the three-factor model. The authors present the scale as a multidimensional measure grounded in social cognitive theory and argue that it can support research and professional development. The authors also argue that a multidimensional measure can help identify which aspects of self-efficacy change after professional development, and which remain stable. That distinction is useful for designing support that addresses use, pedagogy and awareness separately. It also offers researchers a common instrument for comparing teachers across contexts.
 
 ## Key Findings
 1. The AISES-T is a multidimensional scale measuring teachers' AI self-efficacy.

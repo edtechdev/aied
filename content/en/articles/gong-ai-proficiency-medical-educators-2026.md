@@ -1,7 +1,7 @@
 ---
 title: "Expert consensus on artificial intelligence proficiency for medical educators (2025 edition)"
 created: "2026-12-18T09:35:00-05:00"
-updated: "2026-12-18T09:35:00-05:00"
+updated: "2026-12-20T12:25:00-05:00"
 type: article
 authors: ["Gong, M.", "Pan, H.", "Lu, J.", "Zeng, Z.", "Chen, W.", "Wu, H.", "Luo, L.", "Sun, W.", "Liu, H.", "Li, H.", "Wang, W.", "Luo, Y.", "Zhang, B.", "Ji, X."]
 published: "2026-12-15"
@@ -31,7 +31,7 @@ ai_assist:
     agent: hermes-agent
 ---
 
-> **Synthesis:** Gong et al. (2026) report a Delphi consensus on what [[ai-literacy|AI literacy]] should mean for [[medical-education|medical educators]] as [[generative-ai|generative AI]] reshapes teaching, and they turn the answer into an assessable framework, CAIP-ME. The framework specifies five dimensions and 25 competency items, each with a scope definition, key behavioral indicators, and observable assessment indicators, and divides them into a foundational tier expected of all educators and a developmental tier for those pursuing excellence. Competency is treated as a composite of knowledge, skills, attitudes, and values, spanning [[ethics]], tool use, teaching integration, assessment, and ecosystem building, with the stated goal of a "wise educator" who can understand and ethically steer AI. The authors present the framework as [[professional-training|professional training]] guidance for individual educators and institutions and as a reference for policy. It names [[teacher-ai-competency|teacher AI competency]] as the target and treats the capability limits of [[llm|large language models]] as required content. The framework is a set of explicit proposals, not a validated measurement instrument, and its panel and policy context are Chinese. This is an authorized English secondary publication of a consensus first published in Chinese.
+> **Synthesis:** Gong et al. (2026) report a Delphi consensus on what [[ai-literacy|AI literacy]] should mean for [[medical-education|medical educators]] as [[generative-ai|generative AI]] reshapes teaching, and they turn the answer into an assessable framework, CAIP-ME. The framework specifies five dimensions and 25 competency items, each with a scope definition, key behavioral indicators, and observable [[assessment|assessment]] indicators, and divides them into a foundational tier expected of all [[teacher-role|educators]] and a developmental tier for those pursuing excellence. Competency is treated as a composite of knowledge, skills, attitudes, and values, spanning [[ethics]], tool use, teaching integration, assessment, and ecosystem building, with the stated goal of a "wise educator" who can understand and ethically steer AI. The authors present the framework as [[professional-training|professional training]] guidance for individual educators and institutions and as a reference for policy. It names [[teacher-ai-competency|teacher AI competency]] as the target and treats the capability limits of [[llm|large language models]] as required content. The framework is a set of explicit proposals, not a validated [[educational-measurement|measurement]] instrument, and its panel and policy context are Chinese. This is an authorized English [[secondary-education|secondary]] publication of a consensus first published in Chinese.
 
 *This is an expert consensus framework, not an outcome evaluation: it reports no teaching or student-learning outcomes, and its assessment indicators have not been psychometrically validated.*
 

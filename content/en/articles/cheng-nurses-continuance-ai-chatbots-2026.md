@@ -1,7 +1,7 @@
 ---
 title: "What encourages nurses’ continuance intention of AI-powered chatbots and learning performance?"
 created: "2026-12-20T05:57:00-05:00"
-updated: "2026-12-20T05:57:00-05:00"
+updated: "2026-12-20T12:25:00-05:00"
 published: "2026-12-01"
 type: article
 authors: ["Cheng, Y."]
@@ -25,11 +25,11 @@ ai_assist:
     role: drafting
     date: "2026-12-20"
     agent: hermes-agent
-connected_concepts: [conversational-ai, nursing-education, personalized-learning, self-report-measures, simulation, technology-acceptance-model]
+connected_concepts: [community-of-inquiry, conversational-ai, nursing-education, personalized-learning, self-report-measures, simulation, technology-acceptance-model]
 source_depth: full text
 verified: [citation, numbers]
 ---
-> **Synthesis:** Cheng (2026) asks what keeps nurses using [[conversational-ai|AI-powered chatbots]] for [[nursing-education|clinical learning]], and whether continued use is associated with their perceived learning performance. Using the stimulus–organism–response model, the study treats perceived humanness, responsiveness and personalization as chatbot stimuli, perceived automated social presence, warmth and competence as the psychological states they evoke, and continuance intention as the behavioral response, with perceived learning performance as the downstream outcome. A cross-sectional survey of 435 nurses at five Taiwanese hospitals was analyzed with structural equation modeling. All hypothesized links were significant: each feature was associated with all three humanization perceptions, those perceptions with continuance intention, and continuance intention with perceived learning performance, while no direct path from a feature to either outcome reached significance. The model explained 78.8% of the variance in continuance intention and 51.7% in perceived learning performance. Every measure was [[self-report-measures|self-reported]] at a single time point, so the paths describe association rather than cause.
+> **Synthesis:** Cheng (2026) asks what keeps nurses using [[conversational-ai|AI-powered chatbots]] for [[nursing-education|clinical learning]], and whether continued use is associated with their perceived learning performance. Using the stimulus–organism–response model, the study treats perceived humanness, responsiveness and [[personalized-learning|personalization]] as chatbot stimuli, perceived automated [[community-of-inquiry|social presence]], warmth and competence as the psychological states they evoke, and continuance intention as the behavioral response, with perceived learning performance as the downstream outcome. A cross-sectional survey of 435 nurses at five Taiwanese hospitals was analyzed with structural equation modeling. All hypothesized links were significant: each feature was associated with all three humanization perceptions, those perceptions with continuance intention, and continuance intention with perceived learning performance, while no direct path from a feature to either outcome reached significance. The model explained 78.8% of the variance in continuance intention and 51.7% in perceived learning performance. Every measure was [[self-report-measures|self-reported]] at a single time point, so the paths describe association rather than cause.
 
 ## Key Findings
 1. **Chatbot features worked through humanization perceptions.** Perceived humanness, responsiveness and personalization were each linked to automated social presence, warmth and competence; no feature had a significant direct path to continuance intention or learning performance.
@@ -42,7 +42,7 @@ verified: [citation, numbers]
 
 ## The model and the gap it addresses
 
-Cheng frames the study against nursing research that has applied the [[technology-acceptance-model|technology acceptance model]] and the unified theory of acceptance and use of technology to chatbot adoption. Those models, he argues, concentrate on their original constructs and give little attention to the psychological state a nurse is in while using the tool. The stimulus–organism–response model supplies that middle term. The stimuli are three perceived chatbot features: humanness (the bot resembles a person), responsiveness (immediate, accurate and interactive handling of requests) and [[personalized-learning|personalization]] (tailoring to the user's own learning needs). The organisms are three humanization perceptions: automated social presence (the sense of being in the company of another social entity), warmth (benevolence, friendliness, kindness) and competence (capability, efficiency, skillfulness). Continuance intention is the response; perceived learning performance — knowledge gained and skills developed, as the nurse perceives them — is the outcome the model is meant to explain.
+Cheng frames the study against nursing research that has applied the [[technology-acceptance-model|technology acceptance model]] and the unified theory of acceptance and use of technology to chatbot adoption. Those models, he argues, concentrate on their original constructs and give little attention to the psychological state a nurse is in while using the tool. The stimulus–organism–response model supplies that middle term. The stimuli are three perceived chatbot features: humanness (the bot resembles a person), responsiveness (immediate, accurate and interactive handling of requests) and personalization (tailoring to the user's own learning needs). The organisms are three humanization perceptions: automated social presence (the sense of being in the company of another social entity), warmth (benevolence, friendliness, kindness) and competence (capability, efficiency, skillfulness). Continuance intention is the response; perceived learning performance — knowledge gained and skills developed, as the nurse perceives them — is the outcome the model is meant to explain.
 
 ## How the survey was done
 

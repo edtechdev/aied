@@ -1,7 +1,7 @@
 ---
 title: "The effects of gamified AI-supported digital learning environments on personalized learning and student engagement in school education: a systematic review and meta-analysis"
 created: "2026-12-20T05:03:18-05:00"
-updated: "2026-12-20T05:03:18-05:00"
+updated: "2026-12-20T12:25:00-05:00"
 published: "2026-04-15"
 type: article
 authors: ["Niyazova, G. Z.", "Duisekeyeva, B. M.", "Berdi, D. K.", "Usembayeva, I. B.", "Mindetbayeva, A. A."]
@@ -25,11 +25,11 @@ ai_assist:
     role: drafting
     date: "2026-12-20"
     agent: hermes-agent
-connected_concepts: [adaptive-learning, cognitive-load-theory, generative-ai, intelligent-tutoring, meta-analysis-systematic-review, personalized-learning, self-determination-theory, student-engagement]
+connected_concepts: [adaptive-learning, cognitive-load-theory, generative-ai, intelligent-tutoring, meta-analysis-systematic-review, pedagogy, personalized-learning, primary-education, secondary-education, self-determination-theory, student-engagement]
 source_depth: full text
 verified: [citation, numbers]
 ---
-> **Synthesis:** Niyazova et al. (2026) report a [[meta-analysis-systematic-review|systematic review and meta-analysis]] of gamified, AI-enabled digital learning environments in school education, asking whether pairing game mechanics with AI [[personalized-learning|personalization]] improves learning and [[student-engagement]] relative to conventional instruction. Following PRISMA guidelines, the authors searched six databases for peer-reviewed studies; after deduplication, 962 unique records were screened and 81 studies met the inclusion criteria. The meta-analysis of experimental and quasi-experimental studies from formal school settings used random-effects models and reported a large positive effect on learning outcomes, with a pooled standardized mean difference of 1.01 and substantial between-study heterogeneity. Effects were larger in secondary than primary education, and studies of [[adaptive-learning|adaptive]] or [[generative-ai|generative AI]] reported larger effects than those of conversational or [[intelligent-tutoring|intelligent tutoring]] systems. The review maps implementation benefits and barriers and concludes that effectiveness depends less on the technology label than on pedagogical integration. The authors are explicit that short-term, proximal measures, high heterogeneity, and thin evidence from Central Asia and other underrepresented regions limit conclusions about durable or equitable effects.
+> **Synthesis:** Niyazova et al. (2026) report a [[meta-analysis-systematic-review|systematic review and meta-analysis]] of gamified, AI-enabled digital learning environments in school education, asking whether pairing game mechanics with AI [[personalized-learning|personalization]] improves learning and [[student-engagement]] relative to conventional instruction. Following PRISMA guidelines, the authors searched six databases for peer-reviewed studies; after deduplication, 962 unique records were screened and 81 studies met the inclusion criteria. The meta-analysis of experimental and quasi-experimental studies from formal school settings used random-effects models and reported a large positive effect on learning outcomes, with a pooled standardized mean difference of 1.01 and substantial between-study heterogeneity. Effects were larger in [[secondary-education|secondary]] than [[primary-education|primary education]], and studies of [[adaptive-learning|adaptive]] or [[generative-ai|generative AI]] reported larger effects than those of conversational or [[intelligent-tutoring|intelligent tutoring]] systems. The review maps implementation benefits and barriers and concludes that effectiveness depends less on the technology label than on [[pedagogy|pedagogical]] integration. The authors are explicit that short-term, proximal measures, high heterogeneity, and thin evidence from Central Asia and other underrepresented regions limit conclusions about durable or equitable effects.
 
 ## Key Findings
 1. **The pooled effect on learning was large.** Across experimental and quasi-experimental studies in formal school settings, gamified AI environments outperformed comparison conditions by about one standard deviation on average.

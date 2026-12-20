@@ -1,7 +1,7 @@
 ---
 title: "The new constructionism. Papert after Peirce: indexicality, navigational thinking, and learning in the age of generative AI"
 created: "2026-12-20T10:56:03-05:00"
-updated: "2026-12-20T10:56:03-05:00"
+updated: "2026-12-20T12:25:00-05:00"
 published: "2026"
 type: article
 authors: ["Ilya Levin", "Alexei Semenov", "Mikael Gorsky"]
@@ -24,11 +24,11 @@ ai_assist:
     role: drafting
     date: "2026-12-20"
     agent: hermes-agent
-connected_concepts: [critical-thinking, theories-and-frameworks]
+connected_concepts: [critical-thinking, pedagogy, theories-and-frameworks]
 source_depth: full text
 verified: [citation, numbers]
 ---
-> **Synthesis:** Levin, Semenov and Gorsky (2026) propose a programmatic framework they call the New Constructionism, a reconstruction of Papertian constructionism for a computational environment shaped by [[generative-ai|generative AI]]. Drawing on Peircean semiotics, Papert's constructionism, Polanyi's epistemology and contemporary neural-network research, they argue that the response to generative AI should be neither prohibition nor naive adoption. Generative AI introduces what they call an indexical mode of computation: its relation to the empirical world may be direct, mediated or incomplete, but meaning in a human–AI configuration is conditioned by conversational history, artifacts, tools, observations and action. They introduce a three-dimensional analytical space—semiotic, psycho-epistemological and pedagogical—for comparing learning paradigms, and they reinterpret the history of constructionism in that space. The paper is a theoretical contribution, not an empirical study. The paper is a hypothesis and theory contribution, so its framework is intended to be tested against learning designs and empirical studies rather than accepted as a description of current practice.
+> **Synthesis:** Levin, Semenov and Gorsky (2026) propose a programmatic framework they call the New Constructionism, a reconstruction of Papertian constructionism for a computational environment shaped by [[generative-ai|generative AI]]. Drawing on Peircean semiotics, Papert's constructionism, Polanyi's epistemology and contemporary neural-network research, they argue that the response to generative AI should be neither prohibition nor naive adoption. Generative AI introduces what they call an indexical mode of computation: its relation to the empirical world may be direct, mediated or incomplete, but meaning in a human–AI configuration is conditioned by conversational history, artifacts, tools, observations and action. They introduce a three-dimensional analytical space—semiotic, psycho-epistemological and [[pedagogy|pedagogical]]—for comparing learning paradigms, and they reinterpret the history of constructionism in that space. The paper is a theoretical contribution, not an empirical study. The paper is a hypothesis and theory contribution, so its framework is intended to be tested against learning designs and empirical studies rather than accepted as a description of current practice.
 
 ## Key Findings
 1. The New Constructionism is a theoretical reconstruction of constructionism for generative AI, not a rejection or an endorsement of the technology.

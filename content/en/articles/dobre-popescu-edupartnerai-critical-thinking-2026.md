@@ -1,7 +1,7 @@
 ---
 title: "Exploring student and teacher perspectives on critical thinking with generative AI: early insights from the EduPartnerAI platform"
 created: "2026-12-20T11:30:00-05:00"
-updated: "2026-12-20T11:30:00-05:00"
+updated: "2026-12-20T12:25:00-05:00"
 published: "2026"
 type: article
 authors: ["Stefania-Carmen Dobre", "Elvira Popescu"]
@@ -26,11 +26,11 @@ ai_assist:
     role: drafting
     date: "2026-12-20"
     agent: hermes-agent
-connected_concepts: [ai-literacy, assessment, critical-thinking, learning-analytics, teacher-ai-competency]
+connected_concepts: [ai-literacy, assessment, critical-thinking, generative-ai, learning-analytics, teacher-ai-competency, teacher-role, undergraduate-education, usability-research]
 source_depth: full text
 verified: [citation, numbers]
 ---
-> **Synthesis:** Dobre and Popescu (2026) present and evaluate EduPartnerAI, a platform that integrates ChatGPT into student assignments while requiring students to reflect on AI-generated content. The exploratory study involved 61 undergraduate students and their teacher in a Web Applications Design course over a two-week laboratory assignment. The platform recorded student–AI interactions and provided the teacher with tools to review indicators of student reasoning and response quality. Students generally rated ChatGPT's responses as clear and accurate, but lower on depth, completeness, relevance and organization. The teacher rated the AI responses highly for relevance, accuracy and clarity, yet observed weaker student performance in error detection, [[critical-thinking|critical evaluation]] and independent judgment. The System Usability Scale score was 78.52, which the authors describe as good usability. The authors also note that making student–AI interactions visible gave the teacher evidence for coaching, but the findings suggest that visibility alone did not produce the critical evaluation the platform was designed to encourage.
+> **Synthesis:** Dobre and Popescu (2026) present and evaluate EduPartnerAI, a platform that integrates [[generative-ai|ChatGPT]] into student assignments while requiring students to reflect on AI-generated content. The exploratory study involved 61 [[undergraduate-education|undergraduate]] students and their [[teacher-role|teacher]] in a Web Applications Design course over a two-week laboratory assignment. The platform recorded student–AI interactions and provided the teacher with tools to review indicators of student reasoning and response quality. Students generally rated ChatGPT's responses as clear and accurate, but lower on depth, completeness, relevance and organization. The teacher rated the AI responses highly for relevance, accuracy and clarity, yet observed weaker student performance in error detection, [[critical-thinking|critical evaluation]] and independent judgment. The System [[usability-research|Usability]] Scale score was 78.52, which the authors describe as good usability. The authors also note that making student–AI interactions visible gave the teacher evidence for coaching, but the findings suggest that visibility alone did not produce the critical evaluation the platform was designed to encourage.
 
 ## Key Findings
 1. Students rated ChatGPT's responses highest for clarity and perceived accuracy and lower for depth, relevance, completeness and organization.

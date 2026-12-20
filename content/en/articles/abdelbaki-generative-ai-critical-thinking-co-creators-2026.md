@@ -1,7 +1,7 @@
 ---
 title: "Generative AI as a catalyst for critical thinking: reframing students from consumers to co-creators"
 created: "2026-12-20T10:03:00-05:00"
-updated: "2026-12-20T10:03:00-05:00"
+updated: "2026-12-20T12:25:00-05:00"
 published: "2026"
 type: article
 authors: ["Dalia Alsaiid Abdelbaki"]
@@ -26,11 +26,11 @@ ai_assist:
     role: drafting
     date: "2026-12-20"
     agent: hermes-agent
-connected_concepts: [ai-literacy, bloom-taxonomy, constructivist, critical-thinking, ethics, generative-ai]
+connected_concepts: [ai-literacy, bloom-taxonomy, constructivist, critical-thinking, ethics, generative-ai, undergraduate-education]
 source_depth: full text
 verified: [citation, numbers]
 ---
-> **Synthesis:** Abdelbaki (2026) reports a community case study of an AI-integrated classroom activity that ran over two academic semesters with 104 undergraduates, who used [[generative-ai|generative AI]] tools to prepare and deliver short lessons to classmates and then discussed responsible use. Students completed a post-activity questionnaire measuring perceived [[ai-literacy]], perceived learning benefits and ethical awareness. On five-point scales they rated AI literacy at 3.81, perceived benefits at 4.215 and ethical awareness at 4.103, and the author frames the activity as moving students from consumers to co-creators. AI literacy was correlated with perceived benefits and with ethical awareness, and a mediation analysis suggested that perceived benefits carried the association: the indirect path was significant while the direct path from literacy to ethical awareness was not. Gender and academic level made no difference; prior AI experience and use frequency did. The design is cross-sectional and post-activity, with no control group, and [[critical-thinking]] and co-creation served as framing devices rather than measured constructs.
+> **Synthesis:** Abdelbaki (2026) reports a community case study of an AI-integrated classroom activity that ran over two academic semesters with 104 [[undergraduate-education|undergraduates]], who used [[generative-ai|generative AI]] tools to prepare and deliver short lessons to classmates and then discussed responsible use. Students completed a post-activity questionnaire measuring perceived [[ai-literacy]], perceived learning benefits and [[ethics|ethical]] awareness. On five-point scales they rated AI literacy at 3.81, perceived benefits at 4.215 and ethical awareness at 4.103, and the author frames the activity as moving students from consumers to co-creators. AI literacy was correlated with perceived benefits and with ethical awareness, and a mediation analysis suggested that perceived benefits carried the association: the indirect path was significant while the direct path from literacy to ethical awareness was not. Gender and academic level made no difference; prior AI experience and use frequency did. The design is cross-sectional and post-activity, with no control group, and [[critical-thinking]] and co-creation served as framing devices rather than measured constructs.
 
 ## Key Findings
 1. **All three domains scored high, benefits highest.** Perceived learning benefits led at 4.215, ahead of ethical awareness at 4.103 and AI literacy at 3.81.
@@ -49,7 +49,7 @@ Of 300 students invited, 104 completed the survey, a response rate of 34.6 perce
 
 ## What students reported
 
-The highest item ratings were for AI making learning easier and more enjoyable (4.29), saving time on lesson preparation (4.27) and improving the quality of content produced (4.09). Within [[ethics|ethical awareness]], commitment to responsible use drew the top rating (4.28), then understanding how AI can be used ethically (4.18) and support for clear institutional guidelines (4.07).
+The highest item ratings were for AI making learning easier and more enjoyable (4.29), saving time on lesson preparation (4.27) and improving the quality of content produced (4.09). Within ethical awareness, commitment to responsible use drew the top rating (4.28), then understanding how AI can be used ethically (4.18) and support for clear institutional guidelines (4.07).
 
 In percentages, 81.7 percent said they understood the topic better, 71.2 percent said AI helped them save time, and 71.2 percent reported improvement in problem solving, alongside 70.2 percent for research skills and 62.5 percent for critical thinking. Asked whether the activity improved the quality of their learning, 65.4 percent answered a lot and 32.7 percent somewhat, and 65.4 percent said it improved their overall learning definitely. Concerns were concrete too: 54.8 percent worried that AI outputs can be wrong or misleading, 35.0 percent about plagiarism, 32.0 percent about lack of training and 31.1 percent about poor internet connections.
 

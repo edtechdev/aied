@@ -1,7 +1,7 @@
 ---
 title: "The design and impacts of collaborative learning analytics dashboards: a systematic review and meta-analysis"
 created: "2026-12-20T04:05:00-05:00"
-updated: "2026-12-20T04:05:00-05:00"
+updated: "2026-12-20T12:25:00-05:00"
 published: "2026-11-11"
 type: article
 authors: ["Peng, L.", "Liu, H.", "Feng, S."]
@@ -25,11 +25,11 @@ ai_assist:
     role: drafting
     date: "2026-12-20"
     agent: hermes-agent
-connected_concepts: [collaborative-learning, feedback, learning-analytics, meta-analysis-systematic-review, reflection, self-regulated-learning, visualization]
+connected_concepts: [collaborative-learning, feedback, learning-analytics, meta-analysis-systematic-review, reflection, self-regulated-learning, teacher-role, visualization]
 source_depth: full text
 verified: [citation, numbers]
 ---
-> **Synthesis:** Peng et al. (2026) examine how [[collaborative-learning]] analytics dashboards are designed, what data and theory support them, and whether they improve teaching and student performance. Their [[meta-analysis-systematic-review|systematic review]] follows PRISMA and retains 51 peer-reviewed studies; the meta-analysis uses seven of those studies that compared dashboard use with a control condition. The corpus is overwhelmingly teacher-facing: 38 dashboards targeted teachers, four targeted students, and eight served both. Teacher-facing designs mainly monitor group processes, diagnose collaboration difficulties, support intervention, and inform [[feedback|feedback]], while the few student-facing designs promote interaction, shared [[self-regulated-learning|regulation]], and group awareness. Analysis is predominantly descriptive, and theory, where reported, is often not tied to the indicators displayed. The meta-analysis finds a positive average effect on students' collaborative performance but no statistically significant effect on teaching effectiveness. Both estimates come from seven studies with substantial heterogeneity, so the student result is an average across varied designs rather than evidence of a uniform effect.
+> **Synthesis:** Peng et al. (2026) examine how [[collaborative-learning]] [[learning-analytics|analytics]] dashboards are designed, what data and theory support them, and whether they improve teaching and student performance. Their [[meta-analysis-systematic-review|systematic review]] follows PRISMA and retains 51 peer-reviewed studies; the meta-analysis uses seven of those studies that compared dashboard use with a control condition. The corpus is overwhelmingly teacher-facing: 38 dashboards targeted [[teacher-role|teachers]], four targeted students, and eight served both. Teacher-facing designs mainly monitor group processes, diagnose collaboration difficulties, support intervention, and inform [[feedback|feedback]], while the few student-facing designs promote interaction, shared [[self-regulated-learning|regulation]], and group awareness. Analysis is predominantly descriptive, and theory, where reported, is often not tied to the indicators displayed. The meta-analysis finds a positive average effect on students' collaborative performance but no statistically significant effect on teaching effectiveness. Both estimates come from seven studies with substantial heterogeneity, so the student result is an average across varied designs rather than evidence of a uniform effect.
 
 ## Key Findings
 1. **Teacher-facing dashboards dominate the field.** Student-only dashboards were rare.
@@ -60,7 +60,7 @@ The 50 effect sizes are nested in only seven studies, and moderator analyses wer
 
 ## A framework for building dashboards
 
-The review closes with a six-step framework: collaborative learning needs; theory-informed indicators; collaborative data collection; analytics and interpretation; dashboard representation and action; and evaluation and refinement. Its logic is that a dashboard matters only when embedded in the activity it is meant to support, so representation and action are a design step rather than an afterthought. The authors argue that [[reflection|reflection]] and [[learning-analytics|learning analytics]] should serve learning rather than data processing.
+The review closes with a six-step framework: collaborative learning needs; theory-informed indicators; collaborative data collection; analytics and interpretation; dashboard representation and action; and evaluation and refinement. Its logic is that a dashboard matters only when embedded in the activity it is meant to support, so representation and action are a design step rather than an afterthought. The authors argue that [[reflection|reflection]] and learning analytics should serve learning rather than data processing.
 
 The framework is a synthesis of the reviewed literature, not a tested process model. The paper discusses large language models as a direction for faster analysis, but treats that material as emerging rather than as findings from the 51 studies.
 

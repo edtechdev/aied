@@ -1,7 +1,7 @@
 ---
 title: "Navigating dual pathways: learning-oriented and instrumental identities in AI-mediated informal digital learning of English"
 created: "2026-12-20T11:08:00-05:00"
-updated: "2026-12-20T11:08:00-05:00"
+updated: "2026-12-20T12:25:00-05:00"
 published: "2026"
 type: article
 authors: ["Wu Fei", "Chan Pak Hei"]
@@ -25,11 +25,11 @@ ai_assist:
     role: drafting
     date: "2026-12-20"
     agent: hermes-agent
-connected_concepts: [language-learning, motivation, self-regulated-learning]
+connected_concepts: [higher-ed, language-learning, learners, mindset, motivation, qualitative-research, reflection, self-regulated-learning]
 source_depth: full text
 verified: [citation, numbers]
 ---
-> **Synthesis:** Fei and Chan (2026) examine how Chinese university EFL learners construct social identities in AI-mediated informal digital learning of English (AI-IDLE). The qualitative study draws on semi-structured interviews, reflective journals and AI chat logs from 12 students, analyzed with thematic analysis and framed by social identity theory. The findings identify two distinct identity pathways. Learning-oriented academic identities are characterized by deep-learning commitment, a humble mindset toward AI, and sustained immersion in the student role. An instrumental identity is organized around a user category defined by transactional engagement, service satisfaction and surface learning approaches. Within the instrumental pathway, the authors describe a more intensified fast-food consumer orientation that was self-identified by one participant and analytically inferred from the data. The authors also note that identity is constructed in interaction with the tool, so the same learner may move between learning-oriented and instrumental pathways depending on the task and the context. The study calls for attention to social identity in informal digital learning.
+> **Synthesis:** Fei and Chan (2026) examine how Chinese [[higher-ed|university]] EFL [[learners|learners]] construct social identities in AI-mediated informal digital learning of English (AI-IDLE). The [[qualitative-research|qualitative]] study draws on semi-structured interviews, [[reflection|reflective journals]] and AI chat logs from 12 students, analyzed with thematic analysis and framed by social identity theory. The findings identify two distinct identity pathways. Learning-oriented academic identities are characterized by deep-learning commitment, a humble [[mindset|mindset]] toward AI, and sustained immersion in the student role. An instrumental identity is organized around a user category defined by transactional engagement, service satisfaction and surface learning approaches. Within the instrumental pathway, the authors describe a more intensified fast-food consumer orientation that was self-identified by one participant and analytically inferred from the data. The authors also note that identity is constructed in interaction with the tool, so the same learner may move between learning-oriented and instrumental pathways depending on the task and the context. The study calls for attention to social identity in informal digital learning.
 
 ## Key Findings
 1. The study identifies two identity pathways among 12 Chinese university EFL learners using AI for informal English learning.

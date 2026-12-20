@@ -1,7 +1,7 @@
 ---
 title: "Digital translation practices in university English learning: adoption, disciplinary variation, and AI-assisted revision"
 created: "2026-12-20T11:08:00-05:00"
-updated: "2026-12-20T11:08:00-05:00"
+updated: "2026-12-20T12:25:00-05:00"
 published: "2026"
 type: article
 authors: ["Kevin Mario Laura-De La Cruz", "Astrid Camila Milagros Palacios-Mamani", "Sebastian Alejandro Flores-Maquera", "Pilar Valeria Zapana-Aguilar", "Paola Milagros Paredes-Machaca", "Lucia Esperanza Caceres-Ramos", "Enrique Jose Quispe-Mello", "Gina Maribel Valle-Castro"]
@@ -25,12 +25,12 @@ ai_assist:
     role: drafting
     date: "2026-12-20"
     agent: hermes-agent
-connected_concepts: [academic-integrity, assessment, language-learning, writing-education]
+connected_concepts: [academic-integrity, assessment, higher-ed, language-learning, pedagogy, writing-education]
 source_depth: full text
 verified: [citation, numbers]
 pedagogy: [self-regulated-learning]
 ---
-> **Synthesis:** Laura-De La Cruz et al. (2026) characterize digital translation practices, tool preferences, print-dictionary use and AI-assisted text revision among university students in southern Peru. The cross-sectional survey covered 435 students from 37 degree programs and seven faculties. The authors describe a heterogeneous institutional translation ecology in which widespread digital-tool adoption coexists with disciplinary variation, context-dependent tool preferences and continued endorsement of print resources. They caution that the findings do not establish learning effects and argue for pedagogical attention to verification, post-editing and independent language production. The study is a survey of reported practices, not an evaluation of whether translation tools improve English learning. The authors also argue that university language courses should teach verification, post-editing and independent production explicitly, because widespread adoption does not by itself produce learning. The study is a survey of reported practices and calls for direct evaluation of learning effects. The authors recommend further research on post-editing and AI-assisted revision.
+> **Synthesis:** Laura-De La Cruz et al. (2026) characterize digital translation practices, tool preferences, print-dictionary use and AI-assisted text revision among [[higher-ed|university]] students in southern Peru. The cross-sectional survey covered 435 students from 37 degree programs and seven faculties. The authors describe a heterogeneous institutional translation ecology in which widespread digital-tool adoption coexists with disciplinary variation, context-dependent tool preferences and continued endorsement of print resources. They caution that the findings do not establish learning effects and argue for [[pedagogy|pedagogical]] attention to verification, post-editing and independent language production. The study is a survey of reported practices, not an evaluation of whether translation tools improve English learning. The authors also argue that university language courses should teach verification, post-editing and independent production explicitly, because widespread adoption does not by itself produce learning. The study is a survey of reported practices and calls for direct evaluation of learning effects. The authors recommend further research on post-editing and AI-assisted revision.
 
 ## Key Findings
 1. Digital translation tools are widely used by university students in southern Peru, with variation across disciplines.

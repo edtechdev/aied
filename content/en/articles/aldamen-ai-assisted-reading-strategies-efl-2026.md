@@ -1,7 +1,7 @@
 ---
 title: "Comparing AI-assisted and teacher-led reading strategy instruction in an EFL context: a quasi-experimental study"
 created: "2026-12-20T05:03:18-05:00"
-updated: "2026-12-20T05:03:18-05:00"
+updated: "2026-12-20T12:25:00-05:00"
 published: "2026-04-30"
 type: article
 authors: ["Aldamen, H.", "Almashour, M.", "Al-Deaibes, M.", "Alsharefeen, R."]
@@ -25,11 +25,11 @@ ai_assist:
     role: drafting
     date: "2026-12-20"
     agent: hermes-agent
-connected_concepts: [distributed-cognition, english-education, generative-ai, metacognition, reading-education, reflection, scaffolding, self-regulated-learning]
+connected_concepts: [distributed-cognition, english-education, generative-ai, higher-ed, metacognition, reading-education, reflection, scaffolding, self-regulated-learning, teacher-role, undergraduate-education]
 source_depth: full text
 verified: [citation, numbers]
 ---
-> **Synthesis:** Aldamen et al. (2026) compare two arrangements of explicit [[reading-education|reading strategy instruction]] with business-as-usual teaching in a university [[english-education|EFL]] course, and ask what each was associated with for comprehension and for [[metacognition|metacognitive awareness]]. The design was a quasi-experiment: 60 undergraduate students in three intact sections of an advanced reading course in Jordan were assigned as whole classes, without random assignment at the individual level, to teacher-mediated AI-assisted instruction, teacher-led strategy instruction, or the usual course routine. Over a 16-week semester the sections read the same texts with the same instructor; the AI-assisted section added [[generative-ai|ChatGPT]] as a strategy coach during guided practice and one short weekly task. Both explicit-strategy sections finished with higher adjusted comprehension scores than business-as-usual, and the AI-assisted section posted the highest adjusted reading mean, though its gain in reported strategy use was largest only descriptively. The honest limit is structural: one section per condition, [[scaffolding]] bundled with device access and extra practice, and no process data make this section-level comparative evidence, not a demonstration that AI teaches reading better than a teacher.
+> **Synthesis:** Aldamen et al. (2026) compare two arrangements of explicit [[reading-education|reading strategy instruction]] with business-as-usual teaching in a [[higher-ed|university]] [[english-education|EFL]] course, and ask what each was associated with for comprehension and for [[metacognition|metacognitive awareness]]. The design was a quasi-experiment: 60 [[undergraduate-education|undergraduate]] students in three intact sections of an advanced reading course in Jordan were assigned as whole classes, without random assignment at the individual level, to teacher-mediated AI-assisted instruction, teacher-led strategy instruction, or the usual course routine. Over a 16-week semester the sections read the same texts with the same [[teacher-role|instructor]]; the AI-assisted section added [[generative-ai|ChatGPT]] as a strategy coach during guided practice and one short weekly task. Both explicit-strategy sections finished with higher adjusted comprehension scores than business-as-usual, and the AI-assisted section posted the highest adjusted reading mean, though its gain in reported strategy use was largest only descriptively. The honest limit is structural: one section per condition, [[scaffolding]] bundled with device access and extra practice, and no process data make this section-level comparative evidence, not a demonstration that AI teaches reading better than a teacher.
 
 ## Key Findings
 

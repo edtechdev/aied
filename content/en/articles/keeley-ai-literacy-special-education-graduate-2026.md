@@ -1,7 +1,7 @@
 ---
 title: "AI literacy development among special education graduate students: a mixed-methods exploration"
 created: "2026-12-20T11:22:00-05:00"
-updated: "2026-12-20T11:22:00-05:00"
+updated: "2026-12-20T12:25:00-05:00"
 published: "2026"
 type: article
 authors: ["Randa Keeley", "Maria Peterson", "Brooke Huley", "Catherine Howerter", "Hou I. Esther Lau"]
@@ -26,11 +26,11 @@ ai_assist:
     role: drafting
     date: "2026-12-20"
     agent: hermes-agent
-connected_concepts: [assessment, human-in-the-loop-ai, inclusive-learning, special-education, teacher-ai-competency, teacher-education]
+connected_concepts: [ai-literacy-development, assessment, ethics, human-in-the-loop-ai, inclusive-learning, special-education, teacher-ai-competency, teacher-education, teacher-role]
 source_depth: full text
 verified: [citation, numbers]
 ---
-> **Synthesis:** Keeley et al. (2026) examine the development of [[ai-literacy|AI literacy]] among 19 master's-level special education graduate students as they explored [[generative-ai|generative AI]] tools for students with high-incidence disabilities. The mixed-method exploratory study analyzed participants' responses to identify their perceptions of AI, intended uses and considerations for responsible implementation. The findings describe a conceptual shift: participants moved from viewing generative AI primarily as an administrative tool for efficiency toward recognizing it as an adaptive instructional scaffold. They increasingly emphasized the need for critical human oversight, FERPA compliance, [[privacy|data privacy]] and individualized alignment between AI-generated resources and students' educational needs. The authors argue that intentional AI literacy development supports future special educators in moving beyond technical proficiency toward critical judgment. The authors also note that AI literacy should include legal and ethical judgment, not only technical skill, and that future special educators need practice in evaluating AI-generated resources for individual students. The study is exploratory and calls for further research.
+> **Synthesis:** Keeley et al. (2026) examine the development of [[ai-literacy|AI literacy]] among 19 master's-level [[special-education|special education]] graduate students as they explored [[generative-ai|generative AI]] tools for students with high-incidence disabilities. The mixed-method exploratory study analyzed participants' responses to identify their perceptions of AI, intended uses and considerations for responsible implementation. The findings describe a conceptual shift: participants moved from viewing generative AI primarily as an administrative tool for efficiency toward recognizing it as an adaptive instructional scaffold. They increasingly emphasized the need for critical [[human-in-the-loop-ai|human oversight]], FERPA compliance, [[privacy|data privacy]] and individualized alignment between AI-generated resources and students' educational needs. The authors argue that intentional [[ai-literacy-development|AI literacy development]] supports future special [[teacher-role|educators]] in moving beyond technical proficiency toward critical judgment. The authors also note that AI literacy should include legal and [[ethics|ethical]] judgment, not only technical skill, and that future special educators need practice in evaluating AI-generated resources for individual students. The study is exploratory and calls for further research.
 
 ## Key Findings
 1. Participants initially viewed generative AI mainly as an administrative efficiency tool.
@@ -43,7 +43,7 @@ verified: [citation, numbers]
 ## What the study examined
 The paper treats AI literacy as a developmental and critical capability for special educators. It is not only about knowing how to use a tool; it is about judging when and how a generated resource supports a student with a high-incidence disability. The mixed-method design examined how participants' views changed as they explored generative AI. The shift from administrative efficiency to adaptive scaffolding is significant because it moves the tool from back-office work into instruction. That move also raises the stakes: an AI-generated accommodation or resource must fit a particular student's needs, not just be produced quickly.
 
-For [[teacher-education]] and [[special-education]], the study's emphasis on legal and ethical issues is important. FERPA and data privacy are not optional add-ons; they shape what a teacher can enter into a tool, how the output is stored and who can see it. The participants also emphasized critical human oversight, which aligns with [[inclusive-learning]] and [[human-in-the-loop-ai]]. A teacher who uses an AI-generated scaffold for a student with a disability needs to check whether it is accessible, individualized and consistent with the student's plan. The paper's contribution is to show that AI literacy for special educators includes those judgments, not only tool operation.
+For [[teacher-education]] and Special Education, the study's emphasis on legal and ethical issues is important. FERPA and data privacy are not optional add-ons; they shape what a teacher can enter into a tool, how the output is stored and who can see it. The participants also emphasized critical human oversight, which aligns with [[inclusive-learning]] and Human-in-the-Loop. A teacher who uses an AI-generated scaffold for a student with a disability needs to check whether it is accessible, individualized and consistent with the student's plan. The paper's contribution is to show that AI literacy for special educators includes those judgments, not only tool operation.
 
 ## What the exploratory design can show
 The study is exploratory and involves 19 graduate students. It can describe how participants' perceptions changed and what considerations they raised; it cannot establish that the change in perspective produces better instruction or student outcomes. The authors' language of "conceptual shift" is appropriate. A reader should not treat the findings as evidence that a particular AI literacy curriculum was effective, because the study does not report a controlled comparison. The value is in the detailed account of how future special educators reason about responsible implementation.

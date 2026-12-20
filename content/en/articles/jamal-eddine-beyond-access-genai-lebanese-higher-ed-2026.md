@@ -1,7 +1,7 @@
 ---
 title: "Beyond access: a psychological perspective on structural constraints, perceived support, and frequency of generative artificial intelligence use in Lebanese higher education"
 created: "2026-12-20T05:57:00-05:00"
-updated: "2026-12-20T05:57:00-05:00"
+updated: "2026-12-20T12:25:00-05:00"
 published: "2026-12-11"
 type: article
 authors: ["Jamal Eddine, R.", "Gide, E.", "Al-Sabbagh, A."]
@@ -28,11 +28,11 @@ ai_assist:
     role: drafting
     date: "2026-12-20"
     agent: hermes-agent
-connected_concepts: [digital-divide, equity-in-ai-education, evaluative-judgment, generative-ai, institutional-ai-infrastructure, self-efficacy, student-support-and-success, technology-acceptance-model]
+connected_concepts: [digital-divide, engineering-education, equity-in-ai-education, evaluative-judgment, generative-ai, higher-ed, institutional-ai-infrastructure, self-efficacy, student-support-and-success, technology-acceptance-model]
 source_depth: full text
 verified: [citation, numbers]
 ---
-> **Synthesis:** Jamal Eddine et al. (2026) surveyed 66 engineering students at a private university in Tripoli, Lebanon, recruited across three class sessions, to ask whether widespread [[generative-ai|GenAI]] use coexists with unequal conditions of use. Most of the respondents used AI tools weekly or daily, yet large minorities reported electricity disruption, unreliable off-campus internet, or an affordability barrier to premium tools, and most said they lacked adequate resources, training or support. Internet reliability was the clearest correlate of use frequency. The sharpest subgroup difference was perceptual: 8.7% of women against 48.8% of men reported sufficient support, a gap that held after adjustment for year of study and accumulated constraints. As a single-institution cross-sectional survey, the study documents a [[digital-divide|divide in conditions]] rather than causes and cautions that the most disadvantaged may be underrepresented. Its contribution is to reframe [[equity-in-ai-education|equity]] in GenAI around the reliability, affordability and support under which use occurs, and how students perceive that support.
+> **Synthesis:** Jamal Eddine et al. (2026) surveyed 66 [[engineering-education|engineering]] students at a private [[higher-ed|university]] in Tripoli, Lebanon, recruited across three class sessions, to ask whether widespread [[generative-ai|GenAI]] use coexists with unequal conditions of use. Most of the respondents used AI tools weekly or daily, yet large minorities reported electricity disruption, unreliable off-campus internet, or an affordability barrier to premium tools, and most said they lacked adequate resources, training or support. Internet reliability was the clearest correlate of use frequency. The sharpest subgroup difference was perceptual: 8.7% of women against 48.8% of men reported sufficient support, a gap that held after adjustment for year of study and accumulated constraints. As a single-institution cross-sectional survey, the study documents a [[digital-divide|divide in conditions]] rather than causes and cautions that the most disadvantaged may be underrepresented. Its contribution is to reframe [[equity-in-ai-education|equity]] in GenAI around the reliability, affordability and support under which use occurs, and how students perceive that support.
 
 ## Key Findings
 

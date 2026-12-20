@@ -1,7 +1,7 @@
 ---
 title: "Reconfiguring graphic design education for generative AI in higher education: a human-agency and adaptive-curriculum framework"
 created: "2026-12-20T12:05:00-05:00"
-updated: "2026-12-20T12:05:00-05:00"
+updated: "2026-12-20T12:25:00-05:00"
 published: "2026"
 type: article
 authors: ["Khaled Mostafa Ahmed Mohamed"]
@@ -25,11 +25,11 @@ ai_assist:
     role: drafting
     date: "2026-12-20"
     agent: hermes-agent
-connected_concepts: [agency, curriculum-design, design-thinking, human-ai-collaboration, writing-education]
+connected_concepts: [agency, curriculum-design, design-thinking, governance, human-ai-collaboration, qualitative-research, quantitative-research, writing-education]
 source_depth: full text
 verified: [citation, numbers]
 ---
-> **Synthesis:** Mohamed (2026) examines how [[generative-ai|generative AI]] changes the activities through which graphic design expertise is learned, practiced and assessed. The study combines a survey of design participants, analyzed with exploratory factor analysis, and semi-structured interviews with design academics and practitioners, analyzed using a frozen rule-based codebook across meaning units. The quantitative strand yielded a broad Transformative–Normative response orientation and a narrower Curricular Diagnostic Critique cluster; neither is treated as a validated latent construct. In the qualitative data, most units were normative or transformative, with a small diagnostic cluster. Both families appeared across all interviews. The integrated interpretation informed the Bot-Haus Curriculum Architecture, organized around [[agency]], [[design-thinking]], [[human-ai-collaboration]] and critical governance. The architecture is a design proposition from one practice-based discipline, not a validated causal model. The joint display connects survey orientations with interview themes, but the design cannot show whether the resulting architecture improves learning. That remains an empirical question.
+> **Synthesis:** Mohamed (2026) examines how [[generative-ai|generative AI]] changes the activities through which graphic design expertise is learned, practiced and assessed. The study combines a survey of design participants, analyzed with exploratory factor analysis, and semi-structured interviews with design academics and practitioners, analyzed using a frozen rule-based codebook across meaning units. The [[quantitative-research|quantitative]] strand yielded a broad Transformative–Normative response orientation and a narrower Curricular Diagnostic Critique cluster; neither is treated as a validated latent construct. In the [[qualitative-research|qualitative]] data, most units were normative or transformative, with a small diagnostic cluster. Both families appeared across all interviews. The integrated interpretation informed the Bot-Haus [[curriculum-design|Curriculum]] Architecture, organized around [[agency]], [[design-thinking]], [[human-ai-collaboration]] and critical [[governance|governance]]. The architecture is a design proposition from one practice-based discipline, not a validated causal model. The joint display connects survey orientations with interview themes, but the design cannot show whether the resulting architecture improves learning. That remains an empirical question.
 
 ## Key Findings
 1. The study surveyed 270 participants and analyzed 265 complete cases with exploratory factor analysis.
@@ -42,7 +42,7 @@ verified: [citation, numbers]
 ## The curriculum-transformation problem
 Generative AI changes the tasks that make up design expertise. If a tool can produce layout options, mockups or visual variations, then the curriculum cannot simply add an AI module and keep the rest intact. It must ask what students still need to learn, what should be assessed, and where human judgment enters. The study treats graphic design as a bounded case for this broader problem. The survey captures a response orientation: participants generally saw generative AI as transformative or normative, while a smaller cluster focused on curricular diagnosis and critique. The author does not interpret these factors as stable traits; they are sample-specific patterns.
 
-The qualitative analysis adds texture. Across 12 interviews, both the normative/transformative and diagnostic families appeared, but the diagnostic family was much smaller. That imbalance is itself a finding: practitioners and academics may be more oriented toward adopting or evaluating AI than toward diagnosing what the curriculum must change. The codebook and counts make the qualitative interpretation transparent, though reliability and generalizability are limited by the single case and the coding procedure. For [[design-thinking]] and [[curriculum-design]], the study suggests that curriculum response is not one attitude but a mixture of orientation and critique.
+The qualitative analysis adds texture. Across 12 interviews, both the normative/transformative and diagnostic families appeared, but the diagnostic family was much smaller. That imbalance is itself a finding: practitioners and academics may be more oriented toward adopting or evaluating AI than toward diagnosing what the curriculum must change. The codebook and counts make the qualitative interpretation transparent, though reliability and generalizability are limited by the single case and the coding procedure. For [[design-thinking]] and Curriculum Design, the study suggests that curriculum response is not one attitude but a mixture of orientation and critique.
 
 ## Bot-Haus and human agency
 The Bot-Haus architecture is the paper's design contribution. It organizes six concerns: human creative agency, experiential human–AI practice, adaptive curriculum, critical and ethical governance, foundational design principles, and educational outcomes. The aim is to keep human agency central while making room for AI practice. For [[agency]] and [[human-ai-collaboration]], the architecture treats AI as a participant in a designed learning environment, not as an autonomous author. That is consistent with the broader argument that design education must protect judgment, critique and creative ownership even as tool use expands.

@@ -1,7 +1,7 @@
 ---
 title: "Embodied presence predicts academic achievement: a cross-dataset explainable machine learning analysis of student engagement behaviors"
 created: "2026-12-20T06:44:00-05:00"
-updated: "2026-12-20T06:44:00-05:00"
+updated: "2026-12-20T12:25:00-05:00"
 published: "2026-11-25"
 type: article
 authors: ["Yu, G.", "Li, W.", "Li, N."]
@@ -25,11 +25,11 @@ ai_assist:
     role: drafting
     date: "2026-12-20"
     agent: hermes-agent
-connected_concepts: [embodied-learning, explainable-ai, higher-ed, learning-analytics, motivation, student-engagement]
+connected_concepts: [edtech-platform, embodied-learning, explainable-ai, higher-ed, learning-analytics, learning-gains, motivation, pedagogy, secondary-education, student-engagement]
 source_depth: full text
 verified: [citation, numbers]
 ---
-> **Synthesis:** Yu et al. (2026) ask whether the [[student-engagement|engagement behaviors]] that learning platforms already log can be read as evidence of [[embodied-learning|embodied presence]], and whether withdrawal from the learning world is the strongest negative predictor of achievement. They fit an [[explainable-ai|explainable machine-learning]] pipeline to two public secondary-school datasets, one from an e-learning platform and one of Portuguese school records, and interrogate the fitted models with SHAP attributions. In the first study the classifier reached out-of-fold accuracy of .758 against a .440 majority-class baseline. In the second, a regression model explained a moderate share of the variance in final grades. Across both studies, absence ranked at or near the top of the contribution structure, with prior failure first in the second, and participation was several times higher among high-achieving students. The authors read the convergence as consistent with an embodied, four-layer model of engagement, not as proof of it: the data are secondary and correlational, the measures are proxies, and the pedagogies they derive remain untested.
+> **Synthesis:** Yu et al. (2026) ask whether the [[student-engagement|engagement behaviors]] that learning platforms already log can be read as evidence of [[embodied-learning|embodied presence]], and whether withdrawal from the learning world is the strongest negative predictor of [[learning-gains|achievement]]. They fit an [[explainable-ai|explainable machine-learning]] pipeline to two public [[secondary-education|secondary]]-school datasets, one from an e-[[edtech-platform|learning platform]] and one of Portuguese school records, and interrogate the fitted models with SHAP attributions. In the first study the classifier reached out-of-fold accuracy of .758 against a .440 majority-class baseline. In the second, a regression model explained a moderate share of the variance in final grades. Across both studies, absence ranked at or near the top of the contribution structure, with prior failure first in the second, and participation was several times higher among high-achieving students. The authors read the convergence as consistent with an embodied, four-layer model of engagement, not as proof of it: the data are secondary and correlational, the measures are proxies, and the [[pedagogy|pedagogies]] they derive remain untested.
 
 ## Key Findings
 

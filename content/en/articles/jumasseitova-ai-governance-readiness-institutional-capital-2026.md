@@ -1,7 +1,7 @@
 ---
 title: "AI governance readiness as institutional capital: a capability-orchestration framework for student retention intentions in Kazakhstan's higher education"
 created: "2026-12-20T10:56:03-05:00"
-updated: "2026-12-20T10:56:03-05:00"
+updated: "2026-12-20T12:25:00-05:00"
 published: "2026"
 type: article
 authors: ["Assel Kenesovna Jumasseitova", "Rajasekhara Mouly Potluri", "Maira Khussainova"]
@@ -26,11 +26,11 @@ ai_assist:
     role: drafting
     date: "2026-12-20"
     agent: hermes-agent
-connected_concepts: [educational-policy-ai, governance, higher-ed]
+connected_concepts: [ai-literacy, educational-policy-ai, governance, higher-ed, quantitative-research, student-support-and-success, technology-acceptance-model]
 source_depth: full text
 verified: [citation, numbers]
 ---
-> **Synthesis:** Jumasseitova, Potluri and Khussainova (2026) reconceptualize [[governance|AI Governance Readiness]] (AIGR) as a form of institutional capital in Kazakhstani higher education. The quantitative cross-sectional survey collected responses from 897 people in public and private higher education institutions and analyzed them with partial least squares structural equation modeling. Grounded in the resource-based view and dynamic capabilities theory, the study links AIGR with Administrative Efficiency through AI (AEAI) and AI Fluency Orientation (AIFO), and examines [[equity-in-ai-education|equity]] perception as a moderator of the route to student retention intentions. The authors report support for six of seven proposed relationships: AIGR is positively associated with administrative efficiency and AI fluency orientation, and those capabilities are associated with retention intentions. The study treats governance as an organizational capability rather than a technology purchase. The authors frame the model as a capability-orchestration account, not a technology-adoption model, and call for research that treats governance as a long-term institutional capacity.
+> **Synthesis:** Jumasseitova, Potluri and Khussainova (2026) reconceptualize [[governance|AI Governance Readiness]] (AIGR) as a form of institutional capital in Kazakhstani [[higher-ed|higher education]]. The [[quantitative-research|quantitative]] cross-sectional survey collected responses from 897 people in public and private higher education institutions and analyzed them with partial least squares structural equation modeling. Grounded in the resource-based view and dynamic capabilities theory, the study links AIGR with Administrative Efficiency through AI (AEAI) and [[ai-literacy|AI Fluency]] Orientation (AIFO), and examines [[equity-in-ai-education|equity]] perception as a moderator of the route to [[student-support-and-success|student retention]] intentions. The authors report support for six of seven proposed relationships: AIGR is positively associated with administrative efficiency and AI fluency orientation, and those capabilities are associated with retention intentions. The study treats governance as an organizational capability rather than a technology purchase. The authors frame the model as a capability-orchestration account, not a technology-[[technology-acceptance-model|adoption model]], and call for research that treats governance as a long-term institutional capacity.
 
 ## Key Findings
 1. AI Governance Readiness is conceptualized as institutional capital: the capacity to establish, coordinate, implement and monitor responsible AI governance.
@@ -48,7 +48,7 @@ The model's mediators make the argument concrete. Administrative efficiency thro
 ## What the evidence can and cannot support
 The survey design gives the study breadth, and the structural model allows the authors to test mediated relationships in a single framework. The result is a useful map of how governance readiness, administrative efficiency, fluency and retention intentions are associated. But the design is cross-sectional, so the model cannot establish the temporal order. An institution with strong governance may already have more effective administration, or a student body that feels more positive about retention; the model describes associations, not a tested intervention. The authors' language of "associated with" is appropriate, and a reader should not turn the paths into a causal recipe.
 
-The study is also set in Kazakhstan, a system with particular digitalisation priorities, uneven AI adoption and a mix of public and private institutions. For [[higher-ed]] leaders elsewhere, the framework is a way to ask questions: Does our AI governance have a clear owner? Are policies connected to administrative workflows? Can staff and students use AI critically? Do students from different backgrounds perceive the benefits as fair? For retention, the paper suggests that governance may matter indirectly, through the quality of administrative and learning support. That is a more plausible and more useful claim than saying that AI itself improves retention.
+The study is also set in Kazakhstan, a system with particular digitalisation priorities, uneven AI adoption and a mix of public and private institutions. For Higher Education leaders elsewhere, the framework is a way to ask questions: Does our AI governance have a clear owner? Are policies connected to administrative workflows? Can staff and students use AI critically? Do students from different backgrounds perceive the benefits as fair? For retention, the paper suggests that governance may matter indirectly, through the quality of administrative and learning support. That is a more plausible and more useful claim than saying that AI itself improves retention.
 
 ## What this means for practice
 - **Institutional leaders.** Treat AI governance as a capability to build, not only a policy to publish; assign ownership and connect it to student-facing services.

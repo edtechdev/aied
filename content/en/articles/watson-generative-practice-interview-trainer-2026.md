@@ -1,7 +1,7 @@
 ---
 title: "From Access to Practice: Faculty and Student Experiences with an AI-Powered Generative Practice Interview Trainer"
 created: "2026-12-20T05:57:00-05:00"
-updated: "2026-12-20T05:57:00-05:00"
+updated: "2026-12-20T12:25:00-05:00"
 published: "2026-12-02"
 type: article
 authors: ["Watson, E. L.", "Le, S.", "Zepeda, F. A.", "Guerrero, M.", "Marzocchi, A. S."]
@@ -28,11 +28,11 @@ ai_assist:
     role: drafting
     date: "2026-12-20"
     agent: hermes-agent
-connected_concepts: [accessibility, assessment-validity, career-development-and-readiness, equity-in-ai-education, generative-ai, human-in-the-loop-ai, institutional-ai-infrastructure, usability-research]
+connected_concepts: [accessibility, assessment-validity, career-development-and-readiness, equity-in-ai-education, generative-ai, higher-ed, human-in-the-loop-ai, institutional-ai-infrastructure, mixed-methods-research, teacher-role, technical-and-professional-writing, usability-research]
 source_depth: full text
 verified: [citation, numbers]
 ---
-> **Synthesis:** Watson et al. (2026) report a mixed-methods pilot of GπT, a course-content-based [[generative-ai|generative AI]] mock-interview bot that faculty can customize and embed in their courses. The study asked how faculty and students described the tool and what the transcripts revealed about the bot as interviewer and coach. Nine faculty, one from each college at a large public comprehensive university, piloted GπT across the 2025–2026 academic year; 85 students completed surveys and 83 supplied complete mock-interview transcripts. Survey responses were favorable: most students found the bot easy to use, realistic and relevant. Transcript analysis was less flattering. Question quality depended on the job posting a student uploaded, evaluations rewarded concrete and measurable accounts of experience over relational ones, and the bot taught professional interview conventions without making them explicit. The authors position GπT as rehearsal for professional communication, not a measure of [[career-development-and-readiness|career readiness]]. The pilot rests on first-impression surveys and a single coder's thematic analysis, and the model used in each interview was not recorded.
+> **Synthesis:** Watson et al. (2026) report a [[mixed-methods-research|mixed-methods]] pilot of GπT, a course-content-based [[generative-ai|generative AI]] mock-interview bot that [[teacher-role|faculty]] can customize and embed in their courses. The study asked how faculty and students described the tool and what the transcripts revealed about the bot as interviewer and coach. Nine faculty, one from each college at a large public comprehensive [[higher-ed|university]], piloted GπT across the 2025–2026 academic year; 85 students completed surveys and 83 supplied complete mock-interview transcripts. Survey responses were favorable: most students found the bot easy to use, realistic and relevant. Transcript analysis was less flattering. Question quality depended on the job posting a student uploaded, evaluations rewarded concrete and measurable accounts of experience over relational ones, and the bot taught professional interview conventions without making them explicit. The authors position GπT as rehearsal for [[technical-and-professional-writing|professional communication]], not a measure of [[career-development-and-readiness|career readiness]]. The pilot rests on first-impression surveys and a single coder's thematic analysis, and the model used in each interview was not recorded.
 
 ## Key Findings
 1. **Both user groups rated the tool easy to use.** Faculty found the guidebook clear and the bot customizable with minor deviations; students found the guidebook clear and the bot easy to use.

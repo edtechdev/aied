@@ -1,7 +1,7 @@
 ---
 title: "From Time-Saving to Skill-Building: Evaluating a Theory-Informed AI Lesson-Planning Coach in Teacher Education"
 created: "2026-12-18T09:20:15-05:00"
-updated: "2026-12-18T09:51:30-05:00"
+updated: "2026-12-20T12:25:00-05:00"
 type: article
 authors: ["Sims, C.", "Vernholz, M.", "Treagust, D. F."]
 venue: "Education Sciences"
@@ -35,7 +35,7 @@ source_depth: full text
 verified: [citation, numbers]
 ---
 
-> **Synthesis:** Sims, Vernholz, and Treagust (2026) tested whether a theory-informed AI Lesson-Planning Coach could strengthen pre-service teachers' planning without writing their lesson plans. In an Australian quasi-experimental pre–post comparison, 27 matched pre-service teachers with Coach access gained more than 35 in a non-equivalent control offering on [[tpack|TPACK]] [[self-efficacy|self-efficacy]] and lesson-planning confidence after adjusting for baseline scores. Most Coach users described judging the [[feedback|feedback]] selectively, accepting, adapting, or rejecting suggestions, and observed engagement with the tool tracked larger gains among the 16 who shared transcripts. A German transfer study showed the same feedback architecture held in vocational teacher education. The authors argue that the value of [[generative-ai|generative AI]] in planning depends on what role the tool is permitted to play: [[scaffolding|scaffolding]] professional reasoning rather than producing the finished artifact.
+> **Synthesis:** Sims, Vernholz, and Treagust (2026) tested whether a theory-informed AI Lesson-Planning Coach could strengthen pre-service [[teacher-role|teachers]]' planning without [[writing-education|writing]] their lesson plans. In an Australian quasi-experimental pre–post comparison, 27 matched pre-service teachers with Coach access gained more than 35 in a non-equivalent control offering on [[tpack|TPACK]] [[self-efficacy|self-efficacy]] and lesson-planning confidence after adjusting for baseline scores. Most Coach users described judging the [[feedback|feedback]] selectively, accepting, adapting, or rejecting suggestions, and observed engagement with the tool tracked larger gains among the 16 who shared transcripts. A German transfer study showed the same feedback architecture held in vocational [[teacher-education|teacher education]]. The authors argue that the value of [[generative-ai|generative AI]] in planning depends on what role the tool is permitted to play: [[scaffolding|scaffolding]] professional reasoning rather than producing the finished artifact.
 
 ## Key Findings
 
@@ -44,7 +44,7 @@ verified: [citation, numbers]
 3. **Students evaluated the advice.** Twenty of 27 Coach users described accepting some suggestions while rejecting or adapting others to fit their year level, learners, or pedagogy.
 4. **Engagement tracked gains.** Among the 16 participants who shared transcripts, more captured interaction was associated with larger gains in both TPACK self-efficacy and confidence.
 5. **Revision went deeper.** Coach users more often described substantial revisions, especially to differentiation and success criteria; control participants made smaller adjustments to timing and assessment.
-6. **The architecture transferred.** In German vocational [[teacher-education|teacher education]], the adapted Coach kept its feedback structure and proposed 378 revisions, mostly on diagnostics, goals, and differentiation.
+6. **The architecture transferred.** In German vocational teacher education, the adapted Coach kept its feedback structure and proposed 378 revisions, mostly on diagnostics, goals, and differentiation.
 7. **The tool was a GPT.** The Coach ran as a custom GPT in ChatGPT on GPT-5 during the study, constrained by a system prompt that prohibited writing complete lesson plans.
 
 ## What the study tested

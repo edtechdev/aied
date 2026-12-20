@@ -1,7 +1,7 @@
 ---
 title: "AI-assisted data extraction for systematic reviews in education"
 created: "2026-12-20T04:05:00-05:00"
-updated: "2026-12-20T04:05:00-05:00"
+updated: "2026-12-20T12:25:00-05:00"
 published: "2026-09-17"
 type: article
 authors: ["Schroeder, N.", "Jaldi, C. D.", "Zhang, S.", "Yamoah, K."]
@@ -23,11 +23,11 @@ ai_assist:
     role: drafting
     date: "2026-12-20"
     agent: hermes-agent
-connected_concepts: [human-in-the-loop-ai, llm, meta-analysis-systematic-review]
+connected_concepts: [human-in-the-loop-ai, llm, meta-analysis-systematic-review, open-source, pedagogy]
 source_depth: full text
 verified: [citation, numbers]
 ---
-> **Synthesis:** Schroeder et al. (2026) tested whether [[llm|large language models]] can extract data for a [[meta-analysis-systematic-review|systematic review]] in education without losing accuracy. Using an existing scoping review of 112 studies on pedagogical agents, the team compared two rounds of extraction against human coding, from a pilot on a handful of sources to a main study with free API models and the full corpus, extracting 24 variables per study. Across both rounds, models handled explicitly stated details reasonably well but were much weaker when they had to categorize or infer data from predefined schemes, and agreement with human coders stayed well below levels accepted for research synthesis. Their conclusion is not that the tools are useless but that full automation is not defensible: they document the error patterns, then build and describe AIDE, a free open-source tool that requires a human to validate every extracted data point before it enters the coding form. The evidence base is one review's dataset and a few models per round, with anecdotal rather than measured time savings.
+> **Synthesis:** Schroeder et al. (2026) tested whether [[llm|large language models]] can extract data for a [[meta-analysis-systematic-review|systematic review]] in education without losing accuracy. Using an existing scoping review of 112 studies on [[pedagogy|pedagogical]] agents, the team compared two rounds of extraction against human coding, from a pilot on a handful of sources to a main study with free API models and the full corpus, extracting 24 variables per study. Across both rounds, models handled explicitly stated details reasonably well but were much weaker when they had to categorize or infer data from predefined schemes, and agreement with human coders stayed well below levels accepted for research synthesis. Their conclusion is not that the tools are useless but that full automation is not defensible: they document the error patterns, then build and describe AIDE, a free [[open-source|open-source]] tool that requires a human to validate every extracted data point before it enters the coding form. The evidence base is one review's dataset and a few models per round, with anecdotal rather than measured time savings.
 
 ## Key Findings
 

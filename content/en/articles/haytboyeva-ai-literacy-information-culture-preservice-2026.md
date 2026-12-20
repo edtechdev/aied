@@ -1,7 +1,7 @@
 ---
 title: "Integrating AI literacy into information culture formation for pre-service teachers: a quasi-experimental study with a reflexive-adaptive model"
 created: "2026-12-20T05:03:18-05:00"
-updated: "2026-12-20T05:03:18-05:00"
+updated: "2026-12-20T12:25:00-05:00"
 published: "2026-07-24"
 type: article
 authors: ["Haytboyeva, M.", "Shihova, H.", "Saidmamatov, O."]
@@ -24,11 +24,11 @@ ai_assist:
     role: drafting
     date: "2026-12-20"
     agent: hermes-agent
-connected_concepts: [academic-integrity, ai-literacy, critical-ai-literacy, self-regulated-learning, teacher-ai-competency]
+connected_concepts: [academic-integrity, ai-literacy, critical-ai-literacy, higher-ed, reflection, self-regulated-learning, teacher-ai-competency, teacher-role]
 source_depth: full text
 verified: [citation, numbers]
 ---
-> **Synthesis:** Haytboyeva et al. (2026) ask whether a blended course that treats [[ai-literacy]] as a fifth component of information culture, taught through a reflexive-adaptive cycle of journaling and strategy review, develops pre-service teachers' [[teacher-ai-competency]] more than conventional preparation does. In a quasi-experimental pretest/post-test design with a control group, students at four universities in Uzbekistan were assigned by intact class group to a semester-long integrated course or a traditional research-methodology course that used no AI tools. The high-level share of the experimental group rose sharply, while the control group barely moved, and the authors present the effect size as an upper bound rather than an isolated measure of the model. Three months on, the group retained most of its gain. Assignment was not random, the groups differed in content and instructors, and the components were never tested separately, so the study supports a package rather than a mechanism.
+> **Synthesis:** Haytboyeva et al. (2026) ask whether a blended course that treats [[ai-literacy]] as a fifth component of information culture, taught through a reflexive-adaptive cycle of [[reflection|journaling]] and strategy review, develops pre-service teachers' [[teacher-ai-competency]] more than conventional preparation does. In a quasi-experimental pretest/post-test design with a control group, students at four [[higher-ed|universities]] in Uzbekistan were assigned by intact class group to a semester-long integrated course or a traditional research-methodology course that used no AI tools. The high-level share of the experimental group rose sharply, while the control group barely moved, and the authors present the effect size as an upper bound rather than an isolated measure of the model. Three months on, the group retained most of its gain. Assignment was not random, the groups differed in content and [[teacher-role|instructors]], and the components were never tested separately, so the study supports a package rather than a mechanism.
 
 ## Key Findings
 1. **The integrated course raised measured information culture far more than equal hours of traditional instruction.** The experimental group's high-level share rose sharply; the control group's improved only modestly.

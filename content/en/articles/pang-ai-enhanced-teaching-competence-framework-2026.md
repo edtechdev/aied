@@ -1,7 +1,7 @@
 ---
 title: "Beyond Tool Usage: A Conceptual Framework and Sustainable Trajectory of AI-Enhanced Teaching Competence in Education"
 created: "2026-12-18T08:30:00-05:00"
-updated: "2026-12-18T08:30:00-05:00"
+updated: "2026-12-20T12:25:00-05:00"
 type: article
 authors: ["Pang, S.", "Li, J.", "Wang, X.-P.", "Xu, Y.-K.", "Liang, J.-Y."]
 published: "2026-12-17"
@@ -31,7 +31,7 @@ ai_assist:
     agent: hermes-agent
 ---
 
-> **Synthesis:** Pang et al. (2026) argue that [[teacher-ai-competency|teacher AI competency]] in higher education is more than facility with tools. Their conceptual paper defines AI-enhanced [[teacher-role|teaching]] competence as assessing what [[generative-ai|generative AI]] can do, allocating tasks within a [[human-ai-collaboration|human–AI collaboration]], auditing outputs and revising instruction, with accountability for educational judgment and professional responsibility. Drawing on [[activity-theory-aied|activity theory]], [[distributed-cognition|distributed cognition]] and teacher development research, the authors propose four attributes, four dimensions, four developmental states and three mechanisms. [[agency|Agency]], [[reflection|reflection]] and [[ethics|ethics]] are central to their account, while [[trust-calibration|trust calibration]] and [[governance|governance]] belong to the conditions that make the work sustainable; [[equity-in-ai-education|equity]] of access is treated as a constraint rather than an afterthought. The states are not a ladder: stagnation, regression or deliberate reduction in AI use are possible, and less use is not automatically lower competence. The authors also warn against reading the frequency of AI use, or the sophistication of [[prompt-engineering|prompting]], as a measure of instructional quality.
+> **Synthesis:** Pang et al. (2026) argue that [[teacher-ai-competency|teacher AI competency]] in [[higher-ed|higher education]] is more than facility with tools. Their conceptual paper defines AI-enhanced [[teacher-role|teaching]] competence as assessing what [[generative-ai|generative AI]] can do, allocating tasks within a [[human-ai-collaboration|human–AI collaboration]], auditing outputs and revising instruction, with accountability for educational judgment and professional responsibility. Drawing on [[activity-theory-aied|activity theory]], [[distributed-cognition|distributed cognition]] and teacher development research, the authors propose four attributes, four dimensions, four developmental states and three mechanisms. [[agency|Agency]], [[reflection|reflection]] and [[ethics|ethics]] are central to their account, while [[trust-calibration|trust calibration]] and [[governance|governance]] belong to the conditions that make the work sustainable; [[equity-in-ai-education|equity]] of access is treated as a constraint rather than an afterthought. The states are not a ladder: stagnation, regression or deliberate reduction in AI use are possible, and less use is not automatically lower competence. The authors also warn against reading the frequency of AI use, or the sophistication of [[prompt-engineering|prompting]], as a measure of instructional quality.
 
 *This conceptual paper reports no new primary data; its framework is built from a review of 109 references and is offered for empirical testing.*
 

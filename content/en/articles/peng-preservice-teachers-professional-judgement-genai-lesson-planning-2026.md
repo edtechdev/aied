@@ -1,7 +1,7 @@
 ---
 title: "Preservice teachers’ professional judgement in GenAI-supported lesson planning"
 created: "2026-12-20T07:43:00-05:00"
-updated: "2026-12-20T07:43:00-05:00"
+updated: "2026-12-20T12:25:00-05:00"
 published: "2026-11-20"
 type: article
 authors: ["Peng, Y.", "Yip, S. Y.", "Xie, W."]
@@ -25,11 +25,11 @@ ai_assist:
     role: drafting
     date: "2026-12-20"
     agent: hermes-agent
-connected_concepts: [generative-ai, prompt-engineering, qualitative-research, reflection, scaffolding, teacher-ai-competency, teacher-education]
+connected_concepts: [assessment, curriculum-design, generative-ai, prompt-engineering, qualitative-research, reflection, scaffolding, teacher-ai-competency, teacher-education, teacher-role]
 source_depth: full text
 verified: [citation, numbers]
 ---
-> **Synthesis:** Peng et al. (2026) ask how professional judgment becomes visible when preservice teachers use [[generative-ai|generative AI]] to plan lessons. Their [[qualitative-research|qualitative]] interview study covers six preservice teachers in [[teacher-education]] programs in China, interviewed once each for 39 to 51 minutes in May 2025, alongside final plans, screenshots, chat records and one draft-revision pair. Analyzing the Mandarin transcripts at the level of planning decisions, the authors found that judgment was unevenly distributed: the same teacher could interrogate an activity closely and retain a lesson structure without explaining it. Reasons were strongest where a choice was tied to a curriculum requirement, classroom feasibility, anticipated enactment or student response, and thin where a plan served mainly as a submission. The authors read this as evidence that an apparently complete generated plan shifts attention toward local features and away from the relations among aims, sequence, learner activity and assessment. They caution that six retrospective accounts with uneven artifacts cannot show provenance, moment-to-moment attention, or change over time, and argue for keeping those relations open to professional judgment in teacher preparation.
+> **Synthesis:** Peng et al. (2026) ask how professional judgment becomes visible when preservice [[teacher-role|teachers]] use [[generative-ai|generative AI]] to plan lessons. Their [[qualitative-research|qualitative]] interview study covers six preservice teachers in [[teacher-education]] programs in China, interviewed once each for 39 to 51 minutes in May 2025, alongside final plans, screenshots, chat records and one draft-revision pair. Analyzing the Mandarin transcripts at the level of planning decisions, the authors found that judgment was unevenly distributed: the same teacher could interrogate an activity closely and retain a lesson structure without explaining it. Reasons were strongest where a choice was tied to a [[curriculum-design|curriculum]] requirement, classroom feasibility, anticipated enactment or student response, and thin where a plan served mainly as a submission. The authors read this as evidence that an apparently complete generated plan shifts attention toward local features and away from the relations among aims, sequence, learner activity and [[assessment|assessment]]. They caution that six retrospective accounts with uneven artifacts cannot show provenance, moment-to-moment attention, or change over time, and argue for keeping those relations open to professional judgment in teacher preparation.
 
 ## Key Findings
 1. **Judgment was unevenly distributed.** The same participant could direct one planning episode and accept material with little scrutiny in another.

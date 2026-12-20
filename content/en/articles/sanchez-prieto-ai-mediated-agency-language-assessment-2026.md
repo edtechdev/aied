@@ -1,7 +1,7 @@
 ---
 title: "From communicative competence to AI-mediated agency: rethinking assessment and equity in modern language learning"
 created: "2026-12-20T05:34:00-05:00"
-updated: "2026-12-20T05:34:00-05:00"
+updated: "2026-12-20T12:25:00-05:00"
 published: "2026-12-16"
 type: article
 authors: ["Sánchez Prieto, R."]
@@ -26,11 +26,11 @@ ai_assist:
     role: drafting
     date: "2026-12-20"
     agent: hermes-agent
-connected_concepts: [agency, ai-detection, ai-literacy, ai-use-disclosure, assessment, critical-ai-literacy, equity-in-ai-education, evaluative-judgment, language-learning, rubrics, writing-education]
+connected_concepts: [agency, ai-detection, ai-literacy, ai-use-disclosure, assessment, critical-ai-literacy, equity-in-ai-education, evaluative-judgment, higher-ed, language-learning, rubrics, writing-education]
 source_depth: full text
 verified: [citation, numbers]
 ---
-> **Synthesis:** Sánchez Prieto (2026) argues that [[generative-ai|generative AI]] does not make communicative competence obsolete but changes what the construct must include, and proposes a fifth component, [[agency|AI-mediated agency]], for [[language-learning|modern language learning]]. The paper is conceptual, not empirical: it draws on research on GenAI in language education, assessment and applied linguistics, and advances a framework, an assessment typology and five testable propositions. AI-mediated agency is defined as the capacity to set communicative goals, select tools and varieties, evaluate machine output, and account for the resulting decisions in one's own voice, with four interlocking dimensions. The author proposes [[assessment|assessment]] tasks classified by permitted AI use, focus of evidence and locus of accountability, and treats [[equity-in-ai-education|equity]] as constitutive through [[critical-ai-literacy|critical sociolinguistic AI literacy]]. No data are reported; the illustrative German and Dutch tasks are designs, not tested interventions. The argument is pitched at European higher education, on an English- and writing-dominated evidence base.
+> **Synthesis:** Sánchez Prieto (2026) argues that [[generative-ai|generative AI]] does not make communicative competence obsolete but changes what the construct must include, and proposes a fifth component, [[agency|AI-mediated agency]], for [[language-learning|modern language learning]]. The paper is conceptual, not empirical: it draws on research on GenAI in language education, assessment and applied linguistics, and advances a framework, an assessment typology and five testable propositions. AI-mediated agency is defined as the capacity to set communicative goals, select tools and varieties, evaluate machine output, and account for the resulting decisions in one's own voice, with four interlocking dimensions. The author proposes [[assessment|assessment]] tasks classified by permitted AI use, focus of evidence and locus of accountability, and treats [[equity-in-ai-education|equity]] as constitutive through [[critical-ai-literacy|critical sociolinguistic AI literacy]]. No data are reported; the illustrative German and Dutch tasks are designs, not tested interventions. The argument is pitched at European [[higher-ed|higher education]], on an English- and [[writing-education|writing]]-dominated evidence base.
 
 *This page summarizes a conceptual paper. It reports no new data: there is no methods section, sample, instrument or result, and every empirical claim in it is cited from other work or asserted.*
 
@@ -44,7 +44,7 @@ verified: [citation, numbers]
 
 ## What generative AI changes
 
-Four practices anchor the argument. In [[writing-education|writing]], GenAI offers fluent models and instant revision while raising unresolved questions about learning, authorship and equity (Warschauer et al., 2023), and a review of 49 studies finds it acting as feedback provider, tutor and conversation partner, mostly with English as the target language (Lee et al., 2026). In translation, the assessed skill shifts from producing a target text to judging, revising and justifying one. In content-and-language integrated learning, polished German or Dutch prose no longer shows who produced it. A survey of more than 6,300 students in Germany found almost two thirds had used AI-based tools and almost half named ChatGPT (von Garrel and Mayer, 2023). Prohibition depends on [[ai-detection|detection]], which the author documents as unreliable: a test of fourteen tools found them neither accurate nor reliable (Weber-Wulff et al., 2023), and seven detectors flagged more than half of 91 TOEFL essays by non-native writers as AI-generated (Liang et al., 2023). Tolerance fails differently: if any use is permitted and nothing is documented, a teacher can no longer say what a text demonstrates.
+Four practices anchor the argument. In writing, GenAI offers fluent models and instant revision while raising unresolved questions about learning, authorship and equity (Warschauer et al., 2023), and a review of 49 studies finds it acting as feedback provider, tutor and conversation partner, mostly with English as the target language (Lee et al., 2026). In translation, the assessed skill shifts from producing a target text to judging, revising and justifying one. In content-and-language integrated learning, polished German or Dutch prose no longer shows who produced it. A survey of more than 6,300 students in Germany found almost two thirds had used AI-based tools and almost half named ChatGPT (von Garrel and Mayer, 2023). Prohibition depends on [[ai-detection|detection]], which the author documents as unreliable: a test of fourteen tools found them neither accurate nor reliable (Weber-Wulff et al., 2023), and seven detectors flagged more than half of 91 TOEFL essays by non-native writers as AI-generated (Liang et al., 2023). Tolerance fails differently: if any use is permitted and nothing is documented, a teacher can no longer say what a text demonstrates.
 
 ## AI-mediated agency and the teacher
 

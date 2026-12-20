@@ -1,7 +1,7 @@
 ---
 title: "Utilizing a GPT-based exam assistant to support practice and assessment in higher education: an exploratory study on learner engagement and perceptions"
 created: "2026-12-20T07:43:00-05:00"
-updated: "2026-12-20T07:43:00-05:00"
+updated: "2026-12-20T12:25:00-05:00"
 published: "2026-11-20"
 type: article
 authors: ["Frosch, K.", "Lindauer, F.", "Winkel, C."]
@@ -25,11 +25,11 @@ ai_assist:
     role: drafting
     date: "2026-12-20"
     agent: hermes-agent
-connected_concepts: [assessment-validity, automated-assessment, automated-question-generation, case-based-learning, feedback, generative-ai, human-in-the-loop-ai, learning-analytics, student-engagement]
+connected_concepts: [assessment, assessment-validity, automated-assessment, automated-question-generation, case-based-learning, feedback, generative-ai, higher-ed, human-in-the-loop-ai, learning-analytics, student-engagement, teacher-role, undergraduate-education]
 source_depth: full text
 verified: [citation, numbers]
 ---
-> **Synthesis:** Frosch et al. (2026) asked whether a GPT-based exam assistant (EA) used for practice and a graded assignment could match instructor-authored Moodle quizzes on [[student-engagement|engagement]] and perceived fairness while asking less of instructors' authoring time. The EA ran on a commercial [[generative-ai|generative AI]] model grounded in the course reader, posed open-ended questions with immediate [[feedback]], and supported [[automated-assessment|automated scoring]] under [[human-in-the-loop-ai|instructor review]]. The design is an exploratory classroom evaluation rather than an experiment: 30 undergraduate business students at a German university used the EA in the first phase of a blended module and Moodle quizzes in the second, and the comparison is descriptive, drawing on [[learning-analytics|learning analytics]], logs from 224 EA sessions, and post-assessment surveys completed by 16 and 23 students. Practice intensity was comparably high in both modes, students fully completed about 40% of their EA runs, and perceived fairness was high in both formats. Students still preferred Moodle quizzes for future graded assessments, which the authors attribute to the free-text question format and the time pressure it created rather than to fairness. The authors caution that the sample is small, the formats ran in sequence on different topics, and a technical failure forced a model change mid-exam.
+> **Synthesis:** Frosch et al. (2026) asked whether a GPT-based exam assistant (EA) used for practice and a graded assignment could match instructor-authored Moodle quizzes on [[student-engagement|engagement]] and perceived fairness while asking less of [[teacher-role|instructors]]' authoring time. The EA ran on a commercial [[generative-ai|generative AI]] model grounded in the course reader, posed open-ended questions with immediate [[feedback]], and supported [[automated-assessment|automated scoring]] under [[human-in-the-loop-ai|instructor review]]. The design is an exploratory classroom evaluation rather than an experiment: 30 [[undergraduate-education|undergraduate]] business students at a German [[higher-ed|university]] used the EA in the first phase of a blended module and Moodle quizzes in the second, and the comparison is descriptive, drawing on [[learning-analytics|learning analytics]], logs from 224 EA sessions, and post-assessment surveys completed by 16 and 23 students. Practice intensity was comparably high in both modes, students fully completed about 40% of their EA runs, and perceived fairness was high in both formats. Students still preferred Moodle quizzes for future graded [[assessment|assessments]], which the authors attribute to the free-text question format and the time pressure it created rather than to fairness. The authors caution that the sample is small, the formats ran in sequence on different topics, and a technical failure forced a model change mid-exam.
 
 ## Key Findings
 1. **Practice intensity was similar in both formats.** Most surveyed students reported practicing between half an hour and two hours a week in either format.

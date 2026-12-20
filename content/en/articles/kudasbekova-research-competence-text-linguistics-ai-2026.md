@@ -1,7 +1,7 @@
 ---
 title: "Development of research competence of undergraduates through training in text linguistics based on artificial intelligence"
 created: "2026-12-20T07:43:00-05:00"
-updated: "2026-12-20T07:43:00-05:00"
+updated: "2026-12-20T12:25:00-05:00"
 published: "2026-11-19"
 type: article
 authors: ["Kudasbekova, A.", "Mynbaeva, A.", "Abisheva, G.", "Baidabekova, M.", "Aitenova, D.", "Baigutova, D."]
@@ -27,11 +27,11 @@ ai_assist:
     role: drafting
     date: "2026-12-20"
     agent: hermes-agent
-connected_concepts: [academic-integrity, critical-thinking, generative-ai, undergraduate-education, writing-education]
+connected_concepts: [academic-integrity, assessment, critical-thinking, generative-ai, higher-ed, mixed-methods-research, qualitative-research, rubrics, undergraduate-education, writing-education]
 source_depth: full text
 verified: [citation, numbers]
 ---
-> **Synthesis:** Kudasbekova et al. (2026) ask whether a text-linguistics course built around research tasks and a set of [[generative-ai]] tools develops undergraduates' research competence. Their mixed-methods quasi-experiment followed 58 first-year students in the Kazakh Language and Literature program: 30 received the AI-integrated course and 28 continued traditional teaching, with the groups at different universities and no random assignment. On the test the experimental group rose from 58.43 to 84.27 points and the control group from 57.96 to 64.18, a difference the authors report as a large effect. Ratings of scientific-text analysis, text-linguistics mastery and an expert rubric of student texts all favored the experimental group, and students rated the approach highly, including for [[critical-thinking]] gains. The qualitative strand contributes reflective records, control materials and expert assessments rather than a separate thematic analysis. The authors acknowledge the design bars causal claims; the small sample and two-institution setup make the result promising, not settled.
+> **Synthesis:** Kudasbekova et al. (2026) ask whether a text-linguistics course built around research tasks and a set of [[generative-ai]] tools develops [[undergraduate-education|undergraduates]]' research competence. Their [[mixed-methods-research|mixed-methods]] quasi-experiment followed 58 first-year students in the Kazakh Language and Literature program: 30 received the AI-integrated course and 28 continued traditional teaching, with the groups at different [[higher-ed|universities]] and no random assignment. On the test the experimental group rose from 58.43 to 84.27 points and the control group from 57.96 to 64.18, a difference the authors report as a large effect. Ratings of scientific-text analysis, text-linguistics mastery and an expert [[rubrics|rubric]] of student texts all favored the experimental group, and students rated the approach highly, including for [[critical-thinking]] gains. The [[qualitative-research|qualitative]] strand contributes reflective records, control materials and expert [[assessment|assessments]] rather than a separate thematic analysis. The authors acknowledge the design bars causal claims; the small sample and two-institution setup make the result promising, not settled.
 
 ## Key Findings
 1. **From similar starts, the groups diverged.** The experimental group gained 25.84 points on the 100-point test, the control group 6.22.
@@ -68,7 +68,7 @@ Three reporting gaps matter. The abstract names six tools, but the procedure at 
 ## Limitations
 
 - There was no random assignment, and the groups were taught at two different universities, confounding method with institution and instructor.
-- The [[undergraduate-education|undergraduate]] sample was 58 first-year students in one program at two universities, a limit the authors acknowledge.
+- The undergraduate sample was 58 first-year students in one program at two universities, a limit the authors acknowledge.
 - The study ran for one 15-week semester with no delayed post-test, so retention is unknown.
 - All outcome measures were developed by the study team; no independent measure of research competence is reported.
 - The qualitative strand is described but not analyzed: reflective records and control materials are listed, yet no themes, coding or quotes appear.

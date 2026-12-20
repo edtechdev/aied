@@ -1,7 +1,7 @@
 ---
 title: "Between Algorithm and Social Bond: The Psychoeducational, Pedagogical, and Ethical Impact of Artificial Intelligence in Schools and Teaching-Learning Processes"
 created: "2026-12-20T10:03:00-05:00"
-updated: "2026-12-20T10:03:00-05:00"
+updated: "2026-12-20T12:25:00-05:00"
 published: "2026"
 type: article
 authors: ["Abílio Afonso Lourenço"]
@@ -26,11 +26,11 @@ ai_assist:
     role: drafting
     date: "2026-12-20"
     agent: hermes-agent
-connected_concepts: [agency, cognitive-offloading, critical-ai-literacy, equity-in-ai-education, intelligent-tutoring, self-regulated-learning]
+connected_concepts: [agency, assessment, bias-mitigation, cognitive-offloading, critical-ai-literacy, educational-development, equity-in-ai-education, ethics, intelligent-tutoring, meta-analysis-systematic-review, pedagogy, scaffolding, self-regulated-learning, teacher-role]
 source_depth: full text
 verified: [citation, numbers]
 ---
-> **Synthesis:** Lourenço (2026) treats AI in school education as a sociotechnical process that may reshape the school as a social institution, and asks under what conditions it can support educational development without weakening human agency, social relationships and educational justice. The article is a theoretical-conceptual synthesis drawing on sociology of education, sociotechnical studies, educational psychology and AI-in-education research; it reports neither original data nor a systematic review. Its analysis crosses three dimensions — psychoeducational, pedagogical and ethical — with three levels: micro (student [[agency]], [[self-regulated-learning]] and [[cognitive-offloading]]), meso (epistemic authority, teaching, assessment, school organization) and macro (digital stratification, cultural reproduction, algorithmic bias and datafication). Three conditional propositions organize the argument: effects depend on whether AI scaffolds or substitutes for students' cognitive work; AI redistributes epistemic authority and professional discretion among teachers, schools and providers according to the control schools retain; and benefits and risks may fall unevenly along lines of skill, cultural capital and resources. The linking concept is institutional mediation capacity — a school's ability to interpret, filter, regulate and democratically govern technological change — offered as a proposition, not a tested instrument.
+> **Synthesis:** Lourenço (2026) treats AI in school education as a sociotechnical process that may reshape the school as a social institution, and asks under what conditions it can support [[educational-development|educational development]] without weakening human agency, social relationships and educational justice. The article is a theoretical-conceptual synthesis drawing on sociology of education, sociotechnical studies, educational psychology and AI-in-education research; it reports neither original data nor a [[meta-analysis-systematic-review|systematic review]]. Its analysis crosses three dimensions — psychoeducational, [[pedagogy|pedagogical]] and [[ethics|ethical]] — with three levels: micro (student [[agency]], [[self-regulated-learning]] and [[cognitive-offloading]]), meso (epistemic authority, teaching, [[assessment|assessment]], school organization) and macro (digital stratification, cultural reproduction, [[bias-mitigation|algorithmic bias]] and datafication). Three conditional propositions organize the argument: effects depend on whether AI [[scaffolding|scaffolds]] or substitutes for students' cognitive work; AI redistributes epistemic authority and professional discretion among [[teacher-role|teachers]], schools and providers according to the control schools retain; and benefits and risks may fall unevenly along lines of skill, cultural capital and resources. The linking concept is institutional mediation capacity — a school's ability to interpret, filter, regulate and democratically govern technological change — offered as a proposition, not a tested instrument.
 
 *This page summarizes a conceptual paper. It reports no new data: the author states that it presents neither original empirical findings nor a systematic review, and every empirical study discussed is cited to other work.*
 

@@ -1,7 +1,7 @@
 ---
 title: "What Should Students of Machine Learning Still Learn?"
 created: "2026-12-18T09:20:15-05:00"
-updated: "2026-12-18T09:51:30-05:00"
+updated: "2026-12-20T12:25:00-05:00"
 type: article
 authors: ["Frochte, J."]
 venue: "arXiv preprint (cs.CY)"
@@ -34,7 +34,7 @@ source_depth: full text
 verified: [citation, numbers]
 ---
 
-> **Synthesis:** Frochte (2026) argues that because [[agentic-ai|AI agents]] can now carry out a [[machine-learning|machine-learning]] analysis from start to finish, introductory courses should teach less producing and more judging: setting the goal of an analysis, checking whether its result can be right, and answering for it. To establish a baseline, the paper reports a census of 224 introductory ML and AI modules at 134 public German institutions, coded from module handbooks written before agents were widely available. In 59% of the modules that name a product as an aim, no learning outcome asks students to evaluate or interpret a result, and comparing against a naive baseline appears as an outcome in no module. A quarter of modules require no practical work that students must pass. The paper closes with five design principles for lab work, including a university-provided common agent, passing tied to an oral discussion without it, and time for judging taken from routine steps the agent now handles.
+> **Synthesis:** Frochte (2026) argues that because [[agentic-ai|AI agents]] can now carry out a [[machine-learning|machine-learning]] analysis from start to finish, introductory courses should teach less producing and more judging: setting the goal of an analysis, checking whether its result can be right, and answering for it. To establish a baseline, the paper reports a census of 224 introductory ML and AI modules at 134 public German institutions, coded from module handbooks written before agents were widely available. In 59% of the modules that name a product as an aim, no learning outcome asks students to evaluate or interpret a result, and comparing against a naive baseline appears as an outcome in no module. A quarter of modules require no practical work that students must pass. The paper closes with five design principles for lab work, including a [[higher-ed|university]]-provided common agent, passing tied to an oral discussion without it, and time for judging taken from routine steps the agent now handles.
 
 ## Key Findings
 

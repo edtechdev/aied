@@ -1,7 +1,7 @@
 ---
 title: "Rethinking doctoral careers in an AI-reshaped academy"
 created: "2026-12-20T06:44:00-05:00"
-updated: "2026-12-20T06:44:00-05:00"
+updated: "2026-12-20T12:25:00-05:00"
 published: "2026-11-23"
 type: article
 authors: ["Puri, S.", "Dubey, R."]
@@ -26,11 +26,11 @@ ai_assist:
     role: drafting
     date: "2026-12-20"
     agent: hermes-agent
-connected_concepts: [academic-integrity, ai-literacy, ai-use-disclosure, assessment, career-development-and-readiness, evaluative-judgment, graduate-education]
+connected_concepts: [academic-integrity, ai-literacy, ai-use-disclosure, assessment, career-development-and-readiness, evaluative-judgment, graduate-education, writing-education]
 source_depth: full text
 verified: [citation, numbers]
 ---
-> **Synthesis:** Puri and Dubey (2026) argue in this position paper that AI is changing what counts as valuable scholarly work, and therefore what [[graduate-education|doctoral education]] should train candidates to do. Their case is that as [[generative-ai|generative AI]] lowers the cost of routine execution — literature synthesis, coding, writing — the basis of doctoral value shifts to judgment, problem framing, methodological reasoning and critical interpretation, while the academic labor market assumed to absorb graduates has not kept pace. The authors restate a two-decade reform agenda but argue AI sharpens its urgency, and propose moving doctoral training from a pipeline into academic employment to a platform for AI-resilient capabilities. They set out five implications for practice: [[ai-literacy|AI literacy]] as core training, [[assessment|assessment]] beyond output volume, non-academic careers as core outcomes, supervisor capacity, and [[career-development-and-readiness|career outcome transparency]] before enrollment. The paper reports no new data; its empirical claims are cited from other work and its recommendations are proposals, not tested interventions.
+> **Synthesis:** Puri and Dubey (2026) argue in this position paper that AI is changing what counts as valuable scholarly work, and therefore what [[graduate-education|doctoral education]] should train candidates to do. Their case is that as [[generative-ai|generative AI]] lowers the cost of routine execution — literature synthesis, coding, [[writing-education|writing]] — the basis of doctoral value shifts to judgment, problem framing, methodological reasoning and critical interpretation, while the academic labor market assumed to absorb graduates has not kept pace. The authors restate a two-decade reform agenda but argue AI sharpens its urgency, and propose moving doctoral training from a pipeline into academic employment to a platform for AI-resilient capabilities. They set out five implications for practice: [[ai-literacy|AI literacy]] as core training, [[assessment|assessment]] beyond output volume, non-academic careers as core outcomes, supervisor capacity, and [[career-development-and-readiness|career outcome transparency]] before enrollment. The paper reports no new data; its empirical claims are cited from other work and its recommendations are proposals, not tested interventions.
 
 *This page summarizes a conceptual paper. It reports no new data: there is no methods section, sample, instrument or result, and every empirical claim in it is cited from other work or asserted.*
 

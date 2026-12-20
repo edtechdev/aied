@@ -1,7 +1,7 @@
 ---
 title: "Artificial intelligence literacy and career readiness profiles among Chinese undergraduates"
 created: "2026-12-18T09:35:00-05:00"
-updated: "2026-12-18T09:35:00-05:00"
+updated: "2026-12-20T12:25:00-05:00"
 type: article
 authors: ["Jiang, D.", "Abd Majid, M. Z.", "Arham, A. F."]
 published: "2026-12-17"
@@ -31,7 +31,7 @@ ai_assist:
     agent: hermes-agent
 ---
 
-> **Synthesis:** Jiang et al. (2026) surveyed 1,200 undergraduates in three Chinese provinces to ask whether [[ai-literacy|AI literacy]], career decision-making [[self-efficacy]], and [[agency|learning agency]] with [[generative-ai|generative AI]] form distinct configurations, and whether those configurations align with perceived support. Using [[latent-profile-analysis|latent profile analysis]], the authors compared one- to ten-class models under alternative variance and covariance assumptions but retained a six-class equal-variance partition as a descriptive reference. That reference ranges from a broadly low-resource group to a high-resource group and includes two contrasting profiles, one high in measured literacy but low in career confidence and the other the reverse. Perceived teacher support and trust in university management were associated with membership outside the low-resource group after adjustment, though they did not distinguish the two contrasting profiles. Focus on future career opportunities was highest in the high-resource group. The authors present the profiles as an exploratory aid to [[career-development-and-readiness|career readiness]] needs assessment, not a validated typology, and the contact-based, cross-sectional design leaves the [[quantitative-research|quantitative]] contrasts concurrent for [[equity-in-ai-education|equity]]-minded decisions about [[differential-effects-across-learner-groups|differential support needs]].
+> **Synthesis:** Jiang et al. (2026) surveyed 1,200 [[undergraduate-education|undergraduates]] in three Chinese provinces to ask whether [[ai-literacy|AI literacy]], career decision-making [[self-efficacy]], and [[agency|learning agency]] with [[generative-ai|generative AI]] form distinct configurations, and whether those configurations align with perceived support. Using [[latent-profile-analysis|latent profile analysis]], the authors compared one- to ten-class models under alternative variance and covariance assumptions but retained a six-class equal-variance partition as a descriptive reference. That reference ranges from a broadly low-resource group to a high-resource group and includes two contrasting profiles, one high in measured literacy but low in career confidence and the other the reverse. Perceived [[teacher-role|teacher]] support and [[trust|trust]] in [[higher-ed|university]] management were associated with membership outside the low-resource group after adjustment, though they did not distinguish the two contrasting profiles. Focus on future career opportunities was highest in the high-resource group. The authors present the profiles as an exploratory aid to [[career-development-and-readiness|career readiness]] needs [[assessment|assessment]], not a validated typology, and the contact-based, cross-sectional design leaves the [[quantitative-research|quantitative]] contrasts concurrent for [[equity-in-ai-education|equity]]-minded decisions about [[differential-effects-across-learner-groups|differential support needs]].
 
 ## Key Findings
 
@@ -45,7 +45,7 @@ ai_assist:
 
 ## A contact-based survey of nine universities
 
-Data were collected from July 10 to August 10, 2026, through an anonymous online questionnaire circulated on WeChat to students at nine [[higher-ed|universities]], three each in Jiangxi, Hunan, and Hubei. They distributed 1,420 questionnaires through personal contacts and received 1,400 back, excluding 121 records with more than 10% missing responses and 79 with uniform extreme responding, leaving 1,200. The sample was 40.4% humanities and social sciences, 59.6% science and engineering, and 49.3% male.
+Data were collected from July 10 to August 10, 2026, through an anonymous online questionnaire circulated on WeChat to students at nine universities, three each in Jiangxi, Hunan, and Hubei. They distributed 1,420 questionnaires through personal contacts and received 1,400 back, excluding 121 records with more than 10% missing responses and 79 with uniform extreme responding, leaving 1,200. The sample was 40.4% humanities and social sciences, 59.6% science and engineering, and 49.3% male.
 
 Students rated six constructs on five-point scales: AI literacy, career decision-making self-efficacy, AI-supported [[agency|learning agency]] (ASA), trust in university management, career-related teacher support (CRTS), and focus on future career opportunities (FFCO). The ASA items covered adjusting questions and outputs, adapting AI use to learning tasks, and choosing prompts for [[llm|large language models]]. The six-factor model fit well (χ²(579) = 660.457, CFI = .997, RMSEA = .011), whereas a one-factor model did not (CFI = .425), supporting separation of the constructs under [[educational-measurement|educational measurement]] checks. ASA, career decision-making self-efficacy, and AI literacy were the profile indicators.
 

@@ -1,7 +1,7 @@
 ---
 title: "AI or not AI: A mixed-methods study of pre-service teachers’ decisions and motivations for AI adoption"
 created: "2026-12-20T05:57:00-05:00"
-updated: "2026-12-20T05:57:00-05:00"
+updated: "2026-12-20T12:25:00-05:00"
 published: "2026-12-01"
 type: article
 authors: ["Phan, T.", "Yukhymenko-Lescroart, M. A."]
@@ -25,11 +25,11 @@ ai_assist:
     role: drafting
     date: "2026-12-20"
     agent: hermes-agent
-connected_concepts: [creativity, generative-ai, mixed-methods-research, prior-knowledge, self-efficacy, student-engagement, technology-acceptance-model]
+connected_concepts: [creativity, generative-ai, higher-ed, mixed-methods-research, prior-knowledge, qualitative-research, quantitative-research, self-efficacy, student-engagement, teacher-role, technology-acceptance-model]
 source_depth: full text
 verified: [citation, numbers]
 ---
-> **Synthesis:** Phan and Yukhymenko-Lescroart (2026) asked how pre-service teachers reason about adopting or avoiding [[generative-ai]] when a required educational technology course offered a choice between two assignment tracks. The 178 students in seven asynchronous online sections at a central California university completed a pre-survey on familiarity with AI, then chose between an instructional tool review video made without AI assistance and a creative design task using instructor-provided GenAI tools; 96 chose the non-AI track and 82 the AI track. A convergent parallel [[mixed-methods-research|mixed-methods design]] weighted the qualitative strand; open-ended explanations were coded into themes, while survey data tested associations between track choice, gender and prior familiarity. The quantitative strand found no gender difference and a non-linear familiarity pattern: students who had never heard of AI leaned toward the AI track, those who had seen but not used it toward the non-AI track. The qualitative strand explained why: comfort with familiar tools and perceived difficulty on one side, enjoyment, [[creativity|creativity]] and future focus on the other, with group dynamics shaping both. The authors note this is one course taught by an early adopter.
+> **Synthesis:** Phan and Yukhymenko-Lescroart (2026) asked how pre-service teachers reason about adopting or avoiding [[generative-ai]] when a required educational technology course offered a choice between two assignment tracks. The 178 students in seven asynchronous online sections at a central California [[higher-ed|university]] completed a pre-survey on familiarity with AI, then chose between an instructional tool review video made without AI assistance and a creative design task using [[teacher-role|instructor]]-provided GenAI tools; 96 chose the non-AI track and 82 the AI track. A convergent parallel [[mixed-methods-research|mixed-methods design]] weighted the [[qualitative-research|qualitative]] strand; open-ended explanations were coded into themes, while survey data tested associations between track choice, gender and prior familiarity. The [[quantitative-research|quantitative]] strand found no gender difference and a non-linear familiarity pattern: students who had never heard of AI leaned toward the AI track, those who had seen but not used it toward the non-AI track. The qualitative strand explained why: comfort with familiar tools and perceived difficulty on one side, enjoyment, [[creativity|creativity]] and future focus on the other, with group dynamics shaping both. The authors note this is one course taught by an early adopter.
 
 ## Key Findings
 1. **Track choice was close to even.** Slightly more than half chose the non-AI review; the split was not statistically distinguishable from chance.

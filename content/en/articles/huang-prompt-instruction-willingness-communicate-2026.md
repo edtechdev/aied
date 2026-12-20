@@ -1,7 +1,7 @@
 ---
 title: "Effects of prompt instruction on EFL learners’ willingness to communicate with generative AI and peers in a human–GAI–human learning cycle"
 created: "2026-12-20T10:36:41-05:00"
-updated: "2026-12-20T10:36:41-05:00"
+updated: "2026-12-20T12:25:00-05:00"
 published: "2026"
 type: article
 authors: ["Shihai Huang", "Yi-Mei Chen"]
@@ -25,11 +25,11 @@ ai_assist:
     role: drafting
     date: "2026-12-20"
     agent: hermes-agent
-connected_concepts: [language-learning, self-efficacy]
+connected_concepts: [higher-ed, language-learning, learners, prompt-engineering, self-directed-learning, self-efficacy]
 source_depth: full text
 verified: [citation, numbers]
 ---
-> **Synthesis:** Huang and Chen (2026) examine whether explicit instruction in prompting helps EFL learners benefit more from a [[generative-ai|generative AI]] interlocutor than self-directed GAI use. Eighty first-year university students were assigned to a prompt-instruction condition or a self-directed GAI-use condition. Over six weeks, both groups completed weekly oral discussion tasks in a human–GAI–human sequence: learners prepared with a voice-enabled GAI, then discussed the topic with peers. WTC questionnaires were administered at three time points, and reflective accounts were collected. Both groups showed increases in willingness to communicate over time. Prompt instruction was associated with higher overall WTC with GAI, but it did not significantly alter the trajectory of change. WTC with peers increased across both groups. The study also examines whether AI preparation can serve as a bridge to peer speaking, rather than as a substitute for human communication. The findings therefore point to the design of the learning cycle as much as to the tool itself.
+> **Synthesis:** Huang and Chen (2026) examine whether explicit instruction in [[prompt-engineering|prompting]] helps EFL [[learners|learners]] benefit more from a [[generative-ai|generative AI]] interlocutor than [[self-directed-learning|self-directed]] GAI use. Eighty first-year [[higher-ed|university]] students were assigned to a prompt-instruction condition or a self-directed GAI-use condition. Over six weeks, both groups completed weekly oral discussion tasks in a human–GAI–human sequence: learners prepared with a voice-enabled GAI, then discussed the topic with peers. WTC questionnaires were administered at three time points, and reflective accounts were collected. Both groups showed increases in willingness to communicate over time. Prompt instruction was associated with higher overall WTC with GAI, but it did not significantly alter the trajectory of change. WTC with peers increased across both groups. The study also examines whether AI preparation can serve as a bridge to peer speaking, rather than as a substitute for human communication. The findings therefore point to the design of the learning cycle as much as to the tool itself.
 
 ## Key Findings
 1. Both prompt instruction and self-directed GAI use were associated with increases in willingness to communicate over six weeks.

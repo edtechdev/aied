@@ -1,7 +1,7 @@
 ---
 title: "Knowledge structures and thematic evolution of AI-empowered theoretical education: a multi-database analysis using LDA and BERTopic (2016–2025)"
 created: "2026-12-20T06:44:00-05:00"
-updated: "2026-12-20T06:44:00-05:00"
+updated: "2026-12-20T12:25:00-05:00"
 published: "2026-11-26"
 type: article
 authors: ["Ling, X.", "Yin, H."]
@@ -27,11 +27,11 @@ ai_assist:
     role: drafting
     date: "2026-12-20"
     agent: hermes-agent
-connected_concepts: [ai-literacy, assessment, collaborative-learning, critical-thinking, curriculum-design, equity-in-ai-education, feedback, generative-ai, intelligent-tutoring, medical-education, nursing-education, personalized-learning, teacher-education, technology-acceptance-model]
+connected_concepts: [ai-literacy, assessment, collaborative-learning, critical-thinking, curriculum-design, equity-in-ai-education, ethics, feedback, generative-ai, governance, intelligent-tutoring, medical-education, nursing-education, online-teaching-and-learning, pedagogy, personalized-learning, teacher-education, technology-acceptance-model]
 source_depth: full text
 verified: [citation, numbers]
 ---
-> **Synthesis:** Ling and Yin (2026) ask what knowledge structure and temporal trajectory research on AI-empowered theoretical education has developed over the decade to 2025, and answer it by fitting latent Dirichlet allocation (LDA) and BERTopic to the same 1,489-publication corpus drawn from Web of Science and Scopus. The two models converge on a field organized less around technology labels than around curricula, educational actors, evidence, ethics and professional practice: both return 14 broad topics or semantic clusters, with the largest, AI-enabled pedagogy, literacy and ethics, covering 416 records. Output accelerated in the later years, reaching 816 publications in 2025, and the temporal evidence points to reorganization rather than displacement—older concerns such as online learning, simulation and [[feedback|feedback]] were re-embedded in [[generative-ai|generative]] interaction, [[assessment|assessment]] evidence and platform governance. They describe a descriptive map: BERTopic retained a large outlier group, cross-model correspondence was partial, and topic models cannot judge quality or causal evidence. It is best read as a monitoring framework for [[ai-literacy]], [[teacher-education|teacher capacity]] and the [[critical-thinking]] questions in that map, not as an effect claim.
+> **Synthesis:** Ling and Yin (2026) ask what knowledge structure and temporal trajectory research on AI-empowered theoretical education has developed over the decade to 2025, and answer it by fitting latent Dirichlet allocation (LDA) and BERTopic to the same 1,489-publication corpus drawn from Web of Science and Scopus. The two models converge on a field organized less around technology labels than around curricula, educational actors, evidence, [[ethics|ethics]] and professional practice: both return 14 broad topics or semantic clusters, with the largest, AI-enabled [[pedagogy|pedagogy]], literacy and ethics, covering 416 records. Output accelerated in the later years, reaching 816 publications in 2025, and the temporal evidence points to reorganization rather than displacement—older concerns such as [[online-teaching-and-learning|online learning]], simulation and [[feedback|feedback]] were re-embedded in [[generative-ai|generative]] interaction, [[assessment|assessment]] evidence and platform [[governance|governance]]. They describe a descriptive map: BERTopic retained a large outlier group, cross-model correspondence was partial, and topic models cannot judge quality or causal evidence. It is best read as a monitoring framework for [[ai-literacy]], [[teacher-education|teacher capacity]] and the [[critical-thinking]] questions in that map, not as an effect claim.
 
 ## Key Findings
 1. **The field has a recognizable interdisciplinary core.** It spans educational technology, teacher education, psychology, medicine, engineering and languages, not one journal.

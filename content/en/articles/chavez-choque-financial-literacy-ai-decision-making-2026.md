@@ -1,7 +1,7 @@
 ---
 title: "Structural model between financial literacy, artificial intelligence, and decision-making among business sciences university students"
 created: "2026-12-20T10:21:19-05:00"
-updated: "2026-12-20T10:21:19-05:00"
+updated: "2026-12-20T12:25:00-05:00"
 published: "2026"
 type: article
 authors: ["Melina Elizabeth Chávez-Choque", "Hilda Luz Calisaya-Mestas", "Dilma Erveni Portugal-Portales", "Heber Jesús Chávez-Choque", "Guillermo Leonardo Aguilar-García", "Luis Alberto Zeballos-Valdivia", "Jhonatan José Velazco-Santos"]
@@ -25,11 +25,11 @@ ai_assist:
     role: drafting
     date: "2026-12-20"
     agent: hermes-agent
-connected_concepts: [ai-literacy, business-education]
+connected_concepts: [ai-literacy, ai-technologies, business-education, higher-ed]
 source_depth: full text
 verified: [citation, numbers]
 ---
-> **Synthesis:** Chávez-Choque et al. (2026) examine whether financial literacy and the use of artificial intelligence predict decision-making among business sciences university students. Surveying 259 students at the National University of Moquegua, the authors fit a structural model with three survey dimensions: financial literacy, use of AI, and decision-making. Financial literacy had the stronger association with decision-making, while AI use had a moderate positive association and was itself related to financial literacy. The model explained 36.2% of the variance in decision-making, and the authors interpret AI as a complementary resource to financial knowledge rather than a substitute for it. The study also tests whether AI use is related to financial literacy, finding that students with stronger financial knowledge are more likely to report using AI. The authors conclude that AI is a complement to financial expertise rather than a substitute for it. Their model treats decision-making as a competence shaped by both domain knowledge and tool use.
+> **Synthesis:** Chávez-Choque et al. (2026) examine whether financial literacy and the use of [[ai-technologies|artificial intelligence]] predict decision-making among business sciences [[higher-ed|university]] students. Surveying 259 students at the National University of Moquegua, the authors fit a structural model with three survey dimensions: financial literacy, use of AI, and decision-making. Financial literacy had the stronger association with decision-making, while AI use had a moderate positive association and was itself related to financial literacy. The model explained 36.2% of the variance in decision-making, and the authors interpret AI as a complementary resource to financial knowledge rather than a substitute for it. The study also tests whether AI use is related to financial literacy, finding that students with stronger financial knowledge are more likely to report using AI. The authors conclude that AI is a complement to financial expertise rather than a substitute for it. Their model treats decision-making as a competence shaped by both domain knowledge and tool use.
 
 ## Key Findings
 1. Financial literacy was the strongest positive predictor of decision-making among the surveyed business students.

@@ -1,7 +1,7 @@
 ---
 title: "Teachers’ perceptions of artificial intelligence integration in education: a multi-campus cross-sectional study from Riphah International University, Pakistan"
 created: "2026-12-20T11:22:00-05:00"
-updated: "2026-12-20T11:22:00-05:00"
+updated: "2026-12-20T12:25:00-05:00"
 published: "2026"
 type: article
 authors: ["Niaz Ali", "Kamran Zaib", "Saba Ahmed", "Muhammad Ibrar", "Saqlain Hassan"]
@@ -25,11 +25,11 @@ ai_assist:
     role: drafting
     date: "2026-12-20"
     agent: hermes-agent
-connected_concepts: [educational-policy-ai, higher-ed, teacher-ai-competency, teacher-education]
+connected_concepts: [assessment, educational-policy-ai, higher-ed, pedagogy, teacher-ai-competency, teacher-education, teacher-role, undergraduate-education]
 source_depth: full text
 verified: [citation, numbers]
 ---
-> **Synthesis:** Ali et al. (2026) examine teachers' perceptions of AI integration at Riphah International University, Pakistan. The cross-sectional study administered a 14-item Likert-scale questionnaire to 270 in-service teachers across BS Undergraduate through PhD levels. Guided by a dual-lens framework that treated perceived benefits and risks as coexisting dimensions, the authors assessed pedagogical advantages and structural concerns. Descriptive analysis revealed a moderately favorable overall perception, with interactivity enhancement, student enjoyment and assessment support rated most favorably. AI replacing human teachers received the lowest endorsement. The analysis found no significant gender difference, but significant effects for age and level of instruction, with teachers under 29 and BS Undergraduate instructors holding less favorable perceptions. The authors also note that teachers' perceptions are specific to their institutional context, and that the dual-lens framework allows benefits and concerns to coexist rather than forcing a single attitude. A more granular policy and targeted professional development may be needed.
+> **Synthesis:** Ali et al. (2026) examine teachers' perceptions of AI integration at Riphah International [[higher-ed|University]], Pakistan. The cross-sectional study administered a 14-item Likert-scale questionnaire to 270 in-service teachers across BS [[undergraduate-education|Undergraduate]] through PhD levels. Guided by a dual-lens framework that treated perceived benefits and risks as coexisting dimensions, the authors assessed [[pedagogy|pedagogical]] advantages and structural concerns. Descriptive analysis revealed a moderately favorable overall perception, with interactivity enhancement, student enjoyment and [[assessment|assessment]] support rated most favorably. AI replacing human teachers received the lowest endorsement. The analysis found no significant gender difference, but significant effects for age and level of instruction, with teachers under 29 and BS Undergraduate [[teacher-role|instructors]] holding less favorable perceptions. The authors also note that teachers' perceptions are specific to their institutional context, and that the dual-lens framework allows benefits and concerns to coexist rather than forcing a single attitude. A more granular policy and targeted professional development may be needed.
 
 ## Key Findings
 1. Teachers reported a moderately favorable overall perception of AI integration.
@@ -47,7 +47,7 @@ The age and level differences are also worth noting. Teachers under 29 and those
 ## What the survey can and cannot show
 The study is descriptive and cross-sectional. It reports perceptions, not observed AI use or student outcomes. The 14-item instrument cannot capture the full complexity of teachers' views, and the sample comes from one multi-campus institution. The analysis uses descriptive statistics and group comparisons; it does not test a causal model. The authors do not claim that perceptions predict behavior or that a professional-development program would change them. The value of the survey is in identifying specific benefits teachers value and specific concerns they hold, which can inform the design of training and policy.
 
-For [[educational-policy-ai]] and [[higher-ed]], the study suggests that policies should distinguish among uses. A policy that treats AI as a single object may provoke resistance from teachers who see some uses as helpful and others as a threat to their role. A more granular policy would address assessment support, interactive materials, student use and teacher replacement separately. The study also suggests that leaders should pay attention to early-career teachers and undergraduate-level instructors, who may need more support or different framing. The paper's contribution is a descriptive picture from an underrepresented setting, not a test of an intervention.
+For [[educational-policy-ai]] and Higher Education, the study suggests that policies should distinguish among uses. A policy that treats AI as a single object may provoke resistance from teachers who see some uses as helpful and others as a threat to their role. A more granular policy would address assessment support, interactive materials, student use and teacher replacement separately. The study also suggests that leaders should pay attention to early-career teachers and undergraduate-level instructors, who may need more support or different framing. The paper's contribution is a descriptive picture from an underrepresented setting, not a test of an intervention.
 
 ## What this means for practice
 - **Faculty developers.** Address specific AI uses—interactivity, assessment support, student use—rather than promoting AI as a general good.
