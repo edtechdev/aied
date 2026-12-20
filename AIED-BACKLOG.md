@@ -7,7 +7,7 @@
 > **Scope of this file:** it lists work in progress only — articles whose full text is still being sought, and pages waiting on a source before their practice and limitations sections can be written. Candidates appear here only while they are being pursued, and no outcome is recorded; items judged unsuitable for the knowledge base are tracked outside this repository.
 
 **Last updated:** 2026-12-20
-**Total backlog:** 7 articles awaiting a full text · 579 candidates ranked for a later run · 52 truncated source texts awaiting PDFs · 19 pages awaiting a full text before their practice and limitations sections can be written
+**Total backlog:** 7 articles awaiting a full text · 569 candidates ranked for a later run · 52 truncated source texts awaiting PDFs · 19 pages awaiting a full text before their practice and limitations sections can be written
 
 ## Awaiting full text
 
@@ -54,7 +54,7 @@ pages still need a PDF supplied. They are left intact rather than being declined
 
 ## Ranked for a later run — 2026-12-20 (open-access scan)
 
-Open-access candidates from the 2026-12-20 scan, screened against the wiki and the existing backlog. All 586 candidates are queued here; no per-run cap limits how many may be added to the backlog.
+Open-access candidates from the 2026-12-20 scan, screened against the wiki and the existing backlog. All 576 candidates are queued here; no per-run cap limits how many may be added to the backlog.
 
 - [Automated scoring of constructed responses: BERT performance on near- and far-transfer biochemistry problems](https://doi.org/10.1007/s10956-026-10362-0) — DOI: 10.1007/s10956-026-10362-0
 - [Developing computational thinking in teacher education: a brief experience with coding, robotics, and machine learning](https://doi.org/10.1007/s11423-026-10744-6) — DOI: 10.1007/s11423-026-10744-6
@@ -85,23 +85,13 @@ Open-access candidates from the 2026-12-20 scan, screened against the wiki and t
 - [Exploring student use of generative AI in higher education: A dual-institutional study](https://doi.org/10.1007/s10639-026-14100-2) — DOI: 10.1007/s10639-026-14100-2
 - [Performance, interaction, and ethical evaluation in the use of generative artificial intelligence in engineering education](https://doi.org/10.1007/s10639-026-14112-y) — DOI: 10.1007/s10639-026-14112-y
 - [From Experimentation to Integration: How Professional Learning Groups Supported Independent School Teachers’ Use of Generative AI](https://doi.org/10.3390/educsci16081302) — DOI: 10.3390/educsci16081302
-- [Neither Luddite nor enthusiast: interpreting teachers’ AI use in teaching](https://doi.org/10.3389/feduc.2026.1883017) — DOI: 10.3389/feduc.2026.1883017
-- [How consistent is the algorithm? Examining the intra- and inter-rater reliability of LLM-based writing assessment](https://doi.org/10.3389/feduc.2026.1861960) — DOI: 10.3389/feduc.2026.1861960
-- [From avoidance to adoption: strategies for integrating AI in higher education contexts](https://doi.org/10.3389/feduc.2026.1869723) — DOI: 10.3389/feduc.2026.1869723
 - [The illusion of agency: deconstructing AI’s influence on the generation of authentic agency in early childhood](https://doi.org/10.1007/s44436-026-00040-8) — DOI: 10.1007/s44436-026-00040-8
-- [Perceived skill devaluation as an indirect statistical pathway between perceived generative AI impact and algorithmic anxiety among college students: associations with adaptive coping strategies](https://doi.org/10.3389/feduc.2026.1886139) — DOI: 10.3389/feduc.2026.1886139
 - [The integration of generative artificial intelligence into early childhood education and care policies in Australia: an expert interview](https://doi.org/10.1007/s44436-026-00041-7) — DOI: 10.1007/s44436-026-00041-7
 - [Living Structure + AI: A New Episteme for Liberal Arts and Whole-Person Education in the Era of Artificial Intelligence](https://doi.org/10.3390/educsci16081273) — DOI: 10.3390/educsci16081273
-- [Generative AI as a cognitive co-learner: a developmental framework for AI literacy in health sciences education](https://doi.org/10.3389/frai.2026.1871363) — DOI: 10.3389/frai.2026.1871363
-- [Assurance by design: embedding the SAGE Defend step in AI-integrated higher education assessment](https://doi.org/10.3389/feduc.2026.1872630) — DOI: 10.3389/feduc.2026.1872630
 - [Knowing Is Not Enough: Perceived Familiarity with Generative AI, Support Needs, and Critical–Responsible Orientation Among Higher Education Students](https://doi.org/10.3390/educsci16081259) — DOI: 10.3390/educsci16081259
 - [Enhancing Assessment Through AI: Practical Strategies and Implications](https://doi.org/10.1007/s10758-026-10012-9) — DOI: 10.1007/s10758-026-10012-9
-- [When leadership becomes epistemic: paradoxes of educational leadership in AI-mediated systems](https://doi.org/10.3389/feduc.2026.1919644) — DOI: 10.3389/feduc.2026.1919644
 - [Predicting Student Outcomes in Open High Schools Using Educational Data Mining](https://doi.org/10.19173/irrodl.v27i3.8858) — DOI: 10.19173/irrodl.v27i3.8858
-- [Lifelong learning in an AI-driven world: assistance, personalization and automation under scrutiny](https://doi.org/10.3389/feduc.2026.1916528) — DOI: 10.3389/feduc.2026.1916528
 - [Determining Accountability in AI-Assisted Scholarship: A Report and Recommendations](https://doi.org/10.19173/irrodl.v27i3.10083) — DOI: 10.19173/irrodl.v27i3.10083
-- [Strategic leadership for ethical AI integration in higher education: a systematic review of challenges and opportunities](https://doi.org/10.3389/feduc.2026.1906579) — DOI: 10.3389/feduc.2026.1906579
-- [A context-sensitive scale for assessing GenAI-contextualized acceptance in conservation-related architectural education: development and initial validation](https://doi.org/10.3389/feduc.2026.1861972) — DOI: 10.3389/feduc.2026.1861972
 - [The Generative AI Divide on X: Themes, Frames, and Discursive Shifts in High-Visibility Posts](https://doi.org/10.55982/openpraxis.18.3.1218) — DOI: 10.55982/openpraxis.18.3.1218
 - [The Algorithmic Turn in K-12 Online and Blended Learning: Is AI a Pedagogical Mirage or a New Foundation for Student Agency?](https://doi.org/10.55982/openpraxis.18.3.1378) — DOI: 10.55982/openpraxis.18.3.1378
 - [Leveraging Onto-Epistemic Heterogeneity for “Outward” Exploration: Cultivating Critical AI Awareness in the ELA Classroom](https://doi.org/10.1080/10508406.2026.2686084) — DOI: 10.1080/10508406.2026.2686084

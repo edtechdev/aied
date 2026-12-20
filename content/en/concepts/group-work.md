@@ -1,7 +1,7 @@
 ---
 title: Group Work
 created: "2026-09-10T05:34:38-04:00"
-updated: "2026-12-19T10:05:25-05:00"
+updated: "2026-12-20T17:16:11-05:00"
 type: concept
 foundations: [agency]
 pedagogy: [collaborative-learning]
@@ -25,8 +25,12 @@ ai_assist:
     role: revision
     date: "2026-12-19"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-20"
+    agent: hermes-agent
 connected_concepts: [pedagogical-patterns, ai-education, collaborative-learning, assessment, peer-assessment, academic-integrity, agency, authentic-assessment, ai-use-disclosure, higher-ed, teacher-education, formative-assessment, student-engagement, learning-design, problem-based-learning, sociocultural-learning]
-connected_articles: [nixon-social-cost-ai-teammate-2026, chen-zou-genai-group-assessment-agency-2026, jin-emergent-learner-agency-implicit-hai-2026, genai-counter-learner-groupthink-2025, xu-genai-collaborative-space-2026, hao-human-ai-collaborative-problem-solving-cognition, golrang-propact-pair-programming-2026, spritz-ai-disciplinary-mediation-student-teams-2026, oppenheimer-llms-collaborative-learning-partners-2026, polished-artifacts-fragile-engagement-2026, breideband-community-builder-cobi-2026, niari-ai-pedagogical-mediator-collaborative-learning, neurodivergent-computing-students, academic-league-of-ai-2026, teacher-student-agency-orchestration, dollinger-equitable-assessment-ai-2026, ethics-training-agents-group-ethics-discussion-2026, rothwell-ai-interpersonal-skills-undergraduate-teams-2026]
+connected_articles: [nixon-social-cost-ai-teammate-2026, chen-zou-genai-group-assessment-agency-2026, jin-emergent-learner-agency-implicit-hai-2026, genai-counter-learner-groupthink-2025, xu-genai-collaborative-space-2026, hao-human-ai-collaborative-problem-solving-cognition, golrang-propact-pair-programming-2026, spritz-ai-disciplinary-mediation-student-teams-2026, oppenheimer-llms-collaborative-learning-partners-2026, polished-artifacts-fragile-engagement-2026, breideband-community-builder-cobi-2026, niari-ai-pedagogical-mediator-collaborative-learning, neurodivergent-computing-students, academic-league-of-ai-2026, teacher-student-agency-orchestration, dollinger-equitable-assessment-ai-2026, ethics-training-agents-group-ethics-discussion-2026, rothwell-ai-interpersonal-skills-undergraduate-teams-2026, elkhodr-assurance-design-embedding-sage-defend-2026]
 ---
 
 > **Group work** — learning and graded work produced by a team rather than an individual, used to develop collaboration, communication, and shared responsibility while also generating an outcome and often a grade for each member. It sits where [[assessment|assessment design]] and [[collaborative-learning|collaborative learning]] meet, and it inherits the tensions of both: free-riding and social loafing, unequal contributions, conflict avoidance, and the difficulty of attributing a collective product to individual learning. [[generative-ai|Generative AI]] intensifies these because teams must now negotiate whose and what kind of AI [[student-engagement|engagement]] counts as acceptable — a negotiation that [[agency|agency]] [[research-methods-aied|research]] shows can resolve in opposite directions within a single cohort, and that [[agentic-ai|AI agents]] joining the group can themselves reshape.
@@ -94,6 +98,8 @@ A second line of research treats AI as a participant rather than a tool, and its
 ### The epistemic risk of polished output
 
 [[polished-artifacts-fragile-engagement-2026|Cress and Kimmerle]] conceptualizes the risk of reduced epistemic effort when learners use AI to produce polished knowledge artifacts — [[automation-bias|automation bias]] on the social-cognitive side and epistemic closure induced by the finished artifact on the other. The remedy is to structure AI as an argumentative partner or challenger that preserves conflict. The counterpoint comes from [[oppenheimer-llms-collaborative-learning-partners-2026|Oppenheimer et al.]], who found that when LLMs act as critique partners and students actively rebut their claims, learners behave as critical consumers who preserve rather than [[cognitive-surrender|surrender]] the cognitive conflict of critique. The difference between an answer-giving teammate and a challenging partner is what determines whether group work with AI builds or bypasses thinking.
+
+[[elkhodr-assurance-design-embedding-sage-defend-2026|Elkhodr and Gide (2026)]] propose a format-agnostic assurance checkpoint for that risk. In the SAGE framework, the Defend step requires direct demonstration of reasoning, with challenge matched to the outcome rather than to the artifact, because process logs and declarations cannot establish ownership of a group submission. The proposal is conceptual and draws on three unit-level implementations, but it names the design consequence of that warning: if the group's reasoning leaves no trace in the deliverable, assurance has to be built into the assessment sequence rather than recovered after submission.
 
 ### Classroom-level, non-evaluative support
 
