@@ -1,7 +1,7 @@
 ---
 title: Longitudinal Research
 created: "2026-11-12T14:28:00-05:00"
-updated: "2026-12-15T07:57:47-05:00"
+updated: "2026-12-20T06:04:47-05:00"
 type: concept
 research_method: [literature review]
 confidence: high
@@ -20,9 +20,13 @@ ai_assist:
     role: revision
     date: "2026-12-15"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-20"
+    agent: hermes-agent
 reviewed_by: [editor]
 connected_concepts: [research-methods-aied, quantitative-research, qualitative-research, mixed-methods-research, rct, design-based-research, learning-analytics, self-report-measures, limitations-in-aied-research, interpreting-and-applying-aied-research, developmental-psychology, self-regulated-learning, student-engagement]
-connected_articles: [ai-feedback-literacy-agentic-engagement-panel-2026, zhang-tang-ai-music-classroom-engagement-longitudinal-2026, longitudinal-ai-usage-ethics-policy-teacher-education-2026, song-genai-learning-partner-srl-over-time-2026, melanou-genai-learning-dynamics-longitudinal-2026, ai-lms-middle-school-longitudinal]
+connected_articles: [ai-feedback-literacy-agentic-engagement-panel-2026, zhang-tang-ai-music-classroom-engagement-longitudinal-2026, longitudinal-ai-usage-ethics-policy-teacher-education-2026, song-genai-learning-partner-srl-over-time-2026, melanou-genai-learning-dynamics-longitudinal-2026, ai-lms-middle-school-longitudinal, ribeiro-da-silva-junior-physioexercise-gpt-2026]
 ---
 
 > **Longitudinal research** — designs that measure the same units repeatedly over time, so that change *within* a person, class or institution can be separated from differences *between* them. In [[ai-education|AI in education]], longitudinal work is what turns claims about adoption, skill growth and engagement from snapshots into trajectories: four semesters of teacher-education surveys showing [[generative-ai|GenAI]] use rising, a semester of self-regulation data showing [[metacognition|metacognitive]] knowledge falling under [[assessment|assessment]] pressure, five waves of engagement data whose slopes move together. Its value is not that it measures more, but that it can ask a question a single measurement cannot answer: what is changing, for whom, and at what rate.
@@ -106,6 +110,8 @@ Researchers can keep two claims apart in their own writing. Temporal ordering su
 ## What longitudinal designs cannot do
 
 They do not establish causation on their own. Temporal ordering is necessary but not sufficient: an unmeasured variable that changes on the same schedule (a new assessment regime, a curriculum reform, a cohort effect) can produce the same pattern. They are expensive in participant time, which caps sample sizes and often forces self-report. And a term is short: developmental questions, in the sense [[developmental-psychology|developmental psychology]] uses the term, need years, and almost nothing in this literature spans them.
+
+Measurement without linkage is a further limit: a four-wave follow-up of 64 students could not fit a trajectory because participant-level responses were unavailable, so its time points remained separate contrasts ([[ribeiro-da-silva-junior-physioexercise-gpt-2026|Ribeiro Da Silva Junior et al., 2026]]). Repeated waves only license a trajectory when the records can be matched across them.
 
 ## How it appears in the research
 

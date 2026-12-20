@@ -1,7 +1,7 @@
 ---
 title: Secondary Education
 created: "2026-11-15T00:10:00-05:00"
-updated: "2026-12-16T08:25:18-05:00"
+updated: "2026-12-20T06:04:47-05:00"
 type: concept
 pedagogy: [help-seeking, student-engagement, self-regulated-learning, metacognition]
 technology: [generative-ai, intelligent-tutoring, llm]
@@ -30,8 +30,12 @@ ai_assist:
     role: revision
     date: "2026-12-16"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-20"
+    agent: hermes-agent
 connected_concepts: [k-12, primary-education, undergraduate-education, intelligent-tutoring, academic-integrity, ai-detection, automated-assessment, assessment-validity, ai-literacy, help-seeking]
-connected_articles: [one-click-away-khanmigo-two-year-school-experiment-2026, ai-tutoring-micro-rct-gcse-science-2026, leite-its-k12-meta-analysis-2025, ai-supported-instruction-stem-meta-analysis-2026, genai-learning-motivation-meta-analysis-2026, kreijkes-llm-note-taking-reading-comprehension-2026, jansen-argumentative-writing-feedback-receptivity-2026, chang-shared-epistemic-agency-gai-scientific-writing-2026, clerc-ai-literacy-workshop-llm-regulation-2026, cuenca-rodriguez-genai-use-caution-trajectories-2026, schaller-ai-text-detection-authentic-writing-2026, chan-rethinking-aigiarism-secondary-integrity-2026, ai-marking-accuracy-gcse-physics-2026, porcaro-ai-grading-benchmark-2026, wu-genai-scientific-literacy-china-2026, student-motivation-need-satisfaction-genai-sdt-2026, perez-montesdeoca-genai-secondary-systematic-review-2026, wu-genai-secondary-innovation-digital-literacy-2026, zhang-ai-learning-tools-tpb-high-school-2026, schicchi-high-school-genai-attitudes-scale-2026, torres-peralta-perceived-learning-engagement-homework-2026, cho-chatgpt-high-school-gpa-2025, donate-beby-ai-literacy-academic-ai-use-secondary-2027, vals-ai-teen-conversation-safety-2026, nagata-ai-chatbot-cognitive-outcomes-adolescents-2026, worden-llm-hints-math-feedback-2026]
+connected_articles: [one-click-away-khanmigo-two-year-school-experiment-2026, ai-tutoring-micro-rct-gcse-science-2026, leite-its-k12-meta-analysis-2025, ai-supported-instruction-stem-meta-analysis-2026, genai-learning-motivation-meta-analysis-2026, kreijkes-llm-note-taking-reading-comprehension-2026, jansen-argumentative-writing-feedback-receptivity-2026, chang-shared-epistemic-agency-gai-scientific-writing-2026, clerc-ai-literacy-workshop-llm-regulation-2026, cuenca-rodriguez-genai-use-caution-trajectories-2026, schaller-ai-text-detection-authentic-writing-2026, chan-rethinking-aigiarism-secondary-integrity-2026, ai-marking-accuracy-gcse-physics-2026, porcaro-ai-grading-benchmark-2026, wu-genai-scientific-literacy-china-2026, student-motivation-need-satisfaction-genai-sdt-2026, perez-montesdeoca-genai-secondary-systematic-review-2026, wu-genai-secondary-innovation-digital-literacy-2026, zhang-ai-learning-tools-tpb-high-school-2026, schicchi-high-school-genai-attitudes-scale-2026, torres-peralta-perceived-learning-engagement-homework-2026, cho-chatgpt-high-school-gpa-2025, donate-beby-ai-literacy-academic-ai-use-secondary-2027, vals-ai-teen-conversation-safety-2026, nagata-ai-chatbot-cognitive-outcomes-adolescents-2026, worden-llm-hints-math-feedback-2026, bueie-high-school-students-genai-writing-beliefs-2026]
 connected_resources: [ai-ready-learning-pathways]
 ---
 
@@ -94,6 +98,8 @@ The same students adopt fastest. In Switzerland, 84% of 14–19-year-olds report
 ## The adoption–evidence mismatch and assessment redesign
 
 Use at this tier is near-universal; the evidence is mostly a description of it. [[perez-montesdeoca-genai-secondary-systematic-review-2026|Pérez-Montesdeoca et al. (2026)]] synthesized 33 studies: 26 described how the technology was used against 7 that examined student change, and only 21 collected original classroom data. Nearly all were teacher-initiated and run in isolation, which is the pattern the 84% adoption figure hides — individual teachers experimenting, not departments redesigning.
+
+Reported use for schoolwork ran from 44.2% to 92.0% across four annual cohorts of 2,722 Norwegian high school students, while belief in GenAI's value for writing stayed below the midpoint and openness to it for writing fell in the later cohorts ([[bueie-high-school-students-genai-writing-beliefs-2026|Bueie et al., 2026]]). Only 55.3% of the final cohort felt well acquainted with how GenAI works, and yearly new samples make the trend a population shift rather than any student's change.
 
 What the review does establish is conditional. Feedback was the strongest application, with tailored vocabulary feedback nearly doubling scores in one included study, while full delegation narrowed learning and comparing or rejecting output deepened it. Accuracy tracked task difficulty rather than subject: BingChat and Bard reached 92.11% on basic biology questions, every tool fell below 20% on higher-order items, and automated grading reached 50.8% agreement with human evaluators. Survey work points at depth rather than dosage, since [[wu-genai-secondary-innovation-digital-literacy-2026|Wu and Zhang (2025)]] found depth of use tracked self-rated innovation capability while frequency did not, in a cross-sectional design where the paths restate the correlations.
 

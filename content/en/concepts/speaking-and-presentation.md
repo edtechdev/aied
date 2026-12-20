@@ -1,7 +1,7 @@
 ---
 title: "Speaking and Presentation"
 created: "2026-12-11T13:57:27-05:00"
-updated: "2026-12-15T07:57:47-05:00"
+updated: "2026-12-20T06:04:47-05:00"
 type: concept
 foundations: [ai-literacy]
 pedagogy: [scaffolding]
@@ -10,7 +10,7 @@ discipline: []
 level: [higher ed]
 audience: [instructors, curriculum designers]
 connected_concepts: [oral-assessment, speech-and-voice-technologies, language-learning, feedback, rubrics, assessment, ai-literacy, anxiety-and-stress, self-efficacy, higher-ed]
-connected_articles: [automated-presentation-coaching, aissa-slides-analysis, multimodal-affective-its-presentation, kuhail-great-debaters-ai-facilitators-2026, petricini-ai-literacy-communication-equity-2026, ai-speaking-practice-communicative-readiness-2026, zou-continuance-intention-speaking-practice-ai-2026, sutama-chatgpt-eportfolio-speaking-2026, ai-supported-oral-assessment-tvet-2026]
+connected_articles: [automated-presentation-coaching, aissa-slides-analysis, multimodal-affective-its-presentation, kuhail-great-debaters-ai-facilitators-2026, petricini-ai-literacy-communication-equity-2026, ai-speaking-practice-communicative-readiness-2026, zou-continuance-intention-speaking-practice-ai-2026, sutama-chatgpt-eportfolio-speaking-2026, ai-supported-oral-assessment-tvet-2026, chen-communicative-readiness-llm-language-teaching-2026]
 confidence: medium
 contributors: [editor]
 reviewed_by: [editor]
@@ -22,6 +22,10 @@ ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1214
     role: revision
     date: "2026-12-15"
+    agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-20"
     agent: hermes-agent
 
 ---
@@ -73,6 +77,8 @@ Anxiety is the third thread, and it is not a proxy for competence. Lower anxiety
 ## Where the evidence is thin
 
 Almost nothing here observes a real audience. The rehearsal studies measure intentions and [[self-report-measures|self-report]]; the coaching studies measure scored recordings, not later performance in a room; the moderation study measures ratings of a session. Speaking is the one communication skill where the outcome of interest — how a person does in front of people — is expensive to capture, and the field has largely not paid that cost.
+
+The constructs between rehearsal and room are also unnamed: willingness to speak with an AI partner, willingness to rehearse toward an identifiable human task, and willingness with people afterward are separate constructs rather than stages, and only the middle one is proposed to carry rehearsal into the room ([[chen-communicative-readiness-llm-language-teaching-2026|Chen and Faya-Ornia, 2026]]). Until that orientation is measured against willingness to rehearse without AI, a rise in AI-directed comfort cannot be read as preparation.
 
 The classroom evidence is also thin on transfer. One speech course, one instructor, four sections. The presentation-coaching survey finds content-level feedback rare across the whole field. And no study here follows a student from a coached rehearsal into a graded presentation and then into a professional setting.
 

@@ -7,7 +7,7 @@
 > **Scope of this file:** it lists work in progress only — articles whose full text is still being sought, and pages waiting on a source before their practice and limitations sections can be written. Candidates appear here only while they are being pursued, and no outcome is recorded; items judged unsuitable for the knowledge base are tracked outside this repository.
 
 **Last updated:** 2026-12-20
-**Total backlog:** 7 articles awaiting a full text · 767 candidates ranked for a later run · 52 truncated source texts awaiting PDFs · 19 pages awaiting a full text before their practice and limitations sections can be written
+**Total backlog:** 7 articles awaiting a full text · 755 candidates ranked for a later run · 52 truncated source texts awaiting PDFs · 19 pages awaiting a full text before their practice and limitations sections can be written
 
 ## Awaiting full text
 
@@ -56,18 +56,6 @@ pages still need a PDF supplied. They are left intact rather than being declined
 
 Open-access candidates from the 2026-12-20 Meet2Learn scan, screened against the wiki and the existing backlog. All 773 new candidates are queued here; no per-run cap limits how many may be added to the backlog.
 
-- [Research on the development of AI literacy among Chinese-major teachers in Thailand amid the AI era: a case study of Kasetsart University](https://doi.org/10.3389/feduc.2026.2000701) — DOI: 10.3389/feduc.2026.2000701
-- [Bottleneck skills in the age of AI: a classification criterion for curricular design in higher education](https://doi.org/10.3389/frai.2026.1969125) — DOI: 10.3389/frai.2026.1969125
-- [Generative AI and mathematical modeling among pre-service teachers: a mini review of emerging empirical research](https://doi.org/10.3389/feduc.2026.2058979) — DOI: 10.3389/feduc.2026.2058979
-- [From consensus to contestability: evidence-bounded artificial intelligence for special educational needs casework in England](https://doi.org/10.3389/feduc.2026.1992767) — DOI: 10.3389/feduc.2026.1992767
-- [Beyond access: a psychological perspective on structural constraints, perceived support, and frequency of generative artificial intelligence use in Lebanese higher education](https://doi.org/10.3389/feduc.2026.2032532) — DOI: 10.3389/feduc.2026.2032532
-- [Exploring the Influence of Generative Artificial Intelligence on Textual Complexity in an Academic Writing Task Within a Virtual Forum](https://doi.org/10.19173/irrodl.v27i4.9540) — DOI: 10.19173/irrodl.v27i4.9540
-- [From AI interaction to human communication: a communicative readiness framework for LLM-mediated language teaching](https://doi.org/10.3389/frai.2026.1964574) — DOI: 10.3389/frai.2026.1964574
-- [High school students' use and beliefs about generative artificial intelligence and writing: from 2023 to 2026](https://doi.org/10.3389/feduc.2026.1965704) — DOI: 10.3389/feduc.2026.1965704
-- [From Access to Practice: Faculty and Student Experiences with an AI-Powered Generative Practice Interview Trainer](https://doi.org/10.3390/educsci16122068) — DOI: 10.3390/educsci16122068
-- [What encourages nurses’ continuance intention of AI-powered chatbots and learning performance?](https://doi.org/10.24059/olj.v30i4.5414) — DOI: 10.24059/olj.v30i4.5414
-- [PhysioExercise GPT in exercise physiology education: cognitive-level performance and 6-month follow-up in a previously studied cohort](https://doi.org/10.3389/frai.2026.2002139) — DOI: 10.3389/frai.2026.2002139
-- [AI or not AI: A mixed-methods study of pre-service teachers’ decisions and motivations for AI adoption](https://doi.org/10.24059/olj.v30i4.5341) — DOI: 10.24059/olj.v30i4.5341
 - [A pedagogical framework for generative AI–enabled digital storytelling for game: Case study in higher education](https://doi.org/10.58459/rptel.2027.22037) — DOI: 10.58459/rptel.2027.22037
 - [Structural model of artificial intelligence, organizational management, and institutional innovation in universities](https://doi.org/10.3389/feduc.2026.2010646) — DOI: 10.3389/feduc.2026.2010646
 - [Structuring Generative Possibilities: Narrative Scaffolding and Human-AI Co-Agency in a Multimodal Design Workshop](https://doi.org/10.3390/computers15120877) — DOI: 10.3390/computers15120877

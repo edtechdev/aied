@@ -1,7 +1,7 @@
 ---
 title: Career Development and Readiness
 created: "2026-08-25T07:46:00-04:00"
-updated: "2026-12-18T09:44:42-05:00"
+updated: "2026-12-20T06:04:47-05:00"
 type: concept
 foundations: [ai-literacy]
 pedagogy: [anxiety-and-stress, professional-training]
@@ -9,7 +9,7 @@ level: [higher ed, adult learning]
 confidence: high
 reviewed_by: [editor]
 connected_concepts: [professional-training, ai-literacy, self-efficacy, motivation, anxiety-and-stress, higher-ed, student-experience, well-being, student-support-and-success]
-connected_articles: [ai-free-gates-engineering-students-india-2026, boyd-swan-employer-responses-genai-2026, ai-literacy-graduate-employability-2026, mccorkle-aligned-genai-course-policy-2025, wang-career-adapt-abilities-ai-anxiety-english-2026, ai-literacy-career-adaptability-business-2026, calle-martinez-chatgpt-employability-soft-skills-2026, ithaka-sr-ai-skills-college-graduates-2026, workforce-readiness-smart-manufacturing-wrl-2026, ai-engineering-computing-workforce-grey-literature-2026, post-covid-ict-career-aspirations, kim-ai-anxiety-comprehensive-analysis, duan-ai-anxiety-career-decisions-college-2026, ustun-ai-anxiety-job-finding-anxiety-2026, dag-ai-perceptions-career-anxiety-health-2026, ai-attitude-latent-profiles-career-development-2026, sadik-ai-ready-engineering-talent-faculty-2026, kong-ai-employability-cognitive-engagement-2026, nyale-ai-integrated-workplaces-digital-capability-2026, lu-career-cognitions-genai-exploration-2026, meletiadou-ai-interview-agents-employability-2026, jiang-ai-literacy-career-readiness-2026]
+connected_articles: [ai-free-gates-engineering-students-india-2026, boyd-swan-employer-responses-genai-2026, ai-literacy-graduate-employability-2026, mccorkle-aligned-genai-course-policy-2025, wang-career-adapt-abilities-ai-anxiety-english-2026, ai-literacy-career-adaptability-business-2026, calle-martinez-chatgpt-employability-soft-skills-2026, ithaka-sr-ai-skills-college-graduates-2026, workforce-readiness-smart-manufacturing-wrl-2026, ai-engineering-computing-workforce-grey-literature-2026, post-covid-ict-career-aspirations, kim-ai-anxiety-comprehensive-analysis, duan-ai-anxiety-career-decisions-college-2026, ustun-ai-anxiety-job-finding-anxiety-2026, dag-ai-perceptions-career-anxiety-health-2026, ai-attitude-latent-profiles-career-development-2026, sadik-ai-ready-engineering-talent-faculty-2026, kong-ai-employability-cognitive-engagement-2026, nyale-ai-integrated-workplaces-digital-capability-2026, lu-career-cognitions-genai-exploration-2026, meletiadou-ai-interview-agents-employability-2026, jiang-ai-literacy-career-readiness-2026, watson-generative-practice-interview-trainer-2026]
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
     role: revision
@@ -22,6 +22,10 @@ ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1214
     role: revision
     date: "2026-12-18"
+    agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-20"
     agent: hermes-agent
 
 ---
@@ -65,6 +69,7 @@ Readiness claims that ignore [[deskilling|deskilling]] can outlive the skills th
 - Part of readiness is a performance that can be bought: the spoken technical interview is a hiring gate, and human coaching for it costs \$150-\$300 per hour, which prices rehearsal out for most students while coding platforms train algorithms in silence. A [[agentic-ai|multi-agent]] rehearsal platform is therefore framed as an equity measure, though the evidence is a 30-minute laboratory study of [[usability-research|usability]] and stress rather than of hiring outcomes ([[fernando-multi-agent-scaffolding-articulation-gap-2026|Fernando, 2026]]).
 
 - **Rehearsal with an AI interview agent was valued as preparation, not replacement.** Across 952 reflective diaries from 136 business students in Vietnam and Türkiye, [[meletiadou-ai-interview-agents-employability-2026|Meletiadou (2026)]] found repeated practice and [[feedback|feedback]] prominent, while 72.1% of diaries named the limits of simulation and the continuing value of a human interview.
+- AI interview rehearsal also grades a particular professional style: a generative mock-interview bot rated answers with concrete examples, explained reasoning and measurable outcomes above relational or caregiving experience, teaching those conventions only implicitly ([[watson-generative-practice-interview-trainer-2026|Watson et al., 2026]]). Students unfamiliar with them must infer the standard during the interview rather than before it.
 
 ## Career readiness as a protective and developmental goal
 
