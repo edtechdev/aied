@@ -7,7 +7,7 @@
 > **Scope of this file:** it lists work in progress only — articles whose full text is still being sought, and pages waiting on a source before their practice and limitations sections can be written. Candidates appear here only while they are being pursued, and no outcome is recorded; items judged unsuitable for the knowledge base are tracked outside this repository.
 
 **Last updated:** 2026-12-20
-**Total backlog:** 7 articles awaiting a full text · 499 candidates ranked for a later run · 52 truncated source texts awaiting PDFs · 19 pages awaiting a full text before their practice and limitations sections can be written
+**Total backlog:** 7 articles awaiting a full text · 489 candidates ranked for a later run · 52 truncated source texts awaiting PDFs · 19 pages awaiting a full text before their practice and limitations sections can be written
 
 ## Awaiting full text
 
@@ -54,7 +54,7 @@ pages still need a PDF supplied. They are left intact rather than being declined
 
 ## Ranked for a later run — 2026-12-20 (open-access scan)
 
-Open-access candidates from the 2026-12-20 scan, screened against the wiki and the existing backlog. All 506 candidates are queued here; no per-run cap limits how many may be added to the backlog.
+Open-access candidates from the 2026-12-20 scan, screened against the wiki and the existing backlog. All 496 candidates are queued here; no per-run cap limits how many may be added to the backlog.
 
 - [Automated scoring of constructed responses: BERT performance on near- and far-transfer biochemistry problems](https://doi.org/10.1007/s10956-026-10362-0) — DOI: 10.1007/s10956-026-10362-0
 - [Developing computational thinking in teacher education: a brief experience with coding, robotics, and machine learning](https://doi.org/10.1007/s11423-026-10744-6) — DOI: 10.1007/s11423-026-10744-6
@@ -134,20 +134,10 @@ Open-access candidates from the 2026-12-20 scan, screened against the wiki and t
 - [AI self-efficacy and anxiety among university teachers](https://doi.org/10.1038/s41598-026-59141-2) — DOI: 10.1038/s41598-026-59141-2
 - [Revisiting the Ethical Boundaries and Disclosure Practices of AI-infused Academic Writing: a Scopus-based Bibliometric Analysis](https://doi.org/10.1007/s10805-026-09753-0) — DOI: 10.1007/s10805-026-09753-0
 - [Learners’ priority criteria for evaluating data-driven learning tools: An analytic hierarchy process study with traditional and GenAI-based concordancers](https://doi.org/10.1017/s0958344026100512) — DOI: 10.1017/s0958344026100512
-- [From AI assistance to pedagogical reflection: a rubric-mediated model for generative AI in teacher education](https://doi.org/10.3389/feduc.2026.1859688) — DOI: 10.3389/feduc.2026.1859688
 - [Lightening the load: Effects of AI agent generated humor and question-asking type on cognitive load and learning in online instruction](https://doi.org/10.58459/rptel.2027.22019) — DOI: 10.58459/rptel.2027.22019
 - [Language learners’ social media engagement, autonomy, and algorithmic awareness](https://doi.org/10.58459/rptel.2027.22020) — DOI: 10.58459/rptel.2027.22020
-- [AI as ethical and pedagogical mediator in initial teacher education: a case study](https://doi.org/10.3389/feduc.2026.1779383) — DOI: 10.3389/feduc.2026.1779383
 - [Redefining and measuring student agency in AI-assisted learning: Development and validation of the agentic engagement with AI (AE-AI) scale](https://doi.org/10.1016/j.compedu.2026.105687) — DOI: 10.1016/j.compedu.2026.105687
-- [Knowledge graphs as pedagogical bridges for symbolic reasoning in hybrid AI systems: a perspective](https://doi.org/10.3389/frai.2026.1739692) — DOI: 10.3389/frai.2026.1739692
-- [AI-generated feedback on student solutions to graphical problems in kinematics and dynamics](https://doi.org/10.3389/feduc.2026.1769356) — DOI: 10.3389/feduc.2026.1769356
 - [Sentiment Differences in Resolving Moral Dilemmas: An Analysis of Student Attitudes and Large Language Models](https://doi.org/10.1007/s10805-026-09746-z) — DOI: 10.1007/s10805-026-09746-z
-- [Exploring college educators’ behavioral intentions towards ChatGPT: a UTAUT2 framework analysis](https://doi.org/10.3389/feduc.2026.1824013) — DOI: 10.3389/feduc.2026.1824013
-- [Perceptions of how AI has changed teaching, learning, and leading in K-12 schools: insights from award-winning principals](https://doi.org/10.3389/feduc.2026.1854863) — DOI: 10.3389/feduc.2026.1854863
-- [Implementing generative AI in fashion design curriculum](https://doi.org/10.3389/feduc.2026.1824003) — DOI: 10.3389/feduc.2026.1824003
-- [Enhancing management education with AI: transformative impact, challenges and implications](https://doi.org/10.3389/feduc.2026.1766304) — DOI: 10.3389/feduc.2026.1766304
-- [EFFORT-AI: an effort-preserving module for cognitively aligned human-AI learning](https://doi.org/10.3389/feduc.2026.1849821) — DOI: 10.3389/feduc.2026.1849821
-- [Pre-service science teachers' adaptive pedagogical reasoning in AI-supported lesson plans: a case with chemical equilibrium](https://doi.org/10.3389/feduc.2026.1811975) — DOI: 10.3389/feduc.2026.1811975
 - [From algorithm to classroom: artificial intelligence as cultural event in language education — a conceptual analysis through the digital humanities](https://doi.org/10.3389/feduc.2026.1876290) — DOI: 10.3389/feduc.2026.1876290
 - [Evaluating a generative AI-based pitch simulation tool: a pilot study in entrepreneurial training](https://doi.org/10.3389/feduc.2026.1744984) — DOI: 10.3389/feduc.2026.1744984
 - [Digital scaffolding for minority language learners: a multi-stakeholder analysis of technology integration in the Chinese Mainland](https://doi.org/10.1007/s44436-026-00034-6) — DOI: 10.1007/s44436-026-00034-6
