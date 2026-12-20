@@ -1,7 +1,7 @@
 ---
 title: Theory of Planned Behavior
 created: "2026-11-28T14:35:00-05:00"
-updated: "2026-12-15T07:57:47-05:00"
+updated: "2026-12-20T06:42:07-05:00"
 type: concept
 technology: [generative-ai]
 assessment: [academic-integrity]
@@ -9,7 +9,7 @@ audience: [instructors, administrators, researchers]
 level: [higher ed, secondary]
 confidence: high
 connected_concepts: [technology-acceptance-model, motivation, academic-integrity, ai-misuse-learning-harm, self-efficacy, social-norms-ai-use, trust, student-ai-interaction, psychology-education, anxiety-and-stress]
-connected_articles: [gomargana-tpb-ethical-genai-use-indonesia-2026, zhang-ai-learning-tools-tpb-high-school-2026, liu-genai-truthful-declaration-tpb-deterrence-2026, genai-learning-procrastination-planned-behavior-2026, gonsalves-student-non-compliance-ai-declarations-2025, intentions-academic-misconduct-gait-2026, genai-chatgpt-adoption-ethics-students-2026, sheridan-teaching-academics-genai-plans-2026, xiong-teachers-ai-attitudes-chinese-higher-ed-2026, capability-decision-model-teacher-readiness-2026, feng-ai-literacy-psychological-dimensions-2026]
+connected_articles: [gomargana-tpb-ethical-genai-use-indonesia-2026, zhang-ai-learning-tools-tpb-high-school-2026, liu-genai-truthful-declaration-tpb-deterrence-2026, genai-learning-procrastination-planned-behavior-2026, gonsalves-student-non-compliance-ai-declarations-2025, intentions-academic-misconduct-gait-2026, genai-chatgpt-adoption-ethics-students-2026, sheridan-teaching-academics-genai-plans-2026, xiong-teachers-ai-attitudes-chinese-higher-ed-2026, capability-decision-model-teacher-readiness-2026, feng-ai-literacy-psychological-dimensions-2026, hoya-preservice-teachers-ai-usage-tam-2026]
 contributors: [editor]
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
@@ -19,6 +19,10 @@ ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1214
     role: revision
     date: "2026-12-15"
+    agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-20"
     agent: hermes-agent
 
 ---
@@ -61,6 +65,8 @@ The same separation shows up in disclosure research, where the behavior is what 
 ## Where the frame fits teacher practice
 
 The theory travels to adults as well as students. [[sheridan-teaching-academics-genai-plans-2026|Sheridan's study of teaching academics]] built its interview protocol from the theory directly, asking one question per construct about how GenAI would affect future teaching. [[xiong-teachers-ai-attitudes-chinese-higher-ed-2026|Xiong's analysis of teacher attitudes]] paired the model with the three-component attitude model to code interviews deductively before letting other patterns emerge.
+
+Among 909 pre-service teachers in Germany ([[hoya-preservice-teachers-ai-usage-tam-2026|Hoya et al., 2026]]), perceived usefulness, subjective norm and self-efficacy explained 71% of the intention to use AI in teaching, while intention and self-efficacy together explained only 26% of reported weekly use. Self-efficacy was the only belief that retained a direct association with use (0.17), with a further 0.13 carried through intention.
 
 Institutionally, the theory explains why capability programs underdeliver. [[capability-decision-model-teacher-readiness-2026|A capability-decision model of teacher readiness]] places capability upstream, informing attitude and perceived control, while the theory of planned behavior supplies the proximal pathway to intention and behavior. [[feng-ai-literacy-psychological-dimensions-2026|Feng's psychological account of AI literacy]] makes the same move from the other direction, recommending that literacy programs import the theory alongside UTAUT rather than treating a skills course as sufficient.
 

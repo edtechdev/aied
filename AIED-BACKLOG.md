@@ -7,7 +7,7 @@
 > **Scope of this file:** it lists work in progress only — articles whose full text is still being sought, and pages waiting on a source before their practice and limitations sections can be written. Candidates appear here only while they are being pursued, and no outcome is recorded; items judged unsuitable for the knowledge base are tracked outside this repository.
 
 **Last updated:** 2026-12-20
-**Total backlog:** 7 articles awaiting a full text · 755 candidates ranked for a later run · 52 truncated source texts awaiting PDFs · 19 pages awaiting a full text before their practice and limitations sections can be written
+**Total backlog:** 7 articles awaiting a full text · 745 candidates ranked for a later run · 52 truncated source texts awaiting PDFs · 19 pages awaiting a full text before their practice and limitations sections can be written
 
 ## Awaiting full text
 
@@ -56,16 +56,6 @@ pages still need a PDF supplied. They are left intact rather than being declined
 
 Open-access candidates from the 2026-12-20 Meet2Learn scan, screened against the wiki and the existing backlog. All 773 new candidates are queued here; no per-run cap limits how many may be added to the backlog.
 
-- [A pedagogical framework for generative AI–enabled digital storytelling for game: Case study in higher education](https://doi.org/10.58459/rptel.2027.22037) — DOI: 10.58459/rptel.2027.22037
-- [Structural model of artificial intelligence, organizational management, and institutional innovation in universities](https://doi.org/10.3389/feduc.2026.2010646) — DOI: 10.3389/feduc.2026.2010646
-- [Structuring Generative Possibilities: Narrative Scaffolding and Human-AI Co-Agency in a Multimodal Design Workshop](https://doi.org/10.3390/computers15120877) — DOI: 10.3390/computers15120877
-- [Researchers’ expectations of higher education teachers’ roles in AI-enhanced education by 2035](https://doi.org/10.1007/s10639-026-14200-z) — DOI: 10.1007/s10639-026-14200-z
-- [Knowledge structures and thematic evolution of AI-empowered theoretical education: a multi-database analysis using LDA and BERTopic (2016–2025)](https://doi.org/10.3389/feduc.2026.1989173) — DOI: 10.3389/feduc.2026.1989173
-- [Pre-service Teachers’ AI Usage: The Role of Perceived Usefulness, Subjective Norm, Behavioral Intention, and Self-Efficacy](https://doi.org/10.1007/s10758-026-10052-1) — DOI: 10.1007/s10758-026-10052-1
-- [Exploring digital transformation in the age of AI: insights from the University of Jordan](https://doi.org/10.3389/feduc.2026.1981850) — DOI: 10.3389/feduc.2026.1981850
-- [Embodied presence predicts academic achievement: a cross-dataset explainable machine learning analysis of student engagement behaviors](https://doi.org/10.3389/feduc.2026.2004151) — DOI: 10.3389/feduc.2026.2004151
-- [Artificial intelligence familiarity and use frequency are independently associated with artificial intelligence literacy among compulsory education teachers in Enshi Prefecture, China](https://doi.org/10.3389/feduc.2026.1960948) — DOI: 10.3389/feduc.2026.1960948
-- [Rethinking doctoral careers in an AI-reshaped academy](https://doi.org/10.1080/14703297.2026.2769320) — DOI: 10.1080/14703297.2026.2769320
 - [Responsibility drift in AI-assisted scholarship: a systemic hypothesis and its implications for researcher AI literacy](https://doi.org/10.3389/feduc.2026.2002658) — DOI: 10.3389/feduc.2026.2002658
 - [Learning Cannot Be Delegated: Why the Division of Cognitive Work Between Learners and Generative AI Should Shift Over Time](https://doi.org/10.1007/s11528-026-01240-y) — DOI: 10.1007/s11528-026-01240-y
 - [Utilizing a GPT-based exam assistant to support practice and assessment in higher education: an exploratory study on learner engagement and perceptions](https://doi.org/10.1007/s11423-026-10749-1) — DOI: 10.1007/s11423-026-10749-1

@@ -1,7 +1,7 @@
 ---
 title: Storytelling in Education
 created: "2026-08-13T18:49:42-04:00"
-updated: "2026-12-20T04:20:18-05:00"
+updated: "2026-12-20T06:42:07-05:00"
 type: concept
 pedagogy: [creativity, motivation, storytelling-in-education, student-engagement]
 technology: [educational-robotics]
@@ -10,11 +10,15 @@ level: [k 12]
 confidence: high
 reviewed_by: [editor]
 connected_concepts: [student-engagement, motivation, creativity, educational-robotics, language-learning, social-emotional-learning]
-connected_articles: [motibo-digital-storytelling-robots-motivation-2026, robobuddy-llm-social-robots-classroom-2025, icub-humanoid-storytelling-llm-hri-2025, remind-robot-mediated-roleplay-antibullying-2026, white-wu-robotics-ai-education-2026, ai-generated-interactive-fiction-education-2026, konca-preschool-genai-storytelling-ai-literacy-2026, palioura-storytelling-robotics-literature-2026]
+connected_articles: [motibo-digital-storytelling-robots-motivation-2026, robobuddy-llm-social-robots-classroom-2025, icub-humanoid-storytelling-llm-hri-2025, remind-robot-mediated-roleplay-antibullying-2026, white-wu-robotics-ai-education-2026, ai-generated-interactive-fiction-education-2026, konca-preschool-genai-storytelling-ai-literacy-2026, palioura-storytelling-robotics-literature-2026, cruz-genai-digital-storytelling-game-framework-2026]
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1214
     role: revision
     date: "2026-12-15"
+    agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-20"
     agent: hermes-agent
   - model: deepseek/deepseek-v4.1-flash-1214
     role: revision
@@ -50,6 +54,8 @@ Storytelling is grounded in [[motivation|motivation]], [[student-engagement|stud
 - **The story is the evaluative frame, not just the destination for the output.** In a Turkish preschool, 22 children built picture books with a teacher who wrote every image prompt. Their judgments of the generated images were about story fit — which of four candidates the class would keep, whether an extra object "like a pilot" belonged, whether an image was ugly because a requested flower was missing — set alongside plausibility judgments such as "a butterfly with glasses cannot be" ([[konca-preschool-genai-storytelling-ai-literacy-2026|Konca & Yigit-Gencten, 2026]]). Storytelling gave the class a reason to inspect outputs feature by feature, which is what made their reasoning about the tool visible at all.
 
 Storytelling connects to [[student-engagement|student engagement]], [[motivation|motivation]], [[creativity|creativity]], [[educational-robotics|educational robotics]], [[language-learning|language learning]], [[social-emotional-learning|social-emotional learning]], and [[educational-robotics|educational robotics]].
+
+In a six-week undergraduate game project, [[cruz-genai-digital-storytelling-game-framework-2026|Cruz and Araújo's (2026)]] AI-enabled digital storytelling framework confines the model at each phase to a named, documented function while the student fixes audience, constraints and the final cut. Requiring a rationale for every accepted or rejected suggestion and a human rewrite makes co-creation an inspectable sequence of prompts, responses and revisions rather than a claim of authorship.
 
 ## Implications for Practice
 

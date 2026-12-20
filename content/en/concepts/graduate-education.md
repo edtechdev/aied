@@ -1,7 +1,7 @@
 ---
 title: Graduate Education
 created: "2026-11-15T00:10:00-05:00"
-updated: "2026-12-15T07:57:47-05:00"
+updated: "2026-12-20T06:42:07-05:00"
 type: concept
 pedagogy: [professional-training, self-regulated-learning, scaffolding, metacognition, collaborative-learning]
 technology: [generative-ai, llm, simulation, intelligent-tutoring, learning-analytics]
@@ -18,8 +18,12 @@ ai_assist:
     role: revision
     date: "2026-12-15"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-20"
+    agent: hermes-agent
 connected_concepts: [academic-integrity, assessment-validity, ai-literacy, cognitive-offloading, evaluative-judgment, professional-training, medical-education, business-education, career-development-and-readiness, oral-assessment]
-connected_articles: [genai-medical-education-transformation-review-2026, packard-thinking-partner-framework-adult-learners-2026, issa-teamwork-framework-academic-integrity-2024, genai-dependence-research-creativity-2026, giancotti-data-provenance-health-ai-curricula-2026, ai-tutor-modality-randomized-field-experiment-2026, assigned-ai-preclass-student-engagement-2026, llm-grading-assistants-public-health-2026, genai-cognitive-offloading-learner-agency-review-2026, patrick-ai-higher-order-thinking-systematic-review-2025, morales-cevallos-ai-forensic-science-education-2026, luo-ai-readiness-graduate-research-self-efficacy-2026, guanilo-pareja-genai-doctoral-supervision-2026, chen-genai-self-directed-learning-graduate-seminar-2026, zaripova-genai-self-regulation-neuroai-competence-2026, idea-model-doctoral-education-genai-2026]
+connected_articles: [genai-medical-education-transformation-review-2026, packard-thinking-partner-framework-adult-learners-2026, issa-teamwork-framework-academic-integrity-2024, genai-dependence-research-creativity-2026, giancotti-data-provenance-health-ai-curricula-2026, ai-tutor-modality-randomized-field-experiment-2026, assigned-ai-preclass-student-engagement-2026, llm-grading-assistants-public-health-2026, genai-cognitive-offloading-learner-agency-review-2026, patrick-ai-higher-order-thinking-systematic-review-2025, morales-cevallos-ai-forensic-science-education-2026, luo-ai-readiness-graduate-research-self-efficacy-2026, guanilo-pareja-genai-doctoral-supervision-2026, chen-genai-self-directed-learning-graduate-seminar-2026, zaripova-genai-self-regulation-neuroai-competence-2026, idea-model-doctoral-education-genai-2026, puri-rethinking-doctoral-careers-ai-reshaped-academy-2026]
 ---
 
 > **Graduate Education** — advanced study after a bachelor's degree, in master's, doctoral, or professional programs, where candidates learn to frame questions, produce evidence, and defend their conclusions.
@@ -93,6 +97,8 @@ Inside programs, the more productive responses make the process observable. A fi
 ## Employability and AI literacy for future supervisors
 
 The employability literature is mostly a promise. A synthesis of 46 publications organizes the pathway from AI-supported learning to employment through cognitive engagement, [[self-efficacy]], and [[career-development-and-readiness|career adaptability]], then finds that almost everything measured sits at the proximal end: engagement, confidence, perceived employability. Few studies measured employment at all ([[kong-ai-employability-cognitive-engagement-2026]]).
+
+Among US doctorate recipients with definite employment commitments ([[puri-rethinking-doctoral-careers-ai-reshaped-academy-2026|Puri and Dubey, 2026]]), the share entering academe fell from 48 percent in 2001 to 36 percent in 2021, so non-academic careers are the majority destination rather than a fallback. As generative AI lowers the cost of routine execution, doctoral programs can treat those careers as designed outcomes and publish program-level destination data to applicants before enrollment.
 
 The literacy construct is better specified than it is measured. Zhi, Yang, and Huang interviewed 14 professors who supervise master's and doctoral students and derived five dimensions, from cognitive foundation and operational skills to [[critical-thinking|higher-order thinking]], metacognitive [[reflection|reflection]], and ethical responsibility. Their 15-item scale fit 308 graduate students, but each indicator is a single self-report item ([[zhi-modeling-measuring-graduate-genai-literacy-2026]]).
 
