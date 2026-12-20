@@ -82,37 +82,37 @@ export const offlineArtifacts: Record<string, Record<string, OfflineArtifact>> =
   "zh": {
     "epub": {
       "url": "https://github.com/edtechdev/aied/releases/download/offline-latest/aied.zh.epub",
-      "bytes": 4009256
+      "bytes": 4186993
     },
     "pdf": {
       "url": "https://github.com/edtechdev/aied/releases/download/offline-latest/aied.zh.pdf",
-      "bytes": 10135369
+      "bytes": 10509563
     },
     "llms": {
       "url": "https://github.com/edtechdev/aied/releases/download/offline-latest/llms.zh.txt",
-      "bytes": 183898
+      "bytes": 179479
     },
     "llmsConcepts": {
       "url": "https://github.com/edtechdev/aied/releases/download/offline-latest/llms.zh-concepts.txt",
-      "bytes": 5307535
+      "bytes": 5574569
     }
   },
   "zh-hant": {
     "epub": {
       "url": "https://github.com/edtechdev/aied/releases/download/offline-latest/aied.zh-hant.epub",
-      "bytes": 4007605
+      "bytes": 4185227
     },
     "pdf": {
       "url": "https://github.com/edtechdev/aied/releases/download/offline-latest/aied.zh-hant.pdf",
-      "bytes": 10247634
+      "bytes": 10674319
     },
     "llms": {
       "url": "https://github.com/edtechdev/aied/releases/download/offline-latest/llms.zh-hant.txt",
-      "bytes": 179749
+      "bytes": 175211
     },
     "llmsConcepts": {
       "url": "https://github.com/edtechdev/aied/releases/download/offline-latest/llms.zh-hant-concepts.txt",
-      "bytes": 5311342
+      "bytes": 5579324
     }
   },
   "de": {
