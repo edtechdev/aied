@@ -7,7 +7,7 @@ summary: "에이전트형 튜터링 프레임워크 DeepTutor의 오픈소스 �
 url: https://deeptutor.info/
 source_code: https://github.com/HKUDS/DeepTutor
 author: "HKU Data Intelligence Lab (HKUDS)"
-resource_type: [ai tutor, developer tool, collection of tools]
+resource_type: [ai tutor, developer tool, collection of tools, agent skill]
 access: [free]
 license: "Apache 2.0"
 last_verified: "2026-12-20"
