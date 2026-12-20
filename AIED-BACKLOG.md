@@ -7,7 +7,7 @@
 > **Scope of this file:** it lists work in progress only — articles whose full text is still being sought, and pages waiting on a source before their practice and limitations sections can be written. Candidates appear here only while they are being pursued, and no outcome is recorded; items judged unsuitable for the knowledge base are tracked outside this repository.
 
 **Last updated:** 2026-12-20
-**Total backlog:** 7 articles awaiting a full text · 539 candidates ranked for a later run · 52 truncated source texts awaiting PDFs · 19 pages awaiting a full text before their practice and limitations sections can be written
+**Total backlog:** 7 articles awaiting a full text · 529 candidates ranked for a later run · 52 truncated source texts awaiting PDFs · 19 pages awaiting a full text before their practice and limitations sections can be written
 
 ## Awaiting full text
 
@@ -54,7 +54,7 @@ pages still need a PDF supplied. They are left intact rather than being declined
 
 ## Ranked for a later run — 2026-12-20 (open-access scan)
 
-Open-access candidates from the 2026-12-20 scan, screened against the wiki and the existing backlog. All 546 candidates are queued here; no per-run cap limits how many may be added to the backlog.
+Open-access candidates from the 2026-12-20 scan, screened against the wiki and the existing backlog. All 536 candidates are queued here; no per-run cap limits how many may be added to the backlog.
 
 - [Automated scoring of constructed responses: BERT performance on near- and far-transfer biochemistry problems](https://doi.org/10.1007/s10956-026-10362-0) — DOI: 10.1007/s10956-026-10362-0
 - [Developing computational thinking in teacher education: a brief experience with coding, robotics, and machine learning](https://doi.org/10.1007/s11423-026-10744-6) — DOI: 10.1007/s11423-026-10744-6
@@ -115,28 +115,18 @@ Open-access candidates from the 2026-12-20 scan, screened against the wiki and t
 - [Development and Validation of AI Acceptance Scale (AI-AS) for Learners in Higher Education](https://doi.org/10.1007/s11528-026-01209-x) — DOI: 10.1007/s11528-026-01209-x
 - [Blending with AI: The role of student characteristics in blended learning personalisation](https://doi.org/10.14742/ajet.11510) — DOI: 10.14742/ajet.11510
 - [Socratic Mind: Impact of a Novel GenAI-Powered Formative Assessment Tool on Student Learning and Higher-Order Thinking](https://doi.org/10.1007/s10758-026-10007-6) — DOI: 10.1007/s10758-026-10007-6
-- [Optimisation of university instructors’ professional practice through AI agents: a systematic review](https://doi.org/10.3389/feduc.2026.1893124) — DOI: 10.3389/feduc.2026.1893124
 - [Beyond “Biased or Not”: Reliable Estimation of Algorithmic Bias in Learning Analytics](https://doi.org/10.18608/jla.2026.9001) — DOI: 10.18608/jla.2026.9001
 - [An Instrument for Human-Based Evaluation of GenAI Educational Alignment](https://doi.org/10.1007/s10758-026-10005-8) — DOI: 10.1007/s10758-026-10005-8
-- [Algorithmic scholarship and academic evaluation: governance misalignment in the age of generative AI](https://doi.org/10.3389/frai.2026.1862980) — DOI: 10.3389/frai.2026.1862980
 - [Why Teaching Resists Automation in an AI‑inundated Era: Human Judgment, Non‑modular Work, and the Limits of Delegation](https://doi.org/10.1007/s11528-026-01208-y) — DOI: 10.1007/s11528-026-01208-y
 - [Towards Iterative Authorship: CALD Students’ Reimagined Writing Identities Through GenAI-Assisted Writing](https://doi.org/10.3390/educsci16071092) — DOI: 10.3390/educsci16071092
-- [LLM use during exam preparation and student performance in university mathematics: a quantitative observational study](https://doi.org/10.3389/feduc.2026.1875391) — DOI: 10.3389/feduc.2026.1875391
-- [Exploring OpenClaw’s potential for adaptive, self-hosted educational AI](https://doi.org/10.3389/feduc.2026.1859178) — DOI: 10.3389/feduc.2026.1859178
-- [Artificial intelligence or the teacher? The effect of ChatGPT and teacher feedback on writing achievement in foreign language instruction](https://doi.org/10.3389/feduc.2026.1860972) — DOI: 10.3389/feduc.2026.1860972
-- [An epistemic-institutional artificial intelligence literacy framework for university educators](https://doi.org/10.3389/feduc.2026.1848737) — DOI: 10.3389/feduc.2026.1848737
 - [Beyond the hype: Decoding how generative AI shapes academic achievement in higher education](https://doi.org/10.14742/ajet.10395) — DOI: 10.14742/ajet.10395
 - [Readiness and adoption of generative AI in K-12 education: Perspectives from Australian teachers](https://doi.org/10.1007/s10639-026-14061-6) — DOI: 10.1007/s10639-026-14061-6
 - [Institutional alignment with TEQSA’s generative AI principles in Australian universities: A national document analysis with implications for ICT education](https://doi.org/10.14742/ajet.11001) — DOI: 10.14742/ajet.11001
 - [Student conceptions of generative artificial intelligence in early adolescence](https://doi.org/10.1007/s10639-026-14065-2) — DOI: 10.1007/s10639-026-14065-2
 - [Empowering student learning with generative AI: A self-determination perspective on adoption in tertiary education](https://doi.org/10.14742/ajet.11097) — DOI: 10.14742/ajet.11097
-- [AI literacy as contextual judgement: postgraduate researchers’ appropriateness judgements of generative AI use in a multilingual Chinese setting](https://doi.org/10.3389/feduc.2026.1886090) — DOI: 10.3389/feduc.2026.1886090
 - [A Taxonomy of Literacy Practices for Engaging with Artificial Intelligence: Reading and Writing in the Age of Generative AI](https://doi.org/10.1007/s11528-026-01205-1) — DOI: 10.1007/s11528-026-01205-1
-- [The AI Act and the future of STEM education in Europe: rethinking pedagogy, assessment, and teacher agency](https://doi.org/10.3389/feduc.2026.1845045) — DOI: 10.3389/feduc.2026.1845045
 - [Teachers’ emotions and perceptions related to ChatGPT](https://doi.org/10.1007/s10639-026-14074-1) — DOI: 10.1007/s10639-026-14074-1
 - [Role of Ethical Principles and AI Characteristics in Shaping Generative AI Use in Higher Education and Its Impact on Academic Performance](https://doi.org/10.1177/07356331261463140) — DOI: 10.1177/07356331261463140
-- [Artificial intelligence, automation, and the future of development studies: rethinking teaching, learning, and graduate employability](https://doi.org/10.3389/feduc.2026.1868968) — DOI: 10.3389/feduc.2026.1868968
-- [Artificial intelligence in higher education: assessing literacy for inclusive and diverse learning](https://doi.org/10.3389/feduc.2026.1846955) — DOI: 10.3389/feduc.2026.1846955
 - [AI-powered student support: a conceptual paper on ethical AI in education](https://doi.org/10.3389/feduc.2026.1801972) — DOI: 10.3389/feduc.2026.1801972
 - [“It’s my execution ground, yet my stage”: EFL teachers’ directed motivational currents in an AI-based teaching contest](https://doi.org/10.3389/feduc.2026.1772529) — DOI: 10.3389/feduc.2026.1772529
 - [Prevalence of AI chatbot usage and factors associated with AI dependency among medical faculty undergraduate students](https://doi.org/10.3389/feduc.2026.1750324) — DOI: 10.3389/feduc.2026.1750324
