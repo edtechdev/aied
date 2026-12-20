@@ -7,7 +7,7 @@
 > **Scope of this file:** it lists work in progress only — articles whose full text is still being sought, and pages waiting on a source before their practice and limitations sections can be written. Candidates appear here only while they are being pursued, and no outcome is recorded; items judged unsuitable for the knowledge base are tracked outside this repository.
 
 **Last updated:** 2026-12-20
-**Total backlog:** 7 articles awaiting a full text · 549 candidates ranked for a later run · 52 truncated source texts awaiting PDFs · 19 pages awaiting a full text before their practice and limitations sections can be written
+**Total backlog:** 7 articles awaiting a full text · 539 candidates ranked for a later run · 52 truncated source texts awaiting PDFs · 19 pages awaiting a full text before their practice and limitations sections can be written
 
 ## Awaiting full text
 
@@ -54,7 +54,7 @@ pages still need a PDF supplied. They are left intact rather than being declined
 
 ## Ranked for a later run — 2026-12-20 (open-access scan)
 
-Open-access candidates from the 2026-12-20 scan, screened against the wiki and the existing backlog. All 556 candidates are queued here; no per-run cap limits how many may be added to the backlog.
+Open-access candidates from the 2026-12-20 scan, screened against the wiki and the existing backlog. All 546 candidates are queued here; no per-run cap limits how many may be added to the backlog.
 
 - [Automated scoring of constructed responses: BERT performance on near- and far-transfer biochemistry problems](https://doi.org/10.1007/s10956-026-10362-0) — DOI: 10.1007/s10956-026-10362-0
 - [Developing computational thinking in teacher education: a brief experience with coding, robotics, and machine learning](https://doi.org/10.1007/s11423-026-10744-6) — DOI: 10.1007/s11423-026-10744-6
@@ -109,21 +109,11 @@ Open-access candidates from the 2026-12-20 scan, screened against the wiki and t
 - [Making Lectures Accessible: AI-Based Abstractive Summarisation for Video Content](https://doi.org/10.1007/s10758-026-10015-6) — DOI: 10.1007/s10758-026-10015-6
 - [AI-Assisted Analysis of PowerPoint Slides: A Methodological Approach to Decolonising Business Education](https://doi.org/10.1177/07356331261468611) — DOI: 10.1177/07356331261468611
 - [Impact of an educational robot-based intervention on second-graders computational thinking skills: experimental evaluation of the Irûmi program in Paraguay](https://doi.org/10.1007/s11423-026-10675-2) — DOI: 10.1007/s11423-026-10675-2
-- [Behavioural engagement patterns in an AI-powered student support chatbot: an exploratory learning analytics study](https://doi.org/10.3389/feduc.2026.1851891) — DOI: 10.3389/feduc.2026.1851891
 - [Understanding Pre-Service Vocational Teachers’ Perceptions of GenAI Using ChatGPT Through the Lens of Perceived Benefit](https://doi.org/10.1007/s10758-026-10016-5) — DOI: 10.1007/s10758-026-10016-5
-- [Designing AI-resilient assessment in higher education: a four-pillar conceptual framework](https://doi.org/10.3389/frai.2026.1841682) — DOI: 10.3389/frai.2026.1841682
-- [Sustainable AI governance in Islamic higher education: a maqāṣid-based framework aligning global standards with Saudi vision 2030](https://doi.org/10.3389/feduc.2026.1887316) — DOI: 10.3389/feduc.2026.1887316
-- [Multilingual Gen-AI simulations for social-emotional learning in teacher education: a cross-cultural pilot study](https://doi.org/10.3389/feduc.2026.1874639) — DOI: 10.3389/feduc.2026.1874639
-- [A model for diagnosing and preventing burnout in inclusive education teachers with elements of artificial intelligence](https://doi.org/10.3389/feduc.2026.1861982) — DOI: 10.3389/feduc.2026.1861982
-- [From experience to evidence: a human–AI conceptual model for assessing and credentialing lived learning](https://doi.org/10.3389/feduc.2026.1802418) — DOI: 10.3389/feduc.2026.1802418
 - [Fostering generative AI-supported self-regulated learning (GenAI-SRL) in informal digital language learning through literacy and interactions: A two-stage PLS-SEM-ANN approach](https://doi.org/10.1017/s0958344026100524) — DOI: 10.1017/s0958344026100524
-- [AI-embedded robotic learning in inclusive classrooms: analysis of adaptive scaffolding effects on mathematical reasoning](https://doi.org/10.3389/feduc.2026.1825175) — DOI: 10.3389/feduc.2026.1825175
 - [Evaluating the Effect of Generative AI-Assisted Debugging on Students’ Critical Thinking](https://doi.org/10.1007/s10758-026-09998-z) — DOI: 10.1007/s10758-026-09998-z
 - [Development and Validation of AI Acceptance Scale (AI-AS) for Learners in Higher Education](https://doi.org/10.1007/s11528-026-01209-x) — DOI: 10.1007/s11528-026-01209-x
 - [Blending with AI: The role of student characteristics in blended learning personalisation](https://doi.org/10.14742/ajet.11510) — DOI: 10.14742/ajet.11510
-- [AI in translation classrooms: examining student practices in Jordanian and Iraqi universities](https://doi.org/10.3389/feduc.2026.1828251) — DOI: 10.3389/feduc.2026.1828251
-- [What drives preservice teachers’ use of generative AI as instructional media? A structural and configurational analysis](https://doi.org/10.3389/frai.2026.1853130) — DOI: 10.3389/frai.2026.1853130
-- [A custom-configured large language model for Arabic academic feedback: a case study within the SSDEC curriculum](https://doi.org/10.3389/feduc.2026.1797327) — DOI: 10.3389/feduc.2026.1797327
 - [Socratic Mind: Impact of a Novel GenAI-Powered Formative Assessment Tool on Student Learning and Higher-Order Thinking](https://doi.org/10.1007/s10758-026-10007-6) — DOI: 10.1007/s10758-026-10007-6
 - [Optimisation of university instructors’ professional practice through AI agents: a systematic review](https://doi.org/10.3389/feduc.2026.1893124) — DOI: 10.3389/feduc.2026.1893124
 - [Beyond “Biased or Not”: Reliable Estimation of Algorithmic Bias in Learning Analytics](https://doi.org/10.18608/jla.2026.9001) — DOI: 10.18608/jla.2026.9001

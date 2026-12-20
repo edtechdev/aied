@@ -1,7 +1,7 @@
 ---
 title: Social-Emotional Learning
 created: "2026-08-13T18:30:57-04:00"
-updated: "2026-12-15T20:30:00-05:00"
+updated: "2026-12-20T17:40:34-05:00"
 type: concept
 foundations: [ai-literacy, teacher-ai-competency]
 pedagogy: [self-regulated-learning, well-being]
@@ -13,11 +13,15 @@ level: [higher ed]
 confidence: high
 reviewed_by: [editor]
 connected_concepts: [anxiety-and-stress, ai-literacy, affective-computing, well-being, self-regulated-learning, self-efficacy, motivation, agency, collaborative-learning, ethics, teacher-ai-competency, teacher-role, scaffolding, educational-development, student-experience, learning-gains, higher-ed]
-connected_articles: [liu-genai-sel-mapping-review-2026, sec-ai-literacy-narrative-review-2026, mind-the-trust-gap-teacher-student-views-control-agency-k12-classroom-ai, the-scaffolded-ai-literacy-sail-framework-results-of-a-delphi-study-for-equitabl, teacher-education-ai-literacy-sdt-2026, student-dependency-on-ai-literacy-self-efficacy-2026, cen-self-efficacy-favorability-2026, shame-guilt-ai-regulation-computing-education, substitution-to-scaffolding-ai-harm-cycle-2026, ai-chatbot-collective-efficacy-collaborative-learning, kar-mathbuddy-affective-math-tutoring-2025, ai-campus-wellbeing-tools, policy-deficit-ai-sel-2026, human-ai-complementarity-social-emotional-learning-2026, parlant-emotional-micro-interventions-2026, shastry-gray-empathy-offloading-2026, sycophantic-ai-social-interaction-2026]
+connected_articles: [liu-genai-sel-mapping-review-2026, sec-ai-literacy-narrative-review-2026, mind-the-trust-gap-teacher-student-views-control-agency-k12-classroom-ai, the-scaffolded-ai-literacy-sail-framework-results-of-a-delphi-study-for-equitabl, teacher-education-ai-literacy-sdt-2026, student-dependency-on-ai-literacy-self-efficacy-2026, cen-self-efficacy-favorability-2026, shame-guilt-ai-regulation-computing-education, substitution-to-scaffolding-ai-harm-cycle-2026, ai-chatbot-collective-efficacy-collaborative-learning, kar-mathbuddy-affective-math-tutoring-2025, ai-campus-wellbeing-tools, policy-deficit-ai-sel-2026, human-ai-complementarity-social-emotional-learning-2026, parlant-emotional-micro-interventions-2026, shastry-gray-empathy-offloading-2026, sycophantic-ai-social-interaction-2026, kasperski-multilingual-gen-simulations-social-emotional-2026]
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1214
     role: revision
     date: "2026-12-15"
+    agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-20"
     agent: hermes-agent
 ---
 
@@ -51,6 +55,7 @@ Social-emotional learning is closely related to, but distinct from, emotional in
 - **Policy deficit in AI × SEL:** A [[meta-analysis-systematic-review|systematic review]] of 65 papers at the AI–SEL intersection ([[policy-deficit-ai-sel-2026|Tran, Liu & Nguyen 2026]]) finds a substantial "policy deficit": nearly three-quarters of studies state no policy implications, and the few that do often lack actor-specific guidance. The review links policy engagement to publication venue and warns of a "techno-solutionist" trap in which technical potential is foregrounded while the institutional conditions for responsible implementation remain under-specified. It proposes a "WH-question" framework (Who, What, Why, When/Where, How) to move from "implication-as-afterthought" to "implication-as-methodology," connecting [[ai-education|AI-for-SEL]] innovation to [[educational-policy-ai|educational policy]] and [[governance|governance]].
 
 - **A 43-study mapping review of GenAI and SEL.** [[liu-genai-sel-mapping-review-2026|Liu et al. (2026)]] coded 43 studies across six SEL domains and found cognitive competencies in 24, identity in 15, social in 14 and emotion in 7, while values (4) and perspectives (3) were marginal. Nineteen affordances clustered into seven genres; 38 of 43 studies met only the lowest transparency tier. The inventory shows where the SEL evidence is thick and where ethical reporting is thin.
+- **A gated, role-bound simulation can make SEL dilemmas rehearsable in teacher education.** [[kasperski-multilingual-gen-simulations-social-emotional-2026|Kasperski et al. (2026)]] had 86 in-service and pre-service teachers across Israel, Spain and Poland use a multilingual generative-AI simulation in which the educator co-designs the character and the runtime model withholds advice until the dialogue ends. Participants reported emotional activation, slowed responding and reconstructed replies that prompted reflection on habitual professional reactions, though the study is small, retrospective and confounded by professional status and differing exposure across sites.
 
 ## Potential subtopics of SEL in the AI-era research
 
