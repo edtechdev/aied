@@ -1,7 +1,7 @@
 ---
 title: Empathy
 created: "2026-11-10T21:10:00-05:00"
-updated: "2026-12-15T07:57:47-05:00"
+updated: "2026-12-20T11:30:59-05:00"
 type: concept
 foundations: [ai-literacy]
 pedagogy: [professional-training, experiential-learning, social-emotional-learning]
@@ -21,8 +21,12 @@ ai_assist:
     role: revision
     date: "2026-12-15"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-20"
+    agent: hermes-agent
 connected_concepts: [affective-tutoring, affective-computing, social-emotional-learning, professional-training, simulation, medical-education, nursing-education, sensor-and-gaze-analytics, assessment-validity, self-report-measures, human-ai-collaboration, ai-sycophancy, pedagogical-safety, well-being, arts-and-media-education]
-connected_articles: [zwolinski-teaching-empathy-real-virtual-ai-2026, nissan-nursing-empathy-computer-vision-2026, muller-role-prompted-gpt-empathetic-communication-2026, ismail-affective-domain-ai-healthcare-review-2026, lim-ai-wearables-environmental-empathy-2024, shastry-gray-empathy-offloading-2026, ai-empathy-scale-psychometric-evaluation-2026, empathy-coaching-chatbot, wang-teacher-student-centered-agents-physics-2026, akbaba-nursing-ai-experiences-tam-2026]
+connected_articles: [zwolinski-teaching-empathy-real-virtual-ai-2026, nissan-nursing-empathy-computer-vision-2026, muller-role-prompted-gpt-empathetic-communication-2026, ismail-affective-domain-ai-healthcare-review-2026, lim-ai-wearables-environmental-empathy-2024, shastry-gray-empathy-offloading-2026, ai-empathy-scale-psychometric-evaluation-2026, empathy-coaching-chatbot, wang-teacher-student-centered-agents-physics-2026, akbaba-nursing-ai-experiences-tam-2026, wu-ai-empathetic-communication-learning-2026]
 ---
 
 > **Empathy** — the capacity to understand another person's perspective and to share in their feeling, together with the impulse to respond helpfully and the skill to act on that understanding with care.
@@ -77,6 +81,8 @@ Yes, at least for the rehearsal part. [[muller-role-prompted-gpt-empathetic-comm
 The pattern recurs: a short, low-stakes rehearsal produces a large self-efficacy gain, and the mechanism is more likely the rehearsal than the model's critique. That is not a reason to discard the tool. Standardized patients are expensive, scarce and scheduled; a chatbot is none of those, and a student who has already talked through a breaking-bad-news conversation once will use a standardized-patient session differently. It is a reason to stop calling the gain evidence of competence.
 
 Where empathy is a conversational quality rather than a skill, the evidence is about perception. [[wang-teacher-student-centered-agents-physics-2026|Wang et al. (2026)]] held model, platform and temperature constant and changed only the role and conversational moves in the prompt, producing a large difference in perceived empathy (21.27 versus 18.24, r = 0.53). Empathy, in the sense students experience it, can be scripted. Whether scripting it is educationally good is a separate question.
+
+Wu et al. (2026) report that an AI system using sentiment analysis and ChatGPT-generated empathetic replies was associated with students' learning emotions, motivation and engagement in a single-group post-test of 303 undergraduates; the direct emotion-to-outcome path was not significant, with indirect paths through motivation and engagement ([[wu-ai-empathetic-communication-learning-2026|Wu et al., 2026]]).
 
 ## The substitution problem
 

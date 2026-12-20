@@ -7,7 +7,7 @@
 > **Scope of this file:** it lists work in progress only — articles whose full text is still being sought, and pages waiting on a source before their practice and limitations sections can be written. Candidates appear here only while they are being pursued, and no outcome is recorded; items judged unsuitable for the knowledge base are tracked outside this repository.
 
 **Last updated:** 2026-12-20
-**Total backlog:** 7 articles awaiting a full text · 668 candidates ranked for a later run · 52 truncated source texts awaiting PDFs · 19 pages awaiting a full text before their practice and limitations sections can be written
+**Total backlog:** 7 articles awaiting a full text · 665 candidates ranked for a later run · 52 truncated source texts awaiting PDFs · 19 pages awaiting a full text before their practice and limitations sections can be written
 
 ## Awaiting full text
 
@@ -54,11 +54,8 @@ pages still need a PDF supplied. They are left intact rather than being declined
 
 ## Ranked for a later run — 2026-12-20 (Meet2Learn scan)
 
-Open-access candidates from the 2026-12-20 Meet2Learn scan, screened against the wiki and the existing backlog. All 675 candidates are queued here; no per-run cap limits how many may be added to the backlog.
+Open-access candidates from the 2026-12-20 Meet2Learn scan, screened against the wiki and the existing backlog. All 672 candidates are queued here; no per-run cap limits how many may be added to the backlog.
 
-- [Applying the human-centric AI pedagogy framework: a collaborative self-study on a writing chatbot design in literacy education](https://doi.org/10.1080/10494820.2026.2754923) — DOI: 10.1080/10494820.2026.2754923
-- [Exploring student and teacher perspectives on critical thinking with generative AI: early insights from the EduPartnerAI platform](https://doi.org/10.1186/s40561-026-00475-9) — DOI: 10.1186/s40561-026-00475-9
-- [Artificial intelligence and empathetic communication to enhance learning engagement, motivation, and effectiveness](https://doi.org/10.1007/s11423-026-10720-0) — DOI: 10.1007/s11423-026-10720-0
 - [Automated scoring of constructed responses: BERT performance on near- and far-transfer biochemistry problems](https://doi.org/10.1007/s10956-026-10362-0) — DOI: 10.1007/s10956-026-10362-0
 - [Developing computational thinking in teacher education: a brief experience with coding, robotics, and machine learning](https://doi.org/10.1007/s11423-026-10744-6) — DOI: 10.1007/s11423-026-10744-6
 - [The potential of large language models for the assessment of cognitive engagement in informal online communities](https://doi.org/10.58459/rptel.2027.22034) — DOI: 10.58459/rptel.2027.22034
