@@ -1,7 +1,7 @@
 ---
 title: Research Methods in AIED
 created: "2026-08-13T05:48:37-04:00"
-updated: "2026-12-20T10:24:58-05:00"
+updated: "2026-12-20T12:44:03-05:00"
 type: concept
 foundations: [ai-education]
 assessment: [educational-measurement]
@@ -34,7 +34,7 @@ connected_faqs: [research-gaps-aied, evaluating-ai-interventions-methods, equity
 methods: [ai-ed-evaluation, benchmark, rct, research-methods-aied]
 reviewed_by: [editor]
 connected_concepts: [longitudinal-research, interpreting-and-applying-aied-research, ai-ed-evaluation, rct, benchmark, meta-analysis-systematic-review, ai-assisted-educational-research, educational-measurement, assessment-validity, simulation, ai-education, higher-ed, limitations-in-aied-research, learning-gains, theory-development-aied, qualitative-research, quantitative-research, mixed-methods-research, design-based-research, usability-research, self-report-measures, learning-sciences]
-connected_articles: [ai-methodologies-science-education-research-2026, access-not-enough-ai-tutoring-2026, genai-can-harm-teaching-rct-2026, genai-over-reliance-learning-2026, acceptance-ai-english-tools-2026, hazra-safetutors-pedagogical-safety-2026, zerkouk-comprehensive-review-its-2025, ai-assisted-collaborative-learning-model-dbr, teachbench-llm-teaching-evaluation, ground-truth-reliability-aied, llm-student-simulation-teacher-insights, raise-framework-ai-education-reporting-2026, ai-lms-middle-school-longitudinal, ai-in-the-wild-college, same-ai-different-pathways, tep-aied-model-reporting-2026, t2i-competence-paradox-2026, rismanchian-ai-education-four-decades-aixed-2026, weidlich-chatgpt-effect-search-cause-2025, bartos-ai-learning-meta-meta-analysis-2026, oneill-presumed-effective-meta-analysis-2026, synthetic-educational-data-structural-fidelity-2026, porcaro-ai-grading-benchmark-2026, nouri-ai-research-methodology-students-2026, alsamani-ai-visual-instruction-dyslexia-2026, zawacki-richter-ai-evidence-synthesis-odde-2026]
+connected_articles: [ai-methodologies-science-education-research-2026, access-not-enough-ai-tutoring-2026, genai-can-harm-teaching-rct-2026, genai-over-reliance-learning-2026, acceptance-ai-english-tools-2026, hazra-safetutors-pedagogical-safety-2026, zerkouk-comprehensive-review-its-2025, ai-assisted-collaborative-learning-model-dbr, teachbench-llm-teaching-evaluation, ground-truth-reliability-aied, llm-student-simulation-teacher-insights, raise-framework-ai-education-reporting-2026, ai-lms-middle-school-longitudinal, ai-in-the-wild-college, same-ai-different-pathways, tep-aied-model-reporting-2026, t2i-competence-paradox-2026, rismanchian-ai-education-four-decades-aixed-2026, weidlich-chatgpt-effect-search-cause-2025, bartos-ai-learning-meta-meta-analysis-2026, oneill-presumed-effective-meta-analysis-2026, synthetic-educational-data-structural-fidelity-2026, porcaro-ai-grading-benchmark-2026, nouri-ai-research-methodology-students-2026, alsamani-ai-visual-instruction-dyslexia-2026, zawacki-richter-ai-evidence-synthesis-odde-2026, reboucas-de-lira-cognitive-competences-mixai-reflective-portfolios-2026]
 ---
 
 > **Research methods in AIED** — the set of empirical designs, data-collection strategies, and analytic techniques researchers use to study [[ai-education|AI in education]]: whether and how AI tools support (or harm) learning, and under what conditions. The research spans experimental, survey, qualitative, design-based, computational-benchmark, and review methods. Each has distinct strengths and limitations, and choosing among them involves trade-offs among internal validity (confidence in causal claims), external validity (generalizability), ecological validity (real-world authenticity), and the feasibility of studying fast-moving AI tools.
@@ -168,6 +168,8 @@ Method choice follows the research question. Causal-effect questions favor exper
 Equally important is reading any single study with awareness of the **cross-cutting limitations** that affect AIED research as a whole — methodological constraints, the fast pace of AI change versus slow publication, reproducibility and FAIR-practice gaps, reliance on proprietary tools, and weak or uncritical theory use. See [[limitations-in-aied-research|limitations in AIEd research]].
 
 Zawacki-Richter et al. (2026) offer five principles for AI-augmented evidence synthesis: criteria before automation, transparent division of labor, systematic validation, researcher epistemic responsibility and reproducible audit trails; the framework turns AI-assisted reviewing into a set of documented human–AI decisions rather than a black-box output ([[zawacki-richter-ai-evidence-synthesis-odde-2026|Zawacki-Richter et al., 2026]]).
+
+Rebouças de Lira et al. (2026) analyzed 22 reflective portfolios from six researchers using the MIXAI workflow and found that analytical, abstract and integrative thinking were activated differently during GenAI-supported qualitative analysis ([[reboucas-de-lira-cognitive-competences-mixai-reflective-portfolios-2026|Lira et al., 2026]]).
 
 ## Contrasting the major research traditions
 

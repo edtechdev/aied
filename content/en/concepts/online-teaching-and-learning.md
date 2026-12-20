@@ -1,7 +1,7 @@
 ---
 title: Online Teaching and Learning
 created: "2026-08-20T04:20:00-04:00"
-updated: "2026-12-19T10:51:21-05:00"
+updated: "2026-12-20T12:44:03-05:00"
 connected_podcasts: [the-async-vacuum]
 type: concept
 foundations: [ai-literacy, cognitive-offloading, learning-design]
@@ -14,7 +14,7 @@ connected_resources: [claw-ed, id-toolbox, liascript]
 connected_faqs: [asynchronous-online-courses-ai]
 reviewed_by: [editor]
 connected_concepts: [pedagogical-patterns, assessment-validity, agentic-ai, community-of-inquiry, pedagogy, learning-design, active-learning, collaborative-learning, scaffolding, self-regulated-learning, cognitive-offloading, academic-integrity, ai-misuse-learning-harm, ai-literacy, intelligent-tutoring, personalized-learning, adaptive-learning, student-engagement, digital-divide, governance, teacher-role, human-in-the-loop-ai, authentic-assessment, guardrails, ai-detection]
-connected_articles: [aggarwal-genai-cybersecurity-2026, ai-adult-learning-guidelines-dis2026, ai-agents-complete-lms-assessment-validity-2026, ai-training-science-teacher-tpack-distance-2026, asynchronous-oral-assessment-2026, brcic-effortless-trap-productive-struggle-2026, cheng-symbiotic-role-design-human-genai-collaboration-2026, coauthorship-integrity-reconceptualizing-assessment-validity-for-the-age-of-gene, conversational-ai-tutors-framework, decreasing-digital-distraction-college-online-learning-2026, dyer-social-presence-literacy-ai-2026, elevate-genai-virtual-tutors, genai-marketing-education-roles-2026, hao-peer-exposure-bridging-social-capital-ai-summaries-2026, kirsanov-beyond-detection-ai-online-assessments-2026, learnmate2-llm-adaptive-learning, llm-facilitation-timing-online-discussions, lock-integrating-ai-online-learning-higher-ed-2025, mejia-domenzain-ml-findings-teachers-blended-2026, metacognitively-discordant-completion-genai-2026, mooc-to-maic, new-systems-of-learning-for-distance-learning-institutions-a-six-study-review-of, packard-thinking-partner-framework-adult-learners-2026, personalized-ai-generated-videos-preference-2026, reconceptualizing-community-inquiry-generative-ai, roe-assessment-twins-2026, song-genai-learning-partner-srl-over-time-2026, zhang-ml-student-progress-programming-2026, zhao-deeptutor-agentic-personalized-tutoring-2026, riyana-generative-ai-online-learning-meta-analysis-2026, shen-psychological-barriers-ai-online-learning-2026, oncu-agentic-ai-distance-education-interaction-2027]
+connected_articles: [aggarwal-genai-cybersecurity-2026, ai-adult-learning-guidelines-dis2026, ai-agents-complete-lms-assessment-validity-2026, ai-training-science-teacher-tpack-distance-2026, asynchronous-oral-assessment-2026, brcic-effortless-trap-productive-struggle-2026, cheng-symbiotic-role-design-human-genai-collaboration-2026, coauthorship-integrity-reconceptualizing-assessment-validity-for-the-age-of-gene, conversational-ai-tutors-framework, decreasing-digital-distraction-college-online-learning-2026, dyer-social-presence-literacy-ai-2026, elevate-genai-virtual-tutors, genai-marketing-education-roles-2026, hao-peer-exposure-bridging-social-capital-ai-summaries-2026, kirsanov-beyond-detection-ai-online-assessments-2026, learnmate2-llm-adaptive-learning, llm-facilitation-timing-online-discussions, lock-integrating-ai-online-learning-higher-ed-2025, mejia-domenzain-ml-findings-teachers-blended-2026, metacognitively-discordant-completion-genai-2026, mooc-to-maic, new-systems-of-learning-for-distance-learning-institutions-a-six-study-review-of, packard-thinking-partner-framework-adult-learners-2026, personalized-ai-generated-videos-preference-2026, reconceptualizing-community-inquiry-generative-ai, roe-assessment-twins-2026, song-genai-learning-partner-srl-over-time-2026, zhang-ml-student-progress-programming-2026, zhao-deeptutor-agentic-personalized-tutoring-2026, riyana-generative-ai-online-learning-meta-analysis-2026, shen-psychological-barriers-ai-online-learning-2026, oncu-agentic-ai-distance-education-interaction-2027, sanchez-marin-genai-distance-higher-education-2026]
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
     role: revision
@@ -31,6 +31,10 @@ ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1214
     role: revision
     date: "2026-12-15"
+    agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-20"
     agent: hermes-agent
 
 ---
@@ -120,6 +124,8 @@ If invigilation is unfeasible and an agent can complete the work, the better res
 **Sequence the work so the reasoning is committed first.** [[brcic-effortless-trap-productive-struggle-2026|Brcic and Frljic (2026)]] frame the design question as **placement** rather than permission, and the causal evidence they assemble shows the outcome flipping on placement alone. The same unguarded helper that left high-school students about **17% worse** on an unaided exam did no harm once rebuilt to withhold answers, while a well-engineered [[intelligent-tutoring|tutor]] roughly **doubled** learning. Their diagnostic is the one to keep: *if letting AI in makes the task feel effortless, it is in the wrong place.* Operationally that yields a sequence an online course can write into the assignment: think, commit, use AI, critique, revise, explain. The commitment step is what makes the rest assessable, because an artifact produced from scratch has no revision history to interrogate. Underneath sits a state the literature names [[metacognitively-discordant-completion-genai-2026|metacognitively discordant completion]]: correct, complete work submitted by a student who knows the understanding never arrived, which in an asynchronous course is indistinguishable from success unless the design asks for something more.
 
 Whatever combination an instructor chooses, one constraint should shape it. Online study is frequently the only accessible option — students choose it because of employment, caregiving responsibilities, disabilities or geography — so verification has to be **small and proportionate**: a short recorded explanation, a personalized application, a response to an instructor-selected question, an annotated decision trail, a low-stakes individual check. Detection carries its own equity costs here, since tools that flag non-native writers disproportionately generate false positives ([[ai-detection|AI detection]], [[digital-divide|digital divide]]).
+
+Sánchez Marín and Carmona Legaz (2026) review GenAI in distance higher education and argue that its value depends on task design, self-regulation, instructor involvement and institutional safeguards rather than on access to the tool alone ([[sanchez-marin-genai-distance-higher-education-2026|Marín and Legaz, 2026]]).
 
 ## Recommended pedagogical strategies for online teaching and learning
 

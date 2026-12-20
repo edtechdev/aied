@@ -7,7 +7,7 @@
 > **Scope of this file:** it lists work in progress only — articles whose full text is still being sought, and pages waiting on a source before their practice and limitations sections can be written. Candidates appear here only while they are being pursued, and no outcome is recorded; items judged unsuitable for the knowledge base are tracked outside this repository.
 
 **Last updated:** 2026-12-20
-**Total backlog:** 7 articles awaiting a full text · 655 candidates ranked for a later run · 52 truncated source texts awaiting PDFs · 19 pages awaiting a full text before their practice and limitations sections can be written
+**Total backlog:** 7 articles awaiting a full text · 645 candidates ranked for a later run · 52 truncated source texts awaiting PDFs · 19 pages awaiting a full text before their practice and limitations sections can be written
 
 ## Awaiting full text
 
@@ -54,7 +54,7 @@ pages still need a PDF supplied. They are left intact rather than being declined
 
 ## Ranked for a later run — 2026-12-20 (open-access scan)
 
-Open-access candidates from the 2026-12-20 scan, screened against the wiki and the existing backlog. All 662 candidates are queued here; no per-run cap limits how many may be added to the backlog.
+Open-access candidates from the 2026-12-20 scan, screened against the wiki and the existing backlog. All 652 candidates are queued here; no per-run cap limits how many may be added to the backlog.
 
 - [Automated scoring of constructed responses: BERT performance on near- and far-transfer biochemistry problems](https://doi.org/10.1007/s10956-026-10362-0) — DOI: 10.1007/s10956-026-10362-0
 - [Developing computational thinking in teacher education: a brief experience with coding, robotics, and machine learning](https://doi.org/10.1007/s11423-026-10744-6) — DOI: 10.1007/s11423-026-10744-6
@@ -64,19 +64,9 @@ Open-access candidates from the 2026-12-20 scan, screened against the wiki and t
 - [How generative artificial intelligence tools support self-directed learning: Implications for students’ learning motivation and design thinking](https://doi.org/10.58459/rptel.2027.22036) — DOI: 10.58459/rptel.2027.22036
 - [Beyond the AI spotlight: Mapping the broader landscape of educational technology research](https://doi.org/10.14742/ajet.13765) — DOI: 10.14742/ajet.13765
 - [Artificial intelligence, explainable deep learning, and generative models for osteoporosis and bone disease prediction: a systematic review and future research roadmap](https://doi.org/10.3389/frai.2026.1930437) — DOI: 10.3389/frai.2026.1930437
-- [Factors associated with Chinese vocational college students’ intention to use generative artificial intelligence for learning: an extended UTAUT mode](https://doi.org/10.3389/feduc.2026.1896901) — DOI: 10.3389/feduc.2026.1896901
 - [Exploring learner–parent–AI interaction patterns in an AI-supported EFL learning game during informal learning: insights from sequence and epistemic network analyses](https://doi.org/10.1186/s40561-026-00472-y) — DOI: 10.1186/s40561-026-00472-y
 - [“Help-seeking 2.0”: exploring how expectancy-value-cost profiles relate to GenAI help-seeking tendencies among STEM undergraduates](https://doi.org/10.1007/s12528-026-09504-5) — DOI: 10.1007/s12528-026-09504-5
-- [The experience–intention disconnect in AI chatbot feedback: evidence from higher education](https://doi.org/10.3389/feduc.2026.1942006) — DOI: 10.3389/feduc.2026.1942006
 - [The Effectiveness of the ARAI-Land (AR-AI for Wetland Ecosystem) e-Module to Improve Students’ 6 C Skills in Chemistry Learning](https://doi.org/10.1007/s10956-026-10363-z) — DOI: 10.1007/s10956-026-10363-z
-- [SMOKEChem: developing and piloting a digital learning environment integrating AI-based and peer feedback for socio-scientific argumentation](https://doi.org/10.3389/feduc.2026.1952302) — DOI: 10.3389/feduc.2026.1952302
-- [Prompt-Mediated Curriculum Development: a human–AI co-design framework for AI-mediated curriculum development in higher education](https://doi.org/10.3389/feduc.2026.1919066) — DOI: 10.3389/feduc.2026.1919066
-- [Perceived AI feedback quality and mathematics learning outcomes: the mediating role of AI dependence among Ghanaian university students](https://doi.org/10.3389/feduc.2026.1938755) — DOI: 10.3389/feduc.2026.1938755
-- [Generative AI in distance higher education: pedagogical opportunities, controversies, and research priorities](https://doi.org/10.3389/feduc.2026.1947527) — DOI: 10.3389/feduc.2026.1947527
-- [Empowering future educators: integrating artificial intelligence, sustainability, and ethics into teacher preparation programs](https://doi.org/10.3389/feduc.2026.1949575) — DOI: 10.3389/feduc.2026.1949575
-- [Educommunication and artificial intelligence for learning, creating, and communicating: professional competency development in university prosumers](https://doi.org/10.3389/feduc.2026.1917777) — DOI: 10.3389/feduc.2026.1917777
-- [Digital solidification: learning analytics, the panopticon, and data coloniality in South African higher education](https://doi.org/10.3389/feduc.2026.1942897) — DOI: 10.3389/feduc.2026.1942897
-- [Cognitive competences in human–AI qualitative analysis: exploring the MIXAI workflow through reflective portfolios](https://doi.org/10.3389/feduc.2026.1921424) — DOI: 10.3389/feduc.2026.1921424
 - [Automated and AI-assisted assessment and perceived fairness in a polyethnic university: digitalization as a potential pathway to interethnic equity in Kazakhstan's higher education](https://doi.org/10.3389/feduc.2026.1967393) — DOI: 10.3389/feduc.2026.1967393
 - [AI as a conditional accessibility resource in deaf EFL higher education: instructor perceptions from an Iranian university context](https://doi.org/10.3389/feduc.2026.1951268) — DOI: 10.3389/feduc.2026.1951268
 - [AI and the future of teachers: predicting stakeholders’ expectations of teacher job loss from AI-related institutional conditions](https://doi.org/10.3389/frai.2026.1933015) — DOI: 10.3389/frai.2026.1933015
