@@ -7,7 +7,7 @@
 > **Scope of this file:** it lists work in progress only — articles whose full text is still being sought, and pages waiting on a source before their practice and limitations sections can be written. Candidates appear here only while they are being pursued, and no outcome is recorded; items judged unsuitable for the knowledge base are tracked outside this repository.
 
 **Last updated:** 2026-12-20
-**Total backlog:** 7 articles awaiting a full text · 665 candidates ranked for a later run · 52 truncated source texts awaiting PDFs · 19 pages awaiting a full text before their practice and limitations sections can be written
+**Total backlog:** 7 articles awaiting a full text · 655 candidates ranked for a later run · 52 truncated source texts awaiting PDFs · 19 pages awaiting a full text before their practice and limitations sections can be written
 
 ## Awaiting full text
 
@@ -54,7 +54,7 @@ pages still need a PDF supplied. They are left intact rather than being declined
 
 ## Ranked for a later run — 2026-12-20 (open-access scan)
 
-Open-access candidates from the 2026-12-20 scan, screened against the wiki and the existing backlog. All 672 candidates are queued here; no per-run cap limits how many may be added to the backlog.
+Open-access candidates from the 2026-12-20 scan, screened against the wiki and the existing backlog. All 662 candidates are queued here; no per-run cap limits how many may be added to the backlog.
 
 - [Automated scoring of constructed responses: BERT performance on near- and far-transfer biochemistry problems](https://doi.org/10.1007/s10956-026-10362-0) — DOI: 10.1007/s10956-026-10362-0
 - [Developing computational thinking in teacher education: a brief experience with coding, robotics, and machine learning](https://doi.org/10.1007/s11423-026-10744-6) — DOI: 10.1007/s11423-026-10744-6
@@ -63,17 +63,7 @@ Open-access candidates from the 2026-12-20 scan, screened against the wiki and t
 - [Proficiency informed knowledge tracing: Leveraging large language models to enhance predictive methods in mathematics learning](https://doi.org/10.58459/rptel.2027.22033) — DOI: 10.58459/rptel.2027.22033
 - [How generative artificial intelligence tools support self-directed learning: Implications for students’ learning motivation and design thinking](https://doi.org/10.58459/rptel.2027.22036) — DOI: 10.58459/rptel.2027.22036
 - [Beyond the AI spotlight: Mapping the broader landscape of educational technology research](https://doi.org/10.14742/ajet.13765) — DOI: 10.14742/ajet.13765
-- [Trust in AI-Mate: Higher Education Students’ Perception of Peers Using AI to Complete Assignments](https://doi.org/10.55982/openpraxis.18.4.1370) — DOI: 10.55982/openpraxis.18.4.1370
-- [The Dual-Edged Sword of Generative AI in Cambodian Higher Education: Modeling the Influence of Perceived Benefits and Risks on Strategic Writing Outcomes](https://doi.org/10.55982/openpraxis.18.4.1084) — DOI: 10.55982/openpraxis.18.4.1084
-- [Motivation, Attitude, Behavioural Intention, and Actual Use of AI Writing Tools in EFL Academic Writing: A Cross-National Multi-Group SEM Study](https://doi.org/10.55982/openpraxis.18.4.1356) — DOI: 10.55982/openpraxis.18.4.1356
-- [Fragmented Yet Concentrated: Primary-Study Overlap in Meta-Analyses on Generative AI in Education](https://doi.org/10.55982/openpraxis.18.4.1297) — DOI: 10.55982/openpraxis.18.4.1297
-- [EFL Students’ Engagement, Technology Acceptance, and Self-Regulatory Experiences During ChatGPT-Assisted Presentation Preparation: A Mixed-Methods Study](https://doi.org/10.55982/openpraxis.18.4.1217) — DOI: 10.55982/openpraxis.18.4.1217
-- [The impact of artificial intelligence on the quality of legal education in the UAE: a critical analysis of legal, pedagogical, and ethical considerations](https://doi.org/10.3389/feduc.2026.1854889) — DOI: 10.3389/feduc.2026.1854889
-- [Measuring attitudes of ethical use of GenAI in the work of university educators in Slovakia](https://doi.org/10.3389/feduc.2026.1929871) — DOI: 10.3389/feduc.2026.1929871
-- [Associations of metacognition, self-directed learning ability, and AI literacy with academic achievement among university students predominantly enrolled in health-related majors: a cross-sectional study](https://doi.org/10.3389/feduc.2026.1902381) — DOI: 10.3389/feduc.2026.1902381
 - [Artificial intelligence, explainable deep learning, and generative models for osteoporosis and bone disease prediction: a systematic review and future research roadmap](https://doi.org/10.3389/frai.2026.1930437) — DOI: 10.3389/frai.2026.1930437
-- [Strategic leadership for agentic AI in education: a conceptual framework with reference to the United Arab Emirates](https://doi.org/10.3389/feduc.2026.1919413) — DOI: 10.3389/feduc.2026.1919413
-- [Reconfiguring graphic design education for generative AI in higher education: a human-agency and adaptive-curriculum framework](https://doi.org/10.3389/feduc.2026.1972794) — DOI: 10.3389/feduc.2026.1972794
 - [Factors associated with Chinese vocational college students’ intention to use generative artificial intelligence for learning: an extended UTAUT mode](https://doi.org/10.3389/feduc.2026.1896901) — DOI: 10.3389/feduc.2026.1896901
 - [Exploring learner–parent–AI interaction patterns in an AI-supported EFL learning game during informal learning: insights from sequence and epistemic network analyses](https://doi.org/10.1186/s40561-026-00472-y) — DOI: 10.1186/s40561-026-00472-y
 - [“Help-seeking 2.0”: exploring how expectancy-value-cost profiles relate to GenAI help-seeking tendencies among STEM undergraduates](https://doi.org/10.1007/s12528-026-09504-5) — DOI: 10.1007/s12528-026-09504-5

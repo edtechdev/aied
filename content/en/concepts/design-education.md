@@ -1,7 +1,7 @@
 ---
 title: "Design Education"
 created: "2026-09-17T14:04:29-04:00"
-updated: "2026-12-18T09:44:42-05:00"
+updated: "2026-12-20T12:14:58-05:00"
 source_updated: "2026-12-09T12:30:00-05:00"
 type: concept
 foundations: [ai-literacy, design-thinking]
@@ -14,7 +14,7 @@ level: [higher ed]
 confidence: high
 reviewed_by: [editor]
 connected_concepts: [design-thinking, creativity, generative-ai, ai-literacy, higher-ed, arts-and-media-education, engineering-education, professional-training, assessment-validity, assessment, cognitive-offloading, critical-thinking, scaffolding, desirable-difficulties, human-in-the-loop-ai, curriculum-design, teacher-role, equity-in-ai-education, discipline-specific-aied, regulation]
-connected_articles: [ai-agents-constructive-conflict-design-education-2026, ai-mediated-cognitive-divergence-2026, ai-interior-design-malaysia-2026, genai-architecture-education, genai-architectural-design-studios, genai-usage-design-students-survey, project-based-digital-storytelling-art-design-2026, t2i-competence-paradox-2026, same-ai-different-pathways, yasar-llms-iterative-pedagogical-design-2026, rana-genai-design-thinking-2025, critsly-design-education-ai-critique-2026, caeai-genai-architectural-design-creative-self-efficacy-2026, human-ai-collaboration-design-education-rubric-2026, wang-ai-disruption-design-innovation-competence-2026, chu-design-students-ai-agent-tam-ttf-2026, han-prompt-literacy-ai-dependence-design-2026, mokryn-ai-anchor-synthetic-stakeholders-2026, tang-leong-cultural-analysis-workflow-design-quality-2026, gong-task-augmentation-design-learning-2026]
+connected_articles: [ai-agents-constructive-conflict-design-education-2026, ai-mediated-cognitive-divergence-2026, ai-interior-design-malaysia-2026, genai-architecture-education, genai-architectural-design-studios, genai-usage-design-students-survey, project-based-digital-storytelling-art-design-2026, t2i-competence-paradox-2026, same-ai-different-pathways, yasar-llms-iterative-pedagogical-design-2026, rana-genai-design-thinking-2025, critsly-design-education-ai-critique-2026, caeai-genai-architectural-design-creative-self-efficacy-2026, human-ai-collaboration-design-education-rubric-2026, wang-ai-disruption-design-innovation-competence-2026, chu-design-students-ai-agent-tam-ttf-2026, han-prompt-literacy-ai-dependence-design-2026, mokryn-ai-anchor-synthetic-stakeholders-2026, tang-leong-cultural-analysis-workflow-design-quality-2026, gong-task-augmentation-design-learning-2026, mohamed-graphic-design-education-genai-adaptive-curriculum-2026]
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1214
     role: revision
@@ -23,6 +23,10 @@ ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1214
     role: revision
     date: "2026-12-18"
+    agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-20"
     agent: hermes-agent
 ---
 
@@ -91,6 +95,8 @@ A competition is a different instrument from a studio, and the difference is in 
 ## Professional formation and regulation
 
 Assessment problems here are inseparable from professional ones. [[ai-interior-design-malaysia-2026|Syed Abdul Rahman (2026)]] describes Malaysian interior designers shifting from primary form-generators toward critical mediators and curators of machine output, with [[visualization|visualization]] platforms compressing timelines while generated schemes still lack cultural specificity, climatic responsiveness and reliable constructability. Its curriculum recommendation is sequencing rather than substitution — CAD/BIM, construction knowledge and human factors before generative exploration, and criteria rewarding [[critical-thinking|critical thinking]] and ethical reflection. The professional side is unresolved: interior design [[regulation]] is less formalized than architecture's, leaving open questions of disclosure, accountability for algorithmic error, and [[deskilling|deskilling]] among early-career practitioners. The analysis is document-based and single-country.
+
+Mohamed (2026) combined a survey of 270 design participants, 265 complete cases and 12 interviews to propose the Bot-Haus architecture, organizing human agency, experiential AI practice, adaptive curriculum and critical governance ([[mohamed-graphic-design-education-genai-adaptive-curriculum-2026|Mohamed, 2026]]).
 
 ## Implications for Practice
 
