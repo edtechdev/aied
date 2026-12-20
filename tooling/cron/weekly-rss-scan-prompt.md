@@ -68,9 +68,7 @@ OpenAlex records, after a learners requirement, an AI term requirement and the s
 
 - Skim by title. Pull abstracts only for titles that are plainly AI-in-education; do not open
   hundreds of records.
-- Do **not** bulk-append the list to `AIED-BACKLOG.md`. Pick at most 15 items worth acting on this
-  week, preferring systematic reviews, randomized or quasi-experimental studies, and work in a
-  discipline the wiki covers thinly over another single-site perception survey.
+- Add every open-access, in-scope candidate that is not already ingested or in the backlog to `AIED-BACKLOG.md`; there is no cap on the number of backlog entries. For ingestion this week, prefer systematic reviews, randomized or quasi-experimental studies, and work in a discipline the wiki covers thinly over another single-site perception survey.
 - Apply the relevance filter and the full-text rule — no full text, no page — and backlog a
   selected item only if you judged it worth ingesting and could not get its text.
 - Dedupe by DOI and title against `content/en/articles/` first: the daily journal watch has

@@ -39,8 +39,9 @@ in outlets the wiki does not watch, which is most of it. It is a SHORTLIST, not 
 How to use it:
 - Skim the titles below. Pull abstracts from {out} only for titles that are plainly
   AI-in-education; do not open hundreds of records.
-- Do not bulk-append this list to AIED-BACKLOG.md. Pick at most 15 items worth acting on this
-  week, preferring systematic reviews, randomized or quasi-experimental studies, and work in
+- Add every open-access, in-scope candidate that is not already ingested or in the backlog to
+  AIED-BACKLOG.md; there is no cap on the number of backlog entries. For ingestion this week,
+  prefer systematic reviews, randomized or quasi-experimental studies, and work in
   disciplines the wiki covers thinly over another single-site perception survey.
 - Apply the same relevance filter and the same full-text rule as the RSS articles: no full
   text, no page. Backlog a selected item only if you judged it worth ingesting.
