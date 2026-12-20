@@ -7,7 +7,7 @@
 > **Scope of this file:** it lists work in progress only — articles whose full text is still being sought, and pages waiting on a source before their practice and limitations sections can be written. Candidates appear here only while they are being pursued, and no outcome is recorded; items judged unsuitable for the knowledge base are tracked outside this repository.
 
 **Last updated:** 2026-12-20
-**Total backlog:** 7 articles awaiting a full text · 634 candidates ranked for a later run · 52 truncated source texts awaiting PDFs · 19 pages awaiting a full text before their practice and limitations sections can be written
+**Total backlog:** 7 articles awaiting a full text · 619 candidates ranked for a later run · 52 truncated source texts awaiting PDFs · 19 pages awaiting a full text before their practice and limitations sections can be written
 
 ## Awaiting full text
 
@@ -54,35 +54,20 @@ pages still need a PDF supplied. They are left intact rather than being declined
 
 ## Ranked for a later run — 2026-12-20 (open-access scan)
 
-Open-access candidates from the 2026-12-20 scan, screened against the wiki and the existing backlog. All 641 candidates are queued here; no per-run cap limits how many may be added to the backlog.
+Open-access candidates from the 2026-12-20 scan, screened against the wiki and the existing backlog. All 626 candidates are queued here; no per-run cap limits how many may be added to the backlog.
 
 - [Automated scoring of constructed responses: BERT performance on near- and far-transfer biochemistry problems](https://doi.org/10.1007/s10956-026-10362-0) — DOI: 10.1007/s10956-026-10362-0
 - [Developing computational thinking in teacher education: a brief experience with coding, robotics, and machine learning](https://doi.org/10.1007/s11423-026-10744-6) — DOI: 10.1007/s11423-026-10744-6
-- [The potential of large language models for the assessment of cognitive engagement in informal online communities](https://doi.org/10.58459/rptel.2027.22034) — DOI: 10.58459/rptel.2027.22034
 - [Reimagining Inquiry Through AI: Emerging Technologies for Scalable Complex Problem-Solving](https://doi.org/10.1007/s10758-026-10034-3) — DOI: 10.1007/s10758-026-10034-3
-- [Proficiency informed knowledge tracing: Leveraging large language models to enhance predictive methods in mathematics learning](https://doi.org/10.58459/rptel.2027.22033) — DOI: 10.58459/rptel.2027.22033
-- [How generative artificial intelligence tools support self-directed learning: Implications for students’ learning motivation and design thinking](https://doi.org/10.58459/rptel.2027.22036) — DOI: 10.58459/rptel.2027.22036
 - [Beyond the AI spotlight: Mapping the broader landscape of educational technology research](https://doi.org/10.14742/ajet.13765) — DOI: 10.14742/ajet.13765
 - [Artificial intelligence, explainable deep learning, and generative models for osteoporosis and bone disease prediction: a systematic review and future research roadmap](https://doi.org/10.3389/frai.2026.1930437) — DOI: 10.3389/frai.2026.1930437
 - [Exploring learner–parent–AI interaction patterns in an AI-supported EFL learning game during informal learning: insights from sequence and epistemic network analyses](https://doi.org/10.1186/s40561-026-00472-y) — DOI: 10.1186/s40561-026-00472-y
 - [“Help-seeking 2.0”: exploring how expectancy-value-cost profiles relate to GenAI help-seeking tendencies among STEM undergraduates](https://doi.org/10.1007/s12528-026-09504-5) — DOI: 10.1007/s12528-026-09504-5
 - [The Effectiveness of the ARAI-Land (AR-AI for Wetland Ecosystem) e-Module to Improve Students’ 6 C Skills in Chemistry Learning](https://doi.org/10.1007/s10956-026-10363-z) — DOI: 10.1007/s10956-026-10363-z
-- [From enriched teaching to didactic-disciplinary-cultural symbiogenesis: a care-centered framework for health professions education in the age of artificial intelligence](https://doi.org/10.3389/feduc.2026.1949140) — DOI: 10.3389/feduc.2026.1949140
 - [Development and validation of Generative Artificial Intelligence Readiness and Perception (GenAI-RP) Scale for faculty and students in higher education](https://doi.org/10.1007/s11423-026-10713-z) — DOI: 10.1007/s11423-026-10713-z
-- [GenAI-mediated teacher licensure examination preparation: an activity theory analysis of pre-service teachers’ learning practices in Ghana](https://doi.org/10.3389/feduc.2026.1941201) — DOI: 10.3389/feduc.2026.1941201
 - [Exploring the impact of generative AI chatbot support on students’ collaborative problem-solving in a university entrepreneurship course: insights from an epistemic network analysis](https://doi.org/10.1007/s10639-026-14105-x) — DOI: 10.1007/s10639-026-14105-x
-- [Bridging AI-mediated educational inequalities in Open and Distance eLearning: lessons from Zimbabwe Open University](https://doi.org/10.3389/feduc.2026.1940879) — DOI: 10.3389/feduc.2026.1940879
 - [More than getting the answer: How students engage with generative AI in technical problem solving](https://doi.org/10.1186/s40594-026-00646-7) — DOI: 10.1186/s40594-026-00646-7
-- [From dialogue to differentiation: AI-agent-supported coaching for teacher efficacy with multilingual language learners](https://doi.org/10.3389/feduc.2026.1923508) — DOI: 10.3389/feduc.2026.1923508
-- [Fairness-aware artificial intelligence tutoring for multilingual learners: evaluating adaptive feedback across L1 and proficiency groups](https://doi.org/10.3389/frai.2026.1934329) — DOI: 10.3389/frai.2026.1934329
-- [Artificial intelligence and academic integrity in architectural education: challenges, risks, and future directions](https://doi.org/10.3389/feduc.2026.1958989) — DOI: 10.3389/feduc.2026.1958989
-- [AI-supported assessment in online learning: a Chinese- and English-language systematic scoping review and evidence map of computational approaches, assessment-use impact, and technical validation](https://doi.org/10.3389/feduc.2026.1921095) — DOI: 10.3389/feduc.2026.1921095
 - [Task demands and performance beliefs: disentangling task importance and complexity in students’ continuance intention toward generative AI](https://doi.org/10.1007/s10639-026-14153-3) — DOI: 10.1007/s10639-026-14153-3
-- [Large language model evaluation and feedback of transcribed simulated physician-patient verbal interactions](https://doi.org/10.3389/frai.2026.1936749) — DOI: 10.3389/frai.2026.1936749
-- [Integrating generative artificial intelligence in education: perspectives of in-service and pre-service educators in the Belgrade metropolitan area](https://doi.org/10.3389/feduc.2026.1914446) — DOI: 10.3389/feduc.2026.1914446
-- [Artificial intelligence knowledge, perceptions, and educational needs among physician associate students in Kerala, India: a cross-sectional study](https://doi.org/10.3389/feduc.2026.1925011) — DOI: 10.3389/feduc.2026.1925011
-- [Moral reasoning and responsible academic use of generative AI among Peruvian university students](https://doi.org/10.3389/feduc.2026.1907151) — DOI: 10.3389/feduc.2026.1907151
-- [Strategic foresight and AI readiness: mediating roles of digital transformation capability and students’ perceptions of institutional agility](https://doi.org/10.3389/frai.2026.1928999) — DOI: 10.3389/frai.2026.1928999
 - [Integrating generative AI chatbot beyond classrooms: Exploring students’ interactions with chatbot and competencies in systems thinking](https://doi.org/10.14742/ajet.10804) — DOI: 10.14742/ajet.10804
 - [Privacy-aware learning analytics for exploratory behavior through federated and explainable AI](https://doi.org/10.3389/frai.2026.1898699) — DOI: 10.3389/frai.2026.1898699
 - [Making Generative AI Expectations Visible: Extending the TILT Framework for Transparent Assignment Design](https://doi.org/10.24059/olj.v30i3.6398) — DOI: 10.24059/olj.v30i3.6398

@@ -1,7 +1,7 @@
 ---
 title: Knowledge Tracing
 created: "2026-06-23T10:44:35-04:00"
-updated: "2026-12-20T02:57:49-05:00"
+updated: "2026-12-20T14:59:56-05:00"
 type: concept
 connected_faqs: [making-simulated-students-behave-like-learners, ai-tutor-memory]
 technology: [adaptive-learning, intelligent-tutoring, knowledge-tracing, learning-analytics, llm, personalized-learning, student-modeling]
@@ -9,7 +9,7 @@ audience: [learners]
 confidence: medium
 reviewed_by: [editor]
 connected_concepts: [learners, student-modeling, knowledge-graph, adaptive-learning, personalized-learning, intelligent-tutoring, learning-analytics, formative-assessment, ai-education, ai-ed-evaluation, multimodal, teacher-role, cognitive-offloading, llm, simulating-students, recommender-systems-and-learning-paths, student-support-and-success]
-connected_articles: [deceptive-overgeneralization-adaptive-learning-2026, huang-interpretable-knowledge-tracing-2026, thymen-temporal-hypergraph-knowledge-tracing-2026, skill-acquisition-without-temporal-info, xie-hillm-cd-2026, zerkouk-comprehensive-review-its-2025, graph-its-adaptive-algorithms-2026, pradeesh-outcome-knowledge-tracing-affinity-2026, schuetze-knowledge-tracing-forgetting-2026, exrec-exercise-recommendation-knowledge-tracing-2025, colearn-agentic-tutor-co-learning-loop-2026, crediting-assisted-work-inflates-mastery-2026, system-one-llm-knowledge-tracing-2026, knowledge-tracing-compression-math-2026, pitts-behavior-informed-student-modeling-programming-2026, zhou-knowledge-tracing-conversational-assessment-2026, mohammadi-care-kt-knowledge-tracing-2026, archebasov-kc-kit-knowledge-components-2026]
+connected_articles: [deceptive-overgeneralization-adaptive-learning-2026, huang-interpretable-knowledge-tracing-2026, thymen-temporal-hypergraph-knowledge-tracing-2026, skill-acquisition-without-temporal-info, xie-hillm-cd-2026, zerkouk-comprehensive-review-its-2025, graph-its-adaptive-algorithms-2026, pradeesh-outcome-knowledge-tracing-affinity-2026, schuetze-knowledge-tracing-forgetting-2026, exrec-exercise-recommendation-knowledge-tracing-2025, colearn-agentic-tutor-co-learning-loop-2026, crediting-assisted-work-inflates-mastery-2026, system-one-llm-knowledge-tracing-2026, knowledge-tracing-compression-math-2026, pitts-behavior-informed-student-modeling-programming-2026, zhou-knowledge-tracing-conversational-assessment-2026, mohammadi-care-kt-knowledge-tracing-2026, archebasov-kc-kit-knowledge-components-2026, nataraj-proficiency-knowledge-tracing-math-2026]
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1214
     role: revision
@@ -18,6 +18,10 @@ ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1214
     role: revision
     date: "2026-12-17"
+    agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-20"
     agent: hermes-agent
   - model: deepseek/deepseek-v4.1-flash-1214
     role: revision
@@ -79,6 +83,7 @@ Knowledge tracing is closely related to [[student-modeling|student modeling]] â€
 
 **A capability caveat: general language models trace knowledge barely above a trivial baseline.** [[worden-foundationalassist-knowledge-tracing-dataset-2026|Worden et al. (2026)]] released FoundationalASSIST, which restores the full question text, the responses students actually gave and their distractor choices that earlier tracing datasets discarded, and tested four frontier [[llm|LLMs]] as zero-shot tracers. The best, GPT-OSS-120B, reached 56.2 percent against the 51.3 percent an always-predict-correct rule already scores (AUC-ROC 0.559), with no improvement from longer histories. Llama-3.3-70B proved right 85.4 percent of the time a student answered correctly but only 12.6 percent when they erred â€” evidence that an off-the-shelf model traces optimism rather than understanding, so a tracer's apparent skill must be read against the trivial baseline its task permits.
 - **A single-pass LLM can trace knowledge before any learners are logged.** Queried as one typed question with no target-platform data, Jev reached a mean AUC of .706, above the best of 28 deep tracing models trained on 8 learners (.689) and ahead until supervised tracing catches up at 64-128 learners ([[system-one-llm-knowledge-tracing-2026|Lee & Park, 2026]]).
+- **Proficiency-strand tracing makes construct alignment part of the model.** [[nataraj-proficiency-knowledge-tracing-math-2026|Nataraj et al. (2026)]] add cognitive construct-aligned features for elementary mathematics proficiency strands to an LLM-assisted tracer; the added features improved calibration rather than ranking accuracy, and an ablation showed the gain depended on the strand labels. Their case is a reminder that a tracer's usefulness depends on whether its constructs match what instruction aims to develop, not only on AUC.
 
 ## Implications for Practice
 

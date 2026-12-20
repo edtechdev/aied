@@ -2,7 +2,7 @@
 connected_resources: [matt-pocock-skills]
 title: Self-Directed Learning
 created: "2026-08-20T06:35:00-04:00"
-updated: "2026-12-20T07:55:44-05:00"
+updated: "2026-12-20T14:59:56-05:00"
 source_updated: "2026-12-09T12:30:00-05:00"
 type: concept
 foundations: [agency]
@@ -12,7 +12,7 @@ level: [higher ed, adult learning]
 confidence: high
 reviewed_by: [editor]
 connected_concepts: [self-regulated-learning, agency, self-efficacy, motivation, metacognition, cognitive-offloading, ai-misuse-learning-harm, ai-literacy, adult-learning, lifelong-learning, higher-ed]
-connected_articles: [scherer-self-directed-genai-use-secondary-2026, genai-thoughtless-use-self-directed-learning-2026, ai-lifelong-learning-policy, self-directed-growth-generative-ai-learning-analytics, genai-educational-outcomes-meta-analysis, andragogy-cognitive-delegation-genai-2026, kim-ai-andragogy-2026, an-goel-self-directed-modeling-2026, llm-goal-selection-self-directed-learning-2026, ma-ai-medical-education-lmic-2026, wang-genai-self-directed-learning-hci-2026, lee-craft-scaffolding-self-directed-learning-2026, pereira-genai-adoption-heis-curriculum-pedagogical-practice-2026]
+connected_articles: [scherer-self-directed-genai-use-secondary-2026, genai-thoughtless-use-self-directed-learning-2026, ai-lifelong-learning-policy, self-directed-growth-generative-ai-learning-analytics, genai-educational-outcomes-meta-analysis, andragogy-cognitive-delegation-genai-2026, kim-ai-andragogy-2026, an-goel-self-directed-modeling-2026, llm-goal-selection-self-directed-learning-2026, ma-ai-medical-education-lmic-2026, wang-genai-self-directed-learning-hci-2026, lee-craft-scaffolding-self-directed-learning-2026, pereira-genai-adoption-heis-curriculum-pedagogical-practice-2026, alakabawy-genai-self-directed-learning-design-thinking-2026]
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1214
     role: revision
@@ -21,6 +21,10 @@ ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1214
     role: revision
     date: "2026-12-16"
+    agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-20"
     agent: hermes-agent
   - model: deepseek/deepseek-v4.1-flash-1214
     role: revision
@@ -55,6 +59,7 @@ The research documents both sides of the GenAI–SDL relationship.
 
 - **Thoughtless use undermines SDL.** [[genai-thoughtless-use-self-directed-learning-2026|Zhao & Gu (2026)]] show that using GenAI without evaluating what it returns did damage in two directions: it lowered [[undergraduate-education|undergraduates]]' SDL directly and also eroded [[self-efficacy|self-efficacy]] and [[motivation|motivation]] (the model explained 75.3% of SDL variance; TUGA β = −0.42). The negative effect on motivation was stronger for male students and on self-efficacy stronger for female students. This connects to the broader [[cognitive-offloading|over-reliance]] risk.
 - **The cost gap between answering and checking is proposed as the mechanism behind that drift.** Wang (2026) argues that an interface makes answer acquisition nearly free while verification stays expensive, and names that difference interaction cost asymmetry — time, operations and subjective effort compared within the same task ([[wang-genai-self-directed-learning-hci-2026|Wang, 2026]]). The paper is a narrative review of 31 sources with no data of its own, and it proposes three falsifiable propositions: higher expected verification cost raises unverified adoption, source-finding built into the interface improves later AI-free performance, and [[assessment|assessment]] rules moderate the choice. Its consequence is that erosion sits in the interface and the grading rules, not only in the learner's willingness to check.
+- **GenAI assessment can support SDL without carrying it.** [[alakabawy-genai-self-directed-learning-design-thinking-2026|Alakabawy et al. (2026)]] surveyed 379 undergraduates and modeled five self-directed learning components with motivation and design thinking. Most GenAI-supported assessment paths tracked motivation, but the self-evaluation component did not mediate the route to design thinking, and the model found no direct motivation–design-thinking link. The result separates support for SDL from the design-thinking outcome often bundled with it.
 
 - **Unguided use at population scale.** Across 4,062 students in 136 German [[k-12|secondary schools]], task-completion and learning-oriented GenAI use both rose over one school year (d = 0.35 and 0.33), with only 5% of students never using the tools. Lower prior achievement predicted more subsequent use in all six subjects, yet neither form of use predicted later achievement ([[scherer-self-directed-genai-use-secondary-2026|Scherer et al. (2026)]]).
 

@@ -2,7 +2,7 @@
 connected_resources: [mglearn]
 title: Multilingual Learning
 created: "2026-08-19T09:55:00-04:00"
-updated: "2026-12-15T07:57:47-05:00"
+updated: "2026-12-20T14:59:56-05:00"
 type: concept
 technology: [llm]
 ethics: [culturally-relevant-pedagogy, digital-divide, equity-in-ai-education, global-south, inclusive-learning, multilingual-learning]
@@ -10,7 +10,7 @@ discipline: [language learning]
 confidence: medium
 reviewed_by: [editor]
 connected_concepts: [differential-effects-across-learner-groups, language-learning, llm, equity-in-ai-education, global-south, digital-divide, culturally-relevant-pedagogy, inclusive-learning, generative-ai]
-connected_articles: [ai-scoring-language-bias-physics, bilingual-llm-lecture-companion-srl-2026, bush-quadrilingual-code-switching-conversational-ai-2026, genai-chatbots-language-learning-affordances-review-2026, iks-instruct-dataset-indian-knowledge, kutti-ai-voice-first-learning-companion, llm-comparative-judgment-writing-screening-2026, llm-cultural-relevance-k12, multilingual-adaptive-learning-nigeria-2026, scaffolding-critical-engagement-genai-minority-students, structural-silence-underrepresented-language-ai-2026, wang-lote-teachers-generative-ai-engagement-2026, xiao-k12-teachers-genai-cultural-distance-2026]
+connected_articles: [ai-scoring-language-bias-physics, bilingual-llm-lecture-companion-srl-2026, bush-quadrilingual-code-switching-conversational-ai-2026, genai-chatbots-language-learning-affordances-review-2026, iks-instruct-dataset-indian-knowledge, kutti-ai-voice-first-learning-companion, llm-comparative-judgment-writing-screening-2026, llm-cultural-relevance-k12, multilingual-adaptive-learning-nigeria-2026, scaffolding-critical-engagement-genai-minority-students, structural-silence-underrepresented-language-ai-2026, wang-lote-teachers-generative-ai-engagement-2026, xiao-k12-teachers-genai-cultural-distance-2026, broughton-ai-coaching-teacher-efficacy-multilingual-2026]
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
     role: revision
@@ -23,6 +23,10 @@ ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1214
     role: revision
     date: "2026-12-15"
+    agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-20"
     agent: hermes-agent
 
 ---
@@ -64,6 +68,8 @@ The language cost of tool onboarding is measurable: [[zangari-student-created-ai
 English dominates even where four languages are in daily use. Among 42 students in Curaçao and Aruba, two thirds named English as their preferred language for AI, and only the GPT sessions shifted toward Papiamentu as the conversation turned local ([[bush-quadrilingual-code-switching-conversational-ai-2026|Bush et al. (2026)]]).
 
 **Unsupported languages are a structural wall, not a prompting problem.** In interviews with 30 [[k-12|K-12]] [[teacher-role|teachers]] across South Africa, Taiwan and the United States, eight could not get usable Sepedi, Sesotho or Afrikaans output, and a Taiwanese teacher could not get either of two local languages at all ([[xiao-k12-teachers-genai-cultural-distance-2026|Xiao et al. (2026)]]). The authors call the gap between a model's default cultural repertoire and a classroom's demands **cultural distance** and grade it by the effort a teacher spends and whether that effort yields a usable output. Minor edits mark low distance, sustained re-prompting marks mid distance, and missing languages, undigitized knowledge and content filters mark high distance, which no teacher effort closes. Distance attaches to a task rather than to a tool or a culture, so the same teacher sat at several levels.
+
+[[broughton-ai-coaching-teacher-efficacy-multilingual-2026|Broughton et al. (2026)]] show another way to lower that burden: in a year-long elementary coaching study, an AI agent translated WIDA language standards into curriculum rubrics while coaches led data dialogues. Teachers rated the agent-generated rubrics as more usable than the source charts, yet the tool could not make the language-versus-disability judgment that remained with educators. The case adds a K-12 model of AI as an interpretive scaffold for multilingual learners rather than a translator or placement tool.
 
 ## Assessment bias
 

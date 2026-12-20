@@ -1,7 +1,7 @@
 ---
 title: "Design Education"
 created: "2026-09-17T14:04:29-04:00"
-updated: "2026-12-20T12:14:58-05:00"
+updated: "2026-12-20T14:59:56-05:00"
 source_updated: "2026-12-09T12:30:00-05:00"
 type: concept
 foundations: [ai-literacy, design-thinking]
@@ -14,7 +14,7 @@ level: [higher ed]
 confidence: high
 reviewed_by: [editor]
 connected_concepts: [design-thinking, creativity, generative-ai, ai-literacy, higher-ed, arts-and-media-education, engineering-education, professional-training, assessment-validity, assessment, cognitive-offloading, critical-thinking, scaffolding, desirable-difficulties, human-in-the-loop-ai, curriculum-design, teacher-role, equity-in-ai-education, discipline-specific-aied, regulation]
-connected_articles: [ai-agents-constructive-conflict-design-education-2026, ai-mediated-cognitive-divergence-2026, ai-interior-design-malaysia-2026, genai-architecture-education, genai-architectural-design-studios, genai-usage-design-students-survey, project-based-digital-storytelling-art-design-2026, t2i-competence-paradox-2026, same-ai-different-pathways, yasar-llms-iterative-pedagogical-design-2026, rana-genai-design-thinking-2025, critsly-design-education-ai-critique-2026, caeai-genai-architectural-design-creative-self-efficacy-2026, human-ai-collaboration-design-education-rubric-2026, wang-ai-disruption-design-innovation-competence-2026, chu-design-students-ai-agent-tam-ttf-2026, han-prompt-literacy-ai-dependence-design-2026, mokryn-ai-anchor-synthetic-stakeholders-2026, tang-leong-cultural-analysis-workflow-design-quality-2026, gong-task-augmentation-design-learning-2026, mohamed-graphic-design-education-genai-adaptive-curriculum-2026]
+connected_articles: [ai-agents-constructive-conflict-design-education-2026, ai-mediated-cognitive-divergence-2026, ai-interior-design-malaysia-2026, genai-architecture-education, genai-architectural-design-studios, genai-usage-design-students-survey, project-based-digital-storytelling-art-design-2026, t2i-competence-paradox-2026, same-ai-different-pathways, yasar-llms-iterative-pedagogical-design-2026, rana-genai-design-thinking-2025, critsly-design-education-ai-critique-2026, caeai-genai-architectural-design-creative-self-efficacy-2026, human-ai-collaboration-design-education-rubric-2026, wang-ai-disruption-design-innovation-competence-2026, chu-design-students-ai-agent-tam-ttf-2026, han-prompt-literacy-ai-dependence-design-2026, mokryn-ai-anchor-synthetic-stakeholders-2026, tang-leong-cultural-analysis-workflow-design-quality-2026, gong-task-augmentation-design-learning-2026, mohamed-graphic-design-education-genai-adaptive-curriculum-2026, seghier-ai-academic-integrity-architectural-education-2026]
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1214
     role: revision
@@ -23,6 +23,10 @@ ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1214
     role: revision
     date: "2026-12-18"
+    agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-20"
     agent: hermes-agent
   - model: deepseek/deepseek-v4.1-flash-1214
     role: revision
@@ -91,6 +95,8 @@ The tooling was awkward at both ends of the process. At the start, teams had no 
 The studio's accountabilities did shift. In a [[longitudinal-research|longitudinal study]] of generative models in design studios, [[genai-architectural-design-studios|Gül et al. (2026)]] distinguish using GenAI as visual stimulus in early ideation from a combinatorial use that expands the solution space during development, and locate the [[pedagogy|pedagogical]] problem in competence rather than access: without the discernment to differentiate between models and use them deliberately, abundant output produces [[design-thinking|design fixation]] and aesthetic lock-in. Their conclusion moves the [[teacher-role|instructor's role]] from transmitting craft toward coaching when, how and why to delegate creative exploration.
 
 A competition is a different instrument from a studio, and the difference is in what it can evidence. In January 2025, 20 students at the Liverpool School of Architecture took three briefs of 45, 75 and 90 minutes from first prompt to ranked and exhibited work inside three days, and the authors attribute the difficulty to the clock and the brief rather than to the model. A prize, a novel tool, three intensive days and a self-selected cohort each explain the enthusiasm on their own, so the format raises an [[assessment-validity|assessment-validity]] question as much as a teaching one: it produces work under constraint without showing that the constraint taught anything ([[medel-vera-generative-ai-architectural-pedagogy-competition-2026|Medel-Vera and Britton, 2026]]).
+
+[[seghier-ai-academic-integrity-architectural-education-2026|Seghier (2026)]] systematically reviews 32 publications on AI and academic integrity in architectural education and finds the studio's process-based norms under pressure from generative tools. The review argues that prompt trails, staged submissions, oral defense, and process-weighted rubrics can make design judgment visible, while warning that visual plagiarism detection lags text-based detection and that efficiency pressures can push students toward co-doing with AI without understanding the design reasoning.
 
 ## Professional formation and regulation
 

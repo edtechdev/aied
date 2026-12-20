@@ -2,7 +2,7 @@
 connected_resources: [writing-rhetoric-studies-in-the-loop]
 title: Bias Mitigation
 created: "2026-07-14T10:44:35-04:00"
-updated: "2026-12-15T20:30:00-05:00"
+updated: "2026-12-20T14:59:56-05:00"
 type: concept
 foundations: [ai-literacy, teacher-role]
 technology: [generative-ai, llm]
@@ -13,11 +13,15 @@ confidence: high
 connected_faqs: [ai-bias-fairness-education]
 reviewed_by: [editor]
 connected_concepts: [differential-effects-across-learner-groups, automation-bias, explainable-ai, guardrails, equity-in-ai-education, ethics, ai-ed-evaluation, automated-assessment, automated-essay-scoring, educational-measurement, knowledge-tracing, llm, generative-ai, privacy, human-in-the-loop-ai, trust, cognitive-offloading, ai-literacy, student-experience, ai-education, recommender-systems-and-learning-paths]
-connected_articles: [face-value-how-avatar-identity-shapes-epistemic-trust-in-ai-mediated-learning, nspa-neuro-symbolic-pedagogical-alignment-2026, ai-scoring-language-bias-physics, gender-bias-transfer-llm-writing, paternalistic-filter-llm-history-education, fair-explainable-edu-recommendations, temporal-smoothness-debiased-kt, ground-truth-reliability-aied, data-annotations-pedagogical-hints, antiskillbench-persona-skills-privacy-2026, genai-minoritized-knowledges-disability, marked-pedagogies-linguistic-bias-writing-feedback, lopez-pernas-llm-appropriate-student-support-2026, bias-representation-text-to-image-education-2026, agarwal-ethical-values-norms-aied-2026, nlp-student-evaluation-teaching-scoping-review-2026, genai-social-bias-software-engineering-education-2026, fairness-theatre-early-warning-systems-2026, hooshyar-responsible-trustworthy-educational-data-mining-2026, villegas-ch-algorithmic-bias-reweighting-2026]
+connected_articles: [face-value-how-avatar-identity-shapes-epistemic-trust-in-ai-mediated-learning, nspa-neuro-symbolic-pedagogical-alignment-2026, ai-scoring-language-bias-physics, gender-bias-transfer-llm-writing, paternalistic-filter-llm-history-education, fair-explainable-edu-recommendations, temporal-smoothness-debiased-kt, ground-truth-reliability-aied, data-annotations-pedagogical-hints, antiskillbench-persona-skills-privacy-2026, genai-minoritized-knowledges-disability, marked-pedagogies-linguistic-bias-writing-feedback, lopez-pernas-llm-appropriate-student-support-2026, bias-representation-text-to-image-education-2026, agarwal-ethical-values-norms-aied-2026, nlp-student-evaluation-teaching-scoping-review-2026, genai-social-bias-software-engineering-education-2026, fairness-theatre-early-warning-systems-2026, hooshyar-responsible-trustworthy-educational-data-mining-2026, villegas-ch-algorithmic-bias-reweighting-2026, akinwumi-fairness-ai-tutoring-multilingual-2026]
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1214
     role: revision
     date: "2026-12-15"
+    agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-20"
     agent: hermes-agent
 ---
 
@@ -77,6 +81,8 @@ The research illustrates several complementary strategies:
 - Prompt neutrality does not remove the stereotype in image generation; it relocates it. In a [[graduate-education|postgraduate]] media seminar where students wrote prompts with no gender in them, a generic request for a professor delivering a lecture returned white male professors in suits on three runs, and women appeared only on the fourth and fifth. The empty category was filled from the training distribution rather than from the wording. Naming the topic changed the picture instead: adding "on feminism" replaced the scholar with a poster of slogans. Neutral prompting works as a diagnostic of a [[generative-ai|model's prior]], not as a fix for it ([[hu-gender-bias-ai-media-literacy-postgraduate-2026|Hu, 2026]]).
 
 [[villegas-ch-algorithmic-bias-reweighting-2026|Villegas-Ch et al. (2026)]] compared reweighting with adversarial debiasing in two prediction datasets and found that neither dominated: adversarial training raised accuracy in ASSISTments while widening two disparity measures, and the pattern reversed in OULAD.
+
+[[akinwumi-fairness-ai-tutoring-multilingual-2026|Akinwumi and Qian (2026)]] add a fairness-audit case in which the generative model was not the main source of subgroup difference. Comparing GPT-generated spelling feedback with rule-based simulated feedback for multilingual learners, they found that L1-linked readability gaps in the preliminary analysis disappeared once missing model outputs were generated, while the deterministic templates carried the significant subgroup differences. Their caution is methodological: auditing only the generated component can miss the rules and templates that shape who receives what feedback.
 
 ## Mitigation across the AI pipeline
 
