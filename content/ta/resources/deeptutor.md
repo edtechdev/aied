@@ -7,12 +7,13 @@ source_updated: "2026-09-20T17:30:00-04:00"
 translation_note: "இந்தப் பக்கம் ஆங்கிலப் பக்கத்தின் இயந்திர மொழிபெயர்ப்பு; தாய்மொழி பேசுபவர்களால் இன்னும் சரிபார்க்கப்படவில்லை."
 type: resource
 summary: "DeepTutor முகவர் அடிப்படையிலான கற்பித்தல் சட்டகத்தின் திறந்த மூல வெளியீடு: கற்பித்தல், கேள்வி உருவாக்கம், தேர்ச்சிப் பயிற்சி, ஆய்வு மற்றும் காட்சிப்படுத்தல் ஆகியவற்றுக்கான ஒரே பணியிடம்; பரிசோதிக்கக்கூடிய கற்பவர் நினைவகத்துடன்."
-url: https://github.com/HKUDS/DeepTutor
+url: https://deeptutor.info/
+source_code: https://github.com/HKUDS/DeepTutor
 author: "HKU Data Intelligence Lab (HKUDS)"
 resource_type: [ai tutor, developer tool, collection of tools]
 access: [free]
 license: "Apache 2.0"
-last_verified: "2026-09-20"
+last_verified: "2026-12-20"
 foundations: [agentic-ai, ai-literacy]
 pedagogy: [mastery-learning, self-regulated-learning, scaffolding]
 technology: [intelligent-tutoring, personalized-learning, rag, llm]
@@ -22,6 +23,7 @@ audience: [instructors, learners, researchers, instructional designers, educatio
 confidence: high
 connected_resources: [openmaic]
 connected_videos: [deeptutor-ollama-lifelong-tutoring]
+connected_articles: [zhao-deeptutor-agentic-personalized-tutoring-2026]
 connected_concepts: [agentic-ai, intelligent-tutoring, personalized-learning, rag, open-source, mastery-learning, knowledge-tracing, automated-question-generation]
 contributors: [editor]
 ai_assist:

@@ -7,12 +7,13 @@ source_updated: "2026-09-20T17:30:00-04:00"
 translation_note: "हे पान इंग्रजी पानाचे यांत्रिक भाषांतर आहे आणि मातृभाषिक वाचकांनी अद्याप तपासलेले नाही."
 type: resource
 summary: "DeepTutor एजंटिक ट्यूटरिंग आराखड्याचे मुक्त-स्रोत प्रकाशन: अध्यापन, प्रश्ननिर्मिती, प्रभुत्व-सराव, संशोधन आणि दृश्यीकरण यासाठी एकच कार्यक्षेत्र, तपासण्यायोग्य विद्यार्थी-स्मरणासह."
-url: https://github.com/HKUDS/DeepTutor
+url: https://deeptutor.info/
+source_code: https://github.com/HKUDS/DeepTutor
 author: "HKU Data Intelligence Lab (HKUDS)"
 resource_type: [ai tutor, developer tool, collection of tools]
 access: [free]
 license: "Apache 2.0"
-last_verified: "2026-09-20"
+last_verified: "2026-12-20"
 foundations: [agentic-ai, ai-literacy]
 pedagogy: [mastery-learning, self-regulated-learning, scaffolding]
 technology: [intelligent-tutoring, personalized-learning, rag, llm]
@@ -22,6 +23,7 @@ audience: [instructors, learners, researchers, instructional designers, educatio
 confidence: high
 connected_resources: [openmaic]
 connected_videos: [deeptutor-ollama-lifelong-tutoring]
+connected_articles: [zhao-deeptutor-agentic-personalized-tutoring-2026]
 connected_concepts: [agentic-ai, intelligent-tutoring, personalized-learning, rag, open-source, mastery-learning, knowledge-tracing, automated-question-generation]
 contributors: [editor]
 ai_assist:

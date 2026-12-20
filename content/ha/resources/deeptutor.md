@@ -7,12 +7,13 @@ source_updated: "2026-09-20T17:30:00-04:00"
 translation_note: "Wannan shafi fassarar inji ne daga shafin Turanci, ba a duba shi da masu jin harshen ba tukuna."
 type: resource
 summary: "Sakin buɗaɗɗen tushen tsarin koyarwa na wakili na DeepTutor: wurin aiki ɗaya don koyarwa, ƙirƙirar tambayoyi, aikin ƙwarewa, bincike da gani, tare da ƙwaƙwalwar ajiyar ɗalibi da za a iya dubawa."
-url: https://github.com/HKUDS/DeepTutor
+url: https://deeptutor.info/
+source_code: https://github.com/HKUDS/DeepTutor
 author: "HKU Data Intelligence Lab (HKUDS)"
 resource_type: [ai tutor, developer tool, collection of tools]
 access: [free]
 license: "Apache 2.0"
-last_verified: "2026-09-20"
+last_verified: "2026-12-20"
 foundations: [agentic-ai, ai-literacy]
 pedagogy: [mastery-learning, self-regulated-learning, scaffolding]
 technology: [intelligent-tutoring, personalized-learning, rag, llm]
@@ -22,6 +23,7 @@ audience: [instructors, learners, researchers, instructional designers, educatio
 confidence: high
 connected_resources: [openmaic]
 connected_videos: [deeptutor-ollama-lifelong-tutoring]
+connected_articles: [zhao-deeptutor-agentic-personalized-tutoring-2026]
 connected_concepts: [agentic-ai, intelligent-tutoring, personalized-learning, rag, open-source, mastery-learning, knowledge-tracing, automated-question-generation]
 contributors: [editor]
 ai_assist:

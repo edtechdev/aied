@@ -3,12 +3,13 @@ title: "DeepTutor"
 created: "2026-10-12T20:30:00-04:00"
 type: resource
 summary: "الإصدار مفتوح المصدر من إطار DeepTutor للتدريس الوكيلي: مساحة عمل واحدة للتدريس وتوليد الأسئلة وتدريب الإتقان والبحث والتصوير، مع ذاكرة متعلم قابلة للفحص."
-url: https://github.com/HKUDS/DeepTutor
+url: https://deeptutor.info/
+source_code: https://github.com/HKUDS/DeepTutor
 author: "HKU Data Intelligence Lab (HKUDS)"
 resource_type: [ai tutor, developer tool, collection of tools]
 access: [free]
 license: "Apache 2.0"
-last_verified: "2026-09-20"
+last_verified: "2026-12-20"
 foundations: [agentic-ai, ai-literacy]
 pedagogy: [mastery-learning, self-regulated-learning, scaffolding]
 technology: [intelligent-tutoring, personalized-learning, rag, llm]
@@ -35,6 +36,7 @@ ai_assist:
     role: translation
     date: "2026-11-02"
     agent: hermes-agent
+connected_articles: [zhao-deeptutor-agentic-personalized-tutoring-2026]
 connected_concepts: [agentic-ai, intelligent-tutoring, personalized-learning, rag, open-source, mastery-learning, knowledge-tracing, automated-question-generation]
 
 ---

@@ -272,6 +272,18 @@ export const VIDEOS: Video[] = [
     articles: [],
   },
   {
+    slug: 'deeptutor-open-source-tutor-checks-work',
+    youtubeId: 'kmxC_jS3HtE',
+    title: 'DeepTutor: The Open-Source Tutor That Checks Your Work',
+    summary:
+      'A walkthrough of DeepTutor as an open-source AI tutor: document-grounded answers, validated quizzes, mastery-gated paths and a learner memory readable as files, plus where the evaluation stops.',
+    seconds: 822,
+    concepts: [],
+    faqs: [],
+    resources: ['deeptutor'],
+    articles: ['zhao-deeptutor-agentic-personalized-tutoring-2026'],
+  },
+  {
     slug: 'learnharness-agent-harness',
     youtubeId: 'nfTDljFG2g0',
     title: 'Agent Harness for Learning Things',

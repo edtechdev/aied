@@ -1,7 +1,7 @@
 ---
 title: "DeepTutor: Towards Agentic Personalized Tutoring"
 created: "2026-08-04T04:33:04-04:00"
-updated: "2026-12-16T03:20:22-05:00"
+updated: "2026-12-20T06:55:36-05:00"
 type: article
 foundations: [agentic-ai]
 technology: [adaptive-learning, generative-ai, intelligent-tutoring, llm, personalized-learning, rag]
@@ -10,6 +10,8 @@ methods: [benchmark]
 audience: [software developers]
 research_method: [system development]
 sources: ['raw/papers/2604.26962.md']
+connected_resources: [deeptutor]
+connected_videos: [deeptutor-open-source-tutor-checks-work]
 confidence: high
 level: [higher ed]
 page_kind: [evaluation]
@@ -22,12 +24,17 @@ ai_assist:
     role: revision
     date: "2026-12-16"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-20"
+    agent: hermes-agent
 ---
 
 > **Synthesis:** Zhao et al. (2026) report that DeepTutor is a fully [[open-source|open source]] [[agentic-ai|agentic AI]] tutoring framework that closes the loop between citation-grounded problem tutoring and difficulty-calibrated [[automated-question-generation|question generation]] through a **hybrid [[personalized-learning|personalization]] engine** coupling Static Knowledge Grounding (SKG) with Dynamic Personal Memory (DPM). The engine's **trace forest** — a three-level hierarchical memory distilled by specialized agents into an evolving learner profile — captures *how* a student errs, not just what they got wrong. Evaluated via a new student-centric [[benchmark|benchmark]] (TutorBench) across five university disciplines, DeepTutor improves personalized metrics by **10.8%** on average and strengthens general agentic reasoning across five backbone models by **29.4%**. It addresses a root cause both prior tutoring and question-generation systems share: a lack of a fine-grained, evolving model of the learner.
 
-**ArXiv:** 2604.26962 (v3, July 2026)
+**Project:** [deeptutor.info](https://deeptutor.info/)
 **Code:** [github.com/HKUDS/DeepTutor](https://github.com/HKUDS/DeepTutor)
+**ArXiv:** 2604.26962 (v3, July 2026)
 
 ### Overview
 
@@ -61,7 +68,11 @@ DeepTutor is a fully open-source [[agentic-ai|agentic AI]] framework that unifie
 
 ### Significance
 
-DeepTutor addresses a critical gap in [[intelligent-tutoring|intelligent tutoring]]: the disconnect between tutoring traces and subsequent practice. By coupling both through a shared learner memory, it demonstrates that closed-loop personalization yields measurable gains in both tutoring quality and reasoning capability. The release has moved well past the paper's scope. It is Apache 2.0 and, by September 2026, past version 1.6: no longer only the two benchmarked pipelines but an agent-native workspace unifying tutoring, quiz generation, mastery practice, research and [[visualization|visualization]] on one runtime shared with the learner memory. Retrieval is pluggable across several RAG engines and a linked Obsidian vault, the three-level memory is inspectable rather than opaque, a `deeptutor` CLI exposes the same capabilities as a terminal REPL or as NDJSON for another agent to drive, and an EduHub community distributes installable skills. With TutorBench, that gives the broader [[adaptive-learning|adaptive learning]] research community infrastructure rather than one replicated system.
+DeepTutor addresses a critical gap in [[intelligent-tutoring|intelligent tutoring]]: the disconnect between tutoring traces and subsequent practice. By coupling both through a shared learner memory, it demonstrates that closed-loop personalization yields measurable gains in both tutoring quality and reasoning capability.
+
+The release has moved well past the paper's scope. Now distributed as Open DeepTutor, it is a local-first agent-native workspace in which eight places — Workspaces, Chat, Calendar, Notebook, Learning, Resources, Partners and Personalization — share one runtime with the learner memory. The DeepTutor resource page documents the current product: multi-engine retrieval across LlamaIndex, PageIndex, GraphRAG, LightRAG, WeKnora, Tencent IMA, MarginNote 4, Kiwix and a linked Obsidian vault; an inspectable L1–L3 memory with a Memory Graph; a notebook with the in-page assistant Dito; and partners that can consult live agents such as Claude Code, Codex and Grok CLI. The project site is deeptutor.info, with source code on GitHub, and installable skills can come from EduHub or ClawHub.
+
+The current release adds follow-up queuing, cited-PDF previews and Markdown or PDF import into notebooks; recent releases also brought modular installs, narrated video lessons, the refreshed learning workspace, block notebooks with Dito and Anki export. It remains Apache 2.0, with desktop builds for macOS, Windows and Linux alongside PyPI, Docker and CLI paths. With TutorBench, that gives the broader [[adaptive-learning|adaptive learning]] research community infrastructure rather than one replicated system.
 
 ## What this means for practice
 
