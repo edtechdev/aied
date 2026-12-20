@@ -7,6 +7,7 @@
 // dropped rather than rendered as a dead link.
 import { getCollection } from 'astro:content';
 import BaseLayout from '../../layouts/BaseLayout.astro';
+import { previewDescription } from '../../lib/linkPreview';
 import PageTypeIcon from '../PageTypeIcon.astro';
 import TranslationNotice from '../TranslationNotice.astro';
 import { strings } from '../../i18n';
@@ -57,7 +58,7 @@ const toc = sections.map((section) => ({
 }));
 ---
 
-<BaseLayout title={s.title} locale={locale} toc={toc}>
+<BaseLayout title={s.title} description={previewDescription(s.introHtml)} locale={locale} toc={toc}>
   <TranslationNotice locale={locale} html={ui.translationNoticeHtml} />
   <h1><PageTypeIcon kind="concept" size={32} />{s.h1}</h1>
 

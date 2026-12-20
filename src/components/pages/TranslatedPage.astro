@@ -6,6 +6,7 @@
 import { getCollection } from 'astro:content';
 import FaqHandouts from '../FaqHandouts.astro';
 import BaseLayout from '../../layouts/BaseLayout.astro';
+import { faqLead, previewDescription } from '../../lib/linkPreview';
 import TranslationNotice from '../TranslationNotice.astro';
 import ConnectedList from '../ConnectedList.astro';
 import MetadataTable from '../MetadataTable.astro';
@@ -46,7 +47,9 @@ const conceptTitles: Record<string, string> = Object.fromEntries(
     return [slug, localizedField(localized, 'concepts', slug, { title: c.data.title }).title];
   }),
 );
-const rendered = renderMarkdown(entry.body || '', {
+const body = entry.body || '';
+const lead = pageType === 'faqs' ? faqLead(body) : data.summary || body;
+const rendered = renderMarkdown(body, {
   pageTitle: data.title,
   articleSlugs: new Set(articles.map((a) => a.id.replace(/\.md$/, ''))),
   conceptSlugs: new Set(concepts.map((c) => c.id.replace(/\.md$/, ''))),
@@ -107,7 +110,7 @@ const createdDisplay = (data.created || '').split('T')[0];
 const updatedDisplay = (data.updated || data.created || '').split('T')[0];
 ---
 
-<BaseLayout title={data.title} locale={locale} toc={toc} route={`/${translationOf}`}>
+<BaseLayout title={data.title} description={previewDescription(lead, titles)} locale={locale} toc={toc} route={`/${translationOf}`}>
   <TranslationNotice
     locale={locale}
     html={`${s.translationNoticeHtml} <a href="${englishPath}">${s.originalPageLabel}</a>`}

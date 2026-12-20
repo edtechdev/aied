@@ -10,6 +10,7 @@
 // validated and rendered the same way on every page type.
 import { getCollection } from 'astro:content';
 import BaseLayout from '../../layouts/BaseLayout.astro';
+import { previewDescription } from '../../lib/linkPreview';
 import SourceButtons from '../../components/SourceButtons.astro';
 import { contentFilePath } from '../../config/content';
 import MetadataTable from '../../components/MetadataTable.astro';
@@ -99,7 +100,7 @@ const pagefindFilterPairs: string[] = metaFields
   .flatMap(({ name, values }) => (values || []).map((v) => `${name}:${v}`));
 ---
 
-<BaseLayout title={title} toc={toc}>
+<BaseLayout title={title} description={previewDescription(resource.data.summary || body, allTitles)} toc={toc}>
   <article data-pagefind-filter="page_type:resource" data-pagefind-weight="2">
     {pagefindFilterPairs.map((pair) => <meta data-pagefind-filter={pair} />)}
     <div class="page-header" id="top">

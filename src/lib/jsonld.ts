@@ -29,19 +29,7 @@ export function urlFromText(text: string): string | null {
   return m ? m[0].replace(/[.,;:]+$/, '') : null;
 }
 
-// Extract the body between frontmatter and the first ## heading (the intro/summary).
-export function firstParagraph(body: string, titles?: Record<string, string>): string {
-  const text = body.replace(/^#\s+.*$/m, '').trim();
-  const para = text.split(/\n\s*\n/)[0] || '';
-  return para
-    .replace(/\[\[([^\]|]+)(?:\|(.+?))?\]\]/g, (_, slug, label) =>
-      titles ? label || titles[slug] || slug.replaceAll('-', ' ') : slug)
-    .replace(/\[([^\]]+)\]\([^)]+\)/g, '$1')
-    .replace(/[*_#>]/g, '')
-    .replace(/\s+/g, ' ')
-    .trim()
-    .slice(0, 500);
-}
+export { firstParagraph } from './linkPreview';
 
 // Make a stable graph node reference from a concept slug.
 export function conceptId(slug: string): string {

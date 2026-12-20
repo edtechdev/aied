@@ -4,6 +4,7 @@
 // localized via localizedFields so a translated listing shows translated text.
 import { getCollection } from 'astro:content';
 import BaseLayout from '../../layouts/BaseLayout.astro';
+import { previewDescription } from '../../lib/linkPreview';
 import PageTypeIcon from '../PageTypeIcon.astro';
 import TranslationNotice from '../TranslationNotice.astro';
 import { strings } from '../../i18n';
@@ -86,7 +87,7 @@ const groups = GROUP_ORDER.map((type, index) => ({
 })).filter((group) => group.items.length > 0);
 ---
 
-<BaseLayout title={s.title} locale={locale}>
+<BaseLayout title={s.title} description={previewDescription(s.introHtml[0])} locale={locale}>
   <TranslationNotice locale={locale} html={ui.translationNoticeHtml} />
   <h1><PageTypeIcon kind="resource" size={32} />{s.h1}</h1>
 

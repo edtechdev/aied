@@ -1,6 +1,7 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import { readFile } from 'node:fs/promises';
+import { faqLead, previewDescription } from '../src/lib/linkPreview.ts';
 import {
   base, channelFor, changesByDay, channels, dayEntry, did, documentFor, documentKey,
   documentType, keys, publication, publicationFor, publicationLink, tidPattern,
@@ -46,6 +47,36 @@ test('only landing pages and published documents advertise a publication to Blue
     const { route, uri, record } = documentFor(entry);
     assert.equal(publicationLink(channelFor(route), base + route, uri), record.site);
   }
+});
+
+test('ordinary previews keep labels and omit headings, markup and link targets', () => {
+  const concept = '> **OCR** turns [[text-recognition|images]] into [[editable-text]].\n\n## More';
+  assert.equal(previewDescription(concept, { 'editable-text': 'editable text' }),
+    'OCR turns images into editable text.');
+  assert.equal(previewDescription('A guide to [rubrics](/aied/concepts/rubrics/).'), 'A guide to rubrics.');
+  assert.equal(previewDescription('Browse <strong>AI tools</strong> for teachers.'), 'Browse AI tools for teachers.');
+  assert.equal(previewDescription('## Heading only'), undefined);
+});
+
+test('FAQ previews prefer the short answer, with a fallback to the opening paragraph', () => {
+  const answer = 'Ask the student to explain the work and compare it with an earlier draft.';
+  for (const heading of ['The short version', 'If you only have a minute']) {
+    const body = 'Opening scenario.\n\n## ' + heading + '\n\n**1.** ' + answer + '\n\n**2.** More.';
+    assert.equal(previewDescription(faqLead(body)), answer);
+  }
+  assert.equal(previewDescription(faqLead('Five rules.\n\n1. Check the source.')), 'Five rules. Check the source.');
+  assert.equal(previewDescription(faqLead(answer + '\n\n## Next steps')), answer);
+});
+
+test('short previews stop at a sentence or word boundary and avoid incomplete parentheses', () => {
+  const sentence = 'Students can practice giving feedback on a sample of work.';
+  const long = 'another example '.repeat(25);
+  assert.equal(previewDescription(sentence + ' They can then try ' + long), sentence);
+  const lead = 'Students can use the tool for feedback on multiple activities';
+  assert.equal(previewDescription(lead + ' (including ' + long + ').'), lead + '…');
+  const citation = previewDescription(lead + ' according to Smith et al. (2026) who investigated ' + long);
+  assert.match(citation, /Smith et al\. \(2026\).* (another|example)…$/);
+  assert.ok(citation.length < 200);
 });
 
 test('a same-time issue, reading and two episodes have distinct, stable TIDs', () => {
