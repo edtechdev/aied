@@ -7,7 +7,7 @@
 > **Scope of this file:** it lists work in progress only — articles whose full text is still being sought, and pages waiting on a source before their practice and limitations sections can be written. Candidates appear here only while they are being pursued, and no outcome is recorded; items judged unsuitable for the knowledge base are tracked outside this repository.
 
 **Last updated:** 2026-12-20
-**Total backlog:** 7 articles awaiting a full text · 519 candidates ranked for a later run · 52 truncated source texts awaiting PDFs · 19 pages awaiting a full text before their practice and limitations sections can be written
+**Total backlog:** 7 articles awaiting a full text · 509 candidates ranked for a later run · 52 truncated source texts awaiting PDFs · 19 pages awaiting a full text before their practice and limitations sections can be written
 
 ## Awaiting full text
 
@@ -54,7 +54,7 @@ pages still need a PDF supplied. They are left intact rather than being declined
 
 ## Ranked for a later run — 2026-12-20 (open-access scan)
 
-Open-access candidates from the 2026-12-20 scan, screened against the wiki and the existing backlog. All 526 candidates are queued here; no per-run cap limits how many may be added to the backlog.
+Open-access candidates from the 2026-12-20 scan, screened against the wiki and the existing backlog. All 516 candidates are queued here; no per-run cap limits how many may be added to the backlog.
 
 - [Automated scoring of constructed responses: BERT performance on near- and far-transfer biochemistry problems](https://doi.org/10.1007/s10956-026-10362-0) — DOI: 10.1007/s10956-026-10362-0
 - [Developing computational thinking in teacher education: a brief experience with coding, robotics, and machine learning](https://doi.org/10.1007/s11423-026-10744-6) — DOI: 10.1007/s11423-026-10744-6
@@ -129,18 +129,8 @@ Open-access candidates from the 2026-12-20 scan, screened against the wiki and t
 - [Role of Ethical Principles and AI Characteristics in Shaping Generative AI Use in Higher Education and Its Impact on Academic Performance](https://doi.org/10.1177/07356331261463140) — DOI: 10.1177/07356331261463140
 - [Complexities, gaps, and risks in simulating AI empathy](https://doi.org/10.1007/s44436-026-00037-3) — DOI: 10.1007/s44436-026-00037-3
 - [Reframing human–AI collaboration in higher education: behavioral pathways from generative AI to critical thinking and ethical creativity](https://doi.org/10.1007/s12528-026-09501-8) — DOI: 10.1007/s12528-026-09501-8
-- [Using digital and AI tools in STEAM education to develop pre-service teachers' mathematical knowledge for teaching in Zimbabwe](https://doi.org/10.3389/feduc.2026.1811788) — DOI: 10.3389/feduc.2026.1811788
 - [Using Large Language Models for Automated Coding of Self-Regulated Learning Think-Aloud Protocol Data](https://doi.org/10.18608/jla.2026.9025) — DOI: 10.18608/jla.2026.9025
-- [Artificial intelligence in higher education: student use, perceived benefits, and emerging risks](https://doi.org/10.3389/feduc.2026.1812390) — DOI: 10.3389/feduc.2026.1812390
-- [An AI-based educational platform for enhancing learning in IT education](https://doi.org/10.3389/feduc.2026.1763967) — DOI: 10.3389/feduc.2026.1763967
-- [English language teachers' job replacement: appraisals and coping strategies to face the AI apps threat](https://doi.org/10.3389/feduc.2026.1854751) — DOI: 10.3389/feduc.2026.1854751
-- [Efficacy of AI virtual tutors in emotional self-regulation for children and adolescents (ages 6–18)](https://doi.org/10.3389/feduc.2026.1804786) — DOI: 10.3389/feduc.2026.1804786
 - [Development and validation of a multidimensional scale for AI tutoring acceptance in higher education](https://doi.org/10.1038/s41539-026-00431-9) — DOI: 10.1038/s41539-026-00431-9
-- [Artificial intelligence in Qur'anic education: pedagogical promise, practical challenges, and ethical concerns](https://doi.org/10.3389/feduc.2026.1876380) — DOI: 10.3389/feduc.2026.1876380
-- [Artificial intelligence applications in surgical education and training: a systematic review](https://doi.org/10.3389/frai.2026.1815315) — DOI: 10.3389/frai.2026.1815315
-- [AI adoption in higher education institutions: a systematic analysis of AI competences, utilisation patterns and their influence on the 21st century skills development in social studies students](https://doi.org/10.3389/feduc.2026.1846197) — DOI: 10.3389/feduc.2026.1846197
-- [Students’ AI relational identity: conceptualization and applications](https://doi.org/10.3389/feduc.2026.1873025) — DOI: 10.3389/feduc.2026.1873025
-- [Evaluating the instrumental quality of LLM-generated assessment items](https://doi.org/10.3389/feduc.2026.1837523) — DOI: 10.3389/feduc.2026.1837523
 - [Adoption factors of AI technologies in special education supervision: a fuzzy best-worst method approach](https://doi.org/10.3389/feduc.2026.1819725) — DOI: 10.3389/feduc.2026.1819725
 - [The core focus and effect of integrating generative artificial intelligence into the reform of ideological and political general education teaching: a case study of China based on constructivist learning theory](https://doi.org/10.3389/feduc.2026.1782455) — DOI: 10.3389/feduc.2026.1782455
 - [Learning-oriented generative AI use, self-directed learning, and learning anxiety in higher education: a cross-sectional study](https://doi.org/10.3389/feduc.2026.1840953) — DOI: 10.3389/feduc.2026.1840953

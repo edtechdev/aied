@@ -2,7 +2,7 @@
 connected_resources: [teacherserver]
 title: Automated Question Generation
 created: "2026-05-08T10:44:35-04:00"
-updated: "2026-12-16T15:45:00-05:00"
+updated: "2026-12-20T18:03:46-05:00"
 type: concept
 technology: [adaptive-learning, educational-nlp, generative-ai, llm, personalized-learning]
 assessment: [assessment, automated-assessment, automated-question-generation, educational-measurement, formative-assessment]
@@ -11,15 +11,11 @@ confidence: high
 methods: [ai-ed-evaluation]
 reviewed_by: [editor]
 connected_concepts: [llm, generative-ai, educational-nlp, automated-assessment, automated-essay-scoring, assessment, formative-assessment, adaptive-learning, personalized-learning, knowledge-tracing, student-modeling, rag, human-in-the-loop-ai, educational-measurement, item-response-theory, hallucination-risk, ai-ed-evaluation, benchmark, scaffolding, intelligent-tutoring, ai-education]
-connected_articles: [genai-medical-education-transformation-review-2026, assessing-quality-ai-generated-exams-field-2025, generate-then-validate-question-gen, kt4eqg-personalized-question-generation, llm-question-generation-deaf-hard-of-hearing-2026, llm-educational-question-cognitive-depth, slidesqaqa-pedagogical-question-generation, code-gen, nsmq-riddles-science-math-benchmark, taklif-ai-interest-based-personalized-assignments, llm-difficulty-calibration-programming-exams-2026, self-referential-l2-writing-llm-assessment, cross-dataset-bloom-question-classification, llm-chatbots-cs-multiple-choice, socratic-tests-conversational-assessment, llm-turing-test-italian-legal-exams-2026, razavi-powers-item-difficulty-llm-2026, proiqa-math-item-quality-assessment-2026, colearn-agentic-tutor-co-learning-loop-2026, automated-constructive-assessment-hdr-llm-2026, student-llm-use-ai-question-difficulty-data-science-2026, bloom-classifier-ai-assisted-questions-2026, vogt-ai-mcq-recognition-medical-assessment-2026, rodemer-ai-generated-mcq-chemistry-assessment-2026, islam-human-vs-ai-sba-dental-2026, cassano-llm-mcq-video-transcripts-2026, pugh-cognitive-model-mcq-clinical-reasoning-2026, tan-llm-homogenization-teaching-2026, chen-geometry-diagram-item-models-2026, christ-edumath-standards-aligned-math-word-problems-2026]
+connected_articles: [genai-medical-education-transformation-review-2026, assessing-quality-ai-generated-exams-field-2025, generate-then-validate-question-gen, kt4eqg-personalized-question-generation, llm-question-generation-deaf-hard-of-hearing-2026, llm-educational-question-cognitive-depth, slidesqaqa-pedagogical-question-generation, code-gen, nsmq-riddles-science-math-benchmark, taklif-ai-interest-based-personalized-assignments, llm-difficulty-calibration-programming-exams-2026, self-referential-l2-writing-llm-assessment, cross-dataset-bloom-question-classification, llm-chatbots-cs-multiple-choice, socratic-tests-conversational-assessment, llm-turing-test-italian-legal-exams-2026, razavi-powers-item-difficulty-llm-2026, proiqa-math-item-quality-assessment-2026, colearn-agentic-tutor-co-learning-loop-2026, automated-constructive-assessment-hdr-llm-2026, student-llm-use-ai-question-difficulty-data-science-2026, bloom-classifier-ai-assisted-questions-2026, vogt-ai-mcq-recognition-medical-assessment-2026, rodemer-ai-generated-mcq-chemistry-assessment-2026, islam-human-vs-ai-sba-dental-2026, cassano-llm-mcq-video-transcripts-2026, pugh-cognitive-model-mcq-clinical-reasoning-2026, tan-llm-homogenization-teaching-2026, chen-geometry-diagram-item-models-2026, christ-edumath-standards-aligned-math-word-problems-2026, crk-evaluating-instrumental-quality-llm-generated-2026]
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
     role: revision
     date: "2026-12-13"
-    agent: hermes-agent
-  - model: deepseek/deepseek-v4.1-flash-1017
-    role: revision
-    date: "2026-11-29"
     agent: hermes-agent
   - model: deepseek/deepseek-v4.1-flash-1017
     role: revision
@@ -35,11 +31,7 @@ ai_assist:
     agent: hermes-agent
   - model: deepseek/deepseek-v4.1-flash-1214
     role: revision
-    date: "2026-12-16"
-    agent: hermes-agent
-  - model: deepseek/deepseek-v4.1-flash-1214
-    role: revision
-    date: "2026-12-16"
+    date: "2026-12-20"
     agent: hermes-agent
 ---
 
@@ -96,6 +88,7 @@ The largest field test of iterative refinement points the other way: across 91 [
 - **Recognizability in a live exam, and what review actually removes:** [[vogt-ai-mcq-recognition-medical-assessment-2026|Vogt et al. (2026)]] put 30 AI-generated and 30 National Licensing Exam MCQs into a graded tablet-based exam taken by 119 fifth-year [[medical-education|medical students]], with the AI items drafted from the course's own materials by ChatGPT-4o and Gemini 1.5 Pro through an expert panel that accepted 82% of them and eliminated 18.2% as unusable. Students' source attribution did not differ between the two kinds of item, and item difficulty, distractor distribution and perceived curricular alignment were statistically indistinguishable — a *recognition* result rather than a quality result, and the reason the authors describe the workflow's benefit as shifting educator effort from drafting to reviewing rather than removing it. One exploratory difference survived: Gemini items were harder than the licensing-exam items (p = 0.028), while ChatGPT items were not (p = 0.984).
 - **Task-dependence:** generation reliability varies by item type. [[cong-confidence-asag-2026|Short-answer grading]] and [[self-referential-l2-writing-llm-assessment|analytic writing assessment]] show that open-response and writing items are harder to generate and grade reliably than structured items.
 - **Cognitive quality:** [[llm-educational-question-cognitive-depth|cognitive-depth evaluation]] shows generated items may skew toward lower-order thinking unless explicitly designed for higher-order outcomes.
+- [[crk-evaluating-instrumental-quality-llm-generated-2026|Crk and Gultepe (2026)]] extend that psychometric comparison beyond difficulty and discrimination to latent structure. In two cohorts of an Operating Systems course, expert-validated zero-shot LLM items matched instructor items on difficulty, discrimination and reliability, and network comparison tests found no significant differences in how questions or students clustered. The evidence is bounded by a ceiling-prone sample of 42 students and one course, but it is the clearest demonstration so far that generated items can reproduce dependency structure among items and learners, not only average scores.
 
 - **Item-type collapse, measured against a human reference:** the strongest evidence so far compares the *distribution* of what generated items ask, not their correctness. Across 1,477 Illustrative Mathematics problems and matched generations from six models, compute problems were about 49% of the human set but 81% of directly prompted output, and compute plus construct accounted for roughly 96% of generated items while analyze and connect each fell below 1% ([[tan-llm-homogenization-teaching-2026|Tan et al., 2026]]). Two [[prompt-engineering|diversity-prompting]] methods and post-training on human demonstrations reduced compute only to 64% and left the underrepresented types where they were: the generation pipeline reproduces the modal routine of its training data, so item-type composition has to be specified and checked, not assumed from a prompt that asks for variety.
 

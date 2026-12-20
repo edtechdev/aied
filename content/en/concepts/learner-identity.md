@@ -1,7 +1,7 @@
 ---
 title: Learner Identity
 created: "2026-08-27T08:10:00-04:00"
-updated: "2026-12-15T07:57:47-05:00"
+updated: "2026-12-20T18:03:46-05:00"
 type: concept
 foundations: [agency, learner-identity]
 discipline: [stem education]
@@ -12,7 +12,7 @@ connected_resources: [learncard]
 level: [adult learning]
 reviewed_by: [editor]
 connected_concepts: [learners, agency, self-efficacy, motivation, self-determination-theory, student-experience, student-engagement, stem-education, situated-learning, critical-pedagogy, authentic-assessment, teacher-role, generative-ai, higher-ed, k-12]
-connected_articles: [ting-ai-learning-ownership-purpose-2026, guarded-adoption-genai-higher-education-2026, t2i-competence-paradox-2026, shame-guilt-ai-regulation-computing-education, lodge-adaptive-capabilities-genai-future-2026, elsayed-pedagogical-symbiosis-posthuman-learner, ai-pedagogical-accompaniment-amico, zhan-boud-du-authentic-assessment-scoping-review-2025, paternalistic-filter-llm-history-education, laidlaw-genai-identity-crisis-faculty-2026, teaching-the-teachers-genai-tpk-review-2026, genai-professionalization-metaphors-2026, synthetic-position-self-authorship-2026, vibe-coding-design-diversity-2026, kim-solo-game-development-autoethnography-2026, cheung-science-identity-ai-chatbots-systematic-review-2026]
+connected_articles: [ting-ai-learning-ownership-purpose-2026, guarded-adoption-genai-higher-education-2026, t2i-competence-paradox-2026, shame-guilt-ai-regulation-computing-education, lodge-adaptive-capabilities-genai-future-2026, elsayed-pedagogical-symbiosis-posthuman-learner, ai-pedagogical-accompaniment-amico, zhan-boud-du-authentic-assessment-scoping-review-2025, paternalistic-filter-llm-history-education, laidlaw-genai-identity-crisis-faculty-2026, teaching-the-teachers-genai-tpk-review-2026, genai-professionalization-metaphors-2026, synthetic-position-self-authorship-2026, vibe-coding-design-diversity-2026, kim-solo-game-development-autoethnography-2026, cheung-science-identity-ai-chatbots-systematic-review-2026, darling-aduana-students-relational-identity-conceptualization-applications-2026]
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
     role: revision
@@ -21,6 +21,10 @@ ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1214
     role: revision
     date: "2026-12-15"
+    agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-20"
     agent: hermes-agent
 
 ---
@@ -68,6 +72,7 @@ A distinct authorship condition, not only a threat to authorship: when self-form
 
 - **Capability can arrive before belonging.** A 73-day autoethnography of a bioinformatics educator building a game in an unfamiliar domain found that [[generative-ai|GenAI]] supplied the capability but not the identity: belonging came through communities-of-practice participation and repeated sensemaking, and attaining it took a human pace ([[kim-solo-game-development-autoethnography-2026|Kim, 2026]]).
 - Refusal is also identity work: among five [[secondary-education|secondary]] apprentices of color, non-use asserted control, complied with institutional rules, or signaled epistemic values, while neutral AI responses produced a "cultural flatness" that left their experiences unrecognized ([[gyekye-selves-apprenticeship-2026|Gyekye, 2026]]).
+- **Relational identity: four positions on who creates and how deeply students understand AI.** From focus groups with 39 students at an AI-ready high school, [[darling-aduana-students-relational-identity-conceptualization-applications-2026|Darling-Aduana et al. (2026)]] built the AIRI framework along two axes: whether students see generative AI or themselves as the creative agent, and how deeply they understand its technical and sociopolitical workings. The resulting identities are Consumers, Technicians, Philosophers and Innovators; Innovators were the largest group, and a human-centered locus of creativity was associated with deeper expertise. The authors treat agency as distributed across people, interfaces and institutions, with the caveat that one intensively resourced pilot school shows what is possible under strong conditions.
 
 ## Relationship to learner agency
 
