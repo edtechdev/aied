@@ -1,7 +1,7 @@
 ---
 title: "Speaking and Presentation"
 created: "2026-12-11T13:57:27-05:00"
-updated: "2026-12-20T06:04:47-05:00"
+updated: "2026-12-20T17:25:08-05:00"
 type: concept
 foundations: [ai-literacy]
 pedagogy: [scaffolding]
@@ -10,7 +10,7 @@ discipline: []
 level: [higher ed]
 audience: [instructors, curriculum designers]
 connected_concepts: [oral-assessment, speech-and-voice-technologies, language-learning, feedback, rubrics, assessment, ai-literacy, anxiety-and-stress, self-efficacy, higher-ed]
-connected_articles: [automated-presentation-coaching, aissa-slides-analysis, multimodal-affective-its-presentation, kuhail-great-debaters-ai-facilitators-2026, petricini-ai-literacy-communication-equity-2026, ai-speaking-practice-communicative-readiness-2026, zou-continuance-intention-speaking-practice-ai-2026, sutama-chatgpt-eportfolio-speaking-2026, ai-supported-oral-assessment-tvet-2026, chen-communicative-readiness-llm-language-teaching-2026]
+connected_articles: [automated-presentation-coaching, aissa-slides-analysis, multimodal-affective-its-presentation, kuhail-great-debaters-ai-facilitators-2026, petricini-ai-literacy-communication-equity-2026, ai-speaking-practice-communicative-readiness-2026, zou-continuance-intention-speaking-practice-ai-2026, sutama-chatgpt-eportfolio-speaking-2026, ai-supported-oral-assessment-tvet-2026, chen-communicative-readiness-llm-language-teaching-2026, abdelrady-speaking-impact-microsoft-365-copilot-2026]
 confidence: medium
 contributors: [editor]
 reviewed_by: [editor]
@@ -22,6 +22,10 @@ ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1214
     role: revision
     date: "2026-12-15"
+    agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-20"
     agent: hermes-agent
   - model: deepseek/deepseek-v4.1-flash-1214
     role: revision
@@ -51,6 +55,8 @@ Three neighbouring pages hold adjacent material. [[oral-assessment|Oral assessme
 ## What the evidence shows
 
 **Rehearsal partners reduce anxiety, and the [[transfer-of-learning|transfer]] is unobserved.** [[ai-speaking-practice-communicative-readiness-2026|Wang and Li (2026)]] ran a survey of 708 [[multilingual-learning|English learners]] and then a scenario experiment with 726 participants who imagined preparing with a voice assistant or a phone recording for a graded or ungraded group discussion. In the survey, more AI-assisted practice went with greater willingness to communicate with people and lower speaking anxiety, with anxiety carrying part of the association. The scenarios favored the voice assistant on both measures. Neither study watched a real conversation, and the tool comparison bundled voice with dialogue, responsiveness and feedback, so it cannot say which feature did the work.
+
+[[abdelrady-speaking-impact-microsoft-365-copilot-2026|Abdelrady et al. (2026)]] supply a classroom comparison that addresses part of that gap. Fifty-two EFL undergraduates in two intact classes practiced speaking for eight weeks, one group with Microsoft 365 Copilot voice chat and the other with peers. The Copilot group improved more on speech rate, mean length of run, turn-taking, repair and topic management, and its logged speaking time rose while autonomy scores increased. The study is a single course with intact classes, but it moves the evidence from imagined rehearsal to classroom speaking practice.
 
 **Practice systems retain students who need them most.** [[zou-continuance-intention-speaking-practice-ai-2026|Zou and colleagues (2026)]] surveyed 245 Chinese international students in the UK and interviewed 16 of them. Satisfaction and [[technology-acceptance-model|perceived usefulness]] predicted continued use, as expected. So did three acculturative stressors — academic stress, language insufficiency and social isolation — which is the finding that matters for teaching: retention tracks unmet need, so a popular speaking app is not evidence that it works.
 

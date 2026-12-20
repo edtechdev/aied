@@ -1,7 +1,7 @@
 ---
 title: STEM Education
 created: "2026-08-09T07:47:05-04:00"
-updated: "2026-12-17T06:06:33-05:00"
+updated: "2026-12-20T17:25:08-05:00"
 type: concept
 foundations: [computational-thinking]
 technology: [intelligent-tutoring]
@@ -12,7 +12,7 @@ confidence: high
 connected_resources: [teacher-dev]
 reviewed_by: [editor]
 connected_concepts: [learner-identity, business-education, cs-education, math-education, physics-education, computational-thinking, k-12, higher-ed, intelligent-tutoring, automated-assessment, formative-assessment, personalized-learning, llm, discipline-specific-aied, teacher-education, chemistry-education, biology-education]
-connected_articles: [ai-pedagogical-accompaniment-amico, lnenicka-secondary-students-genai-stem-2026, dai-chatbots-problem-posing-primary-2026, jiang-chatgpt-inquiry-steam-review-2026, niri-steam-ai-literacy-review-2026, bin-bakheet-adaptive-ai-stem-deep-learning-2026, chen-preservice-teachers-chatgpt-lpa-2026, zhang-ct-ai-training-test-2026, liu-tool-tutor-crutch-programming-2026, becker-chatgpt-typology-physics-2026, ai-powered-personalized-learning-elementary-fractions-2026, concept-catalyst-engineering-scaffolds, generative-ai-reduced-study-time-math, avraamidou-ai-colonization-science-education, ai-science-chemistry-education-systematic-review-2025, ai-information-extraction-undergraduate-thesis-2026, simulation-assisted-drone-learning-stem-2026, luo-tahir-chatgpt-steam-lesson-planning-2026, ai-supported-instruction-stem-meta-analysis-2026, caee-digital-twins-stem-education-systematic-review-2026, structured-genai-training-physics-problem-solving-rct-2026, intelligent-tutoring-mathematics-education-review-2026, bewersdorff-ai-interest-cs-stem-2026, ai-secondary-stem-education-systematic-review-2026, chasanidou-ai-literacy-steam-review-2026]
+connected_articles: [ai-pedagogical-accompaniment-amico, lnenicka-secondary-students-genai-stem-2026, dai-chatbots-problem-posing-primary-2026, jiang-chatgpt-inquiry-steam-review-2026, niri-steam-ai-literacy-review-2026, bin-bakheet-adaptive-ai-stem-deep-learning-2026, chen-preservice-teachers-chatgpt-lpa-2026, zhang-ct-ai-training-test-2026, liu-tool-tutor-crutch-programming-2026, becker-chatgpt-typology-physics-2026, ai-powered-personalized-learning-elementary-fractions-2026, concept-catalyst-engineering-scaffolds, generative-ai-reduced-study-time-math, avraamidou-ai-colonization-science-education, ai-science-chemistry-education-systematic-review-2025, ai-information-extraction-undergraduate-thesis-2026, simulation-assisted-drone-learning-stem-2026, luo-tahir-chatgpt-steam-lesson-planning-2026, ai-supported-instruction-stem-meta-analysis-2026, caee-digital-twins-stem-education-systematic-review-2026, structured-genai-training-physics-problem-solving-rct-2026, intelligent-tutoring-mathematics-education-review-2026, bewersdorff-ai-interest-cs-stem-2026, ai-secondary-stem-education-systematic-review-2026, chasanidou-ai-literacy-steam-review-2026, weckel-learners-contributors-infused-stem-program-2026]
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1214
     role: revision
@@ -21,6 +21,10 @@ ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1214
     role: revision
     date: "2026-12-16"
+    agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-20"
     agent: hermes-agent
 ---
 
@@ -52,6 +56,7 @@ The disciplines section sorts subject pages into four clusters — [[humanities-
 - **AI-assisted planning in STEAM [[arts-and-media-education|arts education]]:** An experimental study of children's STEAM arts teachers ([[luo-tahir-chatgpt-steam-lesson-planning-2026|Luo and Tahir 2025]]) found ChatGPT-assisted lesson plans outperformed teacher-generated ones on expert-rated quality (median 20.5 vs. 17.6, p = .002, large effect, six professor raters), with teachers reporting gains in efficiency and interdisciplinary integration (61% rated 4+). The result came through the teacher's delegation method — most usefully by having ChatGPT fill content gaps in a self-outlined lesson — reinforcing the recurring point that AI lifts STEM/STEAM work when the teacher structures the task and critically evaluates output rather than handing the whole plan to the model.
 
 - **A 122-study review of secondary STEM shows where the field looks.** Chatbots and conversational agents made up 39.3 percent of the studies, single-discipline work clustered in mathematics and physics at 28 studies each, and [[biology-education|biology]] and geology together accounted for 7 ([[ai-secondary-stem-education-systematic-review-2026|Osorio-Alfaro et al. (2026)]]).
+- **Out-of-school programs can build STEM AI literacy and narrow participation gaps.** [[weckel-learners-contributors-infused-stem-program-2026|Weckel et al. (2026)]] report on SRMPmachine, which added a 150-hour machine-learning institute to a yearlong science research mentoring program. Youth from underrepresented groups entered with lower ML knowledge and made the largest gains, narrowing the gap by the internship's end, and interviews described an informed ambivalence that survey belonging and attitude measures did not detect. The evaluation has no control group and a self-selected sample, but it shows how program structure can make AI literacy and scientific inquiry part of the same trajectory.
 
 ### How effective AI-supported instruction is in STEM, pooled
 

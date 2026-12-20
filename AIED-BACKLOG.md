@@ -7,7 +7,7 @@
 > **Scope of this file:** it lists work in progress only — articles whose full text is still being sought, and pages waiting on a source before their practice and limitations sections can be written. Candidates appear here only while they are being pursued, and no outcome is recorded; items judged unsuitable for the knowledge base are tracked outside this repository.
 
 **Last updated:** 2026-12-20
-**Total backlog:** 7 articles awaiting a full text · 569 candidates ranked for a later run · 52 truncated source texts awaiting PDFs · 19 pages awaiting a full text before their practice and limitations sections can be written
+**Total backlog:** 7 articles awaiting a full text · 559 candidates ranked for a later run · 52 truncated source texts awaiting PDFs · 19 pages awaiting a full text before their practice and limitations sections can be written
 
 ## Awaiting full text
 
@@ -54,7 +54,7 @@ pages still need a PDF supplied. They are left intact rather than being declined
 
 ## Ranked for a later run — 2026-12-20 (open-access scan)
 
-Open-access candidates from the 2026-12-20 scan, screened against the wiki and the existing backlog. All 576 candidates are queued here; no per-run cap limits how many may be added to the backlog.
+Open-access candidates from the 2026-12-20 scan, screened against the wiki and the existing backlog. All 566 candidates are queued here; no per-run cap limits how many may be added to the backlog.
 
 - [Automated scoring of constructed responses: BERT performance on near- and far-transfer biochemistry problems](https://doi.org/10.1007/s10956-026-10362-0) — DOI: 10.1007/s10956-026-10362-0
 - [Developing computational thinking in teacher education: a brief experience with coding, robotics, and machine learning](https://doi.org/10.1007/s11423-026-10744-6) — DOI: 10.1007/s11423-026-10744-6
@@ -100,22 +100,12 @@ Open-access candidates from the 2026-12-20 scan, screened against the wiki and t
 - [Exploring Cambodian Students’ Attitudes Toward AI Use in Education: The Roles of Perceived Academic Benefits, Accessibility of AI, and School Context](https://doi.org/10.55982/openpraxis.18.3.1047) — DOI: 10.55982/openpraxis.18.3.1047
 - [Cognitive Miser Theory as a Lens for Rethinking Cognitive Effort During Difficult and Complex Academic Tasks in AI-Supported Self-Regulated Learning](https://doi.org/10.55982/openpraxis.18.3.1098) — DOI: 10.55982/openpraxis.18.3.1098
 - [An Accessibility-First Generative AI Chatbot to Support Inclusive MOOC Discovery and Early Onboarding](https://doi.org/10.55982/openpraxis.18.3.1026) — DOI: 10.55982/openpraxis.18.3.1026
-- [Utilization of Artificial Intelligence to support administrative decision-making in special education institutions in Saudi Arabia: perceptions of principals, supervisors, and teachers](https://doi.org/10.3389/frai.2026.1825189) — DOI: 10.3389/frai.2026.1825189
-- [Ethical use of artificial intelligence in education: proposed ethical competency framework for teachers](https://doi.org/10.3389/frai.2026.1833043) — DOI: 10.3389/frai.2026.1833043
 - [When university students’ insecurities drive them to rely excessively on Artificial Intelligence: Relationship between fear of failure, self-esteem, social support and ChatGPT dependence](https://doi.org/10.1007/s10639-026-14106-w) — DOI: 10.1007/s10639-026-14106-w
 - [Towards a Scenario-Based Framework for Developing Multiple Learning Analytics Dashboards](https://doi.org/10.1007/s10758-026-10018-3) — DOI: 10.1007/s10758-026-10018-3
-- [Policy analysis of artificial intelligence in social science research at higher education institutions: problems and possibilities](https://doi.org/10.3389/feduc.2026.1896524) — DOI: 10.3389/feduc.2026.1896524
-- [Navigating academic integrity in the age of on-demand artificial intelligence: implications for globalizing higher education at the University of Ibadan](https://doi.org/10.3389/feduc.2026.1862601) — DOI: 10.3389/feduc.2026.1862601
-- [From learners to contributors: how an AI-infused STEM program shaped youth identity and initiated them to an AI-future](https://doi.org/10.3389/feduc.2026.1811339) — DOI: 10.3389/feduc.2026.1811339
-- [Curriculum innovation through artificial intelligence and its influence on pupils’ independent learning in Azerbaijan](https://doi.org/10.3389/feduc.2026.1870536) — DOI: 10.3389/feduc.2026.1870536
 - [Effects of dialogic and monologic AI/non-AI feedback on L2 speaking development: Exploring learner achievements, feedback literacy, and interactional moves](https://doi.org/10.1017/s095834402610055x) — DOI: 10.1017/s095834402610055x
-- [A cognitive resource trade-off model of AI-assisted language learning in Chinese undergraduates](https://doi.org/10.3389/feduc.2026.1872681) — DOI: 10.3389/feduc.2026.1872681
 - [Effects of educational robotics in extended education on primary school-aged children’s learning and developmental outcomes: a systematic review](https://doi.org/10.1007/s44436-026-00039-1) — DOI: 10.1007/s44436-026-00039-1
 - [Artificial intelligence adoption future ready skills and graduate employability in higher education](https://doi.org/10.1038/s41598-026-64272-7) — DOI: 10.1038/s41598-026-64272-7
 - [Reimagining teaching and curriculum in the age of AI: A multi-layer stewardship model for management education](https://doi.org/10.1080/14703297.2026.2709762) — DOI: 10.1080/14703297.2026.2709762
-- [Does artificial intelligence predict scientific productivity? Machine learning evidence from university research seedbeds](https://doi.org/10.3389/feduc.2026.1864949) — DOI: 10.3389/feduc.2026.1864949
-- [Artificial intelligence and teacher competence: a scoping review of assessment, analytics, and professional development](https://doi.org/10.3389/frai.2026.1901449) — DOI: 10.3389/frai.2026.1901449
-- [Speaking with AI: the impact of microsoft 365 copilot voice chat on EFL learners’ fluency, interactional competence, and autonomy](https://doi.org/10.3389/feduc.2026.1851080) — DOI: 10.3389/feduc.2026.1851080
 - [Inter-rater agreement in Korean constructed-response writing assessment: a large-scale empirical baseline from the AI Hub 2024 writing evaluation dataset](https://doi.org/10.3389/feduc.2026.1887497) — DOI: 10.3389/feduc.2026.1887497
 - [Explainable machine learning for early classification of middle school student performance](https://doi.org/10.3389/feduc.2026.1877184) — DOI: 10.3389/feduc.2026.1877184
 - [Effect of the “Neuro-Adapter” generative AI environment on ninth-grade students’ spatial imagination skills across analytical and visual cognitive processing styles](https://doi.org/10.3389/feduc.2026.1889349) — DOI: 10.3389/feduc.2026.1889349

@@ -9,7 +9,7 @@ level: [higher ed]
 audience: [instructors, curriculum designers]
 confidence: medium
 connected_concepts: [oral-assessment, speech-and-voice-technologies, language-learning, feedback, rubrics, assessment, ai-literacy, anxiety-and-stress, self-efficacy, higher-ed]
-connected_articles: [automated-presentation-coaching, aissa-slides-analysis, multimodal-affective-its-presentation, kuhail-great-debaters-ai-facilitators-2026, petricini-ai-literacy-communication-equity-2026, ai-speaking-practice-communicative-readiness-2026, zou-continuance-intention-speaking-practice-ai-2026, sutama-chatgpt-eportfolio-speaking-2026, ai-supported-oral-assessment-tvet-2026, chen-communicative-readiness-llm-language-teaching-2026]
+connected_articles: [automated-presentation-coaching, aissa-slides-analysis, multimodal-affective-its-presentation, kuhail-great-debaters-ai-facilitators-2026, petricini-ai-literacy-communication-equity-2026, ai-speaking-practice-communicative-readiness-2026, zou-continuance-intention-speaking-practice-ai-2026, sutama-chatgpt-eportfolio-speaking-2026, ai-supported-oral-assessment-tvet-2026, chen-communicative-readiness-llm-language-teaching-2026, abdelrady-speaking-impact-microsoft-365-copilot-2026]
 translation_of: "concepts/speaking-and-presentation"
 source_updated: "2026-12-12T04:07:28-05:00"
 translation_note: "คำแปลนี้สร้างด้วยเครื่องแปลอัตโนมัติจากหน้าภาษาอังกฤษ และยังไม่ผ่านการตรวจทานโดยเจ้าของภาษา"
