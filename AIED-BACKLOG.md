@@ -7,7 +7,7 @@
 > **Scope of this file:** it lists work in progress only — articles whose full text is still being sought, and pages waiting on a source before their practice and limitations sections can be written. Candidates appear here only while they are being pursued, and no outcome is recorded; items judged unsuitable for the knowledge base are tracked outside this repository.
 
 **Last updated:** 2026-12-20
-**Total backlog:** 7 articles awaiting a full text · 509 candidates ranked for a later run · 52 truncated source texts awaiting PDFs · 19 pages awaiting a full text before their practice and limitations sections can be written
+**Total backlog:** 7 articles awaiting a full text · 499 candidates ranked for a later run · 52 truncated source texts awaiting PDFs · 19 pages awaiting a full text before their practice and limitations sections can be written
 
 ## Awaiting full text
 
@@ -54,7 +54,7 @@ pages still need a PDF supplied. They are left intact rather than being declined
 
 ## Ranked for a later run — 2026-12-20 (open-access scan)
 
-Open-access candidates from the 2026-12-20 scan, screened against the wiki and the existing backlog. All 516 candidates are queued here; no per-run cap limits how many may be added to the backlog.
+Open-access candidates from the 2026-12-20 scan, screened against the wiki and the existing backlog. All 506 candidates are queued here; no per-run cap limits how many may be added to the backlog.
 
 - [Automated scoring of constructed responses: BERT performance on near- and far-transfer biochemistry problems](https://doi.org/10.1007/s10956-026-10362-0) — DOI: 10.1007/s10956-026-10362-0
 - [Developing computational thinking in teacher education: a brief experience with coding, robotics, and machine learning](https://doi.org/10.1007/s11423-026-10744-6) — DOI: 10.1007/s11423-026-10744-6
@@ -131,19 +131,9 @@ Open-access candidates from the 2026-12-20 scan, screened against the wiki and t
 - [Reframing human–AI collaboration in higher education: behavioral pathways from generative AI to critical thinking and ethical creativity](https://doi.org/10.1007/s12528-026-09501-8) — DOI: 10.1007/s12528-026-09501-8
 - [Using Large Language Models for Automated Coding of Self-Regulated Learning Think-Aloud Protocol Data](https://doi.org/10.18608/jla.2026.9025) — DOI: 10.18608/jla.2026.9025
 - [Development and validation of a multidimensional scale for AI tutoring acceptance in higher education](https://doi.org/10.1038/s41539-026-00431-9) — DOI: 10.1038/s41539-026-00431-9
-- [Adoption factors of AI technologies in special education supervision: a fuzzy best-worst method approach](https://doi.org/10.3389/feduc.2026.1819725) — DOI: 10.3389/feduc.2026.1819725
-- [The core focus and effect of integrating generative artificial intelligence into the reform of ideological and political general education teaching: a case study of China based on constructivist learning theory](https://doi.org/10.3389/feduc.2026.1782455) — DOI: 10.3389/feduc.2026.1782455
-- [Learning-oriented generative AI use, self-directed learning, and learning anxiety in higher education: a cross-sectional study](https://doi.org/10.3389/feduc.2026.1840953) — DOI: 10.3389/feduc.2026.1840953
 - [AI self-efficacy and anxiety among university teachers](https://doi.org/10.1038/s41598-026-59141-2) — DOI: 10.1038/s41598-026-59141-2
-- [Primary school teachers’ perceived AI-related professional knowledge in Slovakia: a city-wide ITPACK study](https://doi.org/10.3389/feduc.2026.1813449) — DOI: 10.3389/feduc.2026.1813449
-- [Inclusive practices mediated by AI and UDL: psychometric evidence and structural models among Italian teachers](https://doi.org/10.3389/feduc.2026.1720365) — DOI: 10.3389/feduc.2026.1720365
-- [A preliminary exploratory study on AI chatbot–assisted learning in enhancing dental students comprehension of intraoral radiographic techniques](https://doi.org/10.3389/feduc.2026.1853688) — DOI: 10.3389/feduc.2026.1853688
-- [A heutagogical-andragogical model for AI challenges in teacher education](https://doi.org/10.3389/feduc.2026.1812212) — DOI: 10.3389/feduc.2026.1812212
-- [Vouching towards Bethlehem: what colleges and universities owe students in the age of AI](https://doi.org/10.3389/feduc.2026.1855989) — DOI: 10.3389/feduc.2026.1855989
 - [Revisiting the Ethical Boundaries and Disclosure Practices of AI-infused Academic Writing: a Scopus-based Bibliometric Analysis](https://doi.org/10.1007/s10805-026-09753-0) — DOI: 10.1007/s10805-026-09753-0
 - [Learners’ priority criteria for evaluating data-driven learning tools: An analytic hierarchy process study with traditional and GenAI-based concordancers](https://doi.org/10.1017/s0958344026100512) — DOI: 10.1017/s0958344026100512
-- [How AI chatbot service quality drives continuance intention: an S–O–R perspective in Saudi higher education](https://doi.org/10.3389/feduc.2026.1803390) — DOI: 10.3389/feduc.2026.1803390
-- [Generative AI adoption and its impact on teachers’ self-efficacy and instructional confidence in Ghana](https://doi.org/10.3389/frai.2026.1829056) — DOI: 10.3389/frai.2026.1829056
 - [From AI assistance to pedagogical reflection: a rubric-mediated model for generative AI in teacher education](https://doi.org/10.3389/feduc.2026.1859688) — DOI: 10.3389/feduc.2026.1859688
 - [Lightening the load: Effects of AI agent generated humor and question-asking type on cognitive load and learning in online instruction](https://doi.org/10.58459/rptel.2027.22019) — DOI: 10.58459/rptel.2027.22019
 - [Language learners’ social media engagement, autonomy, and algorithmic awareness](https://doi.org/10.58459/rptel.2027.22020) — DOI: 10.58459/rptel.2027.22020

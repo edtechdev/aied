@@ -1,7 +1,7 @@
 ---
 title: Adult Learners
 created: "2026-08-06T10:43:53-04:00"
-updated: "2026-12-20T15:14:26-05:00"
+updated: "2026-12-20T18:31:56-05:00"
 type: concept
 connected_resources: [ai-guidance-by-age]
 foundations: [ai-education, learning-design]
@@ -13,7 +13,7 @@ methods: [usability-research]
 technology: [edtech-platform]
 reviewed_by: [editor]
 connected_concepts: [self-directed-learning, online-teaching-and-learning, higher-ed, professional-training, vocational-education, lifelong-learning, inclusive-learning, agency, self-regulated-learning, generative-ai, human-in-the-loop-ai, cognitive-offloading, scaffolding, trust, ai-literacy, equity-in-ai-education, neurodiversity, governance, formative-assessment, rct, active-learning, discipline-specific-aied]
-connected_articles: [ai-adult-learning-guidelines-dis2026, andragogy-cognitive-delegation-genai-2026, ai-lifelong-learning-policy, sovereign-hive-titl-further-education-2026, community-centered-ai-education-adults, new-systems-of-learning-for-distance-learning-institutions-a-six-study-review-of, institutional-governance-ai-universities, generative-ai-enhanced-learning-experiences-for-computational-thinking-a-systema, ai-assisted-se-curriculum-syllabus-analysis-2026, learner-ai-interaction-patterns-oop, dot-framework-survey-2026, kim-ai-productive-failure-adult-2026, kim-ai-andragogy-2026, packard-thinking-partner-framework-adult-learners-2026, guler-ai-adoption-swiss-adult-educators-2026]
+connected_articles: [ai-adult-learning-guidelines-dis2026, andragogy-cognitive-delegation-genai-2026, ai-lifelong-learning-policy, sovereign-hive-titl-further-education-2026, community-centered-ai-education-adults, new-systems-of-learning-for-distance-learning-institutions-a-six-study-review-of, institutional-governance-ai-universities, generative-ai-enhanced-learning-experiences-for-computational-thinking-a-systema, ai-assisted-se-curriculum-syllabus-analysis-2026, learner-ai-interaction-patterns-oop, dot-framework-survey-2026, kim-ai-productive-failure-adult-2026, kim-ai-andragogy-2026, packard-thinking-partner-framework-adult-learners-2026, guler-ai-adoption-swiss-adult-educators-2026, granit-dgani-heutagogical-andragogical-challenges-teacher-education-2026]
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
     role: revision
@@ -22,6 +22,10 @@ ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1214
     role: revision
     date: "2026-12-15"
+    agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-20"
     agent: hermes-agent
   - model: deepseek/deepseek-v4.1-flash-1214
     role: revision
@@ -43,6 +47,8 @@ ai_assist:
 ## Introduction
 
 Rooted in Knowles's andragogical model, adult learning assumes learners are self-directed, draw on life experience, are motivated by immediate and practical goals, and benefit most when learning connects to their real-world roles. These assumptions matter for AI design because generative AI can now participate in almost every stage of learning — identifying needs, setting goals, interpreting information, producing outputs, and evaluating performance. When AI performs so much of the cognitive work, behavioral independence from the tool no longer guarantees that the learner actually directed the learning. Research accordingly reframes self-direction as an active design goal rather than an assumed default, and evaluates adult-learning AI against criteria like goal ownership, delegation control, and cognitive recoverability.
+
+[[granit-dgani-heutagogical-andragogical-challenges-teacher-education-2026|Granit-Dgani (2026)]] extends that argument from adult learners in general to teacher education by pairing andragogy with heutagogy, the theory of self-determined learning. Across four Israeli contexts, 196 written reflections from a special education school team, a student teacher seminar, a lecturer action research group and in-service training described small heterogeneous peer groups as the main filter for checking AI output and testing ideas in practice. The analysis produced six implementation principles, from broad initial exposure through in-depth inquiry to conscious, transparent integration of AI, and located the model's authority in adult learners' capacity to direct inquiry rather than in the instructor's control over tools.
 
 The research base barely includes adults who are not university students. In Compass Collaborative's [Explore the Evidence](https://compass.gse.harvard.edu/explore-the-evidence/) map of 1,965 open-access papers (2022 to December 2026), only 6% are limited to adults over 25, about a quarter of those concern educators, and about 2% study on-the-job learning in other professions.
 
