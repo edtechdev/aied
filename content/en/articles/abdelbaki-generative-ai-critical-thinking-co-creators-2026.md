@@ -26,7 +26,7 @@ ai_assist:
     role: drafting
     date: "2026-12-20"
     agent: hermes-agent
-connected_concepts: [ai-literacy, bloom-taxonomy, constructivist, critical-thinking, ethics, generative-ai, undergraduate-education]
+connected_concepts: [ai-literacy, bloom-taxonomy, constructivist, critical-thinking, ethics, generative-ai, higher-ed, undergraduate-education]
 source_depth: full text
 verified: [citation, numbers]
 ---
@@ -68,7 +68,7 @@ Prior AI experience differentiated perceived benefits and ethical awareness but 
 
 ## Limitations
 
-- One university, a convenience sample of 104 from 300 invited (34.6 percent response rate); the results may not generalize.
+- One [[higher-ed|university]], a convenience sample of 104 from 300 invited (34.6 percent response rate); the results may not generalize.
 - All measures are self-reported, collected once after the activity, and open to common-method bias and social desirability.
 - There was no control group and no follow-up, so the study cannot show that the activity caused the reported outcomes or that they persist.
 - Critical thinking and co-creation were not operationalized as measured constructs, so claims about either rest on the design's intent.

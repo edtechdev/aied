@@ -25,7 +25,7 @@ ai_assist:
     role: drafting
     date: "2026-12-20"
     agent: hermes-agent
-connected_concepts: [academic-integrity, assessment, assessment-validity, automated-question-generation, educational-measurement, generative-ai, higher-ed, human-in-the-loop-ai, llm, network-analysis, psychometrically-aware-ai, quantitative-research]
+connected_concepts: [academic-integrity, assessment, assessment-validity, automated-question-generation, cs-education, educational-measurement, generative-ai, higher-ed, human-in-the-loop-ai, llm, network-analysis, psychometrically-aware-ai, quantitative-research]
 source_depth: full text
 verified: [citation, numbers]
 ---
@@ -66,7 +66,7 @@ This is the strongest evidence that generated items reproduce dependency structu
 
 ## Limitations
 
-- One third-year Operating Systems course at one university, 42 students across two cohorts; generalization beyond computer science is untested.
+- One third-year Operating Systems course at one university, 42 students across two cohorts; generalization beyond [[cs-education|computer science]] is untested.
 - Only 14 LLM-authored and 21 human-authored items remained after validation; several human items never received an acceptable counterpart.
 - High difficulty and ceiling effects compressed variance, weakening the test of item quality.
 - One model (ChatGPT 4.0), one zero-shot protocol and multiple-choice items only.

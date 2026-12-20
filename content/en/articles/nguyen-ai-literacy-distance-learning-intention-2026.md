@@ -25,7 +25,7 @@ ai_assist:
     role: drafting
     date: "2026-12-20"
     agent: hermes-agent
-connected_concepts: [adult-learning, ai-literacy, mindset, online-teaching-and-learning, professional-training, self-determination-theory, self-report-measures, student-engagement]
+connected_concepts: [adult-learning, ai-literacy, mindset, motivation, online-teaching-and-learning, professional-training, self-determination-theory, self-report-measures, student-engagement]
 source_depth: full text
 verified: [citation, numbers]
 ---
@@ -51,7 +51,7 @@ Bootstrapped indirect associations through engagement were 0.113 at low, 0.182 a
 
 ## What the authors make of it
 
-The authors split two theories between mechanism and condition. Self-determination theory explains the motivational chain: competence, autonomy and relatedness sustain engagement, and AI literacy is positioned as a resource that strengthens perceived competence in technology-mediated study. Growth mindset theory explains when the resource gets used: employees who see ability as developable may persist with unfamiliar tools, while equally literate colleagues may not. The survey measures neither need satisfaction nor persistence, so the theories organize the reading rather than being tested.
+The authors split two theories between mechanism and condition. Self-determination theory explains the [[motivation|motivational]] chain: competence, autonomy and relatedness sustain engagement, and AI literacy is positioned as a resource that strengthens perceived competence in technology-mediated study. Growth mindset theory explains when the resource gets used: employees who see ability as developable may persist with unfamiliar tools, while equally literate colleagues may not. The survey measures neither need satisfaction nor persistence, so the theories organize the reading rather than being tested.
 
 The setting is Vietnam's public-sector reform: Resolution 57-NQ/TW on science, technology and digital transformation, and the reorganization of local government into a two-tier model. Public employees face new duties and are expected to update skills while continuing to work. The authors argue [[professional-training|workplace learning]] delivered at a distance fits employees who cannot leave their posts for long, and that training design should treat [[adult-learning|adult learning]] as continuous. They read high intention as receptivity and the lower growth mindset mean as a warning that psychological readiness should not be assumed.
 

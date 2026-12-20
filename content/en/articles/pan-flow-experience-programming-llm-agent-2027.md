@@ -27,7 +27,7 @@ ai_assist:
     role: drafting
     date: "2026-12-20"
     agent: hermes-agent
-connected_concepts: [adaptive-learning, cognitive-load-theory, llm, metacognition, scaffolding, student-modeling]
+connected_concepts: [adaptive-learning, cognitive-load-theory, cs-education, llm, metacognition, scaffolding, student-modeling]
 source_depth: full text
 verified: [citation, numbers]
 ---
@@ -50,7 +50,7 @@ Scaffolding is staged and non-answering: help moves from a broad heuristic point
 
 ## What the experiment found
 
-Participants were 70 undergraduate computer science students who had just finished an introductory Java course, with no significant pre-test difference. Both groups completed 16 debugging tasks in four 90-minute sessions over two weeks. Controls used fixed exercises and hints in ascending difficulty; the experimental group's followed the adaptive rules.
+Participants were 70 undergraduate [[cs-education|computer science]] students who had just finished an introductory Java course, with no significant pre-test difference. Both groups completed 16 debugging tasks in four 90-minute sessions over two weeks. Controls used fixed exercises and hints in ascending difficulty; the experimental group's followed the adaptive rules.
 
 The adapted scale covered clear goals, action–awareness merging, concentration and time transformation. The experimental mean was 4.33 against 3.10, with effect sizes from 1.25 to 1.95. On performance, the experimental group repaired 92.5% of defects against 78.0%, took 8.2 against 15.6 minutes per defect, used 5.5 against 10.1 attempts, and fixed 65.0% against 35.0% on the first attempt. Cognitive load showed no intrinsic difference, extraneous load at 2.1 against 4.8 and germane load at 6.2 against 4.5; mixed-effects models on 1,120 task-level ratings agreed. Intrinsic motivation rose from 3.10 to 4.02 against 3.08 to 3.32, and self-efficacy from 2.95 to 3.85 against 2.90 to 3.10, with partial η² of 0.25 and 0.24.
 

@@ -28,7 +28,7 @@ ai_assist:
     role: drafting
     date: "2026-12-20"
     agent: hermes-agent
-connected_concepts: [assessment, cognitive-load-theory, cognitive-offloading, guardrails, hallucination-risk, llm, misconceptions, physics-education, prompt-engineering, quantitative-research, scaffolding, teacher-role, tpack]
+connected_concepts: [assessment, cognitive-load-theory, cognitive-offloading, guardrails, hallucination-risk, k-12, llm, misconceptions, physics-education, prompt-engineering, quantitative-research, scaffolding, secondary-education, teacher-role, tpack]
 source_depth: full text
 verified: [citation, numbers]
 ---
@@ -62,7 +62,7 @@ Two constraint-based templates target named misconceptions (larger impact force 
 
 ## What the pilot can and cannot show
 
-The trial ran in a single 45-minute lesson with 36 Grade 9 students (19 boys, 17 girls, aged 14 to 16) at a public junior high school in Baotou, Inner Mongolia; pre-test data showed over 65% held typical misconceptions. A locally deployed Qwen-7B model replaced a commercial chatbot, and the teacher manually revised AI-drafted materials.
+The trial ran in a single 45-minute lesson with 36 Grade 9 students (19 boys, 17 girls, aged 14 to 16) at a public [[secondary-education|junior high]] school in Baotou, Inner Mongolia; pre-test data showed over 65% held typical misconceptions. A locally deployed Qwen-7B model replaced a commercial chatbot, and the teacher manually revised AI-drafted materials.
 
 Measurement combined a 5-item conceptual test (Cronbach's alpha of 0.78), a 3-item 5-point perception survey (alpha of 0.72), and an observation checklist with interrater agreement of 0.89. Pretest M = 2.11, SD = 1.07 against posttest M = 3.89, SD = 0.90, with t(35) = 6.42, p < 0.001 and d = 1.32. All survey items scored at or above 4.1, and 91.7% of students were observed following the reason-first rule. The authors read these results as feasibility evidence only: the gain cannot be attributed to the LLM alone.
 
@@ -81,7 +81,7 @@ Measurement combined a 5-item conceptual test (Cronbach's alpha of 0.78), a 3-it
 - Compliance was judged by the instructor who taught the class, with no blind assessment, leaving social desirability unaddressed.
 - The 5-item test and 3-item survey are short, self-compiled instruments that need refinement for formal assessment.
 - Only one locally deployed model, Qwen-7B, was tested, so cross-model adaptability is unknown.
-- The authors acknowledge that uneven hardware between urban and rural schools could widen the resource gap.
+- The authors acknowledge that uneven hardware between urban and rural [[k-12|schools]] could widen the resource gap.
 
 ## Citation
 

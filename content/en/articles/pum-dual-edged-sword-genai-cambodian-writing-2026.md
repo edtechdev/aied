@@ -26,7 +26,7 @@ ai_assist:
     role: drafting
     date: "2026-12-20"
     agent: hermes-agent
-connected_concepts: [assessment, creativity, critical-thinking, motivation, self-determination-theory, self-report-measures, technology-acceptance-model, trust, undergraduate-education, writing-education]
+connected_concepts: [assessment, creativity, critical-thinking, higher-ed, motivation, self-determination-theory, self-report-measures, technology-acceptance-model, trust, undergraduate-education, writing-education]
 source_depth: full text
 verified: [citation, numbers]
 ---
@@ -61,7 +61,7 @@ These suggestions are design inferences from the model; teachers should test whe
 ## Limitations
 - The design is cross-sectional, so it cannot establish causal ordering.
 - Writing outcomes are self-reported rather than measured through writing tasks.
-- The sample is limited to English majors at one Cambodian university.
+- The sample is limited to English majors at one Cambodian [[higher-ed|university]].
 - The model does not directly measure institutional policy, tool access or prior writing achievement.
 
 ## Citation

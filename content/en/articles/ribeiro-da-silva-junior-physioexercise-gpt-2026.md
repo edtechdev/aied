@@ -27,7 +27,7 @@ ai_assist:
     role: drafting
     date: "2026-12-20"
     agent: hermes-agent
-connected_concepts: [assessment, bloom-taxonomy, feedback, generative-ai, hallucination-risk, learning-gains, longitudinal-research, motivation, problem-based-learning, secondary-education, self-report-measures, student-engagement, summative-assessment]
+connected_concepts: [assessment, bloom-taxonomy, feedback, generative-ai, hallucination-risk, higher-ed, learning-gains, longitudinal-research, motivation, problem-based-learning, secondary-education, self-report-measures, student-engagement, summative-assessment]
 source_depth: full text
 verified: [citation, numbers]
 ---
@@ -44,7 +44,7 @@ verified: [citation, numbers]
 
 ## What the follow-up measured
 
-The original evaluation enrolled 64 fifth-semester undergraduates at the State University of Rio Grande do Norte, Brazil, 32 in each group. Allocation used lottery-ordered identifiers and a predetermined alternating rule, so the authors decline to call it randomized; independence of the allocator and concealment of the sequence are unresolved. Both groups attended the same classes with the same instructor and assessments. The GPT group was asked to use the tool for about 20–30 minutes at least three times per week in addition; the control group's supplementary study time was neither matched nor monitored.
+The original evaluation enrolled 64 fifth-semester undergraduates at the State [[higher-ed|University]] of Rio Grande do Norte, Brazil, 32 in each group. Allocation used lottery-ordered identifiers and a predetermined alternating rule, so the authors decline to call it randomized; independence of the allocator and concealment of the sequence are unresolved. Both groups attended the same classes with the same instructor and assessments. The GPT group was asked to use the tool for about 20–30 minutes at least three times per week in addition; the control group's supplementary study time was neither matched nor monitored.
 
 Assessment used a 10-item, five-option multiple-choice examination scored out of 10, mapped to four levels of the Revised [[bloom-taxonomy]]: two Understand, three Apply, three Analyze and two Evaluate. Engagement used an adapted 17-item Utrecht Work Engagement Scale and motivation an academic motivation scale, with instrument versions and sample-specific reliability undocumented. Attrition was reported as zero at all four points, though unverified against participant logs.
 

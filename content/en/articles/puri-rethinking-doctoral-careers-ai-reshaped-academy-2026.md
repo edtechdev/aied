@@ -26,7 +26,7 @@ ai_assist:
     role: drafting
     date: "2026-12-20"
     agent: hermes-agent
-connected_concepts: [academic-integrity, ai-literacy, ai-use-disclosure, assessment, career-development-and-readiness, evaluative-judgment, graduate-education, writing-education]
+connected_concepts: [academic-integrity, ai-literacy, ai-use-disclosure, assessment, career-development-and-readiness, evaluative-judgment, graduate-education, higher-ed, writing-education]
 source_depth: full text
 verified: [citation, numbers]
 ---
@@ -47,7 +47,7 @@ verified: [citation, numbers]
 
 Broadened doctoral outcomes are not new; the paper situates itself in two decades of reform advocacy and asks what AI adds. Its answer is that lowering the cost of execution weakens the task-based rationale on which the traditional doctorate partly rests, faster than earlier reform cycles. Generative AI research is cited for doing literature synthesis, coding and writing; the authors' question is not whether AI replaces doctoral work — they say it cannot — but what happens when it can do enough of it to change how value is assigned.
 
-They also cite evidence that the shift is already measurable. Among US doctorate recipients with definite employment commitments, they report the share entering academe falling from 48 percent in 2001 to 36 percent in 2021; in the UK, they cite 59 percent of recent doctoral graduates working outside higher education. These figures are attributed to other sources, not tested here. The argument is that non-academic destinations are still framed as alternatives rather than integral pathways, sustained by incentives rewarding research output and program expansion.
+They also cite evidence that the shift is already measurable. Among US doctorate recipients with definite employment commitments, they report the share entering academe falling from 48 percent in 2001 to 36 percent in 2021; in the UK, they cite 59 percent of recent doctoral graduates working outside [[higher-ed|higher education]]. These figures are attributed to other sources, not tested here. The argument is that non-academic destinations are still framed as alternatives rather than integral pathways, sustained by incentives rewarding research output and program expansion.
 
 The paper is equally direct about risk. It cites a quasi-experiment in which AI-assisted student teams produced weaker designs than unassisted teams while rating their own creativity no lower. If AI makes competent-looking output easy, output as a signal weakens and the case for [[evaluative-judgment|assessing judgment]] grows stronger.
 

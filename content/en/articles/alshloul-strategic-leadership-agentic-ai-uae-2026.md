@@ -25,7 +25,7 @@ ai_assist:
     role: drafting
     date: "2026-12-20"
     agent: hermes-agent
-connected_concepts: [agentic-ai, educational-policy-ai, governance, guardrails, pedagogy]
+connected_concepts: [agentic-ai, educational-policy-ai, governance, guardrails, higher-ed, pedagogy]
 source_depth: full text
 verified: [citation, numbers]
 ---
@@ -47,7 +47,7 @@ The framework's three mechanisms are worth distinguishing. Safeguard shortfall a
 ## Leadership, pedagogy and public value
 For [[governance]] and [[educational-policy-ai]], the paper suggests that agentic AI is not only an IT procurement issue. It touches curriculum, assessment, privacy, equity and professional responsibility. A university might delegate scheduling or advising to an agent, but those actions affect students' opportunities and trust. Leaders need to ask whether the action is pedagogically appropriate, whether it is transparent to students, and whether there is a human who can explain and correct it. The authors frame this as alignment with educational purposes rather than compliance with generic AI principles.
 
-For [[guardrails]], the implication is that safeguards must be designed around the specific action and context. A general rule that "a human must be in the loop" is too vague if the human cannot see what the agent did or cannot reverse it. The framework's attention to intervention and remedy is useful: a meaningful human role requires time, information and authority. The paper does not measure how often these conditions hold in universities. Its UAE references are illustrative, not a national implementation study. Readers should treat the seven domains and four levels as a design and research agenda.
+For [[guardrails]], the implication is that safeguards must be designed around the specific action and context. A general rule that "a human must be in the loop" is too vague if the human cannot see what the agent did or cannot reverse it. The framework's attention to intervention and remedy is useful: a meaningful human role requires time, information and authority. The paper does not measure how often these conditions hold in [[higher-ed|universities]]. Its UAE references are illustrative, not a national implementation study. Readers should treat the seven domains and four levels as a design and research agenda.
 
 ## What this means for practice
 

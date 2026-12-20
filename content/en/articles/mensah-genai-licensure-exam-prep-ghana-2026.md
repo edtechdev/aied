@@ -29,11 +29,11 @@ ai_assist:
     role: drafting
     date: "2026-12-20"
     agent: hermes-agent
-connected_concepts: [academic-integrity, activity-theory-aied, cognitive-offloading, evaluative-judgment, generative-ai, self-regulated-learning, trust]
+connected_concepts: [academic-integrity, activity-theory-aied, cognitive-offloading, educational-policy-ai, evaluative-judgment, generative-ai, higher-ed, qualitative-research, self-regulated-learning, summative-assessment, trust]
 source_depth: full text
 verified: [citation, numbers]
 ---
-> **Synthesis:** Mensah et al. (2026) move the question from whether pre-service teachers use [[generative-ai|generative AI]] to how it sits inside a working system of professional learning while candidates prepare for the Ghana Teacher Licensure Examination. Framed by [[activity-theory-aied|activity theory]], the study treats GenAI as one mediating artifact among textbooks, lecture notes, past questions, peers, lecturers, and professional expectations, and asks which tensions surface when a new tool enters a self-directed, assessment-oriented practice. The design is an interpretivist qualitative case study: interviews with 12 pre-service teachers at one public College of Education in Ghana, conducted in June and July 2025 and analyzed through reflexive thematic analysis. Four interconnected themes describe GenAI as a mediator of professional learning, trust as negotiated through collaborative comparison, institutional expectations carried informally by lecturers, and tensions around efficiency, convenience, dependence, and the quality of technological support. The authors are explicit: the study explains reported practices, not effects on learning, reasoning, or licensure performance.
+> **Synthesis:** Mensah et al. (2026) move the question from whether pre-service teachers use [[generative-ai|generative AI]] to how it sits inside a working system of professional learning while candidates prepare for the Ghana Teacher Licensure [[summative-assessment|Examination]]. Framed by [[activity-theory-aied|activity theory]], the study treats GenAI as one mediating artifact among textbooks, lecture notes, past questions, peers, lecturers, and professional expectations, and asks which tensions surface when a new tool enters a self-directed, assessment-oriented practice. The design is an interpretivist [[qualitative-research|qualitative]] case study: interviews with 12 pre-service teachers at one public [[higher-ed|College]] of Education in Ghana, conducted in June and July 2025 and analyzed through reflexive thematic analysis. Four interconnected themes describe GenAI as a mediator of professional learning, trust as negotiated through collaborative comparison, institutional expectations carried informally by lecturers, and tensions around efficiency, convenience, dependence, and the quality of technological support. The authors are explicit: the study explains reported practices, not effects on learning, reasoning, or licensure performance.
 
 ## Key Findings
 
@@ -55,7 +55,7 @@ Participants did not describe substitution. They placed GenAI alongside lecture 
 
 ## Expectations without a policy
 
-No formal institution-wide GenAI policy existed, so expectations came from lecturers, curriculum requirements, and professional norms. Tutors neither banned the tools nor endorsed them; they stressed that the GTLE assesses candidates' own understanding, which participants linked to [[academic-integrity|academic integrity]] and to their future pupils. The vacuum cut both ways: one participant found it flexible, another worried that using AI might be read as cheating. Institutional culture, the authors suggest, did not cleanly substitute for policy.
+No formal institution-wide [[educational-policy-ai|GenAI policy]] existed, so expectations came from lecturers, curriculum requirements, and professional norms. Tutors neither banned the tools nor endorsed them; they stressed that the GTLE assesses candidates' own understanding, which participants linked to [[academic-integrity|academic integrity]] and to their future pupils. The vacuum cut both ways: one participant found it flexible, another worried that using AI might be read as cheating. Institutional culture, the authors suggest, did not cleanly substitute for policy.
 
 ## Tensions participants named
 

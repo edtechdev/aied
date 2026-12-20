@@ -26,7 +26,7 @@ ai_assist:
     role: drafting
     date: "2026-12-20"
     agent: hermes-agent
-connected_concepts: [agency, cognitive-offloading, generative-ai, help-seeking, higher-ed, metacognition, motivation, prompt-engineering, scaffolding, self-assessment, self-efficacy, self-regulated-learning, socratic-method]
+connected_concepts: [agency, cognitive-offloading, generative-ai, help-seeking, higher-ed, math-education, metacognition, motivation, prompt-engineering, scaffolding, self-assessment, self-efficacy, self-regulated-learning, socratic-method]
 source_depth: full text
 verified: [citation, numbers]
 ---
@@ -40,7 +40,7 @@ verified: [citation, numbers]
 4. **Adaptation was mostly the student's initiative.** Students continued a working strategy, requested harder or easier questions, or changed topic; in the majority of coded adaptive decisions the student initiated the change.
 5. **Several elements of self-regulation appeared only in trace form.** Evidence for [[self-efficacy]], self-evaluation, causal attribution, self-satisfaction, imagery, time management, interest incentives and self-recording was rare, and usually surfaced when a tutor reflection prompt invited it.
 6. **Two elements never appeared.** Goal orientation and self-consequence had no evidence; outcome expectations, environmental structuring and metacognitive monitoring were judged implicit at best.
-7. **The tutors modeled and praised often.** Both demonstrated steps, restated worked solutions and gave positive feedback, supports the authors link to [[self-efficacy]], though the cited evidence comes from primary mathematics, not AI tutoring.
+7. **The tutors modeled and praised often.** Both demonstrated steps, restated worked solutions and gave positive feedback, supports the authors link to [[self-efficacy]], though the cited evidence comes from primary [[math-education|mathematics]], not AI tutoring.
 
 ## Two tutors, 134 transcripts, one coding frame
 

@@ -27,7 +27,7 @@ ai_assist:
     role: drafting
     date: "2026-12-20"
     agent: hermes-agent
-connected_concepts: [academic-integrity, critical-ai-literacy, hallucination-risk, higher-ed, librarians, longitudinal-research, meta-analysis-systematic-review, self-efficacy, self-report-measures, teacher-ai-competency, teacher-role, technology-acceptance-model]
+connected_concepts: [academic-integrity, ai-literacy, critical-ai-literacy, critical-thinking, ethics, hallucination-risk, higher-ed, librarians, longitudinal-research, meta-analysis-systematic-review, self-efficacy, self-report-measures, teacher-ai-competency, teacher-role, technology-acceptance-model]
 source_depth: full text
 verified: [citation, numbers]
 ---
@@ -36,8 +36,8 @@ verified: [citation, numbers]
 ## Key Findings
 
 1. **The field is expanding, not accumulating.** All included studies appeared between 2024 and 2026, and output through November 2026 already exceeded the previous two years combined.
-2. **One label covers three constructs.** Critical generative AI literacy is operationalized as tool competence, critical evaluation, or ethics and academic integrity, with "criticality" in a different place in each.
-3. **Five dimensions cohere.** Technical–instrumental knowledge, academic critical evaluation, composite ethical responsibility, teaching–research translation and emotional–institutional perception form a testable structure.
+2. **One label covers three constructs.** Critical generative [[ai-literacy|AI literacy]] is operationalized as tool competence, [[critical-thinking|critical evaluation]], or ethics and academic integrity, with "criticality" in a different place in each.
+3. **Five dimensions cohere.** Technical–instrumental knowledge, academic critical evaluation, composite [[ethics|ethical]] responsibility, teaching–research translation and emotional–institutional perception form a testable structure.
 4. **Literacy is nearly always an antecedent.** Studies ask what literacy predicts — use, instructional innovation, integrity — far more often than where literacy comes from.
 5. **The evidence is cross-sectional.** Only one [[longitudinal-research|longitudinal study]] appears, and most intervention studies are single-group pre-post, so change over time is hard to attribute.
 6. **Geography and institutional practice are thin.** Sub-Saharan Africa and Latin America are barely represented, and guidelines are often absent.

@@ -27,7 +27,7 @@ ai_assist:
     role: drafting
     date: "2026-12-20"
     agent: hermes-agent
-connected_concepts: [academic-integrity, ai-literacy, critical-ai-literacy, ethics, explainable-ai, generative-ai, governance, hallucination-risk, philosophy-of-ai-in-education, teacher-ai-competency]
+connected_concepts: [academic-integrity, ai-literacy, critical-ai-literacy, ethics, explainable-ai, generative-ai, governance, hallucination-risk, higher-ed, philosophy-of-ai-in-education, teacher-ai-competency]
 source_depth: full text
 verified: [citation, numbers]
 ---
@@ -45,7 +45,7 @@ verified: [citation, numbers]
 
 ## Review design and evidence base
 
-This theoretical review uses a narrative and selective approach guided by relevance and conceptual contribution. Searches across SCOPUS, ERIC and Google Scholar covered literature published between 2017 and 2025, and the authors report that 191 papers were identified and duplicate records removed. Inclusion required peer-reviewed higher education work proposing AI literacy frameworks or conceptual models; K-12 studies, purely technical papers, editorials and conference abstracts were excluded. Analysis proceeded in three phases: epistemic deconstruction, thematic problematization and functional reconstruction. A documentary matrix coded framework type, dimensions, competencies, ethical treatment, epistemological reflection and references to governance. The authors state that no meta-analysis was performed and that the corpus centered on Long and Magerko, Ng et al., Wang et al. and UNESCO, with supporting work from philosophy and AI policy.
+This theoretical review uses a narrative and selective approach guided by relevance and conceptual contribution. Searches across SCOPUS, ERIC and Google Scholar covered literature published between 2017 and 2025, and the authors report that 191 papers were identified and duplicate records removed. Inclusion required peer-reviewed [[higher-ed|higher education]] work proposing AI literacy frameworks or conceptual models; K-12 studies, purely technical papers, editorials and conference abstracts were excluded. Analysis proceeded in three phases: epistemic deconstruction, thematic problematization and functional reconstruction. A documentary matrix coded framework type, dimensions, competencies, ethical treatment, epistemological reflection and references to governance. The authors state that no meta-analysis was performed and that the corpus centered on Long and Magerko, Ng et al., Wang et al. and UNESCO, with supporting work from philosophy and AI policy.
 
 ## Five dimensions with epistemology as the mediating core
 

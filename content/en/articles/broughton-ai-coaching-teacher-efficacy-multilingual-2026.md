@@ -28,11 +28,11 @@ ai_assist:
     role: drafting
     date: "2026-12-20"
     agent: hermes-agent
-connected_concepts: [automated-assessment, human-in-the-loop-ai, mixed-methods-research, multilingual-learning, rubrics, scaffolding, self-efficacy, special-education, teacher-ai-competency, teacher-role]
+connected_concepts: [automated-assessment, human-in-the-loop-ai, k-12, language-learning, llm, mixed-methods-research, multilingual-learning, rubrics, scaffolding, self-efficacy, special-education, teacher-ai-competency, teacher-role]
 source_depth: full text
 verified: [citation, numbers]
 ---
-> **Synthesis:** Broughton, Randolph, and Ovalle (2026) report a year-long, mixed-methods study of a job-embedded professional development model that paired instructional coaching with an AI agent built to turn the WIDA Language Charts into curriculum-based [[rubrics|rubrics]] for [[multilingual-learning|multilingual learners]]. Working with 5th grade teachers at one southeastern US elementary school where about half the students were MLLs, coaches led a weekly data-dialogue protocol while teachers used the agent's rubrics to plan instruction, set explicit language objectives, and monitor English language development. The authors describe the agent as a translation layer that lowered the interpretive burden of a dense standards framework and as a [[scaffolding|scaffold]] for [[self-efficacy|teacher efficacy]] rather than a replacement for professional judgment. Teachers reported stronger confidence on two validated inventories, and the students tracked across the year exceeded their growth thresholds at a higher rate than the prior cohort, though the authors caution that the design cannot attribute that growth cleanly to the AI tool.
+> **Synthesis:** Broughton, Randolph, and Ovalle (2026) report a year-long, mixed-methods study of a job-embedded professional development model that paired instructional coaching with an AI agent built to turn the WIDA Language Charts into curriculum-based [[rubrics|rubrics]] for [[multilingual-learning|multilingual learners]]. Working with 5th grade teachers at one southeastern US elementary school where about half the students were MLLs, coaches led a weekly data-dialogue protocol while teachers used the agent's rubrics to plan instruction, set explicit language objectives, and monitor [[language-learning|English]] language development. The authors describe the agent as a translation layer that lowered the interpretive burden of a dense standards framework and as a [[scaffolding|scaffold]] for [[self-efficacy|teacher efficacy]] rather than a replacement for professional judgment. Teachers reported stronger confidence on two validated inventories, and the students tracked across the year exceeded their growth thresholds at a higher rate than the prior cohort, though the authors caution that the design cannot attribute that growth cleanly to the AI tool.
 
 ## Key Findings
 
@@ -46,7 +46,7 @@ verified: [citation, numbers]
 
 ## What the study did
 
-Twelve educators participated — four coaches and the 5th grade teachers and specialists, eight of whom had complete survey data — in a concurrent [[mixed-methods-research|mixed methods]] design combining pre/post scores on two validated teacher-efficacy inventories, coach focus groups and WIDA ACCESS outcomes for 41 students who moved from 4th to 5th grade. The first author coached the coaches, built the custom GPT named the WIDA-Aligned Rubric Builder, and holds copyright to the protocol, conflicts the team names in its reflexivity statement.
+Twelve educators participated — four coaches and the 5th grade teachers and specialists, eight of whom had complete survey data — in a concurrent [[mixed-methods-research|mixed methods]] design combining pre/post scores on two validated teacher-efficacy inventories, coach focus groups and WIDA ACCESS outcomes for 41 students who moved from 4th to 5th grade. The first author coached the coaches, built the custom [[llm|GPT]] named the WIDA-Aligned Rubric Builder, and holds copyright to the protocol, conflicts the team names in its reflexivity statement.
 
 ## The agent as a translation layer
 
@@ -70,7 +70,7 @@ Distinguishing language difference from disability improved least, which the aut
 
 ## Limitations
 
-- Exploratory, single-site design with a small sample — 8 teachers in survey analyses and 41 student pairs — so generalizability is limited; replication across schools and grade bands is needed.
+- Exploratory, single-site design with a small sample — 8 teachers in survey analyses and 41 student pairs — so generalizability is limited; replication across [[k-12|schools]] and grade bands is needed.
 - Student growth cannot be attributed to the AI rubric: small-group placement was fluid by design, exposure was not controlled, other professional development ran concurrently, and there was no comparison group.
 - The first author designed the AI agent and the protocol and holds copyright to the latter, a confirmation-bias risk; coaches' independent reports and standardized instruments were used to mitigate it.
 - The state assessment changed between the two years, so the authors compared proficiency levels and recommend caution; effect sizes from so few students are unstable.

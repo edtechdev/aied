@@ -26,7 +26,7 @@ ai_assist:
     role: drafting
     date: "2026-12-20"
     agent: hermes-agent
-connected_concepts: [change-management, global-south, governance, higher-ed, institutional-ai-infrastructure, self-report-measures, stakeholders, student-experience]
+connected_concepts: [change-management, educational-policy-ai, global-south, governance, higher-ed, institutional-ai-infrastructure, self-report-measures, stakeholders, student-experience]
 source_depth: full text
 verified: [citation, numbers]
 ---
@@ -51,7 +51,7 @@ Foresight, in this account, is a sensing capacity: scanning for technological sh
 
 ## Students as witnesses to institutional agility
 
-The second mediator is unusual: it is not an institutional property but students' perception of one. The authors defend this on [[stakeholders|stakeholder]] grounds — students meet strategy through platforms, policies and administrative practice, so their reports record whether agility is visible in use rather than whether managers have decided it. Agility means detecting change and reallocating resources quickly, and students encounter it as a [[student-experience|student experience]] of how structures, processes and [[governance|governance]] adapt when technology shifts. Reading this as students' perceptions causing readiness would be a mistake; in the model, perceived agility sits between foresight and readiness, and the authors concede respondents may not know all the capabilities they were asked about.
+The second mediator is unusual: it is not an institutional property but students' perception of one. The authors defend this on [[stakeholders|stakeholder]] grounds — students meet strategy through platforms, [[educational-policy-ai|policies]] and administrative practice, so their reports record whether agility is visible in use rather than whether managers have decided it. Agility means detecting change and reallocating resources quickly, and students encounter it as a [[student-experience|student experience]] of how structures, processes and [[governance|governance]] adapt when technology shifts. Reading this as students' perceptions causing readiness would be a mistake; in the model, perceived agility sits between foresight and readiness, and the authors concede respondents may not know all the capabilities they were asked about.
 
 ## What this means for practice
 

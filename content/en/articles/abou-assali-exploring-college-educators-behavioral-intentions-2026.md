@@ -28,7 +28,7 @@ ai_assist:
     role: drafting
     date: "2026-12-20"
     agent: hermes-agent
-connected_concepts: [ai-literacy, change-management, generative-ai, institutional-ai-infrastructure, motivation, quantitative-research, self-report-measures, social-norms-ai-use, teacher-ai-competency, technology-acceptance-model]
+connected_concepts: [ai-literacy, change-management, generative-ai, higher-ed, institutional-ai-infrastructure, motivation, quantitative-research, self-report-measures, social-norms-ai-use, teacher-ai-competency, technology-acceptance-model]
 source_depth: full text
 verified: [citation, numbers]
 ---
@@ -46,7 +46,7 @@ verified: [citation, numbers]
 
 ## What UTAUT2 found in a UAE faculty sample
 
-An online UTAUT2 questionnaire reached 385 college educators in higher education in the United Arab Emirates. The five-point instrument was piloted with 30 respondents. The sample spanned mathematics, English, Arabic, engineering, business, and other subjects. The authors used partial least squares structural equation modeling in Smart PLS4. Factor loadings exceeded 0.7, reliability ranged from 0.708 to 0.877, average variance extracted exceeded 0.5, and composite reliability exceeded 0.7.
+An online UTAUT2 questionnaire reached 385 college educators in [[higher-ed|higher education]] in the United Arab Emirates. The five-point instrument was piloted with 30 respondents. The sample spanned mathematics, English, Arabic, engineering, business, and other subjects. The authors used partial least squares structural equation modeling in Smart PLS4. Factor loadings exceeded 0.7, reliability ranged from 0.708 to 0.877, average variance extracted exceeded 0.5, and composite reliability exceeded 0.7.
 
 In the structural model, habit was the strongest correlate of behavioral intention (β = 0.444, T = 9.891), followed by facilitating conditions (β = 0.209, T = 4.632), price value (β = 0.2, T = 4.707), performance expectancy (β = 0.16, T = 3.746), and effort expectancy (β = 0.142, T = 3.793). Social influence (β = 0.064, T = 1.34) and hedonic motivation (β = −0.013, T = 0.234) were not supported. Habit predicted use (β = 0.337, T = 5.497), and intention predicted use (β = 0.381, T = 7.74).
 

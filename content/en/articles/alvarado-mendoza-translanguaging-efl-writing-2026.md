@@ -24,7 +24,7 @@ ai_assist:
     role: drafting
     date: "2026-12-20"
     agent: hermes-agent
-connected_concepts: [equity-in-ai-education, evaluative-judgment, feedback, generative-ai, language-learning, metacognition, multilingual-learning, teacher-education, teacher-role, writing-education]
+connected_concepts: [equity-in-ai-education, evaluative-judgment, feedback, generative-ai, language-learning, metacognition, multilingual-learning, scaffolding, teacher-education, teacher-role, writing-education]
 source_depth: full text
 verified: [citation, numbers]
 ---
@@ -46,7 +46,7 @@ The framework's heuristic is deliberately modest. It does not claim that an AI m
 ## Conditions for implementation
 For [[teacher-education]], the paper's most useful contribution is its list of contextual conditions. Access to devices and connectivity, institutional expectations about language, teacher preparation and language ideologies can all enable or constrain the framework. In a Latin American context, a teacher may work with students whose multilingual repertoires include Indigenous languages, Spanish and English; a model's default response may privilege one variety or one language. The framework asks the teacher to make those choices visible rather than letting the tool's default become the curriculum. That is an equity issue as well as a pedagogical one, linking to [[equity-in-ai-education]].
 
-The paper is conceptual, not an empirical intervention. It does not report student outcomes, teacher implementation data or a validated rubric for evaluative judgment. Its contribution is to describe a coherent framework and to identify the conditions under which it could be tested. A future study could compare a translanguaging-plus-AI sequence with ordinary AI assistance on students' revision quality, metacognitive awareness and authorship. Until then, the framework should be used as a design proposal for teachers and researchers, not as evidence that reflective scaffolding improves writing.
+The paper is conceptual, not an empirical intervention. It does not report student outcomes, teacher implementation data or a validated rubric for evaluative judgment. Its contribution is to describe a coherent framework and to identify the conditions under which it could be tested. A future study could compare a translanguaging-plus-AI sequence with ordinary AI assistance on students' revision quality, metacognitive awareness and authorship. Until then, the framework should be used as a design proposal for teachers and researchers, not as evidence that reflective [[scaffolding|scaffolding]] improves writing.
 
 ## What this means for practice
 - **Instructors.** Ask students to compare AI-generated and multilingual alternatives against explicit criteria before deciding what to accept.

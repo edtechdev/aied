@@ -26,7 +26,7 @@ ai_assist:
     role: drafting
     date: "2026-12-20"
     agent: hermes-agent
-connected_concepts: [academic-integrity, ai-detection, assessment, assessment-validity, authentic-assessment, ethics, generative-ai, governance, privacy]
+connected_concepts: [academic-integrity, ai-detection, assessment, assessment-validity, authentic-assessment, ethics, generative-ai, governance, higher-ed, privacy]
 source_depth: full text
 verified: [citation, numbers]
 ---
@@ -50,7 +50,7 @@ The review followed PRISMA-ScR guidance and drew on Scopus and Web of Science, w
 
 ## Thematic and geographic concentration
 
-Keyword co-occurrence maps place artificial intelligence, large language models, and higher education at the center, surrounded by clusters on educational implementation and [[assessment]] (including quality assurance, plagiarism, and critical thinking), technical foundations (machine learning, transformers, prompt engineering, accuracy), specific applications (chatbot, NLP, academic writing, LLMs), and governance concerns (education, ethics, security, chatbots). Country co-authorship is hierarchical: the United States, the United Kingdom, and China act as hubs, with regional clusters in Europe and an emerging group in Saudi Arabia, the United Arab Emirates, Malaysia, and Indonesia; Mexico, Brazil, and India appear as peripheral but strategic nodes. The authors call for stronger inclusion of Latin America and Africa. Journal impact also diverges from output: IEEE Access leads with 20 publications and 52 citations, whereas Interactive Learning Environments draws 540 citations from 5 publications.
+Keyword co-occurrence maps place artificial intelligence, large language models, and [[higher-ed|higher education]] at the center, surrounded by clusters on educational implementation and [[assessment]] (including quality assurance, plagiarism, and critical thinking), technical foundations (machine learning, transformers, prompt engineering, accuracy), specific applications (chatbot, NLP, academic writing, LLMs), and governance concerns (education, ethics, security, chatbots). Country co-authorship is hierarchical: the United States, the United Kingdom, and China act as hubs, with regional clusters in Europe and an emerging group in Saudi Arabia, the United Arab Emirates, Malaysia, and Indonesia; Mexico, Brazil, and India appear as peripheral but strategic nodes. The authors call for stronger inclusion of Latin America and Africa. Journal impact also diverges from output: IEEE Access leads with 20 publications and 52 citations, whereas Interactive Learning Environments draws 540 citations from 5 publications.
 
 ## Toward a multi-level quality assurance framework
 

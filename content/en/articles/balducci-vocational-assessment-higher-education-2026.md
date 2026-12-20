@@ -26,7 +26,7 @@ ai_assist:
     role: drafting
     date: "2026-12-20"
     agent: hermes-agent
-connected_concepts: [academic-integrity, ai-detection, assessment-validity, authentic-assessment, collaborative-learning, creativity, critical-thinking, generative-ai, process-oriented-assessment, reducing-ai-misuse, rubrics, situated-learning, vocational-education]
+connected_concepts: [academic-integrity, ai-detection, assessment-validity, authentic-assessment, collaborative-learning, creativity, critical-thinking, generative-ai, higher-ed, process-oriented-assessment, reducing-ai-misuse, rubrics, situated-learning, vocational-education]
 source_depth: full text
 verified: [citation, numbers]
 ---
@@ -46,7 +46,7 @@ verified: [citation, numbers]
 
 ## Why the common safeguards fall short
 
-Balducci begins from an impasse: universities responded to generative AI mainly through integrity policies and [[ai-detection]], yet detection is unreliable and these policies do not resolve how to assess legitimate use. The framework distinguishes security from academic integrity. Integrity concerns honesty, trust, and responsibility, whereas security safeguards validity through design. If an assessment is compromised, evidence of learning is invalid.
+Balducci begins from an impasse: [[higher-ed|universities]] responded to generative AI mainly through integrity policies and [[ai-detection]], yet detection is unreliable and these policies do not resolve how to assess legitimate use. The framework distinguishes security from academic integrity. Integrity concerns honesty, trust, and responsibility, whereas security safeguards validity through design. If an assessment is compromised, evidence of learning is invalid.
 
 The critique of critical thinking and creativity rests on two mechanisms. Generative AI can produce work that appears critical or creative. A case study of attempted cheating with GPT-4 found that a marker judged the work weak in higher-level skills yet acknowledged it could pass and be improved without research. Dependence on AI may also inhibit critical thought and lower creative confidence. An experiment with 225 university students found AI enhanced creative performance with less effort. Focusing assessment on these constructs may therefore be counterproductive.
 

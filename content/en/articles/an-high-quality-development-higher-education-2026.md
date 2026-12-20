@@ -28,11 +28,11 @@ ai_assist:
     role: drafting
     date: "2026-12-20"
     agent: hermes-agent
-connected_concepts: [academic-integrity, ai-literacy, assessment, distributed-cognition, edtech-platform, educational-policy-ai, generative-ai, governance, human-ai-collaboration, learning-analytics, privacy, teacher-role]
+connected_concepts: [academic-integrity, ai-literacy, assessment, distributed-cognition, edtech-platform, educational-policy-ai, generative-ai, governance, higher-ed, human-ai-collaboration, learning-analytics, privacy, teacher-role, undergraduate-education]
 source_depth: full text
 verified: [citation, numbers]
 ---
-> **Synthesis:** An et al. (2026) set out to explain how artificial intelligence supports the high-quality development of higher education in Shandong province and what currently blocks that support, through a [[educational-policy-ai|conceptual and policy analysis]] of a single province rather than new data collection. They build a three-layer framework linking technology, [[human-ai-collaboration|human-AI collaboration]] and quality, ground it in [[distributed-cognition|distributed cognition]] and related theory, and read it against provincial policy texts, institutional reports, statistics and reviewed literature. The argument is that AI improves teaching, [[governance|governance]] and resource allocation only through a mediated chain of four mechanisms: data-driven decision-making, cognitive enhancement, collaboration, and governance optimization. The qualification is documentary: deployment is fragmented, [[ai-literacy|faculty AI literacy]] is thin, [[generative-ai|generative AI]] use sits mainly in low-level tasks such as grading and courseware, and [[academic-integrity|academic integrity]] and [[privacy|privacy]] rules trail practice, so the paper closes with a sequenced policy package and dated targets rather than evidence of demonstrated impact.
+> **Synthesis:** An et al. (2026) set out to explain how artificial intelligence supports the high-quality development of [[higher-ed|higher education]] in Shandong province and what currently blocks that support, through a [[educational-policy-ai|conceptual and policy analysis]] of a single province rather than new data collection. They build a three-layer framework linking technology, [[human-ai-collaboration|human-AI collaboration]] and quality, ground it in [[distributed-cognition|distributed cognition]] and related theory, and read it against provincial policy texts, institutional reports, statistics and reviewed literature. The argument is that AI improves teaching, [[governance|governance]] and resource allocation only through a mediated chain of four mechanisms: data-driven decision-making, cognitive enhancement, collaboration, and governance optimization. The qualification is documentary: deployment is fragmented, [[ai-literacy|faculty AI literacy]] is thin, [[generative-ai|generative AI]] use sits mainly in low-level tasks such as grading and courseware, and [[academic-integrity|academic integrity]] and [[privacy|privacy]] rules trail practice, so the paper closes with a sequenced policy package and dated targets rather than evidence of demonstrated impact.
 
 *This page summarizes a conceptual paper. It reports no new data: the authors combine conceptual analysis, policy document analysis, secondary statistical data and institutional case reports to propose a three-layer analytical framework and five policy pathways.*
 
@@ -71,7 +71,7 @@ The five recommendations form an interlocking system: a provincial coordination 
 ## Limitations
 
 - No primary survey or interview data; the authors state they cannot estimate causal coefficients.
-- Case selection covers representative public undergraduate universities, excluding private institutions and vocational colleges.
+- Case selection covers representative public [[undergraduate-education|undergraduate]] universities, excluding private institutions and vocational colleges.
 - Sources are official and self-reported, so provincial targets and institutional pilot results are not independently verified.
 - The analysis rests on developments up to 2025, and generative AI's rapid evolution may date the diagnosis.
 - Transferability beyond Shandong is argued rather than tested.

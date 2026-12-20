@@ -29,7 +29,7 @@ ai_assist:
     role: drafting
     date: "2026-12-20"
     agent: hermes-agent
-connected_concepts: [ai-literacy, curriculum-design, digital-divide, educational-policy-ai, generative-ai, global-south, mixed-methods-research, professional-training, quantitative-research, self-efficacy, self-report-measures, teacher-ai-competency, technology-acceptance-model]
+connected_concepts: [ai-literacy, curriculum-design, digital-divide, educational-policy-ai, generative-ai, global-south, k-12, mixed-methods-research, professional-training, quantitative-research, self-efficacy, self-report-measures, teacher-ai-competency, technology-acceptance-model]
 source_depth: full text
 verified: [citation, numbers]
 ---
@@ -63,7 +63,7 @@ The "Differentiation Dilemma" shows that higher confidence comes with a changed 
 - **Administrators.** Treat support as part of the intervention: protect time for [[professional-training|professional development]] that moves past tool demonstrations into critical review, and publish simple rules on acceptable use.
 - **Policymakers.** Pair adoption initiatives with guidance on academic integrity, data privacy and the digital divide, since teachers in the interviews said they were guessing when no guidance arrived.
 - **Institutions.** Recognize the editing work that differentiated materials require; the confidence gain depends on teachers having capacity to review output.
-- **Researchers.** Test the reciprocal model with longitudinal or experimental designs, and compare public and private, urban and rural schools, before treating these associations as causal.
+- **Researchers.** Test the reciprocal model with longitudinal or experimental designs, and compare public and private, urban and rural [[k-12|schools]], before treating these associations as causal.
 
 ## Limitations
 

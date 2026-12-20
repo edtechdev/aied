@@ -29,7 +29,7 @@ ai_assist:
     role: drafting
     date: "2026-12-20"
     agent: hermes-agent
-connected_concepts: [ai-technologies, educational-measurement, equity-in-ai-education, governance, inclusive-learning, institutional-ai-infrastructure, mixed-methods-research, professional-training, quantitative-research, scaffolding, self-regulated-learning, self-report-measures, teacher-ai-competency, teacher-education, universal-design-for-learning]
+connected_concepts: [ai-technologies, educational-measurement, equity-in-ai-education, governance, inclusive-learning, institutional-ai-infrastructure, k-12, mixed-methods-research, professional-training, quantitative-research, scaffolding, self-regulated-learning, self-report-measures, teacher-ai-competency, teacher-education, universal-design-for-learning]
 source_depth: full text
 verified: [citation, numbers]
 ---
@@ -67,7 +67,7 @@ Collaboration and institutional support drew the weakest agreement, with some it
 ## Limitations
 
 - The cross-sectional design admits no causal claims; paths are associational.
-- Non-probability snowball sampling, concentrated in five Italian regions and in public primary schools, with 86.4% women, rules out population-level inference.
+- Non-probability snowball sampling, concentrated in five Italian regions and in public primary [[k-12|schools]], with 86.4% women, rules out population-level inference.
 - Confirmatory factor models missed conventional fit thresholds, so invariance across stage and gender is preliminary and group mean comparisons need caution.
 - Competence and use are self-reported; a Harman single-factor test left 45.7% of variance on the first factor, so common-method bias cannot be ruled out.
 - The qualitative strand rests on optional open-ended items, and the structural model is exploratory.

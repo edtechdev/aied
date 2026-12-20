@@ -27,7 +27,7 @@ ai_assist:
     role: drafting
     date: "2026-12-20"
     agent: hermes-agent
-connected_concepts: [critical-ai-literacy, culturally-relevant-pedagogy, digital-divide, generative-ai, math-education, misconceptions, qualitative-research, teacher-education, tpack, visualization]
+connected_concepts: [critical-ai-literacy, culturally-relevant-pedagogy, digital-divide, generative-ai, higher-ed, math-education, misconceptions, qualitative-research, teacher-education, tpack, undergraduate-education, visualization]
 source_depth: full text
 verified: [citation, numbers]
 ---
@@ -43,7 +43,7 @@ verified: [citation, numbers]
 
 ## Study design
 
-The cohort comprised thirty first-year Bachelor of Education students preparing to teach mathematics in one [[teacher-education|teacher education]] program in Zimbabwe: sixteen women and fourteen men aged between nineteen and twenty-four, eight of whom reported limited or no prior experience with educational technologies. Sessions ran in a computer laboratory with twenty functional desktop computers, intermittent connectivity averaging two to three Mbps and periodic power interruptions, conditions typical of local higher education.
+The cohort comprised thirty first-year [[undergraduate-education|Bachelor]] of Education students preparing to teach mathematics in one [[teacher-education|teacher education]] program in Zimbabwe: sixteen women and fourteen men aged between nineteen and twenty-four, eight of whom reported limited or no prior experience with educational technologies. Sessions ran in a computer laboratory with twenty functional desktop computers, intermittent connectivity averaging two to three Mbps and periodic power interruptions, conditions typical of local [[higher-ed|higher education]].
 
 Five three-hour practical sessions over an eight-week period followed a three-phase structure. Exploration used GeoGebra AI sliders, unit-circle tools, ChatGPT explanations pitched to a Grade 1 learner and then a Form 6 learner, and MathChat geometry dialogues. Pedagogical design had groups build activities such as Harvest Share and Village Post; reflection covered AI reliability and infrastructure constraints. The worksheets were reviewed for content validity and alignment but not piloted.
 

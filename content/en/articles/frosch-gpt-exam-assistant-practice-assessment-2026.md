@@ -25,7 +25,7 @@ ai_assist:
     role: drafting
     date: "2026-12-20"
     agent: hermes-agent
-connected_concepts: [assessment, assessment-validity, automated-assessment, automated-question-generation, case-based-learning, feedback, generative-ai, higher-ed, human-in-the-loop-ai, learning-analytics, student-engagement, teacher-role, undergraduate-education]
+connected_concepts: [assessment, assessment-validity, automated-assessment, automated-question-generation, case-based-learning, conversational-ai, feedback, generative-ai, higher-ed, human-in-the-loop-ai, learning-analytics, llm, student-engagement, teacher-role, undergraduate-education]
 source_depth: full text
 verified: [citation, numbers]
 ---
@@ -33,7 +33,7 @@ verified: [citation, numbers]
 
 ## Key Findings
 1. **Practice intensity was similar in both formats.** Most surveyed students reported practicing between half an hour and two hours a week in either format.
-2. **Students used the EA more than earlier chatbot studies report.** About 40% of launched sessions ran through to the final case study.
+2. **Students used the EA more than earlier [[conversational-ai|chatbot]] studies report.** About 40% of launched sessions ran through to the final case study.
 3. **Progress was uneven.** Roughly two thirds of launches reached the case study, and many students viewed questions rather than answering them.
 4. **Fairness was rated high in both modes.** Students reported understanding their grades and accepted the grading criteria at similar levels in each phase.
 5. **Time pressure was the largest fairness gap.** Students were less likely to agree they had enough time to answer the EA questions than the Moodle ones.
@@ -42,7 +42,7 @@ verified: [citation, numbers]
 
 ## The assistant and the comparison it set up
 
-The EA was configured by system prompt on an off-the-shelf GPT model, with the module's 135-page lecture reader as its knowledge base. Questions were produced by [[automated-question-generation|automated generation]]: four free-text items and a closing [[case-based-learning|case-based]] question, with feedback after every task and a summary flagging the strongest answer. Instructors reviewed every EA-generated score and adjusted it where needed; six students requested manual grading, four over technical problems, two over disagreement. The comparison was the instructor-authored Moodle set of drag-and-drop, numerical and multiple-choice items plus a small share of free-text questions. The same students took both phases, EA first, on different topics, and the graded assignments differed in delivery: supervised on site for the EA, take-home for Moodle. The paper reports no random assignment and calls the comparison descriptive.
+The EA was configured by system prompt on an off-the-shelf [[llm|GPT]] model, with the module's 135-page lecture reader as its knowledge base. Questions were produced by [[automated-question-generation|automated generation]]: four free-text items and a closing [[case-based-learning|case-based]] question, with feedback after every task and a summary flagging the strongest answer. Instructors reviewed every EA-generated score and adjusted it where needed; six students requested manual grading, four over technical problems, two over disagreement. The comparison was the instructor-authored Moodle set of drag-and-drop, numerical and multiple-choice items plus a small share of free-text questions. The same students took both phases, EA first, on different topics, and the graded assignments differed in delivery: supervised on site for the EA, take-home for Moodle. The paper reports no random assignment and calls the comparison descriptive.
 
 ## What the logs showed about practice
 

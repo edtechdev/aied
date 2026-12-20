@@ -28,7 +28,7 @@ ai_assist:
     role: drafting
     date: "2026-12-20"
     agent: hermes-agent
-connected_concepts: [adaptive-learning, ai-avatars-and-synthetic-instructors, automated-assessment, automation-bias, cognitive-offloading, digital-divide, ethics, governance, institutional-ai-infrastructure, llm, medical-education, privacy, professional-training, professions-education, simulation, transfer-of-learning, virtual-and-augmented-reality]
+connected_concepts: [adaptive-learning, ai-avatars-and-synthetic-instructors, automated-assessment, automation-bias, bias-mitigation, cognitive-offloading, digital-divide, ethics, governance, institutional-ai-infrastructure, llm, medical-education, privacy, professional-training, professions-education, simulation, transfer-of-learning, virtual-and-augmented-reality]
 source_depth: full text
 verified: [citation, numbers]
 ---
@@ -60,7 +60,7 @@ Three implementation tiers are proposed: full-scale on-premise deployment for ac
 
 ## Ethical and professional boundaries
 
-The paper flags adoption risks. Training data include identifiable ultrasound images, surgical video, and clinical histories, so institutions need consent, anonymization, and secure storage, raising [[privacy]] and [[ethics]] questions treated as prerequisites rather than afterthoughts. Models trained largely in high-resource Western centers may underperform elsewhere, a bias and generalizability problem requiring diverse validation samples. The authors also cite evidence that AI-assisted learning can trade efficiency for ethical reasoning or clinical judgment when learners accept output without verification — a risk framed as [[automation-bias|automation bias]] — and answer it with a hybrid model: AI handles [[cognitive-offloading|cognitive offloading]] while human experts retain summative judgment and complex reasoning. Accreditation standards remain unsettled, leaving programs to navigate [[governance]] individually.
+The paper flags adoption risks. Training data include identifiable ultrasound images, surgical video, and clinical histories, so institutions need consent, anonymization, and secure storage, raising [[privacy]] and [[ethics]] questions treated as prerequisites rather than afterthoughts. Models trained largely in high-resource Western centers may underperform elsewhere, a [[bias-mitigation|bias]] and generalizability problem requiring diverse validation samples. The authors also cite evidence that AI-assisted learning can trade efficiency for ethical reasoning or clinical judgment when learners accept output without verification — a risk framed as [[automation-bias|automation bias]] — and answer it with a hybrid model: AI handles [[cognitive-offloading|cognitive offloading]] while human experts retain summative judgment and complex reasoning. Accreditation standards remain unsettled, leaving programs to navigate [[governance]] individually.
 
 ## What this means for practice
 

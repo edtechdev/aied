@@ -29,7 +29,7 @@ ai_assist:
     role: drafting
     date: "2026-12-20"
     agent: hermes-agent
-connected_concepts: [agency, ai-education, assessment, critical-ai-literacy, educational-policy-ai, explainable-ai, human-ai-collaboration, learning-analytics, personalized-learning, teacher-role]
+connected_concepts: [agency, ai-education, assessment, critical-ai-literacy, educational-policy-ai, equity-in-ai-education, explainable-ai, feedback, global-south, higher-ed, human-ai-collaboration, intelligent-tutoring, learning-analytics, meta-analysis-systematic-review, personalized-learning, teacher-role]
 source_depth: full text
 verified: [citation, numbers]
 ---
@@ -44,12 +44,12 @@ verified: [citation, numbers]
 3. **Five domains organize the corpus**: adaptive learning and pedagogy, curriculum transformation, data-driven assessment, pedagogical authority, and governance and algorithmic epistemology.
 4. **The central constructs are propositions, not findings**: adaptive epistemic ecosystems and post-linear pedagogy were named after inductive coding, then used as an interpretive test.
 5. **Analytics changes what counts as evidence of learning**, a shift the review calls algorithmic epistemology.
-6. **Evidence is strongest for bounded mechanisms** such as adaptive sequencing, real-time feedback, and embedded assessment, and thinner for claims that whole curricula become continuously emergent.
+6. **Evidence is strongest for bounded mechanisms** such as adaptive sequencing, real-time [[feedback|feedback]], and embedded assessment, and thinner for claims that whole curricula become continuously emergent.
 7. **Risks are conditional rather than inevitable**: cognitive dependency, lost epistemic diversity, and algorithmic normalization trace to design and governance choices.
 
 ## From tool adoption to ecosystem accounts
 
-Saparbaykyzy et al. separate three layers of AI-mediated education. System-based models treat education as bounded inputs, processes, and outputs, deploying intelligent tutoring, adaptive platforms, and automated assessment to optimize them. Data-driven environments add monitoring and prediction but, the review argues, often retain an optimization logic. An adaptive epistemic ecosystem is an evolving network in which learners, educators, AI agents, data repositories, assessment systems, and institutions interact recursively, with adaptive feedback, accountable agency, and constraining governance. Post-linear pedagogy concerns the architecture of progression rather than a rejection of sequence: curriculum, feedback, [[assessment]], and teacher judgment can reshape the next step while disciplinary structure remains. It differs from [[personalized-learning|personalization]], which tailors content, pace, or support to an individual.
+Saparbaykyzy et al. separate three layers of AI-mediated education. System-based models treat education as bounded inputs, processes, and outputs, deploying [[intelligent-tutoring|intelligent tutoring]], adaptive platforms, and automated assessment to optimize them. Data-driven environments add monitoring and prediction but, the review argues, often retain an optimization logic. An adaptive epistemic ecosystem is an evolving network in which learners, educators, AI agents, data repositories, assessment systems, and institutions interact recursively, with adaptive feedback, accountable agency, and constraining governance. Post-linear pedagogy concerns the architecture of progression rather than a rejection of sequence: curriculum, feedback, [[assessment]], and teacher judgment can reshape the next step while disciplinary structure remains. It differs from [[personalized-learning|personalization]], which tailors content, pace, or support to an individual.
 
 ## Teachers, authority, and the allocation of judgment
 
@@ -57,11 +57,11 @@ The reviewed studies describe [[teacher-role|teachers]] becoming epistemic desig
 
 ## Data, validation, and unequal epistemologies
 
-Algorithmic epistemology names how computational systems shape what is produced, validated, and operationalized as educational knowledge. Overreliance on measurable proxies can marginalize creativity, ethical reasoning, collaboration, and cultural understanding, while [[explainable-ai|explainability]] is treated as necessary for trust and oversight. Equity concerns are structural: data infrastructures reflect linguistic and institutional settings, so systems developed in dominant contexts may reproduce epistemic asymmetries, and some communities gain tools while losing control of the categories that interpret learning. [[critical-ai-literacy|Critical data and AI literacy]] is proposed as a safeguard, shifting attention from access toward participation and [[agency]] over data practices. Cognitive dependency, lost epistemic diversity, and algorithmic normalization appear as conditional trajectories, not inevitable outcomes.
+Algorithmic epistemology names how computational systems shape what is produced, validated, and operationalized as educational knowledge. Overreliance on measurable proxies can marginalize creativity, ethical reasoning, collaboration, and cultural understanding, while [[explainable-ai|explainability]] is treated as necessary for trust and oversight. [[equity-in-ai-education|Equity concerns]] are structural: data infrastructures reflect linguistic and institutional settings, so systems developed in dominant contexts may reproduce epistemic asymmetries, and some communities gain tools while losing control of the categories that interpret learning. [[critical-ai-literacy|Critical data and AI literacy]] is proposed as a safeguard, shifting attention from access toward participation and [[agency]] over data practices. Cognitive dependency, lost epistemic diversity, and algorithmic normalization appear as conditional trajectories, not inevitable outcomes.
 
 ## Governance and divergent futures
 
-Three trajectories appear—high-automation systems, human-centered pedagogies, and hybrid governance—and the authors call them analytical possibilities rather than predictions, while noting the thin evidence for global trajectories and institutional authority. A diagnostic study across 81 Chinese universities found misalignment between adopted AI policy and classroom practice, which the review reads as an implementation problem. It recommends treating [[educational-policy-ai|AI governance]] as part of educational quality assurance, with clear responsibility for contested algorithmic decisions, and asks institutions to examine and revise the assumptions and processes that define education.
+Three trajectories appear—high-automation systems, human-centered pedagogies, and hybrid governance—and the authors call them analytical possibilities rather than predictions, while noting the thin evidence for global trajectories and institutional authority. A diagnostic study across 81 Chinese [[higher-ed|universities]] found misalignment between adopted AI policy and classroom practice, which the review reads as an implementation problem. It recommends treating [[educational-policy-ai|AI governance]] as part of educational quality assurance, with clear responsibility for contested algorithmic decisions, and asks institutions to examine and revise the assumptions and processes that define education.
 
 ## What this means for practice
 
@@ -73,9 +73,9 @@ Three trajectories appear—high-automation systems, human-centered pedagogies, 
 
 ## Limitations
 
-- The search was restricted to English-language publications, so sparse coverage of Global South, multilingual, and indigenous scholarship reflects access rather than absence.
+- The search was restricted to English-language publications, so sparse coverage of [[global-south|Global South]], multilingual, and indigenous scholarship reflects access rather than absence.
 - Screening and appraisal were collaborative but not dual-independent, Google Scholar had no fixed rank cutoff, and overlapping exclusion reasons prevent count reconstruction, so inter-rater agreement cannot be calculated.
-- Publication and optimism bias are likely: successful pilots and affirmative papers are more visible than failed implementations or teacher resistance. Only a minority of sources report primary empirical data, meta-analysis was inappropriate, and no pooled effect estimate is offered.
+- Publication and optimism bias are likely: successful pilots and affirmative papers are more visible than failed implementations or teacher resistance. Only a minority of sources report primary empirical data, [[meta-analysis-systematic-review|meta-analysis]] was inappropriate, and no pooled effect estimate is offered.
 
 ## Citation
 

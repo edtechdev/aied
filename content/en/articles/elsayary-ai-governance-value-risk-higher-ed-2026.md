@@ -27,20 +27,20 @@ ai_assist:
     role: drafting
     date: "2026-12-20"
     agent: hermes-agent
-connected_concepts: [academic-integrity, ai-literacy, ai-use-disclosure, assessment-validity, critical-thinking, generative-ai, governance, human-in-the-loop-ai, privacy, technology-acceptance-model]
+connected_concepts: [academic-integrity, ai-literacy, ai-use-disclosure, assessment-validity, critical-thinking, educational-policy-ai, ethics, generative-ai, governance, higher-ed, human-in-the-loop-ai, mixed-methods-research, privacy, technology-acceptance-model]
 source_depth: full text
 verified: [citation, numbers]
 ---
-> **Synthesis:** ElSayary and Hojeij (2026) asked a question that adoption research rarely poses: what leads students and instructors to endorse oversight of [[generative-ai|generative AI]] rather than merely to use it? Their embedded mixed-methods study combined a survey of 192 students and instructors at universities in the United Arab Emirates with thematic analysis of open-ended responses. Perceived educational value and ethical risk perception were both associated with support for [[governance|responsible AI governance]], and together the two explained 59.1% of the variance in that support. Risk perception carried the larger association: participants who saw ethical harm as likely were the most receptive to rules, transparency, and human review. The open-ended answers supplied a frame the authors call responsible integration as support rather than substitution, pairing appreciation for feedback and efficiency with demands for disclosure, [[ai-literacy|AI literacy]] training, and redesigned assessment. Students and instructors looked alike on value and risk, though the governance measure did not support a role comparison.
+> **Synthesis:** ElSayary and Hojeij (2026) asked a question that adoption research rarely poses: what leads students and instructors to endorse oversight of [[generative-ai|generative AI]] rather than merely to use it? Their embedded [[mixed-methods-research|mixed-methods]] study combined a survey of 192 students and instructors at [[higher-ed|universities]] in the United Arab Emirates with thematic analysis of open-ended responses. Perceived educational value and ethical risk perception were both associated with support for [[governance|responsible AI governance]], and together the two explained 59.1% of the variance in that support. Risk perception carried the larger association: participants who saw ethical harm as likely were the most receptive to rules, transparency, and human review. The open-ended answers supplied a frame the authors call responsible integration as support rather than substitution, pairing appreciation for feedback and efficiency with demands for disclosure, [[ai-literacy|AI literacy]] training, and redesigned assessment. Students and instructors looked alike on value and risk, though the governance measure did not support a role comparison.
 
 ## Key Findings
-1. Across 192 students and instructors, support for responsible AI governance, perceived educational value, and ethical risk perception all scored above the midpoint.
+1. Across 192 students and instructors, support for [[ethics|responsible AI]] governance, perceived educational value, and ethical risk perception all scored above the midpoint.
 2. Ethical risk perception was more strongly associated with governance support than perceived educational value was.
 3. The two perceptions did not interact: risk awareness did not change how strongly value predicted governance endorsement.
 4. Together they explained 59.1% of the variance in governance support.
 5. Students and instructors reported similar levels of educational value and ethical risk perception, while governance support could not be compared across roles.
 6. Open-ended responses centered on responsible integration as support rather than substitution.
-7. Participants asked for clear usage policies, disclosure requirements, human review, and assessment redesign, while flagging reliability, integrity, and over-reliance as the main worries.
+7. Participants asked for clear usage [[educational-policy-ai|policies]], disclosure requirements, human review, and assessment redesign, while flagging reliability, integrity, and over-reliance as the main worries.
 
 ## Two pathways to the same endorsement
 

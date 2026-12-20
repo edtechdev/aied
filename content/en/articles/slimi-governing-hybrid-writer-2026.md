@@ -25,7 +25,7 @@ ai_assist:
     role: drafting
     date: "2026-12-20"
     agent: hermes-agent
-connected_concepts: [academic-integrity, ethics, governance, pedagogy, qualitative-research, regulation, writing-education]
+connected_concepts: [academic-integrity, ethics, governance, higher-ed, pedagogy, qualitative-research, regulation, writing-education]
 source_depth: full text
 verified: [citation, numbers]
 ethics: [ethics]
@@ -38,7 +38,7 @@ ethics: [ethics]
 3. Academic-integrity language is entangled with platform claims about transparency, augmentation and accountability.
 4. The documents do not simply describe ethical responsibilities; they help set the terms in which students are expected to write and disclose AI use.
 5. The authors describe this as ethics-washing and algorithmic governmentality rather than neutral guidance.
-6. The study calls for critical attention to how platform discourse shapes epistemic authority in higher education.
+6. The study calls for critical attention to how platform discourse shapes epistemic authority in [[higher-ed|higher education]].
 
 ## What the analysis examines
 The paper treats platform policy documents as sites where ethical categories are made. A platform may say that a student must be transparent about AI use, that it supports responsible authorship, or that its models augment human capability. Each statement does more than inform: it defines what counts as responsible writing, who is accountable, and what kind of learner the tool is designed for. Slimi and colleagues read those statements through a theoretical lens that asks how power, agency and subjectivity are constructed. Their conclusion is not that ethical guidance is unimportant, but that we should ask what kind of academic subject the guidance helps produce.

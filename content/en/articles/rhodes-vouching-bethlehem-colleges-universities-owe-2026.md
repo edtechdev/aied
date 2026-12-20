@@ -27,7 +27,7 @@ ai_assist:
     role: drafting
     date: "2026-12-20"
     agent: hermes-agent
-connected_concepts: [belonging, career-development-and-readiness, conversational-ai, equity-in-ai-education, experiential-learning, governance, human-ai-collaboration, privacy, rag, student-support-and-success]
+connected_concepts: [belonging, career-development-and-readiness, conversational-ai, equity-in-ai-education, experiential-learning, governance, higher-ed, human-ai-collaboration, privacy, rag, student-support-and-success]
 source_depth: full text
 verified: [citation, numbers]
 ---
@@ -49,7 +49,7 @@ verified: [citation, numbers]
 
 Rhodes (2026) defines vouching as a reputation-staking act in which a credible person with firsthand knowledge publicly endorses a student's readiness for a job, graduate program, or professional role. It is narrower than mentoring (emotional care, skill development, academic guidance) and distinct from sponsorship, which uses positional power to create opportunity. Routine recommendation letters rely instead on generic language, thin firsthand knowledge, and increasingly AI-generated prose. Specificity grounded in direct observation, selectivity, and reputational risk make an endorsement credible.
 
-An analysis of the Gallup-Purdue Index with more than 30,000 college graduates found that having someone on campus who cared about students was among the strongest predictors of educational success, and community college students who spoke with faculty outside class gained in persistence and degree attainment. On the labor market side, a five-year experiment involving 20 million LinkedIn users found that professional ties increase job mobility, and automated screening pushes employers toward interpersonal skills and trusted testimony. [[career-development-and-readiness|Career readiness]] depends on advocates who can speak to [[belonging]] and character.
+An analysis of the Gallup-Purdue Index with more than 30,000 college graduates found that having someone on campus who cared about students was among the strongest predictors of educational success, and community [[higher-ed|college students]] who spoke with faculty outside class gained in persistence and degree attainment. On the labor market side, a five-year experiment involving 20 million LinkedIn users found that professional ties increase job mobility, and automated screening pushes employers toward interpersonal skills and trusted testimony. [[career-development-and-readiness|Career readiness]] depends on advocates who can speak to [[belonging]] and character.
 
 ## Human at the helm
 

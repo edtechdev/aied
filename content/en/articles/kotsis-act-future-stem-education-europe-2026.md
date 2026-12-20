@@ -28,16 +28,16 @@ ai_assist:
     role: drafting
     date: "2026-12-20"
     agent: hermes-agent
-connected_concepts: [academic-integrity, ai-literacy, assessment-validity, authentic-assessment, cognitive-offloading, digital-divide, equity-in-ai-education, generative-ai, inquiry-based-learning, process-oriented-assessment, regulation, rubrics, teacher-ai-competency, teacher-role]
+connected_concepts: [academic-integrity, ai-literacy, assessment-validity, authentic-assessment, cognitive-offloading, digital-divide, equity-in-ai-education, generative-ai, inquiry-based-learning, k-12, process-oriented-assessment, regulation, rubrics, stem-education, teacher-ai-competency, teacher-role]
 source_depth: full text
 verified: [citation, numbers]
 ---
 > **Synthesis:** Kotsis and Stylos (2026) argue that the European AI Act changes the conditions under which [[generative-ai|generative AI]] can be taught, assessed, and governed in STEM classrooms, and they propose a conceptual framework linking policy, pedagogy, assessment, and teacher agency. Writing as a perspective piece rather than reporting data, the authors treat AI as an epistemic actor that takes part in generating and validating knowledge, not merely as a tool that delivers content. Their argument is that transparency, accountability, and human oversight requirements under [[regulation]] push STEM teaching toward [[inquiry-based-learning|inquiry]], [[authentic-assessment|authentic]] and [[process-oriented-assessment|process-oriented]] assessment, since conventional formats can no longer establish that a student produced the reasoning on display. Teacher agency becomes the mediating layer: teachers must hold [[ai-literacy|AI literacy]] and [[teacher-ai-competency|regulatory literacy]] at once, documenting AI use through lightweight procedures such as student AI-use statements and rubric criteria instead of heavy bureaucracy. The authors also stress [[assessment-validity|validity]] risks, [[academic-integrity|authorship]] norms, and [[equity-in-ai-education|equity]] concerns tied to unequal access. The contribution is an analytic framework and practice proposals, not evidence of effects in classrooms.
 
-*This page summarizes a conceptual paper. It reports no new data: it develops a framework linking the AI Act's oversight requirements to pedagogy, assessment, and teacher agency in European STEM education.*
+*This page summarizes a conceptual paper. It reports no new data: it develops a framework linking the AI Act's oversight requirements to pedagogy, assessment, and teacher agency in European [[stem-education|STEM education]].*
 
 ## Key Findings
-1. The European AI Act reaches education even though it was not written for schools, because assessment and institutional decision systems can be classed as high-risk.
+1. The European AI Act reaches education even though it was not written for [[k-12|schools]], because assessment and institutional decision systems can be classed as high-risk.
 2. Generative AI is framed as an epistemic actor whose participation in explanation, modeling, and solution generation unsettles what STEM learning and assessment are meant to capture.
 3. Assessment practice is pushed toward process-oriented and authentic tasks with AI-use statements and rubrics that judge reasoning and justification rather than final answers.
 4. Teacher agency mediates between regulatory requirements and classroom decisions, and it depends on professional capability rather than compliance.

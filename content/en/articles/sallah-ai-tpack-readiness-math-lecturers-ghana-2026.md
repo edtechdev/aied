@@ -28,7 +28,7 @@ ai_assist:
     role: drafting
     date: "2026-12-20"
     agent: hermes-agent
-connected_concepts: [ai-literacy, assessment, feedback, generative-ai, institutional-ai-infrastructure, math-education, professional-training, self-efficacy, teacher-ai-competency, teacher-education, tpack, worked-examples]
+connected_concepts: [ai-literacy, assessment, feedback, generative-ai, higher-ed, institutional-ai-infrastructure, math-education, professional-training, self-efficacy, teacher-ai-competency, teacher-education, tpack, worked-examples]
 source_depth: full text
 verified: [citation, numbers]
 ---
@@ -83,7 +83,7 @@ For teacher educators, the finding narrows the target. Strengthening [[professio
 - Every measure is self-reported and collected at a single point in time. Readiness, literacy, confidence, and use are lecturer claims on a five-point scale, with no classroom observation, no review of generated artifacts, and no student data, so the design cannot show what lecturers actually do or whether readiness changes learning.
 - AI-TPACK readiness was scored from its own six items rather than built from the three knowledge dimensions, and those dimensions plus generative AI integration were deliberately left out of the regression. The study describes how literacy, confidence, and experience relate to readiness, not how the knowledge components combine.
 - The ethical and risk dimensions of the Intelligent-TPACK framework were outside the measured constructs, a scope choice the authors acknowledge. Nothing here speaks to lecturers' judgment about privacy, bias, or integrity, though the paper flags those concerns as one explanation for low assessment use.
-- The sample covers 214 mathematics lecturers in 24 of Ghana's 49 public Colleges of Education. It should not be read as a picture of lecturers in universities, private colleges, or other subjects, and the coefficients are associations, not effects of training.
+- The sample covers 214 mathematics lecturers in 24 of Ghana's 49 public Colleges of Education. It should not be read as a picture of lecturers in [[higher-ed|universities]], private colleges, or other subjects, and the coefficients are associations, not effects of training.
 
 ## Citation
 

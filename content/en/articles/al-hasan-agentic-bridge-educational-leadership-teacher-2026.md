@@ -27,7 +27,7 @@ ai_assist:
     role: drafting
     date: "2026-12-20"
     agent: hermes-agent
-connected_concepts: [agentic-ai, cognitive-offloading, generative-ai, governance, human-ai-collaboration, learning-analytics, pedagogical-agent, privacy, reflection, sustainability, teacher-ai-competency, trust]
+connected_concepts: [agentic-ai, cognitive-offloading, generative-ai, governance, human-ai-collaboration, k-12, learning-analytics, pedagogical-agent, privacy, reflection, sustainability, teacher-ai-competency, trust]
 source_depth: full text
 verified: [citation, numbers]
 ---
@@ -46,7 +46,7 @@ verified: [citation, numbers]
 
 ## The bridge and its three mechanisms
 
-The framework begins with a contrast between earlier educational AI and agentic systems. [[generative-ai|Generative AI]] tools respond when prompted, and [[learning-analytics]] dashboards surface patterns without acting on them. The authors use bullying detection to show why agency matters: an agentic system can monitor peer interaction, distinguish bullying from joking, alert a school leader and prompt a supervisor before an adult notices. They concede this illustrative capability needs ethical review.
+The framework begins with a contrast between earlier educational AI and agentic systems. [[generative-ai|Generative AI]] tools respond when prompted, and [[learning-analytics]] dashboards surface patterns without acting on them. The authors use bullying detection to show why agency matters: an agentic system can monitor peer interaction, distinguish bullying from joking, alert a [[k-12|school]] leader and prompt a supervisor before an adult notices. They concede this illustrative capability needs ethical review.
 
 The bridge has three named mechanisms. Cognitive offloading absorbs records, reporting and scheduling so that leaders recover attention for instructional conversations. Reflective amplification supplies prompts and data outputs that carry teachers through the six stages of Gibbs' cycle: description, feelings, evaluation, analysis, conclusion and action planning. The adaptive readiness loop adjusts outputs to the readiness present in a school, so support scales with capacity. On the Glickman side, the authors sketch how AI agents can coach novice teachers with directive guidance, support peer learning for teachers at intermediate stages, and offer non-directive reflective prompts to experienced staff. The result is [[human-ai-collaboration|human-AI collaboration]] in which the [[pedagogical-agent|pedagogical agent]] supplements the supervisor.
 

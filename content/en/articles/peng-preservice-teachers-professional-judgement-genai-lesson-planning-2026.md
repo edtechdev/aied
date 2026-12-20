@@ -25,7 +25,7 @@ ai_assist:
     role: drafting
     date: "2026-12-20"
     agent: hermes-agent
-connected_concepts: [assessment, curriculum-design, generative-ai, prompt-engineering, qualitative-research, reflection, scaffolding, teacher-ai-competency, teacher-education, teacher-role]
+connected_concepts: [assessment, curriculum-design, generative-ai, higher-ed, prompt-engineering, qualitative-research, reflection, scaffolding, teacher-ai-competency, teacher-education, teacher-role]
 source_depth: full text
 verified: [citation, numbers]
 ---
@@ -41,7 +41,7 @@ verified: [citation, numbers]
 
 ## Who was interviewed and what they brought
 
-The six ranged from second-year Bachelor's students to a Master's student, in physical education, educational management, primary education, early childhood education, mathematics and higher education. Placement experience ranged from none to one semester, and prior GenAI experience from three months to more than a year; they used ChatGPT, DeepSeek, Doubao, WPS AI and Wenxin Yiyan. Interviews were conducted in Mandarin and returned to participants; none requested changes.
+The six ranged from second-year Bachelor's students to a Master's student, in physical education, educational management, primary education, early childhood education, mathematics and [[higher-ed|higher education]]. Placement experience ranged from none to one semester, and prior GenAI experience from three months to more than a year; they used ChatGPT, DeepSeek, Doubao, WPS AI and Wenxin Yiyan. Interviews were conducted in Mandarin and returned to participants; none requested changes.
 
 Only Yucheng supplied a GenAI draft and his revision; the rest provided final plans, screenshots or chat records without complete prompt histories. Analysis produced 83 initial codes, grouped into eight provisional subthemes and three broad themes; the analysis used no independent parallel coding, so inter-coder agreement was not calculated.
 

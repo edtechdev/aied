@@ -27,7 +27,7 @@ ai_assist:
     role: drafting
     date: "2026-12-20"
     agent: hermes-agent
-connected_concepts: [ai-use-disclosure, bias-mitigation, critical-ai-literacy, critical-pedagogy, design-thinking, equity-in-ai-education, ethics, feedback, inclusive-learning, learning-design, meta-analysis-systematic-review, teacher-role, universal-design-for-learning]
+connected_concepts: [accessibility, ai-use-disclosure, bias-mitigation, critical-ai-literacy, critical-pedagogy, critical-thinking, design-thinking, equity-in-ai-education, ethics, feedback, higher-ed, inclusive-learning, learning-design, meta-analysis-systematic-review, teacher-role, universal-design-for-learning]
 source_depth: full text
 verified: [citation, numbers]
 ---
@@ -36,13 +36,13 @@ verified: [citation, numbers]
 *This page summarizes a conceptual framework paper informed by a scoping review. It reports no new data: there is no sample, instrument or empirical result, and its recommendations are argued from the reviewed literature rather than tested.*
 
 ## Key Findings
-1. **Existing AI literacy frameworks tilt technical.** The scoping review found an overemphasis on technical and operational competencies, with less attention to critical evaluation, ethics and social impact.
+1. **Existing AI literacy frameworks tilt technical.** The scoping review found an overemphasis on technical and operational competencies, with less attention to [[critical-thinking|critical evaluation]], ethics and social impact.
 2. **Learner variability is the gap UDL is meant to close.** Existing frameworks give limited attention to inclusion and learner differences, the authors report.
 3. **Digital citizenship and social responsibility are usually embedded, not named.** Most frameworks do not treat them as standalone domains; ICAIL does.
 4. **Five domains structure the framework:** understanding AI; analyzing and critically evaluating AI; applying and collaborating with AI; digital citizenship; social responsibility.
 5. **Each domain pairs outcomes with UDL-aligned design moves,** such as AI-output audits, bias–impact maps, low-stakes sandboxes, prompt portfolios and disclosure statements.
 6. **Critical pedagogy frames the purpose.** Learners examine how power, values and social structures shape knowledge and technology, moving beyond tool use.
-7. **ICAIL is a proposal, not a proven intervention.** The authors call for empirical validation and report one early use in a doctoral course for higher education leaders.
+7. **ICAIL is a proposal, not a proven intervention.** The authors call for empirical validation and report one early use in a doctoral course for [[higher-ed|higher education]] leaders.
 
 ## What the review was for
 
@@ -81,7 +81,7 @@ One use is reported: a doctoral-level course on critical AI literacy for higher 
 - The search was restricted to English-language, peer-reviewed sources published between 2020 and 2026; excluding gray literature and non-English sources may miss practical insights and non-Western perspectives.
 - ICAIL is a conceptual model: no learners were studied, no outcomes were measured, and the authors state that empirical validation is required.
 - The early-adoption example is a single doctoral course described by the authors.
-- UDL alignment rests on design examples; improved accessibility or learning for disabled and multilingual learners remains expected rather than demonstrated.
+- UDL alignment rests on design examples; improved [[accessibility|accessibility]] or learning for disabled and multilingual learners remains expected rather than demonstrated.
 
 ## Citation
 

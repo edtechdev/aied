@@ -27,11 +27,11 @@ ai_assist:
     role: drafting
     date: "2026-12-20"
     agent: hermes-agent
-connected_concepts: [ai-literacy, belonging, career-development-and-readiness, equity-in-ai-education, generative-ai, inquiry-based-learning, learner-identity, machine-learning, mixed-methods-research, self-efficacy, situated-learning]
+connected_concepts: [ai-literacy, belonging, career-development-and-readiness, equity-in-ai-education, generative-ai, inquiry-based-learning, k-12, learner-identity, machine-learning, mixed-methods-research, self-efficacy, situated-learning, stem-education]
 source_depth: full text
 verified: [citation, numbers]
 ---
-> **Synthesis:** Weckel et al. (2026) report on SRMPmachine, an out-of-school-time program that infused [[machine-learning]] into a science research mentoring program for high school students. A 150-hour summer institute preceded a year of mentored research, framing ML as a tool for scientific inquiry rather than a separate subject. Using a [[mixed-methods-research]] time-series design that combined repeated survey waves with retrospective interviews and poster analysis, the authors traced [[ai-literacy]], [[self-efficacy]], [[belonging]], and an emerging [[learner-identity]] as an AI person. Knowledge and skills rose across the institute and were retained months later, with the largest gains among youth from groups underrepresented in AI, which the authors read as evidence that [[equity-in-ai-education]] can be designed into program structure. Survey measures of attitudes and belonging detected no change, while interviews described what the authors call informed ambivalence: more ethical awareness and more differentiated views of AI's societal role. The study is descriptive, with no control group and a self-selected sample.
+> **Synthesis:** Weckel et al. (2026) report on SRMPmachine, an out-of-school-time program that infused [[machine-learning]] into a science research mentoring program for high [[k-12|school]] students. A 150-hour summer institute preceded a year of mentored research, framing ML as a tool for scientific inquiry rather than a separate subject. Using a [[mixed-methods-research]] time-series design that combined repeated survey waves with retrospective interviews and poster analysis, the authors traced [[ai-literacy]], [[self-efficacy]], [[belonging]], and an emerging [[learner-identity]] as an AI person. Knowledge and skills rose across the institute and were retained months later, with the largest gains among youth from groups underrepresented in AI, which the authors read as evidence that [[equity-in-ai-education]] can be designed into program structure. Survey measures of attitudes and belonging detected no change, while interviews described what the authors call informed ambivalence: more ethical awareness and more differentiated views of AI's societal role. The study is descriptive, with no control group and a self-selected sample.
 
 ## Key Findings
 1. A summer institute built around ML produced substantial gains in participants' ML knowledge and skills that persisted through the research year.
@@ -61,7 +61,7 @@ Interviews found participants moving from binary views of AI as threat, convenie
 - **Instructors.** Teach the vocabulary and practices of ML early, since interviews suggest language is the gateway to feeling part of the AI community.
 - **Administrators.** Fund near-peer support, alumni presentations, public symposia, and emotionally safe settings; respondents tied belonging and confidence to them.
 - **Researchers.** Pair attitude and belonging surveys with interviews, because midpoint scores blend ambivalence with disinterest.
-- **Policymakers.** Support out-of-school STEM programs that embed AI within authentic inquiry, where underrepresented youth posted the largest gains.
+- **Policymakers.** Support out-of-school [[stem-education|STEM]] programs that embed AI within authentic inquiry, where underrepresented youth posted the largest gains.
 
 ## Limitations
 - The design lacks a control group and relies on a self-selected sample; 42 of 60 enrolled youth consented and completed all three surveys, and 17 were interviewed.

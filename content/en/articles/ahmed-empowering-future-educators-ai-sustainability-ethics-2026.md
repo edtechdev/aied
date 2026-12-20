@@ -28,7 +28,7 @@ ai_assist:
     role: drafting
     date: "2026-12-20"
     agent: hermes-agent
-connected_concepts: [ai-literacy, critical-pedagogy, educational-policy-ai, ethics, sustainability, teacher-education]
+connected_concepts: [ai-literacy, critical-pedagogy, educational-policy-ai, ethics, higher-ed, sustainability, teacher-education]
 source_depth: full text
 verified: [citation, numbers]
 ---
@@ -50,7 +50,7 @@ The three pillars provide a helpful structure. Critical Integration asks candida
 ## From framework to validation
 The authors are explicit that SAGE has not been implemented or empirically validated. They outline what validation would require, which is a useful honesty. For [[ai-literacy]], the framework suggests that literacy is not only knowing how AI works but also being able to interrogate its social and environmental consequences. For [[educational-policy-ai]], it suggests that teacher preparation standards should include these dimensions. A future evaluation could examine whether candidates who experience SAGE show changes in their reasoning, lesson design or ability to critique AI outputs.
 
-The paper also has to manage scope. It discusses illustrative applications across K-12 and higher education, but it does not test whether the same model suits different age groups or subjects. Teacher preparation is itself varied across countries. The model's emphasis on global educators and sustainability may be especially relevant in contexts where climate and resource issues are central, but the paper does not report contextual trials. Readers should treat SAGE as a conceptual proposal that needs collaborative design and evaluation, not as an evidence-based intervention.
+The paper also has to manage scope. It discusses illustrative applications across K-12 and [[higher-ed|higher education]], but it does not test whether the same model suits different age groups or subjects. Teacher preparation is itself varied across countries. The model's emphasis on global educators and sustainability may be especially relevant in contexts where climate and resource issues are central, but the paper does not report contextual trials. Readers should treat SAGE as a conceptual proposal that needs collaborative design and evaluation, not as an evidence-based intervention.
 
 ## What this means for practice
 

@@ -28,7 +28,7 @@ ai_assist:
     role: drafting
     date: "2026-12-20"
     agent: hermes-agent
-connected_concepts: [academic-integrity, ai-literacy, eportfolio, evaluative-judgment, generative-ai, math-education, problem-solving, sociocultural-learning, teacher-education]
+connected_concepts: [academic-integrity, ai-literacy, eportfolio, evaluative-judgment, generative-ai, math-education, problem-solving, self-report-measures, sociocultural-learning, teacher-education]
 source_depth: full text
 verified: [citation, numbers]
 ---
@@ -64,7 +64,7 @@ Nine responses fell outside any supportive account. One wrote only that they did
 
 ## Limitations
 
-- **One item, one moment.** A single open-ended questionnaire item, completed retrospectively, allowed no probing, so brief responses could not be clarified and depth varied widely.
+- **One item, one moment.** A single open-ended [[self-report-measures|questionnaire]] item, completed retrospectively, allowed no probing, so brief responses could not be clarified and depth varied widely.
 - **Self-report only.** No interviews, interaction logs or portfolio analysis were used, and social desirability may have led students to present their use as more responsible than it was.
 - **Small, single-site sample.** The 27 volunteers came from one module at one institution, were recruited by self-selection and cannot support statistical generalization.
 - **Prior experience unmeasured.** Frequency of use, platform access and familiarity were not collected, and the analyst was also the module lecturer, which the author flags as a reflexivity risk.

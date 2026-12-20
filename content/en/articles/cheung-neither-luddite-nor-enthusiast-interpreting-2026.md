@@ -27,7 +27,7 @@ ai_assist:
     role: drafting
     date: "2026-12-20"
     agent: hermes-agent
-connected_concepts: [critical-ai-literacy, deskilling, generative-ai, professions-education, self-report-measures, teacher-ai-competency, technology-acceptance-model]
+connected_concepts: [critical-ai-literacy, deskilling, generative-ai, higher-ed, professions-education, self-report-measures, teacher-ai-competency, technology-acceptance-model]
 source_depth: full text
 verified: [citation, numbers]
 ---
@@ -55,7 +55,7 @@ Restrictive orientation was strongly associated with autonomy threat (ρ=.680, p
 
 ## What the study adds to technology acceptance
 
-The paper sets itself against a Luddite or enthusiast binary while keeping the [[technology-acceptance-model|TAM and UTAUT]] adoption strand and adding autonomy threat and labor devaluation, a fit for [[professions-education|professions education]] where teachers decide what counts as competence. More than 300 universities in China offer MTI programs, and access to tools such as ChatGPT remains uneven. Luddism serves as an interpretive lens rather than a measured ideology; nothing here classifies respondents.
+The paper sets itself against a Luddite or enthusiast binary while keeping the [[technology-acceptance-model|TAM and UTAUT]] adoption strand and adding autonomy threat and labor devaluation, a fit for [[professions-education|professions education]] where teachers decide what counts as competence. More than 300 [[higher-ed|universities]] in China offer MTI programs, and access to tools such as ChatGPT remains uneven. Luddism serves as an interpretive lens rather than a measured ideology; nothing here classifies respondents.
 
 ## What this means for practice
 - **Instructors.** Expect restrictive views to concentrate among experienced colleagues and treat them as pedagogical boundary setting; say which tasks admit AI and which stay human.

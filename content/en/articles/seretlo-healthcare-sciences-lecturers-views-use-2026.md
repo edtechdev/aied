@@ -29,7 +29,7 @@ ai_assist:
     role: drafting
     date: "2026-12-20"
     agent: hermes-agent
-connected_concepts: [academic-integrity, ai-literacy, critical-thinking, empathy, generative-ai, governance, human-in-the-loop-ai, prior-knowledge, professions-education, qualitative-research, simulation, technology-acceptance-model, trust]
+connected_concepts: [academic-integrity, ai-literacy, critical-thinking, empathy, generative-ai, governance, higher-ed, human-in-the-loop-ai, prior-knowledge, professions-education, qualitative-research, simulation, technology-acceptance-model, trust]
 source_depth: full text
 verified: [citation, numbers]
 ---
@@ -54,7 +54,7 @@ Concern did not become rejection. Lecturers described a narrower role: theoretic
 
 ## Ubuntu, generation and context
 
-Lecturers returned repeatedly to Ubuntu and [[empathy|empathy]], describing their professions as human-centered and naming qualities that AI cannot carry: rapport, emotional connection, bedside skill. Some framed this as a boundary of the technology, others as a reminder that oversight must stay with a person. Acceptance also tracked generation, with younger staff more open and some older colleagues viewing reliance as plagiarism. COVID-19 and social media exposure were named as accelerators of awareness. The authors note contrary evidence that exposure and training, rather than age alone, shape attitudes among optometry students and educators. The study's contribution is a map of the conditions under which these lecturers would allow diagnostic use, in a South African setting where several universities are still formalizing guidance.
+Lecturers returned repeatedly to Ubuntu and [[empathy|empathy]], describing their professions as human-centered and naming qualities that AI cannot carry: rapport, emotional connection, bedside skill. Some framed this as a boundary of the technology, others as a reminder that oversight must stay with a person. Acceptance also tracked generation, with younger staff more open and some older colleagues viewing reliance as plagiarism. COVID-19 and social media exposure were named as accelerators of awareness. The authors note contrary evidence that exposure and training, rather than age alone, shape attitudes among optometry students and educators. The study's contribution is a map of the conditions under which these lecturers would allow diagnostic use, in a South African setting where several [[higher-ed|universities]] are still formalizing guidance.
 
 ## What this means for practice
 

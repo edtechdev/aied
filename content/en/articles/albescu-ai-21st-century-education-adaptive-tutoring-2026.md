@@ -27,7 +27,7 @@ ai_assist:
     role: drafting
     date: "2026-12-20"
     agent: hermes-agent
-connected_concepts: [adaptive-learning, ai-education, ai-literacy, generative-ai, human-ai-collaboration, intelligent-tutoring, knowledge-tracing, llm, pedagogy, personalized-learning, teacher-role]
+connected_concepts: [adaptive-learning, ai-education, ai-literacy, ethics, generative-ai, governance, human-ai-collaboration, intelligent-tutoring, knowledge-tracing, llm, pedagogy, personalized-learning, teacher-role]
 source_depth: full text
 verified: [citation, numbers]
 ---
@@ -58,7 +58,7 @@ Conventional intelligent tutoring systems, the review notes, have four component
 
 The comparative section sorts educational functions into three groups. Computationally intensive functions — continuous monitoring, pattern identification, content sequencing, immediate feedback at scale — suit machines. Context-sensitive functions — motivation, emotional and social interpretation, unconventional reasoning, cultural context, judging whether a recommendation is pedagogically appropriate — stay with teachers, because that judgment cannot be fully represented in learner data. Shared functions, including personalized feedback, pathway design, formative assessment and identifying learners who need support, are where AI proposes and teachers validate or override. The comparison is a qualitative synthesis, not a ranking of effectiveness.
 
-The ethical section is organized around documented risks rather than hypotheticals: algorithmic bias in English-proficiency assessment and dropout prediction, underrepresentation of disadvantaged learners and students with special educational needs in training data, and cultural bias in generative systems. Explainability, transparent data governance and scrutiny of learner profiling appear as conditions rather than features. The review cites the UNESCO AI competency framework for students — twelve competencies across four dimensions — and guidance that [[ai-literacy]] should let learners engage with intelligent systems without accepting them as authorities. European regulation supplies the boundary conditions: the GDPR for lawful processing and the AI Act, which classifies some educational AI as high-risk.
+The [[ethics|ethical]] section is organized around documented risks rather than hypotheticals: algorithmic bias in English-proficiency assessment and dropout prediction, underrepresentation of disadvantaged learners and students with special educational needs in training data, and cultural bias in generative systems. Explainability, transparent data [[governance|governance]] and scrutiny of learner profiling appear as conditions rather than features. The review cites the UNESCO AI competency framework for students — twelve competencies across four dimensions — and guidance that [[ai-literacy]] should let learners engage with intelligent systems without accepting them as authorities. European regulation supplies the boundary conditions: the GDPR for lawful processing and the AI Act, which classifies some educational AI as high-risk.
 
 ## What this means for practice
 

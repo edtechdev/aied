@@ -24,7 +24,7 @@ ai_assist:
     role: drafting
     date: "2026-12-20"
     agent: hermes-agent
-connected_concepts: [adaptive-learning, ai-technologies, collaborative-learning, curriculum-design, ethics, higher-ed, learning-design, personalized-learning]
+connected_concepts: [adaptive-learning, ai-technologies, collaborative-learning, curriculum-design, engineering-education, ethics, higher-ed, learning-design, personalized-learning]
 source_depth: full text
 verified: [citation, numbers]
 ---
@@ -41,7 +41,7 @@ verified: [citation, numbers]
 ## What the framework adds
 The paper starts from a practical mismatch. Construction professionals increasingly work with digital models, data flows and AI-assisted decisions, yet university built-environment programs often teach software operation without the information-management, coordination and analytical processes that professional practice requires. In Malaysia, national BIM initiatives have encouraged adoption, but curriculum integration varies across institutions and disciplines. The authors argue that adding another software module will not close that gap: the curriculum needs a coherent account of how learning, content, collaboration, ethics and industry relevance fit together.
 
-DBEEF is that account. Its five pillars are not a sequence of courses but a design vocabulary for program-level review. Adaptive learning and personalization connect to the idea that students arrive with different modeling experience; intelligent content delivery involves the representation and sequencing of BIM and AI material; collaboration addresses the integrated workflows of design and construction; ethics and governance address responsible AI use; and curriculum alignment asks whether program outcomes match what industry and the professions actually need. The framework is intentionally broad enough to apply across architecture, engineering, quantity surveying and construction management, though the paper's evidence base is uneven.
+DBEEF is that account. Its five pillars are not a sequence of courses but a design vocabulary for program-level review. Adaptive learning and personalization connect to the idea that students arrive with different modeling experience; intelligent content delivery involves the representation and sequencing of BIM and AI material; collaboration addresses the integrated workflows of design and construction; ethics and governance address responsible AI use; and curriculum alignment asks whether program outcomes match what industry and the professions actually need. The framework is intentionally broad enough to apply across architecture, [[engineering-education|engineering]], quantity surveying and construction management, though the paper's evidence base is uneven.
 
 ## Where the evidence is strong and where it is thin
 For [[learning-design]], the paper's most defensible claim is that the curriculum-alignment and collaboration pillars have the strongest grounding in the reviewed literature. Hidden in that claim is a useful warning: a program can buy BIM software and run workshops without changing how students coordinate information or justify decisions. The authors also connect their framework to Higher Education governance: if AI is used for design tutoring or assessment, a program needs a policy for data, authorship and model error. The ethics and governance pillar is not a decorative addition; it names the institutional work that makes the other pillars safe to implement.

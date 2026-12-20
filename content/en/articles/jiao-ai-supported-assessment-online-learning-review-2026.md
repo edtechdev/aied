@@ -28,7 +28,7 @@ ai_assist:
     role: drafting
     date: "2026-12-20"
     agent: hermes-agent
-connected_concepts: [assessment-validity, automated-assessment, explainable-ai, governance, human-in-the-loop-ai, meta-analysis-systematic-review, online-teaching-and-learning]
+connected_concepts: [assessment-validity, automated-assessment, explainable-ai, generative-ai, governance, human-in-the-loop-ai, learning-analytics, meta-analysis-systematic-review, online-teaching-and-learning]
 source_depth: full text
 verified: [citation, numbers]
 ---
@@ -38,7 +38,7 @@ verified: [citation, numbers]
 
 ## Key Findings
 
-1. The mapped literature is technologically diverse but concentrated in classical machine learning, deep learning, and learning analytics, with no family holding a majority.
+1. The mapped literature is technologically diverse but concentrated in classical machine learning, deep learning, and [[learning-analytics|learning analytics]], with no family holding a majority.
 2. Decision-support uses such as diagnosis, prediction, early warning, and intervention dominate, while outputs that feed formal grading or certification are rare.
 3. Chinese- and English-language publications differ in computational mix yet show closely similar impact profiles, a shared literature-level pattern.
 4. Large language model and generative-AI work is a small emerging category that already spans formative feedback through formal automated grading.
@@ -56,7 +56,7 @@ The review separates what a model produces from what that output is allowed to m
 
 ## What the Technical Appraisal Can Bear
 
-The focused subset combined all High-impact and all LLM or generative-AI reports: 15 reports, 6 of them LLM/generative AI (1.6% of the base). A seven-domain appraisal covered datasets, validation design, comparators, metrics, reliability, external validation, and reproducibility. Eleven were scorable: three Substantial, six Moderate, two Limited; four were unscored because reporting was insufficient. No independent external validation appeared in the subset under the conservative definition, though cross-validation, temporal testing, and human benchmarking counted as different evidence. LLM reporting was uneven on model versions, prompts, generation settings, rubrics, task language, and run-to-run variability, so the evidence speaks to performance under specified conditions. The bands are descriptive, not a quality or risk-of-bias instrument.
+The focused subset combined all High-impact and all LLM or generative-AI reports: 15 reports, 6 of them LLM/[[generative-ai|generative AI]] (1.6% of the base). A seven-domain appraisal covered datasets, validation design, comparators, metrics, reliability, external validation, and reproducibility. Eleven were scorable: three Substantial, six Moderate, two Limited; four were unscored because reporting was insufficient. No independent external validation appeared in the subset under the conservative definition, though cross-validation, temporal testing, and human benchmarking counted as different evidence. LLM reporting was uneven on model versions, prompts, generation settings, rubrics, task language, and run-to-run variability, so the evidence speaks to performance under specified conditions. The bands are descriptive, not a quality or risk-of-bias instrument.
 
 ## Two Languages, One Impact Profile
 

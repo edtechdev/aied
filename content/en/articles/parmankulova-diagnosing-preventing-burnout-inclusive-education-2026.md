@@ -27,7 +27,7 @@ ai_assist:
     role: drafting
     date: "2026-12-20"
     agent: hermes-agent
-connected_concepts: [conversational-ai, inclusive-learning, learning-analytics, privacy, professional-training, self-regulated-learning, self-report-measures, special-education, teacher-education, well-being]
+connected_concepts: [conversational-ai, higher-ed, inclusive-learning, learning-analytics, privacy, professional-training, secondary-education, self-regulated-learning, self-report-measures, special-education, teacher-education, well-being]
 source_depth: full text
 verified: [citation, numbers]
 ---
@@ -43,7 +43,7 @@ verified: [citation, numbers]
 
 ## Reading the diagnostic survey
 
-The survey ran in 2024 and 2025 in higher education institutions, colleges, and general secondary schools in Shymkent: 200 teachers, 84% women (n = 168), with 48.5% (n = 97) experienced in teaching students with disabilities. Burnout was measured with O. Goncharova's "Express diagnostic of teacher burnout", a 10-item five-point scale on how teachers feel after work and how work affects home and health. The mean total was M = 28.13 (SD = 9.01); 74.0% (n = 148) scored high, 24.5% (n = 49) moderate, and 1.5% (n = 3) low. Reliability was α > 0.80, and item-total correlations ran from r = 0.711 to r = 0.841, with nervous tension and irritability strongest.
+The survey ran in 2024 and 2025 in [[higher-ed|higher education]] institutions, colleges, and general [[secondary-education|secondary]] schools in Shymkent: 200 teachers, 84% women (n = 168), with 48.5% (n = 97) experienced in teaching students with disabilities. Burnout was measured with O. Goncharova's "Express diagnostic of teacher burnout", a 10-item five-point scale on how teachers feel after work and how work affects home and health. The mean total was M = 28.13 (SD = 9.01); 74.0% (n = 148) scored high, 24.5% (n = 49) moderate, and 1.5% (n = 3) low. Reliability was α > 0.80, and item-total correlations ran from r = 0.711 to r = 0.841, with nervous tension and irritability strongest.
 
 Teachers with and without [[inclusive-learning|inclusive education]] experience did not differ (U = 5 261.500, p = 0.516), and neither did women and men (U = 2 206.000, p = 0.108). The author reads this as burnout rooted in organizational conditions rather than the [[special-education|special education]] caseload. The comparison is plausible but thin: 97 versus 103 teachers on a self-report scale has limited power, and half the sample lacks the inclusive experience the inclusion criterion required.
 

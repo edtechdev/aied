@@ -25,7 +25,7 @@ ai_assist:
     role: drafting
     date: "2026-12-20"
     agent: hermes-agent
-connected_concepts: [agency, curriculum-design, design-thinking, governance, human-ai-collaboration, qualitative-research, quantitative-research, writing-education]
+connected_concepts: [agency, curriculum-design, design-education, design-thinking, governance, human-ai-collaboration, qualitative-research, quantitative-research, writing-education]
 source_depth: full text
 verified: [citation, numbers]
 ---
@@ -45,7 +45,7 @@ Generative AI changes the tasks that make up design expertise. If a tool can pro
 The qualitative analysis adds texture. Across 12 interviews, both the normative/transformative and diagnostic families appeared, but the diagnostic family was much smaller. That imbalance is itself a finding: practitioners and academics may be more oriented toward adopting or evaluating AI than toward diagnosing what the curriculum must change. The codebook and counts make the qualitative interpretation transparent, though reliability and generalizability are limited by the single case and the coding procedure. For [[design-thinking]] and Curriculum Design, the study suggests that curriculum response is not one attitude but a mixture of orientation and critique.
 
 ## Bot-Haus and human agency
-The Bot-Haus architecture is the paper's design contribution. It organizes six concerns: human creative agency, experiential human–AI practice, adaptive curriculum, critical and ethical governance, foundational design principles, and educational outcomes. The aim is to keep human agency central while making room for AI practice. For [[agency]] and [[human-ai-collaboration]], the architecture treats AI as a participant in a designed learning environment, not as an autonomous author. That is consistent with the broader argument that design education must protect judgment, critique and creative ownership even as tool use expands.
+The Bot-Haus architecture is the paper's design contribution. It organizes six concerns: human creative agency, experiential human–AI practice, adaptive curriculum, critical and ethical governance, foundational design principles, and educational outcomes. The aim is to keep human agency central while making room for AI practice. For [[agency]] and [[human-ai-collaboration]], the architecture treats AI as a participant in a designed learning environment, not as an autonomous author. That is consistent with the broader argument that [[design-education|design education]] must protect judgment, critique and creative ownership even as tool use expands.
 
 The architecture is not a tested model. The study does not report learning gains, student outcomes or a controlled comparison. Its integration of survey and interview data through a joint display supports a theory-guided design proposition, but transfer to other practice-based disciplines remains to be tested. Readers in [[writing-education]], architecture or media education may find the questions useful, but should not assume the same structure applies. The paper's contribution is to specify a curriculum architecture and a research agenda, not to demonstrate that it improves learning.
 

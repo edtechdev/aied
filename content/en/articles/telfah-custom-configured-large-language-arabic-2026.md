@@ -27,7 +27,7 @@ ai_assist:
     role: drafting
     date: "2026-12-20"
     agent: hermes-agent
-connected_concepts: [automated-essay-scoring, civic-and-political-education, evaluative-judgment, feedback, generative-ai, governance, human-ai-collaboration, llm, llm-training-and-fine-tuning, mixed-methods-research, prompt-engineering, rubrics]
+connected_concepts: [automated-essay-scoring, civic-and-political-education, evaluative-judgment, feedback, generative-ai, governance, higher-ed, human-ai-collaboration, llm, llm-training-and-fine-tuning, mixed-methods-research, prompt-engineering, rubrics]
 source_depth: full text
 verified: [citation, numbers]
 ---
@@ -58,7 +58,7 @@ The design claim matters. The alignment was produced jointly by the model and by
 
 ## What the study adds, and what it cannot yet claim
 
-Empirical work on Arabic academic feedback is thin, and evaluations of rubric-aligned Arabic feedback in higher education are thinner still. The case contributes a documented prompt shell, a concordance instrument adapted for rubric criteria, and a [[civic-and-political-education|civic education]] setting where cultural interpretation is part of the construct being scored. It also documents a delivery pattern many programs will recognize: a general-purpose model wrapped in institutional documents instead of a [[llm-training-and-fine-tuning|fine-tuned model]], which keeps deployment cheap but ties performance to rubric quality.
+Empirical work on Arabic academic feedback is thin, and evaluations of rubric-aligned Arabic feedback in [[higher-ed|higher education]] are thinner still. The case contributes a documented prompt shell, a concordance instrument adapted for rubric criteria, and a [[civic-and-political-education|civic education]] setting where cultural interpretation is part of the construct being scored. It also documents a delivery pattern many programs will recognize: a general-purpose model wrapped in institutional documents instead of a [[llm-training-and-fine-tuning|fine-tuned model]], which keeps deployment cheap but ties performance to rubric quality.
 
 The study cannot claim reliability. Concordance was assigned by one primary researcher with a second researcher reviewing the framework and sampled cases, no formal agreement statistic such as Cohen's kappa or an intraclass correlation coefficient was computed. Because instructor and AI outputs were produced independently and compared after the fact, the paper also offers no evidence on grading efficiency, feedback quality or actual instructor-AI collaboration, and it examined no student revision, uptake or learning.
 

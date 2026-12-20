@@ -28,7 +28,7 @@ ai_assist:
     role: drafting
     date: "2026-12-20"
     agent: hermes-agent
-connected_concepts: [culturally-relevant-pedagogy, early-childhood-elementary-ai-education, equity-in-ai-education, institutional-ai-infrastructure, quantitative-research, self-efficacy, self-report-measures, sociocultural-learning, storytelling-in-education, teacher-ai-competency, technology-acceptance-model]
+connected_concepts: [culturally-relevant-pedagogy, early-childhood-elementary-ai-education, equity-in-ai-education, institutional-ai-infrastructure, quantitative-research, self-efficacy, self-report-measures, sociocultural-learning, storytelling-in-education, teacher-ai-competency, teacher-education, technology-acceptance-model]
 source_depth: full text
 verified: [citation, numbers]
 ---
@@ -64,7 +64,7 @@ Above that caveat, the contribution is the simultaneous test of three literature
 ## What this means for practice
 
 - **Administrators.** Treat infrastructure, administrative approval and a climate that permits experimentation as the primary levers; institutional support carried the largest direct and indirect associations.
-- **Policymakers.** Fund digital infrastructure and coherent AI policy alongside professional development, rather than relying on teacher training alone.
+- **Policymakers.** Fund digital infrastructure and coherent AI policy alongside professional development, rather than relying on [[teacher-education|teacher training]] alone.
 - **Instructors.** Use multicultural judgment to select and adapt content for local communities, since ready-made AI media carry no guarantee of cultural fit.
 - **Faculty developers.** Combine multicultural pedagogy training with AI tool training, and involve teachers in designing culturally responsive resources.
 - **Researchers.** Test the chain with longitudinal designs and student-level outcomes before treating the sequence as causal.

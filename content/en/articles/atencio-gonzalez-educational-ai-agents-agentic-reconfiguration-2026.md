@@ -27,7 +27,7 @@ ai_assist:
     role: drafting
     date: "2026-12-20"
     agent: hermes-agent
-connected_concepts: [agency, agentic-ai, feedback, higher-ed, intelligent-tutoring, learning-by-teaching, pedagogical-agent, pedagogy, personalized-learning, self-regulated-learning, teacher-role]
+connected_concepts: [agency, agentic-ai, feedback, generative-ai, higher-ed, intelligent-tutoring, learning-by-teaching, llm, pedagogical-agent, pedagogy, personalized-learning, self-regulated-learning, teacher-role]
 source_depth: full text
 verified: [citation, numbers]
 ---
@@ -50,7 +50,7 @@ Searches ran in September 2026 in Scopus and Web of Science, restricting agent t
 
 The thematic analysis produced five dominant dimensions: [[intelligent-tutoring|adaptive tutoring]] and personalization (49 documents, 24.7%), co-agency and collaborative learning (34, 17.2%), assessment, feedback and analytics (43, 21.7%), curriculum design, competencies and teacher education (28, 14.1%), and ethics, governance, equity and human agency (44, 22.2%). The first four are pedagogical functions; the fifth is a transversal base, because ethics and governance set conditions rather than delegate a function.
 
-The interpretive framework separates three levels of delegated autonomy: assisted automation, where reactive generative AI answers prompts while humans retain pedagogical decisions; delegation of bounded tasks, where the system performs feedback, retrieval or recommendation under human direction; and agentic AI, where a system plans, keeps memory, uses tools and chains actions toward a goal. The analytical test is narrow: an agent that personalizes content without changing the educational model only intensifies automation. Reconfiguration appears only when delegation changes who diagnoses, guides, provides feedback, assesses or regulates learning. This is the review's main contribution and its main limit.
+The interpretive framework separates three levels of delegated autonomy: assisted automation, where reactive [[generative-ai|generative AI]] answers prompts while humans retain pedagogical decisions; delegation of bounded tasks, where the system performs feedback, retrieval or recommendation under human direction; and agentic AI, where a system plans, keeps memory, uses tools and chains actions toward a goal. The analytical test is narrow: an agent that personalizes content without changing the educational model only intensifies automation. Reconfiguration appears only when delegation changes who diagnoses, guides, provides feedback, assesses or regulates learning. This is the review's main contribution and its main limit.
 
 ## What the higher education subcorpus shows
 
@@ -61,7 +61,7 @@ Universities adopt agents fastest in activities that are easy to operationalize 
 ## What this means for practice
 
 - **Instructors.** If an agent diagnoses, chooses scaffolding and reports back while the student only receives the result, the task has automated support, not redistributed learning.
-- **Administrators.** Treat adoption in governance and academic services as a pedagogical decision: the same LLM configuration used for feedback can shape who is flagged for support, so traceability and appeal routes belong in procurement.
+- **Administrators.** Treat adoption in governance and academic services as a pedagogical decision: the same [[llm|LLM]] configuration used for feedback can shape who is flagged for support, so traceability and appeal routes belong in procurement.
 - **Researchers.** The review calls for longitudinal, multicenter and comparative studies testing whether delegated functions change learning, [[self-regulated-learning|self-regulation]], teacher workload or equity.
 - **Faculty developers.** Build teacher capacity to design, orchestrate and evaluate agents; the review identifies teacher education as the bottleneck between automation and reconfiguration.
 

@@ -29,7 +29,7 @@ ai_assist:
     role: drafting
     date: "2026-12-20"
     agent: hermes-agent
-connected_concepts: [assessment-validity, cognitive-offloading, critical-thinking, generative-ai, scaffolding, technology-acceptance-model]
+connected_concepts: [ai-literacy, assessment-validity, cognitive-offloading, critical-thinking, generative-ai, scaffolding, technology-acceptance-model]
 source_depth: full text
 verified: [citation, numbers]
 ---
@@ -60,7 +60,7 @@ Educators split on whether writing is separable from [[critical-thinking|critica
 
 The paper's design contribution is a "dual-mode assessment architecture". One mode uses GenAI as the object of study: students write first and compare their text with a generated version, or identify errors and bias in both. The other removes it to verify unassisted competence through oral examination, closed-laptop clinical cases and in-class problem solving. Participants disagreed about sequencing: some favored AI-free zones early, others early personalized tutoring; the authors tie access instead to the learning objective and demonstrated capacity to evaluate output. Verification is then a competence to be taught with curated cases and [[scaffolding|scaffolding]], not an instruction to check.
 
-Institutionally, educators described unclear rules and uneven access to paid tiers that one participant called "pay-to-win", and proposed shared rules, AI literacy for staff as well as students, and university-governed model environments.
+Institutionally, educators described unclear rules and uneven access to paid tiers that one participant called "pay-to-win", and proposed shared rules, [[ai-literacy|AI literacy]] for staff as well as students, and university-governed model environments.
 
 ## What this means for practice
 

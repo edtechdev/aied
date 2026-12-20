@@ -27,7 +27,7 @@ ai_assist:
     role: drafting
     date: "2026-12-20"
     agent: hermes-agent
-connected_concepts: [ai-literacy, conversational-ai, early-childhood-elementary-ai-education, generative-ai, misconceptions, primary-education, privacy, teacher-ai-competency, teacher-role]
+connected_concepts: [ai-literacy, conversational-ai, early-childhood-elementary-ai-education, generative-ai, misconceptions, primary-education, privacy, scaffolding, teacher-ai-competency, teacher-role]
 source_depth: full text
 verified: [citation, numbers]
 ---
@@ -57,7 +57,7 @@ Two controlled papers carry most of the evidence. Balantekin (2026) assigned fou
 
 Reliability of output is next: fluent text is sometimes wrong, and Balantekin's pilot had students test ChatGPT with questions whose answers they already knew before reading generated texts critically. That is an activity, not an outcome; no study tested whether judging output improved or lasted without support. Privacy is the third challenge: OpenAI's terms effective 1 January 2026 set a minimum age of 13 or the national minimum, with parental permission under 18, and the two full-text studies relied on consent and supervision. Early childhood was underexplored, and no study came from Africa, South Asia or Southeast Asia beyond Indonesia — a gap that may reflect databases, access and language.
 
-Their reading is a proposal: hands-on, teacher-guided activity and positive affect form a shared core, while generative AI adds judging unreliable output, teacher mediation, privacy and age limits, and scaffolds for concrete reasoning. No newer study compares a hands-on approach with another, so continuity remains a hypothesis.
+Their reading is a proposal: hands-on, teacher-guided activity and positive affect form a shared core, while generative AI adds judging unreliable output, teacher mediation, privacy and age limits, and [[scaffolding|scaffolds]] for concrete reasoning. No newer study compares a hands-on approach with another, so continuity remains a hypothesis.
 
 ## What this means for practice
 

@@ -28,7 +28,7 @@ ai_assist:
     role: drafting
     date: "2026-12-20"
     agent: hermes-agent
-connected_concepts: [activity-theory-aied, curriculum-design, equity-in-ai-education, generative-ai, governance, medical-education, pedagogy, prompt-engineering]
+connected_concepts: [activity-theory-aied, curriculum-design, edtech-platform, equity-in-ai-education, generative-ai, governance, higher-ed, medical-education, pedagogy, privacy, prompt-engineering, reflection]
 source_depth: full text
 verified: [citation, numbers]
 ---
@@ -38,9 +38,9 @@ verified: [citation, numbers]
 
 ## Key Findings
 
-1. **Pedagogical redesign, not platform presence:** blended courses became richer when teachers reorganized tasks, feedback, and assessment around a purpose, not when a platform was simply available.
+1. **Pedagogical redesign, not [[edtech-platform|platform]] presence:** blended courses became richer when teachers reorganized tasks, feedback, and assessment around a purpose, not when a platform was simply available.
 2. **Institutional support enables change without causing it:** policy, support, and massification allowed redesign, but the strongest responses went past managing access.
-3. **Reflection extends into verification:** plausible AI language can conceal absent evidence or fabricated references, so checking sources, calibrating uncertainty, and detecting errors become teachable competences.
+3. **[[reflection|Reflection]] extends into verification:** plausible AI language can conceal absent evidence or fabricated references, so checking sources, calibrating uncertainty, and detecting errors become teachable competences.
 4. **Networked knowledge is only as sound as its structure:** collective production can sharpen scrutiny or spread misinformation unless roles, documentation, and protected time are explicit.
 5. **Digital familiarity is not academic competence:** professionals move toward students' and patients' digital worlds, whose searches and AI-generated interpretations must be examined.
 6. **Anticipation is a discipline, not a forecast:** the risk is curriculum accumulation, and participants feared that unprepared professionals would be displaced by better-prepared colleagues more than that machines would replace professions.
@@ -48,11 +48,11 @@ verified: [citation, numbers]
 
 ## Two theses across a decade of digital change
 
-The article is a comparative interpretive synthesis that keeps the 2015 and 2023 corpora separate, reads each thesis as a case of knowledge production, and compares explanatory cores by functional continuity rather than lexical similarity. The earlier study sat close to the classroom: blended courses at a Uruguayan public university, teachers' narratives, and virtual classroom observation, yielding the category of [[pedagogy|legitimate integration]]. The later study widened the lens to professional ecosystems and patients' information practices.
+The article is a comparative interpretive synthesis that keeps the 2015 and 2023 corpora separate, reads each thesis as a case of knowledge production, and compares explanatory cores by functional continuity rather than lexical similarity. The earlier study sat close to the classroom: blended courses at a Uruguayan public [[higher-ed|university]], teachers' narratives, and virtual classroom observation, yielding the category of [[pedagogy|legitimate integration]]. The later study widened the lens to professional ecosystems and patients' information practices.
 
 ## Six interdependent domains around care
 
-Legitimate pedagogical design asks whether mediation is necessary and whether students still perform the intended reasoning; [[curriculum-design|curricular]] anticipation builds recurring mechanisms for removing obsolete content; epistemic verification makes provenance, uncertainty, error checks, and escalation assessable. Cultural displacement enters students' and patients' digital environments critically; networked knowledge defines roles and documentation; [[governance|equity and governance]] reach accessibility, bias, privacy, and procurement. Verification raises workload, participation raises privacy problems, and efficiency gains shift costs. Care is the normative core: time saved is insufficient unless learning, access, safety, or relationships improve.
+Legitimate pedagogical design asks whether mediation is necessary and whether students still perform the intended reasoning; [[curriculum-design|curricular]] anticipation builds recurring mechanisms for removing obsolete content; epistemic verification makes provenance, uncertainty, error checks, and escalation assessable. Cultural displacement enters students' and patients' digital environments critically; networked knowledge defines roles and documentation; [[governance|equity and governance]] reach accessibility, bias, [[privacy|privacy]], and procurement. Verification raises workload, participation raises privacy problems, and efficiency gains shift costs. Care is the normative core: time saved is insufficient unless learning, access, safety, or relationships improve.
 
 ## Six propositions for prospective testing
 

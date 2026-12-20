@@ -26,11 +26,11 @@ ai_assist:
     role: drafting
     date: "2026-12-20"
     agent: hermes-agent
-connected_concepts: [chemistry-education, cognitive-load-theory, collaborative-learning, feedback, formative-assessment]
+connected_concepts: [chemistry-education, cognitive-load-theory, collaborative-learning, conversational-ai, feedback, formative-assessment, mixed-methods-research, secondary-education]
 source_depth: full text
 verified: [citation, numbers]
 ---
-> **Synthesis:** Leppla, Spanier and Seibert (2026) developed and piloted SMOKEChem, a web-based learning environment for socio-scientific argumentation in chemistry. The design combines AI-supported feedback with peer feedback in regular chemistry lessons. An exploratory mixed-methods study involved 130 secondary school students with a mean age of 15. Questionnaires measured technology acceptance, cognitive load and chatbot usability, and qualitative responses explored perceptions of peer feedback. Students found SMOKEChem useful, user-friendly and cognitively balanced, with low extraneous load and high germane load. They experienced AI and peer feedback as complementary: AI provided immediate, structured feedback, while peers contributed other functions. The study connects [[chemistry-education]], [[feedback]] and [[cognitive-load-theory]] to the design of hybrid [[formative-assessment]] environments. The pilot also cannot show whether students' arguments improved: it reports perceptions and usability, not a blinded comparison of argument quality with and without the hybrid environment, so it remains a design study rather than an effectiveness trial.
+> **Synthesis:** Leppla, Spanier and Seibert (2026) developed and piloted SMOKEChem, a web-based learning environment for socio-scientific argumentation in chemistry. The design combines AI-supported feedback with peer feedback in regular chemistry lessons. An exploratory [[mixed-methods-research|mixed-methods]] study involved 130 [[secondary-education|secondary school]] students with a mean age of 15. Questionnaires measured technology acceptance, cognitive load and chatbot usability, and qualitative responses explored perceptions of peer feedback. Students found SMOKEChem useful, user-friendly and cognitively balanced, with low extraneous load and high germane load. They experienced AI and peer feedback as complementary: AI provided immediate, structured feedback, while peers contributed other functions. The study connects [[chemistry-education]], [[feedback]] and [[cognitive-load-theory]] to the design of hybrid [[formative-assessment]] environments. The pilot also cannot show whether students' arguments improved: it reports perceptions and usability, not a blinded comparison of argument quality with and without the hybrid environment, so it remains a design study rather than an effectiveness trial.
 
 ## Key Findings
 1. The pilot included 130 secondary school chemistry students during regular lessons.
@@ -54,7 +54,7 @@ Teachers also need to plan for the classroom conditions that made the pilot work
 
 These recommendations follow from a pilot and need testing against argument quality. Teachers should treat AI and peer feedback as complementary only when each has a clear role in the task, and should check whether students actually revise their claims and evidence. The study also suggests that cognitive load is a design constraint: adding a chatbot or peer-review step can burden working memory if the interface is unclear. Future trials should compare hybrid, AI-only and peer-only conditions on blinded measures of argument quality and transfer.
 
-- **Instructional designers.** Monitor cognitive load when adding chatbots to argumentation tasks.
+- **Instructional designers.** Monitor cognitive load when adding [[conversational-ai|chatbots]] to argumentation tasks.
 - **Teacher educators.** Prepare teachers to orchestrate hybrid feedback in regular lessons.
 - **Researchers.** Compare argument quality and transfer with controlled designs.
 

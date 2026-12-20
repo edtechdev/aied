@@ -26,7 +26,7 @@ ai_assist:
     role: drafting
     date: "2026-12-20"
     agent: hermes-agent
-connected_concepts: [activity-theory-aied, cognitive-offloading, collaborative-learning, design-based-research, generative-ai, group-work, higher-ed, human-ai-collaboration, learning-analytics, meta-analysis-systematic-review]
+connected_concepts: [activity-theory-aied, cognitive-offloading, collaborative-learning, critical-thinking, design-based-research, generative-ai, group-work, higher-ed, human-ai-collaboration, learning-analytics, meta-analysis-systematic-review]
 source_depth: full text
 verified: [citation, numbers]
 ---
@@ -55,7 +55,7 @@ Across phases, [[design-based-research]] declined while mixed methods, construct
 
 ## Where GenAI enters, and how far the evidence goes
 
-GenAI is a recent slice: five CSCL articles in 2025 and eight in early 2026, none in 2023 or 2024. Using Otto et al.'s (2025) classification, co-creation and coaching are central — participants building knowledge or solving problems with the agent, the agent supplying feedback and regulation — while processing and simulation roles were rare. Reported benefits concerned knowledge construction, collaborative problem solving, engagement and professional agency, but were context-dependent and appeared when implementation was structured or critical evaluation was possible; some studies found no benefit.
+GenAI is a recent slice: five CSCL articles in 2025 and eight in early 2026, none in 2023 or 2024. Using Otto et al.'s (2025) classification, co-creation and coaching are central — participants building knowledge or solving problems with the agent, the agent supplying feedback and regulation — while processing and simulation roles were rare. Reported benefits concerned knowledge construction, collaborative problem solving, engagement and professional agency, but were context-dependent and appeared when implementation was structured or [[critical-thinking|critical evaluation]] was possible; some studies found no benefit.
 
 The authors read this as a change in who contributes, not in pedagogy. Greater AI capability does not by itself produce new pedagogical approaches; value depends on teacher coordination, learner evaluation, and whether tasks preserve peer interdependence. Ready access to AI may reduce the productive effort of generating ideas and negotiating disagreement — the [[cognitive-offloading|offloading]] concern — so the design question is when the assistant strengthens social and epistemic processes, not how much of its role to maximize.
 

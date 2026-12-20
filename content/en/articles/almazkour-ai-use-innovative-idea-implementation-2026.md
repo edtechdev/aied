@@ -27,7 +27,7 @@ ai_assist:
     role: drafting
     date: "2026-12-20"
     agent: hermes-agent
-connected_concepts: [ai-literacy, creativity, educational-measurement, generative-ai, human-ai-collaboration, quantitative-research, self-report-measures, teacher-education, teacher-role, technology-acceptance-model]
+connected_concepts: [ai-literacy, creativity, educational-measurement, generative-ai, higher-ed, human-ai-collaboration, quantitative-research, self-report-measures, teacher-education, teacher-role, technology-acceptance-model]
 source_depth: full text
 verified: [citation, numbers]
 ---
@@ -43,7 +43,7 @@ verified: [citation, numbers]
 
 ## The model and what it explains
 
-The survey ran between March and May 2026 and drew 1,710 pre-service teachers from Egyptian universities and Kuwait University: 1,243 in Egypt and 467 in Kuwait. The analysis used partial least squares structural equation modeling with 10,000 bootstrap resamples. [[quantitative-research|Quantitative research]] of this kind estimates a network of associations; it does not establish temporal order.
+The survey ran between March and May 2026 and drew 1,710 pre-service teachers from Egyptian [[higher-ed|universities]] and Kuwait University: 1,243 in Egypt and 467 in Kuwait. The analysis used partial least squares structural equation modeling with 10,000 bootstrap resamples. [[quantitative-research|Quantitative research]] of this kind estimates a network of associations; it does not establish temporal order.
 
 All six hypothesized direct paths were positive. AI use was associated with performance expectancy (0.38), and performance expectancy with perceived learning quality (0.77) and digital creativity (0.18). Perceived quality was associated with digital creativity (0.38) and idea implementation (0.50), and digital creativity with idea implementation (0.39). The authors report the largest effect size for the expectancy-to-quality path (1.43). The model explained 0.15 of the variance in performance expectancy, 0.59 in perceived quality, 0.28 in digital creativity and 0.62 in idea implementation. All specific indirect paths were positive; the strongest ran from performance expectancy through perceived quality to idea implementation (0.39), while AI use reached idea implementation through expectancy and quality (0.15) and through the longer chain including digital creativity (0.04).
 

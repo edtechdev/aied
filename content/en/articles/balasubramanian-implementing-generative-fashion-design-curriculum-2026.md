@@ -27,7 +27,7 @@ ai_assist:
     role: drafting
     date: "2026-12-20"
     agent: hermes-agent
-connected_concepts: [ai-literacy, cognitive-load-theory, creativity, design-education, evaluative-judgment, generative-ai, higher-ed, human-ai-collaboration, mixed-methods-research, prompt-engineering, scaffolding, self-report-measures, tpack]
+connected_concepts: [ai-literacy, cognitive-load-theory, creativity, design-education, evaluative-judgment, generative-ai, higher-ed, human-ai-collaboration, mixed-methods-research, prompt-engineering, scaffolding, self-report-measures, tpack, undergraduate-education]
 source_depth: full text
 verified: [citation, numbers]
 ---
@@ -44,7 +44,7 @@ verified: [citation, numbers]
 
 ## A studio sequence for generative AI
 
-The module ran for six weeks with two studio sessions per week, about 2 h 20 min each, for approximately 28 h of contact time. All 24 senior-level undergraduate fashion design students completed the survey. Instruction began with Adobe Firefly and prompt engineering, including demonstrations of subtle prompt effects and hallucinated outputs. Students then worked through six sequential components: cover page and logo, mood board, color board, fashion sketches, textile print design, and realistic garment board.
+The module ran for six weeks with two studio sessions per week, about 2 h 20 min each, for approximately 28 h of contact time. All 24 senior-level [[undergraduate-education|undergraduate]] fashion design students completed the survey. Instruction began with Adobe Firefly and prompt engineering, including demonstrations of subtle prompt effects and hallucinated outputs. Students then worked through six sequential components: cover page and logo, mood board, color board, fashion sketches, textile print design, and realistic garment board.
 
 The mood board used only AI-generated images to avoid copyright concerns, and color boards specified HEX or Pantone codes. Students generated between 6 and 8 sketches, adjusting prompts repeatedly to reach full-body results. Textile patterns came from Firefly and Illustrator's Generate Pattern feature, still in beta; two patterns were applied to garments in Photoshop. For the realistic garment board, sketches served as composition references and patterns as style references; Photoshop Generative Fill repaired unrealistic faces. TPACK guided alignment of tool, teaching strategy and disciplinary content rather than serving as a measured construct.
 

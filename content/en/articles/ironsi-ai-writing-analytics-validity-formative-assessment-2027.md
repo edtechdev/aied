@@ -26,11 +26,11 @@ ai_assist:
     role: drafting
     date: "2026-12-20"
     agent: hermes-agent
-connected_concepts: [ai-feedback-quality, assessment-validity, digital-divide, equity-in-ai-education, formative-assessment, writing-education]
+connected_concepts: [ai-feedback-quality, assessment-validity, digital-divide, equity-in-ai-education, feedback, formative-assessment, language-learning, mixed-methods-research, writing-education]
 source_depth: full text
 verified: [citation, numbers]
 ---
-> **Synthesis:** Ironsi (2027) asks whether an AI writing analytics tool can be trusted as a [[formative-assessment|formative assessment]] aid in second-language writing. It evaluates Grammarly in B1 English classes at four institutions in North Cyprus, using a convergent parallel mixed-methods design over a 14-week semester with 100 students in five classes and five instructors. [[assessment-validity|Validity]] was examined as agreement between Grammarly-derived rubric scores and double-rated instructor scores; usability and effectiveness came from a five-item questionnaire, and ethics from five student focus groups, a teacher focus group and five teacher interviews. Mean differences were small and not statistically significant, and equivalence within half a rubric point held for grammar, vocabulary and overall quality but not for coherence or rhetorical quality. Most students rated the tool easy to use and helpful, while raising concerns about bias, data privacy and unequal access. The single-group design means the semester's score gains cannot be attributed to Grammarly.
+> **Synthesis:** Ironsi (2027) asks whether an AI writing analytics tool can be trusted as a [[formative-assessment|formative assessment]] aid in second-language writing. It evaluates Grammarly in B1 [[language-learning|English]] classes at four institutions in North Cyprus, using a convergent parallel [[mixed-methods-research|mixed-methods]] design over a 14-week semester with 100 students in five classes and five instructors. [[assessment-validity|Validity]] was examined as agreement between Grammarly-derived rubric scores and double-rated instructor scores; usability and effectiveness came from a five-item questionnaire, and ethics from five student focus groups, a teacher focus group and five teacher interviews. Mean differences were small and not statistically significant, and equivalence within half a rubric point held for grammar, vocabulary and overall quality but not for coherence or rhetorical quality. Most students rated the tool easy to use and helpful, while raising concerns about bias, data privacy and unequal access. The single-group design means the semester's score gains cannot be attributed to Grammarly.
 
 ## Key Findings
 
@@ -39,7 +39,7 @@ verified: [citation, numbers]
 3. **Equivalence held only for some components.** Against a half-point margin, grammar, vocabulary and overall quality were equivalent; coherence and rhetorical quality were not.
 4. **Students found the tool usable and helpful.** Most agreed it was easy to use, timely and improved their writing.
 5. **Writing scores rose on all five measures.** Changes were largest for grammar, but with no comparison group the study does not attribute the gain to Grammarly.
-6. **Ethical concerns were voiced alongside praise.** Bias in feedback was the most mentioned theme, followed by data privacy and unequal access.
+6. **Ethical concerns were voiced alongside praise.** Bias in [[feedback|feedback]] was the most mentioned theme, followed by data privacy and unequal access.
 
 ## How the study was built
 

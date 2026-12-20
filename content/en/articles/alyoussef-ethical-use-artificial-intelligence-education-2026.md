@@ -29,7 +29,7 @@ ai_assist:
     role: drafting
     date: "2026-12-20"
     agent: hermes-agent
-connected_concepts: [assessment, digital-divide, educational-policy-ai, equity-in-ai-education, generative-ai, governance, inclusive-learning, mixed-methods-research, privacy, professional-training, teacher-ai-competency, teacher-education]
+connected_concepts: [assessment, digital-divide, educational-policy-ai, equity-in-ai-education, generative-ai, governance, higher-ed, inclusive-learning, k-12, mixed-methods-research, privacy, professional-training, teacher-ai-competency, teacher-education]
 source_depth: full text
 verified: [citation, numbers]
 ---
@@ -47,7 +47,7 @@ verified: [citation, numbers]
 The framework was built deductively from UNESCO's AI Competency Framework for Teachers, human-centered AI principles, responsible AI guidelines and AI literacy literature, then adjusted to the Pakistani and Saudi contexts. The six integration competencies cover functional AI skills, designing AI-integrated learning experiences, AI-enhanced assessment literacy, AI-facilitated [[inclusive-learning|inclusive learning]], student autonomy and AI for professional development. The six ethical competencies cover knowledge of codes and laws, equity and inclusion, safety for children, accountability, data privacy and transparency. Each competency runs through three levels (basic knowledge, applying, aspiration), moving from understanding a concept to using it with students to advocating for others. The authors present this joining of classroom practice and ethics as the distinguishing feature, against international frameworks they say lean toward technical literacy or general principles, and as suited to [[teacher-education|teacher education]] in two systems that borrow guidance from technology companies.
 
 ## What the pilot measured
-The review screened 186 records down to 145 after duplicate removal and screening, then 94 after full-text assessment and 52 studies in the final synthesis. The pilot invited 30 teachers, 15 from each country, from schools and teacher training colleges and higher education institutions, with 16 male (53.3%) and 14 female (46.7%) participants. All had attended at least one AI-related professional development activity and reported prior AI use.
+The review screened 186 records down to 145 after duplicate removal and screening, then 94 after full-text assessment and 52 studies in the final synthesis. The pilot invited 30 teachers, 15 from each country, from [[k-12|schools]] and teacher training colleges and [[higher-ed|higher education]] institutions, with 16 male (53.3%) and 14 female (46.7%) participants. All had attended at least one AI-related professional development activity and reported prior AI use.
 
 Over two weeks, participants used AI tools for lesson planning, classroom activities, assessment preparation and professional development after an introduction to equity, inclusion, transparency, accountability and data privacy. Five survey items on a 1 to 5 scale produced mean ratings of 3.73 for effectiveness, 3.63 for usability, 3.83 for ethical compliance, 3.70 for satisfaction and 3.83 for future use. Roughly 60% agreed that AI tools improved teaching, 63% found them usable and 67% saw alignment with ethical principles. Cronbach's alpha was 0.78, 0.81 and 0.84, and test-retest reliability was 0.75.
 

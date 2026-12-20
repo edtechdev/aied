@@ -25,7 +25,7 @@ ai_assist:
     role: drafting
     date: "2026-12-20"
     agent: hermes-agent
-connected_concepts: [desirable-difficulties, generative-ai, icap-framework, learners, learning-analytics, metacognition, self-regulated-learning, transfer-of-learning]
+connected_concepts: [desirable-difficulties, generative-ai, higher-ed, icap-framework, learners, learning-analytics, metacognition, self-regulated-learning, transfer-of-learning]
 source_depth: full text
 verified: [citation, numbers]
 ---
@@ -44,7 +44,7 @@ verified: [citation, numbers]
 
 A Scopus search in August 2026 returned 35,701 works from 2023 to 2026 pairing GenAI with education, learning, teaching, or students. Of these, 5,433 (15.2%) used acceptance vocabulary, 7,010 (19.6%) the vocabulary of experiments or learning outcomes, and no more than 824 (2.3%) mentioned self-regulated learning or [[metacognition]]. Equivalent Web of Science queries returned similar shares.
 
-What makes the pattern consequential is that well-designed studies show proxy and outcome moving in opposite directions. Faraon reviews Bastani et al.'s (2025) preregistered field experiment with nearly 1,000 students in some 50 mathematics classes in Turkey: practice with an unguarded GPT-4 interface left students 17% below the control mean on the subsequent unassisted examination. He reviews Fan et al.'s (2025) experiment with 117 university students, where essays improved most under ChatGPT while knowledge gains and [[transfer-of-learning|transfer]] did not differ from other groups. Counterevidence appears too: Kestin et al.'s (2025) structured tutor, tested with 194 physics students, more than doubled median learning gains, so the difference lay in design conditions rather than the model.
+What makes the pattern consequential is that well-designed studies show proxy and outcome moving in opposite directions. Faraon reviews Bastani et al.'s (2025) preregistered field experiment with nearly 1,000 students in some 50 mathematics classes in Turkey: practice with an unguarded GPT-4 interface left students 17% below the control mean on the subsequent unassisted examination. He reviews Fan et al.'s (2025) experiment with 117 [[higher-ed|university]] students, where essays improved most under ChatGPT while knowledge gains and [[transfer-of-learning|transfer]] did not differ from other groups. Counterevidence appears too: Kestin et al.'s (2025) structured tutor, tested with 194 physics students, more than doubled median learning gains, so the difference lay in design conditions rather than the model.
 
 ## Delegation as a design variable
 

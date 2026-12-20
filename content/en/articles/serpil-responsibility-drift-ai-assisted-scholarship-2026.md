@@ -25,7 +25,7 @@ ai_assist:
     role: drafting
     date: "2026-12-20"
     agent: hermes-agent
-connected_concepts: [academic-integrity, ai-literacy, ai-use-disclosure, assessment, cognitive-offloading, critical-pedagogy, higher-ed]
+connected_concepts: [academic-integrity, ai-literacy, ai-use-disclosure, assessment, cognitive-offloading, critical-pedagogy, generative-ai, higher-ed]
 source_depth: full text
 verified: [citation, numbers]
 ---
@@ -38,7 +38,7 @@ verified: [citation, numbers]
 2. **Responsibility has five layers, not one.** Procedural, epistemic, relational, moral, and principled responsibility are ordered by how far each can be discharged through someone else.
 3. **Drift moves toward compliance, not away from it.** The terminal state is a researcher fully compliant at the procedural layer who holds nothing above it; compliance is the residue of responsibility, which compliance-based governance cannot detect.
 4. **What drifts is the warrant, not the record.** The manuscript stays intact, so an item answerable from the record cannot separate an author who owns the work from one whose responsibility has drifted.
-5. **Drift does not require generative AI.** Participants described published analyses they could not fully warrant after offloading to a mentor or to convention; generative tools lower the cost and remove the friction that made the gap visible.
+5. **Drift does not require [[generative-ai|generative AI]].** Participants described published analyses they could not fully warrant after offloading to a mentor or to convention; generative tools lower the cost and remove the friction that made the gap visible.
 
 ## A lattice, not a ladder
 

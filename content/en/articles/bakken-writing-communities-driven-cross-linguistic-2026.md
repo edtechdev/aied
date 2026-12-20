@@ -27,7 +27,7 @@ ai_assist:
     role: drafting
     date: "2026-12-20"
     agent: hermes-agent
-connected_concepts: [agency, collaborative-learning, generative-ai, human-ai-collaboration, llm, metacognition, multilingual-learning, primary-education, scaffolding, sociocultural-learning, writing-education]
+connected_concepts: [agency, collaborative-learning, generative-ai, human-ai-collaboration, language-learning, llm, metacognition, multilingual-learning, primary-education, scaffolding, sociocultural-learning, writing-education]
 source_depth: full text
 verified: [citation, numbers]
 ---
@@ -52,7 +52,7 @@ The survey (n = 151) found generally high affective engagement in every role, wi
 
 ## Authorship, consent and the limits of translation
 
-Students corrected spelling, accents and punctuation most often; deeper changes appeared when a text seemed incoherent or too short, or when one word carried the scene, as when a student replaced "girl" with "warrior" in a title. Ownership matters: several said edits need the author's permission, and one described a peer adding an ending to a story that was already finished. Children showed less concern about machine alterations, even incorrect ones, than about peer alterations. Translation also exposed linguistic hierarchy. Students in Portugal and Catalonia flagged spelling problems, idioms that would not carry across and translations in Brazilian Portuguese, while students in Ireland, whose first language is English, raised none. The authors read this asymmetry as evidence that AI systems privilege English and dominant varieties, and see a learning opportunity in students noticing it. AI served as a mediating layer that enabled exchange while remaining a source of error, an argument for embedding the tool in [[scaffolding|scaffolding]] rather than treating it as a substitute for [[agency|human agency]]. Editing talk also prompted [[metacognition|metacognitive]] reflection.
+Students corrected spelling, accents and punctuation most often; deeper changes appeared when a text seemed incoherent or too short, or when one word carried the scene, as when a student replaced "girl" with "warrior" in a title. Ownership matters: several said edits need the author's permission, and one described a peer adding an ending to a story that was already finished. Children showed less concern about machine alterations, even incorrect ones, than about peer alterations. Translation also exposed linguistic hierarchy. Students in Portugal and Catalonia flagged spelling problems, idioms that would not carry across and translations in Brazilian Portuguese, while students in Ireland, whose first language is [[language-learning|English]], raised none. The authors read this asymmetry as evidence that AI systems privilege English and dominant varieties, and see a learning opportunity in students noticing it. AI served as a mediating layer that enabled exchange while remaining a source of error, an argument for embedding the tool in [[scaffolding|scaffolding]] rather than treating it as a substitute for [[agency|human agency]]. Editing talk also prompted [[metacognition|metacognitive]] reflection.
 
 ## What this means for practice
 

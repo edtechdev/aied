@@ -29,7 +29,7 @@ ai_assist:
     role: drafting
     date: "2026-12-20"
     agent: hermes-agent
-connected_concepts: [academic-integrity, ai-detection, ai-use-disclosure, anxiety-and-stress, educational-policy-ai, framing-ai-use-for-students, generative-ai, self-report-measures]
+connected_concepts: [academic-integrity, ai-detection, ai-use-disclosure, anxiety-and-stress, assessment-validity, educational-policy-ai, framing-ai-use-for-students, generative-ai, self-report-measures]
 source_depth: full text
 verified: [citation, numbers]
 ---
@@ -53,7 +53,7 @@ The framework is a supplement to ordinary assignment design, aimed at the interp
 
 ## Measuring transparency on one assignment
 
-The TILTai Scale is an eleven-item, seven-point agreement instrument drafted from the framework and reviewed by five institutional Master Teachers for content and construct validity. Students in eight master's-level public health and health administration courses were invited within a week, optionally and with no grading consequence; there was no pre-exposure measure.
+The TILTai Scale is an eleven-item, seven-point agreement instrument drafted from the framework and reviewed by five institutional Master Teachers for content and [[assessment-validity|construct validity]]. Students in eight master's-level public health and health administration courses were invited within a week, optionally and with no grading consequence; there was no pre-exposure measure.
 
 Factor analysis recovered three factors, with every item loading at .64 or greater, but the structure did not match the intended dimensions: purpose split into Purpose–Support Learning and Purpose–Role and Future Success, while task and criteria items collapsed into Task Criteria. The authors describe the instrument as "preliminarily valid and reliable" and found no score differences by assignment type.
 

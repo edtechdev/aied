@@ -28,7 +28,7 @@ ai_assist:
     role: drafting
     date: "2026-12-20"
     agent: hermes-agent
-connected_concepts: [academic-integrity, critical-thinking, educational-policy-ai, ethics, learning-gains, legal-education, pedagogy, privacy, qualitative-research]
+connected_concepts: [academic-integrity, critical-thinking, educational-policy-ai, ethics, generative-ai, learning-gains, legal-education, pedagogy, privacy, qualitative-research]
 source_depth: full text
 verified: [citation, numbers]
 ---
@@ -47,7 +47,7 @@ The review starts from the premise that legal education in the UAE has received 
 For [[legal-education]] and [[educational-policy-ai]], the key claim is that integration is a governance problem as much as a technical one. Schools need policies on data privacy, tool use and disclosure; they need faculty who understand both the technology and the discipline; and they need assessment that can distinguish a student's reasoning from a machine's output. The paper frames these as standards for responsible use. It does not report interviews, surveys or trial data, so the claims are grounded in legal and educational literature and the authors' analysis. Readers should treat the model as a proposal to be tested.
 
 ## Integrity and independent practice
-The risk discussion is the most useful part for [[academic-integrity]]. Generative AI can produce plausible legal text, which makes detection difficult and raises questions about what a submitted assignment demonstrates. The authors connect integrity to competence: if students rely on AI before developing research, analysis and drafting skills, they may pass assessments without the capacities a lawyer needs. The paper also discusses privacy and confidentiality, which are especially salient in legal work. These concerns are not unique to law, but legal education makes them concrete because professional norms about confidentiality and advocacy are central.
+The risk discussion is the most useful part for [[academic-integrity]]. [[generative-ai|Generative AI]] can produce plausible legal text, which makes detection difficult and raises questions about what a submitted assignment demonstrates. The authors connect integrity to competence: if students rely on AI before developing research, analysis and drafting skills, they may pass assessments without the capacities a lawyer needs. The paper also discusses privacy and confidentiality, which are especially salient in legal work. These concerns are not unique to law, but legal education makes them concrete because professional norms about confidentiality and advocacy are central.
 
 For [[critical-thinking]], the paper argues that AI should be used to provoke questioning rather than replace it. That is a design claim: a legal education that asks students to critique an AI-generated memo, compare it with a case, or identify a flawed argument uses the tool to practice judgment. The paper does not show that such activities work better than traditional instruction. Its value is in specifying what responsible integration would look like and why policy alone is insufficient. The legal-pedagogical model is the bridge between those levels.
 

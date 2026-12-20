@@ -25,7 +25,7 @@ ai_assist:
     role: drafting
     date: "2026-12-20"
     agent: hermes-agent
-connected_concepts: [ai-feedback-quality, conversational-ai, formative-assessment]
+connected_concepts: [ai-feedback-quality, conversational-ai, formative-assessment, higher-ed]
 source_depth: full text
 verified: [citation, numbers]
 ---
@@ -46,7 +46,7 @@ The course context is specific. The chatbot provided criteria-based feedback on 
 ## How to read the null
 The absence of a reliable association should not be read as evidence that students disliked the chatbot. The descriptive ratings were positive across the measured dimensions. The issue is whether variation in those ratings explains variation in intention. With limited dispersion, the analysis may simply lack the range needed to detect a relationship. The authors are explicit about this limitation. The result is best treated as a measurement and design lesson: study continuation with a validated intention measure, a larger sample and a design that varies the feedback experience.
 
-For [[conversational-ai]] in higher education, the study suggests an evaluation rule. Ask not only whether students found the chatbot helpful, but whether it changed their plans to use feedback tools again. That question is especially relevant for [[formative-assessment]] because repeated use is where feedback accumulates. If a chatbot is used only when an instructor embeds it, continuation may be driven by course requirements rather than by the student's evaluation. A more complete model would include perceived control over use, social norms and the alternative feedback options available.
+For [[conversational-ai]] in [[higher-ed|higher education]], the study suggests an evaluation rule. Ask not only whether students found the chatbot helpful, but whether it changed their plans to use feedback tools again. That question is especially relevant for [[formative-assessment]] because repeated use is where feedback accumulates. If a chatbot is used only when an instructor embeds it, continuation may be driven by course requirements rather than by the student's evaluation. A more complete model would include perceived control over use, social norms and the alternative feedback options available.
 
 ## What this means for practice
 

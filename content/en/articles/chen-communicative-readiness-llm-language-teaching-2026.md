@@ -24,7 +24,7 @@ ai_assist:
     role: drafting
     date: "2026-12-20"
     agent: hermes-agent
-connected_concepts: [collaborative-learning, language-learning, learners, llm, pedagogy, reflection, scaffolding, self-efficacy, speaking-and-presentation, student-ai-interaction, transfer-of-learning]
+connected_concepts: [collaborative-learning, higher-ed, language-learning, learners, llm, pedagogy, reflection, scaffolding, self-efficacy, speaking-and-presentation, student-ai-interaction, transfer-of-learning]
 source_depth: full text
 verified: [citation, numbers]
 ---
@@ -61,7 +61,7 @@ Two moderators are proposed: functional alignment of rehearsal with the target, 
 
 - The paper is conceptual: it reports no participants, data, instrument or validated scale, and its seven propositions remain untested.
 - The synthesis is purposive and selective, with no exhaustive database screening; its sources differ in tools, willingness measures, languages and tasks.
-- The application is mainly instructed EFL speaking at university level, and the authors warn against generalizing across ages, languages, cultures or modalities.
+- The application is mainly instructed EFL speaking at [[higher-ed|university]] level, and the authors warn against generalizing across ages, languages, cultures or modalities.
 - The proposed orientation may not hold as a distinct construct; it could be a task-specific combination of willingness and goal value.
 - Affective safety and interactional experimentation are left outside the propositions, so their causal roles are unspecified.
 - Text-based rehearsal cannot by itself demonstrate transfer to oral turn-taking, pronunciation or listening, as the authors note.

@@ -25,7 +25,7 @@ ai_assist:
     role: drafting
     date: "2026-12-20"
     agent: hermes-agent
-connected_concepts: [assessment, ethics, qualitative-research, special-education, teacher-education]
+connected_concepts: [assessment, ethics, qualitative-research, quantitative-research, special-education, teacher-education]
 source_depth: full text
 verified: [citation, numbers]
 ---
@@ -45,7 +45,7 @@ The paper focuses on acceptance of AI in cognitive assessment for autism. Assess
 For [[assessment]] and [[special-education]], the result is a caution and an opportunity. Professionals in this sample perceived AI-based assessment favorably, but their views are perceptions, not evidence that the assessment produces better clinical decisions. A school or clinic considering such a tool would need validation evidence, fairness checks across autistic individuals with different communication profiles and a clear process for human review. The study's emphasis on perceived accuracy is a reminder that acceptance can outrun evidence. A tool can feel accurate, efficient and user-friendly while still misclassifying or oversimplifying a neurodevelopmental condition.
 
 ## What acceptance research can and cannot support
-The study's quantitative design is rigorous for a small sample: PLS-SEM, fsQCA and predictive testing provide different angles on the same survey data. But the data are self-reported perceptions from 77 professionals, and the model does not observe assessment accuracy or clinical outcomes. The findings about prior AI exposure and professional role suggest that acceptance is shaped by experience and position, which has implications for training and implementation. For [[teacher-education]] and professional development, the paper suggests that practitioners need opportunities to examine how an AI assessment works, what it measures and where it might fail.
+The study's [[quantitative-research|quantitative]] design is rigorous for a small sample: PLS-SEM, fsQCA and predictive testing provide different angles on the same survey data. But the data are self-reported perceptions from 77 professionals, and the model does not observe assessment accuracy or clinical outcomes. The findings about prior AI exposure and professional role suggest that acceptance is shaped by experience and position, which has implications for training and implementation. For [[teacher-education]] and professional development, the paper suggests that practitioners need opportunities to examine how an AI assessment works, what it measures and where it might fail.
 
 The paper's contribution is a model of acceptance for a specific, high-stakes use of AI. For [[ethics]], it raises the question of informed adoption: if professionals find a tool user-friendly, are they also equipped to evaluate its accuracy and fairness? For [[assessment]], it suggests that acceptance studies should be paired with validation studies. The authors do not claim that AI-based assessment is superior; they report how professionals perceive it. That distinction is important for administrators who might read a favorable acceptance finding as a green light for procurement.
 

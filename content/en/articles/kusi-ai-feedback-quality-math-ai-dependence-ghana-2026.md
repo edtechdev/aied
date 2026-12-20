@@ -26,7 +26,7 @@ ai_assist:
     role: drafting
     date: "2026-12-20"
     agent: hermes-agent
-connected_concepts: [ai-feedback-quality, cognitive-offloading, math-education]
+connected_concepts: [ai-feedback-quality, cognitive-offloading, generative-ai, higher-ed, math-education]
 source_depth: full text
 verified: [citation, numbers]
 ---
@@ -43,7 +43,7 @@ verified: [citation, numbers]
 ## Dependence as a mechanism
 The paper's contribution is to test a pathway rather than ask only whether AI feedback is associated with learning. Perceived quality shapes how much students rely on the tool; reliance, in turn, is associated with their perceived mathematics learning. That is a plausible and useful model, but it sits close to a familiar ambivalence. [[cognitive-offloading]] research often treats dependence as a risk, while this study frames it as a mediator of perceived benefit. The difference may depend on whether reliance supports understanding or substitutes for it. The study's self-reported outcome cannot distinguish those possibilities.
 
-For [[math-education]], the context matters. Generative AI can provide step-by-step explanations and practice feedback, which may be especially valuable when students lack timely tutoring. But if students use AI to get answers without working through reasoning, the same dependence could undermine learning. The study recommends that educators, instructional designers and policymakers attend to AI feedback quality. A quality feedback system should be accurate and relevant, and it should also encourage students to check, explain and apply the feedback. The paper does not report an intervention or a measure of actual problem-solving transfer.
+For [[math-education]], the context matters. [[generative-ai|Generative AI]] can provide step-by-step explanations and practice feedback, which may be especially valuable when students lack timely tutoring. But if students use AI to get answers without working through reasoning, the same dependence could undermine learning. The study recommends that educators, instructional designers and policymakers attend to AI feedback quality. A quality feedback system should be accurate and relevant, and it should also encourage students to check, explain and apply the feedback. The paper does not report an intervention or a measure of actual problem-solving transfer.
 
 ## What the evidence supports
 The associations are consistent with a feedback loop. Students perceive feedback as useful, rely on it more, and report learning more. The mediation is partial, so other pathways remain. The study also does not test whether AI dependence causes better outcomes or reflects existing confidence. A student who already understands mathematics may seek more AI feedback and report more learning. The authors acknowledge the cross-sectional design; their causal language is limited to the model's hypothesized pathways.
@@ -61,7 +61,7 @@ These recommendations follow from a cross-sectional mediation model. Mathematics
 ## Limitations
 - The design is cross-sectional and cannot establish causal order.
 - Learning outcomes and dependence are self-reported.
-- The sample comes from one Ghanaian university context.
+- The sample comes from one Ghanaian [[higher-ed|university]] context.
 - The study does not measure actual mathematics performance or transfer. The model is associational, not causal, and it cannot show temporal order.
 
 ## Citation

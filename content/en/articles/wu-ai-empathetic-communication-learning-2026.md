@@ -25,7 +25,7 @@ ai_assist:
     role: drafting
     date: "2026-12-20"
     agent: hermes-agent
-connected_concepts: [affective-computing, cs-education, feedback, generative-ai, learning-gains, motivation, student-engagement, teacher-role, undergraduate-education]
+connected_concepts: [affective-computing, cs-education, empathy, feedback, generative-ai, learning-gains, motivation, student-engagement, teacher-role, undergraduate-education]
 source_depth: full text
 verified: [citation, numbers]
 ---
@@ -47,7 +47,7 @@ For [[student-engagement]], [[motivation]] and [[feedback]], the model is intuit
 ## What the study adds and what it cannot show
 The study's contribution is a testable model linking empathetic communication, learning emotions, motivation, engagement and perceived outcomes. It also offers a design example: sentiment analysis plus generative response can be used to create a more responsive interaction than a generic chatbot. The results suggest that the pathway from emotion to perceived learning runs through motivational and engagement processes rather than through emotion alone. That is consistent with theories that treat emotion as one component of a larger motivational system. For [[affective-computing]], the paper adds an educational application with a theoretical rationale.
 
-The limitations are significant. The sample is 303 undergraduates in an introductory programming course, and the activity lasted 30 minutes. The outcomes are self-reported, and there is no control group, pre-test or objective achievement measure. The system's sentiment analysis may misread students' emotions, especially across languages, cultural contexts or short text. The authors note that constructs such as policy awareness, integrity and GPA were not measured. A stronger design would compare the empathetic system with a neutral response condition, include a pre-test and follow students over time. Until then, the study supports a plausible design hypothesis, not a claim that AI empathy improves learning.
+The limitations are significant. The sample is 303 undergraduates in an introductory programming course, and the activity lasted 30 minutes. The outcomes are self-reported, and there is no control group, pre-test or objective achievement measure. The system's sentiment analysis may misread students' emotions, especially across languages, cultural contexts or short text. The authors note that constructs such as policy awareness, integrity and GPA were not measured. A stronger design would compare the empathetic system with a neutral response condition, include a pre-test and follow students over time. Until then, the study supports a plausible design hypothesis, not a claim that [[empathy|AI empathy]] improves learning.
 
 ## What this means for practice
 - **Instructors.** Treat empathetic AI responses as a support for the learning climate, not as a substitute for teacher–student relationships.

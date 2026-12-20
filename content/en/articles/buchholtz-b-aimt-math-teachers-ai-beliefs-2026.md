@@ -26,11 +26,11 @@ ai_assist:
     role: drafting
     date: "2026-12-20"
     agent: hermes-agent
-connected_concepts: [ai-literacy, assessment, deskilling, ethics, pedagogy, professional-training, self-efficacy, self-report-measures, teacher-ai-competency, teacher-education]
+connected_concepts: [ai-literacy, assessment, deskilling, ethics, higher-ed, k-12, math-education, pedagogy, professional-training, self-efficacy, self-report-measures, teacher-ai-competency, teacher-education]
 source_depth: full text
 verified: [citation, numbers]
 ---
-> **Synthesis:** Buchholtz et al. (2026) report the development and initial validation of the Belief Scale for Artificial Intelligence in Mathematics Teaching, a domain-specific tool for [[teacher-ai-competency|mathematics teachers' beliefs about AI]] that refuses the usual positive–negative attitude line. Working from a theory-informed synthesis of the field, the authors treat AI beliefs in mathematics education as a differentiated system and test it with confirmatory factor analysis on survey responses from 442 German pre-service and in-service teachers. The final model retains nine correlated dimensions, four for student learning with AI and five for teaching with AI, and fits acceptably with good internal consistency. Scalar invariance held across the two groups, so latent means could be compared: in-service teachers scored lower on several opportunity beliefs and on several risk beliefs too, a pattern the authors read as more practice-constrained evaluation rather than simple enthusiasm. The instrument is offered as a diagnostic and research tool for [[teacher-education|teacher education]] and professional development, and awaits independent replication.
+> **Synthesis:** Buchholtz et al. (2026) report the development and initial validation of the Belief Scale for Artificial Intelligence in Mathematics Teaching, a domain-specific tool for [[teacher-ai-competency|mathematics teachers' beliefs about AI]] that refuses the usual positive–negative attitude line. Working from a theory-informed synthesis of the field, the authors treat AI beliefs in [[math-education|mathematics education]] as a differentiated system and test it with confirmatory factor analysis on survey responses from 442 German pre-service and in-service teachers. The final model retains nine correlated dimensions, four for student learning with AI and five for teaching with AI, and fits acceptably with good internal consistency. Scalar invariance held across the two groups, so latent means could be compared: in-service teachers scored lower on several opportunity beliefs and on several risk beliefs too, a pattern the authors read as more practice-constrained evaluation rather than simple enthusiasm. The instrument is offered as a diagnostic and research tool for [[teacher-education|teacher education]] and professional development, and awaits independent replication.
 
 ## Key Findings
 
@@ -43,9 +43,9 @@ verified: [citation, numbers]
 
 ## Building a domain-specific belief scale
 
-The B-AIMT was built from recurring belief dimensions identified in a review of AI in mathematics education, which the authors used to specify opportunity- and risk-oriented subdomains. An initial pool of 72 candidate items was reviewed over several rounds by 12 experts in mathematics education, psychology, computer science, and school practice for clarity, relevance, and domain specificity. The items sit inside a survey of 87 Likert-type statements that also covers AI readiness and self-efficacy; the analysis uses the 70 belief-related items and sets the remaining 17 aside. Responses were declarative statements on a five-point scale from strongly disagree to strongly agree.
+The B-AIMT was built from recurring belief dimensions identified in a review of AI in mathematics education, which the authors used to specify opportunity- and risk-oriented subdomains. An initial pool of 72 candidate items was reviewed over several rounds by 12 experts in mathematics education, psychology, computer science, and [[k-12|school]] practice for clarity, relevance, and domain specificity. The items sit inside a survey of 87 Likert-type statements that also covers AI readiness and self-efficacy; the analysis uses the 70 belief-related items and sets the remaining 17 aside. Responses were declarative statements on a five-point scale from strongly disagree to strongly agree.
 
-Data came from summer 2024: 442 German teachers, 343 pre-service at six universities and 99 in-service from mailing lists and conferences. The groups averaged 22.99 and 42.29 years, about 20 years apart. Exploratory refinement plus preliminary confirmatory models, dropping items with loadings below .40, left 56 items after 14 removals.
+Data came from summer 2024: 442 German teachers, 343 pre-service at six [[higher-ed|universities]] and 99 in-service from mailing lists and conferences. The groups averaged 22.99 and 42.29 years, about 20 years apart. Exploratory refinement plus preliminary confirmatory models, dropping items with loadings below .40, left 56 items after 14 removals.
 
 ## Nine dimensions, two domains
 

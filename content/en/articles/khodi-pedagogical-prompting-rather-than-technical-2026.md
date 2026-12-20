@@ -25,11 +25,11 @@ ai_assist:
     role: drafting
     date: "2026-12-20"
     agent: hermes-agent
-connected_concepts: [ai-literacy, feedback, generative-ai, prompt-engineering, reflection, scaffolding, teacher-ai-competency, tpack]
+connected_concepts: [adult-learning, ai-literacy, feedback, generative-ai, higher-ed, language-learning, prompt-engineering, reflection, scaffolding, teacher-ai-competency, teacher-education, tpack]
 source_depth: full text
 verified: [citation, numbers]
 ---
-> **Synthesis:** Khodi, Curle, and Parra-Guinaldo (2026) argue that English and English-medium instruction teachers need pedagogical prompting rather than technical mastery of AI. This perspective article responds to a practical tension: [[generative-ai|generative AI]] is promoted as a way to reduce workload, yet teachers face platforms, agents, and technical courses that can make using it well feel like another burden. The authors trace this to a weak distinction between [[ai-literacy|AI literacy]] and [[prompt-engineering]], and they propose pedagogical prompting as a teacher-facing capacity that connects broad literacy and standards of [[teacher-ai-competency|teacher AI competence]] to classroom decisions. Grounded in professional experience, classroom observation, and published literature rather than new data, the article draws on [[tpack|technological pedagogical content knowledge]] and [[reflection|reflective practice]] to offer the Pedagogical Prompting Feedback Cycle, an eight-stage model for translating instructional expertise into AI-supported teaching. The authors present the cycle as plausible rather than proven and call for empirical validation across languages, disciplines, and settings.
+> **Synthesis:** Khodi, Curle, and Parra-Guinaldo (2026) argue that [[language-learning|English]] and English-medium instruction teachers need pedagogical prompting rather than technical mastery of AI. This perspective article responds to a practical tension: [[generative-ai|generative AI]] is promoted as a way to reduce workload, yet teachers face platforms, agents, and technical courses that can make using it well feel like another burden. The authors trace this to a weak distinction between [[ai-literacy|AI literacy]] and [[prompt-engineering]], and they propose pedagogical prompting as a teacher-facing capacity that connects broad literacy and standards of [[teacher-ai-competency|teacher AI competence]] to classroom decisions. Grounded in professional experience, classroom observation, and published literature rather than new data, the article draws on [[tpack|technological pedagogical content knowledge]] and [[reflection|reflective practice]] to offer the Pedagogical Prompting Feedback Cycle, an eight-stage model for translating instructional expertise into AI-supported teaching. The authors present the cycle as plausible rather than proven and call for empirical validation across languages, disciplines, and settings.
 
 *This page summarizes a conceptual paper. It reports no new data: the authors distinguish pedagogical prompting from AI literacy, prompt engineering, and teacher AI competence, and propose a tentative Pedagogical Prompting Feedback Cycle.*
 
@@ -44,7 +44,7 @@ verified: [citation, numbers]
 ## AI literacy and prompt engineering
 AI literacy is the broader competence, covering ethics, privacy, bias, and responsible use (Long and Magerko, 2020; Ng et al., 2021). Prompt engineering is narrower and concerns prompts that specify a role, task, audience, context, constraints, and output format (Kohnke et al., 2023). Collapsing the two places the wrong burden on teachers.
 
-Pedagogical prompting is the pedagogically guided use of prompting that keeps teaching, context, and learner needs at the center. It is narrower than prompt literacy for language learners (Hwang et al., 2023), and it presupposes [[tpack|technological pedagogical content knowledge]] (Mishra and Koehler, 2006) and [[reflection|reflective practice]] (Schön, 1983). The authors concede these boundaries are argued rather than demonstrated, and suggest teacher education should support lesson design, language [[scaffolding]], [[feedback]], participation, and ethical classroom decisions.
+Pedagogical prompting is the pedagogically guided use of prompting that keeps teaching, context, and learner needs at the center. It is narrower than prompt literacy for language learners (Hwang et al., 2023), and it presupposes [[tpack|technological pedagogical content knowledge]] (Mishra and Koehler, 2006) and [[reflection|reflective practice]] (Schön, 1983). The authors concede these boundaries are argued rather than demonstrated, and suggest [[teacher-education|teacher education]] should support lesson design, language [[scaffolding]], [[feedback]], participation, and ethical classroom decisions.
 
 ## English-medium instruction context
 English-medium instruction makes prompting harder because language is both a tool for learning content and an implicit focus of support (Macaro et al., 2018). A weak prompt such as "Make this lesson easier" may simplify text while removing academic meaning. A pedagogical prompt specifies student level, preserves disciplinary meaning, identifies difficult terms, and adds comprehension checks.
@@ -70,7 +70,7 @@ AI is promoted as making educational work easier and faster, yet training that c
 ## Limitations
 - The article reports no original data; claims are conceptual, built from literature, professional experience, and constructed examples rather than systematic observation.
 - The cycle is a proposal, not a finding; each stage transition is a hypothesis awaiting empirical study.
-- The account is tied to English-medium instruction in higher education with adult learners; other levels, languages, and low-resource settings remain open.
+- The account is tied to English-medium instruction in [[higher-ed|higher education]] with [[adult-learning|adult learners]]; other levels, languages, and low-resource settings remain open.
 - The illustrative prompts are the authors' own, not validated classroom transcripts, and particular phrasings may date as tools change.
 - The boundaries with prompt literacy, technological pedagogical content knowledge, and teacher AI competence rest on conceptual analysis.
 

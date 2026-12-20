@@ -27,23 +27,23 @@ ai_assist:
     role: drafting
     date: "2026-12-20"
     agent: hermes-agent
-connected_concepts: [academic-integrity, ai-literacy, assessment, critical-ai-literacy, curriculum-design, digital-divide, educational-policy-ai, generative-ai, governance, hallucination-risk, multilingual-learning, teacher-ai-competency]
+connected_concepts: [academic-integrity, ai-literacy, assessment, critical-ai-literacy, curriculum-design, digital-divide, educational-policy-ai, equity-in-ai-education, generative-ai, governance, hallucination-risk, higher-ed, llm, multilingual-learning, secondary-education, teacher-ai-competency]
 source_depth: full text
 verified: [citation, numbers]
 ---
-> **Synthesis:** Hersi et al. (2026) argue that Somali secondary and tertiary education should treat [[ai-literacy|AI literacy]] as a foundational, cross-disciplinary competency rather than respond to [[generative-ai|generative AI]] by banning it or adopting it without safeguards. Writing as a Perspective from a critical synthesis of peer-reviewed research and Somali and international policy documents, the authors map the opportunities AI opens in a system constrained by weak infrastructure, limited teacher support and unequal access to learning resources: language support, academic writing assistance, personalized tutoring and reduced routine workload. Against these they set dependency and the illusion of mastery, [[academic-integrity|academic integrity]] violations, [[hallucination-risk|hallucination]] and bias, and [[digital-divide|digital inequality]] and [[privacy|privacy]]. Their claim is that [[critical-ai-literacy|critical AI literacy]] works as the integrating middle path only when paired with [[teacher-ai-competency|teacher development]], curriculum revision, [[assessment|assessment]] reform and ethical guidance. They present a framework figure linking opportunities, risks and the literacy response, and a Foundation–Integration–Sustainability pathway for gradual, adaptable implementation.
+> **Synthesis:** Hersi et al. (2026) argue that Somali [[secondary-education|secondary]] and tertiary education should treat [[ai-literacy|AI literacy]] as a foundational, cross-disciplinary competency rather than respond to [[generative-ai|generative AI]] by banning it or adopting it without safeguards. Writing as a Perspective from a critical synthesis of peer-reviewed research and Somali and international policy documents, the authors map the opportunities AI opens in a system constrained by weak infrastructure, limited teacher support and unequal access to learning resources: language support, academic writing assistance, personalized tutoring and reduced routine workload. Against these they set dependency and the illusion of mastery, [[academic-integrity|academic integrity]] violations, [[hallucination-risk|hallucination]] and bias, and [[digital-divide|digital inequality]] and [[privacy|privacy]]. Their claim is that [[critical-ai-literacy|critical AI literacy]] works as the integrating middle path only when paired with [[teacher-ai-competency|teacher development]], curriculum revision, [[assessment|assessment]] reform and ethical guidance. They present a framework figure linking opportunities, risks and the literacy response, and a Foundation–Integration–Sustainability pathway for gradual, adaptable implementation.
 
-*This page summarizes a conceptual paper. It reports no new data: it is a Perspective that synthesizes published literature and policy documents, with no sample, instrument or original survey of Somali schools or universities.*
+*This page summarizes a conceptual paper. It reports no new data: it is a Perspective that synthesizes published literature and policy documents, with no sample, instrument or original survey of Somali schools or [[higher-ed|universities]].*
 
 ## Key Findings
 
 1. **A third option to banning or adopting.** Somalia should neither prohibit AI nor adopt it without safeguards, but teach AI literacy across secondary and tertiary education.
 2. **Opportunities sit where support is thinnest.** Language support, writing assistance, tutoring and workload relief depend on teacher mediation and structured tasks, not passive use.
 3. **Dependency is the immediate risk, not error alone.** Students who let AI answer before thinking bypass the mental effort that produces durable understanding, while plausible prose can create an illusion of mastery.
-4. **Integrity, accuracy and equity risks compound.** Disclosure rules and assessment redesign address integrity, cross-checking addresses hallucination and bias, governance addresses privacy and access.
+4. **Integrity, accuracy and [[equity-in-ai-education|equity]] risks compound.** Disclosure rules and assessment redesign address integrity, cross-checking addresses hallucination and bias, governance addresses privacy and access.
 5. **AI literacy belongs in every faculty, not computer science.** Secondary modules cover everyday AI, translation, prompts and source verification; university content belongs across faculties.
 6. **Bilingual and low-bandwidth delivery comes first.** Modules can run in Somali with technical terminology moving gradually to English, and offline strategies can precede cloud-based tools.
-7. **Language reliability is part of the literacy.** Because African languages are underrepresented in language models, students should not assume Somali-language AI output has the evidentiary reliability of high-resource-language output.
+7. **Language reliability is part of the literacy.** Because African languages are underrepresented in [[llm|language models]], students should not assume Somali-language AI output has the evidentiary reliability of high-resource-language output.
 
 ## What AI literacy is for
 

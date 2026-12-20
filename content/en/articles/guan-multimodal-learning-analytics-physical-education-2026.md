@@ -26,7 +26,7 @@ ai_assist:
     role: drafting
     date: "2026-12-20"
     agent: hermes-agent
-connected_concepts: [affective-computing, cognitive-load-theory, embodied-learning, feedback, formative-assessment, learning-analytics, mixed-methods-research, quantitative-research, teacher-role]
+connected_concepts: [affective-computing, cognitive-load-theory, embodied-learning, feedback, formative-assessment, higher-ed, learning-analytics, mixed-methods-research, quantitative-research, teacher-role]
 source_depth: full text
 verified: [citation, numbers]
 ---
@@ -41,7 +41,7 @@ verified: [citation, numbers]
 
 ## A small, deliberately constructed peer-coaching case
 
-The study is an explanatory [[mixed-methods-research|mixed-methods case]]. Participants were 40 students at a sports vocational college (mean age 20.4 years, SD 1.2): 20 third-year students who had completed a traditional Chinese sports module as instructors, and 20 second-year students with no prior Baduanjin exposure as novices. The authors purposively assigned them to 20 dyads, so assignment was not random. All instructors completed a three-hour training session on the second Baduanjin form and reached at least 8.5 out of 10; a standardized goal card fixed three technical focal points.
+The study is an explanatory [[mixed-methods-research|mixed-methods case]]. Participants were 40 students at a sports vocational [[higher-ed|college]] (mean age 20.4 years, SD 1.2): 20 third-year students who had completed a traditional Chinese sports module as instructors, and 20 second-year students with no prior Baduanjin exposure as novices. The authors purposively assigned them to 20 dyads, so assignment was not random. All instructors completed a three-hour training session on the second Baduanjin form and reached at least 8.5 out of 10; a standardized goal card fixed three technical focal points.
 
 Each dyad was recorded during a 15-minute teaching window. Audio was transcribed with Whisper; pose was estimated with MediaPipe from 4K video; facial action units were extracted with OpenFace. The composite effectiveness score averaged standardized learner skill gain — pre-to-post scores from two blinded experts, with an intraclass correlation of 0.88 — and expert ratings of instruction on an adapted QualiTePE instrument.
 

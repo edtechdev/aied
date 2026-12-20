@@ -26,7 +26,7 @@ ai_assist:
     role: drafting
     date: "2026-12-20"
     agent: hermes-agent
-connected_concepts: [ai-literacy, career-development-and-readiness, curriculum-design, ethics, higher-ed, human-in-the-loop-ai, mixed-methods-research, prompt-engineering, technical-and-professional-writing, undergraduate-education]
+connected_concepts: [ai-literacy, assessment, career-development-and-readiness, curriculum-design, ethics, higher-ed, human-in-the-loop-ai, mixed-methods-research, prompt-engineering, technical-and-professional-writing, undergraduate-education]
 source_depth: full text
 verified: [citation, numbers]
 pedagogy: [career-development-and-readiness]
@@ -49,7 +49,7 @@ The competency framework is organized around five employer-informed areas and re
 ## Using the framework without overclaiming
 For [[higher-ed]] programs, the report is most useful as a design brief. Faculty can ask which assignments require students to verify AI output, which require them to explain the limits of a model's answer, and which require them to document their use in ways that a workplace would recognize. The framework does not specify a single course sequence, and its five competencies should be treated as a starting point for local negotiation rather than a universal taxonomy. The authors describe a convenience sample recruited through professional networks, so the percentages or ratings should be read as the views of this group, not as a representative survey of all employers.
 
-The study also illustrates a tension in Mixed-Methods Research: the phases inform one another, but they answer different questions. The narrative review identifies documented industry needs; the interviews explain how employers interpret those needs; the survey shows which priorities are shared across a larger group. A program that adopts the framework should keep those evidence types distinct when it evaluates its own curriculum. The strongest use of the paper is to raise the question of what graduates should be able to do with AI in a workplace, then to build assessments that require verification and responsible judgment rather than simple tool access.
+The study also illustrates a tension in Mixed-Methods Research: the phases inform one another, but they answer different questions. The narrative review identifies documented industry needs; the interviews explain how employers interpret those needs; the survey shows which priorities are shared across a larger group. A program that adopts the framework should keep those evidence types distinct when it evaluates its own curriculum. The strongest use of the paper is to raise the question of what graduates should be able to do with AI in a workplace, then to build [[assessment|assessments]] that require verification and responsible judgment rather than simple tool access.
 
 ## What this means for practice
 - **Curriculum designers.** Make verification and responsible AI use core requirements in AI courses, not optional modules appended to a prompting unit.

@@ -25,7 +25,7 @@ ai_assist:
     role: drafting
     date: "2026-12-20"
     agent: hermes-agent
-connected_concepts: [ai-literacy, collaborative-learning, educational-measurement, human-ai-collaboration, learners, learning-design, regulation, secondary-education, self-report-measures]
+connected_concepts: [ai-literacy, assessment, collaborative-learning, educational-measurement, human-ai-collaboration, learners, learning-design, regulation, secondary-education, self-report-measures]
 source_depth: full text
 verified: [citation, numbers]
 ---
@@ -40,7 +40,7 @@ verified: [citation, numbers]
 6. The authors position the instrument as a basis for future research and instructional feedback on human–AI collaboration.
 
 ## Why the scale matters
-The paper starts from a practical problem: educational institutions increasingly expect students to work with AI, yet assessments of that work often collapse a complex relationship into a general attitude or a usage frequency. The HACC Scale treats collaboration as a set of tasks and relationships. A student has to engage with the tool, coordinate turn-taking and contributions, maintain a sense of shared purpose, and regulate when the AI should do more or less of the work. Those distinctions matter for [[ai-literacy]] because a learner can be fluent with a chatbot and still be poor at judging when to rely on it, how to frame a useful request, or how to reconcile conflicting answers.
+The paper starts from a practical problem: educational institutions increasingly expect students to work with AI, yet [[assessment|assessments]] of that work often collapse a complex relationship into a general attitude or a usage frequency. The HACC Scale treats collaboration as a set of tasks and relationships. A student has to engage with the tool, coordinate turn-taking and contributions, maintain a sense of shared purpose, and regulate when the AI should do more or less of the work. Those distinctions matter for [[ai-literacy]] because a learner can be fluent with a chatbot and still be poor at judging when to rely on it, how to frame a useful request, or how to reconcile conflicting answers.
 
 The scale's five dimensions also make the construct teachable. Engagement and fluency describe how students enter and sustain the interaction; team bond and interdependence capture the relational and reciprocal side of working with an AI partner; task regulation covers planning, monitoring, and adjusting the division of labor. In an instructional setting, that profile can help an instructor see whether a student needs help with tool mechanics, with critical evaluation, or with the social expectations of collaborative work. The instrument is therefore closer to a diagnostic frame than to a final examination.
 

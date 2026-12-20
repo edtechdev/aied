@@ -25,7 +25,7 @@ ai_assist:
     role: drafting
     date: "2026-12-20"
     agent: hermes-agent
-connected_concepts: [ai-technologies, pedagogy, self-efficacy, teacher-ai-competency, teacher-education, teacher-role]
+connected_concepts: [ai-technologies, k-12, pedagogy, self-efficacy, teacher-ai-competency, teacher-education, teacher-role]
 source_depth: full text
 verified: [citation, numbers]
 ---
@@ -45,7 +45,7 @@ The AISES-T treats self-efficacy as more than confidence in using a chatbot. Its
 The scale is grounded in social cognitive theory, which treats self-efficacy as a belief about one's capacity to organize and execute actions in a particular domain. For [[teacher-ai-competency]], that framing matters: self-efficacy is not the same as competence, but it influences whether a teacher attempts a new practice, persists when a tool behaves unexpectedly and seeks help. The authors' validation work provides evidence for the internal structure of the scale; it does not show that a teacher who scores highly will use AI well or that a low score will improve after a particular course. For [[teacher-education]], the instrument is therefore best used as a diagnostic or evaluation tool alongside actual tasks, not as a sole measure of readiness.
 
 ## What validation does and does not establish
-The two-sample design is a methodological strength. Exploratory factor analysis identifies a candidate structure; confirmatory factor analysis tests whether that structure holds in a new sample. The resulting three-factor model aligns with the conceptual distinction between use, pedagogy and awareness. The paper also reports reliability and validity evidence, though a reader should check whether the sample is representative of all teachers in Türkiye. The study collected data from different regions, but the recruitment method and the balance of subject areas, school levels and prior AI experience matter for interpretation.
+The two-sample design is a methodological strength. Exploratory factor analysis identifies a candidate structure; confirmatory factor analysis tests whether that structure holds in a new sample. The resulting three-factor model aligns with the conceptual distinction between use, pedagogy and awareness. The paper also reports reliability and validity evidence, though a reader should check whether the sample is representative of all teachers in Türkiye. The study collected data from different regions, but the recruitment method and the balance of subject areas, [[k-12|school]] levels and prior AI experience matter for interpretation.
 
 The scale's limitations are those of many self-report instruments. A teacher's belief that they understand AI is not the same as being able to detect a hallucinated fact or design an assessment that resists misuse. The paper does not test whether scores predict observed classroom practice, student outcomes or response to professional development. A school or ministry using the scale should pair it with performance tasks, try it before and after a PD program and examine whether changes in self-efficacy correspond to changes in practice. For [[self-efficacy]] research in teacher education, the scale offers a concrete starting point for studies that have often used single-item confidence measures.
 

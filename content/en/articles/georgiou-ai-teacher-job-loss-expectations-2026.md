@@ -27,7 +27,7 @@ ai_assist:
     role: drafting
     date: "2026-12-20"
     agent: hermes-agent
-connected_concepts: [ai-literacy, automated-assessment, deskilling, explainable-ai, governance, machine-learning, teacher-ai-competency]
+connected_concepts: [ai-literacy, automated-assessment, deskilling, educational-policy-ai, explainable-ai, governance, machine-learning, teacher-ai-competency, teacher-role]
 source_depth: full text
 verified: [citation, numbers]
 ---
@@ -36,7 +36,7 @@ verified: [citation, numbers]
 ## Key Findings
 
 1. Expectations of AI-related teacher job loss were low to moderate, averaging 3.27 on the expectation scale.
-2. Perceived institutional risk was uneven: weak AI literacy and weak policy safeguards were widely reported, while low emotional support and scripted curricula were rated least present.
+2. Perceived institutional risk was uneven: weak AI literacy and weak [[educational-policy-ai|policy]] safeguards were widely reported, while low emotional support and scripted curricula were rated least present.
 3. Expectations did not differ meaningfully across stakeholder groups, from classroom teachers to teacher educators and AI developers.
 4. The 11 indicators formed a coherent set with good internal consistency, and no item could be removed to improve it.
 5. A machine learning model predicted job-loss expectations well, explaining 68.3% of the variance in its held-out test sample.
@@ -45,7 +45,7 @@ verified: [citation, numbers]
 
 ## How the study was built
 
-The design asks a narrower question than the public debate: not whether AI can replace teachers, but whether the conditions stakeholders see in their own institutions predict the job loss they expect. Four lenses — task-based automation, platformization and datafication, teacher agency and AI literacy, and human-relational pedagogy — generated 11 indicators spanning task-level automation, platform-mediated standardization, policy vulnerability, and relational teaching. Each was rated on a five-point presence scale for the setting the respondent knew best; a separate 0–10 item captured the expected contribution of AI to job loss over the next decade, so predictors and outcome were not restatements of one another. The author treats the indicators as related but distinct predictors, not a unidimensional scale.
+The design asks a narrower question than the public debate: not whether AI can replace teachers, but whether the conditions stakeholders see in their own institutions predict the job loss they expect. Four lenses — task-based automation, platformization and datafication, [[teacher-role|teacher agency]] and AI literacy, and human-relational pedagogy — generated 11 indicators spanning task-level automation, platform-mediated standardization, policy vulnerability, and relational teaching. Each was rated on a five-point presence scale for the setting the respondent knew best; a separate 0–10 item captured the expected contribution of AI to job loss over the next decade, so predictors and outcome were not restatements of one another. The author treats the indicators as related but distinct predictors, not a unidimensional scale.
 
 Of 1,015 invited, 342 completed and 42 were excluded at screening, leaving 300 usable responses. The sample spanned seven professional groups and was purposive and analytically diverse, not representative: coverage of vantage points, not a population estimate.
 

@@ -26,7 +26,7 @@ ai_assist:
     role: drafting
     date: "2026-12-20"
     agent: hermes-agent
-connected_concepts: [ai-literacy, higher-ed, learning-gains, limitations-in-aied-research, metacognition, self-directed-learning, self-report-measures, undergraduate-education]
+connected_concepts: [ai-literacy, higher-ed, learning-gains, limitations-in-aied-research, medical-education, metacognition, self-directed-learning, self-report-measures, undergraduate-education]
 source_depth: full text
 verified: [citation, numbers]
 ---
@@ -46,7 +46,7 @@ AI literacy is often treated as a core competency that should improve learning. 
 For [[metacognition]] and [[self-directed-learning]], the pattern is more consistent with theories of self-regulation. Self-directed learning ability remained significant after adjustment, and it may capture the planning, monitoring and effort management that help students use resources—including AI—productively. The authors note that the study is cross-sectional and cannot tell whether self-directed learning produces higher grades or whether successful students become more self-directed. Metacognition was correlated but dropped out of the adjusted model, possibly because it overlaps with self-directed learning. The paper does not test mediation. That restraint is appropriate, because the design cannot support a mediational claim.
 
 ## Health-related majors and AI education
-The sample's concentration in health-related majors makes the study relevant to medical education. AI is entering health professions curricula, and students need to understand its capabilities and limits. But the results caution against assuming that an AI literacy course will automatically raise academic achievement. AI-related course experience was associated with GPA in the adjusted model, which may reflect student interest or prior achievement as much as the course itself. For [[ai-literacy]] instruction, the implication is to evaluate specific skills and transfer tasks rather than rely on satisfaction or self-report. The study offers a baseline and a measurement approach, not a curriculum model.
+The sample's concentration in health-related majors makes the study relevant to medical education. AI is entering [[medical-education|health professions]] curricula, and students need to understand its capabilities and limits. But the results caution against assuming that an AI literacy course will automatically raise academic achievement. AI-related course experience was associated with GPA in the adjusted model, which may reflect student interest or prior achievement as much as the course itself. For [[ai-literacy]] instruction, the implication is to evaluate specific skills and transfer tasks rather than rely on satisfaction or self-report. The study offers a baseline and a measurement approach, not a curriculum model.
 
 The authors call for longitudinal and intervention studies before causal or mediational conclusions. That is the right next step. A longitudinal design could ask whether self-directed learning at the start of a program predicts later achievement, and whether AI literacy develops with coursework. An intervention could teach metacognitive monitoring or self-directed planning alongside AI use. Without those designs, the study is best read as a correlational snapshot that helps researchers refine hypotheses and avoid overclaiming.
 

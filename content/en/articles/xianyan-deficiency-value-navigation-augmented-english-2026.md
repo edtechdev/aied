@@ -27,14 +27,14 @@ ai_assist:
     role: drafting
     date: "2026-12-20"
     agent: hermes-agent
-connected_concepts: [curriculum-design, english-education, ethics, feedback, game-based-learning, generative-ai, prompt-engineering, qualitative-research, scaffolding, student-ai-interaction, teacher-ai-competency]
+connected_concepts: [curriculum-design, english-education, ethics, feedback, game-based-learning, generative-ai, higher-ed, language-learning, prompt-engineering, qualitative-research, scaffolding, student-ai-interaction, teacher-ai-competency]
 source_depth: full text
 verified: [citation, numbers]
 ---
-> **Synthesis:** Xianyan et al. (2026) examine a problem they argue the literature has not addressed: AI-augmented [[english-education]] in China is not guided by any deliberate value navigation. The study combines observation of 57 lessons with three case analyses and structured interviews with teachers and students at elementary, secondary and university levels, analyzed through [[qualitative-research]]. The authors find that [[generative-ai]] was used widely, mainly to build language proficiency, while explicit AI-supported value construction was the rarest and least effective aim. Several generated videos and images carried messages that contradicted the values a lesson intended to teach, and teachers usually did not notice; most said they knew AI could support value construction but not how to use it, which the authors treat as a gap in [[teacher-ai-competency]] and in attention to the [[ethics]] of generated content. They propose a three-phase resolution built on explicit value propositions, a [[scaffolding]] process for content analysis and resource design, and value-focused post-class feedback. The findings rest on one national context and on observational and self-report data.
+> **Synthesis:** Xianyan et al. (2026) examine a problem they argue the literature has not addressed: AI-augmented [[english-education]] in China is not guided by any deliberate value navigation. The study combines observation of 57 lessons with three case analyses and structured interviews with teachers and students at elementary, secondary and [[higher-ed|university]] levels, analyzed through [[qualitative-research]]. The authors find that [[generative-ai]] was used widely, mainly to build language proficiency, while explicit AI-supported value construction was the rarest and least effective aim. Several generated videos and images carried messages that contradicted the values a lesson intended to teach, and teachers usually did not notice; most said they knew AI could support value construction but not how to use it, which the authors treat as a gap in [[teacher-ai-competency]] and in attention to the [[ethics]] of generated content. They propose a three-phase resolution built on explicit value propositions, a [[scaffolding]] process for content analysis and resource design, and value-focused post-class feedback. The findings rest on one national context and on observational and self-report data.
 
 ## Key Findings
-1. AI was used in most observed English lessons but almost entirely to develop language proficiency.
+1. AI was used in most observed [[language-learning|English]] lessons but almost entirely to develop language proficiency.
 2. Explicit AI-supported value construction was the rarest instructional aim and the least effective.
 3. Several AI-generated videos and images contradicted the moral lesson the teacher intended.
 4. Teachers often did not notice value problems in the AI resources they selected and reviewed.

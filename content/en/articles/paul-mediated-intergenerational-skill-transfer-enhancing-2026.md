@@ -26,14 +26,14 @@ ai_assist:
     role: drafting
     date: "2026-12-20"
     agent: hermes-agent
-connected_concepts: [adult-learning, digital-divide, equity-in-ai-education, global-south, learning-by-teaching, lifelong-learning, longitudinal-research, mixed-methods-research, personalized-learning, qualitative-research, sustainability, transfer-of-learning]
+connected_concepts: [adult-learning, digital-divide, environmental-education, equity-in-ai-education, global-south, learning-by-teaching, lifelong-learning, longitudinal-research, mixed-methods-research, personalized-learning, qualitative-research, sustainability, transfer-of-learning]
 source_depth: full text
 verified: [citation, numbers]
 ---
 > **Synthesis:** Paul et al. (2026) examine whether artificial intelligence can mediate intergenerational [[transfer-of-learning|skill transfer]] and help aging populations strengthen Environmental, Social, and Governance literacy and responsible consumption. The paper is a Perspective supported by a [[qualitative-research|qualitative]] descriptive study: semi-structured interviews with 14 older adults in Indian metropolitan cities, analyzed thematically. The authors position older participants as mentors in [[lifelong-learning|lifelong learning]], where [[learning-by-teaching|learning by teaching]] and AI-supported [[personalized-learning|personalized learning]] could carry practical sustainability knowledge to younger audiences. Participants were broadly curious and willing to mentor, and most endorsed technology as a means of spreading education, yet some hesitated over device use because of health concerns rather than literacy alone. The authors read this as evidence that [[digital-divide|digital divide]] framing is incomplete: [[equity-in-ai-education|equity in AI education]] must also accommodate health and energy constraints if older mentors are to contribute to [[sustainability|sustainability]] education. The qualification is significant. No younger learners were studied, and the paper offers a framework and mentor perceptions rather than evidence of changed youth attitudes or behavior.
 
 ## Key Findings
-1. Older adults expressed curiosity and willingness to serve as mentors in an AI-assisted sustainability education model.
+1. Older adults expressed curiosity and willingness to serve as mentors in an AI-assisted [[environmental-education|sustainability education]] model.
 2. Most participants valued technology as a means of disseminating education and information.
 3. Hesitation about digital devices reflected health concerns as well as operability or digital literacy.
 4. Mentoring was framed as a contribution to intergenerational justice and knowledge transfer.

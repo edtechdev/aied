@@ -26,7 +26,7 @@ ai_assist:
     role: drafting
     date: "2026-12-20"
     agent: hermes-agent
-connected_concepts: [agency, assessment, bias-mitigation, cognitive-offloading, critical-ai-literacy, educational-development, equity-in-ai-education, ethics, intelligent-tutoring, meta-analysis-systematic-review, pedagogy, scaffolding, self-regulated-learning, teacher-role]
+connected_concepts: [agency, assessment, bias-mitigation, cognitive-offloading, critical-ai-literacy, educational-development, equity-in-ai-education, ethics, intelligent-tutoring, meta-analysis-systematic-review, pedagogy, scaffolding, secondary-education, self-regulated-learning, teacher-role]
 source_depth: full text
 verified: [citation, numbers]
 ---
@@ -72,7 +72,7 @@ Datafication and privacy raise questions of consent and power, especially for mi
 - The paper is conceptual and reports no original data; its propositions are conditional claims that have not been tested.
 - The search was not preregistered and its records were not archived, so it cannot be reproduced exactly and may be vulnerable to confirmation bias.
 - Most cited school-based evidence comes from specific tools, short interventions and sometimes low-resource contexts, and cannot be extrapolated directly to European or Portuguese schools.
-- The analysis is pitched at secondary education; primary education is excluded, higher-education evidence is treated as indirect, and the proposed indicators are author-derived and unvalidated.
+- The analysis is pitched at [[secondary-education|secondary education]]; primary education is excluded, higher-education evidence is treated as indirect, and the proposed indicators are author-derived and unvalidated.
 
 ## Citation
 
