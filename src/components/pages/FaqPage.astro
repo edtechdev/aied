@@ -142,34 +142,16 @@ const toc = displaySections.map((section) => ({ text: section.heading, slug: sec
           spellcheck="false"
         />
       </div>
-      <div class="faq-field faq-audience-field">
-        <span class="faq-field-label" id="faq-audience-label">{ui.chrome.metadataLabels.audience}</span>
-        <details class="faq-menu" id="faq-audience-menu">
-          <summary class="faq-menu-trigger" aria-labelledby="faq-audience-label faq-audience-summary">
-            <span class="faq-menu-value" id="faq-audience-summary">{listUi.all}</span>
-            <span class="faq-menu-caret" aria-hidden="true">▾</span>
-          </summary>
-          <div class="faq-menu-panel">
-            <div class="faq-category-pills">
-              {audiences.map((audience, index) => (
-                <>
-                  <input
-                    type="checkbox"
-                    name="faq-audience"
-                    id={`faq-audience-${index}`}
-                    value={audience.key}
-                    data-label={audience.label}
-                    class="faq-pill-input"
-                  />
-                  <label for={`faq-audience-${index}`} class="faq-pill">
-                    {audience.label}{' '}
-                    <span class="faq-pill-count">({audience.count})</span>
-                  </label>
-                </>
-              ))}
-            </div>
-          </div>
-        </details>
+      <div class="faq-field">
+        <label for="faq-audience">{ui.chrome.metadataLabels.audience}</label>
+        <select id="faq-audience">
+          <option value="" selected>{listUi.all}</option>
+          {audiences.map((audience) => (
+            <option value={audience.key}>
+              {audience.label} ({audience.count})
+            </option>
+          ))}
+        </select>
       </div>
       <div class="faq-field">
         <label for="faq-sort">{listUi.sort}</label>
@@ -264,14 +246,12 @@ const toc = displaySections.map((section) => ({ text: section.heading, slug: sec
 
     const toolbar = app.querySelector<HTMLDivElement>('#faq-toolbar');
     const categoryInputs = Array.from(app.querySelectorAll<HTMLInputElement>('input[name="faq-category"]'));
-    const audienceInputs = Array.from(app.querySelectorAll<HTMLInputElement>('input[name="faq-audience"]'));
+    const audienceSelect = app.querySelector<HTMLSelectElement>('#faq-audience');
     const searchInput = app.querySelector<HTMLInputElement>('#faq-search');
     const sortSelect = app.querySelector<HTMLSelectElement>('#faq-sort');
     const clearButton = app.querySelector<HTMLButtonElement>('#faq-clear');
     const status = app.querySelector<HTMLParagraphElement>('#faq-status');
-    const audienceMenu = app.querySelector<HTMLDetailsElement>('#faq-audience-menu');
-    const audienceSummary = app.querySelector<HTMLSpanElement>('#faq-audience-summary');
-    if (!toolbar || categoryInputs.length === 0 || audienceInputs.length === 0 || !searchInput || !sortSelect || !clearButton || !status || !audienceMenu || !audienceSummary) return;
+    if (!toolbar || categoryInputs.length === 0 || !audienceSelect || !searchInput || !sortSelect || !clearButton || !status) return;
 
     const cards = Array.from(app.querySelectorAll<HTMLElement>('.faq-card'));
     if (cards.length === 0) return;
@@ -310,7 +290,6 @@ const toc = displaySections.map((section) => ({ text: section.heading, slug: sec
 
     const showingTemplate = status.getAttribute('data-showing') || '{shown} of {total}';
     const emptyText = status.getAttribute('data-empty') || '';
-    const allAudienceLabel = audienceSummary.textContent || '';
 
     let selectedCategory = '';
     function setCategory(value: string) {
@@ -362,24 +341,12 @@ const toc = displaySections.map((section) => ({ text: section.heading, slug: sec
 
     const update = () => {
       const query = normalize(searchInput.value.trim());
-      const selectedAudiences = new Set(
-        audienceInputs.filter((input) => input.checked).map((input) => input.value),
-      );
-      const selectedAudienceLabels = audienceInputs
-        .filter((input) => input.checked)
-        .map((input) => input.dataset.label || input.value);
-      audienceSummary.textContent = selectedAudienceLabels.length
-        ? selectedAudienceLabels.length === 1
-          ? selectedAudienceLabels[0]
-          : `${selectedAudienceLabels[0]} +${selectedAudienceLabels.length - 1}`
-        : allAudienceLabel;
+      const selectedAudience = audienceSelect.value;
       let shown = 0;
       for (const item of items) {
         const matchQuery = !query || item.search.includes(query);
         const matchCategory = !selectedCategory || item.categories.includes(selectedCategory);
-        const matchAudience =
-          selectedAudiences.size === 0 ||
-          item.audience.some((value) => selectedAudiences.has(value));
+        const matchAudience = !selectedAudience || item.audience.includes(selectedAudience);
         const visible = matchQuery && matchCategory && matchAudience;
         item.el.hidden = !visible;
         if (visible) shown += 1;
@@ -391,7 +358,7 @@ const toc = displaySections.map((section) => ({ text: section.heading, slug: sec
       status.textContent = shown
         ? showingTemplate.replace(/\{shown\}/g, String(shown)).replace(/\{total\}/g, String(items.length))
         : emptyText;
-      clearButton.hidden = !(query || selectedCategory || selectedAudiences.size > 0);
+      clearButton.hidden = !(query || selectedCategory || selectedAudience);
     };
 
     searchInput.addEventListener('input', update);
@@ -403,9 +370,7 @@ const toc = displaySections.map((section) => ({ text: section.heading, slug: sec
         }
       });
     });
-    audienceInputs.forEach((input) => {
-      input.addEventListener('change', update);
-    });
+    audienceSelect.addEventListener('change', update);
     sortSelect.addEventListener('change', () => {
       sortItems();
       update();
@@ -413,20 +378,9 @@ const toc = displaySections.map((section) => ({ text: section.heading, slug: sec
     clearButton.addEventListener('click', () => {
       searchInput.value = '';
       setCategory('');
-      audienceInputs.forEach((input) => {
-        input.checked = false;
-      });
+      audienceSelect.value = '';
       update();
       searchInput.focus();
-    });
-    document.addEventListener('click', (event) => {
-      if (audienceMenu.open && !audienceMenu.contains(event.target as Node)) audienceMenu.open = false;
-    });
-    audienceMenu.addEventListener('keydown', (event) => {
-      if (event.key === 'Escape') {
-        audienceMenu.open = false;
-        audienceMenu.querySelector('summary')?.focus();
-      }
     });
 
     app.querySelectorAll<HTMLSpanElement>('.faq-tag').forEach((tag) => {
@@ -486,7 +440,6 @@ const toc = displaySections.map((section) => ({ text: section.heading, slug: sec
     min-width: 0;
   }
   .faq-field > label,
-  .faq-field-label,
   .faq-field legend {
     display: block;
     font-size: 0.82rem;
@@ -511,67 +464,6 @@ const toc = displaySections.map((section) => ({ text: section.heading, slug: sec
     margin: 0;
     padding: 0;
     border: 0;
-  }
-  .faq-audience-field {
-    min-width: 0;
-    position: relative;
-  }
-  .faq-menu {
-    position: relative;
-    width: 100%;
-  }
-  .faq-menu-trigger {
-    display: flex;
-    align-items: baseline;
-    gap: 0.35rem;
-    width: 100%;
-    min-height: 2.75rem;
-    padding: 0.45rem 0.65rem;
-    border: 1px solid var(--muted-border-color);
-    border-radius: 8px;
-    background: var(--card-background-color);
-    color: var(--color);
-    font-size: 0.9rem;
-    cursor: pointer;
-    list-style: none;
-    user-select: none;
-  }
-  .faq-menu-trigger::-webkit-details-marker {
-    display: none;
-  }
-  .faq-menu[open] .faq-menu-trigger {
-    border-color: var(--primary);
-    outline: 2px solid color-mix(in srgb, var(--primary) 25%, transparent);
-    outline-offset: 1px;
-  }
-  .faq-menu-value {
-    min-width: 0;
-    overflow: hidden;
-    text-overflow: ellipsis;
-    white-space: nowrap;
-    color: var(--muted-color);
-  }
-  .faq-menu-caret {
-    margin-left: auto;
-    color: var(--muted-color);
-    font-size: 0.8rem;
-  }
-  .faq-menu-panel {
-    position: absolute;
-    z-index: 30;
-    top: calc(100% + 0.35rem);
-    inset-inline-start: 0;
-    width: min(22rem, calc(100vw - 2rem));
-    max-height: min(26rem, 70vh);
-    overflow: auto;
-    padding: 0.55rem;
-    border: 1px solid var(--card-border-color);
-    border-radius: 10px;
-    background: var(--card-background-color);
-    box-shadow: 0 8px 24px rgba(0, 0, 0, 0.14);
-  }
-  .faq-menu-panel .faq-pill {
-    font-size: 0.84rem;
   }
   .faq-category-pills {
     display: flex;
