@@ -7,7 +7,7 @@
 > **Scope of this file:** it lists work in progress only — articles whose full text is still being sought, and pages waiting on a source before their practice and limitations sections can be written. Candidates appear here only while they are being pursued, and no outcome is recorded; items judged unsuitable for the knowledge base are tracked outside this repository.
 
 **Last updated:** 2026-12-20
-**Total backlog:** 7 articles awaiting a full text · 529 candidates ranked for a later run · 52 truncated source texts awaiting PDFs · 19 pages awaiting a full text before their practice and limitations sections can be written
+**Total backlog:** 7 articles awaiting a full text · 519 candidates ranked for a later run · 52 truncated source texts awaiting PDFs · 19 pages awaiting a full text before their practice and limitations sections can be written
 
 ## Awaiting full text
 
@@ -54,7 +54,7 @@ pages still need a PDF supplied. They are left intact rather than being declined
 
 ## Ranked for a later run — 2026-12-20 (open-access scan)
 
-Open-access candidates from the 2026-12-20 scan, screened against the wiki and the existing backlog. All 536 candidates are queued here; no per-run cap limits how many may be added to the backlog.
+Open-access candidates from the 2026-12-20 scan, screened against the wiki and the existing backlog. All 526 candidates are queued here; no per-run cap limits how many may be added to the backlog.
 
 - [Automated scoring of constructed responses: BERT performance on near- and far-transfer biochemistry problems](https://doi.org/10.1007/s10956-026-10362-0) — DOI: 10.1007/s10956-026-10362-0
 - [Developing computational thinking in teacher education: a brief experience with coding, robotics, and machine learning](https://doi.org/10.1007/s11423-026-10744-6) — DOI: 10.1007/s11423-026-10744-6
@@ -127,18 +127,8 @@ Open-access candidates from the 2026-12-20 scan, screened against the wiki and t
 - [A Taxonomy of Literacy Practices for Engaging with Artificial Intelligence: Reading and Writing in the Age of Generative AI](https://doi.org/10.1007/s11528-026-01205-1) — DOI: 10.1007/s11528-026-01205-1
 - [Teachers’ emotions and perceptions related to ChatGPT](https://doi.org/10.1007/s10639-026-14074-1) — DOI: 10.1007/s10639-026-14074-1
 - [Role of Ethical Principles and AI Characteristics in Shaping Generative AI Use in Higher Education and Its Impact on Academic Performance](https://doi.org/10.1177/07356331261463140) — DOI: 10.1177/07356331261463140
-- [AI-powered student support: a conceptual paper on ethical AI in education](https://doi.org/10.3389/feduc.2026.1801972) — DOI: 10.3389/feduc.2026.1801972
-- [“It’s my execution ground, yet my stage”: EFL teachers’ directed motivational currents in an AI-based teaching contest](https://doi.org/10.3389/feduc.2026.1772529) — DOI: 10.3389/feduc.2026.1772529
-- [Prevalence of AI chatbot usage and factors associated with AI dependency among medical faculty undergraduate students](https://doi.org/10.3389/feduc.2026.1750324) — DOI: 10.3389/feduc.2026.1750324
-- [CoDeRS: a computing degree program recommender system using machine learning algorithms](https://doi.org/10.3389/frai.2026.1874202) — DOI: 10.3389/frai.2026.1874202
 - [Complexities, gaps, and risks in simulating AI empathy](https://doi.org/10.1007/s44436-026-00037-3) — DOI: 10.1007/s44436-026-00037-3
-- [Between innovation and responsibility: ethical challenge in generative AI-assisted thesis writing among pre-service special education teachers](https://doi.org/10.3389/feduc.2026.1789090) — DOI: 10.3389/feduc.2026.1789090
-- [A framework for AI and vocational assessment in higher education](https://doi.org/10.3389/feduc.2026.1703130) — DOI: 10.3389/feduc.2026.1703130
-- [Preparing teachers for the age of artificial intelligence: understanding the challenges and needs of AI-TPACK in Indonesian elementary education](https://doi.org/10.3389/feduc.2026.1769204) — DOI: 10.3389/feduc.2026.1769204
-- [Enhancing multicultural education models through artificial intelligence: the role of teacher competence, technological readiness, and institutional support in early childhood education](https://doi.org/10.3389/feduc.2026.1823478) — DOI: 10.3389/feduc.2026.1823478
 - [Reframing human–AI collaboration in higher education: behavioral pathways from generative AI to critical thinking and ethical creativity](https://doi.org/10.1007/s12528-026-09501-8) — DOI: 10.1007/s12528-026-09501-8
-- [New writing communities: AI-driven cross-linguistic collaboration in primary school](https://doi.org/10.3389/feduc.2026.1800040) — DOI: 10.3389/feduc.2026.1800040
-- [Multi-group analysis of the impact of artificial intelligence tools on research engagement among higher education students in Nigeria](https://doi.org/10.3389/feduc.2026.1805674) — DOI: 10.3389/feduc.2026.1805674
 - [Using digital and AI tools in STEAM education to develop pre-service teachers' mathematical knowledge for teaching in Zimbabwe](https://doi.org/10.3389/feduc.2026.1811788) — DOI: 10.3389/feduc.2026.1811788
 - [Using Large Language Models for Automated Coding of Self-Regulated Learning Think-Aloud Protocol Data](https://doi.org/10.18608/jla.2026.9025) — DOI: 10.18608/jla.2026.9025
 - [Artificial intelligence in higher education: student use, perceived benefits, and emerging risks](https://doi.org/10.3389/feduc.2026.1812390) — DOI: 10.3389/feduc.2026.1812390
