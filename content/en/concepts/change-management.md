@@ -1,7 +1,7 @@
 ---
 title: Change Management
 created: "2026-08-29T12:55:12-04:00"
-updated: "2026-12-15T07:57:47-05:00"
+updated: "2026-12-20T05:29:26-05:00"
 type: concept
 foundations: [ai-education]
 connected_faqs: [institutional-ai-policy, faculty-development-ai]
@@ -21,10 +21,14 @@ ai_assist:
     role: revision
     date: "2026-12-15"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-20"
+    agent: hermes-agent
 reviewed_by: [editor]
 connected_resources: [campus-ai-framework, institutional-ai-readiness-pack]
 connected_concepts: [governance, educational-policy-ai, educational-development, administrator, ai-literacy, equity-in-ai-education, technology-acceptance-model, academic-integrity, student-support-and-success]
-connected_articles: [ding-genai-colleague-teacher-depletion-2026, mata-sustaining-ai-enabled-student-support-2026, institutional-change-framework-ai, leveraging-complex-systems-leading-for-transformative-change, crompton-governing-genai-higher-ed-delphi-2026, baroudi-anticipatory-governance-ai-higher-ed-2026, ai-adaptation-gap-higher-education-2026, ai-uk-higher-education-policy-2026, alrahmi-org-drivers-ai-adoption-he-2026, adarkwah-genai-unesco-policy-2026, ai-digital-transformation-liberal-arts-lingnan-2026, beyond-the-algorithm-academic-developers-digital-mediators-2026, computing-assessment-genai-workshop-report-2026, instruction-partners-ai-in-action-learning-tour-2026, dot-framework-survey-2026, flipped-classroom-ai-assessment-math-2026, packard-thinking-partner-framework-adult-learners-2026]
+connected_articles: [ding-genai-colleague-teacher-depletion-2026, mata-sustaining-ai-enabled-student-support-2026, institutional-change-framework-ai, leveraging-complex-systems-leading-for-transformative-change, crompton-governing-genai-higher-ed-delphi-2026, baroudi-anticipatory-governance-ai-higher-ed-2026, ai-adaptation-gap-higher-education-2026, ai-uk-higher-education-policy-2026, alrahmi-org-drivers-ai-adoption-he-2026, adarkwah-genai-unesco-policy-2026, ai-digital-transformation-liberal-arts-lingnan-2026, beyond-the-algorithm-academic-developers-digital-mediators-2026, computing-assessment-genai-workshop-report-2026, instruction-partners-ai-in-action-learning-tour-2026, dot-framework-survey-2026, flipped-classroom-ai-assessment-math-2026, packard-thinking-partner-framework-adult-learners-2026, ndyali-ai-edtech-adoption-science-arts-2026]
 ---
 
 > **Change management** — the deliberate set of processes, governance structures, and leadership practices through which [[higher-ed|higher education]] institutions plan, implement, and sustain the integration of AI into teaching, learning, and [[assessment|assessment]]. Because [[generative-ai|generative AI]] arrived as an "arrival technology" that entered classrooms before [[pedagogy|pedagogical]] evidence accumulated, change management in [[ai-education|AI education]] must support continuous adaptation under uncertainty rather than one-time adoption, balancing institutional stability with emergent innovation and shared governance across [[administrator|administrators]], [[teacher-role|faculty]], students, and [[educational-policy-ai|policymakers]].
@@ -51,6 +55,8 @@ A published response to a nursing study makes the unit of analysis explicit: [[s
 Scholarship converges on several change-management levers. **Governance frameworks** provide consensus-driven templates: the [[crompton-governing-genai-higher-ed-delphi-2026|global Delphi study]] proposes an eight-area GenAI governance framework (academic integrity, ethical use, [[privacy|privacy]], equitable access, literacy, integration, [[human-in-the-loop-ai|human oversight]], institutional support) plus a six-part review mechanism to keep policy current, positioning policies as enabling structures within an interconnected institutional ecosystem. **Anticipatory leadership** is the complementary thread: the [[baroudi-anticipatory-governance-ai-higher-ed-2026|scoping review]] finds institutions must shift from reactive to foresight-driven governance, with empowering and distributive leadership increasing adoption — yet only 7% of institutions have created senior AI leadership roles despite 49% viewing AI as a strategic priority.
 
 **Adoption drivers** reveal why change stalls or succeeds. The [[alrahmi-org-drivers-ai-adoption-he-2026|organizational drivers study]] shows that internal organizational culture and technological attributes (compatibility, relative advantage, low complexity) catalyze AI adoption, with government [[regulation|regulation]] as an external enabler — context-sensitive dynamics that individual-level [[technology-acceptance-model|technology acceptance]] models miss. Conversely, the [[ai-pedagogical-orientation|faculty orientation study]] finds that a faculty member's epistemic interpretation of AI — their pedagogical orientation toward what AI means for disciplinary knowledge — is the strongest predictor of adoption, while institutional initiatives and demographics are surprisingly weak predictors. This cautions that top-down strategic plans have limited impact unless they engage faculty beliefs, and that bottom-up peer networks (department colleagues were the top information source) matter more than central initiatives.
+
+Disciplinarity changes how that peer mechanism works: in a qualitative comparison of 32 science and humanities faculty at four universities in Wuhan, science participants read AI as efficiency while humanities participants treated adoption as an interpretive-fit question, and scholarly debate there deliberately slowed uptake to protect disciplinary integrity ([[ndyali-ai-edtech-adoption-science-arts-2026|Ndyali, 2026]]). The same change mandate can therefore be an accelerant in a laboratory and a brake in a seminar, which makes discipline-specific strategy rather than a single rollout the unit of change.
 
 Ownership is the mechanism the paragraph above names but does not measure. A cross-institutional community of practice of more than 150 members, fifteen of them building, produced a student-facing [[ai-literacy|AI literacy]] resource and then carried it into courses, where the first adopters embedded it and rewrote the framing for their discipline; it drew 2,596 views from 582 users in its first trimester. The authors locate the limit in the same mechanism. Voluntary participation makes the adopters self-selecting, and a course whose coordinator was never in the room inherits an icon without the framing, which can read as compliance. The paper names that risk and cannot measure it ([[lindsay-ai-power-up-ai-literacy-resource-2025|Lindsay et al., 2025]]).
 

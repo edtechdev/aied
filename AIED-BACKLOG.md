@@ -7,7 +7,7 @@
 > **Scope of this file:** it lists work in progress only — articles whose full text is still being sought, and pages waiting on a source before their practice and limitations sections can be written. Candidates appear here only while they are being pursued, and no outcome is recorded; items judged unsuitable for the knowledge base are tracked outside this repository.
 
 **Last updated:** 2026-12-20
-**Total backlog:** 7 articles awaiting a full text · 777 candidates ranked for a later run · 52 truncated source texts awaiting PDFs · 19 pages awaiting a full text before their practice and limitations sections can be written
+**Total backlog:** 7 articles awaiting a full text · 767 candidates ranked for a later run · 52 truncated source texts awaiting PDFs · 19 pages awaiting a full text before their practice and limitations sections can be written
 
 ## Awaiting full text
 
@@ -56,16 +56,6 @@ pages still need a PDF supplied. They are left intact rather than being declined
 
 Open-access candidates from the 2026-12-20 Meet2Learn scan, screened against the wiki and the existing backlog. All 773 new candidates are queued here; no per-run cap limits how many may be added to the backlog.
 
-- [Unveiling drivers of sustainable entrepreneurial intention in higher education: an explainable AI approach](https://doi.org/10.3389/frai.2026.1957014) — DOI: 10.3389/frai.2026.1957014
-- [The domestication of generative artificial intelligence in academic practice: a qualitative study of Chinese university students](https://doi.org/10.3389/feduc.2026.1984871) — DOI: 10.3389/feduc.2026.1984871
-- [Managing technological change: a comparative analysis of AI-EdTech adoption in science and arts departments](https://doi.org/10.3389/feduc.2026.1909147) — DOI: 10.3389/feduc.2026.1909147
-- [Knowledge, trust, and ethics of AI in clinical training: a developing country perspective](https://doi.org/10.3389/frai.2026.2015487) — DOI: 10.3389/frai.2026.2015487
-- [AI-use dependency tendency and career search self-efficacy among Chinese higher education students: cross-sectional indirect associations involving future employment anxiety and generative AI acceptance](https://doi.org/10.3389/feduc.2026.1940785) — DOI: 10.3389/feduc.2026.1940785
-- [Human metacognition and AI metacognitive-like behavior in mathematics learning](https://doi.org/10.3389/feduc.2026.1998975) — DOI: 10.3389/feduc.2026.1998975
-- [How AI use translates into ChatGPT-based innovative idea implementation among pre-service teachers: the mediating roles of performance expectancy, perceived learning quality, and digital creativity in an Arab context](https://doi.org/10.3389/feduc.2026.1959047) — DOI: 10.3389/feduc.2026.1959047
-- [From communicative competence to AI-mediated agency: rethinking assessment and equity in modern language learning](https://doi.org/10.3389/feduc.2026.2046061) — DOI: 10.3389/feduc.2026.2046061
-- [Accounting for GenAI: mandatory declarations and the attribution of academic authorship in higher education](https://doi.org/10.1186/s41239-026-00654-1) — DOI: 10.1186/s41239-026-00654-1
-- [The AI Paradox: Academics’ Perceptions of Generative Artificial Intelligence as Threat and Opportunity at a South African University of Technology](https://doi.org/10.3390/educsci16122151) — DOI: 10.3390/educsci16122151
 - [Research on the development of AI literacy among Chinese-major teachers in Thailand amid the AI era: a case study of Kasetsart University](https://doi.org/10.3389/feduc.2026.2000701) — DOI: 10.3389/feduc.2026.2000701
 - [Bottleneck skills in the age of AI: a classification criterion for curricular design in higher education](https://doi.org/10.3389/frai.2026.1969125) — DOI: 10.3389/frai.2026.1969125
 - [Generative AI and mathematical modeling among pre-service teachers: a mini review of emerging empirical research](https://doi.org/10.3389/feduc.2026.2058979) — DOI: 10.3389/feduc.2026.2058979

@@ -1,7 +1,7 @@
 ---
 title: Quantitative Research
 created: "2026-08-24T02:05:00-04:00"
-updated: "2026-12-15T07:57:47-05:00"
+updated: "2026-12-20T05:29:26-05:00"
 type: concept
 assessment: [educational-measurement]
 research_method: [survey, experiment]
@@ -9,11 +9,15 @@ confidence: high
 methods: [quantitative-research, research-methods-aied]
 reviewed_by: [editor]
 connected_concepts: [longitudinal-research, research-methods-aied, qualitative-research, mixed-methods-research, educational-measurement, item-response-theory, rct, learning-gains, student-engagement, self-efficacy, technology-acceptance-model, self-report-measures]
-connected_articles: [access-not-enough-ai-tutoring-2026, genai-can-harm-teaching-rct-2026, acceptance-ai-english-tools-2026, tian-genai-learning-adoption-pathways-2026, teacher-education-ai-literacy-sdt-2026, jin-glat-genai-literacy-assessment, ai-lms-middle-school-longitudinal, adaptive-pretesting-retention, synthetic-educational-data-structural-fidelity-2026, liu-course-integrated-ai-tutoring-rct-2026, sriram-ethical-ai-medical-education-bibliometric-2026, li-nursing-genai-interaction-self-regulated-learning-2026, wang-ai-disruption-design-innovation-competence-2026]
+connected_articles: [access-not-enough-ai-tutoring-2026, genai-can-harm-teaching-rct-2026, acceptance-ai-english-tools-2026, tian-genai-learning-adoption-pathways-2026, teacher-education-ai-literacy-sdt-2026, jin-glat-genai-literacy-assessment, ai-lms-middle-school-longitudinal, adaptive-pretesting-retention, synthetic-educational-data-structural-fidelity-2026, liu-course-integrated-ai-tutoring-rct-2026, sriram-ethical-ai-medical-education-bibliometric-2026, li-nursing-genai-interaction-self-regulated-learning-2026, wang-ai-disruption-design-innovation-competence-2026, callejon-gil-explainable-ai-entrepreneurial-intention-2026]
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1214
     role: revision
     date: "2026-12-15"
+    agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-20"
     agent: hermes-agent
 ---
 
@@ -46,6 +50,7 @@ Cross-sectional surveys measure self-reported attitudes, perceptions, motivation
 - **A saturated mediation model cannot test its own ordering.** A single-wave survey of 1,020 nursing students split a total effect of 1.36 into a direct 0.92 and an indirect 0.44 through [[self-regulated-learning|self-regulated learning]], 32.35% of the total, with a model that has as many free parameters as observed covariances and so reproduces the data by construction ([[li-nursing-genai-interaction-self-regulated-learning-2026|Li et al. (2026)]]).
 - **A "partial" label can rest on an interval that nearly reaches zero.** Among 438 Chinese university students the direct AI-use-to-performance path ran β = 0.18, 95% CI (0.02, 0.34) ([[yuan-ai-assisted-learning-engagement-performance-2026|Yuan et al. (2026)]]).
 **A near-zero total indirect effect can hide two live paths.** In one self-report wave of 568 design students, the indirect association ran 0.0929 through promotion focus and -0.0884 through prevention focus, summing to 0.0045 while the direct path carried 98.7% of the total ([[wang-ai-disruption-design-innovation-competence-2026|Wang et al. (2026)]]).
+- Correlations and conditional coefficients can disagree in sign, not only in size: in a Shapley decomposition of 531 business students' entrepreneurial intention ([[callejon-gil-explainable-ai-entrepreneurial-intention-2026|Callejon-Gil et al., 2026]]), optimism (r = 0.09) and alertness (r = 0.12) correlated positively with the outcome yet contributed negatively once passion and proactive personality were included. Reading importance from bivariate correlations alone would have reversed the direction of both predictors.
 
 ### Experimental and quasi-experimental research
 Experiments randomly assign learners to conditions (e.g., AI tutor vs. human tutor, or AI-scaffolded vs. unassisted) to estimate causal effects on outcomes. **Randomized controlled trials ([[rct]]s)** are the gold standard for internal validity. [[access-not-enough-ai-tutoring-2026|A randomized field study of human support plus AI tutoring]] and [[genai-can-harm-teaching-rct-2026|an RCT on generative AI in teaching]] use assignment to isolate causal effects. **Quasi-experimental** designs (pre/post, matched groups without randomization) are more feasible in intact classrooms but weaker on causal claims.
