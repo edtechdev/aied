@@ -2,7 +2,7 @@
 connected_resources: [matt-pocock-skills]
 title: Self-Directed Learning
 created: "2026-08-20T06:35:00-04:00"
-updated: "2026-12-16T17:44:59-05:00"
+updated: "2026-12-20T07:55:44-05:00"
 source_updated: "2026-12-09T12:30:00-05:00"
 type: concept
 foundations: [agency]
@@ -12,7 +12,7 @@ level: [higher ed, adult learning]
 confidence: high
 reviewed_by: [editor]
 connected_concepts: [self-regulated-learning, agency, self-efficacy, motivation, metacognition, cognitive-offloading, ai-misuse-learning-harm, ai-literacy, adult-learning, lifelong-learning, higher-ed]
-connected_articles: [scherer-self-directed-genai-use-secondary-2026, genai-thoughtless-use-self-directed-learning-2026, ai-lifelong-learning-policy, self-directed-growth-generative-ai-learning-analytics, genai-educational-outcomes-meta-analysis, andragogy-cognitive-delegation-genai-2026, kim-ai-andragogy-2026, an-goel-self-directed-modeling-2026, llm-goal-selection-self-directed-learning-2026, ma-ai-medical-education-lmic-2026, wang-genai-self-directed-learning-hci-2026, lee-craft-scaffolding-self-directed-learning-2026]
+connected_articles: [scherer-self-directed-genai-use-secondary-2026, genai-thoughtless-use-self-directed-learning-2026, ai-lifelong-learning-policy, self-directed-growth-generative-ai-learning-analytics, genai-educational-outcomes-meta-analysis, andragogy-cognitive-delegation-genai-2026, kim-ai-andragogy-2026, an-goel-self-directed-modeling-2026, llm-goal-selection-self-directed-learning-2026, ma-ai-medical-education-lmic-2026, wang-genai-self-directed-learning-hci-2026, lee-craft-scaffolding-self-directed-learning-2026, pereira-genai-adoption-heis-curriculum-pedagogical-practice-2026]
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1214
     role: revision
@@ -21,6 +21,10 @@ ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1214
     role: revision
     date: "2026-12-16"
+    agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-20"
     agent: hermes-agent
 ---
 
@@ -47,6 +51,7 @@ The research documents both sides of the GenAI–SDL relationship.
 - **A teacher-mediated scaffold can structure SDL without guaranteeing it.** Lee et al. (2026) developed CRAFT across a year-long qualitative multi-case study of six Singapore secondary teachers ([[lee-craft-scaffolding-self-directed-learning-2026|Lee et al., 2026]]). Its five stages — Content, Response, AI and peers, Fusion, and reflecT — structured goal setting, idea generation, and feedback, but metacognition and reflection stayed underdeveloped without deliberate teacher mediation.
 - **Learners want a thinking partner, not an oracle.** Interviewed adult learners wanted AI to prompt [[reflection|reflection]] and verify rather than supply answers, and to leave them in control of the [[recommender-systems-and-learning-paths|learning path]] rather than prescribe it ([[kim-ai-andragogy-2026|Kim et al. (2026)]]).
 - **Delegating goal choice is not the same as supporting it.** Setting the goal is the learner's core act, and the benchmark evidence says models do it differently. Against 175 humans, GPT-5, Claude Sonnet 4.5 and Qwen3 32B re-selected the previous goal on 0.93, 0.93 and 0.94 of trials, against 0.54 ± 0.18 for people. Goal entropy was 0.12 to 0.20 against 1.67 ± 0.14, and chain-of-thought and persona prompts did not close the gap. A system that proposes what to learn next reproduces a narrower search than the learner it stands in for ([[llm-goal-selection-self-directed-learning-2026|Molinaro et al., 2026]]).
+- Where institutions supplied little, five of eight professors described testing prompts alone, often on a phone during class, and the authors read the pattern as a professional-training deficit that shifts the cost of a new technology onto individual staff. Self-directed learning here is compensation for absent provision rather than an autonomy-supportive design choice ([[pereira-genai-adoption-heis-curriculum-pedagogical-practice-2026|Pereira and Aparicio, 2026]]).
 
 - **Thoughtless use undermines SDL.** [[genai-thoughtless-use-self-directed-learning-2026|Zhao & Gu (2026)]] show that using GenAI without evaluating what it returns did damage in two directions: it lowered [[undergraduate-education|undergraduates]]' SDL directly and also eroded [[self-efficacy|self-efficacy]] and [[motivation|motivation]] (the model explained 75.3% of SDL variance; TUGA β = −0.42). The negative effect on motivation was stronger for male students and on self-efficacy stronger for female students. This connects to the broader [[cognitive-offloading|over-reliance]] risk.
 - **The cost gap between answering and checking is proposed as the mechanism behind that drift.** Wang (2026) argues that an interface makes answer acquisition nearly free while verification stays expensive, and names that difference interaction cost asymmetry — time, operations and subjective effort compared within the same task ([[wang-genai-self-directed-learning-hci-2026|Wang, 2026]]). The paper is a narrative review of 31 sources with no data of its own, and it proposes three falsifiable propositions: higher expected verification cost raises unverified adoption, source-finding built into the interface improves later AI-free performance, and [[assessment|assessment]] rules moderate the choice. Its consequence is that erosion sits in the interface and the grading rules, not only in the learner's willingness to check.

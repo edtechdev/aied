@@ -7,7 +7,7 @@
 > **Scope of this file:** it lists work in progress only — articles whose full text is still being sought, and pages waiting on a source before their practice and limitations sections can be written. Candidates appear here only while they are being pursued, and no outcome is recorded; items judged unsuitable for the knowledge base are tracked outside this repository.
 
 **Last updated:** 2026-12-20
-**Total backlog:** 7 articles awaiting a full text · 745 candidates ranked for a later run · 52 truncated source texts awaiting PDFs · 19 pages awaiting a full text before their practice and limitations sections can be written
+**Total backlog:** 7 articles awaiting a full text · 735 candidates ranked for a later run · 52 truncated source texts awaiting PDFs · 19 pages awaiting a full text before their practice and limitations sections can be written
 
 ## Awaiting full text
 
@@ -54,18 +54,8 @@ pages still need a PDF supplied. They are left intact rather than being declined
 
 ## Ranked for a later run — 2026-12-20 (Meet2Learn scan)
 
-Open-access candidates from the 2026-12-20 Meet2Learn scan, screened against the wiki and the existing backlog. All 773 new candidates are queued here; no per-run cap limits how many may be added to the backlog.
+Open-access candidates from the 2026-12-20 Meet2Learn scan, screened against the wiki and the existing backlog. All 735 candidates are queued here; no per-run cap limits how many may be added to the backlog.
 
-- [Responsibility drift in AI-assisted scholarship: a systemic hypothesis and its implications for researcher AI literacy](https://doi.org/10.3389/feduc.2026.2002658) — DOI: 10.3389/feduc.2026.2002658
-- [Learning Cannot Be Delegated: Why the Division of Cognitive Work Between Learners and Generative AI Should Shift Over Time](https://doi.org/10.1007/s11528-026-01240-y) — DOI: 10.1007/s11528-026-01240-y
-- [Utilizing a GPT-based exam assistant to support practice and assessment in higher education: an exploratory study on learner engagement and perceptions](https://doi.org/10.1007/s11423-026-10749-1) — DOI: 10.1007/s11423-026-10749-1
-- [Preservice teachers’ professional judgement in GenAI-supported lesson planning](https://doi.org/10.1007/s12564-026-10172-4) — DOI: 10.1007/s12564-026-10172-4
-- [GenAI as an International Critical Peer: Expanding Perspectives in Learning](https://doi.org/10.1007/s11528-026-01242-w) — DOI: 10.1007/s11528-026-01242-w
-- [Development of research competence of undergraduates through training in text linguistics based on artificial intelligence](https://doi.org/10.3389/feduc.2026.1983588) — DOI: 10.3389/feduc.2026.1983588
-- [LLMs Are Not Oracles: Knowledge Graphs Map Logical Fallacies in GenAI Math Explanations Across AI Assistants and Human Shadows](https://doi.org/10.3390/computers15110849) — DOI: 10.3390/computers15110849
-- [Higher education at the core of research on generative artificial intelligence referring to Ecuador: a systematic mapping review (2024–2026)](https://doi.org/10.3389/feduc.2026.1983378) — DOI: 10.3389/feduc.2026.1983378
-- [Obstacles facing faculty members in integrating artificial intelligence applications in Jadara University](https://doi.org/10.3389/frai.2026.1945228) — DOI: 10.3389/frai.2026.1945228
-- [GenAI adoption in HEIs as a curriculum and pedagogical practice: a case study](https://doi.org/10.3389/feduc.2026.1894035) — DOI: 10.3389/feduc.2026.1894035
 - [Developing and validating the human-AI collaboration competency scale](https://doi.org/10.1007/s11423-026-10753-5) — DOI: 10.1007/s11423-026-10753-5
 - [What Makes Learning with GenAI Effective? Text Support and Deeper Engagement are Associated with Higher Performance in an Ecology Context](https://doi.org/10.1007/s10956-026-10374-w) — DOI: 10.1007/s10956-026-10374-w
 - [Structural model between financial literacy, artificial intelligence, and decision-making among business sciences university students](https://doi.org/10.3389/feduc.2026.1920980) — DOI: 10.3389/feduc.2026.1920980

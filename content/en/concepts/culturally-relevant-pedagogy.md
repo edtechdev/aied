@@ -1,7 +1,7 @@
 ---
 title: Culturally Relevant Pedagogy
 created: "2026-05-08T10:44:35-04:00"
-updated: "2026-12-17T20:22:47-05:00"
+updated: "2026-12-20T07:55:44-05:00"
 connected_podcasts: [the-illusion-of-universal-access]
 connected_videos: [ai-in-education-equity]
 type: concept
@@ -13,7 +13,7 @@ level: [k 12, higher ed]
 confidence: high
 reviewed_by: [editor]
 connected_concepts: [equity-in-ai-education, curriculum-design, ai-literacy, k-12, teacher-ai-competency, teacher-role, bias-mitigation, critical-pedagogy, human-in-the-loop-ai, student-experience, higher-ed, language-learning, cs-education, pedagogy]
-connected_articles: [zhai-science-literacy-generative-ai-coherence-2026, llm-cultural-relevance-k12, civic-education-ai-lesson-plans, ojeda-ramirez-community-based-ai-learning, genai-minoritized-knowledges-disability, nsmq-riddles-science-math-benchmark, cross-cultural-student-perceptions-genai-computing, international-students-conversational-ai-adaptation, connected-ai-lesson-planning-vietnam, culturally-aware-student-stress-chatbot-2026]
+connected_articles: [zhai-science-literacy-generative-ai-coherence-2026, llm-cultural-relevance-k12, civic-education-ai-lesson-plans, ojeda-ramirez-community-based-ai-learning, genai-minoritized-knowledges-disability, nsmq-riddles-science-math-benchmark, cross-cultural-student-perceptions-genai-computing, international-students-conversational-ai-adaptation, connected-ai-lesson-planning-vietnam, culturally-aware-student-stress-chatbot-2026, hsu-genai-international-critical-peer-2026]
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1214
     role: revision
@@ -22,6 +22,10 @@ ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1214
     role: revision
     date: "2026-12-16"
+    agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-20"
     agent: hermes-agent
 ---
 
@@ -72,6 +76,7 @@ Grounded in the research, educators and designers can apply CRP to AI:
 - **Center community knowledge as the evaluative standard.** Following community-based AI learning, have learners judge AI outputs against locally grounded criteria of relevance, harm, and usefulness, and honor context where refusal or non-use is the right call.
 - **Adopt and evaluate culturally grounded datasets.** IKS-Instruct and NSMQ Riddles illustrate that [[discipline-specific-aied|domain-specific]], non-Western data meaningfully improves both relevance and honest evaluation.
 - **Have the AI interview the teacher before it drafts.** [[zhai-science-literacy-generative-ai-coherence-2026|Zhai et al. (2026)]] describe a culturally responsive lesson planner whose interactive semi-automated prompt architecture asks context and culture questions first, then drafts from the teacher's own answers rather than producing a generic plan.
+- Before a rubric or activity travels to another setting, ask GenAI which assumptions its criteria embed and what questions to put to local faculty and students, treating each suggestion as a hypothesis rather than a verdict ([[hsu-genai-international-critical-peer-2026|Hsu and Ching, 2026]]). Verify the list against partner knowledge and local practice before revising the criteria.
 
 ## Implications for Practice
 
