@@ -4,7 +4,7 @@ import BaseLayout from '../../layouts/BaseLayout.astro';
 import SourceButtons from '../../components/SourceButtons.astro';
 import { contentFilePath } from '../../config/content';
 import JsonLd from '../../components/JsonLd.astro';
-import { doiFromSources } from '../../lib/jsonld';
+import { doiFromSources, firstParagraph } from '../../lib/jsonld';
 import MetadataTable from '../../components/MetadataTable.astro';
 import StarButton from '../../components/StarButton.astro';
 import ConnectedList from '../../components/ConnectedList.astro';
@@ -147,6 +147,10 @@ const allTitles: Record<string, string> = {};
 [...concepts, ...articles, ...faqs].forEach(c => { allTitles[c.id.replace('.md', '')] = c.data.title; });
 
 const rendered = renderMarkdown(body, { pageTitle: title, articleSlugs, conceptSlugs, faqSlugs, resourceSlugs, titles: allTitles });
+const summary = firstParagraph(body, allTitles).replace(/^Synthesis:\s*/i, '');
+// Prefer a complete sentence, or shorten a long opening at a word boundary.
+const description = summary.length <= 300 ? summary
+  : summary.match(/^.{120,299}[.!?](?=\s)/)?.[0] ?? summary.slice(0, 300).replace(/\s+\S*$/, '') + '…';
 // Connected Videos: a video that explains the paper, embedded rather than linked.
 // The registry and the page must name each other.
 const videoSlugs: string[] = article.data.connected_videos || [];
@@ -178,7 +182,7 @@ if (connectedNotebooks.length > 0) {
   toc.push({ text: 'Connected Notebooks', slug: 'connected-notebooks', depth: 2 });
 }
 ---
-<BaseLayout title={title} toc={toc}>
+<BaseLayout title={title} description={description || undefined} toc={toc}>
   <JsonLd
     type="article"
     slug={slug}

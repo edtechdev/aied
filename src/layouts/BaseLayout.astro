@@ -26,7 +26,7 @@ import { TRANSLATED_ROUTES, localeHref, localizeHref, setTranslationMap, transla
 import { buildNavItems } from '../lib/nav';
 import { conceptContext, facetConceptSlugs, compactFaqs, sectionAnchor, orderFaqsForSidebar } from '../lib/compactNav';
 import siteConfig from '../config/siteConfig';
-import { channelFor, enabled, publicationFor } from '../lib/standardSite';
+import { channelFor, enabled, publicationLink } from '../lib/standardSite';
 import { documentLink } from '../lib/standardContent';
 import { rssIcon } from '../lib/pageTypeIcons';
 import 'katex/dist/katex.min.css';
@@ -58,10 +58,12 @@ const routeFromUrl = (() => {
   return '/' + segs.join('/');
 })();
 const pageRoute = route ?? (routeFromUrl === '/' ? '/' : routeFromUrl);
+const pageUrl = new URL(Astro.url.pathname, siteConfig.url).href;
 // Readers that accept just one alternate should find the current section first.
 const channel = channelFor(pageRoute);
 const discover = enabled && locale === DEFAULT_LOCALE;
 const documentUri = discover ? await documentLink(pageRoute) : undefined;
+const publicationUri = discover ? publicationLink(channel, pageUrl, documentUri) : undefined;
 const feeds = [
   { channel: 'site', path: '/rss.xml', title: `${siteConfig.name} RSS` },
   { channel: 'news', path: '/news/rss.xml', title: 'AIEd Research Weekly Update' },
@@ -408,8 +410,8 @@ const recentConceptItems = recentConcepts.map(c => {
   <meta property="og:site_name" content={chrome.siteName} />
   <meta property="og:title" content={title} />
   <meta property="og:description" content={description} />
-  <meta property="og:type" content="website" />
-  <meta property="og:url" content={`${siteConfig.url}/`} />
+  <meta property="og:type" content={contentKind === 'articles' ? 'article' : 'website'} />
+  <meta property="og:url" content={pageUrl} />
   <meta property="og:image" content={`${siteConfig.url}/og-concept-map.png`} />
   <meta property="og:image:width" content="1200" />
   <meta property="og:image:height" content="1013" />
@@ -419,8 +421,8 @@ const recentConceptItems = recentConcepts.map(c => {
   <meta name="twitter:title" content={title} />
   <meta name="twitter:description" content={description} />
   <meta name="twitter:image" content={`${siteConfig.url}/og-concept-map.png`} />
-  {discover && <link rel="site.standard.publication" href={publicationFor(channel).uri} />}
   {documentUri && <link rel="site.standard.document" href={documentUri} />}
+  {publicationUri && <link rel="site.standard.publication" href={publicationUri} />}
   {feeds.map(feed => (
     <link rel="alternate" type="application/rss+xml" title={feed.title} href={siteConfig.basePath + feed.path} />
   ))}

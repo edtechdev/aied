@@ -3,7 +3,7 @@ import assert from 'node:assert/strict';
 import { readFile } from 'node:fs/promises';
 import {
   base, channelFor, changesByDay, channels, dayEntry, did, documentFor, documentKey,
-  documentType, keys, publication, publicationFor, tidPattern,
+  documentType, keys, publication, publicationFor, publicationLink, tidPattern,
 } from '../src/lib/standardSite.ts';
 import { pending, publish, records } from '../tooling/scripts/standard-site.mjs';
 
@@ -30,6 +30,22 @@ test('three publications, their path-scoped root proofs and the exact two reader
   assert.equal(channelFor('/audio/readings/2026-12-19'), 'audio');
   assert.equal(channelFor('/journal/2026-12-19'), 'site');
   assert.equal(channelFor('/newsroom'), 'site');
+});
+
+test('only landing pages and published documents advertise a publication to Bluesky', () => {
+  for (const channel of channels) {
+    const pub = publicationFor(channel);
+    assert.equal(publicationLink(channel, pub.url + '/'), pub.uri);
+    assert.equal(publicationLink(channel, pub.url), pub.uri);
+  }
+  for (const route of ['/articles/a-study/', '/concepts/ai/', '/faqs/ai/', '/resources/a-tool/',
+    '/journal/', '/news/unpublished/', '/audio/unpublished/', '/es/']) {
+    assert.equal(publicationLink(channelFor(route), base + route), undefined, route);
+  }
+  for (const entry of [issue, reading, { ...issue, channel: 'site', path: '/journal/2026-12-19/' }]) {
+    const { route, uri, record } = documentFor(entry);
+    assert.equal(publicationLink(channelFor(route), base + route, uri), record.site);
+  }
 });
 
 test('a same-time issue, reading and two episodes have distinct, stable TIDs', () => {

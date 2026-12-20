@@ -45,9 +45,14 @@ buttons use URL discovery for RSS and the Leaflet buttons stay hidden.
 
 [Standard.site verification](https://standard.site/docs/verification/) appends
 the publication path **after** `/.well-known/site.standard.publication`. Files
-under `/aied/.well-known/` cannot satisfy this check. The discovery hint is
-`rel="site.standard.publication"`. Each linked document has a separate
-`rel="site.standard.document"` link. A narrated issue has its own
+under `/aied/.well-known/` cannot satisfy this check.
+
+Only the three landing pages should carry `rel="site.standard.publication"`
+on its own. [Bluesky](https://github.com/bluesky-social/atproto/discussions/4978)
+uses that link to display a card for the entire publication. Ordinary pages,
+including research summaries listed in a daily digest, use their own Open Graph
+previews. Each document in the manifest carries both `rel="site.standard.document"`
+and its publication link. A narrated issue has its own
 `/aied/audio/readings/YYYY-MM-DD/` URL so the audio publication can verify it.
 
 ## Preview and operate

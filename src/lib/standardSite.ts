@@ -33,6 +33,14 @@ export function publicationFor(channel: Channel) {
   };
 }
 
+// Bluesky treats a lone publication link as a card for the publication itself.
+// Only its landing page and documents in the manifest should advertise it.
+export function publicationLink(channel: Channel, pageUrl: string, documentUri?: string) {
+  const pub = publicationFor(channel);
+  const isLandingPage = pageUrl.replace(/\/$/, '') === pub.url;
+  return isLandingPage || documentUri ? pub.uri : undefined;
+}
+
 // A durable TID per document. Preserve the authored timestamp and distribute
 // same-second releases across microseconds and clock IDs using the canonical
 // path. The manifest rejects a duplicate before any record can be written.
