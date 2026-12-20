@@ -1,7 +1,7 @@
 ---
 title: Meta-Analysis and Systematic Review
 created: "2026-08-14T05:24:40-04:00"
-updated: "2026-12-20T04:20:18-05:00"
+updated: "2026-12-20T04:47:21-05:00"
 type: concept
 foundations: [ai-education]
 connected_faqs: [reporting-interpreting-aied-research]
@@ -11,11 +11,15 @@ confidence: high
 methods: [ai-ed-evaluation, meta-analysis-systematic-review, research-methods-aied]
 reviewed_by: [editor]
 connected_concepts: [interpreting-and-applying-aied-research, research-methods-aied, rct, ai-ed-evaluation, ai-assisted-educational-research, benchmark, educational-measurement, assessment-validity, learning-gains, summative-assessment, ai-education, higher-ed, simulation]
-connected_articles: [edurev-100741-tpack-genai-review, genai-meta-analysis-programming-learning, ai-vocational-education-training-review, ai-collaborative-learning-systematic-review, genai-higher-education-systematic-review-2026, zerkouk-comprehensive-review-its-2025, chatgpt-critical-creative-thinking-review, stanford-evidence-base-ai-k12-2026, liu-ai-literacy-interventions-meta-analysis-2026, genai-writing-performance-meta-analysis-2026, ai-literacy-heptagon-2026, genai-scenario-based-healthcare-education-2026, alsheikh-mapping-ai-integration-higher-education-2026, agarwal-ethical-values-norms-aied-2026, li-language-educators-genai-review-2026, dabaghi-ai-dyslexia-education-review-2026, riedmann-reinforcement-learning-education-review-2026, weidlich-chatgpt-effect-search-cause-2025, bartos-ai-learning-meta-meta-analysis-2026, oneill-presumed-effective-meta-analysis-2026, teacher-intervention-k12-ai-based-instruction-2026, chen-digital-ai-foreign-language-skills-meta-analysis-2026, jing-genai-learning-outcomes-higher-ed-meta-analysis-2026, yu-k12-ai-education-ai-literacy-meta-analysis-2026, yalcin-genai-programming-education-systematic-review-2026, genai-cognitive-offloading-learner-agency-review-2026, khodjaev-genai-outcomes-meta-analysis-2026, tie-responsible-genai-use-academic-writing-review-2026, kim-ai-embodied-learning-review-2026, govea-sotomayor-personalized-learning-meta-analysis-2026, schroeder-ai-assisted-data-extraction-systematic-reviews-2026]
+connected_articles: [edurev-100741-tpack-genai-review, genai-meta-analysis-programming-learning, ai-vocational-education-training-review, ai-collaborative-learning-systematic-review, genai-higher-education-systematic-review-2026, zerkouk-comprehensive-review-its-2025, chatgpt-critical-creative-thinking-review, stanford-evidence-base-ai-k12-2026, liu-ai-literacy-interventions-meta-analysis-2026, genai-writing-performance-meta-analysis-2026, ai-literacy-heptagon-2026, genai-scenario-based-healthcare-education-2026, alsheikh-mapping-ai-integration-higher-education-2026, agarwal-ethical-values-norms-aied-2026, li-language-educators-genai-review-2026, dabaghi-ai-dyslexia-education-review-2026, riedmann-reinforcement-learning-education-review-2026, weidlich-chatgpt-effect-search-cause-2025, bartos-ai-learning-meta-meta-analysis-2026, oneill-presumed-effective-meta-analysis-2026, teacher-intervention-k12-ai-based-instruction-2026, chen-digital-ai-foreign-language-skills-meta-analysis-2026, jing-genai-learning-outcomes-higher-ed-meta-analysis-2026, yu-k12-ai-education-ai-literacy-meta-analysis-2026, yalcin-genai-programming-education-systematic-review-2026, genai-cognitive-offloading-learner-agency-review-2026, khodjaev-genai-outcomes-meta-analysis-2026, tie-responsible-genai-use-academic-writing-review-2026, kim-ai-embodied-learning-review-2026, govea-sotomayor-personalized-learning-meta-analysis-2026, schroeder-ai-assisted-data-extraction-systematic-reviews-2026, ngo-genai-learning-outcomes-scoping-review-2026, shehata-llm-pedagogy-synthesis-2026]
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1214
     role: revision
     date: "2026-12-15"
+    agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-20"
     agent: hermes-agent
   - model: deepseek/deepseek-v4.1-flash-1214
     role: revision
@@ -102,6 +106,8 @@ Reviews of generative-AI interventions face a distinctive challenge that synthes
 
 The same artifact shows up in the time dimension. [[jing-genai-learning-outcomes-higher-ed-meta-analysis-2026|Jing and colleagues' 2026 meta-analysis of GenAI in higher education]] (35 studies, 175 effect sizes, pooled g = 0.53) reports academic-performance effects that fall from g = 5.07 for interventions of 0 to 4 weeks to g = 0.64 at 4 to 12 weeks. They fall further to g = 0.01 beyond 12 weeks (Q = 35.19, p < 0.001), with emotional-attitude effects dropping from a peak of g = 2.05 to g = 0.18 over the same span. Effects that large, that early, are mostly registering task-level assistance rather than durable [[learning-gains|learning]], so a pooled estimate dominated by short studies should be read as an upper bound on what a real implementation will sustain. Reviews that pool outcomes should therefore record intervention duration alongside the effect size, because duration is one of the few moderators that has held up across these syntheses.
 
+Across a scoping review of 31 GenAI studies, achievement was measured in 22 (71.0%), dispositions and skills in 18 each (58.1%), and learning processes in only 10 (32.3%) ([[ngo-genai-learning-outcomes-scoping-review-2026|Cong-Lem and Fan, 2026]]). Processes were the thinnest-measured domain yet the one the review credited with explaining why outcomes varied, which makes the coverage a reporting gap rather than a framing choice.
+
 ## Strengths and limitations
 
 **Strengths:**
@@ -128,6 +134,8 @@ A four-study meta-analysis shows the same lesson from the small-sample side. [[g
 - **Self-report dominance deserves its own caution line.** The authors name self-report as a limitation across the included studies on top of their study-level appraisal, and in this case the caution bites twice: the review's own substantive findings concern educators **overestimating their own evaluation skill**, so the methodological limitation and the subject matter are the same problem. A synthesis whose included studies measure competences by self-report, on a topic where [[self-assessment|self-assessment]] is demonstrably unreliable, has to say so in the limitations rather than in passing.
 - **Single-coder coding is reported as a limitation, not omitted.** Screening and coding were performed by the first author with borderline cases resolved by consensus with the second, and reliability was **not quantified through independent double-coding** — so the interpretive categories, particularly the AI roles and oversight levels, carry a risk of single-coder bias that the authors state outright. Many reviews in this field leave that sentence out; including it lets a reader judge how much weight the interpretive categories can carry.
 - Extraction is the point where that disclosure has accuracy evidence to report: across 112 studies and 24 variables the best of three models matched the human coder on 72.14% of values, 83% for explicitly stated variables against 65% for ones requiring a category, with precision near 0.9 and recall as low as 0.58. Agreement that low sits below what research synthesis accepts, so the tool the authors built requires a person to confirm every extracted value and omits a record-all shortcut ([[schroeder-ai-assisted-data-extraction-systematic-reviews-2026|Schroeder et al., 2026]]).
+
+The question mix belongs to that weakness: across 50 reviews, 75% asked what LLMs mean or look like in practice, 12% were focused on effects, and none posed a causal or economic question. Only one of the 50 reviews reached the highest AMSTAR band, and only 19 appraised the quality of the studies they included ([[shehata-llm-pedagogy-synthesis-2026|Shehata et al., 2026]]).
 
 ## Relationship to other methods
 

@@ -1,7 +1,7 @@
 ---
 title: "Statistics and Data Science Education"
 created: "2026-10-25T11:40:00-04:00"
-updated: "2026-12-15T07:57:47-05:00"
+updated: "2026-12-20T04:47:21-05:00"
 contributors: [editor]
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
@@ -16,6 +16,10 @@ ai_assist:
     role: revision
     date: "2026-12-15"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-20"
+    agent: hermes-agent
 type: concept
 foundations: [ai-education]
 pedagogy: [inquiry-based-learning, situated-learning, scaffolding]
@@ -25,7 +29,7 @@ discipline: [statistics and data science education]
 confidence: medium
 reviewed_by: [editor]
 connected_concepts: [math-education, cs-education, stem-education, discipline-specific-aied, assessment-validity, automated-question-generation, personalized-learning, inquiry-based-learning, situated-learning, intelligent-tutoring, explainable-ai]
-connected_articles: [arthur-dagflow-agentic-synthetic-data-statistics-2026, ai-tutor-statistical-programming-adoption-2026, student-llm-use-ai-question-difficulty-data-science-2026, tactile-statistical-graphs-accessibility, lund-socially-accountable-data-science-xai-2026]
+connected_articles: [arthur-dagflow-agentic-synthetic-data-statistics-2026, ai-tutor-statistical-programming-adoption-2026, student-llm-use-ai-question-difficulty-data-science-2026, tactile-statistical-graphs-accessibility, lund-socially-accountable-data-science-xai-2026, su-genai-statistical-output-reasoning-2026]
 ---
 
 > **Statistics and data [[science-education|science education]]** — teaching [[learners|learners]] to reason about data: framing a question, planning a study, collecting and inspecting data, analyzing it, and communicating what the evidence will and will not support. In [[ai-education|AI in education]] it shares the [[math-education|math education]] focus on reasoning with right and wrong answers, but its signature pedagogy turns on the **material**: the dataset, the chart, the code. That is why the distinctive AI question here is rarely "can the model explain a concept" and more often "can it produce or scaffold the artifact the lesson runs on". Those artifacts are a synthetic dataset with knowable structure, a tactile chart a blind student can read, a practice question whose stated difficulty is honest, an R tutor that withholds the answer. Because the artifact can now be generated, the discipline's central risk is that generated artifacts carry claims nobody validated.
@@ -60,6 +64,8 @@ The sharpest evidence in this strand is a construct-validity audit of LLM-genera
 Zou, Oliveira and Chee add an automated filter rather than a label: of 1,260 LLM-written distractors for 315 data science Parsons problems, 750 (59.52%) passed every check, and 90.78% of those that compiled also changed the program's output ([[zou-semantic-distractors-parsons-problems-2026|Zou, 2026]]). Four validated exemplars raised compilability by 10.91% relative, but the gain reached semantic targeting only for logic-based distractors; method-based substitutions slipped, so the check needs the error type as a parameter.
 
 A second strand asks what happens to the data itself. Synthetic data generation is presented as a route to [[personalized-learning|personalization]]: matching a dataset to a student's interests, the learning objective, and their skill level is a three-way constraint real datasets rarely satisfy. The design that follows from it is to have [[agentic-ai|language-model agents]] specify an explicit data-generating mechanism — variables, a directed acyclic graph, distributions, formulas with coefficients — which a program then executes, so the process is inspectable and reproducible rather than an opaque generator. The limit is stated by the authors themselves: synthetic data cannot support conclusions about the world or teach data collection, measurement and [[research-methods-aied|study design]], so the approach complements real data rather than replacing it. That limit is not incidental to statistics education. It is the part of the cycle PPDAC puts first and second.
+
+When the generated artifact is an analysis, the validity question is practiced as written reflection: across 101 reflections from 21 mathematics education students on GenAI-generated statistical output, nearly all described results, explained variation and inferred, while methodological evaluation appeared in 33.7% of reflections. Presence of a practice did not guarantee an accurate claim, since 63.9% of assessable claims were correct or acceptable and evidence-to-claim reasoning appeared only in the one assignment that required a significant difference ([[su-genai-statistical-output-reasoning-2026|Su et al., 2026]]).
 
 ## Scaffolding the tools of the discipline
 

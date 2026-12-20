@@ -1,7 +1,7 @@
 ---
 title: Reflection
 created: "2026-11-04T09:37:20-05:00"
-updated: "2026-12-15T17:05:00-05:00"
+updated: "2026-12-20T04:47:21-05:00"
 type: concept
 foundations: [ai-literacy]
 pedagogy: [reflection, metacognition, self-regulated-learning, scaffolding]
@@ -32,8 +32,12 @@ ai_assist:
     role: revision
     date: "2026-12-15"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-20"
+    agent: hermes-agent
 connected_concepts: [metacognition, self-regulated-learning, self-assessment, eportfolio, feedback, feedback-literacy, critical-thinking, experiential-learning, authentic-assessment, formative-assessment, cognitive-offloading, academic-integrity, student-engagement, motivation, teacher-role, writing-education, generative-ai]
-connected_articles: [structured-reflection-ai-explanatory-feedback-2026, 5p-reflection-model-genai-2026, reflection-level-classification-hungarian-essays-2026, reflection-agent-fidelity-career-2026, reflective-triangle-model-teacher-ai-2026, falhs-teacher-expertise-reflection-2025, ai-cognitive-partner-reflective-thought-2026, scheu-mobile-chatbot-journaling-motivation-2026, metacognitive-training-ai-socratic-scaffolding-preservice-2026, pause-ai-cognitive-offloading-self-reflection-2026, wang-reflective-ai-use-engagement-programming-2026, aaiwa-ai-authentic-assessment-metacognition-2026, pedlow-genai-selfassessment-2026, teachers-reflective-regulators-cognition-offloading, skill-sustaining-reliance-reflective-ai-engagement-2026, ni-lam-multiliteracies-ai-portfolio-2026, sutama-chatgpt-eportfolio-speaking-2026, liu-teaching-analytics-dashboard-2026, yusuf-service-learning-mapping-2026, nuzzo-ai-reflective-partner-tpack-2026, al-muhtadi-ai-reflective-visuals-assessments-2026]
+connected_articles: [structured-reflection-ai-explanatory-feedback-2026, 5p-reflection-model-genai-2026, reflection-level-classification-hungarian-essays-2026, reflection-agent-fidelity-career-2026, reflective-triangle-model-teacher-ai-2026, falhs-teacher-expertise-reflection-2025, ai-cognitive-partner-reflective-thought-2026, scheu-mobile-chatbot-journaling-motivation-2026, metacognitive-training-ai-socratic-scaffolding-preservice-2026, pause-ai-cognitive-offloading-self-reflection-2026, wang-reflective-ai-use-engagement-programming-2026, aaiwa-ai-authentic-assessment-metacognition-2026, pedlow-genai-selfassessment-2026, teachers-reflective-regulators-cognition-offloading, skill-sustaining-reliance-reflective-ai-engagement-2026, ni-lam-multiliteracies-ai-portfolio-2026, sutama-chatgpt-eportfolio-speaking-2026, liu-teaching-analytics-dashboard-2026, yusuf-service-learning-mapping-2026, nuzzo-ai-reflective-partner-tpack-2026, al-muhtadi-ai-reflective-visuals-assessments-2026, zhao-ai-reflection-metacognitive-bias-game-2026]
 ---
 
 > **Reflection** — the deliberate, retrospective examination of one's own experience, work or reasoning, externalized in written, spoken or recorded form so that it can be revisited, shared or assessed. Its nearest neighbour is [[metacognition|metacognition]], and confusing the two is the most common error on the topic. Metacognition is the monitoring machinery: the in-the-moment judgments of whether you understand, remember or are on track. Reflection is a designed activity with a deliverable — a journal entry, a reflective essay, a portfolio commentary, a structured self-explanation prompt — performed after or alongside the work. The distinction acquires teeth in the AI era because the two are exposed differently: monitoring is hard to hand over and easy to displace, while a reflection artifact can be produced by a model, which makes the authenticity of the artifact rather than the depth of the thinking the first design problem.
@@ -79,6 +83,8 @@ The sharpest experimental test is a preregistered between-subjects study with 30
 Reflection lost on nearly every measure. It roughly doubled time spent with feedback, 4.1 versus 2.1 minutes (t(267) = 11.30, p < .001), and cut practice volume by 40%, 2.0 versus 3.4 problems (t(267) = 8.20, p < .001). Each problem yielded the same learning gain with or without the prompts (Reflection × problem number OR = 1.03, z = 0.23, p = .486), so the practice arm finished with higher mastery, 79% versus 65% (d = .41).
 
 The design lesson is not that reflection is useless. It is that a reflection prompt is a *competing* demand on scarce session time, and it can cost more than it returns when it arrives before the learner has finished an attempt.
+
+A fixed prompt can also cost the learner's calibration rather than only session minutes. In a 169-student narrative-game experiment ([[zhao-ai-reflection-metacognitive-bias-game-2026|Zhao et al., 2026]]), learners who wrote answers to fixed prompts overestimated their understanding more than learners given no reflection at all, while response-contingent dialogue with a model narrowed overestimation where recall was tested.
 
 ## When the reflection is not the student's
 

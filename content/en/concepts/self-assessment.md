@@ -1,7 +1,7 @@
 ---
 title: Self-Assessment
 created: "2026-09-21T11:21:57-04:00"
-updated: "2026-12-15T07:57:47-05:00"
+updated: "2026-12-20T04:47:21-05:00"
 type: concept
 foundations: [ai-literacy]
 pedagogy: [metacognition, self-regulated-learning, scaffolding]
@@ -13,11 +13,15 @@ connected_faqs: [ai-feedback-at-scale, redesign-assessment-ai-era, addressing-co
 confidence: high
 reviewed_by: [editor]
 connected_concepts: [evaluative-judgment, self-report-measures, peer-assessment, metacognition, self-regulated-learning, feedback-literacy, formative-assessment, assessment-validity, self-efficacy, scaffolding, cognitive-offloading, cognitive-surrender, trust-calibration, assessment, learning-gains, educational-measurement, ai-literacy, reflection]
-connected_articles: [self-directed-growth-generative-ai-learning-analytics, chatgpt-critical-creative-thinking-review, yasir-llm-tutoring-agents-2026, ai-literacy-self-assessment-questionnaire-primary-2025, assessing-teachers-ai-literacy-measurement-tools-2026]
+connected_articles: [self-directed-growth-generative-ai-learning-analytics, chatgpt-critical-creative-thinking-review, yasir-llm-tutoring-agents-2026, ai-literacy-self-assessment-questionnaire-primary-2025, assessing-teachers-ai-literacy-measurement-tools-2026, liu-chatgpt-mathematical-creativity-2026]
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1214
     role: revision
     date: "2026-12-15"
+    agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-20"
     agent: hermes-agent
 ---
 
@@ -70,6 +74,8 @@ A 67-study [[meta-analysis-systematic-review|systematic review]] of ChatGPT and 
 Accuracy also depends on what is being estimated. A psychometric analysis of a taxonomy-based GenAI literacy self-assessment with 158 university staff and students found an inverted profile, with respondents claiming mastery of creation before the conceptual foundations underneath it, and only a weak correlation (r = 0.188) between student and academic profiles. A survey of [[teacher-education|teacher education]] students found the same shape from the other side: nearly all (97.8%) rated critical media analysis important while only 13.8% said their coursework addressed it, and fewer than half (44.9%) believed they had the skills to analyze media information critically. Self-assessed media competence lagged self-assessed importance.
 
 Two mechanisms explain the generosity. The first is [[motivation|motivational]] and well documented outside this literature: people rate themselves generously, and the least competent overestimate most. The second is specific to AI-native cohorts. A 2026 theoretical paper on the **absent cognitive baseline** argues that sustained substitutive AI use during the formative [[secondary-education|secondary]] and high-school years reduces the independent cognitive encounters that any academic self-assessment depends on. The claim is structural rather than individual: self-assessment works by comparing a current performance with a record of previous ones, and where the record was never built, the estimate has nothing to be calibrated against. That is presented as distinct from [[cognitive-offloading|offloading]] and [[cognitive-surrender|surrender]], which describe processes during AI use, because the gap persists when the tool is absent.
+
+A third, tool-specific mechanism appears where the work is co-produced with generative AI: among 124 undergraduates solving open geometry tasks, ChatGPT users reported higher self-efficacy while their self-evaluations were unrelated to their scored creativity, and finding the tool more useful predicted overestimating their own work more. The bias index did not separate the arms, so this is a within-group dissociation rather than a confirmed overconfidence effect; the correlation with perceived usefulness is exploratory ([[liu-chatgpt-mathematical-creativity-2026|Liu et al., 2026]]).
 
 Developmental stage sets one boundary on accuracy, and the youngest [[learners|learners]] are where a validated self-assessment instrument is scarcest. [[ai-literacy-self-assessment-questionnaire-primary-2025|Thianwan and Srikoon's 2025 validation study of an AI literacy self-assessment questionnaire for upper primary students]] built a 15-item measure for Grades 4 to 6 across Learning About AI, Learning About How AI Works, and Learning for Life with AI. The study confirmed a three-factor structure in samples of 335 and 579 students with an overall Cronbach's alpha of .934. The authors are explicit about the genre's limit: self-assessment accuracy depends on metacognitive ability that is still maturing in children, so scores index perceived understanding rather than demonstrated competence, and the instrument is intended for [[formative-assessment|formative diagnosis]].
 

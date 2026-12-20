@@ -7,7 +7,7 @@
 > **Scope of this file:** it lists work in progress only — articles whose full text is still being sought, and pages waiting on a source before their practice and limitations sections can be written. Candidates appear here only while they are being pursued, and no outcome is recorded; items judged unsuitable for the knowledge base are tracked outside this repository.
 
 **Last updated:** 2026-12-20
-**Total backlog:** 7 articles awaiting a full text · 799 candidates ranked for a later run · 52 truncated source texts awaiting PDFs · 19 pages awaiting a full text before their practice and limitations sections can be written
+**Total backlog:** 7 articles awaiting a full text · 787 candidates ranked for a later run · 52 truncated source texts awaiting PDFs · 19 pages awaiting a full text before their practice and limitations sections can be written
 
 ## Awaiting full text
 
@@ -60,7 +60,6 @@ Open-access candidates from the 2026-12-20 Meet2Learn scan, screened against the
 - [The domestication of generative artificial intelligence in academic practice: a qualitative study of Chinese university students](https://doi.org/10.3389/feduc.2026.1984871) — DOI: 10.3389/feduc.2026.1984871
 - [Managing technological change: a comparative analysis of AI-EdTech adoption in science and arts departments](https://doi.org/10.3389/feduc.2026.1909147) — DOI: 10.3389/feduc.2026.1909147
 - [Knowledge, trust, and ethics of AI in clinical training: a developing country perspective](https://doi.org/10.3389/frai.2026.2015487) — DOI: 10.3389/frai.2026.2015487
-- [Effects of AI-supported reflection on metacognitive bias and learning performance across cognitive levels in a narrative educational game](https://doi.org/10.1186/s41239-026-00649-y) — DOI: 10.1186/s41239-026-00649-y
 - [AI-use dependency tendency and career search self-efficacy among Chinese higher education students: cross-sectional indirect associations involving future employment anxiety and generative AI acceptance](https://doi.org/10.3389/feduc.2026.1940785) — DOI: 10.3389/feduc.2026.1940785
 - [Human metacognition and AI metacognitive-like behavior in mathematics learning](https://doi.org/10.3389/feduc.2026.1998975) — DOI: 10.3389/feduc.2026.1998975
 - [How AI use translates into ChatGPT-based innovative idea implementation among pre-service teachers: the mediating roles of performance expectancy, perceived learning quality, and digital creativity in an Arab context](https://doi.org/10.3389/feduc.2026.1959047) — DOI: 10.3389/feduc.2026.1959047
@@ -71,13 +70,9 @@ Open-access candidates from the 2026-12-20 Meet2Learn scan, screened against the
 - [Bottleneck skills in the age of AI: a classification criterion for curricular design in higher education](https://doi.org/10.3389/frai.2026.1969125) — DOI: 10.3389/frai.2026.1969125
 - [Generative AI and mathematical modeling among pre-service teachers: a mini review of emerging empirical research](https://doi.org/10.3389/feduc.2026.2058979) — DOI: 10.3389/feduc.2026.2058979
 - [From consensus to contestability: evidence-bounded artificial intelligence for special educational needs casework in England](https://doi.org/10.3389/feduc.2026.1992767) — DOI: 10.3389/feduc.2026.1992767
-- [Dynamic boundary management of generative AI applications in urban planning education: a knowledge-uncertainty framework and an exploratory quasi-experimental study](https://doi.org/10.3389/feduc.2026.2004758) — DOI: 10.3389/feduc.2026.2004758
 - [Beyond access: a psychological perspective on structural constraints, perceived support, and frequency of generative artificial intelligence use in Lebanese higher education](https://doi.org/10.3389/feduc.2026.2032532) — DOI: 10.3389/feduc.2026.2032532
-- [Amplification or replacement? How preservice TESOL teachers plan differentiated instruction with ChatGPT](https://doi.org/10.3389/feduc.2026.1991618) — DOI: 10.3389/feduc.2026.1991618
-- [Self-Reported Trust in AI Predicts the Response Criterion, Not Discriminative Sensitivity: A Signal Detection Analysis of Student News Evaluation](https://doi.org/10.3390/computers15120917) — DOI: 10.3390/computers15120917
 - [Exploring the Influence of Generative Artificial Intelligence on Textual Complexity in an Academic Writing Task Within a Virtual Forum](https://doi.org/10.19173/irrodl.v27i4.9540) — DOI: 10.19173/irrodl.v27i4.9540
 - [From AI interaction to human communication: a communicative readiness framework for LLM-mediated language teaching](https://doi.org/10.3389/frai.2026.1964574) — DOI: 10.3389/frai.2026.1964574
-- [Interpreting GenAI-Generated Statistical Output: University Students’ Statistical Reasoning Practices in Written Reflections](https://doi.org/10.3390/educsci16122064) — DOI: 10.3390/educsci16122064
 - [High school students' use and beliefs about generative artificial intelligence and writing: from 2023 to 2026](https://doi.org/10.3389/feduc.2026.1965704) — DOI: 10.3389/feduc.2026.1965704
 - [From Access to Practice: Faculty and Student Experiences with an AI-Powered Generative Practice Interview Trainer](https://doi.org/10.3390/educsci16122068) — DOI: 10.3390/educsci16122068
 - [What encourages nurses’ continuance intention of AI-powered chatbots and learning performance?](https://doi.org/10.24059/olj.v30i4.5414) — DOI: 10.24059/olj.v30i4.5414
@@ -386,7 +381,6 @@ Open-access candidates from the 2026-12-20 Meet2Learn scan, screened against the
 - [Reframing human–AI collaboration in higher education: behavioral pathways from generative AI to critical thinking and ethical creativity](https://doi.org/10.1007/s12528-026-09501-8) — DOI: 10.1007/s12528-026-09501-8
 - [New writing communities: AI-driven cross-linguistic collaboration in primary school](https://doi.org/10.3389/feduc.2026.1800040) — DOI: 10.3389/feduc.2026.1800040
 - [Multi-group analysis of the impact of artificial intelligence tools on research engagement among higher education students in Nigeria](https://doi.org/10.3389/feduc.2026.1805674) — DOI: 10.3389/feduc.2026.1805674
-- [Exploring the effects of generative AI (GenAI) on learning outcomes: A scoping review](https://doi.org/10.58459/rptel.2027.22022) — DOI: 10.58459/rptel.2027.22022
 - [Using digital and AI tools in STEAM education to develop pre-service teachers' mathematical knowledge for teaching in Zimbabwe](https://doi.org/10.3389/feduc.2026.1811788) — DOI: 10.3389/feduc.2026.1811788
 - [Using Large Language Models for Automated Coding of Self-Regulated Learning Think-Aloud Protocol Data](https://doi.org/10.18608/jla.2026.9025) — DOI: 10.18608/jla.2026.9025
 - [Artificial intelligence in higher education: student use, perceived benefits, and emerging risks](https://doi.org/10.3389/feduc.2026.1812390) — DOI: 10.3389/feduc.2026.1812390
@@ -476,11 +470,9 @@ Open-access candidates from the 2026-12-20 Meet2Learn scan, screened against the
 - [Exploring students’ experiences with blackboard's AI conversation tool: a qualitative study based on the AIDUA model](https://doi.org/10.3389/feduc.2026.1838188) — DOI: 10.3389/feduc.2026.1838188
 - [Developing AI-enhanced workforce skills in EFL education: integrating TPACK-oriented models for professional success](https://doi.org/10.3389/feduc.2026.1783236) — DOI: 10.3389/feduc.2026.1783236
 - [Artificial intelligence in interior design education: technology acceptance and creative agency in a resource-constrained context](https://doi.org/10.3389/feduc.2026.1837890) — DOI: 10.3389/feduc.2026.1837890
-- [AI-affordance alignment drives authentic learning gains without foundational erosion: a quasi-experimental pilot study from an environmental data science course](https://doi.org/10.3389/feduc.2026.1834090) — DOI: 10.3389/feduc.2026.1834090
 - [Students' conceptions about AI in science classrooms](https://doi.org/10.3389/feduc.2026.1810140) — DOI: 10.3389/feduc.2026.1810140
 - [Motivation and technology in voice-AI adoption: an empirical validation of the integrated model in social studies classrooms](https://doi.org/10.1007/s10639-026-14032-x) — DOI: 10.1007/s10639-026-14032-x
 - [From theory to practice: a human-AI synergy framework for ethical, inclusive and pedagogically-driven language education](https://doi.org/10.3389/feduc.2026.1841386) — DOI: 10.3389/feduc.2026.1841386
-- [Exploring the impact of ChatGPT on college students’ mathematical creativity: A quasi-experimental study](https://doi.org/10.14742/ajet.10564) — DOI: 10.14742/ajet.10564
 - [Enhancing knowledge gain in virtual learning teams: the role of AI explainability, team cohesion, and perceived virtuality](https://doi.org/10.1007/s10639-026-14048-3) — DOI: 10.1007/s10639-026-14048-3
 - [Empowering language learners with AI: insights from positive psychology in an EFL context](https://doi.org/10.3389/feduc.2026.1806035) — DOI: 10.3389/feduc.2026.1806035
 - [Rethinking teacher education in the context of AI-powered social-emotional learning: A systematic mapping review](https://doi.org/10.58459/rptel.2027.22015) — DOI: 10.58459/rptel.2027.22015
@@ -568,7 +560,6 @@ Open-access candidates from the 2026-12-20 Meet2Learn scan, screened against the
 - [ChatGPT in computer programming education: A review of current literature and applications](https://doi.org/10.14742/ajet.10588) — DOI: 10.14742/ajet.10588
 - [Theoretical evolution of AI in medical education: models, frameworks, and future directions](https://doi.org/10.3389/feduc.2026.1796632) — DOI: 10.3389/feduc.2026.1796632
 - [Sequencing affective preparation before AI-mediated instruction: a quasi-experimental study of L2 writing outcomes and sustainability among multilingual undergraduate learners](https://doi.org/10.3389/feduc.2026.1813659) — DOI: 10.3389/feduc.2026.1813659
-- [Scaffolding Generative AI as a Tutor: A Quasi-Experimental Study of Learning Outcomes and Motivational, Cognitive and Metacognitive Processes](https://doi.org/10.3390/educsci16040651) — DOI: 10.3390/educsci16040651
 - [Experience using artificial intelligence in the digital transformation of education: benefits and challenges](https://doi.org/10.3389/frai.2026.1756665) — DOI: 10.3389/frai.2026.1756665
 - [Use and aspects of generative artificial intelligence in the educational system among leadership personnel](https://doi.org/10.1007/s10639-026-13986-2) — DOI: 10.1007/s10639-026-13986-2
 - [Evaluating large language models for AI-assisted grading: a framework and case study in higher education](https://doi.org/10.1038/s41598-026-48656-3) — DOI: 10.1038/s41598-026-48656-3
@@ -640,7 +631,6 @@ Open-access candidates from the 2026-12-20 Meet2Learn scan, screened against the
 - [Beyond Automation: Cultivating Self-Regulated Learning through AI and Reflective Practice](https://doi.org/10.1007/s10758-026-09970-x) — DOI: 10.1007/s10758-026-09970-x
 - [Using multimodal learning analytics as a formative assessment tool in AI-assisted physical education: a case study of Baduanjin teaching](https://doi.org/10.3389/feduc.2026.1744594) — DOI: 10.3389/feduc.2026.1744594
 - [Using AI to forecast student dropout risk in technical education using a learning analytics approach](https://doi.org/10.1038/s41598-026-44919-1) — DOI: 10.1038/s41598-026-44919-1
-- [Through the looking glass: a synthesis of systematic reviews and meta-analyses on pedagogy paradigms facilitated by large language models](https://doi.org/10.1186/s40561-026-00449-x) — DOI: 10.1186/s40561-026-00449-x
 - [Navigating opportunities and challenges of generative AI in higher education: towards responsible, equitable, and human-centered integration](https://doi.org/10.3389/frai.2026.1750978) — DOI: 10.3389/frai.2026.1750978
 - [Interplay effects of AI feedback and individual differences on learners’ emotional responses](https://doi.org/10.1007/s10639-026-13937-x) — DOI: 10.1007/s10639-026-13937-x
 - [A privacy preserving synthetic learner dataset for learning analytics in technology enhanced higher education](https://doi.org/10.1038/s41598-026-44990-8) — DOI: 10.1038/s41598-026-44990-8
@@ -779,7 +769,6 @@ Open-access candidates from the 2026-12-20 Meet2Learn scan, screened against the
 - [Validation of a questionnaire assessing artificial intelligence use in secondary mathematics education in Peru](https://doi.org/10.3389/feduc.2025.1680330) — DOI: 10.3389/feduc.2025.1680330
 - [The current status and future prospects of artificial intelligence education in residency training](https://doi.org/10.3389/feduc.2025.1713676) — DOI: 10.3389/feduc.2025.1713676
 - [Scalable adaptive assessment framework for collaborative eLearning: a service-oriented AI approach](https://doi.org/10.1186/s40561-025-00426-w) — DOI: 10.1186/s40561-025-00426-w
-- [The impact of using AI tools in enhancing the analytical skills of mass communication students: a quasi-experimental study](https://doi.org/10.3389/feduc.2026.1737363) — DOI: 10.3389/feduc.2026.1737363
 - [Optimization of academic performance and mental health in college students through an AI-driven personalized physical exercise and mindfulness intervention system](https://doi.org/10.1038/s41598-026-37028-6) — DOI: 10.1038/s41598-026-37028-6
 - [One size does not fit all: customizing teaching and learning strategies with Generative AI](https://doi.org/10.3389/feduc.2026.1699228) — DOI: 10.3389/feduc.2026.1699228
 - [Exploring the role of agentic AI in fostering self-efficacy, autonomy support, and self-learning motivation in higher education](https://doi.org/10.3389/frai.2026.1738774) — DOI: 10.3389/frai.2026.1738774
@@ -794,7 +783,6 @@ Open-access candidates from the 2026-12-20 Meet2Learn scan, screened against the
 - [Multidimensional determinants of generative AI acceptance in foreign language education](https://doi.org/10.1038/s41598-026-36700-1) — DOI: 10.1038/s41598-026-36700-1
 - [Configurational effects of personal innovativeness, self-efficacy, and perceived risk on AI adoption in media students](https://doi.org/10.1038/s41598-026-36538-7) — DOI: 10.1038/s41598-026-36538-7
 - [Use of AI-assisted writing tools for student self-assessment at school: survey on teachers’ perceptions and practices](https://doi.org/10.3389/feduc.2026.1701597) — DOI: 10.3389/feduc.2026.1701597
-- [Impact of artificial intelligence on task performance and perceived task load: a pragmatic randomized experiment](https://doi.org/10.3389/feduc.2026.1754136) — DOI: 10.3389/feduc.2026.1754136
 - [AI anxiety and adoption intention in higher education based on an extended TAM-UTAUT and PLS-SEM analysis](https://doi.org/10.1038/s41598-026-35823-9) — DOI: 10.1038/s41598-026-35823-9
 - [Research on middle school teachers’ technostress empowered by artificial intelligence](https://doi.org/10.3389/frai.2025.1732088) — DOI: 10.3389/frai.2025.1732088
 - [Between scaffolds and shifts: novice instructional designers' experiences with generative AI](https://doi.org/10.3389/feduc.2025.1708167) — DOI: 10.3389/feduc.2025.1708167
