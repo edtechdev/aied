@@ -1,7 +1,7 @@
 ---
 title: "How Can I Reduce AI Cheating in My Course?"
 created: "2026-08-25T09:20:00-04:00"
-updated: "2026-11-29T09:15:00-05:00"
+updated: "2026-12-20T12:52:00-05:00"
 type: faq
 connected_faqs: [should-we-use-ai-detectors, redesign-assessment-ai-era, addressing-common-misconceptions-ai-education, top-10-findings-ai-education-instructors]
 connected_podcasts: [design-dont-detect]
@@ -75,7 +75,7 @@ Per-student task variation, where each student gets a surface-distinct but const
 
 This is the part instructors skip, and it is where the causal evidence is strongest.
 
-In a field [[rct]], an unguarded ChatGPT-style tutor raised assisted-practice performance by 48% and reduced unassisted exam scores by 17%. A guardrailed version, hinting instead of answering and seeded with [[teacher-role|teacher]]-authored problem information, eliminated the harm entirely ([[generative-ai-guardrails-harm-learning|Bastani et al. (2025)]]). At larger scale, a study of 26,811 students found homework outsourcing raised homework scores 18% while lowering [[summative-assessment|closed-book exam]] scores 20% within six months ([[stromberg-generative-ai-learning-penalty-secondary-2026|Strömberg et al. (2026)]]).
+In a field [[rct]], an unguarded ChatGPT-style tutor raised assisted-practice performance by 48% and reduced unassisted exam scores by 17%. A guardrailed version, hinting instead of answering and seeded with [[teacher-role|teacher]]-authored problem information, eliminated the harm entirely ([[generative-ai-guardrails-harm-learning|Bastani et al. (2025)]]). At larger scale, a study of 26,811 students found homework outsourcing raised homework scores 18% while lowering [[summative-assessment|closed-book exam]] scores 20% within six months ([[stromberg-generative-ai-learning-penalty-secondary-2026|Strömberg et al. (2026)*]]).
 
 Note the shape of both results. The gain and the loss land on different measures, and only one of them is the one you certify. A single RCT cannot give you the size of the effect in your course. It gives you the direction, and both studies point the same way.
 

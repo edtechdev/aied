@@ -73,7 +73,7 @@ Hashemの実践的な結論は、政策の実施から政策の制定（enactmen
 
 職員水準の証拠も同じ順序を示しています。208 名のギリシャの大学職員の間では、大多数がすでに教育や評価を変えていたにもかかわらず、責任ある AI 利用について学生を導く準備ができていると感じた者は少なく、機関の方針についての認識も限られていました（[[psaroudaki-european-ai-policy-greek-higher-ed-2026|Psaroudaki & Fragopoulou, 2026]]）。
 
-[[educational-development|教育開発]]プログラム、[[teacher-ai-competency|教師の AI リテラシー]]の枠組み、[[regulation|教育における AI 規制]]はいずれも、首尾一貫した政策の基盤を必要とします。大規模な現場の証拠([[stromberg-generative-ai-learning-penalty-secondary-2026|Strömberg, Lei, & Wu 2026]])は、宿題の外部委託による学習の損失が、個々の科目の教員と生徒がその低下をAI利用と結びつけることが稀なため、ほとんど気づかれないままであることを示しています。これは、エビデンスに基づく政策(たとえば閉じた本による評価の比重を高める、学生に長期的なコストを伝える、アウトプットではなくインプットをモニタリングするなど)が対処できるギャップです。4か国の36の大学のGenAI政策に対する側面ベースの[[affective-computing|感情分析]]では、教授に関する記述は肯定的に、GenAIと倫理に関する記述は否定的に枠づけられ、国による有意な差はありませんでした。枠づけは国の制度ではなく、政策の次元を追っています([[sun-governing-genai-policy-cross-national-2026|Sunら(2026)]])。
+[[educational-development|教育開発]]プログラム、[[teacher-ai-competency|教師の AI リテラシー]]の枠組み、[[regulation|教育における AI 規制]]はいずれも、首尾一貫した政策の基盤を必要とします。大規模な現場の証拠([[stromberg-generative-ai-learning-penalty-secondary-2026|Strömberg, Lei, & Wu 2026*]])は、宿題の外部委託による学習の損失が、個々の科目の教員と生徒がその低下をAI利用と結びつけることが稀なため、ほとんど気づかれないままであることを示しています。これは、エビデンスに基づく政策(たとえば閉じた本による評価の比重を高める、学生に長期的なコストを伝える、アウトプットではなくインプットをモニタリングするなど)が対処できるギャップです。4か国の36の大学のGenAI政策に対する側面ベースの[[affective-computing|感情分析]]では、教授に関する記述は肯定的に、GenAIと倫理に関する記述は否定的に枠づけられ、国による有意な差はありませんでした。枠づけは国の制度ではなく、政策の次元を追っています([[sun-governing-genai-policy-cross-national-2026|Sunら(2026)]])。
 
 その不一致は、それを執行する人々にとって他人事ではありません。15人の非常勤の大学教員は、単位ごとに異なる規則に学生が従えないこと、そしてより明確な指針なしには普及率すら推定できないことを報告しました([[sessional-academics-contract-cheating-digital-misconduct-2026|Andriamora & Andriamora, 2026]])。
 

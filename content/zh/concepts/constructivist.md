@@ -89,7 +89,7 @@ connected_articles: [lee-learner-question-types-ai-education-2026, mishra-contro
 
 - 当生成式AI替学生完成写作、推理或代码时，学习者就丧失了该任务本应培养的建构性思维过程 —— 这是[[cognitive-offloading|认知外包]]与[[cognitive-offloading|过度依赖]]的核心关切。([[generative-refusal-ai-tools-for-thought|Kang, 2026]])
 
-- 这种损失如今是可以测量的，而且它跟随的是作业本身而非工具。在 26,811 名中国中学生中，生成式 AI 使作业分数提高 18%、完成时间缩短 30%，而 [[summative-assessment|闭卷考试]] 分数在六个月内下降 20%。下降集中在约 81% 的用户身上，他们的完成时间表明作业被外包；而把作业时间保持在与非用户相当水平的学生，学习效率并未受损（[[stromberg-generative-ai-learning-penalty-secondary-2026|Strömberg、Lei 与 Wu（2026）]]）。预测学习的变量不是 AI 使用，而是学习者是否仍然亲自完成了建构。
+- 这种损失如今是可以测量的，而且它跟随的是作业本身而非工具。在 26,811 名中国中学生中，生成式 AI 使作业分数提高 18%、完成时间缩短 30%，而 [[summative-assessment|闭卷考试]] 分数在六个月内下降 20%。下降集中在约 81% 的用户身上，他们的完成时间表明作业被外包；而把作业时间保持在与非用户相当水平的学生，学习效率并未受损（[[stromberg-generative-ai-learning-penalty-secondary-2026|Strömberg、Lei 与 Wu（2026）*]]）。预测学习的变量不是 AI 使用，而是学习者是否仍然亲自完成了建构。
 
 - 强调自适应反馈与效率的AI实现，往往服务不足建构主义所蕴含的学习者能动性、批判性反思与自主决策目标。([[ai-vocational-education-training-review|Deutscher, 2026]])
 

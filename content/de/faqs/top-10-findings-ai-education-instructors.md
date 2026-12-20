@@ -94,7 +94,7 @@ Der Altersgradient ist ein Designsignal für Produktteams. Die Übungszeit ist d
 
 Siehe auch: [[reducing-over-reliance|Übermäßige Abhängigkeit von KI verringern]]
 
-**6. Hausaufgabennoten stiegen um 18%, während Prüfungen ohne Hilfsmittel um 20% fielen ([[stromberg-generative-ai-learning-penalty-secondary-2026|Strömberg et al., 2026]]).**
+**6. Hausaufgabennoten stiegen um 18%, während Prüfungen ohne Hilfsmittel um 20% fielen ([[stromberg-generative-ai-learning-penalty-secondary-2026|Strömberg et al., 2026*]]).**
 
 26.811 Schüler der Jahrgangsstufen 7 bis 12 in China, 30 Monate lang beobachtet, wobei generative KI zu unterschiedlichen Zeitpunkten in den Kohorten eingeführt wurde. Die Hausaufgabennoten stiegen um 18% und die Bearbeitungszeit sank um 30%, von 64 auf 45 Minuten. Monatliche Prüfungen ohne Hilfsmittel fielen innerhalb von sechs Monaten um 20% des Ausgangsmittelwerts, und wichtige Aufnahmeprüfungen fielen nach etwa zwei Jahren um 18% bis 24%.
 

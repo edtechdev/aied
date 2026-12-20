@@ -87,7 +87,7 @@ ai_assist:
 
 这是教师会跳过的那部分，也正是因果证据最强的地方。
 
-在一项现场[[rct|随机对照试验]]中，一个无约束的 ChatGPT 式辅导工具把有辅助练习的表现提高了 48%，却使无辅助考试成绩下降 17%。一个加了护栏的版本，给提示而不给答案，并加入[[teacher-role|教师]]编写的题目信息，完全消除了这种损害（[[generative-ai-guardrails-harm-learning|Bastani (2025)]]）。在更大的规模上，一项覆盖 26,811 名学生的研究发现，把作业外包使作业成绩提高 18%，同时在六个月内使[[summative-assessment|闭卷考试]]成绩下降 20%（[[stromberg-generative-ai-learning-penalty-secondary-2026|Strömberg (2026)]]）。
+在一项现场[[rct|随机对照试验]]中，一个无约束的 ChatGPT 式辅导工具把有辅助练习的表现提高了 48%，却使无辅助考试成绩下降 17%。一个加了护栏的版本，给提示而不给答案，并加入[[teacher-role|教师]]编写的题目信息，完全消除了这种损害（[[generative-ai-guardrails-harm-learning|Bastani (2025)]]）。在更大的规模上，一项覆盖 26,811 名学生的研究发现，把作业外包使作业成绩提高 18%，同时在六个月内使[[summative-assessment|闭卷考试]]成绩下降 20%（[[stromberg-generative-ai-learning-penalty-secondary-2026|Strömberg (2026)*]]）。
 
 注意这两个结果的形状。增益和损失落在不同的测量上，而只有一个是你认证的那个。单项 RCT 给不了你效应在你课程里的大小。它给你方向，而这两项研究指向同一个方向。
 

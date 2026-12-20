@@ -81,7 +81,7 @@ ai_assist:
 
 이것이 교수자들이 건너뛰는 부분이며, 인과적 증거가 가장 강한 곳입니다.
 
-현장 [[rct|무작위 대조 시험]]에서 보호 장치가 없는 ChatGPT식 튜터는 도움을 받는 연습 수행을 48% 높이고 도움 없는 시험 점수를 17% 낮췄습니다. 답을 주는 대신 힌트를 주고 [[teacher-role|교사]]가 작성한 문제 정보를 심어 둔 보호 장치 버전은 그 해를 완전히 없앴습니다([[generative-ai-guardrails-harm-learning|Bastani 등(2025)]]). 더 큰 규모에서 학생 26,811명을 대상으로 한 연구는 과제물 외주화가 과제물 점수를 18% 높이는 동안 6개월 안에 [[summative-assessment|폐쇄형 시험]] 점수를 20% 낮춘다는 것을 발견했습니다([[stromberg-generative-ai-learning-penalty-secondary-2026|Strömberg 등(2026)]]).
+현장 [[rct|무작위 대조 시험]]에서 보호 장치가 없는 ChatGPT식 튜터는 도움을 받는 연습 수행을 48% 높이고 도움 없는 시험 점수를 17% 낮췄습니다. 답을 주는 대신 힌트를 주고 [[teacher-role|교사]]가 작성한 문제 정보를 심어 둔 보호 장치 버전은 그 해를 완전히 없앴습니다([[generative-ai-guardrails-harm-learning|Bastani 등(2025)]]). 더 큰 규모에서 학생 26,811명을 대상으로 한 연구는 과제물 외주화가 과제물 점수를 18% 높이는 동안 6개월 안에 [[summative-assessment|폐쇄형 시험]] 점수를 20% 낮춘다는 것을 발견했습니다([[stromberg-generative-ai-learning-penalty-secondary-2026|Strömberg 등(2026)*]]).
 
 두 결과의 형태에 주목하십시오. 이득과 손실이 서로 다른 측정치에 떨어지고, 여러분이 인증하는 것은 그중 하나뿐입니다. 단일 RCT가 여러분의 강좌에서의 효과 크기를 알려 줄 수는 없습니다. 그것은 방향을 알려 주며, 두 연구는 같은 방향을 가리킵니다.
 

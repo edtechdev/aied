@@ -65,14 +65,14 @@ connected_articles: [llm-grading-assistants-public-health-2026, academic-dishone
 AI耐性のある形式は、成績を再考するのではなく成績を守るものである。監視付きの試験や口述試験は既存の価値観や慣行を安定化させるため、改革は成績が何を表すかではなく、成績証明書の段階で止まってしまう（[[nieminen-grading-assessment-reform-2026|Nieminen et al. (2026)]]）。
 
 - **[[oral-assessment|口述試験]]と評価。** [[fenton-oral-exams-ai-authentic-assessment-2025|Fenton (2025)]]は、口述試験が低技術的で本質的に AI に頑健な総括的評価形式であると論じています。そのリアルタイムで対話的なやり取りは、暗記ではなく理解、[[critical-thinking|批判的思考]]、推論を試し、学生が AI で答えを生成して暗記することを防ぎ、専門職の実践を反映しています。[[socratic-tests-conversational-assessment|ソクラテス式テスト]]と[[code-review-genai-cs1|コードレビュー面接]]は、これを動的で対話的・面接形式の総括的評価に拡張しています。
-- **閉鎖式・監督下・無支援の測定。** [[generative-ai-reduced-study-time-math|証拠]]と[[stromberg-generative-ai-learning-penalty-secondary-2026|大規模なフィールドデータ]]は、監視付きの閉鎖式試験——水増しされた宿題や持ち帰りの課題ではなく——が、学生が AI を使う際の実際の学習の信頼できる信号であることを示しています。[[responsible-assessment-ai-era-stanford-2026|責任ある評価]]の枠組みは、これらの無支援の測定を妥当性駆動型の再設計の中に埋め込みます。試験がオンラインのままである場合、[[remote-proctoring|遠隔監視]]がその役割を引き継ぎ、自動監視に関する2つのレビューは、検出の利得と並んで[[privacy|プライバシー]]と[[bias-mitigation|公平性]]の懸念を見出しています（[[automated-online-exam-proctoring-decade-review-2026|Malhotra et al. (2026)]]、[[academic-dishonesty-automated-proctoring-ai-2026|Malhotra et al. (2026)]]）。
+- **閉鎖式・監督下・無支援の測定。** [[generative-ai-reduced-study-time-math|証拠]]と[[stromberg-generative-ai-learning-penalty-secondary-2026|大規模なフィールドデータ*]]は、監視付きの閉鎖式試験——水増しされた宿題や持ち帰りの課題ではなく——が、学生が AI を使う際の実際の学習の信頼できる信号であることを示しています。[[responsible-assessment-ai-era-stanford-2026|責任ある評価]]の枠組みは、これらの無支援の測定を妥当性駆動型の再設計の中に埋め込みます。試験がオンラインのままである場合、[[remote-proctoring|遠隔監視]]がその役割を引き継ぎ、自動監視に関する2つのレビューは、検出の利得と並んで[[privacy|プライバシー]]と[[bias-mitigation|公平性]]の懸念を見出しています（[[automated-online-exam-proctoring-decade-review-2026|Malhotra et al. (2026)]]、[[academic-dishonesty-automated-proctoring-ai-2026|Malhotra et al. (2026)]]）。
 - 会話型の試験官も総括の役割で試されているが、それを運用することはそれを検証することと同じではない。実践対話を走らせたのと同じコース準拠のボットが、評価基準から抽出し試験項目を除いた15問の模擬試験を実施した。受験したのは6人だけで、公式試験の後であり、成績に影響せず、パフォーマンスにかかわらず50ユーロの商品券が支払われた。そのセッションの人間による評定は試験とρ = −0.14で相関した——6件では、どちら向きにも中程度の関連と区別できないヌルである。これはゼロ・ステークスでの実現可能性と順位一致であり、記録上の評定ではない（[[shingjergji-automatic-conversational-assessment-2026|Shingjergji et al., 2026]]）。
 
 - **脆弱な課題を確認する双子と対にする。** [[roe-assessment-twins-2026|Roe, Perkins & Giray (2026)]]は、学習上の価値のために GenAI に脆弱な課題を残しつつ、同じ成果を評価する第2の課題と対にします。確認的な閾値や重み付けを通じて評点を相互依存にすることで、双子の課題が結果を認定する仕組みです。
 
 ## 高リスクかつ標準化された総括的評価
 
-高リスクな総括的評価——入学試験、標準化されたテスト、資格認定——は並外れた帰結を伴い、AI 時代の懸念の焦点となっています。[[stromberg-generative-ai-learning-penalty-secondary-2026|生成 AI の学習ペナルティに関する研究]]は、[[k-12|高校]]（中考）と大学（高考）の入学試験での成果を測定し、長期にわたる AI の使用後に入学試験の得点が 18–24% 低下したことを見出しました。[[brcic-effortless-trap-productive-struggle-2026|Effortless Trap]]と[[genai-performance-vs-learning|パフォーマンス対学習の研究]]は、AI 支援を受けた課題での伸びが、無支援の高リスクな測定には[[transfer-of-learning|移行]]しないことを警告しています。
+高リスクな総括的評価——入学試験、標準化されたテスト、資格認定——は並外れた帰結を伴い、AI 時代の懸念の焦点となっています。[[stromberg-generative-ai-learning-penalty-secondary-2026|生成 AI の学習ペナルティに関する研究*]]は、[[k-12|高校]]（中考）と大学（高考）の入学試験での成果を測定し、長期にわたる AI の使用後に入学試験の得点が 18–24% 低下したことを見出しました。[[brcic-effortless-trap-productive-struggle-2026|Effortless Trap]]と[[genai-performance-vs-learning|パフォーマンス対学習の研究]]は、AI 支援を受けた課題での伸びが、無支援の高リスクな測定には[[transfer-of-learning|移行]]しないことを警告しています。
 
 ## AI 時代の総括的評価と形成的評価
 

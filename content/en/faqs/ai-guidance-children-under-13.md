@@ -1,7 +1,7 @@
 ---
 title: "How Should Parents and Teachers Approach AI with Children Under 13?"
 created: "2026-09-16T15:25:00-04:00"
-updated: "2026-12-15T17:05:00-05:00"
+updated: "2026-12-20T12:52:00-05:00"
 connected_faqs: [equity-ethics-pedagogical-safety-research, incorporating-ai-literacy, how-ai-impacts-students]
 weight: 75
 type: faq
@@ -103,7 +103,7 @@ The role needs a name on a page. Decide who sits with the child during a session
 
 ## Keep the child's own thinking visible
 
-The pattern to watch is output quality rising while unaided work falls. [[stromberg-generative-ai-learning-penalty-secondary-2026|A 26,811-student secondary analysis]] found homework scores rose while [[summative-assessment|closed-book exam]] scores fell, which is why the recommendation is to monitor inputs rather than only products. In a primary classroom that means watching the drafting, the explaining and the revising, and treating a sudden polished artifact as a question rather than an achievement.
+The pattern to watch is output quality rising while unaided work falls. [[stromberg-generative-ai-learning-penalty-secondary-2026|A 26,811-student secondary analysis*]] found homework scores rose while [[summative-assessment|closed-book exam]] scores fell, which is why the recommendation is to monitor inputs rather than only products. In a primary classroom that means watching the drafting, the explaining and the revising, and treating a sudden polished artifact as a question rather than an achievement.
 
 The primary writing evidence supports tools used inside instruction. [[elementary-writing-genai-systematic-review-2026|A systematic review of 8 studies of AI in elementary writing instruction from 2019 to 2025]] finds conversational tools supporting writing practice and [[multimodal|multimodal]] tools extending composition beyond text, while concluding that [[automated-assessment|automated assessment]] still requires [[human-in-the-loop-ai|human oversight]] for fairness and accuracy. [[genai-writing-program-primary-l2-motivation-engagement|A nine-week GenAI-supported opinion-writing program]] with 301 Grade 5 and 6 students raised ideal writing self and academic buoyancy and lifted behavioral and emotional engagement. It did not move growth mindset, cognitive or [[metacognition|metacognitive]] engagement, or organization, and the authors name the risks: over-reliance, shortcut-seeking and diminished self-monitoring.
 

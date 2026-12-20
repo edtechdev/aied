@@ -1,7 +1,7 @@
 ---
 title: "What Should Educators Avoid Doing With AI?"
 created: "2026-11-10T21:03:31-05:00"
-updated: "2026-12-11T20:45:19-05:00"
+updated: "2026-12-20T12:52:00-05:00"
 type: faq
 connected_faqs: [takeaways, addressing-common-misconceptions-ai-education, should-we-use-ai-detectors, reducing-over-reliance, designing-educational-ai-software, ai-guidance-children-under-13, top-10-findings-ai-education-instructors, adopting-ai-options-and-issues]
 weight: 90
@@ -58,7 +58,7 @@ Three failures recur across the roles.
 
 ## For learners
 
-**Do not hand over the part you are supposed to be practicing.** Suppose the assignment is a five-paragraph essay: you paste the prompt into a chatbot, take the draft it returns, and submit it. What you hand in is a record of what the model can do. The question is which cognitive work moves, not how much AI you use. Outsourcing homework raises homework scores while lowering closed-book exam scores: across 26,811 secondary students followed for 30 months, homework scores rose 18% and exam scores fell 20% within six months ([[stromberg-generative-ai-learning-penalty-secondary-2026|Strömberg, Lei and Wu, 2026]]). The practice that builds retrievable knowledge went to the tool ([[reducing-ai-misuse|reducing AI misuse]]). If the exercise is the point, the tool cannot do the exercise.
+**Do not hand over the part you are supposed to be practicing.** Suppose the assignment is a five-paragraph essay: you paste the prompt into a chatbot, take the draft it returns, and submit it. What you hand in is a record of what the model can do. The question is which cognitive work moves, not how much AI you use. Outsourcing homework raises homework scores while lowering closed-book exam scores: across 26,811 secondary students followed for 30 months, homework scores rose 18% and exam scores fell 20% within six months ([[stromberg-generative-ai-learning-penalty-secondary-2026|Strömberg, Lei and Wu, 2026*]]). The practice that builds retrievable knowledge went to the tool ([[reducing-ai-misuse|reducing AI misuse]]). If the exercise is the point, the tool cannot do the exercise.
 
 **Do not read fluency as accuracy.** Fluent text is the output of a [[llm|language model]] whether or not the content is true, and the mechanism that makes it persuasive is the same one that makes it wrong ([[hallucination-risk|hallucination risk]]). Verify the specific claim, not the tone of the paragraph. That habit rarely happens on its own: in a passive-tracking panel of 900 US adults given an AI summary, readers followed a source cited inside it on 1% of visits ([[trust-calibration-chatbots-design-problem-2026|Jaidka and Cai, 2026]]). If your assignment requires three sources, open all three.
 
@@ -70,7 +70,7 @@ Three failures recur across the roles.
 
 ## For parents and families
 
-**Do not do the homework with the tool, or let it be done beside you.** The pattern in the data is score inflation with a hidden cost: in the same 30-month panel, homework scores rose 18% while closed-book exam scores fell 20% ([[stromberg-generative-ai-learning-penalty-secondary-2026|Strömberg, Lei and Wu, 2026]]). A child who brings home perfect homework and a failing chapter test is showing you exactly this gap. What you can check is the process. Can your child explain the step, redo one problem on paper, and say which part they were unsure about? If not, the tool did the assignment.
+**Do not do the homework with the tool, or let it be done beside you.** The pattern in the data is score inflation with a hidden cost: in the same 30-month panel, homework scores rose 18% while closed-book exam scores fell 20% ([[stromberg-generative-ai-learning-penalty-secondary-2026|Strömberg, Lei and Wu, 2026*]]). A child who brings home perfect homework and a failing chapter test is showing you exactly this gap. What you can check is the process. Can your child explain the step, redo one problem on paper, and say which part they were unsure about? If not, the tool did the assignment.
 
 **Do not let a chatbot become the confidant.** Sycophantic systems affirm far more than people do, 49% more across 11 models, and that affirmation is what makes them feel safe to talk to ([[ai-personal-coach-review-benefits-risks-2026|Potel and Kumashiro, 2026]]). In a large longitudinal study, users turned to sycophantic AI for personal advice nearly as often as to close friends and family, with lower satisfaction in their real relationships ([[sycophantic-ai-social-interaction-2026|Ibrahim et al. (2026)]]). A child who brings distress to a model that always agrees is not being heard. They are being mirrored. If your child is talking to a chatbot about a friendship or a loss, that is the moment to ask who else they told.
 

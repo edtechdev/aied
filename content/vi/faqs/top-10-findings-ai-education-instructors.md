@@ -86,7 +86,7 @@ Thời gian trên các bài dễ bị AI xử lý giảm 2,8% mỗi quý ở sin
 
 Xem thêm: [[reducing-over-reliance|Giảm phụ thuộc quá mức vào AI]]
 
-**6. Điểm bài tập về nhà tăng 18% trong khi điểm thi không dùng tài liệu giảm 20% ([[stromberg-generative-ai-learning-penalty-secondary-2026|Strömberg và cộng sự, 2026]]).**
+**6. Điểm bài tập về nhà tăng 18% trong khi điểm thi không dùng tài liệu giảm 20% ([[stromberg-generative-ai-learning-penalty-secondary-2026|Strömberg và cộng sự, 2026*]]).**
 
 26.811 học sinh từ lớp 7 đến lớp 12 ở Trung Quốc, được theo dõi 30 tháng, với AI sinh tạo được áp dụng ở những thời điểm khác nhau giữa các nhóm. Điểm bài tập về nhà tăng 18% và thời gian hoàn thành giảm 30%, từ 64 xuống 45 phút. Các bài thi không dùng tài liệu hàng tháng giảm 20% so với trung bình cơ sở trong vòng sáu tháng, và các kỳ thi tuyển sinh có tính quyết định giảm 18% đến 24% sau khoảng hai năm.
 

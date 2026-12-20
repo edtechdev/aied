@@ -86,7 +86,7 @@ Tiden på de AI-känsliga problemen föll med 2,8 % per kvartal bland collegestu
 
 Se även: [[reducing-over-reliance|Att minska överberoendet av AI]]
 
-**6. Läxresultaten steg med 18 % medan proven utan hjälpmedel föll med 20 % ([[stromberg-generative-ai-learning-penalty-secondary-2026|Strömberg et al., 2026]]).**
+**6. Läxresultaten steg med 18 % medan proven utan hjälpmedel föll med 20 % ([[stromberg-generative-ai-learning-penalty-secondary-2026|Strömberg et al., 2026*]]).**
 
 26 811 elever i årskurs 7 till 12 i Kina, följda i 30 månader, med generativ AI införd vid olika tidpunkter i olika kullar. Läxresultaten steg med 18 % och slutförandetiden föll med 30 %, från 64 till 45 minuter. Månatliga prov utan hjälpmedel föll med 20 % av baslinjemedelvärdet inom sex månader, och avgörande inträdesprov föll med 18 % till 24 % efter ungefär två år.
 

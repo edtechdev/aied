@@ -95,7 +95,7 @@ AI 教育評估位於方法與風險的交會中心。它把[[assessment-validit
 
 ## 評估學習增益
 
-AI 教育評估的一個核心對象是**學習增益**——AI 工具所產生的知識或技能上可測量的改善（見[[learning-gains|學習增益]]）。要嚴謹地評估增益，必須選對成果測量，因為[[genai-performance-vs-learning|表現與學習會分歧]]：AI 可以膨脹立即的、AI 協助下的任務表現，卻讓可持久的、無協助的學習維持不變或下降（見[[generative-ai-reduced-study-time-math|Rismanchian 等人（2026）]]、[[stromberg-generative-ai-learning-penalty-secondary-2026|Strömberg 等人（2026）]]）。因此，有效的增益評估會：
+AI 教育評估的一個核心對象是**學習增益**——AI 工具所產生的知識或技能上可測量的改善（見[[learning-gains|學習增益]]）。要嚴謹地評估增益，必須選對成果測量，因為[[genai-performance-vs-learning|表現與學習會分歧]]：AI 可以膨脹立即的、AI 協助下的任務表現，卻讓可持久的、無協助的學習維持不變或下降（見[[generative-ai-reduced-study-time-math|Rismanchian 等人（2026）]]、[[stromberg-generative-ai-learning-penalty-secondary-2026|Strömberg 等人（2026）*]]）。因此，有效的增益評估會：
 
 - **採用無協助、抗 AI 的成果測量。**[[generative-ai-guardrails-harm-learning|護欄證據]]與[[summative-assessment|總結性評量研究]]顯示，有監考、閉書、無協助的測量——而不是 AI 協助的作業或帶回家的工作——才能顯現真正的[[learning-gains|學習增益]]。
 - **區分受協助的表現與可持久的學習。**[[genai-meta-analysis-programming-learning|後設分析]]顯示，AI 可以帶來大幅的生產力增益，卻沒有顯著的學習增益（g ≈ 0），因此評估必須兩者都報告。

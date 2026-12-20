@@ -87,7 +87,7 @@ AI 促成的主動學習有幾種形式：讓學生投入解題而非給予答�
 
 主動學習與[[collaborative-learning|協作學習]]（許多主動學習是社會性的）、[[learning-by-teaching|透過教學來學習]]（向他人解釋是最徹底的主動）、[[project-based-learning|專題式學習]] 與[[experiential-learning|經驗學習]]（在真實脈絡中動手做）、[[embodied-learning|具身學習]]（身體的投入）、[[game-based-learning|遊戲式學習]] 與[[simulation|模擬]] 深度相連。它依賴[[scaffolding|鷹架]] 與及時的[[feedback|回饋]]，並在 AI 取代努力時受到[[cognitive-offloading|過度依賴]] 的威脅。它根植於[[constructivist|建構主義]] 與[[learning-theories|學習理論]]，橫跨[[higher-ed|高等教育]]、[[k-12|K-12]] 與[[stem-education|STEM 教育]]。
 
-主動學習是 AI 時代對[[learning-gains|學習成效]] 最有力的槓桿之一。因為主動策略透過費力的動手做來建立理解，它們最能抵抗 AI 的短路——而證據顯示，保住那份努力能保護持久的學習，讓 AI 吸收它則會侵蝕學習（[[generative-ai-reduced-study-time-math|縮短的研讀時間]]、[[stromberg-generative-ai-learning-penalty-secondary-2026|學習懲罰]]、[[lak2026-hint-button-unproductive-use|提示濫用]]）。把主動學習的設計與[[learning-gains|實測增益]] 在未受協助的成果上配對的[[teacher-role|教師]]，能最清楚地看出 AI 協助的活動是否真的改善了學習。
+主動學習是 AI 時代對[[learning-gains|學習成效]] 最有力的槓桿之一。因為主動策略透過費力的動手做來建立理解，它們最能抵抗 AI 的短路——而證據顯示，保住那份努力能保護持久的學習，讓 AI 吸收它則會侵蝕學習（[[generative-ai-reduced-study-time-math|縮短的研讀時間]]、[[stromberg-generative-ai-learning-penalty-secondary-2026|學習懲罰*]]、[[lak2026-hint-button-unproductive-use|提示濫用]]）。把主動學習的設計與[[learning-gains|實測增益]] 在未受協助的成果上配對的[[teacher-role|教師]]，能最清楚地看出 AI 協助的活動是否真的改善了學習。
 
 ## 常見誤解
 

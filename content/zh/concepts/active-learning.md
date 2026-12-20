@@ -89,7 +89,7 @@ AI 赋能的主动学习以若干形式呈现：让学生参与解题而非给�
 
 主动学习与 [[collaborative-learning|协作学习]]（许多主动学习是社会的）、[[learning-by-teaching|通过教学学习]]（向他人解释是最主动的）、[[project-based-learning|基于项目的学习（Project-Based learning）]] 与 [[experiential-learning|体验式学习]]（在真实情境中做中学）、[[embodied-learning|具身学习]]（身体参与）、[[game-based-learning|游戏化学习]] 以及 [[simulation|模拟]] 深度相连。它依赖 [[scaffolding|脚手架]] 与及时的 [[feedback|反馈]]，并在 AI 替代努力时受 [[cognitive-offloading|过度依赖]]威胁。它扎根于 [[constructivist|建构主义]] 与 [[learning-theories|学习理论]]，横跨 [[higher-ed|高等教育]]、[[k-12]] 与 [[stem-education|STEM 教育]]。
 
-主动学习是 AI 时代 [[learning-gains|学习增益]]上最强的杠杆之一。因为主动策略通过费力的做事来构建理解，它们最抗 AI 的短路——而证据表明，保住这种努力保护持久学习，让 AI 吸收它则侵蚀之（[[generative-ai-reduced-study-time-math|学习时间减少]]、[[stromberg-generative-ai-learning-penalty-secondary-2026|学习惩罚]]、[[lak2026-hint-button-unproductive-use|提示滥用]]）。把主动学习设计与 [[learning-gains|测量到的增益]]配对于无辅助结果的[[teacher-role|教师]]，能最清楚地看到 AI 辅助的活动是否真的改善了学习。
+主动学习是 AI 时代 [[learning-gains|学习增益]]上最强的杠杆之一。因为主动策略通过费力的做事来构建理解，它们最抗 AI 的短路——而证据表明，保住这种努力保护持久学习，让 AI 吸收它则侵蚀之（[[generative-ai-reduced-study-time-math|学习时间减少]]、[[stromberg-generative-ai-learning-penalty-secondary-2026|学习惩罚*]]、[[lak2026-hint-button-unproductive-use|提示滥用]]）。把主动学习设计与 [[learning-gains|测量到的增益]]配对于无辅助结果的[[teacher-role|教师]]，能最清楚地看到 AI 辅助的活动是否真的改善了学习。
 
 ## 常见误解
 

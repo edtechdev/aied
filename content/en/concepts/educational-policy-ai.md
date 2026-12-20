@@ -1,7 +1,7 @@
 ---
 title: Educational AI Policy
 created: "2026-08-09T10:44:35-04:00"
-updated: "2026-12-20T11:08:29-05:00"
+updated: "2026-12-20T12:52:00-05:00"
 connected_podcasts: [the-policy-cascade]
 connected_videos: [ai-in-ed-panic-to-policy]
 type: concept
@@ -94,7 +94,7 @@ Most written rules arrive after the practice they were meant to govern, and the 
 
 Staff-level evidence shows the same ordering: among 208 Greek university staff, most had already changed teaching or assessment, yet few felt ready to guide students in responsible AI use and awareness of institutional policy was limited ([[psaroudaki-european-ai-policy-greek-higher-ed-2026|Psaroudaki & Fragopoulou, 2026]]).
 
-[[educational-development|Educational development]] programs, [[teacher-ai-competency|teacher AI competency]] frameworks, and [[regulation|regulation]] all require coherent policy foundations. Large-scale field evidence [[stromberg-generative-ai-learning-penalty-secondary-2026|(Strömberg, Lei, & Wu 2026)]] shows that the learning losses from homework outsourcing go largely unnoticed because individual subject teachers and students rarely connect the decline to AI use — a gap that evidence-informed policy (e.g., weighting closed-book assessment, informing students of long-run costs, monitoring inputs rather than outputs) can address. An aspect-based [[affective-computing|sentiment analysis]] of 36 university GenAI policies across four countries found teaching statements positively framed and GenAI and ethics statements negatively framed, with no significant country effect — framing tracks the policy dimension, not the national system ([[sun-governing-genai-policy-cross-national-2026|Sun et al. (2026)]]).
+[[educational-development|Educational development]] programs, [[teacher-ai-competency|teacher AI competency]] frameworks, and [[regulation|regulation]] all require coherent policy foundations. Large-scale field evidence [[stromberg-generative-ai-learning-penalty-secondary-2026|(Strömberg, Lei, & Wu 2026)*]] shows that the learning losses from homework outsourcing go largely unnoticed because individual subject teachers and students rarely connect the decline to AI use — a gap that evidence-informed policy (e.g., weighting closed-book assessment, informing students of long-run costs, monitoring inputs rather than outputs) can address. An aspect-based [[affective-computing|sentiment analysis]] of 36 university GenAI policies across four countries found teaching statements positively framed and GenAI and ethics statements negatively framed, with no significant country effect — framing tracks the policy dimension, not the national system ([[sun-governing-genai-policy-cross-national-2026|Sun et al. (2026)]]).
 
 The inconsistency is not academic to the people enforcing it: fifteen sessional academics reported that students cannot comply with rules that differ between units, and that prevalence cannot even be estimated without clearer guidance ([[sessional-academics-contract-cheating-digital-misconduct-2026|Andriamora & Andriamora, 2026]]).
 

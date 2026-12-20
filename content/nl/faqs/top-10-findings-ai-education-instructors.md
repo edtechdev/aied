@@ -86,7 +86,7 @@ De leeftijdsgradiënt is een ontwerpsignaal voor productteams. Oefentijd is de v
 
 Zie ook: [[reducing-over-reliance|Overmatige afhankelijkheid van AI terugdringen]]
 
-**6. Huiswerkscores stegen met 18% terwijl toetsen zonder hulpmiddelen met 20% daalden ([[stromberg-generative-ai-learning-penalty-secondary-2026|Strömberg et al., 2026]]).**
+**6. Huiswerkscores stegen met 18% terwijl toetsen zonder hulpmiddelen met 20% daalden ([[stromberg-generative-ai-learning-penalty-secondary-2026|Strömberg et al., 2026*]]).**
 
 26.811 leerlingen uit de klassen 7 tot en met 12 in China, 30 maanden gevolgd, met generatieve AI die op verschillende momenten per cohort werd ingevoerd. De huiswerkscores stegen met 18% en de afrondingstijd daalde met 30%, van 64 naar 45 minuten. Maandelijkse toetsen zonder hulpmiddelen daalden binnen zes maanden met 20% van het uitgangsgemiddelde, en toelatingsexamens met hoge inzet daalden na ongeveer twee jaar met 18% tot 24%.
 

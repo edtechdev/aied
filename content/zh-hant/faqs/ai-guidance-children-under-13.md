@@ -110,7 +110,7 @@ ai_assist:
 
 ## 讓孩子自己的思考保持可見
 
-該留意的模式是產出品質上升，而無輔助的表現下降。[[stromberg-generative-ai-learning-penalty-secondary-2026|一項 26,811 名中學生的分析]]發現作業分數上升，而[[summative-assessment|閉卷考試]]分數下降，這就是為什麼建議是監控輸入而不只是成品。在小學教室裡，那意味著看著起草、說明與修改的過程，並把一份突然變得光鮮的作品當成問題，而不是成就。
+該留意的模式是產出品質上升，而無輔助的表現下降。[[stromberg-generative-ai-learning-penalty-secondary-2026|一項 26,811 名中學生的分析*]]發現作業分數上升，而[[summative-assessment|閉卷考試]]分數下降，這就是為什麼建議是監控輸入而不只是成品。在小學教室裡，那意味著看著起草、說明與修改的過程，並把一份突然變得光鮮的作品當成問題，而不是成就。
 
 小學寫作的證據支持在教學之內使用工具。[[elementary-writing-genai-systematic-review-2026|一項涵蓋 2019 至 2025 年 8 項小學寫作教學 AI 研究的系統性回顧]]發現對話式工具支持寫作練習，[[multimodal|多模態]]工具把寫作延伸到文字之外，同時結論是[[automated-assessment|自動評量]]在公平與準確上仍需[[human-in-the-loop-ai|人類監督]]。[[genai-writing-program-primary-l2-motivation-engagement|一項為期九週、GenAI 支持的意見寫作課程]]在 301 名五年級與六年級學生身上，提升了理想寫作自我與學業韌性，也拉高了行為與情緒投入。它沒有推動成長心態、認知或[[metacognition|後設認知]]投入，也沒有推動組織，而作者點名了風險：過度依賴、尋求捷徑與自我監控減弱。
 

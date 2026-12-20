@@ -58,7 +58,7 @@ connected_articles: [absent-cognitive-baseline-2026, ai-assisted-collaborative-l
 
 ## AI時代の測定問題
 
-このナレッジベースの学習成果研究の中心的テーマは、**生成AIが学習成果を生じさせずに目に見える成績を膨らませうる**——そして、それが見えるかどうかはアウトカム指標の選択によって決まる、というものです。[[generative-ai-reduced-study-time-math|研究]]と[[stromberg-generative-ai-learning-penalty-secondary-2026|大規模な現場データ]]は鋭い乖離を示します。AI利用はAI支援の宿題における得点を改善する一方、監督下・閉書・非支援の測定における得点は*下げます*。[[genai-performance-vs-learning|成績と学習の研究]]と[[young-people-learning-generative-ai-rapid-review-2026|迅速なレビュー]]はそれゆえ、AIに支援された即時の成績と持続的な学習を区別し、非支援条件での総括的な測定([[summative-assessment|総括的評価]]を参照)を真の学習成果の信頼できる信号として扱います。
+このナレッジベースの学習成果研究の中心的テーマは、**生成AIが学習成果を生じさせずに目に見える成績を膨らませうる**——そして、それが見えるかどうかはアウトカム指標の選択によって決まる、というものです。[[generative-ai-reduced-study-time-math|研究]]と[[stromberg-generative-ai-learning-penalty-secondary-2026|大規模な現場データ*]]は鋭い乖離を示します。AI利用はAI支援の宿題における得点を改善する一方、監督下・閉書・非支援の測定における得点は*下げます*。[[genai-performance-vs-learning|成績と学習の研究]]と[[young-people-learning-generative-ai-rapid-review-2026|迅速なレビュー]]はそれゆえ、AIに支援された即時の成績と持続的な学習を区別し、非支援条件での総括的な測定([[summative-assessment|総括的評価]]を参照)を真の学習成果の信頼できる信号として扱います。
 
 基準線もまた膨らみうる。39 問の[[physics-education|物理]]の事前テストでは、正答が 2024 年秋から最大 36% 増加し——平均ではおよそ 15%——道具が誤って答えた問題では減少した。したがって事前／事後の比較は、教授が生み出していない伸びを記録しうる（[[smith-online-pretests-generative-ai-physics-2026|Smith et al., 2026]]）。出発点を固定する事前テストには、事後テストと同じ非支援の条件が必要である。
 
@@ -99,7 +99,7 @@ connected_articles: [absent-cognitive-baseline-2026, ai-assisted-collaborative-l
 **負の効果(AIは学習を減らしたり、改善しそこなったりしうる):**
 - **無防備なAIは学習を害しうる。** PNASのガードレールRCT([[generative-ai-guardrails-harm-learning|Bastani, 2025]])は、ガードレールのないChatGPT風のチューターが支援された練習を+48%増やした一方、非支援の試験得点を−17%*下げた*ことを見出しました。[[guardrails|ガードレール]]は害を解消しました。
 - **速い完遂は学習と等しくない。** [[generative-ai-reduced-study-time-math|GenAIは数学の問題にかかる学習時間]]を、そしてそれらが築く知識を減らしました。[[genai-performance-vs-learning|成績と学習の研究]]は、AIがAI支援の成績を膨らませる一方、監督下・閉書・非支援の得点を下げることを示します。
-- **宿題の外部委託は学習を害する。** [[stromberg-generative-ai-learning-penalty-secondary-2026|現場データ]]は、学生が宿題を外部委託するときに生成AIによる学習の損失が生じることを示します。
+- **宿題の外部委託は学習を害する。** [[stromberg-generative-ai-learning-penalty-secondary-2026|現場データ*]]は、学生が宿題を外部委託するときに生成AIによる学習の損失が生じることを示します。
 - **[[llm|大規模言語モデル（LLM）]]への依存は低い成績と相関する。** [[jost-llm-programming-education-learning-outcomes|Joštら]]は、コード生成(rho = −0.305)とデバッグ(rho = −0.360)のためのLLM利用と最終成績の間に有意な負の相関を見出しました。
 - **AIは一部の人々にとって[[teacher-role|教授]]と達成を害しうる。** [[genai-can-harm-teaching-rct-2026|教師向けGenAIのRCT]]は、中央値以下の教師の教える学生が地盤を失った(−0.129 SD)ことを見出しました。
 - **ヒントの乱用はより少ない学習と相関する。** [[lak2026-hint-button-unproductive-use|ヒントボタン研究]]は、生産的でなく使われたヒントが多いほど、学習が少ないことと相関することを示します。
@@ -158,7 +158,7 @@ connected_articles: [absent-cognitive-baseline-2026, ai-assisted-collaborative-l
 
 ## 実践への含意
 
-**「点数が上がったのだから、その介入は学習を生み出した。」** これは回避すべき定義上の誤りであり、現場のデータは両方の向きを同時に示している。すなわち、AIの使用はAI支援を受けた宿題では点数を向上させる一方で、監督下・持ち込み不可・支援なしの測定では点数を*下げる*([[generative-ai-reduced-study-time-math|Rismanchian et al. (2026)]]; [[stromberg-generative-ai-learning-penalty-secondary-2026|Strömberg et al. (2026)]])。この得点のインフレが見えるかどうかは測定の選択によって決まるため、AI使用が許可された課題での得点向上は課題遂行についての主張であって、[[genai-performance-vs-learning|学習]]についての主張ではない。
+**「点数が上がったのだから、その介入は学習を生み出した。」** これは回避すべき定義上の誤りであり、現場のデータは両方の向きを同時に示している。すなわち、AIの使用はAI支援を受けた宿題では点数を向上させる一方で、監督下・持ち込み不可・支援なしの測定では点数を*下げる*([[generative-ai-reduced-study-time-math|Rismanchian et al. (2026)]]; [[stromberg-generative-ai-learning-penalty-secondary-2026|Strömberg et al. (2026)*]])。この得点のインフレが見えるかどうかは測定の選択によって決まるため、AI使用が許可された課題での得点向上は課題遂行についての主張であって、[[genai-performance-vs-learning|学習]]についての主張ではない。
 
 **「メタ分析がこれで決着した:効果は大きい。」** 集計の方向性と集計の大きさは別の事実であり、大きさが精査に耐えることはまれである。[[genai-meta-analysis-programming-learning|プログラミングにおけるGenAIのメタ分析]]は、大きな*生産性*の向上と並んで**有意な学習効果なし**(g ≈ 0)を見いだしている。[[burneo-can-edtech-close-learning-gaps-2026|世界銀行のメタ分析]]は、14件のRCTから191の効果量をプールし、適応型およびAI対応EdTechについて~0.125 sdと推定している。教育RCTの中央値と比べれば遜色ない水準だが、**生成AIが従来の適応型ツールに対して優位であるという結果ではない**。GPT時代の研究をカテゴリーとしての飛躍として引用することは、プールされた証拠が実際に示している内容を過大に述べている。
 

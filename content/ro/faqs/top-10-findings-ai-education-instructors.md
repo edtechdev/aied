@@ -86,7 +86,7 @@ Gradientul pe vârstă este un semnal de proiectare pentru echipele de produs. T
 
 Vezi și: [[reducing-over-reliance|Reducerea dependenței excesive de IA]]
 
-**6. Notele la teme au crescut cu 18%, în timp ce examenele cu cărțile închise au scăzut cu 20% ([[stromberg-generative-ai-learning-penalty-secondary-2026|Strömberg et al., 2026]]).**
+**6. Notele la teme au crescut cu 18%, în timp ce examenele cu cărțile închise au scăzut cu 20% ([[stromberg-generative-ai-learning-penalty-secondary-2026|Strömberg et al., 2026*]]).**
 
 26.811 elevi din clasele a 7-a până a 12-a din China, urmăriți timp de 30 de luni, cu IA generativă adoptată la momente diferite între cohorte. Notele la teme au crescut cu 18%, iar timpul de finalizare a scăzut cu 30%, de la 64 la 45 de minute. Examenele lunare cu cărțile închise au scăzut cu 20% față de media de referință în șase luni, iar examenele de admitere cu miză mare au scăzut cu 18% până la 24% după circa doi ani.
 

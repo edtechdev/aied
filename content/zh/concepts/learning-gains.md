@@ -70,7 +70,7 @@ connected_articles: [absent-cognitive-baseline-2026, ai-assisted-collaborative-l
 
 ## AI 时代的测量问题
 
-学习收益研究的一个中心主题是，**生成式 AI 能不产生学习收益而抬高表面表现**——而结果测量的选择决定了这种差距是否显现。[[generative-ai-reduced-study-time-math|研究]]与[[stromberg-generative-ai-learning-penalty-secondary-2026|大规模田野数据]]显示一个鲜明分歧：AI 使用改进 AI 辅助作业上的分数，同时*拉低*监考、闭卷、无辅助测量上的分数。[[genai-performance-vs-learning|表现对学习研究]]与[[young-people-learning-generative-ai-rapid-review-2026|快速综述]]因此区分 AI 支持的即时表现与持久学习，并把无辅助的总结性测量（见[[summative-assessment|终结性评价]]）当作真实学习收益的可靠信号。
+学习收益研究的一个中心主题是，**生成式 AI 能不产生学习收益而抬高表面表现**——而结果测量的选择决定了这种差距是否显现。[[generative-ai-reduced-study-time-math|研究]]与[[stromberg-generative-ai-learning-penalty-secondary-2026|大规模田野数据*]]显示一个鲜明分歧：AI 使用改进 AI 辅助作业上的分数，同时*拉低*监考、闭卷、无辅助测量上的分数。[[genai-performance-vs-learning|表现对学习研究]]与[[young-people-learning-generative-ai-rapid-review-2026|快速综述]]因此区分 AI 支持的即时表现与持久学习，并把无辅助的总结性测量（见[[summative-assessment|终结性评价]]）当作真实学习收益的可靠信号。
 
 基线也可能被抬高。在 39 道[[physics-education|物理]]前测题中，正确作答自 2024 年秋季起上升最多达 36%——平均约 15%——而在该工具答错的题目上则出现下降，因此前后测比较可能记录下教学从未产生的增益（[[smith-online-pretests-generative-ai-physics-2026|Smith 等人（2026）]]）。用来固定起点的前测，需要与后测相同的无辅助条件。
 
@@ -112,7 +112,7 @@ connected_articles: [absent-cognitive-baseline-2026, ai-assisted-collaborative-l
 **负效应（AI 能降低或未能改进学习）：**
 - **无保护的 AI 可能损害学习。**PNAS 护栏 RCT（[[generative-ai-guardrails-harm-learning|Bastani (2025)]]）发现，无保护的 ChatGPT 式导师把辅助练习提高 +48%，却*降低了*无辅助考试分数 −17%；[[guardrails|护栏]]消除了损害。
 - **完成快 ≠ 学习。**[[generative-ai-reduced-study-time-math|生成式 AI 减少学习时间]]于数学问题及其建立的知识；[[genai-performance-vs-learning|表现对学习研究]]显示 AI 抬高 AI 辅助表现，同时拉低监考、闭卷、无辅助分数。
-- **作业外包损害学习。**[[stromberg-generative-ai-learning-penalty-secondary-2026|田野数据]]显示学生外包作业时的生成式 AI 学习惩罚。
+- **作业外包损害学习。**[[stromberg-generative-ai-learning-penalty-secondary-2026|田野数据*]]显示学生外包作业时的生成式 AI 学习惩罚。
 - **[[llm|大语言模型（LLM）]]依赖与更低成绩相关。**[[jost-llm-programming-education-learning-outcomes|Jošt 等人]]发现，用 LLM 生成代码（rho = −0.305）与调试（rho = −0.360）与期末成绩之间显著的负相关。
 - **AI 可能损害某些人的[[teacher-role|教学]]与成就。**[[genai-can-harm-teaching-rct-2026|一项面向教师的生成式 AI RCT]]发现，中位数以下教师的学生失去阵地（−0.129 SD）。
 - **提示滥用与更少学习相关。**[[lak2026-hint-button-unproductive-use|提示按钮研究]]表明，越多地被无成效地使用的提示，与更少学习相关。
@@ -171,7 +171,7 @@ connected_articles: [absent-cognitive-baseline-2026, ai-assisted-collaborative-l
 
 ## 常见误解
 
-**"分数上升了，所以干预产生了学习。"** 这正是要避免的定义性错误，而田野数据同时显示出两个方向：使用 AI 提高了在 AI 辅助作业上的分数，却*降低*了在监考、闭卷、无辅助测量上的分数（[[generative-ai-reduced-study-time-math|Rismanchian 等（2026）]]；[[stromberg-generative-ai-learning-penalty-secondary-2026|Strömberg 等（2026）]]）。测量方式的选择决定了这种膨胀是否可见，因此在一个允许使用 AI 的任务上的增益，是关于任务表现的主张，而不是关于[[genai-performance-vs-learning|学习]]的主张。
+**"分数上升了，所以干预产生了学习。"** 这正是要避免的定义性错误，而田野数据同时显示出两个方向：使用 AI 提高了在 AI 辅助作业上的分数，却*降低*了在监考、闭卷、无辅助测量上的分数（[[generative-ai-reduced-study-time-math|Rismanchian 等（2026）]]；[[stromberg-generative-ai-learning-penalty-secondary-2026|Strömberg 等（2026）*]]）。测量方式的选择决定了这种膨胀是否可见，因此在一个允许使用 AI 的任务上的增益，是关于任务表现的主张，而不是关于[[genai-performance-vs-learning|学习]]的主张。
 
 **"元分析已经定论：效应很大。"** 聚合方向与聚合量级是两件不同的事实，而量级很少经得起细查。[[genai-meta-analysis-programming-learning|关于编程中 GenAI 的元分析]]发现了很大的*生产力*增益，同时**没有显著的学习增益**（g ≈ 0）。[[burneo-can-edtech-close-learning-gaps-2026|世界银行的元分析]]汇集了 14 项随机对照试验的 191 个效应量，估计自适应与 AI 赋能的 EdTech 约为 0.125 个标准差，相对于教育随机试验的中位数颇为可观，但**生成式 AI 相对于更早的自适应工具并无优势**。把 GPT 时代的研究援引为一次类别跃迁，夸大了合并证据所显示的内容。
 

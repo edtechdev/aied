@@ -1,7 +1,7 @@
 ---
 title: AI Ed Evaluation
 created: "2026-05-29T10:44:35-04:00"
-updated: "2026-12-17T20:22:47-05:00"
+updated: "2026-12-20T12:52:00-05:00"
 connected_podcasts: [the-leaderboard-illusion]
 connected_videos: [ai-tutor-buyers-guide]
 type: concept
@@ -110,7 +110,7 @@ AI-ed evaluation sits at the center of the methods and risks. It operationalizes
 
 ## Evaluating learning gains
 
-A central object of AI-ed evaluation is the **learning gain** — the measurable improvement in knowledge or skill an AI tool produces (see [[learning-gains|learning gains]]). Evaluating gains rigorously requires choosing the right outcome measure, because [[genai-performance-vs-learning|performance and learning diverge]]: AI can inflate immediate, AI-assisted task performance while leaving durable, unassisted learning unchanged or reduced (see [[generative-ai-reduced-study-time-math|Rismanchian et al. (2026)]], [[stromberg-generative-ai-learning-penalty-secondary-2026|Strömberg et al. (2026)]]). Effective gain evaluation therefore:
+A central object of AI-ed evaluation is the **learning gain** — the measurable improvement in knowledge or skill an AI tool produces (see [[learning-gains|learning gains]]). Evaluating gains rigorously requires choosing the right outcome measure, because [[genai-performance-vs-learning|performance and learning diverge]]: AI can inflate immediate, AI-assisted task performance while leaving durable, unassisted learning unchanged or reduced (see [[generative-ai-reduced-study-time-math|Rismanchian et al. (2026)]], [[stromberg-generative-ai-learning-penalty-secondary-2026|Strömberg et al. (2026)*]]). Effective gain evaluation therefore:
 
 - **Uses unassisted, AI-resistant outcome measures.** [[generative-ai-guardrails-harm-learning|Guardrail evidence]] and [[summative-assessment|summative-assessment research]] show that proctored, closed-book, unassisted measures — not AI-assisted homework or take-home work — reveal genuine [[learning-gains|learning gains]].
 - **Distinguishes assisted performance from durable learning.** [[genai-meta-analysis-programming-learning|Meta-analysis]] shows AI can produce large productivity gains with no significant learning gain (g ≈ 0), so evaluations must report both.

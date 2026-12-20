@@ -90,7 +90,7 @@ Gradient ya umri ni ishara ya ubunifu kwa timu za bidhaa. Muda wa mazoezi ni kig
 
 Tazama pia: [[reducing-over-reliance|Kupunguza utegemezi kupita kiasi wa AI]]
 
-**6. Alama za kazi za nyumbani zilipanda 18% wakati mitihani ya kufunga vitabu ilipungua 20% ([[stromberg-generative-ai-learning-penalty-secondary-2026|Strömberg et al., 2026]]).**
+**6. Alama za kazi za nyumbani zilipanda 18% wakati mitihani ya kufunga vitabu ilipungua 20% ([[stromberg-generative-ai-learning-penalty-secondary-2026|Strömberg et al., 2026*]]).**
 
 Wanafunzi 26,811 katika madarasa ya 7 hadi 12 nchini China, wakifuatiliwa kwa miezi 30, huku AI jenereta ikipitishwa kwa nyakati tofauti katika vikundi. Alama za kazi za nyumbani zilipanda 18% na muda wa kumaliza ulipungua 30%, kutoka dakika 64 hadi 45. Mitihani ya kila mwezi ya kufunga vitabu ilipungua 20% ya wastani wa msingi ndani ya miezi sita, na mitihani ya kuingia yenye uzito mkubwa ilipungua 18% hadi 24% baada ya takriban miaka miwili.
 

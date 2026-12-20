@@ -1,7 +1,7 @@
 ---
 title: "What Are the Top 10 Findings from AI in Education Research That Educators Should Know About?"
 created: "2026-08-24T09:42:00-04:00"
-updated: "2026-12-11T20:45:19-05:00"
+updated: "2026-12-20T12:52:00-05:00"
 type: faq
 connected_faqs: [takeaways, addressing-common-misconceptions-ai-education, does-ai-help-students-learn, reduce-ai-cheating, faculty-ai-competencies]
 weight: 100
@@ -82,7 +82,7 @@ The age gradient is a design signal for product teams. Practice time is the vari
 
 See related: [[reducing-over-reliance|Reducing over-reliance on AI]]
 
-**6. Homework scores rose 18% while closed-book exams fell 20% ([[stromberg-generative-ai-learning-penalty-secondary-2026|Strömberg et al., 2026]]).**
+**6. Homework scores rose 18% while closed-book exams fell 20% ([[stromberg-generative-ai-learning-penalty-secondary-2026|Strömberg et al., 2026*]]).**
 
 26,811 students in grades 7 to 12 in China, followed for 30 months, with generative AI adopted at different times across cohorts. Homework scores rose 18% and completion time fell 30%, from 64 to 45 minutes. Monthly closed-book exams fell 20% of the baseline mean within six months, and high-stakes entrance exams fell 18% to 24% after about two years.
 

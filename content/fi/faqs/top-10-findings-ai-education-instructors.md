@@ -86,7 +86,7 @@ Ikägradientti on suunnittelusignaali tuotetiimeille. Harjoitteluaika on muuttuj
 
 Katso myös: [[reducing-over-reliance|Tekoälyyn liiallisen tukeutumisen vähentäminen]]
 
-**6. Kotitehtävien pisteet nousivat 18% samalla kun suljetun kirjan kokeet laskivat 20% ([[stromberg-generative-ai-learning-penalty-secondary-2026|Strömberg et al., 2026]]).**
+**6. Kotitehtävien pisteet nousivat 18% samalla kun suljetun kirjan kokeet laskivat 20% ([[stromberg-generative-ai-learning-penalty-secondary-2026|Strömberg et al., 2026*]]).**
 
 26 811 opiskelijaa luokilla 7-12 Kiinassa, seurattuna 30 kuukautta, ja generatiivinen tekoäly otettiin käyttöön eri aikoina kohorteittain. Kotitehtävien pisteet nousivat 18% ja suoritusaika laski 30%, 64 minuutista 45 minuuttiin. Kuukausittaiset suljetun kirjan kokeet laskivat 20% lähtötason keskiarvosta kuuden kuukauden sisällä, ja korkean panoksen pääsykokeet laskivat 18%:sta 24%:iin noin kahden vuoden jälkeen.
 

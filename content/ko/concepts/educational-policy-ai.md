@@ -73,7 +73,7 @@ Hashem의 실천적 결론은 정책 이행에서 정책 실행(policy enactment
 
 교직원 수준의 증거는 같은 순서를 보여 줍니다. 그리스 대학 교직원 208명 가운데 대부분은 이미 교수나 평가를 바꾸었지만, 책임 있는 AI 사용에서 학생을 안내할 준비가 되었다고 느낀 이는 적었고 기관 정책에 대한 인식도 제한적이었습니다([[psaroudaki-european-ai-policy-greek-higher-ed-2026|Psaroudaki & Fragopoulou, 2026]]).
 
-[[educational-development|교육 개발]] 프로그램, [[teacher-ai-competency|교수자의 AI 역량]] 체계, [[regulation|교육에서의 AI 규제]]은 모두 일관된 정책 기초를 요구합니다. 대규모 현장 증거 [[stromberg-generative-ai-learning-penalty-secondary-2026|(Strömberg, Lei, & Wu 2026)]]는 숙제 위탁으로부터의 학습 손실이 대체로 눈에 띄지 않는다는 것을 보여 줍니다. 개별 교과 교사와 학생이 드물게 그 하락을 AI 사용에 연결하기 때문이며 — 이는 증거에 기반한 정책(예: 폐쇄책 평가에 가중치를 두고, 학생에게 장기적 비용을 알리고, 출력이 아니라 입력을 모니터링하는 것)이 다룰 수 있는 격차입니다. 네 국가 36개 대학의 생성형 AI 정책 36건에 대한 측면 기반 [[affective-computing|감정 분석]]은 교수 진술이 긍정적으로, 생성형 AI와 윤리 진술이 부정적으로 프레이밍되었으며 국가 효과는 유의미하지 않음을 발견했습니다. 프레이밍은 국가 체계가 아니라 정책 차원을 따릅니다([[sun-governing-genai-policy-cross-national-2026|Sun et al. (2026)]]).
+[[educational-development|교육 개발]] 프로그램, [[teacher-ai-competency|교수자의 AI 역량]] 체계, [[regulation|교육에서의 AI 규제]]은 모두 일관된 정책 기초를 요구합니다. 대규모 현장 증거 [[stromberg-generative-ai-learning-penalty-secondary-2026|(Strömberg, Lei, & Wu 2026)*]]는 숙제 위탁으로부터의 학습 손실이 대체로 눈에 띄지 않는다는 것을 보여 줍니다. 개별 교과 교사와 학생이 드물게 그 하락을 AI 사용에 연결하기 때문이며 — 이는 증거에 기반한 정책(예: 폐쇄책 평가에 가중치를 두고, 학생에게 장기적 비용을 알리고, 출력이 아니라 입력을 모니터링하는 것)이 다룰 수 있는 격차입니다. 네 국가 36개 대학의 생성형 AI 정책 36건에 대한 측면 기반 [[affective-computing|감정 분석]]은 교수 진술이 긍정적으로, 생성형 AI와 윤리 진술이 부정적으로 프레이밍되었으며 국가 효과는 유의미하지 않음을 발견했습니다. 프레이밍은 국가 체계가 아니라 정책 차원을 따릅니다([[sun-governing-genai-policy-cross-national-2026|Sun et al. (2026)]]).
 
 그 불일치는 그것을 집행하는 사람들에게 학술적 문제가 아닙니다. 시간제 학자 열다섯 명은 학생들이 단위마다 다른 규칙을 준수할 수 없으며, 더 명확한 지침 없이는 유행 정도조차 추정할 수 없다고 보고했습니다([[sessional-academics-contract-cheating-digital-misconduct-2026|Andriamora & Andriamora, 2026]]).
 

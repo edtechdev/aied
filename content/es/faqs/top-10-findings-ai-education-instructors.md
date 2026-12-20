@@ -94,7 +94,7 @@ El gradiente por edad es una señal de diseño para los equipos de producto. El 
 
 Ver también: [[reducing-over-reliance|Reducir la dependencia excesiva de la IA]]
 
-**6. Las notas de deberes subieron un 18% mientras los exámenes a libro cerrado cayeron un 20% ([[stromberg-generative-ai-learning-penalty-secondary-2026|Strömberg et al., 2026]]).**
+**6. Las notas de deberes subieron un 18% mientras los exámenes a libro cerrado cayeron un 20% ([[stromberg-generative-ai-learning-penalty-secondary-2026|Strömberg et al., 2026*]]).**
 
 26.811 estudiantes de 7.º a 12.º curso en China, seguidos durante 30 meses, con la IA generativa adoptada en momentos distintos según la cohorte. Las notas de deberes subieron un 18% y el tiempo de finalización cayó un 30%, de 64 a 45 minutos. Los exámenes mensuales a libro cerrado cayeron un 20% de la media de referencia en seis meses, y los exámenes de acceso de alta exigencia cayeron entre un 18% y un 24% tras unos dos años.
 

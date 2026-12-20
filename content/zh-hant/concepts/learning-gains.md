@@ -57,7 +57,7 @@ connected_articles: [absent-cognitive-baseline-2026, ai-assisted-collaborative-l
 
 ## AI 時代的測量難題
 
-學習成效研究的一個核心主題是：**生成式 AI 可以膨脹表面的表現，卻不產生學習成效**——而結果指標的選擇，決定了這個落差是否會顯現。[[generative-ai-reduced-study-time-math|研究]]與[[stromberg-generative-ai-learning-penalty-secondary-2026|大規模實地資料]]顯示出鮮明的分歧：使用 AI 提高了 AI 輔助作業的分數，卻*降低*了在監考、閉卷、無輔助情境下的分數。因此，[[genai-performance-vs-learning|表現與學習之別的研究]]與[[young-people-learning-generative-ai-rapid-review-2026|快速綜述]]區分即時的 AI 輔助表現與持久的學習，並把無輔助的總結性指標（見[[summative-assessment|總結性評量]]）視為真實學習成效的可靠訊號。
+學習成效研究的一個核心主題是：**生成式 AI 可以膨脹表面的表現，卻不產生學習成效**——而結果指標的選擇，決定了這個落差是否會顯現。[[generative-ai-reduced-study-time-math|研究]]與[[stromberg-generative-ai-learning-penalty-secondary-2026|大規模實地資料*]]顯示出鮮明的分歧：使用 AI 提高了 AI 輔助作業的分數，卻*降低*了在監考、閉卷、無輔助情境下的分數。因此，[[genai-performance-vs-learning|表現與學習之別的研究]]與[[young-people-learning-generative-ai-rapid-review-2026|快速綜述]]區分即時的 AI 輔助表現與持久的學習，並把無輔助的總結性指標（見[[summative-assessment|總結性評量]]）視為真實學習成效的可靠訊號。
 
 基線同樣可能被膨脹。在 39 道[[physics-education|物理]]前測題目中，自 2024 年秋季以來正確作答最多上升 36%——平均約 15%——而在工具答錯的題目上則出現下降，因此前後測比較可能記錄到教學從未產生的成效（[[smith-online-pretests-generative-ai-physics-2026|Smith 等人，2026]]）。用來固定起點的前測，需要與後測相同的無輔助條件。
 
@@ -98,7 +98,7 @@ connected_articles: [absent-cognitive-baseline-2026, ai-assisted-collaborative-l
 **負向效果（AI 可能降低學習或無法改善學習）：**
 - **毫無防護的 AI 可能傷害學習。** PNAS 的護欄隨機對照試驗（[[generative-ai-guardrails-harm-learning|Bastani 等人（2025）]]）發現，無防護的 ChatGPT 式家教讓有輔助的練習提升 +48%，卻*降低*了無輔助考試分數 −17%；[[guardrails|護欄]]消除了這項傷害。
 - **完成得更快不等於學得更多。** [[generative-ai-reduced-study-time-math|生成式 AI 縮短了]]學生花在數學問題及其所建立知識上的研讀時間；[[genai-performance-vs-learning|表現與學習之別的研究]]顯示，AI 膨脹了 AI 輔助下的表現，同時壓低了監考、閉卷、無輔助情境下的分數。
-- **把作業外包會傷害學習。** [[stromberg-generative-ai-learning-penalty-secondary-2026|實地資料]]顯示，當學生把作業外包時，生成式 AI 會帶來學習懲罰。
+- **把作業外包會傷害學習。** [[stromberg-generative-ai-learning-penalty-secondary-2026|實地資料*]]顯示，當學生把作業外包時，生成式 AI 會帶來學習懲罰。
 - **[[llm|LLM]] 依賴與較低成績相關。** [[jost-llm-programming-education-learning-outcomes|Jošt 等人]]發現「以 LLM 生成程式碼」（rho = −0.305）與「以 LLM 除錯」（rho = −0.360）兩者都與期末成績呈顯著負相關。
 - **AI 可能傷害某些人的[[teacher-role|教學]]與成就。** [[genai-can-harm-teaching-rct-2026|一項以教師為對象的生成式 AI 隨機對照試驗]]發現，成績低於中位數的教師，其學生成績退步（−0.129 SD）。
 - **濫用提示與較少的學習相關。** [[lak2026-hint-button-unproductive-use|提示按鈕研究]]顯示，提示越多、且以無生產力的方式使用，與學習越少相關。
@@ -157,7 +157,7 @@ connected_articles: [absent-cognitive-baseline-2026, ai-assisted-collaborative-l
 
 ## 常見誤解
 
-**「分數上升了，所以這項介入產生了學習。」** 這是必須避免的定義性錯誤，而實地資料同時顯示了兩個方向：使用 AI 提高了 AI 輔助作業的分數，卻*降低*了在監考、閉卷、無輔助情境下的分數（[[generative-ai-reduced-study-time-math|Rismanchian 等人（2026）]]；[[stromberg-generative-ai-learning-penalty-secondary-2026|Strömberg 等人（2026）]]）。指標的選擇決定了膨脹是否看得見，因此在一項允許使用 AI 的任務上取得的成效，是關於任務表現的宣稱，而不是關於[[genai-performance-vs-learning|學習]]的宣稱。
+**「分數上升了，所以這項介入產生了學習。」** 這是必須避免的定義性錯誤，而實地資料同時顯示了兩個方向：使用 AI 提高了 AI 輔助作業的分數，卻*降低*了在監考、閉卷、無輔助情境下的分數（[[generative-ai-reduced-study-time-math|Rismanchian 等人（2026）]]；[[stromberg-generative-ai-learning-penalty-secondary-2026|Strömberg 等人（2026）*]]）。指標的選擇決定了膨脹是否看得見，因此在一項允許使用 AI 的任務上取得的成效，是關於任務表現的宣稱，而不是關於[[genai-performance-vs-learning|學習]]的宣稱。
 
 **「統合分析已經定論：效果很大。」** 彙整的方向與彙整的幅度是兩件不同的事實，而幅度很少經得起檢視。[[genai-meta-analysis-programming-learning|生成式 AI 在程式設計中的統合分析]]發現大幅的*生產力*成效，同時**沒有顯著的學習成效**（g ≈ 0）。[[burneo-can-edtech-close-learning-gaps-2026|世界銀行統合分析]]彙整 14 項隨機對照試驗的 191 個效果量，估計自適性與 AI 賦能的教育科技約為 0.125 sd——相對於教育類隨機對照試驗的中位數算是可觀，但**生成式 AI 相較於較早的自適性工具並無優勢**。把 GPT 時代的研究引用為一種類別上的躍進，誇大了彙整證據所顯示的內容。
 

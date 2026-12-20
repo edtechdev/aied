@@ -82,7 +82,7 @@ Kecerunan umur itu ialah isyarat reka bentuk bagi pasukan produk. Masa latihan i
 
 Lihat juga: [[reducing-over-reliance|Mengurangkan kebergantungan berlebihan pada AI]]
 
-**6. Skor kerja rumah meningkat 18% manakala peperiksaan buku tertutup menurun 20% ([[stromberg-generative-ai-learning-penalty-secondary-2026|Strömberg et al., 2026]]).**
+**6. Skor kerja rumah meningkat 18% manakala peperiksaan buku tertutup menurun 20% ([[stromberg-generative-ai-learning-penalty-secondary-2026|Strömberg et al., 2026*]]).**
 
 26,811 pelajar dalam gred 7 hingga 12 di China, diikuti selama 30 bulan, dengan AI generatif diterima pakai pada masa yang berbeza merentas kohort. Skor kerja rumah meningkat 18% dan masa penyiapan menurun 30%, daripada 64 kepada 45 minit. Peperiksaan buku tertutup bulanan menurun 20% daripada min garis dasar dalam tempoh enam bulan, dan peperiksaan kemasukan berisiko tinggi menurun 18% hingga 24% selepas kira-kira dua tahun.
 

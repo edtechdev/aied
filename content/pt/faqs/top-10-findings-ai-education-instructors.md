@@ -90,7 +90,7 @@ O gradiente por idade é um sinal de desenho para as equipes de produto. O tempo
 
 Ver também: [[reducing-over-reliance|Reduzir a dependência excessiva da IA]]
 
-**6. As notas dos trabalhos de casa subiram 18% enquanto os exames sem consulta caíram 20% ([[stromberg-generative-ai-learning-penalty-secondary-2026|Strömberg et al., 2026]]).**
+**6. As notas dos trabalhos de casa subiram 18% enquanto os exames sem consulta caíram 20% ([[stromberg-generative-ai-learning-penalty-secondary-2026|Strömberg et al., 2026*]]).**
 
 26.811 estudantes do 7º ao 12º ano na China, acompanhados durante 30 meses, com a IA generativa adotada em momentos diferentes entre coortes. As notas dos trabalhos de casa subiram 18% e o tempo de conclusão caiu 30%, de 64 para 45 minutos. Os exames mensais sem consulta caíram 20% da média de base em seis meses, e os exames de admissão de alto risco caíram 18% a 24% após cerca de dois anos.
 

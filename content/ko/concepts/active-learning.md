@@ -86,7 +86,7 @@ AI가 가능하게 하는 능동적 학습은 여러 형태로 나타납니다. 
 
 능동적 학습은 [[collaborative-learning|협력 학습]](능동적 학습의 많은 부분이 사회적이다), [[learning-by-teaching|가르치며 배우기]](타인에게 설명하는 것은 극대로 능동적이다), [[project-based-learning|프로젝트 기반 학습]]과 [[experiential-learning|경험 학습]](진정한 맥락에서 행함으로써 배우기), [[embodied-learning|구현된 학습]](신체적 참여), [[game-based-learning|게임 기반 학습]], 그리고 [[simulation|모의]]와 깊이 연결됩니다. 그것은 [[scaffolding|스캐폴딩]]과 적시의 [[feedback|피드백]]에 의존하며, AI가 노력을 대체할 때 [[cognitive-offloading|과잉 의존]]에 의해 위협받습니다. [[constructivist|구성주의]]와 [[learning-theories|학습 이론]]에 뿌리를 두어, [[higher-ed|고등 교육]], [[k-12]], [[stem-education|STEM 교육]]에 걸칩니다.
 
-능동적 학습은 AI 시대의 [[learning-gains|학습 향상]]에 가장 강한 지렛대 중 하나입니다. 능동적 전략이 노력 있는 행함을 통해 이해를 쌓기 때문에, 그것들은 AI가 회로를 단락시키는 데 가장 견고합니다 — 그리고 증거는 그 노력을 보존하는 것이 지속적인 학습을 보호하는 반면, AI가 그것을 흡수하게 두는 것은 그것을 침식함을 보여줍니다([[generative-ai-reduced-study-time-math|줄어든 학습 시간]], [[stromberg-generative-ai-learning-penalty-secondary-2026|학습 페널티]], [[lak2026-hint-button-unproductive-use|힌트 남용]]). 능동적 학습 설계를 무보조 결과에 대한 [[learning-gains|측정된 향상]]과 짝짓는 [[teacher-role|교수자]]는 AI 지원 활동이 실제로 학습을 개선했는지에 대해 가장 명확한 그림을 얻습니다.
+능동적 학습은 AI 시대의 [[learning-gains|학습 향상]]에 가장 강한 지렛대 중 하나입니다. 능동적 전략이 노력 있는 행함을 통해 이해를 쌓기 때문에, 그것들은 AI가 회로를 단락시키는 데 가장 견고합니다 — 그리고 증거는 그 노력을 보존하는 것이 지속적인 학습을 보호하는 반면, AI가 그것을 흡수하게 두는 것은 그것을 침식함을 보여줍니다([[generative-ai-reduced-study-time-math|줄어든 학습 시간]], [[stromberg-generative-ai-learning-penalty-secondary-2026|학습 페널티*]], [[lak2026-hint-button-unproductive-use|힌트 남용]]). 능동적 학습 설계를 무보조 결과에 대한 [[learning-gains|측정된 향상]]과 짝짓는 [[teacher-role|교수자]]는 AI 지원 활동이 실제로 학습을 개선했는지에 대해 가장 명확한 그림을 얻습니다.
 
 ## 흔한 오해
 

@@ -98,7 +98,7 @@ AI教育の評価は、知識ベースの方法とリスクの中心に位置し
 
 ## 学習の伸びを評価する
 
-AI教育の評価の中心的な対象は、**学習の伸び（learning gain）** — AIツールが生み出す知識やスキルの測定可能な改善 — です（[[learning-gains|学習の伸び]]参照）。伸びを厳密に評価するには、適切な成果測定の選択が必要です。なぜなら、[[genai-performance-vs-learning|パフォーマンスと学習は乖離する]]からです。AIは、即時のAI支援タスクパフォーマンスを膨らませながら、永続的で支援のない学習は不変か減少させることがあります（[[generative-ai-reduced-study-time-math|Rismanchian (2026)]]、[[stromberg-generative-ai-learning-penalty-secondary-2026|Strömberg (2026)]]参照）。効果的な伸びの評価はしたがって：
+AI教育の評価の中心的な対象は、**学習の伸び（learning gain）** — AIツールが生み出す知識やスキルの測定可能な改善 — です（[[learning-gains|学習の伸び]]参照）。伸びを厳密に評価するには、適切な成果測定の選択が必要です。なぜなら、[[genai-performance-vs-learning|パフォーマンスと学習は乖離する]]からです。AIは、即時のAI支援タスクパフォーマンスを膨らませながら、永続的で支援のない学習は不変か減少させることがあります（[[generative-ai-reduced-study-time-math|Rismanchian (2026)]]、[[stromberg-generative-ai-learning-penalty-secondary-2026|Strömberg (2026)*]]参照）。効果的な伸びの評価はしたがって：
 
 - **支援のない、AIに強い成果測定を用いる。** [[generative-ai-guardrails-harm-learning|ガードレールの証拠]]と[[summative-assessment|総括的評価の研究]]は、AI支援の宿題や持ち帰り課題ではなく、監督下・閉書・支援のない測定が真の[[learning-gains|学習の伸び]]を明らかにすることを示しています。
 - **支援されたパフォーマンスと永続的な学習を区別する。** [[genai-meta-analysis-programming-learning|メタ分析]]は、AIが大きな生産性向上を学習の有意な伸びなしに生みうること（g ≈ 0）を示しています。したがって評価は両方を報告しなければなりません。

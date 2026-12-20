@@ -39,7 +39,7 @@ connected_articles: [ai-connectedness-adolescent-mental-health-2026, paratutor-p
 ## 值得思考的问题
 
 - [[paratutor-parent-child-tutoring|Luo 等人（2026）]]发现，通用[[llm|大语言模型（LLM）]]辅助削弱了家长的辅导角色，而角色分离的界面则保留了它。如果你在设计一款供家长与孩子共同使用的工具，你会保护家长免受什么，又会把什么交给他们？
-- 在[[stromberg-generative-ai-learning-penalty-secondary-2026|Strömberg、Lei 和 Wu（2026）]]的数据中，六个月之内作业分数上升 18%，而[[summative-assessment|闭卷考试]]分数下降 20%。家长在家里实际看到的是什么，他们需要被告知什么才能注意到这一差别？
+- 在[[stromberg-generative-ai-learning-penalty-secondary-2026|Strömberg、Lei 和 Wu（2026）*]]的数据中，六个月之内作业分数上升 18%，而[[summative-assessment|闭卷考试]]分数下降 20%。家长在家里实际看到的是什么，他们需要被告知什么才能注意到这一差别？
 - [[k12-teachers-ai-companion-literacy-2026|Xiao 等人（2026）]]发现，教师把家长视为对孩子与 AI 伙伴关系负主要责任的一方，同时又把同样的家长描述为不知情或不堪重负。这样的责任分配是否合理，要让它成为现实又需要什么？
 - [[virtual-tutoring-computer-assisted-learning-takeup-2026|Oreopoulos、Dong 和 Low（2026）]]通过取消面向家庭的文书工作，几乎将首次到课率提高了一倍。在你自己所在的学校或项目里，面向家庭的流程中哪些部分是为家庭的利益而存在，哪些是为机构的利益而存在？
 - [[family-school-autonomy-support-genai-2026|Fan、Li 和 Zhang（2026）]]把家校协同当作一个未经检验的假设，而非既定做法。如果它从未被检验过，你学校目前给家长的建议建立在什么证据之上？
@@ -75,7 +75,7 @@ connected_articles: [ai-connectedness-adolescent-mental-health-2026, paratutor-p
 
 [[family-school-autonomy-support-genai-2026|Fan、Li 和 Zhang（2026）]]把协同问题讲得明确。在梳理指导性文献时，他们指出，这些文献把风险管理推给家庭和学校，同时却把二者的协同当作既定事实；他们将相互竞争的三种模型形式化——附加式、协同式与补偿式——并指出，多数指导所内含的协同式版本没有任何支持证据。他们提出的检验是一项因子试验，对比纯家庭、纯学校、协同式与常规做法的指导。在家庭一侧，他们沿用[[self-determination-theory|自我决定理论]]中区分依赖式卸载（核心思维被外包）与自主式卸载（AI 提供[[scaffolding|脚手架]]而[[learners|学习者]]保留认识论上的[[agency|学习者自主性]]）的区分；两种情况下的即时表现完全相同，这正是家长难以察觉适应不良使用的原因。
 
-同样的不可见性也出现在成绩数据中。[[stromberg-generative-ai-learning-penalty-secondary-2026|Strömberg、Lei 和 Wu（2026）]]追踪了 26,811 名 7–12 年级中国中学生，历时 30 个月，发现[[generative-ai|生成式 AI]]的采用使作业分数提高 18%、完成时间缩短 30%，同时在六个月内使闭卷考试成绩下降 20%，入学考试分数的下降 18% 与 24% 只在约两年后才显现。约 81% 的使用者表现出作业外包模式，而花在作业上的时间与非使用者相当的 AI 使用者，其考试成绩与非使用者相近。作者的建议是向孩子周围的成年人发出的：监测作业时间和精力这类投入，而不是作业分数这类产出。他们提醒，更密切的家长监测本身正是区分非外包组的那些不可观测因素之一。
+同样的不可见性也出现在成绩数据中。[[stromberg-generative-ai-learning-penalty-secondary-2026|Strömberg、Lei 和 Wu（2026）*]]追踪了 26,811 名 7–12 年级中国中学生，历时 30 个月，发现[[generative-ai|生成式 AI]]的采用使作业分数提高 18%、完成时间缩短 30%，同时在六个月内使闭卷考试成绩下降 20%，入学考试分数的下降 18% 与 24% 只在约两年后才显现。约 81% 的使用者表现出作业外包模式，而花在作业上的时间与非使用者相当的 AI 使用者，其考试成绩与非使用者相近。作者的建议是向孩子周围的成年人发出的：监测作业时间和精力这类投入，而不是作业分数这类产出。他们提醒，更密切的家长监测本身正是区分非外包组的那些不可观测因素之一。
 
 ## 家长自身的 AI 素养与参与
 
@@ -123,6 +123,6 @@ connected_articles: [ai-connectedness-adolescent-mental-health-2026, paratutor-p
 
 **“围绕 GenAI 的家校协同已是成熟做法。”** [[family-school-autonomy-support-genai-2026|Fan、Li 与 Zhang（2026）]] 把它当作**未经检验的假设**，而不是成熟做法。项目正建立在文献尚未检验的假定之上，在把一个项目当作循证实践采用之前，这一点值得知道。
 
-**“如果 AI 正在损害孩子的学习，家长会察觉。”** 他们恰恰是最难察觉的人。在 [[stromberg-generative-ai-learning-penalty-secondary-2026|Strömberg、Lei 与 Wu（2026）]] 的数据中，作业分数在六个月内上升了 **18%**，而 [[summative-assessment|闭卷考试]] 分数下降了 **20%**，在家中可见的正是那个上升的数字。看着作业的家长看到的是进步，而持久的结果在下降。
+**“如果 AI 正在损害孩子的学习，家长会察觉。”** 他们恰恰是最难察觉的人。在 [[stromberg-generative-ai-learning-penalty-secondary-2026|Strömberg、Lei 与 Wu（2026）*]] 的数据中，作业分数在六个月内上升了 **18%**，而 [[summative-assessment|闭卷考试]] 分数下降了 **20%**，在家中可见的正是那个上升的数字。看着作业的家长看到的是进步，而持久的结果在下降。
 
 **“家中的 AI 使用是一个家长许可问题。”** 它是素养与倡导问题。家长自身的 AI 素养决定了他们能对学校配发的工具提出什么质询，而家庭之间的接入不平等决定了哪些孩子能获得成人的中介。

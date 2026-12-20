@@ -98,7 +98,7 @@ Le gradient par âge est un signal de conception pour les équipes produit. Le t
 
 Voir aussi : [[reducing-over-reliance|Réduire la dépendance excessive à l'IA]]
 
-**6. Les notes de devoirs ont augmenté de 18% tandis que les examens à livre fermé ont chuté de 20% ([[stromberg-generative-ai-learning-penalty-secondary-2026|Strömberg et coll., 2026]]).**
+**6. Les notes de devoirs ont augmenté de 18% tandis que les examens à livre fermé ont chuté de 20% ([[stromberg-generative-ai-learning-penalty-secondary-2026|Strömberg et coll., 2026*]]).**
 
 26,811 élèves de la 7e à la 12e année en Chine, suivis pendant 30 mois, avec une adoption de l'IA générative à des moments différents selon les cohortes. Les notes de devoirs ont augmenté de 18% et le temps d'achèvement a chuté de 30%, de 64 à 45 minutes. Les examens mensuels à livre fermé ont chuté de 20% de la moyenne de référence en six mois, et les examens d'entrée à enjeux élevés de 18% à 24% après environ deux ans.
 

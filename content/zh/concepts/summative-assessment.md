@@ -73,14 +73,14 @@ connected_articles: [llm-grading-assistants-public-health-2026, academic-dishone
 抗 AI 的形式守住的是分数，而不是重新思考分数本身：监考考试与口试稳定既有的价值与实践，因此改革止步于成绩单，而非止于分数所代表的东西（[[nieminen-grading-assessment-reform-2026|Nieminen 等（2026）]]）。
 
 - **[[oral-assessment|口试]]与口头评价。**[[fenton-oral-exams-ai-authentic-assessment-2025|Fenton（2025）]]论证口试是一种低技术、天生抗 AI 的终结性形式：它实时的、互动式的对话测试理解、[[critical-thinking|批判性思维]]和推理而非记忆，阻止学生用 AI 生成并背诵答案，并呼应专业实践。[[socratic-tests-conversational-assessment|苏格拉底式测验]]和[[code-review-genai-cs1|代码评审访谈]]把它延伸到动态、对话式和访谈式的终结性评价。
-- **闭卷、监考、无辅助的测量。**[[generative-ai-reduced-study-time-math|证据]]和[[stromberg-generative-ai-learning-penalty-secondary-2026|大规模现场数据]]显示，在学生使用 AI 时，监考的闭卷考试——而非被抬高的作业或居家作业——才是真实学习的可靠信号。[[responsible-assessment-ai-era-stanford-2026|负责任评价]]框架把这些无辅助测量嵌入以效度驱动的重新设计之中。考试留在线上时，[[remote-proctoring|远程监考]]接替这一角色，而本语料库对自动监考的两篇综述发现了[[privacy|隐私]]和[[bias-mitigation|公平]]关切与检测收益并存（[[automated-online-exam-proctoring-decade-review-2026|Malhotra and Chhabra (2026)]]、[[academic-dishonesty-automated-proctoring-ai-2026|Malhotra and Chhabra (2026)]]）。
+- **闭卷、监考、无辅助的测量。**[[generative-ai-reduced-study-time-math|证据]]和[[stromberg-generative-ai-learning-penalty-secondary-2026|大规模现场数据*]]显示，在学生使用 AI 时，监考的闭卷考试——而非被抬高的作业或居家作业——才是真实学习的可靠信号。[[responsible-assessment-ai-era-stanford-2026|负责任评价]]框架把这些无辅助测量嵌入以效度驱动的重新设计之中。考试留在线上时，[[remote-proctoring|远程监考]]接替这一角色，而本语料库对自动监考的两篇综述发现了[[privacy|隐私]]和[[bias-mitigation|公平]]关切与检测收益并存（[[automated-online-exam-proctoring-decade-review-2026|Malhotra and Chhabra (2026)]]、[[academic-dishonesty-automated-proctoring-ai-2026|Malhotra and Chhabra (2026)]]）。
 - 对话式考官也被尝试用于终结性角色，而运行它并不等于检验它。运行练习对话的那个扎根于课程的机器人，参加了一场十五题的模拟考试，题目从评分规则中抽取并移除了考试题，仅由六名学生在正式考试之后参加，不产生任何后果，且无论表现如何都支付 50 欧元代金券。该场次的人工评分与考试的相关为 ρ = −0.14——一个六例的零结果，无法与任一方向的中等关联区分开。那是零利害下的可行性与等级一致性，而不是正式记录的分数（[[shingjergji-automatic-conversational-assessment-2026|Shingjergji 等人，2026]]）。
 
 - **把一个脆弱任务与一个确认性孪生任务配对。**[[roe-assessment-twins-2026|Roe、Perkins 与 Giray（2026）]]保留一个 GenAI 脆弱的任务以保其学习价值，但给它配上一个评价同样结果的第二个任务，通过确认阈值或权重使分数相互依赖，让孪生任务为结果作认证。
 
 ## 高风险与标准化的终结性评价
 
-高风险终结性评价——入学考试、标准化测试和认证——承载着超比例的后果，是 AI 时代关切的焦点。[[stromberg-generative-ai-learning-penalty-secondary-2026|生成式 AI 学习惩罚研究]]测量了[[k-12|高中]]（中考）和大学（高考）入学考试上的结果，发现长期使用 AI 后入学考试成绩下降 18–24%。[[brcic-effortless-trap-productive-struggle-2026|Effortless Trap]]和[[genai-performance-vs-learning|表现对学习的研究]]警告说，AI 辅助任务上的增益不会[[transfer-of-learning|迁移]]到无辅助的高风险测量上。
+高风险终结性评价——入学考试、标准化测试和认证——承载着超比例的后果，是 AI 时代关切的焦点。[[stromberg-generative-ai-learning-penalty-secondary-2026|生成式 AI 学习惩罚研究*]]测量了[[k-12|高中]]（中考）和大学（高考）入学考试上的结果，发现长期使用 AI 后入学考试成绩下降 18–24%。[[brcic-effortless-trap-productive-struggle-2026|Effortless Trap]]和[[genai-performance-vs-learning|表现对学习的研究]]警告说，AI 辅助任务上的增益不会[[transfer-of-learning|迁移]]到无辅助的高风险测量上。
 
 ## AI 时代的终结性对形成性
 

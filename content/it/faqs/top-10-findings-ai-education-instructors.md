@@ -90,7 +90,7 @@ Il gradiente per età è un segnale di design per i team di prodotto. Il tempo d
 
 Vedi anche: [[reducing-over-reliance|Ridurre la dipendenza eccessiva dall'IA]]
 
-**6. I voti dei compiti sono saliti del 18% mentre gli esami a libro chiuso sono calati del 20% ([[stromberg-generative-ai-learning-penalty-secondary-2026|Strömberg et al., 2026]]).**
+**6. I voti dei compiti sono saliti del 18% mentre gli esami a libro chiuso sono calati del 20% ([[stromberg-generative-ai-learning-penalty-secondary-2026|Strömberg et al., 2026*]]).**
 
 26.811 studenti dalla classe 7 alla 12 in Cina, seguiti per 30 mesi, con l'IA generativa adottata in momenti diversi tra le coorti. I punteggi dei compiti sono saliti del 18% e il tempo di completamento è calato del 30%, da 64 a 45 minuti. Gli esami mensili a libro chiuso sono calati del 20% della media di base entro sei mesi, e gli esami di ammissione ad alta posta sono calati dal 18% al 24% dopo circa due anni.
 

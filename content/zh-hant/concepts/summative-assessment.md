@@ -62,14 +62,14 @@ connected_articles: [llm-grading-assistants-public-health-2026, academic-dishone
 抗 AI 的形式是在捍衛成績，而不是重新思考它：監考的考試與口試穩定既有的價值與實務，因此改革停在成績單上，而未觸及成績所代表的東西（[[nieminen-grading-assessment-reform-2026|Nieminen 等人（2026）]]）。
 
 - **[[oral-assessment|口試]]與口頭評量。** [[fenton-oral-exams-ai-authentic-assessment-2025|Fenton（2025）]] 主張，口試是一種低科技、本質上抗 AI 的總結性形式：它即時、互動的對話測驗的是理解、[[critical-thinking|批判性思考]]與推理，而非記憶；它防止學生用 AI 生成並背誦答案，也貼近專業實務。[[socratic-tests-conversational-assessment|蘇格拉底式測驗]]與[[code-review-genai-cs1|程式碼審查面談]]把這一點延伸到動態、對話式與面談式的總結性評量。
-- **閉卷、監考、無輔助的測量。** [[generative-ai-reduced-study-time-math|證據]]與[[stromberg-generative-ai-learning-penalty-secondary-2026|大規模田野資料]]顯示，在學生使用 AI 時，監考的閉卷考試——而非被膨脹的作業或帶回家作業——才是實際學習的可靠訊號。[[responsible-assessment-ai-era-stanford-2026|負責任的評量]]架構把這些無輔助的測量嵌入以效度為驅動的重新設計之中。若考試仍在線上進行，[[remote-proctoring|遠端監考]]便接下這個角色，而兩篇關於自動監考的綜述在偵測能力的進展之外，也發現[[privacy|隱私]]與[[bias-mitigation|公平性]]的顧慮（[[automated-online-exam-proctoring-decade-review-2026|Malhotra 等人（2026）]]、[[academic-dishonesty-automated-proctoring-ai-2026|Malhotra 等人（2026）]]）。
+- **閉卷、監考、無輔助的測量。** [[generative-ai-reduced-study-time-math|證據]]與[[stromberg-generative-ai-learning-penalty-secondary-2026|大規模田野資料*]]顯示，在學生使用 AI 時，監考的閉卷考試——而非被膨脹的作業或帶回家作業——才是實際學習的可靠訊號。[[responsible-assessment-ai-era-stanford-2026|負責任的評量]]架構把這些無輔助的測量嵌入以效度為驅動的重新設計之中。若考試仍在線上進行，[[remote-proctoring|遠端監考]]便接下這個角色，而兩篇關於自動監考的綜述在偵測能力的進展之外，也發現[[privacy|隱私]]與[[bias-mitigation|公平性]]的顧慮（[[automated-online-exam-proctoring-decade-review-2026|Malhotra 等人（2026）]]、[[academic-dishonesty-automated-proctoring-ai-2026|Malhotra 等人（2026）]]）。
 - 對話式考官也曾被嘗試用在總結性角色上，而實際運行它並不等同於檢驗它。同一個依據課程內容、執行練習對話的機器人，主持了一場從評分規準抽出、移除考試題目的十五題模擬測驗，僅由六位學生在正式考試之後參加，不帶任何後果，且無論表現如何都給付 50 歐元禮券。該場次由人類評分所得的分數與考試的相關為 ρ = −0.14——這個虛無結果，六個案例無法分辨它究竟是零關聯還是中等程度的關聯。那是在零利害下的可行性與排序吻合，而不是正式成績（[[shingjergji-automatic-conversational-assessment-2026|Shingjergji 等人，2026]]）。
 
 - **把脆弱的任務與一個確認性的孿生任務配對。** [[roe-assessment-twins-2026|Roe、Perkins 與 Giray（2026）]] 保留一項易受 GenAI 影響的任務以取得其學習價值，但搭配第二項評估相同成果的任務，透過確認門檻或加權使成績相互依存，讓孿生任務來認證結果。
 
 ## 高利害與標準化的總結性評量
 
-高利害的總結性評量——入學考試、標準化測驗與認證——帶有格外重大的後果，也是 AI 時代顧慮的焦點。[[stromberg-generative-ai-learning-penalty-secondary-2026|生成式 AI 學習懲罰研究]]測量了[[k-12|高中]]（Zhongkao）與大學（Gaokao）入學考試的結果，發現長期使用 AI 之後，入學考試分數下降了 18–24%。[[brcic-effortless-trap-productive-struggle-2026|《毫不費力陷阱》]]與[[genai-performance-vs-learning|表現與學習之辨的研究]]警告，在 AI 輔助任務上的增益不會[[transfer-of-learning|轉移]]到無輔助的高利害測量。
+高利害的總結性評量——入學考試、標準化測驗與認證——帶有格外重大的後果，也是 AI 時代顧慮的焦點。[[stromberg-generative-ai-learning-penalty-secondary-2026|生成式 AI 學習懲罰研究*]]測量了[[k-12|高中]]（Zhongkao）與大學（Gaokao）入學考試的結果，發現長期使用 AI 之後，入學考試分數下降了 18–24%。[[brcic-effortless-trap-productive-struggle-2026|《毫不費力陷阱》]]與[[genai-performance-vs-learning|表現與學習之辨的研究]]警告，在 AI 輔助任務上的增益不會[[transfer-of-learning|轉移]]到無輔助的高利害測量。
 
 ## AI 時代的總結性與形成性評量
 

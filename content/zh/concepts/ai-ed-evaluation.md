@@ -106,7 +106,7 @@ connected_videos: [ai-tutor-buyers-guide]
 
 ## 评价学习增益
 
-人工智能教育评价的一个中心对象是**学习增益** — 一个人工智能工具所产生的知识或技能的可测量改善（见[[learning-gains|学习收益]]）。严谨地评价增益要求选择正确的结局测量，因为[[genai-performance-vs-learning|表现与学习相分离]]：人工智能可以抬高即时的、有人工智能协助的任务表现，却让持久的、无辅助的学习不变甚至下降（见[[generative-ai-reduced-study-time-math|Rismanchian (2026)]]、[[stromberg-generative-ai-learning-penalty-secondary-2026|Strömberg (2026)]]）。因此有效的增益评价：
+人工智能教育评价的一个中心对象是**学习增益** — 一个人工智能工具所产生的知识或技能的可测量改善（见[[learning-gains|学习收益]]）。严谨地评价增益要求选择正确的结局测量，因为[[genai-performance-vs-learning|表现与学习相分离]]：人工智能可以抬高即时的、有人工智能协助的任务表现，却让持久的、无辅助的学习不变甚至下降（见[[generative-ai-reduced-study-time-math|Rismanchian (2026)]]、[[stromberg-generative-ai-learning-penalty-secondary-2026|Strömberg (2026)*]]）。因此有效的增益评价：
 
 - **使用无辅助的、抗人工智能的结局测量。** [[generative-ai-guardrails-harm-learning|护栏证据]]与[[summative-assessment|总结性评估研究]]表明，揭示真实[[learning-gains|学习增益]]的是监考的、闭卷的、无辅助的测量 — 而非有人工智能协助的作业或带回家的作业。
 - **区分有协助的表现与持久的学习。** [[genai-meta-analysis-programming-learning|元分析]]表明，人工智能可以带来巨大的生产力增益而学习增益并不显著（g ≈ 0），因此评价必须两者都报告。

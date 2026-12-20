@@ -1,7 +1,7 @@
 ---
 title: "The generative AI learning penalty: Evidence from Chinese secondary education"
 created: "2026-08-19T17:12:00-04:00"
-updated: "2026-12-16T03:20:22-05:00"
+updated: "2026-12-20T12:49:00-05:00"
 type: article
 foundations: [cognitive-offloading, reducing-ai-misuse]
 pedagogy: [active-learning]
@@ -23,8 +23,14 @@ ai_assist:
     role: revision
     date: "2026-12-16"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-20"
+    agent: hermes-agent
 ---
 > **Synthesis:** Strömberg, Lei, and Wu (2026) provide large-scale quasi-experimental evidence of a **"[[generative-ai|generative AI]] learning penalty."** Using a multi-year panel of tens of thousands of Chinese secondary students in grades 7–12, they exploit staggered generative-AI adoption in a difference-in-differences design. AI adoption raises homework scores and cuts homework completion time, but *lowers* monthly [[summative-assessment|closed-book exam]] scores within six months, and high-stakes entrance-exam scores only after about two years. The learning losses are concentrated among the large majority of AI users whose behavior indicates **homework outsourcing**; AI users who keep homework time comparable to non-users learn as efficiently.
+
+> **Availability note (2026-12-20):** This working paper is no longer available on SSRN and is currently under review. SSRN's record states that the paper is under review or has been removed at the request of the author, SSRN, or the rights holder; no public statement explaining the review has been found. Other versions remain available as a CEPR discussion paper, the authors' VoxEU column (4 September 2026), and a PDF in the NBER conference archive. An asterisk (*) after a mention of this article elsewhere on the site marks that it is currently unavailable.
 
 ## Key Findings
 - **Task productivity diverges sharply from learning:** generative AI boosts homework performance (scores +18%, completion time −30%, from 64 to 45 min) while *reducing* closed-book exam performance (−20% of baseline mean, ≈1.4 SD) within six months.
@@ -55,4 +61,4 @@ This is a working paper (SSRN preprint) and not yet peer-reviewed. The differenc
 
 ## Citation
 
-Strömberg, D., Lei, V., & Wu, Y. (2026). [*The generative AI learning penalty: Evidence from Chinese secondary education*](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=6868618). SSRN Working Paper No. 6868618.
+Strömberg, D., Lei, V., & Wu, Y. (2026). [*The generative AI learning penalty: Evidence from Chinese secondary education*](https://cepr.org/publications/dp21577). CEPR Discussion Paper No. 21577. (Originally SSRN Working Paper No. 6868618; the SSRN version is currently unavailable.)

@@ -98,7 +98,7 @@ Kreijkes 及其同事在英格兰七所中学开展了一项预注册实验。40
 
 相关：[[reducing-over-reliance|减少对 AI 的过度依赖]]
 
-**6. 家庭作业分数上升 18%，闭卷考试分数下降 20%（[[stromberg-generative-ai-learning-penalty-secondary-2026|Strömberg et al., 2026]]）。**
+**6. 家庭作业分数上升 18%，闭卷考试分数下降 20%（[[stromberg-generative-ai-learning-penalty-secondary-2026|Strömberg et al., 2026*]]）。**
 
 中国 7 至 12 年级的 26,811 名学生，追踪 30 个月，生成式 AI 在不同队列的不同时间被采用。家庭作业分数上升 18%，完成时间下降 30%，从 64 分钟降到 45 分钟。每月闭卷考试在六个月内比基线均值下降 20%，高利害入学考试在约两年后下降 18% 到 24%。
 

@@ -75,7 +75,7 @@ Zróżnicowanie zadania na studenta, gdzie każdy dostaje wersję powierzchownie
 
 To jest ta część, którą nauczyciele akademiccy pomijają, i tu dowód przyczynowy jest najmocniejszy.
 
-W terenowym [[rct|RCT]] niestrzeżony tutor w stylu ChatGPT podniósł wyniki ćwiczeń wspieranych o 48% i obniżył wyniki egzaminu bez wsparcia o 17%. Wersja strzeżona, podpowiadająca zamiast odpowiadać i zasilona informacją o zadaniu autorstwa [[teacher-role|nauczyciela]], wyeliminowała szkodę całkowicie ([[generative-ai-guardrails-harm-learning|Bastani i in. (2025)]]). W większej skali badanie 26 811 studentów wykazało, że outsourcowanie pracy domowej podniosło wyniki pracy domowej o 18%, obniżając w ciągu sześciu miesięcy wyniki [[summative-assessment|egzaminu zamkniętego]] o 20% ([[stromberg-generative-ai-learning-penalty-secondary-2026|Strömberg i in. (2026)]]).
+W terenowym [[rct|RCT]] niestrzeżony tutor w stylu ChatGPT podniósł wyniki ćwiczeń wspieranych o 48% i obniżył wyniki egzaminu bez wsparcia o 17%. Wersja strzeżona, podpowiadająca zamiast odpowiadać i zasilona informacją o zadaniu autorstwa [[teacher-role|nauczyciela]], wyeliminowała szkodę całkowicie ([[generative-ai-guardrails-harm-learning|Bastani i in. (2025)]]). W większej skali badanie 26 811 studentów wykazało, że outsourcowanie pracy domowej podniosło wyniki pracy domowej o 18%, obniżając w ciągu sześciu miesięcy wyniki [[summative-assessment|egzaminu zamkniętego]] o 20% ([[stromberg-generative-ai-learning-penalty-secondary-2026|Strömberg i in. (2026)*]]).
 
 Warto zauważyć kształt obu wyników. Zysk i strata spadają na różne miary, a tylko jedna z nich jest tą, którą się poświadcza. Pojedynczy RCT nie da wielkości efektu na własnym kursie. Daje kierunek, a oba badania wskazują w tę samą stronę.
 

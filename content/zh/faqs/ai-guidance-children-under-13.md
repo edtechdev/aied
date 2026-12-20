@@ -118,7 +118,7 @@ ai_assist:
 
 ## 让孩子自己的思考保持可见
 
-要留意的模式是：输出质量上升，而无辅助的工作下降。[[stromberg-generative-ai-learning-penalty-secondary-2026|一项针对 26,811 名学生的中学阶段分析]]发现作业分数上升而[[summative-assessment|闭卷考试]]分数下降，这就是为什么建议是监控投入而不只是成品。在小学课堂上，这意味着看草稿、看解释、看修改，并把一个突然变得漂亮的成品当作一个问题而不是一项成就。
+要留意的模式是：输出质量上升，而无辅助的工作下降。[[stromberg-generative-ai-learning-penalty-secondary-2026|一项针对 26,811 名学生的中学阶段分析*]]发现作业分数上升而[[summative-assessment|闭卷考试]]分数下降，这就是为什么建议是监控投入而不只是成品。在小学课堂上，这意味着看草稿、看解释、看修改，并把一个突然变得漂亮的成品当作一个问题而不是一项成就。
 
 小学写作的证据支持在教学内部使用工具。[[elementary-writing-genai-systematic-review-2026|一项对 2019 至 2025 年小学写作教学中 AI 应用的 8 项研究的系统综述]]发现对话式工具支持写作练习，[[multimodal|多模态]]工具把写作延伸到文本之外，同时得出结论：[[automated-assessment|自动评估]]在公平性和准确性上仍需要[[human-in-the-loop-ai|人工监督]]。[[genai-writing-program-primary-l2-motivation-engagement|一个为期九周、由 GenAI 支持的观点写作项目]]在 301 名五、六年级学生中提升了理想写作自我和学业韧性，并提升了行为与情感投入。它没有改变成长型思维、认知或[[metacognition|元认知]]投入，也没有改变组织性，作者点出了风险：过度依赖、寻求捷径和自我监控的减弱。
 

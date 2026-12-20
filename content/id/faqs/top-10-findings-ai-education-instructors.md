@@ -86,7 +86,7 @@ Gradien usia adalah sinyal desain bagi tim produk. Waktu latihan adalah variabel
 
 Terkait: [[reducing-over-reliance|Mengurangi ketergantungan berlebihan pada AI]]
 
-**6. Nilai pekerjaan rumah naik 18% sementara ujian tanpa buku turun 20% ([[stromberg-generative-ai-learning-penalty-secondary-2026|Strömberg dkk., 2026]]).**
+**6. Nilai pekerjaan rumah naik 18% sementara ujian tanpa buku turun 20% ([[stromberg-generative-ai-learning-penalty-secondary-2026|Strömberg dkk., 2026*]]).**
 
 26.811 siswa kelas 7 hingga 12 di Tiongkok, diikuti selama 30 bulan, dengan AI generatif diadopsi pada waktu yang berbeda di berbagai kohort. Nilai pekerjaan rumah naik 18% dan waktu penyelesaian turun 30%, dari 64 menjadi 45 menit. Ujian bulanan tanpa buku turun 20% dari rata-rata dasar dalam enam bulan, dan ujian masuk berisiko tinggi turun 18% hingga 24% setelah sekitar dua tahun.
 

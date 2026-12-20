@@ -86,7 +86,7 @@ Gradient wieku jest sygnałem projektowym dla zespołów produktowych. Zmienia s
 
 Zobacz też: [[reducing-over-reliance|Ograniczanie nadmiernego polegania na SI]]
 
-**6. Oceny za zadania domowe wzrosły o 18%, a egzaminy bez dostępu do materiałów spadły o 20% ([[stromberg-generative-ai-learning-penalty-secondary-2026|Strömberg i wsp., 2026]]).**
+**6. Oceny za zadania domowe wzrosły o 18%, a egzaminy bez dostępu do materiałów spadły o 20% ([[stromberg-generative-ai-learning-penalty-secondary-2026|Strömberg i wsp., 2026*]]).**
 
 26 811 uczniów klas 7-12 w Chinach, obserwowanych przez 30 miesięcy, z generatywną SI wdrażaną w różnych momentach w poszczególnych kohortach. Oceny za zadania domowe wzrosły o 18%, a czas ich wykonania spadł o 30%, z 64 do 45 minut. Miesięczne egzaminy bez dostępu do materiałów spadły o 20% średniej wyjściowej w ciągu sześciu miesięcy, a egzaminy wstępne decydujące o przyjęciu spadły o 18% do 24% po około dwóch latach.
 

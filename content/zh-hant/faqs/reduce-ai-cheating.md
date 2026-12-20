@@ -75,7 +75,7 @@ ai_assist:
 
 這是講師會跳過的部分，也正是因果證據最強的地方。
 
-在一項現場[[rct|隨機對照試驗]]中，一個沒有護欄的 ChatGPT 式家教把有協助練習的表現提高了 48%，同時把無協助考試的分數壓低了 17%。一個加了護欄的版本——提示而不回答，並預先放入[[teacher-role|教師]]撰寫的題目資訊——把傷害完全消除（[[generative-ai-guardrails-harm-learning|Bastani et al. (2025)]]）。在更大的規模上，一項 26,811 名學生的研究發現，作業外包讓作業分數提高 18%，卻在六個月內讓[[summative-assessment|閉書考試]]分數降低 20%（[[stromberg-generative-ai-learning-penalty-secondary-2026|Strömberg et al. (2026)]]）。
+在一項現場[[rct|隨機對照試驗]]中，一個沒有護欄的 ChatGPT 式家教把有協助練習的表現提高了 48%，同時把無協助考試的分數壓低了 17%。一個加了護欄的版本——提示而不回答，並預先放入[[teacher-role|教師]]撰寫的題目資訊——把傷害完全消除（[[generative-ai-guardrails-harm-learning|Bastani et al. (2025)]]）。在更大的規模上，一項 26,811 名學生的研究發現，作業外包讓作業分數提高 18%，卻在六個月內讓[[summative-assessment|閉書考試]]分數降低 20%（[[stromberg-generative-ai-learning-penalty-secondary-2026|Strömberg et al. (2026)*]]）。
 
 注意這兩項結果的形狀。增益與損失落在不同的測量上，而只有其中一個是你會認證的那個。單一隨機試驗無法告訴你效果在你課堂上的大小。它給你的是方向，而兩項研究指向同一邊。
 

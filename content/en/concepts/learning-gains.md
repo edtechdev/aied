@@ -1,7 +1,7 @@
 ---
 title: Learning Gains
 created: "2026-08-09T16:52:03-04:00"
-updated: "2026-12-15T07:57:47-05:00"
+updated: "2026-12-20T12:52:00-05:00"
 connected_podcasts: [the-performance-gap]
 connected_videos: [ai-performance-gap]
 type: concept
@@ -49,7 +49,7 @@ Key findings from the research:
 
 ## The AI-era measurement problem
 
-A central theme in the learning-gains research is that **generative AI can inflate apparent performance without producing learning gains** — and the outcome measure decides whether that gap shows up. [[generative-ai-reduced-study-time-math|Research]] and [[stromberg-generative-ai-learning-penalty-secondary-2026|large-scale field data]] show a sharp divergence: AI use improves scores on AI-assisted homework while *lowering* scores on proctored, closed-book, unassisted measures. [[genai-performance-vs-learning|Performance-vs-learning research]] and [[young-people-learning-generative-ai-rapid-review-2026|rapid reviews]] therefore distinguish immediate AI-supported performance from durable learning, and treat unassisted summative measures (see [[summative-assessment|summative assessment]]) as the reliable signal of genuine learning gains.
+A central theme in the learning-gains research is that **generative AI can inflate apparent performance without producing learning gains** — and the outcome measure decides whether that gap shows up. [[generative-ai-reduced-study-time-math|Research]] and [[stromberg-generative-ai-learning-penalty-secondary-2026|large-scale field data*]] show a sharp divergence: AI use improves scores on AI-assisted homework while *lowering* scores on proctored, closed-book, unassisted measures. [[genai-performance-vs-learning|Performance-vs-learning research]] and [[young-people-learning-generative-ai-rapid-review-2026|rapid reviews]] therefore distinguish immediate AI-supported performance from durable learning, and treat unassisted summative measures (see [[summative-assessment|summative assessment]]) as the reliable signal of genuine learning gains.
 
 The baseline can be inflated as well. Across 39 [[physics-education|physics]] pretest questions, correct responses rose by up to 36% from autumn 2024 — roughly 15% on average — with declines on the questions where the tool answered wrongly, so a pre/post comparison can register a gain the instruction never produced ([[smith-online-pretests-generative-ai-physics-2026|Smith et al., 2026]]). The pretest that fixes the starting point needs the same unassisted conditions as the post-test.
 
@@ -90,7 +90,7 @@ The full body of evidence, from meta-analyses, RCTs, quasi-experiments, and fiel
 **Negative effects (AI can reduce or fail to improve learning):**
 - **Unguarded AI can harm learning.** The PNAS guardrail RCT ([[generative-ai-guardrails-harm-learning|Bastani et al. (2025)]]) found an unguarded ChatGPT-style tutor raised assisted practice +48% but *reduced* unassisted exam scores −17%; [[guardrails|guardrails]] eliminated the harm.
 - **Faster completion ≠ learning.** [[generative-ai-reduced-study-time-math|GenAI reduced study time]] on math problems and the knowledge they build; [[genai-performance-vs-learning|performance-vs-learning research]] shows AI inflates AI-assisted performance while lowering proctored, closed-book, unassisted scores.
-- **Homework outsourcing harms learning.** [[stromberg-generative-ai-learning-penalty-secondary-2026|Field data]] show a generative-AI learning penalty when students outsource homework.
+- **Homework outsourcing harms learning.** [[stromberg-generative-ai-learning-penalty-secondary-2026|Field data*]] show a generative-AI learning penalty when students outsource homework.
 - **[[llm|LLM]] reliance correlates with lower grades.** [[jost-llm-programming-education-learning-outcomes|Jošt et al.]] found significant negative correlations between LLM use for code generation (rho = −0.305) and debugging (rho = −0.360) and final grades.
 - **AI can harm [[teacher-role|teaching]] and achievement for some.** [[genai-can-harm-teaching-rct-2026|A teacher-facing GenAI RCT]] found below-median teachers' students lost ground (−0.129 SD).
 - **Hint abuse correlates with less learning.** [[lak2026-hint-button-unproductive-use|Hint button research]] shows more hints, used unproductively, correlate with less learning.
@@ -149,7 +149,7 @@ The newest experiments mark a boundary on that pattern rather than a contradicti
 
 ## Common Misconceptions
 
-**"Scores went up, so the intervention produced learning."** This is the definitional error to avoid, and the field data show both directions at once: AI use improves scores on AI-assisted homework while *lowering* scores on proctored, closed-book, unassisted measures ([[generative-ai-reduced-study-time-math|Rismanchian et al. (2026)]]; [[stromberg-generative-ai-learning-penalty-secondary-2026|Strömberg et al. (2026)]]). The choice of measure determines whether the inflation is visible, so a gain on an AI-permitted task is a claim about task performance, not about [[genai-performance-vs-learning|learning]].
+**"Scores went up, so the intervention produced learning."** This is the definitional error to avoid, and the field data show both directions at once: AI use improves scores on AI-assisted homework while *lowering* scores on proctored, closed-book, unassisted measures ([[generative-ai-reduced-study-time-math|Rismanchian et al. (2026)]]; [[stromberg-generative-ai-learning-penalty-secondary-2026|Strömberg et al. (2026)*]]). The choice of measure determines whether the inflation is visible, so a gain on an AI-permitted task is a claim about task performance, not about [[genai-performance-vs-learning|learning]].
 
 **"The meta-analysis settles it: the effect is large."** Aggregation direction and aggregation magnitude are different facts, and the magnitude rarely survives scrutiny. [[genai-meta-analysis-programming-learning|The GenAI-in-programming meta-analysis]] finds large *productivity* gains alongside **no significant learning gain** (g ≈ 0). [[burneo-can-edtech-close-learning-gaps-2026|The World Bank meta-analysis]], pooling 191 effect sizes from 14 RCTs, estimates ~0.125 sd for adaptive and AI-enabled EdTech — respectable against the median education RCT, but with **no advantage for generative AI over earlier adaptive tools**. Citing GPT-era studies as a category leap overstates what the pooled evidence shows.
 

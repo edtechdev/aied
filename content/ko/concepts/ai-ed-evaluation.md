@@ -100,7 +100,7 @@ connected_articles: [tutor-case-bench-challenging-behaviors-2026, vira-bench-ped
 
 ## 학습 성과 평가하기
 
-교육 분야 AI 평가의 중심 대상은 **학습 성과**, 즉 AI 도구가 만들어 내는 지식이나 기술의 측정 가능한 향상입니다([[learning-gains|학습 성과]] 참고). 성과를 엄밀하게 평가하려면 옳은 결과 측정치를 골라야 합니다. [[genai-performance-vs-learning|수행과 학습은 갈리기]] 때문입니다. AI는 AI가 지원하는 즉각적 과제 수행은 부풀리면서 지속적이고 보조 없는 학습은 그대로 두거나 줄일 수 있습니다([[generative-ai-reduced-study-time-math|Rismanchian, 2026]], [[stromberg-generative-ai-learning-penalty-secondary-2026|Strömberg (2026)]] 참고). 따라서 효과적인 성과 평가는 다음을 따릅니다.
+교육 분야 AI 평가의 중심 대상은 **학습 성과**, 즉 AI 도구가 만들어 내는 지식이나 기술의 측정 가능한 향상입니다([[learning-gains|학습 성과]] 참고). 성과를 엄밀하게 평가하려면 옳은 결과 측정치를 골라야 합니다. [[genai-performance-vs-learning|수행과 학습은 갈리기]] 때문입니다. AI는 AI가 지원하는 즉각적 과제 수행은 부풀리면서 지속적이고 보조 없는 학습은 그대로 두거나 줄일 수 있습니다([[generative-ai-reduced-study-time-math|Rismanchian, 2026]], [[stromberg-generative-ai-learning-penalty-secondary-2026|Strömberg (2026)*]] 참고). 따라서 효과적인 성과 평가는 다음을 따릅니다.
 
 - **보조 없고 AI에 강한 결과 측정을 쓴다.** [[generative-ai-guardrails-harm-learning|가드레일 증거]]와 [[summative-assessment|총괄평가 연구]]는 AI 지원 숙제나 과제 외주가 아니라 감독 하에 폐책으로 보조 없이 치르는 측정이 진정한 [[learning-gains|학습 성과]]를 드러냄을 보여 줍니다.
 - **보조된 수행과 지속적 학습을 구분한다.** [[genai-meta-analysis-programming-learning|메타분석]]은 AI가 학습 성과의 유의미한 향상 없이(g ≈ 0) 큰 생산성 향상을 낼 수 있음을 보여 주므로, 평가는 둘 다 보고해야 합니다.

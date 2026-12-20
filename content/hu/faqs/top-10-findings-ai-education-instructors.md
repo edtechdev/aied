@@ -86,7 +86,7 @@ Az életkori gradiens tervezési jelzés a termékcsapatoknak. A gyakorlási id�
 
 Kapcsolódó: [[reducing-over-reliance|Az MI-től való túlzott függés csökkentése]]
 
-**6. A házi feladat pontszámai 18%-kal emelkedtek, míg a könyv nélküli vizsgák 20%-kal csökkentek ([[stromberg-generative-ai-learning-penalty-secondary-2026|Strömberg és mtsai, 2026]]).**
+**6. A házi feladat pontszámai 18%-kal emelkedtek, míg a könyv nélküli vizsgák 20%-kal csökkentek ([[stromberg-generative-ai-learning-penalty-secondary-2026|Strömberg és mtsai, 2026*]]).**
 
 Kínában 26 811 diákot követtek 30 hónapon át a 7. és 12. osztály között, miközben a generatív MI-t különböző időpontokban vezették be az egyes csoportokban. A házi feladat pontszámai 18%-kal emelkedtek, a befejezési idő 30%-kal csökkent, 64 percről 45 percre. A havi könyv nélküli vizsgák hat hónapon belül a kiindulási átlag 20%-ával csökkentek, a nagy tétű felvételi vizsgák pedig mintegy két év után 18-24%-kal.
 

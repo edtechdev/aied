@@ -94,7 +94,7 @@ Yaş gradyanı ürün ekipleri için bir tasarım sinyalidir. Hareket eden deği
 
 İlgili: [[reducing-over-reliance|YZ'ye aşırı bağımlılığı azaltmak]]
 
-**6. Ev ödevi puanları %18 yükselirken kitap kapalı sınavlar %20 düştü ([[stromberg-generative-ai-learning-penalty-secondary-2026|Strömberg et al., 2026]]).**
+**6. Ev ödevi puanları %18 yükselirken kitap kapalı sınavlar %20 düştü ([[stromberg-generative-ai-learning-penalty-secondary-2026|Strömberg et al., 2026*]]).**
 
 Çin'de 7. ila 12. sınıflarda 26.811 öğrenci 30 ay boyunca izlendi ve üretken YZ kohortlara farklı zamanlarda alındı. Ev ödevi puanları %18 yükseldi ve tamamlama süresi %30 düştü, 64 dakikadan 45 dakikaya. Aylık kitap kapalı sınavlar altı ay içinde başlangıç ortalamasının %20'si kadar düştü ve yüksek riskli giriş sınavları yaklaşık iki yıl sonra %18 ila %24 düştü.
 

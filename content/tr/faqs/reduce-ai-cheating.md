@@ -83,7 +83,7 @@ Süreç ürünleri: taslaklar, akıl yürütme izleri, açıklamalı "düşünce
 
 Bu, eğitmenlerin atladığı kısım ve nedensel kanıtın en güçlü olduğu yer.
 
-Bir saha [[rct]]'sinde korumasız bir ChatGPT tarzı özel ders aracı, destekli alıştırma performansını %48 artırdı ve yardımsız sınav puanlarını %17 düşürdü. Yanıtlamak yerine ipucu veren ve [[teacher-role|öğretmen]] tarafından yazılmış problem bilgisiyle tohumlanmış korumalı bir sürüm, zararı tamamen ortadan kaldırdı ([[generative-ai-guardrails-harm-learning|Bastani ve ark. (2025)]]). Daha büyük ölçekte, 26.811 öğrenciyle yapılan bir çalışma, ev ödevinin dışsallaştırılmasının ev ödevi puanlarını %18 artırırken altı ay içinde [[summative-assessment|kapalı kitap sınav]] puanlarını %20 düşürdüğünü buldu ([[stromberg-generative-ai-learning-penalty-secondary-2026|Strömberg ve ark. (2026)]]).
+Bir saha [[rct]]'sinde korumasız bir ChatGPT tarzı özel ders aracı, destekli alıştırma performansını %48 artırdı ve yardımsız sınav puanlarını %17 düşürdü. Yanıtlamak yerine ipucu veren ve [[teacher-role|öğretmen]] tarafından yazılmış problem bilgisiyle tohumlanmış korumalı bir sürüm, zararı tamamen ortadan kaldırdı ([[generative-ai-guardrails-harm-learning|Bastani ve ark. (2025)]]). Daha büyük ölçekte, 26.811 öğrenciyle yapılan bir çalışma, ev ödevinin dışsallaştırılmasının ev ödevi puanlarını %18 artırırken altı ay içinde [[summative-assessment|kapalı kitap sınav]] puanlarını %20 düşürdüğünü buldu ([[stromberg-generative-ai-learning-penalty-secondary-2026|Strömberg ve ark. (2026)*]]).
 
 İki sonucun biçimine dikkat edin. Kazanç ve kayıp farklı ölçütlere düşüyor ve yalnızca biri sizin onayladığınız ölçüt. Tek bir RKÇ size kendi dersinizdeki etkinin büyüklüğünü veremez. Yönü verir ve iki çalışma da aynı yönü gösteriyor.
 

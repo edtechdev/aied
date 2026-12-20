@@ -86,7 +86,7 @@ Aldersgradienten er et utformingssignal for produktteam. Øvingstid er variabele
 
 Se også: [[reducing-over-reliance|Å redusere overavhengighet av AI]]
 
-**6. Leksepoengsummene steg 18 % mens eksamener uten hjelpemidler falt 20 % ([[stromberg-generative-ai-learning-penalty-secondary-2026|Strömberg et al., 2026]]).**
+**6. Leksepoengsummene steg 18 % mens eksamener uten hjelpemidler falt 20 % ([[stromberg-generative-ai-learning-penalty-secondary-2026|Strömberg et al., 2026*]]).**
 
 26 811 elever på trinn 7 til 12 i Kina, fulgt i 30 måneder, med generativ AI innført på ulike tidspunkter i kohortene. Leksepoengsummene steg 18 % og fullføringstiden falt 30 %, fra 64 til 45 minutter. Månedlige eksamener uten hjelpemidler falt 20 % av utgangsnivået innen seks måneder, og opptaksprøver med høye konsekvenser falt 18 % til 24 % etter omtrent to år.
 

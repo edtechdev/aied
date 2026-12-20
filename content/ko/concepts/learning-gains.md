@@ -58,7 +58,7 @@ connected_articles: [absent-cognitive-baseline-2026, ai-assisted-collaborative-l
 
 ## AI 시대의 측정 문제
 
-이 지식베이스의 학습 성과 연구에서 중심 주제는 **생성형 AI가 학습 성과를 내지 않고도 겉보기 수행을 부풀릴 수 있다**는 것이며, 그것이 보이는지 여부는 결과 측정치의 선택에 달려 있다는 것입니다. [[generative-ai-reduced-study-time-math|연구]]와 [[stromberg-generative-ai-learning-penalty-secondary-2026|대규모 현장 데이터]]는 뚜렷한 분기를 보여 줍니다. AI 사용은 AI 지원 숙제의 점수는 높이면서, 감독 하에 폐책으로 보조 없이 치르는 측정치의 점수는 *낮춥니다*. 따라서 [[genai-performance-vs-learning|수행 대 학습 연구]]와 [[young-people-learning-generative-ai-rapid-review-2026|신속 고찰]]은 AI가 지원하는 즉각적 수행과 지속적 학습을 구분하며, 보조 없는 총괄 측정치([[summative-assessment|총괄평가]] 참고)를 진정한 학습 성과의 신뢰할 만한 신호로 다룹니다.
+이 지식베이스의 학습 성과 연구에서 중심 주제는 **생성형 AI가 학습 성과를 내지 않고도 겉보기 수행을 부풀릴 수 있다**는 것이며, 그것이 보이는지 여부는 결과 측정치의 선택에 달려 있다는 것입니다. [[generative-ai-reduced-study-time-math|연구]]와 [[stromberg-generative-ai-learning-penalty-secondary-2026|대규모 현장 데이터*]]는 뚜렷한 분기를 보여 줍니다. AI 사용은 AI 지원 숙제의 점수는 높이면서, 감독 하에 폐책으로 보조 없이 치르는 측정치의 점수는 *낮춥니다*. 따라서 [[genai-performance-vs-learning|수행 대 학습 연구]]와 [[young-people-learning-generative-ai-rapid-review-2026|신속 고찰]]은 AI가 지원하는 즉각적 수행과 지속적 학습을 구분하며, 보조 없는 총괄 측정치([[summative-assessment|총괄평가]] 참고)를 진정한 학습 성과의 신뢰할 만한 신호로 다룹니다.
 
 기준선도 부풀려질 수 있습니다. [[physics-education|물리]] 사전 검사 문항 39개에서 2024년 가을 이후 정답 응답이 최대 36%(평균 약 15%) 늘었고, 도구가 잘못 답한 문항에서는 오히려 감소했으므로, 사전/사후 비교는 교수가 만들어 내지 않은 향상을 기록할 수 있습니다([[smith-online-pretests-generative-ai-physics-2026|Smith et al., 2026]]). 시작점을 고정하는 사전 검사에는 사후 검사와 같은 보조 없는 조건이 필요합니다.
 
@@ -100,7 +100,7 @@ connected_articles: [absent-cognitive-baseline-2026, ai-assisted-collaborative-l
 **부정적 효과(AI는 학습을 줄이거나 향상에 실패할 수 있다):**
 - **방치된 AI는 학습을 해칠 수 있습니다.** PNAS 가드레일 무작위 대조 시험([[generative-ai-guardrails-harm-learning|Bastani, 2025]])은 가드레일 없는 ChatGPT 방식의 튜터가 보조 연습을 +48% 늘렸으나 보조 없는 시험 점수를 *−17% 낮췄으며*, [[guardrails|가드레일]]가 그 해를 없앴음을 발견했습니다.
 - **빠른 완료 ≠ 학습.** [[generative-ai-reduced-study-time-math|생성형 AI는 수학 문제에 대한 학습 시간]]과 그것이 쌓는 지식을 줄였으며, [[genai-performance-vs-learning|수행 대 학습 연구]]는 AI가 AI 지원 수행은 부풀리면서 감독 하에 폐책으로 보조 없이 치르는 점수는 낮춤을 보여 줍니다.
-- **숙제 외주는 학습을 해칩니다.** [[stromberg-generative-ai-learning-penalty-secondary-2026|현장 데이터]]는 학생이 숙제를 외주할 때 생성형 AI의 학습 손실을 보여 줍니다.
+- **숙제 외주는 학습을 해칩니다.** [[stromberg-generative-ai-learning-penalty-secondary-2026|현장 데이터*]]는 학생이 숙제를 외주할 때 생성형 AI의 학습 손실을 보여 줍니다.
 - **[[llm|대규모 언어 모델]] 의존은 낮은 성적과 상관됩니다.** [[jost-llm-programming-education-learning-outcomes|Jošt 외]]는 코드 생성(rho = −0.305)과 디버깅(rho = −0.360)에의 LLM 사용과 최종 성적 사이에 유의미한 부정적 상관을 발견했습니다.
 - **AI는 일부에게 [[teacher-role|교수]]와 성취를 해칠 수 있습니다.** [[genai-can-harm-teaching-rct-2026|교사를 대상으로 한 생성형 AI 무작위 대조 시험]]은 중위값 이하 교사의 학생이 기반을 잃었음을(−0.129 SD) 발견했습니다.
 - **힌트 남용은 적은 학습과 상관됩니다.** [[lak2026-hint-button-unproductive-use|힌트 버튼 연구]]는 생산적이지 않게 사용된 힌트가 많을수록 학습이 적음과 상관함을 보여 줍니다.
@@ -159,7 +159,7 @@ connected_articles: [absent-cognitive-baseline-2026, ai-assisted-collaborative-l
 
 ## 흔한 오해
 
-**"점수가 올랐으니 그 개입이 학습을 낳았다."** 이 페이지가 막으려는 바로 그 정의상의 오류입니다. 현장 데이터는 두 방향을 동시에 보여 줍니다. AI 사용은 AI가 허용된 숙제의 점수를 높이는 반면, 감독 하에 폐쇄책으로 보조 없이 치르는 측정치의 점수는 *낮춥니다*([[generative-ai-reduced-study-time-math|Rismanchian, 2026]]; [[stromberg-generative-ai-learning-penalty-secondary-2026|Strömberg (2026)]]). 측정치의 선택이 그 부풀림이 보이는지를 결정하므로, AI가 허용된 과제에서의 향상은 과제 수행에 관한 주장이며 [[genai-performance-vs-learning|학습]]에 관한 주장이 아닙니다.
+**"점수가 올랐으니 그 개입이 학습을 낳았다."** 이 페이지가 막으려는 바로 그 정의상의 오류입니다. 현장 데이터는 두 방향을 동시에 보여 줍니다. AI 사용은 AI가 허용된 숙제의 점수를 높이는 반면, 감독 하에 폐쇄책으로 보조 없이 치르는 측정치의 점수는 *낮춥니다*([[generative-ai-reduced-study-time-math|Rismanchian, 2026]]; [[stromberg-generative-ai-learning-penalty-secondary-2026|Strömberg (2026)*]]). 측정치의 선택이 그 부풀림이 보이는지를 결정하므로, AI가 허용된 과제에서의 향상은 과제 수행에 관한 주장이며 [[genai-performance-vs-learning|학습]]에 관한 주장이 아닙니다.
 
 **"메타분석이 결론을 내렸으니 효과는 크다."** 종합의 방향과 종합의 크기는 다른 사실이며, 그 크기는 좀처럼 검증을 견디지 못합니다. [[genai-meta-analysis-programming-learning|프로그래밍에서의 생성형 AI 메타분석]]은 큰 *생산성* 향상과 함께 **유의미한 학습 성과가 없음**을 발견합니다(g ≈ 0). [[burneo-can-edtech-close-learning-gaps-2026|세계은행 메타분석]]은 14개 무작위 대조 시험의 효과 크기 191개를 종합하여 적응형·AI 지원 에드테크의 효과를 약 0.125 표준편차로 추정합니다. 이는 교육 무작위 대조 시험의 중위값에 견주면 존중할 만하지만, **초기 적응형 도구에 비해 생성형 AI의 이점은 없습니다**. GPT 시대 연구를 인용하며 범주적 도약이라고 말하는 것은 종합 증거가 보여 주는 것보다 과장입니다.
 

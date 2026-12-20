@@ -76,7 +76,7 @@ connected_articles: [kestin-ai-tutoring-outperforms-active-learning-rct-2025, ai
 
 アクティブラーニングは、[[collaborative-learning|協働学習]]（アクティブラーニングの多くは社会的です）、[[learning-by-teaching|教えることによる学習]]（他者に説明することは最大限にアクティブです）、[[project-based-learning|プロジェクトベース学習]]および[[experiential-learning|経験学習]]（本物の文脈における行為による学習）、[[embodied-learning|身体化された学習]]（身体的関与）、[[game-based-learning|ゲームベース学習]]、そして[[simulation|シミュレーション]]と深く結びついています。それは[[scaffolding|足場かけ]]と適切なタイミングの[[feedback|フィードバック]]に依存し、AI が努力を代替するときに[[cognitive-offloading|過度の依存]]によって脅かされます。[[constructivist|構成主義]]と[[learning-theories|学習理論]]に根ざし、[[higher-ed|高等教育]]、[[k-12|K-12]]、[[stem-education|STEM 教育]]にわたります。
 
-アクティブラーニングは、AI 時代における[[learning-gains|学習の伸び]]に対する最も強力な梃子の一つです。アクティブな方略が骨の折れる行為を通じて理解を築くため、それらは AI による短絡に対して最も頑健であり、このナレッジベースのエビデンスは、その努力を保つことが永続的な学習を守り、それを AI に吸収させることが学習を蝕むことを示しています（[[generative-ai-reduced-study-time-math|学習時間の短縮]]、[[stromberg-generative-ai-learning-penalty-secondary-2026|学習への負のペナルティ]]、[[lak2026-hint-button-unproductive-use|ヒントの乱用]]）。アクティブラーニングの設計を、支援なしの成果における[[learning-gains|測定された伸び]]と組み合わせる[[teacher-role|教師]]は、AI で支援された活動が実際に学習を改善したかどうかについて、最も明確な像を得ます。
+アクティブラーニングは、AI 時代における[[learning-gains|学習の伸び]]に対する最も強力な梃子の一つです。アクティブな方略が骨の折れる行為を通じて理解を築くため、それらは AI による短絡に対して最も頑健であり、このナレッジベースのエビデンスは、その努力を保つことが永続的な学習を守り、それを AI に吸収させることが学習を蝕むことを示しています（[[generative-ai-reduced-study-time-math|学習時間の短縮]]、[[stromberg-generative-ai-learning-penalty-secondary-2026|学習への負のペナルティ*]]、[[lak2026-hint-button-unproductive-use|ヒントの乱用]]）。アクティブラーニングの設計を、支援なしの成果における[[learning-gains|測定された伸び]]と組み合わせる[[teacher-role|教師]]は、AI で支援された活動が実際に学習を改善したかどうかについて、最も明確な像を得ます。
 
 ## よくある誤解
 

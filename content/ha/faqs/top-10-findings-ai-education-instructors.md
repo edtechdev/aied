@@ -81,7 +81,7 @@ Bambancin shekaru alama ce ta ƙira ga ƙungiyoyin samfuri. Lokacin atisaye shi 
 
 Duba kuma: [[reducing-over-reliance|Rage dogaro da AI fiye da kima]]
 
-**6. Makin aikin gida ya tashi da kashi 18% yayin da jarrabawar rufe littafi ta ragu da kashi 20% ([[stromberg-generative-ai-learning-penalty-secondary-2026|Strömberg et al., 2026]]).**
+**6. Makin aikin gida ya tashi da kashi 18% yayin da jarrabawar rufe littafi ta ragu da kashi 20% ([[stromberg-generative-ai-learning-penalty-secondary-2026|Strömberg et al., 2026*]]).**
 
 Ɗalibai 26,811 a aji 7 zuwa 12 a Sin, waɗanda aka bi tsawon watanni 30, tare da ɗaukar AI mai ƙirƙira a lokuta daban-daban tsakanin ƙungiyoyi. Makin aikin gida ya tashi da kashi 18% kuma lokacin kammalawa ya ragu da kashi 30%, daga minti 64 zuwa 45. Jarrabawar rufe littafi ta kowace wata ta ragu da kashi 20% na matsakaicin tushe cikin watanni shida, kuma jarrabawar shiga manyan makarantu mai muhimmanci ta ragu da kashi 18% zuwa 24% bayan kusan shekaru biyu.
 

@@ -1,7 +1,7 @@
 ---
 title: Parents and Families
 created: "2026-09-16T14:29:36-04:00"
-updated: "2026-12-15T17:05:00-05:00"
+updated: "2026-12-20T12:52:00-05:00"
 type: concept
 connected_resources: [ai-guidance-by-age]
 foundations: [ai-literacy]
@@ -26,7 +26,7 @@ ai_assist:
 ## Questions to Consider
 
 - [[paratutor-parent-child-tutoring|Luo et al. (2026)]] found that generic [[llm|LLM]] assistance reduced the parent's tutoring role, while a role-separated interface preserved it. If you were designing a tool for a parent and child to use together, what would you protect the parent from, and what would you hand them?
-- In [[stromberg-generative-ai-learning-penalty-secondary-2026|Strömberg, Lei, and Wu's (2026)]] data, homework scores rose 18% while [[summative-assessment|closed-book exam]] scores fell 20% within six months. What does a parent actually see happening at home, and what would they need to be told to notice the difference?
+- In [[stromberg-generative-ai-learning-penalty-secondary-2026|Strömberg, Lei, and Wu's (2026)*]] data, homework scores rose 18% while [[summative-assessment|closed-book exam]] scores fell 20% within six months. What does a parent actually see happening at home, and what would they need to be told to notice the difference?
 - [[k12-teachers-ai-companion-literacy-2026|Xiao et al. (2026)]] found teachers naming parents as primarily responsible for children's relationships with AI companions while describing those same parents as unaware or overstretched. Is that a reasonable assignment of responsibility, and what would it take to make it real?
 - [[virtual-tutoring-computer-assisted-learning-takeup-2026|Oreopoulos, Dong, and Low (2026)]] nearly doubled first-session attendance by removing family-facing paperwork. In your own school or program, which parts of the home-facing process exist for the family's benefit and which exist for the institution's?
 - [[family-school-autonomy-support-genai-2026|Fan, Li, and Zhang (2026)]] treat family–school coordination as an untested hypothesis rather than an established practice. If it has never been tested, on what evidence does the advice your school currently gives to parents rest?
@@ -62,7 +62,7 @@ What schools tell families about AI, and what families tell schools, is largely 
 
 [[family-school-autonomy-support-genai-2026|Fan, Li, and Zhang (2026)]] make the coordination problem explicit. Reviewing the guidance literature, they observe that it pushes risk management onto families and schools while treating their coordination as established, and they formalize three competing models — additive, synergistic and compensatory — noting that the synergistic version embedded in most guidance has no supporting evidence. Their proposed test is a factorial trial contrasting family-only, school-only, coordinated and usual-practice guidance. On the family side they carry over a [[self-determination-theory|self-determination theory]] distinction between dependent offloading, where core thinking is delegated, and autonomous offloading, where AI [[scaffolding|scaffolds]] while the [[learners|learner]] keeps epistemic [[agency|agency]]; immediate performance is identical in both cases, which is why maladaptive use is hard for a parent to see.
 
-The same invisibility appears in achievement data. [[stromberg-generative-ai-learning-penalty-secondary-2026|Strömberg, Lei, and Wu (2026)]] followed 26,811 Chinese secondary students in grades 7–12 over 30 months and found that [[generative-ai|generative AI]] adoption raised homework scores by 18% and cut completion time by 30% while lowering closed-book exam scores by 20% within six months. Entrance-exam drops of 18% and 24% emerged only after about two years. About 81% of users showed a homework-outsourcing pattern, while AI users who spent as much homework time as non-users scored similarly on exams. The authors' recommendation is addressed to the adults around the child: monitor inputs such as homework time and effort rather than outputs such as homework scores. They caution that closer parental monitoring is itself one of the unobservables distinguishing the non-outsourcing group.
+The same invisibility appears in achievement data. [[stromberg-generative-ai-learning-penalty-secondary-2026|Strömberg, Lei, and Wu (2026)*]] followed 26,811 Chinese secondary students in grades 7–12 over 30 months and found that [[generative-ai|generative AI]] adoption raised homework scores by 18% and cut completion time by 30% while lowering closed-book exam scores by 20% within six months. Entrance-exam drops of 18% and 24% emerged only after about two years. About 81% of users showed a homework-outsourcing pattern, while AI users who spent as much homework time as non-users scored similarly on exams. The authors' recommendation is addressed to the adults around the child: monitor inputs such as homework time and effort rather than outputs such as homework scores. They caution that closer parental monitoring is itself one of the unobservables distinguishing the non-outsourcing group.
 
 ## Parents' own AI literacy and advocacy
 
@@ -110,6 +110,6 @@ A 2026 [[meta-analysis-systematic-review|scoping review]] maps how far the field
 
 **"Family–school coordination around GenAI is an established practice."** [[family-school-autonomy-support-genai-2026|Fan, Li, and Zhang (2026)]] treat it as an **untested hypothesis** rather than an established practice. Programs are being designed on an assumption the literature has not yet tested, which is worth knowing before adopting one as evidence-based.
 
-**"Parents will notice if AI is harming their child's learning."** They are the least positioned to notice. In [[stromberg-generative-ai-learning-penalty-secondary-2026|Strömberg, Lei, and Wu's (2026)]] data, homework scores rose **18%** while [[summative-assessment|closed-book exam]] scores fell **20%** within six months — and the rising number is the one visible at home. A parent watching homework sees improvement while the durable outcome declines.
+**"Parents will notice if AI is harming their child's learning."** They are the least positioned to notice. In [[stromberg-generative-ai-learning-penalty-secondary-2026|Strömberg, Lei, and Wu's (2026)*]] data, homework scores rose **18%** while [[summative-assessment|closed-book exam]] scores fell **20%** within six months — and the rising number is the one visible at home. A parent watching homework sees improvement while the durable outcome declines.
 
 **"Home AI use is a parental-permission question."** It is a literacy and advocacy question. Parents' own AI literacy determines what they can interrogate about a school-issued tool, and access inequities across families shape which children get adult mediation at all.

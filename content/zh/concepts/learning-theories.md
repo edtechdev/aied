@@ -67,7 +67,7 @@ connected_articles: [yan-agentivism-learning-theory-ai-2026, deceptive-overgener
 
 ## 学习理论与学习增益
 
-学习理论最终由其结果来评价，而[[learning-gains|学习增益]]正是理论遇上证据之处。每种理论对*什么算作*学习、以及如何测量它，都有不同的预测：行为主义预测在操练–反馈任务上的可观察表现增益；建构主义预测可迁移到新问题的更深理解；社会文化理论预测参与与中介式[[problem-solving|问题解决]]上的增益；而认知负荷理论预测只有教学尊重工作记忆限度时才有增益。因此，测量选择决定了评价能够确认哪一种理论的预测。在人工智能时代，人工智能辅助的表现与无辅助[[learning-gains|学习增益]]之间的显著分歧（参见[[generative-ai-reduced-study-time-math|Rismanchian 等（2026）]]、[[stromberg-generative-ai-learning-penalty-secondary-2026|Strömberg 等（2026）]]）可以通过这一透镜来读：行为主义的读法把虚高的作业分数视为成功，而聚焦持久理解的建构主义读法，把同样的证据视为学习的失败。
+学习理论最终由其结果来评价，而[[learning-gains|学习增益]]正是理论遇上证据之处。每种理论对*什么算作*学习、以及如何测量它，都有不同的预测：行为主义预测在操练–反馈任务上的可观察表现增益；建构主义预测可迁移到新问题的更深理解；社会文化理论预测参与与中介式[[problem-solving|问题解决]]上的增益；而认知负荷理论预测只有教学尊重工作记忆限度时才有增益。因此，测量选择决定了评价能够确认哪一种理论的预测。在人工智能时代，人工智能辅助的表现与无辅助[[learning-gains|学习增益]]之间的显著分歧（参见[[generative-ai-reduced-study-time-math|Rismanchian 等（2026）]]、[[stromberg-generative-ai-learning-penalty-secondary-2026|Strömberg 等（2026）*]]）可以通过这一透镜来读：行为主义的读法把虚高的作业分数视为成功，而聚焦持久理解的建构主义读法，把同样的证据视为学习的失败。
 
 **汇总证据是正面的，而它测量的构念比各理论更窄。** 一项对 53 项研究的 PRISMA [[meta-analysis-systematic-review|元分析]]给出 GenAI 辅助在学业成就上 g = 0.40、在[[critical-thinking|高阶思维]]上 0.72、在[[writing-education|写作]]上 0.76、在动机上 0.81，其中 GenAI 反馈是最大的机制，g = 1.27（[[genai-educational-outcomes-meta-analysis|Dong（2026）]]）。这些都是纳入研究所选用的工具上的增益，因此它们了结了行为主义或认知主义意义上"它有效"的问题，却让建构主义关于持久、可迁移理解的预测仍未被检验。国家子组也出现分歧，从中国的 g = 0.71 到土耳其不显著的 g = 0.01，因此汇总估计是一个要在本地检验的平均值，而不是工具本身的属性。
 

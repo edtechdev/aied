@@ -79,7 +79,7 @@ connected_articles: [lee-learner-question-types-ai-education-2026, mishra-contro
 這個模式在整個領域中普遍存在：
 
 - 當生成式 AI 替學生完成寫作、推理或程式碼，學習者就失去了那份任務原本要建立的建構性思考歷程——這正是[[cognitive-offloading|認知卸載]] 與[[cognitive-offloading|過度依賴]] 的核心關切。（[[generative-refusal-ai-tools-for-thought|Kang, 2026]]）
-- 這種損失如今可以被測量，而且它跟著工作走，而不是跟著工具走。在 26,811 名中國中學生中，生成式 AI 使作業分數提高 18%、完成時間縮短 30%，但[[summative-assessment|閉卷考試]] 分數在六個月內下降了 20%。這項下滑集中在約 81% 的使用者身上——也就是完成時間顯示作業被外包的那群——而把作業時間維持得與非使用者相當的使用者，學習效率並未變差（[[stromberg-generative-ai-learning-penalty-secondary-2026|Strömberg、Lei 與 Wu（2026）]]）。預測學習的變項不是 AI 使用，而是學習者是否仍然親自完成那份建構。
+- 這種損失如今可以被測量，而且它跟著工作走，而不是跟著工具走。在 26,811 名中國中學生中，生成式 AI 使作業分數提高 18%、完成時間縮短 30%，但[[summative-assessment|閉卷考試]] 分數在六個月內下降了 20%。這項下滑集中在約 81% 的使用者身上——也就是完成時間顯示作業被外包的那群——而把作業時間維持得與非使用者相當的使用者，學習效率並未變差（[[stromberg-generative-ai-learning-penalty-secondary-2026|Strömberg、Lei 與 Wu（2026）*]]）。預測學習的變項不是 AI 使用，而是學習者是否仍然親自完成那份建構。
 - 強調適性回饋與效率的 AI 實作，往往無法滿足建構主義所隱含的學習者能動性、批判性反思與自主決策目標。（[[ai-vocational-education-training-review|Deutscher et al., 2026]]）
 
 ### 命名的陷阱：生成式 AI 的產出不是生成式學習

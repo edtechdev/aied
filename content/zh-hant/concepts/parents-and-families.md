@@ -34,7 +34,7 @@ connected_articles: [ai-connectedness-adolescent-mental-health-2026, paratutor-p
 ## 值得思考的問題
 
 - [[paratutor-parent-child-tutoring|Luo 等人（2026）]] 發現，一般性的 [[llm|LLM]] 協助削減了家長的家教角色，而角色分離的介面則保住了它。如果你要為家長與孩子共同使用設計一套工具，你會保護家長免於什麼，又會把什麼交到他們手上？
-- 在 [[stromberg-generative-ai-learning-penalty-secondary-2026|Strömberg、Lei 與 Wu（2026）]] 的資料中，作業分數在六個月內上升 18%，而[[summative-assessment|閉卷考試]]分數下降 20%。家長在家裡實際看到的是什麼，而他們需要被告訴什麼，才可能注意到其中的差別？
+- 在 [[stromberg-generative-ai-learning-penalty-secondary-2026|Strömberg、Lei 與 Wu（2026）*]] 的資料中，作業分數在六個月內上升 18%，而[[summative-assessment|閉卷考試]]分數下降 20%。家長在家裡實際看到的是什麼，而他們需要被告訴什麼，才可能注意到其中的差別？
 - [[k12-teachers-ai-companion-literacy-2026|Xiao 等人（2026）]] 發現，教師一方面把家長指認為孩子與 AI 夥伴之關係的主要責任方，另一方面又形容這些家長狀況外或已分身乏術。這是一項合理的責任分派嗎，而要讓它成真需要什麼條件？
 - [[virtual-tutoring-computer-assisted-learning-takeup-2026|Oreopoulos、Dong 與 Low（2026）]] 透過移除面向家庭的文書作業，讓首次課程的出席率幾乎翻倍。在你自己的學校或方案中，哪些面向家庭的流程環節是為了家庭的利益而存在，哪些則是為了機構而存在？
 - [[family-school-autonomy-support-genai-2026|Fan、Li 與 Zhang（2026）]] 把家校協調當成一項未經檢驗的假設，而不是已確立的實務。如果它從未被檢驗過，你學校目前給家長的建議建立於什麼證據之上？
@@ -70,7 +70,7 @@ connected_articles: [ai-connectedness-adolescent-mental-health-2026, paratutor-p
 
 [[family-school-autonomy-support-genai-2026|Fan、Li 與 Zhang（2026）]] 把協調問題講明白。他們回顧指引文獻後指出，這些文獻把風險管理推給家庭與學校，卻把兩者的協調當成已確立的事實，並形式化了三個相互競爭的模型——相加、協同與補償——同時指出多數指引所內含的協同版本並沒有支持證據。他們提出的檢驗是一項析因試驗，對比僅家庭、僅學校、協調式與常規實務四種指引。在家庭這一側，他們沿用[[self-determination-theory|自我決定論]]的區分：依賴性卸載把核心思考委派出去，自主性卸載則由 AI 提供[[scaffolding|鷹架]]而[[learners|學習者]]保留知識論上的[[agency|能動性]]；兩者的立即表現完全相同，這正是適應不良的使用為何難以被家長看見。
 
-同樣的不可見性也出現在成就資料中。[[stromberg-generative-ai-learning-penalty-secondary-2026|Strömberg、Lei 與 Wu（2026）]] 追蹤 26,811 名中國 7–12 年級的中學生，為期 30 個月，發現[[generative-ai|生成式 AI]] 的採用使作業分數提高 18%、完成時間縮短 30%，同時在六個月內使閉卷考試分數下降 20%。入學考試 18% 與 24% 的降幅則要到約兩年後才出現。約 81% 的使用者呈現作業外包的模式，而花與非使用者相同作業時間的 AI 使用者，考試成績相當。作者的建議是針對孩子身邊的成人：監控輸入（例如作業時間與投入），而不是輸出（例如作業分數）。他們也提醒，更密切的家長監督本身即是區分非外包組的未觀測變項之一。
+同樣的不可見性也出現在成就資料中。[[stromberg-generative-ai-learning-penalty-secondary-2026|Strömberg、Lei 與 Wu（2026）*]] 追蹤 26,811 名中國 7–12 年級的中學生，為期 30 個月，發現[[generative-ai|生成式 AI]] 的採用使作業分數提高 18%、完成時間縮短 30%，同時在六個月內使閉卷考試分數下降 20%。入學考試 18% 與 24% 的降幅則要到約兩年後才出現。約 81% 的使用者呈現作業外包的模式，而花與非使用者相同作業時間的 AI 使用者，考試成績相當。作者的建議是針對孩子身邊的成人：監控輸入（例如作業時間與投入），而不是輸出（例如作業分數）。他們也提醒，更密切的家長監督本身即是區分非外包組的未觀測變項之一。
 
 ## 家長自身的 AI 素養與倡議
 
@@ -118,6 +118,6 @@ connected_articles: [ai-connectedness-adolescent-mental-health-2026, paratutor-p
 
 **「圍繞生成式 AI 的家校協調是已確立的實務。」** [[family-school-autonomy-support-genai-2026|Fan、Li 與 Zhang（2026）]] 把它當成**未經檢驗的假設**，而不是已確立的實務。方案正建立在文獻尚未檢驗的假定之上，這在把某個方案當成具證據基礎而採用之前，值得知道。
 
-**「如果 AI 正在傷害孩子的學習，家長會注意到。」** 他們是最不可能注意到的人。在 [[stromberg-generative-ai-learning-penalty-secondary-2026|Strömberg、Lei 與 Wu（2026）]] 的資料中，作業分數在六個月內上升 **18%**，而[[summative-assessment|閉卷考試]]分數下降 **20%**——而在家裡看得見的，正是上升的那個數字。盯著作業的家長看到的是進步，而持久的結果正在下滑。
+**「如果 AI 正在傷害孩子的學習，家長會注意到。」** 他們是最不可能注意到的人。在 [[stromberg-generative-ai-learning-penalty-secondary-2026|Strömberg、Lei 與 Wu（2026）*]] 的資料中，作業分數在六個月內上升 **18%**，而[[summative-assessment|閉卷考試]]分數下降 **20%**——而在家裡看得見的，正是上升的那個數字。盯著作業的家長看到的是進步，而持久的結果正在下滑。
 
 **「家中的 AI 使用是家長同意的問題。」** 這是素養與倡議的問題。家長自身的 AI 素養，決定他們能對學校配發的工具追問什麼；而家庭之間的取用不均，則決定哪些孩子根本能得到成人的中介。

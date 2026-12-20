@@ -73,7 +73,7 @@ Hashem 的實務結論是：從「政策執行」轉向「政策實踐」，由�
 
 人員層級的證據顯示同樣的次序：在 208 位希臘大學教職員中，多數人已經改變了教學或評量，但很少人覺得自己準備好引導學生負責任地使用 AI，而對機構政策的認識也有限（[[psaroudaki-european-ai-policy-greek-higher-ed-2026|Psaroudaki 與 Fragopoulou，2026]]）。
 
-[[educational-development|教學專業發展]]計畫、[[teacher-ai-competency|教師 AI 能力]]架構與[[regulation|法規]]，都需要一致的政策基礎。大規模實地證據[[stromberg-generative-ai-learning-penalty-secondary-2026|（Strömberg、Lei 與 Wu，2026）]]顯示，作業外包造成的學習損失大多未被察覺，因為個別學科教師與學生很少把退步與 AI 使用連結起來——而這個落差可由證據導向的政策處理（例如加重閉卷評量的比重、告知學生長期代價、監測投入而非產出）。一項針對四個國家 36 份大學生成式 AI 政策的面向式[[affective-computing|情感分析]]發現，教學相關陳述以正面框架書寫，生成式 AI 與倫理相關陳述則以負面框架書寫，且無顯著的國家效果——框架追隨的是政策面向，而非國家體系（[[sun-governing-genai-policy-cross-national-2026|Sun 等（2026）]]）。
+[[educational-development|教學專業發展]]計畫、[[teacher-ai-competency|教師 AI 能力]]架構與[[regulation|法規]]，都需要一致的政策基礎。大規模實地證據[[stromberg-generative-ai-learning-penalty-secondary-2026|（Strömberg、Lei 與 Wu，2026）*]]顯示，作業外包造成的學習損失大多未被察覺，因為個別學科教師與學生很少把退步與 AI 使用連結起來——而這個落差可由證據導向的政策處理（例如加重閉卷評量的比重、告知學生長期代價、監測投入而非產出）。一項針對四個國家 36 份大學生成式 AI 政策的面向式[[affective-computing|情感分析]]發現，教學相關陳述以正面框架書寫，生成式 AI 與倫理相關陳述則以負面框架書寫，且無顯著的國家效果——框架追隨的是政策面向，而非國家體系（[[sun-governing-genai-policy-cross-national-2026|Sun 等（2026）]]）。
 
 這種不一致對執行規則的人來說並非學術問題：十五位兼任學術人員表示，學生無法遵守各單位之間彼此不同的規則，而在缺乏更清楚指引的情況下，甚至無法估計其普遍程度（[[sessional-academics-contract-cheating-digital-misconduct-2026|Andriamora 與 Andriamora，2026]]）。
 

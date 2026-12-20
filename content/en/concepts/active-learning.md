@@ -1,7 +1,7 @@
 ---
 title: Active Learning
 created: "2026-08-09T07:47:05-04:00"
-updated: "2026-12-15T20:30:00-05:00"
+updated: "2026-12-20T12:52:00-05:00"
 connected_faqs: [does-ai-help-students-learn, designing-ai-into-learning]
 type: concept
 foundations: [ai-education, learning-design]
@@ -80,7 +80,7 @@ Active learning is precisely operationalized by the [[icap-framework|ICAP framew
 
 Active learning is deeply connected to [[collaborative-learning|collaborative learning]] (much active learning is social), [[learning-by-teaching|learning by teaching]] (explaining to others is maximally active), [[project-based-learning|project-based learning]] and [[experiential-learning|experiential learning]] (learning by doing in authentic contexts), [[embodied-learning|embodied learning]] (physical engagement), [[game-based-learning|game-based learning]], and [[simulation|simulation]]. It relies on [[scaffolding|scaffolding]] and timely [[feedback|feedback]], and is threatened by [[cognitive-offloading|over-reliance]] when AI substitutes for effort. Grounded in [[constructivist|constructivism]] and [[learning-theories|learning theories]], it spans [[higher-ed|higher education]], [[k-12]], and [[stem-education|STEM education]].
 
-Active learning is one of the strongest levers on [[learning-gains|learning gains]] in the AI era. Because active strategies build understanding through effortful doing, they are the most robust to AI short-circuiting — and the evidence shows that preserving that effort protects durable learning while letting AI absorb it erodes it ([[generative-ai-reduced-study-time-math|reduced study time]], [[stromberg-generative-ai-learning-penalty-secondary-2026|the learning penalty]], [[lak2026-hint-button-unproductive-use|hint abuse]]). [[teacher-role|Instructors]] who pair active-learning designs with [[learning-gains|measured gains]] on unassisted outcomes get the clearest picture of whether AI-assisted activity actually improved learning.
+Active learning is one of the strongest levers on [[learning-gains|learning gains]] in the AI era. Because active strategies build understanding through effortful doing, they are the most robust to AI short-circuiting — and the evidence shows that preserving that effort protects durable learning while letting AI absorb it erodes it ([[generative-ai-reduced-study-time-math|reduced study time]], [[stromberg-generative-ai-learning-penalty-secondary-2026|the learning penalty*]], [[lak2026-hint-button-unproductive-use|hint abuse]]). [[teacher-role|Instructors]] who pair active-learning designs with [[learning-gains|measured gains]] on unassisted outcomes get the clearest picture of whether AI-assisted activity actually improved learning.
 
 ## Common Misconceptions
 

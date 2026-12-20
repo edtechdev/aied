@@ -86,7 +86,7 @@ Dobni gradijent je signal za dizajn produktnih timova. Vrijeme vježbe je varija
 
 Povezano: [[reducing-over-reliance|Smanjenje pretjeranog oslanjanja na umjetnu inteligenciju]]
 
-**6. Ocjene zadaće porasle su 18%, dok su ispiti bez knjiga pali 20% ([[stromberg-generative-ai-learning-penalty-secondary-2026|Strömberg i sur., 2026]]).**
+**6. Ocjene zadaće porasle su 18%, dok su ispiti bez knjiga pali 20% ([[stromberg-generative-ai-learning-penalty-secondary-2026|Strömberg i sur., 2026*]]).**
 
 26.811 učenika od 7. do 12. razreda u Kini praćeno je 30 mjeseci, a generativna umjetna inteligencija uvedena je u različitim trenucima u različitim skupinama. Ocjene zadaće porasle su 18%, a vrijeme dovršetka palo je 30%, sa 64 na 45 minuta. Mjesečni ispiti bez knjiga pali su 20% u odnosu na početni prosjek unutar šest mjeseci, a prijamni ispiti s velikim ulogom pali su 18% do 24% nakon otprilike dvije godine.
 

@@ -86,7 +86,7 @@ Věkový gradient je designovým signálem pro produktové týmy. Proměnnou, kt
 
 Související: [[reducing-over-reliance|Jak omezit nadměrnou závislost na AI]]
 
-**6. Známky z domácích úkolů stouply o 18 %, zatímco zkoušky bez pomůcek klesly o 20 % ([[stromberg-generative-ai-learning-penalty-secondary-2026|Strömberg et al., 2026]]).**
+**6. Známky z domácích úkolů stouply o 18 %, zatímco zkoušky bez pomůcek klesly o 20 % ([[stromberg-generative-ai-learning-penalty-secondary-2026|Strömberg et al., 2026*]]).**
 
 26 811 studentů 7. až 12. ročníku v Číně, sledovaných 30 měsíců, s generativní AI zaváděnou v různých kohortách v různou dobu. Známky z domácích úkolů stouply o 18 % a doba dokončení klesla o 30 %, z 64 na 45 minut. Měsíční zkoušky bez pomůcek klesly během šesti měsíců o 20 % výchozího průměru a přijímací zkoušky s vysokými důsledky klesly po zhruba dvou letech o 18 % až 24 %.
 

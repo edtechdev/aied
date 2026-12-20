@@ -58,7 +58,7 @@ connected_articles: [yan-agentivism-learning-theory-ai-2026, deceptive-overgener
 
 ## 學習理論與學習成效
 
-學習理論最終以其成果來評估，而[[learning-gains|學習成效]]正是理論與證據交會之處。每個理論對什麼*算作*學習以及如何測量，做出不同預測：行為主義預測演練與回饋任務上的可觀察表現提升；建構主義預測能遷移到新問題的更深理解；社會文化理論預測參與與中介[[problem-solving|問題解決]]的提升；認知負荷理論則只在教學尊重工作記憶限制時預測提升。因此，測量選擇決定了評估能確認哪一個理論的預測。在 AI 時代，AI 協助下的表現與無協助的[[learning-gains|學習成效]]之間的鮮明分歧（見[[generative-ai-reduced-study-time-math|Rismanchian 等人（2026）]]、[[stromberg-generative-ai-learning-penalty-secondary-2026|Strömberg 等人（2026）]]），可以透過這個透鏡來讀：行為主義的解讀把膨脹的作業分數視為成功，而聚焦持久理解的建構主義解讀，則把同樣的證據視為未能學習。
+學習理論最終以其成果來評估，而[[learning-gains|學習成效]]正是理論與證據交會之處。每個理論對什麼*算作*學習以及如何測量，做出不同預測：行為主義預測演練與回饋任務上的可觀察表現提升；建構主義預測能遷移到新問題的更深理解；社會文化理論預測參與與中介[[problem-solving|問題解決]]的提升；認知負荷理論則只在教學尊重工作記憶限制時預測提升。因此，測量選擇決定了評估能確認哪一個理論的預測。在 AI 時代，AI 協助下的表現與無協助的[[learning-gains|學習成效]]之間的鮮明分歧（見[[generative-ai-reduced-study-time-math|Rismanchian 等人（2026）]]、[[stromberg-generative-ai-learning-penalty-secondary-2026|Strömberg 等人（2026）*]]），可以透過這個透鏡來讀：行為主義的解讀把膨脹的作業分數視為成功，而聚焦持久理解的建構主義解讀，則把同樣的證據視為未能學習。
 
 **彙整證據是正向的，而它測量的構念比理論所測的更窄。** 一項涵蓋 53 項研究的 PRISMA [[meta-analysis-systematic-review|後設分析]]把 GenAI 協助置於學業成就 g = 0.40、[[critical-thinking|高階思考]] 0.72、[[writing-education|寫作]] 0.76 與動機 0.81，其中 GenAI 回饋是最大的機制，g = 1.27（[[genai-educational-outcomes-meta-analysis|Dong（2026）]]）。這些是納入研究所選工具上的成效，因此它們確立了行為主義或認知主義式「它有效」的解讀，卻讓建構主義關於持久、可遷移理解的預測未受檢驗。各國次群體也出現分歧，從中國的 g = 0.71 到土耳其不顯著的 g = 0.01，因此彙整估計是一個待在地檢驗的平均值，而不是工具本身的屬性。
 

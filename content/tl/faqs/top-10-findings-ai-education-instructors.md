@@ -82,7 +82,7 @@ Ang gradient ng edad ay senyales sa disenyo para sa mga product team. Ang oras n
 
 Tingnan ang kaugnay: [[reducing-over-reliance|Pagbabawas ng labis na pag-asa sa AI]]
 
-**6. Tumaas ng 18% ang marka sa takdang-aralin habang bumaba ng 20% ang closed-book na pagsusulit ([[stromberg-generative-ai-learning-penalty-secondary-2026|Strömberg et al., 2026]]).**
+**6. Tumaas ng 18% ang marka sa takdang-aralin habang bumaba ng 20% ang closed-book na pagsusulit ([[stromberg-generative-ai-learning-penalty-secondary-2026|Strömberg et al., 2026*]]).**
 
 26,811 mag-aaral sa baitang 7 hanggang 12 sa China, sinundan sa loob ng 30 buwan, na ang generative AI ay inampon sa magkaibang panahon sa mga cohort. Tumaas ng 18% ang marka sa takdang-aralin at bumaba ng 30% ang oras ng pagkumpleto, mula 64 tungo sa 45 minuto. Bumaba ng 20% ng baseline mean ang buwanang closed-book na pagsusulit sa loob ng anim na buwan, at bumaba ng 18% hanggang 24% ang high-stakes na entrance exam makalipas ang humigit-kumulang dalawang taon.
 

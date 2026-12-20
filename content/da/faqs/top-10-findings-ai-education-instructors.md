@@ -86,7 +86,7 @@ Aldersgradienten er et designsignal for produktteams. Øvelsestiden er den varia
 
 Se også: [[reducing-over-reliance|At reducere overafhængighed af AI]]
 
-**6. Lektiekarakterer steg 18 %, mens eksamener uden hjælpemidler faldt 20 % ([[stromberg-generative-ai-learning-penalty-secondary-2026|Strömberg et al., 2026]]).**
+**6. Lektiekarakterer steg 18 %, mens eksamener uden hjælpemidler faldt 20 % ([[stromberg-generative-ai-learning-penalty-secondary-2026|Strömberg et al., 2026*]]).**
 
 26.811 elever i 7. til 12. klasse i Kina, fulgt i 30 måneder, med generativ AI indført på forskellige tidspunkter i årgangene. Lektiekaraktererne steg 18 %, og færdiggørelsestiden faldt 30 %, fra 64 til 45 minutter. Månedlige eksamener uden hjælpemidler faldt 20 % af udgangsgennemsnittet inden for seks måneder, og afgørende adgangseksamener faldt 18 % til 24 % efter omkring to år.
 

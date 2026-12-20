@@ -84,7 +84,7 @@ Hashem 的实践结论是：从政策实施转向政策制定（policy enactment
 
 教职员层面的证据显示了同样的次序：在 208 名希腊大学教职员中，多数人已经改变了教学或评价，却很少有人感到自己准备好指导学生负责任地使用 AI，而对机构政策的了解也有限（[[psaroudaki-european-ai-policy-greek-higher-ed-2026|Psaroudaki 与 Fragopoulou，2026]]）。
 
-[[educational-development|教育发展]]项目、[[teacher-ai-competency|教师 AI 胜任力]]框架与[[regulation|监管]]都需要连贯的政策基础。大规模实地证据[[stromberg-generative-ai-learning-penalty-secondary-2026|（Strömberg、Lei 与 Wu，2026）]]表明，作业外包带来的学习损失基本未被察觉，因为个体学科教师和学生很少把下滑与 AI 使用联系起来 —— 这是一个可由循证政策（例如提高闭卷评价权重、告知学生长期代价、监控投入而非产出）加以应对的差距。一项针对四个国家 36 所大学 GenAI 政策的方面级[[affective-computing|情感分析]]发现，教学类陈述被正面框定，而 GenAI 与伦理类陈述被负面框定，国家效应不显著，即框定跟随的是政策维度，而非国家体系（[[sun-governing-genai-policy-cross-national-2026|Sun 等（2026）]]）。
+[[educational-development|教育发展]]项目、[[teacher-ai-competency|教师 AI 胜任力]]框架与[[regulation|监管]]都需要连贯的政策基础。大规模实地证据[[stromberg-generative-ai-learning-penalty-secondary-2026|（Strömberg、Lei 与 Wu，2026）*]]表明，作业外包带来的学习损失基本未被察觉，因为个体学科教师和学生很少把下滑与 AI 使用联系起来 —— 这是一个可由循证政策（例如提高闭卷评价权重、告知学生长期代价、监控投入而非产出）加以应对的差距。一项针对四个国家 36 所大学 GenAI 政策的方面级[[affective-computing|情感分析]]发现，教学类陈述被正面框定，而 GenAI 与伦理类陈述被负面框定，国家效应不显著，即框定跟随的是政策维度，而非国家体系（[[sun-governing-genai-policy-cross-national-2026|Sun 等（2026）]]）。
 
 对执行这些规则的人来说，这种不一致并非学术问题：十五名 sessional 教师报告称，学生无法遵守在不同单元之间相互冲突的规则，而在缺乏更清晰指引的情况下，连使用普遍程度都无法估计（[[sessional-academics-contract-cheating-digital-misconduct-2026|Andriamora 与 Andriamora，2026]]）。
 

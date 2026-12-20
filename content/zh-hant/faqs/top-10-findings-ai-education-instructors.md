@@ -86,7 +86,7 @@ Kreijkes 與同事在七所英格蘭中學執行一項預註冊實驗。405 名�
 
 延伸閱讀：[[reducing-over-reliance|減少對 AI 的過度依賴]]
 
-**6. 作業分數上升 18%，閉卷考試卻下降 20%（[[stromberg-generative-ai-learning-penalty-secondary-2026|Strömberg 等人，2026]]）。**
+**6. 作業分數上升 18%，閉卷考試卻下降 20%（[[stromberg-generative-ai-learning-penalty-secondary-2026|Strömberg 等人，2026*]]）。**
 
 中國 7 到 12 年級的 26,811 名學生，追蹤 30 個月，各年級在不同時間採用生成式 AI。作業分數上升 18%，完成時間下降 30%，從 64 分鐘減到 45 分鐘。每月閉卷考試在六個月內比基線平均下降 20%，高風險入學考試則在約兩年後下降 18% 到 24%。
 
