@@ -2,7 +2,7 @@
 connected_resources: [openmaic, primer]
 title: Simulation
 created: "2026-08-12T21:20:35-04:00"
-updated: "2026-12-17T11:19:28-05:00"
+updated: "2026-12-20T15:14:26-05:00"
 type: concept
 pedagogy: [active-learning, experiential-learning]
 technology: [adaptive-learning, pedagogical-agent, reinforcement-learning]
@@ -10,7 +10,7 @@ confidence: high
 reviewed_by: [editor]
 connected_faqs: [making-simulated-students-behave-like-learners]
 connected_concepts: [active-learning, adaptive-learning, pedagogical-agent, reinforcement-learning, student-modeling, constructivist, trust-calibration, professional-training, chemistry-education, biology-education, ai-technologies, virtual-and-augmented-reality, virtual-labs, ai-avatars-and-synthetic-instructors]
-connected_articles: [ismail-affective-domain-ai-healthcare-review-2026, hernandez-ai-clinical-simulation-scoping-2026, van-patten-freeman-rath-ai-counselor-education-scoping-2026, learner-agency-ai-simulation-2026, benzion-ai-physics-simulations-virtual-lab, adaptive-virtual-patient-psychotherapy-training, ai-enabled-serious-games, anvil-ai-educational-animations, astra-atco-training-simulator, supplynet-visual-exploratory-learning, medeasy-ai-standardized-patients, remind-robot-mediated-roleplay-antibullying-2026, residencyrl-clinical-rl-training-2026, genai-scenario-based-healthcare-education-2026, conversational-agents-business-simulation-gaming-2026, llm-agents-collaborative-problem-solving-simulation-2026, astra-multi-agent-tutoring-benchmark-2026, simulation-assisted-drone-learning-stem-2026, an-goel-self-directed-modeling-2026, zhuang-zhang-chatgpt-math-teacher-education-2026, jiang-ai-powered-simulation-nursing-education-2026, sophie-clinical-communication-ai-assessment-2026, caee-digital-twins-stem-education-systematic-review-2026, li-ahmad-ai-virtual-lab-flipped-physics-2026, theelen-classroom-simulations-four-layer-framework-2026, herrera-alcaino-simulation-curricular-coherence-2026, alvarez-rubio-pedagogy-first-conversational-ai-simulation-2026, tischkau-ai-simulated-patient-formats-2026, ai-multifactorial-virology-lab-teaching-2026, john-currie-pharmacy-simulation-ai-2027, falling-carrington-ai-mirror-physiotherapy-2026]
+connected_articles: [ismail-affective-domain-ai-healthcare-review-2026, hernandez-ai-clinical-simulation-scoping-2026, van-patten-freeman-rath-ai-counselor-education-scoping-2026, learner-agency-ai-simulation-2026, benzion-ai-physics-simulations-virtual-lab, adaptive-virtual-patient-psychotherapy-training, ai-enabled-serious-games, anvil-ai-educational-animations, astra-atco-training-simulator, supplynet-visual-exploratory-learning, medeasy-ai-standardized-patients, remind-robot-mediated-roleplay-antibullying-2026, residencyrl-clinical-rl-training-2026, genai-scenario-based-healthcare-education-2026, conversational-agents-business-simulation-gaming-2026, llm-agents-collaborative-problem-solving-simulation-2026, astra-multi-agent-tutoring-benchmark-2026, simulation-assisted-drone-learning-stem-2026, an-goel-self-directed-modeling-2026, zhuang-zhang-chatgpt-math-teacher-education-2026, jiang-ai-powered-simulation-nursing-education-2026, sophie-clinical-communication-ai-assessment-2026, caee-digital-twins-stem-education-systematic-review-2026, li-ahmad-ai-virtual-lab-flipped-physics-2026, theelen-classroom-simulations-four-layer-framework-2026, herrera-alcaino-simulation-curricular-coherence-2026, alvarez-rubio-pedagogy-first-conversational-ai-simulation-2026, tischkau-ai-simulated-patient-formats-2026, ai-multifactorial-virology-lab-teaching-2026, john-currie-pharmacy-simulation-ai-2027, falling-carrington-ai-mirror-physiotherapy-2026, zheng-ai-training-assisted-reproductive-technology-2026]
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1214
     role: revision
@@ -23,6 +23,10 @@ ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1214
     role: revision
     date: "2026-12-17"
+    agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-20"
     agent: hermes-agent
 ---
 
@@ -40,6 +44,8 @@ ai_assist:
 
 Simulation sits at the core of [[experiential-learning|experiential]] and [[active-learning|active learning]] [[pedagogy|pedagogies]]. It provides the deliberate practice, [[productive-failure|productive failure]], and [[feedback|feedback loops]] that build skill and judgment. AI has transformed simulation in two ways: it powers more realistic and adaptive simulated environments, and it generates [[simulating-students|simulated learners]], patients, or interlocutors that make practice scalable. Behavioral evidence shows that *how* learners engage with a simulation varies systematically rather than uniformly. Tracing online learners building ecological models in VERA, [[an-goel-self-directed-modeling-2026|An, Hammock & Goel (2025)]] classified [[student-engagement|engagement]] into Observation (frequent runs and parameter adjustment with little model building), Construction (hands-on building with little simulation), and Exploration (full construct–parameterize–simulate cycles). Explorers produced the most complex and diverse models and observation-heavy learners largely copied existing ones — an argument for designing simulation environments that push learners toward full-cycle activity.
 - **An explicit mechanism is inspectable in a way a learned generator is not.** DagFlow-AI builds synthetic data from a directed acyclic graph plus per-variable distributions and formulas, so the data-generating process is a document an instructor can read and correct ([[arthur-dagflow-agentic-synthetic-data-statistics-2026|Arthur et al., 2026]]). This is in deliberate contrast to GAN and VAE synthesis, which needs a seed dataset and yields an opaque process. The trade-off is that reaching a stable simulation took several iterations.
+
+[[zheng-ai-training-assisted-reproductive-technology-2026|Zheng et al. (2026)]] propose a framework for AI-supported training in assisted reproductive technology that combines simulation, adaptive learning, large language models, and virtual or augmented reality across procedural, diagnostic, communication, and ethics modules. They outline tiered deployment from foundational knowledge to supervised clinical practice and staged validation, while cautioning that evidence from surgical and nursing simulation may not transfer directly to the embryology laboratory and that cost and equity remain unresolved. The proposal is conceptual and not yet implemented or validated.
 
 ### AI and simulation
 

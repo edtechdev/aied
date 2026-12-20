@@ -7,7 +7,7 @@
 > **Scope of this file:** it lists work in progress only — articles whose full text is still being sought, and pages waiting on a source before their practice and limitations sections can be written. Candidates appear here only while they are being pursued, and no outcome is recorded; items judged unsuitable for the knowledge base are tracked outside this repository.
 
 **Last updated:** 2026-12-20
-**Total backlog:** 7 articles awaiting a full text · 619 candidates ranked for a later run · 52 truncated source texts awaiting PDFs · 19 pages awaiting a full text before their practice and limitations sections can be written
+**Total backlog:** 7 articles awaiting a full text · 609 candidates ranked for a later run · 52 truncated source texts awaiting PDFs · 19 pages awaiting a full text before their practice and limitations sections can be written
 
 ## Awaiting full text
 
@@ -54,7 +54,7 @@ pages still need a PDF supplied. They are left intact rather than being declined
 
 ## Ranked for a later run — 2026-12-20 (open-access scan)
 
-Open-access candidates from the 2026-12-20 scan, screened against the wiki and the existing backlog. All 626 candidates are queued here; no per-run cap limits how many may be added to the backlog.
+Open-access candidates from the 2026-12-20 scan, screened against the wiki and the existing backlog. All 616 candidates are queued here; no per-run cap limits how many may be added to the backlog.
 
 - [Automated scoring of constructed responses: BERT performance on near- and far-transfer biochemistry problems](https://doi.org/10.1007/s10956-026-10362-0) — DOI: 10.1007/s10956-026-10362-0
 - [Developing computational thinking in teacher education: a brief experience with coding, robotics, and machine learning](https://doi.org/10.1007/s11423-026-10744-6) — DOI: 10.1007/s11423-026-10744-6
@@ -69,17 +69,7 @@ Open-access candidates from the 2026-12-20 scan, screened against the wiki and t
 - [More than getting the answer: How students engage with generative AI in technical problem solving](https://doi.org/10.1186/s40594-026-00646-7) — DOI: 10.1186/s40594-026-00646-7
 - [Task demands and performance beliefs: disentangling task importance and complexity in students’ continuance intention toward generative AI](https://doi.org/10.1007/s10639-026-14153-3) — DOI: 10.1007/s10639-026-14153-3
 - [Integrating generative AI chatbot beyond classrooms: Exploring students’ interactions with chatbot and competencies in systems thinking](https://doi.org/10.14742/ajet.10804) — DOI: 10.14742/ajet.10804
-- [Privacy-aware learning analytics for exploratory behavior through federated and explainable AI](https://doi.org/10.3389/frai.2026.1898699) — DOI: 10.3389/frai.2026.1898699
-- [Making Generative AI Expectations Visible: Extending the TILT Framework for Transparent Assignment Design](https://doi.org/10.24059/olj.v30i3.6398) — DOI: 10.24059/olj.v30i3.6398
 - [Extending the theory of planned behaviour to explain contract cheating in the age of generative AI: evidence from Australian higher education](https://doi.org/10.1007/s10639-026-14145-3) — DOI: 10.1007/s10639-026-14145-3
-- [Generative AI in creative industries education: a decolonial framework for cultural rights-based EDI curricula](https://doi.org/10.3389/feduc.2026.1922260) — DOI: 10.3389/feduc.2026.1922260
-- [Artificial intelligence literacy in Somali education: balancing opportunities, risks, and policy directions](https://doi.org/10.3389/frai.2026.1925433) — DOI: 10.3389/frai.2026.1925433
-- [Artificial intelligence and the transformation of education: a systematic narrative review towards adaptive epistemic ecosystems and post-linear pedagogy](https://doi.org/10.3389/frai.2026.1899576) — DOI: 10.3389/frai.2026.1899576
-- [Towards professionalism: AI to benefit student-teachers’ lesson planning](https://doi.org/10.3389/feduc.2026.1833547) — DOI: 10.3389/feduc.2026.1833547
-- [The DX+ conceptual framework for AI-supported inclusive block programming in higher education](https://doi.org/10.3389/feduc.2026.1902352) — DOI: 10.3389/feduc.2026.1902352
-- [Between Co-Intelligence and Cognitive Offloading: Educators’ Perspectives from Dutch Academic Medical Settings on Generative AI, Critical Thinking, and Adult Professional Learning](https://doi.org/10.3390/educsci16091470) — DOI: 10.3390/educsci16091470
-- [On AI’s role in training professionals in assisted reproductive technology](https://doi.org/10.3389/frai.2026.1856714) — DOI: 10.3389/frai.2026.1856714
-- [Artificial intelligence adoption among Swiss adult educators: usage patterns, determinants, barriers, and perceptions](https://doi.org/10.3389/feduc.2026.1805081) — DOI: 10.3389/feduc.2026.1805081
 - [The influence of socratic dialogue within GenAI on critical thinking and technology perception](https://doi.org/10.1007/s11423-026-10693-0) — DOI: 10.1007/s11423-026-10693-0
 - [Understanding artificial intelligence adoption among university students in South African higher education: a technology acceptance model approach](https://doi.org/10.3389/feduc.2026.1917699) — DOI: 10.3389/feduc.2026.1917699
 - [The impact of artificial intelligence with multi-head self-attention based deep learning model for students' academic performance monitoring](https://doi.org/10.3389/frai.2026.1904923) — DOI: 10.3389/frai.2026.1904923

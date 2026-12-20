@@ -1,7 +1,7 @@
 ---
 title: Critical AI Literacy
 created: "2026-12-08T05:33:11-05:00"
-updated: "2026-12-20T14:59:56-05:00"
+updated: "2026-12-20T15:14:26-05:00"
 type: concept
 foundations: [ai-literacy, critical-thinking]
 pedagogy: [critical-pedagogy]
@@ -32,7 +32,7 @@ ai_assist:
     date: "2026-12-20"
     agent: hermes-agent
 connected_concepts: [ai-literacy, critical-thinking, critical-pedagogy, information-and-media-literacy, equity-in-ai-education, agency, ethics, assessment-validity, academic-integrity, teacher-ai-competency]
-connected_articles: [ayres-critical-ai-literacies-media-literacy-2026, boison-freirean-critical-ai-literacy-framework-2026, li-mroziak-reorienting-critical-ai-literacy, roe-perkins-furze-metaphors-critical-ai-literacy-2025, burriss-multimodal-composition-critical-ai-literacy-2026, stillman-dear-gemini-pairr-critical-ai-literacies-2026, dierickx-taxonomy-llm-tasks-critical-ai-literacy-journalism-2026, hosseini-critical-ai-engagement-framework-2026, navarro-rubio-national-ai-strategies-critical-literacy-2026, chaaban-critical-genai-literacy-survey-2026, zou-efl-critical-ai-literacy-essay-revision-2026, minnillo-pairr-adult-esl-self-regulation-2026, favero-critical-ai-tutors-empower-enslave-2025, joung-math-error-genai-literacy-2026, human-centered-ai-teacher-educators-2026, bali-compassionate-learning-design-critical-ai-literacies-2026, stornaiuolo-humanities-genai-integrity-framework-2026, bozkurt-3wai-literacy-scale-2026, zhang-critical-generative-ai-literacy-higher-education-faculty-2026, almanza-cabe-moral-reasoning-genai-peruvian-2026]
+connected_articles: [ayres-critical-ai-literacies-media-literacy-2026, boison-freirean-critical-ai-literacy-framework-2026, li-mroziak-reorienting-critical-ai-literacy, roe-perkins-furze-metaphors-critical-ai-literacy-2025, burriss-multimodal-composition-critical-ai-literacy-2026, stillman-dear-gemini-pairr-critical-ai-literacies-2026, dierickx-taxonomy-llm-tasks-critical-ai-literacy-journalism-2026, hosseini-critical-ai-engagement-framework-2026, navarro-rubio-national-ai-strategies-critical-literacy-2026, chaaban-critical-genai-literacy-survey-2026, zou-efl-critical-ai-literacy-essay-revision-2026, minnillo-pairr-adult-esl-self-regulation-2026, favero-critical-ai-tutors-empower-enslave-2025, joung-math-error-genai-literacy-2026, human-centered-ai-teacher-educators-2026, bali-compassionate-learning-design-critical-ai-literacies-2026, stornaiuolo-humanities-genai-integrity-framework-2026, bozkurt-3wai-literacy-scale-2026, zhang-critical-generative-ai-literacy-higher-education-faculty-2026, almanza-cabe-moral-reasoning-genai-peruvian-2026, boutier-genai-decolonial-cultural-rights-edi-2026]
 ---
 
 > **Critical AI Literacy** — an educational orientation that probes the power, assumptions, and consequences underlying artificial intelligence systems and their use in learning. It prepares learners to ask who benefits, whose knowledge is centered, and when refusal is justified.
@@ -68,6 +68,8 @@ This is not generic [[critical-thinking|critical thinking]] applied to a new obj
 A scoping review of 95 studies of higher education faculty finds that critical generative AI literacy is operationalized as tool competence, critical evaluation and ethics-academic integrity, but most studies are cross-sectional and few are longitudinal or intervention studies ([[zhang-critical-generative-ai-literacy-higher-education-faculty-2026|Zhang and Yertargynkyzy, 2026]]).
 
 [[almanza-cabe-moral-reasoning-genai-peruvian-2026|Almanza Cabe et al. (2026)]] add a Peruvian university survey that relates moral reasoning to self-reported responsible academic use of generative AI. Across a four-dimension instrument, moral reasoning was a moderate correlate of responsible use, but critical awareness of algorithmic bias was the weakest reported dimension. The result locates the critical strand's gap in a student population rather than an institutional or teacher one.
+
+[[boutier-genai-decolonial-cultural-rights-edi-2026|Boutier (2026)]] extends the critical strand from competence to cultural rights: in a conceptual framework for design education, she argues that generative AI default conditions reproduce algorithmic colonialism and proposes a spiral data-justice audit with a dossier and oral defense that make provenance interrogation and bias auditing part of studio assessment. The proposal is normative and untested, but it names a curricular vehicle for the cultural and political-economic literacies that critical AI literacy frameworks call for.
 
 ## Implications for Practice
 

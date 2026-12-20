@@ -1,7 +1,7 @@
 ---
 title: Framing AI Use for Students
 created: "2026-08-19T08:05:00-04:00"
-updated: "2026-12-15T07:57:47-05:00"
+updated: "2026-12-20T15:14:26-05:00"
 type: concept
 foundations: [ai-literacy]
 pedagogy: [collaborative-learning, motivation]
@@ -15,11 +15,15 @@ institutions: [educational-policy-ai, governance]
 assessment: [academic-integrity]
 reviewed_by: [editor]
 connected_concepts: [reducing-ai-misuse, ai-literacy, student-experience, technology-acceptance-model, educational-policy-ai, academic-integrity, motivation, self-determination-theory, agency, trust-calibration, student-engagement, misconceptions]
-connected_articles: [genai-support-threaten-learning-k20-expert-consensus-2026, mccorkle-aligned-genai-course-policy-2025, moral-panic-genai-classroom, student-rationalization-ai-writing, student-regulatory-awareness-genai, ai-anxiety-strategic-regulation-writing-2026, chatgpt-inoculation-training-verification-2026, ai-fallibility-warning-help-seeking, shame-guilt-ai-regulation-computing-education, access-not-enough-ai-tutoring-2026, students-engagement-with-generative-ai-in-academic-learning-a-self-determination, ai-availability-student-motivation, youtube-frames-chatgpt-education, ai-ethics-education-public-discourse, ithaka-sr-ai-skills-college-graduates-2026, ssaho-ai-academic-integrity-review-2025]
+connected_articles: [genai-support-threaten-learning-k20-expert-consensus-2026, mccorkle-aligned-genai-course-policy-2025, moral-panic-genai-classroom, student-rationalization-ai-writing, student-regulatory-awareness-genai, ai-anxiety-strategic-regulation-writing-2026, chatgpt-inoculation-training-verification-2026, ai-fallibility-warning-help-seeking, shame-guilt-ai-regulation-computing-education, access-not-enough-ai-tutoring-2026, students-engagement-with-generative-ai-in-academic-learning-a-self-determination, ai-availability-student-motivation, youtube-frames-chatgpt-education, ai-ethics-education-public-discourse, ithaka-sr-ai-skills-college-graduates-2026, ssaho-ai-academic-integrity-review-2025, wiss-genai-expectations-tilt-transparent-assignment-2026]
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1214
     role: revision
     date: "2026-12-15"
+    agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-20"
     agent: hermes-agent
 ---
 
@@ -58,6 +62,8 @@ Because rule-awareness alone does not shift behavior, effective framing pairs cl
 ### Say why, not just what
 
 The most direct framing lever is supplying the *reason* for a boundary task by task, composed as though speaking to students ("you will…", "we will…"). [[mccorkle-aligned-genai-course-policy-2025|McCorkle's (2025)]] design case documents the mechanism: after office-hour conversations revealed that students who had read a prohibition did not believe it applied to them, she rebuilt the policy so that every allowed or unallowed use of GenAI was justified by the specific [[assessment|assessment]] it protects. One example: GenAI help with learning objectives is unallowed because "I am assessing your ability to compose learning objectives that are specific, measurable, and at an appropriate level." She delivered that rationale both in the syllabus and as just-in-time reminders inside assignment instructions. Framing by rationale is an [[equity-in-ai-education|equity]] move as much as a persuasive one: it assumes less shared background knowledge about authorship, originality, and attribution, and it turns policy into a dialogue rather than a verdict ([[academic-integrity|academic integrity]]).
+
+[[wiss-genai-expectations-tilt-transparent-assignment-2026|Wiss et al. (2026)]] turn that rationale into an assignment-level instrument: their TILTai framework extends transparent assignment design by making GenAI expectations explicit in purpose, task, criteria, and support. An opt-in survey of 70 master's students found transparency raised confidence about acceptable use while leaving worry about accusation intact, and suggesting how to indicate AI use was the lowest-rated item and the one students asked about most.
 
 Students treat precedent as the rule. Across seven interviews and 331 free-text comments at one university, the binding rule was described as the department's and the individual teacher's, with [[educational-policy-ai|university guidance]] as background, and the authors describe participants' grasp of its content as superficial: many skimmed it or assumed, and several conflated generative AI rules with general integrity rules. The operative question became "is this allowed here," answered from what a marker had already accepted, and students asked for cases over prose — "they need examples just so students know. OK. Like what's fair and what's not?" [[worked-examples|Worked examples]] per assignment therefore carry the frame ([[hands-ai-or-nay-student-benefits-limitations-2026|Hands et al., 2026]]).
 

@@ -2,7 +2,7 @@
 connected_resources: [splatworks]
 title: Privacy
 created: "2026-08-09T07:47:05-04:00"
-updated: "2026-12-20T10:13:49-05:00"
+updated: "2026-12-20T15:14:26-05:00"
 connected_faqs: [equity-ethics-pedagogical-safety-research, ai-guidance-children-under-13, institutional-ai-policy, ai-monitoring-student-data, ai-tutor-memory]
 type: concept
 technology: [learning-analytics, personalized-learning]
@@ -12,7 +12,7 @@ confidence: high
 institutions: [educational-policy-ai, governance, regulation]
 reviewed_by: [editor]
 connected_concepts: [remote-proctoring, learning-analytics, personalized-learning, k-12, ethics, regulation, equity-in-ai-education, governance, educational-policy-ai, pedagogical-safety, legal-issues-and-risks, student-experience, student-support-and-success, ocr-handwriting-recognition]
-connected_articles: [stefanile-middle-secondary-ai-guidance-2026, bekos-contextual-leakage-ai-chat-platforms-2026, villegas-ch-federated-explainable-learning-analytics-2026, learning-analytics-to-educational-interventions-2026, automated-online-exam-proctoring-decade-review-2026, agentic-literacy-debt, ai-fatigue-academic-contexts, ai-lms-middle-school-longitudinal, child-safety-genai, eduzone-llm-safety-k12, spritz-ai-disciplinary-mediation-student-teams-2026, teachlm-post-training-llms-education, bassett-ai-detectors-education-2026, privacy-preserving-multi-llm-federated-cognitive-diagnosis-2026, agarwal-ethical-values-norms-aied-2026, harerimana-remote-proctoring-nursing-scoping-2026, edtech-privacy-deferral-2026, kaziya-learner-data-privacy-governance-2026, wells-genai-research-assistant-sociology-2026, li-authorship-attribution-risk-student-texts-2026, eze-anderson-worsley-cartoonification-visual-privacy-2026, zhang-disclosures-add-up-privacy-llm-2026, ironsi-emotional-data-privacy-ai-elt-2026, karran-multi-stakeholder-responsible-ai-2025, xie-privacy-preserving-multimodal-learning-analytics-2027]
+connected_articles: [stefanile-middle-secondary-ai-guidance-2026, bekos-contextual-leakage-ai-chat-platforms-2026, villegas-ch-federated-explainable-learning-analytics-2026, learning-analytics-to-educational-interventions-2026, automated-online-exam-proctoring-decade-review-2026, agentic-literacy-debt, ai-fatigue-academic-contexts, ai-lms-middle-school-longitudinal, child-safety-genai, eduzone-llm-safety-k12, spritz-ai-disciplinary-mediation-student-teams-2026, teachlm-post-training-llms-education, bassett-ai-detectors-education-2026, privacy-preserving-multi-llm-federated-cognitive-diagnosis-2026, agarwal-ethical-values-norms-aied-2026, harerimana-remote-proctoring-nursing-scoping-2026, edtech-privacy-deferral-2026, kaziya-learner-data-privacy-governance-2026, wells-genai-research-assistant-sociology-2026, li-authorship-attribution-risk-student-texts-2026, eze-anderson-worsley-cartoonification-visual-privacy-2026, zhang-disclosures-add-up-privacy-llm-2026, ironsi-emotional-data-privacy-ai-elt-2026, karran-multi-stakeholder-responsible-ai-2025, xie-privacy-preserving-multimodal-learning-analytics-2027, gutierrez-privacy-aware-learning-analytics-federated-2026]
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
     role: revision
@@ -29,6 +29,10 @@ ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1214
     role: revision
     date: "2026-12-17"
+    agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-20"
     agent: hermes-agent
   - model: deepseek/deepseek-v4.1-flash-1214
     role: revision
@@ -84,6 +88,8 @@ A two-stage verifier lifted precision to 0.8893 where false positives would corr
 **Faculty are surveilled by the same systems that watch students.** A 2026 AAUP survey collected accounts of AI scanning course syllabi for terms such as DEI or gender, [[higher-ed|university]] email accounts used by outside firms, and chatbot features inside required platforms with no off switch ([[aaup-state-of-ai-in-higher-education-2026|AAUP, 2026]]). None of this was described as consented to, and respondents said they could not learn which protections applied. It is worth separating from proctoring: the system is not watching a student sit a test, it is watching the person hired to teach, through infrastructure the institution controls and the vendor can read.
 
 Privacy-preserving multimodal analytics combines federated training with adaptive differential privacy: an engagement model across three universities retained much of its accuracy at a middle privacy budget, but the authors report that the student-facing feedback component was never built or evaluated ([[xie-privacy-preserving-multimodal-learning-analytics-2027|Xie and Wang, 2027]]).
+
+[[gutierrez-privacy-aware-learning-analytics-federated-2026|Gutierrez et al. (2026)]] draw a sharper boundary around federated learning: in their OULAD simulation, keeping model updates local protected raw traces better than centralized training, yet the authors explicitly claim no formal differential privacy or secure aggregation, so federated utility is not anonymity. The case supports treating federated architectures as a reduction in exposure rather than a privacy guarantee.
 
 ## Child safety and K-12 protections
 

@@ -1,7 +1,7 @@
 ---
 title: Simulating Students
 created: "2026-08-12T22:10:30-04:00"
-updated: "2026-12-17T20:22:47-05:00"
+updated: "2026-12-20T15:14:26-05:00"
 connected_podcasts: [the-leaderboard-illusion]
 connected_videos: [ai-tutor-buyers-guide]
 type: concept
@@ -25,7 +25,11 @@ ai_assist:
     role: revision
     date: "2026-12-16"
     agent: hermes-agent
-connected_articles: [muller-role-prompted-gpt-empathetic-communication-2026, radmehr-alps-simulated-students-long-horizon-2026, rudolph-llm-simulated-counselling-clients-2026, hachimi-ii-learner-behavior-modeling-student-simulation-2026, tutorloop-sensor-cognitive-feedback-2026, llm-student-simulation-teacher-insights, llm-student-simulation-misconception-faithfulness, llm-educational-simulation-adhd, simulating-students-java-programming-errors-llms, adaptive-virtual-patient-psychotherapy-training, medeasy-ai-standardized-patients, simulating-students-diverse-cognitive-levels-2025, inside-llm-student-simulator-reasoning-2026, teachlm-post-training-llms-education, educasim-cs1-instructional-practice, bondurant-shaughnessy-ai-pedagogies-practice-2026, cogevolution-student-cognitive-evolution-agent-2026, lopez-pernas-llm-appropriate-student-support-2026, llm-agents-collaborative-problem-solving-simulation-2026, studentsim-llm-student-simulators, ai-web-agents-lesson-design-2025, simulating-learner-task-selection, durable-skills-measurement-ai-teammates-2026, agent-based-educational-science-2026, meds-math-education-digital-shadows-2026, swim-student-writing-simulation-2026, misconception-acquisition-dynamics-llms-2026, llm-distractor-generation-student-reasoning-2026, llm-simulating-student-scientific-thinking-2026, simulated-students-tutoring-dialogues-2026, simulating-novice-students-machine-unlearning-2026, student-development-agent-risk-free-simulation-2025, preservice-teachers-noticing-ai-simulations-2026, beagle-grounded-learner-emulation-2026, llm-goal-selection-self-directed-learning-2026, li-tutor-engagement-rl-2026, duan-kaser-knowledge-aligned-student-error-simulator-2026]
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-20"
+    agent: hermes-agent
+connected_articles: [muller-role-prompted-gpt-empathetic-communication-2026, radmehr-alps-simulated-students-long-horizon-2026, rudolph-llm-simulated-counselling-clients-2026, hachimi-ii-learner-behavior-modeling-student-simulation-2026, tutorloop-sensor-cognitive-feedback-2026, llm-student-simulation-teacher-insights, llm-student-simulation-misconception-faithfulness, llm-educational-simulation-adhd, simulating-students-java-programming-errors-llms, adaptive-virtual-patient-psychotherapy-training, medeasy-ai-standardized-patients, simulating-students-diverse-cognitive-levels-2025, inside-llm-student-simulator-reasoning-2026, teachlm-post-training-llms-education, educasim-cs1-instructional-practice, bondurant-shaughnessy-ai-pedagogies-practice-2026, cogevolution-student-cognitive-evolution-agent-2026, lopez-pernas-llm-appropriate-student-support-2026, llm-agents-collaborative-problem-solving-simulation-2026, studentsim-llm-student-simulators, ai-web-agents-lesson-design-2025, simulating-learner-task-selection, durable-skills-measurement-ai-teammates-2026, agent-based-educational-science-2026, meds-math-education-digital-shadows-2026, swim-student-writing-simulation-2026, misconception-acquisition-dynamics-llms-2026, llm-distractor-generation-student-reasoning-2026, llm-simulating-student-scientific-thinking-2026, simulated-students-tutoring-dialogues-2026, simulating-novice-students-machine-unlearning-2026, student-development-agent-risk-free-simulation-2025, preservice-teachers-noticing-ai-simulations-2026, beagle-grounded-learner-emulation-2026, llm-goal-selection-self-directed-learning-2026, li-tutor-engagement-rl-2026, duan-kaser-knowledge-aligned-student-error-simulator-2026, abukhanova-ai-student-teachers-lesson-planning-2026]
 ---
 
 > **Simulating students** — using LLM-based agents to model learner behavior, cognition, and social dynamics for educational research, design, and training. Simulated students let researchers evaluate pedagogical approaches, model diverse learner profiles, test educational AI before deployment, and train teachers — tasks that are difficult, slow, or ethically constrained to do systematically with real [[learners|learners]].
@@ -47,6 +51,8 @@ AI-mediated approximations sharpen the central question: whom the simulation rep
 Supervised finetuning alone conditions a simulator only weakly on the prompted ability, because its objective rewards reproducing response text rather than tying response quality to ability. [[cross-ability-preferences-item-difficulty-2026|Fernandez et al. (2026)]] align a simulator instead through direct preference optimization over pairs formed from students' IRT ability gaps, and on CodeWorkout that pairing beats all direct difficulty-prediction baselines and, at the 1B scale, the SMART simulator on every difficulty metric while producing more distributionally realistic responses.
 
 ## Why simulate students
+
+[[abukhanova-ai-student-teachers-lesson-planning-2026|Abukhanova et al. (2026)]] add a teacher-education case for simulation: student-teachers in Kazakhstan taught a ChatGPT pupil across eight supervised sessions, revised their lesson plans after the AI critique, and improved more than a no-treatment comparison on lesson planning and pedagogical knowledge, with no detectable gain in content knowledge. The bot was a text-only simulated pupil rather than an immersive environment, and the study tests a cognitive subset of teaching rather than the emotional complexity of a real classroom.
 
 - **Evaluating pedagogy:** testing instructional approaches across many learner profiles in a controlled, repeatable way.
 - **Modeling diverse learners:** capturing variation in cognitive levels, learning styles, [[prior-knowledge|prior knowledge]], and [[misconceptions|misconceptions]] that is hard to assemble in a real cohort.
