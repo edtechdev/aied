@@ -7,7 +7,7 @@
 > **Scope of this file:** it lists work in progress only — articles whose full text is still being sought, and pages waiting on a source before their practice and limitations sections can be written. Candidates appear here only while they are being pursued, and no outcome is recorded; items judged unsuitable for the knowledge base are tracked outside this repository.
 
 **Last updated:** 2026-12-20
-**Total backlog:** 7 articles awaiting a full text · 741 candidates ranked for a later run · 52 truncated source texts awaiting PDFs · 19 pages awaiting a full text before their practice and limitations sections can be written
+**Total backlog:** 7 articles awaiting a full text · 718 candidates ranked for a later run · 52 truncated source texts awaiting PDFs · 19 pages awaiting a full text before their practice and limitations sections can be written
 
 ## Awaiting full text
 
@@ -54,18 +54,8 @@ pages still need a PDF supplied. They are left intact rather than being declined
 
 ## Ranked for a later run — 2026-12-20 (Meet2Learn scan)
 
-Open-access candidates from the 2026-12-20 Meet2Learn scan, screened against the wiki and the existing backlog. All 735 candidates are queued here; no per-run cap limits how many may be added to the backlog.
+Open-access candidates from the 2026-12-20 Meet2Learn scan, screened against the wiki and the existing backlog. All 725 candidates are queued here; no per-run cap limits how many may be added to the backlog.
 
-- [Developing and validating the human-AI collaboration competency scale](https://doi.org/10.1007/s11423-026-10753-5) — DOI: 10.1007/s11423-026-10753-5
-- [What Makes Learning with GenAI Effective? Text Support and Deeper Engagement are Associated with Higher Performance in an Ecology Context](https://doi.org/10.1007/s10956-026-10374-w) — DOI: 10.1007/s10956-026-10374-w
-- [Structural model between financial literacy, artificial intelligence, and decision-making among business sciences university students](https://doi.org/10.3389/feduc.2026.1920980) — DOI: 10.3389/feduc.2026.1920980
-- [Key elements and practical logic of AI-optimized EFL formative assessment in higher education: a grounded theory study](https://doi.org/10.3389/feduc.2026.1918665) — DOI: 10.3389/feduc.2026.1918665
-- [Bridging the AI literacy gap: mixed-methods evidence from employers on workforce readiness and curriculum priorities](https://doi.org/10.3389/feduc.2026.1876200) — DOI: 10.3389/feduc.2026.1876200
-- [Scaffolding young children’s AI use: opening pedagogical black boxes in early childhood classrooms](https://doi.org/10.1007/s44436-026-00046-2) — DOI: 10.1007/s44436-026-00046-2
-- [Where there’s an error, can GenAI find a way? Exploring personalized vocabulary exercises in L2 Spanish](https://doi.org/10.1017/s0958344026100639) — DOI: 10.1017/s0958344026100639
-- [Harnessing artificial intelligence in educational administration: insights from school administrators](https://doi.org/10.3389/feduc.2026.1986031) — DOI: 10.3389/feduc.2026.1986031
-- [Towards responsible AI-augmented evidence synthesis  in Open, Distance, and Digital Education (ODDE)](https://doi.org/10.24059/olj.v30isi2.6749) — DOI: 10.24059/olj.v30isi2.6749
-- [Beyond policy exposure: ethical-integrity appraisal and responsible generative AI intentions among students from two Malaysian universities](https://doi.org/10.3389/feduc.2026.1954396) — DOI: 10.3389/feduc.2026.1954396
 - [Reimagining built environment education in Malaysia: an AI-enhanced BIM teaching and learning framework](https://doi.org/10.3389/feduc.2026.1954644) — DOI: 10.3389/feduc.2026.1954644
 - [Knowledge, perceptions, attitudes, and practices regarding artificial intelligence among Paraguayan medical students: a multicenter cross-sectional study](https://doi.org/10.3389/feduc.2026.1908486) — DOI: 10.3389/feduc.2026.1908486
 - [AI-assisted apps versus retrieval-based digital flashcards: Effects on EFL learners’ receptive vocabulary development](https://doi.org/10.1017/s0958344026100615) — DOI: 10.1017/s0958344026100615

@@ -1,7 +1,7 @@
 ---
 title: Career Development and Readiness
 created: "2026-08-25T07:46:00-04:00"
-updated: "2026-12-20T06:04:47-05:00"
+updated: "2026-12-20T10:24:58-05:00"
 type: concept
 foundations: [ai-literacy]
 pedagogy: [anxiety-and-stress, professional-training]
@@ -9,7 +9,7 @@ level: [higher ed, adult learning]
 confidence: high
 reviewed_by: [editor]
 connected_concepts: [professional-training, ai-literacy, self-efficacy, motivation, anxiety-and-stress, higher-ed, student-experience, well-being, student-support-and-success]
-connected_articles: [ai-free-gates-engineering-students-india-2026, boyd-swan-employer-responses-genai-2026, ai-literacy-graduate-employability-2026, mccorkle-aligned-genai-course-policy-2025, wang-career-adapt-abilities-ai-anxiety-english-2026, ai-literacy-career-adaptability-business-2026, calle-martinez-chatgpt-employability-soft-skills-2026, ithaka-sr-ai-skills-college-graduates-2026, workforce-readiness-smart-manufacturing-wrl-2026, ai-engineering-computing-workforce-grey-literature-2026, post-covid-ict-career-aspirations, kim-ai-anxiety-comprehensive-analysis, duan-ai-anxiety-career-decisions-college-2026, ustun-ai-anxiety-job-finding-anxiety-2026, dag-ai-perceptions-career-anxiety-health-2026, ai-attitude-latent-profiles-career-development-2026, sadik-ai-ready-engineering-talent-faculty-2026, kong-ai-employability-cognitive-engagement-2026, nyale-ai-integrated-workplaces-digital-capability-2026, lu-career-cognitions-genai-exploration-2026, meletiadou-ai-interview-agents-employability-2026, jiang-ai-literacy-career-readiness-2026, watson-generative-practice-interview-trainer-2026]
+connected_articles: [ai-free-gates-engineering-students-india-2026, boyd-swan-employer-responses-genai-2026, ai-literacy-graduate-employability-2026, mccorkle-aligned-genai-course-policy-2025, wang-career-adapt-abilities-ai-anxiety-english-2026, ai-literacy-career-adaptability-business-2026, calle-martinez-chatgpt-employability-soft-skills-2026, ithaka-sr-ai-skills-college-graduates-2026, workforce-readiness-smart-manufacturing-wrl-2026, ai-engineering-computing-workforce-grey-literature-2026, post-covid-ict-career-aspirations, kim-ai-anxiety-comprehensive-analysis, duan-ai-anxiety-career-decisions-college-2026, ustun-ai-anxiety-job-finding-anxiety-2026, dag-ai-perceptions-career-anxiety-health-2026, ai-attitude-latent-profiles-career-development-2026, sadik-ai-ready-engineering-talent-faculty-2026, kong-ai-employability-cognitive-engagement-2026, nyale-ai-integrated-workplaces-digital-capability-2026, lu-career-cognitions-genai-exploration-2026, meletiadou-ai-interview-agents-employability-2026, jiang-ai-literacy-career-readiness-2026, watson-generative-practice-interview-trainer-2026, mcneill-ai-literacy-workforce-readiness-2026]
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
     role: revision
@@ -22,6 +22,10 @@ ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1214
     role: revision
     date: "2026-12-18"
+    agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-20"
     agent: hermes-agent
   - model: deepseek/deepseek-v4.1-flash-1214
     role: revision
@@ -74,6 +78,8 @@ Readiness claims that ignore [[deskilling|deskilling]] can outlive the skills th
 ## Career readiness as a protective and developmental goal
 
 A recurring theme is that career development in the AI era should be a **deliberate educational goal**, not an afterthought: building career adapt-abilities, core self-evaluations, [[self-efficacy|self-efficacy]], and employer-valued AI skills, while directly addressing the anxiety students feel about AI displacement. This links career development to [[professional-training|professional training]], [[self-efficacy|self-efficacy]], [[motivation|motivation]], and [[anxiety-and-stress|anxiety and stress]], and positions education as both a skills pipeline and a source of psychological readiness.
+
+McNeill et al. (2026) find that employers treat AI readiness as a socio-technical mix of prompting, verification, communication, cooperation and oversight; a five-competency framework derived from a review, interviews and a survey of 110 employers would put verification and responsible use at the center of undergraduate preparation ([[mcneill-ai-literacy-workforce-readiness-2026|McNeill et al., 2026]]).
 
 ## Connections to related concepts
 

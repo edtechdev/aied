@@ -1,7 +1,7 @@
 ---
 title: Human AI Collaboration
 created: "2026-05-29T10:44:35-04:00"
-updated: "2026-12-20T10:13:49-05:00"
+updated: "2026-12-20T10:24:58-05:00"
 source_updated: "2026-12-09T12:30:00-05:00"
 type: concept
 confidence: medium
@@ -10,7 +10,7 @@ technology: [generative-ai, llm]
 pedagogy: [student-ai-interaction]
 reviewed_by: [editor]
 connected_concepts: [pedagogical-partnerships, community-of-inquiry, student-ai-interaction, generative-ai, ai-literacy, llm, scaffolding, intelligent-tutoring, teacher-role, higher-ed, k-12, cognitive-offloading, student-experience, metacognition, self-regulated-learning, creativity, chemistry-education, biology-education, human-in-the-loop-ai, agentic-ai, productive-failure]
-connected_articles: [ai-emotional-alerts-teachers-mathematics-classroom-2026, ai-integration-instructional-design-collaboratory-2026, ai-overreliance-complex-adaptive-system-2026, ai-standardized-patient-scaffolding-medical-2026, bjet-many-hands-make-light-work-2026, bounded-reliance-ai-writing-feedback-2026, choi-teacher-ai-interaction-lesson-design-2026, conversational-ai-agents-umbrella-review-2026, dang-human-ai-collaboration-competency-2026, ethics-training-agents-group-ethics-discussion-2026, generative-ai-mediational-agent-sociocultural-2026, haiml-human-centered-ai-metacognitive-model-2026, hao-human-ai-collaborative-problem-solving-cognition, hong-authorship-legitimation-deficit-human-ai-co-creation-2026, human-ai-collaboration-academic-writing-2026, humburg-scistory-ai-supported-inquiry-science-learning-games-2025, iqbal-human-genai-support-essay-revision-2026, kuhail-great-debaters-ai-facilitators-2026, liao-role-adaptive-ai-companion-book-talk-2026, lu-ai-mediated-feedback-feedbackwriter-rct-2026, niari-ai-pedagogical-mediator-collaborative-learning, nixon-social-cost-ai-teammate-2026, ojeda-ramirez-community-based-ai-learning, oppenheimer-llms-collaborative-learning-partners-2026, principal-trait-analysis-human-ai-skills-2026, reichert-human-centered-llm-chatbot-design-teachers-2026, robinson-lesson-study-dialogic-engagement-ai-2026, scan-framework-task-assignment-generative-ai-2025, spritz-ai-disciplinary-mediation-student-teams-2026, student-mental-models-genai, substitution-to-scaffolding-ai-harm-cycle-2026, sun-student-genai-entanglement-literacy-demands-2026, talebzadeh-ai-group-activity-roles-2026, tang-chatbots-learning-design-2026, teacher-ai-collaboration-work-engagement-2026, think-first-chatgpt-later-2026, tuo-armada-multi-agent-debate-overreliance-2026, wang-agentic-translation-education-2026, wang-genai-novice-learner-learning-by-teaching-2026, wang-teacher-ai-co-design-review-2026, wang-tutor-copilot-human-ai-live-tutoring-rct-2024, xu-genai-collaborative-space-2026, zhu-ai-pair-programming-secondary-2026, li-human-ai-professional-competence-2026, koirala-llm-creativity-knowledge-scoping-2026, chen-human-ai-collaboration-study-engagement-2026, jin-neurodivergent-teachers-llm-robot-2026, li-faculty-student-co-learning-ume-gme-2026, goksal-ai-teacher-field-of-view-exam-prep-2026, chen-medium-composes-collaborative-learning-2026, tettegah-beyond-prompting-human-llm-2026, yilmaz-cscl-human-ai-collaboration-2026]
+connected_articles: [ai-emotional-alerts-teachers-mathematics-classroom-2026, ai-integration-instructional-design-collaboratory-2026, ai-overreliance-complex-adaptive-system-2026, ai-standardized-patient-scaffolding-medical-2026, bjet-many-hands-make-light-work-2026, bounded-reliance-ai-writing-feedback-2026, choi-teacher-ai-interaction-lesson-design-2026, conversational-ai-agents-umbrella-review-2026, dang-human-ai-collaboration-competency-2026, ethics-training-agents-group-ethics-discussion-2026, generative-ai-mediational-agent-sociocultural-2026, haiml-human-centered-ai-metacognitive-model-2026, hao-human-ai-collaborative-problem-solving-cognition, hong-authorship-legitimation-deficit-human-ai-co-creation-2026, human-ai-collaboration-academic-writing-2026, humburg-scistory-ai-supported-inquiry-science-learning-games-2025, iqbal-human-genai-support-essay-revision-2026, kuhail-great-debaters-ai-facilitators-2026, liao-role-adaptive-ai-companion-book-talk-2026, lu-ai-mediated-feedback-feedbackwriter-rct-2026, niari-ai-pedagogical-mediator-collaborative-learning, nixon-social-cost-ai-teammate-2026, ojeda-ramirez-community-based-ai-learning, oppenheimer-llms-collaborative-learning-partners-2026, principal-trait-analysis-human-ai-skills-2026, reichert-human-centered-llm-chatbot-design-teachers-2026, robinson-lesson-study-dialogic-engagement-ai-2026, scan-framework-task-assignment-generative-ai-2025, spritz-ai-disciplinary-mediation-student-teams-2026, student-mental-models-genai, substitution-to-scaffolding-ai-harm-cycle-2026, sun-student-genai-entanglement-literacy-demands-2026, talebzadeh-ai-group-activity-roles-2026, tang-chatbots-learning-design-2026, teacher-ai-collaboration-work-engagement-2026, think-first-chatgpt-later-2026, tuo-armada-multi-agent-debate-overreliance-2026, wang-agentic-translation-education-2026, wang-genai-novice-learner-learning-by-teaching-2026, wang-teacher-ai-co-design-review-2026, wang-tutor-copilot-human-ai-live-tutoring-rct-2024, xu-genai-collaborative-space-2026, zhu-ai-pair-programming-secondary-2026, li-human-ai-professional-competence-2026, koirala-llm-creativity-knowledge-scoping-2026, chen-human-ai-collaboration-study-engagement-2026, jin-neurodivergent-teachers-llm-robot-2026, li-faculty-student-co-learning-ume-gme-2026, goksal-ai-teacher-field-of-view-exam-prep-2026, chen-medium-composes-collaborative-learning-2026, tettegah-beyond-prompting-human-llm-2026, yilmaz-cscl-human-ai-collaboration-2026, kim-human-ai-collaboration-competency-scale-2026]
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
     role: revision
@@ -39,6 +39,10 @@ ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1214
     role: revision
     date: "2026-12-17"
+    agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-20"
     agent: hermes-agent
   - model: deepseek/deepseek-v4.1-flash-1214
     role: revision
@@ -142,6 +146,8 @@ The unit of collaboration is also described as a triad rather than a dyad. In th
 **Co-learning makes the clinician a third party in the exchange, not a relay.** [[li-faculty-student-co-learning-ume-gme-2026|Li, Li, and Ma (2026)]] had students commit to a differential before the model was queried, then compare its answer with a clinician who could say why it was wrong. The ordering carries the design claim: the human decides first, so the model widens a search space instead of closing it. The educators reported that auditing model errors in front of students restored their standing, which reframes faculty resistance as a role problem rather than a training gap.
 
 A fifty-year review of CSCL in Computers & Education finds that generative AI enters late and mostly as a co-creator or coach; the review's GenAI slice is small and not yet a paradigm, so the pairing depends on whether teachers design for peer interdependence and critical evaluation ([[yilmaz-cscl-human-ai-collaboration-2026|Yilmaz and Yilmaz, 2026]]).
+
+Kim, Ham, and Cho (2026) supply a 25-item scale that separates engagement, fluency, team bond, interdependence and task regulation, and validate it with two high school samples; the instrument makes the perceived-competency dimension measurable rather than leaving it as a general disposition ([[kim-human-ai-collaboration-competency-scale-2026|Kim et al., 2026]]).
 
 ## Connections
 
