@@ -1,7 +1,7 @@
 ---
 title: Personalized Learning
 created: "2026-05-07T10:44:35-04:00"
-updated: "2026-12-17T11:19:28-05:00"
+updated: "2026-12-20T05:11:06-05:00"
 type: concept
 foundations: [ai-education]
 pedagogy: [scaffolding]
@@ -29,7 +29,11 @@ ai_assist:
     role: revision
     date: "2026-12-17"
     agent: hermes-agent
-connected_articles: [aybar-bellido-genai-individualization-sustainable-higher-ed-2026, bespoke-industry-personalized-lecture-videos-2026, prompt-engineering-personalization-ai-teaching-assistant-2026, turano-ai-tutoring-not-a-monolith-2026, mishra-control-vs-agency-history-2025, khalifeh-redefining-personalized-learning-ai-2026, zhao-deeptutor-agentic-personalized-tutoring-2026, ontology-layered-hybrid-knowledge-model-personalized-elearning-2026, ai-powered-personalized-learning-elementary-fractions-2026, ai-coaching-rl-skill-development, personalized-ai-generated-videos-preference-2026, bayesian-cognitive-diagnosis-personalized-learning-paths, graph-its-adaptive-algorithms-2026, instructor-ai-roles-chatgpt-formative-assessment-2026, marked-pedagogies-linguistic-bias-writing-feedback, alsheikh-mapping-ai-integration-higher-education-2026, riedmann-reinforcement-learning-education-review-2026, student-reception-genai-analogies-computing-2026, personalization-paradox-adaptive-learning-emotions-2026, personapath-personalized-learning-paths-2026, govea-sotomayor-personalized-learning-meta-analysis-2026, nawarathne-genai-learning-styles-2026, beauchamp-teacher-ai-interaction-word-problems-2026]
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-20"
+    agent: hermes-agent
+connected_articles: [aybar-bellido-genai-individualization-sustainable-higher-ed-2026, bespoke-industry-personalized-lecture-videos-2026, prompt-engineering-personalization-ai-teaching-assistant-2026, turano-ai-tutoring-not-a-monolith-2026, mishra-control-vs-agency-history-2025, khalifeh-redefining-personalized-learning-ai-2026, zhao-deeptutor-agentic-personalized-tutoring-2026, ontology-layered-hybrid-knowledge-model-personalized-elearning-2026, ai-powered-personalized-learning-elementary-fractions-2026, ai-coaching-rl-skill-development, personalized-ai-generated-videos-preference-2026, bayesian-cognitive-diagnosis-personalized-learning-paths, graph-its-adaptive-algorithms-2026, instructor-ai-roles-chatgpt-formative-assessment-2026, marked-pedagogies-linguistic-bias-writing-feedback, alsheikh-mapping-ai-integration-higher-education-2026, riedmann-reinforcement-learning-education-review-2026, student-reception-genai-analogies-computing-2026, personalization-paradox-adaptive-learning-emotions-2026, personapath-personalized-learning-paths-2026, govea-sotomayor-personalized-learning-meta-analysis-2026, nawarathne-genai-learning-styles-2026, beauchamp-teacher-ai-interaction-word-problems-2026, niyazova-gamified-ai-personalized-learning-meta-analysis-2026]
 ---
 
 > **Personalized learning** — tailoring educational experiences to individual [[student-modeling|learner profiles]], including prior knowledge, learning pace, preferences, and [[affective-computing|affective]] states. AI enables personalization at scale, though the gap between *system personalization* and *learner-perceived personalization* remains an open [[educational-measurement|measurement]] challenge. Alongside [[adaptive-learning|adaptive learning]] and [[intelligent-tutoring|intelligent tutoring]], it is one of the application-side members of the [[student-modeling|learner modeling and adaptive instruction]] family — consuming learner models to adapt instruction.
@@ -126,6 +130,8 @@ The only pooled estimate available here comes from a [[meta-analysis-systematic-
 Heterogeneity is severe: *Q*(3) = 25.20, I² = 88.8%, τ² = 0.41. The 95% prediction interval, −0.42 to 2.43, means a new implementation could plausibly yield a null or negative result. Two of the four studies were at serious risk of bias and carried 53% of the weight. Publication bias was not assessable, because the usual tests need at least ten studies.
 
 GRADE certainty was rated very low. The honest reading is that the point estimate is large and the interval is too uncertain to act on. The pooled outcome was academic performance in computing and engineering courses, not learning broadly. Claims that AI personalization works should carry that qualifier, since this is the thinnest base on which the evidence rests.
+
+The base is not only four studies, and widening it does not narrow the estimate: an 81-study synthesis of gamified AI environments in schools ([[niyazova-gamified-ai-personalized-learning-meta-analysis-2026|Niyazova et al., 2026]]) pooled to SMD 1.01 with I² = 95.8%, while high-quality studies pooled smaller than moderate-quality ones. Studies published from 2024 onward pooled larger than earlier ones (1.33 against 0.59).
 
 ## Prompt-conditioned micro-personalization
 

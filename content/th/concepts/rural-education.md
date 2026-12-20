@@ -8,7 +8,7 @@ level: [k 12, higher ed, adult learning]
 audience: [instructors, administrators, policymakers, researchers]
 confidence: medium
 connected_concepts: [global-south, equity-in-ai-education, digital-divide, k-12, teacher-role, teacher-ai-competency, adaptive-learning, intelligent-tutoring, educational-policy-ai, self-directed-learning]
-connected_articles: [arc-hubs-k12-ai-robotics-rural-2026, azzajjad-ai-literacy-digital-inequality-chemistry-2026, ma-ai-cal-rct-rural-china-2026, raut-ai-rural-education-india-2026, theledi-south-africa-rural-ai-curriculum-2026, hansson-offline-vocational-education-kenya-2026, frontier-ai-redirect-skeptical-rural-staff-2026, tanajura-ai-multigrade-teaching-2026]
+connected_articles: [arc-hubs-k12-ai-robotics-rural-2026, azzajjad-ai-literacy-digital-inequality-chemistry-2026, ma-ai-cal-rct-rural-china-2026, raut-ai-rural-education-india-2026, theledi-south-africa-rural-ai-curriculum-2026, hansson-offline-vocational-education-kenya-2026, frontier-ai-redirect-skeptical-rural-staff-2026, tanajura-ai-multigrade-teaching-2026, geng-ai-integration-teachers-pck-rural-china-2026]
 translation_of: "concepts/rural-education"
 source_updated: "2026-12-12T04:07:28-05:00"
 translation_note: "คำแปลนี้สร้างด้วยเครื่องแปลอัตโนมัติจากหน้าภาษาอังกฤษ และยังไม่ผ่านการตรวจทานโดยเจ้าของภาษา"

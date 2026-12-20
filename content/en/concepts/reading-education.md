@@ -1,7 +1,7 @@
 ---
 title: "Reading Education"
 created: "2026-11-05T02:16:00-05:00"
-updated: "2026-12-18T06:13:28-05:00"
+updated: "2026-12-20T05:11:06-05:00"
 type: concept
 foundations: [ai-education]
 pedagogy: [scaffolding, motivation, cognitive-psychology]
@@ -30,8 +30,12 @@ ai_assist:
     role: revision
     date: "2026-12-18"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-20"
+    agent: hermes-agent
 connected_concepts: [ai-education, language-learning, writing-education, english-education, educational-nlp, assessment, motivation, scaffolding, neurodiversity, accessibility, generative-ai]
-connected_articles: [air-scale-motivations-ai-reading-2026, almirabi-ai-reading-assessment-motivation-2026, genai-differentiated-eap-reading-materials-2026, llm-children-reading-story-generation, text-simplification-its, clara-developmental-appropriateness-children-stories-2026, bird-multimodal-educational-literature-2026, clark-ai-generated-language-readability-2026, sidorkin-ai-generated-course-readings-2026, airri-machine-resistant-reading-interface-2026, chatgpt-feedback-orientation-chinese-reading-2026, dabaghi-ai-dyslexia-education-review-2026, kreijkes-llm-note-taking-reading-comprehension-2026, afonso-reading-with-ai-northern-ireland-2026, robledo-ai-tutoring-foundational-literacy-2026, beerwinkle-prism-tutor-science-reading-2026]
+connected_articles: [air-scale-motivations-ai-reading-2026, almirabi-ai-reading-assessment-motivation-2026, genai-differentiated-eap-reading-materials-2026, llm-children-reading-story-generation, text-simplification-its, clara-developmental-appropriateness-children-stories-2026, bird-multimodal-educational-literature-2026, clark-ai-generated-language-readability-2026, sidorkin-ai-generated-course-readings-2026, airri-machine-resistant-reading-interface-2026, chatgpt-feedback-orientation-chinese-reading-2026, dabaghi-ai-dyslexia-education-review-2026, kreijkes-llm-note-taking-reading-comprehension-2026, afonso-reading-with-ai-northern-ireland-2026, robledo-ai-tutoring-foundational-literacy-2026, beerwinkle-prism-tutor-science-reading-2026, aldamen-ai-assisted-reading-strategies-efl-2026]
 ---
 
 > **Reading education** — the teaching and assessment of reading: comprehension, fluency, vocabulary and the motivation to read, together with the design of texts at the right difficulty for a reader. In [[ai-education|AI in education]] the literature runs along four lines: tools that support readers while they read, tools that assess reading, tools that adapt or generate text for a reader's level, and the [[educational-measurement|measurement]] question underneath all three — what makes a text hard, and whether **readability** captures it. Reading is a domain in its own right, distinct from [[language-learning|language learning]] (acquiring another language), [[english-education|English education]] (EAP/EFL/ESL, which carries its own reading-and-readability strand) and [[writing-education|writing education]] (composing text): it is about the reader's encounter with text. The evidence is promising but uneven — several pilots, a handful of validated instruments, and few controlled comparisons. Where only a small study exists, the evidence is reported as such.
@@ -62,6 +66,8 @@ Reading with [[generative-ai|generative AI]] produces inconsistent comprehension
 A different route teaches the strategies explicitly rather than assisting a reader in the act. PRISM, a middle-school web-based intelligent tutor, pairs the Knowledge Acquisition and Transformation (KAT) framework with the Integrated Model of Text and Picture Comprehension and maps each lesson to one frequently tested Texas science standard and one text structure. In a design case, [[beerwinkle-prism-tutor-science-reading-2026|Beerwinkle et al. (2026)]] document four practitioner review cycles and internal review that shaped passages, diagrams, and questions; no student outcome data were collected, and direct student feedback was outside the project's IRB approval. The case shows what explicit comprehension and visualization instruction requires at the lesson-design level, not whether PRISM improves reading.
 
 That is a measurement result, not an outcome study, and the distinction matters. No [[rct|controlled trial]] of a reading companion yet shows durable comprehension gains.
+
+Explicit strategy instruction has a comprehension outcome rather than only a design case: in a 16-week EFL reading course, two intact sections taught previewing, questioning, inferencing, monitoring and summarizing both outscored the regular routine on a 60-point comprehension test ([[aldamen-ai-assisted-reading-strategies-efl-2026|Aldamen et al., 2026]]). Adding ChatGPT as a strategy coach produced the highest adjusted mean, 4.54 points above teacher-led, but the authors treat that student-level comparison as exploratory and found no significant difference between the two instructed sections in reported strategy use (p = .060).
 
 ## Assessing Reading
 

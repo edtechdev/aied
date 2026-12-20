@@ -19,7 +19,7 @@ ai_assist:
     date: "2026-12-12"
     agent: hermes-agent
 connected_concepts: [global-south, equity-in-ai-education, digital-divide, k-12, teacher-role, teacher-ai-competency, adaptive-learning, intelligent-tutoring, educational-policy-ai, self-directed-learning]
-connected_articles: [arc-hubs-k12-ai-robotics-rural-2026, azzajjad-ai-literacy-digital-inequality-chemistry-2026, ma-ai-cal-rct-rural-china-2026, raut-ai-rural-education-india-2026, theledi-south-africa-rural-ai-curriculum-2026, hansson-offline-vocational-education-kenya-2026, frontier-ai-redirect-skeptical-rural-staff-2026, tanajura-ai-multigrade-teaching-2026]
+connected_articles: [arc-hubs-k12-ai-robotics-rural-2026, azzajjad-ai-literacy-digital-inequality-chemistry-2026, ma-ai-cal-rct-rural-china-2026, raut-ai-rural-education-india-2026, theledi-south-africa-rural-ai-curriculum-2026, hansson-offline-vocational-education-kenya-2026, frontier-ai-redirect-skeptical-rural-staff-2026, tanajura-ai-multigrade-teaching-2026, geng-ai-integration-teachers-pck-rural-china-2026]
 ---
 
 *Bu İngilizce sayfanın bir ana dili konuşanı tarafından gözden geçirilmemiş otomatik çevirisidir.*
