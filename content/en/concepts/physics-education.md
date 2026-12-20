@@ -1,7 +1,7 @@
 ---
 title: Physics Education
 created: "2026-08-09T07:47:05-04:00"
-updated: "2026-12-19T09:52:53-05:00"
+updated: "2026-12-20T11:08:29-05:00"
 type: concept
 foundations: [ai-literacy]
 pedagogy: [socratic-method]
@@ -37,8 +37,12 @@ ai_assist:
     role: revision
     date: "2026-12-19"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-20"
+    agent: hermes-agent
 connected_concepts: [stem-education, socratic-method, intelligent-tutoring, computational-thinking, ai-literacy, trust-calibration, student-experience, assessment-validity, bias-mitigation, equity-in-ai-education, automated-assessment, educational-measurement, learning-analytics, professional-training, simulation, generative-ai, higher-ed, discipline-specific-aied, chemistry-education, biology-education]
-connected_articles: [beznosko-local-ai-rag-physics-oer-2026, high-school-genai-acceptance-tam-physics-2026, genai-video-engineering-physics-workflow-2026, wang-teacher-student-centered-agents-physics-2026, omniphys-multimodal-physics-benchmark-2026, benzion-ai-physics-simulations-virtual-lab, hashmi-socratic-physics-chatbot-2025, socratic-ai-physics-tutor-taxonomy-2026, fouad-bentley-trust-utility-gap-physics-2026, becker-chatgpt-typology-physics-2026, llm-computational-thinking-physics-2026, ai-scoring-language-bias-physics, multiagent-classroom-dual-process-physics-teachers-2026, physics-chatbot-epistemological-beliefs-2026, ai-generated-smartphone-circular-motion-lab-2026, genai-ar-physics-simulation-prompt-2026, embodied-inquiry-ai-facilitator-physics-2026, probing-ai-generated-physics-solutions-2026, genai-assisted-problem-posing-physics-2026, airis-cognitively-activated-ai-physics-2026, ai-grading-handwritten-physics-2026, zammel-mllm-kinematics-graph-grading-2026, ai-particle-physics-education-redesign-2026, mechanics-cognitive-diagnostic-physics-2026, physics-students-llm-perceptions-instruction-2026, ai-assisted-physics-lab-report-assessment-2026, physicsmate-bengali-secondary-physics-benchmark-2026, ai-university-physics-education-review-2026, structured-genai-training-physics-problem-solving-rct-2026, kestin-ai-tutoring-outperforms-active-learning-rct-2025, wang-genai-metacognitive-prompting-preconceptions-2026, nauryzbayeva-ai-physics-education-future-engineers-2026, liang-quantum-education-textbooks-2026, hirschenberger-lecture-board-readability-2026, hahn-ai-worked-examples-physics-undergraduate-2026, ma-ai-college-physics-restructuring-2026]
+connected_articles: [beznosko-local-ai-rag-physics-oer-2026, high-school-genai-acceptance-tam-physics-2026, genai-video-engineering-physics-workflow-2026, wang-teacher-student-centered-agents-physics-2026, omniphys-multimodal-physics-benchmark-2026, benzion-ai-physics-simulations-virtual-lab, hashmi-socratic-physics-chatbot-2025, socratic-ai-physics-tutor-taxonomy-2026, fouad-bentley-trust-utility-gap-physics-2026, becker-chatgpt-typology-physics-2026, llm-computational-thinking-physics-2026, ai-scoring-language-bias-physics, multiagent-classroom-dual-process-physics-teachers-2026, physics-chatbot-epistemological-beliefs-2026, ai-generated-smartphone-circular-motion-lab-2026, genai-ar-physics-simulation-prompt-2026, embodied-inquiry-ai-facilitator-physics-2026, probing-ai-generated-physics-solutions-2026, genai-assisted-problem-posing-physics-2026, airis-cognitively-activated-ai-physics-2026, ai-grading-handwritten-physics-2026, zammel-mllm-kinematics-graph-grading-2026, ai-particle-physics-education-redesign-2026, mechanics-cognitive-diagnostic-physics-2026, physics-students-llm-perceptions-instruction-2026, ai-assisted-physics-lab-report-assessment-2026, physicsmate-bengali-secondary-physics-benchmark-2026, ai-university-physics-education-review-2026, structured-genai-training-physics-problem-solving-rct-2026, kestin-ai-tutoring-outperforms-active-learning-rct-2025, wang-genai-metacognitive-prompting-preconceptions-2026, nauryzbayeva-ai-physics-education-future-engineers-2026, liang-quantum-education-textbooks-2026, hirschenberger-lecture-board-readability-2026, hahn-ai-worked-examples-physics-undergraduate-2026, ma-ai-college-physics-restructuring-2026, saiynov-pre-service-physics-teachers-ai-pedagogical-infrastructure-2026]
 ---
 
 > **Physics Education** — the study of how students learn physics and how to teach it more effectively, spanning Socratic [[intelligent-tutoring|AI tutoring]], [[computational-thinking|computational thinking]] assessment, student [[trust|trust]] and AI adoption patterns, automated scoring validity, and teacher preparation. The physics education research is notable for its domain-specificity: they explore how AI tools interact with the unique cognitive demands of physics reasoning — visual-spatial thinking, mathematical modeling, abstract [[learning-environments-as-systems|systems thinking]], and multi-step [[problem-solving|problem-solving]].
@@ -119,6 +123,8 @@ A 2026 [[meta-analysis-systematic-review|PRISMA]] review of 11 empirical studies
 ### Connections to related concepts
 
 Physics education sits within the broader [[stem-education|STEM education]] domain but has distinctive connections: to [[socratic-method|socratic method]] through the strong tradition of Socratic dialogue in physics problem-solving; to [[computational-thinking|computational thinking]] through the increasing role of computation in physics; to [[assessment-validity|assessment validity]] through the challenges of scoring physics explanations; and to [[professional-training|professional training]] through [[simulation|simulation]]-based preparation. The [[student-experience|student experience]] and [[ai-literacy|AI literacy]] concepts are essential for understanding how physics students navigate AI tools, while [[educational-measurement|educational measurement]] and [[automated-assessment|Automated Grading]] connect to the assessment dimension.
+
+Saiynov and Yermekova (2026) worked with 30 pre-service physics teachers over 12 weeks as they designed and peer-tested AI-supported lesson scenarios for metacognitive regulation; the study documents design practices and professional perceptions, not student learning outcomes ([[saiynov-pre-service-physics-teachers-ai-pedagogical-infrastructure-2026|Saiynov & Yermekova, 2026]]).
 
 ## Implications for Practice
 

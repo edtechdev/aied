@@ -7,7 +7,7 @@
 > **Scope of this file:** it lists work in progress only — articles whose full text is still being sought, and pages waiting on a source before their practice and limitations sections can be written. Candidates appear here only while they are being pursued, and no outcome is recorded; items judged unsuitable for the knowledge base are tracked outside this repository.
 
 **Last updated:** 2026-12-20
-**Total backlog:** 7 articles awaiting a full text · 688 candidates ranked for a later run · 52 truncated source texts awaiting PDFs · 19 pages awaiting a full text before their practice and limitations sections can be written
+**Total backlog:** 7 articles awaiting a full text · 678 candidates ranked for a later run · 52 truncated source texts awaiting PDFs · 19 pages awaiting a full text before their practice and limitations sections can be written
 
 ## Awaiting full text
 
@@ -54,23 +54,13 @@ pages still need a PDF supplied. They are left intact rather than being declined
 
 ## Ranked for a later run — 2026-12-20 (Meet2Learn scan)
 
-Open-access candidates from the 2026-12-20 Meet2Learn scan, screened against the wiki and the existing backlog. All 695 candidates are queued here; no per-run cap limits how many may be added to the backlog.
+Open-access candidates from the 2026-12-20 Meet2Learn scan, screened against the wiki and the existing backlog. All 685 candidates are queued here; no per-run cap limits how many may be added to the backlog.
 
 - [Applying the human-centric AI pedagogy framework: a collaborative self-study on a writing chatbot design in literacy education](https://doi.org/10.1080/10494820.2026.2754923) — DOI: 10.1080/10494820.2026.2754923
 - [Exploring student and teacher perspectives on critical thinking with generative AI: early insights from the EduPartnerAI platform](https://doi.org/10.1186/s40561-026-00475-9) — DOI: 10.1186/s40561-026-00475-9
 - [Artificial intelligence and empathetic communication to enhance learning engagement, motivation, and effectiveness](https://doi.org/10.1007/s11423-026-10720-0) — DOI: 10.1007/s11423-026-10720-0
 - [Automated scoring of constructed responses: BERT performance on near- and far-transfer biochemistry problems](https://doi.org/10.1007/s10956-026-10362-0) — DOI: 10.1007/s10956-026-10362-0
-- [Automatic Assessment of UML Models with Neural Networks: A Case Study for Software Engineering Education](https://doi.org/10.3390/computers15100724) — DOI: 10.3390/computers15100724
-- [Rethinking AI integration in African higher education: a mixed-methods investigation of capacity, equity, and governance across sub-Saharan Africa](https://doi.org/10.3389/feduc.2026.1968304) — DOI: 10.3389/feduc.2026.1968304
-- [Institutional policies for responsible generative AI use in Saudi higher education: a policy review and gap analysis of national-to-institutional implementation](https://doi.org/10.3389/feduc.2026.1917686) — DOI: 10.3389/feduc.2026.1917686
-- [Artificial intelligence as academic infrastructure: governance, administrative intelligence, and AI fluency in Kazakhstan’s higher education sector](https://doi.org/10.3389/feduc.2026.2005440) — DOI: 10.3389/feduc.2026.2005440
-- [Redesigning collaborative teaching for human–AI partnership: a phase-based AI-constraint design principle in higher education](https://doi.org/10.3389/feduc.2026.1963902) — DOI: 10.3389/feduc.2026.1963902
-- [Pre-service physics teachers as designers of AI-based pedagogical infrastructure: supporting metacognitive learning in STEM classrooms](https://doi.org/10.3389/feduc.2026.1968133) — DOI: 10.3389/feduc.2026.1968133
-- [Navigating dual pathways: learning-oriented and instrumental identities in AI-mediated informal digital learning of English](https://doi.org/10.3389/feduc.2026.1976905) — DOI: 10.3389/feduc.2026.1976905
 - [Developing computational thinking in teacher education: a brief experience with coding, robotics, and machine learning](https://doi.org/10.1007/s11423-026-10744-6) — DOI: 10.1007/s11423-026-10744-6
-- [Construction and content validation of an OBE-AI-CED integrated teaching framework for the liquor factory design course in local undergraduate universities: a modified Delphi study](https://doi.org/10.3389/feduc.2026.1929777) — DOI: 10.3389/feduc.2026.1929777
-- [Financial literacy in digital and AI-supported educational contexts: a bibliometric and PRISMA-based systematic review](https://doi.org/10.3389/feduc.2026.1933924) — DOI: 10.3389/feduc.2026.1933924
-- [Digital translation practices in university English learning: adoption, disciplinary variation, and AI-assisted revision](https://doi.org/10.3389/feduc.2026.1998956) — DOI: 10.3389/feduc.2026.1998956
 - [Teachers’ perceptions of artificial intelligence integration in education: a multi-campus cross-sectional study from Riphah International University, Pakistan](https://doi.org/10.3389/feduc.2026.1968743) — DOI: 10.3389/feduc.2026.1968743
 - [Explainable AI in educational data mining: LightGBM and SHAP for enhancing learner performance prediction](https://doi.org/10.3389/frai.2026.1954446) — DOI: 10.3389/frai.2026.1954446
 - [Dispositional foundations for AI-mediated learning: evidence from a latent profile analysis of grade-8 students in ICILS 2023](https://doi.org/10.3389/feduc.2026.1956540) — DOI: 10.3389/feduc.2026.1956540
