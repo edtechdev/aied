@@ -7,7 +7,7 @@
 > **Scope of this file:** it lists work in progress only — articles whose full text is still being sought, and pages waiting on a source before their practice and limitations sections can be written. Candidates appear here only while they are being pursued, and no outcome is recorded; items judged unsuitable for the knowledge base are tracked outside this repository.
 
 **Last updated:** 2026-12-20
-**Total backlog:** 7 articles awaiting a full text · 559 candidates ranked for a later run · 52 truncated source texts awaiting PDFs · 19 pages awaiting a full text before their practice and limitations sections can be written
+**Total backlog:** 7 articles awaiting a full text · 549 candidates ranked for a later run · 52 truncated source texts awaiting PDFs · 19 pages awaiting a full text before their practice and limitations sections can be written
 
 ## Awaiting full text
 
@@ -54,7 +54,7 @@ pages still need a PDF supplied. They are left intact rather than being declined
 
 ## Ranked for a later run — 2026-12-20 (open-access scan)
 
-Open-access candidates from the 2026-12-20 scan, screened against the wiki and the existing backlog. All 566 candidates are queued here; no per-run cap limits how many may be added to the backlog.
+Open-access candidates from the 2026-12-20 scan, screened against the wiki and the existing backlog. All 556 candidates are queued here; no per-run cap limits how many may be added to the backlog.
 
 - [Automated scoring of constructed responses: BERT performance on near- and far-transfer biochemistry problems](https://doi.org/10.1007/s10956-026-10362-0) — DOI: 10.1007/s10956-026-10362-0
 - [Developing computational thinking in teacher education: a brief experience with coding, robotics, and machine learning](https://doi.org/10.1007/s11423-026-10744-6) — DOI: 10.1007/s11423-026-10744-6
@@ -106,18 +106,8 @@ Open-access candidates from the 2026-12-20 scan, screened against the wiki and t
 - [Effects of educational robotics in extended education on primary school-aged children’s learning and developmental outcomes: a systematic review](https://doi.org/10.1007/s44436-026-00039-1) — DOI: 10.1007/s44436-026-00039-1
 - [Artificial intelligence adoption future ready skills and graduate employability in higher education](https://doi.org/10.1038/s41598-026-64272-7) — DOI: 10.1038/s41598-026-64272-7
 - [Reimagining teaching and curriculum in the age of AI: A multi-layer stewardship model for management education](https://doi.org/10.1080/14703297.2026.2709762) — DOI: 10.1080/14703297.2026.2709762
-- [Inter-rater agreement in Korean constructed-response writing assessment: a large-scale empirical baseline from the AI Hub 2024 writing evaluation dataset](https://doi.org/10.3389/feduc.2026.1887497) — DOI: 10.3389/feduc.2026.1887497
-- [Explainable machine learning for early classification of middle school student performance](https://doi.org/10.3389/feduc.2026.1877184) — DOI: 10.3389/feduc.2026.1877184
-- [Effect of the “Neuro-Adapter” generative AI environment on ninth-grade students’ spatial imagination skills across analytical and visual cognitive processing styles](https://doi.org/10.3389/feduc.2026.1889349) — DOI: 10.3389/feduc.2026.1889349
-- [Development and validation of SARA: an AI-assisted reading assessment tool for primary school children in low-resource Spanish-speaking contexts](https://doi.org/10.3389/feduc.2026.1882718) — DOI: 10.3389/feduc.2026.1882718
-- [Unequal academics: AI as a threat to the voice and agency of Asian women in academia](https://doi.org/10.3389/feduc.2026.1856166) — DOI: 10.3389/feduc.2026.1856166
 - [Making Lectures Accessible: AI-Based Abstractive Summarisation for Video Content](https://doi.org/10.1007/s10758-026-10015-6) — DOI: 10.1007/s10758-026-10015-6
-- [Climate-control ChatGPT for EFL writing and AI literacy](https://doi.org/10.3389/frai.2026.1869343) — DOI: 10.3389/frai.2026.1869343
-- [Bridging algorithmic prediction and teacher judgment: an explainable AI framework with institutional fairness calibration for early warning systems](https://doi.org/10.3389/feduc.2026.1881571) — DOI: 10.3389/feduc.2026.1881571
-- [Developing and validating a domain-specific instrument for measuring physical education teachers’ acceptance of artificial intelligence: the AI-PEQ](https://doi.org/10.3389/feduc.2026.1888874) — DOI: 10.3389/feduc.2026.1888874
 - [AI-Assisted Analysis of PowerPoint Slides: A Methodological Approach to Decolonising Business Education](https://doi.org/10.1177/07356331261468611) — DOI: 10.1177/07356331261468611
-- [The Agentic AI bridge: a perspective on educational leadership, teacher development, and sustainability in the AI ERA](https://doi.org/10.3389/feduc.2026.1895511) — DOI: 10.3389/feduc.2026.1895511
-- [Quality assurance in generative AI-mediated education: a bibliometric and scoping review](https://doi.org/10.3389/frai.2026.1844517) — DOI: 10.3389/frai.2026.1844517
 - [Impact of an educational robot-based intervention on second-graders computational thinking skills: experimental evaluation of the Irûmi program in Paraguay](https://doi.org/10.1007/s11423-026-10675-2) — DOI: 10.1007/s11423-026-10675-2
 - [Behavioural engagement patterns in an AI-powered student support chatbot: an exploratory learning analytics study](https://doi.org/10.3389/feduc.2026.1851891) — DOI: 10.3389/feduc.2026.1851891
 - [Understanding Pre-Service Vocational Teachers’ Perceptions of GenAI Using ChatGPT Through the Lens of Perceived Benefit](https://doi.org/10.1007/s10758-026-10016-5) — DOI: 10.1007/s10758-026-10016-5
