@@ -18,7 +18,7 @@ ai_assist:
     date: "2026-11-30"
     agent: hermes-agent
 connected_concepts: [technology-acceptance-model, motivation, academic-integrity, ai-misuse-learning-harm, self-efficacy, social-norms-ai-use, trust, student-ai-interaction, psychology-education, anxiety-and-stress]
-connected_articles: [gomargana-tpb-ethical-genai-use-indonesia-2026, zhang-ai-learning-tools-tpb-high-school-2026, liu-genai-truthful-declaration-tpb-deterrence-2026, genai-learning-procrastination-planned-behavior-2026, gonsalves-student-non-compliance-ai-declarations-2025, intentions-academic-misconduct-gait-2026, genai-chatgpt-adoption-ethics-students-2026, sheridan-teaching-academics-genai-plans-2026, xiong-teachers-ai-attitudes-chinese-higher-ed-2026, capability-decision-model-teacher-readiness-2026, feng-ai-literacy-psychological-dimensions-2026, hoya-preservice-teachers-ai-usage-tam-2026, yang-ai-dialogue-agents-educational-games-2026]
+connected_articles: [gomargana-tpb-ethical-genai-use-indonesia-2026, zhang-ai-learning-tools-tpb-high-school-2026, liu-genai-truthful-declaration-tpb-deterrence-2026, genai-learning-procrastination-planned-behavior-2026, gonsalves-student-non-compliance-ai-declarations-2025, intentions-academic-misconduct-gait-2026, genai-chatgpt-adoption-ethics-students-2026, sheridan-teaching-academics-genai-plans-2026, xiong-teachers-ai-attitudes-chinese-higher-ed-2026, capability-decision-model-teacher-readiness-2026, feng-ai-literacy-psychological-dimensions-2026, hoya-preservice-teachers-ai-usage-tam-2026, yang-ai-dialogue-agents-educational-games-2026, senali-extending-theory-planned-behaviour-explain-2026]
 ---
 
 *Bản dịch máy tự động của trang tiếng Anh này, chưa được người bản ngữ xem xét.*

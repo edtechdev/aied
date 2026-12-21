@@ -1,7 +1,7 @@
 ---
 title: Executive Function
 created: "2026-11-12T18:35:44-05:00"
-updated: "2026-12-15T17:05:00-05:00"
+updated: "2026-12-21T03:14:57-05:00"
 type: concept
 research_method: [literature review]
 confidence: high
@@ -16,9 +16,13 @@ ai_assist:
     role: revision
     date: "2026-12-15"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-21"
+    agent: hermes-agent
 reviewed_by: [editor]
 connected_concepts: [metacognition, cognitive-offloading, self-regulated-learning, cognitive-psychology, developmental-psychology, special-education, neurodiversity, scaffolding, assistive-technology, conversational-ai, generative-ai, teacher-role, higher-ed, k-12, longitudinal-research]
-connected_articles: [genai-reliance-executive-functioning-2026, vasileiou-ai-cognitive-scaffolding-executive-functioning-sen-2026, pergantis-chatbots-executive-functions-systematic-review-2025, sidorkin-extended-executive-cognition-2025, wilder-adhd-ai-interview-eye-tracking-2025, ayasrah-executive-function-learning-difficulties-scale-2026, deep-adhd-ai-cognitive-emotional-ethical-2026, sharma-chatgpt-dependency-executive-dysfunction-stress-2026, horowitz-kraus-children-chatgpt-cognitive-control-2026, papasideri-cognitive-offloading-genai-narrative-review-2026, kreijkes-llm-note-taking-reading-comprehension-2026, le-cunff-neurodivergent-students-genai-higher-ed-2027]
+connected_articles: [genai-reliance-executive-functioning-2026, vasileiou-ai-cognitive-scaffolding-executive-functioning-sen-2026, pergantis-chatbots-executive-functions-systematic-review-2025, sidorkin-extended-executive-cognition-2025, wilder-adhd-ai-interview-eye-tracking-2025, ayasrah-executive-function-learning-difficulties-scale-2026, deep-adhd-ai-cognitive-emotional-ethical-2026, sharma-chatgpt-dependency-executive-dysfunction-stress-2026, horowitz-kraus-children-chatgpt-cognitive-control-2026, papasideri-cognitive-offloading-genai-narrative-review-2026, kreijkes-llm-note-taking-reading-comprehension-2026, le-cunff-neurodivergent-students-genai-higher-ed-2027, sun-impact-embodied-learning-activities-young-2026]
 connected_notebooks:
   - title: "Executive function"
     url: https://notebooklm.link.google/Q0iPRc8FGXFu
@@ -62,6 +66,8 @@ Compensation looks like success in every measure that includes the tool. A stude
 [[pergantis-chatbots-executive-functions-systematic-review-2025|Pergantis, Bamicha, Skianis and Drigas]] reviewed chatbot interventions aimed at executive functions and related difficulties. Their search screened 115 records across Scopus, Web of Science, PubMed and complementary sources, covered 2021 to 2024, and retained 10 studies with 1,606 participants aged 6 to 75 and over.
 
 The review's account of its own evidence is the part to carry forward. Designs ranged from randomized trials to single-case work. The largest sample was 744 adolescents, the smallest three students aged 11 to 13. No formal risk-of-bias instrument was applied, and only two of the 10 studies reported any follow-up, with one month the longest. The authors describe the findings as promising rather than established. Summaries that cite this review as evidence that chatbots improve executive function are reading past those limits.
+
+A training route outside chatbots points at the same capacity. [[sun-impact-embodied-learning-activities-young-2026|Sun, Xia, and Ouyang (2026)]] randomly assigned senior kindergarten children to an embodied-learning intervention or conventional storytelling, both with AI ethics content. Children in the embodied group showed a larger drop in Stroop interference, and their pre-to-post reduction was significant while the control group's was not. The study measured inhibition immediately after the activity, so it shows that an embodied task can exercise inhibitory control without establishing persistence.
 
 ## What reliance displaces
 

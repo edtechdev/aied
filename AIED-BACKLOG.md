@@ -7,7 +7,7 @@
 > **Scope of this file:** it lists work in progress only — articles whose full text is still being sought, and pages waiting on a source before their practice and limitations sections can be written. Candidates appear here only while they are being pursued, and no outcome is recorded; items judged unsuitable for the knowledge base are tracked outside this repository.
 
 **Last updated:** 2026-12-20
-**Total backlog:** 7 articles awaiting a full text · 449 candidates ranked for a later run · 52 truncated source texts awaiting PDFs · 19 pages awaiting a full text before their practice and limitations sections can be written
+**Total backlog:** 7 articles awaiting a full text · 439 candidates ranked for a later run · 52 truncated source texts awaiting PDFs · 19 pages awaiting a full text before their practice and limitations sections can be written
 
 ## Awaiting full text
 
@@ -54,18 +54,8 @@ pages still need a PDF supplied. They are left intact rather than being declined
 
 ## Ranked for a later run — 2026-12-20 (open-access scan)
 
-Open-access candidates from the 2026-12-20 scan, screened against the wiki and the existing backlog. All 456 candidates are queued here; no per-run cap limits how many may be added to the backlog.
+Open-access candidates from the 2026-12-20 scan, screened against the wiki and the existing backlog. All 446 candidates are queued here; no per-run cap limits how many may be added to the backlog.
 
-- [Task demands and performance beliefs: disentangling task importance and complexity in students’ continuance intention toward generative AI](https://doi.org/10.1007/s10639-026-14153-3) — DOI: 10.1007/s10639-026-14153-3
-- [Integrating generative AI chatbot beyond classrooms: Exploring students’ interactions with chatbot and competencies in systems thinking](https://doi.org/10.14742/ajet.10804) — DOI: 10.14742/ajet.10804
-- [Extending the theory of planned behaviour to explain contract cheating in the age of generative AI: evidence from Australian higher education](https://doi.org/10.1007/s10639-026-14145-3) — DOI: 10.1007/s10639-026-14145-3
-- [The influence of socratic dialogue within GenAI on critical thinking and technology perception](https://doi.org/10.1007/s11423-026-10693-0) — DOI: 10.1007/s11423-026-10693-0
-- [Fostering SCALE habits of mind through AI-empowered arts-based pedagogy](https://doi.org/10.1007/s44436-026-00043-5) — DOI: 10.1007/s44436-026-00043-5
-- [What drives Generation Z pre-service teachers’ acceptance of ChatGPT-assisted teaching practicum? The roles of enjoyment and trust](https://doi.org/10.24059/olj.v30i3.5273) — DOI: 10.24059/olj.v30i3.5273
-- [The impact of embodied learning activities on young children’s AI ethical decision-making: a study based on the stroop task](https://doi.org/10.1007/s44436-026-00042-6) — DOI: 10.1007/s44436-026-00042-6
-- [Reducing learner disorientation in MOOC learning paths: Evidence from a hybrid recommender system](https://doi.org/10.24059/olj.v30i3.4956) — DOI: 10.24059/olj.v30i3.4956
-- [Exploring EFL students’ use of generative AI for academic writing: An extension of the UTAUT2 model](https://doi.org/10.24059/olj.v30i3.5326) — DOI: 10.24059/olj.v30i3.5326
-- [Empowering educators: A pilot study on AI literacy in K–12 professional development](https://doi.org/10.24059/olj.v30i3.5251) — DOI: 10.24059/olj.v30i3.5251
 - [Emotion-related responses in VR classroom simulations: An AI-based analysis of preservice teachers’ conflict management](https://doi.org/10.1007/s10639-026-14140-8) — DOI: 10.1007/s10639-026-14140-8
 - [Eliciting Student Authority over AI Feedback: The AI as Critic Mechanism in SAGE-Based Systems Analysis and Design Education](https://doi.org/10.1007/s10758-026-10022-7) — DOI: 10.1007/s10758-026-10022-7
 - [Applying Generative AI to the Learning Analytics Cycle to Support Competency Development in Health Professions Education](https://doi.org/10.18608/jla.2026.9145) — DOI: 10.18608/jla.2026.9145
