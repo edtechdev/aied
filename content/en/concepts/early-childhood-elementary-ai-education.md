@@ -1,7 +1,7 @@
 ---
 title: Early Childhood Education
 created: "2026-08-25T13:30:00-04:00"
-updated: "2026-12-15T17:05:00-05:00"
+updated: "2026-12-21T03:47:42-05:00"
 type: concept
 connected_resources: [ai-guidance-by-age]
 foundations: [ai-education, ai-literacy, computational-thinking]
@@ -11,11 +11,15 @@ level: [k 12, preschool]
 confidence: high
 reviewed_by: [editor]
 connected_concepts: [developmental-psychology, k-12, ai-literacy, computational-thinking, educational-robotics, pedagogical-agent, game-based-learning, experiential-learning, ai-education, math-education, writing-education, well-being, agency, pedagogical-safety, trust-calibration, equity-in-ai-education, digital-divide, parents-and-families]
-connected_articles: [early-childhood-ai-holistic-competencies-review-2026, preservice-early-childhood-genai-magnetism-2026, clara-developmental-appropriateness-children-stories-2026, preschool-teachers-ai-behavioral-intention-2026, ai-play-framework-early-childhood-2026, ai-toys-child-development-2026, tsingidou-ct-robotics-kindergarten-2026, ai-powered-personalized-learning-elementary-fractions-2026, elementary-writing-genai-systematic-review-2026, awareness-technological-isomorphism, icub-humanoid-storytelling-llm-hri-2025, human-ai-complementarity-social-emotional-learning-2026, play-ai-pre-k-kindergarten-ai-literacy-2026, demir-akar-ai-media-literacy-children-2026, luo-tahir-chatgpt-steam-lesson-planning-2026, vahedian-children-attitudes-ai-chatbot-2026, creative-project-approach-ai-early-childhood-2025, horowitz-kraus-children-chatgpt-cognitive-control-2026, ai-rated-classroom-observation-scores-2026, ai-literacy-ecec-curricula-four-country-2026, li-zhou-ai-tools-primary-english-scoping-review-2026, early-childhood-teacher-digital-media-literacy-bibliometric-2026, yim-ai-literacy-primary-schools-review-2025, barokah-ai-elementary-science-review-2026]
+connected_articles: [early-childhood-ai-holistic-competencies-review-2026, preservice-early-childhood-genai-magnetism-2026, clara-developmental-appropriateness-children-stories-2026, preschool-teachers-ai-behavioral-intention-2026, ai-play-framework-early-childhood-2026, ai-toys-child-development-2026, tsingidou-ct-robotics-kindergarten-2026, ai-powered-personalized-learning-elementary-fractions-2026, elementary-writing-genai-systematic-review-2026, awareness-technological-isomorphism, icub-humanoid-storytelling-llm-hri-2025, human-ai-complementarity-social-emotional-learning-2026, play-ai-pre-k-kindergarten-ai-literacy-2026, demir-akar-ai-media-literacy-children-2026, luo-tahir-chatgpt-steam-lesson-planning-2026, vahedian-children-attitudes-ai-chatbot-2026, creative-project-approach-ai-early-childhood-2025, horowitz-kraus-children-chatgpt-cognitive-control-2026, ai-rated-classroom-observation-scores-2026, ai-literacy-ecec-curricula-four-country-2026, li-zhou-ai-tools-primary-english-scoping-review-2026, early-childhood-teacher-digital-media-literacy-bibliometric-2026, yim-ai-literacy-primary-schools-review-2025, barokah-ai-elementary-science-review-2026, liang-integration-generative-artificial-intelligence-early-2026]
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1214
     role: revision
     date: "2026-12-15"
+    agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-21"
     agent: hermes-agent
 ---
 
@@ -90,6 +94,8 @@ A four-country comparison sharpens the curriculum gap: Japan, South Korea and Ch
 A first neuroimaging window on this question arrives with a caution: 6–7-year-olds holding a five-minute spoken conversation with ChatGPT in an MRI scanner showed weaker within-network connectivity than adults in the frontoparietal control, salience and dorsal attention networks, at matched creativity scores, and lacked the creativity–connectivity coupling adults showed. Because those executive functions are still immature at first grade, the authors read the result as relevant to the minimum-age debate — while flagging a framing confound and the absence of a no-ChatGPT control as limits on what it settles ([[horowitz-kraus-children-chatgpt-cognitive-control-2026|Horowitz-Kraus et al. (2026)]]).
 
 **In early childhood settings, generative AI has arrived as office software.** Seventy-five Australian educators described using [[generative-ai|generative AI]] for administration, planning and assessment, family communication and [[educational-development|professional development]], and none during contact time with children ([[tehrani-genai-australian-early-childhood-critical-realism-2027|Tehrani et al., 2027]]). The benefit is time and analytical scaffolding for documentation; the cost accumulates with breadth, from child privacy and inauthentic tone at one purpose to professional alienation and data-governance worries at four. A sector [[educational-policy-ai|policy]] that assumes classroom use would be aimed at the wrong door.
+
+Policy for the early years is still being argued into existence. [[liang-integration-generative-artificial-intelligence-early-2026|Liang and Tan (2026)]] interviewed seven Australian academics and found conditional support for dedicated generative AI policy in early childhood education and care, anchored in child welfare, developmental appropriateness, ethics and educator professionalism. Experts criticized existing policymaking as delayed, generic and top-down, and favored blended top-down and bottom-up processes with broad stakeholder involvement. The study is a qualitative expert interview, not an evaluation of implemented policy.
 
 ## Implications for Practice
 

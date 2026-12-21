@@ -1,7 +1,7 @@
 ---
 title: Engineering Education
 created: "2026-08-17T10:45:00-04:00"
-updated: "2026-12-20T14:18:42-05:00"
+updated: "2026-12-21T03:47:42-05:00"
 type: concept
 foundations: [ai-literacy, educational-development]
 assessment: [assessment]
@@ -13,7 +13,7 @@ level: [higher ed]
 confidence: high
 reviewed_by: [editor]
 connected_concepts: [problem-based-learning, stem-education, cs-education, design-education, math-education, physics-education, professional-training, educational-development, assessment, ethics, higher-ed, ai-education, generative-ai]
-connected_articles: [apostolakis-trusstutor-bench-statics-2026, mechanical-engineering-ai-curriculum-2026, pbl-biomedical-engineering-genai-2026, engineering-faculty-metaphors-ai-understanding-2026, tam-critical-use-genai-engineering-2026, socio-cognitive-genai-adoption-engineering-2026, ethical-use-ai-engineering-education-review-2026, multimodal-embodied-cognition-oral-explanations-2026, ai-engineering-computing-workforce-grey-literature-2026, ai-engineering-education-balancing-act, structured-ai-demonstrations-engineering-mechanics, isaza-chatgpt-engineering-prompting-2026, liu-ai-sustainable-engineering-education-2026, yin-arthur-ai-teaching-assistant-engineering-econ-2026, genai-xr-architectural-design-education-2026, habit-over-intention-genai-help-seeking-engineering-2026, chiguer-re-tutor-engineering-diagnostic-reasoning-2026, olanipekun-ai-construction-education-2026, preece-ai-bim-built-environment-education-2026, bento-genai-iot-engineering-education-framework-2026]
+connected_articles: [apostolakis-trusstutor-bench-statics-2026, mechanical-engineering-ai-curriculum-2026, pbl-biomedical-engineering-genai-2026, engineering-faculty-metaphors-ai-understanding-2026, tam-critical-use-genai-engineering-2026, socio-cognitive-genai-adoption-engineering-2026, ethical-use-ai-engineering-education-review-2026, multimodal-embodied-cognition-oral-explanations-2026, ai-engineering-computing-workforce-grey-literature-2026, ai-engineering-education-balancing-act, structured-ai-demonstrations-engineering-mechanics, isaza-chatgpt-engineering-prompting-2026, liu-ai-sustainable-engineering-education-2026, yin-arthur-ai-teaching-assistant-engineering-econ-2026, genai-xr-architectural-design-education-2026, habit-over-intention-genai-help-seeking-engineering-2026, chiguer-re-tutor-engineering-diagnostic-reasoning-2026, olanipekun-ai-construction-education-2026, preece-ai-bim-built-environment-education-2026, bento-genai-iot-engineering-education-framework-2026, lopez-vargas-performance-interaction-ethical-evaluation-use-2026]
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1214
     role: revision
@@ -33,7 +33,7 @@ ai_assist:
     agent: hermes-agent
   - model: deepseek/deepseek-v4.1-flash-1214
     role: revision
-    date: "2026-12-20"
+    date: "2026-12-21"
     agent: hermes-agent
 ---
 
@@ -77,6 +77,8 @@ Engineering education research is distinctive because it sits at the intersectio
 ## Signature concerns
 
 Engineering education's signature concerns shape how AI is taken up: **hands-on and laboratory learning** (and what is lost when AI simulates practice), **professional formation** (ethical responsibility, safety, and societal impact), **design and problem-solving** (how much cognitive work AI should do), and **competency-based preparation for the workforce**. These make engineering education a rich site for studying whether AI augments or displaces the cognitive work essential to professional expertise — paralleling debates in [[physics-education|physics education]], [[math-education|math education]], and [[cs-education|CS education]].
+
+Student ethical judgment is becoming part of that formation. [[lopez-vargas-performance-interaction-ethical-evaluation-use-2026|López-Vargas et al. (2026)]] combined a 340-student first-year classroom study of debugging faulty C code with ChatGPT under a ten-minute limit and a small mock ethics committee of fourth-year students. Access did not guarantee success: reported success was associated with fewer, more targeted prompts and verification, while more frequent prompting was negatively associated with success. Students accepted AI for formative support but rejected it for summative assessment, surveillance and autonomous grading, preferring assessment redesign to sanctions against students.
 
 ## Connections to related concepts
 

@@ -7,7 +7,7 @@
 > **Scope of this file:** it lists work in progress only — articles whose full text is still being sought, and pages waiting on a source before their practice and limitations sections can be written. Candidates appear here only while they are being pursued, and no outcome is recorded; items judged unsuitable for the knowledge base are tracked outside this repository.
 
 **Last updated:** 2026-12-20
-**Total backlog:** 7 articles awaiting a full text · 439 candidates ranked for a later run · 52 truncated source texts awaiting PDFs · 19 pages awaiting a full text before their practice and limitations sections can be written
+**Total backlog:** 7 articles awaiting a full text · 429 candidates ranked for a later run · 52 truncated source texts awaiting PDFs · 19 pages awaiting a full text before their practice and limitations sections can be written
 
 ## Awaiting full text
 
@@ -54,20 +54,10 @@ pages still need a PDF supplied. They are left intact rather than being declined
 
 ## Ranked for a later run — 2026-12-20 (open-access scan)
 
-Open-access candidates from the 2026-12-20 scan, screened against the wiki and the existing backlog. All 446 candidates are queued here; no per-run cap limits how many may be added to the backlog.
+Open-access candidates from the 2026-12-20 scan, screened against the wiki and the existing backlog. All 436 candidates are queued here; no per-run cap limits how many may be added to the backlog.
 
 - [Emotion-related responses in VR classroom simulations: An AI-based analysis of preservice teachers’ conflict management](https://doi.org/10.1007/s10639-026-14140-8) — DOI: 10.1007/s10639-026-14140-8
-- [Eliciting Student Authority over AI Feedback: The AI as Critic Mechanism in SAGE-Based Systems Analysis and Design Education](https://doi.org/10.1007/s10758-026-10022-7) — DOI: 10.1007/s10758-026-10022-7
-- [Applying Generative AI to the Learning Analytics Cycle to Support Competency Development in Health Professions Education](https://doi.org/10.18608/jla.2026.9145) — DOI: 10.18608/jla.2026.9145
-- [Changing Student Perceptions and Adoption Readiness for Generative AI Chatbots in Sino-British STEM Education: A Two-Wave Repeated Cross-Sectional Study (2023–2025)](https://doi.org/10.3390/educsci16091358) — DOI: 10.3390/educsci16091358
-- [AI-enhanced legal pedagogy: a case study of generative AI integration in property law courses](https://doi.org/10.1007/s11423-026-10698-9) — DOI: 10.1007/s11423-026-10698-9
 - [Beyond AI Literacy: Exploring Pre-Service Teachers’ Pedagogical and Ethical Reasoning in Generative AI Integration in Education](https://doi.org/10.1177/07356331261479569) — DOI: 10.1177/07356331261479569
-- [Exploring student use of generative AI in higher education: A dual-institutional study](https://doi.org/10.1007/s10639-026-14100-2) — DOI: 10.1007/s10639-026-14100-2
-- [Performance, interaction, and ethical evaluation in the use of generative artificial intelligence in engineering education](https://doi.org/10.1007/s10639-026-14112-y) — DOI: 10.1007/s10639-026-14112-y
-- [From Experimentation to Integration: How Professional Learning Groups Supported Independent School Teachers’ Use of Generative AI](https://doi.org/10.3390/educsci16081302) — DOI: 10.3390/educsci16081302
-- [The illusion of agency: deconstructing AI’s influence on the generation of authentic agency in early childhood](https://doi.org/10.1007/s44436-026-00040-8) — DOI: 10.1007/s44436-026-00040-8
-- [The integration of generative artificial intelligence into early childhood education and care policies in Australia: an expert interview](https://doi.org/10.1007/s44436-026-00041-7) — DOI: 10.1007/s44436-026-00041-7
-- [Living Structure + AI: A New Episteme for Liberal Arts and Whole-Person Education in the Era of Artificial Intelligence](https://doi.org/10.3390/educsci16081273) — DOI: 10.3390/educsci16081273
 - [Knowing Is Not Enough: Perceived Familiarity with Generative AI, Support Needs, and Critical–Responsible Orientation Among Higher Education Students](https://doi.org/10.3390/educsci16081259) — DOI: 10.3390/educsci16081259
 - [Enhancing Assessment Through AI: Practical Strategies and Implications](https://doi.org/10.1007/s10758-026-10012-9) — DOI: 10.1007/s10758-026-10012-9
 - [Predicting Student Outcomes in Open High Schools Using Educational Data Mining](https://doi.org/10.19173/irrodl.v27i3.8858) — DOI: 10.19173/irrodl.v27i3.8858

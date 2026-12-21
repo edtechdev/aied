@@ -1,7 +1,7 @@
 ---
 title: "Legal Education"
 created: "2026-09-18T05:10:00-04:00"
-updated: "2026-12-20T12:14:58-05:00"
+updated: "2026-12-21T03:47:42-05:00"
 type: concept
 foundations: [critical-thinking, reducing-ai-misuse]
 pedagogy: [career-development-and-readiness, experiential-learning, professional-training, socratic-method]
@@ -16,7 +16,7 @@ page_kind: [synthesis]
 confidence: medium
 reviewed_by: [editor]
 connected_concepts: [academic-integrity, assessment-validity, authentic-assessment, ai-use-disclosure, governance, educational-policy-ai, critical-thinking, case-based-learning, socratic-method, experiential-learning, professional-training, career-development-and-readiness, ai-literacy, hallucination-risk, legal-issues-and-risks]
-connected_articles: [lorteau-sarro-ai-legal-education-2025, gutowski-hurley-genai-policy-legal-education-2025, llm-turing-test-italian-legal-exams-2026, tuo-armada-multi-agent-debate-overreliance-2026, xie-genai-mystery-game-legal-education-2026, hargreaves-vibe-coding-simulated-legal-client-2026, abdou-ai-quality-legal-education-uae-2026]
+connected_articles: [lorteau-sarro-ai-legal-education-2025, gutowski-hurley-genai-policy-legal-education-2025, llm-turing-test-italian-legal-exams-2026, tuo-armada-multi-agent-debate-overreliance-2026, xie-genai-mystery-game-legal-education-2026, hargreaves-vibe-coding-simulated-legal-client-2026, abdou-ai-quality-legal-education-uae-2026, liu-enhanced-legal-pedagogy-generative-integration-2026]
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
     role: revision
@@ -29,6 +29,10 @@ ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1214
     role: revision
     date: "2026-12-20"
+    agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-21"
     agent: hermes-agent
 
 ---
@@ -48,6 +52,8 @@ Legal education prepares students for a licensed profession with its own rules o
 The evidence base is currently thin and policy-heavy. One substantial article carries most of the weight: [[gutowski-hurley-genai-policy-legal-education-2025|Gutowski and Hurley (2025)]] surveyed and compared institutional generative AI policies across ABA-approved US law schools and proposed a governance framework. That imbalance is itself a finding, and it is stated plainly rather than papered over.
 
 Experimental evidence is beginning to arrive: [[xie-genai-mystery-game-legal-education-2026|Xie et al. (2026)]] randomized 84 law [[undergraduate-education|undergraduates]] to a GenAI-authored mystery role-play game or to the same instructor's lecture, and the game group scored far higher on a knowledge-and-reasoning post-test (partial *η*² = 0.566).
+
+A semester-long property law case extends the empirical base beyond an isolated game. [[liu-enhanced-legal-pedagogy-generative-integration-2026|Liu (2026)]] compared GenAI-enhanced instruction with traditional teaching for third-year law students at a Chinese university, using a mixed-methods design with surveys, interviews, reflections and classroom observations. Legal reasoning gains were larger in the GenAI condition, strongest for applying principles and persuasive argument and weakest for recall, while perceived usefulness and instructor guidance shaped adoption and outcomes.
 
 Abdou et al. (2026) argue that AI can improve legal education only if curricula, faculty development and ethical standards are redesigned around independent legal reasoning and academic integrity ([[abdou-ai-quality-legal-education-uae-2026|Abdou et al., 2026]]).
 
