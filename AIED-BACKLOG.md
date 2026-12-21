@@ -7,7 +7,7 @@
 > **Scope of this file:** it lists work in progress only — articles whose full text is still being sought, and pages waiting on a source before their practice and limitations sections can be written. Candidates appear here only while they are being pursued, and no outcome is recorded; items judged unsuitable for the knowledge base are tracked outside this repository.
 
 **Last updated:** 2026-12-20
-**Total backlog:** 7 articles awaiting a full text · 277 candidates ranked for a later run · 52 truncated source texts awaiting PDFs · 19 pages awaiting a full text before their practice and limitations sections can be written
+**Total backlog:** 7 articles awaiting a full text · 267 candidates ranked for a later run · 52 truncated source texts awaiting PDFs · 19 pages awaiting a full text before their practice and limitations sections can be written
 
 ## Awaiting full text
 
@@ -61,7 +61,7 @@ In-scope candidates from the 2026-12-18..21 scan ranked worth ingesting but beyo
 
 ## Ranked for a later run — 2026-12-20 (open-access scan)
 
-Open-access candidates from the 2026-12-20 scan, screened against the wiki and the existing backlog. All 284 candidates are queued here; no per-run cap limits how many may be added to the backlog.
+Open-access candidates from the 2026-12-20 scan, screened against the wiki and the existing backlog. All 274 candidates are queued here; no per-run cap limits how many may be added to the backlog.
 
 - [Emotion-related responses in VR classroom simulations: An AI-based analysis of preservice teachers’ conflict management](https://doi.org/10.1007/s10639-026-14140-8) — DOI: 10.1007/s10639-026-14140-8
 - [Beyond AI Literacy: Exploring Pre-Service Teachers’ Pedagogical and Ethical Reasoning in Generative AI Integration in Education](https://doi.org/10.1177/07356331261479569) — DOI: 10.1177/07356331261479569
@@ -77,17 +77,7 @@ Open-access candidates from the 2026-12-20 scan, screened against the wiki and t
 - [Generative
                     AI
                     for Collaborative Learning: Fostering Critical Thinking in Teacher Education](https://doi.org/10.1002/jcal.70256) — DOI: 10.1002/jcal.70256
-- [Exploring ethical concerns and affordances of generative AI in higher education: Perspectives of underserved students](https://doi.org/10.58459/rptel.2027.22011) — DOI: 10.58459/rptel.2027.22011
-- [AI in education: new tools to navigate the AI reality](https://doi.org/10.3389/feduc.2026.1765510) — DOI: 10.3389/feduc.2026.1765510
-- [AI as a co-regulator: relational design for strengthening self-regulated learning](https://doi.org/10.3389/feduc.2026.1761602) — DOI: 10.3389/feduc.2026.1761602
-- [Higher education students’ perspectives on GenAI in learning and career futures in the Visegrad countries](https://doi.org/10.1016/j.caeo.2026.100357) — DOI: 10.1016/j.caeo.2026.100357
 - [Can asynchronous learning modules about generative AI increase students’ knowledge, skills, and self-efficacy for genAI?](https://doi.org/10.1016/j.compedu.2026.105640) — DOI: 10.1016/j.compedu.2026.105640
-- [AI literacy for teacher educators: a holistic curriculum for capacity-building in higher education](https://doi.org/10.3389/feduc.2026.1745768) — DOI: 10.3389/feduc.2026.1745768
-- [Ranking the challenges of AI adoption in elementary education using fuzzy best-worst method approach](https://doi.org/10.3389/feduc.2026.1795970) — DOI: 10.3389/feduc.2026.1795970
-- [Project-based learning as a pathway to writing autonomy and responsible AI use in university EFL learners](https://doi.org/10.3389/feduc.2026.1757812) — DOI: 10.3389/feduc.2026.1757812
-- [Modeling K-12 teachers’ continuance intention to use generative AI: influencing factors and a hybrid SEM-ANN approach](https://doi.org/10.3389/feduc.2026.1755301) — DOI: 10.3389/feduc.2026.1755301
-- [IncluLearn AI: a user-centered adaptive tutoring system for digital skill development among women with disabilities](https://doi.org/10.3389/feduc.2026.1783693) — DOI: 10.3389/feduc.2026.1783693
-- [Human and AI support in higher education: a hybrid model for an enhanced learning experience](https://doi.org/10.3389/feduc.2026.1772646) — DOI: 10.3389/feduc.2026.1772646
 - [Generative AI and the assurance of academic integrity in the context of South American higher education](https://doi.org/10.3389/feduc.2026.1796556) — DOI: 10.3389/feduc.2026.1796556
 - [Application of an iterative generative AI-augmented teaching model in medical immunology education](https://doi.org/10.3389/frai.2026.1788369) — DOI: 10.3389/frai.2026.1788369
 - [The impact of technostress and generative AI on EFL mathematic metacognitive reading strategies and digital classroom burnout in SDG-aligned education](https://doi.org/10.1038/s41598-026-47683-4) — DOI: 10.1038/s41598-026-47683-4
