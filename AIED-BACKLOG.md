@@ -7,7 +7,7 @@
 > **Scope of this file:** it lists work in progress only — articles whose full text is still being sought, and pages waiting on a source before their practice and limitations sections can be written. Candidates appear here only while they are being pursued, and no outcome is recorded; items judged unsuitable for the knowledge base are tracked outside this repository.
 
 **Last updated:** 2026-12-20
-**Total backlog:** 7 articles awaiting a full text · 369 candidates ranked for a later run · 52 truncated source texts awaiting PDFs · 19 pages awaiting a full text before their practice and limitations sections can be written
+**Total backlog:** 7 articles awaiting a full text · 359 candidates ranked for a later run · 52 truncated source texts awaiting PDFs · 19 pages awaiting a full text before their practice and limitations sections can be written
 
 ## Awaiting full text
 
@@ -54,7 +54,7 @@ pages still need a PDF supplied. They are left intact rather than being declined
 
 ## Ranked for a later run — 2026-12-20 (open-access scan)
 
-Open-access candidates from the 2026-12-20 scan, screened against the wiki and the existing backlog. All 376 candidates are queued here; no per-run cap limits how many may be added to the backlog.
+Open-access candidates from the 2026-12-20 scan, screened against the wiki and the existing backlog. All 366 candidates are queued here; no per-run cap limits how many may be added to the backlog.
 
 - [Emotion-related responses in VR classroom simulations: An AI-based analysis of preservice teachers’ conflict management](https://doi.org/10.1007/s10639-026-14140-8) — DOI: 10.1007/s10639-026-14140-8
 - [Beyond AI Literacy: Exploring Pre-Service Teachers’ Pedagogical and Ethical Reasoning in Generative AI Integration in Education](https://doi.org/10.1177/07356331261479569) — DOI: 10.1177/07356331261479569
@@ -65,16 +65,6 @@ Open-access candidates from the 2026-12-20 scan, screened against the wiki and t
 - [Revisiting the Ethical Boundaries and Disclosure Practices of AI-infused Academic Writing: a Scopus-based Bibliometric Analysis](https://doi.org/10.1007/s10805-026-09753-0) — DOI: 10.1007/s10805-026-09753-0
 - [Redefining and measuring student agency in AI-assisted learning: Development and validation of the agentic engagement with AI (AE-AI) scale](https://doi.org/10.1016/j.compedu.2026.105687) — DOI: 10.1016/j.compedu.2026.105687
 - [Dose-response patterns in mathematics intervention for at-risk K–3 learners: implications for progress monitoring](https://doi.org/10.1007/s44436-026-00036-4) — DOI: 10.1007/s44436-026-00036-4
-- [Integrating generative AI with open educational practices (OEP) in an online learning environment:  Perceptions of College instructors, Potentials, and Challenges](https://doi.org/10.24059/olj.v30i2.4663) — DOI: 10.24059/olj.v30i2.4663
-- [Graduate Teacher Education Students Evaluate Generative AI](https://doi.org/10.24059/olj.v30i2.5856) — DOI: 10.24059/olj.v30i2.5856
-- [Graduate Students at the Frontier of GenAI: Emerging Trends from a Southwest Borderland University](https://doi.org/10.24059/olj.v30i2.5529) — DOI: 10.24059/olj.v30i2.5529
-- [Educating the Educators About AI: Strategic Initiatives in a Graduate School of Education](https://doi.org/10.24059/olj.v30i2.5450) — DOI: 10.24059/olj.v30i2.5450
-- [Asked & Answered: Using AI to Nudge Student Metacognition and Responsibility for Learning](https://doi.org/10.24059/olj.v30i2.5848) — DOI: 10.24059/olj.v30i2.5848
-- [AI-enabled sign language interpretation in E-learning: a structural modelling of the perspectives of African sign language interpreters](https://doi.org/10.1007/s10639-026-14031-y) — DOI: 10.1007/s10639-026-14031-y
-- [Beyond FIRST LEGO League: AI-era Transition, Fragmentation, and the Future of Global Educational Robotics](https://doi.org/10.1007/s11528-026-01196-z) — DOI: 10.1007/s11528-026-01196-z
-- [Motivation and technology in voice-AI adoption: an empirical validation of the integrated model in social studies classrooms](https://doi.org/10.1007/s10639-026-14032-x) — DOI: 10.1007/s10639-026-14032-x
-- [Enhancing knowledge gain in virtual learning teams: the role of AI explainability, team cohesion, and perceived virtuality](https://doi.org/10.1007/s10639-026-14048-3) — DOI: 10.1007/s10639-026-14048-3
-- [Rethinking teacher education in the context of AI-powered social-emotional learning: A systematic mapping review](https://doi.org/10.58459/rptel.2027.22015) — DOI: 10.58459/rptel.2027.22015
 - [Multi-Level Barriers to Generative AI Adoption Across Disciplines and Professional Roles in Higher Education](https://doi.org/10.3390/educsci16060838) — DOI: 10.3390/educsci16060838
 - [Enhancing programming education with emotion-aware chatbot interfaces: a Wizard-of-Oz study among Arabic-speaking university students](https://doi.org/10.1186/s41239-026-00600-1) — DOI: 10.1186/s41239-026-00600-1
 - [Chatbot-Supported Written Mediation and Pluricultural Competence in Adult EFL: An Exploratory Study in Official Language Schools](https://doi.org/10.3390/educsci16060844) — DOI: 10.3390/educsci16060844

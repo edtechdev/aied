@@ -1,7 +1,7 @@
 ---
 title: Speech and Voice Technologies
 created: "2026-09-16T14:29:36-04:00"
-updated: "2026-12-20T08:17:12-05:00"
+updated: "2026-12-21T07:06:59-05:00"
 type: concept
 technology: [generative-ai, multimodal]
 assessment: [assessment]
@@ -12,7 +12,7 @@ level: [k 12, higher ed, adult learning]
 discipline: [language learning]
 reviewed_by: [editor]
 connected_concepts: [language-learning, conversational-ai, accessibility, assistive-technology, assessment, authentic-assessment, human-in-the-loop-ai, multimodal, inclusive-learning, equity-in-ai-education]
-connected_articles: [chatbots-oral-proficiency-efl-systematic-review, voice-based-ai-feedback-interviews-higher-ed-2026, asr-english-speaking-feedback-metacognition-2026, genai-pronunciation-feedback-wtc-2026, llm-tts-dialogue-lesson-generation, watanabe-dialogue-format-learner-characteristics-2026, ai-interlocutor-l2-spoken-dialogue, kutti-ai-voice-first-learning-companion, agent-voice-accents-k12-group-learning, asynchronous-oral-assessment-2026, fenton-oral-exams-ai-authentic-assessment-2025, ai-supported-oral-assessment-tvet-2026, student-ai-interaction-consecutive-interpreting-2026, gpt-item-generation-l2-listening-2026, multimodal-embodied-cognition-oral-explanations-2026, ai-guided-learning-audiovideo-2026, llm-question-generation-deaf-hard-of-hearing-2026, ai-tutor-modality-randomized-field-experiment-2026, ai-mediated-input-medical-english-asr-2026, du-conversational-ai-spoken-english-2026]
+connected_articles: [chatbots-oral-proficiency-efl-systematic-review, voice-based-ai-feedback-interviews-higher-ed-2026, asr-english-speaking-feedback-metacognition-2026, genai-pronunciation-feedback-wtc-2026, llm-tts-dialogue-lesson-generation, watanabe-dialogue-format-learner-characteristics-2026, ai-interlocutor-l2-spoken-dialogue, kutti-ai-voice-first-learning-companion, agent-voice-accents-k12-group-learning, asynchronous-oral-assessment-2026, fenton-oral-exams-ai-authentic-assessment-2025, ai-supported-oral-assessment-tvet-2026, student-ai-interaction-consecutive-interpreting-2026, gpt-item-generation-l2-listening-2026, multimodal-embodied-cognition-oral-explanations-2026, ai-guided-learning-audiovideo-2026, llm-question-generation-deaf-hard-of-hearing-2026, ai-tutor-modality-randomized-field-experiment-2026, ai-mediated-input-medical-english-asr-2026, du-conversational-ai-spoken-english-2026, ozturk-motivation-technology-voice-adoption-empirical-2026]
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1214
     role: revision
@@ -25,6 +25,10 @@ ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1214
     role: revision
     date: "2026-12-20"
+    agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-21"
     agent: hermes-agent
 ---
 
@@ -103,6 +107,7 @@ Scope check. The subject is the spoken channel and the technology that carries i
 - Administrators can price a spoken channel against its actual gains, since voice raised dialogue turns without changing mastery and cost more per minute to deliver.
 - Instructors can have learners reflect on their own strategy rather than prescribing one interaction pattern, because the pattern stays invisible until surfaced.
 - Policymakers can treat recorded learner voice as personal and cultural data, with local storage, a deletion period, and explicit checking of accents before results are used.
+- Teacher adoption adds a motivational layer to the spoken channel. [[ozturk-motivation-technology-voice-adoption-empirical-2026|Öztürk (2026)]] surveyed pre-service and in-service social studies teachers in Turkey with an integrated model linking self-determination, technology acceptance, and planned behavior. Autonomy, competence, relatedness, perceived usefulness and ease of use, attitudes, norms, and perceived control all predicted intention, together explaining 48% of its variance; the structure was largely invariant by career stage, except autonomy mattered more to in-service teachers' usefulness judgments.
 
 ## What Remains Uncertain
 

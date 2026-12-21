@@ -1,7 +1,7 @@
 ---
 title: "Open Education"
 created: "2026-10-28T18:32:28-04:00"
-updated: "2026-12-15T17:05:00-05:00"
+updated: "2026-12-21T07:06:59-05:00"
 type: concept
 technology: [open-source, generative-ai]
 pedagogy: [active-learning, collaborative-learning]
@@ -23,8 +23,12 @@ ai_assist:
     role: revision
     date: "2026-12-15"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-21"
+    agent: hermes-agent
 connected_concepts: [open-source, legal-issues-and-risks, regulation, generative-ai, educational-policy-ai, governance, equity-in-ai-education, curriculum-design, active-learning, collaborative-learning, authentic-assessment, sustainability, global-south, ai-literacy, digital-divide, accessibility, change-management]
-connected_articles: [beznosko-local-ai-rag-physics-oer-2026, powell-chatbot-enhanced-oer-composition-2026, jordan-faculty-ai-oer-creation-2025, tlili-double-edged-sword-oer-generative-ai-2026, atenas-oer-digital-public-goods-2026, deimann-rethinking-openness-ai-2026, clinton-lisell-open-pedagogy-ai-tools-2026, duan-open-educational-practices-evolution-2026, guo-teachers-ai-literacy-open-education-practices-2026, rodes-paragarino-oer-generative-ai-framework-2026, gonzalez-miy-active-learning-mentoring-ai-oer-2026, ryu-developing-ai-literacy-oer-2026, ahmadfard-interactive-oer-review-2026, patino-ai-international-cooperation-open-education-2026, peng-personalized-recommendation-oer-2026, panda-editorial-digital-transformation-open-education-2026]
+connected_articles: [beznosko-local-ai-rag-physics-oer-2026, powell-chatbot-enhanced-oer-composition-2026, jordan-faculty-ai-oer-creation-2025, tlili-double-edged-sword-oer-generative-ai-2026, atenas-oer-digital-public-goods-2026, deimann-rethinking-openness-ai-2026, clinton-lisell-open-pedagogy-ai-tools-2026, duan-open-educational-practices-evolution-2026, guo-teachers-ai-literacy-open-education-practices-2026, rodes-paragarino-oer-generative-ai-framework-2026, gonzalez-miy-active-learning-mentoring-ai-oer-2026, ryu-developing-ai-literacy-oer-2026, ahmadfard-interactive-oer-review-2026, patino-ai-international-cooperation-open-education-2026, peng-personalized-recommendation-oer-2026, panda-editorial-digital-transformation-open-education-2026, salhab-integrating-generative-open-educational-practices-2026]
 ---
 
 > **Open education** — the movement and the practice of teaching with openly licensed content, and the pedagogy that treats students as producers of it rather than consumers. Its two artifacts are the open educational resource and the open pedagogical assignment; its license is what makes reuse lawful, and its claim is that both lower cost and widen authorship. [[generative-ai|Generative AI]] now presses on all three: it collapses the cost of making content, it muddies who authored a remixed resource, and it gives institutions a cheap alternative to the commons they were asked to fund.
@@ -66,6 +70,8 @@ The institutional case for openness is also made on autonomy. [[panda-editorial-
 Open pedagogy moves the student from consumer to contributor: an assignment produces something that is published, licensed and reusable. [[clinton-lisell-open-pedagogy-ai-tools-2026|Clinton-Lisell (2026)]] provides the field's cleanest test of the idea. Two sections of an introductory [[early-childhood-elementary-ai-education|child development]] course updated the same textbook, one of them with generative AI tools. Across 113 assignments, students in both sections reported growing [[information-and-media-literacy|information literacy]] skill, and the gain was statistically indistinguishable between them: a time effect of F(1, 84) = 47.30, p < 0.001, partial η2 = 0.36, against a time by section interaction of F(1, 84) = 0.04, p = 0.85. The AI section completed more work and scored slightly lower, 174.73 against 173.86 out of 180.
 
 Practice has a maturity literature of its own. [[duan-open-educational-practices-evolution-2026|Duan (2026)]] screened 540 records to fourteen models of open educational practice under [[meta-analysis-systematic-review|PRISMA]] 2020, compared them on three dimensions, and concluded that generative AI sits underneath established models rather than displacing them, an argument the paper locates against [[tpack|TPACK]]. [[ahmadfard-interactive-oer-review-2026|Ahmadfard (2026)]] reaches a similar conclusion about interactivity in a structured review running from 1970: interactive features are a design argument more than a demonstrated effect, and the strongest effect sizes it reports are borrowed from earlier [[physics-education|physics education]] work rather than measured in OER.
+
+Instructor perceptions add an adoption-side view of the same intersection. [[salhab-integrating-generative-open-educational-practices-2026|Salhab (2026)]] surveyed 50 college instructors at Palestine Technical University-Kadoorie and interviewed a subset about integrating generative AI with open educational practices. Participants valued content co-creation, personalization, time savings, and inclusive access, while naming data privacy, attribution, and quality as unresolved; the reported component pattern was internally inconsistent across the abstract and results table, so the study is best read as an early perception map from one institution.
 
 Two further studies show how quickly the practice layer becomes a governance layer. [[patino-ai-international-cooperation-open-education-2026|Patiño, Martínez-Pérez, Ramírez-Montoya, and Miranda (2026)]] document a UNESCO and ICDE residency of 110 participants from 13 countries in 10 teams, but their survey base is 72 responses from 54 institutions with no response rate, which is thin support for a roadmap aimed at the UN 2030 Agenda. And [[guo-teachers-ai-literacy-open-education-practices-2026|Guo, Lu, and Gao (2026)]] surveyed 512 teachers across 30 Chinese provinces on whether AI literacy translates into open teaching practice, finding an indirect path through innovative behavior of 0.218 at low institutional support that falls to a non-significant 0.042 at high support.
 

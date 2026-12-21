@@ -1,7 +1,7 @@
 ---
 title: Graduate Education
 created: "2026-11-15T00:10:00-05:00"
-updated: "2026-12-21T06:52:11-05:00"
+updated: "2026-12-21T07:06:59-05:00"
 type: concept
 pedagogy: [professional-training, self-regulated-learning, scaffolding, metacognition, collaborative-learning]
 technology: [generative-ai, llm, simulation, intelligent-tutoring, learning-analytics]
@@ -27,7 +27,7 @@ ai_assist:
     date: "2026-12-21"
     agent: hermes-agent
 connected_concepts: [academic-integrity, assessment-validity, ai-literacy, cognitive-offloading, evaluative-judgment, professional-training, medical-education, business-education, career-development-and-readiness, oral-assessment]
-connected_articles: [genai-medical-education-transformation-review-2026, packard-thinking-partner-framework-adult-learners-2026, issa-teamwork-framework-academic-integrity-2024, genai-dependence-research-creativity-2026, giancotti-data-provenance-health-ai-curricula-2026, ai-tutor-modality-randomized-field-experiment-2026, assigned-ai-preclass-student-engagement-2026, llm-grading-assistants-public-health-2026, genai-cognitive-offloading-learner-agency-review-2026, patrick-ai-higher-order-thinking-systematic-review-2025, morales-cevallos-ai-forensic-science-education-2026, luo-ai-readiness-graduate-research-self-efficacy-2026, guanilo-pareja-genai-doctoral-supervision-2026, chen-genai-self-directed-learning-graduate-seminar-2026, zaripova-genai-self-regulation-neuroai-competence-2026, idea-model-doctoral-education-genai-2026, puri-rethinking-doctoral-careers-ai-reshaped-academy-2026, brown-promise-paradox-doctoral-education-2026]
+connected_articles: [genai-medical-education-transformation-review-2026, packard-thinking-partner-framework-adult-learners-2026, issa-teamwork-framework-academic-integrity-2024, genai-dependence-research-creativity-2026, giancotti-data-provenance-health-ai-curricula-2026, ai-tutor-modality-randomized-field-experiment-2026, assigned-ai-preclass-student-engagement-2026, llm-grading-assistants-public-health-2026, genai-cognitive-offloading-learner-agency-review-2026, patrick-ai-higher-order-thinking-systematic-review-2025, morales-cevallos-ai-forensic-science-education-2026, luo-ai-readiness-graduate-research-self-efficacy-2026, guanilo-pareja-genai-doctoral-supervision-2026, chen-genai-self-directed-learning-graduate-seminar-2026, zaripova-genai-self-regulation-neuroai-competence-2026, idea-model-doctoral-education-genai-2026, puri-rethinking-doctoral-careers-ai-reshaped-academy-2026, brown-promise-paradox-doctoral-education-2026, parra-graduate-students-frontier-genai-emerging-2026]
 ---
 
 > **Graduate Education** — advanced study after a bachelor's degree, in master's, doctoral, or professional programs, where candidates learn to frame questions, produce evidence, and defend their conclusions.
@@ -105,6 +105,8 @@ The employability literature is mostly a promise. A synthesis of 46 publications
 Among US doctorate recipients with definite employment commitments ([[puri-rethinking-doctoral-careers-ai-reshaped-academy-2026|Puri and Dubey, 2026]]), the share entering academe fell from 48 percent in 2001 to 36 percent in 2021, so non-academic careers are the majority destination rather than a fallback. As generative AI lowers the cost of routine execution, doctoral programs can treat those careers as designed outcomes and publish program-level destination data to applicants before enrollment.
 
 The literacy construct is better specified than it is measured. Zhi, Yang, and Huang interviewed 14 professors who supervise master's and doctoral students and derived five dimensions, from cognitive foundation and operational skills to [[critical-thinking|higher-order thinking]], metacognitive [[reflection|reflection]], and ethical responsibility. Their 15-item scale fit 308 graduate students, but each indicator is a single self-report item ([[zhi-modeling-measuring-graduate-genai-literacy-2026]]).
+
+Students also build their own rules when institutional guidance lags. [[parra-graduate-students-frontier-genai-emerging-2026|Parra et al. (2026)]] used a qualitative descriptive survey of 24 graduate students in online educational technology courses at a southwest borderland university. Students moved from limited prior exposure toward purpose-driven use for brainstorming, writing, and teaching; they framed generative AI as a collaborative partner but raised accuracy, over-reliance, equity, and integrity concerns, and described policy as fragmented and usually set course by course.
 
 Two [[curriculum-design|curriculum]] findings matter for supervisors. Among 36 US health AI programs, 80.6% taught [[ethics]] and 22.2% taught data provenance at the level the authors set, and 76.1% of named instructors came from computational disciplines against 3.3% from the social sciences or [[humanities-education|humanities]]. Among 1,157 graduate students in China, functional GenAI dependence was associated with higher [[self-report-measures|self-reported]] research [[creativity]] (β = 0.457) far more strongly than existential dependence (β = 0.147), with critical thinking carrying about 85% of the functional pathway.
 
