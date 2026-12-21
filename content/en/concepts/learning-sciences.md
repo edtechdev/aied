@@ -1,7 +1,7 @@
 ---
 title: "Learning Sciences"
 created: "2026-09-17T14:12:00-04:00"
-updated: "2026-12-15T17:05:00-05:00"
+updated: "2026-12-21T10:34:14-05:00"
 type: concept
 foundations: [learning-design]
 pedagogy: [cognitive-psychology, learning-theories, pedagogy]
@@ -14,11 +14,15 @@ confidence: high
 methods: [research-methods-aied]
 reviewed_by: [editor]
 connected_concepts: [learning-theories, cognitive-psychology, pedagogy, learning-design, research-methods-aied, theory-development-aied, design-based-research, teacher-education, educational-development, discipline-specific-aied, intelligent-tutoring, learning-analytics, assessment-validity, educational-measurement, cognitive-offloading, learning-gains, transfer-of-learning, teacher-role, equity-in-ai-education, educational-policy-ai]
-connected_articles: [competent-generative-ai-use-measures-review-2026, deceptive-overgeneralization-adaptive-learning-2026, demographic-signals-llm-student-assessment-2026, learning-paths-patterns-learning-design-2026, pause-ai-cognitive-offloading-self-reflection-2026, perrotta-zero-shot-governance-2026, rachatasumrit-example-problem-ratio-2026, reichert-human-centered-llm-chatbot-design-teachers-2026, sutedjo-faculty-genai-tpack-21-2026, wang-tutor-copilot-human-ai-live-tutoring-rct-2024, genai-support-threaten-learning-k20-expert-consensus-2026, three-pathways-student-ai-interaction-2026, agent-type-feedback-style-self-directed-learning-2026, metacognitive-processes-genai-interaction-logs-2026, sun-student-genai-entanglement-literacy-demands-2026, genai-reliance-human-agency-collaborative-learning-2026, wang-genai-metacognitive-prompting-preconceptions-2026]
+connected_articles: [competent-generative-ai-use-measures-review-2026, deceptive-overgeneralization-adaptive-learning-2026, demographic-signals-llm-student-assessment-2026, learning-paths-patterns-learning-design-2026, pause-ai-cognitive-offloading-self-reflection-2026, perrotta-zero-shot-governance-2026, rachatasumrit-example-problem-ratio-2026, reichert-human-centered-llm-chatbot-design-teachers-2026, sutedjo-faculty-genai-tpack-21-2026, wang-tutor-copilot-human-ai-live-tutoring-rct-2024, genai-support-threaten-learning-k20-expert-consensus-2026, three-pathways-student-ai-interaction-2026, agent-type-feedback-style-self-directed-learning-2026, metacognitive-processes-genai-interaction-logs-2026, sun-student-genai-entanglement-literacy-demands-2026, genai-reliance-human-agency-collaborative-learning-2026, wang-genai-metacognitive-prompting-preconceptions-2026, luo-education-technology-empirical-leading-educational-2026]
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1214
     role: revision
     date: "2026-12-15"
+    agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-21"
     agent: hermes-agent
 ---
 
@@ -42,6 +46,7 @@ The substantive knowledge such methods have produced covers what [[learners|lear
 - **Mechanism first, then the model.** [[deceptive-overgeneralization-adaptive-learning-2026|An, McLaren, and Stamper (2026)]] ran eleven experiments (N = 192) with [[intelligent-tutoring|intelligent tutoring]] systems for Riichi Mahjong and showed that learners who compiled an overgeneralised production — the action without its application constraint — misapplied it on the first "do-not-act" item at 61.5%–100%, against 12% expected error under [[knowledge-tracing|Bayesian knowledge tracing]]. With a 95% mastery threshold the system stopped practice before learners met a case requiring the action to be withheld, so the defect went undetected. Short do-not-act practice with [[feedback|feedback]] naming the missing constraint cut misapplication to 0.0%–23.1% (Cohen's h 1.70–2.44), and a secondary analysis of thirteen [[k-12]] *Decimal Point* datasets found the same structure in whole-number bias (84%–88% of comparison errors).
 - **A consensus maps where GenAI helps and harms learning.** A preregistered Delphi of 30 learning scientists rated 65 learning processes and agreed on 42: GenAI threatens initial acquisition and [[critical-thinking|higher-order thinking]] but enhances consolidation ([[genai-support-threaten-learning-k20-expert-consensus-2026|Kendeou et al., 2026]]).
 - **Feedback style, not agent type, moved self-regulatory engagement.** In a 2 × 2 experiment with 51 [[graduate-education|postgraduate]] students, [[socratic-method|Socratic]] feedback was associated with stronger comprehension monitoring while directive feedback carried higher [[cognitive-load-theory|cognitive load]]; the two styles ran in a fixed, non-counterbalanced sequence, so the contrast is condition-related rather than causal ([[agent-type-feedback-style-self-directed-learning-2026|Han et al. (2026)]]).
+- Conference research shows a field moving from novelty toward integration. [[luo-education-technology-empirical-leading-educational-2026|Luo et al. (2026)]] scoped empirical generative AI papers at AIED, L@S, LAK, and EDM from 2023 to 2025. Publication volume grew sharply, higher education was the primary testbed, and GPT-family models became the default engine. The review finds a shift from content generation and automated grading toward self-regulated learning support, feedback, and agentic tutoring, alongside geographic concentration, thin school-level coverage, and few longitudinal designs.
 
 - **The optimum depends on the content.** [[rachatasumrit-example-problem-ratio-2026|Rachatasumrit, Koedinger, and Carvalho (2025)]] treat the example–problem ratio as a content–treatment interaction: in a 2×2 experiment with 95 participants on geometry-area material, practice-only training produced larger [[learning-gains|learning gains]] for verbatim facts while example-integrated training produced larger gains for generalizable skills (β = 0.41, p = .038, d = 0.38). A [[simulating-students|simulated learner]] (Apprentice Learner) reproduced the crossover only when given an ACT-R-style [[cognitive-psychology|memory-and-forgetting mechanism]]. More practice is not uniformly better: memory-oriented content warrants retrieval, and induction-oriented skills warrant integrated examples.
 

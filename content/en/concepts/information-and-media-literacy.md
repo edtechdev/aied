@@ -1,7 +1,7 @@
 ---
 title: "Information and Media Literacy"
 created: "2026-11-05T04:08:36-05:00"
-updated: "2026-12-15T10:02:30-05:00"
+updated: "2026-12-21T10:34:14-05:00"
 type: concept
 foundations: [information-and-media-literacy, ai-literacy, critical-thinking]
 pedagogy: [critical-pedagogy]
@@ -30,9 +30,13 @@ ai_assist:
     role: revision
     date: "2026-12-15"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-21"
+    agent: hermes-agent
 reviewed_by: [editor]
 connected_concepts: [ai-literacy, libraries, librarians, critical-thinking, critical-pedagogy, academic-integrity, trust-calibration, generative-ai, higher-ed, critical-ai-literacy]
-connected_articles: [cerioli-human-centered-ai-literacy-schools-2026, mirza-arif-ai-literacy-information-literacy-review-2026, jabeen-lux-ai-information-literacy-scientometric-2026, lund-ai-information-seeking-chatbots-libraries-2026, ai-assisted-seminar-learning-information-literacy-2026, clinton-lisell-open-pedagogy-ai-tools-2026, huang-genai-academic-information-resources-2026, dada-librarians-information-literacy-ai-nigeria-2026, offem-ai-information-literacy-library-users-2026, critical-media-literacy-education-2026, demir-akar-ai-media-literacy-children-2026, ai-literacies-young-adults-2025, salvi-conversational-persuasiveness-gpt4-2025, koraneekij-codecraft-computational-thinking-2026, ayres-critical-ai-literacies-media-literacy-2026, kreutz-media-repertoires-2026, macdougall-negotiating-ai-literacy-csu-2026]
+connected_articles: [cerioli-human-centered-ai-literacy-schools-2026, mirza-arif-ai-literacy-information-literacy-review-2026, jabeen-lux-ai-information-literacy-scientometric-2026, lund-ai-information-seeking-chatbots-libraries-2026, ai-assisted-seminar-learning-information-literacy-2026, clinton-lisell-open-pedagogy-ai-tools-2026, huang-genai-academic-information-resources-2026, dada-librarians-information-literacy-ai-nigeria-2026, offem-ai-information-literacy-library-users-2026, critical-media-literacy-education-2026, demir-akar-ai-media-literacy-children-2026, ai-literacies-young-adults-2025, salvi-conversational-persuasiveness-gpt4-2025, koraneekij-codecraft-computational-thinking-2026, ayres-critical-ai-literacies-media-literacy-2026, kreutz-media-repertoires-2026, macdougall-negotiating-ai-literacy-csu-2026, chen-technological-integration-professional-competency-development-2026]
 ---
 
 > **Information and media literacy** are adjacent capabilities that AI is rewriting at the same seam. Information literacy centers on finding and verifying accurate data; media literacy centers on understanding who created a message, how it was constructed, and why. They overlap in their shared goal of building the [[critical-thinking|critical thinking]] that lets people navigate a digital world and spot misinformation. They now share a second problem: [[generative-ai|generative AI]] produces fluent, plausible content whose origin and intent are hidden, so the provenance question that media literacy always asked has moved into information literacy too.
@@ -67,6 +71,8 @@ International [[assessment|assessment]] is about to fuse the two constructs. PIS
 The first complication is fabrication at scale. A model produces convincing text, plausible references and confident statistics that may not exist; the reader receives a synthesis whose search trace has been erased. Checking becomes a different skill: not "is this a good source" but "does this source exist, and does it say what the answer claims."
 
 The second is that the search layer collapsed into an answer layer. When the tool retrieves, selects and writes, the literate act moves to judging the synthesis. That is the residue the evidence keeps pointing at: an embedded-librarian [[edtech-platform|platform]] beat conventional library instruction by 0.78 to 0.25 points on an ACRL-based instrument, and the consultations that produced the gain were dominated by source-evaluation questions ([[ai-assisted-seminar-learning-information-literacy-2026|Huang, 2026]]).
+
+Media literacy is also a proposed pathway from AI use to professional skill. [[chen-technological-integration-professional-competency-development-2026|Chen and Chen (2026)]] surveyed 500 undergraduates at five Chinese universities and modeled four constructs: AI use, learning engagement, media literacy, and professional skills. AI use related strongly to engagement, engagement to media literacy, and media literacy to professional skills; the indirect chain was significant while the direct path from AI use to skills was not. The cross-sectional survey cannot establish direction.
 
 The third is capacity. In a survey of 412 academic librarians across 38 Nigerian institutions, self-rated competence was high for database instruction (M = 4.07) and information-literacy delivery (M = 4.02), but composite AI competency was 2.86, weakest on designing objectives (M = 2.70) and assessing outcomes (M = 2.62) ([[dada-librarians-information-literacy-ai-nigeria-2026|Dada, 2026]]). A field mapped at 1,669 publications is being asked to teach a competency its [[teacher-role|instructors]] report they cannot yet design ([[jabeen-lux-ai-information-literacy-scientometric-2026|Jabeen and Lux, 2026]]).
 
