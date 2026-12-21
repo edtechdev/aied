@@ -7,7 +7,7 @@
 > **Scope of this file:** it lists work in progress only — articles whose full text is still being sought, and pages waiting on a source before their practice and limitations sections can be written. Candidates appear here only while they are being pursued, and no outcome is recorded; items judged unsuitable for the knowledge base are tracked outside this repository.
 
 **Last updated:** 2026-12-20
-**Total backlog:** 7 articles awaiting a full text · 489 candidates ranked for a later run · 52 truncated source texts awaiting PDFs · 19 pages awaiting a full text before their practice and limitations sections can be written
+**Total backlog:** 7 articles awaiting a full text · 479 candidates ranked for a later run · 52 truncated source texts awaiting PDFs · 19 pages awaiting a full text before their practice and limitations sections can be written
 
 ## Awaiting full text
 
@@ -54,7 +54,7 @@ pages still need a PDF supplied. They are left intact rather than being declined
 
 ## Ranked for a later run — 2026-12-20 (open-access scan)
 
-Open-access candidates from the 2026-12-20 scan, screened against the wiki and the existing backlog. All 496 candidates are queued here; no per-run cap limits how many may be added to the backlog.
+Open-access candidates from the 2026-12-20 scan, screened against the wiki and the existing backlog. All 486 candidates are queued here; no per-run cap limits how many may be added to the backlog.
 
 - [Automated scoring of constructed responses: BERT performance on near- and far-transfer biochemistry problems](https://doi.org/10.1007/s10956-026-10362-0) — DOI: 10.1007/s10956-026-10362-0
 - [Developing computational thinking in teacher education: a brief experience with coding, robotics, and machine learning](https://doi.org/10.1007/s11423-026-10744-6) — DOI: 10.1007/s11423-026-10744-6
@@ -138,22 +138,12 @@ Open-access candidates from the 2026-12-20 scan, screened against the wiki and t
 - [Language learners’ social media engagement, autonomy, and algorithmic awareness](https://doi.org/10.58459/rptel.2027.22020) — DOI: 10.58459/rptel.2027.22020
 - [Redefining and measuring student agency in AI-assisted learning: Development and validation of the agentic engagement with AI (AE-AI) scale](https://doi.org/10.1016/j.compedu.2026.105687) — DOI: 10.1016/j.compedu.2026.105687
 - [Sentiment Differences in Resolving Moral Dilemmas: An Analysis of Student Attitudes and Large Language Models](https://doi.org/10.1007/s10805-026-09746-z) — DOI: 10.1007/s10805-026-09746-z
-- [From algorithm to classroom: artificial intelligence as cultural event in language education — a conceptual analysis through the digital humanities](https://doi.org/10.3389/feduc.2026.1876290) — DOI: 10.3389/feduc.2026.1876290
-- [Evaluating a generative AI-based pitch simulation tool: a pilot study in entrepreneurial training](https://doi.org/10.3389/feduc.2026.1744984) — DOI: 10.3389/feduc.2026.1744984
 - [Digital scaffolding for minority language learners: a multi-stakeholder analysis of technology integration in the Chinese Mainland](https://doi.org/10.1007/s44436-026-00034-6) — DOI: 10.1007/s44436-026-00034-6
 - [A Biological Learning Theory: How We Learn in the Era of AI](https://doi.org/10.1007/s10956-026-10340-6) — DOI: 10.1007/s10956-026-10340-6
 - [Dose-response patterns in mathematics intervention for at-risk K–3 learners: implications for progress monitoring](https://doi.org/10.1007/s44436-026-00036-4) — DOI: 10.1007/s44436-026-00036-4
 - [AIGC-enhanced learning analytics in film education: a decision-making framework for creative pedagogy in Chinese higher education](https://doi.org/10.1186/s41239-026-00593-x) — DOI: 10.1186/s41239-026-00593-x
-- [AI in education and the future of teachers’ meaningful work](https://doi.org/10.3389/feduc.2026.1844085) — DOI: 10.3389/feduc.2026.1844085
-- [The evolving role of higher education teachers in the age of artificial intelligence: a scoping review](https://doi.org/10.3389/feduc.2026.1813497) — DOI: 10.3389/feduc.2026.1813497
-- [Predicting the use of artificial intelligence based on digital competencies in postgraduate education using a machine learning approach](https://doi.org/10.3389/feduc.2026.1854157) — DOI: 10.3389/feduc.2026.1854157
-- [Exploring patterns in intercultural bilingual education in Peru using machine learning](https://doi.org/10.3389/feduc.2026.1832249) — DOI: 10.3389/feduc.2026.1832249
-- [Developing an AI literacy competency model for primary school Chinese language teachers: a pilot study](https://doi.org/10.3389/feduc.2026.1831415) — DOI: 10.3389/feduc.2026.1831415
-- [ASPIRE: a pedagogical framework for integrating generative artificial intelligence in public health education](https://doi.org/10.3389/feduc.2026.1831419) — DOI: 10.3389/feduc.2026.1831419
 - [Teaching Environmental Science Communication: A Multimodal and AI-Enhanced Framework Supported by Applied Case Studies](https://doi.org/10.3390/educsci16060893) — DOI: 10.3390/educsci16060893
-- [School-based STEM projects as an experimental platform for preparing future informatics teachers: evidence from robotics and AI case studies](https://doi.org/10.3389/feduc.2026.1780195) — DOI: 10.3389/feduc.2026.1780195
 - [How are combinations of human-written words and LLM-generated words by ChatGPT, Copilot, Gemini and Grammarly detected by Turnitin?](https://doi.org/10.1007/s10639-026-14049-2) — DOI: 10.1007/s10639-026-14049-2
-- [From integrity to identity: course-level generative AI governance and scholarly subject formation in graduate education](https://doi.org/10.3389/feduc.2026.1827251) — DOI: 10.3389/feduc.2026.1827251
 - [Do I need an AI policy in the course syllabus?](https://doi.org/10.3389/feduc.2026.1813423) — DOI: 10.3389/feduc.2026.1813423
 - [Design and evaluation of an AI-driven adaptive learning platform for pre-service computer science teacher education in Kazakhstan](https://doi.org/10.3389/feduc.2026.1858913) — DOI: 10.3389/feduc.2026.1858913
 - [Bridging the digital divide in bio-manufacturing: construction and validation of an OBE-AI-BT integrated teaching framework using a modified Delphi method](https://doi.org/10.3389/feduc.2026.1814782) — DOI: 10.3389/feduc.2026.1814782
