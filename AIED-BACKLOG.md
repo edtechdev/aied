@@ -7,7 +7,7 @@
 > **Scope of this file:** it lists work in progress only — articles whose full text is still being sought, and pages waiting on a source before their practice and limitations sections can be written. Candidates appear here only while they are being pursued, and no outcome is recorded; items judged unsuitable for the knowledge base are tracked outside this repository.
 
 **Last updated:** 2026-12-20
-**Total backlog:** 7 articles awaiting a full text · 246 candidates ranked for a later run · 52 truncated source texts awaiting PDFs · 19 pages awaiting a full text before their practice and limitations sections can be written
+**Total backlog:** 7 articles awaiting a full text · 236 candidates ranked for a later run · 52 truncated source texts awaiting PDFs · 19 pages awaiting a full text before their practice and limitations sections can be written
 
 ## Awaiting full text
 
@@ -61,7 +61,7 @@ In-scope candidates from the 2026-12-18..21 scan ranked worth ingesting but beyo
 
 ## Ranked for a later run — 2026-12-20 (open-access scan)
 
-Open-access candidates from the 2026-12-20 scan, screened against the wiki and the existing backlog. All 254 candidates are queued here; no per-run cap limits how many may be added to the backlog.
+Open-access candidates from the 2026-12-20 scan, screened against the wiki and the existing backlog. All 243 candidates are queued here; no per-run cap limits how many may be added to the backlog.
 
 - [Emotion-related responses in VR classroom simulations: An AI-based analysis of preservice teachers’ conflict management](https://doi.org/10.1007/s10639-026-14140-8) — DOI: 10.1007/s10639-026-14140-8
 - [Beyond AI Literacy: Exploring Pre-Service Teachers’ Pedagogical and Ethical Reasoning in Generative AI Integration in Education](https://doi.org/10.1177/07356331261479569) — DOI: 10.1177/07356331261479569
@@ -82,17 +82,7 @@ Open-access candidates from the 2026-12-20 scan, screened against the wiki and t
 - [When machines join the moral circle: The persona effect of generative
                     AI
                     agents in collaborative reasoning](https://doi.org/10.1111/bjet.70067) — DOI: 10.1111/bjet.70067
-- [Artificial intelligence-powered evaluation model for English translation education in university: combining quantitative and qualitative methods](https://doi.org/10.1038/s41598-026-46314-2) — DOI: 10.1038/s41598-026-46314-2
-- [Profile of an AI -era teacher: research on the relationship between digital competence and readiness for technological innovation](https://doi.org/10.3389/feduc.2026.1770448) — DOI: 10.3389/feduc.2026.1770448
 - [Efficient deep learning framework for arecanut disease detection using graph neural network and Bat algorithm](https://doi.org/10.1038/s41598-026-46535-5) — DOI: 10.1038/s41598-026-46535-5
-- [Rethinking Student Engagement Datasets for AI in Virtual Learning: A Narrative Review](https://doi.org/10.3390/educsci16040548) — DOI: 10.3390/educsci16040548
-- [Navigating the Dual-View Phenomenon: Social Ambivalence, Ambivalence Literacy, and Lecturer Role Transformation in AI-Integrated Transnational STEM Education](https://doi.org/10.3390/educsci16040554) — DOI: 10.3390/educsci16040554
-- [Four- and five-year-old children’s use of Doubao conversational artificial intelligence in kindergarten classrooms](https://doi.org/10.1007/s44436-026-00027-5) — DOI: 10.1007/s44436-026-00027-5
-- [Exploring students’ (mis)conceptions about ChatGPT-generated text: A qualitative study](https://doi.org/10.1007/s10639-026-13938-w) — DOI: 10.1007/s10639-026-13938-w
-- [The “skills-first” illusion: a critical discourse analysis of Microsoft’s AI skilling initiative](https://doi.org/10.3389/feduc.2026.1702457) — DOI: 10.3389/feduc.2026.1702457
-- [Prompt injection attacks on educational large language models for higher and vocational education](https://doi.org/10.1038/s41598-026-46563-1) — DOI: 10.1038/s41598-026-46563-1
-- [Prompt engineering competence, knowledge management, and technology fit as drivers of educational sustainability through generative AI](https://doi.org/10.1038/s41598-026-46335-x) — DOI: 10.1038/s41598-026-46335-x
-- [Barriers to artificial intelligence adoption among instructors of IT-related disciplines in higher education: a survey-based study](https://doi.org/10.3389/feduc.2026.1804254) — DOI: 10.3389/feduc.2026.1804254
 - [Integrating UTAUT-2 and protection motivation theory to explain pre-service teachers’ adoption of AI-supported game-based learning](https://doi.org/10.1007/s10639-026-13975-5) — DOI: 10.1007/s10639-026-13975-5
 - [Artificial intelligence anxiety, digital well-being, and future career concerns among engineering and information technology students in Jordan](https://doi.org/10.3389/frai.2026.1598741) — DOI: 10.3389/frai.2026.1598741
 - [Advancing 21st-Century Professional Competencies with Learning Analytics in the Age of Generative AI](https://doi.org/10.18608/jla.2026.9743) — DOI: 10.18608/jla.2026.9743

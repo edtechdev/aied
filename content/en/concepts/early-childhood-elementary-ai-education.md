@@ -1,7 +1,7 @@
 ---
 title: Early Childhood Education
 created: "2026-08-25T13:30:00-04:00"
-updated: "2026-12-21T12:28:47-05:00"
+updated: "2026-12-21T13:35:10-05:00"
 type: concept
 connected_resources: [ai-guidance-by-age]
 foundations: [ai-education, ai-literacy, computational-thinking]
@@ -11,11 +11,15 @@ level: [k 12, preschool]
 confidence: high
 reviewed_by: [editor]
 connected_concepts: [developmental-psychology, k-12, ai-literacy, computational-thinking, educational-robotics, pedagogical-agent, game-based-learning, experiential-learning, ai-education, math-education, writing-education, well-being, agency, pedagogical-safety, trust-calibration, equity-in-ai-education, digital-divide, parents-and-families]
-connected_articles: [early-childhood-ai-holistic-competencies-review-2026, preservice-early-childhood-genai-magnetism-2026, clara-developmental-appropriateness-children-stories-2026, preschool-teachers-ai-behavioral-intention-2026, ai-play-framework-early-childhood-2026, ai-toys-child-development-2026, tsingidou-ct-robotics-kindergarten-2026, ai-powered-personalized-learning-elementary-fractions-2026, elementary-writing-genai-systematic-review-2026, awareness-technological-isomorphism, icub-humanoid-storytelling-llm-hri-2025, human-ai-complementarity-social-emotional-learning-2026, play-ai-pre-k-kindergarten-ai-literacy-2026, demir-akar-ai-media-literacy-children-2026, luo-tahir-chatgpt-steam-lesson-planning-2026, vahedian-children-attitudes-ai-chatbot-2026, creative-project-approach-ai-early-childhood-2025, horowitz-kraus-children-chatgpt-cognitive-control-2026, ai-rated-classroom-observation-scores-2026, ai-literacy-ecec-curricula-four-country-2026, li-zhou-ai-tools-primary-english-scoping-review-2026, early-childhood-teacher-digital-media-literacy-bibliometric-2026, yim-ai-literacy-primary-schools-review-2025, barokah-ai-elementary-science-review-2026, liang-integration-generative-artificial-intelligence-early-2026, tootell-artificial-intelligence-early-childhood-educator-2026, thomson-bias-agency-empowering-early-childhood-2026, bittner-digital-technologies-early-childhood-assessment-2026, qian-building-early-literacy-developing-pedagogical-2026]
+connected_articles: [early-childhood-ai-holistic-competencies-review-2026, preservice-early-childhood-genai-magnetism-2026, clara-developmental-appropriateness-children-stories-2026, preschool-teachers-ai-behavioral-intention-2026, ai-play-framework-early-childhood-2026, ai-toys-child-development-2026, tsingidou-ct-robotics-kindergarten-2026, ai-powered-personalized-learning-elementary-fractions-2026, elementary-writing-genai-systematic-review-2026, awareness-technological-isomorphism, icub-humanoid-storytelling-llm-hri-2025, human-ai-complementarity-social-emotional-learning-2026, play-ai-pre-k-kindergarten-ai-literacy-2026, demir-akar-ai-media-literacy-children-2026, luo-tahir-chatgpt-steam-lesson-planning-2026, vahedian-children-attitudes-ai-chatbot-2026, creative-project-approach-ai-early-childhood-2025, horowitz-kraus-children-chatgpt-cognitive-control-2026, ai-rated-classroom-observation-scores-2026, ai-literacy-ecec-curricula-four-country-2026, li-zhou-ai-tools-primary-english-scoping-review-2026, early-childhood-teacher-digital-media-literacy-bibliometric-2026, yim-ai-literacy-primary-schools-review-2025, barokah-ai-elementary-science-review-2026, liang-integration-generative-artificial-intelligence-early-2026, tootell-artificial-intelligence-early-childhood-educator-2026, thomson-bias-agency-empowering-early-childhood-2026, bittner-digital-technologies-early-childhood-assessment-2026, qian-building-early-literacy-developing-pedagogical-2026, gao-four-five-year-old-childrens-2026]
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1214
     role: revision
     date: "2026-12-15"
+    agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-21"
     agent: hermes-agent
   - model: deepseek/deepseek-v4.1-flash-1214
     role: revision
@@ -92,6 +96,8 @@ Engagement is the outcome these designs most often report, and it is not underst
 The epistemic gap is sharpest where early science needs it most. The same map finds outcomes spreading into cognitive, affective, regulatory, and participatory categories while studies seldom ask whether children separate observation from inference, construct a model, or recognize the limits of an AI-generated claim. It also warns that upper elementary performance tasks yield partial explanations, drawings, and gestures, so scoring that treats a developmentally productive response as wrong strips the [[assessment|assessment]] of its [[formative-assessment|formative]] use. For a teacher of six- and seven-year-olds, that is a reason to keep an adult reading the artifact rather than a model scoring it.
 
 ## Developmental and equity considerations
+
+Young children can operate a conversational AI app quickly, but spotting its errors needs an adult. [[gao-four-five-year-old-childrens-2026|Gao and Cohrssen (2026)]] interviewed 23 children in the second and third kindergarten years in Shanghai as they asked Doubao questions. Three themes emerged: adult easing of entry, movement between virtual and physical worlds, and a partner that seemed both human and non-human. Children rarely questioned puzzling answers until an adult drew attention to the mismatch. The authors tie AI literacy and trust calibration to teacher scaffolding in early childhood; the single-site study is exploratory.
 
 Because young learners are more vulnerable and less able to self-regulate their use of AI, this cluster emphasizes **scaffolding by adults** (parents, guardians, and teachers), **age-appropriate design**, and the risk of [[cognitive-offloading|over-reliance]] and [[well-being|harm]] if AI substitutes for, rather than supports, the developmental work of play, discovery, and effortful learning. Equity is a live concern: access to AI-rich early learning (or to protective adult guidance) is uneven, connecting to [[digital-divide|digital divide]] and [[equity-in-ai-education|equity]]. Much of the evidence base remains exploratory or design-oriented rather than causal.
 

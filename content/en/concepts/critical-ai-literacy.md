@@ -1,7 +1,7 @@
 ---
 title: Critical AI Literacy
 created: "2026-12-08T05:33:11-05:00"
-updated: "2026-12-21T11:39:16-05:00"
+updated: "2026-12-21T13:35:10-05:00"
 type: concept
 foundations: [ai-literacy, critical-thinking]
 pedagogy: [critical-pedagogy]
@@ -31,8 +31,12 @@ ai_assist:
     role: revision
     date: "2026-12-21"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-21"
+    agent: hermes-agent
 connected_concepts: [ai-literacy, critical-thinking, critical-pedagogy, information-and-media-literacy, equity-in-ai-education, agency, ethics, assessment-validity, academic-integrity, teacher-ai-competency]
-connected_articles: [ayres-critical-ai-literacies-media-literacy-2026, boison-freirean-critical-ai-literacy-framework-2026, li-mroziak-reorienting-critical-ai-literacy, roe-perkins-furze-metaphors-critical-ai-literacy-2025, burriss-multimodal-composition-critical-ai-literacy-2026, stillman-dear-gemini-pairr-critical-ai-literacies-2026, dierickx-taxonomy-llm-tasks-critical-ai-literacy-journalism-2026, hosseini-critical-ai-engagement-framework-2026, navarro-rubio-national-ai-strategies-critical-literacy-2026, chaaban-critical-genai-literacy-survey-2026, zou-efl-critical-ai-literacy-essay-revision-2026, minnillo-pairr-adult-esl-self-regulation-2026, favero-critical-ai-tutors-empower-enslave-2025, joung-math-error-genai-literacy-2026, human-centered-ai-teacher-educators-2026, bali-compassionate-learning-design-critical-ai-literacies-2026, stornaiuolo-humanities-genai-integrity-framework-2026, bozkurt-3wai-literacy-scale-2026, zhang-critical-generative-ai-literacy-higher-education-faculty-2026, almanza-cabe-moral-reasoning-genai-peruvian-2026, boutier-genai-decolonial-cultural-rights-edi-2026, higgs-leveraging-onto-epistemic-heterogeneity-outward-2026, lindkvist-choosing-not-use-generative-higher-2026]
+connected_articles: [ayres-critical-ai-literacies-media-literacy-2026, boison-freirean-critical-ai-literacy-framework-2026, li-mroziak-reorienting-critical-ai-literacy, roe-perkins-furze-metaphors-critical-ai-literacy-2025, burriss-multimodal-composition-critical-ai-literacy-2026, stillman-dear-gemini-pairr-critical-ai-literacies-2026, dierickx-taxonomy-llm-tasks-critical-ai-literacy-journalism-2026, hosseini-critical-ai-engagement-framework-2026, navarro-rubio-national-ai-strategies-critical-literacy-2026, chaaban-critical-genai-literacy-survey-2026, zou-efl-critical-ai-literacy-essay-revision-2026, minnillo-pairr-adult-esl-self-regulation-2026, favero-critical-ai-tutors-empower-enslave-2025, joung-math-error-genai-literacy-2026, human-centered-ai-teacher-educators-2026, bali-compassionate-learning-design-critical-ai-literacies-2026, stornaiuolo-humanities-genai-integrity-framework-2026, bozkurt-3wai-literacy-scale-2026, zhang-critical-generative-ai-literacy-higher-education-faculty-2026, almanza-cabe-moral-reasoning-genai-peruvian-2026, boutier-genai-decolonial-cultural-rights-edi-2026, higgs-leveraging-onto-epistemic-heterogeneity-outward-2026, lindkvist-choosing-not-use-generative-higher-2026, balan-skills-first-illusion-discourse-analysis-2026]
 ---
 
 > **Critical AI Literacy** — an educational orientation that probes the power, assumptions, and consequences underlying artificial intelligence systems and their use in learning. It prepares learners to ask who benefits, whose knowledge is centered, and when refusal is justified.
@@ -92,6 +96,8 @@ A three-month English Language Arts unit shows how personal concerns can become 
 **Criticality is situated, not a stage ladder.** Zou and colleagues followed three first-year undergraduates through four AI-assisted essay revisions using the APSE model: awareness, positionality, interaction strategies, and evaluation. All three showed critical literacy, but the evaluative and positional strands dominated. Two became more selective over the semester; the third was strategic from the start but fluctuated with task demands. Feedback uptake moved in different directions, which supports a situated account rather than a uniform progression ([[zou-efl-critical-ai-literacy-essay-revision-2026|Zou et al., 2026]]).
 
 ## Policy, measurement, and teacher education
+
+Corporate AI-skilling campaigns can turn AI literacy into a story about individual aspiration. [[balan-skills-first-illusion-discourse-analysis-2026|Balán (2026)]] applied Fairclough's three-dimensional critical discourse analysis to 15 official Microsoft communications, mostly from 2025. Empowerment language and a register of inevitability framed learners as modular human capital and curriculum paths as product tutorials, while automation and labor precarity became deficits to close through upskilling. The paper connects this skills-first frame to deskilling research and to a Kenyan program's risk of epistemic substitution. It is an interpretive analysis of public documents, not an outcome study.
 
 **National strategies under-specify cultivation.** Navarro-Rubio and Rumayor coded 43 national AI strategies with an eleven-indicator framework. Reflexivity reached 25.2 percent of its possible maximum and cultivation 9.6 percent; creativity averaged 0.32 of 3, with 29 strategies at zero. The indicator closest to critical literacy, whether learners may question and override AI, lagged behind transparency and awareness. The finding is a vocabulary problem in [[educational-policy-ai|AI education policy]], not a league table ([[navarro-rubio-national-ai-strategies-critical-literacy-2026|Navarro-Rubio & Rumayor, 2026]]).
 

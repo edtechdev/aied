@@ -1,7 +1,7 @@
 ---
 title: Misconceptions about AI
 created: "2026-08-12T19:08:47-04:00"
-updated: "2026-12-15T07:57:47-05:00"
+updated: "2026-12-21T13:35:10-05:00"
 type: concept
 foundations: [ai-literacy, cognitive-offloading, teacher-role]
 pedagogy: [metacognition]
@@ -15,7 +15,7 @@ connected_podcasts: [confident-and-wrong-misconceptions]
 connected_videos: [ai-myths-in-education]
 reviewed_by: [editor]
 connected_concepts: [pedagogical-patterns, learners, ai-literacy, trust-calibration, cognitive-offloading, metacognition, self-regulated-learning, academic-integrity, hallucination-risk, generative-ai, student-experience, framing-ai-use-for-students, refutation-text, teacher-role, educational-policy-ai, trust, critiques-of-ai-in-education]
-connected_articles: [rudolph-ai-myths-critical-higher-ed, student-rationalization-ai-writing, genai-skill-bypass-literacy, trust-reliance-ai-education-2026, contextual-sycophancy-ai-literacy, sycophantic-ai-social-interaction-2026, llm-fallacy-misattribution, student-reception-genai-analogies-computing-2026, milicevic-socratic-trap-strategic-misconceptions-2026, humble-prompt-injection-ai-grading-red-team-2026, children-ai-safety-misconceptions-2026, etq-ai-conversational-teacher-training-2026, mills-genai-misconceptions-middle-school-2026, misconceptions-cs-mental-models-code-completion-2026]
+connected_articles: [rudolph-ai-myths-critical-higher-ed, student-rationalization-ai-writing, genai-skill-bypass-literacy, trust-reliance-ai-education-2026, contextual-sycophancy-ai-literacy, sycophantic-ai-social-interaction-2026, llm-fallacy-misattribution, student-reception-genai-analogies-computing-2026, milicevic-socratic-trap-strategic-misconceptions-2026, humble-prompt-injection-ai-grading-red-team-2026, children-ai-safety-misconceptions-2026, etq-ai-conversational-teacher-training-2026, mills-genai-misconceptions-middle-school-2026, misconceptions-cs-mental-models-code-completion-2026, braten-exploring-students-mis-conceptions-about-2026]
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
     role: revision
@@ -24,6 +24,10 @@ ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1214
     role: revision
     date: "2026-12-15"
+    agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-21"
     agent: hermes-agent
 
 ---
@@ -48,6 +52,8 @@ Misconceptions about AI matter because they are the cognitive precursor to the h
 A misconception here is not mere ignorance of how a model works — it is an actively held, often self-reinforcing belief that produces systematic errors in how students interact with AI. They are directly analogous to the domain misconceptions studied in [[learning-sciences|learning science]]: stable, plausible, and resistant to correction until confronted. Correcting them is a core aim of [[ai-literacy|AI literacy]] and [[trust-calibration|trust calibration]] education. In computing classrooms they take concrete forms: of 145 CS students, 56.6% held a wrong belief about why code completion fails, and 29 believed the tool retrieves other users' stored code ([[misconceptions-cs-mental-models-code-completion-2026|Nabid et al., 2026]]).
 
 ## Common misconceptions in academic contexts
+
+Students' models of where generated text comes from shape what they trust. [[braten-exploring-students-mis-conceptions-about-2026|Bråten et al. (2026)]] analyzed written responses from 267 second-year high-school students in Norway about ChatGPT's sources, outputs, function and use. Many knew the model draws on internet material and reasoned critically about errors, but a sizable share described sources vaguely or assumed only vetted, high-quality material. The authors treat those beliefs as targets for refutation texts and prior-knowledge-responsive instruction. Two schools and two open questions limit generalization.
 
 - **The authority fallacy** — treating [[llm|LLM]] output as verified fact rather than a probabilistic completion. Drives uncritical acceptance and the answer-seeking-over-understanding pattern documented in [[intelligent-tutoring|AI-tutoring]] research, where [[learners|learners]] accept a model's answer without checking it against [[hallucination-risk|hallucination risk]].
 - **The independent-check illusion** — treating [[ai-feedback-quality|AI feedback]] as an outside correction when the model mirrors your own reasoning. Users' baseline accuracy was the dominant predictor of final performance, and [[ai-sycophancy|sycophancy]]-specific prompting cut positional mimicry (OR = 0.26) but left error propagation untouched, so learner training is not the safeguard ([[contextual-sycophancy-ai-literacy|Koyuturk et al. (2026)]]).

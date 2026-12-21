@@ -1,7 +1,7 @@
 ---
 title: Institutional AI Infrastructure
 created: "2026-11-12T07:36:15-05:00"
-updated: "2026-12-21T12:05:55-05:00"
+updated: "2026-12-21T13:35:10-05:00"
 type: concept
 connected_resources: [mindrouter, amplify-genai, canvas-mcp]
 technology: [llm, generative-ai, open-source, edtech-platform]
@@ -33,8 +33,12 @@ ai_assist:
     role: revision
     date: "2026-12-21"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-21"
+    agent: hermes-agent
 connected_concepts: [open-source, rag, privacy, governance, edtech-platform, llm, digital-divide, assessment, shadow-ai, critiques-of-ai-in-education]
-connected_articles: [huijts-suilen-institutional-ai-sovereignty-gateway-2025, rodenbeck-purdue-on-prem-genai-inference-2025, rahaman-soa-on-prem-ai-gateway-2026, sheneman-mindrouter-institutional-ai-sovereignty-2026, guadalupe-academic-chatbot-local-llm-2026, zulfiqar-iqbal-local-ai-infrastructure-slms-primary-2026, pardos-borchers-institutional-workflows-oecd-2026, mcnamara-aim-cai-continuous-assessment-2026, on-premises-rag-tutoring-business-education-2026, lata-ferpa-compliant-local-llm-autograder, making-ai-work-for-students-ofs-2026, watson-generative-ai-meaning-mediating-infrastructure-2026, badarneh-obstacles-faculty-ai-jadara-university-2026, asare-strategic-foresight-ai-readiness-2026, yang-multi-level-barriers-generative-adoption-2026, natarajan-faculty-readiness-driven-digital-transformation-2026, sumra-institutional-support-students-interest-mediating-2026, gabia-ranking-challenges-adoption-elementary-education-2026]
+connected_articles: [huijts-suilen-institutional-ai-sovereignty-gateway-2025, rodenbeck-purdue-on-prem-genai-inference-2025, rahaman-soa-on-prem-ai-gateway-2026, sheneman-mindrouter-institutional-ai-sovereignty-2026, guadalupe-academic-chatbot-local-llm-2026, zulfiqar-iqbal-local-ai-infrastructure-slms-primary-2026, pardos-borchers-institutional-workflows-oecd-2026, mcnamara-aim-cai-continuous-assessment-2026, on-premises-rag-tutoring-business-education-2026, lata-ferpa-compliant-local-llm-autograder, making-ai-work-for-students-ofs-2026, watson-generative-ai-meaning-mediating-infrastructure-2026, badarneh-obstacles-faculty-ai-jadara-university-2026, asare-strategic-foresight-ai-readiness-2026, yang-multi-level-barriers-generative-adoption-2026, natarajan-faculty-readiness-driven-digital-transformation-2026, sumra-institutional-support-students-interest-mediating-2026, gabia-ranking-challenges-adoption-elementary-education-2026, gorbunova-barriers-artificial-intelligence-adoption-instructors-2026]
 ---
 
 > **Institutional AI infrastructure** — the computing, serving, routing and control layer an institution operates so that models can be used across teaching, research and administration under its own rules. It spans the GPUs and clusters that hold the weights, the inference servers that answer requests, the [[llm|gateway]] that meters and routes them, the model cards and audit logs that make the arrangement inspectable, the data pipelines that connect student records to models, and the staff who keep all of it running. It is not the same object as an [[edtech-platform|edtech platform]] (the learner-facing container) or [[governance|governance]] (the policy that constrains both).
@@ -115,6 +119,8 @@ At course scale, [[on-premises-rag-tutoring-business-education-2026|CourseChat]]
 Running locally changes the privacy question from contractual to physical, and it does not answer it. A local deployment with full prompt logging is still a retention system; what changes is who can be compelled to hand it over.
 
 ## The back office is infrastructure too
+
+Instructor readiness may not be the bottleneck when the technology stack is not there. [[gorbunova-barriers-artificial-intelligence-adoption-instructors-2026|Gorbunova et al. (2026)]] surveyed 105 IT instructors across three Kazakhstan universities on AI competence, perceived benefits, barriers and readiness. Self-rated competence and perceived usefulness were high, yet competence showed essentially no relationship with integration readiness. Student academic dishonesty, missing licensed software, privacy concerns and unreliable outputs dominated. The authors call for secure infrastructure and clear rules rather than more basic skills training, while noting the convenience sample and single self-report competence item.
 
 Adoption barriers in elementary schools can be ranked, and technical ones come first. [[gabia-ranking-challenges-adoption-elementary-education-2026|Gabia (2026)]] applied a fuzzy best-worst method to eleven challenges drawn from early-childhood and adoption literature, asking six specialists from one Philippine state university to compare them in pairs. Data-mining generalizability, reliability of unsupervised and semi-supervised machine learning, and computing cost outranked educator readiness; data quality, durability, and overfitting followed. The author reads adoption as a data-governance problem shaped by privacy rules for minors and thin institutional infrastructure. Weights are context-specific and reflect experts' own cluster.
 

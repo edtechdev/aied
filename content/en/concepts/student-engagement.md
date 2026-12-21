@@ -1,7 +1,7 @@
 ---
 title: Student Engagement
 created: "2026-08-13T05:32:35-04:00"
-updated: "2026-12-21T03:05:21-05:00"
+updated: "2026-12-21T13:35:10-05:00"
 source_updated: "2026-12-09T12:30:00-05:00"
 type: concept
 foundations: [ai-education]
@@ -14,7 +14,7 @@ connected_faqs: [asynchronous-online-courses-ai]
 reviewed_by: [editor]
 connected_concepts: [learners, pedagogical-partnerships, community-of-inquiry, eportfolio, online-teaching-and-learning, motivation, self-determination-theory, student-experience, learning-analytics, educational-measurement, self-regulated-learning, cognitive-offloading, metacognition, student-modeling, adaptive-learning, research-methods-aied, higher-ed, framing-ai-use-for-students, stakeholders, self-report-measures, productive-failure, reflection, expectancy-value-theory, achievement-goal-theory]
 ai_assist:
-  - model: deepseek/deepseek-v4.1-flash-1017
+  - model: deepseek/deepseek-v4.1-flash-1214
     role: revision
     date: "2026-12-14"
     agent: hermes-agent
@@ -34,7 +34,11 @@ ai_assist:
     role: revision
     date: "2026-12-21"
     agent: "Codex"
-connected_articles: [ai-feedback-literacy-agentic-engagement-panel-2026, rho-disengaged-conversational-behaviors-2026, assigned-ai-preclass-student-engagement-2026, confident-but-absent-ai-use-absenteeism-2026, gai-advocacy-practice-art-education-2026, e3sense-multimodal-learner-engagement-sensing-2026, student-attention-estimation-fairness-2026, ai-student-engagement-online-learning-review-2025, long-ai-higher-ed-engagement-teaching-methods-2026, genai-motivation-engagement-2026, critical-engagement-code-completion, icap-cognitive-engagement-llm-agents, genai-tutor-engagement-patterns, polished-artifacts-fragile-engagement-2026, ai-availability-student-motivation, genai-performance-vs-learning, scaffolding-critical-engagement-genai-minority-students, engagement-intensity-learner-modeling, learning-engagement-assistant-lea, engagement-assessment-video, engagement-forecasting-its, interactive-learning-dashboards-engagement, watanabe-dialogue-format-learner-characteristics-2026, wang-goal-setting-ai-engagement-2026, chatbot-engagement-genai-competency-emotion-2026, student-ai-conversations-cognitive-engagement-2026, gpt4-feedback-student-activation-2026, genai-writing-program-primary-l2-motivation-engagement, ai-ive-pbl-vocational-design-creativity-2026, domain-specific-chatbot-stem-enthusiasm-2025, ai-literacy-learning-engagement-psych-capital-2026, studentbench-ai-human-tutoring-gre-2026, liu-course-integrated-ai-tutoring-rct-2026, eight-mode-ai-engagement-typology-2026, al-nafjan-genai-eap-writing-engagement-2026, reding-discussion-boards-tam-ai-analytics-2026, polanco-dewitte-curriculum-tailoring-premium-2025, gao-classroom-climate-ai-literacy-engagement-2026, li-tutor-engagement-rl-2026, zheng-ai-literacy-nursing-students-2026, lin-longitudinal-emotional-engagement-ai-2026, dinh-efl-engagement-technology-acceptance-presentation-2026]
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-21"
+    agent: hermes-agent
+connected_articles: [ai-feedback-literacy-agentic-engagement-panel-2026, rho-disengaged-conversational-behaviors-2026, assigned-ai-preclass-student-engagement-2026, confident-but-absent-ai-use-absenteeism-2026, gai-advocacy-practice-art-education-2026, e3sense-multimodal-learner-engagement-sensing-2026, student-attention-estimation-fairness-2026, ai-student-engagement-online-learning-review-2025, long-ai-higher-ed-engagement-teaching-methods-2026, genai-motivation-engagement-2026, critical-engagement-code-completion, icap-cognitive-engagement-llm-agents, genai-tutor-engagement-patterns, polished-artifacts-fragile-engagement-2026, ai-availability-student-motivation, genai-performance-vs-learning, scaffolding-critical-engagement-genai-minority-students, engagement-intensity-learner-modeling, learning-engagement-assistant-lea, engagement-assessment-video, engagement-forecasting-its, interactive-learning-dashboards-engagement, watanabe-dialogue-format-learner-characteristics-2026, wang-goal-setting-ai-engagement-2026, chatbot-engagement-genai-competency-emotion-2026, student-ai-conversations-cognitive-engagement-2026, gpt4-feedback-student-activation-2026, genai-writing-program-primary-l2-motivation-engagement, ai-ive-pbl-vocational-design-creativity-2026, domain-specific-chatbot-stem-enthusiasm-2025, ai-literacy-learning-engagement-psych-capital-2026, studentbench-ai-human-tutoring-gre-2026, liu-course-integrated-ai-tutoring-rct-2026, eight-mode-ai-engagement-typology-2026, al-nafjan-genai-eap-writing-engagement-2026, reding-discussion-boards-tam-ai-analytics-2026, polanco-dewitte-curriculum-tailoring-premium-2025, gao-classroom-climate-ai-literacy-engagement-2026, li-tutor-engagement-rl-2026, zheng-ai-literacy-nursing-students-2026, lin-longitudinal-emotional-engagement-ai-2026, dinh-efl-engagement-technology-acceptance-presentation-2026, khan-rethinking-student-engagement-datasets-virtual-2026]
 ---
 
 > **Student engagement** — the degree and quality of a learner's active involvement in the learning process, most often decomposed into behavioral, cognitive, and [[affective-computing|affective]] dimensions. In [[ai-education|AI education]] research, student engagement is both a key outcome (does an AI tool keep students engaged?) and a mechanism (does engagement mediate between AI design and learning?). It is conceptually distinct from learning itself — engagement is participation in learning, not proof of cognitive gain — and from the specific metrics used to measure it.
@@ -89,6 +93,8 @@ That [[scaffolding|scaffolding]] has an institutional counterpart with a dual pa
 - **Engagement, flow and emotional intelligence grew together in AI-assisted music classes.** Five waves across a semester with 850 undergraduates showed mean growth in all three, with slope correlations of 0.39 between engagement and flow and 0.22 between engagement and emotional intelligence; growth in flow carried the link to emotional intelligence ([[zhang-tang-ai-music-classroom-engagement-longitudinal-2026|Zhang & Tang, 2026]]).
 
 ## Measuring engagement: the metric-choice problem
+
+Engagement datasets often measure unlike things. [[khan-rethinking-student-engagement-datasets-virtual-2026|Khan et al. (2026)]] coded 31 computer-based virtual-learning datasets on seven annotation dimensions drawn from affective computing, then compared them with established engagement theory. Only 3 explicitly grounded their annotations in validated or theoretically established constructs; sources, modalities, timing and scales varied widely. Models trained on those labels cannot be compared or transferred as if engagement meant the same thing. Privacy, governance and equity concerns accompany the video and self-report data.
 
 Engagement is operationalized through a range of observable signals. **Behavioral metrics** measure what learners *do* (time-on-task, activity counts, interaction frequency, persistence); **cognitive metrics** measure how learners *think* (depth of processing, critical engagement, discourse analysis); **affective metrics** measure how learners *feel* (emotion, motivation, interest); and **contextual metrics** capture multitasking and attention. AI-education research increasingly combines these and treats engagement as a mediating mechanism between AI tool design and [[learning-gains|learning outcomes]], rather than an outcome in itself.
 
