@@ -2,7 +2,7 @@
 connected_resources: [writing-rhetoric-studies-in-the-loop]
 title: Bias Mitigation
 created: "2026-07-14T10:44:35-04:00"
-updated: "2026-12-21T05:30:07-05:00"
+updated: "2026-12-21T17:05:07-05:00"
 type: concept
 foundations: [ai-literacy, teacher-role]
 technology: [generative-ai, llm]
@@ -13,7 +13,7 @@ confidence: high
 connected_faqs: [ai-bias-fairness-education]
 reviewed_by: [editor]
 connected_concepts: [differential-effects-across-learner-groups, automation-bias, explainable-ai, guardrails, equity-in-ai-education, ethics, ai-ed-evaluation, automated-assessment, automated-essay-scoring, educational-measurement, knowledge-tracing, llm, generative-ai, privacy, human-in-the-loop-ai, trust, cognitive-offloading, ai-literacy, student-experience, ai-education, recommender-systems-and-learning-paths]
-connected_articles: [face-value-how-avatar-identity-shapes-epistemic-trust-in-ai-mediated-learning, nspa-neuro-symbolic-pedagogical-alignment-2026, ai-scoring-language-bias-physics, gender-bias-transfer-llm-writing, paternalistic-filter-llm-history-education, fair-explainable-edu-recommendations, temporal-smoothness-debiased-kt, ground-truth-reliability-aied, data-annotations-pedagogical-hints, antiskillbench-persona-skills-privacy-2026, genai-minoritized-knowledges-disability, marked-pedagogies-linguistic-bias-writing-feedback, lopez-pernas-llm-appropriate-student-support-2026, bias-representation-text-to-image-education-2026, agarwal-ethical-values-norms-aied-2026, nlp-student-evaluation-teaching-scoping-review-2026, genai-social-bias-software-engineering-education-2026, fairness-theatre-early-warning-systems-2026, hooshyar-responsible-trustworthy-educational-data-mining-2026, villegas-ch-algorithmic-bias-reweighting-2026, akinwumi-fairness-ai-tutoring-multilingual-2026, choi-beyond-biased-not-2026]
+connected_articles: [face-value-how-avatar-identity-shapes-epistemic-trust-in-ai-mediated-learning, nspa-neuro-symbolic-pedagogical-alignment-2026, ai-scoring-language-bias-physics, gender-bias-transfer-llm-writing, paternalistic-filter-llm-history-education, fair-explainable-edu-recommendations, temporal-smoothness-debiased-kt, ground-truth-reliability-aied, data-annotations-pedagogical-hints, antiskillbench-persona-skills-privacy-2026, genai-minoritized-knowledges-disability, marked-pedagogies-linguistic-bias-writing-feedback, lopez-pernas-llm-appropriate-student-support-2026, bias-representation-text-to-image-education-2026, agarwal-ethical-values-norms-aied-2026, nlp-student-evaluation-teaching-scoping-review-2026, genai-social-bias-software-engineering-education-2026, fairness-theatre-early-warning-systems-2026, hooshyar-responsible-trustworthy-educational-data-mining-2026, villegas-ch-algorithmic-bias-reweighting-2026, akinwumi-fairness-ai-tutoring-multilingual-2026, choi-beyond-biased-not-2026, albuquerque-learning-analytics-uncover-ethnic-bias-2026]
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1214
     role: revision
@@ -24,6 +24,10 @@ ai_assist:
     date: "2026-12-20"
     agent: hermes-agent
   - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-21"
+    agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1017
     role: revision
     date: "2026-12-21"
     agent: hermes-agent
@@ -49,6 +53,8 @@ Bias mitigation matters because [[ai-education|AI in education]] is not neutral:
 Fairness is the least examined dimension in the AI-versus-human scoring literature: of twelve studies reviewed, ten were silent on demographic, linguistic or social bias, and gender was the only dimension tested ([[xu-recentering-humans-ai-assisted-writing-scoring-2026|Xu, Lu and Abdi, 2026]]).
 
 ## Sources of bias
+
+Machine learning classifiers can flag ethnic bias in text-based learning materials, but only as a pre-screening aid. [[albuquerque-learning-analytics-uncover-ethnic-bias-2026|Albuquerque et al. (2026)]] reused 345 open educational resource excerpts rated for bias by 193 higher education students in the UK and US, engineered linguistic, psycholinguistic and contextual features, and compared classifiers. Social science tagging, activity-type materials, verb ratio and an aggressiveness marker correlated with bias scores; support vector machines and random forests led on the primary metric, and naive Bayes reached highest precision. The 345 excerpts come only from the US and UK, the binary label loses degrees of bias, and 69 held-out items make rankings provisional.
 
 The research documents bias entering at multiple points in the pipeline:
 

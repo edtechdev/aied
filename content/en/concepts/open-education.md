@@ -1,7 +1,7 @@
 ---
 title: "Open Education"
 created: "2026-10-28T18:32:28-04:00"
-updated: "2026-12-21T07:06:59-05:00"
+updated: "2026-12-21T17:05:07-05:00"
 type: concept
 technology: [open-source, generative-ai]
 pedagogy: [active-learning, collaborative-learning]
@@ -27,8 +27,12 @@ ai_assist:
     role: revision
     date: "2026-12-21"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: revision
+    date: "2026-12-21"
+    agent: hermes-agent
 connected_concepts: [open-source, legal-issues-and-risks, regulation, generative-ai, educational-policy-ai, governance, equity-in-ai-education, curriculum-design, active-learning, collaborative-learning, authentic-assessment, sustainability, global-south, ai-literacy, digital-divide, accessibility, change-management]
-connected_articles: [beznosko-local-ai-rag-physics-oer-2026, powell-chatbot-enhanced-oer-composition-2026, jordan-faculty-ai-oer-creation-2025, tlili-double-edged-sword-oer-generative-ai-2026, atenas-oer-digital-public-goods-2026, deimann-rethinking-openness-ai-2026, clinton-lisell-open-pedagogy-ai-tools-2026, duan-open-educational-practices-evolution-2026, guo-teachers-ai-literacy-open-education-practices-2026, rodes-paragarino-oer-generative-ai-framework-2026, gonzalez-miy-active-learning-mentoring-ai-oer-2026, ryu-developing-ai-literacy-oer-2026, ahmadfard-interactive-oer-review-2026, patino-ai-international-cooperation-open-education-2026, peng-personalized-recommendation-oer-2026, panda-editorial-digital-transformation-open-education-2026, salhab-integrating-generative-open-educational-practices-2026]
+connected_articles: [beznosko-local-ai-rag-physics-oer-2026, powell-chatbot-enhanced-oer-composition-2026, jordan-faculty-ai-oer-creation-2025, tlili-double-edged-sword-oer-generative-ai-2026, atenas-oer-digital-public-goods-2026, deimann-rethinking-openness-ai-2026, clinton-lisell-open-pedagogy-ai-tools-2026, duan-open-educational-practices-evolution-2026, guo-teachers-ai-literacy-open-education-practices-2026, rodes-paragarino-oer-generative-ai-framework-2026, gonzalez-miy-active-learning-mentoring-ai-oer-2026, ryu-developing-ai-literacy-oer-2026, ahmadfard-interactive-oer-review-2026, patino-ai-international-cooperation-open-education-2026, peng-personalized-recommendation-oer-2026, panda-editorial-digital-transformation-open-education-2026, salhab-integrating-generative-open-educational-practices-2026, bachtiar-personalized-learning-distance-education-impact-2026]
 ---
 
 > **Open education** — the movement and the practice of teaching with openly licensed content, and the pedagogy that treats students as producers of it rather than consumers. Its two artifacts are the open educational resource and the open pedagogical assignment; its license is what makes reuse lawful, and its claim is that both lower cost and widen authorship. [[generative-ai|Generative AI]] now presses on all three: it collapses the cost of making content, it muddies who authored a remixed resource, and it gives institutions a cheap alternative to the commons they were asked to fund.
@@ -42,6 +46,8 @@ connected_articles: [beznosko-local-ai-rag-physics-oer-2026, powell-chatbot-enha
 - If AI-generated text is not copyrightable, is a machine-written textbook automatically open, and what does that do to the case for public funding of OER?
 
 ## Introduction
+
+Personalized AI features may support engagement and self-regulation among distance learners at an open university. [[bachtiar-personalized-learning-distance-education-impact-2026|Bachtiar and Sylvia (2026)]] surveyed and interviewed postgraduate students across five programs at Universitas Terbuka in Indonesia, using confirmatory factor analysis in a convergent mixed-methods design. Adaptive pathways, interactive activities and immediate feedback were associated with stronger engagement and with goal-setting, progress monitoring and strategy revision. Participants credited AI tutor responsiveness with easing isolation in asynchronous study. The design is perceptive and single-institution, so the engagement and self-regulation links are associations.
 
 Open education is not [[open-source|open source]], and the confusion costs both. Open source is about **artifacts a developer ships and licenses**, principally code, model weights and datasets, so that a system can be licensed, audited, modified and redeployed. Open education is about **what a teacher assigns and what a student produces**, and its licensing exists to let a second institution substitute, translate, remix or correct a resource without asking permission. The two share a legal machinery (Creative Commons, in education; permissive software licenses, in code), a production model (volunteer and grant-funded communities), and now a shared antagonist in generative AI, whose capacity to produce the artifact nearly free unsettles the economic case for both.
 

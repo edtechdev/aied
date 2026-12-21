@@ -1,7 +1,7 @@
 ---
 title: "Community of Inquiry"
 created: "2026-08-23T15:30:00-04:00"
-updated: "2026-12-21T11:07:05-05:00"
+updated: "2026-12-21T17:05:07-05:00"
 type: concept
 foundations: [critical-thinking]
 pedagogy: [online-teaching-and-learning, pedagogy]
@@ -11,13 +11,17 @@ confidence: high
 connected_faqs: [asynchronous-online-courses-ai]
 reviewed_by: [editor]
 connected_concepts: [online-teaching-and-learning, generative-ai, constructivist, pedagogy, critical-thinking, assessment, human-ai-collaboration, student-engagement, llm, ai-literacy, authentic-assessment, trust-calibration]
-connected_articles: [doo-genai-community-of-inquiry-scoping-review-2026, genai-social-annotation-epistemic-network-analysis-2026, reconceptualizing-community-inquiry-generative-ai, ai-communities-of-inquiry-2026, ai-online-education-engagement-satisfaction-2026, reflective-triangle-model-teacher-ai-2026, llm-facilitation-timing-online-discussions, oncu-exploring-potential-generative-academic-support-2026, dong-unpacking-impact-mechanism-generative-learning-2026]
+connected_articles: [doo-genai-community-of-inquiry-scoping-review-2026, genai-social-annotation-epistemic-network-analysis-2026, reconceptualizing-community-inquiry-generative-ai, ai-communities-of-inquiry-2026, ai-online-education-engagement-satisfaction-2026, reflective-triangle-model-teacher-ai-2026, llm-facilitation-timing-online-discussions, oncu-exploring-potential-generative-academic-support-2026, dong-unpacking-impact-mechanism-generative-learning-2026, stenbom-augmenting-inquiry-preserving-core-stenbom-2026]
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1214
     role: revision
     date: "2026-12-15"
     agent: hermes-agent
   - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-21"
+    agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1017
     role: revision
     date: "2026-12-21"
     agent: hermes-agent
@@ -50,6 +54,8 @@ CoI is grounded in [[constructivist|constructivism]] and Deweyan pragmatic tradi
 CoI originated in, and remains most strongly associated with, [[online-teaching-and-learning|online teaching and learning]]. It provides a vocabulary for diagnosing *why* an online course works or fails: low [[student-engagement|engagement]] and isolation in asynchronous courses are usually failures of social and teaching presence, while surface discussion often reflects weak cognitive presence. This makes CoI a practical design lens for the very conditions the online medium creates — the removal of physical co-presence, the need for deliberate community-building, and the structuring of discussion that substitutes for face-to-face contact. In the [[generative-ai|generative AI]] era, CoI is also where online instructors confront the hardest new questions: who is "present" when [[llm|LLM]] agents post, moderate, or respond, and how to keep the three presences meaningful when machine-generated discourse can mimic them. Community of Inquiry is therefore the core framework for the social-presence and community-building strand of its recommended practice.
 
 ## CoI under generative-AI pressure
+
+The Community of Inquiry framework may absorb generative AI without adding a fourth presence. [[stenbom-augmenting-inquiry-preserving-core-stenbom-2026|Stenbom et al. (2026)]] record a structured dialogue with Garrison and Bozkurt on whether generative AI changes teaching, social and cognitive presence. They argue AI sits inside the framework, expressing each presence in partial or simulated form, and reject a new synthetic presence. Emotion remains integrated, and human-AI collaboration carries obligations of transparency and intentionality. Their warning is that fluent output invites learners to treat answers as definitive, flattening inquiry into information assimilation. The piece is a scholarly dialogue, not an empirical test.
 
 GenAI destabilises the assumption that indicators of presence can be attributed primarily to human learners and [[teacher-role|instructor]]s (see [[reconceptualizing-community-inquiry-generative-ai|Ba, Gašević, Lim & Anderson]]). It can:
 
