@@ -7,7 +7,7 @@
 > **Scope of this file:** it lists work in progress only — articles whose full text is still being sought, and pages waiting on a source before their practice and limitations sections can be written. Candidates appear here only while they are being pursued, and no outcome is recorded; items judged unsuitable for the knowledge base are tracked outside this repository.
 
 **Last updated:** 2026-12-20
-**Total backlog:** 7 articles awaiting a full text · 479 candidates ranked for a later run · 52 truncated source texts awaiting PDFs · 19 pages awaiting a full text before their practice and limitations sections can be written
+**Total backlog:** 7 articles awaiting a full text · 469 candidates ranked for a later run · 52 truncated source texts awaiting PDFs · 19 pages awaiting a full text before their practice and limitations sections can be written
 
 ## Awaiting full text
 
@@ -54,7 +54,7 @@ pages still need a PDF supplied. They are left intact rather than being declined
 
 ## Ranked for a later run — 2026-12-20 (open-access scan)
 
-Open-access candidates from the 2026-12-20 scan, screened against the wiki and the existing backlog. All 486 candidates are queued here; no per-run cap limits how many may be added to the backlog.
+Open-access candidates from the 2026-12-20 scan, screened against the wiki and the existing backlog. All 476 candidates are queued here; no per-run cap limits how many may be added to the backlog.
 
 - [Automated scoring of constructed responses: BERT performance on near- and far-transfer biochemistry problems](https://doi.org/10.1007/s10956-026-10362-0) — DOI: 10.1007/s10956-026-10362-0
 - [Developing computational thinking in teacher education: a brief experience with coding, robotics, and machine learning](https://doi.org/10.1007/s11423-026-10744-6) — DOI: 10.1007/s11423-026-10744-6
@@ -144,16 +144,10 @@ Open-access candidates from the 2026-12-20 scan, screened against the wiki and t
 - [AIGC-enhanced learning analytics in film education: a decision-making framework for creative pedagogy in Chinese higher education](https://doi.org/10.1186/s41239-026-00593-x) — DOI: 10.1186/s41239-026-00593-x
 - [Teaching Environmental Science Communication: A Multimodal and AI-Enhanced Framework Supported by Applied Case Studies](https://doi.org/10.3390/educsci16060893) — DOI: 10.3390/educsci16060893
 - [How are combinations of human-written words and LLM-generated words by ChatGPT, Copilot, Gemini and Grammarly detected by Turnitin?](https://doi.org/10.1007/s10639-026-14049-2) — DOI: 10.1007/s10639-026-14049-2
-- [Do I need an AI policy in the course syllabus?](https://doi.org/10.3389/feduc.2026.1813423) — DOI: 10.3389/feduc.2026.1813423
-- [Design and evaluation of an AI-driven adaptive learning platform for pre-service computer science teacher education in Kazakhstan](https://doi.org/10.3389/feduc.2026.1858913) — DOI: 10.3389/feduc.2026.1858913
-- [Bridging the digital divide in bio-manufacturing: construction and validation of an OBE-AI-BT integrated teaching framework using a modified Delphi method](https://doi.org/10.3389/feduc.2026.1814782) — DOI: 10.3389/feduc.2026.1814782
-- [Text features associated with students’ generative AI use: Norwegian teachers’ perspectives](https://doi.org/10.3389/feduc.2026.1792351) — DOI: 10.3389/feduc.2026.1792351
-- [Perceived benefits and challenges of LLMs in programming education: a student-centered analysis](https://doi.org/10.3389/feduc.2026.1814773) — DOI: 10.3389/feduc.2026.1814773
 - [Examining the ethics of generative artificial intelligence within the scope of awareness and behavior](https://doi.org/10.1007/s12528-026-09499-z) — DOI: 10.1007/s12528-026-09499-z
 - [‘GenAI’ Literature Search Tools and Scholarly Diversity: An Algorithmic Ethnographical Analysis](https://doi.org/10.55982/openpraxis.18.2.970) — DOI: 10.55982/openpraxis.18.2.970
 - [TPACK in the Age of Context and Artificial Intelligence: Punya Mishra on the “Wicked Problem” of AI and Why Algorithms Can’t Replace Context](https://doi.org/10.55982/openpraxis.18.2.1093) — DOI: 10.55982/openpraxis.18.2.1093
 - [Rethinking Education Innovation for Sustainable Development in the AI Era: A G20 Policy-Oriented Perspective](https://doi.org/10.55982/openpraxis.18.2.1192) — DOI: 10.55982/openpraxis.18.2.1192
-- [Integrating DeepL Write and Claude AI to enhance argumentative writing competence of engineering students in India](https://doi.org/10.3389/frai.2026.1838463) — DOI: 10.3389/frai.2026.1838463
 - [Exploring the Experiences of Online and Distance Learners with Visual Impairments in Regard to AI-Assisted Narration](https://doi.org/10.55982/openpraxis.18.2.802) — DOI: 10.55982/openpraxis.18.2.802
 - [Effects of Generative AI on Engagement and Performance Within Asynchronous Online Courses](https://doi.org/10.55982/openpraxis.18.2.980) — DOI: 10.55982/openpraxis.18.2.980
 - [Who does my child believe: Me or an AI-framed artificial informant? A home-based event-boundary paradigm for epistemic deference (trust) in early childhood](https://doi.org/10.1007/s44436-026-00035-5) — DOI: 10.1007/s44436-026-00035-5
@@ -164,14 +158,10 @@ Open-access candidates from the 2026-12-20 scan, screened against the wiki and t
 - [Integrating generative AI with open educational practices (OEP) in an online learning environment:  Perceptions of College instructors, Potentials, and Challenges](https://doi.org/10.24059/olj.v30i2.4663) — DOI: 10.24059/olj.v30i2.4663
 - [Graduate Teacher Education Students Evaluate Generative AI](https://doi.org/10.24059/olj.v30i2.5856) — DOI: 10.24059/olj.v30i2.5856
 - [Graduate Students at the Frontier of GenAI: Emerging Trends from a Southwest Borderland University](https://doi.org/10.24059/olj.v30i2.5529) — DOI: 10.24059/olj.v30i2.5529
-- [Exploring English for academic purposes learners’ engagement with ChatGPT-4 in academic writing revision: a case study from a private language institute in China](https://doi.org/10.3389/frai.2026.1802007) — DOI: 10.3389/frai.2026.1802007
 - [Educating the Educators About AI: Strategic Initiatives in a Graduate School of Education](https://doi.org/10.24059/olj.v30i2.5450) — DOI: 10.24059/olj.v30i2.5450
-- [Balancing beliefs: exploring preservice teachers’ generative artificial intelligence perceptions and intentions for practice](https://doi.org/10.3389/frai.2026.1834667) — DOI: 10.3389/frai.2026.1834667
 - [Asked & Answered: Using AI to Nudge Student Metacognition and Responsibility for Learning](https://doi.org/10.24059/olj.v30i2.5848) — DOI: 10.24059/olj.v30i2.5848
 - [AI-enabled sign language interpretation in E-learning: a structural modelling of the perspectives of African sign language interpreters](https://doi.org/10.1007/s10639-026-14031-y) — DOI: 10.1007/s10639-026-14031-y
 - [Beyond FIRST LEGO League: AI-era Transition, Fragmentation, and the Future of Global Educational Robotics](https://doi.org/10.1007/s11528-026-01196-z) — DOI: 10.1007/s11528-026-01196-z
-- [Structural barriers to university counselling and ChatGPT as a preferred help-seeking alternative: a convergent mixed-methods study among Generation Z students in Kazakhstan](https://doi.org/10.3389/feduc.2026.1838533) — DOI: 10.3389/feduc.2026.1838533
-- [Knowledge, perceptions, and applicability of universal design for learning and artificial intelligence in inclusive education](https://doi.org/10.3389/feduc.2026.1832142) — DOI: 10.3389/feduc.2026.1832142
 - [Influence of AI learning analytics and virtual laboratory use on STEM conceptual understanding: the mediating role of cognitive engagement](https://doi.org/10.3389/feduc.2026.1788825) — DOI: 10.3389/feduc.2026.1788825
 - [How generative artificial intelligence technology empowers ideological and political courses: a case study of four teaching reform models in Chinese universities](https://doi.org/10.3389/feduc.2026.1780525) — DOI: 10.3389/feduc.2026.1780525
 - [Faculty adoption of AI-assisted teaching tools in Chinese higher education: an integrated UTAUT2–TAM framework at Shanghai University](https://doi.org/10.3389/frai.2026.1847439) — DOI: 10.3389/frai.2026.1847439
