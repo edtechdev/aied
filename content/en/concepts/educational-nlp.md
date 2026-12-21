@@ -1,14 +1,14 @@
 ---
 title: Educational NLP
 created: "2026-07-28T10:44:35-04:00"
-updated: "2026-12-16T03:20:22-05:00"
+updated: "2026-12-20T19:49:31-05:00"
 type: concept
 confidence: medium
 technology: [educational-nlp, intelligent-tutoring, student-modeling, knowledge-tracing, adaptive-learning]
 pedagogy: [scaffolding, socratic-method]
 reviewed_by: [editor]
 connected_concepts: [intelligent-tutoring, student-modeling, knowledge-tracing, socratic-method, scaffolding, adaptive-learning, llm-training-and-fine-tuning, metacognition, rct, learning-analytics, educational-policy-ai, ai-technologies]
-connected_articles: [embedding-similarity-clustering-handwritten-physics-2026, lee-learner-question-types-ai-education-2026, bert-discourse-english-teaching-2026, studychat-student-dialogues-chatgpt-ai-course-2026, nspa-neuro-symbolic-pedagogical-alignment-2026, ai-generated-interactive-fiction-education-2026, zerkouk-comprehensive-review-its-2025, shap-llm-rationales-teaching-quality-assessment, distilling-self-explaining-lm-learning-analytics-2026, auto-marking-short-answer-science-2026, pecuchova-automated-grading-open-ended-genai-2026, llm-automated-coding-teacher-pck-2026, edubehaviors-auditable-coding-educational-dialogues-2026, nlp-student-evaluation-teaching-scoping-review-2026, bloom-classifier-ai-assisted-questions-2026, srjudge-knowledge-concept-tagging-2026, nlp-reading-lists-dental-education-2026, hans-handwritten-answer-sheet-parsing-2026, cassano-llm-mcq-video-transcripts-2026]
+connected_articles: [embedding-similarity-clustering-handwritten-physics-2026, lee-learner-question-types-ai-education-2026, bert-discourse-english-teaching-2026, studychat-student-dialogues-chatgpt-ai-course-2026, nspa-neuro-symbolic-pedagogical-alignment-2026, ai-generated-interactive-fiction-education-2026, zerkouk-comprehensive-review-its-2025, shap-llm-rationales-teaching-quality-assessment, distilling-self-explaining-lm-learning-analytics-2026, auto-marking-short-answer-science-2026, pecuchova-automated-grading-open-ended-genai-2026, llm-automated-coding-teacher-pck-2026, edubehaviors-auditable-coding-educational-dialogues-2026, nlp-student-evaluation-teaching-scoping-review-2026, bloom-classifier-ai-assisted-questions-2026, srjudge-knowledge-concept-tagging-2026, nlp-reading-lists-dental-education-2026, hans-handwritten-answer-sheet-parsing-2026, cassano-llm-mcq-video-transcripts-2026, he-automated-scoring-constructed-responses-bert-2026]
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1214
     role: revision
@@ -17,6 +17,10 @@ ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1214
     role: revision
     date: "2026-12-16"
+    agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-20"
     agent: hermes-agent
 ---
 
@@ -58,6 +62,7 @@ Natural language processing in education applies computational methods to the la
 - **Concept tagging at scale.** [[srjudge-knowledge-concept-tagging-2026|Yang et al. (2026)]] split knowledge-concept tagging into a Select–Reason–Judge pipeline — a small model shortlists candidate concepts, the LLM reasons over the shortlist, then judges — lifting tagging accuracy on three benchmarks by shrinking the model's decision space.
 - **Segmentation and concept classification feed item generation.** [[cassano-llm-mcq-video-transcripts-2026|Cassano et al. (2026)]] segment [[online-teaching-and-learning|MOOC]] video transcripts by topic, then extract and classify concepts as Essential, Supporting or Organizational, each carrying a title, excerpt, standalone explanation, timestamps and category. [[automated-question-generation|Question generation]] then runs on the essential set, and all fifteen outright item errors traced to the extraction step.
 - **Handwritten answer sheets resist existing parsers.** Multi-line derivations, interleaved prose and formulas, hand-drawn tables, and noise from strikethroughs and erasures escape printed-document and isolated-expression benchmarks, so the HANS dataset of real eighth-grade mathematics sheets — 5,213 answer images from 745 students across 18 problem types — annotates that noise and backs a noise-suppression model that improves recognition ([[hans-handwritten-answer-sheet-parsing-2026|Wu et al. (2026)]]).
+- **Transfer conditions expose scoring limits.** A rubric-aligned multi-task BERT model scored undergraduate explanations of noncovalent interactions at 0.91 accuracy on near-transfer and 0.87 on far-transfer items, but over-credited vague claims, rewarded non-normative reasoning dressed in scientific vocabulary, and missed alternative valid reasoning ([[he-automated-scoring-constructed-responses-bert-2026|He et al., 2026]]).
 
 - **Entity fidelity of ASR transcripts is a separate question from lexical accuracy.** Benchmarking five [[speech-and-voice-technologies|speech recognition]] systems against a human reference transcript, [[wang-educational-video-transcripts-llm-analysis-2026|Wang, Pritchard & Rosenberg (2026)]] report the first ASR/NER entity-fidelity evidence in this literature. Word error rates spanned 2.43% (TurboScribe) to 15.32% (Vosk), while seven-category gold-entity type coding saw GPT-5.5 reach accuracy 0.805 (κ = .726) versus spaCy's 0.634 (κ = .488).
 Aggregate WER alone cannot certify that the entity structure survived transcription.

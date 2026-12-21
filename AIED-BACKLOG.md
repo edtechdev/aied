@@ -7,7 +7,7 @@
 > **Scope of this file:** it lists work in progress only — articles whose full text is still being sought, and pages waiting on a source before their practice and limitations sections can be written. Candidates appear here only while they are being pursued, and no outcome is recorded; items judged unsuitable for the knowledge base are tracked outside this repository.
 
 **Last updated:** 2026-12-20
-**Total backlog:** 7 articles awaiting a full text · 459 candidates ranked for a later run · 52 truncated source texts awaiting PDFs · 19 pages awaiting a full text before their practice and limitations sections can be written
+**Total backlog:** 7 articles awaiting a full text · 449 candidates ranked for a later run · 52 truncated source texts awaiting PDFs · 19 pages awaiting a full text before their practice and limitations sections can be written
 
 ## Awaiting full text
 
@@ -54,18 +54,8 @@ pages still need a PDF supplied. They are left intact rather than being declined
 
 ## Ranked for a later run — 2026-12-20 (open-access scan)
 
-Open-access candidates from the 2026-12-20 scan, screened against the wiki and the existing backlog. All 466 candidates are queued here; no per-run cap limits how many may be added to the backlog.
+Open-access candidates from the 2026-12-20 scan, screened against the wiki and the existing backlog. All 456 candidates are queued here; no per-run cap limits how many may be added to the backlog.
 
-- [Automated scoring of constructed responses: BERT performance on near- and far-transfer biochemistry problems](https://doi.org/10.1007/s10956-026-10362-0) — DOI: 10.1007/s10956-026-10362-0
-- [Developing computational thinking in teacher education: a brief experience with coding, robotics, and machine learning](https://doi.org/10.1007/s11423-026-10744-6) — DOI: 10.1007/s11423-026-10744-6
-- [Reimagining Inquiry Through AI: Emerging Technologies for Scalable Complex Problem-Solving](https://doi.org/10.1007/s10758-026-10034-3) — DOI: 10.1007/s10758-026-10034-3
-- [Beyond the AI spotlight: Mapping the broader landscape of educational technology research](https://doi.org/10.14742/ajet.13765) — DOI: 10.14742/ajet.13765
-- [Exploring learner–parent–AI interaction patterns in an AI-supported EFL learning game during informal learning: insights from sequence and epistemic network analyses](https://doi.org/10.1186/s40561-026-00472-y) — DOI: 10.1186/s40561-026-00472-y
-- [“Help-seeking 2.0”: exploring how expectancy-value-cost profiles relate to GenAI help-seeking tendencies among STEM undergraduates](https://doi.org/10.1007/s12528-026-09504-5) — DOI: 10.1007/s12528-026-09504-5
-- [The Effectiveness of the ARAI-Land (AR-AI for Wetland Ecosystem) e-Module to Improve Students’ 6 C Skills in Chemistry Learning](https://doi.org/10.1007/s10956-026-10363-z) — DOI: 10.1007/s10956-026-10363-z
-- [Development and validation of Generative Artificial Intelligence Readiness and Perception (GenAI-RP) Scale for faculty and students in higher education](https://doi.org/10.1007/s11423-026-10713-z) — DOI: 10.1007/s11423-026-10713-z
-- [Exploring the impact of generative AI chatbot support on students’ collaborative problem-solving in a university entrepreneurship course: insights from an epistemic network analysis](https://doi.org/10.1007/s10639-026-14105-x) — DOI: 10.1007/s10639-026-14105-x
-- [More than getting the answer: How students engage with generative AI in technical problem solving](https://doi.org/10.1186/s40594-026-00646-7) — DOI: 10.1186/s40594-026-00646-7
 - [Task demands and performance beliefs: disentangling task importance and complexity in students’ continuance intention toward generative AI](https://doi.org/10.1007/s10639-026-14153-3) — DOI: 10.1007/s10639-026-14153-3
 - [Integrating generative AI chatbot beyond classrooms: Exploring students’ interactions with chatbot and competencies in systems thinking](https://doi.org/10.14742/ajet.10804) — DOI: 10.14742/ajet.10804
 - [Extending the theory of planned behaviour to explain contract cheating in the age of generative AI: evidence from Australian higher education](https://doi.org/10.1007/s10639-026-14145-3) — DOI: 10.1007/s10639-026-14145-3

@@ -1,7 +1,7 @@
 ---
 title: Parents and Families
 created: "2026-09-16T14:29:36-04:00"
-updated: "2026-12-20T12:52:00-05:00"
+updated: "2026-12-20T19:49:31-05:00"
 type: concept
 connected_resources: [ai-guidance-by-age]
 foundations: [ai-literacy]
@@ -13,11 +13,15 @@ audience: [instructors, policymakers, researchers]
 level: [preschool, primary education, secondary, k 12]
 reviewed_by: [editor]
 connected_concepts: [developmental-psychology, stakeholders, early-childhood-elementary-ai-education, ai-use-disclosure, ai-literacy, equity-in-ai-education, digital-divide, conversational-ai, self-determination-theory, cognitive-offloading, intelligent-tutoring]
-connected_articles: [ai-connectedness-adolescent-mental-health-2026, paratutor-parent-child-tutoring, liao-role-adaptive-ai-companion-book-talk-2026, family-school-autonomy-support-genai-2026, raise-framework-ai-education-reporting-2026, k12-teachers-ai-companion-literacy-2026, ai-play-framework-early-childhood-2026, all-girls-genai-makerspace-gender-equity-2026, creative-project-approach-ai-early-childhood-2025, demir-akar-ai-media-literacy-children-2026, virtual-tutoring-computer-assisted-learning-takeup-2026, stromberg-generative-ai-learning-penalty-secondary-2026, the-scaffolded-ai-literacy-sail-framework-results-of-a-delphi-study-for-equitabl, llm-family-education-activity-theory-2026, handa-half-million-people-want-ai-2026]
+connected_articles: [ai-connectedness-adolescent-mental-health-2026, paratutor-parent-child-tutoring, liao-role-adaptive-ai-companion-book-talk-2026, family-school-autonomy-support-genai-2026, raise-framework-ai-education-reporting-2026, k12-teachers-ai-companion-literacy-2026, ai-play-framework-early-childhood-2026, all-girls-genai-makerspace-gender-equity-2026, creative-project-approach-ai-early-childhood-2025, demir-akar-ai-media-literacy-children-2026, virtual-tutoring-computer-assisted-learning-takeup-2026, stromberg-generative-ai-learning-penalty-secondary-2026, the-scaffolded-ai-literacy-sail-framework-results-of-a-delphi-study-for-equitabl, llm-family-education-activity-theory-2026, handa-half-million-people-want-ai-2026, xu-exploring-learner-parent-interaction-patterns-2026]
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1214
     role: revision
     date: "2026-12-15"
+    agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-20"
     agent: hermes-agent
 ---
 
@@ -43,6 +47,8 @@ What a child can do with a tool at a given age is a developmental question rathe
 ## Parents as co-educators at home
 
 The clearest design evidence on home tutoring comes from [[paratutor-parent-child-tutoring|Luo et al. (2026)]], who built ParaTutor for the Chinese home-tutoring context after a [[formative-assessment|formative]] study of how parents help with math word problems. That formative work identified recurring failures: parents struggle to understand the structure of the problem, often lack the content knowledge to support it, and run into communication difficulties that break shared understanding. The design response was role separation — parents received tutoring guidance through [[agentic-ai|multi-agent]] chatbots while children received visual grounding for the problem itself, with phase-gated support to stop dyads jumping to answers. In an evaluation with 23 parent–child dyads (children aged 10–12) across four conditions, generic [[llm|LLM]] assistance tended to displace the parent's role, whereas the role-separated interface kept parents delivering and adapting support while children stayed in the reasoning. The authors' implication is context-specific: in [[math-education|math education]], where model accuracy is limited, children should not be interacting with the model independently.
+
+[[xu-exploring-learner-parent-interaction-patterns-2026|Xu and Lo (2026)]] built a small-animal vocabulary game for 25 primary learner-parent pairs and used gameplay video, tests, and interviews to profile home use. Two interaction profiles differed in learner-AI dialogue and parental support, yet post-test scores were associated with prior attainment, knowledge-learning tasks, and parental cognitive strategies rather than with simple interaction types.
 
 A family-facing analytics study adds the data-representation dimension. In design workshops and interviews with 16 [[secondary-education|middle school]] students and 10 caregivers, caregivers wanted progress information tied to a concrete support decision rather than a bare mastery bar. Students wanted control over when caregiver involvement was activated, and nine of the 16 questioned whether system-generated motivational messages were AI-written and found the wording inauthentic as a parent's voice ([[borchers-family-learning-analytics-homework-2026|Borchers et al., 2026]]). The design lesson is that sharing data with a family is not the same as intervening: visibility and control have to be separated.
 
