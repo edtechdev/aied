@@ -1,7 +1,7 @@
 ---
 title: Learning Environments as Systems
 created: "2026-11-23T11:20:00-05:00"
-updated: "2026-12-17T09:52:30-05:00"
+updated: "2026-12-21T14:20:59-05:00"
 type: concept
 foundations: [ai-education, learning-design]
 pedagogy: [learning-theories, activity-theory-aied, sociocultural-learning, distributed-cognition]
@@ -32,9 +32,13 @@ ai_assist:
     role: revision
     date: "2026-12-17"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: revision
+    date: "2026-12-21"
+    agent: hermes-agent
 connected_faqs: [ai-inclusive-equitable-teaching]
 connected_concepts: [ai-education, learning-design, curriculum-design, learning-theories, activity-theory-aied, sociocultural-learning, distributed-cognition, situated-learning, research-methods-aied, design-based-research, ai-ed-evaluation, change-management, governance, educational-policy-ai, institutional-ai-infrastructure, technology-acceptance-model, network-analysis, learning-analytics, feedback, assessment, agency, human-ai-collaboration, teacher-role, educational-development, critical-thinking, computational-thinking, theories-and-frameworks, learning-sciences, student-engagement, metacognition, shadow-ai]
-connected_articles: [teeni-control-ai-by-design-human-learning-2026, mishra-control-vs-agency-history-2025, leveraging-complex-systems-leading-for-transformative-change, new-systems-of-learning-for-distance-learning-institutions-a-six-study-review-of, gnadlinger-educator-perspectives-its-design-2026, assessment-feedback-trilemma-model-2026, trikonet-trivalence-co-creativity-2026, pandey-davies-he-governance-administrative-ai-2026, ai-higher-ed-service-delivery-systematic-review-2026, nyale-ai-integrated-workplaces-digital-capability-2026, metacognitive-learning-scenarios-taxonomy, in-the-loop-educational-ai-learning-sciences-2026, videla-why-education-cannot-be-automated-2026, watson-generative-ai-meaning-mediating-infrastructure-2026, zhao-genai-literacy-administrative-work-2026, learner-agency-ai-simulation-2026, cheeseman-human-in-the-loop-humanness-higher-ed-2026, activity-theory-teachers-adoption-ai-sem-2026]
+connected_articles: [teeni-control-ai-by-design-human-learning-2026, mishra-control-vs-agency-history-2025, leveraging-complex-systems-leading-for-transformative-change, new-systems-of-learning-for-distance-learning-institutions-a-six-study-review-of, gnadlinger-educator-perspectives-its-design-2026, assessment-feedback-trilemma-model-2026, trikonet-trivalence-co-creativity-2026, pandey-davies-he-governance-administrative-ai-2026, ai-higher-ed-service-delivery-systematic-review-2026, nyale-ai-integrated-workplaces-digital-capability-2026, metacognitive-learning-scenarios-taxonomy, in-the-loop-educational-ai-learning-sciences-2026, videla-why-education-cannot-be-automated-2026, watson-generative-ai-meaning-mediating-infrastructure-2026, zhao-genai-literacy-administrative-work-2026, learner-agency-ai-simulation-2026, cheeseman-human-in-the-loop-humanness-higher-ed-2026, activity-theory-teachers-adoption-ai-sem-2026, chi-sustainable-education-management-early-childhood-2026]
 
 ---
 
@@ -58,6 +62,8 @@ The claim is not new. It is the common thread in several bodies of work that oth
 The stance is deliberately instrumental: it is a way of placing an intervention or a measurement, not a competing account of learning. It claims something narrower and more operational: that the level at which you intervene, measure or govern is a decision with consequences, and that ignoring the other levels is how well-designed interventions fail quietly.
 
 ## Levels of the learning environment
+
+AI in early childhood is a rollout-governance problem, not only a family choice. [[chi-sustainable-education-management-early-childhood-2026|Chi (2026)]] conceptualizes AI as a techno-subsystem between microsystem and exosystem, drawing on ecological systems theory and social learning theory. AI-mediated routines can thin adult-child interaction and uneven digital capital across homes and preschools in Asia. The paper names cognitive, emotional, cultural and social tensions and argues for accountability assigned to providers, community agencies and ministries. It is a conceptual synthesis, not an effect study.
 
 Four levels recur across the literature, and they are not simply bigger versions of one another.
 

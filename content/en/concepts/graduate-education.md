@@ -1,7 +1,7 @@
 ---
 title: Graduate Education
 created: "2026-11-15T00:10:00-05:00"
-updated: "2026-12-21T10:51:52-05:00"
+updated: "2026-12-21T14:20:59-05:00"
 type: concept
 pedagogy: [professional-training, self-regulated-learning, scaffolding, metacognition, collaborative-learning]
 technology: [generative-ai, llm, simulation, intelligent-tutoring, learning-analytics]
@@ -26,8 +26,12 @@ ai_assist:
     role: revision
     date: "2026-12-21"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: revision
+    date: "2026-12-21"
+    agent: hermes-agent
 connected_concepts: [academic-integrity, assessment-validity, ai-literacy, cognitive-offloading, evaluative-judgment, professional-training, medical-education, business-education, career-development-and-readiness, oral-assessment]
-connected_articles: [genai-medical-education-transformation-review-2026, packard-thinking-partner-framework-adult-learners-2026, issa-teamwork-framework-academic-integrity-2024, genai-dependence-research-creativity-2026, giancotti-data-provenance-health-ai-curricula-2026, ai-tutor-modality-randomized-field-experiment-2026, assigned-ai-preclass-student-engagement-2026, llm-grading-assistants-public-health-2026, genai-cognitive-offloading-learner-agency-review-2026, patrick-ai-higher-order-thinking-systematic-review-2025, morales-cevallos-ai-forensic-science-education-2026, luo-ai-readiness-graduate-research-self-efficacy-2026, guanilo-pareja-genai-doctoral-supervision-2026, chen-genai-self-directed-learning-graduate-seminar-2026, zaripova-genai-self-regulation-neuroai-competence-2026, idea-model-doctoral-education-genai-2026, puri-rethinking-doctoral-careers-ai-reshaped-academy-2026, brown-promise-paradox-doctoral-education-2026, parra-graduate-students-frontier-genai-emerging-2026, parker-defining-assessing-literacy-researchers-across-2026]
+connected_articles: [genai-medical-education-transformation-review-2026, packard-thinking-partner-framework-adult-learners-2026, issa-teamwork-framework-academic-integrity-2024, genai-dependence-research-creativity-2026, giancotti-data-provenance-health-ai-curricula-2026, ai-tutor-modality-randomized-field-experiment-2026, assigned-ai-preclass-student-engagement-2026, llm-grading-assistants-public-health-2026, genai-cognitive-offloading-learner-agency-review-2026, patrick-ai-higher-order-thinking-systematic-review-2025, morales-cevallos-ai-forensic-science-education-2026, luo-ai-readiness-graduate-research-self-efficacy-2026, guanilo-pareja-genai-doctoral-supervision-2026, chen-genai-self-directed-learning-graduate-seminar-2026, zaripova-genai-self-regulation-neuroai-competence-2026, idea-model-doctoral-education-genai-2026, puri-rethinking-doctoral-careers-ai-reshaped-academy-2026, brown-promise-paradox-doctoral-education-2026, parra-graduate-students-frontier-genai-emerging-2026, parker-defining-assessing-literacy-researchers-across-2026, naganuma-doctoral-students-interdisciplinary-proposal-development-2026]
 ---
 
 > **Graduate Education** — advanced study after a bachelor's degree, in master's, doctoral, or professional programs, where candidates learn to frame questions, produce evidence, and defend their conclusions.
@@ -135,6 +139,8 @@ Graduate education inherits the sector-wide problems of integrity, [[assessment-
 - Replace [[ai-detection|detection]] contracts with process evidence: supervised conversations, per-person reflections, and defenses that ask each candidate to explain their contribution.
 
 ## GenAI in doctoral development
+
+Generative AI can act as a boundary broker in interdisciplinary doctoral work. [[naganuma-doctoral-students-interdisciplinary-proposal-development-2026|Naganuma et al. (2026)]] studied a three-day workshop in which 14 doctoral students from different fields built joint research proposals, using network analysis, conversation analysis and epistemic network analysis of two high-performing teams. GenAI seeded boundary objects that students filtered through promisingness judgments, and students' own expertise appeared more afterward. The authors argue epistemic agency emerged through interaction rather than being displaced. Two selected teams in one workshop show a possibility, not an established effect.
 
 Doctoral programs adopt GenAI in two directions at once — as a research instrument and as something candidates must learn to teach with — and a 2026 participatory action research study in Cuba tested whether one sequence can serve both. Thirty-four doctoral candidates who also teach worked through a single integrated model (the Dr. I.D.E.A. model) in which research, AI-supported digital and creative-pedagogical competencies were exercised on the same authentic task. All 34 integrated GenAI into a course, 26 sustained a documented redesign for at least three weeks, and 25 were still using AI-supported practice at follow-up.([[idea-model-doctoral-education-genai-2026|Padrón Alvarez and Estrada Molina, 2026]])
 

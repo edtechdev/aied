@@ -1,7 +1,7 @@
 ---
 title: SAMR Model
 created: "2026-09-10T09:50:00-04:00"
-updated: "2026-12-18T10:30:00-05:00"
+updated: "2026-12-21T14:20:59-05:00"
 type: concept
 foundations: [educational-development, learning-design, teacher-ai-competency]
 technology: [ai-technologies, technology-acceptance-model]
@@ -12,7 +12,7 @@ confidence: high
 reviewed_by: [editor]
 pedagogy: [tpack]
 connected_concepts: [ai-education, tpack, technology-acceptance-model, icap-framework, ai-technologies, teacher-ai-competency, educational-development, learning-design, k-12, higher-ed, generative-ai]
-connected_articles: [alsheikh-mapping-ai-integration-higher-education-2026, thermomix-genai-education-analogy-2026, rewriting-curriculum-genai-pedagogy-2026, crompton-faculty-technology-integration-standards-2026, elsayed-pedagogical-symbiosis-posthuman-learner, reclaiming-epistemic-agency-co-agency-2026, genai-use-changing-institutional-policy-physics-2026, jita-ai-mathematics-classrooms-inclusion-2026, an-faculty-genai-adoption-samr-2026]
+connected_articles: [alsheikh-mapping-ai-integration-higher-education-2026, thermomix-genai-education-analogy-2026, rewriting-curriculum-genai-pedagogy-2026, crompton-faculty-technology-integration-standards-2026, elsayed-pedagogical-symbiosis-posthuman-learner, reclaiming-epistemic-agency-co-agency-2026, genai-use-changing-institutional-policy-physics-2026, jita-ai-mathematics-classrooms-inclusion-2026, an-faculty-genai-adoption-samr-2026, levy-nadav-teachers-perspectives-practices-regarding-integration-2026]
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1214
     role: revision
@@ -21,6 +21,10 @@ ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1214
     role: revision
     date: "2026-12-18"
+    agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: revision
+    date: "2026-12-21"
     agent: hermes-agent
 ---
 
@@ -46,6 +50,8 @@ SAMR describes the depth of technological transformation of learning tasks. Its 
 SAMR is frequently paired with the [[icap-framework|ICAP framework]] because the two align: the four cooking-to-learning scenarios in [[thermomix-genai-education-analogy-2026|Rummel, Nachtigall & Panadero (2026)]] map ICAP [[student-engagement|engagement]] modes onto SAMR levels — ICAP *Passive* with SAMR *Substitution*, *Active* with *Augmentation*, *Constructive* with *Modification*, and *Interactive* with *Redefinition* — illustrating a progression from passive delegation to interactive co-construction.
 
 ## Evidence from the research
+
+Teachers who adopt generative AI independently may adapt and transform tasks unevenly. [[levy-nadav-teachers-perspectives-practices-regarding-integration-2026|Levy-Nadav et al. (2026)]] interviewed 17 secondary-school teachers and classified their teaching-learning activities with the SAMR framework. Tasks teachers prepared for themselves, such as lesson plans and assessment items, clustered at augmentation, while activities students performed in class appeared at all four levels, including redefinition. Teachers described a role shift toward guidance and mediation, and tied their confidence to prior digital competence acquired independently rather than through formal professional training. The qualitative sample is small and self-selected.
 
 - **AI integration in higher education is largely incremental, not transformative.** [[alsheikh-mapping-ai-integration-higher-education-2026|AlSheikh et al. (2026)]], in a PRISMA systematic review of 22 intervention studies screened from 959 records, graded AI integration with the SAMR model and found most studies clustered at the **Substitution or Augmentation** level, with fewer at Modification and only one approaching Redefinition. AI was typically introduced to improve existing practice — dominated by [[automated-assessment|assessment automation]] and [[personalized-learning|personalized-learning support]] — rather than to reconceptualize curricula or [[learning-gains|learning outcomes]].
 - **Faculty with AI expertise still mostly augment.** In a survey of 150 U.S. faculty recruited for AI expertise, SAMR coding of their open descriptions put 53.8% of reported uses at Augmentation, 23.7% at Modification and 4.8% at Redefinition ([[an-faculty-genai-adoption-samr-2026|An, Oh & Schlitz, 2026]]).
