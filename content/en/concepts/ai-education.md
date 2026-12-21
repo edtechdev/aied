@@ -1,7 +1,7 @@
 ---
 title: "AI in Education"
 created: "2026-08-09T10:44:35-04:00"
-updated: "2026-12-21T03:05:21-05:00"
+updated: "2026-12-21T09:10:54-05:00"
 type: concept
 foundations: [ai-education, ai-literacy, teacher-role]
 technology: [generative-ai, intelligent-tutoring, llm]
@@ -15,7 +15,7 @@ confidence: high
 institutions: [educational-policy-ai]
 reviewed_by: [editor]
 connected_concepts: [primary-education, secondary-education, undergraduate-education, graduate-education, pedagogical-patterns, ai-literacy, automation-bias, human-ai-collaboration, pedagogy, case-based-learning, metaphors-and-analogies, learning-theories, ai-technologies, discipline-specific-aied, assessment, feedback, stakeholders, learners, ai-ed-evaluation, research-methods-aied, ai-assisted-educational-research, governance, educational-policy-ai, equity-in-ai-education, learning-sciences, ethics, misconceptions, interpreting-and-applying-aied-research, limitations-in-aied-research, meta-analysis-systematic-review, history-of-aied, philosophy-of-ai-in-education, theories-and-frameworks, theory-development-aied, sensor-and-gaze-analytics, ai-avatars-and-synthetic-instructors, civic-and-political-education, expectancy-value-theory, achievement-goal-theory, prerequisite-skills, cognitive-apprenticeship]
-connected_articles: [rismanchian-ai-education-four-decades-aixed-2026, mishra-control-vs-agency-history-2025, genai-higher-education-systematic-review-2026, stanford-evidence-base-ai-k12-2026, genai-educational-outcomes-meta-analysis, perez-montesdeoca-genai-secondary-systematic-review-2026, luo-ai-readiness-graduate-research-self-efficacy-2026, guanilo-pareja-genai-doctoral-supervision-2026, chen-genai-self-directed-learning-graduate-seminar-2026, zaripova-genai-self-regulation-neuroai-competence-2026]
+connected_articles: [rismanchian-ai-education-four-decades-aixed-2026, mishra-control-vs-agency-history-2025, genai-higher-education-systematic-review-2026, stanford-evidence-base-ai-k12-2026, genai-educational-outcomes-meta-analysis, perez-montesdeoca-genai-secondary-systematic-review-2026, luo-ai-readiness-graduate-research-self-efficacy-2026, guanilo-pareja-genai-doctoral-supervision-2026, chen-genai-self-directed-learning-graduate-seminar-2026, zaripova-genai-self-regulation-neuroai-competence-2026, ohaka-non-llm-ai-classroom-workflows-scoping-2026]
 connected_notebooks:
   - title: "AI in Education"
     url: https://notebooklm.link.google/YWqTAVViBwzo
@@ -170,6 +170,8 @@ Several themes cut across the field:
 - **Intention, belief and belonging:** whether students act on what they say they value is modeled by [[theory-of-planned-behavior|the theory of planned behavior]], which separates attitude, social expectation and felt control; whether they persist through difficulty turns on [[mindset|mindset]], and whether they stay in the discipline on [[belonging|belonging]]. All three are used more often to explain behavior after the fact than to design for it.
 - **How AI is imagined:** [[metaphors-and-analogies|metaphors and analogies]] shape what educators and students expect from AI and can serve as a teaching method for [[ai-literacy|AI literacy]], as [[roe-perkins-furze-metaphors-critical-ai-literacy-2025|Roe, Perkins, and Furze (2025)]] show.
 - **The evolution of the field:** the trajectory runs from early [[intelligent-tutoring|intelligent tutoring systems]] and [[knowledge-tracing|knowledge tracing]] to LLM-driven [[intelligent-tutoring|tutoring]], [[pedagogical-agent|agents]], and [[agentic-ai|agentic AI]]. That shift ran from tool-centric studies to sociotechnical frameworks ([[design-thinking|design thinking]], [[curriculum-design|curriculum design]], [[institutional-change-framework-ai|institutional change]]), and from hand-authored systems to user-driven workflows in which a learner or [[teacher-role|non-programmer]] specifies behavior in natural language ([[vibe-coding|vibe coding]]). [[rismanchian-ai-education-four-decades-aixed-2026|Rismanchian & Doroudi]] formalize this trajectory with their AI×Ed framework, tracing papers across four decades of proceedings to show that the field moved from a diverse mix, including substantial research treating AI as an analogy to human intelligence and learning, toward a near-exclusive focus on applied, data-driven, researcher-facing uses. The rise of [[llm|LLMs]] now appears to partly reverse that turn: three of the four "AI-as-analogy" papers at AIED 2024 were LLM-based.
+- **Classroom AI is a workflow ecology, not only a chatbot.** A scoping review by [[ohaka-non-llm-ai-classroom-workflows-scoping-2026|Ohaka et al. (2026)]] mapped 27 documents on non-LLM tools across planning, instruction, feedback, assessment and monitoring; measured outcome evidence concentrated in intelligent tutoring, and no tool-specific study addressed the before-class stage.
+
 - **Emotion, anxiety, and career futures:** AI induces and shapes emotional responses — [[anxiety-and-stress|AI anxiety and stress]] spanning proctoring surveillance, integrity fears, and career displacement — while [[career-development-and-readiness|career development and readiness]] addresses how education prepares learners for an AI-disrupted labor market (see also [[well-being|well-being]]).
 
 ## Field maturity
