@@ -7,7 +7,7 @@
 > **Scope of this file:** it lists work in progress only — articles whose full text is still being sought, and pages waiting on a source before their practice and limitations sections can be written. Candidates appear here only while they are being pursued, and no outcome is recorded; items judged unsuitable for the knowledge base are tracked outside this repository.
 
 **Last updated:** 2026-12-20
-**Total backlog:** 7 articles awaiting a full text · 357 candidates ranked for a later run · 52 truncated source texts awaiting PDFs · 19 pages awaiting a full text before their practice and limitations sections can be written
+**Total backlog:** 7 articles awaiting a full text · 347 candidates ranked for a later run · 52 truncated source texts awaiting PDFs · 19 pages awaiting a full text before their practice and limitations sections can be written
 
 ## Awaiting full text
 
@@ -58,16 +58,10 @@ In-scope candidates from the 2026-12-18..21 scan ranked worth ingesting but beyo
 
 - [From Correlation to Causation in Educational Data Analysis: What Each Step Can and Cannot Tell Us](https://arxiv.org/abs/2612.30833)
 - [Auditing Mathematics Curriculum for AI-Era Scientific Practices: A Generative-AI-Assisted Framework](https://arxiv.org/abs/2612.30135)
-- [Interactive digital tools in health professions education: a scoping review and conceptual framework](https://doi.org/10.1007/s44217-026-02545-z) — DOI: 10.1007/s44217-026-02545-z
-- [Introducing an AI-based system for automated sight translation assessment: integrating acoustic analysis, speech recognition, and scoring](https://doi.org/10.1080/2331186x.2026.2781021) — DOI: 10.1080/2331186x.2026.2781021
-- [A systematic review on the use of artificial intelligence technologies in fashion education](https://doi.org/10.1007/s44217-026-02382-0) — DOI: 10.1007/s44217-026-02382-0
-- [A cybernetic perspective on feedforward and learner agency in GenAI-mediated learning](https://doi.org/10.1007/s44217-026-02591-7) — DOI: 10.1007/s44217-026-02591-7
-- [Integrating machine learning into STEM teacher education: design and pilot evaluation of a model for building future computer science teachers’ readiness to teach machine learning](https://doi.org/10.3389/feduc.2026.1993343) — DOI: 10.3389/feduc.2026.1993343
-- [Comparison of conventional and integrated blended learning in postgraduate neuroanatomy and neuropathology education: a historical cohort study](https://doi.org/10.1186/s12909-026-11140-7) — DOI: 10.1186/s12909-026-11140-7
 
 ## Ranked for a later run — 2026-12-20 (open-access scan)
 
-Open-access candidates from the 2026-12-20 scan, screened against the wiki and the existing backlog. All 356 candidates are queued here; no per-run cap limits how many may be added to the backlog.
+Open-access candidates from the 2026-12-20 scan, screened against the wiki and the existing backlog. All 354 candidates are queued here; no per-run cap limits how many may be added to the backlog.
 
 - [Emotion-related responses in VR classroom simulations: An AI-based analysis of preservice teachers’ conflict management](https://doi.org/10.1007/s10639-026-14140-8) — DOI: 10.1007/s10639-026-14140-8
 - [Beyond AI Literacy: Exploring Pre-Service Teachers’ Pedagogical and Ethical Reasoning in Generative AI Integration in Education](https://doi.org/10.1177/07356331261479569) — DOI: 10.1177/07356331261479569
@@ -80,10 +74,6 @@ Open-access candidates from the 2026-12-20 scan, screened against the wiki and t
 - [Dose-response patterns in mathematics intervention for at-risk K–3 learners: implications for progress monitoring](https://doi.org/10.1007/s44436-026-00036-4) — DOI: 10.1007/s44436-026-00036-4
 - [Artificial intelligence as a catalyst for transformation: EFL learners’ perceptions of AI-powered language tools in delivering effective oral and written corrective feedback](https://doi.org/10.58459/rptel.2027.22014) — DOI: 10.58459/rptel.2027.22014
 - [The Impact of Generative Artificial Intelligence on Academic Development of Chinese Students in Humanities and Social Sciences](https://doi.org/10.3390/educsci16060814) — DOI: 10.3390/educsci16060814
-- [Perceived benefits and constraints of artificial intelligence integration in teachers’ college libraries: a TAM-based study](https://doi.org/10.3389/frai.2026.1751832) — DOI: 10.3389/frai.2026.1751832
-- [From rules to language models: a comparative study of chatbot learning assistants](https://doi.org/10.3389/feduc.2026.1794807) — DOI: 10.3389/feduc.2026.1794807
-- [Exploring the Potential of Low-Barrier AI Tools for Culturally Responsive STEM Learning: Early Māori and Pacific Learner Insights from the TechTahi Platform](https://doi.org/10.3390/educsci16050808) — DOI: 10.3390/educsci16050808
-- [Generative AI and multimodal pedagogy: implications for teaching, learning, and assessment](https://doi.org/10.3389/feduc.2026.1828953) — DOI: 10.3389/feduc.2026.1828953
 - [From bias to agency: empowering early childhood educators to challenge AI-generated stereotypes](https://doi.org/10.1007/s44436-026-00033-7) — DOI: 10.1007/s44436-026-00033-7
 - [Artificial intelligence (AI) in primary school classrooms: ChatGPT’s text summarization ability and its impact on attitudes towards summarization](https://doi.org/10.1007/s10639-026-14029-6) — DOI: 10.1007/s10639-026-14029-6
 - [Using LLM-empowered virtual avatars in immersive virtual reality technology to enhance psychological perception and learning outcomes: the role of interaction methods, anthropomorphism types, and VR perspectives](https://doi.org/10.1186/s41239-026-00594-w) — DOI: 10.1186/s41239-026-00594-w

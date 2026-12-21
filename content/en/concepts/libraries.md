@@ -1,7 +1,7 @@
 ---
 title: "Libraries"
 created: "2026-11-05T03:32:52-05:00"
-updated: "2026-12-15T07:57:47-05:00"
+updated: "2026-12-21T09:39:18-05:00"
 type: concept
 foundations: [information-and-media-literacy, ai-literacy]
 technology: [generative-ai, llm, recommender-systems-and-learning-paths, knowledge-graph]
@@ -27,9 +27,17 @@ ai_assist:
     role: revision
     date: "2026-12-15"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-21"
+    agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: revision
+    date: "2026-12-21"
+    agent: hermes-agent
 reviewed_by: [editor]
 connected_concepts: [information-and-media-literacy, librarians, ai-literacy, digital-divide, governance, generative-ai, higher-ed]
-connected_articles: [kolawole-ai-library-employment-competencies-review-2026, ogungbo-ai-library-services-integrative-review-2026, ayinde-ai-academic-libraries-systematic-review-2026, mirza-arif-ai-literacy-information-literacy-review-2026, jabeen-lux-ai-information-literacy-scientometric-2026, lund-ai-information-seeking-chatbots-libraries-2026, huang-genai-academic-information-resources-2026, dada-librarians-information-literacy-ai-nigeria-2026]
+connected_articles: [kolawole-ai-library-employment-competencies-review-2026, ogungbo-ai-library-services-integrative-review-2026, ayinde-ai-academic-libraries-systematic-review-2026, mirza-arif-ai-literacy-information-literacy-review-2026, jabeen-lux-ai-information-literacy-scientometric-2026, lund-ai-information-seeking-chatbots-libraries-2026, huang-genai-academic-information-resources-2026, dada-librarians-information-literacy-ai-nigeria-2026, chibidi-perceived-benefits-constraints-artificial-intelligence-2026]
 ---
 
 > **Libraries** — the institutions that provide access to the scholarly and public record, and the operational systems behind that access: catalogues and discovery layers, reference and research services, collections, and the instruction programs that sit on top. In [[ai-education|AI in education]] they matter twice over: as a setting where [[generative-ai|generative AI]] is being deployed in live services, and as the institution that carries [[information-and-media-literacy|information-literacy]] instruction while its own search layer is rebuilt underneath it.
@@ -78,6 +86,7 @@ The library's oldest function — providing access that individuals cannot buy �
 - **Keep a human escalation path in any AI service.** The evidence supports AI for lookup and drafting, and human staff for judgment about sources; designs that erase the second to scale the first remove the part patrons cannot get elsewhere.
 - **Instrument the search shift rather than surveying it.** Loan and discovery logs already exist; a library that pairs them with instruction data will know more about AI's effect than a one-off student survey can show.
 - **Do not bill AI literacy as information literacy.** They share staff and frameworks but differ in what is assessed; conflating them produces a program that measures neither.
+- Library studies usually describe universities; a teachers' college account shows how the same acceptance barriers look where use is almost absent. [[chibidi-perceived-benefits-constraints-artificial-intelligence-2026|Chibidi and Magwa (2026)]] interviewed library staff, ICT experts, and students at three colleges in Masvingo Province, Zimbabwe, and used the technology acceptance model qualitatively. Participants anticipated automation, retrieval, recommendation, and round-the-clock reference, but named weak connectivity, old hardware, thin funding, and staff capacity as constraints.
 
 ## Common Misconceptions
 

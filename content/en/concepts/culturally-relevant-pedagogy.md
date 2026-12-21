@@ -1,7 +1,7 @@
 ---
 title: Culturally Relevant Pedagogy
 created: "2026-05-08T10:44:35-04:00"
-updated: "2026-12-20T07:55:44-05:00"
+updated: "2026-12-21T09:39:18-05:00"
 connected_podcasts: [the-illusion-of-universal-access]
 connected_videos: [ai-in-education-equity]
 type: concept
@@ -13,7 +13,7 @@ level: [k 12, higher ed]
 confidence: high
 reviewed_by: [editor]
 connected_concepts: [equity-in-ai-education, curriculum-design, ai-literacy, k-12, teacher-ai-competency, teacher-role, bias-mitigation, critical-pedagogy, human-in-the-loop-ai, student-experience, higher-ed, language-learning, cs-education, pedagogy]
-connected_articles: [zhai-science-literacy-generative-ai-coherence-2026, llm-cultural-relevance-k12, civic-education-ai-lesson-plans, ojeda-ramirez-community-based-ai-learning, genai-minoritized-knowledges-disability, nsmq-riddles-science-math-benchmark, cross-cultural-student-perceptions-genai-computing, international-students-conversational-ai-adaptation, connected-ai-lesson-planning-vietnam, culturally-aware-student-stress-chatbot-2026, hsu-genai-international-critical-peer-2026]
+connected_articles: [zhai-science-literacy-generative-ai-coherence-2026, llm-cultural-relevance-k12, civic-education-ai-lesson-plans, ojeda-ramirez-community-based-ai-learning, genai-minoritized-knowledges-disability, nsmq-riddles-science-math-benchmark, cross-cultural-student-perceptions-genai-computing, international-students-conversational-ai-adaptation, connected-ai-lesson-planning-vietnam, culturally-aware-student-stress-chatbot-2026, hsu-genai-international-critical-peer-2026, williams-exploring-potential-low-barrier-tools-2026]
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1214
     role: revision
@@ -26,6 +26,14 @@ ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1214
     role: revision
     date: "2026-12-20"
+    agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-21"
+    agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: revision
+    date: "2026-12-21"
     agent: hermes-agent
 ---
 
@@ -66,6 +74,7 @@ A body of work addresses the *content* and *evaluation* gaps behind CRP.
 - **Culture over policy:** A cross-cultural survey of Canadian and South Korean [[cs-education|computing]] students found that **culture, not policy text, drove perceptions of AI-use ethicality** — identical behaviors were judged differently across cohorts, reinforcing the need for culturally aware communication rather than abstract rules.
 - **Cultural navigation is where AI support is weakest:** International students rated conversational AI highest for grammar, structure, and summarizing (mean 4.27) and lowest for cultural navigation (mean 3.49) ([[international-students-conversational-ai-adaptation|Nourian et al. (2026)]]).
 - **Cultural adaptation as design moves:** [[culturally-aware-student-stress-chatbot-2026|Bashir and Afzal (2026)]] operationalize cultural relevance in an AI [[well-being|well-being]] support system ([[culturally-aware-student-stress-chatbot-2026|Sukoon]]) through three moves. First, a bilingual 20-question assessment with parallel English and Urdu labels; second, a system prompt instructing the model to respond consistently with Pakistani social and cultural norms and to use Urdu and Roman Urdu expressions where appropriate; and third, explicit sensitivity to locally salient stressors (family expectations, financial pressure, hierarchical teacher-student relationships). Their justification is empirical as well as ethical — [[explainable-ai|feature importance]] placed teacher-student relationship second among stress predictors — but they concede the adaptation lives in the prompt rather than in the NLP pipeline, and that cultural appropriateness was assessed only by informal testing, not by the students the system targets.
+- Culturally responsive design can start from the constraints of the device in front of a learner. [[williams-exploring-potential-low-barrier-tools-2026|Williams et al. (2026)]] evaluated TechTahi, a browser-based, syntax-free environment where Māori and Pacific students describe an application in natural language and preview returned code. Five self-selected students found the copy-paste-preview workflow approachable and asked for language support, local imagery, and community-oriented examples; the first-use survey is an acceptability signal, not evidence of learning.
 
 ## Practical Guidance
 

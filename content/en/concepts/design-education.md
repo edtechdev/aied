@@ -1,7 +1,7 @@
 ---
 title: "Design Education"
 created: "2026-09-17T14:04:29-04:00"
-updated: "2026-12-20T14:59:56-05:00"
+updated: "2026-12-21T09:39:18-05:00"
 source_updated: "2026-12-09T12:30:00-05:00"
 type: concept
 foundations: [ai-literacy, design-thinking]
@@ -14,7 +14,7 @@ level: [higher ed]
 confidence: high
 reviewed_by: [editor]
 connected_concepts: [design-thinking, creativity, generative-ai, ai-literacy, higher-ed, arts-and-media-education, engineering-education, professional-training, assessment-validity, assessment, cognitive-offloading, critical-thinking, scaffolding, desirable-difficulties, human-in-the-loop-ai, curriculum-design, teacher-role, equity-in-ai-education, discipline-specific-aied, regulation]
-connected_articles: [ai-agents-constructive-conflict-design-education-2026, ai-mediated-cognitive-divergence-2026, ai-interior-design-malaysia-2026, genai-architecture-education, genai-architectural-design-studios, genai-usage-design-students-survey, project-based-digital-storytelling-art-design-2026, t2i-competence-paradox-2026, same-ai-different-pathways, yasar-llms-iterative-pedagogical-design-2026, rana-genai-design-thinking-2025, critsly-design-education-ai-critique-2026, caeai-genai-architectural-design-creative-self-efficacy-2026, human-ai-collaboration-design-education-rubric-2026, wang-ai-disruption-design-innovation-competence-2026, chu-design-students-ai-agent-tam-ttf-2026, han-prompt-literacy-ai-dependence-design-2026, mokryn-ai-anchor-synthetic-stakeholders-2026, tang-leong-cultural-analysis-workflow-design-quality-2026, gong-task-augmentation-design-learning-2026, mohamed-graphic-design-education-genai-adaptive-curriculum-2026, seghier-ai-academic-integrity-architectural-education-2026]
+connected_articles: [ai-agents-constructive-conflict-design-education-2026, ai-mediated-cognitive-divergence-2026, ai-interior-design-malaysia-2026, genai-architecture-education, genai-architectural-design-studios, genai-usage-design-students-survey, project-based-digital-storytelling-art-design-2026, t2i-competence-paradox-2026, same-ai-different-pathways, yasar-llms-iterative-pedagogical-design-2026, rana-genai-design-thinking-2025, critsly-design-education-ai-critique-2026, caeai-genai-architectural-design-creative-self-efficacy-2026, human-ai-collaboration-design-education-rubric-2026, wang-ai-disruption-design-innovation-competence-2026, chu-design-students-ai-agent-tam-ttf-2026, han-prompt-literacy-ai-dependence-design-2026, mokryn-ai-anchor-synthetic-stakeholders-2026, tang-leong-cultural-analysis-workflow-design-quality-2026, gong-task-augmentation-design-learning-2026, mohamed-graphic-design-education-genai-adaptive-curriculum-2026, seghier-ai-academic-integrity-architectural-education-2026, zhao-use-artificial-intelligence-technologies-fashion-2026]
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1214
     role: revision
@@ -30,7 +30,11 @@ ai_assist:
     agent: hermes-agent
   - model: deepseek/deepseek-v4.1-flash-1214
     role: revision
-    date: "2026-12-20"
+    date: "2026-12-21"
+    agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: revision
+    date: "2026-12-21"
     agent: hermes-agent
 ---
 
@@ -53,6 +57,7 @@ It is also distinct from [[design-thinking|design thinking]], a human-centered [
 ## How AI appears in design education
 
 - **AI is an ideation resource whose characteristic risk is fixation.** [[genai-architectural-design-studios|Gül et al. (2026)]] built the GAI-A platform across a longitudinal studio study and found two productive uses: GenAI as visual stimulus in early ideation, and as a combinatorial expander of the solution space during development. The problem, they argue, is competence rather than access — without the discernment to read models deliberately, abundant output produces [[design-thinking|design fixation]] and aesthetic lock-in — which moves the [[teacher-role|teacher role]] from transmitting craft to coaching when and why to delegate creative exploration.
+- A systematic review maps how far AI has entered fashion education. [[zhao-use-artificial-intelligence-technologies-fashion-2026|Zhao, Xia, and Liu (2026)]] analyzed 25 primary studies from Scopus and ERIC using a theme-theory-method framework. Generative AI dominated the tools, and three themes organized the field: AI-supported creativity and human-AI collaboration, adoption and pedagogical integration, and AI literacy and professional competency, including sustainability and cultural responsibility. The authors call for value-driven, evidence-based integration rather than tool adoption alone.
 
 - **A [[discipline-specific-aied|discipline-specific]] local tool widened the search space and levelled participation.** [[genai-architecture-education|Kapsalis (2026)]] ran two Derby focus groups of eight architecture students through a 90-minute session with a locally executed ComfyUI workflow. Creative scores were highest for idea generation (4.5) and experimentation (4.2) and lower for refining decisions (3.7), while inclusivity items ran 3.8–4.1 and correlated with keeping up regardless of prior AI use (ρ = .81). Confidence gained in the session did not transfer — confidence in using these skills professionally was 2.6, a gap the author calls a curriculum-level problem.
 
