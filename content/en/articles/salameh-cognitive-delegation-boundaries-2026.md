@@ -1,7 +1,7 @@
 ---
 title: "What should students not yet delegate to AI? Toward a theory of cognitive delegation boundaries in higher education"
 created: "2026-12-20T10:47:06-05:00"
-updated: "2026-12-20T12:25:00-05:00"
+updated: "2026-12-21T01:39:46-05:00"
 published: "2026"
 type: article
 authors: ["Walid Salameh"]
@@ -15,7 +15,7 @@ methods: [qualitative-research]
 discipline: [learning sciences]
 level: [higher ed]
 audience: [instructors, researchers, administrators]
-pedagogy: [self-regulated-learning]
+pedagogy: [self-regulated-learning, prerequisite-skills]
 technology: [generative-ai]
 sources: ["raw/papers/salameh-cognitive-delegation-boundaries-2026.md"]
 confidence: medium
@@ -25,12 +25,16 @@ ai_assist:
     role: drafting
     date: "2026-12-20"
     agent: hermes-agent
-connected_concepts: [assessment, cognitive-offloading, higher-ed, learning-theories, motivation, qualitative-research, reflection, self-determination-theory, self-regulated-learning, trust]
+  - model: "openai/gpt-6"
+    role: revision
+    date: "2026-12-21"
+    agent: "Codex"
+connected_concepts: [assessment, cognitive-offloading, higher-ed, learning-theories, motivation, qualitative-research, reflection, self-determination-theory, self-regulated-learning, trust, prerequisite-skills]
 source_depth: full text
 verified: [citation, numbers]
 foundations: [cognitive-offloading]
 ---
-> **Synthesis:** Salameh (2026) asks which academic tasks students should not yet delegate to [[generative-ai|generative AI]]. The [[qualitative-research|qualitative]] critical review synthesizes 31 purposively identified sources from cognitive science, automation and [[trust|trust]] theory, [[learning-theories|learning theory]], [[self-determination-theory|self-determination theory]], and empirical studies of generative AI in [[higher-ed|higher education]]. The central problem is what the author calls verification circularity: a student cannot reliably check an AI output on a skill they have not yet developed, because checking requires the competence being outsourced. Building on that problem and on automation-delegation theory, the paper proposes the [[cognitive-offloading|Cognitive Delegation Boundary]] Framework. It classifies a task for a given learner along two dimensions—skill-formation value and verification independence—and yields four zones: freely delegate, delegate with caution, delegate with [[reflection|reflection]], and do not delegate yet. The paper also connects the framework to self-determination and trust theory, arguing that delegation is a [[motivation|motivational]] and relational act as well as a cognitive one. The paper offers a research agenda.
+> **Synthesis:** Salameh (2026) asks which academic tasks students should not yet delegate to [[generative-ai|generative AI]]. The [[qualitative-research|qualitative]] critical review synthesizes 31 purposively identified sources from cognitive science, automation and [[trust|trust]] theory, [[learning-theories|learning theory]], [[self-determination-theory|self-determination theory]], and empirical studies of generative AI in [[higher-ed|higher education]]. The central problem is what the author calls verification circularity: a student cannot reliably check an AI output on a [[prerequisite-skills|skill they have not yet developed]], because checking requires the competence being outsourced. Building on that problem and on automation-delegation theory, the paper proposes the [[cognitive-offloading|Cognitive Delegation Boundary]] Framework. It classifies a task for a given learner along two dimensions—skill-formation value and verification independence—and yields four zones: freely delegate, delegate with caution, delegate with [[reflection|reflection]], and do not delegate yet. The paper also connects the framework to self-determination and trust theory, arguing that delegation is a [[motivation|motivational]] and relational act as well as a cognitive one. The paper offers a research agenda.
 
 ## Key Findings
 1. The paper identifies verification circularity as a central problem: students cannot check an AI output on a skill they have not developed.

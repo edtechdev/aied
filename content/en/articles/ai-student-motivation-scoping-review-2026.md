@@ -2,7 +2,7 @@
 title: "AI and student motivation: A scoping review"
 doi: "10.1080/15391523.2026.2672515"
 created: "2026-10-01T19:33:00-04:00"
-updated: "2026-12-15T17:21:00-05:00"
+updated: "2026-12-21T01:39:46-05:00"
 type: article
 sources: ['raw/papers/10.1080_15391523.2026.2672515.md']
 confidence: high
@@ -10,7 +10,7 @@ page_kind: [synthesis]
 research_method: [literature review]
 level: [higher ed]
 audience: [researchers, instructors, faculty developers]
-pedagogy: [motivation, self-efficacy]
+pedagogy: [motivation, self-efficacy, expectancy-value-cost-theory, achievement-goal-theory]
 technology: [generative-ai, llm]
 methods: [meta-analysis-systematic-review, quantitative-research]
 foundations: [ai-education, theories-and-frameworks, limitations-in-aied-research]
@@ -24,6 +24,10 @@ ai_assist:
     role: revision
     date: "2026-12-15"
     agent: hermes-agent
+  - model: "openai/gpt-6"
+    role: revision
+    date: "2026-12-21"
+    agent: "Codex"
 source_depth: full text
 ---
 
@@ -42,7 +46,7 @@ source_depth: full text
 
 ## What the gaps mean
 
-The review's five findings are diagnostic rather than descriptive. A field studying motivation with a generalized construct cannot say *which* motivation AI affects — intrinsic or extrinsic, autonomous or controlled, self-efficacy or interest — and without that, effects cannot be predicted or designed for. The theoretical gap compounds it: motivation research has mature frameworks (self-determination, expectancy-value, achievement goal) that specify mechanisms, and a study measuring "motivation" without one has no account of why an AI tool would change it. The concentration in one national context is a third limit, because motivation is partly cultural, and assessment systems, [[teacher-role|teacher]]-student relations, and [[curriculum-design|curriculum]] emphases shape how students take up AI. The authors note that in systems dominated by standardized testing, AI may reinforce performance goals, while in more inquiry-oriented systems it might support autonomy and mastery.
+The review's five findings are diagnostic rather than descriptive. A field studying motivation with a generalized construct cannot say *which* motivation AI affects — intrinsic or extrinsic, autonomous or controlled, self-efficacy or interest — and without that, effects cannot be predicted or designed for. The theoretical gap compounds it: motivation research has mature frameworks ([[self-determination-theory|self-determination]], [[expectancy-value-cost-theory|expectancy-value]], [[achievement-goal-theory|achievement goal]]) that specify mechanisms, and a study measuring "motivation" without one has no account of why an AI tool would change it. The concentration in one national context is a third limit, because motivation is partly cultural, and assessment systems, [[teacher-role|teacher]]-student relations, and [[curriculum-design|curriculum]] emphases shape how students take up AI. The authors note that in systems dominated by standardized testing, AI may reinforce performance goals, while in more inquiry-oriented systems it might support autonomy and mastery.
 
 ## What this means for practice
 
@@ -54,7 +58,7 @@ The review's five findings are diagnostic rather than descriptive. A field study
 ## Limitations
 
 - **Not exhaustive.** The search window is 2003 to 2025, coding spanned several months so emerging studies may be missed, and [[qualitative-research|qualitative]] studies, conference proceedings, and theses were excluded despite their potential evidence.
-- **Only prominent motivational theories were catalogued.** The authors note that adding social cognitive theory, achievement goal theory, attribution theory, and mindset theory would give a more complete picture of how AI and motivation relate.
+- **Only prominent motivational theories were catalogued.** The authors note that adding social cognitive theory, [[achievement-goal-theory|achievement goal theory]], attribution theory, and mindset theory would give a more complete picture of how AI and motivation relate.
 - **The review maps the field rather than testing it.** It reports what has been studied and with what instruments; it does not synthesize effect sizes, so it cannot say how large any motivational effect is or in which direction it runs.
 
 ## Citation

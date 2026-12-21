@@ -1,7 +1,7 @@
 ---
 title: Prior Knowledge
 created: "2026-08-22T01:20:00-04:00"
-updated: "2026-12-19T10:04:58-05:00"
+updated: "2026-12-21T01:39:46-05:00"
 type: concept
 foundations: [learning-design]
 pedagogy: [constructivist, learning-theories, metacognition, prior-knowledge, scaffolding]
@@ -25,8 +25,12 @@ ai_assist:
     role: revision
     date: "2026-12-19"
     agent: hermes-agent
+  - model: "openai/gpt-6"
+    role: revision
+    date: "2026-12-21"
+    agent: "Codex"
 connected_faqs: [ai-diagnosing-student-misconceptions]
-connected_concepts: [learners, constructivist, personalized-learning, student-modeling, misconceptions, icap-framework, knowledge-tracing, scaffolding, self-regulated-learning, transfer-of-learning, metacognition, cognitive-offloading, desirable-difficulties, learning-theories, productive-failure, retrieval-spacing-interleaving]
+connected_concepts: [learners, constructivist, personalized-learning, student-modeling, misconceptions, icap-framework, knowledge-tracing, scaffolding, self-regulated-learning, transfer-of-learning, metacognition, cognitive-offloading, desirable-difficulties, learning-theories, productive-failure, retrieval-spacing-interleaving, prerequisite-skills]
 connected_articles: [agentic-ai-pedagogical-best-practice-2026, genai-mindtool-generative-learning, nie-personavlm-long-term-personalization-2026, lodge-loble-cognitive-offloading-2026, cognitive-offloading-llm-synthesis-writing, bridging-instructional-design-framework-math, knowledge-building-tutor-learning-2026, rachatasumrit-example-problem-ratio-2026, adaptive-intelligent-tutoring-primary-mathematics-2026, soobedar-de-villeneuve-knowledge-first-sequencing-2026]
 ---
 
@@ -44,6 +48,8 @@ connected_articles: [agentic-ai-pedagogical-best-practice-2026, genai-mindtool-g
 ## Introduction
 
 Prior knowledge activation is one of the most robust findings in [[learning-sciences|the learning sciences]]: [[learners|learners]] do not absorb new material in a vacuum but map it onto existing schemas, and the quality of that mapping determines retention and [[transfer-of-learning|transfer]]. The concept underpins Ausubel's advance organizers, activation of prior knowledge before new instruction, retrieval practice as a form of activating and strengthening what is known, and diagnostic [[assessment|assessment]] of what learners already know. In the AI era, prior knowledge has taken on new urgency because [[generative-ai|generative AI]] can either *support* activation ([[prompt-engineering|prompting]] learners to recall and connect what they know) or *bypass* it entirely (instantly supplying an answer or pre-fetched content that the learner never had to retrieve or integrate).
+
+To identify a [[prerequisite-skills|prerequisite skill]], work backward from what comes next. A student may know what an equation represents but still need practice rearranging it before a physics lesson that requires isolating different variables.
 
 ## The role of prior knowledge
 

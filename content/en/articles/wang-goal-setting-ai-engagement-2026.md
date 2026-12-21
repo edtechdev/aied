@@ -2,10 +2,10 @@
 title: "Explaining learning engagement in AI-assisted learning through teacher support and achievement goals: insights from goal-setting theory"
 doi: "10.1057/s41599-026-07636-8"
 created: "2026-08-25T12:40:00-04:00"
-updated: "2026-12-15T17:42:00-05:00"
+updated: "2026-12-21T01:39:46-05:00"
 type: article
 foundations: [teacher-role]
-pedagogy: [motivation, self-regulated-learning, student-engagement]
+pedagogy: [motivation, self-regulated-learning, student-engagement, achievement-goal-theory]
 research_method: [survey]
 discipline: [language learning, english education]
 audience: [instructors]
@@ -18,11 +18,21 @@ ai_assist:
     role: revision
     date: "2026-12-15"
     agent: hermes-agent
+  - model: "openai/gpt-6"
+    role: revision
+    date: "2026-12-21"
+    agent: "Codex"
 ---
 
-> **Synthesis:** Wang (2026) reports that **Explaining learning engagement in AI-assisted learning** — a structural equation modeling study of **758 Chinese university students** in AI-assisted English learning. Guided by **goal-setting theory**, Wang & Wang (2026) show how **teacher support** drives [[student-engagement|learning engagement]] through four achievement [[motivation|goal orientations]], extending goal-setting theory to AI contexts.
+> **Synthesis:** Wang and Wang (2026) surveyed 758 Chinese university students studying English with AI. Greater perceived [[teacher-role|teacher support]] was associated with two [[achievement-goal-theory|achievement goals]], improving one's skills and outperforming peers. Both helped explain the relationship between support and reported [[student-engagement|engagement]]. The survey could not establish a causal effect on learning.
 
-Wang & Wang (2026) address an under-explored question: not just *whether* AI helps [[language-learning|language learning]], but the **psychological mechanisms** that drive students' engagement in AI-assisted environments. The study integrates teacher support, [[motivation|achievement goals]], and engagement into one framework, and tests which goal orientations mediate the teacher-support → engagement link.
+The researchers asked whether students' [[motivation|reasons for using AI]] in [[language-learning|language learning]] could help explain why those who felt more supported by teachers also reported greater engagement.
+
+## Key Findings
+
+- **Teacher support predicted** the *approach* goals (mastery-approach and performance-approach) but **not** the *avoidance* goals (mastery-avoidance, performance-avoidance), and was also associated with engagement.
+- **Engagement predictors:** mastery-approach, performance-approach, and performance-avoidance goals all positively predicted engagement.
+- **Mediation:** only mastery-approach and performance-approach goals served as significant mediators between teacher support and engagement.
 
 ## Method
 
@@ -30,16 +40,10 @@ Wang & Wang (2026) address an under-explored question: not just *whether* AI hel
 - **Sample:** 758 Chinese university students in AI-assisted English learning.
 - **Framework:** Goal-setting theory, with four achievement goal orientations (mastery-approach, performance-approach, mastery-avoidance, performance-avoidance).
 
-## Key Findings
-
-- **Teacher support predicted** the *approach* goals (mastery-approach and performance-approach) but **not** the *avoidance* goals (mastery-avoidance, performance-avoidance), and **directly enhanced** engagement.
-- **Engagement predictors:** mastery-approach, performance-approach, and performance-avoidance goals all positively predicted engagement.
-- **Mediation:** only mastery-approach and performance-approach goals served as significant mediators between teacher support and engagement.
-
 ## What this means for practice
 
-- **Instructors.** Keep [[teacher-role|teacher support]] central in AI-assisted courses: it directly enhanced engagement in this 758-[[student-modeling|student model]], so [[ai-feedback-quality|AI feedback]] complements rather than replaces the instructor's motivational role.
-- **Instructors.** Frame AI-assisted work with approach goals — mastery-oriented goals about understanding the material and performance-oriented goals about reaching a target standard — because only mastery-approach and performance-approach goals mediated the link between teacher support and [[student-engagement|engagement]].
+- **Instructors.** Ask students to bring a difficult exchange with an AI tutor to class. Discuss one part of the exchange where [[ai-feedback-quality|AI feedback]] left them unsure what to do next.
+- **Instructors.** Ask students whether they want to improve on their own last attempt or outperform peers. Both goals were associated with engagement in the survey.
 - **Instructors.** Check which goals your [[assessment|assessments]] and tasks reward: performance-avoidance goals also predicted engagement but were not the channel through which teacher support operated, so encourage approach goals rather than relying on students' fear of falling behind.
 - **Designers.** Instrument AI platforms to capture behavioral log data, not only survey responses, so courses can separate the quantity from the quality of engagement and detect superficial, avoidance-driven AI use.
 - **Administrators.** Fund [[educational-development|professional development]] that strengthens teachers' support behaviors in AI-assisted classes, since that is the pathway the study identifies to students' approach goals and engagement.

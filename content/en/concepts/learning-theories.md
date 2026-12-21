@@ -1,7 +1,7 @@
 ---
 title: Learning Theories
 created: "2026-08-16T03:36:31-04:00"
-updated: "2026-12-20T12:52:00-05:00"
+updated: "2026-12-21T01:39:46-05:00"
 type: concept
 foundations: [learning-design]
 pedagogy: [behaviorism, learning-theories, metacognition, self-regulated-learning]
@@ -10,7 +10,7 @@ level: [higher ed]
 confidence: high
 connected_faqs: [research-gaps-aied]
 reviewed_by: [editor]
-connected_concepts: [behaviorism, cognitive-psychology, constructivist, metacognition, distributed-cognition, self-regulated-learning, self-determination-theory, self-efficacy, motivation, sociocultural-learning, scaffolding, transfer-of-learning, learning-gains, desirable-difficulties, active-learning, experiential-learning, collaborative-learning, embodied-learning, cognitive-offloading, learning-design, learning-sciences, philosophy-of-ai-in-education, ai-education, pedagogy]
+connected_concepts: [behaviorism, cognitive-psychology, constructivist, metacognition, distributed-cognition, self-regulated-learning, self-determination-theory, self-efficacy, motivation, sociocultural-learning, scaffolding, transfer-of-learning, learning-gains, desirable-difficulties, active-learning, experiential-learning, collaborative-learning, embodied-learning, cognitive-offloading, learning-design, learning-sciences, philosophy-of-ai-in-education, ai-education, pedagogy, expectancy-value-cost-theory, achievement-goal-theory, cognitive-apprenticeship, prerequisite-skills]
 connected_articles: [yan-agentivism-learning-theory-ai-2026, deceptive-overgeneralization-adaptive-learning-2026, airis-hybrid-human-ai-cognition-2026, voicu-ai-interpretive-cognition-ssh-2026, ai-cognitive-partner-co-regulation-learning, ensemble-cognition-philosophy-ai-education, self-directed-growth-generative-ai-learning-analytics, generativism-learning-theory, ai-vocational-education-training-review, genai-educational-outcomes-meta-analysis, elsayed-pedagogical-symbiosis-posthuman-learner, videla-embodied-ai-education-choreography, generative-ai-mediational-agent-sociocultural-2026, kim-ai-productive-failure-adult-2026, puech-pedagogical-steering-llm-productive-failure-2025, lukesova-clue-before-correction-2026, rachatasumrit-example-problem-ratio-2026, saranya-pedagogical-practices-genai-learning-theories-2026]
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1214
@@ -21,6 +21,10 @@ ai_assist:
     role: revision
     date: "2026-12-16"
     agent: hermes-agent
+  - model: "openai/gpt-6"
+    role: revision
+    date: "2026-12-21"
+    agent: "Codex"
 ---
 
 > **Learning Theories** — the family of frameworks that explain how learning happens, and the umbrella concept for theory-related ideas. In [[ai-education|AI in education]], learning theories shape both how AI systems are designed (the pedagogy they embody) and how the field interprets whether AI "works": the same tool can be a scaffold under [[constructivist|constructivism]] assumptions, a reinforcement engine under [[behaviorism|behaviorism]], or a cognitive-load hazard under [[cognitive-load-theory|Cognitive Load Theory]].
@@ -37,6 +41,10 @@ ai_assist:
 ## Introduction
 
 Learning theories are the umbrella concept for the pedagogical assumptions behind AI in education. They sit at the heart of the field because every AI tutor, adaptive system, and feedback tool embeds assumptions about how people learn, whether the designers state them or not. Each theory has its own literature, and together they form the conceptual lens through which AI's design and effects are evaluated. The research field that tests those frameworks is distinct: [[learning-sciences|the learning sciences]] study learning empirically through experiments, classroom trials and [[design-based-research|design-based research]], and treat a theory as something to be confirmed or falsified, whereas the theory literature sets out the frameworks themselves. The singular phrase "learning science" names the theory strand.
+
+Two students may both ask an AI tutor for an answer. One doubts they can solve the problem before work. The other wants to avoid looking unprepared in front of a group. [[expectancy-value-cost-theory]] helps explain the first decision. [[achievement-goal-theory]] brings the learner's standard for success into view.
+
+Those explanations suggest different teaching choices. A brief demonstration and a coached attempt, as in [[cognitive-apprenticeship|cognitive apprenticeship]], can make the first step manageable. A private chance to practice a [[prerequisite-skills|prerequisite skill]] can also make it safer to show unfinished work.
 
 ## The learning-theory landscape
 

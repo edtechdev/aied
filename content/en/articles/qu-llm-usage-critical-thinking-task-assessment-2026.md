@@ -1,7 +1,7 @@
 ---
 title: "The relationship between LLM usage and critical thinking among college students: the mediating role of task assessment"
 created: "2026-11-25T09:16:00-05:00"
-updated: "2026-11-27T14:10:00-05:00"
+updated: "2026-12-21T01:39:46-05:00"
 published: "2026-11-24"
 type: article
 authors: ["Tao Qu", "Ruizhe Chen"]
@@ -9,7 +9,7 @@ venue: "Frontiers in Psychology, 17"
 doi: "10.3389/fpsyg.2026.1993114"
 evidence_context: educational
 foundations: [critical-thinking, cognitive-offloading]
-pedagogy: [self-regulated-learning, motivation, student-ai-interaction]
+pedagogy: [self-regulated-learning, motivation, student-ai-interaction, expectancy-value-cost-theory]
 technology: [llm, generative-ai]
 assessment: [self-report-measures]
 methods: [quantitative-research]
@@ -25,11 +25,15 @@ ai_assist:
     role: drafting
     date: "2026-11-25"
     agent: hermes-agent
+  - model: "openai/gpt-6"
+    role: revision
+    date: "2026-12-21"
+    agent: "Codex"
 source_depth: full text
 verified: [citation, numbers]
 ---
 
-> **Synthesis:** Qu and Chen (2026) separate two ways college students use [[llm|large language models]] — explanatory use, where the model is a scaffold for understanding, and generative use, where it supplies the work product — and ask how each relates to [[critical-thinking]] through the value and cost students assign to their academic tasks. Surveying 517 [[higher-ed|college]] students across five tiers of Chinese higher education, they find a clear split. Explanatory use was strongly associated with higher task value and, through it, with higher critical thinking; generative use raised perceived cost sharply and had no detectable total association with critical thinking, because a small positive route through task value and a negative route through task cost canceled each other out. The finding that cuts against the [[cognitive-offloading|offloading]] intuition is the direction of the cost effect: handing work to a model did not reduce the burden students felt, it moved the burden to [[prompt-engineering|prompting]], checking and reconciling output.
+> **Synthesis:** Qu and Chen (2026) surveyed 517 [[higher-ed|college]] students in China about how they used [[llm|large language models]]. Students who sought explanations reported higher [[expectancy-value-cost-theory|task value]], which in turn was associated with more [[critical-thinking|critical thinking]]. Asking AI to produce the work was associated with higher perceived cost and had no clear overall relationship with critical thinking. The survey cannot establish which came first.
 
 ## Key Findings
 1. **Explanatory use was associated with critical thinking, directly and through task value.** Task value carried more than half of the total association, which was substantial in a cross-sectional model.
@@ -46,7 +50,7 @@ The estimates are large for a cross-sectional survey. Explanatory use predicted 
 
 ## Why the cost result matters
 
-The theoretical expectation was that [[cognitive-offloading|offloading]] the production of an assignment would reduce the demands of the task. The data say the opposite: students who hand the work to the model report more cost, not less. The authors' explanation is that the work transfers rather than disappears — prompt construction, output verification, consistency repair and stylistic integration all remain with the student, and none of them is graded.
+The theoretical expectation was that [[cognitive-offloading|offloading]] the production of an assignment would reduce the demands of the task. The data say the opposite: students who hand the work to the model report more cost, not less. The authors' explanation is that the work transfers rather than disappears — [[prompt-engineering|prompt construction]], output verification, consistency repair and stylistic integration all remain with the student, and none of them is graded.
 
 That is a useful corrective for practice, because it predicts where students will be tempted to give up the verification too. If the cost of checking is what the model has added, a student under time pressure has an incentive to accept output unread, which is the behavior the critical-thinking literature treats as acceptance rather than evaluation. The explanatory-use path shows the alternative: students who ask for explanations and follow-ups report more task value and higher critical thinking, and no extra cost.
 

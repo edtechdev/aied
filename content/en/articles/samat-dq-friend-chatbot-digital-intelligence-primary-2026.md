@@ -1,7 +1,7 @@
 ---
 title: "From theory to practice: design and preliminary evaluation of a multi-component AI chatbot learning environment for digital intelligence education in primary schools"
 created: "2026-12-02T09:17:35-05:00"
-updated: "2026-12-15T15:30:00-05:00"
+updated: "2026-12-21T01:39:46-05:00"
 type: article
 published: "2026"
 doi: "10.1186/s40561-026-00479-5"
@@ -12,7 +12,7 @@ page_kind: [design case]
 research_method: [case study]
 level: [primary education]
 audience: [instructors, curriculum designers]
-pedagogy: [constructivist, situated-learning, scaffolding, student-engagement]
+pedagogy: [constructivist, situated-learning, scaffolding, student-engagement, cognitive-apprenticeship]
 technology: [conversational-ai, generative-ai, llm]
 assessment: [assessment]
 methods: [design-based-research, mixed-methods-research]
@@ -23,11 +23,15 @@ ai_assist:
     role: drafting
     date: "2026-12-02"
     agent: hermes-agent
+  - model: "openai/gpt-6"
+    role: revision
+    date: "2026-12-21"
+    agent: "Codex"
 source_depth: full text
 verified: [citation, numbers]
 ---
 
-> **Synthesis:** Samat and colleagues designed DQ Friend, a LINE-based [[conversational-ai|chatbot learning environment]] for digital intelligence (DQ) education in Thai [[primary-education|primary schools]], and tested it with 60 Grade 6 pupils from nine schools over eight weeks. The design operationalizes [[constructivist|constructivism]], [[situated-learning|situated learning]] and cognitive [[sociocultural-learning|apprenticeship]] in six components, with a Gemini 1.5 Flash [[generative-ai|generative-AI]] coach for on-demand explanation and graduated hints for [[scaffolding|scaffolding]]. Pupils improved from 17.9 to 29.5 points on a 40-item DQ [[assessment|assessment]] averaging an 11.6-point gain and completed 94.3% of missions with no decline over the eight weeks, while help requests fell steadily across the period. Because the study used a one-group pre-test–post-test design with the same test twice and no comparison group, the gains are exploratory evidence of feasibility and promise, not proof of effectiveness.
+> **Synthesis:** Samat et al. (2026) tested DQ Friend, a [[conversational-ai|chatbot]] for learning digital skills, with 60 pupils in Thai [[primary-education|primary schools]]. The designers drew on [[constructivist|constructivism]], [[situated-learning|situated learning]] and [[cognitive-apprenticeship|cognitive apprenticeship]]. A [[generative-ai|generative AI]] coach provided [[scaffolding|graduated hints]] and explanations on request. Pupils scored higher on the repeated [[assessment|assessment]] and asked for fewer hints over eight weeks. Without a comparison group, the team could not isolate the coach's contribution.
 
 ## Key Findings
 1. **Gains were large but uncontrolled.** Total DQ scores rose substantially, from a mean of 17.87 to 29.45 on the 40-item assessment, a gain the authors describe as more than two standard deviations — far beyond conventional thresholds for a large effect.
@@ -44,7 +48,7 @@ Primary pupils now use games, messaging and social media before schools teach th
 
 ## What the design actually did
 
-DQ Friend runs on LINE, the messaging platform most pupils' families already use, so no new app had to be installed. It has six coordinated components: problem scenarios that pose an authentic dilemma, 20 learning missions (five per DQ area) that require a decision and its justification, learning resources, a moderated peer knowledge-exchange group, a generative-AI "expert consultation" coach, and a help base with graduated hints and [[worked-examples|worked examples]] that are withdrawn as competence grows. Each component maps to a named [[pedagogy|pedagogical]] principle: constructivism supplies the cognitive conflict and active construction, situated learning the authentic context and peer community, and cognitive apprenticeship the modeling, coaching and fading. The coach was a Gemini 1.5 Flash model constrained by a system prompt to the four DQ areas, simple Thai, short turns and a closing reflective question, with mission content scripted by the research team rather than generated at run time. Five experts rated the environment 4.62 of 5 overall, though the authors warn that experts reviewing a near-final product at the designers' request tend to rate high.
+DQ Friend runs on LINE, the messaging platform most pupils' families already use, so no new app had to be installed. It has six coordinated components: problem scenarios that pose an authentic dilemma, 20 learning missions (five per DQ area) that require a decision and its justification, learning resources, a moderated peer knowledge-exchange group, a generative-AI "expert consultation" coach, and a help base with graduated hints and [[worked-examples|worked examples]] that are withdrawn as competence grows. Each component maps to a named [[pedagogy|pedagogical]] principle: constructivism supplies the cognitive conflict and active construction, situated learning the authentic context and peer community, and [[cognitive-apprenticeship|cognitive apprenticeship]] the modeling, coaching and fading. The coach was a Gemini 1.5 Flash model constrained by a system prompt to the four DQ areas, simple Thai, short turns and a closing reflective question, with mission content scripted by the research team rather than generated at run time. Five experts rated the environment 4.62 of 5 overall, though the authors warn that experts reviewing a near-final product at the designers' request tend to rate high.
 
 ## What the eight weeks showed
 

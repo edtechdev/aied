@@ -3,7 +3,7 @@
 Canonical reference for inline `[[slug]]` linking. Generated from
 `concepts.registry.yaml` — **edit the registry, never this file**.
 
-**Total concepts:** 265
+**Total concepts:** 269
 
 ## Foundations of AI in education
 
@@ -58,6 +58,7 @@ Canonical reference for inline `[[slug]]` linking. Generated from
 
 - **`active-learning`** — Active Learning — phrases: active engagement; active learning
 - **`case-based-learning`** — Case-Based Learning — phrases: case based learning; case discussion; case method; case study teaching; case-based instruction; cases in teaching; contrasting cases; teaching cases
+- **`cognitive-apprenticeship`** — Cognitive Apprenticeship — phrases: cognitive apprenticeship; cognitive apprenticeship model
 - **`collaborative-learning`** — Collaborative Learning — phrases: collaboration; collaborative; collaborative learning; cooperative learning; group learning; interprofessional; peer learning
 - **`critical-pedagogy`** — Critical Pedagogy — phrases: critical education; critical educational theory; critical pedagogy; critical theory
 - **`experiential-learning`** — Experiential Learning — phrases: experiential learning; hands-on learning; learning by doing
@@ -79,6 +80,7 @@ Canonical reference for inline `[[slug]]` linking. Generated from
 
 ### Learning theories and processes
 
+- **`achievement-goal-theory`** — Achievement Goal Theory — phrases: achievement goal; achievement goal theory; achievement goals; goal orientation; goal orientations; mastery-approach goal; mastery-avoidance goal; performance-approach goal; performance-avoidance goal
 - **`activity-theory-aied`** — Activity Theory — phrases: activity systems; activity theory; contradictions in activity systems; third generation activity theory
 - **`behaviorism`** — Behaviorism — phrases: behavioral learning theory; behavioural learning theory; behaviorism; behaviourism
 - **`bloom-taxonomy`** — Bloom's Taxonomy — phrases: bloom's taxonomy; bloom taxonomy; blooms taxonomy; bloom's revised taxonomy; revised bloom's taxonomy; anderson and krathwohl; cognitive taxonomy; taxonomy of educational objectives
@@ -91,11 +93,13 @@ Canonical reference for inline `[[slug]]` linking. Generated from
 - **`distributed-cognition`** — Distributed Cognition — phrases: distributed cognition; distributed intelligence; extended cognition
 - **`embodied-learning`** — Embodied Learning — phrases: body-based learning; embodied; embodied cognition; embodied learning; embodiment; gesture-based learning
 - **`executive-function`** — Executive Function — phrases: cognitive control; executive control; executive dysfunction; executive function; executive functioning; executive functions; inhibitory control; task switching
+- **`expectancy-value-cost-theory`** — Expectancy-Value-Cost Theory — phrases: expectancy-value-cost theory; expectancy-value theory; expectancy-value-cost model; situated expectancy-value theory; expectancy for success; task value; perceived cost
 - **`icap-framework`** — ICAP Framework — phrases: icap; ICAP framework; interactive-constructive-active-passive
 - **`learning-theories`** — Learning Theories — phrases: learning science; learning theories; learning theory; theories of learning
 - **`metacognition`** — Metacognition — phrases: meta-cognition; meta-cognitive; metacognition; metacognitive; self-monitoring
 - **`mindset`** — Mindset — phrases: fixed mindset; growth mindset; implicit theories of intelligence; mindset
-- **`motivation`** — Motivation — phrases: achievement goal; achievement goals; extrinsic motivation; goal orientation; goal orientations; intrinsic motivation; learner motivation; motivation; motivational; student motivation
+- **`motivation`** — Motivation — phrases: extrinsic motivation; intrinsic motivation; learner motivation; motivation; motivational; student motivation
+- **`prerequisite-skills`** — Prerequisite Skills and Bottleneck Skills — phrases: bottleneck operation; bottleneck operations; bottleneck skill; bottleneck skills; prerequisite skill; prerequisite skills; prerequisite skills and bottleneck skills
 - **`prior-knowledge`** — Prior Knowledge — phrases: activate prior knowledge; activation of prior knowledge; prior knowledge; prior knowledge activation; prior knowledge state; prior-knowledge
 - **`reflection`** — Reflection — phrases: journaling; learning journal; learning journals; reflection; reflection quality; reflective discourse; reflective journal; reflective journals; reflective practice; reflective prompts; reflective writing; reflections; self-reflection; written reflections
 - **`refutation-text`** — Refutation Text — phrases: refutation text; refutation texts; refutational text

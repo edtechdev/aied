@@ -2,7 +2,7 @@
 connected_resources: [mglearn]
 title: Language Learning
 created: "2026-08-09T07:47:05-04:00"
-updated: "2026-12-20T11:08:29-05:00"
+updated: "2026-12-21T01:39:46-05:00"
 type: concept
 foundations: [ai-education]
 technology: [generative-ai]
@@ -31,9 +31,13 @@ ai_assist:
     role: revision
     date: "2026-12-20"
     agent: hermes-agent
+  - model: "openai/gpt-6"
+    role: revision
+    date: "2026-12-21"
+    agent: "Codex"
 connected_faqs: [ai-support-reading-comprehension]
 reviewed_by: [editor]
-connected_concepts: [eportfolio, writing-education, reading-education, ai-literacy, equity-in-ai-education, assessment-validity, bias-mitigation, inclusive-learning, special-education, intelligent-tutoring, generative-ai, student-experience, higher-ed, k-12, discipline-specific-aied, english-education, speech-and-voice-technologies]
+connected_concepts: [eportfolio, writing-education, reading-education, ai-literacy, equity-in-ai-education, assessment-validity, bias-mitigation, inclusive-learning, special-education, intelligent-tutoring, generative-ai, student-experience, higher-ed, k-12, discipline-specific-aied, english-education, speech-and-voice-technologies, achievement-goal-theory]
 connected_articles: [chatbots-oral-proficiency-efl-systematic-review, student-ai-interaction-consecutive-interpreting-2026, wu-psychological-adaptation-ai-japanese-learning-2026, llm-agents-5e-esl-grammar-2026, gpt-item-generation-l2-listening-2026, bert-discourse-english-teaching-2026, ai-vs-human-assessment-efl-tpck-2026, governing-unseen-ai-literacy-language-teachers-2026, ai-guided-learning-audiovideo-2026, ai-interlocutor-l2-spoken-dialogue, robot-assisted-language-learning-meta-analysis-2026, self-referential-l2-writing-llm-assessment, ai-scoring-language-bias-physics, genai-linguistic-diversity-academic-writing, dyslexlens-dyslexic-learners-ai, tact-pedagogically-adaptive-esl-tutoring, ai-tools-arab-english-classrooms, structural-silence-underrepresented-language-ai-2026, instructor-designed-ai-tutors-foreign-language-sdt-2026, lukesova-clue-before-correction-2026, chatgpt-english-language-learning-malaysia, liu-emerging-tech-tefl-review-2026, wang-goal-setting-ai-engagement-2026, li-language-educators-genai-review-2026, asr-english-speaking-feedback-metacognition-2026, genai-writing-program-primary-l2-motivation-engagement, llmersion-local-first-language-learning-2026, ai-ethics-tensions-online-pedagogy-2026, ai-speaking-practice-communicative-readiness-2026, genai-social-annotation-epistemic-network-analysis-2026, acoustic-lexical-native-language-identification-learners-2026, xian-process-visualization-feedback-news-translation-2026, wordofa-genai-grammar-instruction-efl-2026, zhang-genai-l2-learning-meta-analysis-2026, wiboolyasarin-ai-chatbots-l2-literacy-2026, monteros-contreras-hybrid-feedback-efl-ecuador-2026, ai-chatbots-efl-conversational-skills-saudi-2026, saputra-jaliliy-ai-agents-language-learning-review-2026, simsek-ai-assisted-vocabulary-teaching-meta-analysis-2026, sanchez-prieto-ai-mediated-agency-language-assessment-2026, du-conversational-ai-spoken-english-2026, lopez-sola-genai-vocabulary-exercises-l2-spanish-2026, laura-de-la-cruz-digital-translation-english-ai-revision-2026]
 ---
 
@@ -44,7 +48,7 @@ connected_articles: [chatbots-oral-proficiency-efl-systematic-review, student-ai
 - Where have you seen the tension between [[conversational-ai|conversational AI]]'s promise for language practice and its risk of bias against non-native patterns?
 - One study found AI scoring systematically underestimates linguistically weaker students, while another proposed comparing students to their own prior work rather than native-speaker norms. How does the 'reference point' for evaluation change whether [[ai-feedback-quality|AI feedback]] helps or penalizes a learner?
 - AI interlocutors can extend communicative practice at scale, but they should pair with human interaction so fluency transfers to real conversation. What might you gain from practicing with an AI that a human partner can't give — and what would you lose?
-- Teacher support — not just the AI tool — was shown to drive engagement in AI-assisted language learning through students' achievement goals. How does the social and [[pedagogy|pedagogical]] context shape whether learners keep engaging with an AI practice tool?
+- When you practice a new language, does it matter who hears you make a mistake? How might [[achievement-goal-theory|achievement goals]] shape a learner's willingness to practice with AI or with classmates? What [[pedagogy|teaching choices]] could make it easier to try speaking in front of others?
 - A [[meta-analysis-systematic-review|meta-analysis]] found small-to-moderate, level-dependent gains from emerging tech, with productive skills (speaking, writing) gaining more than receptive ones. Why might speaking and writing benefit more than listening and reading from AI tools?
 - If AI privileges standard English and can penalize non-native or diverse language patterns, how should language instructors design evaluation and feedback so AI supports linguistic diversity rather than erasing it?
 

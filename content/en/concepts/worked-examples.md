@@ -1,7 +1,7 @@
 ---
 title: Worked Examples
 created: "2026-11-28T14:43:27-05:00"
-updated: "2026-12-17T11:19:28-05:00"
+updated: "2026-12-21T01:39:46-05:00"
 type: concept
 foundations: [learning-design]
 pedagogy: [scaffolding, desirable-difficulties]
@@ -10,7 +10,7 @@ audience: [instructors, instructional designers, learners]
 level: [higher ed, secondary]
 confidence: high
 connected_faqs: [when-should-an-ai-tutor-help]
-connected_concepts: [scaffolding, desirable-difficulties, prior-knowledge, cognitive-psychology, problem-solving, productive-failure, intelligent-tutoring, feedback, learning-design, transfer-of-learning]
+connected_concepts: [scaffolding, desirable-difficulties, prior-knowledge, cognitive-psychology, problem-solving, productive-failure, intelligent-tutoring, feedback, learning-design, transfer-of-learning, cognitive-apprenticeship]
 connected_articles: [hahn-ai-worked-examples-physics-undergraduate-2026, rachatasumrit-example-problem-ratio-2026, yusuf-genai-expertise-reversal-cognitive-load-2026, adaptive-scaffolding-cognitive-engagement-its, llm-adaptive-programming-error-explanations-2026, naim-bypass-offload-scaffold-llm-learning-2026, ai-particle-physics-education-redesign-2026, helpcoach-ai-help-seeking-scaffolding-2026, zhang-perceptual-scaffolding-desirable-difficulties-math-2026]
 contributors: [editor]
 ai_assist:
@@ -30,6 +30,10 @@ ai_assist:
     role: revision
     date: "2026-12-17"
     agent: hermes-agent
+  - model: "openai/gpt-6"
+    role: revision
+    date: "2026-12-21"
+    agent: "Codex"
 ---
 
 > **Worked examples** — fully or partly solved problems that a [[learners|learner]] studies before attempting similar ones unaided. The instructional claim is that novices spend working memory translating a problem statement into a solution path, and an example shows that path so the effort goes into understanding it rather than searching for it. The claim holds mostly for learners without the relevant [[prior-knowledge|prior knowledge]] and mostly for skills rather than facts, which is why worked examples work better as a scheduled scaffold than as a default furniture of instruction.
@@ -47,6 +51,8 @@ ai_assist:
 Worked examples sit on the boundary between assistance and instruction. In the classical account, a solution is broken into steps and a learner studies the steps, with the aim of inducing the rule that links them. The alternative is unguided practice, where the learner searches for the method — productive for some tasks and frustrating for others.
 
 The distinction matters more in AI-supported teaching than it did in textbooks, because a tutor can produce an example for any problem at any moment. That availability turns a designed scaffold into an ambient one, and the difference between the two is where the learning outcomes are decided.
+
+In [[cognitive-apprenticeship|cognitive apprenticeship]], a worked example can be the start of a conversation. Pause before the expert chooses a method. What clue should influence the choice? Let learners compare their explanation with the expert's and try the decision on a fresh problem.
 
 ## Why they work, and for whom
 

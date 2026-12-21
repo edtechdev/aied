@@ -1,7 +1,7 @@
 ---
 title: Evaluative Judgment
 created: "2026-09-10T05:58:00-04:00"
-updated: "2026-12-20T14:18:42-05:00"
+updated: "2026-12-21T01:39:46-05:00"
 connected_podcasts: [photo-at-the-finish-line]
 connected_videos: [authentic-assessment-ai]
 type: concept
@@ -13,7 +13,7 @@ level: [higher ed]
 confidence: high
 reviewed_by: [editor]
 connected_faqs: [ai-feedback-at-scale]
-connected_concepts: [pedagogical-patterns, ai-education, assessment-validity, feedback, feedback-literacy, formative-assessment, self-assessment, authentic-assessment, academic-integrity, self-regulated-learning, metacognition, critical-thinking, assessment, ai-detection, agency, higher-ed]
+connected_concepts: [pedagogical-patterns, ai-education, assessment-validity, feedback, feedback-literacy, formative-assessment, self-assessment, authentic-assessment, academic-integrity, self-regulated-learning, metacognition, critical-thinking, assessment, ai-detection, agency, higher-ed, prerequisite-skills]
 connected_articles: [ahman-thoren-processes-of-patterning-ai-literacy-2026, ai-internal-feedback-evaluative-judgments, ai-written-admissions-essays-penalized-2026, austin-ai-agents-assignment-redesign-2026, authentic-assessments-generative-ai-pilot-2026, beyond-detection-authentic-assessment-ai-2025, chatgpt-peer-feedback-evaluative-judgement-2025, coauthorship-integrity-reconceptualizing-assessment-validity-for-the-age-of-gene, du-yuan-epistemic-dependence-2026, elkington-human-centred-assessment-value-2026, fang-human-ai-collaboration-patterns-instructional-design-2026, genai-feedback-design-multisite-experiment, hadra-ai-detector-accuracy-efl-2026, judgment-centred-software-engineering-education-2026, learner-centered-feedback-ai, mohamed-temimi-assessment-imperfect-information-disclosure-2026, munoz-misconduct-allegation-evidence-2026, obyrne-co-constructing-ai-boundaries-agency-judgment-2026, pairr-ai-peer-review-2025, rethinking-ai-writing-feedback-literacy, sharma-judgment-visible-genai-assessment-2026, student-perspectives-ai-writing-grading-2026, teichmann-detecting-undetectable-misconduct-2026, valiassist-programming-feedback-validation-by-demonstration-2026, wright-transcription-not-generation-2026, wu-lam-genai-writing-assessment-professors-2026, yan-accountable-judgement-language-assessment-2026, yu-verification-without-criteria-2026, zhan-boud-dawson-genai-feedback-engagement, zhan-boud-du-authentic-assessment-scoping-review-2025, zhang-teachers-judge-creativity-genai-2026, wood-learning-orchestration-genai-2026, khamenehei-cognitive-debt-deskilling-critical-thinking-2026, ban-genai-suggestion-conflict-teacher-judgment-2026, ngoveni-responsible-genai-assessment-odl-2026]
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1214
@@ -32,6 +32,10 @@ ai_assist:
     role: revision
     date: "2026-12-20"
     agent: hermes-agent
+  - model: "openai/gpt-6"
+    role: revision
+    date: "2026-12-21"
+    agent: "Codex"
 ---
 
 > **Evaluative judgment** — the capacity to make sound judgments about the quality of one's own work and the work of others, against criteria one can reason about rather than recite. In the [[generative-ai|generative AI]] era it has moved from a desirable graduate attribute to a load-bearing capability: when a tool can produce plausible finished work, the capability that distinguishes a competent learner is the ability to appraise that output — to judge what is good, what is wrong, what to accept, what to reject, and why. This makes evaluative judgment a legitimate object of [[assessment|assessment]] in its own right, and the practical pivot for moving institutions from [[ai-detection|detection]] toward [[assessment-validity|validity-centered]] and [[authentic-assessment|authentic]] assessment design.
@@ -50,6 +54,8 @@ ai_assist:
 Assessments that ask students to produce work presume they can tell good work from poor work, first in others and eventually in their own. That presumption is no longer reliable: when [[generative-ai|generative AI]] can generate competent prose, code, and analysis on demand, the ability to *produce* a product is a weak signal of learning, while the ability to *judge* a product is a strong one. Evaluative judgment names that ability, and assessment scholarship keeps arriving at it when asking what remains assessable and worth assessing. It sits where [[feedback|feedback]], [[formative-assessment|formative assessment]], and [[self-regulated-learning|self-regulated learning]] meet, because judgment is developed by comparing work against standards and acting on the difference, and it is what makes genuinely [[critical-thinking|critical]] [[student-engagement|engagement]] with AI output possible rather than aspirational.
 
 [[xu-recentering-humans-ai-assisted-writing-scoring-2026|Xu, Lu, and Abdi (2026)]] argue from a twelve-study scoping review that AI writing scores reproduce a narrow construct: they track checkable surface features and under-weight organization, coherence and argument, which are the dimensions a judgment of [[writing-education|writing quality]] turns on.
+
+A student can verify a proposed solution by substituting it into an equation. That gives you evidence about checking. If solving the equation independently is a [[prerequisite-skills|prerequisite skill]] for the next lesson, give the student a second equation without a proposed solution.
 
 ## What the construct is
 

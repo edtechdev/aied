@@ -1,14 +1,14 @@
 ---
 title: Sociocultural Learning
 created: "2026-07-28T10:44:35-04:00"
-updated: "2026-12-16T03:20:22-05:00"
+updated: "2026-12-21T01:39:46-05:00"
 type: concept
 foundations: [agency, human-ai-collaboration]
 pedagogy: [constructivist, learning-theories, scaffolding, sociocultural-learning]
 technology: [generative-ai]
 confidence: high
 reviewed_by: [editor]
-connected_concepts: [scaffolding, constructivist, learning-theories, activity-theory-aied, situated-learning, distributed-cognition, metacognition, agency, generative-ai, human-ai-collaboration, desirable-difficulties, adaptive-learning, human-in-the-loop-ai, k-12, intelligent-tutoring]
+connected_concepts: [scaffolding, constructivist, learning-theories, activity-theory-aied, situated-learning, distributed-cognition, metacognition, agency, generative-ai, human-ai-collaboration, desirable-difficulties, adaptive-learning, human-in-the-loop-ai, k-12, intelligent-tutoring, cognitive-apprenticeship]
 connected_articles: [youth-enter-chat-llm-student-talk-2026, generative-ai-mediational-agent-sociocultural-2026, golrang-propact-pair-programming-2026, finkelstein-principled-ai-education-2025, stanford-evidence-base-ai-k12-2026, young-people-learning-generative-ai-rapid-review-2026, ai-cognitive-partner-co-regulation-learning, chatgpt-hints-human-tutor-learning-gains-2024, adaptive-scaffolding-contingency-comet-tutor-2026]
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1214
@@ -19,6 +19,10 @@ ai_assist:
     role: revision
     date: "2026-12-16"
     agent: hermes-agent
+  - model: "openai/gpt-6"
+    role: revision
+    date: "2026-12-21"
+    agent: "Codex"
 ---
 > **Sociocultural learning** — the [[learning-theories|family of theories]], rooted in Vygotsky, that holds learning and development arise through social participation and are mediated by cultural tools, language, and interaction with more knowledgeable others. Cognition is distributed across people, artifacts, and environments rather than residing solely in individuals. In [[ai-education|AI in education]], sociocultural theory frames how [[generative-ai|generative AI]] functions as a new kind of *mediational agent* — a tool that both mediates activity and generates contingent contributions to interaction — and frames the design of [[scaffolding|scaffolding]], the Zone of Proximal Development (ZPD), apprenticeship, and communities of practice. See [[generative-ai-mediational-agent-sociocultural-2026|Warschauer et al., 2026]].
 
@@ -56,7 +60,7 @@ Sociocultural theory shapes AIED [[research-methods-aied|research]] in several d
 - **ZPD-calibrated scaffolding.** [[intelligent-tutoring|AI tutors]] should dynamically calibrate help to sit within each learner's zone. [[stanford-evidence-base-ai-k12-2026|Walker et al. (2026)]] shows how tutors tuned to a learner's level outperform generic assistance; [[adaptive-learning|adaptive learning]] and [[golrang-propact-pair-programming-2026|Golrang et al. (2026)]] operationalize ZPD by adjusting difficulty and hints; and principled frameworks like [[finkelstein-principled-ai-education-2025|Finkelstein (2025)]] argue support should be withdrawn as competence grows.
 - **The signal for leaving the zone is aim, not depth.** A tutor that escalates and fades per decision point conceded 65.0% of the time after a turn about a *different* decision, twice the rate for turns aimed at the decision under support, and depth of reply did not order the outcomes ([[adaptive-scaffolding-contingency-comet-tutor-2026|Hou et al. (2026)]]). Withdrawal assumes a learner who answers: take-up fell from 37.0% after the first ask to 21.8% after the third, so a hush is not evidence of readiness.
 - **A fourth zone: what the model knows.** [[scan-framework-task-assignment-generative-ai-2025|Tsim and Gutoreva (2025)]] extend Vygotsky's diagram rather than the tutoring loop, adding a *known to [[generative-ai|GenAI]]* zone to the ZPD. They read off four sub-zones that classify what a task should be assigned to: Substitute (no task-specific knowledge, so the model's general competence carries it), Aid (partial knowledge, augmented), Complement (enough knowledge to supervise the model's output), and Non-negotiable (enough to do it unaided, so delegation adds little). [[scaffolding|Scaffolding]] is expressed as task assignment rather than hint delivery, and a [[metacognition|metacognitive]] loop of real-time evaluation, [[reflection|reflection]] and learning is what moves a task between sub-zones over time.
-- **Apprenticeship and community.** Sociocultural ideas underpin cognitive apprenticeship, modeling, coaching, and fading; communities of practice frame learning as movement toward fuller participation in a community's practices.
+- **Apprenticeship and community.** In [[cognitive-apprenticeship|cognitive apprenticeship]], an expert makes a decision visible and coaches a learner through a similar choice. Communities of practice explain how learners take on greater responsibility as they participate in a group's work.
 - **Cultural and [[governance|institutional]] context.** The [[constructivist|constructivism]]-adjacent sociocultural strand stresses that the cultural dimension shapes what counts as knowing, who is an authority, and what effort means — see the [[young-people-learning-generative-ai-rapid-review-2026|Sydney PreK-12 rapid review's]] learners–contexts–cultures framing.
 
 - **Validating talk measures requires the youth whose talk is measured.** Re-contextualizing talk-move definitions with four focal students raised [[llm|LLM]] classification F1 by +0.104 for Claim and +0.23 for Question, and students' own interpretations diverged from adult and model framings — a structural limit of text-based classification, not a data-size problem ([[youth-enter-chat-llm-student-talk-2026|Santos-Deonizio et al. (2026)]]).

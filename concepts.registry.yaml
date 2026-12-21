@@ -17,6 +17,18 @@ concepts:
     - accessible design
     - accessible education
     - accessible learning
+  achievement-goal-theory:
+    title: Achievement Goal Theory
+    aliases:
+    - achievement goal
+    - achievement goal theory
+    - achievement goals
+    - goal orientation
+    - goal orientations
+    - mastery-approach goal
+    - mastery-avoidance goal
+    - performance-approach goal
+    - performance-avoidance goal
   active-learning:
     title: Active Learning
     aliases:
@@ -471,6 +483,11 @@ concepts:
     - citizenship education
     - political education
     - political science education
+  cognitive-apprenticeship:
+    title: Cognitive Apprenticeship
+    aliases:
+    - cognitive apprenticeship
+    - cognitive apprenticeship model
   cognitive-diagnosis:
     title: Cognitive Diagnosis
     aliases:
@@ -864,6 +881,16 @@ concepts:
     - executive functions
     - inhibitory control
     - task switching
+  expectancy-value-cost-theory:
+    title: Expectancy-Value-Cost Theory
+    aliases:
+    - expectancy-value-cost theory
+    - expectancy-value theory
+    - expectancy-value-cost model
+    - situated expectancy-value theory
+    - expectancy for success
+    - task value
+    - perceived cost
   experiential-learning:
     title: Experiential Learning
     aliases:
@@ -1545,11 +1572,7 @@ concepts:
   motivation:
     title: Motivation
     aliases:
-    - achievement goal
-    - achievement goals
     - extrinsic motivation
-    - goal orientation
-    - goal orientations
     - intrinsic motivation
     - learner motivation
     - motivation
@@ -1765,6 +1788,16 @@ concepts:
     - physics
     - physics education
     - physics teaching
+  prerequisite-skills:
+    title: Prerequisite Skills and Bottleneck Skills
+    aliases:
+    - bottleneck operation
+    - bottleneck operations
+    - bottleneck skill
+    - bottleneck skills
+    - prerequisite skill
+    - prerequisite skills
+    - prerequisite skills and bottleneck skills
   prior-knowledge:
     title: Prior Knowledge
     aliases:
@@ -2610,6 +2643,7 @@ sections:
     - game-based-learning
     - learning-by-teaching
     - scaffolding
+    - cognitive-apprenticeship
     - socratic-method
     - critical-pedagogy
     - pedagogical-partnerships
@@ -2635,6 +2669,8 @@ sections:
     - self-regulated-learning
     - self-determination-theory
     - motivation
+    - achievement-goal-theory
+    - expectancy-value-cost-theory
     - mindset
     - self-efficacy
     - self-directed-learning
@@ -2644,6 +2680,7 @@ sections:
     - worked-examples
     - transfer-of-learning
     - prior-knowledge
+    - prerequisite-skills
     - icap-framework
     - tpack
     - theory-of-planned-behavior

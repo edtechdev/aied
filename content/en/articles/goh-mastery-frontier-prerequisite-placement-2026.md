@@ -1,14 +1,14 @@
 ---
 title: "Finding Your Mastery Frontier: Prerequisite Graphs for Shorter Cold-Start Placement on Generated Course Ontologies"
 created: "2026-12-11T09:14:00-05:00"
-updated: "2026-12-15T05:55:00-05:00"
+updated: "2026-12-21T01:39:46-05:00"
 type: article
 authors: ["Goh, C. A. D."]
 published: "2026-12-10"
 venue: "arXiv preprint arXiv:2612.15994 (cs.AI)"
 source_url: "https://arxiv.org/abs/2612.15994"
 technology: [adaptive-learning, recommender-systems-and-learning-paths, knowledge-graph]
-pedagogy: [mastery-learning, prior-knowledge]
+pedagogy: [mastery-learning, prior-knowledge, prerequisite-skills]
 assessment: [assessment, automated-question-generation]
 methods: [quantitative-research]
 discipline: [learning sciences]
@@ -33,10 +33,14 @@ ai_assist:
     role: revision
     date: "2026-12-15"
     agent: hermes-agent
+  - model: "openai/gpt-6"
+    role: revision
+    date: "2026-12-21"
+    agent: "Codex"
 source_depth: full text
 ---
 
-> **Synthesis:** Goh (2026) proposes a way to place a new [[learners|learner]] in a course without asking a question about every skill. The target is the [[mastery-learning|mastery frontier]]: the set of skills whose [[prior-knowledge|prerequisites]] are already secure and whose instruction can begin. His selector picks each question by how much its answer would clarify that whole set, so one answer can settle several next-step skills. In paired simulations on three course graphs, this cut the number of placement questions by a quarter to a third against a baseline that chose among eligible skills one at a time, with no meaningful loss in correctly releasing eligible skills. The learners and their answers were simulated, so the savings are an upper-bound estimate rather than a measured reduction in real testing burden. The paper also describes a pipeline that turns lecture notes or a textbook into a source-linked [[knowledge-graph|skill graph]] and [[automated-question-generation|question bank]] for [[teacher-role|instructor]] review. The paper is a design study, not a field trial.
+> **Synthesis:** Goh (2026) proposes a way to place a new [[learners|learner]] in a course without asking a question about every skill to check [[prior-knowledge|prior knowledge]]. The target is the [[mastery-learning|mastery frontier]]: the set of skills whose [[prerequisite-skills|prerequisites]] are already secure and whose instruction can begin. His selector picks each question by how much its answer would clarify that whole set, so one answer can settle several next-step skills. In paired simulations on three course graphs, this cut the number of placement questions by a quarter to a third against a baseline that chose among eligible skills one at a time, with no meaningful loss in correctly releasing eligible skills. The learners and their answers were simulated, so the savings are an upper-bound estimate rather than a measured reduction in real testing burden. The paper also describes a pipeline that turns lecture notes or a textbook into a source-linked [[knowledge-graph|skill graph]] and [[automated-question-generation|question bank]] for [[teacher-role|instructor]] review. The paper is a design study, not a field trial.
 
 ## Key Findings
 

@@ -2,10 +2,10 @@
 title: "Generative AI without guardrails can harm learning: Evidence from high school mathematics"
 doi: "10.1073/pnas.2422633122"
 created: "2026-07-19T04:33:04-04:00"
-updated: "2026-12-15T17:42:00-05:00"
+updated: "2026-12-21T01:39:46-05:00"
 type: article
 foundations: [cognitive-offloading]
-pedagogy: [scaffolding]
+pedagogy: [scaffolding, prerequisite-skills]
 technology: [generative-ai, intelligent-tutoring, learning-analytics]
 assessment: [learning-gains]
 discipline: [stem education]
@@ -20,11 +20,23 @@ ai_assist:
     role: revision
     date: "2026-12-15"
     agent: hermes-agent
+  - model: "openai/gpt-6"
+    role: revision
+    date: "2026-12-21"
+    agent: "Codex"
 ---
 
-> **Synthesis:** Bastani et al. (2025) are among the first randomized controlled trials to causally demonstrate that **unguarded generative-[[intelligent-tutoring|AI tutoring]] can harm skill acquisition**, not merely fail to help. Conducted with **nearly a thousand high-school math students** across ~50 classes at a large school in Turkey (Fall 2023–2024), the study compares three arms assigned at the classroom level: a **control** arm (textbook/notes only), **GPT Base** (a ChatGPT-like GPT-4 chat interface), and **GPT Tutor** (GPT-4 with [[teacher-role|teacher]]-designed [[guardrails|guardrails]] — hints instead of answers, plus the correct solution and common mistakes baked into the prompt). Each session had three parts: a teacher lecture, an AI-assisted practice period (treatment only here), and an unassisted [[summative-assessment|closed-book exam]] on conceptually similar problems.
+> **Synthesis:** Bastani et al. (2025) tested two versions of a [[generative-ai|generative AI]] tutor with nearly a thousand high school mathematics students in Turkey. The researchers randomly assigned classes to standard materials, a general GPT-4 chat interface or a tutor with teacher-designed [[guardrails|guardrails]]. Both tools improved assisted practice scores. On a later exam without AI, students who used the general tool did worse than the comparison group. The hint-based tutor largely avoided that drop.
 
-The core finding: access to [[generative-ai|generative AI]] sharply improves **performance** during practice but, without guardrails, **degrades learning** once the tool is removed — a tradeoff driven by students using the AI as a "crutch" to copy answers rather than to learn.
+## Key Findings
+
+- Both versions of the [[intelligent-tutoring|AI tutor]] raised scores while students could consult them during practice.
+- On the unassisted [[summative-assessment|exam]], students assigned to GPT Base scored lower than classmates who had used standard materials.
+- The group with [[teacher-role|teacher]]-designed hints showed no clear exam advantage or disadvantage compared with the group using standard materials.
+- Students who used GPT Base often asked for the answer. The researchers found little evidence that errors in the tool's responses explained the later drop in scores.
+- Students' own estimates of how much they learned missed the exam differences.
+
+## Comparing practice and exam scores
 
 ### Performance vs. Learning Tradeoff (intention-to-treat)
 Relative to control (practice mean 0.284; exam mean 0.321, normalized grades):
@@ -56,10 +68,10 @@ GPT Tutor differed from GPT Base in two ways: (1) the prompt instructed it to **
 
 ## What this means for practice
 
-- **Learners.** Demand hint-mode tutoring rather than answer-mode: GPT Base access left students 17% worse on the unassisted exam (beta = -0.054), while GPT Tutor's hint-not-answer guardrails reduced the harm to roughly zero (beta = -0.004) - the strongest causal, field-deployed evidence for the [[cognitive-offloading|over-reliance]] mechanism.
+- **Learners.** Ask for a hint that lets you decide what to try next. A complete solution makes [[cognitive-offloading|handing off the reasoning]] easy, even when you want to learn.
 - **Learners.** Do not read your sense of learning as evidence of it: GPT Base users scored worse on the exam yet did not report learning less, and GPT Tutor users believed they outperformed the control arm when exam scores were statistically indistinguishable.
-- **Learners.** Ask for the correct solution and the common mistakes rather than the answer: GPT Tutor's hints were accurate because they were seeded with teacher-authored, problem-specific information, while GPT Base answered only 51% of the 57 practice problems correctly.
-- **Learners.** Practice with the tool removed before trusting what it taught: assisted practice performance rose 48% (GPT Base) and 127% (GPT Tutor), yet exam gains did not follow and the narrowing of the grade gap during practice did not persist.
+- **Learners.** Compare AI suggestions against a worked solution from your instructor. The tutor in this experiment had access to teacher-prepared solutions and examples of common mistakes.
+- **Learners.** If a step is a [[prerequisite-skills|prerequisite for the next lesson]], try it on a new problem without a hint. Both tools raised practice scores, but those gains did not carry over to the exam.
 
 ## Limitations
 

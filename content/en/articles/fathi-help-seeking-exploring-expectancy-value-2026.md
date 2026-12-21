@@ -1,7 +1,7 @@
 ---
 title: "“Help-seeking 2.0”: exploring how expectancy-value-cost profiles relate to GenAI help-seeking tendencies among STEM undergraduates"
 created: "2026-12-20T19:48:00-05:00"
-updated: "2026-12-20T19:48:00-05:00"
+updated: "2026-12-21T01:39:46-05:00"
 published: "2026-09-30"
 type: article
 authors: ["Zohreh Fathi", "Pedram Zarei", "Pegah Peimani", "Imaneh Soleimani", "Carlton J. Fong", "Zachary Baquet", "Stephen O. Maku"]
@@ -16,7 +16,7 @@ discipline: [stem education, learning sciences]
 level: [higher ed, undergraduate]
 audience: [instructors, administrators, researchers]
 foundations: [cognitive-offloading]
-pedagogy: [help-seeking, motivation, self-regulated-learning]
+pedagogy: [help-seeking, motivation, self-regulated-learning, expectancy-value-cost-theory]
 technology: [generative-ai]
 assessment: [self-report-measures]
 sources: ["raw/papers/fathi-help-seeking-exploring-expectancy-value-2026.md"]
@@ -27,11 +27,15 @@ ai_assist:
     role: drafting
     date: "2026-12-20"
     agent: hermes-agent
-connected_concepts: [academic-integrity, cognitive-offloading, generative-ai, help-seeking, higher-ed, latent-profile-analysis, motivation, quantitative-research, self-efficacy, self-regulated-learning, self-report-measures, stem-education, undergraduate-education]
+  - model: "openai/gpt-6"
+    role: revision
+    date: "2026-12-21"
+    agent: "Codex"
+connected_concepts: [academic-integrity, cognitive-offloading, generative-ai, help-seeking, higher-ed, latent-profile-analysis, motivation, quantitative-research, self-efficacy, self-regulated-learning, self-report-measures, stem-education, undergraduate-education, expectancy-value-cost-theory]
 source_depth: full text
 verified: [citation, numbers]
 ---
-> **Synthesis:** Fathi et al. (2026) recast academic [[help-seeking]] for the era of [[generative-ai|generative AI]], asking whether configurations of [[motivation|motivational beliefs]] steer STEM [[undergraduate-education|undergraduates]] toward using AI to understand course material or merely to finish assignments faster. Working from [[self-regulated-learning|self-regulated learning]] research and an expectancy-value-cost framework, the authors collected [[self-report-measures|self-report]] data from 389 STEM undergraduates on their expectancy of success, task values, and three forms of perceived cost, then used [[latent-profile-analysis|latent profile analysis]] to sort them into profiles and compare those profiles on instrumental and expedient uses of AI. Four profiles emerged. The most adaptive, high in expectancy and value and low in cost, reported the strongest instrumental use and the weakest expedient use, while profiles reporting higher cost reported more expedient use even when their expectancy and value beliefs were also high. Because the design is [[quantitative-research|a cross-sectional quantitative survey]], with domain-general AI items and no learning outcome, it locates [[cognitive-offloading|cognitive offloading]] in students' motivational context without showing that cost perceptions cause shortcut use.
+> **Synthesis:** Fathi et al. (2026) recast academic [[help-seeking]] for the era of [[generative-ai|generative AI]], asking whether configurations of [[motivation|motivational beliefs]] steer STEM [[undergraduate-education|undergraduates]] toward using AI to understand course material or merely to finish assignments faster. Working from [[self-regulated-learning|self-regulated learning]] research and an [[expectancy-value-cost-theory|expectancy-value-cost framework]], the authors collected [[self-report-measures|self-report]] data from 389 STEM undergraduates on their expectancy of success, task values, and three forms of perceived cost, then used [[latent-profile-analysis|latent profile analysis]] to sort them into profiles and compare those profiles on instrumental and expedient uses of AI. Four profiles emerged. The most adaptive, high in expectancy and value and low in cost, reported the strongest instrumental use and the weakest expedient use, while profiles reporting higher cost reported more expedient use even when their expectancy and value beliefs were also high. Because the design is [[quantitative-research|a cross-sectional quantitative survey]], with domain-general AI items and no learning outcome, it locates [[cognitive-offloading|cognitive offloading]] in students' motivational context without showing that cost perceptions cause shortcut use.
 
 ## Key Findings
 

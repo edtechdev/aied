@@ -1,7 +1,7 @@
 ---
 title: "Learning Cannot Be Delegated: Why the Division of Cognitive Work Between Learners and Generative AI Should Shift Over Time"
 created: "2026-12-20T07:43:00-05:00"
-updated: "2026-12-20T12:25:00-05:00"
+updated: "2026-12-21T01:39:46-05:00"
 published: "2026-11-23"
 type: article
 authors: ["Faraon, M."]
@@ -15,7 +15,7 @@ discipline: [learning sciences]
 level: [higher ed]
 audience: [researchers, instructors, instructional designers]
 foundations: [cognitive-offloading]
-pedagogy: [self-regulated-learning, metacognition]
+pedagogy: [self-regulated-learning, metacognition, prerequisite-skills]
 technology: [generative-ai, learning-analytics]
 sources: ["raw/papers/faraon-learning-cannot-be-delegated-genai-2026.md"]
 confidence: medium
@@ -25,7 +25,11 @@ ai_assist:
     role: drafting
     date: "2026-12-20"
     agent: hermes-agent
-connected_concepts: [desirable-difficulties, generative-ai, higher-ed, icap-framework, learners, learning-analytics, metacognition, self-regulated-learning, transfer-of-learning]
+  - model: "openai/gpt-6"
+    role: revision
+    date: "2026-12-21"
+    agent: "Codex"
+connected_concepts: [desirable-difficulties, generative-ai, higher-ed, icap-framework, learners, learning-analytics, metacognition, self-regulated-learning, transfer-of-learning, prerequisite-skills]
 source_depth: full text
 verified: [citation, numbers]
 ---
@@ -56,7 +60,7 @@ The four validity criteria are proposed as an agenda. A study claiming that GenA
 
 ## What this means for practice
 
-- **Instructors.** Treat what students produce with GenAI as assisted performance. Where learning matters, sample what they can do after the tool is withdrawn.
+- **Instructors.** Treat what students produce with GenAI as assisted performance. Check a [[prerequisite-skills|prerequisite skill]] on a fresh problem after the tool is withdrawn.
 - **Instructional designers.** Build the sequence into the task: hints before answers, problems worked in order, prompts that return students to planning and self-evaluation.
 - **Educational technology developers.** Design the fade deliberately. A scaffold that never withdraws is a substitute; the allocation should be documented and adjusted as competence grows.
 - **Researchers.** Report assisted and unassisted outcomes as separate variables, and pair logs with think-aloud protocols or delayed tests before claiming who performed an operation.

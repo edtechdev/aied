@@ -1,7 +1,7 @@
 ---
 title: "AI-assisted clinical reasoning in undergraduate medical education: a framework for curriculum integration"
 created: "2026-12-17T05:53:13-05:00"
-updated: "2026-12-17T05:53:13-05:00"
+updated: "2026-12-21T01:39:46-05:00"
 type: article
 authors: ["Kenneth Yuh Yen Kok"]
 venue: "Frontiers in Education"
@@ -9,7 +9,7 @@ published: "2026"
 doi: "10.3389/feduc.2026.2051084"
 evidence_context: educational
 foundations: [ai-literacy, critical-thinking]
-pedagogy: [scaffolding, cognitive-load-theory, case-based-learning, reflection, self-regulated-learning, metacognition]
+pedagogy: [scaffolding, cognitive-load-theory, case-based-learning, reflection, self-regulated-learning, metacognition, cognitive-apprenticeship]
 technology: [generative-ai, conversational-ai, intelligent-tutoring]
 assessment: [assessment, feedback, automated-assessment, assessment-validity]
 ethics: [automation-bias, privacy, trust]
@@ -26,11 +26,15 @@ ai_assist:
     role: drafting
     date: "2026-12-17"
     agent: hermes-agent
+  - model: "openai/gpt-6"
+    role: revision
+    date: "2026-12-21"
+    agent: "Codex"
 source_depth: full text
 verified: [citation, numbers]
 ---
 
-> **Synthesis:** Kok (2026) proposes the AI-Assisted Clinical Reasoning Framework (AACRF) for integrating [[generative-ai|generative AI]] into undergraduate medical education without eroding students' independent diagnostic reasoning. The paper is a perspective that synthesizes current evidence and four theories—Dual Process Theory, Illness Script Theory, Cognitive Apprenticeship, and [[self-regulated-learning|Self-Regulated Learning Theory]]—into six progressive stages: independent clinical reasoning, AI consultation, critical appraisal, evidence verification, reflective calibration, and human decision accountability. Its guiding principle is that students should learn to think like doctors before they learn to think with AI, so the framework positions AI as a cognitive partner consulted only after the learner has documented an initial clinical evaluation. Kok argues that most AI evaluations test answers to structured questions rather than the dynamic process of clinical reasoning, and that uncritical use risks [[automation-bias|automation bias]], anchoring, premature closure, and deskilling. He maps the stages onto a longitudinal curriculum and a progressive [[assessment|assessment]] strategy, aiming for clinicians who are AI-literate but not AI-dependent, willing to verify outputs against authoritative sources and accountable for final decisions.
+> **Synthesis:** Kok (2026) proposes the AI-Assisted Clinical Reasoning Framework (AACRF) for integrating [[generative-ai|generative AI]] into undergraduate medical education without eroding students' independent diagnostic reasoning. The paper is a perspective that synthesizes current evidence and four theories—Dual Process Theory, Illness Script Theory, [[cognitive-apprenticeship]], and [[self-regulated-learning|Self-Regulated Learning Theory]]—into six progressive stages: independent clinical reasoning, AI consultation, critical appraisal, evidence verification, reflective calibration, and human decision accountability. Its guiding principle is that students should learn to think like doctors before they learn to think with AI, so the framework positions AI as a cognitive partner consulted only after the learner has documented an initial clinical evaluation. Kok argues that most AI evaluations test answers to structured questions rather than the dynamic process of clinical reasoning, and that uncritical use risks [[automation-bias|automation bias]], anchoring, premature closure, and deskilling. He maps the stages onto a longitudinal curriculum and a progressive [[assessment|assessment]] strategy, aiming for clinicians who are AI-literate but not AI-dependent, willing to verify outputs against authoritative sources and accountable for final decisions.
 
 *This page summarizes a perspective paper that proposes a conceptual framework; it reports no new empirical data, and the framework has not yet undergone empirical validation.*
 
@@ -39,7 +43,7 @@ verified: [citation, numbers]
 1. **Reasoning comes before AI.** Students document an independent clinical assessment before any AI consultation, limiting cognitive offloading.
 2. **AI is an advisory partner.** Generated diagnoses and management options are suggestions to question and verify against guidelines, textbooks, primary literature, local protocols, and supervision.
 3. **Six stages form an iterative cycle.** Independent reasoning, AI consultation, critical appraisal, evidence verification, reflective calibration, and human accountability repeat as evidence and hypotheses change.
-4. **Four theories supply complementary dimensions.** Dual Process Theory, Illness Script Theory, Cognitive Apprenticeship, and Self-Regulated Learning Theory cover the cognitive, knowledge, instructional, and metacognitive aspects.
+4. **Four theories supply complementary dimensions.** Dual Process Theory, Illness Script Theory, [[cognitive-apprenticeship]], and Self-Regulated Learning Theory cover the cognitive, knowledge, instructional, and metacognitive aspects.
 5. **Risks are cognitive as well as factual.** Automation bias, anchoring, premature closure, and deskilling weaken independent reasoning even when outputs are accurate.
 6. **Integration and assessment progress by stage.** AI literacy comes early, supervised AI-assisted reasoning later, and accountable workplace use during internship, assessed through exams, case-based tasks, portfolios, an OSCE station, and workplace assessment.
 
@@ -53,7 +57,7 @@ The AACRF runs from independent clinical reasoning—documenting findings, a pro
 
 ## Four theories behind the framework
 
-Dual Process Theory distinguishes fast System 1 thinking from slow System 2 reasoning and explains why students should commit to their own reasoning before consulting AI. Illness Script Theory explains how repeated case exposure builds organized disease representations, which early AI interpretation may short-circuit. Cognitive Apprenticeship supplies the instructional dimension—modeling, coaching, guided practice, [[feedback|feedback]], and [[reflection|reflection]]—with clinician-educators remaining central. Self-Regulated Learning Theory supplies the metacognitive dimension: students plan, monitor, and evaluate their thinking and compare AI outputs against their own clinical assessment.
+Dual Process Theory distinguishes fast System 1 thinking from slow System 2 reasoning and explains why students should commit to their own reasoning before consulting AI. Illness Script Theory explains how repeated case exposure builds organized disease representations, which early AI interpretation may short-circuit. [[cognitive-apprenticeship]] supplies the instructional dimension—modeling, coaching, guided practice, [[feedback|feedback]], and [[reflection|reflection]]—with clinician-educators remaining central. Self-Regulated Learning Theory supplies the metacognitive dimension: students plan, monitor, and evaluate their thinking and compare AI outputs against their own clinical assessment.
 
 ## Curriculum progression and progressive assessment
 

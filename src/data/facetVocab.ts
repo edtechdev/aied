@@ -48,8 +48,9 @@ export const FACET_VOCAB = {
     'theories-and-frameworks',
     'theory-development-aied',
   ],
-  // Learning and instruction (69 concepts) — registry section: Learning and instruction
+  // Learning and instruction (73 concepts) — registry section: Learning and instruction
   pedagogy: [
+    'achievement-goal-theory',
     'active-learning',
     'activity-theory-aied',
     'anxiety-and-stress',
@@ -58,6 +59,7 @@ export const FACET_VOCAB = {
     'bloom-taxonomy',
     'career-development-and-readiness',
     'case-based-learning',
+    'cognitive-apprenticeship',
     'cognitive-load-theory',
     'cognitive-psychology',
     'collaborative-learning',
@@ -72,6 +74,7 @@ export const FACET_VOCAB = {
     'embodied-learning',
     'empathy',
     'executive-function',
+    'expectancy-value-cost-theory',
     'experiential-learning',
     'game-based-learning',
     'help-seeking',
@@ -89,6 +92,7 @@ export const FACET_VOCAB = {
     'pedagogical-partnerships',
     'pedagogical-patterns',
     'pedagogy',
+    'prerequisite-skills',
     'prior-knowledge',
     'problem-based-learning',
     'problem-solving',
