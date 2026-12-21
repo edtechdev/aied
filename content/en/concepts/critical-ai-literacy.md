@@ -1,7 +1,7 @@
 ---
 title: Critical AI Literacy
 created: "2026-12-08T05:33:11-05:00"
-updated: "2026-12-20T15:14:26-05:00"
+updated: "2026-12-21T04:47:31-05:00"
 type: concept
 foundations: [ai-literacy, critical-thinking]
 pedagogy: [critical-pedagogy]
@@ -29,10 +29,10 @@ ai_assist:
     agent: hermes-agent
   - model: deepseek/deepseek-v4.1-flash-1214
     role: revision
-    date: "2026-12-20"
+    date: "2026-12-21"
     agent: hermes-agent
 connected_concepts: [ai-literacy, critical-thinking, critical-pedagogy, information-and-media-literacy, equity-in-ai-education, agency, ethics, assessment-validity, academic-integrity, teacher-ai-competency]
-connected_articles: [ayres-critical-ai-literacies-media-literacy-2026, boison-freirean-critical-ai-literacy-framework-2026, li-mroziak-reorienting-critical-ai-literacy, roe-perkins-furze-metaphors-critical-ai-literacy-2025, burriss-multimodal-composition-critical-ai-literacy-2026, stillman-dear-gemini-pairr-critical-ai-literacies-2026, dierickx-taxonomy-llm-tasks-critical-ai-literacy-journalism-2026, hosseini-critical-ai-engagement-framework-2026, navarro-rubio-national-ai-strategies-critical-literacy-2026, chaaban-critical-genai-literacy-survey-2026, zou-efl-critical-ai-literacy-essay-revision-2026, minnillo-pairr-adult-esl-self-regulation-2026, favero-critical-ai-tutors-empower-enslave-2025, joung-math-error-genai-literacy-2026, human-centered-ai-teacher-educators-2026, bali-compassionate-learning-design-critical-ai-literacies-2026, stornaiuolo-humanities-genai-integrity-framework-2026, bozkurt-3wai-literacy-scale-2026, zhang-critical-generative-ai-literacy-higher-education-faculty-2026, almanza-cabe-moral-reasoning-genai-peruvian-2026, boutier-genai-decolonial-cultural-rights-edi-2026]
+connected_articles: [ayres-critical-ai-literacies-media-literacy-2026, boison-freirean-critical-ai-literacy-framework-2026, li-mroziak-reorienting-critical-ai-literacy, roe-perkins-furze-metaphors-critical-ai-literacy-2025, burriss-multimodal-composition-critical-ai-literacy-2026, stillman-dear-gemini-pairr-critical-ai-literacies-2026, dierickx-taxonomy-llm-tasks-critical-ai-literacy-journalism-2026, hosseini-critical-ai-engagement-framework-2026, navarro-rubio-national-ai-strategies-critical-literacy-2026, chaaban-critical-genai-literacy-survey-2026, zou-efl-critical-ai-literacy-essay-revision-2026, minnillo-pairr-adult-esl-self-regulation-2026, favero-critical-ai-tutors-empower-enslave-2025, joung-math-error-genai-literacy-2026, human-centered-ai-teacher-educators-2026, bali-compassionate-learning-design-critical-ai-literacies-2026, stornaiuolo-humanities-genai-integrity-framework-2026, bozkurt-3wai-literacy-scale-2026, zhang-critical-generative-ai-literacy-higher-education-faculty-2026, almanza-cabe-moral-reasoning-genai-peruvian-2026, boutier-genai-decolonial-cultural-rights-edi-2026, higgs-leveraging-onto-epistemic-heterogeneity-outward-2026]
 ---
 
 > **Critical AI Literacy** — an educational orientation that probes the power, assumptions, and consequences underlying artificial intelligence systems and their use in learning. It prepares learners to ask who benefits, whose knowledge is centered, and when refusal is justified.
@@ -66,6 +66,8 @@ This is not generic [[critical-thinking|critical thinking]] applied to a new obj
 **Integrity and literacy are the same problem.** Stornaiuolo and Elkins argue that prohibition-and-[[ai-detection|detection]] and uncritical adoption are twin failures. Their humanities framework joins [[academic-integrity|academic integrity]] and critical digital literacy around [[evaluative-judgment]]: the student's capacity to judge quality in a discipline whose genres AI now produces fluently ([[stornaiuolo-humanities-genai-integrity-framework-2026|Stornaiuolo & Elkins, 2026]]).
 
 A scoping review of 95 studies of higher education faculty finds that critical generative AI literacy is operationalized as tool competence, critical evaluation and ethics-academic integrity, but most studies are cross-sectional and few are longitudinal or intervention studies ([[zhang-critical-generative-ai-literacy-higher-education-faculty-2026|Zhang and Yertargynkyzy, 2026]]).
+
+A three-month English Language Arts unit shows how personal concerns can become systemic critique. [[higgs-leveraging-onto-epistemic-heterogeneity-outward-2026|Higgs et al. (2026)]] organized reading, talk, and writing around algorithmic bias and manipulation in two twelfth-grade classes, then traced shifts across surveys, discussions, journals, and essays. Students developed nested orientations rather than a sequence: inward concerns about screen time and privacy anchored outward analysis of corporate power and racialized design, though fewer reached named racial analysis or collective action.
 
 [[almanza-cabe-moral-reasoning-genai-peruvian-2026|Almanza Cabe et al. (2026)]] add a Peruvian university survey that relates moral reasoning to self-reported responsible academic use of generative AI. Across a four-dimension instrument, moral reasoning was a moderate correlate of responsible use, but critical awareness of algorithmic bias was the weakest reported dimension. The result locates the critical strand's gap in a student population rather than an institutional or teacher one.
 

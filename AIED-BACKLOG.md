@@ -7,7 +7,7 @@
 > **Scope of this file:** it lists work in progress only — articles whose full text is still being sought, and pages waiting on a source before their practice and limitations sections can be written. Candidates appear here only while they are being pursued, and no outcome is recorded; items judged unsuitable for the knowledge base are tracked outside this repository.
 
 **Last updated:** 2026-12-20
-**Total backlog:** 7 articles awaiting a full text · 429 candidates ranked for a later run · 52 truncated source texts awaiting PDFs · 19 pages awaiting a full text before their practice and limitations sections can be written
+**Total backlog:** 7 articles awaiting a full text · 419 candidates ranked for a later run · 52 truncated source texts awaiting PDFs · 19 pages awaiting a full text before their practice and limitations sections can be written
 
 ## Awaiting full text
 
@@ -54,20 +54,10 @@ pages still need a PDF supplied. They are left intact rather than being declined
 
 ## Ranked for a later run — 2026-12-20 (open-access scan)
 
-Open-access candidates from the 2026-12-20 scan, screened against the wiki and the existing backlog. All 436 candidates are queued here; no per-run cap limits how many may be added to the backlog.
+Open-access candidates from the 2026-12-20 scan, screened against the wiki and the existing backlog. All 426 candidates are queued here; no per-run cap limits how many may be added to the backlog.
 
 - [Emotion-related responses in VR classroom simulations: An AI-based analysis of preservice teachers’ conflict management](https://doi.org/10.1007/s10639-026-14140-8) — DOI: 10.1007/s10639-026-14140-8
 - [Beyond AI Literacy: Exploring Pre-Service Teachers’ Pedagogical and Ethical Reasoning in Generative AI Integration in Education](https://doi.org/10.1177/07356331261479569) — DOI: 10.1177/07356331261479569
-- [Knowing Is Not Enough: Perceived Familiarity with Generative AI, Support Needs, and Critical–Responsible Orientation Among Higher Education Students](https://doi.org/10.3390/educsci16081259) — DOI: 10.3390/educsci16081259
-- [Enhancing Assessment Through AI: Practical Strategies and Implications](https://doi.org/10.1007/s10758-026-10012-9) — DOI: 10.1007/s10758-026-10012-9
-- [Predicting Student Outcomes in Open High Schools Using Educational Data Mining](https://doi.org/10.19173/irrodl.v27i3.8858) — DOI: 10.19173/irrodl.v27i3.8858
-- [Determining Accountability in AI-Assisted Scholarship: A Report and Recommendations](https://doi.org/10.19173/irrodl.v27i3.10083) — DOI: 10.19173/irrodl.v27i3.10083
-- [The Generative AI Divide on X: Themes, Frames, and Discursive Shifts in High-Visibility Posts](https://doi.org/10.55982/openpraxis.18.3.1218) — DOI: 10.55982/openpraxis.18.3.1218
-- [The Algorithmic Turn in K-12 Online and Blended Learning: Is AI a Pedagogical Mirage or a New Foundation for Student Agency?](https://doi.org/10.55982/openpraxis.18.3.1378) — DOI: 10.55982/openpraxis.18.3.1378
-- [Leveraging Onto-Epistemic Heterogeneity for “Outward” Exploration: Cultivating Critical AI Awareness in the ELA Classroom](https://doi.org/10.1080/10508406.2026.2686084) — DOI: 10.1080/10508406.2026.2686084
-- [Individual Characteristics as Moderators in the AI Literacy–Attitude Relationship: Preservice Math Teachers](https://doi.org/10.55982/openpraxis.18.3.936) — DOI: 10.55982/openpraxis.18.3.936
-- [Human Agency and Epistemic Authority Under Generative Artificial Intelligence](https://doi.org/10.55982/openpraxis.18.3.1149) — DOI: 10.55982/openpraxis.18.3.1149
-- [Exploring Cambodian Students’ Attitudes Toward AI Use in Education: The Roles of Perceived Academic Benefits, Accessibility of AI, and School Context](https://doi.org/10.55982/openpraxis.18.3.1047) — DOI: 10.55982/openpraxis.18.3.1047
 - [Cognitive Miser Theory as a Lens for Rethinking Cognitive Effort During Difficult and Complex Academic Tasks in AI-Supported Self-Regulated Learning](https://doi.org/10.55982/openpraxis.18.3.1098) — DOI: 10.55982/openpraxis.18.3.1098
 - [An Accessibility-First Generative AI Chatbot to Support Inclusive MOOC Discovery and Early Onboarding](https://doi.org/10.55982/openpraxis.18.3.1026) — DOI: 10.55982/openpraxis.18.3.1026
 - [When university students’ insecurities drive them to rely excessively on Artificial Intelligence: Relationship between fear of failure, self-esteem, social support and ChatGPT dependence](https://doi.org/10.1007/s10639-026-14106-w) — DOI: 10.1007/s10639-026-14106-w
