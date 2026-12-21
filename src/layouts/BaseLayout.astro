@@ -131,6 +131,12 @@ const pageIsLocalized =
       : hasTranslation(pageRoute, locale, translationMap);
 const contentDir = pageIsLocalized ? pageDir : 'ltr';
 
+// Keep the short "Home" label in the contents list. A shared link or browser
+// tab needs the full site name, once, even when the client omits og:site_name.
+const isHome = pageKind === 'home';
+const previewTitle = isHome ? chrome.siteName : title;
+const documentTitle = isHome ? chrome.siteName : `${title} — ${chrome.siteName}`;
+
 const showSwitcher =
   pageRoute === '/' ||
   (TRANSLATED_ROUTES as readonly string[]).includes(pageRoute) ||
@@ -375,7 +381,7 @@ const recentConceptItems = recentConcepts.map(c => {
   </script>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>{title} — {chrome.siteName}</title>
+  <title>{documentTitle}</title>
   <!-- Critical dark background so navigation never flashes white before the
        external stylesheet loads (the site is always dark-themed). -->
   <style is:inline data-build-region="inline-style">
@@ -408,7 +414,7 @@ const recentConceptItems = recentConcepts.map(c => {
   <meta name="apple-mobile-web-app-title" content={siteConfig.shortName} />
   <!-- Open Graph (link previews) -->
   <meta property="og:site_name" content={chrome.siteName} />
-  <meta property="og:title" content={title} />
+  <meta property="og:title" content={previewTitle} />
   <meta property="og:description" content={description} />
   <meta property="og:type" content={contentKind === 'articles' ? 'article' : 'website'} />
   <meta property="og:url" content={pageUrl} />
@@ -418,7 +424,7 @@ const recentConceptItems = recentConcepts.map(c => {
   <meta property="og:image:alt" content="Concept map of AI in Education" />
   <!-- Twitter card -->
   <meta name="twitter:card" content="summary_large_image" />
-  <meta name="twitter:title" content={title} />
+  <meta name="twitter:title" content={previewTitle} />
   <meta name="twitter:description" content={description} />
   <meta name="twitter:image" content={`${siteConfig.url}/og-concept-map.png`} />
   {documentUri && <link rel="site.standard.document" href={documentUri} />}
