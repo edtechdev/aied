@@ -7,7 +7,7 @@
 > **Scope of this file:** it lists work in progress only — articles whose full text is still being sought, and pages waiting on a source before their practice and limitations sections can be written. Candidates appear here only while they are being pursued, and no outcome is recorded; items judged unsuitable for the knowledge base are tracked outside this repository.
 
 **Last updated:** 2026-12-20
-**Total backlog:** 7 articles awaiting a full text · 409 candidates ranked for a later run · 52 truncated source texts awaiting PDFs · 19 pages awaiting a full text before their practice and limitations sections can be written
+**Total backlog:** 7 articles awaiting a full text · 399 candidates ranked for a later run · 52 truncated source texts awaiting PDFs · 19 pages awaiting a full text before their practice and limitations sections can be written
 
 ## Awaiting full text
 
@@ -54,23 +54,13 @@ pages still need a PDF supplied. They are left intact rather than being declined
 
 ## Ranked for a later run — 2026-12-20 (open-access scan)
 
-Open-access candidates from the 2026-12-20 scan, screened against the wiki and the existing backlog. All 416 candidates are queued here; no per-run cap limits how many may be added to the backlog.
+Open-access candidates from the 2026-12-20 scan, screened against the wiki and the existing backlog. All 406 candidates are queued here; no per-run cap limits how many may be added to the backlog.
 
 - [Emotion-related responses in VR classroom simulations: An AI-based analysis of preservice teachers’ conflict management](https://doi.org/10.1007/s10639-026-14140-8) — DOI: 10.1007/s10639-026-14140-8
 - [Beyond AI Literacy: Exploring Pre-Service Teachers’ Pedagogical and Ethical Reasoning in Generative AI Integration in Education](https://doi.org/10.1177/07356331261479569) — DOI: 10.1177/07356331261479569
 - [Reimagining teaching and curriculum in the age of AI: A multi-layer stewardship model for management education](https://doi.org/10.1080/14703297.2026.2709762) — DOI: 10.1080/14703297.2026.2709762
 - [AI-Assisted Analysis of PowerPoint Slides: A Methodological Approach to Decolonising Business Education](https://doi.org/10.1177/07356331261468611) — DOI: 10.1177/07356331261468611
-- [Fostering generative AI-supported self-regulated learning (GenAI-SRL) in informal digital language learning through literacy and interactions: A two-stage PLS-SEM-ANN approach](https://doi.org/10.1017/s0958344026100524) — DOI: 10.1017/s0958344026100524
-- [Evaluating the Effect of Generative AI-Assisted Debugging on Students’ Critical Thinking](https://doi.org/10.1007/s10758-026-09998-z) — DOI: 10.1007/s10758-026-09998-z
 - [Development and Validation of AI Acceptance Scale (AI-AS) for Learners in Higher Education](https://doi.org/10.1007/s11528-026-01209-x) — DOI: 10.1007/s11528-026-01209-x
-- [Blending with AI: The role of student characteristics in blended learning personalisation](https://doi.org/10.14742/ajet.11510) — DOI: 10.14742/ajet.11510
-- [Socratic Mind: Impact of a Novel GenAI-Powered Formative Assessment Tool on Student Learning and Higher-Order Thinking](https://doi.org/10.1007/s10758-026-10007-6) — DOI: 10.1007/s10758-026-10007-6
-- [Beyond “Biased or Not”: Reliable Estimation of Algorithmic Bias in Learning Analytics](https://doi.org/10.18608/jla.2026.9001) — DOI: 10.18608/jla.2026.9001
-- [An Instrument for Human-Based Evaluation of GenAI Educational Alignment](https://doi.org/10.1007/s10758-026-10005-8) — DOI: 10.1007/s10758-026-10005-8
-- [Why Teaching Resists Automation in an AI‑inundated Era: Human Judgment, Non‑modular Work, and the Limits of Delegation](https://doi.org/10.1007/s11528-026-01208-y) — DOI: 10.1007/s11528-026-01208-y
-- [Towards Iterative Authorship: CALD Students’ Reimagined Writing Identities Through GenAI-Assisted Writing](https://doi.org/10.3390/educsci16071092) — DOI: 10.3390/educsci16071092
-- [Beyond the hype: Decoding how generative AI shapes academic achievement in higher education](https://doi.org/10.14742/ajet.10395) — DOI: 10.14742/ajet.10395
-- [Readiness and adoption of generative AI in K-12 education: Perspectives from Australian teachers](https://doi.org/10.1007/s10639-026-14061-6) — DOI: 10.1007/s10639-026-14061-6
 - [Institutional alignment with TEQSA’s generative AI principles in Australian universities: A national document analysis with implications for ICT education](https://doi.org/10.14742/ajet.11001) — DOI: 10.14742/ajet.11001
 - [Student conceptions of generative artificial intelligence in early adolescence](https://doi.org/10.1007/s10639-026-14065-2) — DOI: 10.1007/s10639-026-14065-2
 - [Empowering student learning with generative AI: A self-determination perspective on adoption in tertiary education](https://doi.org/10.14742/ajet.11097) — DOI: 10.14742/ajet.11097
