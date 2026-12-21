@@ -1,7 +1,7 @@
 ---
 title: "Task demands and performance beliefs: disentangling task importance and complexity in students’ continuance intention toward generative AI"
 created: "2026-12-21T03:12:24-05:00"
-updated: "2026-12-21T03:12:24-05:00"
+updated: "2026-12-21T03:54:40-05:00"
 published: "2026-09-21"
 type: article
 authors: ["Jin Lo"]
@@ -24,7 +24,11 @@ ai_assist:
     role: drafting
     date: "2026-12-21"
     agent: hermes-agent
-connected_concepts: [cognitive-load-theory, expectancy-value-cost-theory, generative-ai, higher-ed, quantitative-research, self-report-measures, technology-acceptance-model, undergraduate-education]
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-21"
+    agent: hermes-agent
+connected_concepts: [cognitive-load-theory, expectancy-value-theory, generative-ai, higher-ed, quantitative-research, self-report-measures, technology-acceptance-model, undergraduate-education]
 source_depth: full text
 verified: [citation, numbers]
 ---
@@ -43,7 +47,7 @@ verified: [citation, numbers]
 
 The framework assigns each theory a job. Task-Technology Fit supplies the antecedents: technology characteristics, task importance, and task complexity may shape how students evaluate a tool. The [[technology-acceptance-model]] supplies the process: perceived performance carries those conditions toward continuance intention. The author does not estimate a multiplicative fit term or test the complete TTF model.
 
-Task importance means a task's perceived relevance to academic goals; task complexity means perceived difficulty, time, and effort. GAI continuance studies model task characteristics as one antecedent of aggregate fit, hiding whether these demands differ. [[cognitive-load-theory]] and technostress suggest why complexity might matter, but neither cognitive load nor technostress was measured. [[expectancy-value-cost-theory]] offers a motivational reading of importance, but the design cannot choose among theories.
+Task importance means a task's perceived relevance to academic goals; task complexity means perceived difficulty, time, and effort. GAI continuance studies model task characteristics as one antecedent of aggregate fit, hiding whether these demands differ. [[cognitive-load-theory]] and technostress suggest why complexity might matter, but neither cognitive load nor technostress was measured. [[expectancy-value-theory|expectancy-value theory]] offers a motivational reading of importance, but the design cannot choose among theories.
 
 ## What the survey found
 
