@@ -7,7 +7,7 @@
 > **Scope of this file:** it lists work in progress only — articles whose full text is still being sought, and pages waiting on a source before their practice and limitations sections can be written. Candidates appear here only while they are being pursued, and no outcome is recorded; items judged unsuitable for the knowledge base are tracked outside this repository.
 
 **Last updated:** 2026-12-20
-**Total backlog:** 7 articles awaiting a full text · 146 candidates ranked for a later run · 52 truncated source texts awaiting PDFs · 19 pages awaiting a full text before their practice and limitations sections can be written
+**Total backlog:** 7 articles awaiting a full text · 136 candidates ranked for a later run · 52 truncated source texts awaiting PDFs · 19 pages awaiting a full text before their practice and limitations sections can be written
 
 ## Awaiting full text
 
@@ -61,7 +61,7 @@ In-scope candidates from the 2026-12-18..21 scan ranked worth ingesting but beyo
 
 ## Ranked for a later run — 2026-12-20 (open-access scan)
 
-Open-access candidates from the 2026-12-20 scan, screened against the wiki and the existing backlog. All 153 candidates are queued here; no per-run cap limits how many may be added to the backlog.
+Open-access candidates from the 2026-12-20 scan, screened against the wiki and the existing backlog. All 143 candidates are queued here; no per-run cap limits how many may be added to the backlog.
 
 - [Emotion-related responses in VR classroom simulations: An AI-based analysis of preservice teachers’ conflict management](https://doi.org/10.1007/s10639-026-14140-8) — DOI: 10.1007/s10639-026-14140-8
 - [Beyond AI Literacy: Exploring Pre-Service Teachers’ Pedagogical and Ethical Reasoning in Generative AI Integration in Education](https://doi.org/10.1177/07356331261479569) — DOI: 10.1177/07356331261479569
@@ -89,16 +89,6 @@ Open-access candidates from the 2026-12-20 scan, screened against the wiki and t
 - [Bridging the gap: Factors influencing AI adoption in higher education institutions in Bangladesh](https://doi.org/10.58459/rptel.2027.22006) — DOI: 10.58459/rptel.2027.22006
 - [Optimizing learning productivity: Personalized recommendations for habit-building through learning analytics](https://doi.org/10.58459/rptel.2026.21045) — DOI: 10.58459/rptel.2026.21045
 - [Co-pilots in problem solving: A qualitative inquiry into AI-assisted learning in mathematics](https://doi.org/10.58459/rptel.2026.21047) — DOI: 10.58459/rptel.2026.21047
-- [“A supplement, not a substitute” - relational experiences of neurodiverse graduate students with an AI Virtual Mentor](https://doi.org/10.3389/feduc.2026.1769327) — DOI: 10.3389/feduc.2026.1769327
-- [Model-based support for teaching practice and self-efficacy in artificial intelligence-enhanced virtual reality teaching simulation](https://doi.org/10.1007/s11423-026-10592-4) — DOI: 10.1007/s11423-026-10592-4
-- [Artificial intelligence as a catalyst for transformative assessment: designing teacher literacy at the crossroads of ethics, pedagogy, and human relationships](https://doi.org/10.3389/feduc.2026.1760626) — DOI: 10.3389/feduc.2026.1760626
-- [Supporting online learners’ regulation skills with the help of learning analytics and generative artificial intelligence](https://doi.org/10.1007/s11423-026-10595-1) — DOI: 10.1007/s11423-026-10595-1
-- [Integrating gamification and artificial intelligence in sustainability education: a conceptual framework toward the 2030 Agenda](https://doi.org/10.3389/feduc.2026.1727938) — DOI: 10.3389/feduc.2026.1727938
-- [Giftedness and academic motivation in GenAI contexts: the moderating and mediating role of gender and AI anxiety](https://doi.org/10.3389/feduc.2026.1762707) — DOI: 10.3389/feduc.2026.1762707
-- [Artificial intelligence in K-12 instruction: the role of teacher professional development](https://doi.org/10.1186/s40561-026-00442-4) — DOI: 10.1186/s40561-026-00442-4
-- [Artificial intelligence dependency among educators: a scale development and validation study](https://doi.org/10.1007/s10639-025-13862-5) — DOI: 10.1007/s10639-025-13862-5
-- [Unpacking teachers’ engagement in generative AI-facilitated workplace learning: insights from the AIDUA model](https://doi.org/10.1007/s10639-026-13901-9) — DOI: 10.1007/s10639-026-13901-9
-- [AI-enabled learning analytics use relates to physical literacy and engagement in university PE via smart teaching and personalised feedback](https://doi.org/10.1038/s41598-026-39778-9) — DOI: 10.1038/s41598-026-39778-9
 - [Unraveling Creativity Through Variability: A Comparison of LLMs and Humans in an Educational Q&A Scenario](https://doi.org/10.1007/s10758-026-09956-9) — DOI: 10.1007/s10758-026-09956-9
 - [Multimodal Engagement and Sentiment Analytics in Health Science Education: A Learning Analytics Framework Integrating AI and Pedagogical Theory](https://doi.org/10.19173/irrodl.v27i1.8868) — DOI: 10.19173/irrodl.v27i1.8868
 - [Meta-Analysis of ChatGPT's Influence on Learning Achievement](https://doi.org/10.19173/irrodl.v27i1.8775) — DOI: 10.19173/irrodl.v27i1.8775

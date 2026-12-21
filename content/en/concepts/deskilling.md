@@ -1,7 +1,7 @@
 ---
 title: Deskilling
 created: "2026-11-28T16:29:16-05:00"
-updated: "2026-12-21T03:05:21-05:00"
+updated: "2026-12-21T18:30:43-05:00"
 type: concept
 foundations: [cognitive-offloading, curriculum-design]
 pedagogy: [cognitive-psychology, metacognition, prior-knowledge, transfer-of-learning, prerequisite-skills, scaffolding]
@@ -10,7 +10,7 @@ audience: [instructors, instructional designers, learners]
 level: [higher ed, secondary]
 confidence: medium
 connected_concepts: [cognitive-offloading, cognitive-surrender, prior-knowledge, transfer-of-learning, metacognition, mastery-learning, professional-training, lifelong-learning, vocational-education, empathy, evaluative-judgment, automation-bias, prerequisite-skills, scaffolding, curriculum-design, help-seeking]
-connected_articles: [akcaoglu-offloading-ladder-experience-2026, metacognitive-feedback-anti-deskilling-offloading-2026, cognitive-washout-ai-skill-decay-2026, diener-incentivizing-learning-ai-assisted-work-2026, ai-teammate-task-distribution-medical-training-2026, shastry-gray-empathy-offloading-2026, chatgpt-programming-performance-retention-ownership-2026, cognitive-commons-ai-expertise-regeneration, favero-critical-ai-tutors-empower-enslave-2025, davor-ai-supported-learning-higher-order-outcomes-2026, helpcoach-ai-help-seeking-scaffolding-2026, hahn-ai-worked-examples-physics-undergraduate-2026, zhao-genai-techno-efficacy-stress-cognitive-crafting-2026, ai-induced-deskilling-medicine-review-2025, surgical-trainees-ai-override-2026, summerfield-empirical-evidence-eight-ways-ai-impacting-2026, generative-ai-guardrails-harm-learning]
+connected_articles: [akcaoglu-offloading-ladder-experience-2026, metacognitive-feedback-anti-deskilling-offloading-2026, cognitive-washout-ai-skill-decay-2026, diener-incentivizing-learning-ai-assisted-work-2026, ai-teammate-task-distribution-medical-training-2026, shastry-gray-empathy-offloading-2026, chatgpt-programming-performance-retention-ownership-2026, cognitive-commons-ai-expertise-regeneration, favero-critical-ai-tutors-empower-enslave-2025, davor-ai-supported-learning-higher-order-outcomes-2026, helpcoach-ai-help-seeking-scaffolding-2026, hahn-ai-worked-examples-physics-undergraduate-2026, zhao-genai-techno-efficacy-stress-cognitive-crafting-2026, ai-induced-deskilling-medicine-review-2025, surgical-trainees-ai-override-2026, summerfield-empirical-evidence-eight-ways-ai-impacting-2026, generative-ai-guardrails-harm-learning, uyar-dependency-educators-scale-development-validation-2026]
 contributors: [editor]
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
@@ -29,6 +29,10 @@ ai_assist:
     role: revision
     date: "2026-12-21"
     agent: "Codex"
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: revision
+    date: "2026-12-21"
+    agent: hermes-agent
 
 ---
 
@@ -104,6 +108,8 @@ Their fourth study complicates the reassurance. When asked directly, participant
 Rinta-Kahila et al. (2023) trace the loop inside one accounting firm. The software handled depreciation differentials silently, the accountants lost the ability to compute them, and reliability rather than failure drove the loss: the system was right, so nobody checked, and checking atrophied. Their account of remedies is the one that matters for design, because mindful conduction pays after a delay while reliance pays now, so wherever nothing countervails the fast loop takes the burden.
 
 ## The measurement gap
+
+Educator AI dependency can be measured as two self-reported factors, educational and academic processes. [[uyar-dependency-educators-scale-development-validation-2026|Uyar et al. (2026)]] developed the Artificial Intelligence Dependency Scale for Educators through an exploratory sequential mixed-methods design: interviews, a large item pool and separate validation samples. Factor analyses supported Dependency in Educational Processes and Dependency in Academic Processes, with high reliability across 32 items; the authors frame it with automation bias and cognitive offloading. Data came from educators in Türkiye, and the scale captures self-reported reliance rather than observed behavior.
 
 [[cognitive-washout-ai-skill-decay-2026|Yajee (2026)]] names what almost nobody has measured: what happens after the assistant is withdrawn for days or weeks. The paper proposes a washout curve with estimable parameters, four qualitative outcomes (elastic rebound, partial plateau, latent scaffold, over-recovery) and six falsifiable predictions. It reports no data of its own. [[favero-critical-ai-tutors-empower-enslave-2025|Favero's (2025) position paper]] set the vocabulary the later studies test, warning of a generation of cognitively atrophied [[learners|learners]] without offering evidence of one.
 
