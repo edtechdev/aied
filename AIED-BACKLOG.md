@@ -7,7 +7,7 @@
 > **Scope of this file:** it lists work in progress only — articles whose full text is still being sought, and pages waiting on a source before their practice and limitations sections can be written. Candidates appear here only while they are being pursued, and no outcome is recorded; items judged unsuitable for the knowledge base are tracked outside this repository.
 
 **Last updated:** 2026-12-20
-**Total backlog:** 7 articles awaiting a full text · 379 candidates ranked for a later run · 52 truncated source texts awaiting PDFs · 19 pages awaiting a full text before their practice and limitations sections can be written
+**Total backlog:** 7 articles awaiting a full text · 369 candidates ranked for a later run · 52 truncated source texts awaiting PDFs · 19 pages awaiting a full text before their practice and limitations sections can be written
 
 ## Awaiting full text
 
@@ -54,7 +54,7 @@ pages still need a PDF supplied. They are left intact rather than being declined
 
 ## Ranked for a later run — 2026-12-20 (open-access scan)
 
-Open-access candidates from the 2026-12-20 scan, screened against the wiki and the existing backlog. All 386 candidates are queued here; no per-run cap limits how many may be added to the backlog.
+Open-access candidates from the 2026-12-20 scan, screened against the wiki and the existing backlog. All 376 candidates are queued here; no per-run cap limits how many may be added to the backlog.
 
 - [Emotion-related responses in VR classroom simulations: An AI-based analysis of preservice teachers’ conflict management](https://doi.org/10.1007/s10639-026-14140-8) — DOI: 10.1007/s10639-026-14140-8
 - [Beyond AI Literacy: Exploring Pre-Service Teachers’ Pedagogical and Ethical Reasoning in Generative AI Integration in Education](https://doi.org/10.1177/07356331261479569) — DOI: 10.1177/07356331261479569
@@ -65,16 +65,6 @@ Open-access candidates from the 2026-12-20 scan, screened against the wiki and t
 - [Revisiting the Ethical Boundaries and Disclosure Practices of AI-infused Academic Writing: a Scopus-based Bibliometric Analysis](https://doi.org/10.1007/s10805-026-09753-0) — DOI: 10.1007/s10805-026-09753-0
 - [Redefining and measuring student agency in AI-assisted learning: Development and validation of the agentic engagement with AI (AE-AI) scale](https://doi.org/10.1016/j.compedu.2026.105687) — DOI: 10.1016/j.compedu.2026.105687
 - [Dose-response patterns in mathematics intervention for at-risk K–3 learners: implications for progress monitoring](https://doi.org/10.1007/s44436-026-00036-4) — DOI: 10.1007/s44436-026-00036-4
-- [How are combinations of human-written words and LLM-generated words by ChatGPT, Copilot, Gemini and Grammarly detected by Turnitin?](https://doi.org/10.1007/s10639-026-14049-2) — DOI: 10.1007/s10639-026-14049-2
-- [Examining the ethics of generative artificial intelligence within the scope of awareness and behavior](https://doi.org/10.1007/s12528-026-09499-z) — DOI: 10.1007/s12528-026-09499-z
-- [TPACK in the Age of Context and Artificial Intelligence: Punya Mishra on the “Wicked Problem” of AI and Why Algorithms Can’t Replace Context](https://doi.org/10.55982/openpraxis.18.2.1093) — DOI: 10.55982/openpraxis.18.2.1093
-- [Rethinking Education Innovation for Sustainable Development in the AI Era: A G20 Policy-Oriented Perspective](https://doi.org/10.55982/openpraxis.18.2.1192) — DOI: 10.55982/openpraxis.18.2.1192
-- [Effects of Generative AI on Engagement and Performance Within Asynchronous Online Courses](https://doi.org/10.55982/openpraxis.18.2.980) — DOI: 10.55982/openpraxis.18.2.980
-- [Who does my child believe: Me or an AI-framed artificial informant? A home-based event-boundary paradigm for epistemic deference (trust) in early childhood](https://doi.org/10.1007/s44436-026-00035-5) — DOI: 10.1007/s44436-026-00035-5
-- [Understanding the Generative AI Divide: Faculty and Student Perspectives in Higher Education](https://doi.org/10.24059/olj.v30i2.5911) — DOI: 10.24059/olj.v30i2.5911
-- [The Promise and Paradox of AI in Doctoral Education](https://doi.org/10.24059/olj.v30i2.5842) — DOI: 10.24059/olj.v30i2.5842
-- [Predicting Online Instructional Design Students’ Intention to Use AI Tools: Value, Utility, and Self-Efficacy](https://doi.org/10.24059/olj.v30i2.5566) — DOI: 10.24059/olj.v30i2.5566
-- [Introduction to the Special Issue:  Higher Education in an AI-Transformed World](https://doi.org/10.24059/olj.v30i2.6132) — DOI: 10.24059/olj.v30i2.6132
 - [Integrating generative AI with open educational practices (OEP) in an online learning environment:  Perceptions of College instructors, Potentials, and Challenges](https://doi.org/10.24059/olj.v30i2.4663) — DOI: 10.24059/olj.v30i2.4663
 - [Graduate Teacher Education Students Evaluate Generative AI](https://doi.org/10.24059/olj.v30i2.5856) — DOI: 10.24059/olj.v30i2.5856
 - [Graduate Students at the Frontier of GenAI: Emerging Trends from a Southwest Borderland University](https://doi.org/10.24059/olj.v30i2.5529) — DOI: 10.24059/olj.v30i2.5529

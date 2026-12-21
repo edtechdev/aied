@@ -1,7 +1,7 @@
 ---
 title: Student-AI Interaction
 created: "2026-08-20T02:55:00-04:00"
-updated: "2026-12-20T19:13:59-05:00"
+updated: "2026-12-21T06:52:11-05:00"
 source_updated: "2026-12-09T12:30:00-05:00"
 type: concept
 foundations: [cognitive-offloading]
@@ -35,13 +35,17 @@ ai_assist:
     role: revision
     date: "2026-12-20"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-21"
+    agent: hermes-agent
 technology: [generative-ai, intelligent-tutoring, learning-analytics, llm, prompt-engineering]
 audience: [learners]
 level: [higher ed]
 confidence: high
 reviewed_by: [editor]
 connected_concepts: [learners, human-ai-collaboration, student-experience, prompt-engineering, learning-analytics, cognitive-offloading, intelligent-tutoring, metacognition, agency, generative-ai, llm, ai-literacy]
-connected_articles: [ai-chatbots-emotional-support-human-connection-2025, yan-cognitive-outsourcing-genai-assessments-2026, zou-is-this-a-trap-student-teachers-genai-2026, tutortrace-learner-behavioral-states-2026, student-ai-inquiry-types-cs2-2026, student-llm-interaction-taxonomy-review-2026, teacher-authored-prompts-student-ai-dialogue, constructing-epistemic-ai-literacy-student-ai-co-programming, dura-llm-cs2, li-dbagent-llm-educational-agent-cs-2026, isaza-chatgpt-engineering-prompting-2026, breideband-community-builder-cobi-2026, oppenheimer-llms-collaborative-learning-partners-2026, vahedian-children-attitudes-ai-chatbot-2026, student-reception-genai-analogies-computing-2026, naim-bypass-offload-scaffold-llm-learning-2026, ai-tutor-modality-randomized-field-experiment-2026, context-prompts-physics-assignments-2026, three-pathways-student-ai-interaction-2026, porcaro-ai-grading-benchmark-2026, shen-ai-skill-formation-2026, cs-students-llm-conceptualizations-prompting-2026, burke-ai-proliferation-college-students-replication-2026, richter-generative-ai-appropriation-comparative-2026, sacerdote-panel-survey-ai-higher-ed-2026, huang-ai-discrepancy-profiles-engagement-2026, jabali-palestinian-chatgpt-critical-thinking-2026, juan-genai-social-interactivity-shared-agency-2026, ye-ai-verification-burden-academic-exhaustion-2026, oberg-feeling-ai-emotions-2026, lin-longitudinal-emotional-engagement-ai-2026, park-ai-literacy-genai-scientific-practices-2026, conradty-students-conceptions-about-science-classrooms-2026]
+connected_articles: [ai-chatbots-emotional-support-human-connection-2025, yan-cognitive-outsourcing-genai-assessments-2026, zou-is-this-a-trap-student-teachers-genai-2026, tutortrace-learner-behavioral-states-2026, student-ai-inquiry-types-cs2-2026, student-llm-interaction-taxonomy-review-2026, teacher-authored-prompts-student-ai-dialogue, constructing-epistemic-ai-literacy-student-ai-co-programming, dura-llm-cs2, li-dbagent-llm-educational-agent-cs-2026, isaza-chatgpt-engineering-prompting-2026, breideband-community-builder-cobi-2026, oppenheimer-llms-collaborative-learning-partners-2026, vahedian-children-attitudes-ai-chatbot-2026, student-reception-genai-analogies-computing-2026, naim-bypass-offload-scaffold-llm-learning-2026, ai-tutor-modality-randomized-field-experiment-2026, context-prompts-physics-assignments-2026, three-pathways-student-ai-interaction-2026, porcaro-ai-grading-benchmark-2026, shen-ai-skill-formation-2026, cs-students-llm-conceptualizations-prompting-2026, burke-ai-proliferation-college-students-replication-2026, richter-generative-ai-appropriation-comparative-2026, sacerdote-panel-survey-ai-higher-ed-2026, huang-ai-discrepancy-profiles-engagement-2026, jabali-palestinian-chatgpt-critical-thinking-2026, juan-genai-social-interactivity-shared-agency-2026, ye-ai-verification-burden-academic-exhaustion-2026, oberg-feeling-ai-emotions-2026, lin-longitudinal-emotional-engagement-ai-2026, park-ai-literacy-genai-scientific-practices-2026, conradty-students-conceptions-about-science-classrooms-2026, christine-destefano-understanding-generative-divide-faculty-student-2026]
 ---
 
 > **Student-AI interaction** — the patterns, processes, and cognitive work in how [[learners|learners]] engage with [[generative-ai|generative AI]] systems during learning and [[problem-solving|problem solving]]. [[research-methods-aied|Research]] here characterizes what students ask of AI, how prompts and dialogues evolve, and how interaction quality relates to [[learning-gains|learning outcomes]], [[cognitive-offloading|cognitive offloading]], and [[agency|agency]].
@@ -65,6 +69,8 @@ The interaction is not always instrumental. Boyd and Markowitz's machine-integra
 Emotions are part of that interaction surface. In a survey of 8,021 students and 20 focus groups with 79 students, Oberg et al. (2026) found optimism and excitement mixed with skepticism, worry, relief, guilt, and vigilance around AI ([[oberg-feeling-ai-emotions-2026|Oberg et al., 2026]]). Those feelings attached to learning, assessment, and creativity and voice, and students described policing themselves against institutional ideals of hard work and authenticity.
 
 The emotional register differs when the audience is the model. In two graduate education courses, [[lin-longitudinal-emotional-engagement-ai-2026|Lin et al. (2026)]] found ChatGPT-directed posts carried more negative emotion than peer-directed posts, driven by anger (d = 0.80) and disgust (d = 0.62), while fear and sadness did not differ. Task frustration appeared more than vulnerability, and 37.7% of ChatGPT-directed posts softened criticism, compared with 11.5% of peer-directed posts using direct complaint. The authors read the pattern as selective disinhibition in a visible forum, not a stable student trait.
+
+Faculty and student AI worlds also diverge within one campus. [[christine-destefano-understanding-generative-divide-faculty-student-2026|DeStefano, Hackney, and Moskal (2026)]] surveyed 3,164 students and 166 faculty at a large R1 university in the southeastern United States. Most students reported familiarity with generative AI concepts while nearly half did not use the tools for academic work, and most had received no formal classroom instruction; faculty reported comparable familiarity but far more skepticism about learning impact and asked for help with assessment design, academic integrity, and AI literacy.
 
 ### What students ask AI
 

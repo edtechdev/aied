@@ -1,7 +1,7 @@
 ---
 title: Technological Pedagogical Content Knowledge (TPACK)
 created: "2026-08-14T10:37:25-04:00"
-updated: "2026-12-18T10:30:00-05:00"
+updated: "2026-12-21T06:52:11-05:00"
 source_updated: "2026-12-09T13:50:00-05:00"
 type: concept
 foundations: [ai-literacy, curriculum-design, educational-development, learning-design, teacher-role, teacher-ai-competency]
@@ -12,7 +12,7 @@ confidence: high
 reviewed_by: [editor]
 pedagogy: [tpack]
 connected_concepts: [teacher-ai-competency, educational-development, teacher-role, generative-ai, learning-design, ai-literacy, scaffolding, metacognition, higher-ed, k-12, meta-analysis-systematic-review, teacher-education]
-connected_articles: [riandi-chatbot-tpack-ecopedagogy-green-energy-2026, ai-literacy-tpack-preservice-2026, wu-li-evaluation-indicator-ai-certificate-programs-2026, pedagogy-first-technology-second-teacher-knowledge-2026, tpack-genai-inservice-teachers-mediation-2026, reclaiming-epistemic-agency-co-agency-2026, crompton-faculty-technology-integration-standards-2026, edurev-100741-tpack-genai-review, ai-tpack-teacher-multi-agent-workflow, ai-tpack-preservice-math-teachers, choi-teacher-ai-interaction-lesson-design-2026, genai-pd-ai-pck-learning-gain-2026, teacher-ai-teaming-five-levels, teacher-ai-adoption-confidence, teacher-education-ai-literacy-sdt-2026, genai-literacy-training-teacher-education-dbr-2026, rail-ed-genai-literacy-teacher-education, sec-ai-literacy-narrative-review-2026, genai-runaway-object-math-higher-ed, ai-changing-teaching-workflows, sutedjo-faculty-genai-tpack-21-2026, ethically-mediated-ai-tpack-china-2026, ai-training-science-teacher-tpack-distance-2026, ai-literacy-ai-integrated-inquiry-science-teaching-2026, chen-osman-preservice-physics-tpack-ctd-pbl-2026, intelligent-tpack-pd-intervention-hongkong-2025, human-ai-collaboration-design-education-rubric-2026, capability-decision-model-teacher-readiness-2026, digital-competence-ai-responsive-pedagogy-2026, khalil-tpack-preservice-genai-attitudes-2026, shenoy-genai-teacher-professional-development-framework-2026, wang-faculty-aitpack-support-2026, cho-beyond-content-delivery-lesson-planning-2026, ma-teacher-ai-anxiety-tpack-2026, sims-ai-lesson-planning-coach-2026]
+connected_articles: [riandi-chatbot-tpack-ecopedagogy-green-energy-2026, ai-literacy-tpack-preservice-2026, wu-li-evaluation-indicator-ai-certificate-programs-2026, pedagogy-first-technology-second-teacher-knowledge-2026, tpack-genai-inservice-teachers-mediation-2026, reclaiming-epistemic-agency-co-agency-2026, crompton-faculty-technology-integration-standards-2026, edurev-100741-tpack-genai-review, ai-tpack-teacher-multi-agent-workflow, ai-tpack-preservice-math-teachers, choi-teacher-ai-interaction-lesson-design-2026, genai-pd-ai-pck-learning-gain-2026, teacher-ai-teaming-five-levels, teacher-ai-adoption-confidence, teacher-education-ai-literacy-sdt-2026, genai-literacy-training-teacher-education-dbr-2026, rail-ed-genai-literacy-teacher-education, sec-ai-literacy-narrative-review-2026, genai-runaway-object-math-higher-ed, ai-changing-teaching-workflows, sutedjo-faculty-genai-tpack-21-2026, ethically-mediated-ai-tpack-china-2026, ai-training-science-teacher-tpack-distance-2026, ai-literacy-ai-integrated-inquiry-science-teaching-2026, chen-osman-preservice-physics-tpack-ctd-pbl-2026, intelligent-tpack-pd-intervention-hongkong-2025, human-ai-collaboration-design-education-rubric-2026, capability-decision-model-teacher-readiness-2026, digital-competence-ai-responsive-pedagogy-2026, khalil-tpack-preservice-genai-attitudes-2026, shenoy-genai-teacher-professional-development-framework-2026, wang-faculty-aitpack-support-2026, cho-beyond-content-delivery-lesson-planning-2026, ma-teacher-ai-anxiety-tpack-2026, sims-ai-lesson-planning-coach-2026, mishra-tpack-age-context-artificial-intelligence-2026]
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
     role: revision
@@ -29,6 +29,10 @@ ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1214
     role: revision
     date: "2026-12-18"
+    agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-21"
     agent: hermes-agent
 ---
 
@@ -62,6 +66,7 @@ TPACK holds that effective technology integration is not the sum of separate kno
 - **The framework dominates the field by default, and is stretched to fit.** In a PRISMA-guided review of 78 studies of AI-supported [[learning-design|instructional design]], only 19 applied any named competence framework — and TPACK and its variants accounted for **17 of those 19**, used productively as an analytical lens but stretched beyond their original scope, since TPACK was not designed for AI-specific capacities. Purpose-built extensions are correspondingly rare: **Intelligent-TPACK appeared in just five studies**, usually paired with [[ai-literacy|AI literacy]] to handle developmental progression ([[spyropoulou-genai-instructional-design-systematic-review-2026|Spyropoulou & Kameas, 2026]]).
 - **Research proceeds untheorised while policy frameworks go untested.** The same review found **76% of studies inferred competences from practice with no theoretical mapping at all**, and neither DigCompEdu nor the UNESCO AI Competency Framework for Teachers was applied as an analytical framework in any of the 78. The disconnect runs in both directions: empirical work accumulates no shared vocabulary while the frameworks meant to guide practice remain empirically untested in this context.
 - **Part of that dominance is a retrieval artifact.** In a PRISMA [[meta-analysis-systematic-review|scoping review]] of 195 technology-supported teacher-education studies, digital competence, TPACK and DigCompEdu were explicit search descriptors, so the 46.5% share of competence frameworks describes the retrieved studies rather than the field ([[digital-competence-ai-responsive-pedagogy-2026|Patiño Hernández et al. (2026)]]).
+- **Context is the missing variable, not another knowledge domain.** In a scholarly dialogue with his framework's co-developer, [[mishra-tpack-age-context-artificial-intelligence-2026|Mishra and Bozkurt (2026)]] argue that TPACK was built for stable tools while generative AI makes integration a contextual judgment about purposes, values, and consequences. Mishra defends the framework's existing domains, says deep content knowledge becomes more important for verification, and proposes a "Future-PACK" that adds quasi-political understanding of schooling systems.
 
 ## AI-TPACK and GenAI-TPACK
 
