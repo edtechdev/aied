@@ -7,7 +7,7 @@
 > **Scope of this file:** it lists work in progress only — articles whose full text is still being sought, and pages waiting on a source before their practice and limitations sections can be written. Candidates appear here only while they are being pursued, and no outcome is recorded; items judged unsuitable for the knowledge base are tracked outside this repository.
 
 **Last updated:** 2026-12-20
-**Total backlog:** 7 articles awaiting a full text · 347 candidates ranked for a later run · 52 truncated source texts awaiting PDFs · 19 pages awaiting a full text before their practice and limitations sections can be written
+**Total backlog:** 7 articles awaiting a full text · 337 candidates ranked for a later run · 52 truncated source texts awaiting PDFs · 19 pages awaiting a full text before their practice and limitations sections can be written
 
 ## Awaiting full text
 
@@ -61,7 +61,7 @@ In-scope candidates from the 2026-12-18..21 scan ranked worth ingesting but beyo
 
 ## Ranked for a later run — 2026-12-20 (open-access scan)
 
-Open-access candidates from the 2026-12-20 scan, screened against the wiki and the existing backlog. All 354 candidates are queued here; no per-run cap limits how many may be added to the backlog.
+Open-access candidates from the 2026-12-20 scan, screened against the wiki and the existing backlog. All 344 candidates are queued here; no per-run cap limits how many may be added to the backlog.
 
 - [Emotion-related responses in VR classroom simulations: An AI-based analysis of preservice teachers’ conflict management](https://doi.org/10.1007/s10639-026-14140-8) — DOI: 10.1007/s10639-026-14140-8
 - [Beyond AI Literacy: Exploring Pre-Service Teachers’ Pedagogical and Ethical Reasoning in Generative AI Integration in Education](https://doi.org/10.1177/07356331261479569) — DOI: 10.1177/07356331261479569
@@ -74,16 +74,6 @@ Open-access candidates from the 2026-12-20 scan, screened against the wiki and t
 - [Dose-response patterns in mathematics intervention for at-risk K–3 learners: implications for progress monitoring](https://doi.org/10.1007/s44436-026-00036-4) — DOI: 10.1007/s44436-026-00036-4
 - [Artificial intelligence as a catalyst for transformation: EFL learners’ perceptions of AI-powered language tools in delivering effective oral and written corrective feedback](https://doi.org/10.58459/rptel.2027.22014) — DOI: 10.58459/rptel.2027.22014
 - [The Impact of Generative Artificial Intelligence on Academic Development of Chinese Students in Humanities and Social Sciences](https://doi.org/10.3390/educsci16060814) — DOI: 10.3390/educsci16060814
-- [From bias to agency: empowering early childhood educators to challenge AI-generated stereotypes](https://doi.org/10.1007/s44436-026-00033-7) — DOI: 10.1007/s44436-026-00033-7
-- [Artificial intelligence (AI) in primary school classrooms: ChatGPT’s text summarization ability and its impact on attitudes towards summarization](https://doi.org/10.1007/s10639-026-14029-6) — DOI: 10.1007/s10639-026-14029-6
-- [Using LLM-empowered virtual avatars in immersive virtual reality technology to enhance psychological perception and learning outcomes: the role of interaction methods, anthropomorphism types, and VR perspectives](https://doi.org/10.1186/s41239-026-00594-w) — DOI: 10.1186/s41239-026-00594-w
-- [Tipping Point in the Future Readiness of Artificial Intelligence and Chemistry Education](https://doi.org/10.1007/s10956-026-10330-8) — DOI: 10.1007/s10956-026-10330-8
-- [Learning-Aware Reliability Estimation for Tutor Skill Assessment Using Large Language Models](https://doi.org/10.18608/jla.2026.9133) — DOI: 10.18608/jla.2026.9133
-- [How Does Learner Prior Language Knowledge Play in GenAI-Assisted Project-Based Learning for Creative Thinking?](https://doi.org/10.1007/s10758-026-09984-5) — DOI: 10.1007/s10758-026-09984-5
-- [Identifying reading disabilities through eye movements: a validation study using Lexplore and AI-driven technology](https://doi.org/10.3389/feduc.2026.1790777) — DOI: 10.3389/feduc.2026.1790777
-- [AI in teacher education: a systematic review of gamified motivational architectures](https://doi.org/10.3389/feduc.2026.1839096) — DOI: 10.3389/feduc.2026.1839096
-- [Teacher technophobia toward Generative AI: evidence from an Italian survey](https://doi.org/10.3389/feduc.2026.1825182) — DOI: 10.3389/feduc.2026.1825182
-- [Criterion-based assessment of reading literacy with AI](https://doi.org/10.3389/feduc.2026.1812149) — DOI: 10.3389/feduc.2026.1812149
 - [The disruptiveness of AI-chatbot writing: a study on perspectives of academics in Africa about ChatGPT in academic writing](https://doi.org/10.3389/feduc.2026.1729090) — DOI: 10.3389/feduc.2026.1729090
 - [Proposed vision for developing an adaptive e-learning environment based on artificial intelligence: a theoretically-grounded framework and its suitability from the perspective of experts](https://doi.org/10.3389/feduc.2026.1727393) — DOI: 10.3389/feduc.2026.1727393
 - [Institutional approaches to generative AI management in higher education: a systematic review](https://doi.org/10.3389/feduc.2026.1814426) — DOI: 10.3389/feduc.2026.1814426

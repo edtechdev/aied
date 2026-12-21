@@ -1,7 +1,7 @@
 ---
 title: Prior Knowledge
 created: "2026-08-22T01:20:00-04:00"
-updated: "2026-12-21T03:32:55-05:00"
+updated: "2026-12-21T10:08:08-05:00"
 type: concept
 foundations: [learning-design]
 pedagogy: [constructivist, learning-theories, metacognition, prior-knowledge, scaffolding]
@@ -29,9 +29,13 @@ ai_assist:
     role: revision
     date: "2026-12-21"
     agent: "Codex"
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-21"
+    agent: hermes-agent
 connected_faqs: [ai-diagnosing-student-misconceptions, introduce-and-fade-ai-assistance]
 connected_concepts: [learners, constructivist, personalized-learning, student-modeling, misconceptions, icap-framework, knowledge-tracing, scaffolding, self-regulated-learning, transfer-of-learning, metacognition, cognitive-offloading, desirable-difficulties, learning-theories, productive-failure, retrieval-spacing-interleaving, prerequisite-skills, evaluative-judgment]
-connected_articles: [agentic-ai-pedagogical-best-practice-2026, genai-mindtool-generative-learning, nie-personavlm-long-term-personalization-2026, lodge-loble-cognitive-offloading-2026, cognitive-offloading-llm-synthesis-writing, bridging-instructional-design-framework-math, knowledge-building-tutor-learning-2026, rachatasumrit-example-problem-ratio-2026, adaptive-intelligent-tutoring-primary-mathematics-2026, soobedar-de-villeneuve-knowledge-first-sequencing-2026, yusuf-genai-expertise-reversal-cognitive-load-2026]
+connected_articles: [agentic-ai-pedagogical-best-practice-2026, genai-mindtool-generative-learning, nie-personavlm-long-term-personalization-2026, lodge-loble-cognitive-offloading-2026, cognitive-offloading-llm-synthesis-writing, bridging-instructional-design-framework-math, knowledge-building-tutor-learning-2026, rachatasumrit-example-problem-ratio-2026, adaptive-intelligent-tutoring-primary-mathematics-2026, soobedar-de-villeneuve-knowledge-first-sequencing-2026, yusuf-genai-expertise-reversal-cognitive-load-2026, zhang-learner-prior-language-knowledge-play-2026]
 assessment: [evaluative-judgment]
 ---
 
@@ -61,6 +65,7 @@ To identify a [[prerequisite-skills|prerequisite skill]], work backward from wha
 - **It shapes interpretation.** Learners interpret new information through what they already believe. When those beliefs are wrong ([[misconceptions|misconceptions]]), prior knowledge can *interfere* with learning, which is why instruction must surface and address misconceptions rather than assume a neutral starting point.
 - **It drives student modeling.** To personalize, an AI system must estimate the learner's prior-knowledge state — the basis of [[knowledge-tracing|knowledge tracing]], student modeling, and adaptive [[scaffolding|scaffolding]]. The quality of these estimates determines whether adaptation is genuinely helpful or misleading.
 - **Knowledge content determines which process practice recruits.** Whether learning hinges on memory or on induction is set by the prior-knowledge structure of the target. [[rachatasumrit-example-problem-ratio-2026|Rachatasumrit, Koedinger & Carvalho (2025)]] follow the KLI framework in distinguishing knowledge components with constant conditions and responses (facts, acquired through memory and retrieval practice) from those with variable conditions and responses (skills, acquired through induction and generalization to novel inputs). That distinction is why the optimal mix of [[worked-examples|worked examples]] and practice differs for fact content versus skill content.
+- The best GenAI scaffold can reverse with prior language knowledge. [[zhang-learner-prior-language-knowledge-play-2026|Zhang et al. (2026)]] followed 118 Chinese EFL students aged 13 to 15 for ten weeks as they wrote English picture books with a chatbot. Supportive example-based scaffolding helped lower-proficiency students more, while open reflective questioning produced steeper gains for higher-proficiency students and lower mental effort; the crossover is consistent with an expertise reversal effect, though the classes were intact and self-selected into schools.
 
 ## Prior knowledge in the AI era
 

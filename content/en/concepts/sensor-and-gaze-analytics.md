@@ -1,7 +1,7 @@
 ---
 title: Sensor and Gaze Analytics
 created: "2026-11-04T15:58:10-05:00"
-updated: "2026-12-16T10:25:44-05:00"
+updated: "2026-12-21T10:08:08-05:00"
 type: concept
 foundations: [ai-education, limitations-in-aied-research]
 pedagogy: [student-engagement, self-regulated-learning, embodied-learning]
@@ -26,8 +26,12 @@ ai_assist:
     role: revision
     date: "2026-12-16"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-21"
+    agent: hermes-agent
 connected_concepts: [student-modeling, learning-analytics, multimodal, affective-computing, student-engagement, self-regulated-learning, embodied-learning, educational-measurement, automated-assessment, assessment-validity, remote-proctoring, academic-integrity, privacy, bias-mitigation, neurodiversity, equity-in-ai-education, accessibility, machine-learning, cognitive-psychology, intelligent-tutoring]
-connected_articles: [bodonhelyi-automatic-mind-wandering-detection-benchmark-2027, nissan-nursing-empathy-computer-vision-2026, gaze-informed-ai-children, e3sense-multimodal-learner-engagement-sensing-2026, engagement-assessment-video, student-attention-estimation-fairness-2026, corbin-ai-glasses-wearable-ai-assessment-2026, eeg-familiarity-automated-assessment-2026, seeing-cognitive-representations-eeg-reconstruction, physiological-signals-exam-outcomes-ml, affective-text-wearable-student-health, tutorloop-sensor-cognitive-feedback-2026, arif-automated-online-proctoring-yolov11-2026, your-brain-on-chatgpt-cognitive-debt-essay-writing, kim-ai-embodied-learning-review-2026, bodonhelyi-mind-wandering-observability-2026]
+connected_articles: [bodonhelyi-automatic-mind-wandering-detection-benchmark-2027, nissan-nursing-empathy-computer-vision-2026, gaze-informed-ai-children, e3sense-multimodal-learner-engagement-sensing-2026, engagement-assessment-video, student-attention-estimation-fairness-2026, corbin-ai-glasses-wearable-ai-assessment-2026, eeg-familiarity-automated-assessment-2026, seeing-cognitive-representations-eeg-reconstruction, physiological-signals-exam-outcomes-ml, affective-text-wearable-student-health, tutorloop-sensor-cognitive-feedback-2026, arif-automated-online-proctoring-yolov11-2026, your-brain-on-chatgpt-cognitive-debt-essay-writing, kim-ai-embodied-learning-review-2026, bodonhelyi-mind-wandering-observability-2026, berns-conner-identifying-reading-disabilities-eye-movements-2026]
 ---
 
 > **Sensor and Gaze Analytics** — the use of eye tracking, electroencephalography, electrodermal activity, heart-rate variability, and camera-derived posture to infer learner states such as [[cognitive-psychology|attention]], [[student-engagement|engagement]], [[cognitive-load-theory|cognitive load]], and affect. In [[ai-education|AI in education]] these signals promise a continuous, non-verbal view of learning that quizzes and self-reports cannot supply. They also sit at the center of the field's hardest inference problem: a sensor records a body, not a mind, and every claim about what a learner thinks or feels is an interpretation layered on that recording ([[kim-ai-embodied-learning-review-2026|Kim and Han, 2026]]).
@@ -78,6 +82,8 @@ These signals differ in sampling rate, noise, and instrumentation burden. E3Sens
 **Affect and [[well-being|wellbeing]].** Physiological signals collected during exams predicted grade categories, with random forest reaching a mean of 0.96 across 30 replicates ([[physiological-signals-exam-outcomes-ml|Yamazaki and Rimal, 2026]]). The top predictors were electrodermal activity, accelerometer movement, and skin temperature. That is arousal and motion, not comprehension.
 
 **Assessment research.** EEG has been tested as a direct measure of familiarity and of mental representation. Both lines are promising and both remain exploratory, which the next section takes up.
+
+Commercial eye-tracking screening is entering reading assessment before independent validation. [[berns-conner-identifying-reading-disabilities-eye-movements-2026|Berns-Conner, Dieker, and Roberts (2026)]] compared Lexplore fixation metrics for 29 students in one charter school, including students with reading disabilities and classmates without them. The reading-disability group recorded longer average fixations and larger proportions of fixation time, with large effects; the authors ran group tests rather than validating a classifier, and 16 emerging readers lacked eye-tracking data, leaving a possible floor effect.
 
 ## The inferential gap
 

@@ -1,7 +1,7 @@
 ---
 title: Rubrics
 created: "2026-11-22T11:02:33-05:00"
-updated: "2026-12-18T06:13:28-05:00"
+updated: "2026-12-21T10:08:08-05:00"
 type: concept
 foundations: [critical-thinking]
 pedagogy: [metacognition, self-regulated-learning, scaffolding]
@@ -20,10 +20,6 @@ ai_assist:
     role: revision
     date: "2026-11-30"
     agent: hermes-agent
-  - model: deepseek/deepseek-v4.1-flash-1017
-    role: revision
-    date: "2026-11-30"
-    agent: hermes-agent
   - model: deepseek/deepseek-v4.1-flash-1214
     role: revision
     date: "2026-12-15"
@@ -32,8 +28,12 @@ ai_assist:
     role: revision
     date: "2026-12-18"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-21"
+    agent: hermes-agent
 connected_concepts: [assessment, assessment-validity, authentic-assessment, automated-assessment, automated-essay-scoring, ai-feedback-quality, formative-assessment, summative-assessment, peer-assessment, self-assessment, evaluative-judgment, feedback, feedback-literacy, process-oriented-assessment, educational-measurement, human-in-the-loop-ai, prompt-engineering, scaffolding, academic-integrity, equity-in-ai-education, cognitive-offloading, curriculum-design, metacognition, teacher-ai-competency, ai-literacy]
-connected_articles: [rubrics-genai-process-based-assessment-2026, zhao-ai-supported-grading-rubric-refinement-2026, deepshikha-ai-grading-rubric-prompt-engineering-2026, harmogen-ai-assessment-rubric-generation, human-ai-collaboration-design-education-rubric-2026, rubric-aware-grading-rec-cbm, cotal-formative-assessment-scoring-2026, olvet-genai-scoring-open-ended-medical-2026, pecuchova-automated-grading-open-ended-genai-2026, corbin-essay-time-genai-2026, ai-generated-feedback-higher-ed, yasar-llms-iterative-pedagogical-design-2026, zhang-teachers-judge-creativity-genai-2026, jukiewicz-chatgpt-teacher-assessment-feedback-2026, walton-bearman-assessment-judgment-2025, auto-marking-short-answer-science-2026, lasekan-making-learning-visible-genai-assessment-2026, sharma-judgment-visible-genai-assessment-2026, usher-faraon-who-grades-best-2026, nerantzi-traffic-light-assessment-genai-2026, mccorkle-aligned-genai-course-policy-2025, estaphan-ai-aware-rubric-transition-2026, vo-meta-memoria-genai-vr-interior-design-2026]
+connected_articles: [rubrics-genai-process-based-assessment-2026, zhao-ai-supported-grading-rubric-refinement-2026, deepshikha-ai-grading-rubric-prompt-engineering-2026, harmogen-ai-assessment-rubric-generation, human-ai-collaboration-design-education-rubric-2026, rubric-aware-grading-rec-cbm, cotal-formative-assessment-scoring-2026, olvet-genai-scoring-open-ended-medical-2026, pecuchova-automated-grading-open-ended-genai-2026, corbin-essay-time-genai-2026, ai-generated-feedback-higher-ed, yasar-llms-iterative-pedagogical-design-2026, zhang-teachers-judge-creativity-genai-2026, jukiewicz-chatgpt-teacher-assessment-feedback-2026, walton-bearman-assessment-judgment-2025, auto-marking-short-answer-science-2026, lasekan-making-learning-visible-genai-assessment-2026, sharma-judgment-visible-genai-assessment-2026, usher-faraon-who-grades-best-2026, nerantzi-traffic-light-assessment-genai-2026, mccorkle-aligned-genai-course-policy-2025, estaphan-ai-aware-rubric-transition-2026, vo-meta-memoria-genai-vr-interior-design-2026, nabelkova-criterion-assessment-reading-literacy-2026]
 ---
 
 > **Rubrics** — a stated set of criteria and performance descriptors that makes the difference between a judgment about work and a defensible reading of it. Analytic rubrics score separate dimensions independently, and holistic rubrics read a piece against an overall impression. Both carry level descriptors that turn a marker's intuition into something a student could apply to their own draft. Rubrics sit between [[assessment|assessment design]] and [[evaluative-judgment|evaluative judgment]]: they are teaching instruments as much as measurement instruments, and since [[generative-ai|generative AI]] made fluent output cheap, the question they answer has shifted from *what was produced* to *what the student contributed*.
@@ -83,6 +83,8 @@ Once a rubric is machine-readable, it becomes the interface between a model and 
 Reliability figures in this literature are conditional, and the condition is the rubric. [[olvet-genai-scoring-open-ended-medical-2026|Olvet and colleagues (2026)]] ran three iterations of rubric engineering at two medical schools and reached weighted kappa up to 0.94 on three of four questions, while the one holistic item stayed at moderate agreement — a result that maps neatly onto the analytic/holistic distinction. [[pecuchova-automated-grading-open-ended-genai-2026|Pecuchova, Benko, and Drlik (2025)]] benchmarked eleven models on 1,885 open-ended software-engineering responses and found almost-perfect agreement only for the strongest model, with reference-based models penalising correct-but-divergent answers. [[auto-marking-short-answer-science-2026|Morley and colleagues (2026)]] found rubric-aware, chain-of-thought and domain-augmented models performed best in short-answer auto-marking, while cautioning against unmediated high-stakes use. Across these studies the pattern is consistent: the rubric, not the model, is what calibrates, which is why [[human-in-the-loop-ai|human oversight]] keeps appearing as a design requirement rather than a temporary safeguard. [[jukiewicz-chatgpt-teacher-assessment-feedback-2026|Jukiewicz and colleagues (2026)]] reach the same conclusion from the grading side: models match human raters on closed and short-answer work, but not on complex, open-ended, subjective tasks. [[ai-generated-feedback-higher-ed|Grion and colleagues (2026)]] found that an LLM given a co-constructed rubric and an exemplar was non-inferior to expert feedback, with the rubric doing the calibrating.
 
 [[yasar-llms-iterative-pedagogical-design-2026|Iterative rubric co-refinement]] with GPT-4 raised LLM–human agreement on 80 design posters from 54.75% to 81.25%, treating the rubric as a revisable interface between pedagogical intent and machine inference rather than a fixed instrument.
+
+Rubric generation is also being tested outside conventional grading. [[nabelkova-criterion-assessment-reading-literacy-2026|Nábělková et al. (2026)]] translated reading-literacy frameworks into a reusable prompt template, generated leveled descriptor sets for milestones across four areas, and had five Czech experts rate every indicator. The panel rated 167 of 204 criteria at 3 or higher, or 81.9%, with weaker alignment for content and form; the study involved no pupils or student work, leaving criterion validity for scoring decisions untested.
 
 The rubric's own granularity sets the ceiling: across 39,500 essays and 144 rubrics, exact agreement ran at 89% on two-band rubrics, fell to 46% on five-band ones, and recovered to 83% where the model was confident ([[kainth-classification-vs-generative-ai-grading-2026|Kainth, 2026]]). Fine-grained rubrics are therefore the boundary of what a model can mark exactly, so the extra levels buy discrimination a human marker can use rather than agreement a machine can reproduce.
 
