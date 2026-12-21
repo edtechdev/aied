@@ -1,7 +1,7 @@
 ---
 title: Universal Design for Learning
 created: "2026-08-12T21:20:35-04:00"
-updated: "2026-12-21T05:05:02-05:00"
+updated: "2026-12-21T16:31:16-05:00"
 source_updated: "2026-12-09T12:30:00-05:00"
 type: concept
 foundations: [learning-design]
@@ -12,7 +12,7 @@ level: [special education]
 confidence: high
 reviewed_by: [editor]
 connected_concepts: [inclusive-learning, accessibility, assistive-technology, equity-in-ai-education, special-education, neurodiversity, learning-design, personalized-learning, culturally-relevant-pedagogy, authentic-assessment, student-experience, generative-ai, pedagogy, bias-mitigation, reducing-ai-misuse, k-12]
-connected_articles: [seung-basham-cognitive-offloading-swld-2026, authentic-products-authenticated-processes-2026, tactile-statistical-graphs-accessibility, neurodivergent-computing-students, ai-learning-tools-engineering-education-needs, assistive-tech-neurodivergent-higher-ed-review-2026, faculty-accessible-course-design-ai-2026, alenezi-ai-universal-design-learning-kuwait-2026, mcdonald-inclusive-assessment-genai-2026, bubnys-sustainable-ai-reflective-learning-2026, marino-udl-alignment-intellectual-disability-2026, jamil-inclusia-ai-inclusive-education-2026, pieterson-inclusive-ai-neurodivergent-neurotypical-2026, korakakis-ai-prompt-architect-pro-2026, horowitz-inclusive-critical-ai-literacy-udl-2026, mokhlesse-ai-udl-nexus-teacher-education-2026, makhmudova-dx-inclusive-block-programming-2026, becerra-making-lectures-accessible-abstractive-summarisation-2026]
+connected_articles: [seung-basham-cognitive-offloading-swld-2026, authentic-products-authenticated-processes-2026, tactile-statistical-graphs-accessibility, neurodivergent-computing-students, ai-learning-tools-engineering-education-needs, assistive-tech-neurodivergent-higher-ed-review-2026, faculty-accessible-course-design-ai-2026, alenezi-ai-universal-design-learning-kuwait-2026, mcdonald-inclusive-assessment-genai-2026, bubnys-sustainable-ai-reflective-learning-2026, marino-udl-alignment-intellectual-disability-2026, jamil-inclusia-ai-inclusive-education-2026, pieterson-inclusive-ai-neurodivergent-neurotypical-2026, korakakis-ai-prompt-architect-pro-2026, horowitz-inclusive-critical-ai-literacy-udl-2026, mokhlesse-ai-udl-nexus-teacher-education-2026, makhmudova-dx-inclusive-block-programming-2026, becerra-making-lectures-accessible-abstractive-summarisation-2026, madhav-ram-scaffold-engagement-spectrum-novel-udl-2026]
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1214
     role: revision
@@ -34,6 +34,10 @@ ai_assist:
     role: revision
     date: "2026-12-21"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: revision
+    date: "2026-12-21"
+    agent: hermes-agent
 ---
 
 > **Universal Design for Learning (UDL)** — an educational framework that designs instruction to be accessible and effective for the widest range of [[learners|learners]] by proactively building in flexible means of [[student-engagement|engagement]], representation, and action/expression, rather than retrofitting accommodations for individuals.
@@ -48,6 +52,8 @@ ai_assist:
 - AI that assumes one communication style or penalizes neurodivergent expression can exclude learners. If you use or design AI-assisted tools, where might 'default' styles quietly exclude learners — and what would it take to audit for that?
 
 ## Introduction
+
+AI policy and AI scaffolds can be designed as one system rather than two separate responses. [[madhav-ram-scaffold-engagement-spectrum-novel-udl-2026|Madhav Ram et al. (2026)]] combined interviews with three support staff and a survey of 37 students at a UK university to design an instructor-facing AI Engagement Spectrum and a student-facing AI Scaffold for students with dyslexia. The spectrum translates intended outcomes into assignment-level permissions across five writing stages, while the scaffold supports reading, planning, drafting and revising with human-in-the-loop checkpoints. The design responds to patchy assistive technology uptake and cognitive offloading risk. It is exploratory design work, not an outcome trial.
 
 UDL rests on the insight that learner variability is the norm, not the exception. Rather than designing a single path and adding support for those who struggle, UDL designs multiple pathways from the start so that barriers are removed for everyone. It is a core lens for [[inclusive-learning|inclusive learning]], [[equity-in-ai-education|equity]], and [[special-education|special education]].
 

@@ -1,18 +1,22 @@
 ---
 title: Qualitative Research
 created: "2026-08-24T02:00:00-04:00"
-updated: "2026-12-15T17:05:00-05:00"
+updated: "2026-12-21T16:31:16-05:00"
 type: concept
 research_method: [interviews, case study]
 confidence: high
 methods: [qualitative-research, research-methods-aied]
 reviewed_by: [editor]
 connected_concepts: [research-methods-aied, mixed-methods-research, quantitative-research, theory-development-aied, ai-assisted-educational-research, educational-measurement, educational-nlp, ai-ed-evaluation, equity-in-ai-education, trust, agency, cognitive-offloading, self-report-measures]
-connected_articles: [chain-behind-claim-warrantability-2026, liu-tool-tutor-crutch-programming-2026, trio-ethnography-llm-programming-education, absent-cognitive-baseline-2026, t2i-competence-paradox-2026, fouad-bentley-trust-utility-gap-physics-2026, genai-teacher-feedback-comparison, hazra-safetutors-pedagogical-safety-2026, zha-ai-literacy-biology-case-study, becker-chatgpt-typology-physics-2026, scaffolding-critical-engagement-genai-minority-students, human-vs-llm-ordered-coding, agreement-not-quality-llm-coding-verification, same-ai-different-pathways, drummond-genai-business-schools-framework-2026, favero-critical-ai-tutors-empower-enslave-2025, genai-runaway-object-math-higher-ed, khlaif-assistive-genai-visually-impaired-2026, wu-efl-emotional-dynamics-genai-writing-2026]
+connected_articles: [chain-behind-claim-warrantability-2026, liu-tool-tutor-crutch-programming-2026, trio-ethnography-llm-programming-education, absent-cognitive-baseline-2026, t2i-competence-paradox-2026, fouad-bentley-trust-utility-gap-physics-2026, genai-teacher-feedback-comparison, hazra-safetutors-pedagogical-safety-2026, zha-ai-literacy-biology-case-study, becker-chatgpt-typology-physics-2026, scaffolding-critical-engagement-genai-minority-students, human-vs-llm-ordered-coding, agreement-not-quality-llm-coding-verification, same-ai-different-pathways, drummond-genai-business-schools-framework-2026, favero-critical-ai-tutors-empower-enslave-2025, genai-runaway-object-math-higher-ed, khlaif-assistive-genai-visually-impaired-2026, wu-efl-emotional-dynamics-genai-writing-2026, braune-game-changer-qualitative-artificial-intelligence-2026]
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1214
     role: revision
     date: "2026-12-15"
+    agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: revision
+    date: "2026-12-21"
     agent: hermes-agent
 ---
 
@@ -78,6 +82,8 @@ Dyer and colleagues ran 12 speculative participatory workshops, plus four one-to
 - **Comparable coding across documents.** [[genai-governance-australian-higher-ed-2026|Poudyal (2026)]] applies 15 fixed vignettes to the public policies of 20 universities to yield 300 comparable classifications, and reports that an independent second coder matched only 57.3% of them (κ = 0.395) — making the fragility of the coding scheme visible instead of leaving agreement unstated.
 
 ## AI and qualitative analysis
+
+Generative AI may take over part of qualitative content analysis without collapsing reliability. [[braune-game-changer-qualitative-artificial-intelligence-2026|Braune et al. (2026)]] tested ChatGPT-4o and ChatGPT-o1-preview on four open questions about microplastics from bachelor students at two German universities, comparing model-built categories and codes with two human experts. Model-generated categories largely matched the human system, and independent runs agreed up to kappa 0.96, above human agreement. The authors present this as a route to faster analysis of large open-response sets. Two human coders and one topic bound the claim, and category validity still rests on expert judgment.
 
 A distinctive recent development is using [[llm|LLMs]] to assist qualitative coding. The evidence is cautionary: [[human-vs-llm-ordered-coding|Misiejuk et al. (2026)]] shows LLM and human coding diverge, with errors cascading through temporal analysis; [[agreement-not-quality-llm-coding-verification|Agreement Is Not Quality]] shows that human–LLM coding *agreement* is not the same as coding *quality* when human consensus is not ground truth. LLM-assisted coding can scale and accelerate qualitative analysis, but its outputs require verification against [[human-in-the-loop-ai|human judgment]] — an important intersection of qualitative research with [[educational-nlp|educational NLP]] and [[ai-ed-evaluation|AI ed evaluation]].
 

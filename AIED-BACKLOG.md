@@ -7,7 +7,7 @@
 > **Scope of this file:** it lists work in progress only — articles whose full text is still being sought, and pages waiting on a source before their practice and limitations sections can be written. Candidates appear here only while they are being pursued, and no outcome is recorded; items judged unsuitable for the knowledge base are tracked outside this repository.
 
 **Last updated:** 2026-12-20
-**Total backlog:** 7 articles awaiting a full text · 196 candidates ranked for a later run · 52 truncated source texts awaiting PDFs · 19 pages awaiting a full text before their practice and limitations sections can be written
+**Total backlog:** 7 articles awaiting a full text · 186 candidates ranked for a later run · 52 truncated source texts awaiting PDFs · 19 pages awaiting a full text before their practice and limitations sections can be written
 
 ## Awaiting full text
 
@@ -61,7 +61,7 @@ In-scope candidates from the 2026-12-18..21 scan ranked worth ingesting but beyo
 
 ## Ranked for a later run — 2026-12-20 (open-access scan)
 
-Open-access candidates from the 2026-12-20 scan, screened against the wiki and the existing backlog. All 203 candidates are queued here; no per-run cap limits how many may be added to the backlog.
+Open-access candidates from the 2026-12-20 scan, screened against the wiki and the existing backlog. All 193 candidates are queued here; no per-run cap limits how many may be added to the backlog.
 
 - [Emotion-related responses in VR classroom simulations: An AI-based analysis of preservice teachers’ conflict management](https://doi.org/10.1007/s10639-026-14140-8) — DOI: 10.1007/s10639-026-14140-8
 - [Beyond AI Literacy: Exploring Pre-Service Teachers’ Pedagogical and Ethical Reasoning in Generative AI Integration in Education](https://doi.org/10.1177/07356331261479569) — DOI: 10.1177/07356331261479569
@@ -87,16 +87,6 @@ Open-access candidates from the 2026-12-20 scan, screened against the wiki and t
 - [TAMMY: Usability and effectiveness of a translation practice chatbot for Japanese EFL learners](https://doi.org/10.58459/rptel.2027.22003) — DOI: 10.58459/rptel.2027.22003
 - [Reshaping business education: An activity theory analysis of AI teaching assistants](https://doi.org/10.58459/rptel.2027.22004) — DOI: 10.58459/rptel.2027.22004
 - [Bridging the gap: Factors influencing AI adoption in higher education institutions in Bangladesh](https://doi.org/10.58459/rptel.2027.22006) — DOI: 10.58459/rptel.2027.22006
-- [A game-changer for qualitative research: artificial intelligence as an efficient tool for analyzing student conceptions about microplastics](https://doi.org/10.3389/feduc.2026.1770878) — DOI: 10.3389/feduc.2026.1770878
-- [Understanding and Modeling Technology Adoption in a New Era: A Cross-Sectional Study on Higher Education Teachers’ Adoption and Use of Generative Artificial Intelligence](https://doi.org/10.1007/s10758-026-09967-6) — DOI: 10.1007/s10758-026-09967-6
-- [Enhancing the reading comprehension and autonomy of foreign language students using generative AI-integrated assistant](https://doi.org/10.3389/feduc.2026.1763238) — DOI: 10.3389/feduc.2026.1763238
-- [AI-generated explanations in kidney transplantation: accuracy vs. readability and implications for patient education](https://doi.org/10.3389/frai.2026.1806516) — DOI: 10.3389/frai.2026.1806516
-- [Machine learning (ML) in science and STEM education: a systematic review](https://doi.org/10.3389/feduc.2026.1751900) — DOI: 10.3389/feduc.2026.1751900
-- [Harnessing Generative AI to Facilitate Epistemic Understanding of Students in Scientific Inquiry](https://doi.org/10.1007/s10956-026-10298-5) — DOI: 10.1007/s10956-026-10298-5
-- [Cultivating AI literacy in young learners: a blockchain enhanced framework for trustworthy and privacy preserving educational experiences](https://doi.org/10.1007/s44436-026-00029-3) — DOI: 10.1007/s44436-026-00029-3
-- [AI-assisted evaluation of revision patterns in young students’ argument writing](https://doi.org/10.3389/feduc.2026.1736489) — DOI: 10.3389/feduc.2026.1736489
-- [The AI scaffold and engagement spectrum as a novel UDL-aligned system for supporting students with dyslexia](https://doi.org/10.1007/s10639-026-13934-0) — DOI: 10.1007/s10639-026-13934-0
-- [The application of generative AI in university dance education: effects on dance skills, engagement and learning motivation](https://doi.org/10.3389/feduc.2026.1756945) — DOI: 10.3389/feduc.2026.1756945
 - [Automated coding of communication data using large language models: a comparison of hierarchical and direct prompting strategies](https://doi.org/10.3389/feduc.2026.1764154) — DOI: 10.3389/feduc.2026.1764154
 - [AI in education through the learners’ eyes: practical experience, perceptions, and challenges](https://doi.org/10.3389/feduc.2026.1717886) — DOI: 10.3389/feduc.2026.1717886
 - [Performance of ChatGPT-o1 and DeepSeek-R1 on the health law related questions in the Chinese national licensing examination: a comparative study](https://doi.org/10.3389/feduc.2026.1749606) — DOI: 10.3389/feduc.2026.1749606
