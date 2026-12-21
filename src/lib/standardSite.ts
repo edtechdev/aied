@@ -17,7 +17,7 @@ const names = {
   audio: 'AIEd Audio',
 };
 const descriptions = {
-  site: 'Daily lists of new and revised research summaries, concepts, FAQs, resources, newsletters and audio.',
+  site: 'A free, searchable guide to research on AI in education, with study summaries, key concepts, practical advice, and tools for educators.',
   news: 'A weekly brief on what new AI research means for teaching, learning and educational design.',
   audio: 'Podcast episodes and readings of the AIEd Research Weekly Update.',
 };
