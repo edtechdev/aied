@@ -1,12 +1,12 @@
 ---
 title: Help-Seeking
 created: "2026-08-06T10:20:04-04:00"
-updated: "2026-12-21T03:05:21-05:00"
+updated: "2026-12-21T03:32:55-05:00"
 type: concept
 foundations: [ai-literacy]
 pedagogy: [help-seeking, metacognition, scaffolding, self-regulated-learning, motivation]
 technology: [generative-ai, intelligent-tutoring, llm]
-connected_faqs: [reducing-over-reliance, study-with-ai, when-should-an-ai-tutor-help]
+connected_faqs: [reducing-over-reliance, study-with-ai, when-should-an-ai-tutor-help, ask-ai-for-help-not-answers]
 audience: [learners]
 level: [higher ed, k 12]
 confidence: high

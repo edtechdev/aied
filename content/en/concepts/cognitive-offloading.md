@@ -1,14 +1,14 @@
 ---
 title: Cognitive Offloading
 created: "2026-08-09T07:47:05-04:00"
-updated: "2026-12-21T03:05:21-05:00"
+updated: "2026-12-21T03:32:55-05:00"
 type: concept
 foundations: [ai-literacy, cognitive-offloading]
 pedagogy: [metacognition, self-regulated-learning]
 technology: [generative-ai]
 ethics: [trust-calibration]
 audience: [learners]
-connected_faqs: [top-10-findings-ai-education-instructors, does-ai-help-students-learn, how-ai-impacts-students, addressing-common-misconceptions-ai-education, reducing-over-reliance, verify-ai-output, study-with-ai, asynchronous-online-courses-ai]
+connected_faqs: [top-10-findings-ai-education-instructors, does-ai-help-students-learn, how-ai-impacts-students, addressing-common-misconceptions-ai-education, reducing-over-reliance, verify-ai-output, study-with-ai, asynchronous-online-courses-ai, skills-before-delegating-to-ai]
 connected_podcasts: [cognitive-offloading-and-surrender]
 connected_videos: [cognitive-offloading-vs-surrender]
 confidence: high

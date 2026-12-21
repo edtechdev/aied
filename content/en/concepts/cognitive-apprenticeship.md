@@ -1,18 +1,22 @@
 ---
 title: "Cognitive Apprenticeship"
 created: "2026-12-21T01:39:45-05:00"
-updated: "2026-12-21T01:39:45-05:00"
+updated: "2026-12-21T03:32:55-05:00"
 type: concept
 confidence: medium
 pedagogy: [problem-solving, scaffolding, reflection, transfer-of-learning, prerequisite-skills, worked-examples, sociocultural-learning]
 technology: [generative-ai]
 connected_concepts: [sociocultural-learning, scaffolding, worked-examples, prerequisite-skills]
 connected_articles: [saxena-scaffolding-questioning-mathematics-2026, samat-dq-friend-chatbot-digital-intelligence-primary-2026, prunuske-cognitive-windows-research-meetings-2026, kok-ai-clinical-reasoning-medical-2026]
-connected_faqs: [when-should-an-ai-tutor-help, training-ai-tutors-to-guide-rather-than-answer, faculty-development-ai]
+connected_faqs: [when-should-an-ai-tutor-help, training-ai-tutors-to-guide-rather-than-answer, faculty-development-ai, introduce-and-fade-ai-assistance]
 contributors: [editor]
 ai_assist:
   - model: "openai/gpt-6"
     role: drafting
+    date: "2026-12-21"
+    agent: "Codex"
+  - model: "openai/gpt-6"
+    role: revision
     date: "2026-12-21"
     agent: "Codex"
 ---

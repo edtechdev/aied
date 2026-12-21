@@ -2,9 +2,9 @@
 connected_resources: [onmicro-ai]
 title: Scaffolding
 created: "2026-08-09T10:44:35-04:00"
-updated: "2026-12-21T03:05:21-05:00"
+updated: "2026-12-21T03:32:55-05:00"
 source_updated: "2026-12-09T13:50:00-05:00"
-connected_faqs: [designing-ai-into-learning, developing-ai-tutor, asynchronous-online-courses-ai, when-should-an-ai-tutor-help]
+connected_faqs: [designing-ai-into-learning, developing-ai-tutor, asynchronous-online-courses-ai, when-should-an-ai-tutor-help, introduce-and-fade-ai-assistance]
 type: concept
 foundations: [ai-literacy, cognitive-offloading]
 pedagogy: [metacognition, sociocultural-learning, socratic-method, help-seeking]

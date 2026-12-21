@@ -1,12 +1,12 @@
 ---
 title: Motivation
 created: "2026-08-10T17:38:45-04:00"
-updated: "2026-12-21T03:05:21-05:00"
+updated: "2026-12-21T03:32:55-05:00"
 type: concept
 foundations: [ai-education]
 pedagogy: [motivation, self-determination-theory, student-engagement, help-seeking]
 technology: [affective-computing]
-connected_faqs: [ai-anxiety-wellbeing, asynchronous-online-courses-ai]
+connected_faqs: [ai-anxiety-wellbeing, asynchronous-online-courses-ai, why-motivated-students-use-ai-shortcuts]
 audience: [learners]
 confidence: high
 reviewed_by: [editor]

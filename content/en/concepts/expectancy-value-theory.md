@@ -1,7 +1,7 @@
 ---
 title: "Expectancy-Value Theory"
 created: "2026-12-21T01:39:43-05:00"
-updated: "2026-12-21T03:05:21-05:00"
+updated: "2026-12-21T03:32:55-05:00"
 type: concept
 confidence: medium
 pedagogy: [motivation, self-efficacy, help-seeking, prerequisite-skills, achievement-goal-theory, desirable-difficulties]
@@ -9,7 +9,7 @@ technology: [generative-ai]
 assessment: [self-report-measures, feedback]
 connected_concepts: [motivation, help-seeking, self-efficacy, achievement-goal-theory, prerequisite-skills, desirable-difficulties]
 connected_articles: [fathi-help-seeking-exploring-expectancy-value-2026, qu-llm-usage-critical-thinking-task-assessment-2026, high-school-genai-acceptance-tam-physics-2026, wu-adolescent-ai-environmental-motivation-2026]
-connected_faqs: [reducing-over-reliance, asynchronous-online-courses-ai, study-with-ai]
+connected_faqs: [reducing-over-reliance, asynchronous-online-courses-ai, study-with-ai, why-motivated-students-use-ai-shortcuts]
 contributors: [editor]
 ai_assist:
   - model: "openai/gpt-6"

@@ -1,7 +1,7 @@
 ---
 title: "Prerequisite Skills and Bottleneck Skills"
 created: "2026-12-21T01:39:44-05:00"
-updated: "2026-12-21T03:05:21-05:00"
+updated: "2026-12-21T03:32:55-05:00"
 type: concept
 confidence: medium
 foundations: [curriculum-design]
@@ -10,7 +10,7 @@ assessment: [evaluative-judgment]
 ethics: [accessibility]
 connected_concepts: [prior-knowledge, curriculum-design, evaluative-judgment, cognitive-apprenticeship, expectancy-value-theory, deskilling, scaffolding]
 connected_articles: [valenzuela-ibarra-bottleneck-skills-curricular-design-2026, salameh-cognitive-delegation-boundaries-2026, generative-ai-guardrails-harm-learning, faraon-learning-cannot-be-delegated-genai-2026, goh-mastery-frontier-prerequisite-placement-2026]
-connected_faqs: [designing-ai-into-learning, redesign-assessment-ai-era, verify-ai-output, reducing-over-reliance]
+connected_faqs: [designing-ai-into-learning, redesign-assessment-ai-era, verify-ai-output, reducing-over-reliance, skills-before-delegating-to-ai]
 contributors: [editor]
 ai_assist:
   - model: "openai/gpt-6"

@@ -1,9 +1,9 @@
 ---
 title: Curriculum Design
 created: "2026-06-02T10:44:35-04:00"
-updated: "2026-12-21T03:05:21-05:00"
+updated: "2026-12-21T03:32:55-05:00"
 type: concept
-connected_faqs: [incorporating-ai-literacy]
+connected_faqs: [incorporating-ai-literacy, skills-before-delegating-to-ai]
 foundations: [ai-literacy, curriculum-design, learning-design, teacher-role]
 pedagogy: [scaffolding, prior-knowledge, deskilling]
 technology: [generative-ai]

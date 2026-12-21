@@ -1,7 +1,7 @@
 ---
 title: "Achievement Goal Theory"
 created: "2026-12-21T01:39:42-05:00"
-updated: "2026-12-21T03:05:21-05:00"
+updated: "2026-12-21T03:32:55-05:00"
 type: concept
 confidence: medium
 pedagogy: [help-seeking, student-engagement, expectancy-value-theory, motivation, mastery-learning]
@@ -9,7 +9,7 @@ technology: [generative-ai]
 assessment: [evaluative-judgment]
 connected_concepts: [motivation, expectancy-value-theory, mastery-learning, student-engagement, help-seeking]
 connected_articles: [wang-goal-setting-ai-engagement-2026, wang-ai-empowerment-deep-study-2026, oby-chatgpt-use-learning-framework-2026, ai-student-motivation-scoping-review-2026]
-connected_faqs: [reducing-over-reliance, designing-ai-into-learning, reduce-ai-cheating]
+connected_faqs: [reducing-over-reliance, designing-ai-into-learning, reduce-ai-cheating, why-motivated-students-use-ai-shortcuts]
 contributors: [editor]
 ai_assist:
   - model: "openai/gpt-6"

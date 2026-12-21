@@ -1,13 +1,13 @@
 ---
 title: Self-Efficacy
 created: "2026-08-13T18:49:42-04:00"
-updated: "2026-12-21T03:05:21-05:00"
+updated: "2026-12-21T03:32:55-05:00"
 source_updated: "2026-12-09T13:50:00-05:00"
 type: concept
 foundations: [ai-literacy]
 pedagogy: [motivation, self-efficacy, self-regulated-learning]
 assessment: [assessment]
-connected_faqs: [ai-anxiety-wellbeing, study-with-ai]
+connected_faqs: [ai-anxiety-wellbeing, study-with-ai, why-motivated-students-use-ai-shortcuts]
 audience: [learners]
 confidence: high
 reviewed_by: [editor]
