@@ -1,7 +1,7 @@
 ---
 title: Adult Learners
 created: "2026-08-06T10:43:53-04:00"
-updated: "2026-12-20T18:31:56-05:00"
+updated: "2026-12-21T11:47:47-05:00"
 type: concept
 connected_resources: [ai-guidance-by-age]
 foundations: [ai-education, learning-design]
@@ -13,7 +13,7 @@ methods: [usability-research]
 technology: [edtech-platform]
 reviewed_by: [editor]
 connected_concepts: [self-directed-learning, online-teaching-and-learning, higher-ed, professional-training, vocational-education, lifelong-learning, inclusive-learning, agency, self-regulated-learning, generative-ai, human-in-the-loop-ai, cognitive-offloading, scaffolding, trust, ai-literacy, equity-in-ai-education, neurodiversity, governance, formative-assessment, rct, active-learning, discipline-specific-aied]
-connected_articles: [ai-adult-learning-guidelines-dis2026, andragogy-cognitive-delegation-genai-2026, ai-lifelong-learning-policy, sovereign-hive-titl-further-education-2026, community-centered-ai-education-adults, new-systems-of-learning-for-distance-learning-institutions-a-six-study-review-of, institutional-governance-ai-universities, generative-ai-enhanced-learning-experiences-for-computational-thinking-a-systema, ai-assisted-se-curriculum-syllabus-analysis-2026, learner-ai-interaction-patterns-oop, dot-framework-survey-2026, kim-ai-productive-failure-adult-2026, kim-ai-andragogy-2026, packard-thinking-partner-framework-adult-learners-2026, guler-ai-adoption-swiss-adult-educators-2026, granit-dgani-heutagogical-andragogical-challenges-teacher-education-2026]
+connected_articles: [ai-adult-learning-guidelines-dis2026, andragogy-cognitive-delegation-genai-2026, ai-lifelong-learning-policy, sovereign-hive-titl-further-education-2026, community-centered-ai-education-adults, new-systems-of-learning-for-distance-learning-institutions-a-six-study-review-of, institutional-governance-ai-universities, generative-ai-enhanced-learning-experiences-for-computational-thinking-a-systema, ai-assisted-se-curriculum-syllabus-analysis-2026, learner-ai-interaction-patterns-oop, dot-framework-survey-2026, kim-ai-productive-failure-adult-2026, kim-ai-andragogy-2026, packard-thinking-partner-framework-adult-learners-2026, guler-ai-adoption-swiss-adult-educators-2026, granit-dgani-heutagogical-andragogical-challenges-teacher-education-2026, medveckis-experience-artificial-intelligence-digital-transformation-2026]
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
     role: revision
@@ -29,7 +29,7 @@ ai_assist:
     agent: hermes-agent
   - model: deepseek/deepseek-v4.1-flash-1214
     role: revision
-    date: "2026-12-20"
+    date: "2026-12-21"
     agent: hermes-agent
 
 ---
@@ -55,6 +55,8 @@ The research base barely includes adults who are not university students. In Com
 [[guler-ai-adoption-swiss-adult-educators-2026|Güler (2026)]] begins to fill that gap with a survey of 123 Swiss adult educators in continuing education: most had used generative AI, knowledge rather than age or years of experience tracked use, and more than half said organizational support was inadequate. The study is a convenience sample using self-report and an unvalidated instrument, but it makes the sector-level adoption pattern visible and identifies privacy and professional development as the barriers adult educators name.
 
 ## Evidence from connected articles
+
+Adult educators and schoolteachers can hold similar AI attitudes while judging learner effects differently. [[medveckis-experience-artificial-intelligence-digital-transformation-2026|Medveckis et al. (2026)]] surveyed Latvian teachers and adult educators across basic, secondary, higher, and professional development programs. Both groups used AI widely and judged it as improving performance and efficiency, with no significant differences on most outcomes; teachers held more favorable work attitudes, while adult educators rated impacts on learners' problem-solving, employment, work performance, and health more highly. The sample is small and self-selected.
 
 - **Andragogy and GenAI cognitive delegation.** [[andragogy-cognitive-delegation-genai-2026|Hyoung (2026)]] revisits Knowles's six andragogical assumptions under AI-mediated cognitive delegation, arguing that completing a task without visible AI help does not prove meaningful self-direction. It derives five analytical dimensions — need and goal ownership, delegation control, epistemic calibration, cognitive recoverability and [[transfer-of-learning|transfer]], and [[motivation|motivational]] autonomy — bridging adult learning with [[cognitive-offloading|cognitive offloading]] and [[self-regulated-learning|self-regulated learning]] to assess whether learners remain genuinely self-directed in the [[generative-ai|generative AI]] era.
 
