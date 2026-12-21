@@ -2,7 +2,7 @@
 connected_resources: [mglearn]
 title: Inclusive Learning
 created: "2026-08-09T07:47:05-04:00"
-updated: "2026-12-21T12:28:47-05:00"
+updated: "2026-12-21T17:17:29-05:00"
 connected_podcasts: [the-illusion-of-universal-access]
 connected_videos: [ai-in-education-equity]
 type: concept
@@ -13,7 +13,7 @@ level: [special education, higher ed]
 confidence: high
 reviewed_by: [editor]
 connected_concepts: [differential-effects-across-learner-groups, equity-in-ai-education, accessibility, assistive-technology, special-education, learning-design, universal-design-for-learning, neurodiversity, student-experience, ai-literacy, higher-ed, k-12, cs-education, assessment, academic-integrity, privacy, generative-ai, ai-education, educational-robotics, educational-nlp, sociocultural-learning, adaptive-learning, speech-and-voice-technologies]
-connected_articles: [prompt-privilege-equitable-ai-access-2026, adhd-video-segmentation-computing-education, llm-question-generation-deaf-hard-of-hearing-2026, text-simplification-its, kutti-ai-voice-first-learning-companion, tactile-statistical-graphs-accessibility, pepper-robot-sign-language-lis-2025, behaviorally-adaptive-visual-diversion-assessment-2026, dyslexlens-dyslexic-learners-ai, neurodivergent-computing-students, genai-minoritized-knowledges-disability, embodied-string-learning-blindness-low-vision-musicians, suacode-african-students-motivations, ludia-udl-ai-thought-partner-2026, special-r1-rl-special-education, gemini-lualatex-physics-video-transcription-2026, khlaif-assistive-genai-visually-impaired-2026, assistive-tech-neurodivergent-higher-ed-review-2026, alenezi-ai-learning-analytics-inclusive-support-kuwait-2026, adigun-enabled-sign-language-interpretation-learning-2026, chen-inclusive-creation-adults-down-syndrome-2026, maberah-inclulearn-user-centered-adaptive-tutoring-2026, rehman-integrating-chatgpt-inclusive-sustainable-learning-2026]
+connected_articles: [prompt-privilege-equitable-ai-access-2026, adhd-video-segmentation-computing-education, llm-question-generation-deaf-hard-of-hearing-2026, text-simplification-its, kutti-ai-voice-first-learning-companion, tactile-statistical-graphs-accessibility, pepper-robot-sign-language-lis-2025, behaviorally-adaptive-visual-diversion-assessment-2026, dyslexlens-dyslexic-learners-ai, neurodivergent-computing-students, genai-minoritized-knowledges-disability, embodied-string-learning-blindness-low-vision-musicians, suacode-african-students-motivations, ludia-udl-ai-thought-partner-2026, special-r1-rl-special-education, gemini-lualatex-physics-video-transcription-2026, khlaif-assistive-genai-visually-impaired-2026, assistive-tech-neurodivergent-higher-ed-review-2026, alenezi-ai-learning-analytics-inclusive-support-kuwait-2026, adigun-enabled-sign-language-interpretation-learning-2026, chen-inclusive-creation-adults-down-syndrome-2026, maberah-inclulearn-user-centered-adaptive-tutoring-2026, rehman-integrating-chatgpt-inclusive-sustainable-learning-2026, gomez-nino-teachers-conceptions-inclusive-mathematics-learning-2026]
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1214
     role: revision
@@ -28,6 +28,10 @@ ai_assist:
     date: "2026-12-20"
     agent: hermes-agent
   - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-21"
+    agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1017
     role: revision
     date: "2026-12-21"
     agent: hermes-agent
@@ -49,6 +53,8 @@ ai_assist:
 Inclusive learning is the design commitment that education should be built so that all learners can participate meaningfully, rather than adapted after the fact for those who struggle. It functions here as an umbrella over adjacent but distinct concepts — [[accessibility|accessibility]] (can everyone perceive and operate the format?), [[assistive-technology|assistive technology]] (what tools bridge an individual's [[digital-divide|access gap]]?), [[universal-design-for-learning|universal design for learning]] (how should the design anticipate variability?) — and it engages [[neurodiversity|neurodiversity]] and [[special-education|special education]] as design contexts rather than exceptions. AI enters as both a promise (personalization, accommodation, translation) and a new source of exclusion (cost, data, language coverage, and the assumptions built into models).
 
 ## How the related concepts fit together
+
+Teachers' conceptions of AI, not tool availability, determine whether AI supports inclusion in mathematics. [[gomez-nino-teachers-conceptions-inclusive-mathematics-learning-2026|Gómez Niño et al. (2026)]] present a conceptual analysis that defines teachers' conceptions as structured beliefs and normative judgments across four dimensions and derives a typology of inclusion-related barriers with governance conditions. Personalized and adaptive tools serve inclusion only when outputs stay transparent and contestable, high-stakes assessment stays with teachers, and privacy and bias safeguards are present. Caution can express duty of care rather than resistance. The paper reports no new empirical data.
 
 Inclusive learning is the **umbrella** concept; the pages below sit inside it, each answering a different question. They overlap but are not interchangeable — knowing which one a claim belongs to keeps the analysis precise:
 

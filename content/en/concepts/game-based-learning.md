@@ -1,7 +1,7 @@
 ---
 title: Game-Based Learning
 created: "2026-08-13T18:49:42-04:00"
-updated: "2026-12-21T12:19:14-05:00"
+updated: "2026-12-21T17:17:29-05:00"
 source_updated: "2026-12-09T12:40:00-05:00"
 type: concept
 pedagogy: [active-learning, game-based-learning, motivation, student-engagement]
@@ -9,7 +9,7 @@ technology: [educational-robotics]
 confidence: high
 reviewed_by: [editor]
 connected_concepts: [educational-robotics, student-engagement, motivation, self-determination-theory, active-learning, simulation, project-based-learning, computational-thinking, cs-education, pedagogy, virtual-and-augmented-reality]
-connected_articles: [karampa-students-game-designers-ai-literacy-2026, ai-game-based-learning-systematic-review-2026, game-based-gamified-robotics-education-review-2026, remind-robot-mediated-roleplay-antibullying-2026, motibo-digital-storytelling-robots-motivation-2026, bots-blocks-project-based-robotics-education-2026, white-wu-robotics-ai-education-2026, genai-motivation-engagement-2026, nasa-tlx-workload-gamified-ai-2026, arcs-motivational-ergonomics-gamified-ai-2026, xie-genai-mystery-game-legal-education-2026, hengsawat-ai-game-based-learning-computational-thinking-2026, kumar-picprompt-game-prompt-engineering-k12-2026, flor-unda-machine-learning-serious-games-review-2026, ashley-standards-to-simulation-genai-game-design-2026, du-conversational-ai-spoken-english-2026, yan-design-application-enhanced-serious-game-2026]
+connected_articles: [karampa-students-game-designers-ai-literacy-2026, ai-game-based-learning-systematic-review-2026, game-based-gamified-robotics-education-review-2026, remind-robot-mediated-roleplay-antibullying-2026, motibo-digital-storytelling-robots-motivation-2026, bots-blocks-project-based-robotics-education-2026, white-wu-robotics-ai-education-2026, genai-motivation-engagement-2026, nasa-tlx-workload-gamified-ai-2026, arcs-motivational-ergonomics-gamified-ai-2026, xie-genai-mystery-game-legal-education-2026, hengsawat-ai-game-based-learning-computational-thinking-2026, kumar-picprompt-game-prompt-engineering-k12-2026, flor-unda-machine-learning-serious-games-review-2026, ashley-standards-to-simulation-genai-game-design-2026, du-conversational-ai-spoken-english-2026, yan-design-application-enhanced-serious-game-2026, huang-gamified-movement-assessment-feedback-university-2026]
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
     role: revision
@@ -24,6 +24,10 @@ ai_assist:
     date: "2026-12-20"
     agent: hermes-agent
   - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-21"
+    agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1017
     role: revision
     date: "2026-12-21"
     agent: hermes-agent
@@ -72,6 +76,8 @@ A guessing round can teach what writing a prompt alone does not. [[kumar-picprom
 - **The game layer is rarely isolated.** A structured review of gamified and technology-mediated speaking practice found only seven of 42 primary studies used explicit game elements or complete games, and 32 tested AI, VR or speech-recognition tools with no game elements. None of the AI or VR studies separated game mechanics from the rest of the treatment ([[du-conversational-ai-spoken-english-2026|Du et al., 2026]]).
 
 ## Gamification
+
+Adding game elements to AI movement assessment may improve both skills and engagement in physical education. [[huang-gamified-movement-assessment-feedback-university-2026|Huang et al. (2026)]] compared 80 students in two intact yogism classes at a Taiwanese university; one class used a gamified pose-estimation system with levels, points, leaderboards and badges, the other the same assessment without games. The gamified class scored higher on a judged movement-skills posttest, showed higher measured engagement, and took tests and checked results more often. The sample is small and assigned by class, and no motivation measure tested the ARCS mechanism.
 
 **Gamification** is the application of game-design elements (points, badges, levels, leaderboards, challenges, progress bars) to non-game contexts to motivate and engage users. Unlike game-based learning — where learning happens *through* a game — gamification layers game mechanics onto an existing learning activity without turning it into a full game. It is used in education to boost motivation, [[student-engagement|student engagement]], and persistence, and is widely applied in formal classroom settings.
 

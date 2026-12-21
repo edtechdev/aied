@@ -7,7 +7,7 @@
 > **Scope of this file:** it lists work in progress only — articles whose full text is still being sought, and pages waiting on a source before their practice and limitations sections can be written. Candidates appear here only while they are being pursued, and no outcome is recorded; items judged unsuitable for the knowledge base are tracked outside this repository.
 
 **Last updated:** 2026-12-20
-**Total backlog:** 7 articles awaiting a full text · 156 candidates ranked for a later run · 52 truncated source texts awaiting PDFs · 19 pages awaiting a full text before their practice and limitations sections can be written
+**Total backlog:** 7 articles awaiting a full text · 146 candidates ranked for a later run · 52 truncated source texts awaiting PDFs · 19 pages awaiting a full text before their practice and limitations sections can be written
 
 ## Awaiting full text
 
@@ -61,7 +61,7 @@ In-scope candidates from the 2026-12-18..21 scan ranked worth ingesting but beyo
 
 ## Ranked for a later run — 2026-12-20 (open-access scan)
 
-Open-access candidates from the 2026-12-20 scan, screened against the wiki and the existing backlog. All 163 candidates are queued here; no per-run cap limits how many may be added to the backlog.
+Open-access candidates from the 2026-12-20 scan, screened against the wiki and the existing backlog. All 153 candidates are queued here; no per-run cap limits how many may be added to the backlog.
 
 - [Emotion-related responses in VR classroom simulations: An AI-based analysis of preservice teachers’ conflict management](https://doi.org/10.1007/s10639-026-14140-8) — DOI: 10.1007/s10639-026-14140-8
 - [Beyond AI Literacy: Exploring Pre-Service Teachers’ Pedagogical and Ethical Reasoning in Generative AI Integration in Education](https://doi.org/10.1177/07356331261479569) — DOI: 10.1177/07356331261479569
@@ -89,16 +89,6 @@ Open-access candidates from the 2026-12-20 scan, screened against the wiki and t
 - [Bridging the gap: Factors influencing AI adoption in higher education institutions in Bangladesh](https://doi.org/10.58459/rptel.2027.22006) — DOI: 10.58459/rptel.2027.22006
 - [Optimizing learning productivity: Personalized recommendations for habit-building through learning analytics](https://doi.org/10.58459/rptel.2026.21045) — DOI: 10.58459/rptel.2026.21045
 - [Co-pilots in problem solving: A qualitative inquiry into AI-assisted learning in mathematics](https://doi.org/10.58459/rptel.2026.21047) — DOI: 10.58459/rptel.2026.21047
-- [Antecedents and Effects of ChatGPT Usage: Insights into Awareness, Ethics, and Plagiarism Risks](https://doi.org/10.55982/openpraxis.18.1.913) — DOI: 10.55982/openpraxis.18.1.913
-- [A gamified AI movement assessment and feedback approach for university students in physical education: Effects on movement skills, learning engagement, and behavioral patterns](https://doi.org/10.1007/s10639-026-13911-7) — DOI: 10.1007/s10639-026-13911-7
-- [Chatting with an LLM-based AI elicits affective and cognitive processes in education for sustainable development](https://doi.org/10.1038/s41598-026-39317-6) — DOI: 10.1038/s41598-026-39317-6
-- [Modeling behavioral intention toward generative AI use in higher education English language teaching](https://doi.org/10.3389/feduc.2026.1743380) — DOI: 10.3389/feduc.2026.1743380
-- [Impact of AI-assisted microlearning on student engagement in an online environment in higher education](https://doi.org/10.3389/feduc.2026.1766032) — DOI: 10.3389/feduc.2026.1766032
-- [Teachers’ conceptions of AI for inclusive mathematics learning: a conceptual analysis](https://doi.org/10.3389/feduc.2026.1778339) — DOI: 10.3389/feduc.2026.1778339
-- [Factors influencing students’ intentions to continue learning in AI-assisted painting courses](https://doi.org/10.1038/s41598-026-40663-8) — DOI: 10.1038/s41598-026-40663-8
-- [AI-enhanced informal digital learning of English: Effects on EFL students’ cognitive, non-cognitive and oral proficiency skills](https://doi.org/10.14742/ajet.10506) — DOI: 10.14742/ajet.10506
-- [Transforming higher education through AI-enriched tools: an open innovation approach](https://doi.org/10.3389/feduc.2026.1766004) — DOI: 10.3389/feduc.2026.1766004
-- [Explainable AI in education: integrating educational domain knowledge into the deep learning model for improved student performance prediction](https://doi.org/10.1038/s41598-026-40538-y) — DOI: 10.1038/s41598-026-40538-y
 - [“A supplement, not a substitute” - relational experiences of neurodiverse graduate students with an AI Virtual Mentor](https://doi.org/10.3389/feduc.2026.1769327) — DOI: 10.3389/feduc.2026.1769327
 - [Model-based support for teaching practice and self-efficacy in artificial intelligence-enhanced virtual reality teaching simulation](https://doi.org/10.1007/s11423-026-10592-4) — DOI: 10.1007/s11423-026-10592-4
 - [Artificial intelligence as a catalyst for transformative assessment: designing teacher literacy at the crossroads of ethics, pedagogy, and human relationships](https://doi.org/10.3389/feduc.2026.1760626) — DOI: 10.3389/feduc.2026.1760626

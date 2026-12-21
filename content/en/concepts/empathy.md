@@ -1,7 +1,7 @@
 ---
 title: Empathy
 created: "2026-11-10T21:10:00-05:00"
-updated: "2026-12-21T16:42:32-05:00"
+updated: "2026-12-21T17:17:29-05:00"
 type: concept
 foundations: [ai-literacy]
 pedagogy: [professional-training, experiential-learning, social-emotional-learning]
@@ -34,7 +34,7 @@ ai_assist:
     date: "2026-12-21"
     agent: hermes-agent
 connected_concepts: [affective-tutoring, affective-computing, social-emotional-learning, professional-training, simulation, medical-education, nursing-education, sensor-and-gaze-analytics, assessment-validity, self-report-measures, human-ai-collaboration, ai-sycophancy, pedagogical-safety, well-being, arts-and-media-education]
-connected_articles: [zwolinski-teaching-empathy-real-virtual-ai-2026, nissan-nursing-empathy-computer-vision-2026, muller-role-prompted-gpt-empathetic-communication-2026, ismail-affective-domain-ai-healthcare-review-2026, lim-ai-wearables-environmental-empathy-2024, shastry-gray-empathy-offloading-2026, ai-empathy-scale-psychometric-evaluation-2026, empathy-coaching-chatbot, wang-teacher-student-centered-agents-physics-2026, akbaba-nursing-ai-experiences-tam-2026, wu-ai-empathetic-communication-learning-2026, carlo-complexities-gaps-risks-simulating-empathy-2026, borg-self-experienced-empathetic-behaviour-patterns-2026]
+connected_articles: [zwolinski-teaching-empathy-real-virtual-ai-2026, nissan-nursing-empathy-computer-vision-2026, muller-role-prompted-gpt-empathetic-communication-2026, ismail-affective-domain-ai-healthcare-review-2026, lim-ai-wearables-environmental-empathy-2024, shastry-gray-empathy-offloading-2026, ai-empathy-scale-psychometric-evaluation-2026, empathy-coaching-chatbot, wang-teacher-student-centered-agents-physics-2026, akbaba-nursing-ai-experiences-tam-2026, wu-ai-empathetic-communication-learning-2026, carlo-complexities-gaps-risks-simulating-empathy-2026, borg-self-experienced-empathetic-behaviour-patterns-2026, spangenberger-chatting-llm-elicits-affective-cognitive-2026]
 ---
 
 > **Empathy** — the capacity to understand another person's perspective and to share in their feeling, together with the impulse to respond helpfully and the skill to act on that understanding with care.
@@ -83,6 +83,8 @@ The algorithms told a more interesting story. Physical-contact detection agreed 
 [[self-report-measures|Self-report scales]] occupy the other end. The AI Empathy Scale for Generative AI Interaction treats empathy as a human disposition expressed during AI use and asks respondents about their own cognitive, affective and motivational responses; its preliminary factor structure did not reproduce the intended six dimensions ([[ai-empathy-scale-psychometric-evaluation-2026|Kang et al., 2026]]). A disposition questionnaire and a behavioral observation are not interchangeable, and neither substitutes for patient ratings of whether the encounter felt caring.
 
 ## Can AI rehearse empathy?
+
+An empathic chatbot persona can elicit stronger empathy, compassion and distress than a compassionate one, but not more knowledge. [[spangenberger-chatting-llm-elicits-affective-cognitive-2026|Spangenberger et al. (2026)]] randomly assigned 122 teacher-education students in Germany to an empathic tree persona, a compassionate tree persona, or the same text. Both chat conditions raised empathy more than reading; all groups gained knowledge equally, and reflection differences appeared only after excluding outliers. The intervention was one chat of 5 to 10 minutes on a single topic, with one model and self-reported affect.
 
 Embodied social robots may elicit more self-reported empathy than screen-based virtual patients. [[borg-self-experienced-empathetic-behaviour-patterns-2026|Borg et al. (2026)]] interviewed 23 sixth-semester medical students at Karolinska Institutet after practicing cases on an LLM-driven social robot and a text-based virtual case, then compared ratings across a larger cohort. Students described greater empathetic engagement with the robot through voice, face, gaze, turn-taking and adaptive dialogue. Preference is not skill: the study used self-report without a validated empathy scale or behavioral coding, and one site and specialty bound the evidence.
 

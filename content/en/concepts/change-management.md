@@ -1,7 +1,7 @@
 ---
 title: Change Management
 created: "2026-08-29T12:55:12-04:00"
-updated: "2026-12-21T11:47:47-05:00"
+updated: "2026-12-21T17:17:29-05:00"
 type: concept
 foundations: [ai-education]
 connected_faqs: [institutional-ai-policy, faculty-development-ai]
@@ -29,10 +29,14 @@ ai_assist:
     role: revision
     date: "2026-12-21"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: revision
+    date: "2026-12-21"
+    agent: hermes-agent
 reviewed_by: [editor]
 connected_resources: [campus-ai-framework, institutional-ai-readiness-pack]
 connected_concepts: [governance, educational-policy-ai, educational-development, administrator, ai-literacy, equity-in-ai-education, technology-acceptance-model, academic-integrity, student-support-and-success]
-connected_articles: [ding-genai-colleague-teacher-depletion-2026, mata-sustaining-ai-enabled-student-support-2026, institutional-change-framework-ai, leveraging-complex-systems-leading-for-transformative-change, crompton-governing-genai-higher-ed-delphi-2026, baroudi-anticipatory-governance-ai-higher-ed-2026, ai-adaptation-gap-higher-education-2026, ai-uk-higher-education-policy-2026, alrahmi-org-drivers-ai-adoption-he-2026, adarkwah-genai-unesco-policy-2026, ai-digital-transformation-liberal-arts-lingnan-2026, beyond-the-algorithm-academic-developers-digital-mediators-2026, computing-assessment-genai-workshop-report-2026, instruction-partners-ai-in-action-learning-tour-2026, dot-framework-survey-2026, flipped-classroom-ai-assessment-math-2026, packard-thinking-partner-framework-adult-learners-2026, ndyali-ai-edtech-adoption-science-arts-2026, flogie-use-aspects-generative-artificial-intelligence-2026]
+connected_articles: [ding-genai-colleague-teacher-depletion-2026, mata-sustaining-ai-enabled-student-support-2026, institutional-change-framework-ai, leveraging-complex-systems-leading-for-transformative-change, crompton-governing-genai-higher-ed-delphi-2026, baroudi-anticipatory-governance-ai-higher-ed-2026, ai-adaptation-gap-higher-education-2026, ai-uk-higher-education-policy-2026, alrahmi-org-drivers-ai-adoption-he-2026, adarkwah-genai-unesco-policy-2026, ai-digital-transformation-liberal-arts-lingnan-2026, beyond-the-algorithm-academic-developers-digital-mediators-2026, computing-assessment-genai-workshop-report-2026, instruction-partners-ai-in-action-learning-tour-2026, dot-framework-survey-2026, flipped-classroom-ai-assessment-math-2026, packard-thinking-partner-framework-adult-learners-2026, ndyali-ai-edtech-adoption-science-arts-2026, flogie-use-aspects-generative-artificial-intelligence-2026, abolina-transforming-higher-education-enriched-tools-2026]
 ---
 
 > **Change management** — the deliberate set of processes, governance structures, and leadership practices through which [[higher-ed|higher education]] institutions plan, implement, and sustain the integration of AI into teaching, learning, and [[assessment|assessment]]. Because [[generative-ai|generative AI]] arrived as an "arrival technology" that entered classrooms before [[pedagogy|pedagogical]] evidence accumulated, change management in [[ai-education|AI education]] must support continuous adaptation under uncertainty rather than one-time adoption, balancing institutional stability with emergent innovation and shared governance across [[administrator|administrators]], [[teacher-role|faculty]], students, and [[educational-policy-ai|policymakers]].
@@ -55,6 +59,8 @@ A recurring obstacle to change is the gap between top-down policy intent and cla
 A published response to a nursing study makes the unit of analysis explicit: [[shankar-institutional-ecosystems-ai-nursing-2026|Shankar (2026)]] argues that a framework like [[tpack|TPACK]] captures individual educators and leaves the institution out of the model. Read through implementation science, adoption depends on four levels at once, the intervention, the inner organizational setting, the outer policy environment, and the individuals involved. The concrete proposal is to operationalize the Consolidated Framework for Implementation Research as a readiness checklist covering leadership engagement, available infrastructure and faculty capacity before any tool is adopted, which moves the question from who needs training to whether the organization is ready to deploy.
 
 ## Change management in AI education research
+
+Students and staff see value in AI-enriched tools but report only moderate confidence and thin guidance. [[abolina-transforming-higher-education-enriched-tools-2026|Abolina et al. (2026)]] used sequential mixed methods with 97 students and staff: a survey followed by focus groups, triangulated into a SWOT frame and a three-mechanism support model. Both groups saw potential in generative AI for structuring information, personalizing study and saving time, with staff slightly more positive. Focus groups added thin critical evaluation, sparse guidance and unclear governance. The single-institution sample and self-report limit generalization.
 
 School leaders are adopting generative AI first for administration. [[flogie-use-aspects-generative-artificial-intelligence-2026|Flogie et al. (2026)]] interviewed 25 Slovenian leaders in four focus groups and one individual interview across primary, secondary, and higher education. Leaders used ChatGPT and Copilot for routine documents while pedagogical use stayed limited and experimental. Five themes covered administrative efficiency, uneven AI literacy, ethics and privacy, cost and access barriers, and data-informed opportunities. Leaders wanted hands-on professional training and clearer governance under the EU AI Act; the study reports self-selected early adopters in one small system.
 

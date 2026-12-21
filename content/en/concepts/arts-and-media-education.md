@@ -1,7 +1,7 @@
 ---
 title: Arts and Media Education
 created: "2026-09-16T14:29:36-04:00"
-updated: "2026-12-20T16:53:24-05:00"
+updated: "2026-12-21T17:17:29-05:00"
 type: concept
 foundations: [design-thinking]
 pedagogy: [creativity, embodied-learning, project-based-learning]
@@ -12,7 +12,7 @@ audience: [instructors, learners, instructional designers, curriculum designers]
 level: [higher ed]
 reviewed_by: [editor]
 connected_concepts: [creativity, design-thinking, generative-ai, project-based-learning, embodied-learning, authentic-assessment, ai-literacy, equity-in-ai-education, virtual-and-augmented-reality, discipline-specific-aied, design-education, music-education, humanities-education]
-connected_articles: [project-based-digital-storytelling-art-design-2026, t2i-competence-paradox-2026, luminote-llm-vr-stage-lighting-education-2026, playing-bias-epistemic-games-text-to-image-2026, zhu-creative-agency-trust-genai-art-2026, chasanidou-ai-literacy-steam-review-2026, rustemova-integrating-pre-service-teacher-training-2026]
+connected_articles: [project-based-digital-storytelling-art-design-2026, t2i-competence-paradox-2026, luminote-llm-vr-stage-lighting-education-2026, playing-bias-epistemic-games-text-to-image-2026, zhu-creative-agency-trust-genai-art-2026, chasanidou-ai-literacy-steam-review-2026, rustemova-integrating-pre-service-teacher-training-2026, li-factors-influencing-students-intentions-continue-2026]
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1214
     role: revision
@@ -25,6 +25,10 @@ ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1214
     role: revision
     date: "2026-12-20"
+    agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: revision
+    date: "2026-12-21"
     agent: hermes-agent
 ---
 
@@ -59,6 +63,8 @@ Digital media production shows what a structured process can do. [[project-based
 Immersive environments provide the more favorable counter-case in vocational design. [[ai-ive-pbl-vocational-design-creativity-2026|Jin et al. (2027)]] implemented AI-IVE-PBL — [[project-based-learning|project-based learning]] inside an AI-enabled immersive [[virtual-and-augmented-reality|virtual environment]] with an [[agentic-ai|agent]] teaching assistant — in a first-year vocational interior design course, as a five-phase loop of discovery, envisioning, modeling, communication and refinement. In a 12-week two-group quasi-experiment (63 valid responses, 31 versus 32), the immersive-plus-agent condition scored higher on design ability (η²p = .138) and creative ability (η²p = .111) under ANCOVA with pretest as covariate. It also lifted cognitive (d = 0.90) and behavioral (d = 0.75) [[student-engagement|engagement]], [[motivation|motivation]] (d = 0.74) and satisfaction (d = 0.69) while lowering reported [[cognitive-load-theory|cognitive load]] (d = −0.52). Innovative thinking and affective engagement moved in the expected direction without reaching significance. All outcomes were [[self-report-measures|self-report]], with no performance artifacts or expert ratings, which is why the authors contrast their result with the architectural studio study above.
 
 ## Craft, Skill and the Assessment of Creative Work
+
+Self-efficacy and attitude, not perceived usefulness, sustain continuation in AI-assisted painting courses. [[li-factors-influencing-students-intentions-continue-2026|Li et al. (2026)]] surveyed 365 art and design majors at four universities in China after an AI-assisted painting course using Jimeng AI, and analyzed structural equation modeling with fuzzy-set qualitative comparative analysis. Attitude, performance expectancy and perceived coolness predicted behavioral intention, with anxiety negative; self-efficacy carried the largest path to continuance intention, while effort expectancy and perceived usefulness were null on average. Configurations showed effort expectancy mattered alongside other conditions. The design is cross-sectional and self-reported.
 
 The craft question appears in several forms, and the sources disagree about how worried to be. [[genai-architecture-education|Kapsalis (2026)]] reports a levelling mechanism at entry level: students who described themselves as weak at drawing found the tool opened access to visual expression without removing the need for judgment. Against that, [[ai-interior-design-malaysia-2026|Syed Abdul Rahman (2026)]] warns that uncritical adoption risks graduates without foundational spatial reasoning, material knowledge or independent [[critical-thinking|critical evaluation]], and names the prevention of [[deskilling|deskilling]] among early-career practitioners as a core [[regulation|regulatory]] concern. The disagreement is partly about sequencing: both favor technical foundations before generative exploration.
 
