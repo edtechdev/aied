@@ -1,7 +1,7 @@
 ---
 title: Ethics
 created: "2026-08-09T10:44:35-04:00"
-updated: "2026-12-20T12:14:58-05:00"
+updated: "2026-12-21T16:42:32-05:00"
 connected_faqs: [equity-ethics-pedagogical-safety-research, institutional-ai-policy]
 type: concept
 foundations: [ai-literacy]
@@ -11,7 +11,7 @@ institutions: [governance, regulation]
 assessment: [academic-integrity]
 reviewed_by: [editor]
 connected_concepts: [business-education, equity-in-ai-education, privacy, bias-mitigation, regulation, pedagogical-safety, academic-integrity, ai-use-disclosure, governance, ai-literacy, cognitive-offloading, teacher-role, teacher-education, chemistry-education, biology-education, civic-and-political-education]
-connected_articles: [adarkwah-genai-unesco-policy-2026, agarwal-ethical-values-norms-aied-2026, ai-ethics-bibliometric-2026, ai-ethics-education-public-discourse, alharbi-ethical-genai-eap-2026, alsuhaymi-sustainable-education-ai-digitalization-2026, ayanwale-ethical-engagement-ai-growth-modeling-2026, bilgic-sever-ethical-dimensions-ai-higher-ed-2026, chang-should-i-tell-my-teacher-ai-disclosure-2026, cost-of-ethics-crisis-cs-ethics-education, daoism-ai-education-philosophy-2026, ethical-ai-higher-ed-game-theory, ethical-conditions-llm-exam-preparation-2026, ethical-use-ai-engineering-education-review-2026, ethically-mediated-ai-tpack-china-2026, ethics-education-meta-analysis-moral-outcomes-2026, fekete-ethical-ai-literacy-gaps-2026, genai-higher-ed-agency-responsibility-discourse-2026, gillette-partnership-ethics-genai-higher-education-2026, gonsalves-student-non-compliance-ai-declarations-2025, hazra-safetutors-pedagogical-safety-2026, learning-analytics-to-educational-interventions-2026, licardo-students-ethical-challenges-genai-2026, longitudinal-ai-usage-ethics-policy-teacher-education-2026, luo-eaton-ai-student-feedback-ethics-2026, mu-ai-competence-ethical-awareness-anxiety-2026, pal-ethically-aware-learning-ai-classroom-2026, qi-information-ethics-ai-judgment-2026, raffaghelli-situated-ai-ethics-2026, vetter-hidden-cost-disclosure-genai-2026, tettegah-lived-affective-ethical-ai-2026, tettegah-beets-responsible-ai-2026, chinoracky-ethical-genai-university-educators-slovakia-2026]
+connected_articles: [adarkwah-genai-unesco-policy-2026, agarwal-ethical-values-norms-aied-2026, ai-ethics-bibliometric-2026, ai-ethics-education-public-discourse, alharbi-ethical-genai-eap-2026, alsuhaymi-sustainable-education-ai-digitalization-2026, ayanwale-ethical-engagement-ai-growth-modeling-2026, bilgic-sever-ethical-dimensions-ai-higher-ed-2026, chang-should-i-tell-my-teacher-ai-disclosure-2026, cost-of-ethics-crisis-cs-ethics-education, daoism-ai-education-philosophy-2026, ethical-ai-higher-ed-game-theory, ethical-conditions-llm-exam-preparation-2026, ethical-use-ai-engineering-education-review-2026, ethically-mediated-ai-tpack-china-2026, ethics-education-meta-analysis-moral-outcomes-2026, fekete-ethical-ai-literacy-gaps-2026, genai-higher-ed-agency-responsibility-discourse-2026, gillette-partnership-ethics-genai-higher-education-2026, gonsalves-student-non-compliance-ai-declarations-2025, hazra-safetutors-pedagogical-safety-2026, learning-analytics-to-educational-interventions-2026, licardo-students-ethical-challenges-genai-2026, longitudinal-ai-usage-ethics-policy-teacher-education-2026, luo-eaton-ai-student-feedback-ethics-2026, mu-ai-competence-ethical-awareness-anxiety-2026, pal-ethically-aware-learning-ai-classroom-2026, qi-information-ethics-ai-judgment-2026, raffaghelli-situated-ai-ethics-2026, vetter-hidden-cost-disclosure-genai-2026, tettegah-lived-affective-ethical-ai-2026, tettegah-beets-responsible-ai-2026, chinoracky-ethical-genai-university-educators-slovakia-2026, demir-construction-validation-ethics-scale-language-2026]
 connected_notebooks:
   - title: "Ethics"
     url: https://notebooklm.link.google/7YQF3FxFIQMa
@@ -36,6 +36,10 @@ ai_assist:
     role: revision
     date: "2026-12-20"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: revision
+    date: "2026-12-21"
+    agent: hermes-agent
 ---
 
 > **Ethics** — the moral principles governing the design, deployment, and use of AI in educational contexts. [[ai-education|AI education]] ethics spans [[privacy|data privacy]], algorithmic fairness, transparency, accountability, and the broader question of what AI should and should not do in learning environments. It is the normative foundation for the other AI-education concerns — [[equity-in-ai-education|equity]], [[bias-mitigation|bias mitigation]], [[academic-integrity|academic integrity]], [[governance|governance]], and [[pedagogical-safety|pedagogical safety]] — and the field is increasingly moving from abstract principle lists toward situated, context-sensitive, and institutionally-supported ethical practice.
@@ -56,6 +60,8 @@ Ethics is the normative backbone of AI in education: every AI tool, policy, and 
 
 ## Core ethical dimensions
 - **Ethics as productive, not only restrictive.** [[learning-analytics-genai-learning-design|Rienties, Divjak, and Law (2026)]] conclude that ethical fitness and trustworthiness are constitutive of educational quality — ethical fitness predicts technical-artistic balance in creative work, so ethics is a design variable rather than a final compliance stage.
+
+Ethical awareness among language researchers can be measured, but the construct may not separate privacy from responsibility. [[demir-construction-validation-ethics-scale-language-2026|Demir and Aydın (2026)]] developed the AI-EARS with six independent samples of language researchers, using interviews, expert review, exploratory factor analysis and confirmatory factor analysis. The exploratory analysis supported two dimensions, ethical awareness and responsibility plus privacy and consent, but privacy did not survive confirmation, leaving five items on one factor with strong internal consistency. Correlations with an academic-integrity measure and a short-interval retest supported the scale. All data were self-reported by language researchers.
 
 - **Fairness and bias:** [[bias-mitigation|bias mitigation]] and [[equity-in-ai-education|equity]] research address whether AI systems treat all learners fairly. [[ai-scoring-language-bias-physics|Language bias]] and [[bias-mitigation|bias mitigation]] studies document real-world inequities, and [[marked-pedagogies-linguistic-bias-writing-feedback|writing-feedback research]] shows that personalizing [[ai-feedback-quality|AI feedback]] with student attributes can itself become a bias vector.
 - **Privacy and consent:** [[privacy|privacy]] research examines data collection, student surveillance, and the power imbalance between institutions and learners — a constraint that grows sharper as analytics become more granular and AI-driven.

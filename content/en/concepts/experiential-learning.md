@@ -1,14 +1,14 @@
 ---
 title: Experiential Learning
 created: "2026-08-13T18:49:42-04:00"
-updated: "2026-12-20T17:40:34-05:00"
+updated: "2026-12-21T16:42:32-05:00"
 type: concept
 pedagogy: [active-learning, embodied-learning, experiential-learning, project-based-learning]
 level: [higher ed]
 confidence: high
 reviewed_by: [editor]
 connected_concepts: [active-learning, project-based-learning, embodied-learning, simulation, educational-robotics, higher-ed, learning-theories, pedagogy, virtual-and-augmented-reality, reflection]
-connected_articles: [zwolinski-teaching-empathy-real-virtual-ai-2026, genai-counter-learner-groupthink-2025, workforce-readiness-smart-manufacturing-wrl-2026, zhu-e3-hot-embodied-intelligence-sustainable-learning, genai-cybersecurity-ocr-multimodal-instruction-2025, bots-blocks-project-based-robotics-education-2026, edusim-llm-robotic-simulation-education-2026, white-wu-robotics-ai-education-2026, ai-lms-middle-school-longitudinal, li-ai-science-situated-learning-teachers-2025, ai-personas-fieldwork-experiential-learning-2026, hands-on-learning-necessity-age-of-ai-review-2026, shi-genai-experiential-learning-management-education-2026, gelli-experiential-language-learning-2026, li-ahmad-ai-virtual-lab-flipped-physics-2026, metacognitive-awareness-experiential-vs-instructional, yusuf-service-learning-mapping-2026, mahfouz-experience-human-assessing-credentialing-lived-2026]
+connected_articles: [zwolinski-teaching-empathy-real-virtual-ai-2026, genai-counter-learner-groupthink-2025, workforce-readiness-smart-manufacturing-wrl-2026, zhu-e3-hot-embodied-intelligence-sustainable-learning, genai-cybersecurity-ocr-multimodal-instruction-2025, bots-blocks-project-based-robotics-education-2026, edusim-llm-robotic-simulation-education-2026, white-wu-robotics-ai-education-2026, ai-lms-middle-school-longitudinal, li-ai-science-situated-learning-teachers-2025, ai-personas-fieldwork-experiential-learning-2026, hands-on-learning-necessity-age-of-ai-review-2026, shi-genai-experiential-learning-management-education-2026, gelli-experiential-language-learning-2026, li-ahmad-ai-virtual-lab-flipped-physics-2026, metacognitive-awareness-experiential-vs-instructional, yusuf-service-learning-mapping-2026, mahfouz-experience-human-assessing-credentialing-lived-2026, yotov-education-learners-eyes-practical-experience-2026]
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1214
     role: revision
@@ -17,6 +17,10 @@ ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1214
     role: revision
     date: "2026-12-20"
+    agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: revision
+    date: "2026-12-21"
     agent: hermes-agent
 ---
 
@@ -36,6 +40,8 @@ Experiential learning is closely related to [[active-learning|active learning]],
 [[mahfouz-experience-human-assessing-credentialing-lived-2026|Mahfouz et al. (2026)]] take experiential learning into credentialing: LivedX turns narratives of lived experience into evidence of competence using a taxonomy that joins social-emotional, employability and lifelong-learning frameworks, with an NLP engine mapping passages to codes and trained reviewers confirming or rejecting each mapping before a credential is issued. In validation across roughly 3,000 learner narratives, annotator agreement rose from moderate to strong after calibration and the hierarchical classifier aligned with human coding better than baselines, while the authors report no usability testing with learners or employers and thin subgroup representation.
 
 ## How experiential learning appears in the research
+
+Awareness of AI tracks confidence, but practice tracks attitudes. [[yotov-education-learners-eyes-practical-experience-2026|Yotov et al. (2026)]] surveyed 138 technology students in two faculties and combined descriptive statistics with neural networks. Awareness correlated with confidence and self-study use, while practical experience correlated with perceived benefits. About a third rated risks high, led by dishonest assessment use, reduced critical thinking and data security. The authors argue that AI literacy alone shifts little and that guided hands-on practice is the stronger lever. A cross-sectional survey in one university limits causal claims.
 
 - **Emergency substitution, with a [[rubrics|rubric]] for how far it gets you.** [[ai-personas-fieldwork-experiential-learning-2026|Elhajj et al. (2026)]] document a substitution forced by the 2024 conflict in Lebanon: students in a graduate Experiential Learning course at the American University of Beirut, unable to reach communities for needs assessments, interviewed ChatGPT-generated stakeholder personas instead. Two raters scored all ten group prompts and found the split instructive — alignment with educational goals (mean 5.00) and diversity of perspectives (4.90) were strong, while authenticity and realism (4.38) and especially group dynamics and coherence (3.80, with one 30-persona focus group collapsing into sequential interviews) and limitations and gaps (3.20) were weak, the. Last because emotional flatness, absent contradiction and thin cultural specificity recurred in every context. The authors' conclusion is a boundary rather than a verdict: personas work as rehearsal and as a stopgap where access is impossible or unsafe, but not where emotional complexity, cultural specificity and interpersonal dynamics *are* the learning objective. Their mitigation is structural — pair simulated role-play with real interviews so students can compare, and train students to interrogate persona output for bias and generalization instead of treating it as field evidence.
 

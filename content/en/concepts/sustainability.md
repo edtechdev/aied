@@ -1,7 +1,7 @@
 ---
 title: Sustainability
 created: "2026-08-28T14:40:00-04:00"
-updated: "2026-12-21T12:58:12-05:00"
+updated: "2026-12-21T16:42:32-05:00"
 connected_podcasts: [learnification-trap]
 connected_videos: [critiques-of-ai-in-education]
 connected_resources: [learn-with-ai]
@@ -15,7 +15,7 @@ confidence: high
 institutions: [educational-policy-ai, governance]
 reviewed_by: [editor]
 connected_concepts: [ethics, governance, ai-education, higher-ed, k-12, teacher-education, teacher-role, learning-design, engineering-education, critical-thinking, cognitive-offloading, agency, open-source, critiques-of-ai-in-education]
-connected_articles: [lim-ai-wearables-environmental-empathy-2024, gillette-partnership-ethics-genai-higher-education-2026, daniel-ai-sustainability-scoping-review-2026, alsuhaymi-sustainable-education-ai-digitalization-2026, liu-ai-sustainable-engineering-education-2026, riandi-teacher-ai-green-energy-education-2026, talebzadeh-ai-green-education-2026, shen-sustainable-ai-knowledge-base-cs-education-2026, llm-environmental-impact-student-usage-2026, zhu-e3-hot-embodied-intelligence-sustainable-learning, komodromos-generative-ai-pedagogical-sustainability-2026, de-koning-greening-genai-higher-education-2026]
+connected_articles: [lim-ai-wearables-environmental-empathy-2024, gillette-partnership-ethics-genai-higher-education-2026, daniel-ai-sustainability-scoping-review-2026, alsuhaymi-sustainable-education-ai-digitalization-2026, liu-ai-sustainable-engineering-education-2026, riandi-teacher-ai-green-energy-education-2026, talebzadeh-ai-green-education-2026, shen-sustainable-ai-knowledge-base-cs-education-2026, llm-environmental-impact-student-usage-2026, zhu-e3-hot-embodied-intelligence-sustainable-learning, komodromos-generative-ai-pedagogical-sustainability-2026, de-koning-greening-genai-higher-education-2026, alqurni-sustainable-adoption-artificial-intelligence-metaverse-2026]
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1214
     role: revision
@@ -26,6 +26,10 @@ ai_assist:
     date: "2026-12-20"
     agent: hermes-agent
   - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-21"
+    agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1017
     role: revision
     date: "2026-12-21"
     agent: hermes-agent
@@ -66,6 +70,8 @@ A growing body of work treats AI as a tool *for* [[environmental-education|susta
 Evidence for the affective route is thinner than the framing. In a small demonstration, generative-filled images of a polluted landscape produced about twice the electrodermal arousal of a real photograph, while [[empathy|empathy]] and stewardship went unmeasured ([[lim-ai-wearables-environmental-empathy-2024|Lim et al., 2024]]).
 
 ## Making AI itself sustainable
+
+Durable AI adoption may depend more on social conditions than environmental efficiency. [[alqurni-sustainable-adoption-artificial-intelligence-metaverse-2026|Alqurni (2026)]] modeled ten constructs combining AI and Metaverse use in higher education with environmental, social and governance concerns, surveying university students in Saudi Arabia and estimating partial least squares. Inclusive access and faculty readiness raised student acceptance, which mediated links to sustainable adoption; environmental efficiency had a modest direct association, while ethical use showed none. The model is cross-sectional and self-reported, so durability is inferred rather than observed.
 
 The second pathway concerns AI's own footprint in educational settings:
 

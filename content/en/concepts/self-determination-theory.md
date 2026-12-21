@@ -1,7 +1,7 @@
 ---
 title: Self-Determination Theory
 created: "2026-08-10T17:38:45-04:00"
-updated: "2026-12-21T05:53:09-05:00"
+updated: "2026-12-21T16:42:32-05:00"
 type: concept
 foundations: [ai-education, teacher-ai-competency]
 pedagogy: [motivation, self-determination-theory]
@@ -30,8 +30,12 @@ ai_assist:
     role: revision
     date: "2026-12-21"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: revision
+    date: "2026-12-21"
+    agent: hermes-agent
 connected_concepts: [motivation, student-experience, affective-computing, affective-tutoring, self-regulated-learning, teacher-ai-competency, educational-development, professional-training, cognitive-offloading, student-engagement, ai-education, learning-theories]
-connected_articles: [family-school-autonomy-support-genai-2026, dual-ai-learning-pathways-sdt-2026, reclaiming-epistemic-agency-co-agency-2026, claassen-learning-analytics-genai-learning-design-2026, teacher-education-ai-literacy-sdt-2026, students-engagement-with-generative-ai-in-academic-learning-a-self-determination, ai-availability-student-motivation, chatgpt-english-language-learning-malaysia, watanabe-dialogue-format-learner-characteristics-2026, liang-ai-learning-motivation-sdt-2026, student-motivation-need-satisfaction-genai-sdt-2026, genai-learning-engagement-medical-undergraduates-2026, teacher-ai-collaboration-work-engagement-2026, bassner-performance-learning-dissociation-ai-programming-2026, schweder-motivational-organization-ai-writing-sdt-2026, pan-generative-ai-student-motivation-sdt-review-2026, kaya-ssrl-sdt-chatgpt-mathematical-modeling-2026, liu-ai-autonomy-support-agency-crowding-out-2026, hoang-empowering-student-learning-generative-self-2026]
+connected_articles: [family-school-autonomy-support-genai-2026, dual-ai-learning-pathways-sdt-2026, reclaiming-epistemic-agency-co-agency-2026, claassen-learning-analytics-genai-learning-design-2026, teacher-education-ai-literacy-sdt-2026, students-engagement-with-generative-ai-in-academic-learning-a-self-determination, ai-availability-student-motivation, chatgpt-english-language-learning-malaysia, watanabe-dialogue-format-learner-characteristics-2026, liang-ai-learning-motivation-sdt-2026, student-motivation-need-satisfaction-genai-sdt-2026, genai-learning-engagement-medical-undergraduates-2026, teacher-ai-collaboration-work-engagement-2026, bassner-performance-learning-dissociation-ai-programming-2026, schweder-motivational-organization-ai-writing-sdt-2026, pan-generative-ai-student-motivation-sdt-review-2026, kaya-ssrl-sdt-chatgpt-mathematical-modeling-2026, liu-ai-autonomy-support-agency-crowding-out-2026, hoang-empowering-student-learning-generative-self-2026, susanto-usefulness-motivation-tam-sdt-adoption-2026]
 
 ---
 
@@ -88,6 +92,8 @@ A co-agency framework bounds SDT's reach in AI-mediated education: it changes th
 **Autonomy support as the frame for children's GenAI use.** [[family-school-autonomy-support-genai-2026|Fan, Li, and Zhang (2026)]] relocate the question of responsible use from restriction to need support, arguing that the distinction that matters is whether adults around a child support autonomy rather than control it, and distinguishing dependent from autonomous [[cognitive-offloading|cognitive offloading]] within SDT terms. Dependent offloading transfers [[agency|agency]] and lowers intrinsic motivation; autonomous offloading [[scaffolding|scaffolds]] while the learner retains epistemic control. Two features of the review are directly relevant to SDT application: it insists that autonomy support is not permissiveness, and it treats the family-school coordination that current guidance assumes as an untested hypothesis, formalizing additive, synergistic and compensatory versions that only a factorial trial contrasting family-only, school-only, coordinated and usual-practice guidance could discriminate.
 
 ## Connections to related concepts
+
+Perceived usefulness, not ease of use, drove ChatGPT adoption in a small Brunei sample. [[susanto-usefulness-motivation-tam-sdt-adoption-2026|Susanto et al. (2026)]] surveyed 104 higher education students and estimated a model combining TAM and self-determination theory. Perceived usefulness was the stronger predictor of use; ease of use was weaker and not conventionally significant. Use predicted higher learning motivation, but use was not significantly associated with problematic internet use. Convenience sampling, n=104, cross-sectional self-report and two dropped items limit the model.
 
 SDT connects directly to [[motivation|motivation]] as its parent construct, to [[affective-computing|affective computing]] and [[affective-tutoring|affective tutoring]] for emotion-aware AI design, and to [[student-experience|student experience]] for how learners experience AI-mediated environments. The theory's emphasis on autonomy connects to [[self-regulated-learning|self-regulated learning]], while its competence dimension connects to [[cen-self-efficacy-favorability-2026|Cen et al. (2026)]] and [[teacher-ai-competency|teacher AI competency]]. SDT is particularly relevant to [[professional-training|professional training]] and [[educational-development|educational development]] because need-supportive design is a transferable principle for preparing educators to use AI.
 

@@ -1,7 +1,7 @@
 ---
 title: "Legal Education"
 created: "2026-09-18T05:10:00-04:00"
-updated: "2026-12-21T03:47:42-05:00"
+updated: "2026-12-21T16:42:32-05:00"
 type: concept
 foundations: [critical-thinking, reducing-ai-misuse]
 pedagogy: [career-development-and-readiness, experiential-learning, professional-training, socratic-method]
@@ -16,7 +16,7 @@ page_kind: [synthesis]
 confidence: medium
 reviewed_by: [editor]
 connected_concepts: [academic-integrity, assessment-validity, authentic-assessment, ai-use-disclosure, governance, educational-policy-ai, critical-thinking, case-based-learning, socratic-method, experiential-learning, professional-training, career-development-and-readiness, ai-literacy, hallucination-risk, legal-issues-and-risks]
-connected_articles: [lorteau-sarro-ai-legal-education-2025, gutowski-hurley-genai-policy-legal-education-2025, llm-turing-test-italian-legal-exams-2026, tuo-armada-multi-agent-debate-overreliance-2026, xie-genai-mystery-game-legal-education-2026, hargreaves-vibe-coding-simulated-legal-client-2026, abdou-ai-quality-legal-education-uae-2026, liu-enhanced-legal-pedagogy-generative-integration-2026]
+connected_articles: [lorteau-sarro-ai-legal-education-2025, gutowski-hurley-genai-policy-legal-education-2025, llm-turing-test-italian-legal-exams-2026, tuo-armada-multi-agent-debate-overreliance-2026, xie-genai-mystery-game-legal-education-2026, hargreaves-vibe-coding-simulated-legal-client-2026, abdou-ai-quality-legal-education-uae-2026, liu-enhanced-legal-pedagogy-generative-integration-2026, liu-performance-chatgpt-deepseek-health-law-2026]
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
     role: revision
@@ -31,6 +31,10 @@ ai_assist:
     date: "2026-12-20"
     agent: hermes-agent
   - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-21"
+    agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1017
     role: revision
     date: "2026-12-21"
     agent: hermes-agent
@@ -58,6 +62,8 @@ A semester-long property law case extends the empirical base beyond an isolated 
 Abdou et al. (2026) argue that AI can improve legal education only if curricula, faculty development and ethical standards are redesigned around independent legal reasoning and academic integrity ([[abdou-ai-quality-legal-education-uae-2026|Abdou et al., 2026]]).
 
 ## How AI appears in legal education
+
+Jurisdiction-specific licensing questions can separate models trained on Chinese legal and examination corpora. [[liu-performance-chatgpt-deepseek-health-law-2026|Liu et al. (2026)]] compared DeepSeek-R1 with ChatGPT-o1 on health law items from the Chinese National Medical Licensing Examination, using identical English system prompts and official answers. DeepSeek-R1 reached 93.5% accuracy, ahead of ChatGPT-o1 in most legal categories, which the authors attribute to Chinese-language legal training exposure. Both models also produced fabricated or evasive answers. One examination and two models limit what the benchmark says about legal education.
 
 - **Legal research.** Commercial platforms such as Lexis+ AI and Westlaw Precision with CoCounsel embed generative features in the tools students are already trained on, which makes "AI use" hard to separate from ordinary database searching. Gutowski and Hurley note how much of the familiar workflow this compresses: identifying authorities and secondary sources in minutes instead of hours.
 - **Drafting and writing support.** Initial case briefs, outlines, memoranda, first-pass syntheses and sentence-level [[feedback|feedback]] on clarity and grammar. The authors place AI-generated work in the same supervisory relationship as work by a paralegal or junior associate: a lawyer remains responsible for its accuracy and legal sufficiency.

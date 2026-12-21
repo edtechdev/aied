@@ -1,7 +1,7 @@
 ---
 title: Professions Education
 created: "2026-11-16T22:40:00-05:00"
-updated: "2026-12-15T07:57:47-05:00"
+updated: "2026-12-21T16:42:32-05:00"
 type: concept
 foundations: [ai-literacy]
 technology: [generative-ai, simulation]
@@ -18,8 +18,12 @@ ai_assist:
     role: revision
     date: "2026-12-15"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: revision
+    date: "2026-12-21"
+    agent: hermes-agent
 connected_concepts: [discipline-specific-aied, medical-education, nursing-education, legal-education, teacher-education, design-education, libraries, stem-education, social-sciences-education, assessment-validity, authentic-assessment, professional-training]
-connected_articles: [llm-turing-test-italian-legal-exams-2026, gutowski-hurley-genai-policy-legal-education-2025, hardie-genai-nursing-scoping-review-2026, sun-llm-nursing-education-professional-identity-2026, dabkowski-nursing-academics-genai-2026, harerimana-remote-proctoring-nursing-scoping-2026, genai-medical-education-transformation-review-2026, virtual-standardized-patients-osce-evaluation-2026, giancotti-data-provenance-health-ai-curricula-2026, zou-is-this-a-trap-student-teachers-genai-2026, shukla-ai-teacher-education-frameworks-review-2026, critsly-design-education-ai-critique-2026, ayinde-ai-academic-libraries-systematic-review-2026]
+connected_articles: [llm-turing-test-italian-legal-exams-2026, gutowski-hurley-genai-policy-legal-education-2025, hardie-genai-nursing-scoping-review-2026, sun-llm-nursing-education-professional-identity-2026, dabkowski-nursing-academics-genai-2026, harerimana-remote-proctoring-nursing-scoping-2026, genai-medical-education-transformation-review-2026, virtual-standardized-patients-osce-evaluation-2026, giancotti-data-provenance-health-ai-curricula-2026, zou-is-this-a-trap-student-teachers-genai-2026, shukla-ai-teacher-education-frameworks-review-2026, critsly-design-education-ai-critique-2026, ayinde-ai-academic-libraries-systematic-review-2026, re-building-digital-competence-future-healthcare-2026]
 ---
 
 > **Professions education** — the programs that prepare people for licensed or certified practice: medicine, nursing, law, teaching, design and librarianship. Their [[curriculum-design|curricula]] are ordered by an external gate — accreditation, licensure examinations, supervised practice hours, portfolio review — so AI's first effect lands on the evidence chain rather than on the content. A program has to be able to show that the judgment it certifies was the candidate's, and [[generative-ai|generative AI]] makes the artifacts of that judgment cheap to produce. The cluster sits under [[discipline-specific-aied|AI in the disciplines]] beside [[stem-education|STEM education]] and [[social-sciences-education|social science education]], and each profession keeps its own page: [[medical-education|medical education]], [[nursing-education|nursing education]], [[legal-education|legal education]], [[teacher-education|teacher education]], [[design-education|design education]] and [[libraries|libraries]].
@@ -38,6 +42,8 @@ Professional education is distinguished less by its subjects than by its gates. 
 That structure determines how generative AI arrives. In a discipline assessed by essays, the tool threatens the essay; in a profession assessed by demonstrated judgment, the tool threatens the chain of evidence that the judgment happened. The studies below are organized around that difference, and [[professional-training|professional training]] is the broader label for the workplace side of the same problem.
 
 ## How AI appears across the professions
+
+Hands-on AI experience can reshape health students' expectations for clinical work. [[re-building-digital-competence-future-healthcare-2026|Røe et al. (2026)]] evaluated a master's-level interprofessional health-technology course with pre-post surveys and reflexive thematic analysis of free-text responses from 47 students, read through DigCompEdu. Five themes emerged, including future clinical integration, interprofessional roles, and ethical guidelines. Students anticipated using AI for documentation, triage and study while retaining human judgment, and called for verification routines, governance literacy and privacy safeguards. The evaluation has no comparison group and 47 students in one course.
 
 - **Law: the examination itself is the test case.** [[llm-turing-test-italian-legal-exams-2026|A blind Turing test]] had models sit Italian bar, judges' and notaries' examinations, benchmarked against expert marking, which makes the licensure gate the unit of analysis rather than the seminar. At the program level, [[gutowski-hurley-genai-policy-legal-education-2025|Gutowski & Hurley (2025)]] compare law school generative [[educational-policy-ai|AI policies]] on five factors and propose a [[governance|governance]] framework, because the [[case-based-learning|case method]] and [[socratic-method|Socratic dialogue]] both assume the student did the preparatory reading.
 - **Nursing: measured performance against developmental work.** [[hardie-genai-nursing-scoping-review-2026|Hardie et al. (2026)]] review 103 studies of applications, attitudes and [[ethics|ethics]]. [[sun-llm-nursing-education-professional-identity-2026|Sun (2026)]] argues that LLMs expose structural gaps in the curriculum and reconstitute professional identity, while [[dabkowski-nursing-academics-genai-2026|Dabkowski (2026)]] documents academics responding to policy ambiguity by drifting toward invigilated assessment. [[harerimana-remote-proctoring-nursing-scoping-2026|Remote proctoring in nursing assessment]] supplies the cost of that drift: surveillance, [[equity-in-ai-education|equity]] loss and a deterrence case built on trust rather than watching.

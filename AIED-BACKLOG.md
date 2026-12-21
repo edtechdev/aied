@@ -7,7 +7,7 @@
 > **Scope of this file:** it lists work in progress only — articles whose full text is still being sought, and pages waiting on a source before their practice and limitations sections can be written. Candidates appear here only while they are being pursued, and no outcome is recorded; items judged unsuitable for the knowledge base are tracked outside this repository.
 
 **Last updated:** 2026-12-20
-**Total backlog:** 7 articles awaiting a full text · 186 candidates ranked for a later run · 52 truncated source texts awaiting PDFs · 19 pages awaiting a full text before their practice and limitations sections can be written
+**Total backlog:** 7 articles awaiting a full text · 176 candidates ranked for a later run · 52 truncated source texts awaiting PDFs · 19 pages awaiting a full text before their practice and limitations sections can be written
 
 ## Awaiting full text
 
@@ -61,7 +61,7 @@ In-scope candidates from the 2026-12-18..21 scan ranked worth ingesting but beyo
 
 ## Ranked for a later run — 2026-12-20 (open-access scan)
 
-Open-access candidates from the 2026-12-20 scan, screened against the wiki and the existing backlog. All 193 candidates are queued here; no per-run cap limits how many may be added to the backlog.
+Open-access candidates from the 2026-12-20 scan, screened against the wiki and the existing backlog. All 183 candidates are queued here; no per-run cap limits how many may be added to the backlog.
 
 - [Emotion-related responses in VR classroom simulations: An AI-based analysis of preservice teachers’ conflict management](https://doi.org/10.1007/s10639-026-14140-8) — DOI: 10.1007/s10639-026-14140-8
 - [Beyond AI Literacy: Exploring Pre-Service Teachers’ Pedagogical and Ethical Reasoning in Generative AI Integration in Education](https://doi.org/10.1177/07356331261479569) — DOI: 10.1177/07356331261479569
@@ -87,17 +87,7 @@ Open-access candidates from the 2026-12-20 scan, screened against the wiki and t
 - [TAMMY: Usability and effectiveness of a translation practice chatbot for Japanese EFL learners](https://doi.org/10.58459/rptel.2027.22003) — DOI: 10.58459/rptel.2027.22003
 - [Reshaping business education: An activity theory analysis of AI teaching assistants](https://doi.org/10.58459/rptel.2027.22004) — DOI: 10.58459/rptel.2027.22004
 - [Bridging the gap: Factors influencing AI adoption in higher education institutions in Bangladesh](https://doi.org/10.58459/rptel.2027.22006) — DOI: 10.58459/rptel.2027.22006
-- [Automated coding of communication data using large language models: a comparison of hierarchical and direct prompting strategies](https://doi.org/10.3389/feduc.2026.1764154) — DOI: 10.3389/feduc.2026.1764154
-- [AI in education through the learners’ eyes: practical experience, perceptions, and challenges](https://doi.org/10.3389/feduc.2026.1717886) — DOI: 10.3389/feduc.2026.1717886
-- [Performance of ChatGPT-o1 and DeepSeek-R1 on the health law related questions in the Chinese national licensing examination: a comparative study](https://doi.org/10.3389/feduc.2026.1749606) — DOI: 10.3389/feduc.2026.1749606
-- [Sustainable adoption of artificial intelligence and the Metaverse in higher education: an environmental, social, and governance–based analysis of pedagogical innovation and perceived student learning outcomes](https://doi.org/10.3389/frai.2026.1738730) — DOI: 10.3389/frai.2026.1738730
-- [Self-experienced empathetic behaviour patterns in medical students during virtual patient encounters: a comparison between an AI-enhanced social robot and a computer-based platform](https://doi.org/10.3389/frai.2026.1795842) — DOI: 10.3389/frai.2026.1795842
-- [How ready are gifted education teachers for AI integration? Evidence from BILSEM in Türkiye](https://doi.org/10.1007/s10639-026-13932-2) — DOI: 10.1007/s10639-026-13932-2
-- [From usefulness to motivation: a TAM–SDT perspective on AI adoption and problematic internet use in higher education](https://doi.org/10.3389/feduc.2025.1699827) — DOI: 10.3389/feduc.2025.1699827
-- [Building digital competence for future healthcare through hands-on AI experience](https://doi.org/10.3389/feduc.2026.1752683) — DOI: 10.3389/feduc.2026.1752683
-- [AI for adaptive science teaching: strengthening teacher self-efficacy and perceived usefulness](https://doi.org/10.3389/feduc.2026.1759274) — DOI: 10.3389/feduc.2026.1759274
 - [Optimizing learning productivity: Personalized recommendations for habit-building through learning analytics](https://doi.org/10.58459/rptel.2026.21045) — DOI: 10.58459/rptel.2026.21045
-- [Construction and validation of the AI Ethics Scale in language research](https://doi.org/10.14742/ajet.11034) — DOI: 10.14742/ajet.11034
 - [Co-pilots in problem solving: A qualitative inquiry into AI-assisted learning in mathematics](https://doi.org/10.58459/rptel.2026.21047) — DOI: 10.58459/rptel.2026.21047
 - [Assessment using artificial intelligence in higher education: innovations and ethical challenges in the Ibero-American and Kazakh contexts—a mini-review](https://doi.org/10.3389/feduc.2026.1798126) — DOI: 10.3389/feduc.2026.1798126
 - [Application of AI-driven virtual reality (VR) in improving higher education student’s learning and engagement](https://doi.org/10.1007/s10639-026-13912-6) — DOI: 10.1007/s10639-026-13912-6
