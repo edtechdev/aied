@@ -7,7 +7,7 @@
 > **Scope of this file:** it lists work in progress only — articles whose full text is still being sought, and pages waiting on a source before their practice and limitations sections can be written. Candidates appear here only while they are being pursued, and no outcome is recorded; items judged unsuitable for the knowledge base are tracked outside this repository.
 
 **Last updated:** 2026-12-20
-**Total backlog:** 7 articles awaiting a full text · 469 candidates ranked for a later run · 52 truncated source texts awaiting PDFs · 19 pages awaiting a full text before their practice and limitations sections can be written
+**Total backlog:** 7 articles awaiting a full text · 459 candidates ranked for a later run · 52 truncated source texts awaiting PDFs · 19 pages awaiting a full text before their practice and limitations sections can be written
 
 ## Awaiting full text
 
@@ -54,7 +54,7 @@ pages still need a PDF supplied. They are left intact rather than being declined
 
 ## Ranked for a later run — 2026-12-20 (open-access scan)
 
-Open-access candidates from the 2026-12-20 scan, screened against the wiki and the existing backlog. All 476 candidates are queued here; no per-run cap limits how many may be added to the backlog.
+Open-access candidates from the 2026-12-20 scan, screened against the wiki and the existing backlog. All 466 candidates are queued here; no per-run cap limits how many may be added to the backlog.
 
 - [Automated scoring of constructed responses: BERT performance on near- and far-transfer biochemistry problems](https://doi.org/10.1007/s10956-026-10362-0) — DOI: 10.1007/s10956-026-10362-0
 - [Developing computational thinking in teacher education: a brief experience with coding, robotics, and machine learning](https://doi.org/10.1007/s11423-026-10744-6) — DOI: 10.1007/s11423-026-10744-6
@@ -162,17 +162,8 @@ Open-access candidates from the 2026-12-20 scan, screened against the wiki and t
 - [Asked & Answered: Using AI to Nudge Student Metacognition and Responsibility for Learning](https://doi.org/10.24059/olj.v30i2.5848) — DOI: 10.24059/olj.v30i2.5848
 - [AI-enabled sign language interpretation in E-learning: a structural modelling of the perspectives of African sign language interpreters](https://doi.org/10.1007/s10639-026-14031-y) — DOI: 10.1007/s10639-026-14031-y
 - [Beyond FIRST LEGO League: AI-era Transition, Fragmentation, and the Future of Global Educational Robotics](https://doi.org/10.1007/s11528-026-01196-z) — DOI: 10.1007/s11528-026-01196-z
-- [Influence of AI learning analytics and virtual laboratory use on STEM conceptual understanding: the mediating role of cognitive engagement](https://doi.org/10.3389/feduc.2026.1788825) — DOI: 10.3389/feduc.2026.1788825
-- [How generative artificial intelligence technology empowers ideological and political courses: a case study of four teaching reform models in Chinese universities](https://doi.org/10.3389/feduc.2026.1780525) — DOI: 10.3389/feduc.2026.1780525
-- [Faculty adoption of AI-assisted teaching tools in Chinese higher education: an integrated UTAUT2–TAM framework at Shanghai University](https://doi.org/10.3389/frai.2026.1847439) — DOI: 10.3389/frai.2026.1847439
-- [Exploring students’ experiences with blackboard's AI conversation tool: a qualitative study based on the AIDUA model](https://doi.org/10.3389/feduc.2026.1838188) — DOI: 10.3389/feduc.2026.1838188
-- [Developing AI-enhanced workforce skills in EFL education: integrating TPACK-oriented models for professional success](https://doi.org/10.3389/feduc.2026.1783236) — DOI: 10.3389/feduc.2026.1783236
-- [Artificial intelligence in interior design education: technology acceptance and creative agency in a resource-constrained context](https://doi.org/10.3389/feduc.2026.1837890) — DOI: 10.3389/feduc.2026.1837890
-- [Students' conceptions about AI in science classrooms](https://doi.org/10.3389/feduc.2026.1810140) — DOI: 10.3389/feduc.2026.1810140
 - [Motivation and technology in voice-AI adoption: an empirical validation of the integrated model in social studies classrooms](https://doi.org/10.1007/s10639-026-14032-x) — DOI: 10.1007/s10639-026-14032-x
-- [From theory to practice: a human-AI synergy framework for ethical, inclusive and pedagogically-driven language education](https://doi.org/10.3389/feduc.2026.1841386) — DOI: 10.3389/feduc.2026.1841386
 - [Enhancing knowledge gain in virtual learning teams: the role of AI explainability, team cohesion, and perceived virtuality](https://doi.org/10.1007/s10639-026-14048-3) — DOI: 10.1007/s10639-026-14048-3
-- [Empowering language learners with AI: insights from positive psychology in an EFL context](https://doi.org/10.3389/feduc.2026.1806035) — DOI: 10.3389/feduc.2026.1806035
 - [Rethinking teacher education in the context of AI-powered social-emotional learning: A systematic mapping review](https://doi.org/10.58459/rptel.2027.22015) — DOI: 10.58459/rptel.2027.22015
 - [Multi-Level Barriers to Generative AI Adoption Across Disciplines and Professional Roles in Higher Education](https://doi.org/10.3390/educsci16060838) — DOI: 10.3390/educsci16060838
 - [Enhancing programming education with emotion-aware chatbot interfaces: a Wizard-of-Oz study among Arabic-speaking university students](https://doi.org/10.1186/s41239-026-00600-1) — DOI: 10.1186/s41239-026-00600-1
@@ -180,7 +171,6 @@ Open-access candidates from the 2026-12-20 scan, screened against the wiki and t
 - [Artificial intelligence as a catalyst for transformation: EFL learners’ perceptions of AI-powered language tools in delivering effective oral and written corrective feedback](https://doi.org/10.58459/rptel.2027.22014) — DOI: 10.58459/rptel.2027.22014
 - [Quantifying Perception-Based Student Success with Generative AI: An Exploratory Monte Carlo Simulation](https://doi.org/10.3390/educsci16060832) — DOI: 10.3390/educsci16060832
 - [Digital literacy equity in AI-enhanced English learning: Access, participation, and implications for language education policy](https://doi.org/10.1038/s41598-026-55014-w) — DOI: 10.1038/s41598-026-55014-w
-- [A cross-cultural study on the adoption intention of generative artificial intelligence among international students in China](https://doi.org/10.3389/feduc.2026.1833616) — DOI: 10.3389/feduc.2026.1833616
 - [Why AI-based adaptive learning outperforms game-based strategies in the development of mathematical reasoning](https://doi.org/10.3389/feduc.2026.1812582) — DOI: 10.3389/feduc.2026.1812582
 - [The Impact of Generative Artificial Intelligence on Academic Development of Chinese Students in Humanities and Social Sciences](https://doi.org/10.3390/educsci16060814) — DOI: 10.3390/educsci16060814
 - [Perceptions and attitudes toward artificial intelligence among Moroccan public medical school students: a cross-sectional study](https://doi.org/10.3389/feduc.2026.1800337) — DOI: 10.3389/feduc.2026.1800337

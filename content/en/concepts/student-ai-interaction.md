@@ -1,7 +1,7 @@
 ---
 title: Student-AI Interaction
 created: "2026-08-20T02:55:00-04:00"
-updated: "2026-12-17T06:06:33-05:00"
+updated: "2026-12-20T19:13:59-05:00"
 source_updated: "2026-12-09T12:30:00-05:00"
 type: concept
 foundations: [cognitive-offloading]
@@ -33,7 +33,7 @@ ai_assist:
     agent: hermes-agent
   - model: deepseek/deepseek-v4.1-flash-1214
     role: revision
-    date: "2026-12-16"
+    date: "2026-12-20"
     agent: hermes-agent
 technology: [generative-ai, intelligent-tutoring, learning-analytics, llm, prompt-engineering]
 audience: [learners]
@@ -41,7 +41,7 @@ level: [higher ed]
 confidence: high
 reviewed_by: [editor]
 connected_concepts: [learners, human-ai-collaboration, student-experience, prompt-engineering, learning-analytics, cognitive-offloading, intelligent-tutoring, metacognition, agency, generative-ai, llm, ai-literacy]
-connected_articles: [ai-chatbots-emotional-support-human-connection-2025, yan-cognitive-outsourcing-genai-assessments-2026, zou-is-this-a-trap-student-teachers-genai-2026, tutortrace-learner-behavioral-states-2026, student-ai-inquiry-types-cs2-2026, student-llm-interaction-taxonomy-review-2026, teacher-authored-prompts-student-ai-dialogue, constructing-epistemic-ai-literacy-student-ai-co-programming, dura-llm-cs2, li-dbagent-llm-educational-agent-cs-2026, isaza-chatgpt-engineering-prompting-2026, breideband-community-builder-cobi-2026, oppenheimer-llms-collaborative-learning-partners-2026, vahedian-children-attitudes-ai-chatbot-2026, student-reception-genai-analogies-computing-2026, naim-bypass-offload-scaffold-llm-learning-2026, ai-tutor-modality-randomized-field-experiment-2026, context-prompts-physics-assignments-2026, three-pathways-student-ai-interaction-2026, porcaro-ai-grading-benchmark-2026, shen-ai-skill-formation-2026, cs-students-llm-conceptualizations-prompting-2026, burke-ai-proliferation-college-students-replication-2026, richter-generative-ai-appropriation-comparative-2026, sacerdote-panel-survey-ai-higher-ed-2026, huang-ai-discrepancy-profiles-engagement-2026, jabali-palestinian-chatgpt-critical-thinking-2026, juan-genai-social-interactivity-shared-agency-2026, ye-ai-verification-burden-academic-exhaustion-2026, oberg-feeling-ai-emotions-2026, lin-longitudinal-emotional-engagement-ai-2026, park-ai-literacy-genai-scientific-practices-2026]
+connected_articles: [ai-chatbots-emotional-support-human-connection-2025, yan-cognitive-outsourcing-genai-assessments-2026, zou-is-this-a-trap-student-teachers-genai-2026, tutortrace-learner-behavioral-states-2026, student-ai-inquiry-types-cs2-2026, student-llm-interaction-taxonomy-review-2026, teacher-authored-prompts-student-ai-dialogue, constructing-epistemic-ai-literacy-student-ai-co-programming, dura-llm-cs2, li-dbagent-llm-educational-agent-cs-2026, isaza-chatgpt-engineering-prompting-2026, breideband-community-builder-cobi-2026, oppenheimer-llms-collaborative-learning-partners-2026, vahedian-children-attitudes-ai-chatbot-2026, student-reception-genai-analogies-computing-2026, naim-bypass-offload-scaffold-llm-learning-2026, ai-tutor-modality-randomized-field-experiment-2026, context-prompts-physics-assignments-2026, three-pathways-student-ai-interaction-2026, porcaro-ai-grading-benchmark-2026, shen-ai-skill-formation-2026, cs-students-llm-conceptualizations-prompting-2026, burke-ai-proliferation-college-students-replication-2026, richter-generative-ai-appropriation-comparative-2026, sacerdote-panel-survey-ai-higher-ed-2026, huang-ai-discrepancy-profiles-engagement-2026, jabali-palestinian-chatgpt-critical-thinking-2026, juan-genai-social-interactivity-shared-agency-2026, ye-ai-verification-burden-academic-exhaustion-2026, oberg-feeling-ai-emotions-2026, lin-longitudinal-emotional-engagement-ai-2026, park-ai-literacy-genai-scientific-practices-2026, conradty-students-conceptions-about-science-classrooms-2026]
 ---
 
 > **Student-AI interaction** — the patterns, processes, and cognitive work in how [[learners|learners]] engage with [[generative-ai|generative AI]] systems during learning and [[problem-solving|problem solving]]. [[research-methods-aied|Research]] here characterizes what students ask of AI, how prompts and dialogues evolve, and how interaction quality relates to [[learning-gains|learning outcomes]], [[cognitive-offloading|cognitive offloading]], and [[agency|agency]].
@@ -57,6 +57,8 @@ connected_articles: [ai-chatbots-emotional-support-human-connection-2025, yan-co
 ## Introduction
 
 Student-AI interaction is the observable surface of learners' [[student-engagement|engagement]] with generative AI — the questions they pose, the prompts they write, the way they negotiate and verify AI output, and how those patterns shift across task stages and over time. It sits at the intersection of [[student-experience|student experience]], [[prompt-engineering|prompt engineering]], and [[learning-analytics|learning analytics]], and is central to debates about whether AI use in education represents genuine learning or [[cognitive-offloading|over-reliance]]. Where [[human-ai-collaboration|human AI collaboration]] frames the high-level division of cognitive labor between people and models, student-AI interaction is the concrete, measurable enactment of that relationship — the specific inquiries, prompts, and negotiation moves learners make moment to moment.
+
+[[conradty-students-conceptions-about-science-classrooms-2026|Conradty et al. (2026)]] asked 841 secondary students in four languages to describe an ideal classroom AI and sorted their answers into three role repertoires: tutor, coach, and companion. Tutoring centered on explanation and hints, coaching on personalization and study organization, and companionship on relational, emotional, and ethical support. Students paired each role with purposes they valued, and most drew a boundary between support and improper delegation, expecting explanation and feedback while leaving the thinking to themselves.
 
 The interaction is not always instrumental. Boyd and Markowitz's machine-integrated relational adaptation model separates AI as a *relational partner*, where the learner engages the system directly, from AI as a *relational mediator*, where the system reshapes communication between people ([Boyd & Markowitz, 2026](https://doi.org/10.1177/17456916251404394)). The second is the less visible case, as when an AI drafts feedback that a student then reads as their instructor's voice. The model is a framework rather than a finding, and it was not tested in a classroom. It still names a distinction interaction research tends to fold together, because a companion-shaped tutor and a mediator that filters peer or instructor communication raise different questions about trust and dependence.
 
