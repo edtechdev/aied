@@ -29,9 +29,16 @@ typography; Japanese in an SC face reads as Chinese forms. Route the locale expl
 | `ja` | JP | 0 |
 | `ko` | KR | 1 |
 
-## Wire the face in three places, not one
+## Simplified and Traditional are separate twin sets
 
-In `tooling/build-epub.py` a CJK locale needs all three; fixing one ships a book that is half right:
+`zh` and `zh-hant` are independently maintained translations, not one converted from the other: their
+wording, titles and notice strings differ. Updating parity for one leaves the other stale, so feed the
+same English delta to separate child batches and never OpenCC a finished Simplified page over a
+Traditional twin. Keep each locale's own notice and terminology.
+
+## Wire the face in four places, not one
+
+In `tooling/build-epub.py` a CJK locale needs all four; fixing three ships a book that is half right:
 
 1. **Notice page style** — `NOTICE_FONT`, chosen next to the RTL branch. Otherwise the notice page falls
    back to the SC stack.
@@ -39,9 +46,13 @@ In `tooling/build-epub.py` a CJK locale needs all three; fixing one ships a book
    only SC/JP/KR resolves Traditional text through SC because SC is present and first.
 3. **Cover rasterizer** — `CJK_FACE_INDEX` in the Pillow cover path. A locale missing from that dict gets
    `index=0` (Japanese) and its cover is drawn in the wrong regional forms.
+4. **PDF print stylesheet** — `tooling/pdf-style.cjk.css` is a separate WeasyPrint sheet whose font stacks
+   hardcode SC first. The loader must include `zh-hant` as well as `zh`, `ja`, and `ko`; otherwise the
+   `zh-hant` PDF falls through to JP or SC even when the EPUB looks right. Pass a locale-specific copy with
+   the SC family names replaced by `CJK_FACE_CODE` (or add an explicit TC-first sheet).
 
-Define one `CJK_FACE_CODE` / `CJK_FACE_INDEX` pair near the locale setup and read it in both CSS sites, so a
-new CJK locale is one dict entry rather than three edits.
+Define one `CJK_FACE_CODE` / `CJK_FACE_INDEX` pair near the locale setup and read it in both CSS sites and
+the print sheet, so a new CJK locale is one dict entry rather than four edits.
 
 ## Interpolate CSS with `.replace`, never an f-string
 
@@ -57,7 +68,12 @@ css = """… 'Noto Serif CJK __CJK__', 'Noto Serif CJK SC', 'Noto Serif CJK TC' 
 
 Render a body page and read a character whose regional forms differ (Traditional 說/骨/直 against Simplified
 说), and open the generated cover PNG. Font presence, a clean compile, and a fontTools coverage count are all
-compatible with the wrong face.
+compatible with the wrong face. For a PDF, confirm the embedded font names too — `pdffonts` must show
+`NotoSerifCJK-TC` for `zh-hant` (and `SC` for `zh`), not `JP` or `SC` inherited through a fallback stack.
+
+The generated-date line is another locale branch to verify. A `zh-hant` branch falls through to the English
+`Month D, YYYY` template when only `zh` is listed in `_LOCALIZED_MONTHS` or in the date-format condition;
+add `zh-hant` to both and check the notice page text for English month names.
 
 ## Before the edition can build
 

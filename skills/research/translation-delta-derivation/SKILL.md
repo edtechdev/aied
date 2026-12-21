@@ -87,6 +87,10 @@ link order or label drift introduced by the new sentence.
 - **A paragraph-count failure on a delta page is usually a blank line, not a missing paragraph.** When the
   vector is off by exactly one block in one section, the twin split a block English glues; join with a
   single newline (not a blank line) so the rendered shape stays identical.
+- **A punctuation-only English edit still leaves the twin stale.** The twin body may already match; run
+  `check-translation-staleness.py --list` after the body pass and stamp `source_updated` (and `updated`)
+  on twins whose English change was only punctuation. No translator is needed, but parity can be green
+  while the locale remains stale.
 - **Reuse the twin's wording for a concept it already names.** When added English carries a wikilink whose
   target already appears in the twin, wrap the phrase the twin uses rather than inventing a second label
   for the same concept; two labels for one slug read as different concepts to a reviewer.

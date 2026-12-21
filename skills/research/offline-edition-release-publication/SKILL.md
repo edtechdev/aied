@@ -69,12 +69,23 @@ aied.<loc>.epub --dir <tmp>`), then compare new against old:
   `(<locale label>)` is the fallback `BOOK_TITLE`, not a translation. One missing key leaves one
   English phrase inside otherwise translated chrome, so also assert the ABSENCE of the English
   needles on that page — `Notice`, `Edited by`, `Contents`, `Cover`, the English month names —
-  instead of only reading the first words. The date is the usual survivor, because `GENERATED_DATE`
-  falls back to English months for any locale missing from `_LOCALIZED_MONTHS`; grep the notice body
-  for `January|February|…|December` and require 0 hits.
-- **Nav titles: superset.** Extract `nav.xhtml`, strip numbering (`re.sub(r'^\d+(\.\d+)*\.\s*', '', t)`),
-  and compare the two sets. Anything removed is a lost chapter unless it is the same page under another
-  language.
+  instead of only reading the first words. The date is the usual survivor, because `GENERATED_DATE` falls back to English months for any locale missing from `_LOCALIZED_MONTHS`; grep the notice body
+  for `January|February|…|December` and require 0 hits. The month table is not enough: a locale also
+  needs its own date-order branch. `zh-hant` is the common trap — it must be included in the
+  `LOCALE in ('zh', 'zh-hant')` branch as well as the month table, or the notice still reads
+  `December 19, 2026`.
+- **Nav titles: superset, separating pages from generated headings.** Extract `nav.xhtml`, strip
+  numbering (`re.sub(r'^\d+(\.\d+)*\.\s*', '', t)`), and compare the two sets. A removed page title is
+  a lost chapter unless it is the same page under another language, an older translation of a page
+  whose localized title changed in the repo, or a resource-group label — match every missing title
+  against current `content/<loc>` titles before calling it a loss. Resource-group headings and each resource's `Type:` metadata come from the built resources page,
+  keyed by `resource_type`: English reads `dist/resources`, translated editions read
+  `dist/<locale>/resources`. If the default-locale path is not resolved, or the page was not built
+  after a label rename, the exporter silently falls back to `resource_type.title()` (shipping
+  `Custom App Builder` instead of the new English label). After any Resources copy change, rebuild
+  `dist/` and grep the EPUB/PDF for the new label and zero occurrences of the old slug title.
+  Resource-group labels can also change while every resource title remains; confirm any missing
+  nav title matches no concept, FAQ, or resource title before calling it a loss.
 - **Nav entries longer than ~150 characters.** That is a paragraph promoted to a heading, not a heading.
   A lone `-` line sitting under a paragraph is a CommonMark setext underline; keep the dash above its
   list item and re-check. Parity and block-count gates do not see this, because a dash moved one line
@@ -82,9 +93,11 @@ aied.<loc>.epub --dir <tmp>`), then compare new against old:
 - **Titles in the wrong language.** Concurrent builds let one edition inherit another's text: an English
   edition once shipped 80 Spanish nav titles while its body stayed English, with every gate green. Count
   titles matching another locale's morphology (`ción`, `Aprendizaje`, `del `) or script; must be 0.
-- **Run link checks with the repo interpreter and the PDF flag.** `check-edition-links.py <aied.epub> --locale <loc>` checks the EPUB; for a PDF pass `--pdf <aied.pdf>` and invoke `<PYTHON>` (the interpreter carrying `pikepdf`). Plain `python3` reports `pdf skipped: pikepdf is not installed`, and omitting `--pdf` makes the script treat the PDF as a ZIP and raise `BadZipFile`.
+- **Run link checks with the repo interpreter and the PDF flag.** `check-edition-links.py <aied.epub> --locale <loc>` checks the EPUB; for a PDF pass `--pdf <aied.pdf>` and invoke `<PYTHON>` (the interpreter carrying `pikepdf`). Plain `python3` reports `pdf skipped: pikepdf is not installed`, and omitting `--pdf` makes the script treat the PDF as a ZIP and raise `BadZipFile`. A translated in-page link must use the generated heading slug, not the English anchor: `check-edition-links.py` reports one broken `#…` target even when the translated page passes parity, so localize the anchor and rebuild the edition.
 - **Duplicate nav titles** must stay 0, and `/Lang` must match the edition (`en-US`, `es`, `fr`, …) —
-  read it with `pikepdf`, since `pdfinfo` does not print it.
+  read it with `pikepdf`, since `pdfinfo` does not print it. For CJK editions also run
+  `pdffonts aied.<loc>.pdf | grep NotoSerifCJK`: `zh-hant` must show `CJK-TC`, not `JP` or `SC`; see
+  `cjk-script-editions` for the four code paths that choose the face.
 - **Connected-section counts** come from the source corpus, not a remembered number, and are localized in
   translated editions (grepping English headings there returns 0 and is not a defect).
 
@@ -108,10 +121,13 @@ Every missing string silently falls back to the English literal via `_nt()`; not
 default edition hard-codes English, so a translated edition with an empty notice dict looks exactly like
 the default one.
 
-**Month names too.** `GENERATED_DATE` is `%B %d, %Y` unless the locale is listed in `_LOCALIZED_MONTHS`,
-so a new locale's notice page reads "Generated: December 14, 2026" in the middle of translated prose.
-Add the twelve month names there and a template for the locale's date order (Spanish `14 de diciembre de
-2026`, Malay `14 Disember 2026`, Tagalog `Disyembre 14, 2026`) rather than reusing another language's.
+**Month names too, including for re-releases.** `GENERATED_DATE` is `%B %d, %Y` unless the locale is
+listed in `_LOCALIZED_MONTHS`, so a locale's notice page reads "Generated: December 14, 2026" in the
+middle of translated prose. This is not a new-locale-only rule: an already-catalogued locale can sit on
+the English fallback and keep shipping English months on every rebuild. Check `_LOCALIZED_MONTHS` for
+the locale before building, add the twelve month names, and add a template for the locale's date order
+(Spanish `14 de diciembre de 2026`, French `14 décembre 2026`, Malay `14 Disember 2026`, Tagalog
+`Disyembre 14, 2026`) rather than reusing another language's.
 
 Then the catalog half: the catalog is the gate in both directions. `--locales` selects from catalogued entries only, and the
 home page's language index derives every link from the generated manifest, so a locale with perfect
@@ -137,6 +153,12 @@ files and no entry cannot be published and shows no download link. Add entries b
   carries its own `aied.<loc>.pdf`, `aied.<loc>.epub` and `llms.<loc>-concepts.txt` links, and that no row
   with edition links appears after the first row without them — the section's whole signal is that order.
   Fetch the locale's own home page too; it should link the same three files rather than the English ones.
+  **Do not verify localized deep pages on the live site.** The Pages workflow deploys the lean build,
+  which asserts `test ! -e dist/es/concepts` and ships only the English interior plus each locale's
+  landing page (`/<locale>/`); `/aied/<locale>/faq/`, `/aied/<locale>/concepts/...` and other localized
+  deep routes return 404 by design even when the release assets and locale index are correct. Confirm the
+  locale landing page and release URLs; read localized content in the built edition or local
+  `dist/<locale>/` instead.
 
 ## 3. Publish in place, then verify the release itself
 
@@ -145,12 +167,19 @@ publish-offline-editions.py --locales <loc[,loc]> --assets-dir <staged> --dry-ru
 publish-offline-editions.py --locales <loc[,loc]> --assets-dir <staged> --publish --refresh-metadata
 ```
 
+- **`--locales` takes one comma-separated argument.** `--locales zh zh-hant` consumes `zh` and
+  leaves `zh-hant` as an unexpected positional, failing with `unrecognized arguments`; pass
+  `--locales zh,zh-hant`.
+
 - **Publication is bounded by the catalog, not by what you built.** `tooling/offline-editions.json` decides
   which locales ship: a fleet can rebuild 43 editions while the catalog carries 25, and `--publish` uploads
   the catalogued ones and says nothing about the rest. Print the catalog's locale set and per-format counts
   before staging, and report the uncatalogued editions as local-only — "we rebuilt it" is not "it ships".
   The entry count is the sum of the per-format counts (a 25-locale catalog is 25 EPUB + 25 PDF + 25 llms +
   25 concepts plus the default locale's chunked extras), so a shortfall means one format never got staged.
+  The release itself also carries `offline-editions.json` as an asset, so a healthy release lists one more
+  asset than the catalog has edition entries (plus any backup awaiting pruning); compare filenames, not
+  only the count.
 - **Stage ONE flat directory whose filenames are exactly the catalog's `filename` values.** The publisher
   resolves `assets-dir / entry['filename']`, so per-locale build output (`.artifacts/offline/<loc>/aied.<loc>.epub`)
   cannot be used in place. Copy each asset in under its canonical name and assert
@@ -178,7 +207,9 @@ publish-offline-editions.py --locales <loc[,loc]> --assets-dir <staged> --publis
   `(locale, format)` pair, and a hand-added second row leaves the manifest and the release disagreeing
   about which file is canonical. The dry run distinguishes the two cases per file — `checked` means the
   staged file already matches the catalog, `refreshed metadata` means it moved — so a mixed run is
-  expected when only some formats were rebuilt.
+  expected when only some formats were rebuilt. The publisher does **not** rewrite `source_commit`; if
+  the row carries one from the previous release, set it to the content commit that produced this build
+  rather than leaving the stale hash in the catalog.
 - A rebuild request is not publication authorization. `--publish` needs an explicit ask.
 - **Download every canonical asset back and compare SHA-256** against the staged copies. The publisher's
   `published and verified N asset(s)` line reports its own upload step, not the served file.

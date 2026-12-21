@@ -42,7 +42,15 @@ other's inserts and leave the record describing prose that is no longer there.
 
 1. Screening workers return JSON, never edits:
    `{article: {concept: {decision, gap | evidence, weave: {section, placement, anchor, sentences}}}}`.
-2. One script groups proposals by CONCEPT page and applies them in a single pass per page, so a page
+2. **Validate every kept sentence before applying.** Screening workers often omit the article
+   wikilink entirely. For each `integrated` entry, assert `sentences` contains
+   `[[<article-slug>|...]]`; if not, patch the JSON sentence to cite the article once. Use narrative
+   form `Author (2026)` when the author is the grammatical subject and parenthetical form
+   `Author et al., 2026` after the claim; never put `Author (2026)` inside parentheses (it renders
+   as double parentheses), and do not repeat a narrative mention and a trailing parenthetical
+   citation. Fix the JSON before `apply_screen.py` mutates the page; a post-apply repair costs a
+   second concept pass and a twin sync.
+3. One script groups proposals by CONCEPT page and applies them in a single pass per page, so a page
    two papers moved gets two bullets from one edit.
 3. Validate before writing: each added sentence at most 55 words, no em or en dash, every figure
    present verbatim in the article's own `raw/papers/<slug>.md`, and the `section`/`anchor` values

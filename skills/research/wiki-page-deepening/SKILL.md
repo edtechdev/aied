@@ -52,6 +52,16 @@ Canonical structure: frontmatter → synthesis blockquote (`> …`) → narrativ
 
 Deepen the *body* sections — typically Study Design, Key Findings, and Implications. Add the numbers and mechanisms mined in Step 1. Keep every existing section; add new `##` body sections only if they represent a genuinely distinct aspect (e.g. a dedicated "Interaction Patterns" section). Never insert content after `## Citation`.
 
+**Put detailed statistics in themed body sections, not in `## Key Findings`.** `check-article-style.py` caps Key Findings at an average of 4 numeric tokens per item, and `check-summary-plain-language.py` rejects statistical notation (`η²`, `p < .10`, `n = …`) in Key Findings and in the synthesis blockquote. When enriching an article, keep Key Findings as plain-language findings and move the counts, coefficients and notation into a themed H2 section such as "What the audit found in detail" or "How the study was built". The synthesis may carry a few key figures but warns above four and fails above eight, so state findings in words there and leave the exact numbers to the body. Adding an `ai_assist` revision entry and bumping `updated` is required whenever an older page is touched for a substantive rewrite.
+
+**Enriching an older article can surface a missing concept link.** Removing a linked phrase from Key Findings while rewriting can leave a declared concept unlinked at its first mention; re-run `check-concept-first-mentions.py --changed` after the rewrite and restore the link in the first occurrence, not only at the old location.
+
+**Current product details on an article stay non-numeric.** When an article's linked product has
+changed since the paper, `verify-number-grounding.py --changed` still requires every numeric token
+in the body to appear verbatim in `raw/papers/<slug>.md`; a release-version number fails even when
+the current website documents it. Put release versions and dates on the resource page and describe
+the article's product evolution qualitatively.
+
 ### Concept pages
 
 Canonical structure: synthesis → `## Questions to Consider` → `## Introduction` → narrative body → `## Connected Concepts` → `## Connected Articles`.
@@ -66,14 +76,18 @@ This section must be **integrated into the narrative**, not a standalone block f
 
 ### FAQ pages
 
-Deepen the answer with concrete specifics from the underlying sources, and link related FAQs (per `wiki-faq-pages`).
+Route any FAQ enrichment through the revision procedure in `kb-faq-page-editorial`; use
+`wiki-faq-pages` for page wiring and checks. A better example, a shorter explanation, or a clearer
+decision rule may be the most useful change. Deepening does not require adding a paragraph. Add
+concrete specifics from the underlying sources only where they change the recommendation, keep the
+evidence beside the advice it supports, and link related FAQs where they carry the topic forward.
 
 ## Step 3 — The HARD RULES (violating these fails the build or the review)
 
 1. **Narrative integration, never append-only.** Weave new content into the thematically-appropriate EXISTING section. Do **not** add a standalone `##`/`###` enrichment section between the body and `## Connected Concepts`. Exception: a *deliberate full rewrite* of the whole page (rare, and only when the user asks for a rewrite or the contribution is major).
 2. **No standalone source/PDF/DOI links in the body.** The source is hyperlinked ONLY via the bottom `## Citation` title→source link. No `📄 [PDF](…)`, `📄 arXiv · [PDF](…)`, `📄 [Full article](…)`, `📄 DOI: …` lines in narrative bodies. (`check_list_formatting.py` enforces this.)
 3. **`## Citation` at BOTTOM, title-only hyperlink.** Never top/mid-page. Only the title is linked. Never fabricate a DOI/URL — if no public source link, leave the title unlinked. **Format: APA, title italicized + hyperlinked** — see `wiki-citation-format` for the exact canonical form.
-4. **Cross-linking is bidirectional and precise.** Link the **most precise** matching concept (not the umbrella). Link SPECIFIC concepts, not umbrella pages. Both directions (article↔concept/article) must agree. Article pages link inline `[[wikilinks]]` in body prose (they carry no Connected list — rule change 2026-09-27); the curated Connected lists live on concept/resource/FAQ pages.
+4. **Cross-linking is bidirectional and precise.** Link the **most precise** matching concept (not the umbrella). Link SPECIFIC concepts, not umbrella pages. Both directions (article↔concept/article) must agree. Article pages link inline `[[wikilinks]]` in body prose (they carry no Connected list — rule change 2026-09-27); the curated Connected lists live on concept/resource/FAQ pages. An article cannot body-link a resource page: `audit-article-sections.py` only accepts article/concept/FAQ slugs and reports `wikilink target does not exist`. Use `connected_resources: [resource-slug]` on the article and `connected_articles: [article-slug]` on the resource; keep body links to concepts, articles and FAQs.
 5. **Concept pages REQUIRED sections**: `## Questions to Consider` (single contiguous bulleted list, 2-7 open pre-reading questions) then `## Introduction`. If enriching a concept, refresh Questions if content changed substantially.
 6. **Bump `updated`** (full ISO timestamp) in frontmatter on any significant edit — the maintainer flags stale `updated` dates.
 7. **Public-repo privacy**: the repo is public. No personal names, `/home/` paths, `<AGENT>`, or third-party site branding in tracked files or commit messages. Use neutral "the maintainer". (See `public-repo-pii-hygiene` for the full list.)

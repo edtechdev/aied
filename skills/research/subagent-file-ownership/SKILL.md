@@ -48,7 +48,13 @@ that body to decide what is still owed; a silent gap reads as "already done".
 3. Re-apply the pass to the excluded locales after the children report, then gate them, so the line is
 not lost by whichever child wrote last.
 4. Gate the pages you DID touch before staging: a parity run over 136 one-line frontmatter edits is
-cheap, and `0 failing` on the touched set is the evidence the exclusions did not hide a real defect.
+   cheap, and `0 failing` on the touched set is the evidence the exclusions did not hide a real defect.
+5. **Stage only the line when a running locale is in your commit.** If the fanned-out line must land on a
+   locale whose child is still editing, do not `git add` the file. Read `git show HEAD:<path>`, replace
+   only the `connected_articles:` line in that blob with the new English line, hash the result with
+   `git hash-object -w --stdin`, and stage it with
+   `git update-index --add --cacheinfo 100644,<sha>,<path>`. The index then carries the one-line change
+   while the child's body edits remain unstaged; `git status` shows `MM` for that file.
 
 ## What a drafting child reliably gets wrong
 

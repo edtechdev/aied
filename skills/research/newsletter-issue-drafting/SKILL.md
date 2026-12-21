@@ -204,6 +204,10 @@ issue and require a built page for each before writing the report:
 The year-suffix trap is the one that bites: article slugs sometimes end in their publication year and
 sometimes do not, so a hand-typed slug resolves for 53 links and 404s for one.
 
+- **Escape currency signs in prose.** Write `\$50`, not `$50`; the site renderer treats an unescaped dollar
+  pair as inline math and the publish gate fails on `check-currency-escapes.py`. Run
+  `python3 tooling/scripts/check-currency-escapes.py .` on the draft before delivery.
+
 ## The audio reading
 
 Every issue ships with a single-narrator reading, so publishing one is three things: the page, the

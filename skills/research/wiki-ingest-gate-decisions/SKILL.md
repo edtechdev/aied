@@ -19,18 +19,24 @@ ingest.
 
 ## Facet fields and `research_method` are different vocabularies
 
-Facet fields (`foundations`, `pedagogy`, `technology`, `assessment`, `ethics`) take concept slugs
+Facet fields (`foundations`, `pedagogy`, `technology`, `assessment`, `ethics`, `institutions`) take concept slugs
 from `src/data/facetVocab.ts`. A concept belongs to exactly one registry section; the section is not
-inferable from its name. Current examples: `ai-literacy` and `academic-integrity` are `foundations`,
-`self-efficacy` is `pedagogy`, and `trust` is `ethics`. A validator error naming the owning section
-is authoritative: move the value to that field rather than deleting it.
+inferable from its name. Current examples: `ai-literacy` and `cognitive-offloading` are `foundations`;
+`academic-integrity` and `assessment` are `assessment`; `self-efficacy` and `self-regulated-learning`
+are `pedagogy`; `inclusive-learning` and `trust` are `ethics`; `governance` is `institutions`.
+`educational-policy-ai` is not a `foundations` value; `validate-facets.py` names the owning section.
+A validator error naming the owning section is authoritative: move the value to that field rather
+than deleting it.
 
 `research_method` is not a facet section. Its values are lowercase, space-separated labels in the
 `enumList` in `src/content.config.ts`, for example `survey`, `structural equation modeling`,
-`longitudinal study`, `design and evaluation study`, `theoretical analysis`, and `instrument
-development`. Registry-looking values such as `quantitative-research` or `longitudinal-research`
-fail even when those concepts exist elsewhere. There is no `mixed methods` token in the current
-enum; use `design and evaluation study` for a mixed-method evaluation.
+`longitudinal study`, `design and evaluation study`, `theoretical analysis`, `instrument
+development`, `delphi`, `literature review`, `action design research`, `policy analysis` and
+`thematic analysis`. Registry-looking values such as `quantitative-research` or
+`longitudinal-research` fail even when those concepts exist elsewhere. There is no `mixed methods`
+token in the current enum; use `survey` for a mixed-method survey or `design and evaluation study`
+for a mixed-method evaluation. `delphi study` -> `delphi`, `systematic review` -> `literature
+review`, and `design-based research` -> `action design research`.
 
 Run `python3 tooling/scripts/validate-facets.py` before reading the prose. It validates the whole
 corpus in seconds and names the section or enum that rejected the value.

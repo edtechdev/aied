@@ -21,7 +21,9 @@ concept pages could plausibly own, and whenever someone questions an existing li
 For a corpus-wide audit, start from `wiki-link-integrity` and its `mispointed-links` reference.
 `tooling/scripts/find-mispointed-links.py --locales en --pairs` catches exact title/alias collisions;
 compound display labels need the contained-phrase audit, and newly promoted concept pages are the usual
-source of a stale target on an otherwise reasonable label.
+source of a stale target on an otherwise reasonable label. For a date-window audit, also scan the
+recent pages themselves: flag every piped link whose display equals another concept's title or alias,
+then inspect the sentence; the collision is a candidate, not a verdict.
 
 ## Read the frame, not the wording
 
@@ -98,3 +100,14 @@ alone.
 - **Do not chase zero audit hits.** Product names, ambiguous acronyms, generic fragments and narrow
   contexts are deliberate; retargeting them breaks the sense rather than fixing the link. Keep the
   allowlisted classes and report what deliberately remains.
+- **An exact alias collision is a query, not a verdict.** Retarget when the display is the owning
+  construct in the sentence (`AI literacy` -> `ai-literacy`, not `teacher-ai-competency`;
+  `cognitive diagnosis` -> `cognitive-diagnosis`, not `student-modeling`; `productive struggle` ->
+  `desirable-difficulties`, not `productive-failure`; `AI feedback` -> `ai-feedback-quality`, not
+  `feedback`; `librarians` -> `librarians`, not `libraries`; `schools` -> `k-12`, not
+  `secondary-education`). Keep the existing target when the display names a narrower part of that
+  page's frame (`Text-to-speech` under `assistive-technology`; `teacher professional identity` under
+  `teacher-role`). Decide per sentence; never bulk-retarget on string match.
+- **A subject noun outside education is not the discipline page.** "AI-assisted mathematics research"
+  belongs to the research context, not `math-education`; link the education-context mention
+  ("mathematics coursework", "mathematics students") instead.

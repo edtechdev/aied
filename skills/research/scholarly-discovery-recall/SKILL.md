@@ -80,6 +80,11 @@ precision/recall trade for their own knowledge base.
   ingesting.
 - **Union the two.** Neither dominates: the journal watch catches items mis-filed by topic, the topic
   sweep catches items in journals nobody watches.
+- **Curated aggregator site.** Follow its own sorted listing and fetch article-level metadata; use
+  OpenAlex for the real publication date and OA status, then dedupe by whole-page DOI and normalized
+  title. See the `wiki-backlog-audit` skill's external aggregator scans reference for the backlog-seeding
+  recipe. When the curator asks to add missing candidates, append every in-scope OA candidate; there is no
+  numeric cap on backlog entries.
 
 Accept a residue. Works filed under an unrelated topic — a psychology-of-AI paper under sports
 motivation, a computing-education paper under computer science applications — cannot be retrieved by
@@ -114,9 +119,10 @@ run reverts to the old behavior.
 4. **Attach the high-volume shape to the job that can afford it, as an injected script, not a prompt
    edit.** A weekly-scan prompt is often tens of kilobytes and hand-editing it through a tool call is
    error-prone. Put a wrapper under the scheduler's script directory whose stdout is the injected
-   context, print the usage rules in its own header ("this is a shortlist, pick at most N, do not
-   bulk-append to the backlog"), and also tell it what to do when the fetch fails — print a
-   diagnostic and exit 0 so the rest of the job still runs.
+   context, print the usage rules in its own header ("this is a shortlist; add every in-scope
+   open-access candidate not already ingested or in the backlog; there is no cap on backlog
+   entries"), and also tell it what to do when the fetch fails — print a diagnostic and exit 0 so
+   the rest of the job still runs.
 5. **Edit a long prompt from a file through the CLI, then read it back.** `hermes cron edit <job_id>
    --prompt "$(cat new-prompt.md)"` avoids quoting the body into a tool call; afterwards load the
    job store and assert the new sentence is present and the stale command is gone. A prompt edit you

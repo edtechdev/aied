@@ -118,6 +118,11 @@ Check the built output, not just the source:
 - **The English label left in translated prose.** `See related:` is editorial furniture; translate it.
 - **A translation added to the English feed.** Keep the English `newsletters` collection and feed
   isolated; the translation collection is a separate consumer.
+- **A restamped translation keeps its original `created`.** After the English issue's `updated`
+  advances, `audit-newsletter-locales.py` can report `created/updated … predate the English issue`
+  even when `source_updated` now equals the English `updated`; it compares `created` against the
+  English `updated`, so an old translated issue always trips it after an English update. Verify
+  `source_updated` and the body/links, and never rewrite `created` to today to clear it.
 - **A full-corpus build assumed to be quick.** The build runs several minutes; use the larger heap and
   verify `page(s) built`, the exit status, and the generated route before reporting success.
 

@@ -51,8 +51,12 @@ Candidates come from two places that both need normalising before they go in the
 ## Counts must come from the page, not from memory
 
 Open each dismissed concept page and count the keyword with a case-insensitive regex; a plausible-looking
-number that was not measured is the kind of record that passes once and misleads later. Pages that do not
-exist still get an entry with a count of 0 — the checker asks for a decision, not for a page.
+number that was not measured is the kind of record that passes once and misleads later. Use a phrase from
+the page's body prose, not a section heading or bold label: for a dismissed `discipline:` or `level:`
+page the checker rejects heading-only evidence as no page-specific grep evidence, even when the heading is
+counted. Pick a distinctive content phrase the page actually carries (for example `practice-proximal
+competence` or `developmental appropriateness`). Pages that do not exist still get an entry with a count
+of 0 — the checker asks for a decision, not for a page.
 
 ## Write the whole file once
 
@@ -85,6 +89,13 @@ string rather than splicing text into the middle of it; both keep the file valid
   record written for the previous batch keeps an older page green without describing it.
 - **Re-run after each group of edits while iterating.** The gate reports every failure at once, which hides
   which edit fixed which problem.
+- **Programmatic appends to an existing block must respect YAML scalar boundaries.** Inserting a new
+  candidate before `  reason:` needs a newline before its `  - <slug>` line (otherwise the previous item
+  and new one merge as `- a  - b`), and evidence appended to a folded `>-` reason must go inside that
+  scalar before its final period. Appending after a single-quoted reason's closing quote breaks parsing.
+  If a targeted script invalidates the file, restore the backup and re-emit entries with
+  `yaml.safe_dump` rather than layering more patches; run `yaml.safe_load` or
+  `check-concept-screen.py` immediately.
 - **Let the gate enumerate the candidates, then count.** Write `integrated` and the dismissals you are sure
   of, run `check-concept-screen.py --changed`, and it names every remaining candidate as
   "N concept candidate(s) with no recorded decision: <slug>, <slug>". Those are usually the article's own

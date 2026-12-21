@@ -30,7 +30,7 @@ This is the retrieval/answer half of wiki work. Ingestion, page authoring, trans
 3. **Read the synthesis block, not the file.** Each article opens with a `> Synthesis:` / `> Synthesis.` blockquote that is the de facto abstract, and frontmatter carries `title`. Read ~700 chars of that plus the title to judge relevance and harvest concrete numbers — in one Python pass over all candidates, not one file at a time.
 4. **Check concept and FAQ pages as first-class answers.** `ls content/en/concepts | grep -iE '<family>|...'`, same over `faqs`. The concept page is the orientation anchor; the FAQ is the practical answer.
 5. **Resolve slugs and verify.** Slug = filename minus `.md`. Build the URL from the site config, confirm the slug appears under `dist/` as a directory, then curl every URL and keep only 200s.
-6. **Write the answer:** a short caveat line when the KB's framing differs from the question, themed sections of hyperlinked bullets with the specific finding, concept/FAQ anchors, then an explicit gap note with an offer to fill it.
+6. **Write the answer:** a short caveat line when the KB's framing differs from the question, themed sections of hyperlinked bullets with the specific finding, concept/FAQ anchors, then an explicit gap note with an offer to fill it. For a request to compare studies to a named article, lead with the closest controlled comparisons (same unassisted/no-AI outcome), then adjacent evidence, and keep each bullet to a one-line finding. If the owner later asks to embed the comparison in the source article, copy the linked titles and one-line descriptions into a contiguous numbered list and follow `wiki-article-quality` §13b (numbers in related-study descriptions must not trip number grounding).
 
 ## URL scheme
 

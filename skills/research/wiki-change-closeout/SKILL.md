@@ -27,6 +27,8 @@ the knowledge base. Directory-wide adds silently force-add those files anyway: `
 staged a 4,979-line `concept-screen.yaml` into a content commit, and only a `git show --stat`
 revealed it.
 
+**When one dirty tree holds several logical jobs, stage and commit them one job at a time.** Running `git add <translation paths> <ui paths> <catalog paths>` and then committing with the first job's message puts every job into that commit even though `ai-commit.sh` itself stages nothing. Stage only the paths for job 1, commit, then stage job 2's paths, commit, and so on; check `git show --stat` for each. If an unpushed commit already swept several jobs, `git reset --mixed origin/main` keeps the worktree and unstages everything, so you can rebuild the separate commits from the same edits. If unrelated batch pages are already staged when a small follow-up lands, commit only the follow-up paths by passing the pathspec through the wrapper: `ai-commit.sh -F msg --role revision --model <id> -- -- <paths>`; the staged batch stays staged. Confirm with `git show --name-only --format="" HEAD`.
+
 Stage the files you wrote, by path:
 
 ```bash

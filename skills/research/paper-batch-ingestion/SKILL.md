@@ -31,6 +31,11 @@ and never invents an internal article slug. Tier 3 stays in the private backlog.
   `raw/papers/`.** A preprint can already live as its published-DOI page under an unrelated slug, so one
   lookup returning zero is not proof it is new. Report which hits were already ingested and name any older
   un-ingested in-domain paper just outside the window instead of silently including it or dropping it.
+- **For a same-author sweep, query the ORCID works API and cross-check its omissions.** Parse
+  `group[0].work-summary[0]` for title, year, type and DOI, then screen by topic; ORCID can miss
+  conference papers and recent deposits, so verify with a title/author search before calling the list
+  complete. See `references/author-search-discovery.md` for the request recipe and the rule for a
+  hybrid request that supplies PDFs and also asks for related papers.
 
 ## Venue-archive search (ACL Anthology)
 
@@ -89,6 +94,19 @@ A PDF that lists papers (an open-access reading list, weekly digest, or conferen
 
 ## Order of operations
 
+0. **When the request includes fetching and integrating remote commits, rebase before selecting the batch.** Run `git fetch origin`, inspect both `origin/main..HEAD` and `HEAD..origin/main`, stash only unrelated tracked edits by explicit path (`git stash push -- <paths>`) so untracked scratch and batch outputs stay in place, then `git rebase origin/main` and restore the stash before committing. Remote concept and FAQ changes can alter candidate pages and aliases, so select and enumerate only after the rebase; confirm the ingest commit does not include the unrelated stashed files.
+0. **When copying a scratch helper from the previous batch, update its hard-coded scratch directory first.** `fetch_crossref.py`, `archive_batch.py`, and `install_batchN.py` usually carry an absolute `ingest_batch_<N>` base; a copied `fetch_crossref.py` can silently read the previous batch's `dois.txt` and print papers already in the corpus. Change the base path, or derive it from `Path(__file__).resolve().parent`, and confirm the printed DOIs match the new shortlist before writing `crossref.json`.
+0. **Use the shipped skill scripts before writing a step of your own.** The pipeline is already
+   scripted: `skills/batch-intake-reconciliation/scripts/identify_batch.py` (page-1 identity and DOI
+   dedupe), `skills/research/paper-batch-ingestion/scripts/enumerate_concept_candidates.py` (the gate's
+   exact candidate set), `skills/concept-screen-record/scripts/apply_screen.py` (weaves, screen blocks,
+   `updated` bump, `ai_assist` dedupe), `skills/research-wiki/scripts/facet_copy.py` (`connected_*`
+   lines across twins; set `WIKI_REPO=<WIKI>` when calling it from the skills directory),
+   `scripts/digit_grounding_check.py`, and the extraction scripts inside `batch-document-ingestion`.
+   List them (`find <AGENT> -maxdepth 4 -name '*.py'`) before hand-rolling an archive or
+   screen-applier script; an ad-hoc version duplicates tested behavior and drops its guards (mismatch
+   refusal, reason shape, twin sync).
+
 1. **Identify before archiving.** For each PDF: `pdfinfo` for page count, then `pdftotext` page 1 for title,
 authors, journal and DOI. Do not start work from the filename.
 
@@ -107,6 +125,9 @@ authors, journal and DOI. Do not start work from the filename.
    link text as the authority and copy it byte-for-byte into `title:` — then the H1, the citation, the RSS
    entry and the llms files all agree. A machine check is cheap: for every article, compare `title:` against
    the text of the first `[..](https://…)` in `## Citation`; anything beyond case differences is a rewrite.
+   Also make the first H1 of `raw/papers/<slug>.md` the verbatim article title, not `# Full text (arXiv:...)`:
+   `audit_recent_articles.py` reads that H1 as the raw title and otherwise reports `title differs from raw
+   record` on a correctly titled page.
 
    **All-caps or styled titles: take the sentence-case title from Crossref.** Some journals print the title
    in uppercase display type, or the PDF's Title field holds only a running title. Query the DOI
@@ -118,6 +139,28 @@ authors, journal and DOI. Do not start work from the filename.
    429; pace DOI lookups or retry with backoff, and when the PDF's own citation block already prints authors,
    journal, volume, article number and date (Frontiers papers do), use that record instead of blocking the batch
    on Crossref.
+
+   **Include issue in the citation tail when Crossref supplies one.** A copied archive script that joins
+   only volume and page silently drops `issue`, which mis-cites MDPI and Online Learning articles
+   (`Education Sciences, 16(9), 1470`; `Online Learning, 30(S1), 55-77`). Read `volume`, `issue`,
+   `page`/`article-number` from the same Crossref record, format the issue in parentheses after the
+   volume, and omit it when Crossref leaves it empty.
+
+   **Crossref can omit an author or shorten a compound surname; verify the byline.** Crossref's author
+   list can be shorter than the PDF byline, dropping a middle author on an OJS article, or it can truncate a
+   compound or multi-part surname to its last element. Compare each name, its spelling and the order with the
+   PDF title page; when the PDF prints more or fuller names, use the PDF's full order and spelling for
+   `authors:` and the citation, and use Crossref only for title, volume, issue, pages and date.
+   Generate APA names from Crossref's separate `given` and `family` fields or the PDF byline, never by
+   splitting a flat `Given Family` string on whitespace: that drops the first element of compound surnames
+   and produces an author list that looks plausible but is wrong. An installer that receives only a flat
+   name list cannot recover the family boundary; carry the structured byline into its metadata. **Crossref
+   can also swap `given` and `family` for a whole surname-first byline** (it records `Surname Given` as
+   given=Surname, family=Given). Compare the structured pairs with the PDF title page and swap them back
+   before building `authors:` and the APA citation; otherwise the synthesis names the real surname while
+   the Citation prints the given name as a surname, and `check-article-style.py` reports that the synthesis
+   does not name an author in its first sentence. Patch the spec or manifest name pairs too, not only the
+   installed page, so a rerun does not restore the reversal.
 
    **DOI and year fields for reports and accepted manuscripts.** A report PDF can omit its DOI while the
    publisher's landing page carries one; check the publication page before declaring "no DOI", and cite
@@ -172,12 +215,27 @@ authors, journal and DOI. Do not start work from the filename.
    mean one study and one page, and the only edit is the metadata the earlier version lacked — typically
    journal volume and page range in `## Citation`. The procedure is in `preprint-to-publication-update`;
    do not draft a second page and do not rewrite a body whose figures already match.
+
+   **Post-ingest duplicate audit is a corpus check, not another `check-ingested.py` run.** Once the new
+   DOI is in `content/en/articles/`, `check-ingested.py` reports that page as already ingested, so it
+   cannot prove the install created no duplicate. Run `python3 scripts/check_duplicate_articles.py`
+   (in this skill) over all English article frontmatter: it compares normalized DOIs and exact
+   normalized titles and exits 1 on any duplicate group. Run it after rebasing onto fetched remote
+   commits as well as after the batch, especially when the push request explicitly asks for a
+   duplicate check; `check-slug-uniqueness.py` tests only slug collisions, not duplicate papers.
 3. **Land the source copies in the same step as the page**, because the gates read them and their absence
 is silent: `pdf-sources/<slug>.pdf`, `pdf-sources/<slug>.pdf.txt` (`pdftotext -layout`), and
 `raw/papers/<slug>.md` (the same extraction). Both directories are gitignored. `verify-number-grounding.py`
 prints `[no raw source found - cannot verify]` and exits 0 for a page whose raw file is missing, so a
-half-copied batch reads as fully verified.
+half-copied batch reads as fully verified. When a publisher PDF is blocked or serves HTML, do not leave a
+0-byte or HTML file named `pdf-sources/<slug>.pdf`; build `raw/papers/<slug>.md` from the full text saved
+by `web_extract` under `<AGENT>/cache/web/`, copy that extraction to `raw/prefetch/`, and record the
+HTML provenance in the raw header. Use `pdf-sources/` only for a real `%PDF-` file.
 4. **Slug as `<first-author>-<claim>-<year>`,** and give the article page only that one file to write.
+   Build the DOI-to-slug map and assert every slug is lowercase, hyphenated, and collision-free
+   **before** downloading PDFs or creating `pdf-sources/`/`raw/papers/` files. A generator that
+   joins title words with spaces produces filenames with spaces; renaming afterward has to touch
+   three trees and can leave the manifest, installer, and raw archive pointing at different names.
 5. **Screen concepts and FAQs after the prose exists,** then record the screen. Links and facets count as
 declarations, so a record written from frontmatter alone comes back short.
 6. **Gates, then one commit.** See "Gates that matter for a batch" below.
@@ -186,6 +244,14 @@ declarations, so a record written from frontmatter alone comes back short.
 
 - **Empirical:** numbers go in the body only if they appear in the raw text. State figures exactly as the
   source prints them; a rounded value can fail grounding when the source gives three significant figures.
+  A PDF extraction can also corrupt a printed numeral: a decimal point rendered as a colon (`M ¼ 41:58`)
+  still counts as what the source prints. Do not silently normalize it to `41.58`; rewrite the sentence
+  without that figure, or quote the extracted token, and leave the raw archive unchanged.
+- **A paper titled "framework" can still be empirical.** Read the abstract for a sample and an analysis
+  before choosing `page_kind` / `research_method`: a paper proposing a framework may report a survey or
+  SEM with hundreds of participants and belongs under `[evaluation]`, not `[framework]`. Classifying from
+  the title forces a no-data disclaimer onto a paper that reports data and breaks the page's evidence shape.
+- **When a title or abstract claims "human expert" or "human-level" performance, check the human reference.** If the raters were trained undergraduates, a small convenience sample, or the authors' students, say so in Limitations and do not repeat "expert" as if domain experts were benchmarked; the title can outrun the design.
 - **Quote the results text, not the abstract, when the two disagree.** An abstract compresses subgroups
   into one range and the body splits them: an abstract reading "private and charter schools score
   0.23-0.44σ lower" sat above results giving charter schools 0.23-0.33σ against traditional public
@@ -195,6 +261,7 @@ declarations, so a record written from frontmatter alone comes back short.
   the report that the abstract's range merges the groups. The same pass catches the reverse defect — a
   scale number in the abstract that the body reports for a subsample only (one paper's "two years after
   adoption" gain is the third treated spring, not the first).
+- **Keep the authors' own hedges when summarizing limitations.** "Has yet to fully accommodate X" means X is not yet fully covered, not that the framework excludes X or is "bounded away from" it. Compress the wording, never the scope qualifier; an overstrong limitation becomes a false claim about the paper's design.
 - **A working paper with no DOI cites its series and number, with no link.** `(Discussion Paper #2026.16),
   MIT Blueprint Labs` or `(BFI Working Paper No. 2026-82), Becker Friedman Institute` is the whole citation;
   do not substitute the repository homepage, which resolves but is not the paper. Say in the report that
@@ -206,6 +273,11 @@ declarations, so a record written from frontmatter alone comes back short.
   framework paper also analyzes existing public records or reports a simulation, keep the notice but name
   that basis in it (for example, "human-only comparison is secondary analysis of existing public revision
   logs; human-AI results are simulation only"), so "no new data" does not contradict the page.
+  Match the page kind to the contribution: a paper that proposes a named framework or developmental model is
+  `page_kind: [framework]` with `research_method: [theoretical analysis]`; a position or argument essay is
+  `[commentary]` with `[position paper]`; a review is `[synthesis]`. Cite a Preprints.org manuscript as
+  `Preprints.org` with its `10.20944/preprints...` version DOI and note in Limitations that it is not
+  peer-reviewed.
 - **Proof-of-concept evidence deferred elsewhere** ("detailed in manuscripts under review") is not a result.
   Treat such a paper as conceptual.
 - **Exploratory preprints and course projects:** if the authors describe the work as an exploratory
@@ -213,16 +285,91 @@ declarations, so a record written from frontmatter alone comes back short.
   not preserved, still ingest it when the user asks, but set `confidence: low`, cite `arXiv preprint.`
   with the DataCite DOI `10.48550/arXiv.<id>` when printed, state the preliminary status and missing
   reporting in the synthesis and Limitations, and record no concept weave where the result is too
-  provisional to change a page's claim. Do not present it as a peer-reviewed benchmark.
+  provisional to change a page's claim. Do not present it as a peer-reviewed benchmark. A conceptual or
+  other preprint deposited on Zenodo or OSF uses that repository's version DOI and venue (for example,
+  `*Zenodo*. Preprint.`), states that it is not peer reviewed, and is not relabelled `arXiv`.
+
+## Books, reports, and practitioner toolkits
+
+- **Identify the document type from the PDF, not the filename.** Read `pdfinfo` and the title/copyright
+  pages for publisher, year, ISBN, DOI, and license. A scholarly multi-chapter synthesis is
+  `page_kind: [synthesis]` with `research_method: [literature review]`; a practitioner guidance report
+  or toolkit is `page_kind: [commentary]` with `research_method: [position paper]`. Use
+  `evidence_context: educational` when the document concerns education, and add the italic no-data line
+  saying whether it is a synthesis, guidance report, or conceptual paper.
+- **Reports with no DOI still get a verified citation URL.** Use the publication page URL in
+  `source_url:` and the `## Citation` link, omit `doi:`, and verify the URL returns 200 with
+  `curl -sIL`. Archive the real `pdf-sources/<slug>.pdf`, `.pdf.txt`, and `raw/papers/<slug>.md` with the
+  same metadata header before drafting.
+- **Longer detailed summaries still obey the 2,000-word auditor ceiling.** When the user asks for a
+  longer, more detailed summary of a book, keep the synthesis at 150–220 words, give 5–7 Key Findings,
+  and target about 1,800–1,950 body words; `audit-article-sections.py` fails `over the 2000-word budget`.
+  Read the introduction, conclusion, and each chapter's “Main Takeaways” or conclusion rather than
+  recapping chapter by chapter. Quote only figures the raw extraction prints; never derive totals.
+- **A book can justify a concept-page rewrite, not just an article.** If the user asks to enhance or
+  rewrite a concept page from the book, rebuild that page's argument around the book, keep all
+  previously connected articles represented in the body, add the book to `connected_articles`, and record
+  the gap with `was missing ...` in `concept-screen.yaml`. A whole-page rewrite makes every sentence new to
+  `check-concept-prose.py`: reword a body claim repeated in Common Misconceptions instead of deleting the
+  misconception.
 
 ## Keep a scan batch inside the turn budget
 
+- **Keep the scan-source name out of public commit messages and backlog headings.** Name a batch by
+  "open-access scan" or the direct publisher/registry, not the aggregator that surfaced it. The owner's standing
+  preference is that the aggregator name not appear in git history or in `AIED-BACKLOG.md` headings/section
+  prose. If asked to remove it from commit messages, also grep the backlog and working tree and scrub those in a
+  revision commit; the rewrite procedure lives in `git-history-pii-scrub`.
+
+- **A batch the user hands over is authorized in full; the six-article cap is for discovery scans.** When the
+  user supplies N PDFs (including batches larger than six), ingest all of them; for N above the concurrent-child
+  ceiling, split into waves of at most ten drafting children and keep screening, weaves and the commit in the
+  parent. Do not trim a user-supplied batch to the scan cap. A user-requested "first set of N" from a backlog or
+  candidate list is likewise authorized for that N; prefer full-text-accessible candidates, remove the
+  ingested entries from `AIED-BACKLOG.md` and lower its ranked count, and report links for any candidate
+  whose full text could not be retrieved. Before fetching, run `check-ingested.py --slugs-file` over the
+  shortlist: a backlog can retain an entry already ingested under a page that lacks `doi:`, so remove those
+  stale entries and pick replacements rather than counting them as new. Decrement the ranked count for the
+  total deleted (new ingests plus stale removals), not only the pages created. **Recompute the counts from
+  the actual bullet lines rather than trusting the existing header and scan sentence:** the header and the
+  scan sentence can disagree, and a wrong count is carried forward if you only decrement. Count `- [` bullets
+  in the ranked section and in the whole file, set the header's ranked count and the scan sentence's total to
+  those counts, and remove only the selected lines. Also update any prose in the dated scan section that
+  restates the total (for example `All N new candidates are queued here`): the removal script only edits the
+  header count, leaving the section sentence advertising the old number.
+- **A backlog entry that returns only an abstract is not a full-text candidate.** Check the fetched
+  content, not the DOI status: a publisher page can be listed as open access and still return only
+  an abstract, while another publisher's page yields full article text. Skip abstract-only entries,
+  leave them in the backlog, and take the next accessible entry; do not create an abstract-only page.
+  A paywalled entry is handled the same way: leave it in the backlog, use the next accessible item,
+  and state in the report that the skipped item remains queued. **Replace inaccessible entries in
+  place rather than renumbering the batch:** keep the surviving selected items, append the next
+  accessible ranked entries to `selected.json`, rerun the metadata, slug, and spec generation, verify
+  the surviving slugs did not change, and move any already-downloaded PDFs to the regenerated slugs.
+  Delete discarded zero-byte or HTML files from `pdf-sources/` before extraction, and report the
+  skipped DOI separately from the replacements. See
+  `references/publisher-pdf-endpoints.md` for the direct PDF patterns for Frontiers and MDPI, the
+  Springer shell and paywall responses, and the content-type/magic-byte check before archiving.
+- **Full-text access does not make an out-of-scope item ingestible.** Screen each ranked backlog
+  candidate's topic before fetching, drafting, or adding it to a multi-wave manifest; rank order and
+  backlog membership are not topic judgments. A manifest builder that selects by publisher prefix
+  alone (for example, “first 100 Frontiers DOIs”) will pull clinical or diagnostic-medicine papers
+  into an education batch; filter on title and abstract, and replace those items from the same ranked
+  section before fetching. An accessible diagnostic-medicine or other off-domain review stays in the
+  backlog while the run takes the next in-domain item; report scope skips separately from
+  inaccessible items.
 - **Cap new articles per unattended run at about six, and write each page before reading the next paper.** Selecting ten or more papers, fetching all their texts, and only then planning the pages spends the run on reading; the cron run can stop at the turn ceiling, deliver its compaction or planning summary, and still be marked `last_status: ok`. Pick a ranked shortlist, then for each paper read full text → write its article page → move to the next. Track turns and reserve the last ~20 for weaves, gates, commit and report.
 - **A cron status of `ok` is not proof of an ingest.** Before reporting a scan's status, check `git log --oneline` since the run start, `git status --porcelain`, and `content/en/articles/<slug>.md` for the selected slugs. A failed run may have left only `raw/papers/` and `pdf-sources/` files (which are gitignored) and no commit; resume from those staged raw files instead of refetching.
+- **A user-supplied PDF that closes a backlog entry resolves that entry.** Search `AIED-BACKLOG.md` for the DOI or title, and check the saved cron output under `<AGENT>/cron/output/` for the run that screened it. After ingesting, delete the awaiting-full-text item rather than leaving it with a note, and decrement `**Total backlog:** N` by one. The backlog is explicitly work in progress only; a listed paper that now has a page makes the next session and the maintainer think it is still missing.
 - **A scheduled job that exhausts its turn budget needs its prompt capped.** Put the per-run article cap and the incremental-writing rule into the job prompt; the ceiling itself lives in `agent.max_turns`, and the full skill preambles loaded into each run dominate per-turn context. When editing a job prompt directly, back up `jobs.json`, verify the job afterward with `cronjob_manage list`, and preserve the other job fields. `cronjob_manage list` shows only a prompt preview; confirm the new cap phrase and the incremental-writing paragraph in the job's actual `prompt` field.
 - **Mine the stopped run's output before re-reading sources.** When a run stops before writing pages, its saved output under `<AGENT>/cron/output/<job_id>/<timestamp>.md` (or the `.txt` delivery) often contains a planning or compaction summary with the selected slugs, fetched metadata, facets and planned weave targets. Extract one spec file per slug from that summary and pass each spec plus `raw/papers/<slug>.md` to a drafter; this preserves triage and fetching already done instead of repeating the run.
 
 ## Drafting in parallel, weaving yourself
+
+- **Send only fields the delegation backend accepts.** With the default backend, a task object carrying
+  `description` is rejected and none of the batch starts; send `goal` and full `context` (plus
+  `images`/`output_schema` when needed). Keep the brief path, spec path, raw path, output paths and
+  return format in `context`, since the child sees no other context.
 
 A batch of five to ten papers drafts roughly ten times faster as one subagent per paper, and the split
 that works is: children write ONLY the article page (raw text path, slug, verbatim title, the frontmatter
@@ -230,16 +377,68 @@ key order, the section contract, and the gates to run), while the parent does th
 weaves, the twin sync and the commit. Screening and weaving is where judgment lives and where a wrong
 call costs a page's argument; page drafting is transcription against a contract.
 
+- **Large multi-wave runs: put the common contract in one shared `BRIEF.md`, not in every child task.**
+  For a 100-paper request split into waves of ten, write the full drafting and metadata contract once
+  to scratch, give each child only its slug plus “read BRIEF.md and your spec,” and have it return a
+  compact JSON line (`slug`, `status`, `words`, `body_links`). **Put that instruction in every task's `context` field, not only in its `goal`:** a task object that carries only the goal starts without the brief path or spec path and has to be steered after dispatch; a ten-task wave with goal-only goals wastes a turn. Repeat the full brief inside ten tasks per wave and the delegation context dwarfs the work. Store specs, drafts, metadata, and wave order
+  in one manifest; children write body-only drafts plus a small metadata JSON (facets and page kind),
+  and the parent's installer builds the frontmatter and Citation. Keep the manifest order as the wave
+  boundary so an installer can derive its ten slugs instead of retyping them. Make the metadata
+  contract explicit (`kind`, `rm`, `methods`, `disc`, `level`, `audience`, `found`, `ped`, `tech`,
+  `assessment`, `ethics`, `institutions`) and make the installer fail loudly when that file is
+  missing or malformed. After each wave, assert one installed article page per manifest slug before
+  running the gates; a child may save its metadata as `meta/<slug>.json` instead of
+  `meta/<slug>.meta.json`, and a permissive installer that prints `SKIP no meta` leaves 9 of 10 pages
+  installed while every changed-page gate still passes. Accept the alternate filename or re-dispatch
+  the missing child, then confirm the count equals the wave size. `validate-facets.py` passes vacuously when a field is absent, so a partial
+  metadata file leaves a page with silently thinner candidate sets. Carry `evidence_context` per
+  paper too: a shared installer that hardcodes `educational` mislabels any clinical or
+  non-educational source that slipped into the manifest. Validate every value against
+  the enums before installing: a plausible label in the wrong field (for example `primary education`
+  under `disc`, where it belongs only in `level`) survives the missing-field check and fails
+  `validate-facets.py` after the page is written. When a child's metadata puts a value in the wrong
+  field, repair both the installed page and the stored metadata JSON/spec; leaving the metadata wrong
+  reintroduces the invalid facet on the next install or rerun. Land and commit each wave, including its gates,
+  screens and backlog removal, before dispatching the next; a later bad wave then cannot contaminate
+  the earlier work, and each wave's `--changed` gates see only its own ten pages.
+- **Fetch and archive the whole manifest before dispatching wave 1.** A user-authorized multi-wave run
+  is not an unattended discovery scan: download every planned PDF, extract its raw text, and write its
+  spec once up front, using a small thread pool (about five workers) and checking `%PDF` per file.
+  Fetching inside each wave serializes network latency and leaves the other nine children idle; with
+  sources already on disk every wave starts drafting immediately.
+- **Keep batch post-processing in saved helper scripts, not shell heredocs.** A delegation-result turn
+  is unattended, so the shell guard refuses a `python3 - <<'PY'` block as script execution and stops the
+  command before it runs. Write the installer, screen builder, backlog remover, or JSON audit helper with
+  `write_file` and invoke it by path; the next wave reuses the same script instead of retyping it. For a
+  one-line listing, use `jq -r '.[].slug' batch_meta.json > slugs.txt` rather than reaching for a Python
+  heredoc.
+
 **Keep the screen separate from the edits: never dispatch one "screen and edit" child per concept page.** A child asked to judge a single candidate article–concept pair reads insertion as its job and accepts nearly every pair, so acceptance balloons. Run the significance screen as a read-only verdict pass first: batch many pairs per reviewer, require `keep` or `remove` with a one-line reason and no file edits, and have the parent apply only `keep` verdicts. State the expected skip rate in the brief: a single empirical paper usually changes 1–3 concept pages, a single conceptual paper 0–2, and a broad multi-strand report 3–6 (acceptance near 10%).
 
-- **Pre-write one spec per paper before dispatching.** Put the raw path, target path, exact frontmatter
-  block with facet sections pre-assigned, key facts with exact figures, and a proposed synthesis angle in
-  a small spec file; then the child's job is prose rather than taxonomy. Still run `validate-facets.py`
-  yourself: children will occasionally move a facet the validator rejects, and their report is where you
-  learn which one shipped.
-- Tell each child to `git add` its page before gating (`--changed` skips untracked files) and to run the
-  plain-language, article-style, first-mention and recent-article-audit checks above, which the scoped
-  suite omits. Give the child the practitioner-summary-writing standard explicitly (APA in-text opening,
+- **Pre-write one spec per paper before dispatching.** Put the raw path, target path, a proposed
+  frontmatter block, key facts with exact figures, and a proposed synthesis angle in a small spec file;
+  then the child's job is prose rather than taxonomy. Generate every task's slug, raw path, spec path and draft path from one manifest rather than retyping long slugs into each brief: a single-character drift sends a draft to a filename the installer never sees (it prints `SKIP no draft`), and a child who notices the mismatch may quietly save under the corrected name. Treat every proposed facet as provisional until
+  validated: a concept slug occupies one fixed vocabulary section, so a slug put under the wrong facet
+  is rejected rather than accepted as an alias (`academic-integrity`, `group-work`, `feedback`, `ai-detection`, `formative-assessment`, `authentic-assessment` and `ai-feedback-quality` are assessment; `self-regulated-learning`,
+  `metacognition`, `self-efficacy`, `student-engagement` and `career-development-and-readiness` are pedagogy; `critical-thinking` and `cognitive-offloading` are foundations;
+  `multilingual-learning`, `equity-in-ai-education`, `bias-mitigation`, `inclusive-learning`, `differential-effects-across-learner-groups` and `culturally-relevant-pedagogy` are ethics (the last despite its name); `change-management` is institutions;
+  `adult-learning`, `primary education` and `special education` are levels, not disciplines; `professions-education` and `medical-education` are discipline values, not facet slugs;
+  `human-ai-collaboration`, `agentic-ai` and `framing-ai-use-for-students` are foundations; `tpack`, `professional-training`, `creativity` and `empathy` are pedagogy. `discipline` and `level` values are spaced enum strings (`physics education`, `vocational education`, `primary education`), not concept slugs; a hyphenated or concept-slug spelling fails `validate-facets.py`. A slug occupies one facet field only: adding `academic-integrity` to ethics duplicates its assessment placement and fails validation). `page_kind` is its own closed enum — `case study` belongs to `research_method`, never
+  `page_kind`. Do not guess placement from the topic: `structural-equation-modeling` is not a `methods`
+  value (use `research_method: [survey]` with `methods: [quantitative-research]`), `learning-analytics`
+  is `technology`, `technology-acceptance-model` is also `technology`; `universal-design-for-learning`,
+  `inclusive-learning` and `sustainability` are `ethics`; `educational-policy-ai` is `institutions`;
+  `prompt-engineering` is not `pedagogy`, and `teacher educators` is not an `audience`
+  enum value (`instructors`, `faculty developers`, `researchers`). `interviews` is a `research_method`
+  label, not a `methods` value; `explainable-ai` is not a `technology` facet and
+  `theory-of-planned-behavior` is not a `foundations` facet — keep those as inline concept links rather
+  than forcing them into a section. Run `validate-facets.py` on the
+  proposed blocks before dispatch when possible; otherwise expect several children to relocate slugs,
+  and read the facet they shipped from their report.
+- Stage new pages before `--changed` gates (`--changed` skips untracked files): either let the parent
+  stage after children finish (children can run the slug-scoped gates without running git), or tell
+  children to `git add` their one file. Never let a child commit. Give each child the plain-language,
+  article-style, first-mention and recent-article-audit checks above, which the scoped suite omits. Give the child the practitioner-summary-writing standard explicitly (APA in-text opening,
   one or two numbers in the synthesis, one per finding, audience-labeled practice bullets): a child
   briefed only on the section skeleton produces an encyclopedia entry that passes the shape gates.
 - **Body links are mandatory; synthesis links do not count.** Every new article must carry at least 2
@@ -256,16 +455,32 @@ call costs a page's argument; page drafting is transcription against a contract.
   --changed` yourself after staging, and send an over-budget page back to the SAME child with
   `delegate_task(action='continue')`, a concrete target range and the instruction to preserve every
   inline link; re-run the audit on the returned page.
+- **Put the no-data notice instruction in the drafting brief, not only in the parent checklist.** When a
+  batch includes conceptual, position, or theory papers, tell the child to place the italic
+  `This page summarizes a conceptual paper. It reports no new data: ...` line immediately after the synthesis
+  blockquote and to attribute cited statistics to their sources. A generic article-shape brief omits this and
+  children ship conceptual pages without the notice.
 - Expect children to move a facet the validator rejects rather than invent a value; read the facet they
   shipped in the report instead of assuming yours landed.
 - Children report "N with numbers to review" as clean. Run the digit check yourself across the batch
   before trusting it; the per-page gate can report nothing while five pages hold their figures.
-- Never let a child commit. Ingest commits are one per batch, with the weaves and twin sync inside them.
+- **When a script batch-applies weaves for several papers, key the article slug by concept page.** A single module-level `slug` constant silently appended one article to every concept page's `connected_articles`; four pages ended up pointing at the wrong paper. Build an explicit `concept -> article_slug` map, assert each page's list contains its mapped slug and none of the other batch's article slugs, and inspect the `git diff` of every concept page before committing. The same mapping must key the `concept-screen.yaml` integrated decisions so a misapplied slug is caught before the gate run.
+- **Anchor weave insertion points on full lines, never on a phrase that stops inside a heading or sentence.** A scratch script replacing `"**Perceptual notation"` as an "after" anchor spliced the new paragraph into the middle of the bold heading and truncated its remainder. Pick an anchor spanning a complete line or paragraph boundary, assert `t.count(anchor) == 1`, insert `\n\n` on both sides of a paragraph (or keep the page's bullet spacing), and read the per-page `git diff` before running gates; the prose gates cannot see a malformed heading mid-paragraph.
+  **`apply_screen.py` has the same boundary edge when an anchor paragraph is immediately followed by a heading with no blank line:** its block-end search skips past the heading and inserts the weave under the next section. Inspect each concept page's diff for section placement, not just `check-concept-prose.py`; move the paragraph above the heading and restore the blank line.
+  **An anchor must match the source text literally.** A phrase that spans a wikilink (`[[slug|text]]`) in the page will not match even when the visible prose reads correctly; choose a contiguous phrase outside the link or the plain-text tail of the paragraph, and assert `body.count(anchor) == 1` before running `apply_screen.py`.
+  **An anchor that sits on a `- ` list item makes `apply_screen.py` append the weave as another `- ` bullet in that contiguous list.** Write the weave text as a complete bullet with its bold lead when it belongs in a study list, or choose a paragraph anchor when the addition should be prose.
 - **A child's description of the frontmatter it wrote is not evidence.** Check the key in the staged file
   (`grep -c '^ai_assist:' <page>`) instead of trusting the report: a staged page has arrived claiming the
   mandated disclosure entry while carrying no `ai_assist` key at all, and its sibling claimed a title
   change the file did not contain. The key-set check in the install step is what catches both, which is
   why pages are installed through it rather than copied into `content/` by hand.
+- **A copied install script may expect short config keys; verify every configured facet actually landed.**
+  Batch installers often read `c.get('found')`, `c.get('ped')` and `c.get('tech')` rather than the full
+  frontmatter names. If `configs.json` uses `foundations` / `pedagogy` / `technology`, those values are
+  silently skipped: the page still passes `validate-facets.py` (vacuously) but is missing the declared
+  facets, and `enumerate_concept_candidates.py` returns a smaller candidate set. After installing, grep
+  each new page for every typed facet field in its config; if a facet was skipped, insert the line before
+  `sources:` and rerun facet validation and candidate enumeration.
 - **Close the back-link side once the page exists.** An older article may already name the study in prose
   before its page is created (author + "and colleagues", an online-first version). After landing the new
   page, grep `content/en/articles/` for the first author's surname and distinctive title words, read each
@@ -278,6 +493,51 @@ After any weave, close it before moving on: add the article to `connected_articl
 concept's `ai_assist`, bump `updated`, copy the English `connected_articles` line into every locale
 twin, and run `check-translation-parity.py --page <concept>` until it prints `0 failing`. A weave that
 skips the twins leaves 20–40 translated pages failing parity even though the English page is perfect.
+
+- **`apply_screen.py` does not edit the concept page's `connected_articles` line.** It inserts the
+  prose and narrative citation, bumps `updated`, appends the screen block and dedupes `ai_assist`;
+  append the article slug to each woven page's `connected_articles` yourself and run
+  `facet_copy.py --replace` so every locale twin gets the identical line. Check the `git diff` of both
+  concept pages before committing. The script also stamps its own hard-coded revision model id
+  (`deepseek/deepseek-v4.1-flash-1017`) and the current date in `ai_assist`; a fixup keyed to an
+  earlier date will miss the new entry, so inspect the last entry after every weave. Change only the
+  newly appended entry's `model:` line to the active model, never rewrite historical entries. If the
+  page had no `ai_assist`, add the single entry under one `ai_assist:` key; inserting a second
+  `ai_assist:` near `reviewed_by:` creates duplicate YAML keys and passes a shallow key scan.
+- **Normalize the screen sentences before running `apply_screen.py`.** Screen-result JSON is new prose
+  that no article gate reads: convert British spellings (`practised`, `judgement`) in
+  `screen_results/*.json` first, and put the narrative citation inside the parenthetical as
+  parenthetical as `([[slug|Author et al., 2026]])` rather than `([[slug|Author et al. (2026)]])`, which renders as
+  double parentheses; keep accents in display names. When the author is the sentence subject use
+  `Author and Author (2026)` / `Author et al. (2026)`; inside parentheses use `Author & Author, 2026`
+  / `Author et al., 2026`. Do not repeat the same author in a narrative mention and a trailing
+  parenthetical citation; link the narrative mention once. Every weave should cite its article once,
+  or `apply_screen.py` adds a bare back-link. **Before applying, audit every `integrated[].sentences`
+  in `screen_results/*.json` for its `[[<article-slug>|` link; screen reviewers frequently return the
+  weave prose with no citation at all, and the concept gates pass after `apply_screen.py` fills in
+  the bare back-link.** Patch missing citations into the JSON, re-run US-English on the screen
+  sentences, then run `apply_screen.py ... --dry` and require `back-links added: 0` before applying;
+  any nonzero count means a citation was missed. Run `check-us-english.py` on the woven pages afterward.
+- **A `connected_concepts` parity failure exposed by a weave is usually pre-existing twin drift.**
+  Once `facet_copy.py` edits a twin's `connected_articles`, that twin enters parity checks for every
+  facet, so an older mismatch such as a missing `connected_concepts` slug fails the full gate even
+  though the new copy is correct. Copy the English `connected_concepts:` line to all twins with the
+  same `facet_copy.py --replace` call, stage them, and rerun parity; `facet_copy.py` accepts any
+  `connected_*` line.
+- **`apply_screen.py` rejects a weave target that is not in the candidate set.** A dry run reports
+  `candidate mismatch ... extra=['concept']` when the concept page is not declared by a typed facet or a
+  body wikilink in the article. Do not suppress the mismatch: either add a natural first-mention link in
+  the article body (or synthesis) so the concept becomes a real candidate, or move the weave to a concept
+  the article actually declares. After editing the article, rerun `enumerate_concept_candidates.py`, rebuild
+  `candidates_full.json` and the screen JSON, and rerun `apply_screen.py --dry` until the mismatch list is
+  empty.
+- **`apply_screen.py` globs every JSON in `screen_dir` and appends records.** Keep `candidates.json` outside the screen directory (a candidates file inside raises `KeyError: 'article'`), and delete an article's existing `- article:` block from `concept-screen.yaml` before re-running for that article; the script appends a second block and `check-concept-screen.py` reads the first, stale one.
+- **When a locale translation wave is mid-flight, stage only the weave's `connected_articles` line in
+  each twin.** The twin files carry uncommitted body edits from the wave, so `git add` would capture
+  incomplete translations in the ingest commit. Build the index blob from `git show HEAD:<path>` with
+  only the `connected_articles` line replaced (or apply a one-line patch with `git apply --cached`) and
+  write it with `git update-index --cacheinfo`; verify `git diff --cached --numstat` is `1 1` for those
+  twins and leave the body edits unstaged. Twins with no other edits can use a normal `git add`.
 
 - Candidate set = every typed facet the article declares (slugified) plus every inline wikilink. Enumerate
   both in one pass; a screen built from its own reading of the article misses pairs the gate counts.
@@ -292,8 +552,9 @@ skips the twins leaves 20–40 translated pages failing parity even though the E
 - **Resolve dangling links before the first-mention gate.** Never pipe a generic word (`framework`,
   `secondary analysis`) to an invented slug. If `enumerate_concept_candidates.py` reports a dangling
   link, replace it with plain text or the real concept slug, then rerun the enumeration because the
-  candidate set changes.
-- **Append the record through `yaml.safe_dump` and back it up first.** Reason strings carry apostrophes and quotes (`students' own`, `'keyword' 12`), so a hand-built single-quoted YAML block breaks parsing; load the list, append dictionaries, dump with `sort_keys=False`,  re-parse with a count assertion, and keep a backup because the file is gitignored.
+  candidate set changes. Wikilink targets are case-sensitive: a child's `[[Human-ai-collaboration|...]]`
+  is dangling even when the display text reads correctly; compare the slug literally and lowercase it.
+- **Append the record through `yaml.safe_dump` and back it up first.** Reason strings carry apostrophes and quotes (`students' own`, `'keyword' 12`), so a hand-built single-quoted YAML block breaks parsing; load the list, append dictionaries, dump with `sort_keys=False`,  re-parse with a count assertion, and keep a backup because the file is gitignored. **Do not splice new `no_change` lines into the block text with regex:** existing entries mix folded `>-` reasons with inline single-quoted reasons, and an insertion can land outside the quote or on the wrong line and make the whole record unparseable; load, edit, and dump through YAML instead.
 - **Name the discipline page from the study setting, not just from the written frontmatter.** The
   gate can only see `discipline:` values and inline links, so an omitted field hides the page from
   every check. For each article ask which discipline page owns the course, program, population or
@@ -311,12 +572,14 @@ skips the twins leaves 20–40 translated pages failing parity even though the E
   record, then rerun the gate. A repair that adds body links must therefore end with a screen
   update, not only the style gates.
 - Acceptance runs near 10 percent. A batch that integrates most of its candidates is padding.
+- **Never impose a one-weave-per-article quota.** A wave may legitimately yield zero concept or FAQ edits for a paper: an example, a corroborating case, or a second taxonomy beside stronger evidence is a `no_change`. The user's significance bar applies per pair, not per batch size.
 - A pair qualifies when it changes what the page says: a property the page treats as a byproduct becomes a
   designed layer, a study quantifies a gap the page only asserts, or it replaces the axis the page sorts on.
 - **A conceptual paper qualifies through the framing it changes and only there.** It cannot qualify where the
   page's claim is empirical: with no results the honest sentence is a proposal, which weakens a page built on
   measured findings.
-- Every `no_change` verdict carries grep evidence from THAT page (`'unnatural attentiveness' -> 1 hit`), using the concept page's own subject and the source's claimed axis — never one article keyword repeated across every candidate. A dismissal without a matching line is a claim nobody checked. Read broad hub pages (`benchmark`, `assessment`, `learning-analytics`, `educational-measurement`) before dismissing them: they are long and look saturated, but the source's missing axis (profile-contingent safety, rubric-structure shift, annotation-reference reliability) is the claim to check; if the page lacks it, weave it and name that gap in the record.
+- Every `no_change` verdict carries grep evidence from THAT page (`'unnatural attentiveness' -> 1 hit`), using the concept page's own subject and the source's claimed axis — never one article keyword repeated across every candidate. Do not use a section heading as the keyword for a discipline or level dismissal: `check-concept-screen.py` rejects heading-only matches such as `learning-sciences ('How the learning sciences relate to their neighbours' 1)`; grep the page body for a content phrase and record that count (`'epistemic oversight' 1`). A dismissal without a matching line is a claim nobody checked. Read broad hub pages (`benchmark`, `assessment`, `learning-analytics`, `educational-measurement`) before dismissing them: they are long and look saturated, but the source's missing axis (profile-contingent safety, rubric-structure shift, annotation-reference reliability) is the claim to check; if the page lacks it, weave it and name that gap in the record.
+- **A green concept-screen gate is coverage, not a significance verdict.** The gate passes when every candidate has a recorded decision, including an all-`no_change` record; do not report the ingest complete on that green alone. Inspect the `integrated` entries in `concept-screen.yaml` and run a read-only significance pass over the live concept pages (paired articles per reviewer, returning exact section, anchor, sentences and gap, or a removal reason); apply only keep verdicts through `apply_screen.py`.
 - **If the user challenges an all-no-change screen, treat the screen as unverified until re-read.** Re-open each candidate hub page's actual claims, amend the existing `concept-screen.yaml` record (move the qualifying slug from `no_change` to `integrated` with a `was missing ...` gap), apply only the surviving weaves, sync the locale twins, and commit the correction. Do not defend a count-only dismissal; a page-side keyword count can be zero because the page uses different vocabulary for the same claim.
 - **A declared discipline or level is a candidate on the same standard, never a "setting".**
   When `discipline:` or `level:` names a concept page, the finding may belong on that page.
@@ -406,6 +669,8 @@ job. Audit **every pair from the day's commits**, not only the latest batch:
 
 One or two FAQs per batch is normal; four plausible candidates yielding one edit is normal too.
 
+- **When asked whether a batch suggests new pages, recommend before creating.** Grep the existing FAQ and concept pages for the proposed question first. A new FAQ earns a recommendation only when no existing FAQ answers that question directly and the batch has empirical evidence behind it; a single conceptual or framework paper is not enough. A new concept page needs a recurring cross-source construct, not one author's framework: route single-author frameworks into existing `ethics` and `theories-and-frameworks` pages, and say plainly when the right move is a weave rather than a new node. Do not create the suggested pages until the user asks.
+
 - **A paper that introduces a DESIGN AXIS the FAQ never mentions qualifies.** Grep the FAQ for that axis's
   own vocabulary (`pacing`, `deadline`, `schedule`, `notification` -> 0 hits) before claiming coverage.
 - **An unvalidated design proposal does not qualify for a FAQ built on measured results.**
@@ -413,15 +678,18 @@ One or two FAQs per batch is normal; four plausible candidates yielding one edit
   FAQ about whether to design a tutor that withholds answers. Check the object of the study.
 - **Put the limits in the FAQ prose.** Cross-course comparisons, uncontrolled cohorts and the privacy
   question raised by nudging study timing belong in the answer, not only on the article page.
-- House style holds: zero external URLs, zero tables, wikilinks only, `updated` bumped, `ai_assist` entry
-  appended INSIDE the list.
+- **For any FAQ edit, load `kb-faq-page-editorial` and follow its revision procedure before editing.** Keep the evidence threshold above.
+- **Allow a compact comparison table.** A compact table works for a genuine comparison such as "What you see / What to do / What to avoid"; prefer prose or bullets when the table would contain paragraphs. Preserve a useful existing table. For agent-written prose, otherwise keep zero external URLs, wikilinks only, `updated` bumped, and `ai_assist` appended INSIDE the list. A user-supplied replacement draft may keep its tables and authoritative primary-source links; do not strip them unless the user asks.
 
 ## Gates that matter for a batch
 
 **Before trusting any local green, run the suite the way CI does:** `python3 tooling/scripts/run-gates.py --changed --cold`.
 `--changed` scopes the page gates but runs the corpus gates IN FULL, and three of them (12 currency escapes, 20 AI
 disclosure, 21 evidence context) fail only in that form. A hand-picked set of page gates can be green while CI rejects the
-push on all three. The three defects, all produced by this workflow and all cheap to prevent:
+push on all three. When another task has uncommitted locale edits, `--changed` also sees those files and can fail on
+half-translated twins outside the ingest. Run the article and concept gates on explicit slugs, and run the full suite
+only on an isolated tree (a clean worktree, or after committing the ingest); never stage the other task's files to make
+the suite green. The three defects, all produced by this workflow and all cheap to prevent:
 
 - **Escape `$` in every figure you write.** `$3.8 per pupil — $3.71 median` renders as math. Write `\$3.8`. Children
   drafting pages write plain `$` almost every time, and the same gate reads concept-page weaves, so a parent's
@@ -449,7 +717,8 @@ fewer than two links in the prose outside the synthesis, same-text pipes, and le
 body-link thinness.** `check-concept-first-mentions.py` reads the synthesis blockquote, so pages with
 all their links in the synthesis pass every scoped gate. Run this audit on the batch date window and
 require no `DEFECT body links` before committing; `REPORT body links 2 (target 3+)` is still worth
-fixing to 3–5.
+fixing to 3–5. The audit prints a line only for pages with a defect or a report, so a clean page is
+absent from its output; absence means it passed, not that it was skipped.
 
 ```bash
 tooling/scripts/validate-facets.py                       # facet placement, names the correct section
@@ -457,9 +726,12 @@ tooling/scripts/validate-facets.py                       # facet placement, name
 #   labels (`system development`, `design and evaluation study`, ...), so a methods-section facet
 #   slug such as `design-based-research` is rejected even though it is a valid concept link. A
 #   design report that deploys a system with no measured outcome is `research_method: [system development]`.
-#   Read the comment above the enum before proposing a new value: exclusions are deliberate
-#   (`design-based research` was removed 2026-09-20 so a method is not stated twice), and the
-#   mapping is `design and evaluation study` for classroom DBR, `action design research` for the IS variant.
+Read the comment above the enum before proposing a new value: exclusions are deliberate
+(`design-based research` was removed 2026-09-20 so a method is not stated twice), and the
+mapping is `design and evaluation study` for classroom DBR, `action design research` for the IS variant.
+The same enum accepts `delphi` (not `delphi study`), `literature review` (not `systematic review`) and
+`structural equation modeling` (never a `methods` slug); use `survey` or `interviews` rather than a
+non-enum `mixed methods`.
 python3 tooling/scripts/verify-number-grounding.py --changed
 python3 tooling/scripts/check-article-style.py --changed   # APA author opening, linked title, numeric load
 tooling/scripts/audit-article-sections.py --changed       # word budget + canonical section names
@@ -474,12 +746,18 @@ python3 skills/research/wiki-inline-links/scripts/check_list_formatting.py . --a
   one-item lists, which `check_list_formatting.py` rejects (CI gate 11) while every local gate stays green.
   Subagents asked for an "ordered list" produce the loose form about as often as the tight one, so run this
   gate on anything a subagent drafted before the commit.
-- **Key Findings carry findings, not coefficients.** `check-summary-plain-language.py <slugs>` (CI gate 16)
-  rejects any Key Findings item containing statistical notation — `SD = 8.1`, `p = .001`, `F = 0.548` — and
-  a delegated draft violates it roughly half the time, because the figure is the most compact way to state
-  the result. Put the comparison in words ("4.04 against 3.85") and move the notation to the analytic
-  section that discusses it; the page keeps every number and the practitioner surface stays readable.
-  Run it on the batch's article slugs, since it is not in the local scoped suite above.
+- **Limitations has a 2–6 bullet cap.** `audit-article-sections.py` fails `limitations has 7 bullets (want 2-6)`. Merge related limitations into one bullet rather than deleting content, then re-run the audit.
+- **A practice bullet's bold lead must be one registered audience label.** `**Instructors and educational technology developers.**` fails `check-summary-plain-language.py` with `practice bullet has no audience label`; split the roles into two bullets and give each one label.
+- **Digits in model names and embedded labels count as numbers in style checks.** `GPT-5 Thinking`, `Gemini 2.5 Pro`, and `L2` can push `check-article-style.py` warnings in the synthesis and Key Findings; write "second-language" for `L2`, refer to "the top two models" or "the two highest-scoring models" there, and name versions in the body.
+- **A repeated-survey page needs its body series trimmed, not only its synthesis.** `check-article-style.py` fails body density above 8 numbers per 100 words; year-by-year cohort percentages, contact counts and mean runs can exceed that even after the blockquote is cut. Replace multi-wave series with the trend and one endpoint contrast, leaving exact values in the Key Findings or one results sentence.  **A full results paragraph can be the density culprit: drop the inferential parentheticals (`F(2, 444) = ...; p < ...`) and keep only the group means and standard deviations the claim needs.** Seven ANOVA lines can push a 1,000-word page over the cap by themselves; the finding survives without the test-statistic catalogue.  In the Key Findings, write "final cohort" / "first two cohorts" instead of listing years, or the per-item number warning persists. When the synthesis still exceeds the digit cap, spell out incidental counts and durations ("three- and six-month follow-up", "the same examination"): the style check counts digit tokens, not factual precision. Remember the count includes the author year in `Author (2026)`, every year in a date span and repeated years: replace "between 2016 and 2025" with a duration phrase such as "over the decade to 2025" and drop an event year ("in the later years") before cutting a substantive figure.
+- **Findings carry findings, not coefficients.** `check-summary-plain-language.py <slugs>` (CI gate 16)
+  rejects statistical notation in **both the synthesis blockquote and Key Findings** — `SD = 8.1`,
+  `p = .001`, `F = 0.548`, and an effect-size symbol in a synthesis sentence such as `η² = 1.374`.
+  Put the comparison in words ("4.04 against 3.85") and move the notation to the analytic section
+  that discusses it; the page keeps every number and the practitioner surface stays readable. A
+  delegated draft violates this roughly half the time, because the figure is the most compact way
+  to state the result. Run it on the batch's article slugs and on any existing article you revise,
+  since it is not in the local scoped suite above.
 - **Write for educational practitioners, not encyclopedia readers.** The audience is a teacher, coach,
   principal or dean deciding how AI helps or hurts student learning and under what conditions — not a
   Wikipedia reader, a blog visitor or a buyer. The synthesis opens in APA in-text style
@@ -489,6 +767,7 @@ python3 skills/research/wiki-inline-links/scripts/check_list_formatting.py . --a
   source; translate the effect that matters into a benchmark a practitioner knows.
   `check-article-style.py` is only an upper bound — the full standard and a worked example are in
   `practitioner-summary-writing`.
+- **Run the declared-concept coverage audit on the wave's slugs before committing.** `check-concept-first-mentions.py` reads only the typed facets (not `discipline`, `level` or `audience`) and only the synthesis, so it can pass while the article's own discipline is never linked. Run `python3 skills/research/wiki-inline-links/scripts/declared_unlinked_audit.py <WIKI> <slug> ...`, inspect the lexical hits, apply genuine links with `apply_declared_links.py --audit <report>` after reviewing its log, add `no_change` records for newly linked candidate targets, and re-run the changed gates. Do this after every install wave, not only when the user reports a missing link.
 - **Every declared concept is linked where it is FIRST named, and the synthesis blockquote counts.**
   `check-concept-first-mentions.py <slugs>` (CI gate 7) reads the synthesis line by line; a page can link
   `[[assessment|assessment]]` in the body three paragraphs later and still fail, because the first naming is
@@ -496,6 +775,11 @@ python3 skills/research/wiki-inline-links/scripts/check_list_formatting.py . --a
   case survives. The gate also matches a concept's ordinary synonyms, not only its slug: if the
   synthesis says "language models" before a later `[[llm|LLM]]`, or names "benchmark" before linking
   it, add the piped link at the first phrase (`[[llm|language models]]`, `[[benchmark|benchmark]]`).
+  **Do not global-replace a phrase to add the first-mention link.** The same phrase can appear in
+  `title:`, `## Citation`, and the body; a whole-file replacement can insert `[[...]]` into the
+  frontmatter and silently break the title. Edit only the `> **Synthesis:**` line—split the file into
+  lines and replace on the line starting `> **Synthesis:**`—then check that `title:` contains no
+  wikilink before rerunning the gate.
   This gate is invisible locally on a clean tree (its `--changed` set comes from CI's push
   base), so pass it the range's article slugs explicitly before pushing — and only article slugs: hand it
   the concept slugs instead and it scans nothing and prints `OK - N page(s)`, the same green a real pass
@@ -512,15 +796,34 @@ python3 skills/research/wiki-inline-links/scripts/check_list_formatting.py . --a
   a heading invented as "What this means for teachers" fails even when the section is correct. **`## Limitations`
   is required after the practice section**: `## Scope and open questions` is an additional section, not a
   replacement, and placing Limitations before practice fails with `practice section sits after limitations`.
+  **Renaming a legacy heading to `## What this means for practice` creates a duplicate if the page already
+  has that section.** Rename the old section to a distinct thematic H2 or merge it; `audit-article-sections.py`
+  then passes and the practice block remains canonical.
 - `validate-facets.py` is the arbiter of which field a slug belongs in, and `level: teacher education` is
   valid while a hyphenated `teacher-education` is not. Keep `research_method` distinct from `methods`:
   values such as `quantitative-research` and `benchmark` belong in `methods`, not `research_method`; `page_kind`
-  accepts `evaluation` but not `benchmark`.
+  accepts `evaluation` but not `benchmark`. A survey or structural-equation-model study puts `survey` (or
+  `structural equation modeling`) in `research_method:` and `quantitative-research` in `methods:`; never put
+  `survey` or `structural-equation-modeling` in the `methods` facet, which accepts only its registry concept slugs.
 - **`check-article-style.py` takes the bare slug, like `verify-number-grounding.py`.** Passing a file path
   sends it down the not-found branch — it prints `page does not exist` and exits 0, leaving the check
   ambiguous; brief children to pass `<slug>` and require 0 warnings.
+  **If it says the synthesis does not name an author for a correctly accented surname,** its author regex only
+  accepts capital initials in `[A-ZÀ-Ý]`, so uppercase letters beyond that block (for example `Ş`) are invisible
+  to it. Do not strip diacritics from the name or citation; include an ASCII-initial coauthor from the citation
+  in the first sentence alongside the first author ("Şimşek, Direkci, and colleagues (2026) ...") so the gate
+  can match a name.
 - US English must be run on the WOVEN CONCEPT PAGES and the revised FAQ, not only the article: a weave is new
   prose that `check-us-english.py <article>` never reads.
+- **`check-self-reference.py` reads `the corpus` as a reference to the wiki even when it names a study's own corpus.** A weave sentence such as “a third of the corpus sits outside every cluster” fails with a truncated report line; rewrite the phrase to the concrete population (“a third of the publications”) and rerun the checker on the concept page. A weave phrase such as `the page's warning` also trips the same register; write `that warning` and state the claim about the subject. Run this checker on every woven concept page after `apply_screen.py`; `check-concept-prose.py` does not include it. A direct run also flags the required italic `This page summarizes a conceptual paper` notice on conceptual articles; do not rewrite that notice to satisfy it — the full gate suite passes with it.
+- **Respell from the checker's exact word list as whole tokens, case variants included.** A substring pass on
+  `analyse` rewrote the noun `analyses` as `analyzes`; a lowercase-only pass left `Specialised` behind, and a
+  lowercase-only `artefact -> artifact` pass left `Artefact` in a framework phase label and a Limitations
+  bullet. Apply the replacements per reported word (including capitalized forms), re-read the changed
+  sentence, and re-run the checker rather than trusting the count to have reached zero.
+  **`respell-us-english.py` and `check-us-english.py` both rely on curated lists and can miss forms
+  such as `personalisation`, `favourable`, `organises`, `organisational`, `grey` and `synthesises`;
+  rerun the checker after the respell pass and read the changed prose for the remaining forms.**
 - **`--changed` skips untracked files, so a brand-new page passes by not being seen.** A drafted page is
   untracked until `git add`, and `verify-number-grounding.py --changed` then prints `0 with numbers to
   review` for it while the page holds a number the paper never prints. `git add` the new pages before the
@@ -539,7 +842,10 @@ python3 skills/research/wiki-inline-links/scripts/check_list_formatting.py . --a
   blank line around each added bullet block.
 - **Run `date -Iseconds` before stamping anything.** A batch stamped its pages to 13:00 against a machine
   clock reading 07:38, and gate 18 rejected every one of them as a future date. The clock is a tool call,
-  never an assumption about what time it feels like.
+  never an assumption about what time it feels like. Copy the literal output into the install script;
+  do not replace it with a hand-written or rounded time ahead of the clock. If the bad stamp is already
+  committed but the commit is unpushed, correct the stamp and amend rather than shipping a date failure;
+  if the work is shipped, use the revision-commit path above.
 - Before the build, parse every changed file with a YAML loader that rejects duplicate keys at any depth. An
   appended `ai_assist` entry that leaves two `agent:` lines in one item passes a top-level key scan and then
   fails `astro check` with `Map keys must be unique`, after the content is finished.
@@ -568,14 +874,15 @@ reads the Astro content schema.
   that same commit, so the local base hid it. When the real creation time is unknown, stamp the page at or
   just before the commit — and run `python3 tooling/scripts/check-created-dates.py` (no `--changed`, it is
   cheap over the whole corpus) *after* the commit lands, when the adding commit is HEAD and the comparison is
-  real. If it names a page, do not retype a guess: `git log -1 --format=%cI <sha>` on the adding commit is the
-  value, and the repair is a one-line follow-up commit rather than an amend of shipped work.
+  real. If it names a page, do not retype a guess: `git log --diff-filter=A -1 --format=%aI -- <path>` on the adding commit is the
+  value (`check-created-dates.py` reads the author date, `%aI`, not the committer date), and the repair is a one-line follow-up commit rather than an amend of shipped work. Set `created:` to that time and append a `revision` entry to `ai_assist` when the repair is committed. A page named by the whole-corpus check may belong to an earlier unpushed commit rather than the ingest you just made; attribute it to its adding commit and land the repair as its own `--role revision` commit instead of folding it into the batch.
 
 ## What to tell the user
 
 - Which inputs were duplicates and where each already lives.
 - Per paper: empirical or conceptual, and the evidence for that call.
 - Per weave: the distinguishing claim in one line. Per drop: that it was screened, not forgotten.
+- **A follow-up asking which recent ingests released free tools, benchmarks, models, or libraries is an artifact-availability pass, not a prose review.** Run the procedure in `external-site-claim-verification` ("Auditing a batch for free artifacts"): scan each raw body before references, repair wrapped URLs, check repository contents and gated model pages, and report verified, placeholder, dead, and unreleased items separately.
 - That a woven concept page or revised FAQ is now stale in every locale that translates it, so a locale
   refresh is queued work rather than a surprise.
 - Commit subject-line only, from a message file (`git commit -F` or the repo's commit wrapper), never `-m`:

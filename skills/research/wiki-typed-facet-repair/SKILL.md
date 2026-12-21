@@ -24,11 +24,16 @@ not a new facet.
 1. **An invented enum value.** The five non-concept fields do not accept hyphenated concept slugs or
    self-descriptive phrases. `research_method: [mixed-methods-research]` and
    `research_method: [predictive modeling]` both fail, because the allowed tokens are lowercase
-   space-separated (`mixed methods`, `survey`, `instrument development`, `position paper`, …).
+   space-separated (`survey`, `instrument development`, `position paper`, `design and evaluation
+   study`, …). There is no `mixed methods` token: use `survey` for a mixed-method survey or `design
+   and evaluation study` for a mixed-method evaluation. `delphi study` -> `delphi`, `systematic
+   review` -> `literature review`, and `design-based research` -> `action design research`.
    Fix by choosing the nearest allowed token, not by inventing a synonym.
-2. **A real concept slug in the wrong section.** `privacy` lives in `ethics`, `assessment-validity`
-   and `ai-detection` live in `assessment`, and `item-response-theory` lives in `assessment`; putting
-   any of them under `foundations` fails even though the slug exists. `validate-facets.py` names the
+2. **A real concept slug in the wrong section.** `privacy` and `inclusive-learning` live in
+   `ethics`, `assessment-validity`, `ai-detection` and `academic-integrity` live in `assessment`,
+   and `item-response-theory` lives in `assessment`; putting any of them under `foundations` fails
+   even though the slug exists. `governance` lives in `institutions`, while `cognitive-offloading`
+   and `ai-literacy` live in `foundations`. `validate-facets.py` names the
    section that does own the slug — read that line and move the value, never delete it, and never
    duplicate it across two fields (the gate also fails a slug that appears twice).
 

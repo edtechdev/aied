@@ -146,6 +146,34 @@ If the raw record has no title, use the first `[..](https://…)` text in `## Ci
 - The `## Citation` block keeps the same full title and the source link.
 
 
+### 13b. Source becomes unavailable, withdrawn, or under review
+
+When the user asks to flag an article whose source has gone offline or is being re-reviewed, treat it as a
+page-quality edit, not a deletion:
+
+1. **Verify the current record and find live versions.** Fetch the dead URL and record its exact message
+   (for example, an SSRN 410 page says the paper “is under review or has been removed at the request of the
+   author, SSRN, or the rights holder”). Search for the title, DOI and author names to identify alternative
+   versions such as a working-paper series, conference PDF, or authors’ column. Link each live version
+   when the owner asks for links; update the `## Citation` title link from the dead record to a live
+   version and retain the original working-paper identifier in a parenthetical.
+2. **Put the disclaimer in its own section immediately after the synthesis**, before `## Key Findings`:
+   `## Availability notice`. State the current status, what the dead record says, that no public explanation
+   was found if true, and the alternative versions. The section auditor enforces Key Findings first only on
+   pages created from 2026-11-13; on older pages this placement passes with a cleanup note. On a newer page,
+   if the audit hard-fails, move the notice below Key Findings and record why rather than dropping it.
+3. **Mark every mention on the site.** After the owner asks for an asterisk marker, append `*` inside every
+   wikilink label to that article (`[[slug|label*]]`) across all locales, not only English. Put it inside the
+   label so it stays attached to the link and remains clickable; do not append it outside `]]`. The article
+   page's notice defines the asterisk; verify the count of marked links equals the count of wikilinks to that
+   slug before committing. Update `updated` on every changed page that has one.
+4. **Add a related-studies list if requested.** Keep it as a contiguous numbered list (no blank lines between
+   items) with linked titles and one-line findings. `verify-number-grounding.py` compares every digit in the
+   whole body against THIS article's raw source, including descriptions of other studies, so either omit
+   figures from the list or write them in words; do not ship ungrounded numeric claims just because they
+   are true of another paper. Check `check-article-style.py`, `verify-number-grounding.py`, US English, and
+   the section audit after the edit.
+
 ### 14. Standard article page structure — fixed order, practice and limitations required
 
 Every `content/en/articles/<slug>.md` body follows this order:

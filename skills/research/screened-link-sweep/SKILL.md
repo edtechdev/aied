@@ -34,6 +34,8 @@ articles at once. The errors read like broken links; they are bookkeeping.
    allowed = set(sc[slug].get('integrated') or []) | set(sc[slug].get('no_change') or [])
    ```
 
+   `concept-screen.yaml` is a top-level list of entries, not a dict with an `articles` key. A synthesis-only sweep (`wiki-inline-links` Step 6d) follows the same rule at the blockquote level: keep a `(slug, target, term)` log for every inserted link, then add `no_change` for every new unrecorded pair in one record rewrite before rerunning `check-concept-screen.py --changed`.
+
    Anything outside that union (and outside the page's facet values) needs a decision first, or the
    mention stays unlinked. Measured volume: 461 articles scanned, 4,416 unlinked summary mentions,
    about 250 linkable without new decisions.
@@ -52,7 +54,9 @@ articles at once. The errors read like broken links; they are bookkeeping.
    `candidates − decided` diff over the whole batch with the gate helpers and rewrites the record once.
 2. **Record decisions in the shape the gate parses.** For a pointer, the reason reads
    `<page> ('<keyword>' N): a first-mention link in the synthesis, not a new claim` — vaguer wording is
-   rejected. `concept-screen.yaml` is gitignored: never stage it.
+   rejected. When the target is a newly created concept page, articles that only link to it from their
+   own prose are pointers (`no_change`); only articles whose findings are woven into the concept page's
+   narrative are `integrated`. `concept-screen.yaml` is gitignored: never stage it.
 
    **Repairing the record after a reviewed kept-link sweep.** When links were inserted anyway (each
    read in context and kept), add the undecided candidate targets to the article's `no_change` list
@@ -79,6 +83,13 @@ articles at once. The errors read like broken links; they are bookkeeping.
 
 ## Pitfalls
 
+- **Never splice `no_change` lines or reason evidence into `concept-screen.yaml` with regex/sed.** Entries mix
+  folded `>-` reasons with inline single-quoted and plain scalars. An insertion that omits a newline merges
+  list items (`- profile-analysis  - secondary-education`), and appending evidence after a closing quote
+  leaves the whole file unparseable (`yaml.parser.ParserError`). Back up the file, load with `yaml.safe_load`,
+  append the decision dictionaries, and dump with `yaml.safe_dump(entries, sort_keys=False, allow_unicode=True)`.
+  If a line-based update did run, re-parse immediately; on failure restore the backup and reapply through YAML
+  rather than hand-repairing dozens of blocks.
 - **Pre-filter a wide sweep by the article-style gate, and apply links only to clean pages.** A
   changed-page run audits the whole file: a 209-page level-link sweep surfaced 106 pre-existing style
   failures (number-heavy syntheses, missing APA author openings) unrelated to the links. Before

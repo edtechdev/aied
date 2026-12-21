@@ -37,9 +37,13 @@ list they assume.
 
 ## Two probes the gate does not run
 
-- **Notice-line drift.** The disclaimer is a per-locale constant. Copy it from an installed page of that
-  locale and diff character for character: a child writing `hindi pa nasuri` where the locale reads
-  `hindi pa nasusuri` produces a semantically identical sentence that still fails, one re-install each.
+- **Notice-line drift.** The page's `translation_note` is the authority for the notice; do not assume a
+  locale-wide constant, because the same locale can carry legacy variants (for example a shorter
+  `Traducción automática…` alongside the longer `Esta es una traducción automática…`). Diff the staged
+  body line 1 character for character against the page's own `translation_note` without asterisks. When
+  installing a full body, preserve the existing installed first line verbatim if it already matches that
+  page's note; replacing it with a locale-wide standard prepends a second notice and leaves the original
+  line in place.
 - **Wrong-script leakage.** Scan each staged body for characters outside the locale's script. A hit is one
   of two opposite things: a quoted source term — grep the English page for the same characters first, since
   English pages legitimately quote `道性`, `修道`, `真人` — or leakage from a drafting pass in another

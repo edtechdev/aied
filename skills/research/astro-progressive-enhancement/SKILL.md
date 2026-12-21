@@ -82,8 +82,30 @@ cdp("Page.setDownloadBehavior", behavior="allow", downloadPath=dir)
 - **Do not open `window.print()` to test print CSS.** Emulate print media with the classes applied and
   screenshot; the dialog blocks and proves nothing.
 
+## Visible category filters replace a select without side-scrolling
+
+When a native `<select>` hides the list of filter categories, replace it with a wrapping radio-pill group rather than a checkbox wall or a horizontally scrolling chip bar.
+
+- **Multi-select facets use checkboxes, not radios.** Where several values may apply (audience, level), use `<input type="checkbox">` in the same pill group. Selections within one group join by OR; different groups and the search query join by AND. Test one value, two values (union), and a value combined with another filter (intersection); Clear must reset every group.
+- **Keep form semantics.** Use `<fieldset>` with a `<legend>`, one `<input type="radio" name="...">` per option, a visually hidden input (1px clip, not `display:none`) and a `<label class="...pill">`. Style `:checked + label` and `:focus-visible + label`. This preserves arrow-key navigation and screen-reader group semantics; a row of bare buttons loses them.
+- **Let the group wrap, never scroll.** Use `display:flex; flex-wrap:wrap; gap`. Give each pill `min-width:0; max-width:100%; white-space:normal; overflow-wrap:anywhere`, and make the fieldset span the toolbar grid (`grid-column:1 / -1`) on desktop and mobile. Verify the container's `scrollWidth <= clientWidth` at 390px; test the page at that width, not just desktop.
+- **Make unselected pills visible in both themes.** Use `var(--muted-border-color)` and the card background or a small `color-mix()` tint. Do not use `var(--card-border-color)`: in the dark palette it equals the card background, so the pills silently render as plain text.
+- **Watch selector specificity.** A generic `.resource-field label { display:block; ... }` (specificity 0,1,1) beats `.resource-pill` (0,1,0) and strips `inline-flex`, color, weight and font-size. Scope generic field-label rules to `.resource-field > label` or use `.resource-field .resource-pill`. Re-check computed `display` and `border` in the browser after styling.
+- **Replace every select-dependent lookup.** Query the radio group as an array, set `.checked` in the shared setter, attach `change` to each radio with `if (input.checked)`, and test type-tag existence with `categoryInputs.some(input => input.value === value)`. Leaving `select.options` in the tag handler silently breaks tag-click filtering after the markup swap.
+- **Test the actual filter result.** Click a pill, assert the visible card count and status text change, click another, then exercise Clear filters; confirm the initial checked count and that all categories plus All are present. A 200 response and a screenshot do not prove the event wiring works.
+
+## High-cardinality facets belong in a popup checklist
+
+Inline pills are only for a small fixed set that can wrap without taking over the toolbar (a handful of categories). When a multi-select facet has a dozen or more values, put the same checkbox/pill list in a `<details>` popup so the toolbar stays compact.
+
+- **Keep the field label outside the trigger.** Render the label above the control like every other field, and let the trigger show only the current value (`All` or the selected label). A long label inside a narrow auto-fit column squeezes the summary until `All` truncates. Put the label and summary ids on the trigger's `aria-labelledby`.
+- **Use the menu as the popup shell.** `<details class="..."><summary>…</summary><div class="...panel">…checkbox pills…</div></details>` gives keyboard open/close and correct disclosure semantics without a bespoke focus trap. Position the panel `absolute` inside the field with `inset-inline-start: 0`, a constrained `max-height` and `overflow: auto`; keep the checkbox inputs visually hidden and reuse the pill focus styles.
+- **Keep the summary truthful and reversible.** Update the trigger text in the shared `update()` from the checked inputs: one label when one is selected, `First +N` when several are, and the original all-label when none are. The global Clear control must uncheck the inputs, restore the all-label and collapse the menu. Selecting a checkbox must not close the menu; a click outside or Escape should.
+- **Test the popup at the real narrow width.** Check that the trigger shows the full current value, open it, select one audience and assert the summary and visible-card count change; select a second and assert the union count; use Clear and Escape/outside click and confirm the menu state and summary reset. A static screenshot of the closed control does not prove the wiring.
+
 ## Pitfalls
 
+- **Confirm the preview is yours before inspecting it.** A built site with a `/aied/` base needs a preview root whose `aied/` symlink points to `dist`; serve that root on a fresh port and check the page `<title>` first. A stale watcher or another static server on the same port can return a 404 or an unrelated page while the screenshot still looks like a browser result.
 - **A `change` listener must update the state your renderer reads, not just call it.** If `update()`
   reads a module-level variable while the control changes only its own `.value`, binding `change`
   directly to `update` renders the old state with no error. Assign the control's value through the

@@ -1,6 +1,6 @@
 ---
 name: preprint-to-publication-update
-description: "Use when a KB source has been published since ingestion."
+description: "Use when a KB source's publication status changes."
 version: 1.0.0
 author: AI agent
 license: MIT
@@ -11,9 +11,13 @@ metadata:
     related_skills: [wiki-page-deepening, wiki-citation-format, source-document-verification, wiki-inline-links, research-wiki]
 ---
 
-# Preprint → Version of Record
+# Preprint → Version of Record / Source Status Changes
 
-When a source already in the knowledge base gets published — preprint to journal article, working paper to version of record — the existing page is out of date and the update is usually a rewrite, not a footnote. Journals retitle, reframe, add method detail the preprint omitted and force limitations into plain language. `wiki-page-deepening` covers how to write depth; this skill covers the publication *lifecycle* and the mechanical gates a rewritten article page trips.
+When a source already in the knowledge base gets published — preprint to journal article, working paper to version of record — the existing page is out of date and the update is usually a rewrite, not a footnote. Journals retitle, reframe, add method detail the preprint omitted and force limitations into plain language. The same lifecycle rules cover a source that becomes unavailable, is withdrawn, or goes under review. `wiki-page-deepening` covers how to write depth; this skill covers the publication *lifecycle* and the mechanical gates a rewritten article page trips.
+
+## First check whether there is a newer version or a published version
+
+When asked whether a preprint has been updated or published elsewhere, verify the record rather than relying on a search mention. Query Crossref by bibliographic title: OSF versioned preprints register each version as its own `posted-content` DOI (`..._v1`, `_v2`, `_v3`), so one query returns the version chain and its dates; check the author's ORCID Works list as the second source. Then search the exact title for a journal version. A webinar, blog post, policy citation or news story is not a new version. If the DOI and version are unchanged, leave the body unchanged and say so; at most update the citation to the versioned DOI and add the version label, and do not manufacture an update. If the record itself has changed, follow the section below.
 
 ## First decide which update this is: rewrite or record
 
@@ -53,6 +57,15 @@ that line, add the `ai_assist` revision entry, bump `updated`, and say in the re
 verified against the new PDF and left unchanged. Diverging numbers are the signal to run the Procedure
 as a rewrite.
 
+## Source withdrawn, unavailable, or under review
+
+When the page's source link dies or the record says the paper is under review, do not rewrite the findings from memory and do not silently leave a dead citation.
+
+1. **Verify the status from the host, then search for a public explanation.** A removed SSRN abstract returns HTTP 410 and the text "This paper is under review or has been removed from SSRN at the request of the author, SSRN, or the rights holder." A 403 from another host (CEPR and some publishers) is a bot block, not proof that the paper was withdrawn; confirm via search results, a mirrored landing page, or a reliable archive. Search news, indexes and author pages for the reason and outcome. Report only what is public; "under review" is not the same as a named re-review process or a retraction finding.
+2. **Find surviving versions and verify them.** Check the authors' other working-paper series, conference archive, an op-ed or summary by the authors, and the publisher page. Require a `%PDF` magic header for any PDF mirror. Update the article's Citation title link to a stable official version if the original link is dead, and note the earlier version's identifier in the citation, where it is safe from the numeric-claims gate.
+3. **Add a dated availability note immediately after the synthesis.** Say the paper is unavailable and under review, name the remaining versions, and define the asterisk convention: an asterisk (`*`) after a mention elsewhere on the site marks it unavailable. Do not put a paper number or other identifier in the body note unless it appears verbatim in the raw source — `verify-number-grounding.py --changed` checks note prose too and will flag an identifier that exists only in the citation/meta layer.
+4. **Asterisk every mention, not only English pages.** Follow wikilinks across all content collections and locales. Put the `*` inside the wikilink label, before the closing `]]`, preserving the existing display text (`[[slug|label*]]`); do not touch `connected_articles` frontmatter lists, plain-text titles, or the article's own title. Count and assert every occurrence after the rewrite. Bump `updated` on the English concept/FAQ pages whose prose changed, add the article's `ai_assist` revision entry, and run the changed-page gate suite.
+
 ## Procedure
 
 1. **Get the version of record yourself.** When the article is open access, download the publisher PDF rather than waiting for one the user says is coming — Springer serves `https://link.springer.com/content/pdf/<doi>.pdf`. The landing page (`https://link.springer.com/article/<doi>`) carries the abstract, volume, article number, received/accepted/published dates and the journal's own "Cite this article" line; take the citation from that block, not from the preprint.
@@ -89,10 +102,16 @@ python3 tooling/scripts/check-citation-attribution.py
 
 ## Pitfalls
 
-- **Search the identifier before writing a page, on every ingest, published or not.** A newly offered link
-  is often already in the corpus under a slug that does not match its title, and the duplicate costs more
-  than a wasted page: you rewrite a body that was current, or file the same study twice under two citation
-  years. One grep for the arXiv id and the exact title settles it.
+- **Search the identifier and the title before writing a page, on every ingest, published or not.** A
+  published version of an ingested preprint will pass a DOI-only dedupe: the existing page carries the
+  *preprint* DOI, so `check-ingested.py <journal-doi>` reports NEW. Grep the normalized title (a
+  distinctive phrase plus first author is enough) across `content/en/articles/` and the concept pages'
+  `connected_articles`; a hit under another slug means run this procedure on that page, not draft a
+  second one. The same check catches a page filed under a working title that does not match the new one.
+- **When the published author list differs from the preprint's, fix the display labels too.** Concept
+  pages that linked the old page as `[[slug|OldSurname]]` keep the stale author label after the metadata
+  update; grep the corpus for the old label and update those links, then bump `updated` on each
+  touched concept page.
 - **Do not patch the preprint text and call it updated.** Title, framing and reported statistics all move; a diff against the preprint copy produces a page that contradicts its own citation.
 - **Do not rename the slug to match the new title.** Inbound wikilinks and the published URL break silently, with no build error to catch it.
 - **Do not treat an open-access article as paywalled because the landing page is heavy to scrape.** Fetch the PDF URL directly before deciding the full text is unavailable.

@@ -20,12 +20,22 @@ findings into concept narratives, and page-format rules live in their own skills
 > --hold <seconds>`, and never fetch two arXiv sources concurrently.
 
 1. **Scripted fetch of the canonical PDF** — arXiv, or any publisher that still serves PDFs to a
-   plain `curl` with a normal user-agent.
+   plain `curl` with a normal user-agent. For a specific arXiv ID named in a backlog entry, do not
+   run the discovery API: claim the rate-limit window with
+   `python3 tooling/scripts/arxiv_fetch.py --reserve --hold 8`, then fetch
+   `https://arxiv.org/pdf/<id>` with `curl -L -A 'Mozilla/5.0'`. Wait at least four seconds and
+   reserve again before the next arXiv ID; fetch arXiv files one at a time, because the single
+   connection is what the one-request-per-three-seconds rule governs.
 2. **OpenAlex OA lookup** for a DOI-backed source:
    `python3 tooling/scripts/openalex_fetch.py --doi <doi>`, then try its `pdf_url`. The client picks up
    an API key when one is configured (`OPENALEX_API_KEY`, `OPENALEX_API_KEY_FILE`,
    `<AGENT>/openalex.key`, or `<clone>/.openalex.key`) and otherwise uses the anonymous API, so this
    works on a fresh clone with no setup. Recovers the subset that serves scripted clients.
+   **A BMC/Springer journal DOI can expose a Research Square PDF here even when the publisher galley
+   returns 404 or a bot page.** Open `pdf_url` and confirm the first page's title and author list match
+   the backlog item; if they do, use it as the full-text route, record the `rs-...` DOI in the raw
+   `version:` field, and cite the published article only when the page is about that version. If the
+   preprint differs materially, cite the preprint rather than silently substituting it.
 3. **Real-browser extraction** from the rendered article page when the publisher answers scripted
    fetches with 403 or a robot/consent page. Recipe, container selectors and stale-DOM guards:
    `references/publisher-blocked-source-recovery.md`.
@@ -150,8 +160,10 @@ audits to a separate untracked file and never overwrite the backlog wholesale.
   Recover the source and re-read the numbers before touching the page.
 - **Recovery routes that work from a plain scripted fetch**: the arXiv version of the same paper
   (search the title; an Elsevier-hosted OA article is often on arXiv, and the arXiv full text is
-  fetchable as a PDF), and the publisher's own PDF path for MDPI
-  (`https://www.mdpi.com/<issn>/<vol>/<issue>/<article>/pdf`). A ScienceDirect landing page returns
+  fetchable as a PDF), the publisher's own PDF path for MDPI
+  (`https://www.mdpi.com/<issn>/<vol>/<issue>/<article>/pdf`), and Frontiers
+  (`https://www.frontiersin.org/journals/<journal>/articles/<doi>/pdf`, which returns
+  `application/pdf` for the OA articles). A ScienceDirect landing page returns
   only navigation, so it is not a source even when the DOI resolves.
 - **Record the recovery in the raw file's frontmatter** (`version:` noting the previous copy was cut
   off at the 50k boundary, plus the URL actually used). The next reader needs to know why the file

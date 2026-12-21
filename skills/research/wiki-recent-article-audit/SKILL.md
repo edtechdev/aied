@@ -61,7 +61,22 @@ not part of `run-gates.py`; run it by hand on the date window (`--since YYYY-MM-
    links in the prose outside the synthesis, and no audience label carries a wikilink. Then run the
    scanner in report mode over the same slugs and add only high-confidence missing concepts,
    preferring multiword phrases (`item generation`, `high school`, `distance learning`) over
-   generic single words.
+   generic single words. Also run the discipline check below before trusting the screen.
+
+   **Check the `discipline:` facet against the paper's actual subject, then link the corrected page.**
+   The metadata table maps a discipline value to the concept page of the same slug (`arts education`
+   -> `arts-and-media-education`, `music education` -> `music-education`). A generic tag is therefore
+   both a wrong metadata link and a blind spot: music lesson-planning or composition papers tagged
+   `arts education` never make `music-education` an inline-link candidate. For every article in the
+   window, read its title and opening, name the discipline page that owns it, and correct the facet
+   when the paper is in a narrower field. Add the missing `[[<discipline-slug>]]` link at the first
+   genuine mention in the body. If the study contributes a distinct claim to that concept page, weave
+   it into the concept narrative and `connected_articles`, and update the screen entry to `integrated`
+   with a `was missing` reason; otherwise record `no_change` with page-side evidence. A declared
+   discipline slug is often already present in the article's `no_change` list even when the body never
+   linked it, so adding that link needs no screen edit — only a corrected facet value or a new link
+   target needs a new decision. A link-only fix is incomplete when the finding belongs on the concept
+   page: do the applicable concept weaves in the same pass.
 6. **Fix in named batches and re-run the gates.** A shape repair is not done until
    `check_list_formatting.py --all`, the first-mention gate, and the style gates pass on the exact
    slug list; a link repair can create new concept-screen candidates, so expect a second screen
@@ -147,8 +162,13 @@ not part of `run-gates.py`; run it by hand on the date window (`--since YYYY-MM-
   `check-concept-screen.py` run on a page that omitted the field is a bookkeeping pass, not a
   discipline decision.
 
+## Free artifact scan
+
+When the request is to look across the recent date window for free tools, benchmarks, models or libraries, this is a resource-availability survey, not an article-defect audit. Follow `references/artifact-availability-scan.md`: enumerate the same `created:` window, extract repository/dataset URLs from raw bodies before the reference list, verify README contents and access status, and report verified public artifacts separately from paper claims that are placeholders or gated. Keep the survey read-only unless the user asks to create resource pages or edit articles.
+
 ## Support files
 
 - `scripts/audit_recent_articles.py` — deterministic probe for the date window: key-findings style
   and count, exact-title mismatch, body length, link integrity, and links outside the synthesis
   blockquote. Run with `--since YYYY-MM-DD` from the wiki root; exit 1 means a hard defect.
+- `references/artifact-availability-scan.md` — procedure for verifying code, dataset, benchmark, model and library availability across a recent-article window.

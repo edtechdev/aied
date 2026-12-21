@@ -11,16 +11,18 @@ changes. Judgment lives in that skill; this one covers landing the text so the g
 the defects the apply step itself introduces.
 
 The screen returns one JSON per article: `{article, candidates, integrated[], no_change[]}`, where each
-integrated entry carries `slug`, `missing`, `anchor` and `text`. Applying means: insert `text` after
-`anchor` in the concept page, bump `updated`, append `ai_assist`, and record the entry in
-`concept-screen.yaml`.
+integrated entry carries `slug`, `gap`, `claim` and `where` (the concept-page section heading). The parent
+composes the insertion from `claim`/`gap` and chooses an exact existing anchor under `where`; if an entry
+also carries `text` and `anchor`, use those directly. Applying means: insert the passage at the chosen
+anchor, append the article link to `connected_articles`, bump `updated`, append `ai_assist`, and record
+the entry in `concept-screen.yaml`.
 
 ## Procedure
 
 1. **Validate the decision file before touching a page.**
-   `set(candidates) == set(integrated) | set(no_change)`; each `missing` begins "was missing"; every
-   `anchor` occurs exactly once in its page (`assert body.count(anchor) == 1`); every inline link target
-exists on disk. A file that fails any of these is re-dispatched, not repaired downstream — a wrong
+   `set(candidates) == set(integrated) | set(no_change)`; each `gap` begins "was missing"; every `where`
+   is an existing section heading on the concept page; if exact anchors are supplied, each occurs exactly
+   once (`assert body.count(anchor) == 1`); every inline link target exists on disk. A file that fails any of these is re-dispatched, not repaired downstream — a wrong
 anchor silently lands the passage in the wrong section, and the prose gates cannot see that.
 2. **Insert, then land the citation link.** Inserting `text` alone leaves the screen gate failing with
    `claims integration into <slug>, but that page does not mention it`: the gate dereferences the

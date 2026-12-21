@@ -100,11 +100,23 @@ concatenated by a script it writes) and to gate both files with `check-translati
   it from the pack: a 138-page backlog packed at ~2,300 words a page is 55 tasks, so ten children carry
   25-30 pages a wave and the campaign closes in five or six waves of that size, not the eighteen that
   one-page tasks would need. Recount from the tree as waves land — the estimate in the brief you wrote
-  on day one is the one number in this workflow that is always stale.
+  on  day one is the one number in this workflow that is always stale.
+- **For a delta campaign, pack by substantive added words, not raw file bytes.** A bulk English sweep
+  that removes trailing body `## Connected Concepts`/`Articles` sections and rewrites `[[slug|label]]`
+  links makes the raw diff several times larger than the translation work: strip trailing Connected
+  sections and heading lines, then diff the remaining nonblank lines before sizing. Normalize links to
+  their display text (`[[slug|label]]` → `label`, `[[slug]]` → slug), not just to `[[slug]]`: an inline
+  link added around an existing word is a line-level replace, so it counts the whole paragraph as new
+  prose in a raw word diff. A 264-concept refresh measured 5.2 MB of raw diff but 224k added words, and
+  a 264-concept Chinese link pass measured 236k raw added words against 36k after stripping link labels;
+  the rest was a mechanical link pass, not translation. Greedy-pack slugs by the plain-text added-word
+  count (~9-10k words per child with a ~14-page cap) rather than by original page size; a
+  27-task/three-wave plan replaced an imagined ~130-task campaign.
 - Write **one brief file** every child reads, and keep task goals to a pointer plus the slugs. The
   brief carries: source and output paths, the exact italic machine-translation notice as the first
   body line, which frontmatter keys may change versus copy verbatim, the link contract (`[[slug]]`
-  byte-identical, display text translated), the citation rule (author-year in Latin script, numbers
+  byte-identical, display text translated; in-page `#heading` anchors must be re-localized to the
+  translated heading slug), the citation rule (author-year in Latin script, numbers
   byte-identical), and the one validation command they must run before reporting.
 - **Tell children to build the file on the English line skeleton.** The parity gate counts blank lines
   as structure, so the cheapest correct composition is a script that reads the English body, replaces
@@ -124,8 +136,11 @@ concatenated by a script it writes) and to gate both files with `check-translati
   `struct.py` first and the error surfaces as a broken validator, mid-wave, in children whose own pages are
   fine. Prefix helpers with the slug or task number (`t41_rct_struct.py`) and run validators from the page's
   own subdirectory; `python3 -I` isolates a child that inherits a polluted directory. `struct`, `types`,
-  `copy`, `json`, `token`, `string` and `queue` are the names that bite — all plausible helper names, none
-  safe.
+  `copy`, `json`, `token`, `string`, `queue` and `inspect` are the names that bite — all plausible helper
+  names, none safe. `inspect.py` is especially costly: it shadows the standard library for any parent
+  script run from that directory and breaks `argparse` inside the child or installer with `AttributeError:
+  module 'inspect' has no attribute 'signature'`; delete or rename such helpers before running validators
+  (or run the validator with `python3 -I`).
 - **One batch at a time, and reconcile a short wave from disk, not from reports.** Ten children is the
   ceiling. Running two ten-child batches in parallel to double throughput does not queue the second —
   it fails a dozen children with provider concurrency errors that arrive looking like ordinary task
@@ -136,6 +151,13 @@ concatenated by a script it writes) and to gate both files with `check-translati
   for a task range and prints one row per page as `installed` / `staged` / `MISSING`, with `--queue`
   appending the missing ones in dispatchable form. Re-dispatching from a mental list of which children
   finished is how a page gets translated twice or skipped entirely.
+- **One source diff, one ops plan, many locales: share the ops, not the translation.** Locales at the
+  same `source_updated` baseline (for example `zh`, `zh-hant`, `ja` and `ko` after one English sweep)
+  need different wording, titles and notice strings, but the English insert/replace/delete operations
+  are identical. Generate the batch JSON once from the English delta, then feed it to separate locale
+  batches with separate staging directories and validate each locale on its own. Do not re-derive
+  the ops per locale, copy one locale's translated bodies into another, or regenerate one with
+  OpenCC.
 
 ## Validate centrally, then install
 
@@ -148,6 +170,14 @@ concatenated by a script it writes) and to gate both files with `check-translati
   the body; `##` heading count; multiset of wikilink slugs; **per-section paragraph and line counts**;
   length ratio inside the calibrated band; untranslated-prose screen **stopped at the Citation
   heading**, since a bibliography stays in the source language.
+- **Reject duplicate top-level frontmatter keys before building, not after.** A child can leave the
+  same `connected_faqs` / `connected_concepts` / `connected_articles` lines a second time below the
+  `ai_assist` block. `yaml.safe_load` keeps the last copy silently, `check-translation-parity.py`
+  compares values and never sees the duplicate, and `check-frontmatter-dates.py` passes — then the
+  Astro build fails on its stricter YAML parser. Scan every touched locale file with `yaml.compose`
+  (top-level mapping keys must satisfy `len(keys) == len(set(keys))`) or run
+  `scripts/check_frontmatter_duplicates.py <wiki> <locale>`; remove the later copy, keep the first,
+  re-run parity, then run the locale build before reporting done.
 - **Reuse an existing twin instead of retranslating it.** A slug can have a twin that was already
   translated against the CURRENT English revision — same `source_updated`, and its line skeleton
   matches English at a fixed offset of one line for the notice. That page needs no child: copy the
@@ -162,10 +192,36 @@ concatenated by a script it writes) and to gate both files with `check-translati
   re-translate: diff the two bodies' non-blank lines first — if they map one-for-one, only the blank
   lines differ, and `scripts/regroup_to_source.py` rebuilds the twin's grouping from the English
   pattern in place.
+- **A prose paragraph glued to a bullet block is invisible to the prose count.** The gate classifies
+  a block by its first line, so a translated paragraph immediately after a bullet with no blank line
+  counts as part of the bullet block: the text is present and the prose count is one lower. A
+  successful `regroup_to_source.py` run does not guarantee this is fixed when raw line counts still
+  match. Inspect each block's first line (`- ` versus prose); add a blank line before the prose
+  paragraph and between adjacent prose paragraphs, and also split a `##` heading or `For example:`
+  line glued to the text above it. Do not add or retranslate prose to close the gap.
+- **A `regroup_to_source.py` line-count refusal is not proof of missing text.** English soft-wrapping
+  and two translated bullets on one line can change raw line counts while every paragraph is present;
+  compare the block's text and first-line types before adding content. The tool is for blank-line
+  regrouping, not for diagnosing prose loss.
+- **A moved section is a section-order defect, not a prose rewrite.** The gate pairs `##` sections by
+  position, so a child that appends a new section after its siblings can produce a warning cascade
+  that looks like paragraph drift. Compare the `##` heading sequences with English before editing
+  prose; restore the English section order, then run `scripts/regroup_to_source.py`. The regroup tool
+  assumes matching sections and will report a line-count mismatch when one side has shifted. The
+  vector is `(prose blocks, bullets)`: `(1, 6)` against `(6, 0)` means six bullets in the twin where
+  English has six prose paragraphs. Remove the bullet markers **and insert a blank line between the six
+  paragraphs**; merely stripping `- ` leaves them one glued block and the vector becomes `(1, 0)`, not
+  `(6, 0)`. When two sections carry each other's headings and content, map each by shape, rename it
+  to the heading its content requires, and place it in English order. Do not rename and also swap
+  them: the rename already fixes the heading/content pairing, and a second swap re-inverts them.
+  Recheck the heading sequence before regrouping.
 - **Copy the notice string out of an installed twin; never retype it.** A hand-typed `translation_note`
   one character off (`nasuri` for `nasusuri`) rejects every correct page in the wave, and the failure
   reads as if the children got the string wrong. Extract it once from the locale's own pages
   (`grep -h '^translation_note:' <locale>/concepts/*.md | sort | uniq -c | sort -rn | head -1`).
+  For a full-body replacement of an existing page, keep that page's own first-line notice and
+  `translation_note`: some pages within one collection carry a shorter variant, so the most common
+  string is not safe to stamp on every page.
   When the installer rejects with `translation_note not the locale string`, the staged file is one or
   two characters off in the same way — compare the staged value with the expected string at the first
   differing index and replace it in the frontmatter AND in the first body line, because the notice is
@@ -282,10 +338,16 @@ concatenated by a script it writes) and to gate both files with `check-translati
   *keuntungan pembelajaran* on one page and *pencapaian* on another; two display texts for one linked
   slug). This is not a parity defect and not worth a per-page fix mid-campaign — fixing it page by
   page just moves the inconsistency into the next wave. Finish coverage, then run one display-text
-  sweep over the locale's links and headings.
+  one display-text sweep over the locale's links and headings.
+- **Scope the final verification to the dispatched set, not every file in the locale.** A full-locale
+  scan also reports current pages from earlier passes that lack today's `ai_assist` model entry or
+  today's `updated` stamp; they are not unfinished work. Verify the dispatched slugs against their
+  English sources (`source_updated` and parity) and do not restamp untouched pages to make the
+  whole-locale count look uniform.
 
 ## Pitfalls
 
+- **Never run a site build that moves locale directories while writers are editing them.** `build-site-lean.sh` holds every non-English `content/<locale>` directory out of `content/` for the build, and `build-locales.sh <loc>` holds every unnamed locale in the same way. A writer saving into `content/<locale>/` while it is held creates a fresh directory that collides with the restore (`REFUSING to restore content/<locale>: that path already exists`) or loses its file when the held copy returns. Run lean/locale-subset builds only before dispatching or after the wave's writers have all finished; verify the locale directories are back and the hold directory is gone before continuing.
 - **A staging directory holds every page ever translated, so installing everything staged is not a
   resume.** The staged copy of a page installed weeks ago is an old body, and re-installing it overwrites
   the current prose: the installer's `created` guard preserves provenance, not content, and no gate

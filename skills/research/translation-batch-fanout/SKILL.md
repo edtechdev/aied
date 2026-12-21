@@ -59,6 +59,21 @@ prompt. The brief must state:
 - Put the real model id in every `ai_assist` entry. If the user asks for the model in the commit
   message, use the same id there so the two records agree.
 
+## Interruptions and partial batches
+
+- Keep a resumable ledger of task ids and completed ids outside the repo. Derive each next wave from
+  the ledger, not from memory, so a stopped campaign can be resumed or committed without guessing
+  which locales landed.
+- When the user says to stop, dispatch no further wave. Call `delegate_task(action='list')` to confirm
+  there are no live children, then report the completed vs remaining task count and where the
+  completed content sits.
+- Commit partial work later by staging only the completed content paths; leave unrelated untracked
+  backups, scratch dirs, and drafts out of the commit, and use the translation role and model through
+  `tooling/ai-commit.sh`.
+- Run the changed-page gates on a partial batch. If a global gate fails in a file outside the staged
+  paths, treat it as pre-existing and report it separately rather than folding that edit into the
+  translation commit.
+
 ## TOC anchors
 
 The site's renderer slugs heading text, so generate anchors with the same package. In

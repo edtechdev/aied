@@ -22,7 +22,7 @@ Use when the user asks to **delete an article page** in the AI-ed research wiki 
 
 2. **Classify each reference as narrative vs list-line.** For each occurrence, check whether it sits on a Connected-list line (`ln.lstrip().startswith("- [[")`) or in body narrative. Use: `pre.endswith("- [[") or '\n- [[' in pre[-8:]` to detect list membership.
 
-3. **Delete the article file + raw source.** `content/en/articles/<slug>.md` and `raw/papers/<slug>.md` (the raw is gitignored so its deletion is invisible to git — still remove it).
+3. **Delete the article file + raw source.** `content/en/articles/<slug>.md`, `raw/papers/<slug>.md`, `pdf-sources/<slug>.pdf`, and `pdf-sources/<slug>.pdf.txt`. All three stores are gitignored, so their deletion is invisible to git — still remove them from the working tree and source store.
 
 4. **Remove list-lines** from every `.md` file (except `log.md`): drop any line whose `lstrip().startswith("-")` and contains the slug. This covers Connected Articles lines in articles + concepts (`index.md`/`journal.md` are gone). `AUDIT-abstract-only-articles.md` rows start with `|` not `-`, so handle separately (drop rows starting with `|` that contain the slug).
 
@@ -82,10 +82,7 @@ it was ingested):
   a narrative weave). Grep every concept page for the slug, delete the added sentence or bullet, and
   where a paragraph mixed the withdrawn study with a surviving source, rewrite it so the survivor
   stands alone rather than leaving a one-clause orphan.
-- **`log.md` gets a NEW entry; the old one gets a marker.** Unlike link lines, a same-day ingest entry
-  that describes a page now deleted will mislead the next reader. Append a fresh dated entry giving
-  the reason, and add a short "WITHDRAWN the same day — see the entry above" marker to the historical
-  bullet. Do not rewrite the history entry's substance, and do not touch older entries.
+- **`log.md` gets a NEW entry; the old one gets a marker.** Unlike link lines, a same-day ingest entry that describes a page now deleted will mislead the next reader. Append a fresh dated entry giving the reason, and add a short "WITHDRAWN the same day — see the entry above" marker to the historical bullet. Do not rewrite the history entry's substance, and do not touch older entries. If the same-session ingest never wrote a `log.md` entry, do not manufacture a historical bullet or marker; append only the new withdrawal entry.
 - **Recount what the removal changes**: any
   audit file's total; then confirm the deleted URL returns 404 and every touched page 200.
 

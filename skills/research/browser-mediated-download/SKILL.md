@@ -103,6 +103,21 @@ OpenReview may return `403` and a challenge page to `curl` and even to the API w
 - **A blob-URL `<a download>` click does not land in the headless profile**, even with
   `Browser.setDownloadBehavior` set and the directory pre-created. Do not spend the call on it; the
   chunked-base64 route is the one that produces a file.
+- **OJS journal galleys need page-context fetch too.** On an OJS journal such as AJET, a direct
+  `urllib`/`curl` request to `/index.php/<JOURNAL>/article/download/<id>/<galley>` can return a
+  small `Making sure you're not a bot!` HTML stub. Load the article view page in the browser, then
+  fetch that relative download path with `credentials:'include'`, verify `%PDF-` and archive it. Never guess
+  the galley id: `/article/download/<article-id>/<guessed-id>` can return a 23-byte 404 HTML stub. Read
+  `meta[name="citation_pdf_url"]` or the PDF anchor from the article view page and fetch that exact path.
+- **Springer early-access PDFs can live at `_reference.pdf`.** On `link.springer.com/article/<doi>`,
+  `/content/pdf/<doi>.pdf` may 404 while `meta[name="citation_pdf_url"]` and the Download PDF anchor point
+  to `/content/pdf/<doi>_reference.pdf`; fetch that exact meta URL in page context. The landing page can
+  show only an abstract because it is an early-access record — the `_reference.pdf` is still the full
+  article, so do not leave the item in the backlog after a plain-endpoint 404. Verify `%PDF-` and extract
+  with `pdftotext`.
+- **Return `[status, byteLength]` from the async `js()` fetch.** A three-element return such as
+  `[status, bytes, contentType]` can crash the browser harness while it unpacks the result; query
+  `content-type` in a separate `js()` call or inspect `r.headers.get(...)` separately.
 - **Build the fetch URL by hand from the page's own path.** `/doi/pdf/<suffix>` keeps the session; a full
   absolute publisher URL from a different host (e.g. a `link.springer.com/content/pdf/...` link fetched
   from a Springer article page) works, but a DOI redirector does not — it lands on the HTML landing page

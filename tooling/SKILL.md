@@ -23,6 +23,18 @@ to reconstruct a historical decision.
   sidebar sections and redirects. Generated files (`src/data/conceptIndex.ts`,
   `src/data/conceptRedirects.ts`, `tooling/concept-index.md`) are never hand-edited.
 
+## Use the shipped scripts before writing a helper
+
+An ingest already has scripts for the steps that look like a quick throwaway job. Run them instead of hand-rolling a copy that drifts from the gate's own logic:
+
+- `<AGENT>/batch-intake-reconciliation/scripts/identify_batch.py <dir-or-files>` — per-file page count, title block, page-1 DOIs and exact `source_url:` corpus matches.
+- `<AGENT>/research/paper-batch-ingestion/scripts/enumerate_concept_candidates.py <slug> ...` — the concept-screen candidate set the gate itself computes.
+- `<AGENT>/concept-screen-record/scripts/apply_screen.py <screen_dir> <candidates.json>` — inserts weaves at the anchor, bumps `updated`, appends the back-link and writes the `concept-screen.yaml` block; run with `--dry` first.
+- `<AGENT>/research-wiki/scripts/facet_copy.py <slug> '<connected_* line>' --replace` with `WIKI_REPO=<WIKI>` — copies a connected line to every locale twin.
+- `<AGENT>/research/paper-batch-ingestion/scripts/digit_grounding_check.py <slug> ...` — numeric-token second opinion over the raw source.
+
+Copying PDFs into `pdf-sources/`, writing the `raw/papers/` header and extracting text with `pdftotext` are the steps with no wrapper; keep those in one small script. When a helper is genuinely needed, note which shipped script it complements rather than duplicating that script's logic.
+
 ## Route the task
 
 | Task | Load | Canonical command |
@@ -35,7 +47,7 @@ and report it as already present rather than rewriting a passing page.
 | One article page | `wiki-article-page-skeleton`, `wiki-citation-format` | `audit-article-sections.py --changed` |
 | Many articles / subagents | `wiki-ingest-orchestration`, `batch-draft-briefs`, `delegated-batch-drafting`, `wiki-batch-ingestion-qa` | give the child one file and the exact contract |
 | Inline links | `wiki-inline-links`, `screened-link-sweep`, `wiki-link-display-text` | scanner, then first-mention check, then recent-article body-link audit, then manual review |
-| FAQ page | `kb-faq-page-editorial`, `multi-audience-faq-page` | `check-faq-index.py`, `check-self-reference.py` |
+| FAQ page | `kb-faq-page-editorial`, `multi-audience-faq-page`, `wiki-faq-pages` | `check-faq-index.py`, `check-self-reference.py` |
 | Concept screen / weave | `concept-weave-screening`, `wiki-concept-narrative`, `concept-weave-application`, `concept-screen-record-authoring` | `check-concept-screen.py --changed` |
 | Article QA by date | `wiki-recent-article-audit` | `python3 skills/research/wiki-recent-article-audit/scripts/audit_recent_articles.py --since YYYY-MM-DD` |
 | Gate failure | `wiki-gate-suite-triage`, `gate-rule-adjudication`, `wiki-page-prose-gates` | read the gate's own regex/message before editing |
@@ -43,6 +55,12 @@ and report it as already present rather than rewriting a passing page.
 | Commit | `wiki-change-closeout` | stage explicit paths; `tooling/ai-commit.sh` |
 | EPUB/PDF/llms release | `wiki-epub-export`, `offline-edition-release-publication` | only on explicit request |
 | Newsletter | `newsletter-issue-drafting` and its specialist skills | separate workflow |
+
+For any new FAQ, substantive rewrite, or update from a study, load `kb-faq-page-editorial`. Answer
+the reader's practical question first. Use the numbered-list guidance only when the question
+promises a list. Add `multi-audience-faq-page` when separate audience sections need to stand alone.
+Use `wiki-faq-pages` for setup, wiring, and checks. For a mechanical metadata or broken-link fix,
+preserve the prose. Keep article summaries, chat answers, and newsletters on their own workflows.
 
 If no row fits, use `find-skills` before creating a new skill. A new AIEd skill
 must be mirrored into the repo; a skill that only lives in the installed store is
@@ -62,8 +80,9 @@ invisible to the public kit.
    exists only in `methods`, so a mixed-method study records its design in
    `research_method` (a retrospective record review is `secondary analysis`); and
    `audience` values carry spaces (`instructional designers`), never hyphens. Both fail
-   as `value ... is not in the ... enum`. A child's draft may also carry `authors`,
-   `venue` or `source_url`: strip them at install, they are not house fields.
+   as `value ... is not in the ... enum`. `authors`, `venue`, `source_url` and `doi`
+   are accepted article fields and recent pages carry them; keep them when the source
+   states them, matching the `## Citation` line.
 3. Body order: synthesis blockquote → `## Key Findings` (5–7 contiguous **numbered**
    items) → 3–4 prose H2s → `## What this means for practice` (3–5 audience-labeled
    bullets) → `## Limitations` (2–6 evidence-bound bullets) → `## Citation` last.
@@ -102,6 +121,12 @@ invisible to the public kit.
   a byproduct becomes designed, a study quantifies a gap the page only asserts, or
   it replaces the page's sorting axis. If the sentence would not be missed, do not
   write it.
+- **A paper may have zero qualifying weaves.** The significance bar applies per
+  article–page pair, not per article; a wave of ten can legitimately yield zero or one
+  edit. Do not impose a one-weave-per-article quota on an ingest of any size, and do
+  not pad a batch to hit a previous batch's weave count. Screen each candidate against
+  the live page and record `no_change` when the page already makes the claim with
+  stronger evidence.
 - **A duplicated label is a routing defect, not a missing page.** Before agreeing to a new page, find where
   the term is already routed: `src/data/conceptRedirects.ts`, comparison tables inside sibling pages, and the
   sentences that define it. Repair by choosing the page that already argues the construct, pointing the
@@ -133,7 +158,10 @@ invisible to the public kit.
   then merges into one 150-word+ block and trips `check-concept-prose.py`'s added-paragraph
   limit even though each paragraph was within it. After any scripted weave, run
   `re.sub(r"([^\n])\n(#{2,3} )", r"\1\n\n\2", text)` and collapse runs of blank lines, then
-  re-read the seam rather than trusting the gate's green.
+  re-read the seam rather than trusting the gate's green. `apply_screen.py` uses the next blank
+  line as its end boundary: when an anchor paragraph is immediately followed by `## Heading` with
+  no blank line, the weave lands after the heading. Read `git diff -U4` for every woven page and
+  move any mis-sectioned paragraph above the heading; the prose gate passes either way.
 - **Insert after the anchor, never before it.** A paragraph written to continue
   "that relational cost" placed above the sentence it refers to reads as a non sequitur
   the prose gate cannot see. Find the anchor paragraph's end, insert there, and check that
@@ -163,26 +191,33 @@ invisible to the public kit.
 
 ## FAQ pages (hard)
 
-- **Two genera, two shapes.** A top-N FAQ is a numbered list, one bold claim per item and a `See related:`
-  line each. An overview FAQ has one `##` per audience, each a case of stop/start bullets carrying the
-  measured consequence. Load the matching skill before drafting; never blend the two.
-- **Open on the evidence, not on the page.** No paragraph explaining why the page exists, how it was
-  assembled, or what it will cover, and no separate "organizing finding" H2 with several paragraphs under
-  it. The first audience heading arrives inside roughly 100 words, after one paragraph that states the spine
-  and carries the two numbers that prove it.
-- **No self-reference in prose.** `check-self-reference.py` matches the register, not one string: "this
-  page", "this knowledge base", "in this corpus", "carry out of this page", "this section". Write about the
-  subject ("the literature", "each role") or point at an in-page anchor. Clearing it by rewording the
-  heading does not work.
+- **Answer the reader's practical question first.** Load `kb-faq-page-editorial` for any new FAQ,
+  substantive rewrite, or update from a study. Put the recommendation in the first sentence or two.
+  If the answer is "it depends," say what it depends on and what to do in each case. Use the
+  numbered-list guidance only when the question promises a list; use separate audience sections
+  only when readers make genuinely different decisions. The overview shape is not compulsory.
+- **No explanatory preamble.** Do not explain why the page exists, how it was assembled, or what it
+  will cover. A short "If you only have a minute" opening can help on a longer answer; skip the
+  heading when the answer is short. Let the question determine headings, examples, and length; the
+  article word budget does not apply.
+- **No self-reference in prose.** `check-self-reference.py` matches the register, not one string:
+  "this page", "this knowledge base", "in this corpus", "carry out of this page", "this section".
+  Write about the subject ("the literature", "each role") or point at an in-page anchor. Clearing it
+  by rewording the heading does not work.
+- **A compact table is fine for a genuine comparison.** Use one for something like "What you see /
+  What to do / What to avoid"; prefer prose or bullets when the table would contain paragraphs.
+  Preserve a useful existing table; do not demand a table.
 - **A requested slug change is a compound edit.** `src/data/faqIndex.ts`, `faq/<slug>` keys in
-  `src/stores/stars.ts`, and every reciprocal `connected_faqs` entry name the slug, so `git mv` alone leaves
-  the page unlisted while the build stays green. Update all three, bump the linked pages' `updated`, and
-  prefer the plain noun (`/faqs/lessons/`) for an umbrella answer; an unpublished slug needs no redirect.
-- **`created:` is the commit time, not the drafting time.** `check-created-dates.py` compares against the
-  commit that added the file. It passes while the page is untracked and fails after the commit, so a page
-  drafted before the commit that adds it must carry that commit's timestamp.
-- **Run `humanizer` on any prose page before the gates.** No em or en dashes in body text, no "not X but
-  Y" openers, varied sentence length. No gate checks this, so it never shows up as a failure.
+  `src/stores/stars.ts`, and every reciprocal `connected_faqs` entry name the slug, so `git mv` alone
+  leaves the page unlisted while the build stays green. Update all three, bump the linked pages'
+  `updated`, and prefer the plain noun (`/faqs/lessons/`) for an umbrella answer; an unpublished
+  slug needs no redirect.
+- **`created:` is the commit time, not the drafting time.** `check-created-dates.py` compares
+  against the commit that added the file. It passes while the page is untracked and fails after the
+  commit, so a page drafted before the commit that adds it must carry that commit's timestamp.
+- **For agent-written prose, run `humanizer` before the gates.** Remove em and en dashes, avoid
+  "not X but Y" openers, and vary sentence length. A user-supplied whole-page draft remains
+  authoritative under `kb-faq-page-editorial`; do not house-style rewrite it.
 
 ## Translation work
 
@@ -192,11 +227,14 @@ invisible to the public kit.
   textually — re-serializing the file with `json.dump` reformats every locale and buries the real diff.
 - The English facet is the source of truth; translated `connected_articles` must be
   byte-identical.
-- `scripts/facet_copy.py` performs that copy idempotently: `python3
-  <skill_dir>/scripts/facet_copy.py <host> 'connected_resources: [<slug>]'` prints
-  `added / skipped / failed` and refuses to invent a line the English page lacks.
-  Use `--dry-run` first when the twin count is large; re-running is safe because twins
-  that already carry the key are skipped rather than doubled.
+- `scripts/facet_copy.py` performs that copy idempotently: `WIKI_REPO=<WIKI> python3
+  <skill_dir>/scripts/facet_copy.py <host> 'connected_resources: [<slug>]' [--replace]` prints
+  `added / skipped / failed` and refuses to invent a line the English page lacks. Set `WIKI_REPO`
+  whenever you call the copy from the skills directory — without it the script resolves its
+  owning skill folder as the repo and refuses with 'no English page at .../skills/content/...'.
+  Use `--dry-run` first when the twin count is large; after appending a slug to an existing English
+  `connected_articles` line, `--replace` rewrites the twins' stale line instead of skipping it as
+  'already has the key'.
 - Body translation may lag and produces parity warnings; facet drift produces
   failures. Do not confuse the two.
 - Use `locale-delta-porting` for one edit to all twins,

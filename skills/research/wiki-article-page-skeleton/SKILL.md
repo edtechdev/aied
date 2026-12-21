@@ -38,7 +38,7 @@ coefficients. Each of those shipped and had to be rewritten:
   study with surnames and a year — `Campos et al. (2026) present...`, `Cervera (2026) asks...`,
   `Campos and Singleton (2026) fielded...` — never given names. A page that opens "In an
   asynchronous statistics course..." has no attribution in the one paragraph most readers read.
-  `check-article-style.py --changed` fails it.
+  `check-article-style.py --changed` fails it. The author-opening regex accepts only Latin-1 capitals (`A-ZÀ-Ý`), so a first surname beginning with a letter such as `Ş`, `Ž` or `Ł` may not count as a match even when the synthesis names the author correctly. In that case name a coauthor with an accepted capital in the first sentence (for example `Şimşek, Direkci, and colleagues (2026)`) or use one consistent ASCII spelling in both the citation and the opening; rerun the gate on the slug.
 - **A summary is not a table flattened into prose.** The reader is an educational practitioner, not an
   encyclopedia reader: ask whether a teacher, coach or dean would act differently because of the
   number. Synthesis one or two numbers; each Key Findings item one at most, usually zero; body ~3
@@ -90,11 +90,11 @@ Frontmatter, then the `> **Synthesis:**` blockquote, then these headings with th
   the canonical `## What this means for practice` is also present. Title prose sections by their topic
   (`The educational picture for secondary schools and families`, `What the design can and cannot tell
   us`) and reserve `What this means for` for the canonical practice section.
-- **Do not title a prose section `Limits and scope` or `Limitations and future work`.** The same
-  auditor treats a heading beginning with `Limits`/`Limitation` as an older limits-type heading and
-  emits a cleanup note even when the canonical `## Limitations` also exists. Title the discussion by
-  its topic (`What the evaluation does not settle`, `Scope and what remains open`) and keep the exact
-  `## Limitations` section separate.
+- **Do not title a prose section `Limits and scope`, `Limitations and future work`, or `Constraints,
+  ethics, and open questions`.** The same auditor treats a heading beginning with `Limits`/`Limit`/`Constraints`
+  as an older limits-type heading and emits a cleanup note even when the canonical `## Limitations` also
+  exists. Title the discussion by its topic (`What the evaluation does not settle`, `Institutional
+  conditions and open questions`) and keep the exact `## Limitations` section separate.
 - No H1 in the body (the title lives in frontmatter), no wikilinks inside headings, one blank line
   between bullet items and around blockquotes.
 - Body budget is 750-2,000 words, frontmatter end to `## Citation`; the breakdown lives in
@@ -121,10 +121,13 @@ Frontmatter, then the `> **Synthesis:**` blockquote, then these headings with th
   `foundations`, `ethics`); check which section owns it rather than filing by intuition, and never
   list one slug in two fields. The per-slug field table is in `wiki-batch-ingestion-qa`.
 - **Commonly misfiled slugs.** `learning-analytics` is `technology`, not `methods`; `feedback`,
-  `peer-assessment`, and `educational-measurement` are `assessment`; `misconceptions` is
+  `peer-assessment`, `educational-measurement`, and `group-work` are `assessment`; `misconceptions` is
   `foundations`; `personalized-learning` and `student-modeling` are `technology`. Grep
   `src/data/facetVocab.ts` for the slug under the section header before drafting; `validate-facets.py`
-  rejects a slug placed in the wrong section.
+  rejects a slug placed in the wrong section. `special education` is a `level` value, not a
+  `discipline` enum value; for a special-education reading study use the subject discipline (for
+  example `reading education`) and put `special education` under `level` only if that is the level
+  the paper studied.
 - **A declared facet whose slug is a concept page is a concept-screen candidate.**
   `research_method: [survey]` makes `quantitative-research` a candidate the screen must record, so a
   finished TOPICAL screen still fails `check-concept-screen.py` on `1 concept candidate(s) with no

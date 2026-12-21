@@ -67,6 +67,18 @@ at all, while the footer promises a link to every paper — that discrepancy is 
   only" is the site admitting it summarises papers it cannot serve; treat its presence as evidence
   about coverage.
 
+## Auditing a batch for free artifacts
+
+When asked which tools, benchmarks, datasets, or models mentioned in recent articles are freely available:
+
+- **Mine the archived raw body before `REFERENCES`, not the article page or bibliography.** Article pages rarely carry tool links, while the raw body holds the authors' own availability note; the reference list is noisy with unrelated citation URLs. Search case-insensitively for `github`, `huggingface`, `gitlab`, `osf.io`, `zenodo`, `figshare`, `kaggle`, and availability phrases (`we release`, `available here`, `code is available`).
+- **Normalise wrapped links before extracting them.** PDF extraction splits paths across lines and hyphenates words (`https://github.\ncom/...`, `github.com/...` with no scheme). Join line breaks and repair hyphen-newline splits first; also try the HTML/abstract page or a title search when the PDF says "available here" because `pdftotext` drops the hyperlink target entirely.
+- **HTTP 200 is not evidence that an artifact is usable.** A GitHub repository can contain only a README with "will be added after acceptance". Fetch `raw.githubusercontent.com/<org>/<repo>/main/README.md` and `api.github.com/repos/<org>/<repo>/contents` to check that code, data, or notebooks are actually present. A README-only placeholder, a repository returning 404, and a paper saying "we will release" are not free artifacts; list them separately as not yet available.
+- **Code is not the dataset.** A repository can carry runnable code while its README states that the paper's datasets or checkpoints are not bundled; read the data/download section and report code-only separately from a free benchmark or dataset. Conversely, a repo root with no data directory can still release data as a GitHub Release asset or through a linked Hugging Face collection; follow those README links before calling the repository code-only.
+- **Check access gating on Hugging Face and dataset archives.** A model or dataset page can return 200 to a browser but 401/403 anonymously (gated or login-only). Verify the exact download target anonymously, and note whether a dataset is public, gated, non-commercial, or requires a request.
+- **Report free, trial, and commercial separately.** A free trial credit is not a free tool; a paid product with a free tier is not open source. Say what a license permits and what the user must pay or accept, rather than repeating a homepage's "free" claim. Do not infer open availability from a paper calling its artifact "open-source" without checking the repository and license.
+- **Keep the reading scope explicit.** For a batch, scan every recent article's raw body, but report only artifacts with a verified working link; list dead/placeholder links and named-but-unreleased artifacts separately so the user can decide whether to follow up.
+
 ## Who is behind it
 
 Search for the product name plus a likely operator before writing "maintained by X". A CV page, a

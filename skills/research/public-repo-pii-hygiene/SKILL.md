@@ -57,6 +57,7 @@ string for every commit about to be pushed, and exits non-zero on a finding.
   `--no-edit` keeps the commit message and its trailers. A neighbour commit that touched the same
   file either rebases cleanly (its hunk is elsewhere) or conflicts in the hunk you just changed —
   resolve to the fix plus the neighbour's change, never to one side.
+- **A finding that is only in an unpushed commit message needs a message reword, not a file edit.** Rebuild the message without the identifying phrase, amend that commit, and rebase later commits onto it (`git checkout -b reword <sha>; git commit --amend -F <new-msg>; git rebase --onto reword <sha> main`). Record `git rev-parse HEAD^{tree}` before and after and require the identical hash, then re-run the gate and quote the new SHAs. Do not use the published-attribution exception for a name that exists only in a commit message.
 - **Quote the new SHAs afterwards.** Every commit above the edited one is rewritten; a report or
   push line naming the pre-rebase SHAs points at commits that no longer exist.
 - Re-run the gate after the rebase and expect `OK - no personal information or local-only material

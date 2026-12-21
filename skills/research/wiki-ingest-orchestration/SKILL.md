@@ -39,6 +39,24 @@ Chat attachments sit two levels down — `<DOCUMENT_CACHE>/native-inputs/<upload
 4. **Screen scope before significance** (see below), then land sources and dispatch page writers.
 5. **Verify the children yourself**, run the gates, record the screen, wire lists, build, commit.
 
+### Fetching a wave of publisher PDFs
+
+For a ranked batch of Frontiers articles, fetch with a browser user agent, then verify the file magic rather
+than the HTTP status:
+
+```bash
+curl -L --max-time 120 -s -A 'Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 Chrome/120 Safari/537.36' \
+  -o "pdf-sources/$slug.pdf" "https://www.frontiersin.org/journals/education/articles/$doi/pdf"
+head -c 4 "pdf-sources/$slug.pdf"   # require %PDF
+pdftotext -layout "pdf-sources/$slug.pdf" "pdf-sources/$slug.pdf.txt"
+```
+
+A failed response can be a ~1 KB HTML page (`<title>504 - Gateway Timeout</title>`) even while the URL is
+valid. Keep the batch worker fast, then retry only the failed DOIs sequentially with a short pause; once the
+PDFs are valid, rerun the archive script so it regenerates `raw/papers/<slug>.md` for them. A batch helper that
+returns early on a non-`%PDF` body writes no raw text, so checking only that the PDF file exists leaves the
+page without its source.
+
 ## Screen scope before significance
 
 A batch can contain a source that is AI but not education. Extract the full text, lowercase it and count the
@@ -61,6 +79,11 @@ for k in education students learner classroom teacher curriculum learning teachi
 
 ## Briefing page writers
 
+- **Every delegated task must carry the full brief context, not only the slug.** Subagents share no history
+  with the parent. Put the `BRIEF.md` path, the `specs/<slug>.json` path, the exact `drafts/` and `meta/`
+  output paths, the slug, the "do not edit the repo" rule, and the required compact return JSON in each task's
+  `context`. If a wave was dispatched with only a goal, immediately steer each subagent with that context block
+  (the same text in every task, changing only the slug) and confirm its drafts/meta before installing.
 - **Copy every name, acronym expansion, coefficient direction and group label from the source.** A child treats
   the brief as ground truth, so an error you typed from memory is written into the page and its "gates clean"
   report will be true about a false fact. Where the child can check the fact, add "verify this against the paper
@@ -123,7 +146,9 @@ for k in education students learner classroom teacher curriculum learning teachi
 - `was missing` (or `were missing`) must appear within ~320 characters after each integrated slug; a gap
   phrased as "the page runs 4,990 words and so it lacked X" FAILS;
 - each dismissed slug that is one of the article's own declared `discipline:`/`level:` labels needs
-  `('keyword' N)` within ~220 characters after it;
+  `('keyword' N)` within ~220 characters after it, where the keyword is a phrase that actually exists on
+  that concept page; when repairing a recorded reason in the long YAML, patch a unique tail of the reason
+  including its neighboring slug evidence, because the `slug ('phrase' N)` pattern repeats in many entries;
 - every candidate the gate derives (facets plus inline links, ~13-20 per article) needs a decision.
 
 Compose each entry programmatically as

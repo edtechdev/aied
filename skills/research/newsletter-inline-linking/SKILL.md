@@ -142,7 +142,7 @@ what the thing is, because the URL is the only other context the reader gets.
   `assessment-validity`; `confidence` in grading is not `self-efficacy`. Read the sentence before
   choosing the target.
 - **Repeating a target inside one summary.** One link per target per item is the limit. Repeating the same target twice in one summary turns the prose into a link farm; linking it again in a different summary is correct because the reader has moved to a new item.
-- **Linking a heading.** The heading already links the study; a second link there is visual noise and breaks the heading's single-purpose route.
+- **Linking a heading, especially through substring replacement.** The heading already links the study; a second link there is visual noise and breaks the heading's single-purpose route. A plain `str.replace` keyed on a phrase that also occurs in a `###` heading will rewrite the heading first and produce a nested link such as `### [Question about a [webcam](concept) ...](article)`. Apply link replacements to body paragraphs only, skip lines beginning with `#`, and after the pass assert that no heading contains `[[` or two Markdown links (`](`) before inspecting the headings.
 - **Linking only the lead.** Run the pass across main highlights, instructor, developer,
   researcher, administrator, FAQ, concept and resource items.
 - **Treating an unsourced user synthesis as a source.** Use it to find candidate terms, then verify the

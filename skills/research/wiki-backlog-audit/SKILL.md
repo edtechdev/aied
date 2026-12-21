@@ -1,6 +1,6 @@
 ---
 name: wiki-backlog-audit
-description: "Audit backlog entries already ingested as wiki pages."
+description: "Audit wiki backlog and scan aggregators for missing OA."
 category: research
 ---
 
@@ -12,6 +12,10 @@ real: "some of these are already on the site", "check what's actually missing", 
 `content/en/articles/`, classifying which entries are actionable now, and keeping the file's own
 counts honest. Full-text recovery for entries that *are* genuinely missing lives in
 `wiki-source-acquisition`.
+
+It also covers the reverse direction: scanning an external aggregator for recent open-access
+articles the corpus is missing and seeding the backlog with a selected batch. See
+`references/external-aggregator-scans.md` for the scan recipe.
 
 ## Why the file drifts
 
@@ -26,13 +30,24 @@ counts drift the same way. Audit programmatically — never eyeball a corpus of 
    not one list:
    - `## Awaiting full text` holds screened entrants whose publisher blocked retrieval; they need a
      supplied PDF, not another search.
-   - `## Ranked for a later run — <date>` holds open-access candidates deferred only by the per-run
-     cap. "Full texts are retrievable" is the screening claim, not a guarantee: verify each item before
+   - `## Ranked for a later run — <date>` holds open-access candidates deferred for a later run;
+     there is no cap on how many entries may be added to the backlog. "Full texts are retrievable" is the screening claim, not a guarantee: verify each item before
      drafting. If a ranked item's PDF endpoints return 404 and its landing page carries only the
      abstract, move that bullet to `## Awaiting full text` with the failure route and update BOTH
      header counts (ranked down, awaiting up) rather than deleting it. When asked to "ingest more from
      the backlog", work the newest ranked section first, then earlier ranked sections in order if
-     more are wanted. Do not confuse these with the blocked entries in `Awaiting full text`.
+     more are wanted. Do not confuse these with the blocked entries in `Awaiting full text`. **When the request is an ingest batch ("ingest 10 more from the backlog"), do not let a blocked head item stop the run.** Walk down the ranked list, skip entries whose full text cannot be fetched at the publisher (ZIP/HTML shell, 403, abstract-only page), and take the next accessible entries until the requested count is met. Leave the skipped bullets at their current rank rather than moving them to `Awaiting full text` during the batch; they remain the next attempt's queue. Report every skipped DOI as a link so the user can supply a PDF. An audit still moves a verified non-retrievable item to `Awaiting full text`.
+     **When the user names items "added to the backlog by the cronjob," read the latest backlog
+     commit before assuming which entries they mean.** Run `git log -1 --stat -- AIED-BACKLOG.md`
+     and `git show <commit> -- AIED-BACKLOG.md`; a scan commit appends a new
+     `## Ranked for a later run — <date>` section after ingesting its own batch, so the items the
+     user means are the bullets added by that diff — not older `Awaiting full text` entries. Copy
+     the ranked bullets verbatim, check for duplicates across sections (an item can appear in both
+     `Ranked` and `Awaiting full text`), and when an item is ingested delete its bullet and reduce
+     the ranked count in the header. If the same item appears in both `Ranked` and `Awaiting full text` and
+     is ingested, delete both bullets and decrement both header totals; if its full text stays
+     unobtainable, move it to `Awaiting full text` and reduce the ranked count instead of leaving it in
+     both places.
    - `## Backlog cleared — <date>` and resolved-note prose are history, not live entries.
    - The truncated-source section and the "awaiting a full text before practice and limitations"
      section list pages already on-site that need enrichment, not new article candidates. Exclude
@@ -60,7 +75,11 @@ counts drift the same way. Audit programmatically — never eyeball a corpus of 
    removed lines equals the number of duplicates found, then commit locally with a neutral message.
    When an entry is ingested from a `Ranked for a later run` section, delete its bullet and reduce
    the ranked count in the header; when an entry is genuinely duplicate, remove it from the live list
-   and update both the section and the header count.
+   and update both the section and the header count. A dated ranked section also usually has an
+   intro sentence repeating the original candidate total ("All N new candidates are queued here");
+   decrementing only the header leaves that sentence false. Rewrite the intro to the remaining count
+   or to "N were queued; M remain" in the same edit, and grep both the header and the section prose
+   for the number.
 
 `dist/` is a stale build: absence there proves nothing and presence there does not prove a page is
 live. `content/en/articles/*.md` is the source of truth; use `dist/` only as a weak second signal.
@@ -88,6 +107,18 @@ were kept.
   covers the truncated section alone; folding the "awaiting a full text" and record-keeping
   subsections into it produces a number that matches nothing.
 
+## External aggregator scans
+
+When the request is "scan this site for open-access articles from the last year that are not
+already ingested", treat it as discovery, not as an audit. Follow
+`references/external-aggregator-scans.md`: enumerate the aggregator's own sorted listing, resolve
+DOI and actual publication date through OpenAlex, dedupe against whole-page DOIs, normalized titles,
+`AIED-BACKLOG.md`, and `AIED-REJECTED.md`. When the maintainer asks to add the missing candidates,
+append every in-scope open-access candidate to the backlog; do not cap the number of backlog
+entries. If a first ingestion batch is requested, ingest those items and remove their backlog
+bullets; keep inaccessible items and send their links. Send the complete candidate list as a
+separate Markdown or CSV file as well.
+
 ## Report shape
 
 List each removal as **slug + DOI + title**, grouped by journal section, then say what the section
@@ -101,3 +132,4 @@ user can push back.
 
 - `scripts/backlog_overlap_check.py` — parses the backlog, indexes `content/en/articles/`, prints per-entry
   hits plus parsed-vs-stated counts. Run it before and after editing the file.
+- `references/external-aggregator-scans.md` — recipe for scanning an external research aggregator, adding every missing OA candidate to the backlog, and optionally ingesting a first batch.

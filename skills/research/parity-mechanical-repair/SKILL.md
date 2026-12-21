@@ -28,8 +28,8 @@ re-translate things a script fixes in seconds. `locale-wave-verification` covers
    content matches, then re-run: the FAILs that appear are the real work.
 3. **Dropped inline links.** `wikilink target multiset differs; missing={'x': 1}` while the per-section
    block tuple matches means the twin has the sentence and no link. Wrap the words already there.
-4. **Everything else** is prose: block position, glued blocks, whole sections. Hand that to the porting
-   skill.
+4. **Everything else** is prose or structural ordering: block position, glued blocks, whole sections. Hand prose to the porting skill.
+5. **Section-order and paragraph-shape drift.** A `paragraphs per section` warning is not prose drift until the `##` heading order matches English. Compare the heading sequences; a newly appended section, a swapped `Implications for Practice`/`Common Misconceptions` pair, or a section moved below `Citation` is a structural repair: restore the English section order, then run the regroup helper from `locale-coverage-catchup` (a line-count mismatch there means a section is still out of place). The vector is `(prose blocks, bullets)`, so `(1, 6)` against `(6, 0)` is a bullet list in the twin where English has six prose paragraphs — remove the bullet markers, not the words.
 
 ## Facet sync is a line rewrite, not a YAML round trip
 
@@ -54,6 +54,17 @@ Rebuild the file as `'---\n' + fm + '\n---\n' + body` and assert
 `re.match(r'(?s)^---\n(.*?)\n---\n', text)` plus `yaml.safe_load` on every file touched, in the same
 script. Joining delimiters by concatenation fuses the closing `---` onto the last facet line (`...]---`),
 and every consumer then reports `frontmatter block missing` for pages you never named.
+
+**Keep the opening delimiter out of `fm`.** If you slice the frontmatter at the closing `\n---` with
+`text[:text.index('\n---')]`, the slice still begins with the opening `---`; prepending `'---\n'` again
+yields `---\n---` and every rewritten page loses its frontmatter. Let the regex group return the inner
+frontmatter, and assert no line of `fm` is exactly `---` before writing.
+
+**The parity gate does not compare every media key.** `FACET_KEYS` in `check-translation-parity.py`
+covers `connected_articles`/`connected_concepts`/`connected_resources`/`connected_faqs`, but not
+`connected_podcasts` or `connected_videos`. A page can pass parity with `0 failing, 0 warnings` while
+still rendering the wrong podcast/video sections. Sync those two arrays from English in the same line
+rewrite, and check the page diff shows only the `updated` swap plus those arrays.
 
 ## Restoring a dropped link is a one-word wrap, never a rewrite
 

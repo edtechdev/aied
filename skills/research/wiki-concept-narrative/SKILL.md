@@ -86,6 +86,24 @@ runs past 55 words, and warns when the narrative grows by more than 15%. It judg
 only — the corpus contains long sentences written before the rule existed, so a whole-page rule
 would fail forever and teach nothing. It is wired into the scoped gate pass.
 
+### Whole-page rewrites and major expansions
+
+When the user asks to substantially rewrite or deepen a concept page around a new source, rebuild the
+argument and preserve the old evidence rather than treating the request as one more weave:
+
+- **Re-home existing cited findings.** Do not drop a cited article because the new source has the same
+theme. After writing, compare every slug in frontmatter `connected_articles` with the body wikilinks
+and restore any article you still claim in the facet; otherwise `check-concept-integration.py` reports
+a bare listing. Run it with the new article slug as well as the other articles in the batch.
+- **The whole rewrite counts as "added" to `check-concept-prose.py`.** A sentence in the body that is
+repeated in `## Common Misconceptions` (or another section) fails the duplicate-sentence check at ≥80%
+shared content words even though both lines were written in this pass. Rewrite the later bullet in
+different words; do not delete the misconception. Keep every new sentence ≤55 words. The long-paragraph
+and narrative-growth warnings a full rewrite produces are non-blocking; duplicate sentences are not.
+- **Re-register the page after the rewrite.** Bump `updated`, append an `ai_assist` revision entry inside
+the list, sync `connected_articles` with `facet_copy.py`, confirm `0 failing` parity, and run
+`check-concept-updated-bump.py --changed` plus `check-us-english.py <page>` on the rewritten page.
+
 ## Running a batch weave
 
 Backlogs are large (the 2026-09-30 backfill was 1,245 bare pairs across 577 articles), so the

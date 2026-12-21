@@ -190,7 +190,7 @@ python3 scripts/inline_link_scan.py <WIKI> slug1 slug2 --apply
 - Cron/batch: scan every newly created article + concept page from this batch, PLUS any concept pages those articles link to (they may need narrative links too).
 - **Delegated batch**: scan EVERY page the subagents created, even if they reported "links verified." Verify independently.
 - **User-flagged page**: a single page the maintainer names is the example, not the scope — the same missing-link class repeats across the cohort. Sweep every page created in the same window (e.g. the past week), not only the named page.
-- **Reverse backfill for a newly landed page**: an older article may already name the study in prose because it was online-first or discussed before its page existed (e.g. "Balcerzak and colleagues" on another page). After creating the page, grep `content/en/articles/` for the first author's surname and distinctive title words, read every hit in its sentence, and wrap the first mention there as `[[new-slug|Author et al.]]` (parenthesized if the house sentence already cites it) — the new page's link graph is not complete until existing mentions point at it.
+- **Reverse backfill for a newly landed page**: an older article may already name the study in prose because it was online-first or discussed before its page existed (e.g. "Balcerzak and colleagues" on another page). After creating the page, grep `content/en/articles/` for the first author's surname and distinctive title words, read every hit in its sentence, and wrap the first mention there as `[[new-slug|Author et al.]]` (parenthesized if the house sentence already cites it) — the new page's link graph is not complete until existing mentions point at it. For a newly landed concept page, also sweep the article corpus for its aliases and stems and judge each hit in context: "handwritten" as an exam format, note-taking medium, or embodied activity is not handwriting recognition. Link only where the phrase names the concept's mechanism.
 
 ### Step 2 — Build the concept-term dictionary
 Assemble a regex→slug dictionary covering **all existing concepts**. Include:
@@ -277,6 +277,26 @@ After the scanner and the gate, run a **coverage audit over ALL facet fields**:
 python3 scripts/declared_unlinked_audit.py <WIKI> --since <window-start>
 ```
 
+After reading the report, apply the genuine hits with `scripts/apply_declared_links.py --wiki <WIKI> --audit <report>` (dry run first, then `--apply`) and review its JSON log before committing; the script skips headings, existing links and bold practice labels, rejects known lexical false positives, and updates `connected_concepts`.
+
+**Review the applier log for bold practice labels and semantic rejects.** The bold-label guard is
+line-based: a practice bullet that packs several `- **Label.**` segments or a generic label such as
+`Learners.` can slip through, and `English` naming the language is not a link to
+`language-learning`. Reject those pairs in the applier or skip list (`learners` → `learners`,
+`language-learning` → `english`) and confirm no `[[` appears inside a practice bullet's bold label
+before committing.
+
+**Treat this audit as a hard pre-commit step of every ingest wave, not an optional extra.** A green
+`check-concept-first-mentions.py` and a green `run-gates.py` do not catch discipline, level or
+`audience` links, because the gate's `FACET_FIELDS` omit those categories. Run the audit on the
+wave's slugs before committing and link every genuine mention; otherwise an article can ship with
+its own discipline unlinked while every gate is green.
+
+Linking a level label's resolved concept (`undergraduate` → `undergraduate-education`, `graduate` →
+`graduate-education`, `secondary` → `secondary-education`) can create a new candidate the original
+`concept-screen.yaml` entry never decided. Add a `no_change` decision with page evidence and rerun
+`check-concept-screen.py --changed`; the screen gate reports these by name.
+
 This skill script resolves each facet value to a concept (value in registry, else spaces→hyphens; level labels use the metadataLinks mapping, e.g. `middle school` and `secondary` -> `secondary-education`, `graduate` -> `graduate-education`), diffs it against the wikilink targets anywhere in the body before `## Citation`, and prints a context snippet for every never-linked concept whose registry title/alias/slug phrase actually occurs in the prose — that annotated list is the candidate set to hand to an editor (a facet value the prose never names is not a defect).
 
 Expect most pages in a fresh batch to have at least one never-linked declared concept — a week of 183
@@ -307,10 +327,43 @@ never names (`methods: survey` implies `quantitative-research`; `level: [adult l
 that says only "teachers"). That residue is not a failure. Judge the pass by the links added and by
 whether every never-linked concept whose alias actually occurs in the prose was linked in context.
 
+### Step 6d — Synthesis-only audit (owner request / after ingest batches)
+
+`check-concept-first-mentions.py` checks only declared facet concepts. A synthesis can name several
+other concepts with no link there, and the page can still pass. When the owner asks for synthesis
+links (or after a batch of ingestions), scan the `> **Synthesis:**` blockquotes directly:
+
+```bash
+python3 scripts/synthesis_link_scan.py <WIKI> --since YYYY-MM-DD
+```
+
+The script reports `slug`, `recorded`/`unrecorded`, target, matched phrase and context; it uses the
+same registry aliases and rejections as the inline scanner. Add the first valid link per target
+inside the synthesis, preserving its text with `[[target|display]]`.
+
+- **Move an existing later link; do not duplicate it.** If the target is already linked later in
+the article body, replace that later wikilink with its display label and put the link at the first
+synthesis mention.
+- **Update `connected_concepts`.** A new target belongs in the article's frontmatter
+`connected_concepts` list (keep it sorted). That is metadata updating, not inserting wikilinks into
+frontmatter; never put `[[...]]` in frontmatter.
+- **Check for zero-link syntheses before and after the pass.** Count recent pages whose `> **Synthesis:**` has no `[[`; zero-link syntheses are a cheap completeness signal even when the body gates pass. After the sweep, rerun the scan: all zero-link syntheses should be gone while generic and false-positive mentions remain.
+- **Keep an applied-link log.** Record `(slug, target, term)` for every link the insertion script adds, including moved body links. A re-scan only reports still-unlinked targets, so this log is the only reliable list for appending `no_change` screen records to every newly linked unrecorded pair. Batch-update `concept-screen.yaml` from the log and rerun `check-concept-screen.py --changed`, which otherwise fails once for each affected page.
+- **`unrecorded` targets are gated candidates.** Link a `recorded` target without new bookkeeping.
+For an `unrecorded` target either leave it plain, or add a reviewed `no_change` entry (with the
+`target ('phrase' N)` reason) to that article's `concept-screen.yaml` entry. If applying a broad
+batch, update the record for every newly linked pair and re-run `check-concept-screen.py --changed`.
+- **Do not force generic matches.** Leave `school` (faculty), `English` (language), `reasoning`,
+`validation`, `attention`, `dashboards`, `transfer` and similar false positives plain, and report
+the residual count separately rather than claiming the list is zero.
+- **Report the input and residual.** State pages scanned, links added and candidates deferred with
+the rule that blocked them; a bare links-added count hides the semantic decisions.
+
 ### Step 7 — Build & deploy
 After the linking pass, regenerate llms files + `npm run build`, commit, push, and verify the deploy workflow (see `research-wiki` Phase 2). Bump `updated` on every changed page to one timestamp in a single pass before the timestamp gate; a page whose body did not change keeps its old stamp.
 
 ## Pitfalls
+- **Unavailable-source markers go inside every wikilink label, across all locales.** When the owner asks for an asterisk next to every mention of a withdrawn or under-review article, rewrite `[[slug|label]]` to `[[slug|label*]]` in every `content/**/*.md` file, not just English. Append inside the label so the marker remains clickable and cannot be parsed as stray Markdown emphasis; leave `connected_articles:` frontmatter alone because those entries are not wikilinks. Verify that the number of asterisked links equals the number of wikilinks to the slug before committing. The source article's availability section defines the asterisk — see `wiki-article-quality` §13b.
 - **Never put a wikilink inside a practice bullet's bold audience label.** `check-summary-plain-language.py` requires the house form `- **Instructors.** ...` with plain text inside the bold; `- **[[teacher-role|Instructors]]**. ...` is reported as "practice bullet has no audience label". A scanner `--apply` or delegated pass links the label because it is an ordinary concept mention. Unwrap it to plain text (leave other links in the bullet alone) and put the period inside the bold: `- **Instructors.** `, not `- **Instructors**. `. Run `check-summary-plain-language.py` after any body link edit. **Scope the unwrap to the `## What this means for practice` section** — a file-wide `- **` regex also strips legitimate concept links from the bold labels of body bullet lists (e.g. `- **[[generative-ai|Generative AI]]** ...`), which no gate asks for and which silently loses links; rewrite only the practice section's lines.
 - **A link pass over older pages surfaces their pre-existing article-style debt.** `check-article-style.py --changed` audits every changed page, so a page created before the style gate rules (author opening, number caps) fails the moment a link touches it. Before starting, run `check-article-style.py <all window slugs>` to count the overlap; either fix those summaries in a separate source-based style pass and keep the links, or revert their link edits (`git checkout -- <path>`) — never commit a link edit that leaves the gate red. The same applies to `check-concept-screen.py --changed`: new link targets become undecided candidates, see `screened-link-sweep`.
   **After repairing the deferred pages, re-run the link sweep on exactly those slugs.** Verify the style rewrites preserved frontmatter and every pre-existing wikilink target against `git show HEAD:<path>` (subagent prose rewrites lose links), run US-English and number grounding, then apply the queued level/declared-concept links and update their screen decisions. A style sweep that fixes the gate but forgets the queued links leaves the documented gap open.
@@ -327,7 +380,7 @@ After the linking pass, regenerate llms files + `npm run build`, commit, push, a
 - **Frontmatter merge**: when you rewrite a body from a multi-line variable, the closing `---` can merge with the first body line (`---\n> Synthesis` → `---> Synthesis`). Always re-split `content.split('---', 2)` and rejoin cleanly, then verify.
 - **Headings**: the automated regex pass WILL match words inside `##` headings. Exclude heading lines explicitly or unlink them afterward.
 - **Same-text pipes are usually intentional (maintainer correction, 2026-11-05).** A naive `re.subn(pat, '[[slug|disp]]')` with `disp == word` produces `[[slug|slug]]`, and that is often exactly right: the renderer falls back to `titles[page]`, so a bare link prints the capitalised page title. In prose you usually want `[[open-source|open-source]]`, `[[assessment|assessment]]`, `[[governance|governance]]`. **Never bulk-collapse identity pipes** — 599 exist corpus-wide and most are correct. The pipe is redundant only when the label equals the target's Title Case title.
-- **Over-linking**: don't link every occurrence of a common term (e.g. "pedagogy" 29× on the pedagogy page). Link the first meaningful occurrence; skip the rest. Never link a page's own slug.
+- **Over-linking**: don't link every occurrence of a common term (e.g. "pedagogy" 29× on the pedagogy page). Link the first meaningful occurrence; skip the rest. Never link a page's own slug. A supplied patch can repeat the same new-concept link several times on one page; keep the first meaningful body link per target and unwrap later duplicates.
 - **Whole-word matching**: for short terms like `LLM`, always use `\b...\b` word boundaries — otherwise `re.IGNORECASE` can match inside other words.
 - **List bug is EASILY re-introduced by edits, not just creation**: rewriting a numbered-list section via `patch`/`write_file` frequently inserts blank lines between the numbered items again (observed 2026-08-22 — a `patch` of the Zuo article's Key Findings re-split `1.`/`2.`/`3.`/`4.` with blank lines minutes after the wiki-wide fix). This is the most common re-trigger. **Discipline: after ANY body edit to a page containing a numbered/bulleted list, re-run `python3 scripts/check_list_formatting.py <WIKI> --all` and confirm 0 defects before build — do NOT assume the edit preserved list contiguity.** Write multi-item replacement blocks with items adjacent (no blank lines between them).
 - **execute_code vs file tools**: use Python `open()`/`os` for all file I/O inside `execute_code` (not `<TOOLS>.read_file`, which returns an incompatible dict). Use `write_file`/`terminal` carefully — the run-the-script-from-/tmp pattern (`write_file` a script then `terminal('python3 /tmp/s.py', workdir='<WIKI>')`) is the most reliable in cron.
@@ -338,6 +391,8 @@ After the linking pass, regenerate llms files + `npm run build`, commit, push, a
 ## Support Files
 - `scripts/inline_link_scan.py` — Dictionary-driven scanner + auto-applier: given a wiki path and page slug(s) (or `--all`), reports every concept mention in the narrative body that is NOT yet `[[linked]]`, and with `--apply` automatically inserts them as case-preserving first-occurrence piped links. `--apply` skips a curated denylist of ambiguous generic terms (report-only). Use the default mode to review, `--apply` to execute the linking pass mechanically. Requires Python 3 (stdlib only).
 - `scripts/declared_unlinked_audit.py` — Coverage audit for Step 6c: lists articles whose declared facet concepts (all fields, including discipline/level/audience) are never linked in the body, with the matching phrase and a context snippet where the prose does name the concept. Usage: `python3 scripts/declared_unlinked_audit.py <WIKI> --since 2026-12-07` or pass slugs. PyYAML (already present in the wiki's python).
+- `scripts/apply_declared_links.py` — First-mention applier for Step 6c: takes an audit report, inserts one link per genuine prose mention, skips headings, existing links, bold practice labels and semantic false positives, updates `connected_concepts`, and writes a JSON log. Dry run by default; pass `--apply`. Review the log before committing.
+- `scripts/synthesis_link_scan.py` — Step 6d synthesis-block scanner: reports unlinked concept mentions inside `> **Synthesis:**` blockquotes for articles created since a date (or explicit slugs), with `recorded`/`unrecorded` screen status and sentence context. Usage: `python3 scripts/synthesis_link_scan.py <WIKI> --since YYYY-MM-DD` or pass slugs.
 - `tooling/scripts/check-concept-first-mentions.py` (repo) — first-mention gate: every concept a page declares in its facets must be linked where the synthesis names it first. `--changed`, or explicit slugs. Exit 1 on defects.
 - `scripts/check_list_formatting.py` — List-formatting checker: reports every page whose ordered-list items are separated by a blank line (renders as repeated `1.`). Run `--all` before build; fix 0 defects.
 

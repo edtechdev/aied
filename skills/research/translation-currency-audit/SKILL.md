@@ -29,6 +29,9 @@ only then decide whether the work is a first pass (`locale-coverage-catchup`) or
    `updated` records when the translation itself was last edited, so it trails English on nearly every page.
    Using it turns a 180-file delta job into a 3,777-file one, and the inflated number looks plausible enough
    to plan against. If your stale count approaches the size of the collection, you measured the wrong field.
+   Read the whole `^---\n(.*?)\n---\n` block, not a fixed character prefix: `source_updated` sits at the
+   bottom after large `connected_*` and `ai_assist` lists, so `text[:4000]` returns `None` and makes a stale
+   page look current.
 3. **Diff the frontmatter key set of every stale twin, not just its stamp.** A twin behind by weeks is usually
    missing whole keys English gained since: connected podcast/video arrays, an `audience` facet, `type`.
    Those are mechanical and cost no translation — copy the key with its byte-identical value and insert it
@@ -53,6 +56,14 @@ only then decide whether the work is a first pass (`locale-coverage-catchup`) or
   full-corpus in resources and curated in concepts, and reading one tier off the other leaves a family
   English-only.
 
+## Zero-warning stale twins are mechanical currency, not prose work
+
+A stale twin (`source_updated` != English `updated`) can have a body that already matches English. This is the usual shape of a resource-collection taxonomy edit: English changed only typed facets, `resource_type`, grouping or the `updated` stamp. Run `check-translation-parity.py --page <slug>` before dispatching a writer: **0 warnings across every locale carrying the collection means no translation is owed** — copy English's `updated` into `source_updated` on every twin and sync any changed frontmatter.
+
+**Confirm frontmatter-only staleness with the file diff, not just the parity score.** For a stale FAQ, resource or newsletter, run `git diff --unified=0 <base>..HEAD -- content/en/<collection>/<slug>.md`. If every changed line is `updated`, a facet, `connected_*` or another frontmatter key, there is no body operation: apply the frontmatter sync and stamp `source_updated`. A stale FAQ whose only change is `connected_podcasts`/`connected_videos` should never be sent to a writer or turned into a full retranslation.
+
+`--limit` caps the FAIL detail, not the warning detail: the warning printer still stops after ten entries and reports `... and N more warning(s)`. To enumerate every page with a warning, run `scripts/list_warnings.py <locale> [collections...]` from this skill (it imports `check_pair` and prints every warning line), or run `--page <slug>` per slug. A `wikilink target multiset differs` warning is a one-target retarget (change the target in every twin, keep the localized label); a section-vector/paragraph warning is real prose drift. Parity does not compare titles or summaries, so inspect those separately: an English rename can leave an old translated title, and an untranslated summary survives parity with a similarity score near 0.99.
+
 ## Reading the parity gate against your own numbers
 
 **`check-translation-parity` reporting `0 failing` is not currency evidence.** By design it
@@ -71,8 +82,18 @@ per stale twin, sorted descending: one page is regularly the whole job (a 280-li
 27 pages of 10–50 changed lines), and it needs its own brief rather than riding in a batch where a
 child spends its budget on it and rushes the rest.
 
+**Strip inline wikilinks before measuring a link-heavy delta.** A raw line/word diff counts a whole
+paragraph as new prose when it merely gained an inline link, so a wave can look like a full
+retranslation of every page. Normalize `[[slug|label]]` to `label` and `[[slug]]` to `slug`, diff the
+plain text, and only then count added words; the remainder is a mechanical link pass, not translation
+work. See `locale-coverage-catchup` for the example where 236k raw added words became 36k.
+
 ## Pitfalls
 
+- **Run the English style gate on English paths, not translated twins.** `check-us-english.py`
+  accepts arbitrary paths and reports British spellings in French or other locale prose; it is a
+  false signal for a translation. Pass only the English files a push touches, and use the locale
+  parity/edition checks for the twins.
 - **"The N partial locales" is a label, not a list — enumerate the artifact and let that be the scope.**
   A request to add a page to a named tier is really "to every locale that lacks it". Diff the directories
   rather than the tier: `comm -23 <(ls -d content/*/ | sed 's|content/||;s|/||' | grep -v '^en$' | sort) <(ls

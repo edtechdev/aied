@@ -21,7 +21,7 @@ Bringing a paper, report or PDF into the corpus, and proving it is new.
 - **ingest-gate-defect-checklist** — Use before an ingest commit; gate defects to clear first.
 - **paper-batch-ingestion** — Use when PDFs arrive to ingest, singly or as a batch.
 - **pdf-source-identification** — Use when incoming PDFs must be identified and deduped first.
-- **preprint-to-publication-update** — Use when a KB source has been published since ingestion.
+- **preprint-to-publication-update** — Use when a KB source's publication status changes.
 - **published-title-verification** — Use when page titles must match their source.
 - **publisher-fulltext-acquisition** — Use when ingesting a paper from a publisher page.
 - **review-paper-ingestion** — Use when ingesting a systematic or scoping review.
@@ -33,7 +33,7 @@ Bringing a paper, report or PDF into the corpus, and proving it is new.
 - **source-document-verification** — Use when handed a document to save, cite, or ingest.
 - **source-metadata-verification** — Use when a source PDF or DOCX lacks venue or DOI.
 - **web-report-ingestion** — Use when a source exists only as a web report, with no PDF.
-- **wiki-backlog-audit** — Audit backlog entries already ingested as wiki pages.
+- **wiki-backlog-audit** — Audit wiki backlog and scan aggregators for missing OA.
 - **wiki-source-acquisition** — Use when a wiki source is truncated or missing.
 
 ## Article pages
@@ -212,12 +212,12 @@ Curated tool pages and the answer-shaped pages built from them.
 - **external-site-claim-verification** — Use when a page describes an external tool, library or site.
 - **kb-answer-presentation** — Use when presenting an answer drawn from a corpus.
 - **kb-coverage-gap-audit** — Use when asked what a KB's concept map is missing.
-- **kb-faq-page-editorial** — Use when writing or revising a list-style FAQ answer page.
+- **kb-faq-page-editorial** — Use to draft, revise, shorten, or update any AIEd FAQ answer, including practical questions and ranked lists.
 - **kb-question-answering** — Use when answering questions from a markdown KB.
-- **multi-audience-faq-page** — Use when one FAQ must carry lessons for every audience.
+- **multi-audience-faq-page** — Use for an AIEd overview with independently useful guidance and optional handouts for distinct audiences.
 - **multi-product-resource-page** — Use when one resource page must cover several sibling tools.
 - **resource-page-refresh** — Use when editing an existing resource page.
-- **wiki-faq-pages** — Add/manage FAQ pages in the AI-ed wiki.
+- **wiki-faq-pages** — Use to create, wire, or verify AIEd FAQ pages, including metadata, links, index entries, and inline handouts.
 - **wiki-resource-pages** — Use when adding a resource page (tool or collection).
 
 ## Delegation and long runs

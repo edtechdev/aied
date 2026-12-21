@@ -6,10 +6,13 @@ category: research
 
 # Facet changes propagate to every translated twin
 
-Every `connected_*` frontmatter list is compared **byte for byte** by
+Every facet key in `FACET_KEYS` — `connected_*` lists, `resource_type`, `technology`, `audience`,
+`foundations` and the other typed facets — is compared **byte for byte** by
 `tooling/scripts/check-translation-parity.py`, for every locale that has a twin. So one added slug on
-`content/en/concepts/<host>.md` turns the English edit into a whole-family failure: 42 twins for a
-long-established concept, all failing, none of them wrong.
+`content/en/concepts/<host>.md`, or one added value such as `agent skill` on a resource's
+`resource_type`, turns the English edit into a whole-family failure: 42 twins for a long-established
+page, all failing, none of them wrong. Sync the exact line into every twin in the same edit, even
+when the prose translations are not being refreshed.
 
 The failure mode is what makes this worth a skill: the gate names the twins, never the English line
 that caused it. A session that sees "24 failing" reads it as translation debt and defers it, when the
@@ -38,10 +41,15 @@ fix is a one-line copy in 24 files.
    **The key existing is not the same as the value matching.** Without `--replace` the tool skips every
    twin that already has the key, which is the common shape once a concept has been ingested into before:
    the list is present but one slug short, the parity gate still fails on equality, and the run reports
-   `added: 0` as if the family were clean. Use `--replace` whenever English gained a value rather than a
+   `added: 0` as if the family were clean.   Use `--replace` whenever English gained a value rather than a
    key. Hand-writing the copy is only for the case the script reports as `failed` (a twin with no
    `connected_*` anchor to place the line after): insert there after the last existing `connected_*` line
    rather than at the top, because key order is part of the comparison in some gates.
+
+   **On a locale-scoped task, the script is not scoped.** `--replace` rewrites every twin that exists,
+   including locales outside the task. Run `git status` right after it: either keep and verify the whole
+   propagation in the commit, or revert the out-of-scope twins with `git checkout -- <paths>`. Leaving
+   them modified but unstaged mixes a translation wave's diff with an unrelated facet sync.
 
 3. **Verify per page, not per corpus.**
 

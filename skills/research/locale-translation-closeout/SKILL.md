@@ -23,11 +23,16 @@ skill is the closeout order and the defects that survive a green-looking wave.
 1. **Measure from the filesystem, by collection.** Count translated vs English pages per collection and
    run `check-translation-parity.py --all --locales <loc>`. Report the `Compared N; X failing` line, not a
    `grep -c '^FAIL'` (the printer caps detail blocks). A full locale is not "all files exist"; it is
-   `0 failing`.
+   `0 failing`. **Do not diagnose from `--limit 1`**: it can print one `FAIL` block while the summary says
+   `2 failing`, hiding the second slug; raise or remove the limit, or enumerate every slug and warning with
+   `list_warnings.py <locale> <collections...>` from `translation-currency-audit` before classifying.
 2. **Classify every failing page before editing.** For each, read the gate's own lines:
    - `facet <key> differs` only → deterministic sync; no retranslation.
    - `wikilink target multiset differs` → link repair.
-   - `paragraphs per section` off by several → stale twin; retranslate wholesale.
+   - `paragraphs per section` off by one or two with matching links and headings → shape repair, not
+     retranslation: split a merged paragraph where English has a blank line, join two where English has one,
+     convert a six-bullet list to paragraphs (or the reverse) to match English, or move a whole section into
+     English order. Reserve wholesale retranslation for pages several blocks short.
    - heading count off with a trailing bibliography → check the gate's citation allowlist before touching
      the page.
 3. **Sync facets byte-for-byte from English.** Copy the whole English frontmatter line for every copied
@@ -41,9 +46,27 @@ skill is the closeout order and the defects that survive a green-looking wave.
    or the frontmatter.
 5. **Retranslate a twin that is several blocks short.** When English gained sections after the twin was
    written, one child per page overwriting the file is cheaper and more reliable than N block patches. Use
-   the locale brief; keep the model and `ai_assist` entry the brief specifies.
+   the locale brief; keep the model and `ai_assist` entry the brief specifies. Install only the body from
+   the staged page and preserve the existing page's first italic notice line verbatim: some legacy pages
+   use a shorter notice than the locale's standard string, and prepending the canonical line duplicates it
+   or contradicts `translation_note`.
 6. **Clear warnings, not only failures.** Missing links often print as `WARN` on stale twins; a locale is
-   complete at `0 failing, 0 warning(s)`. Repair warnings with step 4, then re-run `--all`.
+   complete at `0 failing, 0 warning(s)`. Repair warnings with step 4, then re-run `--all`. When English
+   gained a whole new paragraph or bullet after the twin was translated, the twin shows both a missing
+   wikilink target and a one-paragraph count gap in that section: add the translated block after the
+   matching translated anchor, not just a wrapped link. Wrapping an existing term clears the link count
+   but leaves the paragraph warning, and a localized concept page only reaches `0 warning(s)` when both
+   are repaired. Once every page is at `0 failing, 0 warning(s)`, stamp modified twins in one pass: set
+   `updated` to the current timestamp and `source_updated` to the English page's `updated`. Stamp only
+   after the body is clean; stamping earlier converts a real shape gap into stale-looking metadata.
+6b. **Install missing pages from staged bodies.** When a locale lacks a whole page, translate the body to
+   a staging path (notice line first, no frontmatter), then build its frontmatter from the English page:
+   localized `title`, `created`/`updated`, `type`, `confidence`, `translation_of`, `translation_note`,
+   `contributors`, current `ai_assist`, the copied facet lines, and `source_updated` set to English
+   `updated`. For a newsletter, keep `created` equal to English `created` and `updated` current so
+   `audit-newsletter-locales.py` accepts it. Verify with
+   `check-translation-parity.py --page <slug> --locales <loc>` and
+   `audit-newsletter-locales.py <issue-date> <locales>`.
 7. **Fix the gate, not the label, when the gate rejects a correct localized heading.** If the brief's
    `Referințe` fails as an extra H2 while a worse-but-allowlisted `Citare` passes, add the locale label to
    the citation-heading regex in `check-translation-parity.py` and `check-translated-headings.py`, then
@@ -61,6 +84,9 @@ skill is the closeout order and the defects that survive a green-looking wave.
   finish its own page and leave it short of the current English source.
 - **A warning is a parity gap.** `--strict` does not necessarily promote warnings; quote `0 failing, 0
   warning(s)` as the completion bar.
+- **A facet_copy call is global to all twins.** `facet_copy.py <slug> <line> --replace` rewrites every locale twin, not just the locale being repaired. When the wave is scoped to one locale, inspect `git status` for other-locale concept files and `git checkout --` the ones outside scope before committing; keep them only if you intend a cross-locale facet sync.
+- **Escape currency signs in translated prose.** `check-currency-escapes.py .` treats an unescaped `$`
+  before a digit as math and fails the gate; write `\$` (for example `\$3.8`) in Japanese/Korean body text.
 - **A line-wise frontmatter sync must preserve the newlines around `---`.** Joining rewritten lines and
   appending `'---' + body` glues the closing delimiter to the last value, and every page then fails with
   `frontmatter block missing`. Write `'---\n' + '\n'.join(lines) + '\n---' + body` and assert two

@@ -55,7 +55,7 @@ than guessing.
 3. If a concept slug/title/section changed, update `concepts.registry.yaml` and run
    `gen-concept-artifacts.py`; then confirm every concept appears exactly once in the
    sidebar and the umbrella page mirrors the same seven sections.
-4. Build: `npm run build`. For a frontend-only change this is the meaningful check.
+4. Build: `NODE_OPTIONS=--max-old-space-size=6144 bash tooling/scripts/build-site-lean.sh --keep-dist` to compile the English site while the script temporarily holds non-English locale trees out of `content/` and restores them afterward. The lean build still exercises the page and its widget, and `--keep-dist` leaves `dist/` for inspection. On this corpus `npm run build` and standalone `astro check` die during content-store serialization with `Invalid string length` regardless of heap size; do not tune `--max-old-space-size` or treat that as a component error — verify the component with the lean build instead.
 5. Verify the rendered page, not just the source. Check the `<h1>`, sidebar order, mobile
    header, and one deep link with a real browser or `curl` against the built output.
 6. Commit only the files you changed; stage explicit paths. Push only after explicit
@@ -81,6 +81,12 @@ labels — comes from the locale module. Adding one string touches all forty-thr
 Resolve the localized route through the same `hasTranslation`/`localizeHref` path the page uses;
 never hand-write `/<base>/<loc>/...`.
 
+## Resources page copy
+
+Visible strings on the resources index live per locale in `src/i18n/pages/resources.<locale>.ts`. `groupLabels` is reused for the static group headings, resource-card tags, and the enhanced filter menu; changing an English label in `resources.en.ts` does not change the 42 localized modules. Update or report the localized copies explicitly, and keep the category slug/key unchanged when only the display label is shortened.
+
+The Resources and FAQ indexes share the searchable/filterable pill toolbar described in `references/searchable-index-controls.md`; copy that pattern for index search, category pills, wrapping mobile layout and sort/clear behavior.
+
 ## Reference map
 
 | Area | Reference |
@@ -90,7 +96,7 @@ never hand-write `/<base>/<loc>/...`.
 | Concepts and slug lifecycle | `references/concept-page-registration.md`, `references/concept-slug-rename-2026-08-31.md`, `references/canonical-wikilink-routing-2026-08-23.md`, `references/umbrella-pages-sync.md` |
 | Metadata, SEO, JSON-LD, dates | `references/site-metadata-config.md`, `references/site-config-json-2026-08-31.md`, `references/jsonld-schema-org.md`, `references/site-name-and-seo.md`, `references/og-image-and-favicon.md`, `references/page-date-display.md`, `references/metadata-audit.md` |
 | Search | `references/search-page-pagefind.md` |
-| Page types and citation display | `references/faq-page-type.md`, `references/faq-list-styling.md`, `references/source-buttons.md`, `references/article-citation-audit.md` |
+| Page types and citation display | `references/faq-page-type.md`, `references/faq-list-styling.md`, `references/searchable-index-controls.md`, `references/source-buttons.md`, `references/article-citation-audit.md` |
 | PWA / starred pages | `references/pwa-install-and-starred-pane.md` |
 | Theme and visual polish | `references/theme-contrast-and-typography.md`, `references/frontend-refinements.md` |
 | Tooling mirror and maintainer process | `references/tooling-folder-sync.md`, `references/maintainer-iteration-process.md` |
@@ -109,6 +115,16 @@ never hand-write `/<base>/<loc>/...`.
   the header or sidebar works at 390px or in the opposite theme.
 - **Do not "fix" a deliberate design choice.** The dark/light palette, the concept-map
   center, and the header short form are maintainer decisions, not defaults to normalize.
+- **A pill filter can render as plain text because a generic field-label rule wins.**
+  `.field label` has higher specificity than `.pill`; scope the field-label selector to
+  `.field > label` or match the pill specificity, then verify the computed `display` and
+  `border` on an unselected pill. Keep pill borders visible in dark mode with
+  `--muted-border-color`, not `--card-border-color`.
+- **A custom `<details>` filter popup inherits Pico's global `summary::after` chevron.** If the
+  trigger also contains a hand-written caret the user sees two triangles, and its padding and
+  line-height rarely match native inputs. For a single-choice facet use a native `<select>`;
+  for a required multi-select popup, suppress `summary::after` and the native marker explicitly
+  and match the trigger's box to the neighboring controls. Verify at mobile width.
 - **A link into a translated page must take its fragment from that locale's own page, not a
   constant.** Heading ids slug from the translated heading, so `#if-you-are-a-student` exists only
   on the English page. The home page's "start here" panel was removed for this reason: it carried

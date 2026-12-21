@@ -14,16 +14,20 @@ place on, and what the record has to say to prove it.
 ## Procedure
 
 1. **Build the candidate set from the gate, not from your reading.** Enumerate every typed facet the
-   article declares (slugified onto concept slugs) plus every inline wikilink. `check-concept-screen.py
-   <slug>` names any candidate with no recorded decision, so run it once to see the real set before
-   writing anything into the record.
+   article declares (slugified onto concept slugs), its discipline/level labels, plus every inline
+   wikilink. `check-concept-screen.py <slug>` names any candidate with no recorded decision, so run it
+   once to see the real set before writing anything into the record. If a concept qualifies for a weave
+   but is absent from the candidate list, add the inline wikilink to the article first, re-enumerate the
+   candidates, and then put it in the weave config — the screen pipeline rejects a weave target that is
+   not in the enumerated candidate set. Audience facet values are not screen candidates unless linked;
+   the inline-link coverage audit checks them separately.
 2. **Apply the one test to each candidate: could this page make its claim without this source?**
    If yes, `no_change`. A weave is earned when the source supplies a number where the page asserts a
    direction, an instrument where the page asserts a construct exists, a counter-case where the page
    generalises, or the variable the page was missing altogether.
 3. **Weave the pages that pass**, in the page's own voice and section, not as an appendix. Keep
-   sentences short enough for `check-concept-prose.py`, add the `## Connected Articles` entry and the
-   inline wikilink in the same edit, and stamp `updated`.
+   sentences short enough for `check-concept-prose.py`, append the article slug to the
+   `connected_articles:` facet and add the inline wikilink in the same edit, and stamp `updated`.
 4. **Record both halves with evidence** (see Record shape below), then run the screen gate, the prose
    gate, the updated-bump gate and US English over every woven page, and rebuild the site before the
    commit.
@@ -164,7 +168,10 @@ passage with the delete test and return keep or remove per pair.
   `structural-equation-modeling`) while the real candidates (`higher-ed`, `writing-education`,
   `quantitative-research`) went undecided. Compute the set with one script — typed facet values plus
   inline wikilinks, intersected with the files on disk — write `{article, candidates, prior_pass}` to a
-  JSON per article, and have the child read that path. Then verify the returned file before applying
-  it: `set(candidates) == set(integrated) | set(no_change)`.
+  JSON per article, and have the child read that path. Have the child write
+  `screen_results/<article>.json` with `integrated` entries carrying `slug`, `gap`, `claim` and `where`,
+  and `no_change` entries carrying `slug` and `reason`; the `claim` and `where` pair lets the parent draft
+  the weave in the right section without rereading the paper. Then verify the returned file before
+  applying it: `set(candidates) == set(integrated) | set(no_change)`.
 - **Tell the agents the list is verified**, so a missing file is reported as a defect rather than
   quietly skipped, and ask each to report per page whether it wove or declined.

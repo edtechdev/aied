@@ -17,6 +17,8 @@ the single-locale path and its failure modes.
 
 ## Procedure
 
+0. **Build the locale's pages first.** Run `bash tooling/scripts/build-locales.sh <loc>` (keeps `en` plus the named locale) and confirm `dist/<loc>/faqs/<a-new-slug>/index.html` exists. `build-site-lean.sh` deliberately holds every non-default locale source out of the build, so its `dist/` has no `dist/<loc>/` pages and the edition build cannot run from it.
+
 1. **Build the edition and the llms dump for that locale only.**
 
    ```bash
@@ -53,6 +55,12 @@ the single-locale path and its failure modes.
    It must print `4 asset(s) ready` and `No release, asset, catalog, or tracked file was changed`.
    Publication itself needs an explicit request; a rebuild request alone is not authorization.
 
+   To prepare two locales in one publication run, pass `--locales zh,zh-hant` as one comma-separated
+   argument; `--locales zh zh-hant` exits with `unrecognized arguments: zh-hant`. The publisher
+   refreshes sizes, hashes, asset ids and timestamps but does not replace an existing `source_commit`
+   in the catalog; after publishing, set it to the content commit the build used or the catalog keeps
+   recording the earlier wave's commit.
+
 5. **Prove nothing was lost by diffing against the artifact being REPLACED, never by reading the new
    one.** Download the previous release copy first:
 
@@ -65,7 +73,20 @@ the single-locale path and its failure modes.
    Then compare: PDF page count and extracted word count (both must grow with the content), nav entry
    titles from the new EPUB must be a SUPERSET of the old nav titles, and duplicate nav titles and
    malformed XHTML must both be 0. A file that grows while dropping a chapter title is exactly the
-   failure a size check alone misses.
+   failure a size check alone misses. An exception: a FAQ rewrite can renumber and retitle question
+   entries, so missing old titles are not lost chapters when every missing title is a numbered FAQ
+   question whose wording changed; check the samples before calling the edition incomplete.
+
+   Run `tooling/scripts/check-edition-links.py` separately for each format:
+   `check-edition-links.py --locale <loc> <edition.epub>` for EPUB and
+   `check-edition-links.py --locale <loc> --pdf <edition.pdf>` for PDF. Passing the EPUB and PDF as
+   two positional arguments opens the PDF as a ZIP and dies with `BadZipFile: File is not a zip file`;
+   each format must report `0` broken internal targets.
+
+   Read the notice page's date as well as its language: a locale absent from `_LOCALIZED_MONTHS` in
+   `tooling/build-epub.py` falls back to the English month name even when the rest of the notice is
+   translated. Add the month names and date-order template for the locale before rebuilding, and
+   require 0 English month names in the EPUB and PDF notice page.
 
 6. **Reconcile the export's section counts against the source corpus**, not a remembered number:
    the Connected Articles heading appears once per concept page, the Connected Concepts heading once per
@@ -84,3 +105,7 @@ the single-locale path and its failure modes.
 - **Check the artifact's own text, not the build log.** The logged PDF size is the pre-`pikepdf` size
   and is larger than the file on disk; compare `stat` sizes and extracted text instead.
 - **Do not attach the EPUB/PDF in chat.** Confirm in text with the sizes, hashes and release URLs.
+- **Same-page anchors are localized too.** A translation brief that says "keep link URLs unchanged" applies to external URLs and page slugs, not to `#heading` anchors: translating a heading changes its slug, so the copied English anchor survives as a broken internal target in the EPUB even when the parity gate reports 0 failing. Rewrite the anchor to the localized heading slug, rebuild the locale pages, and re-run `check-edition-links.py`; the parity gate does not inspect anchors.
+- **Delete the publisher's backup asset after a successful publish.** `publish-offline-editions.py --publish` leaves an `offline-editions.json.backup-<run_id>` asset on the release. List the release assets, delete that backup asset with `gh api -X DELETE repos/<owner>/<repo>/releases/assets/<id>`, then re-download the published files and compare their sizes/SHA-256 against the staged files. A clean release has no backup or staging assets left.
+- **A 404 on a localized deep route after push is expected, not a failed deploy.** CI runs `build-site-lean.sh`, which deliberately omits localized inner pages (`dist/<loc>/index.html` exists, but `dist/<loc>/concepts` and `dist/<loc>/faqs` do not). Verify the live `/aied/<loc>/` landing page and the release asset downloads; do not check live `/aied/<loc>/faq/` URLs as evidence that localized content deployed.
+- **When the turn resumes from a background delegation result, approval-gated actions are refused.** `rm -rf`, `gh api -X DELETE` for a release backup asset, and `git push` can be blocked even though the user authorized the release earlier. Use a fresh unique output/staging directory instead of deleting an existing one, finish local verification and commits, and report the push and backup-asset cleanup as waiting for the user's approval; do not retry the same action by another path.
