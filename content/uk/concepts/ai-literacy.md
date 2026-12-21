@@ -12,7 +12,7 @@ connected_faqs: [incorporating-ai-literacy, ai-literacy-evidence, faculty-ai-com
 connected_podcasts: [ai-literacy-output-versus-system, performance-illusion]
 connected_videos: [a-new-ai-literacy]
 confidence: high
-connected_resources: [education-agent-skills, eduprompts, mglearn, onmicro-ai, playlab, pressing-prompts, student-guide-to-ai, vibes-diy, fpds-apps-and-resources, okstate-ai-oer-case-studies-doers-2026, luddy-ai-teaching-gallery, experience-ai, ai-ready-learning-pathways, teaching-ai, georgia-tech-academic-ai-playbook]
+connected_resources: [education-agent-skills, eduprompts, mglearn, onmicro-ai, playlab, pressing-prompts, student-guide-to-ai, vibes-diy, fpds-apps-and-resources, okstate-ai-oer-case-studies-doers-2026, luddy-ai-teaching-gallery, experience-ai, ai-ready-learning-pathways, teaching-ai, georgia-tech-academic-ai-playbook, learn-with-ai]
 translation_of: concepts/ai-literacy
 source_updated: "2026-12-13T08:09:00-05:00"
 translation_note: "Автоматичний переклад цієї англійської сторінки, не перевірений носієм мови."
