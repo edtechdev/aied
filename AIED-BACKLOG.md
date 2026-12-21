@@ -7,7 +7,7 @@
 > **Scope of this file:** it lists work in progress only — articles whose full text is still being sought, and pages waiting on a source before their practice and limitations sections can be written. Candidates appear here only while they are being pursued, and no outcome is recorded; items judged unsuitable for the knowledge base are tracked outside this repository.
 
 **Last updated:** 2026-12-20
-**Total backlog:** 7 articles awaiting a full text · 419 candidates ranked for a later run · 52 truncated source texts awaiting PDFs · 19 pages awaiting a full text before their practice and limitations sections can be written
+**Total backlog:** 7 articles awaiting a full text · 409 candidates ranked for a later run · 52 truncated source texts awaiting PDFs · 19 pages awaiting a full text before their practice and limitations sections can be written
 
 ## Awaiting full text
 
@@ -54,22 +54,12 @@ pages still need a PDF supplied. They are left intact rather than being declined
 
 ## Ranked for a later run — 2026-12-20 (open-access scan)
 
-Open-access candidates from the 2026-12-20 scan, screened against the wiki and the existing backlog. All 426 candidates are queued here; no per-run cap limits how many may be added to the backlog.
+Open-access candidates from the 2026-12-20 scan, screened against the wiki and the existing backlog. All 416 candidates are queued here; no per-run cap limits how many may be added to the backlog.
 
 - [Emotion-related responses in VR classroom simulations: An AI-based analysis of preservice teachers’ conflict management](https://doi.org/10.1007/s10639-026-14140-8) — DOI: 10.1007/s10639-026-14140-8
 - [Beyond AI Literacy: Exploring Pre-Service Teachers’ Pedagogical and Ethical Reasoning in Generative AI Integration in Education](https://doi.org/10.1177/07356331261479569) — DOI: 10.1177/07356331261479569
-- [Cognitive Miser Theory as a Lens for Rethinking Cognitive Effort During Difficult and Complex Academic Tasks in AI-Supported Self-Regulated Learning](https://doi.org/10.55982/openpraxis.18.3.1098) — DOI: 10.55982/openpraxis.18.3.1098
-- [An Accessibility-First Generative AI Chatbot to Support Inclusive MOOC Discovery and Early Onboarding](https://doi.org/10.55982/openpraxis.18.3.1026) — DOI: 10.55982/openpraxis.18.3.1026
-- [When university students’ insecurities drive them to rely excessively on Artificial Intelligence: Relationship between fear of failure, self-esteem, social support and ChatGPT dependence](https://doi.org/10.1007/s10639-026-14106-w) — DOI: 10.1007/s10639-026-14106-w
-- [Towards a Scenario-Based Framework for Developing Multiple Learning Analytics Dashboards](https://doi.org/10.1007/s10758-026-10018-3) — DOI: 10.1007/s10758-026-10018-3
-- [Effects of dialogic and monologic AI/non-AI feedback on L2 speaking development: Exploring learner achievements, feedback literacy, and interactional moves](https://doi.org/10.1017/s095834402610055x) — DOI: 10.1017/s095834402610055x
-- [Effects of educational robotics in extended education on primary school-aged children’s learning and developmental outcomes: a systematic review](https://doi.org/10.1007/s44436-026-00039-1) — DOI: 10.1007/s44436-026-00039-1
-- [Artificial intelligence adoption future ready skills and graduate employability in higher education](https://doi.org/10.1038/s41598-026-64272-7) — DOI: 10.1038/s41598-026-64272-7
 - [Reimagining teaching and curriculum in the age of AI: A multi-layer stewardship model for management education](https://doi.org/10.1080/14703297.2026.2709762) — DOI: 10.1080/14703297.2026.2709762
-- [Making Lectures Accessible: AI-Based Abstractive Summarisation for Video Content](https://doi.org/10.1007/s10758-026-10015-6) — DOI: 10.1007/s10758-026-10015-6
 - [AI-Assisted Analysis of PowerPoint Slides: A Methodological Approach to Decolonising Business Education](https://doi.org/10.1177/07356331261468611) — DOI: 10.1177/07356331261468611
-- [Impact of an educational robot-based intervention on second-graders computational thinking skills: experimental evaluation of the Irûmi program in Paraguay](https://doi.org/10.1007/s11423-026-10675-2) — DOI: 10.1007/s11423-026-10675-2
-- [Understanding Pre-Service Vocational Teachers’ Perceptions of GenAI Using ChatGPT Through the Lens of Perceived Benefit](https://doi.org/10.1007/s10758-026-10016-5) — DOI: 10.1007/s10758-026-10016-5
 - [Fostering generative AI-supported self-regulated learning (GenAI-SRL) in informal digital language learning through literacy and interactions: A two-stage PLS-SEM-ANN approach](https://doi.org/10.1017/s0958344026100524) — DOI: 10.1017/s0958344026100524
 - [Evaluating the Effect of Generative AI-Assisted Debugging on Students’ Critical Thinking](https://doi.org/10.1007/s10758-026-09998-z) — DOI: 10.1007/s10758-026-09998-z
 - [Development and Validation of AI Acceptance Scale (AI-AS) for Learners in Higher Education](https://doi.org/10.1007/s11528-026-01209-x) — DOI: 10.1007/s11528-026-01209-x

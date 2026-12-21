@@ -1,7 +1,7 @@
 ---
 title: Universal Design for Learning
 created: "2026-08-12T21:20:35-04:00"
-updated: "2026-12-20T15:14:26-05:00"
+updated: "2026-12-21T05:05:02-05:00"
 source_updated: "2026-12-09T12:30:00-05:00"
 type: concept
 foundations: [learning-design]
@@ -12,7 +12,7 @@ level: [special education]
 confidence: high
 reviewed_by: [editor]
 connected_concepts: [inclusive-learning, accessibility, assistive-technology, equity-in-ai-education, special-education, neurodiversity, learning-design, personalized-learning, culturally-relevant-pedagogy, authentic-assessment, student-experience, generative-ai, pedagogy, bias-mitigation, reducing-ai-misuse, k-12]
-connected_articles: [seung-basham-cognitive-offloading-swld-2026, authentic-products-authenticated-processes-2026, tactile-statistical-graphs-accessibility, neurodivergent-computing-students, ai-learning-tools-engineering-education-needs, assistive-tech-neurodivergent-higher-ed-review-2026, faculty-accessible-course-design-ai-2026, alenezi-ai-universal-design-learning-kuwait-2026, mcdonald-inclusive-assessment-genai-2026, bubnys-sustainable-ai-reflective-learning-2026, marino-udl-alignment-intellectual-disability-2026, jamil-inclusia-ai-inclusive-education-2026, pieterson-inclusive-ai-neurodivergent-neurotypical-2026, korakakis-ai-prompt-architect-pro-2026, horowitz-inclusive-critical-ai-literacy-udl-2026, mokhlesse-ai-udl-nexus-teacher-education-2026, makhmudova-dx-inclusive-block-programming-2026]
+connected_articles: [seung-basham-cognitive-offloading-swld-2026, authentic-products-authenticated-processes-2026, tactile-statistical-graphs-accessibility, neurodivergent-computing-students, ai-learning-tools-engineering-education-needs, assistive-tech-neurodivergent-higher-ed-review-2026, faculty-accessible-course-design-ai-2026, alenezi-ai-universal-design-learning-kuwait-2026, mcdonald-inclusive-assessment-genai-2026, bubnys-sustainable-ai-reflective-learning-2026, marino-udl-alignment-intellectual-disability-2026, jamil-inclusia-ai-inclusive-education-2026, pieterson-inclusive-ai-neurodivergent-neurotypical-2026, korakakis-ai-prompt-architect-pro-2026, horowitz-inclusive-critical-ai-literacy-udl-2026, mokhlesse-ai-udl-nexus-teacher-education-2026, makhmudova-dx-inclusive-block-programming-2026, becerra-making-lectures-accessible-abstractive-summarisation-2026]
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1214
     role: revision
@@ -32,7 +32,7 @@ ai_assist:
     agent: hermes-agent
   - model: deepseek/deepseek-v4.1-flash-1214
     role: revision
-    date: "2026-12-20"
+    date: "2026-12-21"
     agent: hermes-agent
 ---
 
@@ -74,6 +74,8 @@ A tool can serve all three UDL principles and still narrow what a lecturer decid
 The Inclusive Critical AI Literacy framework translates UDL into five AI literacy domains and pairs each with learning outcomes and engagement, representation and expression examples; it is a conceptual design informed by a scoping review, not yet an empirically tested intervention ([[horowitz-inclusive-critical-ai-literacy-udl-2026|Horowitz and Foulkes, 2026]]).
 
 AI also appears in this literature as an obstacle to UDL rather than an instrument of it. In [[faculty-accessible-course-design-ai-2026|Sidhu, Atif, and Newland's (2026)]] [[mixed-methods-research|mixed-methods]] study of 69 professors at one Ontario university, one of the four key themes is that [[generative-ai|generative AI]] is reversing progress in accessible course design. The title quotation, "AI is reducing options I had used", comes from their interviews, because the take-home and drafting-based assignments that had done inclusion work are the ones an AI can now complete outright. Their faculty-level findings show why that setback lands on an already thin base: 90% of respondents believed they create an accessible learning environment and 87% said they actively consider accessibility. Yet fewer than half (46%) thought the university offered sufficient resources for it, and roughly a fifth had never heard of techniques as basic as OCR-readable PDFs or color-independent links. Demand is outrunning provision — Ontario university enrollments grew 17% from 2013 to 2022 while registrations with accessibility services rose 126% — so the case the study makes is that UDL support has to be resourced to compensate for the assessment options AI removed.
+
+Machine-generated summaries make the representation principle testable. [[becerra-making-lectures-accessible-abstractive-summarisation-2026|Becerra et al. (2026)]] compared AI and human summaries of recorded lectures with 25 current and former college students: students rated the AI summaries more readable and useful, while accuracy was closer and slightly favored human summaries for natural science lectures. Speech-recognition errors on proper nouns propagated into summaries, and mathematics and some humanities materials showed weaker performance, so the authors recommend educator curation rather than replacing human summaries.
 
 - **A UDL-plus-AI platform design starts with access, not adaptation.** [[jamil-inclusia-ai-inclusive-education-2026|Jamil and Muallif (2026)]] propose INCLUSIA.ID for inclusive education in Malang City: a diagnostic of support needs, [[multimodal|multimodal]] content and flexible response modes, with teachers deciding and AI only advising. The paper is a conceptual synthesis with no prototype tested.
 

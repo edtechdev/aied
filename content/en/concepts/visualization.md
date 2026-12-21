@@ -5,10 +5,10 @@ type: concept
 technology: [ai-technologies, learning-analytics, multimodal, visualization]
 confidence: medium
 created: "2026-08-29T12:55:12-04:00"
-updated: "2026-12-18T06:13:28-05:00"
+updated: "2026-12-21T05:05:02-05:00"
 reviewed_by: [editor]
 connected_concepts: [learning-analytics, multimodal, generative-ai, ai-technologies, ai-literacy, storytelling-in-education, learning-design, assessment-validity, virtual-and-augmented-reality]
-connected_articles: [interactive-learning-dashboards-engagement, mllm-scientific-visualization-literacy, nuclear-diffusion-text-to-image-learning-2026, data-comics-for-education-evaluating-effectiveness-benefits-ethics, cfes-p24-multimodal-slide-auditing-2026, mejia-domenzain-ml-findings-teachers-blended-2026, genai-visualization-education-framework-2026, maitra-next-gen-literature-reviews-ai-guide-2026, beerwinkle-prism-tutor-science-reading-2026]
+connected_articles: [interactive-learning-dashboards-engagement, mllm-scientific-visualization-literacy, nuclear-diffusion-text-to-image-learning-2026, data-comics-for-education-evaluating-effectiveness-benefits-ethics, cfes-p24-multimodal-slide-auditing-2026, mejia-domenzain-ml-findings-teachers-blended-2026, genai-visualization-education-framework-2026, maitra-next-gen-literature-reviews-ai-guide-2026, beerwinkle-prism-tutor-science-reading-2026, mohseni-scenario-developing-multiple-learning-analytics-2026]
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1214
     role: revision
@@ -17,6 +17,10 @@ ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1214
     role: revision
     date: "2026-12-18"
+    agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-21"
     agent: hermes-agent
 ---
 
@@ -40,6 +44,8 @@ Visualization is the use of graphical representation — dashboards, charts, dia
 The most established role of visualization in education is the learning analytics dashboard. In their standard form, learning analytics dashboards (LADs) put behavioral metrics into charts for learners to view passively, operating on a "show data → hope for insight" model. Research on [[interactive-learning-dashboards-engagement|Graf et al., 2026]] challenges this paradigm. When a dashboard adds an [[llm|LLM]]-powered [[pedagogical-agent|pedagogical agent]] and an interactive Judgment of Learning [[self-assessment|self-assessment]], the "elicit" condition — where learners answer questions about their data before seeing metrics — produced more [[reflection|reflection]] and more accurate mastery calibration than either a passive dashboard or a "telling" agent. The lesson is that how learners interact with visualizations matters more than merely seeing them. This connects to [[learning-analytics|learning analytics]] and [[self-regulated-learning|self-regulated learning]], where visual feedback supports [[metacognition|metacognitive]] judgment calibration rather than simple information display.
 
 [[teacher-role|Teacher]]-facing dashboards add a distinct set of design lessons. [[mejia-domenzain-ml-findings-teachers-blended-2026|Mejia-Domenzain et al. (2026)]] found that teachers systematically preferred simpler, more traditional visualizations (bar plots, pie charts, legends) even when more complex designs (e.g., heatmaps) yielded more detailed insights — visual preference did not always align with informativeness, echoing debates about pie charts' comparative readability. Visualization literacy (VL) did not drive design preferences, but higher-VL teachers produced deeper, more detailed interpretations (e.g., more of them identified trends in time-series data), confirming VL as a [[research-methods-aied|confounder]] for gauging how teachers read analytics designs. For group comparison, teachers strongly favored superposition over juxtaposition, and preferred plots that displayed full information (e.g., including a "students who did not watch" group) rather than explicit difference encoding, although younger teachers ranked difference plots higher. These findings argue that dashboard design must balance teachers' stated preferences against the interpretative depth that more complex encodings afford.
+
+Multiple dashboards require a shared design process rather than one interface. [[mohseni-scenario-developing-multiple-learning-analytics-2026|Mohseni and Masiello (2026)]] propose four stakeholder scenarios, each with eight steps, across micro, meso, and macro levels of schooling. They tested teacher and principal dashboards with 25 teachers and three principals in three Swedish municipalities; participants valued source labels and longitudinal views, while municipal-leader and vendor scenarios remained conceptual and learning effects were not measured.
 
 A lesson-design case brings the same interaction question to static science diagrams. In PRISM, a middle-school intelligent tutor, [[beerwinkle-prism-tutor-science-reading-2026|Beerwinkle et al. (2026)]] built diagram selection and review around five principles: show the main idea, remove seductive details, fit grade 6–8 comprehension, align the diagram with the text structure, and preserve conventions that support a decoding tip. Across four review cycles, teachers asked for chemical symbols on element diagrams and questioned jargon; internal review changed a desktop computer to a laptop and replaced a misleading bone color. The case treats visualization comprehension as something taught through explicit decoding tips and teacher-reviewed design, not merely as a display to be seen.
 
