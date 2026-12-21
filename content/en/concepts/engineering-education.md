@@ -1,7 +1,7 @@
 ---
 title: Engineering Education
 created: "2026-08-17T10:45:00-04:00"
-updated: "2026-12-21T03:47:42-05:00"
+updated: "2026-12-21T14:29:12-05:00"
 type: concept
 foundations: [ai-literacy, educational-development]
 assessment: [assessment]
@@ -13,7 +13,7 @@ level: [higher ed]
 confidence: high
 reviewed_by: [editor]
 connected_concepts: [problem-based-learning, stem-education, cs-education, design-education, math-education, physics-education, professional-training, educational-development, assessment, ethics, higher-ed, ai-education, generative-ai]
-connected_articles: [apostolakis-trusstutor-bench-statics-2026, mechanical-engineering-ai-curriculum-2026, pbl-biomedical-engineering-genai-2026, engineering-faculty-metaphors-ai-understanding-2026, tam-critical-use-genai-engineering-2026, socio-cognitive-genai-adoption-engineering-2026, ethical-use-ai-engineering-education-review-2026, multimodal-embodied-cognition-oral-explanations-2026, ai-engineering-computing-workforce-grey-literature-2026, ai-engineering-education-balancing-act, structured-ai-demonstrations-engineering-mechanics, isaza-chatgpt-engineering-prompting-2026, liu-ai-sustainable-engineering-education-2026, yin-arthur-ai-teaching-assistant-engineering-econ-2026, genai-xr-architectural-design-education-2026, habit-over-intention-genai-help-seeking-engineering-2026, chiguer-re-tutor-engineering-diagnostic-reasoning-2026, olanipekun-ai-construction-education-2026, preece-ai-bim-built-environment-education-2026, bento-genai-iot-engineering-education-framework-2026, lopez-vargas-performance-interaction-ethical-evaluation-use-2026]
+connected_articles: [apostolakis-trusstutor-bench-statics-2026, mechanical-engineering-ai-curriculum-2026, pbl-biomedical-engineering-genai-2026, engineering-faculty-metaphors-ai-understanding-2026, tam-critical-use-genai-engineering-2026, socio-cognitive-genai-adoption-engineering-2026, ethical-use-ai-engineering-education-review-2026, multimodal-embodied-cognition-oral-explanations-2026, ai-engineering-computing-workforce-grey-literature-2026, ai-engineering-education-balancing-act, structured-ai-demonstrations-engineering-mechanics, isaza-chatgpt-engineering-prompting-2026, liu-ai-sustainable-engineering-education-2026, yin-arthur-ai-teaching-assistant-engineering-econ-2026, genai-xr-architectural-design-education-2026, habit-over-intention-genai-help-seeking-engineering-2026, chiguer-re-tutor-engineering-diagnostic-reasoning-2026, olanipekun-ai-construction-education-2026, preece-ai-bim-built-environment-education-2026, bento-genai-iot-engineering-education-framework-2026, lopez-vargas-performance-interaction-ethical-evaluation-use-2026, yang-enabled-blended-teaching-information-theory-2026]
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1214
     role: revision
@@ -35,6 +35,10 @@ ai_assist:
     role: revision
     date: "2026-12-21"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: revision
+    date: "2026-12-21"
+    agent: hermes-agent
 ---
 
 > **Engineering Education** — the study of how students learn engineering and how to teach it effectively, spanning how AI transforms engineering pedagogy, assessment, faculty development, and the engineering workforce. The engineering education research clusters around several themes: the [[engineering-faculty-metaphors-ai-understanding-2026|figurative language]] [[teacher-role|instructors]] use to make sense of AI, [[ethical-use-ai-engineering-education-review-2026|ethical governance]] of AI use, [[multimodal-embodied-cognition-oral-explanations-2026|embodied and multimodal assessment]] of conceptual understanding, and how AI is reshaping the [[ai-engineering-computing-workforce-grey-literature-2026|engineering and computing workforce]].
@@ -52,6 +56,8 @@ ai_assist:
 Engineering education research is distinctive because it sits at the intersection of professional formation and rigorous STEM content. It emphasizes [[design-thinking|design]], problem-solving, hands-on and laboratory learning, teamwork, and preparing graduates for professional practice. Design is also the ground it shares with [[design-education|design education]], and the two divide it by what can be checked: engineering's assessed object admits calculable artifacts and carries public-safety accountability, while design education's is the studio process behind the artifact — sketch, iteration, critique. Generative tools can now produce that very evidence without the process that once generated it. AI raises distinctive questions here: whether hands-on and embodied experience still matters when AI can simulate or automate design tasks; the professional and ethical stakes of AI use (engineers' decisions affect public safety, infrastructure, and [[sustainability|sustainability]]); and how AI reshapes the competencies graduates need and the workforce they enter.
 
 ## How AI appears in engineering education research
+
+AI can be embedded across the pre-class, in-class and post-class stages of a mathematics-intensive engineering course. [[yang-enabled-blended-teaching-information-theory-2026|Yang et al. (2026)]] report a mixed-methods evaluation of an outcomes-based blended Information Theory and Coding course with 48 second-year undergraduates in China. Students used LLMs for concept clarification, derivation prompts, code debugging and simulation, with structured scaffolds and verification checkpoints. Scores rose on all intended outcomes, and students who planned and verified AI output performed better than those who relied on it passively. The study is a single exploratory course.
 
 - **Faculty understanding and shared language:** [[engineering-faculty-metaphors-ai-understanding-2026|Gerhardt et al.]] analyze the [[metaphors-and-analogies|metaphors]] engineering instructors use to describe AI, finding that most frame it either as a human-like "social being/agent" or as a "technical tool," and that instructors within the same department often hold fundamentally different mental models. Because metaphors both construct and constrain understanding, they argue a shared, accurate language is essential for [[educational-development|educational development]] and departmental discussions about AI.
 - **Ethics and responsible use:** [[ethical-use-ai-engineering-education-review-2026|Osunbunmi et al.]] [[meta-analysis-systematic-review|systematically review]] empirical studies of AI in undergraduate engineering education, identifying seven recurring forms of ethical guidance (transparency, accountability, student independence/[[agency|agency]], [[privacy|privacy]], [[academic-integrity|academic integrity]], fairness/[[equity-in-ai-education|equity]]/[[bias-mitigation|bias]], beneficence). They find ethical guidance is predominantly student-facing and compliance-oriented, with reciprocal faculty and institutional accountability underdeveloped — a concern heightened by engineering's direct stake in public safety and societal [[well-being|well-being]].

@@ -7,7 +7,7 @@
 > **Scope of this file:** it lists work in progress only — articles whose full text is still being sought, and pages waiting on a source before their practice and limitations sections can be written. Candidates appear here only while they are being pursued, and no outcome is recorded; items judged unsuitable for the knowledge base are tracked outside this repository.
 
 **Last updated:** 2026-12-20
-**Total backlog:** 7 articles awaiting a full text · 206 candidates ranked for a later run · 52 truncated source texts awaiting PDFs · 19 pages awaiting a full text before their practice and limitations sections can be written
+**Total backlog:** 7 articles awaiting a full text · 196 candidates ranked for a later run · 52 truncated source texts awaiting PDFs · 19 pages awaiting a full text before their practice and limitations sections can be written
 
 ## Awaiting full text
 
@@ -61,7 +61,7 @@ In-scope candidates from the 2026-12-18..21 scan ranked worth ingesting but beyo
 
 ## Ranked for a later run — 2026-12-20 (open-access scan)
 
-Open-access candidates from the 2026-12-20 scan, screened against the wiki and the existing backlog. All 213 candidates are queued here; no per-run cap limits how many may be added to the backlog.
+Open-access candidates from the 2026-12-20 scan, screened against the wiki and the existing backlog. All 203 candidates are queued here; no per-run cap limits how many may be added to the backlog.
 
 - [Emotion-related responses in VR classroom simulations: An AI-based analysis of preservice teachers’ conflict management](https://doi.org/10.1007/s10639-026-14140-8) — DOI: 10.1007/s10639-026-14140-8
 - [Beyond AI Literacy: Exploring Pre-Service Teachers’ Pedagogical and Ethical Reasoning in Generative AI Integration in Education](https://doi.org/10.1177/07356331261479569) — DOI: 10.1177/07356331261479569
@@ -87,16 +87,6 @@ Open-access candidates from the 2026-12-20 scan, screened against the wiki and t
 - [TAMMY: Usability and effectiveness of a translation practice chatbot for Japanese EFL learners](https://doi.org/10.58459/rptel.2027.22003) — DOI: 10.58459/rptel.2027.22003
 - [Reshaping business education: An activity theory analysis of AI teaching assistants](https://doi.org/10.58459/rptel.2027.22004) — DOI: 10.58459/rptel.2027.22004
 - [Bridging the gap: Factors influencing AI adoption in higher education institutions in Bangladesh](https://doi.org/10.58459/rptel.2027.22006) — DOI: 10.58459/rptel.2027.22006
-- [Attitudes of medical and life sciences university students and postdoctoral fellows toward AI chatbots in education: an international cross-sectional survey](https://doi.org/10.1038/s41598-026-42085-y) — DOI: 10.1038/s41598-026-42085-y
-- [Who – or what – is writing now? Exploring upper secondary students’ chatbot-mediated writing practices](https://doi.org/10.3389/feduc.2026.1767132) — DOI: 10.3389/feduc.2026.1767132
-- [Measuring affective development in AI-integrated classrooms: development and validation of a multidimensional scale](https://doi.org/10.3389/feduc.2026.1791052) — DOI: 10.3389/feduc.2026.1791052
-- [Implementation of AI in career counselling for university students: a systematic review](https://doi.org/10.3389/feduc.2026.1787689) — DOI: 10.3389/feduc.2026.1787689
-- [AI-enabled blended teaching in Information Theory and Coding: an outcomes-based mixed-methods approach](https://doi.org/10.3389/feduc.2026.1752893) — DOI: 10.3389/feduc.2026.1752893
-- [When measurement meets machine learning: interpretability and scalability in modelling item difficulty for language assessment](https://doi.org/10.3389/feduc.2026.1740237) — DOI: 10.3389/feduc.2026.1740237
-- [Navigating AI feedback in translation training: how text type, proficiency, and attitude shape students’ acceptance behaviors](https://doi.org/10.3389/frai.2026.1727544) — DOI: 10.3389/frai.2026.1727544
-- [Framing early childhood AI literacy: What did the literature review tell us?](https://doi.org/10.1007/s44436-026-00028-4) — DOI: 10.1007/s44436-026-00028-4
-- [Determinants of lecturer readiness to adopt generative AI in higher education: survey evidence from UTAUT and self-determination theory](https://doi.org/10.1007/s10639-026-13931-3) — DOI: 10.1007/s10639-026-13931-3
-- [Decoding motivation for leadership in higher education: leveraging machine learning for a future education](https://doi.org/10.3389/feduc.2026.1718468) — DOI: 10.3389/feduc.2026.1718468
 - [A game-changer for qualitative research: artificial intelligence as an efficient tool for analyzing student conceptions about microplastics](https://doi.org/10.3389/feduc.2026.1770878) — DOI: 10.3389/feduc.2026.1770878
 - [Understanding and Modeling Technology Adoption in a New Era: A Cross-Sectional Study on Higher Education Teachers’ Adoption and Use of Generative Artificial Intelligence](https://doi.org/10.1007/s10758-026-09967-6) — DOI: 10.1007/s10758-026-09967-6
 - [Enhancing the reading comprehension and autonomy of foreign language students using generative AI-integrated assistant](https://doi.org/10.3389/feduc.2026.1763238) — DOI: 10.3389/feduc.2026.1763238

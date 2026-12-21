@@ -1,7 +1,7 @@
 ---
 title: Early Childhood Education
 created: "2026-08-25T13:30:00-04:00"
-updated: "2026-12-21T13:35:10-05:00"
+updated: "2026-12-21T14:29:12-05:00"
 type: concept
 connected_resources: [ai-guidance-by-age]
 foundations: [ai-education, ai-literacy, computational-thinking]
@@ -11,7 +11,7 @@ level: [k 12, preschool]
 confidence: high
 reviewed_by: [editor]
 connected_concepts: [developmental-psychology, k-12, ai-literacy, computational-thinking, educational-robotics, pedagogical-agent, game-based-learning, experiential-learning, ai-education, math-education, writing-education, well-being, agency, pedagogical-safety, trust-calibration, equity-in-ai-education, digital-divide, parents-and-families]
-connected_articles: [early-childhood-ai-holistic-competencies-review-2026, preservice-early-childhood-genai-magnetism-2026, clara-developmental-appropriateness-children-stories-2026, preschool-teachers-ai-behavioral-intention-2026, ai-play-framework-early-childhood-2026, ai-toys-child-development-2026, tsingidou-ct-robotics-kindergarten-2026, ai-powered-personalized-learning-elementary-fractions-2026, elementary-writing-genai-systematic-review-2026, awareness-technological-isomorphism, icub-humanoid-storytelling-llm-hri-2025, human-ai-complementarity-social-emotional-learning-2026, play-ai-pre-k-kindergarten-ai-literacy-2026, demir-akar-ai-media-literacy-children-2026, luo-tahir-chatgpt-steam-lesson-planning-2026, vahedian-children-attitudes-ai-chatbot-2026, creative-project-approach-ai-early-childhood-2025, horowitz-kraus-children-chatgpt-cognitive-control-2026, ai-rated-classroom-observation-scores-2026, ai-literacy-ecec-curricula-four-country-2026, li-zhou-ai-tools-primary-english-scoping-review-2026, early-childhood-teacher-digital-media-literacy-bibliometric-2026, yim-ai-literacy-primary-schools-review-2025, barokah-ai-elementary-science-review-2026, liang-integration-generative-artificial-intelligence-early-2026, tootell-artificial-intelligence-early-childhood-educator-2026, thomson-bias-agency-empowering-early-childhood-2026, bittner-digital-technologies-early-childhood-assessment-2026, qian-building-early-literacy-developing-pedagogical-2026, gao-four-five-year-old-childrens-2026]
+connected_articles: [early-childhood-ai-holistic-competencies-review-2026, preservice-early-childhood-genai-magnetism-2026, clara-developmental-appropriateness-children-stories-2026, preschool-teachers-ai-behavioral-intention-2026, ai-play-framework-early-childhood-2026, ai-toys-child-development-2026, tsingidou-ct-robotics-kindergarten-2026, ai-powered-personalized-learning-elementary-fractions-2026, elementary-writing-genai-systematic-review-2026, awareness-technological-isomorphism, icub-humanoid-storytelling-llm-hri-2025, human-ai-complementarity-social-emotional-learning-2026, play-ai-pre-k-kindergarten-ai-literacy-2026, demir-akar-ai-media-literacy-children-2026, luo-tahir-chatgpt-steam-lesson-planning-2026, vahedian-children-attitudes-ai-chatbot-2026, creative-project-approach-ai-early-childhood-2025, horowitz-kraus-children-chatgpt-cognitive-control-2026, ai-rated-classroom-observation-scores-2026, ai-literacy-ecec-curricula-four-country-2026, li-zhou-ai-tools-primary-english-scoping-review-2026, early-childhood-teacher-digital-media-literacy-bibliometric-2026, yim-ai-literacy-primary-schools-review-2025, barokah-ai-elementary-science-review-2026, liang-integration-generative-artificial-intelligence-early-2026, tootell-artificial-intelligence-early-childhood-educator-2026, thomson-bias-agency-empowering-early-childhood-2026, bittner-digital-technologies-early-childhood-assessment-2026, qian-building-early-literacy-developing-pedagogical-2026, gao-four-five-year-old-childrens-2026, wang-framing-early-childhood-literacy-did-2026]
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1214
     role: revision
@@ -21,7 +21,7 @@ ai_assist:
     role: revision
     date: "2026-12-21"
     agent: hermes-agent
-  - model: deepseek/deepseek-v4.1-flash-1214
+  - model: deepseek/deepseek-v4.1-flash-1017
     role: revision
     date: "2026-12-21"
     agent: hermes-agent
@@ -47,6 +47,8 @@ Evidence about this age band is exceptionally scarce. In Compass Collaborative's
 Educator discourse is one of the few available signals, and it is mixed. [[tootell-artificial-intelligence-early-childhood-educator-2026|Tootell et al. (2026)]] analyzed 668 text units from ten public Facebook groups with mostly Australian early childhood educators: 36% of items were negative, 35% neutral, and 29% positive. Negative comments centered on ethics, privacy, documentation burden, and job anxiety, while positive ones valued workload relief; educators favored hybrid AI-draft, human-edit practice and called for policy, disclosure, and consent.
 
 ## How the research clusters
+
+Early childhood AI literacy is shaped by the tools its reviews study. [[wang-framing-early-childhood-literacy-did-2026|Wang et al. (2026)]] synthesized 11 existing reviews and found consensus on a knowledge, skills and attitudes core plus four themes and five pedagogies. They argue this consensus is tool-driven, organized around programmable robots and coding, and therefore narrows goals, assessments and evidence. The framework also converges on adult-centric Western standards, raising equity concerns for children outside that mold. A tertiary review of reviews, it diagnoses the field rather than testing effects.
 
 A pedagogical framework for ages 4 to 6 organizes early AI literacy around heads, hearts, and hands. [[qian-building-early-literacy-developing-pedagogical-2026|Qian (2026)]] synthesizes learning theories, extant AI literacy frameworks, and empirical studies into the 3C-3H + DS model. It combines developmentally appropriate, culturally responsive, and computational thinking focused learning with dialogic teacher scaffolding. Content covers AI concepts, practices, and critical, ethical, and reflective perspectives, staged from unplugged play to screen-based tools. The paper collects no new data; the framework is a design proposal awaiting multi-site design-based research and pragmatic trials.
 
