@@ -1,7 +1,7 @@
 ---
 title: Virtual and Augmented Reality
 created: "2026-09-13T09:52:00-04:00"
-updated: "2026-12-21T11:07:05-05:00"
+updated: "2026-12-21T12:28:47-05:00"
 type: concept
 pedagogy: [embodied-learning, professional-training]
 technology: [generative-ai, multimodal, simulation]
@@ -10,7 +10,7 @@ confidence: high
 discipline: [medical education, stem education]
 reviewed_by: [editor]
 connected_concepts: [simulation, embodied-learning, multimodal, situated-learning, experiential-learning, game-based-learning, professional-training, generative-ai, prompt-engineering, agentic-ai, pedagogical-agent, rag, intelligent-tutoring, visualization, medical-education, accessibility, inclusive-learning, trust-calibration, cognitive-offloading, edtech-platform, arts-and-media-education, ai-avatars-and-synthetic-instructors]
-connected_articles: [genai-ar-physics-simulation-prompt-2026, mixed-reality-engineering-learning, medgame-llm-medical-education-gamification, tech-enhanced-tabletop-cybersecurity-education, genai-xr-architectural-design-education-2026, ai-ive-pbl-vocational-design-creativity-2026, luminote-llm-vr-stage-lighting-education-2026, vo-meta-memoria-genai-vr-interior-design-2026, wang-boosting-self-directed-learning-virtual-2026]
+connected_articles: [genai-ar-physics-simulation-prompt-2026, mixed-reality-engineering-learning, medgame-llm-medical-education-gamification, tech-enhanced-tabletop-cybersecurity-education, genai-xr-architectural-design-education-2026, ai-ive-pbl-vocational-design-creativity-2026, luminote-llm-vr-stage-lighting-education-2026, vo-meta-memoria-genai-vr-interior-design-2026, wang-boosting-self-directed-learning-virtual-2026, huang-effects-enhanced-immersive-learning-environments-2026]
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1214
     role: revision
@@ -59,6 +59,8 @@ The barrier that used to define who could build an immersive tool has largely fa
 The pilot is encouraging and preliminary in equal measure. With 29 second-year medical-imaging students in an introductory radiation physics course, all 29 agreed the gesture helped them "feel" what wavelength is (mean 4.52), amplitude control scored highest (4.59), 93% found controlling the wave in the air natural, and 86% reported feeling more engaged and focused than in regular learning. The evidence, however, is perception-only, single-class, and without a comparison group — so the honest reading is that [[prompt-engineering|prompt engineering]] has removed the production barrier, which makes the underlying question about embodiment *testable*, not that it has been answered.
 
 ## AI inside the immersive environment
+
+Cultural framing may compound the gains from AI inside immersive environments. [[huang-effects-enhanced-immersive-learning-environments-2026|Huang et al. (2026)]] compared intact university classes assigned to textbook teaching, multimedia support, AI-enhanced immersion, and AI-enhanced immersion enriched with cultural scenarios. Proficiency combined speech recognition scores with human oral assessment, and engagement was captured through behavioral logs, facial expression recognition, and platform analytics. AI-enhanced immersive classes gained most, and the culturally contextualized condition led on every outcome. Classes rather than students were assigned, the intervention lasted six weeks, and the authors acknowledge measurement bias in AI speech and emotion analytics.
 
 The second direction is where AI stops authoring and starts teaching inside the headset, and it is where [[rag|retrieval grounding]] becomes load-bearing. An agentic immersive [[professional-training|training]] platform for high dose rate brachytherapy built a digital twin of the treatment suite — anatomically precise patient models, catheters, afterloaders, applicators. The twin let trainees see an applicator's spatial orientation relative to organs at risk, without a shielding room, a live radioactive source, or the privacy hazards of a physical pelvic exam. A knowledge-aware assistant grounded in [[medical-education|clinical]] guidelines supplied hands-free guidance through a three-tier voice interface (headset microphone to backend transcription and intent analysis to spatialised speech), which removes controller dependency during intricate maneuvers. Technically it worked: 3–5 second end-to-end latency across 50 Monte Carlo runs, context recall above 0.93 and answer relevance 0.87 on 52 expert-authored question-answer pairs, with a medical embedding model improving answer completeness.
 

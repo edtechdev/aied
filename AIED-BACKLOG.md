@@ -7,7 +7,7 @@
 > **Scope of this file:** it lists work in progress only — articles whose full text is still being sought, and pages waiting on a source before their practice and limitations sections can be written. Candidates appear here only while they are being pursued, and no outcome is recorded; items judged unsuitable for the knowledge base are tracked outside this repository.
 
 **Last updated:** 2026-12-20
-**Total backlog:** 7 articles awaiting a full text · 257 candidates ranked for a later run · 52 truncated source texts awaiting PDFs · 19 pages awaiting a full text before their practice and limitations sections can be written
+**Total backlog:** 7 articles awaiting a full text · 246 candidates ranked for a later run · 52 truncated source texts awaiting PDFs · 19 pages awaiting a full text before their practice and limitations sections can be written
 
 ## Awaiting full text
 
@@ -61,7 +61,7 @@ In-scope candidates from the 2026-12-18..21 scan ranked worth ingesting but beyo
 
 ## Ranked for a later run — 2026-12-20 (open-access scan)
 
-Open-access candidates from the 2026-12-20 scan, screened against the wiki and the existing backlog. All 264 candidates are queued here; no per-run cap limits how many may be added to the backlog.
+Open-access candidates from the 2026-12-20 scan, screened against the wiki and the existing backlog. All 254 candidates are queued here; no per-run cap limits how many may be added to the backlog.
 
 - [Emotion-related responses in VR classroom simulations: An AI-based analysis of preservice teachers’ conflict management](https://doi.org/10.1007/s10639-026-14140-8) — DOI: 10.1007/s10639-026-14140-8
 - [Beyond AI Literacy: Exploring Pre-Service Teachers’ Pedagogical and Ethical Reasoning in Generative AI Integration in Education](https://doi.org/10.1177/07356331261479569) — DOI: 10.1177/07356331261479569
@@ -79,20 +79,9 @@ Open-access candidates from the 2026-12-20 scan, screened against the wiki and t
                     for Collaborative Learning: Fostering Critical Thinking in Teacher Education](https://doi.org/10.1002/jcal.70256) — DOI: 10.1002/jcal.70256
 - [Can asynchronous learning modules about generative AI increase students’ knowledge, skills, and self-efficacy for genAI?](https://doi.org/10.1016/j.compedu.2026.105640) — DOI: 10.1016/j.compedu.2026.105640
 - [Robot-assisted speaking practice (RASP): Learner affection, engagement, outcomes, and their interplay](https://doi.org/10.1016/j.compedu.2026.105635) — DOI: 10.1016/j.compedu.2026.105635
-- [Shaping AI-driven language learners’ learning approaches, and motivation through computational thinking skills in computer-assisted language learning (CTCALL): A bisymmetric research design](https://doi.org/10.1186/s40561-026-00451-3) — DOI: 10.1186/s40561-026-00451-3
-- [Perspectives of teachers on integrating AI tools in science education](https://doi.org/10.3389/feduc.2026.1738401) — DOI: 10.3389/feduc.2026.1738401
-- [Integrating ChatGPT into inclusive and sustainable E-learning: mediating roles of student empowerment and satisfaction and the moderating role of inclusivity in achieving sustainable education goals](https://doi.org/10.3389/feduc.2026.1734621) — DOI: 10.3389/feduc.2026.1734621
-- [Teachers’ perceptions of artificial intelligence in curriculum integration: opportunities, concerns, and professional development needs](https://doi.org/10.3389/frai.2026.1806165) — DOI: 10.3389/frai.2026.1806165
-- [Exploring the mediating role of attitude toward use in GenAI adoption for pre-service music teacher: insights from the UTAUT2 framework](https://doi.org/10.3389/feduc.2026.1793554) — DOI: 10.3389/feduc.2026.1793554
-- [Effects of AI-enhanced immersive learning environments on English proficiency, intercultural competence, and learner engagement](https://doi.org/10.3389/feduc.2026.1774203) — DOI: 10.3389/feduc.2026.1774203
-- [Building early AI literacy: developing a pedagogical framework for early childhood education](https://doi.org/10.1007/s44436-026-00030-w) — DOI: 10.1007/s44436-026-00030-w
-- [What don’t you understand? Using large language models to identify and characterize student misconceptions about challenging topics](https://doi.org/10.1007/s10639-026-13902-8) — DOI: 10.1007/s10639-026-13902-8
-- [Social robots for education: a global analysis of deployments in real scenarios](https://doi.org/10.1007/s11423-026-10611-4) — DOI: 10.1007/s11423-026-10611-4
 - [When machines join the moral circle: The persona effect of generative
                     AI
                     agents in collaborative reasoning](https://doi.org/10.1111/bjet.70067) — DOI: 10.1111/bjet.70067
-- [Perceptions of Pre-Service Teachers in Early Childhood and Primary Education on GenAI-Generated Deepfakes](https://doi.org/10.3390/educsci16040575) — DOI: 10.3390/educsci16040575
-- [A machine learning based framework for predictive school management using student and faculty analytics](https://doi.org/10.1038/s41598-026-47278-z) — DOI: 10.1038/s41598-026-47278-z
 - [Artificial intelligence-powered evaluation model for English translation education in university: combining quantitative and qualitative methods](https://doi.org/10.1038/s41598-026-46314-2) — DOI: 10.1038/s41598-026-46314-2
 - [Profile of an AI -era teacher: research on the relationship between digital competence and readiness for technological innovation](https://doi.org/10.3389/feduc.2026.1770448) — DOI: 10.3389/feduc.2026.1770448
 - [Efficient deep learning framework for arecanut disease detection using graph neural network and Bat algorithm](https://doi.org/10.1038/s41598-026-46535-5) — DOI: 10.1038/s41598-026-46535-5

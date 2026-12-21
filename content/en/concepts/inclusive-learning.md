@@ -2,7 +2,7 @@
 connected_resources: [mglearn]
 title: Inclusive Learning
 created: "2026-08-09T07:47:05-04:00"
-updated: "2026-12-21T12:05:55-05:00"
+updated: "2026-12-21T12:28:47-05:00"
 connected_podcasts: [the-illusion-of-universal-access]
 connected_videos: [ai-in-education-equity]
 type: concept
@@ -13,7 +13,7 @@ level: [special education, higher ed]
 confidence: high
 reviewed_by: [editor]
 connected_concepts: [differential-effects-across-learner-groups, equity-in-ai-education, accessibility, assistive-technology, special-education, learning-design, universal-design-for-learning, neurodiversity, student-experience, ai-literacy, higher-ed, k-12, cs-education, assessment, academic-integrity, privacy, generative-ai, ai-education, educational-robotics, educational-nlp, sociocultural-learning, adaptive-learning, speech-and-voice-technologies]
-connected_articles: [prompt-privilege-equitable-ai-access-2026, adhd-video-segmentation-computing-education, llm-question-generation-deaf-hard-of-hearing-2026, text-simplification-its, kutti-ai-voice-first-learning-companion, tactile-statistical-graphs-accessibility, pepper-robot-sign-language-lis-2025, behaviorally-adaptive-visual-diversion-assessment-2026, dyslexlens-dyslexic-learners-ai, neurodivergent-computing-students, genai-minoritized-knowledges-disability, embodied-string-learning-blindness-low-vision-musicians, suacode-african-students-motivations, ludia-udl-ai-thought-partner-2026, special-r1-rl-special-education, gemini-lualatex-physics-video-transcription-2026, khlaif-assistive-genai-visually-impaired-2026, assistive-tech-neurodivergent-higher-ed-review-2026, alenezi-ai-learning-analytics-inclusive-support-kuwait-2026, adigun-enabled-sign-language-interpretation-learning-2026, chen-inclusive-creation-adults-down-syndrome-2026, maberah-inclulearn-user-centered-adaptive-tutoring-2026]
+connected_articles: [prompt-privilege-equitable-ai-access-2026, adhd-video-segmentation-computing-education, llm-question-generation-deaf-hard-of-hearing-2026, text-simplification-its, kutti-ai-voice-first-learning-companion, tactile-statistical-graphs-accessibility, pepper-robot-sign-language-lis-2025, behaviorally-adaptive-visual-diversion-assessment-2026, dyslexlens-dyslexic-learners-ai, neurodivergent-computing-students, genai-minoritized-knowledges-disability, embodied-string-learning-blindness-low-vision-musicians, suacode-african-students-motivations, ludia-udl-ai-thought-partner-2026, special-r1-rl-special-education, gemini-lualatex-physics-video-transcription-2026, khlaif-assistive-genai-visually-impaired-2026, assistive-tech-neurodivergent-higher-ed-review-2026, alenezi-ai-learning-analytics-inclusive-support-kuwait-2026, adigun-enabled-sign-language-interpretation-learning-2026, chen-inclusive-creation-adults-down-syndrome-2026, maberah-inclulearn-user-centered-adaptive-tutoring-2026, rehman-integrating-chatgpt-inclusive-sustainable-learning-2026]
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1214
     role: revision
@@ -93,6 +93,8 @@ Co-creation can be a teaching method rather than only a design step. [[chen-incl
 **Policy lags deployment.** None of the 100 top-ranked universities had an AI accessibility policy even though 93% deployed AI-powered campus services ([[chan-ai-institutionalization-index-global-universities-2026|Chan (2026)]]).
 
 ### Connections to related concepts
+
+Inclusivity perception may strengthen the motivational chain behind sustainable e-learning. [[rehman-integrating-chatgpt-inclusive-sustainable-learning-2026|Rehman (2026)]] combined the technology acceptance model, self-determination theory, and a sustainability framework in a survey of 350 South Korean university students, analyzed with partial least squares structural equation modeling. Usefulness, ease of use, and accessibility support each predicted student empowerment, which predicted satisfaction, continuance intention, and sustainable learning outcomes. Perceived inclusivity strengthened the first links. The design is cross-sectional and self-reported, with every hypothesis supported, and the smallest effects rest on perceived fairness rather than assessed learning.
 
 Inclusive learning is deeply connected to [[equity-in-ai-education|equity]] — accessibility is not merely a technical concern but a question of who gets to participate in learning. It connects to [[accessibility|accessibility]] as its concrete access layer and [[assistive-technology|assistive technology]] as the tool layer, to [[universal-design-for-learning|universal design for learning]] as its theoretical foundation, to [[special-education|special education]] for disability-specific approaches, to [[learning-design|learning design]] for how courses and tools are structured, and to [[neurodiversity|neurodiversity]] as the lens that reframes difference as diversity rather than deficit. Work on sign-language robots and tactile tools links accessibility to [[educational-robotics|educational robotics]] and [[educational-nlp|educational NLP]], while text simplification connects it to [[sociocultural-learning|sociocultural learning]] and [[adaptive-learning|adaptive learning]]. The [[ai-education|AI education]] and [[generative-ai|generative AI]] connections highlight both the promise (automated content adaptation) and peril (AI systems that reproduce exclusion).
 

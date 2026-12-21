@@ -1,7 +1,7 @@
 ---
 title: "Information and Media Literacy"
 created: "2026-11-05T04:08:36-05:00"
-updated: "2026-12-21T10:34:14-05:00"
+updated: "2026-12-21T12:28:47-05:00"
 type: concept
 foundations: [information-and-media-literacy, ai-literacy, critical-thinking]
 pedagogy: [critical-pedagogy]
@@ -36,7 +36,7 @@ ai_assist:
     agent: hermes-agent
 reviewed_by: [editor]
 connected_concepts: [ai-literacy, libraries, librarians, critical-thinking, critical-pedagogy, academic-integrity, trust-calibration, generative-ai, higher-ed, critical-ai-literacy]
-connected_articles: [cerioli-human-centered-ai-literacy-schools-2026, mirza-arif-ai-literacy-information-literacy-review-2026, jabeen-lux-ai-information-literacy-scientometric-2026, lund-ai-information-seeking-chatbots-libraries-2026, ai-assisted-seminar-learning-information-literacy-2026, clinton-lisell-open-pedagogy-ai-tools-2026, huang-genai-academic-information-resources-2026, dada-librarians-information-literacy-ai-nigeria-2026, offem-ai-information-literacy-library-users-2026, critical-media-literacy-education-2026, demir-akar-ai-media-literacy-children-2026, ai-literacies-young-adults-2025, salvi-conversational-persuasiveness-gpt4-2025, koraneekij-codecraft-computational-thinking-2026, ayres-critical-ai-literacies-media-literacy-2026, kreutz-media-repertoires-2026, macdougall-negotiating-ai-literacy-csu-2026, chen-technological-integration-professional-competency-development-2026]
+connected_articles: [cerioli-human-centered-ai-literacy-schools-2026, mirza-arif-ai-literacy-information-literacy-review-2026, jabeen-lux-ai-information-literacy-scientometric-2026, lund-ai-information-seeking-chatbots-libraries-2026, ai-assisted-seminar-learning-information-literacy-2026, clinton-lisell-open-pedagogy-ai-tools-2026, huang-genai-academic-information-resources-2026, dada-librarians-information-literacy-ai-nigeria-2026, offem-ai-information-literacy-library-users-2026, critical-media-literacy-education-2026, demir-akar-ai-media-literacy-children-2026, ai-literacies-young-adults-2025, salvi-conversational-persuasiveness-gpt4-2025, koraneekij-codecraft-computational-thinking-2026, ayres-critical-ai-literacies-media-literacy-2026, kreutz-media-repertoires-2026, macdougall-negotiating-ai-literacy-csu-2026, chen-technological-integration-professional-competency-development-2026, campillo-ferrer-perceptions-pre-service-teachers-early-2026]
 ---
 
 > **Information and media literacy** are adjacent capabilities that AI is rewriting at the same seam. Information literacy centers on finding and verifying accurate data; media literacy centers on understanding who created a message, how it was constructed, and why. They overlap in their shared goal of building the [[critical-thinking|critical thinking]] that lets people navigate a digital world and spot misinformation. They now share a second problem: [[generative-ai|generative AI]] produces fluent, plausible content whose origin and intent are hidden, so the provenance question that media literacy always asked has moved into information literacy too.
@@ -77,6 +77,8 @@ Media literacy is also a proposed pathway from AI use to professional skill. [[c
 The third is capacity. In a survey of 412 academic librarians across 38 Nigerian institutions, self-rated competence was high for database instruction (M = 4.07) and information-literacy delivery (M = 4.02), but composite AI competency was 2.86, weakest on designing objectives (M = 2.70) and assessing outcomes (M = 2.62) ([[dada-librarians-information-literacy-ai-nigeria-2026|Dada, 2026]]). A field mapped at 1,669 publications is being asked to teach a competency its [[teacher-role|instructors]] report they cannot yet design ([[jabeen-lux-ai-information-literacy-scientometric-2026|Jabeen and Lux, 2026]]).
 
 ## How AI complicates media literacy
+
+Deepfake concern can be high while identification accuracy is still learnable. [[campillo-ferrer-perceptions-pre-service-teachers-early-2026|Campillo-Ferrer and Miralles-Sánchez (2026)]] asked 133 pre-service primary teachers in Spain about deepfakes before and after a term of coursework. Concern was already high and moved little, while accuracy on four image and video judgments rose steeply. Teachers with more prior knowledge, and lighter users, rated the risk more seriously. The authors call for media literacy and AI literacy modules in teacher preparation. A single-group design with no control and only four items limits causal claims.
 
 Media literacy's founding questions assumed a maker with a purpose. Deepfakes, voice cloning and automated bots break that assumption in three ways: the artifact may have no human author, the audience may be synthetic, and the intent may be optimization for engagement rather than persuasion by anyone.
 
