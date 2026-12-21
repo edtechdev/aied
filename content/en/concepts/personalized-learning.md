@@ -1,7 +1,7 @@
 ---
 title: Personalized Learning
 created: "2026-05-07T10:44:35-04:00"
-updated: "2026-12-21T05:30:07-05:00"
+updated: "2026-12-21T16:53:20-05:00"
 type: concept
 foundations: [ai-education]
 pedagogy: [scaffolding]
@@ -37,7 +37,11 @@ ai_assist:
     role: revision
     date: "2026-12-21"
     agent: hermes-agent
-connected_articles: [aybar-bellido-genai-individualization-sustainable-higher-ed-2026, bespoke-industry-personalized-lecture-videos-2026, prompt-engineering-personalization-ai-teaching-assistant-2026, turano-ai-tutoring-not-a-monolith-2026, mishra-control-vs-agency-history-2025, khalifeh-redefining-personalized-learning-ai-2026, zhao-deeptutor-agentic-personalized-tutoring-2026, ontology-layered-hybrid-knowledge-model-personalized-elearning-2026, ai-powered-personalized-learning-elementary-fractions-2026, ai-coaching-rl-skill-development, personalized-ai-generated-videos-preference-2026, bayesian-cognitive-diagnosis-personalized-learning-paths, graph-its-adaptive-algorithms-2026, instructor-ai-roles-chatgpt-formative-assessment-2026, marked-pedagogies-linguistic-bias-writing-feedback, alsheikh-mapping-ai-integration-higher-education-2026, riedmann-reinforcement-learning-education-review-2026, student-reception-genai-analogies-computing-2026, personalization-paradox-adaptive-learning-emotions-2026, personapath-personalized-learning-paths-2026, govea-sotomayor-personalized-learning-meta-analysis-2026, nawarathne-genai-learning-styles-2026, beauchamp-teacher-ai-interaction-word-problems-2026, niyazova-gamified-ai-personalized-learning-meta-analysis-2026, mccarthy-blending-role-student-characteristics-blended-2026]
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: revision
+    date: "2026-12-21"
+    agent: hermes-agent
+connected_articles: [aybar-bellido-genai-individualization-sustainable-higher-ed-2026, bespoke-industry-personalized-lecture-videos-2026, prompt-engineering-personalization-ai-teaching-assistant-2026, turano-ai-tutoring-not-a-monolith-2026, mishra-control-vs-agency-history-2025, khalifeh-redefining-personalized-learning-ai-2026, zhao-deeptutor-agentic-personalized-tutoring-2026, ontology-layered-hybrid-knowledge-model-personalized-elearning-2026, ai-powered-personalized-learning-elementary-fractions-2026, ai-coaching-rl-skill-development, personalized-ai-generated-videos-preference-2026, bayesian-cognitive-diagnosis-personalized-learning-paths, graph-its-adaptive-algorithms-2026, instructor-ai-roles-chatgpt-formative-assessment-2026, marked-pedagogies-linguistic-bias-writing-feedback, alsheikh-mapping-ai-integration-higher-education-2026, riedmann-reinforcement-learning-education-review-2026, student-reception-genai-analogies-computing-2026, personalization-paradox-adaptive-learning-emotions-2026, personapath-personalized-learning-paths-2026, govea-sotomayor-personalized-learning-meta-analysis-2026, nawarathne-genai-learning-styles-2026, beauchamp-teacher-ai-interaction-word-problems-2026, niyazova-gamified-ai-personalized-learning-meta-analysis-2026, mccarthy-blending-role-student-characteristics-blended-2026, qian-empirical-validation-generative-personalized-education-2026]
 ---
 
 > **Personalized learning** — tailoring educational experiences to individual [[student-modeling|learner profiles]], including prior knowledge, learning pace, preferences, and [[affective-computing|affective]] states. AI enables personalization at scale, though the gap between *system personalization* and *learner-perceived personalization* remains an open [[educational-measurement|measurement]] challenge. Alongside [[adaptive-learning|adaptive learning]] and [[intelligent-tutoring|intelligent tutoring]], it is one of the application-side members of the [[student-modeling|learner modeling and adaptive instruction]] family — consuming learner models to adapt instruction.
@@ -130,6 +134,8 @@ The preference a personalization system reads may be one it produced. Across two
 
 **Generative AI reopens the learning-styles question without settling it.** [[nawarathne-genai-learning-styles-2026|Nawarathne, Haddela, and Kodagoda (2026)]] reviewed 41 studies mapping Generative AI onto VARK, Kolb, Felder-Silverman and Honey & Mumford, and found the value lies in multimodal flexibility — the same content in several formats at once — rather than in matching a fixed style preference. The review also records the longstanding criticism that learning-style theories lack robust empirical evidence.
 ## How strong is the evidence
+
+A fine-tuned generative assessment system can track expert scoring closely and lift personalized learning outcomes. [[qian-empirical-validation-generative-personalized-education-2026|Qian et al. (2026)]] tested a five-layer framework in introductory Python courses with 449 undergraduates, fine-tuning ChatGLM3-6B on curated feedback and pairing knowledge tracing with a domain knowledge graph. Automated scoring tracked expert consensus closely, students in the personalized condition outperformed controls on the post-test, and ablation credited the knowledge graph most. Gains came in one language and one 12-week introductory context, and hallucination remained at 4.7%.
 
 The only pooled estimate available here comes from a [[meta-analysis-systematic-review|meta-analysis]] of four controlled studies covering 420 students, all in computing and engineering higher education ([[govea-sotomayor-personalized-learning-meta-analysis-2026|Govea Sotomayor & García Ortiz, 2026]]). The random-effects pooled effect is large, *g* = 1.01 (95% CI 0.33–1.68), and that number should be read as a caution rather than a headline. With four studies, the Hartung-Knapp adjustment widens the interval to −0.10 to 2.11 (*p* = .063), which includes no effect.
 

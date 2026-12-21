@@ -1,7 +1,7 @@
 ---
 title: "Vocational Education and Training"
 created: "2026-09-17T14:04:23-04:00"
-updated: "2026-12-21T08:09:49-05:00"
+updated: "2026-12-21T16:53:20-05:00"
 type: concept
 technology: [human-in-the-loop-ai, intelligent-tutoring, simulation]
 assessment: [authentic-assessment]
@@ -13,7 +13,7 @@ confidence: high
 reviewed_by: [editor]
 connected_resources: [unesco-2026-integrating-ai-in-tvet-guide]
 connected_concepts: [professional-training, adult-learning, higher-ed, career-development-and-readiness, simulation, authentic-assessment, intelligent-tutoring, human-in-the-loop-ai, cognitive-offloading, self-efficacy]
-connected_articles: [wang-legacy-curriculum-ai-cte-renewal-2026, ai-vocational-education-training-review, ai-ive-pbl-vocational-design-creativity-2026, ai-supported-oral-assessment-tvet-2026, ai-pedagogical-accompaniment-amico, ai-autonomous-learning-accomplishment-2026, astra-atco-training-simulator, crewscaler-ai-upskilling-framework, genai-xr-architectural-design-education-2026, huang-ai-literacy-vocational-problem-solving-2026, cao-ai-curriculum-reform-vocational-2026, setiyawan-understanding-pre-service-vocational-teachers-2026, ying-mediated-feedback-gamified-programming-education-2026]
+connected_articles: [wang-legacy-curriculum-ai-cte-renewal-2026, ai-vocational-education-training-review, ai-ive-pbl-vocational-design-creativity-2026, ai-supported-oral-assessment-tvet-2026, ai-pedagogical-accompaniment-amico, ai-autonomous-learning-accomplishment-2026, astra-atco-training-simulator, crewscaler-ai-upskilling-framework, genai-xr-architectural-design-education-2026, huang-ai-literacy-vocational-problem-solving-2026, cao-ai-curriculum-reform-vocational-2026, setiyawan-understanding-pre-service-vocational-teachers-2026, ying-mediated-feedback-gamified-programming-education-2026, yang-use-artificial-intelligence-higher-vocational-2026]
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1214
     role: revision
@@ -24,6 +24,10 @@ ai_assist:
     date: "2026-12-20"
     agent: hermes-agent
   - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-21"
+    agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1017
     role: revision
     date: "2026-12-21"
     agent: hermes-agent
@@ -54,6 +58,8 @@ Cao, Jia and Ye (2026) trace AI curriculum reform through actor-network theory a
 Teacher preparation is part of that gap. [[setiyawan-understanding-pre-service-vocational-teachers-2026|Setiyawan et al. (2026)]] surveyed 266 Indonesian pre-service vocational teachers after a hybrid CAD and ChatGPT training program and applied expectancy-value theory. Perceived benefit strongly predicted perceived AI knowledge, value, and cost, with knowledge partly mediating the benefit-to-value path; prior school stream made no difference, but the design was cross-sectional and measured perceptions rather than teaching practice.
 
 ## How AI appears in vocational education and training
+
+Higher vocational colleges adopt generative AI unevenly across administrators, teachers and students. [[yang-use-artificial-intelligence-higher-vocational-2026|Yang and Balazon (2026)]] combined a survey of 1,085 participants in private vocational colleges in Sichuan with interviews and observations, using TAM and diffusion of innovations. Most teachers and administrators reported use; student uptake was lower and uncertain, and use clustered around routine tasks and language learning while research use lagged. Formal training was rare, and student use was largely assignment-driven. One province, self-reported utilization and a small qualitative component bound the findings.
 
 - **A young, fragmented and geographically concentrated evidence base.** The first [[meta-analysis-systematic-review|systematic review]] of AI in VET ([[ai-vocational-education-training-review|Deutscher et al., 2026]]) identified 26 empirical studies published 2015–2026 through ERIC, Web of Science and Elicit under PRISMA guidelines: nine technical-domain, nine domain-general, five in business administration and three in health. Settings were six classroom, eight online, four blended and eight simulation-based — and none in a workplace, despite VET's work-based character. Seventeen of the 26 originated in Asia; only nine studies shared at least one reference and none cited each other. Five were randomized experiments and 21 used pre-experimental or quasi-experimental designs, mostly measuring outcomes immediately after intervention, and only three gave learners an active role in an AI-empowered design. The authors warn of an educational "Turing Trap" — using AI to replicate human instruction rather than augment [[human-in-the-loop-ai|human judgment]] — and call for failure cases and boundary conditions in place of the prevailing success narrative.
 

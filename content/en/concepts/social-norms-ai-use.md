@@ -1,7 +1,7 @@
 ---
 title: Social Norms of AI Use
 created: "2026-09-23T09:54:12-04:00"
-updated: "2026-12-15T20:30:00-05:00"
+updated: "2026-12-21T16:53:20-05:00"
 connected_faqs: [course-ai-policy, reduce-ai-cheating, should-we-use-ai-detectors]
 type: concept
 foundations: [framing-ai-use-for-students, learner-identity]
@@ -27,8 +27,12 @@ ai_assist:
     role: revision
     date: "2026-12-15"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: revision
+    date: "2026-12-21"
+    agent: hermes-agent
 connected_concepts: [academic-integrity, ai-use-disclosure, framing-ai-use-for-students, reducing-ai-misuse, learner-identity, ai-detection, remote-proctoring, trust, equity-in-ai-education, help-seeking, group-work, student-experience, anxiety-and-stress, governance, ethics]
-connected_articles: [student-perception-ai-use-collaboration, shame-guilt-ai-regulation-computing-education, chirikov-regulate-ai-syllabi-2026, vassallo-ai-guilt-complex-faculty-2026, agarwal-ethical-values-norms-aied-2026, harerimana-remote-proctoring-nursing-scoping-2026, mohamed-temimi-assessment-imperfect-information-disclosure-2026, teichmann-detecting-undetectable-misconduct-2026, sobo-cheating-competing-ai-marketing-literacy-2025, chen-zou-genai-group-assessment-agency-2026, reddit-genai-education-discourse-analysis-2026, qu-wang-disclose-or-not-genai-2026]
+connected_articles: [student-perception-ai-use-collaboration, shame-guilt-ai-regulation-computing-education, chirikov-regulate-ai-syllabi-2026, vassallo-ai-guilt-complex-faculty-2026, agarwal-ethical-values-norms-aied-2026, harerimana-remote-proctoring-nursing-scoping-2026, mohamed-temimi-assessment-imperfect-information-disclosure-2026, teichmann-detecting-undetectable-misconduct-2026, sobo-cheating-competing-ai-marketing-literacy-2025, chen-zou-genai-group-assessment-agency-2026, reddit-genai-education-discourse-analysis-2026, qu-wang-disclose-or-not-genai-2026, shehata-exploring-social-sciences-humanities-student-2026]
 ---
 
 > **Social norms of AI use** — the informal, locally enforced rules that decide when [[learners|learners]] and [[teacher-role|instructors]] may use generative AI, how openly they can admit to it, and what counts as [[academic-integrity|cheating]] in practice rather than in policy. The research is thin on norms as a topic and thick on the mechanisms that produce them. Learners cannot reliably infer each other's AI use: the median correlation between a perceiver's estimates and their own [[self-report-measures|self-reported]] usage profile was r = .73 at both waves, and rank accuracy for the *kind* of AI use was r = .34 at the second wave. [[shame-guilt-ai-regulation-computing-education|Shame and guilt regulate visibility rather than use]], producing hiding and selective disclosure instead of behavior change. Disciplinary norms diverge sharply: AI-integrated assignments appeared in 27% of business syllabi and 5% of [[humanities-education|humanities]] syllabi across 31,000 courses. And the formal [[ethics|ethics]] literature routes the fewest and least actionable norms to end users, meaning the people subject to classroom norms are largely absent from the documents that discuss them.
@@ -78,6 +82,8 @@ The classroom layer can also contradict the document layer in the same course. [
 [[group-work|Group work]] is where informal norms do the most work, because the unit being graded is collective. [[chen-zou-genai-group-assessment-agency-2026|A study of 52 pre-service teachers]] across 15 focus groups identified distinct patterns rather than one enthusiasm-to-avoidance line, with groups negotiating what counted as legitimate assistance in the absence of a shared rule. Any student who has watched a group quietly settle on one member's AI use has seen a norm being written in real time, without a policy process and usually without a record.
 
 ## Formal ethics, lived norms
+
+Social science and humanities students support clear AI policy while doubting that AI improves fairness. [[shehata-exploring-social-sciences-humanities-student-2026|Shehata et al. (2026)]] surveyed 255 students at Sultan Qaboos University with theory of reasoned action. AI tool use was the strongest predictor of favorable attitudes and future intentions; awareness predicted attitudes but not intentions, and privacy concern was positively associated with favorable attitudes. Students agreed AI saves time and improves work quality, supported governance, and doubted integrity benefits. Their conceptual understanding was moderate, and the cross-sectional survey cannot establish direction.
 
 The professional literature on AI ethics and the classroom norm it is supposed to reach are drifting apart, and the gap is documented. [[agarwal-ethical-values-norms-aied-2026|A systematic review of ethical values and norms]] extracted norms from 15 articles and mapped them onto four [[stakeholders|stakeholder]] sets from Smuha (2022). Developers received the most norms, followed by educational institutes and regulators. End users received the fewest and the least actionable, with no norms addressing students directly on non-discrimination, data stewardship, or educational aptness, and student voices essentially absent from the material.
 

@@ -7,7 +7,7 @@
 > **Scope of this file:** it lists work in progress only — articles whose full text is still being sought, and pages waiting on a source before their practice and limitations sections can be written. Candidates appear here only while they are being pursued, and no outcome is recorded; items judged unsuitable for the knowledge base are tracked outside this repository.
 
 **Last updated:** 2026-12-20
-**Total backlog:** 7 articles awaiting a full text · 176 candidates ranked for a later run · 52 truncated source texts awaiting PDFs · 19 pages awaiting a full text before their practice and limitations sections can be written
+**Total backlog:** 7 articles awaiting a full text · 166 candidates ranked for a later run · 52 truncated source texts awaiting PDFs · 19 pages awaiting a full text before their practice and limitations sections can be written
 
 ## Awaiting full text
 
@@ -61,7 +61,7 @@ In-scope candidates from the 2026-12-18..21 scan ranked worth ingesting but beyo
 
 ## Ranked for a later run — 2026-12-20 (open-access scan)
 
-Open-access candidates from the 2026-12-20 scan, screened against the wiki and the existing backlog. All 183 candidates are queued here; no per-run cap limits how many may be added to the backlog.
+Open-access candidates from the 2026-12-20 scan, screened against the wiki and the existing backlog. All 173 candidates are queued here; no per-run cap limits how many may be added to the backlog.
 
 - [Emotion-related responses in VR classroom simulations: An AI-based analysis of preservice teachers’ conflict management](https://doi.org/10.1007/s10639-026-14140-8) — DOI: 10.1007/s10639-026-14140-8
 - [Beyond AI Literacy: Exploring Pre-Service Teachers’ Pedagogical and Ethical Reasoning in Generative AI Integration in Education](https://doi.org/10.1177/07356331261479569) — DOI: 10.1177/07356331261479569
@@ -89,16 +89,6 @@ Open-access candidates from the 2026-12-20 scan, screened against the wiki and t
 - [Bridging the gap: Factors influencing AI adoption in higher education institutions in Bangladesh](https://doi.org/10.58459/rptel.2027.22006) — DOI: 10.58459/rptel.2027.22006
 - [Optimizing learning productivity: Personalized recommendations for habit-building through learning analytics](https://doi.org/10.58459/rptel.2026.21045) — DOI: 10.58459/rptel.2026.21045
 - [Co-pilots in problem solving: A qualitative inquiry into AI-assisted learning in mathematics](https://doi.org/10.58459/rptel.2026.21047) — DOI: 10.58459/rptel.2026.21047
-- [Assessment using artificial intelligence in higher education: innovations and ethical challenges in the Ibero-American and Kazakh contexts—a mini-review](https://doi.org/10.3389/feduc.2026.1798126) — DOI: 10.3389/feduc.2026.1798126
-- [Application of AI-driven virtual reality (VR) in improving higher education student’s learning and engagement](https://doi.org/10.1007/s10639-026-13912-6) — DOI: 10.1007/s10639-026-13912-6
-- [The use of Artificial Intelligence in higher vocational colleges in Sichuan, China: a mixed-methods study of adoption, utilization, and policy implications](https://doi.org/10.3389/feduc.2026.1796803) — DOI: 10.3389/feduc.2026.1796803
-- [Evaluating GPT-generated feedback for beginning-level Spanish writing: An exploratory study](https://doi.org/10.1017/s0958344026100469) — DOI: 10.1017/s0958344026100469
-- [Empirical validation of a generative AI framework for personalized education assessment](https://doi.org/10.1038/s41598-026-42169-9) — DOI: 10.1038/s41598-026-42169-9
-- [Generative AI in Project-Based 3D Modelling: Effects on Creativity, Critical Thinking, and Workflow](https://doi.org/10.24059/olj.v30i1.4769) — DOI: 10.24059/olj.v30i1.4769
-- [Exploring Social Sciences and Humanities Student Perspectives on AI in Higher Education: A Comprehensive Study of Usage, Ethics, and Future Intentions](https://doi.org/10.24059/olj.v30i1.4989) — DOI: 10.24059/olj.v30i1.4989
-- [Enhancing Oral Language Skills with Pi AI: A Study on Speaking and Pronunciation Gains](https://doi.org/10.24059/olj.v30i1.4928) — DOI: 10.24059/olj.v30i1.4928
-- [Learning with large language models: beyond prompt engineering](https://doi.org/10.1007/s10639-026-13924-2) — DOI: 10.1007/s10639-026-13924-2
-- [The moderating role of academic integrity in the relationship between artificial intelligence and critical thinking among graduate students in Jordan](https://doi.org/10.3389/feduc.2026.1776308) — DOI: 10.3389/feduc.2026.1776308
 - [Machine learning and educational robotics, an implementation in initial university teacher training and for practicing teachers in primary education](https://doi.org/10.3389/feduc.2026.1778718) — DOI: 10.3389/feduc.2026.1778718
 - [Higher education teachers’ perspectives on the ethical challenges of using artificial intelligence—a case study in the Alto Alentejo region, Portugal](https://doi.org/10.3389/feduc.2026.1780142) — DOI: 10.3389/feduc.2026.1780142
 - [Artificial intelligence as a scaffolding tool for self-directed learning in ODeL environments: an instrumental case study of Zimbabwe Open University](https://doi.org/10.3389/feduc.2026.1793940) — DOI: 10.3389/feduc.2026.1793940

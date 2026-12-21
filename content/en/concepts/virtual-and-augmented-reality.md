@@ -1,7 +1,7 @@
 ---
 title: Virtual and Augmented Reality
 created: "2026-09-13T09:52:00-04:00"
-updated: "2026-12-21T12:28:47-05:00"
+updated: "2026-12-21T16:53:20-05:00"
 type: concept
 pedagogy: [embodied-learning, professional-training]
 technology: [generative-ai, multimodal, simulation]
@@ -10,7 +10,7 @@ confidence: high
 discipline: [medical education, stem education]
 reviewed_by: [editor]
 connected_concepts: [simulation, embodied-learning, multimodal, situated-learning, experiential-learning, game-based-learning, professional-training, generative-ai, prompt-engineering, agentic-ai, pedagogical-agent, rag, intelligent-tutoring, visualization, medical-education, accessibility, inclusive-learning, trust-calibration, cognitive-offloading, edtech-platform, arts-and-media-education, ai-avatars-and-synthetic-instructors]
-connected_articles: [genai-ar-physics-simulation-prompt-2026, mixed-reality-engineering-learning, medgame-llm-medical-education-gamification, tech-enhanced-tabletop-cybersecurity-education, genai-xr-architectural-design-education-2026, ai-ive-pbl-vocational-design-creativity-2026, luminote-llm-vr-stage-lighting-education-2026, vo-meta-memoria-genai-vr-interior-design-2026, wang-boosting-self-directed-learning-virtual-2026, huang-effects-enhanced-immersive-learning-environments-2026]
+connected_articles: [genai-ar-physics-simulation-prompt-2026, mixed-reality-engineering-learning, medgame-llm-medical-education-gamification, tech-enhanced-tabletop-cybersecurity-education, genai-xr-architectural-design-education-2026, ai-ive-pbl-vocational-design-creativity-2026, luminote-llm-vr-stage-lighting-education-2026, vo-meta-memoria-genai-vr-interior-design-2026, wang-boosting-self-directed-learning-virtual-2026, huang-effects-enhanced-immersive-learning-environments-2026, aluko-application-driven-virtual-reality-improving-2026]
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1214
     role: revision
@@ -25,6 +25,10 @@ ai_assist:
     date: "2026-12-18"
     agent: hermes-agent
   - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-21"
+    agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1017
     role: revision
     date: "2026-12-21"
     agent: hermes-agent
@@ -77,6 +81,8 @@ A studio design case shows what that orchestration costs. In a 15-week interior-
 The instructor-facing version of the same pattern is younger and more fragile. [[luminote-llm-vr-stage-lighting-education-2026|Liang et al. (2026)]] let a stage-lighting instructor speak their intent into a VR scene with a laser pointer as the spatial anchor, and had an [[llm|LLM]] turn it into instructor-reviewable spatial annotations, executable lighting demonstrations and on-demand jargon explanations. Over 55 prompts and 531 generated actions, assistance was strongest on expressive, under-specified goals (212 of 245 visual-effect actions applied, 86.5%) and weakest on fixture-level requests, where 26 of the 28 rejected actions traced to directional references such as "left light" that the model resolved to the wrong fixture. Grounding in the scene's spatial reference frame, not executability, was the binding constraint. Instructors used suggestions as a [[human-in-the-loop-ai|controllable refinement process]] rather than an answer: 127 of the 147 rejected or modified actions (86.4%) were followed by a new prompt, and only one by manual adjustment. The study's most cautionary result is representational — annotations that externalized expert reasoning did not reliably align with what novices understood, so immersive AI instruction carries both the grounding problem of the tutoring cases above and a second one, that instructor competence and learner comprehension are not the same target.
 
 ## What the evidence shows
+
+AI-driven VR may strengthen learning and engagement, but adoption lags infrastructure readiness. [[aluko-application-driven-virtual-reality-improving-2026|Aluko et al. (2026)]] surveyed 278 lecturers and students in UK higher education under judgmental sampling. Respondents reported that AI-driven VR with adaptive AI strengthens knowledge acquisition, retention and conceptual understanding, and that immersion and interaction raise engagement; consistent adoption remained below expectation, constrained by digital readiness and infrastructure. Their AI-VR Immersive Learning Adoption Model draws on flow, constructivist and acceptance traditions. Self-selected respondents and self-report limit the claims.
 
 The strongest evidence for VR/AR is comparative and [[discipline-specific-aied|discipline-specific]]. A [[meta-analysis-systematic-review|meta-analysis]] of 33 experimental and quasi-experimental studies (N = 3,181) of emerging [[ai-technologies|technologies]] in teaching [[english-education|English as a foreign language]] found a small-to-moderate overall effect (g = 0.38) and, within it, the **largest effects for VR/AR**, with gains rising by educational level and favoring productive skills (speaking, writing) over receptive ones.
 
