@@ -1,7 +1,7 @@
 ---
 title: AI Regulation in Education
 created: "2026-08-09T10:44:35-04:00"
-updated: "2026-12-15T17:05:00-05:00"
+updated: "2026-12-21T12:19:14-05:00"
 type: concept
 ethics: [equity-in-ai-education, ethics, privacy, pedagogical-safety]
 connected_faqs: [ai-guidance-children-under-13, institutional-ai-policy]
@@ -11,7 +11,7 @@ institutions: [educational-policy-ai, governance]
 assessment: [academic-integrity]
 reviewed_by: [editor]
 connected_concepts: [educational-policy-ai, governance, ethics, privacy, pedagogical-safety, academic-integrity, equity-in-ai-education, higher-ed, k-12, ai-literacy, trust-calibration, legal-issues-and-risks]
-connected_articles: [institutional-change-framework-ai, genai-policies-higher-ed-computing, ai-lifelong-learning-policy, ai-ethics-education-public-discourse, ai-uk-higher-education-policy-2026, oecd-digital-education-outlook-2026, genai-declaration-frameworks-higher-education, genai-assessment-governance, league-ethical-governance-student-data-2026, student-regulatory-awareness-genai, dot-framework-survey-2026, raza-farooq-aied-review-2020-2025, qian-governing-genai-higher-ed-policy-2026, gutowski-hurley-genai-policy-legal-education-2025, wright-transcription-not-generation-2026, li-genai-assessment-language-equity-2026, humble-prompt-injection-ai-grading-red-team-2026, coates-governing-academic-integrity-indicators-2025, watson-rainie-ai-challenge-faculty-survey-2026, edtech-privacy-deferral-2026, wong-sun-agentic-ai-assessment-governance-2026, chan-ai-policy-gap-2026]
+connected_articles: [institutional-change-framework-ai, genai-policies-higher-ed-computing, ai-lifelong-learning-policy, ai-ethics-education-public-discourse, ai-uk-higher-education-policy-2026, oecd-digital-education-outlook-2026, genai-declaration-frameworks-higher-education, genai-assessment-governance, league-ethical-governance-student-data-2026, student-regulatory-awareness-genai, dot-framework-survey-2026, raza-farooq-aied-review-2020-2025, qian-governing-genai-higher-ed-policy-2026, gutowski-hurley-genai-policy-legal-education-2025, wright-transcription-not-generation-2026, li-genai-assessment-language-equity-2026, humble-prompt-injection-ai-grading-red-team-2026, coates-governing-academic-integrity-indicators-2025, watson-rainie-ai-challenge-faculty-survey-2026, edtech-privacy-deferral-2026, wong-sun-agentic-ai-assessment-governance-2026, chan-ai-policy-gap-2026, cabrera-velez-assurance-academic-integrity-context-south-2026]
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
     role: revision
@@ -24,6 +24,10 @@ ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1214
     role: revision
     date: "2026-12-15"
+    agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-21"
     agent: hermes-agent
 
 ---
@@ -44,6 +48,8 @@ ai_assist:
 Regulation is the legal and policy layer of AI [[governance|governance]]: it sets the binding rules, standards, and enforcement mechanisms that institutional governance translates into practice. Where governance is the broad framework of norms and structures, regulation provides the authoritative rules — from national AI laws and [[privacy|data-protection]] statutes to institutional acceptable-use policies and professional guidelines. A recurring theme in the research is that regulation lags behind AI deployment, leaving institutions to improvise governance in the gap.
 
 ## Regulatory landscape
+
+South American higher education has no specific statute covering AI and academic integrity. [[cabrera-velez-assurance-academic-integrity-context-south-2026|Cabrera Vélez et al. (2026)]] read international instruments against national frameworks using a documentary review guide that classified each source by country, legal rank, and treatment of AI. Existing instruments are incipient laws, non-binding policies, or pedagogical guidelines; international texts seek ethical use in general terms and leave authorship and detection unaddressed. The authors propose defining limits in educational AI policy and sanctioning misuse as plagiarism. The conclusion rests on the legal and doctrinal record, not student data.
 
 - **Government policy:** [[educational-policy-ai|educational AI policy]] research examines national and regional [[ai-education|AI education]] policies.  and [[ai-lifelong-learning-policy|lifelong learning policy]] address regulatory gaps, while [[ai-uk-higher-education-policy-2026|UK AI higher-education policy]] and [[oecd-digital-education-outlook-2026|the OECD Digital Education Outlook]] situate national approaches in comparative and international perspective.
 - **Institutional governance:** [[governance|AI governance frameworks]] and [[genai-policies-higher-ed-computing|institutional policy analysis]] document how universities develop internal AI rules, while [[genai-declaration-frameworks-higher-education|AI declaration frameworks]] and [[genai-assessment-governance|assessment governance]] regulate AI use in assessed work. [[qian-governing-genai-higher-ed-policy-2026|Qian (2026)]] finds the sector's internal rules are mostly guidance rather than binding policy — 44 of 50 innovative US universities published guidelines, principles or resource hubs while only 6 framed their principal page as a "policy" — with instructor-set syllabus rules doing the operative regulatory work in individual courses. A 2026 survey of 1,057 US faculty by [[watson-rainie-ai-challenge-faculty-survey-2026|Watson and Rainie]] shows the effective rules sitting below the institutional layer: 87% of respondents wrote their own assignment-level policies while only 48% reported written institutional guidelines and 35% departmental ones. The structural response is thin at the top — a task force or oversight group in 55% of cases but AI literacy adopted as a general education outcome in only 13%.

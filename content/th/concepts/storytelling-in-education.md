@@ -15,7 +15,7 @@ ai_assist:
     date: '2026-12-01'
     agent: hermes-agent
 connected_concepts: [student-engagement, motivation, creativity, educational-robotics, language-learning, social-emotional-learning]
-connected_articles: [motibo-digital-storytelling-robots-motivation-2026, robobuddy-llm-social-robots-classroom-2025, icub-humanoid-storytelling-llm-hri-2025, remind-robot-mediated-roleplay-antibullying-2026, white-wu-robotics-ai-education-2026, ai-generated-interactive-fiction-education-2026, konca-preschool-genai-storytelling-ai-literacy-2026, palioura-storytelling-robotics-literature-2026, cruz-genai-digital-storytelling-game-framework-2026]
+connected_articles: [motibo-digital-storytelling-robots-motivation-2026, robobuddy-llm-social-robots-classroom-2025, icub-humanoid-storytelling-llm-hri-2025, remind-robot-mediated-roleplay-antibullying-2026, white-wu-robotics-ai-education-2026, ai-generated-interactive-fiction-education-2026, konca-preschool-genai-storytelling-ai-literacy-2026, palioura-storytelling-robotics-literature-2026, cruz-genai-digital-storytelling-game-framework-2026, ramos-nunez-story-learning-effects-students-perceived-2026]
 contributors: [editor]
 created: "2026-12-02T01:55:16-05:00"
 updated: "2026-12-02T01:55:16-05:00"

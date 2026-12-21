@@ -1,7 +1,7 @@
 ---
 title: Storytelling in Education
 created: "2026-08-13T18:49:42-04:00"
-updated: "2026-12-20T06:42:07-05:00"
+updated: "2026-12-21T12:19:14-05:00"
 type: concept
 pedagogy: [creativity, motivation, storytelling-in-education, student-engagement]
 technology: [educational-robotics]
@@ -10,7 +10,7 @@ level: [k 12]
 confidence: high
 reviewed_by: [editor]
 connected_concepts: [student-engagement, motivation, creativity, educational-robotics, language-learning, social-emotional-learning]
-connected_articles: [motibo-digital-storytelling-robots-motivation-2026, robobuddy-llm-social-robots-classroom-2025, icub-humanoid-storytelling-llm-hri-2025, remind-robot-mediated-roleplay-antibullying-2026, white-wu-robotics-ai-education-2026, ai-generated-interactive-fiction-education-2026, konca-preschool-genai-storytelling-ai-literacy-2026, palioura-storytelling-robotics-literature-2026, cruz-genai-digital-storytelling-game-framework-2026]
+connected_articles: [motibo-digital-storytelling-robots-motivation-2026, robobuddy-llm-social-robots-classroom-2025, icub-humanoid-storytelling-llm-hri-2025, remind-robot-mediated-roleplay-antibullying-2026, white-wu-robotics-ai-education-2026, ai-generated-interactive-fiction-education-2026, konca-preschool-genai-storytelling-ai-literacy-2026, palioura-storytelling-robotics-literature-2026, cruz-genai-digital-storytelling-game-framework-2026, ramos-nunez-story-learning-effects-students-perceived-2026]
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1214
     role: revision
@@ -22,7 +22,7 @@ ai_assist:
     agent: hermes-agent
   - model: deepseek/deepseek-v4.1-flash-1214
     role: revision
-    date: "2026-12-20"
+    date: "2026-12-21"
     agent: hermes-agent
 ---
 
@@ -41,6 +41,8 @@ ai_assist:
 Storytelling is grounded in [[motivation|motivation]], [[student-engagement|student engagement]], and [[constructivist|constructivism]] [[learning-theories|theories of learning]]. It supports [[language-learning|language learning]], [[creativity|creativity]], [[social-emotional-learning|social-emotional learning]], and comprehension. In the AI era, [[llm|LLM-powered]] and robot-mediated storytelling enables co-creation, where learners and [[agentic-ai|AI agents]] build stories together, and interactive narrative that responds to the learner.
 
 ## How storytelling appears in the research
+
+Adding AI to story ideation may polish products without strengthening ownership. [[ramos-nunez-story-learning-effects-students-perceived-2026|Ramos-Núñez et al. (2026)]] compared intact secondary classes at one school using the same narrative lesson and short group task, with experimental classes able to consult AI tools as an extra voice. Students rated story-based learning as more engaging than a traditional class. Those who worked without AI reported feeling more creative individually and as a group and more connected to peers, while AI users were slightly more satisfied with their group's ideas. The single-session self-report design, low internal consistency, and no pretest make the comparisons exploratory.
 
 - **Robot-mediated storytelling:** [[motibo-digital-storytelling-robots-motivation-2026|MotiBo]] uses a human-like interactive digital storytelling robot, finding significant gains in behavioral and cognitive engagement over paper and PowerPoint methods; [[robobuddy-llm-social-robots-classroom-2025|RoboBuddy]] lets [[teacher-role|teachers]] create LLM-powered scenario-based storytelling activities from [[curriculum-design|curriculum]] content.
 - **Engagement gains have a size, and motivation did not follow.** MotiBo finished 27.06% and 30.00% ahead of paper and PowerPoint on behavioral and cognitive engagement (both p < .05), while intrinsic motivation rose 20.21% without reaching significance (p = .07). Engagement moved, motivation did not clear its threshold, and the five-day quasi-experiment measured no learning outcome ([[motibo-digital-storytelling-robots-motivation-2026|Fung & Lui, 2026]]).

@@ -7,7 +7,7 @@
 > **Scope of this file:** it lists work in progress only — articles whose full text is still being sought, and pages waiting on a source before their practice and limitations sections can be written. Candidates appear here only while they are being pursued, and no outcome is recorded; items judged unsuitable for the knowledge base are tracked outside this repository.
 
 **Last updated:** 2026-12-20
-**Total backlog:** 7 articles awaiting a full text · 267 candidates ranked for a later run · 52 truncated source texts awaiting PDFs · 19 pages awaiting a full text before their practice and limitations sections can be written
+**Total backlog:** 7 articles awaiting a full text · 257 candidates ranked for a later run · 52 truncated source texts awaiting PDFs · 19 pages awaiting a full text before their practice and limitations sections can be written
 
 ## Awaiting full text
 
@@ -61,7 +61,7 @@ In-scope candidates from the 2026-12-18..21 scan ranked worth ingesting but beyo
 
 ## Ranked for a later run — 2026-12-20 (open-access scan)
 
-Open-access candidates from the 2026-12-20 scan, screened against the wiki and the existing backlog. All 274 candidates are queued here; no per-run cap limits how many may be added to the backlog.
+Open-access candidates from the 2026-12-20 scan, screened against the wiki and the existing backlog. All 264 candidates are queued here; no per-run cap limits how many may be added to the backlog.
 
 - [Emotion-related responses in VR classroom simulations: An AI-based analysis of preservice teachers’ conflict management](https://doi.org/10.1007/s10639-026-14140-8) — DOI: 10.1007/s10639-026-14140-8
 - [Beyond AI Literacy: Exploring Pre-Service Teachers’ Pedagogical and Ethical Reasoning in Generative AI Integration in Education](https://doi.org/10.1177/07356331261479569) — DOI: 10.1177/07356331261479569
@@ -78,17 +78,7 @@ Open-access candidates from the 2026-12-20 scan, screened against the wiki and t
                     AI
                     for Collaborative Learning: Fostering Critical Thinking in Teacher Education](https://doi.org/10.1002/jcal.70256) — DOI: 10.1002/jcal.70256
 - [Can asynchronous learning modules about generative AI increase students’ knowledge, skills, and self-efficacy for genAI?](https://doi.org/10.1016/j.compedu.2026.105640) — DOI: 10.1016/j.compedu.2026.105640
-- [Generative AI and the assurance of academic integrity in the context of South American higher education](https://doi.org/10.3389/feduc.2026.1796556) — DOI: 10.3389/feduc.2026.1796556
-- [Application of an iterative generative AI-augmented teaching model in medical immunology education](https://doi.org/10.3389/frai.2026.1788369) — DOI: 10.3389/frai.2026.1788369
-- [The impact of technostress and generative AI on EFL mathematic metacognitive reading strategies and digital classroom burnout in SDG-aligned education](https://doi.org/10.1038/s41598-026-47683-4) — DOI: 10.1038/s41598-026-47683-4
 - [Robot-assisted speaking practice (RASP): Learner affection, engagement, outcomes, and their interplay](https://doi.org/10.1016/j.compedu.2026.105635) — DOI: 10.1016/j.compedu.2026.105635
-- [Design and application of an AI- and AR-enhanced serious game for interactive learning in the Blue Calico Museum in China](https://doi.org/10.1038/s41598-026-45304-8) — DOI: 10.1038/s41598-026-45304-8
-- [The regulatory landscape of generative AI in education and the future of student psychological well-being — a comparative analysis of EU and Chinese legislation](https://doi.org/10.3389/feduc.2026.1800061) — DOI: 10.3389/feduc.2026.1800061
-- [Integrating generative artificial intelligence in African higher education: university students’ awareness, attitudes, and use of ChatGPT in Zambia](https://doi.org/10.3389/feduc.2026.1814033) — DOI: 10.3389/feduc.2026.1814033
-- [Factors influencing large language model adoption among dental students: a cross-sectional study](https://doi.org/10.1038/s41598-026-47512-8) — DOI: 10.1038/s41598-026-47512-8
-- [Ethical and equitable heutagogy: integrating AI to support learner agency](https://doi.org/10.3389/feduc.2026.1780826) — DOI: 10.3389/feduc.2026.1780826
-- [The wandering guide in the age of AI: reconceptualizing nomadic heutagogy for self-determined learning](https://doi.org/10.3389/feduc.2026.1802367) — DOI: 10.3389/feduc.2026.1802367
-- [Artificial intelligence in story-based learning: effects on students perceived creativity and idea satisfaction in secondary education](https://doi.org/10.3389/feduc.2026.1800189) — DOI: 10.3389/feduc.2026.1800189
 - [Shaping AI-driven language learners’ learning approaches, and motivation through computational thinking skills in computer-assisted language learning (CTCALL): A bisymmetric research design](https://doi.org/10.1186/s40561-026-00451-3) — DOI: 10.1186/s40561-026-00451-3
 - [Perspectives of teachers on integrating AI tools in science education](https://doi.org/10.3389/feduc.2026.1738401) — DOI: 10.3389/feduc.2026.1738401
 - [Integrating ChatGPT into inclusive and sustainable E-learning: mediating roles of student empowerment and satisfaction and the moderating role of inclusivity in achieving sustainable education goals](https://doi.org/10.3389/feduc.2026.1734621) — DOI: 10.3389/feduc.2026.1734621

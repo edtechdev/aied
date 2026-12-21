@@ -1,7 +1,7 @@
 ---
 title: Game-Based Learning
 created: "2026-08-13T18:49:42-04:00"
-updated: "2026-12-20T08:17:12-05:00"
+updated: "2026-12-21T12:19:14-05:00"
 source_updated: "2026-12-09T12:40:00-05:00"
 type: concept
 pedagogy: [active-learning, game-based-learning, motivation, student-engagement]
@@ -9,7 +9,7 @@ technology: [educational-robotics]
 confidence: high
 reviewed_by: [editor]
 connected_concepts: [educational-robotics, student-engagement, motivation, self-determination-theory, active-learning, simulation, project-based-learning, computational-thinking, cs-education, pedagogy, virtual-and-augmented-reality]
-connected_articles: [karampa-students-game-designers-ai-literacy-2026, ai-game-based-learning-systematic-review-2026, game-based-gamified-robotics-education-review-2026, remind-robot-mediated-roleplay-antibullying-2026, motibo-digital-storytelling-robots-motivation-2026, bots-blocks-project-based-robotics-education-2026, white-wu-robotics-ai-education-2026, genai-motivation-engagement-2026, nasa-tlx-workload-gamified-ai-2026, arcs-motivational-ergonomics-gamified-ai-2026, xie-genai-mystery-game-legal-education-2026, hengsawat-ai-game-based-learning-computational-thinking-2026, kumar-picprompt-game-prompt-engineering-k12-2026, flor-unda-machine-learning-serious-games-review-2026, ashley-standards-to-simulation-genai-game-design-2026, du-conversational-ai-spoken-english-2026]
+connected_articles: [karampa-students-game-designers-ai-literacy-2026, ai-game-based-learning-systematic-review-2026, game-based-gamified-robotics-education-review-2026, remind-robot-mediated-roleplay-antibullying-2026, motibo-digital-storytelling-robots-motivation-2026, bots-blocks-project-based-robotics-education-2026, white-wu-robotics-ai-education-2026, genai-motivation-engagement-2026, nasa-tlx-workload-gamified-ai-2026, arcs-motivational-ergonomics-gamified-ai-2026, xie-genai-mystery-game-legal-education-2026, hengsawat-ai-game-based-learning-computational-thinking-2026, kumar-picprompt-game-prompt-engineering-k12-2026, flor-unda-machine-learning-serious-games-review-2026, ashley-standards-to-simulation-genai-game-design-2026, du-conversational-ai-spoken-english-2026, yan-design-application-enhanced-serious-game-2026]
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
     role: revision
@@ -22,6 +22,10 @@ ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1214
     role: revision
     date: "2026-12-20"
+    agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-21"
     agent: hermes-agent
 
   - model: deepseek/deepseek-v4.1-flash-1214
@@ -51,6 +55,7 @@ GBL is grounded in [[motivation|motivation]], [[student-engagement|student engag
 
 - **AI-GBL effectiveness:** A [[meta-analysis-systematic-review|meta-analysis]] covering 55 studies of AI-supported game-based learning reports gains in knowledge, intrinsic motivation and affective engagement, though just 4 studies (7%) cleared its High-quality bar and only 4 (7%) were [[rct|RCTs]] ([[ai-game-based-learning-systematic-review-2026|Kaşarcı & Yurt, 2026]]). Effectiveness turned on aligning the AI mechanism with a stated [[learning-theories|learning theory]].
 - **Learned models rarely close the loop, and the clean trial was null.** A PRISMA review of 49 ML-in-games studies found most models only predict play — five of 31 validated at the learner level, two used a learned policy — and its largest randomized trial raised game progress (5.60 vs. 4.49 levels) without raising [[learning-gains|learning gains]] (6.60 vs. 6.87 points, p = 0.67) ([[flor-unda-machine-learning-serious-games-review-2026|Flor-Unda et al., 2026]]).
+- Museum games can combine augmented reality and a generative AI character. [[yan-design-application-enhanced-serious-game-2026|Yan et al. (2026)]] evaluated DyeVerse, a serious game on Nantong blue calico, with 60 undergraduates at the China Blue Calico Museum, comparing a full AI and AR version with a basic version. The full version paired AR pattern recognition and navigation with an LLM character answering visitor questions. Post-test learning gains were substantially larger, and players rated interactivity, fun, and usability higher, while immersion and emotional engagement moved only slightly. A zero-variance control group and inconsistent condition descriptions weaken the effect estimate.
 
 - **[[generative-ai|GenAI]] as the game's author, not its player:** [[xie-genai-mystery-game-legal-education-2026|Xie et al. (2026)]] had a model draft seven characters and narrative material for an offline mystery role-play game, and the game then beat the same [[teacher-role|instructor]]'s lecture in a 42-per-arm randomized trial (partial *η*² = 0.566). Students never used the AI, so the effect belongs to the format.
 
