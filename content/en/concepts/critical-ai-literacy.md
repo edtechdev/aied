@@ -1,7 +1,7 @@
 ---
 title: Critical AI Literacy
 created: "2026-12-08T05:33:11-05:00"
-updated: "2026-12-21T04:47:31-05:00"
+updated: "2026-12-21T11:39:16-05:00"
 type: concept
 foundations: [ai-literacy, critical-thinking]
 pedagogy: [critical-pedagogy]
@@ -32,7 +32,7 @@ ai_assist:
     date: "2026-12-21"
     agent: hermes-agent
 connected_concepts: [ai-literacy, critical-thinking, critical-pedagogy, information-and-media-literacy, equity-in-ai-education, agency, ethics, assessment-validity, academic-integrity, teacher-ai-competency]
-connected_articles: [ayres-critical-ai-literacies-media-literacy-2026, boison-freirean-critical-ai-literacy-framework-2026, li-mroziak-reorienting-critical-ai-literacy, roe-perkins-furze-metaphors-critical-ai-literacy-2025, burriss-multimodal-composition-critical-ai-literacy-2026, stillman-dear-gemini-pairr-critical-ai-literacies-2026, dierickx-taxonomy-llm-tasks-critical-ai-literacy-journalism-2026, hosseini-critical-ai-engagement-framework-2026, navarro-rubio-national-ai-strategies-critical-literacy-2026, chaaban-critical-genai-literacy-survey-2026, zou-efl-critical-ai-literacy-essay-revision-2026, minnillo-pairr-adult-esl-self-regulation-2026, favero-critical-ai-tutors-empower-enslave-2025, joung-math-error-genai-literacy-2026, human-centered-ai-teacher-educators-2026, bali-compassionate-learning-design-critical-ai-literacies-2026, stornaiuolo-humanities-genai-integrity-framework-2026, bozkurt-3wai-literacy-scale-2026, zhang-critical-generative-ai-literacy-higher-education-faculty-2026, almanza-cabe-moral-reasoning-genai-peruvian-2026, boutier-genai-decolonial-cultural-rights-edi-2026, higgs-leveraging-onto-epistemic-heterogeneity-outward-2026]
+connected_articles: [ayres-critical-ai-literacies-media-literacy-2026, boison-freirean-critical-ai-literacy-framework-2026, li-mroziak-reorienting-critical-ai-literacy, roe-perkins-furze-metaphors-critical-ai-literacy-2025, burriss-multimodal-composition-critical-ai-literacy-2026, stillman-dear-gemini-pairr-critical-ai-literacies-2026, dierickx-taxonomy-llm-tasks-critical-ai-literacy-journalism-2026, hosseini-critical-ai-engagement-framework-2026, navarro-rubio-national-ai-strategies-critical-literacy-2026, chaaban-critical-genai-literacy-survey-2026, zou-efl-critical-ai-literacy-essay-revision-2026, minnillo-pairr-adult-esl-self-regulation-2026, favero-critical-ai-tutors-empower-enslave-2025, joung-math-error-genai-literacy-2026, human-centered-ai-teacher-educators-2026, bali-compassionate-learning-design-critical-ai-literacies-2026, stornaiuolo-humanities-genai-integrity-framework-2026, bozkurt-3wai-literacy-scale-2026, zhang-critical-generative-ai-literacy-higher-education-faculty-2026, almanza-cabe-moral-reasoning-genai-peruvian-2026, boutier-genai-decolonial-cultural-rights-edi-2026, higgs-leveraging-onto-epistemic-heterogeneity-outward-2026, lindkvist-choosing-not-use-generative-higher-2026]
 ---
 
 > **Critical AI Literacy** — an educational orientation that probes the power, assumptions, and consequences underlying artificial intelligence systems and their use in learning. It prepares learners to ask who benefits, whose knowledge is centered, and when refusal is justified.
@@ -54,6 +54,8 @@ Critical AI literacy begins where functional literacy stops. A learner who can p
 This is not generic [[critical-thinking|critical thinking]] applied to a new object. The object changes the analysis: probabilistic output, hidden training data, interface design, and commercial incentives create forms of authority that a source-evaluation checklist does not reach. The pages and studies below treat that difference as the reason the strand needs its own vocabulary. The adjacent [[information-and-media-literacy|information and media literacy]] tradition supplies methods; it does not supply the political economy of AI.
 
 ## What the critical strand adds
+
+Refusal can itself be an expression of critical AI literacy. [[lindkvist-choosing-not-use-generative-higher-2026|Lindkvist, Curbo, and Hultgren (2026)]] followed a Swedish biomedical laboratory science cohort through a take-home examination where AI was allowed with disclosure, followed by an oral defense. Two self-identified non-users described ethical reasoning, doubts about depth of learning, and an assessment design that made generated text unnecessary. The authors read restraint as situated critical literacy and self-regulated learning, and ask institutional policy to make room for legitimate non-use; two interviews carry the analytic weight.
 
 **Five literacies, not one fluency.** Ayres argues that personified [[conversational-ai|chatbots]] create a relational hazard that prompt training does not address. The proposed set is model literacy, interface literacy, affective literacy, epistemic literacy, and political-economic literacy. Each asks a different question: how the model works, how the interface invites disclosure, how affect is recruited, how claims are warranted, and who profits. The classroom method is a confessional interface audit, in which [[learners|learners]] analyze a chatbot conversation the way media students analyze an advertisement ([[ayres-critical-ai-literacies-media-literacy-2026|Ayres, 2026]]).
 

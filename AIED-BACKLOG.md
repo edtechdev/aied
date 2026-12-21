@@ -7,7 +7,7 @@
 > **Scope of this file:** it lists work in progress only — articles whose full text is still being sought, and pages waiting on a source before their practice and limitations sections can be written. Candidates appear here only while they are being pursued, and no outcome is recorded; items judged unsuitable for the knowledge base are tracked outside this repository.
 
 **Last updated:** 2026-12-20
-**Total backlog:** 7 articles awaiting a full text · 297 candidates ranked for a later run · 52 truncated source texts awaiting PDFs · 19 pages awaiting a full text before their practice and limitations sections can be written
+**Total backlog:** 7 articles awaiting a full text · 287 candidates ranked for a later run · 52 truncated source texts awaiting PDFs · 19 pages awaiting a full text before their practice and limitations sections can be written
 
 ## Awaiting full text
 
@@ -61,7 +61,7 @@ In-scope candidates from the 2026-12-18..21 scan ranked worth ingesting but beyo
 
 ## Ranked for a later run — 2026-12-20 (open-access scan)
 
-Open-access candidates from the 2026-12-20 scan, screened against the wiki and the existing backlog. All 304 candidates are queued here; no per-run cap limits how many may be added to the backlog.
+Open-access candidates from the 2026-12-20 scan, screened against the wiki and the existing backlog. All 294 candidates are queued here; no per-run cap limits how many may be added to the backlog.
 
 - [Emotion-related responses in VR classroom simulations: An AI-based analysis of preservice teachers’ conflict management](https://doi.org/10.1007/s10639-026-14140-8) — DOI: 10.1007/s10639-026-14140-8
 - [Beyond AI Literacy: Exploring Pre-Service Teachers’ Pedagogical and Ethical Reasoning in Generative AI Integration in Education](https://doi.org/10.1177/07356331261479569) — DOI: 10.1177/07356331261479569
@@ -77,16 +77,6 @@ Open-access candidates from the 2026-12-20 scan, screened against the wiki and t
 - [Generative
                     AI
                     for Collaborative Learning: Fostering Critical Thinking in Teacher Education](https://doi.org/10.1002/jcal.70256) — DOI: 10.1002/jcal.70256
-- [The impact of educational technology courses on developing artificial intelligence (AI) competencies among students at the college of basic education in Kuwait](https://doi.org/10.3389/feduc.2026.1756986) — DOI: 10.3389/feduc.2026.1756986
-- [Empowering pre-service teachers with generative AI: a GenAI-TPACK-based approach to digital storytelling](https://doi.org/10.1007/s10639-026-13991-5) — DOI: 10.1007/s10639-026-13991-5
-- [Choosing not to use generative AI in higher education: a mixed methods study of student reasoning, assessment design, and AI literacy](https://doi.org/10.3389/feduc.2026.1813306) — DOI: 10.3389/feduc.2026.1813306
-- [Faculty readiness for AI-driven digital transformation in Omani higher education: examining the attitudes -usage gap](https://doi.org/10.3389/feduc.2026.1774840) — DOI: 10.3389/feduc.2026.1774840
-- [Does culture matter in AI adoption? A predictive analysis of cultural dimensions, social influence, and personal innovativeness in the modified UTAUT model](https://doi.org/10.1186/s41239-026-00588-8) — DOI: 10.1186/s41239-026-00588-8
-- [ChatGPT in medical education: a cross-sectional analysis of usage, attitudes, perceptions, and practices among Saudi medical students](https://doi.org/10.3389/frai.2026.1751367) — DOI: 10.3389/frai.2026.1751367
-- [Automated scoring for Korean essays utilizing the neural pairwise contrastive regression along with Korean NLP models](https://doi.org/10.3389/feduc.2026.1775485) — DOI: 10.3389/feduc.2026.1775485
-- [Using AI to adapt reading input for mixed-proficiency EFL learners](https://doi.org/10.3389/feduc.2026.1737903) — DOI: 10.3389/feduc.2026.1737903
-- [The Peradex: a performance-based assessment approach for adaptive expertise using design scenarios and artificial intelligence](https://doi.org/10.1080/02602938.2026.2653883) — DOI: 10.1080/02602938.2026.2653883
-- [ChatGPT in computer programming education: A review of current literature and applications](https://doi.org/10.14742/ajet.10588) — DOI: 10.14742/ajet.10588
 - [Theoretical evolution of AI in medical education: models, frameworks, and future directions](https://doi.org/10.3389/feduc.2026.1796632) — DOI: 10.3389/feduc.2026.1796632
 - [Experience using artificial intelligence in the digital transformation of education: benefits and challenges](https://doi.org/10.3389/frai.2026.1756665) — DOI: 10.3389/frai.2026.1756665
 - [Use and aspects of generative artificial intelligence in the educational system among leadership personnel](https://doi.org/10.1007/s10639-026-13986-2) — DOI: 10.1007/s10639-026-13986-2

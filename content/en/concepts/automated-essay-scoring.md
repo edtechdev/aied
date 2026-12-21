@@ -1,7 +1,7 @@
 ---
 title: Automated Essay Scoring
 created: "2026-08-09T07:47:05-04:00"
-updated: "2026-12-21T10:34:14-05:00"
+updated: "2026-12-21T11:39:16-05:00"
 connected_podcasts: [compressed-to-the-middle]
 connected_videos: [demystifying-ai-grading]
 connected_resources: [moodle-qtype-aitext]
@@ -14,7 +14,7 @@ level: [higher ed, k 12]
 confidence: high
 reviewed_by: [editor]
 connected_concepts: [bias-mitigation, equity-in-ai-education, automated-assessment, language-learning, educational-measurement, k-12, prompt-engineering, writing-education, ai-literacy, assessment-validity]
-connected_articles: [xu-explainable-ai-essay-scoring-cot-2026, xin-auditable-automated-essay-scoring-2026, reflection-level-classification-hungarian-essays-2026, wraft-automated-writing-evaluation-argumentative-2026, automated-essay-scoring-critical-thinking-physics-2026, opraise-automated-marking-ai-assessment-2026, human-in-the-loop-ai-scoring-national-assessment-2026, zhang-races-consistent-essay-scoring-llms-2026, ai-scoring-language-bias-physics, choi-anchor-aes-prompting-2025, icle-plus-plus-essay-scoring, llms-do-not-grade-essays-like-humans-2026, psyscore-essay-scoring-zpd-feedback, self-referential-l2-writing-llm-assessment, aiawe-automated-writing-evaluation, automated-scoring-learning-diagnosis-mechanism-2026, llm-essay-scoring-feature-weighting-2026, llm-essay-assessment-framework-reliability-2026, falahat-chatgpt-grading-pharmacy-exams-2026, know-when-to-trust-ai-scoring-reliability-2026, swim-student-writing-simulation-2026, porcaro-ai-grading-benchmark-2026, ribeiro-teachers-writing-analytics-adoption-2026, llm-automated-essay-scoring-prompt-engineering-2026, liu-copilot-essay-rater-ethical-reasoning-2026, johnsi-multi-llm-essay-scoring-2026, celik-lost-middle-examining-scoring-reliability-2026]
+connected_articles: [xu-explainable-ai-essay-scoring-cot-2026, xin-auditable-automated-essay-scoring-2026, reflection-level-classification-hungarian-essays-2026, wraft-automated-writing-evaluation-argumentative-2026, automated-essay-scoring-critical-thinking-physics-2026, opraise-automated-marking-ai-assessment-2026, human-in-the-loop-ai-scoring-national-assessment-2026, zhang-races-consistent-essay-scoring-llms-2026, ai-scoring-language-bias-physics, choi-anchor-aes-prompting-2025, icle-plus-plus-essay-scoring, llms-do-not-grade-essays-like-humans-2026, psyscore-essay-scoring-zpd-feedback, self-referential-l2-writing-llm-assessment, aiawe-automated-writing-evaluation, automated-scoring-learning-diagnosis-mechanism-2026, llm-essay-scoring-feature-weighting-2026, llm-essay-assessment-framework-reliability-2026, falahat-chatgpt-grading-pharmacy-exams-2026, know-when-to-trust-ai-scoring-reliability-2026, swim-student-writing-simulation-2026, porcaro-ai-grading-benchmark-2026, ribeiro-teachers-writing-analytics-adoption-2026, llm-automated-essay-scoring-prompt-engineering-2026, liu-copilot-essay-rater-ethical-reasoning-2026, johnsi-multi-llm-essay-scoring-2026, celik-lost-middle-examining-scoring-reliability-2026, ryoo-automated-scoring-korean-essays-utilizing-2026]
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
     role: revision
@@ -64,6 +64,7 @@ Position in the essay is a candidate validity threat for LLM scoring. [[celik-lo
 **Psychometric and trait-level scoring** moves beyond holistic scores. **[[psyscore-essay-scoring-zpd-feedback|PsyScore]]** provides a psychometrically-aware framework for trait-adaptive scoring with [[sociocultural-learning|ZPD]]-grounded feedback. **[[icle-plus-plus-essay-scoring|ICLE++]]** models fine-grained traits for holistic essay scoring, advancing the precision of automated evaluation.
 
 - **Reasoning traces as the explanation.** [[xu-explainable-ai-essay-scoring-cot-2026|Xu et al. (2026)]] fine-tune Qwen models to reason through the four IELTS traits before scoring, then apply PPO on examiner preferences. Average QWK rose from 0.5253 (7B, CoT only) to 0.5410 (72B), while feedback BLEU rose from 0.2371 to 0.2873 with PPO and CoT; scale alone added little, at 2.5% BLEU from 7B to 72B.
+- Ranking-aware scoring is being tested beyond English. [[ryoo-automated-scoring-korean-essays-utilizing-2026|Ryoo et al. (2026)]] applied Neural Pairwise Contrastive Regression to Grade 11 Korean essays from the AI-Hub corpus, comparing Korean-specific and multilingual transformers under five-fold cross-validation. Predictions agreed closely with human ratings, and KLUE-RoBERTa-large performed best; agreement varied by prompt, highest for argumentative and lowest for expository tasks. The authors conclude that Korean-language NLP resources matter more than the ranking objective alone, and warn that agreement does not establish construct validity.
 
 - **Auditability as a scoring target.** [[xin-auditable-automated-essay-scoring-2026|Xin (2026)]] builds an ASAP pipeline whose feedback layer attaches essay evidence to each weak trait and exposes a teacher review flag. Macro QWK was 0.738 against 0.739 for its best pure scorer, while [[rubrics|rubric-grounded]] feedback reached a Trait Recall@2 of 0.829 and a valid evidence rate of 0.912 where rubric-only feedback cited nothing.
 
