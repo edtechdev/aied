@@ -1,20 +1,24 @@
 ---
 title: "Prerequisite Skills and Bottleneck Skills"
 created: "2026-12-21T01:39:44-05:00"
-updated: "2026-12-21T01:39:44-05:00"
+updated: "2026-12-21T03:05:21-05:00"
 type: concept
 confidence: medium
 foundations: [curriculum-design]
-pedagogy: [prior-knowledge, expectancy-value-cost-theory, cognitive-apprenticeship]
+pedagogy: [prior-knowledge, expectancy-value-theory, cognitive-apprenticeship, deskilling, scaffolding]
 assessment: [evaluative-judgment]
 ethics: [accessibility]
-connected_concepts: [prior-knowledge, curriculum-design, evaluative-judgment, cognitive-apprenticeship, expectancy-value-cost-theory]
+connected_concepts: [prior-knowledge, curriculum-design, evaluative-judgment, cognitive-apprenticeship, expectancy-value-theory, deskilling, scaffolding]
 connected_articles: [valenzuela-ibarra-bottleneck-skills-curricular-design-2026, salameh-cognitive-delegation-boundaries-2026, generative-ai-guardrails-harm-learning, faraon-learning-cannot-be-delegated-genai-2026, goh-mastery-frontier-prerequisite-placement-2026]
 connected_faqs: [designing-ai-into-learning, redesign-assessment-ai-era, verify-ai-output, reducing-over-reliance]
 contributors: [editor]
 ai_assist:
   - model: "openai/gpt-6"
     role: drafting
+    date: "2026-12-21"
+    agent: "Codex"
+  - model: "openai/gpt-6"
+    role: revision
     date: "2026-12-21"
     agent: "Codex"
 ---
@@ -51,7 +55,7 @@ Two yes answers flag practice worth protecting while the learner develops the sk
 
 In an analysis of five first-semester business courses, the author classified 27 of 124 operations as bottlenecks. Some syllabus objectives combined operations that fell into different categories. One analyst applied the proposed test to documents. Following students into their next courses would help establish whether the predicted difficulties actually arise.
 
-A student may understand the value of practicing a step and still hand it off when time runs short. [[expectancy-value-cost-theory|Expectancy-value-cost theory]] suggests asking what competes with that practice before assuming a lack of interest.
+A student may understand the value of practicing a step and still hand it off when time runs short. [[expectancy-value-theory|Expectancy-value theory]] suggests asking what competes with that practice before assuming a lack of interest.
 
 ## Two ways verification can fall short
 
@@ -68,6 +72,8 @@ The first problem concerns the learner's current [[evaluative-judgment|evaluativ
 [[faraon-learning-cannot-be-delegated-genai-2026|Faraon (2026)]] suggests changing the division of work as competence develops. An AI tool can demonstrate a procedure, propose a next step for the student to evaluate, then prompt the student to choose the step. In [[cognitive-apprenticeship|cognitive apprenticeship]], an instructor also watches for evidence that a learner is ready to take over.
 
 Course software can help map dependencies. [[goh-mastery-frontier-prerequisite-placement-2026|Goh (2026)]] used simulated learners to investigate how to select placement questions that clarify readiness for several skills at once. A plausible map is a starting hypothesis. Ask the instructors teaching the next course where students actually get stuck.
+
+When students struggle without assistance, look for evidence that they once performed the step on their own. That history helps distinguish [[deskilling|skill loss]] from a missed opportunity to learn. If the step is new, use [[scaffolding|scaffolding]] to give students another attempt with just enough help to get started.
 
 ## Implications for Practice
 

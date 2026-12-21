@@ -1,7 +1,7 @@
 ---
 title: Student Engagement
 created: "2026-08-13T05:32:35-04:00"
-updated: "2026-12-21T01:39:46-05:00"
+updated: "2026-12-21T03:05:21-05:00"
 source_updated: "2026-12-09T12:30:00-05:00"
 type: concept
 foundations: [ai-education]
@@ -12,7 +12,7 @@ level: [higher ed]
 confidence: high
 connected_faqs: [asynchronous-online-courses-ai]
 reviewed_by: [editor]
-connected_concepts: [learners, pedagogical-partnerships, community-of-inquiry, eportfolio, online-teaching-and-learning, motivation, self-determination-theory, student-experience, learning-analytics, educational-measurement, self-regulated-learning, cognitive-offloading, metacognition, student-modeling, adaptive-learning, research-methods-aied, higher-ed, framing-ai-use-for-students, stakeholders, self-report-measures, productive-failure, reflection, expectancy-value-cost-theory, achievement-goal-theory]
+connected_concepts: [learners, pedagogical-partnerships, community-of-inquiry, eportfolio, online-teaching-and-learning, motivation, self-determination-theory, student-experience, learning-analytics, educational-measurement, self-regulated-learning, cognitive-offloading, metacognition, student-modeling, adaptive-learning, research-methods-aied, higher-ed, framing-ai-use-for-students, stakeholders, self-report-measures, productive-failure, reflection, expectancy-value-theory, achievement-goal-theory]
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
     role: revision
@@ -64,7 +64,7 @@ Engagement is a multidimensional construct rooted in educational psychology. **B
 
 - **Fragile and context-dependent:** [[polished-artifacts-fragile-engagement-2026|Polished artifacts, fragile engagement]] and [[genai-tutor-engagement-patterns|multi-institution engagement patterns]] find engagement varies by task, context, and learner — an AI tool that engages one student deeply may produce shallow, output-chasing behavior in another.
 
-- **Reasons for engaging.** Knowing that [[ai-availability-student-motivation|AI is available]] can reduce the perceived value of effort, especially for novice [[learners|learners]]. [[expectancy-value-cost-theory]] helps explain why the same assignment can feel worth the effort one week and too costly the next. [[wang-goal-setting-ai-engagement-2026|Wang and Wang (2026)]] found that perceived teacher support was associated with two [[achievement-goal-theory|achievement goals]] among students [[multilingual-learning|learning English]] with AI. Students who wanted to improve and those who wanted to outperform peers both reported greater engagement.
+- **Reasons for engaging.** Knowing that [[ai-availability-student-motivation|AI is available]] can reduce the perceived value of effort, especially for novice [[learners|learners]]. [[expectancy-value-theory]] helps explain why the same assignment can feel worth the effort one week and too costly the next. [[wang-goal-setting-ai-engagement-2026|Wang and Wang (2026)]] found that perceived teacher support was associated with two [[achievement-goal-theory|achievement goals]] among students [[multilingual-learning|learning English]] with AI. Students who wanted to improve and those who wanted to outperform peers both reported greater engagement.
 
 - **Classroom climate and AI literacy are separate, substitutable routes to engagement.** [[gao-classroom-climate-ai-literacy-engagement-2026|Gao and Quan (2026)]] surveyed 570 English-as-a-foreign-language students at one Chinese university and modeled perceived classroom social climate, [[ai-literacy|AI literacy]], resilience and self-efficacy against engagement. Standardized coefficients were 0.284 for climate and 0.158 for literacy, and the model explained 44.6 percent of engagement variance. A fuzzy-set analysis found four combinations sufficient for high engagement and nothing necessary at the 0.90 threshold, so learners can reach high engagement by routes that differ. The design was cross-sectional and single-sitting, so these are associations, and the indirect paths lost their bootstrap intervals under a common method factor.
 

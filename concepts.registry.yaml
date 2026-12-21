@@ -881,11 +881,11 @@ concepts:
     - executive functions
     - inhibitory control
     - task switching
-  expectancy-value-cost-theory:
-    title: Expectancy-Value-Cost Theory
+  expectancy-value-theory:
+    title: Expectancy-Value Theory
     aliases:
-    - expectancy-value-cost theory
     - expectancy-value theory
+    - expectancy-value-cost theory
     - expectancy-value-cost model
     - situated expectancy-value theory
     - expectancy for success
@@ -2670,7 +2670,7 @@ sections:
     - self-determination-theory
     - motivation
     - achievement-goal-theory
-    - expectancy-value-cost-theory
+    - expectancy-value-theory
     - mindset
     - self-efficacy
     - self-directed-learning
@@ -2938,6 +2938,7 @@ sections:
     - sustainability
     - pedagogical-safety
 redirects:
+  expectancy-value-cost-theory: expectancy-value-theory
   arts-design-and-media-education: arts-and-media-education
   information-literacy: information-and-media-literacy
   media-literacy: information-and-media-literacy

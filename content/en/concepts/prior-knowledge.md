@@ -1,7 +1,7 @@
 ---
 title: Prior Knowledge
 created: "2026-08-22T01:20:00-04:00"
-updated: "2026-12-21T01:39:46-05:00"
+updated: "2026-12-21T03:05:21-05:00"
 type: concept
 foundations: [learning-design]
 pedagogy: [constructivist, learning-theories, metacognition, prior-knowledge, scaffolding]
@@ -30,8 +30,9 @@ ai_assist:
     date: "2026-12-21"
     agent: "Codex"
 connected_faqs: [ai-diagnosing-student-misconceptions]
-connected_concepts: [learners, constructivist, personalized-learning, student-modeling, misconceptions, icap-framework, knowledge-tracing, scaffolding, self-regulated-learning, transfer-of-learning, metacognition, cognitive-offloading, desirable-difficulties, learning-theories, productive-failure, retrieval-spacing-interleaving, prerequisite-skills]
-connected_articles: [agentic-ai-pedagogical-best-practice-2026, genai-mindtool-generative-learning, nie-personavlm-long-term-personalization-2026, lodge-loble-cognitive-offloading-2026, cognitive-offloading-llm-synthesis-writing, bridging-instructional-design-framework-math, knowledge-building-tutor-learning-2026, rachatasumrit-example-problem-ratio-2026, adaptive-intelligent-tutoring-primary-mathematics-2026, soobedar-de-villeneuve-knowledge-first-sequencing-2026]
+connected_concepts: [learners, constructivist, personalized-learning, student-modeling, misconceptions, icap-framework, knowledge-tracing, scaffolding, self-regulated-learning, transfer-of-learning, metacognition, cognitive-offloading, desirable-difficulties, learning-theories, productive-failure, retrieval-spacing-interleaving, prerequisite-skills, evaluative-judgment]
+connected_articles: [agentic-ai-pedagogical-best-practice-2026, genai-mindtool-generative-learning, nie-personavlm-long-term-personalization-2026, lodge-loble-cognitive-offloading-2026, cognitive-offloading-llm-synthesis-writing, bridging-instructional-design-framework-math, knowledge-building-tutor-learning-2026, rachatasumrit-example-problem-ratio-2026, adaptive-intelligent-tutoring-primary-mathematics-2026, soobedar-de-villeneuve-knowledge-first-sequencing-2026, yusuf-genai-expertise-reversal-cognitive-load-2026]
+assessment: [evaluative-judgment]
 ---
 
 > **Prior knowledge** — the existing knowledge, skills, beliefs, and mental models a learner brings to a new learning task. It is the single most powerful predictor of subsequent learning: new information is interpreted through — and integrated with — what the learner already knows, so instruction that activates and builds on prior knowledge produces stronger, more durable learning than instruction that treats every learner as a blank slate. In [[ai-education|AI in education]], prior knowledge is central to [[student-modeling|student modeling]] (adapting [[personalized-learning|instruction]] to the learner's current state), to the [[constructivist|constructivism]] principle that knowledge is actively constructed atop existing mental models, and to the risk that AI tools which pre-fetch and surface content bypass the [[retrieval-spacing-interleaving|retrieval practice]] that activates prior knowledge.
@@ -74,6 +75,16 @@ Generative AI has made prior knowledge a central design consideration rather tha
 - **Prior knowledge was the one learner characteristic that moderated adaptive support.** Learners who already knew the content gained more (g = .74, 95% CI [.42, 1.05]) than those who did not (g = .63 [.46, .80]), and both benefited, which fits [[adaptive-learning|adaptivity]] withdrawing redundant help rather than an expertise reversal ([[gao-adaptive-support-collaborative-learning-meta-2026|Gao et al., 2026]]).
 - **A framework that starts from the gap.** [[bridging-instructional-design-framework-math|A bridging instructional-design framework]] for mathematics treats the missing pedagogical criteria, not the missing tools, as the problem, and sequences digital resources against the prior knowledge each is meant to build on.
 - **Verify the foundation before the delegation.** Soobedar de Villeneuve (2026) argues that AI-augmented tasks assume prior knowledge that courses rarely verify, and calls the gap between what a student submits and what they understand the competency gap. Knowledge-first sequencing asks for a low-stakes check of the concepts a task depends on before the AI task begins, through a format such as a brief oral explanation, a blended closed and open-book task, or an annotated worked example. The proposal is an argument with a proposed trial, not yet a tested intervention ([[soobedar-de-villeneuve-knowledge-first-sequencing-2026|Soobedar de Villeneuve, 2026]]).
+
+## Who needs the next hint?
+
+Give a programming class a short loop with a boundary error. Ask everyone to predict the last value the loop will print and trace the final two iterations. A student who can trace the loop but misreads the stopping condition needs a different hint from someone who cannot yet track a changing variable.
+
+Detailed guidance helped less experienced programmers but increased unnecessary mental effort and hurt independent performance for more experienced students in one comparison by [[yusuf-genai-expertise-reversal-cognitive-load-2026|Yusuf et al. (2026)]]. Other forms of support produced smaller benefits for experienced learners without that reversal.
+
+Use the trace to decide how much [[scaffolding|scaffolding]] to offer. Model one iteration for the beginner. Give the experienced student a failing test case and ask for a diagnosis. Revisit the decision on the next topic. A student who can check a loop may still need help recognizing a faulty recursive call.
+
+Before permitting [[cognitive-offloading|delegation]] of a debugging step, ask the student how they would test an AI fix. A working example can hide an error. Choosing a case that could expose it demonstrates [[evaluative-judgment|evaluative judgment]].
 
 ## Implications for Practice
 

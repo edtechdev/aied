@@ -74,7 +74,7 @@ export const FACET_VOCAB = {
     'embodied-learning',
     'empathy',
     'executive-function',
-    'expectancy-value-cost-theory',
+    'expectancy-value-theory',
     'experiential-learning',
     'game-based-learning',
     'help-seeking',

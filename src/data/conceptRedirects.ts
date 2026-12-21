@@ -18,6 +18,7 @@ export const CONCEPT_REDIRECTS: Record<string, string> = {
   'dual-process-theory': 'critical-thinking',
   'engagement-metrics': 'student-engagement',
   'evaluative-judgement': 'evaluative-judgment',
+  'expectancy-value-cost-theory': 'expectancy-value-theory',
   'faculty-development': 'educational-development',
   'feedback-loop': 'feedback',
   'gamification': 'game-based-learning',

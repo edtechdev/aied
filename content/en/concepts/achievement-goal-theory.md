@@ -1,19 +1,23 @@
 ---
 title: "Achievement Goal Theory"
 created: "2026-12-21T01:39:42-05:00"
-updated: "2026-12-21T01:39:42-05:00"
+updated: "2026-12-21T03:05:21-05:00"
 type: concept
 confidence: medium
-pedagogy: [help-seeking, student-engagement, expectancy-value-cost-theory, motivation, mastery-learning]
+pedagogy: [help-seeking, student-engagement, expectancy-value-theory, motivation, mastery-learning]
 technology: [generative-ai]
 assessment: [evaluative-judgment]
-connected_concepts: [motivation, expectancy-value-cost-theory, mastery-learning, student-engagement, help-seeking]
+connected_concepts: [motivation, expectancy-value-theory, mastery-learning, student-engagement, help-seeking]
 connected_articles: [wang-goal-setting-ai-engagement-2026, wang-ai-empowerment-deep-study-2026, oby-chatgpt-use-learning-framework-2026, ai-student-motivation-scoping-review-2026]
 connected_faqs: [reducing-over-reliance, designing-ai-into-learning, reduce-ai-cheating]
 contributors: [editor]
 ai_assist:
   - model: "openai/gpt-6"
     role: drafting
+    date: "2026-12-21"
+    agent: "Codex"
+  - model: "openai/gpt-6"
+    role: revision
     date: "2026-12-21"
     agent: "Codex"
 ---
@@ -62,7 +66,7 @@ That activity makes an improvement visible and gives students practice in [[eval
 
 A different study asked university students whether AI helped them take charge of their studying. [[wang-ai-empowerment-deep-study-2026|Wang (2026)]] found a stronger link between feeling empowered and reporting fewer unnecessary mental demands among students with stronger mastery-approach goals. The link was weaker among those with stronger performance-approach goals. The two surveys measured different outcomes. Feeling engaged and having more attention available for studying are different claims.
 
-[[oby-chatgpt-use-learning-framework-2026|Øby (2026)]] proposes that goals, perceived competence and the mental demands of a task help explain when students use ChatGPT to advance their thinking and when they use it to finish quickly. One useful follow-up question comes from [[expectancy-value-cost-theory|expectancy-value-cost theory]]. Even if the student wants to improve, what would it cost to make another attempt today?
+[[oby-chatgpt-use-learning-framework-2026|Øby (2026)]] proposes that goals, perceived competence and the mental demands of a task help explain when students use ChatGPT to advance their thinking and when they use it to finish quickly. One useful follow-up question comes from [[expectancy-value-theory|expectancy-value theory]]. Even if the student wants to improve, what would it cost to make another attempt today?
 
 Research often leaves the kind of [[motivation|motivation]] unspecified. In a review of 156 AI studies, [[ai-student-motivation-scoping-review-2026|Li et al. (2026)]] found that most used no specific motivational theory. A higher overall motivation score gives little indication of which standard students used to judge success.
 

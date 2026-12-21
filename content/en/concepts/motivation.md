@@ -1,17 +1,17 @@
 ---
 title: Motivation
 created: "2026-08-10T17:38:45-04:00"
-updated: "2026-12-21T01:39:46-05:00"
+updated: "2026-12-21T03:05:21-05:00"
 type: concept
 foundations: [ai-education]
-pedagogy: [motivation, self-determination-theory, student-engagement]
+pedagogy: [motivation, self-determination-theory, student-engagement, help-seeking]
 technology: [affective-computing]
 connected_faqs: [ai-anxiety-wellbeing, asynchronous-online-courses-ai]
 audience: [learners]
 confidence: high
 reviewed_by: [editor]
-connected_concepts: [learners, self-directed-learning, self-determination-theory, student-experience, student-engagement, affective-computing, affective-tutoring, cognitive-offloading, self-regulated-learning, teacher-role, ai-education, framing-ai-use-for-students, social-emotional-learning, reflection, achievement-goal-theory, expectancy-value-cost-theory]
-connected_articles: [wang-ai-personalized-feedback-motivation-2026, mirpour-learning-value-self-efficacy-ai-scales-2026, high-school-genai-acceptance-tam-physics-2026, liu-ai-assistance-reduces-persistence-2026, jansen-argumentative-writing-feedback-receptivity-2026, zohar-bloom-inzlicht-against-frictionless-ai-2026, cui-motivation-roles-metacognitive-genai-2026, lee-wu-gender-motivation-genai-achievement-2026, oby-chatgpt-use-learning-framework-2026, genai-thoughtless-use-self-directed-learning-2026, ai-student-engagement-online-learning-review-2025, chatgpt-perception-online-learning-engagement-2026, genai-student-experiences-uk-he-survey-2026, ai-availability-student-motivation, students-engagement-with-generative-ai-in-academic-learning-a-self-determination, teacher-education-ai-literacy-sdt-2026, scheu-mobile-chatbot-journaling-motivation-2026, framing-5-percent-problem-teachers-persistence, cen-self-efficacy-favorability-2026, guillen-curriculum-genai-teacher-competence-2026, motivation-shape-future-education-ai-switzerland-china, watanabe-dialogue-format-learner-characteristics-2026, student-perceptions-ai-study-productivity-2026, liang-ai-learning-motivation-sdt-2026, wang-goal-setting-ai-engagement-2026, utility-value-intervention-teach-responsibly-genai-2026, genai-writing-program-primary-l2-motivation-engagement, air-scale-motivations-ai-reading-2026, genai-math-relevance-intervention-2026, genai-learning-motivation-meta-analysis-2026, ai-student-motivation-scoping-review-2026, gai-advocacy-practice-art-education-2026, bassner-performance-learning-dissociation-ai-programming-2026, liu-ai-generated-teacher-feedback-writing-motivation-rct-2026, pan-generative-ai-student-motivation-sdt-review-2026, mekheimer-motivation-ethics-trust-efl-2026, motivational-gain-trumping-cognitive-offloading-2026, bewersdorff-ai-interest-cs-stem-2026, fei-chan-dual-pathways-ai-informal-digital-english-2026]
+connected_concepts: [learners, self-directed-learning, self-determination-theory, student-experience, student-engagement, affective-computing, affective-tutoring, cognitive-offloading, self-regulated-learning, teacher-role, ai-education, framing-ai-use-for-students, social-emotional-learning, reflection, achievement-goal-theory, expectancy-value-theory, scaffolding, curriculum-design, help-seeking, desirable-difficulties]
+connected_articles: [wang-ai-personalized-feedback-motivation-2026, mirpour-learning-value-self-efficacy-ai-scales-2026, high-school-genai-acceptance-tam-physics-2026, liu-ai-assistance-reduces-persistence-2026, jansen-argumentative-writing-feedback-receptivity-2026, zohar-bloom-inzlicht-against-frictionless-ai-2026, cui-motivation-roles-metacognitive-genai-2026, lee-wu-gender-motivation-genai-achievement-2026, oby-chatgpt-use-learning-framework-2026, genai-thoughtless-use-self-directed-learning-2026, ai-student-engagement-online-learning-review-2025, chatgpt-perception-online-learning-engagement-2026, genai-student-experiences-uk-he-survey-2026, ai-availability-student-motivation, students-engagement-with-generative-ai-in-academic-learning-a-self-determination, teacher-education-ai-literacy-sdt-2026, scheu-mobile-chatbot-journaling-motivation-2026, framing-5-percent-problem-teachers-persistence, cen-self-efficacy-favorability-2026, guillen-curriculum-genai-teacher-competence-2026, motivation-shape-future-education-ai-switzerland-china, watanabe-dialogue-format-learner-characteristics-2026, student-perceptions-ai-study-productivity-2026, liang-ai-learning-motivation-sdt-2026, wang-goal-setting-ai-engagement-2026, utility-value-intervention-teach-responsibly-genai-2026, genai-writing-program-primary-l2-motivation-engagement, air-scale-motivations-ai-reading-2026, genai-math-relevance-intervention-2026, genai-learning-motivation-meta-analysis-2026, ai-student-motivation-scoping-review-2026, gai-advocacy-practice-art-education-2026, bassner-performance-learning-dissociation-ai-programming-2026, liu-ai-generated-teacher-feedback-writing-motivation-rct-2026, pan-generative-ai-student-motivation-sdt-review-2026, mekheimer-motivation-ethics-trust-efl-2026, motivational-gain-trumping-cognitive-offloading-2026, bewersdorff-ai-interest-cs-stem-2026, fei-chan-dual-pathways-ai-informal-digital-english-2026, fathi-help-seeking-exploring-expectancy-value-2026]
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1214
     role: revision
@@ -52,7 +52,18 @@ Motivation is a foundational construct in education research, and the rise of AI
 
 - **[[lee-wu-gender-motivation-genai-achievement-2026|Lee & Wu]]** show gender and motivation drive differential engagement with GenAI, with distinct [[learning-gains|achievement]] trajectories.
 
-When a student asks for the answer, try two questions. “What would doing this well look like to you?” gets at the standard the student is using, a distinction central to [[achievement-goal-theory|achievement goal theory]]. “What would you have to give up to work it out?” brings out the cost in [[expectancy-value-cost-theory|expectancy-value-cost theory]].
+## Why would a motivated student ask AI to finish the work?
+
+A student wants to do well in chemistry and is confident about the calculations. The lab report is due after a closing shift at work. When the student asks a chatbot to write the discussion, would a reminder about the value of chemistry change the decision?
+
+In a survey of STEM undergraduates, students who rated both the value and the costs of their coursework moderately high reported the most AI use for quick completion. Those with high expectations and value and low costs reported the most use for understanding ([[fathi-help-seeking-exploring-expectancy-value-2026|Fathi et al., 2026]]). The survey cannot tell us why an individual student made a particular choice.
+
+Try two questions before deciding how to respond.
+
+- **“What would doing this well look like to you?”** [[achievement-goal-theory|Achievement goal theory]] suggests listening for the difference between wanting to explain a puzzling result and worrying about looking incompetent. A private draft can make [[help-seeking|asking for help]] less embarrassing.
+- **“What would you have to give up to do it?”** [[expectancy-value-theory|Expectancy-value theory]] gives the costs of participation a place alongside the benefits. If time is the obstacle, let students start the interpretation in the lab while they still have their measurements and a partner to question them.
+
+Keep the part that makes the effort worthwhile. Explaining an unexpected result can be a [[desirable-difficulties|desirable difficulty]]. Reentering the same data in three places uses time the student could spend on that explanation.
 
 ## Key research themes
 

@@ -1,7 +1,7 @@
 ---
 title: "The relationship between LLM usage and critical thinking among college students: the mediating role of task assessment"
 created: "2026-11-25T09:16:00-05:00"
-updated: "2026-12-21T01:39:46-05:00"
+updated: "2026-12-21T03:05:21-05:00"
 published: "2026-11-24"
 type: article
 authors: ["Tao Qu", "Ruizhe Chen"]
@@ -9,7 +9,7 @@ venue: "Frontiers in Psychology, 17"
 doi: "10.3389/fpsyg.2026.1993114"
 evidence_context: educational
 foundations: [critical-thinking, cognitive-offloading]
-pedagogy: [self-regulated-learning, motivation, student-ai-interaction, expectancy-value-cost-theory]
+pedagogy: [self-regulated-learning, motivation, student-ai-interaction, expectancy-value-theory]
 technology: [llm, generative-ai]
 assessment: [self-report-measures]
 methods: [quantitative-research]
@@ -33,7 +33,7 @@ source_depth: full text
 verified: [citation, numbers]
 ---
 
-> **Synthesis:** Qu and Chen (2026) surveyed 517 [[higher-ed|college]] students in China about how they used [[llm|large language models]]. Students who sought explanations reported higher [[expectancy-value-cost-theory|task value]], which in turn was associated with more [[critical-thinking|critical thinking]]. Asking AI to produce the work was associated with higher perceived cost and had no clear overall relationship with critical thinking. The survey cannot establish which came first.
+> **Synthesis:** Qu and Chen (2026) surveyed 517 [[higher-ed|college]] students in China about how they used [[llm|large language models]]. Students who sought explanations reported higher [[expectancy-value-theory|task value]], which in turn was associated with more [[critical-thinking|critical thinking]]. Asking AI to produce the work was associated with higher perceived cost and had no clear overall relationship with critical thinking. The survey cannot establish which came first.
 
 ## Key Findings
 1. **Explanatory use was associated with critical thinking, directly and through task value.** Task value carried more than half of the total association, which was substantial in a cross-sectional model.

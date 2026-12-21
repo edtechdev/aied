@@ -2,7 +2,7 @@
 title: "Modeling high school students' acceptance of GenAI for physics learning via an extended technology acceptance model: Disciplinary beliefs as a distal antecedent"
 doi: "10.1103/62m6-lkh7"
 created: "2026-10-23T08:02:36-04:00"
-updated: "2026-12-21T01:39:46-05:00"
+updated: "2026-12-21T03:05:21-05:00"
 type: article
 sources: ['raw/papers/10.1103_62m6-lkh7.md']
 confidence: medium
@@ -12,7 +12,7 @@ discipline: [physics education]
 level: [secondary, k 12]
 audience: [instructors, researchers]
 technology: [generative-ai, technology-acceptance-model]
-pedagogy: [motivation, self-efficacy, expectancy-value-cost-theory]
+pedagogy: [motivation, self-efficacy, expectancy-value-theory]
 contributors: [editor]
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
@@ -25,7 +25,7 @@ ai_assist:
     agent: "Codex"
 ---
 
-> **Synthesis:** Xue et al. (2026) asked 340 students in a Chinese high school about their willingness to use [[generative-ai|generative AI]] for [[physics-education|physics]]. They combined [[expectancy-value-cost-theory|expectancy-value theory]] with the [[technology-acceptance-model|technology acceptance model]] to examine how [[motivation|motivation]] to study physics related to perceptions of DeepSeek. Students who saw more value in physics tended to see more use for the tool. Those who expected to succeed in physics tended to see it as easier to use. Higher perceived costs were associated with lower ease of use and less favorable attitudes. The study measured intentions and beliefs about the tool.
+> **Synthesis:** Xue et al. (2026) asked 340 students in a Chinese high school about their willingness to use [[generative-ai|generative AI]] for [[physics-education|physics]]. They combined [[expectancy-value-theory|expectancy-value theory]] with the [[technology-acceptance-model|technology acceptance model]] to examine how [[motivation|motivation]] to study physics related to perceptions of DeepSeek. Students who saw more value in physics tended to see more use for the tool. Those who expected to succeed in physics tended to see it as easier to use. Higher perceived costs were associated with lower ease of use and less favorable attitudes. The study measured intentions and beliefs about the tool.
 
 ## Key Findings
 1. **Subject-specific beliefs predict the technology perceptions, not just the intention.** Expectancy for success in physics predicts perceived ease of use, utility value predicts perceived usefulness, and intrinsic value predicts attitude, all significantly.
@@ -37,7 +37,7 @@ ai_assist:
 
 ## The model that was tested
 
-The design is a nine-construct SEM estimated in [[quantitative-research|lavaan]] with maximum likelihood: four TAM constructs (perceived usefulness, perceived ease of use, attitude, behavioral intention) and five [[expectancy-value-cost-theory|expectancy-value constructs]] (expectancy for success, intrinsic value, attainment value, utility value, perceived cost). Sixteen hypotheses were specified before estimation, with four nested models compared afterwards — pure TAM, then expectancy, then the three task values, then cost.
+The design is a nine-construct SEM estimated in [[quantitative-research|lavaan]] with maximum likelihood: four TAM constructs (perceived usefulness, perceived ease of use, attitude, behavioral intention) and five [[expectancy-value-theory|expectancy-value constructs]] (expectancy for success, intrinsic value, attainment value, utility value, perceived cost). Sixteen hypotheses were specified before estimation, with four nested models compared afterwards — pure TAM, then expectancy, then the three task values, then cost.
 
 The sample is 340 valid questionnaires from 351 distributed (a 96.9% effective response rate) among Grade 10 students at one public, nonelite, nonspecialized high school in Hangzhou, drawn as eight of the sixteen [[k-12|Grade 10]] classes because their physics [[teacher-role|teacher]] had integrated DeepSeek into at least one instructional unit. The instrument is anchored on DeepSeek throughout rather than on "generative AI" as a category — the authors' argument being that students should evaluate a tool they have actually used — translated into Chinese and back-translated using Brislin's protocol. Reliabilities run from 0.77 to 0.83 across the nine scales.
 

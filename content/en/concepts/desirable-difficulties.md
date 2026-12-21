@@ -2,10 +2,10 @@
 connected_resources: [agentic-builds]
 title: Desirable Difficulties
 created: "2026-07-28T10:44:35-04:00"
-updated: "2026-12-20T12:52:00-05:00"
+updated: "2026-12-21T03:05:21-05:00"
 type: concept
 foundations: [cognitive-offloading]
-pedagogy: [cognitive-psychology, desirable-difficulties, learning-theories, metacognition, scaffolding, self-regulated-learning]
+pedagogy: [cognitive-psychology, desirable-difficulties, learning-theories, metacognition, scaffolding, self-regulated-learning, prerequisite-skills, expectancy-value-theory]
 connected_faqs: [reducing-over-reliance, study-with-ai]
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
@@ -25,10 +25,14 @@ ai_assist:
     role: revision
     date: "2026-12-16"
     agent: hermes-agent
+  - model: "openai/gpt-6"
+    role: revision
+    date: "2026-12-21"
+    agent: "Codex"
 confidence: high
 reviewed_by: [editor]
-connected_concepts: [pedagogical-patterns, learning-by-teaching, self-regulated-learning, automation-bias, metacognition, transfer-of-learning, scaffolding, learning-gains, cognitive-offloading, ai-misuse-learning-harm, reducing-ai-misuse, affective-computing, active-learning, constructivist, motivation, learning-theories, productive-failure, retrieval-spacing-interleaving]
-connected_articles: [barcaui-chatgpt-cognitive-crutch-knowledge-retention-2025, zohar-bloom-inzlicht-against-frictionless-ai-2026, agentic-ai-pedagogical-best-practice-2026, structured-llm-feedback-programming, generative-ai-reduced-study-time-math, curiobot-llm-tutoring-exploratory-learning, rethinking-scaffolding-llm-tutors, knowloop-confusion-to-consolidation-2026, generative-refusal-ai-tools-for-thought, sequenced-ai-feedback-learning, critical-thinking-genai-scaffolding, epistemic-emotions-collaborative-problem-solving, young-people-learning-generative-ai-rapid-review-2026, zhang-tutormoments-2026, kim-ai-productive-failure-adult-2026, puech-pedagogical-steering-llm-productive-failure-2025, wang-safety-gap-productive-struggle-2026, rhaimi-productivemath-2025, making-ai-annoying-constrained-writing-2026, rachatasumrit-example-problem-ratio-2026, skill-sustaining-reliance-reflective-ai-engagement-2026, structured-reflection-ai-explanatory-feedback-2026, stromberg-generative-ai-learning-penalty-secondary-2026, yusuf-genai-expertise-reversal-cognitive-load-2026, shu-measuring-optimal-challenge-language-tutoring-2026]
+connected_concepts: [pedagogical-patterns, learning-by-teaching, self-regulated-learning, automation-bias, metacognition, transfer-of-learning, scaffolding, learning-gains, cognitive-offloading, ai-misuse-learning-harm, reducing-ai-misuse, affective-computing, active-learning, constructivist, motivation, learning-theories, productive-failure, retrieval-spacing-interleaving, prerequisite-skills, expectancy-value-theory]
+connected_articles: [barcaui-chatgpt-cognitive-crutch-knowledge-retention-2025, zohar-bloom-inzlicht-against-frictionless-ai-2026, agentic-ai-pedagogical-best-practice-2026, structured-llm-feedback-programming, generative-ai-reduced-study-time-math, curiobot-llm-tutoring-exploratory-learning, rethinking-scaffolding-llm-tutors, knowloop-confusion-to-consolidation-2026, generative-refusal-ai-tools-for-thought, sequenced-ai-feedback-learning, critical-thinking-genai-scaffolding, epistemic-emotions-collaborative-problem-solving, young-people-learning-generative-ai-rapid-review-2026, zhang-tutormoments-2026, kim-ai-productive-failure-adult-2026, puech-pedagogical-steering-llm-productive-failure-2025, wang-safety-gap-productive-struggle-2026, rhaimi-productivemath-2025, making-ai-annoying-constrained-writing-2026, rachatasumrit-example-problem-ratio-2026, skill-sustaining-reliance-reflective-ai-engagement-2026, structured-reflection-ai-explanatory-feedback-2026, stromberg-generative-ai-learning-penalty-secondary-2026, yusuf-genai-expertise-reversal-cognitive-load-2026, shu-measuring-optimal-challenge-language-tutoring-2026, generative-ai-guardrails-harm-learning]
 ---
 
 > **Desirable difficulties** — the finding (Bjork) that harder, effortful retrieval conditions — spacing, [[retrieval-spacing-interleaving|retrieval practice]], interleaving, and generation — improve long-term learning more than easier, massed conditions — is the theoretical counterweight to AI that smooths away [[cognitive-offloading|cognitive work]]. In the AI era the principle warns that tools which eliminate productive struggle may raise immediate performance while undercutting durable learning. **Desirable difficulties, cognitive friction, and productive friction are used as overlapping synonyms** for this intentional effort: they are treated as the same core idea viewed from different fields, with the nuances between the labels spelled out in the section below. Closely allied concepts — **confusion**, and **productive struggle** — mark the zone where this effortful processing is expected (and desirable) to occur.
@@ -95,12 +99,22 @@ The central tension for AI-supported learning is that [[generative-ai|generative
 
 - **The cost also arrives late.** A difference-in-differences panel of 26,811 Chinese [[secondary-education|secondary]] students found homework scores up 18% and completion time down 30% while [[summative-assessment|closed-book exam]] scores fell 20% within six months. Entrance-exam scores fell 18% (Gaokao) and 24% (Zhongkao), with the full penalty emerging only after about two years ([[stromberg-generative-ai-learning-penalty-secondary-2026|Strömberg, Lei & Wu, 2026*]]). A delay measured in weeks can show the direction of the trade-off but not its size.
 
-- **Same model, two guardrails, opposite outcomes:** students given unrestricted GPT-4 used it as a crutch and performed worse than controls once it was removed, while students given a guardrailed tutor performed like controls — friction, not the model, decided whether the tool helped ([[young-people-learning-generative-ai-rapid-review-2026|Arthars et al. (2026)]]).
+- **What happens when help ends?** Students using a general AI assistant outperformed controls during math practice and scored lower on the later unaided exam. A tutor with teacher-designed hints largely avoided that decline ([[generative-ai-guardrails-harm-learning|Bastani et al., 2025]]). The two versions differed in several ways, so the experiment cannot isolate the effect of effort alone.
 - **Designing struggle back in.** Instructional designs can deliberately preserve productive processing: draft-first routines, hint-not-answer tutoring, delayed feedback, and teach-back/explanation protocols. These are the concrete scaffolds explored under [[reducing-ai-misuse|reducing AI misuse]] and [[structured-llm-feedback-programming|Mihaylova et al. (2026)]]. A 2026 conceptual extension ([[friction-paradox-generative-ai-education-abroad-2026|Gupta]]) pushes the same logic beyond structured academic tasks to difficulty inside relational encounters. In education abroad it argues the educational question is not how much generative AI is present but which difficulties it dissolves, and proposes a *mediation gradient* that orders uses by the interpretive [[agency|agency]] transferred to the system rather than by volume of use.
 
 **Guidance that helps novices can harm experts.** Across four eight-week experiments with Year 3 computer-science students, GenAI support cut extraneous load and lifted independent programming performance for lower-expertise learners while producing smaller gains for higher-expertise ones, and detailed guidance produced a crossover expertise reversal — raising extraneous load and weakening performance among the more knowledgeable ([[yusuf-genai-expertise-reversal-cognitive-load-2026|Yusuf et al., 2026]]). Desirable difficulty is therefore not uniform: its value depends on whether the support remains cognitively necessary for the learner.
 
 **The inverted U and the effort paradox.** [[zohar-bloom-inzlicht-against-frictionless-ai-2026|Zohar, Bloom, and Inzlicht (2026)]] supply the sharpest recent statement of why AI's friction-removal is not automatically good. They distinguish AI from earlier labor-saving [[ai-technologies|technologies]] on two grounds. It targets intellectual and creative work rather than physical or clerical work, and its friction removal is *extreme*. Prior technologies eliminated excess friction, "tedious or insurmountable obstacles that offer little benefit for learning or meaning". A [[conversational-ai|chatbot]], by contrast, lets a learner move from ideation to evaluation "without exerting meaningful effort, without questioning the output, and without engaging the cognitive processes that foster ownership, retention, or critical thought". Their organizing claim is that the effort–meaning relationship is curvilinear: moderate friction enhances meaning and motivation while excessive friction overwhelms, so AI's risk is overshooting into too little friction rather than excess. Two consequences matter pedagogically — effort is itself a trainable skill (rewarding process rather than product increases the tendency to strive and persevere), and the motivational benefits of effort erode in exactly the domains where AI substitutes for it, producing a cycle of increasing dependence ([[cognitive-offloading|cognitive offloading]], [[motivation|motivation]]).
+
+## Which effort is worth keeping?
+
+A [[young-people-learning-generative-ai-rapid-review-2026|review of research in schools]] distinguishes tasks where AI removes a peripheral barrier from those where it performs the very operation students are learning.
+
+Suppose students ask AI to make flashcards from lecture notes. If the goal is [[retrieval-spacing-interleaving|retrieval practice]], let the tool prepare questions and keep the answers hidden until students try to recall them. If the goal is identifying the central ideas in a reading, choosing what belongs on each card is itself a [[prerequisite-skills|skill students need to practice]].
+
+Try changing one part of the routine. Have students choose three ideas and draft a question about each. Let AI suggest a missing idea. Ask students which card they would replace and why. A few days later, give them a new passage and see whether they can identify its central ideas without suggestions.
+
+[[expectancy-value-theory|Expectancy-value theory]] helps explain why a useful challenge can still feel too costly. If the exercise takes too long, remove formatting work first. If students repeatedly guess, offer [[scaffolding|a hint or example]] and give them another chance. Use later performance to judge the benefit of the extra effort.
 
 ## Implications for Practice
 

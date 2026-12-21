@@ -1,20 +1,20 @@
 ---
 title: Evaluative Judgment
 created: "2026-09-10T05:58:00-04:00"
-updated: "2026-12-21T01:39:46-05:00"
+updated: "2026-12-21T03:05:21-05:00"
 connected_podcasts: [photo-at-the-finish-line]
 connected_videos: [authentic-assessment-ai]
 type: concept
-foundations: [critical-thinking]
-pedagogy: [metacognition, self-regulated-learning]
+foundations: [critical-thinking, cognitive-surrender]
+pedagogy: [metacognition, self-regulated-learning, prior-knowledge]
 assessment: [assessment-validity, feedback, formative-assessment, academic-integrity]
 audience: [instructors, learners, assessment designers]
 level: [higher ed]
 confidence: high
 reviewed_by: [editor]
 connected_faqs: [ai-feedback-at-scale]
-connected_concepts: [pedagogical-patterns, ai-education, assessment-validity, feedback, feedback-literacy, formative-assessment, self-assessment, authentic-assessment, academic-integrity, self-regulated-learning, metacognition, critical-thinking, assessment, ai-detection, agency, higher-ed, prerequisite-skills]
-connected_articles: [ahman-thoren-processes-of-patterning-ai-literacy-2026, ai-internal-feedback-evaluative-judgments, ai-written-admissions-essays-penalized-2026, austin-ai-agents-assignment-redesign-2026, authentic-assessments-generative-ai-pilot-2026, beyond-detection-authentic-assessment-ai-2025, chatgpt-peer-feedback-evaluative-judgement-2025, coauthorship-integrity-reconceptualizing-assessment-validity-for-the-age-of-gene, du-yuan-epistemic-dependence-2026, elkington-human-centred-assessment-value-2026, fang-human-ai-collaboration-patterns-instructional-design-2026, genai-feedback-design-multisite-experiment, hadra-ai-detector-accuracy-efl-2026, judgment-centred-software-engineering-education-2026, learner-centered-feedback-ai, mohamed-temimi-assessment-imperfect-information-disclosure-2026, munoz-misconduct-allegation-evidence-2026, obyrne-co-constructing-ai-boundaries-agency-judgment-2026, pairr-ai-peer-review-2025, rethinking-ai-writing-feedback-literacy, sharma-judgment-visible-genai-assessment-2026, student-perspectives-ai-writing-grading-2026, teichmann-detecting-undetectable-misconduct-2026, valiassist-programming-feedback-validation-by-demonstration-2026, wright-transcription-not-generation-2026, wu-lam-genai-writing-assessment-professors-2026, yan-accountable-judgement-language-assessment-2026, yu-verification-without-criteria-2026, zhan-boud-dawson-genai-feedback-engagement, zhan-boud-du-authentic-assessment-scoping-review-2025, zhang-teachers-judge-creativity-genai-2026, wood-learning-orchestration-genai-2026, khamenehei-cognitive-debt-deskilling-critical-thinking-2026, ban-genai-suggestion-conflict-teacher-judgment-2026, ngoveni-responsible-genai-assessment-odl-2026]
+connected_concepts: [pedagogical-patterns, ai-education, assessment-validity, feedback, feedback-literacy, formative-assessment, self-assessment, authentic-assessment, academic-integrity, self-regulated-learning, metacognition, critical-thinking, assessment, ai-detection, agency, higher-ed, prerequisite-skills, cognitive-surrender, prior-knowledge, cognitive-offloading, scaffolding]
+connected_articles: [ahman-thoren-processes-of-patterning-ai-literacy-2026, ai-internal-feedback-evaluative-judgments, ai-written-admissions-essays-penalized-2026, austin-ai-agents-assignment-redesign-2026, authentic-assessments-generative-ai-pilot-2026, beyond-detection-authentic-assessment-ai-2025, chatgpt-peer-feedback-evaluative-judgement-2025, coauthorship-integrity-reconceptualizing-assessment-validity-for-the-age-of-gene, du-yuan-epistemic-dependence-2026, elkington-human-centred-assessment-value-2026, fang-human-ai-collaboration-patterns-instructional-design-2026, genai-feedback-design-multisite-experiment, hadra-ai-detector-accuracy-efl-2026, judgment-centred-software-engineering-education-2026, learner-centered-feedback-ai, mohamed-temimi-assessment-imperfect-information-disclosure-2026, munoz-misconduct-allegation-evidence-2026, obyrne-co-constructing-ai-boundaries-agency-judgment-2026, pairr-ai-peer-review-2025, rethinking-ai-writing-feedback-literacy, sharma-judgment-visible-genai-assessment-2026, student-perspectives-ai-writing-grading-2026, teichmann-detecting-undetectable-misconduct-2026, valiassist-programming-feedback-validation-by-demonstration-2026, wright-transcription-not-generation-2026, wu-lam-genai-writing-assessment-professors-2026, yan-accountable-judgement-language-assessment-2026, yu-verification-without-criteria-2026, zhan-boud-dawson-genai-feedback-engagement, zhan-boud-du-authentic-assessment-scoping-review-2025, zhang-teachers-judge-creativity-genai-2026, wood-learning-orchestration-genai-2026, khamenehei-cognitive-debt-deskilling-critical-thinking-2026, ban-genai-suggestion-conflict-teacher-judgment-2026, ngoveni-responsible-genai-assessment-odl-2026, valenzuela-ibarra-bottleneck-skills-curricular-design-2026]
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1214
     role: revision
@@ -51,11 +51,22 @@ ai_assist:
 
 ## Introduction
 
-Assessments that ask students to produce work presume they can tell good work from poor work, first in others and eventually in their own. That presumption is no longer reliable: when [[generative-ai|generative AI]] can generate competent prose, code, and analysis on demand, the ability to *produce* a product is a weak signal of learning, while the ability to *judge* a product is a strong one. Evaluative judgment names that ability, and assessment scholarship keeps arriving at it when asking what remains assessable and worth assessing. It sits where [[feedback|feedback]], [[formative-assessment|formative assessment]], and [[self-regulated-learning|self-regulated learning]] meet, because judgment is developed by comparing work against standards and acting on the difference, and it is what makes genuinely [[critical-thinking|critical]] [[student-engagement|engagement]] with AI output possible rather than aspirational.
+When students submit a polished analysis with help from [[generative-ai|generative AI]], ask them to identify its weakest claim and explain what would improve it. The explanation gives you evidence about their judgment. You may need a different task to find out whether they could produce the analysis themselves.
+
+Judgment develops as students compare work against standards and act on [[feedback|feedback]]. That makes it a central part of [[formative-assessment|formative assessment]] and [[self-regulated-learning|self-regulated learning]]. A useful sign of [[critical-thinking|critical]] [[student-engagement|engagement]] is a revision the student can justify with evidence.
 
 [[xu-recentering-humans-ai-assisted-writing-scoring-2026|Xu, Lu, and Abdi (2026)]] argue from a twelve-study scoping review that AI writing scores reproduce a narrow construct: they track checkable surface features and under-weight organization, coherence and argument, which are the dimensions a judgment of [[writing-education|writing quality]] turns on.
 
-A student can verify a proposed solution by substituting it into an equation. That gives you evidence about checking. If solving the equation independently is a [[prerequisite-skills|prerequisite skill]] for the next lesson, give the student a second equation without a proposed solution.
+## What skill does the check exercise?
+
+Try asking a student to check two different claims about the same study.
+
+- **“The tutoring program caused higher scores.”** To check the claim, the student must examine how students entered the program, identify plausible alternative explanations and decide what the design supports. If judging causal claims is the target, a careful check exercises that skill.
+- **“The average score was 82.”** A student can confirm the number by finding it in the results table. If the target is calculating a weighted average from several groups, the lookup leaves that skill untested.
+
+[[valenzuela-ibarra-bottleneck-skills-curricular-design-2026|Valenzuela-Ibarra (2026)]] proposes looking for [[prerequisite-skills|prerequisite skills]] that learners can bypass even when they check a supplied result competently. Ask students to show the check, then give them a fresh task that requires any missing operation.
+
+A different problem arises when the AI supplies the criteria, applies them and declares its own work satisfactory. To check for [[cognitive-surrender|cognitive surrender]], ask which criterion the student would change and why. Give students who lack the necessary [[prior-knowledge|prior knowledge]] contrasting examples to judge together first.
 
 ## What the construct is
 

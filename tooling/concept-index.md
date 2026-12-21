@@ -93,7 +93,7 @@ Canonical reference for inline `[[slug]]` linking. Generated from
 - **`distributed-cognition`** — Distributed Cognition — phrases: distributed cognition; distributed intelligence; extended cognition
 - **`embodied-learning`** — Embodied Learning — phrases: body-based learning; embodied; embodied cognition; embodied learning; embodiment; gesture-based learning
 - **`executive-function`** — Executive Function — phrases: cognitive control; executive control; executive dysfunction; executive function; executive functioning; executive functions; inhibitory control; task switching
-- **`expectancy-value-cost-theory`** — Expectancy-Value-Cost Theory — phrases: expectancy-value-cost theory; expectancy-value theory; expectancy-value-cost model; situated expectancy-value theory; expectancy for success; task value; perceived cost
+- **`expectancy-value-theory`** — Expectancy-Value Theory — phrases: expectancy-value theory; expectancy-value-cost theory; expectancy-value-cost model; situated expectancy-value theory; expectancy for success; task value; perceived cost
 - **`icap-framework`** — ICAP Framework — phrases: icap; ICAP framework; interactive-constructive-active-passive
 - **`learning-theories`** — Learning Theories — phrases: learning science; learning theories; learning theory; theories of learning
 - **`metacognition`** — Metacognition — phrases: meta-cognition; meta-cognitive; metacognition; metacognitive; self-monitoring
@@ -394,6 +394,7 @@ Canonical reference for inline `[[slug]]` linking. Generated from
 - `dual-process-theory` → **`critical-thinking`**
 - `engagement-metrics` → **`student-engagement`**
 - `evaluative-judgement` → **`evaluative-judgment`**
+- `expectancy-value-cost-theory` → **`expectancy-value-theory`**
 - `faculty-development` → **`educational-development`**
 - `feedback-loop` → **`feedback`**
 - `gamification` → **`game-based-learning`**

@@ -2,7 +2,7 @@
 title: "AI and student motivation: A scoping review"
 doi: "10.1080/15391523.2026.2672515"
 created: "2026-10-01T19:33:00-04:00"
-updated: "2026-12-21T01:39:46-05:00"
+updated: "2026-12-21T03:05:21-05:00"
 type: article
 sources: ['raw/papers/10.1080_15391523.2026.2672515.md']
 confidence: high
@@ -10,7 +10,7 @@ page_kind: [synthesis]
 research_method: [literature review]
 level: [higher ed]
 audience: [researchers, instructors, faculty developers]
-pedagogy: [motivation, self-efficacy, expectancy-value-cost-theory, achievement-goal-theory]
+pedagogy: [motivation, self-efficacy, expectancy-value-theory, achievement-goal-theory]
 technology: [generative-ai, llm]
 methods: [meta-analysis-systematic-review, quantitative-research]
 foundations: [ai-education, theories-and-frameworks, limitations-in-aied-research]
@@ -46,7 +46,7 @@ source_depth: full text
 
 ## What the gaps mean
 
-The review's five findings are diagnostic rather than descriptive. A field studying motivation with a generalized construct cannot say *which* motivation AI affects — intrinsic or extrinsic, autonomous or controlled, self-efficacy or interest — and without that, effects cannot be predicted or designed for. The theoretical gap compounds it: motivation research has mature frameworks ([[self-determination-theory|self-determination]], [[expectancy-value-cost-theory|expectancy-value]], [[achievement-goal-theory|achievement goal]]) that specify mechanisms, and a study measuring "motivation" without one has no account of why an AI tool would change it. The concentration in one national context is a third limit, because motivation is partly cultural, and assessment systems, [[teacher-role|teacher]]-student relations, and [[curriculum-design|curriculum]] emphases shape how students take up AI. The authors note that in systems dominated by standardized testing, AI may reinforce performance goals, while in more inquiry-oriented systems it might support autonomy and mastery.
+The review's five findings are diagnostic rather than descriptive. A field studying motivation with a generalized construct cannot say *which* motivation AI affects — intrinsic or extrinsic, autonomous or controlled, self-efficacy or interest — and without that, effects cannot be predicted or designed for. The theoretical gap compounds it: motivation research has mature frameworks ([[self-determination-theory|self-determination]], [[expectancy-value-theory|expectancy-value]], [[achievement-goal-theory|achievement goal]]) that specify mechanisms, and a study measuring "motivation" without one has no account of why an AI tool would change it. The concentration in one national context is a third limit, because motivation is partly cultural, and assessment systems, [[teacher-role|teacher]]-student relations, and [[curriculum-design|curriculum]] emphases shape how students take up AI. The authors note that in systems dominated by standardized testing, AI may reinforce performance goals, while in more inquiry-oriented systems it might support autonomy and mastery.
 
 ## What this means for practice
 

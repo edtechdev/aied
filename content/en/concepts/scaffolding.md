@@ -2,18 +2,18 @@
 connected_resources: [onmicro-ai]
 title: Scaffolding
 created: "2026-08-09T10:44:35-04:00"
-updated: "2026-12-21T01:39:46-05:00"
+updated: "2026-12-21T03:05:21-05:00"
 source_updated: "2026-12-09T13:50:00-05:00"
 connected_faqs: [designing-ai-into-learning, developing-ai-tutor, asynchronous-online-courses-ai, when-should-an-ai-tutor-help]
 type: concept
 foundations: [ai-literacy, cognitive-offloading]
-pedagogy: [metacognition, sociocultural-learning, socratic-method]
+pedagogy: [metacognition, sociocultural-learning, socratic-method, help-seeking]
 technology: [intelligent-tutoring]
-assessment: [feedback]
+assessment: [feedback, evaluative-judgment]
 confidence: high
 reviewed_by: [editor]
-connected_concepts: [pedagogical-patterns, problem-based-learning, learning-by-teaching, sociocultural-learning, cognitive-offloading, feedback, ai-literacy, intelligent-tutoring, socratic-method, metacognition, adaptive-learning, learning-design, help-seeking, teacher-role, pedagogy, agentic-ai, productive-failure, cognitive-apprenticeship]
-connected_articles: [agentic-ai-pedagogical-best-practice-2026, ai-integration-instructional-design-collaboratory-2026, ai-literacy-tool-design-programming-education-2026, ai-standardized-patient-scaffolding-medical-2026, ai-supported-experimental-design-chemistry-2026, assistance-dilemma-rl-tutoring-2026, bondurant-shaughnessy-ai-pedagogies-practice-2026, brcic-effortless-trap-productive-struggle-2026, chen-automated-scoring-interpreting-self-regulated-learning-2026, concept-catalyst-engineering-scaffolds, correct-answer-trap-ai-tutor, critical-thinking-genai-scaffolding, cruz-structured-ai-tutoring-computer-architecture-2026, englmeier-ai-scaffolding-self-paced-learning-2025, etq-ai-conversational-teacher-training-2026, genai-cognitive-scaffold-geometric-reasoning-2026, guided-ai-tutor-impasse-resolution-2026, guided-llm-scaffolding-independent-learning, kim-ai-productive-failure-adult-2026, kozachek-orchestrating-scaffolding-agents-2026, kumar-genai-computing-education-systematic-review-2026, making-ai-tutoring-productive-mastery-math-2026, niu-genai-children-creative-thinking-cognitive-development-review-2026, preferred-scaffolding-ai-mathematical-modeling, preservice-teacher-agency-genai-design-learning-2026, puech-pedagogical-steering-llm-productive-failure-2025, rethinking-scaffolding-llm-tutors, scaffolding-critical-engagement-genai-minority-students, scaffolding-systematic-reviews-2026, scan-framework-task-assignment-generative-ai-2025, stone-gpt5-kinematics-sensemaking-2026, structured-genai-training-physics-problem-solving-rct-2026, substitution-to-scaffolding-ai-harm-cycle-2026, vega-baudrit-genai-university-chemistry-education-review-2026, veriforge-narrative-drafting-scaffolding-2026, wang-chatgpt-comments-video-learning-scaffolding-2026, yu-verification-without-criteria-2026, zhang-tutormoments-2026, zhu-adaptive-teaching-assistance-genai-big-data-2026, fan-human-first-scaffolding-diagnostic-2026, liu-xin-cai-genai-self-explanation-2026, saxena-scaffolding-questioning-mathematics-2026, wang-genai-chatbots-language-education-domain-comparison-2026, genai-chatbots-audience-awareness-writing-2027, liu-metaclass-metacognitive-coaching-srl-2026, pal-dice-intervention-necessity-tutoring-2026, melanou-scaffolded-genai-tutor-learning-processes-2026, yun-structured-genai-scaffolding-project-based-2026]
+connected_concepts: [pedagogical-patterns, problem-based-learning, learning-by-teaching, sociocultural-learning, cognitive-offloading, feedback, ai-literacy, intelligent-tutoring, socratic-method, metacognition, adaptive-learning, learning-design, help-seeking, teacher-role, pedagogy, agentic-ai, productive-failure, cognitive-apprenticeship, evaluative-judgment, desirable-difficulties, prior-knowledge]
+connected_articles: [agentic-ai-pedagogical-best-practice-2026, ai-integration-instructional-design-collaboratory-2026, ai-literacy-tool-design-programming-education-2026, ai-standardized-patient-scaffolding-medical-2026, ai-supported-experimental-design-chemistry-2026, assistance-dilemma-rl-tutoring-2026, bondurant-shaughnessy-ai-pedagogies-practice-2026, brcic-effortless-trap-productive-struggle-2026, chen-automated-scoring-interpreting-self-regulated-learning-2026, concept-catalyst-engineering-scaffolds, correct-answer-trap-ai-tutor, critical-thinking-genai-scaffolding, cruz-structured-ai-tutoring-computer-architecture-2026, englmeier-ai-scaffolding-self-paced-learning-2025, etq-ai-conversational-teacher-training-2026, genai-cognitive-scaffold-geometric-reasoning-2026, guided-ai-tutor-impasse-resolution-2026, guided-llm-scaffolding-independent-learning, kim-ai-productive-failure-adult-2026, kozachek-orchestrating-scaffolding-agents-2026, kumar-genai-computing-education-systematic-review-2026, making-ai-tutoring-productive-mastery-math-2026, niu-genai-children-creative-thinking-cognitive-development-review-2026, preferred-scaffolding-ai-mathematical-modeling, preservice-teacher-agency-genai-design-learning-2026, puech-pedagogical-steering-llm-productive-failure-2025, rethinking-scaffolding-llm-tutors, scaffolding-critical-engagement-genai-minority-students, scaffolding-systematic-reviews-2026, scan-framework-task-assignment-generative-ai-2025, stone-gpt5-kinematics-sensemaking-2026, structured-genai-training-physics-problem-solving-rct-2026, substitution-to-scaffolding-ai-harm-cycle-2026, vega-baudrit-genai-university-chemistry-education-review-2026, veriforge-narrative-drafting-scaffolding-2026, wang-chatgpt-comments-video-learning-scaffolding-2026, yu-verification-without-criteria-2026, zhang-tutormoments-2026, zhu-adaptive-teaching-assistance-genai-big-data-2026, fan-human-first-scaffolding-diagnostic-2026, liu-xin-cai-genai-self-explanation-2026, saxena-scaffolding-questioning-mathematics-2026, wang-genai-chatbots-language-education-domain-comparison-2026, genai-chatbots-audience-awareness-writing-2027, liu-metaclass-metacognitive-coaching-srl-2026, pal-dice-intervention-necessity-tutoring-2026, melanou-scaffolded-genai-tutor-learning-processes-2026, yun-structured-genai-scaffolding-project-based-2026, faraon-learning-cannot-be-delegated-genai-2026]
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
     role: revision
@@ -51,6 +51,7 @@ ai_assist:
     role: revision
     date: "2026-12-21"
     agent: "Codex"
+ethics: [accessibility]
 ---
 
 > **Scaffolding** — structured support that helps [[learners|learners]] accomplish tasks they cannot yet complete independently, with support fading as competence grows. In [[ai-education|AI education]], scaffolding is the primary design principle for ensuring AI tools support learning rather than replace it.
@@ -65,6 +66,19 @@ ai_assist:
 - Set a goal before reading: pick a task you teach, and sketch what a hint looks like that preserves the learner's effort versus an answer that removes it. How will you know your hints are in the productive-struggle zone?
 
 ## Introduction
+
+### When should the learner take over?
+
+Consider a student learning to connect a quotation to a claim. Each draft looks stronger after AI feedback. Who is deciding why the quotation belongs there?
+
+In a proposed framework for gradually reducing delegation, [[faraon-learning-cannot-be-delegated-genai-2026|Faraon (2026)]] distinguishes having AI perform a step, propose options and prompt the learner. The instructor can change the level of help for one decision while leaving other supports in place.
+
+1. **Demonstrate.** Model how to identify the words in a quotation that support a claim. Think aloud about why a second quotation falls short. Making the decision visible is part of [[cognitive-apprenticeship|cognitive apprenticeship]].
+2. **Offer alternatives.** Give two possible explanations of a new quotation. Ask the student to choose one and defend the choice with a phrase from the text.
+3. **Prompt.** Ask, “Which words support your claim?” Leave the explanation to the student.
+4. **Check independence.** Give a fresh passage without the question. Look for a defensible connection and an explanation of its limits.
+
+If the student can pick a strong explanation but struggles to write one, practice generating it. If the student cannot tell the explanations apart, return to comparison and [[evaluative-judgment|evaluative judgment]]. Let [[help-seeking|requests for help]] guide the next hint. Keep [[accessibility|access supports]] such as text-to-speech available throughout.
 
 ### How scaffolding appears in AIED
 

@@ -1,10 +1,10 @@
 ---
 title: Help-Seeking
 created: "2026-08-06T10:20:04-04:00"
-updated: "2026-12-21T01:39:46-05:00"
+updated: "2026-12-21T03:05:21-05:00"
 type: concept
 foundations: [ai-literacy]
-pedagogy: [help-seeking, metacognition, scaffolding, self-regulated-learning]
+pedagogy: [help-seeking, metacognition, scaffolding, self-regulated-learning, motivation]
 technology: [generative-ai, intelligent-tutoring, llm]
 connected_faqs: [reducing-over-reliance, study-with-ai, when-should-an-ai-tutor-help]
 audience: [learners]
@@ -44,7 +44,7 @@ ai_assist:
     role: revision
     date: "2026-12-21"
     agent: "Codex"
-connected_concepts: [learners, self-regulated-learning, metacognition, scaffolding, intelligent-tutoring, student-experience, cognitive-offloading, learning-analytics, k-12, higher-ed, socratic-method, pedagogical-agent, ai-literacy, trust-calibration, affective-tutoring, feedback, active-learning, agentic-ai, student-support-and-success, expectancy-value-cost-theory, achievement-goal-theory]
+connected_concepts: [learners, self-regulated-learning, metacognition, scaffolding, intelligent-tutoring, student-experience, cognitive-offloading, learning-analytics, k-12, higher-ed, socratic-method, pedagogical-agent, ai-literacy, trust-calibration, affective-tutoring, feedback, active-learning, agentic-ai, student-support-and-success, expectancy-value-theory, achievement-goal-theory, motivation, prior-knowledge, desirable-difficulties]
 connected_articles: [leite-its-k12-meta-analysis-2025, taufer-human-ai-interaction-haidl-2026, abdelghani-student-llm-epistemic-proactivity-math-2026, mihaylova-llm-feedback-live-programming-course-2026, humburg-scistory-ai-supported-inquiry-science-learning-games-2025, penquiry-pen-based-llm-qa-2026, tutortrace-learner-behavioral-states-2026, viberg-efficiency-effectiveness-srl-llm-help-seeking-2026, one-click-away-khanmigo-two-year-school-experiment-2026, virtual-tutoring-computer-assisted-learning-takeup-2026, studychat-student-dialogues-chatgpt-ai-course-2026, lak2026-hint-button-unproductive-use, ai-fallibility-warning-help-seeking, regulating-ai-tutor-adolescent-srl, guided-llm-scaffolding-independent-learning, rethinking-scaffolding-llm-tutors, uneven-impact-generative-ai-student-learning-2026, reed-resource-literacy-genai-composition-2026, course-specific-rag-help-seeking-higher-ed-2026, adaptive-scaffolding-contingency-comet-tutor-2026, helpcoach-ai-help-seeking-scaffolding-2026, guided-ai-tutor-impasse-resolution-2026, student-query-demand-hybrid-ai-support-2026, wyszynski-genai-user-input-engineering-statics-2026, huang-multi-agent-self-regulated-learning-cs-2026, habit-over-intention-genai-help-seeking-engineering-2026, zhao-help-seeking-avoidance-gai-anonymity-2026, aishy-genai-help-seeking-computing-2026, kobler-students-llm-usage-pedagogical-alignment-2026, elshall-ai-affordance-alignment-environmental-data-science-2026, fathi-help-seeking-exploring-expectancy-value-2026]
 ---
 
@@ -65,7 +65,13 @@ Help-seeking is a well-established construct in learning research, closely tied 
 
 ## Productive vs. unproductive help-seeking
 
-The central distinction in the literature is between help-seeking that supports learning and help-seeking that bypasses it.
+Imagine two students working on a graph. Both ask an AI tutor, “Which variable goes on the horizontal axis?” One uses the reply to reason through a second graph. The other sends the tutor the remaining data sets and copies each label.
+
+**Instrumental help-seeking** aims to learn enough to continue independently. **Executive help-seeking** aims to get someone else to perform the step. Researchers also use *expedient help-seeking* for requests aimed at finishing quickly. A short request alone tells you little about the student's purpose. Look at what the student does next.
+
+Try asking, “What did the hint help you decide? Show me where you would put the variables in this other example.” If the learner can explain the choice, step back. If the learner can repeat the label but cannot choose an axis, change the [[scaffolding|support]] to a comparison of two graphs.
+
+A student who wants to learn can still feel pressed to finish. In a survey of 389 STEM undergraduates, higher perceived costs went with more expedient use and less use for understanding across motivational profiles ([[fathi-help-seeking-exploring-expectancy-value-2026|Fathi et al., 2026]]). Ask about time and competing demands using [[expectancy-value-theory|expectancy-value theory]]. Ask about [[achievement-goal-theory|achievement goals]] if showing an unfinished attempt feels risky. Both questions can reveal aspects of [[motivation|motivation]] that request counts miss.
 
 ### Unproductive help-seeking behaviors
 
@@ -78,7 +84,6 @@ Research identifies concrete, observable patterns of unproductive help-seeking, 
 - **Sustained asking without recovery** — Asking is productive at first but not indefinitely: help requests are the most recoverable impasse type at onset (47.0%) but fall furthest once assistance fails (12.5% at depth six or more), so persistence, not the request itself, is the signal worth tracking [[guided-ai-tutor-impasse-resolution-2026|Ahtisham et al. (2026)]].
 - **When help is available, timing and course structure shape how students ask.** Across four courses, optional AI use concentrated around exam deadlines, while course-integrated tools drew requests for solutions to verbatim assignment questions; deployment context predicted usage more strongly than student preference or system design ([[kobler-students-llm-usage-pedagogical-alignment-2026|Kobler et al. (2026)]]).
 - **Struggling students are least likely to seek help unprompted** — the engagement side of help-seeking. In [[one-click-away-khanmigo-two-year-school-experiment-2026|a two-year Khanmigo RCT (Oreopoulos & Low 2026)]], even with free access and mandatory practice time, the median struggling student messaged the AI tutor in only ~17% of mistake sessions, mostly with bare answers or clicks — consistent with the economics-of-education finding that initiative-dependent interventions reach fewest of the students who would benefit most. [[virtual-tutoring-computer-assisted-learning-takeup-2026|TWiK (Oreopoulos et al. 2026)]] shows take-up is highly responsive to reducing friction (first-session take-up rose 45%→83% after simplifying enrollment), but entry ≠ sustained participation (attendance stayed intermittent).
-- **What would another attempt cost?** [[fathi-help-seeking-exploring-expectancy-value-2026|Fathi et al. (2026)]] used [[expectancy-value-cost-theory|expectancy-value-cost theory]] to study 389 STEM undergraduates. Students who valued the work and expected to succeed reported more help aimed at understanding when perceived costs were low. A second question concerns [[achievement-goal-theory|achievement goals]]. Is the student trying to improve a skill or worried about appearing less capable than classmates?
 
 ### Why unproductive help-seeking hurts learning
 

@@ -1,7 +1,7 @@
 ---
 title: "Adolescents’ Motivation for AI-Enabled Environmental Actions: The Role of Supportive Environments and Expectancy-Value Theory"
 created: "2026-11-27T13:14:50-05:00"
-updated: "2026-12-21T01:39:46-05:00"
+updated: "2026-12-21T03:05:21-05:00"
 type: article
 published: "2026-11-05"
 doi: "10.3390/bs16112107"
@@ -13,7 +13,7 @@ research_method: [survey, structural equation modeling]
 discipline: []
 level: [k 12]
 audience: [instructors, researchers]
-pedagogy: [expectancy-value-cost-theory]
+pedagogy: [expectancy-value-theory]
 technology: []
 assessment: []
 methods: []
@@ -38,10 +38,10 @@ source_depth: full text
 verified: [citation, numbers]
 ---
 
-> **Synthesis:** Wu et al. (2026) asked what motivates adolescents to use artificial intelligence for environmental protection activities. A questionnaire survey of 602 students in 11 schools in East and South China measured supportive social norms, facilitating conditions, expectancy, three kinds of [[expectancy-value-cost-theory|task value]], perceived cost, and motivation. Expectancy, attainment value, intrinsic value, utility value, and facilitating conditions were positively associated with motivation, while perceived cost was negatively associated with it. Supportive social norms had no significant direct association with motivation but a significant total indirect association through the [[expectancy-value-cost-theory|expectancy–value beliefs]]; facilitating conditions had both direct and indirect associations. A small exploratory follow-up suggested adolescents and adults may see social norms differently, but it was descriptive. The data were cross-sectional, so the indirect paths are statistical associations and not an established causal mediation mechanism.
+> **Synthesis:** Wu et al. (2026) asked what motivates adolescents to use artificial intelligence for environmental protection activities. A questionnaire survey of 602 students in 11 schools in East and South China measured supportive social norms, facilitating conditions, expectancy, three kinds of [[expectancy-value-theory|task value]], perceived cost, and motivation. Expectancy, attainment value, intrinsic value, utility value, and facilitating conditions were positively associated with motivation, while perceived cost was negatively associated with it. Supportive social norms had no significant direct association with motivation but a significant total indirect association through the [[expectancy-value-theory|expectancy–value beliefs]]; facilitating conditions had both direct and indirect associations. A small exploratory follow-up suggested adolescents and adults may see social norms differently, but it was descriptive. The data were cross-sectional, so the indirect paths are statistical associations and not an established causal mediation mechanism.
 
 ## Key Findings
-1. **Beliefs about success and value mattered.** Expectancy and all three types of [[expectancy-value-cost-theory|task value]] were significantly positively associated with adolescents' motivation to use AI for environmental protection.
+1. **Beliefs about success and value mattered.** Expectancy and all three types of [[expectancy-value-theory|task value]] were significantly positively associated with adolescents' motivation to use AI for environmental protection.
 2. **Cost pointed the other way.** Perceived cost was significantly negatively associated with motivation.
 3. **Two kinds of support worked differently.** Facilitating conditions had both a direct and a total indirect association with motivation; supportive social norms had only a total indirect association.
 4. **Most hypotheses held.** Of the proposed hypotheses, all but one were supported; the exception was the direct path from supportive social norms to motivation.

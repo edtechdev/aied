@@ -1,11 +1,11 @@
 ---
 title: Curriculum Design
 created: "2026-06-02T10:44:35-04:00"
-updated: "2026-12-21T01:39:46-05:00"
+updated: "2026-12-21T03:05:21-05:00"
 type: concept
 connected_faqs: [incorporating-ai-literacy]
 foundations: [ai-literacy, curriculum-design, learning-design, teacher-role]
-pedagogy: [scaffolding]
+pedagogy: [scaffolding, prior-knowledge, deskilling]
 technology: [generative-ai]
 discipline: [stem education]
 audience: [instructors, faculty developers]
@@ -13,7 +13,7 @@ level: [higher ed]
 confidence: high
 connected_resources: [intelligent-textbooks, learning-commons]
 reviewed_by: [editor]
-connected_concepts: [pedagogical-partnerships, business-education, learning-design, ai-literacy, scaffolding, educational-development, teacher-role, higher-ed, k-12, stem-education, cs-education, generative-ai, agentic-ai, metacognition, prompt-engineering, collaborative-learning, pedagogy, recommender-systems-and-learning-paths, prerequisite-skills]
+connected_concepts: [pedagogical-partnerships, business-education, learning-design, ai-literacy, scaffolding, educational-development, teacher-role, higher-ed, k-12, stem-education, cs-education, generative-ai, agentic-ai, metacognition, prompt-engineering, collaborative-learning, pedagogy, recommender-systems-and-learning-paths, prerequisite-skills, cognitive-offloading, prior-knowledge, deskilling]
 connected_articles: [ai-assisted-se-curriculum-syllabus-analysis-2026, ai-modeling-problem-generation-platform-2026, ai-particle-physics-education-redesign-2026, ai-video-dual-gatekeeping-2026, ase-26-agentic-software-engineering-curriculum, bursic-ai-residency-education-curriculum-2026, caruana-pre-university-ai-education-slr-2026, computing-assessment-genai-workshop-report-2026, critical-media-literacy-education-2026, curriculum-as-code-instructional-design-2026, finkelstein-principled-ai-education-2025, genai-curriculum-analytics-mapping-higher-ed-2026, hingle-collaborative-ai-literacy-2025, icet-ml-education-trust-2026, ithaka-sr-ai-skills-college-graduates-2026, karaismailoglu-ai-lesson-plans-science-experts-2026, kharbach-k12-ai-literacy-frameworks-scoping-review-2026, learnai-just-in-time-ai-cocreation-university-2026, lee-ai-convergence-curriculum-korean-university-2026, luo-tahir-chatgpt-steam-lesson-planning-2026, mcinnes-salvaging-constructive-alignment-genai-2026, mechanical-engineering-ai-curriculum-2026, niri-steam-ai-literacy-review-2026, refrain-amplify-genai-curriculum-2026, reshaping-cs-education-genai, rewriting-curriculum-genai-pedagogy-2026, rodafinos-llm-curriculum-audit-2026, rook-plumb-genai-curricula-student-insights-2026, the-scaffolded-ai-literacy-sail-framework-results-of-a-delphi-study-for-equitabl, tracing-genai-literacy-interaction-patterns, workforce-readiness-smart-manufacturing-wrl-2026, ying-genai-journalism-assessment-2026, zhou-constructive-alignment-genai-business-2026, polanco-dewitte-curriculum-tailoring-premium-2025, dombrovskis-ed-ai-how-course-development-2026, fudge-teaching-machine-learning-electrical-engineering-2025, valenzuela-ibarra-bottleneck-skills-curricular-design-2026]
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
@@ -129,6 +129,22 @@ Structure, not prompt phrasing, is what makes AI drafting reliable in production
 [[lee-ai-convergence-curriculum-korean-university-2026|Lee, Ha & Lee (2026)]] censused a whole curriculum rather than sampling courses, and separated explicitly AI-articulated courses (1.5%) from latent candidates that already assumed AI (11.7%), a quantification of the articulation gap that program-level redesign arguments usually assert without measuring.
 
 A co-designed alternative aimed at the middle of a degree produced four categories of capability, built by 16 undergraduate and postgraduate coursework students, 11 teaching academics and seven educational technology industry representatives across three workshops. The researchers chose the word capabilities rather than skills or competencies, made nothing necessary, and offered the list as a foundation for further conversation rather than outcomes to embed ([[bearman-capabilities-studying-with-ai-2026|Bearman, 2026]]).
+
+## How should AI permissions change across courses?
+
+Start with a decision students must make in the next course. Ask the instructors who teach it to bring an example of work they expect students to do on arrival. Map the [[prerequisite-skills|prerequisite skills]] back to a place where students can practice each one.
+
+Consider a program that expects students to interpret survey findings in a capstone. A sequence might look like this.
+
+| Where students practice | Decision students make | AI assistance and evidence of readiness |
+| --- | --- | --- |
+| Introductory statistics | Choose the denominator for a percentage. | Let AI format the table after students identify who belongs in the denominator. Give a new example with missing responses. |
+| Research methods | Decide whether the sample supports a claim about a population. | Invite AI to suggest possible sources of bias after a first attempt. Ask students to defend one concern using the recruitment procedure. |
+| Capstone | Decide which recommendation the evidence supports. | Let students critique an AI draft. Ask them to explain how a different response pattern would change their recommendation. |
+
+Write the permission beside the decision it covers. For example, “You may use AI to format your table. Identify the denominator yourself and explain how you treated missing responses.” The next instructor can check [[prior-knowledge|what students bring]] with a brief unfamiliar example.
+
+If students have always received the denominator, they may never have learned to choose it. Before calling the problem [[deskilling|deskilling]], look for an earlier independent attempt. Agree on when to reduce [[scaffolding|scaffolding]] and what evidence would justify doing so.
 
 ## Connections to related concepts
 

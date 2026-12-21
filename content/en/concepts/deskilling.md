@@ -1,16 +1,16 @@
 ---
 title: Deskilling
 created: "2026-11-28T16:29:16-05:00"
-updated: "2026-12-15T20:30:00-05:00"
+updated: "2026-12-21T03:05:21-05:00"
 type: concept
-foundations: [cognitive-offloading]
-pedagogy: [cognitive-psychology, metacognition, prior-knowledge, transfer-of-learning]
+foundations: [cognitive-offloading, curriculum-design]
+pedagogy: [cognitive-psychology, metacognition, prior-knowledge, transfer-of-learning, prerequisite-skills, scaffolding]
 technology: [generative-ai, llm]
 audience: [instructors, instructional designers, learners]
 level: [higher ed, secondary]
 confidence: medium
-connected_concepts: [cognitive-offloading, cognitive-surrender, prior-knowledge, transfer-of-learning, metacognition, mastery-learning, professional-training, lifelong-learning, vocational-education, empathy, evaluative-judgment, automation-bias]
-connected_articles: [akcaoglu-offloading-ladder-experience-2026, metacognitive-feedback-anti-deskilling-offloading-2026, cognitive-washout-ai-skill-decay-2026, diener-incentivizing-learning-ai-assisted-work-2026, ai-teammate-task-distribution-medical-training-2026, shastry-gray-empathy-offloading-2026, chatgpt-programming-performance-retention-ownership-2026, cognitive-commons-ai-expertise-regeneration, favero-critical-ai-tutors-empower-enslave-2025, davor-ai-supported-learning-higher-order-outcomes-2026, helpcoach-ai-help-seeking-scaffolding-2026, hahn-ai-worked-examples-physics-undergraduate-2026, zhao-genai-techno-efficacy-stress-cognitive-crafting-2026, ai-induced-deskilling-medicine-review-2025, surgical-trainees-ai-override-2026, summerfield-empirical-evidence-eight-ways-ai-impacting-2026]
+connected_concepts: [cognitive-offloading, cognitive-surrender, prior-knowledge, transfer-of-learning, metacognition, mastery-learning, professional-training, lifelong-learning, vocational-education, empathy, evaluative-judgment, automation-bias, prerequisite-skills, scaffolding, curriculum-design, help-seeking]
+connected_articles: [akcaoglu-offloading-ladder-experience-2026, metacognitive-feedback-anti-deskilling-offloading-2026, cognitive-washout-ai-skill-decay-2026, diener-incentivizing-learning-ai-assisted-work-2026, ai-teammate-task-distribution-medical-training-2026, shastry-gray-empathy-offloading-2026, chatgpt-programming-performance-retention-ownership-2026, cognitive-commons-ai-expertise-regeneration, favero-critical-ai-tutors-empower-enslave-2025, davor-ai-supported-learning-higher-order-outcomes-2026, helpcoach-ai-help-seeking-scaffolding-2026, hahn-ai-worked-examples-physics-undergraduate-2026, zhao-genai-techno-efficacy-stress-cognitive-crafting-2026, ai-induced-deskilling-medicine-review-2025, surgical-trainees-ai-override-2026, summerfield-empirical-evidence-eight-ways-ai-impacting-2026, generative-ai-guardrails-harm-learning]
 contributors: [editor]
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
@@ -25,10 +25,14 @@ ai_assist:
     role: revision
     date: "2026-12-15"
     agent: hermes-agent
+  - model: "openai/gpt-6"
+    role: revision
+    date: "2026-12-21"
+    agent: "Codex"
 
 ---
 
-> **Deskilling** — the loss of a capability that a person, a role, or a profession already had, because [[generative-ai|generative AI]] now performs the work that used to sustain it. It differs from [[cognitive-offloading|offloading]], which describes what happens during a task, and from [[cognitive-surrender|cognitive surrender]], which describes accepting output without evaluating it. Deskilling is the stock effect: what remains of the skill afterwards, and who carries the cost of rebuilding it.
+> **Deskilling** is the loss of a capability a person, role or profession previously held. When [[generative-ai|generative AI]] takes over practice, a beginner may also miss the chance to develop a skill in the first place. Those possibilities call for different evidence.
 
 ## Questions to Consider
 
@@ -41,13 +45,21 @@ ai_assist:
 
 Most [[ai-education|AI education]] guidance asks what a learner may hand to a machine. Deskilling asks a different question: what is left in the person after a term or a career of handing it over.
 
-The distinction matters because the two questions can point in opposite directions. Offloading a routine step frees capacity for harder work. Offloading a step the learner has not yet mastered removes the practice that would have built the capability. The same delegation is good or bad depending on what the person already holds.
+[[cognitive-offloading|Cognitive offloading]] describes how people divide work with a tool. [[cognitive-surrender|Cognitive surrender]] concerns who judges the result. Either may occur on a single assignment. Establishing a change in skill requires observations over time.
 
-Three separate levels of loss recur in these studies, and they are often conflated. At the individual level a skill decays or fails to form. At the role level, tasks are redistributed so that some parts of a job stop being practiced. At the professional level, the shared pool of expertise that a field draws on stops regenerating. Each level has its own evidence and its own remedy.
+## Did the skill decline or did it never develop?
+
+Two students turn in working spreadsheets. Neither can write a formula for a weighted average on a new sheet. Look for a comparable task each student completed independently earlier in the course.
+
+- **The student could do it before.** Check again with familiar software and a fresh set of values. A repeated decline warrants investigation of lost practice. To attribute the decline to AI, consider changes in instruction, task difficulty and opportunities to practice.
+- **The student has only completed it with help.** The earlier spreadsheet establishes assisted performance. Check the [[prerequisite-skills|prerequisite skills]] separately. Can the student explain the weights, choose the calculation and translate it into a formula? Teach the first missing step with [[scaffolding|support that gradually fades]].
+- **There is no earlier sample.** Record what the learner can do now and revisit it later. One unsuccessful attempt leaves the history of the skill unknown.
+
+This distinction matters for [[curriculum-design|curriculum design]]. If the next course requires students to construct a formula, include an opportunity to do so before they leave the first course.
 
 ## Three levels of loss
 
-**Individual.** The person can no longer do unaided what they could do before, or never learned it. The direct evidence here is experimental and recent.
+**Individual.** A person loses the ability to carry out a previously familiar task independently. Comparisons between groups can also reveal differences in initial learning, even when neither group lost an established skill.
 
 **Role.** A job is reclassified so that the parts requiring judgment move to the machine and the person keeps the residue. In [[professional-training|professional training]] and [[vocational-education|vocational education]] the loss is not forgetting but a change in what the role practices daily.
 
@@ -71,9 +83,9 @@ That pair is the strongest evidence available, and it is worth stating its limit
 
 [[prior-knowledge|Prior knowledge]] decides whether a task is higher-order or routine for the person doing it. [[akcaoglu-offloading-ladder-experience-2026|Akcaoglu (2026)]] builds the *offloading ladder* on that observation: as experience accumulates, more steps become routine and can be delegated, freeing time for the work education values. The ladder stops at the core a person must keep doing to reach [[evaluative-judgment|evaluative judgment]] on the tool's output.
 
-Two findings fix the stakes. Students given GPT-4 practice support scored 48% higher in practice but 17% lower on a [[summative-assessment|closed-book exam]], and a single 10–15 minute session was enough to lower later performance. Among endoscopists with more than 2,000 colonoscopies each, unaided detection fell from 28.4% to 22.4% once AI assistance arrived.
+In a classroom experiment, students with a general AI assistant scored higher during practice and lower on the later [[summative-assessment|unassisted exam]] than students using standard materials ([[generative-ai-guardrails-harm-learning|Bastani et al., 2025]]). The comparison tells us how well the groups learned during the intervention. It cannot establish that a previously mastered skill deteriorated.
 
-The endoscopic case is the one to teach with. Those clinicians were experts by any measure, and routine work still atrophied. "The expert can offload more" is true about the ladder and false about the outcome.
+A different pattern appears in the endoscopy example discussed by [[akcaoglu-offloading-ladder-experience-2026|Akcaoglu (2026)]]. Experienced clinicians' unaided detection rates fell after AI assistance was introduced. Earlier independent performance gives researchers a baseline, though other changes over time could contribute to the decline.
 
 ## Affective and relational deskilling
 
@@ -115,18 +127,18 @@ The honest position is that [[ai-literacy|AI literacy]] lowers risk without remo
 
 [[surgical-trainees-ai-override-2026|Ngwu (2026)]] makes the teaching target explicit for surgery. The erodible layer is cognitive supervision — noticing that an overlay, prompt or alert is wrong — rather than manual control, so override is written as a graded competency with observable behaviors, scored in both directions: accepting good advice and rejecting bad. The paper is a viewpoint with no trainees or outcome measures, so the curriculum is a proposal, not a tested intervention.
 
-## Designing against deskilling
+## Implications for Practice
 
 - **Instructors.** Decide per assignment which step is the core, and require that step unaided. If the core changes with experience, say so and vary the requirement by level.
 - **Instructional designers.** Make the consequence of offloading visible at the moment of choice rather than in a policy document. Metacognitive feedback is the only intervention with evidence that it changed both behavior and later performance.
-- **Programme leads.** Audit which parts of a placement or apprenticeship no longer happen because a tool does them. The endoscopic finding suggests the routine work is the first to go and the last to be noticed.
+- **Program leads.** Ask placement supervisors which decisions trainees used to practice that software now makes for them. Arrange supervised opportunities to make those decisions and discuss the results.
 - **Assessors.** Prefer tasks that cannot be completed by delegating the core, and treat self-reported confidence as evidence about the tool rather than the person.
 - **Anyone setting policy.** Grade the delegation decision as well as the artifact: what was delegated, why, and how it was checked. That makes AI use an assessable skill rather than a permitted behavior.
 - **Learners.** Keep one repeated, unaided task per skill as a personal check. It is the cheapest test of whether the capability is still there.
 
 ## Common Misconceptions
 
-**"Deskilling only affects novices."** The endoscopists with 2,000-plus procedures lost unaided detection. Expertise protects against some errors and none against disuse.
+**“Expertise prevents deskilling.”** A task that is routine for an expert may still require occasional independent practice. Check what experienced users can do when the tool is unavailable.
 
 **"If performance holds, nothing was lost."** Every model in this literature separates assisted output from unaided capability. Assisted accuracy can rise while skill falls, and [[automation-bias|automation bias]] explains why nobody notices.
 
@@ -134,4 +146,4 @@ The honest position is that [[ai-literacy|AI literacy]] lowers risk without remo
 
 **"Reskilling fixes it after the fact."** Retraining is possible, and [[mastery-learning|mastery learning]] shows how to require unaided performance at criterion. The open question is whether relearning costs what the original learning did, which has not been measured.
 
-**"This is a labour-market issue, not a teaching one."** The individual-level evidence comes from classrooms and practice sessions, which is where the habit forms.
+**"This is a labor-market issue, not a teaching one."** The individual-level evidence comes from classrooms and practice sessions, which is where the habit forms.

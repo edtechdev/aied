@@ -1,13 +1,13 @@
 ---
-title: "Expectancy-Value-Cost Theory"
+title: "Expectancy-Value Theory"
 created: "2026-12-21T01:39:43-05:00"
-updated: "2026-12-21T01:39:43-05:00"
+updated: "2026-12-21T03:05:21-05:00"
 type: concept
 confidence: medium
-pedagogy: [motivation, self-efficacy, help-seeking, prerequisite-skills, achievement-goal-theory]
+pedagogy: [motivation, self-efficacy, help-seeking, prerequisite-skills, achievement-goal-theory, desirable-difficulties]
 technology: [generative-ai]
 assessment: [self-report-measures, feedback]
-connected_concepts: [motivation, help-seeking, self-efficacy, achievement-goal-theory, prerequisite-skills]
+connected_concepts: [motivation, help-seeking, self-efficacy, achievement-goal-theory, prerequisite-skills, desirable-difficulties]
 connected_articles: [fathi-help-seeking-exploring-expectancy-value-2026, qu-llm-usage-critical-thinking-task-assessment-2026, high-school-genai-acceptance-tam-physics-2026, wu-adolescent-ai-environmental-motivation-2026]
 connected_faqs: [reducing-over-reliance, asynchronous-online-courses-ai, study-with-ai]
 contributors: [editor]
@@ -16,9 +16,13 @@ ai_assist:
     role: drafting
     date: "2026-12-21"
     agent: "Codex"
+  - model: "openai/gpt-6"
+    role: revision
+    date: "2026-12-21"
+    agent: "Codex"
 ---
 
-> **Expectancy-value-cost theory** helps explain how a student who cares about a course and expects to pass it can still ask [[generative-ai|AI]] to finish tonight's assignment. Three questions matter for [[motivation|motivation]]. Can I do this? What would I gain? What would it cost me to try? The answers can change from one assignment to the next.
+> **Expectancy-value theory** explains how people's expectations of success and the value they place on a task shape their [[motivation|motivation]] to take it on and persist. A student can expect to succeed, value the assignment and still ask [[generative-ai|AI]] to finish it. What would the student have to give up to do it tonight?
 
 ## Questions to Consider
 
@@ -35,13 +39,17 @@ A chatbot can supply a plausible comparison in seconds. You could explain again 
 
 Now suppose the assignment asks students to try the strategies on material for Monday's exam. They begin the comparison during the week and bring one question they missed to the discussion. What changed about the cost of doing the assignment? What happened to its value?
 
+## Where does cost fit?
+
+In the [expectancy-value tradition](https://doi.org/10.1016/j.cedpsych.2015.03.002), *subjective task value* includes what makes an activity attractive and what makes it costly. Some researchers measure cost separately from the positive reasons for doing the work. You may see this approach called an *expectancy-value-cost model*. Separating the questions lets a student tell you both “This matters to me” and “I can't afford the time this week.”
+
 ## Whose estimate counts?
 
 [Eccles and Wigfield (2020)](https://doi.org/10.1016/j.cedpsych.2020.101859) describe a *situated* account of expectancy and value. What students expect depends in part on their earlier experiences, the messages they hear from other people and the choices available to them. A student who expects to succeed in a private practice session may hesitate to attempt the same problem at the board.
 
 **Expectancy** is the student's estimate of how well the attempt will go. A related judgment, [[self-efficacy|self-efficacy]], concerns whether the student believes they can carry out the actions required. “I can follow a worked solution” and “I can choose a method on an unfamiliar problem” can have very different answers.
 
-**Value** can come from enjoying the activity, finding it useful for another goal or seeing it as part of who you are. A future teacher might enjoy designing an example, need it for a practicum and take pride in being able to explain a hard idea to a child. The same person might see little value in formatting the lesson plan.
+**Value** can come from enjoyment (*intrinsic value*), usefulness for another goal (*utility value*) or the importance of doing well to your sense of who you are (*attainment value*). A future teacher might enjoy designing an example, need it for a practicum and take pride in being able to explain a hard idea to a child. The same person might see little value in formatting the lesson plan.
 
 **Cost** includes effort, other things a person gives up and emotional demands. [Flake and colleagues (2015)](https://doi.org/10.1016/j.cedpsych.2015.03.002) distinguish the effort a task requires from demands that already consume a student's energy. A short task can still feel expensive when it competes with work, care responsibilities or another deadline. Fear of looking unprepared can make asking a question costly, too.
 
@@ -64,7 +72,7 @@ In a [[physics-education|physics]] study, students who saw more use for the subj
 ## Implications for Practice
 
 - **Instructors.** Ask for a one-minute response before a major assignment. “Which part can you already do? Which part seems worth doing? What might get in the way?” Use the responses to choose between a demonstration, a better example of relevance and a change to the schedule.
-- **Course designers.** Walk through the assignment as a student on a phone. Count how often you leave the task to find a file, interpret a direction or copy information between systems. Protect time for the [[prerequisite-skills|skills students will need again]].
+- **Course designers.** Walk through the assignment as a student on a phone. Count how often you leave the task to find a file, interpret a direction or copy information between systems. Remove avoidable delays while keeping the [[desirable-difficulties|effort that helps students learn]]. Protect time for the [[prerequisite-skills|skills students will need again]].
 - **Tutors.** When students ask for a finished answer, ask what they have time to try. Offer a first step they can complete and a way to return to the problem later.
 - **Faculty developers.** Have colleagues identify what counts as success in an assignment. [[achievement-goal-theory|Achievement goal theory]] helps explain why an opportunity to improve might feel like a public test of ability.
 - **Researchers.** Measure expectations and costs before the task, examine what students actually ask for and check subsequent independent performance. Keep the three observations separate.

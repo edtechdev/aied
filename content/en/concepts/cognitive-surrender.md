@@ -1,11 +1,11 @@
 ---
 title: Cognitive Surrender
 created: "2026-09-20T15:37:15-04:00"
-updated: "2026-12-16T03:20:22-05:00"
+updated: "2026-12-21T03:05:21-05:00"
 source_updated: "2026-12-11T14:10:00-05:00"
 type: concept
 foundations: [ai-literacy, cognitive-offloading]
-pedagogy: [metacognition, self-regulated-learning]
+pedagogy: [metacognition, self-regulated-learning, prior-knowledge]
 technology: [generative-ai, human-in-the-loop-ai]
 ethics: [trust-calibration, ai-misuse-learning-harm]
 audience: [instructors, learners, researchers]
@@ -16,7 +16,7 @@ connected_videos: [cognitive-offloading-vs-surrender]
 connected_resources: [pause-ai-use-self-examination]
 confidence: high
 reviewed_by: [editor]
-connected_concepts: [cognitive-offloading, ai-misuse-learning-harm, critical-thinking, agency, metacognition, self-regulated-learning, ai-literacy, trust-calibration, human-in-the-loop-ai, ai-sycophancy, reducing-ai-misuse, theory-development-aied, generative-ai]
+connected_concepts: [cognitive-offloading, ai-misuse-learning-harm, critical-thinking, agency, metacognition, self-regulated-learning, ai-literacy, trust-calibration, human-in-the-loop-ai, ai-sycophancy, reducing-ai-misuse, theory-development-aied, generative-ai, curriculum-design, deskilling, desirable-difficulties, evaluative-judgment, prior-knowledge, motivation]
 connected_articles: [shaw-nave-cognitive-surrender-2026, generative-ai-reduced-study-time-math, young-people-learning-generative-ai-rapid-review-2026, du-yuan-epistemic-dependence-2026, ai-advice-suppresses-ikt-suspension-2026, your-brain-on-chatgpt-cognitive-debt-essay-writing, genai-thoughtless-use-self-directed-learning-2026, stamatoulis-genai-use-patterns-2026, cognitive-washout-ai-skill-decay-2026, ai-overreliance-complex-adaptive-system-2026, brcic-effortless-trap-productive-struggle-2026, metacognitive-training-optimal-cognitive-offloading-2026, family-school-autonomy-support-genai-2026, braun-cognitive-dormancy-ai-affordances-2026, jelson-students-chatgpt-essay-writing-2026, cao-epistemic-delegation-boundary-genai-2026]
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1214
@@ -27,6 +27,10 @@ ai_assist:
     role: revision
     date: "2026-12-16"
     agent: hermes-agent
+  - model: "openai/gpt-6"
+    role: revision
+    date: "2026-12-21"
+    agent: "Codex"
 ---
 
 > **Cognitive surrender** — adopting an AI system's output without doing the reasoning that would let you evaluate it. Where [[cognitive-offloading|cognitive offloading]] asks *how much* mental work a learner delegates and whether the delegation is calibrated, surrender asks whether the learner keeps the evaluative role at all: the answer arrives, is accepted, and becomes the person's own position without the checking that would have constituted [[critical-thinking|judgment]]. The term comes from [[shaw-nave-cognitive-surrender-2026|Shaw and Nave's (2026) Tri-System Theory]], which locates it as a distinct failure from both offloading and [[cognitive-offloading|over-reliance]].
@@ -48,7 +52,7 @@ Three things distinguish surrender. It is about *judgment*, not effort: a studen
 
 None of the three is the same failure as [[deskilling|deskilling]], which asks what capability is left once the aid is removed.
 
-## Offloading, over-reliance, surrender: three different failures
+## When does delegation extend to judgment?
 
 | Construct | Core question | Typical harm mechanism | Where it is measured |
 | --- | --- | --- | --- |
@@ -56,9 +60,11 @@ None of the three is the same failure as [[deskilling|deskilling]], which asks w
 | [[cognitive-offloading|over-reliance]] | Is delegation chronic and uncalibrated rather than strategic? | Skill erosion, motivation and self-efficacy loss, literacy debt | Self-report scales, log data, performance on unaided transfer tasks |
 | Cognitive surrender | Is the learner's own [[evaluative-judgment|evaluative judgment]] engaged before the answer is accepted? | Unchecked acceptance of wrong output, inflated confidence, loss of authorship | Trials where AI advice is correct versus faulty; override and verification behavior |
 
-The ladder itself is defined on [[cognitive-offloading|cognitive offloading]]: offloading is often productive, it becomes over-reliance when it stops being strategic, and surrender is the version in which the evaluative step goes missing. The rows above record what changes at each step.
+A student asks AI to critique an essay. The assistant praises the organization and recommends shortening the introduction. The student accepts both judgments and revises. The assignment, however, asks whether the evidence warrants the conclusion. Who decided what made the essay good?
 
-The distinctions are drawn in practice as well as theory: the [[young-people-learning-generative-ai-rapid-review-2026|Sydney rapid review]] of 271 empirical papers on PreK-12 [[generative-ai|generative AI]] organizes student behavior into exactly these three categories — surrender, offloading, and [[agency|agency]] — and spreads them across cognitive, [[metacognition|metacognitive]] and affective dimensions. [[du-yuan-epistemic-dependence-2026|Du and Yuan (2026)]] cut the same boundary from the other side: instrumental assistance produces output, judgment-bearing assistance supplies the *standard by which output is judged*, and only the second kind reliably displaces the work that develops expertise. Their six criteria — contestability, recoverability, transfer, traceability, distributed responsibility and epistemic plurality — are a surrender diagnostic rather than a usage measure.
+[[du-yuan-epistemic-dependence-2026|Du and Yuan (2026)]] distinguish assistance with producing work from assistance that supplies the standards used to judge it. Their six criteria include whether learners can contest a judgment, recover from an error, transfer what they learn, trace a decision, share responsibility and consider different ways of knowing. A [[young-people-learning-generative-ai-rapid-review-2026|review of school studies]] also examines how learners exercise [[agency|agency]] and monitor their thinking through [[metacognition|metacognition]] when working with [[generative-ai|generative AI]].
+
+Ask students to select a criterion before seeing feedback, point to a sentence that bears on it and decide whether to revise. Then reveal the AI critique. Have students keep, change or suspend their initial judgment and identify the evidence that justified the decision. A well-supported agreement can show as much [[evaluative-judgment|evaluative judgment]] as a well-supported objection.
 
 ## The Tri-System account
 
@@ -75,7 +81,7 @@ Three preregistered experiments adapted the Cognitive Reflection Test and random
 - **Situational pressure does not remove it.** Per-item incentives plus [[feedback|feedback]] increased offloading by about 19 points to 37.1% and reduced surrender to 57.9%; time pressure cut offloading by about 12 points to 6.2% and raised failed overrides to 13.8%. Both conditions shifted baselines without closing the accurate-versus-faulty gap (OR = 14.28 under time pressure; OR = 11.05 under incentives and feedback).
 - **Susceptibility is a disposition, not just a situation.** [[trust-calibration|Higher trust]] predicted a wider accurate-versus-faulty gap (OR = 2.81) and, in the head-to-head model, surrender over offloading (OR = 4.36). Higher need for cognition cut the gap (OR = 0.83) and shifted outcomes toward offloading (OR = 0.46); higher fluid intelligence was protective in the same direction (OR = 0.69), and its strongest single effect was a lower tendency to follow faulty advice once the assistant had been engaged (OR = 0.23).
 
-The practical reading is that surrender is a **discrimination failure** rather than a motivation failure. The participants who surrendered were not trying to avoid work; they could not tell good advice from bad, and the interface gave them no reason to try.
+Following faulty advice is an outcome. The response alone cannot establish whether someone accepted it uncritically, tried to check it with insufficient [[prior-knowledge|prior knowledge]] or ran out of time. Ask what evidence the learner consulted before drawing conclusions about [[motivation|motivation]].
 
 A preregistered experiment by [[braun-cognitive-dormancy-ai-affordances-2026|Braun (2026)]] supplies a contrasting configuration. With the assistant fenced by [[rag|retrieval augmentation]] to the assigned worksheet, the AI condition lowered cognitive offloading (median −0.27) instead of raising it, and no offloading path carried the rise in disorganization (0.84). Surrender needs an assistant whose advice can be adopted wholesale; a system that answers only from the present material gives the learner less to adopt and more to reconcile.
 
