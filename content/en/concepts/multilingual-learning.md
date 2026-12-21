@@ -2,7 +2,7 @@
 connected_resources: [mglearn]
 title: Multilingual Learning
 created: "2026-08-19T09:55:00-04:00"
-updated: "2026-12-20T19:13:59-05:00"
+updated: "2026-12-21T06:13:49-05:00"
 type: concept
 technology: [llm]
 ethics: [culturally-relevant-pedagogy, digital-divide, equity-in-ai-education, global-south, inclusive-learning, multilingual-learning]
@@ -10,7 +10,7 @@ discipline: [language learning]
 confidence: medium
 reviewed_by: [editor]
 connected_concepts: [differential-effects-across-learner-groups, language-learning, llm, equity-in-ai-education, global-south, digital-divide, culturally-relevant-pedagogy, inclusive-learning, generative-ai]
-connected_articles: [ai-scoring-language-bias-physics, bilingual-llm-lecture-companion-srl-2026, bush-quadrilingual-code-switching-conversational-ai-2026, genai-chatbots-language-learning-affordances-review-2026, iks-instruct-dataset-indian-knowledge, kutti-ai-voice-first-learning-companion, llm-comparative-judgment-writing-screening-2026, llm-cultural-relevance-k12, multilingual-adaptive-learning-nigeria-2026, scaffolding-critical-engagement-genai-minority-students, structural-silence-underrepresented-language-ai-2026, wang-lote-teachers-generative-ai-engagement-2026, xiao-k12-teachers-genai-cultural-distance-2026, broughton-ai-coaching-teacher-efficacy-multilingual-2026, bakken-writing-communities-driven-cross-linguistic-2026, paul-theory-practice-human-synergy-ethical-2026]
+connected_articles: [ai-scoring-language-bias-physics, bilingual-llm-lecture-companion-srl-2026, bush-quadrilingual-code-switching-conversational-ai-2026, genai-chatbots-language-learning-affordances-review-2026, iks-instruct-dataset-indian-knowledge, kutti-ai-voice-first-learning-companion, llm-comparative-judgment-writing-screening-2026, llm-cultural-relevance-k12, multilingual-adaptive-learning-nigeria-2026, scaffolding-critical-engagement-genai-minority-students, structural-silence-underrepresented-language-ai-2026, wang-lote-teachers-generative-ai-engagement-2026, xiao-k12-teachers-genai-cultural-distance-2026, broughton-ai-coaching-teacher-efficacy-multilingual-2026, bakken-writing-communities-driven-cross-linguistic-2026, paul-theory-practice-human-synergy-ethical-2026, wan-digital-scaffolding-minority-language-learners-2026]
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
     role: revision
@@ -30,7 +30,7 @@ ai_assist:
     agent: hermes-agent
   - model: deepseek/deepseek-v4.1-flash-1214
     role: revision
-    date: "2026-12-20"
+    date: "2026-12-21"
     agent: hermes-agent
 
 ---
@@ -62,6 +62,8 @@ Multilingual learning is a core equity dimension of [[ai-education|AI in educati
 ## Equity and pedagogy
 
 Multilingual AI must go beyond translation to reflect [[culturally-relevant-pedagogy|culturally relevant pedagogy]] — generating content that is linguistically and contextually appropriate. Studies of [[llm-cultural-relevance-k12|LLM cultural relevance in K-12]] and [[scaffolding-critical-engagement-genai-minority-students|critical engagement with GenAI among minority students]] show that linguistic and cultural alignment shapes whether students actually benefit. Unaddressed, monolingual bias in AI deepens the [[digital-divide|digital divide]] and undermines [[equity-in-ai-education|Equity]] across the [[global-south|Global South]].
+
+Digital scaffolding is often general rather than linguistic. [[wan-digital-scaffolding-minority-language-learners-2026|Wan et al. (2026)]] interviewed principals, teachers, parents, and Grade 4 students in two primary schools in Guangxi serving linguistic-minority learners. Infrastructure was robust and multimedia platforms routine, yet technology functioned as a general instructional aid rather than a targeted language scaffold; students wanted subtitles, dictation, voice recognition, and dialect-aware features, while adults emphasized regulation and efficiency.
 
 [[bakken-writing-communities-driven-cross-linguistic-2026|Bakken et al. (2026)]] show what translation can look like when it stays visible and revisable rather than becoming a substitute for production. In a transnational writing platform connecting upper primary students in Norway, Spain, Portugal and Ireland, students wrote texts, received LLM translations and edited peers' translations. Across 151 survey respondents, engagement was high in all three roles, while interviews showed emergent audience awareness alongside editing that stayed largely at spelling and punctuation. The authors read the case as a writing community in which the model is an extra member, not a replacement for human judgment.
 

@@ -1,7 +1,7 @@
 ---
 title: Recommender Systems and Learning Paths
 created: "2026-09-16T14:29:36-04:00"
-updated: "2026-12-21T03:14:57-05:00"
+updated: "2026-12-21T06:13:49-05:00"
 type: concept
 foundations: [curriculum-design]
 technology: [adaptive-learning, knowledge-graph, learning-analytics, personalized-learning]
@@ -13,7 +13,7 @@ level: [higher ed, k 12]
 discipline: [cs education, learning sciences]
 reviewed_by: [editor]
 connected_concepts: [knowledge-graph, explainable-ai, curriculum-design, learning-design, learning-analytics, cognitive-diagnosis, knowledge-tracing, student-modeling, personalized-learning, adaptive-learning, intelligent-tutoring, bias-mitigation, equity-in-ai-education, human-in-the-loop-ai, self-directed-learning, lifelong-learning, trust-calibration, student-support-and-success]
-connected_articles: [hybrid-cf-kg-recommendation-multimodal-teaching-2026, fair-explainable-edu-recommendations, xai-teachers-trust-edtech-recommendations-2026, proprl-prerequisite-relation-learning, pattern-kc-programming-recommendation, learning-paths-patterns-learning-design-2026, bayesian-cognitive-diagnosis-personalized-learning-paths, knowledge-gap-detection-ai-tas, learnity-graphs-lifelong-learning-framework-2026, human-ai-collaboration-prerequisite-functions, dual-ai-learning-pathways-sdt-2026, ikram-ai-personalized-learning-review-2026, personapath-personalized-learning-paths-2026, exrec-exercise-recommendation-knowledge-tracing-2025, najem-behavioral-clustering-adaptive-learning-recommendation-2026, rahayu-reducing-learner-disorientation-mooc-learning-2026]
+connected_articles: [hybrid-cf-kg-recommendation-multimodal-teaching-2026, fair-explainable-edu-recommendations, xai-teachers-trust-edtech-recommendations-2026, proprl-prerequisite-relation-learning, pattern-kc-programming-recommendation, learning-paths-patterns-learning-design-2026, bayesian-cognitive-diagnosis-personalized-learning-paths, knowledge-gap-detection-ai-tas, learnity-graphs-lifelong-learning-framework-2026, human-ai-collaboration-prerequisite-functions, dual-ai-learning-pathways-sdt-2026, ikram-ai-personalized-learning-review-2026, personapath-personalized-learning-paths-2026, exrec-exercise-recommendation-knowledge-tracing-2025, najem-behavioral-clustering-adaptive-learning-recommendation-2026, rahayu-reducing-learner-disorientation-mooc-learning-2026, shafirova-learners-social-media-engagement-autonomy-2026]
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1214
     role: revision
@@ -79,6 +79,8 @@ Paths are not only computed; they are designed. [[learning-paths-patterns-learni
 At the other end of formal schooling, path structure becomes a [[governance|governance]] question. [[learnity-graphs-lifelong-learning-framework-2026|Szekely, Gal-Ezer, and Harel (2026)]] argue that AI-mediated access to knowledge warrants rethinking fixed higher-education curricula and propose "learnity graphs" — structured representations of learning as interconnected units of knowledge, skills, experience, and artifacts — spanning academic, professional, and personal learning. The proposal keeps the university's role in foundational knowledge while shifting emphasis toward [[creativity|creativity]] and interdisciplinary integration, and it makes the learner a maintainer of their own graph, which is where it meets [[self-directed-learning|self-directed learning]] and [[self-regulated-learning|self-regulated learning]]. Whether self-directed navigation leads somewhere constructive is not guaranteed: [[dual-ai-learning-pathways-sdt-2026|Shen and Arunrugstichai (2026)]] model two pathways from [[k-12|high-school]] learning climate to university [[generative-ai|GenAI]] use in a cross-contextual survey (N = 508), distinguishing constructive autonomous use from compulsive dependence.
 
 One boundary worth stating: what recommenders currently do is closer to consultation than to collaboration. [[human-ai-collaboration-prerequisite-functions|Mutlu Cukurova (2026)]] reconstructs what has historically been required before an interaction qualifies as collaborative — a negotiated, partly symmetric relationship, shared and negotiable goals, a low and shifting division of labor, and mutual modeling and socially shared [[regulation|regulation]]. He concludes that most current [[human-ai-collaboration|human-AI interaction]] is better described as consultation, governance, delegation, or instruction. His five-level taxonomy (transactional, situational, operational, praxical, synergistic) is a useful calibration: suggesting the next resource is an operational arrangement, and calling it a [[collaborative-learning|collaborative learning]] partner inflates the claim.
+
+Algorithmic awareness training can change the feed itself. [[shafirova-learners-social-media-engagement-autonomy-2026|Shafirova et al. (2026)]] ran a design-based, mixed-method bridging activity in four Russian and Spanish courses at the University of Aveiro with 26 students who audited their social media feeds. Feeds began overwhelmingly English, but after explicit instruction on search, likes, follows, and watch time, diary entries spanned nine languages; algorithmic awareness was the strongest perceived gain, though few questioned source trust or the limits of video for interaction.
 
 ## Relation to Personalized, Adaptive, and Tutoring Research
 

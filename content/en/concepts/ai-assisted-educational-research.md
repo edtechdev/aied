@@ -1,7 +1,7 @@
 ---
 title: AI-Assisted Educational Research
 created: "2026-10-05T10:45:00-04:00"
-updated: "2026-12-21T05:53:09-05:00"
+updated: "2026-12-21T06:13:49-05:00"
 type: concept
 foundations: [ai-literacy, human-ai-collaboration]
 technology: [generative-ai, llm, human-in-the-loop-ai, simulating-students, simulation]
@@ -38,7 +38,7 @@ ai_assist:
     date: "2026-12-21"
     agent: hermes-agent
 connected_concepts: [research-methods-aied, ai-ed-evaluation, interpreting-and-applying-aied-research, limitations-in-aied-research, meta-analysis-systematic-review, qualitative-research, quantitative-research, mixed-methods-research, benchmark, educational-measurement, assessment-validity, learning-gains, simulating-students, simulation, student-modeling, knowledge-tracing, generative-ai, llm, human-in-the-loop-ai, ai-literacy, academic-integrity, ai-use-disclosure, hallucination-risk, trust, higher-ed, educational-development]
-connected_articles: [ai-methodologies-science-education-research-2026, scaffolding-systematic-reviews-2026, dai-chan-responsible-genai-research-ai-literacy-2026, citation-errors-hallucinations-computing-education-2026, prisma-llm-ai-assisted-systematic-reviews-2026, genai-academic-search-workshop, persistent-ai-agents-academic-research, ai-assisted-writing-research-teams, educlaw-bench-pedagogical-llm-agents-2026, beagle-grounded-learner-emulation-2026, llm-student-simulation-misconception-faithfulness, llm-judged-helpfulness-pedagogy-signal, okon-ai-tools-research-productivity-nigeria-2026, ren-automated-coding-self-regulated-learning-2026]
+connected_articles: [ai-methodologies-science-education-research-2026, scaffolding-systematic-reviews-2026, dai-chan-responsible-genai-research-ai-literacy-2026, citation-errors-hallucinations-computing-education-2026, prisma-llm-ai-assisted-systematic-reviews-2026, genai-academic-search-workshop, persistent-ai-agents-academic-research, ai-assisted-writing-research-teams, educlaw-bench-pedagogical-llm-agents-2026, beagle-grounded-learner-emulation-2026, llm-student-simulation-misconception-faithfulness, llm-judged-helpfulness-pedagogy-signal, okon-ai-tools-research-productivity-nigeria-2026, ren-automated-coding-self-regulated-learning-2026, chandler-genai-literature-search-tools-scholarly-2026]
 ---
 
 > **AI-Assisted Educational Research** — the use of AI tools to support any stage of educational scholarship, including finding sources, reviewing records, interpreting data, and preparing a paper. It also examines what these tools do to the credibility and authorship of the resulting knowledge.
@@ -77,6 +77,8 @@ The study covers a single institution, a self-selected group of 28, and [[self-r
 ## Literature search and retrieval
 
 A workshop report maps an agenda rather than measuring it. The CHIIR 2026 Workshop on Generative AI and Academic Search gathered researchers in human information interaction and retrieval, and its report describes systems built for document retrieval now summarizing, recommending, synthesizing, and conversing — unsettling the assumption that the system locates sources while interpretation stays with the user.
+
+Empirical comparison now accompanies the agenda. [[chandler-genai-literature-search-tools-scholarly-2026|Chandler et al. (2026)]] compared 800 top-ranked results from five GenAI search tools and five traditional databases across four higher education topics. GenAI tools returned substantially more geographically diverse first-author affiliations, with no consistent gender advantage; both types favored highly cited, high-impact work, while publisher-linked tools concentrated in Web of Science venues. Differences among individual platforms outweighed differences between categories.
 
 One lightning talk tested how models reconstruct scholars. Against OpenAlex and Google Scholar ground truth for 1,596 seed authors across 10 disciplines and 8 global regions, highly cited researchers were reconstructed at approximately twice the rate of lower-cited peers, testing DeepSeek R1, Llama 4 Scout, and Mixtral 8×7B.
 

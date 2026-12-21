@@ -1,7 +1,7 @@
 ---
 title: "Environmental Education"
 created: "2026-09-20T12:40:00-04:00"
-updated: "2026-12-15T07:57:47-05:00"
+updated: "2026-12-21T06:13:49-05:00"
 type: concept
 foundations: [ai-education]
 pedagogy: [inquiry-based-learning, situated-learning, critical-pedagogy]
@@ -12,11 +12,15 @@ discipline: [environmental education]
 confidence: medium
 reviewed_by: [editor]
 connected_concepts: [sustainability, global-south, critical-pedagogy, inquiry-based-learning, science-education, engineering-education, teacher-education, curriculum-design, ethics, governance]
-connected_articles: [daniel-ai-sustainability-scoping-review-2026, ai-assisted-inquiry-ssi-climate, aied-carbon-footprint-reporting, llm-environmental-impact-student-usage-2026, shen-sustainable-ai-knowledge-base-cs-education-2026, liu-ai-sustainable-engineering-education-2026, riandi-teacher-ai-green-energy-education-2026, talebzadeh-ai-green-education-2026, alsuhaymi-sustainable-education-ai-digitalization-2026, zhu-e3-hot-embodied-intelligence-sustainable-learning]
+connected_articles: [daniel-ai-sustainability-scoping-review-2026, ai-assisted-inquiry-ssi-climate, aied-carbon-footprint-reporting, llm-environmental-impact-student-usage-2026, shen-sustainable-ai-knowledge-base-cs-education-2026, liu-ai-sustainable-engineering-education-2026, riandi-teacher-ai-green-energy-education-2026, talebzadeh-ai-green-education-2026, alsuhaymi-sustainable-education-ai-digitalization-2026, zhu-e3-hot-embodied-intelligence-sustainable-learning, beghi-teaching-environmental-science-communication-multimodal-2026]
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1214
     role: revision
     date: "2026-12-15"
+    agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-21"
     agent: hermes-agent
 ---
 
@@ -47,6 +51,8 @@ The strongest evidence is a three-group quasi-experiment using climate change as
 At [[curriculum-design|curriculum]] level, the AI-SEE framework integrates AI across an [[engineering-education|engineering curriculum]] on four pillars (intelligence-driven, green-empowered, responsibility-leading, practice-integrated) rather than as a bolt-on sustainability module; a 144-student pilot reported gains in sustainability consciousness and behavioral [[student-engagement|engagement]] across personal, academic, professional, and social levels. The authors caution that this is single-institution, self-reported, single-time-point interview evidence from one Chinese transportation program.([[liu-ai-sustainable-engineering-education-2026|Liu et al., 2026]])
 
 Two smaller studies cover the design side. AI-assisted [[learning-design|instructional design]] under Sustainable Development Pedagogy constraints improved pre-service teachers' lesson plans with an implausibly large effect (d = 2.80, 28 teams, no control group). Separately, a structural-equation study of 122 in-service teachers found *practical* AI use on science and green-energy tasks plus involvement in developing ESD-aligned materials predicted AI-integration capability, while abstract AI knowledge and attitudes did not — though a dichotomous [[self-report-measures|questionnaire]] and a weak knowledge construct limit how far it travels.([[talebzadeh-ai-green-education-2026|Talebzadeh (2026)]])([[riandi-teacher-ai-green-energy-education-2026|Riandi et al., 2026]])
+
+Communication is a missing outcome in this literature. [[beghi-teaching-environmental-science-communication-multimodal-2026|Beghi et al. (2026)]] propose a three-level framework for environmental science communication across micro, meso, and macro levels and explore it through six applied cases, including glaciological trails, a carbon-footprint game, and an exhibition enhanced with GenAI. They report multimodality as the recurring principle and note that immersive and AI-supported formats may expand engagement, but evaluation remained uneven and the framework is an exploratory scaffold rather than a validated model.
 
 Outdoor and field-based settings are their own strand, and the thinnest. A preliminary review identified 60 records, assessed 24 full texts and included 12 studies of AI in outdoor education; applications clustered in assisted classification, data quality, documentation and hypothesis generation, almost all in secondary or research settings, and the authors found no robust evidence of improved learning outcomes. Their six-phase cycle puts [[inquiry-based-learning|inquiry]] first: AI appears only at the fourth phase, after students have committed hypotheses without it, and every output is checked against observation, field guides and the educator ([[peluso-cassese-outdoor-education-ai-framework-2026|Peluso Cassese et al., 2026]]).
 

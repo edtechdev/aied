@@ -1,7 +1,7 @@
 ---
 title: Cognitive Load Theory
 created: "2026-12-11T11:40:00-05:00"
-updated: "2026-12-20T10:13:49-05:00"
+updated: "2026-12-21T06:13:49-05:00"
 source_updated: "2026-12-11T11:40:00-05:00"
 type: concept
 foundations: [cognitive-offloading]
@@ -11,7 +11,7 @@ audience: [instructors, instructional designers, researchers]
 level: [higher ed, secondary]
 confidence: high
 connected_concepts: [cognitive-offloading, cognitive-surrender, worked-examples, scaffolding, desirable-difficulties, prior-knowledge, metacognition, self-regulated-learning, distributed-cognition, learning-design]
-connected_articles: [wenzel-conversational-ai-feedback-cognitive-load-game-2026, wu-genai-use-patterns-knowledge-organization-2026, yusuf-genai-expertise-reversal-cognitive-load-2026, hahn-ai-worked-examples-physics-undergraduate-2026, genai-cognitive-scaffold-geometric-reasoning-2026, brcic-effortless-trap-productive-struggle-2026, metacognitive-training-optimal-cognitive-offloading-2026, critical-thinking-paradox-genai-learning-2026, sidorkin-extended-executive-cognition-2025, englmeier-ai-scaffolding-self-paced-learning-2025, cognitive-load-genai-reading-rct-2027, ye-ai-verification-burden-academic-exhaustion-2026, pan-flow-experience-programming-llm-agent-2027]
+connected_articles: [wenzel-conversational-ai-feedback-cognitive-load-game-2026, wu-genai-use-patterns-knowledge-organization-2026, yusuf-genai-expertise-reversal-cognitive-load-2026, hahn-ai-worked-examples-physics-undergraduate-2026, genai-cognitive-scaffold-geometric-reasoning-2026, brcic-effortless-trap-productive-struggle-2026, metacognitive-training-optimal-cognitive-offloading-2026, critical-thinking-paradox-genai-learning-2026, sidorkin-extended-executive-cognition-2025, englmeier-ai-scaffolding-self-paced-learning-2025, cognitive-load-genai-reading-rct-2027, ye-ai-verification-burden-academic-exhaustion-2026, pan-flow-experience-programming-llm-agent-2027, xie-lightening-load-effects-agent-generated-2026]
 contributors: [editor]
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
@@ -33,6 +33,10 @@ ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1214
     role: revision
     date: "2026-12-20"
+    agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-21"
     agent: hermes-agent
 
 ---
@@ -80,6 +84,8 @@ Substitution predicted *less* effort spent understanding and integrating the mat
 [[wenzel-conversational-ai-feedback-cognitive-load-game-2026|Wenzel, Geiger, and Liening (2026)]] separated access from use in a five-week business simulation with 234 students and 1,147 weekly observations. Merely providing [[conversational-ai|conversational AI]] feedback moved neither extraneous load (β = .071, p = .481) nor germane load (β = .019, p = .807). Students who used it regularly reported higher germane load than non-users (β = −.468, p < .001) and controls (β = −.253, p = .028), while extraneous load was never reduced by access or by use.
 
 The pattern inside that study is the theoretically interesting one. Intrinsic load drove extraneous load (β = .647), [[metacognition|metacognitive self-regulation]] drove germane load (β = .363), and extraneous load was negatively associated with germane load (β = −.178), which is what the theory specifies. Both loads also declined across the five weeks (extraneous β = −.388), a novelty effect visible on a cognitive measure rather than an engagement one.
+
+Content-aligned humor can lower intrinsic load without removing the task. [[xie-lightening-load-effects-agent-generated-2026|Xie, Liu, and Hu (2026)]] ran a 2 × 2 experiment with 116 Chinese university students and a generative AI instructional agent that delivered content-related humor or neutral explanations and open- or close-ended questions. Humor reduced intrinsic cognitive load without raising extraneous load or lowering germane load, and improved knowledge retention and intrinsic motivation; question format had no significant effect.
 
 ## When help becomes the load
 

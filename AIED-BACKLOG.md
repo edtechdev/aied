@@ -7,7 +7,7 @@
 > **Scope of this file:** it lists work in progress only — articles whose full text is still being sought, and pages waiting on a source before their practice and limitations sections can be written. Candidates appear here only while they are being pursued, and no outcome is recorded; items judged unsuitable for the knowledge base are tracked outside this repository.
 
 **Last updated:** 2026-12-20
-**Total backlog:** 7 articles awaiting a full text · 389 candidates ranked for a later run · 52 truncated source texts awaiting PDFs · 19 pages awaiting a full text before their practice and limitations sections can be written
+**Total backlog:** 7 articles awaiting a full text · 379 candidates ranked for a later run · 52 truncated source texts awaiting PDFs · 19 pages awaiting a full text before their practice and limitations sections can be written
 
 ## Awaiting full text
 
@@ -54,7 +54,7 @@ pages still need a PDF supplied. They are left intact rather than being declined
 
 ## Ranked for a later run — 2026-12-20 (open-access scan)
 
-Open-access candidates from the 2026-12-20 scan, screened against the wiki and the existing backlog. All 396 candidates are queued here; no per-run cap limits how many may be added to the backlog.
+Open-access candidates from the 2026-12-20 scan, screened against the wiki and the existing backlog. All 386 candidates are queued here; no per-run cap limits how many may be added to the backlog.
 
 - [Emotion-related responses in VR classroom simulations: An AI-based analysis of preservice teachers’ conflict management](https://doi.org/10.1007/s10639-026-14140-8) — DOI: 10.1007/s10639-026-14140-8
 - [Beyond AI Literacy: Exploring Pre-Service Teachers’ Pedagogical and Ethical Reasoning in Generative AI Integration in Education](https://doi.org/10.1177/07356331261479569) — DOI: 10.1177/07356331261479569
@@ -63,22 +63,12 @@ Open-access candidates from the 2026-12-20 scan, screened against the wiki and t
 - [Development and Validation of AI Acceptance Scale (AI-AS) for Learners in Higher Education](https://doi.org/10.1007/s11528-026-01209-x) — DOI: 10.1007/s11528-026-01209-x
 - [Role of Ethical Principles and AI Characteristics in Shaping Generative AI Use in Higher Education and Its Impact on Academic Performance](https://doi.org/10.1177/07356331261463140) — DOI: 10.1177/07356331261463140
 - [Revisiting the Ethical Boundaries and Disclosure Practices of AI-infused Academic Writing: a Scopus-based Bibliometric Analysis](https://doi.org/10.1007/s10805-026-09753-0) — DOI: 10.1007/s10805-026-09753-0
-- [Learners’ priority criteria for evaluating data-driven learning tools: An analytic hierarchy process study with traditional and GenAI-based concordancers](https://doi.org/10.1017/s0958344026100512) — DOI: 10.1017/s0958344026100512
-- [Lightening the load: Effects of AI agent generated humor and question-asking type on cognitive load and learning in online instruction](https://doi.org/10.58459/rptel.2027.22019) — DOI: 10.58459/rptel.2027.22019
-- [Language learners’ social media engagement, autonomy, and algorithmic awareness](https://doi.org/10.58459/rptel.2027.22020) — DOI: 10.58459/rptel.2027.22020
 - [Redefining and measuring student agency in AI-assisted learning: Development and validation of the agentic engagement with AI (AE-AI) scale](https://doi.org/10.1016/j.compedu.2026.105687) — DOI: 10.1016/j.compedu.2026.105687
-- [Sentiment Differences in Resolving Moral Dilemmas: An Analysis of Student Attitudes and Large Language Models](https://doi.org/10.1007/s10805-026-09746-z) — DOI: 10.1007/s10805-026-09746-z
-- [Digital scaffolding for minority language learners: a multi-stakeholder analysis of technology integration in the Chinese Mainland](https://doi.org/10.1007/s44436-026-00034-6) — DOI: 10.1007/s44436-026-00034-6
-- [A Biological Learning Theory: How We Learn in the Era of AI](https://doi.org/10.1007/s10956-026-10340-6) — DOI: 10.1007/s10956-026-10340-6
 - [Dose-response patterns in mathematics intervention for at-risk K–3 learners: implications for progress monitoring](https://doi.org/10.1007/s44436-026-00036-4) — DOI: 10.1007/s44436-026-00036-4
-- [AIGC-enhanced learning analytics in film education: a decision-making framework for creative pedagogy in Chinese higher education](https://doi.org/10.1186/s41239-026-00593-x) — DOI: 10.1186/s41239-026-00593-x
-- [Teaching Environmental Science Communication: A Multimodal and AI-Enhanced Framework Supported by Applied Case Studies](https://doi.org/10.3390/educsci16060893) — DOI: 10.3390/educsci16060893
 - [How are combinations of human-written words and LLM-generated words by ChatGPT, Copilot, Gemini and Grammarly detected by Turnitin?](https://doi.org/10.1007/s10639-026-14049-2) — DOI: 10.1007/s10639-026-14049-2
 - [Examining the ethics of generative artificial intelligence within the scope of awareness and behavior](https://doi.org/10.1007/s12528-026-09499-z) — DOI: 10.1007/s12528-026-09499-z
-- [‘GenAI’ Literature Search Tools and Scholarly Diversity: An Algorithmic Ethnographical Analysis](https://doi.org/10.55982/openpraxis.18.2.970) — DOI: 10.55982/openpraxis.18.2.970
 - [TPACK in the Age of Context and Artificial Intelligence: Punya Mishra on the “Wicked Problem” of AI and Why Algorithms Can’t Replace Context](https://doi.org/10.55982/openpraxis.18.2.1093) — DOI: 10.55982/openpraxis.18.2.1093
 - [Rethinking Education Innovation for Sustainable Development in the AI Era: A G20 Policy-Oriented Perspective](https://doi.org/10.55982/openpraxis.18.2.1192) — DOI: 10.55982/openpraxis.18.2.1192
-- [Exploring the Experiences of Online and Distance Learners with Visual Impairments in Regard to AI-Assisted Narration](https://doi.org/10.55982/openpraxis.18.2.802) — DOI: 10.55982/openpraxis.18.2.802
 - [Effects of Generative AI on Engagement and Performance Within Asynchronous Online Courses](https://doi.org/10.55982/openpraxis.18.2.980) — DOI: 10.55982/openpraxis.18.2.980
 - [Who does my child believe: Me or an AI-framed artificial informant? A home-based event-boundary paradigm for epistemic deference (trust) in early childhood](https://doi.org/10.1007/s44436-026-00035-5) — DOI: 10.1007/s44436-026-00035-5
 - [Understanding the Generative AI Divide: Faculty and Student Perspectives in Higher Education](https://doi.org/10.24059/olj.v30i2.5911) — DOI: 10.24059/olj.v30i2.5911
