@@ -7,7 +7,7 @@
 > **Scope of this file:** it lists work in progress only — articles whose full text is still being sought, and pages waiting on a source before their practice and limitations sections can be written. Candidates appear here only while they are being pursued, and no outcome is recorded; items judged unsuitable for the knowledge base are tracked outside this repository.
 
 **Last updated:** 2026-12-20
-**Total backlog:** 7 articles awaiting a full text · 337 candidates ranked for a later run · 52 truncated source texts awaiting PDFs · 19 pages awaiting a full text before their practice and limitations sections can be written
+**Total backlog:** 7 articles awaiting a full text · 327 candidates ranked for a later run · 52 truncated source texts awaiting PDFs · 19 pages awaiting a full text before their practice and limitations sections can be written
 
 ## Awaiting full text
 
@@ -61,7 +61,7 @@ In-scope candidates from the 2026-12-18..21 scan ranked worth ingesting but beyo
 
 ## Ranked for a later run — 2026-12-20 (open-access scan)
 
-Open-access candidates from the 2026-12-20 scan, screened against the wiki and the existing backlog. All 344 candidates are queued here; no per-run cap limits how many may be added to the backlog.
+Open-access candidates from the 2026-12-20 scan, screened against the wiki and the existing backlog. All 334 candidates are queued here; no per-run cap limits how many may be added to the backlog.
 
 - [Emotion-related responses in VR classroom simulations: An AI-based analysis of preservice teachers’ conflict management](https://doi.org/10.1007/s10639-026-14140-8) — DOI: 10.1007/s10639-026-14140-8
 - [Beyond AI Literacy: Exploring Pre-Service Teachers’ Pedagogical and Ethical Reasoning in Generative AI Integration in Education](https://doi.org/10.1177/07356331261479569) — DOI: 10.1177/07356331261479569
@@ -74,16 +74,6 @@ Open-access candidates from the 2026-12-20 scan, screened against the wiki and t
 - [Dose-response patterns in mathematics intervention for at-risk K–3 learners: implications for progress monitoring](https://doi.org/10.1007/s44436-026-00036-4) — DOI: 10.1007/s44436-026-00036-4
 - [Artificial intelligence as a catalyst for transformation: EFL learners’ perceptions of AI-powered language tools in delivering effective oral and written corrective feedback](https://doi.org/10.58459/rptel.2027.22014) — DOI: 10.58459/rptel.2027.22014
 - [The Impact of Generative Artificial Intelligence on Academic Development of Chinese Students in Humanities and Social Sciences](https://doi.org/10.3390/educsci16060814) — DOI: 10.3390/educsci16060814
-- [The disruptiveness of AI-chatbot writing: a study on perspectives of academics in Africa about ChatGPT in academic writing](https://doi.org/10.3389/feduc.2026.1729090) — DOI: 10.3389/feduc.2026.1729090
-- [Proposed vision for developing an adaptive e-learning environment based on artificial intelligence: a theoretically-grounded framework and its suitability from the perspective of experts](https://doi.org/10.3389/feduc.2026.1727393) — DOI: 10.3389/feduc.2026.1727393
-- [Institutional approaches to generative AI management in higher education: a systematic review](https://doi.org/10.3389/feduc.2026.1814426) — DOI: 10.3389/feduc.2026.1814426
-- [Inclusive co-creation with adults with Down syndrome: a sequential psychological model of self-worth, creative competence, and creative self-efficacy in AI-supported design education](https://doi.org/10.3389/feduc.2026.1767246) — DOI: 10.3389/feduc.2026.1767246
-- [Artificial intelligence in STEM education: applications, learning outcomes, and methodological gaps (2016–2025)](https://doi.org/10.3389/feduc.2026.1791361) — DOI: 10.3389/feduc.2026.1791361
-- [Reframing pre-service teacher competencies in the age of AI-mediated CLIL instruction: a theoretical review](https://doi.org/10.3389/feduc.2026.1680743) — DOI: 10.3389/feduc.2026.1680743
-- [Italian School Teachers’ Attitudes Toward Artificial Intelligence and Perceptions of AI in Teaching Practices: Socio-Professional Correlates](https://doi.org/10.3390/educsci16050755) — DOI: 10.3390/educsci16050755
-- [Digital technologies for early childhood assessment and evaluation: emerging implications in a GenAI world](https://doi.org/10.1007/s44436-026-00032-8) — DOI: 10.1007/s44436-026-00032-8
-- [Lab perceptual training and robot-assisted training in improving speech prosody of autistic children](https://doi.org/10.1038/s41539-026-00425-7) — DOI: 10.1038/s41539-026-00425-7
-- [Exploring the Potential of Generative AI for Academic Support in Open and Distance Learning: A Case Study of Learner Experiences](https://doi.org/10.19173/irrodl.v27i2.9289) — DOI: 10.19173/irrodl.v27i2.9289
 - [Artificial Intelligence in Education: Mapping Adaptive Learning and Learning Analytics in K–12 Online, Virtual, and Distance Learning](https://doi.org/10.19173/irrodl.v27i2.9370) — DOI: 10.19173/irrodl.v27i2.9370
 - [AI as a Pedagogical Scaffold: Enhancing English as a Foreign Language Argumentative Writing and Critical Thinking in a Distributed Learning Environment](https://doi.org/10.19173/irrodl.v27i2.9499) — DOI: 10.19173/irrodl.v27i2.9499
 - [User Wants, Needs and Resistance in the Postdigital University: Prioritizing Pedagogical Concerns in Learning Analytics Design](https://doi.org/10.1007/s10758-026-09968-5) — DOI: 10.1007/s10758-026-09968-5

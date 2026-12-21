@@ -1,7 +1,7 @@
 ---
 title: "Community of Inquiry"
 created: "2026-08-23T15:30:00-04:00"
-updated: "2026-12-15T07:57:47-05:00"
+updated: "2026-12-21T10:18:52-05:00"
 type: concept
 foundations: [critical-thinking]
 pedagogy: [online-teaching-and-learning, pedagogy]
@@ -11,11 +11,15 @@ confidence: high
 connected_faqs: [asynchronous-online-courses-ai]
 reviewed_by: [editor]
 connected_concepts: [online-teaching-and-learning, generative-ai, constructivist, pedagogy, critical-thinking, assessment, human-ai-collaboration, student-engagement, llm, ai-literacy, authentic-assessment, trust-calibration]
-connected_articles: [doo-genai-community-of-inquiry-scoping-review-2026, genai-social-annotation-epistemic-network-analysis-2026, reconceptualizing-community-inquiry-generative-ai, ai-communities-of-inquiry-2026, ai-online-education-engagement-satisfaction-2026, reflective-triangle-model-teacher-ai-2026, llm-facilitation-timing-online-discussions]
+connected_articles: [doo-genai-community-of-inquiry-scoping-review-2026, genai-social-annotation-epistemic-network-analysis-2026, reconceptualizing-community-inquiry-generative-ai, ai-communities-of-inquiry-2026, ai-online-education-engagement-satisfaction-2026, reflective-triangle-model-teacher-ai-2026, llm-facilitation-timing-online-discussions, oncu-exploring-potential-generative-academic-support-2026]
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1214
     role: revision
     date: "2026-12-15"
+    agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-21"
     agent: hermes-agent
 ---
 
@@ -48,6 +52,8 @@ CoI originated in, and remains most strongly associated with, [[online-teaching-
 ## CoI under generative-AI pressure
 
 GenAI destabilises the assumption that indicators of presence can be attributed primarily to human learners and [[teacher-role|instructor]]s (see [[reconceptualizing-community-inquiry-generative-ai|Ba, Gašević, Lim & Anderson]]). It can:
+
+Generative AI can also be examined as a teaching presence in distance courses. [[oncu-exploring-potential-generative-academic-support-2026|Öncü et al. (2026)]] interviewed volunteers and analyzed dialogue transcripts from an online Web Publishing course at a large open university in Türkiye, comparing free use with structured weekly tasks. Learners experienced the ChatGPT-4o application, grounded in the course textbook, as reducing transactional distance and supporting self-regulation and self-assessment. Structured tasks made interaction more purposeful, but learners reported occasional inaccuracies, technical barriers, and a wish for platform integration; the authors present the single-course findings as preliminary.
 
 - **Inflate cognitive presence** — fluent machine-generated explanations accelerate sense-making but risk premature closure when coherence is mistaken for warrant.
 - **Mimic social presence** — machine-produced utterances can resemble empathy and responsiveness with high linguistic credibility, complicating relational accountability.

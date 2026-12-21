@@ -1,7 +1,7 @@
 ---
 title: STEM Education
 created: "2026-08-09T07:47:05-04:00"
-updated: "2026-12-20T17:25:08-05:00"
+updated: "2026-12-21T10:18:52-05:00"
 type: concept
 foundations: [computational-thinking]
 technology: [intelligent-tutoring]
@@ -12,7 +12,7 @@ confidence: high
 connected_resources: [teacher-dev]
 reviewed_by: [editor]
 connected_concepts: [learner-identity, business-education, cs-education, math-education, physics-education, computational-thinking, k-12, higher-ed, intelligent-tutoring, automated-assessment, formative-assessment, personalized-learning, llm, discipline-specific-aied, teacher-education, chemistry-education, biology-education]
-connected_articles: [ai-pedagogical-accompaniment-amico, lnenicka-secondary-students-genai-stem-2026, dai-chatbots-problem-posing-primary-2026, jiang-chatgpt-inquiry-steam-review-2026, niri-steam-ai-literacy-review-2026, bin-bakheet-adaptive-ai-stem-deep-learning-2026, chen-preservice-teachers-chatgpt-lpa-2026, zhang-ct-ai-training-test-2026, liu-tool-tutor-crutch-programming-2026, becker-chatgpt-typology-physics-2026, ai-powered-personalized-learning-elementary-fractions-2026, concept-catalyst-engineering-scaffolds, generative-ai-reduced-study-time-math, avraamidou-ai-colonization-science-education, ai-science-chemistry-education-systematic-review-2025, ai-information-extraction-undergraduate-thesis-2026, simulation-assisted-drone-learning-stem-2026, luo-tahir-chatgpt-steam-lesson-planning-2026, ai-supported-instruction-stem-meta-analysis-2026, caee-digital-twins-stem-education-systematic-review-2026, structured-genai-training-physics-problem-solving-rct-2026, intelligent-tutoring-mathematics-education-review-2026, bewersdorff-ai-interest-cs-stem-2026, ai-secondary-stem-education-systematic-review-2026, chasanidou-ai-literacy-steam-review-2026, weckel-learners-contributors-infused-stem-program-2026]
+connected_articles: [ai-pedagogical-accompaniment-amico, lnenicka-secondary-students-genai-stem-2026, dai-chatbots-problem-posing-primary-2026, jiang-chatgpt-inquiry-steam-review-2026, niri-steam-ai-literacy-review-2026, bin-bakheet-adaptive-ai-stem-deep-learning-2026, chen-preservice-teachers-chatgpt-lpa-2026, zhang-ct-ai-training-test-2026, liu-tool-tutor-crutch-programming-2026, becker-chatgpt-typology-physics-2026, ai-powered-personalized-learning-elementary-fractions-2026, concept-catalyst-engineering-scaffolds, generative-ai-reduced-study-time-math, avraamidou-ai-colonization-science-education, ai-science-chemistry-education-systematic-review-2025, ai-information-extraction-undergraduate-thesis-2026, simulation-assisted-drone-learning-stem-2026, luo-tahir-chatgpt-steam-lesson-planning-2026, ai-supported-instruction-stem-meta-analysis-2026, caee-digital-twins-stem-education-systematic-review-2026, structured-genai-training-physics-problem-solving-rct-2026, intelligent-tutoring-mathematics-education-review-2026, bewersdorff-ai-interest-cs-stem-2026, ai-secondary-stem-education-systematic-review-2026, chasanidou-ai-literacy-steam-review-2026, weckel-learners-contributors-infused-stem-program-2026, pacheco-olea-stem-education-applications-learning-outcomes-2026]
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1214
     role: revision
@@ -25,6 +25,10 @@ ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1214
     role: revision
     date: "2026-12-20"
+    agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-21"
     agent: hermes-agent
 ---
 
@@ -43,6 +47,8 @@ ai_assist:
 ### STEM as the primary AIED domain
 
 The disciplines section sorts subject pages into four clusters — [[humanities-education|humanities and arts]], [[social-sciences-education|social sciences]], STEM, and the [[professions-education|professions]] — and STEM is the largest of them by a wide margin, which is itself a finding about where AI-in-education evidence accumulates.
+
+STEM education is also where AI publications have grown fastest. [[pacheco-olea-stem-education-applications-learning-outcomes-2026|Pacheco-Olea and Villacís-Macías (2026)]] mapped 826 Scopus and Web of Science articles and read the most cited closely. Output accelerated sharply after 2020, citation networks concentrated in the United States, China, and the United Kingdom, and five clusters spanned learning analytics, engineering education, AI literacy, immersive technologies, and generative AI. The authors report moderate achievement gains where scaffolding was structured and unresolved disagreement about assessment integrity, but the citation-weighted design shows attention more than classroom effects.
 
 - **Mathematics:** [[math-education|Math education]] research spans [[generative-ai-reduced-study-time-math|GenAI impact on math learning]], [[ai-powered-personalized-learning-elementary-fractions-2026|elementary fraction tutoring]], and [[student-math-competence-clustering|competence clustering]].
 - **Mathematics ITS evidence is bounded and conditional.** A structured narrative review of 20 publications (2020–April 2026) found the clearest measured advantage for real-time diagnostic [[feedback|feedback]] layered onto the same adaptive system, yet concluded that intelligent tutoring supports mathematics learning only when valid [[student-modeling|learner modeling]], calibrated scaffolding and teacher mediation combine, and that scalability is technical, not educational ([[intelligent-tutoring-mathematics-education-review-2026|Ogunsakin et al. (2026)]]).
