@@ -184,17 +184,17 @@ Every FAQ page is a curated question-and-answer:
 
 ```yaml
 ---
-title: "Question being answered?"
+title: "When should a tutor offer a hint?"
 created: "YYYY-MM-DDTHH:MM:SS±HH:MM"  # quote + full timestamp
 updated: "YYYY-MM-DDTHH:MM:SS±HH:MM"  # quote + full timestamp; bump on significant edits
 type: faq
-# Topic facets: concept slugs from THEIR OWN registry section (optional, no tags field).
-ethics: [academic-integrity]
+audience: [instructors]
 ---
 
-# Question being answered?
+Wait for the student to try the next step, then offer a hint when they are stuck or the task is
+inaccessible. Ask what they have already tried before giving a worked example.
 
-Narrative answer with embedded [[wikilinks]] to concepts, articles, and other FAQs.
+Load `kb-faq-page-editorial` for the writing standard; use `wiki-faq-pages` for page wiring and checks.
 ```
 
 FAQ pages have **no** `sources`, **no** Connected Concepts/Connected Articles/Citation sections — they
