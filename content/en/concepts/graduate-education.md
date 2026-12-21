@@ -1,7 +1,7 @@
 ---
 title: Graduate Education
 created: "2026-11-15T00:10:00-05:00"
-updated: "2026-12-21T07:06:59-05:00"
+updated: "2026-12-21T10:51:52-05:00"
 type: concept
 pedagogy: [professional-training, self-regulated-learning, scaffolding, metacognition, collaborative-learning]
 technology: [generative-ai, llm, simulation, intelligent-tutoring, learning-analytics]
@@ -27,7 +27,7 @@ ai_assist:
     date: "2026-12-21"
     agent: hermes-agent
 connected_concepts: [academic-integrity, assessment-validity, ai-literacy, cognitive-offloading, evaluative-judgment, professional-training, medical-education, business-education, career-development-and-readiness, oral-assessment]
-connected_articles: [genai-medical-education-transformation-review-2026, packard-thinking-partner-framework-adult-learners-2026, issa-teamwork-framework-academic-integrity-2024, genai-dependence-research-creativity-2026, giancotti-data-provenance-health-ai-curricula-2026, ai-tutor-modality-randomized-field-experiment-2026, assigned-ai-preclass-student-engagement-2026, llm-grading-assistants-public-health-2026, genai-cognitive-offloading-learner-agency-review-2026, patrick-ai-higher-order-thinking-systematic-review-2025, morales-cevallos-ai-forensic-science-education-2026, luo-ai-readiness-graduate-research-self-efficacy-2026, guanilo-pareja-genai-doctoral-supervision-2026, chen-genai-self-directed-learning-graduate-seminar-2026, zaripova-genai-self-regulation-neuroai-competence-2026, idea-model-doctoral-education-genai-2026, puri-rethinking-doctoral-careers-ai-reshaped-academy-2026, brown-promise-paradox-doctoral-education-2026, parra-graduate-students-frontier-genai-emerging-2026]
+connected_articles: [genai-medical-education-transformation-review-2026, packard-thinking-partner-framework-adult-learners-2026, issa-teamwork-framework-academic-integrity-2024, genai-dependence-research-creativity-2026, giancotti-data-provenance-health-ai-curricula-2026, ai-tutor-modality-randomized-field-experiment-2026, assigned-ai-preclass-student-engagement-2026, llm-grading-assistants-public-health-2026, genai-cognitive-offloading-learner-agency-review-2026, patrick-ai-higher-order-thinking-systematic-review-2025, morales-cevallos-ai-forensic-science-education-2026, luo-ai-readiness-graduate-research-self-efficacy-2026, guanilo-pareja-genai-doctoral-supervision-2026, chen-genai-self-directed-learning-graduate-seminar-2026, zaripova-genai-self-regulation-neuroai-competence-2026, idea-model-doctoral-education-genai-2026, puri-rethinking-doctoral-careers-ai-reshaped-academy-2026, brown-promise-paradox-doctoral-education-2026, parra-graduate-students-frontier-genai-emerging-2026, parker-defining-assessing-literacy-researchers-across-2026]
 ---
 
 > **Graduate Education** — advanced study after a bachelor's degree, in master's, doctoral, or professional programs, where candidates learn to frame questions, produce evidence, and defend their conclusions.
@@ -55,6 +55,7 @@ A polished product used to be reasonable evidence that its author understood the
 - **A research meeting can be designed to expose reasoning.** Prunuske and Adams-Phillips propose three windows for laboratory meetings: [[metacognition|metacognitive]] calibration, conceptual explanation, and [[collaborative-learning|collaborative]] sensemaking, each with diagnostic questions. Their illustrative case is an AI summary that never saw the incubator logs, and a technician who stayed silent. It is a perspective piece with no data ([[prunuske-cognitive-windows-research-meetings-2026]]).
 
 - **Disclosure records use; it does not establish warrant.** Mirończuk separates routine delegation from [[cognitive-offloading|cognitive delegation]], where an output shapes which claims or methods count. About 70% of analyzed journals have [[educational-policy-ai|AI policies]], yet explicit disclosure appears in roughly 0.1% of publications since 2023 ([[authorial-warrant-ai-supported-scholarship-2026]]).
+- AI literacy for researchers is being separated from student-facing frameworks. [[parker-defining-assessing-literacy-researchers-across-2026|Parker and Becker (2026)]] extend Bourdieu to treat generative AI as a cultural intermediary that shapes scholarly norms through training data and interface design, moving accountability away from an identifiable agent. They adapt functional, critical, and rhetorical literacy into a capability map and rubric across the research lifecycle. Practitioner feedback informed the tools, but the authors report no formal validation.
 
 - **Ownership can be assessed apart from product quality.** Rothwell separates product quality, provenance, demonstrated capability, and learning as change, then defines cognitive ownership across eight indicators. His mutual evaluation has students evaluate first, [[teacher-role|instructors]] independently, and disagreement become the object of inquiry ([[assessing-learning-when-ai-produces-product-2026]]).
 

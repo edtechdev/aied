@@ -1,7 +1,7 @@
 ---
 title: AI Use and Disclosure Statements
 created: "2026-08-27T11:17:52-04:00"
-updated: "2026-12-20T05:29:26-05:00"
+updated: "2026-12-21T10:51:52-05:00"
 type: concept
 technology: [generative-ai]
 assessment: [assessment, academic-integrity]
@@ -12,7 +12,7 @@ confidence: high
 institutions: [educational-policy-ai]
 reviewed_by: [editor]
 connected_concepts: [academic-integrity, ethics, trust, trust-calibration, governance, educational-policy-ai, assessment, authentic-assessment, ai-literacy, self-regulated-learning, help-seeking, equity-in-ai-education, generative-ai, higher-ed, ai-misuse-learning-harm, ai-detection, parents-and-families, social-norms-ai-use]
-connected_articles: [liu-genai-truthful-declaration-tpb-deterrence-2026, wu-lam-genai-writing-assessment-professors-2026, kirsanov-beyond-detection-ai-online-assessments-2026, chang-should-i-tell-my-teacher-ai-disclosure-2026, vetter-hidden-cost-disclosure-genai-2026, gonsalves-student-non-compliance-ai-declarations-2025, teichmann-detecting-undetectable-misconduct-2026, mohamed-temimi-assessment-imperfect-information-disclosure-2026, student-perspectives-ai-writing-grading-2026, qian-governing-genai-higher-ed-policy-2026, gutowski-hurley-genai-policy-legal-education-2025, ai-written-admissions-essays-penalized-2026, obhdp-ai-disclosure-erodes-trust-2025, authorial-warrant-ai-supported-scholarship-2026, fu-ai-label-authenticity-trust-generated-videos-2026, benmessaoud-genai-course-materials-faculty-2026, ai-declarations-education-scoping-2026, yan-tacit-regulation-ai-peer-personas-2027, tyskbo-genai-declarations-authorship-2026]
+connected_articles: [liu-genai-truthful-declaration-tpb-deterrence-2026, wu-lam-genai-writing-assessment-professors-2026, kirsanov-beyond-detection-ai-online-assessments-2026, chang-should-i-tell-my-teacher-ai-disclosure-2026, vetter-hidden-cost-disclosure-genai-2026, gonsalves-student-non-compliance-ai-declarations-2025, teichmann-detecting-undetectable-misconduct-2026, mohamed-temimi-assessment-imperfect-information-disclosure-2026, student-perspectives-ai-writing-grading-2026, qian-governing-genai-higher-ed-policy-2026, gutowski-hurley-genai-policy-legal-education-2025, ai-written-admissions-essays-penalized-2026, obhdp-ai-disclosure-erodes-trust-2025, authorial-warrant-ai-supported-scholarship-2026, fu-ai-label-authenticity-trust-generated-videos-2026, benmessaoud-genai-course-materials-faculty-2026, ai-declarations-education-scoping-2026, yan-tacit-regulation-ai-peer-personas-2027, tyskbo-genai-declarations-authorship-2026, slimi-impact-authorship-pedagogy-integrity-2023-2026]
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1214
     role: revision
@@ -21,6 +21,10 @@ ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1214
     role: revision
     date: "2026-12-20"
+    agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-21"
     agent: hermes-agent
 ---
 
@@ -60,6 +64,7 @@ A different axis comes from language [[teacher-education|teacher education]], wh
 - **The deterrence structure splits by target.** Among 466 students, certainty that non-disclosure would be detected tracked more favorable attitudes (β = 0.643), while certainty that declaring would expose improper use tracked less favorable ones (β = −2.175), and heavier non-disclosure penalties were negatively associated with both attitude and control. The improper-use estimates rest on collinear predictors (variance inflation above 9), so they are unstable ([[liu-genai-truthful-declaration-tpb-deterrence-2026|Liu et al., 2026]]).
 - **Disclosure norms vary by discipline, language, and context.** Education, social-science, and [[stem-education|STEM]]/Health students disclose more than Business students; monolingual students may disclose less than [[multilingual-learning|multilingual]] students. International students in one study disclosed less, raising [[equity-in-ai-education|equity]] concerns. Disclosure norms do not develop automatically with academic progression.
 - **Disclosure norms are unsettled in professional programmes.** [[gutowski-hurley-genai-policy-legal-education-2025|Gutowski and Hurley (2025)]] report that ABA-approved US law schools disagree about whether any use of AI must be disclosed, describe student disclosure forms filed with instructors, and find no consensus on how scholarly or class [[writing-education|writing]] should cite AI — the Bluebook itself remains silent. They also predict that disclosure will eventually look as pointless as noting that a student used a search engine, a caution about the shelf life of the rules being written now, and they ground the norms question in [[legal-education|legal education]].
+- Disclosure is one fault line in a wider integrity settlement. [[slimi-impact-authorship-pedagogy-integrity-2023-2026|Slimi (2026)]] systematically reviewed 54 peer-reviewed studies and 6 international policy documents published between 2023 and 2025. Formal authorship rules reserving credit for humans coexist with normalized human-AI collaboration, disclosure norms are fragmented, and detection is described as an unstable arms race; pedagogical responses increasingly favor authentic assessment, oral examinations, and iterative portfolios. The evidence base is mostly small-scale, qualitative, or conceptual, with few longitudinal designs.
 
 ### Disclosure is not a detection mechanism
 

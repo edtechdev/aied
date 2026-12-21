@@ -7,7 +7,7 @@
 > **Scope of this file:** it lists work in progress only — articles whose full text is still being sought, and pages waiting on a source before their practice and limitations sections can be written. Candidates appear here only while they are being pursued, and no outcome is recorded; items judged unsuitable for the knowledge base are tracked outside this repository.
 
 **Last updated:** 2026-12-20
-**Total backlog:** 7 articles awaiting a full text · 317 candidates ranked for a later run · 52 truncated source texts awaiting PDFs · 19 pages awaiting a full text before their practice and limitations sections can be written
+**Total backlog:** 7 articles awaiting a full text · 307 candidates ranked for a later run · 52 truncated source texts awaiting PDFs · 19 pages awaiting a full text before their practice and limitations sections can be written
 
 ## Awaiting full text
 
@@ -61,7 +61,7 @@ In-scope candidates from the 2026-12-18..21 scan ranked worth ingesting but beyo
 
 ## Ranked for a later run — 2026-12-20 (open-access scan)
 
-Open-access candidates from the 2026-12-20 scan, screened against the wiki and the existing backlog. All 324 candidates are queued here; no per-run cap limits how many may be added to the backlog.
+Open-access candidates from the 2026-12-20 scan, screened against the wiki and the existing backlog. All 314 candidates are queued here; no per-run cap limits how many may be added to the backlog.
 
 - [Emotion-related responses in VR classroom simulations: An AI-based analysis of preservice teachers’ conflict management](https://doi.org/10.1007/s10639-026-14140-8) — DOI: 10.1007/s10639-026-14140-8
 - [Beyond AI Literacy: Exploring Pre-Service Teachers’ Pedagogical and Ethical Reasoning in Generative AI Integration in Education](https://doi.org/10.1177/07356331261479569) — DOI: 10.1177/07356331261479569
@@ -74,19 +74,9 @@ Open-access candidates from the 2026-12-20 scan, screened against the wiki and t
 - [Dose-response patterns in mathematics intervention for at-risk K–3 learners: implications for progress monitoring](https://doi.org/10.1007/s44436-026-00036-4) — DOI: 10.1007/s44436-026-00036-4
 - [Artificial intelligence as a catalyst for transformation: EFL learners’ perceptions of AI-powered language tools in delivering effective oral and written corrective feedback](https://doi.org/10.58459/rptel.2027.22014) — DOI: 10.58459/rptel.2027.22014
 - [The Impact of Generative Artificial Intelligence on Academic Development of Chinese Students in Humanities and Social Sciences](https://doi.org/10.3390/educsci16060814) — DOI: 10.3390/educsci16060814
-- [A temporal attention-based hybrid deep learning model for student performance and academic risk prediction](https://doi.org/10.3389/frai.2026.1811886) — DOI: 10.3389/frai.2026.1811886
-- [Living with generative AI: considering constructionist approaches to learning and methodological implications of process ontologies](https://doi.org/10.3389/feduc.2026.1797580) — DOI: 10.3389/feduc.2026.1797580
-- [Introducing the Edu-GenAI Rubric: A Theory-Informed Tool for Assessing the Educational Value of Large Language Models and AI Media Generators](https://doi.org/10.3390/educsci16050706) — DOI: 10.3390/educsci16050706
-- [ChatGPT as tutor and mentor in English phonetics: EFL students’ perceptions of concept learning and engagement](https://doi.org/10.3389/feduc.2026.1809370) — DOI: 10.3389/feduc.2026.1809370
-- [Can game theory explain grade inflation and AI cheating?: a non-technical conceptual analysis and proposed research program](https://doi.org/10.3389/feduc.2026.1813391) — DOI: 10.3389/feduc.2026.1813391
-- [Anchored to the text, owned by the student: a policy & practice review for generative AI in literature education](https://doi.org/10.3389/feduc.2026.1805617) — DOI: 10.3389/feduc.2026.1805617
-- [A systematic critical review of generative AI's impact on authorship, pedagogy, and integrity (2023–2025)](https://doi.org/10.3389/feduc.2026.1769680) — DOI: 10.3389/feduc.2026.1769680
-- [Professional identity in AI-supported EFL teaching: a comparative qualitative study of pre-service and in-service teachers](https://doi.org/10.3389/feduc.2026.1783566) — DOI: 10.3389/feduc.2026.1783566
 - [Generative
                     AI
                     for Collaborative Learning: Fostering Critical Thinking in Teacher Education](https://doi.org/10.1002/jcal.70256) — DOI: 10.1002/jcal.70256
-- [Ensemble machine learning framework with SHAP and LIME for accurate early prediction of student success in online learning environments](https://doi.org/10.1038/s41598-026-49894-1) — DOI: 10.1038/s41598-026-49894-1
-- [Defining and assessing AI literacy for researchers across the research lifecycle](https://doi.org/10.3389/feduc.2026.1827603) — DOI: 10.3389/feduc.2026.1827603
 - [Current status of responsible use of generative AI in senior high school science teaching in China](https://doi.org/10.3389/feduc.2026.1800516) — DOI: 10.3389/feduc.2026.1800516
 - [Crisis management in distance education in the age of artificial intelligence: opportunities, challenges and ethical dimensions](https://doi.org/10.3389/feduc.2026.1791475) — DOI: 10.3389/feduc.2026.1791475
 - [Boosting self-directed learning in virtual reality: the role of gpt-driven feedback for low achievers](https://doi.org/10.1007/s10639-026-14015-y) — DOI: 10.1007/s10639-026-14015-y

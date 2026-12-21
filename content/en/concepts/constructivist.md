@@ -2,7 +2,7 @@
 connected_resources: [vibes-diy]
 title: Constructivism
 created: "2026-07-28T10:44:35-04:00"
-updated: "2026-12-20T12:52:00-05:00"
+updated: "2026-12-21T10:51:52-05:00"
 type: concept
 foundations: [learning-design]
 pedagogy: [active-learning, collaborative-learning, experiential-learning, learning-theories, scaffolding, self-regulated-learning]
@@ -10,7 +10,7 @@ technology: [generative-ai]
 confidence: high
 reviewed_by: [editor]
 connected_concepts: [community-of-inquiry, cognitive-psychology, active-learning, learning-by-teaching, scaffolding, self-regulated-learning, collaborative-learning, experiential-learning, project-based-learning, embodied-learning, learning-design, generative-ai, intelligent-tutoring, cognitive-offloading, agency, critical-thinking, ai-literacy, misconceptions, learning-theories, behaviorism, chemistry-education, theory-development-aied, productive-failure]
-connected_articles: [lee-learner-question-types-ai-education-2026, mishra-control-vs-agency-history-2025, code-to-learn-genai-artifact-construction-2026, ai-writes-code-student-writes-model-2026, ai-vocational-education-training-review, generative-refusal-ai-tools-for-thought, genai-mindtool-generative-learning, ai-agents-constructive-conflict-design-education-2026, hingle-collaborative-ai-literacy-2025, ai-internal-feedback-evaluative-judgments, icap-cognitive-engagement-llm-agents, conversational-ai-tutors-framework, embodied-inquiry-ai-facilitator-physics-2026, beyond-detection-authentic-assessment-ai-2025, teacher-ai-teaming-five-levels, learning-with-machines-toward-a-theory-of-epistemic-co-agency, ojeda-ramirez-community-based-ai-learning, vargas-ai-catalyst-situated-learning-2026, niari-ai-pedagogical-mediator-collaborative-learning, educational-robotics-pathways-2026, cogevolution-student-cognitive-evolution-agent-2026, synthetic-position-self-authorship-2026, stromberg-generative-ai-learning-penalty-secondary-2026, levin-new-constructionism-papert-peirce-2026]
+connected_articles: [lee-learner-question-types-ai-education-2026, mishra-control-vs-agency-history-2025, code-to-learn-genai-artifact-construction-2026, ai-writes-code-student-writes-model-2026, ai-vocational-education-training-review, generative-refusal-ai-tools-for-thought, genai-mindtool-generative-learning, ai-agents-constructive-conflict-design-education-2026, hingle-collaborative-ai-literacy-2025, ai-internal-feedback-evaluative-judgments, icap-cognitive-engagement-llm-agents, conversational-ai-tutors-framework, embodied-inquiry-ai-facilitator-physics-2026, beyond-detection-authentic-assessment-ai-2025, teacher-ai-teaming-five-levels, learning-with-machines-toward-a-theory-of-epistemic-co-agency, ojeda-ramirez-community-based-ai-learning, vargas-ai-catalyst-situated-learning-2026, niari-ai-pedagogical-mediator-collaborative-learning, educational-robotics-pathways-2026, cogevolution-student-cognitive-evolution-agent-2026, synthetic-position-self-authorship-2026, stromberg-generative-ai-learning-penalty-secondary-2026, levin-new-constructionism-papert-peirce-2026, lee-living-generative-considering-constructionist-learning-2026]
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1214
     role: revision
@@ -19,6 +19,10 @@ ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1214
     role: revision
     date: "2026-12-20"
+    agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-21"
     agent: hermes-agent
 ---
 
@@ -55,6 +59,7 @@ A boundary on the theory is that constructivism presumes human-centered epistemi
 - **Construction over instruction.** Constructionism critiques "instructionism" — the assumption that [[teacher-role|teaching]] is the efficient transfer of knowledge — and instead positions learners as [[agentic-ai|autonomous agents]] who construct understanding through projects and experimentation (Papert, 1980, *Mindstorms*).
 - **Lineage into modern [[edtech-platform|edtech]].** Logo's emphasis on creative, hands-on construction underpins [[game-based-learning|game-based learning]], [[project-based-learning|project-based learning]], [[educational-robotics|robotics]] (LEGO Mindstorms, [[cs-education|Scratch]], programmable bricks), and the broader maker movement.
 - **The constructionist legacy in AI.** Constructionism implies AI tools should serve as **materials to build with** — thinking tools and creative co-constructors that the learner directs — rather than as answer-providing instructors. This is the direct ancestor of the [[genai-mindtool-generative-learning|mindtool]] framing of generative AI and of design commitments that preserve [[agency|learner agency]] over the learning process.([[educational-robotics-pathways-2026|McLaughlin et al., 2026]])
+- Constructionism is also being stretched to account for generative systems that participate in the making. [[lee-living-generative-considering-constructionist-learning-2026|Lee and Budwig (2026)]] argue that educational research treats generative AI as a static tool when it is better understood as a co-constructive presence within sociotechnical ecologies. Drawing on constructionism and post-Cartesian metatheory, they propose a process-relational account in which learning, agency, and identity emerge through interaction, and commend embodied and design-based research; the mini review reports no new data.
 
 - **Constructionism in the GenAI era: learn by writing the model, not the code.** The arrival of code-generating AI has *renewed* constructionism as a design response rather than weakening it. Gousopoulos's **Code-to-Learn with Generative AI (CtL-GenAI)** framework synthesizes constructionism, [[cognitive-load-theory|cognitive-load theory]], [[self-regulated-learning|self-regulated learning]], the [[icap-framework|ICAP]] engagement model, [[productive-failure|productive failure]], and [[sociocultural-learning|sociocultural]] scaffolding for [[secondary-education|upper-secondary]] students building software with AI. Its organizing claim — **"the AI writes the code, but the student writes the model"** — reframes the construction target: when GenAI does the syntactic work of writing code, the learner's construction shifts to building and debugging the *conceptual model* the code expresses. CtL-GenAI defines model authorship as a construct with four facets and ordered levels carrying observable indicators. It formalizes a partial-credit, falsifiable measurement model to test whether such learning actually occurs.([[code-to-learn-genai-artifact-construction-2026|Gousopoulos, 2026]])([[ai-writes-code-student-writes-model-2026|Gousopoulos, 2026]]) This is constructionism's classic "make something shareable and debug it" updated so that the artifact the student makes and reflects on is a mental model made visible, not merely source code. It couples the theory to an explicit measurement program so the claim becomes empirically testable.
 
