@@ -7,7 +7,7 @@
 > **Scope of this file:** it lists work in progress only — articles whose full text is still being sought, and pages waiting on a source before their practice and limitations sections can be written. Candidates appear here only while they are being pursued, and no outcome is recorded; items judged unsuitable for the knowledge base are tracked outside this repository.
 
 **Last updated:** 2026-12-20
-**Total backlog:** 7 articles awaiting a full text · 307 candidates ranked for a later run · 52 truncated source texts awaiting PDFs · 19 pages awaiting a full text before their practice and limitations sections can be written
+**Total backlog:** 7 articles awaiting a full text · 297 candidates ranked for a later run · 52 truncated source texts awaiting PDFs · 19 pages awaiting a full text before their practice and limitations sections can be written
 
 ## Awaiting full text
 
@@ -61,7 +61,7 @@ In-scope candidates from the 2026-12-18..21 scan ranked worth ingesting but beyo
 
 ## Ranked for a later run — 2026-12-20 (open-access scan)
 
-Open-access candidates from the 2026-12-20 scan, screened against the wiki and the existing backlog. All 314 candidates are queued here; no per-run cap limits how many may be added to the backlog.
+Open-access candidates from the 2026-12-20 scan, screened against the wiki and the existing backlog. All 304 candidates are queued here; no per-run cap limits how many may be added to the backlog.
 
 - [Emotion-related responses in VR classroom simulations: An AI-based analysis of preservice teachers’ conflict management](https://doi.org/10.1007/s10639-026-14140-8) — DOI: 10.1007/s10639-026-14140-8
 - [Beyond AI Literacy: Exploring Pre-Service Teachers’ Pedagogical and Ethical Reasoning in Generative AI Integration in Education](https://doi.org/10.1177/07356331261479569) — DOI: 10.1177/07356331261479569
@@ -77,16 +77,6 @@ Open-access candidates from the 2026-12-20 scan, screened against the wiki and t
 - [Generative
                     AI
                     for Collaborative Learning: Fostering Critical Thinking in Teacher Education](https://doi.org/10.1002/jcal.70256) — DOI: 10.1002/jcal.70256
-- [Current status of responsible use of generative AI in senior high school science teaching in China](https://doi.org/10.3389/feduc.2026.1800516) — DOI: 10.3389/feduc.2026.1800516
-- [Crisis management in distance education in the age of artificial intelligence: opportunities, challenges and ethical dimensions](https://doi.org/10.3389/feduc.2026.1791475) — DOI: 10.3389/feduc.2026.1791475
-- [Boosting self-directed learning in virtual reality: the role of gpt-driven feedback for low achievers](https://doi.org/10.1007/s10639-026-14015-y) — DOI: 10.1007/s10639-026-14015-y
-- [Best of both worlds: combining LLMs and traditional ML for automated scoring of an open-response situational judgment test](https://doi.org/10.3389/feduc.2026.1756673) — DOI: 10.3389/feduc.2026.1756673
-- [AI readiness in schools: institutional policies and technological capacity in Spanish secondary education and vocational training](https://doi.org/10.3389/feduc.2026.1815816) — DOI: 10.3389/feduc.2026.1815816
-- [Enhancing self-regulated learning in online environments: challenges and opportunities for recommender system algorithms](https://doi.org/10.1007/s11423-026-10618-x) — DOI: 10.1007/s11423-026-10618-x
-- [Unpacking the impact mechanism of generative AI-based learning analytics technology on student learning engagement: the mediating role of community of inquiry and the moderating role of digital literacy](https://doi.org/10.1186/s41239-026-00591-z) — DOI: 10.1186/s41239-026-00591-z
-- [Secondary teachers´ beliefs about opportunities and threats of using generative artificial intelligence for teaching and learning](https://doi.org/10.1007/s10639-026-13990-6) — DOI: 10.1007/s10639-026-13990-6
-- [Irreplaceable teachers in the AI era are teacher leaders](https://doi.org/10.1007/s10639-026-14006-z) — DOI: 10.1007/s10639-026-14006-z
-- [Use of generative AI in database courses: a role-based review](https://doi.org/10.3389/feduc.2026.1795408) — DOI: 10.3389/feduc.2026.1795408
 - [The impact of educational technology courses on developing artificial intelligence (AI) competencies among students at the college of basic education in Kuwait](https://doi.org/10.3389/feduc.2026.1756986) — DOI: 10.3389/feduc.2026.1756986
 - [Empowering pre-service teachers with generative AI: a GenAI-TPACK-based approach to digital storytelling](https://doi.org/10.1007/s10639-026-13991-5) — DOI: 10.1007/s10639-026-13991-5
 - [Choosing not to use generative AI in higher education: a mixed methods study of student reasoning, assessment design, and AI literacy](https://doi.org/10.3389/feduc.2026.1813306) — DOI: 10.3389/feduc.2026.1813306

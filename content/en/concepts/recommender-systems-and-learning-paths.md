@@ -1,7 +1,7 @@
 ---
 title: Recommender Systems and Learning Paths
 created: "2026-09-16T14:29:36-04:00"
-updated: "2026-12-21T06:13:49-05:00"
+updated: "2026-12-21T11:07:05-05:00"
 type: concept
 foundations: [curriculum-design]
 technology: [adaptive-learning, knowledge-graph, learning-analytics, personalized-learning]
@@ -13,7 +13,7 @@ level: [higher ed, k 12]
 discipline: [cs education, learning sciences]
 reviewed_by: [editor]
 connected_concepts: [knowledge-graph, explainable-ai, curriculum-design, learning-design, learning-analytics, cognitive-diagnosis, knowledge-tracing, student-modeling, personalized-learning, adaptive-learning, intelligent-tutoring, bias-mitigation, equity-in-ai-education, human-in-the-loop-ai, self-directed-learning, lifelong-learning, trust-calibration, student-support-and-success]
-connected_articles: [hybrid-cf-kg-recommendation-multimodal-teaching-2026, fair-explainable-edu-recommendations, xai-teachers-trust-edtech-recommendations-2026, proprl-prerequisite-relation-learning, pattern-kc-programming-recommendation, learning-paths-patterns-learning-design-2026, bayesian-cognitive-diagnosis-personalized-learning-paths, knowledge-gap-detection-ai-tas, learnity-graphs-lifelong-learning-framework-2026, human-ai-collaboration-prerequisite-functions, dual-ai-learning-pathways-sdt-2026, ikram-ai-personalized-learning-review-2026, personapath-personalized-learning-paths-2026, exrec-exercise-recommendation-knowledge-tracing-2025, najem-behavioral-clustering-adaptive-learning-recommendation-2026, rahayu-reducing-learner-disorientation-mooc-learning-2026, shafirova-learners-social-media-engagement-autonomy-2026]
+connected_articles: [hybrid-cf-kg-recommendation-multimodal-teaching-2026, fair-explainable-edu-recommendations, xai-teachers-trust-edtech-recommendations-2026, proprl-prerequisite-relation-learning, pattern-kc-programming-recommendation, learning-paths-patterns-learning-design-2026, bayesian-cognitive-diagnosis-personalized-learning-paths, knowledge-gap-detection-ai-tas, learnity-graphs-lifelong-learning-framework-2026, human-ai-collaboration-prerequisite-functions, dual-ai-learning-pathways-sdt-2026, ikram-ai-personalized-learning-review-2026, personapath-personalized-learning-paths-2026, exrec-exercise-recommendation-knowledge-tracing-2025, najem-behavioral-clustering-adaptive-learning-recommendation-2026, rahayu-reducing-learner-disorientation-mooc-learning-2026, shafirova-learners-social-media-engagement-autonomy-2026, zhang-enhancing-self-regulated-learning-online-2026]
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1214
     role: revision
@@ -89,6 +89,8 @@ The three adjacent concepts cover adjacent ground and belong together. [[persona
 ## Implications for Practice
 
 Instructors can ask for explanations in curricular language rather than feature-importance charts, since domain-driven wording raised understandability, learned trust and acceptance with teachers. Instructional designers can audit recommendations for exposure across learner groups rather than accuracy alone, because catalog-level popularity bias persisted after fairness-aware training and a diversity reranker. Administrators can require group-level audit evidence before deployment, since human oversight is meaningful only if the person sees which groups are being served worse. Curriculum designers can inspect the design grammar a recommender learns from course planning data, including its bias toward transmission-oriented opening activities. Researchers can test whether a shorter path removes productive struggle, because ranking metrics and path efficiency rest on one study and one algorithm family and are not evidence of learning. Program leads can check a recommender's claimed inclusivity against its validation sample, since cold start and sparse histories leave quiet or unusual learners unseen in practice.
+
+Recommender support for self-regulated learning fails through interacting constraints rather than isolated bugs. [[zhang-enhancing-self-regulated-learning-online-2026|Zhang, Hew, and Maimaiti (2026)]] meta-synthesized 33 empirical studies against a three-tiered framework of data and experiments, user experience and interface design, and technical factors. They describe a recursive constraint in which weak interfaces and scaffolding drive disengagement, leaving sparse, low-quality analytics data that keeps algorithmic support generic. The review calls for aligning recommendations with learners' goals and validating them in real settings.
 
 ## Risks and Open Questions
 

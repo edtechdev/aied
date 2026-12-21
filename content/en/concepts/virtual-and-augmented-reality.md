@@ -1,7 +1,7 @@
 ---
 title: Virtual and Augmented Reality
 created: "2026-09-13T09:52:00-04:00"
-updated: "2026-12-18T06:13:28-05:00"
+updated: "2026-12-21T11:07:05-05:00"
 type: concept
 pedagogy: [embodied-learning, professional-training]
 technology: [generative-ai, multimodal, simulation]
@@ -10,7 +10,7 @@ confidence: high
 discipline: [medical education, stem education]
 reviewed_by: [editor]
 connected_concepts: [simulation, embodied-learning, multimodal, situated-learning, experiential-learning, game-based-learning, professional-training, generative-ai, prompt-engineering, agentic-ai, pedagogical-agent, rag, intelligent-tutoring, visualization, medical-education, accessibility, inclusive-learning, trust-calibration, cognitive-offloading, edtech-platform, arts-and-media-education, ai-avatars-and-synthetic-instructors]
-connected_articles: [genai-ar-physics-simulation-prompt-2026, mixed-reality-engineering-learning, medgame-llm-medical-education-gamification, tech-enhanced-tabletop-cybersecurity-education, genai-xr-architectural-design-education-2026, ai-ive-pbl-vocational-design-creativity-2026, luminote-llm-vr-stage-lighting-education-2026, vo-meta-memoria-genai-vr-interior-design-2026]
+connected_articles: [genai-ar-physics-simulation-prompt-2026, mixed-reality-engineering-learning, medgame-llm-medical-education-gamification, tech-enhanced-tabletop-cybersecurity-education, genai-xr-architectural-design-education-2026, ai-ive-pbl-vocational-design-creativity-2026, luminote-llm-vr-stage-lighting-education-2026, vo-meta-memoria-genai-vr-interior-design-2026, wang-boosting-self-directed-learning-virtual-2026]
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1214
     role: revision
@@ -23,6 +23,10 @@ ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1214
     role: revision
     date: "2026-12-18"
+    agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-21"
     agent: hermes-agent
 ---
 
@@ -57,6 +61,8 @@ The pilot is encouraging and preliminary in equal measure. With 29 second-year m
 ## AI inside the immersive environment
 
 The second direction is where AI stops authoring and starts teaching inside the headset, and it is where [[rag|retrieval grounding]] becomes load-bearing. An agentic immersive [[professional-training|training]] platform for high dose rate brachytherapy built a digital twin of the treatment suite — anatomically precise patient models, catheters, afterloaders, applicators. The twin let trainees see an applicator's spatial orientation relative to organs at risk, without a shielding room, a live radioactive source, or the privacy hazards of a physical pelvic exam. A knowledge-aware assistant grounded in [[medical-education|clinical]] guidelines supplied hands-free guidance through a three-tier voice interface (headset microphone to backend transcription and intent analysis to spatialised speech), which removes controller dependency during intricate maneuvers. Technically it worked: 3–5 second end-to-end latency across 50 Monte Carlo runs, context recall above 0.93 and answer relevance 0.87 on 52 expert-authored question-answer pairs, with a medical embedding model improving answer completeness.
+
+Inside the headset, generative AI is also being tested as responsive feedback. [[wang-boosting-self-directed-learning-virtual-2026|Wang et al. (2026)]] randomized 83 undergraduates within prior-achievement strata to GPT-4 or rule-based feedback in the same self-directed VR environment for 10 weeks. The GPT group scored higher on self-directed learning, motivation, cognitive level, and two hands-on tasks, with subgroup gains concentrated among average and low achievers. Participants came from one university, and retention and transfer were not tested.
 
 Its gaps define the current frontier of the pattern. Evaluation was objective metrics plus a single domain-expert user, not learners; there was no automated [[assessment|assessment]] or [[adaptive-learning|adaptive feedback]]; and the assistant cannot exceed the documents it was given, so institution-specific protocols and rare scenarios sit outside its competence. In other words, the tutoring intelligence inside immersive environments is still mostly **guidance**, not measurement — and the same platform architecture, with [[llm|model inference]] offloaded to a local GPU backend, is what makes hands-free guidance fast enough to be usable at all.
 

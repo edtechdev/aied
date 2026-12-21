@@ -6,11 +6,11 @@ technology: [generative-ai]
 discipline: [science education, stem education]
 confidence: medium
 created: "2026-08-29T12:55:12-04:00"
-updated: "2026-12-19T10:25:39-05:00"
+updated: "2026-12-21T11:07:05-05:00"
 connected_resources: [teacher-dev]
 reviewed_by: [editor]
 connected_concepts: [stem-education, physics-education, chemistry-education, biology-education, inquiry-based-learning, misconceptions, simulation, generative-ai]
-connected_articles: [zhai-science-literacy-generative-ai-coherence-2026, ai-methodologies-science-education-research-2026, ai-science-chemistry-education-systematic-review-2025, jiang-chatgpt-inquiry-steam-review-2026, ai-supported-inquiry-photosynthesis-respiration-2026, akdogan-heat-temperature-conceptual-change-thesis-2025, ai-grading-handwritten-physics-2026, avraamidou-ai-colonization-science-education, pre-service-science-teachers-ai-perceptions-2026, ai-assisted-inquiry-ssi-climate, auto-marking-short-answer-science-2026, an-goel-self-directed-modeling-2026, cvengros-grading-handwritten-chemistry-ai-2026, karaismailoglu-ai-lesson-plans-science-experts-2026, ai-tutoring-micro-rct-gcse-science-2026, llm-benchmark-secondary-science-topics-2026, nature-of-science-generative-ai-2026, ai-university-physics-education-review-2026, genai-learning-motivation-meta-analysis-2026, laiskhanov-ai-gis-geography-education-2026, cheung-science-identity-ai-chatbots-systematic-review-2026, ugras-chatgpt-early-childhood-science-2025, batzos-primary-science-teachers-genai-readiness-2026]
+connected_articles: [zhai-science-literacy-generative-ai-coherence-2026, ai-methodologies-science-education-research-2026, ai-science-chemistry-education-systematic-review-2025, jiang-chatgpt-inquiry-steam-review-2026, ai-supported-inquiry-photosynthesis-respiration-2026, akdogan-heat-temperature-conceptual-change-thesis-2025, ai-grading-handwritten-physics-2026, avraamidou-ai-colonization-science-education, pre-service-science-teachers-ai-perceptions-2026, ai-assisted-inquiry-ssi-climate, auto-marking-short-answer-science-2026, an-goel-self-directed-modeling-2026, cvengros-grading-handwritten-chemistry-ai-2026, karaismailoglu-ai-lesson-plans-science-experts-2026, ai-tutoring-micro-rct-gcse-science-2026, llm-benchmark-secondary-science-topics-2026, nature-of-science-generative-ai-2026, ai-university-physics-education-review-2026, genai-learning-motivation-meta-analysis-2026, laiskhanov-ai-gis-geography-education-2026, cheung-science-identity-ai-chatbots-systematic-review-2026, ugras-chatgpt-early-childhood-science-2025, batzos-primary-science-teachers-genai-readiness-2026, lai-current-status-responsible-use-generative-2026]
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
     role: revision
@@ -23,6 +23,10 @@ ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
     role: revision
     date: "2026-12-19"
+    agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-21"
     agent: hermes-agent
 
 ---
@@ -75,6 +79,8 @@ AI grading is advancing rapidly on high-stakes work. [[ai-grading-handwritten-ph
 ## Teacher perceptions and the critical view
 
 Teacher readiness is decisive. [[pre-service-science-teachers-ai-perceptions-2026|Amponsah et al.]] found Ghanaian pre-service science teachers hold positive attitudes and strong intentions toward AI but only moderate actual classroom use — an intention–use gap pointing to [[teacher-ai-competency|teacher AI competency]] and [[governance|institutional]] support as the real levers. [[becker-chatgpt-typology-physics-2026|Becker et al.]] and [[fouad-bentley-trust-utility-gap-physics-2026|Fouad & Bentley]] document that physics students are domain-calibrated skeptics, not uncritical adopters: a 50-point trust-utility gap (91% use, 41% trust) and two distinct user profiles (Pragmatic Users vs. Skeptical Non-Users) that challenge one-size-fits-all policies. Counterbalancing the techno-optimism, [[avraamidou-ai-colonization-science-education|Avraamidou]] warns of an "AI colonization" of science education — extraction without consent, algorithmic monoculture, and dehumanizing, profit-centered restructuring — and calls for a feminist, human-centered AI prioritizing justice over profit. [[ai-science-chemistry-education-systematic-review-2025|Erümit & Özdemir Sarıalioğlu]]'s systematic review of 18 studies emphasizes [[ethics|ethical]] risks (bias, hallucination, [[academic-integrity|plagiarism]], erosion of independent thinking) and the need for [[teacher-education|teacher training]] and conscious use. The collective lesson across all thirteen articles is that AI in science education delivers gains when embedded in sound inquiry, [[scaffolding|scaffolding]], and [[assessment|assessment]] design — and undercuts learning when it displaces the epistemic work students must do themselves.
+
+National guidance can frame responsible use mainly as prohibition. [[lai-current-status-responsible-use-generative-2026|Lai, Chen, and Xu (2026)]] rapid-reviewed three 2025 Ministry of Education guidance documents, coded 99 Chinese journal articles, and analyzed the two science demonstration lessons among 12 posted online. Responsibility was framed chiefly through academic-integrity prohibitions and privacy protection, while published cases clustered on geography and information technology; claims about inquiry-based learning and rural access often ran ahead of evidence.
 
 **Early-childhood teachers see a partial fix and a risk.** Among 33 early-childhood science teachers in Türkiye, 22 of them in rural schools, [[ugras-chatgpt-early-childhood-science-2025|Uğraş et al. (2025)]] found views shifted from 30 of 33 negative before training to cautious optimism after it. Teachers said ChatGPT supplied low-cost alternatives for scarce materials and activities for mixed developmental levels, while fearing overreliance would displace their mentoring and emotional role. This adds the preschool teacher perspective absent from the secondary, pre-service and university samples above.
 
