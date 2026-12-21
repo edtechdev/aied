@@ -7,7 +7,7 @@
 > **Scope of this file:** it lists work in progress only — articles whose full text is still being sought, and pages waiting on a source before their practice and limitations sections can be written. Candidates appear here only while they are being pursued, and no outcome is recorded; items judged unsuitable for the knowledge base are tracked outside this repository.
 
 **Last updated:** 2026-12-20
-**Total backlog:** 7 articles awaiting a full text · 236 candidates ranked for a later run · 52 truncated source texts awaiting PDFs · 19 pages awaiting a full text before their practice and limitations sections can be written
+**Total backlog:** 7 articles awaiting a full text · 226 candidates ranked for a later run · 52 truncated source texts awaiting PDFs · 19 pages awaiting a full text before their practice and limitations sections can be written
 
 ## Awaiting full text
 
@@ -61,7 +61,7 @@ In-scope candidates from the 2026-12-18..21 scan ranked worth ingesting but beyo
 
 ## Ranked for a later run — 2026-12-20 (open-access scan)
 
-Open-access candidates from the 2026-12-20 scan, screened against the wiki and the existing backlog. All 243 candidates are queued here; no per-run cap limits how many may be added to the backlog.
+Open-access candidates from the 2026-12-20 scan, screened against the wiki and the existing backlog. All 233 candidates are queued here; no per-run cap limits how many may be added to the backlog.
 
 - [Emotion-related responses in VR classroom simulations: An AI-based analysis of preservice teachers’ conflict management](https://doi.org/10.1007/s10639-026-14140-8) — DOI: 10.1007/s10639-026-14140-8
 - [Beyond AI Literacy: Exploring Pre-Service Teachers’ Pedagogical and Ethical Reasoning in Generative AI Integration in Education](https://doi.org/10.1177/07356331261479569) — DOI: 10.1177/07356331261479569
@@ -83,16 +83,6 @@ Open-access candidates from the 2026-12-20 scan, screened against the wiki and t
                     AI
                     agents in collaborative reasoning](https://doi.org/10.1111/bjet.70067) — DOI: 10.1111/bjet.70067
 - [Efficient deep learning framework for arecanut disease detection using graph neural network and Bat algorithm](https://doi.org/10.1038/s41598-026-46535-5) — DOI: 10.1038/s41598-026-46535-5
-- [Integrating UTAUT-2 and protection motivation theory to explain pre-service teachers’ adoption of AI-supported game-based learning](https://doi.org/10.1007/s10639-026-13975-5) — DOI: 10.1007/s10639-026-13975-5
-- [Artificial intelligence anxiety, digital well-being, and future career concerns among engineering and information technology students in Jordan](https://doi.org/10.3389/frai.2026.1598741) — DOI: 10.3389/frai.2026.1598741
-- [Advancing 21st-Century Professional Competencies with Learning Analytics in the Age of Generative AI](https://doi.org/10.18608/jla.2026.9743) — DOI: 10.18608/jla.2026.9743
-- [Human-AI collaboration or obedient and often clueless AI in instruct, serve, repeat dynamics?](https://doi.org/10.1016/j.iheduc.2026.101087) — DOI: 10.1016/j.iheduc.2026.101087
-- [Benchmarking AI on Standard Chemistry Exams: LLMs Still Underperform Compared to High School Students](https://doi.org/10.1007/s10956-026-10310-y) — DOI: 10.1007/s10956-026-10310-y
-- [High and low heutagogy orientations among mathematics pre-service teachers and their relation to academic AI-usage](https://doi.org/10.3389/feduc.2026.1766401) — DOI: 10.3389/feduc.2026.1766401
-- [Personality traits in female entrepreneurship: AI-based assessment vs. self-perception biases and tailored educational intervention](https://doi.org/10.3389/feduc.2026.1734541) — DOI: 10.3389/feduc.2026.1734541
-- [The impact of AI-supported online classroom management (AIS-OCM) on attitudes toward english lessons, self-directed online learning, and academic achievement](https://doi.org/10.1186/s40561-026-00448-y) — DOI: 10.1186/s40561-026-00448-y
-- [Beyond Automation: Cultivating Self-Regulated Learning through AI and Reflective Practice](https://doi.org/10.1007/s10758-026-09970-x) — DOI: 10.1007/s10758-026-09970-x
-- [Using AI to forecast student dropout risk in technical education using a learning analytics approach](https://doi.org/10.1038/s41598-026-44919-1) — DOI: 10.1038/s41598-026-44919-1
 - [Navigating opportunities and challenges of generative AI in higher education: towards responsible, equitable, and human-centered integration](https://doi.org/10.3389/frai.2026.1750978) — DOI: 10.3389/frai.2026.1750978
 - [Interplay effects of AI feedback and individual differences on learners’ emotional responses](https://doi.org/10.1007/s10639-026-13937-x) — DOI: 10.1007/s10639-026-13937-x
 - [A privacy preserving synthetic learner dataset for learning analytics in technology enhanced higher education](https://doi.org/10.1038/s41598-026-44990-8) — DOI: 10.1038/s41598-026-44990-8

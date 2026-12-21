@@ -2,7 +2,7 @@
 connected_resources: [matt-pocock-skills]
 title: Self-Directed Learning
 created: "2026-08-20T06:35:00-04:00"
-updated: "2026-12-21T12:19:14-05:00"
+updated: "2026-12-21T13:46:46-05:00"
 source_updated: "2026-12-09T12:30:00-05:00"
 type: concept
 foundations: [agency]
@@ -12,7 +12,7 @@ level: [higher ed, adult learning]
 confidence: high
 reviewed_by: [editor]
 connected_concepts: [self-regulated-learning, agency, self-efficacy, motivation, metacognition, cognitive-offloading, ai-misuse-learning-harm, ai-literacy, adult-learning, lifelong-learning, higher-ed]
-connected_articles: [scherer-self-directed-genai-use-secondary-2026, genai-thoughtless-use-self-directed-learning-2026, ai-lifelong-learning-policy, self-directed-growth-generative-ai-learning-analytics, genai-educational-outcomes-meta-analysis, andragogy-cognitive-delegation-genai-2026, kim-ai-andragogy-2026, an-goel-self-directed-modeling-2026, llm-goal-selection-self-directed-learning-2026, ma-ai-medical-education-lmic-2026, wang-genai-self-directed-learning-hci-2026, lee-craft-scaffolding-self-directed-learning-2026, pereira-genai-adoption-heis-curriculum-pedagogical-practice-2026, alakabawy-genai-self-directed-learning-design-thinking-2026, eyal-self-regulated-self-determined-learning-2026, newfield-ethical-equitable-heutagogy-integrating-support-2026]
+connected_articles: [scherer-self-directed-genai-use-secondary-2026, genai-thoughtless-use-self-directed-learning-2026, ai-lifelong-learning-policy, self-directed-growth-generative-ai-learning-analytics, genai-educational-outcomes-meta-analysis, andragogy-cognitive-delegation-genai-2026, kim-ai-andragogy-2026, an-goel-self-directed-modeling-2026, llm-goal-selection-self-directed-learning-2026, ma-ai-medical-education-lmic-2026, wang-genai-self-directed-learning-hci-2026, lee-craft-scaffolding-self-directed-learning-2026, pereira-genai-adoption-heis-curriculum-pedagogical-practice-2026, alakabawy-genai-self-directed-learning-design-thinking-2026, eyal-self-regulated-self-determined-learning-2026, newfield-ethical-equitable-heutagogy-integrating-support-2026, broza-high-low-heutagogy-orientations-mathematics-2026]
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1214
     role: revision
@@ -27,6 +27,10 @@ ai_assist:
     date: "2026-12-20"
     agent: hermes-agent
   - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-21"
+    agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1017
     role: revision
     date: "2026-12-21"
     agent: hermes-agent
@@ -48,6 +52,8 @@ ai_assist:
 Self-directed learning is a close neighbor of [[self-regulated-learning|self-regulated learning (SRL)]], not a synonym. While SRL emphasizes the in-the-moment cognitive, motivational, and behavioral regulation of learning (planning, monitoring, controlling, reflecting), SDL emphasizes the learner's overarching responsibility for the direction and management of their own learning across time, often in informal or self-chosen contexts. SDL is foundational to [[adult-learning|adult learning]] and [[lifelong-learning|lifelong learning]], and is a prominent theory in distance and [[online-teaching-and-learning|online education]], where learners must sustain autonomy without scheduled class time. SDL is also increasingly *tractable* to empirical study: analyzing the clickstreams of 315 online learners who built 822 models in VERA, [[an-goel-self-directed-modeling-2026|An, Hammock & Goel (2025)]] identified three behavioral signatures of self-direction — Observation, Construction, and Exploration. They also found learners progressing from hands-on construction toward fuller, hypothesis-driven Exploration while Observation persists across all phases, showing that the degree and kind of autonomy learners exercise in an unstructured online task can be distinguished from their trace data alone.
 
 ## How generative AI reshapes self-directed learning
+
+Orientations to self-determined learning may shape how much future teachers use AI. [[broza-high-low-heutagogy-orientations-mathematics-2026|Broza et al. (2026)]] surveyed 78 pre-service mathematics teachers at one Israeli teacher education college and clustered them on four heutagogy dimensions. A larger high-heutagogy profile combined strong problem-solving self-efficacy with strong cybergogy, while the low profile scored highest on reflection and self-directed learning. Frequent academic use of generative AI more than doubled the odds of high-profile membership after controls. The authors read AI-rich environments as potentially sustaining learner agency, from a small correlational sample.
 
 Heutagogy extends learner agency into AI design choices. [[newfield-ethical-equitable-heutagogy-integrating-support-2026|Newfield (2026)]] argues that self-determined learning reframes teaching around learners who set their own purposes, and reviews how AI can extend or erode that agency across K-12, career and technical, and adult learning. Intelligent tutoring and adaptive systems support agency when recommendations are explainable, optional, and learner-configurable and teachers retain judgment; concealed rationales and surveillance can narrow it. Equity, privacy, uneven preparation, and policy bound implementation. No data are analyzed; the call for heutagogical AI literacy is an agenda.
 

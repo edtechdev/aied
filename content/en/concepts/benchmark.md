@@ -1,7 +1,7 @@
 ---
 title: Benchmark
 created: "2026-08-09T16:52:03-04:00"
-updated: "2026-12-17T20:22:47-05:00"
+updated: "2026-12-21T13:46:46-05:00"
 connected_podcasts: [the-leaderboard-illusion]
 connected_videos: [ai-tutor-buyers-guide]
 type: concept
@@ -14,7 +14,7 @@ methods: [ai-ed-evaluation, benchmark]
 connected_resources: [gradebench, raid-benchmark-leaderboard, fab-ai-benchmark-leaderboard]
 reviewed_by: [editor]
 connected_concepts: [ai-ed-evaluation, bias-mitigation, human-in-the-loop-ai, formative-assessment, knowledge-tracing, generative-ai, automated-essay-scoring]
-connected_articles: [tutor-case-bench-challenging-behaviors-2026, standardized-assessment-llm-english-proficiency-2026, omniphys-multimodal-physics-benchmark-2026, assessment-latent-structure-human-llm-2026, cdpk-pedagogy-benchmark-llms, jeon-isd-agent-bench-2026, shen-sustainable-ai-knowledge-base-cs-education-2026, authentic-products-authenticated-processes-2026, llm-cognitive-diagnosis-handwritten-math, educlaw-bench-pedagogical-llm-agents-2026, responsible-assessment-ai-era-stanford-2026, anvil-ai-educational-animations, icle-plus-plus-essay-scoring, teaching-monster-pck-benchmark-2026, cfes-p24-multimodal-slide-auditing-2026, diagramir-educational-math-diagram-evaluation, eeg-familiarity-automated-assessment-2026, algorag-rag-theoretical-cs-education-2026, muse-vlm-artistic-image-benchmark-2026, studentbench-ai-human-tutoring-gre-2026, bloom-classifier-ai-assisted-questions-2026, llm-benchmark-secondary-science-topics-2026, llm-tutor-pedagogical-metric-degradation-2026, nkrumah-ai-skill-extraction-engineering-2026, yu-cc-eval-tcsol-benchmark-2026, chowdhury-geodial-multimodal-tutoring-dataset-2026, jia-castle-student-tailored-safety-2026, sun-rubric-spans-short-answer-scoring-2026, schorr-human-llm-disagreement-learner-intent-2026, pal-dice-intervention-necessity-tutoring-2026, edgell-l2-bench-second-language-evaluation-2026]
+connected_articles: [tutor-case-bench-challenging-behaviors-2026, standardized-assessment-llm-english-proficiency-2026, omniphys-multimodal-physics-benchmark-2026, assessment-latent-structure-human-llm-2026, cdpk-pedagogy-benchmark-llms, jeon-isd-agent-bench-2026, shen-sustainable-ai-knowledge-base-cs-education-2026, authentic-products-authenticated-processes-2026, llm-cognitive-diagnosis-handwritten-math, educlaw-bench-pedagogical-llm-agents-2026, responsible-assessment-ai-era-stanford-2026, anvil-ai-educational-animations, icle-plus-plus-essay-scoring, teaching-monster-pck-benchmark-2026, cfes-p24-multimodal-slide-auditing-2026, diagramir-educational-math-diagram-evaluation, eeg-familiarity-automated-assessment-2026, algorag-rag-theoretical-cs-education-2026, muse-vlm-artistic-image-benchmark-2026, studentbench-ai-human-tutoring-gre-2026, bloom-classifier-ai-assisted-questions-2026, llm-benchmark-secondary-science-topics-2026, llm-tutor-pedagogical-metric-degradation-2026, nkrumah-ai-skill-extraction-engineering-2026, yu-cc-eval-tcsol-benchmark-2026, chowdhury-geodial-multimodal-tutoring-dataset-2026, jia-castle-student-tailored-safety-2026, sun-rubric-spans-short-answer-scoring-2026, schorr-human-llm-disagreement-learner-intent-2026, pal-dice-intervention-necessity-tutoring-2026, edgell-l2-bench-second-language-evaluation-2026, yacobson-benchmarking-standard-chemistry-exams-llms-2026]
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1214
     role: revision
@@ -26,15 +26,11 @@ ai_assist:
     agent: hermes-agent
   - model: deepseek/deepseek-v4.1-flash-1214
     role: revision
-    date: "2026-12-16"
-    agent: hermes-agent
-  - model: deepseek/deepseek-v4.1-flash-1214
-    role: revision
-    date: "2026-12-16"
-    agent: hermes-agent
-  - model: deepseek/deepseek-v4.1-flash-1214
-    role: revision
     date: "2026-12-17"
+    agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: revision
+    date: "2026-12-21"
     agent: hermes-agent
 ---
 
@@ -114,6 +110,8 @@ Item-level run stability held at 79.0%-85.4% consistency, mean pairwise Cohen's 
 The matching rule is part of the measurement, and its size is not marginal. [[nkrumah-ai-skill-extraction-engineering-2026|Nkrumah and colleagues (2026)]] scored 11 configurations — embedding models, [[generative-ai|generative]] LLM setups and one ReAct agent — against an ESCO-annotated benchmark of 926 job-posting samples carrying 1,696 gold skills, then re-scored each through an eight-layer matching pipeline. The pipeline ran from exact string match to a 0.85 embedding-similarity cutoff, and measured recall rose by 11 to 72 percentage points across all 11 configurations. The largest jump, 70.9 points, went to Gemini 2.5 Pro with chain-of-thought, whose descriptions matched gold labels semantically but rarely lexically — a swing the authors read as evidence that exact-match evaluation measured formatting as much as capability.
 
 ## Where the benchmarks live
+
+A national exam can test models against the students who actually sat it. [[yacobson-benchmarking-standard-chemistry-exams-llms-2026|Yacobson et al. (2026)]] assembled 120 multiple-choice items from fifteen years of the Israeli chemistry matriculation exam and tested three commercial models under two prompting conditions. Every model scored below the student average, even with worked examples; model scores varied across exam years while student scores stayed stable. Visual elements and multi-stage problem-solving predicted lower accuracy, while Bloom level and human item difficulty did not. Expert review linked several errors to familiar student misconceptions.
 
 A benchmark is not always a paper. Three surfaces now carry most of the operational reading, and they differ in what they let a reader check.
 
