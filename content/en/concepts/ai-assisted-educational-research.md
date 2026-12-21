@@ -1,7 +1,7 @@
 ---
 title: AI-Assisted Educational Research
 created: "2026-10-05T10:45:00-04:00"
-updated: "2026-12-20T14:18:42-05:00"
+updated: "2026-12-21T05:53:09-05:00"
 type: concept
 foundations: [ai-literacy, human-ai-collaboration]
 technology: [generative-ai, llm, human-in-the-loop-ai, simulating-students, simulation]
@@ -33,8 +33,12 @@ ai_assist:
     role: revision
     date: "2026-12-20"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-21"
+    agent: hermes-agent
 connected_concepts: [research-methods-aied, ai-ed-evaluation, interpreting-and-applying-aied-research, limitations-in-aied-research, meta-analysis-systematic-review, qualitative-research, quantitative-research, mixed-methods-research, benchmark, educational-measurement, assessment-validity, learning-gains, simulating-students, simulation, student-modeling, knowledge-tracing, generative-ai, llm, human-in-the-loop-ai, ai-literacy, academic-integrity, ai-use-disclosure, hallucination-risk, trust, higher-ed, educational-development]
-connected_articles: [ai-methodologies-science-education-research-2026, scaffolding-systematic-reviews-2026, dai-chan-responsible-genai-research-ai-literacy-2026, citation-errors-hallucinations-computing-education-2026, prisma-llm-ai-assisted-systematic-reviews-2026, genai-academic-search-workshop, persistent-ai-agents-academic-research, ai-assisted-writing-research-teams, educlaw-bench-pedagogical-llm-agents-2026, beagle-grounded-learner-emulation-2026, llm-student-simulation-misconception-faithfulness, llm-judged-helpfulness-pedagogy-signal, okon-ai-tools-research-productivity-nigeria-2026]
+connected_articles: [ai-methodologies-science-education-research-2026, scaffolding-systematic-reviews-2026, dai-chan-responsible-genai-research-ai-literacy-2026, citation-errors-hallucinations-computing-education-2026, prisma-llm-ai-assisted-systematic-reviews-2026, genai-academic-search-workshop, persistent-ai-agents-academic-research, ai-assisted-writing-research-teams, educlaw-bench-pedagogical-llm-agents-2026, beagle-grounded-learner-emulation-2026, llm-student-simulation-misconception-faithfulness, llm-judged-helpfulness-pedagogy-signal, okon-ai-tools-research-productivity-nigeria-2026, ren-automated-coding-self-regulated-learning-2026]
 ---
 
 > **AI-Assisted Educational Research** — the use of AI tools to support any stage of educational scholarship, including finding sources, reviewing records, interpreting data, and preparing a paper. It also examines what these tools do to the credibility and authorship of the resulting knowledge.
@@ -97,6 +101,8 @@ From these patterns the authors derive PRISMA-LLM, a three-layer framework whose
 ## Qualitative coding and analysis
 
 Qualitative analysis is the stage where interpretation is the product, which makes delegation harder to defend. [[qualitative-research|Qualitative Research]] gathers the evidence on AI-assisted coding, including studies showing that human–model agreement is not the same as coding quality and that errors can cascade through temporal analysis. That literature treats the model as a scaling aid whose outputs require verification against human judgment.
+
+Automated SRL coding is not a general-purpose substitute. [[ren-automated-coding-self-regulated-learning-2026|Ren et al. (2026)]] tested three LLMs on 600 think-aloud utterances from undergraduate mathematics and biology tasks across six SRL codes and six prompt conditions. Accuracy was higher in mathematics than biology, Claude 3.5 Sonnet outperformed GPT-4o and Gemini 1.5 Pro, few-shot prompting helped one monitoring code but hurt subgoal setting, and task or course context added no significant improvement.
 
 [[ai-methodologies-science-education-research-2026|Martin et al. (2026)]] describe the role shift directly. As automated coding models are applied, the researcher moves from coding student data to validating the model's outputs; when unsupervised models cluster reasoning, the algorithm performs the initial exploratory analysis. Researchers, they argue, increasingly need data science skills alongside qualitative, [[quantitative-research|quantitative]], and theoretical expertise.
 

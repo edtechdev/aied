@@ -1,7 +1,7 @@
 ---
 title: Self-Determination Theory
 created: "2026-08-10T17:38:45-04:00"
-updated: "2026-12-16T13:41:20-05:00"
+updated: "2026-12-21T05:53:09-05:00"
 type: concept
 foundations: [ai-education, teacher-ai-competency]
 pedagogy: [motivation, self-determination-theory]
@@ -26,8 +26,12 @@ ai_assist:
     role: revision
     date: "2026-12-16"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-21"
+    agent: hermes-agent
 connected_concepts: [motivation, student-experience, affective-computing, affective-tutoring, self-regulated-learning, teacher-ai-competency, educational-development, professional-training, cognitive-offloading, student-engagement, ai-education, learning-theories]
-connected_articles: [family-school-autonomy-support-genai-2026, dual-ai-learning-pathways-sdt-2026, reclaiming-epistemic-agency-co-agency-2026, claassen-learning-analytics-genai-learning-design-2026, teacher-education-ai-literacy-sdt-2026, students-engagement-with-generative-ai-in-academic-learning-a-self-determination, ai-availability-student-motivation, chatgpt-english-language-learning-malaysia, watanabe-dialogue-format-learner-characteristics-2026, liang-ai-learning-motivation-sdt-2026, student-motivation-need-satisfaction-genai-sdt-2026, genai-learning-engagement-medical-undergraduates-2026, teacher-ai-collaboration-work-engagement-2026, bassner-performance-learning-dissociation-ai-programming-2026, schweder-motivational-organization-ai-writing-sdt-2026, pan-generative-ai-student-motivation-sdt-review-2026, kaya-ssrl-sdt-chatgpt-mathematical-modeling-2026, liu-ai-autonomy-support-agency-crowding-out-2026]
+connected_articles: [family-school-autonomy-support-genai-2026, dual-ai-learning-pathways-sdt-2026, reclaiming-epistemic-agency-co-agency-2026, claassen-learning-analytics-genai-learning-design-2026, teacher-education-ai-literacy-sdt-2026, students-engagement-with-generative-ai-in-academic-learning-a-self-determination, ai-availability-student-motivation, chatgpt-english-language-learning-malaysia, watanabe-dialogue-format-learner-characteristics-2026, liang-ai-learning-motivation-sdt-2026, student-motivation-need-satisfaction-genai-sdt-2026, genai-learning-engagement-medical-undergraduates-2026, teacher-ai-collaboration-work-engagement-2026, bassner-performance-learning-dissociation-ai-programming-2026, schweder-motivational-organization-ai-writing-sdt-2026, pan-generative-ai-student-motivation-sdt-review-2026, kaya-ssrl-sdt-chatgpt-mathematical-modeling-2026, liu-ai-autonomy-support-agency-crowding-out-2026, hoang-empowering-student-learning-generative-self-2026]
 
 ---
 
@@ -54,6 +58,8 @@ SDT is increasingly used in AI in education [[research-methods-aied|research]] a
 
 A contrasting classroom result shows the needs do not move together: among 2,464 lower-secondary students, ChatGPT-supported competency-based learning raised autonomy support and competence satisfaction yet produced a larger share of low-quality motivational profiles, and relatedness satisfaction was weaker than in non-AI competency-based learning ([[student-motivation-need-satisfaction-genai-sdt-2026|Schweder, Hagenauer & Raufelder (2026)]]).
 - **Availability is not usage.** With 406 students in Grades 5–8 writing twice, once without digital tools and once with GenAI optional, autonomy satisfaction fell (Δ = −0.28) while mean regulation stayed stable and degree of AI use predicted no profile membership ([[schweder-motivational-organization-ai-writing-sdt-2026|Schweder & Grahl (2026)]]).
+
+Privacy concerns can outweigh pedagogical doubts in adoption. [[hoang-empowering-student-learning-generative-self-2026|Hoang et al. (2026)]] surveyed 375 university students in Vietnam and found that perceived output reliability and personalized learning predicted intention to adopt GenAI, while data-security and pedagogical drawbacks reduced it. Concern about data security and privacy weighed roughly twice as heavily as pedagogical drawbacks, and digital competence strengthened only the reliability-to-intention path.
 
 A single-site interview study of fifteen people at one UK [[higher-ed|university]], eight staff and seven students, turns on a condition these studies hold constant: whether an [[assessment|assessment]] rides on the task. Participants described the same tools as need-supportive during low-stakes ideation, the largest usage code at 11 mentions, and as need-frustrating once grades were involved, where avoiding a [[ai-detection|detection flag]] replaced engaging with the material as the motive. The authors read competence as satisfied and thwarted in the same act — met at completion, which is what lets the internalization competence requires be skipped — and call it the Efficiency-Erosion Paradox. The reading is interpretive, not measured ([[blommerde-efficiency-erosion-academic-identity-flourishing-2026|Blommerde et al., 2026]]).
 

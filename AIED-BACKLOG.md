@@ -7,7 +7,7 @@
 > **Scope of this file:** it lists work in progress only — articles whose full text is still being sought, and pages waiting on a source before their practice and limitations sections can be written. Candidates appear here only while they are being pursued, and no outcome is recorded; items judged unsuitable for the knowledge base are tracked outside this repository.
 
 **Last updated:** 2026-12-20
-**Total backlog:** 7 articles awaiting a full text · 399 candidates ranked for a later run · 52 truncated source texts awaiting PDFs · 19 pages awaiting a full text before their practice and limitations sections can be written
+**Total backlog:** 7 articles awaiting a full text · 389 candidates ranked for a later run · 52 truncated source texts awaiting PDFs · 19 pages awaiting a full text before their practice and limitations sections can be written
 
 ## Awaiting full text
 
@@ -54,24 +54,14 @@ pages still need a PDF supplied. They are left intact rather than being declined
 
 ## Ranked for a later run — 2026-12-20 (open-access scan)
 
-Open-access candidates from the 2026-12-20 scan, screened against the wiki and the existing backlog. All 406 candidates are queued here; no per-run cap limits how many may be added to the backlog.
+Open-access candidates from the 2026-12-20 scan, screened against the wiki and the existing backlog. All 396 candidates are queued here; no per-run cap limits how many may be added to the backlog.
 
 - [Emotion-related responses in VR classroom simulations: An AI-based analysis of preservice teachers’ conflict management](https://doi.org/10.1007/s10639-026-14140-8) — DOI: 10.1007/s10639-026-14140-8
 - [Beyond AI Literacy: Exploring Pre-Service Teachers’ Pedagogical and Ethical Reasoning in Generative AI Integration in Education](https://doi.org/10.1177/07356331261479569) — DOI: 10.1177/07356331261479569
 - [Reimagining teaching and curriculum in the age of AI: A multi-layer stewardship model for management education](https://doi.org/10.1080/14703297.2026.2709762) — DOI: 10.1080/14703297.2026.2709762
 - [AI-Assisted Analysis of PowerPoint Slides: A Methodological Approach to Decolonising Business Education](https://doi.org/10.1177/07356331261468611) — DOI: 10.1177/07356331261468611
 - [Development and Validation of AI Acceptance Scale (AI-AS) for Learners in Higher Education](https://doi.org/10.1007/s11528-026-01209-x) — DOI: 10.1007/s11528-026-01209-x
-- [Institutional alignment with TEQSA’s generative AI principles in Australian universities: A national document analysis with implications for ICT education](https://doi.org/10.14742/ajet.11001) — DOI: 10.14742/ajet.11001
-- [Student conceptions of generative artificial intelligence in early adolescence](https://doi.org/10.1007/s10639-026-14065-2) — DOI: 10.1007/s10639-026-14065-2
-- [Empowering student learning with generative AI: A self-determination perspective on adoption in tertiary education](https://doi.org/10.14742/ajet.11097) — DOI: 10.14742/ajet.11097
-- [A Taxonomy of Literacy Practices for Engaging with Artificial Intelligence: Reading and Writing in the Age of Generative AI](https://doi.org/10.1007/s11528-026-01205-1) — DOI: 10.1007/s11528-026-01205-1
-- [Teachers’ emotions and perceptions related to ChatGPT](https://doi.org/10.1007/s10639-026-14074-1) — DOI: 10.1007/s10639-026-14074-1
 - [Role of Ethical Principles and AI Characteristics in Shaping Generative AI Use in Higher Education and Its Impact on Academic Performance](https://doi.org/10.1177/07356331261463140) — DOI: 10.1177/07356331261463140
-- [Complexities, gaps, and risks in simulating AI empathy](https://doi.org/10.1007/s44436-026-00037-3) — DOI: 10.1007/s44436-026-00037-3
-- [Reframing human–AI collaboration in higher education: behavioral pathways from generative AI to critical thinking and ethical creativity](https://doi.org/10.1007/s12528-026-09501-8) — DOI: 10.1007/s12528-026-09501-8
-- [Using Large Language Models for Automated Coding of Self-Regulated Learning Think-Aloud Protocol Data](https://doi.org/10.18608/jla.2026.9025) — DOI: 10.18608/jla.2026.9025
-- [Development and validation of a multidimensional scale for AI tutoring acceptance in higher education](https://doi.org/10.1038/s41539-026-00431-9) — DOI: 10.1038/s41539-026-00431-9
-- [AI self-efficacy and anxiety among university teachers](https://doi.org/10.1038/s41598-026-59141-2) — DOI: 10.1038/s41598-026-59141-2
 - [Revisiting the Ethical Boundaries and Disclosure Practices of AI-infused Academic Writing: a Scopus-based Bibliometric Analysis](https://doi.org/10.1007/s10805-026-09753-0) — DOI: 10.1007/s10805-026-09753-0
 - [Learners’ priority criteria for evaluating data-driven learning tools: An analytic hierarchy process study with traditional and GenAI-based concordancers](https://doi.org/10.1017/s0958344026100512) — DOI: 10.1017/s0958344026100512
 - [Lightening the load: Effects of AI agent generated humor and question-asking type on cognitive load and learning in online instruction](https://doi.org/10.58459/rptel.2027.22019) — DOI: 10.58459/rptel.2027.22019

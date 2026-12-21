@@ -1,7 +1,7 @@
 ---
 title: "Reading Education"
 created: "2026-11-05T02:16:00-05:00"
-updated: "2026-12-20T17:32:27-05:00"
+updated: "2026-12-21T05:53:09-05:00"
 type: concept
 foundations: [ai-education]
 pedagogy: [scaffolding, motivation, cognitive-psychology]
@@ -36,10 +36,10 @@ ai_assist:
     agent: hermes-agent
   - model: deepseek/deepseek-v4.1-flash-1214
     role: revision
-    date: "2026-12-20"
+    date: "2026-12-21"
     agent: hermes-agent
 connected_concepts: [ai-education, language-learning, writing-education, english-education, educational-nlp, assessment, motivation, scaffolding, neurodiversity, accessibility, generative-ai]
-connected_articles: [air-scale-motivations-ai-reading-2026, almirabi-ai-reading-assessment-motivation-2026, genai-differentiated-eap-reading-materials-2026, llm-children-reading-story-generation, text-simplification-its, clara-developmental-appropriateness-children-stories-2026, bird-multimodal-educational-literature-2026, clark-ai-generated-language-readability-2026, sidorkin-ai-generated-course-readings-2026, airri-machine-resistant-reading-interface-2026, chatgpt-feedback-orientation-chinese-reading-2026, dabaghi-ai-dyslexia-education-review-2026, kreijkes-llm-note-taking-reading-comprehension-2026, afonso-reading-with-ai-northern-ireland-2026, robledo-ai-tutoring-foundational-literacy-2026, beerwinkle-prism-tutor-science-reading-2026, aldamen-ai-assisted-reading-strategies-efl-2026, akinwumi-mko-2-adaptive-scaffolding-2026, cubilla-bonnetier-development-validation-sara-assisted-reading-2026]
+connected_articles: [air-scale-motivations-ai-reading-2026, almirabi-ai-reading-assessment-motivation-2026, genai-differentiated-eap-reading-materials-2026, llm-children-reading-story-generation, text-simplification-its, clara-developmental-appropriateness-children-stories-2026, bird-multimodal-educational-literature-2026, clark-ai-generated-language-readability-2026, sidorkin-ai-generated-course-readings-2026, airri-machine-resistant-reading-interface-2026, chatgpt-feedback-orientation-chinese-reading-2026, dabaghi-ai-dyslexia-education-review-2026, kreijkes-llm-note-taking-reading-comprehension-2026, afonso-reading-with-ai-northern-ireland-2026, robledo-ai-tutoring-foundational-literacy-2026, beerwinkle-prism-tutor-science-reading-2026, aldamen-ai-assisted-reading-strategies-efl-2026, akinwumi-mko-2-adaptive-scaffolding-2026, cubilla-bonnetier-development-validation-sara-assisted-reading-2026, hutchison-taxonomy-literacy-practices-engaging-artificial-2026]
 ---
 
 > **Reading education** — the teaching and assessment of reading: comprehension, fluency, vocabulary and the motivation to read, together with the design of texts at the right difficulty for a reader. In [[ai-education|AI in education]] the literature runs along four lines: tools that support readers while they read, tools that assess reading, tools that adapt or generate text for a reader's level, and the [[educational-measurement|measurement]] question underneath all three — what makes a text hard, and whether **readability** captures it. Reading is a domain in its own right, distinct from [[language-learning|language learning]] (acquiring another language), [[english-education|English education]] (EAP/EFL/ESL, which carries its own reading-and-readability strand) and [[writing-education|writing education]] (composing text): it is about the reader's encounter with text. The evidence is promising but uneven — several pilots, a handful of validated instruments, and few controlled comparisons. Where only a small study exists, the evidence is reported as such.
@@ -66,6 +66,8 @@ Four lines of work appear:
 ## Supporting Readers While They Read
 
 Reading with [[generative-ai|generative AI]] produces inconsistent comprehension results — gains in one study, no [[transfer-of-learning|knowledge transfer]] in another — and the AIR instrument was built on the hypothesis that the variance lies in why readers reach for the tool. Brann, Etgar and Sidi developed and validated a 21-item scale with four motives: Task-oriented, Feel-good, Translation, and Low-effort ([[air-scale-motivations-ai-reading-2026|Brann et al., 2026]]). Their evidence comes from 425 British [[higher-ed|higher-education]] students in the exploratory sample and 414 in the confirmatory one, with fit indices at CFI .95 and RMSEA .056. The distinction matters for practice: a reader using the tool to finish a task is in a different posture from one using it to avoid effort, and Low-effort is the motive the authors flag as the one to watch for shallow processing.
+
+Reading with AI also calls for a taxonomy of practices, not only outcome studies. [[hutchison-taxonomy-literacy-practices-engaging-artificial-2026|Hutchison, Filderman, and Ezeihejafor (2026)]] propose seven interconnected literacy practices for reading and writing with GenAI, from interrogating synthesized answers to iterative prompting and post-generation evaluation. They treat ethics and print-based comprehension as intrinsic to each practice and present the taxonomy as socially situated rather than a developmental sequence; the paper is conceptual and does not test the practices empirically.
 
 A different route teaches the strategies explicitly rather than assisting a reader in the act. PRISM, a middle-school web-based intelligent tutor, pairs the Knowledge Acquisition and Transformation (KAT) framework with the Integrated Model of Text and Picture Comprehension and maps each lesson to one frequently tested Texas science standard and one text structure. In a design case, [[beerwinkle-prism-tutor-science-reading-2026|Beerwinkle et al. (2026)]] document four practitioner review cycles and internal review that shaped passages, diagrams, and questions; no student outcome data were collected, and direct student feedback was outside the project's IRB approval. The case shows what explicit comprehension and visualization instruction requires at the lesson-design level, not whether PRISM improves reading.
 

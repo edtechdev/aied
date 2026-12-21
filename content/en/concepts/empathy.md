@@ -1,7 +1,7 @@
 ---
 title: Empathy
 created: "2026-11-10T21:10:00-05:00"
-updated: "2026-12-20T11:30:59-05:00"
+updated: "2026-12-21T05:53:09-05:00"
 type: concept
 foundations: [ai-literacy]
 pedagogy: [professional-training, experiential-learning, social-emotional-learning]
@@ -25,8 +25,12 @@ ai_assist:
     role: revision
     date: "2026-12-20"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-21"
+    agent: hermes-agent
 connected_concepts: [affective-tutoring, affective-computing, social-emotional-learning, professional-training, simulation, medical-education, nursing-education, sensor-and-gaze-analytics, assessment-validity, self-report-measures, human-ai-collaboration, ai-sycophancy, pedagogical-safety, well-being, arts-and-media-education]
-connected_articles: [zwolinski-teaching-empathy-real-virtual-ai-2026, nissan-nursing-empathy-computer-vision-2026, muller-role-prompted-gpt-empathetic-communication-2026, ismail-affective-domain-ai-healthcare-review-2026, lim-ai-wearables-environmental-empathy-2024, shastry-gray-empathy-offloading-2026, ai-empathy-scale-psychometric-evaluation-2026, empathy-coaching-chatbot, wang-teacher-student-centered-agents-physics-2026, akbaba-nursing-ai-experiences-tam-2026, wu-ai-empathetic-communication-learning-2026]
+connected_articles: [zwolinski-teaching-empathy-real-virtual-ai-2026, nissan-nursing-empathy-computer-vision-2026, muller-role-prompted-gpt-empathetic-communication-2026, ismail-affective-domain-ai-healthcare-review-2026, lim-ai-wearables-environmental-empathy-2024, shastry-gray-empathy-offloading-2026, ai-empathy-scale-psychometric-evaluation-2026, empathy-coaching-chatbot, wang-teacher-student-centered-agents-physics-2026, akbaba-nursing-ai-experiences-tam-2026, wu-ai-empathetic-communication-learning-2026, carlo-complexities-gaps-risks-simulating-empathy-2026]
 ---
 
 > **Empathy** — the capacity to understand another person's perspective and to share in their feeling, together with the impulse to respond helpfully and the skill to act on that understanding with care.
@@ -87,6 +91,8 @@ Wu et al. (2026) report that an AI system using sentiment analysis and ChatGPT-g
 ## The substitution problem
 
 The newest line of work asks what AI empathy does to human empathy. Across four studies with 249, 494, 743 and 737 participants, [[shastry-gray-empathy-offloading-2026|Shastry and Gray (2026)]] found that the more capable people believe AI is at providing emotional support, the less willing they are to provide it themselves — empathy offloading — controlling for trait empathy and prior AI use. When the recipient's source of support was named, participants said they would offload less to AI than to friends or therapists, because they rated AI's empathic capacity lower. On a behavioral measure, the same participants who said they would not offload chose fewer empathy words and more indifference words.
+
+AI empathy also has a structural limit. [[carlo-complexities-gaps-risks-simulating-empathy-2026|Carlo, Ahn, and Cervera (2026)]] review developmental, cultural, and neurobiological accounts and argue that generative AI can approximate cognitive empathy by decoding cues while lacking the affective sharing and motivational grounding of human empathy. They note that live role play produced stronger affective outcomes than AI-produced empathy training and that cognitive empathy can support manipulation; the essay has no search protocol or new data.
 
 For education this cuts two ways. A [[curriculum-design|curriculum]] that uses AI to practice empathy may be building the skill; a campus culture that routes emotional support to chatbots may be eroding the motivation to use it. The two effects are compatible, and nothing in the current literature measures them together.
 
