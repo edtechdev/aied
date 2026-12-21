@@ -1,7 +1,7 @@
 ---
-title: "Prerequisite Skills and Bottleneck Skills"
+title: "Prerequisite Skills"
 created: "2026-12-21T01:39:44-05:00"
-updated: "2026-12-21T03:32:55-05:00"
+updated: "2026-12-21T04:17:18-05:00"
 type: concept
 confidence: medium
 foundations: [curriculum-design]
@@ -21,6 +21,10 @@ ai_assist:
     role: revision
     date: "2026-12-21"
     agent: "Codex"
+  - model: "deepseek/deepseek-v4.1-flash-1214"
+    role: revision
+    date: "2026-12-21"
+    agent: "hermes-agent"
 ---
 
 > A **prerequisite skill** is something learners need to do as they learn something else. A **bottleneck skill**, in a proposed approach to [[curriculum-design|curriculum design]] for AI use, contains a step that learners need for later learning but can skip even while checking an AI answer correctly. The distinction matters when deciding which parts of an assignment students need to practice.

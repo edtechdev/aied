@@ -99,7 +99,7 @@ Canonical reference for inline `[[slug]]` linking. Generated from
 - **`metacognition`** — Metacognition — phrases: meta-cognition; meta-cognitive; metacognition; metacognitive; self-monitoring
 - **`mindset`** — Mindset — phrases: fixed mindset; growth mindset; implicit theories of intelligence; mindset
 - **`motivation`** — Motivation — phrases: extrinsic motivation; intrinsic motivation; learner motivation; motivation; motivational; student motivation
-- **`prerequisite-skills`** — Prerequisite Skills and Bottleneck Skills — phrases: bottleneck operation; bottleneck operations; bottleneck skill; bottleneck skills; prerequisite skill; prerequisite skills; prerequisite skills and bottleneck skills
+- **`prerequisite-skills`** — Prerequisite Skills — phrases: bottleneck operation; bottleneck operations; bottleneck skill; bottleneck skills; prerequisite skill; prerequisite skills; prerequisite skills and bottleneck skills
 - **`prior-knowledge`** — Prior Knowledge — phrases: activate prior knowledge; activation of prior knowledge; prior knowledge; prior knowledge activation; prior knowledge state; prior-knowledge
 - **`reflection`** — Reflection — phrases: journaling; learning journal; learning journals; reflection; reflection quality; reflective discourse; reflective journal; reflective journals; reflective practice; reflective prompts; reflective writing; reflections; self-reflection; written reflections
 - **`refutation-text`** — Refutation Text — phrases: refutation text; refutation texts; refutational text
