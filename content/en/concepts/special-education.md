@@ -2,7 +2,7 @@
 connected_resources: [teacherserver]
 title: Special Education
 created: "2026-08-09T07:47:05-04:00"
-updated: "2026-12-20T11:23:43-05:00"
+updated: "2026-12-21T18:47:09-05:00"
 type: concept
 foundations: [ai-education]
 ethics: [equity-in-ai-education, inclusive-learning, neurodiversity]
@@ -11,7 +11,7 @@ level: [special education, k 12, higher ed]
 confidence: high
 reviewed_by: [editor]
 connected_concepts: [differential-effects-across-learner-groups, inclusive-learning, equity-in-ai-education, neurodiversity, universal-design-for-learning, learning-design, student-experience, ai-literacy, k-12, higher-ed, cs-education, generative-ai, discipline-specific-aied]
-connected_articles: [tutor-case-bench-challenging-behaviors-2026, seung-basham-cognitive-offloading-swld-2026, special-r1-rl-special-education, dyslexlens-dyslexic-learners-ai, llm-question-generation-deaf-hard-of-hearing-2026, neurodivergent-computing-students, adhd-video-segmentation-computing-education, genai-minoritized-knowledges-disability, embodied-string-learning-blindness-low-vision-musicians, assistive-tech-neurodivergent-higher-ed-review-2026, adapted-stories-social-story-intervention-2026, vlm-task-planning-humanoid-robot-autism-education-2026, randolph-ai-special-education-replication-2026, nzeyimana-ai-special-education-bibliometric-2026, jin-neurodivergent-teachers-llm-robot-2026, disciplinary-literacy-srsd-ai-generated-texts-2026, wang-llm-special-education-materials-2026, keeley-ai-literacy-special-education-graduate-2026]
+connected_articles: [tutor-case-bench-challenging-behaviors-2026, seung-basham-cognitive-offloading-swld-2026, special-r1-rl-special-education, dyslexlens-dyslexic-learners-ai, llm-question-generation-deaf-hard-of-hearing-2026, neurodivergent-computing-students, adhd-video-segmentation-computing-education, genai-minoritized-knowledges-disability, embodied-string-learning-blindness-low-vision-musicians, assistive-tech-neurodivergent-higher-ed-review-2026, adapted-stories-social-story-intervention-2026, vlm-task-planning-humanoid-robot-autism-education-2026, randolph-ai-special-education-replication-2026, nzeyimana-ai-special-education-bibliometric-2026, jin-neurodivergent-teachers-llm-robot-2026, disciplinary-literacy-srsd-ai-generated-texts-2026, wang-llm-special-education-materials-2026, keeley-ai-literacy-special-education-graduate-2026, gadzhimusieva-development-pilot-evaluation-driven-learning-2026]
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1214
     role: revision
@@ -20,6 +20,10 @@ ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1214
     role: revision
     date: "2026-12-20"
+    agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: revision
+    date: "2026-12-21"
     agent: hermes-agent
 ---
 
@@ -36,6 +40,8 @@ ai_assist:
 - What would it mean for an AI tool to genuinely include, rather than merely accommodate, a learner with a disability — and how would you recognize the difference in practice?
 
 ## Introduction
+
+Special education teachers' acceptance of a personalized AI platform depends on usefulness, ease of use and self-efficacy. [[gadzhimusieva-development-pilot-evaluation-driven-learning-2026|Gadzhimusieva et al. (2026)]] surveyed 30 teachers in two Spanish municipalities on SpectrumSphere, an AI-driven learning management system for autistic students gathering analytics, VR, robotics and augmentative communication, and fitted an extended TAM with correlation and regression. Perceived usefulness, ease of use and computer self-efficacy predicted behavioral intention, while external control tied to institutional infrastructure did not carry the same path. The pilot sample is small, self-selected and cross-sectional.
 
 Special education is a domain where AI's capacity for personalization and adaptation offers particular promise. Unlike one-size-fits-all instruction, [[intelligent-tutoring|AI tutors]] can theoretically adapt to individual cognitive profiles, communication needs, and learning paces. The research spans AI for specific disability profiles, neurodivergent learner experiences, and critical perspectives on AI and disability.
 

@@ -1,7 +1,7 @@
 ---
 title: Affective Computing
 created: "2026-07-28T10:44:35-04:00"
-updated: "2026-12-21T08:09:49-05:00"
+updated: "2026-12-21T18:47:09-05:00"
 type: concept
 foundations: [cognitive-offloading]
 technology: [adaptive-learning, generative-ai, intelligent-tutoring, learning-analytics, llm, personalized-learning]
@@ -11,7 +11,7 @@ confidence: medium
 reviewed_by: [editor]
 connected_faqs: [ai-monitoring-student-data]
 connected_concepts: [anxiety-and-stress, cognitive-offloading, student-experience, k-12, feedback, intelligent-tutoring, learning-design, affective-tutoring, student-modeling, math-education, open-source, llm-training-and-fine-tuning, ai-sycophancy, social-emotional-learning]
-connected_articles: [ai-emotional-alerts-teachers-mathematics-classroom-2026, wang-teacher-student-centered-agents-physics-2026, mindful-llm-math-tutoring-2026, emotion-aware-classroom-iot-monitoring-2026, ai-campus-wellbeing-tools, ai-fatigue-academic-contexts, kar-mathbuddy-affective-math-tutoring-2025, sycophantic-ai-social-interaction-2026, aivaluate-anxiety-assessment-2026, socratic-nuclear-ai-learning, ai-emotion-regulation-sport-exercise-2026, ironsi-emotional-data-privacy-ai-elt-2026, nawahdah-enhancing-programming-education-emotion-aware-2026]
+connected_articles: [ai-emotional-alerts-teachers-mathematics-classroom-2026, wang-teacher-student-centered-agents-physics-2026, mindful-llm-math-tutoring-2026, emotion-aware-classroom-iot-monitoring-2026, ai-campus-wellbeing-tools, ai-fatigue-academic-contexts, kar-mathbuddy-affective-math-tutoring-2025, sycophantic-ai-social-interaction-2026, aivaluate-anxiety-assessment-2026, socratic-nuclear-ai-learning, ai-emotion-regulation-sport-exercise-2026, ironsi-emotional-data-privacy-ai-elt-2026, nawahdah-enhancing-programming-education-emotion-aware-2026, fang-multimodal-engagement-sentiment-analytics-health-2026]
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
     role: revision
@@ -33,6 +33,10 @@ ai_assist:
     role: revision
     date: "2026-12-21"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: revision
+    date: "2026-12-21"
+    agent: hermes-agent
 ---
 
 > **Affective computing** in education uses physiological and behavioral signals to sense learner emotion and adapt instruction — see [[affective-text-wearable-student-health|Harry et al. (2026)]], [[multimodal-affective-its-presentation|Suen et al. (2026)]], and [[kar-mathbuddy-affective-math-tutoring-2025|Kar et al. (2025)]]. Emotional risks of [[student-ai-interaction|AI interaction]] also matter, including [[sycophantic-ai-social-interaction-2026|Ibrahim et al. (2026)]] and [[shame-guilt-ai-regulation-computing-education|Hamilton et al. (2026)]].
@@ -49,6 +53,8 @@ ai_assist:
 ## Introduction
 
 ## Sensing emotion to adapt instruction
+
+A multimodal pipeline can merge facial, behavioral and text signals to flag engagement patterns that single channels misread. [[fang-multimodal-engagement-sentiment-analytics-health-2026|Fang et al. (2026)]] combined convolutional classifiers of facial expression and behavioral engagement with a fine-tuned transformer reading written course feedback, merged through a rule-based engine, in online health science courses. Vision models cleared the 92% validation accuracy the authors report, and merged profiles yielded four learner typologies, including students whose faces read as disengaged while their writing read as positive. Visual and textual data came from different sources, no classroom trial or learning outcome was tested, and the evaluation relies on prior benchmarks.
 
 Affective computing aims to make AI systems emotionally aware so they can respond to how [[learners|learners]] feel, not just what they do. In education this means sensing frustration, confusion, confidence, boredom, or engagement and adapting instruction accordingly. [[kar-mathbuddy-affective-math-tutoring-2025|MathBuddy]] demonstrates the approach by modeling affect from two modalities — conversational text and real-time facial expression — and mapping aggregated emotional state to [[pedagogy|pedagogical]] strategies before [[prompt-engineering|prompting]] the tutor.
 

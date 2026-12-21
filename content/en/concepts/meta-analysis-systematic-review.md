@@ -1,7 +1,7 @@
 ---
 title: Meta-Analysis and Systematic Review
 created: "2026-08-14T05:24:40-04:00"
-updated: "2026-12-20T12:52:00-05:00"
+updated: "2026-12-21T18:47:09-05:00"
 type: concept
 foundations: [ai-education]
 connected_faqs: [reporting-interpreting-aied-research]
@@ -11,7 +11,7 @@ confidence: high
 methods: [ai-ed-evaluation, meta-analysis-systematic-review, research-methods-aied]
 reviewed_by: [editor]
 connected_concepts: [interpreting-and-applying-aied-research, research-methods-aied, rct, ai-ed-evaluation, ai-assisted-educational-research, benchmark, educational-measurement, assessment-validity, learning-gains, summative-assessment, ai-education, higher-ed, simulation]
-connected_articles: [edurev-100741-tpack-genai-review, genai-meta-analysis-programming-learning, ai-vocational-education-training-review, ai-collaborative-learning-systematic-review, genai-higher-education-systematic-review-2026, zerkouk-comprehensive-review-its-2025, chatgpt-critical-creative-thinking-review, stanford-evidence-base-ai-k12-2026, liu-ai-literacy-interventions-meta-analysis-2026, genai-writing-performance-meta-analysis-2026, ai-literacy-heptagon-2026, genai-scenario-based-healthcare-education-2026, alsheikh-mapping-ai-integration-higher-education-2026, agarwal-ethical-values-norms-aied-2026, li-language-educators-genai-review-2026, dabaghi-ai-dyslexia-education-review-2026, riedmann-reinforcement-learning-education-review-2026, weidlich-chatgpt-effect-search-cause-2025, bartos-ai-learning-meta-meta-analysis-2026, oneill-presumed-effective-meta-analysis-2026, teacher-intervention-k12-ai-based-instruction-2026, chen-digital-ai-foreign-language-skills-meta-analysis-2026, jing-genai-learning-outcomes-higher-ed-meta-analysis-2026, yu-k12-ai-education-ai-literacy-meta-analysis-2026, yalcin-genai-programming-education-systematic-review-2026, genai-cognitive-offloading-learner-agency-review-2026, khodjaev-genai-outcomes-meta-analysis-2026, tie-responsible-genai-use-academic-writing-review-2026, kim-ai-embodied-learning-review-2026, govea-sotomayor-personalized-learning-meta-analysis-2026, schroeder-ai-assisted-data-extraction-systematic-reviews-2026, ngo-genai-learning-outcomes-scoping-review-2026, shehata-llm-pedagogy-synthesis-2026, ling-knowledge-structures-thematic-evolution-ai-theoretical-education-2026, aray-araauz-ecuador-genai-systematic-mapping-review-2026, otto-fragmented-yet-concentrated-meta-analysis-overlap-2026]
+connected_articles: [edurev-100741-tpack-genai-review, genai-meta-analysis-programming-learning, ai-vocational-education-training-review, ai-collaborative-learning-systematic-review, genai-higher-education-systematic-review-2026, zerkouk-comprehensive-review-its-2025, chatgpt-critical-creative-thinking-review, stanford-evidence-base-ai-k12-2026, liu-ai-literacy-interventions-meta-analysis-2026, genai-writing-performance-meta-analysis-2026, ai-literacy-heptagon-2026, genai-scenario-based-healthcare-education-2026, alsheikh-mapping-ai-integration-higher-education-2026, agarwal-ethical-values-norms-aied-2026, li-language-educators-genai-review-2026, dabaghi-ai-dyslexia-education-review-2026, riedmann-reinforcement-learning-education-review-2026, weidlich-chatgpt-effect-search-cause-2025, bartos-ai-learning-meta-meta-analysis-2026, oneill-presumed-effective-meta-analysis-2026, teacher-intervention-k12-ai-based-instruction-2026, chen-digital-ai-foreign-language-skills-meta-analysis-2026, jing-genai-learning-outcomes-higher-ed-meta-analysis-2026, yu-k12-ai-education-ai-literacy-meta-analysis-2026, yalcin-genai-programming-education-systematic-review-2026, genai-cognitive-offloading-learner-agency-review-2026, khodjaev-genai-outcomes-meta-analysis-2026, tie-responsible-genai-use-academic-writing-review-2026, kim-ai-embodied-learning-review-2026, govea-sotomayor-personalized-learning-meta-analysis-2026, schroeder-ai-assisted-data-extraction-systematic-reviews-2026, ngo-genai-learning-outcomes-scoping-review-2026, shehata-llm-pedagogy-synthesis-2026, ling-knowledge-structures-thematic-evolution-ai-theoretical-education-2026, aray-araauz-ecuador-genai-systematic-mapping-review-2026, otto-fragmented-yet-concentrated-meta-analysis-overlap-2026, min-young-meta-analysis-chatgpt-influence-learning-2026]
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1214
     role: revision
@@ -21,9 +21,9 @@ ai_assist:
     role: revision
     date: "2026-12-20"
     agent: hermes-agent
-  - model: deepseek/deepseek-v4.1-flash-1214
+  - model: deepseek/deepseek-v4.1-flash-1017
     role: revision
-    date: "2026-12-20"
+    date: "2026-12-21"
     agent: hermes-agent
 ---
 
@@ -54,6 +54,8 @@ Systematic reviews and meta-analyses sit at the top of the traditional evidence 
 Both follow **PRISMA** (Preferred Reporting Items for Systematic Reviews and Meta-Analyses) as the reporting standard, which documents the search, screening, and [[inclusive-learning|inclusion]] process for [[explainable-ai|transparency]] and reproducibility. An integrative review may follow PRISMA principles for transparency while stopping short of statistical pooling.([[ai-collaborative-learning-systematic-review|Kovari, 2025]])([[ai-literacy-heptagon-2026|Hackl et al., 2026]])
 
 ## Evidence-synthesis in AI in education
+
+ChatGPT shows a medium positive effect on learning achievement, with instructional approach moderating the effect. [[min-young-meta-analysis-chatgpt-influence-learning-2026|Doo and Park (2026)]] pooled 22 publications and found the strongest gains in self-regulated and case-based work, while tightly structured game-based activities yielded small, non-significant effects. Middle and high school students posted a larger average effect than undergraduates, though the difference was not significant and rested on few studies. Overall the synthesis reports substantial variation between studies and relies on English-only inclusion without quality appraisal of the primary studies.
 
 ### What reviews accomplish
 

@@ -7,7 +7,7 @@
 > **Scope of this file:** it lists work in progress only — articles whose full text is still being sought, and pages waiting on a source before their practice and limitations sections can be written. Candidates appear here only while they are being pursued, and no outcome is recorded; items judged unsuitable for the knowledge base are tracked outside this repository.
 
 **Last updated:** 2026-12-20
-**Total backlog:** 7 articles awaiting a full text · 136 candidates ranked for a later run · 52 truncated source texts awaiting PDFs · 19 pages awaiting a full text before their practice and limitations sections can be written
+**Total backlog:** 7 articles awaiting a full text · 126 candidates ranked for a later run · 52 truncated source texts awaiting PDFs · 19 pages awaiting a full text before their practice and limitations sections can be written
 
 ## Awaiting full text
 
@@ -61,7 +61,7 @@ In-scope candidates from the 2026-12-18..21 scan ranked worth ingesting but beyo
 
 ## Ranked for a later run — 2026-12-20 (open-access scan)
 
-Open-access candidates from the 2026-12-20 scan, screened against the wiki and the existing backlog. All 143 candidates are queued here; no per-run cap limits how many may be added to the backlog.
+Open-access candidates from the 2026-12-20 scan, screened against the wiki and the existing backlog. All 133 candidates are queued here; no per-run cap limits how many may be added to the backlog.
 
 - [Emotion-related responses in VR classroom simulations: An AI-based analysis of preservice teachers’ conflict management](https://doi.org/10.1007/s10639-026-14140-8) — DOI: 10.1007/s10639-026-14140-8
 - [Beyond AI Literacy: Exploring Pre-Service Teachers’ Pedagogical and Ethical Reasoning in Generative AI Integration in Education](https://doi.org/10.1177/07356331261479569) — DOI: 10.1177/07356331261479569
@@ -89,16 +89,6 @@ Open-access candidates from the 2026-12-20 scan, screened against the wiki and t
 - [Bridging the gap: Factors influencing AI adoption in higher education institutions in Bangladesh](https://doi.org/10.58459/rptel.2027.22006) — DOI: 10.58459/rptel.2027.22006
 - [Optimizing learning productivity: Personalized recommendations for habit-building through learning analytics](https://doi.org/10.58459/rptel.2026.21045) — DOI: 10.58459/rptel.2026.21045
 - [Co-pilots in problem solving: A qualitative inquiry into AI-assisted learning in mathematics](https://doi.org/10.58459/rptel.2026.21047) — DOI: 10.58459/rptel.2026.21047
-- [Unraveling Creativity Through Variability: A Comparison of LLMs and Humans in an Educational Q&A Scenario](https://doi.org/10.1007/s10758-026-09956-9) — DOI: 10.1007/s10758-026-09956-9
-- [Multimodal Engagement and Sentiment Analytics in Health Science Education: A Learning Analytics Framework Integrating AI and Pedagogical Theory](https://doi.org/10.19173/irrodl.v27i1.8868) — DOI: 10.19173/irrodl.v27i1.8868
-- [Meta-Analysis of ChatGPT's Influence on Learning Achievement](https://doi.org/10.19173/irrodl.v27i1.8775) — DOI: 10.19173/irrodl.v27i1.8775
-- [Immersive equity: virtual reality and agentic artificial intelligence as catalysts for equity in education](https://doi.org/10.3389/feduc.2026.1761456) — DOI: 10.3389/feduc.2026.1761456
-- [Artificial Intelligence in Content Design Enhances Student Engagement and Satisfaction Across Individual Learning Differences](https://doi.org/10.1007/s10758-025-09952-5) — DOI: 10.1007/s10758-025-09952-5
-- [When AI only asks: how question-driven dialogue shapes prewriting in the classroom](https://doi.org/10.3389/feduc.2026.1740044) — DOI: 10.3389/feduc.2026.1740044
-- [Society 5.0's rise of GenAI and the impact on critical thinking in DE](https://doi.org/10.3389/feduc.2026.1715468) — DOI: 10.3389/feduc.2026.1715468
-- [Predictors of AI awareness among EFL learners: gender, English proficiency, ICT usage, and the personality traits](https://doi.org/10.3389/feduc.2025.1723029) — DOI: 10.3389/feduc.2025.1723029
-- [Impact of AI-enhanced multimedia quality, usage frequency, and ease of integration on learning effectiveness: case of basic education colleges in Kuwait](https://doi.org/10.3389/feduc.2026.1737107) — DOI: 10.3389/feduc.2026.1737107
-- [Development and pilot evaluation of an AI-driven learning management system for personalized education for autistic students](https://doi.org/10.1007/s10639-025-13888-9) — DOI: 10.1007/s10639-025-13888-9
 - [Attitude, perception, and knowledge toward artificial intelligence among dental hygiene students and alumni: a cross-sectional survey study](https://doi.org/10.3389/feduc.2026.1762382) — DOI: 10.3389/feduc.2026.1762382
 - [Assessing artificial intelligence literacy in foreign language teachers: a TPACK-based perspective](https://doi.org/10.3389/feduc.2026.1706559) — DOI: 10.3389/feduc.2026.1706559
 - [GenAI-supported portfolio assessment for complex thinking: a GPT-based innovation in business education](https://doi.org/10.3389/feduc.2026.1729156) — DOI: 10.3389/feduc.2026.1729156
