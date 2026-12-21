@@ -1,7 +1,7 @@
 ---
 title: AI Feedback Quality
 created: "2026-08-09T07:47:05-04:00"
-updated: "2026-12-20T14:59:56-05:00"
+updated: "2026-12-21T13:56:52-05:00"
 source_updated: "2026-12-09T12:30:00-05:00"
 connected_resources: [my-essay-feedback]
 connected_faqs: [ai-save-instructor-time, ai-feedback-at-scale, checking-whether-educational-ai-works]
@@ -14,7 +14,7 @@ assessment: [ai-feedback-quality, automated-assessment, feedback, formative-asse
 confidence: high
 reviewed_by: [editor]
 connected_concepts: [pedagogical-patterns, formative-assessment, automated-assessment, feedback, ai-literacy, cognitive-offloading, bias-mitigation, automated-essay-scoring, assessment-validity, writing-education, higher-ed, teacher-role, feedback-literacy, ai-sycophancy, trust-calibration]
-connected_articles: [lu-ai-mediated-feedback-feedbackwriter-rct-2026, xin-auditable-automated-essay-scoring-2026, mihaylova-llm-feedback-live-programming-course-2026, wu-lam-genai-writing-assessment-professors-2026, genai-l2-written-feedback-scoping-review-2026, ai-feedback-violin-intonation-2026, wraft-automated-writing-evaluation-argumentative-2026, wang-chatgpt-comments-video-learning-scaffolding-2026, luo-eaton-ai-student-feedback-ethics-2026, coach-not-crutch-ai-writing, zhao-learnlens-feedback-educators-loop, melo-llm-classroom-observation-teach-2026, learner-centered-feedback-ai, ai-generated-feedback-higher-ed, teaching-feedback-classification-benchmark, becerra-aicofe-feedback-2026, cong-confidence-asag-2026, choi-anchor-aes-prompting-2025, ai-assistance-discretionary-feedback, sequenced-ai-feedback-learning, eduframetrap-llm-sycophancy-educational-safety, contextual-sycophancy-ai-literacy, genai-educational-outcomes-meta-analysis, marked-pedagogies-linguistic-bias-writing-feedback, gpt4-feedback-student-activation-2026, reddig-maclellan-personalized-feedback-llm-2026, jukiewicz-chatgpt-teacher-assessment-feedback-2026, teacher-ai-literacy-prompt-feedback-quality-2026, perceptions-teacher-vs-ai-feedback-bias-2026, peer-group-vs-ai-feedback-2026, ai-assisted-physics-lab-report-assessment-2026, llm-feedback-focus-adaptivity-student-writing-2026, risk-adaptive-genai-feedback-programming-2026, real-time-ai-feedback-technical-skills-2026, teacher-vs-ai-peer-feedback-l2-writing-2026, nazaretsky-feedback-source-bias-2025, intelligent-tutoring-mathematics-education-review-2026, agent-type-feedback-style-self-directed-learning-2026, when-students-prefer-ai-scoring-feedback-2026, lin-rag-lesson-generation-tutor-training-2026, evidence-grounded-framework-ai-generated-educational-feedback-2026, llm-feedback-handwritten-mathematics-exam-performance-2026, liu-educational-sycophancy-2026, kim-ai-simbot-nursing-communication-2026, al-washahi-ai-adaptive-feedback-meta-analysis-2026, sharmin-micro-level-ai-feedback-studychat-tutoring-2026, yap-liu-ai-hybrid-feedback-performance-2026, wells-ai-assessment-partner-administrative-services-2026, jin-feedback-engagement-ideation-support-2026, cao-one-layer-two-layer-ai-feedback-2026, tan-llm-homogenization-teaching-2026, worden-llm-hints-math-feedback-2026, subasi-context-sensitivity-chatgpt-peer-review-2026, gertner-moryossef-experience-intention-disconnect-chatbot-feedback-2026, nolan-llm-feedback-simulated-physician-patient-2026]
+connected_articles: [lu-ai-mediated-feedback-feedbackwriter-rct-2026, xin-auditable-automated-essay-scoring-2026, mihaylova-llm-feedback-live-programming-course-2026, wu-lam-genai-writing-assessment-professors-2026, genai-l2-written-feedback-scoping-review-2026, ai-feedback-violin-intonation-2026, wraft-automated-writing-evaluation-argumentative-2026, wang-chatgpt-comments-video-learning-scaffolding-2026, luo-eaton-ai-student-feedback-ethics-2026, coach-not-crutch-ai-writing, zhao-learnlens-feedback-educators-loop, melo-llm-classroom-observation-teach-2026, learner-centered-feedback-ai, ai-generated-feedback-higher-ed, teaching-feedback-classification-benchmark, becerra-aicofe-feedback-2026, cong-confidence-asag-2026, choi-anchor-aes-prompting-2025, ai-assistance-discretionary-feedback, sequenced-ai-feedback-learning, eduframetrap-llm-sycophancy-educational-safety, contextual-sycophancy-ai-literacy, genai-educational-outcomes-meta-analysis, marked-pedagogies-linguistic-bias-writing-feedback, gpt4-feedback-student-activation-2026, reddig-maclellan-personalized-feedback-llm-2026, jukiewicz-chatgpt-teacher-assessment-feedback-2026, teacher-ai-literacy-prompt-feedback-quality-2026, perceptions-teacher-vs-ai-feedback-bias-2026, peer-group-vs-ai-feedback-2026, ai-assisted-physics-lab-report-assessment-2026, llm-feedback-focus-adaptivity-student-writing-2026, risk-adaptive-genai-feedback-programming-2026, real-time-ai-feedback-technical-skills-2026, teacher-vs-ai-peer-feedback-l2-writing-2026, nazaretsky-feedback-source-bias-2025, intelligent-tutoring-mathematics-education-review-2026, agent-type-feedback-style-self-directed-learning-2026, when-students-prefer-ai-scoring-feedback-2026, lin-rag-lesson-generation-tutor-training-2026, evidence-grounded-framework-ai-generated-educational-feedback-2026, llm-feedback-handwritten-mathematics-exam-performance-2026, liu-educational-sycophancy-2026, kim-ai-simbot-nursing-communication-2026, al-washahi-ai-adaptive-feedback-meta-analysis-2026, sharmin-micro-level-ai-feedback-studychat-tutoring-2026, yap-liu-ai-hybrid-feedback-performance-2026, wells-ai-assessment-partner-administrative-services-2026, jin-feedback-engagement-ideation-support-2026, cao-one-layer-two-layer-ai-feedback-2026, tan-llm-homogenization-teaching-2026, worden-llm-hints-math-feedback-2026, subasi-context-sensitivity-chatgpt-peer-review-2026, gertner-moryossef-experience-intention-disconnect-chatbot-feedback-2026, nolan-llm-feedback-simulated-physician-patient-2026, lindsay-dimensions-abundance-generated-feedback-2026]
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
     role: revision
@@ -40,9 +40,9 @@ ai_assist:
     role: revision
     date: "2026-12-20"
     agent: hermes-agent
-  - model: deepseek/deepseek-v4.1-flash-1214
+  - model: deepseek/deepseek-v4.1-flash-1017
     role: revision
-    date: "2026-12-20"
+    date: "2026-12-21"
     agent: hermes-agent
 ---
 
@@ -133,6 +133,8 @@ The model that plays the learner is not the model that should judge the encounte
 
 - **Surface accuracy gains do not reach argumentation.** A PRISMA meta-analysis of 44 studies (about 28,400 students, 19 countries) found a moderate pooled effect for adaptive feedback systems (g = 0.42) but a steep gradient: grammar and surface accuracy improved most (g = 0.74) while argumentation quality showed no significant effect (g = 0.09) ([[al-washahi-ai-adaptive-feedback-meta-analysis-2026|Al Washahi, 2026]]).
 ## Quality dimensions
+
+More feedback is not automatically better feedback. [[lindsay-dimensions-abundance-generated-feedback-2026|Lindsay et al. (2026)]] introduce abundant feedback as a lens for generative AI in massified higher education, proposing four dimensions: volume, availability, relevance and character. They test the framework in a scoping review of 83 studies published since 2023. Most studies displayed at least one dimension, yet none described their work in those terms and evidence that abundance improves learning remained thin. The authors argue that abundance and feedback literacy reinforce each other, that student agency grows from learner-driven access, and that abundant AI feedback can still overwhelm or mislead.
 
 AI feedback quality spans multiple dimensions:
 - **Accuracy:** Does the feedback correctly identify errors and strengths? ([[automated-assessment|Automated Grading]], [[automated-essay-scoring|automated essay scoring]])

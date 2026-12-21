@@ -7,7 +7,7 @@
 > **Scope of this file:** it lists work in progress only — articles whose full text is still being sought, and pages waiting on a source before their practice and limitations sections can be written. Candidates appear here only while they are being pursued, and no outcome is recorded; items judged unsuitable for the knowledge base are tracked outside this repository.
 
 **Last updated:** 2026-12-20
-**Total backlog:** 7 articles awaiting a full text · 226 candidates ranked for a later run · 52 truncated source texts awaiting PDFs · 19 pages awaiting a full text before their practice and limitations sections can be written
+**Total backlog:** 7 articles awaiting a full text · 216 candidates ranked for a later run · 52 truncated source texts awaiting PDFs · 19 pages awaiting a full text before their practice and limitations sections can be written
 
 ## Awaiting full text
 
@@ -61,7 +61,7 @@ In-scope candidates from the 2026-12-18..21 scan ranked worth ingesting but beyo
 
 ## Ranked for a later run — 2026-12-20 (open-access scan)
 
-Open-access candidates from the 2026-12-20 scan, screened against the wiki and the existing backlog. All 233 candidates are queued here; no per-run cap limits how many may be added to the backlog.
+Open-access candidates from the 2026-12-20 scan, screened against the wiki and the existing backlog. All 223 candidates are queued here; no per-run cap limits how many may be added to the backlog.
 
 - [Emotion-related responses in VR classroom simulations: An AI-based analysis of preservice teachers’ conflict management](https://doi.org/10.1007/s10639-026-14140-8) — DOI: 10.1007/s10639-026-14140-8
 - [Beyond AI Literacy: Exploring Pre-Service Teachers’ Pedagogical and Ethical Reasoning in Generative AI Integration in Education](https://doi.org/10.1177/07356331261479569) — DOI: 10.1177/07356331261479569
@@ -83,17 +83,7 @@ Open-access candidates from the 2026-12-20 scan, screened against the wiki and t
                     AI
                     agents in collaborative reasoning](https://doi.org/10.1111/bjet.70067) — DOI: 10.1111/bjet.70067
 - [Efficient deep learning framework for arecanut disease detection using graph neural network and Bat algorithm](https://doi.org/10.1038/s41598-026-46535-5) — DOI: 10.1038/s41598-026-46535-5
-- [Navigating opportunities and challenges of generative AI in higher education: towards responsible, equitable, and human-centered integration](https://doi.org/10.3389/frai.2026.1750978) — DOI: 10.3389/frai.2026.1750978
-- [Interplay effects of AI feedback and individual differences on learners’ emotional responses](https://doi.org/10.1007/s10639-026-13937-x) — DOI: 10.1007/s10639-026-13937-x
-- [A privacy preserving synthetic learner dataset for learning analytics in technology enhanced higher education](https://doi.org/10.1038/s41598-026-44990-8) — DOI: 10.1038/s41598-026-44990-8
-- [Optimize to Open: An Exploratory-Experimental Approach to the Computational Optimization of Open Large Language Models for Educational Access](https://doi.org/10.5334/jime.1051) — DOI: 10.5334/jime.1051
-- [Post-SUNEDU evolution: a national model of quality assurance driven by AI-based institutional monitoring](https://doi.org/10.3389/feduc.2026.1755178) — DOI: 10.3389/feduc.2026.1755178
 - [Investigating the relationships between university students’ generative AI attitude, generative AI acceptance, transactional distance, engagement and motivation](https://doi.org/10.1080/14703297.2026.2648044) — DOI: 10.1080/14703297.2026.2648044
-- [A comparison of lessons planned by different publicly available large language models in the context of physical education: an expert survey](https://doi.org/10.3389/feduc.2026.1765699) — DOI: 10.3389/feduc.2026.1765699
-- [What AI–digital competencies should teachers develop throughout their careers?: Designing a career-responsive framework through a Delphi study](https://doi.org/10.3389/feduc.2026.1745059) — DOI: 10.3389/feduc.2026.1745059
-- [The Dimensions of Abundance in AI-Generated Feedback](https://doi.org/10.3390/educsci16030465) — DOI: 10.3390/educsci16030465
-- [Leveraging artificial intelligence (AI) to enhance student engagement and academic performance in higher education](https://doi.org/10.1007/s10639-026-13946-w) — DOI: 10.1007/s10639-026-13946-w
-- [Artificial intelligence in EFL higher education: effects on academic performance and social competence](https://doi.org/10.3389/feduc.2026.1736757) — DOI: 10.3389/feduc.2026.1736757
 - [Sustainable education management of AI in early childhood education: policy and system-level implications for Asia](https://doi.org/10.3389/feduc.2026.1787643) — DOI: 10.3389/feduc.2026.1787643
 - [Science Educators’ Attitudes and Perspectives on Artificial Intelligence (SEAP-AI) Scale](https://doi.org/10.1007/s10956-026-10302-y) — DOI: 10.1007/s10956-026-10302-y
 - [Doctoral students’ interdisciplinary research proposal development supported by generative AI](https://doi.org/10.1007/s10639-026-13952-y) — DOI: 10.1007/s10639-026-13952-y

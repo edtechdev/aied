@@ -1,7 +1,7 @@
 ---
 title: Open Source
 created: "2026-07-28T10:44:35-04:00"
-updated: "2026-12-15T20:30:00-05:00"
+updated: "2026-12-21T13:56:52-05:00"
 type: concept
 connected_faqs: [making-ai-better-at-supporting-learning]
 foundations: [agentic-ai, ai-education, curriculum-design]
@@ -15,11 +15,15 @@ connected_resources: [claw-ed, education-agent-skills, lesson-md, liascript, onm
 methods: [benchmark]
 reviewed_by: [editor]
 connected_concepts: [open-education, intelligent-tutoring, llm-training-and-fine-tuning, adaptive-learning, edtech-platform, privacy, regulation, governance, agentic-ai, automated-assessment, benchmark, knowledge-tracing, rag, pedagogical-safety, sustainability, research-methods-aied, writing-education, academic-integrity, educational-technology-developers]
-connected_articles: [shen-sustainable-ai-knowledge-base-cs-education-2026, singh-eduqwen-pedagogical-rl-2026, lata-ferpa-compliant-local-llm-autograder, programming-its, aiawe-automated-writing-evaluation, stanbkt-bayesian-knowledge-tracing, zhao-deeptutor-agentic-personalized-tutoring-2026, vismatic-secure-sandbox-cs-education, kar-mathbuddy-affective-math-tutoring-2025, cdpk-pedagogy-benchmark-llms, astra-multi-agent-tutoring-benchmark-2026, mllm-scientific-visualization-literacy, iks-instruct-dataset-indian-knowledge, aied-carbon-footprint-reporting, egai-power-systems-education, mooc-to-maic, agentic-ai-education-scoping-review, yu-academiclaw-student-challenges-ai-agents-2026, omniedu-open-educational-foundation-models-2026]
+connected_articles: [shen-sustainable-ai-knowledge-base-cs-education-2026, singh-eduqwen-pedagogical-rl-2026, lata-ferpa-compliant-local-llm-autograder, programming-its, aiawe-automated-writing-evaluation, stanbkt-bayesian-knowledge-tracing, zhao-deeptutor-agentic-personalized-tutoring-2026, vismatic-secure-sandbox-cs-education, kar-mathbuddy-affective-math-tutoring-2025, cdpk-pedagogy-benchmark-llms, astra-multi-agent-tutoring-benchmark-2026, mllm-scientific-visualization-literacy, iks-instruct-dataset-indian-knowledge, aied-carbon-footprint-reporting, egai-power-systems-education, mooc-to-maic, agentic-ai-education-scoping-review, yu-academiclaw-student-challenges-ai-agents-2026, omniedu-open-educational-foundation-models-2026, garcia-lopez-optimize-open-exploratory-experimental-computational-2026]
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1214
     role: revision
     date: "2026-12-15"
+    agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: revision
+    date: "2026-12-21"
     agent: hermes-agent
 ---
 
@@ -39,6 +43,8 @@ ai_assist:
 Loosely, "open" in AI education means that four kinds of artifact are available for inspection, reuse, and modification: **model weights**, **source code**, **data and evaluation instruments**, and **educational content**. The literature clusters unevenly across these layers, and the resulting picture is more useful than the slogan: openness buys specific things — local control, auditability, replicability, and legal clarity — and it costs specific things — infrastructure, expertise, maintenance, and a quality-assurance burden that moves from the vendor to the institution.
 
 ## Open models and open weights
+
+Open models are only open education infrastructure if they can run on the hardware that low-resource settings have. [[garcia-lopez-optimize-open-exploratory-experimental-computational-2026|García-López et al. (2026)]] paired unstructured pruning with retrieval-augmented generation across five open-source models, testing a public university server, a community center laptop and a rural classroom computer. Pruning shortened responses and cut memory use, retrieval raised rated precision, and throughput grew sharply; Flan-T5 balanced relevance and efficiency while GPT-NeoX led on throughput. All environments were simulated and no educators or students took part, with quality scored on a rubric.
 
 Open weights matter most where student data cannot leave campus. [[lata-ferpa-compliant-local-llm-autograder|LaTA]] is a drop-in, FERPA-compliant local-[[llm|LLM]] [[automated-assessment|autograder]] for upper-division [[stem-education|STEM]] coursework built on instructor-authored [[rubrics|rubrics]] and reference solutions, with zero marginal cost per submission. [[programming-its|SCRIPT]], a Python [[intelligent-tutoring|tutoring system]] at Bielefeld University, deliberately **avoids commercial LLM APIs** and self-hosts an open-weight Llama-70B model to meet the GDPR and the EU AI Act (which classifies some AI-in-education uses as high risk). It separates IP logs from the tutoring system, uses pseudonymous usernames, and records keystrokes only with explicit consent — a choice the authors also credit with lower environmental impact and better reproducibility.
 
