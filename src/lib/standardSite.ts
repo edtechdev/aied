@@ -11,7 +11,8 @@ export const documentType = 'site.standard.document';
 export const base = config.url.replace(/\/+$/, '');
 export const tidPattern = /^[2-7a-j][2-7a-z]{12}$/;
 const names = {
-  site: 'AIEd site changes',
+  // Bluesky uses the publication name as the homepage card title.
+  site: config.name,
   news: 'AIEd Research Weekly Update',
   audio: 'AIEd Audio',
 };

@@ -33,6 +33,20 @@ test('three publications, their path-scoped root proofs and the exact two reader
   assert.equal(channelFor('/newsroom'), 'site');
 });
 
+test('the homepage card uses the site name without replacing the publication', async () => {
+  const cfg = JSON.parse(await readFile(new URL('../site.config.json', import.meta.url)));
+  const home = targets.find(t => t.route === '/');
+  assert.equal(home.record.name, cfg.name);
+  const uri = `at://${did}/${publication}/${keys.site}`;
+  const previous = { ...home.record, name: 'AIEd site changes' };
+  const saved = new Map([[uri, { uri, cid: 'previous', value: previous }]]);
+  const updates = pending([home], saved);
+  assert.equal(updates.length, 1);
+  assert.equal(updates[0].uri, uri);
+  assert.equal(updates[0].swapRecord, 'previous');
+  assert.deepEqual(updates[0].record, { ...previous, name: cfg.name });
+});
+
 test('only landing pages and published documents advertise a publication to Bluesky', () => {
   for (const channel of channels) {
     const pub = publicationFor(channel);
