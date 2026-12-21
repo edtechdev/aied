@@ -1,7 +1,7 @@
 ---
 title: Adaptive Learning
 created: "2026-08-09T10:44:35-04:00"
-updated: "2026-12-15T17:05:00-05:00"
+updated: "2026-12-21T08:09:49-05:00"
 source_updated: "2026-12-09T12:30:00-05:00"
 type: concept
 pedagogy: [scaffolding]
@@ -15,10 +15,14 @@ ai_assist:
     role: revision
     date: "2026-12-15"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-21"
+    agent: hermes-agent
 confidence: high
 reviewed_by: [editor]
 connected_concepts: [online-teaching-and-learning, knowledge-tracing, personalized-learning, intelligent-tutoring, student-modeling, scaffolding, cognitive-diagnosis, llm, learning-analytics, higher-ed, k-12, formative-assessment, behaviorism, ai-technologies, recommender-systems-and-learning-paths]
-connected_articles: [adapt-adaptive-lesson-plan-transformer, adaptive-ai-scaffold-collaborative-problem-solving-2026, adaptive-pretesting-retention, adaptive-scaffolding-cognitive-engagement-its, ai-enhanced-pbl-chatgpt-scaffolding-2026, ai-powered-personalized-learning-elementary-fractions-2026, ai-student-engagement-online-learning-review-2025, alsheikh-mapping-ai-integration-higher-education-2026, an-goel-self-directed-modeling-2026, ayasrah-adaptive-assessment-conceptual-mastery-2026, bayesian-cognitive-diagnosis-personalized-learning-paths, bin-bakheet-adaptive-ai-stem-deep-learning-2026, burneo-can-edtech-close-learning-gaps-2026, chudziak-ai-math-tutoring-platform, chung-personalized-ai-tutors-llm-reinforcement-learning-2026, colearn-agentic-tutor-co-learning-loop-2026, configuration-aware-diagnostic-adaptive-scaffolding-2026, context-based-ai-secondary-chemistry-2026, deceptive-overgeneralization-adaptive-learning-2026, graph-its-adaptive-algorithms-2026, khalifeh-redefining-personalized-learning-ai-2026, making-ai-tutoring-productive-mastery-math-2026, mars-momentum-aware-adaptive-rating-assessment-2026, mejeh-fromm-srl-adaptive-learning-feedback-2026, riedmann-reinforcement-learning-education-review-2026, simon-student-engagement-adaptive-learning-2026, stanford-evidence-base-ai-k12-2026, turano-ai-tutoring-not-a-monolith-2026, virtual-tutoring-computer-assisted-learning-takeup-2026, zerkouk-comprehensive-review-its-2025, zhao-deeptutor-agentic-personalized-tutoring-2026, ma-ai-cal-rct-rural-china-2026, ding-adaptive-learning-engagement-career-2026, ulloa-zamora-pi-imi-adaptive-assessment-2026]
+connected_articles: [adapt-adaptive-lesson-plan-transformer, adaptive-ai-scaffold-collaborative-problem-solving-2026, adaptive-pretesting-retention, adaptive-scaffolding-cognitive-engagement-its, ai-enhanced-pbl-chatgpt-scaffolding-2026, ai-powered-personalized-learning-elementary-fractions-2026, ai-student-engagement-online-learning-review-2025, alsheikh-mapping-ai-integration-higher-education-2026, an-goel-self-directed-modeling-2026, ayasrah-adaptive-assessment-conceptual-mastery-2026, bayesian-cognitive-diagnosis-personalized-learning-paths, bin-bakheet-adaptive-ai-stem-deep-learning-2026, burneo-can-edtech-close-learning-gaps-2026, chudziak-ai-math-tutoring-platform, chung-personalized-ai-tutors-llm-reinforcement-learning-2026, colearn-agentic-tutor-co-learning-loop-2026, configuration-aware-diagnostic-adaptive-scaffolding-2026, context-based-ai-secondary-chemistry-2026, deceptive-overgeneralization-adaptive-learning-2026, graph-its-adaptive-algorithms-2026, khalifeh-redefining-personalized-learning-ai-2026, making-ai-tutoring-productive-mastery-math-2026, mars-momentum-aware-adaptive-rating-assessment-2026, mejeh-fromm-srl-adaptive-learning-feedback-2026, riedmann-reinforcement-learning-education-review-2026, simon-student-engagement-adaptive-learning-2026, stanford-evidence-base-ai-k12-2026, turano-ai-tutoring-not-a-monolith-2026, virtual-tutoring-computer-assisted-learning-takeup-2026, zerkouk-comprehensive-review-its-2025, zhao-deeptutor-agentic-personalized-tutoring-2026, ma-ai-cal-rct-rural-china-2026, ding-adaptive-learning-engagement-career-2026, ulloa-zamora-pi-imi-adaptive-assessment-2026, andrini-why-adaptive-learning-outperforms-game-2026]
 ---
 
 > **Adaptive learning** — AI-driven educational systems that adjust content, pacing, and [[pedagogy|instructional strategies]] based on individual learner characteristics and performance. Adaptive learning is the operational goal of much [[ai-education|AI in education]] [[research-methods-aied|research]]: using [[student-modeling|student models]] to personalize instruction.
@@ -57,6 +61,7 @@ A PRISMA 2020 review that screened 959 records down to 22 higher-education inter
 Take-up, not the adaptation mechanism, was the binding constraint in a two-year district RCT: collapsing enrollment to a single step raised first-session take-up from about 45% to 83% on design changes alone, and intent-to-treat gains grew as take-up rose ([[virtual-tutoring-computer-assisted-learning-takeup-2026|Oreopoulos et al. (2026)]]).
 
 - **Match the counterfactual before crediting adaptivity.** In a registered [[rct|RCT]] of 8,647 students across 105 rural Chinese primary schools, an AI-driven adaptive CAL program was matched against a non-adaptive version on content, hardware, schedule, gamification and feedback. Adaptivity alone yielded -0.037 SD against regular CAL, with the interval ruling out a meaningful positive effect ([[ma-ai-cal-rct-rural-china-2026|Ma et al., 2026]]).
+- Adaptive design may support reasoning better than game elements alone. [[andrini-why-adaptive-learning-outperforms-game-2026|Andrini et al. (2026)]] surveyed 110 pre-service mathematics teachers in East Java and scored reasoning with six open-ended tasks. Adaptive learning was positively associated with reasoning in a PLS-SEM model, while gamification was not; the self-report design and single private university limit causal claims, but the contrast supports matching adaptivity to cognitive demand rather than adding reward layers.
 
 A PRISMA-aligned review of 44 studies finds the engagement literature skewed toward [[student-engagement|behavioral engagement]] and thinnest on agentic engagement, and reports a novelty effect — engagement declining over time in [[longitudinal-research|longitudinal studies]] of ALEKS and W-Pal once the tool's novelty faded ([[simon-student-engagement-adaptive-learning-2026|Simon, Zeng & Fryer (2026)]]).
 

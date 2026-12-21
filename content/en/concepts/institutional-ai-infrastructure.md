@@ -1,7 +1,7 @@
 ---
 title: Institutional AI Infrastructure
 created: "2026-11-12T07:36:15-05:00"
-updated: "2026-12-20T14:59:56-05:00"
+updated: "2026-12-21T08:09:49-05:00"
 type: concept
 connected_resources: [mindrouter, amplify-genai, canvas-mcp]
 technology: [llm, generative-ai, open-source, edtech-platform]
@@ -31,10 +31,10 @@ ai_assist:
     agent: hermes-agent
   - model: deepseek/deepseek-v4.1-flash-1214
     role: revision
-    date: "2026-12-20"
+    date: "2026-12-21"
     agent: hermes-agent
 connected_concepts: [open-source, rag, privacy, governance, edtech-platform, llm, digital-divide, assessment, shadow-ai, critiques-of-ai-in-education]
-connected_articles: [huijts-suilen-institutional-ai-sovereignty-gateway-2025, rodenbeck-purdue-on-prem-genai-inference-2025, rahaman-soa-on-prem-ai-gateway-2026, sheneman-mindrouter-institutional-ai-sovereignty-2026, guadalupe-academic-chatbot-local-llm-2026, zulfiqar-iqbal-local-ai-infrastructure-slms-primary-2026, pardos-borchers-institutional-workflows-oecd-2026, mcnamara-aim-cai-continuous-assessment-2026, on-premises-rag-tutoring-business-education-2026, lata-ferpa-compliant-local-llm-autograder, making-ai-work-for-students-ofs-2026, watson-generative-ai-meaning-mediating-infrastructure-2026, badarneh-obstacles-faculty-ai-jadara-university-2026, asare-strategic-foresight-ai-readiness-2026]
+connected_articles: [huijts-suilen-institutional-ai-sovereignty-gateway-2025, rodenbeck-purdue-on-prem-genai-inference-2025, rahaman-soa-on-prem-ai-gateway-2026, sheneman-mindrouter-institutional-ai-sovereignty-2026, guadalupe-academic-chatbot-local-llm-2026, zulfiqar-iqbal-local-ai-infrastructure-slms-primary-2026, pardos-borchers-institutional-workflows-oecd-2026, mcnamara-aim-cai-continuous-assessment-2026, on-premises-rag-tutoring-business-education-2026, lata-ferpa-compliant-local-llm-autograder, making-ai-work-for-students-ofs-2026, watson-generative-ai-meaning-mediating-infrastructure-2026, badarneh-obstacles-faculty-ai-jadara-university-2026, asare-strategic-foresight-ai-readiness-2026, yang-multi-level-barriers-generative-adoption-2026]
 ---
 
 > **Institutional AI infrastructure** — the computing, serving, routing and control layer an institution operates so that models can be used across teaching, research and administration under its own rules. It spans the GPUs and clusters that hold the weights, the inference servers that answer requests, the [[llm|gateway]] that meters and routes them, the model cards and audit logs that make the arrangement inspectable, the data pipelines that connect student records to models, and the staff who keep all of it running. It is not the same object as an [[edtech-platform|edtech platform]] (the learner-facing container) or [[governance|governance]] (the policy that constrains both).
@@ -59,6 +59,8 @@ Treating AI as infrastructure is the response. It means a shared serving layer, 
 On the teaching side the institutional layer registers mainly as obstruction. Across 31 studies of university [[language-learning|English]] teachers, institutional shortcomings produced 68 coded references to competence frustration against 51 for students. Institutional support accounts for 23 competence-satisfaction references and 5 for relatedness; [[educational-policy-ai|policy]] that is unclear or missing is one of the four constraints the review names, beside training that stopped at tool functions and thin peer support. An institution that has not decided is experienced as a threat to competence rather than as a withheld permission, which is the cost side of the claim that infrastructure makes the institution the party that decides. The counts weight attention in the literature, not teachers ([[lin-contextual-factors-language-teachers-genai-2026|Lin et al., 2026]]).
 
 A survey of 127 faculty at one Jordanian university rated the lack of sufficient AI experts (4.02 on a five-point scale) above connectivity and technical infrastructure, and university-side obstacles (3.36) above faculty-side ones (3.11). The shortage was staffed expertise and provision — seminars, professional development, AI competencies in evaluation — which puts the advisory layer inside the infrastructure rather than beside it ([[badarneh-obstacles-faculty-ai-jadara-university-2026|Badarneh et al., 2026]]).
+
+Barriers also vary by role inside the same institution. [[yang-multi-level-barriers-generative-adoption-2026|Yang et al. (2026)]] surveyed 272 academic and professional services staff at a Russell Group university and combined regression, path modeling, and semantic clustering. Academics in non-STEM fields mainly named ethical and cultural barriers such as integrity, over-reliance, and erosion of critical thinking, while STEM and professional services staff emphasized institutional, governance, and infrastructure constraints; the authors call for role-specific support and training rather than generic guidance.
 
 The papers collected here also widen what counts as infrastructure. Two concern inference for chat and teaching, one concerns the registrar's office, and one concerns assessment records. Once course articulation, workload [[learning-analytics|analytics]] and evidence accumulation depend on embeddings and model calls, the back office is as much a part of the stack as the GPU rack. The argument is that infrastructure is wherever an institution has quietly delegated a decision to a model.
 

@@ -7,7 +7,7 @@
 > **Scope of this file:** it lists work in progress only — articles whose full text is still being sought, and pages waiting on a source before their practice and limitations sections can be written. Candidates appear here only while they are being pursued, and no outcome is recorded; items judged unsuitable for the knowledge base are tracked outside this repository.
 
 **Last updated:** 2026-12-20
-**Total backlog:** 7 articles awaiting a full text · 359 candidates ranked for a later run · 52 truncated source texts awaiting PDFs · 19 pages awaiting a full text before their practice and limitations sections can be written
+**Total backlog:** 7 articles awaiting a full text · 349 candidates ranked for a later run · 52 truncated source texts awaiting PDFs · 19 pages awaiting a full text before their practice and limitations sections can be written
 
 ## Awaiting full text
 
@@ -54,7 +54,7 @@ pages still need a PDF supplied. They are left intact rather than being declined
 
 ## Ranked for a later run — 2026-12-20 (open-access scan)
 
-Open-access candidates from the 2026-12-20 scan, screened against the wiki and the existing backlog. All 366 candidates are queued here; no per-run cap limits how many may be added to the backlog.
+Open-access candidates from the 2026-12-20 scan, screened against the wiki and the existing backlog. All 356 candidates are queued here; no per-run cap limits how many may be added to the backlog.
 
 - [Emotion-related responses in VR classroom simulations: An AI-based analysis of preservice teachers’ conflict management](https://doi.org/10.1007/s10639-026-14140-8) — DOI: 10.1007/s10639-026-14140-8
 - [Beyond AI Literacy: Exploring Pre-Service Teachers’ Pedagogical and Ethical Reasoning in Generative AI Integration in Education](https://doi.org/10.1177/07356331261479569) — DOI: 10.1177/07356331261479569
@@ -65,18 +65,8 @@ Open-access candidates from the 2026-12-20 scan, screened against the wiki and t
 - [Revisiting the Ethical Boundaries and Disclosure Practices of AI-infused Academic Writing: a Scopus-based Bibliometric Analysis](https://doi.org/10.1007/s10805-026-09753-0) — DOI: 10.1007/s10805-026-09753-0
 - [Redefining and measuring student agency in AI-assisted learning: Development and validation of the agentic engagement with AI (AE-AI) scale](https://doi.org/10.1016/j.compedu.2026.105687) — DOI: 10.1016/j.compedu.2026.105687
 - [Dose-response patterns in mathematics intervention for at-risk K–3 learners: implications for progress monitoring](https://doi.org/10.1007/s44436-026-00036-4) — DOI: 10.1007/s44436-026-00036-4
-- [Multi-Level Barriers to Generative AI Adoption Across Disciplines and Professional Roles in Higher Education](https://doi.org/10.3390/educsci16060838) — DOI: 10.3390/educsci16060838
-- [Enhancing programming education with emotion-aware chatbot interfaces: a Wizard-of-Oz study among Arabic-speaking university students](https://doi.org/10.1186/s41239-026-00600-1) — DOI: 10.1186/s41239-026-00600-1
-- [Chatbot-Supported Written Mediation and Pluricultural Competence in Adult EFL: An Exploratory Study in Official Language Schools](https://doi.org/10.3390/educsci16060844) — DOI: 10.3390/educsci16060844
 - [Artificial intelligence as a catalyst for transformation: EFL learners’ perceptions of AI-powered language tools in delivering effective oral and written corrective feedback](https://doi.org/10.58459/rptel.2027.22014) — DOI: 10.58459/rptel.2027.22014
-- [Quantifying Perception-Based Student Success with Generative AI: An Exploratory Monte Carlo Simulation](https://doi.org/10.3390/educsci16060832) — DOI: 10.3390/educsci16060832
-- [Digital literacy equity in AI-enhanced English learning: Access, participation, and implications for language education policy](https://doi.org/10.1038/s41598-026-55014-w) — DOI: 10.1038/s41598-026-55014-w
-- [Why AI-based adaptive learning outperforms game-based strategies in the development of mathematical reasoning](https://doi.org/10.3389/feduc.2026.1812582) — DOI: 10.3389/feduc.2026.1812582
 - [The Impact of Generative Artificial Intelligence on Academic Development of Chinese Students in Humanities and Social Sciences](https://doi.org/10.3390/educsci16060814) — DOI: 10.3390/educsci16060814
-- [Perceptions and attitudes toward artificial intelligence among Moroccan public medical school students: a cross-sectional study](https://doi.org/10.3389/feduc.2026.1800337) — DOI: 10.3389/feduc.2026.1800337
-- [How emotional regulation mediates the link between AI attachment and perceived loneliness: a study of Saudi university students](https://doi.org/10.3389/feduc.2026.1782010) — DOI: 10.3389/feduc.2026.1782010
-- [AI-mediated feedback in gamified programming education: effects on vocational students’ achievement and motivation](https://doi.org/10.3389/feduc.2026.1846699) — DOI: 10.3389/feduc.2026.1846699
-- [The impact of AI-assisted document redaction and editing tools on research studies of students at a private university in Northern Peru: case study](https://doi.org/10.3389/feduc.2026.1813998) — DOI: 10.3389/feduc.2026.1813998
 - [Perceived benefits and constraints of artificial intelligence integration in teachers’ college libraries: a TAM-based study](https://doi.org/10.3389/frai.2026.1751832) — DOI: 10.3389/frai.2026.1751832
 - [From rules to language models: a comparative study of chatbot learning assistants](https://doi.org/10.3389/feduc.2026.1794807) — DOI: 10.3389/feduc.2026.1794807
 - [Exploring the Potential of Low-Barrier AI Tools for Culturally Responsive STEM Learning: Early Māori and Pacific Learner Insights from the TechTahi Platform](https://doi.org/10.3390/educsci16050808) — DOI: 10.3390/educsci16050808

@@ -1,7 +1,7 @@
 ---
 title: Affective Computing
 created: "2026-07-28T10:44:35-04:00"
-updated: "2026-12-17T08:05:15-05:00"
+updated: "2026-12-21T08:09:49-05:00"
 type: concept
 foundations: [cognitive-offloading]
 technology: [adaptive-learning, generative-ai, intelligent-tutoring, learning-analytics, llm, personalized-learning]
@@ -11,7 +11,7 @@ confidence: medium
 reviewed_by: [editor]
 connected_faqs: [ai-monitoring-student-data]
 connected_concepts: [anxiety-and-stress, cognitive-offloading, student-experience, k-12, feedback, intelligent-tutoring, learning-design, affective-tutoring, student-modeling, math-education, open-source, llm-training-and-fine-tuning, ai-sycophancy, social-emotional-learning]
-connected_articles: [ai-emotional-alerts-teachers-mathematics-classroom-2026, wang-teacher-student-centered-agents-physics-2026, mindful-llm-math-tutoring-2026, emotion-aware-classroom-iot-monitoring-2026, ai-campus-wellbeing-tools, ai-fatigue-academic-contexts, kar-mathbuddy-affective-math-tutoring-2025, sycophantic-ai-social-interaction-2026, aivaluate-anxiety-assessment-2026, socratic-nuclear-ai-learning, ai-emotion-regulation-sport-exercise-2026, ironsi-emotional-data-privacy-ai-elt-2026]
+connected_articles: [ai-emotional-alerts-teachers-mathematics-classroom-2026, wang-teacher-student-centered-agents-physics-2026, mindful-llm-math-tutoring-2026, emotion-aware-classroom-iot-monitoring-2026, ai-campus-wellbeing-tools, ai-fatigue-academic-contexts, kar-mathbuddy-affective-math-tutoring-2025, sycophantic-ai-social-interaction-2026, aivaluate-anxiety-assessment-2026, socratic-nuclear-ai-learning, ai-emotion-regulation-sport-exercise-2026, ironsi-emotional-data-privacy-ai-elt-2026, nawahdah-enhancing-programming-education-emotion-aware-2026]
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
     role: revision
@@ -28,6 +28,10 @@ ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1214
     role: revision
     date: "2026-12-17"
+    agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-21"
     agent: hermes-agent
 ---
 
@@ -73,6 +77,7 @@ Affective computing sits at the intersection of [[affective-tutoring|affective t
 - **Emotionally intelligent assessment agents.** [[aivaluate-anxiety-assessment-2026|AIvaluate]], an [[llm|LLM]]-augmented emotionally intelligent [[conversational-ai|conversational agent]], reduced [[anxiety-and-stress|student anxiety]] and social pressure during performance-based [[assessment|assessments]] while preserving [[usability-research|usability]].
 - **Empathy engineered through prompt design, not sensing.** Affective support does not require affect detection: [[wang-teacher-student-centered-agents-physics-2026|Wang et al. (2026)]] obtained a large difference in *empathy perception* (21.27 vs. 18.24; r = 0.53) between two LLM [[physics-education|physics]] agents that differed only in prompt-specified role and conversational moves — perspective-taking openings ("You have this question because…"), [[misconceptions|misconception]] diagnosis, and a comprehension check at the end of each round — while model, platform, and temperature were held constant. This is a useful counterweight to sensor-driven affective computing: the perceived emotional quality of a [[pedagogical-agent|pedagogical agent]] can be designed into the interaction script, while also reminding designers that perceived [[empathy|empathy]] is a [[self-report-measures|self-report]] construct rather than evidence of genuine affective understanding ([[student-ai-interaction|student-ai interaction]]).
 - **Alerts that cue a teacher rather than adapt a tutor.** [[ai-emotional-alerts-teachers-mathematics-classroom-2026|Swidan (2026)]] deployed Dash4Emotion in a [[secondary-education|high school]] geometry classroom, where red-framed rectangles marked students read as experiencing negative emotion; across twenty identified episodes (five reported), what shifted engagement was the teacher's response to an alert, not the alert itself. The design point is that affect sensing can feed a human decision instead of an adaptive tutor's next move — with the study's own caution attached: it reports no validation of the facial-expression detection, so the signal is a prompt for teacher interpretation rather than evidence about a student's internal state.
+- Emotion-aware modality can change the experience of programming help. [[nawahdah-enhancing-programming-education-emotion-aware-2026|Nawahdah, Sawalha, and Jabara (2026)]] randomized 56 Arabic-speaking computer science students at Birzeit University to text chat, voice chat, voice with an animated avatar, or a real teacher for a timed Java task. Avatar-supported voice was associated with the most positive emotional trajectory, higher engagement, and more readable code, while voice and real-teacher support produced the highest task completion; the chatbot was simulated by an operator.
 
 ## Implications for Practice
 
