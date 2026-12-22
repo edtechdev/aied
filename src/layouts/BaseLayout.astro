@@ -2272,6 +2272,88 @@ const recentConceptItems = recentConcepts.map(c => {
       btn.title = current === 'dark' ? 'Switch to light mode' : 'Switch to dark mode';
     })();
   </script>
+  <style is:global>
+    /* Markdown task lists (e.g. the FAQ action checklists): make them real,
+       visibly bordered checkboxes that a reader can tick off. */
+    .contains-task-list {
+      list-style: none;
+      padding-left: 0;
+    }
+    .task-list-item {
+      position: relative;
+      list-style: none;
+      padding-left: 2.25rem;
+      margin-left: 0;
+    }
+    .task-list-item > input[type="checkbox"] {
+      position: absolute;
+      left: 0;
+      top: 0.35rem;
+      width: 1.35rem;
+      height: 1.35rem;
+      margin: 0;
+      padding: 0;
+      border: 2px solid var(--muted-color);
+      border-radius: 0.35rem;
+      background-color: var(--card-background-color);
+      background-image: none;
+      opacity: 1;
+      cursor: pointer;
+      -webkit-appearance: none;
+      appearance: none;
+    }
+    .task-list-item > input[type="checkbox"]:hover {
+      border-color: var(--primary);
+    }
+    .task-list-item > input[type="checkbox"]:focus-visible {
+      outline: 3px solid var(--primary-focus);
+      outline-offset: 2px;
+    }
+    .task-list-item > input[type="checkbox"]:checked {
+      background-color: var(--primary);
+      border-color: var(--primary);
+      background-image: var(--icon-checkbox);
+      background-position: center;
+      background-size: 0.8rem auto;
+      background-repeat: no-repeat;
+    }
+    .task-list-item.task-list-done {
+      color: var(--muted-color);
+    }
+    .task-list-item.task-list-done strong {
+      text-decoration: line-through;
+      text-decoration-thickness: 1px;
+    }
+  </style>
+  <script is:inline data-build-region="inline-script">
+    // Turn GFM task-list checkboxes into usable, persistent checklist items.
+    (() => {
+      const lists = document.querySelectorAll('.contains-task-list');
+      if (!lists.length) return;
+      const pageKey = 'aied:checklist:' + location.pathname;
+      lists.forEach((list, listIndex) => {
+        list.querySelectorAll('input[type="checkbox"]').forEach((input, itemIndex) => {
+          const item = input.closest('li');
+          const text = (item?.textContent || '').replace(/\s+/g, ' ').trim();
+          const key = `${pageKey}:${listIndex}:${itemIndex}`;
+          input.removeAttribute('disabled');
+          input.disabled = false;
+          input.classList.add('task-list-input');
+          input.setAttribute('aria-label', text);
+          input.id = `task-check-${listIndex}-${itemIndex}`;
+          const saved = (() => {
+            try { return localStorage.getItem(key) === '1'; } catch { return false; }
+          })();
+          input.checked = saved;
+          if (item && saved) item.classList.add('task-list-done');
+          input.addEventListener('change', () => {
+            if (item) item.classList.toggle('task-list-done', input.checked);
+            try { localStorage.setItem(key, input.checked ? '1' : '0'); } catch {}
+          });
+        });
+      });
+    })();
+  </script>
   <InstallPrompt />
 </body>
 </html>
