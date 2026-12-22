@@ -1,7 +1,7 @@
 ---
 title: Critical AI Literacy
 created: "2026-12-08T05:33:11-05:00"
-updated: "2026-12-21T13:35:10-05:00"
+updated: "2026-12-22T06:05:14-05:00"
 type: concept
 foundations: [ai-literacy, critical-thinking]
 pedagogy: [critical-pedagogy]
@@ -33,10 +33,10 @@ ai_assist:
     agent: hermes-agent
   - model: deepseek/deepseek-v4.1-flash-1214
     role: revision
-    date: "2026-12-21"
+    date: "2026-12-22"
     agent: hermes-agent
 connected_concepts: [ai-literacy, critical-thinking, critical-pedagogy, information-and-media-literacy, equity-in-ai-education, agency, ethics, assessment-validity, academic-integrity, teacher-ai-competency]
-connected_articles: [ayres-critical-ai-literacies-media-literacy-2026, boison-freirean-critical-ai-literacy-framework-2026, li-mroziak-reorienting-critical-ai-literacy, roe-perkins-furze-metaphors-critical-ai-literacy-2025, burriss-multimodal-composition-critical-ai-literacy-2026, stillman-dear-gemini-pairr-critical-ai-literacies-2026, dierickx-taxonomy-llm-tasks-critical-ai-literacy-journalism-2026, hosseini-critical-ai-engagement-framework-2026, navarro-rubio-national-ai-strategies-critical-literacy-2026, chaaban-critical-genai-literacy-survey-2026, zou-efl-critical-ai-literacy-essay-revision-2026, minnillo-pairr-adult-esl-self-regulation-2026, favero-critical-ai-tutors-empower-enslave-2025, joung-math-error-genai-literacy-2026, human-centered-ai-teacher-educators-2026, bali-compassionate-learning-design-critical-ai-literacies-2026, stornaiuolo-humanities-genai-integrity-framework-2026, bozkurt-3wai-literacy-scale-2026, zhang-critical-generative-ai-literacy-higher-education-faculty-2026, almanza-cabe-moral-reasoning-genai-peruvian-2026, boutier-genai-decolonial-cultural-rights-edi-2026, higgs-leveraging-onto-epistemic-heterogeneity-outward-2026, lindkvist-choosing-not-use-generative-higher-2026, balan-skills-first-illusion-discourse-analysis-2026]
+connected_articles: [ayres-critical-ai-literacies-media-literacy-2026, boison-freirean-critical-ai-literacy-framework-2026, li-mroziak-reorienting-critical-ai-literacy, roe-perkins-furze-metaphors-critical-ai-literacy-2025, burriss-multimodal-composition-critical-ai-literacy-2026, stillman-dear-gemini-pairr-critical-ai-literacies-2026, dierickx-taxonomy-llm-tasks-critical-ai-literacy-journalism-2026, hosseini-critical-ai-engagement-framework-2026, navarro-rubio-national-ai-strategies-critical-literacy-2026, chaaban-critical-genai-literacy-survey-2026, zou-efl-critical-ai-literacy-essay-revision-2026, minnillo-pairr-adult-esl-self-regulation-2026, favero-critical-ai-tutors-empower-enslave-2025, joung-math-error-genai-literacy-2026, human-centered-ai-teacher-educators-2026, bali-compassionate-learning-design-critical-ai-literacies-2026, stornaiuolo-humanities-genai-integrity-framework-2026, bozkurt-3wai-literacy-scale-2026, zhang-critical-generative-ai-literacy-higher-education-faculty-2026, almanza-cabe-moral-reasoning-genai-peruvian-2026, boutier-genai-decolonial-cultural-rights-edi-2026, higgs-leveraging-onto-epistemic-heterogeneity-outward-2026, lindkvist-choosing-not-use-generative-higher-2026, balan-skills-first-illusion-discourse-analysis-2026, hayati-transitivity-ai-rewritten-headlines-2026]
 ---
 
 > **Critical AI Literacy** — an educational orientation that probes the power, assumptions, and consequences underlying artificial intelligence systems and their use in learning. It prepares learners to ask who benefits, whose knowledge is centered, and when refusal is justified.
@@ -90,6 +90,8 @@ A three-month English Language Arts unit shows how personal concerns can become 
 **Supervised use that keeps the student as writer.** Stillman and colleagues implemented PAIRR across 13 writing-intensive sections and 654 students: read how [[llm|language models]] work, give and receive [[peer-assessment|peer feedback]], ask a chatbot for feedback with the instruction not to rewrite, then write a revision plan and a [[reflection|reflection]]. Only 51.7 percent of students adopted the anthropomorphic roles the reflection prompt offered. One student's "vending machine of feedback" metaphor became the paper's alternative to a marketing narrative of effortlessness ([[stillman-dear-gemini-pairr-critical-ai-literacies-2026|Stillman et al., 2026]]).
 
 **Disciplinary task taxonomies.** Dierickx and colleagues map LLM-supported tasks across journalism's newsgathering, sensemaking, editing, and publication stages. Each task carries a baseline prompt and a risk-and-mitigation strategy. The design treats [[prompt-engineering|prompting]] as situated professional judgment rather than a neutral technical skill, which makes bias, [[hallucination-risk|hallucination]], overreliance, and editorial oversight part of the task itself ([[dierickx-taxonomy-llm-tasks-critical-ai-literacy-journalism-2026|Dierickx et al., 2026]]).
+
+AI rewriting changes who acts in a sentence and what is left unsaid. [[hayati-transitivity-ai-rewritten-headlines-2026|Hayati et al. (2026)]] compared 15 original and Gemini-rewritten Indonesian local government headlines with Systemic Functional Linguistics, finding shifts in process types, participants and circumstances. Rewrites made the government a more consistent institutional actor and stated purposes explicitly, while dropping affective appeals and some beneficiaries or venues. The analysis offers students a concrete way to verify AI-rewritten news against its source.
 
 **Feedback routines for adult learners.** Minnillo tested PAIRR in six [[adult-learning|adult ESL classes]] at a California community college: 116 students in the intervention and 191 in comparison sections. Appreciation of AI feedback rose relative to the comparison group, and qualitative coding found students judging and acting on AI comments. The [[quantitative-research|quantitative]] analysis found no significant change in self-reported AI knowledge, and managing affect barely appeared, so critical AI literacy in the fuller sense did not visibly develop ([[minnillo-pairr-adult-esl-self-regulation-2026|Minnillo, 2026]]).
 
