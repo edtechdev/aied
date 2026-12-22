@@ -1,15 +1,15 @@
 ---
-title: "The Red Flag Mirage: The Case Against AI Detectors"
+title: "Why Universities Must Abandon AI Detectors"
 created: "2026-12-22T10:01:00-05:00"
 updated: "2026-12-22T10:01:00-05:00"
 episode: 22
 summary: "A late-night essay flagged as 78% AI-generated opens the case against detectors: they guess at style rather than authorship, their percentages do not measure how much text came from a model, and a single calendar year or five apostrophes can swing the score. The hosts trace the evasion data, the false-positive burden on multilingual and disabled students, Newby v. Adelphi and the campus audits that switched detectors off, then set out the replacement: brief learning conversations, assessment twins, graded process trails and policy clauses that bar detector-driven findings."
 status: published
-audio_file: "aied-audio-22-the-red-flag-mirage.mp3"
+audio_file: "aied-audio-22-why-universities-must-abandon-ai-detectors.mp3"
 duration: 1325
 audio_bytes: 15896704
-transcript_file: "aied-audio-22-the-red-flag-mirage.txt"
-transcript_bytes: 22849
+transcript_file: "aied-audio-22-why-universities-must-abandon-ai-detectors.txt"
+transcript_bytes: 22864
 concepts: [ai-detection]
 faqs: [evidence-against-ai-detectors-education]
 ---

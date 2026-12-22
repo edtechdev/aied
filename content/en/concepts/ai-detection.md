@@ -3,7 +3,7 @@ connected_resources: [process-feedback]
 title: AI Detection
 created: "2026-05-29T10:44:35-04:00"
 updated: "2026-12-22T10:01:00-05:00"
-connected_podcasts: [the-red-flag-mirage]
+connected_podcasts: [why-universities-must-abandon-ai-detectors]
 type: concept
 foundations: [ai-literacy, cognitive-offloading]
 technology: [generative-ai, llm]
