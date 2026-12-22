@@ -7,7 +7,7 @@
 > **Scope of this file:** it lists work in progress only — articles whose full text is still being sought, and pages waiting on a source before their practice and limitations sections can be written. Candidates appear here only while they are being pursued, and no outcome is recorded; items judged unsuitable for the knowledge base are tracked outside this repository.
 
 **Last updated:** 2026-12-20
-**Total backlog:** 7 articles awaiting a full text · 106 candidates ranked for a later run · 52 truncated source texts awaiting PDFs · 19 pages awaiting a full text before their practice and limitations sections can be written
+**Total backlog:** 7 articles awaiting a full text · 96 candidates ranked for a later run · 52 truncated source texts awaiting PDFs · 19 pages awaiting a full text before their practice and limitations sections can be written
 
 ## Awaiting full text
 
@@ -61,7 +61,7 @@ In-scope candidates from the 2026-12-18..21 scan ranked worth ingesting but beyo
 
 ## Ranked for a later run — 2026-12-20 (open-access scan)
 
-Open-access candidates from the 2026-12-20 scan, screened against the wiki and the existing backlog. All 113 candidates are queued here; no per-run cap limits how many may be added to the backlog.
+Open-access candidates from the 2026-12-20 scan, screened against the wiki and the existing backlog. All 103 candidates are queued here; no per-run cap limits how many may be added to the backlog.
 
 - [Emotion-related responses in VR classroom simulations: An AI-based analysis of preservice teachers’ conflict management](https://doi.org/10.1007/s10639-026-14140-8) — DOI: 10.1007/s10639-026-14140-8
 - [Beyond AI Literacy: Exploring Pre-Service Teachers’ Pedagogical and Ethical Reasoning in Generative AI Integration in Education](https://doi.org/10.1177/07356331261479569) — DOI: 10.1177/07356331261479569
@@ -90,19 +90,9 @@ Open-access candidates from the 2026-12-20 scan, screened against the wiki and t
 - [Optimizing learning productivity: Personalized recommendations for habit-building through learning analytics](https://doi.org/10.58459/rptel.2026.21045) — DOI: 10.58459/rptel.2026.21045
 - [Co-pilots in problem solving: A qualitative inquiry into AI-assisted learning in mathematics](https://doi.org/10.58459/rptel.2026.21047) — DOI: 10.58459/rptel.2026.21047
 - [Discovering the links between real-world activities and previous course contents: the potential of information retrieval using large language models](https://doi.org/10.58459/rptel.2026.21039) — DOI: 10.58459/rptel.2026.21039
-- [Generative AI use and self-learning in higher education: the role of learning difficulties](https://doi.org/10.3389/feduc.2025.1737928) — DOI: 10.3389/feduc.2025.1737928
-- [Changing assessment landscape in management education with AI-driven technologies: impacts and drivers](https://doi.org/10.1186/s41239-026-00578-w) — DOI: 10.1186/s41239-026-00578-w
-- [AI-enhanced virtual reality martial arts training: how technology readiness, instructional design, usefulness, and instructor competency drive learning performance through cognitive absorption](https://doi.org/10.1038/s41598-026-35749-2) — DOI: 10.1038/s41598-026-35749-2
-- [AI-mediated instruction and novice language teachers' identity: reinforcing and disrupting factors](https://doi.org/10.3389/feduc.2025.1722903) — DOI: 10.3389/feduc.2025.1722903
 - [Can Generative
                     AI
                     support the learning agency of students with disability? A case study of an Australian secondary school](https://doi.org/10.1111/bjet.70048) — DOI: 10.1111/bjet.70048
-- [Validation of a questionnaire assessing artificial intelligence use in secondary mathematics education in Peru](https://doi.org/10.3389/feduc.2025.1680330) — DOI: 10.3389/feduc.2025.1680330
-- [The current status and future prospects of artificial intelligence education in residency training](https://doi.org/10.3389/feduc.2025.1713676) — DOI: 10.3389/feduc.2025.1713676
-- [Scalable adaptive assessment framework for collaborative eLearning: a service-oriented AI approach](https://doi.org/10.1186/s40561-025-00426-w) — DOI: 10.1186/s40561-025-00426-w
-- [Optimization of academic performance and mental health in college students through an AI-driven personalized physical exercise and mindfulness intervention system](https://doi.org/10.1038/s41598-026-37028-6) — DOI: 10.1038/s41598-026-37028-6
-- [One size does not fit all: customizing teaching and learning strategies with Generative AI](https://doi.org/10.3389/feduc.2026.1699228) — DOI: 10.3389/feduc.2026.1699228
-- [Exploring the role of agentic AI in fostering self-efficacy, autonomy support, and self-learning motivation in higher education](https://doi.org/10.3389/frai.2026.1738774) — DOI: 10.3389/frai.2026.1738774
 - [Does AI increase cognitive abilities, decrease them, or a little bit of each? And what are its implications for identification and development of the gifted?](https://doi.org/10.3389/feduc.2026.1759062) — DOI: 10.3389/feduc.2026.1759062
 - [Transforming written assessment design to embrace AI: what needs to be changed to encourage higher-order critical thinking](https://doi.org/10.1007/s10639-025-13870-5) — DOI: 10.1007/s10639-025-13870-5
 - [The use of ChatGPT in university assignments: an analysis based on gender variable](https://doi.org/10.3389/feduc.2025.1738691) — DOI: 10.3389/feduc.2025.1738691
