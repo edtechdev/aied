@@ -62,6 +62,7 @@ export const PODCAST_OWNER_EMAIL = 'doug.holton@gmail.com';
 
 /** The show describes itself the same way everywhere it is offered. */
 export const PODCAST_TITLE = 'AIEd Audio';
+export const PODCAST_YOUTUBE_PLAYLIST = 'https://youtube.com/playlist?list=PLb188T_Ir6K8&si=FHbmsyMgp8s942bK';
 export const PODCAST_SUBTITLE = 'Conversations on AI in education, drawn from the knowledge base';
 export const PODCAST_DESCRIPTION =
   'Discussions of one idea in AI and education, grounded in the research summarized in the AI in Education Knowledge Base. Each episode is attached to the concept page it grew out of, with a full transcript.';

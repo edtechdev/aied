@@ -1,5 +1,6 @@
 ---
 import { enabled, publicationFor, type Channel } from '../lib/standardSite';
+import { PODCAST_YOUTUBE_PLAYLIST } from '../data/podcast';
 
 interface Props {
   channel: Channel;
@@ -16,6 +17,9 @@ const webnerd = enabled ? pub.webnerd : `https://webnerd.ai/subscribe?url=${enco
   {!compact && <span>{enabled ? 'Subscribe with Bluesky or RSS' : 'Subscribe via RSS'}</span>}
   <a href={webnerd} rel="noopener noreferrer" aria-label={`Subscribe to ${pub.name} with WebNerd`}>{enabled ? 'WebNerd' : 'WebNerd (RSS)'}</a>
   {enabled && <a href={pub.leaflet} rel="noopener noreferrer" aria-label={`Subscribe to ${pub.name} with Leaflet`}>Leaflet</a>}
+  {channel === 'audio' && (
+    <a href={PODCAST_YOUTUBE_PLAYLIST} target="_blank" rel="noopener noreferrer" aria-label="AIEd Audio YouTube playlist">YouTube</a>
+  )}
   {!compact && (
     <a href={`${pub.url}/rss.xml`} aria-label={`${pub.name} RSS feed`}>{channel === 'audio' ? 'Podcast RSS' : 'RSS'}</a>
   )}
