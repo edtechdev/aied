@@ -1,7 +1,7 @@
 ---
 title: "How Is AI Impacting Students?"
 created: "2026-08-27T07:59:08-04:00"
-updated: "2026-11-29T13:05:00-05:00"
+updated: "2026-12-22T08:30:00-05:00"
 type: faq
 connected_faqs: [does-ai-help-students-learn, study-with-ai, ai-anxiety-wellbeing, ai-guidance-children-under-13]
 weight: 82
@@ -19,6 +19,10 @@ ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
     role: revision
     date: "2026-11-29"
+    agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-22"
     agent: hermes-agent
 ---
 
@@ -65,6 +69,8 @@ If the blank page comes out close, you learned the material and the tool helped 
 ## Be straight about what you did
 
 AI enables new forms of [[academic-integrity|academic dishonesty]], and your course rules are probably less clear than the ones you grew up with. Find out in writing what your instructor allows, before the deadline, then describe what you did in plain language.
+
+A survey of 535 Japanese university students who used generative AI for foreign-language learning found that 36.3% had submitted unedited AI output as an assignment answer at least once. Greater trust in AI output, more frequent comparison across tools, and anxiety when AI was unavailable each predicted higher odds of verbatim submission; usage volume did not. Comparing tools looked like scrutiny but was associated with the opposite behavior ([[kimura-verbatim-ai-output-submission-2026|Kimura and Ishikawa (2026)]]).
 
 [[shame-guilt-ai-regulation-computing-education|Shame and guilt]] around AI use push students toward hiding, and hiding costs you the one thing that resolves a concern, which is an accurate account of your process. Access is uneven as well, and that is an [[equity-in-ai-education|equity]] problem you did not create, though it can still land on you. If your access is thinner, the strategy here matters more, because none of it depends on which subscription you have.
 

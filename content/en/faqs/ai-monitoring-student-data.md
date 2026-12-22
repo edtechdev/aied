@@ -1,7 +1,7 @@
 ---
 title: "What Should Educators Know About AI Monitoring and Student Data Collection?"
 created: "2026-12-17T08:12:00-05:00"
-updated: "2026-12-18T11:04:00-05:00"
+updated: "2026-12-22T08:30:00-05:00"
 type: faq
 connected_faqs: [ai-bias-fairness-education, ai-anxiety-wellbeing, institutional-ai-policy, equity-ethics-pedagogical-safety-research, checking-whether-educational-ai-works, should-we-use-ai-detectors, adopting-ai-options-and-issues]
 connected_concepts: [learning-analytics, privacy, trust, ethics, affective-computing, sensor-and-gaze-analytics, remote-proctoring, governance, ocr-handwriting-recognition]
@@ -31,6 +31,10 @@ ai_assist:
     role: revision
     date: "2026-12-18"
     agent: "Codex"
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-22"
+    agent: hermes-agent
 ---
 
 Suppose your department chair asked how many students came to see you during your office hours this semester.
@@ -190,6 +194,8 @@ Suppose your [[remote-proctoring|online proctoring]] service reports that a stud
 Had you allowed scratch paper? Where was the student's calculator? Could they read the entire question without scrolling? Did you try taking the exam yourself under the same conditions?
 
 A [[harerimana-remote-proctoring-nursing-scoping-2026|review of remote proctoring in nursing education]] describes the range of data these systems collect. Verifying who's taking an exam and recording everything that happens in their bedroom for two hours are two separate decisions.
+
+A 2026 critical review of AI-based online examination proctoring reaches the same boundary from the alert data. In one evaluation of 244 students across 14 courses, the automated violation rate of 35.61% fell to 25.95% after human review, and the authors describe brief movements, background sounds, connection loss and accommodation-related behavior as context that an isolated alert cannot interpret. They also map privacy, cybersecurity and equity risks and propose a four-layer framework that keeps human review in the loop rather than treating automated accusation as the endpoint ([[chibwinja-agentic-ai-exam-proctoring-2026|Chibwinja and Mtonga (2026)]]). An alert rate is a queue size, not a misconduct rate.
 
 I'd handle a proctoring flag much as I would an [[ai-detection|AI writing detector]] score. I wouldn't use either as proof of misconduct. Check the relevant evidence, explain the concern privately, and give the student an opportunity to respond before making a decision. Provide a timely appeal to someone who can change the outcome and correct the record.
 

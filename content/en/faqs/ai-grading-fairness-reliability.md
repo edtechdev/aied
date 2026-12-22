@@ -1,7 +1,7 @@
 ---
 title: "Can I Use AI to Grade Student Work Fairly and Reliably?"
 created: "2026-10-30T11:34:03-04:00"
-updated: "2026-12-18T11:04:00-05:00"
+updated: "2026-12-22T08:30:00-05:00"
 type: faq
 connected_faqs: [redesign-assessment-ai-era, ai-feedback-at-scale, should-we-use-ai-detectors, checking-whether-educational-ai-works, ai-bias-fairness-education]
 connected_podcasts: [compressed-to-the-middle]
@@ -28,6 +28,10 @@ ai_assist:
     role: revision
     date: "2026-12-18"
     agent: "Codex"
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-22"
+    agent: hermes-agent
 connected_concepts: [ocr-handwriting-recognition]
 ---
 
@@ -70,6 +74,8 @@ How many bands you use sets the ceiling before any prompt does. [[kainth-classif
 Your own marks are an imperfect reference. Instructors disagree with each other, and your previous score on a similar essay is a judgment, not a ground truth. Agreement with one marker establishes consistency with that marker, which is not the same as fairness. Where the stakes justify it, use a second qualified reader to adjudicate difficult cases, and treat a disagreement between the AI and a human marker as a prompt to re-read the work rather than a verdict on which side is right.
 
 Consistency and sound judgment diverge. A model can return near-identical scores on a rerun while applying your criteria badly, because repeatability measures stability, not validity. The OpRaise tails show the pattern: the system was steady and wrong about the essays that mattered most.
+
+Two recent studies make this separation concrete. In a test-retest design, ChatGPT scored 192 essays against an analytic rubric and rescored them three weeks later. Its own weighted and continuous scores were stable, with task achievement and organization the most stable criteria and mechanics and grammatical accuracy least stable; exact agreement with experienced instructors was only slight to fair, mostly within one band, and the model scored lower than instructors on every criterion ([[alamir-consistent-algorithm-examining-intra-inter-2026|AlAmir (2026)]]). A second study with 192 synthetic essays found no consistent primacy or recency bias in total scores, although longer essays scored higher in several versions ([[celik-lost-middle-examining-scoring-reliability-2026|Çelik (2026)]]). A stable score can still be a biased or badly calibrated one, and a plausible-looking absence of one bias does not clear the others.
 
 ## Validate the procedure before it touches a grade
 

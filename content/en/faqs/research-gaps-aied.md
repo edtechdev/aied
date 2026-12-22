@@ -1,7 +1,7 @@
 ---
 title: "What Are Notable Gaps in the Research Literature on AI in Education?"
 created: "2026-08-24T14:10:00-04:00"
-updated: "2026-12-16T03:20:22-05:00"
+updated: "2026-12-22T08:30:00-05:00"
 connected_faqs: [reporting-interpreting-aied-research, evaluating-ai-interventions-methods, equity-ethics-pedagogical-safety-research]
 weight: 45
 type: faq
@@ -28,6 +28,10 @@ ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1214
     role: revision
     date: "2026-12-16"
+    agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-22"
     agent: hermes-agent
 ---
 
@@ -164,6 +168,8 @@ Rebuilding a study means describing the instructional arrangement as well as the
 Synthesis needs the same care. [[meta-analysis-systematic-review|Meta-Analysis and Systematic Review]] lists weak primary studies, publication bias, heterogeneous interventions, and incompatible outcomes as limits on pooled conclusions, and a single average "AI effect" hides the distinctions educators need. Reviews should separate assisted performance from independent learning, distinguish intervention types and comparison conditions, and make coding decisions auditable.
 
 The synthesis literature is itself a gap. [[oneill-presumed-effective-meta-analysis-2026|O'Neill's (2026) forensic audit]] of 14 high-impact [[meta-analysis-systematic-review|meta-analyses]] found that none provided a valid basis for its claims. No coherent construct: a tool treated as one intervention, multidimensional outcomes pooled. Publication bias was invalidly assessed in all 14. Reported I² ran from 77.2% to 94.4% in every analysis that reported it, with 12 of the 13 above 80%. 61% of randomly vetted primary studies carried validity concerns. Those 14 analyses collected more than 2,000 citations in roughly 16 months, and a retracted meta-analysis was still cited as authoritative in 60% of post-retraction citing papers without acknowledgment. Of 14 papers citing another audited meta-analysis whose abstract advertised a large effect of "AI education" that in fact measured teaching students about AI, only 2 cited it appropriately, 8 read it as evidence that integrating AI improves learning, and 4 were wrong in other ways. The audit asks journals to require full data transparency for meta-analyses (search protocols, coded study characteristics, extracted statistics, analytic code), asks editors not to treat a publication record as proof of reviewing competence, and asks that retractions be visible wherever an article is discovered, exported, or cited. Reproducibility covers the synthesis chain, not only the individual study.
+
+Overlap among syntheses is a related gap. [[otto-fragmented-yet-concentrated-meta-analysis-overlap-2026|Otto (2026)]] mapped 11 ERIC-indexed meta-analyses of quantitative learning effects: 307 review-publication occurrences resolved to 197 unique publications, 13 appeared in at least four meta-analyses, and one appeared in eight. The analysis is descriptive and does not estimate statistical dependence or influence on pooled effects, but it shows why a row of separate meta-analyses cannot be counted as a row of independent replications. More syntheses do not necessarily mean more evidence.
 
 Instructors who want the classroom-level version can follow [[evaluating-ai-interventions-methods]].
 

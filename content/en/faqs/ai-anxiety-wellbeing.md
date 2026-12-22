@@ -1,7 +1,7 @@
 ---
 title: "How Does AI Affect Student Anxiety and Well-Being, and What Can We Do?"
 created: "2026-09-16T15:58:20-04:00"
-updated: "2026-12-15T17:05:00-05:00"
+updated: "2026-12-22T08:30:00-05:00"
 connected_faqs: [how-ai-impacts-students, study-with-ai]
 weight: 60
 type: faq
@@ -16,6 +16,10 @@ ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
     role: revision
     date: "2026-10-28"
+    agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-22"
     agent: hermes-agent
 ---
 
@@ -42,6 +46,8 @@ Here is the answer: most of what drives AI anxiety sits in career and competence
 [[kim-ai-anxiety-comprehensive-analysis|Kim et al.]] define AI anxiety as apprehension or fear produced by the acceleration of AI. They separate it from older automation anxiety because AI threatens cognitive and professional roles rather than manual tasks, and they name the fear of replacement by AI as its primary contributor, with uncontrolled AI growth, [[privacy|privacy]] concerns, AI-generated misinformation and AI bias as secondary causes. Read that against the student in front of you: the one worried about being replaced is worried about the labor market they are entering, not the tool you demonstrated last week.
 
 Career worry is the best-evidenced version of this. [[ustun-ai-anxiety-job-finding-anxiety-2026|Üstün and Danacıoğlu (2026)]] surveyed 1,057 students across 35 Turkish universities and found that higher AI anxiety and more negative attitudes toward AI went with higher post-graduation job-finding anxiety. Female, social-science and second-year students reported more of it. [[dag-ai-perceptions-career-anxiety-health-2026|Dağ et al. (2026)]] found a moderate positive correlation between AI anxiety and job-search anxiety among 821 health-sciences students (r = 0.233, p < 0.001), with AI anxiety still a significant predictor after controlling for socio-demographics (β = 0.234, p < 0.001). [[duan-ai-anxiety-career-decisions-college-2026|Duan et al. (2026)]] carried the question through to consequences: in a structural equation model of 315 Chinese college students, AI anxiety predicted poorer career decisions directly and indirectly by undermining career adaptability, and that mediated pathway accounted for 63.35% of the total effect.
+
+A later cross-sectional survey of 820 engineering and IT undergraduates at four Jordanian universities found high AI anxiety, low digital well-being and moderate future career concerns, with the three strongly correlated. Female students and IT students reported higher anxiety and career concern than their peers. The authors propose an AI-career stress model in which digital balance partly carries the association, but all measures came from one survey and cannot establish the pathway ([[al-nasah-anxiety-digital-well-being-future-2026|AL-Nasa'h et al. (2026)]]).
 
 Ordinary adjustment sounds like a student saying they do not yet know how to use this well. Sit up when it sounds like there is no point in finishing, when the student withdraws instead of complaining, or when the worry is carried alone because raising it feels like admitting weakness. That last pattern is the one [[culturally-aware-student-stress-chatbot-2026|Bashir and Afzal (2026)]] describe among Pakistani university students, where disclosure carries a stigma cost.
 

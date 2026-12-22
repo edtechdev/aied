@@ -1,7 +1,7 @@
 ---
 title: "Should We Use AI Detectors?"
 created: "2026-09-17T09:21:00-04:00"
-updated: "2026-12-19T10:51:21-05:00"
+updated: "2026-12-22T08:30:00-05:00"
 type: faq
 connected_faqs: [redesign-assessment-ai-era, course-ai-policy, reduce-ai-cheating, addressing-common-misconceptions-ai-education]
 connected_podcasts: [design-dont-detect, the-async-vacuum]
@@ -21,6 +21,10 @@ ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
     role: revision
     date: "2026-10-31"
+    agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-22"
     agent: hermes-agent
 ---
 
@@ -53,6 +57,10 @@ There is a reference-data problem underneath all of it. Detectors are trained an
 ## Look at the accuracy numbers before you cite one
 
 The strongest controlled test examined 642 published English abstracts across four domains and two time periods. At a 0.50 threshold, two commercial detectors flagged guideline-compliant light AI editing at 38-80%, flagged unmodified 2023-25 originals at 9-15% (non-[[stem-education|STEM]] far above STEM, p<0.001), and, once text had been run through a humanizing service, caught fewer than 4% of AI-labeled rewrites, a false-negative rate above 96%. The authors call this an integrity catch-22: the students who disclose and edit lightly are the ones the tool catches, and the students who set out to evade it are not. Their recommendation is explicit, that detector scores should never serve as standalone misconduct evidence ([[karr-ai-detection-humanization-2026|Karr et al., 2026]]).
+
+Mixtures show a second failure mode. [[atamhenwan-combinations-human-written-words-llm-2026|Atamhenwan (2026)]] submitted 81 scripts blending human management essays with ChatGPT, Copilot, Gemini and Grammarly output at 5% to 100% through Canvas with Turnitin embedded. Turnitin returned no score for the wholly human script, began flagging at 15% machine text, over-reported through the lower-middle range, and then under-reported from 70% upward; ChatGPT text was missed most consistently. Paraphrasing services cleared the signal for three of the four models. The percentage is not a monotonic estimate of the machine share: it errs high at the bottom and low at the top, which makes a partial-use accusation especially hard to defend.
+
+Isolation tests with an acknowledged, high-performing detector show the same fragility without any question of authorship. [[investigation-pangram-ai-detector|Conway (2026)]] reports an XDA investigation, not a peer-reviewed study, that rescanned human-written articles on Pangram. Changing a year moved one passage from 74.66% to 13.61%, replacing five straight apostrophes with curly ones took a DRAM excerpt from 21.39% to 0%, and four PDF exports of the same article produced 60.06% and 64.82% after two non-breaking spaces became ordinary spaces. An 806-word ChatGPT article requested in a 2001 register scored 100% human; the same content requested in a 2026 register scored 100% AI. The author's explanation is that classifiers can learn temporal and formatting shortcuts, but the policy consequence does not depend on the explanation: a score that moves on the year, punctuation, or export path is not a finding about the student.
 
 Reviews have stopped trying to rank the tools at all. A [[meta-analysis-systematic-review|systematic review]] of 90 studies published between 2020 and 2026 reports that false-positive rates vary so widely across tools and evaluation settings that direct [[quantitative-research|quantitative]] comparison is impossible, naming algorithmic and language bias, limited contextual understanding, surface-level linguistic features and insufficiently diverse training data among the causes ([[maghami-ai-detection-false-positives-2026|Maghami, Ho, and Camilleri (2026)]]). The remedies it names are procedural rather than technical: transparent detection practice, [[human-in-the-loop-ai|human review]], AI literacy, clear institutional policy and an accessible appeal route.
 
