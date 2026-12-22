@@ -1,11 +1,11 @@
 ---
 title: "Feedback Uptake"
 created: "2026-12-22T07:40:10-05:00"
-updated: "2026-12-22T07:40:10-05:00"
+updated: "2026-12-22T09:10:35-05:00"
 type: concept
 confidence: medium
 connected_concepts: [feedback, evaluative-judgment, ai-feedback-quality, feedback-literacy, dialogic-feedback, collaborative-learning, transfer-of-learning]
-connected_articles: [pozdniakov-ai-peer-feedback-minimal-adoption-2026, chen-navigating-feedback-translation-training-text-2026, zhang-uptake-ai-trigger-feedback-collaborative-learning-2026, ni-lam-multiliteracies-ai-portfolio-2026, yu-ai-recommendation-disagreement-revision-2026, elkhodr-eliciting-student-authority-over-feedback-2026, farrokhnia-genai-feedback-student-revisions-2026, helm-stop-perfecting-feedback-start-supporting-2026, lu-ai-mediated-feedback-feedbackwriter-rct-2026]
+connected_articles: [pozdniakov-ai-peer-feedback-minimal-adoption-2026, chen-navigating-feedback-translation-training-text-2026, zhang-uptake-ai-trigger-feedback-collaborative-learning-2026, ni-lam-multiliteracies-ai-portfolio-2026, yu-ai-recommendation-disagreement-revision-2026, elkhodr-eliciting-student-authority-over-feedback-2026, farrokhnia-genai-feedback-student-revisions-2026, helm-stop-perfecting-feedback-start-supporting-2026, lu-ai-mediated-feedback-feedbackwriter-rct-2026, sharmin-authorship-ownership-feedback-nonuptake-2026]
 connected_faqs: [disagree-with-ai-feedback, check-learning-after-ai-feedback, ai-feedback-at-scale]
 pedagogy: [collaborative-learning, transfer-of-learning]
 assessment: [feedback, evaluative-judgment, ai-feedback-quality, feedback-literacy, dialogic-feedback]
@@ -15,6 +15,10 @@ ai_assist:
     role: drafting
     date: "2026-12-22"
     agent: "Codex"
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-22"
+    agent: hermes-agent
 ---
 
 > **Feedback uptake** is what learners do with [[feedback|feedback]] on their work. They may try a suggestion, adapt it, set it aside for a reason or carry it into a later task. A visible edit tells us that something changed. To understand the learner's [[evaluative-judgment|judgment]], we also need to know why.
@@ -55,6 +59,8 @@ In a course studied by [[pozdniakov-ai-peer-feedback-minimal-adoption-2026|Pozdn
 In [[collaborative-learning|group work]], several people may share a decision. [[zhang-uptake-ai-trigger-feedback-collaborative-learning-2026|Zhang and colleagues (2026)]] propose studying how groups discuss an AI prompt before deciding whether to respond. One member might question a source, another find a better one and a third edit the slide. An edit history alone would credit the typist.
 
 The source of an idea can also be hard to trace. In [[ni-lam-multiliteracies-ai-portfolio-2026|Ni and Lam’s portfolio study (2026)]], students used AI to combine comments from several readers. When reviewers disagree, ask which concern the student chose to prioritize and why.
+
+A zero-change log entry is not one behavior. In LLM-supported problem posing, [[sharmin-authorship-ownership-feedback-nonuptake-2026|Sharmin et al. (2026)]] surfaced six different reasons students gave for leaving feedback unused: confusion, satisfaction, disagreement, protecting the idea, reassurance, and deferral.
 
 ## What happens when advice conflicts with a first judgment?
 

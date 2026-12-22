@@ -2,7 +2,7 @@
 connected_resources: [matt-pocock-skills, context-aideatext]
 title: Socratic Method
 created: "2026-08-09T07:47:05-04:00"
-updated: "2026-12-21T14:20:59-05:00"
+updated: "2026-12-22T09:10:35-05:00"
 type: concept
 foundations: [ai-education, critical-thinking]
 pedagogy: [metacognition, scaffolding]
@@ -13,7 +13,7 @@ level: [higher ed]
 confidence: high
 reviewed_by: [editor]
 connected_concepts: [pedagogical-patterns, scaffolding, intelligent-tutoring, learning-analytics, stem-education, student-modeling, student-experience, agentic-ai, metacognition, knowledge-tracing, adaptive-learning, generative-ai, cognitive-offloading, self-regulated-learning, formative-assessment, ai-literacy, agency, critical-thinking, pedagogy, productive-failure]
-connected_articles: [agent-type-feedback-style-self-directed-learning-2026, ai-standardized-patient-scaffolding-medical-2026, hashmi-socratic-physics-chatbot-2025, ai-agents-constructive-conflict-design-education-2026, syal-multimodal-dialogue-stem-2026, retrieval-augmented-tutoring-algorithm-kite, genai-performance-vs-learning, embodied-inquiry-ai-facilitator-physics-2026, prober-ai-inquiry-writing, generative-ai-guardrails-harm-learning, stanford-evidence-base-ai-k12-2026, puech-pedagogical-steering-llm-productive-failure-2025, wang-safety-gap-productive-struggle-2026, rhaimi-productivemath-2025, lukesova-clue-before-correction-2026, socratic-nuclear-ai-learning, lftutor-logical-fallacy-education-2026, guardrails-ai-teaching-assistants-programming-2026, genai-socratic-tutor-biology-argumentation-2026, etq-ai-conversational-teacher-training-2026, socratic-probing-agent-physics-cave-detection-2026, jackson-ai-chatbots-learning-assistants-cs-2026, mikaelyan-socratic-challenger-2026, tavakoli-tibot-custom-gpt-competency-2026, bereznikova-influence-socratic-dialogue-genai-thinking-2026, lee-socratic-mind-impact-novel-genai-2026, hilliger-gai-chatbot-scaffolding-self-regulated-2026]
+connected_articles: [agent-type-feedback-style-self-directed-learning-2026, ai-standardized-patient-scaffolding-medical-2026, hashmi-socratic-physics-chatbot-2025, ai-agents-constructive-conflict-design-education-2026, syal-multimodal-dialogue-stem-2026, retrieval-augmented-tutoring-algorithm-kite, genai-performance-vs-learning, embodied-inquiry-ai-facilitator-physics-2026, prober-ai-inquiry-writing, generative-ai-guardrails-harm-learning, stanford-evidence-base-ai-k12-2026, puech-pedagogical-steering-llm-productive-failure-2025, wang-safety-gap-productive-struggle-2026, rhaimi-productivemath-2025, lukesova-clue-before-correction-2026, socratic-nuclear-ai-learning, lftutor-logical-fallacy-education-2026, guardrails-ai-teaching-assistants-programming-2026, genai-socratic-tutor-biology-argumentation-2026, etq-ai-conversational-teacher-training-2026, socratic-probing-agent-physics-cave-detection-2026, jackson-ai-chatbots-learning-assistants-cs-2026, mikaelyan-socratic-challenger-2026, tavakoli-tibot-custom-gpt-competency-2026, bereznikova-influence-socratic-dialogue-genai-thinking-2026, lee-socratic-mind-impact-novel-genai-2026, hilliger-gai-chatbot-scaffolding-self-regulated-2026, ferino-socraticllm-se-education-2026]
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1214
     role: revision
@@ -30,6 +30,10 @@ ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
     role: revision
     date: "2026-12-21"
+    agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-22"
     agent: hermes-agent
 ---
 
@@ -91,6 +95,8 @@ The gap between "knowledge-based skills" (4.0/5) and "overall effectiveness" (3.
 - The chatbot cannot provide the relational support of a human tutor
 - Some students may get stuck in Socratic loops without resolution
 - Delivery may vary more than the design specifies. In a C++ course, the item asking whether the chatbot posed reflective or application questions was the survey's lowest and most variable at 3.86 out of 5 (SD 1.24), which the authors read as inconsistent delivery of what the system prompt named ([[jackson-ai-chatbots-learning-assistants-cs-2026|Jackson, Mware, and Jiang (2026)]]).
+
+Socratic guidance can deepen an explanation while loosening a check on correctness. Among 13 undergraduate information technology students, [[ferino-socraticllm-se-education-2026|Ferino et al. (2026)]] found Socratic students reached deeper code explanations with fewer prompts, yet only one of five who reported fixing a bug passed every test case, against three of five in the direct-answer group.
 
 ### A counter-finding: unrestricted access can outperform constrained modes
 
