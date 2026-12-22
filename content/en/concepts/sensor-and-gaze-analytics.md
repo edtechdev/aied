@@ -1,7 +1,7 @@
 ---
 title: Sensor and Gaze Analytics
 created: "2026-11-04T15:58:10-05:00"
-updated: "2026-12-21T10:08:08-05:00"
+updated: "2026-12-21T19:11:39-05:00"
 type: concept
 foundations: [ai-education, limitations-in-aied-research]
 pedagogy: [student-engagement, self-regulated-learning, embodied-learning]
@@ -30,8 +30,12 @@ ai_assist:
     role: revision
     date: "2026-12-21"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: revision
+    date: "2026-12-21"
+    agent: hermes-agent
 connected_concepts: [student-modeling, learning-analytics, multimodal, affective-computing, student-engagement, self-regulated-learning, embodied-learning, educational-measurement, automated-assessment, assessment-validity, remote-proctoring, academic-integrity, privacy, bias-mitigation, neurodiversity, equity-in-ai-education, accessibility, machine-learning, cognitive-psychology, intelligent-tutoring]
-connected_articles: [bodonhelyi-automatic-mind-wandering-detection-benchmark-2027, nissan-nursing-empathy-computer-vision-2026, gaze-informed-ai-children, e3sense-multimodal-learner-engagement-sensing-2026, engagement-assessment-video, student-attention-estimation-fairness-2026, corbin-ai-glasses-wearable-ai-assessment-2026, eeg-familiarity-automated-assessment-2026, seeing-cognitive-representations-eeg-reconstruction, physiological-signals-exam-outcomes-ml, affective-text-wearable-student-health, tutorloop-sensor-cognitive-feedback-2026, arif-automated-online-proctoring-yolov11-2026, your-brain-on-chatgpt-cognitive-debt-essay-writing, kim-ai-embodied-learning-review-2026, bodonhelyi-mind-wandering-observability-2026, berns-conner-identifying-reading-disabilities-eye-movements-2026]
+connected_articles: [bodonhelyi-automatic-mind-wandering-detection-benchmark-2027, nissan-nursing-empathy-computer-vision-2026, gaze-informed-ai-children, e3sense-multimodal-learner-engagement-sensing-2026, engagement-assessment-video, student-attention-estimation-fairness-2026, corbin-ai-glasses-wearable-ai-assessment-2026, eeg-familiarity-automated-assessment-2026, seeing-cognitive-representations-eeg-reconstruction, physiological-signals-exam-outcomes-ml, affective-text-wearable-student-health, tutorloop-sensor-cognitive-feedback-2026, arif-automated-online-proctoring-yolov11-2026, your-brain-on-chatgpt-cognitive-debt-essay-writing, kim-ai-embodied-learning-review-2026, bodonhelyi-mind-wandering-observability-2026, berns-conner-identifying-reading-disabilities-eye-movements-2026, edquen-barboza-application-artificial-intelligence-measure-attention-2026]
 ---
 
 > **Sensor and Gaze Analytics** — the use of eye tracking, electroencephalography, electrodermal activity, heart-rate variability, and camera-derived posture to infer learner states such as [[cognitive-psychology|attention]], [[student-engagement|engagement]], [[cognitive-load-theory|cognitive load]], and affect. In [[ai-education|AI in education]] these signals promise a continuous, non-verbal view of learning that quizzes and self-reports cannot supply. They also sit at the center of the field's hardest inference problem: a sensor records a body, not a mind, and every claim about what a learner thinks or feels is an interpretation layered on that recording ([[kim-ai-embodied-learning-review-2026|Kim and Han, 2026]]).
@@ -70,6 +74,8 @@ A [[meta-analysis-systematic-review|systematic review]] of 23 studies pairing AI
 These signals differ in sampling rate, noise, and instrumentation burden. E3Sense aligned twelve EEG, six eye, and three EDA windows into a shared 120-second representation with 166 dimensions ([[e3sense-multimodal-learner-engagement-sensing-2026|Anupkrishnan et al., 2026]]). EduGage ran seven device types at once and concluded that lightweight combinations carried most of the usable signal ([[engagement-assessment-video|Leng et al., 2026]]).
 
 ## What the signals are used for
+
+Real-time attention alerts from computer vision produced localized, not uniform, engagement gains in a Peruvian university course. [[edquen-barboza-application-artificial-intelligence-measure-attention-2026|Edquén Barboza et al. (2026)]] compared two intact sections of a Communication Skills course over eight weeks; teachers in the experimental section received visual alerts when group attention fell below a threshold. Attention was measured with a new self-report questionnaire and group-level gaze and posture analytics. Only the Environmental Engineering section showed pre-post gains in self-reported attention, and the study is a small quasi-experiment with a newly validated instrument. Results should be read as a pilot.
 
 **Engagement detection in [[video-education|video learning]].** E3Sense asked 30 university students to rate five segments per video, producing 450 ratings. A fused model reached 75.0% balanced within-one-level accuracy against a 63.0% mode baseline on held-out participants ([[e3sense-multimodal-learner-engagement-sensing-2026|Anupkrishnan et al., 2026]]). EduGage reported an MAE of 0.81 and 83.75% within-one accuracy across 16 participants and 715 probe windows ([[engagement-assessment-video|Leng et al., 2026]]). Both treat the estimate as approximate.
 

@@ -7,7 +7,7 @@
 > **Scope of this file:** it lists work in progress only — articles whose full text is still being sought, and pages waiting on a source before their practice and limitations sections can be written. Candidates appear here only while they are being pursued, and no outcome is recorded; items judged unsuitable for the knowledge base are tracked outside this repository.
 
 **Last updated:** 2026-12-20
-**Total backlog:** 7 articles awaiting a full text · 116 candidates ranked for a later run · 52 truncated source texts awaiting PDFs · 19 pages awaiting a full text before their practice and limitations sections can be written
+**Total backlog:** 7 articles awaiting a full text · 106 candidates ranked for a later run · 52 truncated source texts awaiting PDFs · 19 pages awaiting a full text before their practice and limitations sections can be written
 
 ## Awaiting full text
 
@@ -61,7 +61,7 @@ In-scope candidates from the 2026-12-18..21 scan ranked worth ingesting but beyo
 
 ## Ranked for a later run — 2026-12-20 (open-access scan)
 
-Open-access candidates from the 2026-12-20 scan, screened against the wiki and the existing backlog. All 123 candidates are queued here; no per-run cap limits how many may be added to the backlog.
+Open-access candidates from the 2026-12-20 scan, screened against the wiki and the existing backlog. All 113 candidates are queued here; no per-run cap limits how many may be added to the backlog.
 
 - [Emotion-related responses in VR classroom simulations: An AI-based analysis of preservice teachers’ conflict management](https://doi.org/10.1007/s10639-026-14140-8) — DOI: 10.1007/s10639-026-14140-8
 - [Beyond AI Literacy: Exploring Pre-Service Teachers’ Pedagogical and Ethical Reasoning in Generative AI Integration in Education](https://doi.org/10.1177/07356331261479569) — DOI: 10.1177/07356331261479569
@@ -90,16 +90,6 @@ Open-access candidates from the 2026-12-20 scan, screened against the wiki and t
 - [Optimizing learning productivity: Personalized recommendations for habit-building through learning analytics](https://doi.org/10.58459/rptel.2026.21045) — DOI: 10.58459/rptel.2026.21045
 - [Co-pilots in problem solving: A qualitative inquiry into AI-assisted learning in mathematics](https://doi.org/10.58459/rptel.2026.21047) — DOI: 10.58459/rptel.2026.21047
 - [Discovering the links between real-world activities and previous course contents: the potential of information retrieval using large language models](https://doi.org/10.58459/rptel.2026.21039) — DOI: 10.58459/rptel.2026.21039
-- [Student elective course selection patterns and satisfaction determinants identified through educational data mining](https://doi.org/10.1038/s41598-026-37712-7) — DOI: 10.1038/s41598-026-37712-7
-- [Intelligent chatbot–supported collaborative learning: Impact on student engagement and English speaking skills](https://doi.org/10.1017/s0958344025100451) — DOI: 10.1017/s0958344025100451
-- [Application of artificial intelligence to measure attention levels in university students](https://doi.org/10.3389/feduc.2026.1753873) — DOI: 10.3389/feduc.2026.1753873
-- [A systematic response to ethical blind spots in AI education: cross-cultural insights and the role of digital literacy](https://doi.org/10.1186/s40561-026-00437-1) — DOI: 10.1186/s40561-026-00437-1
-- [Stop perfecting the feedback, start supporting the uptake: rethinking AI in writing instruction](https://doi.org/10.3389/feduc.2026.1737037) — DOI: 10.3389/feduc.2026.1737037
-- [Protecting creativity in the age of generative AI: productive uncertainty, and visible thinking in scholarship and assessment](https://doi.org/10.3389/feduc.2025.1694819) — DOI: 10.3389/feduc.2025.1694819
-- [Developing and validating an artificial intelligence identity scale for artificial intelligence literacy development](https://doi.org/10.58459/rptel.2026.21037) — DOI: 10.58459/rptel.2026.21037
-- [Artificial intelligence in higher education, opportunities, and challenges: a review](https://doi.org/10.3389/feduc.2025.1683968) — DOI: 10.3389/feduc.2025.1683968
-- [Resisting the machine: modeling emotional friction and academic decline in enforced AI learning environments](https://doi.org/10.1186/s40561-026-00435-3) — DOI: 10.1186/s40561-026-00435-3
-- [Debriefing in Virtual Reality Simulations for the Development of Counseling Competences: Human-Led or AI-Guided?](https://doi.org/10.1007/s10758-025-09941-8) — DOI: 10.1007/s10758-025-09941-8
 - [Generative AI use and self-learning in higher education: the role of learning difficulties](https://doi.org/10.3389/feduc.2025.1737928) — DOI: 10.3389/feduc.2025.1737928
 - [Changing assessment landscape in management education with AI-driven technologies: impacts and drivers](https://doi.org/10.1186/s41239-026-00578-w) — DOI: 10.1186/s41239-026-00578-w
 - [AI-enhanced virtual reality martial arts training: how technology readiness, instructional design, usefulness, and instructor competency drive learning performance through cognitive absorption](https://doi.org/10.1038/s41598-026-35749-2) — DOI: 10.1038/s41598-026-35749-2

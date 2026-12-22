@@ -1,7 +1,7 @@
 ---
 title: Student Experience
 created: "2026-08-09T10:44:35-04:00"
-updated: "2026-12-15T08:33:13-05:00"
+updated: "2026-12-21T19:11:39-05:00"
 type: concept
 foundations: [ai-literacy, cognitive-offloading]
 pedagogy: [well-being]
@@ -12,15 +12,11 @@ connected_faqs: [does-ai-help-students-learn, how-ai-impacts-students, ai-anxiet
 confidence: high
 reviewed_by: [editor]
 connected_concepts: [learners, pedagogical-partnerships, learner-identity, agency, well-being, anxiety-and-stress, social-emotional-learning, remote-proctoring, generative-ai, llm, higher-ed, ai-literacy, cognitive-offloading, equity-in-ai-education, k-12, scaffolding, metacognition, self-regulated-learning, framing-ai-use-for-students, academic-integrity, stakeholders, self-report-measures, student-engagement, social-norms-ai-use, student-support-and-success]
-connected_articles: [shame-guilt-ai-regulation-computing-education, t2i-competence-paradox-2026, best-response-student-ai-dialog-2026, chatgpt-perception-online-learning-engagement-2026, ai-tools-academic-work-cheating-2026, genai-student-experiences-uk-he-survey-2026, metacognitively-discordant-completion-genai-2026, ai-generated-interactive-fiction-education-2026, ai-in-the-wild-college, genai-availability-grades-satisfaction, student-rationalization-ai-writing, tracing-genai-literacy-interaction-patterns, misiejuk-cognitive-offloading-prompting-2026, ai-availability-student-motivation, aied-unfinished-mission-bypass, student-mental-models-genai, genai-usage-design-students-survey, spritz-ai-disciplinary-mediation-student-teams-2026, ithaka-sr-ai-skills-college-graduates-2026, student-ai-inquiry-types-cs2-2026, lnenicka-secondary-students-genai-stem-2026, dai-chatbots-problem-posing-primary-2026, bassett-ai-detectors-education-2026, wang-safety-gap-productive-struggle-2026, aivaluate-anxiety-assessment-2026, kim-ai-anxiety-comprehensive-analysis, student-perceptions-ai-study-productivity-2026, teo-ai-adoption-tertiary-meta-analysis-2026, pedlow-genai-selfassessment-2026, dollinger-equitable-assessment-ai-2026, longitudinal-ai-usage-ethics-policy-teacher-education-2026, genai-use-usefulness-student-experience-australia-2026, genai-motivation-engagement-2026, genai-decision-capability-cognitive-load-2026, genai-professionalization-metaphors-2026, sidorkin-ai-generated-course-readings-2026, mulisa-students-genai-integrity-perspectives-2026, munoz-misconduct-allegation-evidence-2026, wright-transcription-not-generation-2026, sharma-judgment-visible-genai-assessment-2026, harerimana-remote-proctoring-nursing-scoping-2026, rojas-estrada-zmet-student-perceptions-genai-2026, cognitive-absorption-vision-ai-smart-glasses-2026, handa-half-million-people-want-ai-2026]
+connected_articles: [shame-guilt-ai-regulation-computing-education, t2i-competence-paradox-2026, best-response-student-ai-dialog-2026, chatgpt-perception-online-learning-engagement-2026, ai-tools-academic-work-cheating-2026, genai-student-experiences-uk-he-survey-2026, metacognitively-discordant-completion-genai-2026, ai-generated-interactive-fiction-education-2026, ai-in-the-wild-college, genai-availability-grades-satisfaction, student-rationalization-ai-writing, tracing-genai-literacy-interaction-patterns, misiejuk-cognitive-offloading-prompting-2026, ai-availability-student-motivation, aied-unfinished-mission-bypass, student-mental-models-genai, genai-usage-design-students-survey, spritz-ai-disciplinary-mediation-student-teams-2026, ithaka-sr-ai-skills-college-graduates-2026, student-ai-inquiry-types-cs2-2026, lnenicka-secondary-students-genai-stem-2026, dai-chatbots-problem-posing-primary-2026, bassett-ai-detectors-education-2026, wang-safety-gap-productive-struggle-2026, aivaluate-anxiety-assessment-2026, kim-ai-anxiety-comprehensive-analysis, student-perceptions-ai-study-productivity-2026, teo-ai-adoption-tertiary-meta-analysis-2026, pedlow-genai-selfassessment-2026, dollinger-equitable-assessment-ai-2026, longitudinal-ai-usage-ethics-policy-teacher-education-2026, genai-use-usefulness-student-experience-australia-2026, genai-motivation-engagement-2026, genai-decision-capability-cognitive-load-2026, genai-professionalization-metaphors-2026, sidorkin-ai-generated-course-readings-2026, mulisa-students-genai-integrity-perspectives-2026, munoz-misconduct-allegation-evidence-2026, wright-transcription-not-generation-2026, sharma-judgment-visible-genai-assessment-2026, harerimana-remote-proctoring-nursing-scoping-2026, rojas-estrada-zmet-student-perceptions-genai-2026, cognitive-absorption-vision-ai-smart-glasses-2026, handa-half-million-people-want-ai-2026, mohd-daud-resisting-machine-modeling-emotional-friction-2026]
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
     role: revision
     date: "2026-12-02"
-    agent: hermes-agent
-  - model: deepseek/deepseek-v4.1-flash-1017
-    role: revision
-    date: "2026-11-29"
     agent: hermes-agent
   - model: deepseek/deepseek-v4.1-flash-1017
     role: revision
@@ -33,6 +29,10 @@ ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1214
     role: revision
     date: "2026-12-15"
+    agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: revision
+    date: "2026-12-21"
     agent: hermes-agent
 
 ---
@@ -61,6 +61,8 @@ ai_assist:
 - Volume and coverage are different things. The review behind a 2026 study of five friendship trios found that [[academic-integrity|academic integrity]] and performance had absorbed most of the GenAI attention, while purpose, [[belonging|belonging]], engagement, relationships and self-respect — the conditions a [[well-being|well-being]] framework treats as the substance of university life — had gone largely unexamined. The imbalance matters practically: the facets a course would design for are the least studied, while the ones with most evidence are those assessment policy already acts on ([[beckingham-techno-wellbeing-student-experiences-generative-ai-2026|Beckingham et al., 2026]]).
 
 ## Ways AI impacts students
+
+Enforced use of AI learning systems can produce techno-resistance and lower self-reported achievement through accumulated negative experience. [[mohd-daud-resisting-machine-modeling-emotional-friction-2026|Mohd Daud (2026)]] surveyed 229 students in Malaysian universities and estimated a student-centered model with factor analysis, correlations and regression. System reliability and information richness reduced negative technological experience; task routinization did not. Mandatory use predicted techno-resistance only through negative experience and showed no direct performance benefit, while resistance was associated with lower achievement. The design is cross-sectional and self-reported, and the reported sample profile mixes postgraduate and undergraduate students.
 
 AI affects students across cognitive, motivational, [[affective-computing|affective]], identity, social, and equity dimensions. The research points to **positive and negative impacts in each dimension**, often simultaneously — the direction depends on design and use.
 

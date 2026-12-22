@@ -1,7 +1,7 @@
 ---
 title: Recommender Systems and Learning Paths
 created: "2026-09-16T14:29:36-04:00"
-updated: "2026-12-21T11:07:05-05:00"
+updated: "2026-12-21T19:11:39-05:00"
 type: concept
 foundations: [curriculum-design]
 technology: [adaptive-learning, knowledge-graph, learning-analytics, personalized-learning]
@@ -13,13 +13,17 @@ level: [higher ed, k 12]
 discipline: [cs education, learning sciences]
 reviewed_by: [editor]
 connected_concepts: [knowledge-graph, explainable-ai, curriculum-design, learning-design, learning-analytics, cognitive-diagnosis, knowledge-tracing, student-modeling, personalized-learning, adaptive-learning, intelligent-tutoring, bias-mitigation, equity-in-ai-education, human-in-the-loop-ai, self-directed-learning, lifelong-learning, trust-calibration, student-support-and-success]
-connected_articles: [hybrid-cf-kg-recommendation-multimodal-teaching-2026, fair-explainable-edu-recommendations, xai-teachers-trust-edtech-recommendations-2026, proprl-prerequisite-relation-learning, pattern-kc-programming-recommendation, learning-paths-patterns-learning-design-2026, bayesian-cognitive-diagnosis-personalized-learning-paths, knowledge-gap-detection-ai-tas, learnity-graphs-lifelong-learning-framework-2026, human-ai-collaboration-prerequisite-functions, dual-ai-learning-pathways-sdt-2026, ikram-ai-personalized-learning-review-2026, personapath-personalized-learning-paths-2026, exrec-exercise-recommendation-knowledge-tracing-2025, najem-behavioral-clustering-adaptive-learning-recommendation-2026, rahayu-reducing-learner-disorientation-mooc-learning-2026, shafirova-learners-social-media-engagement-autonomy-2026, zhang-enhancing-self-regulated-learning-online-2026]
+connected_articles: [hybrid-cf-kg-recommendation-multimodal-teaching-2026, fair-explainable-edu-recommendations, xai-teachers-trust-edtech-recommendations-2026, proprl-prerequisite-relation-learning, pattern-kc-programming-recommendation, learning-paths-patterns-learning-design-2026, bayesian-cognitive-diagnosis-personalized-learning-paths, knowledge-gap-detection-ai-tas, learnity-graphs-lifelong-learning-framework-2026, human-ai-collaboration-prerequisite-functions, dual-ai-learning-pathways-sdt-2026, ikram-ai-personalized-learning-review-2026, personapath-personalized-learning-paths-2026, exrec-exercise-recommendation-knowledge-tracing-2025, najem-behavioral-clustering-adaptive-learning-recommendation-2026, rahayu-reducing-learner-disorientation-mooc-learning-2026, shafirova-learners-social-media-engagement-autonomy-2026, zhang-enhancing-self-regulated-learning-online-2026, semerikov-student-elective-course-selection-patterns-2026]
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1214
     role: revision
     date: "2026-12-15"
     agent: hermes-agent
   - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-21"
+    agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1017
     role: revision
     date: "2026-12-21"
     agent: hermes-agent
@@ -73,6 +77,8 @@ Ranking quality does not settle whether anyone should follow the ranking. [[xai-
 Fairness auditing asks a different question: whose recommendations are worse? The Graph-GRU study is a useful worked example because it names what its audit could not see. Fairness was operationalized through participation-based cohorts because the public Moodle dataset lacked achievement, [[prior-knowledge|prior knowledge]], learning profiles, and demographic attributes, so the result is an audit of behavior across [[student-engagement|engagement]] levels rather than a full assessment of [[equity-in-ai-education|educational equity]]; a low-activity learner may be struggling, disengaged, or already familiar with the material. Explainability there takes the form of path-based and counterfactual analysis, with median counterfactual stability CR@10 = 1.0 for many learners but persistent catalog-level popularity bias reflected in high Gini exposure metrics. The lesson is that [[bias-mitigation|bias mitigation]] must be measured at the level of exposure and learner groups, not inferred from accuracy or from the presence of an explanation module, and that [[human-in-the-loop-ai|human-in-the-loop]] oversight is meaningful only if the human sees the group-level evidence.
 
 ## Learning Paths in Practice
+
+Students' elective choices cluster into segments, and satisfaction depends on expectation fit, information and teaching quality. [[semerikov-student-elective-course-selection-patterns-2026|Semerikov et al. (2026)]] used mixed methods with 1,089 students at Kryvyi Rih State Pedagogical University in Ukraine, combining surveys, K-means clustering, regression and thematic analysis. Four segments emerged: career-focused pragmatists, content enthusiasts, process-sensitive selectors and balanced optimizers. Alignment with expectations, information before selection, teaching quality, career relevance and variety predicted overall satisfaction, with profiles differing by segment. One university and self-report limit generalization.
 
 Paths are not only computed; they are designed. [[learning-paths-patterns-learning-design-2026|Divjak, Svetec, and Horvat (2026)]] turned [[learning-analytics|learning analytics]] on the [[design-thinking|design process]] itself, analyzing the sequence of 29,064 teaching and learning activities across 554 courses planned in a free Balanced Design Planning tool. Markov chains and pattern mining surfaced a design grammar: Acquisition-type activities were the most common learning type (above 20%) and the most common entry point, followed by Practice, Discussion, and [[assessment|assessment]] (each 15–20%), and the strongest transition was Assessment → Discussion (0.332), ahead of Practice → Practice (0.317). The rule Acquisition → Assessment → Practice → Practice held at confidence 0.74 (lift 1.45), and learning type tracked the intended outcome's cognitive level: Acquisition fell from about 50% of activities at Bloom level 1 to about 20% at level 6. The authors warn that resemblance to flipped, [[inquiry-based-learning|inquiry-based]], or [[project-based-learning|project-based]] designs is not evidence of intent — but a recommender trained on such design data learns these habits, including a bias toward transmission-oriented opening activities.
 

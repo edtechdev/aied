@@ -1,7 +1,7 @@
 ---
 title: Learner Identity
 created: "2026-08-27T08:10:00-04:00"
-updated: "2026-12-20T18:03:46-05:00"
+updated: "2026-12-21T19:11:39-05:00"
 type: concept
 foundations: [agency, learner-identity]
 discipline: [stem education]
@@ -12,7 +12,7 @@ connected_resources: [learncard]
 level: [adult learning]
 reviewed_by: [editor]
 connected_concepts: [learners, agency, self-efficacy, motivation, self-determination-theory, student-experience, student-engagement, stem-education, situated-learning, critical-pedagogy, authentic-assessment, teacher-role, generative-ai, higher-ed, k-12]
-connected_articles: [ting-ai-learning-ownership-purpose-2026, guarded-adoption-genai-higher-education-2026, t2i-competence-paradox-2026, shame-guilt-ai-regulation-computing-education, lodge-adaptive-capabilities-genai-future-2026, elsayed-pedagogical-symbiosis-posthuman-learner, ai-pedagogical-accompaniment-amico, zhan-boud-du-authentic-assessment-scoping-review-2025, paternalistic-filter-llm-history-education, laidlaw-genai-identity-crisis-faculty-2026, teaching-the-teachers-genai-tpk-review-2026, genai-professionalization-metaphors-2026, synthetic-position-self-authorship-2026, vibe-coding-design-diversity-2026, kim-solo-game-development-autoethnography-2026, cheung-science-identity-ai-chatbots-systematic-review-2026, darling-aduana-students-relational-identity-conceptualization-applications-2026]
+connected_articles: [ting-ai-learning-ownership-purpose-2026, guarded-adoption-genai-higher-education-2026, t2i-competence-paradox-2026, shame-guilt-ai-regulation-computing-education, lodge-adaptive-capabilities-genai-future-2026, elsayed-pedagogical-symbiosis-posthuman-learner, ai-pedagogical-accompaniment-amico, zhan-boud-du-authentic-assessment-scoping-review-2025, paternalistic-filter-llm-history-education, laidlaw-genai-identity-crisis-faculty-2026, teaching-the-teachers-genai-tpk-review-2026, genai-professionalization-metaphors-2026, synthetic-position-self-authorship-2026, vibe-coding-design-diversity-2026, kim-solo-game-development-autoethnography-2026, cheung-science-identity-ai-chatbots-systematic-review-2026, darling-aduana-students-relational-identity-conceptualization-applications-2026, kong-developing-validating-artificial-intelligence-identity-2026]
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
     role: revision
@@ -25,6 +25,10 @@ ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1214
     role: revision
     date: "2026-12-20"
+    agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: revision
+    date: "2026-12-21"
     agent: hermes-agent
 
 ---
@@ -58,6 +62,8 @@ A distinct authorship condition, not only a threat to authorship: when self-form
 - **Identity as something AI can scaffold.** AI need not only threaten identity. **[[ai-pedagogical-accompaniment-amico|Benedetti (2026)]]** argue that accountable, relationally-oriented [[pedagogy|pedagogical]] accompaniment can support learners' **STEM identity** development by providing transparent, bounded support that leaves room for the learner to own their trajectory.
 
 ## Identity in the research
+
+AI identity can be measured as a learner's sense of position relative to peers and the wider AI community, distinct from AI empowerment. [[kong-developing-validating-artificial-intelligence-identity-2026|Kong and Tsang (2026)]] developed the AI Identity Scale and tested it with 222 senior secondary and university students in Hong Kong after a project-based AI literacy course. Confirmatory factor analysis supported four constructs: AI engagement, AI affiliation, AI actualisation and AI goal setting, and a second-order model fit well. Pre-post scores rose after the course. The sample is one city and one course, and the scale is newly validated.
 
 - **Creative identity:** **[[t2i-competence-paradox-2026|the T2I competence paradox]]** captures how ease-of-use can undermine the craft-based identity of art and design students.
 - **Science identity is domain-specific — and the tool itself can be a recognizer.** A [[meta-analysis-systematic-review|systematic review]] of 19 empirical studies of AI [[conversational-ai|chatbots]] in [[science-education|science education]] found that most designs targeted students' interest in science, while the field's refined science-identity model adds disciplinary epistemic affect, competence in scientific practices, and recognition as a "science person" by peers and chatbots. No reviewed study trained a chatbot to recognize students that way, although recognition is the component that makes the tool a participant in identity formation rather than only a source of content ([[cheung-science-identity-ai-chatbots-systematic-review-2026|Cheung, 2026]]).

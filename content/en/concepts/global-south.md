@@ -1,7 +1,7 @@
 ---
 title: Global South
 created: "2026-08-18T14:55:00-04:00"
-updated: "2026-12-21T12:19:14-05:00"
+updated: "2026-12-21T19:11:39-05:00"
 type: concept
 foundations: [ai-literacy]
 technology: [generative-ai]
@@ -10,7 +10,7 @@ level: [higher ed, k 12]
 confidence: high
 reviewed_by: [editor]
 connected_concepts: [differential-effects-across-learner-groups, equity-in-ai-education, generative-ai, culturally-relevant-pedagogy, ai-literacy, higher-ed, k-12, inclusive-learning, technology-acceptance-model, benchmark, rural-education]
-connected_articles: [genai-assessment-african-higher-education-review-2026, adeniranye-ai-integration-nigerian-higher-education-2026, nguyen-genai-global-south-review-2026, socio-cognitive-genai-adoption-engineering-2026, connected-ai-lesson-planning-vietnam, iks-instruct-dataset-indian-knowledge, nsmq-riddles-science-math-benchmark, genai-minoritized-knowledges-disability, llm-cultural-relevance-k12, genai-integration-constructivist-higher-ed-bangladesh-2026, khlaif-assistive-genai-visually-impaired-2026, culturally-aware-student-stress-chatbot-2026, el-salvador-ai-tutoring-selection-claim-2026, beyond-the-algorithm-academic-developers-digital-mediators-2026, ai-ethical-awareness-ghana-students-2026, teachers-contextual-ethical-reasoning-ai-2026, gouroubera-genai-benin-2026, ma-ai-medical-education-lmic-2026, reimers-ai-education-global-south-2026, mudenda-integrating-generative-artificial-intelligence-african-2026]
+connected_articles: [genai-assessment-african-higher-education-review-2026, adeniranye-ai-integration-nigerian-higher-education-2026, nguyen-genai-global-south-review-2026, socio-cognitive-genai-adoption-engineering-2026, connected-ai-lesson-planning-vietnam, iks-instruct-dataset-indian-knowledge, nsmq-riddles-science-math-benchmark, genai-minoritized-knowledges-disability, llm-cultural-relevance-k12, genai-integration-constructivist-higher-ed-bangladesh-2026, khlaif-assistive-genai-visually-impaired-2026, culturally-aware-student-stress-chatbot-2026, el-salvador-ai-tutoring-selection-claim-2026, beyond-the-algorithm-academic-developers-digital-mediators-2026, ai-ethical-awareness-ghana-students-2026, teachers-contextual-ethical-reasoning-ai-2026, gouroubera-genai-benin-2026, ma-ai-medical-education-lmic-2026, reimers-ai-education-global-south-2026, mudenda-integrating-generative-artificial-intelligence-african-2026, hulus-response-ethical-blind-spots-education-2026]
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1214
     role: revision
@@ -25,6 +25,10 @@ ai_assist:
     date: "2026-12-17"
     agent: hermes-agent
   - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-21"
+    agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1017
     role: revision
     date: "2026-12-21"
     agent: hermes-agent
@@ -71,6 +75,8 @@ Governance is the weak link. The systems book describes dashboards, attendance m
 The systems view also rejects the idea that AI can leapfrog weak institutions. The book's chapter on school leadership finds that AI currently brings more improvement in logistics and data transparency than transformation of school culture. Its governance chapter finds limited capacity among policymakers to make sense of AI-generated information, and warns that AI adoption can centralize decisions in ways that weaken frontline educators. The implication is not that Global South systems should wait for perfect institutions. It is that AI investments should be judged by whether they strengthen the system's capacity to learn, not only by whether they deliver a faster output.
 
 ## Culture, language, and local knowledge
+
+Ethical concerns in AI education take different forms across regions, but digital literacy shapes how institutional responses develop. [[hulus-response-ethical-blind-spots-education-2026|Hulus (2026)]] conducted a PRISMA-guided systematic review of 12 studies using the e-ethical-learning framework, organizing findings into privacy and autonomy, socio-emotional impact and cultural alignment. Western settings paired privacy protection with innovation, European settings pursued harmonized governance through the AI Act, Asian settings balanced advancement with cultural preservation, and African settings foregrounded infrastructure and equitable access. Digital literacy emerged as a cross-cutting response. The review covers 12 studies and a point-based quality matrix.
 
 AI in the Global South is also an epistemic question. Most large language models are trained on English and other high-resource languages and on knowledge produced in the Global North. When those systems are imported into classrooms, they can make local languages, histories, and ways of knowing appear secondary. Research from India and Ghana illustrates the alternative. [[iks-instruct-dataset-indian-knowledge|IKS-Instruct]] is a multilingual Indian Knowledge Systems instruction dataset, and [[nsmq-riddles-science-math-benchmark|NSMQ Riddles]] builds a Ghana-based science and mathematics evaluation set. These projects do not settle the question of quality, but they shift the default from "adapt the Northern benchmark" to "build a benchmark for this context."
 
