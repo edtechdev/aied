@@ -19,7 +19,7 @@ ai_assist:
     date: "2026-12-12"
     agent: hermes-agent
 connected_concepts: [writing-education, composition, technical-and-professional-writing, creativity, feedback, assessment, academic-integrity, ai-literacy, generative-ai]
-connected_articles: [chatgpt-authorship-creative-writing-2024, creative-ai-writing-japanese-fiction-2026, online-poetry-writing-secondary-2024, handwritten-diary-ai-companions-2026]
+connected_articles: [chatgpt-authorship-creative-writing-2024, creative-ai-writing-japanese-fiction-2026, online-poetry-writing-secondary-2024, handwritten-diary-ai-companions-2026, cen-enhancing-creative-writing-powered-creation-2026]
 confidence: medium
 ---
 

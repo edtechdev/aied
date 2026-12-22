@@ -12,7 +12,7 @@ translation_of: concepts/creative-writing
 source_updated: "2026-12-12T04:07:28-05:00"
 translation_note: '*Tłumaczenie automatyczne tej strony z języka angielskiego, jeszcze nie sprawdzone przez rodzimego użytkownika języka.*'
 connected_concepts: [writing-education, composition, technical-and-professional-writing, creativity, feedback, assessment, academic-integrity, ai-literacy, generative-ai]
-connected_articles: [chatgpt-authorship-creative-writing-2024, creative-ai-writing-japanese-fiction-2026, online-poetry-writing-secondary-2024, handwritten-diary-ai-companions-2026]
+connected_articles: [chatgpt-authorship-creative-writing-2024, creative-ai-writing-japanese-fiction-2026, online-poetry-writing-secondary-2024, handwritten-diary-ai-companions-2026, cen-enhancing-creative-writing-powered-creation-2026]
 confidence: medium
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017

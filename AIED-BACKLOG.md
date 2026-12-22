@@ -7,7 +7,7 @@
 > **Scope of this file:** it lists work in progress only — articles whose full text is still being sought, and pages waiting on a source before their practice and limitations sections can be written. Candidates appear here only while they are being pursued, and no outcome is recorded; items judged unsuitable for the knowledge base are tracked outside this repository.
 
 **Last updated:** 2026-12-20
-**Total backlog:** 7 articles awaiting a full text · 66 candidates ranked for a later run · 52 truncated source texts awaiting PDFs · 19 pages awaiting a full text before their practice and limitations sections can be written
+**Total backlog:** 7 articles awaiting a full text · 56 candidates ranked for a later run · 52 truncated source texts awaiting PDFs · 19 pages awaiting a full text before their practice and limitations sections can be written
 
 ## Awaiting full text
 
@@ -61,7 +61,7 @@ In-scope candidates from the 2026-12-18..21 scan ranked worth ingesting but beyo
 
 ## Ranked for a later run — 2026-12-20 (open-access scan)
 
-Open-access candidates from the 2026-12-20 scan, screened against the wiki and the existing backlog. All 73 candidates are queued here; no per-run cap limits how many may be added to the backlog.
+Open-access candidates from the 2026-12-20 scan, screened against the wiki and the existing backlog. All 63 candidates are queued here; no per-run cap limits how many may be added to the backlog.
 
 - [Emotion-related responses in VR classroom simulations: An AI-based analysis of preservice teachers’ conflict management](https://doi.org/10.1007/s10639-026-14140-8) — DOI: 10.1007/s10639-026-14140-8
 - [Beyond AI Literacy: Exploring Pre-Service Teachers’ Pedagogical and Ethical Reasoning in Generative AI Integration in Education](https://doi.org/10.1177/07356331261479569) — DOI: 10.1177/07356331261479569
@@ -93,16 +93,6 @@ Open-access candidates from the 2026-12-20 scan, screened against the wiki and t
 - [Can Generative
                     AI
                     support the learning agency of students with disability? A case study of an Australian secondary school](https://doi.org/10.1111/bjet.70048) — DOI: 10.1111/bjet.70048
-- [Enhancing creative writing through AI-powered co-creation with cognitive and emotional outcomes](https://doi.org/10.1038/s41598-025-34416-2) — DOI: 10.1038/s41598-025-34416-2
-- [Engagement with AI in teacher education—discourses, processes of domestication and dynamics of transformation](https://doi.org/10.3389/feduc.2025.1694082) — DOI: 10.3389/feduc.2025.1694082
-- [Supervised machine learning models for predicting student mathematics performance in Somaliland primary examinations 2023](https://doi.org/10.1038/s41598-025-33971-y) — DOI: 10.1038/s41598-025-33971-y
-- [Associations of task technology fit and perceived usefulness with responsible generative AI use among university students](https://doi.org/10.1038/s41598-025-32692-6) — DOI: 10.1038/s41598-025-32692-6
-- [Profiling learners’ affective engagement: Emotion AI, intercultural pragmatics, and language learning](https://doi.org/10.64152/10125/73679) — DOI: 10.64152/10125/73679
-- [Online EFL business writing with GenAI-generated templates: Students’ performance and perceptions](https://doi.org/10.14742/ajet.10743) — DOI: 10.14742/ajet.10743
-- [Artificial intelligence literacy among Chinese Master of Education students: Current situation, influencing factors and generative pathways](https://doi.org/10.14742/ajet.10656) — DOI: 10.14742/ajet.10656
-- [Impact of prompt sophistication on ChatGPT’s output for automated written corrective feedback](https://doi.org/10.1017/s095834402510044x) — DOI: 10.1017/s095834402510044x
-- [Artificial intelligence and learner autonomy: a meta-analysis of self-regulated and self-directed learning](https://doi.org/10.3389/feduc.2025.1738751) — DOI: 10.3389/feduc.2025.1738751
-- [ABii at School: Findings from a Long-Term In-School Field Study with a Commercial Robot-Assisted Learning System](https://doi.org/10.1007/s10639-025-13865-2) — DOI: 10.1007/s10639-025-13865-2
 - [EvalYaks: Instruction tuning datasets and LoRA fine-tuned models for automated scoring of CEFR B2 speaking assessment transcripts](https://doi.org/10.1016/j.caeai.2025.100539) — DOI: 10.1016/j.caeai.2025.100539
 
 ## Ranked for a later run — 2026-12-20 (weekly RSS scan)

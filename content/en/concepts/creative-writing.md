@@ -1,7 +1,7 @@
 ---
 title: "Creative Writing"
 created: "2026-12-11T14:35:00-05:00"
-updated: "2026-12-15T17:05:00-05:00"
+updated: "2026-12-21T20:32:50-05:00"
 type: concept
 foundations: [ai-literacy]
 pedagogy: [scaffolding]
@@ -12,7 +12,7 @@ audience: [instructors, curriculum designers]
 contributors: [editor]
 reviewed_by: [editor]
 connected_concepts: [writing-education, composition, technical-and-professional-writing, creativity, feedback, assessment, academic-integrity, ai-literacy, generative-ai]
-connected_articles: [chatgpt-authorship-creative-writing-2024, creative-ai-writing-japanese-fiction-2026, online-poetry-writing-secondary-2024, handwritten-diary-ai-companions-2026]
+connected_articles: [chatgpt-authorship-creative-writing-2024, creative-ai-writing-japanese-fiction-2026, online-poetry-writing-secondary-2024, handwritten-diary-ai-companions-2026, cen-enhancing-creative-writing-powered-creation-2026]
 confidence: medium
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
@@ -22,6 +22,10 @@ ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1214
     role: revision
     date: "2026-12-15"
+    agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: revision
+    date: "2026-12-21"
     agent: hermes-agent
 
 ---
@@ -45,6 +49,8 @@ Craft is also the part of [[creativity|creativity]] that a course can teach, whi
 Three of the four studies here involve school-age writers rather than [[higher-ed|university]] workshops. That is a limit of the evidence, not a choice of framing, and it is stated plainly at the end.
 
 ## What the evidence shows
+
+More AI support produced larger gains in adolescent EFL creative writing, lower cognitive load and higher emotional engagement than conventional instruction. [[cen-enhancing-creative-writing-powered-creation-2026|Cen and Shakibaei (2026)]] randomly assigned 92 male learners in Iran to high AI support, low AI support or conventional instruction, then compared creativity scores, mental effort and emotional involvement and interviewed sixteen learners. Both AI conditions outperformed the control, and the high-support group reported the largest creativity and engagement gains with the lowest load. Full access made the tool feel like a writing coach that handled grammar while learners attended to story. One site, male-only sample and short duration limit the claim.
 
 **Readers discount the amount of help more than the kind of helper.** [[chatgpt-authorship-creative-writing-2024|Formosa, Bankins, Matulionyte, and Ghasemi (2025)]] gave 602 adults a vignette about a novelist, Lee, whose short story was written with help that varied in size and in kind. As the help grew from one page to the whole text, ratings of Lee's authorship fell from about 5.9 to about 4.0 on a seven-point scale, and creatorship fell from about 5.5 to about 3.1. The felt duty to disclose rose from 4.49 to 5.93. Whether the helper was a person or ChatGPT barely moved the authorship judgment; it moved disclosure, at 5.58 for a human against 5.14 for the model. Readers, in other words, grade the size of the debt and only then ask who was owed.
 
