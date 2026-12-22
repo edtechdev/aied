@@ -5,10 +5,10 @@ type: concept
 technology: [ai-technologies, learning-analytics, multimodal, visualization]
 confidence: medium
 created: "2026-08-29T12:55:12-04:00"
-updated: "2026-12-21T05:05:02-05:00"
+updated: "2026-12-21T19:00:02-05:00"
 reviewed_by: [editor]
 connected_concepts: [learning-analytics, multimodal, generative-ai, ai-technologies, ai-literacy, storytelling-in-education, learning-design, assessment-validity, virtual-and-augmented-reality]
-connected_articles: [interactive-learning-dashboards-engagement, mllm-scientific-visualization-literacy, nuclear-diffusion-text-to-image-learning-2026, data-comics-for-education-evaluating-effectiveness-benefits-ethics, cfes-p24-multimodal-slide-auditing-2026, mejia-domenzain-ml-findings-teachers-blended-2026, genai-visualization-education-framework-2026, maitra-next-gen-literature-reviews-ai-guide-2026, beerwinkle-prism-tutor-science-reading-2026, mohseni-scenario-developing-multiple-learning-analytics-2026]
+connected_articles: [interactive-learning-dashboards-engagement, mllm-scientific-visualization-literacy, nuclear-diffusion-text-to-image-learning-2026, data-comics-for-education-evaluating-effectiveness-benefits-ethics, cfes-p24-multimodal-slide-auditing-2026, mejia-domenzain-ml-findings-teachers-blended-2026, genai-visualization-education-framework-2026, maitra-next-gen-literature-reviews-ai-guide-2026, beerwinkle-prism-tutor-science-reading-2026, mohseni-scenario-developing-multiple-learning-analytics-2026, milesi-comic-panels-clinical-practice-data-2026]
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1214
     role: revision
@@ -19,6 +19,10 @@ ai_assist:
     date: "2026-12-18"
     agent: hermes-agent
   - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-21"
+    agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1017
     role: revision
     date: "2026-12-21"
     agent: hermes-agent
@@ -62,6 +66,8 @@ Frequency is not significance, and the gap is a teaching object. A word cloud dr
 Ethics and reliability temper enthusiasm for AI-generated visual content. [[data-comics-for-education-evaluating-effectiveness-benefits-ethics|Shan et al. (2026)]] found [[generative-ai|GenAI]]-assisted data comics improved [[student-engagement|engagement]] and comprehension over conventional visualizations regardless of prior visualization literacy, yet participants raised concerns about misinformation risk and [[academic-integrity|authorship]] attribution, and two-thirds flagged downsides such as information overload from overly busy layouts. The counterfactual CFES-P24 benchmark extends this scrutiny to [[cfes-p24-multimodal-slide-auditing-2026|slide auditing]], showing that multimodal LLMs can reliably recognize [[learning-design|learning design]] constructs (operations, principles, evidence localization) while sharply diverging on comparative judgment and severity calibration — evidence that composite scores conceal which capability fails and that confidence is not reliability. Together these works argue for layered [[ai-ed-evaluation|evaluation of AI]]-generated visuals rather than holistic ratings.
 
 ## Slide, Comic, and Multi-View Tools in Practice
+
+Data comics can make clinical simulation analytics easier to read, but cartoon style raises credibility concerns. [[milesi-comic-panels-clinical-practice-data-2026|Milesi et al. (2026)]] interviewed ten third-year nursing students after a high-fidelity simulation and a teacher-led dashboard debrief, asking them to compare personalized generative-AI comic prototypes with conventional charts. Students valued comics for engagement, clarity and recall and most preferred a mix; some judged the style unprofessional or feared simplification, and trust depended on knowing data sources and inspecting raw numbers. One scenario, one university and ten students bound the findings.
 
 Practical systems apply these principles at scale. AISSA combines LLM-based [[rubrics|rubric]] scoring with learning analytics dashboards to deliver automated, iterative [[feedback|feedback]] on student presentation slides, processing 90 presentations in 1–3 minutes each at cents-per-evaluation cost with high perceived [[usability-research|usability]] — while students selectively applied feedback, sometimes disregarding recommendations that conflicted with their visual design. In [[cs-education|coding education]], Flowcode pairs a code-structure flowchart with a learning-oriented chat to help novice creative coders understand and extend found examples, where visualization and [[desirable-difficulties|productive friction]] steer AI use toward learning rather than bypass. Yet visual [[scaffolding|scaffolds]] are not universally effective: [[code-anchor-multi-view-visualization|Sibia et al. (2026)]] found students spent ~47% of gaze time on code despite visual scaffolds, driven by agency, representational fit, and the perceived legitimacy of metaphorical views. These [[student-experience|learner-experience]] findings caution that visualization design must attend to [[affective-computing|affective]] and social factors, not just cognitive affordances.
 

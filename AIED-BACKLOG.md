@@ -7,7 +7,7 @@
 > **Scope of this file:** it lists work in progress only — articles whose full text is still being sought, and pages waiting on a source before their practice and limitations sections can be written. Candidates appear here only while they are being pursued, and no outcome is recorded; items judged unsuitable for the knowledge base are tracked outside this repository.
 
 **Last updated:** 2026-12-20
-**Total backlog:** 7 articles awaiting a full text · 126 candidates ranked for a later run · 52 truncated source texts awaiting PDFs · 19 pages awaiting a full text before their practice and limitations sections can be written
+**Total backlog:** 7 articles awaiting a full text · 116 candidates ranked for a later run · 52 truncated source texts awaiting PDFs · 19 pages awaiting a full text before their practice and limitations sections can be written
 
 ## Awaiting full text
 
@@ -61,7 +61,7 @@ In-scope candidates from the 2026-12-18..21 scan ranked worth ingesting but beyo
 
 ## Ranked for a later run — 2026-12-20 (open-access scan)
 
-Open-access candidates from the 2026-12-20 scan, screened against the wiki and the existing backlog. All 133 candidates are queued here; no per-run cap limits how many may be added to the backlog.
+Open-access candidates from the 2026-12-20 scan, screened against the wiki and the existing backlog. All 123 candidates are queued here; no per-run cap limits how many may be added to the backlog.
 
 - [Emotion-related responses in VR classroom simulations: An AI-based analysis of preservice teachers’ conflict management](https://doi.org/10.1007/s10639-026-14140-8) — DOI: 10.1007/s10639-026-14140-8
 - [Beyond AI Literacy: Exploring Pre-Service Teachers’ Pedagogical and Ethical Reasoning in Generative AI Integration in Education](https://doi.org/10.1177/07356331261479569) — DOI: 10.1177/07356331261479569
@@ -89,17 +89,7 @@ Open-access candidates from the 2026-12-20 scan, screened against the wiki and t
 - [Bridging the gap: Factors influencing AI adoption in higher education institutions in Bangladesh](https://doi.org/10.58459/rptel.2027.22006) — DOI: 10.58459/rptel.2027.22006
 - [Optimizing learning productivity: Personalized recommendations for habit-building through learning analytics](https://doi.org/10.58459/rptel.2026.21045) — DOI: 10.58459/rptel.2026.21045
 - [Co-pilots in problem solving: A qualitative inquiry into AI-assisted learning in mathematics](https://doi.org/10.58459/rptel.2026.21047) — DOI: 10.58459/rptel.2026.21047
-- [Attitude, perception, and knowledge toward artificial intelligence among dental hygiene students and alumni: a cross-sectional survey study](https://doi.org/10.3389/feduc.2026.1762382) — DOI: 10.3389/feduc.2026.1762382
-- [Assessing artificial intelligence literacy in foreign language teachers: a TPACK-based perspective](https://doi.org/10.3389/feduc.2026.1706559) — DOI: 10.3389/feduc.2026.1706559
-- [GenAI-supported portfolio assessment for complex thinking: a GPT-based innovation in business education](https://doi.org/10.3389/feduc.2026.1729156) — DOI: 10.3389/feduc.2026.1729156
-- [Evaluating AI-powered learning assistants in engineering higher education with implications for student engagement, ethics, and policy](https://doi.org/10.1038/s41598-026-39237-5) — DOI: 10.1038/s41598-026-39237-5
-- [Task automation and instructional planning support with large language models: a systematic review](https://doi.org/10.3389/feduc.2026.1733861) — DOI: 10.3389/feduc.2026.1733861
-- [Human touch versus algorithm: reception of AI poetry among Romanian adolescents](https://doi.org/10.3389/feduc.2026.1728281) — DOI: 10.3389/feduc.2026.1728281
-- [From comic panels to clinical practice: data comics as a learning analytics tool in nursing simulation](https://doi.org/10.1186/s40561-026-00434-4) — DOI: 10.1186/s40561-026-00434-4
-- [School-Level and Demographic Differences in the Use of Artificial Intelligence Among Hungarian Elementary and High School Students](https://doi.org/10.3390/educsci16020240) — DOI: 10.3390/educsci16020240
-- [Preparing educators for the AI-enhanced future: Insights from a teacher professional development for K-12 education in Singapore](https://doi.org/10.58459/rptel.2026.21041) — DOI: 10.58459/rptel.2026.21041
 - [Discovering the links between real-world activities and previous course contents: the potential of information retrieval using large language models](https://doi.org/10.58459/rptel.2026.21039) — DOI: 10.58459/rptel.2026.21039
-- [The effectiveness of mobile—AI applications in enhancing English reading skills: an experimental study among Jordanian primary school students](https://doi.org/10.3389/feduc.2025.1718822) — DOI: 10.3389/feduc.2025.1718822
 - [Student elective course selection patterns and satisfaction determinants identified through educational data mining](https://doi.org/10.1038/s41598-026-37712-7) — DOI: 10.1038/s41598-026-37712-7
 - [Intelligent chatbot–supported collaborative learning: Impact on student engagement and English speaking skills](https://doi.org/10.1017/s0958344025100451) — DOI: 10.1017/s0958344025100451
 - [Application of artificial intelligence to measure attention levels in university students](https://doi.org/10.3389/feduc.2026.1753873) — DOI: 10.3389/feduc.2026.1753873

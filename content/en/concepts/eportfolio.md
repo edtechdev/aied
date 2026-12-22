@@ -1,7 +1,7 @@
 ---
 title: E-Portfolio
 created: "2026-08-20T09:00:00-04:00"
-updated: "2026-12-15T07:57:47-05:00"
+updated: "2026-12-21T19:00:02-05:00"
 type: concept
 pedagogy: [student-engagement]
 technology: [generative-ai]
@@ -11,11 +11,15 @@ level: [higher ed]
 confidence: high
 reviewed_by: [editor]
 connected_concepts: [assessment, authentic-assessment, formative-assessment, feedback, feedback-literacy, generative-ai, self-regulated-learning, metacognition, student-engagement, language-learning, higher-ed, reflection]
-connected_articles: [ni-lam-multiliteracies-ai-portfolio-2026, sutama-chatgpt-eportfolio-speaking-2026, responsible-assessment-ai-era-stanford-2026, zhan-boud-du-authentic-assessment-scoping-review-2025, beyond-detection-authentic-assessment-ai-2025, elsayed-pedagogical-symbiosis-posthuman-learner, pbl-structural-conditions-ai-2026, learn-framework-responsible-genai-pbl-2026]
+connected_articles: [ni-lam-multiliteracies-ai-portfolio-2026, sutama-chatgpt-eportfolio-speaking-2026, responsible-assessment-ai-era-stanford-2026, zhan-boud-du-authentic-assessment-scoping-review-2025, beyond-detection-authentic-assessment-ai-2025, elsayed-pedagogical-symbiosis-posthuman-learner, pbl-structural-conditions-ai-2026, learn-framework-responsible-genai-pbl-2026, portuguez-castro-genai-supported-portfolio-assessment-complex-2026]
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1214
     role: revision
     date: "2026-12-15"
+    agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: revision
+    date: "2026-12-21"
     agent: hermes-agent
 ---
 
@@ -33,6 +37,8 @@ ai_assist:
 E-portfolios are a form of [[authentic-assessment|authentic assessment]] and [[formative-assessment|formative assessment]]: they assemble student work over time, often with reflective commentary, into a body of evidence that can be assessed holistically. Their strength is that they surface the learning *process* — drafts, revisions, feedback, and [[reflection|self-reflection]] — which is exactly what AI cannot easily fabricate and what assessors need to evaluate genuine learning. This makes portfolios a leading candidate for assessment redesign in the generative AI era.
 
 ## E-portfolios in the AI era
+
+A rubric-configured GPT agent can track instructor rankings of complex thinking in student portfolios, though agreement varies by skill. [[portuguez-castro-genai-supported-portfolio-assessment-complex-2026|Portuguez-Castro and Castillo-Martínez (2026)]] analyzed 120 eportfolios from 17 cohorts at a graduate business school in Peru and compared instructor and AI ratings in a 12-portfolio pilot. The agent used eComplex rubric criteria operationalized through prompt engineering rather than automated grading. Exact agreement was strongest for critical and systemic thinking and weakest for scientific thinking; the portfolio captured reflective and ethical reasoning more fully than hypothesis testing. The pilot is small and single-program.
 
 The research shows e-portfolios are increasingly central to productive AI integration and assessment redesign.
 
