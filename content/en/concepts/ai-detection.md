@@ -2,7 +2,8 @@
 connected_resources: [process-feedback]
 title: AI Detection
 created: "2026-05-29T10:44:35-04:00"
-updated: "2026-12-22T09:25:00-05:00"
+updated: "2026-12-22T10:01:00-05:00"
+connected_podcasts: [the-red-flag-mirage]
 type: concept
 foundations: [ai-literacy, cognitive-offloading]
 technology: [generative-ai, llm]
@@ -36,14 +37,6 @@ ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
     role: revision
     date: "2026-12-21"
-    agent: hermes-agent
-  - model: deepseek/deepseek-v4.1-flash-1214
-    role: revision
-    date: "2026-12-22"
-    agent: hermes-agent
-  - model: deepseek/deepseek-v4.1-flash-1214
-    role: revision
-    date: "2026-12-22"
     agent: hermes-agent
   - model: deepseek/deepseek-v4.1-flash-1214
     role: revision
