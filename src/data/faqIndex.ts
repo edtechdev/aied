@@ -123,11 +123,11 @@ export const faqIndex: FaqEntry[] = [
   { slug: 'ai-grading-fairness-reliability', categories: ['assessment'] },
   { slug: 'check-ai-generated-question-quality', categories: ['assessment'] },
   { slug: 'ai-feedback-at-scale', categories: ['assessment', 'course-design'] },
-  { slug: 'reduce-ai-cheating', categories: ['assessment'] },
+  { slug: 'reduce-ai-cheating', categories: ['essentials', 'assessment'] },
   { slug: 'should-we-use-ai-detectors', categories: ['assessment', 'policy'] },
   { slug: 'writing-instruction-ai-best-practices', categories: ['assessment', 'course-design'] },
 
-  { slug: 'does-ai-help-students-learn', categories: ['student-learning'] },
+  { slug: 'does-ai-help-students-learn', categories: ['essentials', 'student-learning'] },
   { slug: 'how-ai-impacts-students', categories: ['student-learning'] },
   { slug: 'reducing-over-reliance', categories: ['student-learning', 'course-design'] },
   { slug: 'why-motivated-students-use-ai-shortcuts', categories: ['student-learning', 'course-design'] },

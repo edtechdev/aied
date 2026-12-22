@@ -3,7 +3,7 @@ title: "What Is the Evidence Against Using AI Detectors in Education?"
 created: "2026-12-22T08:49:00-05:00"
 updated: "2026-12-22T10:39:00-05:00"
 type: faq
-weight: 115
+weight: 89
 connected_podcasts: [why-universities-must-abandon-ai-detectors]
 connected_videos: [stop-using-ai-detectors, why-education-cannot-depend-on-ai-detectors]
 connected_faqs: [should-we-use-ai-detectors, reduce-ai-cheating, redesign-assessment-ai-era, course-ai-policy, institutional-ai-policy, addressing-common-misconceptions-ai-education, ai-disabled-neurodivergent-learners, ai-multilingual-learners, ai-monitoring-student-data, what-not-to-do-ai-education]
