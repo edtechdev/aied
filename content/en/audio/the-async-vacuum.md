@@ -1,7 +1,7 @@
 ---
 title: "The Async Vacuum: Why AI Breaks Online Learning and How to Rebuild It"
 created: "2026-12-19T10:51:21-05:00"
-updated: "2026-12-19T10:51:21-05:00"
+updated: "2026-12-22T09:25:00-05:00"
 episode: 21
 summary: "An asynchronous course has no room to walk into, so the submission becomes the only evidence of learning, and generative AI makes that evidence cheap to produce. The hosts trace the false-positive record of AI detectors, the Vanderbilt case and the bias of human judgment, then walk through the redesign: process-based assessment, assessment twins, asynchronous oral exams, AI-run vivas, the effortless trap and the placement sequence, instructor timing, and early-warning analytics that flag students a week before a deadline."
 status: published
@@ -10,7 +10,7 @@ duration: 1556
 audio_bytes: 18669747
 transcript_file: "aied-audio-21-the-async-vacuum.txt"
 transcript_bytes: 26725
-concepts: [online-teaching-and-learning, assessment-validity, ai-detection, academic-integrity, metacognition, process-oriented-assessment]
+concepts: [online-teaching-and-learning, assessment-validity, academic-integrity, metacognition, process-oriented-assessment]
 faqs: [asynchronous-online-courses-ai, redesign-assessment-ai-era, should-we-use-ai-detectors]
 ---
 
