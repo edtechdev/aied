@@ -7,7 +7,7 @@
 > **Scope of this file:** it lists work in progress only — articles whose full text is still being sought, and pages waiting on a source before their practice and limitations sections can be written. Candidates appear here only while they are being pursued, and no outcome is recorded; items judged unsuitable for the knowledge base are tracked outside this repository.
 
 **Last updated:** 2026-12-20
-**Total backlog:** 7 articles awaiting a full text · 46 candidates ranked for a later run · 52 truncated source texts awaiting PDFs · 19 pages awaiting a full text before their practice and limitations sections can be written
+**Total backlog:** 7 articles awaiting a full text · 36 candidates ranked for a later run · 52 truncated source texts awaiting PDFs · 19 pages awaiting a full text before their practice and limitations sections can be written
 
 ## Awaiting full text
 
@@ -56,29 +56,17 @@ pages still need a PDF supplied. They are left intact rather than being declined
 
 In-scope candidates from the 2026-12-18..21 scan ranked worth ingesting but beyond the six-article cap; full texts are retrievable.
 
-- [From Correlation to Causation in Educational Data Analysis: What Each Step Can and Cannot Tell Us](https://arxiv.org/abs/2612.30833)
-- [Auditing Mathematics Curriculum for AI-Era Scientific Practices: A Generative-AI-Assisted Framework](https://arxiv.org/abs/2612.30135)
 
 ## Ranked for a later run — 2026-12-20 (open-access scan)
 
-Open-access candidates from the 2026-12-20 scan, screened against the wiki and the existing backlog. All 53 candidates are queued here; no per-run cap limits how many may be added to the backlog.
+Open-access candidates from the 2026-12-20 scan, screened against the wiki and the existing backlog. All 46 candidates are queued here; no per-run cap limits how many may be added to the backlog.
 
 - [Emotion-related responses in VR classroom simulations: An AI-based analysis of preservice teachers’ conflict management](https://doi.org/10.1007/s10639-026-14140-8) — DOI: 10.1007/s10639-026-14140-8
-- [Beyond AI Literacy: Exploring Pre-Service Teachers’ Pedagogical and Ethical Reasoning in Generative AI Integration in Education](https://doi.org/10.1177/07356331261479569) — DOI: 10.1177/07356331261479569
-- [Reimagining teaching and curriculum in the age of AI: A multi-layer stewardship model for management education](https://doi.org/10.1080/14703297.2026.2709762) — DOI: 10.1080/14703297.2026.2709762
-- [AI-Assisted Analysis of PowerPoint Slides: A Methodological Approach to Decolonising Business Education](https://doi.org/10.1177/07356331261468611) — DOI: 10.1177/07356331261468611
 - [Development and Validation of AI Acceptance Scale (AI-AS) for Learners in Higher Education](https://doi.org/10.1007/s11528-026-01209-x) — DOI: 10.1007/s11528-026-01209-x
-- [Role of Ethical Principles and AI Characteristics in Shaping Generative AI Use in Higher Education and Its Impact on Academic Performance](https://doi.org/10.1177/07356331261463140) — DOI: 10.1177/07356331261463140
-- [Revisiting the Ethical Boundaries and Disclosure Practices of AI-infused Academic Writing: a Scopus-based Bibliometric Analysis](https://doi.org/10.1007/s10805-026-09753-0) — DOI: 10.1007/s10805-026-09753-0
 - [Redefining and measuring student agency in AI-assisted learning: Development and validation of the agentic engagement with AI (AE-AI) scale](https://doi.org/10.1016/j.compedu.2026.105687) — DOI: 10.1016/j.compedu.2026.105687
 - [Dose-response patterns in mathematics intervention for at-risk K–3 learners: implications for progress monitoring](https://doi.org/10.1007/s44436-026-00036-4) — DOI: 10.1007/s44436-026-00036-4
-- [Artificial intelligence as a catalyst for transformation: EFL learners’ perceptions of AI-powered language tools in delivering effective oral and written corrective feedback](https://doi.org/10.58459/rptel.2027.22014) — DOI: 10.58459/rptel.2027.22014
 - [The Impact of Generative Artificial Intelligence on Academic Development of Chinese Students in Humanities and Social Sciences](https://doi.org/10.3390/educsci16060814) — DOI: 10.3390/educsci16060814
-- [Generative
-                    AI
-                    for Collaborative Learning: Fostering Critical Thinking in Teacher Education](https://doi.org/10.1002/jcal.70256) — DOI: 10.1002/jcal.70256
 - [Can asynchronous learning modules about generative AI increase students’ knowledge, skills, and self-efficacy for genAI?](https://doi.org/10.1016/j.compedu.2026.105640) — DOI: 10.1016/j.compedu.2026.105640
-- [Robot-assisted speaking practice (RASP): Learner affection, engagement, outcomes, and their interplay](https://doi.org/10.1016/j.compedu.2026.105635) — DOI: 10.1016/j.compedu.2026.105635
 - [When machines join the moral circle: The persona effect of generative
                     AI
                     agents in collaborative reasoning](https://doi.org/10.1111/bjet.70067) — DOI: 10.1111/bjet.70067

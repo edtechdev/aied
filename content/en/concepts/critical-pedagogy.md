@@ -1,7 +1,7 @@
 ---
 title: Critical Pedagogy
 created: "2026-08-16T09:22:41-04:00"
-updated: "2026-12-15T17:05:00-05:00"
+updated: "2026-12-21T22:46:49-05:00"
 connected_podcasts: [learnification-trap]
 connected_videos: [critiques-of-ai-in-education]
 type: concept
@@ -12,11 +12,15 @@ confidence: high
 connected_resources: [pressing-prompts]
 reviewed_by: [editor]
 connected_concepts: [critical-thinking, ai-literacy, equity-in-ai-education, culturally-relevant-pedagogy, reducing-ai-misuse, agency, ethics, teacher-role, social-emotional-learning, ai-education, pedagogy, critiques-of-ai-in-education, critical-ai-literacy]
-connected_articles: [kasa-malksoo-ai-human-rights-education-2026, burriss-multimodal-composition-critical-ai-literacy-2026, mcinnes-salvaging-constructive-alignment-genai-2026, benali-genai-academic-writing-2026, avraamidou-ai-colonization-science-education, li-mroziak-reorienting-critical-ai-literacy, ojeda-ramirez-community-based-ai-learning, raffaghelli-situated-ai-ethics-2026, voicu-ai-interpretive-cognition-ssh-2026, mechanical-compliance-human-flourishing-ai-literacy-2026, alsuhaymi-sustainable-education-ai-digitalization-2026, emancipatory-ai-learner-flourishing-2026, miles-prompt-literacy-human-centered-genai-framework-2026, beyond-the-algorithm-academic-developers-digital-mediators-2026, ayres-critical-ai-literacies-media-literacy-2026]
+connected_articles: [kasa-malksoo-ai-human-rights-education-2026, burriss-multimodal-composition-critical-ai-literacy-2026, mcinnes-salvaging-constructive-alignment-genai-2026, benali-genai-academic-writing-2026, avraamidou-ai-colonization-science-education, li-mroziak-reorienting-critical-ai-literacy, ojeda-ramirez-community-based-ai-learning, raffaghelli-situated-ai-ethics-2026, voicu-ai-interpretive-cognition-ssh-2026, mechanical-compliance-human-flourishing-ai-literacy-2026, alsuhaymi-sustainable-education-ai-digitalization-2026, emancipatory-ai-learner-flourishing-2026, miles-prompt-literacy-human-centered-genai-framework-2026, beyond-the-algorithm-academic-developers-digital-mediators-2026, ayres-critical-ai-literacies-media-literacy-2026, groves-assisted-analysis-powerpoint-slides-methodological-2026]
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1214
     role: revision
     date: "2026-12-15"
+    agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: revision
+    date: "2026-12-21"
     agent: hermes-agent
 ---
 
@@ -36,6 +40,8 @@ ai_assist:
 Critical pedagogy is distinct from [[critical-thinking|critical thinking]]. Critical thinking is a cognitive skill — evaluating arguments, questioning assumptions, and reasoning carefully — that can be practiced within almost any framework. Critical pedagogy, by contrast, is a *political and [[ethics|ethical]] stance* that connects those skills to questions of power, justice, [[equity-in-ai-education|equity]], and social transformation. They are related but distinct concepts: critical thinking asks "is this reasoning sound?", while critical pedagogy asks "who does this education serve, and whose knowledge counts?".
 
 ## Critical pedagogy and AI in education
+
+AI-assisted audit of MBA lecture slides found seven colonial markers, from language and terminology to case study and example bias, and showed that AI themes converged substantially with expert readings while educators supplied context the model missed. [[groves-assisted-analysis-powerpoint-slides-methodological-2026|Groves et al. (2026)]] ran a sequential three-stage design at one UK university, where eight educators analyzed two slide repositories alongside generative AI models; the workflow moved from a fragile low-code prototype to a LangChain-Python pipeline with optical character recognition. Two program leads called the reports accessible. One institution and two repositories bound the claim.
 
 [[ai-education|AI in education]] raises sharp questions for critical pedagogy, and several strands of work address them:
 

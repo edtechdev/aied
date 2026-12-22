@@ -1,7 +1,7 @@
 ---
 title: Business Education
 created: "2026-08-20T09:05:00-04:00"
-updated: "2026-12-15T07:57:47-05:00"
+updated: "2026-12-21T22:46:49-05:00"
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
     role: revision
@@ -15,6 +15,10 @@ ai_assist:
     role: revision
     date: "2026-12-15"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: revision
+    date: "2026-12-21"
+    agent: hermes-agent
 type: concept
 foundations: [ai-education, curriculum-design]
 technology: [generative-ai]
@@ -23,7 +27,7 @@ level: [higher ed]
 confidence: high
 reviewed_by: [editor]
 connected_concepts: [ai-education, discipline-specific-aied, generative-ai, ai-literacy, case-based-learning, curriculum-design, assessment, ethics, academic-integrity, technology-acceptance-model, teacher-role, higher-ed, stem-education]
-connected_articles: [heron-meekins-phronesis-hermeneutic-business-ai-2026, ai-decision-checkpoints-bpm-education-2026, csaszar-ai-management-education-2026, ilieva-agentic-genai-higher-education-2026, drummond-genai-business-schools-framework-2026, espino-ai-business-education-review-2026, zhou-constructive-alignment-genai-business-2026, rook-plumb-genai-curricula-student-insights-2026, alrahmi-org-drivers-ai-adoption-he-2026, conversational-agents-business-simulation-gaming-2026, mesny-innovative-assessment-grading-management-2026, automated-scoring-marketing-posts-agreement-2026, shi-genai-experiential-learning-management-education-2026, alam-process-oriented-collaborative-essays-2026, thoeni-ai-chatbots-higher-education-expectations-evidence-2026, rodriguez-longarela-genai-unsupervised-assessment-finance-2026, alrashed-socio-technical-educational-excellence-validation-2026]
+connected_articles: [heron-meekins-phronesis-hermeneutic-business-ai-2026, ai-decision-checkpoints-bpm-education-2026, csaszar-ai-management-education-2026, ilieva-agentic-genai-higher-education-2026, drummond-genai-business-schools-framework-2026, espino-ai-business-education-review-2026, zhou-constructive-alignment-genai-business-2026, rook-plumb-genai-curricula-student-insights-2026, alrahmi-org-drivers-ai-adoption-he-2026, conversational-agents-business-simulation-gaming-2026, mesny-innovative-assessment-grading-management-2026, automated-scoring-marketing-posts-agreement-2026, shi-genai-experiential-learning-management-education-2026, alam-process-oriented-collaborative-essays-2026, thoeni-ai-chatbots-higher-education-expectations-evidence-2026, rodriguez-longarela-genai-unsupervised-assessment-finance-2026, alrashed-socio-technical-educational-excellence-validation-2026, puri-reimagining-teaching-curriculum-age-multi-2026]
 ---
 
 > **AI in business education** — the application of artificial intelligence to the teaching and learning of business, economics, and management, and the preparation of students for a GenAI-integrated workplace. Business schools face a double imperative: integrating AI *into* the curriculum as a subject and [[pedagogy|pedagogical]] tool, while also preparing students to *use* generative AI responsibly and effectively in professional practice.
@@ -66,6 +70,8 @@ AI in business education is a growing [[discipline-specific-aied|discipline-spec
 - **Accounting education has its own adoption curve, measured against practice.** Among 345 Kuwaiti [[stakeholders|stakeholders]], audit practitioners rated graduates' technical competency well below the way accounting educators rated it (d = 0.91). Students also reported far less confidence in their own AI readiness than their instructors did (2.78 against 3.42). A structural model on the same 2021 survey found AI's link to perceived educational quality ran through institutional technological readiness rather than directly ([[alrashed-socio-technical-educational-excellence-validation-2026|Alrashed & Alrashed, 2026]]). The 31.4 percent assessment-accuracy figure it reports for Jidoka-style quality gates comes from the model, not a controlled comparison.
 
 ## Economics and management education
+
+Management education can treat generative AI as a socio-technical actor whose risks are governed across infrastructure, classroom and program, rather than as a classroom tool. [[puri-reimagining-teaching-curriculum-age-multi-2026|Puri et al. (2026)]] pair Actor-Network Theory with critical pedagogy to argue that prompts, rubrics, platform defaults and procurement contracts redistribute agency, and propose five testable propositions plus levers such as process-evidence assessment, discrepancy memos and diversity-aware recommenders. The paper is conceptual and the propositions remain untested.
 
 AI in business education spans **economics** and **management** as core disciplines. Research focuses on the pedagogical and curriculum dimensions (how AI is taught and used in business programs) and the professional-readiness dimension (preparing students for AI-integrated workplaces). Key themes include [[ai-literacy|AI literacy]], [[generative-ai|generative AI]] application across business functions, [[ethics|ethical]] and [[academic-integrity|integrity]] considerations, and [[curriculum-design|curriculum]] and [[assessment|assessment]] redesign to reflect AI-integrated professional practice.
 

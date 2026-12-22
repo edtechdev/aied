@@ -1,7 +1,7 @@
 ---
 title: AI Use and Disclosure Statements
 created: "2026-08-27T11:17:52-04:00"
-updated: "2026-12-21T10:51:52-05:00"
+updated: "2026-12-21T22:46:49-05:00"
 type: concept
 technology: [generative-ai]
 assessment: [assessment, academic-integrity]
@@ -12,7 +12,7 @@ confidence: high
 institutions: [educational-policy-ai]
 reviewed_by: [editor]
 connected_concepts: [academic-integrity, ethics, trust, trust-calibration, governance, educational-policy-ai, assessment, authentic-assessment, ai-literacy, self-regulated-learning, help-seeking, equity-in-ai-education, generative-ai, higher-ed, ai-misuse-learning-harm, ai-detection, parents-and-families, social-norms-ai-use]
-connected_articles: [liu-genai-truthful-declaration-tpb-deterrence-2026, wu-lam-genai-writing-assessment-professors-2026, kirsanov-beyond-detection-ai-online-assessments-2026, chang-should-i-tell-my-teacher-ai-disclosure-2026, vetter-hidden-cost-disclosure-genai-2026, gonsalves-student-non-compliance-ai-declarations-2025, teichmann-detecting-undetectable-misconduct-2026, mohamed-temimi-assessment-imperfect-information-disclosure-2026, student-perspectives-ai-writing-grading-2026, qian-governing-genai-higher-ed-policy-2026, gutowski-hurley-genai-policy-legal-education-2025, ai-written-admissions-essays-penalized-2026, obhdp-ai-disclosure-erodes-trust-2025, authorial-warrant-ai-supported-scholarship-2026, fu-ai-label-authenticity-trust-generated-videos-2026, benmessaoud-genai-course-materials-faculty-2026, ai-declarations-education-scoping-2026, yan-tacit-regulation-ai-peer-personas-2027, tyskbo-genai-declarations-authorship-2026, slimi-impact-authorship-pedagogy-integrity-2023-2026]
+connected_articles: [liu-genai-truthful-declaration-tpb-deterrence-2026, wu-lam-genai-writing-assessment-professors-2026, kirsanov-beyond-detection-ai-online-assessments-2026, chang-should-i-tell-my-teacher-ai-disclosure-2026, vetter-hidden-cost-disclosure-genai-2026, gonsalves-student-non-compliance-ai-declarations-2025, teichmann-detecting-undetectable-misconduct-2026, mohamed-temimi-assessment-imperfect-information-disclosure-2026, student-perspectives-ai-writing-grading-2026, qian-governing-genai-higher-ed-policy-2026, gutowski-hurley-genai-policy-legal-education-2025, ai-written-admissions-essays-penalized-2026, obhdp-ai-disclosure-erodes-trust-2025, authorial-warrant-ai-supported-scholarship-2026, fu-ai-label-authenticity-trust-generated-videos-2026, benmessaoud-genai-course-materials-faculty-2026, ai-declarations-education-scoping-2026, yan-tacit-regulation-ai-peer-personas-2027, tyskbo-genai-declarations-authorship-2026, slimi-impact-authorship-pedagogy-integrity-2023-2026, wahyuni-revisiting-ethical-boundaries-disclosure-practices-2026]
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1214
     role: revision
@@ -23,6 +23,10 @@ ai_assist:
     date: "2026-12-20"
     agent: hermes-agent
   - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-21"
+    agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1017
     role: revision
     date: "2026-12-21"
     agent: hermes-agent
@@ -54,6 +58,8 @@ Disclosure is the mechanism that makes AI-assisted work *visible* and therefore 
 A different axis comes from language [[teacher-education|teacher education]], where the question is not whether use is declared but whether generated form was made available for examination. Tafazoli and Stockwell (2026) distinguish public generativity, in which a contribution stays visible and open to revision, from hidden generativity, in which generated form silently substitutes for consequential learner reasoning without accountable disclosure ([[tafazoli-humanising-genai-language-teacher-education-2026|Tafazoli & Stockwell, 2026]]). They separate this from privacy and permission on purpose: private drafting can be developmental, and a classroom can host hidden generativity when output is accepted without interrogation. Read this way, a declaration is evidence of accountability rather than the accountability itself.
 
 ## What the research shows
+
+A bibliometric map of 267 papers on AI-infused academic writing moves from technical exploration to ethical reflection, clustering around writing technology, self-regulated drafting and normative questions of disclosure and academic integrity. [[wahyuni-revisiting-ethical-boundaries-disclosure-practices-2026|Wahyuni et al. (2026)]] narrowed an initial extract through PRISMA screening and analyzed it with Biblioshiny and VOSviewer. Authors from China, the United States and Indonesia dominate the record. Because clusters come from author keywords, the map shows how researchers label their work, not what studies found.
 
 - **Value and under-reporting coexist.** In a La Trobe survey, 64% of 50 respondents saw value in declaring AI use and 60% of 55 said it prompted [[reflection|reflection]], yet 38% of 50 admitted under-reporting it ([[ai-declarations-education-scoping-2026|Bellamy, Ross & Harris, 2026]]).
 - **Disclosure is rare and anxiety-driven.** Across studies, most students do not disclose AI use to instructors. [[kirsanov-beyond-detection-ai-online-assessments-2026|Kirsanov et al. (2026)]] found only ~34% of economics students admitted AI use and disclosure was rarer, driven by "penalty anxiety." [[vetter-hidden-cost-disclosure-genai-2026|Vetter et al. (2026)]] found 66% of students never or rarely disclosed, with fear of academic penalty the top reason. [[gonsalves-student-non-compliance-ai-declarations-2025|Gonsalves (2025)]] documented **74% non-compliance** with a mandatory declaration at King's [[business-education|Business School]].

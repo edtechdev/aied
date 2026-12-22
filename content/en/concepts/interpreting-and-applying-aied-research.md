@@ -1,7 +1,7 @@
 ---
 title: Interpreting and Applying AIEd Research
 created: "2026-09-19T05:41:27-04:00"
-updated: "2026-12-15T07:57:47-05:00"
+updated: "2026-12-21T22:46:49-05:00"
 type: concept
 connected_podcasts: [performance-illusion]
 connected_videos: [applying-aied-research]
@@ -17,11 +17,15 @@ connected_faqs: [reporting-interpreting-aied-research, research-gaps-aied, how-c
 connected_resources: [meet2learn]
 reviewed_by: [editor]
 connected_concepts: [limitations-in-aied-research, learning-design, ai-ed-evaluation, educational-measurement, assessment-validity, self-report-measures, learning-gains, differential-effects-across-learner-groups, research-methods-aied, ai-assisted-educational-research, meta-analysis-systematic-review, quantitative-research, benchmark, rct, intelligent-tutoring, cognitive-offloading, ai-use-disclosure, theory-development-aied]
-connected_articles: [oneill-presumed-effective-meta-analysis-2026, bartos-ai-learning-meta-meta-analysis-2026, weidlich-chatgpt-effect-search-cause-2025, ai-supported-instruction-stem-meta-analysis-2026, know-when-to-trust-ai-scoring-reliability-2026, verification-quality-reliance-calibration-genai-2026, citation-errors-hallucinations-computing-education-2026, stanford-evidence-base-ai-k12-2026, ai-tutoring-micro-rct-gcse-science-2026, chick-faculty-development-ethical-ai-2026, ai-tutoring-quality-k12-methodologies-2026, ai-assisted-assessment-instruction-higher-ed-2026, instruction-partners-ai-in-action-learning-tour-2026, ai-higher-ed-service-delivery-systematic-review-2026]
+connected_articles: [oneill-presumed-effective-meta-analysis-2026, bartos-ai-learning-meta-meta-analysis-2026, weidlich-chatgpt-effect-search-cause-2025, ai-supported-instruction-stem-meta-analysis-2026, know-when-to-trust-ai-scoring-reliability-2026, verification-quality-reliance-calibration-genai-2026, citation-errors-hallucinations-computing-education-2026, stanford-evidence-base-ai-k12-2026, ai-tutoring-micro-rct-gcse-science-2026, chick-faculty-development-ethical-ai-2026, ai-tutoring-quality-k12-methodologies-2026, ai-assisted-assessment-instruction-higher-ed-2026, instruction-partners-ai-in-action-learning-tour-2026, ai-higher-ed-service-delivery-systematic-review-2026, dong-correlation-causation-educational-data-analysis-2026]
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1214
     role: revision
     date: "2026-12-15"
+    agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: revision
+    date: "2026-12-21"
     agent: hermes-agent
 ---
 
@@ -49,6 +53,8 @@ Two habits make the difference, and neither needs research training.
 What follows is also not a replacement for its neighbours. [[research-methods-aied|Research Methods in AI in Education]] covers how designs are built, [[limitations-in-aied-research|Limitations in AIEd Research]] catalogues the literature's recurring weaknesses, [[ai-ed-evaluation|AIED Evaluation]] covers how systems and outputs are evaluated, and [[differential-effects-across-learner-groups|Differential Effects Across Learner Groups]] covers who a finding does and does not include.
 
 ## Four questions that settle most claims
+
+A correlation, an adjusted association and a causal effect are separate quantities, and a regression table alone cannot show which one a study has. [[dong-correlation-causation-educational-data-analysis-2026|Dong (2026)]] derives closed-form targets for the three and uses simulations to show linear adjustment leaving curvature-driven bias, then replaces the line with cross-fitted double machine learning. A second simulation shows three temporal orderings sharing one joint distribution but implying different effects. The tutorial supplies a reporting checklist.
 
 Ask these before you spend time, money, or a semester on something.
 
