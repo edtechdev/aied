@@ -1,7 +1,7 @@
 ---
 title: Knowledge Graph
 created: "2026-08-09T16:55:17-04:00"
-updated: "2026-12-16T17:44:59-05:00"
+updated: "2026-12-21T19:55:58-05:00"
 connected_resources: [context-aideatext]
 type: concept
 foundations: [ai-education, curriculum-design]
@@ -9,7 +9,7 @@ technology: [generative-ai, intelligent-tutoring, knowledge-tracing, learning-an
 confidence: high
 reviewed_by: [editor]
 connected_concepts: [adaptive-learning, knowledge-tracing, intelligent-tutoring, cognitive-diagnosis, student-modeling, learning-analytics, curriculum-design, learning-design, generative-ai, llm, rag, agentic-ai, ai-technologies, recommender-systems-and-learning-paths]
-connected_articles: [incipit-axiom-grounded-scaffolding-literary-creation-2026, ontology-layered-hybrid-knowledge-model-personalized-elearning-2026, learnity-graphs-lifelong-learning-framework-2026, veriforge-narrative-drafting-scaffolding-2026, quantum-education-its, multimodal-knowledge-graph-educational-reasoning, coursegraph-cs-course-comparison-2026, proprl-prerequisite-relation-learning, knowledge-gap-detection-ai-tas, visual-query-tracer-declarative-logic-learning, fair-explainable-edu-recommendations, hybrid-cf-kg-recommendation-multimodal-teaching-2026, xie-hillm-cd-2026, graph-its-adaptive-algorithms-2026, cogevol-learning-environment-generation-2026, ai-multifactorial-virology-lab-teaching-2026, segarra-student-misalignment-chatbot-2026]
+connected_articles: [incipit-axiom-grounded-scaffolding-literary-creation-2026, ontology-layered-hybrid-knowledge-model-personalized-elearning-2026, learnity-graphs-lifelong-learning-framework-2026, veriforge-narrative-drafting-scaffolding-2026, quantum-education-its, multimodal-knowledge-graph-educational-reasoning, coursegraph-cs-course-comparison-2026, proprl-prerequisite-relation-learning, knowledge-gap-detection-ai-tas, visual-query-tracer-declarative-logic-learning, fair-explainable-edu-recommendations, hybrid-cf-kg-recommendation-multimodal-teaching-2026, xie-hillm-cd-2026, graph-its-adaptive-algorithms-2026, cogevol-learning-environment-generation-2026, ai-multifactorial-virology-lab-teaching-2026, segarra-student-misalignment-chatbot-2026, ben-chaabene-neuro-symbolic-synergy-education-survey-2026]
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1214
     role: revision
@@ -18,6 +18,10 @@ ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1214
     role: revision
     date: "2026-12-16"
+    agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: revision
+    date: "2026-12-21"
     agent: hermes-agent
 ---
 
@@ -62,6 +66,8 @@ Knowledge graphs are a recurring structural mechanism across AIED [[research-met
 Recent research explores using [[llm|LLMs]] to automatically construct knowledge graphs from educational content. The [[xie-hillm-cd-2026|HiLLM-CD]] framework uses multi-agent LLM pipelines to generate exercise-concept links and hierarchical concept trees, reducing reliance on expert annotation. This connects to broader [[generative-ai|generative AI]] applications in curriculum design and automated content organization, and to [[rag|RAG]] (retrieval-augmented generation), where graph-structured knowledge can improve retrieval quality over flat similarity search.
 
 ## Relationship to other concepts
+
+Combining LLMs with knowledge graphs and affective computing is proposed as a route to tutors that are both explainable and emotionally attentive. [[ben-chaabene-neuro-symbolic-synergy-education-survey-2026|Ben Chaabene and Hammami (2026)]] reviewed 89 studies across technological synergy, evaluation metrics and gaps in equity and explainability, concluding that hybrid systems improve interpretability, engagement and personalization while lacking metacognitive modeling and standardized affective benchmarks. They propose three composite metrics and recommend privacy-preserving federated training plus shared governance standards. The review illustrates metrics with worked examples rather than validated learning outcomes.
 
 Knowledge graphs connect to [[learning-design|learning design]] (defining what to teach), [[curriculum-design|curriculum design]] (how to sequence it), and [[learning-analytics|learning analytics]] (extracting insights from student interaction data). They are foundational to [[intelligent-tutoring|intelligent tutoring]] systems that need structured representations of educational domains. As AI agents become more common in education, knowledge graphs provide the domain structure that [[agentic-ai|agentic systems]] reason over — a pattern seen in [[quantum-education-its|ITAS]] and knowledge-gap-detection teaching assistants.
 

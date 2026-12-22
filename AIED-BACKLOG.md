@@ -7,7 +7,7 @@
 > **Scope of this file:** it lists work in progress only — articles whose full text is still being sought, and pages waiting on a source before their practice and limitations sections can be written. Candidates appear here only while they are being pursued, and no outcome is recorded; items judged unsuitable for the knowledge base are tracked outside this repository.
 
 **Last updated:** 2026-12-20
-**Total backlog:** 7 articles awaiting a full text · 96 candidates ranked for a later run · 52 truncated source texts awaiting PDFs · 19 pages awaiting a full text before their practice and limitations sections can be written
+**Total backlog:** 7 articles awaiting a full text · 86 candidates ranked for a later run · 52 truncated source texts awaiting PDFs · 19 pages awaiting a full text before their practice and limitations sections can be written
 
 ## Awaiting full text
 
@@ -61,7 +61,7 @@ In-scope candidates from the 2026-12-18..21 scan ranked worth ingesting but beyo
 
 ## Ranked for a later run — 2026-12-20 (open-access scan)
 
-Open-access candidates from the 2026-12-20 scan, screened against the wiki and the existing backlog. All 103 candidates are queued here; no per-run cap limits how many may be added to the backlog.
+Open-access candidates from the 2026-12-20 scan, screened against the wiki and the existing backlog. All 93 candidates are queued here; no per-run cap limits how many may be added to the backlog.
 
 - [Emotion-related responses in VR classroom simulations: An AI-based analysis of preservice teachers’ conflict management](https://doi.org/10.1007/s10639-026-14140-8) — DOI: 10.1007/s10639-026-14140-8
 - [Beyond AI Literacy: Exploring Pre-Service Teachers’ Pedagogical and Ethical Reasoning in Generative AI Integration in Education](https://doi.org/10.1177/07356331261479569) — DOI: 10.1177/07356331261479569
@@ -93,16 +93,6 @@ Open-access candidates from the 2026-12-20 scan, screened against the wiki and t
 - [Can Generative
                     AI
                     support the learning agency of students with disability? A case study of an Australian secondary school](https://doi.org/10.1111/bjet.70048) — DOI: 10.1111/bjet.70048
-- [Does AI increase cognitive abilities, decrease them, or a little bit of each? And what are its implications for identification and development of the gifted?](https://doi.org/10.3389/feduc.2026.1759062) — DOI: 10.3389/feduc.2026.1759062
-- [Transforming written assessment design to embrace AI: what needs to be changed to encourage higher-order critical thinking](https://doi.org/10.1007/s10639-025-13870-5) — DOI: 10.1007/s10639-025-13870-5
-- [The use of ChatGPT in university assignments: an analysis based on gender variable](https://doi.org/10.3389/feduc.2025.1738691) — DOI: 10.3389/feduc.2025.1738691
-- [External variables influencing the attitudes of students toward AI acceptance in improving English writing: a systematic review](https://doi.org/10.3389/frai.2025.1719955) — DOI: 10.3389/frai.2025.1719955
-- [What is the impact of GenAI use on teacher expertise and effectiveness? Empirical evidence from two European Universities](https://doi.org/10.1007/s10639-025-13889-8) — DOI: 10.1007/s10639-025-13889-8
-- [Neuro-symbolic synergy in education: a survey of LLM-knowledge graph integration for explainable reasoning and emotion-aware student support](https://doi.org/10.1186/s40561-025-00423-z) — DOI: 10.1186/s40561-025-00423-z
-- [Evaluation of three artificial intelligence chatbots for generating clinical hematology multiple choice questions for medical students](https://doi.org/10.1038/s41598-026-36839-x) — DOI: 10.1038/s41598-026-36839-x
-- [AI-assisted design synthesis and human creativity in engineering education](https://doi.org/10.3389/frai.2026.1714523) — DOI: 10.3389/frai.2026.1714523
-- [Multidimensional determinants of generative AI acceptance in foreign language education](https://doi.org/10.1038/s41598-026-36700-1) — DOI: 10.1038/s41598-026-36700-1
-- [Configurational effects of personal innovativeness, self-efficacy, and perceived risk on AI adoption in media students](https://doi.org/10.1038/s41598-026-36538-7) — DOI: 10.1038/s41598-026-36538-7
 - [Use of AI-assisted writing tools for student self-assessment at school: survey on teachers’ perceptions and practices](https://doi.org/10.3389/feduc.2026.1701597) — DOI: 10.3389/feduc.2026.1701597
 - [AI anxiety and adoption intention in higher education based on an extended TAM-UTAUT and PLS-SEM analysis](https://doi.org/10.1038/s41598-026-35823-9) — DOI: 10.1038/s41598-026-35823-9
 - [Research on middle school teachers’ technostress empowered by artificial intelligence](https://doi.org/10.3389/frai.2025.1732088) — DOI: 10.3389/frai.2025.1732088

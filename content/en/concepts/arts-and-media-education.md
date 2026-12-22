@@ -1,7 +1,7 @@
 ---
 title: Arts and Media Education
 created: "2026-09-16T14:29:36-04:00"
-updated: "2026-12-21T17:17:29-05:00"
+updated: "2026-12-21T19:55:58-05:00"
 type: concept
 foundations: [design-thinking]
 pedagogy: [creativity, embodied-learning, project-based-learning]
@@ -12,7 +12,7 @@ audience: [instructors, learners, instructional designers, curriculum designers]
 level: [higher ed]
 reviewed_by: [editor]
 connected_concepts: [creativity, design-thinking, generative-ai, project-based-learning, embodied-learning, authentic-assessment, ai-literacy, equity-in-ai-education, virtual-and-augmented-reality, discipline-specific-aied, design-education, music-education, humanities-education]
-connected_articles: [project-based-digital-storytelling-art-design-2026, t2i-competence-paradox-2026, luminote-llm-vr-stage-lighting-education-2026, playing-bias-epistemic-games-text-to-image-2026, zhu-creative-agency-trust-genai-art-2026, chasanidou-ai-literacy-steam-review-2026, rustemova-integrating-pre-service-teacher-training-2026, li-factors-influencing-students-intentions-continue-2026]
+connected_articles: [project-based-digital-storytelling-art-design-2026, t2i-competence-paradox-2026, luminote-llm-vr-stage-lighting-education-2026, playing-bias-epistemic-games-text-to-image-2026, zhu-creative-agency-trust-genai-art-2026, chasanidou-ai-literacy-steam-review-2026, rustemova-integrating-pre-service-teacher-training-2026, li-factors-influencing-students-intentions-continue-2026, lan-configurational-effects-personal-innovativeness-self-2026]
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1214
     role: revision
@@ -51,6 +51,8 @@ The boundary between arts as subject and arts as service is also an empirical fi
 [[rustemova-integrating-pre-service-teacher-training-2026|Rustemova et al. (2026)]] press on that boundary from the interpretive side: in a qualitative study of 28 pre-service teachers in Kazakhstan, AI-generated readings of paintings helped students move from naming visual features to explaining composition, color and spatial depth, but added little to culturally grounded and symbolic meaning. The finding gives the field a dimension-specific test for arts learning: the framework and comparison did pedagogical work, while the model's generic account of a Kazakh painting could not supply the cultural knowledge on which interpretation depended.
 
 ## Visual Arts, Image Generation and Digital Media
+
+Media students reach intention to use generative AI through different combinations of innovativeness, self-efficacy and risk perception, not a single net effect. [[lan-configurational-effects-personal-innovativeness-self-2026|Lan et al. (2026)]] surveyed 588 media students in China and combined structural equation modeling with fuzzy-set qualitative comparative analysis. Usefulness and ease of use mediated both traits, risk perceptions including privacy weakened translation into intention, and the configurational analysis identified three routes to high intention. The approach shows why variable-centered models can miss the alternative profiles present in one student population.
 
 Text-to-image tools are the case where the studio's iterative workflow is most directly at stake, and the evidence is not a simple story of gain or loss. [[t2i-competence-paradox-2026|Liu, Meng, and Zhang (2026)]] surveyed 417 art and design students alongside instructor focus groups and interviews. Performance expectancy, social influence, novelty value and creative competence all positively predicted intention to use text-to-image tools, while effort expectancy and facilitating conditions predicted negatively — which they read as shortcut-oriented use in coursework where ease and availability enable quick output rather than sustained engagement. Their competence paradox is the notable result: creative competence supports intention but also predicts more selective, restrained actual use, as students weigh authorship, originality and skill preservation against efficiency. They argue for pedagogy addressing [[ai-literacy|AI literacy]] around creative process, prompt crafting and output evaluation, with studio process and effort as the assessed object.
 
