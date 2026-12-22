@@ -7,14 +7,15 @@ source_updated: "2026-11-13T00:25:09-05:00"
 translation_note: "இந்தப் பக்கம் ஆங்கிலப் பக்கத்தின் இயந்திர மொழிபெயர்ப்பு; தாய்மொழி பேசுபவர்களால் இன்னும் சரிபார்க்கப்படவில்லை."
 weight: 71
 type: faq
-connected_faqs: [checking-whether-educational-ai-works, addressing-common-misconceptions-ai-education, making-ai-better-at-supporting-learning]
+connected_faqs: [checking-whether-educational-ai-works, addressing-common-misconceptions-ai-education, making-ai-better-at-supporting-learning, ai-diagnosing-student-misconceptions, developing-ai-tutor, choosing-and-testing-educational-ai-models]
+connected_resources: [es-llms-toolkit, learnoids]
 foundations: [ai-education, agentic-ai, misconceptions]
 pedagogy: [scaffolding]
-technology: [simulating-students, student-modeling, knowledge-tracing, llm, generative-ai]
-audience: [educational technology developers, software developers, researchers, instructors]
+technology: [simulating-students, student-modeling, knowledge-tracing, llm, generative-ai, simulation]
+audience: [educational technology developers, software developers, researchers, instructors, instructional designers, faculty developers]
 level: [higher ed, k 12]
 confidence: high
-methods: [benchmark]
+methods: [benchmark, ai-ed-evaluation]
 ethics: [pedagogical-safety, trust-calibration]
 contributors: [editor]
 ai_assist:

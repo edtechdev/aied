@@ -4,14 +4,15 @@ created: "2026-11-30T15:47:39-05:00"
 updated: "2026-11-30T15:47:39-05:00"
 weight: 71
 type: faq
-connected_faqs: [checking-whether-educational-ai-works, addressing-common-misconceptions-ai-education, making-ai-better-at-supporting-learning]
+connected_faqs: [checking-whether-educational-ai-works, addressing-common-misconceptions-ai-education, making-ai-better-at-supporting-learning, ai-diagnosing-student-misconceptions, developing-ai-tutor, choosing-and-testing-educational-ai-models]
+connected_resources: [es-llms-toolkit, learnoids]
 foundations: [ai-education, agentic-ai, misconceptions]
 pedagogy: [scaffolding]
-technology: [simulating-students, student-modeling, knowledge-tracing, llm, generative-ai]
-audience: [educational technology developers, software developers, researchers, instructors]
+technology: [simulating-students, student-modeling, knowledge-tracing, llm, generative-ai, simulation]
+audience: [educational technology developers, software developers, researchers, instructors, instructional designers, faculty developers]
 level: [higher ed, k 12]
 confidence: high
-methods: [benchmark]
+methods: [benchmark, ai-ed-evaluation]
 ethics: [pedagogical-safety, trust-calibration]
 contributors: [editor]
 ai_assist:

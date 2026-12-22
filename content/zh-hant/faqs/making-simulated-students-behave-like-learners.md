@@ -8,7 +8,7 @@ translation_note: "此頁面為英文頁面的機器翻譯，尚未經母語者�
 weight: 71
 type: faq
 connected_faqs: [checking-whether-educational-ai-works, addressing-common-misconceptions-ai-education, making-ai-better-at-supporting-learning, ai-diagnosing-student-misconceptions, developing-ai-tutor, choosing-and-testing-educational-ai-models]
-connected_resources: [es-llms-toolkit]
+connected_resources: [es-llms-toolkit, learnoids]
 connected_concepts: [simulating-students, student-modeling, simulation, benchmark]
 connected_podcasts: [the-leaderboard-illusion]
 connected_videos: [ai-tutor-buyers-guide]

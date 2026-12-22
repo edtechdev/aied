@@ -1,7 +1,7 @@
 ---
 title: "How Do We Make a Simulated Student Behave Like a Real Learner?"
 created: "2026-10-02T08:36:18-04:00"
-updated: "2026-12-18T09:55:25-05:00"
+updated: "2026-12-22T11:10:00-05:00"
 connected_podcasts: [the-leaderboard-illusion]
 connected_videos: [ai-tutor-buyers-guide]
 weight: 71
@@ -16,7 +16,7 @@ confidence: high
 methods: [benchmark, ai-ed-evaluation]
 ethics: [pedagogical-safety, trust-calibration]
 connected_concepts: [simulating-students, student-modeling, simulation, benchmark]
-connected_resources: [es-llms-toolkit]
+connected_resources: [es-llms-toolkit, learnoids]
 contributors: [editor]
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash
@@ -39,6 +39,10 @@ ai_assist:
     role: revision
     date: "2026-12-18"
     agent: "Codex"
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-22"
+    agent: hermes-agent
 ---
 
 ## The short version

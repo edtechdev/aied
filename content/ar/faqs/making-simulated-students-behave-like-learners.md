@@ -14,7 +14,7 @@ confidence: high
 methods: [benchmark, ai-ed-evaluation]
 ethics: [pedagogical-safety, trust-calibration]
 connected_concepts: [simulating-students, student-modeling, simulation, benchmark]
-connected_resources: [es-llms-toolkit]
+connected_resources: [es-llms-toolkit, learnoids]
 contributors: [editor]
 translation_of: faqs/making-simulated-students-behave-like-learners
 source_updated: "2026-12-17T11:19:28-05:00"
