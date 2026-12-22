@@ -1,7 +1,7 @@
 ---
 title: Sensor and Gaze Analytics
 created: "2026-11-04T15:58:10-05:00"
-updated: "2026-12-21T19:11:39-05:00"
+updated: "2026-12-22T16:13:44-05:00"
 type: concept
 foundations: [ai-education, limitations-in-aied-research]
 pedagogy: [student-engagement, self-regulated-learning, embodied-learning]
@@ -34,8 +34,12 @@ ai_assist:
     role: revision
     date: "2026-12-21"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-22"
+    agent: hermes-agent
 connected_concepts: [student-modeling, learning-analytics, multimodal, affective-computing, student-engagement, self-regulated-learning, embodied-learning, educational-measurement, automated-assessment, assessment-validity, remote-proctoring, academic-integrity, privacy, bias-mitigation, neurodiversity, equity-in-ai-education, accessibility, machine-learning, cognitive-psychology, intelligent-tutoring]
-connected_articles: [bodonhelyi-automatic-mind-wandering-detection-benchmark-2027, nissan-nursing-empathy-computer-vision-2026, gaze-informed-ai-children, e3sense-multimodal-learner-engagement-sensing-2026, engagement-assessment-video, student-attention-estimation-fairness-2026, corbin-ai-glasses-wearable-ai-assessment-2026, eeg-familiarity-automated-assessment-2026, seeing-cognitive-representations-eeg-reconstruction, physiological-signals-exam-outcomes-ml, affective-text-wearable-student-health, tutorloop-sensor-cognitive-feedback-2026, arif-automated-online-proctoring-yolov11-2026, your-brain-on-chatgpt-cognitive-debt-essay-writing, kim-ai-embodied-learning-review-2026, bodonhelyi-mind-wandering-observability-2026, berns-conner-identifying-reading-disabilities-eye-movements-2026, edquen-barboza-application-artificial-intelligence-measure-attention-2026]
+connected_articles: [bodonhelyi-automatic-mind-wandering-detection-benchmark-2027, nissan-nursing-empathy-computer-vision-2026, gaze-informed-ai-children, e3sense-multimodal-learner-engagement-sensing-2026, engagement-assessment-video, student-attention-estimation-fairness-2026, corbin-ai-glasses-wearable-ai-assessment-2026, eeg-familiarity-automated-assessment-2026, seeing-cognitive-representations-eeg-reconstruction, physiological-signals-exam-outcomes-ml, affective-text-wearable-student-health, tutorloop-sensor-cognitive-feedback-2026, arif-automated-online-proctoring-yolov11-2026, your-brain-on-chatgpt-cognitive-debt-essay-writing, kim-ai-embodied-learning-review-2026, bodonhelyi-mind-wandering-observability-2026, berns-conner-identifying-reading-disabilities-eye-movements-2026, edquen-barboza-application-artificial-intelligence-measure-attention-2026, cohn-multimodal-methods-mmla-review-2026]
 ---
 
 > **Sensor and Gaze Analytics** — the use of eye tracking, electroencephalography, electrodermal activity, heart-rate variability, and camera-derived posture to infer learner states such as [[cognitive-psychology|attention]], [[student-engagement|engagement]], [[cognitive-load-theory|cognitive load]], and affect. In [[ai-education|AI in education]] these signals promise a continuous, non-verbal view of learning that quizzes and self-reports cannot supply. They also sit at the center of the field's hardest inference problem: a sensor records a body, not a mind, and every claim about what a learner thinks or feels is an interpretation layered on that recording ([[kim-ai-embodied-learning-review-2026|Kim and Han, 2026]]).
@@ -114,6 +118,8 @@ A sensor can record co-presence where a study claims interaction: [[hur-computat
 A physiological profile is not a diagnosis. Exam stress models predict a grade category from arousal and movement, and the authors insist the output belongs beside personal circumstances and mental-health context rather than in a high-stakes decision ([[physiological-signals-exam-outcomes-ml|Yamazaki and Rimal, 2026]]).
 
 Finally, collection is not integration. Kim and Han found that most multimodal studies gathered streams in parallel, one aligned facial affect, gaze, and face detection after the fact, and none fused its inputs live while a learner used the system ([[kim-ai-embodied-learning-review-2026|Kim and Han, 2026]]). A page of synchronized channels can look like a model of the learner when it is only a recording.
+
+A 122-study review of applied multimodal studies classifies fusion by where it sits relative to the observability line between observable evidence and inferred constructs: early fusion on raw data, mid fusion on processed but still observable features, late fusion on inferred constructs, and hybrid fusion at several stages ([[cohn-multimodal-methods-mmla-review-2026|Cohn et al., 2026]]). Mid fusion was the most common approach before and after ChatGPT (27 of 73 and 19 of 49 studies), while 20 of 73 and 15 of 49 reported no computational fusion or did not say how it was done. In the same corpus, physiological signals rose from 27% to 47% of studies as vision fell from 81% to 55%.
 
 ## Ethics of sensing learners
 
