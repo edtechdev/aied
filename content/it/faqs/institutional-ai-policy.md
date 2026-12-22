@@ -1,7 +1,7 @@
 ---
 title: "Come si scrive e si implementa una policy istituzionale sull'IA?"
 created: "2026-10-14T21:55:00-04:00"
-connected_faqs: [course-ai-policy, equity-ethics-pedagogical-safety-research, adopting-ai-options-and-issues]
+connected_faqs: [course-ai-policy, equity-ethics-pedagogical-safety-research, adopting-ai-options-and-issues, evidence-against-ai-detectors-education]
 connected_podcasts: [the-policy-cascade]
 connected_videos: [ai-in-ed-panic-to-policy]
 weight: 65

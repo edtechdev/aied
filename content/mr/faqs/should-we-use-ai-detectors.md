@@ -6,7 +6,7 @@ translation_of: "faqs/should-we-use-ai-detectors"
 source_updated: "2026-12-15T17:05:00-05:00"
 translation_note: "हे पान इंग्रजी पानाचे यांत्रिक भाषांतर आहे आणि मातृभाषिक वाचकांनी अद्याप तपासलेले नाही."
 type: faq
-connected_faqs: [redesign-assessment-ai-era, course-ai-policy, reduce-ai-cheating, addressing-common-misconceptions-ai-education]
+connected_faqs: [redesign-assessment-ai-era, course-ai-policy, reduce-ai-cheating, addressing-common-misconceptions-ai-education, evidence-against-ai-detectors-education]
 connected_podcasts: [design-dont-detect]
 weight: 85
 assessment: [ai-detection, assessment-validity, academic-integrity]

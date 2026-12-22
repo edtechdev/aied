@@ -1,7 +1,7 @@
 ---
 title: "Come può l'IA sostenere studentesse e studenti con disabilità e neurodivergenti nel mio corso?"
 created: "2026-10-14T21:55:00-04:00"
-connected_faqs: [equity-ethics-pedagogical-safety-research, reducing-over-reliance]
+connected_faqs: [equity-ethics-pedagogical-safety-research, reducing-over-reliance, evidence-against-ai-detectors-education]
 weight: 65
 type: faq
 methods: [meta-analysis-systematic-review]

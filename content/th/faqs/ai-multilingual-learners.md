@@ -3,7 +3,7 @@ title: "AI ช่วยสนับสนุนผู้เรียนที่
 created: "2026-11-30T15:47:40-05:00"
 updated: "2026-12-02T20:30:00-05:00"
 type: faq
-connected_faqs: [ai-disabled-neurodivergent-learners, writing-instruction-ai-best-practices, redesign-assessment-ai-era, verify-ai-output, ai-support-reading-comprehension]
+connected_faqs: [ai-disabled-neurodivergent-learners, writing-instruction-ai-best-practices, redesign-assessment-ai-era, verify-ai-output, ai-support-reading-comprehension, evidence-against-ai-detectors-education]
 connected_videos: [authentic-assessment-ai]
 connected_podcasts: [photo-at-the-finish-line]
 weight: 72

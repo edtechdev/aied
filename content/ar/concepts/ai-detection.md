@@ -11,7 +11,7 @@ audience: [learners]
 level: [higher ed]
 confidence: high
 connected_resources: [process-feedback]
-connected_faqs: [addressing-common-misconceptions-ai-education, should-we-use-ai-detectors, reduce-ai-cheating, ai-guidance-children-under-13]
+connected_faqs: [addressing-common-misconceptions-ai-education, should-we-use-ai-detectors, reduce-ai-cheating, ai-guidance-children-under-13, evidence-against-ai-detectors-education]
 institutions: [educational-policy-ai]
 translation_of: concepts/ai-detection
 source_updated: "2026-12-07T03:33:51-05:00"

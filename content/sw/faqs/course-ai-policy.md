@@ -1,7 +1,7 @@
 ---
 title: "Nitafanya Nini Kuandika Sera ya AI ya Kozi na Nikiwasilisheje kwa Wanafunzi?"
 created: "2026-10-13T05:20:00-04:00"
-connected_faqs: [should-we-use-ai-detectors, redesign-assessment-ai-era, institutional-ai-policy, asynchronous-online-courses-ai, adopting-ai-options-and-issues]
+connected_faqs: [should-we-use-ai-detectors, redesign-assessment-ai-era, institutional-ai-policy, asynchronous-online-courses-ai, adopting-ai-options-and-issues, evidence-against-ai-detectors-education]
 connected_resources: [teaching-ai, georgia-tech-academic-ai-playbook]
 connected_podcasts: [design-dont-detect]
 weight: 70

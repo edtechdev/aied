@@ -1,7 +1,7 @@
 ---
 title: "Jak můžeme řešit běžné mylné představy o AI ve vzdělávání?"
 created: "2026-09-04T04:39:00-04:00"
-connected_faqs: [takeaways, top-10-findings-ai-education-instructors, reduce-ai-cheating, should-we-use-ai-detectors, writing-instruction-ai-best-practices, what-not-to-do-ai-education]
+connected_faqs: [takeaways, top-10-findings-ai-education-instructors, reduce-ai-cheating, should-we-use-ai-detectors, writing-instruction-ai-best-practices, what-not-to-do-ai-education, evidence-against-ai-detectors-education]
 connected_podcasts: [confident-and-wrong-misconceptions]
 connected_videos: [ai-myths-in-education]
 foundations: [ai-literacy, cognitive-offloading, reducing-ai-misuse, teacher-role, teacher-ai-competency, misconceptions]

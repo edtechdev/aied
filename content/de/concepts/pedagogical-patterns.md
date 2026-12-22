@@ -10,7 +10,7 @@ audience: [instructors, instructional designers, faculty developers]
 connected_resources: [learning-design-wiki, ai-ready-learning-pathways]
 level: [higher ed, k 12]
 confidence: high
-connected_faqs: [designing-ai-into-learning]
+connected_faqs: [designing-ai-into-learning, evidence-against-ai-detectors-education]
 translation_of: concepts/pedagogical-patterns
 source_updated: "2026-12-16T08:25:18-05:00"
 translation_note: "Dies ist eine automatische Übersetzung der englischen Seite; sie wurde noch nicht von einer muttersprachlichen Person geprüft."

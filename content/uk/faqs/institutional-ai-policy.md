@@ -2,7 +2,7 @@
 title: "Як писати та впроваджувати інституційну політику щодо ШІ?"
 created: "2026-10-13T21:52:00-04:00"
 updated: "2026-12-12T17:54:29-05:00"
-connected_faqs: [course-ai-policy, equity-ethics-pedagogical-safety-research, adopting-ai-options-and-issues]
+connected_faqs: [course-ai-policy, equity-ethics-pedagogical-safety-research, adopting-ai-options-and-issues, evidence-against-ai-detectors-education]
 connected_podcasts: [the-policy-cascade]
 connected_videos: [ai-in-ed-panic-to-policy]
 weight: 65

@@ -2,7 +2,7 @@
 title: 真正な評価
 created: "2026-10-10T22:04:01-04:00"
 updated: "2026-12-20T03:18:51-05:00"
-connected_faqs: [redesign-assessment-ai-era, asynchronous-online-courses-ai]
+connected_faqs: [redesign-assessment-ai-era, asynchronous-online-courses-ai, evidence-against-ai-detectors-education]
 connected_podcasts: [photo-at-the-finish-line]
 connected_videos: [authentic-assessment-ai]
 type: concept

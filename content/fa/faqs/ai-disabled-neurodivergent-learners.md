@@ -2,7 +2,7 @@
 title: "هوش مصنوعی چگونه می‌تواند از یادگیرندگان دارای ناتوانی و عصبی‌واگرا در درس من پشتیبانی کند؟"
 created: "2026-11-30T15:47:39-05:00"
 updated: "2026-12-16T21:11:41-05:00"
-connected_faqs: [equity-ethics-pedagogical-safety-research, reducing-over-reliance]
+connected_faqs: [equity-ethics-pedagogical-safety-research, reducing-over-reliance, evidence-against-ai-detectors-education]
 weight: 65
 type: faq
 methods: [meta-analysis-systematic-review]

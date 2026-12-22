@@ -1,12 +1,12 @@
 ---
 title: AI Use and Disclosure Statements
 created: "2026-08-27T11:17:52-04:00"
-updated: "2026-12-21T22:46:49-05:00"
+updated: "2026-12-22T09:00:00-05:00"
 type: concept
 technology: [generative-ai]
 assessment: [assessment, academic-integrity]
 ethics: [ai-use-disclosure, ethics, trust]
-connected_faqs: [reporting-interpreting-aied-research, ai-guidance-children-under-13, course-ai-policy]
+connected_faqs: [reporting-interpreting-aied-research, ai-guidance-children-under-13, course-ai-policy, evidence-against-ai-detectors-education]
 level: [higher ed]
 confidence: high
 institutions: [educational-policy-ai]
@@ -29,6 +29,10 @@ ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
     role: revision
     date: "2026-12-21"
+    agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-22"
     agent: hermes-agent
 ---
 

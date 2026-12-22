@@ -5,7 +5,7 @@ updated: "2026-12-13T22:25:53-05:00"
 translation_of: "faqs/institutional-ai-policy"
 source_updated: "2026-12-15T17:05:00-05:00"
 translation_note: "Ini terjemahan mesin bagi halaman bahasa Inggeris, belum disemak oleh penutur asli."
-connected_faqs: [course-ai-policy, equity-ethics-pedagogical-safety-research, adopting-ai-options-and-issues]
+connected_faqs: [course-ai-policy, equity-ethics-pedagogical-safety-research, adopting-ai-options-and-issues, evidence-against-ai-detectors-education]
 connected_podcasts: [the-policy-cascade]
 connected_videos: [ai-in-ed-panic-to-policy]
 weight: 65

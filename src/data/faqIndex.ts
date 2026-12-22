@@ -99,6 +99,7 @@ export interface FaqEntry {
 
 export const faqIndex: FaqEntry[] = [
   { slug: 'takeaways', categories: ['essentials', 'student-learning'] },
+  { slug: 'evidence-against-ai-detectors-education', categories: ['essentials', 'assessment', 'policy', 'access-equity'] },
   { slug: 'top-10-findings-ai-education-instructors', categories: ['essentials', 'course-design'] },
   { slug: 'addressing-common-misconceptions-ai-education', categories: ['essentials', 'student-learning'] },
   { slug: 'what-not-to-do-ai-education', categories: ['essentials', 'course-design'] },

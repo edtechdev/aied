@@ -3,6 +3,7 @@ title: "Mga Legal na Isyu at Panganib (Legal Issues and Risks)"
 created: "2026-12-14T13:07:46-05:00"
 updated: "2026-12-14T13:07:46-05:00"
 type: concept
+connected_faqs: [evidence-against-ai-detectors-education]
 foundations: [reducing-ai-misuse]
 assessment: [ai-detection, assessment-validity, remote-proctoring, academic-integrity]
 institutions: [educational-policy-ai, governance, regulation]

@@ -1,7 +1,7 @@
 ---
 title: การประเมินด้วยวาจา (Oral Assessment)
 type: concept
-connected_faqs: [redesign-assessment-ai-era, ai-feedback-at-scale]
+connected_faqs: [redesign-assessment-ai-era, ai-feedback-at-scale, evidence-against-ai-detectors-education]
 connected_resources: [code-viva]
 foundations: [critical-thinking]
 pedagogy: [scaffolding, metacognition]

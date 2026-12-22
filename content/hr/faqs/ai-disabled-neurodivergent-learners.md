@@ -1,7 +1,7 @@
 ---
 title: "Kako umjetna inteligencija može poduprijeti studente s invaliditetom i neurodivergentne studente na mojem kolegiju?"
 created: "2026-09-16T15:58:20-04:00"
-connected_faqs: [equity-ethics-pedagogical-safety-research, reducing-over-reliance]
+connected_faqs: [equity-ethics-pedagogical-safety-research, reducing-over-reliance, evidence-against-ai-detectors-education]
 weight: 65
 type: faq
 methods: [meta-analysis-systematic-review]

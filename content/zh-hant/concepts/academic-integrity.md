@@ -15,7 +15,7 @@ ai_assist:
     role: translation
     date: "2026-12-02"
     agent: hermes-agent
-connected_faqs: [writing-instruction-ai-best-practices, should-we-use-ai-detectors, redesign-assessment-ai-era, reduce-ai-cheating, addressing-common-misconceptions-ai-education, course-ai-policy, verify-ai-output, group-work-ai, asynchronous-online-courses-ai]
+connected_faqs: [writing-instruction-ai-best-practices, should-we-use-ai-detectors, redesign-assessment-ai-era, reduce-ai-cheating, addressing-common-misconceptions-ai-education, course-ai-policy, verify-ai-output, group-work-ai, asynchronous-online-courses-ai, evidence-against-ai-detectors-education]
 connected_podcasts: [integrity-designed-not-enforced, the-async-vacuum]
 connected_videos: [rethinking-academic-integrity]
 type: concept

@@ -1,7 +1,7 @@
 ---
 title: শিক্ষার্থীদের জন্য AI ব্যবহার কীভাবে ফ্রেম করা হয়
 created: "2026-10-27T16:19:59-04:00"
-connected_faqs: [course-ai-policy]
+connected_faqs: [course-ai-policy, evidence-against-ai-detectors-education]
 type: concept
 foundations: [ai-literacy]
 pedagogy: [collaborative-learning, motivation]

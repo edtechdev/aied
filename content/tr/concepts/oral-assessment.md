@@ -2,7 +2,7 @@
 title: Sözlü Değerlendirme
 created: "2026-10-14T22:05:00-04:00"
 updated: "2026-12-12T17:20:35-05:00"
-connected_faqs: [redesign-assessment-ai-era, ai-feedback-at-scale]
+connected_faqs: [redesign-assessment-ai-era, ai-feedback-at-scale, evidence-against-ai-detectors-education]
 type: concept
 connected_resources: [code-viva]
 foundations: [critical-thinking]

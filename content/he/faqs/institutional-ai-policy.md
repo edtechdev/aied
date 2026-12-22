@@ -1,7 +1,7 @@
 ---
 title: "כיצד נכתוב ונקים מדיניות AI מוסדית?"
 created: "2026-10-12T19:20:00-04:00"
-connected_faqs: [course-ai-policy, equity-ethics-pedagogical-safety-research, adopting-ai-options-and-issues]
+connected_faqs: [course-ai-policy, equity-ethics-pedagogical-safety-research, adopting-ai-options-and-issues, evidence-against-ai-detectors-education]
 connected_podcasts: [the-policy-cascade]
 connected_videos: [ai-in-ed-panic-to-policy]
 weight: 65

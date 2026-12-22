@@ -1,7 +1,7 @@
 ---
 title: "Hvordan kan jeg redusere AI-juks i emnet mitt?"
 created: "2026-08-25T09:20:00-04:00"
-connected_faqs: [should-we-use-ai-detectors, redesign-assessment-ai-era, addressing-common-misconceptions-ai-education, top-10-findings-ai-education-instructors]
+connected_faqs: [should-we-use-ai-detectors, redesign-assessment-ai-era, addressing-common-misconceptions-ai-education, top-10-findings-ai-education-instructors, evidence-against-ai-detectors-education]
 connected_videos: [ai-misuse-to-collaboration]
 connected_podcasts: [design-dont-detect]
 weight: 88

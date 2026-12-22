@@ -8,7 +8,7 @@ technology: [generative-ai]
 assessment: [assessment, assessment-validity, authentic-assessment, formative-assessment, process-oriented-assessment, academic-integrity]
 level: [higher ed]
 confidence: high
-connected_faqs: [redesign-assessment-ai-era, asynchronous-online-courses-ai]
+connected_faqs: [redesign-assessment-ai-era, asynchronous-online-courses-ai, evidence-against-ai-detectors-education]
 connected_podcasts: [photo-at-the-finish-line]
 connected_videos: [authentic-assessment-ai]
 translation_of: concepts/authentic-assessment

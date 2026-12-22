@@ -5,7 +5,7 @@ updated: "2026-12-10T19:33:56-05:00"
 type: concept
 foundations: [ai-literacy]
 pedagogy: [collaborative-learning, motivation]
-connected_faqs: [course-ai-policy]
+connected_faqs: [course-ai-policy, evidence-against-ai-detectors-education]
 audience: [learners]
 level: [higher ed, k 12]
 confidence: high

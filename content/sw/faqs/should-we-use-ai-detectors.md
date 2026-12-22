@@ -1,7 +1,7 @@
 ---
 title: "Je, Tunapaswa Kutumia Vifaa vya Kugundua AI?"
 created: "2026-10-13T06:05:00-04:00"
-connected_faqs: [redesign-assessment-ai-era, course-ai-policy, reduce-ai-cheating, addressing-common-misconceptions-ai-education]
+connected_faqs: [redesign-assessment-ai-era, course-ai-policy, reduce-ai-cheating, addressing-common-misconceptions-ai-education, evidence-against-ai-detectors-education]
 connected_podcasts: [design-dont-detect]
 weight: 85
 audience: [instructors, administrators, assessment professionals]

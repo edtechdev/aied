@@ -3,7 +3,7 @@ connected_resources: [splatworks, fpds-apps-and-resources, id-toolbox, idstack, 
 title: Barrierefreiheit
 created: "2026-08-23T12:00:00-04:00"
 updated: "2026-12-17T15:49:21-05:00"
-connected_faqs: [designing-educational-ai-software, equity-ethics-pedagogical-safety-research, ai-disabled-neurodivergent-learners, ai-inclusive-equitable-teaching]
+connected_faqs: [designing-educational-ai-software, equity-ethics-pedagogical-safety-research, ai-disabled-neurodivergent-learners, ai-inclusive-equitable-teaching, evidence-against-ai-detectors-education]
 type: concept
 foundations: [learning-design]
 ethics: [accessibility, assistive-technology, equity-in-ai-education, inclusive-learning, universal-design-for-learning]

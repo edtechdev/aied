@@ -1,7 +1,7 @@
 ---
 title: "כיצד נוכל להתייחס לתפיסות מוטעות נפוצות לגבי בינה מלאכותית בחינוך?"
 created: "2026-10-12T21:00:00-04:00"
-connected_faqs: [takeaways, top-10-findings-ai-education-instructors, reduce-ai-cheating, should-we-use-ai-detectors, writing-instruction-ai-best-practices, what-not-to-do-ai-education]
+connected_faqs: [takeaways, top-10-findings-ai-education-instructors, reduce-ai-cheating, should-we-use-ai-detectors, writing-instruction-ai-best-practices, what-not-to-do-ai-education, evidence-against-ai-detectors-education]
 connected_podcasts: [confident-and-wrong-misconceptions]
 connected_videos: [ai-myths-in-education]
 audience: [instructors, instructional designers, administrators, policymakers, learners, researchers, parents and families]

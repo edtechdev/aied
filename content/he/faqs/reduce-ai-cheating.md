@@ -1,7 +1,7 @@
 ---
 title: "כיצד אוכל לצמצם רמאות בבינה מלאכותית בקורס שלי?"
 created: "2026-10-12T19:25:00-04:00"
-connected_faqs: [should-we-use-ai-detectors, redesign-assessment-ai-era, addressing-common-misconceptions-ai-education, top-10-findings-ai-education-instructors]
+connected_faqs: [should-we-use-ai-detectors, redesign-assessment-ai-era, addressing-common-misconceptions-ai-education, top-10-findings-ai-education-instructors, evidence-against-ai-detectors-education]
 connected_videos: [ai-misuse-to-collaboration]
 audience: [instructors, assessment designers]
 connected_podcasts: [design-dont-detect]

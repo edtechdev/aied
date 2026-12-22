@@ -6,7 +6,7 @@ translation_of: "faqs/reduce-ai-cheating"
 source_updated: "2026-11-29T09:15:00-05:00"
 translation_note: "हे पान इंग्रजी पानाचे यांत्रिक भाषांतर आहे आणि मातृभाषिक वाचकांनी अद्याप तपासलेले नाही."
 type: faq
-connected_faqs: [should-we-use-ai-detectors, redesign-assessment-ai-era, addressing-common-misconceptions-ai-education, top-10-findings-ai-education-instructors]
+connected_faqs: [should-we-use-ai-detectors, redesign-assessment-ai-era, addressing-common-misconceptions-ai-education, top-10-findings-ai-education-instructors, evidence-against-ai-detectors-education]
 connected_podcasts: [design-dont-detect]
 connected_videos: [ai-misuse-to-collaboration]
 weight: 88

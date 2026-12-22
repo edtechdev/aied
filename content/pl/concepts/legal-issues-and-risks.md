@@ -1,6 +1,7 @@
 ---
 title: Kwestie i ryzyka prawne (Legal Issues and Risks)
 type: concept
+connected_faqs: [evidence-against-ai-detectors-education]
 foundations: [reducing-ai-misuse]
 assessment: [ai-detection, assessment-validity, remote-proctoring, academic-integrity]
 institutions: [educational-policy-ai, governance, regulation]

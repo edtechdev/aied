@@ -3,7 +3,7 @@ connected_resources: [splatworks]
 updated: "2026-12-13T23:50:00-05:00"
 title: Приватність
 created: "2026-10-13T21:45:00-04:00"
-connected_faqs: [equity-ethics-pedagogical-safety-research, ai-guidance-children-under-13, institutional-ai-policy, ai-monitoring-student-data, ai-tutor-memory]
+connected_faqs: [equity-ethics-pedagogical-safety-research, ai-guidance-children-under-13, institutional-ai-policy, ai-monitoring-student-data, ai-tutor-memory, evidence-against-ai-detectors-education]
 type: concept
 technology: [learning-analytics, personalized-learning]
 ethics: [equity-in-ai-education, ethics]

@@ -3,7 +3,7 @@ title: "Jak může AI podpořit vícejazyčné studenty, aniž by špatně posou
 created: "2026-10-30T16:00:00-04:00"
 updated: "2026-12-02T20:30:00-05:00"
 type: faq
-connected_faqs: [ai-disabled-neurodivergent-learners, writing-instruction-ai-best-practices, redesign-assessment-ai-era, verify-ai-output, ai-support-reading-comprehension]
+connected_faqs: [ai-disabled-neurodivergent-learners, writing-instruction-ai-best-practices, redesign-assessment-ai-era, verify-ai-output, ai-support-reading-comprehension, evidence-against-ai-detectors-education]
 connected_videos: [authentic-assessment-ai]
 connected_podcasts: [photo-at-the-finish-line]
 weight: 72

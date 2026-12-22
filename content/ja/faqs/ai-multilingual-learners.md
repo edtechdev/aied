@@ -3,7 +3,7 @@ title: "AIは多言語の学習者を、その知識を誤って判断したり�
 created: "2026-10-30T16:00:00-04:00"
 updated: "2026-12-20T03:18:51-05:00"
 type: faq
-connected_faqs: [ai-disabled-neurodivergent-learners, writing-instruction-ai-best-practices, redesign-assessment-ai-era, verify-ai-output, ai-support-reading-comprehension]
+connected_faqs: [ai-disabled-neurodivergent-learners, writing-instruction-ai-best-practices, redesign-assessment-ai-era, verify-ai-output, ai-support-reading-comprehension, evidence-against-ai-detectors-education]
 connected_videos: [authentic-assessment-ai, ai-in-education-equity]
 connected_podcasts: [photo-at-the-finish-line, the-illusion-of-universal-access]
 weight: 72

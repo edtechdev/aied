@@ -2,7 +2,7 @@
 title: Avaliação Oral
 created: "2026-09-23T08:35:38-04:00"
 updated: "2026-12-13T02:39:53-05:00"
-connected_faqs: [redesign-assessment-ai-era, ai-feedback-at-scale]
+connected_faqs: [redesign-assessment-ai-era, ai-feedback-at-scale, evidence-against-ai-detectors-education]
 type: concept
 foundations: [critical-thinking]
 pedagogy: [scaffolding, metacognition]

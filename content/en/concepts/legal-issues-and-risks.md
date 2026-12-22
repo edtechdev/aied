@@ -1,7 +1,8 @@
 ---
 title: "Legal Issues and Risks"
 created: "2026-09-18T05:40:00-04:00"
-updated: "2026-12-15T17:05:00-05:00"
+updated: "2026-12-22T09:00:00-05:00"
+connected_faqs: [evidence-against-ai-detectors-education]
 type: concept
 foundations: [reducing-ai-misuse]
 assessment: [ai-detection, assessment-validity, remote-proctoring, academic-integrity]
@@ -20,6 +21,10 @@ ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1214
     role: revision
     date: "2026-12-15"
+    agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-22"
     agent: hermes-agent
 ---
 

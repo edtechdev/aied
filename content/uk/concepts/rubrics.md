@@ -3,6 +3,7 @@ title: "Рубрики"
 created: "2026-11-28T11:00:00-05:00"
 updated: "2026-12-10T23:33:11-05:00"
 type: concept
+connected_faqs: [evidence-against-ai-detectors-education]
 foundations: [critical-thinking]
 pedagogy: [metacognition, self-regulated-learning, scaffolding]
 technology: [generative-ai, human-in-the-loop-ai, prompt-engineering]

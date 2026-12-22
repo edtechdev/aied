@@ -2,7 +2,7 @@
 title: "كيف نكتب سياسة مؤسسية للذكاء الاصطناعي وننفّذها؟"
 created: "2026-10-12T16:37:00-04:00"
 updated: "2026-12-12T16:54:27-05:00"
-connected_faqs: [course-ai-policy, equity-ethics-pedagogical-safety-research, adopting-ai-options-and-issues]
+connected_faqs: [course-ai-policy, equity-ethics-pedagogical-safety-research, adopting-ai-options-and-issues, evidence-against-ai-detectors-education]
 connected_podcasts: [the-policy-cascade]
 connected_videos: [ai-in-ed-panic-to-policy]
 weight: 65

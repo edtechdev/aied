@@ -9,7 +9,7 @@ assessment: [formative-assessment, peer-assessment, ai-feedback-quality]
 audience: [instructors, instructional designers, faculty developers]
 level: [higher ed, k 12]
 confidence: high
-connected_faqs: [designing-ai-into-learning]
+connected_faqs: [designing-ai-into-learning, evidence-against-ai-detectors-education]
 connected_resources: [learning-design-wiki, ai-ready-learning-pathways]
 translation_of: concepts/pedagogical-patterns
 source_updated: "2026-12-16T08:25:18-05:00"

@@ -1,7 +1,7 @@
 ---
 title: "کیا ہمیں AI ڈیٹیکٹرز استعمال کرنے چاہئیں؟"
 created: "2026-09-17T09:21:00-04:00"
-connected_faqs: [redesign-assessment-ai-era, course-ai-policy, reduce-ai-cheating, addressing-common-misconceptions-ai-education]
+connected_faqs: [redesign-assessment-ai-era, course-ai-policy, reduce-ai-cheating, addressing-common-misconceptions-ai-education, evidence-against-ai-detectors-education]
 connected_podcasts: [design-dont-detect]
 weight: 85
 assessment: [ai-detection, assessment-validity, academic-integrity]

@@ -3,7 +3,7 @@ title: "Да ли треба да користимо AI детекторе?"
 created: "2026-11-30T15:47:39-05:00"
 updated: "2026-11-30T15:47:39-05:00"
 type: faq
-connected_faqs: [redesign-assessment-ai-era, course-ai-policy, reduce-ai-cheating, addressing-common-misconceptions-ai-education]
+connected_faqs: [redesign-assessment-ai-era, course-ai-policy, reduce-ai-cheating, addressing-common-misconceptions-ai-education, evidence-against-ai-detectors-education]
 connected_podcasts: [design-dont-detect]
 weight: 85
 assessment: [ai-detection, assessment-validity, academic-integrity]

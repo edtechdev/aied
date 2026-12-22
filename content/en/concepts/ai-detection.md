@@ -2,7 +2,7 @@
 connected_resources: [process-feedback]
 title: AI Detection
 created: "2026-05-29T10:44:35-04:00"
-updated: "2026-12-22T08:07:08-05:00"
+updated: "2026-12-22T09:00:00-05:00"
 connected_podcasts: [the-async-vacuum]
 type: concept
 foundations: [ai-literacy, cognitive-offloading]
@@ -12,7 +12,7 @@ ethics: [equity-in-ai-education]
 audience: [learners]
 level: [higher ed]
 confidence: high
-connected_faqs: [addressing-common-misconceptions-ai-education, should-we-use-ai-detectors, reduce-ai-cheating, ai-guidance-children-under-13]
+connected_faqs: [addressing-common-misconceptions-ai-education, should-we-use-ai-detectors, reduce-ai-cheating, ai-guidance-children-under-13, evidence-against-ai-detectors-education]
 institutions: [educational-policy-ai]
 reviewed_by: [editor]
 connected_concepts: [academic-integrity, llm, generative-ai, assessment, assessment-validity, authentic-assessment, ai-literacy, cognitive-offloading, equity-in-ai-education, bias-mitigation, higher-ed, ai-education, legal-issues-and-risks]
@@ -37,6 +37,10 @@ ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
     role: revision
     date: "2026-12-21"
+    agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-22"
     agent: hermes-agent
   - model: deepseek/deepseek-v4.1-flash-1214
     role: revision

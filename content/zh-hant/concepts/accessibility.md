@@ -16,7 +16,7 @@ ai_assist:
     role: translation
     date: "2026-12-09"
     agent: hermes-agent
-connected_faqs: [designing-educational-ai-software, equity-ethics-pedagogical-safety-research, ai-disabled-neurodivergent-learners, ai-inclusive-equitable-teaching]
+connected_faqs: [designing-educational-ai-software, equity-ethics-pedagogical-safety-research, ai-disabled-neurodivergent-learners, ai-inclusive-equitable-teaching, evidence-against-ai-detectors-education]
 type: concept
 foundations: [learning-design]
 ethics: [accessibility, assistive-technology, equity-in-ai-education, inclusive-learning, universal-design-for-learning]

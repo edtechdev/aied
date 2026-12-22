@@ -1,13 +1,13 @@
 ---
 title: Educational AI Policy
 created: "2026-08-09T10:44:35-04:00"
-updated: "2026-12-21T12:19:14-05:00"
+updated: "2026-12-22T09:00:00-05:00"
 connected_podcasts: [the-policy-cascade]
 connected_videos: [ai-in-ed-panic-to-policy]
 type: concept
 foundations: [educational-development]
 ethics: [equity-in-ai-education, ethics]
-connected_faqs: [ai-guidance-children-under-13, institutional-ai-policy, course-ai-policy]
+connected_faqs: [ai-guidance-children-under-13, institutional-ai-policy, course-ai-policy, evidence-against-ai-detectors-education]
 audience: [administrators, instructors, faculty developers]
 level: [higher ed, k 12]
 confidence: high
@@ -49,6 +49,10 @@ ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1214
     role: revision
     date: "2026-12-21"
+    agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-22"
     agent: hermes-agent
 ---
 

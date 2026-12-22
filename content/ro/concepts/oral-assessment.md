@@ -6,7 +6,7 @@ translation_of: "concepts/oral-assessment"
 source_updated: "2026-12-11T18:05:00-05:00"
 translation_note: "Traducere automată a acestei pagini în limba engleză, încă neverificată de un vorbitor nativ."
 type: concept
-connected_faqs: [redesign-assessment-ai-era, ai-feedback-at-scale]
+connected_faqs: [redesign-assessment-ai-era, ai-feedback-at-scale, evidence-against-ai-detectors-education]
 connected_resources: [code-viva]
 foundations: [critical-thinking]
 pedagogy: [scaffolding, metacognition]

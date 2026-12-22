@@ -5,7 +5,7 @@ updated: "2026-12-13T22:28:11-05:00"
 translation_of: "concepts/academic-integrity"
 source_updated: "2026-12-08T04:55:00-05:00"
 translation_note: "हे पान इंग्रजी पानाचे यांत्रिक भाषांतर आहे आणि मातृभाषिक वाचकांनी अद्याप तपासलेले नाही."
-connected_faqs: [writing-instruction-ai-best-practices, should-we-use-ai-detectors, redesign-assessment-ai-era, reduce-ai-cheating, addressing-common-misconceptions-ai-education, course-ai-policy, verify-ai-output, group-work-ai, asynchronous-online-courses-ai]
+connected_faqs: [writing-instruction-ai-best-practices, should-we-use-ai-detectors, redesign-assessment-ai-era, reduce-ai-cheating, addressing-common-misconceptions-ai-education, course-ai-policy, verify-ai-output, group-work-ai, asynchronous-online-courses-ai, evidence-against-ai-detectors-education]
 connected_podcasts: [integrity-designed-not-enforced]
 connected_videos: [rethinking-academic-integrity]
 type: concept

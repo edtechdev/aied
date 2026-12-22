@@ -3,7 +3,7 @@ title: "AIは私の講義において障害のある学習者と神経多様性�
 created: "2026-10-10T22:55:14-04:00"
 updated: "2026-12-20T03:18:51-05:00"
 source_updated: "2026-12-18T15:17:04-05:00"
-connected_faqs: [equity-ethics-pedagogical-safety-research, reducing-over-reliance]
+connected_faqs: [equity-ethics-pedagogical-safety-research, reducing-over-reliance, evidence-against-ai-detectors-education]
 connected_concepts: [ocr-handwriting-recognition]
 connected_podcasts: [the-illusion-of-universal-access]
 connected_videos: [ai-in-education-equity]

@@ -2,7 +2,7 @@
 title: Validità della valutazione
 created: "2026-10-14T21:55:00-04:00"
 updated: "2026-12-13T21:13:15-05:00"
-connected_faqs: [redesign-assessment-ai-era, reporting-interpreting-aied-research, asynchronous-online-courses-ai, checking-whether-educational-ai-works, choosing-and-testing-educational-ai-models]
+connected_faqs: [redesign-assessment-ai-era, reporting-interpreting-aied-research, asynchronous-online-courses-ai, checking-whether-educational-ai-works, choosing-and-testing-educational-ai-models, evidence-against-ai-detectors-education]
 connected_podcasts: [compressed-to-the-middle, photo-at-the-finish-line]
 connected_videos: [authentic-assessment-ai, demystifying-ai-grading]
 type: concept

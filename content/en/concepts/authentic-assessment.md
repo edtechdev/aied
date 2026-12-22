@@ -1,8 +1,8 @@
 ---
 title: Authentic Assessment
 created: "2026-08-13T19:55:03-04:00"
-updated: "2026-12-21T18:30:43-05:00"
-connected_faqs: [redesign-assessment-ai-era, asynchronous-online-courses-ai]
+updated: "2026-12-22T09:00:00-05:00"
+connected_faqs: [redesign-assessment-ai-era, asynchronous-online-courses-ai, evidence-against-ai-detectors-education]
 connected_podcasts: [photo-at-the-finish-line]
 connected_videos: [authentic-assessment-ai]
 type: concept
@@ -22,6 +22,10 @@ ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
     role: revision
     date: "2026-12-21"
+    agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-22"
     agent: hermes-agent
 ---
 

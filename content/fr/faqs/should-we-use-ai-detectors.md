@@ -42,7 +42,7 @@ ai_assist:
     role: translation
     date: "2026-11-03"
     agent: hermes-agent
-connected_faqs: [redesign-assessment-ai-era, course-ai-policy, reduce-ai-cheating, addressing-common-misconceptions-ai-education]
+connected_faqs: [redesign-assessment-ai-era, course-ai-policy, reduce-ai-cheating, addressing-common-misconceptions-ai-education, evidence-against-ai-detectors-education]
 connected_podcasts: [design-dont-detect, the-async-vacuum]
 ---
 

@@ -3,6 +3,7 @@ title: "कानूनी मुद्दे और जोखिम"
 created: "2026-09-18T05:40:00-04:00"
 updated: "2026-12-10T19:39:38-05:00"
 type: concept
+connected_faqs: [evidence-against-ai-detectors-education]
 foundations: [reducing-ai-misuse]
 assessment: [ai-detection, assessment-validity, remote-proctoring, academic-integrity]
 institutions: [educational-policy-ai, governance, regulation]

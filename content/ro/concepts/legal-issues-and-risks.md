@@ -6,6 +6,7 @@ translation_of: "concepts/legal-issues-and-risks"
 source_updated: "2026-12-04T10:35:49-05:00"
 translation_note: "Traducere automată a acestei pagini în limba engleză, încă neverificată de un vorbitor nativ."
 type: concept
+connected_faqs: [evidence-against-ai-detectors-education]
 foundations: [reducing-ai-misuse]
 assessment: [ai-detection, assessment-validity, remote-proctoring, academic-integrity]
 institutions: [educational-policy-ai, governance, regulation]

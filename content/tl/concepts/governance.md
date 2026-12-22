@@ -5,7 +5,7 @@ updated: "2026-12-14T06:10:55-05:00"
 type: concept
 foundations: [ai-education]
 ethics: [ethics, privacy]
-connected_faqs: [ai-guidance-children-under-13, institutional-ai-policy]
+connected_faqs: [ai-guidance-children-under-13, institutional-ai-policy, evidence-against-ai-detectors-education]
 level: [higher ed]
 confidence: high
 institutions: [change-management, educational-policy-ai, regulation]

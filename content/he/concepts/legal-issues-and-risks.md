@@ -3,6 +3,7 @@ title: בעיות משפטיות וסיכונים
 created: "2026-10-12T19:00:00-04:00"
 updated: "2026-12-10T19:43:07-05:00"
 type: concept
+connected_faqs: [evidence-against-ai-detectors-education]
 foundations: [reducing-ai-misuse]
 assessment: [ai-detection, assessment-validity, remote-proctoring, academic-integrity]
 institutions: [educational-policy-ai, governance, regulation]

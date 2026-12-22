@@ -2,7 +2,7 @@
 title: "Paano Tayo Magsusulat at Magpapatupad ng Patakaran sa AI ng Isang Institusyon?"
 created: "2026-11-30T15:47:39-05:00"
 updated: "2026-12-13T22:55:00-05:00"
-connected_faqs: [course-ai-policy, equity-ethics-pedagogical-safety-research, adopting-ai-options-and-issues]
+connected_faqs: [course-ai-policy, equity-ethics-pedagogical-safety-research, adopting-ai-options-and-issues, evidence-against-ai-detectors-education]
 connected_podcasts: [the-policy-cascade]
 connected_videos: [ai-in-ed-panic-to-policy]
 weight: 65

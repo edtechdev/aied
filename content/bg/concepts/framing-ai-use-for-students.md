@@ -1,7 +1,7 @@
 ---
 title: Как използването на AI се рамкира за учениците
 created: "2026-10-27T16:21:00-04:00"
-connected_faqs: [course-ai-policy]
+connected_faqs: [course-ai-policy, evidence-against-ai-detectors-education]
 type: concept
 foundations: [ai-literacy]
 pedagogy: [collaborative-learning, motivation]

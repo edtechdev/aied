@@ -3,7 +3,7 @@ title: "평가를 어떻게 재설계하면 성적이 학생이 알고 있거나
 created: "2026-08-25T09:20:00-04:00"
 updated: "2026-12-20T03:18:51-05:00"
 type: faq
-connected_faqs: [should-we-use-ai-detectors, reduce-ai-cheating, writing-instruction-ai-best-practices, course-ai-policy]
+connected_faqs: [should-we-use-ai-detectors, reduce-ai-cheating, writing-instruction-ai-best-practices, course-ai-policy, evidence-against-ai-detectors-education]
 connected_resources: [georgia-tech-academic-ai-playbook]
 audience: [instructors, assessment designers]
 connected_videos: [authentic-assessment-ai]

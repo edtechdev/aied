@@ -6,7 +6,7 @@ translation_of: "faqs/should-we-use-ai-detectors"
 source_updated: "2026-12-19T10:51:21-05:00"
 translation_note: "此頁面為英文頁面的機器翻譯，尚未經母語者審閱。"
 type: faq
-connected_faqs: [redesign-assessment-ai-era, course-ai-policy, reduce-ai-cheating, addressing-common-misconceptions-ai-education]
+connected_faqs: [redesign-assessment-ai-era, course-ai-policy, reduce-ai-cheating, addressing-common-misconceptions-ai-education, evidence-against-ai-detectors-education]
 connected_podcasts: [design-dont-detect, the-async-vacuum]
 weight: 85
 assessment: [ai-detection, assessment-validity, academic-integrity]

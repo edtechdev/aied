@@ -6,6 +6,7 @@ translation_of: "concepts/rubrics"
 source_updated: "2026-12-04T10:35:49-05:00"
 translation_note: "Ini terjemahan mesin bagi halaman bahasa Inggeris, belum disemak oleh penutur asli."
 type: concept
+connected_faqs: [evidence-against-ai-detectors-education]
 foundations: [critical-thinking]
 pedagogy: [metacognition, self-regulated-learning, scaffolding]
 technology: [generative-ai, human-in-the-loop-ai, prompt-engineering]

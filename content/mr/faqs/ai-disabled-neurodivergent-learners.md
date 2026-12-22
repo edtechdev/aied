@@ -5,7 +5,7 @@ updated: "2026-12-16T21:11:41-05:00"
 translation_of: "faqs/ai-disabled-neurodivergent-learners"
 source_updated: "2026-12-16T03:20:22-05:00"
 translation_note: "हे पान इंग्रजी पानाचे यांत्रिक भाषांतर आहे आणि मातृभाषिक वाचकांनी अद्याप तपासलेले नाही."
-connected_faqs: [equity-ethics-pedagogical-safety-research, reducing-over-reliance]
+connected_faqs: [equity-ethics-pedagogical-safety-research, reducing-over-reliance, evidence-against-ai-detectors-education]
 weight: 65
 type: faq
 methods: [meta-analysis-systematic-review]

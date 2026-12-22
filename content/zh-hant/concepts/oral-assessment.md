@@ -15,7 +15,7 @@ ai_assist:
     role: translation
     date: "2026-12-09"
     agent: hermes-agent
-connected_faqs: [redesign-assessment-ai-era, ai-feedback-at-scale]
+connected_faqs: [redesign-assessment-ai-era, ai-feedback-at-scale, evidence-against-ai-detectors-education]
 type: concept
 connected_resources: [code-viva]
 foundations: [critical-thinking]

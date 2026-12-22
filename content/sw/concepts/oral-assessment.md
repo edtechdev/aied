@@ -1,7 +1,7 @@
 ---
 title: Tathmini ya Mdomo
 created: "2026-10-13T05:25:00-04:00"
-connected_faqs: [redesign-assessment-ai-era, ai-feedback-at-scale]
+connected_faqs: [redesign-assessment-ai-era, ai-feedback-at-scale, evidence-against-ai-detectors-education]
 type: concept
 foundations: [critical-thinking]
 pedagogy: [scaffolding, metacognition]

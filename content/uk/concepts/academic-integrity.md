@@ -2,7 +2,7 @@
 title: Академічна доброчесність
 created: "2026-10-13T21:30:00-04:00"
 updated: "2026-12-10T23:39:12-05:00"
-connected_faqs: [writing-instruction-ai-best-practices, should-we-use-ai-detectors, redesign-assessment-ai-era, reduce-ai-cheating, addressing-common-misconceptions-ai-education, course-ai-policy, verify-ai-output, group-work-ai, asynchronous-online-courses-ai]
+connected_faqs: [writing-instruction-ai-best-practices, should-we-use-ai-detectors, redesign-assessment-ai-era, reduce-ai-cheating, addressing-common-misconceptions-ai-education, course-ai-policy, verify-ai-output, group-work-ai, asynchronous-online-courses-ai, evidence-against-ai-detectors-education]
 connected_podcasts: [integrity-designed-not-enforced]
 connected_videos: [rethinking-academic-integrity]
 type: concept

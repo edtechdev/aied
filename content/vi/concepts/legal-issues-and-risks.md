@@ -3,6 +3,7 @@ title: "Các vấn đề và rủi ro pháp lý"
 created: "2026-11-30T10:21:09-05:00"
 updated: "2026-12-10T23:51:42-05:00"
 type: concept
+connected_faqs: [evidence-against-ai-detectors-education]
 foundations: [reducing-ai-misuse]
 assessment: [ai-detection, assessment-validity, remote-proctoring, academic-integrity]
 institutions: [educational-policy-ai, governance, regulation]

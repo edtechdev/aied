@@ -2,8 +2,8 @@
 connected_resources: [splatworks]
 title: Privacy
 created: "2026-08-09T07:47:05-04:00"
-updated: "2026-12-21T16:31:16-05:00"
-connected_faqs: [equity-ethics-pedagogical-safety-research, ai-guidance-children-under-13, institutional-ai-policy, ai-monitoring-student-data, ai-tutor-memory]
+updated: "2026-12-22T09:00:00-05:00"
+connected_faqs: [equity-ethics-pedagogical-safety-research, ai-guidance-children-under-13, institutional-ai-policy, ai-monitoring-student-data, ai-tutor-memory, evidence-against-ai-detectors-education]
 type: concept
 technology: [learning-analytics, personalized-learning]
 ethics: [equity-in-ai-education, ethics]
@@ -37,6 +37,10 @@ ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
     role: revision
     date: "2026-12-21"
+    agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-22"
     agent: hermes-agent
 
   - model: "openai/gpt-6"

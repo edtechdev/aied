@@ -5,7 +5,7 @@ updated: "2026-12-14T07:39:02-05:00"
 source_updated: "2026-12-14T05:01:00-05:00"
 translation_of: "concepts/oral-assessment"
 translation_note: "Awtomatikong salin ng makina ito ng pahinang Ingles at hindi pa nasusuri ng katutubong tagapagsalita."
-connected_faqs: [redesign-assessment-ai-era, ai-feedback-at-scale]
+connected_faqs: [redesign-assessment-ai-era, ai-feedback-at-scale, evidence-against-ai-detectors-education]
 type: concept
 connected_resources: [code-viva]
 foundations: [critical-thinking]

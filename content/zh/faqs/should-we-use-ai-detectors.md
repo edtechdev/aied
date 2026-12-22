@@ -5,7 +5,7 @@ updated: "2026-12-19T13:30:44-05:00"
 type: faq
 weight: 85
 connected_podcasts: [design-dont-detect, the-async-vacuum]
-connected_faqs: [redesign-assessment-ai-era, course-ai-policy, reduce-ai-cheating, addressing-common-misconceptions-ai-education]
+connected_faqs: [redesign-assessment-ai-era, course-ai-policy, reduce-ai-cheating, addressing-common-misconceptions-ai-education, evidence-against-ai-detectors-education]
 assessment: [ai-detection, assessment-validity, academic-integrity]
 ethics: [equity-in-ai-education, trust, privacy, ai-use-disclosure]
 level: [higher ed]

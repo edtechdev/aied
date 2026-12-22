@@ -5,7 +5,7 @@ updated: "2026-12-14T07:29:32-05:00"
 source_updated: "2026-12-02T10:35:00-05:00"
 translation_of: "concepts/authentic-assessment"
 translation_note: "Ini terjemahan mesin bagi halaman bahasa Inggeris, belum disemak oleh penutur asli."
-connected_faqs: [redesign-assessment-ai-era, asynchronous-online-courses-ai]
+connected_faqs: [redesign-assessment-ai-era, asynchronous-online-courses-ai, evidence-against-ai-detectors-education]
 connected_podcasts: [photo-at-the-finish-line]
 connected_videos: [authentic-assessment-ai]
 type: concept

@@ -4,7 +4,7 @@ created: "2026-09-16T15:58:20-04:00"
 updated: "2026-12-12T10:30:00-05:00"
 connected_podcasts: [the-policy-cascade]
 connected_videos: [ai-in-ed-panic-to-policy]
-connected_faqs: [course-ai-policy, equity-ethics-pedagogical-safety-research, adopting-ai-options-and-issues]
+connected_faqs: [course-ai-policy, equity-ethics-pedagogical-safety-research, adopting-ai-options-and-issues, evidence-against-ai-detectors-education]
 weight: 65
 type: faq
 ethics: [equity-in-ai-education, ethics, privacy]

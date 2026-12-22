@@ -2,7 +2,7 @@
 title: "Đánh giá bằng lời nói (Oral Assessment)"
 created: "2026-11-30T10:16:17-05:00"
 updated: "2026-12-12T18:04:22-05:00"
-connected_faqs: [redesign-assessment-ai-era, ai-feedback-at-scale]
+connected_faqs: [redesign-assessment-ai-era, ai-feedback-at-scale, evidence-against-ai-detectors-education]
 type: concept
 connected_resources: [code-viva]
 foundations: [critical-thinking]

@@ -2,7 +2,7 @@
 title: יושרה אקדמית
 created: "2026-10-12T20:00:00-04:00"
 updated: "2026-12-10T19:01:53-05:00"
-connected_faqs: [writing-instruction-ai-best-practices, should-we-use-ai-detectors, redesign-assessment-ai-era, reduce-ai-cheating, addressing-common-misconceptions-ai-education, course-ai-policy, verify-ai-output, group-work-ai, asynchronous-online-courses-ai]
+connected_faqs: [writing-instruction-ai-best-practices, should-we-use-ai-detectors, redesign-assessment-ai-era, reduce-ai-cheating, addressing-common-misconceptions-ai-education, course-ai-policy, verify-ai-output, group-work-ai, asynchronous-online-courses-ai, evidence-against-ai-detectors-education]
 type: concept
 foundations: [ai-literacy]
 assessment: [ai-detection, assessment-validity, authentic-assessment]

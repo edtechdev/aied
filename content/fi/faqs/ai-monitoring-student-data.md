@@ -3,8 +3,8 @@ title: "Mitä opettajien tulisi tietää tekoälyvalvonnasta ja opiskelijatietoj
 created: "2026-12-17T18:06:00-05:00"
 updated: "2026-12-17T18:06:00-05:00"
 type: faq
-connected_faqs: [ai-bias-fairness-education, ai-anxiety-wellbeing, institutional-ai-policy, equity-ethics-pedagogical-safety-research, checking-whether-educational-ai-works, should-we-use-ai-detectors, adopting-ai-options-and-issues]
-connected_concepts: [learning-analytics, privacy, trust, ethics, affective-computing, sensor-and-gaze-analytics, remote-proctoring, governance]
+connected_faqs: [ai-bias-fairness-education, ai-anxiety-wellbeing, institutional-ai-policy, equity-ethics-pedagogical-safety-research, checking-whether-educational-ai-works, should-we-use-ai-detectors, adopting-ai-options-and-issues, evidence-against-ai-detectors-education]
+connected_concepts: [learning-analytics, privacy, trust, ethics, affective-computing, sensor-and-gaze-analytics, remote-proctoring, governance, ocr-handwriting-recognition]
 weight: 70
 foundations: [ai-education, agency]
 pedagogy: [help-seeking, student-engagement]

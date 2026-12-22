@@ -1,9 +1,9 @@
 ---
 title: "How Do I Redesign Assessment So That a Grade Still Tells Me Something Defensible About What the Student Knows or Can Do?"
 created: "2026-08-25T09:20:00-04:00"
-updated: "2026-12-19T10:51:21-05:00"
+updated: "2026-12-22T09:00:00-05:00"
 type: faq
-connected_faqs: [should-we-use-ai-detectors, reduce-ai-cheating, writing-instruction-ai-best-practices, course-ai-policy]
+connected_faqs: [should-we-use-ai-detectors, reduce-ai-cheating, writing-instruction-ai-best-practices, course-ai-policy, evidence-against-ai-detectors-education]
 connected_podcasts: [photo-at-the-finish-line, the-async-vacuum]
 connected_videos: [authentic-assessment-ai]
 weight: 84
@@ -23,6 +23,10 @@ ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1214
     role: revision
     date: "2026-12-16"
+    agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-22"
     agent: hermes-agent
 connected_resources: [georgia-tech-academic-ai-playbook]
 ---

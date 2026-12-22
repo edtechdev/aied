@@ -3,7 +3,7 @@ title: Ocenianie autentyczne (Authentic Assessment)
 translation_of: concepts/authentic-assessment
 source_updated: "2026-12-02T10:35:00-05:00"
 translation_note: '*Tłumaczenie automatyczne tej strony z języka angielskiego, jeszcze nie sprawdzone przez rodzimego użytkownika języka.*'
-connected_faqs: [redesign-assessment-ai-era, asynchronous-online-courses-ai]
+connected_faqs: [redesign-assessment-ai-era, asynchronous-online-courses-ai, evidence-against-ai-detectors-education]
 connected_podcasts: [photo-at-the-finish-line]
 connected_videos: [authentic-assessment-ai]
 type: concept

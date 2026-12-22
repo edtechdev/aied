@@ -3,7 +3,7 @@ title: "Kursumda YZ ile Aldatmayı Nasıl Azaltabilirim?"
 created: "2026-10-14T10:36:01-04:00"
 updated: "2026-11-29T11:49:42-05:00"
 type: faq
-connected_faqs: [should-we-use-ai-detectors, redesign-assessment-ai-era, addressing-common-misconceptions-ai-education, top-10-findings-ai-education-instructors]
+connected_faqs: [should-we-use-ai-detectors, redesign-assessment-ai-era, addressing-common-misconceptions-ai-education, top-10-findings-ai-education-instructors, evidence-against-ai-detectors-education]
 connected_videos: [ai-misuse-to-collaboration]
 connected_podcasts: [design-dont-detect]
 weight: 88

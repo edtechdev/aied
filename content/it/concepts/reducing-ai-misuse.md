@@ -2,7 +2,7 @@
 title: Ridurre l'uso improprio dell'IA
 created: "2026-10-14T22:25:00-04:00"
 updated: "2026-12-10T21:21:20-05:00"
-connected_faqs: [reduce-ai-cheating, should-we-use-ai-detectors, designing-ai-into-learning, addressing-common-misconceptions-ai-education, course-ai-policy, reducing-over-reliance]
+connected_faqs: [reduce-ai-cheating, should-we-use-ai-detectors, designing-ai-into-learning, addressing-common-misconceptions-ai-education, course-ai-policy, reducing-over-reliance, evidence-against-ai-detectors-education]
 type: concept
 foundations: [ai-literacy]
 pedagogy: [metacognition, motivation, scaffolding, self-regulated-learning]

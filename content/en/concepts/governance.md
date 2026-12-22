@@ -1,11 +1,11 @@
 ---
 title: AI Governance
 created: "2026-08-13T18:17:22-04:00"
-updated: "2026-12-21T19:11:39-05:00"
+updated: "2026-12-22T09:00:00-05:00"
 type: concept
 foundations: [ai-education]
 ethics: [ethics, privacy]
-connected_faqs: [ai-guidance-children-under-13, institutional-ai-policy]
+connected_faqs: [ai-guidance-children-under-13, institutional-ai-policy, evidence-against-ai-detectors-education]
 level: [higher ed]
 confidence: high
 institutions: [change-management, educational-policy-ai, regulation]
@@ -41,6 +41,10 @@ ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
     role: revision
     date: "2026-12-21"
+    agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-22"
     agent: hermes-agent
 
   - model: deepseek/deepseek-v4.1-flash-1214

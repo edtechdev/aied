@@ -3,6 +3,7 @@ title: "Masuala ya Kisheria na Hatari"
 updated: "2026-12-10T22:58:14-05:00"
 created: "2026-10-13T07:30:00-04:00"
 type: concept
+connected_faqs: [evidence-against-ai-detectors-education]
 foundations: [reducing-ai-misuse]
 assessment: [ai-detection, assessment-validity, remote-proctoring, academic-integrity]
 institutions: [educational-policy-ai, governance, regulation]

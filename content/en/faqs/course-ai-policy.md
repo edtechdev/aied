@@ -1,8 +1,8 @@
 ---
 title: "How Do I Write a Course AI Policy and Communicate It to Students?"
 created: "2026-09-16T15:58:20-04:00"
-updated: "2026-12-16T11:29:00-05:00"
-connected_faqs: [should-we-use-ai-detectors, redesign-assessment-ai-era, institutional-ai-policy, asynchronous-online-courses-ai, adopting-ai-options-and-issues]
+updated: "2026-12-22T09:00:00-05:00"
+connected_faqs: [should-we-use-ai-detectors, redesign-assessment-ai-era, institutional-ai-policy, asynchronous-online-courses-ai, adopting-ai-options-and-issues, evidence-against-ai-detectors-education]
 connected_podcasts: [design-dont-detect]
 weight: 70
 type: faq
@@ -28,6 +28,10 @@ ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1214
     role: revision
     date: "2026-12-16"
+    agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-22"
     agent: hermes-agent
 connected_resources: [teaching-ai, georgia-tech-academic-ai-playbook]
 ---

@@ -3,7 +3,7 @@ title: "¿Cómo puedo rediseñar la evaluación para que una calificación siga 
 created: "2026-09-22T18:29:05-04:00"
 updated: "2026-12-19T12:36:06-05:00"
 type: faq
-connected_faqs: [should-we-use-ai-detectors, reduce-ai-cheating, writing-instruction-ai-best-practices, course-ai-policy]
+connected_faqs: [should-we-use-ai-detectors, reduce-ai-cheating, writing-instruction-ai-best-practices, course-ai-policy, evidence-against-ai-detectors-education]
 connected_resources: [georgia-tech-academic-ai-playbook]
 connected_videos: [authentic-assessment-ai]
 connected_podcasts: [photo-at-the-finish-line, the-async-vacuum]

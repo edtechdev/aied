@@ -2,7 +2,7 @@
 title: "Как ИИ может поддержать учащихся с инвалидностью и нейроотличных учащихся в моём курсе?"
 created: "2026-10-13T20:40:00-04:00"
 updated: "2026-12-16T21:11:41-05:00"
-connected_faqs: [equity-ethics-pedagogical-safety-research, reducing-over-reliance]
+connected_faqs: [equity-ethics-pedagogical-safety-research, reducing-over-reliance, evidence-against-ai-detectors-education]
 weight: 65
 type: faq
 methods: [meta-analysis-systematic-review]

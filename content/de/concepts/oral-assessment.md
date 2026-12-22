@@ -2,7 +2,7 @@
 title: "Mündliche Prüfung"
 created: "2026-09-23T08:35:38-04:00"
 updated: "2026-12-17T15:49:21-05:00"
-connected_faqs: [redesign-assessment-ai-era, ai-feedback-at-scale]
+connected_faqs: [redesign-assessment-ai-era, ai-feedback-at-scale, evidence-against-ai-detectors-education]
 type: concept
 connected_resources: [code-viva]
 foundations: [critical-thinking]

@@ -1,7 +1,7 @@
 ---
 title: "মূল্যায়ন কীভাবে পুনর্নকশা করব, যাতে একটি গ্রেড শিক্ষার্থী কী জানে বা কী করতে পারে সে সম্পর্কে রক্ষণযোগ্য কিছু বলে?"
 created: "2026-08-25T09:20:00-04:00"
-connected_faqs: [should-we-use-ai-detectors, reduce-ai-cheating, writing-instruction-ai-best-practices, course-ai-policy]
+connected_faqs: [should-we-use-ai-detectors, reduce-ai-cheating, writing-instruction-ai-best-practices, course-ai-policy, evidence-against-ai-detectors-education]
 connected_resources: [georgia-tech-academic-ai-playbook]
 connected_videos: [authentic-assessment-ai]
 connected_podcasts: [photo-at-the-finish-line]

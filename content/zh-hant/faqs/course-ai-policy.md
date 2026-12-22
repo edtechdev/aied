@@ -5,7 +5,7 @@ updated: "2026-12-19T13:30:44-05:00"
 translation_of: "faqs/course-ai-policy"
 source_updated: "2026-12-16T11:29:00-05:00"
 translation_note: "此頁面為英文頁面的機器翻譯，尚未經母語者審閱。"
-connected_faqs: [should-we-use-ai-detectors, redesign-assessment-ai-era, institutional-ai-policy, asynchronous-online-courses-ai, adopting-ai-options-and-issues]
+connected_faqs: [should-we-use-ai-detectors, redesign-assessment-ai-era, institutional-ai-policy, asynchronous-online-courses-ai, adopting-ai-options-and-issues, evidence-against-ai-detectors-education]
 connected_resources: [teaching-ai, georgia-tech-academic-ai-playbook]
 connected_podcasts: [design-dont-detect]
 weight: 70

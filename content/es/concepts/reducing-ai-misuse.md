@@ -2,7 +2,7 @@
 title: Reducir el mal uso de la IA
 created: "2026-09-28T21:04:13-04:00"
 updated: "2026-12-17T04:24:11-05:00"
-connected_faqs: [reduce-ai-cheating, should-we-use-ai-detectors, designing-ai-into-learning, addressing-common-misconceptions-ai-education, course-ai-policy, reducing-over-reliance]
+connected_faqs: [reduce-ai-cheating, should-we-use-ai-detectors, designing-ai-into-learning, addressing-common-misconceptions-ai-education, course-ai-policy, reducing-over-reliance, evidence-against-ai-detectors-education]
 connected_podcasts: [design-dont-detect]
 connected_videos: [ai-misuse-to-collaboration]
 type: concept

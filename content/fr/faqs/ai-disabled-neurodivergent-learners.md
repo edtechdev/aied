@@ -38,7 +38,7 @@ ai_assist:
     role: translation
     date: "2026-12-16"
     agent: hermes-agent
-connected_faqs: [equity-ethics-pedagogical-safety-research, reducing-over-reliance]
+connected_faqs: [equity-ethics-pedagogical-safety-research, reducing-over-reliance, evidence-against-ai-detectors-education]
 connected_concepts: [ocr-handwriting-recognition]
 connected_podcasts: [the-illusion-of-universal-access]
 connected_videos: [ai-in-education-equity]

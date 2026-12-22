@@ -1,11 +1,11 @@
 ---
 title: Framing AI Use for Students
 created: "2026-08-19T08:05:00-04:00"
-updated: "2026-12-20T15:14:26-05:00"
+updated: "2026-12-22T09:00:00-05:00"
 type: concept
 foundations: [ai-literacy]
 pedagogy: [collaborative-learning, motivation]
-connected_faqs: [course-ai-policy]
+connected_faqs: [course-ai-policy, evidence-against-ai-detectors-education]
 connected_podcasts: [say-why-framing-ai-use]
 connected_videos: [rethinking-ai-in-education]
 audience: [learners]
@@ -24,6 +24,10 @@ ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1214
     role: revision
     date: "2026-12-20"
+    agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-22"
     agent: hermes-agent
 ---
 

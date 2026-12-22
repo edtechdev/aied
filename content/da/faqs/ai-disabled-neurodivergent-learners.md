@@ -1,7 +1,7 @@
 ---
 title: "Hvordan kan AI støtte studerende med handicap og neurodivergente studerende i mit kursus?"
 created: "2026-09-16T15:58:20-04:00"
-connected_faqs: [equity-ethics-pedagogical-safety-research, reducing-over-reliance]
+connected_faqs: [equity-ethics-pedagogical-safety-research, reducing-over-reliance, evidence-against-ai-detectors-education]
 weight: 65
 type: faq
 methods: [meta-analysis-systematic-review]

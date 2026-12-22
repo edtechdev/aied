@@ -2,7 +2,7 @@
 title: "AI가 내 강좌의 장애와 신경다양성 학습자를 어떻게 지원할 수 있습니까?"
 created: "2026-09-16T15:58:20-04:00"
 updated: "2026-12-20T03:18:51-05:00"
-connected_faqs: [equity-ethics-pedagogical-safety-research, reducing-over-reliance]
+connected_faqs: [equity-ethics-pedagogical-safety-research, reducing-over-reliance, evidence-against-ai-detectors-education]
 connected_concepts: [ocr-handwriting-recognition]
 connected_podcasts: [the-illusion-of-universal-access]
 connected_videos: [ai-in-education-equity]

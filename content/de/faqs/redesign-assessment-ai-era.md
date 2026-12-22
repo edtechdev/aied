@@ -3,7 +3,7 @@ title: "Wie gestalte ich Assessment neu, damit eine Note weiterhin etwas Vertret
 created: "2026-08-25T09:20:00-04:00"
 updated: "2026-12-16T21:11:41-05:00"
 type: faq
-connected_faqs: [should-we-use-ai-detectors, reduce-ai-cheating, writing-instruction-ai-best-practices, course-ai-policy]
+connected_faqs: [should-we-use-ai-detectors, reduce-ai-cheating, writing-instruction-ai-best-practices, course-ai-policy, evidence-against-ai-detectors-education]
 connected_resources: [georgia-tech-academic-ai-playbook]
 connected_videos: [authentic-assessment-ai]
 connected_podcasts: [photo-at-the-finish-line]

@@ -2,7 +2,7 @@
 title: "Усне оцінювання"
 created: "2026-10-13T21:50:00-04:00"
 updated: "2026-12-12T17:45:00-05:00"
-connected_faqs: [redesign-assessment-ai-era, ai-feedback-at-scale]
+connected_faqs: [redesign-assessment-ai-era, ai-feedback-at-scale, evidence-against-ai-detectors-education]
 type: concept
 foundations: [critical-thinking]
 pedagogy: [scaffolding, metacognition]

@@ -2,7 +2,7 @@
 title: 실제적 평가
 created: "2026-08-13T19:55:03-04:00"
 updated: "2026-12-20T03:18:51-05:00"
-connected_faqs: [redesign-assessment-ai-era, asynchronous-online-courses-ai]
+connected_faqs: [redesign-assessment-ai-era, asynchronous-online-courses-ai, evidence-against-ai-detectors-education]
 connected_podcasts: [photo-at-the-finish-line]
 connected_videos: [authentic-assessment-ai]
 type: concept

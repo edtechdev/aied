@@ -1,7 +1,7 @@
 ---
 title: "Πώς συντάσσω μια πολιτική ΤΝ για το μάθημα και την ανακοινώνω στους φοιτητές;"
 created: "2026-09-16T15:58:20-04:00"
-connected_faqs: [should-we-use-ai-detectors, redesign-assessment-ai-era, institutional-ai-policy, asynchronous-online-courses-ai, adopting-ai-options-and-issues]
+connected_faqs: [should-we-use-ai-detectors, redesign-assessment-ai-era, institutional-ai-policy, asynchronous-online-courses-ai, adopting-ai-options-and-issues, evidence-against-ai-detectors-education]
 connected_resources: [teaching-ai, georgia-tech-academic-ai-playbook]
 connected_podcasts: [design-dont-detect]
 weight: 70

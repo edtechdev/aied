@@ -4,7 +4,7 @@ created: "2026-10-12T21:12:00-04:00"
 type: concept
 foundations: [ai-literacy]
 pedagogy: [collaborative-learning, motivation]
-connected_faqs: [course-ai-policy]
+connected_faqs: [course-ai-policy, evidence-against-ai-detectors-education]
 audience: [learners]
 level: [higher ed, k 12]
 confidence: high

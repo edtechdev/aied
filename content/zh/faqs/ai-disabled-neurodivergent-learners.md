@@ -5,7 +5,7 @@ updated: "2026-12-19T13:30:44-05:00"
 weight: 65
 type: faq
 methods: [meta-analysis-systematic-review]
-connected_faqs: [equity-ethics-pedagogical-safety-research, reducing-over-reliance]
+connected_faqs: [equity-ethics-pedagogical-safety-research, reducing-over-reliance, evidence-against-ai-detectors-education]
 connected_concepts: [ocr-handwriting-recognition]
 connected_podcasts: [the-illusion-of-universal-access]
 connected_videos: [ai-in-education-equity]

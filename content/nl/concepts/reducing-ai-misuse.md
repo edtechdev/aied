@@ -1,7 +1,7 @@
 ---
 title: "AI-misbruik verminderen"
 created: "2026-10-27T17:20:00-04:00"
-connected_faqs: [reduce-ai-cheating, should-we-use-ai-detectors, designing-ai-into-learning, addressing-common-misconceptions-ai-education, course-ai-policy, reducing-over-reliance]
+connected_faqs: [reduce-ai-cheating, should-we-use-ai-detectors, designing-ai-into-learning, addressing-common-misconceptions-ai-education, course-ai-policy, reducing-over-reliance, evidence-against-ai-detectors-education]
 type: concept
 foundations: [ai-literacy]
 pedagogy: [metacognition, motivation, scaffolding, self-regulated-learning]

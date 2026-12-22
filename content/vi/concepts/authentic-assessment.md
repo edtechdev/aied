@@ -2,7 +2,7 @@
 title: "Đánh giá thực chất (Authentic Assessment)"
 created: "2026-11-30T10:10:11-05:00"
 updated: "2026-12-10T23:59:07-05:00"
-connected_faqs: [redesign-assessment-ai-era, asynchronous-online-courses-ai]
+connected_faqs: [redesign-assessment-ai-era, asynchronous-online-courses-ai, evidence-against-ai-detectors-education]
 connected_podcasts: [photo-at-the-finish-line]
 connected_videos: [authentic-assessment-ai]
 type: concept

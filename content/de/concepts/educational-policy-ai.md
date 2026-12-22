@@ -7,7 +7,7 @@ foundations: [educational-development]
 connected_podcasts: [the-policy-cascade]
 connected_videos: [ai-in-ed-panic-to-policy]
 ethics: [equity-in-ai-education, ethics]
-connected_faqs: [ai-guidance-children-under-13, institutional-ai-policy, course-ai-policy]
+connected_faqs: [ai-guidance-children-under-13, institutional-ai-policy, course-ai-policy, evidence-against-ai-detectors-education]
 audience: [administrators, instructors, faculty developers]
 level: [higher ed, k 12]
 confidence: high

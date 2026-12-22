@@ -1,7 +1,7 @@
 ---
 title: Evaluative Judgment
 created: "2026-09-10T05:58:00-04:00"
-updated: "2026-12-22T07:40:10-05:00"
+updated: "2026-12-22T09:00:00-05:00"
 connected_podcasts: [photo-at-the-finish-line]
 connected_videos: [authentic-assessment-ai]
 type: concept
@@ -12,7 +12,7 @@ audience: [instructors, learners, assessment designers]
 level: [higher ed]
 confidence: high
 reviewed_by: [editor]
-connected_faqs: [ai-feedback-at-scale, skills-before-delegating-to-ai, before-an-ai-draft, disagree-with-ai-feedback]
+connected_faqs: [ai-feedback-at-scale, skills-before-delegating-to-ai, before-an-ai-draft, disagree-with-ai-feedback, evidence-against-ai-detectors-education]
 connected_concepts: [pedagogical-patterns, ai-education, assessment-validity, feedback, feedback-literacy, formative-assessment, self-assessment, authentic-assessment, academic-integrity, self-regulated-learning, metacognition, critical-thinking, assessment, ai-detection, agency, higher-ed, prerequisite-skills, cognitive-surrender, prior-knowledge, cognitive-offloading, scaffolding, feedback-uptake]
 connected_articles: [ahman-thoren-processes-of-patterning-ai-literacy-2026, ai-internal-feedback-evaluative-judgments, ai-written-admissions-essays-penalized-2026, austin-ai-agents-assignment-redesign-2026, authentic-assessments-generative-ai-pilot-2026, beyond-detection-authentic-assessment-ai-2025, chatgpt-peer-feedback-evaluative-judgement-2025, coauthorship-integrity-reconceptualizing-assessment-validity-for-the-age-of-gene, du-yuan-epistemic-dependence-2026, elkington-human-centred-assessment-value-2026, fang-human-ai-collaboration-patterns-instructional-design-2026, genai-feedback-design-multisite-experiment, hadra-ai-detector-accuracy-efl-2026, judgment-centred-software-engineering-education-2026, learner-centered-feedback-ai, mohamed-temimi-assessment-imperfect-information-disclosure-2026, munoz-misconduct-allegation-evidence-2026, obyrne-co-constructing-ai-boundaries-agency-judgment-2026, pairr-ai-peer-review-2025, rethinking-ai-writing-feedback-literacy, sharma-judgment-visible-genai-assessment-2026, student-perspectives-ai-writing-grading-2026, teichmann-detecting-undetectable-misconduct-2026, valiassist-programming-feedback-validation-by-demonstration-2026, wright-transcription-not-generation-2026, wu-lam-genai-writing-assessment-professors-2026, yan-accountable-judgement-language-assessment-2026, yu-verification-without-criteria-2026, zhan-boud-dawson-genai-feedback-engagement, zhan-boud-du-authentic-assessment-scoping-review-2025, zhang-teachers-judge-creativity-genai-2026, wood-learning-orchestration-genai-2026, khamenehei-cognitive-debt-deskilling-critical-thinking-2026, ban-genai-suggestion-conflict-teacher-judgment-2026, ngoveni-responsible-genai-assessment-odl-2026, valenzuela-ibarra-bottleneck-skills-curricular-design-2026, roinita-human-touch-versus-algorithm-reception-2026, elkhodr-eliciting-student-authority-over-feedback-2026]
 ai_assist:
@@ -44,6 +44,10 @@ ai_assist:
     role: revision
     date: "2026-12-22"
     agent: "Codex"
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-22"
+    agent: hermes-agent
 ---
 
 > **Evaluative judgment** — the capacity to make sound judgments about the quality of one's own work and the work of others, against criteria one can reason about rather than recite. In the [[generative-ai|generative AI]] era it has moved from a desirable graduate attribute to a load-bearing capability: when a tool can produce plausible finished work, the capability that distinguishes a competent learner is the ability to appraise that output — to judge what is good, what is wrong, what to accept, what to reject, and why. This makes evaluative judgment a legitimate object of [[assessment|assessment]] in its own right, and the practical pivot for moving institutions from [[ai-detection|detection]] toward [[assessment-validity|validity-centered]] and [[authentic-assessment|authentic]] assessment design.

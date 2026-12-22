@@ -3,6 +3,7 @@ title: "Tiêu chí đánh giá (Rubrics)"
 created: "2026-11-30T10:24:19-05:00"
 updated: "2026-12-10T23:51:42-05:00"
 type: concept
+connected_faqs: [evidence-against-ai-detectors-education]
 foundations: [critical-thinking]
 pedagogy: [metacognition, self-regulated-learning, scaffolding]
 technology: [generative-ai, human-in-the-loop-ai, prompt-engineering]

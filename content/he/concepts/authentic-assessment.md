@@ -2,7 +2,7 @@
 title: הערכה אותנטית
 created: "2026-10-12T20:40:00-04:00"
 type: concept
-connected_faqs: [redesign-assessment-ai-era, asynchronous-online-courses-ai]
+connected_faqs: [redesign-assessment-ai-era, asynchronous-online-courses-ai, evidence-against-ai-detectors-education]
 connected_podcasts: [photo-at-the-finish-line]
 connected_videos: [authentic-assessment-ai]
 pedagogy: [metacognition, self-regulated-learning]

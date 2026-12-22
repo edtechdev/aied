@@ -2,7 +2,7 @@
 title: "AI मेरे पाठ्यक्रम में विकलांग और न्यूरोडिवर्जेंट शिक्षार्थियों का समर्थन कैसे कर सकता है?"
 created: "2026-09-16T15:58:20-04:00"
 updated: "2026-12-16T21:11:41-05:00"
-connected_faqs: [equity-ethics-pedagogical-safety-research, reducing-over-reliance]
+connected_faqs: [equity-ethics-pedagogical-safety-research, reducing-over-reliance, evidence-against-ai-detectors-education]
 weight: 65
 type: faq
 methods: [meta-analysis-systematic-review]

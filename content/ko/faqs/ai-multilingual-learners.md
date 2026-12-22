@@ -3,7 +3,7 @@ title: "AI가 다국어 학습자의 지식을 오판하지 않고 목소리를 
 created: "2026-10-30T16:00:00-04:00"
 updated: "2026-12-20T03:18:51-05:00"
 type: faq
-connected_faqs: [ai-disabled-neurodivergent-learners, writing-instruction-ai-best-practices, redesign-assessment-ai-era, verify-ai-output, ai-support-reading-comprehension]
+connected_faqs: [ai-disabled-neurodivergent-learners, writing-instruction-ai-best-practices, redesign-assessment-ai-era, verify-ai-output, ai-support-reading-comprehension, evidence-against-ai-detectors-education]
 connected_videos: [authentic-assessment-ai, ai-in-education-equity]
 connected_podcasts: [photo-at-the-finish-line, the-illusion-of-universal-access]
 weight: 72

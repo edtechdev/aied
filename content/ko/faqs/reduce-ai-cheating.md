@@ -3,7 +3,7 @@ title: "제 강좌에서 AI 부정행위를 줄이려면 어떻게 해야 합니
 created: "2026-08-25T09:20:00-04:00"
 updated: "2026-12-09T22:45:00-05:00"
 type: faq
-connected_faqs: [should-we-use-ai-detectors, redesign-assessment-ai-era, addressing-common-misconceptions-ai-education, top-10-findings-ai-education-instructors]
+connected_faqs: [should-we-use-ai-detectors, redesign-assessment-ai-era, addressing-common-misconceptions-ai-education, top-10-findings-ai-education-instructors, evidence-against-ai-detectors-education]
 connected_videos: [ai-misuse-to-collaboration]
 audience: [instructors, assessment designers]
 connected_podcasts: [design-dont-detect]

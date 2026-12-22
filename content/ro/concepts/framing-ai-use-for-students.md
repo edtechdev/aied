@@ -1,7 +1,7 @@
 ---
 title: Modul în care folosirea IA este enunțată pentru elevi
 created: "2026-10-27T17:15:01-04:00"
-connected_faqs: [course-ai-policy]
+connected_faqs: [course-ai-policy, evidence-against-ai-detectors-education]
 type: concept
 foundations: [ai-literacy]
 pedagogy: [collaborative-learning, motivation]

@@ -8,7 +8,7 @@ translation_note: "Ini terjemahan mesin bagi halaman bahasa Inggeris, belum dise
 type: concept
 foundations: [ai-education]
 ethics: [ethics, privacy]
-connected_faqs: [ai-guidance-children-under-13, institutional-ai-policy]
+connected_faqs: [ai-guidance-children-under-13, institutional-ai-policy, evidence-against-ai-detectors-education]
 level: [higher ed]
 confidence: high
 institutions: [change-management, educational-policy-ai, regulation]

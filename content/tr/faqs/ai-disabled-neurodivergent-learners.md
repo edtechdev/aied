@@ -1,7 +1,7 @@
 ---
 title: "Kursumda Engelli ve Nöroçeşitli Öğrenenleri YZ Nasıl Destekleyebilir?"
 created: "2026-10-14T22:15:00-04:00"
-connected_faqs: [equity-ethics-pedagogical-safety-research, reducing-over-reliance]
+connected_faqs: [equity-ethics-pedagogical-safety-research, reducing-over-reliance, evidence-against-ai-detectors-education]
 weight: 65
 updated: "2026-12-16T21:11:41-05:00"
 type: faq

@@ -6,7 +6,7 @@ translation_of: "faqs/ai-multilingual-learners"
 source_updated: "2026-12-17T20:22:47-05:00"
 translation_note: "此頁面為英文頁面的機器翻譯，尚未經母語者審閱。"
 type: faq
-connected_faqs: [ai-disabled-neurodivergent-learners, writing-instruction-ai-best-practices, redesign-assessment-ai-era, verify-ai-output, ai-support-reading-comprehension]
+connected_faqs: [ai-disabled-neurodivergent-learners, writing-instruction-ai-best-practices, redesign-assessment-ai-era, verify-ai-output, ai-support-reading-comprehension, evidence-against-ai-detectors-education]
 connected_podcasts: [photo-at-the-finish-line, the-illusion-of-universal-access]
 connected_videos: [authentic-assessment-ai, ai-in-education-equity]
 weight: 72

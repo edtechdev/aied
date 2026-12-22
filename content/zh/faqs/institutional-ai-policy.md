@@ -7,7 +7,7 @@ connected_videos: [ai-in-ed-panic-to-policy]
 weight: 65
 type: faq
 ethics: [equity-in-ai-education, ethics, privacy]
-connected_faqs: [course-ai-policy, equity-ethics-pedagogical-safety-research, adopting-ai-options-and-issues]
+connected_faqs: [course-ai-policy, equity-ethics-pedagogical-safety-research, adopting-ai-options-and-issues, evidence-against-ai-detectors-education]
 research_method: [policy analysis, literature review, delphi]
 audience: [administrators, policymakers, institutions]
 level: [higher ed]

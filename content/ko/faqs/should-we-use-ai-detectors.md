@@ -3,7 +3,7 @@ title: "AI 탐지기를 사용해야 할까요?"
 created: "2026-09-17T09:21:00-04:00"
 updated: "2026-12-20T03:18:51-05:00"
 type: faq
-connected_faqs: [redesign-assessment-ai-era, course-ai-policy, reduce-ai-cheating, addressing-common-misconceptions-ai-education]
+connected_faqs: [redesign-assessment-ai-era, course-ai-policy, reduce-ai-cheating, addressing-common-misconceptions-ai-education, evidence-against-ai-detectors-education]
 connected_podcasts: [design-dont-detect, the-async-vacuum]
 audience: [instructors, administrators, assessment professionals]
 weight: 85

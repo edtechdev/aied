@@ -9,8 +9,8 @@ assessment: [formative-assessment, peer-assessment, ai-feedback-quality]
 audience: [instructors, instructional designers, faculty developers]
 level: [higher ed, k 12]
 confidence: high
-connected_faqs: [designing-ai-into-learning]
-connected_resources: [learning-design-wiki]
+connected_faqs: [designing-ai-into-learning, evidence-against-ai-detectors-education]
+connected_resources: [learning-design-wiki, ai-ready-learning-pathways]
 contributors: [editor]
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017

@@ -2,7 +2,7 @@
 title: التقييم الشفهي
 created: "2026-10-12T15:40:00-04:00"
 updated: "2026-12-12T16:22:12-05:00"
-connected_faqs: [redesign-assessment-ai-era, ai-feedback-at-scale]
+connected_faqs: [redesign-assessment-ai-era, ai-feedback-at-scale, evidence-against-ai-detectors-education]
 type: concept
 foundations: [critical-thinking]
 pedagogy: [scaffolding, metacognition]

@@ -1,7 +1,7 @@
 ---
 title: "Стоит ли использовать детекторы ИИ?"
 created: "2026-10-13T13:45:45-04:00"
-connected_faqs: [redesign-assessment-ai-era, course-ai-policy, reduce-ai-cheating, addressing-common-misconceptions-ai-education]
+connected_faqs: [redesign-assessment-ai-era, course-ai-policy, reduce-ai-cheating, addressing-common-misconceptions-ai-education, evidence-against-ai-detectors-education]
 connected_podcasts: [design-dont-detect]
 audience: [instructors, administrators, assessment professionals]
 weight: 85

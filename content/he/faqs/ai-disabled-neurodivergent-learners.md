@@ -1,7 +1,7 @@
 ---
 title: כיצד בינה מלאכותית יכולה לתמוך בתלמידים עם מוגבלות ונוירו-מגוונים בקורס שלי?
 created: "2026-10-12T19:20:00-04:00"
-connected_faqs: [equity-ethics-pedagogical-safety-research, reducing-over-reliance]
+connected_faqs: [equity-ethics-pedagogical-safety-research, reducing-over-reliance, evidence-against-ai-detectors-education]
 weight: 65
 type: faq
 methods: [meta-analysis-systematic-review]

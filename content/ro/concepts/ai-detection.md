@@ -14,7 +14,7 @@ ethics: [equity-in-ai-education]
 audience: [learners]
 level: [higher ed]
 confidence: high
-connected_faqs: [addressing-common-misconceptions-ai-education, should-we-use-ai-detectors, reduce-ai-cheating, ai-guidance-children-under-13]
+connected_faqs: [addressing-common-misconceptions-ai-education, should-we-use-ai-detectors, reduce-ai-cheating, ai-guidance-children-under-13, evidence-against-ai-detectors-education]
 institutions: [educational-policy-ai]
 contributors: [editor]
 ai_assist:

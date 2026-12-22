@@ -8,7 +8,7 @@ translation_note: "இந்தப் பக்கம் ஆங்கிலப�
 type: concept
 foundations: [ai-literacy]
 pedagogy: [collaborative-learning, motivation]
-connected_faqs: [course-ai-policy]
+connected_faqs: [course-ai-policy, evidence-against-ai-detectors-education]
 connected_podcasts: [say-why-framing-ai-use]
 connected_videos: [rethinking-ai-in-education]
 audience: [learners]

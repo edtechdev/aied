@@ -3,6 +3,7 @@ title: "Mga Rubrik (Rubrics)"
 created: "2026-12-14T13:17:46-05:00"
 updated: "2026-12-14T13:17:46-05:00"
 type: concept
+connected_faqs: [evidence-against-ai-detectors-education]
 foundations: [critical-thinking]
 pedagogy: [metacognition, self-regulated-learning, scaffolding]
 technology: [generative-ai, human-in-the-loop-ai, prompt-engineering]

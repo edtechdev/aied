@@ -3,6 +3,7 @@ title: Rúbricas
 created: "2026-11-23T14:15:00-05:00"
 updated: "2026-12-19T12:36:06-05:00"
 type: concept
+connected_faqs: [evidence-against-ai-detectors-education]
 foundations: [critical-thinking]
 pedagogy: [metacognition, self-regulated-learning, scaffolding]
 technology: [generative-ai, human-in-the-loop-ai, prompt-engineering]

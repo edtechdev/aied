@@ -3,7 +3,7 @@ title: "ডিটেক্টর স্কোর দিয়ে অসদাচ
 created: "2026-09-17T09:21:00-04:00"
 updated: "2026-11-25T19:03:42-05:00"
 type: faq
-connected_faqs: [redesign-assessment-ai-era, course-ai-policy, reduce-ai-cheating, addressing-common-misconceptions-ai-education]
+connected_faqs: [redesign-assessment-ai-era, course-ai-policy, reduce-ai-cheating, addressing-common-misconceptions-ai-education, evidence-against-ai-detectors-education]
 connected_podcasts: [design-dont-detect]
 weight: 85
 assessment: [ai-detection, assessment-validity, academic-integrity]

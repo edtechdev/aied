@@ -2,6 +2,7 @@
 title: Questioni e rischi giuridici
 created: "2026-10-14T21:55:00-04:00"
 type: concept
+connected_faqs: [evidence-against-ai-detectors-education]
 foundations: [reducing-ai-misuse]
 assessment: [ai-detection, assessment-validity, remote-proctoring, academic-integrity]
 institutions: [educational-policy-ai, governance, regulation]

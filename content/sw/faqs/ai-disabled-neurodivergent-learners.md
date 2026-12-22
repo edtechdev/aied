@@ -1,7 +1,7 @@
 ---
 title: "AI Inawezaje Kuwasaidia Wanafunzi Wenye Ulemavu na Wanavyojitofautisha Kinejrupi katika Kozi Yangu?"
 created: "2026-10-13T06:20:00-04:00"
-connected_faqs: [equity-ethics-pedagogical-safety-research, reducing-over-reliance]
+connected_faqs: [equity-ethics-pedagogical-safety-research, reducing-over-reliance, evidence-against-ai-detectors-education]
 weight: 65
 type: faq
 methods: [meta-analysis-systematic-review]

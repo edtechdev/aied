@@ -1,9 +1,9 @@
 ---
 title: "How Can AI Support Multilingual Learners Without Misjudging Their Knowledge or Erasing Their Voice?"
 created: "2026-10-30T11:34:03-04:00"
-updated: "2026-12-17T20:22:47-05:00"
+updated: "2026-12-22T09:00:00-05:00"
 type: faq
-connected_faqs: [ai-disabled-neurodivergent-learners, writing-instruction-ai-best-practices, redesign-assessment-ai-era, verify-ai-output, ai-support-reading-comprehension]
+connected_faqs: [ai-disabled-neurodivergent-learners, writing-instruction-ai-best-practices, redesign-assessment-ai-era, verify-ai-output, ai-support-reading-comprehension, evidence-against-ai-detectors-education]
 connected_podcasts: [photo-at-the-finish-line, the-illusion-of-universal-access]
 connected_videos: [authentic-assessment-ai, ai-in-education-equity]
 weight: 72
@@ -20,6 +20,10 @@ ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
     role: revision
     date: "2026-10-30"
+    agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-22"
     agent: hermes-agent
 ---
 

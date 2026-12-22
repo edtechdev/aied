@@ -15,7 +15,7 @@ ai_assist:
     role: translation
     date: "2026-12-09"
     agent: hermes-agent
-connected_faqs: [redesign-assessment-ai-era, reporting-interpreting-aied-research, asynchronous-online-courses-ai, checking-whether-educational-ai-works, choosing-and-testing-educational-ai-models]
+connected_faqs: [redesign-assessment-ai-era, reporting-interpreting-aied-research, asynchronous-online-courses-ai, checking-whether-educational-ai-works, choosing-and-testing-educational-ai-models, evidence-against-ai-detectors-education]
 connected_podcasts: [compressed-to-the-middle, photo-at-the-finish-line, the-async-vacuum]
 connected_videos: [authentic-assessment-ai, demystifying-ai-grading]
 type: concept

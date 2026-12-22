@@ -5,7 +5,7 @@ updated: "2026-12-19T13:30:44-05:00"
 translation_of: "faqs/ai-disabled-neurodivergent-learners"
 source_updated: "2026-12-18T15:17:04-05:00"
 translation_note: "此頁面為英文頁面的機器翻譯，尚未經母語者審閱。"
-connected_faqs: [equity-ethics-pedagogical-safety-research, reducing-over-reliance]
+connected_faqs: [equity-ethics-pedagogical-safety-research, reducing-over-reliance, evidence-against-ai-detectors-education]
 connected_concepts: [ocr-handwriting-recognition]
 connected_podcasts: [the-illusion-of-universal-access]
 connected_videos: [ai-in-education-equity]

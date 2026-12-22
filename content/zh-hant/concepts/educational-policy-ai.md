@@ -18,7 +18,7 @@ ai_assist:
 type: concept
 foundations: [educational-development]
 ethics: [equity-in-ai-education, ethics]
-connected_faqs: [ai-guidance-children-under-13, institutional-ai-policy, course-ai-policy]
+connected_faqs: [ai-guidance-children-under-13, institutional-ai-policy, course-ai-policy, evidence-against-ai-detectors-education]
 connected_podcasts: [the-policy-cascade]
 connected_videos: [ai-in-ed-panic-to-policy]
 audience: [administrators, instructors, faculty developers]
