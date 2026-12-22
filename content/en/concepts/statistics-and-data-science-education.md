@@ -1,7 +1,7 @@
 ---
 title: "Statistics and Data Science Education"
 created: "2026-10-25T11:40:00-04:00"
-updated: "2026-12-20T04:47:21-05:00"
+updated: "2026-12-21T20:21:45-05:00"
 contributors: [editor]
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
@@ -20,6 +20,10 @@ ai_assist:
     role: revision
     date: "2026-12-20"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: revision
+    date: "2026-12-21"
+    agent: hermes-agent
 type: concept
 foundations: [ai-education]
 pedagogy: [inquiry-based-learning, situated-learning, scaffolding]
@@ -29,7 +33,7 @@ discipline: [statistics and data science education]
 confidence: medium
 reviewed_by: [editor]
 connected_concepts: [math-education, cs-education, stem-education, discipline-specific-aied, assessment-validity, automated-question-generation, personalized-learning, inquiry-based-learning, situated-learning, intelligent-tutoring, explainable-ai]
-connected_articles: [arthur-dagflow-agentic-synthetic-data-statistics-2026, ai-tutor-statistical-programming-adoption-2026, student-llm-use-ai-question-difficulty-data-science-2026, tactile-statistical-graphs-accessibility, lund-socially-accountable-data-science-xai-2026, su-genai-statistical-output-reasoning-2026]
+connected_articles: [arthur-dagflow-agentic-synthetic-data-statistics-2026, ai-tutor-statistical-programming-adoption-2026, student-llm-use-ai-question-difficulty-data-science-2026, tactile-statistical-graphs-accessibility, lund-socially-accountable-data-science-xai-2026, su-genai-statistical-output-reasoning-2026, dong-graduate-curricula-ready-prepare-social-2026]
 ---
 
 > **Statistics and data [[science-education|science education]]** — teaching [[learners|learners]] to reason about data: framing a question, planning a study, collecting and inspecting data, analyzing it, and communicating what the evidence will and will not support. In [[ai-education|AI in education]] it shares the [[math-education|math education]] focus on reasoning with right and wrong answers, but its signature pedagogy turns on the **material**: the dataset, the chart, the code. That is why the distinctive AI question here is rarely "can the model explain a concept" and more often "can it produce or scaffold the artifact the lesson runs on". Those artifacts are a synthetic dataset with knowable structure, a tactile chart a blind student can read, a practice question whose stated difficulty is honest, an R tutor that withholds the answer. Because the artifact can now be generated, the discipline's central risk is that generated artifacts carry claims nobody validated.
@@ -78,6 +82,8 @@ Scaffolding quality matters independently of access. An experimental comparison 
 **The oral exam is the format a chatbot cannot sit for you.** A two-model [[conversational-ai|conversational examiner]] grounded in the course PDFs ran in a bachelor statistics course, and eleven of nineteen students used it for formative practice in the week before the exam ([[shingjergji-automatic-conversational-assessment-2026|Shingjergji et al. (2026)]]). The six who also returned for a no-stakes summative session averaged 42.57 of 46 on the course exam against 39.2 for the thirteen who did not, while their bot-assigned summative grades barely tracked exam grades at all. The two arms point opposite ways: as practice, the dialogue is worth scheduling; as a grade, it is not yet a measurement. That distinction is the discipline's own argument for keeping oral examination where the construct is reasoning under questioning.
 
 ## What the evidence does not yet establish
+
+U.S. graduate programs in social science prepare social data scientists for a narrow slice of the skills employers list, with research and statistics crowding out machine learning. [[dong-graduate-curricula-ready-prepare-social-2026|Dong et al. (2026)]] analyzed 97 public coursework plans from research universities against ten skills drawn from LinkedIn postings and prior literature, coding each program by keyword and modeling the indicators with Rasch. Technical skills were largely absent while research and statistics were covered. The authors propose cross-school joint programs and cognate electives, but do not test these remedies; their binary keyword coding cannot show depth.
 
 - **No learning-gain evidence for generated datasets.** The synthetic-data design is demonstrated through a single case study with no student users and no comparison against a real dataset or against an instructor hand-building a generator.
 - **No validated difficulty or quality metadata.** The one audit found generated labels uncorrelated with performance, so the field has a demonstration of the failure rather than a working calibration method.

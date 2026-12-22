@@ -7,7 +7,7 @@
 > **Scope of this file:** it lists work in progress only — articles whose full text is still being sought, and pages waiting on a source before their practice and limitations sections can be written. Candidates appear here only while they are being pursued, and no outcome is recorded; items judged unsuitable for the knowledge base are tracked outside this repository.
 
 **Last updated:** 2026-12-20
-**Total backlog:** 7 articles awaiting a full text · 76 candidates ranked for a later run · 52 truncated source texts awaiting PDFs · 19 pages awaiting a full text before their practice and limitations sections can be written
+**Total backlog:** 7 articles awaiting a full text · 66 candidates ranked for a later run · 52 truncated source texts awaiting PDFs · 19 pages awaiting a full text before their practice and limitations sections can be written
 
 ## Awaiting full text
 
@@ -61,7 +61,7 @@ In-scope candidates from the 2026-12-18..21 scan ranked worth ingesting but beyo
 
 ## Ranked for a later run — 2026-12-20 (open-access scan)
 
-Open-access candidates from the 2026-12-20 scan, screened against the wiki and the existing backlog. All 83 candidates are queued here; no per-run cap limits how many may be added to the backlog.
+Open-access candidates from the 2026-12-20 scan, screened against the wiki and the existing backlog. All 73 candidates are queued here; no per-run cap limits how many may be added to the backlog.
 
 - [Emotion-related responses in VR classroom simulations: An AI-based analysis of preservice teachers’ conflict management](https://doi.org/10.1007/s10639-026-14140-8) — DOI: 10.1007/s10639-026-14140-8
 - [Beyond AI Literacy: Exploring Pre-Service Teachers’ Pedagogical and Ethical Reasoning in Generative AI Integration in Education](https://doi.org/10.1177/07356331261479569) — DOI: 10.1177/07356331261479569
@@ -93,16 +93,6 @@ Open-access candidates from the 2026-12-20 scan, screened against the wiki and t
 - [Can Generative
                     AI
                     support the learning agency of students with disability? A case study of an Australian secondary school](https://doi.org/10.1111/bjet.70048) — DOI: 10.1111/bjet.70048
-- [Cross-faculty analysis of AI-enhanced civic character education on digital citizenship development](https://doi.org/10.3389/feduc.2025.1690799) — DOI: 10.3389/feduc.2025.1690799
-- [Are U.S. graduate curricula ready to prepare social data scientists for the AI era?](https://doi.org/10.3389/feduc.2025.1657651) — DOI: 10.3389/feduc.2025.1657651
-- [AI use in academic research: Examining the mediating effect of user experience and the moderating effect of disciplinary context on perceived integrity](https://doi.org/10.3389/feduc.2025.1711539) — DOI: 10.3389/feduc.2025.1711539
-- [Persona pedagogica in crisis: are educators becoming data custodians in the age of AI?](https://doi.org/10.3389/frai.2025.1743016) — DOI: 10.3389/frai.2025.1743016
-- [Artificial intelligence in education: applications and limitations for teachers in low- and middle-income countries](https://doi.org/10.3389/feduc.2025.1681836) — DOI: 10.3389/feduc.2025.1681836
-- [Fine-grained causal effect estimation of learning resources via dynamic causal heterogeneous graph neural networks](https://doi.org/10.1038/s41598-025-34421-5) — DOI: 10.1038/s41598-025-34421-5
-- [Understanding higher education students’ reluctance to adopt GenAI in learning in Latvia and Ukraine](https://doi.org/10.3389/feduc.2025.1676900) — DOI: 10.3389/feduc.2025.1676900
-- [Parental preferences for AI-powered early childhood education tools: a choice experiment](https://doi.org/10.1007/s44436-025-00025-z) — DOI: 10.1007/s44436-025-00025-z
-- [The impact of generative AI on academic reading and writing: a synthesis of recent evidence (2023–2025)](https://doi.org/10.3389/feduc.2025.1711718) — DOI: 10.3389/feduc.2025.1711718
-- [Teacher training in the age of AI: impact on AI literacy and teachers’ attitudes](https://doi.org/10.3389/feduc.2025.1671306) — DOI: 10.3389/feduc.2025.1671306
 - [Enhancing creative writing through AI-powered co-creation with cognitive and emotional outcomes](https://doi.org/10.1038/s41598-025-34416-2) — DOI: 10.1038/s41598-025-34416-2
 - [Engagement with AI in teacher education—discourses, processes of domestication and dynamics of transformation](https://doi.org/10.3389/feduc.2025.1694082) — DOI: 10.3389/feduc.2025.1694082
 - [Supervised machine learning models for predicting student mathematics performance in Somaliland primary examinations 2023](https://doi.org/10.1038/s41598-025-33971-y) — DOI: 10.1038/s41598-025-33971-y

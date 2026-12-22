@@ -1,7 +1,7 @@
 ---
 title: Parents and Families
 created: "2026-09-16T14:29:36-04:00"
-updated: "2026-12-20T19:49:31-05:00"
+updated: "2026-12-21T20:21:45-05:00"
 type: concept
 connected_resources: [ai-guidance-by-age]
 foundations: [ai-literacy]
@@ -13,7 +13,7 @@ audience: [instructors, policymakers, researchers]
 level: [preschool, primary education, secondary, k 12]
 reviewed_by: [editor]
 connected_concepts: [developmental-psychology, stakeholders, early-childhood-elementary-ai-education, ai-use-disclosure, ai-literacy, equity-in-ai-education, digital-divide, conversational-ai, self-determination-theory, cognitive-offloading, intelligent-tutoring]
-connected_articles: [ai-connectedness-adolescent-mental-health-2026, paratutor-parent-child-tutoring, liao-role-adaptive-ai-companion-book-talk-2026, family-school-autonomy-support-genai-2026, raise-framework-ai-education-reporting-2026, k12-teachers-ai-companion-literacy-2026, ai-play-framework-early-childhood-2026, all-girls-genai-makerspace-gender-equity-2026, creative-project-approach-ai-early-childhood-2025, demir-akar-ai-media-literacy-children-2026, virtual-tutoring-computer-assisted-learning-takeup-2026, stromberg-generative-ai-learning-penalty-secondary-2026, the-scaffolded-ai-literacy-sail-framework-results-of-a-delphi-study-for-equitabl, llm-family-education-activity-theory-2026, handa-half-million-people-want-ai-2026, xu-exploring-learner-parent-interaction-patterns-2026]
+connected_articles: [ai-connectedness-adolescent-mental-health-2026, paratutor-parent-child-tutoring, liao-role-adaptive-ai-companion-book-talk-2026, family-school-autonomy-support-genai-2026, raise-framework-ai-education-reporting-2026, k12-teachers-ai-companion-literacy-2026, ai-play-framework-early-childhood-2026, all-girls-genai-makerspace-gender-equity-2026, creative-project-approach-ai-early-childhood-2025, demir-akar-ai-media-literacy-children-2026, virtual-tutoring-computer-assisted-learning-takeup-2026, stromberg-generative-ai-learning-penalty-secondary-2026, the-scaffolded-ai-literacy-sail-framework-results-of-a-delphi-study-for-equitabl, llm-family-education-activity-theory-2026, handa-half-million-people-want-ai-2026, xu-exploring-learner-parent-interaction-patterns-2026, mbithi-parental-preferences-powered-early-childhood-2026]
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1214
     role: revision
@@ -22,6 +22,10 @@ ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1214
     role: revision
     date: "2026-12-20"
+    agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: revision
+    date: "2026-12-21"
     agent: hermes-agent
 ---
 
@@ -77,6 +81,8 @@ Direct evidence on what parents know, fear and ask for is thin, and parents most
 What a parent would need in order to take part in any of this is defined, in effect, by AI literacy frameworks built for schools. [[the-scaffolded-ai-literacy-sail-framework-results-of-a-delphi-study-for-equitabl|MacCallum, Parsons, and Mohaghegh (2026)]] designed SAIL to be age-agnostic, treating its Level 1 competencies — understanding and exploring AI — as essential for all ages, which places adults in the same progression as children rather than as its instructors. Families also occupy a formal role in research itself: [[raise-framework-ai-education-reporting-2026|Allison (2026)]] asks authors to report participant context and socio-demographic characteristics, [[accessibility|accessibility]] and cultural fit, and ethical review, consent and data [[governance|governance]] — the obligations through which a family's consent, data and context become visible at all.
 
 ## Access and equity across families
+
+Kenyan parents will pay premiums for comprehensive control and mathematics content in AI-powered early childhood tools, but discount designs that require them to sit with the child. [[mbithi-parental-preferences-powered-early-childhood-2026|Mbithi and Maina (2026)]] ran a discrete choice experiment with 451 parents using five attributes and converted coefficients into willingness-to-pay estimates. Mixed-interaction designs drew a substantial negative valuation, which the authors treat as a time-poverty result. The households that valued the features most were lower-income and less-educated, raising equity concerns about a two-tier market. The preferences are stated about hypothetical profiles and cannot predict actual take-up.
 
 Cost and connectivity shape what families can use before any question of pedagogy arises. In the makerspace study, [[all-girls-genai-makerspace-gender-equity-2026|Liu et al. (2026)]] document both a cost barrier and a design barrier: the free image generator Playground dropped its free functions for a paid "pro" tier the under-resourced nonprofit could not absorb, and the tools accepted only English prompts, disadvantaging girls without English confidence. [[creative-project-approach-ai-early-childhood-2025|Yang, Li, and Lee (2025)]] flag cost and access as widening the [[digital-divide|digital divide]]. The take-up result in [[virtual-tutoring-computer-assisted-learning-takeup-2026|Oreopoulos, Dong, and Low (2026)]] is an equity result as well as a design one: the families lost in Year 1 were lost to administrative steps, and the intervention that recovered them was built around the family's own teacher and a fixed weekly slot.
 

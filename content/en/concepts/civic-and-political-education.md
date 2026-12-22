@@ -1,7 +1,7 @@
 ---
 title: Civic and Political Education
 created: "2026-11-04T15:58:10-05:00"
-updated: "2026-12-16T03:20:22-05:00"
+updated: "2026-12-21T20:21:45-05:00"
 type: concept
 foundations: [ai-literacy, critical-thinking, teacher-role]
 pedagogy: [critical-pedagogy, lifelong-learning]
@@ -27,8 +27,12 @@ ai_assist:
     role: revision
     date: "2026-12-16"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: revision
+    date: "2026-12-21"
+    agent: hermes-agent
 connected_concepts: [humanities-education, critical-thinking, ai-literacy, ethics, ai-misuse-learning-harm, critical-pedagogy, evaluative-judgment, global-south, governance, teacher-role]
-connected_articles: [civic-education-ai-lesson-plans, nkalanga-digital-borders-civic-literacy-2026, critical-media-literacy-education-2026, fagerlund-competency-agency-purposes-ai-education-2026, zhai-science-literacy-generative-ai-coherence-2026, rudolph-ai-myths-critical-higher-ed, ai-lifelong-learning-policy, generative-ai-governance-education-scoping-review-2026, muniz-samayoa-genai-erosion-critical-democratic-citizenship-2026]
+connected_articles: [civic-education-ai-lesson-plans, nkalanga-digital-borders-civic-literacy-2026, critical-media-literacy-education-2026, fagerlund-competency-agency-purposes-ai-education-2026, zhai-science-literacy-generative-ai-coherence-2026, rudolph-ai-myths-critical-higher-ed, ai-lifelong-learning-policy, generative-ai-governance-education-scoping-review-2026, muniz-samayoa-genai-erosion-critical-democratic-citizenship-2026, warlim-cross-faculty-analysis-enhanced-civic-2026]
 ---
 
 > **Civic and Political Education** — the part of [[k-12|schooling]] that prepares people to understand institutions, reason about public problems, and act as citizens rather than private individuals. [[civic-education-ai-lesson-plans|Trust et al. (2025)]] treat it as a domain with distinctive goals: critical engagement with power, multicultural perspectives, and action on social issues. The literature names the topic but holds little evidence on it.
@@ -45,6 +49,8 @@ connected_articles: [civic-education-ai-lesson-plans, nkalanga-digital-borders-c
 Civic and political education covers how schools prepare people for public life: governmental structures, the rights and obligations of citizens, public reasoning about contested problems, participation in collective decisions, and the [[information-and-media-literacy|information skills]] public argument requires. [[critical-media-literacy-education-2026|Santos-Albardía et al. (2025)]] describe the goal as participatory and critical citizenship, not tool proficiency. [[nkalanga-digital-borders-civic-literacy-2026|Nkalanga (2026)]] locates it in [[social-sciences-education|Social Sciences]], Geography, and Life Orientation, where citizenship and human rights are already taught. The territory is defined by adjacent work rather than by a civic education literature.
 
 ## What civic education covers
+
+A locally framed AI civics platform improved both civic character and digital citizenship more than traditional instruction, with digital citizenship carrying the path from engagement to character. [[warlim-cross-faculty-analysis-enhanced-civic-2026|Warlim et al. (2026)]] assigned 240 Indonesian undergraduates from engineering education and language and literature education to a semester of AI-enhanced or traditional civic education built around Pancasila values. The platform combined adaptive content, rule-based NLP feedback, analytics dashboards and culturally responsive materials. Both outcomes rose, digital citizenship more strongly, and engineering students responded differently from language students. One university and self-report scales bound the claim.
 
 The domain is broader than a civics course. It includes institutional knowledge, public reasoning, a disposition to participate, and judgment about information used in argument. [[zhai-science-literacy-generative-ai-coherence-2026|Zhai et al. (2026)]] show the breadth from another discipline. Their Vision II covers science in everyday and civic life; Vision III covers action at community and societal levels, tied to democracy and issues such as vaccination and climate. They note that Vision III is the least served by standards and assessments.
 
