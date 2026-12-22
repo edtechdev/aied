@@ -1,7 +1,7 @@
 ---
 title: Activity Theory
 created: "2026-08-26T08:20:00-04:00"
-updated: "2026-12-20T14:59:56-05:00"
+updated: "2026-12-21T22:54:42-05:00"
 type: concept
 foundations: [teacher-role]
 pedagogy: [activity-theory-aied, learning-theories, sociocultural-learning]
@@ -11,7 +11,7 @@ level: [higher ed, k 12]
 confidence: high
 reviewed_by: [editor]
 connected_concepts: [sociocultural-learning, learning-theories, distributed-cognition, situated-learning, agency, teacher-role, learning-analytics, generative-ai, technology-acceptance-model]
-connected_articles: [jiang-genai-activity-theory-disciplines-2026, genai-runaway-object-math-higher-ed, raffaghelli-situated-ai-ethics-2026, activity-theory-teachers-adoption-ai-sem-2026, lee-anson-k12-teachers-ai-activity-theory, ai-disruption-engineering-education-chat-2026, activity-theory-teacher-pd-ai-agent-design-2026, chat-anchored-learning-analytics-ai-literacy-2026, llm-family-education-activity-theory-2026, generative-ai-mediational-agent-sociocultural-2026, mensah-genai-licensure-exam-prep-ghana-2026]
+connected_articles: [jiang-genai-activity-theory-disciplines-2026, genai-runaway-object-math-higher-ed, raffaghelli-situated-ai-ethics-2026, activity-theory-teachers-adoption-ai-sem-2026, lee-anson-k12-teachers-ai-activity-theory, ai-disruption-engineering-education-chat-2026, activity-theory-teacher-pd-ai-agent-design-2026, chat-anchored-learning-analytics-ai-literacy-2026, llm-family-education-activity-theory-2026, generative-ai-mediational-agent-sociocultural-2026, mensah-genai-licensure-exam-prep-ghana-2026, gedera-reshaping-business-education-activity-theory-2026]
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1214
     role: revision
@@ -20,6 +20,10 @@ ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1214
     role: revision
     date: "2026-12-20"
+    agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: revision
+    date: "2026-12-21"
     agent: hermes-agent
 ---
 
@@ -71,6 +75,8 @@ Activity theory sits within the [[sociocultural-learning|sociocultural]] family 
 Activity theory is one of the systems traditions [[learning-environments-as-systems|learning environments as systems]] draws on. Its activity system — subject, object, tools, community, rules, division of labor — is the most fully specified parts-and-interactions model, and its insistence that contradictions drive development makes it a diagnostic instrument, not only a description.
 
 ## Key research themes
+
+A purpose-built generative AI teaching assistant in business courses mediated self-directed learning and redistributed feedback work between students and lecturer. [[gedera-reshaping-business-education-activity-theory-2026|Gedera and Griffiths (2026)]] used activity theory and an explanatory sequential mixed-methods design at Auckland University of Technology, combining surveys, interviews and reflective field notes. Students reported faster formative feedback, scaffolded understanding and greater autonomy; the lecturer described relief from repeated feedback rounds. Uneven feedback quality and difficulties for non-native English speakers also appeared. It is one institution and one tool.
 
 - **How AI redistributes the division of labor** in teaching, learning, and research activity systems.
 - **Systemic contradictions** as drivers of norm change and expansive transformation in AI-augmented education.

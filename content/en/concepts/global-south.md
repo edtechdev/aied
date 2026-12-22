@@ -1,7 +1,7 @@
 ---
 title: Global South
 created: "2026-08-18T14:55:00-04:00"
-updated: "2026-12-21T19:11:39-05:00"
+updated: "2026-12-21T22:54:42-05:00"
 type: concept
 foundations: [ai-literacy]
 technology: [generative-ai]
@@ -10,7 +10,7 @@ level: [higher ed, k 12]
 confidence: high
 reviewed_by: [editor]
 connected_concepts: [differential-effects-across-learner-groups, equity-in-ai-education, generative-ai, culturally-relevant-pedagogy, ai-literacy, higher-ed, k-12, inclusive-learning, technology-acceptance-model, benchmark, rural-education]
-connected_articles: [genai-assessment-african-higher-education-review-2026, adeniranye-ai-integration-nigerian-higher-education-2026, nguyen-genai-global-south-review-2026, socio-cognitive-genai-adoption-engineering-2026, connected-ai-lesson-planning-vietnam, iks-instruct-dataset-indian-knowledge, nsmq-riddles-science-math-benchmark, genai-minoritized-knowledges-disability, llm-cultural-relevance-k12, genai-integration-constructivist-higher-ed-bangladesh-2026, khlaif-assistive-genai-visually-impaired-2026, culturally-aware-student-stress-chatbot-2026, el-salvador-ai-tutoring-selection-claim-2026, beyond-the-algorithm-academic-developers-digital-mediators-2026, ai-ethical-awareness-ghana-students-2026, teachers-contextual-ethical-reasoning-ai-2026, gouroubera-genai-benin-2026, ma-ai-medical-education-lmic-2026, reimers-ai-education-global-south-2026, mudenda-integrating-generative-artificial-intelligence-african-2026, hulus-response-ethical-blind-spots-education-2026]
+connected_articles: [genai-assessment-african-higher-education-review-2026, adeniranye-ai-integration-nigerian-higher-education-2026, nguyen-genai-global-south-review-2026, socio-cognitive-genai-adoption-engineering-2026, connected-ai-lesson-planning-vietnam, iks-instruct-dataset-indian-knowledge, nsmq-riddles-science-math-benchmark, genai-minoritized-knowledges-disability, llm-cultural-relevance-k12, genai-integration-constructivist-higher-ed-bangladesh-2026, khlaif-assistive-genai-visually-impaired-2026, culturally-aware-student-stress-chatbot-2026, el-salvador-ai-tutoring-selection-claim-2026, beyond-the-algorithm-academic-developers-digital-mediators-2026, ai-ethical-awareness-ghana-students-2026, teachers-contextual-ethical-reasoning-ai-2026, gouroubera-genai-benin-2026, ma-ai-medical-education-lmic-2026, reimers-ai-education-global-south-2026, mudenda-integrating-generative-artificial-intelligence-african-2026, hulus-response-ethical-blind-spots-education-2026, akter-bridging-gap-factors-influencing-adoption-2026]
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1214
     role: revision
@@ -61,6 +61,8 @@ The 2026 systems book by [[reimers-ai-education-global-south-2026|Reimers, Azim,
 The evidence is not all deficit. [[teachers-contextual-ethical-reasoning-ai-2026|In-service secondary STEAM teachers]] in a low-resource context reasoned about AI ethics through professional identity, classroom realities, and cultural norms rather than formal principle lists. [[ai-ethical-awareness-ghana-students-2026|A survey of 509 university students in Ghana]] validated a three-factor AI ethical awareness scale and found profiles ranging from very high awareness to a small group with almost none, weakest on beneficence. These studies show that Global South teachers and students are already making ethical judgments about AI. The research question is how institutions can document, support, and refine those judgments rather than import a universal framework that ignores them.
 
 ## A systems view of adoption, teaching, and governance
+
+In Bangladeshi universities, basic support and perceived value mattered more for AI adoption than usability or risk. [[akter-bridging-gap-factors-influencing-adoption-2026|Akter et al. (2026)]] extended UTAUT and UTAUT2 with attitude, perceived risk and utilitarian value, surveying 605 students, faculty and staff across public, private and specialized universities. Performance expectancy, hedonic motivation, utilitarian value, social influence and facilitating conditions related to attitude or intention, while perceived risk and effort expectancy did not. Attitude predicted intention most strongly. The design is cross-sectional and self-report.
 
 Large-scale adoption can coexist with strong risk perception. [[mudenda-integrating-generative-artificial-intelligence-african-2026|Mudenda et al. (2026)]] surveyed 1,829 students at five Zambian universities using an adapted technology acceptance model. Nearly all had heard of generative AI and most had used it, yet a large majority perceived high risk. Social influence predicted more favorable attitudes and perceived usefulness predicted greater use, while perceived risk predicted less of both. Students weighed benefits against privacy, integrity, and over-reliance concerns. The cross-sectional sample was concentrated in health-related programs.
 

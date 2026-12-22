@@ -2,7 +2,7 @@
 connected_resources: [teacherserver]
 title: Special Education
 created: "2026-08-09T07:47:05-04:00"
-updated: "2026-12-21T20:10:59-05:00"
+updated: "2026-12-21T22:54:42-05:00"
 type: concept
 foundations: [ai-education]
 ethics: [equity-in-ai-education, inclusive-learning, neurodiversity]
@@ -11,7 +11,7 @@ level: [special education, k 12, higher ed]
 confidence: high
 reviewed_by: [editor]
 connected_concepts: [differential-effects-across-learner-groups, inclusive-learning, equity-in-ai-education, neurodiversity, universal-design-for-learning, learning-design, student-experience, ai-literacy, k-12, higher-ed, cs-education, generative-ai, discipline-specific-aied]
-connected_articles: [tutor-case-bench-challenging-behaviors-2026, seung-basham-cognitive-offloading-swld-2026, special-r1-rl-special-education, dyslexlens-dyslexic-learners-ai, llm-question-generation-deaf-hard-of-hearing-2026, neurodivergent-computing-students, adhd-video-segmentation-computing-education, genai-minoritized-knowledges-disability, embodied-string-learning-blindness-low-vision-musicians, assistive-tech-neurodivergent-higher-ed-review-2026, adapted-stories-social-story-intervention-2026, vlm-task-planning-humanoid-robot-autism-education-2026, randolph-ai-special-education-replication-2026, nzeyimana-ai-special-education-bibliometric-2026, jin-neurodivergent-teachers-llm-robot-2026, disciplinary-literacy-srsd-ai-generated-texts-2026, wang-llm-special-education-materials-2026, keeley-ai-literacy-special-education-graduate-2026, gadzhimusieva-development-pilot-evaluation-driven-learning-2026, zraydi-promoting-innovation-inclusive-education-behavioural-2026]
+connected_articles: [tutor-case-bench-challenging-behaviors-2026, seung-basham-cognitive-offloading-swld-2026, special-r1-rl-special-education, dyslexlens-dyslexic-learners-ai, llm-question-generation-deaf-hard-of-hearing-2026, neurodivergent-computing-students, adhd-video-segmentation-computing-education, genai-minoritized-knowledges-disability, embodied-string-learning-blindness-low-vision-musicians, assistive-tech-neurodivergent-higher-ed-review-2026, adapted-stories-social-story-intervention-2026, vlm-task-planning-humanoid-robot-autism-education-2026, randolph-ai-special-education-replication-2026, nzeyimana-ai-special-education-bibliometric-2026, jin-neurodivergent-teachers-llm-robot-2026, disciplinary-literacy-srsd-ai-generated-texts-2026, wang-llm-special-education-materials-2026, keeley-ai-literacy-special-education-graduate-2026, gadzhimusieva-development-pilot-evaluation-driven-learning-2026, zraydi-promoting-innovation-inclusive-education-behavioural-2026, rappa-support-learning-agency-students-disability-2026]
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1214
     role: revision
@@ -40,6 +40,8 @@ ai_assist:
 - What would it mean for an AI tool to genuinely include, rather than merely accommodate, a learner with a disability — and how would you recognize the difference in practice?
 
 ## Introduction
+
+Three adolescents with disability made clear learning choices with ChatGPT, but those choices rarely became sustained agentic inquiry because metacognitive and cognitive constraints produced a misalignment between intention and capability. [[rappa-support-learning-agency-students-disability-2026|Rappa et al. (2026)]] used an exploratory multiple-case design in an Australian secondary science classroom, analyzing interviews, ChatGPT logs, worksheets and lesson video. One student used ChatGPT to extend prior knowledge, one to connect science with lived experience and one as a conversational peer. The study recommends customizing GenAI for specific learning needs and human support during use.
 
 Teachers in Abu Dhabi schools intend to use generative AI for students with learning disabilities, but the predictors of that intention are narrow and one is counterintuitive. [[zraydi-promoting-innovation-inclusive-education-behavioural-2026|Zraydi et al. (2026)]] surveyed 244 teachers and tested a UTAUT model built on the theory of planned behavior and technology acceptance model. Only social influence and effort expectancy predicted intention, the latter negatively, which the authors attribute to limited teacher AI competency and weak support. Demographic differences appeared on subscales without predicting intention. The self-report survey is cross-sectional.
 

@@ -1,7 +1,7 @@
 ---
 title: Oral Assessment
 created: "2026-09-23T08:35:38-04:00"
-updated: "2026-12-15T07:57:47-05:00"
+updated: "2026-12-21T22:54:42-05:00"
 connected_faqs: [redesign-assessment-ai-era, ai-feedback-at-scale]
 type: concept
 connected_resources: [code-viva]
@@ -36,8 +36,12 @@ ai_assist:
     role: revision
     date: "2026-12-15"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: revision
+    date: "2026-12-21"
+    agent: hermes-agent
 connected_concepts: [pedagogical-patterns, assessment, authentic-assessment, assessment-validity, academic-integrity, automated-assessment, ai-detection, speech-and-voice-technologies, multimodal, anxiety-and-stress, feedback, higher-ed, speaking-and-presentation]
-connected_articles: [ai-second-language-listening-speaking-assessment-2025, corbin-ai-glasses-wearable-ai-assessment-2026, fenton-oral-exams-ai-authentic-assessment-2025, asynchronous-oral-assessment-2026, ai-supported-oral-assessment-tvet-2026, aivaluate-anxiety-assessment-2026, code-review-genai-cs1, multimodal-embodied-cognition-oral-explanations-2026, socratic-tests-conversational-assessment, tool-invariant-framework-agentic-ai, ai-standardized-patient-scaffolding-medical-2026, pgr-students-genai-uses-qualitative-2026, computing-assessment-genai-workshop-report-2026, assessment-feedback-trilemma-model-2026, onodipe-enhance-not-replace-ai-classroom-2026, deng-certification-consultation-university-teaching-2026, webb-davies-voice-first-written-assessment-2026, challen-conversational-assessment-chat-exams-2026, kilby-dialogue-as-assessment-ai-2026]
+connected_articles: [ai-second-language-listening-speaking-assessment-2025, corbin-ai-glasses-wearable-ai-assessment-2026, fenton-oral-exams-ai-authentic-assessment-2025, asynchronous-oral-assessment-2026, ai-supported-oral-assessment-tvet-2026, aivaluate-anxiety-assessment-2026, code-review-genai-cs1, multimodal-embodied-cognition-oral-explanations-2026, socratic-tests-conversational-assessment, tool-invariant-framework-agentic-ai, ai-standardized-patient-scaffolding-medical-2026, pgr-students-genai-uses-qualitative-2026, computing-assessment-genai-workshop-report-2026, assessment-feedback-trilemma-model-2026, onodipe-enhance-not-replace-ai-classroom-2026, deng-certification-consultation-university-teaching-2026, webb-davies-voice-first-written-assessment-2026, challen-conversational-assessment-chat-exams-2026, kilby-dialogue-as-assessment-ai-2026, scaria-evalyaks-instruction-tuning-datasets-lora-2026]
 ---
 
 > **Oral assessment** — [[assessment|assessment]] in which a [[learners|learner]] must explain, defend or demonstrate understanding in speech, live or recorded: the viva voce, the oral exam, the oral defense, the code-review interview, the clinical consultation. Because the exchange is real-time and the questions need not be known in advance, the format resists the substitution of generated text for understanding in a way that take-home [[authentic-assessment|authentic tasks]] cannot. It also carries a distinctive [[assessment-validity|validity]] problem: orals measure fluency and confidence alongside knowledge, so what they certify depends heavily on how they are designed, who is asking, and how the learner's speech is treated as evidence.
@@ -104,6 +108,8 @@ Where anxiety genuinely falls, the reason matters. In the AI-mediated viva, [[se
 What counts as oral evidence is also narrower than it looks. [[multimodal-embodied-cognition-oral-explanations-2026|A study of embodied evidence in oral explanations]] argues that scoring speech alone mistakes verbal fluency for conceptual knowledge and disadvantages learners with language-related difficulty, since gesture carries understanding that the transcript loses. Its demonstration is small: two engineering students explaining statistical concepts, with high-confidence gestures clustering on particular ideas, square and box forms at roughly fifty-four to sixty-one per cent, and tighter gesture–speech coordination accompanying more coherent explanations.
 
 ## Scoring, validity, and the scale problem
+
+A small open model with LoRA adapters trained on teacher-aligned speaking transcripts reached high acceptable accuracy in scoring CEFR B2 speaking criteria, far above prompted baselines. [[scaria-evalyaks-instruction-tuning-datasets-lora-2026|Scaria et al. (2026)]] compared leading commercial and open LLMs against six LoRA-tuned Mistral variants covering grammar and vocabulary, discourse management, interactive communication and CEFR identification. Training and test records were GPT-4 Turbo synthetic conversations, so the study measures fit to rubric-aligned synthetic text. Pronunciation was excluded because only transcripts were used.
 
 Three findings cut against reading oral scores as [[learning-gains|learning gains]]. [[asynchronous-oral-assessment-2026|The asynchronous-format study]] disclaims learning gains for its own score advantage, and reports instructor-versus-model re-scoring agreement of ICC 0.73 at midterm and 0.60 at final, which bounds how far machine scoring can be trusted. In [[ai-standardized-patient-scaffolding-medical-2026|an RCT with one hundred third-year medical students]] comparing a simulated-patient system against progressive-disclosure case material, final examination performance rose (71.8 against 55.6 per cent, Hedges' g = −0.81). OSCE communication ratings also rose (3.53 against 2.64 on a five-point scale), while binary diagnostic accuracy was statistically identical (84 against 86 per cent, P = 1.000). An accuracy-only reading would call the intervention null; a communication-only reading would call it transformative.
 

@@ -1,7 +1,7 @@
 ---
 title: RAG (Retrieval-Augmented Generation)
 created: "2026-08-09T10:44:35-04:00"
-updated: "2026-12-18T06:13:14-05:00"
+updated: "2026-12-21T22:54:42-05:00"
 type: concept
 connected_faqs: [making-ai-better-at-supporting-learning]
 technology: [generative-ai, intelligent-tutoring, knowledge-graph, llm, llm-training-and-fine-tuning, edtech-platform]
@@ -26,8 +26,12 @@ ai_assist:
     role: revision
     date: "2026-12-18"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: revision
+    date: "2026-12-21"
+    agent: hermes-agent
 connected_concepts: [llm, generative-ai, hallucination-risk, knowledge-graph, edtech-platform, intelligent-tutoring, llm-training-and-fine-tuning, pedagogical-safety, k-12, higher-ed, ai-technologies]
-connected_articles: [beznosko-local-ai-rag-physics-oer-2026, hughes-rag-ai-feedback-implementation-2026, roy-aila-lesson-planning-teacher-choices-2026, eduguard-safe-rag-llm-tutor, eduzone-llm-safety-k12, retrieval-augmented-tutoring-algorithm-kite, structrag-diagram-reasoning-ai-tutoring, book-level-synthetic-textbook-organization, veriforge-narrative-drafting-scaffolding-2026, pchl-he-framework-genai-content-creation-2026, algorag-rag-theoretical-cs-education-2026, course-specific-rag-help-seeking-higher-ed-2026, wiki-llm-indexing-ml-classes-2026, on-premises-rag-tutoring-business-education-2026, gupta-ai-virtual-assistant-adoption-engineering-2026, ai-multifactorial-virology-lab-teaching-2026, henriksen-rucai-local-first-teaching-assistant-2026, yan-domain-grounded-heritage-chatbot-2026, wright-llm-compiled-wiki-vs-rag-2026, tavakoli-tibot-custom-gpt-competency-2026]
+connected_articles: [beznosko-local-ai-rag-physics-oer-2026, hughes-rag-ai-feedback-implementation-2026, roy-aila-lesson-planning-teacher-choices-2026, eduguard-safe-rag-llm-tutor, eduzone-llm-safety-k12, retrieval-augmented-tutoring-algorithm-kite, structrag-diagram-reasoning-ai-tutoring, book-level-synthetic-textbook-organization, veriforge-narrative-drafting-scaffolding-2026, pchl-he-framework-genai-content-creation-2026, algorag-rag-theoretical-cs-education-2026, course-specific-rag-help-seeking-higher-ed-2026, wiki-llm-indexing-ml-classes-2026, on-premises-rag-tutoring-business-education-2026, gupta-ai-virtual-assistant-adoption-engineering-2026, ai-multifactorial-virology-lab-teaching-2026, henriksen-rucai-local-first-teaching-assistant-2026, yan-domain-grounded-heritage-chatbot-2026, wright-llm-compiled-wiki-vs-rag-2026, tavakoli-tibot-custom-gpt-competency-2026, ishihara-discovering-links-real-world-activities-2026]
 ---
 
 > **RAG (Retrieval-Augmented Generation)** — an AI architecture that combines information retrieval with text generation, allowing [[llm|LLMs]] to ground responses in external knowledge sources rather than relying solely on training data. In education, RAG addresses [[hallucination-risk|hallucination]], enables [[curriculum-design|curriculum]]-grounded tutoring, and powers domain-specific [[intelligent-tutoring|AI tutors]].
@@ -44,6 +48,8 @@ connected_articles: [beznosko-local-ai-rag-physics-oer-2026, hughes-rag-ai-feedb
 
 A local variant of the pattern is documented for [[physics-education|physics teaching]]. [[beznosko-local-ai-rag-physics-oer-2026|Beznosko et al. (2026)]] run a model through Ollama on an instructor's own machine, retrieve from lecture notes, textbooks and problem sets, and generate quizzes, summaries and study guides from that context. The argument is [[privacy|privacy]] first — nothing leaves the device — and disciplinary fit second, since the retrieval corpus is the course itself. The acknowledged cost is model size: what fits in roughly 8 GB of video memory is not the most capable model available.
 ## How RAG is used in education
+
+LLM-featured retrieval pipelines recovered links between real-world activities and earlier course content far better than an embedding baseline, but validity swung with the assignment and learning design. [[ishihara-discovering-links-real-world-activities-2026|Ishihara et al. (2026)]] compared an embedding baseline with a RAG reranker, query rewriting and a full agent, each with and without lecture body text, scoring outputs against a teacher's labels in a Japanese human interface course with 41 undergraduates. Supplemental text helped in some configurations and hurt in others. Outputs are proposed as a basis for formative feedback, not a validated assessment.
 
 - **Groundedness is judged in the domain's terms, not in [[usability-research|usability]].** 186 Taiwanese [[higher-ed|university]] students rated a GPT-4o chatbot grounded in a curated Huwei heritage database against the ChatGPT mobile app on 24 matched items. The grounded system won cultural grounding and credibility (ΔM = 0.65, Cohen's dz = 0.78), engagement and local interpretation (ΔM = 0.56, dz = 0.77) and perceived [[learning-gains|heritage learning]] (ΔM = 0.51, dz = 0.66). Usability did not differ significantly (p = 0.089): the perceived advantage sat in domain-specific credibility, not in how easy the system was to use ([[yan-domain-grounded-heritage-chatbot-2026|Yan, 2026]]). The systems also differed in interface, model configuration and a fixed exposure order, so this compares deployed applications rather than isolating grounding.
 
