@@ -1,7 +1,7 @@
 ---
 title: Reflection
 created: "2026-11-04T09:37:20-05:00"
-updated: "2026-12-21T19:11:39-05:00"
+updated: "2026-12-22T15:02:47-05:00"
 type: concept
 foundations: [ai-literacy]
 pedagogy: [reflection, metacognition, self-regulated-learning, scaffolding]
@@ -40,8 +40,12 @@ ai_assist:
     role: revision
     date: "2026-12-21"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-22"
+    agent: hermes-agent
 connected_concepts: [metacognition, self-regulated-learning, self-assessment, eportfolio, feedback, feedback-literacy, critical-thinking, experiential-learning, authentic-assessment, formative-assessment, cognitive-offloading, academic-integrity, student-engagement, motivation, teacher-role, writing-education, generative-ai]
-connected_articles: [structured-reflection-ai-explanatory-feedback-2026, 5p-reflection-model-genai-2026, reflection-level-classification-hungarian-essays-2026, reflection-agent-fidelity-career-2026, reflective-triangle-model-teacher-ai-2026, falhs-teacher-expertise-reflection-2025, ai-cognitive-partner-reflective-thought-2026, scheu-mobile-chatbot-journaling-motivation-2026, metacognitive-training-ai-socratic-scaffolding-preservice-2026, pause-ai-cognitive-offloading-self-reflection-2026, wang-reflective-ai-use-engagement-programming-2026, aaiwa-ai-authentic-assessment-metacognition-2026, pedlow-genai-selfassessment-2026, teachers-reflective-regulators-cognition-offloading, skill-sustaining-reliance-reflective-ai-engagement-2026, ni-lam-multiliteracies-ai-portfolio-2026, sutama-chatgpt-eportfolio-speaking-2026, liu-teaching-analytics-dashboard-2026, yusuf-service-learning-mapping-2026, nuzzo-ai-reflective-partner-tpack-2026, al-muhtadi-ai-reflective-visuals-assessments-2026, zhao-ai-reflection-metacognitive-bias-game-2026, evangelou-debriefing-virtual-reality-simulations-development-2026]
+connected_articles: [structured-reflection-ai-explanatory-feedback-2026, 5p-reflection-model-genai-2026, reflection-level-classification-hungarian-essays-2026, reflection-agent-fidelity-career-2026, reflective-triangle-model-teacher-ai-2026, falhs-teacher-expertise-reflection-2025, ai-cognitive-partner-reflective-thought-2026, scheu-mobile-chatbot-journaling-motivation-2026, metacognitive-training-ai-socratic-scaffolding-preservice-2026, pause-ai-cognitive-offloading-self-reflection-2026, wang-reflective-ai-use-engagement-programming-2026, aaiwa-ai-authentic-assessment-metacognition-2026, pedlow-genai-selfassessment-2026, teachers-reflective-regulators-cognition-offloading, skill-sustaining-reliance-reflective-ai-engagement-2026, ni-lam-multiliteracies-ai-portfolio-2026, sutama-chatgpt-eportfolio-speaking-2026, liu-teaching-analytics-dashboard-2026, yusuf-service-learning-mapping-2026, nuzzo-ai-reflective-partner-tpack-2026, al-muhtadi-ai-reflective-visuals-assessments-2026, zhao-ai-reflection-metacognitive-bias-game-2026, evangelou-debriefing-virtual-reality-simulations-development-2026, hutchins-ai-reflection-chatbot-salutogenic-2026]
 ---
 
 > **Reflection** — the deliberate, retrospective examination of one's own experience, work or reasoning, externalized in written, spoken or recorded form so that it can be revisited, shared or assessed. Its nearest neighbour is [[metacognition|metacognition]], and confusing the two is the most common error on the topic. Metacognition is the monitoring machinery: the in-the-moment judgments of whether you understand, remember or are on track. Reflection is a designed activity with a deliverable — a journal entry, a reflective essay, a portfolio commentary, a structured self-explanation prompt — performed after or alongside the work. The distinction acquires teeth in the AI era because the two are exposed differently: monitoring is hard to hand over and easy to displace, while a reflection artifact can be produced by a model, which makes the authenticity of the artifact rather than the depth of the thinking the first design problem.
@@ -125,6 +129,8 @@ The same dashboard scaffold lifted analytic and evaluative depth in reflective w
 The construct is usually delivered by three vehicles, and each has its own failure mode.
 
 **Routine journaling** fails to [[motivation|motivation]] decay. [[scheu-mobile-chatbot-journaling-motivation-2026|Scheu et al. (2026)]] ran a randomized 2×2 field experiment with 179 German [[higher-ed|university]] students over 22 days with a 12-week follow-up, testing an example-based seven-day course and an [[llm|LLM]] journaling assistant that summarizes drafts, asks clarifying questions and offers alternative formulations. Sustaining the routine, not designing the prompt, was the hard problem.
+
+**Optional chatbots** can make reflection feel less like an assignment, but they can also read as extra work. [[hutchins-ai-reflection-chatbot-salutogenic-2026|Hutchins (2026)]] studied seven first-year students offered Riff, an optional generative AI reflection chatbot tied to a transition module. Students who used it valued its familiar texting format and said it helped them find better questions, yet others found the prompts scripted or repetitive and preferred taught models. Because the tool sat outside assessment, some treated it as an additional workload; the study argues for embedding such tools in module materials and setting ground rules early. Its single focus group captures perceptions, not reflection gains.
 
 **[[eportfolio|Portfolios]]** fail when the container substitutes for the act. [[ni-lam-multiliteracies-ai-portfolio-2026|Ni and Lam (2026)]] followed 50 first-year Tourism Management students through 16 weeks of WordPress e-portfolios with GenAI as a feedback provider and a synthesizer of peer and [[teacher-role|teacher]] comment, tracing multiliteracies development across three stages. [[sutama-chatgpt-eportfolio-speaking-2026|Sutama (2026)]] tested ChatGPT aligned with e-portfolio assessment against a control in 60 vocational EFL students and found a large simultaneous effect (Wilks' λ = 0.476, p < .001, partial η² = 0.524), with speaking at 82.733 versus 78.833 and [[feedback-literacy|feedback literacy]] at 79.666 versus 71.762.
 
