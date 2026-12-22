@@ -1,7 +1,7 @@
 ---
 title: "Design Education"
 created: "2026-09-17T14:04:29-04:00"
-updated: "2026-12-21T20:10:59-05:00"
+updated: "2026-12-22T09:43:59-05:00"
 source_updated: "2026-12-09T12:30:00-05:00"
 type: concept
 foundations: [ai-literacy, design-thinking]
@@ -14,7 +14,7 @@ level: [higher ed]
 confidence: high
 reviewed_by: [editor]
 connected_concepts: [design-thinking, creativity, generative-ai, ai-literacy, higher-ed, arts-and-media-education, engineering-education, professional-training, assessment-validity, assessment, cognitive-offloading, critical-thinking, scaffolding, desirable-difficulties, human-in-the-loop-ai, curriculum-design, teacher-role, equity-in-ai-education, discipline-specific-aied, regulation]
-connected_articles: [ai-agents-constructive-conflict-design-education-2026, ai-mediated-cognitive-divergence-2026, ai-interior-design-malaysia-2026, genai-architecture-education, genai-architectural-design-studios, genai-usage-design-students-survey, project-based-digital-storytelling-art-design-2026, t2i-competence-paradox-2026, same-ai-different-pathways, yasar-llms-iterative-pedagogical-design-2026, rana-genai-design-thinking-2025, critsly-design-education-ai-critique-2026, caeai-genai-architectural-design-creative-self-efficacy-2026, human-ai-collaboration-design-education-rubric-2026, wang-ai-disruption-design-innovation-competence-2026, chu-design-students-ai-agent-tam-ttf-2026, han-prompt-literacy-ai-dependence-design-2026, mokryn-ai-anchor-synthetic-stakeholders-2026, tang-leong-cultural-analysis-workflow-design-quality-2026, gong-task-augmentation-design-learning-2026, mohamed-graphic-design-education-genai-adaptive-curriculum-2026, seghier-ai-academic-integrity-architectural-education-2026, zhao-use-artificial-intelligence-technologies-fashion-2026, hou-nostalgia-driven-empowered-tripartite-efficacy-2026]
+connected_articles: [ai-agents-constructive-conflict-design-education-2026, ai-mediated-cognitive-divergence-2026, ai-interior-design-malaysia-2026, genai-architecture-education, genai-architectural-design-studios, genai-usage-design-students-survey, project-based-digital-storytelling-art-design-2026, t2i-competence-paradox-2026, same-ai-different-pathways, yasar-llms-iterative-pedagogical-design-2026, rana-genai-design-thinking-2025, critsly-design-education-ai-critique-2026, caeai-genai-architectural-design-creative-self-efficacy-2026, human-ai-collaboration-design-education-rubric-2026, wang-ai-disruption-design-innovation-competence-2026, chu-design-students-ai-agent-tam-ttf-2026, han-prompt-literacy-ai-dependence-design-2026, mokryn-ai-anchor-synthetic-stakeholders-2026, tang-leong-cultural-analysis-workflow-design-quality-2026, gong-task-augmentation-design-learning-2026, mohamed-graphic-design-education-genai-adaptive-curriculum-2026, seghier-ai-academic-integrity-architectural-education-2026, zhao-use-artificial-intelligence-technologies-fashion-2026, hou-nostalgia-driven-empowered-tripartite-efficacy-2026, sandhaus-design-intention-ai-saturated-work-2026]
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1214
     role: revision
@@ -35,6 +35,10 @@ ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
     role: revision
     date: "2026-12-21"
+    agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-22"
     agent: hermes-agent
 ---
 
@@ -73,6 +77,7 @@ It is also distinct from [[design-thinking|design thinking]], a human-centered [
 - **Dependence type decides whether prompting capability becomes engagement.** [[han-prompt-literacy-ai-dependence-design-2026|Han and Cao (2026)]] surveyed 829 design students in 40 intact classes: self-reported prompt literacy predicted [[student-engagement|learning engagement]] (β = 0.539), and engagement predicted [[self-efficacy|creative self-efficacy]] (0.618) more strongly than creative personal identity (0.474). The literacy–engagement link weakened only under cognitive dependence (B = −0.155), with simple slopes of 0.607 and 0.297; functional (p = 0.396) and emotional (p = 0.941) dependence did not moderate it.
 
 - **The net effect is divergence rather than uplift.** [[ai-mediated-cognitive-divergence-2026|Crolla, Xia & Jiang (2026)]] drew on 24 interviews and a 32-instructor survey in a built-environment faculty to describe *cognitive divergence*: AI amplifies prior differences, letting stronger students extend reasoning while weaker ones delegate formative work and produce coherent outputs without understanding — a "false sense of capability" that collapses under questioning. Loss of process visibility, in a field that relied on visible process as its primary evidence of learning, and erosion of the frictional stages that act as [[desirable-difficulties|desirable difficulties]] compound it. Faculty positivity tracked [[pedagogy|pedagogical]] relevance (β = 0.534, p = .004), not seniority, and the faculty's mitigations do not scale past studio-sized cohorts — which argues for institutionalized process-evidence requirements. Limits: single institution, n = 32, faculty perception.
+- Sandhaus et al. (2026) show how AI can erode design intent before assessment begins. In an artifact walk-through study of 18 master's students in an interactive device design course, students without a clear aim let the direction the tool made easy become the design. Within teams, shared accounts, assistant memory, and merged contributions obscured who had contributed what. Students then produced design intent cosmetics, redrawing generated diagrams or filing sketches after the build, which restored the feeling of authorship without recovering the reasoning behind it. Others recaptured intent by repairing generated work, setting rules for the tool, or keeping AI out of the idea. A complete-looking process folder can therefore be manufactured after the fact, so studio assessment has to ask at the point of decision or in a live explanation ([[sandhaus-design-intention-ai-saturated-work-2026|Sandhaus et al., 2026]]).
 
 Students' worries about AI are not all worries about output quality. Gong and Huang (2026) surveyed 290 design students about a recent GenAI-assisted course task and separated AI-output uncertainty from concern that iterative practice—sketching, critique, revision—is being compressed. The practice concern was associated with design-identity threat more than three times as strongly as output uncertainty, and enthusiasm for exploration often coexisted with it ([[gong-task-augmentation-design-learning-2026|Gong & Huang, 2026]]). The distinction locates the risk in the formative work the studio exists to produce, not only in the tool's reliability.
 
