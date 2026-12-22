@@ -8,6 +8,7 @@ interface Props {
 }
 const { channel, compact = false } = Astro.props;
 const pub = publicationFor(channel);
+const NEWSLETTER_LINKEDIN = 'https://www.linkedin.com/build-relation/newsletter-follow?entityUrn=7519570283561852928';
 // The URL intent discovers the section's first RSS alternate until the
 // publisher is enabled. The AT intent pins this exact publication once live.
 const webnerd = enabled ? pub.webnerd : `https://webnerd.ai/subscribe?url=${encodeURIComponent(pub.url + '/')}`;
@@ -19,6 +20,9 @@ const webnerd = enabled ? pub.webnerd : `https://webnerd.ai/subscribe?url=${enco
   {enabled && <a href={pub.leaflet} rel="noopener noreferrer" aria-label={`Subscribe to ${pub.name} with Leaflet`}>Leaflet</a>}
   {channel === 'audio' && (
     <a href={PODCAST_YOUTUBE_PLAYLIST} target="_blank" rel="noopener noreferrer" aria-label="AIEd Audio YouTube playlist">YouTube</a>
+  )}
+  {channel === 'news' && !compact && (
+    <a href={NEWSLETTER_LINKEDIN} target="_blank" rel="noopener noreferrer" aria-label={`Subscribe to ${pub.name} on LinkedIn`}>LinkedIn</a>
   )}
   {!compact && (
     <a href={`${pub.url}/rss.xml`} aria-label={`${pub.name} RSS feed`}>{channel === 'audio' ? 'Podcast RSS' : 'RSS'}</a>
