@@ -1,7 +1,7 @@
 ---
 title: Civic and Political Education
 created: "2026-11-04T15:58:10-05:00"
-updated: "2026-12-21T20:21:45-05:00"
+updated: "2026-12-22T06:12:06-05:00"
 type: concept
 foundations: [ai-literacy, critical-thinking, teacher-role]
 pedagogy: [critical-pedagogy, lifelong-learning]
@@ -31,8 +31,12 @@ ai_assist:
     role: revision
     date: "2026-12-21"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-22"
+    agent: hermes-agent
 connected_concepts: [humanities-education, critical-thinking, ai-literacy, ethics, ai-misuse-learning-harm, critical-pedagogy, evaluative-judgment, global-south, governance, teacher-role]
-connected_articles: [civic-education-ai-lesson-plans, nkalanga-digital-borders-civic-literacy-2026, critical-media-literacy-education-2026, fagerlund-competency-agency-purposes-ai-education-2026, zhai-science-literacy-generative-ai-coherence-2026, rudolph-ai-myths-critical-higher-ed, ai-lifelong-learning-policy, generative-ai-governance-education-scoping-review-2026, muniz-samayoa-genai-erosion-critical-democratic-citizenship-2026, warlim-cross-faculty-analysis-enhanced-civic-2026]
+connected_articles: [civic-education-ai-lesson-plans, nkalanga-digital-borders-civic-literacy-2026, critical-media-literacy-education-2026, fagerlund-competency-agency-purposes-ai-education-2026, zhai-science-literacy-generative-ai-coherence-2026, rudolph-ai-myths-critical-higher-ed, ai-lifelong-learning-policy, generative-ai-governance-education-scoping-review-2026, muniz-samayoa-genai-erosion-critical-democratic-citizenship-2026, warlim-cross-faculty-analysis-enhanced-civic-2026, waghid-ai-democratic-citizenship-education-2026]
 ---
 
 > **Civic and Political Education** — the part of [[k-12|schooling]] that prepares people to understand institutions, reason about public problems, and act as citizens rather than private individuals. [[civic-education-ai-lesson-plans|Trust et al. (2025)]] treat it as a domain with distinctive goals: critical engagement with power, multicultural perspectives, and action on social issues. The literature names the topic but holds little evidence on it.
@@ -69,6 +73,8 @@ Three mechanisms recur. First, fabricated evidence: a model can produce a plausi
 The learner is also a producer, writing to officials and circulating evidence. The civic question is not whether AI assisted the text. It is whether the student can stand behind the claim and answer objections.
 
 [[muniz-samayoa-genai-erosion-critical-democratic-citizenship-2026|Muñiz and Castro Samayoa (2026)]] state the civic case in political-theory terms rather than test terms. Their argument is that education's contribution to democracy is the practice of [[critical-thinking|critical evaluation]], and that generative AI removes the practice rather than the content. Outsourcing inquiry, analysis, evaluation and synthesis to a model shortens the exercise that builds those capacities in both K–12 and [[higher-ed|higher education]]. They name three mechanisms: the disappearance of [[desirable-difficulties|productive friction]], [[automation-bias|automation bias]], and an efficiency frame that treats the point of schoolwork as task completion. The stakes they attach to this are the largest in the literature, and the least evidenced: authoritarian governments, they write, flourish when citizens cannot evaluate truth claims, and regimes have suppressed literacy to that end. Their remedy is a pair of literacies and a design commitment — critical AI and media literacy, and process over product. The essay supplies the rationale that is otherwise assembled piecemeal, and it supplies no data of its own.
+
+A framework from African higher education connects democratic citizenship to three practices. [[waghid-ai-democratic-citizenship-education-2026|Waghid and Waghid (2026)]] argue that AI-mediated education should cultivate self-reflexive autonomy, iterative deliberation and critical epistemic plurality. They warn that generative AI can extend critical judgment while also reproducing algorithmic bias, dependency and epistemic inequality. The paper is critical-conceptual and proposes an illustrative encounter rather than tested outcomes.
 
 [[nkalanga-digital-borders-civic-literacy-2026|Nkalanga (2026)]] adds a mechanism integrity framing misses. From South Africa's AI-mediated border regime the paper derives five civic digital literacy demands: algorithmic transparency, data rights, [[bias-mitigation|bias]] recognition, rights contestation, and [[governance|participatory governance]]. Someone who cannot recognize that a decision was algorithmic, or find the appeal route, has lost a civic capacity rather than a technical skill.
 
