@@ -7,7 +7,7 @@
 > **Scope of this file:** it lists work in progress only — articles whose full text is still being sought, and pages waiting on a source before their practice and limitations sections can be written. Candidates appear here only while they are being pursued, and no outcome is recorded; items judged unsuitable for the knowledge base are tracked outside this repository.
 
 **Last updated:** 2026-12-20
-**Total backlog:** 7 articles awaiting a full text · 26 candidates ranked for a later run · 52 truncated source texts awaiting PDFs · 19 pages awaiting a full text before their practice and limitations sections can be written
+**Total backlog:** 7 articles awaiting a full text · 10 candidates ranked for a later run · 52 truncated source texts awaiting PDFs · 19 pages awaiting a full text before their practice and limitations sections can be written
 
 ## Awaiting full text
 
@@ -59,13 +59,12 @@ In-scope candidates from the 2026-12-18..21 scan ranked worth ingesting but beyo
 
 ## Ranked for a later run — 2026-12-20 (open-access scan)
 
-Open-access candidates from the 2026-12-20 scan, screened against the wiki and the existing backlog. All 36 candidates are queued here; no per-run cap limits how many may be added to the backlog.
+Open-access candidates from the 2026-12-20 scan, screened against the wiki and the existing backlog. All 32 candidates are queued here; no per-run cap limits how many may be added to the backlog.
 
 - [Emotion-related responses in VR classroom simulations: An AI-based analysis of preservice teachers’ conflict management](https://doi.org/10.1007/s10639-026-14140-8) — DOI: 10.1007/s10639-026-14140-8
 - [Development and Validation of AI Acceptance Scale (AI-AS) for Learners in Higher Education](https://doi.org/10.1007/s11528-026-01209-x) — DOI: 10.1007/s11528-026-01209-x
 - [Redefining and measuring student agency in AI-assisted learning: Development and validation of the agentic engagement with AI (AE-AI) scale](https://doi.org/10.1016/j.compedu.2026.105687) — DOI: 10.1016/j.compedu.2026.105687
 - [Dose-response patterns in mathematics intervention for at-risk K–3 learners: implications for progress monitoring](https://doi.org/10.1007/s44436-026-00036-4) — DOI: 10.1007/s44436-026-00036-4
-- [The Impact of Generative Artificial Intelligence on Academic Development of Chinese Students in Humanities and Social Sciences](https://doi.org/10.3390/educsci16060814) — DOI: 10.3390/educsci16060814
 - [Can asynchronous learning modules about generative AI increase students’ knowledge, skills, and self-efficacy for genAI?](https://doi.org/10.1016/j.compedu.2026.105640) — DOI: 10.1016/j.compedu.2026.105640
 - [Efficient deep learning framework for arecanut disease detection using graph neural network and Bat algorithm](https://doi.org/10.1038/s41598-026-46535-5) — DOI: 10.1038/s41598-026-46535-5
 - [Investigating the relationships between university students’ generative AI attitude, generative AI acceptance, transactional distance, engagement and motivation](https://doi.org/10.1080/14703297.2026.2648044) — DOI: 10.1080/14703297.2026.2648044
@@ -74,44 +73,29 @@ Open-access candidates from the 2026-12-20 scan, screened against the wiki and t
 
 Open-access candidates from the 2026-12-20 weekly journal RSS scan, screened against the wiki and the existing backlog. Their full texts are open access but ScienceDirect blocked scripted retrieval, so they wait for a later run.
 
-- [Privacy-preserving multimodal learning analytics for predicting cognitive engagement and emotional states](https://doi.org/10.1016/j.caeai.2026.100704) — DOI: 10.1016/j.caeai.2026.100704
-- [Exploring the validity and usability of ai-assisted writing analytics for formative assessment](https://doi.org/10.1016/j.caeo.2026.100442) — DOI: 10.1016/j.caeo.2026.100442
-- [Fostering flow experience in programming education based on a dynamic LLM agent](https://doi.org/10.1016/j.caeo.2026.100441) — DOI: 10.1016/j.caeo.2026.100441
 - [Bridging the domain gap for VLMs: A scientific fine-tuning framework for precision and pedagogy in astronomical image understanding](https://doi.org/10.1016/j.caeai.2026.100673) — DOI: 10.1016/j.caeai.2026.100673
 - [Enhancing domain adaptation of LLM via model composition in solving medical exam questions](https://doi.org/10.1016/j.caeai.2026.100638) — DOI: 10.1016/j.caeai.2026.100638
-- [Artificial intelligence in history education. Linguistic content and complexity analyses of student writings in the CAHisT project (Computational assessment of historical thinking)](https://doi.org/10.1016/j.caeai.2021.100038) — DOI: 10.1016/j.caeai.2021.100038
 
 ## Ranked for a later run — 2026-12-04
 
 Open-access candidates screened in scope and ranked worth ingesting, queued for a later run; full texts are retrievable.
 
-- [Pedagogical supervision of generative artificial intelligence in higher education: teacher competencies, academic integrity, and self-regulated learning in Latin American universities](https://doi.org/10.3389/feduc.2026.1955869) — DOI: 10.3389/feduc.2026.1955869
-- [Enacted Diagnostic-Interventive Activities of Pre-Service Computer Science Teachers in a Debugging Simulation](https://arxiv.org/abs/2612.02721)
-- [Regulating generative AI to scaffold diagnostic reasoning in engineering education](https://doi.org/10.1007/s44217-026-02525-3) — DOI: 10.1007/s44217-026-02525-3
-- [When answers end inquiry: epistemic emotions and the epistemic delegation boundary in generative AI-supported learning](https://doi.org/10.3389/fpsyg.2026.1961265) — DOI: 10.3389/fpsyg.2026.1961265
 - [A pilot educational framework for AI-enhanced digital manufacturing and reflective skill development](https://doi.org/10.1016/j.caeo.2026.100342) — DOI: 10.1016/j.caeo.2026.100342
 
 ## Ranked for a later run — 2026-12-07
 
 Open-access candidates screened in scope and ranked worth ingesting, queued for a later run; full texts are retrievable.
 
-- [Towards Updated Standards for Dictionary Examples for English Learners: An Evaluation Framework for ChatGPT-Generated Illustrative Sentences](https://arxiv.org/abs/2612.06930)
-- [Lecturer competence and self-perceived teaching effectiveness in higher education: the indirect association via AI adoption](https://doi.org/10.3389/feduc.2026.1972124) — DOI: 10.3389/feduc.2026.1972124
-- [Atmospheric Regulation in the Age of Generative AI: The Sovereign Hive and the Tutor-in-the-Loop (TITL) Framework for Equity in Further Education](https://osf.io/preprints/edarxiv/jqaxz_v6/) — DOI: 10.35542/osf.io/jqaxz_v6
 
 ## Ranked for a later run — 2026-12-08
 
 Open-access candidates screened in scope and ranked worth ingesting, queued for a later run; full texts are retrievable.
 
-- [UDGames v1: Verifying the Grammar of User and LLM-Generated Text with Universal Dependencies for Low-Resource Language-Learning Games](https://arxiv.org/abs/2612.08544)
-- [Different Students, Different Physics: Teacher-Student Comparisons on Physics-IQ Verified](https://arxiv.org/abs/2612.09119)
 
 ## Ranked for a later run — 2026-12-16
 
 Open-access candidates from the 2026-12-13..16 scan screened in scope and ranked worth ingesting, queued for a later run; full texts are retrievable.
 
-- [Spatial learning for visually impaired students based on rapid 3D reconstruction](https://arxiv.org/abs/2612.21798)
-- [Exploring the interplay of intrinsic motivation, digital literacy, and academic integrity in generative AI–driven education](https://doi.org/10.3389/fpsyg.2026.1982894) — DOI: 10.3389/fpsyg.2026.1982894
 
 ## Backlog cleared — 2026-12-13
 

@@ -1,7 +1,7 @@
 ---
 title: Benchmark
 created: "2026-08-09T16:52:03-04:00"
-updated: "2026-12-21T13:46:46-05:00"
+updated: "2026-12-21T23:03:07-05:00"
 connected_podcasts: [the-leaderboard-illusion]
 connected_videos: [ai-tutor-buyers-guide]
 type: concept
@@ -14,7 +14,7 @@ methods: [ai-ed-evaluation, benchmark]
 connected_resources: [gradebench, raid-benchmark-leaderboard, fab-ai-benchmark-leaderboard]
 reviewed_by: [editor]
 connected_concepts: [ai-ed-evaluation, bias-mitigation, human-in-the-loop-ai, formative-assessment, knowledge-tracing, generative-ai, automated-essay-scoring]
-connected_articles: [tutor-case-bench-challenging-behaviors-2026, standardized-assessment-llm-english-proficiency-2026, omniphys-multimodal-physics-benchmark-2026, assessment-latent-structure-human-llm-2026, cdpk-pedagogy-benchmark-llms, jeon-isd-agent-bench-2026, shen-sustainable-ai-knowledge-base-cs-education-2026, authentic-products-authenticated-processes-2026, llm-cognitive-diagnosis-handwritten-math, educlaw-bench-pedagogical-llm-agents-2026, responsible-assessment-ai-era-stanford-2026, anvil-ai-educational-animations, icle-plus-plus-essay-scoring, teaching-monster-pck-benchmark-2026, cfes-p24-multimodal-slide-auditing-2026, diagramir-educational-math-diagram-evaluation, eeg-familiarity-automated-assessment-2026, algorag-rag-theoretical-cs-education-2026, muse-vlm-artistic-image-benchmark-2026, studentbench-ai-human-tutoring-gre-2026, bloom-classifier-ai-assisted-questions-2026, llm-benchmark-secondary-science-topics-2026, llm-tutor-pedagogical-metric-degradation-2026, nkrumah-ai-skill-extraction-engineering-2026, yu-cc-eval-tcsol-benchmark-2026, chowdhury-geodial-multimodal-tutoring-dataset-2026, jia-castle-student-tailored-safety-2026, sun-rubric-spans-short-answer-scoring-2026, schorr-human-llm-disagreement-learner-intent-2026, pal-dice-intervention-necessity-tutoring-2026, edgell-l2-bench-second-language-evaluation-2026, yacobson-benchmarking-standard-chemistry-exams-llms-2026]
+connected_articles: [tutor-case-bench-challenging-behaviors-2026, standardized-assessment-llm-english-proficiency-2026, omniphys-multimodal-physics-benchmark-2026, assessment-latent-structure-human-llm-2026, cdpk-pedagogy-benchmark-llms, jeon-isd-agent-bench-2026, shen-sustainable-ai-knowledge-base-cs-education-2026, authentic-products-authenticated-processes-2026, llm-cognitive-diagnosis-handwritten-math, educlaw-bench-pedagogical-llm-agents-2026, responsible-assessment-ai-era-stanford-2026, anvil-ai-educational-animations, icle-plus-plus-essay-scoring, teaching-monster-pck-benchmark-2026, cfes-p24-multimodal-slide-auditing-2026, diagramir-educational-math-diagram-evaluation, eeg-familiarity-automated-assessment-2026, algorag-rag-theoretical-cs-education-2026, muse-vlm-artistic-image-benchmark-2026, studentbench-ai-human-tutoring-gre-2026, bloom-classifier-ai-assisted-questions-2026, llm-benchmark-secondary-science-topics-2026, llm-tutor-pedagogical-metric-degradation-2026, nkrumah-ai-skill-extraction-engineering-2026, yu-cc-eval-tcsol-benchmark-2026, chowdhury-geodial-multimodal-tutoring-dataset-2026, jia-castle-student-tailored-safety-2026, sun-rubric-spans-short-answer-scoring-2026, schorr-human-llm-disagreement-learner-intent-2026, pal-dice-intervention-necessity-tutoring-2026, edgell-l2-bench-second-language-evaluation-2026, yacobson-benchmarking-standard-chemistry-exams-llms-2026, kachroo-different-students-different-physics-teacher-2026]
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1214
     role: revision
@@ -58,6 +58,8 @@ Benchmarks serve as the evidentiary foundation of [[ai-education|AI in education
 - **Learner adaptation as an explicit benchmark criterion.** The Teaching Monster Challenge scores adaptation to a specified learner persona, but its automated LLM-judge separated only a weak tail — the top systems scored near its ceiling and its ranking disagreed with crowd preference (Spearman ρ = −0.17) ([[teaching-monster-pck-benchmark-2026|Lin et al. (2026)]]).
 
 ## Why benchmarks matter in AIED
+
+Physics-IQ Verified shows that a benchmark's camera views can be strongly correlated and leaderboard gaps can be narrower than paired intervals, so setup-level resampling matters more than clip count. [[kachroo-different-students-different-physics-teacher-2026|Kachroo (2026)]] compares distilled video students with their teachers on physical prediction, finding that the direction of the difference depends on which student checkpoint is used. The three camera views of each physical setup behave as correlated observations, and generated clips keep moving after real clips stop. It is one benchmark, two model generations and one lab.
 
 Benchmarks connect to [[ai-ed-evaluation|AI ed evaluation]] and [[assessment-validity|assessment validity]] — without rigorous benchmarks, claims about [[intelligent-tutoring|AI tutoring]] effectiveness are unverifiable. They also intersect with [[bias-mitigation|bias mitigation]], as benchmark design can encode or amplify biases. The tension between benchmark performance and real-world utility is explored across multiple articles, connecting to [[transfer-of-learning|transfer of learning]] concerns in [[generative-ai|generative AI]] applications.
 

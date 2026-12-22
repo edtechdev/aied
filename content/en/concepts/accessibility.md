@@ -2,7 +2,7 @@
 connected_resources: [splatworks, fpds-apps-and-resources, id-toolbox, idstack, teacher-dev]
 title: Accessibility
 created: "2026-08-23T12:00:00-04:00"
-updated: "2026-12-21T16:31:16-05:00"
+updated: "2026-12-21T23:03:07-05:00"
 connected_podcasts: [the-illusion-of-universal-access]
 connected_videos: [ai-in-education-equity]
 connected_faqs: [designing-educational-ai-software, equity-ethics-pedagogical-safety-research, ai-disabled-neurodivergent-learners, ai-inclusive-equitable-teaching]
@@ -13,7 +13,7 @@ level: [special education]
 confidence: high
 reviewed_by: [editor]
 connected_concepts: [differential-effects-across-learner-groups, inclusive-learning, special-education, universal-design-for-learning, equity-in-ai-education, educational-policy-ai, neurodiversity, assistive-technology, learning-design, generative-ai, educational-robotics, intelligent-tutoring, adaptive-learning, agency, virtual-and-augmented-reality, speech-and-voice-technologies, legal-issues-and-risks, arts-and-media-education, ocr-handwriting-recognition]
-connected_articles: [chan-ai-institutionalization-index-global-universities-2026, shin-ai-policies-sld-2026, zhang-ai-students-disabilities-meta-analysis-2024, adhd-video-segmentation-computing-education, text-simplification-its, llm-question-generation-deaf-hard-of-hearing-2026, kutti-ai-voice-first-learning-companion, tactile-statistical-graphs-accessibility, pepper-robot-sign-language-lis-2025, genai-minoritized-knowledges-disability, gemini-lualatex-physics-video-transcription-2026, khlaif-assistive-genai-visually-impaired-2026, assistive-tech-neurodivergent-higher-ed-review-2026, wright-transcription-not-generation-2026, ad4edu-lecture-audio-description-2026, airri-machine-resistant-reading-interface-2026, teach-access-ai-accessibility-higher-education-2025, ghanbar-ai-accessibility-deaf-efl-iran-2026, alanazi-required-functions-technologies-students-hard-2026, mrayhi-accessibility-first-generative-chatbot-support-2026, gulen-exploring-experiences-online-distance-learners-2026, garcia-valencia-generated-explanations-kidney-transplantation-accuracy-2026]
+connected_articles: [chan-ai-institutionalization-index-global-universities-2026, shin-ai-policies-sld-2026, zhang-ai-students-disabilities-meta-analysis-2024, adhd-video-segmentation-computing-education, text-simplification-its, llm-question-generation-deaf-hard-of-hearing-2026, kutti-ai-voice-first-learning-companion, tactile-statistical-graphs-accessibility, pepper-robot-sign-language-lis-2025, genai-minoritized-knowledges-disability, gemini-lualatex-physics-video-transcription-2026, khlaif-assistive-genai-visually-impaired-2026, assistive-tech-neurodivergent-higher-ed-review-2026, wright-transcription-not-generation-2026, ad4edu-lecture-audio-description-2026, airri-machine-resistant-reading-interface-2026, teach-access-ai-accessibility-higher-education-2025, ghanbar-ai-accessibility-deaf-efl-iran-2026, alanazi-required-functions-technologies-students-hard-2026, mrayhi-accessibility-first-generative-chatbot-support-2026, gulen-exploring-experiences-online-distance-learners-2026, garcia-valencia-generated-explanations-kidney-transplantation-accuracy-2026, huang-spatial-learning-visually-impaired-students-2026]
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1214
     role: revision
@@ -57,6 +57,8 @@ ai_assist:
 - AI can automate accessibility at scale — generating captions, simplifying text, producing tactile output. What would you want to verify by hand before trusting that automated accessibility, and why?
 
 ## Introduction
+
+A single monocular walkthrough video can be turned into route-based spoken instructions for visually impaired students, but the resulting panoramas may contain generatively completed regions that the video never captured. [[huang-spatial-learning-visually-impaired-students-2026|Huang et al. (2026)]] built a pipeline with scene reconstruction, route planning, a vision-language model reading panoramas and a rule-based module composing cues, evaluated with 12 blindfolded sighted adults rather than visually impaired students. Processing takes 10 to 30 minutes. Cues read from completed panoramas should be marked unverified.
 
 Plain-language prompts, not model choice, set the readability of patient explanations. [[garcia-valencia-generated-explanations-kidney-transplantation-accuracy-2026|Garcia Valencia et al. (2026)]] asked GPT-5.1 for short explanations of 100 kidney transplant terms under two prompts a week apart, with two clinicians rating accuracy and Flesch metrics scoring readability. Accuracy sat at the ceiling in both rounds, while the first prompt produced college-level text and a prompt naming an eighth-grade reading level brought every explanation to middle school or below. Readability formulas do not measure patient comprehension. One model and one review consensus limit the evidence.
 

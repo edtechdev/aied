@@ -1,7 +1,7 @@
 ---
 title: Game-Based Learning
 created: "2026-08-13T18:49:42-04:00"
-updated: "2026-12-21T17:17:29-05:00"
+updated: "2026-12-21T23:03:07-05:00"
 source_updated: "2026-12-09T12:40:00-05:00"
 type: concept
 pedagogy: [active-learning, game-based-learning, motivation, student-engagement]
@@ -9,7 +9,7 @@ technology: [educational-robotics]
 confidence: high
 reviewed_by: [editor]
 connected_concepts: [educational-robotics, student-engagement, motivation, self-determination-theory, active-learning, simulation, project-based-learning, computational-thinking, cs-education, pedagogy, virtual-and-augmented-reality]
-connected_articles: [karampa-students-game-designers-ai-literacy-2026, ai-game-based-learning-systematic-review-2026, game-based-gamified-robotics-education-review-2026, remind-robot-mediated-roleplay-antibullying-2026, motibo-digital-storytelling-robots-motivation-2026, bots-blocks-project-based-robotics-education-2026, white-wu-robotics-ai-education-2026, genai-motivation-engagement-2026, nasa-tlx-workload-gamified-ai-2026, arcs-motivational-ergonomics-gamified-ai-2026, xie-genai-mystery-game-legal-education-2026, hengsawat-ai-game-based-learning-computational-thinking-2026, kumar-picprompt-game-prompt-engineering-k12-2026, flor-unda-machine-learning-serious-games-review-2026, ashley-standards-to-simulation-genai-game-design-2026, du-conversational-ai-spoken-english-2026, yan-design-application-enhanced-serious-game-2026, huang-gamified-movement-assessment-feedback-university-2026]
+connected_articles: [karampa-students-game-designers-ai-literacy-2026, ai-game-based-learning-systematic-review-2026, game-based-gamified-robotics-education-review-2026, remind-robot-mediated-roleplay-antibullying-2026, motibo-digital-storytelling-robots-motivation-2026, bots-blocks-project-based-robotics-education-2026, white-wu-robotics-ai-education-2026, genai-motivation-engagement-2026, nasa-tlx-workload-gamified-ai-2026, arcs-motivational-ergonomics-gamified-ai-2026, xie-genai-mystery-game-legal-education-2026, hengsawat-ai-game-based-learning-computational-thinking-2026, kumar-picprompt-game-prompt-engineering-k12-2026, flor-unda-machine-learning-serious-games-review-2026, ashley-standards-to-simulation-genai-game-design-2026, du-conversational-ai-spoken-english-2026, yan-design-application-enhanced-serious-game-2026, huang-gamified-movement-assessment-feedback-university-2026, mcgiff-udgames-verifying-grammar-user-llm-2026]
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
     role: revision
@@ -52,6 +52,8 @@ ai_assist:
 GBL is grounded in [[motivation|motivation]], [[student-engagement|student engagement]], and [[active-learning|active learning]] theories: games provide intrinsic motivation, immediate [[feedback|feedback]], and authentic problem contexts. It overlaps in particular with [[simulation|simulation]], [[project-based-learning|project-based learning]], and [[educational-robotics|educational robotics]]. GBL is particularly relevant to [[educational-robotics|educational robotics]], [[computational-thinking|computational thinking]], and [[cs-education|CS education]], where games can make abstract technical concepts concrete and fun.
 
 ## How GBL appears in the research
+
+A game can verify grammar and meaning by parsing player input with Universal Dependencies and applying a language-specific rule bank, keeping evaluation deterministic and separate from generation. [[mcgiff-udgames-verifying-grammar-user-llm-2026|McGiff et al. (2026)]] present UDGames v1 and its UDTelephone game, with rule packs for Irish and English, a judge model for semantic checks, and a small expert review. On held-out Irish minimal pairs the rule bank reached higher accuracy than Gramadóir and a locally runnable Llama baseline. One teacher played for an hour after review; no learners played the game.
 
 - **Robotics education:** [[game-based-gamified-robotics-education-review-2026|A comparative systematic review]] of game-based learning and gamification in robotics education found GBL more prevalent in informal settings, while gamification dominated formal classrooms and favored [[project-based-learning|project-based learning]].
 - **Robot-mediated games:** [[remind-robot-mediated-roleplay-antibullying-2026|REMind]] is a robot-mediated role-play game for anti-bullying intervention, and [[motibo-digital-storytelling-robots-motivation-2026|MotiBo]] uses interactive [[storytelling-in-education|digital storytelling]] to boost motivation.
