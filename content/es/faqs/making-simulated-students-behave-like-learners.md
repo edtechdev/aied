@@ -14,7 +14,7 @@ confidence: high
 methods: [benchmark, ai-ed-evaluation]
 ethics: [pedagogical-safety, trust-calibration]
 connected_concepts: [simulating-students, student-modeling, simulation, benchmark]
-connected_resources: [es-llms-toolkit, learnoids]
+connected_resources: [es-llms-toolkit]
 connected_podcasts: [the-leaderboard-illusion]
 connected_videos: [ai-tutor-buyers-guide]
 contributors: [editor]
