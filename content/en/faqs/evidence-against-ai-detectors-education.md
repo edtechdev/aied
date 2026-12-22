@@ -1,7 +1,7 @@
 ---
 title: "What Is the Evidence Against Using AI Detectors in Education?"
 created: "2026-12-22T08:49:00-05:00"
-updated: "2026-12-22T10:01:00-05:00"
+updated: "2026-12-22T10:39:00-05:00"
 type: faq
 weight: 115
 connected_podcasts: [why-universities-must-abandon-ai-detectors]
@@ -97,6 +97,8 @@ Use this neutral protocol whenever a submission raises a substantive question ab
 - [ ] **5. Reallocate detection budgets to redesign:** Redirect software licensing and appeal-handling costs into paid faculty redesign cohorts, assessment-design support, and shared rubric/policy templates.
 
 ---
+
+**Slides and short video:** Use the [Google Slides deck with speaker notes](https://docs.google.com/presentation/d/1mPbpwgZXKF5WaiO38pe9uywv6JiMS2Rl/edit?usp=drivesdk&ouid=105172824293093013179&rtpof=true&sd=true) for a department or policy meeting, or watch the [under-2-minute video that reads the speaker notes](https://youtu.be/M47PYnoMXxk?is=Hrhw-lOg7KDSreYu).
 
 ## Why AI detectors fail: they guess style, not authorship
 
