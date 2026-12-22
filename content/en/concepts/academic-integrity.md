@@ -4,7 +4,7 @@ created: "2026-08-09T07:47:05-04:00"
 updated: "2026-12-22T09:10:35-05:00"
 connected_faqs: [writing-instruction-ai-best-practices, should-we-use-ai-detectors, redesign-assessment-ai-era, reduce-ai-cheating, addressing-common-misconceptions-ai-education, course-ai-policy, verify-ai-output, group-work-ai, asynchronous-online-courses-ai, evidence-against-ai-detectors-education]
 connected_podcasts: [integrity-designed-not-enforced, the-async-vacuum]
-connected_videos: [rethinking-academic-integrity]
+connected_videos: [rethinking-academic-integrity, stop-using-ai-detectors, why-education-cannot-depend-on-ai-detectors]
 type: concept
 foundations: [ai-literacy]
 assessment: [ai-detection, assessment-validity, authentic-assessment]

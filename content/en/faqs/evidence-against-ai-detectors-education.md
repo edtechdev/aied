@@ -5,6 +5,7 @@ updated: "2026-12-22T10:01:00-05:00"
 type: faq
 weight: 115
 connected_podcasts: [the-red-flag-mirage]
+connected_videos: [stop-using-ai-detectors, why-education-cannot-depend-on-ai-detectors]
 connected_faqs: [should-we-use-ai-detectors, reduce-ai-cheating, redesign-assessment-ai-era, course-ai-policy, institutional-ai-policy, addressing-common-misconceptions-ai-education, ai-disabled-neurodivergent-learners, ai-multilingual-learners, ai-monitoring-student-data, what-not-to-do-ai-education]
 connected_concepts: [ai-detection, academic-integrity, assessment-validity, authentic-assessment, process-oriented-assessment, oral-assessment, evaluative-judgment, cognitive-offloading, reducing-ai-misuse, equity-in-ai-education, accessibility, privacy, legal-issues-and-risks, governance, pedagogical-patterns, framing-ai-use-for-students, rubrics, ai-use-disclosure, educational-policy-ai]
 foundations: [ai-education, cognitive-offloading, teacher-role, framing-ai-use-for-students]

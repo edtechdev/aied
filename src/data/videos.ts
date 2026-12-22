@@ -420,6 +420,31 @@ export const VIDEOS: Video[] = [
     resources: [],
     articles: [],
   },
+  // The episode 22 explainers, uploaded 2026-12-22.
+  {
+    slug: 'stop-using-ai-detectors',
+    youtubeId: 'S3ZWto-6Vyc',
+    title: 'Stop Using AI Detectors',
+    summary:
+      'The full case against AI detectors: why they guess at style rather than authorship, why their scores swing on formatting and overflag multilingual and disabled writers, and what defensible assessment and policy should do instead.',
+    seconds: 498,
+    concepts: ['academic-integrity'],
+    faqs: ['evidence-against-ai-detectors-education'],
+    resources: [],
+    articles: [],
+  },
+  {
+    slug: 'why-education-cannot-depend-on-ai-detectors',
+    youtubeId: 'M47PYnoMXxk',
+    title: 'Why Education Cannot Depend on AI Detectors',
+    summary:
+      'A short brief on why AI detectors cannot carry misconduct findings, and why the alternative is evidence of learning rather than a detector score.',
+    seconds: 111,
+    concepts: ['academic-integrity'],
+    faqs: ['evidence-against-ai-detectors-education'],
+    resources: [],
+    articles: [],
+  },
 ];
 
 export const VIDEO_BY_SLUG = new Map(VIDEOS.map(v => [v.slug, v]));
