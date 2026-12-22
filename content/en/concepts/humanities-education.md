@@ -1,7 +1,7 @@
 ---
 title: Humanities Education
 created: "2026-08-16T09:22:41-04:00"
-updated: "2026-12-21T10:51:52-05:00"
+updated: "2026-12-21T20:45:03-05:00"
 type: concept
 foundations: [ai-literacy, critical-thinking, philosophy-of-ai-in-education]
 technology: [generative-ai]
@@ -10,7 +10,7 @@ level: [higher ed]
 confidence: high
 reviewed_by: [editor]
 connected_concepts: [discipline-specific-aied, social-sciences-education, arts-and-media-education, music-education, higher-ed, critical-thinking, ai-literacy, agency, philosophy-of-ai-in-education]
-connected_articles: [voicu-ai-interpretive-cognition-ssh-2026, capodieci-humanities-hil-2026, paternalistic-filter-llm-history-education, dumancic-tool-to-method-ai-literacy-history-2026, incipit-axiom-grounded-scaffolding-literary-creation-2026, villanueva-ai-vulnerability-assessment-audit-2026, corbin-essay-time-genai-2026, ai-digital-transformation-liberal-arts-lingnan-2026, genai-values-education-affordances-risks-2026, liu-argumentative-work-visible-genai-assessment-2026, stornaiuolo-humanities-genai-integrity-framework-2026, masat-anchored-text-owned-student-policy-2026]
+connected_articles: [voicu-ai-interpretive-cognition-ssh-2026, capodieci-humanities-hil-2026, paternalistic-filter-llm-history-education, dumancic-tool-to-method-ai-literacy-history-2026, incipit-axiom-grounded-scaffolding-literary-creation-2026, villanueva-ai-vulnerability-assessment-audit-2026, corbin-essay-time-genai-2026, ai-digital-transformation-liberal-arts-lingnan-2026, genai-values-education-affordances-risks-2026, liu-argumentative-work-visible-genai-assessment-2026, stornaiuolo-humanities-genai-integrity-framework-2026, masat-anchored-text-owned-student-policy-2026, henry-education-beyond-computer-science-humanities-2026]
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1214
     role: revision
@@ -21,6 +21,10 @@ ai_assist:
     date: "2026-12-16"
     agent: hermes-agent
   - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-21"
+    agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1017
     role: revision
     date: "2026-12-21"
     agent: hermes-agent
@@ -55,6 +59,8 @@ The [[philosophy-of-ai-in-education|philosophy of AI in education]] supplies the
 The clearest framework for the humanities' own problem comes from [[stornaiuolo-humanities-genai-integrity-framework-2026|Stornaiuolo and Elkins]], who argue that [[academic-integrity|integrity]] and [[critical-ai-literacy|critical digital literacy]] are one educational problem rather than a rule problem plus a skills problem. Their connective construct is [[evaluative-judgment|evaluative judgment]]: the student's capacity to judge the quality of an interpretation, which is what both integrity and literacy require and what [[ai-detection|detection]] cannot supply. Because essays, summaries and commentaries are both the humanities' assessment instruments and the model's strongest outputs, they conclude that the discipline meets AI at its core, and that assessment has to require demonstrated judgment rather than better policing of the old genres.
 
 ## What the sector evidence shows
+
+A humanities-led hackathon gave students in Asian American Studies and related fields modest gains in AI skills, confidence and belonging, and showed that humanities faculty can lead AI literacy work. [[henry-education-beyond-computer-science-humanities-2026|Henry (2026)]] reports a three-day event at a Hispanic-Serving, AANAPISI institution: of 154 applications, 35 students were selected and 32 attended, working in six teams on problems supplied by real stakeholders. Participants rated inclusion, support and future AI intentions highly, and 62% enrolled in an AI-related course the following semester. An audit found no lower-division AI course at the host institution. The single case and descriptive measures limit claims.
 
 The exposure of humanities assessment is measured rather than assumed. [[villanueva-ai-vulnerability-assessment-audit-2026|Villanueva (2026)]] audited 15,587 Arts and Humanities unit records across Australia's Group of Eight universities and found 58.6% of 2026 assessment items highly exposed to [[generative-ai|GenAI]]. Take-home essays and research reports accounted for 71.4% of that exposure once weighted by marks, so the exposure is concentrated in one artifact rather than spread across the curriculum.
 

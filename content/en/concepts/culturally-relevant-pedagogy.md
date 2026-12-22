@@ -1,7 +1,7 @@
 ---
 title: Culturally Relevant Pedagogy
 created: "2026-05-08T10:44:35-04:00"
-updated: "2026-12-21T09:39:18-05:00"
+updated: "2026-12-21T20:45:03-05:00"
 connected_podcasts: [the-illusion-of-universal-access]
 connected_videos: [ai-in-education-equity]
 type: concept
@@ -13,7 +13,7 @@ level: [k 12, higher ed]
 confidence: high
 reviewed_by: [editor]
 connected_concepts: [equity-in-ai-education, curriculum-design, ai-literacy, k-12, teacher-ai-competency, teacher-role, bias-mitigation, critical-pedagogy, human-in-the-loop-ai, student-experience, higher-ed, language-learning, cs-education, pedagogy]
-connected_articles: [zhai-science-literacy-generative-ai-coherence-2026, llm-cultural-relevance-k12, civic-education-ai-lesson-plans, ojeda-ramirez-community-based-ai-learning, genai-minoritized-knowledges-disability, nsmq-riddles-science-math-benchmark, cross-cultural-student-perceptions-genai-computing, international-students-conversational-ai-adaptation, connected-ai-lesson-planning-vietnam, culturally-aware-student-stress-chatbot-2026, hsu-genai-international-critical-peer-2026, williams-exploring-potential-low-barrier-tools-2026]
+connected_articles: [zhai-science-literacy-generative-ai-coherence-2026, llm-cultural-relevance-k12, civic-education-ai-lesson-plans, ojeda-ramirez-community-based-ai-learning, genai-minoritized-knowledges-disability, nsmq-riddles-science-math-benchmark, cross-cultural-student-perceptions-genai-computing, international-students-conversational-ai-adaptation, connected-ai-lesson-planning-vietnam, culturally-aware-student-stress-chatbot-2026, hsu-genai-international-critical-peer-2026, williams-exploring-potential-low-barrier-tools-2026, natasya-development-iftar-learning-integrated-ethno-2026]
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1214
     role: revision
@@ -66,6 +66,8 @@ Beyond lesson generation, CRP connects to a deeper critique: AI training data an
 - **Redistributing epistemic authority:** [[ojeda-ramirez-community-based-ai-learning|Ojeda-Ramirez, Gyles & Peppler (2026)]] propose **community-based AI learning**, a framework that repositions learners' lived and community-based epistemologies as the evaluative standard over AI outputs. Its three commitments — **epistemic [[llm-training-and-fine-tuning|fine-tuning]]**, **redistribution of authority**, and **[[situated-learning|situated]] discernment** — calibrate [[trust|trust]] against local histories and community expertise, treating refusal and strategic non-use as valid CRP responses to AI.
 
 ## Culturally Grounded Data and Evaluation
+
+An ethno-religious inquiry model for Indonesian prospective physics teachers integrated Minangkabau values and generative AI into five inquiry phases, cleared expert validity thresholds and raised spiritual intelligence and Society 5.0 competencies in three cohorts. [[natasya-development-iftar-learning-integrated-ethno-2026|Natasya et al. (2026)]] used a design research approach with expert content validity, observer-rated fidelity and one-group pretest-posttest gains. Content validity and implementation were strong, with Aiken's V from 0.825 to 0.906 and fidelity near 90 percent. There was no control group and outcomes were measured immediately.
 
 A body of work addresses the *content* and *evaluation* gaps behind CRP.
 

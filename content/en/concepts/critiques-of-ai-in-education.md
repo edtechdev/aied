@@ -1,7 +1,7 @@
 ---
 title: Critiques of AI in Education
 created: "2026-11-21T14:03:40-05:00"
-updated: "2026-12-21T11:23:15-05:00"
+updated: "2026-12-21T20:45:03-05:00"
 connected_podcasts: [learnification-trap]
 connected_videos: [critiques-of-ai-in-education]
 type: concept
@@ -36,9 +36,13 @@ ai_assist:
     role: revision
     date: "2026-12-21"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: revision
+    date: "2026-12-21"
+    agent: hermes-agent
 reviewed_by: [editor]
 connected_concepts: [philosophy-of-ai-in-education, critical-pedagogy, limitations-in-aied-research, theory-development-aied, misconceptions, ai-literacy, agency, cognitive-offloading, equity-in-ai-education, digital-divide, institutional-ai-infrastructure, educational-policy-ai, governance, sustainability, teacher-role, educational-development, higher-ed, trust, automation-bias, critical-thinking]
-connected_articles: [watson-generative-ai-meaning-mediating-infrastructure-2026, komodromos-generative-ai-pedagogical-sustainability-2026, videla-why-education-cannot-be-automated-2026, wang-jin-anthropocentrism-learnification-ai-education-2026, williamson-experimental-futuring-ai-prototyping-governance-2026, tlili-double-edged-sword-oer-generative-ai-2026, fajardo-ramos-teacher-education-ai-agenda-2026, li-mroziak-reorienting-critical-ai-literacy, ai-literacy-power-knowledge, caeai-ai-companions-learning-over-performance-2026, muniz-samayoa-genai-erosion-critical-democratic-citizenship-2026, beyond-agent-label-agentic-ai-governance-2026, ma-ai-cal-rct-rural-china-2026, burch-genai-degenerates-social-science-2026]
+connected_articles: [watson-generative-ai-meaning-mediating-infrastructure-2026, komodromos-generative-ai-pedagogical-sustainability-2026, videla-why-education-cannot-be-automated-2026, wang-jin-anthropocentrism-learnification-ai-education-2026, williamson-experimental-futuring-ai-prototyping-governance-2026, tlili-double-edged-sword-oer-generative-ai-2026, fajardo-ramos-teacher-education-ai-agenda-2026, li-mroziak-reorienting-critical-ai-literacy, ai-literacy-power-knowledge, caeai-ai-companions-learning-over-performance-2026, muniz-samayoa-genai-erosion-critical-democratic-citizenship-2026, beyond-agent-label-agentic-ai-governance-2026, ma-ai-cal-rct-rural-china-2026, burch-genai-degenerates-social-science-2026, argyrakou-changing-structure-academic-anti-intellectualism-2026]
 
 ---
 
@@ -90,6 +94,8 @@ Other critics look at who sets the terms. Fajardo-Ramos, Chiappe and Martínez-P
 Others press the civic case: that the dominant pattern of use trades away the practice democratic citizenship needs ([[muniz-samayoa-genai-erosion-critical-democratic-citizenship-2026|Muniz Samayoa, 2026]]), and that the evidence base for [[agentic-ai|agentic AI]] in [[higher-ed|higher education]] is not yet mature enough to support the governance claims made for it ([[beyond-agent-label-agentic-ai-governance-2026|Dey, 2026]]).
 
 ## What the critiques share, and where they diverge
+
+Advanced AI may alter academic anti-intellectualism by weakening the dependence of valued output on autonomous judgment, while an assimilation gap opens when technical production outruns understanding. [[argyrakou-changing-structure-academic-anti-intellectualism-2026|Argyrakou (2026)]] develops this through a conceptual synthesis of social philosophy, higher education studies and social epistemology, comparing two ideal-typical institutional configurations with thought experiments. Under technological substitutability, generative AI may deliver comparable outputs with weaker dependence on judgment, and productivity-based allocation could reinforce the shift. The claims are explicitly conditional and untested.
 
 Feminist inquiry extends the critique to teaching's public value. [[burch-genai-degenerates-social-science-2026|Burch et al. (2026)]] write as social science educators in Aotearoa New Zealand who do not use generative AI tools, naming three pillars of social science teaching: fostering critical thinking, inspiring social change, and promoting informed public participation. They argue that mainstream profit-driven tools could degenerate each pillar, feeding inequity and political fragmentation. A literature review sorts prior work into cheerleading, considering, and critical streams; the paper is conceptual and reports no data.
 

@@ -7,7 +7,7 @@
 > **Scope of this file:** it lists work in progress only — articles whose full text is still being sought, and pages waiting on a source before their practice and limitations sections can be written. Candidates appear here only while they are being pursued, and no outcome is recorded; items judged unsuitable for the knowledge base are tracked outside this repository.
 
 **Last updated:** 2026-12-20
-**Total backlog:** 7 articles awaiting a full text · 56 candidates ranked for a later run · 52 truncated source texts awaiting PDFs · 19 pages awaiting a full text before their practice and limitations sections can be written
+**Total backlog:** 7 articles awaiting a full text · 46 candidates ranked for a later run · 52 truncated source texts awaiting PDFs · 19 pages awaiting a full text before their practice and limitations sections can be written
 
 ## Awaiting full text
 
@@ -61,7 +61,7 @@ In-scope candidates from the 2026-12-18..21 scan ranked worth ingesting but beyo
 
 ## Ranked for a later run — 2026-12-20 (open-access scan)
 
-Open-access candidates from the 2026-12-20 scan, screened against the wiki and the existing backlog. All 63 candidates are queued here; no per-run cap limits how many may be added to the backlog.
+Open-access candidates from the 2026-12-20 scan, screened against the wiki and the existing backlog. All 53 candidates are queued here; no per-run cap limits how many may be added to the backlog.
 
 - [Emotion-related responses in VR classroom simulations: An AI-based analysis of preservice teachers’ conflict management](https://doi.org/10.1007/s10639-026-14140-8) — DOI: 10.1007/s10639-026-14140-8
 - [Beyond AI Literacy: Exploring Pre-Service Teachers’ Pedagogical and Ethical Reasoning in Generative AI Integration in Education](https://doi.org/10.1177/07356331261479569) — DOI: 10.1177/07356331261479569
@@ -110,28 +110,20 @@ Open-access candidates from the 2026-12-20 weekly journal RSS scan, screened aga
 
 Open-access candidates screened in scope and ranked worth ingesting, queued for a later run; full texts are retrievable.
 
-- [Before they teach - future educators reasoning about GenAI](https://doi.org/10.1007/s10639-026-14202-x) — DOI: 10.1007/s10639-026-14202-x
-- [AI education beyond computer science: a humanities-led hackathon case study](https://doi.org/10.1080/2331186x.2026.2750058) — DOI: 10.1080/2331186x.2026.2750058
 - [Pedagogical supervision of generative artificial intelligence in higher education: teacher competencies, academic integrity, and self-regulated learning in Latin American universities](https://doi.org/10.3389/feduc.2026.1955869) — DOI: 10.3389/feduc.2026.1955869
 - [Enacted Diagnostic-Interventive Activities of Pre-Service Computer Science Teachers in a Debugging Simulation](https://arxiv.org/abs/2612.02721)
 - [Regulating generative AI to scaffold diagnostic reasoning in engineering education](https://doi.org/10.1007/s44217-026-02525-3) — DOI: 10.1007/s44217-026-02525-3
 - [When answers end inquiry: epistemic emotions and the epistemic delegation boundary in generative AI-supported learning](https://doi.org/10.3389/fpsyg.2026.1961265) — DOI: 10.3389/fpsyg.2026.1961265
-- [Supervising AI-mediated research: the SAGE-R framework for accountable research ownership](https://doi.org/10.3389/feduc.2026.2030368) — DOI: 10.3389/feduc.2026.2030368
 - [USC AIHub: Design and Empirical Characterization of Shared Generative AI Infrastructure for Higher Education](https://arxiv.org/abs/2612.06141)
 - [A pilot educational framework for AI-enhanced digital manufacturing and reflective skill development](https://doi.org/10.1016/j.caeo.2026.100342) — DOI: 10.1016/j.caeo.2026.100342
-- [Abstraction, embodiment and cognitive delegation to language models](https://doi.org/10.3389/fpsyg.2026.2038980) — DOI: 10.3389/fpsyg.2026.2038980
 
 ## Ranked for a later run — 2026-12-07
 
 Open-access candidates screened in scope and ranked worth ingesting, queued for a later run; full texts are retrievable.
 
 - [Towards Updated Standards for Dictionary Examples for English Learners: An Evaluation Framework for ChatGPT-Generated Illustrative Sentences](https://arxiv.org/abs/2612.06930)
-- [Student Insights of Limiting Artificial Intelligence in Graduate Computer Science Courses: Phenomenology Machine Learning Model](https://doi.org/10.53761/ep1rfk81) — DOI: 10.53761/ep1rfk81
 - [Lecturer competence and self-perceived teaching effectiveness in higher education: the indirect association via AI adoption](https://doi.org/10.3389/feduc.2026.1972124) — DOI: 10.3389/feduc.2026.1972124
-- [Artificial Intelligence and the Changing Structure of Academic Anti-Intellectualism](https://osf.io/preprints/edarxiv/snvr4_v1/) — DOI: 10.35542/osf.io/snvr4_v1
 - [Atmospheric Regulation in the Age of Generative AI: The Sovereign Hive and the Tutor-in-the-Loop (TITL) Framework for Equity in Further Education](https://osf.io/preprints/edarxiv/jqaxz_v6/) — DOI: 10.35542/osf.io/jqaxz_v6
-- [Development of IFTAR learning model integrated with ethno-religious values and assisted by artificial intelligence to improve spiritual intelligence and society 5.0 competencies of prospective physics teachers](https://doi.org/10.3389/feduc.2026.1942746) — DOI: 10.3389/feduc.2026.1942746
-- [Reconceptualizing human–AI interaction in localization: a systematic review of AI-mediated translation workflows and pedagogical competence frameworks](https://doi.org/10.1080/2331186x.2026.2762412) — DOI: 10.1080/2331186x.2026.2762412
 
 ## Ranked for a later run — 2026-12-08
 
@@ -145,8 +137,6 @@ Open-access candidates screened in scope and ranked worth ingesting, queued for 
 Open-access candidates from the 2026-12-13..16 scan screened in scope and ranked worth ingesting, queued for a later run; full texts are retrievable.
 
 - [Spatial learning for visually impaired students based on rapid 3D reconstruction](https://arxiv.org/abs/2612.21798)
-- [Generative AI in higher education: professional field, teachers and students](https://osf.io/preprints/edarxiv/vkg3n_v2/) — DOI: 10.35542/osf.io/vkg3n_v2
-- [Generative AI dependency and subjective academic wellbeing among Chinese university students: the mediating role of academic procrastination and the moderating role of AI literacy](https://doi.org/10.3389/fpsyg.2026.1965469) — DOI: 10.3389/fpsyg.2026.1965469
 - [Exploring the interplay of intrinsic motivation, digital literacy, and academic integrity in generative AI–driven education](https://doi.org/10.3389/fpsyg.2026.1982894) — DOI: 10.3389/fpsyg.2026.1982894
 
 ## Backlog cleared — 2026-12-13
