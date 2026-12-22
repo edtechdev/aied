@@ -167,7 +167,7 @@ export const FACET_VOCAB = {
     'virtual-labs',
     'visualization',
   ],
-  // Assessment and measurement (27 concepts) — registry section: Assessment and measurement
+  // Assessment and measurement (29 concepts) — registry section: Assessment and measurement
   assessment: [
     'academic-integrity',
     'ai-detection',
@@ -178,11 +178,13 @@ export const FACET_VOCAB = {
     'automated-assessment',
     'automated-essay-scoring',
     'automated-question-generation',
+    'dialogic-feedback',
     'educational-measurement',
     'eportfolio',
     'evaluative-judgment',
     'feedback',
     'feedback-literacy',
+    'feedback-uptake',
     'formative-assessment',
     'group-work',
     'item-response-theory',

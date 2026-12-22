@@ -1,13 +1,13 @@
 ---
 title: Conversational AI
 created: "2026-08-22T04:44:37-04:00"
-updated: "2026-12-21T11:47:47-05:00"
+updated: "2026-12-22T07:40:10-05:00"
 type: concept
 foundations: [ai-literacy, human-ai-collaboration]
 technology: [conversational-ai, generative-ai, intelligent-tutoring, llm, pedagogical-agent]
 confidence: medium
 reviewed_by: [editor]
-connected_concepts: [intelligent-tutoring, pedagogical-agent, generative-ai, llm, student-ai-interaction, ai-literacy, human-ai-collaboration, cognitive-offloading, feedback, metacognition, self-regulated-learning, language-learning, academic-integrity, hallucination-risk, equity-in-ai-education, reducing-ai-misuse, speech-and-voice-technologies, parents-and-families, executive-function]
+connected_concepts: [intelligent-tutoring, pedagogical-agent, generative-ai, llm, student-ai-interaction, ai-literacy, human-ai-collaboration, cognitive-offloading, feedback, metacognition, self-regulated-learning, language-learning, academic-integrity, hallucination-risk, equity-in-ai-education, reducing-ai-misuse, speech-and-voice-technologies, parents-and-families, executive-function, dialogic-feedback]
 connected_articles: [rho-disengaged-conversational-behaviors-2026, mata-sustaining-ai-enabled-student-support-2026, usher-faraon-who-grades-best-2026, llm-agents-5e-esl-grammar-2026, semantic-variability-llm-conversation-assessment-2026, colbran-student-perspectives-genai-chatbots-2026, saihi-ahmed-genai-adoption-personas-higher-ed-2026, conversational-ai-agents-umbrella-review-2026, conversational-ai-tutors-framework, measuring-llm-tutors-teach-vs-solve, stanford-evidence-base-ai-k12-2026, rethinking-scaffolding-llm-tutors, conversational-agents-novice-programmers-scoping-2025, ba-ai-agents-cscl-review-2026, lee-wu-gender-motivation-genai-achievement-2026, liao-role-adaptive-ai-companion-book-talk-2026, xu-genai-collaborative-space-2026, oppenheimer-llms-collaborative-learning-partners-2026, vahedian-children-attitudes-ai-chatbot-2026, culturally-aware-student-stress-chatbot-2026, studentbench-ai-human-tutoring-gre-2026, pergantis-chatbots-executive-functions-systematic-review-2025, helpcoach-ai-help-seeking-scaffolding-2026, fang-chatbot-psychosocial-extended-use-2025, ai-conversational-interfaces-information-seeking-2026, polanco-dewitte-curriculum-tailoring-premium-2025, yan-domain-grounded-heritage-chatbot-2026, vals-ai-teen-conversation-safety-2026, yang-ai-dialogue-agents-educational-games-2026, smutny-rules-language-comparative-chatbot-learning-2026, huang-impacts-conversational-agents-efl-learners-2026]
 ai_assist:
   - model: openai/gpt-6
@@ -34,6 +34,11 @@ ai_assist:
     role: revision
     date: "2026-12-21"
     agent: hermes-agent
+  - model: "openai/gpt-6"
+    role: revision
+    date: "2026-12-22"
+    agent: "Codex"
+assessment: [dialogic-feedback]
 ---
 
 > **Conversational AI (CAI) agents** — AI-driven speech- or text-based agents that simulate and automate conversations, from rule-based chatbots to NLP/ML and [[multimodal|multimodal]] LLM-based assistants — are among the most widely used AI interfaces in education, valued for [[teacher-role|teaching]], psychological, and metacognitive support even as technical, cognitive, and [[ethics|ethical]] concerns persist.
@@ -117,6 +122,10 @@ Conversational AI is best understood as an **interaction modality** that overlap
 **The ITS lens.** Intelligent tutoring contributes the *[[cognitive-diagnosis|cognitive diagnostic]] machinery* that raw conversational models lack: knowledge tracing, affect detection, and student modeling supply the structure, while [[generative-ai|generative AI]] and [[llm|LLMs]] supply flexible dialogue. This is the key design tension — conversational AI provides natural, scalable interaction, but without ITS-style structure it risks [[cognitive-offloading|over-scaffolding]], hallucination, or bypassing the learner's productive struggle. Research such as [[measuring-llm-tutors-teach-vs-solve|Yao et al. (2026)]] and [[stanford-evidence-base-ai-k12-2026|Walker et al. (2026)]] shows that pedagogy-oriented criteria (guiding questions, calibrated hints) must be designed in explicitly.
 
 **In short:** conversational AI is the **interface/medium**, pedagogical agents are the **role**, and intelligent tutoring is the **underlying modeling and instructional logic**. Educationally valuable CAI agents sit at the intersection of all three — conversational in interface, pedagogical in intent, and tutor-like in their modeling of the learner.
+
+## Test whether a reply changes the advice
+
+To test [[dialogic-feedback|dialogic feedback]], give a chatbot a draft with an unexplained technical term. In one conversation, tell it the readers are specialists. In another, say they are new to the subject. Look for a specific change in the advice and ask whether it serves each audience. Repeating the audience label while prescribing the same edit twice tells you little about responsiveness.
 
 ## Implications for Practice
 

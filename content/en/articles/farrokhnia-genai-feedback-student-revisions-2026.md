@@ -2,24 +2,29 @@
 title: "Generative AI offers more, but students revise less: comparing the effects of teacher and AI feedback on student essay revisions"
 doi: "10.1186/s41239-026-00579-9"
 created: "2026-08-23T14:00:00-04:00"
-updated: "2026-09-19T08:49:57-04:00"
+updated: "2026-12-22T07:40:10-05:00"
 type: article
 pedagogy: [student-ai-interaction]
 technology: [generative-ai, prompt-engineering]
-assessment: [ai-feedback-quality, assessment, feedback, formative-assessment]
+assessment: [ai-feedback-quality, assessment, feedback, formative-assessment, feedback-uptake]
 research_method: [experiment]
 discipline: [writing education]
 level: [higher ed]
 sources: ['raw/papers/farrokhnia-genai-feedback-student-revisions-2026.md']
 confidence: high
 audience: [instructors, assessment designers]
+ai_assist:
+  - model: "openai/gpt-6"
+    role: revision
+    date: "2026-12-22"
+    agent: "Codex"
 ---
 
-> **Synthesis:** Farrokhnia et al. (2026) run a randomized three-group experiment with 70 university students to compare [[teacher-role|teacher]] [[feedback|feedback]] against ChatGPT feedback produced with two prompting techniques — Zero-shot and chain-of-thought (CoT) — for argumentative essay writing in Persian. They find that CoT prompting yields significantly higher-quality feedback than both Zero-shot prompting and a human teacher, but that this quality advantage does not translate into greater essay revision gains. Teacher feedback, rated lower in quality, produces comparable improvement in revised essays. The authors conclude that [[ai-feedback-quality|feedback quality]] alone is insufficient; students' [[student-engagement|engagement]] with and uptake of feedback are the decisive factors, motivating a hybrid model in which teachers help students interpret and apply [[generative-ai|GenAI]] feedback.
+> **Synthesis:** Farrokhnia et al. (2026) run a randomized three-group experiment with 70 university students to compare [[teacher-role|teacher]] [[feedback|feedback]] against ChatGPT feedback produced with two prompting techniques — Zero-shot and chain-of-thought (CoT) — for argumentative essay writing in Persian. They find that CoT prompting yields significantly higher-quality feedback than both Zero-shot prompting and a human teacher, but that this quality advantage does not translate into greater essay revision gains. Teacher feedback, rated lower in quality, produces comparable improvement in revised essays. The authors conclude that [[ai-feedback-quality|feedback quality]] alone is insufficient; students' [[student-engagement|engagement]] with and [[feedback-uptake|uptake of feedback]] are the decisive factors, motivating a hybrid model in which teachers help students interpret and apply [[generative-ai|GenAI]] feedback.
 
 ## Core Finding
 
-**Higher-quality AI feedback does not automatically produce better student revisions — what matters is whether and how students engage with and act on the feedback.** In a randomized experiment, chain-of-thought prompting produced objectively higher-quality feedback on argumentative essays than both Zero-shot prompting and an experienced human teacher, yet the CoT group did not revise its essays significantly more than the teacher-feedback group, which saw comparable gains. This decoupling of feedback quality from [[learning-gains|learning gains]] is the paper's central and somewhat counterintuitive result: it challenges the assumption that improving the "quality" of generated feedback is sufficient to improve writing outcomes, and redirects attention to students' active [[feedback|feedback uptake]] and interpretation.
+**Higher-quality AI feedback does not automatically produce better student revisions — what matters is whether and how students engage with and act on the feedback.** In a randomized experiment, chain-of-thought prompting produced objectively higher-quality feedback on argumentative essays than both Zero-shot prompting and an experienced human teacher, yet the CoT group did not revise its essays significantly more than the teacher-feedback group, which saw comparable gains. This decoupling of feedback quality from [[learning-gains|learning gains]] is the paper's central and somewhat counterintuitive result: it challenges the assumption that improving the "quality" of generated feedback is sufficient to improve writing outcomes, and redirects attention to students' active [[feedback-uptake|feedback uptake]] and interpretation.
 
 ## Prompt Engineering and Feedback Quality
 

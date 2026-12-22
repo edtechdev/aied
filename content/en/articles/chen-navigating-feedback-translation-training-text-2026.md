@@ -1,7 +1,7 @@
 ---
 title: "Navigating AI feedback in translation training: how text type, proficiency, and attitude shape students’ acceptance behaviors"
 created: "2026-12-21T14:27:52-05:00"
-updated: "2026-12-21T14:27:52-05:00"
+updated: "2026-12-22T07:40:10-05:00"
 published: "2026-03-12"
 type: article
 authors: ["Shiyue Chen", "Jie Lou"]
@@ -18,7 +18,7 @@ audience: [instructors, researchers, curriculum designers]
 foundations: [ai-literacy]
 pedagogy: [self-regulated-learning]
 technology: [llm]
-assessment: [feedback, ai-feedback-quality]
+assessment: [feedback, ai-feedback-quality, feedback-uptake]
 ethics: [trust-calibration]
 sources: ["raw/papers/chen-navigating-feedback-translation-training-text-2026.md"]
 confidence: medium
@@ -28,14 +28,19 @@ ai_assist:
     role: drafting
     date: "2026-12-21"
     agent: hermes-agent
+  - model: "openai/gpt-6"
+    role: revision
+    date: "2026-12-22"
+    agent: "Codex"
 connected_concepts: [ai-feedback-quality, ai-literacy, automation-bias, desirable-difficulties, explainable-ai, feedback, human-ai-collaboration, llm, mixed-methods-research, self-regulated-learning, trust-calibration]
 source_depth: full text
 verified: [citation, numbers]
+connected_faqs: [disagree-with-ai-feedback]
 ---
 > **Synthesis:** Chen and Lou (2026) report an explanatory sequential [[mixed-methods-research|mixed-methods study]] of how 78 [[undergraduate-education|undergraduate]] and [[graduate-education|postgraduate]] translation students at two Chinese [[higher-ed|universities]] judged [[llm|large language model]] [[feedback]] on sentence-level translation tasks. Students translated texts across genres, decided whether each ChatGPT suggestion would improve their sentence, and recorded a rationale at the moment of decision; a subsample was later interviewed. The authors describe selective engagement rather than deference: acceptance was substantial yet far from uniform, and no participant accepted or rejected everything. They attribute this variation to the interplay of text type, baseline attitude toward AI, and proficiency, and they read rejection as a potentially generative act. The paper's explanatory value lies in connecting the acceptance criteria students articulate with the deficiencies they perceive in [[ai-feedback-quality|AI feedback quality]] and the [[trust-calibration|calibrated trust]] they extend. Its limitation is equally clear: the design captures how students judged the feedback, not whether those judgments were correct, so its implications for [[ai-literacy|AI literacy]] instruction and [[self-regulated-learning|self-regulated learning]] remain proposals rather than tested effects.
 
 ## Key Findings
-1. Students accepted most suggestions while rejecting a substantial minority, showing selective rather than uniform uptake.
+1. Students accepted most suggestions while rejecting a substantial minority, showing selective [[feedback-uptake|uptake]].
 2. No student accepted or rejected every suggestion, which rules out both blanket deference and blanket dismissal.
 3. Text type shaped acceptance more strongly than any other factor, with technical and news texts drawing the highest approval and literary and tourism texts the lowest.
 4. Baseline attitude toward AI predicted acceptance, as optimists accepted more suggestions than skeptics.

@@ -2,7 +2,7 @@
 title: "Between Prompt and Regulation: Conceptualising Uptake of AI-Generated Trigger Feedback in Collaborative Learning"
 source_url: "https://icce2026.csse.canterbury.ac.nz/wp-content/uploads/proceedings/WS06_04_CRC.pdf"
 created: "2026-12-13T08:54:10-05:00"
-updated: "2026-12-15T05:55:00-05:00"
+updated: "2026-12-22T07:40:10-05:00"
 type: article
 sources: ['raw/papers/zhang-uptake-ai-trigger-feedback-collaborative-learning-2026.md']
 confidence: medium
@@ -13,7 +13,7 @@ discipline: [learning sciences]
 audience: [instructors, researchers, educational technology developers]
 technology: [generative-ai, learning-analytics]
 pedagogy: [collaborative-learning, self-regulated-learning, metacognition]
-assessment: [feedback]
+assessment: [feedback, feedback-uptake]
 methods: [qualitative-research]
 foundations: [agency, human-ai-collaboration]
 connected_concepts: [collaborative-learning, self-regulated-learning, metacognition, feedback, feedback-literacy, evaluative-judgment, student-ai-interaction, agency, human-ai-collaboration, generative-ai, learning-analytics, trust]
@@ -33,9 +33,13 @@ ai_assist:
     role: revision
     date: "2026-12-15"
     agent: hermes-agent
+  - model: "openai/gpt-6"
+    role: revision
+    date: "2026-12-22"
+    agent: "Codex"
 ---
 
-> **Synthesis:** Zhang et al. (2026) propose a way to study what groups do when a proactive AI system interrupts their [[collaborative-learning|collaborative work]] with a prompt about their learning — for example, "Your current explanation may need stronger support. Consider adding evidence." They name that exchange group uptake: members interpret the prompt, weigh its relevance and credibility, and work toward a [[agency|collective judgment]] about responding. The paper's main move is to hold uptake apart from the position a group reaches and the action it takes, and apart from [[self-regulated-learning|socially shared regulation of learning]], which concerns the group's joint management of its own task. A stated criterion and a table of constructed exchanges show why the line matters: a group can reject a prompt after checking its own work, and that counts as shared regulation without acceptance. The contribution is a framework and [[qualitative-research|coding scheme]], not data; the criteria have not yet been applied to recorded collaboration.
+> **Synthesis:** Zhang et al. (2026) propose a way to study what groups do when a proactive AI system interrupts their [[collaborative-learning|collaborative work]] with a prompt about their learning — for example, "Your current explanation may need stronger support. Consider adding evidence." They name that exchange [[feedback-uptake|group uptake]]: members interpret the prompt, weigh its relevance and credibility, and work toward a [[agency|collective judgment]] about responding. The paper's main move is to hold uptake apart from the position a group reaches and the action it takes, and apart from [[self-regulated-learning|socially shared regulation of learning]], which concerns the group's joint management of its own task. A stated criterion and a table of constructed exchanges show why the line matters: a group can reject a prompt after checking its own work, and that counts as shared regulation without acceptance. The contribution is a framework and [[qualitative-research|coding scheme]], not data; the criteria have not yet been applied to recorded collaboration.
 
 ## Key Findings
 

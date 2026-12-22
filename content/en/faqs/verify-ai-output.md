@@ -1,8 +1,8 @@
 ---
 title: "How Do I Teach Students to Verify AI Output?"
 created: "2026-09-16T15:58:20-04:00"
-updated: "2026-12-15T17:05:00-05:00"
-connected_faqs: [incorporating-ai-literacy, study-with-ai, reducing-over-reliance, asynchronous-online-courses-ai]
+updated: "2026-12-22T07:40:10-05:00"
+connected_faqs: [incorporating-ai-literacy, study-with-ai, reducing-over-reliance, asynchronous-online-courses-ai, disagree-with-ai-feedback]
 weight: 65
 type: faq
 foundations: [ai-literacy, cognitive-offloading, critical-thinking]
@@ -22,6 +22,10 @@ ai_assist:
     role: revision
     date: "2026-11-21"
     agent: hermes-agent
+  - model: "openai/gpt-6"
+    role: revision
+    date: "2026-12-22"
+    agent: "Codex"
 ---
 
 It is the week before grades are due and two submissions cite sources that do not exist. Both students say they checked. One opened the link. The other read the paragraph and decided it sounded right. You have already told this class to verify what the [[conversational-ai|chatbot]] gives them, and the telling did not produce the behavior.
@@ -75,6 +79,8 @@ Gousopoulos formalizes the same split as a signal-detection problem with two ind
 The prerequisite is uncomfortable. Verification instruction is educative only where sensitivity can exceed zero, which requires enough domain knowledge to distinguish correct from incorrect output. In the same audit, novices asked to explain [[llm|LLM]]-generated code succeeded on roughly a third of tasks, so judging AI feedback or code against one's own reasoning is a real check only where that reasoning has substance. If your students cannot yet do the domain thinking unaided, more warnings buy nothing. Teach the content and attach the check to it.
 
 One more warning belongs in the design: interventions that reduce inappropriate acceptance must also be checked for the unintended rejection of correct assistance. Leave room for a student to accept good output for a stated reason.
+
+When an AI reviewer spots a real problem and offers a faulty correction, [[disagree-with-ai-feedback|test the diagnosis and the proposed fix separately]]. The tutoring example gives students a chance to practice both decisions.
 
 ## Grade the check without turning it into surveillance
 

@@ -1,8 +1,8 @@
 ---
 title: "How Can AI Help Me Give Better Feedback at Scale?"
 created: "2026-09-16T15:58:20-04:00"
-updated: "2026-12-18T09:55:25-05:00"
-connected_faqs: [writing-instruction-ai-best-practices, checking-whether-educational-ai-works, ai-save-instructor-time, when-should-an-ai-tutor-help, ai-diagnosing-student-misconceptions, developing-ai-tutor, evaluating-ai-interventions-methods]
+updated: "2026-12-22T07:40:10-05:00"
+connected_faqs: [writing-instruction-ai-best-practices, checking-whether-educational-ai-works, ai-save-instructor-time, when-should-an-ai-tutor-help, ai-diagnosing-student-misconceptions, developing-ai-tutor, evaluating-ai-interventions-methods, check-learning-after-ai-feedback]
 connected_podcasts: [compressed-to-the-middle, correct-answer-trap]
 connected_videos: [ai-in-the-feedback-loop, demystifying-ai-grading]
 weight: 70
@@ -36,6 +36,10 @@ ai_assist:
   - model: "openai/gpt-6"
     role: revision
     date: "2026-12-18"
+    agent: "Codex"
+  - model: "openai/gpt-6"
+    role: revision
+    date: "2026-12-22"
     agent: "Codex"
 ---
 
@@ -81,6 +85,8 @@ Now submit "Most respondents said they watched the videos. We didn't ask about t
 ## Will this work in other subjects?
 
 For a math proof, try "Which theorem lets you go from line 3 to line 4? Show that its conditions hold." If applying the theorem is what you're assessing, don't have AI supply the justification. [[gohr-formative-feedback-undergraduate-math-2026|Research on undergraduate math feedback]] found better agreement with expert grades when the model had a marking scheme and example. Find out separately whether students can justify a step in the next proof.
+
+The [[check-learning-after-ai-feedback|follow-up activity for asynchronous courses]] shows how to sample student explanations when you have too many to read them all.
 
 ## How will I know whether it's better?
 

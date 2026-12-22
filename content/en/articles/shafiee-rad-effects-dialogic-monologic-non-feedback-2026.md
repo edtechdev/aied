@@ -1,7 +1,7 @@
 ---
 title: "Effects of dialogic and monologic AI/non-AI feedback on L2 speaking development: Exploring learner achievements, feedback literacy, and interactional moves"
 created: "2026-12-21T05:01:26-05:00"
-updated: "2026-12-21T05:01:26-05:00"
+updated: "2026-12-22T07:40:10-05:00"
 published: "2026-07-30"
 type: article
 authors: ["Hanieh Shafiee Rad"]
@@ -18,7 +18,7 @@ audience: [instructors, curriculum designers, educational technology developers,
 foundations: [agency]
 pedagogy: [sociocultural-learning, scaffolding]
 technology: [conversational-ai, speech-and-voice-technologies]
-assessment: [feedback-literacy, feedback]
+assessment: [feedback-literacy, feedback, dialogic-feedback]
 sources: ["raw/papers/shafiee-rad-effects-dialogic-monologic-non-feedback-2026.md"]
 confidence: medium
 contributors: [editor]
@@ -27,16 +27,20 @@ ai_assist:
     role: drafting
     date: "2026-12-21"
     agent: hermes-agent
+  - model: "openai/gpt-6"
+    role: revision
+    date: "2026-12-22"
+    agent: "Codex"
 connected_concepts: [agency, automated-assessment, conversational-ai, feedback, feedback-literacy, mixed-methods-research, oral-assessment, scaffolding, self-regulated-learning, sociocultural-learning, speech-and-voice-technologies, student-ai-interaction]
 source_depth: full text
 verified: [citation, numbers]
 ---
-> **Synthesis:** Shafiee Rad (2026) tested whether the mode of [[feedback]] (dialogic or monologic) and its delivery medium (AI or non-AI) shape [[language-learning|second language]] speaking development, [[feedback-literacy]], and [[learners|learners]]' interactional moves during oral practice. The study used a [[mixed-methods-research]] design with 120 intermediate learners randomly assigned to four conditions: [[conversational-ai|conversational AI]] (ChatGPT) for dialogic AI feedback, [[speech-and-voice-technologies|speech and voice technologies]] (ELSA Speak) for monologic AI feedback, Zoom for dialogic human feedback, and Audacity for monologic human feedback. Drawing on [[sociocultural-learning]], the analysis combined speaking assessments, a feedback literacy scale, coded learner interaction, and interviews. The AI-dialogic group made the largest gains in speaking performance and feedback literacy, followed by the non-AI-dialogic group; both monologic groups improved far less. Dialogic conditions also produced more clarification requests, confirmation checks, and self-repair. The authors read this as evidence that [[scaffolding]] and learner [[agency]] matter more than the AI label alone, though the AI-dialogic condition used individual practice while the non-AI-dialogic condition used teacher and peer interaction on Zoom, so platform and grouping are partly entangled.
+> **Synthesis:** Shafiee Rad (2026) tested whether the mode of [[feedback|feedback]] ([[dialogic-feedback|dialogic]] or monologic) and its delivery medium (AI or non-AI) shape [[language-learning|second language]] speaking development, [[feedback-literacy]], and [[learners|learners]]' interactional moves during oral practice. The study used a [[mixed-methods-research]] design with 120 intermediate learners randomly assigned to four conditions: [[conversational-ai|conversational AI]] (ChatGPT) for dialogic AI feedback, [[speech-and-voice-technologies|speech and voice technologies]] (ELSA Speak) for monologic AI feedback, Zoom for dialogic human feedback, and Audacity for monologic human feedback. Drawing on [[sociocultural-learning]], the analysis combined speaking assessments, a feedback literacy scale, coded learner interaction, and interviews. The AI-dialogic group made the largest gains in speaking performance and feedback literacy, followed by the non-AI-dialogic group; both monologic groups improved far less. Dialogic conditions also produced more clarification requests, confirmation checks, and self-repair. The authors read this as evidence that [[scaffolding]] and learner [[agency]] matter more than the AI label alone, though the AI-dialogic condition used individual practice while the non-AI-dialogic condition used teacher and peer interaction on Zoom, so platform and grouping are partly entangled.
 
 ## Key Findings
 
 1. The AI-dialogic condition produced the largest speaking gains of the four groups.
-2. Dialogic feedback outperformed monologic feedback on speaking whether the provider was AI or human.
+2. [[dialogic-feedback|Dialogic feedback]] outperformed monologic feedback on speaking whether the provider was AI or human.
 3. The non-AI-dialogic group outperformed the AI-monologic group, placing dialogue ahead of the AI label.
 4. The AI-dialogic group also achieved the highest posttest feedback literacy.
 5. The two monologic groups did not differ on feedback literacy, so AI delivery alone did not raise capacity to use feedback.

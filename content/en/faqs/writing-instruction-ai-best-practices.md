@@ -1,9 +1,9 @@
 ---
 title: "What Are Best Practices for Writing Instruction in the Context of AI?"
 created: "2026-09-12T08:13:03-04:00"
-updated: "2026-11-13T00:25:09-05:00"
+updated: "2026-12-22T07:40:10-05:00"
 type: faq
-connected_faqs: [ai-feedback-at-scale, redesign-assessment-ai-era, addressing-common-misconceptions-ai-education]
+connected_faqs: [ai-feedback-at-scale, redesign-assessment-ai-era, addressing-common-misconceptions-ai-education, before-an-ai-draft]
 foundations: [cognitive-offloading]
 assessment: [ai-feedback-quality, assessment-validity, evaluative-judgment, feedback-literacy, peer-assessment, academic-integrity]
 ethics: [ai-use-disclosure, multilingual-learning]
@@ -21,6 +21,10 @@ ai_assist:
     role: revision
     date: "2026-11-06"
     agent: hermes-agent
+  - model: "openai/gpt-6"
+    role: revision
+    date: "2026-12-22"
+    agent: "Codex"
 ---
 
 You are rewriting an assignment sheet and the sentence in front of you says AI is permitted with acknowledgment, which tells a student nothing about whether the tool may supply the argument. A colleague has proposed a course-wide ban and you suspect it lands hardest on the multilingual writers in the room. Or a batch of essays came back smoother than the seminar discussion behind them, and you need a rule you can defend at the next [[curriculum-design|curriculum]] meeting.
@@ -56,6 +60,8 @@ Order of operations is the most useful design choice in this literature. [[layer
 Treat the causal claim with care. It is quasi-experimental, with six intact classes and no random assignment of students, so classroom differences stay tangled with the treatment. The direction fits the wider [[cognitive-offloading|cognitive offloading]] literature, which is why it is worth acting on, and the size of the effect is not something to quote at a committee.
 
 On the sheet it costs one line: the student brings an interpretation, a hypothesis, an argument, or an analysis, and AI is asked to attack it. "Here are three objections to my argument" keeps the thinking with the writer. "Write my argument" does not, whatever the student does with the output afterward.
+
+Use the [[before-an-ai-draft|planning card]] to save a claim and a piece of evidence. Later, ask the writer what the draft overlooked.
 
 ## Treat the first draft as the expensive step
 

@@ -1,19 +1,19 @@
 ---
 title: Online Teaching and Learning
 created: "2026-08-20T04:20:00-04:00"
-updated: "2026-12-21T13:46:46-05:00"
+updated: "2026-12-22T07:40:10-05:00"
 connected_podcasts: [the-async-vacuum]
 type: concept
 foundations: [ai-literacy, cognitive-offloading, learning-design]
-pedagogy: [online-teaching-and-learning, pedagogy]
+pedagogy: [online-teaching-and-learning, pedagogy, transfer-of-learning]
 technology: [generative-ai]
-assessment: [academic-integrity]
+assessment: [academic-integrity, dialogic-feedback, feedback-uptake]
 level: [higher ed]
 confidence: high
 connected_resources: [claw-ed, id-toolbox, liascript]
 connected_faqs: [asynchronous-online-courses-ai]
 reviewed_by: [editor]
-connected_concepts: [pedagogical-patterns, assessment-validity, agentic-ai, community-of-inquiry, pedagogy, learning-design, active-learning, collaborative-learning, scaffolding, self-regulated-learning, cognitive-offloading, academic-integrity, ai-misuse-learning-harm, ai-literacy, intelligent-tutoring, personalized-learning, adaptive-learning, student-engagement, digital-divide, governance, teacher-role, human-in-the-loop-ai, authentic-assessment, guardrails, ai-detection]
+connected_concepts: [pedagogical-patterns, assessment-validity, agentic-ai, community-of-inquiry, pedagogy, learning-design, active-learning, collaborative-learning, scaffolding, self-regulated-learning, cognitive-offloading, academic-integrity, ai-misuse-learning-harm, ai-literacy, intelligent-tutoring, personalized-learning, adaptive-learning, student-engagement, digital-divide, governance, teacher-role, human-in-the-loop-ai, authentic-assessment, guardrails, ai-detection, dialogic-feedback, feedback-uptake, transfer-of-learning]
 connected_articles: [aggarwal-genai-cybersecurity-2026, ai-adult-learning-guidelines-dis2026, ai-agents-complete-lms-assessment-validity-2026, ai-training-science-teacher-tpack-distance-2026, asynchronous-oral-assessment-2026, brcic-effortless-trap-productive-struggle-2026, cheng-symbiotic-role-design-human-genai-collaboration-2026, coauthorship-integrity-reconceptualizing-assessment-validity-for-the-age-of-gene, conversational-ai-tutors-framework, decreasing-digital-distraction-college-online-learning-2026, dyer-social-presence-literacy-ai-2026, elevate-genai-virtual-tutors, genai-marketing-education-roles-2026, hao-peer-exposure-bridging-social-capital-ai-summaries-2026, kirsanov-beyond-detection-ai-online-assessments-2026, learnmate2-llm-adaptive-learning, llm-facilitation-timing-online-discussions, lock-integrating-ai-online-learning-higher-ed-2025, mejia-domenzain-ml-findings-teachers-blended-2026, metacognitively-discordant-completion-genai-2026, mooc-to-maic, new-systems-of-learning-for-distance-learning-institutions-a-six-study-review-of, packard-thinking-partner-framework-adult-learners-2026, personalized-ai-generated-videos-preference-2026, reconceptualizing-community-inquiry-generative-ai, roe-assessment-twins-2026, song-genai-learning-partner-srl-over-time-2026, zhang-ml-student-progress-programming-2026, zhao-deeptutor-agentic-personalized-tutoring-2026, riyana-generative-ai-online-learning-meta-analysis-2026, shen-psychological-barriers-ai-online-learning-2026, oncu-agentic-ai-distance-education-interaction-2027, sanchez-marin-genai-distance-higher-education-2026, flores-effects-generative-engagement-performance-asynchronous-2026, kyrou-crisis-management-distance-education-age-2026, gocer-impact-supported-online-classroom-management-2026]
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
@@ -44,6 +44,10 @@ ai_assist:
     role: revision
     date: "2026-12-21"
     agent: hermes-agent
+  - model: "openai/gpt-6"
+    role: revision
+    date: "2026-12-22"
+    agent: "Codex"
 
 ---
 
@@ -153,6 +157,12 @@ Sánchez Marín and Carmona Legaz (2026) review GenAI in distance higher educati
 - **Name the AI's role, and check the student still has one.** "Students may use AI" is too broad to design against. Roles carry different pedagogical consequences — a study of generative AI in marketing education distinguishes **tutor, teammate and tool** and shows each shaping teaching, social and cognitive presence differently ([[genai-marketing-education-roles-2026|GenAI in Marketing Education]]). An online activity should be able to state its division of labor: the AI's job here is X, the student's job is Y. If Y contains little thinking, the activity needs redesigning rather than a stricter policy.
 - **Sequence discussion as position, challenge, reconsideration.** The conventional asynchronous formula of posting once and replying twice is both superficial and agent-completable. A stronger structure asks students to commit to an interpretation, meet a counterexample or critique, then explain how their reasoning moved; what is graded is the movement between ideas rather than the post count. This also relocates teaching presence: replying mechanically to dozens of posts is the least valuable form of it, while synthesizing patterns across the discussion — the assumptions that keep recurring, the disagreements worth naming, the counterexample that unsettles a consensus — is the part no agent in this literature performs.
 - **Human-in-the-loop governance.** Keep educators and [[teacher-role|instructors]] in the loop over AI tools, grounded in [[tpack|pedagogical content knowledge]], so pedagogical intent — not the tool's default — drives design.
+
+## Leave time for a reply
+
+In an asynchronous course, schedule [[dialogic-feedback|an exchange about a draft]] while changes are still possible. Ask authors to identify one uncertain choice and reviewers to respond to that question. Post a sample review for anyone whose partner misses the window. Give students a private way to flag conflicting advice.
+
+At the start of the next module, ask students to apply the same criterion to an unfamiliar example. This separates [[feedback-uptake|use of the original comment]] from [[transfer-of-learning|transfer]] without requiring everyone to attend a live meeting.
 
 ## Implications for Practice
 

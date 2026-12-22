@@ -1,17 +1,17 @@
 ---
 title: Formative Assessment
 created: "2026-05-07T10:44:35-04:00"
-updated: "2026-12-21T20:10:59-05:00"
+updated: "2026-12-22T07:40:10-05:00"
 type: concept
 foundations: [ai-education]
 pedagogy: [scaffolding]
 technology: [adaptive-learning, generative-ai, human-in-the-loop-ai, learning-analytics, llm, personalized-learning]
-assessment: [ai-feedback-quality, assessment, automated-assessment, feedback, formative-assessment]
-connected_faqs: [ai-feedback-at-scale, ai-diagnosing-student-misconceptions, developing-ai-tutor]
+assessment: [ai-feedback-quality, assessment, automated-assessment, feedback, formative-assessment, feedback-uptake]
+connected_faqs: [ai-feedback-at-scale, ai-diagnosing-student-misconceptions, developing-ai-tutor, check-learning-after-ai-feedback]
 connected_resources: [snorkl, ai-infused-assignment-playbook, embed-my-lesson]
 confidence: high
 reviewed_by: [editor]
-connected_concepts: [pedagogical-patterns, assessment, educational-measurement, automated-assessment, automated-question-generation, assessment-validity, feedback, ai-feedback-quality, feedback-literacy, self-assessment, learning-analytics, personalized-learning, adaptive-learning, scaffolding, self-regulated-learning, human-in-the-loop-ai, intelligent-tutoring, ai-ed-evaluation, summative-assessment, reflection]
+connected_concepts: [pedagogical-patterns, assessment, educational-measurement, automated-assessment, automated-question-generation, assessment-validity, feedback, ai-feedback-quality, feedback-literacy, self-assessment, learning-analytics, personalized-learning, adaptive-learning, scaffolding, self-regulated-learning, human-in-the-loop-ai, intelligent-tutoring, ai-ed-evaluation, summative-assessment, reflection, feedback-uptake]
 connected_articles: [llm-multi-agent-conversation-assessment-2025, causal-modeling-competency-assessment-2026, nicola-richmond-programwide-assessment-genai-2025, ai-feedback-enactment-workflow-2026, care-full-feedback-genai, feedback-futures-genai, sequenced-ai-feedback-learning, learner-centered-feedback-ai, automated-scoring-learning-diagnosis-mechanism-2026, ai-internal-feedback-evaluative-judgments, cotal-formative-assessment-scoring-2026, automated-formative-assessments-a-level-sciences, ai-generated-feedback-higher-ed, ai-learning-tools-engineering-education-needs, genai-teacher-feedback-comparison, chatgpt-feedback-engagement-genai, code-gen, responsible-assessment-ai-era-stanford-2026, zhan-boud-du-authentic-assessment-scoping-review-2025, automated-grading-linux-bash-examinations-large-language-models, instructor-ai-roles-chatgpt-formative-assessment-2026, fenton-oral-exams-ai-authentic-assessment-2025, roe-assessment-twins-2026, harmogen-ai-assessment-rubric-generation, ai-assisted-instructor-supervised-grading-feedback, adaptive-scaffolding-cognitive-engagement-its, yasar-llms-iterative-pedagogical-design-2026, auto-marking-short-answer-science-2026, gpt4-feedback-student-activation-2026, yin-arthur-ai-teaching-assistant-engineering-econ-2026, mesny-innovative-assessment-grading-management-2026, jukiewicz-chatgpt-teacher-assessment-feedback-2026, ai-feedback-adaptivity-children-plans-2026, chen-automated-scoring-interpreting-self-regulated-learning-2026, hoppe-teachers-diagnostic-skills-ai-formative-assessment-2026, mendonca-llm-feedback-perceived-usefulness-programming-2026, zhu-adaptive-teaching-assistance-genai-big-data-2026, student-llm-use-ai-question-difficulty-data-science-2026, mcnamara-aim-cai-continuous-assessment-2026, etq-ai-conversational-teacher-training-2026, assessment-feedback-trilemma-model-2026, lee-ai-music-quiz-disciplinary-thinking-2026, cassano-llm-mcq-video-transcripts-2026, fudge-teaching-machine-learning-electrical-engineering-2025, shi-ai-efl-formative-assessment-2026, agrati-use-assisted-writing-tools-student-2026]
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1214
@@ -34,6 +34,10 @@ ai_assist:
     role: revision
     date: "2026-12-21"
     agent: hermes-agent
+  - model: "openai/gpt-6"
+    role: revision
+    date: "2026-12-22"
+    agent: "Codex"
 ---
 
 > **Formative assessment** — assessment designed to inform ongoing instruction and learning, as opposed to [[summative-assessment|summative]] evaluation. In AI education, formative assessment is both transformed by AI and essential to it: AI systems can generate, validate, and adapt formative items and feedback at scale, while formative feedback is a primary mechanism through which [[intelligent-tutoring|AI tutors]] and [[adaptive-learning|adaptive systems]] support learning. The [[research-methods-aied|research]] examines AI-generated formative items, AI-generated feedback, and the design and evaluation of these systems.
@@ -102,6 +106,12 @@ The contest runs both ways when the inference is about the teacher's own misconc
 Matching the AI's role to achievement level is a related design move: pre-service science teachers described ChatGPT as a Patient Tutor for low achievers, a Personal Coach for medium achievers, and an Intellectual Sparring Partner for high achievers, while the instructor kept the final explanation of difficult content ([[instructor-ai-roles-chatgpt-formative-assessment-2026|Ratniyom et al., 2026]]).
 
 Shi (2026) adds a grounded model in which AI-optimized formative assessment is a system of five interacting elements—functional system, teacher roles, learner experience, paradigm, and constraints—so the design question is not which tool to add but how the elements are aligned in a local classroom ([[shi-ai-efl-formative-assessment-2026|Shi, 2026]]).
+
+## Use the response to decide what to teach next
+
+Give everyone the same flawed worked solution and ask where the reasoning first breaks down. After a hint, collect a retry. Sort a few responses by [[feedback-uptake|how students used the hint]]. Some may fix the arithmetic while leaving the setup intact. Others may change the setup and introduce a calculation error.
+
+That distinction suggests two different mini-lessons. If the first pattern dominates, pause for a comparison of two ways to set up the problem. Use a [[check-learning-after-ai-feedback|new example]] to see whether students can now choose between them.
 
 ## Design trade-offs
 

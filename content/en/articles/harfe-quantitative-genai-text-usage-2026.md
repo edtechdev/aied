@@ -1,7 +1,7 @@
 ---
 title: "Quantitative Analysis of Generative AI Text Usage and Identification of Factors Influencing Text Choice"
 created: "2026-12-21T11:22:38-05:00"
-updated: "2026-12-21T11:22:38-05:00"
+updated: "2026-12-22T07:40:10-05:00"
 published: "2026-04-01"
 type: article
 authors: ["Brian D. Harfe", "Aaron Thomas"]
@@ -27,9 +27,14 @@ ai_assist:
     role: drafting
     date: "2026-12-21"
     agent: hermes-agent
+  - model: "openai/gpt-6"
+    role: revision
+    date: "2026-12-22"
+    agent: "Codex"
 connected_concepts: [academic-integrity, ai-detection, authentic-assessment, cognitive-load-theory, equity-in-ai-education, framing-ai-use-for-students, generative-ai, metacognition, quantitative-research, self-regulated-learning, self-report-measures, writing-education]
 source_depth: full text
 verified: [citation, numbers]
+connected_faqs: [before-an-ai-draft]
 ---
 > **Synthesis:** Harfe and Thomas (2026) ask how much of an [[undergraduate-education|undergraduate]] essay is still [[generative-ai|AI-generated]] when students must produce a chatbot draft and then make it their own, and which student characteristics predict how much they rewrite. The study analyzes 310 final essays from a general education course on human cloning, where every student pasted an AI draft, received the same prompt, and then revised it to state a personal position. Word-level authorship reports from Grammarly's Authorship tool supply the outcome, and the authors present the measure as [[quantitative-research|quantitative evidence]] about revision that [[self-report-measures|self-report surveys]] and [[ai-detection|whole-document detection]] cannot give. On average students kept most of the chatbot text, yet the share they rewrote was higher for STEM majors and for students with stronger standing relative to peers in their major and term. The design reads editing as a sign of [[metacognition]] and deliberately [[framing-ai-use-for-students|reframes AI use for students]] in a course where [[academic-integrity]] concerns usually make disclosure risky. The results are correlational, rest on one prompt in one course, and leave the quality of the edits unexamined.
 
@@ -54,7 +59,7 @@ In this sample, STEM majors outnumbered non-STEM majors 158 to 152 and used more
 Nearly all students agreed or partly agreed that the chatbot draft matched their views, and they kept 76.3% of it on average; the ten who disagreed edited heavily but were too few to test. The authors frame editing as a skill-rich stage that draws on metacognition and [[self-regulated-learning]], yet they count words, not the quality of changes, so cosmetic rewording and argument reconstruction look alike. They also leave open whether offloading the first draft alters the [[cognitive-load-theory|cognitive load]] of writing. The academic-standing result is descriptive: the ranking rests on no theory of motivation or prior knowledge, and the variance explained is small. For [[writing-education|writing education]], the contribution is a way to make revision visible at scale, since the course runs each semester.
 
 ## What this means for practice
-- **Instructors.** Require an AI first draft and a revision to the student's own stance, then grade the revision; this makes the thinking visible without relying on detectors.
+- **Instructors.** If revision is the goal, give students a draft and ask them to justify a change. If forming a position matters, [[before-an-ai-draft|ask for a claim before showing the draft]]. This study did not compare the two sequences.
 - **Assessment designers.** Pair the authorship report with a reflective critique and a rubric, and treat the word share as evidence about process rather than as a score; framed this way the task edges toward [[authentic-assessment|authentic assessment]].
 - **Administrators.** Decide whether the institution will supply the tracking tool: the free tier existed during the study and later lost functionality, and requiring Chrome and Google Docs raises [[equity-in-ai-education|equity]] questions for students with different devices.
 - **Researchers.** Repeat the design across prompts and semesters and add measures of edit quality, since word counts cannot distinguish rephrasing from restructuring.

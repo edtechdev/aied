@@ -1,11 +1,11 @@
 ---
 title: "AI in Education"
 created: "2026-08-09T10:44:35-04:00"
-updated: "2026-12-21T09:10:54-05:00"
+updated: "2026-12-22T07:40:10-05:00"
 type: concept
 foundations: [ai-education, ai-literacy, teacher-role]
 technology: [generative-ai, intelligent-tutoring, llm]
-assessment: [assessment]
+assessment: [assessment, feedback, ai-feedback-quality, feedback-literacy, dialogic-feedback, feedback-uptake, formative-assessment, peer-assessment, automated-assessment]
 ethics: [equity-in-ai-education]
 audience: [instructors, learners, faculty developers, administrators]
 level: [higher ed, k 12]
@@ -14,7 +14,7 @@ connected_faqs: [top-10-findings-ai-education-instructors]
 confidence: high
 institutions: [educational-policy-ai]
 reviewed_by: [editor]
-connected_concepts: [primary-education, secondary-education, undergraduate-education, graduate-education, pedagogical-patterns, ai-literacy, automation-bias, human-ai-collaboration, pedagogy, case-based-learning, metaphors-and-analogies, learning-theories, ai-technologies, discipline-specific-aied, assessment, feedback, stakeholders, learners, ai-ed-evaluation, research-methods-aied, ai-assisted-educational-research, governance, educational-policy-ai, equity-in-ai-education, learning-sciences, ethics, misconceptions, interpreting-and-applying-aied-research, limitations-in-aied-research, meta-analysis-systematic-review, history-of-aied, philosophy-of-ai-in-education, theories-and-frameworks, theory-development-aied, sensor-and-gaze-analytics, ai-avatars-and-synthetic-instructors, civic-and-political-education, expectancy-value-theory, achievement-goal-theory, prerequisite-skills, cognitive-apprenticeship]
+connected_concepts: [primary-education, secondary-education, undergraduate-education, graduate-education, pedagogical-patterns, ai-literacy, automation-bias, human-ai-collaboration, pedagogy, case-based-learning, metaphors-and-analogies, learning-theories, ai-technologies, discipline-specific-aied, assessment, feedback, stakeholders, learners, ai-ed-evaluation, research-methods-aied, ai-assisted-educational-research, governance, educational-policy-ai, equity-in-ai-education, learning-sciences, ethics, misconceptions, interpreting-and-applying-aied-research, limitations-in-aied-research, meta-analysis-systematic-review, history-of-aied, philosophy-of-ai-in-education, theories-and-frameworks, theory-development-aied, sensor-and-gaze-analytics, ai-avatars-and-synthetic-instructors, civic-and-political-education, expectancy-value-theory, achievement-goal-theory, prerequisite-skills, cognitive-apprenticeship, ai-feedback-quality, feedback-literacy, dialogic-feedback, feedback-uptake, formative-assessment, peer-assessment, automated-assessment]
 connected_articles: [rismanchian-ai-education-four-decades-aixed-2026, mishra-control-vs-agency-history-2025, genai-higher-education-systematic-review-2026, stanford-evidence-base-ai-k12-2026, genai-educational-outcomes-meta-analysis, perez-montesdeoca-genai-secondary-systematic-review-2026, luo-ai-readiness-graduate-research-self-efficacy-2026, guanilo-pareja-genai-doctoral-supervision-2026, chen-genai-self-directed-learning-graduate-seminar-2026, zaripova-genai-self-regulation-neuroai-competence-2026, ohaka-non-llm-ai-classroom-workflows-scoping-2026]
 connected_notebooks:
   - title: "AI in Education"
@@ -27,6 +27,10 @@ ai_assist:
   - model: "openai/gpt-6"
     role: revision
     date: "2026-12-21"
+    agent: "Codex"
+  - model: "openai/gpt-6"
+    role: revision
+    date: "2026-12-22"
     agent: "Codex"
 ---
 
@@ -58,7 +62,7 @@ The field's concept coverage is anchored by several **umbrella pages** that grou
 - **[[ai-technologies|Technologies]]** — the umbrella for the technical layer: the AI systems ([[llm|LLMs]], [[generative-ai|generative AI]], [[multimodal|multimodal]], [[educational-robotics|robotics]]) and techniques ([[rag|RAG]], [[prompt-engineering|prompt engineering]], [[reinforcement-learning|reinforcement learning]], [[llm-training-and-fine-tuning|model training]], [[agentic-ai|agentic orchestration]]) that power AIED. The learner-modeling family — [[knowledge-tracing|knowledge tracing]], [[cognitive-diagnosis|cognitive diagnosis]], [[simulating-students|simulating students]], and the systems that consume them ([[intelligent-tutoring|intelligent tutoring]], [[adaptive-learning|adaptive learning]], [[personalized-learning|personalized learning]]) — is grouped under the [[student-modeling|Learner Modeling and Adaptive Instruction]] umbrella within this technical strand.
 - **[[discipline-specific-aied|AI in the disciplines]]** — the umbrella for how AI is applied across subject areas, grouped into four clusters. [[humanities-education|Humanities and arts]] covers history, philosophy, literature and languages, with [[arts-and-media-education|arts and media]] and [[music-education|music]] beside them. [[social-sciences-education|Social sciences]] covers civics, business and economics, and environmental studies. [[stem-education|STEM]] covers mathematics, physics, chemistry, biology, computing and engineering. [[professions-education|Professions]] covers the accredited programs — [[medical-education|medical and health professions]], [[nursing-education|nursing]], [[legal-education|legal education]], [[teacher-education|teacher education]], [[design-education|design education]] and [[libraries|librarianship]] — where assessment has to show that the certified judgment was the candidate's. The clusters apply across schooling levels as well as subjects. A [[writing-education|writing and communication]] group sits beside them — [[composition|composition]], [[creative-writing|creative writing]], [[technical-and-professional-writing|technical and professional writing]] and [[speaking-and-presentation|speaking and presentation]] — because those genres are assessed in every program rather than inside one cluster.
 - **[[assessment|assessment]]** (with [[formative-assessment|formative]], [[summative-assessment|summative]], [[authentic-assessment|authentic]], [[oral-assessment|oral]], and [[automated-assessment|automated]] strands) — the umbrella for how AI both assesses learners and reshapes assessment validity and integrity.
-- **[[feedback|feedback]]** — the umbrella for how feedback is generated, delivered, and used: the feedback loop, [[ai-feedback-quality|feedback quality]], [[feedback-literacy|feedback literacy]], and its assessment contexts ([[formative-assessment|formative]], [[peer-assessment|peer]], [[automated-assessment|automated]]).
+- **[[feedback]]** connects the [[ai-feedback-quality|quality of comments]] with learners' [[feedback-literacy|ability to use them]]. [[dialogic-feedback|Dialogic feedback]] asks how a learner can shape the advice. [[feedback-uptake|Feedback uptake]] asks what the learner does with it in [[formative-assessment|formative]], [[peer-assessment|peer]] and [[automated-assessment|automated assessment]].
 - **[[stakeholders|Stakeholders in AI education]]** — the umbrella for who the actors are: learners, [[teacher-role|teachers]], [[learning-design|learning designers]], [[administrator|administrators]], and [[educational-policy-ai|policymakers]].
 - **[[ai-ed-evaluation|AI ed evaluation]]** and **[[research-methods-aied|research methods]]** — the umbrellas for how we know whether AI works: efficacy studies, [[benchmark|benchmarks]], [[rct|randomized controlled trials]], [[meta-analysis-systematic-review|meta-analysis]], and [[learning-gains|learning gains]] as the core outcome measure. Readers should also weigh the [[limitations-in-aied-research|cross-cutting limitations of this evidence]].
 - **[[governance|AI governance]]**, **[[educational-policy-ai|educational AI policy]]**, and **[[equity-in-ai-education|equity]]** — the umbrellas for the institutional, regulatory, and fairness layer (see also [[regulation|regulation]] and [[privacy|privacy]]).

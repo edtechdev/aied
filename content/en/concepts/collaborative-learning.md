@@ -1,7 +1,7 @@
 ---
 title: Collaborative Learning
 created: "2026-08-09T07:47:05-04:00"
-updated: "2026-12-21T22:46:49-05:00"
+updated: "2026-12-22T07:40:10-05:00"
 connected_resources: [nowcomment]
 type: concept
 foundations: [ai-education]
@@ -53,9 +53,14 @@ ai_assist:
     role: revision
     date: "2026-12-21"
     agent: hermes-agent
+  - model: "openai/gpt-6"
+    role: revision
+    date: "2026-12-22"
+    agent: "Codex"
 
-connected_concepts: [pedagogical-patterns, pedagogical-partnerships, group-work, problem-based-learning, online-teaching-and-learning, active-learning, icap-framework, scaffolding, teacher-role, human-in-the-loop-ai, equity-in-ai-education, ai-literacy, k-12, higher-ed, inclusive-learning, neurodiversity, distributed-cognition, self-regulated-learning, project-based-learning, human-ai-collaboration, trust-calibration, pedagogical-agent, student-modeling, student-engagement, pedagogy]
+connected_concepts: [pedagogical-patterns, pedagogical-partnerships, group-work, problem-based-learning, online-teaching-and-learning, active-learning, icap-framework, scaffolding, teacher-role, human-in-the-loop-ai, equity-in-ai-education, ai-literacy, k-12, higher-ed, inclusive-learning, neurodiversity, distributed-cognition, self-regulated-learning, project-based-learning, human-ai-collaboration, trust-calibration, pedagogical-agent, student-modeling, student-engagement, pedagogy, feedback-uptake]
 connected_articles: [nixon-social-cost-ai-teammate-2026, lin-ai-peer-collaborative-math-learning-2026, genai-support-threaten-learning-k20-expert-consensus-2026, chen-pbl-pjbl-genai-meta-analysis-2026, jin-emergent-learner-agency-implicit-hai-2026, adaptive-ai-scaffold-collaborative-problem-solving-2026, genai-counter-learner-groupthink-2025, polished-artifacts-fragile-engagement-2026, epistemic-emotions-collaborative-problem-solving, hingle-collaborative-ai-literacy-2025, neurodivergent-computing-students, teacher-student-agency-orchestration, niari-ai-pedagogical-mediator-collaborative-learning, hao-human-ai-collaborative-problem-solving-cognition, golrang-propact-pair-programming-2026, spritz-ai-disciplinary-mediation-student-teams-2026, academic-league-of-ai-2026, icap-cognitive-engagement-llm-agents, llm-facilitation-timing-online-discussions, ba-ai-agents-cscl-review-2026, wei-perkins-genai-student-collaboration-scoping-2026, astra-multi-agent-tutoring-benchmark-2026, xu-genai-collaborative-space-2026, breideband-community-builder-cobi-2026, oppenheimer-llms-collaborative-learning-partners-2026, hao-peer-exposure-bridging-social-capital-ai-summaries-2026, chen-zou-genai-group-assessment-agency-2026, ethics-training-agents-group-ethics-discussion-2026, chen-bertopic-ai-online-learning-research-topics-2026, wang-genai-metacognitive-prompting-preconceptions-2026, bjet-many-hands-make-light-work-2026, alam-process-oriented-collaborative-essays-2026, xu-llm-role-configurations-preservice-teachers-2026, roberts-triggers-regulation-agent-supported-collaborative-learning-2026, liu-psychological-needs-knowledge-practices-vocational-2026, zhang-collaborative-knowledge-construction-genai-2026, niu-multi-agent-questioning-patterns-2026, zhang-uptake-ai-trigger-feedback-collaborative-learning-2026, yan-tacit-regulation-ai-peer-personas-2027, chen-medium-composes-collaborative-learning-2026, juan-genai-social-interactivity-shared-agency-2026, peng-collaborative-learning-analytics-dashboards-2026, hopfl-phase-based-ai-constraint-collaborative-teaching-2026, wu-intelligent-chatbot-supported-collaborative-learning-2026, lehtinen-collaborative-learning-fostering-thinking-teacher-2026]
+assessment: [feedback-uptake]
 ---
 
 > **Collaborative Learning** — instructional approaches where students work together to solve problems, complete tasks, or construct knowledge, supported or mediated by AI tools. In [[ai-education|AI in education]], collaborative learning [[research-methods-aied|research]] spans AI as a collaboration partner, AI as a mediator of human collaboration, and the design of collaborative AI tutoring systems.
@@ -148,6 +153,10 @@ Collaborative learning occupies the top of the [[icap-framework|ICAP framework]]
 
 - **Accepting a proactive prompt is not the same as taking it up.** [[zhang-uptake-ai-trigger-feedback-collaborative-learning-2026|Zhang, Yin, and Zhao (2026)]] name the missing interaction *group uptake*: members interpreting an AI trigger, negotiating its relevance and credibility, then reaching a collective position on how to respond. Two groups can accept the same recommendation, one after checking it against their own data and one on immediate agreement, and only the first has regulated anything. The framework separates reasoned rejection, which is regulation, from unexamined acceptance, which is not, so a study that records only the resulting behavior cannot tell them apart.
 - Höpfl (2026) develops a phase-based AI-constraint principle through design-based research across six collaborative methods: AI access is restricted to specific phases of a task rather than allowed or banned wholesale, making the timing of tool use part of the learning design ([[hopfl-phase-based-ai-constraint-collaborative-teaching-2026|Höpfl, 2026]]).
+
+## Follow a suggestion through a group
+
+[[zhang-uptake-ai-trigger-feedback-collaborative-learning-2026|Zhang and colleagues (2026)]] propose examining [[feedback-uptake|feedback uptake]] at the group level. When an AI tool prompts a team to add evidence, watch who interprets the request, who questions the source and how the team decides what belongs in the report. The person who types the change may have contributed little to the judgment behind it.
 
 ## Implications for Practice
 

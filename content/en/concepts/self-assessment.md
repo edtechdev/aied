@@ -1,18 +1,18 @@
 ---
 title: Self-Assessment
 created: "2026-09-21T11:21:57-04:00"
-updated: "2026-12-20T04:47:21-05:00"
+updated: "2026-12-22T07:40:10-05:00"
 type: concept
 foundations: [ai-literacy]
 pedagogy: [metacognition, self-regulated-learning, scaffolding]
-assessment: [assessment-validity, evaluative-judgment, feedback-literacy, formative-assessment, peer-assessment, self-report-measures]
+assessment: [assessment-validity, evaluative-judgment, feedback-literacy, formative-assessment, peer-assessment, self-report-measures, feedback, dialogic-feedback]
 ethics: [trust-calibration]
 audience: [learners, instructors]
 level: [higher ed]
-connected_faqs: [ai-feedback-at-scale, redesign-assessment-ai-era, addressing-common-misconceptions-ai-education]
+connected_faqs: [ai-feedback-at-scale, redesign-assessment-ai-era, addressing-common-misconceptions-ai-education, before-an-ai-draft, check-learning-after-ai-feedback]
 confidence: high
 reviewed_by: [editor]
-connected_concepts: [evaluative-judgment, self-report-measures, peer-assessment, metacognition, self-regulated-learning, feedback-literacy, formative-assessment, assessment-validity, self-efficacy, scaffolding, cognitive-offloading, cognitive-surrender, trust-calibration, assessment, learning-gains, educational-measurement, ai-literacy, reflection]
+connected_concepts: [evaluative-judgment, self-report-measures, peer-assessment, metacognition, self-regulated-learning, feedback-literacy, formative-assessment, assessment-validity, self-efficacy, scaffolding, cognitive-offloading, cognitive-surrender, trust-calibration, assessment, learning-gains, educational-measurement, ai-literacy, reflection, feedback, dialogic-feedback]
 connected_articles: [self-directed-growth-generative-ai-learning-analytics, chatgpt-critical-creative-thinking-review, yasir-llm-tutoring-agents-2026, ai-literacy-self-assessment-questionnaire-primary-2025, assessing-teachers-ai-literacy-measurement-tools-2026, liu-chatgpt-mathematical-creativity-2026]
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1214
@@ -23,6 +23,10 @@ ai_assist:
     role: revision
     date: "2026-12-20"
     agent: hermes-agent
+  - model: "openai/gpt-6"
+    role: revision
+    date: "2026-12-22"
+    agent: "Codex"
 ---
 
 > **Self-assessment** — judging your own work, competence, or progress against criteria, and the practices and instruments built on that act. The term carries two faces that are easy to collapse into one. As an **instructional technique** it is self-grading, [[rubrics|rubric]]-based self-review, self-checking, and guided reflection: activities meant to develop the [[metacognition|monitoring]] and [[evaluative-judgment|judgment]] that [[self-regulated-learning|self-regulated learning]] runs on. As an **educational measure** it is a [[self-report-measures|self-report instrument]], in which a learner's estimate of their own skill, confidence, or learning stands in for an observation nobody made. It sits beside [[peer-assessment|peer assessment]] as the other half of students-as-assessors, and inherits the same dependence on [[scaffolding|scaffolding]] and explicit criteria. Both faces turn on the same faculty and both fail in the same direction: the estimate is systematically generous, and the more a learner's submitted work can be produced by a [[generative-ai|generative AI]] tool, the less that work says about whether the faculty is there at all.
@@ -92,6 +96,12 @@ The two faces converge under generative AI, because the tool attacks the link bo
 Where the work can be produced on demand, a sound essay no longer demonstrates the judgment behind it, and asking a student to assess a draft they did not write is a different task from assessing one they did. This is why [[assessment-validity|assessment validity]] arguments have moved from [[ai-detection|detection]] toward redesign, and why self-assessment moves from a study aid to a component of the assessment design itself: the judgment a student makes about a piece of AI output, on the record and with reasons, is evidence in a way that the output is not.
 
 It also introduces a naming hazard worth stating plainly. **AI self-evaluation** is not this concept. When a paper reports that a model assesses its own reasoning or grades its own output, that is model evaluation and belongs with [[automated-assessment|automated assessment]] and the study of [[llm-training-and-fine-tuning|model training]] and [[simulating-students|simulated learners]]. One tutoring study makes the practical version of the point, arguing that feedback should be conditioned on a separate diagnostic classifier rather than on the model's self-assessed reasoning validity. Learner self-assessment and model self-assessment share a vocabulary and nothing else.
+
+## Save a judgment before showing a review
+
+Ask students to mark the passage they are least confident about and predict what a reader will misunderstand. After [[feedback|feedback]] arrives, have them check the prediction. Did the reader struggle in the expected place? Could a second reader test the repair?
+
+A prediction also gives students a starting point for [[dialogic-feedback|dialogic feedback]]. “I worried you would lose track of the speaker here. Where did that happen for you?” is a question a reader can answer from experience. A [[before-an-ai-draft|short planning card]] works when students are comparing their ideas with a generated draft.
 
 ## Implications for Practice
 

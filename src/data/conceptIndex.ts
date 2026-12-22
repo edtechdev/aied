@@ -68,7 +68,7 @@ export const conceptIndex: ConceptSection[] = [
     heading: 'Assessment and measurement',
     blurb: 'How AI both assesses learners and reshapes how we evaluate AI systems and their impact.',
     groups: [
-      { label: 'Assessment and feedback', items: ['assessment', 'evaluative-judgment', 'feedback', 'feedback-literacy', 'ai-feedback-quality', 'formative-assessment', 'summative-assessment', 'rubrics', 'group-work', 'eportfolio', 'peer-assessment', 'self-assessment', 'oral-assessment', 'automated-assessment', 'automated-essay-scoring', 'automated-question-generation'] },
+      { label: 'Assessment and feedback', items: ['assessment', 'evaluative-judgment', 'feedback', 'feedback-literacy', 'feedback-uptake', 'dialogic-feedback', 'ai-feedback-quality', 'formative-assessment', 'summative-assessment', 'rubrics', 'group-work', 'eportfolio', 'peer-assessment', 'self-assessment', 'oral-assessment', 'automated-assessment', 'automated-essay-scoring', 'automated-question-generation'] },
       { label: 'Integrity and assessment design', items: ['academic-integrity', 'ai-detection', 'remote-proctoring', 'process-oriented-assessment', 'authentic-assessment'] },
       { label: 'Measurement and validity', items: ['assessment-validity', 'psychometrically-aware-ai', 'educational-measurement', 'item-response-theory', 'self-report-measures', 'learning-gains'] },
     ],

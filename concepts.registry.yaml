@@ -693,6 +693,12 @@ concepts:
     - desirable difficulty
     - productive friction
     - productive struggle
+  dialogic-feedback:
+    title: Dialogic Feedback
+    aliases:
+    - dialogic feedback
+    - feedback dialogue
+    - two-way feedback
   digital-divide:
     title: Digital Divide
     aliases:
@@ -931,6 +937,11 @@ concepts:
     - feedback competency
     - feedback literacy
     - feedback skills
+  feedback-uptake:
+    title: Feedback Uptake
+    aliases:
+    - feedback uptake
+    - uptake of feedback
   formative-assessment:
     title: Formative Assessment
     aliases:
@@ -2837,6 +2848,8 @@ sections:
     - evaluative-judgment
     - feedback
     - feedback-literacy
+    - feedback-uptake
+    - dialogic-feedback
     - ai-feedback-quality
     - formative-assessment
     - summative-assessment

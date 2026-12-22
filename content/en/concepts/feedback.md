@@ -2,15 +2,15 @@
 connected_resources: [clarity, pedagogical-promptbook, snorkl]
 title: Feedback
 created: "2026-08-15T19:02:13-04:00"
-updated: "2026-12-21T13:56:52-05:00"
+updated: "2026-12-22T07:40:10-05:00"
 type: concept
-assessment: [ai-feedback-quality, assessment, automated-assessment, feedback, feedback-literacy, formative-assessment, peer-assessment]
-connected_faqs: [developing-ai-tutor, ai-feedback-at-scale]
+assessment: [ai-feedback-quality, assessment, automated-assessment, feedback, feedback-literacy, formative-assessment, peer-assessment, dialogic-feedback, feedback-uptake, evaluative-judgment]
+connected_faqs: [developing-ai-tutor, ai-feedback-at-scale, check-learning-after-ai-feedback]
 connected_podcasts: [correct-answer-trap]
 connected_videos: [ai-in-the-feedback-loop]
 confidence: high
 reviewed_by: [editor]
-connected_concepts: [pedagogical-patterns, eportfolio, ai-feedback-quality, feedback-literacy, formative-assessment, summative-assessment, peer-assessment, self-assessment, automated-assessment, assessment, authentic-assessment, assessment-validity, self-regulated-learning, ai-literacy, scaffolding, writing-education, reflection]
+connected_concepts: [pedagogical-patterns, eportfolio, ai-feedback-quality, feedback-literacy, formative-assessment, summative-assessment, peer-assessment, self-assessment, automated-assessment, assessment, authentic-assessment, assessment-validity, self-regulated-learning, ai-literacy, scaffolding, writing-education, reflection, dialogic-feedback, feedback-uptake, evaluative-judgment]
 connected_articles: [morris-same-feedback-different-source-2026, meyer-teacher-ai-feedback-writing-2026, liu-ai-feedback-motivational-pathways-2026, lu-ai-mediated-feedback-feedbackwriter-rct-2026, guberman-control-or-support-grading-2026, humburg-scistory-ai-supported-inquiry-science-learning-games-2025, jansen-argumentative-writing-feedback-receptivity-2026, ai-agents-joyful-assessment-third-space-2026, student-perspectives-ai-writing-grading-2026, usher-faraon-who-grades-best-2026, layer-sensitive-cognitive-offloading-writing-2026, farrokhnia-genai-feedback-student-revisions-2026, yilmaz-genai-feedback-srl-online-higher-ed-2026, chang-genai-peer-feedback-collaborative-argumentation-2026, luo-eaton-ai-student-feedback-ethics-2026, metacognitive-training-optimal-cognitive-offloading-2026, liu-deris-ai-feedback-literacy-uptake, mendoza-ai-feedback-feedback-literacy-srl, rethinking-ai-writing-feedback-literacy, jin-genai-learning-analytics-feedback-literacy, irwin-muller-efl-peer-feedback-literacy, ai-generated-feedback-higher-ed, care-full-feedback-genai, ai-feedback-ecosystem-higher-education-2026, learner-centered-feedback-ai, genai-feedback-design-multisite-experiment, ai-feedback-critical-thinking-writing-2026, richmond-nicholls-genai-psych-feedback-ai-literacies, zhao-learnlens-feedback-educators-loop, sequenced-ai-feedback-learning, becerra-aicofe-feedback-2026, automated-formative-assessments-a-level-sciences, fenton-oral-exams-ai-authentic-assessment-2025, marked-pedagogies-linguistic-bias-writing-feedback, shap-llm-rationales-teaching-quality-assessment, llm-adaptive-programming-error-explanations-2026, student-perceptions-ai-study-productivity-2026, yasar-llms-iterative-pedagogical-design-2026, gpt4-feedback-student-activation-2026, reddig-maclellan-personalized-feedback-llm-2026, yin-arthur-ai-teaching-assistant-engineering-econ-2026, mesny-innovative-assessment-grading-management-2026, jukiewicz-chatgpt-teacher-assessment-feedback-2026, tripartite-feedback-framework-ai-assessment-2026, structured-reflection-ai-explanatory-feedback-2026, bounded-reliance-ai-writing-feedback-2026, pivot-generative-video-tutors-stem-2026, llm-feedback-focus-adaptivity-student-writing-2026, nlp-student-evaluation-teaching-scoping-review-2026, nazaretsky-feedback-source-bias-2025, ai-powered-writing-feedback-awe-review-2026, zhao-ji-appraisal-human-ai-revisions-2026, xu-automated-feedback-tutor-training-2025, etq-ai-conversational-teacher-training-2026, assessment-feedback-trilemma-model-2026, porcaro-ai-grading-benchmark-2026, liu-ai-generated-teacher-feedback-writing-motivation-rct-2026, xian-process-visualization-feedback-news-translation-2026, zhang-genai-l2-learning-meta-analysis-2026, wang-human-ai-vs-teacher-collaboration-instructional-design-2026, mejeh-fromm-srl-adaptive-learning-feedback-2026, leppla-smokechem-ai-peer-feedback-argumentation-2026, elkhodr-eliciting-student-authority-over-feedback-2026, shafiee-rad-effects-dialogic-monologic-non-feedback-2026, xiangming-interplay-effects-feedback-individual-differences-2026]
 ai_assist:
   - model: openai/gpt-6
@@ -33,6 +33,10 @@ ai_assist:
     role: revision
     date: "2026-12-21"
     agent: hermes-agent
+  - model: "openai/gpt-6"
+    role: revision
+    date: "2026-12-22"
+    agent: "Codex"
 
 ---
 
@@ -61,7 +65,10 @@ Feedback is best understood not as a single event but as a connected system of i
 
 - **The feedback loop** — the mechanism through which feedback closes the gap between current and desired performance; the cycle of performance → feedback → revision → improved performance that drives learning.
 - **[[ai-feedback-quality|AI feedback quality]]** — the accuracy, usefulness, timeliness, and [[pedagogy|pedagogical]] value of feedback generated by AI; the provision side of the system.
-- **[[feedback-literacy|feedback literacy]]** — the capabilities and dispositions students need to understand, evaluate, and act on feedback; the uptake side of the system.
+- **[[feedback-literacy|Feedback literacy]]** includes the capabilities and dispositions learners draw on to interpret, judge and act on advice.
+- **[[dialogic-feedback|Dialogic feedback]]** lets a learner's question or new attempt change what the reviewer recommends.
+- **[[feedback-uptake|Feedback uptake]]** concerns a particular response. For instance, a student might reject a suggested rewrite after checking a source.
+- **[[evaluative-judgment|Evaluative judgment]]** helps students decide whether a change makes the work better. A [[check-learning-after-ai-feedback|fresh example]] can show whether they recognize the same issue without a prompt.
 - **[[formative-assessment|formative assessment]]** — the assessment context in which feedback is used to improve learning while it is still in progress, rather than merely to judge it.
 - **[[peer-assessment|peer assessment]]** — feedback exchanged between [[learners|learners]], increasingly augmented by AI and a site for developing feedback literacy.
 - **[[automated-assessment|automated assessment]]** — AI-driven scoring and feedback, from [[automated-essay-scoring|automated essay scoring]] to confidence-aware short-answer grading.

@@ -1,7 +1,7 @@
 ---
 title: "When AI only asks: how question-driven dialogue shapes prewriting in the classroom"
 created: "2026-12-21T18:45:37-05:00"
-updated: "2026-12-21T18:45:37-05:00"
+updated: "2026-12-22T07:40:10-05:00"
 published: "2026-02-09"
 type: article
 authors: ["Anne Katrine Westbye", "Harald Eriksen", "Marte Blikstad-Balas"]
@@ -26,9 +26,14 @@ ai_assist:
     role: drafting
     date: "2026-12-21"
     agent: hermes-agent
+  - model: "openai/gpt-6"
+    role: revision
+    date: "2026-12-22"
+    agent: "Codex"
 connected_concepts: [agency, cognitive-offloading, conversational-ai, generative-ai, metacognition, prompt-engineering, qualitative-research, scaffolding, socratic-method, student-ai-interaction, transfer-of-learning, writing-education]
 source_depth: full text
 verified: [citation, numbers]
+assessment: [dialogic-feedback]
 ---
 > **Synthesis:** Westbye et al. (2026) examine how a question-only [[generative-ai|generative AI]] [[conversational-ai|chatbot]] shapes prewriting dialogue among lower-secondary pupils in Norway. The exploratory qualitative study analyzes question-response pairs from a single class as [[student-ai-interaction|student-AI interaction]] unfolded during prewriting, using [[qualitative-research|reflexive content analysis]]. The chatbot asked one question at a time and refused to generate text, which made the [[agency|agency]] and [[cognitive-offloading|cognitive offloading]] of planning visible in talk. Pupils took up the questions in three dominant patterns: stable descriptive engagement, negotiated relevance, and stalled or fragmented exchanges. Sensory and memory questions often anchored attention in concrete experience, while reflective questions worked mainly when grounded in that detail. The authors conclude that the value of question-only support lies in how pupils inhabit the dialogic space it creates; the same constraint that sustained elaboration for some pupils produced resistance, minimal uptake, or attempts to bypass prewriting in others, and [[socratic-method|Socratic questioning]] is not uniformly productive. Some pupils need teacher or peer support to remain in the dialogue.
 
@@ -66,7 +71,7 @@ This connects to [[writing-education|writing education]] and sociocultural accou
 - **Instructors.** Sequence prompts from concrete detail toward reflection, and read stalls as negotiation; some pupils need teacher or peer support.
 - **Educational technology developers.** Make the refusal to write visible in the dialogue and stable across turns; a hidden system rule is not reliable, so [[educational-technology-developers|teams building educational tools]] should expose the constraint in the interface.
 - **Faculty developers.** Help teachers treat [[prompt-engineering|start-prompt design]] as instruction; generic prompts produce generic responses or stalled talk.
-- **Researchers.** Analyze turn-by-turn uptake, not only question types or final texts; the same design can support or constrain elaboration.
+- **Researchers.** When studying [[dialogic-feedback|dialogic feedback]], trace how a learner responds and how the next question changes. A count of questions alone can hide stalled exchanges.
 
 ## Limitations
 

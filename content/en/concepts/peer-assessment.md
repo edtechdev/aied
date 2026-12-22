@@ -1,16 +1,16 @@
 ---
 title: Peer Assessment
 created: "2026-08-13T17:54:24-04:00"
-updated: "2026-12-16T03:20:22-05:00"
+updated: "2026-12-22T07:40:10-05:00"
 type: concept
-connected_faqs: [writing-instruction-ai-best-practices, group-work-ai]
+connected_faqs: [writing-instruction-ai-best-practices, group-work-ai, disagree-with-ai-feedback]
 pedagogy: [collaborative-learning, metacognition, self-regulated-learning]
-assessment: [ai-feedback-quality, formative-assessment, group-work]
+assessment: [ai-feedback-quality, formative-assessment, group-work, dialogic-feedback]
 confidence: high
 discipline: [writing education]
 audience: [learners, instructors]
 reviewed_by: [editor]
-connected_concepts: [pedagogical-patterns, writing-education, formative-assessment, self-assessment, ai-feedback-quality, ai-literacy, self-regulated-learning, metacognition, student-experience, collaborative-learning, academic-integrity, feedback-literacy, feedback, group-work, assessment, scaffolding]
+connected_concepts: [pedagogical-patterns, writing-education, formative-assessment, self-assessment, ai-feedback-quality, ai-literacy, self-regulated-learning, metacognition, student-experience, collaborative-learning, academic-integrity, feedback-literacy, feedback, group-work, assessment, scaffolding, dialogic-feedback]
 connected_articles: [ai-peer-feedback-l2-writing-engagement-2026, usher-faraon-who-grades-best-2026, pairr-ai-peer-review-2025, becerra-aicofe-feedback-2026, ai-internal-feedback-evaluative-judgments, learner-centered-feedback-ai, genai-linguistic-diversity-academic-writing, gift-ai-pairr-business-writing-2025, scaffolding-srl-feedback-genai-human-peers, irwin-muller-efl-peer-feedback-literacy, genai-feedback-design-multisite-experiment, chang-genai-peer-feedback-collaborative-argumentation-2026, chen-zou-genai-group-assessment-agency-2026, code-review-genai-cs1, multimodal-affective-its-presentation, hao-peer-exposure-bridging-social-capital-ai-summaries-2026, qu-wang-disclose-or-not-genai-2026, llm-critical-thinking-teamwork-review, ai-agents-peer-learning-discourse, oneill-presumed-effective-meta-analysis-2026, teacher-vs-ai-peer-feedback-l2-writing-2026, issa-teamwork-framework-academic-integrity-2024, stillman-dear-gemini-pairr-critical-ai-literacies-2026]
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
@@ -25,6 +25,10 @@ ai_assist:
     role: revision
     date: "2026-12-16"
     agent: hermes-agent
+  - model: "openai/gpt-6"
+    role: revision
+    date: "2026-12-22"
+    agent: "Codex"
 ---
 
 > **Peer assessment** — the practice in which students evaluate, grade, or give [[feedback|feedback]] on one another's work, through written peer review, peer grading, peer code review, or group and team assessment. In [[writing-education|writing]] [[pedagogy|pedagogy]] it is a long-standing best practice: students learn both from receiving criteria-based feedback and from providing it, and peer talk about shared work correlates with deeper learning, audience awareness, and social development. In the AI era it is being re-examined as an [[assessment|assessment design]] choice rather than a single activity — a human complement to [[ai-feedback-quality|AI-generated feedback]], a training ground for [[feedback-literacy|feedback literacy]], and a site where [[academic-integrity|academic integrity]] and [[agency|student agency]] are renegotiated.
@@ -92,6 +96,12 @@ Adding GenAI can also raise the quality of the peer feedback itself, but apparen
 Peer assessment also depends on what students can see of each other and what they will admit. [[hao-peer-exposure-bridging-social-capital-ai-summaries-2026|Hao and Cukurova (2026)]] tested an AI-generated summary [[learning-design|learning design]] across three iterations with 128 students over eight weeks. Students in AI-supported iterations showed significantly higher standardized out-degree centrality than the baseline (β = 0.547 and β = 0.438, both p < 0.001): they viewed or interacted with more peers. Interviews described the summaries as a navigation map that reduced the effort of finding contributions buried in ill-named threads, and students attended to active contributors chosen for contrasting opinions rather than friendship. The design did not prevent declining viewing activity under rising workload, so technological affordances alone do not sustain engagement.
 
 Peer norms also shape honesty, which matters wherever peers assess AI-influenced work. [[qu-wang-disclose-or-not-genai-2026|Qu and Wang (2026)]] surveyed 409 Singaporean undergraduates about why students conceal GenAI use despite disclosure mandates, and found relational variables dominated: perceived peer disclosure and comfort with instructors were the strongest predictors of disclosure, while moral disengagement was weaker. Non-disclosure was strategic adaptation to perceived peer norms and low [[trust|interpretive trust]], not moral negligence. Peer norms can therefore support honesty, as when group-assessment students restrained AI use out of obligation to groupmates, or suppress it, as when collective adoption lowered the perceived risk of misuse. Transparency, the authors argue, depends less on compliance than on trust and positive normative climates — a relational condition that peer-assessment designs either create or destroy.
+
+## Give the reviewer a second turn
+
+For [[dialogic-feedback|dialogic feedback]], let authors ask one question about a comment. A novice reviewer can answer by pointing to a reading experience. “I expected a price after the word ‘affordable,’ but the next sentence gave me a location.” The author might add a price or explain why travel distance determines the cost.
+
+Ask the reviewer whether the new sentence resolves that concern. The exchange gives the reviewer evidence about their own advice and gives the author room to [[disagree-with-ai-feedback|challenge a proposed fix]], whoever suggested it.
 
 ## Design implications and open questions
 

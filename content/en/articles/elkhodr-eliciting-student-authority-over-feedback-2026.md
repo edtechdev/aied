@@ -1,7 +1,7 @@
 ---
 title: "Eliciting Student Authority over AI Feedback: The AI as Critic Mechanism in SAGE-Based Systems Analysis and Design Education"
 created: "2026-12-21T03:45:38-05:00"
-updated: "2026-12-21T03:45:38-05:00"
+updated: "2026-12-22T07:40:10-05:00"
 published: "2026-08-29"
 type: article
 authors: ["Mahmoud Elkhodr", "Ergun Gide"]
@@ -18,7 +18,7 @@ audience: [instructors, assessment designers, curriculum designers, researchers]
 foundations: [ai-literacy, human-ai-collaboration]
 pedagogy: [scaffolding, metacognition]
 technology: [generative-ai]
-assessment: [assessment, feedback]
+assessment: [assessment, feedback, feedback-uptake]
 ethics: [accessibility]
 institutions: [governance]
 sources: ["raw/papers/elkhodr-eliciting-student-authority-over-feedback-2026.md"]
@@ -29,9 +29,14 @@ ai_assist:
     role: drafting
     date: "2026-12-21"
     agent: hermes-agent
+  - model: "openai/gpt-6"
+    role: revision
+    date: "2026-12-22"
+    agent: "Codex"
 connected_concepts: [accessibility, ai-literacy, assessment, automation-bias, critical-ai-literacy, critical-thinking, feedback, generative-ai, governance, graduate-education, human-ai-collaboration, human-in-the-loop-ai, metacognition, qualitative-research, rubrics, scaffolding]
 source_depth: full text
 verified: [citation, numbers]
+connected_faqs: [before-an-ai-draft, disagree-with-ai-feedback, check-learning-after-ai-feedback]
 ---
 > **Synthesis:** Elkhodr and Gide (2026) examine the AI as Critic mechanism within the Structured AI-Guided Education framework, in which students create their own artifacts before receiving [[generative-ai|generative AI]] review and must justify what they accept, modify, or reject. The study analyzes eight de-identified group submissions from a [[graduate-education|postgraduate]] Systems Analysis and Design assessment delivered across several Australian offerings, combining unit-test records with revision logs, literature syntheses, and reflections. Through an Apply-Critique-Synthesize sequence that relies on [[scaffolding]] and treats [[assessment]] as evidence of [[human-ai-collaboration]], the authors report that groups rejected AI suggestions on contextual grounds of scope, platform constraints, risk, regulatory compliance, and [[governance]], and produced literature critiques and [[metacognition|metacognitive]] reflections absent from AI summaries. [[accessibility|Accessibility]] remained stimulus-bound: no test targeted it during unscaffolded design, while reflective cues restored attention across completing groups. The authors describe the design as making visible [[feedback|feedback-driven]] judgment rather than durable individual competence, and position [[ai-literacy]] within the broader SAGE program. Findings are [[qualitative-research|qualitative]] and bound to the assessment conditions, with no causal or longitudinal claims.
 
@@ -56,7 +61,7 @@ Task 1 deliberately omitted accessibility prompts; across the forty test cases, 
 Across the five offerings, without a shared exemplar, groups converged on similar vulnerability families: authentication, boundary input fragility, and database outage handling. Thirty-one of forty test cases produced failure outcomes (77.5%), though one or two groups per offering cannot support campus-level claims. Because Task 2A required justifications and rewarded their quality, observed critique may partly reflect [[rubrics|rubric]] compliance rather than spontaneous judgment. Coding was performed by the first author without double coding or an inter-rater reliability statistic. AI as Critic makes judgment observable, while verifying durable individual ownership belongs to the SAGE Defend step, not evaluated here.
 
 ## What this means for practice
-- **Instructors.** Require the artifact before AI consultation, and assess rejection rationales alongside accepted improvements.
+- **Instructors.** Require the artifact before AI consultation, and look for [[feedback-uptake|feedback uptake]] in the reasons for both accepted and rejected suggestions.
 - **Assessment designers.** Require decision logs that record accepted, modified, and rejected suggestions with reasons, and re-cue accessibility at every lifecycle stage.
 - **Curriculum designers.** Treat accessibility, usability, and governance as recurring performance expectations with testable artifacts across the lifecycle.
 - **Institutions.** Pair AI as Critic tasks with an assurance step that verifies individual ownership, since observed judgment shows capability under scaffolding only.

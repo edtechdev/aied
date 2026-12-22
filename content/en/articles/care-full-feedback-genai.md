@@ -2,12 +2,12 @@
 title: The care-full craft of feedback in an age of generative AI
 doi: "10.1080/02602938.2026.2643333"
 created: "2026-08-03T04:33:04-04:00"
-updated: "2026-12-15T17:42:00-05:00"
+updated: "2026-12-22T07:40:10-05:00"
 type: article
 foundations: [ai-education, teacher-role]
 pedagogy: [learning-theories]
 technology: [generative-ai, human-in-the-loop-ai]
-assessment: [feedback]
+assessment: [feedback, dialogic-feedback]
 ethics: [equity-in-ai-education, ethics]
 research_method: [theoretical analysis]
 audience: [instructors]
@@ -19,9 +19,13 @@ ai_assist:
     role: revision
     date: "2026-12-15"
     agent: hermes-agent
+  - model: "openai/gpt-6"
+    role: revision
+    date: "2026-12-22"
+    agent: "Codex"
 ---
 
-> **Synthesis:** Winstone et al. (2026) report that a conceptual/position paper arguing that [[feedback|feedback]] in an age of [[generative-ai|GenAI]] must be understood as **"matters of care"** — [[ethics|ethical]], relational practices rather than information transmission. It builds on a ten-principle **Manifesto for Feedback in the Age of GenAI** (Winstone et al. 2025, Copenhagen Feedback Symposium) and distils **four core values** for integrating GenAI into a [[multimodal|multimodal]] feedback landscape: (1) feedback processes should support **meaning-making**, (2) build **educative relationships**, (3) be **trustworthy**, and (4) be respected as a **professional craft**.
+> **Synthesis:** Winstone et al. (2026) argue in a conceptual paper that [[feedback|feedback]] in an age of [[generative-ai|GenAI]] must be understood as **"matters of care"** — [[ethics|ethical]], relational practices rather than information transmission. It builds on a ten-principle **Manifesto for Feedback in the Age of GenAI** (Winstone et al. 2025, Copenhagen Feedback Symposium) and distills **four core values** for integrating GenAI into a [[multimodal|multimodal]] feedback landscape: (1) feedback processes should support **meaning-making**, (2) build **educative relationships**, (3) be **trustworthy**, and (4) be respected as a **professional craft**.
 
 ## Core arguments
 
@@ -36,7 +40,7 @@ ai_assist:
 
 - **Respect for scholarship:** design GenAI integration starting from known feedback challenges (e.g. ipsative feedback across modules) rather than from comment generation; [[research-methods-aied|research]] beyond [[self-report-measures|self-report]].
 - **Respect for equity:** [[equity-in-ai-education|equitable]] access to meaningful feedback encounters; [[scaffolding|scaffold]] feedback literacies and evaluative judgment to avoid amplifying Matthew effects; respect conscientious objectors to GenAI.
-- **Respect for professional craft:** distinguish what GenAI cannot replicate (relationship-rich, multimodal, dialogic feedback); protect against de-prioritizing care-full feedback because it is labor-intensive.
+- **Respect for professional craft:** distinguish what GenAI cannot replicate (relationship-rich, multimodal, [[dialogic-feedback|dialogic feedback]]); protect against deprioritizing care-full feedback because it is labor-intensive.
 - **Respect for human connection:** preserve [[situated-learning|situated]], meaningful, care-full elements of feedback encounters; study how trust, connection, and [[student-engagement|engagement]] evolve as GenAI enters the ecosystem.
 
 ## What this means for practice

@@ -1,7 +1,7 @@
 ---
 title: "AI assistance in peer feedback provision: Pedagogically sound, but minimally adopted"
 created: "2026-11-29T07:42:00-05:00"
-updated: "2026-12-16T03:20:22-05:00"
+updated: "2026-12-22T07:40:10-05:00"
 type: article
 authors: ["Pozdniakov, S.", "Brazil, J.", "Banihashem, S. K.", "Noroozi, O.", "Gašević, D.", "Sadiq, S.", "Khosravi, H."]
 published: "2026"
@@ -19,7 +19,7 @@ audience: [instructors, instructional designers, educational technology develope
 discipline: [information technology]
 technology: [generative-ai, llm, human-in-the-loop-ai, edtech-platform, prompt-engineering]
 pedagogy: [scaffolding, student-ai-interaction, student-engagement]
-assessment: [peer-assessment, feedback, feedback-literacy, ai-feedback-quality, evaluative-judgment, formative-assessment]
+assessment: [peer-assessment, feedback, feedback-literacy, ai-feedback-quality, evaluative-judgment, formative-assessment, feedback-uptake]
 foundations: [human-ai-collaboration, agency, ai-literacy]
 ethics: [hallucination-risk]
 methods: [quantitative-research, qualitative-research, mixed-methods-research]
@@ -35,6 +35,10 @@ ai_assist:
     role: revision
     date: "2026-12-16"
     agent: hermes-agent
+  - model: "openai/gpt-6"
+    role: revision
+    date: "2026-12-22"
+    agent: "Codex"
 ---
 
 > **Synthesis:** Pozdniakov and colleagues added a human-led [[generative-ai|GenAI]] assistant to the [[peer-assessment|peer feedback]] step of a learnersourcing [[edtech-platform|platform]]. Students drafted [[peer-assessment|peer feedback]] first, then received a short strengths-and-suggestions review from GPT-4o mini, and could revise or submit unchanged. Across 433 [[undergraduate-education|undergraduates]] and 7670 feedback instances in one semester-long course, the [[feedback|feedback]] was positive in tone, well structured, and mostly accurate, yet it moved very few students. Only 9% (690) of instances were revised after it appeared. Students acted more often when the assistance was less accurate or less positive, which suggests they treated it as a correction notice rather than a [[scaffolding|scaffold]] for their [[feedback-literacy|feedback literacy]].
@@ -86,7 +90,7 @@ The course design also worked against adoption. The learnersourcing activity cou
 - No comparison was made between resources with and without the assistance, so the study cannot show an effect on the work or on learning.
 - Only the student's feedback went into the prompt, so the thin content-specific advice reflects input design as much as model capability.
 - The analysis did not control for the original feedback's quality, length, or sentiment, or for students' prior knowledge, so revision decisions are confounded.
-- Uptake was any edit, which treats a token rephrase and a substantive rewrite alike.
+- The researchers counted any edit as [[feedback-uptake|feedback uptake]], which treats a token rephrase and a substantive rewrite alike.
 - One [[higher-ed|university]], one course, and one prompt limit generalization, and no demographic or prior AI experience data were collected.
 
 ## Citation

@@ -1,7 +1,7 @@
 ---
 title: Transfer of Learning
 created: "2026-05-07T18:02:28-04:00"
-updated: "2026-12-21T03:32:55-05:00"
+updated: "2026-12-22T07:40:10-05:00"
 type: concept
 foundations: [cognitive-offloading]
 pedagogy: [desirable-difficulties, metacognition, scaffolding, transfer-of-learning]
@@ -9,8 +9,8 @@ technology: [intelligent-tutoring]
 level: [k 12]
 confidence: high
 reviewed_by: [editor]
-connected_concepts: [pedagogical-patterns, metacognition, desirable-difficulties, cognitive-offloading, scaffolding, sociocultural-learning, intelligent-tutoring, k-12, self-regulated-learning, learning-theories, productive-failure]
-connected_articles: [yan-agentivism-learning-theory-ai-2026, layer-sensitive-cognitive-offloading-writing-2026, stanford-evidence-base-ai-k12-2026, educational-llm-alignment, cognitive-offloading-speedup-illusion, vibe-compiler-metacognition-genai-agency-2026, learnity-graphs-lifelong-learning-framework-2026, young-people-learning-generative-ai-rapid-review-2026, puech-pedagogical-steering-llm-productive-failure-2025, rachatasumrit-example-problem-ratio-2026, ai-particle-physics-education-redesign-2026, shi-genai-experiential-learning-management-education-2026, ai-speaking-practice-communicative-readiness-2026, aifred-desk-robotic-ai-guidance-2026, cognitive-washout-ai-skill-decay-2026, awosiji-residual-competence-transfer-ai-mediated-learning-2026, wan-ai-radiology-education-meta-analysis-2026, error-based-instruction-challenge-ai-stem-2026, sheeba-sisly-affective-preparation-l2-writing-2026, chen-communicative-readiness-llm-language-teaching-2026]
+connected_concepts: [pedagogical-patterns, metacognition, desirable-difficulties, cognitive-offloading, scaffolding, sociocultural-learning, intelligent-tutoring, k-12, self-regulated-learning, learning-theories, productive-failure, feedback-uptake]
+connected_articles: [yan-agentivism-learning-theory-ai-2026, layer-sensitive-cognitive-offloading-writing-2026, stanford-evidence-base-ai-k12-2026, educational-llm-alignment, cognitive-offloading-speedup-illusion, vibe-compiler-metacognition-genai-agency-2026, learnity-graphs-lifelong-learning-framework-2026, young-people-learning-generative-ai-rapid-review-2026, puech-pedagogical-steering-llm-productive-failure-2025, rachatasumrit-example-problem-ratio-2026, ai-particle-physics-education-redesign-2026, shi-genai-experiential-learning-management-education-2026, ai-speaking-practice-communicative-readiness-2026, aifred-desk-robotic-ai-guidance-2026, cognitive-washout-ai-skill-decay-2026, awosiji-residual-competence-transfer-ai-mediated-learning-2026, wan-ai-radiology-education-meta-analysis-2026, error-based-instruction-challenge-ai-stem-2026, sheeba-sisly-affective-preparation-l2-writing-2026, chen-communicative-readiness-llm-language-teaching-2026, lu-ai-mediated-feedback-feedbackwriter-rct-2026]
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1214
     role: revision
@@ -32,7 +32,12 @@ ai_assist:
     role: revision
     date: "2026-12-21"
     agent: "Codex"
-connected_faqs: [introduce-and-fade-ai-assistance]
+  - model: "openai/gpt-6"
+    role: revision
+    date: "2026-12-22"
+    agent: "Codex"
+connected_faqs: [introduce-and-fade-ai-assistance, check-learning-after-ai-feedback]
+assessment: [feedback-uptake]
 ---
 
 > **Transfer of Learning** — the extent to which knowledge or skills acquired in one context (e.g., practice with an AI tool) persist and apply in a different context (e.g., independent performance without the tool). In [[ai-education|AI in education]], transfer is the central open question: whether performance gains students show *with* AI tools translate into durable learning they can demonstrate *without* them.
@@ -131,6 +136,12 @@ Transfer across languages is the thinnest form in the record. In a fifteen-week 
 Transfer of learning connects to [[metacognition|metacognition]] (self-monitoring of understanding), Cognitive Load Theory (germane vs extraneous load), [[desirable-difficulties|desirable difficulties]] (productive struggle), [[scaffolding|scaffolding]] (fading support), [[cognitive-offloading|Over-Reliance]] (tool dependence), and [[sociocultural-learning|sociocultural learning]] (general-purpose AI operates outside the ZPD by completing work for students). It is the bridge between assisted performance and genuine learning — the distinction between [[stanford-evidence-base-ai-k12-2026|Walker et al. (2026)]] and the central question for [[intelligent-tutoring|AI Tutoring]] effectiveness.
 
 **The second AI-free test comes from a classroom study, not a review.** [[error-based-instruction-challenge-ai-stem-2026|Agastine and Badhri Narayanaa (2026)]] measured delayed transfer with the AI removed across 12 preassigned physics classrooms: 459 of 480 students completed the AI-free test, and the error-critique condition retained a classroom-level advantage that held when any single classroom was excluded. The design is non-randomized, so the estimate leans on baseline adjustment and classroom-level modeling, but it is one of the few attempts to test whether error-critique work travels past the tool.
+
+## Change the example and remove the hint separately
+
+A strong revision shows [[feedback-uptake|how a learner used advice]] under the original conditions. In an economics trial, [[lu-ai-mediated-feedback-feedbackwriter-rct-2026|Lu and colleagues (2026)]] found an advantage for AI-assisted instructor comments on revisions that did not appear on the posttest.
+
+If a student struggles on a [[check-learning-after-ai-feedback|fresh problem]], restore just the hint. Success may point to difficulty recognizing when the principle applies. If the hint does little, return to a familiar problem without help. A student who also struggles there may need more practice with the principle itself.
 
 ## Implications for Practice
 

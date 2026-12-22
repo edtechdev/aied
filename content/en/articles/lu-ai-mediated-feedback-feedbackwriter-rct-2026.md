@@ -1,7 +1,7 @@
 ---
 title: "AI-Mediated Feedback Improves Student Revisions: A Randomized Trial with FeedbackWriter in a Large Undergraduate Course"
 created: "2026-11-10T19:45:00-05:00"
-updated: "2026-12-15T17:06:00-05:00"
+updated: "2026-12-22T07:40:10-05:00"
 type: article
 sources: ['raw/papers/lu-ai-mediated-feedback-feedbackwriter-rct-2026.md']
 source_url: "https://doi.org/10.1145/3772318.3791121"
@@ -14,7 +14,7 @@ methods: [rct, quantitative-research]
 level: [undergraduate]
 audience: [instructors, instructional designers]
 technology: [llm, generative-ai]
-assessment: [feedback, ai-feedback-quality, automated-assessment]
+assessment: [feedback, ai-feedback-quality, automated-assessment, feedback-uptake]
 page_kind: [evaluation]
 contributors: [editor]
 ai_assist:
@@ -26,7 +26,12 @@ ai_assist:
     role: revision
     date: "2026-11-14"
     agent: hermes-agent
+  - model: "openai/gpt-6"
+    role: revision
+    date: "2026-12-22"
+    agent: "Codex"
 verified: [citation, numbers]
+connected_faqs: [check-learning-after-ai-feedback]
 ---
 
 > **Synthesis:** Lu, Ju, Dudley, Sano, and Wang (2026) ran a [[rct|randomized controlled trial]] in a 354-student introductory economics course at a public R1 university, comparing handwritten teaching-assistant [[feedback|feedback]] with [[ai-feedback-quality|AI-mediated feedback]] in which TAs reviewed, adopted, edited or dismissed suggestions from FeedbackWriter. Across 1,366 graded essays, students who received AI-mediated feedback produced better revisions, by a margin the authors call moderate and compare to moving a student from the middle of the class to the seventieth percentile, and the gain grew as TAs adopted more suggestions. TAs took about half of them and corrected roughly one in nine [[rubrics|rubric]] judgments. The crucial null sits beside the positive one: assignment to AI-mediated feedback did not improve post-test scores, so better revisions did not become measured learning at this dosage.
@@ -60,7 +65,7 @@ The adoption analysis is the part that distinguishes this study from a simple to
 
 The authors' explanation is dosage. Each rubric item, such as proposing a policy to address market failure, affords essentially one practice opportunity in a single revision, so the expected downstream learning effect is much smaller than the effect on the revision itself. Detecting a post-test gain would require repeated practice across assignments and a larger sample, which the study did not have.
 
-A second explanation is that the revision task and the post-test measure different things. The revision is a writing task with the essay in front of the student; the post-test is a blind assessment of economic knowledge. Better feedback can improve the artifact without producing durable conceptual change in one pass, which is consistent with the writing-to-learn literature the authors cite.
+A second explanation concerns the difference between [[feedback-uptake|using feedback on a draft]] and applying a principle on a new task. The revision is a writing task with the essay in front of the student; the post-test is a blind assessment of economic knowledge. Better feedback can improve the artifact without producing durable conceptual change in one pass, which is consistent with the writing-to-learn literature the authors cite.
 
 The quality analysis adds a mechanism. The AI condition adopted 3,141 AI feedback suggestions (51.3% of feedback) against 1,348 historic suggestions (22.2%), flipped 2.83 AI rubric judgments per essay, approved 88.7% of judgments and corrected 11.3%, and further edited 806 comments. FeedbackWriter comments averaged 286 words against 157, and covered more rubric items (M = 0.195 vs. 0.165). Longer feedback is not automatically better, but the rubric coverage measure suggests the gain was partly completeness: TAs using the tool addressed more of what the assignment asked for, and students revised accordingly.
 

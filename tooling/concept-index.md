@@ -3,7 +3,7 @@
 Canonical reference for inline `[[slug]]` linking. Generated from
 `concepts.registry.yaml` — **edit the registry, never this file**.
 
-**Total concepts:** 269
+**Total concepts:** 271
 
 ## Foundations of AI in education
 
@@ -274,10 +274,12 @@ Canonical reference for inline `[[slug]]` linking. Generated from
 - **`automated-assessment`** — Automated Assessment — phrases: ai grading; auto-scoring; autograding; automated assessment; automated grading; automated scoring; automatic assessment; automatic grading; confidence-aware AI assessment; confidence-aware assessment
 - **`automated-essay-scoring`** — Automated Essay Scoring — phrases: AES; automated essay scoring; automated writing evaluation; automatic essay evaluation; awe; essay grading; essay scoring
 - **`automated-question-generation`** — Automated Question Generation — phrases: AI question generation; AQG; auto-generated questions; automated question generation; item generation; item writing; question generation
+- **`dialogic-feedback`** — Dialogic Feedback — phrases: dialogic feedback; feedback dialogue; two-way feedback
 - **`eportfolio`** — E-Portfolio — phrases: e-portfolio; eportfolio; portfolio; portfolio assessment; portfolios
 - **`evaluative-judgment`** — Evaluative Judgment — phrases: appraising quality; calibrating judgement; calibrating judgment; evaluative judgement; evaluative judgements; evaluative judgment; evaluative judgments
 - **`feedback`** — Feedback — phrases: assessment feedback; feedback; feedback cycle; feedback loop; feedback loops; learner feedback
 - **`feedback-literacy`** — Feedback Literacy — phrases: feedback competency; feedback literacy; feedback skills
+- **`feedback-uptake`** — Feedback Uptake — phrases: feedback uptake; uptake of feedback
 - **`formative-assessment`** — Formative Assessment — phrases: assessment for learning; formative; formative assessment
 - **`group-work`** — Group Work — phrases: collaborative assessment; group assessment; group assessments; group project; group projects; group work; group-based assessment; groupwork; team-based assessment
 - **`oral-assessment`** — Oral Assessment — phrases: oral assessment; oral assessments; oral defence; oral defense; oral exam; oral exams; oral examination; oral examinations; oral viva; viva; viva voce; vivas

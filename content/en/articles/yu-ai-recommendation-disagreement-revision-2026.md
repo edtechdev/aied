@@ -1,7 +1,7 @@
 ---
 title: "AI–learner recommendation disagreement and immediate English revision performance: a two-condition experiment"
 created: "2026-12-17T09:11:00-05:00"
-updated: "2026-12-17T09:11:00-05:00"
+updated: "2026-12-22T07:40:10-05:00"
 type: article
 authors: ["Haixia Yu"]
 venue: "Frontiers in Psychology, 17, 2020443"
@@ -18,7 +18,7 @@ level: [higher ed]
 audience: [instructors, instructional designers, researchers]
 pedagogy: [student-ai-interaction]
 technology: [generative-ai, llm]
-assessment: [feedback, feedback-literacy]
+assessment: [feedback, feedback-literacy, feedback-uptake]
 methods: [quantitative-research, rct]
 foundations: [human-ai-collaboration]
 contributors: [editor]
@@ -27,11 +27,16 @@ ai_assist:
     role: drafting
     date: "2026-12-17"
     agent: hermes-agent
+  - model: "openai/gpt-6"
+    role: revision
+    date: "2026-12-22"
+    agent: "Codex"
 source_depth: full text
 verified: [citation, numbers]
+connected_faqs: [disagree-with-ai-feedback]
 ---
 
-> **Synthesis:** Yu (2026) tested whether disagreeing with an AI writing recommendation changes what students revise. In a randomized experiment at a Beijing university, undergraduates made their own A/B choice on sentence-revision items and then saw a pre-generated GPT-4o recommendation that either matched or contradicted that choice. Students who were contradicted improved more on an unaided argumentative essay scored before and after the session—8.22 points against 4.98—and they adopted fewer recommendations, integrated more of them, and reported greater task-specific [[feedback-literacy|epistemic vigilance]]. Their confidence fell after conflict. The outcome is immediate task performance, and disagreement was confounded with novelty: the experiment cannot show that conflict itself, rather than seeing an alternative, produced the better revisions.
+> **Synthesis:** Yu (2026) tested whether disagreeing with an AI writing recommendation changes [[feedback-uptake|how students use advice in revision]]. In a randomized experiment at a Beijing university, undergraduates made their own A/B choice on sentence-revision items and then saw a pre-generated GPT-4o recommendation that either matched or contradicted that choice. Students who were contradicted improved more on an unaided argumentative essay scored before and after the session—8.22 points against 4.98—and they adopted fewer recommendations, integrated more of them, and reported greater task-specific [[feedback-literacy|epistemic vigilance]]. Their confidence fell after conflict. The outcome is immediate task performance, and disagreement was confounded with novelty: the experiment cannot show that conflict itself, rather than seeing an alternative, produced the better revisions.
 
 ## Key Findings
 1. **Disagreement improved immediate revisions.** Students whose A/B choice was contradicted by the AI recommendation gained more on a later unaided essay than students whose choice it matched.

@@ -1,7 +1,7 @@
 ---
 title: Worked Examples
 created: "2026-11-28T14:43:27-05:00"
-updated: "2026-12-21T03:32:55-05:00"
+updated: "2026-12-22T07:40:10-05:00"
 type: concept
 foundations: [learning-design]
 pedagogy: [scaffolding, desirable-difficulties]
@@ -10,7 +10,7 @@ audience: [instructors, instructional designers, learners]
 level: [higher ed, secondary]
 confidence: high
 connected_faqs: [when-should-an-ai-tutor-help, ask-ai-for-help-not-answers]
-connected_concepts: [scaffolding, desirable-difficulties, prior-knowledge, cognitive-psychology, problem-solving, productive-failure, intelligent-tutoring, feedback, learning-design, transfer-of-learning, cognitive-apprenticeship]
+connected_concepts: [scaffolding, desirable-difficulties, prior-knowledge, cognitive-psychology, problem-solving, productive-failure, intelligent-tutoring, feedback, learning-design, transfer-of-learning, cognitive-apprenticeship, dialogic-feedback]
 connected_articles: [hahn-ai-worked-examples-physics-undergraduate-2026, rachatasumrit-example-problem-ratio-2026, yusuf-genai-expertise-reversal-cognitive-load-2026, adaptive-scaffolding-cognitive-engagement-its, llm-adaptive-programming-error-explanations-2026, naim-bypass-offload-scaffold-llm-learning-2026, ai-particle-physics-education-redesign-2026, helpcoach-ai-help-seeking-scaffolding-2026, zhang-perceptual-scaffolding-desirable-difficulties-math-2026]
 contributors: [editor]
 ai_assist:
@@ -34,6 +34,11 @@ ai_assist:
     role: revision
     date: "2026-12-21"
     agent: "Codex"
+  - model: "openai/gpt-6"
+    role: revision
+    date: "2026-12-22"
+    agent: "Codex"
+assessment: [dialogic-feedback]
 ---
 
 > **Worked examples** — fully or partly solved problems that a [[learners|learner]] studies before attempting similar ones unaided. The instructional claim is that novices spend working memory translating a problem statement into a solution path, and an example shows that path so the effort goes into understanding it rather than searching for it. The claim holds mostly for learners without the relevant [[prior-knowledge|prior knowledge]] and mostly for skills rather than facts, which is why worked examples work better as a scheduled scaffold than as a default furniture of instruction.
@@ -83,6 +88,10 @@ Two design rules follow from the studies above. First, tie the example to the kn
 The harder rule is about timing. A student who has not yet tried does not know what to look for in an example, and one who has struggled productively is ready to see the structure. Placing the example after an attempt — even an unsuccessful one — preserves the [[desirable-difficulties|productive struggle]] that the example is meant to inform.
 
 Access to a [[generative-ai|generative solver]] is a different design problem from presenting a static example. [[chiappe-productive-cognitive-latency-2026|Chiappe, Ortega González and Dans Álvarez de Sotomayor (2026)]] propose *productive cognitive latency*: the regulated interval in which a formatively valuable operation must still be performed by the learner before the system resolves it. The paradox they name is the same asymmetry that governs example use: learners with more knowledge can evaluate assistance better, so unregulated access widens the gap it is meant to close. Their rule is that the interval is designed rather than left to a fixed delay.
+
+## When a learner gets stuck during review
+
+A learner may understand the words “explain your reasoning” and still have no idea what an explanation looks like. During [[dialogic-feedback|a feedback exchange]], show two lines from a different solution. Think aloud about why the second line follows from the first. Then ask the learner to supply the missing connection in their own example.
 
 ## Implications for Practice
 

@@ -1,10 +1,10 @@
 ---
 title: "How can I encourage students to ask AI for help instead of answers?"
 created: "2026-12-21T03:32:53-05:00"
-updated: "2026-12-21T03:32:53-05:00"
+updated: "2026-12-22T07:40:10-05:00"
 type: faq
 weight: 79
-connected_faqs: [why-motivated-students-use-ai-shortcuts, introduce-and-fade-ai-assistance, study-with-ai, when-should-an-ai-tutor-help]
+connected_faqs: [why-motivated-students-use-ai-shortcuts, introduce-and-fade-ai-assistance, study-with-ai, when-should-an-ai-tutor-help, disagree-with-ai-feedback]
 connected_concepts: [help-seeking, intelligent-tutoring, worked-examples]
 pedagogy: [worked-examples, help-seeking]
 technology: [intelligent-tutoring]
@@ -15,6 +15,10 @@ ai_assist:
   - model: "openai/gpt-6"
     role: drafting
     date: "2026-12-21"
+    agent: "Codex"
+  - model: "openai/gpt-6"
+    role: revision
+    date: "2026-12-22"
     agent: "Codex"
 ---
 
@@ -63,6 +67,8 @@ A beginner may need to see a [[worked-examples|worked example]] before they can 
 Treat the answer as a worked example. Cover it, change one feature of the problem and have students predict what will change in the solution. Then check against a reliable course example or ask a person. A second confident reply from the same tool can repeat the first mistake. See [[verify-ai-output|how to verify AI output]].
 
 If the tutor keeps asking questions and the student keeps repeating the same error, change tactics. Offer an explanation of the missing idea, model one step or bring in a human tutor. In an analysis of chemistry tutoring conversations, students were less likely to get unstuck as the difficulty persisted. The usefulness of further questions also declined ([[guided-ai-tutor-impasse-resolution-2026|Ahtisham et al., 2026]], preprint).
+
+A student can also question the hint itself. Try the [[disagree-with-ai-feedback|exercise on challenging AI advice]] to practice asking for evidence when a suggested change seems wrong.
 
 ## What should I give credit for?
 

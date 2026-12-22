@@ -2,11 +2,11 @@
 title: "Students' perceptions of multiliteracies development using AI-assisted portfolio assessment"
 doi: "10.1080/1554480X.2025.2545212"
 created: "2026-08-20T08:10:00-04:00"
-updated: "2026-09-19T09:24:40-04:00"
+updated: "2026-12-22T07:40:10-05:00"
 type: article
 pedagogy: [student-engagement]
 technology: [generative-ai]
-assessment: [assessment, automated-assessment, eportfolio, feedback]
+assessment: [assessment, automated-assessment, eportfolio, feedback, dialogic-feedback, feedback-uptake]
 methods: [qualitative-research]
 research_method: [thematic analysis]
 discipline: [language learning]
@@ -14,8 +14,13 @@ sources: ['raw/papers/ni-lam-multiliteracies-ai-portfolio-2026.md']
 confidence: medium
 audience: [instructors, assessment designers]
 level: [higher ed]
+ai_assist:
+  - model: "openai/gpt-6"
+    role: revision
+    date: "2026-12-22"
+    agent: "Codex"
 ---
-> **Synthesis:** Ni and Lam (2026) report a 16-week [[qualitative-research|qualitative]] study in which 50 first-year Tourism Management students at a Chinese university collaboratively compiled WordPress-based e-portfolios of [[multimodal|multimodal]] writing about touring-route recommendations, supported by [[generative-ai|generative AI]] (GenAI) tools as direct [[feedback|feedback]] providers and as moderators/synthesizers of peer and [[teacher-role|teacher]] feedback. Across [[reflection|reflective journals]], focus-group interviews, and narrative inquiries, students developed multiliteracies through three stages, transforming from passive to proactive learners while gaining multimodal awareness, confidence, metacognition, and professional readiness. Students perceived GenAI as a study companion offering instant, gentle, [[rubrics|rubric]]-referenced [[feedback|feedback]], but also faced challenges including [[trust-calibration|over-trust]] in AI and information overload. The study positions GenAI-assisted [[eportfolio|portfolio assessment]] as a transformative literacy practice within [[formative-assessment|formative assessment]].
+> **Synthesis:** Ni and Lam (2026) report a 16-week [[qualitative-research|qualitative]] study in which 50 first-year Tourism Management students at a Chinese university collaboratively compiled WordPress-based [[eportfolio|e-portfolios]] of [[multimodal|multimodal]] writing about touring-route recommendations, supported by [[generative-ai|generative AI]] (GenAI) tools as direct [[feedback|feedback]] providers and as moderators/synthesizers of peer and [[teacher-role|teacher]] feedback. Across [[reflection|reflective journals]], focus-group interviews, and narrative inquiries, students developed multiliteracies through three stages, transforming from passive to proactive learners while gaining multimodal awareness, confidence, metacognition, and professional readiness. Students perceived GenAI as a study companion offering instant, gentle, [[rubrics|rubric]]-referenced [[feedback|feedback]], but also faced challenges including [[trust-calibration|over-trust]] in AI and information overload. The study positions GenAI-assisted [[eportfolio|portfolio assessment]] as a transformative literacy practice within [[formative-assessment|formative assessment]].
 
 ## Key Findings
 
@@ -30,7 +35,7 @@ level: [higher ed]
 
 - **Design:** qualitative, interpretivist study over a 16-week semester examining students' multiliteracies development and perceptions of GenAI use in portfolio compilation; guided by two [[research-methods-aied|research]] questions on development and on perceived affordances/challenges.
 - **Participants:** 50 first-year Tourism Management majors (CEFR A1–B2) with no prior academic AI experience, in an application-oriented Chinese university.
-- **Intervention:** students worked in 11 groups to create WordPress-based individual expository + argumentative essays synthesized into a PowerPoint group portfolio on touring-route recommendations; AI feedback (e.g. ERNIE-BOT, Kimi) provided immediate feedback on language, organization, and multimodal integration, and facilitated feedback uptake and synthesis across three weekly writing cycles.
+- **Intervention:** students worked in 11 groups to create WordPress-based individual expository + argumentative essays synthesized into a PowerPoint group portfolio on touring-route recommendations; AI feedback (e.g. ERNIE-BOT, Kimi) provided immediate feedback on language, organization, and multimodal integration, and facilitated [[feedback-uptake|feedback uptake]] and synthesis across three weekly writing cycles.
 - **Data & analysis:** 50 reflective journals, 4 focus-group interviews (~1 hour each), 6 narrative inquiries (30–45 min each), plus multimodal analysis of artifacts; iterative inductive thematic analysis conducted in Chinese and translated to English by the author team.
 
 ## What this means for practice
@@ -45,7 +50,7 @@ level: [higher ed]
 
 - The sample is 50 first-year Tourism Management majors at one Chinese university, all recently through the College Entrance Examination with no prior academic AI experience; the authors note the effects of the AI workshop and guidance were therefore "salient" and call for testing in senior-year classes with different [[ai-literacy|AI literacy]] levels.
 - The design is qualitative and [[self-report-measures|self-report]] (50 reflective journals, 4 focus-group interviews, 6 narrative inquiries) with no comparison or control condition, so it documents perceptions rather than measured multiliteracies gains.
-- GenAI was used almost entirely for dialogic feedback and assessment, with little application in multimodal image creation or visual design, so the creative dimensions of the claimed multiliteracies development rest on thin evidence.
+- GenAI was used almost entirely for [[dialogic-feedback|dialogic feedback]] and assessment, with little application in multimodal image creation or visual design, so the creative dimensions of the claimed multiliteracies development rest on thin evidence.
 - Data were collected in a single 16-week course, analyzed in Chinese, and translated into English by the author team, adding an interpretation layer to already context-bound findings.
 
 ## Citation
