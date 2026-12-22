@@ -1,7 +1,7 @@
 ---
 title: Philosophy of AI in Education
 created: "2026-08-16T09:22:41-04:00"
-updated: "2026-12-21T06:13:49-05:00"
+updated: "2026-12-21T20:10:59-05:00"
 connected_podcasts: [learnification-trap]
 connected_videos: [critiques-of-ai-in-education]
 type: concept
@@ -11,7 +11,7 @@ ethics: [ethics]
 confidence: high
 reviewed_by: [editor]
 connected_concepts: [learning-theories, theory-development-aied, distributed-cognition, ethics, agency, embodied-learning, critical-pedagogy, human-ai-collaboration, critical-thinking, ai-education, chemistry-education, critiques-of-ai-in-education]
-connected_articles: [genai-chinese-higher-education-integrity-2026, ensemble-cognition-philosophy-ai-education, elsayed-pedagogical-symbiosis-posthuman-learner, videla-embodied-ai-education-choreography, voicu-ai-interpretive-cognition-ssh-2026, learning-with-machines-toward-a-theory-of-epistemic-co-agency, avraamidou-ai-colonization-science-education, generative-ai-mediational-agent-sociocultural-2026, young-people-learning-generative-ai-rapid-review-2026, philosophy-experimentation-ai-chemistry-2026, strydom-human-gai-paradigms-2026, daoism-ai-education-philosophy-2026, genai-higher-ed-agency-responsibility-discourse-2026, wang-jin-anthropocentrism-learnification-ai-education-2026, khan-machines-emotional-labor-education-2026, videla-why-education-cannot-be-automated-2026, diaz-biological-learning-theory-learn-era-2026]
+connected_articles: [genai-chinese-higher-education-integrity-2026, ensemble-cognition-philosophy-ai-education, elsayed-pedagogical-symbiosis-posthuman-learner, videla-embodied-ai-education-choreography, voicu-ai-interpretive-cognition-ssh-2026, learning-with-machines-toward-a-theory-of-epistemic-co-agency, avraamidou-ai-colonization-science-education, generative-ai-mediational-agent-sociocultural-2026, young-people-learning-generative-ai-rapid-review-2026, philosophy-experimentation-ai-chemistry-2026, strydom-human-gai-paradigms-2026, daoism-ai-education-philosophy-2026, genai-higher-ed-agency-responsibility-discourse-2026, wang-jin-anthropocentrism-learnification-ai-education-2026, khan-machines-emotional-labor-education-2026, videla-why-education-cannot-be-automated-2026, diaz-biological-learning-theory-learn-era-2026, geoghegan-gift-cringe-test-student-evaluations-2026]
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1214
     role: revision
@@ -22,6 +22,10 @@ ai_assist:
     date: "2026-12-16"
     agent: hermes-agent
   - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-21"
+    agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1017
     role: revision
     date: "2026-12-21"
     agent: hermes-agent
@@ -43,6 +47,8 @@ ai_assist:
 This is a concept page for the philosophical and theoretical foundations of [[ai-education|AI in education]]. While [[learning-theories|learning theories]] documents the empirical and design-oriented theories ([[behaviorism|behaviorism]], [[constructivist|constructivism]], [[cognitive-load-theory|cognitive load]], [[self-regulated-learning|self-regulated learning]], etc.), the philosophy strand engages the ontological, epistemological, and ethical questions those theories presuppose. The two are closely connected: philosophical positions shape which learning theories seem plausible and which educational goals are worth pursuing. The normative strand of that work, arguments about what AI in education is turning education into, is collected under [[critiques-of-ai-in-education|Critiques of AI in Education]].
 
 ## Key philosophical questions
+
+A classroom Turing Test can shift discussion from whether a machine passes to the cultural markers that make speech read as intelligent, reasonable or cringe. [[geoghegan-gift-cringe-test-student-evaluations-2026|Geoghegan (2026)]] describes a qualitative case report in which MA communications students at the University of Gothenburg questioned a human and an LLM through a mediator while the model adopted personae. Students usually identified the model quickly, and the learning occurred in debriefing tells such as slang, verbosity and over-correction. The account rests on instructor observation, not a controlled comparison.
 
 - **The nature of mind and cognition.** Does thinking require consciousness and a body? Can AI participate in genuinely cognitive processes? Frameworks such as **ensemble cognition** argue that AI exercises *functional agency* — genuine causal efficacy in cognitive processes — without consciousness, and that thinking emerges from dynamic human–[[student-ai-interaction|AI interaction]].([[ensemble-cognition-philosophy-ai-education|Jho et al., 2026]]) [[distributed-cognition|Distributed cognition]] and the extended mind thesis make related claims about cognition being spread across systems.
 - **What is the learner?** Posthumanist philosophy reconceptualizes the learner as a "post-human" entity whose cognitive processes are genuinely hybrid and distributed across [[biology-education|biological]] and artificial systems.([[elsayed-pedagogical-symbiosis-posthuman-learner|Elsayed, 2026]]) This challenges the assumption that the learner is a bounded, autonomous individual mind.

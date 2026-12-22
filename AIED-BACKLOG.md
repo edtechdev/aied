@@ -7,7 +7,7 @@
 > **Scope of this file:** it lists work in progress only — articles whose full text is still being sought, and pages waiting on a source before their practice and limitations sections can be written. Candidates appear here only while they are being pursued, and no outcome is recorded; items judged unsuitable for the knowledge base are tracked outside this repository.
 
 **Last updated:** 2026-12-20
-**Total backlog:** 7 articles awaiting a full text · 86 candidates ranked for a later run · 52 truncated source texts awaiting PDFs · 19 pages awaiting a full text before their practice and limitations sections can be written
+**Total backlog:** 7 articles awaiting a full text · 76 candidates ranked for a later run · 52 truncated source texts awaiting PDFs · 19 pages awaiting a full text before their practice and limitations sections can be written
 
 ## Awaiting full text
 
@@ -61,7 +61,7 @@ In-scope candidates from the 2026-12-18..21 scan ranked worth ingesting but beyo
 
 ## Ranked for a later run — 2026-12-20 (open-access scan)
 
-Open-access candidates from the 2026-12-20 scan, screened against the wiki and the existing backlog. All 93 candidates are queued here; no per-run cap limits how many may be added to the backlog.
+Open-access candidates from the 2026-12-20 scan, screened against the wiki and the existing backlog. All 83 candidates are queued here; no per-run cap limits how many may be added to the backlog.
 
 - [Emotion-related responses in VR classroom simulations: An AI-based analysis of preservice teachers’ conflict management](https://doi.org/10.1007/s10639-026-14140-8) — DOI: 10.1007/s10639-026-14140-8
 - [Beyond AI Literacy: Exploring Pre-Service Teachers’ Pedagogical and Ethical Reasoning in Generative AI Integration in Education](https://doi.org/10.1177/07356331261479569) — DOI: 10.1177/07356331261479569
@@ -93,16 +93,6 @@ Open-access candidates from the 2026-12-20 scan, screened against the wiki and t
 - [Can Generative
                     AI
                     support the learning agency of students with disability? A case study of an Australian secondary school](https://doi.org/10.1111/bjet.70048) — DOI: 10.1111/bjet.70048
-- [Use of AI-assisted writing tools for student self-assessment at school: survey on teachers’ perceptions and practices](https://doi.org/10.3389/feduc.2026.1701597) — DOI: 10.3389/feduc.2026.1701597
-- [AI anxiety and adoption intention in higher education based on an extended TAM-UTAUT and PLS-SEM analysis](https://doi.org/10.1038/s41598-026-35823-9) — DOI: 10.1038/s41598-026-35823-9
-- [Research on middle school teachers’ technostress empowered by artificial intelligence](https://doi.org/10.3389/frai.2025.1732088) — DOI: 10.3389/frai.2025.1732088
-- [Between scaffolds and shifts: novice instructional designers' experiences with generative AI](https://doi.org/10.3389/feduc.2025.1708167) — DOI: 10.3389/feduc.2025.1708167
-- [The influence of individual characteristics on children’s learning with a social robot versus a human](https://doi.org/10.1038/s41598-025-27476-x) — DOI: 10.1038/s41598-025-27476-x
-- [Towards promoting innovation in inclusive education: behavioural intention of teachers towards adopting AI to teach students with learning disabilities in the UAE](https://doi.org/10.1186/s40561-026-00430-8) — DOI: 10.1186/s40561-026-00430-8
-- [Teacher support enhances self-efficacy and learning outcomes in the age of AI](https://doi.org/10.1038/s41598-026-36014-2) — DOI: 10.1038/s41598-026-36014-2
-- [Strategies for developing AI competencies in higher education](https://doi.org/10.3389/feduc.2025.1683909) — DOI: 10.3389/feduc.2025.1683909
-- [GIFT-AI: The Cringe Test: student evaluations of intelligence with LLMs in a Turing Test adapted for classroom use](https://doi.org/10.3389/feduc.2025.1629513) — DOI: 10.3389/feduc.2025.1629513
-- [Nostalgia-driven and AI-empowered: a tripartite efficacy evaluation framework for poetic imagery translation in Chinese design education](https://doi.org/10.3389/feduc.2025.1681007) — DOI: 10.3389/feduc.2025.1681007
 - [Cross-faculty analysis of AI-enhanced civic character education on digital citizenship development](https://doi.org/10.3389/feduc.2025.1690799) — DOI: 10.3389/feduc.2025.1690799
 - [Are U.S. graduate curricula ready to prepare social data scientists for the AI era?](https://doi.org/10.3389/feduc.2025.1657651) — DOI: 10.3389/feduc.2025.1657651
 - [AI use in academic research: Examining the mediating effect of user experience and the moderating effect of disciplinary context on perceived integrity](https://doi.org/10.3389/feduc.2025.1711539) — DOI: 10.3389/feduc.2025.1711539
