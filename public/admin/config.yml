@@ -375,6 +375,7 @@ collections:
       - { name: created, widget: hidden }
       - { name: updated, widget: hidden }
       - { name: type, widget: hidden }
+      - { name: source_updated, widget: hidden }
       - name: confidence
         label: Confidence
         widget: select
@@ -885,6 +886,9 @@ collections:
         widget: hidden
       - name: connected_videos
         label: Connected videos
+        widget: hidden
+      - name: connected_concepts
+        label: Connected concepts
         widget: hidden
       - name: contributors
         label: Contributors
