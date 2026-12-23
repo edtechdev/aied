@@ -26,7 +26,6 @@ ai_assist:
     role: drafting
     date: "2026-12-21"
     agent: hermes-agent
-connected_concepts: [ai-literacy, cognitive-offloading, critical-thinking, generative-ai, metacognition, process-oriented-assessment, quantitative-research, self-efficacy, self-regulated-learning, well-being]
 source_depth: full text
 verified: [citation, numbers]
 ---

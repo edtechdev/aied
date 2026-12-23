@@ -28,7 +28,6 @@ ai_assist:
     role: drafting
     date: "2026-12-21"
     agent: hermes-agent
-connected_concepts: [ai-literacy, ai-technologies, culturally-relevant-pedagogy, digital-divide, educational-policy-ai, equity-in-ai-education, global-south, governance, inclusive-learning, privacy, social-emotional-learning, well-being]
 source_depth: full text
 verified: [citation, numbers]
 ---

@@ -26,7 +26,6 @@ ai_assist:
     role: drafting
     date: "2026-12-21"
     agent: hermes-agent
-connected_concepts: [accessibility, assistive-technology, cognitive-load-theory, conversational-ai, equity-in-ai-education, generative-ai, inclusive-learning, mixed-methods-research, multilingual-learning, multimodal, privacy, recommender-systems-and-learning-paths, scaffolding, speech-and-voice-technologies, universal-design-for-learning]
 source_depth: full text
 verified: [citation, numbers]
 ---

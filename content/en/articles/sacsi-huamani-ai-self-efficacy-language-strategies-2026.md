@@ -25,7 +25,6 @@ ai_assist:
     role: drafting
     date: "2026-12-20"
     agent: hermes-agent
-connected_concepts: [higher-ed, language-learning, learning-gains, longitudinal-research, self-efficacy, self-regulated-learning]
 source_depth: full text
 verified: [citation, numbers]
 ---

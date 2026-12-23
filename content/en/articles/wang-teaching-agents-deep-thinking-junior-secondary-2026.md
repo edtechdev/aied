@@ -23,7 +23,6 @@ methods: [design-based-research, quantitative-research, mixed-methods-research]
 foundations: [critical-thinking, human-ai-collaboration]
 pedagogy: [project-based-learning, scaffolding]
 ethics: []
-connected_concepts: [pedagogical-agent, project-based-learning, scaffolding, critical-thinking, human-ai-collaboration, self-report-measures, design-based-research, secondary-education]
 contributors: [editor]
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017

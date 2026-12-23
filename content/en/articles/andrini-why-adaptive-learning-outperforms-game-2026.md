@@ -26,7 +26,6 @@ ai_assist:
     role: drafting
     date: "2026-12-21"
     agent: hermes-agent
-connected_concepts: [adaptive-learning, assessment-validity, cognitive-load-theory, game-based-learning, knowledge-tracing, quantitative-research, scaffolding, self-report-measures, student-engagement, teacher-education]
 source_depth: full text
 verified: [citation, numbers]
 ---

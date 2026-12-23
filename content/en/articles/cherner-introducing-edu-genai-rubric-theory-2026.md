@@ -29,7 +29,6 @@ ai_assist:
     role: drafting
     date: "2026-12-21"
     agent: hermes-agent
-connected_concepts: [academic-integrity, ai-ed-evaluation, assessment-validity, educational-technology-developers, generative-ai, governance, guardrails, hallucination-risk, human-in-the-loop-ai, llm, motivation, personalized-learning, privacy, rubrics, theories-and-frameworks]
 source_depth: full text
 verified: [citation, numbers]
 ---

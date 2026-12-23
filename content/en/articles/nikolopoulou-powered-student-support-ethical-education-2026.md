@@ -28,7 +28,6 @@ ai_assist:
     role: drafting
     date: "2026-12-20"
     agent: hermes-agent
-connected_concepts: [academic-integrity, ai-literacy, critical-ai-literacy, digital-divide, equity-in-ai-education, generative-ai, governance, higher-ed, human-in-the-loop-ai, k-12, personalized-learning, privacy, self-regulated-learning, student-support-and-success]
 source_depth: full text
 verified: [citation, numbers]
 ---

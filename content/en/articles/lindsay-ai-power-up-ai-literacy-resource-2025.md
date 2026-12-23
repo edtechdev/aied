@@ -21,7 +21,6 @@ foundations: [ai-literacy, learning-design]
 pedagogy: [sociocultural-learning, experiential-learning, critical-pedagogy, situated-learning]
 ethics: [universal-design-for-learning, inclusive-learning, equity-in-ai-education, accessibility]
 institutions: [change-management]
-connected_concepts: [ai-literacy, design-based-research, sociocultural-learning, experiential-learning, critical-pedagogy, universal-design-for-learning, academic-integrity, video-education]
 contributors: [editor]
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017

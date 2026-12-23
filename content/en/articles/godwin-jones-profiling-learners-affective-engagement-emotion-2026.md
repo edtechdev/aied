@@ -26,7 +26,6 @@ ai_assist:
     role: drafting
     date: "2026-12-21"
     agent: hermes-agent
-connected_concepts: [affective-computing, anxiety-and-stress, conversational-ai, critical-ai-literacy, embodied-learning, equity-in-ai-education, generative-ai, learner-identity, motivation, neurodiversity, personalized-learning, privacy, teacher-role, trust]
 source_depth: full text
 verified: [citation, numbers]
 ---

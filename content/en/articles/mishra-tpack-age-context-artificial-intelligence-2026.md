@@ -27,7 +27,6 @@ ai_assist:
     role: drafting
     date: "2026-12-21"
     agent: hermes-agent
-connected_concepts: [academic-integrity, creativity, critical-ai-literacy, distributed-cognition, equity-in-ai-education, generative-ai, hallucination-risk, situated-learning, teacher-ai-competency, tpack]
 source_depth: full text
 verified: [citation, numbers]
 ---

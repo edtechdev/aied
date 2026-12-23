@@ -25,7 +25,6 @@ ai_assist:
     role: drafting
     date: "2026-12-20"
     agent: hermes-agent
-connected_concepts: [accessibility, ai-avatars-and-synthetic-instructors, ai-feedback-quality, deskilling, digital-divide, english-education, governance, higher-ed, human-in-the-loop-ai, qualitative-research, scaffolding, speech-and-voice-technologies, visualization]
 source_depth: full text
 verified: [citation, numbers]
 ---

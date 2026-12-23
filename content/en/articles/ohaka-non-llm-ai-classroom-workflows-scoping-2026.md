@@ -26,7 +26,6 @@ ai_assist:
     role: drafting
     date: "2026-12-21"
     agent: hermes-agent
-connected_concepts: [ai-education, intelligent-tutoring, learning-analytics, adaptive-learning, educational-robotics, automated-essay-scoring, remote-proctoring, governance, educational-policy-ai, privacy, bias-mitigation, equity-in-ai-education, meta-analysis-systematic-review, ai-technologies]
 source_depth: full text
 verified: [citation, numbers]
 ---

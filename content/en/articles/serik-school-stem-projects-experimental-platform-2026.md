@@ -27,7 +27,6 @@ ai_assist:
     role: drafting
     date: "2026-12-20"
     agent: hermes-agent
-connected_concepts: [ai-literacy, collaborative-learning, critical-thinking, cs-education, educational-robotics, experiential-learning, higher-ed, machine-learning, mixed-methods-research, project-based-learning, reflection, rubrics, scaffolding, secondary-education, situated-learning, stem-education, teacher-ai-competency, teacher-education]
 source_depth: full text
 verified: [citation, numbers]
 ---

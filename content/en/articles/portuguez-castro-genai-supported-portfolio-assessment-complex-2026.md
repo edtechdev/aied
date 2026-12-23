@@ -29,7 +29,6 @@ ai_assist:
     role: drafting
     date: "2026-12-21"
     agent: hermes-agent
-connected_concepts: [ai-literacy, authentic-assessment, eportfolio, generative-ai, governance, privacy, prompt-engineering, qualitative-research, quantitative-research, rubrics, self-regulated-learning]
 source_depth: full text
 verified: [citation, numbers]
 ---

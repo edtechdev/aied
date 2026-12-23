@@ -28,7 +28,6 @@ ai_assist:
     role: drafting
     date: "2026-12-20"
     agent: hermes-agent
-connected_concepts: [ai-literacy, curriculum-design, generative-ai, mixed-methods-research, primary-education, privacy, reflection, self-directed-learning, self-efficacy, self-report-measures, teacher-ai-competency, teacher-education, tpack]
 source_depth: full text
 verified: [citation, numbers]
 ---

@@ -28,7 +28,6 @@ ai_assist:
     role: drafting
     date: "2026-12-21"
     agent: hermes-agent
-connected_concepts: [ai-literacy, community-of-inquiry, digital-divide, feedback, generative-ai, learning-analytics, self-regulated-learning, student-engagement]
 source_depth: full text
 verified: [citation, numbers]
 ---

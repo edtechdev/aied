@@ -28,7 +28,6 @@ ai_assist:
     role: drafting
     date: "2026-12-21"
     agent: hermes-agent
-connected_concepts: [ai-misuse-learning-harm, automation-bias, cognitive-offloading, critical-thinking, deskilling, educational-measurement, generative-ai, mixed-methods-research, self-assessment, self-report-measures]
 source_depth: full text
 verified: [citation, numbers]
 ---

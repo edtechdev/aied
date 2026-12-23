@@ -28,7 +28,6 @@ ai_assist:
     role: drafting
     date: "2026-12-21"
     agent: hermes-agent
-connected_concepts: [conversational-ai, educational-policy-ai, quantitative-research, self-determination-theory, self-efficacy, self-report-measures, social-norms-ai-use, speech-and-voice-technologies, teacher-ai-competency, teacher-education, teacher-role, technology-acceptance-model, theory-of-planned-behavior]
 source_depth: full text
 verified: [citation, numbers]
 ---

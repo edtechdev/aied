@@ -24,7 +24,6 @@ ai_assist:
     role: drafting
     date: "2026-12-20"
     agent: hermes-agent
-connected_concepts: [civic-and-political-education, critical-thinking, culturally-relevant-pedagogy, evaluative-judgment, generative-ai, higher-ed, teacher-role]
 source_depth: full text
 verified: [citation, numbers]
 ---

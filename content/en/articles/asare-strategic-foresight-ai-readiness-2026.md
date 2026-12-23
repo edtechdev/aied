@@ -26,7 +26,6 @@ ai_assist:
     role: drafting
     date: "2026-12-20"
     agent: hermes-agent
-connected_concepts: [change-management, educational-policy-ai, global-south, governance, higher-ed, institutional-ai-infrastructure, self-report-measures, stakeholders, student-experience]
 source_depth: full text
 verified: [citation, numbers]
 ---

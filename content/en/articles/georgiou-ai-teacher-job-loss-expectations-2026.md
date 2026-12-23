@@ -27,7 +27,6 @@ ai_assist:
     role: drafting
     date: "2026-12-20"
     agent: hermes-agent
-connected_concepts: [ai-literacy, automated-assessment, deskilling, educational-policy-ai, explainable-ai, governance, machine-learning, teacher-ai-competency, teacher-role]
 source_depth: full text
 verified: [citation, numbers]
 ---

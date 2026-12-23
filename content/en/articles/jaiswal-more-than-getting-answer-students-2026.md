@@ -27,7 +27,6 @@ ai_assist:
     role: drafting
     date: "2026-12-20"
     agent: hermes-agent
-connected_concepts: [ai-literacy, assessment, generative-ai, icap-framework, learning-gains, prior-knowledge, problem-solving, process-oriented-assessment, prompt-engineering, qualitative-research, reflection, scaffolding, student-ai-interaction, student-engagement, transfer-of-learning, undergraduate-education]
 source_depth: full text
 verified: [citation, numbers]
 ---

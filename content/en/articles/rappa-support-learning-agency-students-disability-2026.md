@@ -27,7 +27,6 @@ ai_assist:
     role: drafting
     date: "2026-12-21"
     agent: hermes-agent
-connected_concepts: [agency, assistive-technology, cognitive-load-theory, generative-ai, inclusive-learning, metacognition, prompt-engineering, qualitative-research, scaffolding, student-ai-interaction, teacher-role, universal-design-for-learning]
 source_depth: full text
 verified: [citation, numbers]
 ---

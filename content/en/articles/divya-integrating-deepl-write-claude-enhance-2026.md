@@ -27,7 +27,6 @@ ai_assist:
     role: drafting
     date: "2026-12-20"
     agent: hermes-agent
-connected_concepts: [academic-integrity, cognitive-offloading, engineering-education, feedback, generative-ai, higher-ed, human-ai-collaboration, language-learning, metacognition, mixed-methods-research, rubrics, scaffolding, writing-education]
 source_depth: full text
 verified: [citation, numbers]
 ---

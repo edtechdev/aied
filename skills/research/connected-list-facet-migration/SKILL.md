@@ -10,22 +10,30 @@ metadata:
 
 Since the 2026-11-19 migration (`da9a36a91`), the closing Connected Concepts / Connected
 Articles lists live in frontmatter facets `connected_concepts` / `connected_articles`
-(slug arrays) on concepts, articles, FAQs and resources, in every locale. They render via
+(slug arrays) on concept, FAQ and resource pages, in every locale. They render via
 `ConnectedList` from each target's own localized title — like connected FAQs/resources/
-podcasts/videos. **The em-dash gloss prose is gone; do not re-add body lists or glosses.**
+podcasts/videos. **Article pages carry none of these four sections (rule change 2026-09-27):**
+never add `connected_concepts`, `connected_articles`, `connected_faqs` or `connected_resources`
+to an article page — the content schema rejects them and `audit-article-sections.py` fails
+them; an article's concept links live inline in its body, and only Connected Videos /
+Connected Notebooks render on an article. **The em-dash gloss prose is gone; do not re-add
+body lists or glosses.**
 
 ## When to Use
-- Adding/removing a connected concept or article on any page: edit the facet array, not the body.
+- Adding/removing a connected concept or article on a concept, FAQ or resource page: edit the
+  facet array, not the body (on an article page, do neither).
 - A gate or exporter seems to miss connected Concepts/Articles: it must read the facet.
 - Running a large mechanical refactor that touches many pages.
 - A page renders two Connected Concepts sections, or the built HTML shows two `id="connected-concepts"` anchors.
 
 ## How it is wired
-- `src/content.config.ts`: `connected_concepts`/`connected_articles` accepted on all 5 collections
-  (string arrays, no existence refine — missing targets skip at render).
-- `TranslatedPage.astro` + `src/pages/{concepts,articles,faqs,resources}/[slug].astro`: render the
+- `src/content.config.ts`: `connected_concepts`/`connected_articles` accepted on the concept,
+  FAQ and resource collections (string arrays, no existence refine — missing targets skip at
+  render); articles accept only `connected_notebooks` and `connected_videos`.
+- `TranslatedPage.astro` + `src/pages/{concepts,faqs,resources}/[slug].astro`: render the
   facet lists with headings from `src/i18n/sectionHeadings.ts` (`CONNECTED_HEADINGS`), add TOC
-  entries; article JSON-LD reads the facet.
+  entries. The article template renders none of them; article JSON-LD derives about/mentions
+  from the body's inline concept links.
 - `tooling/build-epub.py`: renders facets with localized headings; concepts anchor to chapters,
   articles link out to the live site (articles are not EPUB chapters).
 - Parity + concept-integration gates read the facets. `generate-llms-files.py`,
@@ -33,9 +41,10 @@ podcasts/videos. **The em-dash gloss prose is gone; do not re-add body lists or 
 
 ## Refactor-aware gate scoping (do not remove)
 `tooling/scripts/connected_migration.py` detects pages whose ONLY change vs HEAD is this
-migration (narrative byte-identical once connected sections/facets are normalized). The
-changed-page gates (parity, concept-screen/prose/first-mentions, summary-plain-language,
-self-reference) skip those pages. Rationale: a structural refactor that preserves narrative
+migration (narrative byte-identical once connected sections/facets are normalized), and the
+reverse refactor where connected facets are removed with the narrative unchanged (the article
+cleanup that restored the 2026-09-27 rule). The changed-page gates (parity, concept-screen/prose/
+first-mentions, summary-plain-language, self-reference) skip those pages. Rationale: a structural refactor that preserves narrative
 cannot introduce the prose/parity defects those gates check, so it must not be blocked by
 pre-existing backlog in untouched content. The test is conservative — any real narrative or
 frontmatter edit disqualifies a page. If you add a new changed-page gate, wire the same filter.
@@ -68,6 +77,12 @@ Sweep the class, English first:
   pages, so twins are verified by parity only.
 - `tooling/scripts/check-resource-wiring.py` fails a resource page whose body contains
   `## Connected Concepts`, so a new page cannot ship with the duplicate.
+- **Canonical templates lag the migration.** `AGENTS.md` and `tooling/SCHEMA.md` can still show
+  `## Connected Concepts` / `## Connected Articles` as body blocks, `tooling/example/` can carry a
+  sample page with body lists, and  the offline-artifact-rebuild note under `tooling/references` can still count
+  `grep '^## Connected Articles'`. Grep those paths for `## Connected` after a sweep and rewrite
+  templates and examples to the `connected_concepts` / `connected_articles` frontmatter fields and
+  export-count commands to `/^connected_articles: \[[^]]/` — no gate reads these docs.
 
 ## Pitfalls
 - Resources used an INLINE comma-separated wikilink list for Connected Concepts, not bullets;

@@ -27,7 +27,6 @@ ai_assist:
     role: drafting
     date: "2026-12-21"
     agent: hermes-agent
-connected_concepts: [anxiety-and-stress, cognitive-offloading, conversational-ai, critical-thinking, educational-policy-ai, generative-ai, help-seeking, quantitative-research, self-efficacy, self-report-measures, social-norms-ai-use, well-being]
 source_depth: full text
 verified: [citation, numbers]
 ---

@@ -22,7 +22,6 @@ assessment: [evaluative-judgment, self-report-measures]
 methods: [meta-analysis-systematic-review, qualitative-research, quantitative-research, mixed-methods-research]
 foundations: [cognitive-offloading, critical-thinking, teacher-role, limitations-in-aied-research]
 ethics: [hallucination-risk, automation-bias]
-connected_concepts: [problem-solving, problem-based-learning, scaffolding, metacognition, cognitive-offloading, prompt-engineering, intelligent-tutoring, critical-thinking]
 contributors: [editor]
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017

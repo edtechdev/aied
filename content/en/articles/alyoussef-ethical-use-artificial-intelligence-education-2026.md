@@ -29,7 +29,6 @@ ai_assist:
     role: drafting
     date: "2026-12-20"
     agent: hermes-agent
-connected_concepts: [assessment, digital-divide, educational-policy-ai, equity-in-ai-education, generative-ai, governance, higher-ed, inclusive-learning, k-12, mixed-methods-research, privacy, professional-training, teacher-ai-competency, teacher-education]
 source_depth: full text
 verified: [citation, numbers]
 ---

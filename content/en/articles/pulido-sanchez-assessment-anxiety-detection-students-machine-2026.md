@@ -27,7 +27,6 @@ ai_assist:
     role: drafting
     date: "2026-12-20"
     agent: hermes-agent
-connected_concepts: [anxiety-and-stress, assessment-validity, engineering-education, explainable-ai, learning-analytics, machine-learning, multimodal, privacy, self-report-measures, sensor-and-gaze-analytics]
 source_depth: full text
 verified: [citation, numbers]
 ---

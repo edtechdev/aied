@@ -26,7 +26,6 @@ ai_assist:
     role: drafting
     date: "2026-12-20"
     agent: hermes-agent
-connected_concepts: [administrator, ai-technologies, educational-policy-ai, ethics, k-12, privacy, qualitative-research]
 source_depth: full text
 verified: [citation, numbers]
 ---

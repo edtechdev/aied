@@ -29,7 +29,6 @@ ai_assist:
     role: drafting
     date: "2026-12-20"
     agent: hermes-agent
-connected_concepts: [academic-integrity, ai-literacy, ai-use-disclosure, cognitive-offloading, creativity, design-education, design-thinking, digital-divide, generative-ai, higher-ed, meta-analysis-systematic-review, oral-assessment, process-oriented-assessment, reflection]
 source_depth: full text
 verified: [citation, numbers]
 ---

@@ -28,7 +28,6 @@ ai_assist:
     role: drafting
     date: "2026-12-20"
     agent: hermes-agent
-connected_concepts: [academic-integrity, ai-literacy, assessment, assessment-validity, critical-thinking, curriculum-design, educational-policy-ai, ethics, experiential-learning, feedback, generative-ai, graduate-education, higher-ed, metacognition, process-oriented-assessment, prompt-engineering, reflection, rubrics, scaffolding, sociocultural-learning]
 source_depth: full text
 verified: [citation, numbers]
 ---

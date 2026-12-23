@@ -23,7 +23,6 @@ ai_assist:
     role: drafting
     date: "2026-12-20"
     agent: hermes-agent
-connected_concepts: [ai-feedback-quality, ai-technologies, assessment, educational-policy-ai, governance, higher-ed, learning-analytics, learning-theories]
 source_depth: full text
 verified: [citation, numbers]
 ---

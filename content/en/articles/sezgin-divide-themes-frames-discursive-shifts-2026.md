@@ -27,7 +27,6 @@ ai_assist:
     role: drafting
     date: "2026-12-21"
     agent: hermes-agent
-connected_concepts: [ai-literacy, critical-ai-literacy, digital-divide, equity-in-ai-education, generative-ai, global-south, governance, institutional-ai-infrastructure, open-source, qualitative-research]
 source_depth: full text
 verified: [citation, numbers]
 ---

@@ -26,7 +26,6 @@ ai_assist:
     role: drafting
     date: "2026-12-20"
     agent: hermes-agent
-connected_concepts: [cognitive-load-theory, experiential-learning, higher-ed, icap-framework, learning-analytics, quantitative-research, self-regulated-learning, self-report-measures, stem-education, student-engagement, virtual-labs]
 source_depth: full text
 verified: [citation, numbers]
 ---

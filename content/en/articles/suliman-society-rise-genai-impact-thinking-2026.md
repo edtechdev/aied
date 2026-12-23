@@ -29,7 +29,6 @@ ai_assist:
     role: drafting
     date: "2026-12-21"
     agent: hermes-agent
-connected_concepts: [academic-integrity, ai-literacy, ai-use-disclosure, cognitive-offloading, community-of-inquiry, critical-ai-literacy, critical-thinking, generative-ai, governance, metacognition, process-oriented-assessment, qualitative-research, scaffolding]
 source_depth: full text
 verified: [citation, numbers]
 ---

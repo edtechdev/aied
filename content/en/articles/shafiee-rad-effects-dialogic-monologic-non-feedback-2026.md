@@ -31,7 +31,6 @@ ai_assist:
     role: revision
     date: "2026-12-22"
     agent: "Codex"
-connected_concepts: [agency, automated-assessment, conversational-ai, feedback, feedback-literacy, mixed-methods-research, oral-assessment, scaffolding, self-regulated-learning, sociocultural-learning, speech-and-voice-technologies, student-ai-interaction]
 source_depth: full text
 verified: [citation, numbers]
 ---

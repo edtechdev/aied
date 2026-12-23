@@ -27,7 +27,6 @@ ai_assist:
     role: drafting
     date: "2026-12-21"
     agent: hermes-agent
-connected_concepts: [ai-sycophancy, conversational-ai, experiential-learning, metacognition, quantitative-research, reflection, scaffolding, self-efficacy, self-regulated-learning, self-report-measures, transfer-of-learning, virtual-and-augmented-reality]
 source_depth: full text
 verified: [citation, numbers]
 ---

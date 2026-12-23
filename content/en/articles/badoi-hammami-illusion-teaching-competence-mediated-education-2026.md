@@ -27,7 +27,6 @@ ai_assist:
     role: drafting
     date: "2026-12-20"
     agent: hermes-agent
-connected_concepts: [assessment-validity, critical-ai-literacy, critiques-of-ai-in-education, evaluative-judgment, generative-ai, meta-analysis-systematic-review, reflection, self-efficacy, self-report-measures, teacher-ai-competency, teacher-role, tpack]
 source_depth: full text
 verified: [citation, numbers]
 ---

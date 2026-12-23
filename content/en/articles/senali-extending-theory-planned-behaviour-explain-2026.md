@@ -29,7 +29,6 @@ ai_assist:
     role: drafting
     date: "2026-12-21"
     agent: hermes-agent
-connected_concepts: [academic-integrity, ai-detection, ai-misuse-learning-harm, authentic-assessment, educational-policy-ai, generative-ai, higher-ed, oral-assessment, process-oriented-assessment, quantitative-research, reducing-ai-misuse, regulation, self-report-measures, theory-of-planned-behavior]
 source_depth: full text
 verified: [citation, numbers]
 ---

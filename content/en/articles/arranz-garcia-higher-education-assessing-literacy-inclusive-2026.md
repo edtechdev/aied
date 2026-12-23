@@ -28,7 +28,6 @@ ai_assist:
     role: drafting
     date: "2026-12-20"
     agent: hermes-agent
-connected_concepts: [ai-literacy, assessment-validity, critical-ai-literacy, digital-divide, equity-in-ai-education, generative-ai, higher-ed, inclusive-learning, open-education, personalized-learning, self-efficacy, self-report-measures, teacher-ai-competency, teacher-education]
 source_depth: full text
 verified: [citation, numbers]
 ---

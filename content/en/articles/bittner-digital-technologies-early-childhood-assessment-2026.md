@@ -28,7 +28,6 @@ ai_assist:
     role: drafting
     date: "2026-12-21"
     agent: hermes-agent
-connected_concepts: [critical-ai-literacy, eportfolio, formative-assessment, generative-ai, meta-analysis-systematic-review, pedagogical-partnerships, privacy, summative-assessment, teacher-ai-competency]
 source_depth: full text
 verified: [citation, numbers]
 ---

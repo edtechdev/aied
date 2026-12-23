@@ -27,7 +27,6 @@ ai_assist:
     role: drafting
     date: "2026-12-21"
     agent: hermes-agent
-connected_concepts: [ai-literacy, critical-ai-literacy, curriculum-design, design-based-research, ethics, generative-ai, higher-ed, inquiry-based-learning, institutional-ai-infrastructure, professional-training, teacher-ai-competency, teacher-education]
 source_depth: full text
 verified: [citation, numbers]
 ---

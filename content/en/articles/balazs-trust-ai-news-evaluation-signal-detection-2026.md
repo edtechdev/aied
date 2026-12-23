@@ -26,7 +26,6 @@ ai_assist:
     role: drafting
     date: "2026-12-20"
     agent: hermes-agent
-connected_concepts: [ai-literacy, assessment-validity, critical-thinking, educational-measurement, higher-ed, information-and-media-literacy, reflection, secondary-education, self-report-measures, trust, trust-calibration]
 source_depth: full text
 verified: [citation, numbers]
 ---

@@ -25,7 +25,6 @@ ai_assist:
     role: drafting
     date: "2026-12-20"
     agent: hermes-agent
-connected_concepts: [cognitive-load-theory, collaborative-learning, constructivist, cs-education, educational-robotics, embodied-learning, experiential-learning, scaffolding, secondary-education, storytelling-in-education, teacher-role]
 source_depth: full text
 verified: [citation, numbers]
 ---

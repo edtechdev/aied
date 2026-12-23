@@ -29,7 +29,6 @@ ai_assist:
     role: drafting
     date: "2026-12-20"
     agent: hermes-agent
-connected_concepts: [academic-integrity, ai-detection, ai-literacy, ai-use-disclosure, critical-thinking, digital-divide, educational-policy-ai, generative-ai, higher-ed, quantitative-research, self-report-measures, social-norms-ai-use, theory-of-planned-behavior, undergraduate-education]
 source_depth: full text
 verified: [citation, numbers]
 ---

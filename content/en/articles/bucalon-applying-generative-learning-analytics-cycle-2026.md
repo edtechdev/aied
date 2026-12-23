@@ -27,7 +27,6 @@ ai_assist:
     role: drafting
     date: "2026-12-21"
     agent: hermes-agent
-connected_concepts: [feedback, generative-ai, governance, higher-ed, learning-analytics, medical-education, multimodal, privacy, professions-education, reflection, scaffolding, self-regulated-learning]
 source_depth: full text
 verified: [citation, numbers]
 ---

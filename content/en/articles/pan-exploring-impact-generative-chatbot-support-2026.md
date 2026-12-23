@@ -27,7 +27,6 @@ ai_assist:
     role: drafting
     date: "2026-12-20"
     agent: hermes-agent
-connected_concepts: [business-education, collaborative-learning, design-thinking, feedback, generative-ai, group-work, higher-ed, human-ai-collaboration, learning-analytics, network-analysis, prompt-engineering, scaffolding]
 source_depth: full text
 verified: [citation, numbers]
 ---

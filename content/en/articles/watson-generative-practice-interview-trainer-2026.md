@@ -28,7 +28,6 @@ ai_assist:
     role: drafting
     date: "2026-12-20"
     agent: hermes-agent
-connected_concepts: [accessibility, assessment-validity, career-development-and-readiness, equity-in-ai-education, generative-ai, higher-ed, human-in-the-loop-ai, institutional-ai-infrastructure, mixed-methods-research, teacher-role, technical-and-professional-writing, usability-research]
 source_depth: full text
 verified: [citation, numbers]
 ---

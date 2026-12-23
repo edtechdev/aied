@@ -27,7 +27,6 @@ ai_assist:
     role: drafting
     date: "2026-12-21"
     agent: hermes-agent
-connected_concepts: [collaborative-learning, critical-thinking, evaluative-judgment, generative-ai, metacognition, prior-knowledge, prompt-engineering, qualitative-research, quantitative-research, reflection, scaffolding, sociocultural-learning, teacher-ai-competency]
 source_depth: full text
 verified: [citation, numbers]
 ---

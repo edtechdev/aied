@@ -26,7 +26,6 @@ ai_assist:
     role: drafting
     date: "2026-12-20"
     agent: hermes-agent
-connected_concepts: [assessment-validity, automated-essay-scoring, benchmark, educational-measurement, evaluative-judgment, human-ai-collaboration, item-response-theory, llm, primary-education, quantitative-research, rubrics, writing-education]
 source_depth: full text
 verified: [citation, numbers]
 ---

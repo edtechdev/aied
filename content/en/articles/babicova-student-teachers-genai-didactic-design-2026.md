@@ -26,7 +26,6 @@ ai_assist:
     role: drafting
     date: "2026-12-21"
     agent: hermes-agent
-connected_concepts: [teacher-education, reflection, generative-ai, qualitative-research, mixed-methods-research, teacher-ai-competency, self-regulated-learning]
 source_depth: full text
 verified: [citation, numbers]
 ---

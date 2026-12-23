@@ -26,8 +26,6 @@ ai_assist:
     role: drafting
     date: "2026-11-21"
     agent: hermes-agent
-connected_concepts: [assessment, assessment-validity, learning-gains, physics-education, higher-ed, online-teaching-and-learning]
-connected_articles: []
 ---
 
 > **Synthesis:** Smith, Heron, and Shaffer report a naturalistic warning from the [[physics-education|University of Washington's Physics Education Group]]. For two decades their online pretests had been stable enough to serve as baseline measurements of student understanding; beginning around autumn 2024 the group saw systematic shifts consistent with students answering effort-graded pretests through [[generative-ai|generative AI]] tools. Across 39 pretest questions in two algebra-based physics courses, correct responses rose by as much as 36%, with an average change of about 15% — and on two questions where ChatGPT 4.0 gave wrong answers, correct responses fell. Two-proportion z-tests, mixed-effects logistic regression and Welch's t tests on explanation length all point the same way, and a question whose pretest score jumped to 74% produced 72% on a later proctored midterm after instruction. The authors' practical conclusion is blunt: pretests used for research or curriculum evaluation should be administered on paper in person, because an online, unproctored pretest can no longer be read as a measure of [[prior-knowledge|prior knowledge]].

@@ -27,7 +27,6 @@ ai_assist:
     role: drafting
     date: "2026-12-21"
     agent: hermes-agent
-connected_concepts: [accessibility, educational-nlp, generative-ai, hallucination-risk, human-ai-collaboration, human-in-the-loop-ai, llm, mixed-methods-research, prompt-engineering, speech-and-voice-technologies, universal-design-for-learning, video-education]
 source_depth: full text
 verified: [citation, numbers]
 ---

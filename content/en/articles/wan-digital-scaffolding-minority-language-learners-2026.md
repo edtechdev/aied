@@ -28,7 +28,6 @@ ai_assist:
     role: drafting
     date: "2026-12-21"
     agent: hermes-agent
-connected_concepts: [agency, culturally-relevant-pedagogy, digital-divide, edtech-platform, educational-policy-ai, equity-in-ai-education, learning-environments-as-systems, multilingual-learning, parents-and-families, qualitative-research, scaffolding, speech-and-voice-technologies, teacher-role]
 source_depth: full text
 verified: [citation, numbers]
 ---

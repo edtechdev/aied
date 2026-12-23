@@ -29,7 +29,6 @@ ai_assist:
     role: drafting
     date: "2026-12-21"
     agent: hermes-agent
-connected_concepts: [academic-integrity, ai-literacy, ai-use-disclosure, assessment, cognitive-offloading, conversational-ai, educational-policy-ai, generative-ai, governance, mixed-methods-research, quantitative-research, self-report-measures, student-ai-interaction, trust]
 source_depth: full text
 verified: [citation, numbers]
 ---

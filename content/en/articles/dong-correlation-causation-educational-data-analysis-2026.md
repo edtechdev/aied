@@ -26,7 +26,6 @@ ai_assist:
     role: drafting
     date: "2026-12-21"
     agent: hermes-agent
-connected_concepts: [expectancy-value-theory, explainable-ai, interpreting-and-applying-aied-research, learning-analytics, machine-learning, motivation, quantitative-research, self-determination-theory]
 source_depth: full text
 verified: [citation, numbers]
 ---

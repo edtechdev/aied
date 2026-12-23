@@ -26,7 +26,6 @@ ai_assist:
     role: drafting
     date: "2026-12-20"
     agent: hermes-agent
-connected_concepts: [equity-in-ai-education, global-south, governance, higher-ed, learning-analytics, privacy]
 source_depth: full text
 verified: [citation, numbers]
 ---

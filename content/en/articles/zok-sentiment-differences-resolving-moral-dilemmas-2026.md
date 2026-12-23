@@ -27,7 +27,6 @@ ai_assist:
     role: drafting
     date: "2026-12-21"
     agent: hermes-agent
-connected_concepts: [affective-computing, case-based-learning, critical-ai-literacy, ethics, llm, medical-education, philosophy-of-ai-in-education, quantitative-research, reflection]
 source_depth: full text
 verified: [citation, numbers]
 ---

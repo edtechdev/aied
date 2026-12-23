@@ -27,7 +27,6 @@ ai_assist:
     role: drafting
     date: "2026-12-21"
     agent: hermes-agent
-connected_concepts: [ai-feedback-quality, conversational-ai, feedback, generative-ai, human-ai-collaboration, metacognition, personalized-learning, qualitative-research, scaffolding, self-regulated-learning, sociocultural-learning]
 source_depth: full text
 verified: [citation, numbers]
 ---

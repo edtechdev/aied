@@ -27,7 +27,6 @@ ai_assist:
     role: drafting
     date: "2026-12-20"
     agent: hermes-agent
-connected_concepts: [agentic-ai, cognitive-offloading, generative-ai, governance, human-ai-collaboration, k-12, learning-analytics, pedagogical-agent, privacy, reflection, sustainability, teacher-ai-competency, trust]
 source_depth: full text
 verified: [citation, numbers]
 ---

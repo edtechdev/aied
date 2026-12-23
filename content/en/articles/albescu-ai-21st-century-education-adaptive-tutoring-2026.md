@@ -27,7 +27,6 @@ ai_assist:
     role: drafting
     date: "2026-12-20"
     agent: hermes-agent
-connected_concepts: [adaptive-learning, ai-education, ai-literacy, ethics, generative-ai, governance, human-ai-collaboration, intelligent-tutoring, knowledge-tracing, llm, pedagogy, personalized-learning, teacher-role]
 source_depth: full text
 verified: [citation, numbers]
 ---

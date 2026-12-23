@@ -24,7 +24,6 @@ ai_assist:
     role: drafting
     date: "2026-12-22"
     agent: hermes-agent
-connected_concepts: [ai-literacy, critical-ai-literacy, generative-ai, human-in-the-loop-ai, information-and-media-literacy, language-learning, prompt-engineering, writing-education]
 source_depth: full text
 verified: [citation, numbers]
 ---

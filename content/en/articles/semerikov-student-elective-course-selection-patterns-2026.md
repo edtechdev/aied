@@ -27,7 +27,6 @@ ai_assist:
     role: drafting
     date: "2026-12-21"
     agent: hermes-agent
-connected_concepts: [career-development-and-readiness, curriculum-design, digital-divide, learning-analytics, mixed-methods-research, personalized-learning, privacy, recommender-systems-and-learning-paths, student-experience]
 source_depth: full text
 verified: [citation, numbers]
 ---

@@ -26,7 +26,6 @@ ai_assist:
     role: drafting
     date: "2026-12-21"
     agent: hermes-agent
-connected_concepts: [active-learning, assessment-validity, case-based-learning, cognitive-load-theory, generative-ai, problem-based-learning, quantitative-research, self-regulated-learning, self-report-measures, summative-assessment, transfer-of-learning, virtual-and-augmented-reality]
 source_depth: full text
 verified: [citation, numbers]
 ---

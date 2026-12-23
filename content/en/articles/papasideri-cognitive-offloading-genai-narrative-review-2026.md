@@ -30,8 +30,6 @@ ai_assist:
     date: "2026-12-15"
     agent: hermes-agent
 verified: [citation, numbers]
-connected_concepts: [cognitive-offloading, executive-function, self-regulated-learning, critical-thinking, metacognition]
-connected_articles: [kreijkes-llm-note-taking-reading-comprehension-2026, genai-reliance-executive-functioning-2026, sharma-chatgpt-dependency-executive-dysfunction-stress-2026]
 ---
 
 > **Synthesis:** Papasideri and Chatziioannou (2026) report that Cognitive offloading — handing mental work to an external aid — used to mean looking up a fact or reaching for a calculator. [[generative-ai|Generative AI]] moves the boundary: a model can now do the reasoning, synthesis and evaluation that learning depends on. Papasideri and colleagues review a decade of work on what that shift costs. Their answer is consistent across studies: offloaded material is remembered less well, self-regulated effort thins out, and the effects are worst when the tool is unstructured and the task is complex. The same review finds that the cost is not fixed — tasks that demand justification, or that withhold the tool at the point of assessment, keep the learner in the work.

@@ -28,7 +28,6 @@ ai_assist:
     role: drafting
     date: "2026-12-21"
     agent: hermes-agent
-connected_concepts: [assessment, critical-ai-literacy, equity-in-ai-education, generative-ai, language-learning, mixed-methods-research, reading-education, scaffolding, self-determination-theory, self-regulated-learning, student-ai-interaction]
 source_depth: full text
 verified: [citation, numbers]
 ---

@@ -27,7 +27,6 @@ ai_assist:
     role: drafting
     date: "2026-12-21"
     agent: hermes-agent
-connected_concepts: [computational-thinking, critical-thinking, generative-ai, hallucination-risk, language-learning, motivation, problem-solving, quantitative-research, self-regulated-learning, self-report-measures, transfer-of-learning]
 source_depth: full text
 verified: [citation, numbers]
 ---

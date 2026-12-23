@@ -26,7 +26,6 @@ ai_assist:
     role: drafting
     date: "2026-12-21"
     agent: hermes-agent
-connected_concepts: [ai-avatars-and-synthetic-instructors, cognitive-load-theory, conversational-ai, embodied-learning, learning-gains, llm, multimodal, pedagogical-agent, virtual-and-augmented-reality]
 source_depth: full text
 verified: [citation, numbers]
 ---

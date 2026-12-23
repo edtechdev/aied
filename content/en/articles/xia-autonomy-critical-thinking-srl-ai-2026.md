@@ -22,7 +22,6 @@ assessment: [self-report-measures]
 methods: [quantitative-research]
 foundations: [critical-thinking]
 ethics: [ethics]
-connected_concepts: [self-determination-theory, self-regulated-learning, critical-thinking, technology-acceptance-model, ethics, motivation, self-report-measures, student-ai-interaction]
 contributors: [editor]
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017

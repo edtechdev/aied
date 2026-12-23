@@ -25,7 +25,6 @@ ai_assist:
     role: drafting
     date: "2026-12-20"
     agent: hermes-agent
-connected_concepts: [academic-integrity, ethics, higher-ed, self-report-measures, theory-of-planned-behavior]
 source_depth: full text
 verified: [citation, numbers]
 assessment: [academic-integrity]

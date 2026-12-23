@@ -21,7 +21,6 @@ assessment: [authentic-assessment, assessment-validity, summative-assessment, fo
 foundations: [curriculum-design]
 pedagogy: [anxiety-and-stress, reflection]
 ethics: [equity-in-ai-education, inclusive-learning, digital-divide]
-connected_concepts: [authentic-assessment, anxiety-and-stress, assessment-validity, academic-integrity, formative-assessment, oral-assessment, ai-detection, equity-in-ai-education]
 contributors: [editor]
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017

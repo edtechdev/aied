@@ -26,7 +26,6 @@ ai_assist:
     role: drafting
     date: "2026-12-20"
     agent: hermes-agent
-connected_concepts: [agency, cognitive-offloading, generative-ai, help-seeking, higher-ed, math-education, metacognition, motivation, prompt-engineering, scaffolding, self-assessment, self-efficacy, self-regulated-learning, socratic-method]
 source_depth: full text
 verified: [citation, numbers]
 ---

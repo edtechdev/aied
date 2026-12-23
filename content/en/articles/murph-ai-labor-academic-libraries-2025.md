@@ -20,7 +20,6 @@ foundations: [ai-literacy, information-and-media-literacy]
 pedagogy: [professional-training, deskilling]
 institutions: [governance]
 ethics: [ethics, global-south, privacy, equity-in-ai-education]
-connected_concepts: [libraries, librarians, ai-literacy, deskilling, professional-training, governance, global-south, ethics]
 contributors: [editor]
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017

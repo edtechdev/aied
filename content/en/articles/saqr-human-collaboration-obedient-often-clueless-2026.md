@@ -27,7 +27,6 @@ ai_assist:
     role: drafting
     date: "2026-12-21"
     agent: hermes-agent
-connected_concepts: [ai-literacy, cognitive-offloading, generative-ai, human-ai-collaboration, llm, metacognition, network-analysis, process-oriented-assessment, productive-failure, self-regulated-learning, socratic-method, student-ai-interaction]
 source_depth: full text
 verified: [citation, numbers]
 ---

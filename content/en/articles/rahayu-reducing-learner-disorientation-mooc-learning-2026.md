@@ -26,7 +26,6 @@ ai_assist:
     role: drafting
     date: "2026-12-21"
     agent: hermes-agent
-connected_concepts: [adaptive-learning, assessment, behaviorism, cognitive-load-theory, metacognition, online-teaching-and-learning, personalized-learning, prior-knowledge, quantitative-research, self-regulated-learning, usability-research]
 source_depth: full text
 verified: [citation, numbers]
 ---

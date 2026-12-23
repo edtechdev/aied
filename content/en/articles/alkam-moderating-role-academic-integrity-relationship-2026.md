@@ -29,7 +29,6 @@ ai_assist:
     role: drafting
     date: "2026-12-21"
     agent: hermes-agent
-connected_concepts: [academic-integrity, ai-misuse-learning-harm, bloom-taxonomy, cognitive-offloading, critical-thinking, evaluative-judgment, generative-ai, quantitative-research, theory-of-planned-behavior]
 source_depth: full text
 verified: [citation, numbers]
 ---

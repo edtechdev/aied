@@ -26,7 +26,6 @@ ai_assist:
     role: drafting
     date: "2026-12-21"
     agent: hermes-agent
-connected_concepts: [agency, ai-literacy, cognitive-offloading, collaborative-learning, generative-ai, mixed-methods-research, prompt-engineering, quantitative-research, reflection, scaffolding, self-assessment, self-determination-theory, self-regulated-learning]
 source_depth: full text
 verified: [citation, numbers]
 ---

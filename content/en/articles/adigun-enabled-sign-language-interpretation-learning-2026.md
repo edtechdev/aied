@@ -26,7 +26,6 @@ ai_assist:
     role: drafting
     date: "2026-12-21"
     agent: hermes-agent
-connected_concepts: [ai-avatars-and-synthetic-instructors, digital-divide, educational-policy-ai, human-ai-collaboration, inclusive-learning, online-teaching-and-learning, privacy, quantitative-research, technology-acceptance-model, trust]
 source_depth: full text
 verified: [citation, numbers]
 ---

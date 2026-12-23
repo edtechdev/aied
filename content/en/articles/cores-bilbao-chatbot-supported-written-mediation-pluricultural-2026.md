@@ -27,7 +27,6 @@ ai_assist:
     role: drafting
     date: "2026-12-21"
     agent: hermes-agent
-connected_concepts: [adult-learning, ai-literacy, assessment, conversational-ai, generative-ai, language-learning, quantitative-research, rubrics, scaffolding, student-ai-interaction]
 source_depth: full text
 verified: [citation, numbers]
 ---

@@ -27,7 +27,6 @@ ai_assist:
     role: drafting
     date: "2026-12-21"
     agent: hermes-agent
-connected_concepts: [formative-assessment, human-in-the-loop-ai, learning-analytics, privacy, quantitative-research, self-regulated-learning, self-report-measures, sensor-and-gaze-analytics, student-engagement, teacher-role]
 source_depth: full text
 verified: [citation, numbers]
 ---

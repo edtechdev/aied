@@ -26,7 +26,6 @@ ai_assist:
     role: drafting
     date: "2026-12-20"
     agent: hermes-agent
-connected_concepts: [educational-nlp, explainable-ai, human-in-the-loop-ai, icap-framework, learning-analytics, llm, prompt-engineering, qualitative-research, student-engagement]
 source_depth: full text
 verified: [citation, numbers]
 ---

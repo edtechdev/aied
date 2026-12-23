@@ -29,7 +29,6 @@ ai_assist:
     role: drafting
     date: "2026-12-21"
     agent: hermes-agent
-connected_concepts: [ai-literacy, ai-technologies, assessment-validity, change-management, critical-ai-literacy, educational-measurement, ethics, governance, professional-training, quantitative-research, self-report-measures]
 source_depth: full text
 verified: [citation, numbers]
 ---

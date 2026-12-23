@@ -28,7 +28,6 @@ ai_assist:
     role: drafting
     date: "2026-12-20"
     agent: hermes-agent
-connected_concepts: [ai-literacy, cognitive-load-theory, critical-thinking, evaluative-judgment, generative-ai, math-education, metacognition, problem-solving, prompt-engineering, qualitative-research, self-regulated-learning, teacher-education, trust-calibration]
 source_depth: full text
 verified: [citation, numbers]
 ---

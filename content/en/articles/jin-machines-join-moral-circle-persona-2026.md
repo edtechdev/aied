@@ -27,7 +27,6 @@ ai_assist:
     role: drafting
     date: "2026-12-21"
     agent: hermes-agent
-connected_concepts: [agentic-ai, ai-sycophancy, ai-use-disclosure, collaborative-learning, distributed-cognition, generative-ai, human-ai-collaboration, learning-analytics, quantitative-research, reflection, scaffolding]
 source_depth: full text
 verified: [citation, numbers]
 ---

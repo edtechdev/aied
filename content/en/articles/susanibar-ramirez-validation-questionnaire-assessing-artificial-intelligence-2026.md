@@ -27,7 +27,6 @@ ai_assist:
     role: drafting
     date: "2026-12-21"
     agent: hermes-agent
-connected_concepts: [assessment-validity, educational-measurement, generative-ai, math-education, quantitative-research, samr-model, self-report-measures, teacher-ai-competency, tpack]
 source_depth: full text
 verified: [citation, numbers]
 ---

@@ -30,7 +30,6 @@ ai_assist:
     role: revision
     date: "2026-12-21"
     agent: "Codex"
-connected_concepts: [assessment, cognitive-load-theory, curriculum-design, deskilling, generative-ai, higher-ed, worked-examples, prerequisite-skills]
 source_depth: full text
 verified: [citation, numbers]
 ---

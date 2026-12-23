@@ -25,7 +25,6 @@ ai_assist:
     role: drafting
     date: "2026-12-20"
     agent: hermes-agent
-connected_concepts: [anxiety-and-stress, equity-in-ai-education, generative-ai, higher-ed, technology-acceptance-model, vocational-education]
 source_depth: full text
 verified: [citation, numbers]
 ---

@@ -25,7 +25,6 @@ ai_assist:
     role: drafting
     date: "2026-12-20"
     agent: hermes-agent
-connected_concepts: [higher-ed, language-learning, motivation, self-determination-theory, self-report-measures, technology-acceptance-model, theory-of-planned-behavior, undergraduate-education, writing-education]
 source_depth: full text
 verified: [citation, numbers]
 ---

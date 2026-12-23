@@ -28,7 +28,6 @@ ai_assist:
     role: drafting
     date: "2026-12-21"
     agent: hermes-agent
-connected_concepts: [academic-integrity, ai-literacy, generative-ai, governance, hallucination-risk, learning-analytics, llm, personalized-learning, privacy, remote-proctoring, self-directed-learning, simulation, virtual-and-augmented-reality]
 source_depth: full text
 verified: [citation, numbers]
 ---

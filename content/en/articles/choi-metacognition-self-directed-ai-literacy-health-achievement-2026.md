@@ -26,7 +26,6 @@ ai_assist:
     role: drafting
     date: "2026-12-20"
     agent: hermes-agent
-connected_concepts: [ai-literacy, higher-ed, learning-gains, limitations-in-aied-research, medical-education, metacognition, self-directed-learning, self-report-measures, undergraduate-education]
 source_depth: full text
 verified: [citation, numbers]
 ---

@@ -28,7 +28,6 @@ ai_assist:
     role: drafting
     date: "2026-12-20"
     agent: hermes-agent
-connected_concepts: [culturally-relevant-pedagogy, early-childhood-elementary-ai-education, equity-in-ai-education, institutional-ai-infrastructure, quantitative-research, self-efficacy, self-report-measures, sociocultural-learning, storytelling-in-education, teacher-ai-competency, teacher-education, technology-acceptance-model]
 source_depth: full text
 verified: [citation, numbers]
 ---

@@ -26,7 +26,6 @@ ai_assist:
     role: drafting
     date: "2026-12-20"
     agent: hermes-agent
-connected_concepts: [chemistry-education, cognitive-load-theory, collaborative-learning, conversational-ai, feedback, formative-assessment, mixed-methods-research, secondary-education]
 source_depth: full text
 verified: [citation, numbers]
 ---

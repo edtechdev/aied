@@ -23,7 +23,6 @@ methods: [qualitative-research]
 foundations: [agency, teacher-ai-competency, ai-literacy, teacher-role]
 pedagogy: [tpack, scaffolding, reflection]
 ethics: [universal-design-for-learning, inclusive-learning]
-connected_concepts: [agency, teacher-ai-competency, tpack, universal-design-for-learning, inclusive-learning, vibe-coding, educational-robotics, scaffolding]
 contributors: [editor]
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017

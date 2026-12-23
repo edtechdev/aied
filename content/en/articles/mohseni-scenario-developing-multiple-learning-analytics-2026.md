@@ -28,7 +28,6 @@ ai_assist:
     role: drafting
     date: "2026-12-21"
     agent: hermes-agent
-connected_concepts: [design-based-research, formative-assessment, institutional-ai-infrastructure, learning-analytics, machine-learning, mixed-methods-research, privacy, teacher-role, trust, usability-research, visualization]
 source_depth: full text
 verified: [citation, numbers]
 ---

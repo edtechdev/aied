@@ -22,7 +22,6 @@ pedagogy: [metacognition, self-regulated-learning, scaffolding]
 assessment: [feedback]
 methods: [quantitative-research]
 foundations: [critical-thinking]
-connected_concepts: [metacognition, self-regulated-learning, feedback, scaffolding, critical-thinking, reading-education]
 contributors: [editor]
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017

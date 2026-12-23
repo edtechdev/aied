@@ -29,7 +29,6 @@ ai_assist:
     role: drafting
     date: "2026-12-20"
     agent: hermes-agent
-connected_concepts: [academic-integrity, ai-detection, ai-literacy, anxiety-and-stress, critical-thinking, empathy, equity-in-ai-education, ethics, generative-ai, governance, higher-ed, human-ai-collaboration, llm, meta-analysis-systematic-review, mixed-methods-research, social-emotional-learning, teacher-ai-competency, teacher-role, technology-acceptance-model]
 source_depth: full text
 verified: [citation, numbers]
 ---

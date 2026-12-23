@@ -28,7 +28,6 @@ ai_assist:
     role: drafting
     date: "2026-12-21"
     agent: hermes-agent
-connected_concepts: [ai-literacy, conversational-ai, digital-divide, global-south, governance, institutional-ai-infrastructure, libraries, machine-learning, open-source, privacy, professional-training, qualitative-research, recommender-systems-and-learning-paths, technology-acceptance-model]
 source_depth: full text
 verified: [citation, numbers]
 ---

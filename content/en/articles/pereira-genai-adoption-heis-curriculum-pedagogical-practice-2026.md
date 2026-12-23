@@ -26,7 +26,6 @@ ai_assist:
     role: drafting
     date: "2026-12-20"
     agent: hermes-agent
-connected_concepts: [academic-integrity, assessment, curriculum-design, educational-policy-ai, generative-ai, governance, higher-ed, prior-knowledge, professional-training, qualitative-research, regulation, self-directed-learning, teacher-role, technology-acceptance-model, undergraduate-education]
 source_depth: full text
 verified: [citation, numbers]
 ---

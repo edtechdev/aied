@@ -28,7 +28,6 @@ ai_assist:
     role: drafting
     date: "2026-12-21"
     agent: hermes-agent
-connected_concepts: [conversational-ai, generative-ai, human-ai-collaboration, intelligent-tutoring, learning-gains, llm, longitudinal-research, privacy, quantitative-research, scaffolding, self-regulated-learning, student-engagement, student-experience, technology-acceptance-model]
 source_depth: full text
 verified: [citation, numbers]
 ---

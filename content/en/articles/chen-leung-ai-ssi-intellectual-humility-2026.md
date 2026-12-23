@@ -22,7 +22,6 @@ assessment: [self-report-measures, assessment-validity]
 methods: [mixed-methods-research, quantitative-research, qualitative-research]
 foundations: [curriculum-design, critical-thinking, ai-literacy]
 ethics: [ethics]
-connected_concepts: [science-education, curriculum-design, self-report-measures, mixed-methods-research, critical-thinking, assessment-validity, ai-literacy, ethics]
 contributors: [editor]
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017

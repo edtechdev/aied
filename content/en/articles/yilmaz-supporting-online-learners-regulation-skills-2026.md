@@ -27,7 +27,6 @@ ai_assist:
     role: drafting
     date: "2026-12-21"
     agent: hermes-agent
-connected_concepts: [ai-feedback-quality, ai-use-disclosure, differential-effects-across-learner-groups, feedback, generative-ai, help-seeking, higher-ed, human-ai-collaboration, learning-analytics, quantitative-research, self-regulated-learning]
 source_depth: full text
 verified: [citation, numbers]
 ---

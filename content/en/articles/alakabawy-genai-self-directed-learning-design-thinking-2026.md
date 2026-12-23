@@ -27,7 +27,6 @@ ai_assist:
     role: drafting
     date: "2026-12-20"
     agent: hermes-agent
-connected_concepts: [cognitive-offloading, design-thinking, feedback, generative-ai, higher-ed, motivation, self-assessment, self-directed-learning, undergraduate-education]
 source_depth: full text
 verified: [citation, numbers]
 ---

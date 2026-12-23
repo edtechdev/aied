@@ -28,7 +28,6 @@ ai_assist:
     role: drafting
     date: "2026-12-21"
     agent: hermes-agent
-connected_concepts: [bias-mitigation, ethics, explainable-ai, generative-ai, governance, higher-ed, learning-gains, learning-sciences, privacy, quantitative-research, self-directed-learning, self-report-measures, student-ai-interaction, trust]
 source_depth: full text
 verified: [citation, numbers]
 ---

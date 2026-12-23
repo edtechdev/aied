@@ -29,7 +29,6 @@ ai_assist:
     role: drafting
     date: "2026-12-20"
     agent: hermes-agent
-connected_concepts: [ai-literacy, benchmark, feedback, generative-ai, governance, human-ai-collaboration, human-in-the-loop-ai, meta-analysis-systematic-review, privacy, process-oriented-assessment, prompt-engineering, scaffolding, trust]
 source_depth: full text
 verified: [citation, numbers]
 ---

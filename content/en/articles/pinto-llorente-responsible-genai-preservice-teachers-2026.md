@@ -21,7 +21,6 @@ technology: [generative-ai]
 pedagogy: [anxiety-and-stress, creativity, motivation]
 methods: [quantitative-research, network-analysis]
 foundations: [teacher-ai-competency]
-connected_concepts: [teacher-education, teacher-ai-competency, anxiety-and-stress, creativity, ai-literacy]
 contributors: [editor]
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017

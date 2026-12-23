@@ -20,7 +20,6 @@ assessment: [self-report-measures]
 methods: [quantitative-research, usability-research]
 pedagogy: [cognitive-psychology, self-regulated-learning, student-experience]
 foundations: [learning-design]
-connected_concepts: [recommender-systems-and-learning-paths, personalized-learning, student-modeling, usability-research, cognitive-psychology, self-regulated-learning, student-experience]
 contributors: [editor]
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017

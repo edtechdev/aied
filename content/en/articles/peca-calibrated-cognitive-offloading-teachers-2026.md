@@ -25,7 +25,6 @@ ai_assist:
     role: drafting
     date: "2026-12-20"
     agent: hermes-agent
-connected_concepts: [educational-policy-ai, formative-assessment, generative-ai, human-in-the-loop-ai, metacognition, teacher-ai-competency, teacher-role, transfer-of-learning, trust-calibration]
 source_depth: full text
 verified: [citation, numbers]
 ---

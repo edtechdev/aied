@@ -28,7 +28,6 @@ ai_assist:
     role: drafting
     date: "2026-12-21"
     agent: hermes-agent
-connected_concepts: [academic-integrity, ai-avatars-and-synthetic-instructors, ai-literacy, assessment, cognitive-load-theory, critical-ai-literacy, equity-in-ai-education, generative-ai, governance, hallucination-risk, multilingual-learning, multimodal, tpack, universal-design-for-learning]
 source_depth: full text
 verified: [citation, numbers]
 ---

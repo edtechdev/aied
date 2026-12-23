@@ -27,7 +27,6 @@ ai_assist:
     role: drafting
     date: "2026-12-20"
     agent: hermes-agent
-connected_concepts: [career-development-and-readiness, ethics, generative-ai, higher-ed, inquiry-based-learning, problem-based-learning, project-based-learning, qualitative-research, teacher-ai-competency, teacher-education, tpack]
 source_depth: full text
 verified: [citation, numbers]
 ---

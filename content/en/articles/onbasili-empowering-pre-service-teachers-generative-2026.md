@@ -28,7 +28,6 @@ ai_assist:
     role: drafting
     date: "2026-12-21"
     agent: hermes-agent
-connected_concepts: [ai-literacy, ai-use-disclosure, eportfolio, generative-ai, multimodal, privacy, prompt-engineering, storytelling-in-education, teacher-ai-competency, tpack]
 source_depth: full text
 verified: [citation, numbers]
 ---

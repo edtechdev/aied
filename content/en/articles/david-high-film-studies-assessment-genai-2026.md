@@ -23,7 +23,6 @@ methods: [qualitative-research]
 foundations: [curriculum-design]
 pedagogy: [creativity, reflection, bloom-taxonomy]
 ethics: [ai-use-disclosure]
-connected_concepts: [academic-integrity, authentic-assessment, bloom-taxonomy, creativity, generative-ai, prompt-engineering, reflection, rubrics]
 contributors: [editor]
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017

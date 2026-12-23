@@ -26,7 +26,6 @@ ai_assist:
     role: drafting
     date: "2026-12-22"
     agent: hermes-agent
-connected_concepts: [ai-feedback-quality, assessment-validity, conversational-ai, feedback, generative-ai, hallucination-risk, llm, medical-education, meta-analysis-systematic-review, nursing-education, self-report-measures, simulation]
 source_depth: full text
 verified: [citation, numbers]
 ---

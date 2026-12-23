@@ -29,7 +29,6 @@ ai_assist:
     role: drafting
     date: "2026-12-21"
     agent: hermes-agent
-connected_concepts: [academic-integrity, adaptive-learning, ai-literacy, assessment, assessment-validity, automated-question-generation, educational-policy-ai, feedback, generative-ai, global-south, qualitative-research, samr-model, self-directed-learning, summative-assessment]
 source_depth: full text
 verified: [citation, numbers]
 ---

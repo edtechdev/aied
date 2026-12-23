@@ -28,7 +28,6 @@ ai_assist:
     role: drafting
     date: "2026-12-20"
     agent: hermes-agent
-connected_concepts: [benchmark, explainable-ai, hallucination-risk, human-ai-collaboration, knowledge-tracing, learning-gains, llm, metacognition, prompt-engineering, quantitative-research, rag, recommender-systems-and-learning-paths, scaffolding, simulation, student-modeling, trust-calibration]
 source_depth: full text
 verified: [citation, numbers]
 ---

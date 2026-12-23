@@ -25,7 +25,6 @@ ai_assist:
     role: drafting
     date: "2026-12-20"
     agent: hermes-agent
-connected_concepts: [adult-learning, ai-literacy, feedback, generative-ai, higher-ed, language-learning, prompt-engineering, reflection, scaffolding, teacher-ai-competency, teacher-education, tpack]
 source_depth: full text
 verified: [citation, numbers]
 ---

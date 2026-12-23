@@ -24,7 +24,6 @@ ai_assist:
     role: drafting
     date: "2026-12-21"
     agent: hermes-agent
-connected_concepts: [agency, constructivist, design-based-research, distributed-cognition, embodied-learning, generative-ai, human-ai-collaboration, learner-identity, qualitative-research, student-ai-interaction, theory-development-aied]
 source_depth: full text
 verified: [citation, numbers]
 ---

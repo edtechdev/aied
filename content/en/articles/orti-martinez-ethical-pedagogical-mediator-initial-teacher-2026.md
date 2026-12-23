@@ -28,7 +28,6 @@ ai_assist:
     role: drafting
     date: "2026-12-20"
     agent: hermes-agent
-connected_concepts: [ai-literacy, automation-bias, case-based-learning, collaborative-learning, critical-ai-literacy, critical-thinking, ethics, generative-ai, hallucination-risk, higher-ed, mixed-methods-research, prompt-engineering, reflection, scaffolding, self-report-measures, teacher-education, teacher-role]
 source_depth: full text
 verified: [citation, numbers]
 ---

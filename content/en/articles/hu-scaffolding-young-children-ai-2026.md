@@ -26,7 +26,6 @@ ai_assist:
     role: drafting
     date: "2026-12-20"
     agent: hermes-agent
-connected_concepts: [agency, ai-literacy, critical-thinking, early-childhood-elementary-ai-education, evaluative-judgment, pedagogy, primary-education, qualitative-research, scaffolding, teacher-ai-competency, teacher-role]
 source_depth: full text
 verified: [citation, numbers]
 ---

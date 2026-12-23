@@ -27,7 +27,6 @@ ai_assist:
     role: drafting
     date: "2026-12-21"
     agent: hermes-agent
-connected_concepts: [academic-integrity, cognitive-offloading, creativity, critical-thinking, generative-ai, human-ai-collaboration, mixed-methods-research, project-based-learning, prompt-engineering, rubrics, self-directed-learning]
 source_depth: full text
 verified: [citation, numbers]
 ---

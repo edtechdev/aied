@@ -29,7 +29,6 @@ ai_assist:
     role: drafting
     date: "2026-12-20"
     agent: hermes-agent
-connected_concepts: [adaptive-learning, ai-literacy, automated-assessment, cognitive-load-theory, explainable-ai, feedback, generative-ai, governance, hallucination-risk, intelligent-tutoring, machine-learning, mastery-learning, meta-analysis-systematic-review, privacy, professional-training, sensor-and-gaze-analytics, simulation, transfer-of-learning, virtual-and-augmented-reality]
 source_depth: full text
 verified: [citation, numbers]
 ---

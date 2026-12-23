@@ -27,7 +27,6 @@ ai_assist:
     role: drafting
     date: "2026-12-20"
     agent: hermes-agent
-connected_concepts: [ai-technologies, career-development-and-readiness, feedback, higher-ed, meta-analysis-systematic-review, quantitative-research, self-report-measures, social-emotional-learning, teacher-role]
 source_depth: full text
 verified: [citation, numbers]
 ---

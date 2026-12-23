@@ -25,7 +25,6 @@ ai_assist:
     role: drafting
     date: "2026-12-21"
     agent: hermes-agent
-connected_concepts: [cognitive-load-theory, generative-ai, motivation, online-teaching-and-learning, pedagogical-agent, prior-knowledge, quantitative-research, scaffolding, self-report-measures, socratic-method]
 source_depth: full text
 verified: [citation, numbers]
 ---

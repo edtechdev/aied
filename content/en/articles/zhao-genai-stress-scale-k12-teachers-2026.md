@@ -27,8 +27,6 @@ ai_assist:
     role: drafting
     date: "2026-11-21"
     agent: hermes-agent
-connected_concepts: [anxiety-and-stress, assessment, generative-ai, k-12, self-report-measures, well-being]
-connected_articles: []
 ---
 
 > **Synthesis:** Zhao, Li, Fang, and Long develop and initially validate a seven-dimension [[generative-ai|GenAI]] stress scale for [[k-12|K-12]] teachers, drawing on a transactional stress-appraisal definition in which GenAI stress is teachers' appraisal that GenAI-related demands exceed their resources or threaten valued goals. From an initial pool of 65 items covering eleven components, exploratory analysis on half of 612 ATS-affiliated pre-service and in-service teachers yielded 33 items in seven dimensions — [[privacy|Privacy Violation]], Job Replacement, Professional Development, [[ethics|Against Ethics]], Lack of Transparency, Technological Dependence, and Bias Behavior — with high internal consistency. Confirmatory analysis on the other half reproduced the structure only after eight post-hoc residual covariances were added, and two fit indices, one dimension's variance-extracted value, and four discriminant-validity comparisons failed their own thresholds. Reported stress sat slightly above the scale midpoint, with Lack of Transparency endorsed most strongly and Job Replacement least, though the authors decline to infer professional confidence from that ordering. The study is empirical but reports evidence as initial rather than as a validated instrument, and states plainly that diagnostic or evaluative use awaits independent replication.

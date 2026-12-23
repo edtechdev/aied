@@ -28,7 +28,6 @@ ai_assist:
     role: drafting
     date: "2026-12-21"
     agent: hermes-agent
-connected_concepts: [agency, cognitive-offloading, evaluative-judgment, feedback, generative-ai, governance, higher-ed, human-ai-collaboration, metacognition, mixed-methods-research, scaffolding, self-regulated-learning]
 source_depth: full text
 verified: [citation, numbers]
 ---

@@ -25,7 +25,6 @@ ai_assist:
     role: drafting
     date: "2026-12-20"
     agent: hermes-agent
-connected_concepts: [collaborative-learning, feedback, learning-analytics, meta-analysis-systematic-review, reflection, self-regulated-learning, teacher-role, visualization]
 source_depth: full text
 verified: [citation, numbers]
 ---

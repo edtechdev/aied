@@ -26,7 +26,6 @@ ai_assist:
     role: drafting
     date: "2026-12-21"
     agent: hermes-agent
-connected_concepts: [critiques-of-ai-in-education, educational-policy-ai, evaluative-judgment, expectancy-value-theory, feedback, governance, hallucination-risk, human-ai-collaboration, llm, rag, scaffolding, situated-learning, teacher-role]
 source_depth: full text
 verified: [citation, numbers]
 ---

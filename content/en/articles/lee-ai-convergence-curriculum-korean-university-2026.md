@@ -32,8 +32,6 @@ ai_assist:
     role: revision
     date: "2026-12-15"
     agent: hermes-agent
-connected_concepts: [curriculum-design, ai-literacy, educational-policy-ai, equity-in-ai-education, institutional-ai-infrastructure, change-management, generative-ai, self-report-measures]
-connected_articles: []
 ---
 
 > **Synthesis:** Lee, Ha, and Lee (2026) ask how a teaching-focused private [[higher-ed|university]] can move from isolated AI courses to systematic AI convergence education. At a mid-sized Korean university they combined four components: analysis of [[educational-policy-ai|national AI education policy]] and domestic and international cases, a complete census of courses across non-AI-specialist majors using a four-type typology, a needs survey of department heads and program chairs, and rapid prototyping of a staged curriculum framework reviewed by experts over two rounds. Explicitly AI-articulated courses accounted for only 1.5% of the curriculum, while 193 provisionally identified candidate courses (11.7%) sat in most of those majors yet were absent from curriculum documentation, learning outcomes, and progression pathways. Two-thirds of responding leaders endorsed the change while naming infrastructure and institutional support as the decisive conditions. The study presents a diagnosis and a design, not an evaluation: latent candidates require syllabus-level verification, and no learning, [[equity-in-ai-education|equity]], or enrollment effects were measured.

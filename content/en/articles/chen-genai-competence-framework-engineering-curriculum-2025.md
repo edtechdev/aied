@@ -21,7 +21,6 @@ technology: [generative-ai, llm, prompt-engineering]
 assessment: [assessment, academic-integrity]
 institutions: [regulation]
 ethics: [ethics, bias-mitigation, privacy]
-connected_concepts: [engineering-education, curriculum-design, ai-literacy, tpack, bloom-taxonomy, scaffolding, academic-integrity, ethics]
 contributors: [editor]
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017

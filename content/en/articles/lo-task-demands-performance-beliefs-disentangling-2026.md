@@ -28,7 +28,6 @@ ai_assist:
     role: revision
     date: "2026-12-21"
     agent: hermes-agent
-connected_concepts: [cognitive-load-theory, expectancy-value-theory, generative-ai, higher-ed, quantitative-research, self-report-measures, technology-acceptance-model, undergraduate-education]
 source_depth: full text
 verified: [citation, numbers]
 ---

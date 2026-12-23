@@ -26,7 +26,6 @@ ai_assist:
     role: drafting
     date: "2026-12-21"
     agent: hermes-agent
-connected_concepts: [anxiety-and-stress, digital-divide, explainable-ai, learning-analytics, machine-learning, personalized-learning, quantitative-research, recommender-systems-and-learning-paths, self-regulated-learning, student-engagement, well-being]
 source_depth: full text
 verified: [citation, numbers]
 ---

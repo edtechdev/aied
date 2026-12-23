@@ -24,7 +24,6 @@ foundations: [teacher-ai-competency, teacher-role, theories-and-frameworks]
 institutions: [educational-policy-ai, institutional-ai-infrastructure]
 ethics: [ai-misuse-learning-harm]
 assessment: [academic-integrity]
-connected_concepts: [self-determination-theory, motivation, teacher-ai-competency, professional-training, educational-policy-ai, teacher-role, academic-integrity]
 contributors: [editor]
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017

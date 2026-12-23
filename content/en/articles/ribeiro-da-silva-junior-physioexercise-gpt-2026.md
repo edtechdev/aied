@@ -27,7 +27,6 @@ ai_assist:
     role: drafting
     date: "2026-12-20"
     agent: hermes-agent
-connected_concepts: [assessment, bloom-taxonomy, feedback, generative-ai, hallucination-risk, higher-ed, learning-gains, longitudinal-research, motivation, problem-based-learning, secondary-education, self-report-measures, student-engagement, summative-assessment]
 source_depth: full text
 verified: [citation, numbers]
 ---

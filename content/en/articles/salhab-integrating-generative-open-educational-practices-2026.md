@@ -29,7 +29,6 @@ ai_assist:
     role: drafting
     date: "2026-12-21"
     agent: hermes-agent
-connected_concepts: [academic-integrity, ai-literacy, collaborative-learning, community-of-inquiry, digital-divide, equity-in-ai-education, generative-ai, governance, inclusive-learning, mixed-methods-research, open-education, personalized-learning, privacy, prompt-engineering, trust]
 source_depth: full text
 verified: [citation, numbers]
 ---

@@ -28,7 +28,6 @@ ai_assist:
     role: drafting
     date: "2026-12-21"
     agent: hermes-agent
-connected_concepts: [automated-assessment, benchmark, feedback, formative-assessment, generative-ai, governance, human-ai-collaboration, human-in-the-loop-ai, llm, mixed-methods-research, open-source, privacy, prompt-engineering, quantitative-research, rubrics, summative-assessment]
 source_depth: full text
 verified: [citation, numbers]
 ---

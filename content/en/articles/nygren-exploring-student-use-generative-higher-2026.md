@@ -29,7 +29,6 @@ ai_assist:
     role: drafting
     date: "2026-12-21"
     agent: hermes-agent
-connected_concepts: [academic-integrity, agency, ai-literacy, career-development-and-readiness, cognitive-offloading, critical-thinking, educational-policy-ai, generative-ai, hallucination-risk, higher-ed, institutional-ai-infrastructure, mixed-methods-research, quantitative-research, scaffolding, self-directed-learning, self-efficacy, trust]
 source_depth: full text
 verified: [citation, numbers]
 ---

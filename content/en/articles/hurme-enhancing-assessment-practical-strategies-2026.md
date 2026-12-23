@@ -29,7 +29,6 @@ ai_assist:
     role: drafting
     date: "2026-12-21"
     agent: hermes-agent
-connected_concepts: [academic-integrity, ai-literacy, assessment-validity, authentic-assessment, bloom-taxonomy, cognitive-load-theory, generative-ai, governance, mastery-learning, mixed-methods-research, privacy, prompt-engineering, quantitative-research, scaffolding, self-regulated-learning, summative-assessment]
 source_depth: full text
 verified: [citation, numbers]
 ---

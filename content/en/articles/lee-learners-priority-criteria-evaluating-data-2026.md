@@ -26,7 +26,6 @@ ai_assist:
     role: drafting
     date: "2026-12-21"
     agent: hermes-agent
-connected_concepts: [generative-ai, hallucination-risk, language-learning, quantitative-research, self-directed-learning, self-report-measures, technology-acceptance-model, usability-research]
 source_depth: full text
 verified: [citation, numbers]
 ---

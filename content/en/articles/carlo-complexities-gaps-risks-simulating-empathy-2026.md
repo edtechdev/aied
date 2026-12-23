@@ -26,7 +26,6 @@ ai_assist:
     role: drafting
     date: "2026-12-21"
     agent: hermes-agent
-connected_concepts: [conversational-ai, developmental-psychology, empathy, equity-in-ai-education, ethics, generative-ai, human-ai-collaboration, llm, simulation, social-emotional-learning, well-being]
 source_depth: full text
 verified: [citation, numbers]
 ---

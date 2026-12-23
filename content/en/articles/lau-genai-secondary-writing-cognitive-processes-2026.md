@@ -23,7 +23,6 @@ methods: [mixed-methods-research, quantitative-research, qualitative-research]
 foundations: [cognitive-offloading, theories-and-frameworks]
 pedagogy: [scaffolding, self-regulated-learning, motivation, self-efficacy]
 ethics: [multilingual-learning, differential-effects-across-learner-groups]
-connected_concepts: [writing-education, cognitive-offloading, scaffolding, self-regulated-learning, feedback, student-ai-interaction, secondary-education, differential-effects-across-learner-groups]
 contributors: [editor]
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017

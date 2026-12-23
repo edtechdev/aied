@@ -26,7 +26,6 @@ ai_assist:
     role: drafting
     date: "2026-12-21"
     agent: hermes-agent
-connected_concepts: [ai-assisted-educational-research, assessment-validity, educational-measurement, educational-nlp, generative-ai, learning-analytics, llm, metacognition, prompt-engineering, qualitative-research, quantitative-research, self-regulated-learning]
 source_depth: full text
 verified: [citation, numbers]
 ---

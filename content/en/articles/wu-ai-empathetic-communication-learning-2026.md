@@ -25,7 +25,6 @@ ai_assist:
     role: drafting
     date: "2026-12-20"
     agent: hermes-agent
-connected_concepts: [affective-computing, cs-education, empathy, feedback, generative-ai, learning-gains, motivation, student-engagement, teacher-role, undergraduate-education]
 source_depth: full text
 verified: [citation, numbers]
 ---

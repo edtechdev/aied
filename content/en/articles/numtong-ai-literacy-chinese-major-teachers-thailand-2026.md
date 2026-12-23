@@ -27,7 +27,6 @@ ai_assist:
     role: drafting
     date: "2026-12-20"
     agent: hermes-agent
-connected_concepts: [ai-literacy, assessment, generative-ai, governance, higher-ed, learning-analytics, learning-design, multimodal, pedagogy, qualitative-research, scaffolding, self-directed-learning, self-report-measures, teacher-role, tpack]
 source_depth: full text
 verified: [citation, numbers]
 ---

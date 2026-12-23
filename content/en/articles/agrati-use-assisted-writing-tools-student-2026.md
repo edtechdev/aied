@@ -27,7 +27,6 @@ ai_assist:
     role: drafting
     date: "2026-12-21"
     agent: hermes-agent
-connected_concepts: [ai-literacy, cognitive-offloading, critical-thinking, feedback, formative-assessment, generative-ai, mixed-methods-research, motivation, quantitative-research, self-assessment, self-regulated-learning, student-engagement, teacher-ai-competency, teacher-education]
 source_depth: full text
 verified: [citation, numbers]
 ---

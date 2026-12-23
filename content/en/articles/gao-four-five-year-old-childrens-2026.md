@@ -27,7 +27,6 @@ ai_assist:
     role: drafting
     date: "2026-12-21"
     agent: hermes-agent
-connected_concepts: [ai-literacy, ai-literacy-development, conversational-ai, early-childhood-elementary-ai-education, generative-ai, human-in-the-loop-ai, qualitative-research, scaffolding, speech-and-voice-technologies, student-ai-interaction, teacher-role, trust-calibration]
 source_depth: full text
 verified: [citation, numbers]
 ---

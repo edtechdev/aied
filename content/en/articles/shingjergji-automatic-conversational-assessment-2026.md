@@ -22,7 +22,6 @@ assessment: [automated-assessment, formative-assessment, summative-assessment, a
 methods: [mixed-methods-research, qualitative-research, quantitative-research]
 pedagogy: [retrieval-spacing-interleaving, bloom-taxonomy, student-engagement, student-experience]
 ethics: [trust, privacy, hallucination-risk]
-connected_concepts: [conversational-ai, automated-assessment, formative-assessment, summative-assessment, assessment-validity, feedback-literacy, academic-integrity, retrieval-spacing-interleaving]
 contributors: [editor]
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017

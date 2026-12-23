@@ -29,7 +29,6 @@ ai_assist:
     role: drafting
     date: "2026-12-21"
     agent: hermes-agent
-connected_concepts: [agency, ai-literacy, digital-divide, educational-policy-ai, english-education, equity-in-ai-education, generative-ai, higher-ed, language-learning, quantitative-research, scaffolding, self-efficacy, sociocultural-learning]
 source_depth: full text
 verified: [citation, numbers]
 ---

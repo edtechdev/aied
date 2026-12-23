@@ -27,7 +27,6 @@ ai_assist:
     role: drafting
     date: "2026-12-21"
     agent: hermes-agent
-connected_concepts: [adaptive-learning, ai-literacy, automated-question-generation, bloom-taxonomy, cognitive-offloading, collaborative-learning, formative-assessment, generative-ai, learning-analytics, metacognition, peer-assessment, personalized-learning, quantitative-research, reflection, retrieval-spacing-interleaving, self-assessment, self-regulated-learning]
 source_depth: full text
 verified: [citation, numbers]
 ---

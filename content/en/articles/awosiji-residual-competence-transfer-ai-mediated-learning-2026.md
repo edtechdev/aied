@@ -25,8 +25,6 @@ source_url: "https://doi.org/10.5281/zenodo.24659191"
 source_depth: full text
 confidence: low
 contributors: [editor]
-connected_concepts: [transfer-of-learning, scaffolding, cognitive-offloading, metacognition, learning-gains, assessment-validity, global-south]
-connected_articles: [ai-dialogue-overreliance-cognitive-review-2024, ai-induced-deskilling-medicine-review-2025]
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
     role: drafting

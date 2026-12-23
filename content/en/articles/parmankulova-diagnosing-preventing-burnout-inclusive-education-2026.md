@@ -27,7 +27,6 @@ ai_assist:
     role: drafting
     date: "2026-12-20"
     agent: hermes-agent
-connected_concepts: [conversational-ai, higher-ed, inclusive-learning, learning-analytics, privacy, professional-training, secondary-education, self-regulated-learning, self-report-measures, special-education, teacher-education, well-being]
 source_depth: full text
 verified: [citation, numbers]
 ---

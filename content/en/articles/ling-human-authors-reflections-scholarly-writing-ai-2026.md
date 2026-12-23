@@ -22,7 +22,6 @@ pedagogy: [reflection]
 foundations: [ai-literacy, human-ai-collaboration, critical-thinking]
 ethics: [ai-use-disclosure]
 assessment: [academic-integrity]
-connected_concepts: [generative-ai, human-ai-collaboration, ai-literacy, prompt-engineering, ai-use-disclosure, academic-integrity, critical-thinking, reflection]
 contributors: [editor]
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017

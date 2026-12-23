@@ -22,7 +22,6 @@ assessment: [formative-assessment, oral-assessment, rubrics, learning-gains]
 methods: [mixed-methods-research, quantitative-research, qualitative-research, longitudinal-research]
 foundations: [critical-thinking, agency]
 ethics: [culturally-relevant-pedagogy, multilingual-learning]
-connected_concepts: [formative-assessment, scaffolding, critical-thinking, transfer-of-learning, cognitive-offloading, human-in-the-loop-ai, metacognition, oral-assessment]
 contributors: [editor]
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017

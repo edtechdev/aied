@@ -28,7 +28,6 @@ ai_assist:
     role: drafting
     date: "2026-12-21"
     agent: hermes-agent
-connected_concepts: [academic-integrity, ai-literacy, assessment-validity, educational-policy-ai, equity-in-ai-education, generative-ai, hallucination-risk, privacy, process-oriented-assessment, prompt-engineering, rubrics, scaffolding, socratic-method]
 source_depth: full text
 verified: [citation, numbers]
 ---

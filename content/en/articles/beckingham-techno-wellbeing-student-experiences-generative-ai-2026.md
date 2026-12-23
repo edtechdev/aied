@@ -20,7 +20,6 @@ assessment: [assessment, ai-detection, academic-integrity]
 methods: [qualitative-research]
 foundations: [theories-and-frameworks, ai-literacy]
 ethics: [trust, ai-misuse-learning-harm, sustainability]
-connected_concepts: [well-being, belonging, student-experience, academic-integrity, deskilling, help-seeking, self-efficacy, ai-literacy]
 contributors: [editor]
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017

@@ -26,7 +26,6 @@ ai_assist:
     role: drafting
     date: "2026-12-21"
     agent: hermes-agent
-connected_concepts: [adaptive-learning, affective-computing, bias-mitigation, cognitive-load-theory, community-of-inquiry, educational-nlp, explainable-ai, learning-analytics, multimodal, privacy, self-regulated-learning, sensor-and-gaze-analytics, student-engagement]
 source_depth: full text
 verified: [citation, numbers]
 ---

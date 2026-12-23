@@ -24,7 +24,6 @@ ai_assist:
     role: drafting
     date: "2026-12-20"
     agent: hermes-agent
-connected_concepts: [adaptive-learning, cognitive-load-theory, feedback, game-based-learning, higher-ed, icap-framework, learners, llm, metacognition, motivation, reflection, regulation, self-assessment, self-regulated-learning, transfer-of-learning]
 source_depth: full text
 verified: [citation, numbers]
 ---

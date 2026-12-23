@@ -23,7 +23,6 @@ ai_assist:
     role: drafting
     date: "2026-12-20"
     agent: hermes-agent
-connected_concepts: [adaptive-learning, ai-technologies, cognitive-load-theory, english-education, language-learning, meta-analysis-systematic-review, primary-education, teacher-role]
 source_depth: full text
 verified: [citation, numbers]
 ---

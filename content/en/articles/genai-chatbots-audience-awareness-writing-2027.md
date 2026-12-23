@@ -15,8 +15,6 @@ pedagogy: [scaffolding, self-efficacy, transfer-of-learning, retrieval-spacing-i
 assessment: [rubrics, feedback, learning-gains, self-report-measures]
 methods: [quantitative-research]
 foundations: [interpreting-and-applying-aied-research]
-connected_concepts: [generative-ai, scaffolding, self-efficacy, transfer-of-learning, retrieval-spacing-interleaving, feedback]
-connected_articles: [ai-writing-support-stage-ownership-2026, genai-writing-performance-meta-analysis-2026, ai-feedback-critical-thinking-writing-2026]
 contributors: [editor]
 source_depth: full text
 ai_assist:

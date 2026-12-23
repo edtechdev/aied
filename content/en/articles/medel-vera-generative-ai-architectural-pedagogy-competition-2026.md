@@ -22,7 +22,6 @@ assessment: [rubrics]
 methods: [qualitative-research]
 foundations: [ai-literacy, agency]
 ethics: [ethics]
-connected_concepts: [design-education, creativity, generative-ai, prompt-engineering, agency, scaffolding, collaborative-learning, reflection]
 contributors: [editor]
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017

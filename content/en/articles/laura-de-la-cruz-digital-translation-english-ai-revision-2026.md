@@ -25,7 +25,6 @@ ai_assist:
     role: drafting
     date: "2026-12-20"
     agent: hermes-agent
-connected_concepts: [academic-integrity, assessment, higher-ed, language-learning, pedagogy, writing-education]
 source_depth: full text
 verified: [citation, numbers]
 pedagogy: [self-regulated-learning]

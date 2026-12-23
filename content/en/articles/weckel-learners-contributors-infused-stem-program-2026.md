@@ -27,7 +27,6 @@ ai_assist:
     role: drafting
     date: "2026-12-20"
     agent: hermes-agent
-connected_concepts: [ai-literacy, belonging, career-development-and-readiness, equity-in-ai-education, generative-ai, inquiry-based-learning, k-12, learner-identity, machine-learning, mixed-methods-research, self-efficacy, situated-learning, stem-education]
 source_depth: full text
 verified: [citation, numbers]
 ---

@@ -28,7 +28,6 @@ ai_assist:
     role: drafting
     date: "2026-12-21"
     agent: hermes-agent
-connected_concepts: [accessibility, adaptive-learning, affective-tutoring, agentic-ai, bias-mitigation, cognitive-load-theory, digital-divide, equity-in-ai-education, governance, inclusive-learning, meta-analysis-systematic-review, neurodiversity, privacy, scaffolding, self-efficacy, self-regulated-learning, universal-design-for-learning, virtual-and-augmented-reality]
 source_depth: full text
 verified: [citation, numbers]
 ---

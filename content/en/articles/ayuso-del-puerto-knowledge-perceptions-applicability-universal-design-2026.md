@@ -27,7 +27,6 @@ ai_assist:
     role: drafting
     date: "2026-12-20"
     agent: hermes-agent
-connected_concepts: [accessibility, ai-literacy, digital-divide, equity-in-ai-education, higher-ed, inclusive-learning, personalized-learning, qualitative-research, quantitative-research, self-efficacy, self-report-measures, teacher-education, universal-design-for-learning]
 source_depth: full text
 verified: [citation, numbers]
 ---

@@ -29,7 +29,6 @@ ai_assist:
     role: drafting
     date: "2026-12-21"
     agent: hermes-agent
-connected_concepts: [academic-integrity, ai-literacy, authentic-assessment, change-management, digital-divide, generative-ai, governance, institutional-ai-infrastructure, oral-assessment, privacy, professional-training, qualitative-research, technology-acceptance-model]
 source_depth: full text
 verified: [citation, numbers]
 ---

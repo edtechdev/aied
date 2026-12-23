@@ -27,7 +27,6 @@ ai_assist:
     role: drafting
     date: "2026-12-20"
     agent: hermes-agent
-connected_concepts: [adaptive-learning, cognitive-load-theory, educational-robotics, embodied-learning, formative-assessment, inclusive-learning, mixed-methods-research, scaffolding, secondary-education]
 source_depth: full text
 verified: [citation, numbers]
 ---

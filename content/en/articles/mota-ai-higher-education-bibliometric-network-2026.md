@@ -28,7 +28,6 @@ ai_assist:
     role: drafting
     date: "2026-12-22"
     agent: hermes-agent
-connected_concepts: [academic-integrity, ai-literacy, critiques-of-ai-in-education, educational-policy-ai, ethics, generative-ai, learning-analytics, llm, network-analysis, nursing-education, quantitative-research, technology-acceptance-model]
 source_depth: full text
 verified: [citation, numbers]
 ---

@@ -27,7 +27,6 @@ ai_assist:
     role: drafting
     date: "2026-12-21"
     agent: hermes-agent
-connected_concepts: [active-learning, agency, cognitive-offloading, creativity, generative-ai, group-work, human-ai-collaboration, motivation, quantitative-research, self-report-measures, storytelling-in-education]
 source_depth: full text
 verified: [citation, numbers]
 ---

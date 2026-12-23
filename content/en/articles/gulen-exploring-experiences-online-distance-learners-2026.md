@@ -26,7 +26,6 @@ ai_assist:
     role: drafting
     date: "2026-12-21"
     agent: hermes-agent
-connected_concepts: [accessibility, assistive-technology, cognitive-load-theory, generative-ai, online-teaching-and-learning, qualitative-research, self-efficacy, self-regulated-learning, speech-and-voice-technologies, student-engagement, student-experience, universal-design-for-learning]
 source_depth: full text
 verified: [citation, numbers]
 ---

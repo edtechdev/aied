@@ -25,7 +25,6 @@ ai_assist:
     role: drafting
     date: "2026-12-20"
     agent: hermes-agent
-connected_concepts: [accessibility, bias-mitigation, ethics, explainable-ai, higher-ed, inclusive-learning, privacy, special-education, trust]
 source_depth: full text
 verified: [citation, numbers]
 ---

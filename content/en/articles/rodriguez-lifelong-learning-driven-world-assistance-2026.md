@@ -29,7 +29,6 @@ ai_assist:
     role: drafting
     date: "2026-12-20"
     agent: hermes-agent
-connected_concepts: [adaptive-learning, agency, automated-assessment, critical-ai-literacy, critiques-of-ai-in-education, digital-divide, educational-policy-ai, equity-in-ai-education, generative-ai, human-in-the-loop-ai, learning-analytics, lifelong-learning, meta-analysis-systematic-review, personalized-learning, scaffolding, self-directed-learning, self-regulated-learning, theories-and-frameworks]
 source_depth: full text
 verified: [citation, numbers]
 ---

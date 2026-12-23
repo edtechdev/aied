@@ -25,7 +25,6 @@ ai_assist:
     role: drafting
     date: "2026-12-21"
     agent: hermes-agent
-connected_concepts: [ai-literacy, computational-thinking, creativity, design-thinking, embodied-learning, experiential-learning, formative-assessment, generative-ai, human-ai-collaboration, k-12, metacognition, reflection, scaffolding, self-regulated-learning]
 source_depth: full text
 verified: [citation, numbers]
 ---

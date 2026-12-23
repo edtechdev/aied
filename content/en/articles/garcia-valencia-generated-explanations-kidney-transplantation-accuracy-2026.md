@@ -26,7 +26,6 @@ ai_assist:
     role: drafting
     date: "2026-12-21"
     agent: hermes-agent
-connected_concepts: [accessibility, equity-in-ai-education, generative-ai, governance, llm, medical-education, prompt-engineering, quantitative-research, trust]
 source_depth: full text
 verified: [citation, numbers]
 ---

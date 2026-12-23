@@ -27,7 +27,6 @@ ai_assist:
     role: drafting
     date: "2026-12-21"
     agent: hermes-agent
-connected_concepts: [cognitive-load-theory, creative-writing, feedback, generative-ai, human-ai-collaboration, mixed-methods-research, motivation, scaffolding, self-efficacy, self-regulated-learning, student-engagement]
 source_depth: full text
 verified: [citation, numbers]
 ---

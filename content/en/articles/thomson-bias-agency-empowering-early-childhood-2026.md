@@ -26,7 +26,6 @@ ai_assist:
     role: drafting
     date: "2026-12-21"
     agent: hermes-agent
-connected_concepts: [bias-mitigation, critical-ai-literacy, critical-pedagogy, early-childhood-elementary-ai-education, equity-in-ai-education, generative-ai, inclusive-learning, prompt-engineering, reflection]
 source_depth: full text
 verified: [citation, numbers]
 ---

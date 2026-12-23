@@ -26,7 +26,6 @@ ai_assist:
     role: drafting
     date: "2026-12-22"
     agent: hermes-agent
-connected_concepts: [agency, civic-and-political-education, critical-ai-literacy, critical-pedagogy, critical-thinking, digital-divide, equity-in-ai-education, generative-ai, global-south, philosophy-of-ai-in-education]
 source_depth: full text
 verified: [citation, numbers]
 ---

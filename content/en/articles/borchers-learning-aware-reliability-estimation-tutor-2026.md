@@ -26,7 +26,6 @@ ai_assist:
     role: drafting
     date: "2026-12-21"
     agent: hermes-agent
-connected_concepts: [assessment-validity, automated-assessment, formative-assessment, item-response-theory, knowledge-tracing, learning-analytics, llm, open-source, professional-training, quantitative-research]
 source_depth: full text
 verified: [citation, numbers]
 ---

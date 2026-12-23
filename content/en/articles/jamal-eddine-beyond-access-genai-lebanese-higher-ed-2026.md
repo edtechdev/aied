@@ -28,7 +28,6 @@ ai_assist:
     role: drafting
     date: "2026-12-20"
     agent: hermes-agent
-connected_concepts: [digital-divide, engineering-education, equity-in-ai-education, evaluative-judgment, generative-ai, higher-ed, institutional-ai-infrastructure, self-efficacy, student-support-and-success, technology-acceptance-model]
 source_depth: full text
 verified: [citation, numbers]
 ---

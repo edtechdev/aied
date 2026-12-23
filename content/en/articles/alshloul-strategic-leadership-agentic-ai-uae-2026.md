@@ -25,7 +25,6 @@ ai_assist:
     role: drafting
     date: "2026-12-20"
     agent: hermes-agent
-connected_concepts: [agentic-ai, educational-policy-ai, governance, guardrails, higher-ed, pedagogy]
 source_depth: full text
 verified: [citation, numbers]
 ---

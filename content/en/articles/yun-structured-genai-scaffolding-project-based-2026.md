@@ -27,7 +27,6 @@ ai_assist:
     role: drafting
     date: "2026-12-20"
     agent: hermes-agent
-connected_concepts: [assessment, design-based-research, design-thinking, generative-ai, group-work, human-ai-collaboration, learning-design, project-based-learning, rubrics, scaffolding, teacher-role]
 source_depth: full text
 verified: [citation, numbers]
 ---

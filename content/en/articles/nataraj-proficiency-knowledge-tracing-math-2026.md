@@ -26,7 +26,6 @@ ai_assist:
     role: drafting
     date: "2026-12-20"
     agent: hermes-agent
-connected_concepts: [adaptive-learning, cognitive-diagnosis, knowledge-tracing, learning-analytics, llm, mastery-learning, math-education, primary-education]
 source_depth: full text
 verified: [citation, numbers]
 ---

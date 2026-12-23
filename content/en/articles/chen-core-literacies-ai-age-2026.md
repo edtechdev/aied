@@ -26,7 +26,6 @@ ai_assist:
     role: drafting
     date: "2026-12-22"
     agent: hermes-agent
-connected_concepts: [assessment, assessment-validity, bloom-taxonomy, civic-and-political-education, curriculum-design, evaluative-judgment, generative-ai, information-and-media-literacy, scaffolding, self-regulated-learning, transfer-of-learning]
 source_depth: full text
 verified: [citation, numbers]
 ---

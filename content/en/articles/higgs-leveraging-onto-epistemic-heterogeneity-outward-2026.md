@@ -28,7 +28,6 @@ ai_assist:
     role: drafting
     date: "2026-12-21"
     agent: hermes-agent
-connected_concepts: [agency, ai-technologies, collaborative-learning, critical-ai-literacy, design-based-research, english-education, equity-in-ai-education, inquiry-based-learning, privacy, qualitative-research, reflection, self-report-measures, sociocultural-learning, socratic-method]
 source_depth: full text
 verified: [citation, numbers]
 ---

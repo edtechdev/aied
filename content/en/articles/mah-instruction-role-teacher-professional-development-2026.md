@@ -28,7 +28,6 @@ ai_assist:
     role: drafting
     date: "2026-12-21"
     agent: hermes-agent
-connected_concepts: [ai-literacy, assessment, educational-policy-ai, generative-ai, k-12, mixed-methods-research, qualitative-research, self-report-measures, teacher-ai-competency, teacher-education, tpack]
 source_depth: full text
 verified: [citation, numbers]
 ---

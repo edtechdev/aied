@@ -27,7 +27,6 @@ ai_assist:
     role: drafting
     date: "2026-12-21"
     agent: hermes-agent
-connected_concepts: [game-based-learning, motivation, privacy, quantitative-research, self-efficacy, self-report-measures, teacher-education, technology-acceptance-model]
 source_depth: full text
 verified: [citation, numbers]
 ---

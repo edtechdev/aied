@@ -25,7 +25,6 @@ ai_assist:
     role: drafting
     date: "2026-12-21"
     agent: hermes-agent
-connected_concepts: [assessment-validity, design-based-research, educational-measurement, formative-assessment, llm, mixed-methods-research, prompt-engineering, reading-education, rubrics, self-assessment, teacher-ai-competency]
 source_depth: full text
 verified: [citation, numbers]
 ---

@@ -29,7 +29,6 @@ ai_assist:
     role: drafting
     date: "2026-12-20"
     agent: hermes-agent
-connected_concepts: [academic-integrity, agency, ai-literacy, ethics, generative-ai, governance, higher-ed, mixed-methods-research, neurodiversity, privacy, self-regulated-learning, teacher-education, tpack, undergraduate-education]
 source_depth: full text
 verified: [citation, numbers]
 ---

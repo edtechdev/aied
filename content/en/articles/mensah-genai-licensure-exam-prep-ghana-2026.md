@@ -29,7 +29,6 @@ ai_assist:
     role: drafting
     date: "2026-12-20"
     agent: hermes-agent
-connected_concepts: [academic-integrity, activity-theory-aied, cognitive-offloading, educational-policy-ai, evaluative-judgment, generative-ai, higher-ed, qualitative-research, self-regulated-learning, summative-assessment, trust]
 source_depth: full text
 verified: [citation, numbers]
 ---

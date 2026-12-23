@@ -26,7 +26,6 @@ ai_assist:
     role: drafting
     date: "2026-12-21"
     agent: hermes-agent
-connected_concepts: [assessment, behaviorism, embodied-learning, generative-ai, learning-theories, philosophy-of-ai-in-education, science-education, sociocultural-learning, theory-development-aied, transfer-of-learning]
 source_depth: full text
 verified: [citation, numbers]
 ---

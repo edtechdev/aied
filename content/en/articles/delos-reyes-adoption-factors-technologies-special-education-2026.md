@@ -27,7 +27,6 @@ ai_assist:
     role: drafting
     date: "2026-12-20"
     agent: hermes-agent
-connected_concepts: [accessibility, adaptive-learning, affective-computing, assistive-technology, mixed-methods-research, neurodiversity, parents-and-families, quantitative-research, special-education, speech-and-voice-technologies, student-engagement, technology-acceptance-model, theories-and-frameworks]
 source_depth: full text
 verified: [citation, numbers]
 ---

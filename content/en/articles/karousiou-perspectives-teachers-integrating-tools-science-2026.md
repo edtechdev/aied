@@ -28,7 +28,6 @@ ai_assist:
     role: drafting
     date: "2026-12-21"
     agent: hermes-agent
-connected_concepts: [critical-thinking, generative-ai, inquiry-based-learning, institutional-ai-infrastructure, mixed-methods-research, personalized-learning, privacy, professional-training, teacher-ai-competency, teacher-role]
 source_depth: full text
 verified: [citation, numbers]
 ---

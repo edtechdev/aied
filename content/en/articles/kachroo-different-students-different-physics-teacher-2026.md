@@ -24,7 +24,6 @@ ai_assist:
     role: drafting
     date: "2026-12-21"
     agent: hermes-agent
-connected_concepts: [benchmark, educational-measurement, generative-ai, machine-learning, quantitative-research]
 source_depth: full text
 verified: [citation, numbers]
 ---

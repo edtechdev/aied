@@ -25,7 +25,6 @@ ai_assist:
     role: drafting
     date: "2026-12-21"
     agent: hermes-agent
-connected_concepts: [assessment-validity, cognitive-load-theory, educational-measurement, learning-sciences, machine-learning, quantitative-research, reading-education, sensor-and-gaze-analytics, special-education]
 source_depth: full text
 verified: [citation, numbers]
 ---

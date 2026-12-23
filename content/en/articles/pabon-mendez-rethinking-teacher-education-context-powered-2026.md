@@ -28,7 +28,6 @@ ai_assist:
     role: drafting
     date: "2026-12-21"
     agent: hermes-agent
-connected_concepts: [ai-literacy, digital-divide, educational-policy-ai, empathy, explainable-ai, governance, human-in-the-loop-ai, inclusive-learning, learning-analytics, meta-analysis-systematic-review, personalized-learning, privacy, simulation, social-emotional-learning, teacher-ai-competency, teacher-education, teacher-role, well-being]
 source_depth: full text
 verified: [citation, numbers]
 ---

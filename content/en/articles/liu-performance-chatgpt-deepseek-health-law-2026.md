@@ -26,7 +26,6 @@ ai_assist:
     role: drafting
     date: "2026-12-21"
     agent: hermes-agent
-connected_concepts: [assessment, benchmark, curriculum-design, generative-ai, hallucination-risk, legal-education, llm, medical-education, multilingual-learning, open-source, professional-training, quantitative-research, rag]
 source_depth: full text
 verified: [citation, numbers]
 ---

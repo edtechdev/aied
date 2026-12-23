@@ -26,7 +26,6 @@ ai_assist:
     role: drafting
     date: "2026-12-21"
     agent: hermes-agent
-connected_concepts: [agency, generative-ai, math-education, metacognition, quantitative-research, reflection, self-directed-learning, self-efficacy, teacher-education, tpack]
 source_depth: full text
 verified: [citation, numbers]
 ---

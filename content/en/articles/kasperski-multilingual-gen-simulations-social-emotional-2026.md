@@ -27,7 +27,6 @@ ai_assist:
     role: drafting
     date: "2026-12-20"
     agent: hermes-agent
-connected_concepts: [desirable-difficulties, experiential-learning, generative-ai, human-ai-collaboration, multilingual-learning, prompt-engineering, qualitative-research, simulation, social-emotional-learning, teacher-education]
 source_depth: full text
 verified: [citation, numbers]
 ---

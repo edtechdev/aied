@@ -26,7 +26,6 @@ ai_assist:
     role: drafting
     date: "2026-12-21"
     agent: hermes-agent
-connected_concepts: [agency, ai-literacy, generative-ai, professional-training, qualitative-research, self-efficacy, teacher-education, teacher-role, tpack, well-being]
 source_depth: full text
 verified: [citation, numbers]
 ---

@@ -21,7 +21,6 @@ pedagogy: [project-based-learning, active-learning]
 methods: [quantitative-research, qualitative-research]
 foundations: [agentic-ai, cognitive-offloading, ai-literacy, curriculum-design, human-ai-collaboration]
 ethics: [automation-bias, hallucination-risk]
-connected_concepts: [cs-education, engineering-education, agentic-ai, human-in-the-loop-ai, prompt-engineering, cognitive-offloading, automation-bias, project-based-learning]
 contributors: [editor]
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017

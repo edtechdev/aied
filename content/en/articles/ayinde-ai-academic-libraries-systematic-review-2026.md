@@ -25,7 +25,6 @@ ai_assist:
     role: revision
     date: "2026-12-15"
     agent: hermes-agent
-connected_concepts: [libraries, information-and-media-literacy, librarians, ai-literacy, generative-ai, governance]
 ---
 
 > **Synthesis:** Ayinde, Ebiefung, and Oladokun review 29 studies published over a five-year window to ask what academic libraries actually do with [[generative-ai|AI]], what stops them, and what should be studied next. The practices sort into six dimensions — technical services, reference and information services, administrative and circulation services, collection development, [[information-and-media-literacy|information literacy and user education]], and professional development — and reference is the center of gravity: AI for directional and ready-reference questions appears in 34.48% of the reviewed studies. The barriers are organizational more than technical. Funding is named in 48.28% of studies and technical skill and data-quality gaps in 58.62%, while fear of job loss appears in only about one in seven. The authors read the pattern as a field automating transactional work first and leaving judgment work human, and they call for user-driven research rather than more pilot descriptions.

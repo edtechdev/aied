@@ -15,8 +15,6 @@ pedagogy: [worked-examples, transfer-of-learning, prior-knowledge, scaffolding]
 assessment: [evaluative-judgment, assessment-validity, rubrics, learning-gains]
 methods: [quantitative-research]
 foundations: [critical-ai-literacy, ai-literacy]
-connected_concepts: [critical-ai-literacy, ai-literacy, transfer-of-learning, worked-examples, assessment-validity, evaluative-judgment]
-connected_articles: [joung-math-error-genai-literacy-2026, hahn-ai-worked-examples-physics-undergraduate-2026, generative-ai-guardrails-harm-learning]
 contributors: [editor]
 source_depth: full text
 ai_assist:

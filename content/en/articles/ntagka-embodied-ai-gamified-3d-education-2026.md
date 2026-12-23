@@ -27,7 +27,6 @@ ai_assist:
     role: drafting
     date: "2026-12-22"
     agent: hermes-agent
-connected_concepts: [conversational-ai, game-based-learning, generative-ai, intelligent-tutoring, learning-gains, pedagogical-agent, privacy, quantitative-research, rct, scaffolding, self-report-measures, virtual-and-augmented-reality]
 source_depth: full text
 verified: [citation, numbers]
 ---

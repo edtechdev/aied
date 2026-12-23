@@ -27,7 +27,6 @@ ai_assist:
     role: drafting
     date: "2026-12-20"
     agent: hermes-agent
-connected_concepts: [agency, assessment, creativity, game-based-learning, generative-ai, higher-ed, human-ai-collaboration, mixed-methods-research, process-oriented-assessment, prompt-engineering, scaffolding, self-assessment, storytelling-in-education, undergraduate-education]
 source_depth: full text
 verified: [citation, numbers]
 ---

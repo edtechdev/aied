@@ -28,7 +28,6 @@ ai_assist:
     role: drafting
     date: "2026-12-21"
     agent: hermes-agent
-connected_concepts: [ai-literacy, cognitive-offloading, conversational-ai, developmental-psychology, early-childhood-elementary-ai-education, educational-policy-ai, ethics, generative-ai, governance, hallucination-risk, parents-and-families, privacy, qualitative-research, regulation, scaffolding]
 source_depth: full text
 verified: [citation, numbers]
 ---

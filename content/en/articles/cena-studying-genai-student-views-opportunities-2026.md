@@ -29,7 +29,6 @@ ai_assist:
     role: drafting
     date: "2026-12-21"
     agent: hermes-agent
-connected_concepts: [academic-integrity, ai-literacy, cognitive-surrender, critical-thinking, digital-divide, educational-policy-ai, equity-in-ai-education, evaluative-judgment, feedback, generative-ai, group-work, qualitative-research, scaffolding]
 source_depth: full text
 verified: [citation, numbers]
 ---

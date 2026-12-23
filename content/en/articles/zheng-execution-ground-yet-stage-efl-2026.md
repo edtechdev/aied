@@ -28,7 +28,6 @@ ai_assist:
     role: drafting
     date: "2026-12-20"
     agent: hermes-agent
-connected_concepts: [ai-feedback-quality, educational-policy-ai, feedback, generative-ai, higher-ed, human-in-the-loop-ai, language-learning, learning-analytics, motivation, qualitative-research, self-efficacy, teacher-ai-competency, teacher-education]
 source_depth: full text
 verified: [citation, numbers]
 ---

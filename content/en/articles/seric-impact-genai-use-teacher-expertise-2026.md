@@ -27,7 +27,6 @@ ai_assist:
     role: drafting
     date: "2026-12-21"
     agent: hermes-agent
-connected_concepts: [critiques-of-ai-in-education, generative-ai, limitations-in-aied-research, quantitative-research, self-efficacy, teacher-ai-competency, teacher-role, tpack, trust]
 source_depth: full text
 verified: [citation, numbers]
 ---

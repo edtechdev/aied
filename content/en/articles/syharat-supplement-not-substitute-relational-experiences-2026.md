@@ -27,7 +27,6 @@ ai_assist:
     role: drafting
     date: "2026-12-21"
     agent: hermes-agent
-connected_concepts: [ai-literacy, assistive-technology, executive-function, generative-ai, help-seeking, mindset, neurodiversity, privacy, prompt-engineering, qualitative-research, self-regulated-learning, stem-education, technology-acceptance-model, trust]
 source_depth: full text
 verified: [citation, numbers]
 ---

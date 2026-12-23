@@ -26,7 +26,6 @@ ai_assist:
     role: drafting
     date: "2026-12-21"
     agent: hermes-agent
-connected_concepts: [ai-literacy, ai-technologies, anxiety-and-stress, critical-ai-literacy, language-learning, quantitative-research, self-efficacy, student-engagement, technology-acceptance-model]
 source_depth: full text
 verified: [citation, numbers]
 ---

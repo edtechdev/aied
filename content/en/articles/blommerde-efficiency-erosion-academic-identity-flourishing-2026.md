@@ -20,7 +20,6 @@ methods: [qualitative-research]
 foundations: [learner-identity]
 pedagogy: [self-determination-theory, pedagogical-partnerships, well-being, desirable-difficulties]
 institutions: [governance, educational-policy-ai]
-connected_concepts: [self-determination-theory, pedagogical-partnerships, academic-integrity, ai-detection, automated-assessment, learner-identity, well-being, desirable-difficulties]
 contributors: [editor]
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017

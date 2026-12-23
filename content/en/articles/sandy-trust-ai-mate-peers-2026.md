@@ -25,7 +25,6 @@ ai_assist:
     role: drafting
     date: "2026-12-20"
     agent: hermes-agent
-connected_concepts: [academic-integrity, assessment, higher-ed, social-norms-ai-use, student-ai-interaction, trust]
 source_depth: full text
 verified: [citation, numbers]
 ---

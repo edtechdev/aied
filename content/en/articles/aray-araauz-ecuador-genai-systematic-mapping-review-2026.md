@@ -25,7 +25,6 @@ ai_assist:
     role: drafting
     date: "2026-12-20"
     agent: hermes-agent
-connected_concepts: [academic-integrity, generative-ai, governance, higher-ed, learning-gains, longitudinal-research, meta-analysis-systematic-review, mixed-methods-research, network-analysis, self-report-measures, teacher-ai-competency, technology-acceptance-model]
 source_depth: full text
 verified: [citation, numbers]
 ---

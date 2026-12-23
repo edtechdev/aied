@@ -27,7 +27,6 @@ ai_assist:
     role: drafting
     date: "2026-12-21"
     agent: hermes-agent
-connected_concepts: [academic-integrity, ai-misuse-learning-harm, assessment, expectancy-value-theory, experiential-learning, game-based-learning, generative-ai, motivation, reducing-ai-misuse, simulation, summative-assessment]
 source_depth: full text
 verified: [citation, numbers]
 ---

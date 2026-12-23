@@ -28,7 +28,6 @@ ai_assist:
     role: drafting
     date: "2026-12-21"
     agent: hermes-agent
-connected_concepts: [ai-avatars-and-synthetic-instructors, ai-literacy, business-education, generative-ai, learning-design, quantitative-research, self-report-measures, student-engagement, technology-acceptance-model, universal-design-for-learning]
 source_depth: full text
 verified: [citation, numbers]
 ---

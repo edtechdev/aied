@@ -26,7 +26,6 @@ ai_assist:
     role: drafting
     date: "2026-12-20"
     agent: hermes-agent
-connected_concepts: [creativity, design-education, digital-divide, ethics, generative-ai, higher-ed, human-ai-collaboration, quantitative-research, self-report-measures, technology-acceptance-model]
 source_depth: full text
 verified: [citation, numbers]
 ---

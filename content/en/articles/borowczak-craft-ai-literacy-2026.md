@@ -27,7 +27,6 @@ ai_assist:
     role: drafting
     date: "2026-12-22"
     agent: hermes-agent
-connected_concepts: [ai-literacy, assessment-validity, constructivist, generative-ai, misconceptions, quantitative-research, scaffolding, self-efficacy, self-report-measures, teacher-ai-competency, transfer-of-learning]
 source_depth: full text
 verified: [citation, numbers]
 ---

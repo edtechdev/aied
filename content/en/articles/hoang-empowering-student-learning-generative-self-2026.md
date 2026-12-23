@@ -28,7 +28,6 @@ ai_assist:
     role: drafting
     date: "2026-12-21"
     agent: hermes-agent
-connected_concepts: [academic-integrity, cognitive-offloading, generative-ai, governance, human-ai-collaboration, motivation, personalized-learning, privacy, prompt-engineering, self-determination-theory, technology-acceptance-model, trust]
 source_depth: full text
 verified: [citation, numbers]
 ---

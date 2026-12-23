@@ -29,7 +29,6 @@ ai_assist:
     role: drafting
     date: "2026-12-20"
     agent: hermes-agent
-connected_concepts: [academic-integrity, administrator, change-management, creativity, critical-thinking, digital-divide, educational-policy-ai, higher-ed, humanities-education, qualitative-research, science-education, self-report-measures, teacher-role, technology-acceptance-model]
 source_depth: full text
 verified: [citation, numbers]
 ---

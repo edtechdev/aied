@@ -32,10 +32,8 @@ ai_assist:
     role: revision
     date: "2026-12-22"
     agent: "Codex"
-connected_concepts: [ai-feedback-quality, ai-literacy, automation-bias, desirable-difficulties, explainable-ai, feedback, human-ai-collaboration, llm, mixed-methods-research, self-regulated-learning, trust-calibration]
 source_depth: full text
 verified: [citation, numbers]
-connected_faqs: [disagree-with-ai-feedback]
 ---
 > **Synthesis:** Chen and Lou (2026) report an explanatory sequential [[mixed-methods-research|mixed-methods study]] of how 78 [[undergraduate-education|undergraduate]] and [[graduate-education|postgraduate]] translation students at two Chinese [[higher-ed|universities]] judged [[llm|large language model]] [[feedback]] on sentence-level translation tasks. Students translated texts across genres, decided whether each ChatGPT suggestion would improve their sentence, and recorded a rationale at the moment of decision; a subsample was later interviewed. The authors describe selective engagement rather than deference: acceptance was substantial yet far from uniform, and no participant accepted or rejected everything. They attribute this variation to the interplay of text type, baseline attitude toward AI, and proficiency, and they read rejection as a potentially generative act. The paper's explanatory value lies in connecting the acceptance criteria students articulate with the deficiencies they perceive in [[ai-feedback-quality|AI feedback quality]] and the [[trust-calibration|calibrated trust]] they extend. Its limitation is equally clear: the design captures how students judged the feedback, not whether those judgments were correct, so its implications for [[ai-literacy|AI literacy]] instruction and [[self-regulated-learning|self-regulated learning]] remain proposals rather than tested effects.
 

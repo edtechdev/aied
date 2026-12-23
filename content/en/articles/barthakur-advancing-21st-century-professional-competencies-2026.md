@@ -28,7 +28,6 @@ ai_assist:
     role: drafting
     date: "2026-12-21"
     agent: hermes-agent
-connected_concepts: [ai-literacy, assessment-validity, career-development-and-readiness, computational-thinking, generative-ai, governance, institutional-ai-infrastructure, latent-profile-analysis, learning-analytics, llm, privacy, process-oriented-assessment, self-regulated-learning]
 source_depth: full text
 verified: [citation, numbers]
 ---

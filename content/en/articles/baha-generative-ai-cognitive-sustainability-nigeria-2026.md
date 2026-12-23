@@ -25,7 +25,6 @@ ai_assist:
     role: drafting
     date: "2026-12-20"
     agent: hermes-agent
-connected_concepts: [cognitive-offloading, critical-thinking, generative-ai, governance, higher-ed, learners, self-report-measures, sustainability]
 source_depth: full text
 verified: [citation, numbers]
 ---

@@ -26,7 +26,6 @@ ai_assist:
     role: drafting
     date: "2026-12-21"
     agent: hermes-agent
-connected_concepts: [feedback, generative-ai, metacognition, primary-education, quantitative-research, rubrics, scaffolding, self-regulated-learning, writing-education]
 source_depth: full text
 verified: [citation, numbers]
 ---

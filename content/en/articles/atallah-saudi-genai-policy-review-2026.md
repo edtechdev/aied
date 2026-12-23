@@ -24,7 +24,6 @@ ai_assist:
     role: drafting
     date: "2026-12-20"
     agent: hermes-agent
-connected_concepts: [educational-policy-ai, ethics, generative-ai, governance, higher-ed]
 source_depth: full text
 verified: [citation, numbers]
 ---

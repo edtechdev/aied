@@ -24,7 +24,6 @@ ai_assist:
     role: drafting
     date: "2026-12-20"
     agent: hermes-agent
-connected_concepts: [ai-literacy, ai-technologies, curriculum-design, ethics, generative-ai, higher-ed, medical-education, self-report-measures, undergraduate-education]
 source_depth: full text
 verified: [citation, numbers]
 ---

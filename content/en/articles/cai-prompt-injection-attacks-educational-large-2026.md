@@ -27,7 +27,6 @@ ai_assist:
     role: drafting
     date: "2026-12-21"
     agent: hermes-agent
-connected_concepts: [academic-integrity, automated-assessment, automated-essay-scoring, benchmark, governance, guardrails, llm, privacy, prompt-engineering, quantitative-research, rubrics, vocational-education]
 source_depth: full text
 verified: [citation, numbers]
 ---

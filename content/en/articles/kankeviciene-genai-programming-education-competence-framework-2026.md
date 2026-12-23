@@ -26,7 +26,6 @@ ai_assist:
     role: drafting
     date: "2026-12-20"
     agent: hermes-agent
-connected_concepts: [academic-integrity, assessment, cognitive-offloading, computational-thinking, critical-thinking, cs-education, curriculum-design, ethics, generative-ai, human-ai-collaboration, metacognition, problem-based-learning, prompt-engineering, reflection, writing-education]
 source_depth: full text
 verified: [citation, numbers]
 ---

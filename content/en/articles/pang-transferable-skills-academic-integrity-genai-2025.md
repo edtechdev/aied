@@ -20,7 +20,6 @@ assessment: [rubrics, assessment-validity, process-oriented-assessment, academic
 methods: [mixed-methods-research, quantitative-research, qualitative-research]
 foundations: [critical-thinking, information-and-media-literacy]
 ethics: [ai-use-disclosure, ai-misuse-learning-harm]
-connected_concepts: [generative-ai, engineering-education, rubrics, assessment-validity, critical-thinking, information-and-media-literacy, academic-integrity, process-oriented-assessment]
 contributors: [editor]
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017

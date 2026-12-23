@@ -27,7 +27,6 @@ ai_assist:
     role: drafting
     date: "2026-12-21"
     agent: hermes-agent
-connected_concepts: [assessment-validity, automated-assessment, educational-nlp, equity-in-ai-education, explainable-ai, formative-assessment, learning-analytics, longitudinal-research, machine-learning, meta-analysis-systematic-review, teacher-role]
 source_depth: full text
 verified: [citation, numbers]
 ---

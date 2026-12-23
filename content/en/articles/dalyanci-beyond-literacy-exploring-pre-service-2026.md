@@ -28,7 +28,6 @@ ai_assist:
     role: drafting
     date: "2026-12-21"
     agent: hermes-agent
-connected_concepts: [ai-literacy, assessment, case-based-learning, educational-policy-ai, equity-in-ai-education, ethics, generative-ai, prompt-engineering, qualitative-research, reflection, teacher-education, teacher-role]
 source_depth: full text
 verified: [citation, numbers]
 ---

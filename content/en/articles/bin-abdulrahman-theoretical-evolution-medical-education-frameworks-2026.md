@@ -29,7 +29,6 @@ ai_assist:
     role: drafting
     date: "2026-12-21"
     agent: hermes-agent
-connected_concepts: [academic-integrity, adaptive-learning, ai-literacy, automation-bias, cognitive-load-theory, curriculum-design, deskilling, digital-divide, experiential-learning, explainable-ai, generative-ai, governance, intelligent-tutoring, medical-education, simulation, tpack, virtual-and-augmented-reality]
 source_depth: full text
 verified: [citation, numbers]
 ---

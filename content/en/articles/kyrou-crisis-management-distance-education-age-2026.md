@@ -27,7 +27,6 @@ ai_assist:
     role: drafting
     date: "2026-12-21"
     agent: hermes-agent
-connected_concepts: [community-of-inquiry, digital-divide, educational-policy-ai, equity-in-ai-education, explainable-ai, governance, human-in-the-loop-ai, learning-analytics, online-teaching-and-learning, privacy, qualitative-research, student-support-and-success, trust]
 source_depth: full text
 verified: [citation, numbers]
 ---

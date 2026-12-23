@@ -24,7 +24,6 @@ ai_assist:
     date: "2026-11-28"
     agent: hermes-agent
 verified: [citation, numbers, links]
-connected_concepts: [libraries, librarians, ai-literacy, information-and-media-literacy, governance, generative-ai]
 ---
 
 > **Synthesis:** Ogungbo compares openly accessible publications from 2016 to 2026 to trace how artificial intelligence moved in library services from task-specific automation toward conversational assistance and, in the author's phrase, accountable services. The design is integrative rather than systematic by the author's own account: it works from published studies, including earlier bibliometric mappings, and claims no new database export or citation network. Its five findings are a widening set of applications, rising expectations of conversational help, stronger demand for [[ai-literacy|AI literacy]], persistent geographic and organizational inequality, and growing scrutiny of reliability, privacy and bias. The closing argument is that the field's question has shifted from whether AI can produce outputs to whether those outputs can be verified, governed and shown to improve [[equity-in-ai-education|equitable]] access to trustworthy information.

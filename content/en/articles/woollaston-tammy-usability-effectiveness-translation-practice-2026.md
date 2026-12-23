@@ -26,7 +26,6 @@ ai_assist:
     role: drafting
     date: "2026-12-21"
     agent: hermes-agent
-connected_concepts: [ai-feedback-quality, conversational-ai, feedback, formative-assessment, hallucination-risk, language-learning, learning-gains, llm, mixed-methods-research, quantitative-research, scaffolding, student-engagement, technology-acceptance-model, usability-research]
 source_depth: full text
 verified: [citation, numbers]
 ---

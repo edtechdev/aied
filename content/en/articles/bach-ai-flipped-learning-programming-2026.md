@@ -24,7 +24,6 @@ ai_assist:
     role: drafting
     date: "2026-12-20"
     agent: hermes-agent
-connected_concepts: [academic-integrity, active-learning, ai-literacy, cognitive-offloading, cs-education, feedback, generative-ai, higher-ed, information-technology, learning-gains, reflection, rubrics, scaffolding, self-regulated-learning, self-report-measures, teacher-role, undergraduate-education]
 source_depth: full text
 verified: [citation, numbers]
 ---

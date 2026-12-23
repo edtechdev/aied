@@ -28,7 +28,6 @@ ai_assist:
     role: drafting
     date: "2026-12-20"
     agent: hermes-agent
-connected_concepts: [ai-literacy, career-development-and-readiness, critical-ai-literacy, curriculum-design, ethics, higher-ed, human-ai-collaboration, medical-education, self-efficacy, self-report-measures, technology-acceptance-model]
 source_depth: full text
 verified: [citation, numbers]
 ---

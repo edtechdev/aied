@@ -26,7 +26,6 @@ ai_assist:
     role: drafting
     date: "2026-12-20"
     agent: hermes-agent
-connected_concepts: [accessibility, ai-technologies, assistive-technology, educational-policy-ai, educational-technology-developers, higher-ed, inclusive-learning, qualitative-research, special-education, speech-and-voice-technologies, universal-design-for-learning, virtual-and-augmented-reality]
 source_depth: full text
 verified: [citation, numbers]
 ---

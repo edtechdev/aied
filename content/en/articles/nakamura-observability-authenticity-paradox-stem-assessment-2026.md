@@ -30,8 +30,6 @@ ai_assist:
     role: revision
     date: "2026-12-15"
     agent: hermes-agent
-connected_concepts: [assessment-validity, process-oriented-assessment, formative-assessment, productive-failure, help-seeking, learning-analytics, privacy, summative-assessment]
-connected_articles: [thapa-lewis-process-oriented-assessment-2026, roe-assessment-twins-2026, crediting-assisted-work-inflates-mastery-2026, black-box-assessment-winstone-2026, jin-genai-learning-analytics-feedback-literacy]
 ---
 
 > **Synthesis:** Nakamura names a tension inside the shift toward [[process-oriented-assessment|assessing learning processes]] rather than products. GenAI tutors record prompts, revisions and admissions of confusion, and those records look like stronger evidence than a finished submission. But the features that make a record informative, exploration, expressed uncertainty and visible error, are the ones a learner has most reason to manage once the record may be graded. He calls this the Observability–Authenticity Paradox: reactivity to evaluation damages both the learning and the inference the record was meant to support.

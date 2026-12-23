@@ -27,7 +27,6 @@ ai_assist:
     role: drafting
     date: "2026-12-20"
     agent: hermes-agent
-connected_concepts: [accessibility, assistive-technology, cognitive-load-theory, cs-education, educational-policy-ai, higher-ed, inclusive-learning, intelligent-tutoring, neurodiversity, scaffolding, self-efficacy, universal-design-for-learning]
 source_depth: full text
 verified: [citation, numbers]
 ---

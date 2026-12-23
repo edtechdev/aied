@@ -21,7 +21,6 @@ pedagogy: [productive-failure, metacognition, self-regulated-learning, scaffoldi
 methods: []
 foundations: [critical-thinking, reducing-ai-misuse, teacher-role]
 ethics: [ai-misuse-learning-harm]
-connected_concepts: [productive-failure, cognitive-offloading, desirable-difficulties, metacognition, self-regulated-learning, scaffolding, academic-integrity, reducing-ai-misuse]
 contributors: [editor]
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017

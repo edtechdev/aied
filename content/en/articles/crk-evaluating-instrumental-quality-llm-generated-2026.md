@@ -25,7 +25,6 @@ ai_assist:
     role: drafting
     date: "2026-12-20"
     agent: hermes-agent
-connected_concepts: [academic-integrity, assessment, assessment-validity, automated-question-generation, cs-education, educational-measurement, generative-ai, higher-ed, human-in-the-loop-ai, llm, network-analysis, psychometrically-aware-ai, quantitative-research]
 source_depth: full text
 verified: [citation, numbers]
 ---

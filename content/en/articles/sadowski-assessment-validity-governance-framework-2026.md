@@ -24,7 +24,6 @@ methods: [qualitative-research, quantitative-research, mixed-methods-research]
 institutions: [governance, institutional-ai-infrastructure, regulation]
 ethics: [equity-in-ai-education]
 foundations: [cognitive-offloading, human-ai-collaboration, ai-literacy]
-connected_concepts: [assessment-validity, cognitive-offloading, process-oriented-assessment, formative-assessment, generative-ai, rag, governance, institutional-ai-infrastructure, equity-in-ai-education]
 contributors: [editor]
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017

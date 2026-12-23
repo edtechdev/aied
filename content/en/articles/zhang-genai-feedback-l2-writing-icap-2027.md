@@ -22,7 +22,6 @@ assessment: [feedback, ai-feedback-quality, automated-essay-scoring, learning-ga
 methods: [quantitative-research, latent-profile-analysis]
 foundations: [cognitive-offloading]
 ethics: [ai-misuse-learning-harm]
-connected_concepts: [icap-framework, student-engagement, feedback, feedback-literacy, writing-education, language-learning, cognitive-offloading]
 contributors: [editor]
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017

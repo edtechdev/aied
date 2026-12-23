@@ -389,10 +389,9 @@ const articles = defineCollection({
     // (arXiv preprints, agency reports), never "unknown". Dedupe reads this field, so a
     // batch of re-sent PDFs can be checked with one exact-match query.
     doi: z.string().optional(),
-    connected_faqs: connectedFaqs,
-    connected_resources: connectedResources,
-    connected_concepts: connectedConcepts,
-    connected_articles: connectedArticles,
+    // Article pages carry NO Connected Concepts / Connected Articles / Connected FAQs /
+    // Connected Resources sections or fields (rule change 2026-09-27); only Connected
+    // Videos and Connected Notebooks render on an article.
     connected_notebooks: connectedNotebooks,
     // A video that explains the paper, embedded after the body. Same registry and
     // same bidirectional pairing rule as the other families.

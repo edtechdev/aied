@@ -27,7 +27,6 @@ ai_assist:
     role: drafting
     date: "2026-12-20"
     agent: hermes-agent
-connected_concepts: [explainable-ai, learning-analytics, online-teaching-and-learning, privacy, self-directed-learning, student-modeling]
 source_depth: full text
 verified: [citation, numbers]
 ---

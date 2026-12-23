@@ -26,7 +26,6 @@ ai_assist:
     role: drafting
     date: "2026-12-21"
     agent: hermes-agent
-connected_concepts: [educational-robotics, empathy, llm, medical-education, mixed-methods-research, multimodal, professional-training, qualitative-research, quantitative-research, self-report-measures, simulation, student-experience, transfer-of-learning]
 source_depth: full text
 verified: [citation, numbers]
 ---

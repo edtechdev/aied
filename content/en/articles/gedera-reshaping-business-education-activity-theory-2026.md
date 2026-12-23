@@ -29,7 +29,6 @@ ai_assist:
     role: drafting
     date: "2026-12-21"
     agent: hermes-agent
-connected_concepts: [academic-integrity, activity-theory-aied, ai-feedback-quality, ai-literacy, equity-in-ai-education, evaluative-judgment, formative-assessment, generative-ai, governance, institutional-ai-infrastructure, mixed-methods-research, qualitative-research, scaffolding, self-regulated-learning, student-ai-interaction, teacher-role, theory-development-aied, trust]
 source_depth: full text
 verified: [citation, numbers]
 ---

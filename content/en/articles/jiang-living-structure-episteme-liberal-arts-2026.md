@@ -28,7 +28,6 @@ ai_assist:
     role: drafting
     date: "2026-12-21"
     agent: hermes-agent
-connected_concepts: [ai-literacy, ai-use-disclosure, design-based-research, design-education, embodied-learning, experiential-learning, generative-ai, graduate-education, higher-ed, reflection, rubrics, undergraduate-education, well-being]
 source_depth: full text
 verified: [citation, numbers]
 ---

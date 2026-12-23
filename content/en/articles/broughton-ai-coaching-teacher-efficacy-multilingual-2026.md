@@ -28,7 +28,6 @@ ai_assist:
     role: drafting
     date: "2026-12-20"
     agent: hermes-agent
-connected_concepts: [automated-assessment, human-in-the-loop-ai, k-12, language-learning, llm, mixed-methods-research, multilingual-learning, rubrics, scaffolding, self-efficacy, special-education, teacher-ai-competency, teacher-role]
 source_depth: full text
 verified: [citation, numbers]
 ---

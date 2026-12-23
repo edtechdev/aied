@@ -28,7 +28,6 @@ ai_assist:
     role: drafting
     date: "2026-12-21"
     agent: hermes-agent
-connected_concepts: [academic-integrity, authentic-assessment, generative-ai, governance, online-teaching-and-learning, oral-assessment, reducing-ai-misuse, social-norms-ai-use, student-engagement]
 source_depth: full text
 verified: [citation, numbers]
 ---

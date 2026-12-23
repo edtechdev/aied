@@ -7,7 +7,6 @@ import JsonLd from '../../components/JsonLd.astro';
 import { doiFromSources, firstParagraph } from '../../lib/jsonld';
 import MetadataTable from '../../components/MetadataTable.astro';
 import StarButton from '../../components/StarButton.astro';
-import ConnectedList from '../../components/ConnectedList.astro';
 import ConnectedNotebooks from '../../components/ConnectedNotebooks.astro';
 import ConnectedVideos from '../../components/ConnectedVideos.astro';
 import { VIDEO_BY_SLUG, checkVideoPairing } from '../../data/videos';
@@ -54,30 +53,11 @@ const articleSlugs = new Set(articles.map(a => a.id.replace('.md', '')));
 const conceptSlugs = new Set(concepts.map(c => c.id.replace('.md', '')));
 const faqSlugs = new Set(faqs.map(f => f.id.replace('.md', '')));
 const resourceSlugs = new Set(resources.map(r => r.id.replace('.md', '')));
-const faqById = new Map(faqs.map(f => [f.id.replace('.md', ''), f]));
-
-// Connected Resources: slugs in frontmatter `connected_resources`. Loaded from the
-// resources collection so the section shows the resource's own title and summary.
-const resourceById = new Map(resources.map(r => [r.id.replace('.md', ''), r]));
-const connectedResources = (article.data.connected_resources || [])
-  .map(s => resourceById.get(s))
-  .filter((r): r is NonNullable<typeof r> => Boolean(r));
-
-// Connected FAQs: slugs in frontmatter `connected_faqs`
-const connectedFaqs = (article.data.connected_faqs || [])
-  .map(s => faqById.get(s))
-  .filter((f): f is NonNullable<typeof f> => Boolean(f));
-
-// Connected Concepts / Articles: slugs in frontmatter (2026-11-19 migration from body
-// sections). Rendered from each target's own title, like Connected FAQs/Resources.
-const conceptById = new Map(concepts.map(c => [c.id.replace('.md', ''), c]));
-const articleById = new Map(articles.map(a => [a.id.replace('.md', ''), a]));
-const connectedConcepts = (article.data.connected_concepts || [])
-  .map(s => conceptById.get(s))
-  .filter((c): c is NonNullable<typeof c> => Boolean(c));
-const connectedArticles = (article.data.connected_articles || [])
-  .map(s => articleById.get(s))
-  .filter((a): a is NonNullable<typeof a> => Boolean(a));
+// Article pages carry NO Connected Concepts / Connected Articles / Connected FAQs /
+// Connected Resources sections (rule change 2026-09-27): the curated lists live on
+// the concept, FAQ and resource pages, and an article's concept links live inline in
+// its body. Connected Videos and Connected Notebooks are the only Connected sections
+// an article renders.
 
 const { title, created, updated, published, research_method, discipline, audience, level, page_kind, foundations, pedagogy, technology, assessment, methods, institutions, ethics } = article.data;
 // JSON-LD keywords: the typed fields, which replaced the old per-page tag list.
@@ -133,11 +113,7 @@ const conceptLinksIn = (text: string): string[] =>
     .map((m) => m.slice(2).trim())
     .filter((s) => conceptSlugs.has(s));
 const connectedConceptSlugs = [
-  ...new Set(
-    (article.data.connected_concepts && article.data.connected_concepts.length)
-      ? article.data.connected_concepts
-      : conceptLinksIn(body.split(/^## (?:Connected|Citation)\b/m)[0])
-  ),
+  ...new Set(conceptLinksIn(body.split(/^## (?:Connected|Citation)\b/m)[0])),
 ];
 
 
@@ -163,18 +139,6 @@ const toc = rendered.headings.filter(h => h.depth <= 3);
 if (connectedVideos.length > 0) {
   toc.push({ text: 'Connected Videos', slug: 'connected-videos', depth: 2 });
 }
-if (connectedConcepts.length > 0) {
-  toc.push({ text: 'Connected Concepts', slug: 'connected-concepts', depth: 2 });
-}
-if (connectedArticles.length > 0) {
-  toc.push({ text: 'Connected Articles', slug: 'connected-articles', depth: 2 });
-}
-if (connectedFaqs.length > 0) {
-  toc.push({ text: 'Connected FAQs', slug: 'connected-faqs', depth: 2 });
-}
-if (connectedResources.length > 0) {
-  toc.push({ text: 'Connected Resources', slug: 'connected-resources', depth: 2 });
-}
 // Connected Notebooks: public Gemini notebooks named in frontmatter. They are links
 // out, so no slug resolution is needed -- only the raw list.
 const connectedNotebooks = article.data.connected_notebooks || [];
@@ -194,7 +158,6 @@ if (connectedNotebooks.length > 0) {
     body={body}
     sources={article.data.sources}
     connectedConceptSlugs={connectedConceptSlugs}
-    connectedFaqSlugs={connectedFaqs.map((f: any) => f.id.replace('.md', ''))}
   />
   <article data-pagefind-filter="page_type:article">
     {pagefindFilterPairs.map((pair) => <meta data-pagefind-filter={pair} />)}
@@ -228,47 +191,6 @@ if (connectedNotebooks.length > 0) {
     </div>
 
     <ConnectedVideos id="connected-videos" heading="Connected Videos" videos={connectedVideos} />
-
-    <ConnectedList
-      id="connected-concepts"
-      heading="Connected Concepts"
-      items={connectedConcepts.map((c: any) => ({
-        href: `/aied/concepts/${c.id.replace('.md', '')}/`,
-        title: c.data.title,
-        kind: 'concept' as const,
-      }))}
-    />
-
-    <ConnectedList
-      id="connected-articles"
-      heading="Connected Articles"
-      items={connectedArticles.map((a: any) => ({
-        href: `/aied/articles/${a.id.replace('.md', '')}/`,
-        title: a.data.title,
-        kind: 'article' as const,
-      }))}
-    />
-
-    <ConnectedList
-      id="connected-faqs"
-      heading="Connected FAQs"
-      items={connectedFaqs.map((f: any) => ({
-        href: `/aied/faqs/${f.id.replace('.md', '')}/`,
-        title: f.data.title,
-        kind: 'faq' as const,
-      }))}
-    />
-
-    <ConnectedList
-      id="connected-resources"
-      heading="Connected Resources"
-      items={connectedResources.map((r: any) => ({
-        href: `/aied/resources/${r.id.replace('.md', '')}/`,
-        title: r.data.title,
-        kind: 'resource' as const,
-        summary: r.data.summary,
-      }))}
-    />
 
     <ConnectedNotebooks
       id="connected-notebooks"

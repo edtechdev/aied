@@ -22,7 +22,6 @@ assessment: [evaluative-judgment]
 methods: [quantitative-research]
 foundations: [ai-literacy, teacher-role]
 ethics: [automation-bias, trust-calibration, hallucination-risk]
-connected_concepts: [automation-bias, trust-calibration, ai-literacy, human-in-the-loop-ai, hallucination-risk, teacher-role]
 contributors: [editor]
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017

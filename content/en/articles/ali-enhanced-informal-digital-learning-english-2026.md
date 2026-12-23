@@ -28,7 +28,6 @@ ai_assist:
     role: drafting
     date: "2026-12-21"
     agent: hermes-agent
-connected_concepts: [ai-literacy, conversational-ai, digital-divide, metacognition, mixed-methods-research, motivation, oral-assessment, personalized-learning, self-directed-learning, self-efficacy, self-regulated-learning, sociocultural-learning, speech-and-voice-technologies]
 source_depth: full text
 verified: [citation, numbers]
 ---

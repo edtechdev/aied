@@ -28,7 +28,6 @@ ai_assist:
     role: drafting
     date: "2026-12-21"
     agent: hermes-agent
-connected_concepts: [ai-literacy, career-development-and-readiness, creativity, design-education, generative-ai, human-ai-collaboration, meta-analysis-systematic-review, process-oriented-assessment, prompt-engineering, self-report-measures, sustainability, technology-acceptance-model, tpack]
 source_depth: full text
 verified: [citation, numbers]
 ---

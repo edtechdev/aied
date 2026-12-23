@@ -21,7 +21,6 @@ technology: [llm, generative-ai, adaptive-learning, edtech-platform, learning-an
 pedagogy: [metacognition, self-regulated-learning, reflection, student-engagement]
 assessment: [feedback, ai-feedback-quality, formative-assessment, self-assessment]
 methods: [rct, quantitative-research]
-connected_concepts: [feedback, metacognition, self-regulated-learning, feedback-literacy, student-engagement, ai-feedback-quality]
 contributors: [editor]
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017

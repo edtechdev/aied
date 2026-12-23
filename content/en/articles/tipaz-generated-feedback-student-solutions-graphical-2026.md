@@ -27,7 +27,6 @@ ai_assist:
     role: drafting
     date: "2026-12-20"
     agent: hermes-agent
-connected_concepts: [ai-feedback-quality, feedback, feedback-literacy, formative-assessment, generative-ai, higher-ed, learning-analytics, llm, mixed-methods-research, multimodal, physics-education, quantitative-research, rubrics, self-regulated-learning, teacher-role, trust]
 source_depth: full text
 verified: [citation, numbers]
 ---

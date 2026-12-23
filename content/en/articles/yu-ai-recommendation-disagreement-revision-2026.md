@@ -33,7 +33,6 @@ ai_assist:
     agent: "Codex"
 source_depth: full text
 verified: [citation, numbers]
-connected_faqs: [disagree-with-ai-feedback]
 ---
 
 > **Synthesis:** Yu (2026) tested whether disagreeing with an AI writing recommendation changes [[feedback-uptake|how students use advice in revision]]. In a randomized experiment at a Beijing university, undergraduates made their own A/B choice on sentence-revision items and then saw a pre-generated GPT-4o recommendation that either matched or contradicted that choice. Students who were contradicted improved more on an unaided argumentative essay scored before and after the session—8.22 points against 4.98—and they adopted fewer recommendations, integrated more of them, and reported greater task-specific [[feedback-literacy|epistemic vigilance]]. Their confidence fell after conflict. The outcome is immediate task performance, and disagreement was confounded with novelty: the experiment cannot show that conflict itself, rather than seeing an alternative, produced the better revisions.

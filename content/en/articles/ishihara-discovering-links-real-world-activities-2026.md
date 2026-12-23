@@ -27,7 +27,6 @@ ai_assist:
     role: drafting
     date: "2026-12-21"
     agent: hermes-agent
-connected_concepts: [bloom-taxonomy, experiential-learning, feedback, formative-assessment, learning-analytics, learning-design, llm, metacognition, quantitative-research, rag, reflection, self-regulated-learning]
 source_depth: full text
 verified: [citation, numbers]
 ---

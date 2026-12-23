@@ -23,8 +23,6 @@ assessment: [peer-assessment, feedback, feedback-literacy, ai-feedback-quality, 
 foundations: [human-ai-collaboration, agency, ai-literacy]
 ethics: [hallucination-risk]
 methods: [quantitative-research, qualitative-research, mixed-methods-research]
-connected_concepts: [peer-assessment, feedback, feedback-literacy, ai-feedback-quality, human-ai-collaboration, student-ai-interaction]
-connected_articles: [ai-peer-feedback-l2-writing-engagement-2026, ai-peer-feedback-stem-teacher-education-2026, ai-feedback-literacy-assessment-as-learning-2026]
 contributors: [editor]
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017

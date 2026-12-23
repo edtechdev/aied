@@ -28,7 +28,6 @@ ai_assist:
     role: drafting
     date: "2026-12-21"
     agent: hermes-agent
-connected_concepts: [academic-integrity, ai-literacy, critical-ai-literacy, equity-in-ai-education, generative-ai, human-in-the-loop-ai, learner-identity, multilingual-learning, qualitative-research, student-ai-interaction, writing-education]
 source_depth: full text
 verified: [citation, numbers]
 ---

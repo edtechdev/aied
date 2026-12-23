@@ -30,10 +30,8 @@ ai_assist:
     role: revision
     date: "2026-12-22"
     agent: "Codex"
-connected_concepts: [ai-feedback-quality, cognitive-load-theory, feedback, feedback-literacy, formative-assessment, generative-ai, peer-assessment, self-regulated-learning, teacher-role]
 source_depth: full text
 verified: [citation, numbers]
-connected_faqs: [check-learning-after-ai-feedback]
 ---
 > **Synthesis:** Helm and Hesse (2026) argue that research and practice on AI-generated [[feedback]] have concentrated on how good the comments are while neglecting whether learners use them to revise. In this conceptual position paper, they assemble evidence that many primary and secondary students either ignore automated comments or apply them only at the surface level, and they attribute this partly to the absence of [[formative-assessment]] routines and to learners' limited [[self-regulated-learning]]. Their central claim is that neither the capability of [[generative-ai]] nor a comparison with human feedback explains non-use; the more consequential variable is how feedback is embedded in classroom interaction. They therefore propose a multi-stage model in which individual revision is followed by peer discussion and whole-class reflection, and they recast the [[teacher-role]] from judge of text quality to facilitator of interpretation. The qualification is that the argument rests on prior studies rather than new data, and the authors concede that the model suits some tasks better than others and demands reading skills that younger learners may lack.
 

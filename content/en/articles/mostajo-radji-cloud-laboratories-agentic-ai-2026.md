@@ -25,7 +25,6 @@ ai_assist:
     role: drafting
     date: "2026-12-20"
     agent: hermes-agent
-connected_concepts: [agentic-ai, equity-in-ai-education, icap-framework, intelligent-tutoring, open-source, science-education, sustainability, teacher-role, virtual-labs]
 source_depth: full text
 verified: [citation, numbers]
 ---

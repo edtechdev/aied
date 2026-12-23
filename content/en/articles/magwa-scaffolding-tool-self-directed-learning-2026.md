@@ -28,7 +28,6 @@ ai_assist:
     role: drafting
     date: "2026-12-21"
     agent: hermes-agent
-connected_concepts: [adaptive-learning, agency, ai-feedback-quality, ai-literacy, digital-divide, feedback, generative-ai, human-in-the-loop-ai, institutional-ai-infrastructure, learning-analytics, metacognition, reflection, scaffolding, self-directed-learning, self-regulated-learning, sociocultural-learning]
 source_depth: full text
 verified: [citation, numbers]
 ---

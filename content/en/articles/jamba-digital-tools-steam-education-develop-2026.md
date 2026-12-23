@@ -27,7 +27,6 @@ ai_assist:
     role: drafting
     date: "2026-12-20"
     agent: hermes-agent
-connected_concepts: [critical-ai-literacy, culturally-relevant-pedagogy, digital-divide, generative-ai, higher-ed, math-education, misconceptions, qualitative-research, teacher-education, tpack, undergraduate-education, visualization]
 source_depth: full text
 verified: [citation, numbers]
 ---

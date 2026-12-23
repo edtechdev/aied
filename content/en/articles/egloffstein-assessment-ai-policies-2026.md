@@ -21,7 +21,6 @@ assessment: [assessment, summative-assessment, assessment-validity, academic-int
 methods: [qualitative-research]
 institutions: [educational-policy-ai, governance, regulation]
 ethics: [ai-use-disclosure, equity-in-ai-education]
-connected_concepts: [educational-policy-ai, governance, assessment, summative-assessment, assessment-validity, academic-integrity, ai-use-disclosure, equity-in-ai-education]
 contributors: [editor]
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017

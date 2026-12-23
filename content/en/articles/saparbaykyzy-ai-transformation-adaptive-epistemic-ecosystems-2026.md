@@ -29,7 +29,6 @@ ai_assist:
     role: drafting
     date: "2026-12-20"
     agent: hermes-agent
-connected_concepts: [agency, ai-education, assessment, critical-ai-literacy, educational-policy-ai, equity-in-ai-education, explainable-ai, feedback, global-south, higher-ed, human-ai-collaboration, intelligent-tutoring, learning-analytics, meta-analysis-systematic-review, personalized-learning, teacher-role]
 source_depth: full text
 verified: [citation, numbers]
 ---

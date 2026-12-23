@@ -28,7 +28,6 @@ ai_assist:
     role: drafting
     date: "2026-12-21"
     agent: hermes-agent
-connected_concepts: [ai-literacy, creativity, culturally-relevant-pedagogy, deskilling, ethics, generative-ai, governance, human-ai-collaboration, learning-analytics, mixed-methods-research, qualitative-research, quantitative-research, tpack]
 source_depth: full text
 verified: [citation, numbers]
 ---

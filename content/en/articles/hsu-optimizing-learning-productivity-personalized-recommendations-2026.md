@@ -26,7 +26,6 @@ ai_assist:
     role: drafting
     date: "2026-12-21"
     agent: hermes-agent
-connected_concepts: [adaptive-learning, feedback, k-12, learning-analytics, metacognition, personalized-learning, quantitative-research, reading-education, recommender-systems-and-learning-paths, self-regulated-learning, self-report-measures]
 source_depth: full text
 verified: [citation, numbers]
 ---

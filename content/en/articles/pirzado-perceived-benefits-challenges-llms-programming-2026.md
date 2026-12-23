@@ -28,7 +28,6 @@ ai_assist:
     role: drafting
     date: "2026-12-20"
     agent: hermes-agent
-connected_concepts: [ai-literacy, cognitive-offloading, cs-education, generative-ai, governance, llm, privacy, quantitative-research, scaffolding, self-efficacy, student-engagement, trust, trust-calibration, undergraduate-education]
 source_depth: full text
 verified: [citation, numbers]
 ---

@@ -26,7 +26,6 @@ ai_assist:
     role: drafting
     date: "2026-12-21"
     agent: hermes-agent
-connected_concepts: [agency, critiques-of-ai-in-education, deskilling, generative-ai, governance, higher-ed, human-ai-collaboration, institutional-ai-infrastructure, philosophy-of-ai-in-education, theory-development-aied]
 source_depth: full text
 verified: [citation, numbers]
 ---

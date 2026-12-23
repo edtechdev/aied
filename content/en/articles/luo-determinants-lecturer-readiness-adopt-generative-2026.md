@@ -27,7 +27,6 @@ ai_assist:
     role: drafting
     date: "2026-12-21"
     agent: hermes-agent
-connected_concepts: [ai-literacy, expectancy-value-theory, generative-ai, higher-ed, institutional-ai-infrastructure, motivation, professional-training, quantitative-research, self-determination-theory, self-report-measures, teacher-ai-competency, technology-acceptance-model]
 source_depth: full text
 verified: [citation, numbers]
 ---

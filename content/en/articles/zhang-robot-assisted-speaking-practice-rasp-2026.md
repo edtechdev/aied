@@ -26,7 +26,6 @@ ai_assist:
     role: drafting
     date: "2026-12-21"
     agent: hermes-agent
-connected_concepts: [activity-theory-aied, educational-robotics, embodied-learning, feedback, language-learning, mixed-methods-research, oral-assessment, quantitative-research, scaffolding, self-efficacy, self-regulated-learning, speech-and-voice-technologies, student-engagement]
 source_depth: full text
 verified: [citation, numbers]
 ---

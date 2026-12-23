@@ -25,7 +25,6 @@ ai_assist:
     role: drafting
     date: "2026-12-20"
     agent: hermes-agent
-connected_concepts: [ai-feedback-quality, game-based-learning, generative-ai, learning-analytics, mixed-methods-research, parents-and-families, primary-education, prior-knowledge, scaffolding, student-ai-interaction]
 source_depth: full text
 verified: [citation, numbers]
 ---

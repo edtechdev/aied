@@ -26,7 +26,6 @@ ai_assist:
     role: drafting
     date: "2026-12-20"
     agent: hermes-agent
-connected_concepts: [ai-feedback-quality, assessment, critical-thinking, feedback, generative-ai, llm, qualitative-research]
 source_depth: full text
 verified: [citation, numbers]
 ---

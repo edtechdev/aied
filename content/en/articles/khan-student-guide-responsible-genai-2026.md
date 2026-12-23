@@ -24,7 +24,6 @@ methods: [design-based-research]
 foundations: [framing-ai-use-for-students, ai-literacy, critical-thinking]
 institutions: [educational-policy-ai]
 ethics: [ai-use-disclosure]
-connected_concepts: [academic-integrity, framing-ai-use-for-students, ai-use-disclosure, technology-acceptance-model, reflection, educational-policy-ai]
 contributors: [editor]
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017

@@ -27,7 +27,6 @@ ai_assist:
     role: drafting
     date: "2026-12-21"
     agent: hermes-agent
-connected_concepts: [ai-literacy, cognitive-offloading, creativity, generative-ai, human-ai-collaboration, inclusive-learning, mastery-learning, neurodiversity, prompt-engineering, quantitative-research, self-efficacy]
 source_depth: full text
 verified: [citation, numbers]
 ---

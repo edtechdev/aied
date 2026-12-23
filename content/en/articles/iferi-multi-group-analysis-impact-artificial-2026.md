@@ -28,7 +28,6 @@ ai_assist:
     role: drafting
     date: "2026-12-20"
     agent: hermes-agent
-connected_concepts: [ai-literacy, cognitive-load-theory, cognitive-offloading, differential-effects-across-learner-groups, digital-divide, educational-policy-ai, generative-ai, higher-ed, quantitative-research, rural-education, self-report-measures, student-engagement]
 source_depth: full text
 verified: [citation, numbers]
 ---

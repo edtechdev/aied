@@ -31,7 +31,6 @@ ai_assist:
     date: "2026-12-22"
     agent: "Codex"
 verified: [citation, numbers]
-connected_faqs: [check-learning-after-ai-feedback]
 ---
 
 > **Synthesis:** Lu, Ju, Dudley, Sano, and Wang (2026) ran a [[rct|randomized controlled trial]] in a 354-student introductory economics course at a public R1 university, comparing handwritten teaching-assistant [[feedback|feedback]] with [[ai-feedback-quality|AI-mediated feedback]] in which TAs reviewed, adopted, edited or dismissed suggestions from FeedbackWriter. Across 1,366 graded essays, students who received AI-mediated feedback produced better revisions, by a margin the authors call moderate and compare to moving a student from the middle of the class to the seventieth percentile, and the gain grew as TAs adopted more suggestions. TAs took about half of them and corrected roughly one in nine [[rubrics|rubric]] judgments. The crucial null sits beside the positive one: assignment to AI-mediated feedback did not improve post-test scores, so better revisions did not become measured learning at this dosage.

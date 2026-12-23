@@ -28,7 +28,6 @@ ai_assist:
     role: drafting
     date: "2026-12-20"
     agent: hermes-agent
-connected_concepts: [cognitive-offloading, design-based-research, ethics, evaluative-judgment, generative-ai, higher-ed, human-in-the-loop-ai, llm, metacognition, mixed-methods-research, problem-based-learning, reflection, rubrics, self-efficacy, self-regulated-learning, teacher-ai-competency, tpack]
 source_depth: full text
 verified: [citation, numbers]
 ---

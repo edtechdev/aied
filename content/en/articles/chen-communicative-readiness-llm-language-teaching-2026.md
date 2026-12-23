@@ -24,7 +24,6 @@ ai_assist:
     role: drafting
     date: "2026-12-20"
     agent: hermes-agent
-connected_concepts: [collaborative-learning, higher-ed, language-learning, learners, llm, pedagogy, reflection, scaffolding, self-efficacy, speaking-and-presentation, student-ai-interaction, transfer-of-learning]
 source_depth: full text
 verified: [citation, numbers]
 ---

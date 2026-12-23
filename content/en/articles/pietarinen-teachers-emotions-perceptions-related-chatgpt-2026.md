@@ -29,7 +29,6 @@ ai_assist:
     role: drafting
     date: "2026-12-21"
     agent: hermes-agent
-connected_concepts: [anxiety-and-stress, conversational-ai, generative-ai, governance, quantitative-research, self-efficacy, self-report-measures, teacher-ai-competency, teacher-education, technology-acceptance-model, tpack, trust]
 source_depth: full text
 verified: [citation, numbers]
 ---

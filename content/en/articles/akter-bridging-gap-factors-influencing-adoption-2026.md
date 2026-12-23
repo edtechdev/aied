@@ -27,7 +27,6 @@ ai_assist:
     role: drafting
     date: "2026-12-21"
     agent: hermes-agent
-connected_concepts: [digital-divide, educational-policy-ai, global-south, higher-ed, institutional-ai-infrastructure, learning-sciences, motivation, privacy, quantitative-research, self-report-measures, technology-acceptance-model]
 source_depth: full text
 verified: [citation, numbers]
 ---

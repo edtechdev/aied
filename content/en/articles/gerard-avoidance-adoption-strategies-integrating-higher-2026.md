@@ -28,7 +28,6 @@ ai_assist:
     role: drafting
     date: "2026-12-20"
     agent: hermes-agent
-connected_concepts: [academic-integrity, ai-literacy, assessment, critical-ai-literacy, critical-thinking, educational-policy-ai, engineering-education, feedback, generative-ai, higher-ed, humanities-education, pedagogy, privacy, reflection, scaffolding, teacher-ai-competency]
 source_depth: full text
 verified: [citation, numbers]
 ---

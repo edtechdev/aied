@@ -27,7 +27,6 @@ ai_assist:
     role: drafting
     date: "2026-12-20"
     agent: hermes-agent
-connected_concepts: [adaptive-learning, cognitive-load-theory, cs-education, llm, metacognition, scaffolding, student-modeling]
 source_depth: full text
 verified: [citation, numbers]
 ---

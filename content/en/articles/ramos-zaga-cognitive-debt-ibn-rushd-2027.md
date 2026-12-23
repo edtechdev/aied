@@ -25,7 +25,6 @@ ai_assist:
     role: drafting
     date: "2026-12-20"
     agent: hermes-agent
-connected_concepts: [cognitive-offloading, cognitive-surrender, critical-thinking, generative-ai, llm, philosophy-of-ai-in-education]
 source_depth: full text
 verified: [citation, numbers]
 ---

@@ -25,7 +25,6 @@ ai_assist:
     role: drafting
     date: "2026-12-21"
     agent: hermes-agent
-connected_concepts: [adaptive-learning, cognitive-load-theory, constructivist, english-education, personalized-learning, primary-education, quantitative-research, reading-education, self-directed-learning, student-engagement, teacher-ai-competency]
 source_depth: full text
 verified: [citation, numbers]
 ---

@@ -28,7 +28,6 @@ ai_assist:
     role: drafting
     date: "2026-12-21"
     agent: hermes-agent
-connected_concepts: [adaptive-learning, assessment-validity, collaborative-learning, explainable-ai, feedback, formative-assessment, institutional-ai-infrastructure, learning-analytics, misconceptions, personalized-learning, quantitative-research, self-regulated-learning, student-engagement]
 source_depth: full text
 verified: [citation, numbers]
 ---

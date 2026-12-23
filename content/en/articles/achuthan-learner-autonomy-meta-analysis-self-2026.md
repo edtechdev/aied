@@ -28,7 +28,6 @@ ai_assist:
     role: drafting
     date: "2026-12-21"
     agent: hermes-agent
-connected_concepts: [adaptive-learning, agency, automation-bias, cognitive-offloading, feedback, generative-ai, intelligent-tutoring, meta-analysis-systematic-review, metacognition, motivation, scaffolding, self-directed-learning, self-regulated-learning]
 source_depth: full text
 verified: [citation, numbers]
 ---

@@ -29,7 +29,6 @@ ai_assist:
     role: drafting
     date: "2026-12-21"
     agent: hermes-agent
-connected_concepts: [academic-integrity, ai-literacy, educational-policy-ai, generative-ai, privacy, professional-training, quantitative-research, self-efficacy, teacher-ai-competency, technology-acceptance-model, tpack]
 source_depth: full text
 verified: [citation, numbers]
 ---

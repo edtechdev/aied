@@ -27,7 +27,6 @@ ai_assist:
     role: drafting
     date: "2026-12-20"
     agent: hermes-agent
-connected_concepts: [automated-essay-scoring, civic-and-political-education, evaluative-judgment, feedback, generative-ai, governance, higher-ed, human-ai-collaboration, llm, llm-training-and-fine-tuning, mixed-methods-research, prompt-engineering, rubrics]
 source_depth: full text
 verified: [citation, numbers]
 ---

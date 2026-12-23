@@ -27,7 +27,6 @@ ai_assist:
     role: drafting
     date: "2026-12-20"
     agent: hermes-agent
-connected_concepts: [academic-integrity, ai-literacy, critical-ai-literacy, ethics, explainable-ai, generative-ai, governance, hallucination-risk, higher-ed, philosophy-of-ai-in-education, teacher-ai-competency]
 source_depth: full text
 verified: [citation, numbers]
 ---

@@ -26,7 +26,6 @@ ai_assist:
     role: drafting
     date: "2026-12-21"
     agent: hermes-agent
-connected_concepts: [ai-literacy, creativity, deskilling, generative-ai, language-learning, qualitative-research, reflection, self-efficacy, sociocultural-learning, teacher-ai-competency, teacher-education, teacher-role]
 source_depth: full text
 verified: [citation, numbers]
 ---

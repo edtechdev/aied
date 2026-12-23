@@ -26,7 +26,6 @@ ai_assist:
     role: drafting
     date: "2026-12-21"
     agent: hermes-agent
-connected_concepts: [agency, creativity, critical-thinking, generative-ai, human-ai-collaboration, metacognition, prompt-engineering, qualitative-research, scaffolding, sociocultural-learning]
 source_depth: full text
 verified: [citation, numbers]
 ---

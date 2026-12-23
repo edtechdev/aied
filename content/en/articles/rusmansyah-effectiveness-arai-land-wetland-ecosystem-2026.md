@@ -27,7 +27,6 @@ ai_assist:
     role: drafting
     date: "2026-12-20"
     agent: hermes-agent
-connected_concepts: [adaptive-learning, chemistry-education, collaborative-learning, critical-thinking, misconceptions, mixed-methods-research, project-based-learning, reflection, scaffolding, self-regulated-learning, sustainability, tpack, virtual-and-augmented-reality]
 source_depth: full text
 verified: [citation, numbers]
 ---

@@ -26,7 +26,6 @@ ai_assist:
     role: drafting
     date: "2026-12-21"
     agent: hermes-agent
-connected_concepts: [governance, regulation, educational-policy-ai, legal-issues-and-risks, ai-assisted-educational-research, qualitative-research, llm]
 source_depth: full text
 verified: [citation, numbers]
 ---

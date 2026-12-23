@@ -29,7 +29,6 @@ ai_assist:
     role: drafting
     date: "2026-12-20"
     agent: hermes-agent
-connected_concepts: [ai-technologies, educational-measurement, equity-in-ai-education, governance, inclusive-learning, institutional-ai-infrastructure, k-12, mixed-methods-research, professional-training, quantitative-research, scaffolding, self-regulated-learning, self-report-measures, teacher-ai-competency, teacher-education, universal-design-for-learning]
 source_depth: full text
 verified: [citation, numbers]
 ---

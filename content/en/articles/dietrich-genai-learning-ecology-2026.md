@@ -26,7 +26,6 @@ ai_assist:
     role: drafting
     date: "2026-12-20"
     agent: hermes-agent
-connected_concepts: [higher-ed, learners, scaffolding, science-education, self-regulated-learning, teacher-role]
 source_depth: full text
 verified: [citation, numbers]
 ---

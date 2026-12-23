@@ -26,7 +26,6 @@ ai_assist:
     role: drafting
     date: "2026-12-22"
     agent: hermes-agent
-connected_concepts: [bias-mitigation, cognitive-offloading, desirable-difficulties, equity-in-ai-education, generative-ai, guardrails, intelligent-tutoring, learning-analytics, llm, privacy, scaffolding, self-regulated-learning]
 source_depth: full text
 verified: [citation, numbers]
 ---

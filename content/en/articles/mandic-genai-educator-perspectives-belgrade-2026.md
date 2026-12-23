@@ -29,7 +29,6 @@ ai_assist:
     role: drafting
     date: "2026-12-20"
     agent: hermes-agent
-connected_concepts: [ai-literacy, early-childhood-elementary-ai-education, ethics, generative-ai, governance, higher-ed, motivation, quantitative-research, secondary-education, self-efficacy, self-report-measures, teacher-ai-competency, technology-acceptance-model]
 source_depth: full text
 verified: [citation, numbers]
 ---

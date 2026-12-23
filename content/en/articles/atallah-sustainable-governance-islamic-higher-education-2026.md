@@ -26,7 +26,6 @@ ai_assist:
     role: drafting
     date: "2026-12-20"
     agent: hermes-agent
-connected_concepts: [cognitive-offloading, educational-policy-ai, equity-in-ai-education, ethics, generative-ai, governance, higher-ed, meta-analysis-systematic-review, privacy, sustainability, theories-and-frameworks]
 source_depth: full text
 verified: [citation, numbers]
 ---

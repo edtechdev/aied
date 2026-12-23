@@ -27,7 +27,6 @@ ai_assist:
     role: drafting
     date: "2026-12-20"
     agent: hermes-agent
-connected_concepts: [agency, anxiety-and-stress, conversational-ai, feedback, generative-ai, higher-ed, language-learning, learners, mixed-methods-research, oral-assessment, scaffolding, self-regulated-learning, sociocultural-learning, speaking-and-presentation, speech-and-voice-technologies, undergraduate-education]
 source_depth: full text
 verified: [citation, numbers]
 ---

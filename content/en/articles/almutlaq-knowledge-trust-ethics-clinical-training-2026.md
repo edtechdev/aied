@@ -26,7 +26,6 @@ ai_assist:
     role: drafting
     date: "2026-12-20"
     agent: hermes-agent
-connected_concepts: [ai-literacy, equity-in-ai-education, ethics, higher-ed, human-in-the-loop-ai, learning-gains, medical-education, privacy, self-report-measures, trust, trust-calibration]
 source_depth: full text
 verified: [citation, numbers]
 ---

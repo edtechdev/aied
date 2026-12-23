@@ -28,7 +28,6 @@ ai_assist:
     role: drafting
     date: "2026-12-20"
     agent: hermes-agent
-connected_concepts: [assessment, chemistry-education, generative-ai, global-south, higher-ed, item-response-theory, mixed-methods-research, prior-knowledge, prompt-engineering, qualitative-research, quantitative-research, reflection, rubrics, scaffolding, teacher-ai-competency, teacher-education, tpack]
 source_depth: full text
 verified: [citation, numbers]
 ---

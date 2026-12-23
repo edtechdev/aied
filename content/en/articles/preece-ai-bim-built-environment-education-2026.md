@@ -24,7 +24,6 @@ ai_assist:
     role: drafting
     date: "2026-12-20"
     agent: hermes-agent
-connected_concepts: [adaptive-learning, ai-technologies, collaborative-learning, curriculum-design, engineering-education, ethics, higher-ed, learning-design, personalized-learning]
 source_depth: full text
 verified: [citation, numbers]
 ---

@@ -26,7 +26,6 @@ ai_assist:
     role: drafting
     date: "2026-12-21"
     agent: hermes-agent
-connected_concepts: [ai-avatars-and-synthetic-instructors, assessment-validity, cognitive-load-theory, design-based-research, game-based-learning, generative-ai, learning-gains, quantitative-research, self-regulated-learning, self-report-measures, storytelling-in-education, virtual-and-augmented-reality]
 source_depth: full text
 verified: [citation, numbers]
 ---

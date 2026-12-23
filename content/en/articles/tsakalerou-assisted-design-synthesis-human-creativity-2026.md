@@ -27,7 +27,6 @@ ai_assist:
     role: drafting
     date: "2026-12-21"
     agent: hermes-agent
-connected_concepts: [academic-integrity, assessment-validity, cognitive-offloading, collaborative-learning, creativity, engineering-education, generative-ai, human-ai-collaboration, problem-solving, prompt-engineering, quantitative-research, self-efficacy, self-report-measures, student-ai-interaction]
 source_depth: full text
 verified: [citation, numbers]
 ---

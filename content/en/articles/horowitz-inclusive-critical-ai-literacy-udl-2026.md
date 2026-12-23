@@ -27,7 +27,6 @@ ai_assist:
     role: drafting
     date: "2026-12-20"
     agent: hermes-agent
-connected_concepts: [accessibility, ai-use-disclosure, bias-mitigation, critical-ai-literacy, critical-pedagogy, critical-thinking, design-thinking, equity-in-ai-education, ethics, feedback, higher-ed, inclusive-learning, learning-design, meta-analysis-systematic-review, teacher-role, universal-design-for-learning]
 source_depth: full text
 verified: [citation, numbers]
 ---

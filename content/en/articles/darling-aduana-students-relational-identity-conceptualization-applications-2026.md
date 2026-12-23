@@ -27,7 +27,6 @@ ai_assist:
     role: drafting
     date: "2026-12-20"
     agent: hermes-agent
-connected_concepts: [agency, creativity, critical-ai-literacy, critical-thinking, ethics, generative-ai, human-in-the-loop-ai, learner-identity, project-based-learning, secondary-education, student-ai-interaction]
 source_depth: full text
 verified: [citation, numbers]
 ---

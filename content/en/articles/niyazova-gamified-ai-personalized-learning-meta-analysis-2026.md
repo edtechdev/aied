@@ -25,7 +25,6 @@ ai_assist:
     role: drafting
     date: "2026-12-20"
     agent: hermes-agent
-connected_concepts: [adaptive-learning, cognitive-load-theory, generative-ai, intelligent-tutoring, k-12, meta-analysis-systematic-review, pedagogy, personalized-learning, primary-education, secondary-education, self-determination-theory, student-engagement]
 source_depth: full text
 verified: [citation, numbers]
 ---

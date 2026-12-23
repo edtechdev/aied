@@ -15,8 +15,6 @@ pedagogy: [self-regulated-learning, scaffolding, reflection]
 assessment: [feedback, formative-assessment, ai-feedback-quality]
 methods: [mixed-methods-research]
 foundations: [critical-thinking, ai-literacy]
-connected_concepts: [self-regulated-learning, critical-thinking, feedback-literacy, ai-feedback-quality, scaffolding]
-connected_articles: [chatgpt-academic-writing-quality-ownership-2026, yuan-genai-feedback-writing-self-regulation-2026, ai-dependence-academic-writing-ipace-2026, wardat-chatgpt-efl-writing-rct-2026]
 contributors: [editor]
 source_depth: full text
 ai_assist:

@@ -27,7 +27,6 @@ ai_assist:
     role: drafting
     date: "2026-12-21"
     agent: hermes-agent
-connected_concepts: [critical-thinking, educational-measurement, equity-in-ai-education, ethics, explainable-ai, generative-ai, human-in-the-loop-ai, learning-analytics, learning-theories, llm, privacy, quantitative-research]
 source_depth: full text
 verified: [citation, numbers]
 ---

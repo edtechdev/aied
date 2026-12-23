@@ -25,7 +25,6 @@ ai_assist:
     role: drafting
     date: "2026-12-21"
     agent: hermes-agent
-connected_concepts: [cognitive-offloading, cognitive-surrender, distributed-cognition, embodied-learning, llm, metaphors-and-analogies, prior-knowledge, trust, trust-calibration]
 source_depth: full text
 verified: [citation, numbers]
 ---

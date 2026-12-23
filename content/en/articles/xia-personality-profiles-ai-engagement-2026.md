@@ -22,7 +22,6 @@ assessment: [self-report-measures]
 methods: [latent-profile-analysis, quantitative-research]
 foundations: [theories-and-frameworks, interpreting-and-applying-aied-research]
 ethics: [differential-effects-across-learner-groups]
-connected_concepts: [latent-profile-analysis, student-engagement, generative-ai, personalized-learning, self-regulated-learning, self-report-measures, differential-effects-across-learner-groups, motivation]
 contributors: [editor]
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017

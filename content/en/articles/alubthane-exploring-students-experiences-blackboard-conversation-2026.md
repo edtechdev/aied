@@ -26,7 +26,6 @@ ai_assist:
     role: drafting
     date: "2026-12-20"
     agent: hermes-agent
-connected_concepts: [cognitive-load-theory, conversational-ai, graduate-education, higher-ed, learner-identity, qualitative-research, socratic-method, student-ai-interaction, student-engagement, technology-acceptance-model, trust]
 source_depth: full text
 verified: [citation, numbers]
 ---

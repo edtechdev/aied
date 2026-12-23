@@ -29,7 +29,6 @@ ai_assist:
     role: revision
     date: "2026-12-21"
     agent: "Codex"
-connected_concepts: [desirable-difficulties, generative-ai, higher-ed, icap-framework, learners, learning-analytics, metacognition, self-regulated-learning, transfer-of-learning, prerequisite-skills]
 source_depth: full text
 verified: [citation, numbers]
 ---

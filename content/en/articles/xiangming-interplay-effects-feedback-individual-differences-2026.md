@@ -27,7 +27,6 @@ ai_assist:
     role: drafting
     date: "2026-12-21"
     agent: hermes-agent
-connected_concepts: [ai-literacy, anxiety-and-stress, feedback, feedback-literacy, formative-assessment, generative-ai, quantitative-research, self-regulated-learning, student-engagement]
 source_depth: full text
 verified: [citation, numbers]
 ---

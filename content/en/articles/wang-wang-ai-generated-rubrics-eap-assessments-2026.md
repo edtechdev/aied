@@ -22,7 +22,6 @@ assessment: [assessment-validity, educational-measurement, summative-assessment]
 methods: [quantitative-research]
 foundations: []
 ethics: [bias-mitigation]
-connected_concepts: [rubrics, assessment-validity, english-education, higher-ed, generative-ai, human-in-the-loop-ai, educational-measurement]
 contributors: [editor]
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017

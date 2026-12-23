@@ -29,7 +29,6 @@ ai_assist:
     role: drafting
     date: "2026-12-21"
     agent: hermes-agent
-connected_concepts: [academic-integrity, automated-assessment, equity-in-ai-education, feedback, generative-ai, governance, hallucination-risk, human-in-the-loop-ai, llm, meta-analysis-systematic-review, privacy, self-directed-learning, teacher-role]
 source_depth: full text
 verified: [citation, numbers]
 ---

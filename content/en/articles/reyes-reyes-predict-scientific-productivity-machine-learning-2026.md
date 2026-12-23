@@ -26,7 +26,6 @@ ai_assist:
     role: drafting
     date: "2026-12-20"
     agent: hermes-agent
-connected_concepts: [academic-integrity, ai-literacy, critical-thinking, generative-ai, learning-sciences, machine-learning, quantitative-research, self-regulated-learning, tpack, undergraduate-education]
 source_depth: full text
 verified: [citation, numbers]
 ---

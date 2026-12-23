@@ -27,7 +27,6 @@ ai_assist:
     role: drafting
     date: "2026-12-21"
     agent: hermes-agent
-connected_concepts: [computational-thinking, critical-thinking, curriculum-design, generative-ai, governance, machine-learning, quantitative-research, tpack]
 source_depth: full text
 verified: [citation, numbers]
 ---

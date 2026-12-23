@@ -27,7 +27,6 @@ ai_assist:
     role: drafting
     date: "2026-12-21"
     agent: hermes-agent
-connected_concepts: [equity-in-ai-education, governance, institutional-ai-infrastructure, privacy, quantitative-research, self-report-measures, sustainability, technology-acceptance-model, virtual-and-augmented-reality]
 source_depth: full text
 verified: [citation, numbers]
 ---

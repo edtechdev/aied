@@ -27,7 +27,6 @@ ai_assist:
     role: drafting
     date: "2026-12-21"
     agent: hermes-agent
-connected_concepts: [activity-theory-aied, agency, collaborative-learning, design-based-research, generative-ai, human-ai-collaboration, llm, network-analysis, privacy, scaffolding, student-ai-interaction]
 source_depth: full text
 verified: [citation, numbers]
 ---

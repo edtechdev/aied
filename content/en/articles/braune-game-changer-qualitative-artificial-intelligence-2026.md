@@ -26,7 +26,6 @@ ai_assist:
     role: drafting
     date: "2026-12-21"
     agent: hermes-agent
-connected_concepts: [educational-nlp, generative-ai, hallucination-risk, higher-ed, human-ai-collaboration, llm, misconceptions, prior-knowledge, prompt-engineering, qualitative-research, science-education]
 source_depth: full text
 verified: [citation, numbers]
 ---

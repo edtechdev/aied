@@ -29,7 +29,6 @@ ai_assist:
     role: drafting
     date: "2026-12-20"
     agent: hermes-agent
-connected_concepts: [higher-ed, privacy, reflection]
 ---
 
 > **Synthesis:** Wright and Osunbunmi (2026) propose STRIDE, a [[learning-design|learning design]] framework that adapts backward design to assignments in [[generative-ai|generative AI]]-mediated courses. The authors argue that the central question is not whether students may use AI but which cognitive work must remain theirs and how evidence of that work will be collected. STRIDE expands backward design into six components: student outcomes, thinking ownership, role of AI, instructions, documentation, and evaluation. Student outcomes and thinking ownership clarify desired results; documentation and evaluation specify acceptable evidence; the role of AI and instructions shape the learning experience. The editorial applies the framework retrospectively to a senior polymer engineering assignment, defining AI as a formulation design critic and requiring students to show their pre-AI reasoning, verify AI claims, and defend a final recommendation. The authors present STRIDE as a conceptual [[theories-and-frameworks|framework]] with one illustrative redesign, not an empirical study, and state that the redesign has not been implemented or evaluated.

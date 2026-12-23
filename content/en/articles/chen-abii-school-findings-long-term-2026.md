@@ -29,7 +29,6 @@ ai_assist:
     role: drafting
     date: "2026-12-21"
     agent: hermes-agent
-connected_concepts: [adaptive-learning, assessment, educational-policy-ai, educational-robotics, equity-in-ai-education, human-ai-collaboration, intelligent-tutoring, learning-analytics, longitudinal-research, mixed-methods-research, motivation, personalized-learning, privacy, scaffolding, student-engagement, student-experience, teacher-role]
 source_depth: full text
 verified: [citation, numbers]
 ---

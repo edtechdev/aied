@@ -29,7 +29,6 @@ ai_assist:
     role: drafting
     date: "2026-12-21"
     agent: hermes-agent
-connected_concepts: [assessment, assessment-validity, collaborative-learning, computational-thinking, educational-measurement, educational-policy-ai, educational-robotics, equity-in-ai-education, experiential-learning, global-south, primary-education, rct]
 source_depth: full text
 verified: [citation, numbers]
 ---

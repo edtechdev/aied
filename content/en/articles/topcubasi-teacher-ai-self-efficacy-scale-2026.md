@@ -25,7 +25,6 @@ ai_assist:
     role: drafting
     date: "2026-12-20"
     agent: hermes-agent
-connected_concepts: [ai-technologies, k-12, pedagogy, self-efficacy, teacher-ai-competency, teacher-education, teacher-role]
 source_depth: full text
 verified: [citation, numbers]
 ---

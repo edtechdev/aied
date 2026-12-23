@@ -25,7 +25,6 @@ ai_assist:
     role: drafting
     date: "2026-12-20"
     agent: hermes-agent
-connected_concepts: [bias-mitigation, culturally-relevant-pedagogy, equity-in-ai-education, explainable-ai, global-south, k-12, learning-analytics, machine-learning, multilingual-learning, quantitative-research]
 source_depth: full text
 verified: [citation, numbers]
 ---

@@ -26,7 +26,6 @@ ai_assist:
     role: drafting
     date: "2026-12-21"
     agent: hermes-agent
-connected_concepts: [academic-integrity, ai-detection, assessment-validity, educational-policy-ai, generative-ai, higher-ed, llm, quantitative-research, remote-proctoring, summative-assessment]
 source_depth: full text
 verified: [citation, numbers]
 ---

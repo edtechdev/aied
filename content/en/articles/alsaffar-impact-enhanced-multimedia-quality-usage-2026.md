@@ -27,7 +27,6 @@ ai_assist:
     role: drafting
     date: "2026-12-21"
     agent: hermes-agent
-connected_concepts: [adaptive-learning, quantitative-research, scaffolding, self-determination-theory, self-efficacy, self-regulated-learning, self-report-measures, student-engagement, technology-acceptance-model, theories-and-frameworks]
 source_depth: full text
 verified: [citation, numbers]
 ---

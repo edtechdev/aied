@@ -29,7 +29,6 @@ ai_assist:
     role: drafting
     date: "2026-12-20"
     agent: hermes-agent
-connected_concepts: [academic-integrity, ai-detection, ai-use-disclosure, anxiety-and-stress, assessment-validity, educational-policy-ai, framing-ai-use-for-students, generative-ai, self-report-measures]
 source_depth: full text
 verified: [citation, numbers]
 ---

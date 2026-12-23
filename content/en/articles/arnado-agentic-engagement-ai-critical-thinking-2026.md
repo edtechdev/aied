@@ -27,7 +27,6 @@ ai_assist:
     role: drafting
     date: "2026-12-22"
     agent: hermes-agent
-connected_concepts: [agency, ai-literacy, cognitive-offloading, critical-ai-literacy, critical-thinking, generative-ai, metacognition, quantitative-research, science-education, self-regulated-learning, self-report-measures, teacher-education]
 source_depth: full text
 verified: [citation, numbers]
 ---

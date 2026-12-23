@@ -28,7 +28,6 @@ ai_assist:
     role: drafting
     date: "2026-12-20"
     agent: hermes-agent
-connected_concepts: [activity-theory-aied, curriculum-design, edtech-platform, equity-in-ai-education, generative-ai, governance, higher-ed, medical-education, pedagogy, privacy, prompt-engineering, reflection]
 source_depth: full text
 verified: [citation, numbers]
 ---

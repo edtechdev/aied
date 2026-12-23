@@ -27,7 +27,6 @@ ai_assist:
     role: drafting
     date: "2026-12-21"
     agent: hermes-agent
-connected_concepts: [adaptive-learning, digital-divide, governance, human-in-the-loop-ai, learning-analytics, metacognition, mixed-methods-research, open-education, personalized-learning, scaffolding, self-regulated-learning, student-engagement]
 source_depth: full text
 verified: [citation, numbers]
 ---

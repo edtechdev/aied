@@ -28,7 +28,6 @@ ai_assist:
     role: drafting
     date: "2026-12-21"
     agent: hermes-agent
-connected_concepts: [adaptive-learning, agency, feedback, game-based-learning, generative-ai, intelligent-tutoring, learning-analytics, meta-analysis-systematic-review, motivation, privacy, professional-training, self-determination-theory, student-engagement, teacher-ai-competency]
 source_depth: full text
 verified: [citation, numbers]
 ---

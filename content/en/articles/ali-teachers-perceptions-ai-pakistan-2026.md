@@ -25,7 +25,6 @@ ai_assist:
     role: drafting
     date: "2026-12-20"
     agent: hermes-agent
-connected_concepts: [assessment, educational-policy-ai, higher-ed, pedagogy, teacher-ai-competency, teacher-education, teacher-role, undergraduate-education]
 source_depth: full text
 verified: [citation, numbers]
 ---

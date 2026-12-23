@@ -26,7 +26,6 @@ ai_assist:
     role: drafting
     date: "2026-12-20"
     agent: hermes-agent
-connected_concepts: [cognitive-offloading, generative-ai, item-response-theory, k-12, learning-gains, math-education, self-efficacy, self-report-measures]
 source_depth: full text
 verified: [citation, numbers]
 ---

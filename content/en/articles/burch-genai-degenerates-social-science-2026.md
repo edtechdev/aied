@@ -27,7 +27,6 @@ ai_assist:
     role: drafting
     date: "2026-12-21"
     agent: hermes-agent
-connected_concepts: [cognitive-offloading, critical-pedagogy, critical-thinking, critiques-of-ai-in-education, deskilling, educational-policy-ai, equity-in-ai-education, evaluative-judgment, generative-ai, sustainability]
 source_depth: full text
 verified: [citation, numbers]
 ---

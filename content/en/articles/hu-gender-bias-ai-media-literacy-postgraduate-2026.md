@@ -22,7 +22,6 @@ assessment: []
 methods: []
 foundations: [ai-literacy, information-and-media-literacy]
 ethics: [equity-in-ai-education, bias-mitigation]
-connected_concepts: [ai-literacy, information-and-media-literacy, equity-in-ai-education, bias-mitigation, generative-ai, arts-and-media-education, reflection]
 contributors: [editor]
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017

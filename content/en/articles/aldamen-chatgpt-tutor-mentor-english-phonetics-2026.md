@@ -27,7 +27,6 @@ ai_assist:
     role: drafting
     date: "2026-12-21"
     agent: hermes-agent
-connected_concepts: [ai-literacy, generative-ai, human-in-the-loop-ai, qualitative-research, scaffolding, self-regulated-learning, socratic-method, speech-and-voice-technologies, student-engagement, trust]
 source_depth: full text
 verified: [citation, numbers]
 ---

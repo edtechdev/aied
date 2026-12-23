@@ -20,7 +20,6 @@ assessment: [self-report-measures, rubrics, learning-gains, academic-integrity]
 methods: [mixed-methods-research]
 foundations: [ai-literacy, information-and-media-literacy, critical-thinking, misconceptions]
 ethics: [ethics, privacy]
-connected_concepts: [ai-literacy, information-and-media-literacy, prompt-engineering, self-report-measures, misconceptions, libraries, librarians, rubrics]
 contributors: [editor]
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017

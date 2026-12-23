@@ -24,7 +24,6 @@ ai_assist:
     role: drafting
     date: "2026-12-20"
     agent: hermes-agent
-connected_concepts: [assessment, educational-measurement, higher-ed, learners, machine-learning, meta-analysis-systematic-review]
 source_depth: full text
 verified: [citation, numbers]
 ---

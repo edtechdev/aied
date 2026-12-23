@@ -27,7 +27,6 @@ ai_assist:
     role: drafting
     date: "2026-12-21"
     agent: hermes-agent
-connected_concepts: [assessment-validity, bias-mitigation, career-development-and-readiness, educational-nlp, higher-ed, psychometrically-aware-ai, quantitative-research, self-efficacy, self-report-measures, social-emotional-learning]
 source_depth: full text
 verified: [citation, numbers]
 ---

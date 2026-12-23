@@ -26,7 +26,6 @@ ai_assist:
     role: drafting
     date: "2026-12-21"
     agent: hermes-agent
-connected_concepts: [adaptive-learning, cognitive-load-theory, generative-ai, mixed-methods-research, motivation, online-teaching-and-learning, personalized-learning, self-directed-learning, self-report-measures, student-engagement]
 source_depth: full text
 verified: [citation, numbers]
 ---

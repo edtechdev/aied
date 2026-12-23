@@ -28,7 +28,6 @@ ai_assist:
     role: drafting
     date: "2026-12-21"
     agent: hermes-agent
-connected_concepts: [assessment-validity, automated-assessment, experiential-learning, formative-assessment, human-ai-collaboration, llm, metacognition, privacy, quantitative-research, rubrics, self-assessment, transfer-of-learning]
 source_depth: full text
 verified: [citation, numbers]
 ---

@@ -26,7 +26,6 @@ ai_assist:
     role: drafting
     date: "2026-12-21"
     agent: hermes-agent
-connected_concepts: [generative-ai, professional-training, prompt-engineering, quantitative-research, scaffolding, self-directed-learning, self-report-measures, teacher-ai-competency, teacher-role, technology-acceptance-model, trust]
 source_depth: full text
 verified: [citation, numbers]
 ---

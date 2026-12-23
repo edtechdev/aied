@@ -27,7 +27,6 @@ ai_assist:
     role: drafting
     date: "2026-12-21"
     agent: hermes-agent
-connected_concepts: [cognitive-load-theory, creativity, differential-effects-across-learner-groups, generative-ai, language-learning, metacognition, mixed-methods-research, prior-knowledge, project-based-learning, prompt-engineering, quantitative-research, scaffolding, teacher-role, worked-examples]
 source_depth: full text
 verified: [citation, numbers]
 ---

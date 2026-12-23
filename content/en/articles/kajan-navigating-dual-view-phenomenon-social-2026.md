@@ -29,7 +29,6 @@ ai_assist:
     role: drafting
     date: "2026-12-21"
     agent: hermes-agent
-connected_concepts: [academic-integrity, ai-literacy, assessment, belonging, cognitive-offloading, conversational-ai, critical-ai-literacy, equity-in-ai-education, generative-ai, governance, quantitative-research, self-regulated-learning, teacher-role, technology-acceptance-model, tpack]
 source_depth: full text
 verified: [citation, numbers]
 ---

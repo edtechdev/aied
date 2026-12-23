@@ -28,7 +28,6 @@ ai_assist:
     role: drafting
     date: "2026-12-21"
     agent: hermes-agent
-connected_concepts: [adaptive-learning, ai-literacy, assistive-technology, digital-divide, explainable-ai, inclusive-learning, learning-gains, mixed-methods-research, self-efficacy, special-education, technology-acceptance-model, universal-design-for-learning, usability-research]
 source_depth: full text
 verified: [citation, numbers]
 ---

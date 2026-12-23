@@ -27,7 +27,6 @@ ai_assist:
     role: drafting
     date: "2026-12-21"
     agent: hermes-agent
-connected_concepts: [academic-integrity, ai-use-disclosure, critical-ai-literacy, digital-divide, ethics, generative-ai, hallucination-risk, privacy, qualitative-research]
 source_depth: full text
 verified: [citation, numbers]
 ---

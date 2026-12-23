@@ -24,7 +24,6 @@ ai_assist:
     role: drafting
     date: "2026-12-21"
     agent: hermes-agent
-connected_concepts: [developmental-psychology, educational-robotics, language-learning, multimodal, personalized-learning, speech-and-voice-technologies]
 source_depth: full text
 verified: [citation, numbers]
 ---

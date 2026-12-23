@@ -29,7 +29,6 @@ ai_assist:
     role: drafting
     date: "2026-12-20"
     agent: hermes-agent
-connected_concepts: [agency, assessment-validity, authentic-assessment, bias-mitigation, educational-nlp, equity-in-ai-education, experiential-learning, explainable-ai, governance, human-ai-collaboration, human-in-the-loop-ai, mixed-methods-research, social-emotional-learning]
 source_depth: full text
 verified: [citation, numbers]
 ---

@@ -27,7 +27,6 @@ ai_assist:
     role: drafting
     date: "2026-12-21"
     agent: hermes-agent
-connected_concepts: [collaborative-learning, ethics, generative-ai, privacy, prompt-engineering, qualitative-research, reflection, scaffolding, secondary-education, self-efficacy, teacher-ai-competency, technology-acceptance-model, tpack, trust]
 source_depth: full text
 verified: [citation, numbers]
 ---

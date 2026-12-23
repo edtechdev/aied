@@ -27,7 +27,6 @@ ai_assist:
     role: drafting
     date: "2026-12-21"
     agent: hermes-agent
-connected_concepts: [bias-mitigation, business-education, critical-pedagogy, curriculum-design, generative-ai, human-ai-collaboration, llm, prompt-engineering, qualitative-research]
 source_depth: full text
 verified: [citation, numbers]
 ---

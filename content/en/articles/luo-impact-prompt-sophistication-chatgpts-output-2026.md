@@ -26,7 +26,6 @@ ai_assist:
     role: drafting
     date: "2026-12-21"
     agent: hermes-agent
-connected_concepts: [ai-feedback-quality, ai-literacy, automated-essay-scoring, feedback-literacy, generative-ai, language-learning, llm, prompt-engineering, writing-education]
 source_depth: full text
 verified: [citation, numbers]
 ---

@@ -35,8 +35,6 @@ ai_assist:
     role: revision
     date: "2026-12-15"
     agent: hermes-agent
-connected_concepts: [technology-acceptance-model, student-experience, institutional-ai-infrastructure, academic-integrity, theories-and-frameworks, self-report-measures]
-connected_articles: [teo-ai-adoption-tertiary-meta-analysis-2026, lu-genai-acceptance-disciplinary-contexts-2026, alrahmi-org-drivers-ai-adoption-he-2026, akbaba-nursing-ai-experiences-tam-2026]
 ---
 
 > **Synthesis:** Tang et al. (2026) surveyed students who met [[generative-ai|generative AI]] in courses taught by [[teacher-role|faculty]] in a coordinated campus fellowship, to see what makes students willing to keep using it. Across nine fellows' courses at one [[higher-ed|university]], students rated the tools easy to use but only moderately useful for their learning, and the study's structural model found that usefulness carried more weight than convenience in their attitudes and their intention to use. Ease of use mattered mainly because it made the tools seem more useful; its direct link to attitude was not significant. The authors read that as a sign that [[usability-research|usability]] has become a baseline expectation, with students asking whether the tool adds value to their work. Because the design is one cross-sectional survey of [[self-report-measures|self-reported]] intention in one semester at a single university, it shows how these students' views fit together, not whether the fellowship changed them or whether stated intention becomes use.

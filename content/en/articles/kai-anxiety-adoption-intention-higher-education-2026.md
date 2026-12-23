@@ -27,7 +27,6 @@ ai_assist:
     role: drafting
     date: "2026-12-21"
     agent: hermes-agent
-connected_concepts: [anxiety-and-stress, generative-ai, higher-ed, quantitative-research, self-efficacy, self-report-measures, technology-acceptance-model, theories-and-frameworks]
 source_depth: full text
 verified: [citation, numbers]
 ---

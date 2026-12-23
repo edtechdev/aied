@@ -26,7 +26,6 @@ ai_assist:
     role: drafting
     date: "2026-12-20"
     agent: hermes-agent
-connected_concepts: [affective-computing, cognitive-load-theory, embodied-learning, feedback, formative-assessment, higher-ed, learning-analytics, mixed-methods-research, quantitative-research, teacher-role]
 source_depth: full text
 verified: [citation, numbers]
 ---

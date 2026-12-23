@@ -27,7 +27,6 @@ ai_assist:
     role: drafting
     date: "2026-12-21"
     agent: hermes-agent
-connected_concepts: [ai-literacy, assessment, cognitive-load-theory, early-childhood-elementary-ai-education, embodied-learning, ethics, executive-function, quantitative-research, storytelling-in-education, transfer-of-learning]
 source_depth: full text
 verified: [citation, numbers]
 ---

@@ -25,7 +25,6 @@ ai_assist:
     role: drafting
     date: "2026-12-20"
     agent: hermes-agent
-connected_concepts: [distributed-cognition, english-education, generative-ai, higher-ed, metacognition, reading-education, reflection, scaffolding, self-regulated-learning, teacher-role, undergraduate-education]
 source_depth: full text
 verified: [citation, numbers]
 ---

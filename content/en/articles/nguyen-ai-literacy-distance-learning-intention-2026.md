@@ -25,7 +25,6 @@ ai_assist:
     role: drafting
     date: "2026-12-20"
     agent: hermes-agent
-connected_concepts: [adult-learning, ai-literacy, mindset, motivation, online-teaching-and-learning, professional-training, self-determination-theory, self-report-measures, student-engagement]
 source_depth: full text
 verified: [citation, numbers]
 ---

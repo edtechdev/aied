@@ -33,8 +33,6 @@ ai_assist:
     role: revision
     date: "2026-12-16"
     agent: hermes-agent
-connected_concepts: [scaffolding, productive-failure, help-seeking, self-regulated-learning, intelligent-tutoring, anxiety-and-stress]
-connected_articles: [one-click-away-khanmigo-two-year-school-experiment-2026, studentbench-ai-human-tutoring-gre-2026, kestin-ai-tutoring-outperforms-active-learning-rct-2025, chatgpt-hints-human-tutor-learning-gains-2024, brcic-effortless-trap-productive-struggle-2026]
 ---
 
 > **Synthesis:** Ennion and McLellan randomized students at an English sixth-form college to a human tutor, Khan Academy's GenAI tutor (Khanmigo Lite), or unguided internet search on mathematics problems set above the A-level curriculum. Human tutoring produced the calmest experience: the lowest perceived difficulty in both sections, the most attempts, and the fewest stressed students. The GenAI tutor did not make the work feel easier, but its students reported more effort than human-tutored students by the second section and, descriptively, less stress than internet searchers. The authors read this as a distinct, partial form of co-regulation useful in independent practice, not a replacement for teaching; no learning measure was taken.

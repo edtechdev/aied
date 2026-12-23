@@ -26,7 +26,6 @@ ai_assist:
     role: drafting
     date: "2026-12-20"
     agent: hermes-agent
-connected_concepts: [ai-feedback-quality, assessment-validity, digital-divide, equity-in-ai-education, feedback, formative-assessment, language-learning, mixed-methods-research, writing-education]
 source_depth: full text
 verified: [citation, numbers]
 ---

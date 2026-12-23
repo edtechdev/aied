@@ -25,7 +25,6 @@ ai_assist:
     role: drafting
     date: "2026-12-20"
     agent: hermes-agent
-connected_concepts: [critical-thinking, generative-ai, math-education, network-analysis, qualitative-research, reflection, statistics-and-data-science-education, undergraduate-education, writing-education]
 source_depth: full text
 verified: [citation, numbers]
 ---

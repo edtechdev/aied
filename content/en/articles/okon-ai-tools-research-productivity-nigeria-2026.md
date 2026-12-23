@@ -25,7 +25,6 @@ ai_assist:
     role: drafting
     date: "2026-12-20"
     agent: hermes-agent
-connected_concepts: [academic-integrity, ai-literacy, experiential-learning, global-south, graduate-education, human-ai-collaboration, institutional-ai-infrastructure, quantitative-research, self-report-measures]
 source_depth: full text
 verified: [citation, numbers]
 ---

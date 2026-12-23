@@ -27,7 +27,6 @@ ai_assist:
     role: drafting
     date: "2026-12-21"
     agent: hermes-agent
-connected_concepts: [bloom-taxonomy, cognitive-load-theory, generative-ai, learning-gains, limitations-in-aied-research, meta-analysis-systematic-review, metacognition, scaffolding, self-regulated-learning, technology-acceptance-model]
 source_depth: full text
 verified: [citation, numbers]
 ---

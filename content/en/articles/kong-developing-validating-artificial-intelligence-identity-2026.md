@@ -27,7 +27,6 @@ ai_assist:
     role: drafting
     date: "2026-12-21"
     agent: hermes-agent
-connected_concepts: [ai-literacy, assessment-validity, belonging, career-development-and-readiness, collaborative-learning, learner-identity, machine-learning, project-based-learning, quantitative-research, self-efficacy, situated-learning, student-engagement]
 source_depth: full text
 verified: [citation, numbers]
 ---

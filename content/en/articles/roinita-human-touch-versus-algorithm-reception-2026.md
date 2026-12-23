@@ -25,7 +25,6 @@ ai_assist:
     role: drafting
     date: "2026-12-21"
     agent: hermes-agent
-connected_concepts: [arts-and-media-education, creativity, evaluative-judgment, generative-ai, humanities-education, llm, quantitative-research, trust]
 source_depth: full text
 verified: [citation, numbers]
 ---

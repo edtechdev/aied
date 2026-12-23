@@ -28,7 +28,6 @@ ai_assist:
     role: drafting
     date: "2026-12-20"
     agent: hermes-agent
-connected_concepts: [ai-literacy, assessment-validity, critical-thinking, educational-policy-ai, equity-in-ai-education, generative-ai, governance, higher-ed, institutional-ai-infrastructure, qualitative-research]
 source_depth: full text
 verified: [citation, numbers]
 ---

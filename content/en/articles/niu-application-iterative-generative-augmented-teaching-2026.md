@@ -28,7 +28,6 @@ ai_assist:
     role: drafting
     date: "2026-12-21"
     agent: hermes-agent
-connected_concepts: [case-based-learning, cognitive-load-theory, critical-ai-literacy, generative-ai, knowledge-graph, learning-gains, medical-education, quantitative-research, rag, scaffolding, self-regulated-learning, transfer-of-learning, trust]
 source_depth: full text
 verified: [citation, numbers]
 ---

@@ -1,11 +1,13 @@
-"""Detect pages whose only change vs HEAD is the connected-list -> facet migration.
+"""Detect pages whose only change vs HEAD is a connected-list facet refactor.
 
 On 2026-11-19 the closing "Connected Concepts" / "Connected Articles" lists moved from
 markdown body sections into the frontmatter facets connected_concepts / connected_articles.
 That is a structural refactor: it does not touch a page's narrative. The changed-page quality
 gates exist to catch defects an EDIT introduces, so a page whose narrative is byte-identical
 to HEAD (only the connected lists moved) must not be re-audited for pre-existing backlog in
-content the migration never touched.
+content the migration never touched. The reverse refactor — removing connected facets from a
+page without touching narrative (e.g. removing Connected Concepts/Articles/FAQs/Resources from
+article pages to restore the 2026-09-27 rule) — is treated the same way.
 
 The test is deliberately conservative: a page is "migration-only" only if, after removing the
 connected sections from the HEAD body and the connected facets from the working frontmatter,
@@ -65,7 +67,7 @@ def _strip_connected(body, loc):
 
 
 def _strip_connected_facets(fm):
-    return re.sub(r'(?m)^connected_(concepts|articles):.*\n?', '', fm)
+    return re.sub(r'(?m)^connected_(concepts|articles|faqs|resources):.*\n?', '', fm)
 
 
 def _norm(text):
@@ -117,11 +119,16 @@ def _compare(rel_path, head, work):
     # narrative must be unchanged once connected sections are removed from HEAD
     if _norm(_strip_connected(hbody, loc)) != _norm(wbody):
         return False
-    # frontmatter must differ only by the added connected facets
-    if _norm(_strip_connected_facets(wfm)) != _norm(hfm):
+    # Frontmatter must differ only by connected facets, in either direction:
+    #   forward  — working page adds connected facets (the 2026-11-19 migration)
+    #   reverse  — working page removes connected facets (a cleanup that restores
+    #              an older rule, e.g. removing Connected fields from article pages)
+    forward = _norm(_strip_connected_facets(wfm)) == _norm(hfm)
+    reverse = _norm(_strip_connected_facets(hfm)) == _norm(wfm)
+    if not (forward or reverse):
         return False
-    # and the working page must actually carry at least one connected facet (the migration)
-    if not re.search(r'(?m)^connected_(concepts|articles):', wfm):
+    # and one side must actually carry a connected facet being added or removed
+    if not re.search(r'(?m)^connected_(concepts|articles|faqs|resources):', wfm + '\n' + hfm):
         return False
     return True
 

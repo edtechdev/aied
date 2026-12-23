@@ -28,7 +28,6 @@ ai_assist:
     role: drafting
     date: "2026-12-21"
     agent: hermes-agent
-connected_concepts: [agency, agentic-ai, expectancy-value-theory, human-ai-collaboration, motivation, personalized-learning, quantitative-research, scaffolding, self-determination-theory, self-directed-learning, self-efficacy, self-regulated-learning, self-report-measures, technology-acceptance-model, trust]
 source_depth: full text
 verified: [citation, numbers]
 ---

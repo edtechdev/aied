@@ -27,7 +27,6 @@ ai_assist:
     role: drafting
     date: "2026-12-21"
     agent: hermes-agent
-connected_concepts: [ai-literacy, assessment, bloom-taxonomy, critical-ai-literacy, curriculum-design, ethics, generative-ai, inclusive-learning, k-12, lifelong-learning, machine-learning, scaffolding]
 source_depth: full text
 verified: [citation, numbers]
 ---

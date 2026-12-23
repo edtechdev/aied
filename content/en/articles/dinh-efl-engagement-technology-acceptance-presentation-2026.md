@@ -25,7 +25,6 @@ ai_assist:
     role: drafting
     date: "2026-12-20"
     agent: hermes-agent
-connected_concepts: [creativity, critical-thinking, generative-ai, higher-ed, language-learning, problem-solving, self-regulated-learning, student-engagement, technology-acceptance-model, writing-education]
 source_depth: full text
 verified: [citation, numbers]
 ---

@@ -26,7 +26,6 @@ ai_assist:
     role: drafting
     date: "2026-12-20"
     agent: hermes-agent
-connected_concepts: [administrator, ai-literacy, educational-policy-ai, governance, higher-ed, learning-environments-as-systems, student-support-and-success, teacher-role]
 source_depth: full text
 verified: [citation, numbers]
 ---

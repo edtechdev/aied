@@ -26,7 +26,6 @@ ai_assist:
     role: drafting
     date: "2026-12-21"
     agent: hermes-agent
-connected_concepts: [explainable-ai, learning-analytics, machine-learning, open-education, privacy, quantitative-research, secondary-education, self-regulated-learning, student-engagement, student-support-and-success, theories-and-frameworks]
 source_depth: full text
 verified: [citation, numbers]
 ---

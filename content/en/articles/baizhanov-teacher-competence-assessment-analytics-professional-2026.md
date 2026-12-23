@@ -29,7 +29,6 @@ ai_assist:
     role: drafting
     date: "2026-12-20"
     agent: hermes-agent
-connected_concepts: [ai-literacy, assessment-validity, ethics, explainable-ai, governance, learning-analytics, machine-learning, meta-analysis-systematic-review, teacher-ai-competency, tpack]
 source_depth: full text
 verified: [citation, numbers]
 ---

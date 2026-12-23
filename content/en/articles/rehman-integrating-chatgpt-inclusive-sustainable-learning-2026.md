@@ -28,7 +28,6 @@ ai_assist:
     role: drafting
     date: "2026-12-21"
     agent: hermes-agent
-connected_concepts: [conversational-ai, educational-policy-ai, equity-in-ai-education, generative-ai, higher-ed, inclusive-learning, self-determination-theory, self-regulated-learning, sustainability, technology-acceptance-model, theories-and-frameworks]
 source_depth: full text
 verified: [citation, numbers]
 ---

@@ -14,8 +14,6 @@ pedagogy: [worked-examples, problem-solving]
 assessment: [automated-assessment, assessment-validity]
 methods: [benchmark, quantitative-research]
 foundations: [limitations-in-aied-research]
-connected_concepts: [digital-divide, rag, worked-examples, llm, benchmark, equity-in-ai-education]
-connected_articles: [browser-sized-agents-slm-webllm-tutor-2026, beznosko-local-ai-rag-physics-oer-2026, adenuga-rag-pedagogical-ai-2026, access-not-enough-ai-tutoring-2026]
 contributors: [editor]
 source_depth: full text
 ai_assist:

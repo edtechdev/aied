@@ -23,7 +23,6 @@ assessment: [assessment-validity, formative-assessment, feedback, ai-feedback-qu
 methods: [meta-analysis-systematic-review, ai-assisted-educational-research]
 institutions: [governance]
 ethics: [explainable-ai, bias-mitigation, hallucination-risk]
-connected_concepts: [professional-training, generative-ai, llm, human-in-the-loop-ai, assessment-validity, formative-assessment, feedback, ai-feedback-quality, meta-analysis-systematic-review, ai-assisted-educational-research, governance, explainable-ai, bias-mitigation, hallucination-risk]
 contributors: [editor]
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017

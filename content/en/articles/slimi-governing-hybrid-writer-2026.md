@@ -25,7 +25,6 @@ ai_assist:
     role: drafting
     date: "2026-12-20"
     agent: hermes-agent
-connected_concepts: [academic-integrity, ethics, governance, higher-ed, pedagogy, qualitative-research, regulation, writing-education]
 source_depth: full text
 verified: [citation, numbers]
 ethics: [ethics]

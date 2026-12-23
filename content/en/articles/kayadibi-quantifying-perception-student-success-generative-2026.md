@@ -28,7 +28,6 @@ ai_assist:
     role: drafting
     date: "2026-12-21"
     agent: hermes-agent
-connected_concepts: [assessment-validity, educational-measurement, generative-ai, limitations-in-aied-research, meta-analysis-systematic-review, privacy, quantitative-research, self-report-measures, student-experience, usability-research]
 source_depth: full text
 verified: [citation, numbers]
 ---

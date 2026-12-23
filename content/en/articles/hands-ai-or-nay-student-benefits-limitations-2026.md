@@ -23,7 +23,6 @@ methods: [qualitative-research, research-methods-aied]
 foundations: [ai-literacy, framing-ai-use-for-students]
 ethics: [ethics, privacy, accessibility]
 institutions: [educational-policy-ai, shadow-ai]
-connected_concepts: [student-ai-interaction, academic-integrity, educational-policy-ai, ai-literacy, shadow-ai, help-seeking, trust-calibration]
 contributors: [editor]
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017

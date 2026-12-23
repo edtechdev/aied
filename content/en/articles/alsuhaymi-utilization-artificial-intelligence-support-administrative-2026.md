@@ -26,7 +26,6 @@ ai_assist:
     role: drafting
     date: "2026-12-20"
     agent: hermes-agent
-connected_concepts: [administrator, ai-literacy, educational-policy-ai, governance, human-in-the-loop-ai, k-12, privacy, quantitative-research, regulation, special-education, teacher-ai-competency, technology-acceptance-model]
 source_depth: full text
 verified: [citation, numbers]
 ---

@@ -28,7 +28,6 @@ ai_assist:
     role: drafting
     date: "2026-12-21"
     agent: hermes-agent
-connected_concepts: [academic-integrity, assessment-validity, benchmark, bloom-taxonomy, chemistry-education, llm, misconceptions, multilingual-learning, problem-solving, prompt-engineering]
 source_depth: full text
 verified: [citation, numbers]
 ---

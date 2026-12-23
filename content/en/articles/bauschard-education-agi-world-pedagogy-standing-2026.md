@@ -20,7 +20,6 @@ pedagogy: [experiential-learning, project-based-learning, collaborative-learning
 assessment: [authentic-assessment, evaluative-judgment, oral-assessment]
 institutions: [educational-policy-ai]
 ethics: [equity-in-ai-education, trust]
-connected_concepts: [generative-ai, agentic-ai, evaluative-judgment, cognitive-offloading, authentic-assessment, curriculum-design, teacher-role, equity-in-ai-education]
 contributors: [editor]
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017

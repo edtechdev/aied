@@ -24,7 +24,6 @@ ai_assist:
     role: drafting
     date: "2026-12-20"
     agent: hermes-agent
-connected_concepts: [assessment, item-response-theory, learning-analytics]
 source_depth: full text
 verified: [citation, numbers]
 technology: [learning-analytics]

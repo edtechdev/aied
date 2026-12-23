@@ -28,7 +28,6 @@ ai_assist:
     role: drafting
     date: "2026-12-20"
     agent: hermes-agent
-connected_concepts: [academic-integrity, conversational-ai, critical-thinking, formative-assessment, generative-ai, hallucination-risk, human-in-the-loop-ai, k-12, pedagogical-partnerships, qualitative-research, self-regulated-learning, teacher-ai-competency, teacher-role, tpack, trust]
 source_depth: full text
 verified: [citation, numbers]
 ---

@@ -27,7 +27,6 @@ ai_assist:
     role: drafting
     date: "2026-12-20"
     agent: hermes-agent
-connected_concepts: [assessment, assessment-validity, cognitive-offloading, critical-thinking, feedback, generative-ai, learning-gains, prompt-engineering, quantitative-research, self-directed-learning, simulation]
 source_depth: full text
 verified: [citation, numbers]
 ---

@@ -26,7 +26,6 @@ ai_assist:
     role: drafting
     date: "2026-12-20"
     agent: hermes-agent
-connected_concepts: [ai-technologies, anxiety-and-stress, career-development-and-readiness, generative-ai, language-learning, motivation, professional-training, qualitative-research, self-efficacy, student-engagement, teacher-ai-competency, teacher-education, teacher-role]
 source_depth: full text
 verified: [citation, numbers]
 ---

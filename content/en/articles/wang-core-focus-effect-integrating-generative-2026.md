@@ -27,7 +27,6 @@ ai_assist:
     role: drafting
     date: "2026-12-20"
     agent: hermes-agent
-connected_concepts: [civic-and-political-education, constructivist, critical-thinking, generative-ai, higher-ed, knowledge-graph, motivation, peer-assessment, qualitative-research, student-engagement, teacher-role, transfer-of-learning, undergraduate-education]
 source_depth: full text
 verified: [citation, numbers]
 ---

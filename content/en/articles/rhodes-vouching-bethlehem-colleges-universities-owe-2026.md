@@ -27,7 +27,6 @@ ai_assist:
     role: drafting
     date: "2026-12-20"
     agent: hermes-agent
-connected_concepts: [belonging, career-development-and-readiness, conversational-ai, equity-in-ai-education, experiential-learning, governance, higher-ed, human-ai-collaboration, privacy, rag, student-support-and-success]
 source_depth: full text
 verified: [citation, numbers]
 ---

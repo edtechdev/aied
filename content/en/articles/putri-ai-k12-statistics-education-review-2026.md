@@ -21,7 +21,6 @@ methods: [meta-analysis-systematic-review, qualitative-research, design-based-re
 foundations: [ai-literacy, curriculum-design, limitations-in-aied-research, interpreting-and-applying-aied-research]
 pedagogy: [scaffolding, inquiry-based-learning]
 ethics: [accessibility]
-connected_concepts: [statistics-and-data-science-education, machine-learning, ai-literacy, intelligent-tutoring, generative-ai, curriculum-design, learning-gains, visualization]
 contributors: [editor]
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017

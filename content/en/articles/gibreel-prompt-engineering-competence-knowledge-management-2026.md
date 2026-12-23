@@ -27,7 +27,6 @@ ai_assist:
     role: drafting
     date: "2026-12-21"
     agent: hermes-agent
-connected_concepts: [ai-literacy, critical-thinking, generative-ai, higher-ed, human-ai-collaboration, prompt-engineering, quantitative-research, self-report-measures, student-ai-interaction, sustainability, undergraduate-education]
 source_depth: full text
 verified: [citation, numbers]
 ---

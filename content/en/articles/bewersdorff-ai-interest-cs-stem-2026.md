@@ -23,7 +23,6 @@ methods: [quantitative-research]
 foundations: []
 pedagogy: [motivation]
 ethics: []
-connected_concepts: [motivation, stem-education, cs-education, equity-in-ai-education, career-development-and-readiness, self-report-measures, ai-literacy]
 contributors: [editor]
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017

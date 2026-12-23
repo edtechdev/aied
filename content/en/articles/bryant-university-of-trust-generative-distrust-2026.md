@@ -19,7 +19,6 @@ audience: [administrators, faculty developers, instructors, policymakers, resear
 technology: [generative-ai]
 foundations: [agency, learning-design, philosophy-of-ai-in-education, teacher-role]
 ethics: [trust, ethics]
-connected_concepts: [trust, agency, learning-design, philosophy-of-ai-in-education, critical-pedagogy, academic-integrity, governance, teacher-role]
 contributors: [editor]
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017

@@ -27,7 +27,6 @@ ai_assist:
     role: drafting
     date: "2026-12-20"
     agent: hermes-agent
-connected_concepts: [ai-feedback-quality, cognitive-offloading, critical-thinking, educational-nlp, feedback, generative-ai, metacognition, online-teaching-and-learning, writing-education]
 source_depth: full text
 verified: [citation, numbers]
 ---

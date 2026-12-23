@@ -28,7 +28,6 @@ ai_assist:
     role: drafting
     date: "2026-12-21"
     agent: hermes-agent
-connected_concepts: [assessment-validity, automated-question-generation, bloom-taxonomy, generative-ai, hallucination-risk, human-ai-collaboration, human-in-the-loop-ai, item-response-theory, medical-education, prompt-engineering, quantitative-research]
 source_depth: full text
 verified: [citation, numbers]
 ---

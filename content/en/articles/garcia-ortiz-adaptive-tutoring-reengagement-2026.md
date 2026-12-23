@@ -25,7 +25,6 @@ ai_assist:
     role: drafting
     date: "2026-12-20"
     agent: hermes-agent
-connected_concepts: [adaptive-learning, explainable-ai, intelligent-tutoring, learning-analytics, secondary-education, self-regulated-learning]
 source_depth: full text
 verified: [citation, numbers]
 ---

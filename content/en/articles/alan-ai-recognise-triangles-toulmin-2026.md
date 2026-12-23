@@ -26,7 +26,6 @@ ai_assist:
     role: drafting
     date: "2026-12-20"
     agent: hermes-agent
-connected_concepts: [critical-thinking, qualitative-research, scaffolding, simulating-students, teacher-education, teacher-role]
 source_depth: full text
 verified: [citation, numbers]
 ---

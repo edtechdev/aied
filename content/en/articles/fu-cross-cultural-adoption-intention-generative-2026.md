@@ -25,7 +25,6 @@ ai_assist:
     role: drafting
     date: "2026-12-20"
     agent: hermes-agent
-connected_concepts: [generative-ai, higher-ed, institutional-ai-infrastructure, multilingual-learning, prompt-engineering, quantitative-research, self-efficacy, social-norms-ai-use, technology-acceptance-model, theory-of-planned-behavior]
 source_depth: full text
 verified: [citation, numbers]
 ---

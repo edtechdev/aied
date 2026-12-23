@@ -19,7 +19,6 @@ technology: [generative-ai]
 assessment: [assessment, feedback, ai-detection, automated-assessment, self-report-measures, academic-integrity]
 methods: [mixed-methods-research, quantitative-research, qualitative-research]
 ethics: [trust, equity-in-ai-education]
-connected_concepts: [feedback, ai-detection, academic-integrity, assessment, trust, student-experience, higher-ed, self-report-measures]
 contributors: [editor]
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017

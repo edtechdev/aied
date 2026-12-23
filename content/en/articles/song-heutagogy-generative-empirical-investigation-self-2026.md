@@ -28,7 +28,6 @@ ai_assist:
     role: drafting
     date: "2026-12-21"
     agent: hermes-agent
-connected_concepts: [agency, cognitive-offloading, ethics, generative-ai, metacognition, reflection, scaffolding, self-determination-theory, self-directed-learning, self-regulated-learning, self-report-measures, teacher-role]
 source_depth: full text
 verified: [citation, numbers]
 ---

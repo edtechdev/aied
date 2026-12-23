@@ -24,7 +24,6 @@ foundations: [agency, teacher-ai-competency, teacher-role]
 pedagogy: [self-determination-theory, motivation, professional-training, collaborative-learning]
 institutions: [educational-policy-ai, change-management]
 ethics: [trust, privacy, ethics]
-connected_concepts: [self-determination-theory, motivation, agency, teacher-ai-competency, ai-literacy, trust, collaborative-learning, longitudinal-research]
 contributors: [editor]
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017

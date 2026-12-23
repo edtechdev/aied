@@ -29,7 +29,6 @@ ai_assist:
     role: drafting
     date: "2026-12-20"
     agent: hermes-agent
-connected_concepts: [ai-literacy, assessment, critical-thinking, digital-divide, educational-policy-ai, equity-in-ai-education, generative-ai, hallucination-risk, higher-ed, human-ai-collaboration, math-education, meta-analysis-systematic-review, process-oriented-assessment, special-education, tpack]
 source_depth: full text
 verified: [citation, numbers]
 ---

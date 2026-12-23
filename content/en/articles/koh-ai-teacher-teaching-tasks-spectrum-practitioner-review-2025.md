@@ -20,7 +20,6 @@ assessment: [evaluative-judgment]
 methods: [mixed-methods-research, quantitative-research]
 foundations: [teacher-role, human-ai-collaboration, theory-development-aied]
 pedagogy: [bloom-taxonomy]
-connected_concepts: [teacher-role, human-ai-collaboration, pedagogical-agent, bloom-taxonomy, technology-acceptance-model, ai-ed-evaluation, theory-development-aied]
 contributors: [editor]
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017

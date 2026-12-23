@@ -31,10 +31,8 @@ ai_assist:
     role: revision
     date: "2026-12-22"
     agent: "Codex"
-connected_concepts: [academic-integrity, ai-detection, authentic-assessment, cognitive-load-theory, equity-in-ai-education, framing-ai-use-for-students, generative-ai, metacognition, quantitative-research, self-regulated-learning, self-report-measures, writing-education]
 source_depth: full text
 verified: [citation, numbers]
-connected_faqs: [before-an-ai-draft]
 ---
 > **Synthesis:** Harfe and Thomas (2026) ask how much of an [[undergraduate-education|undergraduate]] essay is still [[generative-ai|AI-generated]] when students must produce a chatbot draft and then make it their own, and which student characteristics predict how much they rewrite. The study analyzes 310 final essays from a general education course on human cloning, where every student pasted an AI draft, received the same prompt, and then revised it to state a personal position. Word-level authorship reports from Grammarly's Authorship tool supply the outcome, and the authors present the measure as [[quantitative-research|quantitative evidence]] about revision that [[self-report-measures|self-report surveys]] and [[ai-detection|whole-document detection]] cannot give. On average students kept most of the chatbot text, yet the share they rewrote was higher for STEM majors and for students with stronger standing relative to peers in their major and term. The design reads editing as a sign of [[metacognition]] and deliberately [[framing-ai-use-for-students|reframes AI use for students]] in a course where [[academic-integrity]] concerns usually make disclosure risky. The results are correlational, rest on one prompt in one course, and leave the quality of the edits unexamined.
 

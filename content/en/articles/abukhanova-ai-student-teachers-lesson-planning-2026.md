@@ -27,7 +27,6 @@ ai_assist:
     role: drafting
     date: "2026-12-20"
     agent: hermes-agent
-connected_concepts: [conversational-ai, experiential-learning, feedback, higher-ed, primary-education, scaffolding, science-education, self-efficacy, simulating-students, simulation, teacher-education, teacher-role]
 source_depth: full text
 verified: [citation, numbers]
 ---

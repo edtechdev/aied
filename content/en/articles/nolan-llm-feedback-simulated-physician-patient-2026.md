@@ -27,7 +27,6 @@ ai_assist:
     role: drafting
     date: "2026-12-20"
     agent: hermes-agent
-connected_concepts: [ai-feedback-quality, assessment-validity, automated-assessment, feedback, llm, medical-education, rubrics, simulation]
 source_depth: full text
 verified: [citation, numbers]
 ---

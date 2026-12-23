@@ -16,8 +16,6 @@ pedagogy: [collaborative-learning, self-regulated-learning, metacognition]
 assessment: [feedback, feedback-uptake]
 methods: [qualitative-research]
 foundations: [agency, human-ai-collaboration]
-connected_concepts: [collaborative-learning, self-regulated-learning, metacognition, feedback, feedback-literacy, evaluative-judgment, student-ai-interaction, agency, human-ai-collaboration, generative-ai, learning-analytics, trust]
-connected_articles: [adaptive-ai-scaffold-collaborative-problem-solving-2026, cao-one-layer-two-layer-ai-feedback-2026, ai-feedback-literacy-agentic-engagement-panel-2026]
 contributors: [editor]
 source_depth: full text
 ai_assist:

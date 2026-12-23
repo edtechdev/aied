@@ -28,7 +28,6 @@ ai_assist:
     role: drafting
     date: "2026-12-21"
     agent: hermes-agent
-connected_concepts: [academic-integrity, critical-thinking, desirable-difficulties, engineering-education, equity-in-ai-education, formative-assessment, generative-ai, metacognition, misconceptions, mixed-methods-research, online-teaching-and-learning, scaffolding, student-ai-interaction, transfer-of-learning, undergraduate-education]
 source_depth: full text
 verified: [citation, numbers]
 ---

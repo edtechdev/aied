@@ -28,7 +28,6 @@ ai_assist:
     role: drafting
     date: "2026-12-21"
     agent: hermes-agent
-connected_concepts: [critical-thinking, formative-assessment, generative-ai, metacognition, mixed-methods-research, oral-assessment, problem-solving, reflection, self-regulated-learning, socratic-method, student-engagement]
 source_depth: full text
 verified: [citation, numbers]
 ---

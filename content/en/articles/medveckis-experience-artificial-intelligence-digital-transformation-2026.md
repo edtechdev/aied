@@ -28,7 +28,6 @@ ai_assist:
     role: drafting
     date: "2026-12-21"
     agent: hermes-agent
-connected_concepts: [ai-technologies, change-management, critical-thinking, educational-policy-ai, governance, lifelong-learning, privacy, professional-training, quantitative-research, self-efficacy, teacher-ai-competency]
 source_depth: full text
 verified: [citation, numbers]
 ---

@@ -10,6 +10,9 @@ Deterministic, no model calls. Checks, for every selected page:
     - practice outside 3-5 bullets, limitations outside the configured range (2-6)
     - a figure in those sections that does not appear in the page's own full text
     - a [[wikilink]] whose target slug does not exist
+    - frontmatter for a Connected section (connected_concepts / connected_articles /
+      connected_faqs / connected_resources); article pages carry no such sections
+      (rule change 2026-09-27)
 
   REPORTED (exit 0, listed for a cleanup pass)
     - an older heading covering the same ground still present
@@ -291,6 +294,13 @@ def audit(slug: str, known: set[str]) -> dict:
         return result
     text = path.read_text(encoding="utf-8", errors="replace")
     heads = headings(text)
+    fm_block = text.split('\n---\n', 1)[0]
+    stray = [k for k in ('connected_concepts', 'connected_articles', 'connected_faqs', 'connected_resources')
+             if re.search(rf'^{k}:', fm_block, re.M)]
+    if stray:
+        result["hard"].append("article carries Connected frontmatter fields: "
+                              + ", ".join(stray)
+                              + " (article pages carry no Connected Concepts/Articles/FAQs/Resources sections, rule 2026-09-27)")
 
     for name in CANON:
         count = heads.count(name)

@@ -28,7 +28,6 @@ ai_assist:
     role: drafting
     date: "2026-12-20"
     agent: hermes-agent
-connected_concepts: [assessment, equity-in-ai-education, generative-ai, higher-ed, learning-analytics, learning-design, mixed-methods-research, privacy, self-regulated-learning, tpack]
 source_depth: full text
 verified: [citation, numbers]
 ---

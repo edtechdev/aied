@@ -28,7 +28,6 @@ ai_assist:
     role: drafting
     date: "2026-12-21"
     agent: hermes-agent
-connected_concepts: [ai-literacy, curriculum-design, digital-divide, generative-ai, governance, human-in-the-loop-ai, medical-education, privacy, professional-training, quantitative-research, technology-acceptance-model, trust]
 source_depth: full text
 verified: [citation, numbers]
 ---

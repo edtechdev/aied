@@ -27,7 +27,6 @@ ai_assist:
     role: drafting
     date: "2026-12-20"
     agent: hermes-agent
-connected_concepts: [assessment-validity, educational-policy-ai, equity-in-ai-education, generative-ai, help-seeking, higher-ed, mixed-methods-research, privacy, qualitative-research, quantitative-research, self-determination-theory, self-report-measures, technology-acceptance-model, trust, undergraduate-education, well-being]
 source_depth: full text
 verified: [citation, numbers]
 ---

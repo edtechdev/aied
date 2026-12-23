@@ -27,7 +27,6 @@ ai_assist:
     role: drafting
     date: "2026-12-21"
     agent: hermes-agent
-connected_concepts: [educational-robotics, embodied-learning, inclusive-learning, language-learning, privacy, special-education, teacher-role, well-being]
 source_depth: full text
 verified: [citation, numbers]
 ---

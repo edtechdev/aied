@@ -19,7 +19,6 @@ audience: [instructors, instructional designers, researchers]
 technology: [generative-ai, conversational-ai]
 methods: [mixed-methods-research, qualitative-research, network-analysis]
 foundations: [agency, cognitive-offloading, human-ai-collaboration]
-connected_concepts: [metacognition, motivation, self-determination-theory, cognitive-offloading, student-ai-interaction, human-ai-collaboration, agency, network-analysis]
 contributors: [editor]
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017

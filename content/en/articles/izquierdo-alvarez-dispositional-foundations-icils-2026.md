@@ -25,7 +25,6 @@ ai_assist:
     role: drafting
     date: "2026-12-20"
     agent: hermes-agent
-connected_concepts: [ai-literacy, assessment, critical-thinking, equity-in-ai-education, information-and-media-literacy, latent-profile-analysis, secondary-education, self-efficacy]
 source_depth: full text
 verified: [citation, numbers]
 ---

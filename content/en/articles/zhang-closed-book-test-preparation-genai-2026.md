@@ -23,7 +23,6 @@ pedagogy: [retrieval-spacing-interleaving, self-regulated-learning]
 methods: [quantitative-research]
 foundations: [ai-literacy]
 ethics: [trust-calibration]
-connected_concepts: [generative-ai, summative-assessment, retrieval-spacing-interleaving, self-regulated-learning, assessment-validity, student-experience, trust-calibration, biology-education]
 contributors: [editor]
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017

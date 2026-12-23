@@ -28,7 +28,6 @@ ai_assist:
     role: drafting
     date: "2026-12-21"
     agent: hermes-agent
-connected_concepts: [agency, automation-bias, career-development-and-readiness, critical-ai-literacy, empathy, explainable-ai, generative-ai, governance, human-in-the-loop-ai, meta-analysis-systematic-review, privacy, recommender-systems-and-learning-paths, trust]
 source_depth: full text
 verified: [citation, numbers]
 ---

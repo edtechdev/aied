@@ -26,8 +26,6 @@ ai_assist:
     role: drafting
     date: "2026-11-21"
     agent: hermes-agent
-connected_concepts: [higher-ed, generative-ai, self-report-measures, latent-profile-analysis, technology-acceptance-model, differential-effects-across-learner-groups, ai-literacy]
-connected_articles: []
 ---
 
 > **Synthesis:** Nagy, Lukács, and Torkos ask whether domestic and international students differ in their actual [[generative-ai|generative AI]]-use patterns within the same institution. They surveyed 767 students at the University of Nyíregyháza, a Hungarian university of applied sciences (667 domestic, 100 international), with an anonymous cross-sectional online questionnaire covering use frequency, application areas, incorrect responses, subscription services, interest in an AI course, and perceptions of AI's future impact on work; a Two-Step cluster analysis then identified user profiles. International students reported using AI across more application areas (about 3.6 versus 2.2 per user) and were more likely to use subscription services (27.6% versus 9.9%), differences that remained after adjustment for age and gender; their higher use frequency did not survive the same adjustment. Four profiles emerged — Low-Activity Users, Versatile General-Purpose Users, Intensive Technical Users, and Study-Oriented Basic Users — with international students concentrated in the two broader profiles. The evidence is [[self-report-measures|self-reported]], cross-sectional, and drawn from one institution, and the four-cluster solution was only partly stable in split-sample checks.

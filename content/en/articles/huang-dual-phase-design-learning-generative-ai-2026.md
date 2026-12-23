@@ -22,7 +22,6 @@ assessment: [self-report-measures]
 methods: [quantitative-research, qualitative-research]
 foundations: [design-thinking]
 pedagogy: [reflection, collaborative-learning, project-based-learning, self-efficacy]
-connected_concepts: [design-education, reflection, design-thinking, collaborative-learning, project-based-learning, self-efficacy, self-report-measures, edtech-platform]
 contributors: [editor]
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017

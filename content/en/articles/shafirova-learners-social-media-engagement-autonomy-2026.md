@@ -28,7 +28,6 @@ ai_assist:
     role: drafting
     date: "2026-12-21"
     agent: hermes-agent
-connected_concepts: [agency, ai-literacy, design-based-research, information-and-media-literacy, longitudinal-research, mixed-methods-research, multilingual-learning, recommender-systems-and-learning-paths, reflection, scaffolding, self-directed-learning, self-report-measures, video-education]
 source_depth: full text
 verified: [citation, numbers]
 ---

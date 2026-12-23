@@ -27,7 +27,6 @@ ai_assist:
     role: drafting
     date: "2026-12-21"
     agent: hermes-agent
-connected_concepts: [ai-literacy, computational-thinking, constructivist, culturally-relevant-pedagogy, curriculum-design, early-childhood-elementary-ai-education, educational-robotics, embodied-learning, generative-ai, scaffolding, sociocultural-learning, teacher-ai-competency]
 source_depth: full text
 verified: [citation, numbers]
 ---

@@ -15,8 +15,6 @@ pedagogy: [cognitive-load-theory, scaffolding, self-regulated-learning, help-see
 assessment: [self-report-measures, learning-gains]
 methods: [rct, mixed-methods-research, quantitative-research]
 foundations: [cognitive-offloading]
-connected_concepts: [cognitive-load-theory, scaffolding, generative-ai, cognitive-offloading, self-regulated-learning, help-seeking]
-connected_articles: [yusuf-genai-expertise-reversal-cognitive-load-2026, kreijkes-llm-note-taking-reading-comprehension-2026, liebenwein-chatbot-cognitive-offloading-school-performance-2026]
 contributors: [editor]
 source_depth: full text
 ai_assist:

@@ -25,7 +25,6 @@ ai_assist:
     role: drafting
     date: "2026-12-20"
     agent: hermes-agent
-connected_concepts: [academic-integrity, ai-use-disclosure, assessment-validity, authentic-assessment, equity-in-ai-education, generative-ai, higher-ed, oral-assessment, process-oriented-assessment, rubrics]
 source_depth: full text
 verified: [citation, numbers]
 ---

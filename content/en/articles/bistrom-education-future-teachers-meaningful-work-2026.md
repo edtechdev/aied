@@ -28,7 +28,6 @@ ai_assist:
     role: drafting
     date: "2026-12-20"
     agent: hermes-agent
-connected_concepts: [agency, automated-assessment, belonging, deskilling, edtech-platform, educational-policy-ai, ethics, governance, human-ai-collaboration, intelligent-tutoring, k-12, learning-analytics, personalized-learning, reflection, teacher-role, trust]
 source_depth: full text
 verified: [citation, numbers]
 ---

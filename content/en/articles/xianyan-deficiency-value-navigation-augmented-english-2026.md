@@ -27,7 +27,6 @@ ai_assist:
     role: drafting
     date: "2026-12-20"
     agent: hermes-agent
-connected_concepts: [curriculum-design, english-education, ethics, feedback, game-based-learning, generative-ai, higher-ed, language-learning, prompt-engineering, qualitative-research, scaffolding, student-ai-interaction, teacher-ai-competency]
 source_depth: full text
 verified: [citation, numbers]
 ---

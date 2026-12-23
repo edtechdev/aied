@@ -28,7 +28,6 @@ ai_assist:
     role: drafting
     date: "2026-12-20"
     agent: hermes-agent
-connected_concepts: [academic-integrity, agency, assessment, automation-bias, critical-ai-literacy, critical-pedagogy, equity-in-ai-education, generative-ai, governance, higher-ed, language-learning, multilingual-learning, personalized-learning, privacy, process-oriented-assessment, teacher-role, writing-education]
 source_depth: full text
 verified: [citation, numbers]
 ---

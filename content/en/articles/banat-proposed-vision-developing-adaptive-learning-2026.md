@@ -27,7 +27,6 @@ ai_assist:
     role: drafting
     date: "2026-12-21"
     agent: hermes-agent
-connected_concepts: [accessibility, adaptive-learning, constructivist, explainable-ai, learning-analytics, personalized-learning, quantitative-research, scaffolding, self-regulated-learning, theories-and-frameworks]
 source_depth: full text
 verified: [citation, numbers]
 ---

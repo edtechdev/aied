@@ -27,7 +27,6 @@ ai_assist:
     role: drafting
     date: "2026-12-20"
     agent: hermes-agent
-connected_concepts: [cognitive-load-theory, cognitive-offloading, feedback, generative-ai, language-learning, learner-identity, metacognition, quantitative-research, scaffolding, self-regulated-learning, self-report-measures, student-engagement, undergraduate-education]
 source_depth: full text
 verified: [citation, numbers]
 ---

@@ -22,7 +22,6 @@ assessment: [self-report-measures, academic-integrity]
 methods: [quantitative-research]
 foundations: [ai-literacy, critical-thinking]
 ethics: [ai-use-disclosure, ai-misuse-learning-harm]
-connected_concepts: [ai-literacy, self-efficacy, self-regulated-learning, academic-integrity, generative-ai, critical-thinking, reflection]
 contributors: [editor]
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017

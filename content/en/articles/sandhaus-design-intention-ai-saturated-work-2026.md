@@ -29,7 +29,6 @@ ai_assist:
     role: drafting
     date: "2026-12-22"
     agent: hermes-agent
-connected_concepts: [agency, ai-use-disclosure, design-education, deskilling, educational-policy-ai, generative-ai, human-ai-collaboration, process-oriented-assessment, project-based-learning, qualitative-research, social-norms-ai-use]
 source_depth: full text
 verified: [citation, numbers]
 ---

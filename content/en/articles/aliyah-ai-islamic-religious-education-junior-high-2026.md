@@ -28,7 +28,6 @@ ai_assist:
     role: drafting
     date: "2026-12-22"
     agent: hermes-agent
-connected_concepts: [ai-use-disclosure, assessment, authentic-assessment, case-based-learning, ethics, generative-ai, governance, institutional-ai-infrastructure, learning-design, motivation, qualitative-research, student-engagement, teacher-ai-competency]
 source_depth: full text
 verified: [citation, numbers]
 ---

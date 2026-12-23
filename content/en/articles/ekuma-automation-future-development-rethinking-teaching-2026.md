@@ -28,7 +28,6 @@ ai_assist:
     role: drafting
     date: "2026-12-20"
     agent: hermes-agent
-connected_concepts: [academic-integrity, assessment, authentic-assessment, career-development-and-readiness, critical-ai-literacy, equity-in-ai-education, generative-ai, global-south, governance, graduate-education, higher-ed, process-oriented-assessment, tpack, universal-design-for-learning]
 source_depth: full text
 verified: [citation, numbers]
 ---

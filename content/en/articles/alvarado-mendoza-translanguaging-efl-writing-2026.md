@@ -24,7 +24,6 @@ ai_assist:
     role: drafting
     date: "2026-12-20"
     agent: hermes-agent
-connected_concepts: [equity-in-ai-education, evaluative-judgment, feedback, generative-ai, language-learning, metacognition, multilingual-learning, scaffolding, teacher-education, teacher-role, writing-education]
 source_depth: full text
 verified: [citation, numbers]
 ---

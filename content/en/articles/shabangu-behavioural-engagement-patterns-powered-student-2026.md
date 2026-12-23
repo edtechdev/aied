@@ -27,7 +27,6 @@ ai_assist:
     role: drafting
     date: "2026-12-20"
     agent: hermes-agent
-connected_concepts: [conversational-ai, digital-divide, global-south, help-seeking, higher-ed, human-in-the-loop-ai, institutional-ai-infrastructure, learning-analytics, privacy, quantitative-research, student-engagement, student-support-and-success, technology-acceptance-model]
 source_depth: full text
 verified: [citation, numbers]
 ---

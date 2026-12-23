@@ -27,7 +27,6 @@ ai_assist:
     role: drafting
     date: "2026-12-21"
     agent: hermes-agent
-connected_concepts: [ai-literacy, ai-literacy-development, equity-in-ai-education, generative-ai, quantitative-research, teacher-education, technology-acceptance-model, tpack]
 source_depth: full text
 verified: [citation, numbers]
 ---

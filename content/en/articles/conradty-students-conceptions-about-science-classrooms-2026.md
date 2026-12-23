@@ -27,7 +27,6 @@ ai_assist:
     role: drafting
     date: "2026-12-20"
     agent: hermes-agent
-connected_concepts: [adaptive-learning, ai-literacy, formative-assessment, human-ai-collaboration, llm, mixed-methods-research, scaffolding, secondary-education, self-regulated-learning, student-ai-interaction, teacher-role, trust]
 source_depth: full text
 verified: [citation, numbers]
 ---

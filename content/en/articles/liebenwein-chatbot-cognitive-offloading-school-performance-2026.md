@@ -23,7 +23,6 @@ methods: [quantitative-research, mixed-methods-research]
 foundations: [cognitive-offloading, ai-literacy]
 pedagogy: [metacognition, self-regulated-learning, student-ai-interaction]
 ethics: [ai-misuse-learning-harm, trust]
-connected_concepts: [cognitive-offloading, cognitive-surrender, self-regulated-learning, metacognition, learning-gains, self-report-measures, secondary-education, student-ai-interaction]
 contributors: [editor]
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017

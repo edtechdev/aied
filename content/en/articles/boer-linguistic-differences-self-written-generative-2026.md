@@ -29,7 +29,6 @@ ai_assist:
     role: drafting
     date: "2026-12-21"
     agent: hermes-agent
-connected_concepts: [academic-integrity, ai-detection, ai-misuse-learning-harm, assessment-validity, cs-education, educational-nlp, generative-ai, governance, higher-ed, human-ai-collaboration, llm, quantitative-research, student-ai-interaction, undergraduate-education]
 source_depth: full text
 verified: [citation, numbers]
 ---

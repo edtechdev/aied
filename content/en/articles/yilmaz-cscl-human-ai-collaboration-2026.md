@@ -26,7 +26,6 @@ ai_assist:
     role: drafting
     date: "2026-12-20"
     agent: hermes-agent
-connected_concepts: [activity-theory-aied, cognitive-offloading, collaborative-learning, critical-thinking, design-based-research, generative-ai, group-work, higher-ed, human-ai-collaboration, learning-analytics, meta-analysis-systematic-review]
 source_depth: full text
 verified: [citation, numbers]
 ---

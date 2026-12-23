@@ -28,7 +28,6 @@ ai_assist:
     role: drafting
     date: "2026-12-21"
     agent: hermes-agent
-connected_concepts: [ai-feedback-quality, assessment-validity, automated-essay-scoring, generative-ai, human-ai-collaboration, llm, mixed-methods-research, peer-assessment, rubrics, scaffolding, student-ai-interaction, teacher-role, trust]
 source_depth: full text
 verified: [citation, numbers]
 ---

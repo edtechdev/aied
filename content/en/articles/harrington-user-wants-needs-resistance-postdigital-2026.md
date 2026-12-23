@@ -28,7 +28,6 @@ ai_assist:
     role: drafting
     date: "2026-12-21"
     agent: hermes-agent
-connected_concepts: [assessment, learning-analytics, multimodal, privacy, professional-training, qualitative-research, sensor-and-gaze-analytics, simulation, teacher-role, trust, visualization]
 source_depth: full text
 verified: [citation, numbers]
 ---

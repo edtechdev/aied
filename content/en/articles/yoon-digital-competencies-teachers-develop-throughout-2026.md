@@ -29,7 +29,6 @@ ai_assist:
     role: drafting
     date: "2026-12-21"
     agent: hermes-agent
-connected_concepts: [ai-literacy, assessment-validity, curriculum-design, educational-policy-ai, learning-analytics, mixed-methods-research, privacy, professional-training, reflection, teacher-ai-competency, tpack]
 source_depth: full text
 verified: [citation, numbers]
 ---

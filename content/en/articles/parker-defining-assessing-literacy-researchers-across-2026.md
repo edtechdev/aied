@@ -28,7 +28,6 @@ ai_assist:
     role: drafting
     date: "2026-12-21"
     agent: hermes-agent
-connected_concepts: [agency, ai-literacy, ai-use-disclosure, automation-bias, critical-ai-literacy, educational-policy-ai, evaluative-judgment, formative-assessment, generative-ai, governance, human-ai-collaboration, privacy, professional-training, rubrics, self-report-measures]
 source_depth: full text
 verified: [citation, numbers]
 ---

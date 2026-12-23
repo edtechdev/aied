@@ -29,7 +29,6 @@ ai_assist:
     role: drafting
     date: "2026-12-21"
     agent: hermes-agent
-connected_concepts: [adaptive-learning, assessment-validity, digital-divide, educational-development, feedback, formative-assessment, game-based-learning, governance, learning-analytics, meta-analysis-systematic-review, privacy, self-assessment, simulation, theories-and-frameworks, transfer-of-learning, virtual-and-augmented-reality]
 source_depth: full text
 verified: [citation, numbers]
 ---

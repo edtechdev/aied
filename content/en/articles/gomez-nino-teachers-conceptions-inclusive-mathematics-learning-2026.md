@@ -28,7 +28,6 @@ ai_assist:
     role: drafting
     date: "2026-12-21"
     agent: hermes-agent
-connected_concepts: [adaptive-learning, assessment, automation-bias, bias-mitigation, educational-policy-ai, governance, human-in-the-loop-ai, inclusive-learning, personalized-learning, privacy, teacher-ai-competency, teacher-role, theory-of-planned-behavior, tpack]
 source_depth: full text
 verified: [citation, numbers]
 ---

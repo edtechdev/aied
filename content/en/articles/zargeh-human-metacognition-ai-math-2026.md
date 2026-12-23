@@ -25,7 +25,6 @@ ai_assist:
     role: drafting
     date: "2026-12-20"
     agent: hermes-agent
-connected_concepts: [ai-sycophancy, cognitive-offloading, desirable-difficulties, distributed-cognition, generative-ai, intelligent-tutoring, learners, math-education, metacognition, problem-solving, productive-failure, scaffolding, self-regulated-learning]
 source_depth: full text
 verified: [citation, numbers]
 ---

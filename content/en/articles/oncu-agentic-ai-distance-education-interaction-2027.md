@@ -18,8 +18,6 @@ pedagogy: [online-teaching-and-learning, student-ai-interaction, self-directed-l
 technology: [pedagogical-agent, human-in-the-loop-ai, conversational-ai]
 assessment: [feedback, ai-feedback-quality]
 methods: [research-methods-aied]
-connected_concepts: [agentic-ai, human-in-the-loop-ai, pedagogical-agent, student-ai-interaction, online-teaching-and-learning, self-directed-learning, theory-development-aied, feedback]
-connected_articles: [yakhshiboev-generative-ai-agentic-learning-systems-distance-he-2026, agentic-ai-pedagogical-best-practice-2026, lock-integrating-ai-online-learning-higher-ed-2025]
 contributors: [editor]
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017

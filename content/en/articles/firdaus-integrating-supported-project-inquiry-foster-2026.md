@@ -26,7 +26,6 @@ ai_assist:
     role: drafting
     date: "2026-12-20"
     agent: hermes-agent
-connected_concepts: [design-based-research, generative-ai, inquiry-based-learning, llm, math-education, metacognition, primary-education, project-based-learning, rubrics, scaffolding, student-engagement, visualization]
 source_depth: full text
 verified: [citation, numbers]
 ---

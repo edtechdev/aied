@@ -26,7 +26,6 @@ ai_assist:
     role: drafting
     date: "2026-12-20"
     agent: hermes-agent
-connected_concepts: [academic-integrity, ai-literacy, anxiety-and-stress, cognitive-offloading, generative-ai, higher-ed, quantitative-research, self-directed-learning, self-efficacy, self-regulated-learning, self-report-measures, technology-acceptance-model]
 source_depth: full text
 verified: [citation, numbers]
 ---

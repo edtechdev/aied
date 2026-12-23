@@ -29,7 +29,6 @@ ai_assist:
     role: drafting
     date: "2026-12-21"
     agent: hermes-agent
-connected_concepts: [assistive-technology, digital-divide, educational-development, educational-policy-ai, generative-ai, inclusive-learning, institutional-ai-infrastructure, self-report-measures, special-education, teacher-ai-competency, technology-acceptance-model, theory-of-planned-behavior]
 source_depth: full text
 verified: [citation, numbers]
 ---

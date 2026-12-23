@@ -25,7 +25,6 @@ ai_assist:
     role: drafting
     date: "2026-12-21"
     agent: hermes-agent
-connected_concepts: [anxiety-and-stress, arts-and-media-education, creativity, deskilling, expectancy-value-theory, generative-ai, mixed-methods-research, quantitative-research, self-efficacy, self-report-measures, technology-acceptance-model]
 source_depth: full text
 verified: [citation, numbers]
 ---

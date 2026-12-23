@@ -27,7 +27,6 @@ ai_assist:
     role: drafting
     date: "2026-12-21"
     agent: hermes-agent
-connected_concepts: [ai-education, belonging, career-development-and-readiness, differential-effects-across-learner-groups, equity-in-ai-education, institutional-ai-infrastructure, motivation, quantitative-research, self-determination-theory, student-engagement, student-support-and-success]
 source_depth: full text
 verified: [citation, numbers]
 ---

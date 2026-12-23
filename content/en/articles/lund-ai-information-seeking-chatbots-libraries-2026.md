@@ -24,7 +24,6 @@ ai_assist:
     role: revision
     date: "2026-12-15"
     agent: hermes-agent
-connected_concepts: [information-and-media-literacy, libraries, librarians, generative-ai, conversational-ai, trust-calibration]
 ---
 
 > **Synthesis:** Lund and colleagues survey 236 US university students about where they start an academic search and what they think of what they find, comparing [[generative-ai|AI chatbots]], search engines and library resources. Search engines remain dominant — Google 45.5% of preferred starting points against the library homepage at 27.9% and an AI chatbot at 26.6% — and students rate search engines more relevant and more satisfying for nearly every information type. But AI is not marginal: 26.6% start there, 9.8% use it daily for academic work, and the demographic split is sharp. Younger students and international students use AI far more, and international students report using it as a replacement for library resources rather than a supplement.

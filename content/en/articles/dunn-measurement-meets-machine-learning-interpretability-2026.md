@@ -24,7 +24,6 @@ ai_assist:
     role: drafting
     date: "2026-12-21"
     agent: hermes-agent
-connected_concepts: [adaptive-learning, assessment-validity, educational-measurement, educational-nlp, explainable-ai, item-response-theory, machine-learning, psychometrically-aware-ai]
 source_depth: full text
 verified: [citation, numbers]
 ---

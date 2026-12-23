@@ -20,7 +20,6 @@ methods: [qualitative-research]
 foundations: [teacher-role, teacher-ai-competency]
 institutions: [educational-policy-ai, governance]
 ethics: [legal-issues-and-risks]
-connected_concepts: [educational-policy-ai, governance, academic-integrity, ai-detection, technology-acceptance-model, teacher-role, teacher-ai-competency, generative-ai]
 contributors: [editor]
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017

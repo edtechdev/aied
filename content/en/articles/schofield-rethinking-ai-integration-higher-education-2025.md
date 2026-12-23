@@ -22,7 +22,6 @@ foundations: [ai-literacy, curriculum-design, teacher-ai-competency, theory-deve
 pedagogy: [tpack, pedagogy, active-learning, case-based-learning, learning-theories]
 institutions: [institutional-ai-infrastructure]
 ethics: [ethics, accessibility, equity-in-ai-education, ai-misuse-learning-harm]
-connected_concepts: [ai-literacy, curriculum-design, tpack, pedagogy, assessment, active-learning, institutional-ai-infrastructure, business-education]
 contributors: [editor]
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017

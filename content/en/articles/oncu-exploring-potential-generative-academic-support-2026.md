@@ -28,7 +28,6 @@ ai_assist:
     role: drafting
     date: "2026-12-21"
     agent: hermes-agent
-connected_concepts: [community-of-inquiry, generative-ai, governance, hallucination-risk, privacy, qualitative-research, scaffolding, self-assessment, self-determination-theory, self-regulated-learning, student-experience]
 source_depth: full text
 verified: [citation, numbers]
 ---

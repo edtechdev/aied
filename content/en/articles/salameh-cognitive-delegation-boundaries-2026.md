@@ -29,7 +29,6 @@ ai_assist:
     role: revision
     date: "2026-12-21"
     agent: "Codex"
-connected_concepts: [assessment, cognitive-offloading, higher-ed, learning-theories, motivation, qualitative-research, reflection, self-determination-theory, self-regulated-learning, trust, prerequisite-skills]
 source_depth: full text
 verified: [citation, numbers]
 foundations: [cognitive-offloading]

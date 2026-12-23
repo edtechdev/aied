@@ -27,7 +27,6 @@ ai_assist:
     role: drafting
     date: "2026-12-21"
     agent: hermes-agent
-connected_concepts: [ai-misuse-learning-harm, assessment, assessment-validity, cognitive-offloading, cognitive-surrender, computational-thinking, creativity, critical-thinking, deskilling, generative-ai, human-ai-collaboration]
 source_depth: full text
 verified: [citation, numbers]
 ---

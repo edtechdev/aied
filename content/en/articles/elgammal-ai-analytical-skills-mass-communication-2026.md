@@ -24,7 +24,6 @@ ai_assist:
     role: drafting
     date: "2026-12-20"
     agent: hermes-agent
-connected_concepts: [arts-and-media-education, critical-thinking, generative-ai, higher-ed, information-and-media-literacy, student-ai-interaction]
 source_depth: full text
 verified: [citation, numbers]
 ---

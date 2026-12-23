@@ -33,10 +33,8 @@ ai_assist:
     role: revision
     date: "2026-12-22"
     agent: "Codex"
-connected_concepts: [accessibility, ai-literacy, assessment, automation-bias, critical-ai-literacy, critical-thinking, feedback, generative-ai, governance, graduate-education, human-ai-collaboration, human-in-the-loop-ai, metacognition, qualitative-research, rubrics, scaffolding]
 source_depth: full text
 verified: [citation, numbers]
-connected_faqs: [before-an-ai-draft, disagree-with-ai-feedback, check-learning-after-ai-feedback]
 ---
 > **Synthesis:** Elkhodr and Gide (2026) examine the AI as Critic mechanism within the Structured AI-Guided Education framework, in which students create their own artifacts before receiving [[generative-ai|generative AI]] review and must justify what they accept, modify, or reject. The study analyzes eight de-identified group submissions from a [[graduate-education|postgraduate]] Systems Analysis and Design assessment delivered across several Australian offerings, combining unit-test records with revision logs, literature syntheses, and reflections. Through an Apply-Critique-Synthesize sequence that relies on [[scaffolding]] and treats [[assessment]] as evidence of [[human-ai-collaboration]], the authors report that groups rejected AI suggestions on contextual grounds of scope, platform constraints, risk, regulatory compliance, and [[governance]], and produced literature critiques and [[metacognition|metacognitive]] reflections absent from AI summaries. [[accessibility|Accessibility]] remained stimulus-bound: no test targeted it during unscaffolded design, while reflective cues restored attention across completing groups. The authors describe the design as making visible [[feedback|feedback-driven]] judgment rather than durable individual competence, and position [[ai-literacy]] within the broader SAGE program. Findings are [[qualitative-research|qualitative]] and bound to the assessment conditions, with no causal or longitudinal claims.
 

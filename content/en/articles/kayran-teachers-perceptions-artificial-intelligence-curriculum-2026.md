@@ -28,7 +28,6 @@ ai_assist:
     role: drafting
     date: "2026-12-21"
     agent: hermes-agent
-connected_concepts: [ai-literacy, assessment, educational-policy-ai, generative-ai, pedagogy, professional-training, qualitative-research, self-directed-learning, social-emotional-learning, teacher-ai-competency, teacher-role, technology-acceptance-model, tpack, visualization, well-being]
 source_depth: full text
 verified: [citation, numbers]
 ---

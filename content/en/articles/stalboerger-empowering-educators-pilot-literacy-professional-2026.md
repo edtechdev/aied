@@ -28,7 +28,6 @@ ai_assist:
     role: drafting
     date: "2026-12-21"
     agent: hermes-agent
-connected_concepts: [ai-literacy, critical-thinking, educational-development, ethics, generative-ai, k-12, librarians, mixed-methods-research, online-teaching-and-learning, professional-training, self-report-measures, teacher-ai-competency, teacher-education, technology-acceptance-model, transfer-of-learning]
 source_depth: full text
 verified: [citation, numbers]
 ---

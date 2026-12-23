@@ -28,7 +28,6 @@ ai_assist:
     role: drafting
     date: "2026-12-22"
     agent: hermes-agent
-connected_concepts: [assessment, assessment-validity, ethics, generative-ai, longitudinal-research, meta-analysis-systematic-review, privacy, rubrics, self-efficacy, self-report-measures, teacher-ai-competency, teacher-education, transfer-of-learning]
 source_depth: full text
 verified: [citation, numbers]
 ---

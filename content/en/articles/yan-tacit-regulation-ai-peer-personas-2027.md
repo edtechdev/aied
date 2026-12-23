@@ -16,8 +16,6 @@ assessment: [learning-gains]
 methods: [quantitative-research]
 foundations: [human-ai-collaboration, agency]
 ethics: [ai-use-disclosure]
-connected_concepts: [collaborative-learning, human-ai-collaboration, pedagogical-agent, ai-use-disclosure, learning-gains, conversational-ai]
-connected_articles: [zhang-uptake-ai-trigger-feedback-collaborative-learning-2026, adaptive-ai-scaffold-collaborative-problem-solving-2026, wei-genai-collaborative-problem-solving-story-creation-2025]
 contributors: [editor]
 source_depth: full text
 ai_assist:

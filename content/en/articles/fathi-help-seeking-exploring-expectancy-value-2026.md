@@ -31,7 +31,6 @@ ai_assist:
     role: revision
     date: "2026-12-21"
     agent: "Codex"
-connected_concepts: [academic-integrity, cognitive-offloading, generative-ai, help-seeking, higher-ed, latent-profile-analysis, motivation, quantitative-research, self-efficacy, self-regulated-learning, self-report-measures, stem-education, undergraduate-education, expectancy-value-theory]
 source_depth: full text
 verified: [citation, numbers]
 ---

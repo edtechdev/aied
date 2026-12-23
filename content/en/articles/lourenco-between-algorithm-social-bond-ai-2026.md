@@ -26,7 +26,6 @@ ai_assist:
     role: drafting
     date: "2026-12-20"
     agent: hermes-agent
-connected_concepts: [agency, assessment, bias-mitigation, cognitive-offloading, critical-ai-literacy, educational-development, equity-in-ai-education, ethics, intelligent-tutoring, meta-analysis-systematic-review, pedagogy, scaffolding, secondary-education, self-regulated-learning, teacher-role]
 source_depth: full text
 verified: [citation, numbers]
 ---

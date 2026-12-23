@@ -27,7 +27,6 @@ ai_assist:
     role: drafting
     date: "2026-12-20"
     agent: hermes-agent
-connected_concepts: [critical-thinking, digital-divide, educational-policy-ai, experiential-learning, generative-ai, governance, higher-ed, knowledge-graph, personalized-learning, privacy, student-engagement, virtual-and-augmented-reality]
 source_depth: full text
 verified: [citation, numbers]
 ---

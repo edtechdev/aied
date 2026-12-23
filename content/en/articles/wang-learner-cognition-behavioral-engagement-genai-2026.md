@@ -27,7 +27,6 @@ ai_assist:
     role: drafting
     date: "2026-12-20"
     agent: hermes-agent
-connected_concepts: [agency, ai-literacy, ai-use-disclosure, cognitive-load-theory, feedback-literacy, generative-ai, language-learning, llm, metacognition, professional-training, self-regulated-learning, trust-calibration]
 source_depth: full text
 verified: [citation, numbers]
 ---

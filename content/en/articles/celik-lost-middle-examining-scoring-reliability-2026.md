@@ -25,7 +25,6 @@ ai_assist:
     role: drafting
     date: "2026-12-21"
     agent: hermes-agent
-connected_concepts: [assessment-validity, automated-assessment, automated-essay-scoring, automation-bias, generative-ai, llm, quantitative-research, rubrics]
 source_depth: full text
 verified: [citation, numbers]
 ---

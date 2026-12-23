@@ -29,7 +29,6 @@ ai_assist:
     role: drafting
     date: "2026-12-20"
     agent: hermes-agent
-connected_concepts: [ai-literacy, curriculum-design, digital-divide, educational-policy-ai, generative-ai, global-south, k-12, mixed-methods-research, professional-training, quantitative-research, self-efficacy, self-report-measures, teacher-ai-competency, technology-acceptance-model]
 source_depth: full text
 verified: [citation, numbers]
 ---

@@ -27,7 +27,6 @@ ai_assist:
     role: drafting
     date: "2026-12-20"
     agent: hermes-agent
-connected_concepts: [academic-integrity, adult-learning, ai-literacy, assessment, collaborative-learning, experiential-learning, generative-ai, qualitative-research, reflection, self-directed-learning, self-regulated-learning, teacher-education]
 source_depth: full text
 verified: [citation, numbers]
 ---

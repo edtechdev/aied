@@ -25,7 +25,6 @@ ai_assist:
     role: drafting
     date: "2026-12-20"
     agent: hermes-agent
-connected_concepts: [anxiety-and-stress, engineering-education, english-education, feedback, generative-ai, higher-ed, metacognition, mixed-methods-research, multilingual-learning, qualitative-research, reflection, scaffolding, self-efficacy, self-regulated-learning, sociocultural-learning, transfer-of-learning, writing-education]
 source_depth: full text
 verified: [citation, numbers]
 ---

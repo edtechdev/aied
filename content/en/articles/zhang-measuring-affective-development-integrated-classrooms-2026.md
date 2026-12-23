@@ -27,7 +27,6 @@ ai_assist:
     role: drafting
     date: "2026-12-21"
     agent: hermes-agent
-connected_concepts: [assessment-validity, community-of-inquiry, human-ai-collaboration, intelligent-tutoring, k-12, learning-analytics, quantitative-research, self-regulated-learning, self-report-measures, social-emotional-learning]
 source_depth: full text
 verified: [citation, numbers]
 ---

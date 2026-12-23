@@ -23,7 +23,6 @@ ai_assist:
     role: drafting
     date: "2026-12-20"
     agent: hermes-agent
-connected_concepts: [ethics, generative-ai, higher-ed, learning-design, sustainability]
 source_depth: full text
 verified: [citation, numbers]
 ethics: [sustainability]

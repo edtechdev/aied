@@ -25,7 +25,6 @@ ai_assist:
     role: drafting
     date: "2026-12-20"
     agent: hermes-agent
-connected_concepts: [assessment, assessment-validity, automated-assessment, automated-question-generation, case-based-learning, conversational-ai, feedback, generative-ai, higher-ed, human-in-the-loop-ai, learning-analytics, llm, student-engagement, teacher-role, undergraduate-education]
 source_depth: full text
 verified: [citation, numbers]
 ---

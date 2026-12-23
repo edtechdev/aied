@@ -15,8 +15,6 @@ technology: [generative-ai]
 assessment: [assessment-validity]
 methods: [meta-analysis-systematic-review, quantitative-research]
 foundations: [human-ai-collaboration]
-connected_concepts: [medical-education, human-ai-collaboration, feedback, assessment-validity, transfer-of-learning, adaptive-learning]
-connected_articles: [wei-ai-pbl-cbl-medical-dental-meta-analysis-2025, ai-supported-instruction-stem-meta-analysis-2026, ai-induced-deskilling-medicine-review-2025, genai-medical-education-transformation-review-2026]
 contributors: [editor]
 source_depth: full text
 ai_assist:

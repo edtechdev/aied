@@ -27,7 +27,6 @@ ai_assist:
     role: drafting
     date: "2026-12-20"
     agent: hermes-agent
-connected_concepts: [academic-integrity, ai-use-disclosure, assessment, assessment-validity, generative-ai, hallucination-risk, qualitative-research, reflection, summative-assessment, undergraduate-education]
 source_depth: full text
 verified: [citation, numbers]
 ---

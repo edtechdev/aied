@@ -15,8 +15,6 @@ pedagogy: [motivation, self-efficacy, self-determination-theory, student-ai-inte
 assessment: [self-report-measures]
 methods: [quantitative-research]
 foundations: [theories-and-frameworks, learner-identity]
-connected_concepts: [technology-acceptance-model, self-efficacy, motivation, self-determination-theory, learner-identity, generative-ai]
-connected_articles: [domain-specific-chatbot-stem-enthusiasm-2025, chatbot-outreach-course-performance-2026, ai-tutor-statistical-programming-adoption-2026, davor-digital-learning-anxiety-utaut-genai-ghana-2026]
 contributors: [editor]
 source_depth: full text
 ai_assist:

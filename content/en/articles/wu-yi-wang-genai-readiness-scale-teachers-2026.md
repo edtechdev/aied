@@ -23,7 +23,6 @@ assessment: [educational-measurement, self-report-measures]
 methods: [quantitative-research]
 foundations: [teacher-ai-competency, ai-literacy]
 ethics: [automation-bias]
-connected_concepts: [teacher-ai-competency, educational-measurement, ai-literacy, cognitive-offloading, self-efficacy]
 contributors: [editor]
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017

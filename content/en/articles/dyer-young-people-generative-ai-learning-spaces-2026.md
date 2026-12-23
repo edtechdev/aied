@@ -22,7 +22,6 @@ assessment: []
 methods: [qualitative-research]
 foundations: [ai-literacy, agency, critiques-of-ai-in-education, learner-identity, learning-environments-as-systems]
 ethics: [privacy, sustainability, neurodiversity, equity-in-ai-education]
-connected_concepts: [generative-ai, ai-literacy, personalized-learning, privacy, sustainability, neurodiversity, agency, student-experience]
 contributors: [editor]
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017

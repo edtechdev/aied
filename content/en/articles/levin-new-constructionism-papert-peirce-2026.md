@@ -24,7 +24,6 @@ ai_assist:
     role: drafting
     date: "2026-12-20"
     agent: hermes-agent
-connected_concepts: [critical-thinking, pedagogy, theories-and-frameworks]
 source_depth: full text
 verified: [citation, numbers]
 ---

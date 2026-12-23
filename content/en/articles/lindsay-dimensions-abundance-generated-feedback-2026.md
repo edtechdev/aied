@@ -28,7 +28,6 @@ ai_assist:
     role: drafting
     date: "2026-12-21"
     agent: hermes-agent
-connected_concepts: [agency, ai-feedback-quality, equity-in-ai-education, feedback, feedback-literacy, formative-assessment, generative-ai, hallucination-risk, meta-analysis-systematic-review, prompt-engineering, self-regulated-learning, student-ai-interaction]
 source_depth: full text
 verified: [citation, numbers]
 ---

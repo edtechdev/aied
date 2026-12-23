@@ -27,7 +27,6 @@ ai_assist:
     role: drafting
     date: "2026-12-20"
     agent: hermes-agent
-connected_concepts: [business-education, conversational-ai, experiential-learning, feedback, generative-ai, higher-ed, human-ai-collaboration, mixed-methods-research, privacy, professional-training, prompt-engineering, self-efficacy, self-report-measures, simulation, technology-acceptance-model, trust]
 source_depth: full text
 verified: [citation, numbers]
 ---

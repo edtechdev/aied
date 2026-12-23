@@ -27,7 +27,6 @@ ai_assist:
     role: drafting
     date: "2026-12-21"
     agent: hermes-agent
-connected_concepts: [early-childhood-elementary-ai-education, explainable-ai, institutional-ai-infrastructure, learning-analytics, machine-learning, primary-education, privacy, quantitative-research, teacher-ai-competency]
 source_depth: full text
 verified: [citation, numbers]
 ---

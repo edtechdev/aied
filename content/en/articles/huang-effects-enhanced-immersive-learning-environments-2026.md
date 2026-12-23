@@ -27,7 +27,6 @@ ai_assist:
     role: drafting
     date: "2026-12-21"
     agent: hermes-agent
-connected_concepts: [adaptive-learning, affective-computing, experiential-learning, learning-analytics, oral-assessment, privacy, quantitative-research, scaffolding, situated-learning, sociocultural-learning, speech-and-voice-technologies, student-engagement, virtual-and-augmented-reality]
 source_depth: full text
 verified: [citation, numbers]
 ---

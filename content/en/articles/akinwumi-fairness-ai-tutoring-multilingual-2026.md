@@ -26,7 +26,6 @@ ai_assist:
     role: drafting
     date: "2026-12-20"
     agent: hermes-agent
-connected_concepts: [ai-feedback-quality, bias-mitigation, differential-effects-across-learner-groups, educational-nlp, equity-in-ai-education, explainable-ai, human-in-the-loop-ai, llm, multilingual-learning, scaffolding]
 source_depth: full text
 verified: [citation, numbers]
 ---

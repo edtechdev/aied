@@ -27,7 +27,6 @@ ai_assist:
     role: drafting
     date: "2026-12-20"
     agent: hermes-agent
-connected_concepts: [accessibility, adaptive-learning, governance, hallucination-risk, intelligent-tutoring, item-response-theory, open-source, privacy, rag, self-regulated-learning, student-modeling]
 source_depth: full text
 verified: [citation, numbers]
 ---

@@ -26,7 +26,6 @@ ai_assist:
     role: drafting
     date: "2026-12-21"
     agent: hermes-agent
-connected_concepts: [physics-education, teacher-education, generative-ai, llm, feedback, formative-assessment, self-regulated-learning, video-education, mixed-methods-research, active-learning]
 source_depth: full text
 verified: [citation, numbers]
 ---

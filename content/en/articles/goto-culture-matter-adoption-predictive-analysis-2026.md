@@ -26,7 +26,6 @@ ai_assist:
     role: drafting
     date: "2026-12-21"
     agent: hermes-agent
-connected_concepts: [culturally-relevant-pedagogy, generative-ai, global-south, higher-ed, quantitative-research, self-report-measures, social-norms-ai-use, technology-acceptance-model]
 source_depth: full text
 verified: [citation, numbers]
 ---

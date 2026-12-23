@@ -28,7 +28,6 @@ ai_assist:
     role: drafting
     date: "2026-12-21"
     agent: hermes-agent
-connected_concepts: [academic-integrity, agency, ai-detection, ai-use-disclosure, assessment-validity, community-of-inquiry, critical-thinking, equity-in-ai-education, generative-ai, governance, llm, oral-assessment, tpack]
 source_depth: full text
 verified: [citation, numbers]
 ---

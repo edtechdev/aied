@@ -25,8 +25,6 @@ ai_assist:
     role: drafting
     date: "2026-11-21"
     agent: hermes-agent
-connected_concepts: [ai-education, ai-literacy, machine-learning, human-in-the-loop-ai, meta-analysis-systematic-review, governance, explainable-ai, privacy]
-connected_articles: []
 ---
 
 > **Synthesis:** Shimizu asks how [[ai-education|artificial intelligence in education]] can be turned toward institutional defense: detecting and preventing cyber threats inside [[higher-ed|university]] information systems, ethically and accountably. The supplied copy is a single-author preprint dated 16 November 2026 with no journal, DOI or affiliation. Chapter Three describes an interpretive [[meta-analysis-systematic-review|systematic review]] of sources published from 2021 to 2026, coded thematically with contextual and comparative strands and an ethical screening lens; Chapter Four reports survey-style percentages that this design cannot support. Read as a review, it converges on anomaly-based detection, behavioral analytics and cyber threat intelligence as the mechanisms that move defense from reactive response toward proactive prevention; on sustained monitoring for advanced persistent threats; and on readiness — data infrastructure, [[governance|governance frameworks]], [[human-in-the-loop-ai|human oversight]] and [[ai-literacy|AI literacy]] — as the binding constraint rather than algorithm quality. It also foregrounds [[machine-learning|machine learning]] opacity, the case for [[explainable-ai|explainable AI]], and surveillance and consent risks under [[privacy|data protection]]. The honest limit is provenance and internal consistency: the quantitative chapter is a set of unreconciled assertions, not measured outcomes.

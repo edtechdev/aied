@@ -16,7 +16,6 @@ audience: [researchers, instructional designers, administrators]
 foundations: [ai-education, teacher-role, limitations-in-aied-research, interpreting-and-applying-aied-research]
 technology: [generative-ai, llm, intelligent-tutoring, learning-analytics]
 methods: [quantitative-research, meta-analysis-systematic-review, research-methods-aied]
-connected_concepts: [ai-education, generative-ai, llm, intelligent-tutoring, language-learning, learning-analytics, teacher-role, limitations-in-aied-research]
 contributors: [editor]
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017

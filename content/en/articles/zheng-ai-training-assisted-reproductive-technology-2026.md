@@ -28,7 +28,6 @@ ai_assist:
     role: drafting
     date: "2026-12-20"
     agent: hermes-agent
-connected_concepts: [adaptive-learning, ai-avatars-and-synthetic-instructors, automated-assessment, automation-bias, bias-mitigation, cognitive-offloading, digital-divide, ethics, governance, institutional-ai-infrastructure, llm, medical-education, privacy, professional-training, professions-education, simulation, transfer-of-learning, virtual-and-augmented-reality]
 source_depth: full text
 verified: [citation, numbers]
 ---

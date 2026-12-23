@@ -27,7 +27,6 @@ ai_assist:
     role: drafting
     date: "2026-12-21"
     agent: hermes-agent
-connected_concepts: [adaptive-learning, automated-assessment, cognitive-load-theory, differential-effects-across-learner-groups, generative-ai, human-in-the-loop-ai, metacognition, mixed-methods-research, privacy, quantitative-research, self-regulated-learning]
 source_depth: full text
 verified: [citation, numbers]
 ---

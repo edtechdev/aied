@@ -26,7 +26,6 @@ ai_assist:
     role: drafting
     date: "2026-12-21"
     agent: hermes-agent
-connected_concepts: [adaptive-learning, agency, cognitive-load-theory, explainable-ai, generative-ai, human-in-the-loop-ai, learning-analytics, meta-analysis-systematic-review, recommender-systems-and-learning-paths, scaffolding, self-regulated-learning]
 source_depth: full text
 verified: [citation, numbers]
 ---

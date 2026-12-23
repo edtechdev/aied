@@ -26,7 +26,6 @@ ai_assist:
     role: drafting
     date: "2026-12-20"
     agent: hermes-agent
-connected_concepts: [adaptive-learning, benchmark, explainable-ai, learning-analytics, limitations-in-aied-research, machine-learning, personalized-learning, quantitative-research, student-modeling, student-support-and-success]
 source_depth: full text
 verified: [citation, numbers]
 ---

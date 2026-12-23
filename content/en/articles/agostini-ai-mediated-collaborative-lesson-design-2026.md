@@ -26,7 +26,6 @@ ai_assist:
     role: drafting
     date: "2026-12-20"
     agent: hermes-agent
-connected_concepts: [feedback, generative-ai, group-work, human-in-the-loop-ai, mixed-methods-research, prompt-engineering, qualitative-research, reflection, self-regulated-learning, special-education, teacher-role]
 source_depth: full text
 verified: [citation, numbers]
 ---

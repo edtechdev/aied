@@ -28,7 +28,6 @@ ai_assist:
     role: drafting
     date: "2026-12-21"
     agent: hermes-agent
-connected_concepts: [accessibility, active-learning, environmental-education, experiential-learning, generative-ai, inclusive-learning, scaffolding, self-assessment, situated-learning, storytelling-in-education, theories-and-frameworks, virtual-and-augmented-reality, visualization]
 source_depth: full text
 verified: [citation, numbers]
 ---

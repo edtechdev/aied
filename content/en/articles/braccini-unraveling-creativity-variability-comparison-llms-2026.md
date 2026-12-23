@@ -25,7 +25,6 @@ ai_assist:
     role: drafting
     date: "2026-12-21"
     agent: hermes-agent
-connected_concepts: [creativity, deskilling, early-childhood-elementary-ai-education, equity-in-ai-education, generative-ai, intelligent-tutoring, llm, prompt-engineering, quantitative-research]
 source_depth: full text
 verified: [citation, numbers]
 ---

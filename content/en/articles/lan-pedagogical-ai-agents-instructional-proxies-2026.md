@@ -25,8 +25,6 @@ ai_assist:
     role: drafting
     date: "2026-11-14"
     agent: hermes-agent
-connected_concepts: [pedagogical-agent, agency, teacher-role, human-ai-collaboration, educational-robotics, ai-avatars-and-synthetic-instructors]
-connected_articles: [activity-theory-teacher-pd-ai-agent-design-2026, ai-tpack-teacher-multi-agent-workflow, caee-digital-twins-stem-education-systematic-review-2026]
 ---
 
 > **Synthesis:** Lan and Chen argue that AI agents are entering classrooms faster than frameworks that keep teachers in charge of the pedagogy those agents enact. Their answer is the teacher-authored instructional proxy: an agent whose objectives, sequence, feedback, and assessment criteria a teacher specifies rather than a model default. Three principles carry it: a five-layer architecture separating teacher decisions from [[generative-ai|generative AI]] execution, a single-learning-objective rule, and a teacher-digital-twin relation that survives a change of embodiment, all held by a fidelity model of tolerances, review, and override. Xiaokaibi, a photo-sharing agent for older adults, shows the principles applied and one configuration rejected.

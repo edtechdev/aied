@@ -27,7 +27,6 @@ ai_assist:
     role: drafting
     date: "2026-12-20"
     agent: hermes-agent
-connected_concepts: [career-development-and-readiness, cs-education, educational-nlp, explainable-ai, higher-ed, human-ai-collaboration, human-in-the-loop-ai, machine-learning, privacy, quantitative-research, recommender-systems-and-learning-paths, secondary-education, trust, usability-research]
 source_depth: full text
 verified: [citation, numbers]
 ---

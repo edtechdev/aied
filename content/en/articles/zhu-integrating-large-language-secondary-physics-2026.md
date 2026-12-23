@@ -28,7 +28,6 @@ ai_assist:
     role: drafting
     date: "2026-12-20"
     agent: hermes-agent
-connected_concepts: [assessment, cognitive-load-theory, cognitive-offloading, guardrails, hallucination-risk, k-12, llm, misconceptions, physics-education, prompt-engineering, quantitative-research, scaffolding, secondary-education, teacher-role, tpack]
 source_depth: full text
 verified: [citation, numbers]
 ---

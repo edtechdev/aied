@@ -20,8 +20,6 @@ pedagogy: [student-engagement, motivation, constructivist, cognitive-load-theory
 technology: [generative-ai, visualization, multimodal]
 assessment: [self-report-measures, learning-gains]
 methods: [quantitative-research]
-connected_concepts: [student-engagement, self-report-measures, cognitive-load-theory, motivation, generative-ai, learning-gains]
-connected_articles: [ai-speaking-practice-communicative-readiness-2026, ai-chatbots-efl-conversational-skills-saudi-2026, ai-limitations-efl-higher-education-review-2026]
 contributors: [editor]
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017

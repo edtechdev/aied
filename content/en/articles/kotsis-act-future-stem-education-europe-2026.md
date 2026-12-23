@@ -28,7 +28,6 @@ ai_assist:
     role: drafting
     date: "2026-12-20"
     agent: hermes-agent
-connected_concepts: [academic-integrity, ai-literacy, assessment-validity, authentic-assessment, cognitive-offloading, digital-divide, equity-in-ai-education, generative-ai, inquiry-based-learning, k-12, process-oriented-assessment, regulation, rubrics, stem-education, teacher-ai-competency, teacher-role]
 source_depth: full text
 verified: [citation, numbers]
 ---

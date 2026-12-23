@@ -28,7 +28,6 @@ ai_assist:
     role: drafting
     date: "2026-12-20"
     agent: hermes-agent
-connected_concepts: [agency, ai-detection, ai-literacy, assessment, assessment-validity, critical-thinking, educational-policy-ai, generative-ai, qualitative-research, quantitative-research, secondary-education, teacher-ai-competency, trust, writing-education]
 source_depth: full text
 verified: [citation, numbers]
 ---

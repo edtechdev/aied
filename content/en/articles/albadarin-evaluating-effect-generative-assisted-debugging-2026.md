@@ -27,7 +27,6 @@ ai_assist:
     role: drafting
     date: "2026-12-21"
     agent: hermes-agent
-connected_concepts: [assessment, bloom-taxonomy, cognitive-offloading, creativity, critical-thinking, cs-education, generative-ai, llm, metacognition, network-analysis, problem-solving, quantitative-research, reflection, scaffolding]
 source_depth: full text
 verified: [citation, numbers]
 ---

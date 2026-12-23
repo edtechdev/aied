@@ -26,7 +26,6 @@ ai_assist:
     role: drafting
     date: "2026-12-20"
     agent: hermes-agent
-connected_concepts: [critical-thinking, educational-policy-ai, governance, higher-ed, mixed-methods-research, motivation, science-education, social-sciences-education]
 source_depth: full text
 verified: [citation, numbers]
 ---

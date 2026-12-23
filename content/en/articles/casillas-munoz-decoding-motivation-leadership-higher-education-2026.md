@@ -25,7 +25,6 @@ ai_assist:
     role: drafting
     date: "2026-12-21"
     agent: hermes-agent
-connected_concepts: [adaptive-learning, explainable-ai, learning-analytics, machine-learning, motivation, personalized-learning, quantitative-research, self-determination-theory, self-report-measures, undergraduate-education]
 source_depth: full text
 verified: [citation, numbers]
 ---

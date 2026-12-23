@@ -28,7 +28,6 @@ ai_assist:
     role: drafting
     date: "2026-12-21"
     agent: hermes-agent
-connected_concepts: [ai-literacy, critical-ai-literacy, design-based-research, experiential-learning, explainable-ai, generative-ai, governance, information-and-media-literacy, mixed-methods-research, primary-education, privacy, scaffolding, trust]
 source_depth: full text
 verified: [citation, numbers]
 ---

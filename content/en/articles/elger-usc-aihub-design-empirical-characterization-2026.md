@@ -26,7 +26,6 @@ ai_assist:
     role: drafting
     date: "2026-12-21"
     agent: hermes-agent
-connected_concepts: [benchmark, generative-ai, governance, guardrails, higher-ed, institutional-ai-infrastructure, llm, multimodal, privacy, quantitative-research, rag]
 source_depth: full text
 verified: [citation, numbers]
 ---

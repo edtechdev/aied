@@ -23,7 +23,6 @@ ai_assist:
     role: drafting
     date: "2026-12-20"
     agent: hermes-agent
-connected_concepts: [adaptive-learning, feedback, generative-ai, higher-ed, intelligent-tutoring, language-learning, learning-gains, meta-analysis-systematic-review, motivation, secondary-education, writing-education]
 source_depth: full text
 verified: [citation, numbers]
 ---

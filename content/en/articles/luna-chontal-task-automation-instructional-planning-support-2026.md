@@ -28,7 +28,6 @@ ai_assist:
     role: drafting
     date: "2026-12-21"
     agent: hermes-agent
-connected_concepts: [feedback, generative-ai, governance, hallucination-risk, human-in-the-loop-ai, llm, meta-analysis-systematic-review, privacy, prompt-engineering, rubrics, self-report-measures, teacher-ai-competency]
 source_depth: full text
 verified: [citation, numbers]
 ---

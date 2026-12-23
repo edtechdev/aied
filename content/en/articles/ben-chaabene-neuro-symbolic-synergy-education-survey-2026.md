@@ -27,7 +27,6 @@ ai_assist:
     role: drafting
     date: "2026-12-21"
     agent: hermes-agent
-connected_concepts: [affective-computing, anxiety-and-stress, bias-mitigation, cognitive-load-theory, explainable-ai, governance, hallucination-risk, human-in-the-loop-ai, intelligent-tutoring, knowledge-graph, llm, meta-analysis-systematic-review, metacognition, neurodiversity, privacy]
 source_depth: full text
 verified: [citation, numbers]
 ---

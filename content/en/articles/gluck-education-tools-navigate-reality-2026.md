@@ -27,7 +27,6 @@ ai_assist:
     role: drafting
     date: "2026-12-21"
     agent: hermes-agent
-connected_concepts: [agency, ai-literacy, cognitive-offloading, critical-thinking, educational-policy-ai, empathy, evaluative-judgment, generative-ai, metacognition, self-efficacy, teacher-role, trust]
 source_depth: full text
 verified: [citation, numbers]
 ---

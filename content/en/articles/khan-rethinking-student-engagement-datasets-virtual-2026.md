@@ -28,7 +28,6 @@ ai_assist:
     role: drafting
     date: "2026-12-21"
     agent: hermes-agent
-connected_concepts: [affective-computing, assessment-validity, bias-mitigation, educational-measurement, equity-in-ai-education, governance, learning-analytics, machine-learning, online-teaching-and-learning, privacy, self-report-measures, student-engagement, theories-and-frameworks]
 source_depth: full text
 verified: [citation, numbers]
 ---

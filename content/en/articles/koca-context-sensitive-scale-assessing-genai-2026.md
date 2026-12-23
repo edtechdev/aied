@@ -25,7 +25,6 @@ ai_assist:
     role: drafting
     date: "2026-12-20"
     agent: hermes-agent
-connected_concepts: [assessment-validity, design-education, discipline-specific-aied, educational-measurement, evaluative-judgment, generative-ai, hallucination-risk, quantitative-research, self-report-measures, technology-acceptance-model, undergraduate-education]
 source_depth: full text
 verified: [citation, numbers]
 ---

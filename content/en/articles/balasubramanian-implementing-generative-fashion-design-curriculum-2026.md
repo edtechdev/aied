@@ -27,7 +27,6 @@ ai_assist:
     role: drafting
     date: "2026-12-20"
     agent: hermes-agent
-connected_concepts: [ai-literacy, cognitive-load-theory, creativity, design-education, evaluative-judgment, generative-ai, higher-ed, human-ai-collaboration, mixed-methods-research, prompt-engineering, scaffolding, self-report-measures, tpack, undergraduate-education]
 source_depth: full text
 verified: [citation, numbers]
 ---

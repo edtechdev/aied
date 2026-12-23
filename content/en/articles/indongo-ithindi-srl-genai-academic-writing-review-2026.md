@@ -23,7 +23,6 @@ pedagogy: [self-regulated-learning, metacognition, scaffolding, transfer-of-lear
 methods: [meta-analysis-systematic-review, qualitative-research]
 foundations: [cognitive-offloading, agency, human-ai-collaboration]
 ethics: [global-south]
-connected_concepts: [self-regulated-learning, metacognition, cognitive-offloading, writing-education, self-report-measures, scaffolding, transfer-of-learning]
 contributors: [editor]
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017

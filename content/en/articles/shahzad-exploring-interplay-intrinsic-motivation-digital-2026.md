@@ -27,7 +27,6 @@ ai_assist:
     role: drafting
     date: "2026-12-21"
     agent: hermes-agent
-connected_concepts: [academic-integrity, generative-ai, governance, motivation, prompt-engineering, quantitative-research, self-determination-theory, self-efficacy, self-regulated-learning, self-report-measures, student-ai-interaction, trust]
 source_depth: full text
 verified: [citation, numbers]
 ---

@@ -26,7 +26,6 @@ ai_assist:
     role: drafting
     date: "2026-12-20"
     agent: hermes-agent
-connected_concepts: [ai-literacy, educational-policy-ai, governance, higher-ed, quantitative-research, student-support-and-success, technology-acceptance-model]
 source_depth: full text
 verified: [citation, numbers]
 ---

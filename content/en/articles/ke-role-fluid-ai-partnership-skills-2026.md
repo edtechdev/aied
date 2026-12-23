@@ -21,7 +21,6 @@ methods: [mixed-methods-research, qualitative-research, usability-research, ai-a
 pedagogy: [pedagogical-partnerships, experiential-learning, professional-training, self-efficacy]
 foundations: [human-ai-collaboration, cognitive-offloading, learning-design, theory-development-aied]
 ethics: [trust-calibration]
-connected_concepts: [human-ai-collaboration, simulating-students, pedagogical-partnerships, professional-training, self-efficacy, cognitive-offloading, trust-calibration, learning-design, mixed-methods-research]
 contributors: [editor]
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017

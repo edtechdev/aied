@@ -21,7 +21,6 @@ ai_assist:
     role: drafting
     date: "2026-11-05"
     agent: hermes-agent
-connected_concepts: [libraries, information-and-media-literacy, librarians, ai-literacy, higher-ed, governance]
 ---
 
 > **Synthesis:** Dada surveys 412 academic librarians across 38 Nigerian universities, polytechnics and colleges of education to ask how they engage students on [[information-and-media-literacy|information literacy]] and [[ai-literacy|AI instruction]], how competent they feel, what blocks them and what predicts effectiveness. The pattern is a competence paradox: librarians rate themselves high on traditional information-literacy delivery and database instruction, but their composite AI competency sits below the scale midpoint, with the weakest items being designing AI literacy objectives and assessing AI literacy outcomes. Face-to-face reference and formal instruction dominate engagement; AI orientation sessions are the least-used mode, and 50.7% say they rarely run them.

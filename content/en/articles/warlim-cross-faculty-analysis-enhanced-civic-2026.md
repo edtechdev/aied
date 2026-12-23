@@ -29,7 +29,6 @@ ai_assist:
     role: drafting
     date: "2026-12-21"
     agent: hermes-agent
-connected_concepts: [adaptive-learning, ai-literacy, assessment-validity, civic-and-political-education, critical-thinking, culturally-relevant-pedagogy, differential-effects-across-learner-groups, digital-divide, educational-nlp, educational-policy-ai, learning-analytics, mixed-methods-research, reflection, self-report-measures]
 source_depth: full text
 verified: [citation, numbers]
 ---

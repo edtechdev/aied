@@ -25,7 +25,6 @@ ai_assist:
     role: drafting
     date: "2026-12-21"
     agent: hermes-agent
-connected_concepts: [creativity, generative-ai, music-education, quantitative-research, self-report-measures, teacher-education, technology-acceptance-model, theory-of-planned-behavior]
 source_depth: full text
 verified: [citation, numbers]
 ---

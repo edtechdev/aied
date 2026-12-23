@@ -25,7 +25,6 @@ ai_assist:
     role: drafting
     date: "2026-12-21"
     agent: hermes-agent
-connected_concepts: [adaptive-learning, ai-avatars-and-synthetic-instructors, cognitive-load-theory, experiential-learning, learning-analytics, mixed-methods-research, qualitative-research, quantitative-research, self-report-measures, technology-acceptance-model, transfer-of-learning, virtual-and-augmented-reality]
 source_depth: full text
 verified: [citation, numbers]
 ---

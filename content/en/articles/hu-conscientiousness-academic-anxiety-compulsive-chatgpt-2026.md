@@ -25,7 +25,6 @@ ai_assist:
     role: drafting
     date: "2026-12-21"
     agent: hermes-agent
-connected_concepts: [anxiety-and-stress, generative-ai, conversational-ai, self-report-measures, longitudinal-research, self-regulated-learning]
 source_depth: full text
 verified: [citation, numbers]
 ---

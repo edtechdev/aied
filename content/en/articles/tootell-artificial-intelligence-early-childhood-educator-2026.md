@@ -28,7 +28,6 @@ ai_assist:
     role: drafting
     date: "2026-12-21"
     agent: hermes-agent
-connected_concepts: [ai-literacy, ai-use-disclosure, deskilling, early-childhood-elementary-ai-education, educational-policy-ai, generative-ai, governance, human-in-the-loop-ai, inclusive-learning, privacy, professional-training, qualitative-research, teacher-ai-competency]
 source_depth: full text
 verified: [citation, numbers]
 ---

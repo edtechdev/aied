@@ -18,8 +18,6 @@ methods: [ai-ed-evaluation, quantitative-research]
 confidence: high
 evidence_context: educational
 sources: ['raw/papers/wang-genai-chatbots-language-education-domain-comparison-2026.md']
-connected_concepts: [generative-ai, llm, multimodal, scaffolding, ai-feedback-quality, speech-and-voice-technologies, ai-ed-evaluation]
-connected_articles: [ai-interlocutor-l2-spoken-dialogue, ai-chatbots-efl-conversational-skills-saudi-2026, ai-elementary-language-education-review-2026]
 contributors: [editor]
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017

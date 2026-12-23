@@ -27,7 +27,6 @@ ai_assist:
     role: drafting
     date: "2026-12-21"
     agent: hermes-agent
-connected_concepts: [developmental-psychology, digital-divide, early-childhood-elementary-ai-education, educational-policy-ai, equity-in-ai-education, governance, parents-and-families, personalized-learning, privacy, quantitative-research, technology-acceptance-model]
 source_depth: full text
 verified: [citation, numbers]
 ---

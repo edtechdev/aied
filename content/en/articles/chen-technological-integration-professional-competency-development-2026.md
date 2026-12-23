@@ -26,7 +26,6 @@ ai_assist:
     role: drafting
     date: "2026-12-21"
     agent: hermes-agent
-connected_concepts: [critical-ai-literacy, generative-ai, information-and-media-literacy, professional-training, quantitative-research, self-report-measures, student-engagement, transfer-of-learning]
 source_depth: full text
 verified: [citation, numbers]
 ---

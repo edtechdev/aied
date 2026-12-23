@@ -28,7 +28,6 @@ ai_assist:
     role: drafting
     date: "2026-12-21"
     agent: hermes-agent
-connected_concepts: [ai-literacy, belonging, curriculum-design, equity-in-ai-education, experiential-learning, generative-ai, humanities-education, mixed-methods-research, project-based-learning, self-report-measures, situated-learning, vibe-coding]
 source_depth: full text
 verified: [citation, numbers]
 ---

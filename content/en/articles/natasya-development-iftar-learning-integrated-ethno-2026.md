@@ -28,7 +28,6 @@ ai_assist:
     role: drafting
     date: "2026-12-21"
     agent: hermes-agent
-connected_concepts: [ai-literacy, assessment-validity, cognitive-load-theory, critical-ai-literacy, culturally-relevant-pedagogy, design-based-research, generative-ai, hallucination-risk, inquiry-based-learning]
 source_depth: full text
 verified: [citation, numbers]
 ---

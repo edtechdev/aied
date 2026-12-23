@@ -22,7 +22,6 @@ methods: [mixed-methods-research, meta-analysis-systematic-review]
 foundations: [ai-literacy, human-ai-collaboration, theories-and-frameworks]
 pedagogy: [experiential-learning, situated-learning, embodied-learning, inquiry-based-learning]
 ethics: [sustainability, privacy, automation-bias, hallucination-risk]
-connected_concepts: [experiential-learning, situated-learning, embodied-learning, inquiry-based-learning, human-in-the-loop-ai, personalized-learning, ai-literacy, sustainability]
 contributors: [editor]
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017

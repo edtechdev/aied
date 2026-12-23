@@ -26,7 +26,6 @@ ai_assist:
     role: drafting
     date: "2026-12-20"
     agent: hermes-agent
-connected_concepts: [ai-literacy, critical-thinking, digital-divide, equity-in-ai-education, graduate-education, higher-ed, information-and-media-literacy, learning-analytics, machine-learning, quantitative-research, self-report-measures]
 source_depth: full text
 verified: [citation, numbers]
 ---

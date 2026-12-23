@@ -27,7 +27,6 @@ ai_assist:
     role: drafting
     date: "2026-12-20"
     agent: hermes-agent
-connected_concepts: [ai-literacy, automated-assessment, business-education, career-development-and-readiness, cognitive-offloading, critical-thinking, generative-ai, human-ai-collaboration, personalized-learning, privacy, qualitative-research, teacher-role]
 source_depth: full text
 verified: [citation, numbers]
 ---

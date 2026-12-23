@@ -28,7 +28,6 @@ ai_assist:
     role: drafting
     date: "2026-12-20"
     agent: hermes-agent
-connected_concepts: [ai-literacy, change-management, generative-ai, higher-ed, institutional-ai-infrastructure, motivation, quantitative-research, self-report-measures, social-norms-ai-use, teacher-ai-competency, technology-acceptance-model]
 source_depth: full text
 verified: [citation, numbers]
 ---

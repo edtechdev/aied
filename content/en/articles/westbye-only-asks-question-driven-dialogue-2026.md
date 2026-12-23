@@ -30,7 +30,6 @@ ai_assist:
     role: revision
     date: "2026-12-22"
     agent: "Codex"
-connected_concepts: [agency, cognitive-offloading, conversational-ai, generative-ai, metacognition, prompt-engineering, qualitative-research, scaffolding, socratic-method, student-ai-interaction, transfer-of-learning, writing-education]
 source_depth: full text
 verified: [citation, numbers]
 assessment: [dialogic-feedback]

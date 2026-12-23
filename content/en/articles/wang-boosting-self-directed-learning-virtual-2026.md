@@ -28,7 +28,6 @@ ai_assist:
     role: drafting
     date: "2026-12-21"
     agent: hermes-agent
-connected_concepts: [adaptive-learning, agency, bloom-taxonomy, differential-effects-across-learner-groups, feedback, generative-ai, learning-analytics, privacy, quantitative-research, rct, scaffolding, self-directed-learning, self-regulated-learning, transfer-of-learning, virtual-and-augmented-reality]
 source_depth: full text
 verified: [citation, numbers]
 ---

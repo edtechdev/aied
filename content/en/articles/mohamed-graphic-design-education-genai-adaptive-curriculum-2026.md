@@ -25,7 +25,6 @@ ai_assist:
     role: drafting
     date: "2026-12-20"
     agent: hermes-agent
-connected_concepts: [agency, curriculum-design, design-education, design-thinking, governance, human-ai-collaboration, qualitative-research, quantitative-research, writing-education]
 source_depth: full text
 verified: [citation, numbers]
 ---

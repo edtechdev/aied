@@ -27,7 +27,6 @@ ai_assist:
     role: drafting
     date: "2026-12-21"
     agent: hermes-agent
-connected_concepts: [case-based-learning, curriculum-design, desirable-difficulties, educational-policy-ai, generative-ai, learning-analytics, machine-learning, quantitative-research, self-determination-theory, student-engagement, student-experience]
 source_depth: full text
 verified: [citation, numbers]
 ---

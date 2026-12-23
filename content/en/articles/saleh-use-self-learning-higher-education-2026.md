@@ -28,7 +28,6 @@ ai_assist:
     role: drafting
     date: "2026-12-21"
     agent: hermes-agent
-connected_concepts: [ai-literacy, differential-effects-across-learner-groups, generative-ai, inclusive-learning, learning-gains, prompt-engineering, quantitative-research, self-regulated-learning, self-report-measures, universal-design-for-learning]
 source_depth: full text
 verified: [citation, numbers]
 ---

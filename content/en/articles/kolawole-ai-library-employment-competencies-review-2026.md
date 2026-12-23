@@ -30,7 +30,6 @@ ai_assist:
     date: "2026-12-15"
     agent: hermes-agent
 verified: [citation, numbers, links]
-connected_concepts: [librarians, libraries, ai-literacy, professional-training, governance, career-development-and-readiness]
 ---
 
 > **Synthesis:** Kolawole and Osuagwu run a [[meta-analysis-systematic-review|PRISMA]] search of four databases to ask not whether AI will displace [[librarians]] but what work it is creating and which competencies the literature says the work requires. The search moved from 1,684 records to 42 included studies, and the synthesis describes a shift from task automation toward role transformation: dedicated AI librarian posts, AI duties absorbed into reference, instruction, metadata and management roles, and competency frameworks from professional bodies. Five competency clusters recur — AI and [[statistics-and-data-science-education|data literacy]], [[critical-thinking|critical evaluation]] of machine-generated content, ethical [[governance|governance]], [[prompt-engineering|prompt engineering]] and [[human-ai-collaboration|human-AI interaction]] design, and hybrid professionalism. The authors' conclusion is that employment outcomes depend less on the technology than on whether institutions fund training and whether the profession can claim the new expertise before another discipline does.

@@ -20,7 +20,6 @@ assessment: [assessment, feedback, automated-question-generation, academic-integ
 methods: [qualitative-research]
 foundations: [teacher-role, ai-literacy]
 ethics: [ai-use-disclosure]
-connected_concepts: [generative-ai, teacher-role, academic-integrity, deskilling, ai-use-disclosure, governance, higher-ed]
 contributors: [editor]
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017

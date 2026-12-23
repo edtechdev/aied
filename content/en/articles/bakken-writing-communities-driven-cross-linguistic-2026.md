@@ -27,7 +27,6 @@ ai_assist:
     role: drafting
     date: "2026-12-20"
     agent: hermes-agent
-connected_concepts: [agency, collaborative-learning, generative-ai, human-ai-collaboration, language-learning, llm, metacognition, multilingual-learning, primary-education, scaffolding, sociocultural-learning, writing-education]
 source_depth: full text
 verified: [citation, numbers]
 ---

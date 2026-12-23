@@ -27,7 +27,6 @@ ai_assist:
     role: drafting
     date: "2026-12-21"
     agent: hermes-agent
-connected_concepts: [ai-literacy, anxiety-and-stress, differential-effects-across-learner-groups, expectancy-value-theory, generative-ai, motivation, quantitative-research, self-efficacy, self-report-measures]
 source_depth: full text
 verified: [citation, numbers]
 ---

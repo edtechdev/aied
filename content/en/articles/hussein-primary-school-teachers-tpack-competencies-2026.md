@@ -28,7 +28,6 @@ ai_assist:
     role: drafting
     date: "2026-12-21"
     agent: hermes-agent
-connected_concepts: [assessment, digital-divide, ethics, generative-ai, hallucination-risk, inclusive-learning, privacy, professional-training, prompt-engineering, qualitative-research, self-report-measures, teacher-ai-competency, tpack, transfer-of-learning]
 source_depth: full text
 verified: [citation, numbers]
 ---

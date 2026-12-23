@@ -36,7 +36,6 @@ ai_assist:
     date: "2026-12-16"
     agent: hermes-agent
 verified: [citation, numbers, links]
-connected_concepts: [libraries, librarians, ai-literacy, governance, privacy, ethics, generative-ai]
 ---
 
 > **Synthesis:** Jabeen, Lux, and Encheva review 43 studies from Web of Science and Scopus on [[ethics|responsible AI]] in academic libraries, and find a field that can name its ethical problems more easily than it can [[governance|govern]] them. [[privacy|Privacy]], bias, and transparency dominate the discussion; operational accountability, staff readiness, and procedures for responding to harm are thin. The authors sort the literature into six governance clusters across conceptual, institutional, operational, and structural levels, and their structural analysis finds institutional capacity in 33 studies against vendor dependence in 8. The pattern they describe is a persistent gap between principle and practice: libraries are writing policies and competency frameworks while routine service still runs without workflows for checking AI output or hearing appeals. Their title is the thesis — [[trust|trust]] in the systems is acceptable only where verification is built into the work.

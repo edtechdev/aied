@@ -25,7 +25,6 @@ ai_assist:
     role: drafting
     date: "2026-12-20"
     agent: hermes-agent
-connected_concepts: [ai-ed-evaluation, assessment-validity, automation-bias, cognitive-offloading, generative-ai, higher-ed, meta-analysis-systematic-review, pedagogy, stem-education, tpack, transfer-of-learning, virtual-labs]
 source_depth: full text
 verified: [citation, numbers]
 ---

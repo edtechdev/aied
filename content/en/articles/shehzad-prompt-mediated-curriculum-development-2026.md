@@ -24,7 +24,6 @@ ai_assist:
     role: drafting
     date: "2026-12-20"
     agent: hermes-agent
-connected_concepts: [agentic-ai, ai-literacy, curriculum-design, governance, higher-ed, human-ai-collaboration, prompt-engineering]
 source_depth: full text
 verified: [citation, numbers]
 ---

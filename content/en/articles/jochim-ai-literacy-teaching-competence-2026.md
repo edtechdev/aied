@@ -24,7 +24,6 @@ ai_assist:
     role: drafting
     date: "2026-12-20"
     agent: hermes-agent
-connected_concepts: [ai-literacy, ai-literacy-development, higher-ed, meta-analysis-systematic-review, pedagogy, teacher-ai-competency, teacher-role, tpack]
 source_depth: full text
 verified: [citation, numbers]
 ---

@@ -24,7 +24,6 @@ ai_assist:
     role: drafting
     date: "2026-12-20"
     agent: hermes-agent
-connected_concepts: [ai-literacy, assessment, cs-education, ethics, llm, pedagogy, teacher-role]
 source_depth: full text
 verified: [citation, numbers]
 ---

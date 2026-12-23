@@ -26,7 +26,6 @@ ai_assist:
     role: drafting
     date: "2026-12-21"
     agent: hermes-agent
-connected_concepts: [cognitive-load-theory, generative-ai, learning-analytics, nursing-education, qualitative-research, reflection, simulation, trust, visualization]
 source_depth: full text
 verified: [citation, numbers]
 ---

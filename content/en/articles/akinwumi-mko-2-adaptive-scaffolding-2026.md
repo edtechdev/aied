@@ -25,7 +25,6 @@ ai_assist:
     role: drafting
     date: "2026-12-20"
     agent: hermes-agent
-connected_concepts: [higher-ed, reading-education, scaffolding, sociocultural-learning]
 source_depth: full text
 verified: [citation, numbers]
 ---

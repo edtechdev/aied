@@ -25,7 +25,6 @@ ai_assist:
     role: drafting
     date: "2026-12-20"
     agent: hermes-agent
-connected_concepts: [ai-literacy, assessment, collaborative-learning, educational-measurement, human-ai-collaboration, learners, learning-design, regulation, secondary-education, self-report-measures]
 source_depth: full text
 verified: [citation, numbers]
 ---

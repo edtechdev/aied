@@ -27,7 +27,6 @@ ai_assist:
     role: drafting
     date: "2026-12-21"
     agent: hermes-agent
-connected_concepts: [adaptive-learning, conversational-ai, culturally-relevant-pedagogy, developmental-psychology, digital-divide, educational-policy-ai, equity-in-ai-education, governance, learning-environments-as-systems, parents-and-families, social-emotional-learning, storytelling-in-education]
 source_depth: full text
 verified: [citation, numbers]
 ---

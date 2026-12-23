@@ -24,7 +24,6 @@ ai_assist:
     role: drafting
     date: "2026-12-22"
     agent: hermes-agent
-connected_concepts: [agentic-ai, automation-bias, cognitive-offloading, deskilling, human-ai-collaboration, human-in-the-loop-ai, learning-gains, metacognition, productive-failure, trust-calibration]
 source_depth: full text
 verified: [citation, numbers]
 ---

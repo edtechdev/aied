@@ -26,7 +26,6 @@ ai_assist:
     role: drafting
     date: "2026-12-21"
     agent: hermes-agent
-connected_concepts: [community-of-inquiry, critical-thinking, empathy, feedback, generative-ai, guardrails, human-ai-collaboration, metacognition, online-teaching-and-learning, reflection, trust]
 source_depth: full text
 verified: [citation, numbers]
 ---

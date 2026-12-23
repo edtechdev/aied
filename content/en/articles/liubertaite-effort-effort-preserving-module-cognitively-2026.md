@@ -25,7 +25,6 @@ ai_assist:
     role: drafting
     date: "2026-12-20"
     agent: hermes-agent
-connected_concepts: [ai-literacy, cognitive-load-theory, cognitive-offloading, desirable-difficulties, feedback, generative-ai, human-ai-collaboration, metacognition, process-oriented-assessment, retrieval-spacing-interleaving, scaffolding, self-regulated-learning, transfer-of-learning]
 source_depth: full text
 verified: [citation, numbers]
 ---

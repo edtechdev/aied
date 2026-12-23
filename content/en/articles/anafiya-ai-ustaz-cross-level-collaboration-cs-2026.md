@@ -26,7 +26,6 @@ ai_assist:
     role: drafting
     date: "2026-12-20"
     agent: hermes-agent
-connected_concepts: [collaborative-learning, critical-ai-literacy, cs-education, generative-ai, higher-ed, human-ai-collaboration, quantitative-research, reflection, scaffolding, teacher-education, tpack]
 source_depth: full text
 verified: [citation, numbers]
 ---

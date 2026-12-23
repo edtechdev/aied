@@ -26,8 +26,6 @@ ai_assist:
     role: drafting
     date: "2026-11-21"
     agent: hermes-agent
-connected_concepts: [metacognition, self-regulated-learning, cognitive-offloading, evaluative-judgment, feedback-literacy, scaffolding]
-connected_articles: []
 ---
 
 > **Synthesis:** Yu and colleagues ask where regulatory failure actually sits when learners work with [[generative-ai|generative AI]]. Rather than counting how often each metacognitive process is reported, they model how processes co-occur within a study's design, using an [[network-analysis|epistemic network analysis]] of 65 empirical studies published between 2022 and 2026. Three structural findings follow. No study taught learners the criteria by which an AI output should be judged; interventions prompted pauses and explanations but supplied no evaluative standard, and [[feedback-literacy|feedback literacy]] scaffolds were entirely absent. Monitoring and evaluation appear in 93.85% of studies, yet in the studies reporting [[metacognition|metacognitive]] laziness planning sits apart from them, while in studies reporting productive engagement planning accompanies them — a configuration the authors name *verification without criteria*. And the placement of support matters more than its amount: [[teacher-role|instructor]] mediation established before the first query anchors delegation inside a planning-oriented network, whereas reflective prompting during the task leaves delegation isolated. The review argues that evaluative criteria should be set before the first AI query, a proposition this corpus has not tested.

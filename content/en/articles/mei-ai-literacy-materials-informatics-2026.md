@@ -25,7 +25,6 @@ ai_assist:
     role: drafting
     date: "2026-12-20"
     agent: hermes-agent
-connected_concepts: [ai-education, cognitive-offloading, cognitive-surrender, curriculum-design, ethics, feedback, higher-ed, learning-gains, physics-education, science-education, stem-education]
 source_depth: full text
 verified: [citation, numbers]
 ---

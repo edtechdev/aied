@@ -25,7 +25,6 @@ ai_assist:
     role: drafting
     date: "2026-12-20"
     agent: hermes-agent
-connected_concepts: [ai-feedback-quality, ai-sycophancy, anxiety-and-stress, llm, math-education, network-analysis, prompt-engineering, simulating-students, trust-calibration]
 source_depth: full text
 verified: [citation, numbers]
 ---

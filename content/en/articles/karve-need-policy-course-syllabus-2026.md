@@ -27,7 +27,6 @@ ai_assist:
     role: drafting
     date: "2026-12-20"
     agent: hermes-agent
-connected_concepts: [academic-integrity, ai-detection, ai-literacy, ai-use-disclosure, critical-thinking, curriculum-design, educational-policy-ai, framing-ai-use-for-students, generative-ai, governance, human-in-the-loop-ai, medical-education, privacy, project-based-learning, socratic-method, undergraduate-education]
 source_depth: full text
 verified: [citation, numbers]
 ---

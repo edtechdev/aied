@@ -29,7 +29,6 @@ ai_assist:
     role: drafting
     date: "2026-12-21"
     agent: hermes-agent
-connected_concepts: [academic-integrity, ai-detection, ai-literacy, critical-ai-literacy, digital-divide, equity-in-ai-education, generative-ai, governance, human-ai-collaboration, llm, mixed-methods-research, oral-assessment, problem-based-learning, process-oriented-assessment, rubrics]
 source_depth: full text
 verified: [citation, numbers]
 ---

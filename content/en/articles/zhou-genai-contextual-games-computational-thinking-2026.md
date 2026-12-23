@@ -31,8 +31,6 @@ ai_assist:
     role: revision
     date: "2026-12-15"
     agent: hermes-agent
-connected_concepts: [computational-thinking, game-based-learning, help-seeking, scaffolding, experiential-learning]
-connected_articles: [ai-pbl-computational-thinking-2026, roboblockly-conversational-block-robotics-ct-2026, ai-game-based-learning-systematic-review-2026, wenzel-conversational-ai-feedback-cognitive-load-game-2026]
 ---
 
 > **Synthesis:** Zhou, Fu, Fang, and Hwang put a [[generative-ai|generative AI]] non-player character inside a role-playing game built with RPG Maker MZ and ran it for three weekly sessions in two intact fifth-grade classes in eastern China. After adjusting for pretest scores, the class that could question the AI teacher reported slightly stronger [[computational-thinking|computational thinking]] tendencies than the class that played the same game with scripted dialogue, while a test of algorithmic knowledge found no reliable difference. The question logs suggest the AI worked less as a tutor than as a low-stakes interlocutor students asked to restate a problem, break it into parts, or explain a flowchart symbol. The authors are circumspect about the size of that claim.

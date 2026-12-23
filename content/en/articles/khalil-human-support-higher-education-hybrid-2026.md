@@ -27,7 +27,6 @@ ai_assist:
     role: drafting
     date: "2026-12-21"
     agent: hermes-agent
-connected_concepts: [constructivist, feedback, generative-ai, human-ai-collaboration, mixed-methods-research, motivation, self-assessment, self-regulated-learning, student-engagement]
 source_depth: full text
 verified: [citation, numbers]
 ---

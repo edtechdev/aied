@@ -29,7 +29,6 @@ ai_assist:
     role: drafting
     date: "2026-12-21"
     agent: hermes-agent
-connected_concepts: [assessment, assessment-validity, critical-thinking, design-education, ethics, experiential-learning, generative-ai, governance, human-ai-collaboration, human-in-the-loop-ai, mixed-methods-research, prompt-engineering, quantitative-research, reflection]
 source_depth: full text
 verified: [citation, numbers]
 ---

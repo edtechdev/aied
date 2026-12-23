@@ -28,7 +28,6 @@ ai_assist:
     role: drafting
     date: "2026-12-20"
     agent: hermes-agent
-connected_concepts: [academic-integrity, ai-literacy, eportfolio, evaluative-judgment, generative-ai, math-education, problem-solving, self-report-measures, sociocultural-learning, teacher-education]
 source_depth: full text
 verified: [citation, numbers]
 ---

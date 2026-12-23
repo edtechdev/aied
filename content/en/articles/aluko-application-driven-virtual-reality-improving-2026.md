@@ -29,7 +29,6 @@ ai_assist:
     role: drafting
     date: "2026-12-21"
     agent: hermes-agent
-connected_concepts: [accessibility, adaptive-learning, cognitive-load-theory, constructivist, digital-divide, embodied-learning, experiential-learning, inclusive-learning, institutional-ai-infrastructure, quantitative-research, self-report-measures, simulation, student-engagement, technology-acceptance-model, theories-and-frameworks, virtual-and-augmented-reality]
 source_depth: full text
 verified: [citation, numbers]
 ---

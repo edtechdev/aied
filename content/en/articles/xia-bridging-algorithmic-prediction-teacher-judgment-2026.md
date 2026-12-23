@@ -26,7 +26,6 @@ ai_assist:
     role: drafting
     date: "2026-12-20"
     agent: hermes-agent
-connected_concepts: [bias-mitigation, equity-in-ai-education, explainable-ai, governance, human-in-the-loop-ai, learning-analytics, machine-learning, quantitative-research, secondary-education, student-support-and-success, trust]
 source_depth: full text
 verified: [citation, numbers]
 ---

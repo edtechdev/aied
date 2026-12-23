@@ -28,7 +28,6 @@ ai_assist:
     role: drafting
     date: "2026-12-20"
     agent: hermes-agent
-connected_concepts: [ai-literacy, ai-technologies, digital-divide, global-south, higher-ed, motivation, self-determination-theory, self-efficacy, self-report-measures, technology-acceptance-model, undergraduate-education, well-being]
 source_depth: full text
 verified: [citation, numbers]
 ---

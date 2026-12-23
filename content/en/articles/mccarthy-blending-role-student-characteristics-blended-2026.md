@@ -28,7 +28,6 @@ ai_assist:
     role: drafting
     date: "2026-12-21"
     agent: hermes-agent
-connected_concepts: [academic-integrity, accessibility, ai-feedback-quality, feedback, generative-ai, help-seeking, human-in-the-loop-ai, learning-design, mixed-methods-research, personalized-learning, privacy, qualitative-research, quantitative-research, rubrics, self-determination-theory, teacher-role, technology-acceptance-model, trust]
 source_depth: full text
 verified: [citation, numbers]
 ---

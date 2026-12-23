@@ -27,7 +27,6 @@ ai_assist:
     role: drafting
     date: "2026-12-20"
     agent: hermes-agent
-connected_concepts: [academic-integrity, ai-literacy, ai-technologies, assessment, change-management, critical-thinking, higher-ed, institutional-ai-infrastructure, pedagogy, qualitative-research, teacher-role, technology-acceptance-model]
 source_depth: full text
 verified: [citation, numbers]
 ---

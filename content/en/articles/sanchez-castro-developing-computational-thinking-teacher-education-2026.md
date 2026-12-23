@@ -27,7 +27,6 @@ ai_assist:
     role: drafting
     date: "2026-12-20"
     agent: hermes-agent
-connected_concepts: [active-learning, computational-thinking, cs-education, educational-robotics, higher-ed, machine-learning, self-report-measures, teacher-education, tpack]
 source_depth: full text
 verified: [citation, numbers]
 ---

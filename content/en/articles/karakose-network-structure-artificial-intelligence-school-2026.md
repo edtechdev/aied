@@ -26,7 +26,6 @@ ai_assist:
     role: drafting
     date: "2026-12-20"
     agent: hermes-agent
-connected_concepts: [educational-policy-ai, ethics, generative-ai, global-south, human-ai-collaboration, k-12, limitations-in-aied-research, network-analysis, quantitative-research]
 source_depth: full text
 verified: [citation, numbers]
 ---

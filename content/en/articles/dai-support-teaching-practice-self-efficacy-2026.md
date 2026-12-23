@@ -27,7 +27,6 @@ ai_assist:
     role: drafting
     date: "2026-12-21"
     agent: hermes-agent
-connected_concepts: [experiential-learning, generative-ai, learning-design, llm, pedagogical-agent, reflection, scaffolding, self-efficacy, self-report-measures, simulating-students, simulation, virtual-and-augmented-reality]
 source_depth: full text
 verified: [citation, numbers]
 ---

@@ -23,7 +23,6 @@ ai_assist:
     role: drafting
     date: "2026-12-20"
     agent: hermes-agent
-connected_concepts: [human-in-the-loop-ai, llm, meta-analysis-systematic-review, open-source, pedagogy]
 source_depth: full text
 verified: [citation, numbers]
 ---

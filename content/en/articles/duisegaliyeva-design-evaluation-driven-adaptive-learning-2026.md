@@ -27,7 +27,6 @@ ai_assist:
     role: drafting
     date: "2026-12-20"
     agent: hermes-agent
-connected_concepts: [adaptive-learning, assessment-validity, automated-assessment, computational-thinking, cs-education, human-in-the-loop-ai, intelligent-tutoring, knowledge-tracing, learning-analytics, motivation, quantitative-research, self-determination-theory, teacher-education, tpack]
 source_depth: full text
 verified: [citation, numbers]
 ---

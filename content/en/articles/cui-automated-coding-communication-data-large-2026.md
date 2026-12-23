@@ -27,7 +27,6 @@ ai_assist:
     role: drafting
     date: "2026-12-21"
     agent: hermes-agent
-connected_concepts: [assessment-validity, automated-assessment, cognitive-load-theory, collaborative-learning, educational-measurement, human-ai-collaboration, human-in-the-loop-ai, llm, prompt-engineering, qualitative-research]
 source_depth: full text
 verified: [citation, numbers]
 ---

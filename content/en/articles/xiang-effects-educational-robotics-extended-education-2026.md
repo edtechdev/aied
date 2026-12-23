@@ -28,7 +28,6 @@ ai_assist:
     role: drafting
     date: "2026-12-21"
     agent: hermes-agent
-connected_concepts: [assessment-validity, computational-thinking, constructivist, creativity, educational-robotics, equity-in-ai-education, learning-gains, meta-analysis-systematic-review, motivation, primary-education, problem-solving, project-based-learning, self-determination-theory, self-efficacy]
 source_depth: full text
 verified: [citation, numbers]
 ---

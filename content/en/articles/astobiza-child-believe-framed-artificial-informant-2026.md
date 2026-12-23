@@ -27,7 +27,6 @@ ai_assist:
     role: drafting
     date: "2026-12-21"
     agent: hermes-agent
-connected_concepts: [automation-bias, cognitive-offloading, developmental-psychology, early-childhood-elementary-ai-education, generative-ai, parents-and-families, speech-and-voice-technologies, trust, trust-calibration]
 source_depth: full text
 verified: [citation, numbers]
 ---

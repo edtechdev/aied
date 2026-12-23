@@ -28,7 +28,6 @@ ai_assist:
     role: drafting
     date: "2026-12-21"
     agent: hermes-agent
-connected_concepts: [automated-assessment, constructivist, formative-assessment, generative-ai, human-ai-collaboration, human-in-the-loop-ai, institutional-ai-infrastructure, item-response-theory, knowledge-graph, knowledge-tracing, llm-training-and-fine-tuning, personalized-learning, privacy, quantitative-research, undergraduate-education]
 source_depth: full text
 verified: [citation, numbers]
 ---

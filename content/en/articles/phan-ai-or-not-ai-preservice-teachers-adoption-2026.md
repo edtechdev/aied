@@ -25,7 +25,6 @@ ai_assist:
     role: drafting
     date: "2026-12-20"
     agent: hermes-agent
-connected_concepts: [creativity, generative-ai, higher-ed, mixed-methods-research, prior-knowledge, qualitative-research, quantitative-research, self-efficacy, student-engagement, teacher-role, technology-acceptance-model]
 source_depth: full text
 verified: [citation, numbers]
 ---

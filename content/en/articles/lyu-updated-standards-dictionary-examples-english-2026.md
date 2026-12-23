@@ -25,7 +25,6 @@ ai_assist:
     role: drafting
     date: "2026-12-21"
     agent: hermes-agent
-connected_concepts: [benchmark, educational-measurement, educational-nlp, generative-ai, human-in-the-loop-ai, language-learning, llm, mixed-methods-research, pedagogical-safety, prompt-engineering, quantitative-research]
 source_depth: full text
 verified: [citation, numbers]
 ---

@@ -25,7 +25,6 @@ ai_assist:
     role: drafting
     date: "2026-12-21"
     agent: hermes-agent
-connected_concepts: [adaptive-learning, developmental-psychology, educational-robotics, help-seeking, quantitative-research, sensor-and-gaze-analytics, student-modeling, trust]
 source_depth: full text
 verified: [citation, numbers]
 ---

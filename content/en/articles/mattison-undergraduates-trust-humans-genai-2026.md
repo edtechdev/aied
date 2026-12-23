@@ -24,7 +24,6 @@ ai_assist:
     role: drafting
     date: "2026-12-20"
     agent: hermes-agent
-connected_concepts: [ai-avatars-and-synthetic-instructors, generative-ai, higher-ed, open-education, self-report-measures, technology-acceptance-model, trust, undergraduate-education, video-education]
 source_depth: full text
 verified: [citation, numbers]
 ---

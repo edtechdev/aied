@@ -29,7 +29,6 @@ ai_assist:
     role: drafting
     date: "2026-12-21"
     agent: hermes-agent
-connected_concepts: [academic-integrity, adaptive-learning, ai-literacy, educational-policy-ai, generative-ai, institutional-ai-infrastructure, language-learning, mixed-methods-research, privacy, student-ai-interaction, technology-acceptance-model, vocational-education]
 source_depth: full text
 verified: [citation, numbers]
 ---

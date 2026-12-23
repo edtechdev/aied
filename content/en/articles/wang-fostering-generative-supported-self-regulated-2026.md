@@ -26,7 +26,6 @@ ai_assist:
     role: drafting
     date: "2026-12-21"
     agent: hermes-agent
-connected_concepts: [ai-literacy, evaluative-judgment, generative-ai, human-ai-collaboration, metacognition, quantitative-research, scaffolding, self-directed-learning, self-regulated-learning, sociocultural-learning, student-ai-interaction]
 source_depth: full text
 verified: [citation, numbers]
 ---

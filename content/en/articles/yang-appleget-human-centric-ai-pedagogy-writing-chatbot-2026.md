@@ -25,7 +25,6 @@ ai_assist:
     role: drafting
     date: "2026-12-20"
     agent: hermes-agent
-connected_concepts: [agency, conversational-ai, critical-ai-literacy, human-ai-collaboration, pedagogy, reflection, scaffolding, teacher-education, teacher-role, writing-education]
 source_depth: full text
 verified: [citation, numbers]
 ---

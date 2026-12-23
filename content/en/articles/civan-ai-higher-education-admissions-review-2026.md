@@ -22,7 +22,6 @@ methods: [meta-analysis-systematic-review]
 foundations: [interpreting-and-applying-aied-research]
 institutions: [governance, educational-policy-ai]
 ethics: [equity-in-ai-education, automation-bias, trust]
-connected_concepts: [governance, educational-policy-ai, assessment-validity, ai-detection, automation-bias, equity-in-ai-education, human-ai-collaboration, explainable-ai]
 contributors: [editor]
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017

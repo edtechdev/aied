@@ -26,7 +26,6 @@ ai_assist:
     role: drafting
     date: "2026-12-20"
     agent: hermes-agent
-connected_concepts: [adult-learning, digital-divide, environmental-education, equity-in-ai-education, global-south, learning-by-teaching, lifelong-learning, longitudinal-research, mixed-methods-research, personalized-learning, qualitative-research, sustainability, transfer-of-learning]
 source_depth: full text
 verified: [citation, numbers]
 ---

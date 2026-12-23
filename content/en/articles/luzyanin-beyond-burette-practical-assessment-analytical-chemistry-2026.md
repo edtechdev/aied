@@ -21,7 +21,6 @@ technology: [generative-ai]
 assessment: [authentic-assessment, assessment-validity, oral-assessment, process-oriented-assessment, formative-assessment]
 foundations: [curriculum-design]
 ethics: [inclusive-learning]
-connected_concepts: [authentic-assessment, assessment-validity, oral-assessment, process-oriented-assessment, inquiry-based-learning, career-development-and-readiness, chemistry-education, formative-assessment]
 contributors: [editor]
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017

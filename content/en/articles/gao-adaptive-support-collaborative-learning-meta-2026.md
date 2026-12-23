@@ -28,8 +28,6 @@ ai_assist:
     role: revision
     date: "2026-12-15"
     agent: hermes-agent
-connected_concepts: [collaborative-learning, adaptive-learning, scaffolding, feedback, prior-knowledge]
-connected_articles: [adaptive-ai-scaffold-collaborative-problem-solving-2026, ba-ai-agents-cscl-review-2026, leite-its-k12-meta-analysis-2025, wu-hybrid-human-ai-tutoring-architecture-2026]
 connected_notebooks:
   - title: "Adaptive support for collaborative learning"
     url: https://notebooklm.google.com/notebook/0df1dc86-948a-4fe2-ae45-ba131bc08d20?utm_source=nlmm_share

@@ -25,7 +25,6 @@ ai_assist:
     role: drafting
     date: "2026-12-20"
     agent: hermes-agent
-connected_concepts: [career-development-and-readiness, curriculum-design, educational-policy-ai, equity-in-ai-education, experiential-learning, higher-ed, mixed-methods-research, qualitative-research, quantitative-research, stakeholders, vocational-education]
 source_depth: full text
 verified: [citation, numbers]
 ---

@@ -20,7 +20,6 @@ discipline: [math education]
 technology: [adaptive-learning, cognitive-diagnosis, intelligent-tutoring, learning-analytics, machine-learning, student-modeling]
 assessment: [educational-measurement, item-response-theory]
 methods: [benchmark]
-connected_concepts: [cognitive-diagnosis, student-modeling, adaptive-learning, intelligent-tutoring, learning-analytics, machine-learning, longitudinal-research]
 contributors: [editor]
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017

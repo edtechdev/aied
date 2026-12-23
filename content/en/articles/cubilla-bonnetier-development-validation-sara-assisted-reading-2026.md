@@ -26,7 +26,6 @@ ai_assist:
     role: drafting
     date: "2026-12-20"
     agent: hermes-agent
-connected_concepts: [assessment-validity, automated-assessment, educational-measurement, equity-in-ai-education, machine-learning, primary-education, quantitative-research, reading-education, speech-and-voice-technologies]
 source_depth: full text
 verified: [citation, numbers]
 ---

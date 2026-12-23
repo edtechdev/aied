@@ -10,7 +10,6 @@ methods: [benchmark]
 audience: [software developers]
 research_method: [system development]
 sources: ['raw/papers/2604.26962.md']
-connected_resources: [deeptutor]
 connected_videos: [deeptutor-open-source-tutor-checks-work]
 confidence: high
 level: [higher ed]

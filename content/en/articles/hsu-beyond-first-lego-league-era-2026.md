@@ -28,7 +28,6 @@ ai_assist:
     role: drafting
     date: "2026-12-21"
     agent: hermes-agent
-connected_concepts: [accessibility, ai-literacy, collaborative-learning, computational-thinking, digital-divide, educational-robotics, governance, process-oriented-assessment]
 source_depth: full text
 verified: [citation, numbers]
 ---

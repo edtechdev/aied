@@ -29,7 +29,6 @@ ai_assist:
     role: drafting
     date: "2026-12-20"
     agent: hermes-agent
-connected_concepts: [agency, ai-literacy, change-management, digital-divide, educational-development, feedback, formative-assessment, generative-ai, k-12, personalized-learning, qualitative-research, secondary-education, student-engagement, teacher-role]
 source_depth: full text
 verified: [citation, numbers]
 ---

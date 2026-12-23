@@ -26,7 +26,6 @@ ai_assist:
     role: drafting
     date: "2026-12-21"
     agent: hermes-agent
-connected_concepts: [adult-learning, assessment-validity, automated-assessment, benchmark, human-in-the-loop-ai, language-learning, llm, llm-training-and-fine-tuning, online-teaching-and-learning, oral-assessment, prompt-engineering, quantitative-research, rubrics]
 source_depth: full text
 verified: [citation, numbers]
 ---

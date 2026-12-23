@@ -25,7 +25,6 @@ ai_assist:
     role: drafting
     date: "2026-12-20"
     agent: hermes-agent
-connected_concepts: [affective-computing, governance, higher-ed, learning-analytics, multimodal, privacy, sensor-and-gaze-analytics, student-engagement]
 source_depth: full text
 verified: [citation, numbers]
 ---

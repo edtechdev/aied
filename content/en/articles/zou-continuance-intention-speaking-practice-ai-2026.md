@@ -22,7 +22,6 @@ assessment: [self-report-measures]
 methods: [mixed-methods-research, quantitative-research]
 foundations: [theories-and-frameworks]
 ethics: [culturally-relevant-pedagogy]
-connected_concepts: [language-learning, multilingual-learning, anxiety-and-stress, belonging, well-being, technology-acceptance-model, student-support-and-success, mixed-methods-research]
 contributors: [editor]
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017

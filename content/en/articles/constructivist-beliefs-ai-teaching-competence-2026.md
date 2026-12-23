@@ -14,8 +14,6 @@ technology: [ai-technologies, generative-ai]
 pedagogy: [constructivist, tpack, student-experience]
 methods: [quantitative-research]
 foundations: [teacher-ai-competency]
-connected_concepts: [constructivist, teacher-ai-competency, tpack, student-experience, feedback]
-connected_articles: [ethically-mediated-ai-tpack-china-2026, teachers-ai-belief-profiles-talis-2024-2026, genai-integration-constructivist-higher-ed-bangladesh-2026, liu-genai-learning-satisfaction-chain-mediation-2026]
 contributors: [editor]
 source_depth: full text
 ai_assist:

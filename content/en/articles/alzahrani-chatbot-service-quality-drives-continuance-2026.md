@@ -26,7 +26,6 @@ ai_assist:
     role: drafting
     date: "2026-12-20"
     agent: hermes-agent
-connected_concepts: [conversational-ai, generative-ai, higher-ed, quantitative-research, self-directed-learning, self-report-measures, student-ai-interaction, technology-acceptance-model, trust]
 source_depth: full text
 verified: [citation, numbers]
 ---

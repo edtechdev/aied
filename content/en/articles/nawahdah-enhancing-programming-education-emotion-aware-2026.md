@@ -26,7 +26,6 @@ ai_assist:
     role: drafting
     date: "2026-12-21"
     agent: hermes-agent
-connected_concepts: [affective-computing, ai-avatars-and-synthetic-instructors, anxiety-and-stress, conversational-ai, culturally-relevant-pedagogy, feedback, quantitative-research, scaffolding, self-report-measures, speech-and-voice-technologies, student-engagement]
 source_depth: full text
 verified: [citation, numbers]
 ---

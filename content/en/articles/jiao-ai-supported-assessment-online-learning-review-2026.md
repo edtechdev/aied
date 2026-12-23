@@ -28,7 +28,6 @@ ai_assist:
     role: drafting
     date: "2026-12-20"
     agent: hermes-agent
-connected_concepts: [assessment-validity, automated-assessment, explainable-ai, generative-ai, governance, human-in-the-loop-ai, learning-analytics, meta-analysis-systematic-review, online-teaching-and-learning]
 source_depth: full text
 verified: [citation, numbers]
 ---

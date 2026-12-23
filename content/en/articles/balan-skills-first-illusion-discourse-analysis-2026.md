@@ -28,7 +28,6 @@ ai_assist:
     role: drafting
     date: "2026-12-21"
     agent: hermes-agent
-connected_concepts: [ai-literacy, career-development-and-readiness, cognitive-offloading, critical-ai-literacy, critical-pedagogy, critical-thinking, deskilling, edtech-platform, educational-policy-ai, equity-in-ai-education, generative-ai, global-south, governance, qualitative-research]
 source_depth: full text
 verified: [citation, numbers]
 ---

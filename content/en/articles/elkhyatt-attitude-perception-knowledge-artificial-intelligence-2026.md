@@ -26,7 +26,6 @@ ai_assist:
     role: drafting
     date: "2026-12-21"
     agent: hermes-agent
-connected_concepts: [ai-literacy, curriculum-design, higher-ed, medical-education, quantitative-research, self-report-measures, technology-acceptance-model, trust]
 source_depth: full text
 verified: [citation, numbers]
 ---

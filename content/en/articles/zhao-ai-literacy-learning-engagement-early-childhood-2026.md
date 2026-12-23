@@ -26,7 +26,6 @@ ai_assist:
     role: drafting
     date: "2026-12-22"
     agent: hermes-agent
-connected_concepts: [ai-literacy, ai-technologies, curriculum-design, early-childhood-elementary-ai-education, motivation, self-efficacy, self-regulated-learning, self-report-measures, student-engagement]
 source_depth: full text
 verified: [citation, numbers]
 ---

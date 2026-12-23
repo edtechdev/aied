@@ -22,7 +22,6 @@ assessment: [peer-assessment, authentic-assessment]
 methods: [mixed-methods-research]
 foundations: [curriculum-design, learning-design]
 ethics: []
-connected_concepts: [arts-and-media-education, project-based-learning, creativity, generative-ai, ai-literacy, learning-design, assessment-validity]
 contributors: [editor]
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017

@@ -27,7 +27,6 @@ ai_assist:
     role: drafting
     date: "2026-12-21"
     agent: hermes-agent
-connected_concepts: [anxiety-and-stress, cognitive-load-theory, conversational-ai, feedback, generative-ai, higher-ed, human-ai-collaboration, language-learning, mixed-methods-research, oral-assessment, scaffolding, sociocultural-learning, socratic-method, speaking-and-presentation]
 source_depth: full text
 verified: [citation, numbers]
 ---

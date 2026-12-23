@@ -23,7 +23,6 @@ technology: [rag, generative-ai, technology-acceptance-model, prompt-engineering
 assessment: [learning-gains, self-report-measures]
 methods: [rct, quantitative-research]
 ethics: [trust, trust-calibration, hallucination-risk]
-connected_concepts: [curriculum-design, cognitive-offloading, prior-knowledge, student-ai-interaction, rag, generative-ai, technology-acceptance-model, prompt-engineering, learning-gains, self-report-measures, rct, quantitative-research, trust, trust-calibration, hallucination-risk]
 contributors: [editor]
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017

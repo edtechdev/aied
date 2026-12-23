@@ -24,7 +24,6 @@ ai_assist:
     role: drafting
     date: "2026-12-22"
     agent: hermes-agent
-connected_concepts: [adaptive-learning, automated-assessment, cognitive-load-theory, constructivist, design-based-research, deskilling, engineering-education, intelligent-tutoring, personalized-learning, scaffolding, visualization]
 source_depth: full text
 verified: [citation, numbers]
 ---

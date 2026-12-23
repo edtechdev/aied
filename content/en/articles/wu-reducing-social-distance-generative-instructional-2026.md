@@ -29,7 +29,6 @@ ai_assist:
     role: drafting
     date: "2026-12-21"
     agent: hermes-agent
-connected_concepts: [academic-integrity, ai-literacy, anxiety-and-stress, conversational-ai, critical-thinking, curriculum-design, educational-policy-ai, equity-in-ai-education, generative-ai, mixed-methods-research, scaffolding, self-directed-learning, teacher-role]
 source_depth: full text
 verified: [citation, numbers]
 ---

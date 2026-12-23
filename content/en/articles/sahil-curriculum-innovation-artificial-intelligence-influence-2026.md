@@ -27,7 +27,6 @@ ai_assist:
     role: drafting
     date: "2026-12-20"
     agent: hermes-agent
-connected_concepts: [adaptive-learning, ai-literacy, curriculum-design, digital-divide, educational-policy-ai, intelligent-tutoring, metacognition, personalized-learning, quantitative-research, scaffolding, secondary-education, self-regulated-learning, teacher-ai-competency]
 source_depth: full text
 verified: [citation, numbers]
 ---

@@ -28,7 +28,6 @@ ai_assist:
     role: drafting
     date: "2026-12-21"
     agent: hermes-agent
-connected_concepts: [ai-literacy, critical-ai-literacy, ethics, experiential-learning, formative-assessment, generative-ai, mixed-methods-research, privacy, prompt-engineering, rubrics, self-report-measures, teacher-ai-competency, tpack]
 source_depth: full text
 verified: [citation, numbers]
 ---

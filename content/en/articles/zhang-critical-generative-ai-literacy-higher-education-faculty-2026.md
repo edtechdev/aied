@@ -27,7 +27,6 @@ ai_assist:
     role: drafting
     date: "2026-12-20"
     agent: hermes-agent
-connected_concepts: [academic-integrity, ai-literacy, critical-ai-literacy, critical-thinking, ethics, hallucination-risk, higher-ed, librarians, longitudinal-research, meta-analysis-systematic-review, self-efficacy, self-report-measures, teacher-ai-competency, teacher-role, technology-acceptance-model]
 source_depth: full text
 verified: [citation, numbers]
 ---

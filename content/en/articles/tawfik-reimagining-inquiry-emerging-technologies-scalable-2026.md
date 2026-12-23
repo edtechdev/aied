@@ -26,7 +26,6 @@ ai_assist:
     role: drafting
     date: "2026-12-20"
     agent: hermes-agent
-connected_concepts: [cognitive-load-theory, feedback, governance, human-in-the-loop-ai, inquiry-based-learning, k-12, llm, personalized-learning, privacy, productive-failure, reflection, secondary-education, self-regulated-learning, vibe-coding]
 source_depth: full text
 verified: [citation, numbers]
 ---

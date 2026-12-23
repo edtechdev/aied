@@ -29,7 +29,6 @@ ai_assist:
     role: drafting
     date: "2026-12-21"
     agent: hermes-agent
-connected_concepts: [ai-literacy, assessment, authentic-assessment, critical-ai-literacy, deskilling, ethics, evaluative-judgment, generative-ai, governance, human-in-the-loop-ai, mixed-methods-research, professional-training, self-report-measures, teacher-ai-competency, trust]
 source_depth: full text
 verified: [citation, numbers]
 ---

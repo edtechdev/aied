@@ -17,8 +17,6 @@ methods: [quantitative-research]
 foundations: [human-ai-collaboration]
 page_kind: [evaluation]
 source_depth: full text
-connected_concepts: [automated-question-generation, assessment-validity, formative-assessment, human-ai-collaboration, medical-education]
-connected_articles: [assessing-quality-ai-generated-exams-field-2025, baudin-ai-generated-mcq-psychology-exams-2025, item-writing-flaws-irt-difficulty-2026, generate-then-validate-question-gen]
 contributors: [editor]
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017

@@ -15,8 +15,6 @@ pedagogy: [collaborative-learning, scaffolding]
 assessment: [assessment-validity]
 methods: [mixed-methods-research, quantitative-research]
 foundations: [human-ai-collaboration]
-connected_concepts: [medical-education, collaborative-learning, scaffolding, critical-ai-literacy, automation-bias, human-ai-collaboration]
-connected_articles: [ai-standardized-patient-scaffolding-medical-2026, ai-use-critical-thinking-medical-students-2026, ai-induced-deskilling-medicine-review-2025]
 contributors: [editor]
 source_depth: full text
 ai_assist:

@@ -27,7 +27,6 @@ ai_assist:
     role: drafting
     date: "2026-12-21"
     agent: hermes-agent
-connected_concepts: [ai-literacy, conversational-ai, critical-thinking, feedback, feedback-literacy, generative-ai, mixed-methods-research, problem-solving, prompt-engineering, rubrics, scaffolding, self-regulated-learning, student-ai-interaction, sustainability]
 source_depth: full text
 verified: [citation, numbers]
 ---

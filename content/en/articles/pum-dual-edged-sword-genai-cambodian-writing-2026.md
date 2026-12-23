@@ -26,7 +26,6 @@ ai_assist:
     role: drafting
     date: "2026-12-20"
     agent: hermes-agent
-connected_concepts: [assessment, creativity, critical-thinking, higher-ed, motivation, self-determination-theory, self-report-measures, technology-acceptance-model, trust, undergraduate-education, writing-education]
 source_depth: full text
 verified: [citation, numbers]
 ---

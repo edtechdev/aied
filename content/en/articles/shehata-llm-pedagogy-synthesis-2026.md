@@ -25,7 +25,6 @@ ai_assist:
     role: drafting
     date: "2026-12-20"
     agent: hermes-agent
-connected_concepts: [cognitive-load-theory, collaborative-learning, constructivist, feedback, llm, meta-analysis-systematic-review, pedagogy, problem-solving, scaffolding]
 source_depth: full text
 verified: [citation, numbers]
 ---

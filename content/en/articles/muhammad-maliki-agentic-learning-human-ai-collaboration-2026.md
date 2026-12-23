@@ -21,7 +21,6 @@ foundations: [agency, agentic-ai, human-ai-collaboration, cognitive-offloading, 
 pedagogy: [self-regulated-learning, scaffolding, metacognition, distributed-cognition]
 institutions: [governance]
 ethics: [hallucination-risk, equity-in-ai-education, guardrails]
-connected_concepts: [agency, agentic-ai, human-ai-collaboration, intelligent-tutoring, self-regulated-learning, cognitive-offloading, teacher-role, governance]
 contributors: [editor]
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017

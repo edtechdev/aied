@@ -30,8 +30,6 @@ ai_assist:
     date: "2026-12-15"
     agent: hermes-agent
 verified: [citation, numbers]
-connected_concepts: [reading-education, metacognition, self-regulated-learning, learning-design]
-connected_articles: [gardella-copilot-fast-forgettable-2026, chen-genai-programming-understanding-2026, pan-chatgpt-prequestions-memory-comprehension-2026]
 ---
 
 > **Synthesis:** Kreijkes and colleagues ran a preregistered experiment in seven English secondary schools to ask whether a chatbot helps students understand a history passage better than taking notes does. Every student worked through two of three conditions — a chatbot, note-taking, or both together — and returned three days later for closed-book tests. Note-taking beat the chatbot on every measure, and the combination beat the chatbot on two of three. Students nevertheless found the chatbot easier, more helpful and more enjoyable, and preferred it. The paper's explanation is not that chatbots harm reading but that the activity students liked best did more of the cognitive work for them.

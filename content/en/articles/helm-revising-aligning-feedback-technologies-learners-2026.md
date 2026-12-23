@@ -27,7 +27,6 @@ ai_assist:
     role: drafting
     date: "2026-12-21"
     agent: hermes-agent
-connected_concepts: [agency, ai-feedback-quality, automated-essay-scoring, cognitive-offloading, conversational-ai, educational-policy-ai, feedback, formative-assessment, generative-ai, metacognition, motivation, reflection, scaffolding, self-efficacy, self-regulated-learning, student-engagement, theory-development-aied, writing-education]
 source_depth: full text
 verified: [citation, numbers]
 ---

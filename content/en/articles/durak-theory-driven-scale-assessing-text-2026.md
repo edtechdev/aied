@@ -28,7 +28,6 @@ ai_assist:
     role: drafting
     date: "2026-12-21"
     agent: hermes-agent
-connected_concepts: [ai-literacy, assessment-validity, critical-ai-literacy, educational-measurement, ethics, expectancy-value-theory, generative-ai, hallucination-risk, prompt-engineering, quantitative-research, self-efficacy, self-report-measures, technology-acceptance-model, theory-of-planned-behavior, trust-calibration]
 source_depth: full text
 verified: [citation, numbers]
 ---

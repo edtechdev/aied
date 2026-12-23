@@ -19,7 +19,6 @@ technology: [generative-ai, llm]
 assessment: [summative-assessment, assessment-validity, remote-proctoring, academic-integrity]
 foundations: [critical-thinking]
 ethics: [ai-misuse-learning-harm, digital-divide]
-connected_concepts: [critical-thinking, assessment-validity, summative-assessment, social-norms-ai-use, digital-divide, remote-proctoring, academic-integrity]
 contributors: [editor]
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017

@@ -15,7 +15,6 @@ pedagogy: [scaffolding, socratic-method]
 technology: [llm-training-and-fine-tuning, open-source, intelligent-tutoring, llm, multimodal]
 assessment: [assessment, automated-question-generation]
 methods: [benchmark, ai-ed-evaluation]
-connected_resources: [omniedu]
 connected_videos: [omniedu-explained]
 contributors: [editor]
 ai_assist:

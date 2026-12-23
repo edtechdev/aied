@@ -26,7 +26,6 @@ ai_assist:
     role: drafting
     date: "2026-12-20"
     agent: hermes-agent
-connected_concepts: [assessment, generative-ai, k-12, language-learning, learning-environments-as-systems, learning-gains, pedagogy, personalized-learning, reflection, rural-education, scaffolding, teacher-ai-competency, teacher-role, technology-acceptance-model]
 source_depth: full text
 verified: [citation, numbers]
 ---

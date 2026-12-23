@@ -24,7 +24,6 @@ ai_assist:
     role: drafting
     date: "2026-12-20"
     agent: hermes-agent
-connected_concepts: [english-education, inclusive-learning, teacher-ai-competency, teacher-education, teacher-role, universal-design-for-learning]
 source_depth: full text
 verified: [citation, numbers]
 ethics: [universal-design-for-learning]

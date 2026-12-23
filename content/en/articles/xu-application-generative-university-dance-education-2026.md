@@ -26,7 +26,6 @@ ai_assist:
     role: drafting
     date: "2026-12-21"
     agent: hermes-agent
-connected_concepts: [embodied-learning, experiential-learning, generative-ai, motivation, rubrics, scaffolding, self-determination-theory, student-engagement]
 source_depth: full text
 verified: [citation, numbers]
 ---

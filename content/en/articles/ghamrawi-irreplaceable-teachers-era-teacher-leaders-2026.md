@@ -29,7 +29,6 @@ ai_assist:
     role: drafting
     date: "2026-12-21"
     agent: hermes-agent
-connected_concepts: [academic-integrity, agency, ai-use-disclosure, cognitive-offloading, generative-ai, governance, human-ai-collaboration, metacognition, qualitative-research, scaffolding, teacher-role]
 source_depth: full text
 verified: [citation, numbers]
 ---

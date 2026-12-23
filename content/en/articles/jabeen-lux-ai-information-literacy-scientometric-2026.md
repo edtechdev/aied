@@ -24,7 +24,6 @@ ai_assist:
     role: revision
     date: "2026-12-15"
     agent: hermes-agent
-connected_concepts: [information-and-media-literacy, libraries, ai-literacy, librarians, meta-analysis-systematic-review, generative-ai]
 ---
 
 > **Synthesis:** Jabeen and Lux map the literature that joins AI and [[information-and-media-literacy|information literacy]] in academic libraries, drawing 1,669 publications from five databases covering 2020 to 2025 and analyzing them with CiteSpace and VOSviewer. The map shows a field anchored on information literacy rather than displaced by it — keyword occurrences for information literacy far outnumber those for libraries and librarians — with AI, ChatGPT and [[generative-ai|generative AI]] layered on as the fast-rising terms. Output is concentrated in a small set of library journals and dominated by the United States, ahead of Australia, Pakistan and China. Author co-citation resolves into three discourses with no unified model, and the authors are explicit that citation visibility is not evidence of changed library practice.

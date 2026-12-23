@@ -26,7 +26,6 @@ ai_assist:
     role: drafting
     date: "2026-12-21"
     agent: hermes-agent
-connected_concepts: [agency, cognitive-offloading, critical-thinking, generative-ai, metacognition, productive-failure, self-regulated-learning, student-ai-interaction, trust]
 source_depth: full text
 verified: [citation, numbers]
 ---

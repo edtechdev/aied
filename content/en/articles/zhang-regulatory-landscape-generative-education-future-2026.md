@@ -27,7 +27,6 @@ ai_assist:
     role: drafting
     date: "2026-12-21"
     agent: hermes-agent
-connected_concepts: [adaptive-learning, automation-bias, cognitive-offloading, conversational-ai, educational-policy-ai, explainable-ai, generative-ai, governance, pedagogical-safety, regulation, well-being]
 source_depth: full text
 verified: [citation, numbers]
 ---

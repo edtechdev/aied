@@ -29,7 +29,6 @@ ai_assist:
     role: drafting
     date: "2026-12-21"
     agent: hermes-agent
-connected_concepts: [academic-integrity, ai-literacy, cognitive-offloading, engineering-education, ethics, generative-ai, governance, human-in-the-loop-ai, privacy, prompt-engineering, qualitative-research, quantitative-research, remote-proctoring, self-regulated-learning, student-ai-interaction]
 source_depth: full text
 verified: [citation, numbers]
 ---

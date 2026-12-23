@@ -28,7 +28,6 @@ ai_assist:
     role: drafting
     date: "2026-12-21"
     agent: hermes-agent
-connected_concepts: [academic-integrity, ai-literacy, generative-ai, global-south, governance, higher-ed, quantitative-research, rubrics, scaffolding, socratic-method, writing-education]
 source_depth: full text
 verified: [citation, numbers]
 ---

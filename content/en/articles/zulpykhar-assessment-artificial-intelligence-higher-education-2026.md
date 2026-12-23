@@ -28,7 +28,6 @@ ai_assist:
     role: drafting
     date: "2026-12-21"
     agent: hermes-agent
-connected_concepts: [academic-integrity, ai-literacy, assessment, assessment-validity, automated-assessment, digital-divide, equity-in-ai-education, formative-assessment, generative-ai, governance, learning-analytics, meta-analysis-systematic-review, privacy, self-regulated-learning]
 source_depth: full text
 verified: [citation, numbers]
 ---

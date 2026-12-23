@@ -28,8 +28,6 @@ ai_assist:
     role: drafting
     date: "2026-11-29"
     agent: hermes-agent
-connected_concepts: [agentic-ai, student-ai-interaction, prompt-engineering, prior-knowledge, critical-thinking, trust-calibration]
-connected_articles: []
 ---
 
 > **Synthesis:** Valova, Kaneva, Kanev, and Todorova pair a review of [[agentic-ai|AI agents]] in education with a small experiment: 41 third-year computer systems students in Bulgaria solved the same Discrete Markov Chains exam task twice, first unaided and then with an AI agent of their choice. The mean grade rose from 2.70 to 3.50 on the country's 2-to-6 scale, which the authors call only slightly higher and not the improvement they expected. Their explanation is [[student-ai-interaction|how students used the agent]]: many never questioned it, misread the task, and accepted a confident answer to a different problem.

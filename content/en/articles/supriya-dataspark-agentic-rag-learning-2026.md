@@ -25,7 +25,6 @@ ai_assist:
     role: drafting
     date: "2026-12-22"
     agent: hermes-agent
-connected_concepts: [agentic-ai, automated-question-generation, formative-assessment, knowledge-graph, learning-analytics, llm, misconceptions, multimodal, personalized-learning, rag, self-regulated-learning, speech-and-voice-technologies, video-education]
 source_depth: full text
 verified: [citation, numbers]
 ---

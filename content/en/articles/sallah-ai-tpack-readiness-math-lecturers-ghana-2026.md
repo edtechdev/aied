@@ -28,7 +28,6 @@ ai_assist:
     role: drafting
     date: "2026-12-20"
     agent: hermes-agent
-connected_concepts: [ai-literacy, assessment, feedback, generative-ai, higher-ed, institutional-ai-infrastructure, math-education, professional-training, self-efficacy, teacher-ai-competency, teacher-education, tpack, worked-examples]
 source_depth: full text
 verified: [citation, numbers]
 ---

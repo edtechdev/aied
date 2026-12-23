@@ -26,7 +26,6 @@ ai_assist:
     role: drafting
     date: "2026-12-20"
     agent: hermes-agent
-connected_concepts: [anxiety-and-stress, conversational-ai, learner-identity, mixed-methods-research, motivation, personalized-learning, self-report-measures, sociocultural-learning, student-engagement, well-being]
 source_depth: full text
 verified: [citation, numbers]
 ---

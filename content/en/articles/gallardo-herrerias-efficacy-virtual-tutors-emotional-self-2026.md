@@ -26,7 +26,6 @@ ai_assist:
     role: drafting
     date: "2026-12-20"
     agent: hermes-agent
-connected_concepts: [assistive-technology, conversational-ai, differential-effects-across-learner-groups, executive-function, generative-ai, human-ai-collaboration, inclusive-learning, neurodiversity, quantitative-research, scaffolding, self-regulated-learning, speech-and-voice-technologies]
 source_depth: full text
 verified: [citation, numbers]
 ---

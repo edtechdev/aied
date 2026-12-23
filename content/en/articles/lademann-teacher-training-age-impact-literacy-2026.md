@@ -27,7 +27,6 @@ ai_assist:
     role: drafting
     date: "2026-12-21"
     agent: hermes-agent
-connected_concepts: [ai-literacy, ai-literacy-development, assessment-validity, generative-ai, professional-training, project-based-learning, teacher-ai-competency, technology-acceptance-model, tpack]
 source_depth: full text
 verified: [citation, numbers]
 ---

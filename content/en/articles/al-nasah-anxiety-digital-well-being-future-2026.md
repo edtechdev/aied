@@ -28,7 +28,6 @@ ai_assist:
     role: drafting
     date: "2026-12-21"
     agent: hermes-agent
-connected_concepts: [ai-literacy, ai-technologies, anxiety-and-stress, career-development-and-readiness, educational-policy-ai, equity-in-ai-education, self-regulated-learning, student-support-and-success, well-being]
 source_depth: full text
 verified: [citation, numbers]
 ---

@@ -24,7 +24,6 @@ ai_assist:
     role: drafting
     date: "2026-12-21"
     agent: hermes-agent
-connected_concepts: [ai-literacy, bloom-taxonomy, cognitive-offloading, creativity, critical-thinking, distributed-cognition, generative-ai, hallucination-risk, human-ai-collaboration, metacognition, prompt-engineering]
 source_depth: full text
 verified: [citation, numbers]
 ---

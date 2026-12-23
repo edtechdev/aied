@@ -15,7 +15,6 @@ technology: [generative-ai, intelligent-tutoring, conversational-ai]
 pedagogy: [scaffolding, sociocultural-learning]
 assessment: [formative-assessment]
 page_kind: [framework]
-connected_resources: [ai-tutor-pro-teaching-assistant-pro]
 contributors: [editor]
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017

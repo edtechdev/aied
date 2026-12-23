@@ -25,7 +25,6 @@ ai_assist:
     role: drafting
     date: "2026-12-20"
     agent: hermes-agent
-connected_concepts: [assessment, english-education, formative-assessment, higher-ed, learners, qualitative-research, student-experience, teacher-ai-competency, teacher-role]
 source_depth: full text
 verified: [citation, numbers]
 assessment: [formative-assessment]

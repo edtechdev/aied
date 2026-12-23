@@ -27,7 +27,6 @@ ai_assist:
     role: drafting
     date: "2026-12-20"
     agent: hermes-agent
-connected_concepts: [academic-integrity, assessment-validity, cognitive-offloading, equity-in-ai-education, generative-ai, higher-ed, online-teaching-and-learning, self-regulated-learning]
 source_depth: full text
 verified: [citation, numbers]
 ---

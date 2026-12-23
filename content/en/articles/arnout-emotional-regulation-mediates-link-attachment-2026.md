@@ -27,7 +27,6 @@ ai_assist:
     role: drafting
     date: "2026-12-21"
     agent: hermes-agent
-connected_concepts: [anxiety-and-stress, belonging, conversational-ai, higher-ed, quantitative-research, self-determination-theory, self-report-measures, social-emotional-learning, student-ai-interaction, theories-and-frameworks, well-being]
 source_depth: full text
 verified: [citation, numbers]
 ---

@@ -25,7 +25,6 @@ ai_assist:
     role: drafting
     date: "2026-12-20"
     agent: hermes-agent
-connected_concepts: [math-education, online-teaching-and-learning, primary-education, problem-solving, teacher-education, teacher-role, tpack]
 source_depth: full text
 verified: [citation, numbers]
 ---

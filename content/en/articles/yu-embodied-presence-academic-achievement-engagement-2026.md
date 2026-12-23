@@ -25,7 +25,6 @@ ai_assist:
     role: drafting
     date: "2026-12-20"
     agent: hermes-agent
-connected_concepts: [edtech-platform, embodied-learning, explainable-ai, higher-ed, learning-analytics, learning-gains, motivation, pedagogy, secondary-education, student-engagement]
 source_depth: full text
 verified: [citation, numbers]
 ---

@@ -27,7 +27,6 @@ ai_assist:
     role: drafting
     date: "2026-12-20"
     agent: hermes-agent
-connected_concepts: [ai-use-disclosure, assessment-validity, educational-policy-ai, generative-ai, governance, higher-ed, llm, qualitative-research]
 source_depth: full text
 verified: [citation, numbers]
 ---

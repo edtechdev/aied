@@ -21,8 +21,6 @@ assessment: [process-oriented-assessment, feedback]
 methods: []
 institutions: []
 ethics: [culturally-relevant-pedagogy]
-connected_concepts: [simulation, conversational-ai, culturally-relevant-pedagogy, student-ai-interaction, reflection, process-oriented-assessment]
-connected_articles: [kim-ai-simbot-nursing-communication-2026, ai-standardized-patient-scaffolding-medical-2026, hernandez-ai-clinical-simulation-scoping-2026, gao-ai-case-discussion-virtual-patient-medical-2026]
 contributors: [editor]
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017

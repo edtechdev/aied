@@ -27,7 +27,6 @@ ai_assist:
     role: drafting
     date: "2026-12-21"
     agent: hermes-agent
-connected_concepts: [ai-sycophancy, conversational-ai, critical-ai-literacy, equity-in-ai-education, experiential-learning, generative-ai, llm, philosophy-of-ai-in-education, prompt-engineering, qualitative-research, reflection, scaffolding]
 source_depth: full text
 verified: [citation, numbers]
 ---

@@ -27,7 +27,6 @@ ai_assist:
     role: drafting
     date: "2026-12-20"
     agent: hermes-agent
-connected_concepts: [academic-integrity, critical-ai-literacy, developmental-psychology, educational-measurement, ethics, generative-ai, higher-ed, quantitative-research, self-report-measures, undergraduate-education]
 source_depth: full text
 verified: [citation, numbers]
 ---

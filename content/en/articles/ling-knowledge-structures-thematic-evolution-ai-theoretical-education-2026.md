@@ -27,7 +27,6 @@ ai_assist:
     role: drafting
     date: "2026-12-20"
     agent: hermes-agent
-connected_concepts: [ai-literacy, assessment, collaborative-learning, critical-thinking, curriculum-design, equity-in-ai-education, ethics, feedback, generative-ai, governance, intelligent-tutoring, medical-education, nursing-education, online-teaching-and-learning, pedagogy, personalized-learning, teacher-education, technology-acceptance-model]
 source_depth: full text
 verified: [citation, numbers]
 ---

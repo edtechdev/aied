@@ -36,8 +36,6 @@ technology: [generative-ai, conversational-ai, multimodal]
 assessment: [rubrics, group-work, self-report-measures]
 methods: [mixed-methods-research, quantitative-research, qualitative-research]
 ethics: []
-connected_concepts: [storytelling-in-education, collaborative-learning, creativity, cognitive-offloading, human-ai-collaboration]
-connected_articles: []
 ---
 
 > **Synthesis:** Wei et al. (2025) ran a [[storytelling-in-education|digital storytelling]] course over twenty weeks with two classes of education majors at one Chinese [[higher-ed|university]], and compared how they produced the same projects. One class used a bundle of [[generative-ai|generative AI]] tools — ChatGPT for scripting, Midjourney for stills, Runway for animation — while the other used conventional design software. Both classes improved at [[problem-solving|collaborative problem-solving]], measured by a student survey, and the AI class improved more; independent judges also rated its stories higher on every [[creativity|creativity]] dimension. Students in the AI class valued faster production, more drafts and more useful feedback, but named [[cognitive-offloading|over-reliance]] and the emotional flatness of generated content as their main worries. The study cannot cleanly attribute the gains to generative AI: the classes, not the students, were assigned to conditions, the creativity ratings had no baseline, and the treatment was a four-tool workflow rather than a single tool.

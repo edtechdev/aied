@@ -26,7 +26,6 @@ ai_assist:
     role: drafting
     date: "2026-12-20"
     agent: hermes-agent
-connected_concepts: [agency, cognitive-offloading, creativity, critical-thinking, generative-ai, higher-ed, scaffolding, self-determination-theory, self-regulated-learning]
 source_depth: full text
 verified: [citation, numbers]
 ---

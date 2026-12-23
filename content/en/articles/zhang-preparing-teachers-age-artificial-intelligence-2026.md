@@ -29,7 +29,6 @@ ai_assist:
     role: drafting
     date: "2026-12-20"
     agent: hermes-agent
-connected_concepts: [academic-integrity, ai-literacy, critical-ai-literacy, digital-divide, educational-policy-ai, generative-ai, mixed-methods-research, primary-education, privacy, self-efficacy, self-report-measures, teacher-ai-competency, teacher-education, teacher-role, tpack]
 source_depth: full text
 verified: [citation, numbers]
 ---

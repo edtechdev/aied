@@ -27,7 +27,6 @@ ai_assist:
     role: drafting
     date: "2026-12-21"
     agent: hermes-agent
-connected_concepts: [case-based-learning, educational-policy-ai, generative-ai, learning-analytics, motivation, personalized-learning, project-based-learning, quantitative-research, scaffolding, technology-acceptance-model, theories-and-frameworks, tpack]
 source_depth: full text
 verified: [citation, numbers]
 ---

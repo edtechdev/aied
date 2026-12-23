@@ -27,7 +27,6 @@ ai_assist:
     role: drafting
     date: "2026-12-20"
     agent: hermes-agent
-connected_concepts: [assessment, curriculum-design, educational-policy-ai, explainable-ai, higher-ed, intelligent-tutoring, knowledge-graph, llm, machine-learning, metacognition, philosophy-of-ai-in-education, reflection, scaffolding, transfer-of-learning, trust, visualization]
 source_depth: full text
 verified: [citation, numbers]
 ---

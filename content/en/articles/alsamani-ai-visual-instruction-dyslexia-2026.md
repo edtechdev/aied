@@ -26,7 +26,6 @@ ai_assist:
     role: drafting
     date: "2026-12-20"
     agent: hermes-agent
-connected_concepts: [assistive-technology, generative-ai, multimodal, personalized-learning, primary-education, reading-education, research-methods-aied, scaffolding, special-education]
 source_depth: full text
 verified: [citation, numbers]
 ---

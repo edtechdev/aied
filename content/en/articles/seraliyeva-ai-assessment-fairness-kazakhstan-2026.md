@@ -26,7 +26,6 @@ ai_assist:
     role: drafting
     date: "2026-12-20"
     agent: hermes-agent
-connected_concepts: [assessment-validity, automated-assessment, automation-bias, equity-in-ai-education, higher-ed, item-response-theory, legal-education, multilingual-learning, self-report-measures, simulation, technology-acceptance-model]
 source_depth: full text
 verified: [citation, numbers]
 ---

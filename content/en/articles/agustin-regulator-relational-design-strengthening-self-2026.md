@@ -28,7 +28,6 @@ ai_assist:
     role: drafting
     date: "2026-12-21"
     agent: hermes-agent
-connected_concepts: [adaptive-learning, agency, cognitive-load-theory, desirable-difficulties, explainable-ai, governance, metacognition, process-oriented-assessment, scaffolding, self-determination-theory, self-regulated-learning, student-ai-interaction, trust-calibration]
 source_depth: full text
 verified: [citation, numbers]
 ---

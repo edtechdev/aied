@@ -26,8 +26,6 @@ ai_assist:
     role: drafting
     date: "2026-11-21"
     agent: hermes-agent
-connected_concepts: [cognitive-offloading, vibe-coding, project-based-learning, agentic-ai, bloom-taxonomy, student-engagement, peer-assessment, automation-bias]
-connected_articles: []
 ---
 
 > **Synthesis:** Kim asks whether handing system construction to a [[llm|large language model]] agent changes what learners perceive and do in practice-based cybersecurity education. Within the 2026 cohort (34 enrolled) of a [[higher-ed|university]] web-security course, the study combines retrospective final-course surveys from 27 respondents, weekly build-time logs from 25 students, peer cross-evaluations (71 ratings across eight teams), and nine years of institutional satisfaction records used only as context. Nearly all respondents agreed that implementation burden had decreased and that a lighter coding workload let them engage more deeply in vulnerability analysis and defense design; logged coding time was low, peers rated the appropriateness of AI-tool use highest among five criteria, and the 2026 satisfaction score ranked second of nine records. There is no comparison group, no achievement outcome, and only single-item retrospective measures with a strong ceiling effect, so the evidence supports perceived burden and reported engagement in one cohort rather than improved learning.

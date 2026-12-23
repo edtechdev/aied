@@ -23,7 +23,6 @@ methods: [mixed-methods-research, qualitative-research]
 foundations: [agency, cognitive-offloading, human-ai-collaboration]
 pedagogy: [scaffolding, sociocultural-learning, icap-framework, student-ai-interaction, storytelling-in-education, creativity, metacognition]
 ethics: [multilingual-learning, equity-in-ai-education]
-connected_concepts: [scaffolding, agency, sociocultural-learning, icap-framework, student-ai-interaction, creativity, cognitive-offloading, multilingual-learning]
 contributors: [editor]
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017

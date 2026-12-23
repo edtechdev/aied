@@ -27,7 +27,6 @@ ai_assist:
     role: drafting
     date: "2026-12-20"
     agent: hermes-agent
-connected_concepts: [assessment, authentic-assessment, cognitive-offloading, critical-thinking, generative-ai, help-seeking, higher-ed, learning-gains, pedagogy, scaffolding, self-efficacy, self-regulated-learning, self-report-measures, statistics-and-data-science-education, summative-assessment, teacher-role, transfer-of-learning, undergraduate-education]
 source_depth: full text
 verified: [citation, numbers]
 ---

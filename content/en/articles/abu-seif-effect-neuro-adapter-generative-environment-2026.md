@@ -28,7 +28,6 @@ ai_assist:
     role: drafting
     date: "2026-12-20"
     agent: hermes-agent
-connected_concepts: [adaptive-learning, assessment, cognitive-load-theory, cognitive-offloading, differential-effects-across-learner-groups, equity-in-ai-education, feedback, generative-ai, k-12, quantitative-research, scaffolding, visualization]
 source_depth: full text
 verified: [citation, numbers]
 ---

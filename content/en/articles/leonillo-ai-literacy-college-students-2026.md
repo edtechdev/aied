@@ -26,7 +26,6 @@ ai_assist:
     role: drafting
     date: "2026-12-22"
     agent: hermes-agent
-connected_concepts: [academic-integrity, ai-literacy, critical-thinking, digital-divide, generative-ai, higher-ed, quantitative-research, self-assessment, self-report-measures]
 source_depth: full text
 verified: [citation, numbers]
 ---

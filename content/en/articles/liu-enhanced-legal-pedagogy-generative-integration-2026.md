@@ -28,7 +28,6 @@ ai_assist:
     role: drafting
     date: "2026-12-21"
     agent: hermes-agent
-connected_concepts: [academic-integrity, authentic-assessment, critical-ai-literacy, generative-ai, higher-ed, legal-education, mixed-methods-research, privacy, scaffolding, self-regulated-learning, socratic-method, technology-acceptance-model, tpack]
 source_depth: full text
 verified: [citation, numbers]
 ---

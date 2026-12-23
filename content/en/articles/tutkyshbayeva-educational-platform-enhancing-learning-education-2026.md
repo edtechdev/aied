@@ -27,7 +27,6 @@ ai_assist:
     role: drafting
     date: "2026-12-20"
     agent: hermes-agent
-connected_concepts: [academic-integrity, adaptive-learning, critical-thinking, edtech-platform, generative-ai, higher-ed, information-technology, knowledge-tracing, llm, math-education, motivation, problem-solving, quantitative-research, self-report-measures, student-ai-interaction, student-engagement, trust]
 source_depth: full text
 verified: [citation, numbers]
 ---

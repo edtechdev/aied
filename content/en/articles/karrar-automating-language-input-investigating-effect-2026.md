@@ -26,7 +26,6 @@ ai_assist:
     role: drafting
     date: "2026-12-20"
     agent: hermes-agent
-connected_concepts: [adaptive-learning, cognitive-load-theory, generative-ai, higher-ed, language-learning, oral-assessment, prompt-engineering, quantitative-research, retrieval-spacing-interleaving, rubrics, speaking-and-presentation, undergraduate-education]
 source_depth: full text
 verified: [citation, numbers]
 ---

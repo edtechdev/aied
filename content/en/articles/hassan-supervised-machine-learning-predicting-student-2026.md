@@ -28,7 +28,6 @@ ai_assist:
     role: drafting
     date: "2026-12-21"
     agent: hermes-agent
-connected_concepts: [differential-effects-across-learner-groups, educational-policy-ai, equity-in-ai-education, global-south, learning-analytics, machine-learning, math-education, multilingual-learning, primary-education, quantitative-research, rural-education, student-support-and-success, summative-assessment]
 source_depth: full text
 verified: [citation, numbers]
 ---

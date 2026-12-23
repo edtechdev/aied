@@ -21,7 +21,6 @@ technology: [conversational-ai, adaptive-learning, recommender-systems-and-learn
 institutions: [educational-policy-ai, governance, institutional-ai-infrastructure]
 ethics: [digital-divide, global-south, privacy, equity-in-ai-education]
 methods: [meta-analysis-systematic-review, qualitative-research]
-connected_concepts: [libraries, librarians, ai-literacy, professional-training, curriculum-design, digital-divide, global-south, educational-policy-ai]
 contributors: [editor]
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
