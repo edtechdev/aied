@@ -6,41 +6,20 @@
 >
 > **Scope of this file:** it lists work in progress only — articles whose full text is still being sought, and pages waiting on a source before their practice and limitations sections can be written. Candidates appear here only while they are being pursued, and no outcome is recorded; items judged unsuitable for the knowledge base are tracked outside this repository.
 
-**Last updated:** 2026-12-22
-**Total backlog:** 7 articles awaiting a full text · 10 candidates ranked for a later run · 52 truncated source texts awaiting PDFs · 19 pages awaiting a full text before their practice and limitations sections can be written
+**Last updated:** 2026-12-23
+**Total backlog:** 0 articles awaiting a full text · 4 candidates ranked for a later run · 52 truncated source texts awaiting PDFs · 19 pages awaiting a full text before their practice and limitations sections can be written
 
-## Awaiting full text
+## Backlog cleared — 2026-12-23
 
-Three items from the 2026-12-06 run could not be retrieved in full and are waiting on a PDF
-(screened in scope, worth ingesting):
-
-- [Assessment Professionals’ Journey to Owning GenAI Adoption](https://aalhe.scholasticahq.com/article/172641-assessment-professionals-journey-to-owning-genai-adoption) — DOI: 10.61669/001c.172641 (the Scholastica page renders only navigation chrome; no PDF galley was reachable)
-- [What Did the Control Group Actually Receive? A Systematic Review of How Generative AI Trials in Education Report Their Comparison Conditions](https://doi.org/10.17605/osf.io/7jzyr) — DOI: 10.17605/osf.io/7jzyr (OSF overview page carries the abstract only; the download endpoint returned HTTP 500)
-- [A meta-analysis of generative AI tools’ effects on learning outcomes in online learning environments](https://doi.org/10.24059/olj.v30i4.5280) — DOI: 10.24059/olj.v30i4.5280 (the OJS page serves the abstract and references; no galley link was exposed)
-
-Two items from the 2026-12-07 run were screened in scope but the publisher blocked retrieval:
-
-- [Navigating the UME-GME transition: a mixed-methods evaluation of an AI-empowered “Faculty-Student Co-Learning” model in infectious disease education](https://doi.org/10.1186/s12909-026-11011-1) — DOI: 10.1186/s12909-026-11011-1 (the Springer page serves the abstract and back matter; both PDF endpoints returned a block page)
-- [Perceptions and use of ChatGPT among English language instructors at Bahir Dar University](https://doi.org/10.1007/s44217-026-02540-4) — DOI: 10.1007/s44217-026-02540-4 (Springer Nature Link returned HTTP 406, IP blocked)
-
-One item from the 2026-12-10 run was screened in scope but the publisher served only the abstract:
-
-- [Harnessing generative AI to assess clinical reasoning: a cognitive model approach to multiple-choice question generation](https://doi.org/10.1186/s12909-026-11022-y) — DOI: 10.1186/s12909-026-11022-y (BMC Medical Education, published 2026-12-09; the Springer Nature Link page rendered the abstract and back matter only, and the PDF endpoints returned a block page)
-
-One item from the 2026-12-11 run was screened in scope and remains abstract-only:
-
-- [Effects of artificial intelligence-supported instruction on learner outcomes in diagnostic radiology education: a systematic review and meta-analysis](https://doi.org/10.1186/s12909-026-11008-w) — DOI: 10.1186/s12909-026-11008-w (BMC Medical Education, published 2026-12-10 as an early-access version; the Springer Nature Link page carries the abstract, abbreviations and references only, and the PDF endpoints returned a block page)
-
-One item from the 2026-12-16 scan was screened in scope but is abstract-only; its PDF endpoints returned 404. That item was retrieved from its Research Square version and is now recorded in the wiki rather than here.
-
-Nothing else was awaiting a full text as of 2026-12-11. **Resolved 2026-12-04:** the MDPI PDF for Meletiadou, *When AI Acts, How Do Students Experience Interview Practice?* (DOI 10.3390/educsci16122052) was retrieved in full (128,945 characters) and ingested as `meletiadou-ai-interview-agents-employability-2026`. Previously resolved by ingestion on 2026-12-03: `samat-dq-friend-chatbot-digital-intelligence-primary-2026` (previously listed here; page exists in the corpus). Previously resolved 2026-11-29:
-`krebs-educator-roles-higher-education-interviews-2026`,
-`bellingham-novelty-assessment-ai-literacy-2026`,
-`conrad-dyad-triad-human-ai-collaboration-2026`,
-`islam-personalized-viva-questions-blooms-taxonomy-2026`,
-`cheng-chatgpt-problem-based-learning-emergency-medicine-2026`,
-`ren-generative-ai-regional-anatomy-framework-2026`; the AIL-MS entry had been ingested earlier as
-`chen-ail-ms-medical-students-2026`.
+Full-text retrieval cleared the awaiting list on 2026-12-23. Five new pages were ingested from the
+backlog: `kasie-chatgpt-efl-instructors-bahir-dar-2026`, `connell-pensky-genai-learning-modules-experiment-2026`,
+`dai-agentic-engagement-ai-scale-2026`, `bilotta-ai-reflective-digital-manufacturing-2026` and
+`li-vlm-astronomical-image-fine-tuning-2026`. Four awaiting items already existed in the corpus as
+`riyana-generative-ai-online-learning-meta-analysis-2026`, `li-faculty-student-co-learning-ume-gme-2026`,
+`pugh-cognitive-model-mcq-clinical-reasoning-2026` and `wan-ai-radiology-education-meta-analysis-2026`.
+Two awaiting items were not studies and were removed from the backlog: the AALHE piece is a special-issue
+editorial (Crossref type `editorial`) and the OSF item is a study registration (Crossref type
+`study-registration`). Nothing remains awaiting a full text.
 
 ## Backlog cleared — 2026-11-23
 
@@ -59,28 +38,22 @@ In-scope candidates from the 2026-12-18..21 scan ranked worth ingesting but beyo
 
 ## Ranked for a later run — 2026-12-20 (open-access scan)
 
-Open-access candidates from the 2026-12-20 scan, screened against the wiki and the existing backlog. All 32 candidates are queued here; no per-run cap limits how many may be added to the backlog.
+Open-access candidates from the 2026-12-20 scan, screened against the wiki and the existing backlog.
 
 - [Emotion-related responses in VR classroom simulations: An AI-based analysis of preservice teachers’ conflict management](https://doi.org/10.1007/s10639-026-14140-8) — DOI: 10.1007/s10639-026-14140-8
 - [Development and Validation of AI Acceptance Scale (AI-AS) for Learners in Higher Education](https://doi.org/10.1007/s11528-026-01209-x) — DOI: 10.1007/s11528-026-01209-x
-- [Redefining and measuring student agency in AI-assisted learning: Development and validation of the agentic engagement with AI (AE-AI) scale](https://doi.org/10.1016/j.compedu.2026.105687) — DOI: 10.1016/j.compedu.2026.105687
-- [Dose-response patterns in mathematics intervention for at-risk K–3 learners: implications for progress monitoring](https://doi.org/10.1007/s44436-026-00036-4) — DOI: 10.1007/s44436-026-00036-4
-- [Can asynchronous learning modules about generative AI increase students’ knowledge, skills, and self-efficacy for genAI?](https://doi.org/10.1016/j.compedu.2026.105640) — DOI: 10.1016/j.compedu.2026.105640
-- [Efficient deep learning framework for arecanut disease detection using graph neural network and Bat algorithm](https://doi.org/10.1038/s41598-026-46535-5) — DOI: 10.1038/s41598-026-46535-5
 - [Investigating the relationships between university students’ generative AI attitude, generative AI acceptance, transactional distance, engagement and motivation](https://doi.org/10.1080/14703297.2026.2648044) — DOI: 10.1080/14703297.2026.2648044
 
 ## Ranked for a later run — 2026-12-20 (weekly RSS scan)
 
 Open-access candidates from the 2026-12-20 weekly journal RSS scan, screened against the wiki and the existing backlog. Their full texts are open access but ScienceDirect blocked scripted retrieval, so they wait for a later run.
 
-- [Bridging the domain gap for VLMs: A scientific fine-tuning framework for precision and pedagogy in astronomical image understanding](https://doi.org/10.1016/j.caeai.2026.100673) — DOI: 10.1016/j.caeai.2026.100673
 - [Enhancing domain adaptation of LLM via model composition in solving medical exam questions](https://doi.org/10.1016/j.caeai.2026.100638) — DOI: 10.1016/j.caeai.2026.100638
 
 ## Ranked for a later run — 2026-12-04
 
 Open-access candidates screened in scope and ranked worth ingesting, queued for a later run; full texts are retrievable.
 
-- [A pilot educational framework for AI-enhanced digital manufacturing and reflective skill development](https://doi.org/10.1016/j.caeo.2026.100342) — DOI: 10.1016/j.caeo.2026.100342
 
 ## Ranked for a later run — 2026-12-07
 
