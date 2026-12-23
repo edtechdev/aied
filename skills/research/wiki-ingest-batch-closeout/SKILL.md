@@ -73,9 +73,7 @@ the sentence; retrofitting it later is a second sweep over every woven page.
 - **Wrap with `break_on_hyphens=False`.** `textwrap` splits `vibe-coding` as `vibe-` + `coding`, and the
   gate's substring match on the slug then reports a missing gap clause or a missing decision for a
   record that reads correctly.
-- **Every `no_change` carries a grep count from that page**, and a dismissed `discipline:` or `level:`
-  page needs it in the record as `<slug> ('<phrase>' N)`. A worker's `'phrase' -> N hit(s)` has to be
-  converted to that parenthesised form; the gate does not read the arrow shape.
+- **Keep `no_change:` entries as plain slugs; put the evidence in `reason:`.** Every `no_change` carries a grep count from that page, and a dismissed `discipline:` or `level:` page needs it in the record as `<slug> ('<phrase>' N)`. Replacing the list item itself with the parenthesised string makes `check-concept-screen.py` report the slug as a missing decision. A worker's `'phrase' -> N hit(s)` has to be converted to that parenthesised form in the reason; the gate does not read the arrow shape, and the keyword has to be a short content phrase, not a section heading.
 - Regenerate the batch's records from the merged JSON rather than patching entries by hand: the
   integrated and no_change lists must match the final decision set, and hand-patching drifts after the
   second revision.
@@ -91,6 +89,12 @@ the sentence; retrofitting it later is a second sweep over every woven page.
   `check-concept-first-mentions.py` fails `named in the synthesis as "feedback" (never linked)`.
 - Currency ranges are escaped: `\$150-\$300`, never `$150-$300`, which `check-currency-escapes.py`
   reads as inline math. Keep the source's hyphen; an en dash substituted for looks breaks grounding.
+- **`check-concept-prose.py` DUPLICATE SENTENCE is token overlap with any existing sentence on the page, not a literal copy.** A paraphrased method sentence that keeps the same locale, sample, and method words can still be 80% overlap against an unrelated existing sentence about a different study in the same country using the same method. Rewrite the added sentence around a different clause — drop the repeated country/method terms and the same numeric pair — then rerun; trimming a few words leaves the overlap above the threshold.
+- **Copied batch helpers have an absolute `base = Path(...)` and are not isolated by their directory.** Running a copied `select_top10.py`, `fetch_meta.py`, or `prepare10.py` from a sibling scratch folder still reads and writes the old `ingest_10` manifest, and can overwrite the active wave's `selected.json` and `batch_meta.json`. Change `base` before the first invocation or check with `grep -n 'ingest_'` that no helper points at another wave.
+- A `declared_unlinked_audit.py` lexical hit that is part of a proper name, dataset name, or product name
+  (`Open University Learning Analytics Dataset`, `Magic School AI`) is not a concept mention; leave the
+  name intact. Likewise leave a bold practice-bullet audience label plain and link a natural noun later
+  in the sentence if the concept still needs a link.
 
 ## 5. Gate order and the loop it hides
 
@@ -108,6 +112,7 @@ python3 tooling/scripts/run-gates.py --changed
 Fixing one reported defect exposes the next on the same file: these checks stop at the first problem
 per page, so re-run the same command after each fix rather than assuming a new failure is a new page.
 Expect several rounds after a batch of this size, not one.
+- `validate-facets.py` is authoritative for placement: grep `concepts.registry.yaml` and move the slug to the section that lists it (`ai-use-disclosure` is ethics, not assessment). `teacher-education` is not a `discipline:` enum value; declare the subject discipline separately (for an EFL teacher study, `language learning` plus `professions education`).
 
 ## 6. What the commit and the report owe the user
 

@@ -101,6 +101,7 @@ anchor silently lands the passage in the wrong section, and the prose gates cann
 
 ## Defects the apply step introduces
 
+- **Never bulk-rewrite historical `ai_assist` model ids.** `check-ai-disclosure.py` rejects an entry whose active model id is dated before that model's first use in `site.config.json`; replacing an older id across the whole frontmatter makes several old entries fail. Change only the newly appended revision entry, and if a sweep already rewrote history, restore the old id only on entries dated before the active model's first-use date, leaving dates untouched.
 - **Two inserts on one page read as one paragraph.** When two sources land on the same page in one
   screen round, the second lands after an anchor inside the first's passage and the pair reads as a
   single 190-word block that fails the gate. Check for passages over ~150 words across the whole page

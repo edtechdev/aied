@@ -23,6 +23,36 @@ taxonomy filter, or an availability filter, and the only way to know which is to
 - You need to justify a recall/precision trade to the owner before touching a job that writes into a
   corpus.
 
+## Triage a single missed paper before touching queries
+
+When the curator asks "why wasn't <paper> caught by the daily or weekly scan", the answer is usually
+timing or source coverage, not query wording. Prove that first.
+
+1. **Check whether it is already in the corpus.** `grep -rIl "<arxiv id or doi>" content/en raw/papers`
+   and `git log --oneline -- content/en/articles/<slug>.md`. A page added by a cron run carries a commit
+   message naming the scan date; if `git branch -r --contains <commit>` lists `origin/main` it was
+   ingested and pushed, and there is nothing to fix.
+2. **Convert the submission timestamp into the scheduler's timezone.** The arXiv abs page prints the
+   submission history in UTC. arXiv assigns the ID only at announcement: submissions received Friday
+   14:00 – Monday 14:00 ET are announced Monday 20:00 ET (mailed Monday night / Tuesday morning), the
+   other weekday windows announce the next day at 20:00 ET, and nothing is announced Friday or Saturday.
+   A paper submitted Sunday evening therefore cannot appear in any scan before the Tuesday morning run.
+3. **List the runs that actually happened, not just the job definitions.** `<AGENT>/cron/jobs.json`
+   gives each job's `schedule` and `script`; `<AGENT>/cron/executions.db` (table `executions`:
+   `job_id, started_at, status, delivery_outcome`) proves which runs executed; the script shim under
+   `<AGENT>/scripts/` names the exact source list and window. A run that delivered `[SILENT]` may leave
+   no file under `<AGENT>/cron/output/` — absence of an output file is not absence of a run.
+4. **Check which sources each job queries before blaming a job.** Read the shim and the prefetch header:
+   the daily scan consumes arXiv (CS + physics.ed-ph), EdArXiv, PsyArXiv and the OpenAlex journal watch;
+   the weekly journal job covers journal RSS feeds plus the weekly OpenAlex topic sweep and never queries
+   arXiv. A new arXiv preprint is a daily-job question only; a weekly run cannot see it at all.
+5. **Find the first run after the announcement.** If the prefetch for that run lists the paper (the
+   injected header states the window, e.g. `window … (3d)`) and the article's `created` stamp and cron
+   commit fall on that date, the pipeline worked and the answer is "caught on the first possible scan".
+   Do not widen queries or edit the job on an announcement-lag miss.
+6. **Treat it as a recall bug only when the paper is absent from the first eligible run's prefetch.**
+   Then inspect the window, the arXiv query terms and the relevance filter, and measure as below.
+
 ## Measure before changing anything
 
 1. **Build ground truth from the curator's own finds.** Take the pages added in the last week or so,

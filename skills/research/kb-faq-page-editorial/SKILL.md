@@ -215,8 +215,11 @@ may belong only in an article or concept summary.
 
 A complete user-supplied draft is authoritative prose. Copy the attached markdown over the FAQ as
 written; keep its wording, tables, links, em dashes, and frontmatter `ai_assist`/`updated` entries.
-Do not humanize or house-style rewrite it. Verify its `[[wikilinks]]`, frontmatter, handout anchors,
-and build, and report a gate result rather than silently changing the draft. A zip of revised drafts
+Do not humanize or house-style rewrite it. When the user explicitly asks you to check, fix, or
+enhance frontmatter or inline links, keep the prose authoritative but correct the metadata, facet
+placement, wikilinks, reciprocal `connected_faqs`, and gates; report what changed rather than
+rewriting the draft. Verify its `[[wikilinks]]`, frontmatter, handout anchors, and build, and report
+a gate result rather than silently changing the draft. A zip of revised drafts
 is the same case at batch scale: apply each file as written, then validate facets, US English, and
 `check-faq-index.py`, run the full gates, build, confirm each page, and regenerate the English llms
 files. Do not drop a draft because it departs from auto-draft house style.

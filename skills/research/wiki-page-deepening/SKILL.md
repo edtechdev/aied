@@ -62,6 +62,24 @@ in the body to appear verbatim in `raw/papers/<slug>.md`; a release-version numb
 the current website documents it. Put release versions and dates on the resource page and describe
 the article's product evolution qualitatively.
 
+**Deepen a framework by making its machinery usable.** When a conceptual or Framework article
+summarizes its own model but stops at naming it, the missing depth is usually operational rather
+than empirical. Add the components in their real order (the linked inferences, stages, or layers),
+the fields of any template or condition statement the paper provides, the kinds of evidence the
+framework asks for, and one worked example showing how the same artifact yields different answers
+under different intended claims. Keep the author's caveats intact; do not turn a design framework
+into an effectiveness claim.
+
+**When you enhance an article, audit its weaves too.** Grep the article slug across
+`content/en/concepts/` and `content/en/faqs/`. Separate pages that only list it in
+`connected_articles` (or mention it in one clause) from pages with a real narrative paragraph.
+Enhance a thin weave when the article now carries specifics the page did not have; add a missing
+weave only where the article makes a distinct argument that passes the delete test. In practice a
+validity or assessment framework often belongs on its assessment concept, an integrity or
+authenticity concept where it reframes that construct, and the direct redesign FAQ where it changes
+the recommendation. Leave accurate existing weaves alone, and report which pages you reviewed but
+did not change.
+
 ### Concept pages
 
 Canonical structure: synthesis → `## Questions to Consider` → `## Introduction` → narrative body → `## Connected Concepts` → `## Connected Articles`.
@@ -118,6 +136,12 @@ for slug in edited:
 ```
 
 This matters most for empirical claims attached to a link: a fabricated slug silently renders as dead text while carrying a real statistic. If the target does not exist, drop the link and keep the claim attributed in prose instead of inventing a page to point at.
+
+**Source spelling is not house spelling.** A UK or Commonwealth source uses forms such as
+`generalisation` and `utilisation`; copying its terminology into the body fails `check-us-english.py`.
+Convert the body prose to US forms (`generalization`, `utilization`) and leave the raw source and the
+`## Citation` untouched. Run `check-us-english.py` on every touched Markdown file after the rewrite,
+before the full gate suite, so imported spellings do not surface late as a batch failure.
 
 ## Step 5 — Ship and verify
 

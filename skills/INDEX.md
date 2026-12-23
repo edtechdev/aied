@@ -47,7 +47,7 @@ Writing, installing and auditing one page per source.
 - **draft-install-verification** — Use when a supplied markdown draft becomes a repo page.
 - **practitioner-summary-writing** — Use when writing summaries practitioners must act on.
 - **quantitative-summary-sweep** — Use when summaries carry coefficients, not findings.
-- **wiki-article-deletion** — Delete wiki article + strip all back-links, fix audit count.
+- **wiki-article-deletion** — Delete wiki article or resource; strip back-links.
 - **wiki-article-page-skeleton** — Use when writing a wiki article page's headings or facets.
 - **wiki-article-quality** — Repair + enrich wiki article pages: escaped chars, lists.
 - **wiki-batch-fulltext-enrichment** — Batch-enrich thin wiki articles; fetch full text, save raw.

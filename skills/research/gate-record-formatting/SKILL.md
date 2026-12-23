@@ -20,6 +20,9 @@ Recognize the shape before rewriting a decision you already made correctly.
   list and the evidence strings.
 - **Dismissal evidence is `slug ('keyword' N)`**, the keyword counted in that candidate page, inside the
   reason text. A level or discipline page with no file on disk still needs the form, with N = 0.
+  Keep the quoted keyword to 2–40 characters: the checker's evidence regex rejects a longer phrase,
+  so a copied section heading fails as no page-specific grep evidence even when its count is right.
+  Use a short distinctive phrase from the page body instead.
 - **Integration evidence is `slug: was missing <the gap>`** in the same reason string. The weave being
   present on the page does not satisfy it: the gate wants the sentence naming what the page lacked.
 - **Enum facets are candidates too.** Audience, level, discipline, methods and page-kind values enter the

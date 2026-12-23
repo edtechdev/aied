@@ -100,15 +100,25 @@ OpenReview may return `403` and a challenge page to `curl` and even to the API w
 
 ## Pitfalls
 
-- **A blob-URL `<a download>` click does not land in the headless profile**, even with
-  `Browser.setDownloadBehavior` set and the directory pre-created. Do not spend the call on it; the
-  chunked-base64 route is the one that produces a file.
+- **Clicking a download anchor does not land in the headless profile**, whether it is a blob-URL `<a download>` or a visible "Download PDF" link, even with `Browser.setDownloadBehavior` set and the directory pre-created. Do not spend the call on it: read `meta[name="citation_pdf_url"]`, fetch that exact URL in the article page's context, and write the returned base64 directly as in step 4.
 - **OJS journal galleys need page-context fetch too.** On an OJS journal such as AJET, a direct
   `urllib`/`curl` request to `/index.php/<JOURNAL>/article/download/<id>/<galley>` can return a
   small `Making sure you're not a bot!` HTML stub. Load the article view page in the browser, then
-  fetch that relative download path with `credentials:'include'`, verify `%PDF-` and archive it. Never guess
+  fetch that relative download path with `credentials:'include'`, verify `%PDF-` and archive it.
+  A direct `goto_url` to the galley can itself serve that HTML wrapper while `fetch(location.href)`
+  in the same browser tab still returns the PDF; inspect the fetched bytes for `%PDF-`, not
+  `document.contentType`, which reports `text/html` for the wrapper. Never guess
   the galley id: `/article/download/<article-id>/<guessed-id>` can return a 23-byte 404 HTML stub. Read
   `meta[name="citation_pdf_url"]` or the PDF anchor from the article view page and fetch that exact path.
+- **A direct `curl` to the exact OJS galley can still return the article HTML; append `?inline=1`.**
+  Some OJS themes (for example IRRODL) serve the PDF at
+  `/article/download/<article>/<galley>?inline=1` while the same path without the query returns the
+  article page with status 200. Crossref's `link` can also carry a stale galley id that differs from
+  the view page's `meta[name="citation_pdf_url"]`; read the meta tag from the article view page, retry
+  the downloader with `?inline=1`, and check the first four bytes are `%PDF` before saving. Never leave
+  an HTML response under a `pdf-sources/<slug>.pdf` filename — extraction will silently index the
+  landing page instead of the article.
+- **An open-access HTML page can be the full text when the PDF endpoint stays blocked.** Some Taylor & Francis open-access pages render the complete article at `/doi/full/<doi>` (in `.hlFld-Fulltext`) while `/doi/pdf/<doi>` returns 403 to both curl and the page context. Confirm the page says Open access and the article body is present, then print the rendered page to PDF with CDP `Page.printToPDF` (for example `cdp('Page.printToPDF', printBackground=True, preferCSSPageSize=True)`), decode its `data` base64, and verify `%PDF-` and word count. Treat the printed PDF as an HTML-derived artifact, not a publisher PDF: it carries site navigation and cookie chrome around the article, so `pdftotext` output must be read from the article body and the drafter told to ignore the chrome. Prefer a real publisher PDF when one downloads.
 - **Springer early-access PDFs can live at `_reference.pdf`.** On `link.springer.com/article/<doi>`,
   `/content/pdf/<doi>.pdf` may 404 while `meta[name="citation_pdf_url"]` and the Download PDF anchor point
   to `/content/pdf/<doi>_reference.pdf`; fetch that exact meta URL in page context. The landing page can
@@ -125,6 +135,12 @@ OpenReview may return `403` and a challenge page to `curl` and even to the API w
 - **Some CDNs never clear**, ScienceDirect standing out: the article page loads and resolves its title,
   yet `pdfft?isDTMRedir=true` returns a challenge document even in the browser. Stop there and ask the
   user for the file through their library rather than retrying the same endpoint.
+- **A repository bitstream that fails to `curl` can still deliver in the browser session.** Some
+  DSpace/JYX bitstreams return 503 or connection errors to scripted clients while the repository page
+  loads in the browser. Open the repository host in the tab, then fetch the exact bitstream URL in
+  page context with `credentials:'include'`, write the returned base64, and verify `%PDF-`. For an
+  Esploro/portal record, inspect the landing-page anchors for a file route such as
+  `/view/pdfCoverPage?...&download=true`; that direct URL can then return the PDF to `curl`.
 - **The download can succeed and still be the wrong artefact.** MDPI serves its article page at
   `/pdf`-shaped URLs for some items; check `content-type` from the fetch response, not just the status.
 - **Crossref `link` entries are not fetchable without an API key.** Elsevier's

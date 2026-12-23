@@ -59,6 +59,36 @@ ls -1t <DOCUMENT_CACHE>/native-inputs/*/*.pdf | head -40
   the report that the printed date is a placeholder. No DOI printed means no `source_url:` and an unlinked
   `## Citation` — never construct one from the prefix.
 
+## A list PDF is a triage list, not a batch
+
+When the upload is a list of candidate articles (title, authors, venue, date, DOI or link), extract
+the bullets and treat every item as unverified. `pdftotext` wraps long DOIs across lines; strip
+internal whitespace from each parsed DOI before lookup. First search each DOI in both
+`content/en/articles` and `raw/papers`; for items without a DOI, search a distinctive title phrase.
+Report the already-in-KB count and the new count before drafting, and ingest only the new rows.
+
+Test each new row for full text before promising ingestion. Direct publisher PDF URLs can return HTTP
+200 with an HTML challenge page; read the content type and magic bytes, not just the status. On
+Springer, open the article page in the browser and fetch the page's `citation_pdf_url` with
+credentials. When a publisher URL times out or returns an HTML challenge, check whether the article
+is genuinely open access through OpenAlex (`api.openalex.org/works/https://doi.org/<doi>`) and take a
+repository PDF from `locations[].pdf_url` or `best_oa_location`; an exact-title search can also
+surface a Semantic Scholar or institutional-repository copy. A repository PDF is a valid source for
+the raw archive. For an open-access Taylor & Francis article whose PDF link returns 403, the `full`
+page and its `.hlFld-Fulltext` body are still readable: print the page to PDF with CDP
+`Page.printToPDF` and save that as the source. Save the PDF under `pdf-sources/`, extract with
+`pdftotext -layout`, and tell the drafting child that the raw text contains website chrome around
+the article body. Report links only for rows whose full text cannot be obtained; do not ask the user
+to run the download. If the list is a backlog scan rather than a user-supplied set, replace an
+unobtainable row with the next accessible ranked row instead of holding the batch, leave the skipped
+entry queued, and add its DOI to the selection script's blocked set.
+
+## A chat upload is not a backlog item
+
+- After identifying a new upload and extracting its raw text, create its `raw/papers/<slug>.md` and spec, but keep it out of `remove_backlog_wave.py`: it has no backlog row to delete, and running the backlog remover for it would silently count the wrong batch.
+- If the upload arrives while a backlog batch is in flight, stage it as its own slug and install it separately, then commit it as its own change. The upload is an extra source, not an eleventh member of the backlog batch; mixing the commits makes the backlog counters and the report disagree. If the local installer slices a batch manifest, append the upload entry and install only the later slice, then restore the manifest or keep the upload commit distinct.
+- Run the same article gates and declared-link audit on the upload, and weave it only if it meets the significance test. Report it separately from the backlog batch that was in flight.
+
 ## Hand each child verbatim metadata
 
 - Title, authors, venue and year go into the task text byte-for-byte as the PDF prints them; a child treats

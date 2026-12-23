@@ -53,12 +53,21 @@ feel obscure and have fifty. Two counts decide everything.
 
    A topic with 30+ article mentions and `0` on its home page across all synonyms is a real gap. A topic with
    20+ occurrences under a different name is not.
+
+   Report **title-level dedicated studies separately from passing body mentions**. A construct can appear
+   in hundreds of bodies through vocabulary spillover while only a few dozen article titles are actually
+   about it; use the title-level count as the evidence base and the body count as reach.
 3. **Discipline axis is separate.** Slugify each value in the `discipline:` facet vocabulary and check it
    against the concept directory. A label carrying dozens of articles with no page is a candidate; a label
    with one or two articles is not a page no matter how tidy it would make the taxonomy.
 4. **Technology axis.** Do the same for the `technology:` facet labels and for the technologies named across
    article bodies; the two lists disagree often, because a facet value can be a concept page while a named
    technology is nowhere.
+5. **Check `concepts.registry.yaml` aliases and redirects before calling a term missing.** A phrase can
+   already resolve to a page under another name: `epistemic agency` -> `agency`, `teacher AI readiness` ->
+   `teacher-ai-competency`, `over-reliance` -> `cognitive-offloading`, `authorship` -> `academic-integrity`.
+   Report the alias owner and make the verdict about whether to split the alias (a deliberate page plus
+   redirect change), not about filling an empty slot.
 
 ## Decision rules
 
@@ -83,6 +92,12 @@ feel obscure and have fifty. Two counts decide everything.
   no home for it, not where the site's nav would look more complete.
 - **A facet label without a page is a fact, not a promise.** Several discipline labels have articles but no
   concept page, and some are fine that way because a broader discipline page covers the territory.
+- **Zero exact-term hits can still be covered under adjacent vocabulary, and raw-source mentions are not
+  article-level evidence.** Count `content/en/articles/*.md` separately from `raw/papers/*.md`: a term that
+  appears only in raw references or unsynthesized source text is not an article cluster. If the exact
+  phrase is absent but adjacent terms are common (for example surveillance and proctoring for a
+  carceral-pedagogy claim), answer that the label is not in the corpus and name the existing home to
+  enrich rather than creating a page from external theory.
 - **Recorded already-covered traps** — candidates that read like gaps and are not: `gamification` →
   `game-based-learning`; teacher professional development → `teacher-education`; graduate/doctoral →
   `education-levels` plus `higher-ed`; learning management systems → `edtech-platform`; digital literacy and

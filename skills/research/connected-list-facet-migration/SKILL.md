@@ -18,6 +18,7 @@ podcasts/videos. **The em-dash gloss prose is gone; do not re-add body lists or 
 - Adding/removing a connected concept or article on any page: edit the facet array, not the body.
 - A gate or exporter seems to miss connected Concepts/Articles: it must read the facet.
 - Running a large mechanical refactor that touches many pages.
+- A page renders two Connected Concepts sections, or the built HTML shows two `id="connected-concepts"` anchors.
 
 ## How it is wired
 - `src/content.config.ts`: `connected_concepts`/`connected_articles` accepted on all 5 collections
@@ -38,6 +39,35 @@ self-reference) skip those pages. Rationale: a structural refactor that preserve
 cannot introduce the prose/parity defects those gates check, so it must not be blocked by
 pre-existing backlog in untouched content. The test is conservative — any real narrative or
 frontmatter edit disqualifies a page. If you add a new changed-page gate, wire the same filter.
+
+## Duplicate rendered section: a body list left beside the facet
+
+The template already renders the facet, so a page that still carries a hand-written `## Connected
+Concepts` body list shows two `<h2>Connected Concepts</h2>` with the same `id="connected-concepts"`
+and a doubled "On this page" entry. Pages written after the migration from stale guidance (the
+resource-page recipe once said to add that list) carry both.
+
+Sweep the class, English first:
+
+- Find offenders with `grep -rn '^## Connected Concepts' content/en` and confirm the same pages have a
+  non-empty `connected_concepts:` facet. A curated body section named `## Connected Resources` with no
+  matching facet is not a duplicate — check the facet before deleting.
+- Before deleting a body list, assert every `[[slug]]` in it is already in the facet (parse both,
+  compare sets); add any missing slug to the facet rather than losing the link.
+- Locale twins carry the translated heading. The per-locale text and variants are
+  `CONNECTED_HEADINGS[locale].connectedConcepts` and `CONNECTED_ALIASES[locale].connectedConcepts` in
+  `src/i18n/sectionHeadings.ts`; match the LAST `##` heading against that set, and require everything
+  after it to be link, bullet and punctuation only (some locales write the list inline, e.g.
+  `[[a|A]]、[[b|B]]`).
+- Remove the section from English and all twins in one pass, leaving the facet untouched. Bump the
+  English `updated`; set each twin's `source_updated` to the new English `updated` when you make the
+  identical structural edit, then run `check-translation-parity.py --page <slug>` for every slug and
+  require `0 failing, 0 warning(s)`. A twin that was already stale keeps its stamp.
+- Verify the built English pages: count `<h2…>Connected Concepts</h2>` and `id="connected-concepts"`
+  in `dist/resources/<slug>/index.html` — both must be 1. A lean build does not emit localized content
+  pages, so twins are verified by parity only.
+- `tooling/scripts/check-resource-wiring.py` fails a resource page whose body contains
+  `## Connected Concepts`, so a new page cannot ship with the duplicate.
 
 ## Pitfalls
 - Resources used an INLINE comma-separated wikilink list for Connected Concepts, not bullets;

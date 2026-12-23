@@ -45,6 +45,12 @@ coefficients. Each of those shipped and had to be rewritten:
   numbers per 100 words with most paragraphs number-free. `check-article-style.py` warns above 4
   synthesis numbers / 2.5 per finding / 6 per 100 words and fails above 8 / 4.0 / 8 — an upper
   bound, not a target. Coefficients and test statistics live in the prose section and Limitations.
+- **A survey that reports a percentage for every item still has to read as prose.** The density
+  warning fires even when each percentage is a real finding, because the gate counts digits: write
+  Key Findings in spelled proportions (`about two in five agreed…`, `more than nine in ten…`) and
+  keep the exact percentages in the results section. When the warning names a section, measure each
+  H2's digits per 100 words and trim the table-like section (drop sub-percentages, runner-up tools,
+  optional breakdowns) instead of thinning the synthesis.
 - **The citation must hyperlink the title.** A bare DOI or URL after the venue is not a link; wrap
   the title in `[*Title*](url)`. A citation containing a URL the title does not wrap fails
   `check-article-style.py`.

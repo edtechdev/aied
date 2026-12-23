@@ -19,6 +19,8 @@ one-page explanation of what it does, who it suits and what caveats it carries. 
 item, a vendor blog post or a tool the site itself ships is **not** a resource. Ten to twenty pages
 is a healthy corpus: this is a curated shelf, not a directory.
 
+**Currency is part of the test.** Check the resource's publication/update year and technical generation before drafting. A tool or research demo that predates current LLM-based practice, or that has been unchanged for several years in a fast-moving AI area, is a historical note or a declined recommendation, not a shelf resource. Free access is necessary but not sufficient: when asked whether a resource is worth adding, report its age and underlying technology before recommending it, and if it is an old pre-LLM simulation or rule-based generator, recommend not adding it. Do not let a companion article create a resource by inertia; the same currency bar applies to the article.
+
 An **open-source release of a paper already in the base is a resource, not a second article**: the
 paper page keeps the study, the resource page carries what the code offers today, and the two are
 joined by frontmatter (below). Check for an existing page on the topic first — the study is often
@@ -36,7 +38,9 @@ than a new article.
    outline while the actual routine, lesson or workflow sequence lives on a linked subdomain; the
    overview is not enough to describe what a reader will use. When a toolkit renders client-side
    and the extractor returns only a shell, read its live DOM in a browser and open any full/browse-all
-   view before writing the routine names, sequences and design rules. For an **EdTech Books**
+   view before writing the routine names, sequences and design rules. If its collection rows are fetched
+   from a public Google Sheet and the live DOM still says "No matching content", treat the item count as
+   unavailable, not zero: describe the named sections and linked subpages without inventing counts. For an **EdTech Books**
    collection, the landing extractor may omit the chapter TOC even though it is in the page DOM:
    read the live link list (`a[href^="/<book-slug>/"]`) to count sections and chapters, and take the
    DOI and license from the landing page. A `/pdf/<id>` endpoint that answers with a Cloudflare challenge to curl is a blocked download, not evidence the book is closed; cite the book page and DOI rather than claiming the PDF was read.
@@ -47,15 +51,21 @@ than a new article.
    write `free` because the marketing page is silent — check the FAQ or pricing page, and when a
    free tier exists behind a signup or a workshop, `free with account` is the honest value. Say in
    the body when "free" covers the software but not the inference bill (bring-your-own API keys).
+   **A free research demo need not be open source.** If the site works without login or payment but
+   publishes no repository or license, set `access: [free]`, omit `source_code` and `license`, and
+   say in Notes that it is free to use but not open source. A related paper saying code and data are
+   available "by contacting" the project does not make the live demo open source. Test the advertised
+   core action (generate the table, download the CSV) and separate working features from "planned"
+   tabs or research-prompt placeholders before describing what a reader can do.
 4. **`license` only when the site states one.** Never infer a license from a Creative Commons badge
    on a neighbouring project; for code, take it from the repo's `LICENSE` or badge.
 5. **`last_verified` is today's real date** (read it from the clock, never guess). The field is the
    audit hook for link rot.
 6. **Write the body as encyclopedia prose**, US English, roughly 200–350 words, with `[[wikilinks]]` to
    concepts in the prose. Put the concepts the resource serves in the `connected_concepts` frontmatter
-   field: the template renders the Connected Concepts section from that field, so never write a
-   `## Connected Concepts` heading or list in the body. A body section renders a duplicate (11 pages
-   shipped with both in December 2026).
+   field: the page template renders the Connected Concepts section from that field, so never write a
+   `## Connected Concepts` heading or list in the body — it renders a second section with a duplicate
+   anchor id.
 7. **Separate the platform's claims from facts.** Vendor comparisons, compliance badges and
    “current as of <month>” capability tables are the vendor's own marketing: attribute them and say
    where a district should verify them (the data processing agreement). Never restate a claim as a
@@ -124,6 +134,7 @@ outcome rather than assuming it.
 ## Pitfalls
 
 - **Every new resource page needs the human-plus-AI disclosure pair.** Gate 8 requires both `contributors` (which must name a **human** id from `site.config.json`, e.g. `[editor]`) and an `ai_assist` entry (a `model` listed in `AI-USE.md`, a `role` from the fixed set: drafting, revision, link classification, summarization, translation, none) on any page created on or after the date per-page records began. `reviewed_by` alone does not satisfy it, and a resource page is easy to forget because the section does not read like a research page. Run `python3 tooling/scripts/check-ai-disclosure.py` before the full suite — it takes two seconds, while the suite takes fifteen minutes because the inline-link scan dominates.
+- **A `resource-wiring.yaml` reason needs YAML-safe quoting.** A hand-written single-quoted `reason:` containing an apostrophe (`project's`) breaks the parser at that line and prevents `check-resource-wiring.py` from loading any entries. Use double quotes around the reason or double the apostrophe (`''`), then rerun `check-resource-wiring.py` before the full gate suite.
 - **Stamp `created` and `updated` from the clock before writing the file.** A timestamp written a few minutes ahead of the real clock fails the site's date gate; read `date -Iseconds` first and use that value, not a guessed time.
 - **A facet value can be a real enum member and still fail the gate.** `src/content.config.ts` decides whether a word is allowed at all; `validate-facets.py` additionally requires every `foundations` / `pedagogy` / `technology` / `ethics` / `assessment` / `methods` value to be a concept belonging to that field's registry section. `learning-design`, `design-thinking` and `academic-integrity` are all valid page metadata and all live under **foundations**, so writing them under `pedagogy` or `ethics` passes any enum check and then fails gate 2 with "is not a concept in that registry section". Read section membership from the generated `src/data/facetVocab.ts`, put each value in its own field, and never list one concept in two facet fields. When nothing fits, omit the field rather than guess.
 - **Enumerating enum values from memory.** `access`, `resource_type`, `level`, `audience`,
@@ -172,7 +183,9 @@ gated by `tooling/scripts/check-resource-wiring.py`:
    The review itself is not optional, because the failure mode is a resource reachable only from
    the `/resources/` index while the reader of the concept it serves never learns it exists.
    Where a host does belong, add the slug to that concept page's `connected_resources:` array
-   (creating the field if absent). The record entry carries `hosts: [...]` or an empty `hosts:`
+   (creating the field if absent). Keep the field in flow form beside the other `connected_*` lines
+   (`connected_resources: [slug]`), bump `updated`, append the `ai_assist` revision entry, and run
+   `facet_copy.py --replace` so the same line lands in every twin. The record entry carries `hosts: [...]` or an empty `hosts:`
    with a `reason:`, and the gate verifies a claimed host actually lists the resource — the same
    pattern as the article concept-screen record. Another *resource* listing it is not a concept
    home; check for one of those too, since that is what makes a resource look wired when it is

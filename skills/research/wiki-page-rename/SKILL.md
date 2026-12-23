@@ -15,8 +15,7 @@ links alive.
 
 - **Name and URL changed (a rebrand)** — rename the slug and add a redirect. The old URL is what other
   sites and syllabi point at.
-- **Wording-only correction** — patch `title:` in place, leave the slug. A slug rename with no redirect
-  buys a cleaner URL and breaks every inbound link to save nothing.
+- **Wording-only correction** — patch `title:` in place, leave the slug and redirect map alone. A slug rename with no redirect buys a cleaner URL and breaks every inbound link to save nothing. Change the registry title and page `title:` together, keep the old title in the registry `aliases:` for search, bump the page's `updated:`, append a revision entry inside the existing `ai_assist:` list, then run `gen-concept-artifacts.py` because `tooling/concept-index.md` repeats the title. No locale twins exist for a newly added English-only concept; check before restamping any.
 - **Merged page** — not this skill; see `wiki-consolidate-duplicate-pages`.
 
 Say which shape you are doing in the reply, because "update the page" reads as the second and the

@@ -23,6 +23,10 @@ re-translate things a script fixes in seconds. `locale-wave-verification` covers
 1. **Facet list drift.** `connected_articles` / `connected_resources` are compared as lists, so they
    break the moment a source is ingested without a sweep. In one 29-page family sweep, 235 failing
    twins were this and nothing else. Fix: copy the English facet lines into each twin verbatim.
+   A weave that changes one page exposes any older mismatch on that page too: sync every facet the
+   gate names (`connected_articles`, `connected_concepts`, `connected_faqs`, `pedagogy`) from the English
+   line and rerun; fixing `connected_concepts` alone can expose an unrelated `connected_faqs` or
+   `pedagogy` drift on the next pass.
 2. **Stale stamp.** A twin whose `source_updated` is older than the English `updated` is reported as a
    WARNING, so `0 failing, 44 warnings` can still be missing whole paragraphs. Stamp only after the
    content matches, then re-run: the FAILs that appear are the real work.

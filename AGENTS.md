@@ -119,15 +119,6 @@ foundations: [ai-literacy]    # Foundations of AI in education
 ## Limitations
 - 2-6 bullets, each carrying a concrete fact from the paper: sample and recruitment, one site, incentives, self-report measures, researcher role conflict, no follow-up.
 
-## Connected Concepts
-- [[concept-slug-1]]
-- [[concept-slug-2]]
-(max 15)
-
-## Connected Articles
-- [[related-article-slug]] — Article Title
-(max 25)
-
 ## Citation
 Authors (YYYY). [*Paper Title*](source_url). Venue/arXiv ID.
 ```
@@ -153,6 +144,10 @@ confidence: medium  # or high for well-developed concepts
 # Topic facets: concept slugs from THEIR OWN registry section (optional, no tags field).
 pedagogy: [scaffolding]
 technology: [llm]
+# Connected lists: slugs only, written here (never as body sections since 2026-11-19);
+# the template renders Connected Concepts / Connected Articles from these fields.
+connected_concepts: [concept-slug-1, concept-slug-2]  # max 15
+connected_articles: [article-slug-1]                  # max 25
 ---
 
 > **Brief synthesis paragraph** with [[wikilinks]] to related pages.
@@ -168,14 +163,6 @@ own context. One contiguous bulleted list (no blank lines between items).
 Narrative intro labeling the start of the body.
 
 Rich body content with embedded wikilinks to related articles and concepts.
-
-## Connected Concepts
-- [[concept-slug-1]]
-(max 15)
-
-## Connected Articles
-- [[article-slug-1]] — Article Title
-(max 25)
 ```
 
 ### FAQ page structure (`content/en/faqs/{slug}.md`)
@@ -275,7 +262,7 @@ FAQ slug to that page's `connected_faqs` frontmatter (renders a **Connected FAQs
 - **Adjacent AI research (2026-11-07).** When a paper is about AI, learning, or human behavior but was not conducted in an educational setting, use the `adjacent-research-ingestion` skill and the full policy in [`docs/adjacent-research.md`](docs/adjacent-research.md). Record a Tier 1, 2, or 3 disposition **before** drafting. Tier 1 uses the ordinary article collection and sets `evidence_context: non_educational` or `mixed`; Tier 2 is a direct scholarly citation in a concept, not a fake article link; Tier 3 stays in the private backlog. Keep what the paper measured separate from the educational application and state what remains untested. Do not create a parallel collection or one article per cited study. Absence of `evidence_context` on a legacy page means unclassified, never educational.
 - NO duplicate H1 headings in body (template adds the title)
 - NO duplicate sections (on a concept, resource or FAQ page: one Connected Concepts, one Connected Articles; an article page carries none)
-- FAQ narratives follow the same inline-link convention as articles and concepts (link every concept mention, including links to other FAQs); `connected_faqs` on concept/article pages drives the Connected FAQs section
+- FAQ narratives follow the same inline-link convention as articles and concepts (link every concept mention, including links to other FAQs); `connected_faqs` on concept pages drives the Connected FAQs section (article pages stopped carrying the field on 2026-09-27)
 - **Inline hyperlink rule (wiki-style, HARD GATE):** whenever a concept is mentioned by name in the BODY of a concept or article page, hyperlink that mention to the concept's page (e.g. `[[constructivist]]` in a sentence, or piped `[[cognitive-offloading|doing the cognitive work]]` when display text differs from the slug). Do this for every concept mention in body prose — exactly as wikis do — in addition to the Connected Concepts/Articles lists at the bottom. Use the most specific concept slug that matches the mention's meaning (not a looser one), and prefer the dedicated umbrella page when one exists (e.g. link plain "feedback" to `[[feedback]]`, not `[[feedback-loop]]`). **This pass is a BLOCKING PREREQUISITE before `npm run build` / commit / push / deploy on every newly created or enriched page — a green build does NOT substitute for it.** Load the `wiki-inline-links` skill and run the pass + verification (0 self-links, 0 heading links, balanced brackets, 0 broken links) on every new page first. At least two inline links (target 3–5) must sit in body prose outside the `> **Synthesis:**` blockquote; `check-concept-first-mentions.py` accepts synthesis links as the first mention, so the separate `audit_recent_articles.py --since <date>` probe is required — `DEFECT body links 0/1` is a hard failure.
 - **Link targets come from the alias registry:** `concepts.registry.yaml` maps phrases (aliases) to concept pages, and matching is exact-string. A phrase registered as an alias of the wrong concept links there everywhere ("inclusive design" was an alias of `accessibility`, so inclusion language pointed at the accessibility page), and plurals or gerunds never match ("survey instrument" does not match "surveys"). When a link target looks wrong: check the registry first, read the source's own framing before deciding, fix the registry and every page already mis-linked, add the missing plural forms (no alias may map to two concepts), then re-run `python3 tooling/scripts/gen-concept-artifacts.py`. Prefer adding an alias over inventing a near-synonym concept page.
 - **US English (house style):** body prose, section headings and Connected-list blurbs use US spelling — behavior, program, modeling, judgment, organization, center, artifact, generalize, analyze, and -ize verbs (organize, prioritize, standardize). Never respell the `## Citation` section, a quoted paper title, or quoted participant text: those reproduce the published record verbatim. Check before build with `python3 tooling/scripts/check-us-english.py` (add `--include-docs` to check AGENTS.md, tooling/*.md and skills/*.md too). The checker deliberately ignores page slugs, wikilink targets and inline code — those are identifiers, not prose — so it stays green while a slug awaits a rename, and a respelling pass must never rewrite a link target. Renaming a slug to a US spelling is a separate pass: update every `[[…]]` target in the same commit, and add a redirect for the old slug (`src/data/articleRedirects.ts` for an article slug, the registry's `redirects:` block for a concept), then confirm the old URL still resolves and the new one builds.

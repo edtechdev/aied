@@ -46,6 +46,14 @@ fix is a one-line copy in 24 files.
    `connected_*` anchor to place the line after): insert there after the last existing `connected_*` line
    rather than at the top, because key order is part of the comparison in some gates.
 
+   **A touched English page can surface an older `connected_concepts` mismatch that your weave did not write.** Installing a weave updates `connected_articles` across the twins, but if the English page already carried a stale addition in `connected_concepts` (or any other `connected_*` facet), changing that page now makes the parity gate compare the whole family and fail every twin. Sync the exact English line for that key as well, not only the key your script touched:
+
+   ```bash
+   python3 tooling/scripts/facet_copy.py <host> "$(grep -m1 '^connected_concepts:' content/en/concepts/<host>.md)" --replace
+   ```
+
+   Then rerun parity for the page and stage the twins. The gate names the twins, so read one failure's full line (`facet connected_concepts differs from English`) before assuming the prose is stale.
+
    **On a locale-scoped task, the script is not scoped.** `--replace` rewrites every twin that exists,
    including locales outside the task. Run `git status` right after it: either keep and verify the whole
    propagation in the commit, or revert the out-of-scope twins with `git checkout -- <paths>`. Leaving

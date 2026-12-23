@@ -48,16 +48,56 @@ than guessing.
 
 ## Workflow
 
-1. Read the existing component and the relevant reference before editing. The site has
-   a deliberate visual language; a generic "clean up" rewrite usually breaks it.
+0. Recall before reading source. Run `hindsight_recall` on the page or component for prior
+   decisions (the wiki keeps cross-session decisions about its chrome), and when the task
+   names one, read the repo's own skill at `skills/research/<name>/SKILL.md` in the wiki.
+   Do this before grepping `src/`, so a decision recorded in an earlier session shapes the
+   first edit.
+1. Read the existing component, every page that renders it (`grep -rn "<Component" src/pages src/components`),
+   and the page's copy module (`src/i18n/pages/*.ts` — grep it for the URL or feature). The
+   copy module may already carry the same link or text as prose, and the site has a
+   deliberate visual language; a generic "clean up" rewrite or a second call-to-action for
+   the same link usually breaks it.
 2. Make the smallest source change. Reuse existing CSS variables and components rather
    than adding a parallel style.
 3. If a concept slug/title/section changed, update `concepts.registry.yaml` and run
    `gen-concept-artifacts.py`; then confirm every concept appears exactly once in the
    sidebar and the umbrella page mirrors the same seven sections.
-4. Build: `NODE_OPTIONS=--max-old-space-size=6144 bash tooling/scripts/build-site-lean.sh --keep-dist` to compile the English site while the script temporarily holds non-English locale trees out of `content/` and restores them afterward. The lean build still exercises the page and its widget, and `--keep-dist` leaves `dist/` for inspection. On this corpus `npm run build` and standalone `astro check` die during content-store serialization with `Invalid string length` regardless of heap size; do not tune `--max-old-space-size` or treat that as a component error — verify the component with the lean build instead.
+4. Build: launch the lean build as a BACKGROUND process (`terminal(background=true, notify=true)`),
+   never in a foreground call:
+
+   ```bash
+   cd <WIKI> && PATH=$HOME/.local/node22/bin:$PATH \
+     NODE_OPTIONS=--max-old-space-size=6144 \
+     bash tooling/scripts/build-site-lean.sh > /tmp/lean-build.log 2>&1; echo EXIT=$? >> /tmp/lean-build.log
+   ```
+
+   The PATH prefix is required: the default `node` is a patch release below the engine floor
+   Astro enforces (see `.nvmrc`), and the build exits before compiling; node22 sits at
+   `~/.local/node22/bin`. The script compiles the English site while it holds non-English
+   locale trees out of `content/` and restores them in an EXIT trap. Success is the script's
+   own last lines — `Lean build: <N> page(s), <F> file(s), …`, `content/ restored: <L> locale director(ies)`,
+   `EXIT=0` — read the log, not the process status: a backgrounded `; echo EXIT=$?` always
+   reports 0. A `systemd-run --user --scope` call in the foreground gets SIGTERM'd when the
+   call's timeout fires and kills the build mid-run, printing `Terminated` and restoring the
+   locales; a plain background terminal call needs none of it. The script begins with
+   `rm -rf dist`, so a build that dies half way leaves no `dist/` at all — re-run it to
+   completion before inspecting any page. `npx astro dev` dies at the same content sync
+   (`Reached heap limit`), so do not try the dev server to eyeball a component change. On
+   this corpus `npm run build` and standalone `astro check` die during content-store
+   serialization with `Invalid string length` regardless of heap size; do not tune
+   `--max-old-space-size` or treat that as a component error — the lean build is the way to
+   see the page.
 5. Verify the rendered page, not just the source. Check the `<h1>`, sidebar order, mobile
-   header, and one deep link with a real browser or `curl` against the built output.
+   header, and one deep link with a real browser or `curl` against the built output. For a
+   component change, extract the rendered element from `dist/<page>/index.html` (a short
+   Python regex over the block is enough) and assert the exact `href` and attributes, then
+   `grep -c '<marker>' dist/<target>/index.html dist/<sibling>/index.html` across every
+   caller of the component: a prop-gated element (`channel`, `compact`, `locale`) must show
+   on the pages you meant and be 0 on the others. A shared-component change is not verified
+   until the pages that should NOT change are shown to be unchanged. Say so when a page
+   already carries the same link as prose (the copy module grep from step 1) and the new
+   control duplicates it.
 6. Commit only the files you changed; stage explicit paths. Push only after explicit
    approval, then verify the deploy by SHA and URL.
 

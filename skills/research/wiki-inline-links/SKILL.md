@@ -148,6 +148,8 @@ Adds and fixes inline `[[wikilinks]]` in the **body narratives** of wiki article
 4. **Use the most specific slug** matching the mention's meaning; use the umbrella page for generic terms.
 5. **Consult `tooling/concept-index.md`** (the canonical manifest) for the absorbed→canonical merge map (e.g. "over-reliance"→`[[cognitive-offloading]]`, "feedback-loop"→`[[feedback]]`, "ai-tutoring"→`[[intelligent-tutoring]]`, "gamification"→`[[game-based-learning]]`). Removed concepts are mentioned as **plain text, never linked**.
 6. **Do NOT** create self-links (a page linking to itself) or links inside `##` headings. **A `[[slug|slug]]` pipe is NOT automatically a defect:** a bare `[[slug]]` renders the target page's TITLE via `label || titles[page] || smartTitle(slug)`, so `[[open-source]]` prints "Open Source". Mid-sentence the lowercase form is usually correct prose and the pipe is the only way to get it — keep `[[open-source|open-source]]`. Collapse to bare only when the label already equals the target's title (then the render is identical), and never bulk-remove identity pipes. Never add links to headers.
+
+If a declared-unlinked audit's only lexical hit for a concept is a bold practice-bullet audience label, keep the label plain and link a natural noun later in the same bullet when the concept deserves a link (`- **Educational technology developers.** ... [[educational-technology-developers|designers]] of child-facing agents ...`); skip the concept only when no honest phrase exists. The plain-audience-label gate rejects the label itself, not a link in the sentence after it.
 7. **Write ordered lists as ONE contiguous block.** Consecutive numbered items MUST NOT be separated by blank lines — `1.` then a blank line then `2.` renders each item as `1.` (CommonMark splits them into separate lists). Keep all items adjacent (no blank lines between them). This applies to Key Findings and any numbered list. Run `scripts/check_list_formatting.py <WIKI> --all` before build to catch violations.
 8. **Count body links, not total links.** Strip the `> **Synthesis:**` blockquote and count `[[…]]` in the remaining prose. Zero is a hard defect; one or two is a cleanup signal. The scanner's total includes the synthesis, so a page whose only links sit there looks linked and still reads as unlinked to the maintainer. Add at least three prose links where the page supports them; never force a link that is semantically wrong just to hit the count.
 
@@ -276,6 +278,8 @@ After the scanner and the gate, run a **coverage audit over ALL facet fields**:
 ```bash
 python3 scripts/declared_unlinked_audit.py <WIKI> --since <window-start>
 ```
+
+For a specific wave, pass the wiki root first and then the slugs: `python3 scripts/declared_unlinked_audit.py <WIKI> <slug> ...`. Omitting the root makes the first slug the path and fails with `FileNotFoundError: .../<slug>/concepts.registry.yaml`.
 
 After reading the report, apply the genuine hits with `scripts/apply_declared_links.py --wiki <WIKI> --audit <report>` (dry run first, then `--apply`) and review its JSON log before committing; the script skips headings, existing links and bold practice labels, rejects known lexical false positives, and updates `connected_concepts`.
 

@@ -8,7 +8,11 @@ category: research
 
 This is the entry point for the AI-in-education wiki at `<WIKI>`. It is a
 router plus the hard rules that apply to every path. Load **one or two** focused
-skills for the task; do not load the whole 125k historical guide. The old full text was retired on 2026-12-06 because it contained obsolete `index.md`,
+skills for the task; do not load the whole 125k historical guide. The repo also carries its own
+skill library at `skills/INDEX.md` and `skills/research/<name>/SKILL.md`; open the matching repo
+skill for the task (for example `wiki-astro-frontend` before editing `src/**`, or
+`wiki-page-deepening` before enriching an article page) — the repo copy is the one maintained for
+this codebase. The old full text was retired on 2026-12-06 because it contained obsolete `index.md`,
 `journal.md`, `tags` and `git add -A` instructions. Ask for the archive only if you need
 to reconstruct a historical decision.
 
@@ -234,7 +238,10 @@ invisible to the public kit.
   owning skill folder as the repo and refuses with 'no English page at .../skills/content/...'.
   Use `--dry-run` first when the twin count is large; after appending a slug to an existing English
   `connected_articles` line, `--replace` rewrites the twins' stale line instead of skipping it as
-  'already has the key'.
+  'already has the key'. Pass the complete English facet line (`grep -m1 '^connected_articles:'
+  content/en/concepts/<host>.md`), not just the new slug: the script refuses any string not present
+  verbatim on the English page. A run reporting every twin `skipped` (or `added: 0`) on a list whose
+  English value changed usually means `--replace` was omitted, not that the twins already match.
 - Body translation may lag and produces parity warnings; facet drift produces
   failures. Do not confuse the two.
 - Use `locale-delta-porting` for one edit to all twins,

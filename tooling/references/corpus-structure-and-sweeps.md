@@ -10,13 +10,17 @@ when they are missing.
 
 Canonical order: frontmatter → synthesis blockquote → `## Questions to Consider` → `## Introduction`
 → thematic `##` sections → `## Implications for Practice` (optional) → `## Where the evidence is
-thin` (optional) → `## Common Misconceptions` → `## Citation` (rare) → `## Connected Resources` →
-`## Connected Concepts` → `## Connected Articles`.
+thin` (optional) → `## Common Misconceptions` → `## Citation` (rare). The Connected sections
+(Connected Concepts → Connected Articles → Connected FAQs → Connected Resources) render from the
+`connected_concepts` / `connected_articles` / `connected_faqs` / `connected_resources` frontmatter
+fields since the 2026-11-19 migration, so they are not body headings; a body `## Connected …` heading
+beside a populated facet renders a duplicate section and should be removed.
 
-- **Whitelist the tail in the census.** A page whose misconceptions section is followed only by
-  `Citation` / `Connected Resources` / `Connected Concepts` / `Connected Articles` is correct. A
-  census that treats any heading after misconceptions as a defect reports a handful of false
-  positives per 250 pages and buries the real ones.
+- **Whitelist the tail in a heading census.** The body ends at `## Common Misconceptions` (then
+  `## Citation`, rarely). A legacy page may still carry `## Connected Resources` / `## Connected
+  Concepts` / `## Connected Articles` as body sections — accept them in a census but migrate them to
+  the frontmatter fields when you edit the page. A census that treats any heading after misconceptions
+  as a defect reports a handful of false positives per 250 pages and buries the real ones.
 - **A page written from scratch skips the opening pair.** Every concept page drafted inside a session
   arrives with an argument and no on-ramp: no Questions, no Introduction, first thematic heading at
   the top. The build, the prose gates and the link gates all pass. Only the corpus census catches it,

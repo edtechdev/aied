@@ -149,7 +149,7 @@ Adding a new value is a deliberate act: add it to `src/content.config.ts` first,
 block above, and prefer extending the list over inventing a near-duplicate of an existing value.
 
 
-`connected_faqs` (concepts and articles only, optional) lists FAQ slugs the page should link to in a
+`connected_faqs` (concepts only since 2026-09-27, optional) lists FAQ slugs the page should link to in a
 **Connected FAQs** section at the bottom of the page. The section renders only when at least one
 listed FAQ exists. FAQs are wiki-linked from concept/article narratives and from other FAQs like any
 other page (inline `[[wikilink]]`), and a FAQ's own narrative can link to concepts, articles, and
@@ -187,13 +187,10 @@ Named for this paper's content, not a template
 ## Limitations            (optional: evidence-bound limits only)
 - 2-6 bullets, each tied to a concrete fact about this study
 
-## Connected FAQs
-- [[faq-slug]]      (optional; appended by the page template, not authored)
-
 ## Citation
 Author, A. (2026). [Title](https://doi.org/...). Journal, Vol(Issue), pages.
 ```
-Article pages carry NO `## Connected Concepts` / `## Connected Articles` section (rule change 2026-09-27): cross-link related concepts and articles as inline `[[wikilinks]]` in the body prose. The curated Connected lists live on concept, resource and FAQ pages.
+Article pages carry NO Connected sections (rule change 2026-09-27): Connected Concepts, Connected Articles, Connected FAQs and Connected Resources were removed from articles, so cross-link related concepts and articles as inline `[[wikilinks]]` in the body prose. The curated Connected lists live on concept, resource and FAQ pages.
 **`## Citation` is always the LAST section on the page.** Exactly one per article, as a single
 APA-style line: the paper's title is the only hyperlinked text, first 6 authors + ", et al." for
 longer lists. The body carries no separate PDF/DOI link. Article body budget: 750-2,000 words, read from `wiki.config.yaml` (`article.min_words`/`max_words`)
@@ -211,16 +208,8 @@ section.
 ## Introduction
 
 ## <body sections with [[wikilinks]]>
-
-## Connected Concepts
-- [[concept-slug]]
-
-## Connected Articles
-- [[article-slug]]
-
-## Connected FAQs             (optional)
 ```
-(No citation section — concepts synthesize multiple sources.)
+(No citation section — concepts synthesize multiple sources.) Connected Concepts, Connected Articles and Connected FAQs are not body sections (2026-11-19 migration): list the slugs in the `connected_concepts`, `connected_articles` and `connected_faqs` frontmatter fields (and `connected_resources` for resources), and the page template renders those sections.
 
 ### FAQ page body structure (`content/en/faqs/<slug>.md`)
 ```
@@ -240,8 +229,8 @@ Narrative answer with [[wikilinks]] to concepts, articles, and other FAQs
 ```
 FAQ pages have **no** Connected Concepts/Connected Articles/Citation sections and **no** `sources`
 field (they are curated answers, not paper summaries). They are indexed in `llms.txt`/`llms-full.txt`,
-appear on the journal page (❓ badge), and are listed in concept/article "Connected FAQs" sections
-via `connected_faqs`. Numbered lists inside a FAQ must be written as ONE contiguous block (no blank
+appear on the journal page (❓ badge), and are listed in concept pages' "Connected FAQs" sections
+via `connected_faqs` (article pages stopped carrying the field on 2026-09-27). Numbered lists inside a FAQ must be written as ONE contiguous block (no blank
 lines between items) so they don't render as repeated `1.` (see the list-formatting HARD GATE).
 
 ### Resource page structure (`content/en/resources/<slug>.md`)
@@ -262,6 +251,7 @@ access: [free]                                                        # free | f
 license: "CC BY-NC-SA 4.0"                                            # optional, only when the site states one
 last_verified: "YYYY-MM-DD"                                            # REQUIRED, date the link was confirmed
 connected_resources: [pause-ai-use-self-examination]                  # existing resource slugs only
+connected_concepts: [critical-pedagogy, inquiry-based-learning, ai-literacy]  # max 15; the template renders Connected Concepts from this field
 foundations: [ai-literacy]                                            # facet/level/audience/discipline as on any page
 audience: [instructors]
 level: [higher ed]
@@ -269,13 +259,9 @@ level: [higher ed]
 
 > One-paragraph lede: what it is and why it matters.
 
-## What it is
 ## What you can do with it            (subsections are free-form; no fixed set)
 ## Who it is for
 ## Notes and caveats                    (optional: ownership, data handling, limits the project states)
-## Connected Concepts
-
-[[critical-pedagogy]], [[inquiry-based-learning]], [[ai-literacy]]
 ```
 
 Resource pages catalog **free tools, collections, instruments and open formats** a reader can go and
@@ -300,7 +286,7 @@ Requirements and conventions:
 - `connected_resources` is frontmatter (validated against `content/en/resources/`), so the section can never
   point at a page that does not exist. The same field is available on articles, concepts and FAQs.
 - Encyclopedia-style body, roughly 200–350 words across the sections above (a platform with several capability areas sits at the top of that range), US English, `[[wikilinks]]` to
-  concepts in the body and a `## Connected Concepts` list naming the concepts the resource serves.
+  concepts in the body. Name the concepts the resource serves in the `connected_concepts` frontmatter field (max 15); the template renders the Connected Concepts section from it, so never add a `## Connected Concepts` heading or list to the body — it renders a duplicate section.
 - Rendered at `/aied/resources/<slug>/`; listed on the `/aied/resources/` index (grouped by first
   `resource_type`), as the
   closing "Free Tools and Resources" chapter of the EPUB/PDF exports.

@@ -36,6 +36,8 @@ article slug to `check-concept-first-mentions.py`. Typical misses are ordinary s
 facet: "equity" for `equity-in-ai-education`, "scoping review" for
 `meta-analysis-systematic-review`, or a plain "benchmark" before the first link.
 
+**Link repairs belong to the body, never the YAML block.** Replace phrases only after the closing `---`; a whole-file first-occurrence replacement can put `[[slug|...]]` in `title:` and fail `audit_recent_articles.py` as `title differs from raw record`. Run `grep '^title:.*\[\['` over every new and repaired page before committing. If the title was hit, restore the verbatim title and move the link to the first body occurrence.
+
 ## 2. `verify-number-grounding.py` takes a SLUG, not a file path
 
 The script resolves `raw/papers/<slug>.md` itself. Passing
@@ -45,6 +47,13 @@ which reads like a clean result and verifies nothing.
 ```bash
 python3 tooling/scripts/verify-number-grounding.py <slug>
 ```
+
+**A slug argument is still not enough when `source_url` sits above `sources` and contains `.md`.**
+The script finds the raw path with `re.search(r'([\w\-./]+\.md)', frontmatter)`, so an MDPI URL
+like `https://www.mdpi.com/...` matches `//www.md` first and it reports the same
+`[no raw source found - cannot verify]` skip even though `raw/papers/<slug>.md` exists. Put the
+`sources:` line before `source_url:` (or any URL with `.md` in the host) in the frontmatter, then
+re-run; a clean result must come after a real comparison, not from that skip line.
 
 For `--changed`, `git add` the new page first: the gate derives its file set from git and skips an
 untracked page. A suspiciously clean `0 with numbers to review` on a fresh page is a skip signal,
@@ -62,6 +71,8 @@ in `integrated` needs its own phrase:
 A generic narrative reason such as "integrated the policy finding into higher-ed" fails with
 "integration into higher-ed does not say what the page was missing". Use the optional parenthetical
 to name the section or claim, and repeat the phrase for each integrated slug.
+
+**Run `apply_screen.py` once per wave after the dry run, then stop.** Re-running the same screen directory appends a second copy of every weave narrative and triggers `check-concept-prose.py` duplicate-sentence failures. Repair duplicates in the body only: remove the repeated paragraph inserted after the anchor, or delete the extra screen record and reapply one clean screen. Never dedupe with a whole-file pass that keeps the first line containing the article slug: the `connected_articles:` frontmatter line contains every slug, so that rule retains the list entry and deletes the narrative, leaving `check-concept-integration.py` reporting the article as listed only.
 
 The gate wants a decision for **every concept named in the page's facets**, not only the ones you
 weighed: a page whose facets include ai-education, formative-assessment and problem-solving fails with
@@ -91,6 +102,8 @@ A new article created after 2026-11-08 must carry `evidence_context` (`education
 `non_educational` or `mixed`). A new page must also carry `contributors` and an `ai_assist`
 record. These are not optional metadata: the corpus gates fail without them, and the article
 template does not infer them from the topic.
+
+Run `validate-facets.py` right after install and repair both the installed page and the scratch metadata JSON/spec when it rejects a placement. A slug valid in another registry section is still rejected in the wrong field (`community-of-inquiry` is `pedagogy:`, not `foundations:`; `human-ai-collaboration` and `agentic-ai` are `foundations:`). `discipline` and `level` values are spaced enum strings (`language learning`, `secondary education`), not concept slugs. After a concept edit, `check-translation-parity.py --changed` can expose pre-existing drift in `connected_concepts`, `connected_faqs`, or `pedagogy`; copy each named English facet line across twins with `facet_copy.py --replace` until it reports 0 failing.
 
 `created` must be the time drafting actually began, not a rounded-forward estimate. Run
 `date -Iseconds` before writing the first page and copy that value; a page stamped after its
@@ -142,7 +155,9 @@ names the page instead of a gate number.
 The recent-article audit's thresholds differ by one: fewer than two inline links outside the synthesis
 is a DEFECT, and two still reports `target 3+`. A page that exits defect-free without the report wants
 one more body link, which is cheap to add now and awkward to find later when a later edit re-runs the
-audit against a page nobody is looking at.
+audit against a page nobody is looking at. The audit prints only pages that have findings or defects,
+so your slug's absence from its output is a clean pass, not a skipped page; `--json` lists every
+audited page when you need to see yours explicitly.
 
 ## Related
 

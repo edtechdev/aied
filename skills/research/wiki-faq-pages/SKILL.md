@@ -18,9 +18,10 @@ mechanical metadata or broken-link fix, preserve the prose.
 - **Body H1 is OMITTED (normalized 2026-10-21, commit 87f45d97e).** An FAQ body does NOT start with `# {title}`. `renderMarkdown` in `src/lib/markdown.ts` drops a leading H1 that matches the page title, so a body H1 is a **no-op**: the page renders identically either way. The rule matches AGENTS.md ("NO duplicate H1 headings in body").
 - **`audience` is expected on every FAQ (backfilled 22/37 → 37/37 on 2026-10-21).** Derive it from the page's own prose (the stakeholder group each answer is written for) and take every value from the schema enum in `src/content.config.ts`, never from the source document's vocabulary. `audit-metadata.py` prints FAQ coverage per field; check it after any FAQ batch.
 - **`page_kind` is OPTIONAL on FAQs and is usually omitted; do NOT backfill it.** The enum has only `framework` / `synthesis` / `evaluation`, and the 5 FAQs carrying it all say `evaluation` while being practice-guidance pages. Absence claims nothing; a mis-filed genre is a real defect. **32/37 absent is the correct state, not a gap**; do not treat it as one.
-- **Content collection** `content/en/faqs/` registered in `src/content.config.ts` (glob `content/en/faqs/*.md`; the schema spreads `structuredMeta` and `provenance`, so FAQs carry the same typed facets, `contributors` and `ai_assist` as articles and concepts, and `connected_faqs`/`connected_resources`). **`tags` is not used on FAQ pages**: 0 of 37 carry it, and `structuredMeta` supersedes it, so do not add a `tags:` line to a new FAQ. FAQ slugs live alongside `content/en/articles/` and `content/en/concepts/`.
+- **Content collection** `content/en/faqs/` registered in `src/content.config.ts` (glob `content/en/faqs/*.md`; the schema spreads `structuredMeta` and `provenance`, so FAQs carry the same typed facets, `contributors` and `ai_assist` as articles and concepts, and `connected_faqs`/`connected_resources`/`connected_concepts`). **`tags` is not used on FAQ pages**: 0 of 37 carry it, and `structuredMeta` supersedes it, so do not add a `tags:` line to a new FAQ. FAQ slugs live alongside `content/en/articles/` and `content/en/concepts/`.
 - **Page template** `src/pages/faqs/[slug].astro` mirrors the article/concept templates. Its `renderInline` resolves `[[wikilink]]`s across ALL THREE sets (concept → `/aied/concepts`, article → `/aied/articles`, faq → `/aied/faqs`), so a FAQ body can link to other FAQs.
-- **Ordering (2026-09-04): FAQs are ranked by a `weight` frontmatter integer, NOT `created`.** the maintainer wants the FAQ page and left-sidebar list to surface the most useful and important FAQs first, not newest or oldest. `weight` is a field in the faqs schema (`z.number().catch(0).transform(...).optional()`). `faq.astro` and `BaseLayout.astro` (sidebarFaqs) sort by `weight` **descending**, tie-break by `created` ascending. Assign each FAQ a weight proportional to its visitor usefulness; current anchors: top-10-findings = 100 (#1), misconceptions-by-stakeholder FAQ = 95 (#2). When adding a NEW FAQ, give it a weight you deem appropriate, and keep top-10-findings at #1 unless you override. The **journal** still groups by `created` (its purpose); weight does NOT affect journal ordering.
+- **Ordering (2026-09-04): FAQs are ranked by a `weight` frontmatter integer, NOT `created`.** the maintainer wants the FAQ page and left-sidebar list to surface the most useful and important FAQs first, not newest or oldest. `weight` is a field in the faqs schema (`z.number().catch(0).transform(...).optional()`). `faq.astro` and `BaseLayout.astro` (sidebarFaqs) sort by `weight` **descending**, tie-break by `created` ascending. Assign each FAQ a weight proportional to its visitor usefulness; current anchors: top-10-findings = 100 (#1), misconceptions-by-stakeholder FAQ = 95 (#2). When adding a NEW FAQ, give it a weight you deem appropriate, and keep top-10-findings at #1 unless the user explicitly asks for a prominent FAQ; an explicit prominence request can use a weight above 100 (for example 115) and add `essentials` to its `faqIndex` categories. The **journal** still groups by `created` (its purpose); weight does NOT affect journal ordering.
+- **Category membership is order-sensitive; `essentials` must come first.** The FAQ page checks `categories.includes('essentials')`, but the taxonomy/sidebar JSON groups each entry by `categories[0] === category.key`. To move an existing FAQ into **Essential questions**, put `essentials` first (`['essentials', 'assessment']`), not appended: appending moves it on the FAQ page but leaves it in its old sidebar section. Essential questions are sorted by FAQ `weight` descending; the `faqIndex` array order controls sidebar order within a group.
 - **Index page** `src/pages/faq.astro` → `/aied/faq` lists all FAQs by weight desc (❓ title + date).
 - **Header icon** ❓ in `src/layouts/BaseLayout.astro` (`.header-icons` group) → `/aied/faq`, `title`/`aria-label` = "FAQ".
 - **Journal** `src/pages/journal.astro` merges FAQs into the reverse-chron index with a ❓ badge and their own `/aied/faqs/<slug>` route.
@@ -34,14 +35,25 @@ mechanical metadata or broken-link fix, preserve the prose.
 - **Start a new FAQ from a nearby current example.** Use a plain-language question that names the educational context and check for an existing answer to extend. Use `src/content.config.ts` for valid audience terms and `src/data/faqIndex.ts` for index membership. Each new slug gets one entry with the relevant categories; weight alone does not register a page.
 - **Keep content protections.** Preserve verified inline wikilinks. Avoid a duplicate title, manual Connected or Citation sections, and research-article word budgets. Keep the existing link, prose, disclosure, and rendering checks for real FAQ edits.
 
+## Gap check before proposing a new FAQ
+
+- **Check the FAQ corpus before drafting a question.** Count recent articles on the theme to see whether
+  the batch actually drives it, then search FAQ titles *and bodies* for the candidate vocabulary. A theme
+  can have dozens of articles and still be answered by an existing FAQ.
+- **When an existing FAQ already carries the construct, update that page rather than creating a near
+  duplicate.** Report the candidate as an update and the existing FAQ as its home (for example, AI
+  dependence belongs in `reducing-over-reliance`; teacher readiness evidence belongs in
+  `faculty-development-ai` until a distinct readiness question is written). A new FAQ needs a distinct
+  practical question, not merely a new phrase.
+
 ## Adding a new FAQ
 
 1. **Draft with the editorial skill.** Load `kb-faq-page-editorial` before writing an answer. Answer the reader's practical question first; use its numbered-list guidance only when the question promises a list, and add `multi-audience-faq-page` when separate audience sections need to stand alone.
 2. **Clean an agent-written draft.** Replace hard URLs with `[[slug|Display text]]` wikilinks and add inline links to every concept or article mentioned in the narrative, using the same standard as article bodies. Keep the "productive struggle → productive failure" terminology per the maintainer's standing preference.
-3. **Frontmatter.** `title` is the question; `created`/`updated` are the actual creation time (full ISO timestamp, not future-dated; see Pitfall 1); include the typed facets, not a `tags:` field; set **`weight`** to a usefulness integer for FAQ list ordering (required; see the Ordering bullet above).
+3. **Frontmatter.** `title` is the question; `created`/`updated` are the actual creation time (full ISO timestamp, not future-dated; see Pitfall 1); include the typed facets, not a `tags:` field; set **`weight`** to a usefulness integer for FAQ list ordering (required; see the Ordering bullet above). Validate every facet field with `python3 tooling/scripts/validate-facets.py`; a term's facet is its registry section, not the section its name suggests (`framing-ai-use-for-students` is `foundations`, `ai-use-disclosure` is `ethics`, `governance` is `institutions`). Fix the field, not the slug, when a draft puts a valid concept in the wrong facet. Escape currency `$` as `\$` in prose; `check-currency-escapes.py` fails the page otherwise.
 4. **Verify links.** Every `[[slug]]` must exist in `content/en/concepts/` ∪ `content/en/articles/` ∪ `content/en/faqs/` (plus redirects). No same-text pipes, no self-links, no broken slugs.
 5. **Numbered lists.** If an answer has a numbered list where items carry nested paragraphs, use manual bold numbering `**1.**`… (see Pitfall 2).
-6. **Wire Connected FAQs.** Add `connected_faqs: [<faq-slug>, ...]` to the frontmatter of each concept or article page the FAQ substantially relates to. Judge relevance; a FAQ usually connects to 2-4 concepts. The `## Connected FAQs` section auto-renders at the bottom of concept/article pages ONLY when `connected_faqs` is non-empty (conditional block in the `[slug].astro` templates). Bump `updated:` on every concept page you touch.
+6. **Wire Connected FAQs.** Add `connected_faqs: [<faq-slug>, ...]` to the frontmatter of each concept, article, or FAQ page the FAQ substantially relates to. Judge relevance; a FAQ usually connects to 2-4 concepts. The `## Connected FAQs` section auto-renders at the bottom of concept, article, or FAQ pages ONLY when `connected_faqs` is non-empty (conditional block in the templates). A new FAQ can also name its core concept pages in `connected_concepts`; the FAQ template renders that Connected Concepts section too. Bump `updated:` and append `ai_assist` on every page you touch, then sync translated facet lines (see "Sync connected facets with translated twins" below).
 7. **Register the index entry.** Every new FAQ must appear in `src/data/faqIndex.ts` exactly once with the relevant categories; `python3 tooling/scripts/check-faq-index.py` fails a missing or duplicate entry. Revising an existing FAQ does not change its entry.
 8. **Deploy.** Regen `llms*.txt` → `npm run build` → commit and push → verify `gh run list` is green AND curl the live FAQ URL for HTTP 200 (green build is not deployed).
 
@@ -62,11 +74,18 @@ Keep the page's established title wording and change one word at a time when the
 
 - **`connected_faqs` works on FAQ pages too (as of 2026-10-02).** It did not originally: the faqs collection declared only `connected_resources` and the FAQ template had no rendering block, so all 99 pages carrying the field were concepts, articles or resources. If you need FAQ-to-FAQ links rendered as a section rather than inline, add `connected_faqs: connectedFaqs` to the `faqs` collection in `src/content.config.ts` and the conditional `ConnectedList` block to `src/pages/faqs/[slug].astro` (mirroring `concepts/[slug].astro`), including the TOC push. Filter out the page's own slug; a FAQ listing itself is a defect the concept template does not guard against.
 - **Append, do not replace.** Check for an existing `connected_faqs:` and merge the new slugs in; six of the thirteen concept pages wired for one batch already had one, including `pedagogical-safety` with four entries. Anchor the insert on `updated:` rather than `type:`; 17 of the 35 FAQs have no `type:` line.
-- **Derive candidates, then curate.** Rank pairs by shared structured metadata (`technology` and `assessment` carry the most signal, then `pedagogy`/`foundations`/`ethics`) plus existing inline cross-links, then review the picks by hand. Cap at four links per page. Reciprocity is a nice property but not a requirement; do not pad a list to force symmetry.
+- **Derive candidates, then curate.** Rank pairs by shared structured metadata (`technology` and `assessment` carry the most signal, then `pedagogy`/`foundations`/`ethics`) plus existing inline cross-links, then review the picks by hand. Default to at most four links per page. When the user explicitly asks to connect the new FAQ to related concept pages and FAQs, reciprocal wiring is expected and may exceed four; wire the pages the FAQ genuinely addresses and report the counts rather than padding unrelated pages. Reciprocity is a nice property but not a requirement; do not pad a list to force symmetry.
 - **Bump `updated:` on every page you touch.**
 - **Weight the batch as a cluster** so it surfaces together in the sidebar rather than scattered. A developer-facing batch belongs beside `developing-ai-tutor` (weight 74).
 - **Expect gate 11 (US English) to catch British spellings in fresh prose**: `analyser`, `behaviour`, `labelling` were all flagged in one batch. The gate scans every content file, so a re-run takes about a minute.
 - **FAQ pages are covered by `check-ai-disclosure.py`** (`COLLECTIONS = ('articles', 'concepts', 'faqs', 'resources')`), so a FAQ created on or after 2026-09-22 needs `contributors` and an `ai_assist` block.
+
+### Sync connected facets with translated twins
+
+- Adding `connected_faqs` to a concept or FAQ page changes a facet line that `check-translation-parity.py` compares byte for byte against every twin. After wiring, run `python3 tooling/scripts/check-translation-parity.py --page <slug>` for each edited slug and require `0 failing`; paragraph-count and wikilink warnings remain translation debt.
+- For concepts, `python3 tooling/scripts/facet_copy.py <slug> 'connected_faqs: [...]' --replace` rewrites the existing line on twins. The script only searches `content/*/concepts`; for FAQs copy the exact English `connected_faqs:` line into every `content/*/faqs/<slug>.md`, inserting it after `type:` when a twin lacks the field.
+- If parity also reports other `connected_*` or typed-facet drift on a page you touched, copy those lines from English too before closing the task. Touching a page makes its pre-existing facet drift your gate failure.
+- Stage explicit paths with `git add <changed paths>`, not `git add content` or `git add .`: a parallel session can leave an untracked article page under `content/` that rides into your commit. Check `git diff --cached --name-only` before committing.
 
 ## Revising an existing FAQ
 
@@ -151,6 +170,23 @@ site link to an in-book page and fails the edition; the plain URL still gives re
 without adding a live link. Cover this in the exporter test (`assertNotIn('<https://', chapter)`)
 so a later credit-line edit cannot reintroduce the leak.
 
+## Task-list checklists
+
+- **Markdown `- [ ]` items render as disabled inputs.** GFM emits `<ul class="contains-task-list">`
+  with `<li class="task-list-item"><input type="checkbox" disabled>`. Pico's custom checkbox styling
+  makes them look like faint squares, and the `disabled` attribute blocks clicks.
+- **Enhance them once in `BaseLayout.astro`.** Add global CSS for `.contains-task-list` and
+  `.task-list-item` that clears bullets, gives the input a visible border and checked state using
+  `var(--primary)` and `var(--icon-checkbox)`, and an inline script that removes `disabled`, adds an
+  `aria-label` from the item text, and stores state per page in `localStorage`. Return early when no
+  task list exists; the static HTML remains readable without JavaScript. Put the CSS in a
+  `<style is:global>` block: Markdown is injected with `set:html`, so an ordinary scoped Astro style
+  does not match it. Keep selectors scoped to `.contains-task-list` so search-facet checkboxes are
+  never touched.
+- **Verify in the built page, not the source.** Confirm the built HTML still contains the
+  `<input type="checkbox">` nodes, then in a browser click one, assert `.checked` and the item class
+  change, reload and assert persistence.
+
 ## Verification commands
 
 ```bash
@@ -177,6 +213,9 @@ The journal page sorts items by the **`created` frontmatter timestamp**, NOT fil
 
 ### 3. `connected_faqs` is optional and conditional
 The schema field is optional (`z.any().transform(...).optional()`); only pages that list at least one FAQ render the section. Adding the field to a page is what makes its "Connected FAQs" appear; no template change needed per-FAQ.
+
+### 4. Unescaped currency markers fail the corpus gate
+`check-currency-escapes.py` scans every page and fails on a bare `$` followed by a number, because the Markdown renderer may treat it as math. Write `\$100,000` in prose, including inside legal or policy examples.
 
 ## Support files
 - No support script is bundled yet; add one only if the future-dating pitfall recurs.

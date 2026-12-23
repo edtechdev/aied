@@ -1,12 +1,12 @@
 ---
 name: wiki-article-deletion
-description: "Delete wiki article + strip all back-links, fix audit count."
+description: "Delete wiki article or resource; strip back-links."
 category: research
 ---
 
 # Wiki Article Deletion
 
-Use when the user asks to **delete an article page** in the AI-ed research wiki (`<WIKI>`) — typically because it's **not open access** and therefore can't be legitimately enriched, or is not wanted. Recurring pattern for the maintainer: he reviews enriched/backlog pages and deletes the paywalled/non-OA ones. The hard rule is "an article should not be in the wiki unless its full text is saved to `raw/papers/`" — so a non-OA (paywalled) article that can't be fetched is a deletion candidate. This skill is the **deletion + cleanup layer**; distinct from `wiki-article-quality` (repair/enrich), `wiki-inline-links` (linking), `research-wiki` (ingestion). **Companion to Connected-list trimming** (Pitfall #7): deleting an article means removing it from every Connected Articles list that referenced it.
+Use when the user asks to **delete an article page** in the AI-ed research wiki (`<WIKI>`) — typically because it's **not open access** and therefore can't be legitimately enriched, or is not wanted. Recurring pattern for the maintainer: he reviews enriched/backlog pages and deletes the paywalled/non-OA ones. The hard rule is "an article should not be in the wiki unless its full text is saved to `raw/papers/`" — so a non-OA (paywalled) article that can't be fetched is a deletion candidate. This skill is the **deletion + cleanup layer**; distinct from `wiki-article-quality` (repair/enrich), `wiki-inline-links` (linking), `research-wiki` (ingestion). **Companion to Connected-list trimming** (Pitfall #7): deleting an article means removing it from every Connected Articles list that referenced it. It also covers deleting a resource page and its graph edges, including when a resource and its companion article were added as a pair.
 
 ## Workflow
 
@@ -85,6 +85,20 @@ it was ingested):
 - **`log.md` gets a NEW entry; the old one gets a marker.** Unlike link lines, a same-day ingest entry that describes a page now deleted will mislead the next reader. Append a fresh dated entry giving the reason, and add a short "WITHDRAWN the same day — see the entry above" marker to the historical bullet. Do not rewrite the history entry's substance, and do not touch older entries. If the same-session ingest never wrote a `log.md` entry, do not manufacture a historical bullet or marker; append only the new withdrawal entry.
 - **Recount what the removal changes**: any
   audit file's total; then confirm the deleted URL returns 404 and every touched page 200.
+
+## Deleting a resource page (alone, or paired with its article)
+
+A resource is a node in a graph as well as a file: delete the page, then strip every inbound reference and the wiring record. If the resource was joined to an article page for the same work, remove both in the same pass and verify neither route survives.
+
+1. **Find all references before deleting anything.** Grep the resource slug and the paired article slug across `content/`, `resource-wiring.yaml`, and the local screen record. Include translated twins: they carry frontmatter links even when the English prose was the only prose edited. `connected_resources:` can live on concepts and FAQs in every locale.
+2. **Delete the resource page and any paired article/raw stores.** Remove `content/en/resources/<slug>.md`; for a paired article remove `content/en/articles/<article-slug>.md`, `raw/papers/<article-slug>.md` and `pdf-sources/<article-slug>.pdf` too. Do not add a redirect; both routes should 404.
+3. **Remove the graph edges.**
+   - delete the whole `- resource: <slug>` block (including `reviewed`, `hosts`, and `reason`) from `resource-wiring.yaml`;
+   - remove the resource slug from every `connected_resources: [...]` array on concepts and FAQs in *every* locale; if an array becomes empty, remove the field line rather than leaving `[]`;
+   - remove the paired article slug from every `connected_articles: [...]` array in every concept twin;
+   - in the English concept page, delete the prose paragraph or sentence the resource/article weave added. Translated twins usually never carried that prose, so do not search only English for link lines.
+   FAQ twins are not covered by `facet_copy.py`; edit them directly and leave `connected_resources` byte-identical across the locale set.
+4. **Stamp and verify.** Bump `updated` on the English concept and FAQ pages actually edited; if the same-day wiring already added an `ai_assist` revision entry, keep one entry rather than duplicating it. Ensure every removed `connected_*` line is removed from all twins, then run `check-translation-parity.py --page <faq-or-concept>` and `check-resource-wiring.py`. Run `run-gates.py --changed --cold`, build the lean site, and assert `dist/resources/<slug>/index.html` and any paired `dist/articles/<article-slug>/index.html` are absent and no built page links to `/resources/<slug>/`.
 
 ## Pitfalls
 

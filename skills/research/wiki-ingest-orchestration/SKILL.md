@@ -95,12 +95,20 @@ for k in education students learner classroom teacher curriculum learning teachi
 
 ## What to verify yourself, and what the child's report is worth
 
+- **The concept screen is not an FAQ screen.** `enumerate_concept_candidates.py` and
+  `check-concept-screen.py` cover concept pairs only. After a wave installs, run
+  `python3 <AGENT>/research/paper-batch-ingestion/scripts/rank_faq_candidates.py --repo <WIKI> --since YYYY-MM-DD` (or `--slugs-file`), read the top candidates for every FAQ, and revise existing FAQs only when the finding changes or materially strengthens a recommendation; full rules live in the `paper-batch-ingestion` skill's FAQ-screen reference. A batch with no FAQ edits is valid; an unread candidate list is not a completed FAQ screen.
+
 - **Write parent-side edits as scratch scripts, not heredocs.** Appending `concept-screen.yaml`
   entries, inserting `connected_articles`, and syncing twins are multi-step edits over huge files;
   put them in a Python file under the scratch directory with `write_file` and run `python3 <file>`.
   This also works when the batch report arrives as an unattended background-delegation turn, where
   shell heredocs can be refused and `execute_code` can be blocked by the approval policy while ordinary
   script files still run: write the script with `write_file`, then run `python3 <file>` via `terminal`.
+  After any scripted frontmatter edit, run `python3 tooling/scripts/check-frontmatter-dates.py` before the
+  full gate suite: a new `ai_assist` block inserted at the closing `---` lands after fields such as
+  `connected_articles` and becomes an orphan list item; the fast check names the file, while the full
+  suite only reports it at gate 25.
 - **A failed child may already have written its edit.** A subagent can end with
   `content_policy_blocked` after the target file was changed and its checks passed, with no report
   delivered. Inspect `git diff -- <target>` and run the page's checks before re-dispatching; if the
@@ -121,8 +129,11 @@ for k in education students learner classroom teacher curriculum learning teachi
 - **A limitation list over six bullets is a hard defect.** Merge or drop, do not append.
 - **A no-data notice belongs immediately AFTER the `> **Synthesis:**` blockquote.** Placed before it, the intro
   gate fails, and children reproduce that ordering when the template they copied has it.
-- **Check every weave actually landed** by diffing the concept pages, and check the pages the batch did not
-  touch are untouched.
+- **A screen applier pointed at the wrong directory is a silent no-op.** `screen_wave.py` writes its decisions to `screen_apply_w<n>/`, while `apply_screen.py` on an empty directory prints `screens: 0  pages: 0  weaves: 0` and exits 0. Confirm the directory holds one JSON per wave slug and that the final counts equal the wave size before trusting the output.
+- **Do not rewrite historical `ai_assist` model ids while normalizing a weave trailer.** Change only the newly added entry; `check-ai-disclosure.py` enforces each model's first-use date, so replacing an older model id in a historical dated entry with the active model makes the page fail for every date before that model's registration.
+- **A parity failure exposed by a weave can be unrelated twin drift.** If a facet such as `connected_concepts` fails across all twins while the weave only changed `connected_articles`, sync that field with `sync_facet_fields_one.py <concept> <field>` (or copy the exact English line) instead of hand-editing twins or reverting the weave.
+- **A weave's closing limitation must not restate its earlier counts.** `check-concept-prose.py` flags 80% overlap even within one paragraph, so `Five document types and three frameworks bound the benchmark` fails beside the same counts earlier in the weave. Rewrite the limitation around the missing evidence or consequence instead of repeating the sample, design or test statistics.
+- **Check every weave actually landed** by diffing the concept pages, and check the pages the batch did not touch are untouched.
 - **If the user challenges the volume of weaves, audit every pair from the day's commits, not only the
   latest batch.** Run the read-only keep/remove audit and the cleanup procedure in `paper-batch-ingestion`
   ("Auditing and pruning a batch that was over-woven"); restore only pages with no resource edits, rebuild
@@ -138,6 +149,21 @@ for k in education students learner classroom teacher curriculum learning teachi
 
   Timestamp replacement removes numeral fragments like `05` and `12` from the old value; excluding
   `updated:` lines is what stops that reading as lost content.
+
+## Wave semantics and safe chaining
+
+- **`weave_w<n>.json` is keyed by article slug, and each item's concept key is `slug`, not `concept`.** The
+  file is an object mapping each article slug to a list of `{slug, anchor, missing, text}` objects. A
+  top-level list, or an item keyed `concept`, makes `screen_wave.py` raise `KeyError: 'slug'` before it
+  writes `candidates_full_w<n>.json`; the following `apply_screen.py` then fails on the missing
+  candidates file. Check the shape in a small Python file before calling the screen: every value is a
+  list and every item has `slug`, `anchor`, `missing`, `text`.
+- **Chain `screen_wave.py`, `apply_screen.py`, `update_weaves_wave.py` and `remove_backlog_wave.py` with
+  `&&`, never `;`.** If the screen fails, `screen_apply_w<n>/` is empty; `apply_screen.py` on an empty
+  directory prints `screens: 0` and exits 0, and a later `remove_backlog_wave.py` then removes ten
+  backlog entries that were never woven. Re-running the remover after recovery removes the next ten.
+  Remove backlog entries only after the weave update has printed ten replacements, and verify the
+  backlog count before committing.
 
 ## The concept-screen record format is literal
 

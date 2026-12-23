@@ -28,8 +28,10 @@ to know which one you are editing.
 
 - **Markdown body sections** — `## Connected Concepts` / `## Connected Articles` written in the
   body on legacy concept pages; their headings ARE in `rendered.headings`. Since the 2026-11-19
-  migration the lists come from frontmatter `connected_concepts` / `connected_articles` and render
-  through `ConnectedList`; a new body section alongside the frontmatter renders a second copy.
+  migration the same lists come from frontmatter `connected_concepts` / `connected_articles` and
+  render through `ConnectedList`; a body heading beside the facet renders a second section with the
+  same id. Removing such duplicates is a sweep over English and translated twins — see
+  `connected-list-facet-migration`.
 - **`ConnectedList`** — Connected FAQs and Connected Resources; renders `<section id={id}><h2>{heading}</h2>`.
 - **`ConnectedVideos`** — `<section id="connected-videos"><h2>Connected Videos</h2>`; from `src/data/videos.ts`.
 - **`ConnectedPodcasts`** — `<section id="connected-podcasts">`, one embedded `AudioPlayer` per episode.
@@ -88,6 +90,10 @@ byte offsets increase in that same order; and `<audio` appears inside the podcas
 that looks right is not evidence — the built HTML is.
 
 ## Pitfalls
+
+- **A body `## Connected Concepts` beside the `connected_concepts` facet renders twice** — both
+  `<h2 id="connected-concepts">` — and doubles the TOC entry. Delete the body section; keep the facet.
+  Same for Connected Articles and the translated headings.
 
 - **The markdown body's `## Connected …` headings ARE in `rendered.headings`.** Pushing a duplicate entry for
   one of those double-lists it. Only component sections get a manual push.

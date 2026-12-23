@@ -55,6 +55,10 @@ that names it.
 - **`seconds` must equal the live duration** to the second, or the same drift check fails.
 - **The pairing is bidirectional.** A video naming `concepts: ['x']` obliges `x`'s page to name the
   video, and a page naming a video the registry does not know fails. Add both sides in one edit.
+- **Disconnecting a video is the same two-sided edit in reverse.** Drop the video slug from the page's
+  `connected_videos` and remove the page from the registry entry's `concepts`/`faqs`/`resources`
+  arrays, then run `check-videos.py --offline`. Locale twins are ignored for `connected_videos`; do
+  not edit them unless the user explicitly asks for translated media wiring.
 - **Update only the ENGLISH page's `connected_videos`; leave locale twins alone.** `check-videos.py`
   checks only `content/en`, and parity ignores `connected_videos`; some translated twins carry an
   older copied facet from earlier translation waves, so do not extend them for a new video. The

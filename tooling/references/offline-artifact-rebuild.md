@@ -56,10 +56,13 @@ single-pass path if a difference ever needs isolating.
   must be empty. A Python `re` over the whole file with `\s+` matches the newline before every
   ordinary heading and reports thousands of false positives — the equivalent grep is line-based for
   exactly this reason.
-- **Connected-section counts against the source, never a remembered number** —
-  `#### Connected Articles` in the export must equal `grep -l '^## Connected Articles' content/en/concepts/*.md | wc -l`.
-  `#### Connected Concepts` covers concept pages AND resource pages, so the two counts are different
-  populations and a gap between them is expected.
+- **Connected-section counts against the source, never a remembered number** — the sections render
+  from frontmatter since the 2026-11-19 migration, so count the populated facets, not body headings:
+  `#### Connected Articles` in the export must equal
+  `grep -l '^connected_articles: \[[^]]' content/en/concepts/*.md | wc -l`.
+  `#### Connected Concepts` covers concept pages AND resource pages
+  (`grep -l '^connected_concepts: \[[^]]' content/en/concepts/*.md content/en/resources/*.md | wc -l`),
+  so the two counts are different populations and a gap between them is expected.
 - **EPUB members parse** — `zipfile` to extract into a fresh unique directory, then
   `xml.etree.ElementTree.parse()` over every `.xhtml`/`.opf`/`.ncx`. `xmllint` is not installed, and a
   sweep with it reports every member as malformed.
