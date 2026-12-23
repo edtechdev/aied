@@ -7,7 +7,7 @@
 > **Scope of this file:** it lists work in progress only — articles whose full text is still being sought, and pages waiting on a source before their practice and limitations sections can be written. Candidates appear here only while they are being pursued, and no outcome is recorded; items judged unsuitable for the knowledge base are tracked outside this repository.
 
 **Last updated:** 2026-12-23
-**Total backlog:** 0 articles awaiting a full text · 4 candidates ranked for a later run · 52 truncated source texts awaiting PDFs · 19 pages awaiting a full text before their practice and limitations sections can be written
+**Total backlog:** 0 articles awaiting a full text · 10 candidates ranked for a later run · 52 truncated source texts awaiting PDFs · 19 pages awaiting a full text before their practice and limitations sections can be written
 
 ## Backlog cleared — 2026-12-23
 
@@ -30,6 +30,17 @@ was either supplied as a PDF and ingested, or logged in the local-only declined-
 The two sections after this note are **not** an article backlog: they track pages already in the
 knowledge base whose saved source text is truncated or missing, and they stay because those
 pages still need a PDF supplied. They are left intact rather than being declined.
+
+## Ranked for a later run — 2026-12-23 (daily scan)
+
+In-scope candidates from the 2026-12-20..23 prefetch ranked worth ingesting but beyond the six-article cap; full texts are retrievable and open access.
+
+- [Three faces of student engagement in AI-assisted environments: the associations of behavioral, emotional, and cognitive effort with perceived durable learning outcomes through academic motivation](https://doi.org/10.3389/fpsyg.2026.1988576) — DOI: 10.3389/fpsyg.2026.1988576
+- [Toward Responsible Generative Artificial Intelligence in Higher Education: A Systemic Governance Artifact](https://doi.org/10.3390/educsci0004505260) — DOI: 10.3390/educsci0004505260
+- [Integrating Generative AI in higher education: a case study of institutional transformation at Southern Cross University](https://doi.org/10.1080/2331186x.2026.2780389) — DOI: 10.1080/2331186x.2026.2780389
+- [Safe, Age-Appropriate GenAI from the Perspectives of Platforms, Parents, and Children](https://arxiv.org/abs/2612.36039) — arXiv:2612.36039
+- [From Claims to Evidence: Auditing the Reliability of LLM-as-a-Judge Evaluation](https://arxiv.org/abs/2612.34021) — arXiv:2612.34021
+- [KMAP-E: A Knowledge-Graph Controlled LLM Peer Learning System with Evidence Traces](https://arxiv.org/abs/2612.34283) — arXiv:2612.34283
 
 ## Ranked for a later run — 2026-12-21 (daily scan)
 
