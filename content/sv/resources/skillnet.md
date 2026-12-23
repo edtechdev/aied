@@ -1,7 +1,7 @@
 ---
 title: "SkillNet"
 created: "2026-12-04T10:43:15-05:00"
-updated: "2026-12-04T10:43:15-05:00"
+updated: "2026-12-23T04:28:27-05:00"
 type: resource
 summary: "Kursbyggare med öppen källkod för egen drift som förvandlar ett ämne eller uppladdade dokument till lektioner, övningar, en källförankrad handledare och gränssnitt som genereras i stunden med OpenUI."
 url: https://skillnet.es/
@@ -19,7 +19,7 @@ confidence: high
 connected_concepts: [adaptive-learning, generative-ai, personalized-learning, open-source]
 contributors: [editor]
 translation_of: resources/skillnet
-source_updated: "2026-12-16T14:34:11-05:00"
+source_updated: "2026-12-23T04:28:27-05:00"
 translation_note: "Automatisk maskinöversättning av denna engelska sida, ännu inte granskad av en modersmålstalare."
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
@@ -43,10 +43,3 @@ Den utmärkande delen är gränssnittet. SkillNet sammanställer varje lärandeu
 ## Anteckningar och förbehåll
 
 Egen drift är åtkomstmodellen: programvaran är gratis, men modellinferensen betalar du själv för, via en OpenAI-kompatibel leverantör eller en lokal modell. OpenUI ligger på ett 0.2.x-API som dess egna integratörer förväntar sig ska gå sönder, vilket är skälet till att SkillNet låser exakta versioner och håller ett driftstest. Att det reaktiva lagret är avstängt är en verklig gräns för [[personalized-learning|personalisering]]: systemet kan ändra vilket gränssnitt en student ser, inte låta dem agera genom det och föra tillbaka det. Webbplatsens egen formulering är att det fortfarande är dyrt och långsamt att generera interaktiva upplevelser väl, och att de tidigaste exemplen är demonstrationer snarare än en allmän förmåga.
-
-## Anslutna begrepp
-
-- [[generative-ai|Generativ AI]]
-- [[adaptive-learning|Adaptivt lärande]]
-- [[personalized-learning|Personalisering]]
-- [[open-source|Öppen källkod]]

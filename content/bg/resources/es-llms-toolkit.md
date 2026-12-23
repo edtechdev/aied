@@ -17,9 +17,9 @@ audience: [researchers, educational technology developers, instructional designe
 level: [middle school]
 connected_concepts: [intelligent-tutoring, llm, agentic-ai, knowledge-tracing, assessment, explainable-ai]
 created: "2026-11-28T18:30:00-05:00"
-updated: "2026-12-09T22:45:00-05:00"
+updated: "2026-12-23T04:28:27-05:00"
 translation_of: resources/es-llms-toolkit
-source_updated: "2026-12-16T14:34:11-05:00"
+source_updated: "2026-12-23T04:28:27-05:00"
 translation_note: "Автоматичен машинен превод на тази английска страница, който още не е проверен от носител на езика."
 contributors: [editor]
 ai_assist:
@@ -44,7 +44,3 @@ ai_assist:
 ## Бележки и уточнения
 
 Пакетът е изследователски прототип, не интеграция с LMS и не хоствана услуга за обучение с преподавател. Пускането му изисква Python и, за LLM съдията и рендиращия компонент, API ключове на доставчик; лицензът MIT покрива кода, не използването на модели. Sandbox-ът и данните за оценка са собствено издание на авторите, а хранилището нямаше тагнати издания и имаше две звезди при проверка на 27 ноември 2026 г., така че го третирайте като ранен пакет за възпроизводимост, не като поддържан продукт. Benchmark-ът и рубриките кодират педагогическите правила на тази статия; използването им за оценка на друг тьютор предполага, че тези правила са правилният стандарт, което е точно въпросът, който отделна оценка трябва да провери.
-
-## Свързани понятия
-
-[[intelligent-tutoring]], [[llm]], [[agentic-ai|агентен AI]], [[knowledge-tracing]], [[assessment]], [[explainable-ai]]

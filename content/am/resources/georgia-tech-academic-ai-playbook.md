@@ -21,9 +21,9 @@ connected_resources: [teaching-ai, pedagogical-promptbook, ai-infused-assignment
 connected_concepts: [ai-literacy, critical-ai-literacy, learning-design, curriculum-design, process-oriented-assessment, assessment, authentic-assessment, academic-integrity, ai-detection, ai-use-disclosure, framing-ai-use-for-students, educational-policy-ai, educational-development, intelligent-tutoring, generative-ai, llm, agentic-ai, student-ai-interaction, privacy, scaffolding, metacognition, feedback, higher-ed]
 title: "የGT አካዳሚክ AI መመሪያ"
 summary: "ከGeorgia Tech የቀረበ በነፃ የሚገኝ ስብስብ፤ 67 የኮርስ ተነሳሽነቶችን በማስቀመጥ መምህራን AIን እንዴት እንደተጠቀሙበት፣ ስለ AI እንዴት እንደሚያስተምሩና ለAI ምላሽ ትምህርትን እንዴት እንደቀየሩ ያሳያል፤ በመጨረሻም በአራት ጭብጦች የተደራጁ 20 የተዋሃዱ ትምህርቶች ይከተላሉ።"
-updated: "2026-12-16T20:43:54-05:00"
+updated: "2026-12-23T04:28:27-05:00"
 translation_of: "resources/georgia-tech-academic-ai-playbook"
-source_updated: "2026-12-16T14:34:11-05:00"
+source_updated: "2026-12-23T04:28:27-05:00"
 translation_note: "ይህ ገጽ ከእንግሊዝኛው ገጽ በማሽን የተተረጎመ ነው፤ በአፍ መፍቻ ተናጋሪዎች እስካሁን አልተገመገመም።"
 contributors: [editor]
 ai_assist:
@@ -52,29 +52,3 @@ ai_assist:
 መምህራን የራሳቸውን እቅድ ከመንደፋቸው በፊት በቅርብ ምሳሌ ለማግኘት መመሪያውን በዲሲፕሊን ወይም በኮርስ አውድ መፈለግ ይችላሉ፤ ሦስቱ የክፍል ስያሜዎችም አንድ play ስለ AI መጠቀም፣ ስለ AI ማስተማር፣ ወይም ለAI መገኘት ምላሽ መስጠት እንደሆነ ለማየት ያቀላሉ። ምዕራፎቹ ለ[[learning-design|ኮርስ ንድፍ]]፣ ለ[[ai-literacy|የAI ንባብ ችሎታ]] እና ለ[[process-oriented-assessment|በሂደት ላይ የተመሠረተ ግምገማ]] ተጨባጭ ምርጫዎችን ያሳያሉ፤ የትምህርቶቹ ምዕራፍ ደግሞ ለአስተማሪዎች አልማዞችና ለክፍል መሪዎች አጭር ማጠቃለያ ነው።
 
 ስብስቡ ከአንድ ተቋም የመጣ ገላጭ የባለሙያዎች ሪፖርት ነው፤ በውስጣዊ የጥሪ ማስገቢያ የተመረጠ (139 የመጀመሪያ ማስገቢያዎች እና 38 በኋላ የቀረቡ ሃሳቦች)፤ የተቆጣጠሩ የውጤት ጥናቶች ስብስብ አይደለም። ውጤቶቹ በአብዛኛው የመምህራን የራሳቸው ትረካዎች ናቸው፣ ከመሣሪያ ጋር የተያያዙ ዝርዝሮች ይቀየራሉ፣ የተዋሃዱት ትምህርቶችም የአዘጋጆቹ ትርጓሜ ከራሳቸው የመረጡት የክፍል ምሳሌዎች ናቸው።
-
-## የተያያዙ ፅንሰ-ሐሳቦች
-
-- [[ai-literacy]]
-- [[critical-ai-literacy]]
-- [[learning-design]]
-- [[curriculum-design]]
-- [[process-oriented-assessment]]
-- [[assessment]]
-- [[authentic-assessment]]
-- [[academic-integrity]]
-- [[ai-detection]]
-- [[ai-use-disclosure]]
-- [[framing-ai-use-for-students]]
-- [[educational-policy-ai]]
-- [[educational-development]]
-- [[intelligent-tutoring]]
-- [[generative-ai]]
-- [[llm]]
-- [[agentic-ai]]
-- [[student-ai-interaction]]
-- [[privacy]]
-- [[scaffolding]]
-- [[metacognition]]
-- [[feedback]]
-- [[higher-ed]]

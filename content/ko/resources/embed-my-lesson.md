@@ -1,7 +1,7 @@
 ---
 title: "EmbedMy Lesson"
 created: "2026-12-13T14:40:00-05:00"
-updated: "2026-12-13T14:40:00-05:00"
+updated: "2026-12-23T04:28:27-05:00"
 type: resource
 summary: "ChatGPT, Claude, Grok을 위한 오픈소스 앱 겸 커넥터로, 설명한 수업을 55가지 콘텐츠 유형 가운데 하나인 재생 가능한 H5P 활동으로 바꿔 채팅 응답 안에 담고 Moodle이나 WordPress용 .h5p 파일을 돌려줍니다."
 url: https://embed-my.org/
@@ -20,7 +20,7 @@ level: [k 12, higher ed]
 confidence: high
 translation_of: resources/embed-my-lesson
 translation_note: "영어 페이지의 자동 번역이며, 아직 원어민의 검수를 받지 않았습니다."
-source_updated: "2026-12-13T09:17:40-05:00"
+source_updated: "2026-12-23T04:28:27-05:00"
 contributors: [editor]
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
@@ -51,10 +51,3 @@ H5P식 상호작용을 원하지만 서버도, 플러그인 설치도, 배워야
 ## 참고사항과 유의점
 
 무료이고 MIT 라이선스이며 계정이 필요 없습니다. 사이트는 파일이 기기에 남고 서버는 아무것도 보관하지 않는다고 밝히며 자세한 내용은 개인정보 보호 페이지에 있습니다. 효율성 주장 — 활동의 약 70%를 브라우저 빌드가 작성하며, 같은 수업을 그대로 요청했을 때의 5,680 토큰에 비해 1,730 토큰이 든다 — 은 프로젝트 자체의 [[llm|모델]] 출력 측정으로, 벤치마크보다 방향으로 유용합니다. 생성된 질문은 채팅의 것이므로 모든 활동은 학습자가 만나기 전에 확인해야 합니다. 패키지는 현재 H5P 라이브러리로 만들어지며 Moodle 4.5.11, 5.0.7, 5.1.4 이상 또는 WordPress H5P 플러그인 1.17 이상이 필요합니다. 이 사이트는 H5P Group과 제휴하지 않았습니다.
-
-## 연결된 개념
-
-- [[formative-assessment]]
-- [[learning-design]]
-- [[generative-ai]]
-- [[llm]]

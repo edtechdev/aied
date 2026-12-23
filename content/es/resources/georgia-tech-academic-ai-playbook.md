@@ -21,9 +21,9 @@ connected_resources: [teaching-ai, pedagogical-promptbook, ai-infused-assignment
 connected_concepts: [ai-literacy, critical-ai-literacy, learning-design, curriculum-design, process-oriented-assessment, assessment, authentic-assessment, academic-integrity, ai-detection, ai-use-disclosure, framing-ai-use-for-students, educational-policy-ai, educational-development, intelligent-tutoring, generative-ai, llm, agentic-ai, student-ai-interaction, privacy, scaffolding, metacognition, feedback, higher-ed]
 title: "GT Academic AI Playbook"
 summary: "Colección de acceso abierto de 67 iniciativas de cursos de Georgia Tech que documenta cómo el profesorado usó la IA, enseñó sobre IA y rediseñó la enseñanza en respuesta a la IA, seguida de 20 lecciones sintetizadas en cuatro temas."
-updated: "2026-12-16T20:43:54-05:00"
+updated: "2026-12-23T04:28:27-05:00"
 translation_of: "resources/georgia-tech-academic-ai-playbook"
-source_updated: "2026-12-16T14:34:11-05:00"
+source_updated: "2026-12-23T04:28:27-05:00"
 translation_note: "Esta es una traducción automática de la página en inglés y todavía no ha sido revisada por una persona hablante nativa."
 contributors: [editor]
 ai_assist:
@@ -52,29 +52,3 @@ Para la evaluación y las políticas, las lecciones recomiendan evidencia del pr
 El profesorado puede buscar en el playbook por disciplina o contexto de curso para encontrar un ejemplo cercano antes de diseñar su propia versión, y las tres etiquetas de sección permiten ver rápidamente si una play trata de usar IA, enseñar sobre IA o responder a la presencia de la IA. Los capítulos modelan elecciones concretas de [[learning-design|diseño de cursos]] para la [[ai-literacy|alfabetización en IA]] y la [[process-oriented-assessment|evaluación orientada al proceso]], y el capítulo de lecciones es un breve informe para desarrolladores de profesorado y responsables de departamento.
 
 La colección es un informe descriptivo de profesionales de una sola institución, seleccionado mediante una convocatoria interna (139 propuestas iniciales más 38 propuestas posteriores), no un conjunto de estudios controlados de resultados. Los resultados son sobre todo relatos de los propios docentes, los detalles específicos de herramientas envejecerán, y las lecciones sintetizadas son la interpretación de los editores sobre un conjunto autoseleccionado de ejemplos de aula.
-
-## Conceptos conectados
-
-- [[ai-literacy]]
-- [[critical-ai-literacy]]
-- [[learning-design]]
-- [[curriculum-design]]
-- [[process-oriented-assessment]]
-- [[assessment]]
-- [[authentic-assessment]]
-- [[academic-integrity]]
-- [[ai-detection]]
-- [[ai-use-disclosure]]
-- [[framing-ai-use-for-students]]
-- [[educational-policy-ai]]
-- [[educational-development]]
-- [[intelligent-tutoring]]
-- [[generative-ai]]
-- [[llm]]
-- [[agentic-ai]]
-- [[student-ai-interaction]]
-- [[privacy]]
-- [[scaffolding]]
-- [[metacognition]]
-- [[feedback]]
-- [[higher-ed]]

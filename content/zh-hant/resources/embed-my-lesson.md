@@ -1,7 +1,7 @@
 ---
 title: "EmbedMy Lesson"
 created: "2026-12-13T15:00:00-05:00"
-updated: "2026-12-19T13:30:44-05:00"
+updated: "2026-12-23T04:28:27-05:00"
 type: resource
 summary: "一款開源應用程式與 ChatGPT、Claude 和 Grok 的連接器，把描述出來的課程變成可直接在聊天回覆中播放的 H5P 活動——涵蓋 55 種內容類型中的任一種——並交回一個 .h5p 檔案，供 Moodle 或 WordPress 使用。"
 url: https://embed-my.org/
@@ -20,7 +20,7 @@ level: [k 12, higher ed]
 confidence: high
 translation_of: resources/embed-my-lesson
 translation_note: "此頁面為英文頁面的機器翻譯，尚未經母語者審閱。"
-source_updated: "2026-12-13T09:17:40-05:00"
+source_updated: "2026-12-23T04:28:27-05:00"
 contributors: [editor]
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1214
@@ -55,10 +55,3 @@ connected_concepts: [formative-assessment, learning-design, generative-ai, llm]
 ## 注意事項與限制
 
 它免費、以 MIT 授權發布、無需帳號；網站稱檔案留在裝置上、伺服器不保留任何內容，細節見其隱私頁面。效率方面的說法——一個活動約有 70% 由瀏覽器端建構寫出，1,730 個 token，而同樣一課直接提問需要 5,680 個——是專案自己對[[llm|模型]]輸出的測量，只宜當作方向，不宜當作基準。產生的題目出自聊天，因此每個活動都需要在學習者接觸之前核查。套件以目前的 H5P 函式庫建構，需要 Moodle 4.5.11、5.0.7、5.1.4 或更新版本，或 WordPress 的 H5P 外掛 1.17 或更新版本。本站與 H5P Group 無隸屬關係。
-
-## 相關概念
-
-- [[formative-assessment]]
-- [[learning-design]]
-- [[generative-ai]]
-- [[llm]]

@@ -1,7 +1,7 @@
 ---
 title: "AI-Ready Learning Pathways"
 created: "2026-12-16T08:25:18-05:00"
-updated: "2026-12-16T08:25:18-05:00"
+updated: "2026-12-23T04:28:27-05:00"
 type: resource
 summary: "Digital Promise's free K-12 program pairing eight AI Interaction Routines for planning student-AI interactions with an educator toolkit for embedding AI literacy and industry-aligned credentials into existing courses."
 url: https://digitalpromise.org/programs/ai-ready-learning-pathways/
@@ -55,16 +55,3 @@ K-12 teachers, instructional coaches, and curriculum leaders who want a repeatab
 ## Notes and caveats
 
 The program does not report a study of learning outcomes. The routines are design scaffolds, and claims about credential benefits and career pathways are Digital Promise's program framing rather than independent findings. Schools should verify that a credential is recognized by local employers and fits graduation requirements, and review data and privacy terms before adopting a vendor platform. The program describes its tools as free, but states no open license, so reuse beyond the toolkit should be checked.
-
-## Connected Concepts
-
-- [[ai-literacy]]
-- [[pedagogical-patterns]]
-- [[secondary-education]]
-- [[k-12]]
-- [[curriculum-design]]
-- [[scaffolding]]
-- [[metacognition]]
-- [[authentic-assessment]]
-- [[career-development-and-readiness]]
-- [[formative-assessment]]

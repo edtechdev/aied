@@ -17,9 +17,9 @@ audience: [instructors, instructional designers, educational technology develope
 level: [higher ed]
 connected_concepts: [adaptive-learning, knowledge-graph, assessment, personalized-learning, learning-analytics, curriculum-design, intelligent-tutoring]
 created: "2026-11-28T18:30:00-05:00"
-updated: "2026-12-19T13:30:44-05:00"
+updated: "2026-12-23T04:28:27-05:00"
 translation_of: resources/knowledge-spaces
-source_updated: "2026-12-16T03:20:22-05:00"
+source_updated: "2026-12-23T04:28:27-05:00"
 translation_note: "本页是英文页面的机器翻译，尚未经母语者审校。"
 contributors: [editor]
 ai_assist:
@@ -48,7 +48,3 @@ ai_assist:
 ## 备注与注意事项
 
 该仓库采用 MIT 许可，可自由克隆，但它不是独立工具：它需要 Claude Code CLI 和 Python 3.9 或更高版本，而使用这些 skill 会消耗 Anthropic 模型的用量，所以软件免费，推理不免费。在提出先修关系时，Claude 充当领域专家，而校验 skill 只检查内部的数学与教育性质，不检查这些关系对某一具体课程是否正确；教师仍需审阅图谱。该项目还很年轻——三次提交、没有发布版本，2026-11-27 查看时为 35 个星标和 5 个复刻——其贡献说明把针对真实学生数据的实证验证和 LMS 集成列为仍待完成的工作。
-
-## 关联概念
-
-[[adaptive-learning|自适应学习]]、[[knowledge-graph|知识图谱]]、[[assessment|评估]]、[[personalized-learning|个性化学习]]、[[learning-analytics|学习分析]]、[[curriculum-design|课程设计]]、[[intelligent-tutoring|智能辅导]]

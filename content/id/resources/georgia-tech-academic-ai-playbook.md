@@ -21,9 +21,9 @@ connected_resources: [teaching-ai, pedagogical-promptbook, ai-infused-assignment
 connected_concepts: [ai-literacy, critical-ai-literacy, learning-design, curriculum-design, process-oriented-assessment, assessment, authentic-assessment, academic-integrity, ai-detection, ai-use-disclosure, framing-ai-use-for-students, educational-policy-ai, educational-development, intelligent-tutoring, generative-ai, llm, agentic-ai, student-ai-interaction, privacy, scaffolding, metacognition, feedback, higher-ed]
 title: "GT Academic AI Playbook"
 summary: "Kumpulan akses terbuka Georgia Tech yang mendokumentasikan 67 inisiatif kursus tentang bagaimana pengajar memakai AI, mengajar tentang AI, dan mendesain ulang pengajaran sebagai respons terhadap AI, lalu 20 pelajaran tersintesis dalam empat tema."
-updated: "2026-12-16T20:43:54-05:00"
+updated: "2026-12-23T04:28:27-05:00"
 translation_of: "resources/georgia-tech-academic-ai-playbook"
-source_updated: "2026-12-16T14:34:11-05:00"
+source_updated: "2026-12-23T04:28:27-05:00"
 translation_note: "Terjemahan mesin otomatis halaman berbahasa Inggris ini, yang belum ditinjau oleh penutur asli."
 contributors: [editor]
 ai_assist:
@@ -52,29 +52,3 @@ Untuk penilaian dan kebijakan, pelajaran-pelajaran itu merekomendasikan bukti da
 Pengajar dapat mencari di playbook berdasarkan disiplin atau konteks kursus untuk menemukan contoh yang mirip sebelum merancang versi mereka sendiri, dan tiga label bagian memudahkan untuk melihat apakah sebuah play berisi tentang penggunaan AI, pengajaran tentang AI, atau respons terhadap kehadiran AI. Bab-babnya memodelkan pilihan [[learning-design|desain kursus]] yang konkret untuk [[ai-literacy|literasi AI]] dan [[process-oriented-assessment|penilaian berorientasi proses]], dan bab pelajaran merupakan taklimat ringkas bagi pengembang dosen dan pemimpin departemen.
 
 Koleksi ini adalah laporan praktisi yang deskriptif dari satu institusi, dipilih melalui panggilan pengajuan internal (139 pengajuan awal ditambah 38 proposal belakangan), bukan sekumpulan studi hasil yang terkendali. Hasilnya sebagian besar merupakan catatan pengajar sendiri, detail yang khas alat akan menua, dan pelajaran yang disintesiskan adalah interpretasi editor atas kumpulan contoh kelas yang terpilih sendiri.
-
-## Konsep terkait
-
-- [[ai-literacy]]
-- [[critical-ai-literacy]]
-- [[learning-design]]
-- [[curriculum-design]]
-- [[process-oriented-assessment]]
-- [[assessment]]
-- [[authentic-assessment]]
-- [[academic-integrity]]
-- [[ai-detection]]
-- [[ai-use-disclosure]]
-- [[framing-ai-use-for-students]]
-- [[educational-policy-ai]]
-- [[educational-development]]
-- [[intelligent-tutoring]]
-- [[generative-ai]]
-- [[llm]]
-- [[agentic-ai]]
-- [[student-ai-interaction]]
-- [[privacy]]
-- [[scaffolding]]
-- [[metacognition]]
-- [[feedback]]
-- [[higher-ed]]

@@ -21,9 +21,9 @@ connected_resources: [pedagogical-promptbook, ai-infused-assignment-playbook]
 connected_concepts: [ai-literacy, critical-ai-literacy, writing-education, teacher-education, higher-ed, curriculum-design, pedagogical-patterns, academic-integrity, generative-ai, assessment, professional-training]
 title: "Teaching AI: Syllabi, Pedagogy, and Best Practices in Higher Education"
 summary: "Open-accessbundel van 50 hoofdstukken over AI-vakken in het hoger onderwijs, met vakbeschrijvingen, didactiek, ethiek- en integriteitsbeleid, opdrachten, toetsing, weekbeschrijvingen, best practices en toekomstplannen voor AI-geletterdheid, schrijven, lerarenopleiding en vakspecifieke praktijk."
-updated: "2026-12-16T20:49:36-05:00"
+updated: "2026-12-23T04:28:27-05:00"
 translation_of: "resources/teaching-ai"
-source_updated: "2026-12-16T10:58:00-05:00"
+source_updated: "2026-12-23T04:28:27-05:00"
 translation_note: "Automatische machinale vertaling van deze Engelse pagina, nog niet nagekeken door een moedertaalspreker."
 contributors: [editor]
 ai_assist:
@@ -52,17 +52,3 @@ Docenten in het hoger onderwijs, onderwijskundig ontwerpers, docentontwikkelaars
 ## Opmerkingen en kanttekeningen
 
 De bundel documenteert vakken die in face-to-face-, online- en blendedvorm op bachelor- en masterniveau zijn gegeven, grotendeels aan Amerikaanse instellingen. Vaktools en AI-beleid verouderen snel, dus lezers moeten nagaan of een tool nog bestaat en of lokaal beleid het beschreven gebruik toestaat. De CC BY-NC-licentie staat hergebruik en aanpassing toe voor niet-commerciële doeleinden met naamsvermelding.
-
-## Gerelateerde concepten
-
-- [[ai-literacy]]
-- [[critical-ai-literacy]]
-- [[writing-education]]
-- [[teacher-education]]
-- [[higher-ed]]
-- [[curriculum-design]]
-- [[pedagogical-patterns]]
-- [[academic-integrity]]
-- [[generative-ai]]
-- [[assessment]]
-- [[professional-training]]

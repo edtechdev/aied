@@ -21,9 +21,9 @@ connected_resources: [pedagogical-promptbook, ai-infused-assignment-playbook]
 connected_concepts: [ai-literacy, critical-ai-literacy, writing-education, teacher-education, higher-ed, curriculum-design, pedagogical-patterns, academic-integrity, generative-ai, assessment, professional-training]
 title: "AI शिकवणे: उच्च शिक्षणातील अभ्यासक्रम-सूची, अध्यापनशास्त्र आणि सर्वोत्तम पद्धती"
 summary: "EdTech Books चा मुक्त-प्रवेश संग्रह, ज्यात उच्च-शिक्षण AI अभ्यासक्रमांची 50 प्रकरणे अभ्यासक्रम-सूची, अध्यापनशास्त्र, नैतिकता व ईमानदारी धोरणे, असाइनमेंट, मूल्यांकन, साप्ताहिक रूपरेषा, सर्वोत्तम पद्धती व भविष्यातील योजना नोंदवतात, आणि AI साक्षरता, लेखन, शिक्षक-पूर्वतयारी व विषयवार सराव यांचा समावेश करतात."
-updated: "2026-12-16T20:49:36-05:00"
+updated: "2026-12-23T04:28:27-05:00"
 translation_of: "resources/teaching-ai"
-source_updated: "2026-12-16T10:58:00-05:00"
+source_updated: "2026-12-23T04:28:27-05:00"
 translation_note: "हे पान इंग्रजी पानाचे यांत्रिक भाषांतर आहे आणि मातृभाषिक वाचकांनी अद्याप तपासलेले नाही."
 contributors: [editor]
 ai_assist:
@@ -52,17 +52,3 @@ AI बद्दलच्या अमूर्त युक्तिवादा
 ## टिपा आणि सावधानता
 
 हा संग्रह बहुतेक अमेरिकेतील संस्थांमध्ये पदवीपूर्व व पदव्युत्तर स्तरांवर प्रत्यक्ष, ऑनलाइन व मिश्र स्वरूपांत शिकवलेल्या अभ्यासक्रमांचे दस्तऐवजीकरण करतो. अभ्यासक्रम-साधने व AI धोरणे लवकर जुनी होतात, त्यामुळे वाचकांनी साधन अजून अस्तित्वात आहे का आणि स्थानिक धोरण वर्णन केलेल्या वापरास परवानगी देते का हे तपासावे. CC BY-NC परवाना श्रेय देऊन व्यापारी-भिन्न (noncommercial) उद्देशांसाठी पुनर्वापर व अनुकूलनास परवानगी देतो.
-
-## जोडलेल्या संकल्पना
-
-- [[ai-literacy]]
-- [[critical-ai-literacy]]
-- [[writing-education]]
-- [[teacher-education]]
-- [[higher-ed]]
-- [[curriculum-design]]
-- [[pedagogical-patterns]]
-- [[academic-integrity]]
-- [[generative-ai]]
-- [[assessment]]
-- [[professional-training]]

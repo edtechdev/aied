@@ -21,9 +21,9 @@ connected_resources: [pedagogical-promptbook, ai-infused-assignment-playbook]
 connected_concepts: [ai-literacy, critical-ai-literacy, writing-education, teacher-education, higher-ed, curriculum-design, pedagogical-patterns, academic-integrity, generative-ai, assessment, professional-training]
 title: "تعليم الذكاء الاصطناعي: المناهج الدراسية والبيداغوجيا وأفضل الممارسات في التعليم العالي"
 summary: "مجموعة تحريرية مفتوحة الوصول من 50 فصلًا عن مقررات الذكاء الاصطناعي في التعليم العالي، توثّق مناهج المقررات وبيداغوجياها وسياسات الأخلاقيات والنزاهة وواجباتها وتقييمها ومخططاتها الأسبوعية وأفضل ممارساتها وخططها المستقبلية عبر محو أمية الذكاء الاصطناعي والكتابة وإعداد المعلمين والممارسة التخصصية."
-updated: "2026-12-16T20:43:54-05:00"
+updated: "2026-12-23T04:28:27-05:00"
 translation_of: "resources/teaching-ai"
-source_updated: "2026-12-16T10:58:00-05:00"
+source_updated: "2026-12-23T04:28:27-05:00"
 translation_note: "ترجمة آلية للصفحة الإنجليزية، لم يراجعها بعد متحدث أصلي."
 contributors: [editor]
 ai_assist:
@@ -52,17 +52,3 @@ ai_assist:
 ## ملاحظات وتحفظات
 
 توثّق المجموعة مقررات دُرّست بصيغ حضورية وعلى الإنترنت ومختلطة في المستويين الجامعي والدراسات العليا، وفي مؤسسات أمريكية في معظمها. وأدوات المقررات وسياسات الذكاء الاصطناعي تتقادم سريعًا، لذا ينبغي للقراء التحقق من أن أداة ما لا تزال موجودة وأن سياسة محلية تسمح بالاستخدام الموصوف. وترخيص CC BY-NC يسمح بإعادة الاستخدام والتكييف لأغراض غير تجارية مع الإسناد.
-
-## المفاهيم المرتبطة
-
-- [[ai-literacy]]
-- [[critical-ai-literacy]]
-- [[writing-education]]
-- [[teacher-education]]
-- [[higher-ed]]
-- [[curriculum-design]]
-- [[pedagogical-patterns]]
-- [[academic-integrity]]
-- [[generative-ai]]
-- [[assessment]]
-- [[professional-training]]

@@ -21,9 +21,9 @@ connected_resources: [teaching-ai, pedagogical-promptbook, ai-infused-assignment
 connected_concepts: [ai-literacy, critical-ai-literacy, learning-design, curriculum-design, process-oriented-assessment, assessment, authentic-assessment, academic-integrity, ai-detection, ai-use-disclosure, framing-ai-use-for-students, educational-policy-ai, educational-development, intelligent-tutoring, generative-ai, llm, agentic-ai, student-ai-interaction, privacy, scaffolding, metacognition, feedback, higher-ed]
 title: "GT Academic AI Playbook"
 summary: "Zbornik otvorenog pristupa Georgia Techa koji dokumentira 67 kolegijskih inicijativa: kako su nastavnici koristili AI, poučavali o AI-ju i preoblikovali poučavanje kao odgovor na AI, te 20 sintetiziranih lekcija u četiri teme."
-updated: "2026-12-16T20:43:54-05:00"
+updated: "2026-12-23T04:28:27-05:00"
 translation_of: "resources/georgia-tech-academic-ai-playbook"
-source_updated: "2026-12-16T14:34:11-05:00"
+source_updated: "2026-12-23T04:28:27-05:00"
 translation_note: "Automatski strojni prijevod ove engleske stranice, koji još nije pregledao izvorni govornik."
 contributors: [editor]
 ai_assist:
@@ -52,29 +52,3 @@ Za ocjenjivanje i politike lekcije preporučuju dokaze iz procesa, a ne samo iz 
 Nastavnici mogu pretraživati playbook po disciplini ili kontekstu kolegija kako bi pronašli blizak primjer prije osmišljavanja vlastite inačice, a tri oznake dijelova omogućuju lako prepoznavanje govori li neki play o korištenju AI-ja, poučavanju o AI-ju ili odgovoru na prisutnost AI-ja. Poglavlja modeliraju konkretne odabire [[learning-design|oblikovanja kolegija]] za [[ai-literacy|pismenost o umjetnoj inteligenciji]] i [[process-oriented-assessment|ocjenjivanje usmjereno na proces]], a poglavlje s lekcijama kratki je brief za edukatore nastavnika i voditelje odjela.
 
 Zbornik je deskriptivno izvještavanje praktičara s jedne ustanove, odabrano internim pozivom za radove (139 prvotnih prijava plus 38 naknadnih prijedloga), a ne skup kontroliranih studija ishoda. Rezultati su uglavnom vlastiti izvještaji nastavnika, pojedinosti vezane uz alate s vremenom će zastarjeti, a sintetizirane lekcije interpretacija su urednika samoodabranog skupa primjera iz nastave.
-
-## Povezani pojmovi
-
-- [[ai-literacy]]
-- [[critical-ai-literacy]]
-- [[learning-design]]
-- [[curriculum-design]]
-- [[process-oriented-assessment]]
-- [[assessment]]
-- [[authentic-assessment]]
-- [[academic-integrity]]
-- [[ai-detection]]
-- [[ai-use-disclosure]]
-- [[framing-ai-use-for-students]]
-- [[educational-policy-ai]]
-- [[educational-development]]
-- [[intelligent-tutoring]]
-- [[generative-ai]]
-- [[llm]]
-- [[agentic-ai]]
-- [[student-ai-interaction]]
-- [[privacy]]
-- [[scaffolding]]
-- [[metacognition]]
-- [[feedback]]
-- [[higher-ed]]

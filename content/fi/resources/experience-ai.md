@@ -1,7 +1,7 @@
 ---
 title: "Experience AI"
 created: "2026-12-13T14:30:00-05:00"
-updated: "2026-12-13T14:30:00-05:00"
+updated: "2026-12-23T04:28:27-05:00"
 type: resource
 summary: "Ilmaisia luokkahuonevalmiita tekoäly- ja koneoppimistunteja 8–16-vuotiaille Raspberry Pi Foundationilta ja Google DeepMindilta: tuntisuunnitelmat, diaesitykset, työarkit, videot, arvioinnit ja sanastot, ladattavissa ilmaisella tilillä."
 url: https://experience-ai.org/
@@ -17,7 +17,7 @@ level: [k 12]
 confidence: high
 translation_of: resources/experience-ai
 translation_note: "Tämän englanninkielisen sivun automaattinen konekäännös, jota ei ole vielä tarkastanut äidinkielinen puhuja."
-source_updated: "2026-12-13T09:14:17-05:00"
+source_updated: "2026-12-23T04:28:27-05:00"
 contributors: [editor]
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
@@ -46,10 +46,3 @@ Toisen asteen opettajille ja kerhojen vetäjille ilman tekoälytaustaa sekä [[c
 ## Huomioita ja varauksia
 
 Lataaminen vaatii ilmaisen Raspberry Pi Foundation -tilin ja lyhyen lomakkeen siitä, miten resursseja käytetään, joten tämä on ilmainen tilillä eikä avoin lataus. Sivuston ehdot pidättävät immateriaalioikeudet sisältöönsä eivätkä ilmoita avointa lisenssiä, joten uudelleenkäyttö luokkaopetuksen ulkopuolella vaatii luvan. Ohjelman kattavuusluvut — kymmeniätuhansia kasvattajia, miljoonia oppijoita, yli 180 maata — ovat sen omaa vaikuttavuusraportointia. Materiaalissa on päivitysleimat, ja sivusto tarjoaa noin neljäkymmentä lokalisoitua versiota, joista osa on tehty paikallisten kumppanijärjestöjen kanssa.
-
-## Liittyvät käsitteet
-
-- [[ai-literacy]]
-- [[machine-learning]]
-- [[generative-ai]]
-- [[curriculum-design]]

@@ -1,9 +1,9 @@
 ---
 title: "Knowledge Spaces"
 created: "2026-12-02T21:30:00-05:00"
-updated: "2026-12-09T22:45:00-05:00"
+updated: "2026-12-23T04:28:27-05:00"
 translation_of: "resources/knowledge-spaces"
-source_updated: "2026-12-16T03:20:22-05:00"
+source_updated: "2026-12-23T04:28:27-05:00"
 translation_note: "Ini terjemahan mesin bagi halaman bahasa Inggeris, belum disemak oleh penutur asli."
 type: resource
 summary: "Suite percuma berlesen MIT yang mengandungi sepuluh Claude Code Agent Skill dan menukar bahan kursus menjadi graf pengetahuan Teori Ruang Pengetahuan, pentaksiran adaptif dan pelan pengajaran yang diperibadikan."
@@ -44,7 +44,3 @@ Pengajar yang ingin melihat struktur prasyarat di sebalik sesuatu kursus, [[stak
 ## Nota dan kaveat
 
 Repositori ini berlesen MIT dan percuma untuk diklon, tetapi ia bukan alat berdiri sendiri: ia memerlukan CLI Claude Code dan Python 3.9 atau lebih baharu, dan penggunaan kemahiran ini memakan penggunaan model Anthropic, jadi perisiannya percuma tetapi inferensnya tidak. Claude bertindak sebagai pakar domain apabila mencadangkan prasyarat, dan kemahiran pengesahan menyemak sifat matematik serta pendidikan dalaman, bukan sama ada hubungan itu betul bagi sesuatu kurikulum tertentu; seorang pengajar masih perlu menyemak graf itu. Projek ini masih muda — tiga komit, tiada keluaran, dan 35 bintang serta 5 fork apabila diperiksa pada 27 November 2026 — dan nota penyumbangannya sendiri menyenaraikan pengesahan empirikal terhadap data pelajar sebenar dan penyepaduan LMS sebagai kerja yang belum selesai.
-
-## Konsep berkaitan
-
-[[adaptive-learning]], [[knowledge-graph]], [[assessment]], [[personalized-learning]], [[learning-analytics]], [[curriculum-design]], [[intelligent-tutoring]]

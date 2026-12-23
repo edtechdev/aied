@@ -1,7 +1,7 @@
 ---
 title: "EmbedMy Lesson"
 created: "2026-12-13T14:40:00-05:00"
-updated: "2026-12-13T14:40:00-05:00"
+updated: "2026-12-23T04:28:27-05:00"
 type: resource
 summary: "Een opensource-app en -connector voor ChatGPT, Claude en Grok die een beschreven les omzet in een speelbare H5P-activiteit — elk van de 55 inhoudstypen — in het chatantwoord zelf, en een .h5p-bestand teruggeeft voor Moodle of WordPress."
 url: https://embed-my.org/
@@ -20,7 +20,7 @@ level: [k 12, higher ed]
 confidence: high
 translation_of: resources/embed-my-lesson
 translation_note: "Automatische machinale vertaling van deze Engelse pagina, nog niet nagekeken door een moedertaalspreker."
-source_updated: "2026-12-13T09:17:40-05:00"
+source_updated: "2026-12-23T04:28:27-05:00"
 contributors: [editor]
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
@@ -51,10 +51,3 @@ Docenten en onderwijsontwerpers die H5P-achtige interactiviteit willen zonder se
 ## Opmerkingen en kanttekeningen
 
 Het is gratis, MIT-gelicenseerd en vereist geen account; de site zegt dat bestanden op het apparaat blijven en de server niets bewaart, met details op de privacypagina. De efficiëntieclaim — dat ongeveer 70% van een activiteit door de browserbuild wordt geschreven, 1,730 tokens tegen 5,680 voor dezelfde les gewoon gevraagd — is de eigen meting van het project van [[llm|model]]-output, bruikbaar als richting, niet als benchmark. De gegenereerde vragen zijn van de chat, dus elke activiteit moet worden gecontroleerd voordat leerlingen haar tegenkomen. Pakketten worden met actuele H5P-bibliotheken gebouwd en vereisen Moodle 4.5.11, 5.0.7, 5.1.4 of later, of de WordPress H5P-plug-in 1.17 of later. De site is niet verbonden aan H5P Group.
-
-## Gerelateerde concepten
-
-- [[formative-assessment]]
-- [[learning-design]]
-- [[generative-ai]]
-- [[llm]]

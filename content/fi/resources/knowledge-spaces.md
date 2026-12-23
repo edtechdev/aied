@@ -16,9 +16,9 @@ audience: [instructors, instructional designers, educational technology develope
 level: [higher ed]
 connected_concepts: [adaptive-learning, knowledge-graph, assessment, personalized-learning, learning-analytics, curriculum-design, intelligent-tutoring]
 created: "2026-11-28T18:30:00-05:00"
-updated: "2026-12-09T22:45:00-05:00"
+updated: "2026-12-23T04:28:27-05:00"
 translation_of: resources/knowledge-spaces
-source_updated: "2026-12-16T03:20:22-05:00"
+source_updated: "2026-12-23T04:28:27-05:00"
 translation_note: "Tämän englanninkielisen sivun automaattinen konekäännös, jota ei ole vielä tarkastanut äidinkielinen puhuja."
 contributors: [editor]
 ai_assist:
@@ -43,7 +43,3 @@ Opettajille, jotka haluavat nähdä kurssin taustalla olevan esitietorakenteen, 
 ## Huomioita ja varauksia
 
 Repositorio on MIT-lisensoitu ja vapaasti kloonattavissa, mutta se ei ole itsenäinen työkalu: se vaatii Claude Code CLI:n ja Python 3.9:n tai uudemman, ja taitojen käyttö kuluttaa Anthropic-mallien käyttöä, joten ohjelmisto on ilmainen mutta inferenssi ei. Claude toimii alan asiantuntijana ehdottaessaan esitietoja, ja validointitaito tarkistaa sisäiset matemaattiset ja koulutukselliset ominaisuudet, ei sitä, ovatko nämä suhteet oikeita tietylle opetussuunnitelmalle; opettajan on silti tarkistettava graafi. Projekti on nuori – kolme committia, ei julkaisuja ja 35 tähteä ja 5 haarukkaa 27.11.2026 tarkistettuna – ja sen omat osallistumisohjeet listaavat empiirisen validoinnin oikealla opiskelijadatalla ja LMS-integraation työksi, joka on vielä tekemättä.
-
-## Liittyvät käsitteet
-
-[[adaptive-learning]], [[knowledge-graph]], [[assessment]], [[personalized-learning]], [[learning-analytics]], [[curriculum-design|opetussuunnitelman suunnittelu]], [[intelligent-tutoring]]

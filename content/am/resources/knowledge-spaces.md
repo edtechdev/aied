@@ -1,9 +1,9 @@
 ---
 title: "Knowledge Spaces"
 created: "2026-12-04T16:30:00-05:00"
-updated: "2026-12-04T16:30:00-05:00"
+updated: "2026-12-23T04:28:27-05:00"
 translation_of: "resources/knowledge-spaces"
-source_updated: "2026-12-16T03:20:22-05:00"
+source_updated: "2026-12-23T04:28:27-05:00"
 translation_note: "ይህ ገጽ ከእንግሊዝኛው ገጽ በማሽን የተተረጎመ ነው፤ በአፍ መፍቻ ተናጋሪዎች እስካሁን አልተገመገመም።"
 type: resource
 summary: "ነጻና በMIT ፈቃድ የተሰጠ፣ የትምህርት ክፍል ቁሳቁሶችን ወደ Knowledge Space Theory የእውቀት ግራፍ፣ መላመድ ግምገማዎችና ግላዊነት የተስተካከሉ የማስተማር እቅዶች የሚቀይር አሥር የClaude Code Agent Skills ስብስብ።"
@@ -44,7 +44,3 @@ connected_concepts: [adaptive-learning, knowledge-graph, assessment, personalize
 ## ማስታወሻዎችና ጥንቃቄዎች
 
 ማከማቻው በMIT ፈቃድ የተሰጠና በነጻ መቅዳት የሚቻል ነው፣ ነገር ግን ራሱን የቻለ መሣሪያ አይደለም፦ Claude Code CLIንና Python 3.9 ወይም ከዚያ በላይ ይፈልጋል፤ ስኪሎቹን መጠቀምም የAnthropic ሞዴል አጠቃቀምን ስለሚያስከፍል ሶፍትዌሩ ነጻ ሲሆን የማስተዋል ስሌቱ ግን ነጻ አይደለም። Claude የቅድመ ሁኔታዎችን ሲያቀርብ እንደ የጎራ ባለሙያ ይሠራል፤ የማረጋገጫ ስኪሉም ውስጣዊ የሒሳብና የትምህርታዊ ባህሪያትን እንጂ እነዚያ ግንኙነቶች ለአንድ የተወሰነ ሥርዓተ ትምህርት ትክክል መሆናቸውን አያረጋግጥም፤ አስተማሪው አሁንም ግራፉን መገምገም አለበት። ፕሮጀክቱ አዲስ ነው — ሦስት ኮሚቶች፣ ምንም የተለቀቀ ሥሪት የለም፣ በ27 ኖቬምበር 2026 ሲመረመርም 35 ኮከቦችና 5 ፎርኮች ነበሩት — የራሱ የአስተዋጽኦ ማስታወሻዎችም ከእውነተኛ የተማሪ መረጃ ጋር የሚደረግ ልምዳዊ ማረጋገጫና ከLMS ጋር ቅንጅት አሁንም መሠራት ያለባቸው ሥራዎች መሆናቸውን ይዘረዝራሉ።
-
-## የተያያዙ ፅንሰ-ሐሳቦች
-
-[[adaptive-learning]], [[knowledge-graph]], [[assessment]], [[personalized-learning]], [[learning-analytics]], [[curriculum-design]], [[intelligent-tutoring]]

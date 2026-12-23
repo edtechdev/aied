@@ -17,9 +17,9 @@ audience: [researchers, educational technology developers, instructional designe
 level: [middle school]
 connected_concepts: [intelligent-tutoring, llm, agentic-ai, knowledge-tracing, assessment, explainable-ai]
 created: "2026-11-28T18:30:00-05:00"
-updated: "2026-11-28T18:30:00-05:00"
+updated: "2026-12-23T04:28:27-05:00"
 translation_of: resources/es-llms-toolkit
-source_updated: "2026-12-16T14:34:11-05:00"
+source_updated: "2026-12-23T04:28:27-05:00"
 translation_note: "Cette page est une traduction automatique de la page anglaise, non relue par un locuteur natif."
 contributors: [editor]
 ai_assist:
@@ -44,7 +44,3 @@ Aux chercheurs qui veulent reproduire ou contester les comparaisons de l'article
 ## Remarques et réserves
 
 La boîte à outils est un prototype de recherche, pas une intégration LMS ni un service de tutorat hébergé. L'exécuter exige Python et, pour le juge LLM et le moteur de rendu, des clés API de fournisseur ; la licence MIT couvre le code, pas l'usage des modèles. Le bac à sable et les données d'évaluation sont la publication des auteurs eux-mêmes, et le dépôt n'avait aucune version étiquetée et deux étoiles au 27 novembre 2026, alors traitez-le comme un paquet de reproductibilité précoce plutôt que comme un produit maintenu. Le banc d'essai et les grilles encodent les règles pédagogiques de cet article ; les utiliser pour juger un autre tuteur suppose que ces règles sont le bon étalon, ce qui est précisément la question qu'une évaluation séparée devrait tester.
-
-## Concepts liés
-
-[[intelligent-tutoring|Tutorat intelligent]], [[llm|grands modèles de langue]], [[agentic-ai|IA agentique]], [[knowledge-tracing|traçage des connaissances]], [[assessment|évaluation]], [[explainable-ai|IA explicable]]

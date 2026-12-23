@@ -16,9 +16,9 @@ audience: [instructors, instructional designers, educational technology develope
 level: [higher ed]
 connected_concepts: [adaptive-learning, knowledge-graph, assessment, personalized-learning, learning-analytics, curriculum-design, intelligent-tutoring]
 created: "2026-11-28T18:30:00-05:00"
-updated: "2026-12-09T22:45:00-05:00"
+updated: "2026-12-23T04:28:27-05:00"
 translation_of: resources/knowledge-spaces
-source_updated: "2026-12-16T03:20:22-05:00"
+source_updated: "2026-12-23T04:28:27-05:00"
 translation_note: "*Tłumaczenie automatyczne tej strony z języka angielskiego, jeszcze nie sprawdzone przez rodzimego użytkownika języka.*"
 contributors: [editor]
 ai_assist:
@@ -43,7 +43,3 @@ Wykładowcy, którzy chcą zobaczyć strukturę poprzedzania stojącą za kursem
 ## Uwagi i zastrzeżenia
 
 Repozytorium jest objęte licencją MIT i można je swobodnie klonować, ale nie jest samodzielnym narzędziem: wymaga Claude Code CLI i Pythona 3.9 lub nowszego, a korzystanie z umiejętności zużywa limit modeli Anthropic, więc oprogramowanie jest darmowe, ale wnioskowanie już nie. Claude występuje w roli eksperta dziedzinowego, gdy proponuje relacje poprzedzania, a umiejętność walidacji sprawdza wewnętrzne właściwości matematyczne i edukacyjne, a nie to, czy te relacje są poprawne dla konkretnego programu nauczania; wykładowca nadal musi przejrzeć graf. Projekt jest młody — trzy commity, brak wydań oraz 35 gwiazdek i 5 forkowań według stanu na 27 listopada 2026 r. — a własne notatki o współtworzeniu wymieniają walidację empiryczną na rzeczywistych danych studenckich i integrację z LMS jako prace wciąż do wykonania.
-
-## Powiązane pojęcia
-
-[[adaptive-learning]], [[knowledge-graph]], [[assessment]], [[personalized-learning]], [[learning-analytics]], [[curriculum-design|projektowanie programu nauczania]], [[intelligent-tutoring]]

@@ -21,9 +21,9 @@ connected_resources: [teaching-ai, pedagogical-promptbook, ai-infused-assignment
 connected_concepts: [ai-literacy, critical-ai-literacy, learning-design, curriculum-design, process-oriented-assessment, assessment, authentic-assessment, academic-integrity, ai-detection, ai-use-disclosure, framing-ai-use-for-students, educational-policy-ai, educational-development, intelligent-tutoring, generative-ai, llm, agentic-ai, student-ai-interaction, privacy, scaffolding, metacognition, feedback, higher-ed]
 title: "GT Academic AI Playbook"
 summary: "مجموعه‌ای دسترسی‌آزاد از 67 اقدام درسی در Georgia Tech که مستند می‌کند مدرسان چگونه از AI استفاده کردند، دربارهٔ AI آموزش دادند و تدریس را در پاسخ به AI بازطراحی کردند، و در پی آن 20 درس سنتزشده در چهار مضمون می‌آید."
-updated: "2026-12-16T20:43:54-05:00"
+updated: "2026-12-23T04:28:27-05:00"
 translation_of: "resources/georgia-tech-academic-ai-playbook"
-source_updated: "2026-12-16T14:34:11-05:00"
+source_updated: "2026-12-23T04:28:27-05:00"
 translation_note: "این ترجمه به‌صورت ماشینی از صفحهٔ انگلیسی تهیه شده و هنوز توسط گویشور بومی بازبینی نشده است."
 contributors: [editor]
 ai_assist:
@@ -52,29 +52,3 @@ ai_assist:
 مدرسان می‌توانند playbook را بر پایهٔ رشته یا بافت درس جست‌وجو کنند تا پیش از طراحی نسخهٔ خودشان نمونه‌ای نزدیک بیابند، و سه برچسب بخش آسان می‌کند ببینید یک play دربارهٔ استفاده از AI است، آموزش دربارهٔ AI، یا واکنش به حضور AI. فصل‌ها انتخاب‌های مشخص [[learning-design|طراحی دوره]] را برای [[ai-literacy|سواد AI]] و [[process-oriented-assessment|سنجش فرایندمحور]] الگو می‌دهند، و فصل درس‌ها یک یادداشت فشرده برای توسعه‌دهندگان هیئت علمی و رهبران گروه است.
 
 این مجموعه گزارش توصیفی دست‌اندرکاران از یک نهاد است، که از راه فراخوان درونی (139 ارسال نخست به‌همراه 38 پیشنهاد بعدی) گزینش شده، نه مجموعه‌ای از پژوهش‌های کنترل‌شدهٔ پیامد. نتایج عمدتاً روایت‌های خود مدرسان است، جزئیات ابزارمحور کهنه می‌شوند، و درس‌های سنتزشده تفسیر ویراستاران از مجموعه‌ای خودگزیده از نمونه‌های کلاسی است.
-
-## مفاهیم مرتبط
-
-- [[ai-literacy]]
-- [[critical-ai-literacy]]
-- [[learning-design]]
-- [[curriculum-design]]
-- [[process-oriented-assessment]]
-- [[assessment]]
-- [[authentic-assessment]]
-- [[academic-integrity]]
-- [[ai-detection]]
-- [[ai-use-disclosure]]
-- [[framing-ai-use-for-students]]
-- [[educational-policy-ai]]
-- [[educational-development]]
-- [[intelligent-tutoring]]
-- [[generative-ai]]
-- [[llm]]
-- [[agentic-ai]]
-- [[student-ai-interaction]]
-- [[privacy]]
-- [[scaffolding]]
-- [[metacognition]]
-- [[feedback]]
-- [[higher-ed]]

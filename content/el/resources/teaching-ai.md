@@ -21,9 +21,9 @@ connected_resources: [pedagogical-promptbook, ai-infused-assignment-playbook]
 connected_concepts: [ai-literacy, critical-ai-literacy, writing-education, teacher-education, higher-ed, curriculum-design, pedagogical-patterns, academic-integrity, generative-ai, assessment, professional-training]
 title: "Διδασκαλία της ΤΝ: Περιγράμματα μαθημάτων, παιδαγωγική και βέλτιστες πρακτικές στην τριτοβάθμια εκπαίδευση"
 summary: "Μια συλλογή ανοιχτής πρόσβασης 50 κεφαλαίων μαθημάτων ΤΝ στην τριτοβάθμια εκπαίδευση, που τεκμηριώνει περιγράμματα, παιδαγωγική, πολιτικές ηθικής και ακεραιότητας, εργασίες, αξιολόγηση, εβδομαδιαία σχέδια, βέλτιστες πρακτικές και μελλοντικά σχέδια για επάρκεια σε ΤΝ, γραφή, εκπαίδευση εκπαιδευτικών και πρακτική στα γνωστικά πεδία."
-updated: "2026-12-16T20:43:54-05:00"
+updated: "2026-12-23T04:28:27-05:00"
 translation_of: "resources/teaching-ai"
-source_updated: "2026-12-16T10:58:00-05:00"
+source_updated: "2026-12-23T04:28:27-05:00"
 translation_note: "Αυτόματη μηχανική μετάφραση αυτής της αγγλικής σελίδας, που δεν έχει ακόμη ελεγχθεί από φυσικό ομιλητή."
 contributors: [editor]
 ai_assist:
@@ -52,17 +52,3 @@ ai_assist:
 ## Σημειώσεις και επιφυλάξεις
 
 Η συλλογή τεκμηριώνει μαθήματα που διδάχθηκαν σε δια ζώσης, διαδικτυακή και μικτή μορφή σε προπτυχιακό και μεταπτυχιακό επίπεδο, κυρίως σε ιδρύματα των ΗΠΑ. Τα εργαλεία και οι πολιτικές ΤΝ των μαθημάτων παλιώνουν γρήγορα, οπότε οι αναγνώστες θα πρέπει να ελέγχουν αν ένα εργαλείο υπάρχει ακόμη και αν μια τοπική πολιτική επιτρέπει τη χρήση που περιγράφεται. Η άδεια CC BY-NC επιτρέπει την επαναχρησιμοποίηση και προσαρμογή για μη εμπορικούς σκοπούς με αναφορά.
-
-## Συνδεδεμένες έννοιες
-
-- [[ai-literacy]]
-- [[critical-ai-literacy]]
-- [[writing-education]]
-- [[teacher-education]]
-- [[higher-ed]]
-- [[curriculum-design]]
-- [[pedagogical-patterns]]
-- [[academic-integrity]]
-- [[generative-ai]]
-- [[assessment]]
-- [[professional-training]]

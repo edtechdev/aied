@@ -1,7 +1,7 @@
 ---
 title: "LearnCard"
 created: "2026-12-13T14:30:00-05:00"
-updated: "2026-12-16T20:53:48-05:00"
+updated: "2026-12-23T04:28:27-05:00"
 type: resource
 summary: "En open source-tegnebog, SDK og netværk til W3C Verifiable Credentials med en CLI og et agentskill til at udstede badges og en MCP-connector, der lader Claude eller ChatGPT læse en learners kvalifikationer og gemme sessionsresuméer tilbage som verificerbare poster."
 url: https://learncard.com/
@@ -19,7 +19,7 @@ level: [k 12, higher ed]
 confidence: high
 translation_of: resources/learncard
 translation_note: "Automatisk maskinoversættelse af denne engelske side, der endnu ikke er blevet gennemgået af en modersmålstalere."
-source_updated: "2026-12-16T03:20:22-05:00"
+source_updated: "2026-12-23T04:28:27-05:00"
 contributors: [editor]
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
@@ -56,9 +56,3 @@ Registratorer, programdesignere og [[edtech-platform|platform]]teams, der vil ha
 De AI-vendte funktioner hviler på betalte chat-niveauer, og connectoren læser kun en tegnebog, hvis den lærende giver lov. Udstedelse i produktion er en handling i den virkelige verden: agentdokumentationen siger, at en afsendelse ikke kan kaldes tilbage, og seedet i en mappe `.env` er udstederens hele autoritet, så CLI'ens staging-først-regel er ikke ceremoni. Digitale badges har en lang historie med lav tilslutning, og et standardformat løser verifikation, ikke om nogen verificerer.
 
 Samme fond driver LearnCloud, ScoutPass (World Scoutings tegnebog, som den siger udstedte over 70,000 badges i sin første uge), SuperSkills! med LEGO Foundation, Metaversity, Skills Bridge og Internet of Education.
-
-## Relaterede begreber
-
-- [[learner-identity]]
-- [[open-source]]
-- [[edtech-platform]]

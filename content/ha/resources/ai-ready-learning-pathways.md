@@ -19,9 +19,9 @@ connected_resources: [experience-ai, learning-design-wiki]
 connected_concepts: [ai-literacy, pedagogical-patterns, secondary-education, k-12, curriculum-design, scaffolding, metacognition, authentic-assessment, career-development-and-readiness, formative-assessment]
 title: "AI-Ready Learning Pathways"
 summary: "Shirin kyauta na Digital Promise na K-12 wanda ke haɗa tsare-tsaren mu'amala da AI guda takwas don shirya hulɗar ɗalibi da AI tare da kayan aikin malami don shigar da ilimin AI da takardun shaida masu alaƙa da masana'antu cikin kwasa-kwasan da ake da su."
-updated: "2026-12-16T20:43:54-05:00"
+updated: "2026-12-23T04:28:27-05:00"
 translation_of: "resources/ai-ready-learning-pathways"
-source_updated: "2026-12-16T08:25:18-05:00"
+source_updated: "2026-12-23T04:28:27-05:00"
 translation_note: "Wannan shafi fassarar inji ne daga shafin Turanci, ba a duba shi da masu jin harshen ba tukuna."
 contributors: [editor]
 ai_assist:
@@ -59,16 +59,3 @@ Malaman K-12, masu horar da koyarwa, da shugabannin manhaja waɗanda ke son jeri
 ## Bayanai da gargadi
 
 Shirin bai ba da rahoton wani bincike kan sakamakon koyo ba. Tsare-tsaren tallafi ne na ƙira, kuma daʼiwoyi game da fa'idodin takardar shaida da hanyoyin sana'a tsari ne na shirin Digital Promise maimakon sakamakon bincike mai zaman kansa. Makarantu ya kamata su tabbatar cewa ma'aikata na gida sun yarda da takardar shaidar kuma tana cika buƙatun kammala karatu, kuma su duba sharuɗɗan bayanai da keɓantawa kafin su karɓi dandalin mai bayarwa. Shirin yana bayyana kayan aikinsa a matsayin kyauta, amma bai bayyana wani lasisi na buɗe ba, don haka ya kamata a duba sake amfani da shi fiye da kayan aikin.
-
-## Raʼayoyin da ke da alaƙa
-
-- [[ai-literacy]]
-- [[pedagogical-patterns]]
-- [[secondary-education]]
-- [[k-12]]
-- [[curriculum-design]]
-- [[scaffolding]]
-- [[metacognition]]
-- [[authentic-assessment]]
-- [[career-development-and-readiness]]
-- [[formative-assessment]]

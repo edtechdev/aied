@@ -16,9 +16,9 @@ audience: [instructors, instructional designers, educational technology develope
 level: [higher ed]
 connected_concepts: [adaptive-learning, knowledge-graph, assessment, personalized-learning, learning-analytics, curriculum-design, intelligent-tutoring]
 created: "2026-11-28T18:30:00-05:00"
-updated: "2026-12-09T22:45:00-05:00"
+updated: "2026-12-23T04:28:27-05:00"
 translation_of: resources/knowledge-spaces
-source_updated: "2026-12-16T03:20:22-05:00"
+source_updated: "2026-12-23T04:28:27-05:00"
 translation_note: "Automatische machinale vertaling van deze Engelse pagina, nog niet nagekeken door een moedertaalspreker."
 contributors: [editor]
 ai_assist:
@@ -43,7 +43,3 @@ Docenten die de voorwaardelijke structuur achter een cursus willen zien, [[stake
 ## Opmerkingen en kanttekeningen
 
 De repository heeft een MIT-licentie en is vrij te klonen, maar het is geen op zichzelf staand hulpmiddel: het vereist de Claude Code CLI en Python 3.9 of hoger, en het gebruik van de skills verbruikt Anthropic-modelgebruik, dus de software is gratis maar de inferentie niet. Claude treedt op als domeinexpert bij het voorstellen van voorwaarden, en de validatieskill controleert interne wiskundige en didactische eigenschappen, niet of die relaties correct zijn voor een bepaald curriculum; een docent moet de graaf nog steeds beoordelen. Het project is jong — drie commits, geen releases, en 35 sterren en 5 forks bij controle op 2026-11-27 — en de eigen bijdragenotities noemen empirische validatie tegen echte studentdata en LMS-integratie als werk dat nog moet gebeuren.
-
-## Gerelateerde concepten
-
-[[adaptive-learning]], [[knowledge-graph]], [[assessment]], [[personalized-learning]], [[learning-analytics]], [[curriculum-design|curriculumontwerp]], [[intelligent-tutoring]]

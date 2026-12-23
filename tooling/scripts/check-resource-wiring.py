@@ -13,6 +13,10 @@ neither:
      useful inside another tool's ecosystem - but the question is not optional, so it is
      recorded in resource-wiring.yaml: either the concept pages that now list it, or an empty
      list and a reason. An entry claiming a host that does not list the resource FAILS.
+  3. A body `## Connected Concepts` section on a resource page. The page template renders
+     Connected Concepts from the `connected_concepts` frontmatter field (2026-11-19 migration),
+     so a body heading beside the frontmatter list renders a duplicate section with a
+     duplicate anchor id. Eleven pages shipped with both in December 2026.
 
     python3 tooling/scripts/check-resource-wiring.py            # every resource page
     python3 tooling/scripts/check-resource-wiring.py <slug> ... # just these
@@ -73,6 +77,8 @@ def main(argv):
             continue
         checked += 1
         text = open(os.path.join(res_dir, name), encoding='utf-8').read()
+        if re.search(r'(?m)^## Connected Concepts\s*$', text):
+            problems.append('%s: has a body `## Connected Concepts` section; the template renders that section from `connected_concepts` frontmatter, so delete the body heading and its list' % slug)
         links = [l for l in re.findall(r'\[\[([^\]|]+)(?:\|[^\]]+)?\]\]', prose(text))]
         valid = [l for l in links if l in concept_slugs and l != slug]
         if not valid:

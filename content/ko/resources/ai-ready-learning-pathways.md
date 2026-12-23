@@ -19,9 +19,9 @@ connected_resources: [experience-ai, learning-design-wiki]
 connected_concepts: [ai-literacy, pedagogical-patterns, secondary-education, k-12, curriculum-design, scaffolding, metacognition, authentic-assessment, career-development-and-readiness, formative-assessment]
 title: "AI 활용 준비 학습 경로"
 summary: "Digital Promise의 무료 K-12 프로그램으로, 학생-AI 상호작용을 계획하는 여덟 가지 AI 상호작용 루틴을 교육자 툴킷과 짝지어 기존 강좌에 AI 리터러시와 산업 연계 자격 증명을 넣도록 돕습니다."
-updated: "2026-12-16T20:49:36-05:00"
+updated: "2026-12-23T04:28:27-05:00"
 translation_of: "resources/ai-ready-learning-pathways"
-source_updated: "2026-12-16T08:25:18-05:00"
+source_updated: "2026-12-23T04:28:27-05:00"
 translation_note: "영어 페이지의 자동 번역이며, 아직 원어민의 검수를 받지 않았습니다."
 contributors: [editor]
 ai_assist:
@@ -59,16 +59,3 @@ ai_assist:
 ## 참고사항과 유의점
 
 이 프로그램은 학습 결과를 보고한 연구를 제시하지 않습니다. 루틴은 설계를 위한 스캐폴딩이며, 자격 증명의 이점과 진로 경로에 관한 주장은 독립적인 연구 결과가 아니라 Digital Promise의 프로그램 프레이밍입니다. 학교는 자격 증명이 지역 고용주에게 인정되고 졸업 요건에 맞는지 확인하고, 공급업체 플랫폼을 도입하기 전에 데이터 및 프라이버시 약관을 검토해야 합니다. 프로그램은 도구를 무료라고 설명하지만 공개 라이선스를 밝히지 않으므로, 툴킷을 넘어선 재사용은 확인이 필요합니다.
-
-## 연결된 개념
-
-- [[ai-literacy]]
-- [[pedagogical-patterns]]
-- [[secondary-education]]
-- [[k-12]]
-- [[curriculum-design]]
-- [[scaffolding]]
-- [[metacognition]]
-- [[authentic-assessment]]
-- [[career-development-and-readiness]]
-- [[formative-assessment]]

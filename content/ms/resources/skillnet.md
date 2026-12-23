@@ -1,9 +1,9 @@
 ---
 title: "SkillNet"
 created: "2026-12-04T10:43:15-05:00"
-updated: "2026-12-04T10:43:15-05:00"
+updated: "2026-12-23T04:28:27-05:00"
 translation_of: "resources/skillnet"
-source_updated: "2026-12-16T14:34:11-05:00"
+source_updated: "2026-12-23T04:28:27-05:00"
 translation_note: "Ini terjemahan mesin bagi halaman bahasa Inggeris, belum disemak oleh penutur asli."
 type: resource
 summary: "Pembina kursus sumber terbuka yang dihos sendiri, yang menukar topik atau dokumen yang dimuat naik menjadi pelajaran, latihan, tutor berasaskan sumber dan antara muka yang dijana serta-merta dengan OpenUI."
@@ -43,10 +43,3 @@ Pasukan [[adaptive-learning|pembelajaran adaptif]] yang mahu memeriksa dan mengh
 ## Nota dan kaveat
 
 Penghosan sendiri ialah model akses: perisian itu percuma, tetapi inferens model perlu anda bayar sendiri, melalui pembekal serasi OpenAI atau model tempatan. OpenUI berada pada API 0.2.x yang dijangka rosak oleh integratornya sendiri, sebab itu SkillNet memin versi tepat dan menyimpan ujian hanyutan. Lapisan reaktif yang dimatikan ialah had sebenar pada [[personalized-learning|pemperibadian]]: sistem boleh menukar antara muka yang dilihat pelajar, bukan membenarkannya bertindak melaluinya dan menyalurkan itu kembali. Rangka kerja laman itu sendiri ialah menghasilkan pengalaman interaktif yang baik masih mahal dan lambat, dan contoh terawal ialah demonstrasi dan bukan keupayaan umum.
-
-## Konsep berkaitan
-
-- [[generative-ai|AI generatif]]
-- [[adaptive-learning|Pembelajaran adaptif]]
-- [[personalized-learning|Pembelajaran peribadi]]
-- [[open-source|Sumber terbuka]]

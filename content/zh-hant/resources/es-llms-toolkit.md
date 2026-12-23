@@ -1,9 +1,9 @@
 ---
 title: "ES-LLMs 研究工具包"
 created: "2026-12-02T21:30:00-05:00"
-updated: "2026-12-19T13:30:44-05:00"
+updated: "2026-12-23T04:28:27-05:00"
 translation_of: "resources/es-llms-toolkit"
-source_updated: "2026-12-16T14:34:11-05:00"
+source_updated: "2026-12-23T04:28:27-05:00"
 translation_note: "此頁面為英文頁面的機器翻譯，尚未經母語者審閱。"
 type: resource
 summary: "ES-LLMs 個別指導架構的 MIT 授權可重現工具包：教學規則、一套 24 個情境的安全基準、合成學生模擬器、評分規準，以及一個多 LLM 評審。"
@@ -49,7 +49,3 @@ connected_concepts: [intelligent-tutoring, llm, agentic-ai, knowledge-tracing, a
 ## 說明與注意事項
 
 這套工具包是研究原型，既不是 LMS 整合，也不是代管式輔導服務。執行它需要 Python，而 LLM 評審與渲染器還需要服務供應商的 API 金鑰；MIT 授權涵蓋程式碼，不涵蓋模型用量。沙盒與評量資料是作者自行發布的，2026 年 11 月 27 日檢視時，儲存庫沒有任何帶標籤的發行版本、只有兩個星號，因此應把它視為早期的可重現套件，而非持續維護的產品。基準與評分規準編碼的是本文的教學規則；拿它們去評判另一套輔導系統，等於假定這些規則就是正確標準，而這正是另一項獨立評量應該檢驗的問題。
-
-## 相關概念
-
-[[intelligent-tutoring|智慧個別指導]]、[[llm|大型語言模型（LLM）]]、[[agentic-ai|代理式 AI]]、[[knowledge-tracing|知識追蹤]]、[[assessment|評量]]、[[explainable-ai|可解釋 AI]]

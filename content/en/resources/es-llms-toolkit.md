@@ -1,7 +1,7 @@
 ---
 title: "ES-LLMs Research Toolkit"
 created: "2026-11-27T15:13:47-05:00"
-updated: "2026-12-16T14:34:11-05:00"
+updated: "2026-12-23T04:28:27-05:00"
 type: resource
 summary: "The MIT-licensed reproducibility toolkit for the ES-LLMs tutoring architecture: pedagogical rules, a 24-scenario safety benchmark, a synthetic-student simulator, evaluation rubrics, and a multi-LLM judge."
 url: https://github.com/nizamkadirteach/aied2026-es-llms
@@ -45,7 +45,3 @@ Researchers who want to reproduce or contest the paper's comparisons, and develo
 ## Notes and caveats
 
 The toolkit is a research prototype, not an LMS integration or a hosted tutoring service. Running it requires Python and, for the LLM judge and renderer, provider API keys; the MIT license covers the code, not model usage. The sandbox and evaluation data are the authors' own release, and the repository had no tagged releases and two stars when checked on 27 November 2026, so treat it as an early reproducibility package rather than a maintained product. The benchmark and rubrics encode this paper's pedagogical rules; using them to judge a different tutor assumes those rules are the right standard, which is exactly the question a separate evaluation should test.
-
-## Connected Concepts
-
-[[intelligent-tutoring]], [[llm]], [[agentic-ai]], [[knowledge-tracing]], [[assessment]], [[explainable-ai]]

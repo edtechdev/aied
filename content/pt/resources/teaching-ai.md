@@ -21,9 +21,9 @@ connected_resources: [pedagogical-promptbook, ai-infused-assignment-playbook]
 connected_concepts: [ai-literacy, critical-ai-literacy, writing-education, teacher-education, higher-ed, curriculum-design, pedagogical-patterns, academic-integrity, generative-ai, assessment, professional-training]
 title: "Ensinar IA: programas de curso, pedagogia e boas práticas no ensino superior"
 summary: "Coleção editada de acesso aberto com 50 capítulos de cursos superiores sobre IA, que documentam planos de curso, pedagogia, ética e integridade, tarefas, avaliação, planos semanais, boas práticas e planos futuros em letramento em IA, escrita, formação de professores e prática disciplinar."
-updated: "2026-12-16T20:49:36-05:00"
+updated: "2026-12-23T04:28:27-05:00"
 translation_of: "resources/teaching-ai"
-source_updated: "2026-12-16T10:58:00-05:00"
+source_updated: "2026-12-23T04:28:27-05:00"
 translation_note: "Esta é uma tradução automática da página em inglês; ainda não foi revisada por uma pessoa falante nativa."
 contributors: [editor]
 ai_assist:
@@ -52,17 +52,3 @@ Instrutores do ensino superior, designers instrucionais, desenvolvedores de corp
 ## Observações e ressalvas
 
 A coleção documenta cursos ministrados nos formatos presencial, online e híbrido, em níveis de graduação e pós-graduação, majoritariamente em instituições dos Estados Unidos. Ferramentas de curso e políticas de IA envelhecem rápido, então os leitores devem verificar se uma ferramenta ainda existe e se uma política local permite o uso descrito. A licença CC BY-NC permite reutilização e adaptação para fins não comerciais com atribuição.
-
-## Conceitos conectados
-
-- [[ai-literacy]]
-- [[critical-ai-literacy]]
-- [[writing-education]]
-- [[teacher-education]]
-- [[higher-ed]]
-- [[curriculum-design]]
-- [[pedagogical-patterns]]
-- [[academic-integrity]]
-- [[generative-ai]]
-- [[assessment]]
-- [[professional-training]]

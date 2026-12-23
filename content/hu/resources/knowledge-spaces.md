@@ -16,9 +16,9 @@ audience: [instructors, instructional designers, educational technology develope
 level: [higher ed]
 connected_concepts: [adaptive-learning, knowledge-graph, assessment, personalized-learning, learning-analytics, curriculum-design, intelligent-tutoring]
 created: "2026-11-28T18:30:00-05:00"
-updated: "2026-12-09T22:45:00-05:00"
+updated: "2026-12-23T04:28:27-05:00"
 translation_of: resources/knowledge-spaces
-source_updated: "2026-12-16T03:20:22-05:00"
+source_updated: "2026-12-23T04:28:27-05:00"
 translation_note: "*Ennek az angol oldalnak a gépi fordítása, amelyet még nem ellenőrzött anyanyelvi beszélő.*"
 contributors: [editor]
 ai_assist:
@@ -43,7 +43,3 @@ Oktatók, akik látni akarják egy kurzus mögötti előfeltétel-struktúrát, 
 ## Megjegyzések és fenntartások
 
 A repozitórium MIT-licencű és szabadon klónozható, de nem önálló eszköz: Claude Code CLI-t és Python 3.9-es vagy újabb verziót igényel, a skillek használata pedig Anthropic-modellhasználatot fogyaszt, tehát a szoftver ingyenes, az inferencia nem. Claude tartományi szakértőként működik az előfeltételek javasolásakor, a validációs skill pedig belső matematikai és oktatási tulajdonságokat ellenőriz, nem azt, hogy ezek a viszonyok egy adott tantervhez helyesek-e; a gráfot az oktatónak továbbra is át kell néznie. A projekt fiatal — három commit, nincs kiadás, és 2026. november 27-i ellenőrzéskor 35 csillag és 5 fork —, saját hozzájárulási jegyzetei pedig a valós diáktadatokon végzett empirikus validációt és az LMS-integrációt még elvégzendő munkaként sorolják.
-
-## Kapcsolódó fogalmak
-
-[[adaptive-learning]], [[knowledge-graph]], [[assessment]], [[personalized-learning]], [[learning-analytics]], [[curriculum-design|tantervtervezés]], [[intelligent-tutoring]]

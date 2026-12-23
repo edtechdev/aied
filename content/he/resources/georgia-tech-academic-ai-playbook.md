@@ -21,9 +21,9 @@ connected_resources: [teaching-ai, pedagogical-promptbook, ai-infused-assignment
 connected_concepts: [ai-literacy, critical-ai-literacy, learning-design, curriculum-design, process-oriented-assessment, assessment, authentic-assessment, academic-integrity, ai-detection, ai-use-disclosure, framing-ai-use-for-students, educational-policy-ai, educational-development, intelligent-tutoring, generative-ai, llm, agentic-ai, student-ai-interaction, privacy, scaffolding, metacognition, feedback, higher-ed]
 title: "GT Academic AI Playbook"
 summary: "אסופה בגישה פתוחה של 67 יוזמות קורס מ-Georgia Tech שמתעדות איך מורים השתמשו ב-AI, לימדו על AI ועיצבו מחדש הוראה בתגובה ל-AI, ואחריהן 20 לקחים מסוכמים בארבעה נושאים."
-updated: "2026-12-16T20:43:54-05:00"
+updated: "2026-12-23T04:28:27-05:00"
 translation_of: "resources/georgia-tech-academic-ai-playbook"
-source_updated: "2026-12-16T14:34:11-05:00"
+source_updated: "2026-12-23T04:28:27-05:00"
 translation_note: "תרגום אוטומטי של העמוד באנגלית, שטרם נבדק בידי דובר/ת שפת אם."
 contributors: [editor]
 ai_assist:
@@ -52,29 +52,3 @@ ai_assist:
 מורים יכולים לחפש ב-playbook לפי דיסציפלינה או הקשר קורס כדי למצוא דוגמה קרובה לפני עיצוב גרסה משלהם, ושלוש התוויות של החלקים מקלות לראות אם play עוסק בשימוש ב-AI, בלימוד על AI או בתגובה לנוכחות AI. הפרקים מדגימים בחירות קונקרטיות של [[learning-design|עיצוב קורסים]] ל[[ai-literacy|אוריינות AI]] ול[[process-oriented-assessment|הערכה ממוקדת-תהליך]], ופרק הלקחים הוא תדריך תמציתי למפתחי סגל ולמנהלי מחלקות.
 
 האסופה היא דיווח תיאורי של אנשי מקצוע ממוסד אחד, שנבחר דרך קריאה פנימית להגשת הצעות (139 הגשות ראשונות בתוספת 38 הצעות מאוחרות), ולא אוסף מחקרי תוצאה מבוקרים. התוצאות הן בעיקר עדויות של המורים עצמם, פרטים ספציפיים לכלי יתיישנו, והלקחים המסוכמים הם פרשנות העורכים לקבוצה שנבחרה בעצמה של דוגמאות מכיתה.
-
-## מושגים מחוברים
-
-- [[ai-literacy]]
-- [[critical-ai-literacy]]
-- [[learning-design]]
-- [[curriculum-design]]
-- [[process-oriented-assessment]]
-- [[assessment]]
-- [[authentic-assessment]]
-- [[academic-integrity]]
-- [[ai-detection]]
-- [[ai-use-disclosure]]
-- [[framing-ai-use-for-students]]
-- [[educational-policy-ai]]
-- [[educational-development]]
-- [[intelligent-tutoring]]
-- [[generative-ai]]
-- [[llm]]
-- [[agentic-ai]]
-- [[student-ai-interaction]]
-- [[privacy]]
-- [[scaffolding]]
-- [[metacognition]]
-- [[feedback]]
-- [[higher-ed]]

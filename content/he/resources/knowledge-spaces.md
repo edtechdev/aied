@@ -16,9 +16,9 @@ audience: [instructors, instructional designers, educational technology develope
 level: [higher ed]
 connected_concepts: [adaptive-learning, knowledge-graph, assessment, personalized-learning, learning-analytics, curriculum-design, intelligent-tutoring]
 created: "2026-11-28T18:30:00-05:00"
-updated: "2026-12-09T22:45:00-05:00"
+updated: "2026-12-23T04:28:27-05:00"
 translation_of: resources/knowledge-spaces
-source_updated: "2026-12-16T03:20:22-05:00"
+source_updated: "2026-12-23T04:28:27-05:00"
 translation_note: "תרגום אוטומטי של העמוד באנגלית, שטרם נבדק בידי דובר/ת שפת אם."
 contributors: [editor]
 ai_assist:
@@ -43,7 +43,3 @@ ai_assist:
 ## הערות ואזהרות
 
 המאגר ברישיון MIT וחופשי לשכפול, אך אינו כלי עצמאי: הוא דורש את ה-CLI של Claude Code ואת Python 3.9 ואילך, והשימוש בכישורים צורך שימוש במודלי Anthropic, כך שהתוכנה חינמית אך ההסקה אינה. Claude משמש כמומחה התחום בהצעת קדמים, וכישור האימות בודק תכונות מתמטיות וחינוכיות פנימיות, ולא אם היחסים נכונים לתוכנית לימודים מסוימת; מורה עדיין צריך לבדוק את הגרף. הפרויקט צעיר — שלושה קומיטים, אין גרסאות, ו-35 כוכבים ו-5 פורקים בבדיקה ב-27 בנובמבר 2026 — והערות התרומה שלו עצמו מונות אימות אמפירי מול נתוני סטודנטים אמיתיים ואינטגרציית LMS כעבודה שנותרה.
-
-## מושגים מחוברים
-
-[[adaptive-learning|למידה מסתגלת]], [[knowledge-graph|גרף ידע]], [[assessment|הערכה]], [[personalized-learning|למידה מותאמת אישית]], [[learning-analytics|אנליטיקת למידה]], [[curriculum-design|עיצוב תוכנית לימודים]], [[intelligent-tutoring|חונך אינטליגנטי]]

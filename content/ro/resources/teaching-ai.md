@@ -21,9 +21,9 @@ connected_resources: [pedagogical-promptbook, ai-infused-assignment-playbook]
 connected_concepts: [ai-literacy, critical-ai-literacy, writing-education, teacher-education, higher-ed, curriculum-design, pedagogical-patterns, academic-integrity, generative-ai, assessment, professional-training]
 title: "Predarea IA: silabi, pedagogie și bune practici în învățământul superior"
 summary: "Colecție editată cu acces deschis de 50 de capitole de cursuri universitare despre IA, documentând planuri de curs, pedagogie, politici de etică și integritate, sarcini, evaluare, planuri săptămânale, bune practici și planuri viitoare în alfabetizarea în IA, scriere, formarea profesorilor și practica disciplinară."
-updated: "2026-12-16T20:49:36-05:00"
+updated: "2026-12-23T04:28:27-05:00"
 translation_of: "resources/teaching-ai"
-source_updated: "2026-12-16T10:58:00-05:00"
+source_updated: "2026-12-23T04:28:27-05:00"
 translation_note: "Traducere automată a acestei pagini în limba engleză, încă neverificată de un vorbitor nativ."
 contributors: [editor]
 ai_assist:
@@ -52,17 +52,3 @@ Instructorii din învățământul superior, designerii instrucționali, dezvolt
 ## Note și precauții
 
 Colecția documentează cursuri ținute în format față în față, online și mixt, la niveluri de licență și master, majoritatea în instituții din SUA. Instrumentele cursurilor și politicile privind IA se schimbă repede, așa că cititorii ar trebui să verifice dacă un instrument mai există și dacă o politică locală permite folosirea descrisă. Licența CC BY-NC permite reutilizarea și adaptarea în scopuri necomerciale cu atribuire.
-
-## Concepte conexe
-
-- [[ai-literacy]]
-- [[critical-ai-literacy]]
-- [[writing-education]]
-- [[teacher-education]]
-- [[higher-ed]]
-- [[curriculum-design]]
-- [[pedagogical-patterns]]
-- [[academic-integrity]]
-- [[generative-ai]]
-- [[assessment]]
-- [[professional-training]]

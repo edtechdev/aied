@@ -21,9 +21,9 @@ connected_resources: [teaching-ai, pedagogical-promptbook, ai-infused-assignment
 connected_concepts: [ai-literacy, critical-ai-literacy, learning-design, curriculum-design, process-oriented-assessment, assessment, authentic-assessment, academic-integrity, ai-detection, ai-use-disclosure, framing-ai-use-for-students, educational-policy-ai, educational-development, intelligent-tutoring, generative-ai, llm, agentic-ai, student-ai-interaction, privacy, scaffolding, metacognition, feedback, higher-ed]
 title: "GT Academic AI Playbook"
 summary: "Koleksyon mula sa Georgia Institute of Technology ng 67 inisyatiba sa kurso na nagdodokumento kung paano ginamit ng mga instruktor ang AI, nagturo tungkol sa AI, at nagdisenyo muli ng pagtuturo bilang tugon sa AI, na sinusundan ng 20 sintesadong aral sa apat na tema."
-updated: "2026-12-16T20:49:36-05:00"
+updated: "2026-12-23T04:28:27-05:00"
 translation_of: "resources/georgia-tech-academic-ai-playbook"
-source_updated: "2026-12-16T14:34:11-05:00"
+source_updated: "2026-12-23T04:28:27-05:00"
 translation_note: "Awtomatikong salin ng makina ito ng pahinang Ingles at hindi pa nasusuri ng katutubong tagapagsalita."
 contributors: [editor]
 ai_assist:
@@ -52,29 +52,3 @@ Para sa assessment at patakaran, inirerekomenda ng mga aral ang ebidensya mula s
 Maaaring hanapin ng mga instruktor ang playbook ayon sa disiplina o konteksto ng kurso upang makahanap ng malapit na halimbawa bago magdisenyo ng sariling bersyon, at pinapadali ng tatlong label ng seksyon na makita kung ang isang play ay tungkol sa paggamit ng AI, pagtuturo tungkol sa AI, o pagtugon sa presensya ng AI. Nagpapakita ang mga kabanata ng konkretong mga pagpipilian sa [[learning-design|disenyo ng kurso]] para sa [[ai-literacy|AI literacy]] at [[process-oriented-assessment|process-oriented assessment]], at ang kabanata ng mga aral ay isang maikling briefing para sa mga tagapagpaunlad ng fakulti at pinuno ng departamento.
 
 Ang koleksyon ay deskriptibong pag-uulat ng praktisyoner mula sa isang institusyon, na pinili sa pamamagitan ng panloob na tawag para sa mga isinumite (139 unang isinumite at 38 karagdagang panukala), hindi isang hanay ng mga kontroladong pag-aaral ng kinalabasan. Ang mga resulta ay kadalasang sariling salaysay ng mga instruktor, mabilis na tatanda ang mga detalyeng partikular sa tool, at ang mga sintesadong aral ay interpretasyon ng mga editor sa isang set ng mga halimbawa sa silid-aralan na sila mismo ang pumili.
-
-## Mga kaugnay na konsepto
-
-- [[ai-literacy]]
-- [[critical-ai-literacy]]
-- [[learning-design]]
-- [[curriculum-design]]
-- [[process-oriented-assessment]]
-- [[assessment]]
-- [[authentic-assessment]]
-- [[academic-integrity]]
-- [[ai-detection]]
-- [[ai-use-disclosure]]
-- [[framing-ai-use-for-students]]
-- [[educational-policy-ai]]
-- [[educational-development]]
-- [[intelligent-tutoring]]
-- [[generative-ai]]
-- [[llm]]
-- [[agentic-ai]]
-- [[student-ai-interaction]]
-- [[privacy]]
-- [[scaffolding]]
-- [[metacognition]]
-- [[feedback]]
-- [[higher-ed]]

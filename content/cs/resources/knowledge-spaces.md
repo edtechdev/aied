@@ -16,9 +16,9 @@ audience: [instructors, instructional designers, educational technology develope
 level: [higher ed]
 connected_concepts: [adaptive-learning, knowledge-graph, assessment, personalized-learning, learning-analytics, curriculum-design, intelligent-tutoring]
 created: "2026-11-28T18:30:00-05:00"
-updated: "2026-12-09T22:45:00-05:00"
+updated: "2026-12-23T04:28:27-05:00"
 translation_of: resources/knowledge-spaces
-source_updated: "2026-12-16T03:20:22-05:00"
+source_updated: "2026-12-23T04:28:27-05:00"
 translation_note: "*Automatický strojový překlad této anglické stránky, který ještě nebyl zkontrolován rodilým mluvčím.*"
 contributors: [editor]
 ai_assist:
@@ -43,7 +43,3 @@ Pro učitele, kteří chtějí vidět strukturu předpokladů za kurzem, [[stake
 ## Poznámky a upozornění
 
 Úložiště má licenci MIT a lze je volně klonovat, ale není samostatným nástrojem: vyžaduje Claude Code CLI a Python 3.9 nebo novější a používání dovedností spotřebovává využití modelů Anthropic, takže software je zdarma, kdežto inference ne. Claude při navrhování předpokladů vystupuje jako doménový expert a validační dovednost kontroluje vnitřní matematické a vzdělávací vlastnosti, ne to, zda jsou tyto vztahy správné pro konkrétní kurikulum; učitel musí graf stejně projít. Projekt je mladý — tři commity, žádná vydání a 35 hvězd a 5 forků při kontrole 27. listopadu 2026 — a jeho vlastní poznámky pro přispěvatele uvádějí empirickou validaci na reálných studentských datech a integraci s LMS jako práci, která ještě zbývá.
-
-## Související pojmy
-
-[[adaptive-learning]], [[knowledge-graph]], [[assessment]], [[personalized-learning]], [[learning-analytics]], [[curriculum-design|návrh kurikula]], [[intelligent-tutoring]]

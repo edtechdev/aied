@@ -19,9 +19,9 @@ connected_resources: [experience-ai, learning-design-wiki]
 connected_concepts: [ai-literacy, pedagogical-patterns, secondary-education, k-12, curriculum-design, scaffolding, metacognition, authentic-assessment, career-development-and-readiness, formative-assessment]
 title: "AI-Ready Learning Pathways"
 summary: "Program gratuit K-12 și de educație secundară al Digital Promise care îmbină opt rutine de interacțiune elev-IA cu un kit pentru educatori ce integrează alfabetizarea în IA și credențiale aliniate la industrie în cursuri existente."
-updated: "2026-12-16T20:49:36-05:00"
+updated: "2026-12-23T04:28:27-05:00"
 translation_of: "resources/ai-ready-learning-pathways"
-source_updated: "2026-12-16T08:25:18-05:00"
+source_updated: "2026-12-23T04:28:27-05:00"
 translation_note: "Traducere automată a acestei pagini în limba engleză, încă neverificată de un vorbitor nativ."
 contributors: [editor]
 ai_assist:
@@ -59,16 +59,3 @@ Profesorii din K-12, coach-ii instrucționali și liderii de curriculum care vor
 ## Note și precauții
 
 Programul nu raportează un studiu al rezultatelor învățării. Rutinele sunt schele de proiectare, iar afirmațiile despre beneficiile credențialelor și parcursurile de carieră sunt cadrul de prezentare al programului Digital Promise, nu constatări independente. Școlile ar trebui să verifice dacă o credențială este recunoscută de angajatorii locali și se potrivește cerințelor de absolvire și să revizuiască termenii privind datele și confidențialitatea înainte de a adopta o platformă de furnizor. Programul descrie instrumentele ca gratuite, dar nu declară o licență deschisă, așa că reutilizarea dincolo de kit trebuie verificată.
-
-## Concepte conexe
-
-- [[ai-literacy]]
-- [[pedagogical-patterns]]
-- [[secondary-education]]
-- [[k-12]]
-- [[curriculum-design]]
-- [[scaffolding]]
-- [[metacognition]]
-- [[authentic-assessment]]
-- [[career-development-and-readiness]]
-- [[formative-assessment]]

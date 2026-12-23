@@ -1,7 +1,7 @@
 ---
 title: "Meet2Learn"
 created: "2026-12-13T15:00:00-05:00"
-updated: "2026-12-13T15:00:00-05:00"
+updated: "2026-12-23T04:28:27-05:00"
 type: resource
 summary: "Một bản tóm tắt miễn phí, dễ hiểu về nghiên cứu AI trong giáo dục — 2,618 bản tóm tắt trên 11 chủ đề — mỗi trang có một khối nguồn và một góc nhìn tổng hợp ở cấp khái niệm, bao gồm cả những nghiên cứu cũ và bị trả phí mà cơ sở tri thức này không có."
 url: https://meet2learn.com/
@@ -16,7 +16,7 @@ level: [k 12, higher ed]
 confidence: high
 translation_of: resources/meet2learn
 translation_note: "Bản dịch máy tự động của trang tiếng Anh này, chưa được người bản ngữ xem xét."
-source_updated: "2026-12-16T14:34:11-05:00"
+source_updated: "2026-12-23T04:28:27-05:00"
 contributors: [editor]
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
@@ -50,9 +50,3 @@ Meet2Learn và các trang AI Ed tại edtechdev.github.io/aied tương đồng v
 ## Ghi chú và lưu ý
 
 Đọc không cần tài khoản, nhưng lượt thích, bình luận, lưu và bản tin thì cần. Các con số về độ phủ (802,000+ lượt đọc) và số đếm tổng hợp là của chính trang.
-
-## Khái niệm liên quan
-
-- [[interpreting-and-applying-aied-research]]
-- [[ai-literacy]]
-- [[critical-ai-literacy]]

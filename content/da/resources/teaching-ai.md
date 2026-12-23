@@ -21,9 +21,9 @@ connected_resources: [pedagogical-promptbook, ai-infused-assignment-playbook]
 connected_concepts: [ai-literacy, critical-ai-literacy, writing-education, teacher-education, higher-ed, curriculum-design, pedagogical-patterns, academic-integrity, generative-ai, assessment, professional-training]
 title: "Undervisning i AI: pensa, pædagogik og bedste praksis i videregående uddannelse"
 summary: "En åben redigeret samling af 50 kapitler om AI-kurser i videregående uddannelse, der dokumenterer pensa, pædagogik, etik- og integritetspolitikker, opgaver, evaluering, uge-for-uge-oversigter, bedste praksis og fremtidige planer på tværs af AI-læsefærdighed, skrivning, underviseruddannelse og faglig praksis."
-updated: "2026-12-16T20:43:54-05:00"
+updated: "2026-12-23T04:28:27-05:00"
 translation_of: "resources/teaching-ai"
-source_updated: "2026-12-16T10:58:00-05:00"
+source_updated: "2026-12-23T04:28:27-05:00"
 translation_note: "Automatisk maskinoversættelse af denne engelske side, der endnu ikke er blevet gennemgået af en modersmålstalere."
 contributors: [editor]
 ai_assist:
@@ -52,17 +52,3 @@ Undervisere i videregående uddannelse, undervisningsdesignere, fakultetsudvikle
 ## Noter og forbehold
 
 Samlingen dokumenterer kurser, der undervises i fysisk, online og blendede formater på bachelor- og kandidatniveau, for det meste på amerikanske institutioner. Kursusværktøjer og AI-politikker ældes hurtigt, så læsere bør undersøge, om et værktøj stadig findes, og om en lokal politik tillader den beskrevne brug. CC BY-NC-licensen tillader genbrug og tilpasning til ikke-kommercielle formål med kildeangivelse.
-
-## Relaterede begreber
-
-- [[ai-literacy]]
-- [[critical-ai-literacy]]
-- [[writing-education]]
-- [[teacher-education]]
-- [[higher-ed]]
-- [[curriculum-design]]
-- [[pedagogical-patterns]]
-- [[academic-integrity]]
-- [[generative-ai]]
-- [[assessment]]
-- [[professional-training]]

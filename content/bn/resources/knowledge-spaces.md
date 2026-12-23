@@ -16,9 +16,9 @@ audience: [instructors, instructional designers, educational technology develope
 level: [higher ed]
 connected_concepts: [adaptive-learning, knowledge-graph, assessment, personalized-learning, learning-analytics, curriculum-design, intelligent-tutoring]
 created: "2026-11-28T18:30:00-05:00"
-updated: "2026-12-09T22:45:00-05:00"
+updated: "2026-12-23T04:28:27-05:00"
 translation_of: resources/knowledge-spaces
-source_updated: "2026-12-16T03:20:22-05:00"
+source_updated: "2026-12-23T04:28:27-05:00"
 translation_note: "ইংরেজি পাতার এই স্বয়ংক্রিয় অনুবাদ, এখনও মাতৃভাষিক বক্তার দ্বারা পর্যালোচনা করা হয়নি।"
 contributors: [editor]
 ai_assist:
@@ -43,7 +43,3 @@ ai_assist:
 ## টীকা ও সতর্কতা
 
 রিপোজিটরিটি MIT-লাইসেন্সপ্রাপ্ত ও ক্লোন করতে বিনামূল্যে, কিন্তু এটি স্বতন্ত্র সরঞ্জাম নয়: এতে Claude Code CLI ও Python 3.9 বা তার পরে লাগে, আর স্কিলগুলো ব্যবহারে Anthropic মডেলের ব্যবহার খরচ হয়, তাই সফটওয়্যার বিনামূল্যে কিন্তু ইনফারেন্স নয়। পূর্বশর্ত প্রস্তাবের সময় Claude ডোমেইন-বিশেষজ্ঞের ভূমিকা নেয়, আর ভ্যালিডেশন স্কিল অভ্যন্তরীণ গাণিতিক ও শিক্ষামূলক বৈশিষ্ট্য যাচাই করে, নির্দিষ্ট পাঠ্যক্রমের জন্য ওই সম্পর্কগুলো সঠিক কি না তা নয়; প্রশিক্ষককে এখনও গ্রাফটি পর্যালোচনা করতে হয়। প্রকল্পটি নতুন — তিনটি কমিট, কোনো রিলিজ নেই, এবং 27 নভেম্বর 2026-এ যাচাই করার সময় 35টি স্টার ও 5টি ফর্ক — আর এর নিজের অবদান-নির্দেশিকায় প্রকৃত শিক্ষার্থী-ডেটার বিরুদ্ধে অভিজ্ঞতাভিত্তিক যাচাই ও LMS ইন্টিগ্রেশন বাকি কাজ হিসেবে তালিকাভুক্ত।
-
-## সংযুক্ত ধারণা
-
-[[adaptive-learning|অ্যাডাপটিভ লার্নিং]], [[knowledge-graph|জ্ঞান-গ্রাফ]], [[assessment|মূল্যায়ন]], [[personalized-learning|ব্যক্তিগতকৃত শিখন]], [[learning-analytics|শিক্ষণ বিশ্লেষণ]], [[curriculum-design|পাঠ্যক্রম নকশা]], [[intelligent-tutoring|এআই টিউটরিং / ইন্টেলিজেন্ট টিউটরিং]]

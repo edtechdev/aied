@@ -21,9 +21,9 @@ connected_resources: [teaching-ai, pedagogical-promptbook, ai-infused-assignment
 connected_concepts: [ai-literacy, critical-ai-literacy, learning-design, curriculum-design, process-oriented-assessment, assessment, authentic-assessment, academic-integrity, ai-detection, ai-use-disclosure, framing-ai-use-for-students, educational-policy-ai, educational-development, intelligent-tutoring, generative-ai, llm, agentic-ai, student-ai-interaction, privacy, scaffolding, metacognition, feedback, higher-ed]
 title: "GT Academic AI Playbook"
 summary: "Open-accessverzameling van 67 vakinitiatieven van Georgia Tech die documenteert hoe docenten AI gebruikten, over AI onderwezen en hun onderwijs als reactie op AI herontwierpen, gevolgd door 20 gesynthetiseerde lessen in vier thema's."
-updated: "2026-12-16T20:49:36-05:00"
+updated: "2026-12-23T04:28:27-05:00"
 translation_of: "resources/georgia-tech-academic-ai-playbook"
-source_updated: "2026-12-16T14:34:11-05:00"
+source_updated: "2026-12-23T04:28:27-05:00"
 translation_note: "Automatische machinale vertaling van deze Engelse pagina, nog niet nagekeken door een moedertaalspreker."
 contributors: [editor]
 ai_assist:
@@ -52,29 +52,3 @@ Voor toetsing en beleid bevelen de lessen bewijs uit het proces aan in plaats va
 Docenten kunnen de playbook doorzoeken op discipline of vakcontext om een bijna-voorbeeld te vinden voordat ze hun eigen versie ontwerpen, en de drie sectielabels maken het makkelijk om te zien of een play gaat over AI gebruiken, over AI onderwijzen of over reageren op de aanwezigheid van AI. De hoofdstukken modelleren concrete keuzes voor [[learning-design|vakontwerp]] voor [[ai-literacy|AI-geletterdheid]] en [[process-oriented-assessment|procesgerichte toetsing]], en het lessenhoofdstuk is een korte briefing voor docentontwikkelaars en opleidingsleiders.
 
 De bundel is beschrijvende praktijkverslaggeving uit één instelling, geselecteerd via een interne oproep tot bijdragen (139 eerste inzendingen plus 38 latere voorstellen), geen reeks gecontroleerde uitkomststudies. De resultaten zijn vooral de eigen verslagen van docenten, tool-specifieke details zullen verouderen, en de gesynthetiseerde lessen zijn de interpretatie van de redactie van een zelfgeselecteerde set klasvoorbeelden.
-
-## Gerelateerde concepten
-
-- [[ai-literacy]]
-- [[critical-ai-literacy]]
-- [[learning-design]]
-- [[curriculum-design]]
-- [[process-oriented-assessment]]
-- [[assessment]]
-- [[authentic-assessment]]
-- [[academic-integrity]]
-- [[ai-detection]]
-- [[ai-use-disclosure]]
-- [[framing-ai-use-for-students]]
-- [[educational-policy-ai]]
-- [[educational-development]]
-- [[intelligent-tutoring]]
-- [[generative-ai]]
-- [[llm]]
-- [[agentic-ai]]
-- [[student-ai-interaction]]
-- [[privacy]]
-- [[scaffolding]]
-- [[metacognition]]
-- [[feedback]]
-- [[higher-ed]]

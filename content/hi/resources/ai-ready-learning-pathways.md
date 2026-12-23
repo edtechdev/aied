@@ -19,9 +19,9 @@ connected_resources: [experience-ai, learning-design-wiki]
 connected_concepts: [ai-literacy, pedagogical-patterns, secondary-education, k-12, curriculum-design, scaffolding, metacognition, authentic-assessment, career-development-and-readiness, formative-assessment]
 title: "AI-तैयार अधिगम मार्ग"
 summary: "Digital Promise का मुफ़्त K-12 कार्यक्रम जो छात्र-AI अंतःक्रिया की योजना के लिए आठ AI इंटरेक्शन रूटीन को शिक्षकों के टूलकिट के साथ जोड़ता है, ताकि मौजूदा पाठ्यक्रमों में AI साक्षरता और उद्योग-संरेखित क्रेडेंशियल शामिल किए जा सकें।"
-updated: "2026-12-16T20:43:54-05:00"
+updated: "2026-12-23T04:28:27-05:00"
 translation_of: "resources/ai-ready-learning-pathways"
-source_updated: "2026-12-16T08:25:18-05:00"
+source_updated: "2026-12-23T04:28:27-05:00"
 translation_note: "यह अंग्रेज़ी पेज का ऑटोमैटिक अनुवाद है और इसकी अभी तक किसी मूल भाषी ने समीक्षा नहीं की है।"
 contributors: [editor]
 ai_assist:
@@ -59,16 +59,3 @@ K-12 शिक्षक, निर्देशात्मक कोच और �
 ## टिप्पणियाँ और चेतावनियाँ
 
 कार्यक्रम सीखने के परिणामों का कोई अध्ययन प्रस्तुत नहीं करता। रूटीन डिज़ाइन के सहारे हैं, और क्रेडेंशियल के लाभ तथा करियर पथों के दावे स्वतंत्र निष्कर्षों के बजाय Digital Promise का कार्यक्रम-ढाँचा हैं। स्कूलों को यह जाँचना चाहिए कि किसी क्रेडेंशियल को स्थानीय नियोक्ता मान्यता देते हैं या नहीं और वह स्नातक-काग़ज़ातीय आवश्यकताओं में फ़िट बैठता है क्या, और किसी विक्रेता प्लेटफ़ॉर्म को अपनाने से पहले डेटा और निजता की शर्तें समीक्षा करनी चाहिए। कार्यक्रम अपने टूल को मुफ़्त बताता है, पर कोई ओपन लाइसेंस नहीं बताता, इसलिए टूलकिट से आगे पुनरुपयोग की जाँच करनी चाहिए।
-
-## संबंधित अवधारणाएँ
-
-- [[ai-literacy]]
-- [[pedagogical-patterns]]
-- [[secondary-education]]
-- [[k-12]]
-- [[curriculum-design]]
-- [[scaffolding]]
-- [[metacognition]]
-- [[authentic-assessment]]
-- [[career-development-and-readiness]]
-- [[formative-assessment]]

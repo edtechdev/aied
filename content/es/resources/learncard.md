@@ -1,7 +1,7 @@
 ---
 title: "LearnCard"
 created: "2026-12-13T14:30:00-05:00"
-updated: "2026-12-16T20:53:48-05:00"
+updated: "2026-12-23T04:28:27-05:00"
 type: resource
 summary: "Un monedero, un SDK y una red de código abierto para W3C Verifiable Credentials, con una CLI y una skill para agentes con la que emitir insignias, y un conector MCP que permite a Claude o ChatGPT leer las credenciales de un estudiante y guardar resúmenes de sesión como registros verificables."
 url: https://learncard.com/
@@ -19,7 +19,7 @@ level: [k 12, higher ed]
 confidence: high
 translation_of: resources/learncard
 translation_note: "Esta es una traducción automática de la página en inglés y todavía no ha sido revisada por una persona hablante nativa."
-source_updated: "2026-12-16T03:20:22-05:00"
+source_updated: "2026-12-23T04:28:27-05:00"
 contributors: [editor]
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
@@ -56,9 +56,3 @@ Secretarías y oficinas de registro, diseñadores de programas y equipos de [[ed
 Las funciones orientadas a la IA se apoyan en niveles de pago del chat, y el conector lee un monedero solo si quien aprende lo concede. Emitir en producción es una acción en el mundo real: la documentación para agentes dice que un envío no se puede recuperar, y la semilla en el `.env` de una carpeta es toda la autoridad del emisor, así que la regla de staging primero de la CLI no es ceremonia. Las insignias digitales tienen una larga historia de baja adopción, y un formato estándar resuelve la verificación, no si alguien verifica.
 
 La misma fundación gestiona LearnCloud, ScoutPass (el monedero de World Scouting, que según ella emitió más de 70,000 insignias en su primera semana), SuperSkills! con la LEGO Foundation, Metaversity, Skills Bridge y el Internet of Education.
-
-## Conceptos conectados
-
-- [[learner-identity]]
-- [[open-source]]
-- [[edtech-platform]]

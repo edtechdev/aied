@@ -1,7 +1,7 @@
 ---
 title: "SkillNet"
 created: "2026-12-04T10:43:15-05:00"
-updated: "2026-12-04T10:43:15-05:00"
+updated: "2026-12-23T04:28:27-05:00"
 type: resource
 summary: "Constructor de cursuri cu sursă deschisă, găzduit propriu, care transformă un subiect sau documente încărcate în lecții, exerciții, un tutore fundamentat și interfețe generate pe loc cu OpenUI."
 url: https://skillnet.es/
@@ -19,7 +19,7 @@ confidence: high
 connected_concepts: [adaptive-learning, generative-ai, personalized-learning, open-source]
 contributors: [editor]
 translation_of: resources/skillnet
-source_updated: "2026-12-16T14:34:11-05:00"
+source_updated: "2026-12-23T04:28:27-05:00"
 translation_note: "Traducere automată acestei pagini în limba engleză, încă neverificată de un vorbitor nativ."
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
@@ -43,10 +43,3 @@ Echipe de [[adaptive-learning|învățare adaptivă]] care vor să inspecteze ș
 ## Note și precauții
 
 Găzduirea proprie este modelul de acces: software-ul este gratuit, dar inferența modelului o plătești tu, printr-un furnizor compatibil OpenAI sau un model local. OpenUI este la un API 0.2.x despre care propriii integratori se așteaptă să se strice, motiv pentru care SkillNet fixează versiuni exacte și ține un test de derivă. Stratul reactiv oprit este o limită reală pentru [[personalized-learning|personalizare]]: sistemul poate schimba ce interfață vede un cursant, nu îl poate lăsa să acționeze prin ea și să trimită asta înapoi. Formularea site-ului este că generarea bună de experiențe interactive este încă scumpă și lentă, iar cele mai timpurii exemple sunt demonstrații și nu o capacitate generală.
-
-## Concepte conexe
-
-- [[generative-ai|IA generativă]]
-- [[adaptive-learning|Învățare adaptivă]]
-- [[personalized-learning|Personalizare]]
-- [[open-source|Sursă deschisă]]

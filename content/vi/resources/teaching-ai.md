@@ -21,9 +21,9 @@ connected_resources: [pedagogical-promptbook, ai-infused-assignment-playbook]
 connected_concepts: [ai-literacy, critical-ai-literacy, writing-education, teacher-education, higher-ed, curriculum-design, pedagogical-patterns, academic-integrity, generative-ai, assessment, professional-training]
 title: "Dạy AI: Đề cương, Sư phạm và Thực tiễn tốt nhất trong Giáo dục Đại học"
 summary: "Tuyển tập biên tập truy cập mở gồm 50 chương khóa học AI đại học, ghi lại đề cương, sư phạm, chính sách đạo đức và liêm chính, bài tập, đánh giá, đề cương từng tuần, thực tiễn tốt nhất và kế hoạch tương lai."
-updated: "2026-12-16T20:49:36-05:00"
+updated: "2026-12-23T04:28:27-05:00"
 translation_of: "resources/teaching-ai"
-source_updated: "2026-12-16T10:58:00-05:00"
+source_updated: "2026-12-23T04:28:27-05:00"
 translation_note: "Bản dịch máy tự động của trang tiếng Anh này, chưa được người bản ngữ xem xét."
 contributors: [editor]
 ai_assist:
@@ -52,17 +52,3 @@ Giảng viên giáo dục đại học, nhà thiết kế giảng dạy, ngườ
 ## Ghi chú và lưu ý
 
 Tuyển tập ghi lại các khóa học được dạy theo hình thức trực tiếp, trực tuyến và kết hợp ở bậc đại học và sau đại học, chủ yếu tại các cơ sở giáo dục Hoa Kỳ. Công cụ khóa học và chính sách AI cũ đi nhanh, nên người đọc nên kiểm tra xem một công cụ còn tồn tại hay không và liệu chính sách địa phương có cho phép cách sử dụng được mô tả hay không. Giấy phép CC BY-NC cho phép tái sử dụng và thích ứng cho mục đích phi thương mại có ghi công.
-
-## Khái niệm liên quan
-
-- [[ai-literacy]]
-- [[critical-ai-literacy]]
-- [[writing-education]]
-- [[teacher-education]]
-- [[higher-ed]]
-- [[curriculum-design]]
-- [[pedagogical-patterns]]
-- [[academic-integrity]]
-- [[generative-ai]]
-- [[assessment]]
-- [[professional-training]]

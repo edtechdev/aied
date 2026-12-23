@@ -21,9 +21,9 @@ connected_resources: [teaching-ai, pedagogical-promptbook, ai-infused-assignment
 connected_concepts: [ai-literacy, critical-ai-literacy, learning-design, curriculum-design, process-oriented-assessment, assessment, authentic-assessment, academic-integrity, ai-detection, ai-use-disclosure, framing-ai-use-for-students, educational-policy-ai, educational-development, intelligent-tutoring, generative-ai, llm, agentic-ai, student-ai-interaction, privacy, scaffolding, metacognition, feedback, higher-ed]
 title: "GT Academic AI Playbook"
 summary: "คอลเลกชันแบบเปิดจาก Georgia Institute of Technology ที่รวบรวม 67 ความคิดริเริ่มในรายวิชาจริง จากคณาจารย์และเจ้าหน้าที่ทุกวิทยาลัย บันทึกว่าผู้สอนใช้ AI สอนเกี่ยวกับ AI และออกแบบการสอนใหม่เพื่อตอบสนองต่อ AI อย่างไร ตามด้วยบทเรียนที่สังเคราะห์แล้ว 20 ข้อ ในสี่ธีม ที่สรุปแนวปฏิบัติสำหรับการสอน การประเมิน และนโยบาย"
-updated: "2026-12-16T20:49:36-05:00"
+updated: "2026-12-23T04:28:27-05:00"
 translation_of: "resources/georgia-tech-academic-ai-playbook"
-source_updated: "2026-12-16T14:34:11-05:00"
+source_updated: "2026-12-23T04:28:27-05:00"
 translation_note: "คำแปลนี้สร้างด้วยเครื่องแปลอัตโนมัติจากหน้าภาษาอังกฤษ และยังไม่ผ่านการตรวจทานโดยเจ้าของภาษา"
 contributors: [editor]
 ai_assist:
@@ -52,29 +52,3 @@ ai_assist:
 ผู้สอนสามารถค้นหาหนังสือ playbook ตามสาขาวิชาหรือบริบทของรายวิชาเพื่อหาตัวอย่างใกล้เคียงก่อนออกแบบฉบับของตน และป้ายชื่อสามส่วนทำให้เห็นได้ง่ายว่า play นั้นเกี่ยวกับการใช้ AI การสอนเกี่ยวกับ AI หรือการตอบสนองต่อการมีอยู่ของ AI บทต่าง ๆ เป็นแบบอย่างการเลือก[[learning-design|การออกแบบรายวิชา]]ที่เป็นรูปธรรมสำหรับ[[ai-literacy|การรู้เท่าทัน AI]]และ[[process-oriented-assessment|การประเมินที่มุ่งกระบวนการ]] และบทว่าด้วยบทเรียนเป็นสรุปสั้นที่กระชับสำหรับนักพัฒนาคณาจารย์และผู้นำภาควิชา
 
 คอลเลกชันนี้เป็นการรายงานเชิงพรรณนาจากผู้ปฏิบัติในสถาบันเดียว คัดเลือกผ่านการเรียกส่งผลงานภายใน (139 ผลงานส่งแรกเริ่ม บวก 38 ข้อเสนอภายหลัง) มิใช่ชุดการศึกษาผลลัพธ์แบบมีการควบคุม ผลลัพธ์ส่วนใหญ่เป็นเรื่องเล่าของผู้สอนเอง รายละเอียดเฉพาะเครื่องมือจะล้าสมัยตามเวลา และบทเรียนที่สังเคราะห์ขึ้นเป็นการตีความของบรรณาธิการต่อตัวอย่างห้องเรียนที่คัดเลือกกันเอง
-
-## แนวคิดที่เชื่อมโยง
-
-- [[ai-literacy]]
-- [[critical-ai-literacy]]
-- [[learning-design]]
-- [[curriculum-design]]
-- [[process-oriented-assessment]]
-- [[assessment]]
-- [[authentic-assessment]]
-- [[academic-integrity]]
-- [[ai-detection]]
-- [[ai-use-disclosure]]
-- [[framing-ai-use-for-students]]
-- [[educational-policy-ai]]
-- [[educational-development]]
-- [[intelligent-tutoring]]
-- [[generative-ai]]
-- [[llm]]
-- [[agentic-ai]]
-- [[student-ai-interaction]]
-- [[privacy]]
-- [[scaffolding]]
-- [[metacognition]]
-- [[feedback]]
-- [[higher-ed]]

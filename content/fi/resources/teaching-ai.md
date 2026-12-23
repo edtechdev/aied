@@ -21,9 +21,9 @@ connected_resources: [pedagogical-promptbook, ai-infused-assignment-playbook]
 connected_concepts: [ai-literacy, critical-ai-literacy, writing-education, teacher-education, higher-ed, curriculum-design, pedagogical-patterns, academic-integrity, generative-ai, assessment, professional-training]
 title: "Tekoälyn opettaminen: opetussuunnitelmat, pedagogiikka ja parhaat käytännöt korkeakouluopetuksessa"
 summary: "Avoin toimitettu kokoelma, jossa 50 korkeakoulukurssien tekoälylukua dokumentoi kurssien jäsennykset, pedagogiikan, etiikka- ja rehellisyyskäytännöt, tehtävät, arvioinnin, viikoittaiset suunnitelmat, parhaat käytännöt ja tulevat suunnitelmat tekoälylukutaidon, kirjoittamisen, opettajankoulutuksen ja alakohtaisen käytännön alueilta."
-updated: "2026-12-16T20:43:54-05:00"
+updated: "2026-12-23T04:28:27-05:00"
 translation_of: "resources/teaching-ai"
-source_updated: "2026-12-16T10:58:00-05:00"
+source_updated: "2026-12-23T04:28:27-05:00"
 translation_note: "Tämän englanninkielisen sivun automaattinen konekäännös, jota ei ole vielä tarkastanut äidinkielinen puhuja."
 contributors: [editor]
 ai_assist:
@@ -52,17 +52,3 @@ Korkeakouluopettajille, oppimisympäristösuunnittelijoille, tiedekunnan kehitt�
 ## Huomioita ja varauksia
 
 Kokoelma dokumentoi kursseja, joita on opetettu lähi-, verkko- ja monimuotoisesti perus- ja jatko-opiskelijatasoilla pääosin yhdysvaltalaisissa instituutioissa. Kurssityökalut ja tekoälyä koskevat käytännöt vanhenevat nopeasti, joten lukijoiden tulisi tarkistaa, onko työkalu yhä olemassa ja salliiko paikallinen käytäntö kuvatun käytön. CC BY-NC-lisenssi sallii uudelleenkäytön ja muokkaamisen ei-kaupallisiin tarkoituksiin nimeäminen säilyttäen.
-
-## Liittyvät käsitteet
-
-- [[ai-literacy]]
-- [[critical-ai-literacy]]
-- [[writing-education]]
-- [[teacher-education]]
-- [[higher-ed]]
-- [[curriculum-design]]
-- [[pedagogical-patterns]]
-- [[academic-integrity]]
-- [[generative-ai]]
-- [[assessment]]
-- [[professional-training]]

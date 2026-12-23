@@ -1,7 +1,7 @@
 ---
 title: "LearnCard"
 created: "2026-12-13T14:40:00-05:00"
-updated: "2026-12-16T20:53:48-05:00"
+updated: "2026-12-23T04:28:27-05:00"
 type: resource
 summary: "ארנק, SDK ורשת בקוד פתוח ל-W3C Verifiable Credentials, עם CLI ומיומנות סוכן להנפקת תגים ומחבר MCP שמאפשר ל-Claude או ל-ChatGPT לקרוא את האישורים של לומד ולשמור סיכומי מפגש בחזרה כרשומות ניתנות לאימות."
 url: https://learncard.com/
@@ -19,7 +19,7 @@ level: [k 12, higher ed]
 confidence: high
 translation_of: resources/learncard
 translation_note: "תרגום אוטומטי של העמוד באנגלית, שטרם נבדק בידי דובר/ת שפת אם."
-source_updated: "2026-12-16T03:20:22-05:00"
+source_updated: "2026-12-23T04:28:27-05:00"
 contributors: [editor]
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
@@ -56,9 +56,3 @@ connected_concepts: [learner-identity, open-source, edtech-platform]
 התכונות הפונות ל-AI נשענות על דרגות צ'אט בתשלום, והמחבר קורא ארנק רק אם הלומד מעניק לכך רשות. הנפקה בפרודקשן היא פעולה בעולם האמיתי: תיעוד הסוכן אומר שאין אפשרות לבטל שליחה, וה-seed בקובץ `.env` של תיקייה הוא כל סמכותו של המנפיק, ולכן כלל ה-staging-first של ה-CLI אינו טקס. לתגים דיגיטליים היסטוריה ארוכה של אימוץ נמוך, ופורמט תקני פותר אימות — לא את השאלה אם מישהו מאמת.
 
 אותה קרן מפעילה את LearnCloud, ScoutPass (הארנק של World Scouting, שלדבריה הנפיק יותר מ-70,000 תגים בשבוע הראשון), SuperSkills! עם קרן LEGO, Metaversity, את Skills Bridge, ואת Internet of Education.
-
-## מושגים מחוברים
-
-- [[learner-identity]]
-- [[open-source]]
-- [[edtech-platform]]

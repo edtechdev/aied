@@ -17,9 +17,9 @@ audience: [researchers, educational technology developers, instructional designe
 level: [middle school]
 connected_concepts: [intelligent-tutoring, llm, agentic-ai, knowledge-tracing, assessment, explainable-ai]
 created: "2026-11-28T18:30:00-05:00"
-updated: "2026-12-09T22:45:00-05:00"
+updated: "2026-12-23T04:28:27-05:00"
 translation_of: resources/es-llms-toolkit
-source_updated: "2026-12-16T14:34:11-05:00"
+source_updated: "2026-12-23T04:28:27-05:00"
 translation_note: "영어 페이지의 자동 번역이며, 아직 원어민의 검수를 받지 않았습니다."
 contributors: [editor]
 ai_assist:
@@ -44,7 +44,3 @@ ai_assist:
 ## 참고사항과 유의점
 
 이 툴킷은 연구 프로토타입이며 LMS 통합이나 호스팅형 튜터링 서비스가 아닙니다. 실행에는 Python이 필요하고, LLM 판정기와 렌더러에는 제공자 API 키가 필요합니다. MIT 라이선스는 코드에 적용될 뿐 모델 사용에는 적용되지 않습니다. 샌드박스와 평가 데이터는 저자들이 직접 공개한 것이며, 저장소에는 태그된 릴리스가 없고 2026-11-27 확인 시 스타가 2개였으므로, 유지 관리되는 제품이 아니라 초기 재현 패키지로 다루어야 합니다. 벤치마크와 루브릭은 이 논문의 교육적 규칙을 부호화한 것이므로, 다른 튜터를 평가하는 데 사용하는 것은 그 규칙이 옳은 기준이라고 가정하는 것이며, 바로 그것이 별도의 평가가 검증해야 할 질문입니다.
-
-## 연결된 개념
-
-[[intelligent-tutoring|지능형 튜터링]], [[llm|대규모 언어 모델]], [[agentic-ai|에이전틱 AI]], [[knowledge-tracing|지식 추적]], [[assessment|평가]], [[explainable-ai|설명 가능한 AI]]

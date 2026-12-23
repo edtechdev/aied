@@ -21,9 +21,9 @@ connected_resources: [pedagogical-promptbook, ai-infused-assignment-playbook]
 connected_concepts: [ai-literacy, critical-ai-literacy, writing-education, teacher-education, higher-ed, curriculum-design, pedagogical-patterns, academic-integrity, generative-ai, assessment, professional-training]
 title: "Teaching AI: Syllabi, Pedagogy, and Best Practices in Higher Education"
 summary: "Сборник с отворен достъп от 50 глави за курсове по AI във висшето образование, документиращи учебни програми, педагогика, политики за етика и академична честност, задания, оценяване, седмични планове, добри практики и бъдещи планове по AI грамотност, писане, подготовка на учители и дисциплинарна практика."
-updated: "2026-12-16T20:43:54-05:00"
+updated: "2026-12-23T04:28:27-05:00"
 translation_of: "resources/teaching-ai"
-source_updated: "2026-12-16T10:58:00-05:00"
+source_updated: "2026-12-23T04:28:27-05:00"
 translation_note: "Автоматичен машинен превод на тази английска страница, който още не е проверен от носител на езика."
 contributors: [editor]
 ai_assist:
@@ -52,17 +52,3 @@ ai_assist:
 ## Бележки и предупреждения
 
 Сборникът документира курсове, преподавани лице в лице, онлайн и в смесен формат на бакалавърско и магистърско ниво, предимно в американски институции. Инструментите в курсовете и политиките за AI остаряват бързо, затова читателите следва да проверят дали даден инструмент още съществува и дали местна политика позволява описаното използване. Лицензът CC BY-NC разрешава повторно използване и адаптация за нетърговски цели с посочване на автора.
-
-## Свързани понятия
-
-- [[ai-literacy]]
-- [[critical-ai-literacy]]
-- [[writing-education]]
-- [[teacher-education]]
-- [[higher-ed]]
-- [[curriculum-design]]
-- [[pedagogical-patterns]]
-- [[academic-integrity]]
-- [[generative-ai]]
-- [[assessment]]
-- [[professional-training]]

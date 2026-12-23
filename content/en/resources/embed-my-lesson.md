@@ -1,7 +1,7 @@
 ---
 title: "EmbedMy Lesson"
 created: "2026-12-13T09:16:40-05:00"
-updated: "2026-12-13T09:17:40-05:00"
+updated: "2026-12-23T04:28:27-05:00"
 type: resource
 summary: "An open-source app and connector for ChatGPT, Claude and Grok that turns a described lesson into a playable H5P activity — any of 55 content types — inside the chat reply, and hands back a .h5p file for Moodle or WordPress."
 url: https://embed-my.org/
@@ -46,10 +46,3 @@ Instructors and instructional designers who want H5P-style interactivity but not
 ## Notes and caveats
 
 It is free, MIT-licensed and needs no account; the site says files stay on the device and the server keeps nothing, with details on its privacy page. The efficiency claim — that about 70% of an activity is written by the browser build, 1,730 tokens against 5,680 for the same lesson asked plainly — is the project's own measurement of [[llm|model]] output, useful as a direction rather than a benchmark. The generated questions are the chat's, so every activity needs checking before learners meet it. Packages are built with current H5P libraries and need Moodle 4.5.11, 5.0.7, 5.1.4 or later, or the WordPress H5P plugin 1.17 or later. The site is not affiliated with H5P Group.
-
-## Connected Concepts
-
-- [[formative-assessment]]
-- [[learning-design]]
-- [[generative-ai]]
-- [[llm]]

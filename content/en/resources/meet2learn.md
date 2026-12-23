@@ -1,7 +1,7 @@
 ---
 title: "Meet2Learn"
 created: "2026-12-13T09:50:00-05:00"
-updated: "2026-12-16T14:34:11-05:00"
+updated: "2026-12-23T04:28:27-05:00"
 type: resource
 summary: "A free plain-language digest of AI-in-education research — 2,618 summaries across 11 topics — with a source block on every page and a concept-level synthesis view, including older and paywalled studies this knowledge base does not carry."
 url: https://meet2learn.com/
@@ -49,9 +49,3 @@ Meet2Learn and the AI Ed pages at edtechdev.github.io/aied are similar in scale 
 ## Notes and caveats
 
 Reading needs no account, but likes, comments, saves and the digest do. Reach figures (802,000+ reads) and the synthesis counts are the site's own.
-
-## Connected Concepts
-
-- [[interpreting-and-applying-aied-research]]
-- [[ai-literacy]]
-- [[critical-ai-literacy]]

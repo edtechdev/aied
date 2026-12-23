@@ -1,7 +1,7 @@
 ---
 title: "Experience AI"
 created: "2026-12-13T14:30:00-05:00"
-updated: "2026-12-13T14:30:00-05:00"
+updated: "2026-12-23T04:28:27-05:00"
 type: resource
 summary: "Bezplatné výukové lekce o AI a strojovém učení připravené do výuky pro věk 8 až 16 let od Raspberry Pi Foundation a Google DeepMind: plány hodin, prezentace, pracovní listy, videa, hodnocení a slovníčky ke stažení s bezplatným účtem."
 url: https://experience-ai.org/
@@ -17,7 +17,7 @@ level: [k 12]
 confidence: high
 translation_of: resources/experience-ai
 translation_note: "Automatický strojový překlad této anglické stránky, který ještě nebyl zkontrolován rodilým mluvčím."
-source_updated: "2026-12-13T09:14:17-05:00"
+source_updated: "2026-12-23T04:28:27-05:00"
 contributors: [editor]
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
@@ -46,10 +46,3 @@ Středoškolští učitelé a vedoucí kroužků bez zázemí v AI a [[curriculu
 ## Poznámky a upozornění
 
 Stažení vyžaduje bezplatný účet Raspberry Pi Foundation a krátký formulář o tom, jak budou zdroje využity, takže jde o bezplatný přístup s účtem, ne o otevřené stahování. Podmínky webu si vyhrazují duševní vlastnictví k obsahu a neuvádějí otevřenou licenci, takže opětovné použití nad rámec výuky ve třídě vyžaduje svolení. Čísla o dosahu programu — desítky tisíc vzdělavatelů, miliony žáků, více než 180 zemí — jsou jeho vlastní zprávou o dopadu. Materiály nesou razítka aktualizací a web nabízí kolem čtyřiceti lokalizovaných verzí, některé vzniklé s místními partnerskými organizacemi.
-
-## Související pojmy
-
-- [[ai-literacy]]
-- [[machine-learning]]
-- [[generative-ai]]
-- [[curriculum-design]]

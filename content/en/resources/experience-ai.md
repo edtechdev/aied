@@ -1,7 +1,7 @@
 ---
 title: "Experience AI"
 created: "2026-12-13T09:13:17-05:00"
-updated: "2026-12-13T09:14:17-05:00"
+updated: "2026-12-23T04:28:27-05:00"
 type: resource
 summary: "Free classroom-ready AI and machine-learning lessons for ages 8 to 16 from the Raspberry Pi Foundation and Google DeepMind: lesson plans, slide decks, worksheets, videos, assessments and glossaries, downloadable with a free account."
 url: https://experience-ai.org/
@@ -41,10 +41,3 @@ Secondary teachers and club leaders with no AI background, and the [[curriculum-
 ## Notes and caveats
 
 Downloading requires a free Raspberry Pi Foundation account and a short form about how the resources will be used, so this is free with an account rather than open download. The site's terms reserve intellectual property in its content and state no open license, so reuse beyond classroom teaching needs permission. The program's reach figures — tens of thousands of educators, millions of learners, more than 180 countries — are its own impact reporting. Material carries update stamps, and the site offers around forty localized versions, some produced with local partner organizations.
-
-## Connected Concepts
-
-- [[ai-literacy]]
-- [[machine-learning]]
-- [[generative-ai]]
-- [[curriculum-design]]

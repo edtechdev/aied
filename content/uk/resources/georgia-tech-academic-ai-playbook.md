@@ -21,9 +21,9 @@ connected_resources: [teaching-ai, pedagogical-promptbook, ai-infused-assignment
 connected_concepts: [ai-literacy, critical-ai-literacy, learning-design, curriculum-design, process-oriented-assessment, assessment, authentic-assessment, academic-integrity, ai-detection, ai-use-disclosure, framing-ai-use-for-students, educational-policy-ai, educational-development, intelligent-tutoring, generative-ai, llm, agentic-ai, student-ai-interaction, privacy, scaffolding, metacognition, feedback, higher-ed]
 title: "GT Academic AI Playbook"
 summary: "Відкрита збірка з 67 курсових ініціатив Georgia Tech, що документує, як викладачі використовували ШІ, навчали про ШІ та перебудовували викладання у відповідь на ШІ, а далі — 20 синтезованих уроків у чотирьох темах."
-updated: "2026-12-16T20:49:36-05:00"
+updated: "2026-12-23T04:28:27-05:00"
 translation_of: "resources/georgia-tech-academic-ai-playbook"
-source_updated: "2026-12-16T14:34:11-05:00"
+source_updated: "2026-12-23T04:28:27-05:00"
 translation_note: "Автоматичний переклад цієї англійської сторінки, не перевірений носієм мови."
 contributors: [editor]
 ai_assist:
@@ -52,29 +52,3 @@ ai_assist:
 Викладачі можуть шукати в книзі за дисципліною або контекстом курсу, щоб знайти близький приклад перед тим, як проєктувати власну версію, а три назви розділів дають змогу легко побачити, чи п'єса про використання ШІ, викладання про ШІ або реагування на присутність ШІ. Розділи моделюють конкретні вибори [[learning-design|проєктування курсів]] для [[ai-literacy|ШІ-грамотності]] й [[process-oriented-assessment|процесно-орієнтованого оцінювання]], а розділ з уроками — це компактний брифінг для розробників викладання й керівників кафедр.
 
 Збірка — це описова практична звітність з одного закладу, відібрана через внутрішній заклик до подань (139 початкових подань і ще 38 пізніших пропозицій), а не набір контрольованих досліджень результатів. Результати здебільшого є власними розповідями викладачів, деталі, прив'язані до інструментів, застаріють, а синтезовані уроки — це інтерпретація редакторів щодо самостійно відібраного набору класних прикладів.
-
-## Пов’язані поняття
-
-- [[ai-literacy]]
-- [[critical-ai-literacy]]
-- [[learning-design]]
-- [[curriculum-design]]
-- [[process-oriented-assessment]]
-- [[assessment]]
-- [[authentic-assessment]]
-- [[academic-integrity]]
-- [[ai-detection]]
-- [[ai-use-disclosure]]
-- [[framing-ai-use-for-students]]
-- [[educational-policy-ai]]
-- [[educational-development]]
-- [[intelligent-tutoring]]
-- [[generative-ai]]
-- [[llm]]
-- [[agentic-ai]]
-- [[student-ai-interaction]]
-- [[privacy]]
-- [[scaffolding]]
-- [[metacognition]]
-- [[feedback]]
-- [[higher-ed]]

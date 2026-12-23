@@ -17,9 +17,9 @@ audience: [researchers, educational technology developers, instructional designe
 level: [middle school]
 connected_concepts: [intelligent-tutoring, llm, agentic-ai, knowledge-tracing, assessment, explainable-ai]
 created: "2026-11-28T18:30:00-05:00"
-updated: "2026-12-09T22:45:00-05:00"
+updated: "2026-12-23T04:28:27-05:00"
 translation_of: resources/es-llms-toolkit
-source_updated: "2026-12-16T14:34:11-05:00"
+source_updated: "2026-12-23T04:28:27-05:00"
 translation_note: "Tämän englanninkielisen sivun automaattinen konekäännös, jota ei ole vielä tarkastanut äidinkielinen puhuja."
 contributors: [editor]
 ai_assist:
@@ -44,7 +44,3 @@ Tutkijoille, jotka haluavat toistaa tai kyseenalaistaa paperin vertailut, ja keh
 ## Huomioita ja varauksia
 
 Työkalupakki on tutkimusprototyyppi, ei LMS-integraatio tai isännöity tutorointipalvelu. Sen ajaminen vaatii Pythonin ja LLM-tuomaria ja renderöijää varten tarjoajan API-avaimet; MIT-lisenssi kattaa koodin, ei mallien käyttöä. Hiekkalaatikko ja arviointidata ovat tekijöiden oma julkaisu, eikä repositoriossa ollut merkittyjä julkaisuja ja siinä oli kaksi tähteä 27.11.2026 tarkistettuna, joten sitä kannattaa pitää varhaisena toistettavuuspakettina eikä ylläpidettynä tuotteena. Vertailu ja ruudukot koodaavat tämän paperin pedagogiset säännöt; niiden käyttäminen toisen ohjaajan arvioimiseen olettaa, että nämä säännöt ovat oikea standardi, ja juuri sitä erillisen arvioinnin pitäisi testata.
-
-## Liittyvät käsitteet
-
-[[intelligent-tutoring]], [[llm]], [[agentic-ai|agenttinen tekoäly]], [[knowledge-tracing]], [[assessment]], [[explainable-ai]]

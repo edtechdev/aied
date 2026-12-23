@@ -1,7 +1,7 @@
 ---
 title: "Meet2Learn"
 created: "2026-12-13T14:30:00-05:00"
-updated: "2026-12-13T14:30:00-05:00"
+updated: "2026-12-23T04:28:27-05:00"
 type: resource
 summary: "خلاصة مجانية بلغة بسيطة لأبحاث الذكاء الاصطناعي في التعليم — 2,618 خلاصة عبر 11 موضوعًا — مع كتلة مصدر في كل صفحة وعرض تركيب على مستوى المفاهيم، بما في ذلك دراسات أقدم وخلف جدران دفع لا تحملها قاعدة المعرفة هذه."
 url: https://meet2learn.com/
@@ -16,7 +16,7 @@ level: [k 12, higher ed]
 confidence: high
 translation_of: resources/meet2learn
 translation_note: "ترجمة آلية للصفحة الإنجليزية، لم يراجعها بعد متحدث أصلي."
-source_updated: "2026-12-16T14:34:11-05:00"
+source_updated: "2026-12-23T04:28:27-05:00"
 contributors: [editor]
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
@@ -50,9 +50,3 @@ Meet2Learn وصفحات AI Ed على edtechdev.github.io/aied متشابهان �
 ## ملاحظات وتحفظات
 
 لا تحتاج القراءة إلى حساب، لكن الإعجابات والتعليقات والحفظ والخلاصة البريدية تحتاج. وأرقام الوصول (802,000+ قراءة) وأعداد التركيب هي أرقام الموقع نفسه.
-
-## المفاهيم المرتبطة
-
-- [[interpreting-and-applying-aied-research]]
-- [[ai-literacy]]
-- [[critical-ai-literacy]]

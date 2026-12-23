@@ -21,9 +21,9 @@ connected_resources: [teaching-ai, pedagogical-promptbook, ai-infused-assignment
 connected_concepts: [ai-literacy, critical-ai-literacy, learning-design, curriculum-design, process-oriented-assessment, assessment, authentic-assessment, academic-integrity, ai-detection, ai-use-disclosure, framing-ai-use-for-students, educational-policy-ai, educational-development, intelligent-tutoring, generative-ai, llm, agentic-ai, student-ai-interaction, privacy, scaffolding, metacognition, feedback, higher-ed]
 title: "GT Academic AI Playbook"
 summary: "Колекција отвореног приступа од 67 иницијатива са Georgia Tech-а која документује како су наставници користили AI, подучавали о AI-ју и редизајнирали наставу као одговор на AI, праћена са 20 синтетизованих лекција у четири теме."
-updated: "2026-12-16T20:49:36-05:00"
+updated: "2026-12-23T04:28:27-05:00"
 translation_of: "resources/georgia-tech-academic-ai-playbook"
-source_updated: "2026-12-16T14:34:11-05:00"
+source_updated: "2026-12-23T04:28:27-05:00"
 translation_note: "Овај превод је машински генерисан са енглеске странице и још га није прегледао изворни говорник."
 contributors: [editor]
 ai_assist:
@@ -52,29 +52,3 @@ ai_assist:
 Наставници могу да претражују приручник по дисциплини или контексту курса да би пронашли близак пример пре него што дизајнирају сопствену верзију, а три ознаке одељака олакшавају да се види да ли је нека игра о коришћењу AI-ја, подучавању о AI-ју или реаговању на присуство AI-ја. Поглавља моделирају конкретне изборе [[learning-design|дизајна курса]] за [[ai-literacy|AI писменост]] и [[process-oriented-assessment|оцењивање усмерено на процес]], а поглавље са лекцијама је сажет брифинг за стручњаке за развој наставника и руководиоце катедри.
 
 Збирка је дескриптивно извештавање практичара из једне институције, одабрано кроз интерни позив за пријаве (139 првобитних пријава плус 38 каснијих предлога), а не скуп контролисаних студија исхода. Резултати су углавном сопствени извештаји наставника, детаљи везани за алате ће остарити, а синтетизоване лекције су интерпретација уредника самоизабраног скупа учионичних примера.
-
-## Повезани појмови
-
-- [[ai-literacy]]
-- [[critical-ai-literacy]]
-- [[learning-design]]
-- [[curriculum-design]]
-- [[process-oriented-assessment]]
-- [[assessment]]
-- [[authentic-assessment]]
-- [[academic-integrity]]
-- [[ai-detection]]
-- [[ai-use-disclosure]]
-- [[framing-ai-use-for-students]]
-- [[educational-policy-ai]]
-- [[educational-development]]
-- [[intelligent-tutoring]]
-- [[generative-ai]]
-- [[llm]]
-- [[agentic-ai]]
-- [[student-ai-interaction]]
-- [[privacy]]
-- [[scaffolding]]
-- [[metacognition]]
-- [[feedback]]
-- [[higher-ed]]

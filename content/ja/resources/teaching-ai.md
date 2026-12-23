@@ -21,9 +21,9 @@ connected_resources: [pedagogical-promptbook, ai-infused-assignment-playbook]
 connected_concepts: [ai-literacy, critical-ai-literacy, writing-education, teacher-education, higher-ed, curriculum-design, pedagogical-patterns, academic-integrity, generative-ai, assessment, professional-training]
 title: "AI を教える：高等教育におけるシラバス、教育学、ベストプラクティス"
 summary: "EdTech Books のオープンアクセス編纂集で、高等教育の AI コース 50 章を収録。シラバス、教育学、倫理と誠実性の方針、課題、評価、週ごとの日程、ベストプラクティス、今後の計画を、AI リテラシー、ライティング、教師教育、学問実践にわたって記録しています。"
-updated: "2026-12-16T20:43:54-05:00"
+updated: "2026-12-23T04:28:27-05:00"
 translation_of: "resources/teaching-ai"
-source_updated: "2026-12-16T10:58:00-05:00"
+source_updated: "2026-12-23T04:28:27-05:00"
 translation_note: "英語ページの自動翻訳です。母語話者による確認はまだ行われていません。"
 contributors: [editor]
 ai_assist:
@@ -52,17 +52,3 @@ AI を教えることについて抽象的な議論ではなく具体的なモ�
 ## 注記と注意点
 
 この集は、対面、オンライン、ブレンド形式で、学部および大学院レベルで教えられたコースを記録しており、ほとんどが米国の高等教育機関のものです。コースで使うツールと AI 方針はすぐに古くなるので、読者はツールがまだ存在するか、また地域の方針が説明された利用を認めているかを確認すべきです。CC BY-NC ライセンスは、出典を示すことを条件に、非営利目的での再利用と改変を認めています。
-
-## 関連する概念
-
-- [[ai-literacy]]
-- [[critical-ai-literacy]]
-- [[writing-education]]
-- [[teacher-education]]
-- [[higher-ed]]
-- [[curriculum-design]]
-- [[pedagogical-patterns]]
-- [[academic-integrity]]
-- [[generative-ai]]
-- [[assessment]]
-- [[professional-training]]

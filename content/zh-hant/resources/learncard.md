@@ -1,7 +1,7 @@
 ---
 title: "LearnCard"
 created: "2026-12-13T15:00:00-05:00"
-updated: "2026-12-19T13:30:44-05:00"
+updated: "2026-12-23T04:28:27-05:00"
 type: resource
 summary: "一套面向 W3C Verifiable Credentials 的開源錢包、SDK 與網路，配有用於核發徽章的 CLI 和代理技能，以及一個 MCP 連接器，可讓 Claude 或 ChatGPT 讀取學習者的憑證，並把工作階段摘要存回為可驗證紀錄。"
 url: https://learncard.com/
@@ -19,7 +19,7 @@ level: [k 12, higher ed]
 confidence: high
 translation_of: resources/learncard
 translation_note: "此頁面為英文頁面的機器翻譯，尚未經母語者審閱。"
-source_updated: "2026-12-16T03:20:22-05:00"
+source_updated: "2026-12-23T04:28:27-05:00"
 contributors: [editor]
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1214
@@ -60,9 +60,3 @@ connected_concepts: [learner-identity, open-source, edtech-platform]
 面向 AI 的功能依託付費的聊天訂閱層級，而連接器只有在學習者授權時才會讀取錢包。在正式環境核發是真實世界的動作：代理文件說一次傳送無法撤回，而某個資料夾 `.env` 裡的 seed 就是核發方的全部權限，所以 CLI 的「先上 staging」規則並非虛禮。數位徽章長期存在採用率偏低的問題，而一種標準格式解決的是驗證問題，不是有沒有人去驗證的問題。
 
 同一個基金會還營運 LearnCloud、ScoutPass（World Scouting 的錢包，據稱首週核發了 70,000 多枚徽章）、與 LEGO Foundation 合作的 SuperSkills!、Metaversity、Skills Bridge 以及 Internet of Education。
-
-## 相關概念
-
-- [[learner-identity]]
-- [[open-source]]
-- [[edtech-platform]]

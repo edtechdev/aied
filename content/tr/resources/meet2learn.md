@@ -1,7 +1,7 @@
 ---
 title: "Meet2Learn"
 created: "2026-12-13T15:00:00-05:00"
-updated: "2026-12-13T15:00:00-05:00"
+updated: "2026-12-23T04:28:27-05:00"
 type: resource
 summary: "YZ'nin eğitimdeki araştırmalarına dair ücretsiz, sade dilli bir özet derlemesi — 11 konuda 2,618 özet — her sayfada bir kaynak bloğu ve kavram düzeyinde bir sentez görünümüyle, bu bilgi tabanının taşımadığı daha eski ve ücretli duvar arkasındaki çalışmalar dahil."
 url: https://meet2learn.com/
@@ -16,7 +16,7 @@ level: [k 12, higher ed]
 confidence: high
 translation_of: resources/meet2learn
 translation_note: "Bu İngilizce sayfanın bir ana dili konuşanı tarafından gözden geçirilmemiş otomatik çevirisidir."
-source_updated: "2026-12-16T14:34:11-05:00"
+source_updated: "2026-12-23T04:28:27-05:00"
 contributors: [editor]
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
@@ -50,9 +50,3 @@ Meet2Learn ile edtechdev.github.io/aied adresindeki AI Ed sayfaları ölçek ve 
 ## Notlar ve uyarılar
 
 Okumak hesap gerektirmez, ama beğeniler, yorumlar, kaydetmeler ve derleme gerektirir. Erişim rakamları (802,000+ okuma) ve sentez sayıları sitenin kendisine aittir.
-
-## Bağlı kavramlar
-
-- [[interpreting-and-applying-aied-research]]
-- [[ai-literacy]]
-- [[critical-ai-literacy]]

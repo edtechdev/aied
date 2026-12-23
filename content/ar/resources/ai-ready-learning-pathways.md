@@ -19,9 +19,9 @@ connected_resources: [experience-ai, learning-design-wiki]
 connected_concepts: [ai-literacy, pedagogical-patterns, secondary-education, k-12, curriculum-design, scaffolding, metacognition, authentic-assessment, career-development-and-readiness, formative-assessment]
 title: "مسارات التعلّم الجاهزة للذكاء الاصطناعي"
 summary: "برنامج مجاني من Digital Promise للتعليم من الروضة إلى الصف الثاني عشر يزاوج ثمانية روتينات للتفاعل مع الذكاء الاصطناعي لتخطيط تفاعل الطلاب معه، مع مجموعة أدوات للمربّين لدمج محو أمية الذكاء الاصطناعي وبيانات الاعتماد المتوائمة مع الصناعة في المقررات القائمة."
-updated: "2026-12-16T20:43:54-05:00"
+updated: "2026-12-23T04:28:27-05:00"
 translation_of: "resources/ai-ready-learning-pathways"
-source_updated: "2026-12-16T08:25:18-05:00"
+source_updated: "2026-12-23T04:28:27-05:00"
 translation_note: "ترجمة آلية للصفحة الإنجليزية، لم يراجعها بعد متحدث أصلي."
 contributors: [editor]
 ai_assist:
@@ -59,16 +59,3 @@ ai_assist:
 ## ملاحظات وتحفظات
 
 لا يُبلّغ البرنامج عن دراسة لنتائج التعلّم. والروتينات سقالات تصميم، والادعاءات حول فوائد بيانات الاعتماد والمسارات المهنية هي تأطير البرنامج من جانب Digital Promise لا نتائج مستقلة. وينبغي للمدارس التحقق من أن بيان الاعتماد معترف به لدى أرباب العمل المحليين ويتوافق مع متطلبات التخرّج، ومراجعة شروط البيانات والخصوصية قبل تبنّي منصة مورّد. ويصف البرنامج أدواته بأنها مجانية، لكنه لا يذكر ترخيصًا مفتوحًا، لذا ينبغي التحقق من إعادة الاستخدام خارج مجموعة الأدوات.
-
-## المفاهيم المرتبطة
-
-- [[ai-literacy]]
-- [[pedagogical-patterns]]
-- [[secondary-education]]
-- [[k-12]]
-- [[curriculum-design]]
-- [[scaffolding]]
-- [[metacognition]]
-- [[authentic-assessment]]
-- [[career-development-and-readiness]]
-- [[formative-assessment]]

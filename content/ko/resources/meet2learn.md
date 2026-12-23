@@ -1,7 +1,7 @@
 ---
 title: "Meet2Learn"
 created: "2026-12-13T14:40:00-05:00"
-updated: "2026-12-13T14:40:00-05:00"
+updated: "2026-12-23T04:28:27-05:00"
 type: resource
 summary: "AI 교육 연구를 무료로 평이하게 정리한 다이제스트로, 11개 주제에 걸친 2,618편의 요약과 모든 페이지의 출처 블록, 개념 수준의 통합 보기를 제공하며, 이 지식베이스가 다루지 않는 오래된 연구와 구독이 필요한 연구도 포함합니다."
 url: https://meet2learn.com/
@@ -16,7 +16,7 @@ level: [k 12, higher ed]
 confidence: high
 translation_of: resources/meet2learn
 translation_note: "영어 페이지의 자동 번역이며, 아직 원어민의 검수를 받지 않았습니다."
-source_updated: "2026-12-16T14:34:11-05:00"
+source_updated: "2026-12-23T04:28:27-05:00"
 contributors: [editor]
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
@@ -50,9 +50,3 @@ Meet2Learn과 edtechdev.github.io/aied의 AI Ed 페이지는 규모와 독자가
 ## 참고사항과 유의점
 
 읽는 데는 계정이 필요 없지만 좋아요, 댓글, 저장, 다이제스트에는 필요합니다. 도달 수치(802,000회 이상 읽기)와 통합 집계는 사이트 자체의 것입니다.
-
-## 연결된 개념
-
-- [[interpreting-and-applying-aied-research]]
-- [[ai-literacy]]
-- [[critical-ai-literacy]]

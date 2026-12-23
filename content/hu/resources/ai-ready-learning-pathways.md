@@ -19,9 +19,9 @@ connected_resources: [experience-ai, learning-design-wiki]
 connected_concepts: [ai-literacy, pedagogical-patterns, secondary-education, k-12, curriculum-design, scaffolding, metacognition, authentic-assessment, career-development-and-readiness, formative-assessment]
 title: "AI-Ready Learning Pathways"
 summary: "A Digital Promise ingyenes K–12-es programja, amely nyolc MI-interakciós rutint párosít a tanuló és a MI interakciójának tervezéséhez, valamint egy oktatói csomagot kínál az MI-műveltség és az iparági hitelesítő adatok beépítéséhez a meglévő kurzusokba."
-updated: "2026-12-16T20:43:54-05:00"
+updated: "2026-12-23T04:28:27-05:00"
 translation_of: "resources/ai-ready-learning-pathways"
-source_updated: "2026-12-16T08:25:18-05:00"
+source_updated: "2026-12-23T04:28:27-05:00"
 translation_note: "Ennek az angol oldalnak a gépi fordítása, amelyet még nem ellenőrzött anyanyelvi beszélő."
 contributors: [editor]
 ai_assist:
@@ -59,16 +59,3 @@ K–12-es tanárok, oktatási coachok és tantervvezetők, akik ismételhető so
 ## Megjegyzések és fenntartások
 
 A program nem számol be tanulmányról a tanulási eredményekről. A rutinok tervezési állványzatok, a hitelesítő adatok előnyeiről és a karrierutakról szóló állítások pedig a Digital Promise programkeretezései, nem független eredmények. Az iskoláknak ellenőrizniük kell, hogy egy hitelesítő adatot elismernek-e a helyi munkaadók, és hogy illeszkedik-e az érettségi követelményekhez, valamint át kell vizsgálniuk az adatvédelmi és adatkezelési feltételeket, mielőtt szállítói platformot vezetnek be. A program ingyenesnek írja le az eszközeit, de nyílt licencet nem jelöl meg, így a tárkészleten túli újrafelhasználást érdemes ellenőrizni.
-
-## Kapcsolódó fogalmak
-
-- [[ai-literacy]]
-- [[pedagogical-patterns]]
-- [[secondary-education]]
-- [[k-12]]
-- [[curriculum-design]]
-- [[scaffolding]]
-- [[metacognition]]
-- [[authentic-assessment]]
-- [[career-development-and-readiness]]
-- [[formative-assessment]]

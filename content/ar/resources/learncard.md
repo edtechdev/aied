@@ -1,7 +1,7 @@
 ---
 title: "LearnCard"
 created: "2026-12-13T14:30:00-05:00"
-updated: "2026-12-16T20:53:48-05:00"
+updated: "2026-12-23T04:28:27-05:00"
 type: resource
 summary: "محفظة وSDK وشبكة مفتوحة المصدر لـW3C Verifiable Credentials، مع CLI ومهارة وكيل لإصدار الشارات ومِوصِل MCP يتيح لـClaude أو ChatGPT قراءة بيانات اعتماد المتعلم وحفظ ملخّصات الجلسات كسجلات قابلة للتحقق."
 url: https://learncard.com/
@@ -19,7 +19,7 @@ level: [k 12, higher ed]
 confidence: high
 translation_of: resources/learncard
 translation_note: "ترجمة آلية للصفحة الإنجليزية، لم يراجعها بعد متحدث أصلي."
-source_updated: "2026-12-16T03:20:22-05:00"
+source_updated: "2026-12-23T04:28:27-05:00"
 contributors: [editor]
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
@@ -56,9 +56,3 @@ connected_concepts: [learner-identity, open-source, edtech-platform]
 تقوم الميزات الموجّهة إلى الذكاء الاصطناعي على طبقات محادثة مدفوعة، ولا يقرأ المِوصِل محفظة إلا إذا منح المتعلم ذلك. والإصدار في بيئة الإنتاج فعل واقعي: تقول وثائق الوكيل إن الإرسال لا يمكن استرجاعه، وإن البذرة في `.env` لمجلد ما هي سلطة المُصدِر كلها، لذا فقاعدة CLI التي تبدأ بـstaging ليست شكليات. وللشارات الرقمية تاريخ طويل من ضعف الإقبال، والصيغة القياسية تحل التحقق لا مسألة هل يتحقق أحد.
 
 وتدير المؤسسة نفسها LearnCloud وScoutPass (محفظة World Scouting، التي تقول إنها أصدرت أكثر من 70,000 شارة في أسبوعها الأول)، وSuperSkills! مع LEGO Foundation، وMetaversity، وSkills Bridge، وInternet of Education.
-
-## المفاهيم المرتبطة
-
-- [[learner-identity]]
-- [[open-source]]
-- [[edtech-platform]]

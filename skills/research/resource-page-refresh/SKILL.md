@@ -30,7 +30,7 @@ full-site build. Creating a page is `wiki-resource-pages`; this is the edit-and-
 2. **Link the prose by hand.** The inline-link scanner (`skills/research/wiki-inline-links/scripts/inline_link_scan.py`) only knows
    articles and concepts — for a resource slug it prints `skip <slug>: not found`. Attach a link to
    every concept the prose already names, at first mention, body only, and never inside the
-   `## Connected Concepts` list. Typical resource-page candidates: the thing the tool builds
+   `connected_concepts` frontmatter list. Typical resource-page candidates: the thing the tool builds
    (`knowledge-graph`), what it plugs into (`edtech-platform`), who uses it (`teacher-role`), what it
    measures (`assessment`, `feedback`, `llm`), and its license posture (`open-source`).
 3. **Gate the wiring.** `python3 tooling/scripts/check-resource-wiring.py <slug>` requires 1–3 prose
@@ -81,8 +81,8 @@ full-site build. Creating a page is `wiki-resource-pages`; this is the edit-and-
   href on every page, so a global hit proves nothing).
 - **Removing a name is not a translation.** The English edit leaves 32 locale copies asserting the old
   text; say so rather than implying the site is uniformly corrected.
-- **Do not add links to the `## Connected Concepts` list during this pass.** That list is back-link
-  territory; the edit belongs in the prose.
+- **Do not add links to the `connected_concepts` frontmatter list during this pass.** That list is
+  back-link territory; the edit belongs in the prose.
 - **Do not put `[[resource]]` links or external product release numbers into an article when enriching it from a resource page.** Article pages connect through `connected_resources` (and the resource page links back with `connected_articles`); an inline `[[resource-slug]]` fails `audit-article-sections.py` as a nonexistent wikilink. Product versions, dates and install details copied from the website also fail `verify-number-grounding.py`, which requires every number in the article to appear verbatim in `raw/papers/<slug>.md`. Keep version, date, install and release details on the resource page; describe the article's current product in prose without those numbers.
 - **A count that describes this corpus decays; round it when you touch the page.** A resource page that
   sizes itself against the library ("about 2,600 summaries against 3,058 article pages, 3,169 papers

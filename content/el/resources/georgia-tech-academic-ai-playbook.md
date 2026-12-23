@@ -21,9 +21,9 @@ connected_resources: [teaching-ai, pedagogical-promptbook, ai-infused-assignment
 connected_concepts: [ai-literacy, critical-ai-literacy, learning-design, curriculum-design, process-oriented-assessment, assessment, authentic-assessment, academic-integrity, ai-detection, ai-use-disclosure, framing-ai-use-for-students, educational-policy-ai, educational-development, intelligent-tutoring, generative-ai, llm, agentic-ai, student-ai-interaction, privacy, scaffolding, metacognition, feedback, higher-ed]
 title: "GT Academic AI Playbook"
 summary: "Μια συλλογή ανοιχτής πρόσβασης από 67 πρωτοβουλίες μαθημάτων του Georgia Tech που τεκμηριώνει πώς οι εκπαιδευτικοί χρησιμοποίησαν την ΤΝ, δίδαξαν για την ΤΝ και ανασχεδίασαν τη διδασκαλία σε απάντηση στην ΤΝ, ακολουθούμενη από 20 ενοποιημένα διδάγματα σε τέσσερα θέματα."
-updated: "2026-12-16T20:43:54-05:00"
+updated: "2026-12-23T04:28:27-05:00"
 translation_of: "resources/georgia-tech-academic-ai-playbook"
-source_updated: "2026-12-16T14:34:11-05:00"
+source_updated: "2026-12-23T04:28:27-05:00"
 translation_note: "Αυτόματη μηχανική μετάφραση αυτής της αγγλικής σελίδας, που δεν έχει ακόμη ελεγχθεί από φυσικό ομιλητή."
 contributors: [editor]
 ai_assist:
@@ -52,29 +52,3 @@ ai_assist:
 Οι εκπαιδευτικοί μπορούν να αναζητήσουν το playbook κατά γνωστικό αντικείμενο ή πλαίσιο μαθήματος για να βρουν ένα κοντινό παράδειγμα πριν σχεδιάσουν τη δική τους εκδοχή, και οι τρεις ετικέτες μερών διευκολύνουν να δει κανείς αν ένα play αφορά τη χρήση της ΤΝ, τη διδασκαλία για την ΤΝ ή την ανταπόκριση στην παρουσία της ΤΝ. Τα κεφάλαια μοντελοποιούν συγκεκριμένες επιλογές [[learning-design|σχεδιασμού μάθησης]] για την [[ai-literacy|επάρκεια σε ΤΝ]] και την [[process-oriented-assessment|αξιολόγηση με βάση τη διαδικασία]], και το κεφάλαιο των διδαγμάτων αποτελεί συμπυκνωμένη ενημέρωση για εκπαιδευτές διδακτικού προσωπικού και επικεφαλής τμημάτων.
 
 Η συλλογή είναι περιγραφική αναφορά πρακτικής από ένα ίδρυμα, επιλεγμένη μέσω εσωτερικής πρόσκλησης υποβολών (139 αρχικές υποβολές συν 38 μεταγενέστερες προτάσεις), όχι σύνολο ελεγχόμενων μελετών αποτελεσμάτων. Τα αποτελέσματα είναι κυρίως οι δικές τους αφηγήσεις των εκπαιδευτικών, οι λεπτομέρειες για συγκεκριμένα εργαλεία θα γεράσουν και τα ενοποιημένα διδάγματα είναι η ερμηνεία των επιμελητών για ένα αυτοεπιλεγμένο σύνολο παραδειγμάτων τάξης.
-
-## Συνδεδεμένες έννοιες
-
-- [[ai-literacy]]
-- [[critical-ai-literacy]]
-- [[learning-design]]
-- [[curriculum-design]]
-- [[process-oriented-assessment]]
-- [[assessment]]
-- [[authentic-assessment]]
-- [[academic-integrity]]
-- [[ai-detection]]
-- [[ai-use-disclosure]]
-- [[framing-ai-use-for-students]]
-- [[educational-policy-ai]]
-- [[educational-development]]
-- [[intelligent-tutoring]]
-- [[generative-ai]]
-- [[llm]]
-- [[agentic-ai]]
-- [[student-ai-interaction]]
-- [[privacy]]
-- [[scaffolding]]
-- [[metacognition]]
-- [[feedback]]
-- [[higher-ed]]

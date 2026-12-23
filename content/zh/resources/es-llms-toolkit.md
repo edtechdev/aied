@@ -18,9 +18,9 @@ audience: [researchers, educational technology developers, instructional designe
 level: [middle school]
 connected_concepts: [intelligent-tutoring, llm, agentic-ai, knowledge-tracing, assessment, explainable-ai]
 created: "2026-11-28T18:30:00-05:00"
-updated: "2026-12-19T13:30:44-05:00"
+updated: "2026-12-23T04:28:27-05:00"
 translation_of: resources/es-llms-toolkit
-source_updated: "2026-12-16T14:34:11-05:00"
+source_updated: "2026-12-23T04:28:27-05:00"
 translation_note: "本页是英文页面的机器翻译，尚未经母语者审校。"
 contributors: [editor]
 ai_assist:
@@ -49,7 +49,3 @@ ai_assist:
 ## 备注与注意事项
 
 这套工具包是研究原型，不是 LMS 集成，也不是托管式辅导服务。运行它需要 Python，而 LLM 评审器和渲染器还需要服务商的 API 密钥；MIT 许可覆盖代码，不覆盖模型用量。沙盒与评估数据是作者自己发布的，2026-11-27 查看时仓库没有任何带标签的发布版本，只有两个星标，因此应把它当作一个早期的可复现包，而非持续维护的产品。基准与量规编码的是本文的教学规则；用它们去评判另一个辅导系统，就等于假定这些规则就是正确的标准，而这恰恰是另一项独立评估应当检验的问题。
-
-## 关联概念
-
-[[intelligent-tutoring|智能辅导]]、[[llm|大语言模型（LLM）]]、[[agentic-ai|智能体式 AI]]、[[knowledge-tracing|知识追踪]]、[[assessment|评估]]、[[explainable-ai|可解释 AI]]

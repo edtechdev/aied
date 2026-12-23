@@ -16,9 +16,9 @@ audience: [instructors, instructional designers, educational technology develope
 level: [higher ed]
 connected_concepts: [adaptive-learning, knowledge-graph, assessment, personalized-learning, learning-analytics, curriculum-design, intelligent-tutoring]
 created: "2026-11-28T18:30:00-05:00"
-updated: "2026-12-09T22:45:00-05:00"
+updated: "2026-12-23T04:28:27-05:00"
 translation_of: resources/knowledge-spaces
-source_updated: "2026-12-16T03:20:22-05:00"
+source_updated: "2026-12-23T04:28:27-05:00"
 translation_note: "Автоматический перевод данной английской страницы, не проверенный носителем языка."
 contributors: [editor]
 ai_assist:
@@ -43,7 +43,3 @@ ai_assist:
 ## Примечания и оговорки
 
 Репозиторий под лицензией MIT, и его можно свободно клонировать, но это не самостоятельный инструмент: нужны Claude Code CLI и Python 3.9 или новее, а использование навыков расходует квоту моделей Anthropic, так что само ПО бесплатно, а инференс — нет. Claude выступает экспертом предметной области, предлагая отношения предшествования, а навык валидации проверяет внутренние математические и педагогические свойства, а не то, верны ли эти отношения для конкретной учебной программы; преподавателю всё равно нужно просмотреть граф. Проект молодой — три коммита, ни одного релиза, 35 звёзд и 5 форков на момент проверки 27 ноября 2026 года — а в собственных заметках о вкладе эмпирическая валидация на реальных данных студентов и интеграция с LMS числятся как ещё не сделанная работа.
-
-## Связанные концепции
-
-[[adaptive-learning|Адаптивное обучение]], [[knowledge-graph|граф знаний]], [[assessment|оценивание]], [[personalized-learning|персонализированное обучение]], [[learning-analytics|аналитика обучения]], [[curriculum-design|проектирование учебного плана]], [[intelligent-tutoring|интеллектуальное тьюторство]]

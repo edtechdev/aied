@@ -26,8 +26,10 @@ to know which one you are editing.
 
 ## The four render mechanisms
 
-- **Markdown body sections** — `## Connected Concepts` / `## Connected Articles` on legacy concept
-  pages; their headings ARE in `rendered.headings`.
+- **Markdown body sections** — `## Connected Concepts` / `## Connected Articles` written in the
+  body on legacy concept pages; their headings ARE in `rendered.headings`. Since the 2026-11-19
+  migration the lists come from frontmatter `connected_concepts` / `connected_articles` and render
+  through `ConnectedList`; a new body section alongside the frontmatter renders a second copy.
 - **`ConnectedList`** — Connected FAQs and Connected Resources; renders `<section id={id}><h2>{heading}</h2>`.
 - **`ConnectedVideos`** — `<section id="connected-videos"><h2>Connected Videos</h2>`; from `src/data/videos.ts`.
 - **`ConnectedPodcasts`** — `<section id="connected-podcasts">`, one embedded `AudioPlayer` per episode.

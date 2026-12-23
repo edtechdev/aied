@@ -1,9 +1,9 @@
 ---
 title: "Knowledge Spaces（知識空間）"
 created: "2026-12-02T21:30:00-05:00"
-updated: "2026-12-19T13:30:44-05:00"
+updated: "2026-12-23T04:28:27-05:00"
 translation_of: "resources/knowledge-spaces"
-source_updated: "2026-12-16T03:20:22-05:00"
+source_updated: "2026-12-23T04:28:27-05:00"
 translation_note: "此頁面為英文頁面的機器翻譯，尚未經母語者審閱。"
 type: resource
 summary: "一套免費、MIT 授權的十個 Claude Code Agent Skills，可把課程材料轉成知識空間理論的知識圖譜、適性評量與個人化教學計畫。"
@@ -48,7 +48,3 @@ connected_concepts: [adaptive-learning, knowledge-graph, assessment, personalize
 ## 說明與注意事項
 
 該儲存庫採 MIT 授權、可自由複製，但它不是獨立工具：它需要 Claude Code CLI 與 Python 3.9 以上版本，而使用這些技能會消耗 Anthropic 的模型用量，所以軟體免費、推論不免費。提出先修關係時，Claude 扮演領域專家，而驗證技能檢查的是內部的數學與教育性質，並非這些關係對某一門課程是否正確；教師仍需自行審閱圖譜。這個專案很年輕——三次提交、沒有發行版本，2026 年 11 月 27 日檢視時有 35 個星號與 5 個分支——其貢獻說明也把「以真實學生資料進行實證驗證」與「LMS 整合」列為尚待完成的工作。
-
-## 相關概念
-
-[[adaptive-learning|適性學習]]、[[knowledge-graph|知識圖譜]]、[[assessment|評量]]、[[personalized-learning|個人化學習]]、[[learning-analytics|學習分析]]、[[curriculum-design|課程設計]]、[[intelligent-tutoring|智慧個別指導]]

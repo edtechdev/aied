@@ -1,7 +1,7 @@
 ---
 title: "GT Academic AI Playbook"
 created: "2026-12-16T11:29:00-05:00"
-updated: "2026-12-16T14:34:11-05:00"
+updated: "2026-12-23T04:28:27-05:00"
 type: resource
 summary: "An open-access collection of 67 Georgia Tech course initiatives documenting how instructors used AI, taught about AI, and redesigned teaching in response to AI, followed by 20 synthesized lessons across four themes."
 url: https://sites.gatech.edu/academic-ai-playbook/
@@ -52,29 +52,3 @@ For assessment and policy, the lessons recommend evidence from the process rathe
 Instructors can search the playbook by discipline or course context to find a near-example before designing their own version, and the three section labels make it easy to see whether a play is about using AI, teaching about AI, or responding to AI's presence. The chapters model concrete [[learning-design|course design]] choices for [[ai-literacy|AI literacy]] and [[process-oriented-assessment|process-oriented assessment]], and the lessons chapter is a compact briefing for faculty developers and department leaders.
 
 The collection is descriptive practitioner reporting from one institution, selected through an internal call for submissions (139 initial submissions plus 38 later proposals), not a set of controlled outcome studies. Results are mostly instructors' own accounts, tool-specific details will age, and the synthesized lessons are the editors' interpretation of a self-selected set of classroom examples.
-
-## Connected Concepts
-
-- [[ai-literacy]]
-- [[critical-ai-literacy]]
-- [[learning-design]]
-- [[curriculum-design]]
-- [[process-oriented-assessment]]
-- [[assessment]]
-- [[authentic-assessment]]
-- [[academic-integrity]]
-- [[ai-detection]]
-- [[ai-use-disclosure]]
-- [[framing-ai-use-for-students]]
-- [[educational-policy-ai]]
-- [[educational-development]]
-- [[intelligent-tutoring]]
-- [[generative-ai]]
-- [[llm]]
-- [[agentic-ai]]
-- [[student-ai-interaction]]
-- [[privacy]]
-- [[scaffolding]]
-- [[metacognition]]
-- [[feedback]]
-- [[higher-ed]]

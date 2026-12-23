@@ -17,9 +17,9 @@ audience: [researchers, educational technology developers, instructional designe
 level: [middle school]
 connected_concepts: [intelligent-tutoring, llm, agentic-ai, knowledge-tracing, assessment, explainable-ai]
 created: "2026-11-28T18:30:00-05:00"
-updated: "2026-12-09T22:45:00-05:00"
+updated: "2026-12-23T04:28:27-05:00"
 translation_of: resources/es-llms-toolkit
-source_updated: "2026-12-16T14:34:11-05:00"
+source_updated: "2026-12-23T04:28:27-05:00"
 translation_note: "ترجمة آلية للصفحة الإنجليزية، لم يراجعها بعد متحدث أصلي."
 contributors: [editor]
 ai_assist:
@@ -44,7 +44,3 @@ ai_assist:
 ## ملاحظات وتحفظات
 
 المجموعة نموذج أولي بحثي لا تكاملًا مع نظام إدارة تعلّم ولا خدمة تدريس مستضافة. وتشغيلها يتطلب Python، وللحاكم والعارض مفاتيح API لمزوّد؛ وترخيص MIT يغطي الشيفرة لا استخدام النماذج. وصندوق الرمل وبيانات التقييم إصدار المؤلفين أنفسهم، ولم يكن للمستودع إصدارات موسومة ولا سوى نجمتين عند الفحص في 27 نوفمبر 2026، فعامله حزمة إعادة إنتاج مبكرة لا منتجًا مُصانًا. والمعيار والمعايير تُرمّز القواعد التربوية لهذه الورقة؛ واستخدامها للحكم على معلّم مختلف يفترض أن تلك القواعد هي المعيار الصحيح، وهو بالضبط السؤال الذي ينبغي لتقييم منفصل أن يختبره.
-
-## المفاهيم المرتبطة
-
-[[intelligent-tutoring|التدريس الذكي]], [[llm|النماذج اللغوية الكبيرة]], [[agentic-ai|الذكاء الاصطناعي الوكيلي]], [[knowledge-tracing|تتبّع المعرفة]], [[assessment|التقويم]], [[explainable-ai|الذكاء الاصطناعي القابل للتفسير]]

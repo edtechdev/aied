@@ -1,7 +1,7 @@
 ---
 title: "EmbedMy Lesson"
 created: "2026-12-13T14:40:00-05:00"
-updated: "2026-12-13T14:40:00-05:00"
+updated: "2026-12-23T04:28:27-05:00"
 type: resource
 summary: "Nyílt forráskódú alkalmazás és csatlakozó a ChatGPT-hez, a Claude-hoz és a Grokhoz, amely egy leírt órát játszható H5P-tevékenységgé alakít — az 55 tartalomtípus bármelyikében — a csevegés válaszán belül, és .h5p fájlt ad vissza Moodle-hoz vagy WordPresshez."
 url: https://embed-my.org/
@@ -20,7 +20,7 @@ level: [k 12, higher ed]
 confidence: high
 translation_of: resources/embed-my-lesson
 translation_note: "Ennek az angol oldalnak a gépi fordítása, amelyet még nem ellenőrzött anyanyelvi beszélő."
-source_updated: "2026-12-13T09:17:40-05:00"
+source_updated: "2026-12-23T04:28:27-05:00"
 contributors: [editor]
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
@@ -51,10 +51,3 @@ Olyan oktatók és tananyagtervezők, akik H5P-szerű interaktivitást szeretné
 ## Megjegyzések és fenntartások
 
 Ingyenes, MIT-licencű és nem kér fiókot; az oldal szerint a fájlok az eszközön maradnak, és a szerver semmit nem tárol, részletek az adatvédelmi oldalon. A hatékonysági állítás — hogy egy tevékenység mintegy 70%-át a böngészős építés írja, 1,730 token 5,680 token helyett ugyanarra az órára egyszerűen megkérdezve — a projekt saját mérése a [[llm|modell]] kimenetéről, irányként hasznos, nem mércéként. A generált kérdések a csevegésé, ezért minden tevékenységet ellenőrizni kell, mielőtt a tanulók találkoznak vele. A csomagok jelenlegi H5P-könyvtárakkal készülnek, és Moodle 4.5.11, 5.0.7, 5.1.4 vagy újabb, illetve a WordPress H5P bővítmény 1.17 vagy újabb verziója kell hozzájuk. Az oldal nem áll kapcsolatban a H5P Grouppal.
-
-## Kapcsolódó fogalmak
-
-- [[formative-assessment]]
-- [[learning-design]]
-- [[generative-ai]]
-- [[llm]]

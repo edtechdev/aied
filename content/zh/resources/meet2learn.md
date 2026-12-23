@@ -1,7 +1,7 @@
 ---
 title: "Meet2Learn"
 created: "2026-12-13T15:00:00-05:00"
-updated: "2026-12-19T13:30:44-05:00"
+updated: "2026-12-23T04:28:27-05:00"
 type: resource
 summary: "一份免费、通俗的 AI 教育研究文摘——涵盖 11 个主题的 2,618 篇摘要——每页都有来源区块和概念层面的综合视图，还包括本知识库未收录的较早与被付费墙阻挡的研究。"
 url: https://meet2learn.com/
@@ -16,7 +16,7 @@ level: [k 12, higher ed]
 confidence: high
 translation_of: resources/meet2learn
 translation_note: "本页是英文页面的机器翻译，尚未经母语者审校。"
-source_updated: "2026-12-16T14:34:11-05:00"
+source_updated: "2026-12-23T04:28:27-05:00"
 contributors: [editor]
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1214
@@ -54,9 +54,3 @@ Meet2Learn 与 edtechdev.github.io/aied 上的 AI Ed 页面在规模和读者上
 ## 说明与注意事项
 
 阅读无需账户，但点赞、评论、收藏和文摘需要。覆盖数字（802,000+ 次阅读）和综合计数都出自站点自己。
-
-## 关联概念
-
-- [[interpreting-and-applying-aied-research]]
-- [[ai-literacy]]
-- [[critical-ai-literacy]]

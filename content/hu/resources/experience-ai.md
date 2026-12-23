@@ -1,7 +1,7 @@
 ---
 title: "Experience AI"
 created: "2026-12-13T14:40:00-05:00"
-updated: "2026-12-13T14:40:00-05:00"
+updated: "2026-12-23T04:28:27-05:00"
 type: resource
 summary: "Ingyenes, tanórára kész MI- és gépi tanulási leckék 8–16 éveseknek a Raspberry Pi Foundationtől és a Google DeepMindtól: óravázlatok, diasorok, munkalapok, videók, értékelések és szószedetek, ingyenes fiókkal letölthetők."
 url: https://experience-ai.org/
@@ -17,7 +17,7 @@ level: [k 12]
 confidence: high
 translation_of: resources/experience-ai
 translation_note: "Ennek az angol oldalnak a gépi fordítása, amelyet még nem ellenőrzött anyanyelvi beszélő."
-source_updated: "2026-12-13T09:14:17-05:00"
+source_updated: "2026-12-23T04:28:27-05:00"
 contributors: [editor]
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
@@ -46,10 +46,3 @@ Középiskolai tanárok és klubvezetők MI-háttér nélkül, valamint a [[curr
 ## Megjegyzések és fenntartások
 
 A letöltéshez ingyenes Raspberry Pi Foundation-fiók és egy rövid űrlap kell arról, hogyan fogják használni az anyagokat, tehát ez fiókkal ingyenes, nem nyílt letöltés. Az oldal feltételei fenntartják a szellemi tulajdont a tartalmon, és nem jelölnek meg nyílt licencet, így a tanórai tanításon túli újrafelhasználás engedélyt igényel. A program elérési számai — több tízezer pedagógus, milliók tanuló, több mint 180 ország — saját hatásbeszámolói. Az anyagok frissítési bélyegzőket hordoznak, és az oldal mintegy negyven lokalizált változatot kínál, néhányat helyi partnerszervezetekkel készítve.
-
-## Kapcsolódó fogalmak
-
-- [[ai-literacy]]
-- [[machine-learning]]
-- [[generative-ai]]
-- [[curriculum-design]]

@@ -21,9 +21,9 @@ connected_resources: [teaching-ai, pedagogical-promptbook, ai-infused-assignment
 connected_concepts: [ai-literacy, critical-ai-literacy, learning-design, curriculum-design, process-oriented-assessment, assessment, authentic-assessment, academic-integrity, ai-detection, ai-use-disclosure, framing-ai-use-for-students, educational-policy-ai, educational-development, intelligent-tutoring, generative-ai, llm, agentic-ai, student-ai-interaction, privacy, scaffolding, metacognition, feedback, higher-ed]
 title: "GT Academic AI Playbook"
 summary: "喬治亞理工學院的一份開放取用文集，記錄 67 個課程專案如何運用 AI、教授 AI 並因應 AI 重新設計教學，隨後彙整四個主題下的 20 條綜合教訓。"
-updated: "2026-12-19T13:30:44-05:00"
+updated: "2026-12-23T04:28:27-05:00"
 translation_of: "resources/georgia-tech-academic-ai-playbook"
-source_updated: "2026-12-16T14:34:11-05:00"
+source_updated: "2026-12-23T04:28:27-05:00"
 translation_note: "此頁面為英文頁面的機器翻譯，尚未經母語者審閱。"
 contributors: [editor]
 ai_assist:
@@ -56,29 +56,3 @@ ai_assist:
 教師可以依學科或課程脈絡檢索該手冊，在設計自己的版本之前找到一個接近的案例；三個部分的標籤也讓人容易看出某則 play 談的是使用 AI、教授 AI，還是回應 AI 的存在。各章為[[learning-design|課程設計]]示範了在[[ai-literacy|AI 素養]]與[[process-oriented-assessment|歷程導向評估]]方面的具體選擇，而教訓一章則是面向教師發展人員與系所主管的簡明簡報。
 
 該文集是來自一所機構的描述性實踐者報告，稿件透過內部徵稿選出（最初 139 份投稿，另有後來 38 份提案），並非一組受控的成果研究。結果大多是教師自己的敘述，針對具體工具的細節會過時，而綜整出的教訓是編者對一組自選課堂案例的詮釋。
-
-## 相關概念
-
-- [[ai-literacy]]
-- [[critical-ai-literacy]]
-- [[learning-design]]
-- [[curriculum-design]]
-- [[process-oriented-assessment]]
-- [[assessment]]
-- [[authentic-assessment]]
-- [[academic-integrity]]
-- [[ai-detection]]
-- [[ai-use-disclosure]]
-- [[framing-ai-use-for-students]]
-- [[educational-policy-ai]]
-- [[educational-development]]
-- [[intelligent-tutoring]]
-- [[generative-ai]]
-- [[llm]]
-- [[agentic-ai]]
-- [[student-ai-interaction]]
-- [[privacy]]
-- [[scaffolding]]
-- [[metacognition]]
-- [[feedback]]
-- [[higher-ed]]

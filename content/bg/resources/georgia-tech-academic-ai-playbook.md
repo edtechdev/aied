@@ -21,9 +21,9 @@ connected_resources: [teaching-ai, pedagogical-promptbook, ai-infused-assignment
 connected_concepts: [ai-literacy, critical-ai-literacy, learning-design, curriculum-design, process-oriented-assessment, assessment, authentic-assessment, academic-integrity, ai-detection, ai-use-disclosure, framing-ai-use-for-students, educational-policy-ai, educational-development, intelligent-tutoring, generative-ai, llm, agentic-ai, student-ai-interaction, privacy, scaffolding, metacognition, feedback, higher-ed]
 title: "GT Academic AI Playbook"
 summary: "Сборник с отворен достъп от 67 инициативи на курсове в Georgia Tech, документиращи как преподавателите са използвали AI, преподавали са за AI и са препроектирали преподаването в отговор на AI, последван от 20 синтезирани урока в четири теми."
-updated: "2026-12-16T20:43:54-05:00"
+updated: "2026-12-23T04:28:27-05:00"
 translation_of: "resources/georgia-tech-academic-ai-playbook"
-source_updated: "2026-12-16T14:34:11-05:00"
+source_updated: "2026-12-23T04:28:27-05:00"
 translation_note: "Автоматичен машинен превод на тази английска страница, който още не е проверен от носител на езика."
 contributors: [editor]
 ai_assist:
@@ -52,29 +52,3 @@ ai_assist:
 Преподавателите могат да търсят в сборника по дисциплина или контекст на курса, за да намерят близък пример, преди да проектират своя версия, а трите етикета на разделите правят лесно да се види дали един ход става дума за използване на AI, за преподаване за AI или за отговор на присъствието на AI. Главите моделират конкретни избори за [[learning-design|дизайн на курса]] за [[ai-literacy|AI грамотност]] и [[process-oriented-assessment|оценяване, ориентирано към процеса]], а главата с уроците е компактен брифинг за обучители на преподаватели и ръководители на катедри.
 
 Сборникът е описателен репортаж от практиката в една институция, подбран чрез вътрешен конкурс за предложения (139 първоначални предложения плюс 38 по-късни), а не набор от контролирани изследвания на резултатите. Резултатите са предимно собствени разкази на преподаватели, подробностите за конкретни инструменти ще остареят, а синтезираните уроци са интерпретация на редакторите на самоподбран набор от класни примери.
-
-## Свързани понятия
-
-- [[ai-literacy]]
-- [[critical-ai-literacy]]
-- [[learning-design]]
-- [[curriculum-design]]
-- [[process-oriented-assessment]]
-- [[assessment]]
-- [[authentic-assessment]]
-- [[academic-integrity]]
-- [[ai-detection]]
-- [[ai-use-disclosure]]
-- [[framing-ai-use-for-students]]
-- [[educational-policy-ai]]
-- [[educational-development]]
-- [[intelligent-tutoring]]
-- [[generative-ai]]
-- [[llm]]
-- [[agentic-ai]]
-- [[student-ai-interaction]]
-- [[privacy]]
-- [[scaffolding]]
-- [[metacognition]]
-- [[feedback]]
-- [[higher-ed]]

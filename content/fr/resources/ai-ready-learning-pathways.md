@@ -19,9 +19,9 @@ connected_resources: [experience-ai, learning-design-wiki]
 connected_concepts: [ai-literacy, pedagogical-patterns, secondary-education, k-12, curriculum-design, scaffolding, metacognition, authentic-assessment, career-development-and-readiness, formative-assessment]
 title: "AI-Ready Learning Pathways"
 summary: "Programme gratuit K-12 de Digital Promise qui associe huit AI Interaction Routines pour planifier l'interaction élève-IA à une boîte à outils destinée aux éducateurs pour intégrer la littératie en IA et des titres alignés sur l'industrie dans les cours existants."
-updated: "2026-12-16T20:43:54-05:00"
+updated: "2026-12-23T04:28:27-05:00"
 translation_of: "resources/ai-ready-learning-pathways"
-source_updated: "2026-12-16T08:25:18-05:00"
+source_updated: "2026-12-23T04:28:27-05:00"
 translation_note: "Cette page est une traduction automatique de la page anglaise, non relue par un locuteur natif."
 contributors: [editor]
 ai_assist:
@@ -59,16 +59,3 @@ Les enseignants du K-12, les coachs pédagogiques et les responsables de program
 ## Remarques et réserves
 
 Le programme ne rapporte pas d'étude sur les résultats d'apprentissage. Les routines sont des échafaudages de conception, et les affirmations sur les avantages des titres et les parcours professionnels relèvent du cadrage du programme de Digital Promise plutôt que de conclusions indépendantes. Les écoles devraient vérifier qu'un titre est reconnu par les employeurs locaux et compatible avec les exigences de diplôme, et examiner les conditions de données et de confidentialité avant d'adopter une plateforme de fournisseur. Le programme présente ses outils comme gratuits mais ne mentionne aucune licence ouverte ; la réutilisation au-delà du kit doit donc être vérifiée.
-
-## Concepts liés
-
-- [[ai-literacy]]
-- [[pedagogical-patterns]]
-- [[secondary-education]]
-- [[k-12]]
-- [[curriculum-design]]
-- [[scaffolding]]
-- [[metacognition]]
-- [[authentic-assessment]]
-- [[career-development-and-readiness]]
-- [[formative-assessment]]

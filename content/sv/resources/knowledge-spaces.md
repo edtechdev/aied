@@ -16,9 +16,9 @@ audience: [instructors, instructional designers, educational technology develope
 level: [higher ed]
 connected_concepts: [adaptive-learning, knowledge-graph, assessment, personalized-learning, learning-analytics, curriculum-design, intelligent-tutoring]
 created: "2026-11-28T18:30:00-05:00"
-updated: "2026-12-09T22:45:00-05:00"
+updated: "2026-12-23T04:28:27-05:00"
 translation_of: resources/knowledge-spaces
-source_updated: "2026-12-16T03:20:22-05:00"
+source_updated: "2026-12-23T04:28:27-05:00"
 translation_note: "*Automatisk maskinöversättning av denna engelska sida, ännu inte granskad av en modersmålstalare.*"
 contributors: [editor]
 ai_assist:
@@ -43,7 +43,3 @@ Lärare som vill se förkunskapsstrukturen bakom en kurs, [[stakeholders|lärand
 ## Anteckningar och förbehåll
 
 Repot är MIT-licensierat och fritt att klona, men det är inget fristående verktyg: det kräver Claude Code CLI och Python 3.9 eller senare, och användning av skillsen förbrukar Anthropic-modellanvändning, så programvaran är gratis medan inferensen inte är det. Claude agerar domänexpert när den föreslår förkunskaper, och valideringsskillen kontrollerar interna matematiska och pedagogiska egenskaper, inte om relationerna är korrekta för en viss läroplan; en lärare måste fortfarande granska grafen. Projektet är ungt – tre commits, inga utgåvor och 35 stjärnor och 5 forks vid kontroll den 27 november 2026 – och dess egna bidragsanteckningar listar empirisk validering mot verkliga studentdata och LMS-integration som arbete som återstår.
-
-## Anslutna begrepp
-
-[[adaptive-learning]], [[knowledge-graph]], [[assessment]], [[personalized-learning]], [[learning-analytics]], [[curriculum-design|kurrikulumdesign]], [[intelligent-tutoring]]

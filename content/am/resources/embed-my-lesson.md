@@ -1,7 +1,7 @@
 ---
 title: "EmbedMy Lesson"
 created: "2026-12-13T14:30:00-05:00"
-updated: "2026-12-13T14:30:00-05:00"
+updated: "2026-12-23T04:28:27-05:00"
 type: resource
 summary: "የChatGPT፣ Claude እና Grok ክፍት ምንጭ መተግበሪያና አያያዥ ሲሆን፣ የተገለጸውን ትምህርት ከ55 የይዘት ዓይነቶች በማንኛውም ወደሚጫወት H5P እንቅስቃሴ ይለውጣል — በውይይቱ ምላሽ ውስጥ — እና ለMoodle ወይም ለWordPress የሚሆን .h5p ፋይል ይመልስልዎታል።"
 url: https://embed-my.org/
@@ -20,7 +20,7 @@ level: [k 12, higher ed]
 confidence: high
 translation_of: resources/embed-my-lesson
 translation_note: "ይህ ገጽ ከእንግሊዝኛው ገጽ በማሽን የተተረጎመ ነው፤ በአፍ መፍቻ ተናጋሪዎች እስካሁን አልተገመገመም።"
-source_updated: "2026-12-13T09:17:40-05:00"
+source_updated: "2026-12-23T04:28:27-05:00"
 contributors: [editor]
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
@@ -51,10 +51,3 @@ connected_concepts: [formative-assessment, learning-design, generative-ai, llm]
 ## ማስታወሻዎችና ጥንቃቄዎች
 
 ነፃ፣ በMIT ፈቃድ የተሰጠና አካውንት የማይፈልግ ነው፤ ጣቢያው ፋይሎች በመሣሪያው ላይ እንደሚቆዩና አገልጋዩ ምንም እንደማይይዝ ይናገራል፤ ዝርዝሩም በግላዊነት ገጹ ላይ አለ። የቅልጥፍና የይገባኛል ጥያቄው — ከአንድ እንቅስቃሴ 70% የሚሆነው በአሳሹ ግንባታ የሚጻፍ መሆኑ፣ ለተመሳሳዩ ትምህርት በቀጥታ ሲጠየቅ 5,680 ቶከኖች ሲያስፈልጉ 1,730 ቶከኖች ብቻ — የፕሮጀክቱ የራሱ የ[[llm|ሞዴል]] ውጤት መለኪያ ነው፤ እንደ አቅጣጫ ጠቃሚ ነው እንጂ እንደ መለኪያ አይደለም። የተፈጠሩት ጥያቄዎች የውይይቱ ናቸው፤ ስለዚህ እያንዳንዱ እንቅስቃሴ ተማሪዎች ከመድረሳቸው በፊት መፈተሽ አለበት። ጥቅሎቹ በአሁኑ የH5P ቤተ-መጻሕፍት የተገነቡ ሲሆን Moodle 4.5.11፣ 5.0.7፣ 5.1.4 ወይም ከዚያ በላይ፣ ወይም የWordPress H5P ተሰኪ 1.17 ወይም ከዚያ በላይ ይፈልጋሉ። ጣቢያው ከH5P Group ጋር ግንኙነት የለውም።
-
-## የተያያዙ ፅንሰ-ሐሳቦች
-
-- [[formative-assessment]]
-- [[learning-design]]
-- [[generative-ai]]
-- [[llm]]

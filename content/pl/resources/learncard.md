@@ -1,7 +1,7 @@
 ---
 title: "LearnCard"
 created: "2026-12-13T14:50:00-05:00"
-updated: "2026-12-16T20:53:48-05:00"
+updated: "2026-12-23T04:28:27-05:00"
 type: resource
 summary: "Portfel, SDK i sieć o otwartym kodzie źródłowym dla W3C Verifiable Credentials, z CLI i umiejętnością dla agenta do wydawania odznak oraz konektorem MCP, który pozwala Claude'owi lub ChatGPT czytać poświadczenia ucznia i zapisywać podsumowania sesji jako weryfikowalne zapisy."
 url: https://learncard.com/
@@ -19,7 +19,7 @@ level: [k 12, higher ed]
 confidence: high
 translation_of: resources/learncard
 translation_note: "Tłumaczenie automatyczne tej strony z języka angielskiego, jeszcze nie sprawdzone przez rodzimego użytkownika języka."
-source_updated: "2026-12-16T03:20:22-05:00"
+source_updated: "2026-12-23T04:28:27-05:00"
 contributors: [editor]
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
@@ -56,9 +56,3 @@ Dla pracowników dziekanatów, projektantów programów oraz zespołów [[edtech
 Funkcje związane z SI opierają się na płatnych planach czatów, a konektor czyta portfel tylko wtedy, gdy uczeń na to pozwoli. Wydawanie produkcyjne to działanie w realnym świecie: dokumentacja agenta mówi, że wysłania nie można wycofać, a seed w pliku `.env` w folderze to cała władza wystawcy, więc zasada CLI „najpierw staging” nie jest ceremonią. Odznaki cyfrowe mają długą historię niskiego przyjęcia, a standardowy format rozwiązuje weryfikację, a nie to, czy ktokolwiek weryfikuje.
 
 Ta sama fundacja prowadzi LearnCloud, ScoutPass (portfel World Scouting, który według niej wydał ponad 70,000 odznak w pierwszym tygodniu), SuperSkills! z LEGO Foundation, Metaversity, Skills Bridge oraz Internet of Education.
-
-## Powiązane pojęcia
-
-- [[learner-identity]]
-- [[open-source]]
-- [[edtech-platform]]

@@ -1,7 +1,7 @@
 ---
 title: "EmbedMy Lesson"
 created: "2026-12-13T14:30:00-05:00"
-updated: "2026-12-13T14:30:00-05:00"
+updated: "2026-12-23T04:28:27-05:00"
 type: resource
 summary: "Avoimen lähdekoodin sovellus ja liitin ChatGPT:hen, Claudeen ja Grokiin, joka muuttaa kuvatun oppitunnin toistettavaksi H5P-aktiviteetiksi — millä tahansa 55 sisältötyypistä — keskustelun vastauksessa ja palauttaa .h5p-tiedoston Moodlea tai WordPressiä varten."
 url: https://embed-my.org/
@@ -20,7 +20,7 @@ level: [k 12, higher ed]
 confidence: high
 translation_of: resources/embed-my-lesson
 translation_note: "Tämän englanninkielisen sivun automaattinen konekäännös, jota ei ole vielä tarkastanut äidinkielinen puhuja."
-source_updated: "2026-12-13T09:17:40-05:00"
+source_updated: "2026-12-23T04:28:27-05:00"
 contributors: [editor]
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
@@ -51,10 +51,3 @@ Opettajille ja opetussuunnittelijoille, jotka haluavat H5P-tyylistä interaktiiv
 ## Huomioita ja varauksia
 
 Se on ilmainen, MIT-lisensoitu eikä vaadi tiliä; sivusto kertoo, että tiedostot jäävät laitteelle eikä palvelin säilytä mitään, ja yksityiskohdat ovat tietosuojasivulla. Tehokkuusväite — että noin 70% aktiviteetista kirjoittaa selainrakennus, 1,730 tokenia vastaan 5,680 samasta tunnista suoraan kysyttynä — on projektin oma mittaus [[llm|mallin]] tuotoksesta, hyödyllinen suuntana eikä vertailuarvona. Luodut kysymykset ovat keskustelun, joten jokainen aktiviteetti on tarkistettava ennen kuin oppijat kohtaavat sen. Paketit rakennetaan nykyisillä H5P-kirjastoilla ja vaativat Moodlen 4.5.11, 5.0.7, 5.1.4 tai uudemman taikka WordPressin H5P-liitännäisen 1.17 tai uudemman. Sivusto ei ole sidoksissa H5P Groupiin.
-
-## Liittyvät käsitteet
-
-- [[formative-assessment]]
-- [[learning-design]]
-- [[generative-ai]]
-- [[llm]]

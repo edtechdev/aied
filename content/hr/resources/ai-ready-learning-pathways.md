@@ -19,9 +19,9 @@ connected_resources: [experience-ai, learning-design-wiki]
 connected_concepts: [ai-literacy, pedagogical-patterns, secondary-education, k-12, curriculum-design, scaffolding, metacognition, authentic-assessment, career-development-and-readiness, formative-assessment]
 title: "Putevi učenja spremni za AI"
 summary: "Besplatan K-12 program tvrtke Digital Promise koji osam AI Interaction Routinea za planiranje interakcije učenika s AI-jem spaja s alatima za nastavnike, kako bi se u postojeće kolegije uvela pismenost o umjetnoj inteligenciji i vjerodajnice usklađene s industrijom."
-updated: "2026-12-16T20:43:54-05:00"
+updated: "2026-12-23T04:28:27-05:00"
 translation_of: "resources/ai-ready-learning-pathways"
-source_updated: "2026-12-16T08:25:18-05:00"
+source_updated: "2026-12-23T04:28:27-05:00"
 translation_note: "Automatski strojni prijevod ove engleske stranice, koji još nije pregledao izvorni govornik."
 contributors: [editor]
 ai_assist:
@@ -59,16 +59,3 @@ Učitelji u K-12, instrukcijski treneri i voditelji kurikuluma koji žele ponovl
 ## Napomene i upozorenja
 
 Program ne izvješćuje o studiji ishoda učenja. Rutine su dizajnerski okviri, a tvrdnje o koristima vjerodajnica i karijernim putovima programsko su uokvirenje tvrtke Digital Promise, a ne neovisni nalazi. Škole trebaju provjeriti priznaju li lokalni poslodavci vjerodajnicu i uklapa li se u uvjete za maturu te prije usvajanja platforme nekog dobavljača pregledati uvjete o podacima i privatnosti. Program svoje alate opisuje kao besplatne, ali ne navodi otvorenu licenciju, pa valja provjeriti ponovnu uporabu izvan kompleta alata.
-
-## Povezani pojmovi
-
-- [[ai-literacy]]
-- [[pedagogical-patterns]]
-- [[secondary-education]]
-- [[k-12]]
-- [[curriculum-design]]
-- [[scaffolding]]
-- [[metacognition]]
-- [[authentic-assessment]]
-- [[career-development-and-readiness]]
-- [[formative-assessment]]

@@ -1,7 +1,7 @@
 ---
 title: "LearnCard"
 created: "2026-12-13T14:40:00-05:00"
-updated: "2026-12-16T20:53:48-05:00"
+updated: "2026-12-23T04:28:27-05:00"
 type: resource
 summary: "Nyílt forráskódú tárca, SDK és hálózat W3C Verifiable Credentials hitelesítő adatokhoz, CLI-vel és ügynökkészséggel jelvények kiadásához, valamint MCP-csatlakozóval, amellyel a Claude vagy a ChatGPT beolvashatja egy tanuló hitelesítő adatait, és a munkamenet-összefoglalókat ellenőrizhető rekordként mentheti vissza."
 url: https://learncard.com/
@@ -19,7 +19,7 @@ level: [k 12, higher ed]
 confidence: high
 translation_of: resources/learncard
 translation_note: "Ennek az angol oldalnak a gépi fordítása, amelyet még nem ellenőrzött anyanyelvi beszélő."
-source_updated: "2026-12-16T03:20:22-05:00"
+source_updated: "2026-12-23T04:28:27-05:00"
 contributors: [editor]
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
@@ -56,9 +56,3 @@ Iktatárosok, programtervezők és [[edtech-platform|platform]]csapatok, akik ho
 Az MI felé néző funkciók fizetős csevegési szinteken nyugszanak, a csatlakozó pedig csak akkor olvas tárcát, ha a tanuló engedélyezi. A produkciós kiadás valós világbeli művelet: az ügynökdokumentáció szerint egy küldés nem visszahívható, és a mappa `.env` fájljában lévő seed a kiadó teljes felhatalmazása, így a CLI staging-first szabálya nem ceremónia. A digitális jelvényeknek hosszú története van a gyenge átvételről, és egy szabványos formátum az ellenőrzést oldja meg, nem azt, hogy ellenőrzi-e valaki.
 
 Ugyanaz az alapítvány viszi a LearnCloudot, a ScoutPass-t (a World Scouting tárcáját, amelyről azt mondja, hogy az első héten több mint 70,000 jelvényt adott ki), a SuperSkills!-t a LEGO Foundationnel, a Metaversityt, a Skills Bridge-et és az Internet of Educationt.
-
-## Kapcsolódó fogalmak
-
-- [[learner-identity]]
-- [[open-source]]
-- [[edtech-platform]]

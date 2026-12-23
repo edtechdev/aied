@@ -16,9 +16,9 @@ audience: [instructors, instructional designers, educational technology develope
 level: [higher ed]
 connected_concepts: [adaptive-learning, knowledge-graph, assessment, personalized-learning, learning-analytics, curriculum-design, intelligent-tutoring]
 created: "2026-11-28T18:30:00-05:00"
-updated: "2026-11-28T18:30:00-05:00"
+updated: "2026-12-23T04:28:27-05:00"
 translation_of: resources/knowledge-spaces
-source_updated: "2026-12-16T03:20:22-05:00"
+source_updated: "2026-12-23T04:28:27-05:00"
 translation_note: "Cette page est une traduction automatique de la page anglaise, non relue par un locuteur natif."
 contributors: [editor]
 ai_assist:
@@ -43,7 +43,3 @@ Aux enseignants qui veulent voir la structure de prérequis derrière un cours, 
 ## Remarques et réserves
 
 Le dépôt est sous licence MIT et libre à cloner, mais ce n'est pas un outil autonome : il exige la CLI Claude Code et Python 3.9 ou ultérieur, et l'usage des compétences consomme de l'usage de modèles Anthropic, si bien que le logiciel est gratuit mais pas l'inférence. Claude joue le rôle d'expert du domaine lorsqu'il propose des prérequis, et la compétence de validation vérifie des propriétés mathématiques et pédagogiques internes, pas si ces relations sont correctes pour un programme donné ; un enseignant doit encore examiner le graphe. Le projet est jeune — trois commits, aucune version publiée, et 35 étoiles et 5 forks au 27 novembre 2026 — et ses propres notes de contribution listent la validation empirique sur de vraies données étudiantes et l'intégration LMS comme travail restant à faire.
-
-## Concepts liés
-
-[[adaptive-learning|Apprentissage adaptatif]], [[knowledge-graph|graphe de connaissances]], [[assessment|évaluation]], [[personalized-learning|apprentissage personnalisé]], [[learning-analytics|analytique de l'apprentissage]], [[curriculum-design|la conception de programme d'études]], [[intelligent-tutoring|tutorat intelligent]]

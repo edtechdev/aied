@@ -1,7 +1,7 @@
 ---
 title: "Meet2Learn"
 created: "2026-12-13T14:50:00-05:00"
-updated: "2026-12-13T14:50:00-05:00"
+updated: "2026-12-23T04:28:27-05:00"
 type: resource
 summary: "Muhtasari wa bure wa utafiti wa AI katika elimu kwa lugha rahisi — muhtasari 2,618 katika mada 11 — na kizuizi cha chanzo kwenye kila ukurasa na mwonekano wa muunganiko wa ngazi ya dhana, ukiwemo utafiti wa zamani na wa malipo ambao hifadhi hii ya maarifa haijao."
 url: https://meet2learn.com/
@@ -16,7 +16,7 @@ level: [k 12, higher ed]
 confidence: high
 translation_of: resources/meet2learn
 translation_note: "Tafsiri ya kiotomatiki ya ukurasa huu wa Kiingereza, ambayo haijakaguliwa na mzungumzaji mzawa."
-source_updated: "2026-12-16T14:34:11-05:00"
+source_updated: "2026-12-23T04:28:27-05:00"
 contributors: [editor]
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
@@ -50,9 +50,3 @@ Meet2Learn na kurasa za AI Ed katika edtechdev.github.io/aied zinafanana kwa uku
 ## Vidokezo na tahadhari
 
 Kusoma hakuhitaji akaunti, lakini kupenda, maoni, kuhifadhi na muhtasari vinahitaji. Takwimu za ufikiaji (usomaji 802,000+) na takwimu za muunganiko ni za tovuti yenyewe.
-
-## Dhana Zilizounganishwa
-
-- [[interpreting-and-applying-aied-research]]
-- [[ai-literacy]]
-- [[critical-ai-literacy]]

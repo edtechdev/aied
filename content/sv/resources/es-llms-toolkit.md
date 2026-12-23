@@ -17,9 +17,9 @@ audience: [researchers, educational technology developers, instructional designe
 level: [middle school]
 connected_concepts: [intelligent-tutoring, llm, agentic-ai, knowledge-tracing, assessment, explainable-ai]
 created: "2026-11-28T18:30:00-05:00"
-updated: "2026-12-09T22:45:00-05:00"
+updated: "2026-12-23T04:28:27-05:00"
 translation_of: resources/es-llms-toolkit
-source_updated: "2026-12-16T14:34:11-05:00"
+source_updated: "2026-12-23T04:28:27-05:00"
 translation_note: "*Automatisk maskinöversättning av denna engelska sida, ännu inte granskad av en modersmålstalare.*"
 contributors: [editor]
 ai_assist:
@@ -44,7 +44,3 @@ Forskare som vill reproducera eller bestrida artikelns jämförelser, och utveck
 ## Anteckningar och förbehåll
 
 Verktygsseten är en forskningsprototyp, inte en LMS-integration eller en hostad handledningstjänst. Att köra den kräver Python och, för LLM-domaren och renderaren, API-nycklar från en leverantör; MIT-licensen täcker koden, inte modellanvändning. Sandlådan och utvärderingsdata är författarnas egen release, och repot hade inga taggade releaser och två stjärnor vid kontroll den 27 november 2026, så behandla det som ett tidigt reproducerbarhetspaket snarare än en underhållen produkt. Benchmarken och rubricerna kodar den här artikelns pedagogiska regler; att använda dem för att bedöma en annan handledare förutsätter att reglerna är rätt standard, vilket är precis den fråga en separat utvärdering bör pröva.
-
-## Anslutna begrepp
-
-[[intelligent-tutoring]], [[llm]], [[agentic-ai|agentisk AI]], [[knowledge-tracing]], [[assessment]], [[explainable-ai]]

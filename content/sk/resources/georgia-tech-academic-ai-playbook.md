@@ -21,9 +21,9 @@ connected_resources: [teaching-ai, pedagogical-promptbook, ai-infused-assignment
 connected_concepts: [ai-literacy, critical-ai-literacy, learning-design, curriculum-design, process-oriented-assessment, assessment, authentic-assessment, academic-integrity, ai-detection, ai-use-disclosure, framing-ai-use-for-students, educational-policy-ai, educational-development, intelligent-tutoring, generative-ai, llm, agentic-ai, student-ai-interaction, privacy, scaffolding, metacognition, feedback, higher-ed]
 title: "GT Academic AI Playbook"
 summary: "Otvorený zborník 67 kurzových iniciatív Georgia Tech o tom, ako inštruktori používali AI, učili o nej a prepracúvali výučbu v reakcii na ňu, plus 20 syntetizovaných lekcií v štyroch témach."
-updated: "2026-12-16T20:49:36-05:00"
+updated: "2026-12-23T04:28:27-05:00"
 translation_of: "resources/georgia-tech-academic-ai-playbook"
-source_updated: "2026-12-16T14:34:11-05:00"
+source_updated: "2026-12-23T04:28:27-05:00"
 translation_note: "Automatický strojový preklad tejto anglickej stránky, ktorý ešte nebol skontrolovaný rodeným hovorcom."
 contributors: [editor]
 ai_assist:
@@ -52,29 +52,3 @@ Pri hodnotení a politike lekcie odporúčajú dôkazy z procesu, nielen hotový
 Inštruktori môžu hľadať v príručke podľa disciplíny alebo kontextu kurzu, aby našli blízky príklad pred navrhnutím vlastnej verzie, a tri označenia častí umožňujú ľahko vidieť, či je hra o používaní AI, vyučovaní o AI alebo reakcii na prítomnosť AI. Kapitoly modelujú konkrétne voľby [[learning-design|dizajnu kurzu]] pre [[ai-literacy|AI gramotnosť]] a [[process-oriented-assessment|hodnotenie orientované na proces]] a kapitola s lekciami je kompaktný briefing pre špecialistov na rozvoj vysokoškolských pedagógov a vedúcich katedier.
 
 Zborník je opisná správa praktikov z jednej inštitúcie, vybraná cez internú výzvu na príspevky (139 pôvodných podaní plus 38 neskorších návrhov), nie súbor kontrolovaných štúdií výsledkov. Výsledky sú väčšinou vlastné výpovede inštruktorov, detaily viazané na konkrétne nástroje zostarnú a syntetizované lekcie sú interpretáciou redaktorov samovybraného súboru príkladov z tried.
-
-## Prepojené pojmy
-
-- [[ai-literacy]]
-- [[critical-ai-literacy]]
-- [[learning-design]]
-- [[curriculum-design]]
-- [[process-oriented-assessment]]
-- [[assessment]]
-- [[authentic-assessment]]
-- [[academic-integrity]]
-- [[ai-detection]]
-- [[ai-use-disclosure]]
-- [[framing-ai-use-for-students]]
-- [[educational-policy-ai]]
-- [[educational-development]]
-- [[intelligent-tutoring]]
-- [[generative-ai]]
-- [[llm]]
-- [[agentic-ai]]
-- [[student-ai-interaction]]
-- [[privacy]]
-- [[scaffolding]]
-- [[metacognition]]
-- [[feedback]]
-- [[higher-ed]]

@@ -1,7 +1,7 @@
 ---
 title: "LearnCard"
 created: "2026-12-13T14:30:00-05:00"
-updated: "2026-12-16T20:53:48-05:00"
+updated: "2026-12-23T04:28:27-05:00"
 type: resource
 summary: "W3C Verifiable Credentials-এর জন্য একটি ওপেন-সোর্স ওয়ালেট, SDK ও নেটওয়ার্ক, সঙ্গে ব্যাজ ইস্যু করার একটি CLI ও এজেন্ট স্কিল এবং একটি MCP কানেক্টর যা Claude বা ChatGPT-কে শিক্ষার্থীর ক্রেডেনশিয়াল পড়তে ও সেশন-সারাংশ যাচাইযোগ্য রেকর্ড হিসেবে ফেরত সংরক্ষণ করতে দেয়।"
 url: https://learncard.com/
@@ -19,7 +19,7 @@ level: [k 12, higher ed]
 confidence: high
 translation_of: resources/learncard
 translation_note: "ইংরেজি পাতার এই স্বয়ংক্রিয় অনুবাদ, এখনও মাতৃভাষিক বক্তার দ্বারা পর্যালোচনা করা হয়নি।"
-source_updated: "2026-12-16T03:20:22-05:00"
+source_updated: "2026-12-23T04:28:27-05:00"
 contributors: [editor]
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
@@ -56,9 +56,3 @@ connected_concepts: [learner-identity, open-source, edtech-platform]
 এআই-মুখী বৈশিষ্ট্যগুলো পেইড চ্যাট স্তরের উপর নির্ভর করে, আর কানেক্টর কেবল তখনই একটি ওয়ালেট পড়ে যখন শিক্ষার্থী তা অনুমোদন করে। প্রোডাকশনে ইস্যু করা বাস্তব জগতের কাজ: এজেন্ট-ডকুমেন্টেশন বলে পাঠানো কিছু ফেরত নেওয়া যায় না, আর একটি ফোল্ডারের `.env`-এ থাকা সিডই ইস্যুকারীর পুরো ক্ষমতা, তাই CLI-র স্টেজিং-আগে নিয়মটি নিছক আচার নয়। ডিজিটাল ব্যাজের গ্রহণ দীর্ঘদিন ধরে কম, আর একটি আদর্শ ফরম্যাট যাচাইয়ের সমাধান করে, কেউ যাচাই করবে কি না তা নয়।
 
 একই ফাউন্ডেশন LearnCloud, ScoutPass (World Scouting-এর ওয়ালেট, যা তাদের দাবি অনুযায়ী প্রথম সপ্তাহেই 70,000-এর বেশি ব্যাজ ইস্যু করেছে), LEGO Foundation-এর সঙ্গে SuperSkills!, Metaversity, Skills Bridge এবং Internet of Education চালায়।
-
-## সংযুক্ত ধারণা
-
-- [[learner-identity]]
-- [[open-source]]
-- [[edtech-platform]]

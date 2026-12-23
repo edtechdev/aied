@@ -1,7 +1,7 @@
 ---
 title: "Meet2Learn"
 created: "2026-12-13T14:30:00-05:00"
-updated: "2026-12-13T14:30:00-05:00"
+updated: "2026-12-23T04:28:27-05:00"
 type: resource
 summary: "শিক্ষায় এআই নিয়ে গবেষণার একটি বিনামূল্যে সহজ-ভাষার ডাইজেস্ট — 11টি বিষয়ে 2,618টি সারাংশ — প্রতিটি পাতায় একটি সূত্র-ব্লক ও একটি ধারণা-স্তরের সংশ্লেষণ দৃশ্য, সঙ্গে পুরোনো ও পেওয়ালের পেছনে থাকা এমন কিছু গবেষণা যা এই নলেজ বেসে নেই।"
 url: https://meet2learn.com/
@@ -16,7 +16,7 @@ level: [k 12, higher ed]
 confidence: high
 translation_of: resources/meet2learn
 translation_note: "ইংরেজি পাতার এই স্বয়ংক্রিয় অনুবাদ, এখনও মাতৃভাষিক বক্তার দ্বারা পর্যালোচনা করা হয়নি।"
-source_updated: "2026-12-16T14:34:11-05:00"
+source_updated: "2026-12-23T04:28:27-05:00"
 contributors: [editor]
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
@@ -50,9 +50,3 @@ Meet2Learn আর edtechdev.github.io/aied-এর AI Ed পাতাগুলো
 ## টীকা ও সতর্কতা
 
 পড়তে অ্যাকাউন্ট লাগে না, কিন্তু লাইক, মন্তব্য, সেভ ও ডাইজেস্টে লাগে। পৌঁছানোর সংখ্যা (802,000+ পাঠ) ও সংশ্লেষণের গণনাগুলো সাইটের নিজের।
-
-## সংযুক্ত ধারণা
-
-- [[interpreting-and-applying-aied-research]]
-- [[ai-literacy]]
-- [[critical-ai-literacy]]

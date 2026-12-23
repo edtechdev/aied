@@ -21,9 +21,9 @@ connected_resources: [pedagogical-promptbook, ai-infused-assignment-playbook]
 connected_concepts: [ai-literacy, critical-ai-literacy, writing-education, teacher-education, higher-ed, curriculum-design, pedagogical-patterns, academic-integrity, generative-ai, assessment, professional-training]
 title: "Teaching AI: Syllabi, Pedagogy, and Best Practices in Higher Education"
 summary: "Kumpulan tersunting akses terbuka berisi 50 bab kursus AI pendidikan tinggi, yang mendokumentasikan silabus, pedagogi, kebijakan etika dan integritas, tugas, penilaian, garis besar mingguan, praktik terbaik, dan rencana mendatang di bidang literasi AI, penulisan, persiapan guru, dan praktik disipliner."
-updated: "2026-12-16T20:43:54-05:00"
+updated: "2026-12-23T04:28:27-05:00"
 translation_of: "resources/teaching-ai"
-source_updated: "2026-12-16T10:58:00-05:00"
+source_updated: "2026-12-23T04:28:27-05:00"
 translation_note: "Terjemahan mesin otomatis halaman berbahasa Inggris ini, yang belum ditinjau oleh penutur asli."
 contributors: [editor]
 ai_assist:
@@ -52,17 +52,3 @@ Pengajar pendidikan tinggi, perancang instruksional, pengembang dosen, komite ku
 ## Catatan dan peringatan
 
 Koleksi ini mendokumentasikan kursus yang diajarkan dalam format tatap muka, daring, dan campuran pada tingkat sarjana dan pascasarjana, sebagian besar di institusi Amerika Serikat. Alat kursus dan kebijakan AI cepat menua, jadi pembaca harus memeriksa apakah sebuah alat masih ada dan apakah kebijakan lokal mengizinkan penggunaan yang dijelaskan. Lisensi CC BY-NC mengizinkan penggunaan ulang dan adaptasi untuk tujuan nonkomersial dengan atribusi.
-
-## Konsep terkait
-
-- [[ai-literacy]]
-- [[critical-ai-literacy]]
-- [[writing-education]]
-- [[teacher-education]]
-- [[higher-ed]]
-- [[curriculum-design]]
-- [[pedagogical-patterns]]
-- [[academic-integrity]]
-- [[generative-ai]]
-- [[assessment]]
-- [[professional-training]]

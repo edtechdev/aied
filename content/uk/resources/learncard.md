@@ -1,7 +1,7 @@
 ---
 title: "LearnCard"
 created: "2026-12-13T15:00:00-05:00"
-updated: "2026-12-16T20:53:48-05:00"
+updated: "2026-12-23T04:28:27-05:00"
 type: resource
 summary: "Відкритий гаманець, SDK і мережа для W3C Verifiable Credentials, з CLI та навичкою для агентів, щоб видавати значки, і MCP-конектор, який дає Claude чи ChatGPT змогу читати облікові дані учня й зберігати підсумки сесій назад як верифіковані записи."
 url: https://learncard.com/
@@ -19,7 +19,7 @@ level: [k 12, higher ed]
 confidence: high
 translation_of: resources/learncard
 translation_note: "Автоматичний переклад цієї англійської сторінки, не перевірений носієм мови."
-source_updated: "2026-12-16T03:20:22-05:00"
+source_updated: "2026-12-23T04:28:27-05:00"
 contributors: [editor]
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
@@ -56,9 +56,3 @@ connected_concepts: [learner-identity, open-source, edtech-platform]
 Функції, орієнтовані на ШІ, спираються на платні тарифи чатів, і конектор читає гаманець, лише якщо учень це дозволив. Видача в продакшені — це реальна дія: документація для агентів каже, що надсилання не можна відкликати, а seed у `.env` теки — це вся влада видавця, тож правило CLI «спершу staging» не є церемонією. Цифрові значки мають довгу історію низького впровадження, а стандартний формат вирішує перевірку, а не те, чи хтось перевіряє.
 
 Та сама фундація веде LearnCloud, ScoutPass (гаманець World Scouting, який, за її словами, видав понад 70,000 значків за перший тиждень), SuperSkills! з LEGO Foundation, Metaversity, Skills Bridge та Internet of Education.
-
-## Пов’язані поняття
-
-- [[learner-identity]]
-- [[open-source]]
-- [[edtech-platform]]

@@ -1,7 +1,7 @@
 ---
 title: "Meet2Learn"
 created: "2026-12-13T14:30:00-05:00"
-updated: "2026-12-13T14:30:00-05:00"
+updated: "2026-12-23T04:28:27-05:00"
 type: resource
 summary: "Μια δωρεάν, απλή σε γλώσσα σύνοψη της έρευνας για την ΤΝ στην εκπαίδευση — 2,618 συνόψεις σε 11 θέματα — με μπλοκ πηγών σε κάθε σελίδα και προβολή σύνθεσης σε επίπεδο έννοιας, μαζί με παλαιότερες και επί πληρωμή μελέτες που αυτή η βάση γνώσης δεν περιλαμβάνει."
 url: https://meet2learn.com/
@@ -16,7 +16,7 @@ level: [k 12, higher ed]
 confidence: high
 translation_of: resources/meet2learn
 translation_note: "Αυτόματη μηχανική μετάφραση αυτής της αγγλικής σελίδας, που δεν έχει ακόμη ελεγχθεί από φυσικό ομιλητή."
-source_updated: "2026-12-16T14:34:11-05:00"
+source_updated: "2026-12-23T04:28:27-05:00"
 contributors: [editor]
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
@@ -50,9 +50,3 @@ connected_concepts: [interpreting-and-applying-aied-research, ai-literacy, criti
 ## Σημειώσεις και επιφυλάξεις
 
 Η ανάγνωση δεν χρειάζεται λογαριασμό, αλλά τα likes, τα σχόλια, η αποθήκευση και το ενημερωτικό δελτίο ναι. Τα στοιχεία εμβέλειας (802,000+ αναγνώσεις) και οι αριθμοί της σύνθεσης είναι του ίδιου του ιστότοπου.
-
-## Συνδεδεμένες έννοιες
-
-- [[interpreting-and-applying-aied-research]]
-- [[ai-literacy]]
-- [[critical-ai-literacy]]

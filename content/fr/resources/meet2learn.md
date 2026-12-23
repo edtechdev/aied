@@ -1,7 +1,7 @@
 ---
 title: "Meet2Learn"
 created: "2026-12-13T14:30:00-05:00"
-updated: "2026-12-13T14:30:00-05:00"
+updated: "2026-12-23T04:28:27-05:00"
 type: resource
 summary: "Un condensé gratuit en langage clair de la recherche sur l'IA en éducation — 2,618 résumés répartis en 11 thèmes — avec un bloc source sur chaque page et une vue de synthèse au niveau des concepts, y compris des études plus anciennes et payantes que cette base de connaissances ne contient pas."
 url: https://meet2learn.com/
@@ -16,7 +16,7 @@ level: [k 12, higher ed]
 confidence: high
 translation_of: resources/meet2learn
 translation_note: "Cette page est une traduction automatique de la page anglaise, non relue par un locuteur natif."
-source_updated: "2026-12-16T14:34:11-05:00"
+source_updated: "2026-12-23T04:28:27-05:00"
 contributors: [editor]
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
@@ -50,9 +50,3 @@ Meet2Learn et les pages AI Ed sur edtechdev.github.io/aied sont proches par l'am
 ## Remarques et réserves
 
 La lecture ne demande pas de compte, mais les mentions j'aime, les commentaires, les enregistrements et le condensé en demandent un. Les chiffres de portée (802,000+ lectures) et les décomptes de la synthèse sont ceux du site.
-
-## Concepts liés
-
-- [[interpreting-and-applying-aied-research]]
-- [[ai-literacy]]
-- [[critical-ai-literacy]]

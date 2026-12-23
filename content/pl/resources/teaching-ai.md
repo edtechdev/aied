@@ -21,9 +21,9 @@ connected_resources: [pedagogical-promptbook, ai-infused-assignment-playbook]
 connected_concepts: [ai-literacy, critical-ai-literacy, writing-education, teacher-education, higher-ed, curriculum-design, pedagogical-patterns, academic-integrity, generative-ai, assessment, professional-training]
 title: "Nauczanie o AI: sylabusy, pedagogika i najlepsze praktyki w szkolnictwie wyższym"
 summary: "Wydany w otwartym dostępie zbiór 50 rozdziałów o kursach AI w szkolnictwie wyższym, dokumentujący sylabusy, pedagogikę, polityki etyki i uczciwości, zadania, ocenianie, plany tydzień po tygodniu, najlepsze praktyki i plany na przyszłość w zakresie kompetencji w AI, pisania, kształcenia nauczycieli i praktyki dyscyplinarnej."
-updated: "2026-12-16T20:49:36-05:00"
+updated: "2026-12-23T04:28:27-05:00"
 translation_of: "resources/teaching-ai"
-source_updated: "2026-12-16T10:58:00-05:00"
+source_updated: "2026-12-23T04:28:27-05:00"
 translation_note: "Tłumaczenie automatyczne tej strony z języka angielskiego, jeszcze nie sprawdzone przez rodzimego użytkownika języka."
 contributors: [editor]
 ai_assist:
@@ -52,17 +52,3 @@ Dla wykładowców szkolnictwa wyższego, projektantów dydaktyki, trenerów kadr
 ## Uwagi i zastrzeżenia
 
 Zbiór dokumentuje kursy prowadzone w formie stacjonarnej, online i mieszanej na poziomie licencjackim i magisterskim, głównie w instytucjach w USA. Narzędzia kursowe i polityki dotyczące AI szybko się starzeją, więc czytelnicy powinni sprawdzić, czy dane narzędzie nadal istnieje i czy lokalna polityka pozwala na opisane użycie. Licencja CC BY-NC pozwala na ponowne wykorzystanie i adaptację do celów niekomercyjnych pod warunkiem uznania autorstwa.
-
-## Powiązane pojęcia
-
-- [[ai-literacy]]
-- [[critical-ai-literacy]]
-- [[writing-education]]
-- [[teacher-education]]
-- [[higher-ed]]
-- [[curriculum-design]]
-- [[pedagogical-patterns]]
-- [[academic-integrity]]
-- [[generative-ai]]
-- [[assessment]]
-- [[professional-training]]

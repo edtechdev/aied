@@ -1,7 +1,7 @@
 ---
 title: "Experience AI"
 created: "2026-12-13T14:50:00-05:00"
-updated: "2026-12-13T14:50:00-05:00"
+updated: "2026-12-23T04:28:27-05:00"
 type: resource
 summary: "Lecții gratuite de IA și învățare automată, gata de clasă, pentru vârste de la 8 la 16 ani, de la Raspberry Pi Foundation și Google DeepMind: planuri de lecție, prezentări, fișe de lucru, videoclipuri, evaluări și glosare, descărcabile cu un cont gratuit."
 url: https://experience-ai.org/
@@ -17,7 +17,7 @@ level: [k 12]
 confidence: high
 translation_of: resources/experience-ai
 translation_note: "Traducere automată a acestei pagini în limba engleză, încă neverificată de un vorbitor nativ."
-source_updated: "2026-12-13T09:14:17-05:00"
+source_updated: "2026-12-23T04:28:27-05:00"
 contributors: [editor]
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
@@ -46,10 +46,3 @@ Profesori de gimnaziu și liceu și lideri de club fără pregătire în IA, plu
 ## Note și precauții
 
 Descărcarea cere un cont gratuit Raspberry Pi Foundation și un formular scurt despre modul în care vor fi folosite resursele, așa că este gratuit cu cont, nu descărcare liberă. Termenii site-ului își rezervă proprietatea intelectuală asupra conținutului și nu declară nicio licență deschisă, deci reutilizarea dincolo de predarea la clasă necesită permisiune. Cifrele de acoperire ale programului — zeci de mii de educatori, milioane de cursanți, peste 180 de țări — sunt raportarea proprie de impact. Materialul poartă ștampile de actualizare, iar site-ul oferă în jur de patruzeci de versiuni localizate, unele realizate cu organizații partenere locale.
-
-## Concepte conexe
-
-- [[ai-literacy]]
-- [[machine-learning]]
-- [[generative-ai]]
-- [[curriculum-design]]

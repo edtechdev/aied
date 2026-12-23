@@ -21,9 +21,9 @@ connected_resources: [teaching-ai, pedagogical-promptbook, ai-infused-assignment
 connected_concepts: [ai-literacy, critical-ai-literacy, learning-design, curriculum-design, process-oriented-assessment, assessment, authentic-assessment, academic-integrity, ai-detection, ai-use-disclosure, framing-ai-use-for-students, educational-policy-ai, educational-development, intelligent-tutoring, generative-ai, llm, agentic-ai, student-ai-interaction, privacy, scaffolding, metacognition, feedback, higher-ed]
 title: "GT Academic AI Playbook"
 summary: "Collection en libre accès de 67 initiatives de cours de Georgia Tech montrant comment les enseignants ont utilisé l'IA, enseigné l'IA et repensé leur enseignement en réponse à l'IA, suivie de 20 leçons de synthèse en quatre thèmes."
-updated: "2026-12-16T20:43:54-05:00"
+updated: "2026-12-23T04:28:27-05:00"
 translation_of: "resources/georgia-tech-academic-ai-playbook"
-source_updated: "2026-12-16T14:34:11-05:00"
+source_updated: "2026-12-23T04:28:27-05:00"
 translation_note: "Cette page est une traduction automatique de la page anglaise, non relue par un locuteur natif."
 contributors: [editor]
 ai_assist:
@@ -52,29 +52,3 @@ Pour l'évaluation et les politiques, les leçons recommandent des preuves issue
 Les enseignants peuvent rechercher dans le playbook par discipline ou contexte de cours pour trouver un exemple proche avant de concevoir leur propre version, et les trois étiquettes de section permettent de voir facilement si une pièce porte sur l'utilisation de l'IA, sur l'enseignement de l'IA ou sur la réponse à la présence de l'IA. Les chapitres modélisent des choix concrets de [[learning-design|conception de cours]] pour la [[ai-literacy|littératie en IA]] et l'[[process-oriented-assessment|évaluation centrée sur le processus]], et le chapitre des leçons est une synthèse compacte pour les responsables de développement pédagogique et les chefs de département.
 
 La collection relève d'un compte rendu descriptif de praticiens d'un seul établissement, sélectionné par un appel à contributions interne (139 premières soumissions plus 38 propositions ultérieures), et non d'une série d'études contrôlées de résultats. Les résultats sont surtout les propres récits des enseignants, les détails propres aux outils vieilliront, et les leçons de synthèse sont l'interprétation par les éditeurs d'un ensemble d'exemples de classe auto-sélectionnés.
-
-## Concepts liés
-
-- [[ai-literacy]]
-- [[critical-ai-literacy]]
-- [[learning-design]]
-- [[curriculum-design]]
-- [[process-oriented-assessment]]
-- [[assessment]]
-- [[authentic-assessment]]
-- [[academic-integrity]]
-- [[ai-detection]]
-- [[ai-use-disclosure]]
-- [[framing-ai-use-for-students]]
-- [[educational-policy-ai]]
-- [[educational-development]]
-- [[intelligent-tutoring]]
-- [[generative-ai]]
-- [[llm]]
-- [[agentic-ai]]
-- [[student-ai-interaction]]
-- [[privacy]]
-- [[scaffolding]]
-- [[metacognition]]
-- [[feedback]]
-- [[higher-ed]]

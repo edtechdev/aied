@@ -1,7 +1,7 @@
 ---
 title: "Meet2Learn"
 created: "2026-12-13T14:50:00-05:00"
-updated: "2026-12-13T14:50:00-05:00"
+updated: "2026-12-23T04:28:27-05:00"
 type: resource
 summary: "Bezplatný digest výskumu o AI vo vzdelávaní napísaný jednoduchým jazykom — 2,618 zhrnutí v 11 témach — s blokom zdroja na každej stránke a syntetickým pohľadom na úrovni pojmov, vrátane starších a spoplatnených štúdií, ktoré táto vedomostná báza neobsahuje."
 url: https://meet2learn.com/
@@ -16,7 +16,7 @@ level: [k 12, higher ed]
 confidence: high
 translation_of: resources/meet2learn
 translation_note: "Automatický strojový preklad tejto anglickej stránky, ktorý ešte nebol skontrolovaný rodeným hovorcom."
-source_updated: "2026-12-16T14:34:11-05:00"
+source_updated: "2026-12-23T04:28:27-05:00"
 contributors: [editor]
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
@@ -50,9 +50,3 @@ Meet2Learn a stránky AI Ed na edtechdev.github.io/aied sú podobné rozsahom aj
 ## Poznámky a výhrady
 
 Čítanie nepotrebuje účet, ale lajky, komentáre, ukladania a digest áno. Čísla o dosahu (802,000+ prečítaní) a počty v syntéze sú vlastné stránke.
-
-## Prepojené pojmy
-
-- [[interpreting-and-applying-aied-research]]
-- [[ai-literacy]]
-- [[critical-ai-literacy]]

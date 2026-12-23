@@ -1,9 +1,9 @@
 ---
 title: "ES-LLMs Research Toolkit"
 created: "2026-12-04T16:30:00-05:00"
-updated: "2026-12-04T16:30:00-05:00"
+updated: "2026-12-23T04:28:27-05:00"
 translation_of: "resources/es-llms-toolkit"
-source_updated: "2026-12-16T14:34:11-05:00"
+source_updated: "2026-12-23T04:28:27-05:00"
 translation_note: "Wannan shafi fassarar inji ne daga shafin Turanci, ba a duba shi da masu jin harshen ba tukuna."
 type: resource
 summary: "Kayan aikin sake tabbatarwa na MIT don gine-ginen koyarwa na ES-LLMs: dokokin koyarwa, maʼaunin gwajin aminci na yanayi 24, naʼurar kwaikwayon ɗalibi na wucin gadi, maʼaunin kimantawa, da alƙalin LLM da yawa."
@@ -44,7 +44,3 @@ Masu bincike da suke son sake tabbatarwa ko hamayya da kwatancen takardar, da ma
 ## Bayanai da faɗakarwa
 
 Kayan aikin wani samfurin bincike ne, ba haɗin kan LMS ba ko sabis ɗin koyarwa da aka shirya. Gudanar da shi yana buƙatar Python kuma, don alƙalin LLM da mai fitar da amsa, maɓallan API na mai bayarwa; lasisin MIT yana rufe lambar, ba amfani da samfuri ba. Yashin da bayanan kimantawa fitowar marubuta ne da kansu, kuma wurin ajiyar ba shi da fitowar da aka yi wa alama kuma yana da taurari biyu lokacin da aka duba shi a ranar 27 Nuwamba 2026, don haka ka ɗauke shi a matsayin fakitin sake tabbatarwa na farko maimakon samfur da ake kula da shi. Maʼaunin gwaji da maʼaunin kimantawa suna ɗauke da dokokin koyarwa na wannan takardar; yin amfani da su don yin hukunci kan wani malami dabam yana ɗaukan cewa waɗannan dokokin su ne maʼaunin da ya dace, wanda shi ne ainihin tambayar da wani kimantawa dabam ya kamata ya gwada.
-
-## Raʼayoyin da ke da alaƙa
-
-[[intelligent-tutoring]], [[llm]], [[agentic-ai]], [[knowledge-tracing]], [[assessment]], [[explainable-ai]]

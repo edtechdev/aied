@@ -16,9 +16,9 @@ audience: [instructors, instructional designers, educational technology develope
 level: [higher ed]
 connected_concepts: [adaptive-learning, knowledge-graph, assessment, personalized-learning, learning-analytics, curriculum-design, intelligent-tutoring]
 created: "2026-11-28T18:30:00-05:00"
-updated: "2026-12-09T22:45:00-05:00"
+updated: "2026-12-23T04:28:27-05:00"
 translation_of: resources/knowledge-spaces
-source_updated: "2026-12-16T03:20:22-05:00"
+source_updated: "2026-12-23T04:28:27-05:00"
 translation_note: "英語ページの自動翻訳です。母語話者による確認はまだ行われていません。"
 contributors: [editor]
 ai_assist:
@@ -43,7 +43,3 @@ ai_assist:
 ## 注記と注意点
 
 このリポジトリは MIT ライセンスで無料でクローンできますが、単体で動くツールではありません。Claude Code CLI と Python 3.9 以降が必要で、スキルを使うと Anthropic のモデル利用を消費するため、ソフトウェアは無料でも推論は無料ではありません。前提関係を提案するときには Claude が領域の専門家として振る舞い、検証スキルが確認するのは内部的な数学的・教育的性質であって、その関係が特定のカリキュラムにとって正しいかどうかではありません。グラフは教員が確認する必要があります。このプロジェクトは若く、コミットは 3 件、リリースはなく、2026-11-27 に確認した時点でスター 35、フォーク 5 です。また、貢献の手引きには、実際の学生データによる実証的検証と LMS 統合がまだ残る作業として挙げられています。
-
-## 関連する概念
-
-[[adaptive-learning|適応学習]]、[[knowledge-graph|知識グラフ]]、[[assessment|評価]]、[[personalized-learning|パーソナライズド・ラーニング（個別最適化学習）]]、[[learning-analytics|ラーニングアナリティクス]]、[[curriculum-design|カリキュラムデザイン]]、[[intelligent-tutoring|知的個別指導]]

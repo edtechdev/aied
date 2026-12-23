@@ -21,9 +21,9 @@ connected_resources: [pedagogical-promptbook, ai-infused-assignment-playbook]
 connected_concepts: [ai-literacy, critical-ai-literacy, writing-education, teacher-education, higher-ed, curriculum-design, pedagogical-patterns, academic-integrity, generative-ai, assessment, professional-training]
 title: "Kufundisha AI: Silabasi, Ufundishaji, na Mbinu Bora katika Elimu ya Juu"
 summary: "Mkusanyiko huria wa sura 50 za kozi za AI za elimu ya juu, unaorekodi silabasi, ufundishaji, sera za maadili na uadilifu, kazi, tathmini, muhtasari wa kila wiki, mbinu bora na mipango ya baadaye katika ujuzi wa AI, uandishi, maandalizi ya waelimishaji na mazoezi ya fani."
-updated: "2026-12-16T20:49:36-05:00"
+updated: "2026-12-23T04:28:27-05:00"
 translation_of: "resources/teaching-ai"
-source_updated: "2026-12-16T10:58:00-05:00"
+source_updated: "2026-12-23T04:28:27-05:00"
 translation_note: "Tafsiri ya kiotomatiki ya ukurasa huu wa Kiingereza, ambayo haijakaguliwa na mzungumzaji mzawa."
 contributors: [editor]
 ai_assist:
@@ -52,17 +52,3 @@ Walimu wa elimu ya juu, wabunifu wa ufundishaji, waendelezaji wa kitivo, kamati 
 ## Vidokezo na tahadhari
 
 Mkusanyiko unarekodi kozi zilizofundishwa katika mifumo ya ana kwa ana, mtandaoni, na mchanganyiko katika viwango vya shahada ya kwanza na ya uzamili, nyingi katika taasisi za Marekani. Zana za kozi na sera za AI hupitwa na wakati haraka, hivyo wasomaji wanapaswa kuangalia kama zana bado ipo na kama sera ya eneo linaruhusu matumizi yaliyoelezwa. Leseni ya CC BY-NC inaruhusu matumizi tena na marekebisho kwa madhumuni yasiyo ya kibiashara na utambuzi.
-
-## Dhana Zilizounganishwa
-
-- [[ai-literacy]]
-- [[critical-ai-literacy]]
-- [[writing-education]]
-- [[teacher-education]]
-- [[higher-ed]]
-- [[curriculum-design]]
-- [[pedagogical-patterns]]
-- [[academic-integrity]]
-- [[generative-ai]]
-- [[assessment]]
-- [[professional-training]]

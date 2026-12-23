@@ -1,7 +1,7 @@
 ---
 title: "Experience AI"
 created: "2026-12-13T14:50:00-05:00"
-updated: "2026-12-13T14:50:00-05:00"
+updated: "2026-12-23T04:28:27-05:00"
 type: resource
 summary: "Masomo ya bure ya AI na ujifunzaji wa mashine yaliyo tayari kwa darasa kwa umri wa miaka 8 hadi 16 kutoka Raspberry Pi Foundation na Google DeepMind: mipango ya masomo, maonyesho ya slaidi, karatasi za kazi, video, tathmini na kamusi, yanayopakuliwa kwa akaunti ya bure."
 url: https://experience-ai.org/
@@ -17,7 +17,7 @@ level: [k 12]
 confidence: high
 translation_of: resources/experience-ai
 translation_note: "Tafsiri ya kiotomatiki ya ukurasa huu wa Kiingereza, ambayo haijakaguliwa na mzungumzaji mzawa."
-source_updated: "2026-12-13T09:14:17-05:00"
+source_updated: "2026-12-23T04:28:27-05:00"
 contributors: [editor]
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
@@ -46,10 +46,3 @@ Walimu wa sekondari na viongozi wa klabu wasio na msingi wa AI, na [[curriculum-
 ## Vidokezo na tahadhari
 
 Kupakua kunahitaji akaunti ya bure ya Raspberry Pi Foundation na fomu fupi kuhusu jinsi nyenzo zitatumika, hivyo hii ni bure kwa akaunti badala ya upakuaji huria. Masharti ya tovuti yanahifadhi haki miliki katika maudhui yake na hayataji leseni ya wazi, hivyo matumizi zaidi ya kufundisha darasani yanahitaji ruhusa. Takwimu za ufikiaji wa programu — makumi ya maelfu ya waelimishaji, mamilioni ya wanafunzi, zaidi ya nchi 180 — ni taarifa yake yenyewe ya athari. Nyenzo zina alama za kusasishwa, na tovuti inatoa karibu matoleo arobaini yaliyobinafsishwa, baadhi yakitengenezwa na mashirika washirika wa ndani.
-
-## Dhana Zilizounganishwa
-
-- [[ai-literacy]]
-- [[machine-learning]]
-- [[generative-ai]]
-- [[curriculum-design]]

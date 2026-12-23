@@ -21,9 +21,9 @@ connected_resources: [teaching-ai, pedagogical-promptbook, ai-infused-assignment
 connected_concepts: [ai-literacy, critical-ai-literacy, learning-design, curriculum-design, process-oriented-assessment, assessment, authentic-assessment, academic-integrity, ai-detection, ai-use-disclosure, framing-ai-use-for-students, educational-policy-ai, educational-development, intelligent-tutoring, generative-ai, llm, agentic-ai, student-ai-interaction, privacy, scaffolding, metacognition, feedback, higher-ed]
 title: "GT Academic AI Playbook"
 summary: "जॉर्जिया टेक का ओपन-एक्सेस संग्रह 67 पाठ्यक्रम-पहलों का दस्तावेज़ीकरण करता है कि शिक्षकों ने AI का उपयोग कैसे किया, AI के बारे में कैसे पढ़ाया और AI के जवाब में शिक्षण को कैसे बदला, फिर चार विषयों में संश्लेषित 20 सबक़ देता है।"
-updated: "2026-12-16T20:43:54-05:00"
+updated: "2026-12-23T04:28:27-05:00"
 translation_of: "resources/georgia-tech-academic-ai-playbook"
-source_updated: "2026-12-16T14:34:11-05:00"
+source_updated: "2026-12-23T04:28:27-05:00"
 translation_note: "यह अंग्रेज़ी पेज का ऑटोमैटिक अनुवाद है और इसकी अभी तक किसी मूल भाषी ने समीक्षा नहीं की है।"
 contributors: [editor]
 ai_assist:
@@ -52,29 +52,3 @@ ai_assist:
 शिक्षक अपना संस्करण डिज़ाइन करने से पहले निकटतम उदाहरण खोजने के लिए playbook को अनुशासन या पाठ्यक्रम-संदर्भ से खोज सकते हैं, और तीन खंड-लेबल देखकर आसानी से पता कर सकते हैं कि कोई play AI के उपयोग के बारे में है, AI के बारे में पढ़ाने के बारे में है, या AI की उपस्थिति पर प्रतिक्रिया के बारे में है। अध्याय [[learning-design|पाठ्यक्रम डिज़ाइन]] के ठोस विकल्पों का नमूना पेश करते हैं, ख़ास तौर पर [[ai-literacy|AI साक्षरता]] और [[process-oriented-assessment|प्रक्रिया-आधारित मूल्यांकन]] के लिए, और सबक़ों वाला अध्याय संकाय-विकासकर्ताओं तथा विभाग-नेताओं के लिए एक संक्षिप्त ब्रीफ़िंग है।
 
 संग्रह एक संस्थान की वर्णनात्मक व्यावसायिक रिपोर्टिंग है, जिसे आंतरिक आह्वान (139 शुरुआती सबमिशन और 38 बाद के प्रस्ताव) के ज़रिए चुना गया, नियंत्रित परिणाम-अध्ययनों का समूह नहीं। परिणाम ज़्यादातर शिक्षकों के अपने विवरण हैं, टूल-विशिष्ट ब्योरे समय के साथ पुराने पड़ेंगे, और संश्लेषित सबक़ संपादकों द्वारा स्वयं-चुने गए कक्षा-उदाहरणों के समूह की व्याख्या हैं।
-
-## संबंधित अवधारणाएँ
-
-- [[ai-literacy]]
-- [[critical-ai-literacy]]
-- [[learning-design]]
-- [[curriculum-design]]
-- [[process-oriented-assessment]]
-- [[assessment]]
-- [[authentic-assessment]]
-- [[academic-integrity]]
-- [[ai-detection]]
-- [[ai-use-disclosure]]
-- [[framing-ai-use-for-students]]
-- [[educational-policy-ai]]
-- [[educational-development]]
-- [[intelligent-tutoring]]
-- [[generative-ai]]
-- [[llm]]
-- [[agentic-ai]]
-- [[student-ai-interaction]]
-- [[privacy]]
-- [[scaffolding]]
-- [[metacognition]]
-- [[feedback]]
-- [[higher-ed]]

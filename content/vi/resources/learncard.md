@@ -1,7 +1,7 @@
 ---
 title: "LearnCard"
 created: "2026-12-13T15:00:00-05:00"
-updated: "2026-12-16T20:53:48-05:00"
+updated: "2026-12-23T04:28:27-05:00"
 type: resource
 summary: "Một ví, SDK và mạng lưới mã nguồn mở cho W3C Verifiable Credentials, với một CLI và kỹ năng cho tác nhân để cấp huy hiệu, cùng một trình kết nối MCP cho phép Claude hoặc ChatGPT đọc chứng chỉ của người học và lưu tóm tắt phiên học trở lại thành bản ghi có thể xác minh."
 url: https://learncard.com/
@@ -19,7 +19,7 @@ level: [k 12, higher ed]
 confidence: high
 translation_of: resources/learncard
 translation_note: "Bản dịch máy tự động của trang tiếng Anh này, chưa được người bản ngữ xem xét."
-source_updated: "2026-12-16T03:20:22-05:00"
+source_updated: "2026-12-23T04:28:27-05:00"
 contributors: [editor]
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
@@ -56,9 +56,3 @@ Cán bộ học vụ, nhà thiết kế chương trình và các nhóm [[edtech-
 Các tính năng hướng tới AI dựa trên những gói trò chuyện trả phí, và trình kết nối chỉ đọc ví nếu người học cho phép. Việc cấp trong môi trường thật là một hành động có hậu quả thật: tài liệu cho tác nhân nói rằng một lần gửi không thể thu hồi, và seed trong tệp `.env` của một thư mục là toàn bộ thẩm quyền của đơn vị cấp, nên quy tắc ưu tiên staging của CLI không phải là nghi thức. Huy hiệu số có lịch sử tiếp nhận thấp, và một định dạng chuẩn giải quyết việc xác minh, chứ không giải quyết việc có ai xác minh hay không.
 
 Cùng quỹ này điều hành LearnCloud, ScoutPass (ví của World Scouting, mà họ nói đã cấp hơn 70,000 huy hiệu trong tuần đầu), SuperSkills! với LEGO Foundation, Metaversity, Skills Bridge và Internet of Education.
-
-## Khái niệm liên quan
-
-- [[learner-identity]]
-- [[open-source]]
-- [[edtech-platform]]

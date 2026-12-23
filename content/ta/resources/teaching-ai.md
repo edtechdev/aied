@@ -21,9 +21,9 @@ connected_resources: [pedagogical-promptbook, ai-infused-assignment-playbook]
 connected_concepts: [ai-literacy, critical-ai-literacy, writing-education, teacher-education, higher-ed, curriculum-design, pedagogical-patterns, academic-integrity, generative-ai, assessment, professional-training]
 title: "AI-ஐக் கற்பித்தல்: பாடத்திட்டங்கள், கற்பித்தல் முறையியல் மற்றும் உயர்கல்வியில் சிறந்த நடைமுறைகள்"
 summary: "உயர்கல்வியில் AI பாடங்களுக்கான 50 அத்தியாயங்களைக் கொண்ட திறந்த அணுகல் தொகுப்பு; பாடத்திட்டங்கள், கற்பித்தல், நெறிமுறை மற்றும் நேர்மைக் கொள்கைகள், பாடப்பணிகள், மதிப்பீடு, வாராந்திர அவுட்லைன்கள், சிறந்த நடைமுறைகள், எதிர்காலத் திட்டங்களை AI கல்வியறிவு, எழுத்து, ஆசிரியர் பயிற்சி, துறைசார் நடைமுறை முழுவதும் ஆவணப்படுத்துகிறது."
-updated: "2026-12-16T20:49:36-05:00"
+updated: "2026-12-23T04:28:27-05:00"
 translation_of: "resources/teaching-ai"
-source_updated: "2026-12-16T10:58:00-05:00"
+source_updated: "2026-12-23T04:28:27-05:00"
 translation_note: "இந்தப் பக்கம் ஆங்கிலப் பக்கத்தின் இயந்திர மொழிபெயர்ப்பு; தாய்மொழி பேசுபவர்களால் இன்னும் சரிபார்க்கப்படவில்லை."
 contributors: [editor]
 ai_assist:
@@ -52,17 +52,3 @@ ai_assist:
 ## குறிப்புகளும் எச்சரிக்கைகளும்
 
 இத்தொகுப்பு முகம்முகமாக, இணையத்திலும், கலப்பு முறையிலும் இளங்கலை மற்றும் முதுகலை நிலைகளில் கற்பிக்கப்பட்ட பாடங்களை ஆவணப்படுத்துகிறது; பெரும்பாலும் அமெரிக்க நிறுவனங்களில். பாடக் கருவிகளும் AI கொள்கைகளும் விரைவாகக் காலாவதியாகின்றன; எனவே வாசகர்கள் ஒரு கருவி இன்னும் உள்ளதா, உள்ளூர் கொள்கை விவரிக்கப்பட்ட பயன்பாட்டை அனுமதிக்கிறதா என்பதைச் சரிபார்க்க வேண்டும். CC BY-NC உரிமம் பணத்திற்கு உரிய அல்லாத நோக்கங்களுக்கு, பணியைச் சுட்டியுடன் மறுபயன்படுத்தவும் தகவமைக்கவும் அனுமதிக்கிறது.
-
-## இணைக்கப்பட்ட கருத்துகள்
-
-- [[ai-literacy]]
-- [[critical-ai-literacy]]
-- [[writing-education]]
-- [[teacher-education]]
-- [[higher-ed]]
-- [[curriculum-design]]
-- [[pedagogical-patterns]]
-- [[academic-integrity]]
-- [[generative-ai]]
-- [[assessment]]
-- [[professional-training]]

@@ -21,9 +21,9 @@ connected_resources: [teaching-ai, pedagogical-promptbook, ai-infused-assignment
 connected_concepts: [ai-literacy, critical-ai-literacy, learning-design, curriculum-design, process-oriented-assessment, assessment, authentic-assessment, academic-integrity, ai-detection, ai-use-disclosure, framing-ai-use-for-students, educational-policy-ai, educational-development, intelligent-tutoring, generative-ai, llm, agentic-ai, student-ai-interaction, privacy, scaffolding, metacognition, feedback, higher-ed]
 title: "GT Academic AI Playbook"
 summary: "Colecție cu acces deschis de 67 de inițiative de cursuri de la Georgia Tech care documentează cum instructorii au folosit IA, au predat despre IA și au reproiectat predarea ca răspuns la IA, urmată de 20 de lecții sintetizate în patru teme."
-updated: "2026-12-16T20:49:36-05:00"
+updated: "2026-12-23T04:28:27-05:00"
 translation_of: "resources/georgia-tech-academic-ai-playbook"
-source_updated: "2026-12-16T14:34:11-05:00"
+source_updated: "2026-12-23T04:28:27-05:00"
 translation_note: "Traducere automată a acestei pagini în limba engleză, încă neverificată de un vorbitor nativ."
 contributors: [editor]
 ai_assist:
@@ -52,29 +52,3 @@ Pentru evaluare și politică, lecțiile recomandă dovezi din proces, nu doar d
 Instructorii pot căuta playbook-ul după disciplină sau context de curs pentru a găsi un exemplu apropiat înainte de a-și proiecta propria versiune, iar cele trei etichete de secțiune permit să vezi ușor dacă o piesă este despre folosirea IA, predarea despre IA sau reacția la prezența IA. Capitolele modelează alegeri concrete de [[learning-design|proiectare a cursului]] pentru [[ai-literacy|alfabetizarea în IA]] și [[process-oriented-assessment|evaluarea orientată spre proces]], iar capitolul de lecții este un briefing compact pentru dezvoltatorii de cadre didactice și șefii de departament.
 
 Colecția este un raport descriptiv de practicieni dintr-o singură instituție, selectat printr-un apel intern de propuneri (139 de propuneri inițiale plus 38 de propuneri ulterioare), nu un set de studii controlate ale rezultatelor. Rezultatele sunt în mare parte relatări ale instructorilor înșiși, detaliile specifice instrumentelor vor îmbătrâni, iar lecțiile sintetizate reprezintă interpretarea editorilor asupra unui set autoselectat de exemple de la clasă.
-
-## Concepte conexe
-
-- [[ai-literacy]]
-- [[critical-ai-literacy]]
-- [[learning-design]]
-- [[curriculum-design]]
-- [[process-oriented-assessment]]
-- [[assessment]]
-- [[authentic-assessment]]
-- [[academic-integrity]]
-- [[ai-detection]]
-- [[ai-use-disclosure]]
-- [[framing-ai-use-for-students]]
-- [[educational-policy-ai]]
-- [[educational-development]]
-- [[intelligent-tutoring]]
-- [[generative-ai]]
-- [[llm]]
-- [[agentic-ai]]
-- [[student-ai-interaction]]
-- [[privacy]]
-- [[scaffolding]]
-- [[metacognition]]
-- [[feedback]]
-- [[higher-ed]]

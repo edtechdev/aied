@@ -1,7 +1,7 @@
 ---
 title: "Meet2Learn"
 created: "2026-12-13T14:40:00-05:00"
-updated: "2026-12-13T14:40:00-05:00"
+updated: "2026-12-23T04:28:27-05:00"
 type: resource
 summary: "Ringkasan penyelidikan AI dalam pendidikan yang percuma dalam bahasa mudah — 2,618 ringkasan merentas 11 topik — dengan blok sumber pada setiap halaman dan paparan sintesis peringkat konsep, termasuk kajian lama dan berbayar yang tidak dibawa oleh pangkalan pengetahuan ini."
 url: https://meet2learn.com/
@@ -16,7 +16,7 @@ level: [k 12, higher ed]
 confidence: high
 translation_of: resources/meet2learn
 translation_note: "Ini terjemahan mesin bagi halaman bahasa Inggeris, belum disemak oleh penutur asli."
-source_updated: "2026-12-16T14:34:11-05:00"
+source_updated: "2026-12-23T04:28:27-05:00"
 contributors: [editor]
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
@@ -50,9 +50,3 @@ Meet2Learn dan halaman AI Ed di edtechdev.github.io/aied serupa dari segi skala 
 ## Nota dan kaveat
 
 Membaca tidak memerlukan akaun, tetapi suka, komen, simpan dan ringkasan memerlukannya. Angka jangkauan (802,000+ bacaan) dan kiraan sintesis ialah milik laman itu sendiri.
-
-## Konsep berkaitan
-
-- [[interpreting-and-applying-aied-research]]
-- [[ai-literacy]]
-- [[critical-ai-literacy]]

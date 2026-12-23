@@ -1,7 +1,7 @@
 ---
 title: "EmbedMy Lesson"
 created: "2026-12-13T14:50:00-05:00"
-updated: "2026-12-13T14:50:00-05:00"
+updated: "2026-12-23T04:28:27-05:00"
 type: resource
 summary: "Programu ya chanzo huria na kiunganishi cha ChatGPT, Claude na Grok kinachogeuza somo lililoelezwa kuwa shughuli ya H5P inayoweza kuchezwa — mojawapo ya aina 55 za maudhui — ndani ya jibu la mazungumzo, na kurudisha faili ya `.h5p` kwa Moodle au WordPress."
 url: https://embed-my.org/
@@ -20,7 +20,7 @@ level: [k 12, higher ed]
 confidence: high
 translation_of: resources/embed-my-lesson
 translation_note: "Tafsiri ya kiotomatiki ya ukurasa huu wa Kiingereza, ambayo haijakaguliwa na mzungumzaji mzawa."
-source_updated: "2026-12-13T09:17:40-05:00"
+source_updated: "2026-12-23T04:28:27-05:00"
 contributors: [editor]
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
@@ -51,10 +51,3 @@ Walimu na wabunifu wa kufundisha wanaotaka mwingiliano wa aina ya H5P lakini si 
 ## Vidokezo na tahadhari
 
 Ni bure, ina leseni ya MIT na haihitaji akaunti; tovuti inasema faili hubaki kwenye kifaa na seva haihifadhi chochote, na maelezo yapo kwenye ukurasa wake wa faragha. Madai ya ufanisi — kwamba karibu 70% ya shughuli huandikwa na ujenzi wa kivinjari, tokeni 1,730 dhidi ya 5,680 kwa somo lile lile lililoulizwa moja kwa moja — ni kipimo cha mradi wenyewe cha matokeo ya [[llm|modeli]], kinachofaa kama mwelekeo badala ya kipimo cha kulinganisha. Maswali yaliyozalishwa ni ya mazungumzo, hivyo kila shughuli inahitaji kukaguliwa kabla wanafunzi kuikuta. Vifurushi hujengwa na maktaba za H5P za sasa na vinahitaji Moodle 4.5.11, 5.0.7, 5.1.4 au zaidi, au programu-jalizi ya H5P ya WordPress 1.17 au zaidi. Tovuti haihusiani na H5P Group.
-
-## Dhana Zilizounganishwa
-
-- [[formative-assessment]]
-- [[learning-design]]
-- [[generative-ai]]
-- [[llm]]

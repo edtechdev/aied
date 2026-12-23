@@ -17,9 +17,9 @@ audience: [researchers, educational technology developers, instructional designe
 level: [middle school]
 connected_concepts: [intelligent-tutoring, llm, agentic-ai, knowledge-tracing, assessment, explainable-ai]
 created: "2026-11-28T18:30:00-05:00"
-updated: "2026-12-09T22:45:00-05:00"
+updated: "2026-12-23T04:28:27-05:00"
 translation_of: resources/es-llms-toolkit
-source_updated: "2026-12-16T14:34:11-05:00"
+source_updated: "2026-12-23T04:28:27-05:00"
 translation_note: "Tafsiri ya kiotomatiki ya ukurasa huu wa Kiingereza, ambayo haijakaguliwa na mzungumzaji mzawa."
 contributors: [editor]
 ai_assist:
@@ -44,7 +44,3 @@ Watafiti wanaotaka kuzalisha tena au kupinga ulinganisho wa karatasi, na watenge
 ## Vidokezo na tahadhari
 
 Seti ya zana ni mfano wa awali wa utafiti, si muunganisho wa LMS au huduma ya ufundishaji inayohifadhiwa. Kuiendesha kunahitaji Python na, kwa hakimu wa LLM na kionyeshi, funguo za API za mtoa huduma; leseni ya MIT inashughulikia msimbo, si matumizi ya modeli. Sanduku la mchanga na data ya tathmini ni toleo la waandishi wenyewe, na hifadhi haikuwa na matoleo yenye lebo na ilikuwa na nyota mbili ilipokaguliwa tarehe 27 Novemba 2026, hivyo ichukulie kama kifurushi cha mapema cha uwezekano wa kuzalisha tena badala ya bidhaa inayodumishwa. Kipimo na rubriki hujumuisha kanuni za kiufundishaji za karatasi hii; kuzitumia kuhukumu mwalimu mwingine hudhani kwamba kanuni hizo ni kiwango sahihi, ambayo ndiyo swali ambalo tathmini tofauti inapaswa kulijaribu.
-
-## Dhana Zilizounganishwa
-
-[[intelligent-tutoring|Ufafanuzi wa akili bandia]], [[llm|mifano mikubwa ya lugha]], [[agentic-ai|akili bandia inayojitegemea]], [[knowledge-tracing|ufuatiliaji wa maarifa]], [[assessment|tathmini]], [[explainable-ai|AI inayoelezekana]]

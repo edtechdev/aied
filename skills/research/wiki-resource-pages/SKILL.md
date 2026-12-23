@@ -51,8 +51,11 @@ than a new article.
    on a neighbouring project; for code, take it from the repo's `LICENSE` or badge.
 5. **`last_verified` is today's real date** (read it from the clock, never guess). The field is the
    audit hook for link rot.
-6. **Write the body as encyclopedia prose**, US English, roughly 200–350 words, `[[wikilinks]]` to
-   concepts in the prose, and a `## Connected Concepts` list naming the concepts the resource serves.
+6. **Write the body as encyclopedia prose**, US English, roughly 200–350 words, with `[[wikilinks]]` to
+   concepts in the prose. Put the concepts the resource serves in the `connected_concepts` frontmatter
+   field: the template renders the Connected Concepts section from that field, so never write a
+   `## Connected Concepts` heading or list in the body. A body section renders a duplicate (11 pages
+   shipped with both in December 2026).
 7. **Separate the platform's claims from facts.** Vendor comparisons, compliance badges and
    “current as of <month>” capability tables are the vendor's own marketing: attribute them and say
    where a district should verify them (the data processing agreement). Never restate a claim as a
@@ -141,7 +144,8 @@ outcome rather than assuming it.
   with a person."), and that a linked guide is "openly licensed" (it is CC BY-NC, so say
   "non-commercial Creative Commons"). Read the target's own HTML for each claim.
 - **Reuse the heading set the other resource pages use**, so the section list stays predictable:
-  "## What you can do with it", "## Who it is for", "## Notes and caveats", "## Connected Concepts".
+  "## What you can do with it", "## Who it is for", "## Notes and caveats". Do not add a
+  "## Connected Concepts" section; the template renders it from `connected_concepts` frontmatter.
   The one-line description is the lede — do not give it its own "## What it is" heading.
 - **Overwriting a page's caveats with enthusiasm.** The value of a resource page is the honest note —
   that access is gated, that the comparison is the vendor's, that the free tier needs a workshop.
@@ -156,8 +160,8 @@ A new resource page is not finished when it renders. Two defects appeared across
 twenty-seven resource pages at once, and a green build caught neither, so both are now
 gated by `tooling/scripts/check-resource-wiring.py`:
 
-1. **The prose must carry 1-3 `[[concept]]` links.** Links inside the `## Connected
-   Concepts` list do NOT count: that list is the page's own navigation, while prose links are
+1. **The prose must carry 1-3 `[[concept]]` links.** Links in the `connected_concepts`
+   frontmatter list do NOT count: that list is the page's own navigation, while prose links are
    how a reader moving through the text meets the concepts. Attach links to concepts the
    prose already names; do not add claims to manufacture a link. Targets must be existing
    concept slugs — read `tooling/concept-index.md` rather than assuming — and a resource slug

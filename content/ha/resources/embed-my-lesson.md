@@ -1,7 +1,7 @@
 ---
 title: "EmbedMy Lesson"
 created: "2026-12-13T14:40:00-05:00"
-updated: "2026-12-13T14:40:00-05:00"
+updated: "2026-12-23T04:28:27-05:00"
 type: resource
 summary: "Manhaja ce ta buɗaɗɗen tushe tare da mai haɗawa ga ChatGPT, Claude da Grok wadda ke juya darasin da aka bayyana zuwa aikin H5P da ake iya kunnawa — kowane ɗaya daga cikin nauʼukan abun ciki guda 55 — cikin amsar tattaunawa, sannan ta mayar da fayil ɗin .h5p don Moodle ko WordPress."
 url: https://embed-my.org/
@@ -20,7 +20,7 @@ level: [k 12, higher ed]
 confidence: high
 translation_of: resources/embed-my-lesson
 translation_note: "Wannan shafi fassarar inji ne daga shafin Turanci, ba a duba shi da masu jin harshen ba tukuna."
-source_updated: "2026-12-13T09:17:40-05:00"
+source_updated: "2026-12-23T04:28:27-05:00"
 contributors: [editor]
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
@@ -51,10 +51,3 @@ Malamai da masu ƙirar koyarwa waɗanda ke son muʼamala irin ta H5P amma ba sa 
 ## Bayanai da gargadi
 
 Kyauta ne, lasisin MIT kuma ba ya buƙatar asusu; shafin ya ce fayiloli suna zama a naʼurar kuma sabar ba ta adana komai, tare da cikakkun bayanai a shafin sirrinta. Iƙirarin inganci — cewa kusan kashi 70% na aiki burauza ce ke rubuta shi, tokens 1,730 a kan 5,680 na darasi ɗaya da aka tambaya kai tsaye — awo ne na aikin kansa na fitar da [[llm|samfurin]], mai amfani a matsayin alkibla maimakon maʼauni. Tambayoyin da aka samar na tattaunawar ne, don haka kowane aiki yana buƙatar dubawa kafin ɗalibai su sadu da shi. Ana gina fakiti da ɗakunan karatu na H5P na yanzu kuma suna buƙatar Moodle 4.5.11, 5.0.7, 5.1.4 ko sabon, ko plugin ɗin H5P na WordPress 1.17 ko sabon. Shafin ba shi da alaƙa da H5P Group.
-
-## Raʼayoyin da ke da alaƙa
-
-- [[formative-assessment]]
-- [[learning-design]]
-- [[generative-ai]]
-- [[llm]]

@@ -21,9 +21,9 @@ connected_resources: [pedagogical-promptbook, ai-infused-assignment-playbook]
 connected_concepts: [ai-literacy, critical-ai-literacy, writing-education, teacher-education, higher-ed, curriculum-design, pedagogical-patterns, academic-integrity, generative-ai, assessment, professional-training]
 title: "Teaching AI: Syllabi, Pedagogy, and Best Practices in Higher Education"
 summary: "Eine frei zugängliche, herausgegebene Sammlung von 50 Kurskapiteln zur KI in der Hochschulbildung, die Lehrpläne, Didaktik, Ethik- und Integritätsrichtlinien, Aufgaben, Bewertung, Wochenübersichten, bewährte Praktiken und Zukunftspläne aus KI-Kompetenz, Schreiben, Lehrkräftebildung und Fachpraxis dokumentiert."
-updated: "2026-12-16T20:43:54-05:00"
+updated: "2026-12-23T04:28:27-05:00"
 translation_of: "resources/teaching-ai"
-source_updated: "2026-12-16T10:58:00-05:00"
+source_updated: "2026-12-23T04:28:27-05:00"
 translation_note: "Dies ist eine automatische Übersetzung der englischen Seite; sie wurde noch nicht von einer muttersprachlichen Person geprüft."
 contributors: [editor]
 ai_assist:
@@ -52,17 +52,3 @@ Hochschullehrende, Instructional Designer, Lehrentwickler, Curriculumausschüsse
 ## Hinweise und Einschränkungen
 
 Die Sammlung dokumentiert Kurse, die in Präsenz, online und im Blended-Learning-Format auf Bachelor- und Masterebene unterrichtet wurden, überwiegend an US-amerikanischen Hochschulen. Kurswerkzeuge und KI-Richtlinien altern schnell, daher sollten Lesende prüfen, ob ein Werkzeug noch existiert und ob eine lokale Richtlinie die beschriebene Nutzung erlaubt. Die Lizenz CC BY-NC erlaubt Wiederverwendung und Anpassung für nichtkommerzielle Zwecke mit Namensnennung.
-
-## Verbundene Konzepte
-
-- [[ai-literacy]]
-- [[critical-ai-literacy]]
-- [[writing-education]]
-- [[teacher-education]]
-- [[higher-ed]]
-- [[curriculum-design]]
-- [[pedagogical-patterns]]
-- [[academic-integrity]]
-- [[generative-ai]]
-- [[assessment]]
-- [[professional-training]]

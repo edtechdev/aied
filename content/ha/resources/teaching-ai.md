@@ -21,9 +21,9 @@ connected_resources: [pedagogical-promptbook, ai-infused-assignment-playbook]
 connected_concepts: [ai-literacy, critical-ai-literacy, writing-education, teacher-education, higher-ed, curriculum-design, pedagogical-patterns, academic-integrity, generative-ai, assessment, professional-training]
 title: "Teaching AI: Syllabi, Pedagogy, and Best Practices in Higher Education"
 summary: "Tarin buɗaɗɗen isa na babi na kwas 50 na AI a manyan makarantu, wanda ke rubuta tsare-tsaren kwas, koyarwa, manufofin ɗabi'a da aminci, ayyuka, kimantawa, jeri na mako-mako, mafi kyawun ayyuka, da tsare-tsaren gaba a ilimin AI, rubutu, horar da malamai, da ayyukan fanni."
-updated: "2026-12-16T20:43:54-05:00"
+updated: "2026-12-23T04:28:27-05:00"
 translation_of: "resources/teaching-ai"
-source_updated: "2026-12-16T10:58:00-05:00"
+source_updated: "2026-12-23T04:28:27-05:00"
 translation_note: "Wannan shafi fassarar inji ne daga shafin Turanci, ba a duba shi da masu jin harshen ba tukuna."
 contributors: [editor]
 ai_assist:
@@ -52,17 +52,3 @@ Malaman manyan makarantu, masu tsara koyarwa, masu ci gaba da malamai, kwamitoci
 ## Bayanai da gargadi
 
 Tarin yana rubuta kwasa-kwasan da aka koyar a fuskantar fuska, yanar gizo, da hadaddun hanyoyi a matakan digiri na farko da na gaba, galibi a cibiyoyin Amurka. Kayan aikin kwas da manufofin AI suna tsufa da sauri, don haka masu karatu ya kamata su duba ko kayan aikin har yanzu akwai shi kuma ko manufar gida tana ba da izinin amfanin da aka bayyana. Lasisin CC BY-NC yana ba da izinin sake amfani da daidaitawa don dalilai marasa kasuwanci tare da ambato.
-
-## Raʼayoyin da ke da alaƙa
-
-- [[ai-literacy]]
-- [[critical-ai-literacy]]
-- [[writing-education]]
-- [[teacher-education]]
-- [[higher-ed]]
-- [[curriculum-design]]
-- [[pedagogical-patterns]]
-- [[academic-integrity]]
-- [[generative-ai]]
-- [[assessment]]
-- [[professional-training]]

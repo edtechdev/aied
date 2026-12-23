@@ -16,9 +16,9 @@ audience: [instructors, instructional designers, educational technology develope
 level: [higher ed]
 connected_concepts: [adaptive-learning, knowledge-graph, assessment, personalized-learning, learning-analytics, curriculum-design, intelligent-tutoring]
 created: "2026-11-28T18:30:00-05:00"
-updated: "2026-12-09T22:45:00-05:00"
+updated: "2026-12-23T04:28:27-05:00"
 translation_of: resources/knowledge-spaces
-source_updated: "2026-12-16T03:20:22-05:00"
+source_updated: "2026-12-23T04:28:27-05:00"
 translation_note: "انگریزی صفحے کا خودکار ترجمہ، جو ابھی تک کسی مقامی بولنے والے کے ذریعے جانچا نہیں گیا۔"
 contributors: [editor]
 ai_assist:
@@ -43,7 +43,3 @@ ai_assist:
 ## نوٹس اور احتیاطیں
 
 ریپوزٹری MIT لائسنس یافتہ ہے اور کلون کرنا مفت ہے، مگر یہ خودمختار اوزار نہیں: اسے Claude Code CLI اور Python 3.9 یا اس سے نیا درکار ہے، اور اسکلز کا استعمال Anthropic ماڈل کا استعمال خرچ کرتا ہے، یعنی سافٹ ویئر مفت ہے مگر انفرنس نہیں۔ پیشگی شرطیں تجویز کرتے وقت Claude ڈومین ماہر کا کردار ادا کرتا ہے، اور توثیقی اسکل صرف اندرونی ریاضیاتی اور تعلیمی خصوصیات جانچتی ہے، یہ نہیں کہ وہ تعلقات کسی مخصوص نصاب کے لیے درست ہیں؛ گراف کا جائزہ پھر بھی ایک استاد کو لینا ہوگا۔ یہ منصوبہ نیا ہے — تین کمٹس، کوئی ریلیز نہیں، اور 2026-11-27 کو جانچے جانے پر 35 اسٹارز اور 5 فورکس — اور اس کے اپنے کنٹریبیوشن نوٹس حقیقی طالب علم ڈیٹا کے خلاف تجرباتی توثیق اور LMS انٹیگریشن کو ابھی باقی کام کے طور پر درج کرتے ہیں۔
-
-## منسلک تصورات
-
-[[adaptive-learning|انطباقی سیکھنا]]، [[knowledge-graph|نالج گراف]]، [[assessment|جانچ]]، [[personalized-learning|ذاتی نوعیت کی سیکھنا]]، [[learning-analytics|لرننگ اینالیٹکس]]، [[curriculum-design|نصاب کی تشکیل]]، [[intelligent-tutoring|ذہین ٹیوٹرنگ]]

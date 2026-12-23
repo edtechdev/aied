@@ -19,9 +19,9 @@ connected_resources: [experience-ai, learning-design-wiki]
 connected_concepts: [ai-literacy, pedagogical-patterns, secondary-education, k-12, curriculum-design, scaffolding, metacognition, authentic-assessment, career-development-and-readiness, formative-assessment]
 title: "AI-सज्ज शिक्षण मार्ग"
 summary: "Digital Promise चा मोफत K-12 कार्यक्रम, जो विद्यार्थी-AI संवादाच्या नियोजनासाठी आठ AI संवाद दिनचर्या शिक्षक साधनसंचासोबत जोडतो आणि विद्यमान अभ्यासक्रमांत AI साक्षरता व उद्योगाशी जुळणारी प्रमाणपत्रे समाविष्ट करण्यास मदत करतो."
-updated: "2026-12-16T20:49:36-05:00"
+updated: "2026-12-23T04:28:27-05:00"
 translation_of: "resources/ai-ready-learning-pathways"
-source_updated: "2026-12-16T08:25:18-05:00"
+source_updated: "2026-12-23T04:28:27-05:00"
 translation_note: "हे पान इंग्रजी पानाचे यांत्रिक भाषांतर आहे आणि मातृभाषिक वाचकांनी अद्याप तपासलेले नाही."
 contributors: [editor]
 ai_assist:
@@ -59,16 +59,3 @@ ai_assist:
 ## टिपा आणि सावधानता
 
 कार्यक्रम शिकण्याच्या परिणामांचा अभ्यास नोंदवत नाही. दिनचर्या या रचनेसाठीच्या आधार-रचना आहेत, आणि प्रमाणपत्रांचे फायदे व करिअर मार्ग यांविषयीचे दावे स्वतंत्र संशोधन-निष्कर्ष नसून Digital Promise ची प्रकल्प-चौकट आहेत. शाळांनी प्रमाणपत्र स्थानिक नियोक्त्यांना मान्य आहे आणि पदवी-पूर्तीच्या आवश्यकतांना बसते याची खात्री करावी, तसेच विक्रेत्याचे व्यासपीठ स्वीकारण्यापूर्वी डेटा व गोपनीयतेच्या अटी तपासाव्यात. कार्यक्रम आपल्या साधनांना मोफत म्हणतो, पण कोणतेही मुक्त परवाने नमूद करत नाही, त्यामुळे साधनसंचापलीकडील पुनर्वापर तपासावा लागेल.
-
-## जोडलेल्या संकल्पना
-
-- [[ai-literacy]]
-- [[pedagogical-patterns]]
-- [[secondary-education]]
-- [[k-12]]
-- [[curriculum-design]]
-- [[scaffolding]]
-- [[metacognition]]
-- [[authentic-assessment]]
-- [[career-development-and-readiness]]
-- [[formative-assessment]]

@@ -21,9 +21,9 @@ connected_resources: [teaching-ai, pedagogical-promptbook, ai-infused-assignment
 connected_concepts: [ai-literacy, critical-ai-literacy, learning-design, curriculum-design, process-oriented-assessment, assessment, authentic-assessment, academic-integrity, ai-detection, ai-use-disclosure, framing-ai-use-for-students, educational-policy-ai, educational-development, intelligent-tutoring, generative-ai, llm, agentic-ai, student-ai-interaction, privacy, scaffolding, metacognition, feedback, higher-ed]
 title: "GT Academic AI Playbook"
 summary: "En öppet tillgänglig samling av 67 kursinitiativ vid Georgia Tech som dokumenterar hur lärare använde AI, undervisade om AI och designade om undervisningen som svar på AI, följd av 20 syntetiserade lärdomar i fyra teman."
-updated: "2026-12-16T20:49:36-05:00"
+updated: "2026-12-23T04:28:27-05:00"
 translation_of: "resources/georgia-tech-academic-ai-playbook"
-source_updated: "2026-12-16T14:34:11-05:00"
+source_updated: "2026-12-23T04:28:27-05:00"
 translation_note: "Automatisk maskinöversättning av denna engelska sida, ännu inte granskad av en modersmålstalare."
 contributors: [editor]
 ai_assist:
@@ -52,29 +52,3 @@ För bedömning och policy rekommenderar lärdomarna bevis från processen snara
 Lärare kan söka i spelboken efter disciplin eller kurskontext för att hitta ett nära exempel innan de designar sin egen version, och de tre avsnittsetiketterna gör det lätt att se om ett play handlar om att använda AI, undervisa om AI eller reagera på AI:s närvaro. Kapitlen modellerar konkreta val av [[learning-design|kursdesign]] för [[ai-literacy|AI-kunnighet]] och [[process-oriented-assessment|processorienterad bedömning]], och kapitlet med lärdomar är en komprimerad briefing för lärarutvecklare och institutionsledare.
 
 Samlingen är beskrivande praktikerrapportering från en enda institution, vald genom en intern utlysning efter bidrag (139 initiala bidrag plus 38 senare förslag), inte en uppsättning kontrollerade utfallsstudier. Resultaten är mestadels lärarnas egna redogörelser, verktygsspecifika detaljer kommer att åldras, och de syntetiserade lärdomarna är redaktörernas tolkning av en självvald uppsättning klassexempel.
-
-## Anslutna begrepp
-
-- [[ai-literacy]]
-- [[critical-ai-literacy]]
-- [[learning-design]]
-- [[curriculum-design]]
-- [[process-oriented-assessment]]
-- [[assessment]]
-- [[authentic-assessment]]
-- [[academic-integrity]]
-- [[ai-detection]]
-- [[ai-use-disclosure]]
-- [[framing-ai-use-for-students]]
-- [[educational-policy-ai]]
-- [[educational-development]]
-- [[intelligent-tutoring]]
-- [[generative-ai]]
-- [[llm]]
-- [[agentic-ai]]
-- [[student-ai-interaction]]
-- [[privacy]]
-- [[scaffolding]]
-- [[metacognition]]
-- [[feedback]]
-- [[higher-ed]]

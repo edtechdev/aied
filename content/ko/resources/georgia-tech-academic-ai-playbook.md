@@ -21,9 +21,9 @@ connected_resources: [teaching-ai, pedagogical-promptbook, ai-infused-assignment
 connected_concepts: [ai-literacy, critical-ai-literacy, learning-design, curriculum-design, process-oriented-assessment, assessment, authentic-assessment, academic-integrity, ai-detection, ai-use-disclosure, framing-ai-use-for-students, educational-policy-ai, educational-development, intelligent-tutoring, generative-ai, llm, agentic-ai, student-ai-interaction, privacy, scaffolding, metacognition, feedback, higher-ed]
 title: "GT Academic AI Playbook"
 summary: "조지아 텍의 오픈 액세스 모음집으로, 67개 강좌 이니셔티브에서 교수들이 AI를 어떻게 활용했고, AI를 어떻게 가르쳤으며, AI에 대응해 수업을 어떻게 재설계했는지 기록한 뒤 네 가지 주제로 20가지 교훈을 종합합니다."
-updated: "2026-12-16T20:49:36-05:00"
+updated: "2026-12-23T04:28:27-05:00"
 translation_of: "resources/georgia-tech-academic-ai-playbook"
-source_updated: "2026-12-16T14:34:11-05:00"
+source_updated: "2026-12-23T04:28:27-05:00"
 translation_note: "영어 페이지의 자동 번역이며, 아직 원어민의 검수를 받지 않았습니다."
 contributors: [editor]
 ai_assist:
@@ -52,29 +52,3 @@ ai_assist:
 교수자는 자신의 버전을 설계하기 전에 학문 분야나 강좌 맥락으로 플레이북을 검색해 가까운 사례를 찾을 수 있고, 세 부분의 이름 덕분에 어떤 플레이가 AI 활용에 관한 것인지, AI에 대해 가르치는 것인지, AI의 존재에 대응하는 것인지 쉽게 구별할 수 있습니다. 각 장은 [[learning-design|강좌 설계]]의 구체적인 선택 사례를 [[ai-literacy|AI 리터러시]]와 [[process-oriented-assessment|과정 중심 평가]]에 맞춰 제시하며, 교훈 장은 교수 개발 담당자와 학과 책임자를 위한 간결한 브리핑입니다.
 
 이 모음집은 한 기관의 기술적 실무 보고로, 내부 제출 공모(초기 제출 139편과 이후 제안 38편)를 거쳐 선별된 것이며 통제된 성과 연구 모음이 아닙니다. 결과는 대부분 교수 자신의 진술이고, 도구별 세부 사항은 시간이 지나면 낡으며, 종합한 교훈은 편집자들이 스스로 고른 교실 사례를 해석한 것입니다.
-
-## 연결된 개념
-
-- [[ai-literacy]]
-- [[critical-ai-literacy]]
-- [[learning-design]]
-- [[curriculum-design]]
-- [[process-oriented-assessment]]
-- [[assessment]]
-- [[authentic-assessment]]
-- [[academic-integrity]]
-- [[ai-detection]]
-- [[ai-use-disclosure]]
-- [[framing-ai-use-for-students]]
-- [[educational-policy-ai]]
-- [[educational-development]]
-- [[intelligent-tutoring]]
-- [[generative-ai]]
-- [[llm]]
-- [[agentic-ai]]
-- [[student-ai-interaction]]
-- [[privacy]]
-- [[scaffolding]]
-- [[metacognition]]
-- [[feedback]]
-- [[higher-ed]]

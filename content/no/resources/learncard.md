@@ -1,7 +1,7 @@
 ---
 title: "LearnCard"
 created: "2026-12-13T14:50:00-05:00"
-updated: "2026-12-16T20:53:48-05:00"
+updated: "2026-12-23T04:28:27-05:00"
 type: resource
 summary: "En åpen kildekode-lommebok, SDK og nettverk for W3C Verifiable Credentials, med en CLI og en agentferdighet for å utstede merker og en MCP-kobling som lar Claude eller ChatGPT lese en elevs bevis og lagre øktsammendrag tilbake som verifiserbare poster."
 url: https://learncard.com/
@@ -19,7 +19,7 @@ level: [k 12, higher ed]
 confidence: high
 translation_of: resources/learncard
 translation_note: "Automatisk maskinoversettelse av denne engelske siden, ennå ikke korrekturlest av en morsmålstalare."
-source_updated: "2026-12-16T03:20:22-05:00"
+source_updated: "2026-12-23T04:28:27-05:00"
 contributors: [editor]
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
@@ -56,9 +56,3 @@ Studieadministrasjon, programdesignere og [[edtech-platform|plattform]]team som 
 AI-funksjonene hviler på betalte chatnivåer, og koblingen leser bare en lommebok hvis eleven gir tillatelse. Utstedelse i produksjon er en handling i den virkelige verden: agentdokumentasjonen sier at en sending ikke kan tilbakekalles, og seed-ordet i `.env`-filen i en mappe er utstederens hele myndighet, så CLI-ens regel om å starte på staging er ikke seremoni. Digitale merker har en lang historie med lav oppslutning, og et standardformat løser verifisering, ikke hvorvidt noen verifiserer.
 
 Den samme stiftelsen driver LearnCloud, ScoutPass (World Scoutings lommebok, som den sier utstedte over 70,000 merker i sin første uke), SuperSkills! med LEGO Foundation, Metaversity, Skills Bridge og Internet of Education.
-
-## Tilknyttede begreper
-
-- [[learner-identity]]
-- [[open-source]]
-- [[edtech-platform]]

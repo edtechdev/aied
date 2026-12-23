@@ -1,7 +1,7 @@
 ---
 title: "LearnCard"
 created: "2026-12-13T14:30:00-05:00"
-updated: "2026-12-16T20:53:48-05:00"
+updated: "2026-12-23T04:28:27-05:00"
 type: resource
 summary: "Ein quelloffenes Wallet, SDK und Netzwerk für W3C Verifiable Credentials, mit einer CLI und einem Agent-Skill zum Ausstellen von Badges sowie einem MCP-Konnektor, der Claude oder ChatGPT die Credentials einer lernenden Person lesen und Sitzungszusammenfassungen als verifizierbare Einträge zurückschreiben lässt."
 url: https://learncard.com/
@@ -19,7 +19,7 @@ level: [k 12, higher ed]
 confidence: high
 translation_of: resources/learncard
 translation_note: "Dies ist eine automatische Übersetzung der englischen Seite; sie wurde noch nicht von einer muttersprachlichen Person geprüft."
-source_updated: "2026-12-16T03:20:22-05:00"
+source_updated: "2026-12-23T04:28:27-05:00"
 contributors: [editor]
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
@@ -56,9 +56,3 @@ Registrare, Programmdesigner und [[edtech-platform|Plattform]]-Teams, die portab
 Die KI-nahen Funktionen beruhen auf bezahlten Chat-Stufen, und der Konnektor liest eine Wallet nur, wenn die lernende Person es erlaubt. Produktiv ausstellen ist eine Handlung in der realen Welt: Die Agenten-Dokumentation sagt, ein Versand lasse sich nicht zurückrufen, und der Seed in der `.env` eines Ordners ist die gesamte Autorität des Ausstellers, die Staging-Regel der CLI ist also keine Zeremonie. Digitale Badges haben eine lange Geschichte geringer Annahme, und ein Standardformat löst die Verifikation, nicht die Frage, ob jemand verifiziert.
 
 Dieselbe Stiftung betreibt LearnCloud, ScoutPass (die Wallet der World Scouting, die nach eigenen Angaben in der ersten Woche über 70,000 Badges ausgestellt hat), SuperSkills! mit der LEGO Foundation, Metaversity, die Skills Bridge und das Internet of Education.
-
-## Verbundene Konzepte
-
-- [[learner-identity]]
-- [[open-source]]
-- [[edtech-platform]]

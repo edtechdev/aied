@@ -16,9 +16,9 @@ audience: [instructors, instructional designers, educational technology develope
 level: [higher ed]
 connected_concepts: [adaptive-learning, knowledge-graph, assessment, personalized-learning, learning-analytics, curriculum-design, intelligent-tutoring]
 created: "2026-11-28T18:30:00-05:00"
-updated: "2026-11-28T18:30:00-05:00"
+updated: "2026-12-23T04:28:27-05:00"
 translation_of: resources/knowledge-spaces
-source_updated: "2026-12-16T03:20:22-05:00"
+source_updated: "2026-12-23T04:28:27-05:00"
 translation_note: "*Traducere automată a acestei pagini în limba engleză, încă neverificată de un vorbitor nativ.*"
 contributors: [editor]
 ai_assist:
@@ -43,7 +43,3 @@ Cadre didactice care vor să vadă structura de prerechizite din spatele unui cu
 ## Note și precauții
 
 Depozitul este licențiat MIT și poate fi clonat liber, dar nu este un instrument autonom: necesită Claude Code CLI și Python 3.9 sau mai nou, iar folosirea abilităților consumă din utilizarea modelelor Anthropic, așa că software-ul este gratuit, dar inferența nu. Claude acționează ca expert de domeniu când propune prerechizite, iar abilitatea de validare verifică proprietăți matematice și educaționale interne, nu dacă acele relații sunt corecte pentru un anumit curriculum; un cadru didactic tot trebuie să revizuiască graful. Proiectul este tânăr — trei commituri, nicio versiune lansată și 35 de stele și 5 forkuri la verificarea din 27 noiembrie 2026 —, iar propriile note de contribuție listează validarea empirică pe date reale de studenți și integrarea cu LMS ca lucrări încă de făcut.
-
-## Concepte conexe
-
-[[adaptive-learning]], [[knowledge-graph]], [[assessment]], [[personalized-learning]], [[learning-analytics]], [[curriculum-design|designul curriculumului]], [[intelligent-tutoring]]

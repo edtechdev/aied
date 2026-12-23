@@ -1,7 +1,7 @@
 ---
 title: "LearnCard"
 created: "2026-12-13T15:00:00-05:00"
-updated: "2026-12-16T20:53:48-05:00"
+updated: "2026-12-23T04:28:27-05:00"
 type: resource
 summary: "W3C Verifiable Credentials için açık kaynaklı bir cüzdan, SDK ve ağ; rozet vermek için bir CLI ve ajan becerisi, Claude ya da ChatGPT'nin bir öğrencinin kimlik bilgilerini okumasına ve oturum özetlerini doğrulanabilir kayıt olarak geri kaydetmesine izin veren bir MCP bağlayıcısıyla."
 url: https://learncard.com/
@@ -19,7 +19,7 @@ level: [k 12, higher ed]
 confidence: high
 translation_of: resources/learncard
 translation_note: "Bu İngilizce sayfanın bir ana dili konuşanı tarafından gözden geçirilmemiş otomatik çevirisidir."
-source_updated: "2026-12-16T03:20:22-05:00"
+source_updated: "2026-12-23T04:28:27-05:00"
 contributors: [editor]
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
@@ -56,9 +56,3 @@ Taşınabilir mikro kimlik bilgileri isteyen öğrenci işleri görevlileri, pro
 YZ'ye bakan özellikler ücretli sohbet katmanlarına dayanır ve bağlayıcı bir cüzdanı yalnızca öğrenci izin verirse okur. Üretimde verme gerçek dünyada bir eylemdir: ajan belgeleri bir gönderimin geri alınamayacağını söyler ve bir klasörün `.env` dosyasındaki seed, düzenleyicinin tüm yetkisidir; bu yüzden CLI'nin önce staging kuralı tören değildir. Dijital rozetlerin uzun bir düşük benimseme geçmişi vardır ve standart bir biçim doğrulamayı çözer, kimsenin doğrulayıp doğrulamadığını değil.
 
 Aynı vakıf LearnCloud'u, ScoutPass'i (World Scouting'in cüzdanı; ilk haftasında 70,000'den fazla rozet verdiğini söylüyor), LEGO Foundation ile SuperSkills!'i, Metaversity'yi, Skills Bridge'i ve Internet of Education'ı işletiyor.
-
-## Bağlı kavramlar
-
-- [[learner-identity]]
-- [[open-source]]
-- [[edtech-platform]]

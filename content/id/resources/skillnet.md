@@ -1,7 +1,7 @@
 ---
 title: "SkillNet"
 created: "2026-12-04T10:43:15-05:00"
-updated: "2026-12-04T10:43:15-05:00"
+updated: "2026-12-23T04:28:27-05:00"
 type: resource
 summary: "Pembuat kursus sumber terbuka yang dihosting sendiri, yang mengubah topik atau dokumen yang diunggah menjadi pelajaran, latihan, tutor yang berpijak pada sumber, dan antarmuka yang dibuat saat itu juga dengan OpenUI."
 url: https://skillnet.es/
@@ -19,7 +19,7 @@ confidence: high
 connected_concepts: [adaptive-learning, generative-ai, personalized-learning, open-source]
 contributors: [editor]
 translation_of: resources/skillnet
-source_updated: "2026-12-16T14:34:11-05:00"
+source_updated: "2026-12-23T04:28:27-05:00"
 translation_note: "Terjemahan mesin otomatis halaman berbahasa Inggris ini, yang belum ditinjau oleh penutur asli."
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
@@ -43,10 +43,3 @@ Tim [[adaptive-learning|pembelajaran adaptif]] yang ingin memeriksa dan menghost
 ## Catatan dan peringatan
 
 Hosting sendiri adalah model aksesnya: perangkat lunaknya gratis, tetapi inferensi model Anda yang membayar, melalui penyedia yang kompatibel dengan OpenAI atau model lokal. OpenUI berada pada API 0.2.x yang oleh para integratornya sendiri diperkirakan akan rusak, karena itu SkillNet mematok versi persis dan memelihara uji penyimpangan. Lapisan reaktif yang dimatikan adalah batas nyata pada [[personalized-learning|personalisasi]]: sistem dapat mengubah antarmuka mana yang dilihat pembelajar, bukan membiarkannya bertindak melaluinya dan mengirimkan umpan baliknya. Bingkai situs sendiri adalah bahwa menghasilkan pengalaman interaktif dengan baik masih mahal dan lambat, dan contoh-contoh paling awal adalah demonstrasi, bukan kemampuan umum.
-
-## Konsep terkait
-
-- [[generative-ai|AI Generatif]]
-- [[adaptive-learning|Pembelajaran Adaptif]]
-- [[personalized-learning|Pembelajaran yang Dipersonalisasi]]
-- [[open-source|Sumber Terbuka]]

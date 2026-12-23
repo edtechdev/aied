@@ -19,9 +19,9 @@ connected_resources: [experience-ai, learning-design-wiki]
 connected_concepts: [ai-literacy, pedagogical-patterns, secondary-education, k-12, curriculum-design, scaffolding, metacognition, authentic-assessment, career-development-and-readiness, formative-assessment]
 title: "AI کے لیے تیار سیکھنے کے راستے"
 summary: "Digital Promise کا مفت K-12 پروگرام جو طلبہ اور AI کے تعامل کی منصوبہ بندی کے لیے آٹھ AI تعامل طریقوں کو ایک ایسے ٹول کٹ کے ساتھ جوڑتا ہے جو موجودہ کورسز میں AI خواندگی اور صنعت سے ہم آہنگ اسناد شامل کرتا ہے۔"
-updated: "2026-12-16T20:49:36-05:00"
+updated: "2026-12-23T04:28:27-05:00"
 translation_of: "resources/ai-ready-learning-pathways"
-source_updated: "2026-12-16T08:25:18-05:00"
+source_updated: "2026-12-23T04:28:27-05:00"
 translation_note: "انگریزی صفحے کا خودکار ترجمہ، جو ابھی تک کسی مقامی بولنے والے کے ذریعے جانچا نہیں گیا۔"
 contributors: [editor]
 ai_assist:
@@ -59,16 +59,3 @@ K-12 اساتذہ، تدریسی کوچز، اور نصابی رہنما جو ط
 ## نوٹس اور احتیاطیں
 
 پروگرام سیکھنے کے نتائج کے کسی مطالعے کی اطلاع نہیں دیتا۔ طریقے ڈیزائن کے سہارے ہیں، اور اسناد کے فوائد اور کیریئر راستوں کے بارے میں دعوے Digital Promise کی طرف سے پروگرام کی تشکیل ہیں، آزاد نتائج نہیں۔ اسکولوں کو تصدیق کرنی چاہیے کہ کوئی سند مقامی آجروں کی طرف سے تسلیم شدہ ہے اور فراغت کے تقاضوں سے مطابقت رکھتی ہے، اور کسی وینڈر پلیٹ فارم کو اپنانے سے پہلے ڈیٹا اور رازداری کی شرائط کا جائزہ لینا چاہیے۔ پروگرام اپنے ٹولز کو مفت بتاتا ہے، مگر کوئی اوپن لائسنس بیان نہیں کرتا، اس لیے ٹول کٹ سے آگے استعمال کی جانچ کرنی چاہیے۔
-
-## منسلک تصورات
-
-- [[ai-literacy]]
-- [[pedagogical-patterns]]
-- [[secondary-education]]
-- [[k-12]]
-- [[curriculum-design]]
-- [[scaffolding]]
-- [[metacognition]]
-- [[authentic-assessment]]
-- [[career-development-and-readiness]]
-- [[formative-assessment]]

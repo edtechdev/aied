@@ -16,9 +16,9 @@ audience: [instructors, instructional designers, educational technology develope
 level: [higher ed]
 connected_concepts: [adaptive-learning, knowledge-graph, assessment, personalized-learning, learning-analytics, curriculum-design, intelligent-tutoring]
 created: "2026-11-28T18:30:00-05:00"
-updated: "2026-11-28T18:30:00-05:00"
+updated: "2026-12-23T04:28:27-05:00"
 translation_of: resources/knowledge-spaces
-source_updated: "2026-12-16T03:20:22-05:00"
+source_updated: "2026-12-23T04:28:27-05:00"
 translation_note: "Dies ist eine automatische Übersetzung der englischen Seite; sie wurde noch nicht von einer muttersprachlichen Person geprüft."
 contributors: [editor]
 ai_assist:
@@ -43,7 +43,3 @@ Lehrende, die die Voraussetzungsstruktur hinter einem Kurs sehen wollen, [[stake
 ## Hinweise und Einschränkungen
 
 Das Repository ist MIT-lizenziert und kostenlos klonbar, aber kein eigenständiges Werkzeug: Es benötigt die Claude Code CLI und Python 3.9 oder neuer, und der Einsatz der Skills verbraucht Modellkontingent bei Anthropic, sodass die Software kostenlos ist, die Inferenz aber nicht. Claude agiert als Domänenexpertin, wenn Voraussetzungen vorgeschlagen werden, und der Validierungs-Skill prüft interne mathematische und didaktische Eigenschaften, nicht ob diese Beziehungen für ein bestimmtes Curriculum richtig sind; eine Lehrkraft muss den Graphen weiterhin prüfen. Das Projekt ist jung — drei Commits, keine Releases und 35 Sterne und 5 Forks bei der Prüfung am 27. November 2026 —, und die eigenen Beitragshinweise nennen empirische Validierung mit echten Studierendendaten und LMS-Integration als noch offene Arbeit.
-
-## Verbundene Konzepte
-
-[[adaptive-learning|Adaptives Lernen]], [[knowledge-graph|Wissensgraph]], [[assessment|Leistungsbeurteilung]], [[personalized-learning|Personalisiertes Lernen]], [[learning-analytics|Lernanalyse]], [[curriculum-design]], [[intelligent-tutoring|Intelligentes Tutoring]]

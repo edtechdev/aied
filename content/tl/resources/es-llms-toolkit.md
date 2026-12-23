@@ -1,7 +1,7 @@
 ---
 title: "ES-LLMs Research Toolkit"
 created: "2026-11-30T15:47:39-05:00"
-updated: "2026-12-09T22:45:00-05:00"
+updated: "2026-12-23T04:28:27-05:00"
 type: resource
 summary: "Ang MIT-licensed na reproducibility toolkit para sa ES-LLMs tutoring architecture: mga pedagogical rule, isang 24-scenario na safety benchmark, isang simulator ng synthetic na mag-aaral, mga rubrik sa ebalwasyon, at isang multi-LLM judge."
 url: https://github.com/nizamkadirteach/aied2026-es-llms
@@ -26,7 +26,7 @@ ai_assist:
     agent: hermes-agent
 connected_concepts: [intelligent-tutoring, llm, agentic-ai, knowledge-tracing, assessment, explainable-ai]
 translation_of: "resources/es-llms-toolkit"
-source_updated: "2026-12-16T14:34:11-05:00"
+source_updated: "2026-12-23T04:28:27-05:00"
 translation_note: "Awtomatikong salin ng makina ito ng pahinang Ingles at hindi pa nasusuri ng katutubong tagapagsalita."
 ---
 
@@ -45,7 +45,3 @@ Mga mananaliksik na nagnanais i-reproduce o hamunin ang mga paghahambing sa pape
 ## Mga tala at pag-iingat
 
 Ang toolkit ay isang research prototype, hindi isang LMS integration o isang hosted na serbisyo ng tutoring. Ang pagpapatakbo nito ay nangangailangan ng Python at, para sa LLM judge at renderer, ng mga API key ng provider; sinasaklaw ng MIT license ang code, hindi ang paggamit ng modelo. Ang sandbox at evaluation data ay sariling release ng mga may-akda, at walang naka-tag na release at dalawang star ang repository nang suriin noong 27 Nobyembre 2026, kaya ituring ito bilang maagang reproducibility package kaysa isang pinapanatiling produkto. Isinasabuhay ng benchmark at mga rubrik ang mga pedagogical rule ng papel na ito; ang paggamit ng mga ito upang hatulan ang ibang tutor ay nagpapalagay na ang mga tuntuning iyon ang tamang pamantayan, na siya mismong tanong na dapat subukan ng isang hiwalay na ebalwasyon.
-
-## Mga kaugnay na konsepto
-
-[[intelligent-tutoring]], [[llm]], [[agentic-ai]], [[knowledge-tracing]], [[assessment]], [[explainable-ai]]

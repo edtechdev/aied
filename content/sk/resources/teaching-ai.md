@@ -21,9 +21,9 @@ connected_resources: [pedagogical-promptbook, ai-infused-assignment-playbook]
 connected_concepts: [ai-literacy, critical-ai-literacy, writing-education, teacher-education, higher-ed, curriculum-design, pedagogical-patterns, academic-integrity, generative-ai, assessment, professional-training]
 title: "Výučba AI: osnovy predmetov, pedagogika a osvedčené postupy vo vysokoškolskom vzdelávaní"
 summary: "Otvorený zborník 50 kapitol o vysokoškolských kurzoch, kde je AI hlavnou témou: osnovy, pedagogika, etika a politiky, zadania, hodnotenie, plány po týždňoch, osvedčené postupy a budúce plány v oblasti AI gramotnosti, písania, prípravy pedagógov a odborovej praxe."
-updated: "2026-12-16T20:49:36-05:00"
+updated: "2026-12-23T04:28:27-05:00"
 translation_of: "resources/teaching-ai"
-source_updated: "2026-12-16T10:58:00-05:00"
+source_updated: "2026-12-23T04:28:27-05:00"
 translation_note: "Automatický strojový preklad tejto anglickej stránky, ktorý ešte nebol skontrolovaný rodeným hovorcom."
 contributors: [editor]
 ai_assist:
@@ -52,17 +52,3 @@ Vysokoškolskí inštruktori, dizajnéri vzdelávania, špecialisti na rozvoj pe
 ## Poznámky a výhrady
 
 Zborník dokumentuje kurzy vyučované v prezenčnej, online a zmiešanej forme na bakalárskej a magisterskej úrovni, väčšinou v inštitúciách USA. Nástroje kurzov a politiky AI rýchlo zastarávajú, takže čitatelia by mali skontrolovať, či nástroj ešte existuje a či miestna politika povoľuje opísané použitie. Licencia CC BY-NC povoľuje opätovné použitie a prispôsobenie na nekomerčné účely s uvedením autora.
-
-## Prepojené pojmy
-
-- [[ai-literacy]]
-- [[critical-ai-literacy]]
-- [[writing-education]]
-- [[teacher-education]]
-- [[higher-ed]]
-- [[curriculum-design]]
-- [[pedagogical-patterns]]
-- [[academic-integrity]]
-- [[generative-ai]]
-- [[assessment]]
-- [[professional-training]]

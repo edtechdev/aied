@@ -1,7 +1,7 @@
 ---
 title: "EmbedMy Lesson"
 created: "2026-12-13T15:00:00-05:00"
-updated: "2026-12-13T15:00:00-05:00"
+updated: "2026-12-23T04:28:27-05:00"
 type: resource
 summary: "Một ứng dụng mã nguồn mở và trình kết nối cho ChatGPT, Claude và Grok, biến một bài học được mô tả thành hoạt động H5P chơi được — bất kỳ loại nào trong 55 loại nội dung — ngay trong câu trả lời của cuộc trò chuyện, và trả về một tệp .h5p cho Moodle hoặc WordPress."
 url: https://embed-my.org/
@@ -20,7 +20,7 @@ level: [k 12, higher ed]
 confidence: high
 translation_of: resources/embed-my-lesson
 translation_note: "Bản dịch máy tự động của trang tiếng Anh này, chưa được người bản ngữ xem xét."
-source_updated: "2026-12-13T09:17:40-05:00"
+source_updated: "2026-12-23T04:28:27-05:00"
 contributors: [editor]
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
@@ -51,10 +51,3 @@ Giáo viên và nhà thiết kế giảng dạy muốn có tính tương tác ki
 ## Ghi chú và lưu ý
 
 Nó miễn phí, giấy phép MIT và không cần tài khoản; trang nói rằng tệp ở lại trên thiết bị và máy chủ không giữ gì, chi tiết trên trang quyền riêng tư của nó. Tuyên bố về hiệu quả — rằng khoảng 70% một hoạt động được bản dựng trong trình duyệt viết ra, 1,730 token so với 5,680 cho cùng bài học khi hỏi một cách thông thường — là phép đo của chính dự án về đầu ra của [[llm|mô hình]], hữu ích như một hướng đi hơn là một chuẩn so sánh. Các câu hỏi được tạo là của cuộc trò chuyện, nên mọi hoạt động đều cần được kiểm tra trước khi người học gặp nó. Các gói được dựng bằng thư viện H5P hiện hành và cần Moodle 4.5.11, 5.0.7, 5.1.4 trở lên, hoặc plugin H5P cho WordPress 1.17 trở lên. Trang không liên kết với H5P Group.
-
-## Khái niệm liên quan
-
-- [[formative-assessment]]
-- [[learning-design]]
-- [[generative-ai]]
-- [[llm]]

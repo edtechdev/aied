@@ -1,7 +1,7 @@
 ---
 title: "LearnCard"
 created: "2026-12-13T14:40:00-05:00"
-updated: "2026-12-16T20:53:48-05:00"
+updated: "2026-12-23T04:28:27-05:00"
 type: resource
 summary: "W3C 검증 가능 자격 증명을 위한 오픈소스 지갑, SDK, 네트워크로, 배지 발급을 위한 CLI와 에이전트 스킬, 그리고 Claude나 ChatGPT가 학습자의 자격 증명을 읽고 세션 요약을 검증 가능한 기록으로 저장하게 하는 MCP 커넥터를 갖추고 있습니다."
 url: https://learncard.com/
@@ -19,7 +19,7 @@ level: [k 12, higher ed]
 confidence: high
 translation_of: resources/learncard
 translation_note: "영어 페이지의 자동 번역이며, 아직 원어민의 검수를 받지 않았습니다."
-source_updated: "2026-12-16T03:20:22-05:00"
+source_updated: "2026-12-23T04:28:27-05:00"
 contributors: [editor]
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
@@ -56,9 +56,3 @@ connected_concepts: [learner-identity, open-source, edtech-platform]
 AI 대상 기능은 유료 채팅 등급에 기대고 있고, 커넥터는 학습자가 허락할 때만 지갑을 읽습니다. 운영 환경에서의 발급은 실제 세상의 행동입니다. 에이전트 문서는 발송을 되돌릴 수 없다고 말하며, 폴더의 `.env`에 있는 시드가 발급자의 권한 전체이므로 CLI의 스테이징 우선 규칙은 형식이 아닙니다. 디지털 배지는 채택이 낮았던 긴 역사가 있고, 표준 형식이 해결하는 것은 검증이지 누군가 실제로 검증하는지 여부가 아닙니다.
 
 같은 재단은 LearnCloud, ScoutPass(World Scouting의 지갑으로 첫 주에 70,000개 넘는 배지를 발급했다고 합니다), LEGO Foundation과 함께한 SuperSkills!, Metaversity, Skills Bridge, Internet of Education을 운영합니다.
-
-## 연결된 개념
-
-- [[learner-identity]]
-- [[open-source]]
-- [[edtech-platform]]

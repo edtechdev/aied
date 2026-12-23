@@ -1,7 +1,7 @@
 ---
 title: "Meet2Learn"
 created: "2026-12-13T14:40:00-05:00"
-updated: "2026-12-13T14:40:00-05:00"
+updated: "2026-12-23T04:28:27-05:00"
 type: resource
 summary: "शिक्षणातील AI संशोधनाचे मोफत, सोप्या भाषेतील सारांश — 11 विषयांमध्ये 2,618 सारांश — प्रत्येक पानावर स्रोत-खंड आणि संकल्पना-स्तरीय संश्लेषण दृश्यासह, या ज्ञानकोशात नसलेल्या जुन्या व सशुल्क अभ्यासांसह."
 url: https://meet2learn.com/
@@ -16,7 +16,7 @@ level: [k 12, higher ed]
 confidence: high
 translation_of: resources/meet2learn
 translation_note: "हे पान इंग्रजी पानाचे यांत्रिक भाषांतर आहे आणि मातृभाषिक वाचकांनी अद्याप तपासलेले नाही."
-source_updated: "2026-12-16T14:34:11-05:00"
+source_updated: "2026-12-23T04:28:27-05:00"
 contributors: [editor]
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
@@ -50,9 +50,3 @@ Meet2Learn आणि edtechdev.github.io/aied वरील AI Ed पाने �
 ## टिपा आणि सावधानता
 
 वाचण्यासाठी खाते लागत नाही, पण आवड, टिप्पण्या, जतन आणि संसारीसाठी लागते. व्याप्ती-आकडे (802,000+ वाचने) आणि संश्लेषण-गणने साइटची स्वतःची आहेत.
-
-## जोडलेल्या संकल्पना
-
-- [[interpreting-and-applying-aied-research]]
-- [[ai-literacy]]
-- [[critical-ai-literacy]]

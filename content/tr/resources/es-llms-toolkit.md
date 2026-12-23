@@ -17,9 +17,9 @@ audience: [researchers, educational technology developers, instructional designe
 level: [middle school]
 connected_concepts: [intelligent-tutoring, llm, agentic-ai, knowledge-tracing, assessment, explainable-ai]
 created: "2026-11-28T18:30:00-05:00"
-updated: "2026-12-09T22:45:00-05:00"
+updated: "2026-12-23T04:28:27-05:00"
 translation_of: resources/es-llms-toolkit
-source_updated: "2026-12-16T14:34:11-05:00"
+source_updated: "2026-12-23T04:28:27-05:00"
 translation_note: "Bu İngilizce sayfanın bir ana dili konuşanı tarafından gözden geçirilmemiş otomatik çevirisidir."
 contributors: [editor]
 ai_assist:
@@ -44,7 +44,3 @@ Makalenin karşılaştırmalarını yeniden üretmek ya da bunlara itiraz etmek 
 ## Notlar ve uyarılar
 
 Araç seti bir araştırma prototipi, bir LMS entegrasyonu ya da barındırılan bir özel ders hizmeti değil. Çalıştırmak Python ve LLM hakemi ile işleyici için sağlayıcı API anahtarları gerektirir; MIT lisansı kodu kapsar, model kullanımını kapsamaz. Sandbox ve değerlendirme verileri yazarların kendi sürümü ve depo, 27 Kasım 2026'da kontrol edildiğinde etiketli sürüm içermiyordu ve iki yıldızı vardı; bu yüzden ona bakımlı bir ürün değil, erken bir yeniden üretilebilirlik paketi olarak bakın. Kıyaslama ve rubrikler bu makalenin pedagojik kurallarını kodlar; bunları başka bir öğreticiyi yargılamak için kullanmak, bu kuralların doğru standart olduğunu varsayar; ayrı bir değerlendirmenin sınaması gereken soru tam da budur.
-
-## Bağlı kavramlar
-
-[[intelligent-tutoring|Akıllı özel öğretim]], [[llm|büyük dil modelleri]], [[agentic-ai|etkenik YZ]], [[knowledge-tracing|bilgi i̇zleme]], [[assessment|değerlendirme]], [[explainable-ai|açıklanabilir YZ]]

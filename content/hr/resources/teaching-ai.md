@@ -21,9 +21,9 @@ connected_resources: [pedagogical-promptbook, ai-infused-assignment-playbook]
 connected_concepts: [ai-literacy, critical-ai-literacy, writing-education, teacher-education, higher-ed, curriculum-design, pedagogical-patterns, academic-integrity, generative-ai, assessment, professional-training]
 title: "Poučavanje AI: silabusi, pedagogija i najbolje prakse u visokom obrazovanju"
 summary: "Uređeni zbornik otvorenog pristupa EdTech Booksa sa 50 poglavlja o visokoškolskim kolegijima o AI-ju, koja dokumentiraju silabuse, pedagogiju, politike etike i čestitosti, zadatke, ocjenjivanje, tjedni pregled, najbolje prakse i buduće planove."
-updated: "2026-12-16T20:43:54-05:00"
+updated: "2026-12-23T04:28:27-05:00"
 translation_of: "resources/teaching-ai"
-source_updated: "2026-12-16T10:58:00-05:00"
+source_updated: "2026-12-23T04:28:27-05:00"
 translation_note: "Automatski strojni prijevod ove engleske stranice, koji još nije pregledao izvorni govornik."
 contributors: [editor]
 ai_assist:
@@ -52,17 +52,3 @@ Nastavnici u visokom obrazovanju, instrukcijski dizajneri, edukatori nastavnika,
 ## Napomene i upozorenja
 
 Zbornik dokumentira kolegije izvedene uživo, online i mješovito, na preddiplomskoj i diplomskoj razini, uglavnom u institucijama u SAD-u. Alati u kolegijima i politike o AI-ju brzo zastarijevaju, pa čitatelji trebaju provjeriti postoji li alat još uvijek i dopušta li lokalna politika opisanu uporabu. Licencija CC BY-NC dopušta ponovnu uporabu i prilagodbu u nekomercijalne svrhe uz navođenje izvora.
-
-## Povezani pojmovi
-
-- [[ai-literacy]]
-- [[critical-ai-literacy]]
-- [[writing-education]]
-- [[teacher-education]]
-- [[higher-ed]]
-- [[curriculum-design]]
-- [[pedagogical-patterns]]
-- [[academic-integrity]]
-- [[generative-ai]]
-- [[assessment]]
-- [[professional-training]]

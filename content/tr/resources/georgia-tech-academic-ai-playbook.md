@@ -21,9 +21,9 @@ connected_resources: [teaching-ai, pedagogical-promptbook, ai-infused-assignment
 connected_concepts: [ai-literacy, critical-ai-literacy, learning-design, curriculum-design, process-oriented-assessment, assessment, authentic-assessment, academic-integrity, ai-detection, ai-use-disclosure, framing-ai-use-for-students, educational-policy-ai, educational-development, intelligent-tutoring, generative-ai, llm, agentic-ai, student-ai-interaction, privacy, scaffolding, metacognition, feedback, higher-ed]
 title: "GT Academic AI Playbook"
 summary: "Georgia Tech'ten açık erişimli bir derleme; 67 ders girişiminin YZ'yi nasıl kullandığını, YZ'yi nasıl öğrettiğini ve YZ'ye yanıt olarak öğretimi nasıl yeniden tasarladığını belgeliyor, ardından dört temada 20 sentezlenmiş ders sunuyor."
-updated: "2026-12-16T20:49:36-05:00"
+updated: "2026-12-23T04:28:27-05:00"
 translation_of: "resources/georgia-tech-academic-ai-playbook"
-source_updated: "2026-12-16T14:34:11-05:00"
+source_updated: "2026-12-23T04:28:27-05:00"
 translation_note: "Bu İngilizce sayfanın bir ana dili konuşanı tarafından gözden geçirilmemiş otomatik çevirisidir."
 contributors: [editor]
 ai_assist:
@@ -52,29 +52,3 @@ Değerlendirme ve politika açısından dersler, yalnızca üründen değil sür
 Eğitmenler, kendi sürümlerini tasarlamadan önce yakın bir örnek bulmak için kitapta disipline ya da ders bağlamına göre arayabilir; üç bölüm etiketi de bir oyunun YZ kullanmakla, YZ hakkında öğretmekle mi yoksa YZ'nin varlığına yanıt vermekle mi ilgili olduğunu kolayca görmeyi sağlar. Bölümler, [[learning-design|ders tasarımı]] için [[ai-literacy|YZ okuryazarlığı]] ve [[process-oriented-assessment|süreç temelli değerlendirme]] konusunda somut seçimler örnekler ve dersler bölümü öğretim geliştirme uzmanları ile bölüm liderleri için kısa bir özettir.
 
 Derleme, tek bir kurumdan gelen ve iç başvuru çağrısıyla seçilmiş (139 ilk başvuru ve sonradan 38 öneri) betimsel uygulayıcı raporlamasıdır, kontrollü sonuç çalışmaları kümesi değildir. Sonuçlar çoğunlukla eğitmenlerin kendi anlatımlarıdır, araçlara özgü ayrıntılar eskiyecek ve sentezlenen dersler editörlerin kendi seçtikleri sınıf örnekleri kümesine dair yorumudur.
-
-## Bağlı kavramlar
-
-- [[ai-literacy]]
-- [[critical-ai-literacy]]
-- [[learning-design]]
-- [[curriculum-design]]
-- [[process-oriented-assessment]]
-- [[assessment]]
-- [[authentic-assessment]]
-- [[academic-integrity]]
-- [[ai-detection]]
-- [[ai-use-disclosure]]
-- [[framing-ai-use-for-students]]
-- [[educational-policy-ai]]
-- [[educational-development]]
-- [[intelligent-tutoring]]
-- [[generative-ai]]
-- [[llm]]
-- [[agentic-ai]]
-- [[student-ai-interaction]]
-- [[privacy]]
-- [[scaffolding]]
-- [[metacognition]]
-- [[feedback]]
-- [[higher-ed]]

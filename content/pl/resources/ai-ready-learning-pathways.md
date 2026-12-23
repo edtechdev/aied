@@ -19,9 +19,9 @@ connected_resources: [experience-ai, learning-design-wiki]
 connected_concepts: [ai-literacy, pedagogical-patterns, secondary-education, k-12, curriculum-design, scaffolding, metacognition, authentic-assessment, career-development-and-readiness, formative-assessment]
 title: "Ścieżki uczenia gotowe na AI"
 summary: "Bezpłatny program K-12 Digital Promise, który łączy osiem rutyn AI Interaction Routines do planowania interakcji uczniów z AI z zestawem narzędzi dla edukatorów do wdrażania kompetencji w zakresie AI i poświadczeń branżowych w istniejące kursy."
-updated: "2026-12-16T20:49:36-05:00"
+updated: "2026-12-23T04:28:27-05:00"
 translation_of: "resources/ai-ready-learning-pathways"
-source_updated: "2026-12-16T08:25:18-05:00"
+source_updated: "2026-12-23T04:28:27-05:00"
 translation_note: "Tłumaczenie automatyczne tej strony z języka angielskiego, jeszcze nie sprawdzone przez rodzimego użytkownika języka."
 contributors: [editor]
 ai_assist:
@@ -59,16 +59,3 @@ Nauczyciele K-12, mentorzy dydaktyczni i liderzy programów nauczania, którzy c
 ## Uwagi i zastrzeżenia
 
 Program nie raportuje badania efektów uczenia się. Rutyny są szkieletami projektowymi, a twierdzenia o korzyściach z poświadczeń i ścieżek zawodowych są ramą programową Digital Promise, a nie niezależnymi ustaleniami. Szkoły powinny sprawdzić, czy poświadczenie jest uznawane przez lokalnych pracodawców i pasuje do wymagań ukończenia szkoły, oraz przejrzeć warunki dotyczące danych i prywatności przed wdrożeniem platformy dostawcy. Program opisuje swoje narzędzia jako bezpłatne, ale nie podaje otwartej licencji, więc ponowne wykorzystanie poza zestawem narzędzi należy zweryfikować.
-
-## Powiązane pojęcia
-
-- [[ai-literacy]]
-- [[pedagogical-patterns]]
-- [[secondary-education]]
-- [[k-12]]
-- [[curriculum-design]]
-- [[scaffolding]]
-- [[metacognition]]
-- [[authentic-assessment]]
-- [[career-development-and-readiness]]
-- [[formative-assessment]]

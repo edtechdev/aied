@@ -1,7 +1,7 @@
 ---
 title: "Meet2Learn"
 created: "2026-12-13T14:30:00-05:00"
-updated: "2026-12-13T14:30:00-05:00"
+updated: "2026-12-23T04:28:27-05:00"
 type: resource
 summary: "یک خلاصه‌نامهٔ رایگان و ساده‌فهم از پژوهش‌های AI در آموزش — 2,618 خلاصه در 11 موضوع — با یک بلوک منبع در هر صفحه و یک نمای ترکیب در سطح مفهوم، شامل مطالعات قدیمی‌تر و پشت‌دیوار پرداخت که این پایگاه دانش آن‌ها را ندارد."
 url: https://meet2learn.com/
@@ -16,7 +16,7 @@ level: [k 12, higher ed]
 confidence: high
 translation_of: resources/meet2learn
 translation_note: "این ترجمه به‌صورت ماشینی از صفحهٔ انگلیسی تهیه شده و هنوز توسط گویشور بومی بازبینی نشده است."
-source_updated: "2026-12-16T14:34:11-05:00"
+source_updated: "2026-12-23T04:28:27-05:00"
 contributors: [editor]
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
@@ -50,9 +50,3 @@ Meet2Learn و صفحه‌های AI Ed در edtechdev.github.io/aied در مقی�
 ## نکته‌ها و هشدارها
 
 خواندن به حساب نیاز ندارد، اما لایک، نظر، ذخیره و خلاصه‌نامه نیاز دارند. ارقام گستره (802,000+ خواندن) و شمارش‌های ترکیب از خود سایت است.
-
-## مفاهیم مرتبط
-
-- [[interpreting-and-applying-aied-research]]
-- [[ai-literacy]]
-- [[critical-ai-literacy]]

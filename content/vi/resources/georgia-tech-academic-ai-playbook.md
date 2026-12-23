@@ -21,9 +21,9 @@ connected_resources: [teaching-ai, pedagogical-promptbook, ai-infused-assignment
 connected_concepts: [ai-literacy, critical-ai-literacy, learning-design, curriculum-design, process-oriented-assessment, assessment, authentic-assessment, academic-integrity, ai-detection, ai-use-disclosure, framing-ai-use-for-students, educational-policy-ai, educational-development, intelligent-tutoring, generative-ai, llm, agentic-ai, student-ai-interaction, privacy, scaffolding, metacognition, feedback, higher-ed]
 title: "Sổ tay AI học thuật GT"
 summary: "Tuyển tập truy cập mở gồm 67 sáng kiến khóa học của Georgia Tech ghi lại cách giảng viên dùng AI, dạy về AI và thiết kế lại việc dạy để hưởng ứng AI, cùng 20 bài học tổng hợp qua bốn chủ đề."
-updated: "2026-12-16T20:49:36-05:00"
+updated: "2026-12-23T04:28:27-05:00"
 translation_of: "resources/georgia-tech-academic-ai-playbook"
-source_updated: "2026-12-16T14:34:11-05:00"
+source_updated: "2026-12-23T04:28:27-05:00"
 translation_note: "Bản dịch máy tự động của trang tiếng Anh này, chưa được người bản ngữ xem xét."
 contributors: [editor]
 ai_assist:
@@ -52,29 +52,3 @@ Về đánh giá và chính sách, các bài học khuyến nghị bằng chứn
 Giảng viên có thể tìm trong sổ tay theo lĩnh vực hoặc bối cảnh khóa học để thấy một ví dụ gần giống trước khi thiết kế phiên bản của riêng mình, và ba nhãn phần giúp dễ thấy một vở kịch nói về dùng AI, dạy về AI hay hưởng ứng sự hiện diện của AI. Các chương mô hình hóa những lựa chọn [[learning-design|thiết kế khóa học]] cụ thể cho [[ai-literacy|năng lực AI]] và [[process-oriented-assessment|đánh giá định hướng quá trình]], còn chương bài học là một bản tóm tắt gọn cho những người phát triển đội ngũ giảng viên và lãnh đạo bộ môn.
 
 Tuyển tập là báo cáo thực hành mô tả từ một cơ sở giáo dục, được chọn qua một lời kêu gọi đệ trình nội bộ (139 đệ trình ban đầu cộng 38 đề xuất sau đó), chứ không phải một tập các nghiên cứu kết quả có đối chứng. Kết quả chủ yếu là tường thuật của chính giảng viên, các chi tiết gắn với công cụ cụ thể sẽ cũ đi, và các bài học tổng hợp là cách diễn giải của biên tập viên về một tập ví dụ lớp học do người tham gia tự chọn.
-
-## Khái niệm liên quan
-
-- [[ai-literacy]]
-- [[critical-ai-literacy]]
-- [[learning-design]]
-- [[curriculum-design]]
-- [[process-oriented-assessment]]
-- [[assessment]]
-- [[authentic-assessment]]
-- [[academic-integrity]]
-- [[ai-detection]]
-- [[ai-use-disclosure]]
-- [[framing-ai-use-for-students]]
-- [[educational-policy-ai]]
-- [[educational-development]]
-- [[intelligent-tutoring]]
-- [[generative-ai]]
-- [[llm]]
-- [[agentic-ai]]
-- [[student-ai-interaction]]
-- [[privacy]]
-- [[scaffolding]]
-- [[metacognition]]
-- [[feedback]]
-- [[higher-ed]]

@@ -19,9 +19,9 @@ connected_resources: [experience-ai, learning-design-wiki]
 connected_concepts: [ai-literacy, pedagogical-patterns, secondary-education, k-12, curriculum-design, scaffolding, metacognition, authentic-assessment, career-development-and-readiness, formative-assessment]
 title: "AI-Ready Learning Pathways"
 summary: "Program K-12 percuma Digital Promise yang memasangkan lapan Rutin Interaksi AI untuk merancang interaksi pelajar-AI dengan kit pendidik untuk menyematkan literasi AI dan kelayakan sejajar industri ke dalam kursus sedia ada."
-updated: "2026-12-16T20:49:36-05:00"
+updated: "2026-12-23T04:28:27-05:00"
 translation_of: "resources/ai-ready-learning-pathways"
-source_updated: "2026-12-16T08:25:18-05:00"
+source_updated: "2026-12-23T04:28:27-05:00"
 translation_note: "Ini terjemahan mesin bagi halaman bahasa Inggeris, belum disemak oleh penutur asli."
 contributors: [editor]
 ai_assist:
@@ -59,16 +59,3 @@ Guru K-12, jurulatih pengajaran, dan pemimpin kurikulum yang mahukan urutan beru
 ## Nota dan kaveat
 
 Program ini tidak melaporkan kajian hasil pembelajaran. Rutin ini ialah perancah reka bentuk, dan dakwaan tentang manfaat kelayakan serta laluan kerjaya ialah pembingkaian program oleh Digital Promise dan bukan penemuan bebas. Sekolah hendaklah mengesahkan bahawa sesuatu kelayakan diiktiraf oleh majikan tempatan dan menepati syarat graduasi, serta menyemak terma data dan privasi sebelum menggunakan platform vendor. Program ini menyifatkan alatnya sebagai percuma, tetapi tidak menyatakan lesen terbuka, jadi penggunaan semula di luar kit ini perlu disemak.
-
-## Konsep berkaitan
-
-- [[ai-literacy]]
-- [[pedagogical-patterns]]
-- [[secondary-education]]
-- [[k-12]]
-- [[curriculum-design]]
-- [[scaffolding]]
-- [[metacognition]]
-- [[authentic-assessment]]
-- [[career-development-and-readiness]]
-- [[formative-assessment]]

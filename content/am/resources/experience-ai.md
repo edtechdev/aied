@@ -1,7 +1,7 @@
 ---
 title: "Experience AI"
 created: "2026-12-13T14:30:00-05:00"
-updated: "2026-12-13T14:30:00-05:00"
+updated: "2026-12-23T04:28:27-05:00"
 type: resource
 summary: "ከRaspberry Pi Foundation እና Google DeepMind ለ8 እስከ 16 ዓመት ልጆች የተዘጋጁ ነፃ ለክፍል ዝግጁ የAIና የማሽን መማሪያ ትምህርቶች፦ የትምህርት እቅዶች፣ ስላይድ ትዕይንቶች፣ የሥራ ወረቀቶች፣ ቪዲዮዎች፣ ግምገማዎችና የቃላት ዝርዝሮች፣ በነፃ አካውንት የሚወርዱ።"
 url: https://experience-ai.org/
@@ -17,7 +17,7 @@ level: [k 12]
 confidence: high
 translation_of: resources/experience-ai
 translation_note: "ይህ ገጽ ከእንግሊዝኛው ገጽ በማሽን የተተረጎመ ነው፤ በአፍ መፍቻ ተናጋሪዎች እስካሁን አልተገመገመም።"
-source_updated: "2026-12-13T09:14:17-05:00"
+source_updated: "2026-12-23T04:28:27-05:00"
 contributors: [editor]
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
@@ -46,10 +46,3 @@ connected_concepts: [ai-literacy, machine-learning, generative-ai, curriculum-de
 ## ማስታወሻዎችና ጥንቃቄዎች
 
 ማውረድ ነፃ የRaspberry Pi Foundation አካውንትና ስለ ቁሳቁሶቹ አጠቃቀም አጭር ቅጽ ይፈልጋል፤ ስለዚህ ይህ ከአካውንት ጋር ነፃ እንጂ ክፍት ማውረድ አይደለም። የጣቢያው ውሎች በይዘቱ ላይ አእምሯዊ ንብረት መብት ይዘዋል፤ ክፍት ፈቃድም አልተገለጸም፤ ስለዚህ ከክፍል ትምህርት በላይ መጠቀም ፈቃድ ይፈልጋል። የፕሮግራሙ የተደራሽነት ቁጥሮች — በአስር ሺዎች የሚቆጠሩ አስተማሪዎች፣ በሚሊዮኖች የሚቆጠሩ ተማሪዎች፣ ከ180 በላይ አገሮች — የራሱ የተጽዕኖ ሪፖርት ናቸው። ቁሳቁሱ የዝማኔ ማህተሞችን ይይዛል፤ ጣቢያውም አርባ የሚጠጉ የተለያዩ ቋንቋ ቅጂዎችን ያቀርባል፤ አንዳንዶቹም ከአካባቢ አጋር ድርጅቶች ጋር የተዘጋጁ ናቸው።
-
-## የተያያዙ ፅንሰ-ሐሳቦች
-
-- [[ai-literacy]]
-- [[machine-learning]]
-- [[generative-ai]]
-- [[curriculum-design]]

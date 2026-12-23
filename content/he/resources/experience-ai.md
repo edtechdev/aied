@@ -1,7 +1,7 @@
 ---
 title: "Experience AI"
 created: "2026-12-13T14:40:00-05:00"
-updated: "2026-12-13T14:40:00-05:00"
+updated: "2026-12-23T04:28:27-05:00"
 type: resource
 summary: "שיעורי AI ולמידת מכונה חינמיים ומוכנים לכיתה לגילים 8 עד 16 מבית קרן Raspberry Pi ו-Google DeepMind: מערכי שיעור, מצגות, דפי עבודה, סרטונים, הערכות ומילונים, להורדה עם חשבון חינמי."
 url: https://experience-ai.org/
@@ -17,7 +17,7 @@ level: [k 12]
 confidence: high
 translation_of: resources/experience-ai
 translation_note: "תרגום אוטומטי של העמוד באנגלית, שטרם נבדק בידי דובר/ת שפת אם."
-source_updated: "2026-12-13T09:14:17-05:00"
+source_updated: "2026-12-23T04:28:27-05:00"
 contributors: [editor]
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
@@ -46,10 +46,3 @@ connected_concepts: [ai-literacy, machine-learning, generative-ai, curriculum-de
 ## הערות ואזהרות
 
 ההורדה דורשת חשבון חינמי של קרן Raspberry Pi וטופס קצר על אופן השימוש במשאבים, ולכן זה חינם עם חשבון ולא הורדה פתוחה. התנאים של האתר שומרים קניין רוחני בתוכן שלו ומציינים שאין רישיון פתוח, ולכן שימוש חוזר מעבר להוראה בכיתה דורש רשות. נתוני ההגעה של התוכנית — עשרות אלפי אנשי חינוך, מיליוני לומדים, יותר מ-180 מדינות — הם דיווח ההשפעה שלה עצמה. החומר נושא חותמות עדכון, והאתר מציע כארבעים גרסאות מותאמות לשפה, חלקן נוצרו עם ארגוני שותפים מקומיים.
-
-## מושגים מחוברים
-
-- [[ai-literacy]]
-- [[machine-learning]]
-- [[generative-ai]]
-- [[curriculum-design]]

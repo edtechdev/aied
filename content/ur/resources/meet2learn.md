@@ -1,7 +1,7 @@
 ---
 title: "Meet2Learn"
 created: "2026-12-13T15:00:00-05:00"
-updated: "2026-12-13T15:00:00-05:00"
+updated: "2026-12-23T04:28:27-05:00"
 type: resource
 summary: "تعلیم میں AI کی تحقیق کا مفت، سادہ زبان میں ڈائجسٹ — 11 موضوعات میں 2,618 خلاصے — ہر صفحے پر ماخذ کا بلاک اور تصور کی سطح پر ترکیبی منظر کے ساتھ، بشمول پرانے اور بامعاوضہ مطالعات جو یہ نالج بیس نہیں رکھتا۔"
 url: https://meet2learn.com/
@@ -16,7 +16,7 @@ level: [k 12, higher ed]
 confidence: high
 translation_of: resources/meet2learn
 translation_note: "انگریزی صفحے کا خودکار ترجمہ، جو ابھی تک کسی مقامی بولنے والے کے ذریعے جانچا نہیں گیا۔"
-source_updated: "2026-12-16T14:34:11-05:00"
+source_updated: "2026-12-23T04:28:27-05:00"
 contributors: [editor]
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
@@ -50,9 +50,3 @@ Meet2Learn اور edtechdev.github.io/aied کے AI Ed صفحات حجم اور �
 ## نوٹس اور احتیاطیں
 
 پڑھنے کے لیے اکاؤنٹ درکار نہیں، مگر پسند، تبصرے، محفوظ کرنا اور ڈائجسٹ درکار ہیں۔ رسائی کے اعداد (802,000+ مطالعے) اور ترکیب کے شمار سائٹ کے اپنے ہیں۔
-
-## منسلک تصورات
-
-- [[interpreting-and-applying-aied-research]]
-- [[ai-literacy]]
-- [[critical-ai-literacy]]

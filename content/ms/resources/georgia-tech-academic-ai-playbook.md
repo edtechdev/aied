@@ -21,9 +21,9 @@ connected_resources: [teaching-ai, pedagogical-promptbook, ai-infused-assignment
 connected_concepts: [ai-literacy, critical-ai-literacy, learning-design, curriculum-design, process-oriented-assessment, assessment, authentic-assessment, academic-integrity, ai-detection, ai-use-disclosure, framing-ai-use-for-students, educational-policy-ai, educational-development, intelligent-tutoring, generative-ai, llm, agentic-ai, student-ai-interaction, privacy, scaffolding, metacognition, feedback, higher-ed]
 title: "GT Academic AI Playbook"
 summary: "Koleksi akses terbuka 67 inisiatif kursus Georgia Tech yang mendokumenkan cara pensyarah menggunakan AI, mengajar tentang AI dan mereka bentuk semula pengajaran sebagai respons kepada AI, diikuti 20 pengajaran disintesiskan merentas empat tema."
-updated: "2026-12-16T20:49:36-05:00"
+updated: "2026-12-23T04:28:27-05:00"
 translation_of: "resources/georgia-tech-academic-ai-playbook"
-source_updated: "2026-12-16T14:34:11-05:00"
+source_updated: "2026-12-23T04:28:27-05:00"
 translation_note: "Ini terjemahan mesin bagi halaman bahasa Inggeris, belum disemak oleh penutur asli."
 contributors: [editor]
 ai_assist:
@@ -52,29 +52,3 @@ Bagi pentaksiran dan dasar, pengajaran ini mengesyorkan bukti daripada proses da
 Pensyarah boleh mencari playbook ini mengikut disiplin atau konteks kursus untuk mendapatkan contoh yang hampir sama sebelum mereka bentuk versi sendiri, dan tiga label bahagiannya memudahkan untuk melihat sama ada sesuatu play itu tentang menggunakan AI, mengajar tentang AI, atau bertindak balas terhadap kehadiran AI. Bab-babnya memodelkan pilihan [[learning-design|reka bentuk kursus]] yang konkrit untuk [[ai-literacy|literasi AI]] dan [[process-oriented-assessment|pentaksiran berorientasikan proses]], dan bab pengajaran ialah taklimat ringkas untuk pembangun fakulti dan ketua jabatan.
 
 Koleksi ini ialah laporan praktisi deskriptif daripada satu institusi, yang dipilih melalui panggilan dalaman untuk penyerahan (139 penyerahan awal ditambah 38 cadangan kemudian), bukan satu set kajian hasil terkawal. Hasilnya kebanyakannya akaun pensyarah sendiri, butiran khusus alat akan menjadi lapuk, dan pengajaran yang disintesiskan ialah tafsiran editor terhadap set contoh bilik darjah yang dipilih sendiri.
-
-## Konsep berkaitan
-
-- [[ai-literacy]]
-- [[critical-ai-literacy]]
-- [[learning-design]]
-- [[curriculum-design]]
-- [[process-oriented-assessment]]
-- [[assessment]]
-- [[authentic-assessment]]
-- [[academic-integrity]]
-- [[ai-detection]]
-- [[ai-use-disclosure]]
-- [[framing-ai-use-for-students]]
-- [[educational-policy-ai]]
-- [[educational-development]]
-- [[intelligent-tutoring]]
-- [[generative-ai]]
-- [[llm]]
-- [[agentic-ai]]
-- [[student-ai-interaction]]
-- [[privacy]]
-- [[scaffolding]]
-- [[metacognition]]
-- [[feedback]]
-- [[higher-ed]]

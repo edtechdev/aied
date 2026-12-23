@@ -1,7 +1,7 @@
 ---
 title: "Meet2Learn"
 created: "2026-12-13T14:50:00-05:00"
-updated: "2026-12-13T14:50:00-05:00"
+updated: "2026-12-23T04:28:27-05:00"
 type: resource
 summary: "Bezpłatny, prosto napisany przegląd badań o SI w edukacji — 2,618 streszczeń w 11 tematach — z blokiem źródłowym na każdej stronie i widokiem syntezy na poziomie pojęć, obejmującym starsze i płatne badania, których ta baza wiedzy nie zawiera."
 url: https://meet2learn.com/
@@ -16,7 +16,7 @@ level: [k 12, higher ed]
 confidence: high
 translation_of: resources/meet2learn
 translation_note: "Tłumaczenie automatyczne tej strony z języka angielskiego, jeszcze nie sprawdzone przez rodzimego użytkownika języka."
-source_updated: "2026-12-16T14:34:11-05:00"
+source_updated: "2026-12-23T04:28:27-05:00"
 contributors: [editor]
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
@@ -50,9 +50,3 @@ Meet2Learn i strony AI Ed pod edtechdev.github.io/aied są podobne skalą i grup
 ## Uwagi i zastrzeżenia
 
 Czytanie nie wymaga konta, ale polubienia, komentarze, zapisywanie i przegląd już tak. Liczby zasięgu (802,000+ odsłon) i liczby syntezy są własne serwisu.
-
-## Powiązane pojęcia
-
-- [[interpreting-and-applying-aied-research]]
-- [[ai-literacy]]
-- [[critical-ai-literacy]]

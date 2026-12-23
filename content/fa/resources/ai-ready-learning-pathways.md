@@ -19,9 +19,9 @@ connected_resources: [experience-ai, learning-design-wiki]
 connected_concepts: [ai-literacy, pedagogical-patterns, secondary-education, k-12, curriculum-design, scaffolding, metacognition, authentic-assessment, career-development-and-readiness, formative-assessment]
 title: "AI-Ready Learning Pathways"
 summary: "برنامهٔ رایگان K-12 از Digital Promise که هشت روال تعامل با AI را برای برنامه‌ریزی تعامل دانشجو با AI با یک جعبه‌ابزار مربی جفت می‌کند تا سواد AI و اعتبارنامه‌های هم‌راستا با صنعت را در دوره‌های موجود جای دهد."
-updated: "2026-12-16T20:43:54-05:00"
+updated: "2026-12-23T04:28:27-05:00"
 translation_of: "resources/ai-ready-learning-pathways"
-source_updated: "2026-12-16T08:25:18-05:00"
+source_updated: "2026-12-23T04:28:27-05:00"
 translation_note: "این ترجمه به‌صورت ماشینی از صفحهٔ انگلیسی تهیه شده و هنوز توسط گویشور بومی بازبینی نشده است."
 contributors: [editor]
 ai_assist:
@@ -59,16 +59,3 @@ ai_assist:
 ## نکته‌ها و هشدارها
 
 این برنامه پژوهشی دربارهٔ پیامدهای یادگیری گزارش نمی‌کند. روال‌ها داربست‌های طراحی‌اند، و ادعاها دربارهٔ بهره‌مندی اعتبارنامه‌ها و مسیرهای شغلی چارچوب‌بندی برنامهٔ Digital Promise است نه یافته‌های مستقل. مدرسه‌ها باید راستی‌آزمایی کنند که اعتبارنامه از سوی کارفرمایان محلی به رسمیت شناخته می‌شود و با الزامات فارغ‌التحصیلی سازگار است، و پیش از پذیرش سکوی فروشنده شرایط داده و حریم خصوصی را بررسی کنند. این برنامه ابزارهایش را رایگان توصیف می‌کند اما هیچ مجوز بازی اعلام نمی‌کند، پس استفادهٔ دوباره فراتر از جعبه‌ابزار باید بررسی شود.
-
-## مفاهیم مرتبط
-
-- [[ai-literacy]]
-- [[pedagogical-patterns]]
-- [[secondary-education]]
-- [[k-12]]
-- [[curriculum-design]]
-- [[scaffolding]]
-- [[metacognition]]
-- [[authentic-assessment]]
-- [[career-development-and-readiness]]
-- [[formative-assessment]]

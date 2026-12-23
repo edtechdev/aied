@@ -21,9 +21,9 @@ connected_resources: [teaching-ai, pedagogical-promptbook, ai-infused-assignment
 connected_concepts: [ai-literacy, critical-ai-literacy, learning-design, curriculum-design, process-oriented-assessment, assessment, authentic-assessment, academic-integrity, ai-detection, ai-use-disclosure, framing-ai-use-for-students, educational-policy-ai, educational-development, intelligent-tutoring, generative-ai, llm, agentic-ai, student-ai-interaction, privacy, scaffolding, metacognition, feedback, higher-ed]
 title: "GT Academic AI Playbook"
 summary: "Avoin kokoelma, jossa 67 Georgia Techin kurssihanketta dokumentoi, miten opettajat käyttivät tekoälyä, opettivat tekoälystä ja suunnittelivat opetuksensa uudelleen tekoälyn vuoksi; lopuksi 20 syntetisoitua opetusta neljästä teemasta."
-updated: "2026-12-16T20:43:54-05:00"
+updated: "2026-12-23T04:28:27-05:00"
 translation_of: "resources/georgia-tech-academic-ai-playbook"
-source_updated: "2026-12-16T14:34:11-05:00"
+source_updated: "2026-12-23T04:28:27-05:00"
 translation_note: "Tämän englanninkielisen sivun automaattinen konekäännös, jota ei ole vielä tarkastanut äidinkielinen puhuja."
 contributors: [editor]
 ai_assist:
@@ -52,29 +52,3 @@ Arvioinnin ja käytäntöjen osalta opetukset suosittelevat näyttöä prosessis
 Opettajat voivat hakea playbookista tieteenalan tai kurssikontekstin perusteella löytääkseen lähes vastaavan esimerkin ennen oman versionsa suunnittelua, ja kolme osiotsikkoa helpottavat näkemään, käsitteleekö näytelmä tekoälyn käyttöä, tekoälystä opettamista vai tekoälyn läsnäoloon reagointia. Luvut mallintavat konkreettisia [[learning-design|kurssisuunnittelun]] valintoja [[ai-literacy|tekoälylukutaidon]] ja [[process-oriented-assessment|prosessiorientoituneen arvioinnin]] osalta, ja opetukset-osio on tiivis katsaus opettajankouluttajille ja laitosten johtajille.
 
 Kokoelma on kuvailevaa ammattilaisten raportointia yhdestä instituutiosta, ja se on valittu sisäisen hakukutsun kautta (139 alkuperäistä ehdotusta ja 38 myöhempää ehdotusta) eikä ole sarja kontrolloituja tulostutkimuksia. Tulokset ovat pääosin opettajien omia kertomuksia, työkalukohtaiset yksityiskohdat vanhenevat ja syntetisoidut opetukset ovat toimittajien tulkinta itse valikoidusta luokkahuone-esimerkkien joukosta.
-
-## Liittyvät käsitteet
-
-- [[ai-literacy]]
-- [[critical-ai-literacy]]
-- [[learning-design]]
-- [[curriculum-design]]
-- [[process-oriented-assessment]]
-- [[assessment]]
-- [[authentic-assessment]]
-- [[academic-integrity]]
-- [[ai-detection]]
-- [[ai-use-disclosure]]
-- [[framing-ai-use-for-students]]
-- [[educational-policy-ai]]
-- [[educational-development]]
-- [[intelligent-tutoring]]
-- [[generative-ai]]
-- [[llm]]
-- [[agentic-ai]]
-- [[student-ai-interaction]]
-- [[privacy]]
-- [[scaffolding]]
-- [[metacognition]]
-- [[feedback]]
-- [[higher-ed]]

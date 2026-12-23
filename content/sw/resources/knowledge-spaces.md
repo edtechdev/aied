@@ -16,9 +16,9 @@ audience: [instructors, instructional designers, educational technology develope
 level: [higher ed]
 connected_concepts: [adaptive-learning, knowledge-graph, assessment, personalized-learning, learning-analytics, curriculum-design, intelligent-tutoring]
 created: "2026-11-28T18:30:00-05:00"
-updated: "2026-12-09T22:45:00-05:00"
+updated: "2026-12-23T04:28:27-05:00"
 translation_of: resources/knowledge-spaces
-source_updated: "2026-12-16T03:20:22-05:00"
+source_updated: "2026-12-23T04:28:27-05:00"
 translation_note: "Tafsiri ya kiotomatiki ya ukurasa huu wa Kiingereza, ambayo haijakaguliwa na mzungumzaji mzawa."
 contributors: [editor]
 ai_assist:
@@ -43,7 +43,3 @@ Waalimu wanaotaka kuona muundo wa masharti ya awali nyuma ya kozi, [[stakeholder
 ## Vidokezo na tahadhari
 
 Hifadhi ina leseni ya MIT na ni bure kunakili, lakini si zana inayojitegemea: inahitaji Claude Code CLI na Python 3.9 au baadaye, na kutumia ujuzi huo hutumia matumizi ya modeli za Anthropic, hivyo programu ni bure wakati utoaji wa majibu si bure. Claude hufanya kazi kama mtaalamu wa kikoa anapopendekeza masharti ya awali, na ujuzi wa uthibitishaji hukagua sifa za ndani za kihisabati na kielimu, si kama mahusiano hayo ni sahihi kwa mtaala fulani; mwalimu bado anapaswa kukagua grafu. Mradi ni mchanga — commit tatu, hakuna matoleo, na nyota 35 na fork 5 ilipokaguliwa tarehe 27 Novemba 2026 — na maelezo yake ya kuchangia yanaorodhesha uthibitishaji wa kimajaribio kwa data halisi ya wanafunzi na uunganishaji wa LMS kama kazi inayosalia.
-
-## Dhana Zilizounganishwa
-
-[[adaptive-learning|Kujifunza kufaa]], [[knowledge-graph|grafu ya maarifa]], [[assessment|tathmini]], [[personalized-learning|kujifunza kwa ubinifu binafsi]], [[learning-analytics|takwimu za kujifunza]], [[curriculum-design|kubuni mtaala]], [[intelligent-tutoring|ufafanuzi wa akili bandia]]

@@ -1,7 +1,7 @@
 ---
 title: "SkillNet"
 created: "2026-12-04T10:43:15-05:00"
-updated: "2026-12-04T10:43:15-05:00"
+updated: "2026-12-23T04:28:27-05:00"
 type: resource
 summary: "Kijenga kozi cha chanzo huria kinachopangishwa mwenyewe ambacho hubadilisha mada au nyaraka zilizopakiwa kuwa masomo, mazoezi, mwalimu wa ziada anayetegemea vyanzo na violesura vinavyozalishwa papo hapo kwa OpenUI."
 url: https://skillnet.es/
@@ -19,7 +19,7 @@ confidence: high
 connected_concepts: [adaptive-learning, generative-ai, personalized-learning, open-source]
 contributors: [editor]
 translation_of: resources/skillnet
-source_updated: "2026-12-16T14:34:11-05:00"
+source_updated: "2026-12-23T04:28:27-05:00"
 translation_note: "Tafsiri ya kiotomatiki ya ukurasa huu wa Kiingereza, ambayo haijakaguliwa na mzungumzaji mzawa."
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
@@ -43,10 +43,3 @@ Timu za [[adaptive-learning|kujifunza kufaa]] zinazotaka kuchunguza na kupangish
 ## Vidokezo na tahadhari
 
 Kupanga mwenyewe ndiyo mtindo wa ufikiaji: programu ni bure, lakini uamuzi wa modeli ni wako kulipia, kupitia mtoa huduma anayeoana na OpenAI au modeli ya ndani. OpenUI iko kwenye API ya 0.2.x ambayo waunganishaji wake wenyewe wanatarajia itavunjika, ndiyo sababu SkillNet hubandika matoleo kamili na kuweka jaribio la mseto. Tabaka tendaji kuzimwa ni kikomo halisi kwa [[personalized-learning|ubinafsishaji]]: mfumo unaweza kubadilisha kiolesura ambacho mwanafunzi anaona, si kumruhusu kufanya kazi kupitia hicho na kurudisha hilo. Uwekaji wa tovuti wenyewe ni kwamba kuzalisha uzoefu tendaji vizuri bado ni ghali na wa polepole, na kwamba mifano ya awali zaidi ni maonyesho badala ya uwezo wa jumla.
-
-## Dhana Zilizounganishwa
-
-- [[generative-ai|AI ya kizalishaji]]
-- [[adaptive-learning|Kujifunza kufaa]]
-- [[personalized-learning|Ubinafsishaji]]
-- [[open-source|Chanzo huria]]

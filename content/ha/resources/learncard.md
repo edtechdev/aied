@@ -1,7 +1,7 @@
 ---
 title: "LearnCard"
 created: "2026-12-13T14:40:00-05:00"
-updated: "2026-12-16T20:53:48-05:00"
+updated: "2026-12-23T04:28:27-05:00"
 type: resource
 summary: "Walat ce ta buɗaɗɗen tushe, SDK da cibiya don W3C Verifiable Credentials, tare da CLI da ƙwarewar wakili don bayar da baj, da mai haɗawa na MCP wanda ke barin Claude ko ChatGPT su karanta takardun shaidar ɗalibi sannan su ajiye taƙaitaccen zama a matsayin rikodin da ake iya tabbatarwa."
 url: https://learncard.com/
@@ -19,7 +19,7 @@ level: [k 12, higher ed]
 confidence: high
 translation_of: resources/learncard
 translation_note: "Wannan shafi fassarar inji ne daga shafin Turanci, ba a duba shi da masu jin harshen ba tukuna."
-source_updated: "2026-12-16T03:20:22-05:00"
+source_updated: "2026-12-23T04:28:27-05:00"
 contributors: [editor]
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
@@ -56,9 +56,3 @@ Masu rijista, masu ƙirar shirye-shirye da ƙungiyoyin [[edtech-platform|dandali
 Fasalolin da ke fuskantar AI sun dogara kan matakan tattaunawa na biyan kuɗi, kuma mai haɗawar yana karanta walat ne kawai idan ɗalibin ya ba da izini. Bayar da takarda na gaske aiki ne na ainihi: takardun wakili sun ce ba za a iya dawo da abin da aka aika ba, kuma seed ɗin da ke cikin `.env` na wani babban fayil shi ne dukan ikon mai bayarwa, don haka dokar CLI ta fara da staging ba bikin addini ba ce. Baj ɗin dijital yana da dogon tarihin ƙarancin karɓuwa, kuma tsarin maʼauni yana warware tabbatarwa, ba ko wani ya tabbatar ba.
 
 Gidauniyar ɗaya ce ke gudanar da LearnCloud, ScoutPass (walat ɗin World Scouting, wanda ta ce ya bayar da fiye da baj 70,000 a makon farko), SuperSkills! tare da LEGO Foundation, Metaversity, Skills Bridge, da Internet of Education.
-
-## Raʼayoyin da ke da alaƙa
-
-- [[learner-identity]]
-- [[open-source]]
-- [[edtech-platform]]

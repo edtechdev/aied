@@ -1,7 +1,7 @@
 ---
 title: "SkillNet"
 created: "2026-12-04T10:43:15-05:00"
-updated: "2026-12-04T10:43:15-05:00"
+updated: "2026-12-23T04:28:27-05:00"
 type: resource
 summary: "トピックまたはアップロードした文書から、レッスン、演習、出典に基づくチューター、OpenUI でその場で生成されるインターフェースを組み立てる、オープンソースのセルフホスト型コースビルダー。"
 url: https://skillnet.es/
@@ -19,7 +19,7 @@ confidence: high
 connected_concepts: [adaptive-learning, generative-ai, personalized-learning, open-source]
 contributors: [editor]
 translation_of: resources/skillnet
-source_updated: "2026-12-16T14:34:11-05:00"
+source_updated: "2026-12-23T04:28:27-05:00"
 translation_note: "英語ページの自動翻訳です。母語話者による確認はまだ行われていません。"
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
@@ -43,10 +43,3 @@ API を呼ぶのではなくスタック全体を点検して自前でホスト�
 ## 注記と注意点
 
 セルフホストがアクセスの前提です。ソフトウェアは無料ですが、モデルの推論費用は OpenAI 互換のプロバイダーかローカルモデルを通じて自分で負担します。OpenUI は 0.2.x の API にあり、統合する側も破壊を前提としているため、SkillNet は正確なバージョンを固定し、ドリフトテストを保っています。リアクティブ層が無効なことは[[personalized-learning|パーソナライゼーション]]にとって実際の制約です。システムは学習者が見るインターフェースを変えられますが、その中で行為させ、その結果を戻すことはできません。サイト自身の位置づけでは、インタラクティブな体験をうまく生成するのは依然として高コストで遅く、初期の例は一般的な能力ではなくデモンストレーションです。
-
-## 関連する概念
-
-- [[generative-ai|生成AI]]
-- [[adaptive-learning|適応学習]]
-- [[personalized-learning|パーソナライズド・ラーニング（個別最適化学習）]]
-- [[open-source|オープンソース]]

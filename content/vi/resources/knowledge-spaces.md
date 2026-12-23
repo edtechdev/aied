@@ -16,9 +16,9 @@ audience: [instructors, instructional designers, educational technology develope
 level: [higher ed]
 connected_concepts: [adaptive-learning, knowledge-graph, assessment, personalized-learning, learning-analytics, curriculum-design, intelligent-tutoring]
 created: "2026-11-28T18:30:00-05:00"
-updated: "2026-12-09T22:45:00-05:00"
+updated: "2026-12-23T04:28:27-05:00"
 translation_of: resources/knowledge-spaces
-source_updated: "2026-12-16T03:20:22-05:00"
+source_updated: "2026-12-23T04:28:27-05:00"
 translation_note: "*Bản dịch máy tự động của trang tiếng Anh này, chưa được người bản ngữ xem xét.*"
 contributors: [editor]
 ai_assist:
@@ -43,7 +43,3 @@ Giảng viên muốn thấy cấu trúc tiên quyết đằng sau một học ph
 ## Ghi chú và lưu ý
 
 Kho này có giấy phép MIT và miễn phí để clone, nhưng nó không phải công cụ độc lập: nó cần Claude Code CLI và Python 3.9 trở lên, và dùng các skill sẽ tiêu tốn lượt dùng mô hình Anthropic, nên phần mềm miễn phí còn phần suy luận thì không. Claude đóng vai chuyên gia miền khi đề xuất quan hệ tiên quyết, và skill kiểm định chỉ kiểm tra các tính chất toán học, sư phạm nội tại, chứ không kiểm tra xem những quan hệ đó có đúng với một chương trình cụ thể hay không; giảng viên vẫn phải xem lại đồ thị. Dự án còn non — ba commit, không có bản phát hành nào, 35 sao và 5 bản fork khi kiểm tra ngày 2026-11-27 — và ghi chú đóng góp của chính dự án liệt kê việc kiểm chứng thực nghiệm trên dữ liệu sinh viên thật và tích hợp LMS là những việc còn phải làm.
-
-## Khái niệm liên quan
-
-[[adaptive-learning]], [[knowledge-graph]], [[assessment]], [[personalized-learning]], [[learning-analytics]], [[curriculum-design|thiết kế chương trình]], [[intelligent-tutoring]]

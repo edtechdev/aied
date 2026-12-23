@@ -1,7 +1,7 @@
 ---
 title: "Experience AI"
 created: "2026-12-13T14:50:00-05:00"
-updated: "2026-12-13T14:50:00-05:00"
+updated: "2026-12-23T04:28:27-05:00"
 type: resource
 summary: "Bezpłatne, gotowe do klasy lekcje o SI i uczeniu maszynowym dla osób w wieku 8–16 lat od Raspberry Pi Foundation i Google DeepMind: scenariusze lekcji, prezentacje, karty pracy, filmy, sprawdziany i słowniczki do pobrania z bezpłatnym kontem."
 url: https://experience-ai.org/
@@ -17,7 +17,7 @@ level: [k 12]
 confidence: high
 translation_of: resources/experience-ai
 translation_note: "Tłumaczenie automatyczne tej strony z języka angielskiego, jeszcze nie sprawdzone przez rodzimego użytkownika języka."
-source_updated: "2026-12-13T09:14:17-05:00"
+source_updated: "2026-12-23T04:28:27-05:00"
 contributors: [editor]
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
@@ -46,10 +46,3 @@ Dla nauczycieli szkół średnich i prowadzących kluby bez zaplecza w SI oraz [
 ## Uwagi i zastrzeżenia
 
 Pobranie wymaga bezpłatnego konta Raspberry Pi Foundation i krótkiego formularza o sposób wykorzystania zasobów, więc jest to dostęp bezpłatny z kontem, a nie otwarte pobieranie. Regulamin serwisu zastrzega własność intelektualną do treści i nie wskazuje otwartej licencji, więc ponowne użycie poza nauczaniem w klasie wymaga zgody. Liczby zasięgu programu — dziesiątki tysięcy edukatorów, miliony uczniów, ponad 180 krajów — to jego własny raport oddziaływania. Materiały mają znaczniki aktualizacji, a serwis oferuje około czterdziestu wersji językowych, część przygotowaną z lokalnymi organizacjami partnerskimi.
-
-## Powiązane pojęcia
-
-- [[ai-literacy]]
-- [[machine-learning]]
-- [[generative-ai]]
-- [[curriculum-design]]

@@ -1,7 +1,7 @@
 ---
 title: "Knowledge Spaces"
 created: "2026-11-27T14:35:00-05:00"
-updated: "2026-12-16T03:20:22-05:00"
+updated: "2026-12-23T04:28:27-05:00"
 type: resource
 summary: "A free, MIT-licensed suite of ten Claude Code Agent Skills that turns course materials into a Knowledge Space Theory knowledge graph, adaptive assessments and personalized instruction plans."
 url: https://github.com/vanderbilt-data-science/knowledge-spaces
@@ -44,7 +44,3 @@ Instructors who want to see the prerequisite structure behind a course, [[stakeh
 ## Notes and caveats
 
 The repository is MIT-licensed and free to clone, but it is not a standalone tool: it requires the Claude Code CLI and Python 3.9 or later, and using the skills consumes Anthropic model usage, so the software is free while the inference is not. Claude acts as the domain expert when proposing prerequisites, and the validation skill checks internal mathematical and educational properties, not whether those relations are correct for a particular curriculum; an instructor still has to review the graph. The project is young — three commits, no releases, and 35 stars and 5 forks when checked on 27 November 2026 — and its own contributing notes list empirical validation against real student data and LMS integration as work still to be done.
-
-## Connected Concepts
-
-[[adaptive-learning]], [[knowledge-graph]], [[assessment]], [[personalized-learning]], [[learning-analytics]], [[curriculum-design]], [[intelligent-tutoring]]

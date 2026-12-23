@@ -1,7 +1,7 @@
 ---
 title: "LearnCard"
 created: "2026-12-13T14:30:00-05:00"
-updated: "2026-12-16T20:53:48-05:00"
+updated: "2026-12-23T04:28:27-05:00"
 type: resource
 summary: "Avoimen lähdekoodin lompakko, SDK ja verkosto W3C Verifiable Credentials -valtuuksille, sekä CLI ja agenttitaito merkkien myöntämiseen ja MCP-liitin, joka antaa Clauden tai ChatGPT:n lukea oppijan valtuudet ja tallentaa istunnon yhteenvedot takaisin varmennettavina tietueina."
 url: https://learncard.com/
@@ -19,7 +19,7 @@ level: [k 12, higher ed]
 confidence: high
 translation_of: resources/learncard
 translation_note: "Tämän englanninkielisen sivun automaattinen konekäännös, jota ei ole vielä tarkastanut äidinkielinen puhuja."
-source_updated: "2026-12-16T03:20:22-05:00"
+source_updated: "2026-12-23T04:28:27-05:00"
 contributors: [editor]
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
@@ -56,9 +56,3 @@ Kirjaajille, ohjelmasuunnittelijoille ja [[edtech-platform|alusta]]tiimeille, jo
 Tekoälyyn katsovat ominaisuudet nojaavat maksullisiin keskustelutasoihin, ja liitin lukee lompakkoa vain, jos oppija myöntää sen. Tuotantomittakaavainen myöntäminen on todellisen maailman toimi: agentin dokumentaatio sanoo, ettei lähetystä voi perua, ja kansioon tallennettu `.env`-siemen on myöntäjän koko valta, joten CLI:n staging ensin -sääntö ei ole muodollisuus. Digitaalisilla merkeillä on pitkä historia vähäisestä käytöstä, ja vakioformaatti ratkaisee varmentamisen, ei sitä, varmentaako kukaan.
 
 Sama säätiö pyörittää LearnCloudia, ScoutPassia (World Scoutingin lompakko, joka sen mukaan myönsi yli 70,000 merkkiä ensimmäisellä viikollaan), SuperSkills!ia LEGO Foundationin kanssa, Metaversityä, Skills Bridgeä ja Internet of Educationia.
-
-## Liittyvät käsitteet
-
-- [[learner-identity]]
-- [[open-source]]
-- [[edtech-platform]]

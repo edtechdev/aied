@@ -17,9 +17,9 @@ audience: [researchers, educational technology developers, instructional designe
 level: [middle school]
 connected_concepts: [intelligent-tutoring, llm, agentic-ai, knowledge-tracing, assessment, explainable-ai]
 created: "2026-11-28T18:30:00-05:00"
-updated: "2026-12-09T22:45:00-05:00"
+updated: "2026-12-23T04:28:27-05:00"
 translation_of: resources/es-llms-toolkit
-source_updated: "2026-12-16T14:34:11-05:00"
+source_updated: "2026-12-23T04:28:27-05:00"
 translation_note: "*Tłumaczenie automatyczne tej strony z języka angielskiego, jeszcze nie sprawdzone przez rodzimego użytkownika języka.*"
 contributors: [editor]
 ai_assist:
@@ -44,7 +44,3 @@ Badacze, którzy chcą odtworzyć lub zakwestionować porównania z artykułu, o
 ## Uwagi i zastrzeżenia
 
 Zestaw narzędzi jest prototypem badawczym, a nie integracją z LMS ani hostowaną usługą tutoringu. Uruchomienie wymaga Pythona, a w przypadku sędziego LLM i renderera — kluczy API dostawców; licencja MIT obejmuje kod, a nie użycie modeli. Piaskownica i dane ewaluacyjne to własne wydanie autorów, a repozytorium nie miało oznaczonych wydań i miało dwie gwiazdki według stanu na 27 listopada 2026 r., więc należy je traktować jako wczesny pakiet odtwarzalności, a nie utrzymywany produkt. Test i rubryki kodują reguły pedagogiczne tego artykułu; używanie ich do oceny innego korepetytora zakłada, że te reguły są właściwym standardem, co jest dokładnie tym pytaniem, które powinna sprawdzić odrębna ewaluacja.
-
-## Powiązane pojęcia
-
-[[intelligent-tutoring]], [[llm]], [[agentic-ai|SI agentowa]], [[knowledge-tracing]], [[assessment]], [[explainable-ai]]

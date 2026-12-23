@@ -21,9 +21,9 @@ connected_resources: [teaching-ai, pedagogical-promptbook, ai-infused-assignment
 connected_concepts: [ai-literacy, critical-ai-literacy, learning-design, curriculum-design, process-oriented-assessment, assessment, authentic-assessment, academic-integrity, ai-detection, ai-use-disclosure, framing-ai-use-for-students, educational-policy-ai, educational-development, intelligent-tutoring, generative-ai, llm, agentic-ai, student-ai-interaction, privacy, scaffolding, metacognition, feedback, higher-ed]
 title: "GT Academic AI Playbook"
 summary: "ジョージア工科大学によるオープンアクセスの論集。教員が AI をどのように使い、AI についてどう教え、AI に応じて授業をどう再設計したかを記録した 67 の授業事例と、4 つのテーマにわたる 20 の統合された教訓を収めています。"
-updated: "2026-12-16T20:43:54-05:00"
+updated: "2026-12-23T04:28:27-05:00"
 translation_of: "resources/georgia-tech-academic-ai-playbook"
-source_updated: "2026-12-16T14:34:11-05:00"
+source_updated: "2026-12-23T04:28:27-05:00"
 translation_note: "英語ページの自動翻訳です。母語話者による確認はまだ行われていません。"
 contributors: [editor]
 ai_assist:
@@ -52,29 +52,3 @@ ai_assist:
 教員は、自分の版を設計する前に、分野やコースの文脈でプレイブックを検索して近い事例を見つけられます。また、3 つのセクション名のおかげで、その実践が AI の利用についてか、AI の教育についてか、AI の存在への応答についてかを簡単に判別できます。各章は [[learning-design|コース設計]]の具体的な選択を、[[ai-literacy|AI リテラシー]]と [[process-oriented-assessment|プロセス指向評価]]のためにどう行うかをモデルとして示しており、教訓の章は教員開発担当者と学部長にとって簡潔なブリーフィングになります。
 
 この集は、ある 1 つの高等教育機関における実践者の記述報告であり、内部の公募（最初の 139 件の応募に加え、後の 38 件の提案）を通じて選ばれたもので、統制された成果研究ではありません。結果は主に教員自身の説明であり、ツール固有の詳細は古くなり、統合された教訓は、自己選択された教室事例の集合に対する編者の解釈です。
-
-## 関連する概念
-
-- [[ai-literacy]]
-- [[critical-ai-literacy]]
-- [[learning-design]]
-- [[curriculum-design]]
-- [[process-oriented-assessment]]
-- [[assessment]]
-- [[authentic-assessment]]
-- [[academic-integrity]]
-- [[ai-detection]]
-- [[ai-use-disclosure]]
-- [[framing-ai-use-for-students]]
-- [[educational-policy-ai]]
-- [[educational-development]]
-- [[intelligent-tutoring]]
-- [[generative-ai]]
-- [[llm]]
-- [[agentic-ai]]
-- [[student-ai-interaction]]
-- [[privacy]]
-- [[scaffolding]]
-- [[metacognition]]
-- [[feedback]]
-- [[higher-ed]]

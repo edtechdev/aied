@@ -1,7 +1,7 @@
 ---
 title: "LearnCard"
 created: "2026-12-13T14:40:00-05:00"
-updated: "2026-12-16T20:53:48-05:00"
+updated: "2026-12-23T04:28:27-05:00"
 type: resource
 summary: "Novčanik, SDK i mreža otvorenog koda za W3C Verifiable Credentials, s CLI-jem i vještinom za agente za izdavanje znački te MCP konektorom koji Claudeu ili ChatGPT-u omogućuje čitanje učeničkih vjerodajnica i spremanje sažetaka sesija natrag kao provjerljivih zapisa."
 url: https://learncard.com/
@@ -19,7 +19,7 @@ level: [k 12, higher ed]
 confidence: high
 translation_of: resources/learncard
 translation_note: "Automatski strojni prijevod ove engleske stranice, koji još nije pregledao izvorni govornik."
-source_updated: "2026-12-16T03:20:22-05:00"
+source_updated: "2026-12-23T04:28:27-05:00"
 contributors: [editor]
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
@@ -56,9 +56,3 @@ Referenti za studentske evidencije, dizajneri programa i [[edtech-platform|platf
 Značajke okrenute AI-u počivaju na plaćenim razinama razgovora, a konektor čita novčanik samo ako mu učenik to odobri. Izdavanje u produkciji stvarna je radnja: dokumentacija za agente kaže da se poslano ne može opozvati, a seed u `.env` datoteci mape izdavateljeva je cijela ovlast, pa CLI-jevo pravilo da se prvo ide na staging nije ceremonija. Digitalne značke imaju dugu povijest slabog prihvaćanja, a standardni format rješava provjeru, ne to provjerava li je ikto.
 
 Ista zaklada vodi LearnCloud, ScoutPass (novčanik World Scoutinga, za koji kaže da je u prvom tjednu izdao više od 70,000 znački), SuperSkills! s LEGO Foundation, Metaversity, Skills Bridge i Internet of Education.
-
-## Povezani pojmovi
-
-- [[learner-identity]]
-- [[open-source]]
-- [[edtech-platform]]

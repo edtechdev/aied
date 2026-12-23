@@ -1,7 +1,7 @@
 ---
 title: "Experience AI"
 created: "2026-12-13T14:50:00-05:00"
-updated: "2026-12-13T14:50:00-05:00"
+updated: "2026-12-23T04:28:27-05:00"
 type: resource
 summary: "Libre at handa-sa-silid-aralan na mga aralin sa AI at machine learning para sa edad 8 hanggang 16 mula sa Raspberry Pi Foundation at Google DeepMind: lesson plan, slide deck, worksheet, video, assessment at glossary, na maaaring i-download gamit ang libreng account."
 url: https://experience-ai.org/
@@ -17,7 +17,7 @@ level: [k 12]
 confidence: high
 translation_of: resources/experience-ai
 translation_note: "Awtomatikong salin ng makina ito ng pahinang Ingles at hindi pa nasusuri ng katutubong tagapagsalita."
-source_updated: "2026-12-13T09:14:17-05:00"
+source_updated: "2026-12-23T04:28:27-05:00"
 contributors: [editor]
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
@@ -46,10 +46,3 @@ Mga guro sa sekondarya at pinuno ng club na walang background sa AI, at ang [[cu
 ## Mga tala at pag-iingat
 
 Ang pag-download ay nangangailangan ng libreng Raspberry Pi Foundation account at maikling form tungkol sa kung paano gagamitin ang mga resource, kaya libre ito nang may account kaysa bukas na download. Inilalaan ng mga termino ng site ang intellectual property sa nilalaman nito at walang nakasaad na open license, kaya ang muling paggamit na lampas sa pagtuturo sa silid-aralan ay nangangailangan ng pahintulot. Ang mga figure ng abot ng programa — libu-libong educator, milyon-milyong mag-aaral, higit sa 180 bansa — ay sariling impact reporting nito. May mga update stamp ang materyal, at nag-aalok ang site ng humigit-kumulang apatnapung lokal na bersyon, ang ilan ay ginawa kasama ng lokal na partner organization.
-
-## Mga kaugnay na konsepto
-
-- [[ai-literacy]]
-- [[machine-learning]]
-- [[generative-ai]]
-- [[curriculum-design]]

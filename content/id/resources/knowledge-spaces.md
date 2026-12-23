@@ -16,9 +16,9 @@ audience: [instructors, instructional designers, educational technology develope
 level: [higher ed]
 connected_concepts: [adaptive-learning, knowledge-graph, assessment, personalized-learning, learning-analytics, curriculum-design, intelligent-tutoring]
 created: "2026-11-28T18:30:00-05:00"
-updated: "2026-12-09T22:45:00-05:00"
+updated: "2026-12-23T04:28:27-05:00"
 translation_of: resources/knowledge-spaces
-source_updated: "2026-12-16T03:20:22-05:00"
+source_updated: "2026-12-23T04:28:27-05:00"
 translation_note: "Terjemahan mesin otomatis halaman berbahasa Inggris ini, yang belum ditinjau oleh penutur asli."
 contributors: [editor]
 ai_assist:
@@ -43,7 +43,3 @@ Dosen yang ingin melihat struktur prasyarat di balik suatu mata kuliah, [[stakeh
 ## Catatan dan peringatan
 
 Repositori ini berlisensi MIT dan gratis untuk dikloning, tetapi bukan alat mandiri: ia memerlukan Claude Code CLI dan Python 3.9 atau lebih baru, dan penggunaan skill menghabiskan kuota model Anthropic, sehingga perangkat lunaknya gratis sementara inferensinya tidak. Claude bertindak sebagai pakar domain ketika mengusulkan prasyarat, dan skill validasi memeriksa sifat matematis dan pendidikan internal, bukan apakah relasi itu benar untuk kurikulum tertentu; dosen tetap harus meninjau grafnya. Proyek ini masih muda — tiga commit, tanpa rilis, serta 35 bintang dan 5 fork saat diperiksa pada 27 November 2026 — dan catatan kontribusinya sendiri mencantumkan validasi empiris dengan data mahasiswa nyata dan integrasi LMS sebagai pekerjaan yang belum selesai.
-
-## Konsep terkait
-
-[[adaptive-learning|Pembelajaran adaptif]], [[knowledge-graph|graf pengetahuan]], [[assessment|penilaian]], [[personalized-learning|pembelajaran yang dipersonalisasi]], [[learning-analytics|analitik pembelajaran]], [[curriculum-design|desain kurikulum]], [[intelligent-tutoring|tutoring cerdas]]

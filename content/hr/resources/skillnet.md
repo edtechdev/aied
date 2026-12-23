@@ -1,7 +1,7 @@
 ---
 title: "SkillNet"
 created: "2026-12-04T10:43:15-05:00"
-updated: "2026-12-04T10:43:15-05:00"
+updated: "2026-12-23T04:28:27-05:00"
 type: resource
 summary: "Alat za izradu kolegija otvorenog koda koji se samostalno hosta i od teme ili učitanih dokumenata gradi lekcije, vježbe, tutora utemeljenog na izvorima i sučelja koja se u hodu generiraju s OpenUI."
 url: https://skillnet.es/
@@ -19,7 +19,7 @@ confidence: high
 connected_concepts: [adaptive-learning, generative-ai, personalized-learning, open-source]
 contributors: [editor]
 translation_of: resources/skillnet
-source_updated: "2026-12-16T14:34:11-05:00"
+source_updated: "2026-12-23T04:28:27-05:00"
 translation_note: "Automatski strojni prijevod ove engleske stranice, koji još nije pregledao izvorni govornik."
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
@@ -43,10 +43,3 @@ Razlikovni je dio sučelje. SkillNet svako iskustvo učenja sastavlja s [OpenUI]
 ## Napomene i upozorenja
 
 Samostalno hostanje model je pristupa: softver je besplatan, ali inferenciju modela plaćate sami, preko pružatelja kompatibilnog s OpenAI-jem ili lokalnog modela. OpenUI je na API-ju 0.2.x za koji njegovi vlastiti integratori očekuju da će se slomiti, zato SkillNet prikvačuje točne inačice i drži test odstupanja. Isključen reaktivni sloj stvarno je ograničenje [[personalized-learning|personalizacije]]: sustav može promijeniti koje sučelje učenik vidi, ali mu ne dopušta da kroz njega djeluje i to vrati natrag. Stranica sama kaže da je dobro generiranje interaktivnih iskustava još skupo i sporo te da su najraniji primjeri demonstracije, a ne opća sposobnost.
-
-## Povezani pojmovi
-
-- [[generative-ai|generativna umjetna inteligencija]]
-- [[adaptive-learning|prilagodljivo učenje]]
-- [[personalized-learning|personalizirano učenje]]
-- [[open-source|otvoreni kod]]

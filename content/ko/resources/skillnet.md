@@ -1,7 +1,7 @@
 ---
 title: "SkillNet"
 created: "2026-12-04T10:43:15-05:00"
-updated: "2026-12-04T10:43:15-05:00"
+updated: "2026-12-23T04:28:27-05:00"
 type: resource
 summary: "주제나 업로드한 문서를 수업, 연습 문제, 출처에 근거한 튜터, OpenUI로 즉석에서 생성되는 인터페이스로 바꾸는 오픈 소스 셀프 호스팅 코스 빌더."
 url: https://skillnet.es/
@@ -19,7 +19,7 @@ confidence: high
 connected_concepts: [adaptive-learning, generative-ai, personalized-learning, open-source]
 contributors: [editor]
 translation_of: resources/skillnet
-source_updated: "2026-12-16T14:34:11-05:00"
+source_updated: "2026-12-23T04:28:27-05:00"
 translation_note: "영어 페이지의 자동 번역이며, 아직 원어민의 검수를 받지 않았습니다."
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
@@ -43,10 +43,3 @@ API를 호출하는 대신 전체 스택을 검사하고 직접 호스팅하려�
 ## 참고사항과 유의점
 
 셀프 호스팅이 접근 모델입니다. 소프트웨어는 무료이지만 모델 추론 비용은 OpenAI 호환 제공자나 로컬 모델을 통해 직접 부담합니다. OpenUI는 통합자들 스스로 깨질 것으로 예상하는 0.2.x API에 있으므로 SkillNet은 정확한 버전을 고정하고 드리프트 테스트를 유지합니다. 반응형 계층이 꺼져 있다는 것은 [[personalized-learning|개인화]]에 실질적인 한계입니다. 시스템은 학습자가 보는 인터페이스를 바꿀 수 있지만, 그 안에서 행동하게 하고 그 결과를 되돌려 받지는 못합니다. 사이트 자체의 설명에 따르면 상호작용 경험을 잘 생성하는 일은 여전히 비싸고 느리며, 초기 사례는 일반적 역량이라기보다 시연입니다.
-
-## 연결된 개념
-
-- [[generative-ai|생성형 AI]]
-- [[adaptive-learning|적응 학습]]
-- [[personalized-learning|개인화 학습]]
-- [[open-source|오픈 소스]]

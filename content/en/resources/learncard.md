@@ -1,7 +1,7 @@
 ---
 title: "LearnCard"
 created: "2026-12-13T09:35:00-05:00"
-updated: "2026-12-16T03:20:22-05:00"
+updated: "2026-12-23T04:28:27-05:00"
 type: resource
 summary: "An open-source wallet, SDK and network for W3C Verifiable Credentials, with a CLI and agent skill for issuing badges and an MCP connector that lets Claude or ChatGPT read a learner's credentials and save session summaries back as verifiable records."
 url: https://learncard.com/
@@ -51,9 +51,3 @@ Registrars, program designers and [[edtech-platform|platform]] teams who want po
 The AI-facing features rest on paid chat tiers, and the connector reads a wallet only if the learner grants it. Production issuing is a real-world action: the agent docs say a send can't be recalled, and the seed in a folder's `.env` is the issuer's whole authority, so the CLI's staging-first rule is not ceremony. Digital badges have a long history of low uptake, and a standard format solves verification, not whether anyone verifies.
 
 The same foundation runs LearnCloud, ScoutPass (World Scouting's wallet, which it says issued over 70,000 badges in its first week), SuperSkills! with the LEGO Foundation, Metaversity, the Skills Bridge, and the Internet of Education.
-
-## Connected Concepts
-
-- [[learner-identity]]
-- [[open-source]]
-- [[edtech-platform]]

@@ -19,9 +19,9 @@ connected_resources: [experience-ai, learning-design-wiki]
 connected_concepts: [ai-literacy, pedagogical-patterns, secondary-education, k-12, curriculum-design, scaffolding, metacognition, authentic-assessment, career-development-and-readiness, formative-assessment]
 title: "AI-Ready Learning Pathways"
 summary: "Gratis K-12-programma van Digital Promise dat acht AI Interaction Routines voor het plannen van leerling-AI-interacties koppelt aan een docententoolkit om AI-geletterdheid en met de industrie afgestemde credentialen in bestaande vakken in te bouwen."
-updated: "2026-12-16T20:49:36-05:00"
+updated: "2026-12-23T04:28:27-05:00"
 translation_of: "resources/ai-ready-learning-pathways"
-source_updated: "2026-12-16T08:25:18-05:00"
+source_updated: "2026-12-23T04:28:27-05:00"
 translation_note: "Automatische machinale vertaling van deze Engelse pagina, nog niet nagekeken door een moedertaalspreker."
 contributors: [editor]
 ai_assist:
@@ -59,16 +59,3 @@ Leraren in K-12, instructiecoaches en curriculumleiders die een herhaalbare volg
 ## Opmerkingen en kanttekeningen
 
 Het programma rapporteert geen onderzoek naar leeruitkomsten. De routines zijn ontwerpsteigers, en beweringen over de voordelen van credentialen en loopbanen zijn de programmakader van Digital Promise en niet onafhankelijke bevindingen. Scholen moeten nagaan of een credential door lokale werkgevers wordt erkend en past bij de eisen voor het diploma, en de gegevens- en privacyvoorwaarden bekijken voordat ze een leveranciersplatform aannemen. Het programma noemt zijn tools gratis, maar vermeldt geen open licentie, dus hergebruik buiten de toolkit moet worden nagegaan.
-
-## Gerelateerde concepten
-
-- [[ai-literacy]]
-- [[pedagogical-patterns]]
-- [[secondary-education]]
-- [[k-12]]
-- [[curriculum-design]]
-- [[scaffolding]]
-- [[metacognition]]
-- [[authentic-assessment]]
-- [[career-development-and-readiness]]
-- [[formative-assessment]]

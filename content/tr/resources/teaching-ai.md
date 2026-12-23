@@ -21,9 +21,9 @@ connected_resources: [pedagogical-promptbook, ai-infused-assignment-playbook]
 connected_concepts: [ai-literacy, critical-ai-literacy, writing-education, teacher-education, higher-ed, curriculum-design, pedagogical-patterns, academic-integrity, generative-ai, assessment, professional-training]
 title: "YZ Öğretimi: Yükseköğretimde Ders İzlenceleri, Pedagoji ve İyi Uygulamalar"
 summary: "Yükseköğretimde YZ derslerine odaklanan 50 bölümlük açık erişimli bir derleme; YZ okuryazarlığı, yazma, öğretmen yetiştirme ve disipliner uygulama alanlarında ders izlencelerini, pedagojiyi, etik ve dürüstlük politikalarını, ödevleri, değerlendirmeyi, haftalık planları, iyi uygulamaları ve gelecek planlarını belgeliyor."
-updated: "2026-12-16T20:49:36-05:00"
+updated: "2026-12-23T04:28:27-05:00"
 translation_of: "resources/teaching-ai"
-source_updated: "2026-12-16T10:58:00-05:00"
+source_updated: "2026-12-23T04:28:27-05:00"
 translation_note: "Bu İngilizce sayfanın bir ana dili konuşanı tarafından gözden geçirilmemiş otomatik çevirisidir."
 contributors: [editor]
 ai_assist:
@@ -52,17 +52,3 @@ Yeni bir ders kuran eğitmenler bir ders planı, bir ödev dizisi ya da bir değ
 ## Notlar ve uyarılar
 
 Derleme, lisans ve lisansüstü düzeylerde, çoğunlukla ABD kurumlarında yüz yüze, çevrimiçi ve karma biçimlerde işlenen dersleri belgeler. Ders araçları ve YZ politikaları hızla eskir, bu yüzden okuyucular bir aracın hâlâ var olup olmadığını ve yerel politikanın anlatılan kullanıma izin verip vermediğini kontrol etmelidir. CC BY-NC lisansı, atıfla birlikte ticari olmayan amaçlarla yeniden kullanıma ve uyarlamaya izin verir.
-
-## Bağlı kavramlar
-
-- [[ai-literacy]]
-- [[critical-ai-literacy]]
-- [[writing-education]]
-- [[teacher-education]]
-- [[higher-ed]]
-- [[curriculum-design]]
-- [[pedagogical-patterns]]
-- [[academic-integrity]]
-- [[generative-ai]]
-- [[assessment]]
-- [[professional-training]]

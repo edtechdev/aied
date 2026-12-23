@@ -17,9 +17,9 @@ audience: [researchers, educational technology developers, instructional designe
 level: [middle school]
 connected_concepts: [intelligent-tutoring, llm, agentic-ai, knowledge-tracing, assessment, explainable-ai]
 created: "2026-11-28T18:30:00-05:00"
-updated: "2026-12-09T22:45:00-05:00"
+updated: "2026-12-23T04:28:27-05:00"
 translation_of: resources/es-llms-toolkit
-source_updated: "2026-12-16T14:34:11-05:00"
+source_updated: "2026-12-23T04:28:27-05:00"
 translation_note: "Automatische machinale vertaling van deze Engelse pagina, nog niet nagekeken door een moedertaalspreker."
 contributors: [editor]
 ai_assist:
@@ -44,7 +44,3 @@ Onderzoekers die de vergelijkingen uit het artikel willen reproduceren of betwis
 ## Opmerkingen en kanttekeningen
 
 De toolkit is een onderzoeksprototype, geen LMS-integratie en geen gehoste tutordienst. Om hem te draaien is Python nodig en, voor de LLM-jury en de renderer, API-sleutels van een provider; de MIT-licentie dekt de code, niet het modelgebruik. De sandbox en de evaluatiedata zijn de eigen release van de auteurs, en de repository had geen getagde releases en twee sterren bij controle op 2026-11-27, dus behandel hem als een vroeg reproduceerbaarheidspakket en niet als een onderhouden product. De benchmark en rubrics coderen de didactische regels van dit artikel; ze gebruiken om een andere tutor te beoordelen veronderstelt dat die regels de juiste standaard zijn, en dat is precies de vraag die een aparte evaluatie zou moeten toetsen.
-
-## Gerelateerde concepten
-
-[[intelligent-tutoring]], [[llm]], [[agentic-ai|agentieke AI]], [[knowledge-tracing]], [[assessment]], [[explainable-ai]]

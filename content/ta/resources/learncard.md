@@ -1,7 +1,7 @@
 ---
 title: "LearnCard"
 created: "2026-12-13T14:50:00-05:00"
-updated: "2026-12-16T20:53:48-05:00"
+updated: "2026-12-23T04:28:27-05:00"
 type: resource
 summary: "W3C Verifiable Credentials-க்கான திறந்த மூல wallet, SDK மற்றும் network — பதக்கங்களை வழங்குவதற்கான CLI மற்றும் agent skill, மேலும் Claude அல்லது ChatGPT ஒரு கற்பவரின் சான்றுகளைப் படித்து, அமர்வுச் சுருக்கங்களைச் சரிபார்க்கக்கூடிய பதிவுகளாகத் திரும்பச் சேமிக்க உதவும் MCP connector."
 url: https://learncard.com/
@@ -19,7 +19,7 @@ level: [k 12, higher ed]
 confidence: high
 translation_of: resources/learncard
 translation_note: "இந்தப் பக்கம் ஆங்கிலப் பக்கத்தின் இயந்திர மொழிபெயர்ப்பு; தாய்மொழி பேசுபவர்களால் இன்னும் சரிபார்க்கப்படவில்லை."
-source_updated: "2026-12-16T03:20:22-05:00"
+source_updated: "2026-12-23T04:28:27-05:00"
 contributors: [editor]
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
@@ -56,9 +56,3 @@ connected_concepts: [learner-identity, open-source, edtech-platform]
 AI-ஐ நோக்கிய அம்சங்கள் கட்டண அரட்டை நிலைகளில் தங்கியுள்ளன; கற்பவர் அனுமதித்தால் மட்டுமே connector ஒரு wallet-ஐப் படிக்கும். Production issuing என்பது நிஜ உலகச் செயல்: ஒரு send-ஐ திரும்பப் பெற முடியாது என்று agent ஆவணங்கள் கூறுகின்றன, ஒரு கோப்பகத்தின் `.env`-இல் உள்ள seed தான் வழங்குபவரின் முழு அதிகாரம்; எனவே CLI-இன் staging-first விதி வெறும் சடங்கு அல்ல. டிஜிட்டல் பதக்கங்களுக்கு குறைந்த ஏற்பு என்ற நீண்ட வரலாறு உண்டு; ஒரு நிலையான வடிவம் சரிபார்ப்பைத் தீர்க்கிறது, யாராவது சரிபார்ப்பார்களா என்பதை அல்ல.
 
 அதே அறக்கட்டளை LearnCloud, ScoutPass (World Scouting-இன் wallet; முதல் வாரத்தில் 70,000-க்கும் மேற்பட்ட பதக்கங்களை வழங்கியதாகக் கூறுகிறது), LEGO Foundation-உடன் SuperSkills!, Metaversity, Skills Bridge மற்றும் Internet of Education ஆகியவற்றை நடத்துகிறது.
-
-## இணைக்கப்பட்ட கருத்துகள்
-
-- [[learner-identity]]
-- [[open-source]]
-- [[edtech-platform]]

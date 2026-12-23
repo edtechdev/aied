@@ -1,7 +1,7 @@
 ---
 title: "SkillNet"
 created: "2026-12-04T10:43:15-05:00"
-updated: "2026-12-04T10:43:15-05:00"
+updated: "2026-12-23T04:28:27-05:00"
 type: resource
 summary: "Nyílt forráskódú, saját szerveren futtatható kurzusépítő, amely egy témából vagy feltöltött dokumentumokból leckéket, gyakorlatokat, forrásokra támaszkodó tutort és OpenUI-val menet közben generált felületeket készít."
 url: https://skillnet.es/
@@ -19,7 +19,7 @@ confidence: high
 connected_concepts: [adaptive-learning, generative-ai, personalized-learning, open-source]
 contributors: [editor]
 translation_of: resources/skillnet
-source_updated: "2026-12-16T14:34:11-05:00"
+source_updated: "2026-12-23T04:28:27-05:00"
 translation_note: "Ennek az angol oldalnak a gépi fordítása, amelyet még nem ellenőrzött anyanyelvi beszélő."
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
@@ -43,10 +43,3 @@ A megkülönböztető rész a felület. A SkillNet minden tanulási élményt a 
 ## Megjegyzések és fenntartások
 
 A hozzáférési modell a saját üzemeltetés: a szoftver ingyenes, de a modell következtetéséért Ön fizet, OpenAI-kompatibilis szolgáltatón vagy helyi modellen keresztül. Az OpenUI 0.2.x API-n van, amelyről saját integrátorai is azt várják, hogy el fog törni, ezért a SkillNet pontos verziókat rögzít és eltérési tesztet tart. A reaktív réteg kikapcsolása valódi korlátja a [[personalized-learning|személyre szabásnak]]: a rendszer megváltoztathatja, melyik felületet látja a tanuló, de nem engedi, hogy azon keresztül cselekedjen és azt visszacsatolja. Az oldal saját megfogalmazása szerint az interaktív élmények jó előállítása még mindig drága és lassú, és a legkorábbi példák demonstrációk, nem általános képesség.
-
-## Kapcsolódó fogalmak
-
-- [[generative-ai|generatív MI]]
-- [[adaptive-learning|adaptív tanulás]]
-- [[personalized-learning|személyre szabott tanulás]]
-- [[open-source|nyílt forráskód]]

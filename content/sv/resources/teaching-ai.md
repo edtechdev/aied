@@ -21,9 +21,9 @@ connected_resources: [pedagogical-promptbook, ai-infused-assignment-playbook]
 connected_concepts: [ai-literacy, critical-ai-literacy, writing-education, teacher-education, higher-ed, curriculum-design, pedagogical-patterns, academic-integrity, generative-ai, assessment, professional-training]
 title: "Att undervisa i AI: kursplaner, pedagogik och bästa praxis i högre utbildning"
 summary: "En öppet tillgänglig redigerad samling av 50 kapitel om AI-kurser inom högre utbildning som dokumenterar kursplaner, pedagogik, etik- och integritetspolicyer, uppgifter, bedömning, veckovis dispositioner, bästa praxis och framtida planer inom AI-kunnighet, skrivande, lärarutbildning och disciplinär praxis."
-updated: "2026-12-16T20:49:36-05:00"
+updated: "2026-12-23T04:28:27-05:00"
 translation_of: "resources/teaching-ai"
-source_updated: "2026-12-16T10:58:00-05:00"
+source_updated: "2026-12-23T04:28:27-05:00"
 translation_note: "Automatisk maskinöversättning av denna engelska sida, ännu inte granskad av en modersmålstalare."
 contributors: [editor]
 ai_assist:
@@ -52,17 +52,3 @@ Lärare inom högre utbildning, instruktionsdesigner, lärarutvecklare, läropla
 ## Anteckningar och förbehåll
 
 Samlingen dokumenterar kurser som undervisats i närundervisning, online och blandat format på grund- och avancerad nivå, mestadels vid amerikanska institutioner. Kursverktyg och AI-policyer åldras snabbt, så läsare bör kontrollera om ett verktyg fortfarande finns och om en lokal policy tillåter den beskrivna användningen. CC BY-NC-licensen tillåter återanvändning och anpassning för icke-kommersiella ändamål med angivande av upphovsmann.
-
-## Anslutna begrepp
-
-- [[ai-literacy]]
-- [[critical-ai-literacy]]
-- [[writing-education]]
-- [[teacher-education]]
-- [[higher-ed]]
-- [[curriculum-design]]
-- [[pedagogical-patterns]]
-- [[academic-integrity]]
-- [[generative-ai]]
-- [[assessment]]
-- [[professional-training]]

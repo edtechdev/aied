@@ -21,9 +21,9 @@ connected_resources: [teaching-ai, pedagogical-promptbook, ai-infused-assignment
 connected_concepts: [ai-literacy, critical-ai-literacy, learning-design, curriculum-design, process-oriented-assessment, assessment, authentic-assessment, academic-integrity, ai-detection, ai-use-disclosure, framing-ai-use-for-students, educational-policy-ai, educational-development, intelligent-tutoring, generative-ai, llm, agentic-ai, student-ai-interaction, privacy, scaffolding, metacognition, feedback, higher-ed]
 title: "GT Academic AI Playbook"
 summary: "Tarin buɗaɗɗen isa na shirye-shiryen kwas 67 na Georgia Tech da ke rubuta yadda malamai suka yi amfani da AI, suka koyar da AI, kuma suka sake tsara koyarwa saboda AI, sannan darussa 20 da aka haɗa a kan jigogi huɗu."
-updated: "2026-12-16T20:43:54-05:00"
+updated: "2026-12-23T04:28:27-05:00"
 translation_of: "resources/georgia-tech-academic-ai-playbook"
-source_updated: "2026-12-16T14:34:11-05:00"
+source_updated: "2026-12-23T04:28:27-05:00"
 translation_note: "Wannan shafi fassarar inji ne daga shafin Turanci, ba a duba shi da masu jin harshen ba tukuna."
 contributors: [editor]
 ai_assist:
@@ -52,29 +52,3 @@ Dangane da kimantawa da manufa, darussan suna ba da shawarar shaida daga tsari m
 Malamai za su iya bincika littafin a kan fanni ko mahallin kwas don samun misali kusa kafin su tsara nasu sigar, kuma alamar sassan uku tana sauƙaƙa ganin ko play ɗin game da amfani da AI ne, koyar da AI, ko amsa ga kasancewar AI. Babi-babin suna misaltar ainihin zaɓuɓɓukan [[learning-design|tsara koyarwa]] don [[ai-literacy|ilimin AI]] da [[process-oriented-assessment|kimantawa mai mayar da hankali kan tsari]], kuma babin darussa taƙaitaccen bayani ne ga masu ci gaba da malamai da shugabannin sashe.
 
 Tarin bayani ne mai siffantawa daga masu aiki a wata cibiya ɗaya, wanda aka zaɓa ta hanyar buƙatar shigarwa ta ciki (shigarwa 139 na farko da shawarwari 38 daga baya), ba tarin binciken sakamako da aka sarrafa ba. Sakamakon galibi labari ne na malamai da kansu, cikakkun bayanai da suka shafi kayan aiki za su tsufa, kuma darussan da aka haɗa ra'ayin masu gyara ne kan tarin misalan aji da suka zaɓa da kansu.
-
-## Raʼayoyin da ke da alaƙa
-
-- [[ai-literacy]]
-- [[critical-ai-literacy]]
-- [[learning-design]]
-- [[curriculum-design]]
-- [[process-oriented-assessment]]
-- [[assessment]]
-- [[authentic-assessment]]
-- [[academic-integrity]]
-- [[ai-detection]]
-- [[ai-use-disclosure]]
-- [[framing-ai-use-for-students]]
-- [[educational-policy-ai]]
-- [[educational-development]]
-- [[intelligent-tutoring]]
-- [[generative-ai]]
-- [[llm]]
-- [[agentic-ai]]
-- [[student-ai-interaction]]
-- [[privacy]]
-- [[scaffolding]]
-- [[metacognition]]
-- [[feedback]]
-- [[higher-ed]]

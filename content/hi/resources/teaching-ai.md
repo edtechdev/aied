@@ -21,9 +21,9 @@ connected_resources: [pedagogical-promptbook, ai-infused-assignment-playbook]
 connected_concepts: [ai-literacy, critical-ai-literacy, writing-education, teacher-education, higher-ed, curriculum-design, pedagogical-patterns, academic-integrity, generative-ai, assessment, professional-training]
 title: "AI पढ़ाना: उच्च शिक्षा में सिलेबस, शिक्षाशास्त्र और सर्वोत्तम अभ्यास"
 summary: "EdTech Books का ओपन-एक्सेस संग्रह जिसमें 50 उच्च-शिक्षा AI पाठ्यक्रम-अध्याय हैं और जो सिलेबस, शिक्षाशास्त्र, नैतिकता और ईमानदारी नीतियाँ, असाइनमेंट, मूल्यांकन, साप्ताहिक रूपरेखाएँ, सर्वोत्तम अभ्यास और भविष्य की योजनाएँ दर्ज करता है।"
-updated: "2026-12-16T20:43:54-05:00"
+updated: "2026-12-23T04:28:27-05:00"
 translation_of: "resources/teaching-ai"
-source_updated: "2026-12-16T10:58:00-05:00"
+source_updated: "2026-12-23T04:28:27-05:00"
 translation_note: "यह अंग्रेज़ी पेज का ऑटोमैटिक अनुवाद है और इसकी अभी तक किसी मूल भाषी ने समीक्षा नहीं की है।"
 contributors: [editor]
 ai_assist:
@@ -52,17 +52,3 @@ ai_assist:
 ## टिप्पणियाँ और चेतावनियाँ
 
 संग्रह आमने-सामने, ऑनलाइन और मिश्रित प्रारूपों में स्नातक और स्नातकोत्तर स्तरों पर पढ़ाए गए पाठ्यक्रमों का दस्तावेज़ीकरण करता है, ज़्यादातर अमेरिकी संस्थानों में। पाठ्यक्रम-टूल और AI नीतियाँ जल्दी पुरानी हो जाती हैं, इसलिए पाठकों को जाँचना चाहिए कि कोई टूल अभी मौजूद है या नहीं और स्थानीय नीति वर्णित उपयोग की अनुमति देती है या नहीं। CC BY-NC लाइसेंस श्रेय के साथ गैर-वाणिज्यिक उद्देश्यों के लिए पुनरुपयोग और अनुकूलन की अनुमति देता है।
-
-## संबंधित अवधारणाएँ
-
-- [[ai-literacy]]
-- [[critical-ai-literacy]]
-- [[writing-education]]
-- [[teacher-education]]
-- [[higher-ed]]
-- [[curriculum-design]]
-- [[pedagogical-patterns]]
-- [[academic-integrity]]
-- [[generative-ai]]
-- [[assessment]]
-- [[professional-training]]

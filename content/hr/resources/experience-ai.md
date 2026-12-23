@@ -1,7 +1,7 @@
 ---
 title: "Experience AI"
 created: "2026-12-13T14:40:00-05:00"
-updated: "2026-12-13T14:40:00-05:00"
+updated: "2026-12-23T04:28:27-05:00"
 type: resource
 summary: "Besplatne lekcije o umjetnoj inteligenciji i strojnom učenju spremne za razred, za uzrast od 8 do 16 godina, organizacija Raspberry Pi Foundation i Google DeepMind: planovi lekcija, slajdovi, radni listovi, videozapisi, vrednovanja i rječnici, preuzimljivi uz besplatan račun."
 url: https://experience-ai.org/
@@ -17,7 +17,7 @@ level: [k 12]
 confidence: high
 translation_of: resources/experience-ai
 translation_note: "Automatski strojni prijevod ove engleske stranice, koji još nije pregledao izvorni govornik."
-source_updated: "2026-12-13T09:14:17-05:00"
+source_updated: "2026-12-23T04:28:27-05:00"
 contributors: [editor]
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
@@ -46,10 +46,3 @@ Srednjoškolski nastavnici i voditelji klubova bez prethodnog znanja o AI-u te [
 ## Napomene i upozorenja
 
 Preuzimanje traži besplatan račun Raspberry Pi Foundation i kratak obrazac o tome kako će se materijali rabiti, pa je ovo besplatno uz račun, a ne otvoreno preuzimanje. Uvjeti stranice zadržavaju intelektualno vlasništvo na sadržaju i ne navode otvorenu licenciju, pa ponovna uporaba izvan nastave u razredu traži dopuštenje. Brojke o dosegu programa — deseci tisuća edukatora, milijuni učenika, više od 180 zemalja — njegovo su vlastito izvještavanje o učinku. Materijali nose oznake ažuriranja, a stranica nudi oko četrdeset lokaliziranih verzija, neke izrađene s lokalnim partnerskim organizacijama.
-
-## Povezani pojmovi
-
-- [[ai-literacy]]
-- [[machine-learning]]
-- [[generative-ai]]
-- [[curriculum-design]]

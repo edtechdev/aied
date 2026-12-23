@@ -1,7 +1,7 @@
 ---
 title: "Experience AI"
 created: "2026-12-13T14:30:00-05:00"
-updated: "2026-12-13T14:30:00-05:00"
+updated: "2026-12-23T04:28:27-05:00"
 type: resource
 summary: "دروس مجانية جاهزة للصف عن الذكاء الاصطناعي والتعلّم الآلي للأعمار من 8 إلى 16 من مؤسسة Raspberry Pi وGoogle DeepMind: خطط دروس وعروض تقديمية وأوراق عمل وفيديوهات وتقييمات وقوائم مصطلحات، تُنزَّل بحساب مجاني."
 url: https://experience-ai.org/
@@ -17,7 +17,7 @@ level: [k 12]
 confidence: high
 translation_of: resources/experience-ai
 translation_note: "ترجمة آلية للصفحة الإنجليزية، لم يراجعها بعد متحدث أصلي."
-source_updated: "2026-12-13T09:14:17-05:00"
+source_updated: "2026-12-23T04:28:27-05:00"
 contributors: [editor]
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
@@ -46,10 +46,3 @@ connected_concepts: [ai-literacy, machine-learning, generative-ai, curriculum-de
 ## ملاحظات وتحفظات
 
 يتطلب التنزيل حسابًا مجانيًا في مؤسسة Raspberry Pi ونموذجًا قصيرًا عن كيفية استخدام الموارد، فهو مجاني بحساب لا تنزيل مفتوح. وتحتفظ شروط الموقع بالملكية الفكرية في محتواه وتنص على عدم وجود ترخيص مفتوح، لذا تحتاج إعادة الاستخدام خارج التدريس الصفي إلى إذن. وأرقام وصول البرنامج — عشرات الآلاف من المربّين، وملايين المتعلمين، وأكثر من 180 بلدًا — هي تقارير أثره الخاصة. وتحمل المواد طوابع تحديث، ويعرض الموقع نحو أربعين نسخة محلية، بعضها أُنتج مع منظمات شريكة محلية.
-
-## المفاهيم المرتبطة
-
-- [[ai-literacy]]
-- [[machine-learning]]
-- [[generative-ai]]
-- [[curriculum-design]]

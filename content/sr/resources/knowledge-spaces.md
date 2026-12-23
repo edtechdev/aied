@@ -1,7 +1,7 @@
 ---
 title: "Knowledge Spaces"
 created: "2026-11-30T15:47:39-05:00"
-updated: "2026-12-09T22:45:00-05:00"
+updated: "2026-12-23T04:28:27-05:00"
 type: resource
 summary: "Бесплатан скуп од десет Claude Code Agent Skills под MIT лиценцом који претвара материјале курса у граф знања теорије знанствених простора, адаптивне процене и персонализоване планове наставе."
 url: https://github.com/vanderbilt-data-science/knowledge-spaces
@@ -25,7 +25,7 @@ ai_assist:
     agent: hermes-agent
 connected_concepts: [adaptive-learning, knowledge-graph, assessment, personalized-learning, learning-analytics, curriculum-design, intelligent-tutoring]
 translation_of: "resources/knowledge-spaces"
-source_updated: "2026-12-16T03:20:22-05:00"
+source_updated: "2026-12-23T04:28:27-05:00"
 translation_note: "Овај превод је машински генерисан са енглеске странице и још га није прегледао изворни говорник."
 ---
 
@@ -44,7 +44,3 @@ translation_note: "Овај превод је машински генериса�
 ## Белешке и ограничења
 
 Репозиторијум је под MIT лиценцом и бесплатан за клонирање, али није самосталан алат: захтева Claude Code CLI и Python 3.9 или новији, а употреба вештина троши коришћење Anthropic модела, па је софтвер бесплатан, а инференција није. Claude делује као стручњак за домен када предлаже предуслове, а вештина валидације проверава унутрашња математичка и образовна својства, не то да ли су те релације тачне за одређени курикулум; наставник ипак мора да прегледа граф. Пројекат је млад — три комита, ниједно издање, 35 звездица и 5 форкова при провери 27. новембра 2026. — а његове властите белешке о доприносу наводе емпиријску валидацију на стварним подацима студената и интеграцију с LMS-ом као посао који тек треба обавити.
-
-## Повезани појмови
-
-[[adaptive-learning|адаптивно учење]], [[knowledge-graph|граф знања]], [[assessment|оцењивање]], [[personalized-learning|персонализовано учење]], [[learning-analytics|аналитика учења]], [[curriculum-design|дизајн курикулума]], [[intelligent-tutoring|интелигентно подучавање]]

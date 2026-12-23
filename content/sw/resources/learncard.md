@@ -1,7 +1,7 @@
 ---
 title: "LearnCard"
 created: "2026-12-13T14:50:00-05:00"
-updated: "2026-12-16T20:53:48-05:00"
+updated: "2026-12-23T04:28:27-05:00"
 type: resource
 summary: "Pochi ya chanzo huria, SDK na mtandao kwa W3C Verifiable Credentials, pamoja na CLI na ujuzi wa wakala kwa kutoa beji na kiunganishi cha MCP kinachomruhusu Claude au ChatGPT kusoma sifa za mwanafunzi na kuhifadhi muhtasari wa vikao kama rekodi zinazothibitishika."
 url: https://learncard.com/
@@ -19,7 +19,7 @@ level: [k 12, higher ed]
 confidence: high
 translation_of: resources/learncard
 translation_note: "Tafsiri ya kiotomatiki ya ukurasa huu wa Kiingereza, ambayo haijakaguliwa na mzungumzaji mzawa."
-source_updated: "2026-12-16T03:20:22-05:00"
+source_updated: "2026-12-23T04:28:27-05:00"
 contributors: [editor]
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
@@ -56,9 +56,3 @@ Maafisa wa usajili, wabunifu wa programu na [[edtech-platform|timu za jukwaa]] w
 Vipengele vinavyokabiliana na AI vinategemea viwango vya malipo vya mazungumzo, na kiunganishi husoma pochi tu ikiwa mwanafunzi amekiruhusu. Utoaji wa uzalishaji ni tendo la ulimwengu halisi: nyaraka za wakala zinasema kutuma hakuwezi kurejeshwa, na seed katika `.env` ya folda ni mamlaka yote ya mtoaji, hivyo kanuni ya CLI ya staging kwanza si sherehe. Beji za kidijitali zina historia ndefu ya matumizi kidogo, na muundo wa kawaida hutatua uthibitishaji, si kama mtu yeyote anathibitisha.
 
 Shirika hilo hilo linaendesha LearnCloud, ScoutPass (pochi ya World Scouting, ambayo inasema ilitoa zaidi ya beji 70,000 katika wiki yake ya kwanza), SuperSkills! pamoja na LEGO Foundation, Metaversity, Skills Bridge na Internet of Education.
-
-## Dhana Zilizounganishwa
-
-- [[learner-identity]]
-- [[open-source]]
-- [[edtech-platform]]

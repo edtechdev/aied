@@ -1,9 +1,9 @@
 ---
 title: "SkillNet"
 created: "2026-12-04T10:43:15-05:00"
-updated: "2026-12-04T10:43:15-05:00"
+updated: "2026-12-23T04:28:27-05:00"
 translation_of: "resources/skillnet"
-source_updated: "2026-12-16T14:34:11-05:00"
+source_updated: "2026-12-23T04:28:27-05:00"
 translation_note: "Automatický strojový překlad této anglické stránky, který ještě nebyl zkontrolován rodilým mluvčím."
 type: resource
 summary: "Samostatně hostovaný tvůrce kurzů s otevřeným zdrojem, který z tématu nebo nahraných dokumentů sestaví lekce, cvičení, tutora opřeného o zdroje a rozhraní generovaná za běhu pomocí OpenUI."
@@ -43,10 +43,3 @@ Pro týmy [[adaptive-learning|adaptivního učení]], které chtějí celý stac
 ## Poznámky a upozornění
 
 Samostatné hostování je model přístupu: software je zdarma, ale inference modelu je na vašich nákladech, přes poskytovatele kompatibilního s OpenAI nebo lokální model. OpenUI je na API 0.2.x, u něhož jeho vlastní integrátoři očekávají, že se rozbije, a proto SkillNet připíná přesné verze a drží test driftu. Vypnutá reaktivní vrstva je skutečný limit [[personalized-learning|personalizace]]: systém může změnit, které rozhraní studující vidí, ale nemůže ho nechat skrze ně jednat a to vracet zpět. Vlastní rámování webu je, že dobré generování interaktivních zkušeností je stále drahé a pomalé a že nejranější příklady jsou demonstrace, ne obecná schopnost.
-
-## Související pojmy
-
-- [[generative-ai|generativní AI]]
-- [[adaptive-learning|adaptivní učení]]
-- [[personalized-learning|personalizované učení]]
-- [[open-source|open source]]

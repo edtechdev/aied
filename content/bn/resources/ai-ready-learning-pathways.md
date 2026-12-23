@@ -19,9 +19,9 @@ connected_resources: [experience-ai, learning-design-wiki]
 connected_concepts: [ai-literacy, pedagogical-patterns, secondary-education, k-12, curriculum-design, scaffolding, metacognition, authentic-assessment, career-development-and-readiness, formative-assessment]
 title: "এআই-প্রস্তুত শিক্ষাপথ"
 summary: "Digital Promise-এর একটি বিনামূল্যের K-12 কর্মসূচি, যেখানে শিক্ষার্থী-এআই মিথস্ক্রিয়া পরিকল্পনার আটটি এআই রুটিনের সঙ্গে আছে শিক্ষকদের জন্য এমন একটি টুলকিট যা চলমান কোর্সে এআই সাক্ষরতা ও শিল্পের সঙ্গে সঙ্গতিপূর্ণ ক্রেডেনশিয়াল যুক্ত করে।"
-updated: "2026-12-16T20:43:54-05:00"
+updated: "2026-12-23T04:28:27-05:00"
 translation_of: "resources/ai-ready-learning-pathways"
-source_updated: "2026-12-16T08:25:18-05:00"
+source_updated: "2026-12-23T04:28:27-05:00"
 translation_note: "ইংরেজি পাতার এই স্বয়ংক্রিয় অনুবাদ, এখনও মাতৃভাষিক বক্তার দ্বারা পর্যালোচনা করা হয়নি।"
 contributors: [editor]
 ai_assist:
@@ -59,16 +59,3 @@ K-12 শিক্ষক, ইন্সট্রাকশনাল কোচ ও �
 ## টীকা ও সতর্কতা
 
 কর্মসূচিটি শেখার ফলাফল নিয়ে কোনো গবেষণা প্রতিবেদন করে না। রুটিনগুলো নকশার ভিত্তিস্তম্ভ, আর ক্রেডেনশিয়ালের সুবিধা ও কর্মজীবনের পথ সম্পর্কে দাবিগুলো Digital Promise-এর কর্মসূচিগত বয়ান, স্বাধীন গবেষণালব্ধ ফল নয়। ক্রেডেনশিয়াল স্থানীয় নিয়োগকর্তাদের কাছে স্বীকৃত কি না এবং স্নাতক-শর্তের সঙ্গে মেলে কি না তা স্কুলগুলোর যাচাই করা উচিত, এবং কোনো বিক্রেতার প্ল্যাটফর্ম নেওয়ার আগে ডেটা ও গোপনীয়তার শর্ত পরীক্ষা করা উচিত। কর্মসূচিটি তার সরঞ্জামগুলোকে বিনামূল্যে বলে কিন্তু কোনো উন্মুক্ত লাইসেন্স জানায় না, তাই টুলকিটের বাইরে পুনর্ব্যবহার যাচাই করা উচিত।
-
-## সংযুক্ত ধারণা
-
-- [[ai-literacy]]
-- [[pedagogical-patterns]]
-- [[secondary-education]]
-- [[k-12]]
-- [[curriculum-design]]
-- [[scaffolding]]
-- [[metacognition]]
-- [[authentic-assessment]]
-- [[career-development-and-readiness]]
-- [[formative-assessment]]

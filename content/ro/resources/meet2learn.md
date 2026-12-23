@@ -1,7 +1,7 @@
 ---
 title: "Meet2Learn"
 created: "2026-12-13T14:50:00-05:00"
-updated: "2026-12-13T14:50:00-05:00"
+updated: "2026-12-23T04:28:27-05:00"
 type: resource
 summary: "Un digest gratuit, în limbaj simplu, al cercetării despre IA în educație — 2,618 rezumate în 11 teme — cu un bloc de sursă pe fiecare pagină și o vedere de sinteză la nivel de concept, inclusiv studii mai vechi și cu acces plătit pe care această bază de cunoștințe nu le are."
 url: https://meet2learn.com/
@@ -16,7 +16,7 @@ level: [k 12, higher ed]
 confidence: high
 translation_of: resources/meet2learn
 translation_note: "Traducere automată a acestei pagini în limba engleză, încă neverificată de un vorbitor nativ."
-source_updated: "2026-12-16T14:34:11-05:00"
+source_updated: "2026-12-23T04:28:27-05:00"
 contributors: [editor]
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
@@ -50,9 +50,3 @@ Meet2Learn și paginile AI Ed de la edtechdev.github.io/aied sunt similare ca sc
 ## Note și precauții
 
 Citirea nu cere cont, dar like-urile, comentariile, salvările și digestul da. Cifrele de acoperire (802,000+ citiri) și numărătorile sintezei sunt ale site-ului.
-
-## Concepte conexe
-
-- [[interpreting-and-applying-aied-research]]
-- [[ai-literacy]]
-- [[critical-ai-literacy]]

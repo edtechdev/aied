@@ -17,9 +17,9 @@ audience: [researchers, educational technology developers, instructional designe
 level: [middle school]
 connected_concepts: [intelligent-tutoring, llm, agentic-ai, knowledge-tracing, assessment, explainable-ai]
 created: "2026-11-28T18:30:00-05:00"
-updated: "2026-11-28T18:30:00-05:00"
+updated: "2026-12-23T04:28:27-05:00"
 translation_of: resources/es-llms-toolkit
-source_updated: "2026-12-16T14:34:11-05:00"
+source_updated: "2026-12-23T04:28:27-05:00"
 translation_note: "*Traducere automată a acestei pagini în limba engleză, încă neverificată de un vorbitor nativ.*"
 contributors: [editor]
 ai_assist:
@@ -44,7 +44,3 @@ Cercetători care vor să reproducă sau să conteste comparațiile din articol 
 ## Note și precauții
 
 Trusa este un prototip de cercetare, nu o integrare cu LMS sau un serviciu de tutorat găzduit. Rularea ei necesită Python și, pentru judecătorul LLM și renderer, chei API de la furnizori; licența MIT acoperă codul, nu utilizarea modelelor. Sandboxul și datele de evaluare sunt lansarea propriilor autori, iar depozitul nu avea versiuni etichetate și avea două stele la verificarea din 27 noiembrie 2026, așa că tratează-l ca pe un pachet timpuriu de reproductibilitate, nu ca pe un produs întreținut. Benchmarkul și grilele codifică regulile pedagogice ale acestui articol; folosirea lor pentru a judeca un alt tutor presupune că acele reguli sunt standardul corect, ceea ce este exact întrebarea pe care ar trebui să o testeze o evaluare separată.
-
-## Concepte conexe
-
-[[intelligent-tutoring]], [[llm]], [[agentic-ai|IA agentică]], [[knowledge-tracing]], [[assessment]], [[explainable-ai]]

@@ -21,9 +21,9 @@ connected_resources: [pedagogical-promptbook, ai-infused-assignment-playbook]
 connected_concepts: [ai-literacy, critical-ai-literacy, writing-education, teacher-education, higher-ed, curriculum-design, pedagogical-patterns, academic-integrity, generative-ai, assessment, professional-training]
 title: "AIን ማስተማር፦ የትምህርት እቅዶች፣ የማስተማር ዘዴና በከፍተኛ ትምህርት ምርጥ ተግባራት"
 summary: "ከEdTech Books የቀረበ በነፃ የሚገኝ የተዘጋጀ ስብስብ፤ 50 የከፍተኛ ትምህርት የAI ኮርስ ምዕራፎችን ያካትታል፤ የኮርስ እቅዶችን፣ የማስተማር ዘዴን፣ የሥነ-ምግባርና ታማኝነት ፖሊሲዎችን፣ ተግባራትን፣ ግምገማን፣ በሳምንት የተዘረጋ ንድፍን፣ ምርጥ ተግባራትንና የወደፊት እቅዶችን በAI ንባብ ችሎታ፣ በጽሑፍ፣ በመምህራን ዝግጅትና በዲሲፕሊናዊ ተግባር ውስጥ ያስቀምጣል።"
-updated: "2026-12-16T20:43:54-05:00"
+updated: "2026-12-23T04:28:27-05:00"
 translation_of: "resources/teaching-ai"
-source_updated: "2026-12-16T10:58:00-05:00"
+source_updated: "2026-12-23T04:28:27-05:00"
 translation_note: "ይህ ገጽ ከእንግሊዝኛው ገጽ በማሽን የተተረጎመ ነው፤ በአፍ መፍቻ ተናጋሪዎች እስካሁን አልተገመገመም።"
 contributors: [editor]
 ai_assist:
@@ -52,17 +52,3 @@ ai_assist:
 ## ማስታወሻዎችና ጥንቃቄዎች
 
 ስብስቡ በፊት-ለፊት፣ በመስመር ላይና በተደባለቀ ቅርጽ በከፍተኛ ትምህርትና በድህረ-ምረቃ ደረጃ የተማሩ ኮርሶችን ያስቀምጣል፤ በአብዛኛው በአሜሪካ ተቋማት። የኮርስ መሣሪያዎችና የAI ፖሊሲዎች በፍጥነት ያረጃሉ፤ ስለዚህ አንባቢዎች አንድ መሣሪያ አሁንም እንዳለና የአካባቢ ፖሊሲ የተገለጸውን አጠቃቀም እንደሚፈቅድ ማረጋገጥ አለባቸው። የCC BY-NC ፈቃድ ለንግድ ላልሆኑ ዓላማዎች ከምስክርነት ጋር እንደገና መጠቀምና ማስተካከልን ይፈቅዳል።
-
-## የተያያዙ ፅንሰ-ሐሳቦች
-
-- [[ai-literacy]]
-- [[critical-ai-literacy]]
-- [[writing-education]]
-- [[teacher-education]]
-- [[higher-ed]]
-- [[curriculum-design]]
-- [[pedagogical-patterns]]
-- [[academic-integrity]]
-- [[generative-ai]]
-- [[assessment]]
-- [[professional-training]]

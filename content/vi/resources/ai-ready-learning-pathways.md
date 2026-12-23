@@ -19,9 +19,9 @@ connected_resources: [experience-ai, learning-design-wiki]
 connected_concepts: [ai-literacy, pedagogical-patterns, secondary-education, k-12, curriculum-design, scaffolding, metacognition, authentic-assessment, career-development-and-readiness, formative-assessment]
 title: "Lộ trình học tập sẵn sàng cho AI"
 summary: "Chương trình K-12 miễn phí của Digital Promise, kết hợp tám Quy trình Tương tác AI để lập kế hoạch tương tác học sinh–AI với bộ công cụ đưa năng lực AI và chứng chỉ phù hợp ngành nghề vào các khóa học hiện có."
-updated: "2026-12-16T20:49:36-05:00"
+updated: "2026-12-23T04:28:27-05:00"
 translation_of: "resources/ai-ready-learning-pathways"
-source_updated: "2026-12-16T08:25:18-05:00"
+source_updated: "2026-12-23T04:28:27-05:00"
 translation_note: "Bản dịch máy tự động của trang tiếng Anh này, chưa được người bản ngữ xem xét."
 contributors: [editor]
 ai_assist:
@@ -59,16 +59,3 @@ Giáo viên K-12, huấn luyện viên giảng dạy và những người lãnh 
 ## Ghi chú và lưu ý
 
 Chương trình không báo cáo một nghiên cứu nào về kết quả học tập. Các quy trình là giàn giáo thiết kế, và những khẳng định về lợi ích của chứng chỉ và lộ trình nghề nghiệp là cách đóng khung của chương trình Digital Promise, không phải những phát hiện độc lập. Nhà trường nên xác minh rằng một chứng chỉ được nhà tuyển dụng địa phương công nhận và phù hợp với yêu cầu tốt nghiệp, và xem lại các điều khoản dữ liệu và quyền riêng tư trước khi áp dụng một nền tảng của nhà cung cấp. Chương trình mô tả các công cụ của mình là miễn phí, nhưng không nêu giấy phép mở nào, nên việc tái sử dụng ngoài bộ công cụ cần được kiểm tra.
-
-## Khái niệm liên quan
-
-- [[ai-literacy]]
-- [[pedagogical-patterns]]
-- [[secondary-education]]
-- [[k-12]]
-- [[curriculum-design]]
-- [[scaffolding]]
-- [[metacognition]]
-- [[authentic-assessment]]
-- [[career-development-and-readiness]]
-- [[formative-assessment]]

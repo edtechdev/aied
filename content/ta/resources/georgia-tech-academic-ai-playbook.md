@@ -21,9 +21,9 @@ connected_resources: [teaching-ai, pedagogical-promptbook, ai-infused-assignment
 connected_concepts: [ai-literacy, critical-ai-literacy, learning-design, curriculum-design, process-oriented-assessment, assessment, authentic-assessment, academic-integrity, ai-detection, ai-use-disclosure, framing-ai-use-for-students, educational-policy-ai, educational-development, intelligent-tutoring, generative-ai, llm, agentic-ai, student-ai-interaction, privacy, scaffolding, metacognition, feedback, higher-ed]
 title: "GT Academic AI Playbook"
 summary: "Georgia Tech-இன் 67 பாட முயற்சிகளின் திறந்த அணுகல் தொகுப்பு; ஆசிரியர்கள் AI-ஐ எவ்வாறு பயன்படுத்தினர், AI பற்றி எவ்வாறு கற்பித்தனர், AI-க்கு பதிலாகக் கற்பித்தலை எவ்வாறு மறுவடிவமைத்தனர் என்பதை ஆவணப்படுத்தி, நான்கு கருப்பொருள்களில் 20 தொகுக்கப்பட்ட சிறுபாடுகளோடு முடிகிறது."
-updated: "2026-12-16T20:49:36-05:00"
+updated: "2026-12-23T04:28:27-05:00"
 translation_of: "resources/georgia-tech-academic-ai-playbook"
-source_updated: "2026-12-16T14:34:11-05:00"
+source_updated: "2026-12-23T04:28:27-05:00"
 translation_note: "இந்தப் பக்கம் ஆங்கிலப் பக்கத்தின் இயந்திர மொழிபெயர்ப்பு; தாய்மொழி பேசுபவர்களால் இன்னும் சரிபார்க்கப்படவில்லை."
 contributors: [editor]
 ai_assist:
@@ -52,29 +52,3 @@ ai_assist:
 ஆசிரியர்கள் தங்கள் சொந்த பதிப்பை வடிவமைப்பதற்கு முன், ஒத்த எடுத்துக்காட்டைத் தேட இந்த playbook-ஐ துறை அல்லது பாடச் சூழல் அடிப்படையில் தேடலாம்; மூன்று பிரிவுப் பெயர்கள் ஒரு play AI-ஐப் பயன்படுத்துவது பற்றியதா, AI பற்றிக் கற்பிப்பது பற்றியதா, அல்லது AI-இன் இருப்புக்குப் பதிலளிப்பது பற்றியதா என்பதை எளிதாகக் காட்டுகின்றன. அத்தியாயங்கள் [[learning-design|பாட வடிவமைப்பு]] தேர்வுகளை [[ai-literacy|AI கல்வியறிவு]] மற்றும் [[process-oriented-assessment|செயல்முறை சார்ந்த மதிப்பீட்டு]]க்கு மாதிரியாகக் காட்டுகின்றன; சிறுபாடுகள் அத்தியாயம் ஆசிரியர் மேம்பாட்டாளர்களுக்கும் துறைத் தலைவர்களுக்கும் ஒரு சுருக்கமான விளக்கமாகும்.
 
 இத்தொகுப்பு ஒரு நிறுவனத்தின் விவரணப் பயிற்சியாளர் அறிக்கையே; உள்நாட்டு அழைப்பின் மூலம் தேர்ந்தெடுக்கப்பட்டது (ஆரம்ப 139 சமர்ப்பிப்புகள் மற்றும் பின்னர் 38 முன்மொழிவுகள்), கட்டுப்படுத்தப்பட்ட விளைவு ஆய்வுகளின் தொகுப்பு அல்ல. முடிவுகள் பெரும்பாலும் ஆசிரியர்களின் சொந்த விவரணைகளே; கருவி சார்ந்த விவரங்கள் காலாவதியாகும்; தொகுக்கப்பட்ட சிறுபாடுகள் தேர்ந்தெடுக்கப்பட்ட வகுப்பறை எடுத்துக்காட்டுகளின் தொகுப்பைப் பற்றிய ஆசிரியர்களின் விளக்கமே.
-
-## இணைக்கப்பட்ட கருத்துகள்
-
-- [[ai-literacy]]
-- [[critical-ai-literacy]]
-- [[learning-design]]
-- [[curriculum-design]]
-- [[process-oriented-assessment]]
-- [[assessment]]
-- [[authentic-assessment]]
-- [[academic-integrity]]
-- [[ai-detection]]
-- [[ai-use-disclosure]]
-- [[framing-ai-use-for-students]]
-- [[educational-policy-ai]]
-- [[educational-development]]
-- [[intelligent-tutoring]]
-- [[generative-ai]]
-- [[llm]]
-- [[agentic-ai]]
-- [[student-ai-interaction]]
-- [[privacy]]
-- [[scaffolding]]
-- [[metacognition]]
-- [[feedback]]
-- [[higher-ed]]

@@ -1,9 +1,9 @@
 ---
 title: "SkillNet"
 created: "2026-12-04T10:43:15-05:00"
-updated: "2026-12-04T10:43:15-05:00"
+updated: "2026-12-23T04:28:27-05:00"
 translation_of: "resources/skillnet"
-source_updated: "2026-12-16T14:34:11-05:00"
+source_updated: "2026-12-23T04:28:27-05:00"
 translation_note: "Automatisk maskinoversættelse af denne engelske side, der endnu ikke er blevet gennemgået af en modersmålstalere."
 type: resource
 summary: "Open source, selvhostet kursusbygger, der omdanner et emne eller uploadede dokumenter til lektioner, øvelser, en kildeforankret tutor og grænseflader, der genereres med det samme med OpenUI."
@@ -43,10 +43,3 @@ Det er til teams, der arbejder med [[adaptive-learning|adaptiv læring]] og vil 
 ## Noter og forbehold
 
 Selvhosting er adgangsmodellen: softwaren er gratis, men modelinferensen betaler du selv for, via en OpenAI-kompatibel udbyder eller en lokal model. OpenUI er på en 0.2.x-API, som dens egne integratører forventer vil gå i stykker, og derfor fastlåser SkillNet eksakte versioner og holder en driftstest. At det reaktive lag er slået fra er en reel grænse for [[personalized-learning|personalisering]]: systemet kan ændre, hvilken grænseflade en lærende ser, men ikke lade vedkommende handle gennem den og føre det tilbage. Siden egen ramme er, at det stadig er dyrt og langsomt at generere interaktive oplevelser godt, og at de tidligste eksempler er demonstrationer frem for en generel formåen.
-
-## Relaterede begreber
-
-- [[generative-ai|generativ AI]]
-- [[adaptive-learning|adaptiv læring]]
-- [[personalized-learning|personalisering]]
-- [[open-source|open source]]

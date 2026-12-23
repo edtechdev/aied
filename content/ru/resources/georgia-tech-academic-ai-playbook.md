@@ -21,9 +21,9 @@ connected_resources: [teaching-ai, pedagogical-promptbook, ai-infused-assignment
 connected_concepts: [ai-literacy, critical-ai-literacy, learning-design, curriculum-design, process-oriented-assessment, assessment, authentic-assessment, academic-integrity, ai-detection, ai-use-disclosure, framing-ai-use-for-students, educational-policy-ai, educational-development, intelligent-tutoring, generative-ai, llm, agentic-ai, student-ai-interaction, privacy, scaffolding, metacognition, feedback, higher-ed]
 title: "GT Academic AI Playbook"
 summary: "Открытый сборник из 67 инициатив курсов Georgia Tech о том, как преподаватели использовали ИИ, учили о нём и перепроектировали преподавание в ответ на него, а также 20 обобщённых уроков по четырём темам."
-updated: "2026-12-16T20:49:36-05:00"
+updated: "2026-12-23T04:28:27-05:00"
 translation_of: "resources/georgia-tech-academic-ai-playbook"
-source_updated: "2026-12-16T14:34:11-05:00"
+source_updated: "2026-12-23T04:28:27-05:00"
 translation_note: "Автоматический перевод данной английской страницы, не проверенный носителем языка."
 contributors: [editor]
 ai_assist:
@@ -52,29 +52,3 @@ ai_assist:
 Преподаватели могут искать в сборнике по дисциплине или контексту курса, чтобы найти близкий пример, прежде чем проектировать собственную версию, а три названия разделов позволяют легко увидеть, посвящена ли «пьеса» использованию ИИ, преподаванию ИИ или реакции на присутствие ИИ. Главы демонстрируют конкретные выборы [[learning-design|проектирования курса]] для [[ai-literacy|ИИ-грамотности]] и [[process-oriented-assessment|оценивания, ориентированного на процесс]], а глава с уроками — компактный брифинг для специалистов по развитию преподавательского состава и руководителей подразделений.
 
 Сборник представляет собой описательный отчёт практиков одного учреждения, отобранный через внутренний призыв к подаче материалов (139 первоначальных заявок плюс 38 более поздних предложений), а не набор контролируемых исследований результатов. Результаты — в основном собственные рассказы преподавателей, детали, связанные с конкретными инструментами, со временем устареют, а обобщённые уроки — это интерпретация редакторами самостоятельно отобранного набора классных примеров.
-
-## Связанные концепции
-
-- [[ai-literacy]]
-- [[critical-ai-literacy]]
-- [[learning-design]]
-- [[curriculum-design]]
-- [[process-oriented-assessment]]
-- [[assessment]]
-- [[authentic-assessment]]
-- [[academic-integrity]]
-- [[ai-detection]]
-- [[ai-use-disclosure]]
-- [[framing-ai-use-for-students]]
-- [[educational-policy-ai]]
-- [[educational-development]]
-- [[intelligent-tutoring]]
-- [[generative-ai]]
-- [[llm]]
-- [[agentic-ai]]
-- [[student-ai-interaction]]
-- [[privacy]]
-- [[scaffolding]]
-- [[metacognition]]
-- [[feedback]]
-- [[higher-ed]]

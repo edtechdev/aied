@@ -1,7 +1,7 @@
 ---
 title: "EmbedMy Lesson"
 created: "2026-12-13T14:40:00-05:00"
-updated: "2026-12-13T14:40:00-05:00"
+updated: "2026-12-23T04:28:27-05:00"
 type: resource
 summary: "Apl sumber terbuka dan penyambung untuk ChatGPT, Claude dan Grok yang menukar pelajaran yang diterangkan menjadi aktiviti H5P yang boleh dimainkan — mana-mana daripada 55 jenis kandungan — di dalam balasan sembang, dan mengembalikan fail .h5p untuk Moodle atau WordPress."
 url: https://embed-my.org/
@@ -20,7 +20,7 @@ level: [k 12, higher ed]
 confidence: high
 translation_of: resources/embed-my-lesson
 translation_note: "Ini terjemahan mesin bagi halaman bahasa Inggeris, belum disemak oleh penutur asli."
-source_updated: "2026-12-13T09:17:40-05:00"
+source_updated: "2026-12-23T04:28:27-05:00"
 contributors: [editor]
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
@@ -51,10 +51,3 @@ Pengajar dan pereka pengajaran yang mahukan interaktiviti gaya H5P tetapi tidak 
 ## Nota dan kaveat
 
 Ia percuma, berlesen MIT dan tidak memerlukan akaun; laman itu menyatakan fail kekal pada peranti dan pelayan tidak menyimpan apa-apa, dengan butiran di halaman privasinya. Dakwaan kecekapan — bahawa kira-kira 70% aktiviti ditulis oleh binaan pelayar, 1,730 token berbanding 5,680 untuk pelajaran yang sama jika ditanya secara terus — ialah ukuran projek itu sendiri terhadap output [[llm|model]], berguna sebagai arah dan bukan penanda aras. Soalan yang dijana ialah milik sembang, jadi setiap aktiviti perlu disemak sebelum pelajar bertemu dengannya. Pakej dibina dengan pustaka H5P semasa dan memerlukan Moodle 4.5.11, 5.0.7, 5.1.4 atau lebih baharu, atau pemalam H5P WordPress 1.17 atau lebih baharu. Laman ini tidak bergabung dengan H5P Group.
-
-## Konsep berkaitan
-
-- [[formative-assessment]]
-- [[learning-design]]
-- [[generative-ai]]
-- [[llm]]

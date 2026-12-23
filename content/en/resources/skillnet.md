@@ -1,7 +1,7 @@
 ---
 title: "SkillNet"
 created: "2026-12-04T10:43:15-05:00"
-updated: "2026-12-16T14:34:11-05:00"
+updated: "2026-12-23T04:28:27-05:00"
 type: resource
 summary: "Open-source, self-hosted course builder that turns a topic or uploaded documents into lessons, exercises, a grounded tutor and interfaces generated on the fly with OpenUI."
 url: https://skillnet.es/
@@ -43,10 +43,3 @@ The distinguishing part is the interface. SkillNet composes each learning experi
 ## Notes and caveats
 
 Self-hosting is the access model: the software is free, but the model inference is yours to pay for, through an OpenAI-compatible provider or a local model. OpenUI is at a 0.2.x API that its own integrators expect to break, which is why SkillNet pins exact versions and keeps a drift test. The reactive layer being disabled is a real limit on [[personalized-learning|personalization]]: the system can change which interface a learner sees, not let them act through it and feed that back. The site's own framing is that generating interactive experiences well is still expensive and slow, and that the earliest examples are demonstrations rather than a general capability.
-
-## Connected Concepts
-
-- [[generative-ai|Generative AI]]
-- [[adaptive-learning|Adaptive Learning]]
-- [[personalized-learning|Personalized Learning]]
-- [[open-source|Open Source]]

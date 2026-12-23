@@ -1,9 +1,9 @@
 ---
 title: "SkillNet"
 created: "2026-12-04T10:43:15-05:00"
-updated: "2026-12-04T10:43:15-05:00"
+updated: "2026-12-23T04:28:27-05:00"
 translation_of: "resources/skillnet"
-source_updated: "2026-12-16T14:34:11-05:00"
+source_updated: "2026-12-23T04:28:27-05:00"
 translation_note: "Wannan shafi fassarar inji ne daga shafin Turanci, ba a duba shi da masu jin harshen ba tukuna."
 type: resource
 summary: "Buɗaɗɗen mai gina kwas wanda kai ke ɗaukar nauyinsa, wanda ke mai da wani batu ko takardun da ka loda su zama darussa, ayyukan motsa jiki, malami mai tushe, da fuskokin muʼamala da ake ƙirƙira kai tsaye da OpenUI."
@@ -42,10 +42,3 @@ Sashin da ya bambanta shi ne fuskar muʼamala. SkillNet yana haɗa kowace gogewa
 ## Bayanai da gargaɗi
 
 Ɗaukar nauyin gudanarwa da kanka shi ne tsarin samun dama: software ɗin kyauta ne, amma kuɗin tafsirin model naka ne, ta hanyar mai bayarwa da ya dace da OpenAI ko model na gida. OpenUI yana kan API na 0.2.x wanda masu haɗa shi da kansu suke tsammanin zai karye, wanda shi ya sa SkillNet ke ɗaure daidaitattun sigogi kuma ke riƙe gwajin ɓatawar daidaito. Kashe maɓallin mai amsawa iyaka ne na gaske a kan [[personalized-learning|koyo na musamman]]: tsarin na iya canza wace fuska ɗalibi zai gani, amma ba zai bar su su yi aiki ta cikinta su mayar da hakan ba. Tsarin da shafin kansa ya bayar shi ne cewa ƙirƙirar gogewa mai muʼamala da kyau har yanzu yana da tsada kuma a hankali, kuma misalan farko nunawa ne maimakon iyawa ta gama gari.
-
-## Raʼayoyin da ke da alaƙa
-
-- [[generative-ai|AI mai ƙirƙira]]
-- [[adaptive-learning|Koyo mai daidaitawa]]
-- [[personalized-learning|Koyo na musamman]]
-- [[open-source|Buɗaɗɗen tushe]]

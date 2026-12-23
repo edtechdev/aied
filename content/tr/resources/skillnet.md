@@ -1,7 +1,7 @@
 ---
 title: "SkillNet"
 created: "2026-12-04T10:43:15-05:00"
-updated: "2026-12-04T10:43:15-05:00"
+updated: "2026-12-23T04:28:27-05:00"
 type: resource
 summary: "Bir konuyu ya da yüklenen belgeleri derslere, alıştırmalara, kaynağa bağlı bir öğretmene ve OpenUI ile anında üretilen arayüzlere dönüştüren açık kaynak, kendi barındırılan kurs oluşturucu."
 url: https://skillnet.es/
@@ -19,7 +19,7 @@ confidence: high
 connected_concepts: [adaptive-learning, generative-ai, personalized-learning, open-source]
 contributors: [editor]
 translation_of: resources/skillnet
-source_updated: "2026-12-16T14:34:11-05:00"
+source_updated: "2026-12-23T04:28:27-05:00"
 translation_note: "Bu İngilizce sayfanın bir ana dili konuşanı tarafından gözden geçirilmemiş otomatik çevirisidir."
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
@@ -43,10 +43,3 @@ Tüm yığını bir API çağırmak yerine incelemek ve kendi barındırmak iste
 ## Notlar ve uyarılar
 
 Kendi barındırma erişim modelidir: yazılım ücretsizdir, ama model çıkarımının bedelini OpenAI uyumlu bir sağlayıcı ya da yerel bir model üzerinden siz ödersiniz. OpenUI, kendi entegratörlerinin kırılmasını beklediği bir 0.2.x API'sindedir; SkillNet'in tam sürümleri sabitlemesi ve bir kayma testi tutması da bu yüzden. Tepkisel katmanın kapalı olması [[personalized-learning|kişiselleştirme]] üzerinde gerçek bir sınırdır: sistem bir öğrenenin hangi arayüzü gördüğünü değiştirebilir, ama onun arayüz üzerinden eyleyip bunu geri beslemesine izin vermez. Sitenin kendi çerçevesi, etkileşimli deneyimleri iyi üretmenin hâlâ pahalı ve yavaş olduğu ve en erken örneklerin genel bir yetenek değil gösterimler olduğu yönündedir.
-
-## Bağlı kavramlar
-
-- [[generative-ai|Üretici YZ]]
-- [[adaptive-learning|Uyarlanabilir Öğrenme]]
-- [[personalized-learning|Kişiselleştirilmiş Öğrenme]]
-- [[open-source|Açık Kaynak]]

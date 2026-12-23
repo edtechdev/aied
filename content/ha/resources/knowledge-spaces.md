@@ -1,9 +1,9 @@
 ---
 title: "Knowledge Spaces"
 created: "2026-12-04T16:30:00-05:00"
-updated: "2026-12-04T16:30:00-05:00"
+updated: "2026-12-23T04:28:27-05:00"
 translation_of: "resources/knowledge-spaces"
-source_updated: "2026-12-16T03:20:22-05:00"
+source_updated: "2026-12-23T04:28:27-05:00"
 translation_note: "Wannan shafi fassarar inji ne daga shafin Turanci, ba a duba shi da masu jin harshen ba tukuna."
 type: resource
 summary: "Jerin ƙwarewar wakilai goma na Claude Code kyauta ne kuma mai lasisin MIT wanda ke mayar da kayan kwas zuwa taswirar ilimi ta Knowledge Space Theory, kimantawa masu daidaitawa da tsare-tsaren koyarwa na musamman."
@@ -43,7 +43,3 @@ Ga malamai waɗanda suke son ganin tsarin abubuwan da ake buƙata kafin kowane a
 ## Bayanai da lura
 
 Maʼajiyar tana ƙarƙashin lasisin MIT kuma kyauta ce a kwafa, amma ba kayan aiki ne da ke tsayuwa shi kaɗai ba: yana buƙatar Claude Code CLI da Python 3.9 ko sama da haka, kuma amfani da ƙwarewar yana cinye amfanin samfur na Anthropic, don haka software ɗin kyauta ne yayin da inference ɗin ba shi da kyauta. Claude yana aiki a matsayin ƙwararren fage lokacin da yake ba da shawara kan abubuwan da ake buƙata kafin kowane abu, kuma ƙwarewar tabbatarwa tana duba halayen lissafi da na ilimi na ciki, ba ko waɗannan alaƙar sun yi daidai ga wata manhaja ba; malami har yanzu ya kamata ya duba jadawalin. Aikin sabo ne — commits uku, babu fitowar siga, da taurari 35 da forks 5 lokacin da aka duba a ranar 27 ga Nuwamba 2026 — kuma bayanan gudummawarsa sun lissafa tabbatarwa ta gwaji da ainihin bayanan ɗalibai da haɗa LMS a matsayin aikin da za a yi.
-
-## Raʼayoyin da ke da alaƙa
-
-[[adaptive-learning]], [[knowledge-graph]], [[assessment]], [[personalized-learning]], [[learning-analytics]], [[curriculum-design]], [[intelligent-tutoring]]

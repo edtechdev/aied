@@ -21,9 +21,9 @@ connected_resources: [pedagogical-promptbook, ai-infused-assignment-playbook]
 connected_concepts: [ai-literacy, critical-ai-literacy, writing-education, teacher-education, higher-ed, curriculum-design, pedagogical-patterns, academic-integrity, generative-ai, assessment, professional-training]
 title: "Викладання ШІ: Силабуси, педагогіка та найкращі практики у вищій освіті"
 summary: "Відкрита збірка з 50 розділів про курси ШІ у вищій освіті: силабуси, педагогіка, політики етики й академічної доброчесності, завдання, оцінювання, тижневі плани, найкращі практики та майбутні плани у ШІ-грамотності, письмі, підготовці педагогів і дисциплінарній практиці."
-updated: "2026-12-16T20:49:36-05:00"
+updated: "2026-12-23T04:28:27-05:00"
 translation_of: "resources/teaching-ai"
-source_updated: "2026-12-16T10:58:00-05:00"
+source_updated: "2026-12-23T04:28:27-05:00"
 translation_note: "Автоматичний переклад цієї англійської сторінки, не перевірений носієм мови."
 contributors: [editor]
 ai_assist:
@@ -52,17 +52,3 @@ ai_assist:
 ## Зауваження та обмеження
 
 Збірка документує курси, що викладалися в очному, онлайн- і змішаному форматах на бакалаврському та магістерському рівнях, здебільшого в закладах США. Інструменти курсів і політики щодо ШІ швидко застарівають, тож читачам варто перевірити, чи інструмент ще існує і чи місцева політика дозволяє описане використання. Ліцензія CC BY-NC дозволяє повторне використання й адаптацію для некомерційних цілей із зазначенням авторства.
-
-## Пов’язані поняття
-
-- [[ai-literacy]]
-- [[critical-ai-literacy]]
-- [[writing-education]]
-- [[teacher-education]]
-- [[higher-ed]]
-- [[curriculum-design]]
-- [[pedagogical-patterns]]
-- [[academic-integrity]]
-- [[generative-ai]]
-- [[assessment]]
-- [[professional-training]]

@@ -17,9 +17,9 @@ audience: [researchers, educational technology developers, instructional designe
 level: [middle school]
 connected_concepts: [intelligent-tutoring, llm, agentic-ai, knowledge-tracing, assessment, explainable-ai]
 created: "2026-11-28T18:30:00-05:00"
-updated: "2026-12-09T22:45:00-05:00"
+updated: "2026-12-23T04:28:27-05:00"
 translation_of: resources/es-llms-toolkit
-source_updated: "2026-12-16T14:34:11-05:00"
+source_updated: "2026-12-23T04:28:27-05:00"
 translation_note: "*Automatski strojni prijevod ove engleske stranice, koji još nije pregledao izvorni govornik.*"
 contributors: [editor]
 ai_assist:
@@ -44,7 +44,3 @@ Istraživači koji žele reproducirati ili osporiti usporedbe iz rada, i develop
 ## Napomene i upozorenja
 
 Alatni je paket istraživački prototip, a ne integracija s LMS-om ni ugošćena tutorska usluga. Za pokretanje treba Python, a za LLM suca i renderer ključeve API-ja pružatelja; licenca MIT pokriva kod, ne upotrebu modela. Sandbox i podaci za vrednovanje vlastito su izdanje autora, a repozitorij nije imao označena izdanja i imao je dvije zvjezdice pri provjeri 27. studenoga 2026., pa ga treba tretirati kao rani paket za reproducibilnost, a ne kao održavani proizvod. Benchmark i rubrike kodiraju pedagoška pravila ovog rada; njihova upotreba za ocjenjivanje drugog tutora pretpostavlja da su ta pravila ispravan standard, što je upravo pitanje koje bi zasebno vrednovanje trebalo provjeriti.
-
-## Povezani pojmovi
-
-[[intelligent-tutoring]], [[llm]], [[agentic-ai|agentska umjetna inteligencija]], [[knowledge-tracing]], [[assessment]], [[explainable-ai]]

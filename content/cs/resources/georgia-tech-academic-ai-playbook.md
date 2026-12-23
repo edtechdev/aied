@@ -21,9 +21,9 @@ connected_resources: [teaching-ai, pedagogical-promptbook, ai-infused-assignment
 connected_concepts: [ai-literacy, critical-ai-literacy, learning-design, curriculum-design, process-oriented-assessment, assessment, authentic-assessment, academic-integrity, ai-detection, ai-use-disclosure, framing-ai-use-for-students, educational-policy-ai, educational-development, intelligent-tutoring, generative-ai, llm, agentic-ai, student-ai-interaction, privacy, scaffolding, metacognition, feedback, higher-ed]
 title: "GT Academic AI Playbook"
 summary: "Otevřená sbírka 67 kurzových iniciativ Georgia Tech dokumentující, jak vyučující používali AI, učili o AI a přepracovali výuku v reakci na AI, následovaná 20 syntetizovanými lekcemi ve čtyřech tématech."
-updated: "2026-12-16T20:43:54-05:00"
+updated: "2026-12-23T04:28:27-05:00"
 translation_of: "resources/georgia-tech-academic-ai-playbook"
-source_updated: "2026-12-16T14:34:11-05:00"
+source_updated: "2026-12-23T04:28:27-05:00"
 translation_note: "Automatický strojový překlad této anglické stránky, který ještě nebyl zkontrolován rodilým mluvčím."
 contributors: [editor]
 ai_assist:
@@ -52,29 +52,3 @@ Pro hodnocení a politiku lekce doporučují důkazy z procesu, nikoli jen z vý
 Vyučující mohou playbook vyhledávat podle oboru nebo kontextu kurzu, aby před navržením vlastní verze našli blízký příklad, a tři označení částí usnadňují zjištění, zda hra pojednává o používání AI, výuce o AI, nebo reakci na přítomnost AI. Kapitoly modelují konkrétní volby při [[learning-design|návrhu kurzu]] pro [[ai-literacy|AI gramotnost]] a [[process-oriented-assessment|procesně orientované hodnocení]] a kapitola s lekcemi je stručný brief pro rozvojové pracovníky fakult a vedoucí kateder.
 
 Sbírka je popisnou zprávou praktiků z jedné instituce, vybranou prostřednictvím interní výzvy k podávání příspěvků (139 prvních příspěvků plus 38 pozdějších návrhů), nikoli souborem kontrolovaných studií výsledků. Výsledky jsou většinou vlastní zprávy vyučujících, detaily specifické pro nástroje časem zastarají a syntetizované lekce jsou interpretací editorů samovybraného souboru příkladů z výuky.
-
-## Související pojmy
-
-- [[ai-literacy]]
-- [[critical-ai-literacy]]
-- [[learning-design]]
-- [[curriculum-design]]
-- [[process-oriented-assessment]]
-- [[assessment]]
-- [[authentic-assessment]]
-- [[academic-integrity]]
-- [[ai-detection]]
-- [[ai-use-disclosure]]
-- [[framing-ai-use-for-students]]
-- [[educational-policy-ai]]
-- [[educational-development]]
-- [[intelligent-tutoring]]
-- [[generative-ai]]
-- [[llm]]
-- [[agentic-ai]]
-- [[student-ai-interaction]]
-- [[privacy]]
-- [[scaffolding]]
-- [[metacognition]]
-- [[feedback]]
-- [[higher-ed]]

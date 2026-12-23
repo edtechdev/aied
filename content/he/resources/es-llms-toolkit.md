@@ -17,9 +17,9 @@ audience: [researchers, educational technology developers, instructional designe
 level: [middle school]
 connected_concepts: [intelligent-tutoring, llm, agentic-ai, knowledge-tracing, assessment, explainable-ai]
 created: "2026-11-28T18:30:00-05:00"
-updated: "2026-12-09T22:45:00-05:00"
+updated: "2026-12-23T04:28:27-05:00"
 translation_of: resources/es-llms-toolkit
-source_updated: "2026-12-16T14:34:11-05:00"
+source_updated: "2026-12-23T04:28:27-05:00"
 translation_note: "תרגום אוטומטי של העמוד באנגלית, שטרם נבדק בידי דובר/ת שפת אם."
 contributors: [editor]
 ai_assist:
@@ -44,7 +44,3 @@ ai_assist:
 ## הערות ואזהרות
 
 ערכת הכלים היא אב-טיפוס מחקרי, לא אינטגרציית LMS ולא שירות חונכות מתארח. הפעלתה דורשת Python, ולשופט ה-LLM ולמרנדר מפתחות API של ספק; רישיון MIT מכסה את הקוד, לא את השימוש במודלים. ארגז החול ונתוני ההערכה הם פרסום של המחברים עצמם, ובמאגר לא היו גרסאות מתויגות ושני כוכבים בבדיקה ב-27 בנובמבר 2026, ולכן יש להתייחס אליו כאל חבילת שחזור מוקדמת ולא כמוצר מתוחזק. המבחן והמחוונים מקודדים את הכללים הפדגוגיים של המאמר הזה; שימוש בהם לשפוט חונך אחר מניח שהכללים האלה הם התקן הנכון, וזו בדיוק השאלה שהערכה נפרדת צריכה לבחון.
-
-## מושגים מחוברים
-
-[[intelligent-tutoring|חונך אינטליגנטי]], [[llm|מודלי שפה גדולים]], [[agentic-ai|בינה מלאכותית סוכנית]], [[knowledge-tracing|עקיבה אחר ידע]], [[assessment|הערכה]], [[explainable-ai|בינה מלאכותית מוסברת]]

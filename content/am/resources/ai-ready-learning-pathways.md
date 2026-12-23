@@ -19,9 +19,9 @@ connected_resources: [experience-ai, learning-design-wiki]
 connected_concepts: [ai-literacy, pedagogical-patterns, secondary-education, k-12, curriculum-design, scaffolding, metacognition, authentic-assessment, career-development-and-readiness, formative-assessment]
 title: "በAI ዝግጁ የመማር መንገዶች"
 summary: "የDigital Promise ነፃ የK-12 ፕሮግራም ሲሆን፣ የተማሪ–AI ግንኙነትን ለማቀድ ስምንት የAI ግንኙነት ልምምዶችን ከአስተማሪዎች የመሣሪያ ስብስብ ጋር ያጣምራል፤ የAI ንባብ ችሎታንና ከኢንዱስትሪ ጋር የተጣመሩ ምስክርነቶችን በነባር ኮርሶች ውስጥ ለማዋሃድ።"
-updated: "2026-12-16T20:43:54-05:00"
+updated: "2026-12-23T04:28:27-05:00"
 translation_of: "resources/ai-ready-learning-pathways"
-source_updated: "2026-12-16T08:25:18-05:00"
+source_updated: "2026-12-23T04:28:27-05:00"
 translation_note: "ይህ ገጽ ከእንግሊዝኛው ገጽ በማሽን የተተረጎመ ነው፤ በአፍ መፍቻ ተናጋሪዎች እስካሁን አልተገመገመም።"
 contributors: [editor]
 ai_assist:
@@ -59,16 +59,3 @@ ai_assist:
 ## ማስታወሻዎችና ጥንቃቄዎች
 
 ፕሮግራሙ ስለ ትምህርት ውጤቶች የተደረገ ጥናት አይዘግብም። ልምምዶቹ የንድፍ ማስቀመጫዎች ናቸው፤ ስለ ምስክርነቶች ጥቅምና የሙያ መንገዶች የሚሰነዘሩት ማስታወቂያዎች ከገለልተኛ ግኝቶች ሳይሆን የDigital Promise የፕሮግራም ቀረጻ ናቸው። ትምህርት ቤቶች አንድ ምስክርነት በአካባቢው አሠሪዎች እውቅና እንዳለውና ከመመረቂያ መስፈርቶች ጋር እንደሚስማማ ማረጋገጥ፣ እንዲሁም የአቅራቢያ መድረክን ከመቀበላቸው በፊት የመረጃና የግላዊነት ውሎችን መመርመር አለባቸው። ፕሮግራሙ መሣሪያዎቹን ነፃ ብሎ ይገልጻል፤ ግን ክፍት ፈቃድ አይጠቅስም፤ ስለዚህ ከመሣሪያ ስብስቡ በላይ መጠቀም መፈተሽ ይኖርበታል።
-
-## የተያያዙ ፅንሰ-ሐሳቦች
-
-- [[ai-literacy]]
-- [[pedagogical-patterns]]
-- [[secondary-education]]
-- [[k-12]]
-- [[curriculum-design]]
-- [[scaffolding]]
-- [[metacognition]]
-- [[authentic-assessment]]
-- [[career-development-and-readiness]]
-- [[formative-assessment]]

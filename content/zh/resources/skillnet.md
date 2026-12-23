@@ -1,7 +1,7 @@
 ---
 title: "SkillNet"
 created: "2026-12-04T10:43:15-05:00"
-updated: "2026-12-19T13:30:44-05:00"
+updated: "2026-12-23T04:28:27-05:00"
 type: resource
 summary: "开源、可自托管的课程构建器，把一个主题或上传的文档变成课节、练习、有来源依据的导师，以及用 OpenUI 即时生成的界面。"
 url: https://skillnet.es/
@@ -19,7 +19,7 @@ confidence: high
 connected_concepts: [adaptive-learning, generative-ai, personalized-learning, open-source]
 contributors: [editor]
 translation_of: resources/skillnet
-source_updated: "2026-12-16T14:34:11-05:00"
+source_updated: "2026-12-23T04:28:27-05:00"
 translation_note: "本页是英文页面的机器翻译，尚未经母语者审校。"
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1214
@@ -47,10 +47,3 @@ ai_assist:
 ## 备注与提醒
 
 自托管就是访问模式：软件免费，但模型推理要你自己付费，通过兼容 OpenAI 的提供方或本地模型。OpenUI 处在 0.2.x 的 API 上，其自身的集成方都预期它会被破坏，这也是 SkillNet 固定确切版本并保留漂移测试的原因。响应层被关闭，是对[[personalized-learning|个性化]]的真实限制：系统能改变学习者看到哪一个界面，却不能让他们通过界面行动并把结果反馈回去。网站自己的说法是，把互动体验生成得好仍然昂贵而缓慢，最早的例子是演示，而不是一种普遍能力。
-
-## 关联概念
-
-- [[generative-ai|生成式人工智能]]
-- [[adaptive-learning|自适应学习]]
-- [[personalized-learning|个性化学习]]
-- [[open-source|开源]]

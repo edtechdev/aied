@@ -1,7 +1,7 @@
 ---
 title: "LearnCard"
 created: "2026-12-13T14:30:00-05:00"
-updated: "2026-12-16T20:53:48-05:00"
+updated: "2026-12-23T04:28:27-05:00"
 type: resource
 summary: "ለW3C Verifiable Credentials ክፍት ምንጭ የኪስ ቦርሳ፣ SDK እና ኔትወርክ፣ ባጅ ለማውጣት CLI እና የagent ክህሎት፣ እንዲሁም Claude ወይም ChatGPT የተማሪን ምስክርነቶች እንዲያነብና የክፍለ ጊዜ ማጠቃለያዎችን እንደ ተረጋገጡ መዝገቦች እንዲመልስ የሚያስችል MCP አያያዥ።"
 url: https://learncard.com/
@@ -19,7 +19,7 @@ level: [k 12, higher ed]
 confidence: high
 translation_of: resources/learncard
 translation_note: "ይህ ገጽ ከእንግሊዝኛው ገጽ በማሽን የተተረጎመ ነው፤ በአፍ መፍቻ ተናጋሪዎች እስካሁን አልተገመገመም።"
-source_updated: "2026-12-16T03:20:22-05:00"
+source_updated: "2026-12-23T04:28:27-05:00"
 contributors: [editor]
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
@@ -56,9 +56,3 @@ connected_concepts: [learner-identity, open-source, edtech-platform]
 የAIን የሚመለከቱ ባህሪያት በሚከፈልባቸው የውይይት ደረጃዎች ላይ ይተማመናሉ፤ አያያዥውም ተማሪው ፈቅዶ ሲሆን ብቻ የኪስ ቦርሳውን ያነባል። በምርት ላይ ማውጣት እውነተኛ ተግባር ነው፦ የagent ሰነዶች አንድ መላክ ሊመለስ እንደማይችል ይናገራሉ፤ በአንድ አቃፊ `.env` ውስጥ ያለው ዘርም የአውጪው ሙሉ ሥልጣን ነው፤ ስለዚህ የCLI መጀመሪያ ወደ staging የመሄድ ደንብ ሥነ ሥርዓት ብቻ አይደለም። ዲጂታል ባጆች ዝቅተኛ ተቀባይነት ያለው ረጅም ታሪክ አላቸው፤ መደበኛ ቅርጽም ማረጋገጫን ይፈታል እንጂ ማንም ያረጋግጥ እንደሆነ አይደለም።
 
 ተመሳሳዩ ፋውንዴሽን LearnCloud፣ ScoutPass (የWorld Scouting ኪስ ቦርሳ፣ በመጀመሪያ ሳምንቱ ከ70,000 በላይ ባጆችን እንዳወጣ የሚናገረው)፣ ከLEGO Foundation ጋር SuperSkills!፣ Metaversity፣ Skills Bridge እና Internet of Educationን ያስኬዳል።
-
-## የተያያዙ ፅንሰ-ሐሳቦች
-
-- [[learner-identity]]
-- [[open-source]]
-- [[edtech-platform]]

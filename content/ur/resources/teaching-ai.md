@@ -21,9 +21,9 @@ connected_resources: [pedagogical-promptbook, ai-infused-assignment-playbook]
 connected_concepts: [ai-literacy, critical-ai-literacy, writing-education, teacher-education, higher-ed, curriculum-design, pedagogical-patterns, academic-integrity, generative-ai, assessment, professional-training]
 title: "AI کی تدریس: نصاب، تدریسی طریقے اور اعلیٰ تعلیم میں بہترین طرزِ عمل"
 summary: "اعلیٰ تعلیم کے 50 AI کورس ابواب کا ایک اوپن ایکسیس تالیف کردہ مجموعہ جو کورس کے خاکے، تدریس، اخلاقیات اور دیانت کی پالیسیاں، اسائنمنٹس، جائزے، ہفتہ بہ خاکے، بہترین طریقے اور مستقبل کے منصوبے دستاویز کرتا ہے۔"
-updated: "2026-12-16T20:49:36-05:00"
+updated: "2026-12-23T04:28:27-05:00"
 translation_of: "resources/teaching-ai"
-source_updated: "2026-12-16T10:58:00-05:00"
+source_updated: "2026-12-23T04:28:27-05:00"
 translation_note: "انگریزی صفحے کا خودکار ترجمہ، جو ابھی تک کسی مقامی بولنے والے کے ذریعے جانچا نہیں گیا۔"
 contributors: [editor]
 ai_assist:
@@ -52,17 +52,3 @@ ai_assist:
 ## نوٹس اور احتیاطیں
 
 مجموعہ ان کورسز کی دستاویز کرتا ہے جو آمنے سامنے، آن لائن اور مخلوط شکلوں میں انڈرگریجویٹ اور گریجویٹ سطحوں پر پڑھائے گئے، زیادہ تر امریکی اداروں میں۔ کورس کے ٹولز اور AI پالیسیاں جلد پرانی ہو جاتی ہیں، اس لیے قارئین کو جانچنا چاہیے کہ کوئی ٹول اب بھی موجود ہے اور کیا مقامی پالیسی بیان کردہ استعمال کی اجازت دیتی ہے۔ CC BY-NC لائسنس انسانی نسبت کے ساتھ غیر تجارتی مقاصد کے لیے دوبارہ استعمال اور ڈھالنے کی اجازت دیتا ہے۔
-
-## منسلک تصورات
-
-- [[ai-literacy]]
-- [[critical-ai-literacy]]
-- [[writing-education]]
-- [[teacher-education]]
-- [[higher-ed]]
-- [[curriculum-design]]
-- [[pedagogical-patterns]]
-- [[academic-integrity]]
-- [[generative-ai]]
-- [[assessment]]
-- [[professional-training]]

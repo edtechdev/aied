@@ -21,9 +21,9 @@ connected_resources: [pedagogical-promptbook, ai-infused-assignment-playbook]
 connected_concepts: [ai-literacy, critical-ai-literacy, writing-education, teacher-education, higher-ed, curriculum-design, pedagogical-patterns, academic-integrity, generative-ai, assessment, professional-training]
 title: "Преподавание ИИ: программы курсов, педагогика и лучшие практики в высшем образовании"
 summary: "Открытый сборник из 50 глав о вузовских курсах, где ИИ — главный предмет: программы, педагогика, этика и политики, задания, оценивание, планы по неделям, лучшие практики и планы развития в области ИИ-грамотности, письма, подготовки педагогов и дисциплинарной практики."
-updated: "2026-12-16T20:49:36-05:00"
+updated: "2026-12-23T04:28:27-05:00"
 translation_of: "resources/teaching-ai"
-source_updated: "2026-12-16T10:58:00-05:00"
+source_updated: "2026-12-23T04:28:27-05:00"
 translation_note: "Автоматический перевод данной английской страницы, не проверенный носителем языка."
 contributors: [editor]
 ai_assist:
@@ -52,17 +52,3 @@ ai_assist:
 ## Примечания и оговорки
 
 Сборник документирует курсы, преподаваемые в очном, онлайн- и смешанном формате на бакалаврском и магистерском уровнях, в основном в учреждениях США. Инструменты курсов и политики в отношении ИИ быстро устаревают, поэтому читателям следует проверить, существует ли ещё инструмент и разрешает ли местная политика описанное использование. Лицензия CC BY-NC позволяет повторное использование и адаптацию в некоммерческих целях с указанием авторства.
-
-## Связанные концепции
-
-- [[ai-literacy]]
-- [[critical-ai-literacy]]
-- [[writing-education]]
-- [[teacher-education]]
-- [[higher-ed]]
-- [[curriculum-design]]
-- [[pedagogical-patterns]]
-- [[academic-integrity]]
-- [[generative-ai]]
-- [[assessment]]
-- [[professional-training]]

@@ -1,7 +1,7 @@
 ---
 title: "LearnCard"
 created: "2026-12-13T14:50:00-05:00"
-updated: "2026-12-16T20:53:48-05:00"
+updated: "2026-12-23T04:28:27-05:00"
 type: resource
 summary: "Un portofel open-source, un SDK și o rețea pentru W3C Verifiable Credentials, cu un CLI și o abilitate de agent pentru emiterea de insigne, plus un conector MCP care îi permite lui Claude sau ChatGPT să citească credențialele unui cursant și să salveze rezumatele sesiunilor înapoi ca înregistrări verificabile."
 url: https://learncard.com/
@@ -19,7 +19,7 @@ level: [k 12, higher ed]
 confidence: high
 translation_of: resources/learncard
 translation_note: "Traducere automată a acestei pagini în limba engleză, încă neverificată de un vorbitor nativ."
-source_updated: "2026-12-16T03:20:22-05:00"
+source_updated: "2026-12-23T04:28:27-05:00"
 contributors: [editor]
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
@@ -56,9 +56,3 @@ Registratori, designeri de programe și echipe de [[edtech-platform|platformă]]
 Funcțiile orientate spre IA se bazează pe niveluri plătite de chat, iar conectorul citește un portofel doar dacă cursantul îi acordă acest drept. Emiterea în producție este o acțiune în lumea reală: documentația agentului spune că un send nu poate fi rechemat, iar seed-ul din `.env`-ul unui dosar este întreaga autoritate a emitentului, așa că regula CLI-ului de a începe cu staging nu este ceremonie. Insignele digitale au o istorie lungă de adoptare scăzută, iar un format standard rezolvă verificarea, nu dacă cineva verifică.
 
 Aceeași fundație administrează LearnCloud, ScoutPass (portofelul World Scouting, despre care spune că a emis peste 70,000 de insigne în prima săptămână), SuperSkills! cu LEGO Foundation, Metaversity, Skills Bridge și Internet of Education.
-
-## Concepte conexe
-
-- [[learner-identity]]
-- [[open-source]]
-- [[edtech-platform]]

@@ -19,9 +19,9 @@ connected_resources: [experience-ai, learning-design-wiki]
 connected_concepts: [ai-literacy, pedagogical-patterns, secondary-education, k-12, curriculum-design, scaffolding, metacognition, authentic-assessment, career-development-and-readiness, formative-assessment]
 title: "AI-Ready Learning Pathways"
 summary: "இது Digital Promise-இன் இலவச K-12 திட்டம்; மாணவர்–AI ஊடாட்டங்களைத் திட்டமிட எட்டு AI Interaction Routines-ஐயும், ஏற்கனவே உள்ள பாடங்களில் AI கல்வியறிவையும் தொழில்துறையுடன் பொருந்தும் சான்றுகளையும் செருகுவதற்கான ஆசிரியர் கருவித் தொகுப்பையும் ஒருங்கிணைக்கிறது."
-updated: "2026-12-16T20:49:36-05:00"
+updated: "2026-12-23T04:28:27-05:00"
 translation_of: "resources/ai-ready-learning-pathways"
-source_updated: "2026-12-16T08:25:18-05:00"
+source_updated: "2026-12-23T04:28:27-05:00"
 translation_note: "இந்தப் பக்கம் ஆங்கிலப் பக்கத்தின் இயந்திர மொழிபெயர்ப்பு; தாய்மொழி பேசுபவர்களால் இன்னும் சரிபார்க்கப்படவில்லை."
 contributors: [editor]
 ai_assist:
@@ -59,16 +59,3 @@ ai_assist:
 ## குறிப்புகளும் எச்சரிக்கைகளும்
 
 இத்திட்டம் கற்றல் விளைவுகளைப் பற்றிய ஆய்வை அறிக்கை செய்யவில்லை. வழக்கங்கள் வடிவமைப்புச் சாரக்கட்டுகள்; சான்றுகளின் நன்மைகள் மற்றும் தொழில் பாதைகள் பற்றிய கூற்றுகள் Digital Promise-இன் திட்டக் கட்டமைப்பே தவிர, தனித்த ஆய்வு முடிவுகள் அல்ல. ஒரு சான்று உள்ளூர் முதலாளிகளால் அங்கீகரிக்கப்படுகிறதா, பட்டப்படிப்புத் தேவைகளுக்குப் பொருந்துகிறதா என்பதைப் பள்ளிகள் சரிபார்க்க வேண்டும்; விற்பனையாளர் தளத்தை ஏற்கும் முன் தரவு மற்றும் தனியுரிமை விதிமுறைகளை மதிப்பாய்வு செய்ய வேண்டும். இத்திட்டம் தன் கருவிகளை இலவசம் என விவரிக்கிறது, ஆனால் திறந்த உரிமத்தைக் குறிப்பிடவில்லை; எனவே தொகுப்புக்கு அப்பாற்பட்ட மறுபயன்பாடு சரிபார்க்கப்பட வேண்டும்.
-
-## இணைக்கப்பட்ட கருத்துகள்
-
-- [[ai-literacy]]
-- [[pedagogical-patterns]]
-- [[secondary-education]]
-- [[k-12]]
-- [[curriculum-design]]
-- [[scaffolding]]
-- [[metacognition]]
-- [[authentic-assessment]]
-- [[career-development-and-readiness]]
-- [[formative-assessment]]

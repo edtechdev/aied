@@ -1,7 +1,7 @@
 ---
 title: "Meet2Learn"
 created: "2026-12-13T14:40:00-05:00"
-updated: "2026-12-13T14:40:00-05:00"
+updated: "2026-12-23T04:28:27-05:00"
 type: resource
 summary: "Taƙaitaccen bayani na kyauta cikin harshe mai sauƙi kan binciken AI a ilimi — taƙaitawa 2,618 a kan batutuwa 11 — tare da sashin tushe a kowace shafi da kallon haɗaɗɗen bincike a matakin raʼayi, ciki har da tsofaffin nazari da waɗanda ake biya waɗanda wannan ɗakin ilimi ba ya ɗauka."
 url: https://meet2learn.com/
@@ -16,7 +16,7 @@ level: [k 12, higher ed]
 confidence: high
 translation_of: resources/meet2learn
 translation_note: "Wannan shafi fassarar inji ne daga shafin Turanci, ba a duba shi da masu jin harshen ba tukuna."
-source_updated: "2026-12-16T14:34:11-05:00"
+source_updated: "2026-12-23T04:28:27-05:00"
 contributors: [editor]
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
@@ -50,9 +50,3 @@ Meet2Learn da shafukan AI Ed a edtechdev.github.io/aied suna kama da juna a girm
 ## Bayanai da gargadi
 
 Karatu ba ya buƙatar asusu, amma likes, sharhi, adanawa da digest ɗin suna buƙata. Ƙididdigar isa (karatu 802,000+) da ƙididdigar haɗawa na shafin ne.
-
-## Raʼayoyin da ke da alaƙa
-
-- [[interpreting-and-applying-aied-research]]
-- [[ai-literacy]]
-- [[critical-ai-literacy]]

@@ -1,7 +1,7 @@
 ---
 title: "SkillNet"
 created: "2026-12-04T10:43:15-05:00"
-updated: "2026-12-19T13:30:44-05:00"
+updated: "2026-12-23T04:28:27-05:00"
 type: resource
 summary: "開源、可自架的課程建構器，把一個主題或上傳的文件變成課節、練習、有來源依據的導師，以及用 OpenUI 即時生成的介面。"
 url: https://skillnet.es/
@@ -19,7 +19,7 @@ confidence: high
 connected_concepts: [adaptive-learning, generative-ai, personalized-learning, open-source]
 contributors: [editor]
 translation_of: resources/skillnet
-source_updated: "2026-12-16T14:34:11-05:00"
+source_updated: "2026-12-23T04:28:27-05:00"
 translation_note: "此頁面為英文頁面的機器翻譯，尚未經母語者審閱。"
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1214
@@ -47,10 +47,3 @@ ai_assist:
 ## 備註與提醒
 
 自架就是取用模式：軟體免費，但模型推論要你自己付費，透過相容 OpenAI 的提供者或本機模型。OpenUI 處在 0.2.x 的 API 上，其自身的整合方都預期它會被破壞，這也是 SkillNet 固定確切版本並保留漂移測試的原因。反應層被關掉，是對[[personalized-learning|個人化]]的真實限制：系統能改變學習者看到哪一個介面，卻不能讓他們透過介面行動並把結果回饋回去。網站自己的說法是，把互動經驗生成得好仍然昂貴而緩慢，最早的例子是示範，而不是一種普遍能力。
-
-## 相關概念
-
-- [[generative-ai|生成式 AI]]
-- [[adaptive-learning|適性學習]]
-- [[personalized-learning|個人化學習]]
-- [[open-source|開源]]

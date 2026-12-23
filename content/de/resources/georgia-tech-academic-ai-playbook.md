@@ -21,9 +21,9 @@ connected_resources: [teaching-ai, pedagogical-promptbook, ai-infused-assignment
 connected_concepts: [ai-literacy, critical-ai-literacy, learning-design, curriculum-design, process-oriented-assessment, assessment, authentic-assessment, academic-integrity, ai-detection, ai-use-disclosure, framing-ai-use-for-students, educational-policy-ai, educational-development, intelligent-tutoring, generative-ai, llm, agentic-ai, student-ai-interaction, privacy, scaffolding, metacognition, feedback, higher-ed]
 title: "GT Academic AI Playbook"
 summary: "Eine frei zugängliche Sammlung von 67 Kursinitiativen des Georgia Tech, die dokumentiert, wie Lehrende KI nutzten, über KI lehrten und ihre Lehre als Reaktion auf KI neu gestalteten, gefolgt von 20 verdichteten Lektionen zu vier Themen."
-updated: "2026-12-16T20:43:54-05:00"
+updated: "2026-12-23T04:28:27-05:00"
 translation_of: "resources/georgia-tech-academic-ai-playbook"
-source_updated: "2026-12-16T14:34:11-05:00"
+source_updated: "2026-12-23T04:28:27-05:00"
 translation_note: "Dies ist eine automatische Übersetzung der englischen Seite; sie wurde noch nicht von einer muttersprachlichen Person geprüft."
 contributors: [editor]
 ai_assist:
@@ -52,29 +52,3 @@ Für Assessment und Richtlinien empfehlen die Lektionen Belege aus dem Prozess s
 Lehrende können das Playbook nach Fach oder Kurskontext durchsuchen, um ein nahes Beispiel zu finden, bevor sie ihre eigene Version gestalten, und die drei Abschnittsbezeichnungen machen leicht sichtbar, ob es in einem Play um die Nutzung von KI, das Lehren über KI oder die Reaktion auf die Präsenz von KI geht. Die Kapitel modellieren konkrete [[learning-design|Lerndesign]]-Entscheidungen für [[ai-literacy|KI-Kompetenz]] und [[process-oriented-assessment|prozessorientiertes Assessment]], und das Lektionskapitel ist eine kompakte Einführung für Lehrentwickler und Fachbereichsleitungen.
 
 Die Sammlung ist beschreibende Praxisberichterstattung einer einzelnen Institution, ausgewählt über einen internen Aufruf zur Einreichung (139 ursprüngliche Einreichungen plus 38 spätere Vorschläge), keine Reihe kontrollierter Ergebnistudien. Die Ergebnisse sind überwiegend Berichte der Lehrenden selbst, werkzeugspezifische Details werden altern, und die verdichteten Lektionen sind die Interpretation der Herausgeber eines selbst ausgewählten Sets von Unterrichtsbeispielen.
-
-## Verbundene Konzepte
-
-- [[ai-literacy]]
-- [[critical-ai-literacy]]
-- [[learning-design]]
-- [[curriculum-design]]
-- [[process-oriented-assessment]]
-- [[assessment]]
-- [[authentic-assessment]]
-- [[academic-integrity]]
-- [[ai-detection]]
-- [[ai-use-disclosure]]
-- [[framing-ai-use-for-students]]
-- [[educational-policy-ai]]
-- [[educational-development]]
-- [[intelligent-tutoring]]
-- [[generative-ai]]
-- [[llm]]
-- [[agentic-ai]]
-- [[student-ai-interaction]]
-- [[privacy]]
-- [[scaffolding]]
-- [[metacognition]]
-- [[feedback]]
-- [[higher-ed]]

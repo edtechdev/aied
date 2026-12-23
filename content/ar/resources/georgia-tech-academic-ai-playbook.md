@@ -21,9 +21,9 @@ connected_resources: [teaching-ai, pedagogical-promptbook, ai-infused-assignment
 connected_concepts: [ai-literacy, critical-ai-literacy, learning-design, curriculum-design, process-oriented-assessment, assessment, authentic-assessment, academic-integrity, ai-detection, ai-use-disclosure, framing-ai-use-for-students, educational-policy-ai, educational-development, intelligent-tutoring, generative-ai, llm, agentic-ai, student-ai-interaction, privacy, scaffolding, metacognition, feedback, higher-ed]
 title: "دليل GT الأكاديمي للذكاء الاصطناعي"
 summary: "مجموعة مفتوحة الوصول من 67 مبادرة مقررية في Georgia Tech توثّق كيف استخدم المدرّسون الذكاء الاصطناعي وعلّموا عنه وأعادوا تصميم التدريس استجابةً له، تتبعها 20 درسًا مستخلصًا في أربعة محاور."
-updated: "2026-12-16T20:43:54-05:00"
+updated: "2026-12-23T04:28:27-05:00"
 translation_of: "resources/georgia-tech-academic-ai-playbook"
-source_updated: "2026-12-16T14:34:11-05:00"
+source_updated: "2026-12-23T04:28:27-05:00"
 translation_note: "ترجمة آلية للصفحة الإنجليزية، لم يراجعها بعد متحدث أصلي."
 contributors: [editor]
 ai_assist:
@@ -52,29 +52,3 @@ ai_assist:
 يستطيع المدرّسون البحث في الدليل بحسب التخصص أو سياق المقرر للعثور على مثال قريب قبل تصميم نسختهم، وتجعل تسميات الأقسام الثلاثة من السهل معرفة ما إذا كانت المسرحية عن استخدام الذكاء الاصطناعي، أو التعليم عن الذكاء الاصطناعي، أو الاستجابة لحضوره. وتُنمذج الفصول اختيارات ملموسة في [[learning-design|تصميم المقرر]] لـ[[ai-literacy|محو أمية الذكاء الاصطناعي]] و[[process-oriented-assessment|التقييم الموجّه نحو العملية]]، وفصل الدروس إحاطة موجزة لمطوّري هيئة التدريس وقادة الأقسام.
 
 المجموعة تقارير ممارسين وصفية من مؤسسة واحدة، اختيرت عبر دعوة داخلية للتقديمات (139 تقديمًا أوليًا زائد 38 مقترحًا لاحقًا)، وليست مجموعة دراسات نتائج مضبوطة. والنتائج في معظمها روايات المدرّسين أنفسهم، وستتقادم التفاصيل المرتبطة بالأدوات، والدروس المستخلصة هي تفسير المحرّرين لمجموعة مختارة ذاتيًا من أمثلة صفية.
-
-## المفاهيم المرتبطة
-
-- [[ai-literacy]]
-- [[critical-ai-literacy]]
-- [[learning-design]]
-- [[curriculum-design]]
-- [[process-oriented-assessment]]
-- [[assessment]]
-- [[authentic-assessment]]
-- [[academic-integrity]]
-- [[ai-detection]]
-- [[ai-use-disclosure]]
-- [[framing-ai-use-for-students]]
-- [[educational-policy-ai]]
-- [[educational-development]]
-- [[intelligent-tutoring]]
-- [[generative-ai]]
-- [[llm]]
-- [[agentic-ai]]
-- [[student-ai-interaction]]
-- [[privacy]]
-- [[scaffolding]]
-- [[metacognition]]
-- [[feedback]]
-- [[higher-ed]]

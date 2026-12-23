@@ -16,9 +16,9 @@ audience: [instructors, instructional designers, educational technology develope
 level: [higher ed]
 connected_concepts: [adaptive-learning, knowledge-graph, assessment, personalized-learning, learning-analytics, curriculum-design, intelligent-tutoring]
 created: "2026-11-28T18:30:00-05:00"
-updated: "2026-12-09T22:45:00-05:00"
+updated: "2026-12-23T04:28:27-05:00"
 translation_of: resources/knowledge-spaces
-source_updated: "2026-12-16T03:20:22-05:00"
+source_updated: "2026-12-23T04:28:27-05:00"
 translation_note: "यह अंग्रेज़ी पेज का ऑटोमैटिक अनुवाद है और इसकी अभी तक किसी मूल भाषी ने समीक्षा नहीं की है।"
 contributors: [editor]
 ai_assist:
@@ -43,7 +43,3 @@ ai_assist:
 ## टिप्पणियाँ और चेतावनियाँ
 
 रिपॉज़िटरी MIT-लाइसेंस प्राप्त और क्लोन करने के लिए मुफ़्त है, पर यह स्वतंत्र औज़ार नहीं है: इसे Claude Code CLI और Python 3.9 या उससे नया चाहिए, और कौशलों का उपयोग Anthropic मॉडल उपयोग खर्च करता है, इसलिए सॉफ़्टवेयर मुफ़्त है पर अनुमान नहीं। पूर्वापेक्षाएँ प्रस्तावित करते समय Claude डोमेन विशेषज्ञ की भूमिका निभाता है, और सत्यापन कौशल आंतरिक गणितीय व शैक्षिक गुणों की जाँच करता है, यह नहीं कि वे संबंध किसी विशेष पाठ्यक्रम के लिए सही हैं; शिक्षक को फिर भी ग्राफ़ की समीक्षा करनी होती है। परियोजना नई है — तीन कमिट, कोई रिलीज़ नहीं, और 27 नवंबर 2026 को जाँच पर 35 स्टार व 5 फ़ोर्क — और इसके स्वयं के योगदान-नोट्स वास्तविक छात्र डेटा पर अनुभवजन्य सत्यापन और LMS एकीकरण को शेष काम के रूप में सूचीबद्ध करते हैं।
-
-## संबंधित अवधारणाएँ
-
-[[adaptive-learning|अनुकूली अधिगम]], [[knowledge-graph|ज्ञान ग्राफ़]], [[assessment|मूल्यांकन]], [[personalized-learning|व्यक्तिगत शिक्षा]], [[learning-analytics|लर्निंग एनालिटिक्स]], [[curriculum-design|पाठ्यचर्या डिज़ाइन]], [[intelligent-tutoring|इंटेलिजेंट ट्यूटरिंग]]

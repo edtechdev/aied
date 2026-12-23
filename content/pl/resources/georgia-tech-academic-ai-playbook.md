@@ -21,9 +21,9 @@ connected_resources: [teaching-ai, pedagogical-promptbook, ai-infused-assignment
 connected_concepts: [ai-literacy, critical-ai-literacy, learning-design, curriculum-design, process-oriented-assessment, assessment, authentic-assessment, academic-integrity, ai-detection, ai-use-disclosure, framing-ai-use-for-students, educational-policy-ai, educational-development, intelligent-tutoring, generative-ai, llm, agentic-ai, student-ai-interaction, privacy, scaffolding, metacognition, feedback, higher-ed]
 title: "GT Academic AI Playbook"
 summary: "Wydany w otwartym dostępie zbiór 67 inicjatyw kursów Georgia Tech, dokumentujący, jak wykładowcy korzystali z AI, uczyli o AI i przeprojektowywali nauczanie w odpowiedzi na AI, uzupełniony 20 syntetycznymi wnioskami w czterech tematach."
-updated: "2026-12-16T20:49:36-05:00"
+updated: "2026-12-23T04:28:27-05:00"
 translation_of: "resources/georgia-tech-academic-ai-playbook"
-source_updated: "2026-12-16T14:34:11-05:00"
+source_updated: "2026-12-23T04:28:27-05:00"
 translation_note: "Tłumaczenie automatyczne tej strony z języka angielskiego, jeszcze nie sprawdzone przez rodzimego użytkownika języka."
 contributors: [editor]
 ai_assist:
@@ -52,29 +52,3 @@ W zakresie oceniania i polityki wnioski zalecają dowody z procesu, a nie tylko 
 Wykładowcy mogą przeszukać playbook według dyscypliny lub kontekstu kursu, aby znaleźć bliski przykład przed zaprojektowaniem własnej wersji, a trzy etykiety sekcji pozwalają łatwo zobaczyć, czy „zagranie” dotyczy korzystania z AI, nauczania o AI czy reagowania na obecność AI. Rozdziały pokazują konkretne wybory [[learning-design|projektowania kursu]] na rzecz [[ai-literacy|kompetencji w zakresie AI]] i [[process-oriented-assessment|oceniania procesowego]], a rozdział z wnioskami jest zwięzłym briefingiem dla trenerów kadry i liderów katedr.
 
 Zbiór to opisowa relacja praktyków z jednej instytucji, wyłoniona w wewnętrznym naborze (139 pierwszych zgłoszeń plus 38 późniejszych propozycji), a nie zestaw kontrolowanych badań efektów. Wyniki to głównie relacje samych wykładowców, szczegóły dotyczące narzędzi się zestarzeją, a syntetyczne wnioski są interpretacją redaktorów samodzielnie wybranego zestawu przykładów z sali wykładowej.
-
-## Powiązane pojęcia
-
-- [[ai-literacy]]
-- [[critical-ai-literacy]]
-- [[learning-design]]
-- [[curriculum-design]]
-- [[process-oriented-assessment]]
-- [[assessment]]
-- [[authentic-assessment]]
-- [[academic-integrity]]
-- [[ai-detection]]
-- [[ai-use-disclosure]]
-- [[framing-ai-use-for-students]]
-- [[educational-policy-ai]]
-- [[educational-development]]
-- [[intelligent-tutoring]]
-- [[generative-ai]]
-- [[llm]]
-- [[agentic-ai]]
-- [[student-ai-interaction]]
-- [[privacy]]
-- [[scaffolding]]
-- [[metacognition]]
-- [[feedback]]
-- [[higher-ed]]

@@ -1,9 +1,9 @@
 ---
 title: "SkillNet"
 created: "2026-12-04T10:43:15-05:00"
-updated: "2026-12-04T10:43:15-05:00"
+updated: "2026-12-23T04:28:27-05:00"
 translation_of: resources/skillnet
-source_updated: "2026-12-16T14:34:11-05:00"
+source_updated: "2026-12-23T04:28:27-05:00"
 translation_note: "Tämän englanninkielisen sivun automaattinen konekäännös, jota ei ole vielä tarkastanut äidinkielinen puhuja."
 type: resource
 summary: "Itsenäisesti ylläpidettävä avoimen lähdekoodin kurssinrakentaja, joka muuttaa aiheen tai ladatut asiakirjat tunneiksi, harjoituksiksi, lähteisiin nojaavaksi ohjaajaksi ja OpenUI:lla lennossa tuotetuiksi käyttöliittymiksi."
@@ -43,10 +43,3 @@ Erottava osa on käyttöliittymä. SkillNet koostaa jokaisen oppimiskokemuksen [
 ## Huomioita ja varauksia
 
 Itse ylläpitäminen on käyttömalli: ohjelmisto on ilmainen, mutta mallin päättely on sinun maksettavasi, OpenAI-yhteensopivan tarjoajan tai paikallisen mallin kautta. OpenUI on 0.2.x-rajapinnassa, jonka sen omat integraattorit odottavat rikkoutuvan, minkä vuoksi SkillNet kiinnittää tarkat versiot ja pitää ajautumistestin. Reaktiivisen kerroksen poissaolo on todellinen raja [[personalized-learning|personoinnille]]: järjestelmä voi muuttaa, minkä käyttöliittymän oppija näkee, mutta ei antaa hänen toimia sen kautta ja syöttää sitä takaisin. Sivuston oma muotoilu on, että hyvien vuorovaikutteisten kokemusten tuottaminen on yhä kallista ja hidasta, ja että varhaisimmat esimerkit ovat esittelyjä eivätkä yleinen kyvykkyys.
-
-## Liittyvät käsitteet
-
-- [[generative-ai|Generatiivinen tekoäly]]
-- [[adaptive-learning|Mukautuva oppiminen]]
-- [[personalized-learning|Personoitu oppiminen]]
-- [[open-source|Avoin lähdekoodi]]

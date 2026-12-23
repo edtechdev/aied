@@ -16,9 +16,9 @@ audience: [instructors, instructional designers, educational technology develope
 level: [higher ed]
 connected_concepts: [adaptive-learning, knowledge-graph, assessment, personalized-learning, learning-analytics, curriculum-design, intelligent-tutoring]
 created: "2026-11-28T18:30:00-05:00"
-updated: "2026-12-09T22:45:00-05:00"
+updated: "2026-12-23T04:28:27-05:00"
 translation_of: resources/knowledge-spaces
-source_updated: "2026-12-16T03:20:22-05:00"
+source_updated: "2026-12-23T04:28:27-05:00"
 translation_note: "Bu İngilizce sayfanın bir ana dili konuşanı tarafından gözden geçirilmemiş otomatik çevirisidir."
 contributors: [editor]
 ai_assist:
@@ -43,7 +43,3 @@ Becerileri dört aşama düzenler. Alan analizi öğeleri çıkarır ve öğrenm
 ## Notlar ve uyarılar
 
 Depo MIT lisanslı ve klonlaması ücretsiz, ama tek başına bir araç değil: Claude Code CLI ile Python 3.9 veya üstünü gerektiriyor ve becerileri kullanmak Anthropic model kullanımı tüketiyor, yani yazılım ücretsizken çıkarım ücretsiz değil. Önkoşul önerirken Claude alan uzmanı olarak davranıyor ve doğrulama becerisi iç matematiksel ve eğitsel özellikleri denetliyor, bu ilişkilerin belirli bir müfredat için doğru olup olmadığını değil; grafiği yine de bir öğretim elemanının gözden geçirmesi gerekiyor. Proje genç — üç commit, sürüm yok ve 27 Kasım 2026'da kontrol edildiğinde 35 yıldız ile 5 fork — ve kendi katkı notları, gerçek öğrenci verileriyle ampirik doğrulamayı ve LMS entegrasyonunu henüz yapılacak işler olarak listeliyor.
-
-## Bağlı kavramlar
-
-[[adaptive-learning|Uyarlanabilir öğrenme]], [[knowledge-graph|bilgi grafiği]], [[assessment|değerlendirme]], [[personalized-learning|kişiselleştirilmiş öğrenme]], [[learning-analytics|öğrenme analitiği]], [[curriculum-design|müfredat tasarımı]], [[intelligent-tutoring|akıllı özel öğretim]]

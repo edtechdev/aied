@@ -1,7 +1,7 @@
 ---
 title: "EmbedMy Lesson"
 created: "2026-12-13T14:40:00-05:00"
-updated: "2026-12-13T14:40:00-05:00"
+updated: "2026-12-23T04:28:27-05:00"
 type: resource
 summary: "Aplikasi dan konektor sumber terbuka untuk ChatGPT, Claude dan Grok yang mengubah pelajaran yang dideskripsikan menjadi aktivitas H5P yang dapat dimainkan — salah satu dari 55 jenis konten — di dalam balasan obrolan, dan mengembalikan berkas .h5p untuk Moodle atau WordPress."
 url: https://embed-my.org/
@@ -20,7 +20,7 @@ level: [k 12, higher ed]
 confidence: high
 translation_of: resources/embed-my-lesson
 translation_note: "Terjemahan mesin otomatis halaman berbahasa Inggris ini, yang belum ditinjau oleh penutur asli."
-source_updated: "2026-12-13T09:17:40-05:00"
+source_updated: "2026-12-23T04:28:27-05:00"
 contributors: [editor]
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
@@ -51,10 +51,3 @@ Pengajar dan perancang pembelajaran yang menginginkan interaktivitas bergaya H5P
 ## Catatan dan peringatan
 
 Ini gratis, berlisensi MIT dan tidak perlu akun; situsnya menyatakan berkas tetap di perangkat dan server tidak menyimpan apa pun, dengan perincian di halaman privasinya. Klaim efisiensinya — bahwa sekitar 70% aktivitas ditulis oleh pembangunan di peramban, 1,730 token dibandingkan 5,680 untuk pelajaran yang sama jika diminta langsung — adalah pengukuran proyek itu sendiri atas keluaran [[llm|model]], berguna sebagai arah, bukan sebagai tolok ukur. Pertanyaan yang dihasilkan adalah milik obrolan, jadi setiap aktivitas perlu diperiksa sebelum pembelajar menemuinya. Paketnya dibangun dengan pustaka H5P terkini dan memerlukan Moodle 4.5.11, 5.0.7, 5.1.4 atau lebih baru, atau plugin H5P WordPress 1.17 atau lebih baru. Situs ini tidak berafiliasi dengan H5P Group.
-
-## Konsep terkait
-
-- [[formative-assessment]]
-- [[learning-design]]
-- [[generative-ai]]
-- [[llm]]

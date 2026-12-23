@@ -19,9 +19,9 @@ connected_resources: [experience-ai, learning-design-wiki]
 connected_concepts: [ai-literacy, pedagogical-patterns, secondary-education, k-12, curriculum-design, scaffolding, metacognition, authentic-assessment, career-development-and-readiness, formative-assessment]
 title: "Læringsforløb klar til AI"
 summary: "Digital Promises gratis K-12-program, der parrer otte AI Interaction Routines til planlægning af elev-AI-interaktioner med et værktøjssæt til undervisere om at indlejre AI-læsefærdigheder og branchetilpassede certifikater i eksisterende kurser."
-updated: "2026-12-16T20:43:54-05:00"
+updated: "2026-12-23T04:28:27-05:00"
 translation_of: "resources/ai-ready-learning-pathways"
-source_updated: "2026-12-16T08:25:18-05:00"
+source_updated: "2026-12-23T04:28:27-05:00"
 translation_note: "Automatisk maskinoversættelse af denne engelske side, der endnu ikke er blevet gennemgået af en modersmålstalere."
 contributors: [editor]
 ai_assist:
@@ -59,16 +59,3 @@ K-12-lærere, undervisningscoaches og læseplansledere, der ønsker et gentageli
 ## Noter og forbehold
 
 Programmet rapporterer ikke en undersøgelse af læringsresultater. Rutinerne er designstøtter, og påstande om certifikatfordele og karriereveje er Digital Promises programramme snarere end uafhængige fund. Skoler bør verificere, at et certifikat anerkendes af lokale arbejdsgivere og passer til eksamenskrav, og gennemgå databetingelser og privatlivsvilkår, før de tager en leverandørplatform i brug. Programmet beskriver sine værktøjer som gratis, men angiver ingen åben licens, så genbrug ud over værktøjssættet bør undersøges.
-
-## Relaterede begreber
-
-- [[ai-literacy]]
-- [[pedagogical-patterns]]
-- [[secondary-education]]
-- [[k-12]]
-- [[curriculum-design]]
-- [[scaffolding]]
-- [[metacognition]]
-- [[authentic-assessment]]
-- [[career-development-and-readiness]]
-- [[formative-assessment]]

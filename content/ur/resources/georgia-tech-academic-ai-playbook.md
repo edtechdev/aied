@@ -21,9 +21,9 @@ connected_resources: [teaching-ai, pedagogical-promptbook, ai-infused-assignment
 connected_concepts: [ai-literacy, critical-ai-literacy, learning-design, curriculum-design, process-oriented-assessment, assessment, authentic-assessment, academic-integrity, ai-detection, ai-use-disclosure, framing-ai-use-for-students, educational-policy-ai, educational-development, intelligent-tutoring, generative-ai, llm, agentic-ai, student-ai-interaction, privacy, scaffolding, metacognition, feedback, higher-ed]
 title: "GT تعلیمی AI پلے بک"
 summary: "Georgia Tech کے 67 کورس اقدامات کا اوپن ایکسیس مجموعہ جو دستاویز کرتا ہے کہ اساتذہ نے AI کیسے استعمال کیا، AI کے بارے میں کیسے پڑھایا، اور AI کے جواب میں تدریس کیسے ڈیزائن کی، اور چار موضوعات میں 20 ترکیب شدہ اسباق۔"
-updated: "2026-12-16T20:49:36-05:00"
+updated: "2026-12-23T04:28:27-05:00"
 translation_of: "resources/georgia-tech-academic-ai-playbook"
-source_updated: "2026-12-16T14:34:11-05:00"
+source_updated: "2026-12-23T04:28:27-05:00"
 translation_note: "انگریزی صفحے کا خودکار ترجمہ، جو ابھی تک کسی مقامی بولنے والے کے ذریعے جانچا نہیں گیا۔"
 contributors: [editor]
 ai_assist:
@@ -52,29 +52,3 @@ ai_assist:
 اساتذہ اپنا ورژن ڈیزائن کرنے سے پہلے قریبی مثال تلاش کرنے کے لیے پلے بک کو شعبے یا کورس کے سیاق سے تلاش کر سکتے ہیں، اور تین حصوں کے لیبل یہ دیکھنا آسان بناتے ہیں کہ کوئی پلے AI کے استعمال، AI کے بارے میں تعلیم، یا AI کی موجودگی پر ردعمل کے بارے میں ہے۔ ابواب [[learning-design|کورس ڈیزائن]] کے ٹھوس انتخاب اور [[ai-literacy|AI خواندگی]] و [[process-oriented-assessment|عمل پر مبنی جائزے]] کے نمونے پیش کرتے ہیں، اور اسباق کا باب فیکلٹی ڈویلپرز اور شعبہ جاتی رہنماؤں کے لیے ایک مختصر بریفنگ ہے۔
 
 یہ مجموعہ ایک ہی ادارے سے تعلق رکھنے والی وضاحتی عملی رپورٹنگ ہے، جو اندرونی فراخوان کے ذریعے منتخب کی گئی (139 ابتدائی درخواستیں جمع 38 بعد کی تجاویز)، نہ کہ کنٹرول شدہ نتائجی مطالعات کا مجموعہ۔ نتائج زیادہ تر خود اساتذہ کے بیانات ہیں، ٹول سے جڑی تفصیلات پرانی ہو جائیں گی، اور ترکیب شدہ اسباق خود منتخب کلاس روم مثالوں کی مدیران کی تشریح ہیں۔
-
-## منسلک تصورات
-
-- [[ai-literacy]]
-- [[critical-ai-literacy]]
-- [[learning-design]]
-- [[curriculum-design]]
-- [[process-oriented-assessment]]
-- [[assessment]]
-- [[authentic-assessment]]
-- [[academic-integrity]]
-- [[ai-detection]]
-- [[ai-use-disclosure]]
-- [[framing-ai-use-for-students]]
-- [[educational-policy-ai]]
-- [[educational-development]]
-- [[intelligent-tutoring]]
-- [[generative-ai]]
-- [[llm]]
-- [[agentic-ai]]
-- [[student-ai-interaction]]
-- [[privacy]]
-- [[scaffolding]]
-- [[metacognition]]
-- [[feedback]]
-- [[higher-ed]]

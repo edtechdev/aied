@@ -1,7 +1,7 @@
 ---
 title: "Meet2Learn"
 created: "2026-12-13T14:40:00-05:00"
-updated: "2026-12-13T14:40:00-05:00"
+updated: "2026-12-23T04:28:27-05:00"
 type: resource
 summary: "Ingyenes, közérthető összefoglaló az MI oktatási kutatásairól — 2,618 összefoglaló 11 témában — minden oldalon forrásblokkal és fogalmi szintű szintézisnézettel, köztük régebbi és fizetőfal mögötti tanulmányokkal, amelyeket ez a tudásbázis nem tartalmaz."
 url: https://meet2learn.com/
@@ -16,7 +16,7 @@ level: [k 12, higher ed]
 confidence: high
 translation_of: resources/meet2learn
 translation_note: "Ennek az angol oldalnak a gépi fordítása, amelyet még nem ellenőrzött anyanyelvi beszélő."
-source_updated: "2026-12-16T14:34:11-05:00"
+source_updated: "2026-12-23T04:28:27-05:00"
 contributors: [editor]
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
@@ -50,9 +50,3 @@ A Meet2Learn és az edtechdev.github.io/aied AI Ed-oldalai hasonló méretűek �
 ## Megjegyzések és fenntartások
 
 Az olvasás nem kér fiókot, a lájkok, a hozzászólások, a mentések és az összefoglaló viszont igen. Az elérési számok (802,000+ olvasás) és a szintézis számai az oldal sajátjai.
-
-## Kapcsolódó fogalmak
-
-- [[interpreting-and-applying-aied-research]]
-- [[ai-literacy]]
-- [[critical-ai-literacy]]

@@ -17,9 +17,9 @@ audience: [researchers, educational technology developers, instructional designe
 level: [middle school]
 connected_concepts: [intelligent-tutoring, llm, agentic-ai, knowledge-tracing, assessment, explainable-ai]
 created: "2026-11-28T18:30:00-05:00"
-updated: "2026-12-09T22:45:00-05:00"
+updated: "2026-12-23T04:28:27-05:00"
 translation_of: resources/es-llms-toolkit
-source_updated: "2026-12-16T14:34:11-05:00"
+source_updated: "2026-12-23T04:28:27-05:00"
 translation_note: "英語ページの自動翻訳です。母語話者による確認はまだ行われていません。"
 contributors: [editor]
 ai_assist:
@@ -44,7 +44,3 @@ ai_assist:
 ## 注記と注意点
 
 このツールキットは研究用のプロトタイプであり、LMS 統合でもホスト型の個別指導サービスでもありません。実行には Python が必要で、LLM の判定器と描画にはプロバイダの API キーが必要です。MIT ライセンスが対象とするのはコードであり、モデル利用ではありません。サンドボックスと評価データは著者自身による公開物で、このリポジトリにはタグ付きのリリースがなく、2026-11-27 に確認した時点でスターは 2 件でした。そのため、維持された製品ではなく初期の再現パッケージとして扱ってください。ベンチマークとルーブリックはこの論文の教育的ルールを符号化しており、別のチューターを評価するためにそれを使うことは、それらのルールが正しい基準であると仮定することになります。まさにそこが、別の評価で検証すべき問いです。
-
-## 関連する概念
-
-[[intelligent-tutoring|知的個別指導]]、[[llm|大規模言語モデル（LLM）]]、[[agentic-ai|エージェンティックAI]]、[[knowledge-tracing|知識追跡]]、[[assessment|評価]]、[[explainable-ai|説明可能AI]]

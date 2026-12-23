@@ -1,7 +1,7 @@
 ---
 title: "Meet2Learn"
 created: "2026-12-13T14:30:00-05:00"
-updated: "2026-12-13T14:30:00-05:00"
+updated: "2026-12-23T04:28:27-05:00"
 type: resource
 summary: "ነፃ፣ በቀላል ቋንቋ የተጻፈ የAI-በትምህርት ምርምር ማጠቃለያ — በ11 ርዕሶች 2,618 ማጠቃለያዎች — በእያንዳንዱ ገጽ ላይ የምንጭ ብሎክና በፅንሰ-ሐሳብ ደረጃ የተቀናጀ እይታ፣ ይህ የእውቀት መሠረት የማይይዛቸውን የቆዩና በክፍያ የሚገኙ ጥናቶችን ጨምሮ።"
 url: https://meet2learn.com/
@@ -16,7 +16,7 @@ level: [k 12, higher ed]
 confidence: high
 translation_of: resources/meet2learn
 translation_note: "ይህ ገጽ ከእንግሊዝኛው ገጽ በማሽን የተተረጎመ ነው፤ በአፍ መፍቻ ተናጋሪዎች እስካሁን አልተገመገመም።"
-source_updated: "2026-12-16T14:34:11-05:00"
+source_updated: "2026-12-23T04:28:27-05:00"
 contributors: [editor]
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
@@ -50,9 +50,3 @@ Meet2Learn እና በedtechdev.github.io/aied ላይ ያሉት የAI Ed ገጾ�
 ## ማስታወሻዎችና ጥንቃቄዎች
 
 ለማንበብ አካውንት አያስፈልግም፤ ግን መውደዶች፣ አስተያየቶች፣ ማስቀመጦችና ማጠቃለያው ያስፈልጋሉ። የተደራሽነት ቁጥሮች (802,000+ ንባቦች) እና የውህደት ቆጠራዎች የጣቢያው የራሱ ናቸው።
-
-## የተያያዙ ፅንሰ-ሐሳቦች
-
-- [[interpreting-and-applying-aied-research]]
-- [[ai-literacy]]
-- [[critical-ai-literacy]]

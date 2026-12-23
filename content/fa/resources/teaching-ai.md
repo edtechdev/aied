@@ -21,9 +21,9 @@ connected_resources: [pedagogical-promptbook, ai-infused-assignment-playbook]
 connected_concepts: [ai-literacy, critical-ai-literacy, writing-education, teacher-education, higher-ed, curriculum-design, pedagogical-patterns, academic-integrity, generative-ai, assessment, professional-training]
 title: "آموزش AI: برنامه‌های درسی، پداگوژی و بهترین شیوه‌ها در آموزش عالی (Teaching AI: Syllabi, Pedagogy, and Best Practices in Higher Education)"
 summary: "مجموعه‌ای ویراسته و دسترسی‌آزاد از 50 فصل دورهٔ AI در آموزش عالی که برنامه‌های درسی، پداگوژی، سیاست‌های اخلاق و یکپارچگی، تکالیف، سنجش، طرح‌های هفته‌به‌هفته، بهترین شیوه‌ها و برنامه‌های آینده را در سواد AI، نوشتار، تربیت معلم و عمل رشته‌ای مستند می‌کند."
-updated: "2026-12-16T20:43:54-05:00"
+updated: "2026-12-23T04:28:27-05:00"
 translation_of: "resources/teaching-ai"
-source_updated: "2026-12-16T10:58:00-05:00"
+source_updated: "2026-12-23T04:28:27-05:00"
 translation_note: "این ترجمه به‌صورت ماشینی از صفحهٔ انگلیسی تهیه شده و هنوز توسط گویشور بومی بازبینی نشده است."
 contributors: [editor]
 ai_assist:
@@ -52,17 +52,3 @@ ai_assist:
 ## نکته‌ها و هشدارها
 
 این مجموعه دوره‌هایی را مستند می‌کند که در قالب‌های حضوری، برخط و ترکیبی در سطح‌های کارشناسی و تحصیلات تکمیلی، بیشتر در نهادهای ایالات متحده تدریس شده‌اند. ابزارهای دوره و سیاست‌های AI زود کهنه می‌شوند، پس خوانندگان باید بررسی کنند آیا ابزاری هنوز وجود دارد و آیا سیاست محلی استفادهٔ توصیف‌شده را مجاز می‌داند. مجوز CC BY-NC استفادهٔ دوباره و انطباق را برای مقاصد غیرتجاری با انتساب مجاز می‌کند.
-
-## مفاهیم مرتبط
-
-- [[ai-literacy]]
-- [[critical-ai-literacy]]
-- [[writing-education]]
-- [[teacher-education]]
-- [[higher-ed]]
-- [[curriculum-design]]
-- [[pedagogical-patterns]]
-- [[academic-integrity]]
-- [[generative-ai]]
-- [[assessment]]
-- [[professional-training]]

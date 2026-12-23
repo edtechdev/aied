@@ -17,9 +17,9 @@ audience: [researchers, educational technology developers, instructional designe
 level: [middle school]
 connected_concepts: [intelligent-tutoring, llm, agentic-ai, knowledge-tracing, assessment, explainable-ai]
 created: "2026-11-28T18:30:00-05:00"
-updated: "2026-12-09T22:45:00-05:00"
+updated: "2026-12-23T04:28:27-05:00"
 translation_of: resources/es-llms-toolkit
-source_updated: "2026-12-16T14:34:11-05:00"
+source_updated: "2026-12-23T04:28:27-05:00"
 translation_note: "Automatický strojový preklad tejto anglickej stránky, ktorý ešte nebol skontrolovaný rodeným hovorcom."
 contributors: [editor]
 ai_assist:
@@ -44,7 +44,3 @@ Výskumníci, ktorí chcú reprodukovať alebo spochybniť porovnania z článku
 ## Poznámky a upozornenia
 
 Sada nástrojov je výskumný prototyp, nie integrácia s LMS ani hostovaná doučovacia služba. Na spustenie potrebuje Python a pre sudcu LLM a vykresľovač kľúče API poskytovateľa; licencia MIT pokrýva kód, nie používanie modelov. Sandbox a hodnotiace dáta sú vlastným vydaním autorov a repozitár nemal žiadne otagované vydania a mal dve hviezdy pri kontrole 27. novembra 2026, takže ho berte ako raný balík reprodukovateľnosti, nie ako udržiavaný produkt. Benchmark a rubriky kódujú pedagogické pravidlá tohto článku; ich použitie na posúdenie iného tútora predpokladá, že tieto pravidlá sú správnym štandardom, čo je presne otázka, ktorú má otestovať samostatné hodnotenie.
-
-## Prepojené pojmy
-
-[[intelligent-tutoring]], [[llm]], [[agentic-ai|agentická AI]], [[knowledge-tracing]], [[assessment]], [[explainable-ai]]

@@ -19,9 +19,9 @@ connected_resources: [experience-ai, learning-design-wiki]
 connected_concepts: [ai-literacy, pedagogical-patterns, secondary-education, k-12, curriculum-design, scaffolding, metacognition, authentic-assessment, career-development-and-readiness, formative-assessment]
 title: "Навчальні траєкторії, готові до ШІ"
 summary: "Безкоштовна K-12 програма Digital Promise, що поєднує вісім рутин взаємодії зі ШІ для планування роботи учнів зі ШІ з набором інструментів для педагогів, щоб вбудувати ШІ-грамотність і визнані індустрією сертифікати в наявні курси."
-updated: "2026-12-16T20:49:36-05:00"
+updated: "2026-12-23T04:28:27-05:00"
 translation_of: "resources/ai-ready-learning-pathways"
-source_updated: "2026-12-16T08:25:18-05:00"
+source_updated: "2026-12-23T04:28:27-05:00"
 translation_note: "Автоматичний переклад цієї англійської сторінки, не перевірений носієм мови."
 contributors: [editor]
 ai_assist:
@@ -59,16 +59,3 @@ ai_assist:
 ## Зауваження та обмеження
 
 Програма не повідомляє про дослідження результатів навчання. Рутини — це опори для проєктування, а твердження про користь сертифікатів і кар'єрні шляхи є рамкою програми Digital Promise, а не незалежними висновками. Школам варто перевірити, чи визнають сертифікат місцеві роботодавці й чи відповідає він вимогам випуску, а також переглянути умови щодо даних і приватності, перш ніж ухвалювати платформу постачальника. Програма називає свої інструменти безкоштовними, але не заявляє відкритої ліцензії, тож повторне використання поза набором інструментів потрібно перевіряти.
-
-## Пов’язані поняття
-
-- [[ai-literacy]]
-- [[pedagogical-patterns]]
-- [[secondary-education]]
-- [[k-12]]
-- [[curriculum-design]]
-- [[scaffolding]]
-- [[metacognition]]
-- [[authentic-assessment]]
-- [[career-development-and-readiness]]
-- [[formative-assessment]]

@@ -19,9 +19,9 @@ connected_resources: [experience-ai, learning-design-wiki]
 connected_concepts: [ai-literacy, pedagogical-patterns, secondary-education, k-12, curriculum-design, scaffolding, metacognition, authentic-assessment, career-development-and-readiness, formative-assessment]
 title: "Διαδρομές μάθησης έτοιμες για την ΤΝ"
 summary: "Το δωρεάν πρόγραμμα της Digital Promise για την K-12 συνδυάζει οκτώ AI Interaction Routines για τον σχεδιασμό αλληλεπιδράσεων μαθητών–ΤΝ με ένα toolkit για εκπαιδευτικούς, ώστε να ενσωματωθούν επάρκεια σε ΤΝ και διαπιστευτήρια ευθυγραμμισμένα με τη βιομηχανία σε υπάρχοντα μαθήματα."
-updated: "2026-12-16T20:43:54-05:00"
+updated: "2026-12-23T04:28:27-05:00"
 translation_of: "resources/ai-ready-learning-pathways"
-source_updated: "2026-12-16T08:25:18-05:00"
+source_updated: "2026-12-23T04:28:27-05:00"
 translation_note: "Αυτόματη μηχανική μετάφραση αυτής της αγγλικής σελίδας, που δεν έχει ακόμη ελεγχθεί από φυσικό ομιλητή."
 contributors: [editor]
 ai_assist:
@@ -59,16 +59,3 @@ ai_assist:
 ## Σημειώσεις και επιφυλάξεις
 
 Το πρόγραμμα δεν αναφέρει μελέτη μαθησιακών αποτελεσμάτων. Οι ρουτίνες είναι σχεδιαστικά ικριώματα και οι ισχυρισμοί για τα οφέλη των διαπιστευτηρίων και τις επαγγελματικές διαδρομές είναι το πλαίσιο του προγράμματος της Digital Promise και όχι ανεξάρτητα ευρήματα. Τα σχολεία θα πρέπει να επαληθεύουν ότι ένα διαπιστευτήριο αναγνωρίζεται από τοπικούς εργοδότες και ταιριάζει με τις απαιτήσεις αποφοίτησης και να εξετάζουν τους όρους δεδομένων και απορρήτου πριν υιοθετήσουν πλατφόρμα παρόχου. Το πρόγραμμα περιγράφει τα εργαλεία του ως δωρεάν αλλά δεν αναφέρει ανοιχτή άδεια, οπότε η επαναχρησιμοποίηση πέρα από το toolkit θα πρέπει να ελεγχθεί.
-
-## Συνδεδεμένες έννοιες
-
-- [[ai-literacy]]
-- [[pedagogical-patterns]]
-- [[secondary-education]]
-- [[k-12]]
-- [[curriculum-design]]
-- [[scaffolding]]
-- [[metacognition]]
-- [[authentic-assessment]]
-- [[career-development-and-readiness]]
-- [[formative-assessment]]

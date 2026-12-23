@@ -19,9 +19,9 @@ connected_resources: [experience-ai, learning-design-wiki]
 connected_concepts: [ai-literacy, pedagogical-patterns, secondary-education, k-12, curriculum-design, scaffolding, metacognition, authentic-assessment, career-development-and-readiness, formative-assessment]
 title: "AI-Ready Learning Pathways"
 summary: "Bezplatný program Digital Promise pre K-12, ktorý spája osem rutín interakcie žiakov s AI na plánovanie vyučovania so súpravou nástrojov na vkladanie AI gramotnosti a odvetvových osvedčení do existujúcich kurzov."
-updated: "2026-12-16T20:49:36-05:00"
+updated: "2026-12-23T04:28:27-05:00"
 translation_of: "resources/ai-ready-learning-pathways"
-source_updated: "2026-12-16T08:25:18-05:00"
+source_updated: "2026-12-23T04:28:27-05:00"
 translation_note: "Automatický strojový preklad tejto anglickej stránky, ktorý ešte nebol skontrolovaný rodeným hovorcom."
 contributors: [editor]
 ai_assist:
@@ -59,16 +59,3 @@ Učitelia K-12, inštruktorskí kouči a vedúci vzdelávacích programov, ktor�
 ## Poznámky a výhrady
 
 Program neuvádza štúdiu o výsledkoch učenia sa. Rutiny sú dizajnové lešenia a tvrdenia o prínosoch osvedčení a kariérnych cestách sú rámcom programu Digital Promise, nie nezávislými zisteniami. Školy by si mali overiť, či osvedčenie uznávajú miestni zamestnávatelia a či zapadá do požiadaviek na ukončenie štúdia, a pred prijatím platformy dodávateľa preskúmať podmienky ochrany údajov a súkromia. Program opisuje svoje nástroje ako bezplatné, ale neuvádza otvorenú licenciu, takže opätovné použitie nad rámec súpravy treba overiť.
-
-## Prepojené pojmy
-
-- [[ai-literacy]]
-- [[pedagogical-patterns]]
-- [[secondary-education]]
-- [[k-12]]
-- [[curriculum-design]]
-- [[scaffolding]]
-- [[metacognition]]
-- [[authentic-assessment]]
-- [[career-development-and-readiness]]
-- [[formative-assessment]]

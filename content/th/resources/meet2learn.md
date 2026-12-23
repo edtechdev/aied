@@ -1,7 +1,7 @@
 ---
 title: "Meet2Learn"
 created: "2026-12-13T14:50:00-05:00"
-updated: "2026-12-13T14:50:00-05:00"
+updated: "2026-12-23T04:28:27-05:00"
 type: resource
 summary: "บทสรุปงานวิจัย AI ในการศึกษาที่อ่านง่ายและใช้ฟรี — 2,618 สรุปใน 11 หัวข้อ — พร้อมบล็อกแหล่งที่มาทุกหน้าและมุมมองการสังเคราะห์ระดับแนวคิด รวมงานวิจัยเก่าและงานที่ต้องจ่ายเงินซึ่งฐานความรู้นี้ไม่มี"
 url: https://meet2learn.com/
@@ -16,7 +16,7 @@ level: [k 12, higher ed]
 confidence: high
 translation_of: resources/meet2learn
 translation_note: "คำแปลนี้สร้างด้วยเครื่องแปลอัตโนมัติจากหน้าภาษาอังกฤษ และยังไม่ผ่านการตรวจทานโดยเจ้าของภาษา"
-source_updated: "2026-12-16T14:34:11-05:00"
+source_updated: "2026-12-23T04:28:27-05:00"
 contributors: [editor]
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
@@ -50,9 +50,3 @@ Meet2Learn กับหน้า AI Ed ที่ edtechdev.github.io/aied มี
 ## ข้อสังเกตและข้อควรระวัง
 
 การอ่านไม่ต้องมีบัญชี แต่การกดถูกใจ ความคิดเห็น การบันทึก และจดหมายข่าวต้องมี ตัวเลขการเข้าถึง (802,000+ การอ่าน) และจำนวนการสังเคราะห์เป็นของไซต์เอง
-
-## แนวคิดที่เชื่อมโยง
-
-- [[interpreting-and-applying-aied-research]]
-- [[ai-literacy]]
-- [[critical-ai-literacy]]

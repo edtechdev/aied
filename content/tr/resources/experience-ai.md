@@ -1,7 +1,7 @@
 ---
 title: "Experience AI"
 created: "2026-12-13T15:00:00-05:00"
-updated: "2026-12-13T15:00:00-05:00"
+updated: "2026-12-23T04:28:27-05:00"
 type: resource
 summary: "Raspberry Pi Foundation ve Google DeepMind'dan 8-16 yaş arası için ücretsiz, sınıfa hazır YZ ve makine öğrenmesi dersleri: ders planları, slayt desteleri, çalışma kâğıtları, videolar, değerlendirmeler ve sözlükler, ücretsiz bir hesapla indirilebilir."
 url: https://experience-ai.org/
@@ -17,7 +17,7 @@ level: [k 12]
 confidence: high
 translation_of: resources/experience-ai
 translation_note: "Bu İngilizce sayfanın bir ana dili konuşanı tarafından gözden geçirilmemiş otomatik çevirisidir."
-source_updated: "2026-12-13T09:14:17-05:00"
+source_updated: "2026-12-23T04:28:27-05:00"
 contributors: [editor]
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
@@ -46,10 +46,3 @@ YZ geçmişi olmayan ortaokul öğretmenleri ve kulüp liderleri ile YZ'nin bir 
 ## Notlar ve uyarılar
 
 İndirmek, ücretsiz bir Raspberry Pi Foundation hesabı ve kaynakların nasıl kullanılacağına dair kısa bir form gerektirir; yani bu açık indirme değil, hesapla ücretsizdir. Sitenin koşulları içeriğindeki fikri mülkiyeti saklı tutar ve açık bir lisans belirtmez, bu yüzden sınıf içi öğretimin ötesinde yeniden kullanım izin gerektirir. Programın erişim rakamları — on binlerce eğitimci, milyonlarca öğrenci, 180'den fazla ülke — kendi etki raporlamasıdır. Materyal güncelleme damgaları taşır ve site, bazıları yerel ortak kuruluşlarla üretilmiş yaklaşık kırk yerelleştirilmiş sürüm sunar.
-
-## Bağlı kavramlar
-
-- [[ai-literacy]]
-- [[machine-learning]]
-- [[generative-ai]]
-- [[curriculum-design]]

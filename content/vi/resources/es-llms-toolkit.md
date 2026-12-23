@@ -17,9 +17,9 @@ audience: [researchers, educational technology developers, instructional designe
 level: [middle school]
 connected_concepts: [intelligent-tutoring, llm, agentic-ai, knowledge-tracing, assessment, explainable-ai]
 created: "2026-11-28T18:30:00-05:00"
-updated: "2026-12-09T22:45:00-05:00"
+updated: "2026-12-23T04:28:27-05:00"
 translation_of: resources/es-llms-toolkit
-source_updated: "2026-12-16T14:34:11-05:00"
+source_updated: "2026-12-23T04:28:27-05:00"
 translation_note: "*Bản dịch máy tự động của trang tiếng Anh này, chưa được người bản ngữ xem xét.*"
 contributors: [editor]
 ai_assist:
@@ -44,7 +44,3 @@ Nhà nghiên cứu muốn tái lập hoặc phản biện các so sánh trong b�
 ## Ghi chú và lưu ý
 
 Bộ công cụ là một nguyên mẫu nghiên cứu, không phải tích hợp LMS hay dịch vụ gia sư được lưu trữ. Để chạy nó cần Python và, cho giám khảo LLM cùng bộ hiển thị, khóa API của nhà cung cấp; giấy phép MIT bao phủ mã nguồn, không bao phủ việc dùng mô hình. Sandbox và dữ liệu đánh giá là bản phát hành của chính các tác giả, và kho chưa có bản phát hành nào được gắn thẻ, chỉ có hai sao khi kiểm tra ngày 2026-11-27, nên hãy coi nó là một gói tái lập sơ khai chứ không phải sản phẩm được duy trì. Bộ kiểm thử và thang đánh giá mã hóa những luật sư phạm của bài báo này; dùng chúng để đánh giá một gia sư khác là giả định rằng những luật đó là chuẩn đúng, đúng vào câu hỏi mà một đánh giá riêng nên kiểm nghiệm.
-
-## Khái niệm liên quan
-
-[[intelligent-tutoring]], [[llm]], [[agentic-ai|AI tác tử]], [[knowledge-tracing]], [[assessment]], [[explainable-ai]]

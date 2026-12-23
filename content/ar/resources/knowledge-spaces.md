@@ -16,9 +16,9 @@ audience: [instructors, instructional designers, educational technology develope
 level: [higher ed]
 connected_concepts: [adaptive-learning, knowledge-graph, assessment, personalized-learning, learning-analytics, curriculum-design, intelligent-tutoring]
 created: "2026-11-28T18:30:00-05:00"
-updated: "2026-12-09T22:45:00-05:00"
+updated: "2026-12-23T04:28:27-05:00"
 translation_of: resources/knowledge-spaces
-source_updated: "2026-12-16T03:20:22-05:00"
+source_updated: "2026-12-23T04:28:27-05:00"
 translation_note: "ترجمة آلية للصفحة الإنجليزية، لم يراجعها بعد متحدث أصلي."
 contributors: [editor]
 ai_assist:
@@ -43,7 +43,3 @@ ai_assist:
 ## ملاحظات وتحفظات
 
 المستودع بترخيص MIT ومتاح للاستنساخ مجانًا، لكنه ليس أداة قائمة بذاتها: فهو يتطلب Claude Code CLI وPython 3.9 أو أحدث، واستخدام المهارات يستهلك حصة استخدام نماذج Anthropic، فالبرمجيات مجانية بينما الاستدلال ليس كذلك. ويعمل Claude خبيرًا مجاليًا عند اقتراح المتطلّبات السابقة، ومهارة التحقّق تفحص خصائص رياضية وتربوية داخلية لا صحة تلك العلاقات لمنهج بعينه؛ فلا يزال على المعلّم مراجعة المخطّط. والمشروع حديث — ثلاثة إيداعات، ولا إصدارات، و35 نجمة و5 تفرّعات عند الفحص في 27 نوفمبر 2026 — وملاحظات المساهمة فيه تدرج التحقّق التجريبي على بيانات طلاب حقيقية والتكامل مع نظام إدارة التعلّم عملًا لم يُنجز بعد.
-
-## المفاهيم المرتبطة
-
-[[adaptive-learning|التعلّم التكيفي]], [[knowledge-graph|المخطّط المعرفي]], [[assessment|التقويم]], [[personalized-learning|التعلّم المخصّص]], [[learning-analytics|تحليلات التعلّم]], [[curriculum-design|تصميم المنهج الدراسي]], [[intelligent-tutoring|التدريس الذكي]]

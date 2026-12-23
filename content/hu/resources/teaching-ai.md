@@ -21,9 +21,9 @@ connected_resources: [pedagogical-promptbook, ai-infused-assignment-playbook]
 connected_concepts: [ai-literacy, critical-ai-literacy, writing-education, teacher-education, higher-ed, curriculum-design, pedagogical-patterns, academic-integrity, generative-ai, assessment, professional-training]
 title: "Teaching AI: Syllabi, Pedagogy, and Best Practices in Higher Education"
 summary: "Nyílt hozzáférésű, szerkesztett gyűjtemény 50 felsőoktatási MI-kurzusfejezetről: tantervek, pedagógia, etikai és integritási szabályok, feladatok, értékelés, heti vázlatok, bevált gyakorlatok és jövőbeli tervek az MI-műveltség, az írás, a tanárképzés és a szakterületi gyakorlat területén."
-updated: "2026-12-16T20:43:54-05:00"
+updated: "2026-12-23T04:28:27-05:00"
 translation_of: "resources/teaching-ai"
-source_updated: "2026-12-16T10:58:00-05:00"
+source_updated: "2026-12-23T04:28:27-05:00"
 translation_note: "Ennek az angol oldalnak a gépi fordítása, amelyet még nem ellenőrzött anyanyelvi beszélő."
 contributors: [editor]
 ai_assist:
@@ -52,17 +52,3 @@ Felsőoktatási oktatók, oktatástervezők, fakultásfejlesztők, tantervi bizo
 ## Megjegyzések és fenntartások
 
 A gyűjtemény jelenléti, online és vegyes formában, alap- és mesterképzési szinten tartott kurzusokat dokumentál, többségükben amerikai intézményekből. A kurzusok eszközei és MI-szabályzatai gyorsan avulnak, ezért az olvasóknak ellenőrizniük kell, hogy egy eszköz még létezik-e, és hogy a helyi szabályzat engedélyezi-e a leírt használatot. A CC BY-NC licenc engedélyezi az újrafelhasználást és az adaptációt nem kereskedelmi célokra, forrásmegjelöléssel.
-
-## Kapcsolódó fogalmak
-
-- [[ai-literacy]]
-- [[critical-ai-literacy]]
-- [[writing-education]]
-- [[teacher-education]]
-- [[higher-ed]]
-- [[curriculum-design]]
-- [[pedagogical-patterns]]
-- [[academic-integrity]]
-- [[generative-ai]]
-- [[assessment]]
-- [[professional-training]]

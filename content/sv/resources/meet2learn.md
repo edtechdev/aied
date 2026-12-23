@@ -1,7 +1,7 @@
 ---
 title: "Meet2Learn"
 created: "2026-12-13T14:50:00-05:00"
-updated: "2026-12-13T14:50:00-05:00"
+updated: "2026-12-23T04:28:27-05:00"
 type: resource
 summary: "En gratis sammanfattning av AI-i-utbildning-forskning på vardagsspråk — 2,618 sammanfattningar i 11 ämnen — med ett källblock på varje sida och en syntes på begreppsnivå, inklusive äldre och betalväggade studier som denna kunskapsbas inte har."
 url: https://meet2learn.com/
@@ -16,7 +16,7 @@ level: [k 12, higher ed]
 confidence: high
 translation_of: resources/meet2learn
 translation_note: "Automatisk maskinöversättning av denna engelska sida, ännu inte granskad av en modersmålstalare."
-source_updated: "2026-12-16T14:34:11-05:00"
+source_updated: "2026-12-23T04:28:27-05:00"
 contributors: [editor]
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
@@ -50,9 +50,3 @@ Meet2Learn och AI Ed-sidorna på edtechdev.github.io/aied liknar varandra i skal
 ## Anteckningar och förbehåll
 
 Läsning kräver inget konto, men gilla, kommentarer, sparningar och sammandraget gör det. Räckviddssiffror (802,000+ läsningar) och syntessiffrorna är sajtens egna.
-
-## Anslutna begrepp
-
-- [[interpreting-and-applying-aied-research]]
-- [[ai-literacy]]
-- [[critical-ai-literacy]]

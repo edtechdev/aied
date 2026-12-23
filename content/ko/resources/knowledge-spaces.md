@@ -16,9 +16,9 @@ audience: [instructors, instructional designers, educational technology develope
 level: [higher ed]
 connected_concepts: [adaptive-learning, knowledge-graph, assessment, personalized-learning, learning-analytics, curriculum-design, intelligent-tutoring]
 created: "2026-11-28T18:30:00-05:00"
-updated: "2026-12-09T22:45:00-05:00"
+updated: "2026-12-23T04:28:27-05:00"
 translation_of: resources/knowledge-spaces
-source_updated: "2026-12-16T03:20:22-05:00"
+source_updated: "2026-12-23T04:28:27-05:00"
 translation_note: "영어 페이지의 자동 번역이며, 아직 원어민의 검수를 받지 않았습니다."
 contributors: [editor]
 ai_assist:
@@ -43,7 +43,3 @@ ai_assist:
 ## 참고사항과 유의점
 
 저장소는 MIT 라이선스이며 무료로 클론할 수 있지만 독립 실행 도구가 아닙니다. Claude Code CLI와 Python 3.9 이상이 필요하고, 스킬을 사용하면 Anthropic 모델 사용량이 소모되므로 소프트웨어는 무료지만 추론은 무료가 아닙니다. 선수 관계를 제안할 때 Claude가 영역 전문가 역할을 하고, 검증 스킬이 확인하는 것은 내부적인 수학적·교육적 속성이지 그 관계가 특정 교육과정에 맞는지 여부가 아닙니다. 따라서 교수자가 여전히 그래프를 검토해야 합니다. 이 프로젝트는 아직 어립니다. 커밋 3개, 릴리스 없음, 2026-11-27 확인 시 스타 35개와 포크 5개이며, 기여 안내에도 실제 학생 데이터에 대한 실증 검증과 LMS 통합이 남은 작업으로 적혀 있습니다.
-
-## 연결된 개념
-
-[[adaptive-learning|적응 학습]], [[knowledge-graph|지식 그래프]], [[assessment|평가]], [[personalized-learning|개인화 학습]], [[learning-analytics|학습 분석]], [[curriculum-design|교육과정 설계]], [[intelligent-tutoring|지능형 튜터링]]

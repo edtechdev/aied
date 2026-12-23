@@ -1,7 +1,7 @@
 ---
 title: "Meet2Learn"
 created: "2026-12-13T14:50:00-05:00"
-updated: "2026-12-13T14:50:00-05:00"
+updated: "2026-12-23T04:28:27-05:00"
 type: resource
 summary: "Isang libreng digest sa simpleng wika ng pananaliksik sa AI sa edukasyon — 2,618 summary sa 11 paksa — na may source block sa bawat pahina at concept-level na synthesis view, kabilang ang mas lumang at bayad na pag-aaral na wala sa knowledge base na ito."
 url: https://meet2learn.com/
@@ -16,7 +16,7 @@ level: [k 12, higher ed]
 confidence: high
 translation_of: resources/meet2learn
 translation_note: "Awtomatikong salin ng makina ito ng pahinang Ingles at hindi pa nasusuri ng katutubong tagapagsalita."
-source_updated: "2026-12-16T14:34:11-05:00"
+source_updated: "2026-12-23T04:28:27-05:00"
 contributors: [editor]
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
@@ -50,9 +50,3 @@ Ang Meet2Learn at ang mga pahina ng AI Ed sa edtechdev.github.io/aied ay magkatu
 ## Mga tala at pag-iingat
 
 Hindi kailangan ng account ang pagbabasa, ngunit ang likes, comments, saves at ang digest ay kailangan. Ang mga figure ng abot (802,000+ reads) at ang synthesis count ay sarili ng site.
-
-## Mga kaugnay na konsepto
-
-- [[interpreting-and-applying-aied-research]]
-- [[ai-literacy]]
-- [[critical-ai-literacy]]

@@ -1,7 +1,7 @@
 ---
 title: "EmbedMy Lesson"
 created: "2026-12-13T15:00:00-05:00"
-updated: "2026-12-13T15:00:00-05:00"
+updated: "2026-12-23T04:28:27-05:00"
 type: resource
 summary: "ChatGPT, Claude ve Grok için, anlatılan bir dersi sohbet yanıtının içinde oynatılabilir bir H5P etkinliğine — 55 içerik türünün herhangi birinde — dönüştüren ve Moodle ya da WordPress için bir .h5p dosyası geri veren açık kaynaklı bir uygulama ve bağlayıcı."
 url: https://embed-my.org/
@@ -20,7 +20,7 @@ level: [k 12, higher ed]
 confidence: high
 translation_of: resources/embed-my-lesson
 translation_note: "Bu İngilizce sayfanın bir ana dili konuşanı tarafından gözden geçirilmemiş otomatik çevirisidir."
-source_updated: "2026-12-13T09:17:40-05:00"
+source_updated: "2026-12-23T04:28:27-05:00"
 contributors: [editor]
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
@@ -51,10 +51,3 @@ H5P tarzı etkileşim isteyen ama sunucu, eklenti kurulumu ya da öğrenilecek b
 ## Notlar ve uyarılar
 
 Ücretsizdir, MIT lisanslıdır ve hesap gerektirmez; site, dosyaların cihazda kaldığını ve sunucunun hiçbir şey saklamadığını söyler, ayrıntılar gizlilik sayfasındadır. Verimlilik iddiası — bir etkinliğin yaklaşık %70'inin tarayıcı derlemesi tarafından yazıldığı, aynı ders düz bir şekilde istendiğinde 5,680 yerine 1,730 token kullanıldığı — projenin kendi [[llm|model]] çıktısı ölçümüdür ve bir ölçüt olarak değil bir yön olarak işe yarar. Üretilen sorular sohbetin sorularıdır, bu yüzden her etkinlik öğrencilerle karşılaşmadan önce kontrol edilmelidir. Paketler güncel H5P kütüphaneleriyle kurulur ve Moodle 4.5.11, 5.0.7, 5.1.4 ya da daha yenisini, veya WordPress H5P eklentisinin 1.17 ya da daha yeni sürümünü gerektirir. Site, H5P Group ile bağlantılı değildir.
-
-## Bağlı kavramlar
-
-- [[formative-assessment]]
-- [[learning-design]]
-- [[generative-ai]]
-- [[llm]]

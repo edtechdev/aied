@@ -21,9 +21,9 @@ connected_resources: [teaching-ai, pedagogical-promptbook, ai-infused-assignment
 connected_concepts: [ai-literacy, critical-ai-literacy, learning-design, curriculum-design, process-oriented-assessment, assessment, authentic-assessment, academic-integrity, ai-detection, ai-use-disclosure, framing-ai-use-for-students, educational-policy-ai, educational-development, intelligent-tutoring, generative-ai, llm, agentic-ai, student-ai-interaction, privacy, scaffolding, metacognition, feedback, higher-ed]
 title: "GT Academic AI Playbook"
 summary: "En åben samling af 67 Georgia Tech-kursusinitiativer, der dokumenterer, hvordan undervisere brugte AI, underviste om AI og redesignede undervisningen som svar på AI, efterfulgt af 20 syntetiserede lektioner på tværs af fire temaer."
-updated: "2026-12-16T20:43:54-05:00"
+updated: "2026-12-23T04:28:27-05:00"
 translation_of: "resources/georgia-tech-academic-ai-playbook"
-source_updated: "2026-12-16T14:34:11-05:00"
+source_updated: "2026-12-23T04:28:27-05:00"
 translation_note: "Automatisk maskinoversættelse af denne engelske side, der endnu ikke er blevet gennemgået af en modersmålstalere."
 contributors: [editor]
 ai_assist:
@@ -52,29 +52,3 @@ For evaluering og politik anbefaler lektionerne evidens fra processen snarere en
 Undervisere kan søge i playbooken efter disciplin eller kursuskontekst for at finde et nærliggende eksempel, før de designer deres egen version, og de tre sektionsbetegnelser gør det nemt at se, om et udspil handler om at bruge AI, undervise om AI eller reagere på AI's tilstedeværelse. Kapitlerne modellerer konkrete valg af [[learning-design|kursusdesign]] for [[ai-literacy|AI-læsefærdighed]] og [[process-oriented-assessment|procesorienteret evaluering]], og kapitlet med lektionerne er en kompakt briefing til fakultetsudviklere og afdelingsledere.
 
 Samlingen er deskriptiv rapportering fra praktikere på én institution, udvalgt gennem et internt opslag om indsendelser (139 oprindelige indsendelser plus 38 senere forslag), ikke en række kontrollerede resultatstudier. Resultaterne er mest undervisernes egne beretninger, værktøjsspecifikke detaljer vil ældes, og de syntetiserede lektioner er redaktørernes fortolkning af et selvudvalgt sæt klasseværelses eksempler.
-
-## Relaterede begreber
-
-- [[ai-literacy]]
-- [[critical-ai-literacy]]
-- [[learning-design]]
-- [[curriculum-design]]
-- [[process-oriented-assessment]]
-- [[assessment]]
-- [[authentic-assessment]]
-- [[academic-integrity]]
-- [[ai-detection]]
-- [[ai-use-disclosure]]
-- [[framing-ai-use-for-students]]
-- [[educational-policy-ai]]
-- [[educational-development]]
-- [[intelligent-tutoring]]
-- [[generative-ai]]
-- [[llm]]
-- [[agentic-ai]]
-- [[student-ai-interaction]]
-- [[privacy]]
-- [[scaffolding]]
-- [[metacognition]]
-- [[feedback]]
-- [[higher-ed]]

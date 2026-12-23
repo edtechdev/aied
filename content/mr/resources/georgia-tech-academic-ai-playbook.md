@@ -21,9 +21,9 @@ connected_resources: [teaching-ai, pedagogical-promptbook, ai-infused-assignment
 connected_concepts: [ai-literacy, critical-ai-literacy, learning-design, curriculum-design, process-oriented-assessment, assessment, authentic-assessment, academic-integrity, ai-detection, ai-use-disclosure, framing-ai-use-for-students, educational-policy-ai, educational-development, intelligent-tutoring, generative-ai, llm, agentic-ai, student-ai-interaction, privacy, scaffolding, metacognition, feedback, higher-ed]
 title: "GT Academic AI Playbook"
 summary: "जॉर्जिया टेकचा मुक्त-प्रवेश संग्रह, जो 67 अभ्यासक्रम-उपक्रमांतून शिक्षकांनी AI कसे वापरले, AI बद्दल कसे शिकवले व AI च्या प्रतिसादात शिकवण कशी बदलली याचे दस्तऐवजीकरण करून चार विषयांत 20 संश्लेषित धडे सादर करतो."
-updated: "2026-12-16T20:49:36-05:00"
+updated: "2026-12-23T04:28:27-05:00"
 translation_of: "resources/georgia-tech-academic-ai-playbook"
-source_updated: "2026-12-16T14:34:11-05:00"
+source_updated: "2026-12-23T04:28:27-05:00"
 translation_note: "हे पान इंग्रजी पानाचे यांत्रिक भाषांतर आहे आणि मातृभाषिक वाचकांनी अद्याप तपासलेले नाही."
 contributors: [editor]
 ai_assist:
@@ -52,29 +52,3 @@ ai_assist:
 शिक्षक आपली स्वतःची आवृत्ती रचण्यापूर्वी विषय वा अभ्यासक्रम-संदर्भाने playbook शोधून जवळचे उदाहरण शोधू शकतात, आणि तीन विभागांची नावे असल्याने एखादे play AI च्या वापराविषयी आहे, AI बद्दल शिकवण्याविषयी आहे, की AI च्या उपस्थितीला प्रतिसाद देण्याविषयी आहे हे सहज कळते. प्रकरणे [[learning-design|अभ्यासक्रम-रचना]] कशी करावी याचे ठोस प्रतिरूप [[ai-literacy|AI साक्षरता]] व [[process-oriented-assessment|प्रक्रिया-केंद्रित मूल्यांकन]] यांच्यासाठी देतात, आणि धडे-प्रकरण हे शिक्षक-विकसक व विभागप्रमुखांसाठी संक्षिप्त माहितीपत्र आहे.
 
 हा संग्रह एका संस्थेचा वर्णनात्मक व्यावसायिक अहवाल आहे, जो अंतर्गत निमंत्रणाद्वारे (सुरुवातीचे 139 अर्ज व नंतरचे 38 प्रस्ताव) निवडला गेला आहे, नियंत्रित परिणाम-अभ्यासांचा संग्रह नाही. निष्कर्ष बहुतेक शिक्षकांचे स्वतःचे वर्णन आहेत, साधन-विशिष्ट तपशील काळाने जुने होतील, आणि संश्लेषित धडे हे स्वतः निवडलेल्या वर्गातील उदाहरणांचे संपादकांचे स्पष्टीकरण आहे.
-
-## जोडलेल्या संकल्पना
-
-- [[ai-literacy]]
-- [[critical-ai-literacy]]
-- [[learning-design]]
-- [[curriculum-design]]
-- [[process-oriented-assessment]]
-- [[assessment]]
-- [[authentic-assessment]]
-- [[academic-integrity]]
-- [[ai-detection]]
-- [[ai-use-disclosure]]
-- [[framing-ai-use-for-students]]
-- [[educational-policy-ai]]
-- [[educational-development]]
-- [[intelligent-tutoring]]
-- [[generative-ai]]
-- [[llm]]
-- [[agentic-ai]]
-- [[student-ai-interaction]]
-- [[privacy]]
-- [[scaffolding]]
-- [[metacognition]]
-- [[feedback]]
-- [[higher-ed]]

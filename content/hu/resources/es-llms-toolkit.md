@@ -17,9 +17,9 @@ audience: [researchers, educational technology developers, instructional designe
 level: [middle school]
 connected_concepts: [intelligent-tutoring, llm, agentic-ai, knowledge-tracing, assessment, explainable-ai]
 created: "2026-11-28T18:30:00-05:00"
-updated: "2026-12-09T22:45:00-05:00"
+updated: "2026-12-23T04:28:27-05:00"
 translation_of: resources/es-llms-toolkit
-source_updated: "2026-12-16T14:34:11-05:00"
+source_updated: "2026-12-23T04:28:27-05:00"
 translation_note: "*Ennek az angol oldalnak a gépi fordítása, amelyet még nem ellenőrzött anyanyelvi beszélő.*"
 contributors: [editor]
 ai_assist:
@@ -44,7 +44,3 @@ Kutatók, akik reprodukálni vagy vitatni akarják a tanulmány összehasonlít�
 ## Megjegyzések és fenntartások
 
 Az eszközkészlet kutatási prototípus, nem LMS-integráció és nem hosztolt tutorálási szolgáltatás. Futtatásához Python kell, az LLM-bírához és a renderelőhöz pedig szolgáltatói API-kulcsok; az MIT-licenc a kódra vonatkozik, nem a modellhasználatra. A homokozó és az értékelési adatok a szerzők saját kiadása, a repozitóriumnak pedig nem volt címkézett kiadása, és 2026. november 27-i ellenőrzéskor két csillaga volt, ezért korai reprodukálhatósági csomagként, nem karbantartott termékként kell kezelni. A benchmark és a rubrikák ennek a tanulmánynak a pedagógiai szabályait kódolják; más tutor megítélésére használni őket azt feltételezi, hogy ezek a szabályok a helyes mérce, ami épp az a kérdés, amelyet egy külön értékelésnek kellene vizsgálnia.
-
-## Kapcsolódó fogalmak
-
-[[intelligent-tutoring]], [[llm]], [[agentic-ai|ügynöki MI]], [[knowledge-tracing]], [[assessment]], [[explainable-ai]]

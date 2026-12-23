@@ -1,7 +1,7 @@
 ---
 title: "SkillNet"
 created: "2026-12-04T10:43:15-05:00"
-updated: "2026-12-04T10:43:15-05:00"
+updated: "2026-12-23T04:28:27-05:00"
 type: resource
 summary: "Trình dựng khóa học mã nguồn mở, tự vận hành, biến một chủ đề hoặc tài liệu tải lên thành bài học, bài tập, một gia sư bám nguồn và các giao diện được tạo ngay bằng OpenUI."
 url: https://skillnet.es/
@@ -19,7 +19,7 @@ confidence: high
 connected_concepts: [adaptive-learning, generative-ai, personalized-learning, open-source]
 contributors: [editor]
 translation_of: resources/skillnet
-source_updated: "2026-12-16T14:34:11-05:00"
+source_updated: "2026-12-23T04:28:27-05:00"
 translation_note: "Bản dịch máy tự động của trang tiếng Anh này, chưa được người bản ngữ xem xét."
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
@@ -43,10 +43,3 @@ Các nhóm [[adaptive-learning|học tập thích ứng]] muốn xem xét và t�
 ## Ghi chú và lưu ý
 
 Tự vận hành là mô hình truy cập: phần mềm miễn phí, nhưng suy luận mô hình là chi phí của bạn, qua một nhà cung cấp tương thích OpenAI hoặc một mô hình cục bộ. OpenUI đang ở API 0.2.x mà chính những người tích hợp nó mong sẽ vỡ, đó là lý do SkillNet ghim phiên bản chính xác và giữ một bài kiểm tra trôi. Việc lớp phản ứng bị tắt là một giới hạn thật đối với [[personalized-learning|cá nhân hóa]]: hệ thống có thể đổi giao diện mà một người học nhìn thấy, chứ không cho họ hành động qua đó rồi đưa kết quả trở lại. Cách diễn đạt của chính trang web là việc tạo ra trải nghiệm tương tác tốt vẫn đắt và chậm, và những ví dụ sớm nhất là bản trình diễn chứ không phải một năng lực phổ quát.
-
-## Khái niệm liên quan
-
-- [[generative-ai|AI sinh tạo]]
-- [[adaptive-learning|Học tập thích ứng]]
-- [[personalized-learning|Học tập cá nhân hóa]]
-- [[open-source|Mã nguồn mở]]

@@ -1,7 +1,7 @@
 ---
 title: "Meet2Learn"
 created: "2026-12-13T14:50:00-05:00"
-updated: "2026-12-13T14:50:00-05:00"
+updated: "2026-12-23T04:28:27-05:00"
 type: resource
 summary: "AI-கல்வி ஆய்வுகளின் இலவச, எளிய மொழி சுருக்கத் தொகுப்பு — 11 தலைப்புகளில் 2,618 சுருக்கங்கள் — ஒவ்வொரு பக்கத்திலும் ஒரு மூலத் தொகுதி மற்றும் கருத்து அளவிலான தொகுப்புக் காட்சியுடன்; இந்த அறிவுத் தளம் கொண்டிராத பழைய மற்றும் கட்டணச் சுவர் உள்ள ஆய்வுகளும் இதில் அடங்கும்."
 url: https://meet2learn.com/
@@ -16,7 +16,7 @@ level: [k 12, higher ed]
 confidence: high
 translation_of: resources/meet2learn
 translation_note: "இந்தப் பக்கம் ஆங்கிலப் பக்கத்தின் இயந்திர மொழிபெயர்ப்பு; தாய்மொழி பேசுபவர்களால் இன்னும் சரிபார்க்கப்படவில்லை."
-source_updated: "2026-12-16T14:34:11-05:00"
+source_updated: "2026-12-23T04:28:27-05:00"
 contributors: [editor]
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
@@ -50,9 +50,3 @@ Meet2Learn-உம் edtechdev.github.io/aied-இல் உள்ள AI Ed ப�
 ## குறிப்புகளும் எச்சரிக்கைகளும்
 
 படிக்க கணக்கு தேவையில்லை; ஆனால் like, comment, save மற்றும் செய்திமடலுக்குத் தேவை. எட்டிசைவு எண்கள் (802,000+ வாசிப்புகள்) மற்றும் தொகுப்பு எண்ணிக்கைகள் தளத்தின் சொந்தவை.
-
-## இணைக்கப்பட்ட கருத்துகள்
-
-- [[interpreting-and-applying-aied-research]]
-- [[ai-literacy]]
-- [[critical-ai-literacy]]

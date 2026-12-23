@@ -21,9 +21,9 @@ connected_resources: [pedagogical-promptbook, ai-infused-assignment-playbook]
 connected_concepts: [ai-literacy, critical-ai-literacy, writing-education, teacher-education, higher-ed, curriculum-design, pedagogical-patterns, academic-integrity, generative-ai, assessment, professional-training]
 title: "การสอน AI: ประมวลรายวิชา การสอน และแนวปฏิบัติที่ดีที่สุดในอุดมศึกษา (Teaching AI: Syllabi, Pedagogy, and Best Practices in Higher Education)"
 summary: "คอลเลกชันรวมบทความแบบเปิด 50 บทจาก EdTech Books ที่บันทึกรายวิชา AI ในระดับอุดมศึกษา ครอบคลุมประมวลรายวิชา การสอน นโยบายจริยธรรมและความซื่อสัตย์ งานมอบหมาย การประเมิน โครงร่างรายสัปดาห์ แนวปฏิบัติที่ดี และแผนอนาคต ในด้านการรู้เท่าทัน AI การเขียน การเตรียมครู และการปฏิบัติเฉพาะสาขา พร้อมตัวอย่างรายวิชาที่นำไปปรับใช้ได้"
-updated: "2026-12-16T20:49:36-05:00"
+updated: "2026-12-23T04:28:27-05:00"
 translation_of: "resources/teaching-ai"
-source_updated: "2026-12-16T10:58:00-05:00"
+source_updated: "2026-12-23T04:28:27-05:00"
 translation_note: "คำแปลนี้สร้างด้วยเครื่องแปลอัตโนมัติจากหน้าภาษาอังกฤษ และยังไม่ผ่านการตรวจทานโดยเจ้าของภาษา"
 contributors: [editor]
 ai_assist:
@@ -52,17 +52,3 @@ ai_assist:
 ## ข้อสังเกตและข้อควรระวัง
 
 คอลเลกชันนี้บันทึกรายวิชาที่สอนในรูปแบบเผชิญหน้า ออนไลน์ และผสมผสานทั้งระดับปริญญาตรีและบัณฑิตศึกษา ส่วนใหญ่ในสถาบันของสหรัฐอเมริกา เครื่องมือในรายวิชาและนโยบาย AI ล้าสมัยเร็ว ผู้อ่านจึงควรตรวจสอบว่าเครื่องมือยังมีอยู่หรือไม่ และนโยบายท้องถิ่นอนุญาตให้ใช้งานตามที่อธิบายไว้หรือไม่ สัญญาอนุญาต CC BY-NC อนุญาตให้ใช้ซ้ำและดัดแปลงเพื่อวัตถุประสงค์ที่ไม่ใช่เชิงพาณิชย์โดยระบุที่มา
-
-## แนวคิดที่เชื่อมโยง
-
-- [[ai-literacy]]
-- [[critical-ai-literacy]]
-- [[writing-education]]
-- [[teacher-education]]
-- [[higher-ed]]
-- [[curriculum-design]]
-- [[pedagogical-patterns]]
-- [[academic-integrity]]
-- [[generative-ai]]
-- [[assessment]]
-- [[professional-training]]

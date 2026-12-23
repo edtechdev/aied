@@ -21,9 +21,9 @@ connected_resources: [teaching-ai, pedagogical-promptbook, ai-infused-assignment
 connected_concepts: [ai-literacy, critical-ai-literacy, learning-design, curriculum-design, process-oriented-assessment, assessment, authentic-assessment, academic-integrity, ai-detection, ai-use-disclosure, framing-ai-use-for-students, educational-policy-ai, educational-development, intelligent-tutoring, generative-ai, llm, agentic-ai, student-ai-interaction, privacy, scaffolding, metacognition, feedback, higher-ed]
 title: "GT Academic AI Playbook"
 summary: "A Georgia Tech nyílt hozzáférésű gyűjteménye 67 kurzuskezdeményezést dokumentál arról, hogyan használtak az oktatók MI-t, tanítottak a MI-ről és alakították át a tanítást, majd húsz összesített tanulságot ad négy témában."
-updated: "2026-12-16T20:43:54-05:00"
+updated: "2026-12-23T04:28:27-05:00"
 translation_of: "resources/georgia-tech-academic-ai-playbook"
-source_updated: "2026-12-16T14:34:11-05:00"
+source_updated: "2026-12-23T04:28:27-05:00"
 translation_note: "Ennek az angol oldalnak a gépi fordítása, amelyet még nem ellenőrzött anyanyelvi beszélő."
 contributors: [editor]
 ai_assist:
@@ -52,29 +52,3 @@ Az értékelés és a szakpolitika terén a tanulságok a folyamatból származ�
 Az oktatók szakterület vagy kurzuskörnyezet szerint kereshetnek az útmutatóban, hogy egy közeli példát találjanak, mielőtt a sajátjukat megtervezik, a három szakaszcímkéről pedig könnyen látszik, hogy egy játék a MI használatáról, a MI tanításáról vagy a MI jelenlétére adott válaszról szól. A fejezetek konkrét [[learning-design|kurzustervezési]] döntéseket mutatnak be a [[ai-literacy|MI-műveltséghez]] és a [[process-oriented-assessment|folyamatorientált értékeléshez]], a tanulságokról szóló fejezet pedig tömör eligazítás a fakultásfejlesztőknek és a tanszékvezetőknek.
 
 A gyűjtemény leíró, gyakorlati beszámolás egyetlen intézményből, amelyet belső pályázati felhívás válogatott össze (139 kezdeti pályázat és 38 későbbi javaslat), nem kontrollált eredményvizsgálatok sora. Az eredmények többnyire az oktatók saját beszámolói, az eszközspecifikus részletek elavulnak, a szintetizált tanulságok pedig a szerkesztők értelmezése egy önként válogatott tantermipélda-készletről.
-
-## Kapcsolódó fogalmak
-
-- [[ai-literacy]]
-- [[critical-ai-literacy]]
-- [[learning-design]]
-- [[curriculum-design]]
-- [[process-oriented-assessment]]
-- [[assessment]]
-- [[authentic-assessment]]
-- [[academic-integrity]]
-- [[ai-detection]]
-- [[ai-use-disclosure]]
-- [[framing-ai-use-for-students]]
-- [[educational-policy-ai]]
-- [[educational-development]]
-- [[intelligent-tutoring]]
-- [[generative-ai]]
-- [[llm]]
-- [[agentic-ai]]
-- [[student-ai-interaction]]
-- [[privacy]]
-- [[scaffolding]]
-- [[metacognition]]
-- [[feedback]]
-- [[higher-ed]]

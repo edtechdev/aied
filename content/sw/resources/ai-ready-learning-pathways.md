@@ -19,9 +19,9 @@ connected_resources: [experience-ai, learning-design-wiki]
 connected_concepts: [ai-literacy, pedagogical-patterns, secondary-education, k-12, curriculum-design, scaffolding, metacognition, authentic-assessment, career-development-and-readiness, formative-assessment]
 title: "AI-Ready Learning Pathways"
 summary: "Programu ya bure ya Digital Promise kwa K-12 inayochanganya taratibu nane za Mwingiliano wa AI za kupanga mwingiliano wa wanafunzi na AI na kifurushi cha waelimishaji cha kuingiza ujuzi wa AI na vyeti vinavyolingana na tasnia katika kozi zilizopo."
-updated: "2026-12-16T20:49:36-05:00"
+updated: "2026-12-23T04:28:27-05:00"
 translation_of: "resources/ai-ready-learning-pathways"
-source_updated: "2026-12-16T08:25:18-05:00"
+source_updated: "2026-12-23T04:28:27-05:00"
 translation_note: "Tafsiri ya kiotomatiki ya ukurasa huu wa Kiingereza, ambayo haijakaguliwa na mzungumzaji mzawa."
 contributors: [editor]
 ai_assist:
@@ -59,16 +59,3 @@ Walimu wa K-12, makocha wa ufundishaji, na viongozi wa mtaala wanaotaka mfuatano
 ## Vidokezo na tahadhari
 
 Programu hairekodi utafiti wa matokeo ya kujifunza. Taratibu ni miundo ya kubuni, na madai kuhusu faida za vyeti na njia za kazi ni mfumo wa programu wa Digital Promise badala ya matokeo huru. Shule zinapaswa kuthibitisha kwamba cheti kinatambuliwa na waajiri wa ndani na kinaingia katika mahitaji ya kuhitimu, na kukagua masharti ya data na faragha kabla ya kupitisha jukwaa la msambazaji. Programu inaeleza zana zake kuwa bure, lakini haisemi leseni ya wazi, hivyo matumizi zaidi ya kifurushi yanapaswa kuchunguzwa.
-
-## Dhana Zilizounganishwa
-
-- [[ai-literacy]]
-- [[pedagogical-patterns]]
-- [[secondary-education]]
-- [[k-12]]
-- [[curriculum-design]]
-- [[scaffolding]]
-- [[metacognition]]
-- [[authentic-assessment]]
-- [[career-development-and-readiness]]
-- [[formative-assessment]]

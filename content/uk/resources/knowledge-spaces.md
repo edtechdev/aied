@@ -1,7 +1,7 @@
 ---
 title: "Knowledge Spaces"
 created: "2026-11-28T11:00:00-05:00"
-updated: "2026-12-09T22:45:00-05:00"
+updated: "2026-12-23T04:28:27-05:00"
 type: resource
 summary: "Безкоштовний набір із десяти Claude Code Agent Skills під ліцензією MIT, який перетворює матеріали курсу на граф знань за теорією просторів знань, адаптивні оцінювання та персоналізовані плани навчання."
 url: https://github.com/vanderbilt-data-science/knowledge-spaces
@@ -20,7 +20,7 @@ level: [higher ed]
 contributors: [editor]
 connected_concepts: [adaptive-learning, knowledge-graph, assessment, personalized-learning, learning-analytics, curriculum-design, intelligent-tutoring]
 translation_of: resources/knowledge-spaces
-source_updated: "2026-12-16T03:20:22-05:00"
+source_updated: "2026-12-23T04:28:27-05:00"
 translation_note: "Автоматичний переклад цієї англійської сторінки, не перевірений носієм мови."
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
@@ -44,7 +44,3 @@ ai_assist:
 ## Зауваження та обмеження
 
 Репозиторій під ліцензією MIT і вільний для клонування, але це не самостійний інструмент: він потребує Claude Code CLI і Python 3.9 або новішого, а використання навичок споживає модельні ресурси Anthropic, тож програмне забезпечення безкоштовне, а інференс — ні. Claude діє як експерт предметної області, пропонуючи передумови, а навичка валідації перевіряє внутрішні математичні та педагогічні властивості, а не те, чи правильні ці відношення для конкретної навчальної програми; викладач усе одно має переглянути граф. Проєкт молодий — три коміти, жодного релізу, 35 зірок і 5 форків на момент перевірки 27 листопада 2026 року — і його власні нотатки про внесок перелічують емпіричну валідацію на реальних даних студентів та інтеграцію з LMS як роботу, яку ще належить зробити.
-
-## Пов’язані поняття
-
-[[adaptive-learning|Адаптивне навчання]], [[knowledge-graph|граф знань]], [[assessment|оцінювання]], [[personalized-learning|персоналізоване навчання]], [[learning-analytics|аналітика навчання]], [[curriculum-design|конструювання навчальної програми]], [[intelligent-tutoring|інтелектуальний тьюторінг]]

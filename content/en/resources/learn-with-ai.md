@@ -1,7 +1,7 @@
 ---
 title: "Learn With AI"
 created: "2026-12-21T12:58:24-05:00"
-updated: "2026-12-21T12:58:24-05:00"
+updated: "2026-12-23T04:28:27-05:00"
 type: resource
 summary: "A University of Maine toolkit for learners and educators pairing classroom strategies and background resources for generative AI with sample pathways, event recordings, and AI environmental-impact teaching materials."
 url: https://learnwithai.org/
@@ -43,7 +43,3 @@ K-12 and higher-education instructors, librarians, and faculty developers lookin
 ## Notes and caveats
 
 The site states no open license for reuse, so instructors should contact the project before republishing materials. Its resources and strategies are curated rather than peer reviewed, and the event archive mixes past and upcoming listings. The page asks visitors to use a non-mobile browser for better filtering, and the embedded collections depend on Google Sheets. The project's environmental comparisons are its own educational framing, not an independent audit.
-
-## Connected Concepts
-
-[[ai-literacy]], [[sustainability]], [[critical-thinking]], [[generative-ai]], [[prompt-engineering]], [[academic-integrity]], [[educational-policy-ai]]

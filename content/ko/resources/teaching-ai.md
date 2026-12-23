@@ -21,9 +21,9 @@ connected_resources: [pedagogical-promptbook, ai-infused-assignment-playbook]
 connected_concepts: [ai-literacy, critical-ai-literacy, writing-education, teacher-education, higher-ed, curriculum-design, pedagogical-patterns, academic-integrity, generative-ai, assessment, professional-training]
 title: "AI 가르치기: 고등교육의 강의계획서, 교수법, 모범 사례"
 summary: "EdTech Books의 오픈 액세스 편집 모음집으로, 고등교육 AI 강좌 50개의 장에서 강의계획서, 교수법, 윤리와 학문적 진실성 정책, 과제, 평가, 주별 계획, 모범 사례와 향후 계획을 기록하며 AI 리터러시, 글쓰기, 교사 양성, 분야별 실무를 아우릅니다."
-updated: "2026-12-16T20:49:36-05:00"
+updated: "2026-12-23T04:28:27-05:00"
 translation_of: "resources/teaching-ai"
-source_updated: "2026-12-16T10:58:00-05:00"
+source_updated: "2026-12-23T04:28:27-05:00"
 translation_note: "영어 페이지의 자동 번역이며, 아직 원어민의 검수를 받지 않았습니다."
 contributors: [editor]
 ai_assist:
@@ -52,17 +52,3 @@ AI를 둘러싼 추상적 논쟁이 아니라 구체적 모델을 필요로 하�
 ## 참고사항과 유의점
 
 이 모음집은 주로 미국 기관에서 학부와 대학원 수준으로 대면, 온라인, 혼합 형식으로 가르친 강좌를 기록합니다. 강좌 도구와 AI 정책은 빠르게 낡으므로, 독자는 도구가 아직 존재하는지, 기관 정책이 설명된 사용을 허용하는지 확인해야 합니다. CC BY-NC 라이선스는 출처를 밝히는 비상업적 목적의 재사용과 응용을 허용합니다.
-
-## 연결된 개념
-
-- [[ai-literacy]]
-- [[critical-ai-literacy]]
-- [[writing-education]]
-- [[teacher-education]]
-- [[higher-ed]]
-- [[curriculum-design]]
-- [[pedagogical-patterns]]
-- [[academic-integrity]]
-- [[generative-ai]]
-- [[assessment]]
-- [[professional-training]]

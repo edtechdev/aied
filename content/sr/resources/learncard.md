@@ -1,7 +1,7 @@
 ---
 title: "LearnCard"
 created: "2026-12-13T14:50:00-05:00"
-updated: "2026-12-16T20:53:48-05:00"
+updated: "2026-12-23T04:28:27-05:00"
 type: resource
 summary: "Новчаник, SDK и мрежа отвореног кода за W3C Verifiable Credentials, са CLI-јем и вештином за агенте за издавање значкова и MCP конектором који омогућава Claude-у или ChatGPT-у да чита ученикове акредитиве и сачува сажетке сесија назад као проверљиве записе."
 url: https://learncard.com/
@@ -19,7 +19,7 @@ level: [k 12, higher ed]
 confidence: high
 translation_of: resources/learncard
 translation_note: "Овај превод је машински генерисан са енглеске странице и још га није прегледао изворни говорник."
-source_updated: "2026-12-16T03:20:22-05:00"
+source_updated: "2026-12-23T04:28:27-05:00"
 contributors: [editor]
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
@@ -56,9 +56,3 @@ connected_concepts: [learner-identity, open-source, edtech-platform]
 Функције окренуте AI-ју почивају на плаћеним нивоима разговора, а конектор чита новчаник само ако му ученик то одобри. Издавање у продукцији је стварна радња: документација за агенте каже да се послати акредитив не може опозвати, а seed у `.env` датотеци неког фолдера је цео ауторитет издаваоца, па CLI правило „прво staging“ није церемонија. Дигитални значкови имају дугу историју слабог прихватања, а стандардни формат решава проверу, не и питање да ли је ико проверава.
 
 Иста фондација води LearnCloud, ScoutPass (новчаник World Scouting-а, за који наводи да је издао преко 70,000 значкова у првој недељи), SuperSkills! са LEGO Foundation-ом, Metaversity, Skills Bridge и Internet of Education.
-
-## Повезани појмови
-
-- [[learner-identity]]
-- [[open-source]]
-- [[edtech-platform]]

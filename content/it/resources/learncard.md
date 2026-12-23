@@ -1,7 +1,7 @@
 ---
 title: "LearnCard"
 created: "2026-12-13T14:40:00-05:00"
-updated: "2026-12-16T20:53:48-05:00"
+updated: "2026-12-23T04:28:27-05:00"
 type: resource
 summary: "Un portafoglio, un SDK e una rete open source per le credenziali verificabili W3C, con una CLI e una competenza per agenti per emettere badge e un connettore MCP che permette a Claude o a ChatGPT di leggere le credenziali di uno studente e di salvare i riassunti di sessione come registrazioni verificabili."
 url: https://learncard.com/
@@ -19,7 +19,7 @@ level: [k 12, higher ed]
 confidence: high
 translation_of: resources/learncard
 translation_note: "*Traduzione automatica della pagina in inglese, non ancora rivista da una persona di madrelingua.*"
-source_updated: "2026-12-16T03:20:22-05:00"
+source_updated: "2026-12-23T04:28:27-05:00"
 contributors: [editor]
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
@@ -56,9 +56,3 @@ Segreterie, progettisti di programmi e team di [[edtech-platform|piattaforma]] c
 Le funzioni rivolte all'IA si appoggiano a livelli di chat a pagamento, e il connettore legge un portafoglio solo se lo studente lo concede. L'emissione in produzione è un'azione del mondo reale: la documentazione per gli agenti dice che un invio non si può richiamare, e il seed nel `.env` di una cartella è tutta l'autorità dell'emittente, quindi la regola dello staging per primo nella CLI non è una formalità. I badge digitali hanno una lunga storia di scarsa adozione, e un formato standard risolve la verifica, non se qualcuno verifica.
 
 La stessa fondazione gestisce LearnCloud, ScoutPass (il portafoglio del World Scouting, che dice di aver emesso oltre 70,000 badge nella prima settimana), SuperSkills! con la LEGO Foundation, Metaversity, lo Skills Bridge e l'Internet of Education.
-
-## Concetti collegati
-
-- [[learner-identity]]
-- [[open-source]]
-- [[edtech-platform]]

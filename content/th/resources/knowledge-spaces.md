@@ -1,7 +1,7 @@
 ---
 title: "Knowledge Spaces"
 created: "2026-11-30T15:47:40-05:00"
-updated: "2026-12-09T22:45:00-05:00"
+updated: "2026-12-23T04:28:27-05:00"
 type: resource
 summary: "ชุดสกิล Claude Code Agent Skills จำนวนสิบสกิลที่ใช้ฟรีภายใต้สัญญาอนุญาต MIT ซึ่งเปลี่ยนเนื้อหาคอร์สให้เป็นกราฟความรู้ตามทฤษฎี Knowledge Space Theory การประเมินแบบปรับเหมาะ และแผนการสอนเฉพาะบุคคล"
 url: https://github.com/vanderbilt-data-science/knowledge-spaces
@@ -18,7 +18,7 @@ assessment: [assessment]
 audience: [instructors, instructional designers, educational technology developers, researchers]
 level: [higher ed]
 translation_of: "resources/knowledge-spaces"
-source_updated: "2026-12-16T03:20:22-05:00"
+source_updated: "2026-12-23T04:28:27-05:00"
 translation_note: "คำแปลนี้สร้างด้วยเครื่องแปลอัตโนมัติจากหน้าภาษาอังกฤษ และยังไม่ผ่านการตรวจทานโดยเจ้าของภาษา"
 contributors: [editor]
 ai_assist:
@@ -44,7 +44,3 @@ connected_concepts: [adaptive-learning, knowledge-graph, assessment, personalize
 ## ข้อสังเกตและข้อควรระวัง
 
 ที่เก็บโค้ดใช้สัญญาอนุญาต MIT และโคลนได้ฟรี แต่ไม่ใช่เครื่องมือที่ใช้ได้ด้วยตัวเอง: ต้องมี Claude Code CLI และ Python 3.9 ขึ้นไป และการใช้สกิลเหล่านี้กินโควตาการใช้งานโมเดลของ Anthropic ซอฟต์แวร์จึงฟรีแต่การอนุมานไม่ฟรี Claude ทำหน้าที่เป็นผู้เชี่ยวชาญโดเมนเมื่อเสนอความสัมพันธ์เชิงพื้นฐานก่อนเรียน และสกิลการตรวจสอบตรวจคุณสมบัติภายในทางคณิตศาสตร์และการศึกษา ไม่ได้ตรวจว่าความสัมพันธ์เหล่านั้นถูกต้องสำหรับหลักสูตรหนึ่ง ๆ หรือไม่ ผู้สอนยังต้องตรวจทานกราฟเอง โครงการนี้ยังใหม่ — สามคอมมิต ไม่มีการออกเวอร์ชัน และมี 35 ดาวกับ 5 ฟอร์กเมื่อตรวจเมื่อวันที่ 27 พฤศจิกายน 2026 — และบันทึกการมีส่วนร่วมของโครงการเองระบุว่าการตรวจสอบเชิงประจักษ์กับข้อมูลผู้เรียนจริงและการเชื่อมต่อกับ LMS ยังเป็นงานที่ต้องทำ
-
-## แนวคิดที่เชื่อมโยง
-
-[[adaptive-learning]], [[knowledge-graph]], [[assessment]], [[personalized-learning]], [[learning-analytics]], [[curriculum-design]], [[intelligent-tutoring]]

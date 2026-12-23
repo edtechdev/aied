@@ -1,7 +1,7 @@
 ---
 title: "LearnCard"
 created: "2026-12-13T15:00:00-05:00"
-updated: "2026-12-16T20:53:48-05:00"
+updated: "2026-12-23T04:28:27-05:00"
 type: resource
 summary: "W3C Verifiable Credentials کے لیے ایک اوپن سورس والٹ، SDK اور نیٹ ورک، ساتھ CLI اور ایجنٹ اسکل برائے بیج جاری کرنا، اور ایک MCP کنیکٹر جو Claude یا ChatGPT کو سیکھنے والے کی اسناد پڑھنے اور سیشن کے خلاصے قابلِ تصدیق ریکارڈ کے طور پر واپس محفوظ کرنے دیتا ہے۔"
 url: https://learncard.com/
@@ -19,7 +19,7 @@ level: [k 12, higher ed]
 confidence: high
 translation_of: resources/learncard
 translation_note: "انگریزی صفحے کا خودکار ترجمہ، جو ابھی تک کسی مقامی بولنے والے کے ذریعے جانچا نہیں گیا۔"
-source_updated: "2026-12-16T03:20:22-05:00"
+source_updated: "2026-12-23T04:28:27-05:00"
 contributors: [editor]
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
@@ -56,9 +56,3 @@ connected_concepts: [learner-identity, open-source, edtech-platform]
 AI کی طرف رُخ کرنے والی خصوصیات بامعاوضہ چیٹ ٹیئرز پر ٹکی ہیں، اور کنیکٹر والٹ صرف اُس وقت پڑھتا ہے جب سیکھنے والا اجازت دے۔ پروڈکشن میں جاری کرنا حقیقی دنیا کا عمل ہے: ایجنٹ دستاویزات کہتی ہیں کہ بھیجی گئی چیز واپس نہیں لی جا سکتی، اور کسی فولڈر کے `.env` میں موجود seed جاری کرنے والے کا سارا اختیار ہے، اس لیے CLI کا پہلے staging کا قاعدہ کوئی رسم نہیں۔ ڈیجیٹل بیجز کی کم اپٹیک کی طویل تاریخ ہے، اور معیاری فارمیٹ تصدیق کا مسئلہ حل کرتا ہے، یہ نہیں کہ کوئی تصدیق کرتا ہے یا نہیں۔
 
 یہی فاؤنڈیشن LearnCloud، ScoutPass (World Scouting کا والٹ، جس کے بارے میں وہ کہتی ہے کہ پہلے ہی ہفتے میں 70,000 سے زیادہ بیجز جاری کیے)، LEGO Foundation کے ساتھ SuperSkills!، Metaversity، Skills Bridge اور Internet of Education چلاتی ہے۔
-
-## منسلک تصورات
-
-- [[learner-identity]]
-- [[open-source]]
-- [[edtech-platform]]

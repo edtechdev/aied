@@ -1,7 +1,7 @@
 ---
 title: "LearnCard"
 created: "2026-12-13T14:40:00-05:00"
-updated: "2026-12-16T20:53:48-05:00"
+updated: "2026-12-23T04:28:27-05:00"
 type: resource
 summary: "Dompet, SDK dan rangkaian sumber terbuka untuk W3C Verifiable Credentials, dengan CLI dan kemahiran ejen untuk mengeluarkan lencana serta penyambung MCP yang membolehkan Claude atau ChatGPT membaca kelayakan pelajar dan menyimpan ringkasan sesi semula sebagai rekod yang boleh disahkan."
 url: https://learncard.com/
@@ -19,7 +19,7 @@ level: [k 12, higher ed]
 confidence: high
 translation_of: resources/learncard
 translation_note: "Ini terjemahan mesin bagi halaman bahasa Inggeris, belum disemak oleh penutur asli."
-source_updated: "2026-12-16T03:20:22-05:00"
+source_updated: "2026-12-23T04:28:27-05:00"
 contributors: [editor]
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
@@ -56,9 +56,3 @@ Pendaftar, pereka program dan pasukan [[edtech-platform|platform]] yang mahukan 
 Ciri yang menghadap AI bergantung pada tahap sembang berbayar, dan penyambung hanya membaca dompet jika pelajar membenarkannya. Mengeluarkan kelayakan dalam penggunaan sebenar ialah tindakan dunia nyata: dokumen ejen menyatakan penghantaran tidak boleh ditarik balik, dan seed dalam `.env` sesuatu folder ialah seluruh kuasa pengeluar, jadi peraturan CLI yang mengutamakan staging bukan formaliti. Lencana digital mempunyai sejarah panjang penerimaan yang rendah, dan format standard menyelesaikan pengesahan, bukan sama ada sesiapa mengesahkan.
 
 Yayasan yang sama mengendalikan LearnCloud, ScoutPass (dompet World Scouting, yang menurutnya mengeluarkan lebih daripada 70,000 lencana pada minggu pertamanya), SuperSkills! bersama LEGO Foundation, Metaversity, Skills Bridge, dan Internet of Education.
-
-## Konsep berkaitan
-
-- [[learner-identity]]
-- [[open-source]]
-- [[edtech-platform]]

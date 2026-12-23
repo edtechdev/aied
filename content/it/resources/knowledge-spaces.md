@@ -16,9 +16,9 @@ audience: [instructors, instructional designers, educational technology develope
 level: [higher ed]
 connected_concepts: [adaptive-learning, knowledge-graph, assessment, personalized-learning, learning-analytics, curriculum-design, intelligent-tutoring]
 created: "2026-11-28T18:30:00-05:00"
-updated: "2026-12-09T22:45:00-05:00"
+updated: "2026-12-23T04:28:27-05:00"
 translation_of: resources/knowledge-spaces
-source_updated: "2026-12-16T03:20:22-05:00"
+source_updated: "2026-12-23T04:28:27-05:00"
 translation_note: "*Traduzione automatica della pagina in inglese, non ancora rivista da una persona di madrelingua.*"
 contributors: [editor]
 ai_assist:
@@ -43,7 +43,3 @@ Docenti che vogliono vedere la struttura di prerequisiti dietro un corso, [[stak
 ## Note e avvertenze
 
 Il repository è con licenza MIT e liberamente clonabile, ma non è uno strumento autonomo: richiede la CLI di Claude Code e Python 3.9 o successivo, e usare le skill consuma l'uso dei modelli Anthropic, per cui il software è gratuito mentre l'inferenza non lo è. Claude agisce come esperto di dominio quando propone i prerequisiti, e la skill di validazione verifica proprietà matematiche ed educative interne, non se quelle relazioni siano corrette per un curricolo particolare; un docente deve comunque rivedere il grafo. Il progetto è giovane — tre commit, nessuna release e 35 stelle e 5 fork al controllo del 27 novembre 2026 — e le sue stesse note per chi contribuisce elencano la validazione empirica su dati reali di studenti e l'integrazione con un LMS come lavoro ancora da fare.
-
-## Concetti collegati
-
-[[adaptive-learning|Apprendimento adattivo]], [[knowledge-graph|grafo della conoscenza]], [[assessment|valutazione]], [[personalized-learning|apprendimento personalizzato]], [[learning-analytics|analitiche dell'apprendimento]], [[curriculum-design|progettazione curricolare]], [[intelligent-tutoring|tutoraggio intelligente]]

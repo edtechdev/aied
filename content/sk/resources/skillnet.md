@@ -1,7 +1,7 @@
 ---
 title: "SkillNet"
 created: "2026-12-04T10:43:15-05:00"
-updated: "2026-12-04T10:43:15-05:00"
+updated: "2026-12-23T04:28:27-05:00"
 type: resource
 summary: "Konštruktor kurzov s otvoreným zdrojovým kódom na vlastnom hostingu, ktorý z témy alebo nahratých dokumentov vytvorí lekcie, cvičenia, tútora opretého o zdroje a rozhrania generované za behu pomocou OpenUI."
 url: https://skillnet.es/
@@ -19,7 +19,7 @@ confidence: high
 connected_concepts: [adaptive-learning, generative-ai, personalized-learning, open-source]
 contributors: [editor]
 translation_of: resources/skillnet
-source_updated: "2026-12-16T14:34:11-05:00"
+source_updated: "2026-12-23T04:28:27-05:00"
 translation_note: "Automatický strojový preklad tejto anglickej stránky, ktorý ešte nebol skontrolovaný rodeným hovorcom."
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
@@ -43,10 +43,3 @@ Tímy [[adaptive-learning|adaptívneho učenia]], ktoré chcú celý zásobník 
 ## Poznámky a výhrady
 
 Samohostovanie je model prístupu: softvér je zadarmo, ale inferenciu modelu platíte vy, cez poskytovateľa kompatibilného s OpenAI alebo lokálny model. OpenUI je na API 0.2.x, o ktorom jeho vlastní integrátori očakávajú, že sa bude lámať, preto SkillNet pripína presné verzie a drží si test posunu. Vypnutá reaktívna vrstva je skutočným limitom [[personalized-learning|personalizácie]]: systém môže meniť, ktoré rozhranie študent vidí, ale nemôže mu dovoliť konať cez neho a vrátiť to späť. Vlastné rámcovanie stránky je, že dobre generovať interaktívne zážitky je stále drahé a pomalé a že najskoršie príklady sú demonštrácie, nie všeobecná schopnosť.
-
-## Prepojené koncepty
-
-- [[generative-ai|Generatívna AI]]
-- [[adaptive-learning|Adaptívne učenie]]
-- [[personalized-learning|Personalizované učenie]]
-- [[open-source|Open source]]

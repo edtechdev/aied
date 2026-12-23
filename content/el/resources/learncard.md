@@ -1,7 +1,7 @@
 ---
 title: "LearnCard"
 created: "2026-12-13T14:30:00-05:00"
-updated: "2026-12-16T20:53:48-05:00"
+updated: "2026-12-23T04:28:27-05:00"
 type: resource
 summary: "Ένα πορτοφόλι, SDK και δίκτυο ανοιχτού κώδικα για W3C Verifiable Credentials, με CLI και skill για agents για την έκδοση σημάτων, και connector MCP που επιτρέπει στο Claude ή στο ChatGPT να διαβάζει τα διαπιστευτήρια ενός εκπαιδευόμενου και να αποθηκεύει συνόψεις συνεδρίας ως επαληθεύσιμα αρχεία."
 url: https://learncard.com/
@@ -19,7 +19,7 @@ level: [k 12, higher ed]
 confidence: high
 translation_of: resources/learncard
 translation_note: "Αυτόματη μηχανική μετάφραση αυτής της αγγλικής σελίδας, που δεν έχει ακόμη ελεγχθεί από φυσικό ομιλητή."
-source_updated: "2026-12-16T03:20:22-05:00"
+source_updated: "2026-12-23T04:28:27-05:00"
 contributors: [editor]
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
@@ -56,9 +56,3 @@ connected_concepts: [learner-identity, open-source, edtech-platform]
 Οι λειτουργίες που απευθύνονται στην ΤΝ στηρίζονται σε πληρωμένα επίπεδα συνομιλίας, και ο connector διαβάζει πορτοφόλι μόνο αν το επιτρέψει ο εκπαιδευόμενος. Η έκδοση σε παραγωγή είναι πράξη στον πραγματικό κόσμο: η τεκμηρίωση για agents λέει ότι μια αποστολή δεν ανακαλείται, και το seed στο `.env` ενός φακέλου είναι όλη η εξουσία του εκδότη, άρα ο κανόνας του staging στο CLI δεν είναι τυπικότητα. Τα ψηφιακά σήματα έχουν μακρά ιστορία χαμηλής υιοθέτησης, και μια τυπική μορφή λύνει την επαλήθευση, όχι το αν κάποιος επαληθεύει.
 
 Το ίδιο ίδρυμα τρέχει το LearnCloud, το ScoutPass (το πορτοφόλι του World Scouting, που λέει ότι εξέδωσε πάνω από 70,000 σήματα την πρώτη του εβδομάδα), το SuperSkills! με το Ίδρυμα LEGO, το Metaversity, το Skills Bridge και το Internet of Education.
-
-## Συνδεδεμένες έννοιες
-
-- [[learner-identity]]
-- [[open-source]]
-- [[edtech-platform]]

@@ -1,7 +1,7 @@
 ---
 title: "LearnCard"
 created: "2026-12-13T14:30:00-05:00"
-updated: "2026-12-16T20:53:48-05:00"
+updated: "2026-12-23T04:28:27-05:00"
 type: resource
 summary: "Open-source peněženka, SDK a síť pro W3C Verifiable Credentials s CLI a agentním skillem pro vydávání odznaků a s MCP konektorem, který umožňuje Claude nebo ChatGPT číst žákovy kvalifikace a ukládat shrnutí sezení zpět jako ověřitelné záznamy."
 url: https://learncard.com/
@@ -19,7 +19,7 @@ level: [k 12, higher ed]
 confidence: high
 translation_of: resources/learncard
 translation_note: "Automatický strojový překlad této anglické stránky, který ještě nebyl zkontrolován rodilým mluvčím."
-source_updated: "2026-12-16T03:20:22-05:00"
+source_updated: "2026-12-23T04:28:27-05:00"
 contributors: [editor]
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
@@ -56,9 +56,3 @@ Pro matrikáře, návrháře programů a týmy [[edtech-platform|platform]], kte
 Funkce obrácené k AI stojí na placených úrovních chatu a konektor čte peněženku jen tehdy, když to žák povolí. Vydávání v produkci je zásah do reálného světa: agentní dokumentace uvádí, že odeslání nelze vzít zpět, a seed v `.env` složky je veškerá autorita vydavatele, takže pravidlo CLI „nejdřív staging“ není formalita. Digitální odznaky mají dlouhou historii nízkého přijetí a standardní formát řeší ověřování, ne to, zda někdo ověřovat bude.
 
 Stejná nadace provozuje LearnCloud, ScoutPass (peněženku World Scouting, která podle ní vydala přes 70,000 odznaků v prvním týdnu), SuperSkills! s LEGO Foundation, Metaversity, Skills Bridge a Internet of Education.
-
-## Související pojmy
-
-- [[learner-identity]]
-- [[open-source]]
-- [[edtech-platform]]

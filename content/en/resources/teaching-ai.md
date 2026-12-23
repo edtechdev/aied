@@ -1,7 +1,7 @@
 ---
 title: "Teaching AI: Syllabi, Pedagogy, and Best Practices in Higher Education"
 created: "2026-12-16T10:58:00-05:00"
-updated: "2026-12-16T10:58:00-05:00"
+updated: "2026-12-23T04:28:27-05:00"
 type: resource
 summary: "An open-access edited collection of 50 higher-education AI course chapters, documenting course syllabi, pedagogy, ethics and integrity policies, assignments, assessment, week-by-week outlines, best practices, and future plans across AI literacy, writing, educator preparation, and disciplinary practice."
 url: https://edtechbooks.org/teaching_ai
@@ -48,17 +48,3 @@ Higher-education instructors, instructional designers, faculty developers, curri
 ## Notes and caveats
 
 The collection documents courses taught in face-to-face, online, and blended formats at undergraduate and graduate levels, mostly in U.S. institutions. Course tools and AI policies age quickly, so readers should check whether a tool still exists and whether a local policy permits the described use. The CC BY-NC license permits reuse and adaptation for noncommercial purposes with attribution.
-
-## Connected Concepts
-
-- [[ai-literacy]]
-- [[critical-ai-literacy]]
-- [[writing-education]]
-- [[teacher-education]]
-- [[higher-ed]]
-- [[curriculum-design]]
-- [[pedagogical-patterns]]
-- [[academic-integrity]]
-- [[generative-ai]]
-- [[assessment]]
-- [[professional-training]]

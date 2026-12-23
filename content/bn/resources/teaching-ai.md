@@ -21,9 +21,9 @@ connected_resources: [pedagogical-promptbook, ai-infused-assignment-playbook]
 connected_concepts: [ai-literacy, critical-ai-literacy, writing-education, teacher-education, higher-ed, curriculum-design, pedagogical-patterns, academic-integrity, generative-ai, assessment, professional-training]
 title: "Teaching AI: Syllabi, Pedagogy, and Best Practices in Higher Education"
 summary: "উচ্চশিক্ষার এআই কোর্স নিয়ে 50টি অধ্যায়ের একটি উন্মুক্ত-অ্যাক্সেস সম্পাদিত সংকলন, যা কোর্স-সিলেবাস, শিক্ষণপদ্ধতি, নৈতিকতা ও সততার নীতি, অ্যাসাইনমেন্ট, মূল্যায়ন, সপ্তাহভিত্তিক রূপরেখা, সেরা চর্চা ও ভবিষ্যৎ পরিকল্পনা নথিভুক্ত করে — এআই সাক্ষরতা, লেখন, শিক্ষক প্রস্তুতি ও শৃঙ্খলাভিত্তিক চর্চা জুড়ে।"
-updated: "2026-12-16T20:43:54-05:00"
+updated: "2026-12-23T04:28:27-05:00"
 translation_of: "resources/teaching-ai"
-source_updated: "2026-12-16T10:58:00-05:00"
+source_updated: "2026-12-23T04:28:27-05:00"
 translation_note: "ইংরেজি পাতার এই স্বয়ংক্রিয় অনুবাদ, এখনও মাতৃভাষিক বক্তার দ্বারা পর্যালোচনা করা হয়নি।"
 contributors: [editor]
 ai_assist:
@@ -52,17 +52,3 @@ ai_assist:
 ## টীকা ও সতর্কতা
 
 সংকলনটি শেখানো কোর্স নথিভুক্ত করে যেগুলো মুখোমুখি, অনলাইন ও মিশ্র মাধ্যমে স্নাতক ও স্নাতকোত্তর স্তরে, বেশিরভাগই মার্কিন প্রতিষ্ঠানে চলেছে। কোর্সের সরঞ্জাম ও এআই নীতি দ্রুত পুরোনো হয়, তাই পাঠকেরা যাচাই করবেন কোনো সরঞ্জাম এখনো আছে কি না এবং স্থানীয় নীতি বর্ণিত ব্যবহারের অনুমতি দেয় কি না। CC BY-NC লাইসেন্স নাম-উল্লেখসহ অবাণিজ্যিক উদ্দেশ্যে পুনর্ব্যবহার ও অভিযোজনের অনুমতি দেয়।
-
-## সংযুক্ত ধারণা
-
-- [[ai-literacy]]
-- [[critical-ai-literacy]]
-- [[writing-education]]
-- [[teacher-education]]
-- [[higher-ed]]
-- [[curriculum-design]]
-- [[pedagogical-patterns]]
-- [[academic-integrity]]
-- [[generative-ai]]
-- [[assessment]]
-- [[professional-training]]

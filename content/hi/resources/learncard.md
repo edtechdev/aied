@@ -1,7 +1,7 @@
 ---
 title: "LearnCard"
 created: "2026-12-13T14:40:00-05:00"
-updated: "2026-12-16T20:53:48-05:00"
+updated: "2026-12-23T04:28:27-05:00"
 type: resource
 summary: "W3C Verifiable Credentials के लिए एक ओपन-सोर्स वॉलेट, SDK और नेटवर्क, साथ में बैज जारी करने के लिए CLI और एजेंट स्किल, और एक MCP कनेक्टर जो Claude या ChatGPT को शिक्षार्थी के क्रेडेंशियल पढ़ने और सत्र-सारांश को सत्यापन-योग्य रिकॉर्ड के रूप में वापस सहेजने देता है।"
 url: https://learncard.com/
@@ -19,7 +19,7 @@ level: [k 12, higher ed]
 confidence: high
 translation_of: resources/learncard
 translation_note: "यह अंग्रेज़ी पेज का ऑटोमैटिक अनुवाद है और इसकी अभी तक किसी मूल भाषी ने समीक्षा नहीं की है।"
-source_updated: "2026-12-16T03:20:22-05:00"
+source_updated: "2026-12-23T04:28:27-05:00"
 contributors: [editor]
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
@@ -56,9 +56,3 @@ connected_concepts: [learner-identity, open-source, edtech-platform]
 AI-उन्मुख सुविधाएँ सशुल्क चैट श्रेणियों पर टिकी हैं, और कनेक्टर वॉलेट तभी पढ़ता है जब शिक्षार्थी अनुमति दे। उत्पादन में जारी करना वास्तविक दुनिया की कार्रवाई है: एजेंट दस्तावेज़ कहते हैं कि भेजा गया क्रेडेंशियल वापस नहीं लिया जा सकता, और किसी फ़ोल्डर की `.env` में मौजूद seed ही जारीकर्ता का पूरा अधिकार है, इसलिए CLI का staging-पहले नियम दिखावा नहीं है। डिजिटल बैजों का कम अपनाए जाने का लंबा इतिहास रहा है, और मानक प्रारूप सत्यापन हल करता है, यह नहीं कि कोई सत्यापित करता भी है या नहीं।
 
 यही फ़ाउंडेशन LearnCloud, ScoutPass (World Scouting का वॉलेट, जो इसके अनुसार अपने पहले सप्ताह में 70,000 से अधिक बैज जारी कर चुका), LEGO Foundation के साथ SuperSkills!, Metaversity, Skills Bridge और Internet of Education चलाता है।
-
-## संबंधित अवधारणाएँ
-
-- [[learner-identity]]
-- [[open-source]]
-- [[edtech-platform]]

@@ -21,9 +21,9 @@ connected_resources: [teaching-ai, pedagogical-promptbook, ai-infused-assignment
 connected_concepts: [ai-literacy, critical-ai-literacy, learning-design, curriculum-design, process-oriented-assessment, assessment, authentic-assessment, academic-integrity, ai-detection, ai-use-disclosure, framing-ai-use-for-students, educational-policy-ai, educational-development, intelligent-tutoring, generative-ai, llm, agentic-ai, student-ai-interaction, privacy, scaffolding, metacognition, feedback, higher-ed]
 title: "GT Academic AI Playbook"
 summary: "Georgia Tech-এর 67টি কোর্স-উদ্যোগের একটি উন্মুক্ত-অ্যাক্সেস সংকলন, যা নথিভুক্ত করে শিক্ষকেরা কীভাবে এআই ব্যবহার করেছেন, এআই সম্পর্কে শিখিয়েছেন ও এআইয়ের জবাবে শিক্ষাদান পুনর্নকশা করেছেন, শেষে চারটি বিষয়ভিত্তিক 20টি সংশ্লেষিত শিক্ষাসহ।"
-updated: "2026-12-16T20:43:54-05:00"
+updated: "2026-12-23T04:28:27-05:00"
 translation_of: "resources/georgia-tech-academic-ai-playbook"
-source_updated: "2026-12-16T14:34:11-05:00"
+source_updated: "2026-12-23T04:28:27-05:00"
 translation_note: "ইংরেজি পাতার এই স্বয়ংক্রিয় অনুবাদ, এখনও মাতৃভাষিক বক্তার দ্বারা পর্যালোচনা করা হয়নি।"
 contributors: [editor]
 ai_assist:
@@ -52,29 +52,3 @@ ai_assist:
 শিক্ষকেরা নিজেদের সংস্করণ নকশার আগে একটি কাছাকাছি উদাহরণ খুঁজতে শৃঙ্খলা বা কোর্স-প্রেক্ষাপট অনুযায়ী playbookটি খুঁজতে পারেন, আর তিনটি ভাগের নাম থেকে সহজেই বোঝা যায় একটি play এআই ব্যবহার নিয়ে, এআই শেখানো নিয়ে, নাকি এআইয়ের উপস্থিতির জবাব দেওয়া নিয়ে। অধ্যায়গুলো [[learning-design|কোর্স নকশা]]র সুনির্দিষ্ট পছন্দ মডেল করে [[ai-literacy|এআই সাক্ষরতা]] ও [[process-oriented-assessment|প্রক্রিয়া-কেন্দ্রিক মূল্যায়ন]]ের জন্য, আর শিক্ষার অধ্যায়টি অনুষদ-বিকাশক ও বিভাগীয় নেতাদের জন্য একটি সংক্ষিপ্ত ব্রিফিং।
 
 সংকলনটি একই প্রতিষ্ঠানের বর্ণনামূলক চর্চা-প্রতিবেদন, একটি অভ্যন্তরীণ আবেদনের আহ্বানের মাধ্যমে বাছাই করা (139টি প্রথম আবেদন ও পরে 38টি প্রস্তাব), নিয়ন্ত্রিত ফলাফল-গবেষণার সংকলন নয়। ফলাফলগুলো বেশিরভাগই শিক্ষকদের নিজস্ব বিবরণ, নির্দিষ্ট সরঞ্জামের বিবরণ কালের সঙ্গে পুরোনো হবে, আর সংশ্লেষিত শিক্ষাগুলো স্ব-নির্বাচিত শ্রেণিকক্ষ উদাহরণের সংকলন সম্পর্কে সম্পাদকদের ব্যাখ্যা।
-
-## সংযুক্ত ধারণা
-
-- [[ai-literacy]]
-- [[critical-ai-literacy]]
-- [[learning-design]]
-- [[curriculum-design]]
-- [[process-oriented-assessment]]
-- [[assessment]]
-- [[authentic-assessment]]
-- [[academic-integrity]]
-- [[ai-detection]]
-- [[ai-use-disclosure]]
-- [[framing-ai-use-for-students]]
-- [[educational-policy-ai]]
-- [[educational-development]]
-- [[intelligent-tutoring]]
-- [[generative-ai]]
-- [[llm]]
-- [[agentic-ai]]
-- [[student-ai-interaction]]
-- [[privacy]]
-- [[scaffolding]]
-- [[metacognition]]
-- [[feedback]]
-- [[higher-ed]]

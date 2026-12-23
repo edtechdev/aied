@@ -1,7 +1,7 @@
 ---
 title: "Experience AI"
 created: "2026-12-13T14:40:00-05:00"
-updated: "2026-12-13T14:40:00-05:00"
+updated: "2026-12-23T04:28:27-05:00"
 type: resource
 summary: "Darussan AI da koyon naʼura na kyauta da aka shirya don aji ga shekaru 8 zuwa 16 daga Gidauniyar Raspberry Pi da Google DeepMind: tsare-tsaren darasi, nunin faifai, takardun aiki, bidiyo, kimantawa da jerin kalmomi, ana saukar da su da asusu kyauta."
 url: https://experience-ai.org/
@@ -17,7 +17,7 @@ level: [k 12]
 confidence: high
 translation_of: resources/experience-ai
 translation_note: "Wannan shafi fassarar inji ne daga shafin Turanci, ba a duba shi da masu jin harshen ba tukuna."
-source_updated: "2026-12-13T09:14:17-05:00"
+source_updated: "2026-12-23T04:28:27-05:00"
 contributors: [editor]
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
@@ -46,10 +46,3 @@ Malaman sakandare da shugabannin ƙungiya waɗanda ba su da asalin AI, da [[curr
 ## Bayanai da gargadi
 
 Saukarwa tana buƙatar asusun Raspberry Pi Foundation kyauta da ɗan gajeren fom kan yadda za a yi amfani da kayan, don haka wannan kyauta ne da asusu maimakon saukarwa a buɗe. Sharuɗɗan shafin sun tanadi mallakar fasaha a cikin abun cikinsa kuma sun bayyana babu lasisi mai buɗe ido, don haka sake amfani fiye da koyarwa a aji yana buƙatar izini. Ƙididdigar isa na shirin — dubban malamai, miliyoyin ɗalibai, fiye da ƙasashe 180 — rahoton tasirin aikin kansa ne. Kayan yana ɗauke da tambarin sabuntawa, kuma shafin yana ba da kusan siga arbaʼin da aka daidaita ga yanki, wasu an yi su tare da ƙungiyoyin abokan hulɗa na gida.
-
-## Raʼayoyin da ke da alaƙa
-
-- [[ai-literacy]]
-- [[machine-learning]]
-- [[generative-ai]]
-- [[curriculum-design]]

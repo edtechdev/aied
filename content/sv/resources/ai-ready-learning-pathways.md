@@ -19,9 +19,9 @@ connected_resources: [experience-ai, learning-design-wiki]
 connected_concepts: [ai-literacy, pedagogical-patterns, secondary-education, k-12, curriculum-design, scaffolding, metacognition, authentic-assessment, career-development-and-readiness, formative-assessment]
 title: "Lärandevägar rustade för AI"
 summary: "Digital Promises kostnadsfria K-12-program som parar åtta AI Interaction Routines för att planera elev–AI-interaktioner med en verktygslåda för pedagoger för att bädda in AI-kunnighet och branschanpassade meriter i befintliga kurser."
-updated: "2026-12-16T20:49:36-05:00"
+updated: "2026-12-23T04:28:27-05:00"
 translation_of: "resources/ai-ready-learning-pathways"
-source_updated: "2026-12-16T08:25:18-05:00"
+source_updated: "2026-12-23T04:28:27-05:00"
 translation_note: "Automatisk maskinöversättning av denna engelska sida, ännu inte granskad av en modersmålstalare."
 contributors: [editor]
 ai_assist:
@@ -59,16 +59,3 @@ K-12-lärare, instruktionscoacher och läroplansansvariga som vill ha en upprepb
 ## Anteckningar och förbehåll
 
 Programmet rapporterar ingen studie av läranderesultat. Rutinerna är designstöd, och påståenden om meriternas nytta och karriärvägar är Digital Promises programramning snarare än oberoende fynd. Skolor bör verifiera att en merit erkänns av lokala arbetsgivare och passar examenskrav, och granska data- och integritetsvillkor innan de inför en leverantörsplattform. Programmet beskriver sina verktyg som kostnadsfria men anger ingen öppen licens, så återanvändning utanför verktygslådan bör kontrolleras.
-
-## Anslutna begrepp
-
-- [[ai-literacy]]
-- [[pedagogical-patterns]]
-- [[secondary-education]]
-- [[k-12]]
-- [[curriculum-design]]
-- [[scaffolding]]
-- [[metacognition]]
-- [[authentic-assessment]]
-- [[career-development-and-readiness]]
-- [[formative-assessment]]

@@ -21,9 +21,9 @@ connected_resources: [teaching-ai, pedagogical-promptbook, ai-infused-assignment
 connected_concepts: [ai-literacy, critical-ai-literacy, learning-design, curriculum-design, process-oriented-assessment, assessment, authentic-assessment, academic-integrity, ai-detection, ai-use-disclosure, framing-ai-use-for-students, educational-policy-ai, educational-development, intelligent-tutoring, generative-ai, llm, agentic-ai, student-ai-interaction, privacy, scaffolding, metacognition, feedback, higher-ed]
 title: "GT Academic AI Playbook"
 summary: "Una raccolta ad accesso aperto di 67 iniziative di corso del Georgia Tech che documenta come i docenti hanno usato l'IA, insegnato l'IA e riprogettato l'insegnamento in risposta all'IA, seguita da 20 lezioni sintetizzate in quattro temi."
-updated: "2026-12-16T20:43:54-05:00"
+updated: "2026-12-23T04:28:27-05:00"
 translation_of: "resources/georgia-tech-academic-ai-playbook"
-source_updated: "2026-12-16T14:34:11-05:00"
+source_updated: "2026-12-23T04:28:27-05:00"
 translation_note: "Traduzione automatica della pagina in inglese, non ancora rivista da una persona di madrelingua."
 contributors: [editor]
 ai_assist:
@@ -52,29 +52,3 @@ Per la valutazione e le politiche, le lezioni raccomandano prove dal processo e 
 I docenti possono cercare nel playbook per disciplina o contesto di corso per trovare un esempio vicino prima di progettare la propria versione, e le tre etichette di sezione permettono di vedere facilmente se un contributo riguarda l'uso dell'IA, l'insegnamento dell'IA o la risposta alla presenza dell'IA. I capitoli modellano scelte concrete di [[learning-design|progettazione dei corsi]] per l'[[ai-literacy|alfabetizzazione all'IA]] e la [[process-oriented-assessment|valutazione orientata al processo]], e il capitolo delle lezioni è un briefing compatto per formatori dei docenti e responsabili di dipartimento.
 
 La raccolta è una documentazione descrittiva di praticanti di un solo ateneo, selezionata tramite un invito interno a presentare contributi (139 candidature iniziali più 38 proposte successive), non un insieme di studi controllati sui risultati. I risultati sono per lo più resoconti degli stessi docenti, i dettagli specifici degli strumenti invecchieranno e le lezioni sintetizzate sono l'interpretazione dei curatori di un insieme auto-selezionato di esempi di aula.
-
-## Concetti collegati
-
-- [[ai-literacy]]
-- [[critical-ai-literacy]]
-- [[learning-design]]
-- [[curriculum-design]]
-- [[process-oriented-assessment]]
-- [[assessment]]
-- [[authentic-assessment]]
-- [[academic-integrity]]
-- [[ai-detection]]
-- [[ai-use-disclosure]]
-- [[framing-ai-use-for-students]]
-- [[educational-policy-ai]]
-- [[educational-development]]
-- [[intelligent-tutoring]]
-- [[generative-ai]]
-- [[llm]]
-- [[agentic-ai]]
-- [[student-ai-interaction]]
-- [[privacy]]
-- [[scaffolding]]
-- [[metacognition]]
-- [[feedback]]
-- [[higher-ed]]

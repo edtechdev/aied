@@ -1,7 +1,7 @@
 ---
 title: "LearnCard"
 created: "2026-12-13T14:50:00-05:00"
-updated: "2026-12-16T20:53:48-05:00"
+updated: "2026-12-23T04:28:27-05:00"
 type: resource
 summary: "กระเป๋าเงิน SDK และเครือข่ายโอเพนซอร์สสำหรับ W3C Verifiable Credentials พร้อม CLI และ agent skill สำหรับออกแบดจ์ และคอนเนกเตอร์ MCP ที่ให้ Claude หรือ ChatGPT อ่านข้อมูลรับรองของผู้เรียนและบันทึกสรุปเซสชันกลับเป็นบันทึกที่ตรวจสอบได้"
 url: https://learncard.com/
@@ -19,7 +19,7 @@ level: [k 12, higher ed]
 confidence: high
 translation_of: resources/learncard
 translation_note: "คำแปลนี้สร้างด้วยเครื่องแปลอัตโนมัติจากหน้าภาษาอังกฤษ และยังไม่ผ่านการตรวจทานโดยเจ้าของภาษา"
-source_updated: "2026-12-16T03:20:22-05:00"
+source_updated: "2026-12-23T04:28:27-05:00"
 contributors: [editor]
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
@@ -56,9 +56,3 @@ connected_concepts: [learner-identity, open-source, edtech-platform]
 ฟีเจอร์ที่หันหน้าเข้าหา AI ต้องพึ่งระดับการสมัครสมาชิกแบบชำระเงิน และคอนเนกเตอร์จะอ่านกระเป๋าเงินก็ต่อเมื่อผู้เรียนอนุญาต การออกในสภาพการใช้งานจริงเป็นการกระทำในโลกจริง: เอกสารของเอเจนต์ระบุว่าการส่งไม่สามารถเรียกคืนได้ และ seed ใน `.env` ของโฟลเดอร์คืออำนาจทั้งหมดของผู้ออก กฎ staging-first ของ CLI จึงมิใช่พิธีกรรม แบดจ์ดิจิทัลมีประวัติการนำไปใช้น้อยมายาวนาน และรูปแบบมาตรฐานแก้ปัญหาการตรวจสอบ ไม่ใช่คำถามว่าใครจะตรวจสอบหรือไม่
 
 มูลนิธิเดียวกันนี้ดำเนิน LearnCloud, ScoutPass (กระเป๋าเงินของ World Scouting ซึ่งระบุว่าออกแบดจ์ไปแล้วกว่า 70,000 แบดจ์ในสัปดาห์แรก), SuperSkills! กับ LEGO Foundation, Metaversity, Skills Bridge และ Internet of Education
-
-## แนวคิดที่เชื่อมโยง
-
-- [[learner-identity]]
-- [[open-source]]
-- [[edtech-platform]]

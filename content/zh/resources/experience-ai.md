@@ -1,7 +1,7 @@
 ---
 title: "Experience AI"
 created: "2026-12-13T15:00:00-05:00"
-updated: "2026-12-19T13:30:44-05:00"
+updated: "2026-12-23T04:28:27-05:00"
 type: resource
 summary: "面向 8 至 16 岁学习者的免费课堂可用 AI 与机器学习课程，来自 Raspberry Pi Foundation 与 Google DeepMind：教案、幻灯片、练习纸、视频、评估与词汇表，用免费账户即可下载。"
 url: https://experience-ai.org/
@@ -17,7 +17,7 @@ level: [k 12]
 confidence: high
 translation_of: resources/experience-ai
 translation_note: "本页是英文页面的机器翻译，尚未经母语者审校。"
-source_updated: "2026-12-13T09:14:17-05:00"
+source_updated: "2026-12-23T04:28:27-05:00"
 contributors: [editor]
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1214
@@ -50,10 +50,3 @@ connected_concepts: [ai-literacy, machine-learning, generative-ai, curriculum-de
 ## 说明与注意事项
 
 下载需要一个免费的 Raspberry Pi Foundation 账户，并填写一份关于资源用途的简短表单，所以这是“有账户即可免费”，而不是开放下载。站点条款保留其内容的知识产权，并声明没有开放许可，因此在课堂教学之外复用需要获得许可。项目的覆盖数字——数万名教育者、数百万学习者、180 多个国家——出自其自身的影响力报告。材料带有更新标记，站点提供约四十种本地化版本，其中一些是与当地合作机构共同制作的。
-
-## 关联概念
-
-- [[ai-literacy]]
-- [[machine-learning]]
-- [[generative-ai]]
-- [[curriculum-design]]

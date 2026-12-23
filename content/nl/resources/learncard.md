@@ -1,7 +1,7 @@
 ---
 title: "LearnCard"
 created: "2026-12-13T14:40:00-05:00"
-updated: "2026-12-16T20:53:48-05:00"
+updated: "2026-12-23T04:28:27-05:00"
 type: resource
 summary: "Een opensource-wallet, SDK en netwerk voor W3C Verifiable Credentials, met een CLI en agentskill voor het uitgeven van badges en een MCP-connector waarmee Claude of ChatGPT de credentials van een lerende kan lezen en sessiesamenvattingen kan opslaan als verifieerbare records."
 url: https://learncard.com/
@@ -19,7 +19,7 @@ level: [k 12, higher ed]
 confidence: high
 translation_of: resources/learncard
 translation_note: "Automatische machinale vertaling van deze Engelse pagina, nog niet nagekeken door een moedertaalspreker."
-source_updated: "2026-12-16T03:20:22-05:00"
+source_updated: "2026-12-23T04:28:27-05:00"
 contributors: [editor]
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
@@ -56,9 +56,3 @@ Registrars, programmamakers en [[edtech-platform|platform]]teams die overdraagba
 De AI-gerichte functies leunen op betaalde chatniveaus, en de connector leest een wallet alleen als de lerende dat toestaat. Uitgeven in productie is een handeling in de echte wereld: de agentdocumentatie zegt dat een verzending niet kan worden teruggedraaid, en de seed in de `.env` van een map is de volledige bevoegdheid van de uitgever, dus de staging-first-regel van de CLI is geen formaliteit. Digitale badges kennen een lange geschiedenis van geringe opname, en een standaardformaat lost verificatie op, niet of iemand verifieert.
 
 Dezelfde stichting runt LearnCloud, ScoutPass (de wallet van World Scouting, die volgens haar in de eerste week meer dan 70,000 badges uitgaf), SuperSkills! met de LEGO Foundation, Metaversity, de Skills Bridge en het Internet of Education.
-
-## Gerelateerde concepten
-
-- [[learner-identity]]
-- [[open-source]]
-- [[edtech-platform]]

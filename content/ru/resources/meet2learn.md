@@ -1,7 +1,7 @@
 ---
 title: "Meet2Learn"
 created: "2026-12-13T14:50:00-05:00"
-updated: "2026-12-13T14:50:00-05:00"
+updated: "2026-12-23T04:28:27-05:00"
 type: resource
 summary: "Бесплатный дайджест исследований об ИИ в образовании простым языком — 2,618 резюме по 11 темам — с блоком источника на каждой странице и синтезом на уровне концепций, включая более старые и платные исследования, которых нет в этой базе знаний."
 url: https://meet2learn.com/
@@ -16,7 +16,7 @@ level: [k 12, higher ed]
 confidence: high
 translation_of: resources/meet2learn
 translation_note: "Автоматический перевод данной английской страницы, не проверенный носителем языка."
-source_updated: "2026-12-16T14:34:11-05:00"
+source_updated: "2026-12-23T04:28:27-05:00"
 contributors: [editor]
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
@@ -50,9 +50,3 @@ Meet2Learn и страницы AI Ed на edtechdev.github.io/aied близки 
 ## Примечания и оговорки
 
 Чтение не требует аккаунта, а лайки, комментарии, сохранения и дайджест — требуют. Показатели охвата (802,000+ прочтений) и счётчики синтеза принадлежат сайту.
-
-## Связанные концепции
-
-- [[interpreting-and-applying-aied-research]]
-- [[ai-literacy]]
-- [[critical-ai-literacy]]

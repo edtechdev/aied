@@ -21,9 +21,9 @@ connected_resources: [pedagogical-promptbook, ai-infused-assignment-playbook]
 connected_concepts: [ai-literacy, critical-ai-literacy, writing-education, teacher-education, higher-ed, curriculum-design, pedagogical-patterns, academic-integrity, generative-ai, assessment, professional-training]
 title: "Výuka AI: sylaby, pedagogika a osvědčené postupy ve vysokoškolském vzdělávání"
 summary: "Otevřená recenzovaná sbírka 50 vysokoškolských kapitol o kurzech AI, která dokumentuje sylaby, pedagogiku, etické a integritní politiky, zadání, hodnocení, týdenní osnovy, osvědčené postupy a budoucí plány napříč AI gramotností, psaním, přípravou vzdělavatelů a oborovou praxí."
-updated: "2026-12-16T20:43:54-05:00"
+updated: "2026-12-23T04:28:27-05:00"
 translation_of: "resources/teaching-ai"
-source_updated: "2026-12-16T10:58:00-05:00"
+source_updated: "2026-12-23T04:28:27-05:00"
 translation_note: "Automatický strojový překlad této anglické stránky, který ještě nebyl zkontrolován rodilým mluvčím."
 contributors: [editor]
 ai_assist:
@@ -52,17 +52,3 @@ Vysokoškolští vyučující, návrháři výuky, rozvojoví pracovníci fakult
 ## Poznámky a upozornění
 
 Sbírka dokumentuje kurzy vyučované prezenčně, online i v kombinované formě na bakalářské a magisterské úrovni, převážně v amerických institucích. Nástroje kurzů a politiky AI rychle zastarávají, proto by čtenáři měli ověřit, zda nástroj ještě existuje a zda místní politika popsané použití povoluje. Licence CC BY-NC umožňuje opětovné použití a úpravy pro nekomerční účely s uvedením autorství.
-
-## Související pojmy
-
-- [[ai-literacy]]
-- [[critical-ai-literacy]]
-- [[writing-education]]
-- [[teacher-education]]
-- [[higher-ed]]
-- [[curriculum-design]]
-- [[pedagogical-patterns]]
-- [[academic-integrity]]
-- [[generative-ai]]
-- [[assessment]]
-- [[professional-training]]

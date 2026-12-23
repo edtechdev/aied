@@ -1,7 +1,7 @@
 ---
 title: "SkillNet"
 created: "2026-12-04T10:43:15-05:00"
-updated: "2026-12-04T10:43:15-05:00"
+updated: "2026-12-23T04:28:27-05:00"
 type: resource
 summary: "Open source at self-hosted na tagabuo ng kurso na ginagawang mga aralin, pagsasanay, isang tutor na nakaangkla sa pinagmulan at mga interface na ginagawa agad gamit ang OpenUI ang isang paksa o mga na-upload na dokumento."
 url: https://skillnet.es/
@@ -19,7 +19,7 @@ confidence: high
 connected_concepts: [adaptive-learning, generative-ai, personalized-learning, open-source]
 contributors: [editor]
 translation_of: resources/skillnet
-source_updated: "2026-12-16T14:34:11-05:00"
+source_updated: "2026-12-23T04:28:27-05:00"
 translation_note: "Awtomatikong salin ng makina ito ng pahinang Ingles at hindi pa nasusuri ng katutubong tagapagsalita."
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
@@ -43,10 +43,3 @@ Mga pangkat ng [[adaptive-learning|adaptive learning]] na gustong suriin at i-ho
 ## Mga tala at babala
 
 Ang self-hosting ang modelo ng pag-access: libre ang software, ngunit ang inference ng modelo ang iyong babayaran, sa pamamagitan ng provider na compatible sa OpenAI o isang lokal na modelo. Ang OpenUI ay nasa 0.2.x na API na inaasahan ng sarili nitong mga integrator na masisira, kaya ipinipin ng SkillNet ang eksaktong mga bersyon at nagpapanatili ng drift test. Ang pagpapatay sa reactive na layer ay tunay na limitasyon sa [[personalized-learning|personalization]]: mababago ng sistema kung aling interface ang nakikita ng isang mag-aaral, ngunit hindi nito pinapayagan siyang kumilos sa pamamagitan nito at ibalik ang resulta. Ang sariling balangkas ng site ay ang paggawa ng mga interaktibong karanasan nang maayos ay mahal at mabagal pa rin, at ang pinakaunang mga halimbawa ay demonstrasyon kaysa pangkalahatang kakayahan.
-
-## Mga Kaugnay na Konsepto
-
-- [[generative-ai|generative AI]]
-- [[adaptive-learning|adaptive learning]]
-- [[personalized-learning|personalized learning]]
-- [[open-source|open source]]

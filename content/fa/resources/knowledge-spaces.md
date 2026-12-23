@@ -1,7 +1,7 @@
 ---
 title: "Knowledge Spaces"
 created: "2026-11-30T15:47:39-05:00"
-updated: "2026-11-30T15:47:39-05:00"
+updated: "2026-12-23T04:28:27-05:00"
 type: resource
 summary: "مجموعه‌ای رایگان و با مجوز MIT از ده Claude Code Agent Skill که مواد درسی را به یک گراف دانش نظریهٔ فضاهای دانش، سنجش‌های انطباقی و طرح‌های آموزش شخصی‌سازی‌شده تبدیل می‌کند."
 url: https://github.com/vanderbilt-data-science/knowledge-spaces
@@ -25,7 +25,7 @@ ai_assist:
     agent: hermes-agent
 connected_concepts: [adaptive-learning, knowledge-graph, assessment, personalized-learning, learning-analytics, curriculum-design, intelligent-tutoring]
 translation_of: "resources/knowledge-spaces"
-source_updated: "2026-12-16T03:20:22-05:00"
+source_updated: "2026-12-23T04:28:27-05:00"
 translation_note: "این ترجمه به‌صورت ماشینی از صفحهٔ انگلیسی تهیه شده و هنوز توسط گویشور بومی بازبینی نشده است."
 ---
 
@@ -44,7 +44,3 @@ translation_note: "این ترجمه به‌صورت ماشینی از صفحه�
 ## نکته‌ها و هشدارها
 
 مخزن مجوز MIT دارد و کلون کردنش آزاد است، اما یک ابزار مستقل نیست: به Claude Code CLI و Python 3.9 یا بالاتر نیاز دارد و استفاده از مهارت‌ها مصرف مدل Anthropic را می‌بلعد، پس نرم‌افزار رایگان است در حالی که استنتاج رایگان نیست. Claude هنگام پیشنهاد پیش‌نیازها نقش متخصص دامنه را بازی می‌کند و مهارت اعتبارسنجی ویژگی‌های ریاضی و آموزشی درونی را بررسی می‌کند، نه درستی آن روابط برای یک برنامهٔ درسی مشخص را؛ مدرس همچنان باید گراف را بازبینی کند. این پروژه جوان است — سه commit، بدون انتشار، و 35 ستاره و 5 fork در بررسی 27 نوامبر 2026 — و یادداشت‌های مشارکت خودش اعتبارسنجی تجربی با دادهٔ واقعی دانشجو و یکپارچگی با LMS را کارهای باقی‌مانده می‌داند.
-
-## مفاهیم مرتبط
-
-[[adaptive-learning]]، [[knowledge-graph]]، [[assessment]]، [[personalized-learning]]، [[learning-analytics]]، [[curriculum-design]]، [[intelligent-tutoring]]

@@ -1,7 +1,7 @@
 ---
 title: "Kit de herramientas de investigación ES-LLMs"
 created: "2026-11-28T10:30:00-05:00"
-updated: "2026-12-07T17:59:55-05:00"
+updated: "2026-12-23T04:28:27-05:00"
 type: resource
 summary: "El kit de reproducibilidad con licencia MIT de la arquitectura de tutoría ES-LLMs: reglas pedagógicas, un banco de pruebas de seguridad de 24 escenarios, un simulador de estudiantado sintético, rúbricas de evaluación y un juez multi-LLM."
 url: https://github.com/nizamkadirteach/aied2026-es-llms
@@ -19,7 +19,7 @@ ethics: [explainable-ai, trust-calibration]
 audience: [researchers, educational technology developers, instructional designers]
 level: [middle school]
 translation_of: resources/es-llms-toolkit
-source_updated: "2026-12-16T14:34:11-05:00"
+source_updated: "2026-12-23T04:28:27-05:00"
 translation_note: "Esta es una traducción automática de la página en inglés y todavía no ha sido revisada por una persona hablante nativa."
 contributors: [editor]
 ai_assist:
@@ -49,7 +49,3 @@ Personal investigador que quiera reproducir o impugnar las comparaciones del art
 ## Notas y advertencias
 
 El kit es un prototipo de investigación, no una integración con un LMS ni un servicio de tutoría alojado. Para ejecutarlo se necesita Python y, para el juez de LLM y el renderizador, claves de API de proveedor; la licencia MIT cubre el código y no el uso de los modelos. El entorno de pruebas y los datos de evaluación son una publicación de los propios autores, y el repositorio no tenía versiones etiquetadas y sí dos estrellas al comprobarlo el 27 de noviembre de 2026, así que conviene tratarlo como un paquete de reproducibilidad temprano y no como un producto mantenido. El banco de pruebas y las rúbricas codifican las reglas pedagógicas de este artículo; usarlos para juzgar a otro tutor supone que esas reglas son el estándar correcto, que es justamente la pregunta que debería poner a prueba una evaluación independiente.
-
-## Conceptos conectados
-
-[[intelligent-tutoring|Tutoría inteligente]], [[llm|grandes modelos de lenguaje]], [[agentic-ai|IA agéntica]], [[knowledge-tracing|seguimiento del conocimiento]], [[assessment|evaluación]], [[explainable-ai|IA explicable]]

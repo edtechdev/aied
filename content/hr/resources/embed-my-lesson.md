@@ -1,7 +1,7 @@
 ---
 title: "EmbedMy Lesson"
 created: "2026-12-13T14:40:00-05:00"
-updated: "2026-12-13T14:40:00-05:00"
+updated: "2026-12-23T04:28:27-05:00"
 type: resource
 summary: "Aplikacija otvorenog koda i konektor za ChatGPT, Claude i Grok koji opisanu lekciju pretvaraju u H5P aktivnost koja se može igrati — bilo koju od 55 vrsta sadržaja — unutar odgovora u razgovoru i vraćaju datoteku .h5p za Moodle ili WordPress."
 url: https://embed-my.org/
@@ -20,7 +20,7 @@ level: [k 12, higher ed]
 confidence: high
 translation_of: resources/embed-my-lesson
 translation_note: "Automatski strojni prijevod ove engleske stranice, koji još nije pregledao izvorni govornik."
-source_updated: "2026-12-13T09:17:40-05:00"
+source_updated: "2026-12-23T04:28:27-05:00"
 contributors: [editor]
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
@@ -51,10 +51,3 @@ Nastavnici i dizajneri nastave koji žele interaktivnost u stilu H5P-a, ali ne p
 ## Napomene i upozorenja
 
 Besplatan je, pod licencijom MIT i ne traži račun; stranica navodi da datoteke ostaju na uređaju i da poslužitelj ništa ne čuva, s pojedinostima na stranici o privatnosti. Tvrdnja o učinkovitosti — da oko 70% aktivnosti piše preglednička izrada, 1,730 tokena naspram 5,680 za istu lekciju zatraženu izravno — vlastito je mjerenje izlaza [[llm|modela]] ovog projekta, korisno kao smjer, a ne kao mjerilo. Generirana pitanja pripadaju razgovoru, pa svaku aktivnost treba provjeriti prije nego je učenici vide. Paketi se grade s aktualnim H5P knjižnicama i traže Moodle 4.5.11, 5.0.7, 5.1.4 ili noviji, ili WordPress H5P dodatak 1.17 ili noviji. Stranica nije povezana s H5P Group.
-
-## Povezani pojmovi
-
-- [[formative-assessment]]
-- [[learning-design]]
-- [[generative-ai]]
-- [[llm]]

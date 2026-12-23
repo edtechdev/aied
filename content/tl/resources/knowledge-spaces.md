@@ -1,7 +1,7 @@
 ---
 title: "Knowledge Spaces"
 created: "2026-11-30T15:47:39-05:00"
-updated: "2026-12-09T22:45:00-05:00"
+updated: "2026-12-23T04:28:27-05:00"
 type: resource
 summary: "Isang libre at MIT-licensed na suite ng sampung Claude Code Agent Skills na gumagawa sa mga materyal ng kurso tungong knowledge graph ayon sa Knowledge Space Theory, mga adaptibong pagtatasa at mga planong personalisadong pagtuturo."
 url: https://github.com/vanderbilt-data-science/knowledge-spaces
@@ -25,7 +25,7 @@ ai_assist:
     agent: hermes-agent
 connected_concepts: [adaptive-learning, knowledge-graph, assessment, personalized-learning, learning-analytics, curriculum-design, intelligent-tutoring]
 translation_of: "resources/knowledge-spaces"
-source_updated: "2026-12-16T03:20:22-05:00"
+source_updated: "2026-12-23T04:28:27-05:00"
 translation_note: "Awtomatikong salin ng makina ito ng pahinang Ingles at hindi pa nasusuri ng katutubong tagapagsalita."
 ---
 
@@ -44,7 +44,3 @@ Para sa mga gurong gustong makita ang estrukturang prerekwisito sa likod ng isan
 ## Mga tala at pag-iingat
 
 MIT-licensed ang repositoryo at libreng i-clone, ngunit hindi ito isang standalone na tool: nangangailangan ito ng Claude Code CLI at Python 3.9 o mas bago, at ang paggamit ng mga skill ay kumakain ng paggamit ng modelo ng Anthropic, kaya libre ang software samantalang hindi libre ang inference. Ang Claude ang gumaganap bilang domain expert kapag nagmumungkahi ng mga prerekwisito, at sinusuri ng validation skill ang panloob na matematikal at pang-edukasyong katangian, hindi kung tama ang mga relasyong iyon para sa isang partikular na kurikulum; kailangan pa ring suriin ng isang guro ang graph. Bata pa ang proyekto — tatlong commit, walang release, at 35 stars at 5 fork nang suriin noong 27 Nobyembre 2026 — at inililista ng sarili nitong tala sa kontribusyon ang empirikal na beripikasyon laban sa tunay na datos ng mag-aaral at ang integrasyon sa LMS bilang mga gawaing dapat pa ring gawin.
-
-## Mga kaugnay na konsepto
-
-[[adaptive-learning]], [[knowledge-graph]], [[assessment]], [[personalized-learning]], [[learning-analytics]], [[curriculum-design]], [[intelligent-tutoring]]

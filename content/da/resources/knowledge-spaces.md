@@ -16,9 +16,9 @@ audience: [instructors, instructional designers, educational technology develope
 level: [higher ed]
 connected_concepts: [adaptive-learning, knowledge-graph, assessment, personalized-learning, learning-analytics, curriculum-design, intelligent-tutoring]
 created: "2026-11-28T18:30:00-05:00"
-updated: "2026-12-09T22:45:00-05:00"
+updated: "2026-12-23T04:28:27-05:00"
 translation_of: resources/knowledge-spaces
-source_updated: "2026-12-16T03:20:22-05:00"
+source_updated: "2026-12-23T04:28:27-05:00"
 translation_note: "*Automatisk maskinoversættelse af denne engelske side, der endnu ikke er blevet gennemgået af en modersmålstalere.*"
 contributors: [editor]
 ai_assist:
@@ -43,7 +43,3 @@ Undervisere, der vil se den forudsætningsstruktur, der ligger bag et kursus, [[
 ## Noter og forbehold
 
 Repositoriet har MIT-licens og er gratis at klone, men det er ikke et selvstændigt værktøj: det kræver Claude Code CLI og Python 3.9 eller nyere, og brugen af færdighederne forbruger modelkapacitet hos Anthropic, så softwaren er gratis, mens inferensen ikke er. Claude fungerer som domæneekspert, når den foreslår forudsætninger, og valideringsfærdigheden kontrollerer interne matematiske og pædagogiske egenskaber, ikke om relationerne er korrekte for et bestemt pensum; en underviser skal stadig gennemgå grafen. Projektet er ungt — tre commits, ingen udgivelser og 35 stjerner og 5 forks ved kontrol den 27. november 2026 — og dets egne bidragsnoter opregner empirisk validering mod reelle studerendedata og LMS-integration som arbejde, der stadig mangler.
-
-## Relaterede begreber
-
-[[adaptive-learning]], [[knowledge-graph]], [[assessment]], [[personalized-learning]], [[learning-analytics]], [[curriculum-design|læseplansdesign]], [[intelligent-tutoring]]

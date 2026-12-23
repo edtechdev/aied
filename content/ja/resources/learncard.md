@@ -1,7 +1,7 @@
 ---
 title: "LearnCard"
 created: "2026-12-13T14:40:00-05:00"
-updated: "2026-12-16T20:53:48-05:00"
+updated: "2026-12-23T04:28:27-05:00"
 type: resource
 summary: "W3C の検証可能な資格情報のためのオープンソースのウォレット、SDK、ネットワーク。バッジ発行用の CLI とエージェントスキル、そして Claude や ChatGPT が学習者の資格情報を読み、セッションの要約を検証可能な記録として保存できる MCP コネクターを備えています。"
 url: https://learncard.com/
@@ -19,7 +19,7 @@ level: [k 12, higher ed]
 confidence: high
 translation_of: resources/learncard
 translation_note: "英語ページの自動翻訳です。母語話者による確認はまだ行われていません。"
-source_updated: "2026-12-16T03:20:22-05:00"
+source_updated: "2026-12-23T04:28:27-05:00"
 contributors: [editor]
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
@@ -56,9 +56,3 @@ connected_concepts: [learner-identity, open-source, edtech-platform]
 AI 向けの機能は有料のチャット階層に依存しており、コネクターは学習者が許可した場合にのみウォレットを読みます。本番での発行は現実世界の行為です。エージェント向けのドキュメントは、送信は取り消せないと述べており、フォルダの `.env` にあるシードは発行元の権限そのものです。だからこそ CLI の staging 優先のルールは儀式ではありません。デジタルバッジには普及が進まない長い歴史があり、標準形式が解決するのは検証であって、誰かが検証するかどうかではありません。
 
 同じ財団は LearnCloud、ScoutPass（World Scouting のウォレットで、最初の一週間で 70,000 以上のバッジを発行したとされています）、LEGO Foundation との SuperSkills!、Metaversity、Skills Bridge、Internet of Education を運営しています。
-
-## 関連する概念
-
-- [[learner-identity]]
-- [[open-source]]
-- [[edtech-platform]]

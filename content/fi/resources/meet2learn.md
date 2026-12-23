@@ -1,7 +1,7 @@
 ---
 title: "Meet2Learn"
 created: "2026-12-13T14:30:00-05:00"
-updated: "2026-12-13T14:30:00-05:00"
+updated: "2026-12-23T04:28:27-05:00"
 type: resource
 summary: "Ilmainen selkokielinen tiivistelmä tekoälyä koulutuksessa koskevasta tutkimuksesta — 2,618 tiivistelmää 11 aiheessa — lähdelohkolla jokaisella sivulla ja käsitetason synteesinäkymällä, mukaan lukien vanhemmat ja maksumuurin takaiset tutkimukset, joita tässä tietopohjassa ei ole."
 url: https://meet2learn.com/
@@ -16,7 +16,7 @@ level: [k 12, higher ed]
 confidence: high
 translation_of: resources/meet2learn
 translation_note: "Tämän englanninkielisen sivun automaattinen konekäännös, jota ei ole vielä tarkastanut äidinkielinen puhuja."
-source_updated: "2026-12-16T14:34:11-05:00"
+source_updated: "2026-12-23T04:28:27-05:00"
 contributors: [editor]
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
@@ -50,9 +50,3 @@ Meet2Learn ja AI Ed -sivut osoitteessa edtechdev.github.io/aied ovat samankaltai
 ## Huomioita ja varauksia
 
 Lukeminen ei vaadi tiliä, mutta tykkäykset, kommentit, tallennukset ja tiivistelmä vaativat. Kattavuusluvut (802,000+ lukukertaa) ja synteesin luvut ovat sivuston omia.
-
-## Liittyvät käsitteet
-
-- [[interpreting-and-applying-aied-research]]
-- [[ai-literacy]]
-- [[critical-ai-literacy]]

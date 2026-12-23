@@ -21,9 +21,9 @@ connected_resources: [pedagogical-promptbook, ai-infused-assignment-playbook]
 connected_concepts: [ai-literacy, critical-ai-literacy, writing-education, teacher-education, higher-ed, curriculum-design, pedagogical-patterns, academic-integrity, generative-ai, assessment, professional-training]
 title: "Undervisning i AI: pensum, pedagogikk og beste praksis i høyere utdanning"
 summary: "En åpen tilgang-redigert samling av 50 kapitler om AI-emner i høyere utdanning, med pensum, pedagogikk, etikk- og integritetspolicyer, oppgaver, vurdering, uke-for-uke-oversikter, beste praksis og fremtidsplaner på tvers av AI-kompetanse, skriving, lærerutdanning og faglig praksis."
-updated: "2026-12-16T20:49:36-05:00"
+updated: "2026-12-23T04:28:27-05:00"
 translation_of: "resources/teaching-ai"
-source_updated: "2026-12-16T10:58:00-05:00"
+source_updated: "2026-12-23T04:28:27-05:00"
 translation_note: "Automatisk maskinoversettelse av denne engelske siden, ennå ikke korrekturlest av en morsmålstalare."
 contributors: [editor]
 ai_assist:
@@ -52,17 +52,3 @@ Undervisere i høyere utdanning, instruksjonsdesignere, fagutviklere, læreplans
 ## Merknader og forbehold
 
 Samlingen dokumenterer emner undervist i fysiske, nettbaserte og blandede formater på bachelor- og masternivå, hovedsakelig ved institusjoner i USA. Emneverktøy og AI-policyer eldes raskt, så lesere bør kontrollere om et verktøy fortsatt finnes og om en lokal policy tillater den beskrevne bruken. CC BY-NC-lisensen tillater gjenbruk og tilpasning for ikke-kommersielle formål med kreditering.
-
-## Tilknyttede begreper
-
-- [[ai-literacy]]
-- [[critical-ai-literacy]]
-- [[writing-education]]
-- [[teacher-education]]
-- [[higher-ed]]
-- [[curriculum-design]]
-- [[pedagogical-patterns]]
-- [[academic-integrity]]
-- [[generative-ai]]
-- [[assessment]]
-- [[professional-training]]

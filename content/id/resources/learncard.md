@@ -1,7 +1,7 @@
 ---
 title: "LearnCard"
 created: "2026-12-13T14:40:00-05:00"
-updated: "2026-12-16T20:53:48-05:00"
+updated: "2026-12-23T04:28:27-05:00"
 type: resource
 summary: "Dompet, SDK dan jaringan sumber terbuka untuk W3C Verifiable Credentials, dengan CLI dan keterampilan agen untuk menerbitkan lencana serta konektor MCP yang memungkinkan Claude atau ChatGPT membaca kredensial seorang pembelajar dan menyimpan ringkasan sesi kembali sebagai catatan yang dapat diverifikasi."
 url: https://learncard.com/
@@ -19,7 +19,7 @@ level: [k 12, higher ed]
 confidence: high
 translation_of: resources/learncard
 translation_note: "Terjemahan mesin otomatis halaman berbahasa Inggris ini, yang belum ditinjau oleh penutur asli."
-source_updated: "2026-12-16T03:20:22-05:00"
+source_updated: "2026-12-23T04:28:27-05:00"
 contributors: [editor]
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
@@ -56,9 +56,3 @@ Registrar, perancang program dan tim [[edtech-platform|platform]] yang mengingin
 Fitur yang menghadap AI bergantung pada tingkat obrolan berbayar, dan konektornya membaca dompet hanya jika pembelajar memberinya izin. Penerbitan produksi adalah tindakan dunia nyata: dokumen agen menyatakan pengiriman tidak dapat ditarik kembali, dan seed di `.env` sebuah folder adalah seluruh kewenangan penerbit, jadi aturan staging-first di CLI bukan sekadar formalitas. Lencana digital punya sejarah panjang penerimaan yang rendah, dan format standar memecahkan verifikasi, bukan apakah ada yang memverifikasi.
 
 Yayasan yang sama menjalankan LearnCloud, ScoutPass (dompet World Scouting, yang menurutnya menerbitkan lebih dari 70,000 lencana pada minggu pertamanya), SuperSkills! bersama LEGO Foundation, Metaversity, Skills Bridge, dan Internet of Education.
-
-## Konsep terkait
-
-- [[learner-identity]]
-- [[open-source]]
-- [[edtech-platform]]

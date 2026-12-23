@@ -17,9 +17,9 @@ audience: [researchers, educational technology developers, instructional designe
 level: [middle school]
 connected_concepts: [intelligent-tutoring, llm, agentic-ai, knowledge-tracing, assessment, explainable-ai]
 created: "2026-11-28T18:30:00-05:00"
-updated: "2026-12-09T22:45:00-05:00"
+updated: "2026-12-23T04:28:27-05:00"
 translation_of: resources/es-llms-toolkit
-source_updated: "2026-12-16T14:34:11-05:00"
+source_updated: "2026-12-23T04:28:27-05:00"
 translation_note: "Terjemahan mesin otomatis halaman berbahasa Inggris ini, yang belum ditinjau oleh penutur asli."
 contributors: [editor]
 ai_assist:
@@ -44,7 +44,3 @@ Peneliti yang ingin mereproduksi atau membantah perbandingan dalam makalah, dan 
 ## Catatan dan peringatan
 
 Perangkat ini adalah prototipe penelitian, bukan integrasi LMS atau layanan tutoring terkelola. Menjalankannya memerlukan Python dan, untuk juri LLM serta renderer, kunci API penyedia; lisensi MIT mencakup kodenya, bukan penggunaan model. Sandbox dan data evaluasi adalah rilis penulis sendiri, dan repositori ini tidak memiliki rilis bertag serta memiliki dua bintang saat diperiksa pada 27 November 2026, jadi perlakukan sebagai paket reproduksibilitas awal, bukan produk terpelihara. Benchmark dan rubrik mengodekan aturan pedagogis makalah ini; memakainya untuk menilai tutor lain mengandaikan aturan itu adalah standar yang tepat, yang justru merupakan pertanyaan yang harus diuji oleh evaluasi terpisah.
-
-## Konsep terkait
-
-[[intelligent-tutoring|Tutoring cerdas]], [[llm|model bahasa besar]], [[agentic-ai|AI agensik]], [[knowledge-tracing|pelacakan pengetahuan]], [[assessment|penilaian]], [[explainable-ai|AI yang dapat dijelaskan]]

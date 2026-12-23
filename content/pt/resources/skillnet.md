@@ -1,7 +1,7 @@
 ---
 title: "SkillNet"
 created: "2026-12-04T10:43:15-05:00"
-updated: "2026-12-04T10:43:15-05:00"
+updated: "2026-12-23T04:28:27-05:00"
 type: resource
 summary: "Construtor de cursos de código aberto e auto-hospedado que transforma um tema ou documentos enviados em lições, exercícios, um tutor fundamentado e interfaces geradas na hora com o OpenUI."
 url: https://skillnet.es/
@@ -19,7 +19,7 @@ confidence: high
 connected_concepts: [adaptive-learning, generative-ai, personalized-learning, open-source]
 contributors: [editor]
 translation_of: resources/skillnet
-source_updated: "2026-12-16T14:34:11-05:00"
+source_updated: "2026-12-23T04:28:27-05:00"
 translation_note: "Esta é uma tradução automática da página em inglês; ainda não foi revisada por uma pessoa falante nativa."
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
@@ -43,10 +43,3 @@ Equipes de [[adaptive-learning|aprendizagem adaptativa]] que querem inspecionar 
 ## Observações e ressalvas
 
 A auto-hospedagem é o modelo de acesso: o software é gratuito, mas a inferência do modelo é por sua conta, por meio de um provedor compatível com OpenAI ou de um modelo local. O OpenUI está numa API 0.2.x que os próprios integradores esperam que quebre, e é por isso que o SkillNet fixa versões exatas e mantém um teste de deriva. A camada reativa desligada é um limite real para [[personalized-learning|personalização]]: o sistema pode mudar qual interface um estudante vê, não permitir que ele aja por meio dela e devolva isso. O enquadramento do próprio site é que gerar boas experiências interativas ainda é caro e lento, e que os primeiros exemplos são demonstrações e não uma capacidade geral.
-
-## Conceitos conectados
-
-- [[generative-ai|IA generativa]]
-- [[adaptive-learning|Aprendizagem adaptativa]]
-- [[personalized-learning|Aprendizagem personalizada]]
-- [[open-source|Código aberto]]

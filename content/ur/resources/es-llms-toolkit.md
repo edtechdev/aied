@@ -17,9 +17,9 @@ audience: [researchers, educational technology developers, instructional designe
 level: [middle school]
 connected_concepts: [intelligent-tutoring, llm, agentic-ai, knowledge-tracing, assessment, explainable-ai]
 created: "2026-11-28T18:30:00-05:00"
-updated: "2026-12-09T22:45:00-05:00"
+updated: "2026-12-23T04:28:27-05:00"
 translation_of: resources/es-llms-toolkit
-source_updated: "2026-12-16T14:34:11-05:00"
+source_updated: "2026-12-23T04:28:27-05:00"
 translation_note: "انگریزی صفحے کا خودکار ترجمہ، جو ابھی تک کسی مقامی بولنے والے کے ذریعے جانچا نہیں گیا۔"
 contributors: [editor]
 ai_assist:
@@ -44,7 +44,3 @@ ai_assist:
 ## نوٹس اور احتیاطیں
 
 یہ ٹول کٹ ایک تحقیقی پروٹوٹائپ ہے، LMS انٹیگریشن یا ہوسٹ شدہ ٹیوٹرنگ سروس نہیں۔ اسے چلانے کے لیے Python درکار ہے اور، LLM جج اور رینڈرر کے لیے، پرووائیڈر کی API کیز؛ MIT لائسنس کوڈ پر لاگو ہوتا ہے، ماڈل کے استعمال پر نہیں۔ سینڈ باکس اور جانچ کا ڈیٹا مصنفین کی اپنی ریلیز ہیں، اور 2026-11-27 کو جانچے جانے پر ریپوزٹری میں کوئی ٹیگ شدہ ریلیز نہیں تھی اور دو اسٹارز تھے، اس لیے اسے برقرار رکھی گئی پروڈکٹ کے بجائے ابتدائی تولیدی پیکج سمجھیں۔ بینچ مارک اور ربرکس اسی مقالے کے تدریسی قواعد کو سمیٹتے ہیں؛ انہیں کسی دوسرے ٹیوٹر کے جانچنے پر لگانا یہ فرض کرتا ہے کہ وہی قواعد درست معیار ہیں، جو بالکل وہی سوال ہے جسے ایک الگ جانچ آزمانی چاہیے۔
-
-## منسلک تصورات
-
-[[intelligent-tutoring|ذہین ٹیوٹرنگ]]، [[llm|بڑے لینگویج ماڈلز]]، [[agentic-ai|ایجنٹک AI]]، [[knowledge-tracing|نالج ٹریسنگ]]، [[assessment|جانچ]]، [[explainable-ai|قابلِ وضاحت AI]]

@@ -1,9 +1,9 @@
 ---
 title: "Kit Penyelidikan ES-LLMs"
 created: "2026-12-02T21:30:00-05:00"
-updated: "2026-12-09T22:45:00-05:00"
+updated: "2026-12-23T04:28:27-05:00"
 translation_of: "resources/es-llms-toolkit"
-source_updated: "2026-12-16T14:34:11-05:00"
+source_updated: "2026-12-23T04:28:27-05:00"
 translation_note: "Ini terjemahan mesin bagi halaman bahasa Inggeris, belum disemak oleh penutur asli."
 type: resource
 summary: "Kit kebolehulangan berlesen MIT untuk seni bina tutoran ES-LLMs: peraturan pedagogi, penanda aras keselamatan 24 senario, simulator pelajar sintetik, rubrik penilaian dan hakim pelbagai LLM."
@@ -45,7 +45,3 @@ Penyelidik yang ingin mengulang atau mencabar perbandingan dalam kertas itu, dan
 ## Nota dan kaveat
 
 Kit ini ialah prototaip penyelidikan, bukan integrasi LMS atau perkhidmatan tutor yang dihoskan. Menjalankannya memerlukan Python dan, bagi hakim LLM serta penyampai, kunci API pembekal; lesen MIT meliputi kod itu, bukan penggunaan model. Kotak pasir dan data penilaian ialah keluaran penulis sendiri, dan repositori itu tiada keluaran bertag dan mempunyai dua bintang apabila diperiksa pada 27 November 2026, jadi anggaplah ia sebagai pakej kebolehulangan awal dan bukannya produk yang diselenggara. Penanda aras dan rubrik itu mengkodkan peraturan pedagogi kertas ini; menggunakannya untuk menilai tutor lain mengandaikan peraturan tersebut ialah piawaian yang betul, dan itulah tepatnya persoalan yang perlu diuji oleh penilaian berasingan.
-
-## Konsep berkaitan
-
-[[intelligent-tutoring]], [[llm]], [[agentic-ai]], [[knowledge-tracing]], [[assessment]], [[explainable-ai]]

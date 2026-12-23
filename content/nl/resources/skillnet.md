@@ -1,7 +1,7 @@
 ---
 title: "SkillNet"
 created: "2026-12-04T10:43:15-05:00"
-updated: "2026-12-04T10:43:15-05:00"
+updated: "2026-12-23T04:28:27-05:00"
 type: resource
 summary: "Open source, zelf gehoste cursusbouwer die een onderwerp of geüploade documenten omzet in lessen, oefeningen, een gegronde tutor en interfaces die ter plekke met OpenUI worden gegenereerd."
 url: https://skillnet.es/
@@ -19,7 +19,7 @@ confidence: high
 connected_concepts: [adaptive-learning, generative-ai, personalized-learning, open-source]
 contributors: [editor]
 translation_of: resources/skillnet
-source_updated: "2026-12-16T14:34:11-05:00"
+source_updated: "2026-12-23T04:28:27-05:00"
 translation_note: "Automatische machinale vertaling van deze Engelse pagina, nog niet nagekeken door een moedertaalspreker."
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
@@ -43,10 +43,3 @@ Het onderscheidende deel is de interface. SkillNet stelt elke leerervaring samen
 ## Opmerkingen en kanttekeningen
 
 Zelf hosten is het toegangsmodel: de software is gratis, maar de modelinferentie betaalt u zelf, via een OpenAI-compatibele provider of een lokaal model. OpenUI zit op een 0.2.x-API waarvan zijn eigen integratoren verwachten dat hij breekt, en daarom pint SkillNet exacte versies en houdt het een drift-test aan. Dat de reactieve laag uit staat, is een echte beperking op [[personalized-learning|personalisering]]: het systeem kan veranderen welke interface een lerende ziet, maar een lerende niet via die interface laten handelen en dat terugkoppelen. De eigen framing van de site is dat interactieve ervaringen goed genereren nog duur en traag is, en dat de vroegste voorbeelden demonstraties zijn en geen algemene capaciteit.
-
-## Gerelateerde concepten
-
-- [[generative-ai|Generatieve AI]]
-- [[adaptive-learning|Adaptief leren]]
-- [[personalized-learning|Gepersonaliseerd leren]]
-- [[open-source|Open source]]

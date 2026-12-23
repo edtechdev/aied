@@ -21,9 +21,9 @@ connected_resources: [teaching-ai, pedagogical-promptbook, ai-infused-assignment
 connected_concepts: [ai-literacy, critical-ai-literacy, learning-design, curriculum-design, process-oriented-assessment, assessment, authentic-assessment, academic-integrity, ai-detection, ai-use-disclosure, framing-ai-use-for-students, educational-policy-ai, educational-development, intelligent-tutoring, generative-ai, llm, agentic-ai, student-ai-interaction, privacy, scaffolding, metacognition, feedback, higher-ed]
 title: "GT Academic AI Playbook"
 summary: "Mkusanyiko huria wa mipango 67 ya kozi za Georgia Tech unaorekodi jinsi walimu walivyotumia AI, kufundisha kuhusu AI, na kubadilisha ufundishaji kwa kuitikia AI, ukifuatiwa na masomo 20 yaliyoanasishwa katika mandhari nne."
-updated: "2026-12-16T20:49:36-05:00"
+updated: "2026-12-23T04:28:27-05:00"
 translation_of: "resources/georgia-tech-academic-ai-playbook"
-source_updated: "2026-12-16T14:34:11-05:00"
+source_updated: "2026-12-23T04:28:27-05:00"
 translation_note: "Tafsiri ya kiotomatiki ya ukurasa huu wa Kiingereza, ambayo haijakaguliwa na mzungumzaji mzawa."
 contributors: [editor]
 ai_assist:
@@ -52,29 +52,3 @@ Kwa tathmini na sera, masomo yanapendekeza ushahidi kutoka mchakato badala ya ul
 Walimu wanaweza kutafuta kitabu hiki kwa taaluma au muktadha wa kozi ili kupata mfano wa karibu kabla ya kubuni toleo lao wenyewe, na lebo tatu za sehemu hurahisisha kuona kama mchezo unahusu kutumia AI, kufundisha kuhusu AI, au kuitikia uwepo wa AI. Sura zinaonyesha chaguo halisi za [[learning-design|ubunifu wa kozi]] kwa [[ai-literacy|ujuzi wa AI]] na [[process-oriented-assessment|tathmini inayoelekezwa na mchakato]], na sura ya masomo ni muhtasari mfupi kwa waendelezaji wa kitivo na viongozi wa idara.
 
 Mkusanyiko ni ripoti elekezi ya wataalamu kutoka taasisi moja, iliyochaguliwa kupitia mwito wa ndani wa mawasilisho (mawasilisho 139 ya awali pamoja na mapendekezo 38 ya baadaye), si seti ya tafiti za matokeo zilizodhibitiwa. Matokeo mengi ni masimulizi ya walimu wenyewe, maelezo mahususi kwa zana yatapitwa na wakati, na masomo yaliyoanasishwa ni tafsiri ya wahariri ya seti ya mifano ya darasa iliyochaguliwa yenyewe.
-
-## Dhana Zilizounganishwa
-
-- [[ai-literacy]]
-- [[critical-ai-literacy]]
-- [[learning-design]]
-- [[curriculum-design]]
-- [[process-oriented-assessment]]
-- [[assessment]]
-- [[authentic-assessment]]
-- [[academic-integrity]]
-- [[ai-detection]]
-- [[ai-use-disclosure]]
-- [[framing-ai-use-for-students]]
-- [[educational-policy-ai]]
-- [[educational-development]]
-- [[intelligent-tutoring]]
-- [[generative-ai]]
-- [[llm]]
-- [[agentic-ai]]
-- [[student-ai-interaction]]
-- [[privacy]]
-- [[scaffolding]]
-- [[metacognition]]
-- [[feedback]]
-- [[higher-ed]]

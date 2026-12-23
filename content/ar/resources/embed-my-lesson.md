@@ -1,7 +1,7 @@
 ---
 title: "EmbedMy Lesson"
 created: "2026-12-13T14:30:00-05:00"
-updated: "2026-12-13T14:30:00-05:00"
+updated: "2026-12-23T04:28:27-05:00"
 type: resource
 summary: "تطبيق ومِوصِل مفتوحا المصدر لـChatGPT وClaude وGrok يحوّل درسًا موصوفًا إلى نشاط H5P قابل للتشغيل — أيًّا من 55 نوعًا من أنواع المحتوى — داخل ردّ المحادثة، ويعيد ملف .h5p لـMoodle أو WordPress."
 url: https://embed-my.org/
@@ -20,7 +20,7 @@ level: [k 12, higher ed]
 confidence: high
 translation_of: resources/embed-my-lesson
 translation_note: "ترجمة آلية للصفحة الإنجليزية، لم يراجعها بعد متحدث أصلي."
-source_updated: "2026-12-13T09:17:40-05:00"
+source_updated: "2026-12-23T04:28:27-05:00"
 contributors: [editor]
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
@@ -51,10 +51,3 @@ connected_concepts: [formative-assessment, learning-design, generative-ai, llm]
 ## ملاحظات وتحفظات
 
 إنه مجاني بترخيص MIT ولا يحتاج حسابًا؛ ويقول الموقع إن الملفات تبقى على الجهاز وإن الخادم لا يحتفظ بشيء، والتفاصيل في صفحة الخصوصية. ودعوى الكفاءة — أن نحو 70% من النشاط يكتبه بناء المتصفح، 1,730 رمزًا مقابل 5,680 للدرس نفسه إذا طُلب ببساطة — هي قياس المشروع نفسه لمخرجات [[llm|النموذج]]، وتفيد كاتجاه لا كمعيار. والأسئلة المولّدة هي أسئلة المحادثة، لذا يحتاج كل نشاط إلى مراجعة قبل أن يصل إليه المتعلمون. وتُبنى الحزم بمكتبات H5P الحالية وتحتاج Moodle 4.5.11 أو 5.0.7 أو 5.1.4 أو أحدث، أو إضافة H5P لـWordPress 1.17 أو أحدث. والموقع غير منتسب إلى H5P Group.
-
-## المفاهيم المرتبطة
-
-- [[formative-assessment]]
-- [[learning-design]]
-- [[generative-ai]]
-- [[llm]]

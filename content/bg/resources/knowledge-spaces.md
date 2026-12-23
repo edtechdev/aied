@@ -16,9 +16,9 @@ audience: [instructors, instructional designers, educational technology develope
 level: [higher ed]
 connected_concepts: [adaptive-learning, knowledge-graph, assessment, personalized-learning, learning-analytics, curriculum-design, intelligent-tutoring]
 created: "2026-11-28T18:30:00-05:00"
-updated: "2026-12-09T22:45:00-05:00"
+updated: "2026-12-23T04:28:27-05:00"
 translation_of: resources/knowledge-spaces
-source_updated: "2026-12-16T03:20:22-05:00"
+source_updated: "2026-12-23T04:28:27-05:00"
 translation_note: "Автоматичен машинен превод на тази английска страница, който още не е проверен от носител на езика."
 contributors: [editor]
 ai_assist:
@@ -43,7 +43,3 @@ ai_assist:
 ## Бележки и уточнения
 
 Хранилището е с лиценз MIT и свободно за клониране, но не е самостоятелен инструмент: изисква Claude Code CLI и Python 3.9 или по-нова версия, а използването на уменията консумира използване на модели на Anthropic, така че софтуерът е безплатен, а инференсът — не. Claude действа като домейн експерт, когато предлага предпоставки, а умението за валидация проверява вътрешни математически и образователни свойства, не дали тези отношения са верни за конкретна учебна програма; преподавателят все още трябва да прегледа графа. Проектът е млад — три комита, без издания и 35 звезди и 5 разклонения при проверка на 27 ноември 2026 г. — а собствените му бележки за принос изброяват емпирична валидация срещу реални студентски данни и интеграция с LMS като работа, която предстои.
-
-## Свързани понятия
-
-[[adaptive-learning]], [[knowledge-graph]], [[assessment]], [[personalized-learning]], [[learning-analytics]], [[curriculum-design|дизайн на учебната програма]], [[intelligent-tutoring]]

@@ -1,7 +1,7 @@
 ---
 title: "LearnCard"
 created: "2026-12-13T14:50:00-05:00"
-updated: "2026-12-16T20:53:48-05:00"
+updated: "2026-12-23T04:28:27-05:00"
 type: resource
 summary: "Открытый кошелёк, SDK и сеть для W3C Verifiable Credentials с CLI и навыком агента для выпуска значков и MCP-коннектор, который позволяет Claude или ChatGPT читать удостоверения учащегося и сохранять итоги сессий обратно как верифицируемые записи."
 url: https://learncard.com/
@@ -19,7 +19,7 @@ level: [k 12, higher ed]
 confidence: high
 translation_of: resources/learncard
 translation_note: "Автоматический перевод данной английской страницы, не проверенный носителем языка."
-source_updated: "2026-12-16T03:20:22-05:00"
+source_updated: "2026-12-23T04:28:27-05:00"
 contributors: [editor]
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
@@ -56,9 +56,3 @@ connected_concepts: [learner-identity, open-source, edtech-platform]
 Функции, обращённые к ИИ, опираются на платные тарифы чатов, а коннектор читает кошелёк, только если учащийся это разрешил. Выпуск в рабочем режиме — действие в реальном мире: документация для агентов говорит, что отправку нельзя отозвать, а seed в файле `.env` папки — это вся власть эмитента, так что правило CLI «сначала staging» не церемония. У цифровых значков долгая история низкого охвата, и стандартный формат решает проверяемость, а не то, станет ли кто-то проверять.
 
 Тот же фонд ведёт LearnCloud, ScoutPass (кошелёк World Scouting, который, по его словам, выпустил более 70,000 значков за первую неделю), SuperSkills! вместе с LEGO Foundation, Metaversity, Skills Bridge и Internet of Education.
-
-## Связанные концепции
-
-- [[learner-identity]]
-- [[open-source]]
-- [[edtech-platform]]

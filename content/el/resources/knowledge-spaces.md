@@ -16,9 +16,9 @@ audience: [instructors, instructional designers, educational technology develope
 level: [higher ed]
 connected_concepts: [adaptive-learning, knowledge-graph, assessment, personalized-learning, learning-analytics, curriculum-design, intelligent-tutoring]
 created: "2026-11-28T18:30:00-05:00"
-updated: "2026-12-09T22:45:00-05:00"
+updated: "2026-12-23T04:28:27-05:00"
 translation_of: resources/knowledge-spaces
-source_updated: "2026-12-16T03:20:22-05:00"
+source_updated: "2026-12-23T04:28:27-05:00"
 translation_note: "*Αυτόματη μηχανική μετάφραση αυτής της αγγλικής σελίδας, που δεν έχει ακόμη ελεγχθεί από φυσικό ομιλητή.*"
 contributors: [editor]
 ai_assist:
@@ -43,7 +43,3 @@ ai_assist:
 ## Σημειώσεις και επιφυλάξεις
 
 Το αποθετήριο έχει άδεια MIT και είναι δωρεάν για κλωνοποίηση, αλλά δεν είναι αυτόνομο εργαλείο: απαιτεί το Claude Code CLI και Python 3.9 ή νεότερη, και η χρήση των δεξιοτήτων καταναλώνει πόρους μοντέλων Anthropic, οπότε το λογισμικό είναι δωρεάν ενώ η συμπερασματολογία δεν είναι. Το Claude λειτουργεί ως ειδικός πεδίου όταν προτείνει προαπαιτούμενα, και η δεξιότητα επικύρωσης ελέγχει εσωτερικές μαθηματικές και εκπαιδευτικές ιδιότητες, όχι αν αυτές οι σχέσεις είναι σωστές για ένα συγκεκριμένο πρόγραμμα σπουδών· ο διδάσκων πρέπει ακόμη να ελέγξει τον γράφο. Το έργο είναι νέο — τρία commits, καμία έκδοση και 35 αστέρια και 5 forks κατά τον έλεγχο στις 27 Νοεμβρίου 2026 — και οι δικές του σημειώσεις συνεισφοράς καταγράφουν την εμπειρική επικύρωση με πραγματικά δεδομένα φοιτητών και την ενσωμάτωση σε LMS ως δουλειά που μένει να γίνει.
-
-## Συνδεδεμένες έννοιες
-
-[[adaptive-learning]], [[knowledge-graph]], [[assessment]], [[personalized-learning]], [[learning-analytics]], [[curriculum-design|σχεδιασμός προγράμματος σπουδών]], [[intelligent-tutoring]]

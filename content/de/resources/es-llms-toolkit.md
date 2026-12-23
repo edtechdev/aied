@@ -17,9 +17,9 @@ audience: [researchers, educational technology developers, instructional designe
 level: [middle school]
 connected_concepts: [intelligent-tutoring, llm, agentic-ai, knowledge-tracing, assessment, explainable-ai]
 created: "2026-11-28T18:30:00-05:00"
-updated: "2026-11-28T18:30:00-05:00"
+updated: "2026-12-23T04:28:27-05:00"
 translation_of: resources/es-llms-toolkit
-source_updated: "2026-12-16T14:34:11-05:00"
+source_updated: "2026-12-23T04:28:27-05:00"
 translation_note: "Dies ist eine automatische Übersetzung der englischen Seite; sie wurde noch nicht von einer muttersprachlichen Person geprüft."
 contributors: [editor]
 ai_assist:
@@ -44,7 +44,3 @@ Forschende, die die Vergleiche des Beitrags reproduzieren oder bestreiten wollen
 ## Hinweise und Einschränkungen
 
 Das Toolkit ist ein Forschungsprototyp, keine LMS-Integration und kein gehosteter Tutoring-Dienst. Zum Ausführen braucht es Python und, für den LLM-Judge und den Renderer, API-Schlüssel von Anbietern; die MIT-Lizenz deckt den Code, nicht die Modellnutzung. Die Sandbox und die Evaluationsdaten sind eine eigene Veröffentlichung der Autorinnen und Autoren, und das Repository hatte keine getaggten Releases und zwei Sterne bei der Prüfung am 27. November 2026, sodass es als frühes Reproduzierbarkeitspaket zu behandeln ist und nicht als gepflegtes Produkt. Das Benchmark und die Rubriken kodieren die pädagogischen Regeln dieses Beitrags; sie zur Beurteilung eines anderen Tutors zu nutzen, setzt voraus, dass diese Regeln der richtige Maßstab sind, und genau das ist die Frage, die eine unabhängige Evaluation prüfen sollte.
-
-## Verbundene Konzepte
-
-[[intelligent-tutoring|Intelligentes Tutoring]], [[llm|Große Sprachmodelle]], [[agentic-ai|Agentische KI]], [[knowledge-tracing|Wissensstandsverfolgung]], [[assessment|Leistungsbeurteilung]], [[explainable-ai|Erklärbare KI]]

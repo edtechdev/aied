@@ -16,9 +16,9 @@ audience: [instructors, instructional designers, educational technology develope
 level: [higher ed]
 connected_concepts: [adaptive-learning, knowledge-graph, assessment, personalized-learning, learning-analytics, curriculum-design, intelligent-tutoring]
 created: "2026-11-28T18:30:00-05:00"
-updated: "2026-12-09T22:45:00-05:00"
+updated: "2026-12-23T04:28:27-05:00"
 translation_of: resources/knowledge-spaces
-source_updated: "2026-12-16T03:20:22-05:00"
+source_updated: "2026-12-23T04:28:27-05:00"
 translation_note: "Automatický strojový preklad tejto anglickej stránky, ktorý ešte nebol skontrolovaný rodeným hovorcom."
 contributors: [editor]
 ai_assist:
@@ -43,7 +43,3 @@ Učitelia, ktorí chcú vidieť prerekvizitnú štruktúru za kurzom, [[stakehol
 ## Poznámky a upozornenia
 
 Repozitár má licenciu MIT a je voľne klonovateľný, ale nie je samostatným nástrojom: vyžaduje Claude Code CLI a Python 3.9 alebo novší a používanie zručností spotrebúva modely Anthropic, takže softvér je zadarmo, kým inferencia nie. Claude pri navrhovaní prerekvizít vystupuje ako doménový expert a validačná zručnosť kontroluje interné matematické a pedagogické vlastnosti, nie to, či sú tieto vzťahy správne pre konkrétne kurikulum; graf musí aj tak skontrolovať učiteľ. Projekt je mladý — tri commity, žiadne vydania, 35 hviezd a 5 fork pri kontrole 27. novembra 2026 — a jeho vlastné poznámky pre prispievateľov uvádzajú empirickú validáciu na reálnych dátach študentov a integráciu s LMS ako prácu, ktorá ešte len má byť urobená.
-
-## Prepojené pojmy
-
-[[adaptive-learning]], [[knowledge-graph]], [[assessment]], [[personalized-learning]], [[learning-analytics]], [[curriculum-design|návrh kurikula]], [[intelligent-tutoring]]

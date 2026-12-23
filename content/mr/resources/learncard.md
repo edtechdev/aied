@@ -1,7 +1,7 @@
 ---
 title: "LearnCard"
 created: "2026-12-13T14:40:00-05:00"
-updated: "2026-12-16T20:53:48-05:00"
+updated: "2026-12-23T04:28:27-05:00"
 type: resource
 summary: "W3C Verifiable Credentials साठी मुक्त-स्रोत वॉलेट, SDK आणि नेटवर्क, बॅज वितरित करण्यासाठी CLI व एजंट स्किलसह, आणि असा MCP कनेक्टर जो Claude किंवा ChatGPT ला शिकणाऱ्याची प्रमाणपत्रे वाचू देतो व सत्र-सारांश पुन्हा सत्यापनीय नोंदी म्हणून जतन करू देतो."
 url: https://learncard.com/
@@ -19,7 +19,7 @@ level: [k 12, higher ed]
 confidence: high
 translation_of: resources/learncard
 translation_note: "हे पान इंग्रजी पानाचे यांत्रिक भाषांतर आहे आणि मातृभाषिक वाचकांनी अद्याप तपासलेले नाही."
-source_updated: "2026-12-16T03:20:22-05:00"
+source_updated: "2026-12-23T04:28:27-05:00"
 contributors: [editor]
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
@@ -56,9 +56,3 @@ connected_concepts: [learner-identity, open-source, edtech-platform]
 AI-कडे तोंड करणारी वैशिष्ट्ये सशुल्क चॅट स्तरांवर अवलंबून आहेत, आणि शिकणाऱ्याने परवानगी दिली तरच कनेक्टर वॉलेट वाचतो. प्रत्यक्ष उत्पादनात प्रमाणपत्र वितरित करणे ही खऱ्या जगातील कृती आहे: एजंट दस्तऐवज सांगतात की पाठवलेले परत घेता येत नाही, आणि फोल्डरच्या `.env` मधील सीड ही वितरकाची संपूर्ण सत्ता आहे, त्यामुळे CLI चा स्टेजिंग-प्रथम नियम औपचारिकता नाही. डिजिटल बॅजेसना स्वीकार कमी मिळाल्याचा मोठा इतिहास आहे, आणि प्रमाणित स्वरूप सत्यापन सोडवते, कोणी सत्यापित करते का हे नाही.
 
 हेच फाउंडेशन LearnCloud, ScoutPass (World Scouting चे वॉलेट, ज्याने पहिल्याच आठवड्यात 70,000 हून अधिक बॅज वितरित केल्याचे ते सांगते), LEGO Foundation सोबतचे SuperSkills!, Metaversity, Skills Bridge आणि Internet of Education चालवते.
-
-## जोडलेल्या संकल्पना
-
-- [[learner-identity]]
-- [[open-source]]
-- [[edtech-platform]]

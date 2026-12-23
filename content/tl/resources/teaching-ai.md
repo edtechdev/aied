@@ -21,9 +21,9 @@ connected_resources: [pedagogical-promptbook, ai-infused-assignment-playbook]
 connected_concepts: [ai-literacy, critical-ai-literacy, writing-education, teacher-education, higher-ed, curriculum-design, pedagogical-patterns, academic-integrity, generative-ai, assessment, professional-training]
 title: "Pagtuturo ng AI: Mga Syllabus, Pedagohiya, at Pinakamahuhusay na Kasanayan sa Mas Mataas na Edukasyon (Teaching AI: Syllabi, Pedagogy, and Best Practices in Higher Education)"
 summary: "Koleksyong bukas ng 50 kabanata sa kursong AI sa mas mataas na edukasyon mula sa EdTech Books, na nagdodokumento ng syllabus, pedagogiya, patakaran sa etika at integridad, takdang-aralin, assessment, outline, pinakamahuhusay na kasanayan at plano sa AI literacy, pagsulat, paghahanda ng guro at disiplinaryong praktika."
-updated: "2026-12-16T20:49:36-05:00"
+updated: "2026-12-23T04:28:27-05:00"
 translation_of: "resources/teaching-ai"
-source_updated: "2026-12-16T10:58:00-05:00"
+source_updated: "2026-12-23T04:28:27-05:00"
 translation_note: "Awtomatikong salin ng makina ito ng pahinang Ingles at hindi pa nasusuri ng katutubong tagapagsalita."
 contributors: [editor]
 ai_assist:
@@ -52,17 +52,3 @@ Para sa mga instruktor sa mas mataas na edukasyon, instructional designer, tagap
 ## Mga tala at pag-iingat
 
 Nadodokumento ng koleksyon ang mga kursong itinuro sa harapan, online at blended na formato sa antas undergraduate at graduate, karamihan sa mga institusyon sa U.S. Mabilis tumanda ang mga tool sa kurso at mga patakaran sa AI, kaya dapat suriin ng mga mambabasa kung umiiral pa ang isang tool at kung pinapayagan ng lokal na patakaran ang inilalarawang paggamit. Ang lisensiyang CC BY-NC ay nagpapahintulot ng muling paggamit at pag-angkop para sa mga layuning hindi komersyal nang may attribution.
-
-## Mga kaugnay na konsepto
-
-- [[ai-literacy]]
-- [[critical-ai-literacy]]
-- [[writing-education]]
-- [[teacher-education]]
-- [[higher-ed]]
-- [[curriculum-design]]
-- [[pedagogical-patterns]]
-- [[academic-integrity]]
-- [[generative-ai]]
-- [[assessment]]
-- [[professional-training]]

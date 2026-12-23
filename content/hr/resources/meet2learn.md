@@ -1,7 +1,7 @@
 ---
 title: "Meet2Learn"
 created: "2026-12-13T14:40:00-05:00"
-updated: "2026-12-13T14:40:00-05:00"
+updated: "2026-12-23T04:28:27-05:00"
 type: resource
 summary: "Besplatan pregled istraživanja o AI-u u obrazovanju napisan razumljivim jezikom — 2,618 sažetaka u 11 tema — s izvorom na svakoj stranici i sinteznim pregledom na razini pojmova, uključujući starije i pretplatom zaštićene studije koje ova baza znanja ne sadrži."
 url: https://meet2learn.com/
@@ -16,7 +16,7 @@ level: [k 12, higher ed]
 confidence: high
 translation_of: resources/meet2learn
 translation_note: "Automatski strojni prijevod ove engleske stranice, koji još nije pregledao izvorni govornik."
-source_updated: "2026-12-16T14:34:11-05:00"
+source_updated: "2026-12-23T04:28:27-05:00"
 contributors: [editor]
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
@@ -50,9 +50,3 @@ Meet2Learn i stranice AI Ed na edtechdev.github.io/aied slične su po opsegu i p
 ## Napomene i upozorenja
 
 Čitanje ne traži račun, ali lajkovi, komentari, spremanja i pregled traže. Brojke o dosegu (802,000+ čitanja) i brojevi sinteze stranični su vlastiti.
-
-## Povezani pojmovi
-
-- [[interpreting-and-applying-aied-research]]
-- [[ai-literacy]]
-- [[critical-ai-literacy]]

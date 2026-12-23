@@ -19,9 +19,9 @@ connected_resources: [experience-ai, learning-design-wiki]
 connected_concepts: [ai-literacy, pedagogical-patterns, secondary-education, k-12, curriculum-design, scaffolding, metacognition, authentic-assessment, career-development-and-readiness, formative-assessment]
 title: "YZ'ye Hazır Öğrenme Yolları"
 summary: "Digital Promise'ın ücretsiz K-12 programı, öğrenci-YZ etkileşimlerini planlamak için sekiz YZ Etkileşim Rutinini, mevcut derslere YZ okuryazarlığını ve sektörle uyumlu kimlik bilgilerini yerleştirmeye yönelik bir eğitimci araç setiyle birleştiriyor."
-updated: "2026-12-16T20:49:36-05:00"
+updated: "2026-12-23T04:28:27-05:00"
 translation_of: "resources/ai-ready-learning-pathways"
-source_updated: "2026-12-16T08:25:18-05:00"
+source_updated: "2026-12-23T04:28:27-05:00"
 translation_note: "Bu İngilizce sayfanın bir ana dili konuşanı tarafından gözden geçirilmemiş otomatik çevirisidir."
 contributors: [editor]
 ai_assist:
@@ -59,16 +59,3 @@ Araç seti rutinleri bireyler, küçük gruplar ya da bütün bir sınıf için 
 ## Notlar ve uyarılar
 
 Program, öğrenme çıktılarına dair bir çalışma raporlamıyor. Rutinler tasarım iskeleleridir ve kimlik bilgilerinin yararları ile kariyer yollarına dair iddialar bağımsız bulgular değil Digital Promise'ın program çerçevesidir. Okullar bir kimlik bilgisinin yerel işverenlerce tanındığını ve mezuniyet gereksinimlerine uyduğunu doğrulamalı, bir satıcı platformunu benimsemeden önce veri ve gizlilik koşullarını incelemelidir. Program araçlarını ücretsiz olarak tanımlar ama açık bir lisans belirtmez, bu yüzden araç setinin ötesinde yeniden kullanım kontrol edilmelidir.
-
-## Bağlı kavramlar
-
-- [[ai-literacy]]
-- [[pedagogical-patterns]]
-- [[secondary-education]]
-- [[k-12]]
-- [[curriculum-design]]
-- [[scaffolding]]
-- [[metacognition]]
-- [[authentic-assessment]]
-- [[career-development-and-readiness]]
-- [[formative-assessment]]

@@ -1,7 +1,7 @@
 ---
 title: "Knowledge Spaces"
 created: "2026-11-28T10:30:00-05:00"
-updated: "2026-12-07T17:59:55-05:00"
+updated: "2026-12-23T04:28:27-05:00"
 type: resource
 summary: "Un conjunto gratuito y con licencia MIT de diez habilidades de agente para Claude Code que convierte los materiales de un curso en un grafo de conocimiento de la Teoría de los Espacios de Conocimiento, en evaluaciones adaptativas y en planes de enseñanza personalizados."
 url: https://github.com/vanderbilt-data-science/knowledge-spaces
@@ -18,7 +18,7 @@ assessment: [assessment]
 audience: [instructors, instructional designers, educational technology developers, researchers]
 level: [higher ed]
 translation_of: resources/knowledge-spaces
-source_updated: "2026-12-16T03:20:22-05:00"
+source_updated: "2026-12-23T04:28:27-05:00"
 translation_note: "Esta es una traducción automática de la página en inglés y todavía no ha sido revisada por una persona hablante nativa."
 contributors: [editor]
 ai_assist:
@@ -48,7 +48,3 @@ Profesorado que quiere ver la estructura de prerrequisitos que hay detrás de un
 ## Notas y advertencias
 
 El repositorio tiene licencia MIT y es gratuito de clonar, pero no es una herramienta autónoma: requiere la CLI de Claude Code y Python 3.9 o posterior, y usar las habilidades consume uso de modelos de Anthropic, de modo que el software es gratuito mientras la inferencia no lo es. Claude actúa como persona experta de dominio al proponer prerrequisitos, y la habilidad de validación comprueba propiedades matemáticas y educativas internas, no si esas relaciones son correctas para un currículo concreto; el profesorado sigue teniendo que revisar el grafo. El proyecto es joven —tres commits, ninguna versión publicada y 35 estrellas y 5 bifurcaciones al comprobarlo el 27 de noviembre de 2026— y sus propias notas de contribución enumeran la validación empírica con datos reales de estudiantado y la integración con el LMS como trabajo pendiente.
-
-## Conceptos conectados
-
-[[adaptive-learning|Aprendizaje adaptativo]], [[knowledge-graph|grafo de conocimiento]], [[assessment|evaluación]], [[personalized-learning|aprendizaje personalizado]], [[learning-analytics|analítica del aprendizaje]], [[curriculum-design|diseño curricular]], [[intelligent-tutoring|tutoría inteligente]]

@@ -1,9 +1,9 @@
 ---
 title: "SkillNet"
 created: "2026-12-04T10:43:15-05:00"
-updated: "2026-12-04T10:43:15-05:00"
+updated: "2026-12-23T04:28:27-05:00"
 translation_of: resources/skillnet
-source_updated: "2026-12-16T14:34:11-05:00"
+source_updated: "2026-12-23T04:28:27-05:00"
 translation_note: "Cette page est une traduction automatique de la page anglaise, non relue par un locuteur natif."
 type: resource
 summary: "Créateur de cours auto-hébergé et open source qui transforme un sujet ou des documents téléversés en leçons, exercices, tuteur ancré dans les sources et interfaces générées à la volée avec OpenUI."
@@ -43,10 +43,3 @@ Aux équipes d'[[adaptive-learning|apprentissage adaptatif]] qui veulent inspect
 ## Notes et réserves
 
 L'auto-hébergement est le modèle d'accès : le logiciel est gratuit, mais l'inférence du modèle est à votre charge, via un fournisseur compatible OpenAI ou un modèle local. OpenUI se trouve sur une API 0.2.x dont ses propres intégrateurs attendent la rupture, ce qui explique que SkillNet épingle des versions exactes et maintienne un test de dérive. La désactivation de la couche réactive est une limite réelle pour la [[personalized-learning|personnalisation]] : le système peut changer l'interface qu'un apprenant voit, non le laisser agir à travers elle et renvoyer cette action. La formulation du site est que bien générer des expériences interactives reste coûteux et lent, et que les premiers exemples sont des démonstrations et non une capacité générale.
-
-## Concepts liés
-
-- [[generative-ai|IA générative]]
-- [[adaptive-learning|Apprentissage adaptatif]]
-- [[personalized-learning|Apprentissage personnalisé]]
-- [[open-source|Open source]]

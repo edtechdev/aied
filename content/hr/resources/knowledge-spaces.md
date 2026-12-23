@@ -16,9 +16,9 @@ audience: [instructors, instructional designers, educational technology develope
 level: [higher ed]
 connected_concepts: [adaptive-learning, knowledge-graph, assessment, personalized-learning, learning-analytics, curriculum-design, intelligent-tutoring]
 created: "2026-11-28T18:30:00-05:00"
-updated: "2026-12-09T22:45:00-05:00"
+updated: "2026-12-23T04:28:27-05:00"
 translation_of: resources/knowledge-spaces
-source_updated: "2026-12-16T03:20:22-05:00"
+source_updated: "2026-12-23T04:28:27-05:00"
 translation_note: "*Automatski strojni prijevod ove engleske stranice, koji još nije pregledao izvorni govornik.*"
 contributors: [editor]
 ai_assist:
@@ -43,7 +43,3 @@ Nastavnici koji žele vidjeti strukturu preduvjeta iza kolegija, [[stakeholders|
 ## Napomene i upozorenja
 
 Repozitorij je pod licencom MIT i besplatan za kloniranje, ali nije samostalan alat: traži Claude Code CLI i Python 3.9 ili noviji, a upotreba vještina troši Anthropicove modele, pa je softver besplatan, dok inferencija nije. Claude djeluje kao stručnjak za domenu kada predlaže preduvjete, a vještina validacije provjerava unutarnja matematička i obrazovna svojstva, ne jesu li ti odnosi ispravni za određeni kurikul; nastavnik ipak mora pregledati graf. Projekt je mlad — tri commita, nijedno izdanje te 35 zvjezdica i 5 forkova pri provjeri 27. studenoga 2026. — a njegove vlastite bilješke za suradnike navode empirijsku validaciju na stvarnim podacima studenata i integraciju s LMS-om kao posao koji tek treba obaviti.
-
-## Povezani pojmovi
-
-[[adaptive-learning]], [[knowledge-graph]], [[assessment]], [[personalized-learning]], [[learning-analytics]], [[curriculum-design|oblikovanje kurikuluma]], [[intelligent-tutoring]]
