@@ -1,7 +1,7 @@
 ---
 title: Prior Knowledge
 created: "2026-08-22T01:20:00-04:00"
-updated: "2026-12-21T10:08:08-05:00"
+updated: "2026-12-24T13:31:15-05:00"
 type: concept
 foundations: [learning-design]
 pedagogy: [constructivist, learning-theories, metacognition, prior-knowledge, scaffolding]
@@ -33,9 +33,13 @@ ai_assist:
     role: revision
     date: "2026-12-21"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-24"
+    agent: hermes-agent
 connected_faqs: [ai-diagnosing-student-misconceptions, introduce-and-fade-ai-assistance]
 connected_concepts: [learners, constructivist, personalized-learning, student-modeling, misconceptions, icap-framework, knowledge-tracing, scaffolding, self-regulated-learning, transfer-of-learning, metacognition, cognitive-offloading, desirable-difficulties, learning-theories, productive-failure, retrieval-spacing-interleaving, prerequisite-skills, evaluative-judgment]
-connected_articles: [agentic-ai-pedagogical-best-practice-2026, genai-mindtool-generative-learning, nie-personavlm-long-term-personalization-2026, lodge-loble-cognitive-offloading-2026, cognitive-offloading-llm-synthesis-writing, bridging-instructional-design-framework-math, knowledge-building-tutor-learning-2026, rachatasumrit-example-problem-ratio-2026, adaptive-intelligent-tutoring-primary-mathematics-2026, soobedar-de-villeneuve-knowledge-first-sequencing-2026, yusuf-genai-expertise-reversal-cognitive-load-2026, zhang-learner-prior-language-knowledge-play-2026]
+connected_articles: [agentic-ai-pedagogical-best-practice-2026, genai-mindtool-generative-learning, nie-personavlm-long-term-personalization-2026, lodge-loble-cognitive-offloading-2026, cognitive-offloading-llm-synthesis-writing, bridging-instructional-design-framework-math, knowledge-building-tutor-learning-2026, rachatasumrit-example-problem-ratio-2026, adaptive-intelligent-tutoring-primary-mathematics-2026, soobedar-de-villeneuve-knowledge-first-sequencing-2026, yusuf-genai-expertise-reversal-cognitive-load-2026, zhang-learner-prior-language-knowledge-play-2026, stadler-prior-knowledge-llm-medical-scientific-inquiry-2027]
 assessment: [evaluative-judgment]
 ---
 
@@ -74,6 +78,8 @@ Generative AI has made prior knowledge a central design consideration rather tha
 - **The bypass risk.** [[agentic-ai-pedagogical-best-practice-2026|Proactive agentic AI]] that pre-fetches and surfaces content can bypass the retrieval practice that activates prior knowledge — the learner never has to recall or integrate what they know before receiving an answer. This is one of the six pedagogical risks identified in the [[agentic-ai|agentic]]-education best-practice framework, and it connects directly to [[cognitive-offloading|Over-Reliance]] and the [[desirable-difficulties|desirable difficulties]] principle that effortful processing supports durable learning.
 - **Prior knowledge shapes the pattern of offloading, not only outcomes.** In a synthesis-writing study the high-knowledge, minimal-offloading cluster authored 80% of its essay against 2% for the heaviest offloading cluster (mean 25.1 prompts), so prompt volume tracked prior knowledge rather than effort ([[cognitive-offloading-llm-synthesis-writing|Poquet et al. (2026)]]).
 - **The benefit gap compounds.** Because productive AI use depends on what a learner already knows, students with stronger prior knowledge leverage it better while novices are the most likely to treat it as a substitute — a distributional risk that can widen achievement gaps even when access is equal ([[lodge-loble-cognitive-offloading-2026|Lodge & Loble (2026)]]).
+- **Prior knowledge changes whether the tool helps.** In an experiment with 30 medical and 91 social-science students, medical students wrote stronger justifications with an LLM while social-science students did better with a search engine ([[stadler-prior-knowledge-llm-medical-scientific-inquiry-2027|Stadler et al. (2027)]]). All LLM users reported lower cognitive load, but less effort did not mean deeper reasoning for the less-prepared group.
+
 - **Priming and activation as design.** [[genai-mindtool-generative-learning|GenAI mindtool approaches]] deliberately "prime the learning task" by activating prior knowledge and curiosity through prompting questions, AI-generated visuals, and [[metaphors-and-analogies|analogies]] (e.g., "What do you already know about ecosystems?") before introducing new content — modeling the retrieval-and-integration path rather than the answer-supply path.
 - **Student modeling and memory.** AI systems increasingly model learners' prior-knowledge state and [[longitudinal-research|longitudinal]] memory (e.g., incorporating prior-knowledge state and forgetting curves into tutoring memory), enabling spaced repetition and adaptive review that build on what each learner already knows.([[nie-personavlm-long-term-personalization-2026|Nie et al., 2026]])
 - **A personalized-adaptation lever.** Because learners differ widely in prior knowledge, adaptation must be tuned to the individual — a core argument for [[personalized-learning|personalized learning]] and adaptive [[scaffolding|scaffolding]] that meet learners at their actual current state rather than a class-average assumption.
