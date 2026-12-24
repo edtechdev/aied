@@ -1,7 +1,7 @@
 ---
 title: Engineering Education
 created: "2026-08-17T10:45:00-04:00"
-updated: "2026-12-22T06:12:06-05:00"
+updated: "2026-12-24T08:51:52-05:00"
 type: concept
 foundations: [ai-literacy, educational-development]
 assessment: [assessment]
@@ -13,7 +13,7 @@ level: [higher ed]
 confidence: high
 reviewed_by: [editor]
 connected_concepts: [problem-based-learning, stem-education, cs-education, design-education, math-education, physics-education, professional-training, educational-development, assessment, ethics, higher-ed, ai-education, generative-ai]
-connected_articles: [apostolakis-trusstutor-bench-statics-2026, mechanical-engineering-ai-curriculum-2026, pbl-biomedical-engineering-genai-2026, engineering-faculty-metaphors-ai-understanding-2026, tam-critical-use-genai-engineering-2026, socio-cognitive-genai-adoption-engineering-2026, ethical-use-ai-engineering-education-review-2026, multimodal-embodied-cognition-oral-explanations-2026, ai-engineering-computing-workforce-grey-literature-2026, ai-engineering-education-balancing-act, structured-ai-demonstrations-engineering-mechanics, isaza-chatgpt-engineering-prompting-2026, liu-ai-sustainable-engineering-education-2026, yin-arthur-ai-teaching-assistant-engineering-econ-2026, genai-xr-architectural-design-education-2026, habit-over-intention-genai-help-seeking-engineering-2026, chiguer-re-tutor-engineering-diagnostic-reasoning-2026, olanipekun-ai-construction-education-2026, preece-ai-bim-built-environment-education-2026, bento-genai-iot-engineering-education-framework-2026, lopez-vargas-performance-interaction-ethical-evaluation-use-2026, yang-enabled-blended-teaching-information-theory-2026, sajja-evaluating-powered-learning-assistants-engineering-2026, sabirova-ai-spatial-thinking-engineering-graphics-2026]
+connected_articles: [apostolakis-trusstutor-bench-statics-2026, mechanical-engineering-ai-curriculum-2026, pbl-biomedical-engineering-genai-2026, engineering-faculty-metaphors-ai-understanding-2026, tam-critical-use-genai-engineering-2026, socio-cognitive-genai-adoption-engineering-2026, ethical-use-ai-engineering-education-review-2026, multimodal-embodied-cognition-oral-explanations-2026, ai-engineering-computing-workforce-grey-literature-2026, ai-engineering-education-balancing-act, structured-ai-demonstrations-engineering-mechanics, isaza-chatgpt-engineering-prompting-2026, liu-ai-sustainable-engineering-education-2026, yin-arthur-ai-teaching-assistant-engineering-econ-2026, genai-xr-architectural-design-education-2026, habit-over-intention-genai-help-seeking-engineering-2026, chiguer-re-tutor-engineering-diagnostic-reasoning-2026, olanipekun-ai-construction-education-2026, preece-ai-bim-built-environment-education-2026, bento-genai-iot-engineering-education-framework-2026, lopez-vargas-performance-interaction-ethical-evaluation-use-2026, yang-enabled-blended-teaching-information-theory-2026, sajja-evaluating-powered-learning-assistants-engineering-2026, sabirova-ai-spatial-thinking-engineering-graphics-2026, zhang-ai-civil-engineering-education-review-2027]
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1214
     role: revision
@@ -42,6 +42,10 @@ ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1214
     role: revision
     date: "2026-12-22"
+    agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-24"
     agent: hermes-agent
 ---
 
@@ -105,6 +109,8 @@ Engineering graphics adds another under-covered sub-area: spatial thinking. [[sa
 That gap is no longer empty in one area: a three-year biomedical engineering program ran generative AI as a guarded knowledge-summarization and coding scaffold inside a four-module PBL sequence — approved tools, no patient data, disclosure logs — and reported A-rates of 66.4% against 39.1% for pre-AI cohorts ([[pbl-biomedical-engineering-genai-2026|Nnamdi et al. (2026)]]).
 
 Preece et al. (2026) propose a five-pillar framework for integrating BIM and AI into built environment programs, including ethics and governance and curriculum alignment; the framework is conceptual and its institutional analysis is illustrative, so it gives engineering education a design agenda rather than evidence of learning gains ([[preece-ai-bim-built-environment-education-2026|Preece et al., 2026]]).
+
+A civil-engineering review maps the same terrain across 2020–2025 and names three interdependent levers: curriculum integration, faculty readiness, and institutional support. Zhang and Qing (2027) distinguish learning to apply AI to engineering tasks from using AI to teach and assess, and treat BIM, the Internet of Things, and digital twins as adjacent data sources rather than AI itself. Their task-oriented design sequence links an engineering task to intended outcomes, activities, assessment, and support, with explicit attention to physical reasoning, model verification, uncertainty, and safety judgment. They stress that operating a model is not verifying it, and offer the sequence as a design agenda rather than validated effectiveness ([[zhang-ai-civil-engineering-education-review-2027|Zhang and Qing (2027)]]).
 
 ## Implications for Practice
 
