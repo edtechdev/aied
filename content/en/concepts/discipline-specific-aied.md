@@ -1,10 +1,10 @@
 ---
 title: "AIEd in the Disciplines"
 created: "2026-08-16T09:41:18-04:00"
-updated: "2026-12-15T07:57:47-05:00"
+updated: "2026-12-24T07:45:00-05:00"
 type: concept
 foundations: [ai-education]
-discipline: [stem education, math education, physics education, cs education, language learning, writing education, medical education, humanities education, business education, design education, information technology, vocational education, nursing education, learning sciences]
+discipline: [stem education, math education, physics education, cs education, language learning, writing education, medical education, humanities education, history education, business education, design education, information technology, vocational education, nursing education, learning sciences]
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
     role: revision
@@ -14,9 +14,13 @@ ai_assist:
     role: revision
     date: "2026-12-15"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-24"
+    agent: hermes-agent
 confidence: high
 reviewed_by: [editor]
-connected_concepts: [business-education, ai-education, math-education, physics-education, chemistry-education, biology-education, cs-education, writing-education, language-learning, english-education, stem-education, teacher-education, medical-education, engineering-education, humanities-education, k-12, higher-ed, equity-in-ai-education, arts-and-media-education, design-education, information-technology, learning-sciences, nursing-education, vocational-education]
+connected_concepts: [business-education, ai-education, math-education, physics-education, chemistry-education, biology-education, cs-education, writing-education, language-learning, english-education, stem-education, teacher-education, medical-education, engineering-education, humanities-education, history-education, k-12, higher-ed, equity-in-ai-education, arts-and-media-education, design-education, information-technology, learning-sciences, nursing-education, vocational-education]
 connected_articles: [yang-pe-teachers-ai-perceptions-2026, xia-ai-interdisciplinary-higher-education-review-2026, llms-text-linguistics-teaching-2026, fowlin-operationalizing-learning-principles-ai, designing-ai-professional-development-itpack-2026, teaching-the-teachers-genai-tpk-review-2026, human-centered-ai-teacher-educators-2026, voicu-ai-interpretive-cognition-ssh-2026, becker-chatgpt-typology-physics-2026, code-review-genai-cs1, ai-writing-support-stage-ownership-2026, ai-engineering-education-balancing-act, ai-literacy-career-adaptability-business-2026, jiang-genai-activity-theory-disciplines-2026, jiang-ai-powered-simulation-nursing-education-2026, atif-dickson-deane-scaffold-shortcut-genai-srl-2026, ai-vocational-education-training-review, genai-architectural-design-studios, deceptive-overgeneralization-adaptive-learning-2026]
 ---
 
@@ -56,6 +60,7 @@ Several subject areas have dedicated concept pages:
 - **[[engineering-education|engineering education]]** — professional formation, design and [[experiential-learning|hands-on learning]], [[ethics|ethical]] use of AI, [[embodied-learning|embodied]] assessment, and workforce preparation in engineering.
 - **[[business-education|business education]]** — AI in business, economics, and management education: student-informed GenAI frameworks, [[curriculum-design|curriculum]] integration via constructive alignment, and preparation for AI-integrated professional practice.
 - **[[humanities-education|humanities education]]** — interpretive cognition, authorship, and meaning-making in history, philosophy, literature and languages, the cluster the [[arts-and-media-education|arts and media]] and [[music-education|music]] pages sit beside rather than inside.
+- **[[history-education|history education]]** — historical thinking, sourcing and interpretation, with a 2026 cluster on AI-generated images, teacher practice, Holocaust testimony, and the evidence base for AI-assisted history learning.
 - **[[social-sciences-education|social science education]]** — civics, management, economics and environmental studies: disciplines that study people in aggregate, where AI changes the method and the institution at once.
 - **[[professions-education|professions education]]** — the licensed and accredited programs (medicine, nursing, law, teaching, design, librarianship) whose assessment has to prove that the certified judgment was the candidate's.
 - **[[k-12]]** and **[[higher-ed|higher education]]** — education about and with AI at each level.
@@ -112,7 +117,7 @@ Several disciplines remain thinly studied and are good candidates for further wo
 
 - **Law and [[legal-education|legal education]]** — minimal coverage: [[llm-turing-test-italian-legal-exams-2026|LLMs and Italian legal exams]].
 - **Psychology and counseling** — few AI-in-education articles: [[hawkins-feedback-literacy-ai-essay-writing|AI feedback literacy]], [[critical-genai-use-predictors|critical GenAI use]], [[adaptive-virtual-patient-psychotherapy-training|virtual patient psychotherapy training]].
-- **History** — only isolated articles: [[paternalistic-filter-llm-history-education|LLMs and historical reasoning]].
+- **History** — now has its own [[history-education|history education]] page and a 2026 cluster; the earlier [[paternalistic-filter-llm-history-education|LLMs and historical reasoning]] audit remains a core study.
 - **Physical education** — one [[qualitative-research|qualitative]] study so far: 16 university teachers describe a *repellent effect of embodied disciplinarity*, arguing that AI cannot supply bodily correction or tacit knowledge, and report that departmental AI equipment goes to elite teams rather than general classes ([[yang-pe-teachers-ai-perceptions-2026|Yang, Chen & Rao, 2026]]).
 - **The arts (visual art, design, music, performance)** — emerging coverage, now sorted by home: [[design-education|design education]] takes the architectural, interior-design and text-to-image studio work; [[music-education|music education]] takes performance, aural skill and the economics of recorded music; [[arts-and-media-education|arts and media education]] keeps visual art, digital media and stage technology, where the evidence is thinnest.
 

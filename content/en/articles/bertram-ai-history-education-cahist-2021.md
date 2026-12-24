@@ -1,7 +1,7 @@
 ---
 title: "Artificial intelligence in history education. Linguistic content and complexity analyses of student writings in the CAHisT project (Computational assessment of historical thinking)"
 created: "2026-12-20T10:03:00-05:00"
-updated: "2026-12-20T10:03:00-05:00"
+updated: "2026-12-24T07:30:00-05:00"
 published: "2021"
 type: article
 authors: ["Christiane Bertram", "Zarah Weiss", "Lisa Zachrich", "Ramon Ziai"]
@@ -12,7 +12,7 @@ evidence_context: educational
 page_kind: [evaluation]
 research_method: [secondary analysis]
 methods: [quantitative-research]
-discipline: [humanities education]
+discipline: [history education]
 level: [secondary]
 audience: [instructors, researchers]
 foundations: [ai-literacy, critical-thinking]
@@ -26,10 +26,14 @@ ai_assist:
     role: drafting
     date: "2026-12-20"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-24"
+    agent: hermes-agent
 source_depth: full text
 verified: [citation, numbers]
 ---
-> **Synthesis:** Bertram et al. (2021) report a feasibility study from the CAHisT project (Computational Assessment of Historical Thinking) on whether computational-linguistic methods can help evaluate students' open-ended written answers in [[humanities-education|history education]]. Open tasks reveal historical thinking better than multiple-choice items, but reliable human rating with a coding system and interrater checks is slow and expensive. The authors reanalyze answers written by 962 ninth-grade students to seven tasks about the march on October 9, 1989 in Leipzig. One study trains a [[machine-learning|machine-learning]] classifier to score content validity against human ratings; a second trains a classifier to recover task-complexity level from 295 linguistic measures. Automatic content scores reached substantial agreement with human raters, strongest where answers could be taken from the text and weaker on interpretive tasks; task complexity was recoverable from language far above the majority baseline. The authors present this as a feasibility study dependent on a human gold standard, not as a replacement for expert judgment.
+> **Synthesis:** Bertram et al. (2021) report a feasibility study from the CAHisT project (Computational Assessment of Historical Thinking) on whether computational-linguistic methods can help evaluate students' open-ended written answers in [[history-education|history education]]. Open tasks reveal historical thinking better than multiple-choice items, but reliable human rating with a coding system and interrater checks is slow and expensive. The authors reanalyze answers written by 962 ninth-grade students to seven tasks about the march on October 9, 1989 in Leipzig. One study trains a [[machine-learning|machine-learning]] classifier to score content validity against human ratings; a second trains a classifier to recover task-complexity level from 295 linguistic measures. Automatic content scores reached substantial agreement with human raters, strongest where answers could be taken from the text and weaker on interpretive tasks; task complexity was recoverable from language far above the majority baseline. The authors present this as a feasibility study dependent on a human gold standard, not as a replacement for expert judgment.
 
 ## Key Findings
 

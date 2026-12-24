@@ -1,7 +1,7 @@
 ---
 title: "The Paternalistic Filter: Epistemic Injustice and Differential Refusal in LLM-Mediated History Education for Marginalized Romanian Students"
 created: "2026-07-14T04:33:04-04:00"
-updated: "2026-12-15T17:42:00-05:00"
+updated: "2026-12-24T07:30:00-05:00"
 type: article
 technology: [llm]
 methods: [benchmark]
@@ -10,16 +10,20 @@ audience: [learners]
 level: [higher ed]
 sources: ['raw/papers/2607.11292.md']
 confidence: high
-discipline: [humanities education]
+discipline: [history education]
 page_kind: [evaluation]
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1214
     role: revision
     date: "2026-12-15"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-24"
+    agent: hermes-agent
 ---
 
-> **Synthesis:** Popovici et al. (2026) report that a systematic API audit of four LLMs acting as history tutors evaluates 1,800 responses about the 1989 Romanian Revolution, exposing a 'paternalistic filter': models differentially refuse or soften answers for marginalized students, reproducing epistemic injustice. The audit reveals that [[guardrails|guardrails]] and refusals are not uniform but patterned by [[learner-identity|student identity]] and topic sensitivity.
+> **Synthesis:** Popovici et al. (2026) report that a systematic API audit of four LLMs acting as tutors in [[history-education|history education]] evaluates 1,800 responses about the 1989 Romanian Revolution, exposing a 'paternalistic filter': models differentially refuse or soften answers for marginalized students, reproducing epistemic injustice. The audit reveals that [[guardrails|guardrails]] and refusals are not uniform but patterned by [[learner-identity|student identity]] and topic sensitivity.
 
 Centers on [[llm|LLM]] tutors in [[student-experience|student experience]] and the harms catalogued under [[hazra-safetutors-pedagogical-safety-2026|Hazra et al. (2026)]], with strong links to [[bias-mitigation|bias mitigation]] and [[equity-in-ai-education|equity]] in [[higher-ed|higher education]]. It extends [[cognitive-offloading|Over-Reliance]] concerns by showing even refusal behavior can entrench inequality, and calls for fairness evaluations that account for differential treatment across student groups.
 

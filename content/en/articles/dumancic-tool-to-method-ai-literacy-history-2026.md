@@ -1,7 +1,7 @@
 ---
 title: "From Tool to Method: Developing AI Literacy in an Upper-Level History Course"
 created: "2026-11-16T07:34:23-05:00"
-updated: "2026-12-15T15:30:00-05:00"
+updated: "2026-12-24T07:30:00-05:00"
 type: article
 evidence_context: educational
 authors: ["Dumančič, M.", "Stickle, T."]
@@ -15,7 +15,7 @@ technology: [generative-ai, llm, prompt-engineering]
 assessment: [evaluative-judgment, automated-essay-scoring, academic-integrity]
 ethics: [trust]
 research_method: [case study, survey, thematic analysis]
-discipline: [humanities education]
+discipline: [history education]
 level: [higher ed, undergraduate]
 audience: [instructors, faculty developers, curriculum designers, researchers]
 sources: ['raw/papers/dumancic-tool-to-method-ai-literacy-history-2026.md']
@@ -28,9 +28,13 @@ ai_assist:
     role: drafting
     date: "2026-11-16"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-24"
+    agent: hermes-agent
 reviewed_by: [editor]
 ---
-> **Synthesis:** Dumančič and Stickle (2026) report a [[qualitative-research|qualitative case study]] of 15 upper-division history students in a 14-week course on Russian history to 1900 at a regional comprehensive [[higher-ed|university]]. The course was built as a three-module arc: an essay written without AI, guided experimentation with AI as a thinking partner, and a final comparative essay where use was optional. Survey and reflection data across the modules show movement from hesitant or uncritical use toward task-specific use — brainstorming, structure and revision — while students kept interpretation for themselves. [[trust|Trust]] in the instructor's grading was universal; trust in AI as a grader was not, and fewer than half accepted it as a fair evaluator. About a quarter of the class chose not to use AI for the final essay, which the authors treat as evidence of [[ai-literacy|AI literacy]] rather than resistance. Their conclusion is that literacy develops through [[scaffolding|scaffolded]], [[reflection|reflective practice]] rather than exposure to the tool.
+> **Synthesis:** Dumančič and Stickle (2026) report a [[qualitative-research|qualitative case study]] of 15 upper-division [[history-education|history education]] students in a 14-week course on Russian history to 1900 at a regional comprehensive [[higher-ed|university]]. The course was built as a three-module arc: an essay written without AI, guided experimentation with AI as a thinking partner, and a final comparative essay where use was optional. Survey and reflection data across the modules show movement from hesitant or uncritical use toward task-specific use — brainstorming, structure and revision — while students kept interpretation for themselves. [[trust|Trust]] in the instructor's grading was universal; trust in AI as a grader was not, and fewer than half accepted it as a fair evaluator. About a quarter of the class chose not to use AI for the final essay, which the authors treat as evidence of [[ai-literacy|AI literacy]] rather than resistance. Their conclusion is that literacy develops through [[scaffolding|scaffolded]], [[reflection|reflective practice]] rather than exposure to the tool.
 
 ## Key Findings
 

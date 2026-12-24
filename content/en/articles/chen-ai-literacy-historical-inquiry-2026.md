@@ -1,7 +1,7 @@
 ---
 title: "Enacting AI Literacy in Historical Inquiry Among Chinese Junior Secondary Students"
 created: "2026-11-27T13:14:50-05:00"
-updated: "2026-12-15T17:21:00-05:00"
+updated: "2026-12-24T07:30:00-05:00"
 type: article
 published: "2026-11-01"
 doi: "10.3390/bs16112038"
@@ -10,8 +10,8 @@ confidence: low
 evidence_context: educational
 page_kind: [evaluation]
 research_method: [case study]
-discipline: []
-level: []
+discipline: [history education]
+level: [secondary]
 audience: [instructors, researchers]
 pedagogy: []
 technology: []
@@ -30,11 +30,15 @@ ai_assist:
     role: revision
     date: "2026-12-15"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-24"
+    agent: hermes-agent
 source_depth: full text
 verified: [citation, numbers]
 ---
 
-> **Synthesis:** Chen, Yan, and Zheng followed 12 Chinese Grade 7 students through a six-week inquiry project on the collapse of the Qin Dynasty, using Doubao alongside [[teacher-role|teacher]]-provided historical sources. Classroom observation, post-project interviews and retained [[student-ai-interaction|AI interaction]] logs were interpreted through an [[ai-literacy|AI literacy]] framework adapted to history: [[prompt-engineering|prompting]] competence, information credibility, bias verification, and [[ethics]] and safety. Students used [[prior-knowledge|prior knowledge]] to formulate and refine questions, checked claims against textbooks and source excerpts, questioned whose perspectives were represented, and decided what to include in their explanations. The authors find that most students kept final interpretive authority for themselves, while one attributed greater authority to the system. Because participation was voluntary and prior historical knowledge was not independently measured, the practices describe this guided project rather than Grade 7 students generally.
+> **Synthesis:** Chen, Yan, and Zheng followed 12 Chinese Grade 7 students through a six-week inquiry project in [[history-education|history education]] on the collapse of the Qin Dynasty, using Doubao alongside [[teacher-role|teacher]]-provided historical sources. Classroom observation, post-project interviews and retained [[student-ai-interaction|AI interaction]] logs were interpreted through an [[ai-literacy|AI literacy]] framework adapted to history: [[prompt-engineering|prompting]] competence, information credibility, bias verification, and [[ethics]] and safety. Students used [[prior-knowledge|prior knowledge]] to formulate and refine questions, checked claims against textbooks and source excerpts, questioned whose perspectives were represented, and decided what to include in their explanations. The authors find that most students kept final interpretive authority for themselves, while one attributed greater authority to the system. Because participation was voluntary and prior historical knowledge was not independently measured, the practices describe this guided project rather than Grade 7 students generally.
 
 ## Key Findings
 1. **Twelve students completed the project.** Fifteen initially volunteered; three left before the final interview or for scheduling and activity conflicts.

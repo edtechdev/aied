@@ -1,7 +1,7 @@
 ---
 title: Humanities Education
 created: "2026-08-16T09:22:41-04:00"
-updated: "2026-12-22T06:05:14-05:00"
+updated: "2026-12-24T07:45:00-05:00"
 type: concept
 foundations: [ai-literacy, critical-thinking, philosophy-of-ai-in-education]
 technology: [generative-ai]
@@ -9,7 +9,7 @@ discipline: [humanities education]
 level: [higher ed]
 confidence: high
 reviewed_by: [editor]
-connected_concepts: [discipline-specific-aied, social-sciences-education, arts-and-media-education, music-education, higher-ed, critical-thinking, ai-literacy, agency, philosophy-of-ai-in-education]
+connected_concepts: [discipline-specific-aied, social-sciences-education, arts-and-media-education, music-education, higher-ed, critical-thinking, ai-literacy, agency, philosophy-of-ai-in-education, history-education]
 connected_articles: [voicu-ai-interpretive-cognition-ssh-2026, capodieci-humanities-hil-2026, paternalistic-filter-llm-history-education, dumancic-tool-to-method-ai-literacy-history-2026, incipit-axiom-grounded-scaffolding-literary-creation-2026, villanueva-ai-vulnerability-assessment-audit-2026, corbin-essay-time-genai-2026, ai-digital-transformation-liberal-arts-lingnan-2026, genai-values-education-affordances-risks-2026, liu-argumentative-work-visible-genai-assessment-2026, stornaiuolo-humanities-genai-integrity-framework-2026, masat-anchored-text-owned-student-policy-2026, henry-education-beyond-computer-science-humanities-2026, aliyah-ai-islamic-religious-education-junior-high-2026]
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1214
@@ -31,6 +31,10 @@ ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1214
     role: revision
     date: "2026-12-22"
+    agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-24"
     agent: hermes-agent
 ---
 
@@ -56,6 +60,7 @@ The [[philosophy-of-ai-in-education|philosophy of AI in education]] supplies the
 - **Interpretation becomes externalized.** [[voicu-ai-interpretive-cognition-ssh-2026|Voicu (2026)]] describes generative AI as an epistemic mediator that reconfigures meaning-making, authorship and learner [[agency|agency]], through externalization of interpretive cognition, hybridization of authorship and distributed epistemic agency. The proposed response is developmental: teach toward AI-critical interpretation rather than banning the tool.
 - **Source assembly moves to agents.** [[capodieci-humanities-hil-2026|Capodieci et al. (2026)]] document humanities students using [[agentic-ai|agentic AI]] to assemble sources and draft, which shifts the assessment question from whether text was generated to whether the interpretation can be attributed to the student.
 - **History teaching can filter the model.** [[paternalistic-filter-llm-history-education|Research on LLMs in history education]] examines how AI shapes historical reasoning and source interpretation, including through filters that protect students from claims a teacher would contest. [[dumancic-tool-to-method-ai-literacy-history-2026|Dumančić (2026)]] traces the adjacent move from teaching the tool to teaching the method, in a case study built on survey and thematic analysis.
+- **History has its own evidence base.** The [[history-education|history education]] page collects 13 studies, including teacher interviews, AI image and content audits, and museum studies of AI-mediated Holocaust testimony.
 - **Literary creation can be scaffolded rather than replaced.** [[incipit-axiom-grounded-scaffolding-literary-creation-2026|Incipit]] is a grounded [[scaffolding|scaffolding]] system for literary creation, built on a [[knowledge-graph|knowledge graph]] and an [[llm|LLM]], and its design problem is the discipline's: keep the student's invention in the loop while the model supplies structure.
 - **The generic version of the problem is task format.** In a simulation of 148 texts, memoranda and revision defenses scored 3.16 and 3.10 on argumentative visibility against 2.63 for position essays, because the format itself required source explanation or a response to objections ([[liu-argumentative-work-visible-genai-assessment-2026|Liu & Liu (2026)]]).
 - Literature classrooms are being offered a third option between banning generative AI and permitting it without limits. [[masat-anchored-text-owned-student-policy-2026|Mašát et al. (2026)]] propose bounded use and a sequence called TASU: Text, then AI, then Student, then Teacher. Students annotate a passage and draft a claim before prompting; AI may question, request citations, and flag gaps, but may not write assessable prose or invent quotations. The policy review reports no new data and pairs seven didactic functions with boundaries and low-tech alternatives.

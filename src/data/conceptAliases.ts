@@ -124,6 +124,7 @@ export const CONCEPT_ALIASES: Record<string, string[]> = {
   'hallucination-risk': ['AI hallucination', 'hallucination', 'hallucination risk', 'hallucinations', 'LLM hallucination'],
   'help-seeking': ['help avoidance', 'help seeking', 'help seeking behavior', 'help seeking behaviour', 'help-seeking', 'hint seeking'],
   'higher-ed': ['college', 'college students', 'higher education', 'higher-ed', 'post-secondary', 'postsecondary', 'tertiary', 'universities', 'university'],
+  'history-education': ['history classroom', 'history classrooms', 'history curriculum', 'history education', 'history instruction', 'history learning', 'history pedagogy', 'history teaching', 'learning history', 'teaching history'],
   'history-of-aied': ['decade', 'history of ai in education', 'history of aied'],
   'human-ai-collaboration': ['co-pilot', 'human collaboration', 'human-ai collaboration', 'human-ai interaction', 'human-AI teaming', 'human-computer interaction', 'human-machine collaboration', 'hybrid intelligence'],
   'human-in-the-loop-ai': ['HITL', 'human in the loop', 'human judgment', 'human judgement', 'human moderation', 'human oversight', 'human review', 'human-in-the-loop', 'human-in-the-loop AI'],

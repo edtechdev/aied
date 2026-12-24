@@ -247,6 +247,7 @@ const structuredMeta = {
         'engineering education',
         'english education',
         'environmental education',
+        'history education',
         'humanities education',
         'information technology',
         'language learning',

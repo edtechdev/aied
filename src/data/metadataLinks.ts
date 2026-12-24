@@ -37,6 +37,7 @@ export const METADATA_LINKS: Record<string, Record<string, string>> = {
     'engineering education': 'engineering-education',
     'english education': 'english-education',
     'environmental education': 'environmental-education',
+    'history education': 'history-education',
     'humanities education': 'humanities-education',
     'information technology': 'information-technology',
     'language learning': 'language-learning',

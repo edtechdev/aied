@@ -1,7 +1,7 @@
 ---
 title: "Students’ Metacognitive Reflection in the Use of Artificial Intelligence in History Learning"
 created: "2026-12-23T09:00:02-05:00"
-updated: "2026-12-23T09:00:02-05:00"
+updated: "2026-12-24T07:30:00-05:00"
 published: "2026-12-19"
 type: article
 authors: ["Rahmiyati", "Zelhendri Zen", "Jasrial"]
@@ -11,7 +11,7 @@ evidence_context: educational
 page_kind: [evaluation]
 research_method: [survey, thematic analysis]
 methods: [mixed-methods-research, qualitative-research, quantitative-research]
-discipline: [humanities education]
+discipline: [history education]
 level: [higher ed]
 audience: [instructors, assessment designers, researchers, learners]
 foundations: [learning-design, theory-development-aied]
@@ -27,10 +27,14 @@ ai_assist:
     role: drafting
     date: "2026-12-23"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-24"
+    agent: hermes-agent
 source_depth: full text
 verified: [citation, numbers]
 ---
-> **Synthesis:** Rahmiyati et al. (2026) examined [[metacognition|metacognitive reflection]] among history education students using [[generative-ai|generative AI]] at Universitas Negeri Padang, asking whether that [[reflection|reflection]] shows in what they do. A descriptive mixed-methods design combined two separate surveys, interviews with students and lecturers, and student assignments. Students accepted that AI answers are not always reliable, and few questioned that. But when the follow-up survey probed practice, the mean fell to 3.48, with the weakest scores on considering how AI affects thinking and on disclosing its use. Some students reread sources and revised opinions; others could not explain work that looked adequate on paper. The authors read the gap as awareness that does not govern action, and propose a six-step reflection cycle and four-level rubric to make AI reflection visible and assessable.
+> **Synthesis:** Rahmiyati et al. (2026) examined [[metacognition|metacognitive reflection]] among [[history-education|history education]] students using [[generative-ai|generative AI]] at Universitas Negeri Padang, asking whether that [[reflection|reflection]] shows in what they do. A descriptive mixed-methods design combined two separate surveys, interviews with students and lecturers, and student assignments. Students accepted that AI answers are not always reliable, and few questioned that. But when the follow-up survey probed practice, the mean fell to 3.48, with the weakest scores on considering how AI affects thinking and on disclosing its use. Some students reread sources and revised opinions; others could not explain work that looked adequate on paper. The authors read the gap as awareness that does not govern action, and propose a six-step reflection cycle and four-level rubric to make AI reflection visible and assessable.
 
 ## Key Findings
 1. **Awareness of AI's limits is strong in the abstract.** Awareness that AI answers are not always reliable scored highest of all items in the initial survey, and students also endorsed reassessing their understanding after AI use.

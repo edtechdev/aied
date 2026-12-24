@@ -3,7 +3,7 @@
 Canonical reference for inline `[[slug]]` linking. Generated from
 `concepts.registry.yaml` — **edit the registry, never this file**.
 
-**Total concepts:** 271
+**Total concepts:** 272
 
 ## Foundations of AI in education
 
@@ -200,6 +200,7 @@ Canonical reference for inline `[[slug]]` linking. Generated from
 
 - **`arts-and-media-education`** — Arts and Media Education — phrases: art education; arts and media education; arts education; media arts; performance education; visual arts education
 - **`english-education`** — English Education (EAP / EFL / ESL) — phrases: english as a foreign language; english education
+- **`history-education`** — History Education — phrases: history classroom; history classrooms; history curriculum; history education; history instruction; history learning; history pedagogy; history teaching; learning history; teaching history
 - **`humanities-education`** — Humanities Education — phrases: HSS education; humanities; humanities and social science education; humanities education; liberal arts education
 - **`language-learning`** — Language Learning — phrases: efl; english; esl; foreign language; foreign language learning; language acquisition; language education; language learning; second language; second language acquisition; SLA; tefl
 - **`music-education`** — Music Education — phrases: aural skills education; music education; music learning; music pedagogy; musical education
