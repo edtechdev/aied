@@ -1,7 +1,7 @@
 ---
 title: Remote Proctoring
 created: "2026-08-20T04:50:00-04:00"
-updated: "2026-12-19T10:25:39-05:00"
+updated: "2026-12-24T04:35:15-05:00"
 type: concept
 pedagogy: [online-teaching-and-learning]
 assessment: [process-oriented-assessment, remote-proctoring, summative-assessment, academic-integrity]
@@ -10,7 +10,7 @@ level: [higher ed]
 confidence: high
 reviewed_by: [editor]
 connected_concepts: [anxiety-and-stress, academic-integrity, summative-assessment, assessment, automated-assessment, online-teaching-and-learning, ai-misuse-learning-harm, privacy, equity-in-ai-education, digital-divide, student-experience, trust, governance, legal-issues-and-risks, higher-ed]
-connected_articles: [corbin-ai-glasses-wearable-ai-assessment-2026, automated-online-exam-proctoring-decade-review-2026, academic-dishonesty-automated-proctoring-ai-2026, biology-degree-integrity-genai-cheating-2026, harerimana-remote-proctoring-nursing-scoping-2026, akcapinar-ai-cheating-risk-lms-prediction-2026, chibwinja-agentic-ai-exam-proctoring-2026]
+connected_articles: [corbin-ai-glasses-wearable-ai-assessment-2026, automated-online-exam-proctoring-decade-review-2026, academic-dishonesty-automated-proctoring-ai-2026, biology-degree-integrity-genai-cheating-2026, harerimana-remote-proctoring-nursing-scoping-2026, akcapinar-ai-cheating-risk-lms-prediction-2026, chibwinja-agentic-ai-exam-proctoring-2026, jativa-digital-exam-wellbeing-ai-2026]
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1214
     role: revision
@@ -19,6 +19,10 @@ ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
     role: revision
     date: "2026-12-19"
+    agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-24"
     agent: hermes-agent
 ---
 
@@ -72,6 +76,8 @@ Remote proctoring exists on a spectrum. **Online proctoring** typically involves
 - **Privacy-preserving architecture.** Edge processing, anonymization, and on-device handling reduce the invasiveness of continuous data capture.
 - **Equity-aware deployment.** Diverse, geographically-inclusive datasets and lightweight models for low-resource environments; accessible alternatives for students without reliable devices/connectivity.
 - **Educate before you surveil.** Prefer fostering [[ai-literacy|AI literacy]] and [[reducing-ai-misuse|responsible use]] through culture and trust-building, reserving proctoring for the high-stakes cases that genuinely require it.
+
+- **Configured assessment environments as a middle path.** [[jativa-digital-exam-wellbeing-ai-2026|Jativa and Janic (2026)]] argue that supervised exams can move beyond lockdown browsers to workspaces that supply approved applications, files and websites while restricting what would compromise the evidence. Their vendor-supplied case of Schoolyear's Safe Exam Workspace grew from 18,078 to 84,181 virtual-desktop exam sessions in a year, but reports no learning-outcome data; their five tests — validity, bounded access, humane participation, educator agency and operational reliability — remain proposals.
 
 ## Implications for Practice
 
