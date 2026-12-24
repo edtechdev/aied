@@ -29,7 +29,7 @@ ai_assist:
     date: "2026-12-05"
     agent: hermes-agent
 connected_concepts: [arts-and-media-education, creativity, embodied-learning, assessment-validity, ai-feedback-quality, inclusive-learning, self-regulated-learning]
-connected_articles: [musical-education-ai-digital-transformation-2026, ai-feedback-violin-intonation-2026, ai-vocal-pedagogy-2026, embodied-string-learning-blindness-low-vision-musicians, gpt4o-mini-music-analysis-scoring, lee-ai-music-quiz-disciplinary-thinking-2026, zhu-adaptive-teaching-assistance-genai-big-data-2026, zhang-tang-ai-music-classroom-engagement-longitudinal-2026, chatgpt-music-education-junior-high-2026, middle-school-genai-steam-interactions-2026, kong-genai-collaborative-music-composition-2026, li-genai-music-lesson-planning-tpack-2026, chen-exploring-mediating-role-attitude-use-2026]
+connected_articles: [ai-feedback-violin-intonation-2026, ai-vocal-pedagogy-2026, chatgpt-music-education-junior-high-2026, chen-exploring-mediating-role-attitude-use-2026, embodied-string-learning-blindness-low-vision-musicians, gpt4o-mini-music-analysis-scoring, hao-ai-piano-practice-feedback-rct-2026, kong-genai-collaborative-music-composition-2026, lee-ai-music-quiz-disciplinary-thinking-2026, li-genai-music-lesson-planning-tpack-2026, middle-school-genai-steam-interactions-2026, musical-education-ai-digital-transformation-2026, zhang-tang-ai-music-classroom-engagement-longitudinal-2026, zhu-adaptive-teaching-assistance-genai-big-data-2026]
 translation_of: concepts/music-education
 source_updated: "2026-12-18T04:12:50-05:00"
 translation_note: "Esta es una traducción automática de la página en inglés y todavía no ha sido revisada por una persona hablante nativa."

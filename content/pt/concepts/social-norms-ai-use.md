@@ -30,7 +30,7 @@ ai_assist:
     date: "2026-10-30"
     agent: hermes-agent
 connected_concepts: [academic-integrity, ai-use-disclosure, framing-ai-use-for-students, reducing-ai-misuse, learner-identity, ai-detection, remote-proctoring, trust, equity-in-ai-education, help-seeking, group-work, student-experience, anxiety-and-stress, governance, ethics]
-connected_articles: [student-perception-ai-use-collaboration, shame-guilt-ai-regulation-computing-education, chirikov-regulate-ai-syllabi-2026, vassallo-ai-guilt-complex-faculty-2026, agarwal-ethical-values-norms-aied-2026, harerimana-remote-proctoring-nursing-scoping-2026, mohamed-temimi-assessment-imperfect-information-disclosure-2026, teichmann-detecting-undetectable-misconduct-2026, sobo-cheating-competing-ai-marketing-literacy-2025, chen-zou-genai-group-assessment-agency-2026, reddit-genai-education-discourse-analysis-2026, qu-wang-disclose-or-not-genai-2026, shehata-exploring-social-sciences-humanities-student-2026]
+connected_articles: [agarwal-ethical-values-norms-aied-2026, chen-zou-genai-group-assessment-agency-2026, chirikov-regulate-ai-syllabi-2026, harerimana-remote-proctoring-nursing-scoping-2026, mohamed-temimi-assessment-imperfect-information-disclosure-2026, qu-wang-disclose-or-not-genai-2026, reddit-genai-education-discourse-analysis-2026, shame-guilt-ai-regulation-computing-education, shehata-exploring-social-sciences-humanities-student-2026, sobo-cheating-competing-ai-marketing-literacy-2025, student-perception-ai-use-collaboration, teichmann-detecting-undetectable-misconduct-2026, vassallo-ai-guilt-complex-faculty-2026, wang-hou-genai-dependency-sociotechnical-2026]
 ---
 
 *Esta é uma tradução automática da página em inglês e ainda não foi revisada por uma pessoa falante nativa.*

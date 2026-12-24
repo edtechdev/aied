@@ -6,8 +6,19 @@
 >
 > **Scope of this file:** it lists work in progress only — articles whose full text is still being sought, and pages waiting on a source before their practice and limitations sections can be written. Candidates appear here only while they are being pursued, and no outcome is recorded; items judged unsuitable for the knowledge base are tracked outside this repository.
 
-**Last updated:** 2026-12-23
-**Total backlog:** 0 articles awaiting a full text · 10 candidates ranked for a later run · 52 truncated source texts awaiting PDFs · 19 pages awaiting a full text before their practice and limitations sections can be written
+**Last updated:** 2026-12-24
+**Total backlog:** 0 articles awaiting a full text · 16 candidates ranked for a later run · 52 truncated source texts awaiting PDFs · 19 pages awaiting a full text before their practice and limitations sections can be written
+
+## Ranked for a later run — 2026-12-24 (daily scan)
+
+In-scope candidates from the 2026-12-21..24 prefetch ranked worth ingesting but beyond the six-article cap; full texts are retrievable and open access.
+
+- [A systematic review of empirical studies on the use of artificial intelligence in EFL education](https://doi.org/10.3389/feduc.2026.1975640) — DOI: 10.3389/feduc.2026.1975640
+- [Factors associated with self-reported responsible use of generative artificial intelligence among university students in software engineering and information technology](https://doi.org/10.3389/feduc.2026.2011062) — DOI: 10.3389/feduc.2026.2011062
+- [Towards Responsible AI in Higher Education: The SoTEdE Framework](https://doi.org/10.3390/educsci0004629319) — DOI: 10.3390/educsci0004629319
+- [How Stable Are the Baselines? A Reproducibility and Generalization Audit of YOLO Detectors on SCB-Dataset3-S](https://arxiv.org/abs/2612.35898) — arXiv:2612.35898
+- [A Curriculum-Aware Generative AI Platform for Learning Scenario Design: Development and Exploratory Evaluation](https://doi.org/10.3390/educsci0004737458) — DOI: 10.3390/educsci0004737458
+- [A Bakhtinian framework for preparing teachers to answer the machine when assessing multilingual student writing with generative artificial intelligence](https://doi.org/10.3389/feduc.2026.2086313) — DOI: 10.3389/feduc.2026.2086313
 
 ## Backlog cleared — 2026-12-23
 

@@ -1,7 +1,7 @@
 ---
 title: Bloom's Taxonomy
 created: "2026-11-21T04:00:00-05:00"
-updated: "2026-12-15T07:57:47-05:00"
+updated: "2026-12-24T09:19:38-05:00"
 type: concept
 research_method: [literature review]
 confidence: high
@@ -26,7 +26,7 @@ ai_assist:
     agent: hermes-agent
 reviewed_by: [editor]
 connected_concepts: [learning-theories, critical-thinking, metacognition, icap-framework, tpack, mastery-learning, scaffolding, inquiry-based-learning, automated-question-generation, automated-assessment, educational-measurement, assessment-validity, formative-assessment, generative-ai, llm, machine-learning, cognitive-offloading, higher-ed, k-12, curriculum-design]
-connected_articles: [austin-bloom-taxonomy-generative-ai-2026, bloom-classifier-ai-assisted-questions-2026, bloom-taxonomy-llm-item-classification-2026, cross-dataset-bloom-question-classification, bloom-aligned-educational-control-llms, llm-educational-question-cognitive-depth, stewart-tag-question-categorization-competency-2026, luo-ibl-patterns-llm-bloom-2026, student-llm-use-ai-question-difficulty-data-science-2026, student-cognitive-offloading-ai-higher-ed-2026]
+connected_articles: [austin-bloom-taxonomy-generative-ai-2026, bloom-aligned-educational-control-llms, bloom-classifier-ai-assisted-questions-2026, bloom-taxonomy-llm-item-classification-2026, cross-dataset-bloom-question-classification, hamzah-reusable-skill-files-assessment-generation-2026, llm-educational-question-cognitive-depth, luo-ibl-patterns-llm-bloom-2026, stewart-tag-question-categorization-competency-2026, student-cognitive-offloading-ai-higher-ed-2026, student-llm-use-ai-question-difficulty-data-science-2026]
 
 ---
 
@@ -71,6 +71,8 @@ This is why the taxonomy belongs beside [[educational-measurement|educational me
 The design job has produced the more consequential AI-era argument. Austin, Gulya and Kassorla contend that [[generative-ai|generative AI]] severs the assumption on which the taxonomy's use in [[assessment|assessment]] rests — that a finished product evidences the thinking that produced it ([[austin-bloom-taxonomy-generative-ai-2026|Austin et al., 2026]]). Their reading is historical as much as technical: the pyramid is a misreading of a taxonomy that was hierarchical in intent but never drawn that way, and the ladder image is what made the product look like proof. Their responses keep the six levels and change the order or the entry point. Inverted Bloom's begins at Create and descends, so reliance on the tool is highest where the learner has the least to check it against; UnBlooms generalizes the move to artifact-first recursion, where the assessable evidence is the questioning, adaptation and direction the learner applies to a machine-produced draft.
 
 A parallel line measures the design question directly. A Bloom-aligned framework for [[llm|LLMs]] treats "educational control" as the ability to preserve a task's instructional intent while shifting its cognitive demand toward higher levels — a metric for whether assistance scaffolds or shortcuts ([[bloom-aligned-educational-control-llms|Bloom-aligned educational control, 2026]]). Others use the levels analytically: an exploratory study of students working with LLMs during an [[inquiry-based-learning|inquiry-based]] data-science writing task identified fourteen interaction patterns distributed across cognitive levels ([[luo-ibl-patterns-llm-bloom-2026|Luo et al., 2026]]), and a six-model evaluation found that systems generate factual-recall items well and higher-order items poorly ([[llm-educational-question-cognitive-depth|Wang et al., 2026]]).
+
+Explicit Bloom guidance in a prompt measurably shifts generated items upward. Across 150 AI-generated quiz sets, [[hamzah-reusable-skill-files-assessment-generation-2026|Hamzah and Hamzah (2026)]] found that detailed guidance raised judged alignment from about three of six levels to nearly six and beat vague guidance, though stored Skill files matched pasted prompts only when they triggered.
 
 ## Implications for Practice
 
