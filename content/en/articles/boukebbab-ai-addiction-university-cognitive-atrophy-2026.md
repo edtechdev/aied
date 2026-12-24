@@ -1,7 +1,7 @@
 ---
-title: "L’addiction aux intelligences artificielles génératives en milieu universitaire : mécanismes mentaux et risque d’atrophie cognitive"
+title: "Addiction to generative artificial intelligence in higher education: mental mechanisms and risk of cognitive atrophy"
 created: "2026-12-24T08:38:21-05:00"
-updated: "2026-12-24T08:38:21-05:00"
+updated: "2026-12-24T10:16:03-05:00"
 published: "2026-12-20"
 type: article
 authors: ["Nadjet Boukebbab"]
@@ -26,9 +26,15 @@ ai_assist:
     role: drafting
     date: "2026-12-24"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-24"
+    agent: hermes-agent
 source_depth: full text
 verified: [citation, numbers]
 ---
+*Original title: L’addiction aux intelligences artificielles génératives en milieu universitaire : mécanismes mentaux et risque d’atrophie cognitive*
+
 > **Synthesis:** Boukebbab (2026) reviews the literature on compulsive [[generative-ai|generative AI]] use among university students and pairs the review with a classroom trial at ENS Assia Djebar Constantine in Algeria. In the trial, 120 third- and fifth-year undergraduate students were split between a group working without AI and a group with unlimited access to an [[llm|LLM]] [[conversational-ai|conversational agent]] while answering quizzes on literary theory and critical reading. The assisted group finished faster and scored higher at first, yet a week later it retained far less. The author reads the gap as [[cognitive-offloading|cognitive offloading]] pushed to an extreme: when students delegate the structuring and judging of ideas to a model, working memory and [[critical-thinking|critical thinking]] go unpracticed. She argues that the pattern is closer to a learned dependence than to poor time management, and proposes [[process-oriented-assessment|process-oriented assessment]] and screen-free formats as remedies.
 
 ## Key Findings

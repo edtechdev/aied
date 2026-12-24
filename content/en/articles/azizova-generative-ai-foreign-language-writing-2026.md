@@ -1,7 +1,7 @@
 ---
 title: "Generative Artificial Intelligence in Teaching Foreign-Language Writing"
 created: "2026-12-24T08:38:21-05:00"
-updated: "2026-12-24T08:38:21-05:00"
+updated: "2026-12-24T10:16:48-05:00"
 published: "2026"
 type: article
 authors: ["Maharam Rashitovna Azizova"]
@@ -27,9 +27,15 @@ ai_assist:
     role: drafting
     date: "2026-12-24"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-24"
+    agent: hermes-agent
 source_depth: full text
 verified: [citation, numbers]
 ---
+*Original title: Generativ sun’iy intellekt chet tilida yozma nutqni o‘qitishda*
+
 > **Synthesis:** Azizova (2026) reviews empirical and review studies, drawn mostly from English as a foreign language, to ask when [[generative-ai|generative AI]] strengthens [[language-learning|foreign-language writing]] and when it displaces the learner's own work. The review sets reports of higher writing quality and [[motivation|motivation]] in ChatGPT-supported classes against evidence on [[cognitive-offloading|cognitive offloading]] and [[metacognition|metacognitive laziness]]. Its central claim is that [[student-ai-interaction|how learners engage with model output]], not the presence of the tool, decides the outcome. It argues that [[ai-detection|AI-text detectors]] are unreliable and biased against non-native writers, so [[academic-integrity|academic integrity]] cannot rest on detection, and recommends [[process-oriented-assessment|process-oriented assessment]]. Three tests for [[learning-design|task design]] close the article. The review is confined to organized classroom teaching of English as a foreign language, not naturalistic second-language acquisition.
 
 *This page summarizes a review that reports no new data: it synthesizes published empirical and review studies, mostly on English as a foreign language.*

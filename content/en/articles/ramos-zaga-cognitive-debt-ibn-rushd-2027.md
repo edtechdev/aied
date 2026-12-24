@@ -1,7 +1,7 @@
 ---
-title: "Deuda cognitiva e inteligencia artificial generativa: una lectura desde la teoría del doble sujeto del inteligible en Ibn Rushd."
+title: "Cognitive debt and generative artificial intelligence: a reading of Ibn Rushd’s theory of the double subject of the intelligible"
 created: "2026-12-20T10:03:00-05:00"
-updated: "2026-12-20T10:03:00-05:00"
+updated: "2026-12-24T10:16:03-05:00"
 published: "2026"
 type: article
 authors: ["Fernando A. Ramos-Zaga"]
@@ -25,9 +25,15 @@ ai_assist:
     role: drafting
     date: "2026-12-20"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-24"
+    agent: hermes-agent
 source_depth: full text
 verified: [citation, numbers]
 ---
+*Original title: Deuda cognitiva e inteligencia artificial generativa: una lectura desde la teoría del doble sujeto del inteligible en Ibn Rushd.*
+
 > **Synthesis:** Ramos-Zaga (2026) reinterprets the cognitive debt associated with [[generative-ai|generative AI]] through Ibn Rushd’s theory of the double subject of the intelligible. The question is not simply whether [[llm|large language models]] make thinking faster, but what happens to the singular imaginative work through which a person makes knowledge their own. The paper argues that cognitive debt is better understood as a structural atrophy of imaginative mediation than as a deficit in retention or a generic dependence on technology. In this reading, a finished model output can occupy the place of the imaginative material that a learner would otherwise have to form, leaving the person with fluent prose but a weaker experience of authorship. The argument is philosophical rather than empirical: it develops concepts and draws on evidence reported by other studies, including claims about neural connectivity and memory. Its main contribution is to connect individual [[cognitive-offloading|cognitive offloading]] to wider questions about epistemic diversity and the design of educational AI.
 
 *This page summarizes a conceptual paper. It reports no new data: there is no methods section, sample, instrument or result, and every empirical claim in it is cited from other work or asserted.*
