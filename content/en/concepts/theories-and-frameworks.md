@@ -1,7 +1,7 @@
 ---
 title: Theories and Frameworks
 created: "2026-09-19T05:40:00-04:00"
-updated: "2026-12-15T07:57:47-05:00"
+updated: "2026-12-24T07:35:56-05:00"
 type: concept
 foundations: [ai-education, theory-development-aied, philosophy-of-ai-in-education]
 pedagogy: [learning-theories]
@@ -10,11 +10,15 @@ methods: [research-methods-aied]
 confidence: high
 reviewed_by: [editor]
 connected_concepts: [bloom-taxonomy, item-response-theory, learning-sciences, learning-theories, limitations-in-aied-research, philosophy-of-ai-in-education, research-methods-aied, technology-acceptance-model, theory-development-aied, tpack, universal-design-for-learning]
-connected_articles: [genai-chatbots-language-learning-affordances-review-2026, ai-game-based-learning-systematic-review-2026, rismanchian-ai-education-four-decades-aixed-2026, educating-minds-generative-ai-2026, activity-theory-teacher-pd-ai-agent-design-2026, activity-theory-teachers-adoption-ai-sem-2026, generativism-learning-theory, learning-with-machines-toward-a-theory-of-epistemic-co-agency, absent-cognitive-baseline-2026, yan-agentivism-learning-theory-ai-2026, ai-literacy-instrument-development-systematic-review-2026, mishra-control-vs-agency-history-2025, wells-genai-research-assistant-sociology-2026, gavrilas-kotsis-ai-frameworks-integrative-review-2026, dawson-owl-assessment-frameworks-tasks-ai-2026]
+connected_articles: [genai-chatbots-language-learning-affordances-review-2026, ai-game-based-learning-systematic-review-2026, rismanchian-ai-education-four-decades-aixed-2026, educating-minds-generative-ai-2026, activity-theory-teacher-pd-ai-agent-design-2026, activity-theory-teachers-adoption-ai-sem-2026, generativism-learning-theory, learning-with-machines-toward-a-theory-of-epistemic-co-agency, absent-cognitive-baseline-2026, yan-agentivism-learning-theory-ai-2026, ai-literacy-instrument-development-systematic-review-2026, mishra-control-vs-agency-history-2025, wells-genai-research-assistant-sociology-2026, gavrilas-kotsis-ai-frameworks-integrative-review-2026, dawson-owl-assessment-frameworks-tasks-ai-2026, boyd-ai-psychology-human-connection-2026]
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1214
     role: revision
     date: "2026-12-15"
+    agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-24"
     agent: hermes-agent
 ---
 
@@ -86,12 +90,14 @@ These explain mechanisms: they name the parts that do the work and predict what 
 
 ## Theories coined for the AI era
 
-Four proposals build theory rather than borrow it. They are article pages rather than concept nodes, because each one is a single argument:
+Five proposals build theory rather than borrow it. They are article pages rather than concept nodes, because each one is a single argument:
 
 - **[[generativism-learning-theory|Generativism]]** — a new learning theory arguing that the classical four show significant conceptual limitations as [[generative-ai|generative AI]] proliferates.
 - **[[learning-with-machines-toward-a-theory-of-epistemic-co-agency|Epistemic co-agency]]** — a model of how learners and AI systems jointly produce knowledge and understanding.
 - **[[absent-cognitive-baseline-2026|The absent cognitive baseline]]** — theorizes why AI-native students overestimate their own learning when AI inflates performance.
 - **[[yan-agentivism-learning-theory-ai-2026|Agentivism]]** — a mid-range theory naming four mechanisms (delegated agency, epistemic monitoring and verification, reconstructive internalization, and transfer under reduced support) and stating six testable propositions.
+
+- **[[boyd-ai-psychology-human-connection-2026|Machine-integrated relational adaptation (MIRA)]]** — a middle-range model of AI as relational partner and relational mediator, built from attachment, social exchange, and epistemic trust research; its four principles (linguistic reciprocity, psychological proximity, interpersonal trust, substitution versus enhancement) predict when a system feels like a confidant rather than a tool.
 
 ## Telling the three labels apart
 

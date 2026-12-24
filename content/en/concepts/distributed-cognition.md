@@ -1,14 +1,14 @@
 ---
 title: Distributed Cognition
 created: "2026-08-16T09:22:41-04:00"
-updated: "2026-12-21T20:45:03-05:00"
+updated: "2026-12-24T07:35:56-05:00"
 type: concept
 foundations: [agency, cognitive-offloading, human-ai-collaboration]
 pedagogy: [distributed-cognition, embodied-learning, learning-theories, metacognition, situated-learning]
 confidence: high
 reviewed_by: [editor]
 connected_concepts: [learning-theories, cognitive-offloading, embodied-learning, situated-learning, human-ai-collaboration, agency, metacognition, self-regulated-learning, constructivist, collaborative-learning, ai-education]
-connected_articles: [hao-human-ai-collaborative-problem-solving-cognition, niari-ai-pedagogical-mediator-collaborative-learning, ai-cognitive-partner-co-regulation-learning, ensemble-cognition-philosophy-ai-education, elsayed-pedagogical-symbiosis-posthuman-learner, fowlin-operationalizing-learning-principles-ai, cognitive-commons-ai-expertise-regeneration, choi-teacher-ai-interaction-lesson-design-2026, xu-genai-collaborative-space-2026, cognitive-distribution-student-genai-interaction-2026, akgun-toker-genai-critical-thinking-transactive-memory-2026, schlauch-sociomaterial-literacy-postdigital-design-2026, rivera-novoa-genai-extended-cognition-2026, grechkosei-cognitive-offloading-llms-2027, falloon-human-machine-knowledge-building-reconceptualising-2026, bolognesi-abstraction-embodiment-cognitive-delegation-language-2026]
+connected_articles: [hao-human-ai-collaborative-problem-solving-cognition, niari-ai-pedagogical-mediator-collaborative-learning, ai-cognitive-partner-co-regulation-learning, ensemble-cognition-philosophy-ai-education, elsayed-pedagogical-symbiosis-posthuman-learner, fowlin-operationalizing-learning-principles-ai, cognitive-commons-ai-expertise-regeneration, choi-teacher-ai-interaction-lesson-design-2026, xu-genai-collaborative-space-2026, cognitive-distribution-student-genai-interaction-2026, akgun-toker-genai-critical-thinking-transactive-memory-2026, schlauch-sociomaterial-literacy-postdigital-design-2026, rivera-novoa-genai-extended-cognition-2026, grechkosei-cognitive-offloading-llms-2027, falloon-human-machine-knowledge-building-reconceptualising-2026, bolognesi-abstraction-embodiment-cognitive-delegation-language-2026, westerbeek-cognitive-resilience-distributed-cognition-2026]
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1214
     role: revision
@@ -17,6 +17,10 @@ ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
     role: revision
     date: "2026-12-21"
+    agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-24"
     agent: hermes-agent
 ---
 
@@ -35,6 +39,8 @@ ai_assist:
 This is a learning-theory concept within the [[learning-theories|learning theories]] strand, closely related to [[embodied-learning|embodied learning]], [[situated-learning|situated learning]], and [[cognitive-offloading|cognitive offloading]]. Distributed cognition (DCog), originating in the work of Edwin Hutchins and colleagues, describes how cognitive processes such as memory, reasoning, and [[problem-solving|problem-solving]] are spread across multiple agents and material systems rather than residing in a single head. In [[ai-education|AI education]] this matters because AI systems increasingly function as genuine cognitive partners that carry part of the thinking load, raising the question of *where* learning actually happens and *who* is responsible.
 
 ## How AI shifts the distribution of cognition
+
+**Designing for cognitive resilience.** Westerbeek (2026) treats distributed cognition as a design premise: because tools have always been constitutive of thought, the question is which mediation is used, at what developmental moment, and whether learners remain accountable participants ([[westerbeek-cognitive-resilience-distributed-cognition-2026|Westerbeek (2026)]]). His nine-principle framework combines deliberate friction, process-visible assessment, retrieval, cognitive provenance, and a four-phase bounded AI cycle; he argues pedagogical design alone cannot sustain resilience against commercial incentives without [[governance|governance]] and [[regulation|regulation]].
 
 Abstraction has two dissociable dimensions, conceptual concreteness and categorical specificity, and delegating them to language models distributes cognitive work unevenly. [[bolognesi-abstraction-embodiment-cognitive-delegation-language-2026|Bolognesi (2026)]] argues that concreteness tracks sensorimotor grounding while specificity is calibrated in interaction against common ground, with opposite gradients across domains. Delegating the work of abstraction is a form of cognitive offloading strongest where meaning lives in language, while delegating evaluation can slide into cognitive surrender. The account is theoretical and the predictions are untested.
 

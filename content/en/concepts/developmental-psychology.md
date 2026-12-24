@@ -1,7 +1,7 @@
 ---
 title: Developmental Psychology
 created: "2026-11-12T14:20:00-05:00"
-updated: "2026-12-15T13:00:54-05:00"
+updated: "2026-12-24T07:35:56-05:00"
 type: concept
 research_method: [literature review]
 confidence: high
@@ -16,9 +16,13 @@ ai_assist:
     role: revision
     date: "2026-12-15"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-24"
+    agent: hermes-agent
 reviewed_by: [editor]
 connected_concepts: [cognitive-psychology, early-childhood-elementary-ai-education, parents-and-families, metacognition, executive-function, self-regulated-learning, scaffolding, cognitive-offloading, well-being, creativity, ai-literacy, longitudinal-research, research-methods-aied]
-connected_articles: [guo-ai-literacy-developmental-paces-2026, ai-toys-child-development-2026, clara-developmental-appropriateness-children-stories-2026, niu-genai-children-creative-thinking-cognitive-development-review-2026, vasileiou-ai-cognitive-scaffolding-executive-functioning-sen-2026, genai-reliance-executive-functioning-2026, horowitz-kraus-children-chatgpt-cognitive-control-2026, adolescent-chatbot-self-disclosure-help-seeking-2026, ai-connectedness-adolescent-mental-health-2026, ai-play-framework-early-childhood-2026, age-tiered-ai-literacy-guidebooks-2026, preservice-early-childhood-genai-magnetism-2026, pergantis-chatbots-executive-functions-systematic-review-2025, sharma-chatgpt-dependency-executive-dysfunction-stress-2026, nagata-ai-chatbot-cognitive-outcomes-adolescents-2026]
+connected_articles: [guo-ai-literacy-developmental-paces-2026, ai-toys-child-development-2026, clara-developmental-appropriateness-children-stories-2026, niu-genai-children-creative-thinking-cognitive-development-review-2026, vasileiou-ai-cognitive-scaffolding-executive-functioning-sen-2026, genai-reliance-executive-functioning-2026, horowitz-kraus-children-chatgpt-cognitive-control-2026, adolescent-chatbot-self-disclosure-help-seeking-2026, ai-connectedness-adolescent-mental-health-2026, ai-play-framework-early-childhood-2026, age-tiered-ai-literacy-guidebooks-2026, preservice-early-childhood-genai-magnetism-2026, pergantis-chatbots-executive-functions-systematic-review-2025, sharma-chatgpt-dependency-executive-dysfunction-stress-2026, nagata-ai-chatbot-cognitive-outcomes-adolescents-2026, maheux-adolescent-development-ai-chatbots-review-2026]
 ---
 
 > **Developmental psychology** — the study of how cognitive, linguistic, social, emotional and motivational capacities change with age, and of the constraints those changes place on what a [[learners|learner]] can do and what support they need. In [[ai-education|AI in education]] it supplies the question behind every age claim: not "does this tool work" but "does it work for a mind at this stage, doing this particular thing". It explains why the same [[generative-ai|generative AI]] tool is a reasonable study aid for a 20-year-old and a developmental risk for a 7-year-old, and to mark where such claims rest on hypothesis rather than measured outcome.
@@ -59,6 +63,8 @@ Adolescence gets its own treatment because the capacities in question are social
 **A cognitive snapshot of adolescent educational-chatbot users.** In 780 U.S. adolescents from the ABCD cohort (mean age 16), passively recorded educational AI chatbot use was associated with lower age-corrected crystallized, fluid and composite scores; general-purpose and companion use were not ([[nagata-ai-chatbot-cognitive-outcomes-adolescents-2026|Nagata et al. (2026)]]). Direction is unresolved: students with weaker cognitive performance may seek out the tool or reduced practice may follow use, and interaction quality was not measured.
 
 Fu and Zhao's theoretical paper extends this into a construct, "artificial intelligence connectedness", defined as a perceived bond that is psychologically real yet ethically asymmetric, because the machine can simulate reciprocity without any capacity for care. It reports no data, and it says so; its value is the warning that a felt relationship is not evidence of a developmental benefit.
+
+**A research agenda for adolescence and AI chatbots.** Maheux et al. (2026) surveyed 141 researchers and adjacent professionals and interviewed 15 in depth about which uses of AI chatbots adolescent development research should study first ([[maheux-adolescent-development-ai-chatbots-review-2026|Maheux et al. (2026)]]). Respondents prioritized severe and irreversible harms, [[ai-literacy|AI literacy]], AI as a social actor, misinformation, and [[cognitive-offloading|overreliance]], and converged on enforceable youth-centered rules, age-appropriate design, and school-based literacy as actions available while evidence accumulates.
 
 ## Play as a developmental medium
 

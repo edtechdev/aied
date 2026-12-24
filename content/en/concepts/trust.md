@@ -1,7 +1,7 @@
 ---
 title: Trust
 created: "2026-08-13T18:49:42-04:00"
-updated: "2026-12-21T22:46:49-05:00"
+updated: "2026-12-24T07:35:56-05:00"
 type: concept
 foundations: [ai-literacy, critical-thinking, human-ai-collaboration]
 technology: [educational-robotics, intelligent-tutoring]
@@ -9,7 +9,7 @@ ethics: [trust]
 confidence: high
 reviewed_by: [editor]
 connected_concepts: [explainable-ai, trust-calibration, ai-literacy, critical-thinking, cognitive-offloading, educational-robotics, ethics, intelligent-tutoring, ai-sycophancy, human-ai-collaboration, remote-proctoring, social-norms-ai-use]
-connected_articles: [wang-ai-avatars-tam-doi-adoption-2026, lucau-uneven-use-similar-trust-genai-2026, ilieva-agentic-genai-higher-education-2026, mind-the-trust-gap-teacher-student-views-control-agency-k12-classroom-ai, qu-wang-disclose-or-not-genai-2026, genai-teacher-feedback-comparison, care-full-feedback-genai, ai-fallibility-warning-help-seeking, calibrating-trustworthiness-llm-education-2026, ai-overreliance-complex-adaptive-system-2026, fouad-bentley-trust-utility-gap-physics-2026, t2i-competence-paradox-2026, task-context-trust-educational-hri-2026, face-value-how-avatar-identity-shapes-epistemic-trust-in-ai-mediated-learning, contextual-sycophancy-ai-literacy, sycophantic-ai-social-interaction-2026, ai-pedagogical-accompaniment-amico, best-response-student-ai-dialog-2026, ai-adaptation-gap-higher-education-2026, bassett-ai-detectors-education-2026, genai-use-usefulness-student-experience-australia-2026, mejia-domenzain-ml-findings-teachers-blended-2026, xai-teachers-trust-edtech-recommendations-2026, vahedian-children-attitudes-ai-chatbot-2026, student-perspectives-ai-writing-grading-2026, trust-in-ai-psychological-profiles-ml-2026, bounded-reliance-ai-writing-feedback-2026, ai-empowerment-threat-genai-dependence-2026, observer-perceptions-genai-interpersonal-trust-2026, tuo-armada-multi-agent-debate-overreliance-2026, trust-calibration-genai-collaborative-regulation-2026, zhu-creative-agency-trust-genai-art-2026, yan-genai-employability-career-self-efficacy-2026, gupta-ai-virtual-assistant-adoption-engineering-2026, mcgehee-trail-educator-trust-readiness-ai-2026, ayres-critical-ai-literacies-media-literacy-2026, huang-trust-emotions-agency-ai-language-2026, al-emran-role-ethical-principles-characteristics-shaping-2026]
+connected_articles: [wang-ai-avatars-tam-doi-adoption-2026, lucau-uneven-use-similar-trust-genai-2026, ilieva-agentic-genai-higher-education-2026, mind-the-trust-gap-teacher-student-views-control-agency-k12-classroom-ai, qu-wang-disclose-or-not-genai-2026, genai-teacher-feedback-comparison, care-full-feedback-genai, ai-fallibility-warning-help-seeking, calibrating-trustworthiness-llm-education-2026, ai-overreliance-complex-adaptive-system-2026, fouad-bentley-trust-utility-gap-physics-2026, t2i-competence-paradox-2026, task-context-trust-educational-hri-2026, face-value-how-avatar-identity-shapes-epistemic-trust-in-ai-mediated-learning, contextual-sycophancy-ai-literacy, sycophantic-ai-social-interaction-2026, ai-pedagogical-accompaniment-amico, best-response-student-ai-dialog-2026, ai-adaptation-gap-higher-education-2026, bassett-ai-detectors-education-2026, genai-use-usefulness-student-experience-australia-2026, mejia-domenzain-ml-findings-teachers-blended-2026, xai-teachers-trust-edtech-recommendations-2026, vahedian-children-attitudes-ai-chatbot-2026, student-perspectives-ai-writing-grading-2026, trust-in-ai-psychological-profiles-ml-2026, bounded-reliance-ai-writing-feedback-2026, ai-empowerment-threat-genai-dependence-2026, observer-perceptions-genai-interpersonal-trust-2026, tuo-armada-multi-agent-debate-overreliance-2026, trust-calibration-genai-collaborative-regulation-2026, zhu-creative-agency-trust-genai-art-2026, yan-genai-employability-career-self-efficacy-2026, gupta-ai-virtual-assistant-adoption-engineering-2026, mcgehee-trail-educator-trust-readiness-ai-2026, ayres-critical-ai-literacies-media-literacy-2026, huang-trust-emotions-agency-ai-language-2026, al-emran-role-ethical-principles-characteristics-shaping-2026, kringen-llms-without-trust-adoption-paradox-2026]
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1214
     role: revision
@@ -22,6 +22,10 @@ ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
     role: revision
     date: "2026-12-21"
+    agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-24"
     agent: hermes-agent
 ---
 
@@ -45,6 +49,8 @@ Trust is a measured casualty, not only a principle. In [[gillette-partnership-et
 Bryant (2026) argues that the trust decline arrived before the tools: competition, productivity and market forces became primary drivers of university values, making the degree transactional, and [[generative-ai|generative AI]] since 2023 amplified a crisis it did not start. His construct of **generative distrust** names the relational residue — erosion that sets in once fluent, weakly verifiable content and blurred authorship reset what counts as true. On that account, system-level properties such as transparency and consistency bound what [[trust-calibration|calibration]] can repair, because the damage sits in relationships rather than in outputs. The paper offers a diagnosis and a vocabulary, not a measurement ([[bryant-university-of-trust-generative-distrust-2026|Bryant, 2026]]).
 
 ## Trust in AI systems
+
+**Educators can adopt a tool without trusting it.** In a survey of 80 higher-education professionals, mostly in Nordic countries, 82.5% already used LLMs in teaching work while trust in their outputs averaged 2.45 out of 5; confidence in distinguishing student work from machine output averaged 2.58 ([[kringen-llms-without-trust-adoption-paradox-2026|Kringen et al. (2026)]]). The authors read this adoption–trust gap as a [[governance|governance]] failure: without institutional rules on acceptable use, accountability, and assessment, instructors keep using tools they do not trust.
 
 Students' ethical expectations of generative AI and their impressions of its anthropomorphism and intelligence predict use, while fairness did not reach significance. [[al-emran-role-ethical-principles-characteristics-shaping-2026|Al-Emran et al. (2026)]] surveyed 318 university students in Malaysia with prior academic use and analyzed a PLS-SEM model extending adoption research to higher education. Perceived academic performance was self-reported, and the authors note marginal model fit and fairness sharing variance with autonomy. The design is cross-sectional and associational.
 

@@ -1,7 +1,7 @@
 ---
 title: Speech and Voice Technologies
 created: "2026-09-16T14:29:36-04:00"
-updated: "2026-12-21T16:53:20-05:00"
+updated: "2026-12-24T07:35:56-05:00"
 type: concept
 technology: [generative-ai, multimodal]
 assessment: [assessment]
@@ -12,7 +12,7 @@ level: [k 12, higher ed, adult learning]
 discipline: [language learning]
 reviewed_by: [editor]
 connected_concepts: [language-learning, conversational-ai, accessibility, assistive-technology, assessment, authentic-assessment, human-in-the-loop-ai, multimodal, inclusive-learning, equity-in-ai-education]
-connected_articles: [chatbots-oral-proficiency-efl-systematic-review, voice-based-ai-feedback-interviews-higher-ed-2026, asr-english-speaking-feedback-metacognition-2026, genai-pronunciation-feedback-wtc-2026, llm-tts-dialogue-lesson-generation, watanabe-dialogue-format-learner-characteristics-2026, ai-interlocutor-l2-spoken-dialogue, kutti-ai-voice-first-learning-companion, agent-voice-accents-k12-group-learning, asynchronous-oral-assessment-2026, fenton-oral-exams-ai-authentic-assessment-2025, ai-supported-oral-assessment-tvet-2026, student-ai-interaction-consecutive-interpreting-2026, gpt-item-generation-l2-listening-2026, multimodal-embodied-cognition-oral-explanations-2026, ai-guided-learning-audiovideo-2026, llm-question-generation-deaf-hard-of-hearing-2026, ai-tutor-modality-randomized-field-experiment-2026, ai-mediated-input-medical-english-asr-2026, du-conversational-ai-spoken-english-2026, ozturk-motivation-technology-voice-adoption-empirical-2026, chen-lab-perceptual-training-robot-assisted-2026, behforouz-enhancing-oral-language-skills-speaking-2026]
+connected_articles: [chatbots-oral-proficiency-efl-systematic-review, voice-based-ai-feedback-interviews-higher-ed-2026, asr-english-speaking-feedback-metacognition-2026, genai-pronunciation-feedback-wtc-2026, llm-tts-dialogue-lesson-generation, watanabe-dialogue-format-learner-characteristics-2026, ai-interlocutor-l2-spoken-dialogue, kutti-ai-voice-first-learning-companion, agent-voice-accents-k12-group-learning, asynchronous-oral-assessment-2026, fenton-oral-exams-ai-authentic-assessment-2025, ai-supported-oral-assessment-tvet-2026, student-ai-interaction-consecutive-interpreting-2026, gpt-item-generation-l2-listening-2026, multimodal-embodied-cognition-oral-explanations-2026, ai-guided-learning-audiovideo-2026, llm-question-generation-deaf-hard-of-hearing-2026, ai-tutor-modality-randomized-field-experiment-2026, ai-mediated-input-medical-english-asr-2026, du-conversational-ai-spoken-english-2026, ozturk-motivation-technology-voice-adoption-empirical-2026, chen-lab-perceptual-training-robot-assisted-2026, behforouz-enhancing-oral-language-skills-speaking-2026, chan-ai-personalized-learning-hearing-impairments-2026]
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1214
     role: revision
@@ -33,6 +33,10 @@ ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
     role: revision
     date: "2026-12-21"
+    agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-24"
     agent: hermes-agent
 ---
 
@@ -104,6 +108,8 @@ Two deployments show what the technology adds. [[ai-supported-oral-assessment-tv
 Speech technology's accessibility record is mixed: the same channel that removes one barrier can install another. Deaf and hard-of-hearing learners are the clearest mismatch. [[llm-question-generation-deaf-hard-of-hearing-2026|Chen et al. (2026)]] designed an LLM question-generation system for DHH learners watching video, drawing on Language Deprivation Theory to explain why text-based prompting fits poorly with sign-based first languages. It added Visual Questions (timestamps where visual information is likely misread — rapid movement, misaligned captions, dense on-screen text) and Emotion Questions (timestamps where prior DHH learners reported frustration or confusion), refining a final bank of 30 questions with learners and instructors. With 16 users the prototype improved [[self-efficacy|self-efficacy]] (M = 5.70, SD = 1.12 on a 7-point scale), and Deaf participants selected visual questions more often than hard-of-hearing participants, who reported reading captions fast enough not to need them. Accessibility here had to be built into generation, not appended to it.
 
 AkoVoice adds two equity considerations that rarely surface together. First, data: recordings were encrypted at rest, hosted locally, and deleted after 90 days, and the authors treat a participant's voice as a personal and cultural expression rather than a resource for training models or building biometric profiles. That stance matters because the EU AI Act classifies AI used to evaluate learning outcomes in [[professional-training|vocational training]] as high-risk. Second, accent and register: speech-to-text accuracy was not fully tested across learner accents, and rubric criteria such as "engaging" were flagged as culturally specific and potentially penalizing to second-language speakers, prompting a review notes field. Set beside the accent findings in K-12 group work and the near-total visual assumption of mainstream edtech, the pattern is that the voice interface removes sight, reading-speed, and connectivity barriers while leaving accent, recognition accuracy, hardware cost, and cultural register open.
+
+**Captioning is an access intervention, not an automatic one.** Chan et al. (2026) interviewed ten participants at one Hong Kong university—eight students with hearing impairments, a classmate, and a teacher—about AI captioning, transcription, and summarization ([[chan-ai-personalized-learning-hearing-impairments-2026|Chan et al. (2026)]]). Students reported greater participation and faster comprehension, but mistranslations, dialect errors, caption delays, and setup friction eroded trust; the authors argue that accuracy, visible error signals, guided onboarding, and human oversight decide whether the spoken channel helps.
 
 Scope check. The subject is the spoken channel and the technology that carries it. For second-language pedagogy at large — writing development, grammatical accuracy, motivation, teacher practice — go to [[language-learning|language learning]], which spans L2 instruction with AI and treats speaking as one strand among several. For text-based chatbots and dialogue design independent of modality, go to [[conversational-ai|conversational AI]]; several articles here involve dialogue, but their question is about speech, not about prompting a chat model. For screen readers, captioning, tactile graphics, and assistive tools that are not primarily speech-based, go to [[assistive-technology|assistive technology]], which belongs with the broader [[accessibility|accessibility]] and [[inclusive-learning|inclusive learning]] concepts.
 
