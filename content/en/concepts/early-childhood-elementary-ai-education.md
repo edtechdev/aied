@@ -1,7 +1,7 @@
 ---
 title: Early Childhood Education
 created: "2026-08-25T13:30:00-04:00"
-updated: "2026-12-21T14:29:12-05:00"
+updated: "2026-12-24T06:15:00-05:00"
 type: concept
 connected_resources: [ai-guidance-by-age]
 foundations: [ai-education, ai-literacy, computational-thinking]
@@ -11,7 +11,7 @@ level: [k 12, preschool]
 confidence: high
 reviewed_by: [editor]
 connected_concepts: [developmental-psychology, k-12, ai-literacy, computational-thinking, educational-robotics, pedagogical-agent, game-based-learning, experiential-learning, ai-education, math-education, writing-education, well-being, agency, pedagogical-safety, trust-calibration, equity-in-ai-education, digital-divide, parents-and-families]
-connected_articles: [early-childhood-ai-holistic-competencies-review-2026, preservice-early-childhood-genai-magnetism-2026, clara-developmental-appropriateness-children-stories-2026, preschool-teachers-ai-behavioral-intention-2026, ai-play-framework-early-childhood-2026, ai-toys-child-development-2026, tsingidou-ct-robotics-kindergarten-2026, ai-powered-personalized-learning-elementary-fractions-2026, elementary-writing-genai-systematic-review-2026, awareness-technological-isomorphism, icub-humanoid-storytelling-llm-hri-2025, human-ai-complementarity-social-emotional-learning-2026, play-ai-pre-k-kindergarten-ai-literacy-2026, demir-akar-ai-media-literacy-children-2026, luo-tahir-chatgpt-steam-lesson-planning-2026, vahedian-children-attitudes-ai-chatbot-2026, creative-project-approach-ai-early-childhood-2025, horowitz-kraus-children-chatgpt-cognitive-control-2026, ai-rated-classroom-observation-scores-2026, ai-literacy-ecec-curricula-four-country-2026, li-zhou-ai-tools-primary-english-scoping-review-2026, early-childhood-teacher-digital-media-literacy-bibliometric-2026, yim-ai-literacy-primary-schools-review-2025, barokah-ai-elementary-science-review-2026, liang-integration-generative-artificial-intelligence-early-2026, tootell-artificial-intelligence-early-childhood-educator-2026, thomson-bias-agency-empowering-early-childhood-2026, bittner-digital-technologies-early-childhood-assessment-2026, qian-building-early-literacy-developing-pedagogical-2026, gao-four-five-year-old-childrens-2026, wang-framing-early-childhood-literacy-did-2026]
+connected_articles: [early-childhood-ai-holistic-competencies-review-2026, preservice-early-childhood-genai-magnetism-2026, clara-developmental-appropriateness-children-stories-2026, preschool-teachers-ai-behavioral-intention-2026, ai-play-framework-early-childhood-2026, ai-toys-child-development-2026, tsingidou-ct-robotics-kindergarten-2026, ai-powered-personalized-learning-elementary-fractions-2026, elementary-writing-genai-systematic-review-2026, awareness-technological-isomorphism, icub-humanoid-storytelling-llm-hri-2025, human-ai-complementarity-social-emotional-learning-2026, play-ai-pre-k-kindergarten-ai-literacy-2026, demir-akar-ai-media-literacy-children-2026, luo-tahir-chatgpt-steam-lesson-planning-2026, vahedian-children-attitudes-ai-chatbot-2026, creative-project-approach-ai-early-childhood-2025, horowitz-kraus-children-chatgpt-cognitive-control-2026, ai-rated-classroom-observation-scores-2026, ai-literacy-ecec-curricula-four-country-2026, li-zhou-ai-tools-primary-english-scoping-review-2026, early-childhood-teacher-digital-media-literacy-bibliometric-2026, yim-ai-literacy-primary-schools-review-2025, barokah-ai-elementary-science-review-2026, liang-integration-generative-artificial-intelligence-early-2026, tootell-artificial-intelligence-early-childhood-educator-2026, thomson-bias-agency-empowering-early-childhood-2026, bittner-digital-technologies-early-childhood-assessment-2026, qian-building-early-literacy-developing-pedagogical-2026, gao-four-five-year-old-childrens-2026, wang-framing-early-childhood-literacy-did-2026, sumer-children-ai-co-creative-early-childhood-2026]
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1214
     role: revision
@@ -24,6 +24,11 @@ ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
     role: revision
     date: "2026-12-21"
+    agent: hermes-agent
+
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-24"
     agent: hermes-agent
 ---
 
@@ -70,6 +75,8 @@ A pedagogical framework for ages 4 to 6 organizes early AI literacy around heads
 - Image generators add a representational decision to everyday early childhood practice. [[thomson-bias-agency-empowering-early-childhood-2026|Thomson (2026)]] draws on critical pedagogy, Butler's performativity, and bias research to propose a six-step cycle for recognizing, analyzing, reflecting on, and challenging stereotypes in generated classroom visuals. The conceptual framework pairs each step with theory and a worked example, but has not been tested with educators; it treats children's repeated exposure to narrow depictions as a shaping risk, not a proven effect.
 
 - **A "Creative Project Approach" pairs AI agents with classroom robots.** [[creative-project-approach-ai-early-childhood-2025|Yang, Li, and Lee (2025)]] propose a five-step pedagogical framework that integrates [[generative-ai|generative AI]] agents and robots into the Project Approach to foster young children's [[creativity|creative learning]]. They argue physical agents are more appropriate than screens for young children. They pair two complementary paradigms with their [[learning-theories|learning theories]] — **coding robots** (Papert's [[constructivist|constructionism]]; [[computational-thinking|computational thinking]] through tangible [[cs-education|programming]] with tools like Matatalab and KIBO) and **generative social robots** ([[sociocultural-learning|Vygotskian]] scaffolding within the child's Zone of Proximal Development, acting as conversational peers or tutors). The five steps — identify learning needs, facilitate teacher-guided child–robot interaction, situate AI in contexts, calibrate the automation/creativity balance, and evaluate outcomes — offer designers and ECE practitioners a concrete route for embedding [[agentic-ai|AI agents]] and [[educational-robotics|robots]] in play-based, [[project-based-learning|project-based]] classrooms while preserving teacher facilitation and child [[agency|agency]].
+
+- **Children direct the edits and claim authorship in preschool GenAI co-creation.** In one Turkish preschool, 16 children aged 5–6 redrew their own characters with Gemini through an adult who typed their words; 15 wanted to continue, and they stressed personal ownership and manual control ([[sumer-children-ai-co-creative-early-childhood-2026|Sümer and Cetken-Aktas, 2026]]).
 
 - **Play-centered AI literacy curricula.** [[play-ai-pre-k-kindergarten-ai-literacy-2026|Lee (2026)]] reports the [[design-based-research|design-based research]] of Play With AI (PL-AI), a developmentally appropriate [[curriculum-design|curriculum]] in which two pre-K and two kindergarten teachers co-designed seven sequenced activities blending unplugged play (composing and testing "how-to" algorithms), tangible coding (Bee-Bot, Ozobot), and guided dialogue with a social AI robot. [[formative-assessment|Formative]] evidence showed substantial growth in teacher confidence and [[pedagogy|pedagogical]] agency, with four design principles emerging — **embodied play, tangible coding, guided dialogue, and teacher co-design** — aligned with the AI4K12 Initiative and NAEYC frameworks. This is a model of how [[educational-robotics|robots and tangible tools]] can be embedded in play-based, teacher-led [[ai-literacy|AI literacy]] for the youngest learners.
 
