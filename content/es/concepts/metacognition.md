@@ -2,7 +2,7 @@
 connected_resources: [student-guide-to-ai]
 title: Metacognición
 created: "2026-09-25T03:54:17-04:00"
-updated: "2026-12-19T12:36:06-05:00"
+updated: "2026-12-25T18:20:39-05:00"
 type: concept
 foundations: [ai-literacy]
 pedagogy: [metacognition, scaffolding, self-regulated-learning]
@@ -53,7 +53,7 @@ ai_assist:
     date: "2026-12-05"
     agent: hermes-agent
 translation_of: concepts/metacognition
-source_updated: "2026-12-19T10:51:21-05:00"
+source_updated: "2026-12-21T17:05:07-05:00"
 translation_note: "Esta es una traducción automática de la página en inglés y todavía no ha sido revisada por una persona hablante nativa."
 contributors: [editor]
 ---
@@ -81,6 +81,8 @@ Dentro de los marcos del [[self-regulated-learning|aprendizaje autorregulado]], 
 
 La metacognición no es el mismo constructo que la [[reflection|reflexión]], y a menudo se confunden ambos. La monitorización es un juicio que quien aprende emite sobre su propio estado, y puede ocurrir sin ningún registro. La reflexión es el examen deliberado y documentado de un intento ya completado, y lo que produce es un texto que puede revisarse o evaluarse. Mantenerlos separados importa sobre todo cuando hay IA de por medio: un juicio de monitorización es difícil de delegar, mientras que un artefacto de reflexión puede producirlo un modelo.
 
+Los sistemas generativos, no obstante, planifican, detectan errores, informan de incertidumbre y revisan, pero como una función metacognitiva-como-tal que es poco fiable: la autocorrección suele fallar sin retroalimentación externa, la confianza expresada está mal calibrada y una respuesta correcta puede torcerse hacia lo que afirma una persona usuaria ([[zargeh-human-metacognition-ai-math-2026|Zargeh, 2026]]). Lo que quien aprende conserva es el papel iniciador: verificar solo porque un prompt lo pidió muestra el comportamiento sin apropiarse de él, y eso es lo que separa sustituir una función de aumentarla o reconfigurar el papel de quien aprende.
+
 Cómo despliega realmente quien aprende la metacognición en torno a la IA está moldeado por algo más que la herramienta misma: [[cui-motivation-roles-metacognitive-genai-2026|Cui et al.]] encuentran que la motivación del estudiantado y el papel de interacción que adopta moldean su [[student-engagement|implicación]] metacognitiva con la [[generative-ai|IA generativa]], lo que significa que el uso de la IA sea metacognitivamente rico depende de la postura de quien aprende tanto como de la tecnología. [[miles-prompt-literacy-human-centered-genai-framework-2026|Miles, Haber-Curran y Arar (2026)]] añaden la propia [[student-ai-interaction|interacción con la IA]] como objeto de esa reflexión: el paso final de su ciclo de [[prompt-engineering|alfabetización en prompts]] pide a quien aprende examinar qué reveló el proceso sobre cómo funcionan los prompts y qué supuestos dieron forma a la respuesta, y convierten la reflexión y la revisión en la fase en la que se desarrollan la autoría y el juicio crítico.
 
 La motivación separó la frecuencia con que aparecían los códigos de orden superior, no cómo se conectaban: en 120 registros de IA generativa de 24 [[undergraduate-education|estudiantes de grado]], la evaluación y la elaboración fueron el 25,2 % de los mensajes motivados intrínsecamente frente al 9,4 % de los motivados extrínsecamente, mientras que las redes de coocurrencia no se separaron por motivación (ENA1 U = 1740,00, p = 0,26). El papel sí separó, y de forma categórica: los registros de la herramienta como sustituto no contenían evaluación ni elaboración en absoluto, y los registros del colaborador situaban el 82,4 % de los mensajes en monitorización, evaluación y elaboración. Contar mensajes evaluativos y encadenar la monitorización con la evaluación son logros distintos ([[cui-motivation-roles-metacognitive-genai-2026|Cui et al., 2026]]).
@@ -90,6 +92,10 @@ Un papel más fundamental de la metacognición aparece cuando el lugar de la coo
 La retroalimentación metacognitiva es la intervención con evidencia directa de reducir el riesgo de [[deskilling|pérdida de habilidades]] durante la práctica.
 
 ## Cómo afectan las herramientas de IA a la metacognición
+
+Un marco heautagógico puede convertir la IA generativa en un andamiaje para el aprendizaje autodirigido en lugar de un atajo. [[song-heutagogy-generative-empirical-investigation-self-2026|Song et al. (2026)]] realizaron un cuasiexperimento no equivalente con 300 estudiantes de grado en un módulo obligatorio de ciencia de datos, combinando la negociación de objetivos, un protocolo para el uso constructivo de la IA y un portafolio reflexivo semanal frente a la instrucción estándar con las mismas herramientas. El grupo del marco informó de puntuaciones mayores en enfoque profundo, menores en enfoque superficial y una ganancia marcada en la regulación de la cognición, mientras que el conocimiento de la cognición no se movió. Las entrevistas y los portafolios trazaron la ganancia hasta la crítica de la salida de la IA y la reflexión sobre los supuestos. Las clases intactas y el autoinforme limitan la atribución causal.
+
+Quien aprende puede relacionarse con la IA como oráculo, herramienta o compañero de vagabundeo. [[levenberg-wandering-guide-age-reconceptualizing-nomadic-2026|Levenberg y Bitar (2026)]] extienden la heautagogía nómada, en la que quien aprende vaga por redes de conocimiento mientras el profesorado lo acompaña, a entornos de IA generativa. Distinguen una postura de oráculo que se somete a la IA como autoridad de una postura de compañero de vagabundeo en la que la IA se convierte en un interlocutor de pensamiento que suscita indagación. Como el deslizamiento de la confianza a la dependencia es gradual y en gran medida invisible, el análisis se centra en la autorregulación epistémica aplicada a la relación de quien aprende con la IA. La aportación es un marco y cuatro principios de diseño, no intervenciones probadas.
 
 ### El riesgo de supresión (Stanford SCALE, 2026)
 
@@ -123,6 +129,7 @@ Cuando la IA se diseña para apoyar la reflexión en lugar de sustituirla, la me
 - **Asignar un nivel de uso de IA por tarea.** HAIML empareja sus tres capas con Cuatro Niveles de Uso de IA —desde ningún uso de IA, pasando por la lluvia de ideas, hasta la colaboración con IA y la creación integrada con IA con evaluación de la salida—, de modo que quien enseña fija el nivel de una tarea y mantiene la reflexión metacognitiva central en todos los niveles ([[haiml-human-centered-ai-metacognitive-model-2026|Reardon, 2026]]).
 - El **curso basado en ejemplos** del [[conversational-ai|chatbot]] de Scheu et al. aumentó la **competencia percibida** (una [[self-assessment|autoevaluación]] metacognitiva) incluso cuando el asistente de [[llm|LLM]] por sí solo no lo hizo
 - **Un encuadre emergente pone el sistema, y no solo al individuo, en el bucle.** Una [[meta-analysis-systematic-review|revisión sistemática]] bibliométrica de 135 estudios de aulas STEM (24 estudios centrales) encuentra que emerge un encuadre poshumanista que sitúa la IA como correguladora del aprendizaje, desplazando la unidad de análisis de la reflexión individual a la [[regulation|regulación]] a nivel de sistema y a la [[distributed-cognition|cognición distribuida]] ([[ai-metacognition-stem-review|Tsakeni et al. (2025)]]).
+- **La generación de preguntas apoyada por IA puede hacer visibles las rutinas de estudio.** [[fritz-asked-amp-answered-2026|Fritz et al. (2026)]] informan de un estudio de caso reflexivo en cuatro cursos de grado de la Universidad de Maryland, Baltimore County, en el que el estudiantado generó, revisó y curó preguntas de examen, usó rutinas de práctica espaciada y consultó a un agente de chat anclado en el curso. El profesorado encontró que estos flujos de trabajo hacían más rutinarios los niveles de Bloom, la autoevaluación y la evaluación entre pares, mientras que el estudiantado necesitaba apoyo explícito para gestionar la descarga cognitiva y la alfabetización en IA; la evidencia son datos de programa de una sola institución y no un ensayo controlado.
 
 La dificultad fija el techo de esa demanda. En 109 intentos de [[help-seeking|búsqueda de ayuda]] en un curso de [[graduate-education|posgrado]] de lenguaje ensamblador, la incitación metacognitiva fue rara en ítems de baja dificultad y se concentró en la dificultad media, donde los intentos incitados tenían 3,79 veces las probabilidades de una respuesta correcta ([[huang-multi-agent-self-regulated-learning-cs-2026|Huang et al., 2026]]). En conjunto, los intentos incitados tenían menos probabilidades de ser correctos (OR = 0,35), lo que los autores leen como pistas gastadas donde el conocimiento se agotaba y no como dependencia. Un banco de ítems orientado al recuerdo no producirá el diálogo reflexivo para el que está construido el andamiaje.
 

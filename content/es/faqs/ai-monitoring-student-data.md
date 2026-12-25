@@ -1,7 +1,7 @@
 ---
 title: "¿Qué deben saber los educadores sobre la vigilancia con IA y la recopilación de datos del estudiantado?"
 created: "2026-12-17T11:55:55-05:00"
-updated: "2026-12-19T12:36:06-05:00"
+updated: "2026-12-25T18:20:39-05:00"
 type: faq
 connected_faqs: [ai-bias-fairness-education, ai-anxiety-wellbeing, institutional-ai-policy, equity-ethics-pedagogical-safety-research, checking-whether-educational-ai-works, should-we-use-ai-detectors, adopting-ai-options-and-issues, evidence-against-ai-detectors-education]
 connected_concepts: [learning-analytics, privacy, trust, ethics, affective-computing, sensor-and-gaze-analytics, remote-proctoring, governance, ocr-handwriting-recognition]
@@ -13,7 +13,7 @@ assessment: [assessment-validity, remote-proctoring, ai-detection]
 ethics: [privacy, trust, ethics, equity-in-ai-education, bias-mitigation, pedagogical-safety]
 institutions: [governance, regulation, educational-policy-ai]
 audience: [instructors, instructional designers, faculty developers, educational technology developers, learning analytics designers, administrators, policymakers, researchers]
-source_updated: "2026-12-18T11:04:00-05:00"
+source_updated: "2026-12-22T09:00:00-05:00"
 translation_of: faqs/ai-monitoring-student-data
 translation_note: "Esta es una traducción automática de la página en inglés y todavía no ha sido revisada por una persona hablante nativa."
 contributors: [editor]
@@ -187,6 +187,8 @@ Suponga que su servicio de [[remote-proctoring|supervisión en línea]] informa 
 ¿Había permitido papel para borrador? ¿Dónde estaba la calculadora del estudiante? ¿Podía leer toda la pregunta sin desplazarse? ¿Trató de hacer el examen usted mismo en las mismas condiciones?
 
 Una [[harerimana-remote-proctoring-nursing-scoping-2026|revisión de la supervisión remota en la educación de enfermería]] describe la gama de datos que recogen estos sistemas. Verificar quién hace un examen y grabar todo lo que ocurre en su habitación durante dos horas son dos decisiones separadas.
+
+Una revisión crítica de 2026 sobre la supervisión de exámenes en línea basada en IA llega al mismo límite desde los datos de alertas. En una evaluación de 244 estudiantes en 14 cursos, la tasa automática de infracciones del 35,61% bajó al 25,95% tras la revisión humana, y los autores describen movimientos breves, sonidos de fondo, pérdida de conexión y comportamientos relacionados con adaptaciones como contexto que una alerta aislada no puede interpretar. También mapean riesgos de privacidad, ciberseguridad y equidad y proponen un marco de cuatro capas que mantiene la revisión humana en el bucle en lugar de tratar la acusación automática como el punto final ([[chibwinja-agentic-ai-exam-proctoring-2026|Chibwinja y Mtonga (2026)]]). Una tasa de alertas es el tamaño de una cola, no una tasa de mala conducta.
 
 Yo trataría una alerta de supervisión más o menos como trataría una puntuación de un [[ai-detection|detector de escritura con IA]]. No usaría ninguna de las dos como prueba de mala conducta. Revise la evidencia pertinente, explique la preocupación en privado y dé al estudiante la oportunidad de responder antes de tomar una decisión. Ofrezca una apelación oportuna ante alguien que pueda cambiar el resultado y corregir el expediente.
 

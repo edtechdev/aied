@@ -1,7 +1,7 @@
 ---
 title: Educación en ciencias sociales
 created: "2026-11-17T15:00:00-05:00"
-updated: "2026-12-17T04:24:11-05:00"
+updated: "2026-12-25T18:20:39-05:00"
 type: concept
 foundations: [ai-literacy, critical-thinking]
 technology: [generative-ai]
@@ -27,7 +27,7 @@ ai_assist:
 connected_concepts: [discipline-specific-aied, humanities-education, stem-education, business-education, civic-and-political-education, environmental-education, assessment-validity, research-methods-aied]
 connected_articles: [civic-education-ai-lesson-plans, nkalanga-digital-borders-civic-literacy-2026, csaszar-ai-management-education-2026, espino-ai-business-education-review-2026, drummond-genai-business-schools-framework-2026, mesny-innovative-assessment-grading-management-2026, automated-scoring-marketing-posts-agreement-2026, daniel-ai-sustainability-scoping-review-2026, aied-carbon-footprint-reporting, ai-assisted-inquiry-ssi-climate, hawkins-feedback-literacy-ai-essay-writing, critical-genai-use-predictors, student-genai-use-views-writing, wells-genai-research-assistant-sociology-2026, farazouli-navigating-uncertainty-teachers-genai-2026, richmond-nicholls-genai-psych-feedback-ai-literacies, ai-tutor-statistical-programming-adoption-2026, mental-health-literacy-students-llms-2026, reed-ai-literacy-ethical-judgment-scenarios-2026, adaptive-virtual-patient-psychotherapy-training, burke-ai-proliferation-college-students-replication-2026, baudin-ai-generated-mcq-psychology-exams-2025, akkurt-counselor-trainees-chatgpt-simulated-client-2025, armagan-bogatekin-ai-attitudes-psychology-trainees-2026, dixon-buchmann-llm-reliability-sociology-quiz-2026, malik-chatgpt-cognitive-tool-sociology-writing-2025, garcia-alonso-chatgpt-acceptance-social-science-students-2024, suing-genai-social-science-ecuador-2026, bariham-adoption-higher-education-institutions-analysis-2026]
 translation_of: concepts/social-sciences-education
-source_updated: "2026-12-15T07:57:47-05:00"
+source_updated: "2026-12-20T18:52:11-05:00"
 translation_note: "Esta es una traducción automática de la página en inglés y todavía no ha sido revisada por una persona hablante nativa."
 ---
 
@@ -59,12 +59,15 @@ La variación interna del conjunto es grande, y la literatura la sigue. La educa
 - **En estudios ambientales, como doble objeto.** [[daniel-ai-sustainability-scoping-review-2026|Daniel (2026)]] separa la IA *para* la [[sustainability|sostenibilidad]] de la IA sostenible, y encuentra la brecha del [[global-south|Sur Global]] atravesando ambas. [[aied-carbon-footprint-reporting|El reporte de huella de carbono en AIED]] revisa la práctica de divulgación de 2025 y aporta un método de [[open-source|código abierto]] para la segunda mitad, mientras que [[ai-assisted-inquiry-ssi-climate|la indagación climática asistida por IA]] informa de d = 0,69 sobre la indagación sola para la primera.
 
 - **En psicología, como implementación curso a curso.** [[integrating-generative-ai-in-psychology-courses|Integrar la IA generativa en los cursos de psicología]] reúne veintiún relatos de la Society for the Teaching of Psychology, organizados por el curso impartido a lo largo de vertientes fundamentales, clínicas y de estadística ([[psychology-education|educación en psicología]]). Sus capítulos son informes de profesionales y no estudios, así que aportan detalle de diseño en lugar de evidencia de resultados, pero el conjunto gana con ellos su primer relato sobre la enseñanza de una disciplina a escala de [[curriculum-design|currículo]].
+- **En estudios sociales, como brecha de política y patrón de eficiencia.** [[bariham-adoption-higher-education-institutions-analysis-2026|Bariham (2026)]] revisó 15 estudios sobre IA en la educación superior de Estudios Sociales y encontró que la política formal va por detrás del uso, mientras que estudiantes y profesores recurren sobre todo a la IA generativa para redactar, editar y como apoyo a la investigación. Las ganancias declaradas en [[critical-thinking|pensamiento crítico]] y resolución de problemas dependían del diseño pedagógico y del apoyo, y la revisión advierte de que una dependencia fuerte puede debilitar el diálogo entre pares y el razonamiento independiente. El estudiantado de Estudios Sociales también mostró menor alfabetización en IA que sus pares en campos de ciencia y tecnología.
 
 ## La brecha de medición
 
 La evidencia más débil del conjunto es la más consecuente políticamente. La educación cívica ofrece el relato más claro de lo que la IA podría dañar —competencia democrática, base factual compartida, capacidad de razonar sobre instituciones— y casi ninguna evidencia de que alguna intervención lo mejore. La educación empresarial aporta la mayoría de los estudios y el menor acuerdo sobre qué debería calificarse. La educación ambiental aporta tamaños de efecto para la indagación y auditorías de divulgación para las huellas, pero rara vez ambas cosas en un mismo curso.
 
 La lectura honesta es que este conjunto sabe más sobre cómo se usa la IA en sus aulas que sobre qué aprende el estudiantado. Los [[research-methods-aied|métodos de investigación]] necesarios para cerrar esa brecha son ordinarios: comparaciones preregistradas, medidas de resultado que no sean autoinformes y diseños que sobrevivan a la objeción de que el tratamiento y la evaluación fueron escritos ambos por un modelo.
+
+Suing et al. (2026) combinan entrevistas, una encuesta al estudiantado y siete conjuntos de normativa universitaria en Ecuador y encuentran un uso de la IA de moderado a alto junto con una brecha entre la demanda de competencia en IA y la política formal; el estudio sostiene que la enseñanza de las ciencias sociales necesita un compromiso crítico con el contenido generado, no solo acceso a herramientas ([[suing-genai-social-science-ecuador-2026|Suing et al., 2026]]).
 
 ## Dónde el conjunto es escaso
 

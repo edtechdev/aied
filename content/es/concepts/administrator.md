@@ -1,7 +1,7 @@
 ---
 title: Administradores
 created: "2026-09-28T19:10:33-04:00"
-updated: "2026-12-17T04:24:11-05:00"
+updated: "2026-12-25T18:20:39-05:00"
 type: concept
 foundations: [ai-literacy]
 pedagogy: [scaffolding]
@@ -13,7 +13,7 @@ level: [higher ed]
 confidence: medium
 institutions: [educational-policy-ai]
 translation_of: concepts/administrator
-source_updated: "2026-12-15T07:57:47-05:00"
+source_updated: "2026-12-20T10:24:58-05:00"
 translation_note: "Esta es una traducción automática de la página en inglés y todavía no ha sido revisada por una persona hablante nativa."
 contributors: [editor]
 ai_assist:
@@ -47,6 +47,8 @@ connected_articles: [sposato-ai-educational-leadership-taxonomy-2025, baroudi-an
 La adopción de la IA en la educación no es una decisión puramente de aula; también es una decisión institucional. Los administradores —vicerrectores, decanos, directores de sistemas de información y líderes institucionales— fijan las condiciones bajo las cuales el profesorado y el estudiantado usan la IA, equilibrando la oportunidad pedagógica con la gobernanza, los recursos y el riesgo.
 
 [[students-at-stake-ai-deployment-risks-2026|Student Defense (2026)]] ofrece un cribado portátil de compras para exactamente la decisión a la que se enfrentan los administradores: antes de desplegar un producto de IA, preguntar qué problema se está resolviendo, si existe capacidad de gobernanza, si la institución está siendo transparente y si el despliegue crea valor para el estudiantado —enmarcando la elección como una cuestión de derechos, opciones, finanzas y futuros del estudiantado más que como una transacción de compra.
+
+Asil y Ayyıldız Asil (2026) añaden un relato cualitativo de administradores escolares en Turquía que valoran la IA para la planificación, la correspondencia y el análisis de datos, pero señalan la seguridad de los datos, las salidas inexactas y las preocupaciones éticas como cuestiones sin resolver; las personas encuestadas vinculan la adopción a la formación, la infraestructura y las directrices nacionales ([[asil-ai-educational-administration-2026|Asil y Ayyıldız Asil, 2026]]).
 
 ## Cómo aparece la perspectiva del administrador en la investigación
 

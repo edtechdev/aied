@@ -1,7 +1,7 @@
 ---
 title: Investigación educativa asistida por IA
 created: "2026-10-05T12:43:08-04:00"
-updated: "2026-12-17T04:24:11-05:00"
+updated: "2026-12-25T18:20:39-05:00"
 type: concept
 foundations: [ai-literacy, human-ai-collaboration]
 technology: [generative-ai, llm, human-in-the-loop-ai, simulating-students, simulation]
@@ -14,7 +14,7 @@ page_kind: [synthesis]
 connected_faqs: [making-simulated-students-behave-like-learners, how-can-ai-assist-with-educational-research]
 confidence: medium
 translation_of: concepts/ai-assisted-educational-research
-source_updated: "2026-12-16T03:20:22-05:00"
+source_updated: "2026-12-21T06:13:49-05:00"
 translation_note: "Esta es una traducción automática de la página en inglés y todavía no ha sido revisada por una persona hablante nativa."
 contributors: [editor]
 ai_assist:
@@ -80,9 +80,13 @@ El hallazgo sobre [[educational-policy-ai|políticas]] es el práctico. La orien
 
 El estudio abarca una única institución, un grupo autoseleccionado de 28 y relatos [[self-report-measures|autoinformados]]; es posible que el estudiantado haya infrainformado su uso por razones de [[academic-integrity|integridad]]. Describe cómo usa estas herramientas un grupo capacitado, no lo que produce ese uso.
 
+**Evidencia de encuesta específica de cada fase en universidades públicas nigerianas.** [[okon-ai-tools-research-productivity-nigeria-2026|Okon et al. (2026)]] encuestaron a estudiantes de posgrado de universidades públicas de Nigeria sobre el uso de IA en la preparación, el análisis y la difusión de la investigación. Las tres fases se correlacionaron con la productividad autoinformada, pero solo las herramientas de la fase de difusión mantuvieron una asociación única; el estudio mide el progreso percibido y no la producción verificada.
+
 ## Búsqueda y recuperación de literatura
 
 Un informe de taller traza una agenda en lugar de medirla. El Taller CHIIR 2026 sobre IA generativa y búsqueda académica reunió a investigadores en interacción humano-información y recuperación, y su informe describe sistemas construidos para la recuperación de documentos que ahora resumen, recomiendan, sintetizan y conversan —desestabilizando el supuesto de que el sistema localiza las fuentes mientras la interpretación permanece en el usuario.
+
+La comparación empírica acompaña ahora a la agenda. [[chandler-genai-literature-search-tools-scholarly-2026|Chandler et al. (2026)]] compararon 800 resultados mejor clasificados de cinco herramientas de búsqueda de IA generativa y cinco bases de datos tradicionales en cuatro temas de educación superior. Las herramientas de IA generativa devolvieron afiliaciones de primer autor sustancialmente más diversas geográficamente, sin una ventaja de género consistente; ambos tipos favorecieron el trabajo muy citado y de alto impacto, mientras que las herramientas vinculadas a editoriales se concentraron en revistas de Web of Science. Las diferencias entre plataformas individuales superaron a las diferencias entre categorías.
 
 Una charla relámpago puso a prueba cómo los modelos reconstruyen a los académicos. Frente a la verdad de referencia de OpenAlex y Google Scholar para 1.596 autores semilla de 10 disciplinas y 8 regiones globales, los investigadores altamente citados se reconstruyeron aproximadamente al doble de la tasa de sus pares menos citados, probando DeepSeek R1, Llama 4 Scout y Mixtral 8×7B.
 
@@ -107,6 +111,8 @@ A partir de estos patrones los autores derivan PRISMA-LLM, un marco de tres capa
 ## Codificación y análisis cualitativos
 
 El análisis cualitativo es la etapa en la que la interpretación es el producto, lo que hace más difícil defender la delegación. [[qualitative-research|Investigación cualitativa]] reúne la evidencia sobre la codificación asistida por IA, incluidos estudios que muestran que el acuerdo humano-modelo no es lo mismo que la calidad de la codificación y que los errores pueden propagarse en cascada a través del análisis temporal. Esa literatura trata el modelo como una ayuda de escalado cuyos resultados exigen verificación contra el juicio humano.
+
+La codificación automatizada de SRL no es un sustituto de propósito general. [[ren-automated-coding-self-regulated-learning-2026|Ren et al. (2026)]] probaron tres LLM con 600 verbalizaciones de pensamiento en voz alta de tareas universitarias de matemáticas y biología en seis códigos de SRL y seis condiciones de prompt. La precisión fue mayor en matemáticas que en biología, Claude 3.5 Sonnet superó a GPT-4o y Gemini 1.5 Pro, el prompting con pocos ejemplos ayudó a un código de monitorización pero perjudicó al establecimiento de submetas, y el contexto de tarea o curso no añadió ninguna mejora significativa.
 
 [[ai-methodologies-science-education-research-2026|Martin et al. (2026)]] describen directamente el cambio de rol. A medida que se aplican modelos de codificación automatizada, quien investiga pasa de codificar datos de estudiantes a validar los resultados del modelo; cuando los modelos no supervisados agrupan el razonamiento, el algoritmo realiza el análisis exploratorio inicial. Quienes investigan, sostienen, necesitan cada vez más habilidades de ciencia de datos junto con pericia cualitativa, [[quantitative-research|cuantitativa]] y teórica.
 

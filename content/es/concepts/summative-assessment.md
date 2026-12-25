@@ -1,7 +1,7 @@
 ---
 title: Evaluación sumativa
 created: "2026-09-28T19:11:07-04:00"
-updated: "2026-12-17T04:24:11-05:00"
+updated: "2026-12-25T18:20:39-05:00"
 type: concept
 assessment: [assessment, authentic-assessment, summative-assessment, educational-measurement, academic-integrity]
 level: [higher ed, k 12]
@@ -11,7 +11,7 @@ methods: [ai-ed-evaluation]
 connected_concepts: [remote-proctoring, assessment, formative-assessment, authentic-assessment, automated-assessment, assessment-validity, academic-integrity, ai-ed-evaluation, higher-ed, k-12]
 connected_articles: [llm-grading-assistants-public-health-2026, academic-dishonesty-automated-proctoring-ai-2026, automated-online-exam-proctoring-decade-review-2026, fenton-oral-exams-ai-authentic-assessment-2025, stromberg-generative-ai-learning-penalty-secondary-2026, chirikov-ai-grade-inflation-2026, generative-ai-reduced-study-time-math, generative-ai-guardrails-harm-learning, assessing-quality-ai-generated-exams-field-2025, llms-do-not-grade-essays-like-humans-2026, llm-automated-assessment-student-self-explanations, cong-confidence-asag-2026, psyscore-essay-scoring-zpd-feedback, socratic-tests-conversational-assessment, code-review-genai-cs1, responsible-assessment-ai-era-stanford-2026, test-driven-ai-assisted-learning, genai-oop-programming-assessments-2026, brcic-effortless-trap-productive-struggle-2026, ai-vs-human-assessment-efl-tpck-2026, roe-assessment-twins-2026, ai-grading-handwritten-physics-2026, mesny-innovative-assessment-grading-management-2026, cvengros-grading-handwritten-chemistry-ai-2026, vogt-ai-mcq-recognition-medical-assessment-2026, henadirage-changing-assessment-landscape-management-education-2026]
 translation_of: concepts/summative-assessment
-source_updated: "2026-12-16T03:20:22-05:00"
+source_updated: "2026-12-21T19:21:41-05:00"
 translation_note: "Esta es una traducción automática de la página en inglés y todavía no ha sido revisada por una persona hablante nativa."
 contributors: [editor]
 ai_assist:
@@ -46,6 +46,8 @@ ai_assist:
 La evaluación sumativa cumple una función fundamentalmente distinta de la evaluación formativa: mide y certifica el logro en lugar de orientar los siguientes pasos. Incluye pruebas de final de unidad, exámenes finales, pruebas estandarizadas y de alto riesgo (por ejemplo, exámenes de admisión), defensas orales y evaluaciones acumulativas del desempeño. Como los resultados sumativos conllevan consecuencias reales (notas, progresión, credenciales, admisión a la [[higher-ed|universidad]]), afrontan presiones particulares en la era de la IA, tanto como *objetivos* de la puntuación automatizada como en calidad de medidas *vulnerables* que el estudiantado puede intentar burlar con IA generativa.
 
 ## Lo que está en juego en la era de la IA: validez e integridad
+
+Los académicos de la educación en gestión usan la IA generativa más profundamente en el diseño y la fijación de la evaluación, pero la calificación se queda en la sustitución. [[henadirage-changing-assessment-landscape-management-education-2026|Henadirage et al. (2026)]] realizaron un estudio de caso cualitativo en una facultad de Sri Lanka, basándose en 15 entrevistas y análisis documental leído a través del modelo SAMR y la teoría institucional. ChatGPT se usó para redactar preguntas, editar el lenguaje y rediseñar tareas, mientras la calificación y la retroalimentación seguían en el nivel de sustitución y no emergió ningún uso en el nivel de redefinición. La adopción estuvo impulsada por presiones isomorfas. Una facultad, nueve académicos y participantes que ya usaban ChatGPT limitan los hallazgos.
 
 La investigación documenta cómo la IA generativa ha remodelado de raíz el panorama de la evaluación sumativa en dos direcciones: la IA se usa para **puntuar** exámenes a escala, y el estudiantado puede usar la IA para **eludir** la medición basada en exámenes de su propio aprendizaje.
 

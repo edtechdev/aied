@@ -1,7 +1,7 @@
 ---
 title: Empatía
 created: "2026-11-10T23:05:00-05:00"
-updated: "2026-12-17T04:24:11-05:00"
+updated: "2026-12-25T18:20:39-05:00"
 type: concept
 foundations: [ai-literacy]
 pedagogy: [professional-training, experiential-learning, social-emotional-learning]
@@ -10,7 +10,7 @@ ethics: [pedagogical-safety, privacy]
 audience: [instructors, medical educators, curriculum designers, researchers]
 level: [higher ed, k 12]
 confidence: medium
-source_updated: "2026-12-15T07:57:47-05:00"
+source_updated: "2026-12-21T17:17:29-05:00"
 translation_of: concepts/empathy
 translation_note: "Esta es una traducción automática de la página en inglés y todavía no ha sido revisada por una persona hablante nativa."
 contributors: [editor]
@@ -80,15 +80,23 @@ Las [[self-report-measures|escalas de autoinforme]] ocupan el otro extremo. La E
 
 ## ¿Puede la IA ensayar la empatía?
 
+Una persona de chatbot empática puede suscitar más empatía, compasión y malestar que una compasiva, pero no más conocimiento. [[spangenberger-chatting-llm-elicits-affective-cognitive-2026|Spangenberger et al. (2026)]] asignaron aleatoriamente a 122 estudiantes de formación docente en Alemania a una persona de árbol empática, una persona de árbol compasiva o el mismo texto. Ambas condiciones de chat elevaron la empatía más que la lectura; todos los grupos ganaron conocimiento por igual, y las diferencias en reflexión aparecieron solo al excluir los valores atípicos. La intervención fue un chat de 5 a 10 minutos sobre un único tema, con un solo modelo y afecto autoinformado.
+
+Los robots sociales corporeizados pueden suscitar más empatía autoinformada que los pacientes virtuales basados en pantalla. [[borg-self-experienced-empathetic-behaviour-patterns-2026|Borg et al. (2026)]] entrevistaron a 23 estudiantes de medicina de sexto semestre del Karolinska Institutet tras practicar casos con un robot social impulsado por LLM y un caso virtual basado en texto, y después compararon las valoraciones en una cohorte más amplia. El estudiantado describió un mayor compromiso empático con el robot a través de la voz, el rostro, la mirada, la alternancia de turnos y el diálogo adaptativo. La preferencia no es habilidad: el estudio usó autoinforme sin una escala de empatía validada ni codificación conductual, y un solo sitio y una sola especialidad acotan la evidencia.
+
 Sí, al menos en la parte del ensayo. [[muller-role-prompted-gpt-empathetic-communication-2026|Müller et al. (2026)]] dieron a 162 estudiantes de medicina una conversación con un GPT-4o con rol predefinido en uno de cuatro escenarios —decisión compartida, entrevista motivacional, una consulta sobre ITS, comunicar malas noticias—, y la competencia comunicativa autoevaluada subió de 5,89 a 6,83 en una escala de 0 a 10 (d = 0,58) tras una media de 13 intercambios. El estudiantado valoró la [[ai-feedback-quality|retroalimentación de la IA]] como útil con 7,92 sobre 10, pero la adecuación de la retroalimentación no predijo la mejora (r = 0,08). No hubo grupo de control.
 
 El patrón se repite: un ensayo breve y de bajo riesgo produce una gran mejora de la autoeficacia, y el mecanismo es más probablemente el ensayo que la crítica del modelo. Eso no es razón para descartar la herramienta. Los pacientes estandarizados son caros, escasos y sujetos a agenda; un chatbot no es ninguna de esas cosas, y un estudiante que ya ha recorrido una conversación de malas noticias una vez usará de otra manera una sesión con paciente estandarizado. Es razón para dejar de llamar a la mejora evidencia de competencia.
 
 Cuando la empatía es una cualidad conversacional más que una habilidad, la evidencia trata sobre la percepción. [[wang-teacher-student-centered-agents-physics-2026|Wang et al. (2026)]] mantuvieron constantes el modelo, la plataforma y la temperatura y cambiaron solo el rol y los movimientos conversacionales del prompt, lo que produjo una gran diferencia en la empatía percibida (21,27 frente a 18,24; r = 0,53). La empatía, en el sentido en que el estudiantado la experimenta, se puede guionizar. Si guionizarla es educativamente bueno es otra cuestión.
 
+Wu et al. (2026) informan de que un sistema de IA que usaba análisis de sentimiento y respuestas empáticas generadas por ChatGPT se asoció con las emociones de aprendizaje, la motivación y la implicación del estudiantado en un postest de un solo grupo con 303 estudiantes de grado; la ruta directa de la emoción al resultado no fue significativa, con rutas indirectas a través de la motivación y la implicación ([[wu-ai-empathetic-communication-learning-2026|Wu et al., 2026]]).
+
 ## El problema de la sustitución
 
 La línea de trabajo más reciente pregunta qué le hace la empatía de la IA a la empatía humana. En cuatro estudios con 249, 494, 743 y 737 participantes, [[shastry-gray-empathy-offloading-2026|Shastry y Gray (2026)]] encontraron que cuanto más capaz creen las personas que es la IA para ofrecer apoyo emocional, menos dispuestas están a ofrecerlo ellas mismas —descarga de empatía—, controlando la empatía disposicional y el uso previo de IA. Cuando se nombraba la fuente de apoyo de quien lo recibía, las personas participantes decían que descargarían menos en la IA que en amistades o terapeutas, porque valoraban más baja la capacidad empática de la IA. En una medida conductual, esas mismas personas que dijeron que no descargarían eligieron menos palabras de empatía y más palabras de indiferencia.
+
+La empatía de la IA también tiene un límite estructural. [[carlo-complexities-gaps-risks-simulating-empathy-2026|Carlo, Ahn y Cervera (2026)]] revisan explicaciones evolutivas, culturales y neurobiológicas y sostienen que la IA generativa puede aproximar la empatía cognitiva decodificando señales mientras carece del compartir afectivo y el anclaje motivacional de la empatía humana. Señalan que el juego de roles en vivo produjo resultados afectivos más fuertes que la formación en empatía producida por IA y que la empatía cognitiva puede apoyar la manipulación; el ensayo no tiene protocolo de búsqueda ni datos nuevos.
 
 Para la educación, esto corta en dos direcciones. Un [[curriculum-design|currículo]] que usa la IA para practicar empatía puede estar construyendo la habilidad; una cultura de campus que deriva el apoyo emocional a los chatbots puede estar erosionando la motivación para usarla. Los dos efectos son compatibles, y nada en la literatura actual los mide juntos.
 

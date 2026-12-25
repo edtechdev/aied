@@ -2,7 +2,7 @@
 connected_resources: [splatworks]
 title: IA multimodal
 created: "2026-09-28T21:03:34-04:00"
-updated: "2026-12-19T12:36:06-05:00"
+updated: "2026-12-25T18:20:39-05:00"
 type: concept
 foundations: [ai-education, ai-literacy]
 technology: [generative-ai, intelligent-tutoring, llm, multimodal]
@@ -11,7 +11,7 @@ discipline: [stem education]
 level: [higher ed]
 confidence: high
 translation_of: concepts/multimodal
-source_updated: "2026-12-18T11:04:00-05:00"
+source_updated: "2026-12-21T09:39:18-05:00"
 translation_note: "Esta es una traducción automática de la página en inglés y todavía no ha sido revisada por una persona hablante nativa."
 contributors: [editor]
 ai_assist:
@@ -76,6 +76,8 @@ La IA multimodal permite a los estudiantes producir contenido y trabajar con él
 - **La elección de modalidad es un juicio educativo, no un envase.** [[elkington-human-centred-assessment-value-2026|Elkington (2026)]] sostiene que elegir entre formatos escritos, orales, digitales y multimodales decide qué se vuelve posible para los estudiantes y visible para los evaluadores, y cuenta la elección controlada entre modalidades como una restricción generativa y no como un detalle administrativo.
 - **La composición multimodal del estudiante como andamiaje del pensamiento crítico conlleva un intercambio.** [[lu-ai-multimodal-writing-critical-thinking-2026|Lu et al. (2027)]] muestran que hacer que estudiantes de primaria superior conviertan narraciones escritas en imágenes generadas por IA y vídeos cortos sostuvo ganancias sostenidas en interpretación, análisis, evaluación y explicación, pero no en inferencia. Como los elementos visuales hacían explícito el significado del relato, los estudiantes informaron de que necesitaban inferir menos el significado implícito a partir del texto solo; fue la [[collaborative-learning|colaboración entre pares]], y no la herramienta multimodal, la que restauró las ocasiones de inferir. El valor de la IA multimodal como socio en la construcción de significado es, por tanto, específico de cada dimensión y depende de un [[learning-design|diseño instruccional]] que reintroduzca deliberadamente el trabajo inferencial y de [[self-regulated-learning|autorregulación]] que la externalización en el artefacto puede cortocircuitar.
 - **La [[composition|composición]] multimodal del estudiante como alfabetización crítica en IA.** [[burriss-multimodal-composition-critical-ai-literacy-2026|Burriss et al. (2026)]] analizan los anuncios de servicio público en vídeo, de entre 90 segundos y 3 minutos, de 22 estudiantes de undécimo grado sobre cuestiones de [[ethics|ética]] de la IA elegidas por ellos mismos (vigilancia mediante portátiles regulados por la escuela y "pases" electrónicos, [[privacy|consentimiento informado]] y acusación algorítmica punitiva) como [[critical-ai-literacy|alfabetización crítica en IA]] puesta en práctica al componer con imagen en movimiento, sonido, texto y los propios cuerpos de los estudiantes. En las siete películas el daño aparecía como surgido del entrelazamiento entre humanos y máquinas y no de la herramienta sola (un "acosador de IA" antropomorfizado fue interpretado por un actor humano en tres de las siete), y 15 de las 18 respuestas de final de unidad decían que componer había cambiado su comprensión de la ética de la IA. Los autores sostienen que los productos multimodales tanto *demuestran* como *comunican* la competencia crítica: artefactos productivos, [[reflection|reflexiones]] y discurso cívico pueden servir como evidencia de [[assessment|evaluación]] que las escalas de alfabetización solo de texto estructuralmente no captan.
+
+- **La producción multimodal eleva, y no reduce, la necesidad de juicio a nivel de lección.** [[istrate-multimodal-pedagogy-teaching-learning-assessment-2026|Istrate (2026)]] clasifica las herramientas de IA generativa para la enseñanza en sistemas de autoría inteligente, medios sintéticos, plataformas multimodales adaptativas y modelos de lenguaje multimodales grandes, y luego las juzga por su completitud pedagógica, solidez cognitiva y flexibilidad adaptativa. La Perspectiva sostiene que la evaluación es el área menos desarrollada y que la formación del profesorado debería tratar el diseño multimodal y la evaluación de la salida de la IA como una sola competencia.
 
 ### 2. Tutoría multimodal y la frontera de capacidad
 

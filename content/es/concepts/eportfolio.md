@@ -1,7 +1,7 @@
 ---
 title: Portafolio electrónico
 created: "2026-09-28T18:22:10-04:00"
-updated: "2026-12-17T04:24:11-05:00"
+updated: "2026-12-25T18:20:39-05:00"
 type: concept
 pedagogy: [student-engagement]
 technology: [generative-ai]
@@ -10,7 +10,7 @@ discipline: [language learning]
 level: [higher ed]
 confidence: high
 translation_of: concepts/eportfolio
-source_updated: "2026-12-15T07:57:47-05:00"
+source_updated: "2026-12-21T19:00:02-05:00"
 translation_note: "Esta es una traducción automática de la página en inglés y todavía no ha sido revisada por una persona hablante nativa."
 contributors: [editor]
 ai_assist:
@@ -46,6 +46,8 @@ connected_articles: [ni-lam-multiliteracies-ai-portfolio-2026, sutama-chatgpt-ep
 Los portafolios electrónicos son una forma de [[authentic-assessment|evaluación auténtica]] y de [[formative-assessment|evaluación formativa]]: reúnen el trabajo del estudiantado a lo largo del tiempo, a menudo con comentarios reflexivos, en un cuerpo de evidencia que puede evaluarse de forma holística. Su fortaleza es que sacan a la superficie el *proceso* de aprendizaje —borradores, revisiones, retroalimentación y [[reflection|autorreflexión]]—, que es justamente lo que la IA no puede fabricar con facilidad y lo que los evaluadores necesitan para valorar un aprendizaje genuino. Esto convierte a los portafolios en un candidato destacado para el rediseño de la evaluación en la era de la IA generativa.
 
 ## Los portafolios electrónicos en la era de la IA
+
+Un agente GPT configurado con una rúbrica puede seguir las clasificaciones del profesorado sobre el pensamiento complejo en los portafolios del estudiantado, aunque la concordancia varía según la habilidad. [[portuguez-castro-genai-supported-portfolio-assessment-complex-2026|Portuguez-Castro y Castillo-Martínez (2026)]] analizaron 120 portafolios electrónicos de 17 cohortes de una escuela de negocios de posgrado en Perú y compararon las valoraciones del profesorado y de la IA en un piloto de 12 portafolios. El agente usó criterios de la rúbrica eComplex operacionalizados mediante ingeniería de indicaciones y no calificación automatizada. La concordancia exacta fue más fuerte en el pensamiento crítico y sistémico y más débil en el pensamiento científico; el portafolio capturó el razonamiento reflexivo y ético con más plenitud que la comprobación de hipótesis. El piloto es pequeño y de un solo programa.
 
 La investigación muestra que los portafolios electrónicos son cada vez más centrales para la integración productiva de la IA y el rediseño de la evaluación.
 

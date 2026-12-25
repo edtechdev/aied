@@ -1,7 +1,7 @@
 ---
 title: "Sesgo de automatización"
 created: "2026-11-04T19:42:56-05:00"
-updated: "2026-12-19T12:36:06-05:00"
+updated: "2026-12-25T18:20:39-05:00"
 type: concept
 foundations: [cognitive-offloading, human-ai-collaboration, ai-literacy]
 pedagogy: [metacognition]
@@ -11,7 +11,7 @@ confidence: high
 connected_faqs: [reducing-over-reliance, verify-ai-output]
 contributors: [editor]
 translation_of: concepts/automation-bias
-source_updated: "2026-12-17T20:22:47-05:00"
+source_updated: "2026-12-22T09:10:35-05:00"
 translation_note: "Esta es una traducción automática de la página en inglés y todavía no ha sido revisada por una persona hablante nativa."
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1214
@@ -75,6 +75,7 @@ Hay tres conceptos vecinos fáciles de confundir con él, y la literatura los ma
 - La [[trust-calibration|calibración de la confianza]] es el estado de la dependencia de una persona en relación con la fiabilidad real del sistema. El sesgo de automatización es el error específico que habilita una mala calibración, y ambos se miden de forma distinta.
 - La [[cognitive-offloading|descarga cognitiva]] es delegar trabajo mental en una herramienta. La descarga puede ser sensata; el sesgo de automatización es lo que ocurre cuando la delegación escapa a la revisión.
 - El sesgo del lado del modelo es una propiedad del sistema. El sesgo de automatización es una propiedad de la interacción, y sigue estando disponible incluso cuando el modelo es perfectamente exacto.
+- **La sustitución de encuadre** ocurre antes de que exista cualquier recomendación: la interpretación de un modelo se convierte en el encuadre inicial del problema por parte de quien aprende. Estudiantes de medicina describieron adoptar un diagnóstico diferencial de un LLM en lugar del propio y luego presentarlo con confianza más allá de su comprensión ([[mason-framing-substitution-proxy-confidence-medical-2026|Mason et al., 2026]]).
 
 La disonancia que lo hace vívido es que el sesgo de automatización no necesita ningún error de la máquina. La [[geoscience-field-learning-genai-2026|revisión de IA generativa en ciencias de la Tierra]] aplicada al aprendizaje de campo construye tres mecanismos sobre el anclaje, el sesgo de confirmación y el sesgo de automatización —preestructuración atencional, anclaje interpretativo y transferencia de autoridad— y afirma sin rodeos que ninguno requiere que la salida sea falsa.
 

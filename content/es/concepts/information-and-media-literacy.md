@@ -1,7 +1,7 @@
 ---
 title: "Alfabetización informacional y mediática"
 created: "2026-11-05T05:20:00-05:00"
-updated: "2026-12-17T04:24:11-05:00"
+updated: "2026-12-25T18:20:39-05:00"
 type: concept
 foundations: [information-and-media-literacy, ai-literacy, critical-thinking]
 pedagogy: [critical-pedagogy]
@@ -37,7 +37,7 @@ ai_assist:
 connected_concepts: [ai-literacy, libraries, librarians, critical-thinking, critical-pedagogy, academic-integrity, trust-calibration, generative-ai, higher-ed, critical-ai-literacy]
 connected_articles: [cerioli-human-centered-ai-literacy-schools-2026, mirza-arif-ai-literacy-information-literacy-review-2026, jabeen-lux-ai-information-literacy-scientometric-2026, lund-ai-information-seeking-chatbots-libraries-2026, ai-assisted-seminar-learning-information-literacy-2026, clinton-lisell-open-pedagogy-ai-tools-2026, huang-genai-academic-information-resources-2026, dada-librarians-information-literacy-ai-nigeria-2026, offem-ai-information-literacy-library-users-2026, critical-media-literacy-education-2026, demir-akar-ai-media-literacy-children-2026, ai-literacies-young-adults-2025, salvi-conversational-persuasiveness-gpt4-2025, koraneekij-codecraft-computational-thinking-2026, ayres-critical-ai-literacies-media-literacy-2026, kreutz-media-repertoires-2026, macdougall-negotiating-ai-literacy-csu-2026, chen-technological-integration-professional-competency-development-2026, campillo-ferrer-perceptions-pre-service-teachers-early-2026]
 translation_of: "concepts/information-and-media-literacy"
-source_updated: "2026-12-15T10:02:30-05:00"
+source_updated: "2026-12-21T12:28:47-05:00"
 translation_note: "Esta es una traducción automática de la página en inglés y todavía no ha sido revisada por una persona hablante nativa."
 ---
 
@@ -76,9 +76,13 @@ La primera complicación es la fabricación a escala. Un modelo produce texto co
 
 La segunda es que la capa de búsqueda se colapsó en una capa de respuesta. Cuando la herramienta recupera, selecciona y escribe, el acto alfabetizado se traslada a juzgar la síntesis. Ese es el residuo que la evidencia señala una y otra vez: una [[edtech-platform|plataforma]] con bibliotecario integrado superó a la instrucción bibliotecaria convencional por 0,78 frente a 0,25 puntos en un instrumento basado en la ACRL, y las consultas que produjeron la ganancia estuvieron dominadas por preguntas de evaluación de fuentes ([[ai-assisted-seminar-learning-information-literacy-2026|Huang, 2026]]).
 
+La alfabetización mediática es también una vía propuesta del uso de IA a la destreza profesional. [[chen-technological-integration-professional-competency-development-2026|Chen y Chen (2026)]] encuestaron a 500 estudiantes de grado de cinco universidades chinas y modelaron cuatro constructos: uso de IA, implicación en el aprendizaje, alfabetización mediática y destrezas profesionales. El uso de IA se relacionó fuertemente con la implicación, la implicación con la alfabetización mediática y la alfabetización mediática con las destrezas profesionales; la cadena indirecta fue significativa mientras que la ruta directa del uso de IA a las destrezas no lo fue. La encuesta transversal no puede establecer la dirección.
+
 La tercera es la capacidad. En una encuesta a 412 bibliotecarios académicos de 38 instituciones nigerianas, la competencia autoevaluada era alta para la instrucción en bases de datos (M = 4,07) y la impartición de alfabetización informacional (M = 4,02), pero la competencia compuesta en IA era de 2,86, con los valores más débiles en el diseño de objetivos (M = 2,70) y la evaluación de resultados (M = 2,62) ([[dada-librarians-information-literacy-ai-nigeria-2026|Dada, 2026]]). A un campo mapeado en 1.669 publicaciones se le pide enseñar una competencia que sus [[teacher-role|instructores]] declaran no saber aún diseñar ([[jabeen-lux-ai-information-literacy-scientometric-2026|Jabeen y Lux, 2026]]).
 
 ## Cómo la IA complica la alfabetización mediática
+
+La preocupación por los deepfakes puede ser alta mientras la precisión de la identificación sigue siendo aprendible. [[campillo-ferrer-perceptions-pre-service-teachers-early-2026|Campillo-Ferrer y Miralles-Sánchez (2026)]] preguntaron a 133 docentes de primaria en formación inicial en España sobre deepfakes antes y después de un trimestre de curso. La preocupación ya era alta y se movió poco, mientras que la precisión en cuatro juicios de imágenes y vídeo subió pronunciadamente. El profesorado con más conocimiento previo, y quienes eran usuarios más ligeros, valoraron el riesgo con más seriedad. Los autores piden módulos de alfabetización mediática y en IA en la formación docente. Un diseño de un solo grupo sin control y solo cuatro ítems limita las afirmaciones causales.
 
 Las preguntas fundacionales de la alfabetización mediática suponían un creador con un propósito. Los deepfakes, la clonación de voz y los bots automatizados rompen ese supuesto de tres maneras: el artefacto puede no tener autor humano, la audiencia puede ser sintética y la intención puede ser la optimización para la implicación en lugar de la persuasión por parte de alguien.
 

@@ -1,7 +1,7 @@
 ---
 title: Resolución de problemas
 created: "2026-09-28T19:10:59-04:00"
-updated: "2026-12-17T04:24:11-05:00"
+updated: "2026-12-25T18:20:39-05:00"
 type: concept
 foundations: [critical-thinking]
 pedagogy: [cognitive-psychology, problem-solving]
@@ -10,7 +10,7 @@ confidence: medium
 connected_concepts: [critical-thinking, computational-thinking, collaborative-learning, problem-based-learning, inquiry-based-learning, creativity, scaffolding, self-regulated-learning, cognitive-psychology]
 connected_articles: [hao-human-ai-collaborative-problem-solving-cognition, ai-assisted-collaborative-learning-model-dbr, llm-critical-thinking-teamwork-review, adaptive-ai-scaffold-collaborative-problem-solving-2026, genai-assisted-problem-posing-physics-2026, genai-feedback-design-multisite-experiment, dai-chatbots-problem-posing-primary-2026, llm-computational-thinking-physics-2026, rule-integrated-llm-tutoring-primary-math-2026, rachatasumrit-example-problem-ratio-2026, das-genai-mechanical-engineering-problem-generation-2026, alave-pilots-problem-solving-qualitative-inquiry-2026]
 translation_of: concepts/problem-solving
-source_updated: "2026-12-15T07:57:47-05:00"
+source_updated: "2026-12-21T22:54:42-05:00"
 translation_note: "Esta es una traducción automática de la página en inglés y todavía no ha sido revisada por una persona hablante nativa."
 contributors: [editor]
 ai_assist:
@@ -54,6 +54,8 @@ ai_assist:
 - Si los errores de la IA se tratan como provocaciones para cuestionar y verificar, una limitación se convierte en una oportunidad de aprendizaje. ¿Ha aprendido alguna vez más de un error de la IA que de su respuesta correcta?
 
 ## Introducción
+
+El estudiantado de matemáticas aplicadas usó herramientas de IA generativa como complemento de velocidad y comodidad bajo la presión de los plazos, mientras describía también dependencia excesiva, comprensión superficial y motivación reducida. [[alave-pilots-problem-solving-qualitative-inquiry-2026|Alave y Bearneza (2026)]] entrevistaron, observaron y realizaron grupos focales con seis estudiantes de Licenciatura en Matemáticas Aplicadas de una universidad estatal filipina, organizando el análisis en torno al Modelo de Aceptación Tecnológica. Algunos dudaron de sus propias soluciones correctas después de que una herramienta de IA diera una respuesta distinta, un patrón consistente con el sesgo de automatización. La muestra es pequeña y cualitativa.
 
 La IA generativa ofrece un apoyo claro a la resolución de problemas. Las herramientas de [[llm|LLM]] ayudan al estudiantado a explorar soluciones alternativas, incorporar perspectivas interdisciplinares y simular escenarios auténticos del mundo real —como dilemas [[medical-education|clínicos]] y [[ethics|éticos]] o pruebas de prototipos en [[stem-education|STEM]]—, a la vez que ofrecen [[feedback|retroalimentación]] escalable y oportuna y desplazan la [[assessment|evaluación]] hacia una evaluación basada en escenarios y en competencias. En la [[ai-assisted-collaborative-learning-model-dbr|investigación basada en el diseño]], la IA posicionada como «[[pedagogical-agent|compañera de aprendizaje]] inteligente» dentro de tareas colaborativas estructuradas produjo [[learning-gains|ganancias]] sustanciales en el rendimiento en resolución de problemas, con un estudiantado que usaba cada vez más la IA para generar múltiples perspectivas en lugar de buscar respuestas únicas.
 

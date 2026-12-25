@@ -1,13 +1,13 @@
 ---
 title: Aprendizaje a lo largo de la vida
 created: "2026-09-22T12:00:00-04:00"
-updated: "2026-12-17T04:24:11-05:00"
+updated: "2026-12-25T18:20:39-05:00"
 type: concept
 pedagogy: [lifelong-learning, professional-training, scaffolding]
 technology: [adaptive-learning, generative-ai, intelligent-tutoring, llm, personalized-learning]
 level: [higher ed, k 12]
 confidence: medium
-source_updated: "2026-12-15T07:57:47-05:00"
+source_updated: "2026-12-20T17:16:11-05:00"
 translation_of: concepts/lifelong-learning
 translation_note: "Esta es una traducción automática de la página en inglés y todavía no ha sido revisada por una persona hablante nativa."
 contributors: [editor]
@@ -48,7 +48,11 @@ connected_articles: [ai-adult-learning-guidelines-dis2026, ai-guided-learning-au
 
 El aprendizaje a lo largo de la vida se refiere a la educación continua durante toda la vida: actualización y recualificación de competencias, [[educational-development|desarrollo profesional]] y aprendizaje informal más allá de los títulos formales. La IA ocupa un lugar cada vez más central en esto, tanto como herramienta que apoya a quienes aprenden siendo adultos como en calidad de fuerza que cambia las competencias que las personas adultas deben actualizar continuamente.
 
+[[rodriguez-lifelong-learning-driven-world-assistance-2026|Rodríguez, Chiappe y Sáez-Delgado (2026)]] añaden una revisión de alcance sobre cómo el propio campo enmarca ese trabajo a lo largo de la vida. Comparando artículos sobre aprendizaje a lo largo de la vida con artículos que vinculan la IA con el aprendizaje a lo largo de la vida, encuentran que los modelos regionales se conectan con perfiles de vulnerabilidad distintos, mientras que los artículos sobre IA rara vez fundamentan sus promesas en esas categorías; domina la personalización, con la analítica del aprendizaje y la evaluación automatizada apareciendo sin una base sólida de equidad. El desajuste convierte la revisión en una comprobación de si el aprendizaje a lo largo de la vida apoyado por IA se está diseñando para el estudiantado que el campo identifica.
+
 Si las personas adultas conservan lo que aprenden es la pregunta de la [[deskilling|pérdida de habilidades]] planteada a lo largo de una carrera.
+
+[[paul-mediated-intergenerational-skill-transfer-enhancing-2026|Paul et al. (2026)]] extienden esa imagen del ciclo vital a las personas adultas mayores como mentores. En entrevistas con 14 participantes de 60 a 75 años en ciudades metropolitanas de la India, la disposición a mentorizar a estudiantes más jóvenes era generalizada, mientras que cierta vacilación sobre el uso digital sostenido reflejaba limitaciones de salud y energía y no solo de alfabetización. El centro mediado por IA propuesto no se probó con estudiantes más jóvenes, así que la aportación es un breve de diseño del lado del mentor para el aprendizaje intergeneracional y no una prueba de transferencia de destrezas.
 
 ## Cómo aparece el aprendizaje a lo largo de la vida en la investigación
 

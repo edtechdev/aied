@@ -1,7 +1,7 @@
 ---
 title: Taxonomía de Bloom
 created: "2026-11-23T14:15:00-05:00"
-updated: "2026-12-17T04:24:11-05:00"
+updated: "2026-12-25T18:20:39-05:00"
 type: concept
 research_method: [literature review]
 confidence: high
@@ -11,7 +11,7 @@ assessment: [assessment, automated-question-generation, automated-assessment, ed
 technology: [generative-ai, llm, machine-learning, educational-nlp]
 methods: [quantitative-research, qualitative-research]
 translation_of: concepts/bloom-taxonomy
-source_updated: "2026-12-15T07:57:47-05:00"
+source_updated: "2026-12-24T09:19:38-05:00"
 translation_note: "Esta es una traducción automática de la página en inglés y todavía no ha sido revisada por una persona hablante nativa."
 contributors: [editor]
 ai_assist:
@@ -72,6 +72,8 @@ El trabajo de diseño ha producido el argumento de mayor consecuencia de la era 
 
 Una línea paralela mide la cuestión del diseño directamente. Un marco alineado con Bloom para [[llm|LLM]] trata el «control educativo» como la capacidad de preservar la intención instruccional de una tarea mientras desplaza su demanda cognitiva hacia niveles superiores, una métrica sobre si la asistencia andamia o cortocircuita ([[bloom-aligned-educational-control-llms|Control educativo alineado con Bloom, 2026]]). Otros usan los niveles de forma analítica: un estudio exploratorio de estudiantes que trabajaban con LLM durante una tarea de escritura de ciencias de datos basada en la [[inquiry-based-learning|indagación]] identificó catorce patrones de interacción distribuidos en distintos niveles cognitivos ([[luo-ibl-patterns-llm-bloom-2026|Luo et al., 2026]]), y una evaluación de seis modelos encontró que los sistemas generan bien ítems de recuerdo de hechos y mal los de orden superior ([[llm-educational-question-cognitive-depth|Wang et al., 2026]]).
 
+
+Una orientación explícita de Bloom en un prompt desplaza mediblemente los ítems generados hacia arriba. En 150 conjuntos de preguntas generados por IA, [[hamzah-reusable-skill-files-assessment-generation-2026|Hamzah y Hamzah (2026)]] encontraron que una orientación detallada elevaba la alineación juzgada de unos tres de seis niveles a casi seis y superaba a la orientación vaga, aunque los archivos Skill almacenados coincidieron con los prompts pegados solo cuando se disparaban.
 ## Implicaciones para la práctica
 
 - **Docentes.** Etiquete una tarea por lo que el estudiantado debe hacer y compruebe después la etiqueta contra cómo lo hace en realidad. Ambas cosas coinciden menos de lo que sugiere el vocabulario.

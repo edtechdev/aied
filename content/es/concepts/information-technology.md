@@ -1,7 +1,7 @@
 ---
 title: "Educación en tecnología de la información"
 created: "2026-09-28T18:23:55-04:00"
-updated: "2026-12-17T04:24:11-05:00"
+updated: "2026-12-25T18:20:39-05:00"
 type: concept
 foundations: [ai-literacy, cognitive-offloading]
 ethics: [equity-in-ai-education]
@@ -15,7 +15,7 @@ assessment: [academic-integrity]
 connected_concepts: [cs-education, stem-education, business-education, vocational-education, higher-ed, professional-training, ai-literacy, academic-integrity, governance, cognitive-offloading, equity-in-ai-education]
 connected_articles: [ai-gamification-security-education-2026, atif-dickson-deane-scaffold-shortcut-genai-srl-2026, genai-expertise-pathways-sysadmin, institutional-ai-policy-health-informatics-2026, lee-learner-question-types-ai-education-2026, student-mental-models-genai, student-regulatory-awareness-genai, bach-ai-flipped-learning-programming-2026]
 translation_of: concepts/information-technology
-source_updated: "2026-12-15T07:57:47-05:00"
+source_updated: "2026-12-20T04:20:18-05:00"
 translation_note: "Esta es una traducción automática de la página en inglés y todavía no ha sido revisada por una persona hablante nativa."
 contributors: [editor]
 ai_assist:
@@ -58,6 +58,7 @@ Lo que es distintivo de la IA en este campo es que la misma tecnología es a la 
 - **[[game-based-learning|Formación gamificada]] en ciberseguridad.** Li y sus colegas construyeron varios juegos breves y aptos para móvil que abarcan desde la seguridad de contraseñas hasta el reconocimiento de estafas por texto y teléfono, combinando diseños basados en cuestionarios, en narrativa y en [[simulation|simulación]] con formatos interactivos como los minijuegos de TikTok, motivados por la baja implicación y la eficacia limitada de la formación convencional en vídeo ([[ai-gamification-security-education-2026|Li et al., 2026]]). Su evaluación de dos niveles con 59 estudiantes universitarios (9 expertos técnicos y 50 usuarios generales) informa de potencial para mejorar la implicación y la atención a la ciberseguridad, más que de [[learning-gains|ganancias de aprendizaje]] demostradas.
 - **La IA generativa como andamiaje o atajo en el [[self-regulated-learning|aprendizaje autorregulado]].** Un estudio de [[mixed-methods-research|métodos mixtos]] con 267 estudiantes de [[graduate-education|posgrado]] de TI en Australia distingue la [[cognitive-offloading|descarga cognitiva]] andamiada ([[learners|quien aprende]] clarifica metas, genera ideas, obtiene [[feedback|retroalimentación]] que después critica y adapta, de modo que la [[agency|agencia]] permanece en él) de la descarga sustitutiva (resultados aceptados con una verificación mínima, con el control desplazándose hacia la herramienta) ([[atif-dickson-deane-scaffold-shortcut-genai-srl-2026|Atif and Dickson-Deane, 2026]]). La confianza dio forma a la orientación: el estudiantado con más confianza ejercía autonomía al fijar metas y monitorear, mientras que sus pares con menos confianza leían la IA generativa como un atajo o como [[academic-integrity|falta de integridad académica]]. La cohorte era diferenciada, no homogéneamente alfabetizada en IA; los autores recomiendan exigir al estudiantado justificar o adaptar los resultados de la IA como una decisión explícita de [[learning-design|diseño del aprendizaje]].
 - **Trayectorias de pericia comprimidas en la práctica profesional.** Catorce entrevistas semiestructuradas con profesionales de TI encontraron que la IA generativa actuaba a la vez como tutor tipo mentor y como herramienta que acorta la escalera en la resolución de problemas, el scripting y la verificación de sistemas ([[genai-expertise-pathways-sysadmin|Assal and Matrawy, 2026]]). El rendimiento acelerado en dominios desconocidos reduce la exposición a los ciclos de construir-fallar-depurar que históricamente construían pericia; la velocidad asistida por IA también reajusta las expectativas del equipo y las propias, lo que produce una cultura de dos velocidades y culpa por la productividad. El estudio traslada al aula preocupaciones sobre el coste [[metacognition|metacognitivo]] y [[deskilling|el deterioro de habilidades]] hacia la [[professional-training|formación profesional]] y el aprendizaje en el lugar de trabajo.
+- Una prueba de ese requisito de justificación supervisada por el docente llegó en un curso de Programming Techniques de 15 semanas: 120 estudiantes de grado de TI que usaban ChatGPT, Quizizz AI, Copilot y Gemini en la preparación, la práctica y la revisión superaron a una clase invertida tradicional intacta en un postest calificado con rúbrica, 7,68 frente a 5,98 (d = 0,93). La autonomía, el aprendizaje reflexivo y la competencia digital autodeclarados subieron con ello, aunque los autores leen esas ganancias como percepciones ligadas a la condición y no como competencia demostrada ([[bach-ai-flipped-learning-programming-2026|Bach y Le, 2026]]).
 
 ## La evaluación y el lado de quien aprende en el uso de IA en TI
 

@@ -1,7 +1,7 @@
 ---
 title: "¿Puedo usar la IA para calificar el trabajo de los estudiantes de forma justa y fiable?"
 created: "2026-10-30T16:00:00-04:00"
-updated: "2026-12-19T12:36:06-05:00"
+updated: "2026-12-25T18:20:39-05:00"
 type: faq
 connected_faqs: [redesign-assessment-ai-era, ai-feedback-at-scale, should-we-use-ai-detectors, checking-whether-educational-ai-works, ai-bias-fairness-education]
 connected_videos: [demystifying-ai-grading]
@@ -14,7 +14,7 @@ methods: [quantitative-research, mixed-methods-research]
 research_method: [experiment, case study]
 audience: [instructors, assessment designers, assessment professionals, administrators]
 level: [higher ed]
-source_updated: "2026-12-18T11:04:00-05:00"
+source_updated: "2026-12-22T08:30:00-05:00"
 translation_of: faqs/ai-grading-fairness-reliability
 translation_note: "Esta es una traducción automática de la página en inglés y todavía no ha sido revisada por una persona hablante nativa."
 contributors: [editor]
@@ -82,6 +82,8 @@ Cuántas bandas use fija el techo antes de que lo haga cualquier prompt. [[kaint
 Sus propias notas son una referencia imperfecta. Los docentes discrepan entre sí, y su puntuación anterior en un ensayo similar es un juicio, no una verdad de referencia. La concordancia con un evaluador establece consistencia con ese evaluador, lo que no es lo mismo que equidad. Donde las consecuencias lo justifiquen, use un segundo evaluador cualificado para arbitrar los casos difíciles, y trate un desacuerdo entre la IA y un evaluador humano como un motivo para releer el trabajo y no como un veredicto sobre qué parte tiene razón.
 
 Consistencia y buen juicio divergen. Un modelo puede devolver puntuaciones casi idénticas en una nueva ejecución mientras aplica mal sus criterios, porque la repetibilidad mide estabilidad, no validez. Las colas de OpRaise muestran el patrón: el sistema era estable y estaba equivocado en los ensayos que más importaban.
+
+Dos estudios recientes concretan esta separación. En un diseño de test-retest, ChatGPT puntuó 192 ensayos con una rúbrica analítica y los volvió a puntuar tres semanas después. Sus propias puntuaciones ponderadas y continuas fueron estables, con la consecución de la tarea y la organización como criterios más estables y la mecánica y la corrección gramatical como menos estables; la concordancia exacta con docentes experimentados fue solo leve a moderada, en su mayoría dentro de una banda, y el modelo puntuó por debajo de los docentes en todos los criterios ([[alamir-consistent-algorithm-examining-intra-inter-2026|AlAmir (2026)]]). Un segundo estudio con 192 ensayos sintéticos no encontró un sesgo consistente de primacía o recencia en las puntuaciones totales, aunque los ensayos más largos puntuaron más alto en varias versiones ([[celik-lost-middle-examining-scoring-reliability-2026|Çelik (2026)]]). Una puntuación estable puede seguir siendo sesgada o mal calibrada, y una ausencia plausible de un sesgo no exime de los demás.
 
 ## Valide el procedimiento antes de que toque una nota
 

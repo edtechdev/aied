@@ -1,7 +1,7 @@
 ---
 title: Teoría de respuesta al ítem
 created: "2026-09-28T19:10:33-04:00"
-updated: "2026-12-17T04:24:11-05:00"
+updated: "2026-12-25T18:20:39-05:00"
 type: concept
 technology: [knowledge-tracing, student-modeling]
 assessment: [assessment-validity, educational-measurement, psychometrically-aware-ai]
@@ -9,7 +9,7 @@ confidence: medium
 connected_concepts: [educational-measurement, assessment-validity, knowledge-tracing, student-modeling, psychometrically-aware-ai, adaptive-learning, automated-assessment, intelligent-tutoring]
 connected_articles: [unified-irt-framework-question-tutoring-dialogue-2026, explaining-question-difficulty-natural-language-2026, item-writing-flaws-irt-difficulty-2026, causal-modeling-competency-assessment-2026, assessment-latent-structure-human-llm-2026, assessing-quality-ai-generated-exams-field-2025, jin-glat-genai-literacy-assessment, llm-item-difficulty-prediction, llm-psychometric-calibration-cdp, llm-difficulty-calibration-programming-exams-2026, multimodal-item-parameter-estimation-2026, huang-interpretable-knowledge-tracing-2026, irt-human-genai-mcq-responses, razavi-powers-item-difficulty-llm-2026, cvengros-grading-handwritten-chemistry-ai-2026, process-grounded-language-cognitive-diagnosis-2026, bayesian-consensus-irt-item-banks-2026, assessing-teachers-ai-literacy-measurement-tools-2026, studentbench-ai-human-tutoring-gre-2026, llm-benchmark-secondary-science-topics-2026, dunn-measurement-meets-machine-learning-interpretability-2026]
 translation_of: concepts/item-response-theory
-source_updated: "2026-12-16T03:20:22-05:00"
+source_updated: "2026-12-21T14:29:12-05:00"
 translation_note: "Esta es una traducción automática de la página en inglés y todavía no ha sido revisada por una persona hablante nativa."
 contributors: [editor]
 ai_assist:
@@ -49,6 +49,8 @@ ai_assist:
 La TRT trata la habilidad (θ) y los parámetros de los ítems (dificultad, discriminación y, a veces, adivinación) como algo estimado conjuntamente a partir de los patrones de respuesta, en lugar de tratar la puntuación bruta como la medida. Esto permite comparar a quienes aprenden en una escala común, seleccionar ítems de forma adaptativa y estimar la precisión por persona en lugar de globalmente.
 
 ## Cómo aparece la TRT en la investigación
+
+El modelado de la dificultad de los ítems se enfrenta a una disyuntiva entre la interpretabilidad del constructo y la escala automatizada. [[dunn-measurement-meets-machine-learning-interpretability-2026|Dunn et al. (2026)]] comparan modelos de TRT y de Rasch, TRT explicativa, predicción basada en NLP y modelos híbridos de aprendizaje automático y TRT según dos criterios: hasta qué punto los parámetros se vinculan al constructo y hasta qué punto la dificultad puede automatizarse. La medición tradicional apoya la validez pero necesita grandes muestras de pretest; los modelos basados en texto escalan mejor pero explican menos, y los híbridos se sitúan entre ambos. La revisión es conceptual y no informa de datos nuevos.
 
 - **Dificultad predicha por IA:** la [[llm-item-difficulty-prediction|predicción de la dificultad de los ítems con LLM]] usa modelos de lenguaje para estimar la dificultad de los ítems, lo que debe validarse contra parámetros de TRT ajustados empíricamente.
 - **Calibración psicométrica:** la [[llm-psychometric-calibration-cdp|calibración psicométrica con LLM]] alinea la evaluación basada en modelos con la medición basada en la TRT, de modo que las respuestas generadas por IA preserven las propiedades de medición.

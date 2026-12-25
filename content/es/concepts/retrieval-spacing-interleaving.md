@@ -1,7 +1,7 @@
 ---
 title: "Recuperación, espaciado e intercalado"
 created: "2026-09-28T20:10:03-04:00"
-updated: "2026-12-17T04:24:11-05:00"
+updated: "2026-12-25T18:20:39-05:00"
 type: concept
 pedagogy: [desirable-difficulties, metacognition, self-regulated-learning, mastery-learning, prior-knowledge, transfer-of-learning]
 foundations: [cognitive-offloading]
@@ -12,7 +12,7 @@ audience: [instructors, learners, instructional designers]
 page_kind: [synthesis]
 confidence: high
 translation_of: concepts/retrieval-spacing-interleaving
-source_updated: "2026-12-15T17:05:00-05:00"
+source_updated: "2026-12-20T17:09:15-05:00"
 translation_note: "Esta es una traducción automática de la página en inglés y todavía no ha sido revisada por una persona hablante nativa."
 contributors: [editor]
 ai_assist:
@@ -76,6 +76,8 @@ Dos hallazgos más afinan qué hace bien el espaciado y qué no. [[schuetze-know
 ### Lo que la evidencia todavía no muestra
 
 Ninguno de los dos sistemas aplicados ha producido evidencia de retención propia: el artículo de Memdora informa de una retención mejorada respecto a las herramientas tradicionales de repetición espaciada, pero no describe ningún estudio de resultados con intervalos diferidos detrás de esa afirmación, y el compañero de clase bilingüe —que genera tarjetas automáticamente para eliminar el coste de autoría que bloquea la práctica de recuperación y espaciado basada en evidencia, a la vez que simplifica la programación a una valoración binaria de «lo sé / sigo aprendiendo» en lugar de los algoritmos graduados SM-2 y FSRS— declara sin rodeos que **no se ha realizado ningún estudio de resultados de aprendizaje**, solo un protocolo preregistrado. La maquinaria de programación está mejor evidenciada que el aprendizaje que debe producir.
+
+[[karrar-automating-language-input-investigating-effect-2026|Karrar et al. (2026)]] ponen a prueba directamente esa afirmación sobre la generación en un cuasiexperimento de seis semanas con 60 estudiantes de grado de inglés como lengua extranjera en Libia. El estudiantado que practicó con tarjetas de oraciones contextuales generadas por IA en Anki mejoró más en una prueba analítica de expresión oral que un grupo de control que recibió listas de vocabulario, con la ventaja atribuida al input contextualizado más la recuperación espaciada. El estudio es pequeño, agrupa la generación con el espaciado y la recuperación a nivel de oración, e informa de tamaños del efecto inconsistentes, pero desplaza la evidencia del reconocimiento de vocabulario hacia el uso productivo de oraciones.
 
 ## El intercalado
 

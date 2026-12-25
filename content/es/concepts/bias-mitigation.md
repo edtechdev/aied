@@ -2,7 +2,7 @@
 connected_resources: [writing-rhetoric-studies-in-the-loop]
 title: Mitigación de sesgos
 created: "2026-09-28T19:11:29-04:00"
-updated: "2026-12-17T04:24:11-05:00"
+updated: "2026-12-25T18:20:39-05:00"
 type: concept
 foundations: [ai-literacy, teacher-role]
 technology: [generative-ai, llm]
@@ -14,7 +14,7 @@ connected_faqs: [ai-bias-fairness-education]
 connected_concepts: [differential-effects-across-learner-groups, automation-bias, explainable-ai, guardrails, equity-in-ai-education, ethics, ai-ed-evaluation, automated-assessment, automated-essay-scoring, educational-measurement, knowledge-tracing, llm, generative-ai, privacy, human-in-the-loop-ai, trust, cognitive-offloading, ai-literacy, student-experience, ai-education, recommender-systems-and-learning-paths]
 connected_articles: [face-value-how-avatar-identity-shapes-epistemic-trust-in-ai-mediated-learning, nspa-neuro-symbolic-pedagogical-alignment-2026, ai-scoring-language-bias-physics, gender-bias-transfer-llm-writing, paternalistic-filter-llm-history-education, fair-explainable-edu-recommendations, temporal-smoothness-debiased-kt, ground-truth-reliability-aied, data-annotations-pedagogical-hints, antiskillbench-persona-skills-privacy-2026, genai-minoritized-knowledges-disability, marked-pedagogies-linguistic-bias-writing-feedback, lopez-pernas-llm-appropriate-student-support-2026, bias-representation-text-to-image-education-2026, agarwal-ethical-values-norms-aied-2026, nlp-student-evaluation-teaching-scoping-review-2026, genai-social-bias-software-engineering-education-2026, fairness-theatre-early-warning-systems-2026, hooshyar-responsible-trustworthy-educational-data-mining-2026, villegas-ch-algorithmic-bias-reweighting-2026, akinwumi-fairness-ai-tutoring-multilingual-2026, choi-beyond-biased-not-2026, albuquerque-learning-analytics-uncover-ethnic-bias-2026]
 translation_of: concepts/bias-mitigation
-source_updated: "2026-12-15T20:30:00-05:00"
+source_updated: "2026-12-21T17:05:07-05:00"
 translation_note: "Esta es una traducción automática de la página en inglés y todavía no ha sido revisada por una persona hablante nativa."
 contributors: [editor]
 ai_assist:
@@ -59,6 +59,8 @@ La equidad es la dimensión menos examinada en la literatura que compara la cali
 
 ## Fuentes de sesgo
 
+Los clasificadores de aprendizaje automático pueden señalar sesgo étnico en materiales de aprendizaje basados en texto, pero solo como ayuda de criba previa. [[albuquerque-learning-analytics-uncover-ethnic-bias-2026|Albuquerque et al. (2026)]] reutilizaron 345 extractos de recursos educativos abiertos valorados por sesgo por 193 estudiantes de educación superior en el Reino Unido y Estados Unidos, construyeron características lingüísticas, psicolingüísticas y contextuales y compararon clasificadores. El etiquetado de ciencias sociales, los materiales de tipo actividad, la proporción de verbos y un marcador de agresividad correlacionaron con las puntuaciones de sesgo; las máquinas de vectores de soporte y los bosques aleatorios lideraron la métrica principal, y naive Bayes alcanzó la mayor precisión. Los 345 extractos provienen solo de EE. UU. y el Reino Unido, la etiqueta binaria pierde grados de sesgo, y 69 ítems reservados hacen provisionales las ordenaciones.
+
 La investigación documenta sesgos que entran en múltiples puntos de la canalización:
 
 - **Sesgo lingüístico y de calificación:** la [[ai-scoring-language-bias-physics|calificación de física basada en IA]] subestima sistemáticamente la comprensión conceptual del estudiantado cuyas explicaciones escritas tienen una calidad lingüística más baja: la IA califica el lenguaje, no la comprensión, penalizando a quienes escriben en una lengua no nativa o con menos fluidez. Es un fallo directo de validez y de equidad en la [[automated-assessment|calificación automatizada]].
@@ -91,8 +93,11 @@ La investigación ilustra varias estrategias complementarias:
 - **La medición de la equidad está en gran medida ausente donde el análisis escala.** Una revisión de alcance PRISMA-ScR de 421 estudios que aplican PLN a la evaluación del estudiantado sobre la [[teacher-role|docencia]] encontró una métrica de equidad formal en solo 8 estudios (1,9%) y riesgo de uso institucional en 18, mientras que las limitaciones del estudio aparecían en el 70,5% y las protecciones de privacidad en el 42,3%; los autores leen la coexistencia como que la adopción de [[llm|LLM]] amplió el repertorio técnico sin ganancias proporcionales en validación ni en reporte de uso responsable ([[nlp-student-evaluation-teaching-scoping-review-2026|Eicher y da Silva (2026)]]).
 - **El tamaño del grupo no es un indicador de desventaja:** dos de seis métodos de equidad post hoc dirigieron correcciones a grupos ya aventajados porque usaban el tamaño del grupo para definir la desventaja; reasignar la desventaja por la disparidad observada redirigió un método pero dejó al otro volteando cero predicciones — un límite a lo que puede reclamar la mitigación post hoc ([[fairness-theatre-early-warning-systems-2026|McConvey et al. (2026)]]).
 - La neutralidad del prompt no elimina el estereotipo en la generación de imágenes: lo reubica. En un seminario de [[graduate-education|posgrado]] sobre medios donde el estudiantado escribió prompts sin género, una petición genérica de un profesor impartiendo una clase devolvió profesores hombres blancos con traje en tres ejecuciones, y las mujeres aparecieron solo en la cuarta y la quinta. La categoría vacía se llenó desde la distribución de entrenamiento y no desde el enunciado. Nombrar el tema cambió la imagen: añadir «sobre feminismo» sustituyó a la académica por un cartel de consignas. El prompting neutro funciona como diagnóstico del [[generative-ai|prior del modelo]], no como solución para él ([[hu-gender-bias-ai-media-literacy-postgraduate-2026|Hu, 2026]]).
+- **Los grupos pequeños hacen inestables las estimaciones de sesgo.** [[choi-beyond-biased-not-2026|Choi et al. (2026)]] usaron simulaciones y un modelo de abandono para mostrar que el error de muestreo puede hacer que el mismo clasificador parezca sesgado contra cualquiera de los grupos cuando el subgrupo es pequeño. Su remedio es procedimental: informar intervalos de confianza de métodos bootstrap o de Newcombe, usar al menos dos métricas y describir la magnitud del sesgo en lugar de un veredicto binario.
 
 [[villegas-ch-algorithmic-bias-reweighting-2026|Villegas-Ch et al. (2026)]] compararon la reponderación con el desesgado adversarial en dos conjuntos de datos de predicción y encontraron que ninguno predominaba: el entrenamiento adversarial elevó la exactitud en ASSISTments al tiempo que ampliaba dos medidas de disparidad, y el patrón se invirtió en OULAD.
+
+[[akinwumi-fairness-ai-tutoring-multilingual-2026|Akinwumi y Qian (2026)]] añaden un caso de auditoría de equidad en el que el modelo generativo no era la principal fuente de diferencia entre subgrupos. Al comparar retroalimentación ortográfica generada por GPT con retroalimentación simulada basada en reglas para estudiantes multilingües, encontraron que las brechas de legibilidad ligadas a la L1 del análisis preliminar desaparecían una vez generadas las salidas faltantes del modelo, mientras las plantillas deterministas portaban las diferencias significativas entre subgrupos. Su cautela es metodológica: auditar solo el componente generado puede perder las reglas y plantillas que moldean quién recibe qué retroalimentación.
 
 ## La mitigación a lo largo de la canalización de la IA
 

@@ -1,7 +1,7 @@
 ---
 title: Ética
 created: "2026-09-25T03:54:01-04:00"
-updated: "2026-12-17T11:55:55-05:00"
+updated: "2026-12-25T18:20:39-05:00"
 connected_faqs: [equity-ethics-pedagogical-safety-research, institutional-ai-policy]
 type: concept
 foundations: [ai-literacy]
@@ -48,7 +48,7 @@ ai_assist:
     date: "2026-12-12"
     agent: hermes-agent
 translation_of: concepts/ethics
-source_updated: "2026-12-17T08:05:15-05:00"
+source_updated: "2026-12-21T17:05:07-05:00"
 translation_note: "Esta es una traducción automática de la página en inglés y todavía no ha sido revisada por una persona hablante nativa."
 contributors: [editor]
 ---
@@ -75,6 +75,8 @@ La ética es la columna vertebral normativa de la IA en la educación: cada herr
 
 - **La ética como algo productivo, y no solo restrictivo.** [[learning-analytics-genai-learning-design|Rienties, Divjak y Law (2026)]] concluyen que la idoneidad ética y la confiabilidad son constitutivas de la calidad educativa: la idoneidad ética predice el equilibrio técnico-artístico en el trabajo creativo, de modo que la ética es una variable de diseño y no una etapa final de cumplimiento.
 
+La conciencia ética entre quienes investigan sobre lenguas se puede medir, pero el constructo puede no separar la privacidad de la responsabilidad. [[demir-construction-validation-ethics-scale-language-2026|Demir y Aydın (2026)]] desarrollaron el AI-EARS con seis muestras independientes de investigadores del lenguaje, usando entrevistas, revisión experta, análisis factorial exploratorio y análisis factorial confirmatorio. El análisis exploratorio apoyó dos dimensiones, conciencia ética y responsabilidad más privacidad y consentimiento, pero la privacidad no sobrevivió a la confirmación, dejando cinco ítems en un factor con una consistencia interna fuerte. Las correlaciones con una medida de integridad académica y una nueva prueba a corto intervalo apoyaron la escala. Todos los datos fueron autoinformados por investigadores del lenguaje.
+
 - **Justicia y sesgo:** la investigación sobre la [[bias-mitigation|mitigación de sesgos]] y la [[equity-in-ai-education|equidad en la IA educativa]] aborda si los sistemas de IA tratan con justicia a todo el estudiantado. Los estudios sobre el [[ai-scoring-language-bias-physics|sesgo lingüístico]] y la [[bias-mitigation|mitigación de sesgos]] documentan desigualdades del mundo real, y la [[marked-pedagogies-linguistic-bias-writing-feedback|investigación sobre la retroalimentación en la escritura]] muestra que personalizar la [[ai-feedback-quality|retroalimentación con IA]] con atributos del estudiantado puede convertirse en sí mismo en un vector de sesgo.
 - **Privacidad y consentimiento:** la investigación sobre la [[privacy|privacidad]] examina la recogida de datos, la vigilancia del estudiantado y el desequilibrio de poder entre las instituciones y quien aprende, una restricción que se agudiza a medida que la analítica se vuelve más granular y más impulsada por la IA.
 - **Autonomía y agencia:** la investigación sobre la [[cognitive-offloading|dependencia excesiva]] y la [[cognitive-offloading|descarga cognitiva]] plantea preguntas éticas sobre si el uso de la IA disminuye la [[agency|agencia de quien aprende]], y el campo enmarca la protección del desarrollo cognitivo y epistémico de quien aprende como una obligación ética en sí misma.
@@ -82,6 +84,8 @@ La ética es la columna vertebral normativa de la IA en la educación: cada herr
 - **Sostenibilidad e impacto ambiental:** la IA en la educación conlleva una huella material (el coste en carbono y agua de los [[llm-environmental-impact-student-usage-2026|grandes modelos de lenguaje]] es significativo dada la alta adopción entre el estudiantado universitario) y una responsabilidad más amplia de diseño sostenible y no extractivo. Esto es una dimensión ética y no solo una preocupación técnica o de coste: [[daniel-ai-sustainability-scoping-review-2026|Daniel et al. (2026)]] distinguen la *IA para la sostenibilidad* (usar la IA para impulsar resultados ambientales y sociales) de la *IA sostenible* (reducir la huella de la propia IA, incluido el despliegue energéticamente eficiente y [[open-source|en las instalaciones]]), y [[alsuhaymi-sustainable-education-ai-digitalization-2026|Alsuhami y Atallah]] sostienen que la IA solo apoya una educación sostenible cuando la adopción se subordina a valores educativos explícitos y no a la tecnologización y la mercantilización. El [[raffaghelli-situated-ai-ethics-2026|trabajo sobre ética situada]] también pone en primer plano los costes ambientales y la marginación del conocimiento del [[global-south|Sur global]] como preocupaciones éticas centrales. Véase [[sustainability|sostenibilidad]].
 
 ## Cómo razonan de verdad los actores sobre la ética de la IA
+
+El profesorado de educación superior nombra dilemas éticos que no reconoce como éticos. [[oliveira-higher-education-teachers-perspectives-ethical-2026|Oliveira et al. (2026)]] estudiaron un politécnico portugués, combinando un cuestionario de 119 profesores con análisis de contenido de respuestas abiertas. El uso era rutinario para resumir, materiales didácticos y búsqueda; las preocupaciones incluían autoría, privacidad, desinformación y ausencia de regulación. La mayoría declaró no haber enfrentado nunca un dilema ético mientras describía tales situaciones con sus propias palabras, lo que los autores leen como tensión sin vocabulario moral. La formación docente fue el remedio más demandado, y el caso pequeño de una sola institución limita la generalización.
 
 El uso ético de la IA no es solo una cuestión de principios, sino de cómo las personas implicadas los interpretan y los aplican, y la investigación revela diferencias sistemáticas entre grupos.
 
@@ -96,6 +100,7 @@ El uso ético de la IA no es solo una cuestión de principios, sino de cómo las
 - **Una estructura multidimensional compartida.** Los seis temas de [[bilgic-sever-ethical-dimensions-ai-higher-ed-2026|Bilgiç y Sever]], que abarcan la ética de los datos, la ética de los algoritmos y la ética pedagógica, forman una cadena causal interconectada que va de los principios fundamentales (transparencia, rendición de cuentas, justicia, autonomía) a los resultados conductuales, lo que subraya que el uso responsable de la IA depende tanto de hojas de ruta institucionales claras como de la conciencia individual.
 - **La prominencia ética crece con el nivel educativo.** [[licardo-students-ethical-challenges-genai-2026|Licardo y Šindić (2026)]] encuestaron a 1.299 estudiantes eslovenos de primaria, secundaria y educación superior y encontraron que la importancia percibida de los desafíos éticos de la IA generativa aumentaba de forma monótona con el nivel. El conocimiento autodeclarado de IA y la familiaridad no añadieron nada detectable, así que el eje del nivel, y no el [[prior-knowledge|conocimiento previo]], organizaba la preocupación ética.
 - Las preguntas éticas crecieron con la confianza en lugar de bloquearla, ya que la autoría y la rendición de cuentas se volvieron más acuciantes para el profesorado en formación que había llegado a depender del modelo. El estudio lee esa incomodidad como un juicio ético en desarrollo, de modo que la creciente incertidumbre sobre quién diseñó qué marca una etapa de la asociación y no una resistencia a la adopción ([[chimwayange-teacher-genai-partnership-design-technology-2026|Chimwayange, 2026]]).
+- **El profesorado distingue entre dilemas concretos.** Una encuesta a 388 docentes universitarios eslovacos encontró que se preferían alternativas más seguras en 31 dilemas, con diferencias significativas dentro de cada dominio académico ([[chinoracky-ethical-genai-university-educators-slovakia-2026|Chinoracky et al., 2026]]).
 
 ## De los principios a la gobernanza institucional
 

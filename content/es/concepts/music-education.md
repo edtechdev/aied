@@ -1,7 +1,7 @@
 ---
 title: Educación musical
 created: "2026-11-17T15:00:00-05:00"
-updated: "2026-12-19T12:36:06-05:00"
+updated: "2026-12-25T18:20:39-05:00"
 type: concept
 pedagogy: [creativity, embodied-learning, self-regulated-learning]
 technology: [generative-ai, multimodal]
@@ -31,7 +31,7 @@ ai_assist:
 connected_concepts: [arts-and-media-education, creativity, embodied-learning, assessment-validity, ai-feedback-quality, inclusive-learning, self-regulated-learning]
 connected_articles: [ai-feedback-violin-intonation-2026, ai-vocal-pedagogy-2026, chatgpt-music-education-junior-high-2026, chen-exploring-mediating-role-attitude-use-2026, embodied-string-learning-blindness-low-vision-musicians, gpt4o-mini-music-analysis-scoring, hao-ai-piano-practice-feedback-rct-2026, kong-genai-collaborative-music-composition-2026, lee-ai-music-quiz-disciplinary-thinking-2026, li-genai-music-lesson-planning-tpack-2026, middle-school-genai-steam-interactions-2026, musical-education-ai-digital-transformation-2026, zhang-tang-ai-music-classroom-engagement-longitudinal-2026, zhu-adaptive-teaching-assistance-genai-big-data-2026]
 translation_of: concepts/music-education
-source_updated: "2026-12-18T04:12:50-05:00"
+source_updated: "2026-12-24T09:19:38-05:00"
 translation_note: "Esta es una traducción automática de la página en inglés y todavía no ha sido revisada por una persona hablante nativa."
 ---
 
@@ -57,7 +57,11 @@ La música se sitúa en la intersección de dos historias de la IA que normalmen
 
 ## Retroalimentación, corporeidad y oído
 
+La actitud hacia el uso puede portar la mayoría de los predictores del UTAUT2 hacia las intenciones de IA del profesorado de música. [[chen-exploring-mediating-role-attitude-use-2026|Chen et al. (2026)]] encuestaron a 848 futuros docentes de música en universidades de las provincias de Hubei y Jiangxi, añadiendo la actitud hacia el uso como mediadora de la expectativa de rendimiento, la expectativa de esfuerzo, la influencia social, las condiciones facilitadoras, la motivación hedónica, la relación calidad-precio y el hábito. La actitud fue el predictor directo más fuerte de la intención y medió parcialmente todos los antecedentes, mientras la relación calidad-precio predijo la actitud sin una ruta directa a la intención. Los autores sostienen que tanto los juicios cognitivos como los afectivos importan. La muestra regional de autoinforme matiza el modelo.
+
 La evidencia más directa procede de la práctica instrumental. [[ai-feedback-violin-intonation-2026|Aydın y colaboradores (2026)]] hicieron practicar durante cuatro semanas a doce estudiantes de violín de una universidad turca con la afinación medida en cents mediante el módulo VariAudio de Cubase —2.208 puntos de datos a nivel de nota— y analizada por ChatGPT-4o y DeepSeek-V3 en lugar de por su docente. Las puntuaciones medias de afinación subieron de 144,75 a 207,33 en una prueba t para muestras pareadas (t = −8,889, p < 0,05), y el estudiantado describió el análisis como detallado, personalizado y motivador. Los autores sitúan la [[ai-feedback-quality|retroalimentación con IA]] como complementaria de la enseñanza del violín y no como un sustituto, y el diseño es la razón para ser prudentes: sin docente, una sola universidad, una sola habilidad, doce estudiantes.
+
+Un ensayo aleatorizado con 216 principiantes adultos comparó fuentes de retroalimentación en torno a lecciones de piano semanales idénticas. [[hao-ai-piano-practice-feedback-rct-2026|Hao (2026)]] encontró que una aplicación comercial de práctica con IA produjo las mayores ganancias de habilidad en la semana 12 y seguía liderando la práctica de diario autodirigida cinco semanas después, mientras la brecha entre IA y docente no fue estadísticamente significativa.
 
 [[ai-vocal-pedagogy-2026|Li (2026)]] aporta el freno conceptual para leer esas ganancias como aprendizaje. La pedagogía vocal no debería juzgarse por la precisión con que un sistema mide altura, estabilidad, vibrato y tiempo, porque la misma desviación medida puede ser imprecisión técnica, inflexión expresiva o un artefacto de grabación, y porque los productos medibles no representan la coordinación [[embodied-learning|corporeizada]] de un [[learners|estudiante]]. Su marco separa la evidencia que la IA hace visible, los procesos humanos que la interpretan —conciencia corporal, seguimiento [[metacognition|metacognitivo]], [[self-regulated-learning|práctica autorregulada]], [[motivation|motivación]]— y los resultados juzgados por eficacia, [[equity-in-ai-education|equidad]] y [[sustainability|sostenibilidad]].
 

@@ -1,7 +1,7 @@
 ---
 title: "¿Cómo enseño a los estudiantes a verificar los resultados de la IA?"
 created: "2026-09-22T18:29:06-04:00"
-updated: "2026-12-25T18:15:02-05:00"
+updated: "2026-12-25T18:20:39-05:00"
 connected_faqs: [incorporating-ai-literacy, study-with-ai, reducing-over-reliance, asynchronous-online-courses-ai, disagree-with-ai-feedback]
 weight: 65
 type: faq
@@ -11,7 +11,7 @@ assessment: [academic-integrity]
 research_method: [experiment, literature review, survey]
 audience: [instructors, instructional designers, learners]
 level: [higher ed, secondary]
-source_updated: "2026-12-15T17:05:00-05:00"
+source_updated: "2026-12-22T07:40:10-05:00"
 translation_of: faqs/verify-ai-output
 translation_note: "Esta es una traducción automática de la página en inglés y todavía no ha sido revisada por una persona hablante nativa."
 contributors: [editor]
@@ -82,6 +82,8 @@ Gousopoulos formaliza la misma división como un problema de detección de seña
 El requisito previo es incómodo. La instrucción en verificación solo es educativa donde la sensibilidad puede superar cero, lo que exige conocimiento de dominio suficiente para distinguir una salida correcta de una incorrecta. En la misma auditoría, los novatos a quienes se pidió explicar código generado por un [[llm|grandes modelos de lenguaje]] tuvieron éxito en aproximadamente un tercio de las tareas, así que juzgar la retroalimentación o el código de la IA contra el razonamiento propio es una comprobación real solo donde ese razonamiento tiene sustancia. Si sus estudiantes todavía no pueden hacer el razonamiento de dominio sin ayuda, más advertencias no compran nada. Enseñe el contenido y adjunte la comprobación a él.
 
 Una advertencia más corresponde al diseño: las intervenciones que reducen la aceptación inapropiada también deben comprobarse en busca del rechazo no intencionado de una ayuda correcta. Deje espacio para que un estudiante acepte una buena salida por una razón declarada.
+
+Cuando una persona revisora de IA detecta un problema real y ofrece una corrección defectuosa, [[disagree-with-ai-feedback|pruebe el diagnóstico y la corrección propuesta por separado]]. El ejemplo de tutoría da al estudiantado la oportunidad de practicar ambas decisiones.
 
 ## Califique la comprobación sin convertirla en vigilancia
 

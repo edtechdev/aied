@@ -1,7 +1,7 @@
 ---
 title: Educación en artes y medios
 created: "2026-09-28T19:10:33-04:00"
-updated: "2026-12-19T12:36:06-05:00"
+updated: "2026-12-25T18:20:39-05:00"
 type: concept
 foundations: [design-thinking]
 pedagogy: [creativity, embodied-learning, project-based-learning]
@@ -11,7 +11,7 @@ confidence: medium
 audience: [instructors, learners, instructional designers, curriculum designers]
 level: [higher ed]
 translation_of: concepts/arts-and-media-education
-source_updated: "2026-12-18T04:12:50-05:00"
+source_updated: "2026-12-21T19:55:58-05:00"
 translation_note: "Esta es una traducción automática de la página en inglés y todavía no ha sido revisada por una persona hablante nativa."
 contributors: [editor]
 ai_assist:
@@ -52,7 +52,11 @@ La disciplina misma es la educación en talleres y artes escénicas, más estrec
 
 La frontera entre las artes como asignatura y las artes como servicio es también un hallazgo empírico. En una revisión sistemática de 32 estudios STEAM, [[chasanidou-ai-literacy-steam-review-2026|Chasanidou et al. (2026)]] encontraron que el aprendizaje basado en artes estaba presente en la mayoría de las intervenciones pero rara vez se evaluaba como un resultado distinto, pues las artes solían apoyar objetivos de STEM o de IA. Ese patrón deja abierta la pregunta central del campo: cuando hacer es una vía hacia otra asignatura, ¿qué evidencia queda de que las propias artes se enseñaron?
 
+[[rustemova-integrating-pre-service-teacher-training-2026|Rustemova et al. (2026)]] se acercan a esa frontera desde el lado interpretativo: en un estudio cualitativo con 28 docentes en formación de Kazajistán, las lecturas de pinturas generadas por IA ayudaron al estudiantado a pasar de nombrar rasgos visuales a explicar la composición, el color y la profundidad espacial, pero añadieron poco al significado culturalmente fundamentado y simbólico. El hallazgo ofrece al campo una prueba específica por dimensión para el aprendizaje artístico: el marco y la comparación hicieron trabajo pedagógico, mientras que la descripción genérica del modelo de una pintura kazaja no pudo aportar el conocimiento cultural del que dependía la interpretación.
+
 ## Artes visuales, generación de imágenes y medios digitales
+
+El estudiantado de medios llega a la intención de usar IA generativa a través de combinaciones distintas de innovación, autoeficacia y percepción de riesgo, y no de un único efecto neto. [[lan-configurational-effects-personal-innovativeness-self-2026|Lan et al. (2026)]] encuestaron a 588 estudiantes de medios en China y combinaron modelos de ecuaciones estructurales con análisis cualitativo comparado de conjuntos difusos. La utilidad y la facilidad de uso mediaron ambos rasgos, las percepciones de riesgo, incluida la privacidad, debilitaron la traducción en intención, y el análisis configuracional identificó tres rutas hacia una intención alta. El enfoque muestra por qué los modelos centrados en variables pueden pasar por alto los perfiles alternativos presentes en una misma población estudiantil.
 
 Las herramientas de texto a imagen son el caso en el que el flujo de trabajo iterativo del taller está más directamente en juego, y la evidencia no es una historia simple de ganancia o pérdida. [[t2i-competence-paradox-2026|Liu, Meng y Zhang (2026)]] encuestaron a 417 estudiantes de arte y diseño junto con grupos focales y entrevistas con docentes, y encontraron que la expectativa de rendimiento, la influencia social, el valor de novedad y la competencia creativa predecían positivamente la intención de usar herramientas de texto a imagen, mientras que la expectativa de esfuerzo y las condiciones facilitadoras la predecían negativamente, lo que interpretan como un uso orientado al atajo en trabajos de curso donde la facilidad y la disponibilidad permiten una salida rápida en lugar de una implicación sostenida. Su paradoja de la competencia es el resultado notable: la competencia creativa sostiene la intención, pero también predice un uso real más selectivo y contenido, ya que el estudiantado sopesa autoría, originalidad y preservación de habilidades frente a la eficiencia. Abogan por una pedagogía que aborde la [[ai-literacy|alfabetización en IA]] en torno al proceso creativo, la elaboración de prompts y la evaluación de la salida, con el proceso y el esfuerzo del taller como objeto evaluado.
 
@@ -65,6 +69,8 @@ La producción de medios digitales muestra lo que puede hacer un proceso estruct
 Los entornos inmersivos aportan el contracaso más favorable en el diseño profesional. [[ai-ive-pbl-vocational-design-creativity-2026|Jin et al. (2027)]] implementaron AI-IVE-PBL —[[project-based-learning|aprendizaje basado en proyectos]] dentro de un [[virtual-and-augmented-reality|entorno virtual]] inmersivo habilitado para IA con un [[agentic-ai|agente]] como asistente docente— en un curso de primer año de diseño de interiores profesional, como un bucle de cinco fases: descubrimiento, visualización, modelado, comunicación y refinamiento. En un cuasiexperimento de dos grupos de 12 semanas (63 respuestas válidas, 31 frente a 32), la condición inmersiva más agente obtuvo puntuaciones más altas en capacidad de diseño (η²p = 0,138) y capacidad creativa (η²p = 0,111) con ANCOVA y la prueba previa como covariable, y elevó la [[student-engagement|implicación]] cognitiva (d = 0,90) y conductual (d = 0,75), la [[motivation|motivación]] (d = 0,74) y la satisfacción (d = 0,69), a la vez que redujo la [[cognitive-load-theory|carga cognitiva]] declarada (d = −0,52). El pensamiento innovador y la implicación afectiva se movieron en la dirección esperada sin alcanzar significación. Todos los resultados fueron [[self-report-measures|autoinformados]], sin artefactos de rendimiento ni valoraciones expertas, y por eso los autores contrastan su resultado con el estudio de taller de arquitectura anterior.
 
 ## Oficio, habilidad y la evaluación del trabajo creativo
+
+La autoeficacia y la actitud, y no la utilidad percibida, sostienen la continuidad en cursos de pintura asistida por IA. [[li-factors-influencing-students-intentions-continue-2026|Li et al. (2026)]] encuestaron a 365 estudiantes de grado de arte y diseño de cuatro universidades de China tras un curso de pintura asistida por IA con Jimeng AI, y analizaron modelos de ecuaciones estructurales con análisis cualitativo comparado de conjuntos difusos. La actitud, la expectativa de rendimiento y el «coolness» percibido predijeron la intención conductual, con la ansiedad en negativo; la autoeficacia llevó la ruta más fuerte hacia la intención de continuidad, mientras que la expectativa de esfuerzo y la utilidad percibida fueron nulas en promedio. Las configuraciones mostraron que la expectativa de esfuerzo importaba junto con otras condiciones. El diseño es transversal y autoinformado.
 
 La cuestión del oficio aparece en varias formas, y las fuentes discrepan sobre cuánto preocuparse. [[genai-architecture-education|Kapsalis (2026)]] informa de un mecanismo de nivelación en el nivel de entrada: el estudiantado que se describía como poco hábil para el dibujo encontró que la herramienta abría el acceso a la expresión visual sin eliminar la necesidad de juicio. Frente a eso, [[ai-interior-design-malaysia-2026|Syed Abdul Rahman (2026)]] advierte de que la adopción acrítica arriesga graduados sin razonamiento espacial fundacional, conocimiento de materiales o [[critical-thinking|evaluación crítica]] independiente, y señala la prevención de la [[deskilling|pérdida de cualificación]] entre profesionales al inicio de su carrera como una preocupación [[regulation|regulatoria]] central. El desacuerdo es en parte de secuenciación: ambos favorecen los fundamentos técnicos antes de la exploración generativa.
 

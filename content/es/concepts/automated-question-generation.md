@@ -2,7 +2,7 @@
 connected_resources: [teacherserver]
 title: Generación automática de preguntas
 created: "2026-09-28T18:15:33-04:00"
-updated: "2026-12-17T04:24:11-05:00"
+updated: "2026-12-25T18:20:39-05:00"
 type: concept
 technology: [adaptive-learning, educational-nlp, generative-ai, llm, personalized-learning]
 assessment: [assessment, automated-assessment, automated-question-generation, educational-measurement, formative-assessment]
@@ -37,7 +37,7 @@ ai_assist:
     date: "2026-12-05"
     agent: hermes-agent
 translation_of: concepts/automated-question-generation
-source_updated: "2026-12-16T15:45:00-05:00"
+source_updated: "2026-12-21T19:55:58-05:00"
 translation_note: "Esta es una traducción automática de la página en inglés y todavía no ha sido revisada por una persona hablante nativa."
 contributors: [editor]
 ---
@@ -79,6 +79,8 @@ La investigación ilustra varios enfoques:
 
 ## Validación y calidad
 
+La revisión ciega por expertos de ítems de hematología de tres chatbots encontró que DeepSeek fue calificado como el más alto en exactitud, relevancia clínica y plausibilidad de distractores, mientras que todos los modelos produjeron de más ítems de orden superior de Bloom. [[boufrikha-evaluation-three-artificial-intelligence-chatbots-2026|Boufrikha et al. (2026)]] generaron 50 preguntas por modelo en cinco temas de hematología a partir de un único prompt compartido e hicieron que expertos en hematología las puntuaran con una rúbrica estructurada. Los ítems de DeepSeek superaron todos el umbral de aceptación sin revisión; ChatGPT y Perplexity necesitaron ediciones menores en una pequeña proporción. El diseño prueba la validez de contenido, no la psicometría de los ítems ni el aprendizaje del estudiantado.
+
 El reto central de la AQG es el **control de calidad**:
 
 - **Evalúe el proceso de resolución, no el enunciado:** [[proiqa-math-item-quality-assessment-2026|ProIQA]] sostiene que la revisión de la calidad de un ítem debe seguir lo que hace una persona experta —simular la solución— y construye un árbol de razonamiento generado por LLM para cada ítem, verificado en cuanto a corrección matemática en 90,38–97,80%, y después codifica su estructura de dependencias con una [[machine-learning|red neuronal]] de grafos junto a una vista solo del enunciado. Informa de ganancias medias sobre el segundo mejor método de 7,5% en evaluación de conceptos, 6,3% en estimación de dificultad y 19,5% en evaluación de competencias, y su análisis de errores nombra un modo de fallo que conviene vigilar: un árbol de razonamiento lógicamente correcto pero estructuralmente superficial deja un ítem difícil con apariencia de fácil.
@@ -97,6 +99,7 @@ La mayor prueba de campo del refinamiento iterativo apunta en la dirección cont
 - **Reconocibilidad en un examen real, y lo que la revisión elimina de verdad:** [[vogt-ai-mcq-recognition-medical-assessment-2026|Vogt et al. (2026)]] introdujeron 30 ítems de opción múltiple generados por IA y 30 del Examen Nacional de Licencia en un examen calificado en tableta realizado por 119 [[medical-education|estudiantes de medicina]] de quinto curso, con los ítems de IA redactados a partir de los propios materiales del curso por ChatGPT-4o y Gemini 1.5 Pro mediante un panel de expertos que aceptó el 82% de ellos y eliminó el 18,2% por inutilizables. La atribución de fuente del estudiantado no difirió entre los dos tipos de ítem, y la dificultad del ítem, la distribución de distractores y la alineación curricular percibida fueron estadísticamente indistinguibles: un resultado de *reconocimiento* y no de calidad, y la razón por la que los autores describen el beneficio del flujo de trabajo como un traslado del esfuerzo docente de la redacción a la revisión, y no como su eliminación. Sobrevivió una diferencia exploratoria: los ítems de Gemini eran más difíciles que los del examen de licencia (p = 0,028), mientras que los de ChatGPT no lo eran (p = 0,984).
 - **Dependencia de la tarea:** la fiabilidad de la generación varía según el tipo de ítem. [[cong-confidence-asag-2026|La calificación de respuesta corta]] y [[self-referential-l2-writing-llm-assessment|la evaluación analítica de la escritura]] muestran que los ítems de respuesta abierta y de escritura son más difíciles de generar y calificar de forma fiable que los ítems estructurados.
 - **Calidad cognitiva:** [[llm-educational-question-cognitive-depth|la evaluación de la profundidad cognitiva]] muestra que los ítems generados pueden inclinarse hacia el pensamiento de orden inferior salvo que se diseñen explícitamente para resultados de orden superior.
+- [[crk-evaluating-instrumental-quality-llm-generated-2026|Crk y Gultepe (2026)]] amplían esa comparación psicométrica más allá de la dificultad y la discriminación hasta la estructura latente. En dos cohortes de un curso de Sistemas Operativos, los ítems de LLM validados por expertos en zero-shot igualaron a los ítems del docente en dificultad, discriminación y fiabilidad, y las pruebas de comparación de redes no encontraron diferencias significativas en cómo se agrupaban las preguntas o el estudiantado. La evidencia está acotada por una muestra de 42 estudiantes propensa al techo y un solo curso, pero es la demostración más clara hasta ahora de que los ítems generados pueden reproducir la estructura de dependencia entre ítems y estudiantes, y no solo las puntuaciones medias.
 
 - **Colapso del tipo de ítem, medido contra una referencia humana:** la evidencia más sólida hasta ahora compara la *distribución* de lo que preguntan los ítems generados, no su corrección. A lo largo de 1.477 problemas de Illustrative Mathematics y generaciones emparejadas de seis modelos, los problemas de cálculo eran alrededor del 49% del conjunto humano pero el 81% de la salida generada directamente con prompts, y cálculo más construcción sumaban aproximadamente el 96% de los ítems generados mientras que análisis y conexión quedaban por debajo del 1% cada uno ([[tan-llm-homogenization-teaching-2026|Tan et al., 2026]]). Dos métodos de [[prompt-engineering|prompts para la diversidad]] y el posentrenamiento con demostraciones humanas redujeron el cálculo solo hasta el 64% y dejaron los tipos infrarrepresentados donde estaban: la canalización de generación reproduce la rutina modal de sus datos de entrenamiento, así que la composición de tipos de ítem ha de especificarse y comprobarse, no suponerse a partir de un prompt que pide variedad.
 

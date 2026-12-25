@@ -1,7 +1,7 @@
 ---
 title: Aprendizaje basado en la indagación
 created: "2026-09-28T21:10:00-04:00"
-updated: "2026-12-17T04:24:11-05:00"
+updated: "2026-12-25T18:20:39-05:00"
 type: concept
 foundations: [critical-thinking]
 pedagogy: [active-learning, inquiry-based-learning, metacognition, problem-based-learning, scaffolding, self-regulated-learning]
@@ -11,7 +11,7 @@ confidence: high
 connected_concepts: [problem-based-learning, project-based-learning, active-learning, critical-thinking, metacognition, self-regulated-learning, scaffolding, cognitive-offloading, generative-ai, llm, stem-education, collaborative-learning, higher-ed, k-12, productive-failure]
 connected_articles: [jiang-chatgpt-inquiry-steam-review-2026, dai-chatbots-problem-posing-primary-2026, luo-ibl-patterns-llm-bloom-2026, mujib-ai-ibl-creative-math-2026, zhao-genai-higher-order-thinking-meta-2026, niri-steam-ai-literacy-review-2026, kim-ai-productive-failure-adult-2026, puech-pedagogical-steering-llm-productive-failure-2025, lukesova-clue-before-correction-2026, ai-supported-inquiry-photosynthesis-respiration-2026, ai-information-extraction-undergraduate-thesis-2026, ai-assisted-inquiry-ssi-climate, geoscience-field-learning-genai-2026, facilitator-vs-ai-mediated-pbl-pharmacology-2026, yahya-generative-ai-inquiry-based-learning-review-2026, chang-harnessing-generative-facilitate-epistemic-understanding-2026]
 translation_of: concepts/inquiry-based-learning
-source_updated: "2026-12-16T03:20:22-05:00"
+source_updated: "2026-12-21T16:31:16-05:00"
 translation_note: "Esta es una traducción automática de la página en inglés y todavía no ha sido revisada por una persona hablante nativa."
 contributors: [editor]
 ai_assist:
@@ -51,6 +51,8 @@ ai_assist:
 El aprendizaje basado en la indagación se centra en las preguntas que plantea el propio estudiantado y en el proceso de indagación mismo, y suele avanzar por fases (orientación → conceptualización → investigación → discusión → conclusión). Es la familia más amplia en la que a menudo se anidan el [[problem-based-learning|aprendizaje basado en problemas]] y el [[project-based-learning|aprendizaje basado en proyectos]]: el ABI enfatiza el *proceso de cuestionamiento y descubrimiento*, el ABP el *problema* mal estructurado y el aprendizaje basado en proyectos el *artefacto* tangible.
 
 ## Cómo aparece el aprendizaje basado en la indagación en la investigación
+
+La IA generativa puede puntuar las creencias epistémicas del estudiantado y generar retroalimentación con un acuerdo alto. [[chang-harnessing-generative-facilitate-epistemic-understanding-2026|Chang et al. (2026)]] recogieron 560 respuestas a un cuestionario coreano Views About Scientific Inquiry para primaria y construyeron secuencias de prompts que clasifican las respuestas como ingenuas, mixtas o informadas y producen retroalimentación de tres oraciones. Frente a dos evaluadores humanos, el acuerdo de puntuación fue alto y la calidad de la retroalimentación promedió cerca de la cima de una rúbrica de tres puntos, más fuerte cuando el modelo repetía las palabras del estudiantado y pedía más. El estudio probó el acuerdo, no el aprendizaje: no hay datos pre-post ni observación del estudiantado usando la retroalimentación.
 
 **La IA como coinvestigadora.** Una [[meta-analysis-systematic-review|revisión sistemática]] de ChatGPT para el aprendizaje basado en la indagación en STEAM ([[jiang-chatgpt-inquiry-steam-review-2026|Jiang et al. (2026)]], 24 estudios) encontró que ChatGPT se usaba principalmente en las fases de conceptualización, investigación y discusión —como herramienta de aprendizaje, tutora, par de aprendizaje, experta de dominio y asistente de [[teacher-role|enseñanza]]. Ese uso mejoró el rendimiento, el [[critical-thinking|pensamiento crítico]], la [[student-engagement|implicación]] y la [[motivation|motivación]], a la vez que planteaba riesgos de dependencia excesiva, [[hallucination-risk|alucinación]] y conclusiones superficiales cuando la salida se trata como autoritativa.
 

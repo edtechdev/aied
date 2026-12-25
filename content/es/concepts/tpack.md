@@ -1,7 +1,7 @@
 ---
 title: Conocimiento Tecnológico, Pedagógico y de Contenido (TPACK)
 created: "2026-09-28T20:10:26-04:00"
-updated: "2026-12-19T12:36:06-05:00"
+updated: "2026-12-25T18:20:39-05:00"
 type: concept
 foundations: [ai-literacy, curriculum-design, educational-development, learning-design, teacher-role, teacher-ai-competency]
 technology: [generative-ai]
@@ -41,7 +41,7 @@ ai_assist:
     date: "2026-12-05"
     agent: hermes-agent
 translation_of: concepts/tpack
-source_updated: "2026-12-18T10:30:00-05:00"
+source_updated: "2026-12-21T19:00:02-05:00"
 translation_note: "Esta es una traducción automática de la página en inglés y todavía no ha sido revisada por una persona hablante nativa."
 contributors: [editor]
 ---
@@ -65,6 +65,10 @@ contributors: [editor]
 
 ## El marco
 
+El I-TPACK amplía el TPACK con dominios técnicos, pedagógicos, de contenido y éticos específicos de la IA. [[hussein-primary-school-teachers-tpack-competencies-2026|Hussein, Daher y Assali (2026)]] entrevistaron a 20 docentes de primaria en Jerusalén Este sin experiencia previa en IA generativa tras un programa de desarrollo profesional basado en Gemini. El análisis de contenido deductivo e inductivo produjo seis categorías: los cuatro dominios del marco, la ética y sus interconexiones. El profesorado describió un crecimiento amplio, con la ingeniería de prompts como punto de entrada al trabajo pedagógico y de contenido y la privacidad del alumnado como una preocupación práctica de diseño de prompts; las funciones avanzadas de imagen y las competencias de evaluación se quedaron atrás. La evidencia es autoinformada de una cohorte pequeña y homogénea.
+
+El GenAI-TPACK también se está poniendo en práctica mediante la autoría multimodal. [[onbasili-empowering-pre-service-teachers-generative-2026|Onbasili (2026)]] analizó las reflexiones de 40 futuros docentes de primaria tras un curso de 14 semanas en el que construyeron historias digitales alineadas con el currículo con IA generativa. Una lente ampliada de GenAI-TPACK añadió la evaluación ética al TPACK. Los candidatos combinaron herramientas para el guion, lo visual y el audio, formularon prompts de forma iterativa, revisaron para los niveles infantiles y trataron la atribución, la privacidad y la divulgación como preocupaciones de diseño. La evidencia es autoinformada, impartida por la persona investigadora, y no mide el aprendizaje del alumnado.
+
 El TPACK sostiene que una integración eficaz de la tecnología no es la suma de dominios de conocimiento separados, sino el producto de su **interacción dinámica**. El marco comprende tres dominios base y cuatro intersecciones:
 
 - **Conocimiento de contenido (CK)** — el conocimiento de la materia que se va a enseñar.
@@ -78,8 +82,14 @@ El TPACK sostiene que una integración eficaz de la tecnología no es la suma de
 - **El marco domina el campo por defecto, y se estira para encajar.** En una revisión guiada por PRISMA de 78 estudios sobre [[learning-design|diseño didáctico]] apoyado por IA, solo 19 aplicaron algún marco de competencia con nombre, y el TPACK y sus variantes dieron cuenta de **17 de esos 19**, usados de forma productiva como lente analítica pero estirados más allá de su alcance original, ya que el TPACK no se diseñó para capacidades específicas de la IA. Las extensiones hechas a propósito son correspondientemente raras: el **Intelligent-TPACK apareció en solo cinco estudios**, normalmente junto con la [[ai-literacy|alfabetización en IA]] para manejar la progresión evolutiva ([[spyropoulou-genai-instructional-design-systematic-review-2026|Spyropoulou y Kameas, 2026]]).
 - **La investigación avanza sin teorizar mientras los marcos de política quedan sin probar.** La misma revisión encontró que **el 76% de los estudios infería competencias a partir de la práctica sin ningún mapeo teórico**, y que ni DigCompEdu ni el Marco de Competencias en IA para Docentes de la UNESCO se aplicaron como marco analítico en ninguno de los 78: una desconexión en ambas direcciones, ya que el trabajo empírico acumula vocabulario sin compartirlo mientras los marcos destinados a guiar la práctica siguen sin probarse empíricamente en este contexto.
 - **Parte de esa dominancia es un artefacto de recuperación.** En una [[meta-analysis-systematic-review|revisión de alcance]] PRISMA de 195 estudios de formación docente apoyada en tecnología, la competencia digital, el TPACK y DigCompEdu eran descriptores de búsqueda explícitos, de modo que el 46,5% de cuota de los marcos de competencia describe los estudios recuperados y no el campo ([[digital-competence-ai-responsive-pedagogy-2026|Patiño Hernández et al. (2026)]]).
+- **El contexto es la variable que falta, no otro dominio de conocimiento.** En un diálogo académico con el codesarrollador de su marco, [[mishra-tpack-age-context-artificial-intelligence-2026|Mishra y Bozkurt (2026)]] sostienen que el TPACK se construyó para herramientas estables mientras la IA generativa convierte la integración en un juicio contextual sobre propósitos, valores y consecuencias. Mishra defiende los dominios existentes del marco, dice que el conocimiento profundo del contenido se vuelve más importante para la verificación, y propone un «Future-PACK» que añade comprensión cuasipolítica de los sistemas escolares.
+- El TPACK también puede explicar por qué el profesorado sigue usando IA después de que se desvanezca la novedad. [[ma-modeling-teachers-continuance-intention-use-2026|Ma y Zhang (2026)]] encuestaron a 1.220 docentes escolares añadiendo TPACK, confianza y calidad a un modelo de confirmación de expectativas, y luego compararon resultados lineales y de red neuronal. La intención de continuidad estuvo por encima del punto medio; la utilidad percibida, la satisfacción y la confianza tuvieron los mayores efectos, con el TPACK como el antecedente más fuerte en conjunto. El profesorado más joven informó de mayor intención. Los datos son transversales, y las ordenaciones del MEE y de la red discreparon en varias rutas.
 
 ## AI-TPACK y GenAI-TPACK
+
+La evaluación de la alfabetización en IA para profesorado de lenguas extranjeras necesita un marco TPACK ampliado, no una única puntuación de conocimiento. [[ren-assessing-artificial-intelligence-literacy-foreign-2026|Ren y Li (2026)]] revisan críticamente estudios de evaluación y medición de Web of Science y Scopus y proponen un modelo de seis dimensiones: comprensión conceptual, competencia técnica, integración pedagógica, pericia adaptativa, razonamiento ético y autoeficacia. Cada dimensión conlleva tipos de ítem ilustrativos y estándares conductuales, desde la respuesta seleccionada hasta respuestas extendidas que sondean el uso de IA generativa y la privacidad. La revisión es narrativa y no sistemática, así que el modelo es una propuesta y no un instrumento validado.
+
+El profesorado de educación para sobredotados informa de confianza moderada para la integración de IA. [[onal-ready-gifted-education-teachers-integration-2026|Önal et al. (2026)]] encuestaron a 191 docentes en los centros de educación para sobredotados de Turquía y entrevistaron a cinco, leyendo la competencia docente en IA a través del TPACK, el TAM y la alfabetización en IA. Las puntuaciones fueron más altas en la asistencia, mientras las demás dimensiones y el total fueron moderados; el nivel educativo y el conocimiento autodeclarado de IA predijeron diferencias. El profesorado describió la IA principalmente como una herramienta para materiales y eficiencia de tiempo, combinando comodidad con cautela sobre la interacción antropomórfica y la privacidad. El diseño explicativo con autoinforme limita las afirmaciones sobre la práctica.
 
 La era de la IA ha empujado el marco hacia una lectura de la tecnología con inteligencia. Más que una herramienta pasiva, la IA generativa es un agente activo que puede planificar, generar contenido, tutorizar y adaptarse, así que el conocimiento de la integración incluye cada vez más la **orquestación**: decidir cuándo y cómo la IA actúa, andamia o cede ante el [[human-in-the-loop-ai|juicio humano]].
 

@@ -1,7 +1,7 @@
 ---
 title: "IA explicable"
 created: "2026-09-28T19:10:33-04:00"
-updated: "2026-12-19T12:36:06-05:00"
+updated: "2026-12-25T18:20:39-05:00"
 type: concept
 foundations: [ai-literacy]
 pedagogy: [metacognition]
@@ -46,7 +46,7 @@ ai_assist:
     date: "2026-12-12"
     agent: hermes-agent
 translation_of: concepts/explainable-ai
-source_updated: "2026-12-18T09:44:42-05:00"
+source_updated: "2026-12-21T17:17:29-05:00"
 translation_note: "Esta es una traducción automática de la página en inglés y todavía no ha sido revisada por una persona hablante nativa."
 contributors: [editor]
 ---
@@ -87,6 +87,7 @@ EduAgent ofrece un ejemplo elaborado de explicación orientada al estudiantado i
 - **La explicabilidad funciona a través del beneficio percibido, y solo en algunos escenarios.** En la encuesta de viñetas de cuatro escenarios de Karran et al. (2025), la explicabilidad no predijo directamente la intención de uso en los modelos de mediación ([[karran-multi-stakeholder-responsible-ai-2025|Karran et al., 2025]]). Elevó la utilidad global percibida y la utilidad para el profesorado en la calificación y para el estudiantado en el apoyo emocional, y no tuvo efecto en el escenario del tutor, de modo que la audiencia y la aplicación de la explicación importan más que su disponibilidad.
 - **Desarrolladores e investigadores:** necesitan explicaciones para depurar el comportamiento del modelo y detectar [[bias-mitigation|sesgo]], sacando a la superficie qué características impulsan las predicciones.
 - **Administradores y responsables de políticas:** necesitan explicaciones para la rendición de cuentas, el cumplimiento de [[privacy|privacidad]] y [[regulation|normativa]] (por ejemplo, el derecho a la explicación), y para auditar si las decisiones impulsadas por IA son justas y [[equity-in-ai-education|equitativas]].
+- **Las explicaciones pueden importar para el aprendizaje en equipos virtuales, sobre todo cohesionados.** [[darban-enhancing-knowledge-gain-virtual-learning-2026|Darban (2026)]] siguió a estudiantes de MBA de una universidad del Medio Oeste de Estados Unidos en equipos colaborativos de un semestre que usaban ChatGPT como miembro del equipo. En una encuesta multinivel de tres oleadas, la explicabilidad percibida de la IA se asoció positivamente con la ganancia de conocimiento, y la asociación fue más fuerte en equipos más cohesionados y más virtuales. La explicabilidad se midió como percepción de quien aprende y no como propiedad técnica, y no se midieron la autorregulación ni el aprendizaje objetivo.
 
 ## Enfoques y formatos
 
@@ -103,6 +104,8 @@ La base de evidencia concreta de AIED abarca todo esto. El **[[knowledge-tracing
 - **La medición externa esquiva el problema del relato infiel.** Los registros de decisión filtrados reconstruyen las trazas de la herramienta en un árbol de procedencia y clasifican la evidencia con cuatro señales deterministas, de modo que la puntuación de influencia se puede verificar con independencia de la recomendación, y la eliminación contrafactual de herramientas confirmó que el ranking seguía la dependencia ([[filtered-decision-logs-transparency-genai-2026|Anbalagan et al. (2026)]]).
 
 ## Calidad de la explicación, no disponibilidad
+
+Los modelos explicables para la predicción del estudiantado pueden entrar en conflicto con el conocimiento educativo, y alinearlos eleva la exactitud. [[qiang-explainable-education-integrating-educational-domain-2026|Qiang et al. (2026)]] entrenaron una red neuronal con un conjunto público de datos de matemáticas de Portugal, inspeccionaron la importancia de las variables con SHAP y encontraron que la escuela, la situación romántica y salir de fiesta ocupaban puestos altos, mientras que la ocupación materna y el tiempo de estudio ocupaban puestos bajos. Su término de regularización SPPE, basado en la Descomposición Contextual, sube los pesos de las variables respaldadas por la literatura y baja los de las débilmente respaldadas. La alineación movió los rankings hacia la literatura y mejoró la exactitud en un 26,9% y la F1, con una prueba de McNemar que respalda la ganancia. La validación usa un solo conjunto de datos y una noción de respaldo basada en la literatura.
 
 Una lección recurrente en toda la evidencia: **tener una explicación no basta**; la explicación tiene que ser adecuada para su audiencia, exacta y calibrada a lo que está en juego. El marco XAI-ED nombra los escollos de forma explícita:
 

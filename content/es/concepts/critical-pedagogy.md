@@ -11,7 +11,7 @@ connected_resources: [pressing-prompts]
 connected_concepts: [critical-thinking, ai-literacy, equity-in-ai-education, culturally-relevant-pedagogy, reducing-ai-misuse, agency, ethics, teacher-role, social-emotional-learning, ai-education, pedagogy, critiques-of-ai-in-education, critical-ai-literacy, discourse-analysis]
 connected_articles: [kasa-malksoo-ai-human-rights-education-2026, burriss-multimodal-composition-critical-ai-literacy-2026, mcinnes-salvaging-constructive-alignment-genai-2026, benali-genai-academic-writing-2026, avraamidou-ai-colonization-science-education, li-mroziak-reorienting-critical-ai-literacy, ojeda-ramirez-community-based-ai-learning, raffaghelli-situated-ai-ethics-2026, voicu-ai-interpretive-cognition-ssh-2026, mechanical-compliance-human-flourishing-ai-literacy-2026, alsuhaymi-sustainable-education-ai-digitalization-2026, emancipatory-ai-learner-flourishing-2026, miles-prompt-literacy-human-centered-genai-framework-2026, beyond-the-algorithm-academic-developers-digital-mediators-2026, ayres-critical-ai-literacies-media-literacy-2026, groves-assisted-analysis-powerpoint-slides-methodological-2026]
 created: "2026-09-28T20:10:38-04:00"
-updated: "2026-12-17T04:24:11-05:00"
+updated: "2026-12-25T18:20:39-05:00"
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1214
     role: translation
@@ -38,7 +38,7 @@ ai_assist:
     date: "2026-12-12"
     agent: hermes-agent
 translation_of: concepts/critical-pedagogy
-source_updated: "2026-12-15T17:05:00-05:00"
+source_updated: "2026-12-25T12:25:07-05:00"
 translation_note: "Esta es una traducción automática de la página en inglés y todavía no ha sido revisada por una persona hablante nativa."
 contributors: [editor]
 ---
@@ -62,6 +62,8 @@ La pedagogía crítica es distinta del [[critical-thinking|pensamiento crítico]
 
 ## La pedagogía crítica y la IA en la educación
 
+Una auditoría asistida por IA de diapositivas de clases de MBA encontró siete marcadores coloniales, desde el lenguaje y la terminología hasta el sesgo de casos de estudio y ejemplos, y mostró que los temas de IA convergían sustancialmente con lecturas expertas mientras que el profesorado aportaba el contexto que el modelo pasaba por alto. [[groves-assisted-analysis-powerpoint-slides-methodological-2026|Groves et al. (2026)]] realizaron un diseño secuencial de tres etapas en una universidad del Reino Unido, donde ocho docentes analizaron dos repositorios de diapositivas junto a modelos de IA generativa; el flujo de trabajo pasó de un prototipo frágil de bajo código a una canalización de LangChain-Python con reconocimiento óptico de caracteres. Dos responsables de programa calificaron los informes de accesibles. Una institución y dos repositorios acotan la afirmación.
+
 [[ai-education|La IA en la educación]] plantea preguntas agudas a la pedagogía crítica, y varias líneas de trabajo las abordan:
 
 - **Crítica de la «colonización por IA» de la educación.** Académicas críticas y feministas sostienen que la [[generative-ai|IA generativa]] está remodelando la educación de formas que repiten patrones de explotación y extracción coloniales —de datos, trabajo y recursos naturales— enriqueciendo a los poderosos a costa de las comunidades marginadas.([[avraamidou-ai-colonization-science-education|Avraamidou, 2024]]) Este encuadre rechaza la narrativa «tecno-utópica» que presenta la IA como una bala de plata neutral.
@@ -80,6 +82,7 @@ La pedagogía crítica es distinta del [[critical-thinking|pensamiento crítico]
 
 - **La educación en derechos humanos como caso de prueba de la gobernanza de la IA como formación.** [[kasa-malksoo-ai-human-rights-education-2026|Kasa-Mälksoo (2026)]] trabaja con el marco *sobre, a través de, para* de la ONU en un programa de derecho y sitúa la dificultad no en la tecnología sino en la pedagogía: el estudiantado entregó trabajos escritos pulidos y diseños de sesión pulidos sin la implicación que esos artefactos deben evidenciar, y el pensamiento más crítico apareció en la escritura de final de curso y no en el diálogo en clase. Su conclusión desplaza el papel del educador en lugar de reducirlo: la [[governance|gobernanza]] de la IA se convierte en una responsabilidad profesional que el estudiantado aprende a impugnar, y la [[llm|herramienta]] se orienta en lugar de prohibirse.
 
+- **El análisis del discurso como método crítico.** El análisis crítico del discurso y el trabajo asistido por corpus examinan cómo los textos de política, de plataformas y corporativos asignan agencia y responsabilidad; [[discourse-analysis|el análisis del discurso]] reúne esos estudios y sus contrapartes de aula.
 - **La crítica como cuerpo de trabajo.** Las preguntas anteriores, volcadas sobre la propia IA y no sobre el currículo, se reúnen bajo [[critiques-of-ai-in-education|Críticas a la IA en la educación]].
 
 ## La evaluación como lugar de crítica

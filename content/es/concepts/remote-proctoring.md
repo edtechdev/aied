@@ -1,7 +1,7 @@
 ---
 title: Supervisión remota de exámenes
 created: "2026-09-28T19:10:33-04:00"
-updated: "2026-12-19T12:36:06-05:00"
+updated: "2026-12-25T18:20:39-05:00"
 type: concept
 pedagogy: [online-teaching-and-learning]
 assessment: [process-oriented-assessment, remote-proctoring, summative-assessment, academic-integrity]
@@ -9,7 +9,7 @@ ethics: [equity-in-ai-education, privacy]
 level: [higher ed]
 confidence: high
 translation_of: concepts/remote-proctoring
-source_updated: "2026-12-19T10:25:39-05:00"
+source_updated: "2026-12-24T04:35:15-05:00"
 translation_note: "Esta es una traducción automática de la página en inglés y todavía no ha sido revisada por una persona hablante nativa."
 contributors: [editor]
 ai_assist:
@@ -82,6 +82,8 @@ La supervisión remota existe en un espectro. La **supervisión en línea** impl
 - **Arquitectura que preserva la privacidad.** El procesamiento en el borde, la anonimización y el tratamiento en el dispositivo reducen la invasividad de la captura continua de datos.
 - **Despliegue consciente de la equidad.** Conjuntos de datos diversos y geográficamente inclusivos y modelos ligeros para entornos con pocos recursos; alternativas accesibles para el estudiantado sin dispositivos o conectividad fiables.
 - **Educar antes de vigilar.** Preferir fomentar la [[ai-literacy|alfabetización en IA]] y el [[reducing-ai-misuse|uso responsable]] mediante la cultura y la construcción de confianza, reservando la supervisión para los casos de alto impacto que realmente la requieren.
+
+- **Entornos de evaluación configurados como una vía intermedia.** [[jativa-digital-exam-wellbeing-ai-2026|Jativa y Janic (2026)]] sostienen que los exámenes supervisados pueden ir más allá de los navegadores de bloqueo hacia espacios de trabajo que suministran aplicaciones, archivos y sitios web aprobados mientras restringen lo que comprometería la evidencia. Su caso, proporcionado por el proveedor, del Safe Exam Workspace de Schoolyear creció de 18.078 a 84.181 sesiones de examen en escritorio virtual en un año, pero no informa de datos de resultados de aprendizaje; sus cinco pruebas —validez, acceso acotado, participación humana, agencia del docente y fiabilidad operativa— siguen siendo propuestas.
 
 ## Implicaciones para la práctica
 

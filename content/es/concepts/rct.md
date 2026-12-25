@@ -1,7 +1,7 @@
 ---
 title: ECA
 created: "2026-09-28T18:22:28-04:00"
-updated: "2026-12-17T04:24:11-05:00"
+updated: "2026-12-25T18:20:39-05:00"
 type: concept
 foundations: [ai-education]
 technology: [generative-ai]
@@ -10,7 +10,7 @@ level: [higher ed]
 confidence: high
 methods: [research-methods-aied]
 translation_of: concepts/rct
-source_updated: "2026-12-16T03:20:22-05:00"
+source_updated: "2026-12-20T04:47:21-05:00"
 translation_note: "Esta es una traducción automática de la página en inglés y todavía no ha sido revisada por una persona hablante nativa."
 contributors: [editor]
 ai_assist:
@@ -86,3 +86,5 @@ Para un tratamiento más completo del diseño experimental en la IA en la educac
 - **«La aleatorización garantiza una estimación válida de lo que hace la herramienta.»** La aleatorización equilibra los factores de confusión; no garantiza que alguien haya usado el tratamiento. Un ensayo aleatorizado por grupos con adopción baja estima **el efecto de ofrecer** la herramienta, y la intención de tratar y el efecto en quienes la usaron responden a preguntas distintas.
 - **«Un ensayo grande es siempre el mejor diseño.»** Hay quien sostiene que los ensayos convencionales a gran escala **no pueden seguir el ritmo de plataformas de tutoría que cambian de forma sustancial durante un estudio**, y usa en su lugar diseños dirigidos por docentes que siguen siendo válidos a medida que el sistema evoluciona. Un ensayo sobre un blanco móvil puede tener buena potencia y aun así medir un sistema que ya no existe.
 - **«Los ECA y la evidencia observacional son intercambiables.»** Un ECA con **1.174 participantes** encontró que la IA generativa **cerró cerca de tres cuartas partes de una brecha de productividad basada en la educación**: una afirmación causal precisa para un periodo concreto. La observación explica el mecanismo y la adopción; no puede sostener esa estimación, y el ECA no puede explicar por qué.
+
+- La aleatorización tampoco puede eliminar una asimetría incorporada a la condición. En un ensayo pragmático con 132 internos de odontología, [[bhadila-ai-task-performance-load-randomized-2026|Bhadila et al. (2026)]] aleatorizaron el acceso a la herramienta de cuestionarios pero dieron al grupo de IA un formulario en línea y al de control papel, de modo que el formato viajó con el tratamiento y los autores califican el contraste de confundido.

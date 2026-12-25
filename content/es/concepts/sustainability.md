@@ -1,7 +1,7 @@
 ---
 title: Sostenibilidad
 created: "2026-09-28T19:11:56-04:00"
-updated: "2026-12-17T04:24:11-05:00"
+updated: "2026-12-25T18:20:39-05:00"
 connected_podcasts: [learnification-trap]
 connected_videos: [critiques-of-ai-in-education]
 type: concept
@@ -16,7 +16,7 @@ connected_concepts: [ethics, governance, ai-education, higher-ed, k-12, teacher-
 connected_resources: [learn-with-ai]
 connected_articles: [lim-ai-wearables-environmental-empathy-2024, gillette-partnership-ethics-genai-higher-education-2026, daniel-ai-sustainability-scoping-review-2026, alsuhaymi-sustainable-education-ai-digitalization-2026, liu-ai-sustainable-engineering-education-2026, riandi-teacher-ai-green-energy-education-2026, talebzadeh-ai-green-education-2026, shen-sustainable-ai-knowledge-base-cs-education-2026, llm-environmental-impact-student-usage-2026, zhu-e3-hot-embodied-intelligence-sustainable-learning, komodromos-generative-ai-pedagogical-sustainability-2026, de-koning-greening-genai-higher-education-2026, alqurni-sustainable-adoption-artificial-intelligence-metaverse-2026, pinzon-salazar-integrating-gamification-artificial-intelligence-sustainability-2026]
 translation_of: concepts/sustainability
-source_updated: "2026-12-15T07:57:47-05:00"
+source_updated: "2026-12-21T18:30:43-05:00"
 translation_note: "Esta es una traducción automática de la página en inglés y todavía no ha sido revisada por una persona hablante nativa."
 contributors: [editor]
 ai_assist:
@@ -56,6 +56,8 @@ La sostenibilidad en el AIED abarca tres encuadres que se solapan: la **educaci�
 
 La vía ambiental tiene una laguna documentada: [[gillette-partnership-ethics-genai-higher-education-2026|Gillette et al. (2026)]] informan de que las consecuencias ambientales de la [[generative-ai|IA generativa]] no se discutían en los [[educational-policy-ai|documentos de política]] de la universidad del sitio del estudio, y sostienen que una orientación institucional que las omite no aborda las preocupaciones que mantienen el profesorado y el estudiantado.
 
+De Koning y Nederhand (2026) sostienen que el impacto ambiental de la IA generativa está en gran medida ausente de la política de educación superior, y que el comportamiento de las personas usuarias —elegir si se escribe un prompt y con qué frecuencia— es una palanca subutilizada junto a las mejoras de eficiencia en hardware y software ([[de-koning-greening-genai-higher-education-2026|De Koning y Nederhand, 2026]]).
+
 ## La taxonomía en dos partes
 
 La revisión de alcance de [[daniel-ai-sustainability-scoping-review-2026|Daniel et al. (2026)]] organiza el campo en dos vías interconectadas pero distintas:
@@ -75,6 +77,8 @@ La evidencia de la vía afectiva es más débil que el encuadre. En una demostra
 
 ## Hacer que la IA misma sea sostenible
 
+La adopción duradera de la IA puede depender más de las condiciones sociales que de la eficiencia ambiental. [[alqurni-sustainable-adoption-artificial-intelligence-metaverse-2026|Alqurni (2026)]] modeló diez constructos que combinan el uso de IA y metaverso en la educación superior con preocupaciones ambientales, sociales y de gobernanza, encuestando a estudiantes universitarios de Arabia Saudí y estimando mínimos cuadrados parciales. El acceso inclusivo y la preparación del profesorado elevaron la aceptación del estudiantado, que medió los vínculos con la adopción sostenible; la eficiencia ambiental tuvo una asociación directa modesta, mientras que el uso ético no mostró ninguna. El modelo es transversal y autoinformado, así que la durabilidad se infiere y no se observa.
+
 La segunda vía se ocupa de la propia huella de la IA en entornos educativos:
 
 - **Impacto ambiental de los modelos grandes.** [[llm-environmental-impact-student-usage-2026|los estudios sobre el uso de LLM]] documentan la huella de carbono y de agua de los modelos de lenguaje grandes, que es significativa dada la alta adopción entre el estudiantado universitario. Esta es la dimensión ambiental directa de la IA sostenible.
@@ -82,6 +86,8 @@ La segunda vía se ocupa de la propia huella de la IA en entornos educativos:
 - **Marcos éticos y de gobernanza.** La IA sostenible no es solo ambiental: requiere marcos de [[governance|gobernanza]] y [[ethics|ética]] que garanticen la transparencia, la rendición de cuentas, la [[human-in-the-loop-ai|supervisión humana]] y un acceso [[equity-in-ai-education|equitativo]], algo que, como señalan [[daniel-ai-sustainability-scoping-review-2026|Daniel et al. (2026)]], suele faltar en las aplicaciones universitarias actuales.
 
 ## El aprendizaje sostenible como objetivo pedagógico
+
+La gamificación y la IA en la educación para la sostenibilidad necesitan una teoría del propósito y no solo puntos. [[pinzon-salazar-integrating-gamification-artificial-intelligence-sustainability-2026|Pinzón-Salazar et al. (2026)]] presentan un análisis conceptual que sintetiza aplicaciones de energía doméstica hasta simulaciones corporativas y proponen un marco con la educación como núcleo transformador donde se encuentran gamificación, IA y sostenibilidad. Distinguen la gamificación instrumental, orientada al cumplimiento mediante recompensas, de la gamificación transformadora, orientada a la conciencia crítica y al compromiso intrínseco. La evidencia se apoya en diseños cortos, autoinformados y de pre-post, y el caso de curso ilustrativo es descriptivo. El marco no se ha puesto a prueba frente a datos de resultados.
 
 Una línea relacionada enmarca la sostenibilidad no solo como una preocupación ambiental o institucional, sino como una propiedad del propio aprendizaje. El argumento más amplio de que este reencuadre sirve a intereses particulares se recoge bajo las [[critiques-of-ai-in-education|críticas a la IA en la educación]]. [[zhu-e3-hot-embodied-intelligence-sustainable-learning|Zhu et al. (2026)]] sostienen que el aprendizaje asistido por IA corre el riesgo de descarga cognitiva y de desvinculación de contextos auténticos, y proponen marcos (E3-HOT) para el **aprendizaje sostenible**: un aprendizaje que persiste, se transfiere y sigue conectado a problemas reales en lugar de quedar cortocircuitado por la [[cognitive-offloading|descarga cognitiva]]. Esto conecta la sostenibilidad con la [[agency|agencia]] y el [[critical-thinking|pensamiento crítico]].
 

@@ -1,14 +1,14 @@
 ---
 title: Aprendizaje sociocultural
 created: "2026-09-28T20:10:47-04:00"
-updated: "2026-12-25T18:15:02-05:00"
+updated: "2026-12-25T18:20:39-05:00"
 type: concept
 foundations: [agency, human-ai-collaboration]
 pedagogy: [constructivist, learning-theories, scaffolding, sociocultural-learning]
 technology: [generative-ai]
 confidence: high
 translation_of: concepts/sociocultural-learning
-source_updated: "2026-12-16T03:20:22-05:00"
+source_updated: "2026-12-21T01:39:46-05:00"
 translation_note: "Esta es una traducción automática de la página en inglés y todavía no ha sido revisada por una persona hablante nativa."
 contributors: [editor]
 ai_assist:
@@ -61,7 +61,7 @@ La teoría sociocultural da forma a la [[research-methods-aied|investigación]] 
 - **Andamiaje calibrado a la ZDP.** Los [[intelligent-tutoring|tutores de IA]] deberían calibrar dinámicamente la ayuda para situarla dentro de la zona de cada persona. La [[stanford-evidence-base-ai-k12-2026|base de evidencia de Stanford]] muestra cómo los tutores ajustados al nivel de quien aprende superan a la asistencia genérica; el [[adaptive-learning|aprendizaje adaptativo]] y [[golrang-propact-pair-programming-2026|el proyecto PropAct]] operacionalizan la ZDP ajustando la dificultad y las pistas; y marcos fundamentados como [[finkelstein-principled-ai-education-2025|los de Finkelstein]] sostienen que el apoyo debe retirarse a medida que crece la competencia.
 - **La señal para salir de la zona es el objetivo, no la profundidad.** Un tutor que escala y se desvanece por punto de decisión cedió el 65,0% de las veces tras un turno sobre una decisión *distinta*, el doble que en los turnos dirigidos a la decisión bajo apoyo, y la profundidad de la respuesta no ordenó los resultados ([[adaptive-scaffolding-contingency-comet-tutor-2026|Hou et al. (2026)]]). El retiro supone a alguien que responde: la aceptación cayó del 37,0% tras la primera petición al 21,8% tras la tercera, así que un silencio no es prueba de estar listo.
 - **Una cuarta zona: lo que el modelo sabe.** [[scan-framework-task-assignment-generative-ai-2025|Tsim y Gutoreva (2025)]] amplían el diagrama de Vygotsky en lugar del bucle de tutoría, añadiendo una zona *conocida por la [[generative-ai|IA generativa]]* a la ZDP y leyendo de ahí cuatro subzonas que clasifican a qué debe asignarse una tarea: Sustituir (sin conocimiento específico de la tarea, de modo que la competencia general del modelo la cubre), Ayudar (conocimiento parcial, aumentado), Complementar (conocimiento suficiente para supervisar la salida del modelo) y No negociable (suficiente para hacerlo sin ayuda, de modo que delegar aporta poco). El [[scaffolding|andamiaje]] se expresa como asignación de tareas en lugar de entrega de pistas, y un bucle [[metacognition|metacognitivo]] de evaluación en tiempo real, [[reflection|reflexión]] y aprendizaje es lo que desplaza una tarea entre subzonas con el tiempo.
-- **Aprendizaje y comunidad.** Las ideas socioculturales sustentan el aprendizaje cognitivo, el modelado, el acompañamiento y el desvanecimiento; las comunidades de práctica enmarcan el aprendizaje como un avance hacia una participación más plena en las prácticas de una comunidad.
+- **Aprendizaje y comunidad.** En el [[cognitive-apprenticeship|aprendizaje cognitivo]], un experto hace visible una decisión y acompaña a quien aprende a través de una elección similar. Las comunidades de práctica explican cómo el estudiantado asume mayor responsabilidad a medida que participa en el trabajo de un grupo.
 - **Contexto cultural e [[governance|institucional]].** La línea sociocultural, cercana al [[constructivist|constructivismo]], insiste en que la dimensión cultural determina qué cuenta como saber, quién es una autoridad y qué significa el esfuerzo — véase el encuadre aprendices–contextos–culturas de la [[young-people-learning-generative-ai-rapid-review-2026|revisión rápida PreK-12 de Sídney]].
 
 - **Validar las medidas del habla exige a la juventud cuyo habla se mide.** Recontextualizar las definiciones de los movimientos del habla con cuatro estudiantes focales elevó la F1 de clasificación del [[llm|LLM]] en +0,104 para «Claim» y +0,23 para «Question», y las interpretaciones de los propios estudiantes divergieron de los encuadres adultos y del modelo: un límite estructural de la clasificación basada en texto, no un problema de tamaño de los datos ([[youth-enter-chat-llm-student-talk-2026|Santos-Deonizio et al. (2026)]]).

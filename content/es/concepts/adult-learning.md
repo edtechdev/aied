@@ -1,7 +1,7 @@
 ---
 title: "Aprendizaje de adultos"
 created: "2026-09-28T20:20:21-04:00"
-updated: "2026-12-17T04:24:11-05:00"
+updated: "2026-12-25T18:20:39-05:00"
 type: concept
 connected_resources: [ai-guidance-by-age]
 foundations: [ai-education, learning-design]
@@ -12,7 +12,7 @@ confidence: medium
 methods: [usability-research]
 technology: [edtech-platform]
 translation_of: concepts/adult-learning
-source_updated: "2026-12-15T08:12:36-05:00"
+source_updated: "2026-12-21T11:47:47-05:00"
 translation_note: "Esta es una traducción automática de la página en inglés y todavía no ha sido revisada por una persona hablante nativa."
 contributors: [editor]
 ai_assist:
@@ -51,7 +51,13 @@ Enraizado en el modelo andragógico de Knowles, el aprendizaje de adultos parte 
 
 La base de investigación apenas incluye a personas adultas que no sean estudiantes universitarios. En el mapa [Explore the Evidence](https://compass.gse.harvard.edu/explore-the-evidence/) de Compass Collaborative sobre 1.965 artículos de acceso abierto (de 2022 a diciembre de 2026), solo el 6% se limita a personas adultas mayores de 25 años, alrededor de una cuarta parte de ellos se refiere a docentes y cerca del 2% estudia el aprendizaje en el puesto de trabajo en otras profesiones.
 
+[[granit-dgani-heutagogical-andragogical-challenges-teacher-education-2026|Granit-Dgani (2026)]] amplía ese argumento de quienes aprenden siendo adultos en general a la formación del profesorado al emparejar la andragogía con la heutagogía, la teoría del aprendizaje autodeterminado. En cuatro contextos israelíes, 196 reflexiones escritas procedentes de un equipo de una escuela de educación especial, un seminario para docentes en formación, un grupo de investigación-acción de profesorado universitario y formación en servicio describieron pequeños grupos de pares heterogéneos como el principal filtro para comprobar la salida de la IA y probar ideas en la práctica. El análisis produjo seis principios de implementación, desde una exposición inicial amplia hasta la indagación en profundidad y la integración consciente y transparente de la IA, y situó la autoridad del modelo en la capacidad de quien aprende adulto de dirigir la indagación y no en el control del instructor sobre las herramientas.
+
+[[guler-ai-adoption-swiss-adult-educators-2026|Güler (2026)]] empieza a llenar esa laguna con una encuesta a 123 educadores de personas adultas suizos en educación continua: la mayoría había usado IA generativa, el conocimiento y no la edad ni los años de experiencia era lo que seguía al uso, y más de la mitad dijo que el apoyo organizativo era inadecuado. El estudio es una muestra de conveniencia con autoinforme y un instrumento no validado, pero visibiliza el patrón de adopción a nivel del sector e identifica la privacidad y el desarrollo profesional como las barreras que nombran los educadores de adultos.
+
 ## Evidencia de los artículos conectados
+
+Los educadores de adultos y el profesorado escolar pueden sostener actitudes similares ante la IA mientras juzgan de forma distinta sus efectos en quien aprende. [[medveckis-experience-artificial-intelligence-digital-transformation-2026|Medveckis et al. (2026)]] encuestaron a docentes y educadores de adultos letones en programas de básica, secundaria, superior y desarrollo profesional. Ambos grupos usaban la IA ampliamente y la juzgaban como mejora del rendimiento y la eficiencia, sin diferencias significativas en la mayoría de los resultados; el profesorado sostenía actitudes laborales más favorables, mientras que los educadores de adultos valoraban más los impactos en la resolución de problemas, el empleo, el rendimiento laboral y la salud de quienes aprenden. La muestra es pequeña y autoseleccionada.
 
 - **Andragogía y delegación cognitiva con IA generativa.** [[andragogy-cognitive-delegation-genai-2026|Hyoung (2026)]] revisa las seis premisas andragógicas de Knowles bajo la delegación cognitiva mediada por IA y sostiene que completar una tarea sin ayuda visible de la IA no prueba una autodirección significativa. Deriva cinco dimensiones analíticas —la propiedad de la necesidad y de la meta, el control de la delegación, la calibración epistémica, la recuperabilidad cognitiva y la [[transfer-of-learning|transferencia]], y la [[motivation|autonomía motivacional]]— que tienden un puente entre el aprendizaje de adultos y [[cognitive-offloading|la delegación cognitiva]] y [[self-regulated-learning|el aprendizaje autorregulado]] para evaluar si quienes aprenden siguen siendo genuinamente autodirigidos en la era de la [[generative-ai|IA generativa]].
 

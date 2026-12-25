@@ -1,7 +1,7 @@
 ---
 title: Modelo SAMR
 created: "2026-09-28T19:10:33-04:00"
-updated: "2026-12-19T12:36:06-05:00"
+updated: "2026-12-25T18:20:39-05:00"
 type: concept
 foundations: [educational-development, learning-design, teacher-ai-competency]
 technology: [ai-technologies, technology-acceptance-model]
@@ -10,7 +10,7 @@ audience: [instructors, curriculum designers, researchers]
 level: [k 12, higher ed]
 confidence: high
 translation_of: concepts/samr-model
-source_updated: "2026-12-18T10:30:00-05:00"
+source_updated: "2026-12-21T14:20:59-05:00"
 translation_note: "Esta es una traducción automática de la página en inglés y todavía no ha sido revisada por una persona hablante nativa."
 contributors: [editor]
 ai_assist:
@@ -59,6 +59,8 @@ SAMR describe la profundidad de la transformación tecnológica de las tareas de
 SAMR se empareja con frecuencia con el [[icap-framework|marco ICAP]] porque ambos se alinean: los cuatro escenarios de la cocina al aprendizaje de [[thermomix-genai-education-analogy-2026|Rummel, Nachtigall y Panadero (2026)]] mapean los modos de [[student-engagement|implicación]] del ICAP sobre los niveles de SAMR —ICAP *Pasivo* con SAMR *Sustitución*, *Activo* con *Aumento*, *Constructivo* con *Modificación* e *Interactivo* con *Redefinición*—, ilustrando una progresión de la delegación pasiva a la coconstrucción interactiva.
 
 ## Evidencia de la investigación
+
+El profesorado que adopta la IA generativa por su cuenta puede adaptar y transformar las tareas de forma desigual. [[levy-nadav-teachers-perspectives-practices-regarding-integration-2026|Levy-Nadav et al. (2026)]] entrevistaron a 17 docentes de secundaria y clasificaron sus actividades de enseñanza-aprendizaje con el marco SAMR. Las tareas que el profesorado preparaba para sí mismo, como planes de clase e ítems de evaluación, se agrupaban en el aumento, mientras que las actividades que realizaba el estudiantado en clase aparecían en los cuatro niveles, incluida la redefinición. El profesorado describió un desplazamiento de su papel hacia la guía y la mediación, y vinculó su confianza a la competencia digital previa adquirida por su cuenta y no mediante formación profesional formal. La muestra cualitativa es pequeña y autoseleccionada.
 
 - **La integración de la IA en la educación superior es en gran medida incremental, no transformadora.** [[alsheikh-mapping-ai-integration-higher-education-2026|AlSheikh et al. (2026)]], en una revisión sistemática PRISMA de 22 estudios de intervención cribados de 959 registros, calificaron la integración de la IA con el modelo SAMR y encontraron que la mayoría de los estudios se agrupaban en el nivel de **Sustitución o Aumento**, con menos en Modificación y solo uno acercándose a la Redefinición. La IA se introducía típicamente para mejorar la práctica existente —dominada por la [[automated-assessment|automatización de la evaluación]] y el [[personalized-learning|apoyo al aprendizaje personalizado]]— y no para reconceptualizar los currículos o los [[learning-gains|resultados de aprendizaje]].
 - **El profesorado con experiencia en IA sigue en su mayoría en el nivel de Aumento.** En una encuesta a 150 docentes universitarios de EE. UU. reclutados por su experiencia en IA, la codificación SAMR de sus descripciones abiertas situó el 53,8% de los usos declarados en Aumento, el 23,7% en Modificación y el 4,8% en Redefinición ([[an-faculty-genai-adoption-samr-2026|An, Oh y Schlitz, 2026]]).

@@ -7,7 +7,7 @@ confidence: high
 connected_concepts: [business-education, ai-education, math-education, physics-education, chemistry-education, biology-education, cs-education, writing-education, language-learning, english-education, stem-education, teacher-education, medical-education, engineering-education, humanities-education, history-education, k-12, higher-ed, equity-in-ai-education, arts-and-media-education, design-education, information-technology, learning-sciences, nursing-education, vocational-education]
 connected_articles: [yang-pe-teachers-ai-perceptions-2026, xia-ai-interdisciplinary-higher-education-review-2026, llms-text-linguistics-teaching-2026, fowlin-operationalizing-learning-principles-ai, designing-ai-professional-development-itpack-2026, teaching-the-teachers-genai-tpk-review-2026, human-centered-ai-teacher-educators-2026, voicu-ai-interpretive-cognition-ssh-2026, becker-chatgpt-typology-physics-2026, code-review-genai-cs1, ai-writing-support-stage-ownership-2026, ai-engineering-education-balancing-act, ai-literacy-career-adaptability-business-2026, jiang-genai-activity-theory-disciplines-2026, jiang-ai-powered-simulation-nursing-education-2026, atif-dickson-deane-scaffold-shortcut-genai-srl-2026, ai-vocational-education-training-review, genai-architectural-design-studios, deceptive-overgeneralization-adaptive-learning-2026]
 created: "2026-09-28T20:10:03-04:00"
-updated: "2026-12-17T04:24:11-05:00"
+updated: "2026-12-25T18:20:39-05:00"
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1214
     role: translation
@@ -30,7 +30,7 @@ ai_assist:
     date: "2026-12-12"
     agent: hermes-agent
 translation_of: concepts/discipline-specific-aied
-source_updated: "2026-12-15T07:57:47-05:00"
+source_updated: "2026-12-24T07:45:00-05:00"
 translation_note: "Esta es una traducción automática de la página en inglés y todavía no ha sido revisada por una persona hablante nativa."
 contributors: [editor]
 ---
@@ -73,6 +73,7 @@ Varias áreas de conocimiento tienen páginas de concepto dedicadas:
 - **[[engineering-education|Ingeniería]]** — formación profesional, diseño y [[experiential-learning|aprendizaje práctico]], uso [[ethics|ético]] de la IA, evaluación [[embodied-learning|corporeizada]] y preparación para el mercado laboral en ingeniería.
 - **[[business-education|Empresa, economía y gestión]]** — la IA en la educación empresarial, económica y de gestión: marcos de IA generativa informados por el estudiantado, integración en el [[curriculum-design|currículo]] mediante alineación constructiva y preparación para una práctica profesional integrada con IA.
 - **[[humanities-education|Humanidades]]** — cognición interpretativa, autoría y construcción de significado en historia, filosofía, literatura y lenguas, el clúster junto al que se sitúan, y no dentro del cual, las páginas de [[arts-and-media-education|artes y medios]] y [[music-education|música]].
+- **[[history-education|Educación en historia]]** — pensamiento histórico, localización de fuentes e interpretación, con un clúster de 2026 sobre imágenes generadas por IA, práctica docente, testimonio del Holocausto y la base de evidencia del aprendizaje de la historia asistido por IA.
 - **[[social-sciences-education|Ciencias sociales]]** — educación cívica, gestión, economía y estudios ambientales: disciplinas que estudian a las personas en agregado, donde la IA cambia a la vez el método y la institución.
 - **[[professions-education|Profesiones]]** — los programas licenciados y acreditados (medicina, enfermería, derecho, docencia, diseño, biblioteconomía) cuya evaluación tiene que demostrar que el juicio certificado era del candidato.
 - **[[k-12|K-12]]** y **[[higher-ed|educación superior]]** — educación sobre la IA y con la IA en cada nivel.
@@ -129,7 +130,7 @@ Varias disciplinas siguen estando poco estudiadas y son buenas candidatas para t
 
 - **Derecho y [[legal-education|educación jurídica]]** — cobertura mínima: [[llm-turing-test-italian-legal-exams-2026|LLM y exámenes jurídicos italianos]].
 - **Psicología y orientación** — pocos artículos sobre IA en educación: [[hawkins-feedback-literacy-ai-essay-writing|alfabetización en retroalimentación con IA]], [[critical-genai-use-predictors|uso crítico de IA generativa]], [[adaptive-virtual-patient-psychotherapy-training|entrenamiento en psicoterapia con pacientes virtuales]].
-- **Historia** — solo artículos aislados: [[paternalistic-filter-llm-history-education|LLM y razonamiento histórico]].
+- **Historia** — ahora tiene su propia página de [[history-education|educación en historia]] y un clúster de 2026; la auditoría anterior de [[paternalistic-filter-llm-history-education|LLM y razonamiento histórico]] sigue siendo un estudio central.
 - **Educación física** — un [[qualitative-research|estudio cualitativo]] hasta ahora: 16 docentes universitarios describen un *efecto repulsivo de la disciplinariedad corporal*, sostienen que la IA no puede aportar corrección corporal ni conocimiento tácito, e informan de que el equipamiento de IA del departamento va a los equipos de élite y no a las clases generales ([[yang-pe-teachers-ai-perceptions-2026|Yang, Chen y Rao, 2026]]).
 - **Las artes (artes visuales, diseño, música, interpretación)** — cobertura emergente, ahora ordenada por hogar: la [[design-education|educación en diseño]] recoge el trabajo de taller de arquitectura, diseño de interiores y texto-imagen; la [[music-education|educación musical]] recoge la interpretación, la habilidad auditiva y la economía de la música grabada; la [[arts-and-media-education|educación en artes y medios]] conserva el arte visual, los medios digitales y la tecnología escénica, donde la evidencia es más escasa.
 

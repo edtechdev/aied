@@ -1,7 +1,7 @@
 ---
 title: "Oralidad y presentación"
 created: "2026-12-11T13:57:27-05:00"
-updated: "2026-12-17T04:24:11-05:00"
+updated: "2026-12-25T18:20:39-05:00"
 type: concept
 foundations: [ai-literacy]
 pedagogy: [scaffolding]
@@ -27,7 +27,7 @@ ai_assist:
     date: "2026-12-12"
     agent: hermes-agent
 translation_of: concepts/speaking-and-presentation
-source_updated: "2026-12-15T07:57:47-05:00"
+source_updated: "2026-12-20T17:25:08-05:00"
 translation_note: "Esta es una traducción automática de la página en inglés y todavía no ha sido revisada por una persona hablante nativa."
 ---
 
@@ -55,6 +55,8 @@ Tres páginas vecinas contienen material adyacente. La [[oral-assessment|evaluac
 
 **Las parejas de ensayo reducen la ansiedad, y la [[transfer-of-learning|transferencia]] no se observa.** [[ai-speaking-practice-communicative-readiness-2026|Wang y Li (2026)]] realizaron una encuesta a 708 [[multilingual-learning|aprendices de inglés]] y después un experimento de escenarios con 726 participantes que imaginaban prepararse con un asistente de voz o con una grabación de teléfono para una discusión grupal calificada o no calificada. En la encuesta, más práctica asistida por IA se asoció con una mayor disposición a comunicarse con personas y con menos ansiedad al hablar, y la ansiedad explicaba parte de la asociación. Los escenarios favorecieron al asistente de voz en ambas medidas. Ninguno de los dos estudios observó una conversación real, y la comparación de herramientas agrupó la voz con el diálogo, la capacidad de respuesta y la retroalimentación, así que no puede decir qué característica hizo el trabajo.
 
+[[abdelrady-speaking-impact-microsoft-365-copilot-2026|Abdelrady et al. (2026)]] aportan una comparación de aula que aborda parte de esa laguna. Cincuenta y dos estudiantes de grado de inglés como lengua extranjera en dos clases intactas practicaron la expresión oral durante ocho semanas, un grupo con chat de voz de Microsoft 365 Copilot y el otro con pares. El grupo de Copilot mejoró más en velocidad del habla, longitud media de las emisiones, toma de turnos, reparación y gestión del tema, y su tiempo de habla registrado subió mientras las puntuaciones de autonomía aumentaban. El estudio es un solo curso con clases intactas, pero traslada la evidencia del ensayo imaginado a la práctica de expresión oral en el aula.
+
 **Los sistemas de práctica retienen a quienes más los necesitan.** [[zou-continuance-intention-speaking-practice-ai-2026|Zou y colegas (2026)]] encuestaron a 245 estudiantes internacionales chinos en el Reino Unido y entrevistaron a 16 de ellos. La satisfacción y la [[technology-acceptance-model|utilidad percibida]] predijeron el uso continuado, como era de esperar. También lo hicieron tres factores de estrés aculturativo —el estrés académico, la insuficiencia lingüística y el aislamiento social—, que es el hallazgo que importa para la docencia: la retención sigue a la necesidad no cubierta, de modo que una aplicación de oralidad popular no es evidencia de que funcione.
 
 **Los entrenadores de IA pueden puntuar la puesta en escena, y la puntuación es la parte sólida.** Una [[automated-presentation-coaching|revisión del entrenamiento automatizado de presentaciones]] organiza el campo en cinco dimensiones: pronunciación segmental, acento léxico, prosodia suprasegmental, ritmo y fidelidad del contenido. Encuentra bien cubiertas las cuatro primeras y escasas las dos últimas, con la [[feedback|retroalimentación]] sobre el ritmo y el contenido como brechas persistentes. [[multimodal-affective-its-presentation|Suen y Hung (2026)]] llegan más lejos en la puesta en escena, puntuando presentaciones ante cámara en una escala conductualmente anclada de siete dimensiones a partir de señales faciales, vocales, textuales y oculomotoras. Con 204 [[adult-learning|aprendices adultos]] durante 30 días informan efectos de 0,39 a 0,90 DE en las siete dimensiones, que están entre los resultados más sólidos de esta literatura.
@@ -80,6 +82,8 @@ La ansiedad es el tercer hilo, y no es un indicador indirecto de competencia. La
 ## Dónde la evidencia es escasa
 
 Casi nada de aquí observa una audiencia real. Los estudios de ensayo miden intenciones y [[self-report-measures|autoinforme]]; los estudios de entrenamiento miden grabaciones puntuadas, no el desempeño posterior en una sala; el estudio de moderación mide valoraciones de una sesión. La oralidad es la única habilidad comunicativa en la que el resultado de interés —cómo le va a una persona frente a otras— es costoso de capturar, y el campo en gran medida no ha pagado ese costo.
+
+Los constructos entre el ensayo y la sala tampoco tienen nombre: la disposición a hablar con una pareja de IA, la disposición a ensayar hacia una tarea humana identificable y la disposición con personas después son constructos separados y no etapas, y solo la del medio se propone para llevar el ensayo al aula ([[chen-communicative-readiness-llm-language-teaching-2026|Chen y Faya-Ornia, 2026]]). Hasta que esa orientación se mida frente a la disposición a ensayar sin IA, una subida en la comodidad dirigida a la IA no puede leerse como preparación.
 
 La evidencia de aula también es escasa en transferencia. Un curso de oratoria, un docente, cuatro secciones. La revisión del entrenamiento de presentaciones encuentra que la retroalimentación a nivel de contenido es rara en todo el campo. Y ningún estudio de aquí sigue a un estudiante desde un ensayo entrenado hasta una presentación calificada y después hasta un entorno profesional.
 

@@ -1,7 +1,7 @@
 ---
 title: "¿Deberíamos usar detectores de IA?"
 created: "2026-09-22T18:29:10-04:00"
-updated: "2026-12-19T12:36:06-05:00"
+updated: "2026-12-25T18:20:39-05:00"
 type: faq
 connected_faqs: [redesign-assessment-ai-era, course-ai-policy, reduce-ai-cheating, addressing-common-misconceptions-ai-education, evidence-against-ai-detectors-education]
 connected_podcasts: [design-dont-detect, the-async-vacuum]
@@ -11,7 +11,7 @@ ethics: [equity-in-ai-education, trust, privacy, ai-use-disclosure]
 level: [higher ed]
 audience: [instructors, administrators, assessment professionals]
 institutions: [educational-policy-ai, governance]
-source_updated: "2026-12-19T10:51:21-05:00"
+source_updated: "2026-12-22T09:00:00-05:00"
 translation_of: faqs/should-we-use-ai-detectors
 translation_note: "Traducción automática de la página en inglés, todavía sin revisar por una persona hablante nativa."
 contributors: [editor]
@@ -73,6 +73,10 @@ Debajo de todo esto hay un problema de datos de referencia. Los detectores se en
 ## Mire las cifras de exactitud antes de citar una
 
 La prueba controlada más sólida examinó 642 resúmenes publicados en inglés de cuatro dominios y dos periodos. Con un umbral de 0,50, dos detectores comerciales señalaron la edición ligera con IA y conforme a las directrices en el 38 % al 80 % de los casos, señalaron los originales sin modificar de 2023-25 en el 9 % al 15 % (el trabajo no [[stem-education|STEM]] muy por encima del STEM, p<0,001) y, una vez que el texto había pasado por un servicio de humanización, detectaron menos del 4 % de las reescrituras etiquetadas como IA, una tasa de falsos negativos superior al 96 %. Los autores lo llaman un catch-22 de la integridad: los estudiantes que declaran y editan poco son los que la herramienta detecta, y los que se proponen evadirla no. Su recomendación es explícita: las puntuaciones de detector no deberían servir nunca como evidencia única de mala conducta ([[karr-ai-detection-humanization-2026|Karr, 2026]]).
+
+Las mezclas muestran un segundo modo de fallo. [[atamhenwan-combinations-human-written-words-llm-2026|Atamhenwan (2026)]] envió a través de Canvas con Turnitin integrado 81 guiones que mezclaban ensayos de gestión escritos por personas con salidas de ChatGPT, Copilot, Gemini y Grammarly, del 5% al 100%. Turnitin no devolvió puntuación para el guion totalmente humano, empezó a señalar a partir del 15% de texto de máquina, sobreinformó en el tramo medio-bajo y luego subinformó a partir del 70%; el texto de ChatGPT fue el más sistemáticamente pasado por alto. Los servicios de parafraseo eliminaron la señal en tres de los cuatro modelos. El porcentaje no es una estimación monótona de la cuota de máquina: se desvía al alza en la parte baja y a la baja en la parte alta, lo que hace especialmente difícil defender una acusación de uso parcial.
+
+Las pruebas de aislamiento con un detector reconocido y de alto rendimiento muestran la misma fragilidad sin que haya ninguna cuestión de autoría. [[investigation-pangram-ai-detector|Conway (2026)]] informa de una investigación de XDA, no de un estudio revisado por pares, que volvió a escanear artículos escritos por personas con Pangram. Cambiar un año movió un pasaje del 74,66% al 13,61%; sustituir cinco apóstrofos rectos por curvos llevó un extracto de DRAM del 21,39% al 0%; y cuatro exportaciones a PDF del mismo artículo produjeron 60,06% y 64,82% cuando dos espacios no separables pasaron a ser espacios ordinarios. Un artículo de ChatGPT de 806 palabras pedido en un registro de 2001 puntuó 100% humano; el mismo contenido pedido en un registro de 2026 puntuó 100% IA. La explicación del autor es que los clasificadores pueden aprender atajos temporales y de formato, pero la consecuencia para las políticas no depende de la explicación: una puntuación que cambia con el año, la puntuación tipográfica o la ruta de exportación no es un hallazgo sobre el estudiante.
 
 Las revisiones han dejado de intentar clasificar las herramientas entre sí. Una [[meta-analysis-systematic-review|revisión sistemática]] de 90 estudios publicados entre 2020 y 2026 informa de que las tasas de falsos positivos varían tanto de una herramienta a otra y de un entorno de evaluación a otro que la comparación [[quantitative-research|cuantitativa]] directa es imposible, y señala entre las causas el sesgo algorítmico y lingüístico, la comprensión contextual limitada, los rasgos lingüísticos de superficie y unos datos de entrenamiento insuficientemente diversos ([[maghami-ai-detection-false-positives-2026|Maghami, Ho y Camilleri (2026)]]). Los remedios que nombra son procesales y no técnicos: una práctica de detección transparente, la [[human-in-the-loop-ai|revisión humana]], la alfabetización en IA, una política institucional clara y una vía de apelación accesible.
 

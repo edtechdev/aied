@@ -1,13 +1,13 @@
 ---
 title: PLN educativo
 created: "2026-09-28T19:11:07-04:00"
-updated: "2026-12-17T04:24:11-05:00"
+updated: "2026-12-25T18:20:39-05:00"
 type: concept
 confidence: medium
 technology: [educational-nlp, intelligent-tutoring, student-modeling, knowledge-tracing, adaptive-learning]
 pedagogy: [scaffolding, socratic-method]
 translation_of: concepts/educational-nlp
-source_updated: "2026-12-16T03:20:22-05:00"
+source_updated: "2026-12-21T23:03:07-05:00"
 translation_note: "Traducción automática de la página en inglés, todavía sin revisar por una persona hablante nativa."
 contributors: [editor]
 ai_assist:
@@ -54,6 +54,10 @@ El procesamiento de lenguaje natural en educación aplica métodos computacional
 
 ## Aplicaciones documentadas en la investigación
 
+Los ejemplos de diccionario generados por ChatGPT pueden comprobarse frente a un instrumento parametrizado en lugar de una sola rúbrica de calidad, pero el instrumento muestra que algunas dimensiones lexicográficas caen fuera de las bandas establecidas para diccionarios. [[lyu-updated-standards-dictionary-examples-english-2026|Lyu et al. (2026)]] construyeron GDEEF a partir de los criterios GDEX, con 21 parámetros medibles en ocho dimensiones, varios calculados con herramientas de PLN y uno a partir de una puntuación de moderación, y luego compararon los ejemplos con diccionarios de aprendizaje establecidos y puntuaron salidas de dos modelos de chat. La muestra fueron 100 entradas de una lista de palabras con una categoría gramatical. No se recogieron datos de estudiantado.
+
+La personalidad inferida por IA puede complementar el autoinforme, pero no sustituye la pregunta de validez. [[abad-villaverde-personality-traits-female-entrepreneurship-assessment-2026|Abad-Villaverde et al. (2026)]] estudiaron a 409 estudiantes universitarios, correlacionando la autoconfianza emprendedora con facetas del Big Five inferidas por procesamiento de lenguaje natural a partir de narraciones breves en español. Modelos de bosque aleatorio predijeron una autopercepción emprendedora de un solo ítem con una exactitud modesta, y los perfiles de predictores difirieron por sexo aunque los niveles medios de autopercepción no. La autoconfianza se vinculó más claramente con un Neuroticismo bajo. Los autores presentan la inferencia basada en IA como un complemento de las medidas de autoinforme para reducir el sesgo de autopercepción, reconociendo a la vez la validez de evaluación no resuelta.
+
 - **Análisis del lenguaje del estudiantado.** [[llm-sentiment-analysis-education-research|La investigación sobre análisis de sentimiento asistido por LLM]] aplica el análisis de sentimiento basado en LLM a la investigación educativa, extrayendo señales emocionales y evaluativas del texto del estudiantado a escala, lo que alimenta la [[learning-analytics|analítica del aprendizaje]] y la [[affective-computing|computación afectiva]].
 - **Predicción y medición.** [[llm-item-difficulty-prediction|La predicción de la dificultad de los ítems con LLM]] y [[vocabulary-difficulty-prediction|la predicción de la dificultad del vocabulario]] usan modelos de lenguaje para estimar la dificultad de ítems y de textos, insumos centrales de la [[educational-measurement|medición educativa]], el [[adaptive-learning|aprendizaje adaptativo]] y los modelos de [[item-response-theory|teoría de respuesta al ítem]].
 - **Legibilidad y alineación con el [[curriculum-design|diseño curricular]].** Bird (2026) combina la clasificación de texto con transformers y características de lingüística computacional para clasificar literatura inglesa por Key Stage del Reino Unido, y alcanza un F1 de 0,996: un complemento basado en datos de [[vocabulary-difficulty-prediction|la predicción de la dificultad del vocabulario]] y [[llm-item-difficulty-prediction|la predicción de la dificultad de los ítems con LLM]] para la [[educational-measurement|medición educativa]] y la alineación con el nivel de lectura.
@@ -75,6 +79,8 @@ El procesamiento de lenguaje natural en educación aplica métodos computacional
 - **Etiquetado de conceptos a escala.** [[srjudge-knowledge-concept-tagging-2026|Yang et al. (2026)]] dividen el etiquetado de conceptos de conocimiento en un pipeline Seleccionar–Razonar–Juzgar —un modelo pequeño preselecciona conceptos candidatos, el LLM razona sobre la preselección y luego juzga—, elevando la exactitud del etiquetado en tres puntos de referencia al reducir el espacio de decisión del modelo.
 - **La segmentación y la clasificación de conceptos alimentan la generación de ítems.** [[cassano-llm-mcq-video-transcripts-2026|Cassano et al. (2026)]] segmentan las transcripciones de vídeos de [[online-teaching-and-learning|MOOC]] por tema y después extraen y clasifican los conceptos como esenciales, de apoyo u organizativos, cada uno con un título, un extracto, una explicación autónoma, marcas de tiempo y una categoría. La [[automated-question-generation|generación de preguntas]] se ejecuta entonces sobre el conjunto esencial, y los quince errores de ítem manifiestos se remontaron al paso de extracción.
 - **Las hojas de respuestas escritas a mano se resisten a los analizadores existentes.** Las derivaciones multilínea, la prosa y las fórmulas intercaladas, las tablas dibujadas a mano y el ruido de los tachados y los borrados escapan a los puntos de referencia de documentos impresos y de expresiones aisladas, así que el conjunto de datos HANS de hojas reales de matemáticas de octavo curso —5.213 imágenes de respuestas de 745 estudiantes en 18 tipos de problema— anota ese ruido y respalda un modelo de supresión de ruido que mejora el reconocimiento ([[hans-handwritten-answer-sheet-parsing-2026|Wu et al. (2026)]]).
+
+- **Las condiciones de transferencia exponen los límites de la puntuación.** Un modelo BERT multitarea alineado con una rúbrica puntuó explicaciones de estudiantes de grado sobre interacciones no covalentes con una exactitud de 0,91 en ítems de transferencia cercana y de 0,87 en ítems de transferencia lejana, pero sobrevaloró afirmaciones vagas, premió razonamiento no normativo vestido de vocabulario científico y perdió razonamiento alternativo válido ([[he-automated-scoring-constructed-responses-bert-2026|He et al., 2026]]).
 
 - **La fidelidad de entidades de las transcripciones ASR es una cuestión distinta de la exactitud léxica.** Al comparar cinco sistemas de [[speech-and-voice-technologies|reconocimiento de voz]] con una transcripción de referencia humana, [[wang-educational-video-transcripts-llm-analysis-2026|Wang, Pritchard y Rosenberg (2026)]] informan de la primera evidencia de fidelidad de entidades ASR/NER en esta literatura. Las tasas de error de palabra abarcaron del 2,43% (TurboScribe) al 15,32% (Vosk), mientras que la codificación de tipos de entidades de referencia en siete categorías vio a GPT-5.5 alcanzar una exactitud de 0,805 (κ = ,726) frente a 0,634 de spaCy (κ = ,488). El WER agregado por sí solo no puede certificar que la estructura de entidades sobreviviera a la transcripción.
 

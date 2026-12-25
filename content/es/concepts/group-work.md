@@ -1,7 +1,7 @@
 ---
 title: Trabajo en grupo
 created: "2026-09-28T21:09:40-04:00"
-updated: "2026-12-19T12:36:06-05:00"
+updated: "2026-12-25T18:20:39-05:00"
 type: concept
 foundations: [agency]
 pedagogy: [collaborative-learning]
@@ -43,7 +43,7 @@ ai_assist:
 connected_concepts: [pedagogical-patterns, ai-education, collaborative-learning, assessment, peer-assessment, academic-integrity, agency, authentic-assessment, ai-use-disclosure, higher-ed, teacher-education, formative-assessment, student-engagement, learning-design, problem-based-learning, sociocultural-learning]
 connected_articles: [nixon-social-cost-ai-teammate-2026, chen-zou-genai-group-assessment-agency-2026, jin-emergent-learner-agency-implicit-hai-2026, genai-counter-learner-groupthink-2025, xu-genai-collaborative-space-2026, hao-human-ai-collaborative-problem-solving-cognition, golrang-propact-pair-programming-2026, spritz-ai-disciplinary-mediation-student-teams-2026, oppenheimer-llms-collaborative-learning-partners-2026, polished-artifacts-fragile-engagement-2026, breideband-community-builder-cobi-2026, niari-ai-pedagogical-mediator-collaborative-learning, neurodivergent-computing-students, academic-league-of-ai-2026, teacher-student-agency-orchestration, dollinger-equitable-assessment-ai-2026, ethics-training-agents-group-ethics-discussion-2026, rothwell-ai-interpersonal-skills-undergraduate-teams-2026, elkhodr-assurance-design-embedding-sage-defend-2026]
 translation_of: concepts/group-work
-source_updated: "2026-12-19T10:05:25-05:00"
+source_updated: "2026-12-20T17:16:11-05:00"
 translation_note: "Esta es una traducción automática de la página en inglés y todavía no ha sido revisada por una persona hablante nativa."
 contributors: [editor]
 ---
@@ -115,6 +115,8 @@ Una segunda línea de investigación trata la IA como participante y no como her
 ### El riesgo epistémico de un producto pulido
 
 [[polished-artifacts-fragile-engagement-2026|Cress y Kimmerle]] conceptualiza el riesgo de un menor esfuerzo epistémico cuando quienes aprenden usan IA para producir artefactos de conocimiento pulidos: [[automation-bias|sesgo de automatización]] en el lado sociocognitivo y cierre epistémico inducido por el artefacto acabado en el otro. El remedio es estructurar la IA como interlocutora argumentativa o cuestionadora que preserve el conflicto. El contrapunto viene de [[oppenheimer-llms-collaborative-learning-partners-2026|Oppenheimer et al.]], que encontraron que cuando los LLM actúan como compañeros críticos y el estudiantado refuta activamente sus afirmaciones, quienes aprenden se comportan como consumidores críticos que preservan en lugar de [[cognitive-surrender|rendir]] el conflicto cognitivo de la crítica. La diferencia entre un compañero que da respuestas y un interlocutor que desafía es lo que determina si el trabajo en grupo con IA construye el pensamiento o lo elude.
+
+[[elkhodr-assurance-design-embedding-sage-defend-2026|Elkhodr y Gide (2026)]] proponen un punto de control de garantía independiente del formato para ese riesgo. En el marco SAGE, el paso Defend exige una demostración directa del razonamiento, con un desafío ajustado al resultado y no al artefacto, porque los registros de proceso y las declaraciones no pueden establecer la autoría de una entrega grupal. La propuesta es conceptual y se apoya en tres implementaciones a nivel de unidad, pero nombra la consecuencia de diseño de esa advertencia: si el razonamiento del grupo no deja rastro en el entregable, la garantía tiene que incorporarse a la secuencia de evaluación y no recuperarse tras la entrega.
 
 ### Apoyo a nivel de aula y no evaluativo
 

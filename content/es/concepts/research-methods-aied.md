@@ -12,7 +12,7 @@ methods: [ai-ed-evaluation, benchmark, rct, research-methods-aied]
 connected_concepts: [longitudinal-research, interpreting-and-applying-aied-research, ai-ed-evaluation, rct, benchmark, meta-analysis-systematic-review, ai-assisted-educational-research, educational-measurement, assessment-validity, simulation, ai-education, higher-ed, limitations-in-aied-research, learning-gains, theory-development-aied, qualitative-research, quantitative-research, mixed-methods-research, design-based-research, usability-research, self-report-measures, learning-sciences, discourse-analysis]
 connected_articles: [ai-methodologies-science-education-research-2026, access-not-enough-ai-tutoring-2026, genai-can-harm-teaching-rct-2026, genai-over-reliance-learning-2026, acceptance-ai-english-tools-2026, hazra-safetutors-pedagogical-safety-2026, zerkouk-comprehensive-review-its-2025, ai-assisted-collaborative-learning-model-dbr, teachbench-llm-teaching-evaluation, ground-truth-reliability-aied, llm-student-simulation-teacher-insights, raise-framework-ai-education-reporting-2026, ai-lms-middle-school-longitudinal, ai-in-the-wild-college, same-ai-different-pathways, tep-aied-model-reporting-2026, t2i-competence-paradox-2026, rismanchian-ai-education-four-decades-aixed-2026, weidlich-chatgpt-effect-search-cause-2025, bartos-ai-learning-meta-meta-analysis-2026, oneill-presumed-effective-meta-analysis-2026, synthetic-educational-data-structural-fidelity-2026, porcaro-ai-grading-benchmark-2026, nouri-ai-research-methodology-students-2026, alsamani-ai-visual-instruction-dyslexia-2026, zawacki-richter-ai-evidence-synthesis-odde-2026, reboucas-de-lira-cognitive-competences-mixai-reflective-portfolios-2026]
 created: "2026-09-25T03:54:15-04:00"
-updated: "2026-12-17T04:24:11-05:00"
+updated: "2026-12-25T18:20:39-05:00"
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1214
     role: translation
@@ -39,7 +39,7 @@ ai_assist:
     date: "2026-12-12"
     agent: hermes-agent
 translation_of: concepts/research-methods-aied
-source_updated: "2026-12-15T17:05:00-05:00"
+source_updated: "2026-12-25T12:25:07-05:00"
 translation_note: "Esta es una traducción automática de la página en inglés y todavía no ha sido revisada por una persona hablante nativa."
 contributors: [editor]
 ---
@@ -154,6 +154,8 @@ La evaluación computacional evalúa los [[ai-technologies|sistemas de IA]] dire
 
 Más allá de las grandes familias, la investigación también usa diseños **[[longitudinal-research|longitudinales]]** que siguen a quien aprende a lo largo del tiempo ([[ai-lms-middle-school-longitudinal|un estudio longitudinal de un LMS]]), estudios **de caso y en condiciones reales** sobre un uso auténtico ([[ai-in-the-wild-college|un análisis a gran escala de interacciones reales del estudiantado]]) y estudios de **simulación** en los que los LLM hacen las veces de estudiantes o de pacientes ([[llm-student-simulation-teacher-insights|los LLM como estudiantes simulados]], [[simulation|simulación]]). Estos cambian amplitud o control por realismo y por acceso a fenómenos que de otro modo son difíciles de observar.
 
+Los diseños experimentales de caso único establecen una relación funcional sin una muestra grande al escalonar la introducción de una intervención entre participantes hasta que cada línea base se estabiliza. En un estudio de sondas múltiples con tres lectores de cuarto grado con dislexia, las ilustraciones narrativas generadas por IA coincidieron con una subida de cerca de cero hasta el criterio de dominio del 80% ([[alsamani-ai-visual-instruction-dyslexia-2026|Alsamani y Alsamiri, 2026]]).
+
 ### Métodos de consenso de expertos: la técnica Delphi
 
 El método Delphi es una técnica estructurada para establecer un **consenso de expertos** sobre una cuestión cuya respuesta todavía no se conoce empíricamente; se usa sobre todo para desarrollar marcos, listas de competencias y definiciones con los que puedan estar de acuerdo quienes ejercen la práctica y quienes investigan. En un estudio Delphi, un panel de expertos responde a rondas sucesivas de cuestionarios; tras cada ronda se devuelve un resumen anonimizado de las respuestas del grupo, y los expertos revisan sus respuestas hasta que el grupo converge en un acuerdo (definido normalmente por un umbral preestablecido, por ejemplo el 75%). Es una forma de construir validez de constructo y consenso profesional mediante una consulta iterativa y anonimizada, y no mediante una única encuesta o votación.
@@ -176,6 +178,10 @@ La elección del método sigue a la pregunta de investigación. Las preguntas so
 
 Igual de importante es leer cualquier estudio con conciencia de los **límites transversales** que afectan a la investigación en AIED en su conjunto: las restricciones metodológicas, el ritmo rápido del cambio en la IA frente a una publicación lenta, las carencias de reproducibilidad y de prácticas FAIR, la dependencia de herramientas propietarias y un uso débil o acrítico de la teoría. Véase [[limitations-in-aied-research|las limitaciones de la investigación en AIEd]].
 
+Zawacki-Richter et al. (2026) ofrecen cinco principios para la síntesis de evidencia aumentada por IA: criterios antes de la automatización, división transparente del trabajo, validación sistemática, responsabilidad epistémica de quien investiga y pistas de auditoría reproducibles; el marco convierte la revisión asistida por IA en un conjunto de decisiones humano–IA documentadas en lugar de en una salida de caja negra ([[zawacki-richter-ai-evidence-synthesis-odde-2026|Zawacki-Richter et al., 2026]]).
+
+Rebouças de Lira et al. (2026) analizaron 22 portafolios reflexivos de seis investigadores usando el flujo de trabajo MIXAI y encontraron que el pensamiento analítico, abstracto e integrador se activaron de forma distinta durante el análisis cualitativo apoyado por IA generativa ([[reboucas-de-lira-cognitive-competences-mixai-reflective-portfolios-2026|Lira et al., 2026]]).
+
 ## Contraste entre las principales tradiciones de investigación
 
 Las tres grandes tradiciones de investigación (la [[quantitative-research|cuantitativa]], la [[qualitative-research|cualitativa]] y la experimental) difieren en lo fundamental en lo que pueden afirmar, lo que sacrifican y cuándo es apropiada cada una. Comprender estos contrastes es esencial tanto para diseñar como para leer investigación sobre IA en la educación.
@@ -192,7 +198,9 @@ Las tres grandes tradiciones de investigación (la [[quantitative-research|cuant
 | Validez ecológica | Moderada | Alta | Más baja (condiciones artificiales) |
 
 - **La [[quantitative-research|investigación cuantitativa]]** mide y modela relaciones entre variables: encuestas, SEM/PLS-SEM, medición, seguimiento longitudinal. Aporta amplitud, precisión y generalizabilidad, pero no puede establecer causalidad a partir de datos transversales y hereda las limitaciones de la [[educational-measurement|medición]] (incluido el sesgo de autoinforme).
-- **La [[qualitative-research|investigación cualitativa]]** interpreta el significado y la experiencia: entrevistas, grupos de discusión, análisis temático, teoría fundamentada, fenomenografía, análisis del discurso, observación y etnografía, estudios de caso. Aporta profundidad, mecanismo y construcción de teoría (véase [[theory-development-aied|desarrollo teórico]]) pero una generalizabilidad limitada y un apoyo causal débil.
+- **La [[qualitative-research|investigación cualitativa]]** interpreta el significado y la experiencia: entrevistas, grupos de discusión, análisis temático, teoría fundamentada, fenomenografía, [[discourse-analysis|análisis del discurso]], observación y etnografía, estudios de caso. Aporta profundidad, mecanismo y construcción de teoría (véase [[theory-development-aied|desarrollo teórico]]) pero una generalizabilidad limitada y un apoyo causal débil.
+El [[discourse-analysis|análisis del discurso]] abarca estudios de encuadre público y de políticas, así como el habla codificada de aula, y cada línea conlleva estándares de validez distintos.
+
 - **Los diseños experimentales y cuasi experimentales** (véase [[rct|ECA]]) estiman efectos causales mediante asignación aleatoria o comparación emparejada: el estándar de referencia para la validez interna, a costa del coste, la velocidad y la validez ecológica.
 
 ### Los vínculos con la medición y los métodos mixtos

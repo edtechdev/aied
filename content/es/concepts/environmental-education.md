@@ -1,7 +1,7 @@
 ---
 title: "Educación ambiental"
 created: "2026-09-28T18:15:49-04:00"
-updated: "2026-12-17T04:24:11-05:00"
+updated: "2026-12-25T18:20:39-05:00"
 type: concept
 foundations: [ai-education]
 pedagogy: [inquiry-based-learning, situated-learning, critical-pedagogy]
@@ -13,7 +13,7 @@ confidence: medium
 connected_concepts: [sustainability, global-south, critical-pedagogy, inquiry-based-learning, science-education, engineering-education, teacher-education, curriculum-design, ethics, governance]
 connected_articles: [daniel-ai-sustainability-scoping-review-2026, ai-assisted-inquiry-ssi-climate, aied-carbon-footprint-reporting, llm-environmental-impact-student-usage-2026, shen-sustainable-ai-knowledge-base-cs-education-2026, liu-ai-sustainable-engineering-education-2026, riandi-teacher-ai-green-energy-education-2026, talebzadeh-ai-green-education-2026, alsuhaymi-sustainable-education-ai-digitalization-2026, zhu-e3-hot-embodied-intelligence-sustainable-learning, beghi-teaching-environmental-science-communication-multimodal-2026]
 translation_of: concepts/environmental-education
-source_updated: "2026-12-15T07:57:47-05:00"
+source_updated: "2026-12-21T06:13:49-05:00"
 translation_note: "Esta es una traducción automática de la página en inglés y todavía no ha sido revisada por una persona hablante nativa."
 contributors: [editor]
 ai_assist:
@@ -60,6 +60,8 @@ La evidencia más sólida es un cuasi-experimento de tres grupos que usa el camb
 En el plano del [[curriculum-design|currículo]], el marco AI-SEE integra la IA en todo un [[engineering-education|currículo de ingeniería]] en cuatro pilares (impulsado por la inteligencia, empoderado por lo verde, liderazgo responsable, integrado con la práctica) en lugar de como un módulo de sostenibilidad añadido; un piloto con 144 estudiantes informó de mejoras en la conciencia de sostenibilidad y en la [[student-engagement|implicación]] conductual en los niveles personal, académico, profesional y social. Los autores advierten de que se trata de evidencia de entrevistas de una sola institución, autoinformada y en un único punto temporal, de un programa chino de transporte.([[liu-ai-sustainable-engineering-education-2026|Liu, 2026]])
 
 Dos estudios más pequeños cubren el lado del diseño. El [[learning-design|diseño instruccional]] asistido por IA bajo restricciones de Pedagogía del Desarrollo Sostenible mejoró los planes de clase del profesorado en formación con un efecto inverosímilmente grande (d = 2,80, 28 equipos, sin grupo de control). Por separado, un estudio de ecuaciones estructurales con 122 docentes en activo encontró que el uso *práctico* de la IA en tareas de ciencia y energía verde, más la participación en el desarrollo de materiales alineados con la EDS, predecía la capacidad de integración de la IA, mientras que el conocimiento y las actitudes abstractas sobre la IA no lo hacían, aunque un [[self-report-measures|cuestionario]] dicotómico y un constructo débil de conocimiento limitan hasta dónde puede generalizarse.([[talebzadeh-ai-green-education-2026|Talebzadeh, 2026]])([[riandi-teacher-ai-green-energy-education-2026|Riandi, 2026]])
+
+La comunicación es un resultado ausente en esta literatura. [[beghi-teaching-environmental-science-communication-multimodal-2026|Beghi et al. (2026)]] proponen un marco de tres niveles para la comunicación de la ciencia ambiental a través de los niveles micro, meso y macro, y lo exploran mediante seis casos aplicados, entre ellos senderos glaciológicos, un juego de huella de carbono y una exposición mejorada con IA generativa. Informan de la multimodalidad como el principio recurrente y señalan que los formatos inmersivos y apoyados por IA pueden ampliar la implicación, pero la evaluación siguió siendo desigual y el marco es un andamiaje exploratorio y no un modelo validado.
 
 Los entornos al aire libre y de campo son una línea propia, y la más escasa. Una revisión preliminar identificó 60 registros, evaluó 24 textos completos e incluyó 12 estudios sobre IA en educación al aire libre; las aplicaciones se agruparon en clasificación asistida, calidad de los datos, documentación y generación de hipótesis, casi todas en contextos de secundaria o de investigación, y los autores no encontraron evidencia sólida de mejores resultados de aprendizaje. Su ciclo de seis fases sitúa la [[inquiry-based-learning|indagación]] en primer lugar: la IA aparece solo en la cuarta fase, después de que el estudiantado haya comprometido hipótesis sin ella, y cada resultado se contrasta con la observación, las guías de campo y el educador ([[peluso-cassese-outdoor-education-ai-framework-2026|Peluso Cassese et al., 2026]]).
 

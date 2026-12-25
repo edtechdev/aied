@@ -1,7 +1,7 @@
 ---
 title: Punto de referencia
 created: "2026-09-28T21:03:34-04:00"
-updated: "2026-12-19T12:36:06-05:00"
+updated: "2026-12-25T18:20:39-05:00"
 type: concept
 technology: [generative-ai, llm]
 assessment: [assessment]
@@ -10,7 +10,7 @@ page_kind: [evaluation]
 confidence: high
 methods: [ai-ed-evaluation, benchmark]
 translation_of: concepts/benchmark
-source_updated: "2026-12-17T20:22:47-05:00"
+source_updated: "2026-12-21T23:03:07-05:00"
 translation_note: "Esta es una traducción automática de la página en inglés y todavía no ha sido revisada por una persona hablante nativa."
 contributors: [editor]
 ai_assist:
@@ -76,6 +76,8 @@ Los puntos de referencia constituyen la base probatoria de la [[ai-education|inv
 
 ## Por qué los puntos de referencia importan en la IAED
 
+Physics-IQ Verified muestra que las vistas de cámara de un punto de referencia pueden estar fuertemente correlacionadas y que las brechas en la clasificación pueden ser más estrechas que los intervalos emparejados, así que el remuestreo a nivel de configuración importa más que el número de clips. [[kachroo-different-students-different-physics-teacher-2026|Kachroo (2026)]] compara estudiantes destilados de vídeo con sus docentes en predicción física, y encuentra que la dirección de la diferencia depende de qué punto de control del estudiante se use. Las tres vistas de cámara de cada configuración física se comportan como observaciones correlacionadas, y los clips generados siguen moviéndose después de que los reales se detienen. Es un punto de referencia, dos generaciones de modelos y un laboratorio.
+
 Los puntos de referencia se conectan con la [[ai-ed-evaluation|evaluación de la IA educativa]] y la [[assessment-validity|validez de la evaluación]]: sin puntos de referencia rigurosos, las afirmaciones sobre la eficacia de la [[intelligent-tutoring|tutoría con IA]] no son verificables. También se cruzan con la [[bias-mitigation|mitigación de sesgos]], ya que el diseño de un punto de referencia puede codificar o amplificar sesgos. La tensión entre el rendimiento en puntos de referencia y la utilidad en el mundo real se explora en varios artículos, y conecta con las preocupaciones sobre la [[transfer-of-learning|transferencia del aprendizaje]] en aplicaciones de [[generative-ai|IA generativa]].
 
 - **Los puntos de referencia de diagnóstico exponen un exceso de confianza probatoria.** En [[llm-cognitive-diagnosis-handwritten-math|MathCog]], los 18 LLM evaluados quedaron por debajo de un F1 macro de 0,5 en 3.036 veredictos de matemáticas manuscritas anotados por docentes, sobreatribuyendo fuerza probatoria y fabricando citas de evidencia, fallos que los autores cuantifican con las métricas OverAttr y FalseAttr.
@@ -119,6 +121,8 @@ Los puntos de referencia se conectan con la [[ai-ed-evaluation|evaluación de la
 La regla de emparejamiento forma parte de la medición, y su tamaño no es marginal. [[nkrumah-ai-skill-extraction-engineering-2026|Nkrumah y sus colegas (2026)]] puntuaron 11 configuraciones —modelos de embeddings, configuraciones de LLM [[generative-ai|generativas]] y un agente ReAct— frente a un benchmark anotado con ESCO de 926 muestras de ofertas de empleo que contenían 1.696 competencias de referencia, y volvieron a puntuar cada una mediante una canalización de emparejamiento de ocho capas. La canalización iba de la coincidencia exacta de cadenas a un umbral de similitud de embeddings de 0,85, y la recuperación medida subió entre 11 y 72 puntos porcentuales en las 11 configuraciones. El mayor salto, de 70,9 puntos, correspondió a Gemini 2.5 Pro con cadena de pensamiento, cuyas descripciones coincidían semánticamente con las etiquetas de referencia pero rara vez de forma léxica: un vuelco que los autores leen como evidencia de que la evaluación por coincidencia exacta medía tanto el formato como la capacidad.
 
 ## Dónde viven los puntos de referencia
+
+Un examen nacional puede poner a prueba a los modelos frente al estudiantado que realmente lo hizo. [[yacobson-benchmarking-standard-chemistry-exams-llms-2026|Yacobson et al. (2026)]] reunieron 120 ítems de opción múltiple de quince años del examen de matriculación de química israelí y probaron tres modelos comerciales en dos condiciones de prompt. Todos los modelos puntuaron por debajo del promedio del estudiantado, incluso con ejemplos resueltos; las puntuaciones de los modelos variaron entre años de examen mientras que las del estudiantado se mantuvieron estables. Los elementos visuales y la resolución de problemas en varias etapas predijeron una menor exactitud, mientras que el nivel de Bloom y la dificultad humana del ítem no lo hicieron. La revisión de expertos vinculó varios errores a concepciones erróneas familiares del estudiantado.
 
 Un punto de referencia no siempre es un artículo. Tres superficies concentran hoy la mayor parte de la lectura operativa, y difieren en lo que permiten comprobar a quien lee.
 

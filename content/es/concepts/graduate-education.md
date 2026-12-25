@@ -1,14 +1,14 @@
 ---
 title: "Educación de posgrado"
 created: "2026-11-15T10:10:19-05:00"
-updated: "2026-12-17T04:24:11-05:00"
+updated: "2026-12-25T18:20:39-05:00"
 type: concept
 pedagogy: [professional-training, self-regulated-learning, scaffolding, metacognition, collaborative-learning]
 technology: [generative-ai, llm, simulation, intelligent-tutoring, learning-analytics]
 level: [graduate, higher ed]
 confidence: medium
 translation_of: concepts/graduate-education
-source_updated: "2026-12-15T07:57:47-05:00"
+source_updated: "2026-12-21T14:20:59-05:00"
 translation_note: "Esta es una traducción automática de la página en inglés y todavía no ha sido revisada por una persona hablante nativa."
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1214
@@ -34,6 +34,8 @@ connected_articles: [genai-medical-education-transformation-review-2026, packard
 
 *Esta es una traducción automática de la página en inglés y todavía no ha sido revisada por una persona hablante nativa.*
 
+> **Educación de posgrado** — estudio avanzado después de un título de grado, en programas de máster, doctorado o profesional, donde los candidatos aprenden a formular preguntas, producir evidencia y defender sus conclusiones.
+
 > **Síntesis:** La educación de posgrado es el nivel en el que la IA deja de ser una ayuda de estudio y empieza a competir con el artefacto que certifica un título: el capítulo de tesis, la lectura diagnóstica, el encuentro clínico, el ensayo de admisión. Los estudios que existen se agrupan en programas profesionales y clínicos, donde la tutoría, los [[simulation|pacientes simulados]] y el apoyo a la decisión producen ganancias a corto plazo, y en la literatura de [[assessment|evaluación]], donde las mismas herramientas debilitan el valor probatorio del texto no supervisado. La supervisión es el entorno menos estudiado y más consecuente, y su evidencia ahora se mide pero es correlacional, con la mayor parte de la orientación todavía como argumento de diseño.
 
 ## Preguntas para reflexionar
@@ -57,6 +59,7 @@ Un producto pulido solía ser evidencia razonable de que su autor entendía el t
 - **Una reunión de investigación puede diseñarse para exponer el razonamiento.** Prunuske y Adams-Phillips proponen tres ventanas para las reuniones de laboratorio: calibración [[metacognition|metacognitiva]], explicación conceptual y construcción [[collaborative-learning|colaborativa]] de sentido, cada una con preguntas diagnósticas. Su caso ilustrativo es un resumen de IA que nunca vio los registros de la incubadora, y un técnico que se quedó callado. Es un artículo de perspectiva sin datos ([[prunuske-cognitive-windows-research-meetings-2026|Prunuske and Adams-Phillips, 2026]]).
 
 - **La declaración registra el uso; no establece la garantía.** Mirończuk separa la delegación rutinaria de la [[cognitive-offloading|delegación cognitiva]], en la que una salida moldea qué afirmaciones o métodos cuentan. Alrededor del 70 % de las revistas analizadas tienen [[educational-policy-ai|políticas de IA]], y sin embargo la declaración explícita aparece en aproximadamente el 0.1 % de las publicaciones desde 2023 ([[authorial-warrant-ai-supported-scholarship-2026|Mirończuk, 2026]]).
+- La alfabetización en IA para investigadores se está separando de los marcos orientados al estudiantado. [[parker-defining-assessing-literacy-researchers-across-2026|Parker y Becker (2026)]] amplían a Bourdieu para tratar la IA generativa como un intermediario cultural que moldea las normas académicas a través de los datos de entrenamiento y el diseño de la interfaz, desplazando la responsabilidad desde un agente identificable. Adaptan la alfabetización funcional, crítica y retórica en un mapa de capacidades y una rúbrica a lo largo del ciclo de vida de la investigación. La retroalimentación de profesionales informó las herramientas, pero los autores no informan de validación formal.
 
 - **La autoría puede evaluarse aparte de la calidad del producto.** Rothwell separa la calidad del producto, la procedencia, la capacidad demostrada y el aprendizaje como cambio, y luego define la propiedad cognitiva en ocho indicadores. Su evaluación mutua hace que el alumnado evalúe primero, que el [[teacher-role|profesorado]] evalúe de forma independiente y que el desacuerdo se convierta en objeto de indagación ([[assessing-learning-when-ai-produces-product-2026|Rothwell, 2026]]).
 
@@ -104,7 +107,11 @@ La [[automated-assessment|calificación automatizada]] entra con cautela. Cuatro
 
 La literatura sobre empleabilidad es en su mayor parte una promesa. Una síntesis de 46 publicaciones organiza la ruta del aprendizaje apoyado por IA al empleo a través del compromiso cognitivo, la [[self-efficacy|autoeficacia]] y la [[career-development-and-readiness|adaptabilidad profesional]], y luego encuentra que casi todo lo medido se sitúa en el extremo proximal: compromiso, confianza, empleabilidad percibida. Pocos estudios midieron el empleo siquiera ([[kong-ai-employability-cognitive-engagement-2026|Kong and Zhang, 2026]]).
 
+Entre quienes obtienen el doctorado en Estados Unidos con compromisos de empleo definidos ([[puri-rethinking-doctoral-careers-ai-reshaped-academy-2026|Puri y Dubey, 2026]]), la proporción que entra en la academia cayó del 48 por ciento en 2001 al 36 por ciento en 2021, así que las carreras no académicas son el destino mayoritario y no un recurso de reserva. A medida que la IA generativa reduce el coste de la ejecución rutinaria, los programas de doctorado pueden tratar esas carreras como resultados diseñados y publicar datos de destino a nivel de programa para los solicitantes antes de la matrícula.
+
 El constructo de alfabetización está mejor especificado que medido. Zhi, Yang y Huang entrevistaron a 14 profesores que supervisan a estudiantes de máster y doctorado y derivaron cinco dimensiones, desde la base cognitiva y las habilidades operativas hasta el [[critical-thinking|pensamiento de orden superior]], la [[reflection|reflexión]] metacognitiva y la responsabilidad ética. Su escala de 15 ítems se ajustó a 308 estudiantes de posgrado, pero cada indicador es un único ítem autodeclarado ([[zhi-modeling-measuring-graduate-genai-literacy-2026|Zhi, 2026]]).
+
+El estudiantado también construye sus propias reglas cuando la orientación institucional se retrasa. [[parra-graduate-students-frontier-genai-emerging-2026|Parra et al. (2026)]] usaron una encuesta descriptiva cualitativa de 24 estudiantes de posgrado en cursos en línea de tecnología educativa en una universidad de la frontera suroeste. El estudiantado pasó de una exposición previa limitada a un uso impulsado por propósitos para la lluvia de ideas, la escritura y la enseñanza; enmarcaron la IA generativa como una pareja colaborativa, pero plantearon preocupaciones de exactitud, dependencia excesiva, equidad e integridad, y describieron la política como fragmentada y normalmente fijada curso por curso.
 
 Dos hallazgos sobre el [[curriculum-design|currículo]] importan para los supervisores. Entre 36 programas estadounidenses de IA en salud, el 80.6 % enseñaba [[ethics|ética]] y el 22.2 % enseñaba procedencia de datos en el nivel que los autores fijaron, y el 76.1 % del profesorado nombrado provenía de disciplinas computacionales frente al 3.3 % de las ciencias sociales o las [[humanities-education|humanidades]]. Entre 1,157 estudiantes de posgrado en China, la dependencia funcional de la IA generativa se asoció con una mayor [[creativity|creatividad]] investigadora [[self-report-measures|autodeclarada]] (β = 0.457) mucho más que la dependencia existencial (β = 0.147), con el pensamiento crítico cargando cerca del 85 % de la ruta funcional.
 
@@ -133,9 +140,13 @@ La educación de posgrado hereda los problemas sectoriales de integridad, [[asse
 
 ## La IA generativa en el desarrollo doctoral
 
+La IA generativa puede actuar como un intermediario de frontera en el trabajo doctoral interdisciplinario. [[naganuma-doctoral-students-interdisciplinary-proposal-development-2026|Naganuma et al. (2026)]] estudiaron un taller de tres días en el que 14 estudiantes doctorales de campos distintos construyeron propuestas de investigación conjuntas, usando análisis de redes, análisis de conversación y análisis de redes epistémicas de dos equipos de alto rendimiento. La IA generativa sembró objetos frontera que el estudiantado filtró mediante juicios de promesa, y la experiencia propia del estudiantado apareció más después. Los autores sostienen que la agencia epistémica emergió a través de la interacción en lugar de quedar desplazada. Dos equipos seleccionados en un taller muestran una posibilidad, no un efecto establecido.
+
 Los programas de doctorado adoptan la IAG en dos direcciones a la vez —como instrumento de investigación y como algo que los candidatos deben aprender a enseñar—, y un estudio de investigación-acción participativa de 2026 en Cuba comprobó si una sola secuencia podía servir a ambas. Treinta y cuatro candidatos doctorales que además enseñan trabajaron con un único modelo integrado (el modelo Dr. I.D.E.A.) en el que la investigación y las competencias digitales y pedagógico-creativas apoyadas por IA se ejercitaban sobre la misma tarea auténtica. Los 34 integraron la IAG en un curso, 26 sostuvieron un rediseño documentado durante al menos tres semanas y 25 seguían usando prácticas apoyadas por IA en el seguimiento.([[idea-model-doctoral-education-genai-2026|Padrón Alvarez y Estrada Molina, 2026]])
 
 Las ganancias de competencia autoinformadas (d = 1,69 a 2,10) deben leerse como cambio percibido sin grupo de comparación; la contribución duradera es la capa de operación: categorías de uso co-construidas, bitácoras individuales de uso de IA y verificación obligatoria en bases de datos indexadas.
+
+Un modelo puede conectar esa capa de operación con la supervisión doctoral en general. [[brown-promise-paradox-doctoral-education-2026|Brown y Shelton (2026)]] proponen un modelo adaptativo de apoyo con IA que operacionaliza la autonomía apoyada en las dimensiones cognitiva, afectiva y social, con la IA actuando como una amistad crítica siempre disponible cuyo andamiaje se desvanece a medida que crece la experiencia. Sostienen que esto puede aliviar el aislamiento y la deserción mientras preserva la agencia y la propiedad intelectual, pero solo si los programas protegen la integridad académica, la privacidad del estudiantado y el uso transparente mediante gobernanza y formación en alfabetización en IA; el modelo sigue sin probarse.
 
 ## Concepciones erróneas
 

@@ -1,7 +1,7 @@
 ---
 title: Pensamiento computacional
 created: "2026-09-28T19:11:16-04:00"
-updated: "2026-12-17T04:24:11-05:00"
+updated: "2026-12-25T18:20:39-05:00"
 type: concept
 foundations: [ai-literacy]
 technology: [adaptive-learning, generative-ai, llm, prompt-engineering]
@@ -9,7 +9,7 @@ discipline: [cs education, stem education]
 level: [k 12]
 confidence: high
 translation_of: concepts/computational-thinking
-source_updated: "2026-12-15T17:05:00-05:00"
+source_updated: "2026-12-21T12:28:47-05:00"
 translation_note: "Esta es una traducción automática de la página en inglés y todavía no ha sido revisada por una persona hablante nativa."
 contributors: [editor]
 ai_assist:
@@ -45,6 +45,8 @@ connected_articles: [ai-pbl-computational-thinking-2026, computational-thinking-
 ## Introducción
 
 ## El pensamiento computacional en un aula de la era de la IA
+
+Las subhabilidades del pensamiento computacional pueden moldear cómo se acercan al uso de IA generativa quienes aprenden idiomas. [[rahimi-shaping-driven-language-learners-learning-2026|Rahimi y Faskhodi (2026)]] combinaron un modelo simétrico de suficiencia con un análisis asimétrico de necesidad usando escalas autoinformadas de 104 estudiantes iraníes de inglés como lengua extranjera en un curso de lectura. La abstracción y la evaluación predijeron de forma más consistente un enfoque profundo, mientras que el pensamiento algorítmico fue necesario y no suficiente. El estudio también confirmó la estructura factorial de la medida CTCALL en este contexto. Es una prueba de modelo dentro de un contexto, no una afirmación causal generalizable.
 
 La investigación converge en una afirmación central: el pensamiento computacional (PC) es la base conceptual que el estudiantado necesita para implicarse críticamente con la IA, y es también la habilidad que más directamente profundiza un aprendizaje bien diseñado y apoyado por IA. A continuación, la evidencia se agrupa en cuatro temas basados en los artículos vinculados.
 
