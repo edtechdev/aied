@@ -3,7 +3,7 @@
 Canonical reference for inline `[[slug]]` linking. Generated from
 `concepts.registry.yaml` — **edit the registry, never this file**.
 
-**Total concepts:** 273
+**Total concepts:** 274
 
 ## Foundations of AI in education
 
@@ -144,6 +144,7 @@ Canonical reference for inline `[[slug]]` linking. Generated from
 ### Models and techniques
 
 - **`ai-technologies`** — Technologies — phrases: AI systems; AI techniques; AI technologies; artificial intelligence; the AI stack
+- **`audio-and-podcasts`** — Audio and Podcasts — phrases: audio and podcasts; ai podcasts; ai-generated podcasts; educational podcasts; podcasts; audio summaries; ai audio; audio learning
 - **`conversational-ai`** — Conversational AI — phrases: chatbot; chatbots; conversational agent; conversational agents; conversational ai; dialogue system; dialogue systems; dialogue-based tutoring
 - **`educational-nlp`** — Educational NLP — phrases: educational NLP; language technologies in education; natural language processing; natural language processing in education; nlp; NLP in education; text analysis
 - **`educational-robotics`** — Robots in Education — phrases: educational robotics; human-robot; robot; robotics; robotics in education; robots; robots in education; teaching robots

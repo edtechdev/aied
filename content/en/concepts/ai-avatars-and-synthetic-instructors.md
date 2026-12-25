@@ -1,7 +1,7 @@
 ---
 title: AI Avatars and Synthetic Instructors
 created: "2026-11-04T15:58:10-05:00"
-updated: "2026-12-25T13:20:55-05:00"
+updated: "2026-12-25T13:34:17-05:00"
 type: concept
 foundations: [human-ai-collaboration, teacher-role]
 pedagogy: [professional-training, experiential-learning, situated-learning, video-education]
@@ -39,7 +39,7 @@ ai_assist:
     role: revision
     date: "2026-12-25"
     agent: hermes-agent
-connected_concepts: [simulating-students, pedagogical-agent, simulation, virtual-and-augmented-reality, trust, trust-calibration, human-ai-collaboration, ai-use-disclosure, academic-integrity, teacher-education, teacher-role, professional-training, medical-education, assessment-validity, automated-assessment, bias-mitigation, inclusive-learning, embodied-learning, video-education, generative-ai, llm, conversational-ai, intelligent-tutoring, self-efficacy, speech-and-voice-technologies]
+connected_concepts: [simulating-students, pedagogical-agent, simulation, virtual-and-augmented-reality, trust, trust-calibration, human-ai-collaboration, ai-use-disclosure, academic-integrity, teacher-education, teacher-role, professional-training, medical-education, assessment-validity, automated-assessment, bias-mitigation, inclusive-learning, embodied-learning, video-education, generative-ai, llm, conversational-ai, intelligent-tutoring, self-efficacy, speech-and-voice-technologies, audio-and-podcasts]
 connected_articles: [wang-ai-avatars-tam-doi-adoption-2026, face-value-how-avatar-identity-shapes-epistemic-trust-in-ai-mediated-learning, hauk-student-avatars-dialogue-teacher-education-2026, gender-differences-ai-literacy-deepfake, elevate-genai-virtual-tutors, sophie-clinical-communication-ai-assessment-2026, genai-simulate-patient-history-pbl-2026, ai-psychotherapy-training-avatars, aclime-pedagogical-agents-extended-reality-2026, remind-robot-mediated-roleplay-antibullying-2026, personalized-ai-generated-videos-preference-2026, theelen-classroom-simulations-four-layer-framework-2026, voice-based-ai-feedback-interviews-higher-ed-2026, trikonet-trivalence-co-creativity-2026, stillman-dear-gemini-pairr-critical-ai-literacies-2026, wu-singing-syllabus-avatars-2026, mattison-undergraduates-trust-humans-genai-2026, xu-llm-empowered-virtual-avatars-immersive-2026, vera-garcia-synthetic-overhearing-ai-podcasts-2027, joshi-ears-examinations-ai-revision-podcasts-2026, shoulders-pharmacy-ai-generated-podcasts-appraisal-2026, paudel-pharmacology-ai-generated-podcasts-2025, yasuhara-notebooklm-radio-narrative-podcasts-2026, west-genai-podcasts-geography-2026, weiland-vr-video-ai-podcasts-learning-2026, smith-genai-podcast-organic-chemistry-2026, guha-teaching-on-demand-ai-medical-podcasts-2026, xuto-ai-podcasting-critical-thinking-nursing-2026, hilkenmeier-author-evaluated-ai-podcasts-2026]
 ---
 
@@ -97,7 +97,7 @@ AI-generated podcasts shift the synthetic voice from an instructor who answers t
 
 ## Podcasts and audio summaries
 
-Ten recent evaluations turn the synthetic voice from a conversational partner into a one-way audio lesson. The strongest learning test is a multicentre quasi-experiment with 239 Community Medicine students in India, where AI-generated, faculty-validated revision podcasts produced immediate gains and larger gains for students who completed more episodes ([[joshi-ears-examinations-ai-revision-podcasts-2026|Joshi et al. (2026)]]). Retention diverged by site. A randomized comparison of 90 German university students found no significant difference in knowledge or self-efficacy between VR, 2D video, and a NotebookLM podcast, though VR scored slightly higher on one affective composite ([[weiland-vr-video-ai-podcasts-learning-2026|Weiland et al. (2026)]]).
+Ten recent evaluations turn the synthetic voice from a conversational partner into a one-way audio lesson. The synthesis is on [[audio-and-podcasts|Audio and Podcasts]]. The strongest learning test is a multicentre quasi-experiment with 239 Community Medicine students in India, where AI-generated, faculty-validated revision podcasts produced immediate gains and larger gains for students who completed more episodes ([[joshi-ears-examinations-ai-revision-podcasts-2026|Joshi et al. (2026)]]). Retention diverged by site. A randomized comparison of 90 German university students found no significant difference in knowledge or self-efficacy between VR, 2D video, and a NotebookLM podcast, though VR scored slightly higher on one affective composite ([[weiland-vr-video-ai-podcasts-learning-2026|Weiland et al. (2026)]]).
 
 Satisfaction is more consistent than achievement. In a randomized non-inferiority trial with 178 medical students, AI-generated and clinician-recorded podcasts produced similar satisfaction, yet 56% said the production method mattered to them ([[guha-teaching-on-demand-ai-medical-podcasts-2026|Guha et al. (2026)]]). Two course surveys report positive perceptions without measuring learning. Forty-five geography students valued concise recaps while criticizing the voice ([[west-genai-podcasts-geography-2026|West and Marvell (2026)]]), and 48 organic chemistry students rated the podcast accurate while some refused to listen on ethical grounds ([[smith-genai-podcast-organic-chemistry-2026|Smith (2026)]]).
 

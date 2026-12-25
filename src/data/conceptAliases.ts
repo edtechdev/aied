@@ -38,6 +38,7 @@ export const CONCEPT_ALIASES: Record<string, string[]> = {
   'assessment': ['assessment', 'assessment design', 'assessments', 'educational assessment', 'student assessment', 'take-home assessments'],
   'assessment-validity': ['assessment validity', 'construct validity', 'measurement validity', 'test validity', 'validation', 'validity'],
   'assistive-technology': ['assistive tech', 'assistive technology', 'AT tools', 'braille', 'screen reader', 'speech to text', 'text to speech'],
+  'audio-and-podcasts': ['audio and podcasts', 'ai podcasts', 'ai-generated podcasts', 'educational podcasts', 'podcasts', 'audio summaries', 'ai audio', 'audio learning'],
   'authentic-assessment': ['authentic assessment', 'authentic evaluation', 'authentic learning tasks', 'authentic tasks', 'real-world assessment'],
   'automated-assessment': ['ai grading', 'auto-scoring', 'autograding', 'automated assessment', 'automated grading', 'automated scoring', 'automatic assessment', 'automatic grading', 'confidence-aware AI assessment', 'confidence-aware assessment'],
   'automated-essay-scoring': ['AES', 'automated essay scoring', 'automated writing evaluation', 'automatic essay evaluation', 'awe', 'essay grading', 'essay scoring'],

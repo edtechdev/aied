@@ -154,6 +154,17 @@ concepts:
     - synthetic instructors
     - synthetic media
     - virtual humans
+  audio-and-podcasts:
+    title: Audio and Podcasts
+    aliases:
+    - audio and podcasts
+    - ai podcasts
+    - ai-generated podcasts
+    - educational podcasts
+    - podcasts
+    - audio summaries
+    - ai audio
+    - audio learning
   ai-detection:
     title: AI Detection
     aliases:
@@ -2761,6 +2772,7 @@ sections:
     - multimodal
     - ocr-handwriting-recognition
     - speech-and-voice-technologies
+    - audio-and-podcasts
     - visualization
     - educational-nlp
     - reinforcement-learning
