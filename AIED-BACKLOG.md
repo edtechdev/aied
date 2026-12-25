@@ -6,8 +6,8 @@
 >
 > **Scope of this file:** it lists work in progress only — articles whose full text is still being sought, and pages waiting on a source before their practice and limitations sections can be written. Candidates appear here only while they are being pursued, and no outcome is recorded; items judged unsuitable for the knowledge base are tracked outside this repository.
 
-**Last updated:** 2026-12-24
-**Total backlog:** 0 articles awaiting a full text · 16 candidates ranked for a later run · 52 truncated source texts awaiting PDFs · 19 pages awaiting a full text before their practice and limitations sections can be written
+**Last updated:** 2026-12-25
+**Total backlog:** 0 articles awaiting a full text · 21 candidates ranked for a later run · 52 truncated source texts awaiting PDFs · 19 pages awaiting a full text before their practice and limitations sections can be written
 
 ## Ranked for a later run — 2026-12-24 (daily scan)
 
@@ -19,6 +19,16 @@ In-scope candidates from the 2026-12-21..24 prefetch ranked worth ingesting but 
 - [How Stable Are the Baselines? A Reproducibility and Generalization Audit of YOLO Detectors on SCB-Dataset3-S](https://arxiv.org/abs/2612.35898) — arXiv:2612.35898
 - [A Curriculum-Aware Generative AI Platform for Learning Scenario Design: Development and Exploratory Evaluation](https://doi.org/10.3390/educsci0004737458) — DOI: 10.3390/educsci0004737458
 - [A Bakhtinian framework for preparing teachers to answer the machine when assessing multilingual student writing with generative artificial intelligence](https://doi.org/10.3389/feduc.2026.2086313) — DOI: 10.3389/feduc.2026.2086313
+
+## Ranked for a later run — 2026-12-25 (daily scan)
+
+In-scope candidates from the 2026-12-22..25 prefetch ranked worth ingesting but beyond the six-article cap; full texts are retrievable and open access.
+
+- [Waterproof River: An AI Tutor for Waterproof](https://arxiv.org/abs/2612.41392) — arXiv:2612.41392
+- [Social Good Orientation, Reported Intention and Use Misalignment, and Perceived Personalization in Teacher Education](https://doi.org/10.3390/educsci0004545925) — DOI: 10.3390/educsci0004545925
+- [Economics students’ curiosity and learning performance: a sequential mediating role of AI-driven self-regulated learning and self-efficacy](https://doi.org/10.3389/feduc.2026.1934936) — DOI: 10.3389/feduc.2026.1934936
+- [Implementing virtual reality in healthcare education: medical and nursing student perspectives on barriers, benefits, and integration strategies](https://doi.org/10.1186/s12909-026-11186-7) — DOI: 10.1186/s12909-026-11186-7
+- [What open data cannot establish about collaborative dialogue, executive function, and higher-order thinking in piano training: an evidence-mapping and identifiability study for AI-supported instruction](https://doi.org/10.3389/fpsyg.2026.2031513) — DOI: 10.3389/fpsyg.2026.2031513
 
 ## Backlog cleared — 2026-12-23
 

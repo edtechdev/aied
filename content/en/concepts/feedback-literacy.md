@@ -1,7 +1,7 @@
 ---
 title: Feedback Literacy
 created: "2026-08-15T19:02:13-04:00"
-updated: "2026-12-22T07:40:10-05:00"
+updated: "2026-12-25T09:13:59-05:00"
 type: concept
 connected_faqs: [writing-instruction-ai-best-practices, ai-feedback-at-scale, disagree-with-ai-feedback]
 connected_podcasts: [correct-answer-trap]
@@ -13,7 +13,7 @@ discipline: [writing education]
 confidence: high
 reviewed_by: [editor]
 connected_concepts: [pedagogical-patterns, eportfolio, ai-feedback-quality, feedback, formative-assessment, self-regulated-learning, ai-literacy, peer-assessment, self-assessment, writing-education, metacognition, trust-calibration, cognitive-offloading, higher-ed, reflection, feedback-uptake, dialogic-feedback]
-connected_articles: [yu-ai-recommendation-disagreement-revision-2026, ai-feedback-literacy-agentic-engagement-panel-2026, ai-feedback-literacy-assessment-as-learning-2026, ai-peer-feedback-stem-teacher-education-2026, brunnstrom-ai-interaction-literacy-srl-2026, sutama-chatgpt-eportfolio-speaking-2026, mendoza-ai-feedback-feedback-literacy-srl, hawkins-feedback-literacy-ai-essay-writing, liu-deris-ai-feedback-literacy-uptake, zhan-boud-dawson-genai-feedback-engagement, rethinking-ai-writing-feedback-literacy, feedback-literacy-scripts-eap-writing, irwin-muller-efl-peer-feedback-literacy, scaffolding-srl-feedback-genai-human-peers, jin-genai-learning-analytics-feedback-literacy, richmond-nicholls-genai-psych-feedback-ai-literacies, learner-centered-feedback-ai, care-full-feedback-genai, ai-generated-feedback-higher-ed, ai-feedback-ecosystem-higher-education-2026, ai-feedback-critical-thinking-writing-2026, repeated-ai-writing-feedback-semester, student-perspectives-ai-writing-grading-2026, yan-genai-use-critical-thinking-feedback-literacy-2026, automated-scoring-learning-diagnosis-mechanism-2026, stillman-dear-gemini-pairr-critical-ai-literacies-2026, yuan-genai-feedback-writing-self-regulation-2026, hwang-ai-feedback-literacy-behavior-scale-2026, cao-one-layer-two-layer-ai-feedback-2026, nguyen-human-ai-collaborative-assessment-transfer-2026, helm-stop-perfecting-feedback-start-supporting-2026, luo-impact-prompt-sophistication-chatgpts-output-2026]
+connected_articles: [yu-ai-recommendation-disagreement-revision-2026, ai-feedback-literacy-agentic-engagement-panel-2026, ai-feedback-literacy-assessment-as-learning-2026, ai-peer-feedback-stem-teacher-education-2026, brunnstrom-ai-interaction-literacy-srl-2026, sutama-chatgpt-eportfolio-speaking-2026, mendoza-ai-feedback-feedback-literacy-srl, hawkins-feedback-literacy-ai-essay-writing, liu-deris-ai-feedback-literacy-uptake, zhan-boud-dawson-genai-feedback-engagement, rethinking-ai-writing-feedback-literacy, feedback-literacy-scripts-eap-writing, irwin-muller-efl-peer-feedback-literacy, scaffolding-srl-feedback-genai-human-peers, jin-genai-learning-analytics-feedback-literacy, richmond-nicholls-genai-psych-feedback-ai-literacies, learner-centered-feedback-ai, care-full-feedback-genai, ai-generated-feedback-higher-ed, ai-feedback-ecosystem-higher-education-2026, ai-feedback-critical-thinking-writing-2026, repeated-ai-writing-feedback-semester, student-perspectives-ai-writing-grading-2026, yan-genai-use-critical-thinking-feedback-literacy-2026, automated-scoring-learning-diagnosis-mechanism-2026, stillman-dear-gemini-pairr-critical-ai-literacies-2026, yuan-genai-feedback-writing-self-regulation-2026, hwang-ai-feedback-literacy-behavior-scale-2026, cao-one-layer-two-layer-ai-feedback-2026, nguyen-human-ai-collaborative-assessment-transfer-2026, helm-stop-perfecting-feedback-start-supporting-2026, luo-impact-prompt-sophistication-chatgpts-output-2026, li-feedback-literacy-metacognitive-regulation-l2-writing-2026]
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
     role: revision
@@ -44,6 +44,10 @@ ai_assist:
     role: revision
     date: "2026-12-22"
     agent: "Codex"
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-25"
+    agent: hermes-agent
 ---
 
 > **Feedback literacy** — the capabilities and dispositions students need to understand, evaluate, and act on feedback to improve their learning. It is the learner-side counterpart to feedback provision: whereas [[ai-feedback-quality|AI feedback quality]] and [[feedback|Feedback Loop]] concern the quality and mechanics of the feedback system, feedback literacy concerns the learner's capacity to seek, make sense of, judge, and use feedback productively.
@@ -71,6 +75,8 @@ Feedback literacy is widely framed as a set of interrelated capabilities — the
 - **Managing affect** — engaging productively with feedback without being discouraged or over-inflated by it.
 - **Acting on feedback** — translating feedback into concrete revisions or changes in approach ([[feedback|Feedback Loop]], [[self-regulated-learning|self-regulated learning]]).
 - **Judging evaluative authority** — a further capacity proposed by [[student-perspectives-ai-writing-grading-2026|AlGhamdi (2026)]]: alongside appreciating feedback, making judgments, managing affect and taking action, students reasoning about AI-produced feedback needed to judge *which source holds evaluative authority*, separately from judging feedback quality. Because participants were told ChatGPT generated both score and feedback, their feedback literacy was exercised on the source and legitimacy of the evaluation, not only its content, and it produced demands for instructor validation rather than passive acceptance.
+
+A measurement question hangs over the construct. In 741 Chinese EFL undergraduates writing with generative AI, the specific feedback-literacy and metacognitive-regulation factors remained distinguishable, but the two broad higher-order factors correlated at 0.965 to 0.971 and a single common factor fit about as well ([[li-feedback-literacy-metacognitive-regulation-l2-writing-2026|Li et al. (2026)]]). Treat the two as related rather than identical capacities.
 
 ## How feedback literacy appears in the research
 
