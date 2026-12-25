@@ -124,4 +124,25 @@ const skyreader = `https://skyreader.app/subscribe?url=${encodeURIComponent(pub.
   }
   .subscribe-options a:focus-visible { outline: 2px solid var(--primary); outline-offset: 2px; }
   .subscribe-menu:last-child .subscribe-options { left: auto; right: 0; }
+  /* When the last pill wraps to a new line it sits at the left edge; right-aligning there pushed the panel offscreen on mobile Firefox. */
+  @media (max-width: 48rem) {
+    .subscribe-menu:last-child .subscribe-options { left: 0; right: auto; }
+  }
+  .subscribe-menu[data-align="start"] .subscribe-options { left: 0; right: auto; }
+  .subscribe-menu[data-align="end"] .subscribe-options { left: auto; right: 0; }
 </style>
+<script>
+  const fitMenu = (menu: HTMLDetailsElement) => {
+    if (!menu.open) return;
+    delete menu.dataset.align;
+    const panel = menu.querySelector<HTMLElement>('.subscribe-options');
+    if (!panel) return;
+    const rect = panel.getBoundingClientRect();
+    const edge = 8;
+    if (rect.left < edge) menu.dataset.align = 'start';
+    else if (rect.right > document.documentElement.clientWidth - edge) menu.dataset.align = 'end';
+  };
+  const menus = document.querySelectorAll<HTMLDetailsElement>('.subscribe-menu');
+  menus.forEach((menu) => menu.addEventListener('toggle', () => fitMenu(menu)));
+  window.addEventListener('resize', () => menus.forEach(fitMenu));
+</script>
