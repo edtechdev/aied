@@ -1,7 +1,7 @@
 ---
 title: AI Avatars and Synthetic Instructors
 created: "2026-11-04T15:58:10-05:00"
-updated: "2026-12-21T10:08:08-05:00"
+updated: "2026-12-25T07:46:14-05:00"
 type: concept
 foundations: [human-ai-collaboration, teacher-role]
 pedagogy: [professional-training, experiential-learning, situated-learning, video-education]
@@ -31,8 +31,12 @@ ai_assist:
     role: revision
     date: "2026-12-21"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-25"
+    agent: hermes-agent
 connected_concepts: [simulating-students, pedagogical-agent, simulation, virtual-and-augmented-reality, trust, trust-calibration, human-ai-collaboration, ai-use-disclosure, academic-integrity, teacher-education, teacher-role, professional-training, medical-education, assessment-validity, automated-assessment, bias-mitigation, inclusive-learning, embodied-learning, video-education, generative-ai, llm, conversational-ai, intelligent-tutoring, self-efficacy]
-connected_articles: [wang-ai-avatars-tam-doi-adoption-2026, face-value-how-avatar-identity-shapes-epistemic-trust-in-ai-mediated-learning, hauk-student-avatars-dialogue-teacher-education-2026, gender-differences-ai-literacy-deepfake, elevate-genai-virtual-tutors, sophie-clinical-communication-ai-assessment-2026, genai-simulate-patient-history-pbl-2026, ai-psychotherapy-training-avatars, aclime-pedagogical-agents-extended-reality-2026, remind-robot-mediated-roleplay-antibullying-2026, personalized-ai-generated-videos-preference-2026, theelen-classroom-simulations-four-layer-framework-2026, voice-based-ai-feedback-interviews-higher-ed-2026, trikonet-trivalence-co-creativity-2026, stillman-dear-gemini-pairr-critical-ai-literacies-2026, wu-singing-syllabus-avatars-2026, mattison-undergraduates-trust-humans-genai-2026, xu-llm-empowered-virtual-avatars-immersive-2026]
+connected_articles: [wang-ai-avatars-tam-doi-adoption-2026, face-value-how-avatar-identity-shapes-epistemic-trust-in-ai-mediated-learning, hauk-student-avatars-dialogue-teacher-education-2026, gender-differences-ai-literacy-deepfake, elevate-genai-virtual-tutors, sophie-clinical-communication-ai-assessment-2026, genai-simulate-patient-history-pbl-2026, ai-psychotherapy-training-avatars, aclime-pedagogical-agents-extended-reality-2026, remind-robot-mediated-roleplay-antibullying-2026, personalized-ai-generated-videos-preference-2026, theelen-classroom-simulations-four-layer-framework-2026, voice-based-ai-feedback-interviews-higher-ed-2026, trikonet-trivalence-co-creativity-2026, stillman-dear-gemini-pairr-critical-ai-literacies-2026, wu-singing-syllabus-avatars-2026, mattison-undergraduates-trust-humans-genai-2026, xu-llm-empowered-virtual-avatars-immersive-2026, vera-garcia-synthetic-overhearing-ai-podcasts-2027]
 ---
 
 > **AI Avatars and Synthetic Instructors** — human-looking [[generative-ai|AI]] systems that occupy a [[teacher-role|teaching role]], whether as a recorded lecturer, a spoken tutor, a [[pedagogical-agent|pedagogical agent]], a simulated patient or student, a role-play partner, or an examiner. The category is defined by a face and a voice standing in for a person, not by a single technology. That surface is what makes these systems engaging, and it is also where their distinctive problems concentrate: [[trust|trust]] attaches to identity cues, realism does not track effectiveness, and learners may not know a human is being simulated.
@@ -84,6 +88,8 @@ For role-play, REMind reports a significant pre-to-post gain in children's perce
 For assessment, the SOPHIE judge is the clearest result and the voice interviewer is the least. Tamme's proposal reports a technical pilot and data not yet formally analyzed; every claim about what voice elicits remains a hypothesis.([[voice-based-ai-feedback-interviews-higher-ed-2026|Tamme et al., 2026]])
 
 Course communication is one more role, and the evidence for it is a workflow rather than an effect. [[wu-singing-syllabus-avatars-2026|Wu (2026)]] documents a seven-stage pipeline that turns a first-year Introduction to Computer Science syllabus into a sung video performed by a lip-synchronized avatar, with ChatGPT drafting lyrics, Suno AI generating the music, and HeyGem synthesizing the face in Colab. The transferable part is the constraint set: accuracy takes priority over rhyme, every transformed policy line is mapped back to the official syllabus, and the adopting instructor absorbs the verification cost. Wu reports no student data, so engagement and recall remain hypotheses, and the sung syllabus supplements rather than replaces the written document.
+
+AI-generated podcasts shift the synthetic voice from an instructor who answers to a performed dialogue the learner merely overhears. In a conceptual framework informed by a descriptive map of 66 studies, [[vera-garcia-synthetic-overhearing-ai-podcasts-2027|Vera-García et al. (2027)]] describe four contingent risks in that relation: fidelity, footing, friction and fairness. They argue that conversational form can simulate activity without letting the listener ground the claims, and propose footing labels, named verification and equity audits. The framework is untested; its eight propositions await empirical checks.
 
 ## Trust travels through the face
 
