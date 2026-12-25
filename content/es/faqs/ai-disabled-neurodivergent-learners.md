@@ -1,7 +1,7 @@
 ---
 title: "¿Cómo puede la IA apoyar al estudiantado con discapacidad y neurodivergente en mi curso?"
 created: "2026-09-22T18:32:58-04:00"
-updated: "2026-12-19T12:36:06-05:00"
+updated: "2026-12-25T18:19:04-05:00"
 connected_faqs: [equity-ethics-pedagogical-safety-research, reducing-over-reliance, evidence-against-ai-detectors-education]
 connected_concepts: [ocr-handwriting-recognition]
 connected_podcasts: [the-illusion-of-universal-access]
@@ -13,7 +13,7 @@ ethics: [accessibility, assistive-technology, equity-in-ai-education, inclusive-
 research_method: [case study]
 audience: [instructors, instructional designers]
 level: [higher ed, k 12, special education]
-source_updated: "2026-12-18T15:17:04-05:00"
+source_updated: "2026-12-22T09:00:00-05:00"
 translation_of: faqs/ai-disabled-neurodivergent-learners
 translation_note: "Esta es una traducción automática de la página en inglés y todavía no ha sido revisada por una persona hablante nativa."
 contributors: [editor]

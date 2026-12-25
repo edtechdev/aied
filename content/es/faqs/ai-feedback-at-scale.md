@@ -1,8 +1,8 @@
 ---
 title: "¿Cómo puede ayudarme la IA a dar mejor retroalimentación a escala?"
 created: "2026-09-22T18:40:51-04:00"
-updated: "2026-12-19T12:36:06-05:00"
-connected_faqs: [writing-instruction-ai-best-practices, checking-whether-educational-ai-works, ai-save-instructor-time, when-should-an-ai-tutor-help, ai-diagnosing-student-misconceptions, developing-ai-tutor, evaluating-ai-interventions-methods]
+updated: "2026-12-25T18:15:02-05:00"
+connected_faqs: [writing-instruction-ai-best-practices, checking-whether-educational-ai-works, ai-save-instructor-time, when-should-an-ai-tutor-help, ai-diagnosing-student-misconceptions, developing-ai-tutor, evaluating-ai-interventions-methods, check-learning-after-ai-feedback]
 connected_podcasts: [compressed-to-the-middle, correct-answer-trap]
 connected_videos: [ai-in-the-feedback-loop, demystifying-ai-grading]
 weight: 70

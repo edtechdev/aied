@@ -1,9 +1,9 @@
 ---
 title: "¿Cuáles son las mejores prácticas para la enseñanza de la escritura en el contexto de la IA?"
 created: "2026-09-22T18:32:58-04:00"
-updated: "2026-11-23T14:15:00-05:00"
+updated: "2026-12-25T18:15:02-05:00"
 type: faq
-connected_faqs: [ai-feedback-at-scale, redesign-assessment-ai-era, addressing-common-misconceptions-ai-education]
+connected_faqs: [ai-feedback-at-scale, redesign-assessment-ai-era, addressing-common-misconceptions-ai-education, before-an-ai-draft]
 foundations: [cognitive-offloading]
 assessment: [ai-feedback-quality, assessment-validity, evaluative-judgment, feedback-literacy, peer-assessment, academic-integrity]
 ethics: [ai-use-disclosure, multilingual-learning]

@@ -1,7 +1,7 @@
 ---
 title: Evaluación de la IA en educación
 created: "2026-09-28T19:10:33-04:00"
-updated: "2026-12-19T12:36:06-05:00"
+updated: "2026-12-25T18:19:04-05:00"
 type: concept
 foundations: [agentic-ai, teacher-role]
 technology: [generative-ai, human-in-the-loop-ai, llm]
@@ -16,7 +16,7 @@ connected_articles: [tutor-case-bench-challenging-behaviors-2026, vira-bench-ped
 connected_podcasts: [the-leaderboard-illusion]
 connected_videos: [ai-tutor-buyers-guide]
 translation_of: concepts/ai-ed-evaluation
-source_updated: "2026-12-17T20:22:47-05:00"
+source_updated: "2026-12-20T12:52:00-05:00"
 translation_note: "Esta es una traducción automática de la página en inglés y todavía no ha sido revisada por una persona hablante nativa."
 contributors: [editor]
 ai_assist:

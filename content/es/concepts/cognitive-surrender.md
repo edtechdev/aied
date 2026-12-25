@@ -2,7 +2,7 @@
 title: Rendición cognitiva
 type: concept
 foundations: [ai-literacy, cognitive-offloading]
-pedagogy: [metacognition, self-regulated-learning]
+pedagogy: [metacognition, self-regulated-learning, prior-knowledge]
 technology: [generative-ai, human-in-the-loop-ai]
 ethics: [trust-calibration, ai-misuse-learning-harm]
 audience: [instructors, learners, researchers]
@@ -12,10 +12,10 @@ connected_podcasts: [cognitive-offloading-and-surrender]
 connected_videos: [cognitive-offloading-vs-surrender]
 connected_resources: [pause-ai-use-self-examination]
 confidence: high
-connected_concepts: [cognitive-offloading, ai-misuse-learning-harm, critical-thinking, agency, metacognition, self-regulated-learning, ai-literacy, trust-calibration, human-in-the-loop-ai, ai-sycophancy, reducing-ai-misuse, theory-development-aied, generative-ai]
+connected_concepts: [cognitive-offloading, ai-misuse-learning-harm, critical-thinking, agency, metacognition, self-regulated-learning, ai-literacy, trust-calibration, human-in-the-loop-ai, ai-sycophancy, reducing-ai-misuse, theory-development-aied, generative-ai, curriculum-design, deskilling, desirable-difficulties, evaluative-judgment, prior-knowledge, motivation]
 connected_articles: [shaw-nave-cognitive-surrender-2026, generative-ai-reduced-study-time-math, young-people-learning-generative-ai-rapid-review-2026, du-yuan-epistemic-dependence-2026, ai-advice-suppresses-ikt-suspension-2026, your-brain-on-chatgpt-cognitive-debt-essay-writing, genai-thoughtless-use-self-directed-learning-2026, stamatoulis-genai-use-patterns-2026, cognitive-washout-ai-skill-decay-2026, ai-overreliance-complex-adaptive-system-2026, brcic-effortless-trap-productive-struggle-2026, metacognitive-training-optimal-cognitive-offloading-2026, family-school-autonomy-support-genai-2026, braun-cognitive-dormancy-ai-affordances-2026, jelson-students-chatgpt-essay-writing-2026, cao-epistemic-delegation-boundary-genai-2026]
 created: "2026-09-28T21:09:18-04:00"
-updated: "2026-12-17T04:24:11-05:00"
+updated: "2026-12-25T18:15:02-05:00"
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1214
     role: translation

@@ -13,7 +13,7 @@ weight: 95
 audience: [instructors, instructional designers, administrators, policymakers, learners, researchers, parents and families]
 institutions: [governance]
 created: "2026-09-22T18:29:08-04:00"
-updated: "2026-12-12T07:00:00-05:00"
+updated: "2026-12-25T18:19:04-05:00"
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
     role: translation
@@ -36,7 +36,7 @@ ai_assist:
     date: "2026-12-12"
     agent: hermes-agent
 translation_of: faqs/addressing-common-misconceptions-ai-education
-source_updated: "2026-12-11T20:45:19-05:00"
+source_updated: "2026-12-22T09:00:00-05:00"
 translation_note: "Esta es una traducción automática de la página en inglés y todavía no ha sido revisada por una persona hablante nativa."
 contributors: [editor]
 ---

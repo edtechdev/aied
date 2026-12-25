@@ -1,7 +1,7 @@
 ---
 title: "¿Cómo puede la IA apoyar a los estudiantes multilingües sin juzgar mal sus conocimientos ni borrar su voz?"
 created: "2026-10-30T16:00:00-04:00"
-updated: "2026-12-19T12:36:06-05:00"
+updated: "2026-12-25T18:19:04-05:00"
 type: faq
 connected_faqs: [ai-disabled-neurodivergent-learners, writing-instruction-ai-best-practices, redesign-assessment-ai-era, verify-ai-output, ai-support-reading-comprehension, evidence-against-ai-detectors-education]
 connected_videos: [authentic-assessment-ai, ai-in-education-equity]
@@ -14,7 +14,7 @@ methods: [meta-analysis-systematic-review, quantitative-research]
 research_method: [literature review, experiment]
 audience: [instructors, instructional designers, assessment designers]
 level: [higher ed, secondary]
-source_updated: "2026-12-17T20:22:47-05:00"
+source_updated: "2026-12-22T09:00:00-05:00"
 translation_of: faqs/ai-multilingual-learners
 translation_note: "Esta es una traducción automática de la página en inglés y todavía no ha sido revisada por una persona hablante nativa."
 contributors: [editor]

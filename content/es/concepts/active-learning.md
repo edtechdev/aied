@@ -1,7 +1,7 @@
 ---
 title: Aprendizaje activo
 created: "2026-09-28T21:03:34-04:00"
-updated: "2026-12-17T04:24:11-05:00"
+updated: "2026-12-25T18:19:04-05:00"
 connected_faqs: [does-ai-help-students-learn, designing-ai-into-learning]
 type: concept
 foundations: [ai-education, learning-design]
@@ -11,7 +11,7 @@ level: [higher ed, k 12]
 confidence: high
 connected_resources: [education-agent-skills]
 translation_of: concepts/active-learning
-source_updated: "2026-12-15T20:30:00-05:00"
+source_updated: "2026-12-20T12:52:00-05:00"
 translation_note: "Traducción automática de la página en inglés, todavía sin revisar por una persona hablante nativa."
 contributors: [editor]
 ai_assist:
