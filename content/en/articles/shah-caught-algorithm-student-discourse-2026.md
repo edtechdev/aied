@@ -1,7 +1,7 @@
 ---
 title: "Caught in the algorithm: Student discourse on AI governance, surveillance, and academic integrity in higher education"
 created: "2026-12-24T06:12:25-05:00"
-updated: "2026-12-24T06:12:25-05:00"
+updated: "2026-12-25T12:26:06-05:00"
 published: "2026"
 type: article
 authors: ["Preya Shah", "Harsh Patel", "Suren Ladd"]
@@ -28,10 +28,14 @@ ai_assist:
     role: drafting
     date: "2026-12-24"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-25"
+    agent: hermes-agent
 source_depth: full text
 verified: [citation, numbers]
 ---
-> **Synthesis:** Shah et al. (2026) analyzed 3,984 YouTube and Reddit comments, gathered over six months, in which students described meeting [[generative-ai|generative AI]] rules as [[academic-integrity|academic integrity]] enforcement. Instead of asking students directly, the authors read unsolicited public talk about [[ai-detection|detection]] and [[governance|AI governance]], then built three themes: surveillance [[anxiety-and-stress|anxiety]] and defensive authorship; a moral dispute over whether AI use is cheating; and [[cognitive-offloading|cognitive offloading]] alongside declining [[trust|trust]]. Students rarely described deliberate rule-breaking. They described writing to look less machine-like, arguing that AI offsets unfair workloads, and losing confidence in [[assessment|assessment]] systems they found arbitrary and inconsistent. The authors conclude that detection-first [[educational-policy-ai|policy]] trades student wellbeing and institutional credibility for the appearance of control, and that integrity work should shift toward transparent, design-led assessment.
+> **Synthesis:** Shah et al. (2026) analyzed 3,984 YouTube and Reddit comments, gathered over six months, in which students described meeting [[generative-ai|generative AI]] rules as [[academic-integrity|academic integrity]] enforcement. Instead of asking students directly, the authors read unsolicited public [[discourse-analysis|discourse]] about [[ai-detection|detection]] and [[governance|AI governance]], then built three themes: surveillance [[anxiety-and-stress|anxiety]] and defensive authorship; a moral dispute over whether AI use is cheating; and [[cognitive-offloading|cognitive offloading]] alongside declining [[trust|trust]]. Students rarely described deliberate rule-breaking. They described writing to look less machine-like, arguing that AI offsets unfair workloads, and losing confidence in [[assessment|assessment]] systems they found arbitrary and inconsistent. The authors conclude that detection-first [[educational-policy-ai|policy]] trades student wellbeing and institutional credibility for the appearance of control, and that integrity work should shift toward transparent, design-led assessment.
 
 ## Key Findings
 1. **Anxiety, not guilt, was the dominant response to detection.** Commenters feared false accusation by systems they saw as arbitrary and unreliable, and some ran original work through a humanizer before submitting.

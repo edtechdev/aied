@@ -86,6 +86,7 @@ export const CONCEPT_ALIASES: Record<string, string[]> = {
   'differential-effects-across-learner-groups': ['differential effects', 'differential effects across learner groups', 'learner group differences', 'subgroup effects', 'who benefits from ai'],
   'digital-divide': ['access gap', 'digital access', 'digital divide', 'digital inequality', 'technology gap'],
   'discipline-specific-aied': ['AI in the disciplines', 'disciplinary education', 'discipline-specific', 'discipline-specific AIEd', 'domain-specific', 'domain-specific AIED', 'subject-specific', 'subject-specific AIED'],
+  'discourse-analysis': ['critical discourse analysis', 'corpus-assisted discourse analysis', 'classroom discourse', 'public discourse on ai', 'ai discourse', 'discourse analysis', 'discourse about ai', 'discourse on ai'],
   'distributed-cognition': ['distributed cognition', 'distributed intelligence', 'extended cognition'],
   'early-childhood-elementary-ai-education': ['AI toys', 'child development', 'early childhood', 'kindergarten', 'young children'],
   'edtech-platform': ['edtech', 'edtech platform', 'educational platform', 'learning management system', 'learning platform', 'lms', 'platform', 'platforms'],

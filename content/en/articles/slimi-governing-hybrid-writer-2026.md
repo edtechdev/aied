@@ -1,7 +1,7 @@
 ---
 title: "Governing the hybrid writer: ethics-washing discourse and algorithmic governmentality in academic AI platforms"
 created: "2026-12-20T10:47:06-05:00"
-updated: "2026-12-20T12:25:00-05:00"
+updated: "2026-12-25T12:26:06-05:00"
 published: "2026"
 type: article
 authors: ["Zouhaier Slimi", "Jesús Manuel Martínez-González", "Eider Bilbao-Aiastui", "José-David Cuesta-Sáez-de-Tejada"]
@@ -25,11 +25,15 @@ ai_assist:
     role: drafting
     date: "2026-12-20"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-25"
+    agent: hermes-agent
 source_depth: full text
 verified: [citation, numbers]
 ethics: [ethics]
 ---
-> **Synthesis:** Slimi et al. (2026) conduct a critical discourse analysis of ethical and [[governance|governance]] documents from nine widely used academic AI platforms and one state-regulatory text, using versions retrieved on 1 October 2026. Drawing on posthumanism, sociomateriality, Foucauldian governmentality and an [[ethics|ethics]] of care, they analyze how platform documents position student [[writing-education|writing]] and redistribute epistemic authority. The study identifies six interlocking discursive formations: safety governance, [[academic-integrity|academic integrity]] [[regulation|regulation]], transparency as an epistemic virtue, human–machine augmentation, platform procedural accountability and relational responsibility. The authors argue that these formations are not neutral ethical guidance but a layer of algorithmic governmentality that constructs the student as a hybrid writer, empowered by augmentation and disciplined by oversight. The paper is a critical [[qualitative-research|qualitative]] study of platform discourse, not an evaluation of student learning. The paper also connects platform discourse to questions of authorship and [[pedagogy|pedagogical]] authority, showing how ethical language can frame what students are expected to do.
+> **Synthesis:** Slimi et al. (2026) conduct a [[discourse-analysis|critical discourse analysis]] of ethical and [[governance|governance]] documents from nine widely used academic AI platforms and one state-regulatory text, using versions retrieved on 1 October 2026. Drawing on posthumanism, sociomateriality, Foucauldian governmentality and an [[ethics|ethics]] of care, they analyze how platform documents position student [[writing-education|writing]] and redistribute epistemic authority. The study identifies six interlocking discursive formations: safety governance, [[academic-integrity|academic integrity]] [[regulation|regulation]], transparency as an epistemic virtue, human–machine augmentation, platform procedural accountability and relational responsibility. The authors argue that these formations are not neutral ethical guidance but a layer of algorithmic governmentality that constructs the student as a hybrid writer, empowered by augmentation and disciplined by oversight. The paper is a critical [[qualitative-research|qualitative]] study of platform discourse, not an evaluation of student learning. The paper also connects platform discourse to questions of authorship and [[pedagogy|pedagogical]] authority, showing how ethical language can frame what students are expected to do.
 
 ## Key Findings
 1. Platform ethics and governance documents construct students as hybrid cognitive agents who are both augmented and disciplined.

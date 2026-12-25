@@ -1,7 +1,7 @@
 ---
 title: Online Teaching and Learning
 created: "2026-08-20T04:20:00-04:00"
-updated: "2026-12-22T07:40:10-05:00"
+updated: "2026-12-25T12:22:04-05:00"
 connected_podcasts: [the-async-vacuum]
 type: concept
 foundations: [ai-literacy, cognitive-offloading, learning-design]
@@ -14,7 +14,7 @@ connected_resources: [claw-ed, id-toolbox, liascript]
 connected_faqs: [asynchronous-online-courses-ai]
 reviewed_by: [editor]
 connected_concepts: [pedagogical-patterns, assessment-validity, agentic-ai, community-of-inquiry, pedagogy, learning-design, active-learning, collaborative-learning, scaffolding, self-regulated-learning, cognitive-offloading, academic-integrity, ai-misuse-learning-harm, ai-literacy, intelligent-tutoring, personalized-learning, adaptive-learning, student-engagement, digital-divide, governance, teacher-role, human-in-the-loop-ai, authentic-assessment, guardrails, ai-detection, dialogic-feedback, feedback-uptake, transfer-of-learning]
-connected_articles: [aggarwal-genai-cybersecurity-2026, ai-adult-learning-guidelines-dis2026, ai-agents-complete-lms-assessment-validity-2026, ai-training-science-teacher-tpack-distance-2026, asynchronous-oral-assessment-2026, brcic-effortless-trap-productive-struggle-2026, cheng-symbiotic-role-design-human-genai-collaboration-2026, coauthorship-integrity-reconceptualizing-assessment-validity-for-the-age-of-gene, conversational-ai-tutors-framework, decreasing-digital-distraction-college-online-learning-2026, dyer-social-presence-literacy-ai-2026, elevate-genai-virtual-tutors, genai-marketing-education-roles-2026, hao-peer-exposure-bridging-social-capital-ai-summaries-2026, kirsanov-beyond-detection-ai-online-assessments-2026, learnmate2-llm-adaptive-learning, llm-facilitation-timing-online-discussions, lock-integrating-ai-online-learning-higher-ed-2025, mejia-domenzain-ml-findings-teachers-blended-2026, metacognitively-discordant-completion-genai-2026, mooc-to-maic, new-systems-of-learning-for-distance-learning-institutions-a-six-study-review-of, packard-thinking-partner-framework-adult-learners-2026, personalized-ai-generated-videos-preference-2026, reconceptualizing-community-inquiry-generative-ai, roe-assessment-twins-2026, song-genai-learning-partner-srl-over-time-2026, zhang-ml-student-progress-programming-2026, zhao-deeptutor-agentic-personalized-tutoring-2026, riyana-generative-ai-online-learning-meta-analysis-2026, shen-psychological-barriers-ai-online-learning-2026, oncu-agentic-ai-distance-education-interaction-2027, sanchez-marin-genai-distance-higher-education-2026, flores-effects-generative-engagement-performance-asynchronous-2026, kyrou-crisis-management-distance-education-age-2026, gocer-impact-supported-online-classroom-management-2026]
+connected_articles: [aggarwal-genai-cybersecurity-2026, ai-adult-learning-guidelines-dis2026, ai-agents-complete-lms-assessment-validity-2026, ai-training-science-teacher-tpack-distance-2026, asynchronous-oral-assessment-2026, brcic-effortless-trap-productive-struggle-2026, cheng-symbiotic-role-design-human-genai-collaboration-2026, coauthorship-integrity-reconceptualizing-assessment-validity-for-the-age-of-gene, conversational-ai-tutors-framework, decreasing-digital-distraction-college-online-learning-2026, dyer-social-presence-literacy-ai-2026, elevate-genai-virtual-tutors, genai-marketing-education-roles-2026, hao-peer-exposure-bridging-social-capital-ai-summaries-2026, kirsanov-beyond-detection-ai-online-assessments-2026, learnmate2-llm-adaptive-learning, llm-facilitation-timing-online-discussions, lock-integrating-ai-online-learning-higher-ed-2025, mejia-domenzain-ml-findings-teachers-blended-2026, metacognitively-discordant-completion-genai-2026, mooc-to-maic, new-systems-of-learning-for-distance-learning-institutions-a-six-study-review-of, packard-thinking-partner-framework-adult-learners-2026, personalized-ai-generated-videos-preference-2026, reconceptualizing-community-inquiry-generative-ai, roe-assessment-twins-2026, song-genai-learning-partner-srl-over-time-2026, zhang-ml-student-progress-programming-2026, zhao-deeptutor-agentic-personalized-tutoring-2026, riyana-generative-ai-online-learning-meta-analysis-2026, shen-psychological-barriers-ai-online-learning-2026, oncu-agentic-ai-distance-education-interaction-2027, sanchez-marin-genai-distance-higher-education-2026, flores-effects-generative-engagement-performance-asynchronous-2026, kyrou-crisis-management-distance-education-age-2026, gocer-impact-supported-online-classroom-management-2026, reding-discussion-boards-tam-ai-analytics-2026, colclasure-student-experience-ai-discussion-boards-2026, davis-ai-ta-forum-peer-co-regulation-2026]
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
     role: revision
@@ -48,7 +48,10 @@ ai_assist:
     role: revision
     date: "2026-12-22"
     agent: "Codex"
-
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-25"
+    agent: hermes-agent
 ---
 
 > **Online teaching and learning** — the pedagogy and practice of teaching and learning that happens through digital, network-mediated environments rather than in a shared physical classroom. It spans fully online courses, Massive Open Online Courses (MOOC), blended and hybrid formats, and distance education. The central question is how [[generative-ai|generative AI]] reshapes the opportunities, challenges, and recommended practices of teaching at a distance — from scalable [[personalized-learning|personalization]] to new [[academic-integrity|academic integrity]] and [[cognitive-offloading|cognitive offloading]] risks.
@@ -85,6 +88,18 @@ Online teaching and learning takes several related forms that share the medium b
 Two campuses co-enrolled in one asynchronous course produced no cross-campus interaction for at least one of 19 students, so co-registration is a scheduling fact rather than a design that creates the peer context an online course assumes ([[aggarwal-genai-cybersecurity-2026|Aggarwal, 2026]]).
 
 **The pooled effect is small and heterogeneous.** A meta-analysis of 17 studies (22 effect sizes) in online learning found a pooled Hedges' g = 0.357 (95% CI [0.148, 0.566], p = 0.006) with I² = 74.945%. Subgroup estimates were descriptively higher for blended formats (g = 0.480) than fully online courses (g = 0.242), and for interventions lasting 4–8 weeks (g = 0.548), but the authors call these patterns exploratory because some subgroups rest on few studies ([[riyana-generative-ai-online-learning-meta-analysis-2026|Riyana, Rullyana & Susilana, 2026]]). The estimate supports a modest average benefit, not a uniform one; the fully online estimate is the one that applies to courses without a face-to-face component.
+
+## Discussion boards and forums
+
+Discussion boards are where asynchronous courses often place peer interaction, and the evidence increasingly treats them as a design problem rather than a delivery channel. In four focus groups with 26 undergraduates, [[reding-discussion-boards-tam-ai-analytics-2026|Reding et al. (2026)]] found that perceived usefulness followed prompt quality and instructor presence, not the Canvas tool itself. Students described graded posts as busywork when prompts invited recall or generic agreement, and they struggled to follow replies nested more than one level deep. The authors propose instructor and student dashboards that classify prompt demand and show thread participation rather than one engagement score.
+
+[[colclasure-student-experience-ai-discussion-boards-2026|Colclasure et al. (2026)]] surveyed 96 undergraduates using Packback, an AI-driven discussion platform they had to purchase. Pragmatic ratings were positive for perspicuity, dependability, and efficiency, while attractiveness, stimulation, and novelty were neutral; standard deviations near one scale point show a divided class. Prior use did not improve ratings, and students valued the tool mainly for completing a required task.
+
+AI can change who replies, not just what is posted. Across four graduate courses and 28,123 coded forum sentences, [[davis-ai-ta-forum-peer-co-regulation-2026|Davis et al. (2026)]] found that an AI teaching assistant was first responder in 97% of student-started assignment threads. Students wrote fewer replies where the AI TA operated, peer replies carried most of the self-regulatory language, and more AI TA responses in a student's threads were associated with lower grades.
+
+AI summaries can broaden exposure without replacing discussion. In a three-iteration design study with 128 students, [[hao-peer-exposure-bridging-social-capital-ai-summaries-2026|Hao and Cukurova (2026)]] found that generated summaries helped students locate relevant peers' posts, though viewing declined later in the course as workload rose. Facilitation timing is the complementary problem. [[llm-facilitation-timing-online-discussions|Tsirmpas and Korre (2026)]] found that expert facilitators held back while LLM judges stepped in too readily; trained classifiers predicted facilitation needs more reliably than LLM setups, though performance remained low.
+
+The practical reading is that a board needs a demanding prompt, visible instructor participation, navigable threading, and moderation calibrated to when discussion is going well. AI summaries can help students find relevant posts; an always-first AI TA can crowd out the peer replies that carry co-regulation. Instructors should evaluate whether a board produces exchanges among students or merely faster responses from a bot.
 
 ## Opportunities and benefits of AI for online teaching and learning
 

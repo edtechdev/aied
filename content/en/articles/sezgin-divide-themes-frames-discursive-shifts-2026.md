@@ -1,7 +1,7 @@
 ---
 title: "The Generative AI Divide on X: Themes, Frames, and Discursive Shifts in High-Visibility Posts"
 created: "2026-12-21T04:44:35-05:00"
-updated: "2026-12-21T04:44:35-05:00"
+updated: "2026-12-25T12:26:06-05:00"
 published: "2026-08-04"
 type: article
 authors: ["Sezan Sezgin"]
@@ -27,10 +27,14 @@ ai_assist:
     role: drafting
     date: "2026-12-21"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-25"
+    agent: hermes-agent
 source_depth: full text
 verified: [citation, numbers]
 ---
-> **Synthesis:** Sezgin (2026) examines how the "GenAI divide" is constructed in high-visibility discourse on X between 2022 and 2025, asking which dimensions of [[digital-divide|the digital divide]] public posts emphasize, how frames shift over time, and how claims are legitimized. The study is an interpretive [[qualitative-research|qualitative]] analysis with structured descriptive quantification of 332 high-engagement posts, retrieved through tool-assisted searches and analyzed with inductive thematic analysis and discourse analysis. Posts are organized around three clusters: access, capability and distribution; political economy, data and compute power; and societal and educational impacts. Within the corpus, attention moved from paywalls, institutional privilege and compute concentration toward regional availability and labor-market disruption, while early high-certainty and dramatic rhetoric gave way to citations of reports and institutional sources. Sezgin argues that [[generative-ai|generative AI]] inequality is layered: [[ai-literacy|AI literacy]], [[equity-in-ai-education|equity]], and [[governance|governance capacity]] condition whether access converts into advantage. The corpus is purposive and English-dominant, so temporal shifts describe patterns within high-visibility posts rather than changes in public opinion.
+> **Synthesis:** Sezgin (2026) examines how the "GenAI divide" is constructed in high-visibility discourse on X between 2022 and 2025, asking which dimensions of [[digital-divide|the digital divide]] public posts emphasize, how frames shift over time, and how claims are legitimized. The study is an interpretive [[qualitative-research|qualitative]] analysis with structured descriptive quantification of 332 high-engagement posts, retrieved through tool-assisted searches and analyzed with inductive thematic analysis and [[discourse-analysis|discourse analysis]]. Posts are organized around three clusters: access, capability and distribution; political economy, data and compute power; and societal and educational impacts. Within the corpus, attention moved from paywalls, institutional privilege and compute concentration toward regional availability and labor-market disruption, while early high-certainty and dramatic rhetoric gave way to citations of reports and institutional sources. Sezgin argues that [[generative-ai|generative AI]] inequality is layered: [[ai-literacy|AI literacy]], [[equity-in-ai-education|equity]], and [[governance|governance capacity]] condition whether access converts into advantage. The corpus is purposive and English-dominant, so temporal shifts describe patterns within high-visibility posts rather than changes in public opinion.
 
 ## Key Findings
 

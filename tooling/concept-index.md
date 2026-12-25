@@ -3,7 +3,7 @@
 Canonical reference for inline `[[slug]]` linking. Generated from
 `concepts.registry.yaml` — **edit the registry, never this file**.
 
-**Total concepts:** 272
+**Total concepts:** 273
 
 ## Foundations of AI in education
 
@@ -312,6 +312,7 @@ Canonical reference for inline `[[slug]]` linking. Generated from
 
 - **`ai-assisted-educational-research`** — AI-Assisted Educational Research — phrases: ai-assisted research; AI in educational research; classroom research; practitioner inquiry; scholarship of teaching and learning; SoTL
 - **`design-based-research`** — Design-Based Research — phrases: dbr; design based research; design-based; design-based research
+- **`discourse-analysis`** — Discourse Analysis — phrases: critical discourse analysis; corpus-assisted discourse analysis; classroom discourse; public discourse on ai; ai discourse; discourse analysis; discourse about ai; discourse on ai
 - **`latent-profile-analysis`** — Latent Profile Analysis — phrases: latent class; latent class analysis; latent profile; latent profile analysis; lpa; mixture modeling; mixture modelling; person-centered analysis; person-centred analysis
 - **`longitudinal-research`** — Longitudinal Research — phrases: longitudinal; longitudinal study; longitudinal design; panel study; growth modeling; growth curve
 - **`meta-analysis-systematic-review`** — Meta-Analysis and Systematic Review — phrases: literature review; meta-analysis; meta-analytic; PRISMA; scoping review; systematic review; systematically review

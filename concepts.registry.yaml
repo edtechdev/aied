@@ -707,6 +707,17 @@ concepts:
     - digital divide
     - digital inequality
     - technology gap
+  discourse-analysis:
+    title: Discourse Analysis
+    aliases:
+    - critical discourse analysis
+    - corpus-assisted discourse analysis
+    - classroom discourse
+    - public discourse on ai
+    - ai discourse
+    - discourse analysis
+    - discourse about ai
+    - discourse on ai
   discipline-specific-aied:
     title: AIEd in the Disciplines
     aliases:
@@ -2896,6 +2907,7 @@ sections:
   - label: Research methods
     items:
     - research-methods-aied
+    - discourse-analysis
     - ai-assisted-educational-research
     - qualitative-research
     - quantitative-research

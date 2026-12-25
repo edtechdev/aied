@@ -1,7 +1,7 @@
 ---
 title: Research Methods in AIED
 created: "2026-08-13T05:48:37-04:00"
-updated: "2026-12-20T12:44:03-05:00"
+updated: "2026-12-25T12:25:07-05:00"
 type: concept
 foundations: [ai-education]
 assessment: [educational-measurement]
@@ -30,10 +30,14 @@ ai_assist:
     role: revision
     date: "2026-12-20"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-25"
+    agent: hermes-agent
 connected_faqs: [research-gaps-aied, evaluating-ai-interventions-methods, equity-ethics-pedagogical-safety-research, reporting-interpreting-aied-research]
 methods: [ai-ed-evaluation, benchmark, rct, research-methods-aied]
 reviewed_by: [editor]
-connected_concepts: [longitudinal-research, interpreting-and-applying-aied-research, ai-ed-evaluation, rct, benchmark, meta-analysis-systematic-review, ai-assisted-educational-research, educational-measurement, assessment-validity, simulation, ai-education, higher-ed, limitations-in-aied-research, learning-gains, theory-development-aied, qualitative-research, quantitative-research, mixed-methods-research, design-based-research, usability-research, self-report-measures, learning-sciences]
+connected_concepts: [longitudinal-research, interpreting-and-applying-aied-research, ai-ed-evaluation, rct, benchmark, meta-analysis-systematic-review, ai-assisted-educational-research, educational-measurement, assessment-validity, simulation, ai-education, higher-ed, limitations-in-aied-research, learning-gains, theory-development-aied, qualitative-research, quantitative-research, mixed-methods-research, design-based-research, usability-research, self-report-measures, learning-sciences, discourse-analysis]
 connected_articles: [ai-methodologies-science-education-research-2026, access-not-enough-ai-tutoring-2026, genai-can-harm-teaching-rct-2026, genai-over-reliance-learning-2026, acceptance-ai-english-tools-2026, hazra-safetutors-pedagogical-safety-2026, zerkouk-comprehensive-review-its-2025, ai-assisted-collaborative-learning-model-dbr, teachbench-llm-teaching-evaluation, ground-truth-reliability-aied, llm-student-simulation-teacher-insights, raise-framework-ai-education-reporting-2026, ai-lms-middle-school-longitudinal, ai-in-the-wild-college, same-ai-different-pathways, tep-aied-model-reporting-2026, t2i-competence-paradox-2026, rismanchian-ai-education-four-decades-aixed-2026, weidlich-chatgpt-effect-search-cause-2025, bartos-ai-learning-meta-meta-analysis-2026, oneill-presumed-effective-meta-analysis-2026, synthetic-educational-data-structural-fidelity-2026, porcaro-ai-grading-benchmark-2026, nouri-ai-research-methodology-students-2026, alsamani-ai-visual-instruction-dyslexia-2026, zawacki-richter-ai-evidence-synthesis-odde-2026, reboucas-de-lira-cognitive-competences-mixai-reflective-portfolios-2026]
 ---
 
@@ -187,7 +191,9 @@ The three major research traditions — [[quantitative-research|quantitative]], 
 | Ecological validity | Moderate | High | Lower (artificial conditions) |
 
 - **[[quantitative-research|Quantitative research]]** measures and models relationships among variables — surveys, SEM/PLS-SEM, measurement, longitudinal tracking. It provides breadth, precision, and generalizability but cannot establish causation from cross-sectional data and inherits [[educational-measurement|measurement]] limitations (including self-report bias).
-- **[[qualitative-research|Qualitative research]]** interprets meaning and experience — interviews, focus groups, thematic analysis, grounded theory, phenomenography, discourse analysis, observation/ethnography, case studies. It provides depth, mechanism, and theory-building (see [[theory-development-aied|theory development]]) but limited generalizability and weak causal support.
+- **[[qualitative-research|Qualitative research]]** interprets meaning and experience — interviews, focus groups, thematic analysis, grounded theory, phenomenography, [[discourse-analysis|discourse analysis]], observation/ethnography, case studies. It provides depth, mechanism, and theory-building (see [[theory-development-aied|theory development]]) but limited generalizability and weak causal support.
+[[discourse-analysis|Discourse analysis]] spans public and policy framing studies as well as coded classroom talk, and each strand carries different validity standards.
+
 - **Experimental and quasi-experimental designs** (see [[rct]]) estimate causal effects via random assignment or matched comparison — the gold standard for internal validity, at the cost of cost, speed, and ecological validity.
 
 ### The measurement and mixed-methods links

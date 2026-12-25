@@ -2,7 +2,7 @@
 title: "Analyzing Artificial Intelligence in Education Discourse on Bluesky: A Computational Social Media Analysis"
 doi: "10.21203/rs.3.rs-11013514/v1"
 created: "2026-10-16T07:00:00-04:00"
-updated: "2026-12-15T17:42:00-05:00"
+updated: "2026-12-25T12:26:06-05:00"
 type: article
 sources: ['raw/papers/bluesky-aied-discourse-social-media-analysis-2026.md']
 confidence: medium
@@ -24,10 +24,14 @@ ai_assist:
     role: revision
     date: "2026-12-15"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-25"
+    agent: hermes-agent
 source_depth: full text
 ---
 
-> **Synthesis:** Geraili Meykola and colleagues analyzed 98,730 English-language Bluesky posts published between June 2023 and September 2025 to map how the public discusses [[ai-education|artificial intelligence in education]] (AIEd). Combining computational topic modeling and sentiment classification with [[qualitative-research|qualitative]] coding under a Computational Grounded Theory framework, they found sentiment toward AIEd remained predominantly negative or neutral across the whole period, rising toward neutral only in brief windows. Five thematic categories emerged — creative and entertainment applications, instructional support, [[academic-integrity|academic integrity]], ethical and policy concerns, and technical capabilities — and integrating topic, sentiment, temporal, and engagement analyses produced seven recurring discourse patterns, five of them critical. Because this is a preprint rather than a peer-reviewed article, its exploratory results are best read as a signal about public attitudes rather than settled evidence.
+> **Synthesis:** Geraili Meykola and colleagues analyzed 98,730 English-language Bluesky posts published between June 2023 and September 2025 to map how the public discusses [[ai-education|artificial intelligence in education]] (AIEd). Combining computational topic modeling and sentiment classification with [[qualitative-research|qualitative]] coding under a Computational Grounded Theory framework, they found sentiment toward AIEd remained predominantly negative or neutral across the whole period, rising toward neutral only in brief windows. Five thematic categories emerged — creative and entertainment applications, instructional support, [[academic-integrity|academic integrity]], ethical and policy concerns, and technical capabilities — and integrating topic, sentiment, temporal, and engagement analyses produced seven recurring [[discourse-analysis|discourse]] patterns, five of them critical. Because this is a preprint rather than a peer-reviewed article, its exploratory results are best read as a signal about public attitudes rather than settled evidence.
 
 ## Key Findings
 

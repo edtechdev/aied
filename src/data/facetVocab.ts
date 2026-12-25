@@ -199,12 +199,13 @@ export const FACET_VOCAB = {
     'self-report-measures',
     'summative-assessment',
   ],
-  // Research methods and evaluation (14 concepts) — registry section: Research methods and evaluation
+  // Research methods and evaluation (15 concepts) — registry section: Research methods and evaluation
   methods: [
     'ai-assisted-educational-research',
     'ai-ed-evaluation',
     'benchmark',
     'design-based-research',
+    'discourse-analysis',
     'latent-profile-analysis',
     'longitudinal-research',
     'meta-analysis-systematic-review',

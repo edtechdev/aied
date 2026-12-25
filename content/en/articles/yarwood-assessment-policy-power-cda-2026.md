@@ -1,7 +1,7 @@
 ---
 title: "Constraining Innovation: a critical discourse analysis of power and assessment policy in higher education"
 created: "2026-11-24T09:15:00-05:00"
-updated: "2026-12-16T03:20:22-05:00"
+updated: "2026-12-25T12:26:06-05:00"
 published: "2026-11-24"
 type: article
 authors: ["David Yarwood"]
@@ -30,11 +30,15 @@ ai_assist:
     role: revision
     date: "2026-12-16"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-25"
+    agent: hermes-agent
 source_depth: full text
 verified: [citation]
 ---
 
-> **Synthesis:** Yarwood (2026) analyzed assessment [[educational-policy-ai|policy]] documents from five UK [[higher-ed|universities]] using Fairclough's critical discourse analysis and found four dominant discursive themes: efficiency, surveillance, standardization and pastoral power. Each one narrows the space for flexible, student-centered assessment. Formal policy texts set structural barriers, and wider institutional discourse reinforces them. Where [[ai-technologies|artificial intelligence]] appears at all it sits in supplementary guidance rather than core policy, and it is framed through detection and misconduct rather than as a formative tool.
+> **Synthesis:** Yarwood (2026) analyzed assessment [[educational-policy-ai|policy]] documents from five UK [[higher-ed|universities]] using Fairclough's [[discourse-analysis|critical discourse analysis]] and found four dominant discursive themes: efficiency, surveillance, standardization and pastoral power. Each one narrows the space for flexible, student-centered assessment. Formal policy texts set structural barriers, and wider institutional discourse reinforces them. Where [[ai-technologies|artificial intelligence]] appears at all it sits in supplementary guidance rather than core policy, and it is framed through detection and misconduct rather than as a formative tool.
 
 *Critical discourse analysis of published assessment policy documents from five UK universities, read across Fairclough's textual, discursive-practice and social-practice dimensions. Document analysis only; no staff or student participants.*
 

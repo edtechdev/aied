@@ -1,7 +1,7 @@
 ---
 title: "ChatGPT vs Teachers vs Students: Large-Scale Analysis of Generative AI Discourse in Education Communities on Reddit"
 created: "2026-10-07T07:16:24-04:00"
-updated: "2026-12-15T17:21:00-05:00"
+updated: "2026-12-25T12:26:06-05:00"
 type: article
 foundations: [teacher-role, reducing-ai-misuse]
 pedagogy: [anxiety-and-stress]
@@ -26,10 +26,14 @@ ai_assist:
     role: revision
     date: "2026-12-15"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-25"
+    agent: hermes-agent
 reviewed_by: [editor]
 ---
 
-> **Synthesis:** Yüce, Dai, Owens, and Elmas (2026) analyzed 270,929 [[generative-ai|GenAI]]-related posts and comments from 26 education subreddits — [[higher-ed|higher education]], [[k-12|school-level]] teaching, and professional programs — covering the period since ChatGPT's launch. Topic modeling produced themes that cluster into five groups, with [[academic-integrity|academic integrity]] the largest and Misconduct Enforcement the single biggest theme. The discourse moves through three phases — a detection crisis, an enforcement surge, and a practical turn — and the authors' cross-role analysis shows where faculty and students actually meet: about a sixth of threads are mixed, and a third of that contact happens inside [[ai-detection|detection]] and enforcement disputes.
+> **Synthesis:** Yüce, Dai, Owens, and Elmas (2026) analyzed 270,929 [[generative-ai|GenAI]]-related posts and comments from 26 education subreddits — [[higher-ed|higher education]], [[k-12|school-level]] teaching, and professional programs — covering the period since ChatGPT's launch. Topic modeling produced themes that cluster into five groups, with [[academic-integrity|academic integrity]] the largest and Misconduct Enforcement the single biggest theme. The [[discourse-analysis|discourse]] moves through three phases — a detection crisis, an enforcement surge, and a practical turn — and the authors' cross-role analysis shows where faculty and students actually meet: about a sixth of threads are mixed, and a third of that contact happens inside [[ai-detection|detection]] and enforcement disputes.
 
 ## Key Findings
 1. **Integrity enforcement dominates the conversation.** The academic-integrity cluster accounts for 37.1% of AI-related records, and Misconduct Enforcement is the largest single theme, ahead of AI Detection & False Accusations (10.8%) and AI [[writing-education|Writing Quality]] & Evasion.
