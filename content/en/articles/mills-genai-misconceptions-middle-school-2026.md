@@ -1,7 +1,7 @@
 ---
 title: "Misconceptions of generative AI: Busting the myths in middle school"
 created: "2026-12-02T12:30:00-05:00"
-updated: "2026-12-02T12:30:00-05:00"
+updated: "2026-12-25T14:05:30-05:00"
 type: article
 published: "2026-12-01"
 authors: ["Kathy A. Mills", "Renee Morrison"]
@@ -28,7 +28,7 @@ source_depth: full text
 verified: [citation, numbers]
 ---
 
-> **Synthesis:** Mills and Morrison talked with early adolescents about [[generative-ai|generative AI]] in two audio-recorded focus groups of four and six students, aged 11–13 and in Years 7 and 8 at one independent school in Australia, each session running about an hour. Reflexive thematic analysis plus Faircloughian critical discourse analysis of the transcripts yielded four themes: overestimating what GenAI can do, misunderstanding how it works, technophobic fear of it, and anthropomorphizing it. The paper reports what students said, not what they know: with one school, volunteer participants, no pre-instruction baseline, no observation of actual use and no learning task, it cannot establish how widespread these beliefs are, where they came from, or whether instruction displaces them.
+> **Synthesis:** Mills and Morrison talked with early adolescents about [[generative-ai|generative AI]] in two audio-recorded focus groups of four and six students, aged 11–13 and in Years 7 and 8 at one independent school in Australia, each session running about an hour. Reflexive thematic analysis plus Faircloughian [[discourse-analysis|critical discourse analysis]] of the transcripts yielded four themes: overestimating what GenAI can do, misunderstanding how it works, technophobic fear of it, and anthropomorphizing it. The paper reports what students said, not what they know: with one school, volunteer participants, no pre-instruction baseline, no observation of actual use and no learning task, it cannot establish how widespread these beliefs are, where they came from, or whether instruction displaces them.
 
 ## Key Findings
 

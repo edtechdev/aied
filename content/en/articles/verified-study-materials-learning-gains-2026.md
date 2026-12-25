@@ -1,7 +1,7 @@
 ---
 title: "Verified, not generated: expert-verified AI study materials and the distribution of learning gains in a university course"
 created: "2026-10-07T09:30:00-04:00"
-updated: "2026-12-15T17:42:00-05:00"
+updated: "2026-12-25T14:05:30-05:00"
 type: article
 foundations: [teacher-role, cognitive-offloading]
 pedagogy: [retrieval-spacing-interleaving, prior-knowledge]
@@ -37,7 +37,7 @@ ai_assist:
 3. The reduction was reliable at every threshold from 23 to 31 marks and at none above 31; at the lower-second boundary the fall was 12.9 points.
 4. Roughly three-quarters of the 2.34-mark average arose in the bottom quintile, whose difference-in-differences was 8.9 marks, with almost none originating in the top three quintiles.
 5. The threshold estimate was robust to removing the lowest-scoring pre-intervention students (between about 20 and 23 points), while the average effect weakened from 2.34 to 1.41 marks when eight students were dropped.
-6. Interviews and feedback from 36 students indicated the verification label gave them a reason to engage without ending their scrutiny; each podcast reached more than 70 unique listeners, about 82% of the cohort.
+6. Interviews and feedback from 36 students indicated the verification label gave them a reason to engage without ending their scrutiny; each [[audio-and-podcasts|podcast]] reached more than 70 unique listeners, about 82% of the cohort.
 7. Producing and verifying each weekly study set took about 30 minutes, roughly 2.5 hours across five weeks, or about 1.8 minutes of staff time per student.
 
 ## The judgment burden

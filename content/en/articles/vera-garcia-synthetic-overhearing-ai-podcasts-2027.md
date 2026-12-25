@@ -1,7 +1,7 @@
 ---
 title: "Synthetic Overhearing: A Conceptual Framework for the Ethics and Pedagogy of AI-Generated Podcasts in Digital Learning"
 created: "2026-12-25T07:45:06-05:00"
-updated: "2026-12-25T07:45:06-05:00"
+updated: "2026-12-25T14:05:30-05:00"
 published: "2026-12-23"
 type: article
 authors: ["Joselin Maritza Vera-García", "María Isabel Córdova-Luna", "Elián José Villao-Orellana", "Eliana Elizabeth Borbor-Suárez", "Gertrudis Amarilis Laínez-Quinde", "Wilson Alexander Zambrano-Vélez"]
@@ -61,7 +61,7 @@ Friction concerns the listener. The format borrows the surface of instructive di
 
 Fairness concerns who benefits. Safe use requires judging what is missing, checking claims against the source and calibrating trust, a judgment burden the authors place within stacked digital inequalities. Unverified distribution leaves each learner to pay that cost; a named verifier makes checking a shared resource. A preprint field study of a verified package found the advantage concentrated among lower-attaining students, raising questions of [[equity-in-ai-education|equity]].
 
-Five cumulative moves shift the learner toward the principal position: anchor in the source, interrupt to predict and retrieve, audit against the source, converse in pairs, and author a verified podcast. They pair these with [[governance|governance]] criteria: footing labels, named verification, consent, data protection, equity audits and accessible alternatives.
+Five cumulative moves shift the learner toward the principal position: anchor in the source, interrupt to predict and retrieve, audit against the source, converse in pairs, and author a verified [[audio-and-podcasts|podcast]]. They pair these with [[governance|governance]] criteria: footing labels, named verification, consent, data protection, equity audits and accessible alternatives.
 
 ## What this means for practice
 - **Instructors.** Have learners skim the source first, pause at boundaries to predict and retrieve, and audit the script against the source in pairs.

@@ -1,7 +1,7 @@
 ---
 title: "Virtual reality, video, and artificial intelligence-generated podcasts: comparative effects on learning outcomes"
 created: "2026-12-25T13:19:19-05:00"
-updated: "2026-12-25T13:19:19-05:00"
+updated: "2026-12-25T14:05:30-05:00"
 published: "2026-11-19"
 type: article
 authors: ["Tobias Weiland", "Kathrin Jaszus", "Martin Vogt"]
@@ -29,7 +29,7 @@ ai_assist:
 source_depth: full text
 verified: [citation, numbers]
 ---
-> **Synthesis:** Weiland et al. (2026) randomly assigned 90 German university students to learn the same short lesson on the history of the German National Theatre in Weimar through an immersive [[virtual-and-augmented-reality|virtual reality]] video, a 2D video, or a [[generative-ai|generative AI]] podcast built with NotebookLM from the video narration. Pre-test and post-test questionnaires measured knowledge, [[motivation|motivation]], perceived agency and [[self-efficacy|self-efficacy]]. The medium made no significant difference to knowledge acquisition or self-efficacy, and most of the study's directional hypotheses failed. The one exception was a small effect on a composite affective measure favoring VR over 2D video (partial η2 = 0.072), while VR and the podcast did not differ. The authors stress that non-significant differences are not evidence of equivalence, because no equivalence test was run. Their reading is cautious but practical: for a brief, narratively coherent lesson, a cheap AI-generated podcast looked no worse than costly immersive video.
+> **Synthesis:** Weiland et al. (2026) randomly assigned 90 German [[higher-ed|university]] students to learn the same short lesson on the history of the German National Theatre in Weimar through an immersive [[virtual-and-augmented-reality|virtual reality]] video, a 2D video, or a [[generative-ai|generative AI]] [[audio-and-podcasts|podcast]] built with NotebookLM from the video narration. Pre-test and post-test questionnaires measured knowledge, [[motivation|motivation]], perceived agency and [[self-efficacy|self-efficacy]]. The medium made no significant difference to knowledge acquisition or self-efficacy, and most of the study's directional hypotheses failed. The one exception was a small effect on a composite affective measure favoring VR over 2D video (partial η2 = 0.072), while VR and the podcast did not differ. The authors stress that non-significant differences are not evidence of equivalence, because no equivalence test was run. Their reading is cautious but practical: for a brief, narratively coherent lesson, a cheap AI-generated podcast looked no worse than costly immersive video.
 
 ## Key Findings
 1. **The medium did not change short-term knowledge scores.** Groups did not differ significantly on the combined single-choice and open-response test, and prior knowledge was by far the strongest predictor of post-test performance.

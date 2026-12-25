@@ -1,7 +1,7 @@
 ---
 title: AI Literacy
 created: "2026-05-07T10:44:35-04:00"
-updated: "2026-12-25T09:13:59-05:00"
+updated: "2026-12-25T14:08:39-05:00"
 source_updated: "2026-12-11T11:55:55-05:00"
 type: concept
 foundations: [ai-education, ai-literacy, educational-development]
@@ -221,6 +221,8 @@ The most developed disciplinary evidence base for AI literacy comes from [[stem-
 The chatbot evidence in those studies cuts against fluency-based training. Ding et al. (2023) found ChatGPT tutoring in university [[physics-education|physics]] raised confidence and knowledge but reinforced a "superhuman and infallible" [[misconceptions|misconception]] of AI, concluding AI literacy education is "first and foremost improving students' critical thinking skills in assessing information." Xu et al. (2026) found ChatGPT-supported STEM [[cs-education|programming]] improved confidence and knowledge but left [[computational-thinking|computational thinking]] and independent thought unchanged — gains in fluency coexisting with no gain in thinking. Both findings mirror the [[trust-calibration|trust calibration]] and [[cognitive-offloading|over-reliance]] concerns raised elsewhere in this literature: a tutor that never contradicts the student can produce confident learners who cannot evaluate. Attitude, not readiness or self-efficacy, turned out to be the strongest determinant of actual AI-tool use among STEM undergraduates (Falebita & Kok 2025), and the review notes STEM disciplinary coverage is skewed toward [[biology-education|biology]] and physics with technology as a subject nearly absent. For [[discipline-specific-aied|discipline-specific]] design, the review's practical warning is that comprehensive competency frameworks (UNESCO, EU/OECD) "often lack connection to empirical research or sufficient theoretical underpinning" and few are classroom-applicable.
 
 The setting distribution is itself a finding. Across 32 empirical STEAM AI-literacy studies from 2015 to 2025, [[chasanidou-ai-literacy-steam-review-2026|Chasanidou et al. (2026)]] found 21 interventions in non-formal settings against 10 formal, with none in informal settings; 20 appeared in 2024–2025. Objectives clustered into five groups, with socio-ethical and civic goals trailing technical ones.
+
+Mills and Morrison (2026) found that early adolescents in one Australian school overestimated what generative AI could do and misunderstood how it worked. Their focus-group design cannot establish how widespread those beliefs are ([[mills-genai-misconceptions-middle-school-2026|Mills and Morrison (2026)]]).
 
 ## Whose AI skills count? The instructor–employer framing divide
 

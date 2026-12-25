@@ -1,7 +1,7 @@
 ---
 title: "How AI Coders Discuss, Disagree, and Reach Consensus: Challenges and Opportunities for LLM-Based Qualitative Coding"
 created: "2026-09-14T09:12:54-04:00"
-updated: "2026-12-15T17:42:00-05:00"
+updated: "2026-12-25T14:05:30-05:00"
 type: article
 foundations: [human-ai-collaboration, limitations-in-aied-research]
 technology: [educational-nlp, human-in-the-loop-ai, llm]
@@ -28,7 +28,7 @@ ai_assist:
 4. A higher count of "Undecidable" labels before discussion predicted greater accuracy gains from AI debate, whereas more "Undecidable" labels surviving the discussion predicted smaller gains.
 5. Controversy in the debate was a positive predictor: more discussion turns raised discussion-prompted accuracy, while higher ratios of resolved and correctly resolved conflicts predicted lower accuracy.
 6. Modes of exchange that humans value in coding teams backfired for AI: more compromising and more collaborating moves both predicted lower discussion-prompted accuracy, with no significant relationship for competing modes.
-7. A qualitative discourse analysis against the Thomas-Kilmann Conflict Mode Instrument showed the AI coders reproduced twelve constructive moves (stance maintenance, acknowledgment before disagreement, tentative stance, alternative proposal, collaborative [[reflection|reflection]]) but were missing entire human categories — moderation, clarification requests, personal narrative, [[metaphors-and-analogies|metaphor]] and analogy.
+7. A qualitative [[discourse-analysis|discourse analysis]] against the Thomas-Kilmann Conflict Mode Instrument showed the AI coders reproduced twelve constructive moves (stance maintenance, acknowledgment before disagreement, tentative stance, alternative proposal, collaborative [[reflection|reflection]]) but were missing entire human categories — moderation, clarification requests, personal narrative, [[metaphors-and-analogies|metaphor]] and analogy.
 
 ## Method: A Literature-Informed Multi-Agent Pipeline
 

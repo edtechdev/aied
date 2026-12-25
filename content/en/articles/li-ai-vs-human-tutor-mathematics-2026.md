@@ -1,7 +1,7 @@
 ---
 title: "AI vs Human Tutor: Beyond Correct Answers to Pedagogical Interaction and Learner Understanding"
 created: "2026-12-05T09:26:00-05:00"
-updated: "2026-12-15T17:42:00-05:00"
+updated: "2026-12-25T14:05:30-05:00"
 type: article
 evidence_context: educational
 page_kind: [evaluation]
@@ -44,7 +44,7 @@ verified: [citation, numbers, links]
 
 Twenty-four secondary students (10 female, 14 male) at a school in Cambridge, England, each completed two mathematics tasks, one with a human tutor and one with an AI tutor described in the accompanying release as a Socratic-style system built on a 2026-era model. Six tasks were written for the study and split into two sets of three of broadly corresponding difficulty; each student chose one task from each set, and session order was varied so that some met the human first. All students knew which tutor they were working with.
 
-Three evidence streams were combined. Every AI output was coded for mathematical correctness and separately for feedback or evaluation correctness, with a third category for outputs that could not be confidently classified. All 48 transcripts went through sociocultural discourse analysis in MAXQDA, covering turn counts, word frequencies, question types and thematic coding of how the pair built common ground. A post-session questionnaire asked which tutor explained more clearly, which made asking questions easier, and which they would use again. The human comparator was a Head of Mathematics who had taught in several countries, which the authors present as a strength of the comparison and a limit on how far it generalizes.
+Three evidence streams were combined. Every AI output was coded for mathematical correctness and separately for feedback or evaluation correctness, with a third category for outputs that could not be confidently classified. All 48 transcripts went through [[discourse-analysis|sociocultural discourse analysis]] in MAXQDA, covering turn counts, word frequencies, question types and thematic coding of how the pair built common ground. A post-session questionnaire asked which tutor explained more clearly, which made asking questions easier, and which they would use again. The human comparator was a Head of Mathematics who had taught in several countries, which the authors present as a strength of the comparison and a limit on how far it generalizes.
 
 ## Correct content, weaker judgment
 

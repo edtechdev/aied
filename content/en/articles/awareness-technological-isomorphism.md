@@ -1,7 +1,7 @@
 ---
 title: "Awareness of Technological Isomorphism: Integrating AI into Elementary Mathematics Teaching on Data and Prediction — A Case Study of the Compound Line Graph"
 created: "2026-06-09T04:33:04-04:00"
-updated: "2026-12-15T17:42:00-05:00"
+updated: "2026-12-25T14:05:30-05:00"
 type: article
 foundations: [ai-literacy]
 pedagogy: [metacognition, scaffolding]
@@ -39,7 +39,7 @@ The paper proposes a **three-stage [[pedagogy|pedagogical]] pathway** — Percep
 
 - The evidence comes from a single instructional case: one Grade 5 "Compound Line Graphs" lesson from the Jiangsu Education Edition mathematics textbook, analyzed as [[design-based-research|design-based research]] rather than a controlled comparison.
 - Only the first two stages of the three-stage pathway were evaluated in fine-grained detail, leaving the final stage (internalization and creative application, "Creating AI") open for further operational development.
-- Cognitive shifts were judged predominantly through [[qualitative-research|qualitative]] classroom discourse analysis and observational indicators, with no standardized psychometric instruments, so the authors call for validated measures before larger-scale validation.
+- Cognitive shifts were judged predominantly through [[qualitative-research|qualitative]] [[discourse-analysis|classroom discourse analysis]] and observational indicators, with no standardized psychometric instruments, so the authors call for validated measures before larger-scale validation.
 - Generalizability across regions and socio-economic school tiers is untested, and the authors flag how variation in students' mathematical baselines may alter progress through the activation and deepening phases.
 
 ## Citation

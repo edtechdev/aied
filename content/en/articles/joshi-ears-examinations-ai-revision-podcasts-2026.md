@@ -1,7 +1,7 @@
 ---
 title: "Ears for examinations: a multicentre quasi-experimental evaluation of AI-generated revision podcasts on learning outcomes and retention among medical students"
 created: "2026-12-25T13:19:19-05:00"
-updated: "2026-12-25T13:19:19-05:00"
+updated: "2026-12-25T14:05:30-05:00"
 published: "2026-08-04"
 type: article
 authors: ["Urvish Joshi", "Amrita Sarkar", "Aparajita Shukla", "Sheetal Shrimali", "Naba Kumar Bezbaruah", "Sanjay Kini B", "Sharon Baisil", "Zeel Sheth", "Pragya Bhargava", "Stuti Shah"]
@@ -30,7 +30,7 @@ ai_assist:
 source_depth: full text
 verified: [citation, numbers]
 ---
-> **Synthesis:** Joshi et al. (2026) asked whether [[generative-ai|generative AI]] could produce a scalable revision tool that medical students would actually use. Their study is a multicenter, quasi-experimental [[mixed-methods-research|mixed-methods]] evaluation at two medical colleges in India, with 239 third-professional MBBS students rotating through Community Medicine. Participants received a series of AI-generated, faculty-validated revision podcasts narrated by a [[speech-and-voice-technologies|synthetic voice]], and took a multiple-choice test before, immediately after, and at a delayed follow-up. Both centers recorded immediate [[learning-gains|learning gains]], and gains reached application and analysis items, not just recall. Retention diverged by site, with scores holding at one center and decaying at the other. Students who completed more episodes gained more. Learners valued the podcasts for [[self-directed-learning|self-directed]] revision during dead time, but criticized unbroken narration and asked for pauses and self-checks.
+> **Synthesis:** Joshi et al. (2026) asked whether [[generative-ai|generative AI]] could produce a scalable revision tool that medical students would actually use. Their study is a multicenter, quasi-experimental [[mixed-methods-research|mixed-methods]] evaluation at two medical colleges in India, with 239 third-professional MBBS students rotating through Community Medicine. Participants received a series of AI-generated, faculty-validated revision [[audio-and-podcasts|podcasts]] narrated by a [[speech-and-voice-technologies|synthetic voice]], and took a multiple-choice test before, immediately after, and at a delayed follow-up. Both centers recorded immediate [[learning-gains|learning gains]], and gains reached application and analysis items, not just recall. Retention diverged by site, with scores holding at one center and decaying at the other. Students who completed more episodes gained more. Learners valued the podcasts for [[self-directed-learning|self-directed]] revision during dead time, but criticized unbroken narration and asked for pauses and self-checks.
 
 ## Key Findings
 1. **Both centers gained immediately.** Model-estimated scores rose significantly from pre- to post-test at each site, in recall and higher-order items alike.

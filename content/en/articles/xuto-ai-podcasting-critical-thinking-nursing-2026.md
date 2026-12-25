@@ -1,7 +1,7 @@
 ---
 title: "Promoting Critical Thinking and Digital Literacy in Nursing Students Through AI-Powered Podcasting: A Mixed-Methods Study"
 created: "2026-12-25T13:19:19-05:00"
-updated: "2026-12-25T13:19:19-05:00"
+updated: "2026-12-25T14:05:30-05:00"
 published: "2026-04-10"
 type: article
 authors: ["Piyanut Xuto", "Piyaporn Prasitwattanaseree", "Tareewan Chaiboonruang", "Lawitra Khiaokham", "Nittha Panjaruang", "Pattarada Chalermliamthong", "Piyawan Sritawan"]
@@ -31,7 +31,7 @@ ai_assist:
 source_depth: full text
 verified: [citation, numbers]
 ---
-> **Synthesis:** Xuto et al. (2026) tested an eight-week [[learning-design|learning design]] in which nursing students at a Thai faculty built patient-education [[speech-and-voice-technologies|podcasts]] for postpartum mothers with [[generative-ai|generative AI]]. Students searched and appraised research with Sci Space, synthesized sources with Notebook LM, then checked cultural and clinical accuracy in a [[human-in-the-loop-ai|human-in-the-loop]] step that kept judgment with the learner. The authors frame the tools as [[scaffolding|scaffolding]] inside a constructivist, [[active-learning|active learning]] practicum and report a convergent mixed-methods evaluation: 48 students completed pre-post scales and a subset joined focus groups. Scores on the researcher-developed [[critical-thinking|critical thinking]] and digital literacy scales rose, with large reported effect sizes, and students described moving from anxiety to confidence and treating AI output as a starting point to verify. The study measures students' own ratings rather than objective performance, and the authors urge caution.
+> **Synthesis:** Xuto et al. (2026) tested an eight-week [[learning-design|learning design]] in which nursing students at a Thai faculty built patient-education [[speech-and-voice-technologies|podcasts]] for postpartum mothers with [[generative-ai|generative AI]]. Students searched and appraised research with Sci Space, synthesized sources with Notebook LM, then checked cultural and clinical accuracy in a [[human-in-the-loop-ai|human-in-the-loop]] step that kept judgment with the learner. The authors frame the tools as [[scaffolding|scaffolding]] inside a constructivist, [[active-learning|active learning]] practicum and report a convergent [[mixed-methods-research|mixed-methods]] evaluation: 48 students completed pre-post scales and a subset joined focus groups. Scores on the researcher-developed [[critical-thinking|critical thinking]] and digital literacy scales rose, with large reported effect sizes, and students described moving from anxiety to confidence and treating AI output as a starting point to verify. The study measures students' own ratings rather than objective performance, and the authors urge caution.
 
 ## Key Findings
 1. **Critical thinking scores rose sharply across the intervention.** The authors report a 30.7% increase in mean scores on their researcher-developed scale from pre-test to post-test.
@@ -45,7 +45,7 @@ verified: [citation, numbers]
 ## A three-phase structure for evidence use
 The intervention ran inside a required maternal and newborn nursing practicum at a Thai university. Subgroups of six rotated through an antenatal clinic, a labor unit, and a postpartum ward across roughly eight weeks. A two-hour orientation introduced both tools.
 
-Phase 1 gave students Sci Space for structured searching and critical appraisal, and the tool also translated English-language articles into Thai. Phase 2 used Notebook LM to organize retrieved evidence into a podcast script. Phase 3 returned the draft to students for cultural review, faculty checking of clinical accuracy, and final production.
+Phase 1 gave students Sci Space for structured searching and critical appraisal, and the tool also translated English-language articles into Thai. Phase 2 used Notebook LM to organize retrieved evidence into a [[audio-and-podcasts|podcast]] script. Phase 3 returned the draft to students for cultural review, faculty checking of clinical accuracy, and final production.
 
 Separating evidence searching from synthesis required students to engage the literature before handing organizational work to a machine. The authors link this to Vygotskian scaffolding and to a [[human-ai-collaboration|human-AI collaboration]] in which the learner keeps evaluative control.
 

@@ -1,7 +1,7 @@
 ---
 title: "Post-SUNEDU evolution: a national model of quality assurance driven by AI-based institutional monitoring"
 created: "2026-12-21T13:55:32-05:00"
-updated: "2026-12-21T13:55:32-05:00"
+updated: "2026-12-25T14:05:30-05:00"
 published: "2026-03-19"
 type: article
 authors: ["Walter Stalin Gil Quevedo", "Abraham William Garcia Chapoñan", "Moises Luis Cornelio Vicuña"]
@@ -28,7 +28,7 @@ ai_assist:
 source_depth: full text
 verified: [citation, numbers]
 ---
-> **Synthesis:** Quevedo, Chapoñan and Vicuña (2026) examine how stakeholders in Peruvian [[higher-ed|higher education]] interpret the [[regulation|regulatory]] landscape after the restructuring of the National Superintendence for University Education (SUNEDU), and under what conditions AI-based institutional monitoring would be accepted as legitimate. The study uses an [[qualitative-research|interpretive qualitative design]] that combines critical discourse analysis with political psychology, drawing on 26 semi-structured interviews and a corpus of 93 policy documents. The authors report that legitimacy rests less on technical evaluation criteria than on perceptions of procedural fairness, [[trust]], political insulation and [[equity-in-ai-education|equity]] for vulnerable students. Participants treated monitoring as a conditional democratizing mechanism: it may improve transparency, standardize criteria and limit discretionary patronage, while also reproducing structural bias and technocratic surveillance. From these accounts the article builds a national quality assurance framework specifying indicator domains, equity-adjusted metrics, bias audits and [[human-in-the-loop-ai]] review. The contribution is a [[governance]] architecture rather than a tested technology, and the framework remains conceptual-operational.
+> **Synthesis:** Quevedo, Chapoñan and Vicuña (2026) examine how stakeholders in Peruvian [[higher-ed|higher education]] interpret the [[regulation|regulatory]] landscape after the restructuring of the National Superintendence for University Education (SUNEDU), and under what conditions AI-based institutional monitoring would be accepted as legitimate. The study uses an [[qualitative-research|interpretive qualitative design]] that combines [[discourse-analysis|critical discourse analysis]] with political psychology, drawing on 26 semi-structured interviews and a corpus of 93 policy documents. The authors report that legitimacy rests less on technical evaluation criteria than on perceptions of procedural fairness, [[trust]], political insulation and [[equity-in-ai-education|equity]] for vulnerable students. Participants treated monitoring as a conditional democratizing mechanism: it may improve transparency, standardize criteria and limit discretionary patronage, while also reproducing structural bias and technocratic surveillance. From these accounts the article builds a national quality assurance framework specifying indicator domains, equity-adjusted metrics, bias audits and [[human-in-the-loop-ai]] review. The contribution is a [[governance]] architecture rather than a tested technology, and the framework remains conceptual-operational.
 
 ## Key Findings
 

@@ -1,7 +1,7 @@
 ---
 title: Audio and Podcasts
 created: "2026-12-25T13:35:00-05:00"
-updated: "2026-12-25T13:35:00-05:00"
+updated: "2026-12-25T14:06:54-05:00"
 type: concept
 pedagogy: [online-teaching-and-learning, self-directed-learning, student-experience]
 technology: [generative-ai, llm, speech-and-voice-technologies, ai-avatars-and-synthetic-instructors]
@@ -11,7 +11,7 @@ confidence: medium
 reviewed_by: [editor]
 contributors: [editor]
 connected_concepts: [ai-avatars-and-synthetic-instructors, speech-and-voice-technologies, online-teaching-and-learning, self-directed-learning, student-engagement, learning-design, medical-education, nursing-education, chemistry-education, generative-ai, critical-ai-literacy, self-report-measures]
-connected_articles: [joshi-ears-examinations-ai-revision-podcasts-2026, shoulders-pharmacy-ai-generated-podcasts-appraisal-2026, paudel-pharmacology-ai-generated-podcasts-2025, yasuhara-notebooklm-radio-narrative-podcasts-2026, west-genai-podcasts-geography-2026, weiland-vr-video-ai-podcasts-learning-2026, smith-genai-podcast-organic-chemistry-2026, guha-teaching-on-demand-ai-medical-podcasts-2026, xuto-ai-podcasting-critical-thinking-nursing-2026, hilkenmeier-author-evaluated-ai-podcasts-2026, ong-ai-generated-podcasts-relationality-2026, vera-garcia-synthetic-overhearing-ai-podcasts-2027]
+connected_articles: [joshi-ears-examinations-ai-revision-podcasts-2026, shoulders-pharmacy-ai-generated-podcasts-appraisal-2026, paudel-pharmacology-ai-generated-podcasts-2025, yasuhara-notebooklm-radio-narrative-podcasts-2026, west-genai-podcasts-geography-2026, weiland-vr-video-ai-podcasts-learning-2026, smith-genai-podcast-organic-chemistry-2026, guha-teaching-on-demand-ai-medical-podcasts-2026, xuto-ai-podcasting-critical-thinking-nursing-2026, hilkenmeier-author-evaluated-ai-podcasts-2026, ong-ai-generated-podcasts-relationality-2026, vera-garcia-synthetic-overhearing-ai-podcasts-2027, verified-study-materials-learning-gains-2026]
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1214
     role: drafting
@@ -19,15 +19,15 @@ ai_assist:
     agent: hermes-agent
 ---
 
-> **Audio and podcasts** — AI-generated instructional audio, including NotebookLM-style podcast overviews, narrated revision summaries and student-produced podcasts. The evidence base is young: satisfaction is usually high, measured [[learning-gains|learning gains]] are mixed, and production is feasible only with academic review of accuracy and framing.
+> **Audio and podcasts** — [[generative-ai|AI-generated]] instructional audio, including NotebookLM-style podcast overviews, narrated revision summaries and student-produced podcasts. The evidence base is young: [[self-report-measures|self-reported satisfaction]] is usually high, measured [[learning-gains|learning gains]] are mixed, and production is feasible only with academic review of accuracy and framing.
 
 ## Questions to Consider
 
 - When a podcast is generated from lecture slides or a paper, who verified its claims before students heard it?
 - Does a student's belief that audio helped them count as evidence of learning, or only as a perception?
 - What is lost when a performed dialogue replaces a teacher who can answer questions?
-- Should students create AI-assisted podcasts as a critical literacy task, or consume them as revision aids?
-- When some students refuse AI audio on ethical grounds, how should a course preserve a non-AI route?
+- Should students create AI-assisted podcasts as a [[critical-ai-literacy|critical literacy]] task, or consume them as revision aids?
+- When some students refuse AI audio on [[ethics|ethical grounds]], how should a course preserve a non-AI route?
 
 ## Introduction
 
@@ -41,11 +41,11 @@ The strongest outcome evidence comes from a multicentre quasi-experiment with 23
 
 A randomized comparison with 90 German university students found no significant difference in knowledge or self-efficacy between [[virtual-and-augmented-reality|virtual reality]], 2D video and a NotebookLM podcast ([[weiland-vr-video-ai-podcasts-learning-2026|Weiland et al. (2026)]]). Only one affective composite favored VR over 2D video, and the authors caution that non-significance is not equivalence. A randomized non-inferiority trial with 178 medical students found similar satisfaction for AI-generated and clinician-recorded podcasts ([[guha-teaching-on-demand-ai-medical-podcasts-2026|Guha et al. (2026)]]); satisfaction was the primary outcome, not a learning test.
 
-Student production can target other outcomes. In an eight-week nursing course, 48 students built patient-education podcasts with generative AI and rose on researcher-developed critical-thinking and digital-literacy scales ([[xuto-ai-podcasting-critical-thinking-nursing-2026|Xuto et al. (2026)]]). The pre-post, single-institution design cannot separate the podcast task from the rest of the course.
+Student production can target other outcomes. In an eight-week [[nursing-education|nursing course]], 48 students built patient-education podcasts with generative AI and rose on researcher-developed [[critical-thinking|critical-thinking]] and digital-literacy scales ([[xuto-ai-podcasting-critical-thinking-nursing-2026|Xuto et al. (2026)]]). The pre-post, single-institution design cannot separate the podcast task from the rest of the course.
 
 ## What students notice
 
-Surveys consistently find favorable perceptions, with important qualifications. In a UK geography module, 45 students valued concise weekly recaps and 90% believed the podcasts enhanced their learning, but 47% described the synthetic voice as robotic or monotone ([[west-genai-podcasts-geography-2026|West and Marvell (2026)]]). In organic chemistry, 48 students rated a NotebookLM episode accurate and wanted more, while some non-listeners refused on ethical, societal or sustainability grounds ([[smith-genai-podcast-organic-chemistry-2026|Smith (2026)]]). Neither study measured achievement.
+[[self-report-measures|Surveys]] consistently find favorable perceptions, with important qualifications. In a UK geography module, 45 students valued concise weekly recaps and 90% believed the podcasts enhanced their learning, but 47% described the synthetic voice as robotic or monotone ([[west-genai-podcasts-geography-2026|West and Marvell (2026)]]). In [[chemistry-education|organic chemistry]], 48 students rated a NotebookLM episode accurate and wanted more, while some non-listeners refused on ethical, societal or sustainability grounds ([[smith-genai-podcast-organic-chemistry-2026|Smith (2026)]]). Neither study measured achievement.
 
 Accuracy and completeness are different judgments. Pharmacy students who first completed their own literature appraisal then critiqued an AI podcast built from the same trial often found it accurate yet incomplete; most wanted more depth ([[shoulders-pharmacy-ai-generated-podcasts-appraisal-2026|Shoulders et al. (2026)]]). In a pharmacology deployment, ten episodes drew download rates of 6–25%, well below lecture-slide viewing ([[paudel-pharmacology-ai-generated-podcasts-2025|Paudel (2025)]]). The study measured feasibility and reception, not learning.
 
@@ -68,6 +68,8 @@ The conceptual frame is catching up with the artifact. [[vera-garcia-synthetic-o
 - **Medical educators.** Use podcasts for revision or rehearsal, and keep a non-AI route when students object on ethical grounds.
 - **Learners.** Listen as a critic: note what the hosts omit, what tone they use, and whether a source supports the claim.
 - **Administrators.** Budget staff time for review and disclosure; a fluent synthetic episode shifts effort from recording to verification.
+
+In a first-year economics course, one half of students received verified AI-generated podcasts, FAQs and quiz guides. Exam marks rose, with about three-quarters of the gain in the bottom quintile, but the bundle cannot isolate the podcast ([[verified-study-materials-learning-gains-2026|Dang (2026)]]).
 
 ## Common Misconceptions
 

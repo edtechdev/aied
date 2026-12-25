@@ -2,7 +2,7 @@
 title: "The Illusion of Cognitive Independence in the Age of Generative AI: Unpacking GenAI Literacy and Learner Profiles"
 doi: "10.3389/feduc.2026.1861548"
 created: "2026-09-16T11:00:00-04:00"
-updated: "2026-12-15T17:42:00-05:00"
+updated: "2026-12-25T14:05:30-05:00"
 type: article
 foundations: [ai-literacy, cognitive-offloading]
 pedagogy: [self-regulated-learning, student-engagement]
@@ -28,7 +28,7 @@ ai_assist:
 - **Skeptical Minimal users leaned on shortcuts.** Despite barely using GenAI, they showed the highest shortcut reliance when they did engage, suggesting that low familiarity may produce unverified dependence rather than abstention.
 - **Literacy paired with monitoring predicted stronger outcomes.** Engaged and Literate users reported the best [[problem-solving|problem solving]], task execution, and cognitive endurance, consistent with GenAI functioning as a scaffold when matched with critical oversight.
 - **Conceptual literacy played a limited role in immediate behavior**, while critical-ethical awareness proved far more behaviorally consequential—technical understanding mattered less than the inclination to evaluate and verify outputs.
-- **Gender differences were modest but systematic,** with male learners reporting higher use frequency and operational/conceptual literacy and female learners reporting higher critical literacy and monitoring.
+- **Gender differences were modest but systematic,** with male learners reporting higher use frequency and operational/conceptual literacy and female learners reporting higher [[critical-ai-literacy|critical literacy]] and monitoring.
 
 ## Study Design & Method
 

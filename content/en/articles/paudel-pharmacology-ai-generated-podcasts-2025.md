@@ -1,7 +1,7 @@
 ---
 title: "AI-Generated Podcasts as a Supplemental Pharmacology Learning Tool: A Feasibility Study in Undergraduate Medical Education"
 created: "2026-12-25T13:19:19-05:00"
-updated: "2026-12-25T13:19:19-05:00"
+updated: "2026-12-25T14:05:30-05:00"
 published: "2025-10-02"
 type: article
 authors: ["Keshab Raj Paudel"]
@@ -30,7 +30,7 @@ ai_assist:
 source_depth: full text
 verified: [citation, numbers]
 ---
-> **Synthesis:** Paudel (2025) reports a retrospective, single-site feasibility study of [[generative-ai|AI-generated]] pharmacology podcasts at a US osteopathic medical school. Lecture slides from four organ-system courses became ten conversational episodes built with NotebookLM, edited in Riverside.fm, and posted beside slides and textbook links on the learning management system for first- and second-year students. The study tracks download counts and comments from routine course evaluations; no learning outcome was measured. Podcast downloads ranged from 6–25% across topics, far below the share that opened lecture slides. Students described the episodes as portable, clear and useful for repeating material during commutes and daily tasks. Paudel treats the deployment as early evidence of feasibility and [[student-engagement|student engagement]], not of learning, and frames podcast production as a [[learning-design|learning design]] decision that keeps faculty review in the loop.
+> **Synthesis:** Paudel (2025) reports a retrospective, single-site feasibility study of [[generative-ai|AI-generated]] pharmacology podcasts at a US osteopathic [[medical-education|medical school]]. Lecture slides from four organ-system courses became ten conversational episodes built with NotebookLM, edited in Riverside.fm, and posted beside slides and textbook links on the learning management system for first- and second-year students. The study tracks download counts and comments from routine course evaluations; no learning outcome was measured. [[audio-and-podcasts|Podcast]] downloads ranged from 6–25% across topics, far below the share that opened lecture slides. Students described the episodes as portable, clear and useful for repeating material during commutes and daily tasks. Paudel treats the deployment as early evidence of feasibility and [[student-engagement|student engagement]], not of learning, and frames podcast production as a [[learning-design|learning design]] decision that keeps faculty review in the loop.
 
 ## Key Findings
 1. **Production proved feasible with existing tools.** One instructor generated episodes from lecture-slide PDFs and edited the scripts and audio before release.

@@ -1,7 +1,7 @@
 ---
 title: "The conflicted student and the internal battle over generative AI use"
 created: "2026-10-30T09:23:42-04:00"
-updated: "2026-12-15T17:06:00-05:00"
+updated: "2026-12-25T14:05:30-05:00"
 type: article
 published: "2026-10-29"
 sources: ['raw/papers/dewitt-conflicted-student-generative-ai-2026.md']
@@ -28,7 +28,7 @@ source_depth: full text
 verified: [citation, quotes, links]
 ---
 
-> **Synthesis:** Dewitt, Brumby, Bodei, and Siromahov (2026) take the crisis narrative about students and [[generative-ai|generative AI]] literally and test its implicit premise — that students will cheat if they can. Two anonymous surveys of first-year psychology students at University College London, 94 [[quantitative-research|quantitative]] and 97 [[qualitative-research|qualitative]] respondents, describe a student body that mostly uses the tools for support, is well aware of their limits, and feels bad about it. The majority described an invisible line between support and doing the work, and many reported guilt at having crossed it. Alongside the self-justifications, the authors document a second layer through discourse analysis: students work rhetorically to preserve a sense of [[academic-integrity|authorship]] while using the tools, which makes their accounts evidence about moral reasoning as much as about behavior.
+> **Synthesis:** Dewitt, Brumby, Bodei, and Siromahov (2026) take the crisis narrative about students and [[generative-ai|generative AI]] literally and test its implicit premise — that students will cheat if they can. Two anonymous surveys of first-year psychology students at University College London, 94 [[quantitative-research|quantitative]] and 97 [[qualitative-research|qualitative]] respondents, describe a student body that mostly uses the tools for support, is well aware of their limits, and feels bad about it. The majority described an invisible line between support and doing the work, and many reported guilt at having crossed it. Alongside the self-justifications, the authors document a second layer through [[discourse-analysis|discourse analysis]]: students work rhetorically to preserve a sense of [[academic-integrity|authorship]] while using the tools, which makes their accounts evidence about moral reasoning as much as about behavior.
 
 ## Key Findings
 1. **Usage is common but not constant.** Only 4.21% reported using genAI every day and 9.47% said they never use it, leaving the vast majority using it moderately.

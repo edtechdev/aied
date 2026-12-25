@@ -1,7 +1,7 @@
 ---
 title: "From policy agendas to critical AI literacy: a normative evaluation of forty-three national AI strategies and the cultivation deficit in education"
 created: "2026-11-26T09:18:38-05:00"
-updated: "2026-12-15T17:42:00-05:00"
+updated: "2026-12-25T14:05:30-05:00"
 type: article
 published: "2026"
 doi: "10.3389/feduc.2026.1946408"
@@ -34,7 +34,7 @@ source_depth: full text
 verified: [citation, numbers]
 ---
 
-> **Synthesis:** Navarro-Rubio and Rumayor (2026) apply an eleven-indicator framework to the [[ai-literacy|AI literacy]] and education provisions of forty-three national AI strategies and find a consistent asymmetry: strategies address procedural matters such as transparency and awareness far more than the cultivation of distinctively human capacities. Reflexivity reaches 25.2% of its possible maximum and the cultivation dimension 9.6%, a hierarchy that holds in every coding condition. [[creativity|Creativity]] scores 1 or below in 95% of strategies, and the indicator closest to critical literacy — whether learners may question and override AI — lags well behind transparency. Absolute scores are not the point: the same strategies coded from full documents average 13.4 of 33 against 4.83 from structured profiles, and the authors present their findings as relative. What the paper establishes is a vocabulary problem in [[educational-policy-ai|AI education policy]], not a league table of governments.
+> **Synthesis:** Navarro-Rubio and Rumayor (2026) apply an eleven-indicator framework to the [[ai-literacy|AI literacy]] and education provisions of forty-three national AI strategies and find a consistent asymmetry: strategies address procedural matters such as transparency and awareness far more than the cultivation of distinctively human capacities. Reflexivity reaches 25.2% of its possible maximum and the cultivation dimension 9.6%, a hierarchy that holds in every coding condition. [[creativity|Creativity]] scores 1 or below in 95% of strategies, and the indicator closest to [[critical-ai-literacy|critical literacy]] — whether learners may question and override AI — lags well behind transparency. Absolute scores are not the point: the same strategies coded from full documents average 13.4 of 33 against 4.83 from structured profiles, and the authors present their findings as relative. What the paper establishes is a vocabulary problem in [[educational-policy-ai|AI education policy]], not a league table of governments.
 
 ## Key Findings
 

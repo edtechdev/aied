@@ -1,7 +1,7 @@
 ---
 title: "Responsible integration of artificial intelligence into pedagogies of practice in mathematics teacher education"
 created: "2026-09-21T04:44:21-04:00"
-updated: "2026-11-04T16:51:25-05:00"
+updated: "2026-12-25T14:05:30-05:00"
 type: article
 sources: ['raw/papers/bondurant-shaughnessy-ai-pedagogies-practice-2026.md']
 confidence: medium
@@ -23,7 +23,7 @@ reviewed_by: [editor]
 
 ## Key Findings
 
-1. **AI expands each of the three pedagogies, and they work as one cycle.** Generated cases feed representations, discourse analysis supports decompositions, and rehearsal platforms carry approximations, so a candidate can observe a case, analyze it and rehearse the responding move.
+1. **AI expands each of the three pedagogies, and they work as one cycle.** Generated cases feed representations, [[discourse-analysis|discourse analysis]] supports decompositions, and rehearsal platforms carry approximations, so a candidate can observe a case, analyze it and rehearse the responding move.
 2. **Generated mathematics material cannot be trusted on accuracy or demand.** AI-created tasks may reduce the task's cognitive demand or produce inaccurate solution strategies, which puts review of every generated artifact back on the teacher educator.
 3. **Analysis of instructional moves is promising and unverified by default.** AI can classify teacher moves by function and flag missed opportunities, but the commentary cites evidence that [[llm|large language models]] are only about 75% accurate, so interpretation needs oversight.
 4. **Rehearsal changes questioning practice when feedback is structured.** A [[conversational-ai|chatbot]] playing virtual student and mentor produced four distinct questioning profiles, and automated post-rehearsal feedback raised candidates' use of probing and exploring questions.

@@ -1,7 +1,7 @@
 ---
 title: "Feeling AI: Circulating emotions, institutional climates, and moral boundaries in student use of AI"
 created: "2026-12-16T17:38:38-05:00"
-updated: "2026-12-16T17:38:38-05:00"
+updated: "2026-12-25T14:05:30-05:00"
 type: article
 authors: ["Glenys Oberg", "Yifei Liang", "Margaret Bearman", "Tim Fawns", "Michael Henderson", "Kelly E. Matthews"]
 venue: "Higher Education"
@@ -50,7 +50,7 @@ Overall, 8,021 students at four Australian universities completed an online, cro
 
 ## Where emotions stuck: learning, assessment, and voice
 
-The 20 online focus groups (four to six students per university, 50 minutes each) produced roughly 150,000 words of transcript analyzed through affective discourse analysis, a [[qualitative-research|qualitative]] narrative approach. In learning, Serena described asking an AI for feedback on a draft, feeling more confident, then becoming more anxious when its answers were inconsistent; Ella moved from gratitude for AI to calling herself "lazier" for relying on it. Students drew careful lines, treating grammar help as benign and research as work they had to do themselves, and some treated struggle as proof of genuine learning. In assessment, AI became a hazard students checked themselves against, with [[academic-integrity|academic integrity]] as the sticky warning: Alan extended the worry to artists' styles being copied, and Dolly said peers who used AI were "cheating themselves." In creativity and voice, students defended authorship intensely, saying the tool "kills the writer's voice" and that the idea must remain their own.
+The 20 online focus groups (four to six students per university, 50 minutes each) produced roughly 150,000 words of transcript analyzed through [[discourse-analysis|affective discourse analysis]], a [[qualitative-research|qualitative]] narrative approach. In learning, Serena described asking an AI for feedback on a draft, feeling more confident, then becoming more anxious when its answers were inconsistent; Ella moved from gratitude for AI to calling herself "lazier" for relying on it. Students drew careful lines, treating grammar help as benign and research as work they had to do themselves, and some treated struggle as proof of genuine learning. In assessment, AI became a hazard students checked themselves against, with [[academic-integrity|academic integrity]] as the sticky warning: Alan extended the worry to artists' styles being copied, and Dolly said peers who used AI were "cheating themselves." In creativity and voice, students defended authorship intensely, saying the tool "kills the writer's voice" and that the idea must remain their own.
 
 ## Climates of suspicion and the case for affective literacy
 

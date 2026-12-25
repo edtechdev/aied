@@ -1,7 +1,7 @@
 ---
 title: "Reimagining Literature Evaluation Pedagogy Through AI-Generated Podcasts: Pharmacy Students’ Perspectives and Critical Appraisal"
 created: "2026-12-25T13:19:19-05:00"
-updated: "2026-12-25T13:19:19-05:00"
+updated: "2026-12-25T14:05:30-05:00"
 published: "2026-10-01"
 type: article
 authors: ["Bethany R. Shoulders", "Madelyn Hickey", "Tracy Leonard", "Phuoc (Tyler) Bui", "Skylar Johnson", "Anthony M. Casapao", "Priti Patel", "Kaitlin M. Alexander"]
@@ -30,7 +30,7 @@ ai_assist:
 source_depth: full text
 verified: [citation, numbers]
 ---
-> **Synthesis:** Shoulders et al. (2026) describe how Doctor of Pharmacy students at the University of Florida used their literature evaluation skills to judge an [[generative-ai|AI-generated]] podcast about a clinical trial, then recorded in writing whether it was accurate, misleading, or incomplete. After presenting a journal club appraisal and receiving feedback, each student listened to a NotebookLM audio overview built from the same article and posted a structured critique; staff coded 230 responses. Most judged the podcast accurate, yet a large majority said it omitted important information, and just over half would use such a tool again. The authors present this as a study of [[student-experience|student perspectives]] and as deliberate practice in critical appraisal of AI output, not as evidence that podcasts improve learning. Their contribution is a reusable [[learning-design|learning design]] that places AI-generated audio after, not before, students do their own analysis.
+> **Synthesis:** Shoulders et al. (2026) describe how Doctor of Pharmacy students at the University of Florida used their literature evaluation skills to judge an [[generative-ai|AI-generated]] [[audio-and-podcasts|podcast]] about a clinical trial, then recorded in writing whether it was accurate, misleading, or incomplete. After presenting a journal club appraisal and receiving feedback, each student listened to a NotebookLM audio overview built from the same article and posted a structured critique; staff coded 230 responses. Most judged the podcast accurate, yet a large majority said it omitted important information, and just over half would use such a tool again. The authors present this as a study of [[student-experience|student perspectives]] and as deliberate practice in critical appraisal of AI output, not as evidence that podcasts improve learning. Their contribution is a reusable [[learning-design|learning design]] that places AI-generated audio after, not before, students do their own analysis.
 
 ## Key Findings
 1. **Students judged the podcasts accurate but incomplete.** Most agreed the content was accurate, yet most also said it omitted important information.
@@ -61,7 +61,7 @@ Most students (55%) said they would create or use an AI podcast to prepare for j
 - Students were novices and their critiques were not graded for accuracy, so the study cannot show whether they correctly detected errors or omissions.
 - Fixed prompt questions may have shaped responses; participation and posting do not prove active listening, and listening itself was not tracked.
 - The three assigned articles differed, and students' prior knowledge about urinary tract infection treatment may have influenced their judgments.
-- Self-reported perspectives only: the design did not measure literature evaluation skills or learning outcomes.
+- [[self-report-measures|Self-reported]] perspectives only: the design did not measure literature evaluation skills or learning outcomes.
 - Staff reviewed the podcasts before use, so students judged a screened product rather than raw AI output.
 
 ## Citation

@@ -1,7 +1,7 @@
 ---
 title: "Student conceptions of generative artificial intelligence in early adolescence"
 created: "2026-12-21T05:50:38-05:00"
-updated: "2026-12-21T05:50:38-05:00"
+updated: "2026-12-25T14:05:30-05:00"
 published: "2026-07-03"
 type: article
 authors: ["Renee Morrison", "Kathy A. Mills"]
@@ -31,7 +31,7 @@ ai_assist:
 source_depth: full text
 verified: [citation, numbers]
 ---
-> **Synthesis:** Morrison and Mills (2026) applied critical discourse analysis, concordance analysis and thematic analysis to focus-group talk from early adolescents at a single Queensland [[secondary-education|secondary school]] to ask how these students discursively construct [[generative-ai|generative artificial intelligence]]. The design is a qualitative case study grounded in [[qualitative-research|qualitative research]], not a survey: a small number of middle school students, aged eleven to thirteen, discussed AI applications they already used in class and at home. Four themes recurred in the transcripts: GenAI is easy and unremarkable, questions of human and machine responsibility, what machines and humans know, and what counts as real. Students treated chatbots as convenient answer machines, held [[misconceptions|misconceptions]] about how the technology works, and showed little of the revolutionary framing common in public and academic discourse. Yet they placed responsibility for misuse on humans, worried about [[academic-integrity|cheating]] and dependence, and called for [[governance|rules and guidelines]]. The authors draw on the [[technology-acceptance-model|technology acceptance model]] and Faircloughian discourse theory to argue that [[ai-literacy|AI literacy]] and [[critical-ai-literacy|critical AI literacy]] curricula should demystify machine learning, hallucination and bias, and they frame [[ethics|AI ethics]] as a matter of human agency rather than machine intent.
+> **Synthesis:** Morrison and Mills (2026) applied [[discourse-analysis|critical discourse analysis]], concordance analysis and thematic analysis to focus-group talk from early adolescents at a single Queensland [[secondary-education|secondary school]] to ask how these students discursively construct [[generative-ai|generative artificial intelligence]]. The design is a qualitative case study grounded in [[qualitative-research|qualitative research]], not a survey: a small number of middle school students, aged eleven to thirteen, discussed AI applications they already used in class and at home. Four themes recurred in the transcripts: GenAI is easy and unremarkable, questions of human and machine responsibility, what machines and humans know, and what counts as real. Students treated chatbots as convenient answer machines, held [[misconceptions|misconceptions]] about how the technology works, and showed little of the revolutionary framing common in public and academic discourse. Yet they placed responsibility for misuse on humans, worried about [[academic-integrity|cheating]] and dependence, and called for [[governance|rules and guidelines]]. The authors draw on the [[technology-acceptance-model|technology acceptance model]] and Faircloughian discourse theory to argue that [[ai-literacy|AI literacy]] and [[critical-ai-literacy|critical AI literacy]] curricula should demystify machine learning, hallucination and bias, and they frame [[ethics|AI ethics]] as a matter of human agency rather than machine intent.
 
 ## Key Findings
 

@@ -1,7 +1,7 @@
 ---
 title: "GIFT-AI: The Cringe Test: student evaluations of intelligence with LLMs in a Turing Test adapted for classroom use"
 created: "2026-12-21T20:09:18-05:00"
-updated: "2026-12-21T20:09:18-05:00"
+updated: "2026-12-25T14:05:30-05:00"
 published: "2026-01-13"
 type: article
 authors: ["Bernard Dionysius Geoghegan"]
@@ -32,7 +32,7 @@ verified: [citation, numbers]
 ---
 > **Synthesis:** Geoghegan (2026) describes the Cringe Test, a classroom adaptation of the Turing Test in which groups of MA students in communications at the University of Gothenburg questioned a human respondent and an [[llm|LLM]] through a mediator, both candidates answering anonymously. The [[generative-ai|generative AI]] model was assigned one of several personae (neutral, friendly, devious, apathetic) while students chose their own tactics. The aim was to move discussion from whether a machine can pass to the cultural markers that make speech read as intelligent, reasonable, or cringe, and to show how [[prompt-engineering|prompting]] choices shape what the machine performs. The account is a [[qualitative-research|qualitative]] case report built on the instructor's first-person observations, not a controlled comparison. Students usually identified the model quickly, and the learning occurred in the debrief, when they compared tells such as slang, verbosity, over-correction, and tone. Geoghegan's recurring observation is that strained colloquialism, especially youth slang, exposed the machine more than any abstract notion of thought. The exercise links [[critical-ai-literacy|critical AI literacy]] to [[experiential-learning|hands-on]] practice and to [[equity-in-ai-education|cultural]] questions about whose speech counts as intelligent.
 
-*This page summarizes a conceptual paper. It reports no new data: Geoghegan describes a classroom adaptation of the imitation game for MA students and argues that it scaffolds critical discourse analysis.*
+*This page summarizes a conceptual paper. It reports no new data: Geoghegan describes a classroom adaptation of the imitation game for MA students and argues that it scaffolds [[discourse-analysis|critical discourse analysis]].*
 
 ## Key Findings
 

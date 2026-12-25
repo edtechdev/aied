@@ -1,7 +1,7 @@
 ---
 title: "AI-generated podcasts in higher education: an author-evaluated pilot study of automated audio summaries of scientific papers"
 created: "2026-12-25T13:19:19-05:00"
-updated: "2026-12-25T13:19:19-05:00"
+updated: "2026-12-25T14:05:30-05:00"
 published: "2026-06-16"
 type: article
 authors: ["Frederic Hilkenmeier"]
@@ -33,7 +33,7 @@ verified: [citation, numbers]
 > **Synthesis:** Hilkenmeier (2026) reports an author-evaluated pilot in which 33 social science researchers uploaded their own papers to Google's NotebookLM, generated an English audio summary on default settings, listened to it, and rated the result. Original authors served as expert reviewers of [[generative-ai|generative AI]] summaries, answering Likert items and open questions. Ratings were broadly favorable for factual accuracy, internal consistency, and listening experience, and most authors saw the format as better suited to non-scientific audiences than to scientific ones. Framing was the weak point: only 42% agreed the findings were presented in a balanced way, with hosts described as overly positive or insufficiently critical. Willingness to use or recommend the tool was higher for their own papers than for papers by others, pointing to source proximity and review as conditions for [[trust|trust]]. Because the evidence is [[self-report-measures|self-report]] only, the study documents perceived quality rather than learning.
 
 ## Key Findings
-1. **Key content survived the conversion to audio.** 91% of authors agreed that the podcast accurately presented the paper's key content, and internal consistency drew the clearest positive rating in the information-quality domain.
+1. **Key content survived the conversion to audio.** 91% of authors agreed that the [[audio-and-podcasts|podcast]] accurately presented the paper's key content, and internal consistency drew the clearest positive rating in the information-quality domain.
 2. **The listening experience outweighed the technical flaws.** Engagement, accessibility, and use of examples or analogies all rated above the agree benchmark, while technical quality did not, with repetition and an artificial feel noted near the end.
 3. **Balance was the weak point.** Only 42% agreed that findings were presented in a balanced way, and several heard the hosts as euphoric or insufficiently critical.
 4. **Suitability depended on audience.** 82% saw the summaries as suitable for non-scientific audiences, while scientific audiences drew much lower ratings because depth and methodological precision were reduced.

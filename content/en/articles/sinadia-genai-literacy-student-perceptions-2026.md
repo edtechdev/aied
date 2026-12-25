@@ -1,7 +1,7 @@
 ---
 title: "Perception of Literacy and the Benefits of Generative Artificial Intelligence in Lectures: A Student’s Perspective"
 created: "2026-12-02T03:35:00-05:00"
-updated: "2026-12-15T17:42:00-05:00"
+updated: "2026-12-25T14:05:30-05:00"
 type: article
 foundations: [ai-literacy, critical-thinking]
 pedagogy: [student-ai-interaction, student-experience]
@@ -37,7 +37,7 @@ verified: [citation, numbers]
 2. **Every informant used GenAI as an academic aid, the most dominant theme.** Uses spanned understanding difficult material, summarizing, assignment ideas, translation, grammar correction, slides, and practice questions.
 3. **GenAI worked more often as a re-explainer than an answer machine.** One informant had it reinterpret class material in simpler language; another said information "can be obtained just by asking the AI".
 4. **Students matched applications to tasks rather than using one tool for everything.** One split work between ChatGPT for "obscure things", NotebookLM for slides, and Gemini for lesson resources.
-5. **Critical literacy appeared in half the group, and only in fragments.** Link and source checking, the awareness that an answer "may not be valid", and attention to prompt wording came from I2, I3, I5, and I6.
+5. **[[critical-ai-literacy|Critical literacy]] appeared in half the group, and only in fragments.** Link and source checking, the awareness that an answer "may not be valid", and attention to prompt wording came from I2, I3, I5, and I6.
 6. **Dependency was the risk students named, and only a few named it.** I5 tied reliance to a decrease in independent thinking; I6 concluded that AI "must be used wisely", without saying what that would require.
 
 ## Eight written answers, four themes

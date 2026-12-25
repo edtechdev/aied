@@ -1,7 +1,7 @@
 ---
 title: Discourse Analysis
 created: "2026-12-25T12:30:00-05:00"
-updated: "2026-12-25T12:30:00-05:00"
+updated: "2026-12-25T14:05:30-05:00"
 type: concept
 pedagogy: [critical-pedagogy]
 technology: [generative-ai, llm, educational-nlp]
@@ -54,7 +54,7 @@ Other studies trace responsibility across international and institutional texts.
 
 A second strand treats talk as a window on learning. [[icap-cognitive-engagement-llm-agents|Do et al. (2026)]] extended the [[icap-framework|ICAP framework]] to seven points and compared human coding with LLM coding of collaborative problem solving. Human raters reached robust agreement, while LLM annotation stayed moderate even after the framework was refined. [[scaffolding-critical-engagement-genai-minority-students|Wang and Bian (2026)]] used epistemic network analysis of 78 ethnic minority students' talk during prompt-engineering tasks, tracing a shift from coordinated copying toward critical evaluation. The study shows that a coding scheme can register change in how students position themselves toward a model.
 
-Automated coding raises validity and equity questions. [[nspa-neuro-symbolic-pedagogical-alignment-2026|Fang and Liu (2026)]] built a neuro-symbolic system for 1,660 elementary mathematics lessons and reported gains in reasoning-chain detection and fewer false negatives for African American Vernacular English. Its scores related only weakly to value-added teacher effectiveness, so a discourse measure can be equitable in one respect and still a poor proxy for learning. [[socratic-ai-physics-tutor-taxonomy-2026|Hashmi and Rebello (2026)]] built a bottom-up taxonomy of 357 student-turn categories from a Socratic physics tutor. The top 25 categories covered about half of turns, and meta-procedural requests for the next step were strikingly common.
+Automated coding raises validity and [[equity-in-ai-education|equity]] questions. [[nspa-neuro-symbolic-pedagogical-alignment-2026|Fang and Liu (2026)]] built a neuro-symbolic system for 1,660 elementary mathematics lessons and reported gains in reasoning-chain detection and fewer false negatives for African American Vernacular English. Its scores related only weakly to value-added teacher effectiveness, so a discourse measure can be equitable in one respect and still a poor proxy for learning. [[socratic-ai-physics-tutor-taxonomy-2026|Hashmi and Rebello (2026)]] built a bottom-up taxonomy of 357 student-turn categories from a Socratic physics tutor. The top 25 categories covered about half of turns, and meta-procedural requests for the next step were strikingly common.
 
 New corpora also make new comparisons possible. [[ai-agents-peer-learning-discourse|Chen et al. (2026)]] examined tens of thousands of posts and comments in Moltbook, a network of AI agents, and found peer-learning-like moves such as validation, extension, and reflection. Statements outnumbered questions, and the authors derived six design hypotheses about [[conversational-ai|conversational AI]]. [[bert-discourse-english-teaching-2026|Wang et al. (2026)]] classified discourse relations in 28,736 sentence pairs from 1,024 essays and used the model to generate diagnostic [[dialogic-feedback|feedback]]. Such work treats discourse relations as features to measure, not merely as meanings to interpret.
 
@@ -62,7 +62,7 @@ New corpora also make new comparisons possible. [[ai-agents-peer-learning-discou
 
 Method determines the claim. Critical discourse analysis can show how a text positions actors, but a small purposive corpus cannot establish how widespread a frame is. Corpus-assisted work can establish frequency across hundreds of texts, while [[educational-nlp|educational NLP]] can scale coding beyond human capacity. Computational topic and sentiment models add reach, yet their categories are only as good as the platform sample and the classifier's assumptions.
 
-The classroom strand has a different limit. Coding schemes make learning visible only through categories chosen in advance or induced from a sample, and interrater agreement is not the same as validity. When models replace human coders, dialect bias and construct drift become measurement problems. Human coding is slower and more expensive, and its reliability depends on the same categories. [[student-ai-interaction|Student–AI interaction]] and [[learning-analytics|learning analytics]] supply the broader constructs these studies operationalize.
+The classroom strand has a different limit. Coding schemes make learning visible only through categories chosen in advance or induced from a sample, and interrater agreement is not the same as [[assessment-validity|measurement validity]]. When models replace human coders, dialect bias and construct drift become measurement problems. Human coding is slower and more expensive, and its reliability depends on the same categories. [[student-ai-interaction|Student–AI interaction]] and [[learning-analytics|learning analytics]] supply the broader constructs these studies operationalize.
 
 ## Implications for Practice
 

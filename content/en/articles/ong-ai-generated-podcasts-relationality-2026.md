@@ -1,7 +1,7 @@
 ---
 title: "Could AI-generated podcasts enhance pedagogical relationality in first-year health science students?"
 created: "2026-12-24T06:12:25-05:00"
-updated: "2026-12-24T06:12:25-05:00"
+updated: "2026-12-25T14:05:30-05:00"
 published: "2026"
 type: article
 authors: ["Ming Jing Ong"]
@@ -30,7 +30,7 @@ ai_assist:
 source_depth: full text
 verified: [citation, numbers]
 ---
-> **Synthesis:** Ong (2026) asks whether an AI-generated podcast can become a point of connection between first-year health sciences students and their [[teacher-role|educator]], rather than one more way to deliver content. The author turned existing teaching material into ten episodes with Google NotebookLM and posted them as optional, unassessed resources in a large multidisciplinary unit at Curtin University. Three of the ten students who had listened were interviewed, and their accounts of the [[student-experience|student experience]] were read through a relational pedagogy framework and the concept of pedagogies of mattering. Early themes are mixed. Students valued revisiting dense research-methods content privately and at their own pace, yet some described the [[speech-and-voice-technologies|AI voices]] as "alien", "weird" or "icky", and students still placed the educator at the center. On this evidence, [[generative-ai|generative AI]] audio widens access but does not yet carry the educator's presence in the way [[learning-design|learning design]] for relationality would require.
+> **Synthesis:** Ong (2026) asks whether an AI-generated [[audio-and-podcasts|podcast]] can become a point of connection between first-year health sciences students and their [[teacher-role|educator]], rather than one more way to deliver content. The author turned existing teaching material into ten episodes with Google NotebookLM and posted them as optional, unassessed resources in a large multidisciplinary unit at Curtin University. Three of the ten students who had listened were interviewed, and their accounts of the [[student-experience|student experience]] were read through a relational pedagogy framework and the concept of pedagogies of mattering. Early themes are mixed. Students valued revisiting dense research-methods content privately and at their own pace, yet some described the [[speech-and-voice-technologies|AI voices]] as "alien", "weird" or "icky", and students still placed the educator at the center. On this evidence, [[generative-ai|generative AI]] audio widens access but does not yet carry the educator's presence in the way [[learning-design|learning design]] for relationality would require.
 
 ## Key Findings
 1. **Students keep the educator at the center of the relationship.** In the three interviews so far, the podcast did not take a larger role; students said it would not replace lectures or their educator.

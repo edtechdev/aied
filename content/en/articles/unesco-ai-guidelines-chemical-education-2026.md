@@ -2,7 +2,7 @@
 title: "Translating UNESCO artificial intelligence guidelines to chemical education and its intersection with sustainable development goals"
 doi: "10.1021/acs.jchemed.5c00819"
 created: "2026-08-19T12:42:00-04:00"
-updated: "2026-09-19T09:38:08-04:00"
+updated: "2026-12-25T14:05:30-05:00"
 type: article
 foundations: [ai-literacy]
 ethics: [ethics]
@@ -33,7 +33,7 @@ UNESCO's *Recommendation on the Ethics of AI* (2021, adopted by 193 Member State
 - **Human-centered [[pedagogy|pedagogy]]** — AI should serve learning and human reasoning, not replace scientific judgment.
 - **Teacher training** — STEM/chemistry [[teacher-role|educators]] must be equipped to use AI effectively in teaching.
 - **Assessment reform** — develop assessments that **prioritize human reasoning over algorithmic output**.
-- **Critical AI chemical literacy** — move beyond technical adoption to foster the critical literacy needed to evaluate AI outputs against chemical principles.
+- **Critical AI chemical literacy** — move beyond technical adoption to foster the [[critical-ai-literacy|critical literacy]] needed to evaluate AI outputs against chemical principles.
 
 ## Epistemic drift
 

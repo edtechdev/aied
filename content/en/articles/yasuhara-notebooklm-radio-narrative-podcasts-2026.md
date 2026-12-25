@@ -1,7 +1,7 @@
 ---
 title: "Generative Artificial Intelligence–Driven Audio Learning Materials for Clinician-Educators: An Exploratory Feasibility Study of Radio- and Narrative-Style Podcasts Using NotebookLM"
 created: "2026-12-25T13:19:19-05:00"
-updated: "2026-12-25T13:19:19-05:00"
+updated: "2026-12-25T14:05:30-05:00"
 published: "2026-08-14"
 type: article
 authors: ["Hiroki Yasuhara", "Hajime Kasai", "Osamu Nomura", "Ikuo Shimizu"]
@@ -31,14 +31,14 @@ ai_assist:
 source_depth: full text
 verified: [citation, numbers]
 ---
-> **Synthesis:** Yasuhara et al. (2026) tested whether a source-grounded workflow could turn health professions education papers into short Japanese audio for busy clinician-educators. Using [[generative-ai|generative AI]], a [[llm|large language model]] drafted fictional listener letters and fables, and NotebookLM generated radio-style and narrative podcasts from those scripts plus the source PDFs. Six practicing physicians, divided between education specialists and general clinician-educators, rated both formats on an adapted 0–3 quality scale and gave open-ended feedback. Evaluators judged structure, production and clinical utility high, while editorial review transparency scored lowest. They found the voices natural but noted mispronunciations of Japanese terms, and specialists warned of oversimplification. The authors present the workflow as useful for [[self-directed-learning|self-directed learning]], not as evidence of learning gains: only perceived quality and [[self-report-measures|self-reported]] utility were measured.
+> **Synthesis:** Yasuhara et al. (2026) tested whether a source-grounded workflow could turn [[medical-education|health professions education]] papers into short Japanese audio for busy clinician-educators. Using [[generative-ai|generative AI]], a [[llm|large language model]] drafted fictional listener letters and fables, and NotebookLM generated radio-style and narrative podcasts from those scripts plus the source PDFs. Six practicing physicians, divided between education specialists and general clinician-educators, rated both formats on an adapted 0–3 quality scale and gave open-ended feedback. Evaluators judged structure, production and clinical utility high, while editorial review transparency scored lowest. They found the voices natural but noted mispronunciations of Japanese terms, and specialists warned of oversimplification. The authors present the workflow as useful for [[self-directed-learning|self-directed learning]], not as evidence of learning gains: only perceived quality and [[self-report-measures|self-reported]] utility were measured.
 
 ## Key Findings
 1. **General clinician-educators gave both formats the maximum utility score.** They called them extremely helpful for teaching between clinical duties and said they lowered the barrier to self-directed learning.
 2. **Specialists were more guarded about depth.** They spread their ratings wider and cautioned that experienced listeners might find the content oversimplified.
 3. **AI voices exceeded expectations, with terminology errors.** Reviewers found the audio easier to listen to than expected and praised natural exchanges, but noted occasional mispronunciations of specialized Japanese terms such as *seisatsu* (reflection).
 4. **Editorial and review transparency was consistently the weakest item.** Item 5 received the lowest scores from both groups and formats, because reviewers heard no mention of peer review inside the audio.
-5. **Evaluators proposed a simple transparency fix.** They suggested noting the process in the podcast description, stating that the audio is AI-generated and pointing to the original article.
+5. **Evaluators proposed a simple transparency fix.** They suggested noting the process in the [[audio-and-podcasts|podcast]] description, stating that the audio is AI-generated and pointing to the original article.
 
 ## Building one workflow, two formats
 The workflow begins with a peer-reviewed article in PDF. Gemini 2.5 Pro, prompted as a language model, produced supplementary text: fictional listener letters posing a teaching dilemma for the radio dialogue, and metaphorical fables distilling principles for the narrative format. The scripts and article were uploaded to NotebookLM, whose Audio Overview builds conversation from supplied sources. Prompts told the hosts to answer the dilemma from the paper or unpack the fable's metaphors. The authors describe generative AI supporting [[professional-training|professional training]] for faculty who cannot attend scheduled sessions, and the fable format as [[storytelling-in-education|storytelling in education]].

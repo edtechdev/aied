@@ -1,7 +1,7 @@
 ---
 title: "Exploring the use of generative AI podcasts to support students learning"
 created: "2026-12-25T13:19:19-05:00"
-updated: "2026-12-25T13:19:19-05:00"
+updated: "2026-12-25T14:05:30-05:00"
 published: "2026-05-30"
 type: article
 authors: ["Harry West", "Alan Marvell"]
@@ -31,7 +31,7 @@ ai_assist:
 source_depth: full text
 verified: [citation, numbers]
 ---
-> **Synthesis:** West and Marvell (2026) report a case study of weekly [[generative-ai|generative AI]] podcasts used to recap lectures in a second-year undergraduate geography module at a UK university. Each week the team used JellyPod to turn lecture slides into a short audio summary that students could access alongside the lecture recording. An end-of-module survey of 45 students asked how far the podcasts helped them understand and revise course content. Most respondents found the recaps clear and concise, used them to check their understanding, and listened while traveling; 90% believed the podcasts enhanced their learning. Students also criticized the synthetic voice, noted gaps in depth, and missed the chance to ask questions. The authors conclude that AI podcasts can support revision and [[student-engagement|engagement]] as a supplement to live teaching.
+> **Synthesis:** West and Marvell (2026) report a case study of weekly [[generative-ai|generative AI]] podcasts used to recap lectures in a second-year [[undergraduate-education|undergraduate]] geography module at a UK [[higher-ed|university]]. Each week the team used JellyPod to turn lecture slides into a short audio summary that students could access alongside the lecture recording. An end-of-module survey of 45 students asked how far the podcasts helped them understand and revise course content. Most respondents found the recaps clear and concise, used them to check their understanding, and listened while traveling; 90% believed the podcasts enhanced their learning. Students also criticized the synthetic voice, noted gaps in depth, and missed the chance to ask questions. The authors conclude that AI podcasts can support revision and [[student-engagement|engagement]] as a supplement to live teaching.
 
 ## Key Findings
 1. **Students found the podcasts clarifying.** 90% believed they enhanced their learning, and respondents used them to check understanding and correct misunderstandings after lectures.
@@ -43,7 +43,7 @@ verified: [citation, numbers]
 7. **Students treated the podcasts as a supplement.** They still valued lecturers' voices and live sessions, and suggested quizzes, dialogue, visuals, and personalized length.
 
 ## Building weekly recaps from lecture slides
-The study is set in "Climate Change: Challenges for the 21st Century," a semester-long second-year module for physical geography and environmental management students at a UK university. The [[learning-design|learning design]] added a post-lecture resource without removing any existing one. After each lecture, students received the lecture recording and a podcast generated from that week's slides. The team used the free version of JellyPod, which converts uploaded material into speech. No extra content was fed in, and the instructor could edit the script to correct specialized terms. Episodes ran 15 to 25 minutes and were posted to the module site. At the end of the module in 2024–25, a survey of 45 students from two cohorts combined Likert items with open text, so the evidence rests on [[self-report-measures|self-report measures]] of [[student-experience|student experience]].
+The study is set in "Climate Change: Challenges for the 21st Century," a semester-long second-year module for physical geography and environmental management students at a UK university. The [[learning-design|learning design]] added a post-lecture resource without removing any existing one. After each lecture, students received the lecture recording and a [[audio-and-podcasts|podcast]] generated from that week's slides. The team used the free version of JellyPod, which converts uploaded material into speech. No extra content was fed in, and the instructor could edit the script to correct specialized terms. Episodes ran 15 to 25 minutes and were posted to the module site. At the end of the module in 2024–25, a survey of 45 students from two cohorts combined Likert items with open text, so the evidence rests on [[self-report-measures|self-report measures]] of [[student-experience|student experience]].
 
 ## Brevity, routine and independent study
 Students' strongest praise went to clarity and brevity. They contrasted the short recaps with full lecture recordings, which captured the lecturer's delivery but took far longer to review. One student described the podcasts as "straight to the point and linked with the lectures"; others called them "short and easy to digest." Most respondents said the podcasts summarized key points, clarified difficult concepts, and corrected misunderstandings. The format also brought [[accessibility|accessibility]] and flexibility: 92% agreed they could be integrated easily into daily routines, and students listened while commuting or doing other tasks. The authors argue that this convenience supports [[self-directed-learning|self-directed learning]] and makes review less [[cognitive-load-theory|cognitively demanding]] than revisiting a full recording.

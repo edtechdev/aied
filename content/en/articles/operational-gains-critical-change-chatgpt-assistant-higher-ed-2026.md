@@ -1,7 +1,7 @@
 ---
 title: "Operational gains without detectable critical change: measurement lessons from a pilot study with a generative artificial intelligence assistant in higher education"
 created: "2026-11-24T09:50:00-05:00"
-updated: "2026-12-15T17:42:00-05:00"
+updated: "2026-12-25T14:05:30-05:00"
 type: article
 authors: ["Anonymous"]
 venue: "EdArXiv preprint"
@@ -60,7 +60,7 @@ The attrition pattern compounds the problem. Because non-returners started lower
 
 ## What this means for practice
 
-- **Instructors.** Do not read a rise in students' self-reported capability as evidence of deeper critical literacy. Ask separately what learners can do and how they judge what they find.
+- **Instructors.** Do not read a rise in students' self-reported capability as evidence of deeper [[critical-ai-literacy|critical literacy]]. Ask separately what learners can do and how they judge what they find.
 - **Assessment designers.** Establish test–retest stability for any literacy instrument before using it to measure change; a scale whose scores correlate at zero across two months cannot support individual gain claims.
 - **Researchers.** Report power floors and attrition composition. A small pilot that detects an effect only at its minimum detectable size should be described as a signal, not an estimate.
 - **Administrators.** Treat embedded AI assistants as capable of changing operational habits quickly; the harder question of critical judgment needs separate, longer measurement.

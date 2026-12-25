@@ -2,7 +2,7 @@
 title: "Neuro-symbolic pedagogical alignment (NSPA) for long-horizon classroom discourse analysis: Mitigating dialect bias via counterfactual preference optimization"
 doi: "10.1016/j.caeai.2026.100664"
 created: "2026-08-16T10:19:32-04:00"
-updated: "2026-09-19T10:03:37-04:00"
+updated: "2026-12-25T14:05:30-05:00"
 type: article
 technology: [educational-nlp, learning-analytics, llm]
 ethics: [bias-mitigation, equity-in-ai-education]
@@ -16,7 +16,7 @@ level: [primary education]
 methods: [ai-ed-evaluation, benchmark]
 ---
 
-> **Synthesis:** Fang and Liu (2026) introduce the Neuro-Symbolic [[pedagogy|Pedagogical]] Alignment (NSPA) framework for long-horizon classroom discourse analysis, using [[llm|LLM]] inside a Judge-Critique-Refine Direct Preference Optimization (DPO) loop to quantify high-inference constructs such as Student Reasoning and Teacher Uptake. A novel Dialect-Invariant Contrastive Learning objective uses style-transfer augmentation to decouple semantic reasoning from surface linguistic variation, directly mitigating algorithmic bias against non-standard dialects. Evaluated on 1,660 elementary [[math-education|math education]] lessons from the National Center for Teacher Effectiveness corpus, NSPA lifts reasoning-chain detection by 14.2 percentage points over state-of-the-art discriminative baselines and cuts African American Vernacular English false negatives by 18.4 points, while its scores relate only weakly, though detectably, to value-added measures of teacher effectiveness. It advances equitable, [[equity-in-ai-education|equity-aware]] automated discourse analysis as a proxy for [[learning-gains|learning gains]].
+> **Synthesis:** Fang and Liu (2026) introduce the Neuro-Symbolic [[pedagogy|Pedagogical]] Alignment (NSPA) framework for long-horizon [[discourse-analysis|classroom discourse analysis]], using [[llm|LLM]] inside a Judge-Critique-Refine Direct Preference Optimization (DPO) loop to quantify high-inference constructs such as Student Reasoning and Teacher Uptake. A novel Dialect-Invariant Contrastive Learning objective uses style-transfer augmentation to decouple semantic reasoning from surface linguistic variation, directly mitigating algorithmic bias against non-standard dialects. Evaluated on 1,660 elementary [[math-education|math education]] lessons from the National Center for Teacher Effectiveness corpus, NSPA lifts reasoning-chain detection by 14.2 percentage points over state-of-the-art discriminative baselines and cuts African American Vernacular English false negatives by 18.4 points, while its scores relate only weakly, though detectably, to value-added measures of teacher effectiveness. It advances equitable, [[equity-in-ai-education|equity-aware]] automated discourse analysis as a proxy for [[learning-gains|learning gains]].
 
 ## Key Findings
 

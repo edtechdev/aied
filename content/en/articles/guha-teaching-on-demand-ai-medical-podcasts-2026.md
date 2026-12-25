@@ -1,7 +1,7 @@
 ---
 title: "Teaching on demand: Exploring the role of AI in medical education podcasts"
 created: "2026-12-25T13:19:19-05:00"
-updated: "2026-12-25T13:19:19-05:00"
+updated: "2026-12-25T14:05:30-05:00"
 published: "2026-10-09"
 type: article
 authors: ["Payal Guha", "Oscar L. Oglina", "Celia A. Brown", "Courtney Krstic", "Chukwuma Uduku", "Layla Thurston", "Risheka Walls", "Amir H. Sam", "Joanne Hart", "Diego F. Niño", "Kayla M. Marcotte"]
@@ -31,7 +31,7 @@ ai_assist:
 source_depth: full text
 verified: [citation, numbers]
 ---
-> **Synthesis:** Guha et al. (2026) report a parallel-group, randomized non-inferiority trial of [[generative-ai|generative AI]]-produced podcasts as pre-learning in undergraduate [[medical-education|medical education]]. Third-year medical students at Imperial College London were randomized to two groups, each receiving one clinician-recorded and one AI-generated diabetes podcast in opposite order. Students were blinded to podcast origin, and 178 who consented and confirmed listening were included. Satisfaction on the validated Student Satisfaction with Educational Podcasts Questionnaire did not differ significantly between formats for either topic, which the authors interpret as non-inferiority. Yet 56% of surveyed students said the production method mattered to them. They expected robotic voices, missed clinician anecdotes, doubted accuracy, and raised ethical and environmental objections. The authors argue that equivalent satisfaction does not guarantee adoption; the trial did not measure learning.
+> **Synthesis:** Guha et al. (2026) report a parallel-group, randomized non-inferiority trial of [[generative-ai|generative AI]]-produced podcasts as pre-learning in [[undergraduate-education|undergraduate]] [[medical-education|medical education]]. Third-year medical students at Imperial College London were randomized to two groups, each receiving one clinician-recorded and one AI-generated diabetes [[audio-and-podcasts|podcast]] in opposite order. Students were blinded to podcast origin, and 178 who consented and confirmed listening were included. Satisfaction on the validated Student Satisfaction with Educational Podcasts Questionnaire did not differ significantly between formats for either topic, which the authors interpret as non-inferiority. Yet 56% of surveyed students said the production method mattered to them. They expected robotic voices, missed clinician anecdotes, doubted accuracy, and raised ethical and environmental objections. The authors argue that equivalent satisfaction does not guarantee adoption; the trial did not measure learning.
 
 ## Key Findings
 1. **AI podcasts matched clinician podcasts on satisfaction.** Mean SSEQ scores showed no significant difference for either diabetes topic, supporting the authors' non-inferiority conclusion.

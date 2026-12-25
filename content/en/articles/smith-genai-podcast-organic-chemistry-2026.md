@@ -1,7 +1,7 @@
 ---
 title: "Creating a Podcast Using Generative Artificial Intelligence to Support Student Learning of Organic Reaction Mechanisms"
 created: "2026-12-25T13:19:19-05:00"
-updated: "2026-12-25T13:19:19-05:00"
+updated: "2026-12-25T14:05:30-05:00"
 published: "2026-03-27"
 type: article
 authors: ["David K. Smith"]
@@ -31,7 +31,7 @@ ai_assist:
 source_depth: full text
 verified: [citation, numbers]
 ---
-> **Synthesis:** Smith (2026) used Google NotebookLM to generate a podcast on priority and selectivity rules for organic reaction mechanisms, then curated it for a first-year organic chemistry course at the University of York. Three AI-generated audio versions were combined and instructor-checked before release, and students were told the audio was AI-produced. A voluntary feedback survey drew responses from 48 students, split between listeners and non-listeners. Listeners described the [[generative-ai|AI-generated]] episode as scientifically accurate and said it reinforced their understanding, and many wanted more podcasts. Non-listeners cited disagreement with using AI, with some raising [[sustainability|sustainability]] and [[ethics|ethical]] objections. Smith measured no [[learning-gains|learning gain]]: the study documents production workload, error patterns, and [[student-experience|student experience]] rather than achievement. The paper argues that [[student-engagement|student engagement]] with AI-supported materials depends on [[ai-use-disclosure|transparent disclosure]] and ethical framing as much as on audio quality.
+> **Synthesis:** Smith (2026) used Google NotebookLM to generate a [[audio-and-podcasts|podcast]] on priority and selectivity rules for organic reaction mechanisms, then curated it for a first-year [[chemistry-education|organic chemistry]] course at the University of York. Three AI-generated audio versions were combined and instructor-checked before release, and students were told the audio was AI-produced. A voluntary feedback survey drew responses from 48 students, split between listeners and non-listeners. Listeners described the [[generative-ai|AI-generated]] episode as scientifically accurate and said it reinforced their understanding, and many wanted more podcasts. Non-listeners cited disagreement with using AI, with some raising [[sustainability|sustainability]] and [[ethics|ethical]] objections. Smith measured no [[learning-gains|learning gain]]: the study documents production workload, error patterns, and [[student-experience|student experience]] rather than achievement. The paper argues that [[student-engagement|student engagement]] with AI-supported materials depends on [[ai-use-disclosure|transparent disclosure]] and ethical framing as much as on audio quality.
 
 ## Key Findings
 1. **NotebookLM produced a listenable chemistry podcast from one source paper.** Prompted with Smith's open-access article, it generated a 20-minute two-voice episode with natural delivery and useful analogies.

@@ -1,7 +1,7 @@
 ---
 title: "From competency to conscientization: a Freirean critical AI literacy framework for post-secondary education"
 created: "2026-11-12T06:08:21-05:00"
-updated: "2026-11-12T07:10:00-05:00"
+updated: "2026-12-25T14:05:30-05:00"
 type: article
 page_kind: [framework]
 research_method: [position paper]
@@ -28,7 +28,7 @@ institutions: [governance, educational-policy-ai]
 ethics: [equity-in-ai-education, global-south, culturally-relevant-pedagogy]
 ---
 
-> **Synthesis:** Boison (2026) argues that [[ai-literacy|AI literacy]] frameworks in [[higher-ed|higher education]] specify what learners should be able to do more sharply than they explain how critical consciousness develops. His Freirean Critical AI Literacy (FCAIL) framework answers with four dialectically related dimensions, each pairing a learner capacity with the educational conditions that enable or constrain it: AI World-Reading, Contradiction Naming, Critical Praxis, and Solidary Conscientization. A decolonial epistemic commitment runs through all four rather than sitting beside them as an [[ethics|ethics]] module, and the unit of analysis is the educational arrangement — learners, faculty, institutions, communities — not the isolated learner. The paper reports no sample, data, or empirical evaluation, offering four propositions and a construct-to-evidence matrix for later testing, and presents FCAIL as a complement to competency frameworks.
+> **Synthesis:** Boison (2026) argues that [[ai-literacy|AI literacy]] frameworks in [[higher-ed|higher education]] specify what learners should be able to do more sharply than they explain how critical consciousness develops. His [[critical-ai-literacy|Freirean Critical AI Literacy]] (FCAIL) framework answers with four dialectically related dimensions, each pairing a learner capacity with the educational conditions that enable or constrain it: AI World-Reading, Contradiction Naming, Critical Praxis, and Solidary Conscientization. A decolonial epistemic commitment runs through all four rather than sitting beside them as an [[ethics|ethics]] module, and the unit of analysis is the educational arrangement — learners, faculty, institutions, communities — not the isolated learner. The paper reports no sample, data, or empirical evaluation, offering four propositions and a construct-to-evidence matrix for later testing, and presents FCAIL as a complement to competency frameworks.
 
 ## Key Findings
 
