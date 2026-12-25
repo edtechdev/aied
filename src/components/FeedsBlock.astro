@@ -1,12 +1,9 @@
 ---
-// The three RSS feeds, listed in one place: the knowledge-base feed (every new
-// page), the weekly update, and the podcast.
-//
-// The URLs are printed as well as linked. A feed URL is something a reader copies
-// into a podcast app or a feed reader, and "click this link" is the wrong affordance
-// for that; `code` makes it selectable without a context menu.
+// The three feeds, listed in one place: the knowledge-base feed (every new
+// page), the weekly update, and the podcast. On the default locale each row
+// carries the subscribe buttons. Other locales print the feed URL so a reader
+// can copy it into a podcast app or feed reader.
 import Subscribe from './Subscribe.astro';
-import { enabled } from '../lib/standardSite';
 import { feedStrings } from '../i18n/feeds';
 import { rssIcon } from '../lib/pageTypeIcons';
 import siteConfig from '../config/siteConfig';
@@ -30,7 +27,7 @@ const newsletterFeed = LOCALIZED_NEWS_FEEDS.has(locale)
   : `${base}/news/rss.xml`;
 
 const feeds = [
-  { key: 'site', href: `${base}/rss.xml`, label: showSubscriptions && enabled ? 'Site changes' : s.articles },
+  { key: 'site', href: `${base}/rss.xml`, label: showSubscriptions ? 'Site changes' : s.articles },
   { key: 'news', href: newsletterFeed, label: s.newsletter },
   { key: 'audio', href: `${base}/audio/rss.xml`, label: s.podcast },
 ] as const;
@@ -38,26 +35,30 @@ const feeds = [
 
 <section class="feeds-block" aria-labelledby="feeds-heading">
   <h2 id="feeds-heading">{s.heading}</h2>
-  {showSubscriptions && enabled && (
-    <p class="feeds-note">Subscribe with your Bluesky account in WebNerd or Leaflet.
-      Site changes include a daily list of new and revised pages. The site RSS feed lists new pages individually.</p>
-  )}
   <ul>
     {
       feeds.map(feed => (
         <li class:list={{ readers: showSubscriptions }}>
-          <a href={feed.href} class="feed-name">
-            <Fragment set:html={rssIcon(14)} />
-            <span>{feed.label}</span>
-            {showSubscriptions && <small>RSS</small>}
-          </a>{' '}
-          <code>{origin}{feed.href}</code>
+          {showSubscriptions ? (
+            <span class="feed-name">
+              <Fragment set:html={rssIcon(14)} />
+              <span>{feed.label}</span>
+            </span>
+          ) : (
+            <>
+              <a href={feed.href} class="feed-name">
+                <Fragment set:html={rssIcon(14)} />
+                <span>{feed.label}</span>
+              </a>{' '}
+              <code>{origin}{feed.href}</code>
+            </>
+          )}
           {showSubscriptions && <Subscribe compact channel={feed.key} />}
         </li>
       ))
     }
   </ul>
-  <p class="feeds-note" set:html={s.followHtml} />
+  {!showSubscriptions && <p class="feeds-note" set:html={s.followHtml} />}
 </section>
 
 <style>
@@ -86,20 +87,18 @@ const feeds = [
     gap: 0.35rem 0.75rem;
   }
   .feeds-block .readers {
-    display: grid;
-    grid-template-columns: minmax(0, 1fr) auto;
+    display: flex;
+    flex-wrap: wrap;
     align-items: center;
-    gap: 0.15rem 0.6rem;
+    justify-content: space-between;
+    gap: 0.35rem 0.75rem;
     padding-block: 0.5rem;
     border-top: 1px solid var(--card-border-color);
   }
-  .readers code { grid-column: 1; }
-  .readers :global(.subscribe) { grid-column: 2; grid-row: 1 / 3; }
-  .readers small { font-size: 0.72rem; }
+  .feeds-block .readers :global(.subscribe) { margin: 0; }
   .feeds-block ul:has(.readers) { margin-top: 0.85rem; gap: 0.1rem; }
   @media (max-width: 48rem) {
-    .feeds-block .readers { grid-template-columns: minmax(0, 1fr); gap: 0.4rem; }
-    .readers :global(.subscribe) { grid-column: 1; grid-row: auto; }
+    .feeds-block .readers { align-items: flex-start; }
   }
   .feed-name {
     display: inline-flex;

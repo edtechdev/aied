@@ -71,10 +71,15 @@ const feedsHtml = withIcon(s.feedsHtml);
   <h1><PageTypeIcon kind="newsletter" size={32} />{s.title}</h1>
 
   <p class="news-intro" set:html={introHtml} />
-  {locale === siteConfig.i18n.defaultLocale && <Subscribe channel="news" />}
-  <p class="news-intro" set:html={feedsHtml} />
-  <p class="news-intro" set:html={s.emailHtml} />
-  <p class="news-intro" set:html={s.linkedinHtml} />
+  {locale === siteConfig.i18n.defaultLocale ? (
+    <Subscribe channel="news" />
+  ) : (
+    <>
+      <p class="news-intro" set:html={feedsHtml} />
+      <p class="news-intro" set:html={s.emailHtml} />
+      <p class="news-intro" set:html={s.linkedinHtml} />
+    </>
+  )}
 
   {issues.length === 0 && <p class="news-empty">{s.empty}</p>}
 
