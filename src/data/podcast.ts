@@ -97,6 +97,7 @@ export const NEWSLETTER_AUDIO: Record<string, NewsletterAudio> = {
   '2026-12-05': { file: 'aied-weekly-2026-12-05.mp3', duration: 1135, bytes: 13624460, kind: 'reading' },
   '2026-12-12': { file: 'aied-weekly-2026-12-12.mp3', duration: 1134, bytes: 13613516, kind: 'reading' },
   '2026-12-19': { file: 'aied-weekly-2026-12-19.mp3', duration: 1198, bytes: 14379885, kind: 'reading' },
+  '2026-12-26': { file: 'aied-weekly-2026-12-26.mp3', duration: 1362, bytes: 16345197, kind: 'reading' },
 };
 
 export function newsletterAudioUrl(file: string): string {
