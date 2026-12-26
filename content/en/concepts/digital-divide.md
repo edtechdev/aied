@@ -1,7 +1,7 @@
 ---
 title: Digital Divide
 created: "2026-08-13T18:07:54-04:00"
-updated: "2026-12-21T19:00:02-05:00"
+updated: "2026-12-26T06:40:00-05:00"
 connected_podcasts: [the-illusion-of-universal-access]
 connected_videos: [ai-in-education-equity]
 connected_faqs: [equity-ethics-pedagogical-safety-research, ai-guidance-children-under-13]
@@ -12,7 +12,7 @@ ethics: [accessibility, equity-in-ai-education]
 confidence: high
 reviewed_by: [editor]
 connected_concepts: [differential-effects-across-learner-groups, remote-proctoring, equity-in-ai-education, ai-literacy, ethics, bias-mitigation, ai-education, higher-ed, student-experience, parents-and-families, rural-education]
-connected_articles: [aaai2026-prompting-literacy-k12, adeniranye-ai-integration-nigerian-higher-education-2026, ai-divide-ses-personality-primary-education-2026, ai-science-chemistry-education-systematic-review-2025, amol-ai-egovernance-digital-inclusion-2026, arc-hubs-k12-ai-robotics-rural-2026, beyond-the-algorithm-academic-developers-digital-mediators-2026, bilingual-llm-lecture-companion-srl-2026, caee-digital-twins-stem-education-systematic-review-2026, llmersion-local-first-language-learning-2026, lodge-loble-cognitive-offloading-2026, mechanical-compliance-human-flourishing-ai-literacy-2026, multilingual-adaptive-learning-nigeria-2026, oecd-digital-education-outlook-2026, prompt-privilege-equitable-ai-access-2026, raut-ai-rural-education-india-2026, rodrigues-aied-unplugged-numeracy-2026, school-ai-education-readiness-gaps-agency-2026, sec-ai-literacy-narrative-review-2026, structural-silence-underrepresented-language-ai-2026, the-scaffolded-ai-literacy-sail-framework-results-of-a-delphi-study-for-equitabl, unesco-ai-guidelines-chemical-education-2026, watanabe-genai-education-gap-europe-2026, ma-ai-medical-education-lmic-2026, kreutz-media-repertoires-2026, offline-llm-math-tutors-low-resource-2026, campos-singleton-ai-diffusion-gaps-k12-2026, achuthan-access-conversion-gap-genai-2026, jozsa-school-level-demographic-differences-use-2026]
+connected_articles: [aaai2026-prompting-literacy-k12, adeniranye-ai-integration-nigerian-higher-education-2026, ai-divide-ses-personality-primary-education-2026, ai-science-chemistry-education-systematic-review-2025, amol-ai-egovernance-digital-inclusion-2026, arc-hubs-k12-ai-robotics-rural-2026, beyond-the-algorithm-academic-developers-digital-mediators-2026, bilingual-llm-lecture-companion-srl-2026, caee-digital-twins-stem-education-systematic-review-2026, llmersion-local-first-language-learning-2026, lodge-loble-cognitive-offloading-2026, mechanical-compliance-human-flourishing-ai-literacy-2026, multilingual-adaptive-learning-nigeria-2026, oecd-digital-education-outlook-2026, prompt-privilege-equitable-ai-access-2026, raut-ai-rural-education-india-2026, rodrigues-aied-unplugged-numeracy-2026, school-ai-education-readiness-gaps-agency-2026, sec-ai-literacy-narrative-review-2026, structural-silence-underrepresented-language-ai-2026, the-scaffolded-ai-literacy-sail-framework-results-of-a-delphi-study-for-equitabl, unesco-ai-guidelines-chemical-education-2026, watanabe-genai-education-gap-europe-2026, ma-ai-medical-education-lmic-2026, kreutz-media-repertoires-2026, offline-llm-math-tutors-low-resource-2026, campos-singleton-ai-diffusion-gaps-k12-2026, achuthan-access-conversion-gap-genai-2026, jozsa-school-level-demographic-differences-use-2026, wang-older-adults-generative-ai-barriers-2026]
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
     role: revision
@@ -29,6 +29,10 @@ ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
     role: revision
     date: "2026-12-21"
+    agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-26"
     agent: hermes-agent
 
 ---
@@ -68,6 +72,8 @@ Hungarian students use AI widely, but high school students use it more often and
 - **Disaggregate use, not just access.** [[raut-ai-rural-education-india-2026|Raut's integrative review]] reports that among rural Indian adolescents aged 14–16, 85.5% of boys and 79.4% of girls said they could use a smartphone, so household availability understates a gender gap in practical use.
 
 - **Resource level shapes which AI reaches a classroom.** A scoping review of AI in [[medical-education|medical education]] found low-income settings reporting accessible conversational tools such as Snapchat AI for assignments and exam preparation, while higher-resource settings deployed specialized systems including prenatal screening tools, virtual case teaching platforms and clinical support systems ([[ma-ai-medical-education-lmic-2026|Ma et al. (2026)]]). Reported barriers, among them infrastructure availability, network access, [[privacy|data privacy]] and language adaptation, sit at the first and second levels of the divide rather than in model capability alone, which makes this an [[equity-in-ai-education|equity]] question as much as a technical one.
+
+**Procedural barriers persist for older adults even with support.** In seven university-organized community workshops in Hangzhou, [[wang-older-adults-generative-ai-barriers-2026|Wang and Lu (2026)]] coded 51 handwritten interview records from 27 adults aged 55–76. Thirty records stated an explicit task barrier, most often multistep operation or step recall, while many of the others still showed active guidance or joint operation. The authors separate interface control from task goals: participants chose topics and judged outputs while volunteers read, typed, or clicked, so delegated operation did not mean absent agency.
 
 ## AI deepens (and can close) divides
 

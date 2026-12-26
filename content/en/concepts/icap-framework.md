@@ -1,7 +1,7 @@
 ---
 title: ICAP Framework
 created: "2026-08-14T04:33:38-04:00"
-updated: "2026-12-21T16:53:20-05:00"
+updated: "2026-12-26T06:40:00-05:00"
 type: concept
 connected_faqs: [designing-ai-into-learning]
 foundations: [learning-design]
@@ -10,7 +10,7 @@ technology: [educational-nlp, learning-analytics]
 confidence: high
 reviewed_by: [editor]
 connected_concepts: [active-learning, collaborative-learning, student-engagement, learning-analytics, constructivist, learning-design, metacognition, ai-literacy, human-in-the-loop-ai, limitations-in-aied-research]
-connected_articles: [icap-cognitive-engagement-llm-agents, hingle-collaborative-ai-literacy-2025, interactive-learning-dashboards-engagement, multimodal-learning-genai, llm-facilitation-timing-online-discussions, adaptive-scaffolding-cognitive-engagement-its, cogevolution-student-cognitive-evolution-agent-2026, assessing-student-drive-framework-2025, tian-coders-disagree-icap-feedback-2026, krukowski-llm-cognitive-engagement-online-communities-2026, ding-learning-large-language-beyond-prompt-2026]
+connected_articles: [icap-cognitive-engagement-llm-agents, hingle-collaborative-ai-literacy-2025, interactive-learning-dashboards-engagement, multimodal-learning-genai, llm-facilitation-timing-online-discussions, adaptive-scaffolding-cognitive-engagement-its, cogevolution-student-cognitive-evolution-agent-2026, assessing-student-drive-framework-2025, tian-coders-disagree-icap-feedback-2026, krukowski-llm-cognitive-engagement-online-communities-2026, ding-learning-large-language-beyond-prompt-2026, gokcearslan-plagiarism-genai-icap-profiles-2026]
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1214
     role: revision
@@ -27,6 +27,10 @@ ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
     role: revision
     date: "2026-12-21"
+    agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-26"
     agent: hermes-agent
 ---
 
@@ -57,6 +61,8 @@ ICAP is grounded in the assumption that *what learners do* determines how much a
 ## ICAP in AI in education
 
 Questioning and verification skills may matter more than prompting technique. [[ding-learning-large-language-beyond-prompt-2026|Ding et al. (2026)]] propose the HIIC model (Human to Initiate, Interact and Critique) and used ICAP to classify follow-up questions 40 undergraduates in an introductory physics course asked ChatGPT while revisiting missed exam items. Most stopped after the first answer or asked surface-level questions, and nearly half offered no source when judging responses. Students whose questions were more active and constructive showed larger learning gains. The study correlates question quality with gains and does not test training directly.
+
+[[gokcearslan-plagiarism-genai-icap-profiles-2026|Gökçearslan et al. (2026)]] used ICAP as an interpretive lens rather than a measured typology. Their survey of 337 undergraduates in Türkiye sorted fifteen reported GenAI purposes into passive, active, constructive and interactive components, then ran a latent profile analysis that supported three provisional profiles. Those profiles linked AI literacy and growth mindset to use breadth and endorsement of plagiarism with GenAI: the smallest, broadest-use group endorsed misconduct least, while the lowest-literacy group endorsed it most. The authors present the profiles as hypotheses, since reported usage does not establish cognitive engagement.
 
 ### A design target for AI tools
 
