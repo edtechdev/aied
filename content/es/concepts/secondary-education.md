@@ -1,14 +1,14 @@
 ---
 title: "Educación secundaria"
 created: "2026-11-15T10:10:19-05:00"
-updated: "2026-12-19T12:36:06-05:00"
+updated: "2026-12-25T18:20:39-05:00"
 type: concept
 pedagogy: [help-seeking, student-engagement, self-regulated-learning, metacognition]
 technology: [generative-ai, intelligent-tutoring, llm]
 level: [secondary, middle school, k 12]
 confidence: medium
 translation_of: concepts/secondary-education
-source_updated: "2026-12-16T08:25:18-05:00"
+source_updated: "2026-12-20T06:04:47-05:00"
 translation_note: "Esta es una traducción automática de la página en inglés y todavía no ha sido revisada por una persona hablante nativa."
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1214
@@ -93,6 +93,8 @@ Los mismos estudiantes son los que más rápido adoptan. En Suiza, el 84 % de lo
 
 El uso en este nivel es casi universal; la evidencia es en gran medida una descripción de ese uso. [[perez-montesdeoca-genai-secondary-systematic-review-2026|Pérez-Montesdeoca et al. (2026)]] sintetizaron 33 estudios: 26 describían cómo se usaba la tecnología frente a 7 que examinaban algún cambio en el alumnado, y solo 21 recogieron datos de aula originales. Casi todos eran iniciados por docentes y ejecutados de forma aislada, que es el patrón que la cifra del 84 % de adopción oculta: docentes individuales experimentando, no departamentos rediseñando.
 
+El uso declarado para tareas escolares osciló entre el 44,2 % y el 92,0 % en cuatro cohortes anuales de 2.722 estudiantes noruegos de secundaria, mientras que la creencia en el valor de la IA generativa para la escritura se mantuvo por debajo del punto medio y la apertura a usarla para escribir cayó en las cohortes posteriores ([[bueie-high-school-students-genai-writing-beliefs-2026|Bueie et al., 2026]]). Solo el 55,3 % de la cohorte final se sintió bien familiarizada con cómo funciona la IA generativa, y las muestras nuevas cada año convierten la tendencia en un cambio poblacional y no en el cambio de ningún estudiante.
+
 Lo que la revisión sí establece es condicional. La retroalimentación fue la aplicación más sólida, con retroalimentación de vocabulario adaptada que casi duplicó las puntuaciones en uno de los estudios incluidos, mientras que la delegación completa estrechó el aprendizaje y comparar o rechazar la salida lo profundizó. La precisión siguió la dificultad de la tarea más que la asignatura: BingChat y Bard alcanzaron el 92.11 % en preguntas básicas de biología, todas las herramientas cayeron por debajo del 20 % en ítems de orden superior, y la corrección automatizada alcanzó un 50.8 % de concordancia con evaluadores humanos. El trabajo con encuestas apunta a la profundidad y no a la dosis, ya que [[wu-genai-secondary-innovation-digital-literacy-2026|Wu y Zhang (2025)]] encontraron que la profundidad de uso seguía la capacidad de innovación autoevaluada mientras que la frecuencia no, en un diseño transversal en el que las rutas reformulan las correlaciones.
 
 **El uso se estructura por la descarga cognitiva, no por la intención de adopción.** En una encuesta con 3,415 estudiantes de secundaria, la descarga cognitiva mostró las asociaciones más fuertes con la creación de contenido y la [[problem-solving|resolución de problemas]] (β = 0.615), la producción creativa (β = 0.412) y la formulación de prompts (β = 0.407), mientras que el conocimiento operativo de la IA generativa se asoció con más fuerza con la [[critical-thinking|evaluación crítica]] (β = 0.340). El modelo explicó el 37.9 % de la varianza en la creación de contenido y el 17.9 % en la evaluación crítica, y los autores tratan las rutas como especificaciones direccionales y no como efectos causales ([[donate-beby-ai-literacy-academic-ai-use-secondary-2027|Donate-Beby et al., 2027]]).
@@ -117,7 +119,7 @@ Por eso la pregunta sobre la evaluación pasa a ser qué certifica todavía un p
 
 ## Conexiones
 
-La secundaria se sitúa entre la [[primary-education|educación primaria]] y la [[undergraduate-education|educación de grado]], y comparte con [[k-12]] las preocupaciones sobre la [[teacher-role|capacidad docente]] y la [[equity-in-ai-education|equidad]]. Lo que la distingue es la combinación de exámenes externos y enseñanza por especialistas de asignatura, que empuja la IA hacia el repaso, la corrección y el apoyo a los trabajos de curso. Eso hace que la [[assessment-validity|validez]] y la [[automated-assessment|puntuación automatizada]] sean más centrales aquí que en los años de primaria, donde domina la [[developmental-psychology|adecuación al desarrollo]]. El otro hilo distintivo es el [[self-regulated-learning|aprendizaje autorregulado]]: los adolescentes reciben la herramienta antes de tener el juicio para usarla, así que la [[metacognition|metacognición]] y la [[cognitive-offloading|descarga cognitiva]] deciden si aparece una ganancia.
+La secundaria se sitúa entre la [[primary-education|educación primaria]] y la [[undergraduate-education|educación de grado]], y comparte con [[k-12]] las preocupaciones sobre la [[teacher-role|capacidad docente]] y la [[equity-in-ai-education|equidad]]. Lo que la distingue es la combinación de exámenes externos y enseñanza por especialistas de asignatura, que empuja la IA hacia el repaso, la corrección y el apoyo a los trabajos de curso. Eso hace que la [[assessment-validity|validez]] y la [[automated-assessment|puntuación automatizada]] sean más centrales aquí que en los años de primaria, donde domina la [[developmental-psychology|adecuación al desarrollo]]. El otro hilo distintivo es el [[self-regulated-learning|aprendizaje autorregulado]]: los adolescentes reciben la herramienta antes de tener el juicio para usarla, así que la [[metacognition|metacognición]] y la [[cognitive-offloading|descarga cognitiva]] deciden si aparece una ganancia. AI-Ready Learning Pathways de Digital Promise convierte ese problema de diseño en ocho rutinas de interacción con IA en el aula y una vía de credenciales para cursos de secundaria existentes.
 
 ## Implicaciones para la práctica
 

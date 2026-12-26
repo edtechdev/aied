@@ -2,7 +2,7 @@
 connected_resources: [master-instructional-design]
 title: Aprendizaje en el lugar de trabajo
 created: "2026-09-28T20:10:26-04:00"
-updated: "2026-12-17T04:24:11-05:00"
+updated: "2026-12-25T18:20:39-05:00"
 type: concept
 foundations: [ai-literacy, educational-development]
 technology: [generative-ai, llm, simulation]
@@ -11,7 +11,7 @@ audience: [instructors, administrators, learners]
 level: [adult learning, higher ed]
 confidence: high
 translation_of: concepts/professional-training
-source_updated: "2026-12-15T17:05:00-05:00"
+source_updated: "2026-12-21T20:21:45-05:00"
 translation_note: "Esta es una traducción automática de la página en inglés y todavía no ha sido revisada por una persona hablante nativa."
 contributors: [editor]
 ai_assist:
@@ -58,6 +58,10 @@ connected_articles: [muller-role-prompted-gpt-empathetic-communication-2026, ism
 ## Introducción
 
 ## La IA en la formación profesional
+
+Un curso de certificación en línea de cuatro semanas elevó la alfabetización en IA del profesorado con efectos pequeños y desplazó cada ítem de actitud en una dirección más positiva, pero sin grupo de control ni seguimiento. [[lademann-teacher-training-age-impact-literacy-2026|Lademann et al. (2026)]] evaluaron a 436 docentes en servicio en Alemania en la plataforma fobizz a lo largo de tres cohortes, combinando un webinar de inicio, un módulo a ritmo propio y un proyecto práctico. La alfabetización subió de una media de 13,15 a 15,13 en una prueba de 30 preguntas, con ganancias en diez de catorce áreas de competencia. Los autores piden instrumentos específicos de educación alineados con UNESCO o DigCompEdu y tratan los resultados como alentadores y no como prueba.
+
+La motivación hedónica, y no la expectativa de rendimiento, impulsa la implicación del profesorado en el aprendizaje laboral facilitado por IA generativa. [[huang-unpacking-teachers-engagement-generative-facilitated-2026|Huang et al. (2026)]] encuestaron a 225 docentes de primaria de China continental y ajustaron el modelo AIDUA, que va de la influencia social, la motivación hedónica y el antropomorfismo a través de las creencias de expectativa y la emoción hasta la implicación. La motivación hedónica fue la más fuerte, la emoción portó parte de su efecto, y el antropomorfismo elevó las creencias de expectativa mientras mostraba una asociación directa negativa con la implicación. La expectativa de esfuerzo se volvió positiva, lo que los autores atribuyen a una muestra de adoptantes tempranos. El diseño es transversal y autoinformado.
 
 - **Simulación y práctica:** [[adaptive-virtual-patient-psychotherapy-training|la formación con pacientes virtuales]] y los [[astra-atco-training-simulator|simuladores de formación para controladores de tráfico aéreo]] crean entornos de práctica profesional impulsados por IA. En la [[teacher-education|formación docente]], la simulación de juego de roles con IA extiende esto a la enseñanza basada en la práctica: [[zhuang-zhang-chatgpt-math-teacher-education-2026|Student GPT]] simulaba a un estudiante de matemáticas de secundaria con [[misconceptions|ideas erróneas]] para que el futuro profesorado pudiera practicar el diagnóstico y la corrección de los errores del estudiantado, en línea con las «aproximaciones a la práctica» del aprendizaje [[teacher-role|docente]] basado en la práctica como complemento asequible de plataformas costosas como TeachLivE.
 
@@ -108,6 +112,7 @@ Un programa de seis semanas apoyado por IA con 105 docentes de [[chemistry-educa
 - **Una lista de verificación para entrar en el trabajo ágil.** Los backlogs de 211 equipos de estudiantes produjeron 17 tipos de error y una lista de verificación; los equipos de máster que asistieron al taller de la lista promediaron 1,67 categorías de error frente a 2,6 ([[spichkova-genai-agile-requirements-2026|Spichkova (2026)]]).
 
 - **Un curso pensado para profesionales de aprendizaje y desarrollo, revisado cuatro veces.** Un electivo asíncrono de cinco semanas pasó a diez después de que el estudiantado pidiera más tiempo; el coste de las herramientas, la ética antes de la inscripción y la vigencia de las herramientas motivaron los demás cambios, todos registrados en un registro de cambios de ingeniería del aprendizaje ([[da-silva-ai-course-learning-development-2025|da Silva (2025)]]).
+- **La educomunicación y la IA se relacionan con las competencias profesionales percibidas.** En una encuesta a 547 estudiantes universitarios ecuatorianos, el aprendizaje mediado por IA y la educomunicación se asociaron con las competencias percibidas, con la ética moderando la ruta de la IA ([[andrade-martinez-educommunication-ai-university-prosumers-2026|Andrade-Martínez y Méndez Reyes, 2026]]).
 
 ## Distinto de la educación académica
 

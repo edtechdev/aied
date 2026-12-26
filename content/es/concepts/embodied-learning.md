@@ -1,14 +1,14 @@
 ---
 title: Aprendizaje encarnado
 created: "2026-09-28T18:15:36-04:00"
-updated: "2026-12-17T04:24:11-05:00"
+updated: "2026-12-25T18:20:39-05:00"
 type: concept
 foundations: [computational-thinking]
 pedagogy: [active-learning, embodied-learning, situated-learning]
 technology: [educational-robotics]
 confidence: high
 translation_of: concepts/embodied-learning
-source_updated: "2026-12-15T17:05:00-05:00"
+source_updated: "2026-12-21T16:31:16-05:00"
 translation_note: "Esta es una traducción automática de la página en inglés y todavía no ha sido revisada por una persona hablante nativa."
 contributors: [editor]
 ai_assist:
@@ -45,6 +45,8 @@ El aprendizaje encarnado está estrechamente relacionado con el [[active-learnin
 
 ## Cómo aparece el aprendizaje encarnado en la investigación
 
+El feedback de movimiento en tiempo real puede mejorar la habilidad de danza y la implicación más que la instrucción por vídeo. [[xu-application-generative-university-dance-education-2026|Xu et al. (2026)]] asignaron aleatoriamente a estudiantes de primer año de educación infantil de una universidad pública china a practicar con GEN Dance, un sistema móvil que convierte el reconocimiento de movimiento en indicaciones en tiempo real, o con instrucción convencional basada en vídeo. El grupo de GEN Dance puntuó más alto en habilidad de danza, implicación y motivación de aprendizaje. Ambas condiciones compartieron curso, docente, materiales y evaluación, pero quienes aprendieron completaron una sola sesión y la muestra procedía de una única institución. Los autores sitúan el beneficio en la corrección iterativa durante la práctica.
+
 - **Programación anclada:** [[roboblockly-conversational-block-robotics-ct-2026|RoboBlockly Studio]] ancla la [[cs-education|programación por bloques]] en la ejecución robótica encarnada y crea un bucle estrecho de creación, ejecución, observación y revisión, de modo que quien aprende ve su código convertirse en comportamiento.
 - **Interacción social robótica:** los [[educational-robotics|robots sociales]] usados para la [[storytelling-in-education|narrativa]] ([[motibo-digital-storytelling-robots-motivation-2026|MotiBo]], [[robobuddy-llm-social-robots-classroom-2025|RoboBuddy]]), el juego de rol ([[remind-robot-mediated-roleplay-antibullying-2026|REMind]]) y la lengua de signos ([[pepper-robot-sign-language-lis-2025|Pepper]]) ofrecen una interacción social encarnada que apoya el aprendizaje relacional y [[social-emotional-learning|socioemocional]].
 - **Las características de encarnación no son lo que impulsa los resultados.** Un [[meta-analysis-systematic-review|metaanálisis]] de 11 estudios de RALL (N = 595, g = 0,83, I² = 84,4%) encontró que la morfología del robot, la modalidad, la autonomía y el rol social no moderaban el aprendizaje de L2; los formatos grupales superaron a los individuales, así que fue la posición del robot, y no su encarnación, lo que cargó con el efecto ([[robot-assisted-language-learning-meta-analysis-2026|Wang et al. (2026)]]).
@@ -52,6 +54,7 @@ El aprendizaje encarnado está estrechamente relacionado con el [[active-learnin
 - **Interacción persona-robot:** la investigación sobre [[educational-robotics|HRI]] ([[task-context-trust-educational-hri-2026|confianza]], [[human-autonomy-agency-hri-review-2025|agencia]]) examina cómo la encarnación física modela la confianza, la [[student-engagement|implicación]] y la [[agency|autonomía]].
 - **El gesto como evidencia de comprensión:** [[multimodal-embodied-cognition-oral-explanations-2026|Morphew et al.]] integran el seguimiento de gestos por visión artificial con el análisis de [[llm|grandes modelos de lenguaje]] del habla para mostrar que la comprensión conceptual de la estadística en estudiantes de ingeniería se expresa tanto en el habla como en el gesto. Los gestos explicativos de alta confianza se agrupan en torno a conceptos concretos (especialmente la media), y un acoplamiento estrecho entre gesto y habla señala un discurso conceptual coherente, mientras que la divergencia marca ideas en desarrollo: esto sitúa la acción encarnada como evidencia en la [[assessment-validity|evaluación]] a través de la [[multimodal|analítica del aprendizaje multimodal]], y no solo como mecanismo de aprendizaje.
 - **Un facilitador solo lingüístico arrastra la indagación hacia lo que se puede decir.** En un laboratorio de estática de fluidos de máster, el estudiantado construyó el modelo de flotación a mano antes de que se sumara un facilitador basado en Gemini para aplicarlo a un fenómeno nuevo. En las tres parejas, la IA mantuvo la secuencia ISLE, pero, apremiada a «decírnoslo sin más», produjo valores de masa que nadie había medido, y una persona participante remota completó un ciclo físicamente correcto que era limpio pero descorporeizado ([[embodied-inquiry-ai-facilitator-physics-2026|Tufino y Damiani, 2026]]). La lección de diseño es la secuenciación y no la sustitución: construya primero el modelo en el cuerpo y deje después que el modelo de lenguaje trabaje en aplicarlo.
+- Un modelo explicable entre conjuntos de datos trata la asistencia y la participación como índices de presencia encarnada y encuentra que la ausencia es el predictor negativo más fuerte del rendimiento en ambos conjuntos ([[yu-embodied-presence-academic-achievement-engagement-2026|Yu et al., 2026]]). Los autores mapean esas conductas sobre un modelo de cuatro capas de presencia encarnada, llaman a los indicadores proxies y dejan sin probar la pedagogía somática propuesta.
 
 ## La inteligencia encarnada y la crítica de la IA desencarnada
 

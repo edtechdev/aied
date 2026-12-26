@@ -1,7 +1,7 @@
 ---
 title: Código abierto
 created: "2026-09-28T20:16:26-04:00"
-updated: "2026-12-17T04:24:11-05:00"
+updated: "2026-12-25T18:20:39-05:00"
 connected_faqs: [making-ai-better-at-supporting-learning]
 type: concept
 foundations: [agentic-ai, ai-education, curriculum-design]
@@ -14,7 +14,7 @@ confidence: medium
 connected_resources: [claw-ed, education-agent-skills, lesson-md, liascript, onmicro-ai, vibes-diy, mindrouter, amplify-genai, omniedu]
 methods: [benchmark]
 translation_of: concepts/open-source
-source_updated: "2026-12-15T20:30:00-05:00"
+source_updated: "2026-12-21T13:56:52-05:00"
 translation_note: "Esta es una traducción automática de la página en inglés y todavía no ha sido revisada por una persona hablante nativa."
 contributors: [editor]
 ai_assist:
@@ -60,6 +60,8 @@ connected_articles: [shen-sustainable-ai-knowledge-base-cs-education-2026, singh
 En términos generales, «abierto» en la educación con IA significa que cuatro tipos de artefactos están disponibles para su inspección, reutilización y modificación: **pesos de modelo**, **código fuente**, **datos e instrumentos de evaluación** y **contenido educativo**. La literatura se agrupa de forma desigual entre estas capas, y el panorama resultante es más útil que el eslogan: la apertura compra cosas concretas —control local, auditabilidad, replicabilidad y claridad legal— y cuesta cosas concretas: infraestructura, experiencia, mantenimiento y una carga de garantía de calidad que se traslada del proveedor a la institución.
 
 ## Modelos abiertos y pesos abiertos
+
+Los modelos abiertos solo son infraestructura educativa abierta si pueden ejecutarse en el hardware que tienen los contextos de bajos recursos. [[garcia-lopez-optimize-open-exploratory-experimental-computational-2026|García-López et al. (2026)]] emparejaron la poda no estructurada con la generación aumentada por recuperación en cinco modelos de código abierto, probando un servidor de universidad pública, un portátil de centro comunitario y un ordenador de aula rural. La poda acortó las respuestas y redujo el uso de memoria, la recuperación elevó la precisión valorada y el rendimiento creció notablemente; Flan-T5 equilibró relevancia y eficiencia mientras GPT-NeoX lideró en rendimiento. Todos los entornos fueron simulados y no participaron educadores ni estudiantes, con la calidad puntuada mediante una rúbrica.
 
 Los pesos abiertos importan sobre todo allí donde los datos del estudiantado no pueden salir del campus. [[lata-ferpa-compliant-local-llm-autograder|LaTA]] es un [[automated-assessment|corrector automático]] local de [[llm|LLM]] que se integra sin fricción y cumple FERPA, para trabajos de [[stem-education|STEM]] de cursos superiores, construido sobre [[rubrics|rúbricas]] y soluciones de referencia escritas por el profesorado, con coste marginal cero por entrega. [[programming-its|SCRIPT]], un sistema de [[intelligent-tutoring|tutoría]] en Python de la Universidad de Bielefeld, **evita deliberadamente las API comerciales de LLM** y autoaloja un modelo Llama-70B de pesos abiertos para cumplir con el RGPD y el Reglamento de IA de la UE (que clasifica algunos usos de la IA en educación como de alto riesgo), separando los registros de IP del sistema de tutoría, usando nombres de usuario seudónimos y registrando pulsaciones de teclas solo con consentimiento explícito, una elección a la que los autores también atribuyen un menor impacto ambiental y una mejor reproducibilidad.
 

@@ -1,7 +1,7 @@
 ---
 title: Evaluación entre pares
 created: "2026-09-28T19:11:29-04:00"
-updated: "2026-12-25T18:15:02-05:00"
+updated: "2026-12-25T18:20:39-05:00"
 type: concept
 connected_faqs: [writing-instruction-ai-best-practices, group-work-ai, disagree-with-ai-feedback]
 pedagogy: [collaborative-learning, metacognition, self-regulated-learning]
@@ -33,7 +33,7 @@ ai_assist:
     date: "2026-12-05"
     agent: hermes-agent
 translation_of: concepts/peer-assessment
-source_updated: "2026-12-16T03:20:22-05:00"
+source_updated: "2026-12-22T07:40:10-05:00"
 translation_note: "Esta es una traducción automática de la página en inglés y todavía no ha sido revisada por una persona hablante nativa."
 contributors: [editor]
 ---
@@ -105,6 +105,12 @@ La [[group-work|evaluación en grupo]] cambia el problema, porque el estudiantad
 La evaluación entre pares también depende de lo que el estudiantado puede ver de los demás y de lo que está dispuesto a admitir. [[hao-peer-exposure-bridging-social-capital-ai-summaries-2026|Hao y Cukurova (2026)]] probaron un [[learning-design|diseño de aprendizaje]] con resúmenes generados por IA a lo largo de tres iteraciones con 128 estudiantes durante ocho semanas. El estudiantado de las iteraciones apoyadas por IA mostró una centralidad de grado de salida estandarizada significativamente mayor que la línea de base (β = 0,547 y β = 0,438, ambas p < 0,001): veían o interactuaban con más pares. Las entrevistas describieron los resúmenes como un mapa de navegación que reducía el esfuerzo de encontrar contribuciones sepultadas en hilos mal titulados, y el estudiantado atendía a colaboradores activos elegidos por sus opiniones contrastantes y no por amistad. El diseño no evitó el descenso de la actividad de consulta bajo una carga de trabajo creciente, así que las posibilidades tecnológicas por sí solas no sostienen la implicación.
 
 Las normas entre pares también configuran la honestidad, lo que importa allí donde los pares evalúan trabajo influido por la IA. [[qu-wang-disclose-or-not-genai-2026|Qu y Wang (2026)]] encuestaron a 409 estudiantes de grado singapurenses sobre por qué el estudiantado oculta el uso de IA generativa pese a los mandatos de declaración, y encontraron que dominaban las variables relacionales: la declaración percibida de los pares y la comodidad con el profesorado fueron los predictores más fuertes de la declaración, mientras que la desconexión moral era más débil. La no declaración era una adaptación estratégica a las normas percibidas de los pares y a una baja [[trust|confianza interpretativa]], no una negligencia moral. Las normas entre pares pueden, por tanto, sostener la honestidad, como cuando el estudiantado de la evaluación en grupo restringió el uso de IA por obligación hacia sus compañeros, o suprimirla, como cuando la adopción colectiva redujo el riesgo percibido de mal uso. La transparencia, sostienen los autores, depende menos del cumplimiento que de la confianza y de climas normativos positivos: una condición relacional que los diseños de evaluación entre pares crean o destruyen.
+
+## Dar al revisor un segundo turno
+
+Para la [[dialogic-feedback|retroalimentación dialógica]], deje que quien escribe haga una pregunta sobre un comentario. Un revisor novato puede responder señalando una experiencia de lectura. «Esperaba un precio después de la palabra "asequible", pero la frase siguiente me dio una ubicación». Quien escribe podría añadir un precio o explicar por qué la distancia de viaje determina el costo.
+
+Pregunte al revisor si la nueva frase resuelve esa inquietud. El intercambio da al revisor evidencia sobre su propio consejo y da a quien escribe espacio para [[disagree-with-ai-feedback|cuestionar una corrección propuesta]], sea quien sea que la haya sugerido.
 
 ## Implicaciones de diseño y preguntas abiertas
 

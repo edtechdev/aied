@@ -1,7 +1,7 @@
 ---
 title: "¿Cuáles son las lagunas notables en la literatura de investigación sobre la IA en la educación?"
 created: "2026-09-22T18:29:05-04:00"
-updated: "2026-12-16T21:11:41-05:00"
+updated: "2026-12-25T18:20:39-05:00"
 connected_faqs: [reporting-interpreting-aied-research, evaluating-ai-interventions-methods, equity-ethics-pedagogical-safety-research]
 weight: 45
 type: faq
@@ -14,7 +14,7 @@ level: [higher ed]
 audience: [researchers, instructors]
 page_kind: [evaluation]
 methods: [ai-ed-evaluation, research-methods-aied]
-source_updated: "2026-12-16T03:20:22-05:00"
+source_updated: "2026-12-22T08:30:00-05:00"
 translation_of: faqs/research-gaps-aied
 translation_note: "Esta es una traducción automática de la página en inglés y todavía no ha sido revisada por una persona hablante nativa."
 contributors: [editor]
@@ -168,6 +168,8 @@ Reconstruir un estudio significa describir el dispositivo instruccional además 
 La síntesis necesita el mismo cuidado. [[meta-analysis-systematic-review|Metanálisis y revisión sistemática]] enumera los estudios primarios débiles, el sesgo de publicación, las intervenciones heterogéneas y los resultados incompatibles como límites de las conclusiones agrupadas, y un único "efecto de la IA" promedio oculta las distinciones que los educadores necesitan. Las revisiones deberían separar el desempeño asistido del aprendizaje independiente, distinguir tipos de intervención y condiciones de comparación, y hacer auditables las decisiones de codificación.
 
 La literatura de síntesis es en sí misma una laguna. La [[oneill-presumed-effective-meta-analysis-2026|auditoría forense de O'Neill (2026)]] de 14 [[meta-analysis-systematic-review|metanálisis]] de alto impacto encontró que ninguno ofrecía una base válida para sus afirmaciones. Ningún constructo coherente: una herramienta tratada como una sola intervención, resultados multidimensionales agrupados. El sesgo de publicación se evaluó de forma inválida en los 14. El I² reportado iba del 77,2% al 94,4% en cada análisis que lo informaba, con 12 de los 13 por encima del 80%. El 61% de los estudios primarios examinados al azar presentaba problemas de validez. Esos 14 análisis acumularon más de 2.000 citas en unos 16 meses, y un metanálisis retractado seguía citándose como autoridad en el 60% de los artículos que lo citaban tras la retractación, sin mención alguna. De 14 artículos que citaban otro metanálisis auditado cuyo resumen anunciaba un gran efecto de la "educación en IA" que en realidad medía enseñar a los estudiantes sobre IA, solo 2 lo citaban de forma apropiada, 8 lo leían como evidencia de que integrar la IA mejora el aprendizaje y 4 se equivocaban de otras maneras. La auditoría pide a las revistas que exijan transparencia total de datos en los metanálisis (protocolos de búsqueda, características codificadas de los estudios, estadísticos extraídos, código analítico), pide a los editores que no traten un historial de publicaciones como prueba de competencia en revisión, y pide que las retractaciones sean visibles allí donde se descubre, exporta o cita un artículo. La reproducibilidad abarca la cadena de síntesis, no solo el estudio individual.
+
+El solapamiento entre síntesis es una laguna relacionada. [[otto-fragmented-yet-concentrated-meta-analysis-overlap-2026|Otto (2026)]] mapeó 11 metanálisis indexados en ERIC sobre efectos cuantitativos de aprendizaje: 307 apariciones de publicaciones de revisión se resolvieron en 197 publicaciones únicas, 13 aparecieron en al menos cuatro metanálisis y una apareció en ocho. El análisis es descriptivo y no estima la dependencia estadística ni la influencia sobre los efectos agrupados, pero muestra por qué una fila de metanálisis separados no puede contarse como una fila de replicaciones independientes. Más síntesis no significan necesariamente más evidencia.
 
 Los docentes que quieran la versión a nivel de aula pueden seguir [[evaluating-ai-interventions-methods|¿Qué medidas]].
 

@@ -1,7 +1,7 @@
 ---
 title: Aprendizaje basado en proyectos
 created: "2026-09-28T18:15:22-04:00"
-updated: "2026-12-17T04:24:11-05:00"
+updated: "2026-12-25T18:20:39-05:00"
 type: concept
 pedagogy: [active-learning, collaborative-learning, project-based-learning]
 technology: [educational-robotics]
@@ -11,7 +11,7 @@ connected_concepts: [problem-based-learning, active-learning, experiential-learn
 connected_articles: [chen-pbl-pjbl-genai-meta-analysis-2026, pbl-structural-conditions-ai-2026, genai-counter-learner-groupthink-2025, bots-blocks-project-based-robotics-education-2026, game-based-gamified-robotics-education-review-2026, genai-literacy-training-teacher-education-dbr-2026, roboblockly-conversational-block-robotics-ct-2026, white-wu-robotics-ai-education-2026, educational-robotics-pathways-2026, tsingidou-ct-robotics-kindergarten-2026, creative-project-approach-ai-early-childhood-2025, spec-driven-development-ai-agents-sdpbl-2026, ai-ive-pbl-vocational-design-creativity-2026, alvarado-mendoza-project-learning-pathway-writing-autonomy-2026, li-genai-project-based-learning-ai-literacy-scoping-review-2027]
 connected_faqs: [ai-help-hurt-collaborative-learning]
 translation_of: concepts/project-based-learning
-source_updated: "2026-12-15T17:05:00-05:00"
+source_updated: "2026-12-24T08:25:26-05:00"
 translation_note: "Traducción automática de la página en inglés, todavía sin revisar por una persona hablante nativa."
 contributors: [editor]
 ai_assist:
@@ -50,6 +50,8 @@ El aprendizaje basado en proyectos está estrechamente relacionado con —pero e
 
 ### Cómo aparece el ABP en la investigación
 
+El trabajo basado en proyectos puede ser una vía hacia un uso selectivo de la IA. [[alvarado-mendoza-project-learning-pathway-writing-autonomy-2026|Alvarado-Mendoza et al. (2026)]] examinaron una intervención de aprendizaje basado en proyectos de una semana con estudiantes universitarios de inglés como lengua extranjera en Ecuador mediante un diseño cuantitativo de pretest-postest con un solo grupo, emparejando una tarea de redacción de correos electrónicos con encuestas sobre planificación, autocomprobación y uso de IA. Las puntuaciones de escritura aumentaron y quienes aprendieron describieron un uso más selectivo de la IA generativa; el profesorado informó de alta motivación junto a una división desigual de las tareas. Sin grupo de control, con distinto acceso a la IA entre ocasiones y con medidas de autonomía autoinformadas, los resultados son cambio observado y no un efecto causal.
+
 - **Proyectos de robótica:** [[bots-blocks-project-based-robotics-education-2026|Bots and Blocks]] presenta un enfoque ágil, que abarca todo un semestre y basado en proyectos, para enseñar robótica en un programa aplicado de [[cs-education|informática]], abordando la brecha teoría-práctica.
 - **El Enfoque por Proyectos en la primera infancia con agentes de IA:** [[creative-project-approach-ai-early-childhood-2025|Yang, Li y Lee (2025)]] extienden la forma fundacional del ABP —el Enfoque por Proyectos (Katz y Chard), una investigación colaborativa prolongada sobre un tema del mundo real— a la [[early-childhood-elementary-ai-education|primera infancia]], y proponen un **Enfoque por Proyectos Creativo** en cinco pasos que integra [[agentic-ai|agentes de IA]] y [[educational-robotics|robots]] (robots de programación y robots sociales generativos) en los proyectos para fomentar el [[creativity|aprendizaje creativo]] de los niños más pequeños. Los cinco pasos —identificar las necesidades de aprendizaje, facilitar la interacción niño-robot guiada por el [[teacher-role|docente]], situar la IA en contextos, calibrar el equilibrio entre automatización y creatividad, y evaluar los resultados— mantienen al docente como facilitador que guía la indagación, y sitúan el ABP como el vehículo natural para el uso de la IA apropiado al desarrollo con quienes aprenden en la edad más temprana.
 - **Emparejamiento con la gamificación:** [[game-based-gamified-robotics-education-review-2026|Una revisión sistemática]] encontró que la [[game-based-learning|gamificación]] en la educación en robótica favorecía fuertemente el aprendizaje basado en proyectos (p = 0,009).
@@ -70,6 +72,8 @@ El ABP se conecta con el [[active-learning|aprendizaje activo]], el [[experienti
 ## El ABP en los cursos de alfabetización en IA
 
 - **Medir el ABP en los cursos de alfabetización en IA.** Zhu y Kong (2026) desarrollaron y validaron una escala de aprendizaje basado en proyectos de IA (AI-PBLS) fundamentada en las experiencias de estudiantes de secundaria y de universidad de Hong Kong, y la usaron para mostrar que el ABP percibido fomenta la satisfacción con el curso de alfabetización en IA a través de los mecanismos mediadores de la potenciación en la [[problem-solving|resolución de problemas]] con IA y la conciencia [[ethics|ética]] en IA. La escala ofrece a los [[research-methods-aied|investigadores]] un instrumento validado, y el hallazgo de mediación refuerza el caso del ABP como vehículo que construye confianza y razonamiento ético —y no solo contenido— en la [[ai-education|educación en IA]].
+
+- **Una revisión de alcance encuentra una base delgada y mayormente centrada en herramientas.** Li et al. (2027) cartografiaron ocho estudios de aprendizaje basado en proyectos apoyado por IA generativa que medían o abordaban la alfabetización en IA, todos de 2025–2026 ([[li-genai-project-based-learning-ai-literacy-scoping-review-2027|Li et al. (2027)]]). ChatGPT u otro modelo basado en texto apareció en siete proyectos; las especificaciones del modelo, los límites de rol entre quien aprende y la IA y las medidas validadas de alfabetización rara vez se documentaron, y ninguno evaluó el acceso diferencial.
 
 ### El ABP con narración digital en la era de la IA
 

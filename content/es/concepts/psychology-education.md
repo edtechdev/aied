@@ -1,7 +1,7 @@
 ---
 title: Educación en psicología
 created: "2026-11-17T15:00:00-05:00"
-updated: "2026-12-17T04:24:11-05:00"
+updated: "2026-12-25T18:20:39-05:00"
 type: concept
 foundations: [ai-literacy, critical-thinking]
 pedagogy: [student-ai-interaction]
@@ -32,7 +32,7 @@ ai_assist:
 connected_concepts: [social-sciences-education, humanities-education, ai-literacy, assessment-validity, feedback, self-efficacy, student-ai-interaction]
 connected_articles: [richmond-nicholls-genai-psych-feedback-ai-literacies, baudin-ai-generated-mcq-psychology-exams-2025, ai-tutor-statistical-programming-adoption-2026, akkurt-counselor-trainees-chatgpt-simulated-client-2025, armagan-bogatekin-ai-attitudes-psychology-trainees-2026, mental-health-literacy-students-llms-2026, reed-ai-literacy-ethical-judgment-scenarios-2026, critical-genai-use-predictors, hu-psychological-predictors-continued-chatgpt-use-2026, hawkins-feedback-literacy-ai-essay-writing, burke-ai-proliferation-college-students-replication-2026, integrating-generative-ai-in-psychology-courses, bernal-suarez-virtual-patient-suicide-risk-assessment-2026, toffolo-critical-ai-engagement-sotl-2026, li-resistance-feedback-counselor-training-2026, graham-virtual-client-simulation-psychology-2026]
 translation_of: concepts/psychology-education
-source_updated: "2026-12-15T17:05:00-05:00"
+source_updated: "2026-12-25T08:25:55-05:00"
 translation_note: "Esta es una traducción automática de la página en inglés y todavía no ha sido revisada por una persona hablante nativa."
 ---
 
@@ -81,6 +81,8 @@ La psicología clínica es donde la IA entra como pregunta profesional y no como
 [[armagan-bogatekin-ai-attitudes-psychology-trainees-2026|Armagan-Bogatekin]] modeló a 286 estudiantes de psicología y personas en formación de psicoterapia en seis dominios y encontró de tres a cuatro clases latentes en cada uno. No existe la persona en formación media: el escepticismo, la ansiedad de aprendizaje, la ansiedad laboral y la preocupación por el riesgo forman perfiles separados, y los perfiles difieren según si la herramienta es una ayuda de retroalimentación o un recomendador de tratamiento.
 
 Un segundo estudio de cliente simulado pasa de la ansiedad a la evaluación. [[bernal-suarez-virtual-patient-suicide-risk-assessment-2026|Bernal-Suárez y González-Martín (2026)]] hicieron que 21 estudiantes de último año entrevistaran a un paciente simulado con [[llm|LLM]] y puntuaran el cribado de Columbia: la confianza subió, pero el 38,1% situó al paciente por debajo de la categoría de alto riesgo, y la codificación de las transcripciones repartió los errores entre preguntas que nunca se hicieron y revelaciones que después se retractaron.
+
+Para la evaluación de grado y no para la formación clínica, [[graham-virtual-client-simulation-psychology-2026|Graham et al. (2026)]] insertaron un cliente virtual con animación digital y voz de IA en un examen sumativo de elección múltiple con 62 estudiantes de psicología. La usabilidad fue alta y las valoraciones en su mayoría positivas, pero la eficacia de aprendizaje percibida no se asoció con el rendimiento académico ni con la implicación con la materia; los autores leen el modelo como viable para la evaluación y no como evidencia de mejor aprendizaje.
 
 **La retroalimentación de supervisión puede escalarse con un modelo abierto ajustado.** Li, Xie y Lan (2026) entrenaron un supervisor de retroalimentación consciente de la resistencia sobre respuestas de consejeros anotadas por expertos y lo probaron en un ensayo aleatorizado de tres grupos con consejeros en ejercicio; la retroalimentación estructurada completa mejoró las cuatro dimensiones de práctica calificadas por el supervisor, mientras que una puntuación por sí sola no lo hizo ([[li-resistance-feedback-counselor-training-2026|Li et al. (2026)]]). El ensayo evalúa formación profesional continua y no cursos de pregrado, y sus resultados son calificaciones del supervisor sobre respuestas escritas y no resultados de los clientes.
 

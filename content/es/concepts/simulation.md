@@ -9,7 +9,7 @@ connected_concepts: [active-learning, adaptive-learning, pedagogical-agent, rein
 connected_faqs: [making-simulated-students-behave-like-learners]
 connected_articles: [ismail-affective-domain-ai-healthcare-review-2026, hernandez-ai-clinical-simulation-scoping-2026, van-patten-freeman-rath-ai-counselor-education-scoping-2026, learner-agency-ai-simulation-2026, benzion-ai-physics-simulations-virtual-lab, adaptive-virtual-patient-psychotherapy-training, ai-enabled-serious-games, anvil-ai-educational-animations, astra-atco-training-simulator, supplynet-visual-exploratory-learning, medeasy-ai-standardized-patients, remind-robot-mediated-roleplay-antibullying-2026, residencyrl-clinical-rl-training-2026, genai-scenario-based-healthcare-education-2026, conversational-agents-business-simulation-gaming-2026, llm-agents-collaborative-problem-solving-simulation-2026, astra-multi-agent-tutoring-benchmark-2026, simulation-assisted-drone-learning-stem-2026, an-goel-self-directed-modeling-2026, zhuang-zhang-chatgpt-math-teacher-education-2026, jiang-ai-powered-simulation-nursing-education-2026, sophie-clinical-communication-ai-assessment-2026, caee-digital-twins-stem-education-systematic-review-2026, li-ahmad-ai-virtual-lab-flipped-physics-2026, theelen-classroom-simulations-four-layer-framework-2026, herrera-alcaino-simulation-curricular-coherence-2026, alvarez-rubio-pedagogy-first-conversational-ai-simulation-2026, tischkau-ai-simulated-patient-formats-2026, ai-multifactorial-virology-lab-teaching-2026, john-currie-pharmacy-simulation-ai-2027, falling-carrington-ai-mirror-physiotherapy-2026, zheng-ai-training-assisted-reproductive-technology-2026]
 created: "2026-09-28T18:23:55-04:00"
-updated: "2026-12-17T11:55:55-05:00"
+updated: "2026-12-25T18:20:39-05:00"
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1214
     role: translation
@@ -40,7 +40,7 @@ ai_assist:
     date: "2026-12-12"
     agent: hermes-agent
 translation_of: concepts/simulation
-source_updated: "2026-12-17T11:19:28-05:00"
+source_updated: "2026-12-20T15:14:26-05:00"
 translation_note: "Esta es una traducción automática de la página en inglés y todavía no ha sido revisada por una persona hablante nativa."
 contributors: [editor]
 ---
@@ -62,6 +62,8 @@ contributors: [editor]
 La simulación ocupa el núcleo de las [[pedagogy|pedagogías]] [[experiential-learning|experienciales]] y de [[active-learning|aprendizaje activo]]. Aporta la práctica deliberada, el [[productive-failure|fallo productivo]] y los [[feedback|bucles de retroalimentación]] que construyen habilidad y criterio. La IA ha transformado la simulación de dos maneras: impulsa entornos simulados más realistas y adaptativos, y genera [[simulating-students|estudiantado simulado]], pacientes o interlocutores que hacen escalable la práctica. La evidencia conductual muestra que *cómo* se implica quien aprende con una simulación varía de forma sistemática y no uniforme: al trazar el trabajo de estudiantes en línea que construían modelos ecológicos en VERA, [[an-goel-self-directed-modeling-2026|An, Hammock y Goel (2025)]] clasificaron la [[student-engagement|implicación]] en Observación (ejecuciones frecuentes y ajuste de parámetros con poca construcción de modelos), Construcción (construcción práctica con poca simulación) y Exploración (ciclos completos de construir–parametrizar–simular), con quienes exploran produciendo los modelos más complejos y diversos y quienes se centran en observar copiando en gran medida los existentes, un argumento para diseñar entornos de simulación que empujen a quien aprende hacia la actividad de ciclo completo.
 
 - **Un mecanismo explícito es inspeccionable de un modo que un generador aprendido no lo es.** DagFlow-AI construye datos sintéticos a partir de un grafo acíclico dirigido más distribuciones y fórmulas por variable, de modo que el proceso de generación de datos es un documento que el profesorado puede leer y corregir ([[arthur-dagflow-agentic-synthetic-data-statistics-2026|Arthur et al., 2026]]). Es un contraste deliberado con la síntesis mediante GAN y VAE, que necesita un conjunto de datos semilla y produce un proceso opaco. La contrapartida es que llegar a una simulación estable requirió varias iteraciones.
+
+[[zheng-ai-training-assisted-reproductive-technology-2026|Zheng et al. (2026)]] proponen un marco para la formación asistida por IA en tecnología reproductiva asistida que combina simulación, aprendizaje adaptativo, grandes modelos de lenguaje y realidad virtual o aumentada en módulos de procedimiento, diagnóstico, comunicación y ética. Esbozan un despliegue escalonado desde el conocimiento básico hasta la práctica clínica supervisada y la validación por etapas, y advierten de que la evidencia procedente de la simulación quirúrgica y de enfermería puede no transferirse directamente al laboratorio de embriología y de que el coste y la equidad siguen sin resolverse. La propuesta es conceptual y aún no se ha implementado ni validado.
 
 ### La IA y la simulación
 

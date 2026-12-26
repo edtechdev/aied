@@ -1,7 +1,7 @@
 ---
 title: Los entornos de aprendizaje como sistemas
 created: "2026-11-23T14:15:00-05:00"
-updated: "2026-12-17T11:55:55-05:00"
+updated: "2026-12-25T20:31:28-05:00"
 type: concept
 foundations: [ai-education, learning-design]
 pedagogy: [learning-theories, activity-theory-aied, sociocultural-learning, distributed-cognition]
@@ -28,7 +28,7 @@ connected_faqs: [ai-inclusive-equitable-teaching]
 connected_concepts: [ai-education, learning-design, curriculum-design, learning-theories, activity-theory-aied, sociocultural-learning, distributed-cognition, situated-learning, research-methods-aied, design-based-research, ai-ed-evaluation, change-management, governance, educational-policy-ai, institutional-ai-infrastructure, technology-acceptance-model, network-analysis, learning-analytics, feedback, assessment, agency, human-ai-collaboration, teacher-role, educational-development, critical-thinking, computational-thinking, theories-and-frameworks, learning-sciences, student-engagement, metacognition, shadow-ai]
 connected_articles: [teeni-control-ai-by-design-human-learning-2026, mishra-control-vs-agency-history-2025, leveraging-complex-systems-leading-for-transformative-change, new-systems-of-learning-for-distance-learning-institutions-a-six-study-review-of, gnadlinger-educator-perspectives-its-design-2026, assessment-feedback-trilemma-model-2026, trikonet-trivalence-co-creativity-2026, pandey-davies-he-governance-administrative-ai-2026, ai-higher-ed-service-delivery-systematic-review-2026, nyale-ai-integrated-workplaces-digital-capability-2026, metacognitive-learning-scenarios-taxonomy, in-the-loop-educational-ai-learning-sciences-2026, videla-why-education-cannot-be-automated-2026, watson-generative-ai-meaning-mediating-infrastructure-2026, zhao-genai-literacy-administrative-work-2026, learner-agency-ai-simulation-2026, cheeseman-human-in-the-loop-humanness-higher-ed-2026, activity-theory-teachers-adoption-ai-sem-2026, chi-sustainable-education-management-early-childhood-2026]
 translation_of: concepts/learning-environments-as-systems
-source_updated: "2026-12-17T09:52:30-05:00"
+source_updated: "2026-12-21T14:20:59-05:00"
 translation_note: "Esta es una traducción automática de la página en inglés y todavía no ha sido revisada por una persona hablante nativa."
 ---
 
@@ -54,6 +54,8 @@ La afirmación no es nueva. Es el hilo común en varios cuerpos de trabajo que, 
 La postura es deliberadamente instrumental: es una forma de situar una intervención o una medición, no una explicación alternativa del aprendizaje. Afirma algo más estrecho y más operativo: que el nivel en el que usted interviene, mide o gobierna es una decisión con consecuencias, y que ignorar los demás niveles es la forma en que intervenciones bien diseñadas fracasan en silencio.
 
 ## Los niveles del entorno de aprendizaje
+
+La IA en la primera infancia es un problema de gobernanza del despliegue, no solo una elección familiar. [[chi-sustainable-education-management-early-childhood-2026|Chi (2026)]] conceptualiza la IA como un tecnosubsistema entre el microsistema y el exosistema, apoyándose en la teoría de los sistemas ecológicos y la teoría del aprendizaje social. Las rutinas mediadas por IA pueden adelgazar la interacción entre adultos y niños y la desigualdad de capital digital entre hogares y preescolares de Asia. El artículo nombra tensiones cognitivas, emocionales, culturales y sociales y aboga por asignar responsabilidad a proveedores, agencias comunitarias y ministerios. Es una síntesis conceptual, no un estudio de efectos.
 
 Cuatro niveles se repiten en la literatura, y no son simplemente versiones mayores unos de otros.
 

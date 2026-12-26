@@ -2,7 +2,7 @@
 connected_resources: [splatworks, fpds-apps-and-resources, id-toolbox, idstack, teacher-dev]
 title: Accesibilidad
 created: "2026-09-28T19:10:33-04:00"
-updated: "2026-12-19T12:36:06-05:00"
+updated: "2026-12-25T18:20:39-05:00"
 connected_faqs: [designing-educational-ai-software, equity-ethics-pedagogical-safety-research, ai-disabled-neurodivergent-learners, ai-inclusive-equitable-teaching, evidence-against-ai-detectors-education]
 type: concept
 foundations: [learning-design]
@@ -14,7 +14,7 @@ connected_articles: [chan-ai-institutionalization-index-global-universities-2026
 connected_podcasts: [the-illusion-of-universal-access]
 connected_videos: [ai-in-education-equity]
 translation_of: concepts/accessibility
-source_updated: "2026-12-18T15:17:04-05:00"
+source_updated: "2026-12-22T09:00:00-05:00"
 translation_note: "Traducción automática de la página en inglés, todavía sin revisar por una persona hablante nativa."
 contributors: [editor]
 ai_assist:
@@ -59,6 +59,10 @@ ai_assist:
 
 ## Introducción
 
+Un único vídeo de recorrido monocular puede convertirse en instrucciones habladas basadas en rutas para estudiantes con discapacidad visual, pero los panoramas resultantes pueden contener regiones completadas generativamente que el vídeo nunca capturó. [[huang-spatial-learning-visually-impaired-students-2026|Huang et al. (2026)]] construyeron una canalización con reconstrucción de escena, planificación de rutas, un modelo de visión-lenguaje que lee los panoramas y un módulo basado en reglas que compone las indicaciones, evaluada con 12 adultos videntes con los ojos vendados y no con estudiantes con discapacidad visual. El procesamiento tarda de 10 a 30 minutos. Las indicaciones leídas de panoramas completados deben marcarse como no verificadas.
+
+Los prompts en lenguaje sencillo, y no la elección del modelo, fijan la legibilidad de las explicaciones para pacientes. [[garcia-valencia-generated-explanations-kidney-transplantation-accuracy-2026|Garcia Valencia et al. (2026)]] pidieron a GPT-5.1 explicaciones breves de 100 términos de trasplante de riñón con dos prompts separados por una semana, con dos clínicos valorando la exactitud y métricas Flesch puntuando la legibilidad. La exactitud estuvo en el techo en ambas rondas, mientras que el primer prompt produjo texto de nivel universitario y un prompt que nombraba un nivel de lectura de octavo grado llevó todas las explicaciones a secundaria o menos. Las fórmulas de legibilidad no miden la comprensión del paciente. Un solo modelo y un solo consenso de revisión limitan la evidencia.
+
 La accesibilidad es distinta de, aunque está estrechamente relacionada con, tres conceptos vecinos. El **[[inclusive-learning|aprendizaje inclusivo]]** es el paraguas más amplio para diseñar una educación para toda la variabilidad del estudiantado (física, cognitiva, sensorial, situacional). La **[[special-education|educación especial]]** es el ámbito instruccional para quienes tienen discapacidades diagnosticadas, incluidas las adaptaciones individualizadas. El **[[universal-design-for-learning|diseño universal para el aprendizaje]]** es el marco de diseño proactivo (múltiples medios de [[student-engagement|implicación]], representación y acción/expresión). La **accesibilidad** se sitúa dentro de esta constelación como la *capa técnica y procedimental*: eliminar barreras para percibir y operar el formato, en lugar de rediseñar la pedagogía. Ambas cosas pueden separarse en un espectro: la accesibilidad pregunta «¿puede todo el mundo acceder a este contenido y a esta herramienta?», mientras que apoyar al estudiantado con discapacidad pregunta «¿sirve la instrucción de forma significativa a cada estudiante, incluidas las adaptaciones y el apoyo específico para la discapacidad?». Ambas importan, y la IA se cruza con las dos.
 
 ### Por qué importa la distinción
@@ -69,7 +73,15 @@ Un vídeo con subtítulos precisos y una transcripción correctamente etiquetada
 
 **Accesibilidad del formato: subtítulos, transcripciones y texto.** Los **[[adhd-video-segmentation-computing-education|vídeos instructivos segmentados con IA]]** con pausas fijas eliminaron la brecha de rendimiento entre quienes tienen TDAH y quienes no: la accesibilidad como catalizador que beneficia a todos. **[[text-simplification-its|MuTSE]]** evalúa la [[intelligent-tutoring|simplificación de texto]] basada en [[llm|LLM]] para ajustar la complejidad del contenido al nivel de lectura de cada estudiante, una capa de accesibilidad [[human-in-the-loop-ai|con la persona en el bucle]]. **[[llm-question-generation-deaf-hard-of-hearing-2026|Chen et al.]]** construyen [[automated-question-generation|generación de preguntas]] con LLM para estudiantes sordos y con hipoacusia, afrontando el desajuste entre los prompts basados en texto y las lenguas de signos como primeras lenguas.
 
+**La IA puede ser un recurso de accesibilidad condicional para estudiantes sordos.** [[ghanbar-ai-accessibility-deaf-efl-iran-2026|Ghanbar et al. (2026)]] entrevistaron a 12 docentes de estudiantes sordos y con hipoacusia en Teherán y encontraron que las herramientas de IA con mucho texto ayudaban solo cuando se emparejaban con pedagogía visual, mediación de intérpretes y comprobaciones de colegas sordos. Las herramientas centradas en el habla excluían al estudiantado, y no se daba por supuesto que el texto visible fuera accesible.
+
+[[alanazi-required-functions-technologies-students-hard-2026|Alanazi (2026)]] afina esa explicación condicional para estudiantes con hipoacusia y no sordos: entrevistas con 10 miembros del profesorado saudí de educación especial produjeron cuatro dominios de funciones requeridas que abarcan apoyos auditivos, visuales, instructivos y comunicativos. Quienes participaron sostuvieron que las herramientas construidas para estudiantes sordos o para poblaciones oyentes se transfieren mal a estudiantes que dependen de la audición residual y del lenguaje hablado. La especificación trata los apoyos visuales como una modalidad de acceso y no como un suplemento, y hace del habla árabe y la ubicación en escuelas ordinarias restricciones de diseño de primer orden.
+
 **Acceso sensorial: salida no visual y táctil.** **[[kutti-ai-voice-first-learning-companion|Kutti AI]]** convierte la conversación hablada en la modalidad principal para niños y niñas con discapacidad visual, eliminando la dependencia de lo visual. Los **[[tactile-statistical-graphs-accessibility|gráficos táctiles impresos en 3D]]** convierten datos estadísticos visuales en salida tangible para estudiantes ciegos y con baja visión. Los **[[pepper-robot-sign-language-lis-2025|robots de lengua de signos]]** extienden la [[educational-robotics|robótica educativa]] a la accesibilidad comunicativa para estudiantes sordos.
+
+La narración puede convertirse en una vía de estudio principal, no en un añadido. [[gulen-exploring-experiences-online-distance-learners-2026|Gülen et al. (2026)]] entrevistaron a dieciséis estudiantes en línea y a distancia con discapacidad visual que usaron versiones de audio asistidas por IA de una unidad obligatoria en voces sintéticas femenina y masculina. Quienes aprendían trataron el audio como un medio central de estudio independiente, valoraron la claridad y la pronunciación estable por encima del género del narrador, y usaron controles de velocidad y repetición; la prosodia plana y las pausas ausentes los cansaban en sesiones largas.
+
+**El descubrimiento accesible es una capa de interacción, no solo una corrección de contenido.** [[mrayhi-accessibility-first-generative-chatbot-support-2026|Mrayhi, Khribi y Jemni (2026)]] pilotaron RECMOOC4All, un chatbot multimodal para el descubrimiento y la incorporación a MOOC que combina entrada de voz, texto a voz, detección de idioma, traducción restringida a glosarios y prompts conscientes de la accesibilidad. El estudio de usabilidad con 15 estudiantes informó de alta utilidad percibida y un apoyo más claro cuando los metadatos del curso incluían subtítulos, idioma y modalidad, mientras que los campos ausentes aparecían como desconocidos. El piloto no tuvo grupo de control y no midió el aprendizaje.
 
 **Acceso que prioriza la negativa: pedir la figura en lugar de adivinar.** [[croteau-mllm-visual-math-reasoning-refusal-2025|Croteau y Heffernan (2025)]] encontraron que, cuando se oculta una figura esencial para la tarea, seis modelos multimodales se negaron a responder en lugar de adivinar en entre el 95,4% y el 98,9% de las ejecuciones, una abstención que los sistemas de acceso deberían tratar como una solicitud de la figura o de una descripción estructurada y no como una adivinanza. Los subconjuntos de consenso publicados, gold (76 ítems) y ultra-gold (61 ítems), ofrecen a los experimentos de sustitución de descripciones un banco de pruebas para comparar figuras originales con descripciones textuales verificadas en ítems matemáticos que dependen de la figura.
 

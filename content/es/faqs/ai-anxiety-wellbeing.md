@@ -1,7 +1,7 @@
 ---
 title: "¿Cómo afecta la IA a la ansiedad y el bienestar del estudiantado, y qué podemos hacer?"
 created: "2026-09-22T18:43:09-04:00"
-updated: "2026-11-07T13:00:00-05:00"
+updated: "2026-12-25T18:20:39-05:00"
 connected_faqs: [how-ai-impacts-students, study-with-ai]
 weight: 60
 type: faq
@@ -10,7 +10,7 @@ methods: [mixed-methods-research]
 research_method: [survey, structural equation modeling]
 audience: [instructors, administrators]
 level: [higher ed, secondary, k 12]
-source_updated: "2026-12-15T17:05:00-05:00"
+source_updated: "2026-12-22T08:30:00-05:00"
 translation_of: faqs/ai-anxiety-wellbeing
 translation_note: "Esta es una traducción automática de la página en inglés y todavía no ha sido revisada por una persona hablante nativa."
 contributors: [editor]
@@ -54,6 +54,8 @@ La respuesta que dar a un colega: la mayor parte de lo que impulsa la ansiedad a
 [[kim-ai-anxiety-comprehensive-analysis|Kim et al.]] definen la ansiedad ante la IA como la aprensión o el miedo producidos por la aceleración de la IA. La separan de la ansiedad más antigua ante la automatización porque la IA amenaza roles cognitivos y profesionales y no tareas manuales, y nombran el miedo a ser sustituido por la IA como su contribuyente principal, con el crecimiento descontrolado de la IA, las preocupaciones por la [[privacy|privacidad]], la desinformación generada por IA y el sesgo de la IA como causas secundarias. Lea eso pensando en el estudiante que tiene delante: al que le preocupa ser sustituido le preocupa el mercado laboral al que entra, no la herramienta que usted demostró la semana pasada.
 
 La preocupación profesional es la versión mejor documentada de esto. [[ustun-ai-anxiety-job-finding-anxiety-2026|Üstün y Danacıoğlu (2026)]] encuestaron a 1.057 estudiantes de 35 universidades turcas y encontraron que una mayor ansiedad ante la IA y actitudes más negativas hacia ella iban unidas a una mayor ansiedad por encontrar trabajo tras la graduación. Las estudiantes mujeres, las de ciencias sociales y las de segundo año informaron de más ansiedad. [[dag-ai-perceptions-career-anxiety-health-2026|Dağ et al. (2026)]] encontraron una correlación positiva moderada entre la ansiedad ante la IA y la ansiedad ante la búsqueda de empleo en 821 estudiantes de ciencias de la salud (r = 0,233, p < 0,001), y la ansiedad ante la IA seguía siendo un predictor significativo tras controlar las variables sociodemográficas (β = 0,234, p < 0,001). [[duan-ai-anxiety-career-decisions-college-2026|Duan et al. (2026)]] llevaron la pregunta hasta las consecuencias: en un modelo de ecuaciones estructurales con 315 estudiantes universitarios chinos, la ansiedad ante la IA predijo decisiones profesionales más pobres de forma directa e indirecta al socavar la adaptabilidad profesional, y esa vía mediada explicó el 63,35% del efecto total.
+
+Una encuesta transversal posterior de 820 estudiantes de grado de ingeniería e informática en cuatro universidades jordanas encontró alta ansiedad ante la IA, bajo bienestar digital y preocupaciones profesionales futuras moderadas, con las tres fuertemente correlacionadas. Las estudiantes mujeres y de informática declararon mayor ansiedad y preocupación profesional que sus pares. Los autores proponen un modelo de estrés IA-carrera en el que el equilibrio digital transporta en parte la asociación, pero todas las medidas proceden de una sola encuesta y no pueden establecer la vía ([[al-nasah-anxiety-digital-well-being-future-2026|AL-Nasa'h et al. (2026)]]).
 
 El ajuste ordinario suena a un estudiante que dice que todavía no sabe usar esto bien. Preste atención cuando suene a que no tiene sentido terminar, cuando el estudiante se retire en lugar de quejarse, o cuando la preocupación se lleve en soledad porque plantearla parece admitir una debilidad. Ese último patrón es el que describen [[culturally-aware-student-stress-chatbot-2026|Bashir y Afzal (2026)]] entre estudiantes universitarios paquistaníes, donde revelar algo tiene un costo de estigma.
 

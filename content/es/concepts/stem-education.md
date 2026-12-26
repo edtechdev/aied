@@ -1,8 +1,8 @@
 ---
 title: Educación STEM
 created: "2026-09-28T20:10:39-04:00"
-updated: "2026-12-17T11:55:55-05:00"
-source_updated: "2026-12-17T06:06:33-05:00"
+updated: "2026-12-25T18:20:39-05:00"
+source_updated: "2026-12-21T10:18:52-05:00"
 type: concept
 foundations: [computational-thinking]
 technology: [intelligent-tutoring]
@@ -45,6 +45,8 @@ ai_assist:
 
 La sección de disciplinas ordena las páginas de asignaturas en cuatro conglomerados —[[humanities-education|humanidades y artes]], [[social-sciences-education|ciencias sociales]], STEM y las [[professions-education|profesiones]]—, y STEM es el mayor de ellos con una diferencia amplia, lo que constituye en sí mismo un hallazgo sobre dónde se acumula la evidencia relativa a la IA en la educación.
 
+La educación STEM es también donde las publicaciones sobre IA han crecido más rápido. [[pacheco-olea-stem-education-applications-learning-outcomes-2026|Pacheco-Olea y Villacís-Macías (2026)]] mapearon 826 artículos de Scopus y Web of Science y leyeron con detalle los más citados. La producción se aceleró marcadamente después de 2020, las redes de citas se concentraron en Estados Unidos, China y el Reino Unido, y cinco conglomerados abarcaron analítica del aprendizaje, educación en ingeniería, alfabetización en IA, tecnologías inmersivas e IA generativa. Los autores informan de ganancias moderadas en rendimiento donde el andamiaje fue estructurado y de un desacuerdo no resuelto sobre la integridad de la evaluación, pero el diseño ponderado por citas muestra atención más que efectos de aula.
+
 - **Matemáticas:** la investigación sobre [[math-education|educación matemática]] abarca el [[generative-ai-reduced-study-time-math|impacto de la IA generativa en el aprendizaje de las matemáticas]], la [[ai-powered-personalized-learning-elementary-fractions-2026|tutoría de fracciones en primaria]] y la [[student-math-competence-clustering|agrupación por competencia]].
 - **La evidencia de los ITS en matemáticas es acotada y condicional.** Una revisión narrativa estructurada de 20 publicaciones (2020–abril de 2026) encontró la ventaja medida más clara en la [[feedback|retroalimentación]] diagnóstica en tiempo real superpuesta al mismo sistema adaptativo, pero concluyó que la tutoría inteligente apoya el aprendizaje de las matemáticas solo cuando se combinan un [[student-modeling|modelado de quien aprende]] válido, un andamiaje calibrado y la mediación del profesorado, y que la escalabilidad es técnica y no educativa ([[intelligent-tutoring-mathematics-education-review-2026|Ogunsakin et al. (2026)]]).
 - **Física:** la [[physics-education|educación en física]] incluye [[becker-chatgpt-typology-physics-2026|estudios de tipología de ChatGPT]], [[hashmi-socratic-physics-chatbot-2025|chatbots socráticos de física]] y [[ai-scoring-language-bias-physics|análisis del sesgo de puntuación]].
@@ -57,6 +59,7 @@ La sección de disciplinas ordena las páginas de asignaturas en cuatro conglome
 - **Planificación asistida por IA en la [[arts-and-media-education|educación artística]] STEAM:** un estudio experimental con docentes de artes STEAM de educación infantil ([[luo-tahir-chatgpt-steam-lesson-planning-2026|Luo y Tahir, 2025]]) encontró que los planes de clase asistidos por ChatGPT superaron a los generados por el profesorado en calidad valorada por expertos (mediana 20,5 frente a 17,6, p = 0,002, efecto grande, seis profesores evaluadores), y el profesorado informó de mejoras en eficiencia e integración interdisciplinar (el 61% las valoró con 4 o más). El resultado se produjo a través del método de delegación del profesorado —lo más útil fue pedir a ChatGPT que rellenara lagunas de contenido en una clase esbozada por el propio docente—, lo que refuerza el punto recurrente de que la IA mejora el trabajo STEM/STEAM cuando el profesorado estructura la tarea y evalúa críticamente la salida, en lugar de entregar todo el plan al modelo.
 
 - **Una revisión de 122 estudios sobre STEM de secundaria muestra dónde mira el campo.** Los chatbots y los agentes conversacionales constituyeron el 39,3 por ciento de los estudios, el trabajo de una sola disciplina se concentró en matemáticas y física con 28 estudios cada una, y [[biology-education|biología]] y geología juntas sumaron 7 ([[ai-secondary-stem-education-systematic-review-2026|Osorio-Alfaro et al. (2026)]]).
+- **Los programas extraescolares pueden construir alfabetización en IA para STEM y estrechar las brechas de participación.** [[weckel-learners-contributors-infused-stem-program-2026|Weckel et al. (2026)]] informan sobre SRMPmachine, que añadió un instituto de aprendizaje automático de 150 horas a un programa anual de mentoría en investigación científica. Los jóvenes de grupos subrepresentados llegaron con menos conocimientos de aprendizaje automático y lograron las mayores ganancias, estrechando la brecha al final de la pasantía, y las entrevistas describieron una ambivalencia informada que las medidas de pertenencia y actitud no detectaron. La evaluación no tiene grupo de control y la muestra es autoseleccionada, pero muestra cómo la estructura del programa puede hacer que la alfabetización en IA y la indagación científica formen parte de la misma trayectoria.
 
 ### Qué eficaz es la instrucción apoyada por IA en STEM, en conjunto
 

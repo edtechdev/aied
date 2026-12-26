@@ -1,7 +1,7 @@
 ---
 title: Investigación cuantitativa
 created: "2026-09-28T19:11:02-04:00"
-updated: "2026-12-17T04:24:11-05:00"
+updated: "2026-12-25T18:20:39-05:00"
 type: concept
 assessment: [educational-measurement]
 research_method: [survey, experiment]
@@ -10,7 +10,7 @@ methods: [quantitative-research, research-methods-aied]
 connected_concepts: [longitudinal-research, research-methods-aied, qualitative-research, mixed-methods-research, educational-measurement, item-response-theory, rct, learning-gains, student-engagement, self-efficacy, technology-acceptance-model, self-report-measures]
 connected_articles: [access-not-enough-ai-tutoring-2026, genai-can-harm-teaching-rct-2026, acceptance-ai-english-tools-2026, tian-genai-learning-adoption-pathways-2026, teacher-education-ai-literacy-sdt-2026, jin-glat-genai-literacy-assessment, ai-lms-middle-school-longitudinal, adaptive-pretesting-retention, synthetic-educational-data-structural-fidelity-2026, liu-course-integrated-ai-tutoring-rct-2026, sriram-ethical-ai-medical-education-bibliometric-2026, li-nursing-genai-interaction-self-regulated-learning-2026, wang-ai-disruption-design-innovation-competence-2026, callejon-gil-explainable-ai-entrepreneurial-intention-2026]
 translation_of: concepts/quantitative-research
-source_updated: "2026-12-15T07:57:47-05:00"
+source_updated: "2026-12-20T05:29:26-05:00"
 translation_note: "Esta es una traducción automática de la página en inglés y todavía no ha sido revisada por una persona hablante nativa."
 contributors: [editor]
 ai_assist:
@@ -58,6 +58,7 @@ Las encuestas transversales miden actitudes, percepciones, motivación, [[self-e
 - **Un modelo de mediación saturado no puede poner a prueba su propio orden.** Una encuesta de una sola oleada a 1.020 estudiantes de enfermería dividió un efecto total de 1,36 en uno directo de 0,92 y uno indirecto de 0,44 a través del [[self-regulated-learning|aprendizaje autorregulado]], el 32,35% del total, con un modelo que tiene tantos parámetros libres como covarianzas observadas y que, por tanto, reproduce los datos por construcción ([[li-nursing-genai-interaction-self-regulated-learning-2026|Li et al. (2026)]]).
 - **Una etiqueta de «parcial» puede descansar en un intervalo que casi llega a cero.** Entre 438 estudiantes universitarios chinos, la ruta directa del uso de IA al rendimiento discurrió con β = 0,18 e IC del 95% (0,02; 0,34) ([[yuan-ai-assisted-learning-engagement-performance-2026|Yuan et al. (2026)]]).
 **Un efecto indirecto total cercano a cero puede ocultar dos vías activas.** En una oleada de autoinforme de 568 estudiantes de diseño, la asociación indirecta fue de 0,0929 por el enfoque de promoción y de -0,0884 por el enfoque de prevención, sumando 0,0045 mientras la vía directa soportaba el 98,7% del total ([[wang-ai-disruption-design-innovation-competence-2026|Wang et al. (2026)]]).
+- Las correlaciones y los coeficientes condicionales pueden discrepar en el signo, no solo en el tamaño: en una descomposición de Shapley de la intención emprendedora de 531 estudiantes de empresa ([[callejon-gil-explainable-ai-entrepreneurial-intention-2026|Callejon-Gil et al., 2026]]), el optimismo (r = 0,09) y la alerta (r = 0,12) se correlacionaron positivamente con el resultado pero contribuyeron negativamente una vez incluidas la pasión y la personalidad proactiva. Leer la importancia solo a partir de correlaciones bivariadas habría invertido la dirección de ambos predictores.
 
 ### Investigación experimental y cuasiexperimental
 Los experimentos asignan aleatoriamente a quienes aprenden a distintas condiciones (por ejemplo, tutor de IA frente a tutor humano, o con andamiaje de IA frente a sin asistencia) para estimar efectos causales sobre los resultados. Los **ensayos controlados aleatorizados ([[rct|ECA]]s)** son el patrón de referencia para la validez interna. [[access-not-enough-ai-tutoring-2026|Un estudio de campo aleatorizado sobre el apoyo humano más la tutoría con IA]] y [[genai-can-harm-teaching-rct-2026|un ECA sobre la IA generativa en la enseñanza]] usan la asignación para aislar efectos causales. Los diseños **cuasiexperimentales** (pre/post, grupos emparejados sin aleatorización) son más viables en aulas intactas, pero más débiles para las afirmaciones causales.

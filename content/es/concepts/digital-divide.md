@@ -1,7 +1,7 @@
 ---
 title: Brecha digital
 created: "2026-09-28T21:03:34-04:00"
-updated: "2026-12-19T12:36:06-05:00"
+updated: "2026-12-25T18:20:39-05:00"
 connected_faqs: [equity-ethics-pedagogical-safety-research, ai-guidance-children-under-13]
 connected_resources: [public-ai-libraries]
 type: concept
@@ -13,7 +13,7 @@ connected_articles: [aaai2026-prompting-literacy-k12, adeniranye-ai-integration-
 connected_podcasts: [the-illusion-of-universal-access]
 connected_videos: [ai-in-education-equity]
 translation_of: concepts/digital-divide
-source_updated: "2026-12-17T20:22:47-05:00"
+source_updated: "2026-12-21T19:00:02-05:00"
 translation_note: "Esta es una traducción automática de la página en inglés y todavía no ha sido revisada por una persona hablante nativa."
 contributors: [editor]
 ai_assist:
@@ -62,6 +62,8 @@ La brecha digital se entiende comúnmente como algo que opera en **tres niveles*
 El giro hacia la inferencia en el borde añade una dimensión de hardware a la brecha de primer nivel. Cuando la tutoría se ejecuta en el navegador en lugar de en la nube ([[browser-sized-agents-slm-webllm-tutor-2026|tutores SLM residentes en el navegador]] mediante WebLLM), la barrera del costo de suscripción desaparece, pero la sustituye una barrera de capacidad: en un portátil de consumo, el mismo sistema tardaba unos 180 segundos por ensayo frente a 10-58 segundos con una API remota, y los dispositivos de gama Chromebook no pueden ejecutar siquiera un modelo de 8B. Los estudiantes con hardware moderno obtienen una generación rápida y fluida, mientras que los que tienen dispositivos más antiguos se enfrentan a la latencia o al agotamiento de la memoria, así que lo local y barato no equivale por defecto a lo equitativo.
 
 ## Cómo aparece la brecha digital en la investigación
+
+El estudiantado húngaro usa la IA ampliamente, pero el de secundaria la usa con más frecuencia y para más propósitos académicos que el de primaria. [[jozsa-school-level-demographic-differences-use-2026|Józsa et al. (2026)]] encuestaron a 310 estudiantes con pruebas de chi-cuadrado y codificación inductiva de las respuestas abiertas, leyendo las actitudes a través del modelo de aceptación de la tecnología. La mayoría del estudiantado de ambos niveles consideró útil la IA pero dudaba de la fiabilidad de las respuestas; el de primaria permaneció más cerca de las redes sociales y YouTube, usando la IA para chatear y editar imágenes. Las medidas de autoinforme de un solo ítem y una sobrerrepresentación de chicos limitan la profundidad. La encuesta es transversal y de un solo país.
 
 - **La alfabetización en IA como mecanismo de equidad:** [[the-scaffolded-ai-literacy-sail-framework-results-of-a-delphi-study-for-equitabl|El marco SAIL]] se diseñó explícitamente para abordar las brechas de segundo y tercer nivel, ofreciendo una vía escalonada y agnóstica a la edad hacia una alfabetización en IA equitativa en todas las etapas educativas, fundamentada en el argumento de que la alfabetización en IA es inseparable de la equidad y la participación.
 
@@ -112,6 +114,8 @@ La instrucción [[k-12|escolar]] estructurada sobre IA es un catalizador psicol�
 - Un nivel de pago compra una mejor respuesta, no un veredicto distinto, y un servidor de chat del curso puede compartir la diferencia. En los conjuntos de problemas de opción múltiple de un curso de filosofía, ChatGPT-3.5, gratuito todo el tiempo, obtuvo de C- a C+, mientras que ChatGPT-4 obtuvo de A- a A a lo largo de tres trimestres, una brecha de 16,25 puntos en el trimestre más estrecho. Como una respuesta publicada sirve a todo el estudiantado matriculado desde una sola suscripción, la brecha del acceso de pago acota lo que un estudiante puede producir por su cuenta y no lo que una cohorte puede entregar ([[summative-assessment|evaluación sumativa]]) ([[wood-genai-online-summative-assessment-discord-2025|Wood, 2025]]).
 
 [[kreutz-media-repertoires-2026|Kreutz (2026)]] reformula el tercer nivel como una propiedad de la estructura del repertorio: la brecha de IA es la oportunidad desigual de construir un repertorio mediático vinculado al aprendizaje en el que la IA generativa se combine con libros de texto, fuentes especializadas y apoyo social para la verificación, y no solo el acceso o la competencia.
+
+Achuthan (2026) encuestó a 14.653 personas que aprenden ciencias de la computación en 166 países y encontró que la adopción cotidiana de la IA generativa era alta en todos los niveles de ingresos, pero la conversión a cualquier uso de aprendizaje era notablemente menor para quienes aprenden en países de bajos ingresos; la brecha se sitúa en el primer uso de aprendizaje, no en el acceso ([[achuthan-access-conversion-gap-genai-2026|Achuthan, 2026]]).
 
 ## Conexiones con conceptos relacionados
 

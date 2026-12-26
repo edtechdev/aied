@@ -1,7 +1,7 @@
 ---
 title: Teorías del aprendizaje
 created: "2026-09-28T19:11:03-04:00"
-updated: "2026-12-25T18:15:02-05:00"
+updated: "2026-12-25T18:20:39-05:00"
 type: concept
 foundations: [learning-design]
 pedagogy: [behaviorism, learning-theories, metacognition, self-regulated-learning]
@@ -10,7 +10,7 @@ level: [higher ed]
 confidence: high
 connected_faqs: [research-gaps-aied]
 translation_of: concepts/learning-theories
-source_updated: "2026-12-16T03:20:22-05:00"
+source_updated: "2026-12-21T03:05:21-05:00"
 translation_note: "Esta es una traducción automática de la página en inglés y todavía no ha sido revisada por una persona hablante nativa."
 contributors: [editor]
 ai_assist:
@@ -54,6 +54,10 @@ connected_articles: [yan-agentivism-learning-theory-ai-2026, deceptive-overgener
 ## Introducción
 
 Las teorías del aprendizaje son el concepto general de los supuestos pedagógicos que hay detrás de la IA en la educación. Las teorías del aprendizaje están en el centro de la IA en la educación porque todo tutor de IA, sistema adaptativo y herramienta de retroalimentación incorpora supuestos sobre cómo aprende la gente, los declaren o no sus diseñadores. Estas teorías se documentan por separado y las trata como la lente conceptual con la que se evalúan el diseño y los efectos de la IA. El campo de investigación que pone a prueba esos marcos tiene su propia página: [[learning-sciences|las ciencias del aprendizaje]] estudian el aprendizaje de forma empírica (experimentos, ensayos en el aula e [[design-based-research|investigación basada en el diseño]]) y tratan una teoría como algo que se confirma o se refuta, mientras que aquí se reúnen los marcos en sí; las dos expresiones se mantienen distintas aquí, y el singular «ciencia del aprendizaje» nombra esta línea teórica.
+
+Dos estudiantes pueden pedir ambos una respuesta a un tutor de IA. Uno duda de que pueda resolver el problema antes de intentarlo. El otro quiere evitar parecer poco preparado ante un grupo. La [[expectancy-value-theory|teoría de la expectativa-valor]] ayuda a explicar la primera decisión. La [[achievement-goal-theory|teoría de las metas de logro]] pone en juego el estándar de éxito de quien aprende.
+
+Esas explicaciones sugieren decisiones docentes distintas. Una demostración breve y un intento guiado, como en el [[cognitive-apprenticeship|aprendizaje cognitivo]], pueden hacer manejable el primer paso. Una oportunidad privada de practicar una [[prerequisite-skills|habilidad prerrequisito]] también puede hacer más seguro mostrar trabajo sin terminar.
 
 ## El panorama de las teorías del aprendizaje
 
