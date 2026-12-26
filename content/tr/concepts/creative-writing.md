@@ -1,7 +1,7 @@
 ---
 title: "Yaratıcı Yazma"
 created: "2026-12-12T17:34:50-05:00"
-updated: "2026-12-12T17:34:50-05:00"
+updated: "2026-12-26T02:59:36-05:00"
 type: concept
 foundations: [ai-literacy]
 pedagogy: [scaffolding]
@@ -11,7 +11,7 @@ level: [higher ed]
 audience: [instructors, curriculum designers]
 confidence: medium
 translation_of: concepts/creative-writing
-source_updated: "2026-12-12T04:07:28-05:00"
+source_updated: "2026-12-21T20:32:50-05:00"
 translation_note: "Bu İngilizce sayfanın bir ana dili konuşanı tarafından gözden geçirilmemiş otomatik çevirisidir."
 contributors: [editor]
 ai_assist:
@@ -37,13 +37,15 @@ connected_articles: [chatgpt-authorship-creative-writing-2024, creative-ai-writi
 
 ## Giriş
 
-Yaratıcı yazma zanaat öğretimidir: kurgu, şiir ve her ikisine yanıt veren atölye; değerlendirmesi diğerlerinden farklı kanıtlarla yürüyen bir [[writing-education|yazma eğitimi]] dalıdır. Değerlendirmesi [[composition|kompozisyondan]] burada önem taşıyan bir biçimde ayrılır. Tartışmacı bir deneme, akıl yürütmenin tutup tutmadığı üzerinden yargılanır; bir şiir ise seçimlerin yazara ait olup olmadığı ve işe yarayıp yaramadığı üzerinden. Her iki yargıyı da bir okur verir, ama yalnızca ikincisi, okur kimin seçimlerini okuduğunu ayırt edemediğinde çöker.
+Yaratıcı yazma zanaat öğretimidir: kurgu, şiir ve her ikisine yanıt veren atölye; [[assessment|değerlendirmesi]] diğerlerinden farklı kanıtlarla yürüyen bir [[writing-education|yazma eğitimi]] dalıdır. Değerlendirmesi [[composition|kompozisyondan]] burada önem taşıyan bir biçimde ayrılır. Tartışmacı bir deneme, akıl yürütmenin tutup tutmadığı üzerinden yargılanır; bir şiir ise seçimlerin yazara ait olup olmadığı ve işe yarayıp yaramadığı üzerinden. Her iki yargıyı da bir okur verir, ama yalnızca ikincisi, okur kimin seçimlerini okuduğunu ayırt edemediğinde çöker.
 
 Zanaat aynı zamanda [[creativity|yaratıcılığın]] bir dersin öğretebileceği parçasıdır; bu yüzden onu sağlayan bir aracın bu türü diğerlerinden daha çok sarsması şaşırtıcı değildir. Aşağıdaki kanıtın sürekli bulduğu fay hattı budur. [[generative-ai|Üretken YZ]] bir türün uzlaşımsal yüzeyinde çok iyidir — bir kısa öykünün tonu, bir lirik şiirin biçimi — ki bu tam olarak bir atölyenin en deneyimsiz yazarlarının zorlandığı katman ve tam olarak bir yazarı diğerinden en az ayıran katmandır. Sonuç, YZ’nin yargılanan kaliteyi yükseltirken yazıyı okumaya değer kılan çeşitliliği düzleştirdiği bir türdür.
 
-Buradaki dört çalışmanın üçü üniversite atölyeleriyle değil okul çağındaki yazarlarla ilgilidir. Bu bir çerçeveleme tercihi değil kanıtın sınırıdır ve sonunda açıkça belirtilmiştir.
+Buradaki dört çalışmanın üçü [[higher-ed|üniversite]] atölyeleriyle değil okul çağındaki yazarlarla ilgilidir. Bu bir çerçeveleme tercihi değil kanıtın sınırıdır ve sonunda açıkça belirtilmiştir.
 
 ## Kanıtların gösterdikleri
+
+Daha fazla YZ desteği, ergen EFL yaratıcı yazımında geleneksel öğretime kıyasla daha büyük kazanımlar, daha düşük bilişsel yük ve daha yüksek duygusal katılım üretti. [[cen-enhancing-creative-writing-powered-creation-2026|Cen ve Shakibaei (2026)]], İran’daki 92 erkek öğrenciyi yüksek YZ desteği, düşük YZ desteği veya geleneksel öğretim koşullarına rastgele atadı; ardından yaratıcılık puanlarını, zihinsel çabayı ve duygusal katılımı karşılaştırdı ve on altı öğrenciyle görüşme yaptı. Her iki YZ koşulu da kontrol grubunu geride bıraktı ve yüksek destek grubu en büyük yaratıcılık ve katılım kazanımlarını en düşük yükle bildirdi. Tam erişim, aracı dilbilgisini üstlenen ve öğrencilerin öyküye odaklanmasına izin veren bir yazma koçu gibi hissettirdi. Tek bir saha, yalnızca erkeklerden oluşan örneklem ve kısa süre bu iddiayı sınırlar.
 
 **Okurlar yardımın türünü değil miktarını iskonto ediyor.** [[chatgpt-authorship-creative-writing-2024|Formosa, Bankins, Matulionyte ve Ghasemi (2025)]], 602 yetişkine, kısa öyküsü miktarı ve türü değişen bir yardımla yazılmış Lee adlı bir romancı hakkında bir senaryo vermiştir. Yardım bir sayfadan metnin bütününe çıktıkça Lee’nin yazarlığına verilen puan yedi puanlık ölçekte yaklaşık 5,9’dan 4,0’a, yaratıcılık 5,5’ten 3,1’e düşmüştür. Açıklama yükümlülüğü hissi 4,49’dan 5,93’e yükselmiştir. Yardımcının bir insan ya da ChatGPT olması yazarlık yargısını neredeyse hiç değiştirmemiştir; değiştirdiği şey açıklamadır: insan için 5,58, model için 5,14. Yani okurlar önce borcun büyüklüğünü tartıyor, ancak sonra kime borçlu olunduğunu soruyor.
 

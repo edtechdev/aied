@@ -9,7 +9,7 @@ audience: [instructors, curriculum designers, researchers]
 level: [k 12, higher ed]
 confidence: high
 translation_of: concepts/samr-model
-source_updated: "2026-11-14T08:32:58-05:00"
+source_updated: "2026-12-21T14:20:59-05:00"
 translation_note: "Bu İngilizce sayfanın bir ana dili konuşanı tarafından gözden geçirilmemiş otomatik çevirisidir."
 contributors: [editor]
 ai_assist:
@@ -24,7 +24,7 @@ ai_assist:
 pedagogy: [tpack]
 connected_concepts: [ai-education, tpack, technology-acceptance-model, icap-framework, ai-technologies, teacher-ai-competency, educational-development, learning-design, k-12, higher-ed, generative-ai]
 connected_articles: [alsheikh-mapping-ai-integration-higher-education-2026, thermomix-genai-education-analogy-2026, rewriting-curriculum-genai-pedagogy-2026, crompton-faculty-technology-integration-standards-2026, elsayed-pedagogical-symbiosis-posthuman-learner, reclaiming-epistemic-agency-co-agency-2026, genai-use-changing-institutional-policy-physics-2026, jita-ai-mathematics-classrooms-inclusion-2026, an-faculty-genai-adoption-samr-2026, levy-nadav-teachers-perspectives-practices-regarding-integration-2026]
-updated: "2026-11-21T17:00:00-05:00"
+updated: "2026-12-26T02:59:36-05:00"
 
 ---
 
@@ -43,7 +43,7 @@ updated: "2026-11-21T17:00:00-05:00"
 
 ## Giriş
 
-SAMR, öğrenme görevlerinin teknolojik dönüşümünün derinliğini betimler. Dört düzeyi, geliştirmeden dönüştürmeye çıkan bir ölçek oluşturur: **Yerine Koyma** (araç işlevsel bir değişiklik olmaksızın başkasının yerini alır — bir arama motoru yerine bir sohbet botu), **Güçlendirme** (araç yerine geçer ve iyileştirir — daktilo üzerinde bir kelime işlemcinin yazım denetimi), **Değiştirme** (görev önemli biçimde yeniden tasarlanır — öğrenciler paylaşılan bir YZ üretimi taslak üzerinde gerçek zamanlı işbirliği yapar) ve **Yeniden Tanımlama** (önceden düşünülemez yeni görevler mümkün hâle gelir — öğrenenler, YZ dışı hiçbir benzeri olmayan biçimlerde üretici bir modelle birlikte üretir). Model, [[ai-technologies|eğitim teknolojisi]] [[research-methods-aied|araştırmasında]] ve [[educational-development|öğretmen mesleki gelişiminde]], teknoloji tümleştirmesini planlama ve değerlendirmeye yönelik bir sözlük olarak yaygın biçimde kullanılır ve [[tpack|TPACK]] ile [[technology-acceptance-model|teknoloji benimseme]] çerçevelerinin standart bir yardakçısıdır — her ne kadar ikisinden de farklı bir soruyu yanıtlasa da.
+SAMR, öğrenme görevlerinin teknolojik dönüşümünün derinliğini betimler. Dört düzeyi, geliştirmeden dönüştürmeye çıkan bir ölçek oluşturur: **Yerine Koyma** (araç işlevsel bir değişiklik olmaksızın başkasının yerini alır — bir arama motoru yerine bir sohbet botu) ve **Güçlendirme** (araç yerine geçer ve iyileştirir — daktilo üzerinde bir kelime işlemcinin yazım denetimi). **Değiştirme** (görev önemli biçimde yeniden tasarlanır — öğrenciler paylaşılan bir YZ üretimi taslak üzerinde gerçek zamanlı işbirliği yapar) ve **Yeniden Tanımlama** (önceden düşünülemez yeni görevler mümkün hâle gelir — öğrenenler, YZ dışı hiçbir benzeri olmayan biçimlerde üretici bir modelle birlikte üretir). Model, [[ai-technologies|eğitim teknolojisi]] [[research-methods-aied|araştırmasında]] ve [[educational-development|öğretmen mesleki gelişiminde]], teknoloji tümleştirmesini planlama ve değerlendirmeye yönelik bir sözlük olarak yaygın biçimde kullanılır ve [[tpack|TPACK]] ile [[technology-acceptance-model|teknoloji benimseme]] çerçevelerinin standart bir yardakçısıdır — her ne kadar ikisinden de farklı bir soruyu yanıtlasa da.
 
 ## Dört düzeyin anlamı
 
@@ -54,12 +54,15 @@ SAMR sıkça [[icap-framework|ICAP çerçevesi]] ile eşlenir, çünkü ikisi uy
 
 ## Araştırmadan kanıtlar
 
+Öğretmenler üretici YZ’yi bağımsız olarak benimsediklerinde görevleri eşitsiz biçimde uyarlayıp dönüştürebilir. [[levy-nadav-teachers-perspectives-practices-regarding-integration-2026|Levy-Nadav ve ark. (2026)]] 17 ortaokul öğretmeniyle görüşmüş ve öğretme-öğrenme etkinliklerini SAMR çerçevesiyle sınıflandırmıştır. Öğretmenlerin kendileri için hazırladığı ders planları ve değerlendirme maddeleri gibi görevler güçlendirme düzeyinde kümelenirken, öğrencilerin sınıfta gerçekleştirdiği etkinlikler yeniden tanımlama dahil dört düzeyin tümünde görülmüştür. Öğretmenler rehberlik ve aracılığa doğru bir rol kayması betimlemiş ve özgüvenlerini resmî mesleki eğitimden ziyade bağımsız olarak edindikleri önceki dijital yeterliliğe bağlamıştır. Nitel örneklem küçük ve kendi kendine seçilmiştir.
+
 - **Yükseköğretimde YZ tümleştirmesi büyük ölçüde kademeli, dönüştürücü değil.** [[alsheikh-mapping-ai-integration-higher-education-2026|AlSheikh ve ark. (2026)]], 959 kayıt arasından taranan 22 müdahale çalışmasının PRISMA sistematik derlemesinde, YZ tümleştirmesini SAMR modeliyle derecelendirdi ve çalışmaların çoğunun **Yerine Koyma veya Güçlendirme** düzeyinde kümleştiğini, daha azının Değiştirme’de olduğunu ve yalnızca birinin Yeniden Tanımlamaya yaklaştığını buldu. YZ tipik olarak müfredatları veya [[learning-gains|öğrenme çıktılarını]] yeniden kavramsallaştırmaktan ziyade mevcut uygulamayı iyileştirmek için getirildi — ağırlıklı olarak [[automated-assessment|değerlendirme otomasyonu]] ve [[personalized-learning|kişiselleştirilmiş öğrenme desteği]] tarafından domine edildi.
+- **YZ uzmanlığına sahip akademisyenler bile çoğunlukla güçlendirmede kalır.** YZ uzmanlığı için işe alınan 150 ABD’li akademisyenle yapılan bir ankette, açık uçlu betimlemelerinin SAMR kodlaması, bildirilen kullanımların %53,8’ini Güçlendirme, %23,7’sini Değiştirme ve %4,8’ini Yeniden Tanımlama düzeyine yerleştirmiştir ([[an-faculty-genai-adoption-samr-2026|An, Oh ve Schlitz, 2026]]).
 - **SAMR, üretici YZ kaynaklı [[curriculum-design|müfredat]] değişimi için yaygın bir analitik mercektir.** [[rewriting-curriculum-genai-pedagogy-2026|Sabani ve ark. (2026)]], beş müfredat değişimini (statikten dinamik, aktarımdan yeteneğe, yerelden [[governance|kurumsal]]a) SAMR ve yapıcı hizalamayı içeren kurulmuş merceklere eşler; modeli, üretici YZ’nin müfredatı nasıl yeniden şekillendirdiğindeki [[pedagogy|pedagojik]] mekanizmaları açıklığa kavuşturmak için kullanır.
 - **SAMR ve TPACK, öğretmen-teknoloji tümleştirme standartlarının çıpasıdır.** [[crompton-faculty-technology-integration-standards-2026|Crompton ve ark. (2026)]], altı akademik personel teknoloji standartlarını mevcut çerçevelere — [[tpack|teknolojik pedagojik i̇çerik bilgisi]], RAT, SAMR, SETI — ve standartlara (ISTE, UNESCO, DigCompEdu) karşı konumlandırır; bunların çoğu [[k-12]] eğitimcilerini ya da yalnızca akademik personel rollerinin [[teacher-role|öğretmenlik]] kısmını hedefler ve yükseköğretim akademik personel gelişiminde bir boşluk bırakır.
 - **SAMR, posthümanist eleştirinin hedefidir.** [[elsayed-pedagogical-symbiosis-posthuman-learner|Elsayed (2026)]], TPACK, SAMR ve [[ai-literacy|YZ okuryazarlığı]] modellerini, teknolojik aracılıkla temelden değişmeyen sınırlı bir öğrenen varsayan hümanist bir ontolojiyi paylaşmakla eleştirir ve bu enstrümantalist çerçevelerin YZ’nin bilişteki yapıcı rolünü ele alamayacağını savunur.
 - **Tümleştirme için bir çerçeve, güç için bir çerçeve değil.** [[reclaiming-epistemic-agency-co-agency-2026|Poudyal (2026)]], SAMR’yi TPACK ve diğer tümleştirme çerçeveleriyle birlikte değerlendirir ve bunların hiçbirinin eşit güç, veri mülkiyeti veya hesap verebilirliği ele almadığını bulur; alternatif bir ekolojik ortak-etkililik çerçevesini gerekçelendirir.
-- **Öğrenci kullanımı da SAMR’ye eşlenir ve geri bildirim her düzeyi kapsar.** Bir [[physics-education|fizik]] ünitesinde 31–36 öğrencinin üretici YZ beyanlarını kodlamak, öğrenmeyi yerine koyma–güçlendirmede, biçimlendirmeyi yerine koymada ve görev yapmayı değiştirme–yeniden tanımlamada yerleştirdi; geri bildirim ise — kontrol etme, açıklık getirme, doğrulama — dört düzeyin hepsinde görüldü ([[genai-use-changing-institutional-policy-physics-2026|Quince ve Faulconer (2026)]]).
+- **Öğrenci kullanımı da SAMR’ye eşlenir ve geri bildirim her düzeyi kapsar.** Bir [[physics-education|fizik]] ünitesinde 31–36 öğrencinin üretici YZ beyanlarını kodlamak, öğrenmeyi yerine koyma–güçlendirmede, biçimlendirmeyi yerine koymada ve görev yapmayı değiştirme–yeniden tanımlamada yerleştirdi; [[feedback|geri bildirim]] ise — kontrol etme, açıklık getirme, doğrulama — dört düzeyin hepsinde görüldü ([[genai-use-changing-institutional-policy-physics-2026|Quince ve Faulconer (2026)]]).
 
 - **Derinlik ve kapsayıcılık ayrı eksenlerdir.** [[jita-ai-mathematics-classrooms-inclusion-2026|Jita, Jita ve Omoniyi (2026)]], SAMR'yi 38 kaynak genelinde [[universal-design-for-learning|UDL]] ile eşleştirir ve Yeniden Tanımlama düzeyindeki görevlerin bile dili, cihazı veya bağlantısı tasarıma uymayan öğrencileri dışlayabileceğini savunur.
 
@@ -71,7 +74,7 @@ SAMR sıkça [[icap-framework|ICAP çerçevesi]] ile eşlenir, çünkü ikisi uy
 - **[[tpack|TPACK]]**, bir öğretmenin teknolojiyi etkin biçimde tümleştirmek için ihtiyaç duyduğu *bilgiyi* betimler — teknolojik, pedagojik ve içerik bilgisinin etkileşimi, YZ çağında YZ-TPACK/üretici YZ-TPACK’a genişletilmiş hâli.
 - **SAMR**, bir teknolojinin bir öğrenme görevini *ne kadar derinden* dönüştürdüğünü sınıflandırır, geliştirmeden yeniden tanımlamaya.
 
-SAMR, planlama ve değerlendirmede kullanılan bir tümleştirme derinliği merceği olarak en iyi anlaşılır; benimseme teorisini (yayılmayı açıklar) ve TPACK’ı (öğretmen yeteneğini açıklar) tümler. YZ çağında, en verimli biçimde, üretici YZ’nin mevcut görevleri geliştirmek için mi yoksa gerçekten yeni olanları mümkün kılmak için mi uygulandığını sormak için kullanılır — değerlendirme ve müfredat araştırması boyunca işleyen bir ayrım.
+SAMR, planlama ve değerlendirmede kullanılan bir tümleştirme derinliği merceği olarak en iyi anlaşılır; benimseme teorisini (yayılmayı açıklar) ve TPACK’ı (öğretmen yeteneğini açıklar) tümler. YZ çağında, en verimli biçimde, üretici YZ’nin mevcut görevleri geliştirmek için mi yoksa gerçekten yeni olanları mümkün kılmak için mi uygulandığını sormak için kullanılır — [[assessment|değerlendirme]] ve müfredat araştırması boyunca işleyen bir ayrım.
 
 ## Uygulama için çıkarımlar
 

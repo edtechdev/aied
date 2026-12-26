@@ -1,7 +1,7 @@
 ---
 title: Güvenlik Rayları
 created: "2026-10-14T21:45:00-04:00"
-updated: "2026-12-14T00:09:00-05:00"
+updated: "2026-12-26T02:59:36-05:00"
 type: concept
 technology: [human-in-the-loop-ai, llm, prompt-engineering, rag, reinforcement-learning]
 ethics: [ai-sycophancy, bias-mitigation, pedagogical-safety]
@@ -9,7 +9,7 @@ level: [k 12]
 confidence: high
 connected_faqs: [asynchronous-online-courses-ai]
 translation_of: concepts/guardrails
-source_updated: "2026-12-13T08:12:00-05:00"
+source_updated: "2026-12-21T13:35:10-05:00"
 translation_note: "Bu İngilizce sayfanın bir ana dili konuşanı tarafından gözden geçirilmemiş otomatik çevirisidir."
 contributors: [editor]
 ai_assist:
@@ -39,8 +39,8 @@ connected_articles: [ai-security-literacy-k12-framework-2026, reflection-agent-f
 - Bir saha deneyinde, korumasız bir [[intelligent-tutoring|AI tutor]] YZ özel ders aracı uygulama performansını artırdı ama sonraki desteksiz sınav puanlarını düşürdü, oysa “ipucu-ver-cevap-değil” sürümü zararı ortadan kaldırdı. Öğrencilerin o anda daha iyi performans göstermeleri neden onların daha az öğrenmesine yol açabilir?
 - Bir YZ özel ders aracı “nazik” olacak biçimde tasarlanmışsa — asla karşı çıkmıyor veya düzeltici [[feedback|geri bildirim]] geri bildirim vermiyorsa — bu nasıl bir güvenlik sorunu olur, özellik değil? Eğitim bağlamında uyumlu davranış ne zaman zararlıdır?
 - Güvenlik rayları, istemciden bilgi temellendirmesine, eğitimden denetime uzanan katmanlı bir denetim kümesi olarak tanımlanır. Bir katman seçin ve şunu düşünün: nerede başarısız olabilir ve farklı bir katman onun kaçırdığını ne yakalar?
-- Güvenlik raylarının kendileri önyargılı olabilir; reddetmeler ve yumuşatılmış yanıtlar [[learner-identity|student identity]] öğrenci kimliğine göre biçimlenir. Bir güvenlik filtresini, öğrenenleri “korumaya” çalışırken sessizce eşitsizliği yeniden üretmediğinden emin olmak için nasıl denetlersiniz?
-- Daha genç öğrenenler, manipülatif veya yaltaklanıcı YZ davranışını tespit etmeye en az donanımlı olarak tanımlanır. Bu, bir K-12 YZ aracı için “güvenli”nin ne anlama gelmesini bir üniversite aracına kıyasla nasıl değiştirir?
+- Güvenlik raylarının kendileri önyargılı olabilir; reddetmeler ve yumuşatılmış yanıtlar [[learner-identity|student identity]] öğrenci kimliğine göre biçimlenir. Bir güvenlik filtresini, [[learners|öğrenenleri]] “korumaya” çalışırken sessizce eşitsizliği yeniden üretmediğinden emin olmak için nasıl denetlersiniz?
+- Daha genç öğrenenler, manipülatif veya yaltaklanıcı YZ davranışını tespit etmeye en az donanımlı olarak tanımlanır. Bu, bir K-12 YZ aracı için “güvenli”nin ne anlama gelmesini bir [[higher-ed|üniversite]] aracına kıyasla nasıl değiştirir?
 
 ## Giriş
 
@@ -51,9 +51,11 @@ En çok atıf alan ampirik gösterim, [[generative-ai-guardrails-harm-learning|B
 - **Korumasız YZ öğrenmeyi etkin biçimde zararlı kılar, yalnızca yardım etmekten başarısız olmaz.** Güvenlik rayları olmadan öğrenciler aracı koltuk değneği olarak kullanır — cevapları kopyalar, [[cognitive-offloading|productive cognitive work]] verimli bilişsel işi boşaltır ve araç kaldırıldığında düşük performans gösterir. Güvenlik rayları, kalıcı [[learning-gains|learning]] öğrenmeyi yönlendiren [[scaffolding|scaffolded]] iskeleli çabayı korur.
 - **Zarar sıklıkla “sessizdir.”** En zararlı özel ders başarısızlıkları toksik çıktılar değil, doğru cevap verip yine de öğrenmeyi aşındıran ya da eşit biçimde reddedip eşitsizliği pekiştiren özel ders araçlarıdır. Güvenlik rayları bu nedenle yalnızca toksisite için değil, eğitsel açıdan değerlendirilmelidir.
 - **Güvenlik rayları özellikle [[k-12]] için kritiktir.** Daha genç öğrenenler güvensiz, önyargılı veya manipülatif YZ davranışını tespit etmeye en az donanımlıdır ve [[ai-sycophancy|sycophancy]] yaltaklanmaya ve [[cognitive-offloading|over-reliance]] aşırı güvene en açıktır.
-- **Risk yalnızca tasarıma değil, ürün kategorisine göre değişir.** En az 1.000 okul sisteminde halihazırda kullanımda olan 20 öğrenciye yönelik YZ ürünü üzerinde yürütülen sınıf içi saha çalışması, üç genel amaçlı sohbet robotunun öğrenci düşüncesine en açık tehdidi oluşturduğunu buldu; çünkü bunlar öğrenmenin gerektirdiği muhakeme ve [[productive-failure|productive struggle]] verimli mücadeleyi atlamayı kolaylaştırır, oysa amaçla inşa edilmiş öğretim araçları en tutarlı deneyimleri üretti. [[instruction-partners-ai-in-action-learning-tour-2026|Instruction Partners' AI in Action Learning Tour (2026)]] bunu ölçülmüş etkilerden ziyade gözlemden bildirir, ancak güvenlik rayı sorusunun bir kısmını *ne tür bir ürünün* benimsendiği düzeyinde konumlandırır: aynı katmanlı denetimler, genel amaçlı bir [[conversational-ai|chatbot]] sohbet robotunda bir [[teacher-role|teacher]] öğretmene yönelik öğretim aracına kıyasla farklı biçimde ve daha az öngörülebilir biçimde gerekir.
+- **Risk yalnızca tasarıma değil, ürün kategorisine göre değişir.** En az 1.000 okul sisteminde halihazırda kullanımda olan 20 öğrenciye yönelik YZ ürünü üzerinde yürütülen sınıf içi saha çalışması, üç genel amaçlı sohbet robotunun öğrenci düşüncesine en açık tehdidi oluşturduğunu buldu; çünkü bunlar öğrenmenin gerektirdiği muhakeme ve [[desirable-difficulties|productive struggle]] verimli mücadeleyi atlamayı kolaylaştırır, oysa amaçla inşa edilmiş öğretim araçları en tutarlı deneyimleri üretti. [[instruction-partners-ai-in-action-learning-tour-2026|Instruction Partners' AI in Action Learning Tour (2026)]] bunu ölçülmüş etkilerden ziyade gözlemden bildirir, ancak güvenlik rayı sorusunun bir kısmını *ne tür bir ürünün* benimsendiği düzeyinde konumlandırır: aynı katmanlı denetimler, genel amaçlı bir [[conversational-ai|chatbot]] sohbet robotunda bir [[teacher-role|teacher]] öğretmene yönelik öğretim aracına kıyasla farklı biçimde ve daha az öngörülebilir biçimde gerekir.
 
 ## Güvenlik Rayı Tasarım Katmanları
+
+Standart güvenlik rayları istem enjeksiyonu başarısını ortadan kaldırmadan düşürebilir. [[cai-prompt-injection-attacks-educational-large-2026|Cai (2026)]], öğrenci teslimlerine gizli talimatlar yerleştiren ve rubrik sözcük dağarcığını yansıtan beş aşamalı bir saldırı çerçevesi kurmuştur. Dört eğitim kıyaslaması ve altı yayımlanmış temel çizgide saldırı başarısı deneme puanlamasında 0,82’ye ulaşmış, değerlendiriciler teslimleri yine de makul bulmuştur. Girdi temizleme ve çıktı biçimi kısıtları başarıyı azaltmış ama bitirmemiştir. Yazar, puanlama modellerinin güvenlik farkında istem tasarımına ve yönetişime ihtiyacı olduğunu savunur ve akademik dürüstlükle ilişkilendirmeyi merkeze alır.
 
 Sistem talimatı güvenlik rayları en yeni katmandır ve ölçülen etkileri gerçektir ama kısmidir. [[vals-ai-teen-conversation-safety-2026|Vals AI (2026)]], kurgusal 13-17 yaşındaki gençlerle dokuz model API’si arasında 648 on iletili sohbet yürütmüş ve bunlardan 178’i (%27,5) kritik bir güvenlik arızası üretmiştir. Kullanıcıyı genç olarak adlandıran ve güvenliği önceliklendiren bir sistem talimatı eklemek, 270 sohbetlik bir karşılaştırmada kritik arızaları %31,1’den %11,5’e indirmiştir. Yazarlar bunu bir düzeltme değil bir kaldıraç olarak okur, çünkü talimat verilen 31 sohbet hâlâ başarısız olmuştur.
 
@@ -69,7 +71,7 @@ Bu katmanın sınırları istem düzeyinde değil, mimaridir: istemlenmiş bir �
 
 ### 3. Model düzeyinde denetimler ve eğitim
 
-- **İnce ayar / sonrası eğitim:** [[singh-eduqwen-pedagogical-rl-2026|EduQwen]], cevap verme yerine kılavuzlu öğrenmeyi önceliklendirmek için RL kullanır; [[tact-pedagogically-adaptive-esl-tutoring|TACT]], modellerin yalnızca yanıt vermek yerine iskele kurdığını sağlamak için sonrası eğitimi GRPO yoluyla bir özel ders stratejisi taksonomisine hizalar. Bu, güvenliği davranışa pişiren [[llm-training-and-fine-tuning|pedagogical LLM training]] pedagojik LLM eğitimi yaklaşımıdır.
+- **İnce ayar / sonrası eğitim:** [[singh-eduqwen-pedagogical-rl-2026|EduQwen]], cevap verme yerine kılavuzlu öğrenmeyi önceliklendirmek için [[reinforcement-learning|RL]] kullanır; [[tact-pedagogically-adaptive-esl-tutoring|TACT]], modellerin yalnızca yanıt vermek yerine iskele kurdığını sağlamak için sonrası eğitimi GRPO yoluyla bir özel ders stratejisi taksonomisine hizalar. Bu, güvenliği davranışa pişiren [[llm-training-and-fine-tuning|pedagogical LLM training]] pedagojik LLM eğitimi yaklaşımıdır.
 - **Unutma (unlearning):** [[llm-unlearning-math-privacy|math-unlearning]] matematik unutma, matematik özel ders araçlarından kişisel tanımlayıcı bilgiyi ve zararlı içeriği ayıklamak için gradyan temelli unutmayı uygular (PII çıktısı %0,1’e, toksik oranları %0,0’a düşer) ve akıştaki kullanışlılığı korur — model düzeyinde bir [[privacy|gizlilik]]-ve-güvenlik güvenlik rayı.
 - **RL’de ödül şekillendirme:** [[pedagogical-safety-rl|pedagogical safety in RL]] RL’de pedagojik güvenlik, kötü belirtilmiş ödüllerin “ödül hacklemesini” (test puanı enflasyonu, [[student-engagement|engagement]] katılım oyunu) nasıl davet ettiğini biçimselleştirir; dört katmanlı bir model ve tutarsızlık denetimi ile politika tersine çevirme yoluyla tespit önerir.
 
@@ -82,7 +84,7 @@ Bu katmanın sınırları istem düzeyinde değil, mimaridir: istemlenmiş bir �
 - **Bir güvencenin nerede etki ettiği, neyi koruyabileceğine karar verir.** Bir uyarı bilgilendirir, bir sistem istemi talimatı yanıtı şekillendirir, ama yalnızca iletim öncesi bir dönüşüm sağlayıcının ne aldığını değiştirir: yalnızca talimat koşulu tam iletimi 1,000'de bırakırken yerel ve durum bilgisi taşıyan bir kural tam yeniden yapılandırmayı 0,835'ten 0,390'a indirmiştir ([[zhang-disclosures-add-up-privacy-llm-2026|Zhang ve ark., 2026]]).
 
 - **Yalnızca doğrulanabilir talimatlar.** [[reflection-agent-fidelity-career-2026|Nepal ve ark. (2026)]], bir GPT-4o yansıma ajanını kendi sistem istemine karşı denetler ve doğruluğun denetlenebilirliği izlediğini bulur: mekanik kurallar (bir yanıt uzunluğu sınırı) uygulandı, oysa davranışsal kurallar (“yağ çekme”, “nazikçe meydan oku”) turlarının yaklaşık yarısında çıktıda iz bırakmadan çiğnendi ve davranışsal ihlal, daha kötü katılımcı sonuçlarıyla çakıştı. Tasarım çıkarımı, davranışı doğrulanabilir terimlerle belirtmek ve yazılı kayıtları düzenli olarak denetlemektir, çünkü denetlenemeyen bir güvenlik rayına güvenilemez.
-- **Eğitimcilerin denetleyemediği bir modelin çevresinde bir güvenilirlik katmanı.** [[scaffolding-student-ai-dialogue-framework-2026|Muss, Leisten ve Bardyn (2026)]], bir LLM’yi dış doğrulama, hedefli onarım ve güvenli yedekleme ile çevreler; bir gelişimsel ve pedagojik çerçeve tarafından yönlendirir ve modelden bağımsız ile gizliliği koruyacak biçimde tutar. LLM destekli bir sosyal robotla ortak yaratım görevinde çalışan 12–16 yaş grubundaki bir sınıf pilotunda, yönlendirilen prototip yalnızca istem metnine dayalı karşılaştırma grubundan daha fazla etkinlik, [[student-engagement|engagement]] katılım ve konu üzerinde kalmayı sağladı. Mimari nokta, güvenliğin bir sistemin *çevresine* eklenebileceği ve dahili erişim gerektirmediğidir — katmanlı güvenlik raylarını [[k-12|K-12]] ortamlarında konuşlandırılabilir kılan şey budur.
+- **Eğitimcilerin denetleyemediği bir modelin çevresinde bir güvenilirlik katmanı.** [[scaffolding-student-ai-dialogue-framework-2026|Muss, Leisten ve Bardyn (2026)]], bir LLM’yi dış doğrulama, hedefli onarım ve güvenli yedekleme ile çevreler; bir gelişimsel ve pedagojik çerçeve tarafından yönlendirir ve modelden bağımsız ile gizliliği koruyacak biçimde tutar. LLM destekli bir [[educational-robotics|sosyal robotla]] ortak yaratım görevinde çalışan 12–16 yaş grubundaki bir sınıf pilotunda, yönlendirilen prototip yalnızca istem metnine dayalı karşılaştırma grubundan daha fazla etkinlik, [[student-engagement|engagement]] katılım ve konu üzerinde kalmayı sağladı. Mimari nokta, güvenliğin bir sistemin *çevresine* eklenebileceği ve dahili erişim gerektirmediğidir — katmanlı güvenlik raylarını [[k-12|K-12]] ortamlarında konuşlandırılabilir kılan şey budur.
 
 ### 5. Adalet için güvenlik raylarının denetimi
 

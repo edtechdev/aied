@@ -1,7 +1,7 @@
 ---
 title: "Sürdürülebilirlik"
 created: "2026-10-14T22:15:00-04:00"
-updated: "2026-12-12T17:15:00-05:00"
+updated: "2026-12-26T02:59:36-05:00"
 type: concept
 foundations: [ai-education]
 technology: [generative-ai]
@@ -11,7 +11,7 @@ level: [higher ed, k 12]
 confidence: high
 institutions: [educational-policy-ai, governance]
 translation_of: concepts/sustainability
-source_updated: "2026-12-04T12:16:56-05:00"
+source_updated: "2026-12-21T18:30:43-05:00"
 translation_note: "Bu İngilizce sayfanın bir ana dili konuşanı tarafından gözden geçirilmemiş otomatik çevirisidir."
 contributors: [editor]
 ai_assist:
@@ -39,14 +39,16 @@ connected_articles: [lim-ai-wearables-environmental-empathy-2024, gillette-partn
 - Alan iki yolu ayır eder: 'sürdürülebilirlik için YZ' ve 'sürdürülebilir YZ'. Bir YZ aracının bir hedefi ilerletirken diğerini baltalayabileceği bir yolu düşünebiliyor musunuz?
 - [[llm|Büyük dil modellerini]] eğitmek ve çalıştırmak gerçek bir karbon ve su ayak izi taşır. Bir kurum, sürdürülebilirliği bir değer olarak teşvik ederken enerji yoğun YZ dağıtırsa, hangi gerginlikler ortaya çıkar — ve kimler bunları tartmalıdır?
 - Okumaya başlamadan önce, 'sürdürülebilir eğitim'i nasıl tanımlarsınız? Buna, eğitimi sürdürülebilirlik için bir araç olarak kullanmaktan ayrı, değer temelli ve insan merkezli bir proje olarak yaklaşılır — bunlar nasıl farklıdır?
-- Eğitimden öğrenenlerin 'sürdürülebilirlik bilinci' inşa etmesi bekleniyorsa, YZ bunun içinde hangi rolı oynayabilir — ve müfredattaki YZ bütünleşmesi, kendi ayak izi sessizce dersi çelişirken sürdürülebilirliği öğretebilir mi?
+- Eğitimden [[learners|öğrenenlerin]] 'sürdürülebilirlik bilinci' inşa etmesi bekleniyorsa, YZ bunun içinde hangi rolı oynayabilir — ve müfredattaki YZ bütünleşmesi, kendi ayak izi sessizce dersi çelişirken sürdürülebilirliği öğretebilir mi?
 - Bir eğitim kurumunun YZ kullanımında gerçekten sürdürülebilir olması ne anlama gelir ve hangi kararlarını (satın alma, dağıtım, öğretim) en önemli buluyorsunuz?
 
 ## Giriş
 
 AIED'de sürdürülebilirlik üç örtüşen çerçevelemeyi kapsar: **sürdürülebilir eğitim** (değer temelli, insan merkezli bir eğitim projesi), **eğitimde sürdürülebilirlik** (eğitimi sürdürülebilirlik için bir araç olarak kullanmak) ve **sürdürülebilir kalkınma eğitimi** (SKE, küresel politika gündemi, özellikle [[k-12|Sürdürülebilir Kalkınma Hedefi 4]]). YZ bunların her biriyle farklı biçimde kesişir — ve alan iki çekirdek yolu ayır eder: **sürdürülebilirlik için YZ** (sürdürülebilirlik sonuçlarına ulaşmak için bir araç olarak YZ) ve **sürdürülebilir YZ** (YZ'nin kendi çevresel ve etik ayak izini azaltmak).
 
-Çevresel yolun belgelenmiş bir boşluğu vardır: [[gillette-partnership-ethics-genai-higher-education-2026|Gillette ve ark. (2026)]], [[generative-ai|üretken YZ]]'nin çevresel sonuçlarının çalışma sahasındaki üniversitenin politika belgelerinde ele alınmadığını bildirmekte ve bunları dışarıda bırakan kurumsal rehberliğin öğretmenlerin ve öğrencilerin taşıdığı kaygıları ele almadığını savunmaktadır.
+Çevresel yolun belgelenmiş bir boşluğu vardır: [[gillette-partnership-ethics-genai-higher-education-2026|Gillette ve ark. (2026)]], [[generative-ai|üretken YZ]]'nin çevresel sonuçlarının çalışma sahasındaki üniversitenin [[educational-policy-ai|politika belgelerinde]] ele alınmadığını bildirmekte ve bunları dışarıda bırakan kurumsal rehberliğin öğretmenlerin ve öğrencilerin taşıdığı kaygıları ele almadığını savunmaktadır.
+
+De Koning ve Nederhand (2026), üretken YZ'nin çevresel etkisinin yükseköğretim politikasında büyük ölçüde eksik olduğunu ve kullanıcı davranışının — istem verip vermeme ve ne sıklıkta istem vereceğini seçmenin — donanım ve yazılımdaki verimlilik iyileştirmelerinin yanında yetersiz kullanılan bir kaldıraç olduğunu savunur ([[de-koning-greening-genai-higher-education-2026|De Koning ve Nederhand, 2026]]).
 
 ## İki parçalı taksonomi
 
@@ -63,9 +65,11 @@ Büyüyen bir çalışma kümesi, YZ'yı [[environmental-education|sürdürüleb
 - **Yeşil ve sürdürülebilir eğitimde YZ.** [[talebzadeh-ai-green-education-2026|Talebzadeh (2026)]], Sürdürülebilir Kalkınma Pedagojisi kısıtları altında YZ destekli [[learning-design|öğretim tasarımı]]nın öğretmen iş akışlarını ve [[pedagogy|pedagojik]] tasarımı iyileştirdiğini buldu. [[riandi-teacher-ai-green-energy-education-2026|Riandi ve ark. (2026)]], öğretmenlerin fen/yeşil enerji alanında YZ'nin pratik kullanımının ve SKE ile uyumlu materyaller geliştirmeye katılımının — soyut YZ bilgisi veya tutumlarından daha fazla — YZ'yi [[k-12|yeşil enerji eğitimine]] bütünleştirme kapasitelerini öngördüğünü buldu.
 - **Değer temelli bir proje olarak sürdürülebilirlik.** [[alsuhaymi-sustainable-education-ai-digitalization-2026|Alsuhami & Atallah (2026)]], YZ'nin sürdürülebilir eğitime katkısının koşullu ve yönetişim aracılı olduğunu savunur: yalnızca benimseme, teknolojileşme ve metalaşmadan ziyade açık eğitimsel değerlere ve insan merkezli amaçlara bağlandığında sürdürülebilirliği destekler. Bu, sürdürülebilirliği [[ethics|etik]] ve [[critical-pedagogy|eleştirel pedagoji]] ile bağlar.
 
-Duygusal yolun kanıtı, çerçevelemenin ima ettiğinden daha incedir. Küçük bir gösterimde, üretken dolguyla oluşturulmuş kirlenmiş manzara görüntüleri gerçek bir fotoğrafın yaklaşık iki katı elektrodermal uyarılma üretti; empati ve doğa koruma yönelimi ise ölçülmedi ([[lim-ai-wearables-environmental-empathy-2024|Lim ve ark., 2024]]).
+Duygusal yolun kanıtı, çerçevelemenin ima ettiğinden daha incedir. Küçük bir gösterimde, üretken dolguyla oluşturulmuş kirlenmiş manzara görüntüleri gerçek bir fotoğrafın yaklaşık iki katı elektrodermal uyarılma üretti; [[empathy|empati]] ve doğa koruma yönelimi ise ölçülmedi ([[lim-ai-wearables-environmental-empathy-2024|Lim ve ark., 2024]]).
 
 ## YZ'nin kendisini sürdürülebilir kılmak
+
+Dayanıklı YZ benimsemesi, çevresel verimlilikten çok sosyal koşullara bağlı olabilir. [[alqurni-sustainable-adoption-artificial-intelligence-metaverse-2026|Alqurni (2026)]], yükseköğretimde YZ ve Metaverse kullanımını çevresel, sosyal ve yönetişim kaygılarıyla birleştiren on yapı modelledi, Suudi Arabistan'daki üniversite öğrencilerini anketledi ve kısmi en küçük kareler kullandı. Kapsayıcı erişim ve öğretim üyesi hazırbulunuşluğu öğrenci kabulünü yükseltmiş, bu da sürdürülebilir benimsemeyle bağlantıları aracılamıştır; çevresel verimliliğin mütevazı bir doğrudan ilişkisi vardı, etik kullanımın ise hiç yoktu. Model kesitsel ve öz bildirimlidir, bu yüzden dayanıklılık gözlemlenmek yerine çıkarılmıştır.
 
 İkinci yol, eğitim ortamlarında YZ'nin kendi ayak iziyle ilgilidir:
 
@@ -75,6 +79,8 @@ Duygusal yolun kanıtı, çerçevelemenin ima ettiğinden daha incedir. Küçük
 
 ## Pedagojik bir hedef olarak sürdürülebilir öğrenme
 
+Oyunlaştırma ve YZ'nin sürdürülebilirlik eğitiminde yalnızca puanlara değil, bir amaç kuramına ihtiyacı vardır. [[pinzon-salazar-integrating-gamification-artificial-intelligence-sustainability-2026|Pinzón-Salazar ve ark. (2026)]], hanehalkı enerji uygulamalarından kurumsal simülasyonlara sentez yapan kavramsal bir analiz sunar ve oyunlaştırma, YZ ve sürdürülebilirliğin buluştuğu yerde eğitimi dönüştürücü çekirdek olarak gören bir çerçeve önerir. Ödüller yoluyla uyumu amaçlayan araçsal oyunlaştırmayı, eleştirel bilinç ve içsel bağlılığı amaçlayan dönüştürücü oyunlaştırmadan ayırırlar. Kanıt kısa, öz bildirimli ön-son tasarımlara dayanır ve örnek ders vakası betimleyicidir. Çerçeve sonuç verilerine karşı sınanmamıştır.
+
 İlgili bir dal, sürdürülebilirliği yalnızca çevresel veya kurumsal bir kaygı olarak değil, öğrenmenin kendisinin bir özelliği olarak çerçeveler. Bu yeniden çerçevelemenin belirli çıkarlara hizmet ettiğine dair daha geniş argüman, [[critiques-of-ai-in-education|Eğitimde YZ Eleştirileri]] başlığı altında toplanır. [[zhu-e3-hot-embodied-intelligence-sustainable-learning|Zhu ve ark. (2026)]], YZ destekli öğrenmenin bilişsel dış kaynak kullanımına ve özgün bağlamlardan kopuşuna risk oluşturduğunu savunur ve **sürdürülebilir öğrenme** için çerçeveler (E3-HOT) önerir — kısa devre yapılmak yerine kalıcı olan, aktarılan ve gerçek sorunlara bağlı kalan öğrenme [[cognitive-offloading|bilişsel yükü dışarı aktarma]] yerine. Bu, sürdürülebilirliği [[agency|öğrenen etkenliği]] ve [[critical-thinking|eleştirel düşünme]] ile bağlar.
 
 - **Bir kapı bekçiliği hesabı.** [[komodromos-generative-ai-pedagogical-sustainability-2026|Komodromos (2026)]], pedagojik sürdürülebilirliği; ekonomik, sosyal, çevresel ve kurumsal koşullar altında sürdürülebilir biçimde üretilen kalıcı öğrenme değeri olarak tanımlar ve ardından bu değeri, beş sütundan biri olmaktan ziyade telafi edilemez bir kapı haline getirir.
@@ -82,6 +88,18 @@ Duygusal yolun kanıtı, çerçevelemenin ima ettiğinden daha incedir. Küçük
 ## Diğer kavramlarla bağlantılar
 
 Eğitimde sürdürülebilirlik ve YZ, [[ethics|etik]], [[governance|YZ yönetişimi]], [[ai-education|eğitimde yapay zeka]] ve çevresel/enerji bilimlerinin kesişiminde yer alır. Kapasite inşası için [[teacher-education|öğretmen eğitimi]] ve [[teacher-role|öğretmenlik]]'den, pedagoji için [[learning-design|öğrenme tasarımı]]'dan yararlanır ve "sürdürülebilir öğrenme" merceği aracılığıyla bilgi tabanının [[cognitive-offloading|bilişsel yükü dışarı aktarma]] ve [[critical-thinking|eleştirel düşünme]] ele alışına bağlanır. Her iki yol da çapraz kesici olduğundan, sürdürülebilirlik [[higher-ed|yükseköğretim]], K-12 ve mesleki bağlamlarda boyunca görünen temel bir temadır.
+
+## Uygulama için Çıkarımlar
+
+Yöneticiler, YZ politikasında ve her satın alma talebinde karbon ve su rakamları isteyebilir; çünkü bunları atlayan rehberlik, öğrencilerin ve personelin zaten gördüğü bir gerilimi ele almadan bırakır.
+
+Öğretmen eğitimcileri, YZ kavramları etrafında değil, YZ ile bir sürdürülebilirlik öğretim kaynağı üretmek etrafında bir atölye kurabilir. Öğretmenlerin teknolojiyi kavrayışı, yeşil enerji öğretimi için uyumlu materyaller üretmeye pratik katılımlarından daha az önemliydi.
+
+Öğretim üyesi geliştiricileri, her YZ destekli müfredat tasarımına bir tarama adımı ekleyebilir; üretilen görevlerin sürdürülebilirlik düşüncesini genişletip genişletmediğini ya da ders kitabının olağan örneklerini geri dönüştürüp dönüştürmediğini denetleyebilir. Bir model, bir gözden geçiren müdahale etmedikçe kaynak materyalinin önceliklerini miras alır.
+
+Eğitmenler, sınıflara kampüs ya da sistem sorunu üzerinde YZ kullanan ve öğrencilerden çıktısını gerçek kısıtlara karşı denetlemelerini isteyen bir görev verebilir; böylece araç dersin kendisi olmak yerine sürdürülebilirlik içeriğine hizmet eder.
+
+Yöneticiler, rutin asistanlar için sıradan makinelerde açık lisanslı materyalle yerel bir dağıtım seçebilir. Aynı düzenleme enerjiyi ve harcamayı birlikte düşürür ve öğrenci verilerini sahada tutar.
 
 ## Yaygın yanlış anlamalar
 

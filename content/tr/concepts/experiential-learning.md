@@ -1,13 +1,13 @@
 ---
 title: Deneyimsel Öğrenme
 created: "2026-10-14T22:15:00-04:00"
-updated: "2026-12-12T17:28:00-05:00"
+updated: "2026-12-26T02:59:36-05:00"
 type: concept
 pedagogy: [active-learning, embodied-learning, experiential-learning, project-based-learning]
 level: [higher ed]
 confidence: high
 translation_of: concepts/experiential-learning
-source_updated: "2026-12-04T12:18:03-05:00"
+source_updated: "2026-12-21T16:42:32-05:00"
 translation_note: "Bu İngilizce sayfanın bir ana dili konuşanı tarafından gözden geçirilmemiş otomatik çevirisidir."
 contributors: [editor]
 ai_assist:
@@ -29,7 +29,7 @@ connected_articles: [zwolinski-teaching-empathy-real-virtual-ai-2026, genai-coun
 
 *Bu İngilizce sayfanın bir ana dili konuşanı tarafından gözden geçirilmemiş otomatik çevirisidir.*
 
-> **Deneyimsel öğrenme** — otantik veya uygulamalı bağlamlarda doğrudan deneyim, yansıtma ve bilginin uygulanması yoluyla öğrenme (“yaparak öğrenme”). Kolb’un deneyimsel öğrenme döngüsünden (somut deneyim, yansıtıcı gözlem, soyut kavramsallaştırma, etkin deney) yararlanan deneyimsel yaklaşımlar, öğrenenlerin hareket ettiğinde, sonuçları gözlemlediğinde ve yansıttığında en derin biçimde öğrendiğini vurgular. [[ai-education|AI education]] deneyimsel öğrenme; uygulamalı laboratuvarları, proje temelli çalışmaları, [[educational-robotics|robotics]]i, [[simulation|simulations]] ve gerçek dünya [[problem-solving|problem solving]]nü içerir.
+> **Deneyimsel öğrenme** — otantik veya uygulamalı bağlamlarda doğrudan deneyim, [[reflection|yansıtma]] ve bilginin uygulanması yoluyla öğrenme (“yaparak öğrenme”). Kolb’un deneyimsel öğrenme döngüsünden (somut deneyim, yansıtıcı gözlem, soyut kavramsallaştırma, etkin deney) yararlanan deneyimsel yaklaşımlar, [[learners|öğrenenlerin]] hareket ettiğinde, sonuçları gözlemlediğinde ve yansıttığında en derin biçimde öğrendiğini vurgular. [[ai-education|AI education]] deneyimsel öğrenme; uygulamalı laboratuvarları, proje temelli çalışmaları, [[educational-robotics|robotics]]i, [[simulation|simulations]] ve gerçek dünya [[problem-solving|problem solving]]nü içerir.
 
 ## Dikkate Alınması Gereken Sorular
 
@@ -42,7 +42,11 @@ connected_articles: [zwolinski-teaching-empathy-real-virtual-ai-2026, genai-coun
 
 Deneyimsel öğrenme [[active-learning|etkin öğrenme]], [[project-based-learning|proje temelli öğrenme]], [[embodied-learning|vüut bulmuş öğrenme]] ve [[simulation|simülasyon]] ile yakından ilişkilidir. Özellikle YZ, siber güvenlik ve robotik eğitimiyle ilgilidir; burada öğrenciler becerilerini yalnızca dersler yoluyla değil, uygulamalı bağlamlarda araç ve sistemlerle çalışarak geliştirir. Temel gerekçe, mesleki hazırlıkta kuram-uygulama boşluğunu kapatmaktır.
 
+[[mahfouz-experience-human-assessing-credentialing-lived-2026|Mahfouz ve ark. (2026)]], deneyimsel öğrenmeyi belgelendirmeye taşır: LivedX, sosyal-duygusal, istihdam edilebilirlik ve yaşam boyu öğrenme çerçevelerini birleştiren bir taksonomi kullanarak yaşanmış deneyim anlatılarını yetkinlik kanıtına dönüştürür; bir doğal dil işleme motoru pasajları kodlarla eşler ve eğitilmiş değerlendiriciler bir belge verilmeden önce her eşleşmeyi onaylar veya reddeder. Yaklaşık 3.000 öğrenen anlatısı üzerindeki doğrulamada, kalibrasyondan sonra değerlendiriciler arası uyum orta düzeyden güçlüye yükselmiş ve hiyerarşik sınıflandırıcı insan kodlamasıyla temel çizgilerden daha iyi hizalanmıştır; ancak yazarlar öğrenenler veya işverenlerle hiçbir kullanılabilirlik sınaması ve zayıf alt grup temsili bildirmez.
+
 ## Deneyimsel öğrenme araştırmalarda nasıl görünür
+
+YZ farkındalığı özgüveni izler, ancak pratik tutumları izler. [[yotov-education-learners-eyes-practical-experience-2026|Yotov ve ark. (2026)]], iki fakültede 138 teknoloji öğrencisiyle anket yapmış ve betimsel istatistikleri sinir ağlarıyla birleştirmiştir. Farkındalık özgüven ve kendi kendine çalışma kullanımıyla, pratik deneyim ise algılanan faydalarla ilişkiliydi. Yaklaşık üçte biri riskleri yüksek puanladı; başta dürüst olmayan değerlendirme kullanımı, azalan eleştirel düşünme ve veri güvenliği geliyordu. Yazarlar, YZ okuryazarlığının tek başına az şey değiştirdiğini ve rehberli uygulamalı pratiğin daha güçlü kaldıraç olduğunu savunur. Tek bir üniversitede kesitsel bir anket nedensellik iddiasını sınırlar.
 
 - **Aparatın kendisi amaç olmadığında sanal bir laboratuvar fiziksel olanı geçebilir.** Ohm yasası üzerine dokuzuncu sınıf öğrencileri, YZ destekli sanal laboratuvarda, YZ'siz aynı laboratuvarda ve fiziksel laboratuvarda 30 üzerinden 23.45, 20.51 ve 16.57 puan almıştır; her ikili karşılaştırma anlamlıdır ([[li-ahmad-ai-virtual-lab-flipped-physics-2026|Li ve Ahmad (2026)]]); yazarlar, aparatla uğraşmanın kendisinin amaç olduğu yerlerde fiziksel laboratuvarın dezavantajının azalabileceğini kabul etmektedir.
 
@@ -57,9 +61,9 @@ Deneyimsel öğrenme [[active-learning|etkin öğrenme]], [[project-based-learni
 
 ## YZ destekli bir müfredatta elle yapılan öğrenmenin iki biçimi
 
-YZ destekli [[design-education|tasarım eğitiminde]] elle yapılan öğrenmeye ilişkin hakemli 32 çalışmanın tematik derlemesi ([[hands-on-learning-necessity-age-of-ai-review-2026|Yu, Liu & Zhu, 2026]]), YZ’nin deneyimsel öğrenmeyi yeniden düzenlediğini, yerini almadığını savunmakta ve diğer kaynakların birleştirme eğiliminde olduğu bir ayrım yapar: bedensel eylemden, araçlardan ve materyallerden bağımlı olan *Bedensel Elle Yapılan* ile süregelen işletme, yargı ve YZ üretimi çıktıların düzeltilmesi yoluyla gelişen *Bilişsel Elle Yapılan*. Her ikisi de aynı eylem–geri bildirim–yansıtma–iyileştirme döngüsünü işletir, ancak geri bildirimi farklı kaynaklardan alır — birinci durumda gerçek dünya materyal direnci, ikincisinde dil ve görsel sonuçlar — bu nedenle eşdeğer veya birbirinin yerine kullanılabilir olarak ele alınmamalıdırlar. Derlemenin uyarısı şudur: üretim verimliliği keşif aşamasını sıkıştırabilir; dâhil edilen bazı çalışmalar azalmış keşif taslağı ve kademeli deneme-yanılma bildirmektedir, böylece YZ’nin mümkün kıldığı daha fazla yineleme, daha büyük yinelemeli derinlik anlamına gelmeyebilir ve öğrenciler, elle yapılan işi eğitici kılan başarısızlık ve materyal kısıtı karşılaşmalarını kaçırabilir. Bununla tutarlı biçimde, incelenen çalışmalarda yalnızca [[prompt-engineering|prompting]] [[creativity|yaratıcılık]] yükseltmemiş, çok adımlı işlemler (üret, değiştir, seç) ise yükseltmiştir — bu, öğrenmeyi yine üretimde değil, öğrenenin yargısında konumlandırmaktadır.
+YZ destekli [[design-education|tasarım eğitiminde]] elle yapılan öğrenmeye ilişkin hakemli 32 çalışmanın tematik derlemesi ([[hands-on-learning-necessity-age-of-ai-review-2026|Yu, Liu & Zhu, 2026]]), YZ’nin deneyimsel öğrenmeyi yeniden düzenlediğini, yerini almadığını savunmakta ve diğer kaynakların birleştirme eğiliminde olduğu bir ayrım yapar: bedensel eylemden, araçlardan ve materyallerden bağımlı olan *Bedensel Elle Yapılan* ile süregelen işletme, yargı ve YZ üretimi çıktıların düzeltilmesi yoluyla gelişen *Bilişsel Elle Yapılan*. Her ikisi de aynı eylem–[[feedback|geri bildirim]]–yansıtma–iyileştirme döngüsünü işletir, ancak geri bildirimi farklı kaynaklardan alır — birinci durumda gerçek dünya materyal direnci, ikincisinde dil ve görsel sonuçlar — bu nedenle eşdeğer veya birbirinin yerine kullanılabilir olarak ele alınmamalıdırlar. Derlemenin uyarısı şudur: üretim verimliliği keşif aşamasını sıkıştırabilir; dâhil edilen bazı çalışmalar azalmış keşif taslağı ve kademeli deneme-yanılma bildirmektedir, böylece YZ’nin mümkün kıldığı daha fazla yineleme, daha büyük yinelemeli derinlik anlamına gelmeyebilir ve öğrenciler, elle yapılan işi eğitici kılan başarısızlık ve materyal kısıtı karşılaşmalarını kaçırabilir. Bununla tutarlı biçimde, incelenen çalışmalarda yalnızca [[prompt-engineering|prompting]] [[creativity|yaratıcılık]] yükseltmemiş, çok adımlı işlemler (üret, değiştir, seç) ise yükseltmiştir — bu, öğrenmeyi yine üretimde değil, öğrenenin yargısında konumlandırmaktadır.
 
-Sıralama, yapı empati olduğunda da geçerlidir: yüksek lisans öğrencilerine empatiyi öğretmenin üç yolunda, tekerlekli sandalye ve yaşlanma kostümleriyle gerçek rol yapma en büyük ön test–son test kazanımını üretmiş, sanal gerçeklik onu izlemiş ve yalnızca diyaloga dayanan bir ChatGPT kişiliği alıştırması son sırada kalmıştır ([[zwolinski-teaching-empathy-real-virtual-ai-2026|Zwoliński ve ark. (2026)]]). Maruz kalma süresi de aynı sırayla düşmüştür; yazarlar bunun karşılaştırmayı karıştırıcı etkenlere açık bıraktığını kabul etmektedir.
+Sıralama, yapı [[empathy|empati]] olduğunda da geçerlidir: yüksek lisans öğrencilerine empatiyi öğretmenin üç yolunda, tekerlekli sandalye ve yaşlanma kostümleriyle gerçek rol yapma en büyük ön test–son test kazanımını üretmiş, sanal gerçeklik onu izlemiş ve yalnızca diyaloga dayanan bir ChatGPT kişiliği alıştırması son sırada kalmıştır ([[zwolinski-teaching-empathy-real-virtual-ai-2026|Zwoliński ve ark. (2026)]]). Maruz kalma süresi de aynı sırayla düşmüştür; yazarlar bunun karşılaştırmayı karıştırıcı etkenlere açık bıraktığını kabul etmektedir.
 
 Deneyimsel öğrenme [[active-learning|etkin öğrenme]], [[project-based-learning|proje temelli öğrenme]], [[embodied-learning|vüut bulmuş öğrenme]], [[simulation|simülasyon]], [[educational-robotics|eğitimde robotlar]] ve [[higher-ed|yükseköğretim]] mesleki hazırlığıyla bağlantılıdır.
 
@@ -72,7 +76,7 @@ Deneyimsel öğrenme [[active-learning|etkin öğrenme]], [[project-based-learni
 **Öğretim elemanları için**
 
 - Etkinliği değil döngüyü yapılandırın: yapma, ardından yansıtma, ardından kavramsallaştırma, ardından yeni bir durumda sınama. Yapmadan sonra duran bir oturum öğrenme değil aşinalık üretmiştir.
-- Pratik bileşeni kavram soyut olduğunda ekleyin, pratik dersin tamamı hâline geldiğinde ise çıkarın. Elle yapma, zamanda maliyeti ve aktarımda faydası olan bir araçtır ve bu oran bir tasarım kararıdır.
+- Pratik bileşeni kavram soyut olduğunda ekleyin, pratik dersin tamamı hâline geldiğinde ise çıkarın. Elle yapma, zamanda maliyeti ve [[transfer-of-learning|aktarımda]] faydası olan bir araçtır ve bu oran bir tasarım kararıdır.
 - YZ'yi, öğrenenin olan biteni anlamlandırdığı yansıtma aşamasına ayırın.
 
 **Geliştiriciler için**

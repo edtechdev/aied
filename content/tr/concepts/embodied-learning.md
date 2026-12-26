@@ -1,14 +1,14 @@
 ---
 title: Vüut Bulmuş Öğrenme
 created: "2026-10-14T22:00:00-04:00"
-updated: "2026-11-21T17:00:00-05:00"
+updated: "2026-12-26T02:59:36-05:00"
 type: concept
 foundations: [computational-thinking]
 pedagogy: [active-learning, embodied-learning, situated-learning]
 technology: [educational-robotics]
 confidence: high
 translation_of: concepts/embodied-learning
-source_updated: "2026-11-21T13:30:00-05:00"
+source_updated: "2026-12-21T16:31:16-05:00"
 translation_note: "Bu İngilizce sayfanın bir ana dili konuşanı tarafından gözden geçirilmemiş otomatik çevirisidir."
 contributors: [editor]
 ai_assist:
@@ -31,7 +31,7 @@ connected_articles: [fonteles-embodied-learning-human-in-the-loop-multimodal-202
 ## Dikkate Alınması Gereken Sorular
 
 - Öğrenmeyi çoğu zaman “kafanın içinde” gerçekleşen, bedenin ise beyni taşıyıp gezdiren bir şey olarak düşünürüz. Ya öğrenme gerçekten bedensel deneyime ve çevreyle etkileşime dayanıyorsa? Bedeninizi gerektirdiğini düşündüğünüz bir konuyu düşünün — o konu salt soyut biçimde öğrenilebilir miydi?
-- Vüut bulmuş yaklaşımlar, fiziksel ve elle tutulur bir ajanın öğrenenlerin soyut fikirleri somut sonuçlara bağlamasına yardımcı olduğunu iddia eder — örneğin bir programın robotu hareket ettirdiğini görmek gibi. Fiziksel bir şey yapmanın soyut bir kavramı sonunda “oturtmasını” ne zaman fark ettiniz?
+- Vüut bulmuş yaklaşımlar, fiziksel ve elle tutulur bir ajanın [[learners|öğrenenlerin]] soyut fikirleri somut sonuçlara bağlamasına yardımcı olduğunu iddia eder — örneğin bir programın robotu hareket ettirdiğini görmek gibi. Fiziksel bir şey yapmanın soyut bir kavramı sonunda “oturtmasını” ne zaman fark ettiniz?
 - Bazı [[research-methods-aied|araştırmacılar]], jesti anlamanın kanıtı olarak ele alır — kavramsal kavrayışı değerlendirmek için öğrencilerin konuşmalarına paralel olarak el hareketlerini izler. Bir öğrencinin elleri kavramı sözcüklerinden önce “biliyorsa”, bu, öğrenmeyi nasıl değerlendirmemiz gerektiği konusunda ne ima edebilir?
 - Ortaya çıkan bir eleştiri, soyut semboller üzerinde çalışan “bedensiz” YZ'ye meydan okumakta ve YZ'nin, öğrenenlerin düşüncesini dış kaynaklara devretmek yerine sürdürmek amacıyla vüut bulmuş zekânın etrafında tasarlanması gerektiğini savunmaktadır. Hiç bedeni olmamış bir YZ'nin vüut bulmuş öğrenmeyi tam olarak destekleyebileceğini düşünüyor musunuz?
 
@@ -41,6 +41,8 @@ Vüut bulmuş öğrenme, [[active-learning|etkin öğrenme]], [[experiential-lea
 
 ## Vüut bulmuş öğrenme araştırmada nasıl görünür
 
+Gerçek zamanlı hareket geri bildirimi, dans becerisini ve katılımı video temelli öğretimden daha çok geliştirebilir. [[xu-application-generative-university-dance-education-2026|Xu ve ark. (2026)]], Çin'deki bir devlet üniversitesinde birinci sınıf okul öncesi eğitimi bölümü öğrencilerini, hareket tanımayı gerçek zamanlı istemlere dönüştüren mobil bir sistem olan GEN Dance ile ya da geleneksel video temelli öğretimle pratik yapmaya rastgele atamıştır. GEN Dance grubu dans becerisi, katılım ve öğrenme motivasyonunda daha yüksek puan almıştır. Her iki koşul da ders, öğretim elemanı, materyaller ve değerlendirmeyi paylaşmıştır, ancak öğrenenler tek bir oturum tamamlamıştır ve örneklem tek bir kurumdan gelmiştir. Yazarlar yararı pratik sırasında yinelemeli düzeltmeye bağlar.
+
 - **Temellendirilmiş programlama:** [[roboblockly-conversational-block-robotics-ct-2026|RoboBlockly Studio]], [[cs-education|blok programlamayı]] vüut bulmuş robot uygulamasında temellendirerek yazma, çalıştırma, gözlemleme ve revize etme döngüsünü sıkı biçimde kurar; böylece öğrenenler kodlarının davranışa dönüştüğünü görür.
 - **Sosyal-robotik etkileşim:** [[storytelling-in-education|hikâye anlatımı]] için kullanılan [[educational-robotics|sosyal robotlar]] ([[motibo-digital-storytelling-robots-motivation-2026|MotiBo]], [[robobuddy-llm-social-robots-classroom-2025|RoboBuddy]]), rol oyunu ([[remind-robot-mediated-roleplay-antibullying-2026|REMind]]) ve işaret dili ([[pepper-robot-sign-language-lis-2025|Pepper]]), ilişkisel ve [[social-emotional-learning|duygusal]] öğrenmeyi destekleyen vüut bulmuş sosyal etkileşim sağlar.
 - **Vüut bulma özellikleri sonuçları yönlendiren şey değildir.** 11 RALL çalışmasını (N = 595, g = 0,83, I² = %84,4) kapsayan bir [[meta-analysis-systematic-review|meta analiz]], robot morfolojisinin, modalitenin, özerkliğin ve sosyal rolün ikinci dil öğrenimini yönlendirmediğini bulmuştur; grup temelli biçimler birebiri formatları geçmiş, böylece etkiyi taşıyan robotun gömülmesi değil konumu olmuştur ([[robot-assisted-language-learning-meta-analysis-2026|Wang ve ark. (2026)]]).
@@ -48,6 +50,9 @@ Vüut bulmuş öğrenme, [[active-learning|etkin öğrenme]], [[experiential-lea
 - **İnsan–robot etkileşimi:** [[educational-robotics|HRI]] araştırması ([[task-context-trust-educational-hri-2026|güven]], [[human-autonomy-agency-hri-review-2025|etki]]), fiziksel gömülmenin güveni, [[student-engagement|katılımı]] ve [[agency|özerkliği]] nasıl şekillendirdiğini inceler.
 - **Anlamanın kanıtı olarak jest:** [[multimodal-embodied-cognition-oral-explanations-2026|Morphew ve ark.]], bilgisayarlı görü jest izlemesini konuşmanın [[llm|büyük dil modelleri]] analiziyle bütünleştirerek, mühendislik öğrencilerinin istatistiğe ilişkin kavramsal anlayışının hem konuşma hem jest yoluyla ifade edildiğini göstermektedir. Yüksek güvenilirlikli açıklayıcı jestler belirli kavramlar (özellikle ortalama) çevresinde kümelenmekte ve sıkı jest–konuşma eşleşmesi, tutarlı kavramsal konuşmayı işaret ederken ayrışma, gelişmekte olan fikirleri işaret etmektedir — bu durum, vüut bulmuş eylemi yalnızca bir öğrenme mekanizması olarak değil, [[multimodal|çok kipli öğrenme analitiği]] yoluyla [[assessment-validity|değerlendirmede]] bir kanıt olarak konumlandırmaktadır.
 - **Yalnızca dille çalışan bir kolaylaştırıcı, sorgulamayı söylenebilene doğru çeker.** Bir yüksek lisans akışkanlar statiği laboratuvarında öğrenciler kaldırma kuvveti modelini önce elle kurdular; ardından Gemini temelli bir kolaylaştırıcı modeli yeni bir olguya uygulamak için katıldı. Üç ikili boyunca YZ, ISLE dizisini korudu, ancak “sadece söyle” baskısı altında kimsenin ölçmediği kütle değerleri üretti ve uzaktaki bir katılımcı fiziksel olarak doğru ama temiz ve bedensiz bir döngü tamamladı ([[embodied-inquiry-ai-facilitator-physics-2026|Tufino ve Damiani, 2026]]). Tasarım dersi ikame değil sıradır: modeli önce bedende kurun, sonra dil modelinin onu uygulamasına izin verin.
+
+- Veri setleri arası açıklanabilir bir model, devamı ve katılımı vücut bulmuş varlığın göstergeleri olarak ele alır ve her iki veri setinde de devamsızlığı başarının en güçlü negatif yordayıcısı olarak bulur ([[yu-embodied-presence-academic-achievement-engagement-2026|Yu ve ark., 2026]]). Yazarlar bu davranışları vücut bulmuş varlığın dört katmanlı bir modeline eşler, göstergeleri vekil olarak adlandırır ve önerilen somatik pedagojiyi sınanmamış bırakır.
+
 ## Vüut bulmuş zekâ ve bedensiz YZ eleştirisi
 
 Vüut bulma araştırmasının ikinci, daha teorik akımı, YZ-[[sociocultural-learning|aracılı öğrenmede]] *bedenin* rolüne ilişkindir — fiziksel robotlar aracılığıyla değil, [[ai-technologies|YZ sistemlerinin]] kendilerinin (bedensel olup olmadığı veya olup olamayacağı) sorusu aracılığıyla. Bu çalışmalar, soyut bilgi işlemeye dayalı sembolik, bedensiz YZ modellerinin egemenliğine meydan okumaktadır:
@@ -63,6 +68,20 @@ Vüut bulmuş öğrenme; [[educational-robotics|Eğitimde robotlar]], [[educatio
 - **YZ çoğunlukla bedeni izler, ona katılmaz.** YZ destekli vücut bulmuş öğrenme üzerine 23 çalışmanın PRISMA derlemesinde, kodlanan 40 YZ rolüne algılama egemendi: analiz ve değerlendirme %40,0, tanıma ve tespit %22,5; etkinliğin içinde hareket eden roller ise %35,0’taydı (geri bildirim ve koçluk %15,0, etkileşim %12,5, içerik üretimi %7,5). Düşük puanlı üç ve değerlendirilemeyen dört makale çıkarıldığında etkileşim %6,7’ye, içerik üretimi %3,3’e düşüyor; yani YZ’nin vücut bulmuş döngüye katıldığına dair kanıt en zayıf makalelere dayanıyor ([[kim-ai-embodied-learning-review-2026|Kim ve Han (2026)]]).
 
 - **En bedensel literatür bedeni en az ölçer.** 32 sonuç etiketinden bilişsel sonuçlar %43,8’i, duyuşsal sonuçlar %34,4’ü ve psikomotor sonuçlar %21,9’u aldı; bu sıralama daha yüksek puanlı 16 makalede de korundu (25 etiketin %24,0’ü). Yazarlar bunu psikomotor ölçüt seçmenin zorluğuna ve bilişsel kazanımları önceleme alışkanlığına bağlıyor; bedensel beceri üzerindeki zayıf bir etkiye değil. İncelenen sistemlerin hiçbiri birlikte hareket eden öğrenenler için tasarlanmamıştı; görünen işbirliği [[teacher-role|öğretmen]] ile YZ arasındaki eşgüdümdür ([[kim-ai-embodied-learning-review-2026|Kim ve Han (2026)]]).
+
+## Uygulama için çıkarımlar
+
+Öğretim elemanları, yalnızca dille çalışan bir YZ kolaylaştırıcısı katılmadan önce öğrencilere fiziksel bir model kurdurup ardından kolaylaştırıcıyı bu modeli yeni bir olguya uygulamak için kullanabilir.
+
+Müfredat tasarımcıları vücut bulmuş bir dersi etkinlik ve gruplaması etrafında düzenleyebilir; çünkü robot özellikleri öğrenmeyi düzenlemedi ve grup biçimleri birebir düzenlemeleri geçti.
+
+Değerlendirme tasarımcıları kavramsal anlayışı yargılarken konuşmanın yanında jest veya hareket kanıtı toplayabilir ve kodlama şemasını sonuç doğuran kararlar için kullanmadan önce doğrulayabilir.
+
+Öğretim tasarımcıları, yalnızca algılayan ya da değerlendiren değil etkinliğe katılan bir YZ rolü belirleyebilir; çünkü incelenen sistemlerde gözlemci rolleri baskındır.
+
+Araştırmacılar psikomotor sonuç ölçütleri ve öğrenenlerin birlikte hareket ettiği tasarımlar ekleyebilir; çünkü bilişsel sonuçlar etiketlerin çoğunu doldurur ve akran işbirliği neredeyse yoktur.
+
+Öğretmen eğitimcileri öğretmenleri, akıcı bir kolaylaştırıcının ne zaman ölçülmemiş değerler uydurduğunu ya da bedensiz bir fiziksel döngü tamamladığını fark etmeye ve uygulamalı sorgulamayı ilk sırada tutmaya hazırlayabilir.
 
 ## Yaygın yanlış anlamalar
 

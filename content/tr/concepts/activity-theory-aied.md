@@ -1,7 +1,7 @@
 ---
 title: Etkinlik Kuramı
 created: "2026-10-14T22:38:00-04:00"
-updated: "2026-11-29T14:02:24-05:00"
+updated: "2026-12-26T02:59:36-05:00"
 type: concept
 foundations: [teacher-role]
 pedagogy: [activity-theory-aied, learning-theories, sociocultural-learning]
@@ -10,7 +10,7 @@ audience: [instructors]
 level: [higher ed, k 12]
 confidence: high
 translation_of: concepts/activity-theory-aied
-source_updated: "2026-11-23T11:40:00-05:00"
+source_updated: "2026-12-21T22:54:42-05:00"
 translation_note: "Bu İngilizce sayfanın bir ana dili konuşanı tarafından gözden geçirilmemiş otomatik çevirisidir."
 contributors: [editor]
 ai_assist:
@@ -73,6 +73,7 @@ YZ, mevcut eğitim etkinlik sistemlerine yeni **araçlar/aracı yapıtlar** soka
 - **[[learning-analytics|Öğrenme analitiğini]] ve ölçümü çıpalama.** Etkinlik kuramı, ölçüm yüzlerini etkinlik sistemi öğelerine eşleyerek analitiğin *tasarımını* temellendirebilir. CHAT çıpalı bir analitik hattı [[chat-anchored-learning-analytics-ai-literacy-2026|zamansal katılımı, söylem kalitesini ve kavram olgunluğunu CHAT öğelerine eşler]], küçük tartışma temelli sınıflarda erken riskli katılımı saptamak için.
 - **Disiplinsellik ve bağlamlar arası çeşitlilik.** Etkinlik sistemleri tarihsel ve kültürel olarak yerleşik olduğundan, etkinlik kuramı aynı YZ aracının neden disiplinler ve bağlamlar arasında farklı sonuçlar ürettiğini açıklar — her disiplin kendi kuralları, topluluğu ve iş bölümüyle bir etkinlik sistemi olarak işlev görür [[jiang-genai-activity-theory-disciplines-2026|(ör. lisans öğrencilerinin GenAI kullanımı ve beyanında akademik alanlar arasındaki farklar)]].
 - **Bir araç, iki etkinlik sistemi, eşit olmayan nüfuz.** CHAT yoluyla analiz edilen on matematik akademisyeni arasında, GenAI araştırma etkinlik sisteminde çevredeki bir araç olarak kaldı; öğretmede ise öğretmenin rolünü [[critical-thinking|eleştirel muhakemenin]] aracısına doğru yeniden şekillendirdi; benimseme [[governance|kurumsal]] politika yerine öğrenci kullanımı ve akran ağları yoluyla yayıldı ([[genai-runaway-object-math-higher-ed|Bakogianni ve ark., 2026]]).
+- **Lisans sınavına hazırlıkta GenAI, zorlanan bir etkinlik sistemidir.** [[mensah-genai-licensure-exam-prep-ghana-2026|Mensah ve ark. (2026)]] 12 Ganalı öğretmen adayıyla öğretmenlik lisans sınavına hazırlık üzerine görüşmüş ve GenAI’nin ders notları, akranlar ve kurumsal beklentilerle birlikte tek bir kaynak olarak ele alındığını, hazırlığın yerine geçmediğini bulmuştur. Etkinlik kuramı merceği doğrulama, güven ve çalışma gruplarındaki iş bölümü üzerine gerilimleri açığa çıkarmış, yazarlar ise bu gerilimleri sistemik dönüşümün kanıtı değil katılımcı raporları olarak korumuştur.
 
 ## Etkinlik kuramı ve ilgili çerçeveler
 
@@ -81,6 +82,8 @@ Etkinlik kuramı [[sociocultural-learning|sosyokültürel]] ailenin içinde yer 
 Etkinlik kuramı, [[learning-environments-as-systems|öğrenme ortamları olarak sistemler]] yaklaşımının dayandığı sistem geleneklerinden biridir. Etkinlik sistemi — özne, nesne, araçlar, topluluk, kurallar, iş bölümü — en eksiksiz biçimde tanımlanmış parçalar-ve-etkileşimler modelidir ve çelişkilerin gelişmeyi sürüklediği yönündeki ısrarı onu yalnızca bir betimleme değil, tanısal bir araç yapar.
 
 ## Temel araştırma temaları
+
+İşletme derslerinde amaca özel üretilmiş bir üretici YZ öğretim asistanı, öz-yönelimli öğrenmeye aracılık etmiş ve geri bildirim işini öğrenciler ile öğretim üyesi arasında yeniden dağıtmıştır. [[gedera-reshaping-business-education-activity-theory-2026|Gedera ve Griffiths (2026)]] Auckland University of Technology’de etkinlik kuramı ve açıklayıcı sıralı karma yöntem tasarımı kullanmış; anketler, görüşmeler ve yansıtıcı alan notlarını birleştirmiştir. Öğrenciler daha hızlı biçimlendirici geri bildirim, iskeletlenmiş anlama ve daha büyük özerklik bildirmiş; öğretim üyesi tekrarlanan geri bildirim turlarından kurtulmayı anlatmıştır. Düzensiz geri bildirim kalitesi ve ana dili İngilizce olmayan konuşmacıların yaşadığı zorluklar da ortaya çıkmıştır. Tek bir kurum ve tek bir araçtır.
 
 - **YZ’nin iş bölümünü** öğretme, öğrenme ve araştırma etkinlik sistemlerinde nasıl yeniden dağıttığı.
 - **Sistemik çelişkiler**, YZ destekli eğitimde norm değişimi ve genişleyici dönüşümün itici gücü olarak.
@@ -95,7 +98,7 @@ Tasarımcılar ve eğitimciler için etkinlik kuramı, YZ aracının kendisinin 
 
 ## Yaygın yanlış anlamalar
 
-**“Bir öğretmenin YZ’yi benimsemesi bireysel tutum sorunudur.”** Etkinlik kuramı bunu tüm etkinlik sisteminin (özne, araçlar, kurallar, topluluk ve iş bölümü) bir özelliği olarak yeniden çerçeveler; dolayısıyla direnç sıklıkla değişmemiş bir sisteme verilen rasyonel bir yanıttır. İş yükü ekleyen, dikkatini kötü yeniden dağıtan veya bölüm normlarıyla çelişen bir aracı reddeden bir öğretmen sistemi doğru okuyordur; tutum anketleri bunu bir eğilim olarak kaydeder ve nedeni kaçırır.
+**“Bir öğretmenin YZ’yi benimsemesi bireysel tutum sorunudur.”** Etkinlik kuramı bunu tüm etkinlik sisteminin (özne, araçlar, kurallar, topluluk ve iş bölümü) bir özelliği olarak yeniden çerçeveler; dolayısıyla direnç sıklıkla değişmemiş bir sisteme verilen rasyonel bir yanıttır. İş yükü ekleyen, dikkatini kötü yeniden dağıtan veya bölüm normlarıyla çelişen bir aracı reddeden bir öğretmen sistemi doğru okuyordur; tutum [[self-report-measures|anketleri]] bunu bir eğilim olarak kaydeder ve nedeni kaçırır.
 
 **“Öğretmenin inançlarını değiştirirseniz uygulama izler.”** Değişimin birimi kişiden büyüktür. Normları, iş yükü dağılımını ve paylaşılan kuralları değiştiren müdahaleler, bireysel kanaate yönelenlerden daha güvenilir biçimde uygulamayı değiştirir; çünkü etkinliğin nesnesi kolektif olarak üretilir. Bu, bireysel olarak hevesli benimseyicilerin bölümleri onlarla hareket etmediğinde neden geri döndüklerini de açıklar.
 

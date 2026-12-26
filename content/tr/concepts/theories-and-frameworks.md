@@ -8,8 +8,8 @@ assessment: [assessment-validity, item-response-theory]
 methods: [research-methods-aied]
 confidence: high
 translation_of: concepts/theories-and-frameworks
-source_updated: "2026-12-11T16:40:00-05:00"
-updated: "2026-12-12T18:16:00-05:00"
+source_updated: "2026-12-24T07:35:56-05:00"
+updated: "2026-12-26T02:59:36-05:00"
 translation_note: "Bu İngilizce sayfanın bir ana dili konuşanı tarafından gözden geçirilmemiş otomatik çevirisidir."
 contributors: [editor]
 ai_assist:
@@ -39,13 +39,13 @@ connected_articles: [genai-chatbots-language-learning-affordances-review-2026, a
 
 ## Giriş
 
-Her YZ öğretmeni, geri bildirim sistemi ve panosu, tasarımcılar bunları belirtse de belirtmese de insanların nasıl öğrendiğine dair varsayımlar içerir. Envanter, bu varsayımların kaynağı olduğu teorileri, çerçeveleri ve modelleri — kabaca güncel araştırma literatürünün ne ölçüde dayandığına göre sıralanmış biçimde — bir araya getirir ve her birinin neye yaradığını kısaca söyler. Üç etiket arasındaki ayrımlar gerçek ama küçüktür ve sayfanın sonunda, konunun kendisiymiş gibi değil de özetlenerek ele alınır. Pratikte önemli olan, bir iddianın hangi merceğe dayandığı ve bu merceğin iddiayı taşıyıp taşıyamayacağıdır.
+Her YZ öğretmeni, [[feedback|geri bildirim]] sistemi ve panosu, tasarımcılar bunları belirtse de belirtmese de insanların nasıl öğrendiğine dair varsayımlar içerir. Envanter, bu varsayımların kaynağı olduğu teorileri, çerçeveleri ve modelleri — kabaca güncel araştırma literatürünün ne ölçüde dayandığına göre sıralanmış biçimde — bir araya getirir ve her birinin neye yaradığını kısaca söyler. Üç etiket arasındaki ayrımlar gerçek ama küçüktür ve sayfanın sonunda, konunun kendisiymiş gibi değil de özetlenerek ele alınır. Pratikte önemli olan, bir iddianın hangi merceğe dayandığı ve bu merceğin iddiayı taşıyıp taşıyamayacağıdır.
 
 ## Literatürün uyguladığı öğrenme teorileri
 
 Bunlar mekanizmaları açıklar: işi yapan parçaları adlandırır ve bu parçalar değiştiğinde ne izleyeceğini öngörür. YZ literatüründe çoğunlukla psikolojiden ve [[learning-sciences|öğrenme bilimlerinden]] ödünç alınır ve yeni bir aracın çevresinde yorumlayıcı çerçeve olarak kullanılır.
 
-- **[[learning-theories|Öğrenme teorileri (şemsiye)]]** — ailenin tamamı; [[behaviorism|davranışçılık]] ile [[constructivist|yapılandırmacılığın]] klasik kutuplarını ve YZ uygulamalarında tekrarlayan “adı yapılandırmacılık, uygulaması davranışçılık” uyumsuzluğunu içerir. Bağlantıcılık ve bilişsel yük kuramı da burada ele alınır.
+- **[[learning-theories|Öğrenme teorileri (şemsiye)]]** — ailenin tamamı; [[behaviorism|davranışçılık]] ile [[constructivist|yapılandırmacılığın]] klasik kutuplarını ve YZ uygulamalarında tekrarlayan “adı yapılandırmacılık, uygulaması davranışçılık” uyumsuzluğunu içerir. Bağlantıcılık ve [[cognitive-load-theory|bilişsel yük kuramı]] da burada ele alınır.
 - **[[constructivist|Yapılandırmacılık]]** — öğrenmeyi etkin bilgi inşası olarak görür. [[project-based-learning|Proje tabanlı]] çalışmaları, diyalog temelli [[intelligent-tutoring|YZ öğretmenliğini]] ve alıştırma-geri bildirim sistemlerinin kendi ilan ettikleri pedagojiyi ihlal ettiğine dair eleştiriyi besler.
 - **[[sociocultural-learning|Sosyokültürel kuram]]** — öğrenmeyi araçlar ve sosyal etkileşim tarafından aracılık edilen bir süreç olarak görür; YZ’nin sıradan bir yardımcı değil, aracılık eden bir yapı olarak kuramsallaştırılmasının sebebi budur.
 - **[[mindset|Zihniyet]] ve [[belonging|aidiyet]]** — benliğe dair, sebatı açıklayan iki inanç: yeteneğin geliştirilebilir sayılıp sayılmadığı ve öğrencinin, bilgisi sunulan grubun üyesi olarak görülüp görülmediği. İkisi de bir aracın özelliği değildir, dolayısıyla hangi teknoloji kullanılırsa kullanılsın ikisi de geçerlidir.
@@ -62,7 +62,7 @@ Bunlar mekanizmaları açıklar: işi yapan parçaları adlandırır ve bu parç
 
 - **[[self-regulated-learning|Öz-düzenlemeli öğrenme]]** — kendi öğrenmesini planlama, izleme ve değerlendirme. YZ desteğinin önemli evrelere mi yoksa yalnızca yürütmeye mi ulaştığını sormak için kullanılan işçi yapı.
 - **[[metacognition|Üstbiliş]]** — kendi düşüncesi üzerine düşünme; YZ öğrenciler yerine düşünüyor diye suçlandığında en sık adı geçen yapı.
-- **[[motivation|Motivasyon]]** — öğrenenlerin neden katıldığı ve YZ çalışmalarında katılımı öğrenmeden ayıran yapı.
+- **[[motivation|Motivasyon]]** — [[learners|öğrenenler]]in neden katıldığı ve YZ çalışmalarında katılımı öğrenmeden ayıran yapı.
 - **[[self-efficacy|Öz-yeterlik]]** — yetkinlikten ayrı, kendi kapasitesine duyulan inanç; YZ kullanımı ile sonuçlar arasında sık rastlanan bir aracı değişken.
 - **[[agency|Etkenlik]]** — işi kimin yönlendirdiği: alanın denetim-özerklik geriliminin ve en yeni kuramdaki devredilmiş etkenlik mekanizmasının arkasındaki yapı.
 - **[[desirable-difficulties|İstenen zorluklar]]**, **[[retrieval-spacing-interleaving|geri çağırma, boşluk bırakma ve serpiştirme]]** ve **[[refutation-text|çürütme metni]]** — sürtünmeyi pedagojik olarak değerli kılan bulgular; bir YZ’nin ne kadar iş yapması gerektiğine ilişkin kararlara uygulanır.
@@ -93,12 +93,13 @@ Bunlar mekanizmaları açıklar: işi yapan parçaları adlandırır ve bu parç
 
 ## YZ çağı için adlandırılan teoriler
 
-Dört öneri teoriyi ödünç almak yerine inşa eder. Bunlar kavram düğümleri değil, makale sayfalarıdır; çünkü her biri tek bir argümandır:
+Beş öneri teoriyi ödünç almak yerine inşa eder. Bunlar kavram düğümleri değil, makale sayfalarıdır; çünkü her biri tek bir argümandır:
 
 - **[[generativism-learning-theory|Üretkencilik]]** — [[generative-ai|üretken YZ]] yaygınlaştıkça klasik dördün önemli kavramsal sınırlılıklar gösterdiğini ileri süren yeni bir öğrenme kuramı.
 - **[[learning-with-machines-toward-a-theory-of-epistemic-co-agency|Epistemik ortak-etkenlik]]** — öğrenenler ile YZ sistemlerinin bilgiyi ve anlayışı birlikte nasıl ürettiğine dair bir model.
 - **[[absent-cognitive-baseline-2026|Eksik bilişsel taban]]** — YZ performansı şişirdiğinde YZ’ye doğal öğrencilerin kendi öğrenmelerini neden fazla tahmin ettiğini kuramsallaştırır.
 - **[[yan-agentivism-learning-theory-ai-2026|Etkencilik]]** — dört mekanizmaya (devredilmiş etkenlik, epistemik izleme ve doğrulama, yeniden yapılandırıcı içselleştirme ve azaltılmış destek altında aktarım) ad veren ve sınamaya açık altı önerme ortaya koyan orta-ölçekli bir kuram.
+- **[[boyd-ai-psychology-human-connection-2026|Makine-bütünleşik ilişkisel uyarlama (MIRA)]]** — bağlanma, toplumsal değişim ve epistemik güven araştırmalarından kurulu, YZ'yi ilişkisel ortak ve ilişkisel aracı olarak ele alan orta-ölçekli bir model; dört ilkesi (dilsel karşılıklılık, psikolojik yakınlık, kişilerarası güven, ikame karşı iyileştirme) bir sistemin ne zaman araçtan çok sırdaş gibi hissettirdiğini öngörür.
 
 ## Üç etiketi ayırt etmek
 
@@ -113,7 +114,7 @@ Kelimeler literatürde gevşek kullanılır ve aradaki fark bir sayfa değil, bi
 
 İki komşu sayfa bilerek başka bir şey üzerinedir. [[philosophy-of-ai-in-education|Eğitimde YZ felsefesi]] normatif ve kavramsal sorular sorar — eğitimin *ne için* olduğu, bir makinenin öğretip öğretemeyeceği — ve etki büyüklükleri öngörmez; bir çalışma felsefi olarak naif ve kuramsal olarak sağlam olabilir ya da tersi. [[theory-development-aied|Teori geliştirme]], var olan teoriyi sınamak yerine uygulayan çok sayıdaki [[ai-education|AIEd]] çalışmasına ilişkin kalıcı eleştiri dâhil, teoriyi inşa etme, ödünç alma ve revize etme üst-etkinliğidir. Çerçeveleri toplamak bir kataloglama işidir; teori geliştirme, bunları üretmek ve revize etmekle ilgilidir. [[learning-environments-as-systems|Öğrenme ortamları bir sistem olarak]] üçüncü bir komşudur. Öğrenmenin bir kuramı değildir ve hiçbir etki büyüklüğü öngörmez; analiz birimi hakkında bir duruştur: öğrenme ortamı, bileşenleri etkileşimli çok düzeyli bir sistemdir, dolayısıyla bir çalışmanın ölçtüğü düzey teorik bir karardır, örnekleme kolaylığı değil.
 
-## Soru pratik olduğunda mercek seçmek
+## Uygulama için çıkarımlar
 
 - **Öğretmenler** bir sorundan yola çıkarak geriye doğru çalışabilir: öğrenenler katılmıyorsa [[icap-framework|ICAP]] ile [[self-determination-theory|SDT]] farklı nedenler adlandırır ve farklı çözümler önerir; soru bir aracı hiç benimsemekse, [[technology-acceptance-model|benimseme modelleri]] ile [[samr-model|SAMR]] onun hakkında farklı şeyler sorar.
 - **Öğrenme tasarımcıları**, [[universal-design-for-learning|UDL]], [[learning-design|öğrenme tasarımı]] ve [[scaffolding|iskeleleme]] gibi tasarım çerçevelerinden — iskeleleme kaldırıldığında ne olacağını öngören bir kuramla eşleştirilerek — en iyi verimi alır.
@@ -123,6 +124,8 @@ Kelimeler literatürde gevşek kullanılır ve aradaki fark bir sayfa değil, bi
 ## Çerçevelerin yapamadığı
 
 Çerçeveler kanıt değildir. Genellikle büyük dil modeli öncesi bağlamlardan ödünç alınır ve uygulayan tarafından yerelleştirilir, markalaşma işlevi görebilirler ve aşama modelleri, öğrenmeden ziyade seviyeler arasındaki hareketi bildiren onay kutusu benimsemesini davet eder. Bir çerçeveye dayanan iddialar, [[limitations-in-aied-research|alanın çapraz kesen sınırlılıkları]], sonucu ölçen her neyse onun [[assessment-validity|geçerliliği]] ve [[self-report-measures|öz-bildirimin]] bilinen sınırlarıyla birlikte okunmalıdır.
+
+**Çerçeveler kendilerini görevlere çevirmez.** [[dawson-owl-assessment-frameworks-tasks-ai-2026|Dawson ve ark. (2026)]], 33 [[higher-ed|üniversite]] [[assessment|değerlendirme]] tasarımını Avustralya'nın ulusal YZ değerlendirme çerçevesine göre kodladı ve uyumun, talepler tanıdık görev rutinleriyle eşleştiğinde toplandığını, taşınabilir terimler yerel yorum ya da program otoritesi gerektirdiğinde neredeyse tümüyle ortadan kalktığını buldu. Daha sıkı tanımlar değil, işlenmiş çeviriler çağrısında bulunurlar.
 
 Mekanizma-kuram uyumu yine de belirleyici olabilir: 55 YZ destekli [[game-based-learning|oyun tabanlı öğrenme]] çalışmasının tematik sentezinde etkililiğin, algoritmik sofistikelikten ziyade YZ mekanizmasının hizmet etmesi beklenen pedagojiyi hayata geçirip geçirmediğine bağlı olduğu görülmüştür ([[ai-game-based-learning-systematic-review-2026|Kaşarcı ve Yurt (2026)]]).
 

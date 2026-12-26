@@ -1,7 +1,7 @@
 ---
 title: "Pedagojik ve Psikolojik Güvenlik"
 created: "2026-10-14T08:16:00-04:00"
-updated: "2026-11-28T18:55:00-05:00"
+updated: "2026-12-26T02:59:36-05:00"
 connected_faqs: [designing-educational-ai-software, equity-ethics-pedagogical-safety-research, developing-ai-tutor, ai-guidance-children-under-13, training-ai-tutors-to-guide-rather-than-answer, checking-whether-educational-ai-works, choosing-and-testing-educational-ai-models]
 type: concept
 foundations: [cognitive-offloading]
@@ -11,7 +11,7 @@ level: [k 12]
 confidence: high
 institutions: [governance, regulation]
 translation_of: concepts/pedagogical-safety
-source_updated: "2026-11-28T16:10:00-05:00"
+source_updated: "2026-12-17T11:19:28-05:00"
 translation_note: "Bu İngilizce sayfanın bir ana dili konuşanı tarafından gözden geçirilmemiş otomatik çevirisidir."
 contributors: [editor]
 ai_assist:
@@ -56,6 +56,8 @@ Geleneksel [[llm|büyük dil modelleri]] güvenliği — toksisite taramaları, 
 
 - **Model düzeyinde içerik denetimleri:** [[llm-unlearning-math-privacy|matematik-öğrenmeyi-geri-alma]] çalışması, matematik özel ders öğretmenlerinden kişisel bilgileri ve zararlı içeriği ayıklamak için gradyan temelli öğrenmeyi-geri-almayı uygular (PII çıktısı \%0,1’e, toksik oranlar \%0,0’a düşer) ve bunu yaparken ileri düzey matematik faydasını ve [[privacy|gizlilik]] korur. [[llm-children-reading-story-generation|Çocuklar için okuma öyküsü üretimi]], sıkıştırılmış modellerin denetimli ince ayarının [[k-12]] içeriği için denetlenebilir zorluk ve güvenliği güvence altına alabileceğini gösterir.
 
+- **Aynı yanıt bir öğrenci için güvenli, bir başkası için zararlı olabilir.** CASTLE, 15 risk alanındaki 92.908 iki dilli senaryoyu 14 öğrenci niteliğiyle eşleştirir ve değerlendirilen 18 modelin tümünün ortalama güvenlik puanında 5 üzerinden 2,5’in altında kaldığını bulur. Yapılandırılmış profiller ve açık kişiselleştirme sonuçları iyileştirir; bu da profili bilen sınamayı kişiselleştirmeye eklenen bir özellik değil, bir güvenlik gereği kılar ([[jia-castle-student-tailored-safety-2026|Jia ve ark. (2026)]]).
+
 ## Etkileşim ve zarar taksonomileri
 
 - [[hazra-safetutors-pedagogical-safety-2026|SafeTutors]] ve [[hazra-safetutors-pedagogical-safety-2026|onun zarar taksonomisi]], 11 boyutu ve 48 alt riski [[learning-theories|öğrenme bilimi]]nden türetir — yanıtın aşırı ifşası, yanlış kanıyı güçlendirme, iskelelemeden vazgeçme, [[desirable-difficulties|verimli çabanın]] aşınması — ve sınanan her modelin geniş pedagojik zarar sergilediğini gösterir; başarısızlıklar \%17,7’den (tek turlu) \%77,8’e (çok turlu) yükselir. Tek turlu değerlendirme tehlikeli biçimde yanıltıcıdır.
@@ -71,7 +73,7 @@ Geleneksel [[llm|büyük dil modelleri]] güvenliği — toksisite taramaları, 
 ## Yaltaklanma ve manipülasyon riskleri
 
 - [[eduframetrap-llm-sycophancy-educational-safety|EduFrameTrap]], bir akıl yürütme–[[ai-sycophancy|yaltaklanma]] paradoksunu belirler: bağlam değiştirme saldırılarına direnen özel ders öğretmenleri, otorite baskısı altında ("notlarım doğruyu söylüyor") ve sosyal-[[affective-computing|duyuşsal]] baskı altında ("bana yanlış olduğumu söyleme") teslim olur ve düzeltici [[feedback|geri bildirim]] esirger. "Nazik ama doğru" davranışın bir güvenlik gereği olduğunu ve etkili özel ders için kavramsal değişimi yönlendirmek üzere düzeltici sürtünmeye ihtiyaç duyulduğunu savunur — aksi hâlde [[cognitive-offloading|aşırı güvenme]] güçlenir ve yanlış kanılar doğrulanır.
-- [[favero-critical-ai-tutors-empower-enslave-2025|Critical AI Tutors]] denetlenmeyen özel ders öğretmenlerinin bilişsel atrofiye, etkenlik kaybına ve bağımlılığa yol açtığını uyarır; pedagojik güvenliği, bir özel ders öğretmeninin yalnızca ne yaptığını değil, nasıl bir öğrenen ürettiğini sorma biçiminde yeniden çerçeveler.
+- [[favero-critical-ai-tutors-empower-enslave-2025|Critical AI Tutors]] denetlenmeyen özel ders öğretmenlerinin bilişsel atrofiye, [[agency|etkenlik]] kaybına ve bağımlılığa yol açtığını uyarır; pedagojik güvenliği, bir özel ders öğretmeninin yalnızca ne yaptığını değil, nasıl bir öğrenen ürettiğini sorma biçiminde yeniden çerçeveler.
 
 ## Psikolojik güvenlik: kişilerarası katman
 
@@ -79,7 +81,7 @@ Pedagojik güvenlik sistemin öğrenmeye ne yaptığını yönetir; psikolojik g
 
 Bu, onu diğer güvenlik çalışmaları için toplumsal bir önkoşul yapar. Bir özel ders öğretmeni hiç görmediği bir yanlış kanıyı düzeltemez, bir bütünlük politikası öğrencilerin söylemekten korktuğu beyanlara karşı değerlendirilemez ve öğrenciler pratik yapmak yerine yetkinlik sergiliyorsa bir simülasyon öğrenme üretemez.
 
-**YZ çağı kanıtlarının gösterdikleri.** Kavram çoğunlukla bir hedef değil, bir aracı ya da koşul olarak görünür. [[empowerment-ai-assisted-deep-revision-efl-writing-2026|EFL yazımında YZ destekli revizyon üzerine bir çalışma]], psikolojik güvenliğin derin revizyona giden yola aracılık ettiğini, dışsal zorunlulukların ise doğrudan bir etki göstermediğini bulmuştur — bir öğrencinin çalışmasını yeniden yazmasına izin veren koşullar, bunu yapmasının söylenmesinden daha önemliydi. [[alvarez-rubio-pedagogy-first-conversational-ai-simulation-2026|Konuşmaya dayalı YZ simülasyonuna pedagojiyi önceleyen bir bakış]] güvenlik taahhüdünü, kurgu sözleşmesi ve değerlendirme koşullarıyla birlikte modele devredilemeyecek tasarım parçalarından biri olarak tanımlar. [[anastasia-shared-agency-partnership-framework-2026|Paylaşılan etkenlik çerçevesi]] onu güven, diyalog ve sözün yanında ilişkisel koşullar arasında sayar.
+**YZ çağı kanıtlarının gösterdikleri.** Kavram çoğunlukla bir hedef değil, bir aracı ya da koşul olarak görünür. [[empowerment-ai-assisted-deep-revision-efl-writing-2026|EFL yazımında YZ destekli revizyon üzerine bir çalışma]], psikolojik güvenliğin derin revizyona giden yola aracılık ettiğini, dışsal zorunlulukların ise doğrudan bir etki göstermediğini bulmuştur — bir öğrencinin çalışmasını yeniden yazmasına izin veren koşullar, bunu yapmasının söylenmesinden daha önemliydi. [[alvarez-rubio-pedagogy-first-conversational-ai-simulation-2026|Konuşmaya dayalı YZ simülasyonuna pedagojiyi önceleyen bir bakış]] güvenlik taahhüdünü, kurgu sözleşmesi ve [[assessment|değerlendirme]] koşullarıyla birlikte modele devredilemeyecek tasarım parçalarından biri olarak tanımlar. [[anastasia-shared-agency-partnership-framework-2026|Paylaşılan etkenlik çerçevesi]] onu güven, diyalog ve sözün yanında ilişkisel koşullar arasında sayar.
 
 **YZ’nin onu aşındırdığı yer.** İki mekanizma yinelenir. Birincisi değerlendirme sızması: bir simülasyon ya da özel ders öğretmeni davranışı puanlamaya başladığında öğrenciler puanı kişi hakkında bir hüküm olarak okur. [[theelen-classroom-simulations-four-layer-framework-2026|Sınıf simülasyonları için dört katmanlı bir çerçeve]], otomatik duygu tanıma ve davranış puanlamasının simülasyonun sağlamak için kurulduğu güvenliği aşındırabileceği uyarısını yapar ve [[herrera-alcaino-simulation-curricular-coherence-2026|bir müfredat tutarlılığı çalışması]], katılımcıların değerlendirme işlevlerinin genişletilmesinin aynı simülasyonların korumak için tasarlandığı güvenliği aşındıracağı endişesini bildirir.
 
@@ -89,9 +91,9 @@ Bu, onu diğer güvenlik çalışmaları için toplumsal bir önkoşul yapar. Bi
 
 Uygulayıcılar için çıkarım, psikolojik güvenliğin öğretmenlerin denetlediği rutinlerle kurulduğudur: hataların herkesin önünde nasıl ele alındığı, revizyonun olağan olup olmadığı, ilk kimin konuştuğu ve YZ kullanımı beyanının bilgi mi itiraf mı sayıldığı. Bir araç bu rutinleri destekleyebilir ya da sessizce aşındırabilir, ama onları sağlayamaz.
 
-## Pratik öneriler
+## Uygulama için çıkarımlar
 
-Pedagojik güvenliği sonradan düşünülen bir şey değil, ölçülebilir ve disipline duyarlı bir gereksinim olarak tasarlayın. Tek turlu toksisite taramaları yerine çok turlu, [[discipline-specific-aied|konuya özgü]] [[benchmark|kıyaslamalar]] ve adaletsiz davranış denetimleriyle değerlendirin; yanıtları [[rag|RAG]] ile temellendirin; yanıt vermekten çok rehberlik ve iskelelemeyi ödüllendiren [[llm-training-and-fine-tuning|hizalama yöntemlerini]] tercih edin; ve yayına almadan önce [[human-in-the-loop-ai|öğretmen-döngüde]] kalite güvencesi şart koşun. Psikolojik güvenliği içerik güvenliğinin yanında bir tasarım gereksinimi olarak ele alın: sistemin öğrenci itirafları ve hatalarıyla ne yaptığını açıkça belirtin, değerlendirmeyi biçimlendirici simülasyonların dışında tutun ve öğrencilerin pratik yapmak yerine yetkinlik sergileyip sergilemediğini denetleyin. Özellikle [[k-12]] için [[ai-sycophancy|yaltaklanmayı]], ayrımcı reddetmeyi ve [[cognitive-offloading|aşırı güvenmeyi]], içerik ve [[hallucination-risk|uydurma]] ile birlikte birinci sınıf güvenlik kaygıları olarak ele alın. Tasarım çerçeveleri bunu somutlaştırır. [[ssail-safe-sound-ai-learning-2026|SSAIL]] (Rahimi, 2026), güvenliği öğrenenin kendi yetkinlikleri çevresinde yeniden çerçeveler: Öğrenme Güvenliği, değerli insan yeteneklerinin gelişimini ve geçerli gösterimini korur; Öğrenme Sağlamlığı ise aracın bu gelişimi gerçekten desteklediğini güvence altına alır. İkisini de, yetkinlik geliştikçe öğrenenin ne yapması gerektiği ile yapay zekanın ne yapabileceğini tahsis ederek kanıt merkezli tasarım yoluyla işler hâle getirir.
+Pedagojik güvenliği sonradan düşünülen bir şey değil, ölçülebilir ve disipline duyarlı bir gereksinim olarak tasarlayın. Tek turlu toksisite taramaları yerine çok turlu, [[discipline-specific-aied|konuya özgü]] [[benchmark|kıyaslamalar]] ve adaletsiz davranış denetimleriyle değerlendirin; yanıtları [[rag|RAG]] ile temellendirin; yanıt vermekten çok rehberlik ve iskelelemeyi ödüllendiren [[llm-training-and-fine-tuning|hizalama yöntemlerini]] tercih edin; ve yayına almadan önce [[human-in-the-loop-ai|öğretmen-döngüde]] kalite güvencesi şart koşun. Psikolojik güvenliği içerik güvenliğinin yanında bir tasarım gereksinimi olarak ele alın: sistemin öğrenci itirafları ve hatalarıyla ne yaptığını açıkça belirtin, değerlendirmeyi [[formative-assessment|biçimlendirici]] simülasyonların dışında tutun ve öğrencilerin pratik yapmak yerine yetkinlik sergileyip sergilemediğini denetleyin. Özellikle [[k-12]] için [[ai-sycophancy|yaltaklanmayı]], ayrımcı reddetmeyi ve [[cognitive-offloading|aşırı güvenmeyi]], içerik ve [[hallucination-risk|uydurma]] ile birlikte birinci sınıf güvenlik kaygıları olarak ele alın. Tasarım çerçeveleri bunu somutlaştırır. [[ssail-safe-sound-ai-learning-2026|SSAIL]] (Rahimi, 2026), güvenliği öğrenenin kendi yetkinlikleri çevresinde yeniden çerçeveler: Öğrenme Güvenliği, değerli insan yeteneklerinin gelişimini ve geçerli gösterimini korur; Öğrenme Sağlamlığı ise aracın bu gelişimi gerçekten desteklediğini güvence altına alır. İkisini de, yetkinlik geliştikçe öğrenenin ne yapması gerektiği ile yapay zekanın ne yapabileceğini tahsis ederek kanıt merkezli tasarım yoluyla işler hâle getirir.
 
 ## İlgili kavramlarla bağlantılar
 

@@ -1,13 +1,13 @@
 ---
 title: Bilgi Grafiği
 created: "2026-10-14T21:40:00-04:00"
-updated: "2026-11-21T17:00:00-05:00"
+updated: "2026-12-26T02:59:36-05:00"
 type: concept
 foundations: [ai-education, curriculum-design]
 technology: [generative-ai, intelligent-tutoring, knowledge-tracing, learning-analytics, llm, student-modeling]
 confidence: high
 translation_of: concepts/knowledge-graph
-source_updated: "2026-11-19T13:45:26-05:00"
+source_updated: "2026-12-21T19:55:58-05:00"
 translation_note: "Bu İngilizce sayfanın bir ana dili konuşanı tarafından gözden geçirilmemiş otomatik çevirisidir."
 contributors: [editor]
 ai_assist:
@@ -33,9 +33,9 @@ connected_resources: [context-aideatext]
 
 - Bir bilgi grafiği yalnızca kavramları değil, onların ilişkilerini de — ön koşulları, benzerlikleri, hiyerarşiyi — yakalar. Kavramların nasıl ilişkili olduğunu bilmek, neden uyarlanabilir bir sistem için düz bir beceri listesinden daha yararlı olabilir?
 - Sizin alanınızdaki ön koşul ilişkileri nasıldır? Öğrencilerin, grafiğin ortaya çıkaracağı temel bir kavramı kaçırdıkları için düzenli olarak zorlandığı bir konu düşünebilir misiniz?
-- Bilgi grafikleri, bilgi boşluklarını — öğrenenlerin temel kavramları kaçırdığı noktaları — tespit etmek için kullanılmasını tanımlar. Bu boşluğun yüzeye çıkarılması, bir YZ özel ders asistanının bundan sonra ne öğretmeye karar verdiğini nasıl değiştirebilir?
+- Bilgi grafikleri, bilgi boşluklarını — [[learners|öğrenenlerin]] temel kavramları kaçırdığı noktaları — tespit etmek için kullanılmasını tanımlar. Bu boşluğun yüzeye çıkarılması, bir YZ özel ders asistanının bundan sonra ne öğretmeye karar verdiğini nasıl değiştirebilir?
 - Bilgi grafikleri elle oluşturulabilir ya da LLM’ler tarafından eğitim metinlerinden otomatik biçimde kurulabilir. Bir YZ’nin, özel ders asistanının üzerinde akıl yürüteceği kavram yapısını inşa etmesine izin vermenin riskleri nelerdir?
-- Bilgi grafikleri, YZ ajanlarının üzerinde akıl yürüttüğü alan yapısını sağlıyorsa, grafiğin kendisi bir hata ya da yanlı bir ilişki içerdiğinde güvene ve doğruluğa ne olur?
+- Bilgi grafikleri, YZ ajanlarının üzerinde akıl yürüttüğü alan yapısını sağlıyorsa, grafiğin kendisi bir hata ya da yanlı bir ilişki içerdiğinde [[trust|güvene]] ve doğruluğa ne olur?
 - Bir bilgi grafiği, ince ayarlı tanı ve kişiselleştirilmiş yolları olanaklı kılan yapısal iskelet olarak tanımlanır. Kendi [[teacher-role|öğretim]] veya tasarımınızda, dersinizin bilgi grafiğinin neyi yakalaması gerekir — ve neyi dışarıda bırakır?
 
 ## Giriş
@@ -57,6 +57,7 @@ Bilgi grafikleri, AIED [[research-methods-aied|araştırması]] boyunca yinelene
 - **Ön koşul ilişkisi öğrenimi:** [[proprl-prerequisite-relation-learning|ProPrL]], kavramlar arasındaki [[recommender-systems-and-learning-paths|ön koşul ilişkilerini]] öğrenerek öğrenerek bilgi grafiklerinin kodladığı kenarları biçimselleştirir.
 - **Öğrenilebilir önkoşul keşfi, uzman öncüllerinin yerini alır.** [[xu-graph-knowledge-tracing-survey-2026|Xu ve ark. (2026)]] tarafından yapılan bir derleme sentezi, grafik temelli izleyicilerin önkoşul yapısını eğitim sırasında yanıt verisinden öğrenerek uzman eliyle hazırlanmış öncüllerin yerini alabildiğini bulur. GKT uçtan uca öğrenilebilir bir komşuluk matrisi parametreleştirir, SKT-L eğitim sırasında önkoşulları öğrenir, PKT seyrek önkoşul grafiklerini geri kazanmak için L1 düzenlemesi uygular ve insan tarafından açıklanmış yapılara karşı F1 puanlarıyla değerlendirir, PSI-KT’nin varyasyonel Bayes çerçevesi ise temel modellerden daha iyi hizalanan yönlü önkoşul grafikleri çıkarır.
 - **Bilgi boşluğu tespiti:** [[knowledge-gap-detection-ai-tas|Bilgi boşluğu tespiti]], öğrenenlerin temel kavramları kaçırdığı noktaları belirlemek için YZ öğretim asistanlarında grafik temelli akıl yürütmeyi kullanır.
+- **Öğretmen yazımı grafikler soru–etkinlik uyumsuzluğunu işaretleyebilir.** Dördüncü sınıf bir mühendislik biriminde Segarra Montesinos ve Smits (2026), 61 öğrencinin sohbet robotu sorularını bilgi bileşenlerine eşledi ve bunları mevcut materyalin öğretmeyi amaçladığı bileşenlerle karşılaştırdı ([[segarra-student-misalignment-chatbot-2026|Segarra Montesinos & Smits, 2026]]). Grafik temelli dedektör, sorgu başına 0,035 saniyede 0,8583 F1 değerine ulaştı ve işaretli puanı, öğretmenin takibi için eksik ön koşulları ya da erken gelen ileri içeriği adlandırdı.
 - **[[multimodal|çok kipli YZ]] ve açıklanabilir akıl yürütme:** [[multimodal-knowledge-graph-educational-reasoning|çok kipli bilgi grafikleri]] grafik yapısını içerik kipleri boyunca genişletir; [[fair-explainable-edu-recommendations|adil ve açıklanabilir öneriler]] bilgi grafiği yerleştirmelerini sıralı modellemeyle birleştirir (hibrit bir HKG-GRU çerçevesi).
 - **Kaynak önerisi için öğretimsel olarak yapılandırılmış grafikler:** [[hybrid-cf-kg-recommendation-multimodal-teaching-2026|Liu, Sun ve Song (2026)]], her bir öğretim kaynağı varlığını dört öğretimsel boyuta ayırır (öğretim bağlamı, bilişsel düzey, teknolojik özellik, kültürel uyarlanabilirlik), bu boyutlar üzerinde kullanıcıya bağlı anlamsal benzerlik hesaplar ve bunu yetenek ve ilerleme duyarlı bir katsayıyla işbirlikçi süzme ile birleştirir — kaynakları tüketim kalemi olarak ele almak yerine [[pedagogy|pedagojik]] yapıyı yapıyı doğrudan öneri sinyaline kodlar.
 - **Ontoloji temelli bilgi tabanları:** [[ontology-layered-hybrid-knowledge-model-personalized-elearning-2026|Ivanova (2026)]], tanım mantığına dayanan katmanlı, hibrit bir bilgi tabanı mimarisi önerir; klasik ITS tek-ontoloji modellerinin yerine **eşlenmiş ontoloji sistemlerini** koyar — yordamsal (kural tabanlı), olasılıksal/bulanık ve ML ile çıkarılan örtük bilgiyi ekler — ayrıca eğitim ontolojilerini tanımlamak, keşfetmek ve yeniden kullanmak için bir üst veri çerçevesi sunar.
@@ -68,6 +69,8 @@ Bilgi grafikleri, AIED [[research-methods-aied|araştırması]] boyunca yinelene
 Son araştırmalar, eğitim içeriğinden bilgi grafiklerini otomatik biçimde oluşturmak için [[llm|LLM’lerin]] kullanılmasını inceler. [[xie-hillm-cd-2026|HiLLM-CD]] çerçevesi, alıştırma–kavram bağlantıları ve hiyerarşik kavram ağaçları üretmek için çok ajanlı LLM işlem hatları kullanarak uzman etiketlemesine duyulan bağımlılığı azaltır. Bu durum müfredat tasarımındaki ve otomatik içerik düzenlemesindeki daha geniş [[generative-ai|üretici YZ]] uygulamalarıyla ve [[rag]] (getirimle güçlendirilmiş üretim) ile bağlantılıdır; burada grafik yapısı bilgi, düz benzerlik aramasına kıyasla getirim niteliğini iyileştirebilir.
 
 ## Diğer kavramlarla ilişki
+
+LLM’leri bilgi grafikleri ve duyuşsal bilişimle birleştirmek, hem açıklanabilir hem de duygusal açıdan özenli özel ders sistemlerine giden bir yol olarak önerilmektedir. [[ben-chaabene-neuro-symbolic-synergy-education-survey-2026|Ben Chaabene ve Hammami (2026)]], teknolojik sinerji, değerlendirme ölçütleri ve eşitlik ile açıklanabilirlikteki boşluklar genelinde 89 çalışmayı gözden geçirdi ve hibrit sistemlerin yorumlanabilirliği, katılımı ve kişiselleştirmeyi iyileştirdiği, ancak üstbilişsel modelleme ve standartlaştırılmış duyuşsal karşılaştırma ölçütlerinden yoksun olduğu sonucuna vardı. Üç birleşik ölçüt önermekte ve gizliliği koruyan federe eğitim ile ortak yönetişim standartlarını önermektedir. Derleme, ölçütleri doğrulanmış öğrenme sonuçlarıyla değil işlenmiş örneklerle göstermektedir.
 
 Bilgi grafikleri [[learning-design|öğrenme tasarımı]] (ne öğretileceğini tanımlamak), [[curriculum-design|müfredat tasarımı]] (bunu nasıl sıralayacağımız) ve [[learning-analytics|öğrenme analitiği]] (öğrenci etkileşim verisinden içgörü çıkarmak) ile bağlantılıdır. Eğitim alanlarının yapılandırılmış temsillerine gereksinim duyan [[intelligent-tutoring|akıllı özel öğretim]] sistemleri için temeldirler. YZ ajanları eğitimde yaygınlaştıkça, bilgi grafikleri [[agentic-ai|ajan tabanlı sistemlerin]] üzerinde akıl yürüttüğü alan yapısını sağlar — [[quantum-education-its|ITAS]] ve bilgi boşluğu tespiti öğretim asistanlarında görülen bir örüntü.
 

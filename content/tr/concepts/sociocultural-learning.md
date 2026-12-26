@@ -1,14 +1,14 @@
 ---
 title: Sosyokültürel Öğrenme
 created: "2026-10-14T22:55:00-04:00"
-updated: "2026-12-26T02:59:06-05:00"
+updated: "2026-12-26T02:59:36-05:00"
 type: concept
 foundations: [agency, human-ai-collaboration]
 pedagogy: [constructivist, learning-theories, scaffolding, sociocultural-learning]
 technology: [generative-ai]
 confidence: high
 translation_of: concepts/sociocultural-learning
-source_updated: "2026-11-14T08:32:58-05:00"
+source_updated: "2026-12-21T01:39:46-05:00"
 translation_note: "Bu İngilizce sayfanın bir ana dili konuşanı tarafından gözden geçirilmemiş otomatik çevirisidir."
 contributors: [editor]
 ai_assist:
@@ -26,7 +26,7 @@ connected_articles: [youth-enter-chat-llm-student-talk-2026, generative-ai-media
 
 *Bu İngilizce sayfanın bir ana dili konuşanı tarafından gözden geçirilmemiş otomatik çevirisidir.*
 
-> **Sosyokültürel öğrenme** — Vygotsky’ye dayanan ve öğrenme ile gelişimin toplumsal katılım yoluyla ortaya çıktığını, bunun da kültürel araçlar, dil ve daha bilgili kişilerle etkileşim aracılığıyla gerçekleştiğini ileri süren kuramlar ailesi. Biliş, yalnızca bireylerde ikamet etmek yerine insanlar, nesneler ve ortamlar arasında dağıtılmıştır. [[ai-education|Eğitimde YZ]] bağlamında sosyokültürel kuram, [[generative-ai|üretken YZ]]’nin hem etkinliği aracılık yoluyla gerçekleştiren hem etkileşime şarta bağlı katkılar üreten yeni bir *aracı ajan* olarak nasıl işlev gördüğünü çerçeveler; ve [[scaffolding|i̇skeleleme]], Yakınsak Gelişim Bölgesi’nin (ZPD), çıraklığın ve uygulama topluluklarının tasarımını çerçeveler. Bkz. [[generative-ai-mediational-agent-sociocultural-2026|Warschauer (2026)]].
+> **Sosyokültürel öğrenme** — Vygotsky’ye dayanan ve öğrenme ile gelişimin toplumsal katılım yoluyla ortaya çıktığını, bunun da kültürel araçlar, dil ve daha bilgili kişilerle etkileşim aracılığıyla gerçekleştiğini ileri süren [[learning-theories|kuramlar ailesi]]. Biliş, yalnızca bireylerde ikamet etmek yerine insanlar, nesneler ve ortamlar arasında dağıtılmıştır. [[ai-education|Eğitimde YZ]] bağlamında sosyokültürel kuram, [[generative-ai|üretken YZ]]’nin hem etkinliği aracılık yoluyla gerçekleştiren hem etkileşime şarta bağlı katkılar üreten yeni bir *aracı ajan* olarak nasıl işlev gördüğünü çerçeveler; ve [[scaffolding|i̇skeleleme]], Yakınsak Gelişim Bölgesi’nin (ZPD), çıraklığın ve uygulama topluluklarının tasarımını çerçeveler. Bkz. [[generative-ai-mediational-agent-sociocultural-2026|Warschauer (2026)]].
 
 ## Dikkate Alınması Gereken Sorular
 
@@ -50,7 +50,7 @@ Sosyokültürel kuram (Vygotsky, 1978; Luria; Leontiev), üst zihinsel işlevler
 
 ZPD (Vygotsky), [[intelligent-tutoring|YZ özel öğretiminde]] en yaygın biçimde uygulanan sosyokültürel kavramdır: bir öğrenenin yardım almadan yapabildiği ile destekle yapabildiği arasındaki alan. Öğretim bu bölgeyi hedeflediğinde öğrenme en etkin biçimde gerçekleşir — gelişimi itecek kadar zorlayıcı, ilerlemeyi mümkün kılacak kadar destekleyici. Bu, [[scaffolding|i̇skeleleme]] kuramsal temelidir: yetkinlik arttıkça geri çekilen geçici, ayarlanabilir destek. Eğitimde YZ bağlamında ZPD, bir [[intelligent-tutoring|YZ özel öğretmeninin]], öğrenme ilerlerken bilginin teslim edilmemesi için ne kadar destek sağlaması gerektiğine ilişkin merkezi tasarım sorusunu çerçeveler — bkz. [[stanford-evidence-base-ai-k12-2026|Walker (2026)]].
 
-Makine üretimi yardım o bölgenin içine düşebilir. Dört matematik konusunda 274 [[adult-learning|yetişkin öğrenenle]] yürütülen randomize bir çalışmada, ChatGPT tarafından üretilen çözümlü örnek ipuçları, ipucu verilmeyen durumdaki %1,85’e karşı %17,00’lik bir ön-son kazanım üretmiş; insan özel öğretmen tarafından yazılan ipuçları ise %11,62 üretmiştir; iki yardım koşulu istatistiksel olarak ayrışmamıştır ([[chatgpt-hints-human-tutor-learning-gains-2024|Pardos ve Bhandari, 2024]]). Hata oranı denkliği nitelemektedir: üretilen ipuçlarının %32’si, kendi kendine tutarlılık [[prompt-engineering|istek metni]] üç cebir konusunda bunu neredeyse sıfıra, istatistikte %13’e indirene kadar kalite denetimlerinden geçememiştir. Üçte bir oranında yanlış olan daha bilgili bir öteki hâlâ bir aracılık ajanıdır; bu yüzden makinenin katkısı, öğrenen ona yaslanmadan önce denetlenmelidir.
+Makine üretimi yardım o bölgenin içine düşebilir. Dört [[math-education|matematik]] konusunda 274 [[adult-learning|yetişkin öğrenenle]] yürütülen randomize bir çalışmada, ChatGPT tarafından üretilen çözümlü örnek ipuçları, ipucu verilmeyen durumdaki %1,85’e karşı %17,00’lik bir ön-son kazanım üretmiş; insan özel öğretmen tarafından yazılan ipuçları ise %11,62 üretmiştir; iki yardım koşulu istatistiksel olarak ayrışmamıştır ([[chatgpt-hints-human-tutor-learning-gains-2024|Pardos ve Bhandari, 2024]]). Hata oranı denkliği nitelemektedir: üretilen ipuçlarının %32’si, kendi kendine tutarlılık [[prompt-engineering|istek metni]] üç cebir konusunda bunu neredeyse sıfıra, istatistikte %13’e indirene kadar kalite denetimlerinden geçememiştir. Üçte bir oranında yanlış olan daha bilgili bir öteki hâlâ bir aracılık ajanıdır; bu yüzden makinenin katkısı, öğrenen ona yaslanmadan önce denetlenmelidir.
 
 ## YZ eğitiminde sosyokültürel öğrenme
 
@@ -64,9 +64,9 @@ Sosyokültürel kuram, AIED [[research-methods-aied|araştırmasını]] birkaç 
 
 - **Bölgeden çıkma sinyali derinlik değil amaçtır.** Karar noktası başına tırmanan ve sönümlenen bir özel öğretmen, *farklı* bir karara ilişkin turdan sonra zamanın %65,0’ında geri adım atmış; destek altındaki karara yönelen turlarda bu oranın iki katı çıkmış ve yanıtın derinliği sonuçları sıralamamıştır ([[adaptive-scaffolding-contingency-comet-tutor-2026|Hou ve ark. (2026)]]). Geri çekilme, yanıt veren bir öğrenen varsayar: katılım ilk sorudan sonra %37,0’dan üçüncü sorudan sonra %21,8’e düşmüştür; dolayısıyla sessizlik hazır olunurluğun kanıtı değildir.
 
-- **Dördüncü bölge: modelin bildikleri.** [[scan-framework-task-assignment-generative-ai-2025|Tsim ve Gutoreva (2025)]], Vygotsky’nin diyagramını özel öğretim döngüsünü değil diyagramı genişletir; ZPD’ye [[generative-ai|GenAI]] tarafından bilinen bir bölge ekler ve bir görevin neye atanması gerektiğini sınıflandıran dört alt bölge çıkarır: Substitute/İkame (göreve özgü bilgi yok, dolayısıyla modelin genel yetkinliği onu taşır), Aid/Yardım (kısmi bilgi, güçlendirilmiş), Complement/Tamamlayıcı (modelin çıktısını denetlemeye yetecek bilgi) ve Non-negotiable/Müzakere edilemez (yardım almadan yapmaya yetecek bilgi, dolayısıyla devretme az şey katar). [[scaffolding|İskeleleme]], ipucu sunumu yerine görev ataması olarak ifade edilir; bir görevi zaman içinde alt bölgeler arasında taşıyan ise gerçek zamanlı değerlendirme, yansıtma ve öğrenmeden oluşan bir [[metacognition|üstbiliş]] döngüsüdür.
+- **Dördüncü bölge: modelin bildikleri.** [[scan-framework-task-assignment-generative-ai-2025|Tsim ve Gutoreva (2025)]], Vygotsky’nin diyagramını özel öğretim döngüsünü değil diyagramı genişletir; ZPD’ye [[generative-ai|GenAI]] tarafından bilinen bir bölge ekler ve bir görevin neye atanması gerektiğini sınıflandıran dört alt bölge çıkarır: Substitute/İkame (göreve özgü bilgi yok, dolayısıyla modelin genel yetkinliği onu taşır), Aid/Yardım (kısmi bilgi, güçlendirilmiş), Complement/Tamamlayıcı (modelin çıktısını denetlemeye yetecek bilgi) ve Non-negotiable/Müzakere edilemez (yardım almadan yapmaya yetecek bilgi, dolayısıyla devretme az şey katar). [[scaffolding|İskeleleme]], ipucu sunumu yerine görev ataması olarak ifade edilir; bir görevi zaman içinde alt bölgeler arasında taşıyan ise gerçek zamanlı değerlendirme, [[reflection|yansıtma]] ve öğrenmeden oluşan bir [[metacognition|üstbiliş]] döngüsüdür.
 
-- **Çıraklık ve topluluk.** Sosyokültürel fikirler, bilişsel çıraklığı, model alma, koçluk ve sönümlenmeyi (fading) besler; uygulama toplulukları, öğrenmeyi bir topluluğun uygulamalarına daha dolu katılıma doğru hareket olarak çerçeveler.
+- **Çıraklık ve topluluk.** [[cognitive-apprenticeship|Bilişsel çıraklık]]ta bir uzman bir kararı görünür kılar ve öğrenene benzer bir seçim boyunca koçluk eder. Uygulama toplulukları, öğrenenlerin bir grubun işine katılarak daha fazla sorumluluğu nasıl üstlendiğini açıklar.
 
 - **Kültürel ve [[governance|kurumsal]] bağlam.** [[constructivist|Yapılandırmacılığa]] komşu sosyokültürel çizgi, kültürel boyutun neyin bilgi sayıldığını, kimin otorite olduğunu ve çabanın ne anlama geldiğini şekillendirdiğini vurgular — bkz. [[young-people-learning-generative-ai-rapid-review-2026|Sydney PreK-12 hızlı incelemesinin]] öğrenenler–bağlamlar–kültürler çerçevesi.
 
@@ -74,15 +74,24 @@ Sosyokültürel kuram, AIED [[research-methods-aied|araştırmasını]] birkaç 
 
 ## Bilişsel yük ve üstbilişle bağlantı
 
-Sosyokültürel çizgi, [[cognitive-offloading|Bilişsel Yük Kuramıyla]] (destek, verimli çabayı ortadan kaldırmadan yükü yönetmelidir) ve [[metacognition|metabiliş]] (bölgedeki öğrenenler anlayışlarını etkin biçimde izler ve düzenler) sıkı biçimde bağlantılıdır. [[stanford-evidence-base-ai-k12-2026|Walker (2026)]], YZ araçlarının öğrenenleri ZPD’de tuttuğunda — onlar adına cevap vermek yerine — en iyi işlev gördüğüne dair [[k-12|K-12]] kanıtını bütünler; [[human-in-the-loop-ai|İnsan-Denetiminde yapay zeka]] araştırmaları ise insan ve YZ desteğinin birlikte öğrenenin bölgesini nasıl tanımladığını ele alır.
+Sosyokültürel çizgi, [[cognitive-load-theory|Bilişsel Yük Kuramıyla]] (destek, verimli çabayı ortadan kaldırmadan yükü yönetmelidir) ve [[metacognition|metabiliş]] (bölgedeki [[learners|öğrenenler]] anlayışlarını etkin biçimde izler ve düzenler) sıkı biçimde bağlantılıdır. [[stanford-evidence-base-ai-k12-2026|Walker (2026)]], YZ araçlarının öğrenenleri ZPD’de tuttuğunda — onlar adına cevap vermek yerine — en iyi işlev gördüğüne dair [[k-12|K-12]] kanıtını bütünler; [[human-in-the-loop-ai|İnsan-Denetiminde yapay zeka]] araştırmaları ise [[human-ai-collaboration|insan ve YZ desteğinin]] birlikte öğrenenin bölgesini nasıl tanımladığını ele alır.
 
 - **Aracı ajan olarak üretken YZ (2026):** Vygotsky çizgisindeki aracılıktan yararlanan bir kuram makalesi, üretken YZ’yi yalnızca bir araç/aracılık aracı olarak değil, öğrenme etkinliğine etkin biçimde katılan bir *aracı ajan* olarak yeniden çerçevelemeyi önerir; sosyokültürel kuramın merkezindeki araç-karşı-toplumsal etkileşim sınırını belirsizleştirir ([[generative-ai-mediational-agent-sociocultural-2026|Warschauer, 2026]]). Bu, üretken modelleri pasif enstrümanlar değil ortak katılımcılar olarak konumlandırır; aracılığın, [[agency|öğrenen etkenliği]] ve öğrenen–YZ ilişkisinin [[learning-sciences|öğrenme bilimlerinde]] nasıl kuramsallaştırıldığına ilişkin çıkarımlar doğurur.
+
+## Uygulama için çıkarımlar
+
+- Eğitmenler, öğrenciler üzerine kurmadan önce YZ tarafından üretilen ipuçlarını hatalar açısından denetleyebilir; çünkü kendi kendine tutarlılık istemi eklenene kadar önemli bir kısmı kalite denetimlerinden geçemedi.
+- Öğretim tasarımcıları, desteği ne zaman sönümleyeceğine yanıtın uzunluğundan değil öğrenenin turunun neyi hedeflediğinden karar verebilir ve sessiz bir öğreneni ilerlemeye hazır saymaktan kaçınabilir.
+- Fakülte geliştiricileri, bir özel öğretmeni ürettiği kazanımların yanı sıra yetkinlik arttıkça desteği geri çekip çekmediğiyle değerlendirebilir.
+- Müfredat tasarımcıları, YZ'nin hangi işi taşıyabileceğine karar vermeden önce görevleri ikame, yardım, tamamlayıcı ve müzakere edilemez bölgelerine ayırabilir ve öğrenenler beceri kazandıkça bu ayrımı gözden geçirebilir.
+- Öğretim eğitimcileri, öğrenenlerin araca boyun eğmek yerine onu yönlendirmesi için denetleyici etkenlik, epistemik tetiklik ve yansıtıcı öz düzenleme gibi insan öncelikli alışkanlıkları öğretebilir.
+- Araştırmacılar, konuşma hamlelerini tanımlarken konuşmasını kodladıkları gençleri dahil edebilir ve öğrenci yorumlarının yetişkin ve model çerçevelemesinden nerede saptığını bildirebilir.
 
 ## Yaygın yanlış anlamalar
 
 **"Sosyokültürel kuram, bireysel bilişe bir ek olarak öğrenmedeki toplumsal etkenlerle ilgilidir."** Daha güçlü iddia, bilişin bireysel kafaların içinde bulunmak yerine **insanlar, yapıtlar ve ortamlar arasında dağıtıldığıdır**. Bu görüşte YZ, öğrenenin bilişine eklenen dışsal bir yardımcı değil, bilişin içinde işlediği sistemin bir bileşenidir; bu da neyin ölçülmesi gerektiğini değiştirir.
 
-**"Biliş dağıtılmışsa, bireysel değerlendirme yanlış şeyi ölçer."** Ölçümü ortadan kaldırmaz, yorumunu değiştirir. Değerlendirmenin yakaladığı şey, o anda sistemde neyin bulunduğuna bağlıdır; destekli ve desteksiz performansın ayrışmasının nedeni budur: bunlar farklı yapılandırmaların ölçümleridir.
+**"Biliş dağıtılmışsa, bireysel değerlendirme yanlış şeyi ölçer."** Ölçümü ortadan kaldırmaz, yorumunu değiştirir. [[assessment|Değerlendirme]]nin yakaladığı şey, o anda sistemde neyin bulunduğuna bağlıdır; destekli ve desteksiz performansın ayrışmasının nedeni budur: bunlar farklı yapılandırmaların ölçümleridir.
 
 **"Bir gruba araç eklemek yalnızca grubun verimliliğini değiştirir."** İşbölümünü değiştirir; kuramın analiz birimi de budur. Sorularının çoğunu bir etmene yönlendiren bir grup, çıktı değişmese bile bilişsel işi yeniden dağıtmıştır.
 

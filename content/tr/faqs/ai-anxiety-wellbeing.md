@@ -1,7 +1,7 @@
 ---
 title: "YZ Öğrenci Kaygısını ve İyi Oluşu Nasıl Etkiler, ve Ne Yapabiliriz?"
 created: "2026-10-14T22:00:00-04:00"
-updated: "2026-11-15T16:08:48-05:00"
+updated: "2026-12-26T02:59:36-05:00"
 connected_faqs: [how-ai-impacts-students, study-with-ai]
 weight: 60
 type: faq
@@ -11,7 +11,7 @@ research_method: [survey, structural equation modeling]
 audience: [instructors, administrators]
 level: [higher ed, secondary, k 12]
 translation_of: faqs/ai-anxiety-wellbeing
-source_updated: "2026-12-15T17:05:00-05:00"
+source_updated: "2026-12-22T08:30:00-05:00"
 translation_note: "Bu İngilizce sayfanın bir ana dili konuşanı tarafından gözden geçirilmemiş otomatik çevirisidir."
 contributors: [editor]
 ai_assist:
@@ -50,6 +50,8 @@ Bir meslektaşınıza vereceğiniz yanıt: YZ kaygısını besleyen şeylerin ç
 [[kim-ai-anxiety-comprehensive-analysis|Kim et al.]], YZ kaygısını YZ'nin hızlanmasının ürettiği tedirginlik ya da korku olarak tanımlıyor. Onu eski otomasyon kaygısından ayırıyorlar, çünkü YZ elle yapılan görevleri değil bilişsel ve profesyonel rolleri tehdit ediyor; YZ ile değiştirilme korkusunu birincil bileşen, kontrolsüz YZ büyümesini, [[privacy|mahremiyet]] kaygılarını, YZ üretimi dezenformasyonu ve YZ yanlılığını ikincil nedenler olarak sayıyorlar. Bunu önünüzdeki öğrenciye karşı okuyun: yerine konmaktan korkan öğrenci geçen hafta gösterdiğiniz araçtan değil, girmekte olduğu işgücü piyasasından korkuyor.
 
 Kariyer kaygısı bunun kanıtı en iyi olan sürümüdür. [[ustun-ai-anxiety-job-finding-anxiety-2026|Üstün ve Danacıoğlu (2026)]] 35 Türk üniversitesinde 1.057 öğrenciyle anket yaptı ve daha yüksek YZ kaygısı ile YZ'ye karşı daha olumsuz tutumların, mezuniyet sonrası iş bulma kaygısının daha yüksek olmasıyla birlikte gittiğini buldu. Kadın, sosyal bilimler ve ikinci sınıf öğrencileri bunu daha çok bildirdi. [[dag-ai-perceptions-career-anxiety-health-2026|Dağ et al. (2026)]] 821 sağlık bilimleri öğrencisi arasında YZ kaygısı ile iş arama kaygısı arasında orta düzeyde pozitif bir bağıntı buldu (r = 0,233, p < 0,001); YZ kaygısı sosyo-demografik değişkenler kontrol edildikten sonra da anlamlı bir yordayıcı olarak kaldı (β = 0,234, p < 0,001). [[duan-ai-anxiety-career-decisions-college-2026|Duan et al. (2026)]] soruyu sonuçlara kadar götürdü: 315 Çinli üniversite öğrencisiyle kurulan bir yapısal eşitlik modelinde YZ kaygısı, kariyer uyum yeteneğini zayıflatarak kariyer kararlarını hem doğrudan hem dolaylı olarak olumsuz yordadı ve bu aracılı yol toplam etkinin %63,35'ini oluşturdu.
+
+Daha sonraki bir kesitsel anket, Ürdün'deki dört üniversitede 820 mühendislik ve BT lisans öğrencisiyle yüksek YZ kaygısı, düşük dijital iyi oluş ve orta düzeyde gelecek kariyer kaygısı buldu ve üçü güçlü biçimde bağıntılıydı. Kadın öğrenciler ve BT öğrencileri akranlarına göre daha yüksek kaygı ve kariyer kaygısı bildirdi. Yazarlar, dijital dengenin bağıntıyı kısmen taşıdığı bir YZ-kariyer stres modeli öneriyor, ancak tüm ölçümler tek bir ankette geliyor ve yolu ortaya koyamıyor ([[al-nasah-anxiety-digital-well-being-future-2026|AL-Nasa'h et al. (2026)]]).
 
 Sıradan bir uyum sağlama, öğrencinin bunu henüz iyi kullanmayı bilmediğini söylemesi gibi kulağa gelir. Ses, bitirmenin bir anlamı yokmuş gibi çıkmaya başladığında, öğrenci yakınmak yerine geri çekildiğinde ya da kaygıyı tek başına taşıdığında, çünkü dile getirmek zayıflık kabul etmek gibi geliyordur, dikkatinizi verin. Son örüntü, [[culturally-aware-student-stress-chatbot-2026|Bashir ve Afzal (2026)]]'ın Pakistanlı üniversite öğrencileri arasında tanımladığı örüntüdür; orada açılmanın bir damgalama bedeli var.
 

@@ -1,7 +1,7 @@
 ---
 title: "Çevre Eğitimi"
 created: "2026-10-14T07:18:39-04:00"
-updated: "2026-12-12T17:20:00-05:00"
+updated: "2026-12-26T02:59:36-05:00"
 type: concept
 foundations: [ai-education]
 pedagogy: [inquiry-based-learning, situated-learning, critical-pedagogy]
@@ -11,7 +11,7 @@ institutions: [educational-policy-ai, governance]
 discipline: [environmental education]
 confidence: medium
 translation_of: concepts/environmental-education
-source_updated: "2026-12-04T10:35:49-05:00"
+source_updated: "2026-12-21T06:13:49-05:00"
 translation_note: "Bu İngilizce sayfanın bir ana dili konuşanı tarafından gözden geçirilmemiş otomatik çevirisidir."
 contributors: [editor]
 ai_assist:
@@ -38,13 +38,13 @@ connected_articles: [daniel-ai-sustainability-scoping-review-2026, ai-assisted-i
 ## Düşünülmesi Gerekenler
 
 - “YZ ve çevre eğitimi” ifadesi çok farklı iki şey anlamına gelebilir: iklim ve sürdürülebilirlik *hakkında* öğretmek için YZ kullanmak ve sınıflarda *YZ kullanmanın* çevresel maliyetini azaltmak. Kurumunuzda hangisini duyuyorsunuz — ve hangisine bütçe kalemi ayrılmış?
-- Eğer bir üniversite iklim bilimini, her öğrencinin dizüstü bilgisayarında çalışan enerji yoğun bir [[llm|büyük dil modeli]] ile öğretiyorsa, çevre eğitimini mi ilerletmiştir, yoksa onu mu zayıflatmıştır? Cevabın “ikisi de” olması için neyin doğru olması gerekirdi?
+- Eğer bir [[higher-ed|üniversite]] iklim bilimini, her öğrencinin dizüstü bilgisayarında çalışan enerji yoğun bir [[llm|büyük dil modeli]] ile öğretiyorsa, çevre eğitimini mi ilerletmiştir, yoksa onu mu zayıflatmıştır? Cevabın “ikisi de” olması için neyin doğru olması gerekirdi?
 - [[ai-assisted-inquiry-ssi-climate|Bir deney]], YZ destekli sorgulamanın yalnızca sorgulamaya kıyasla iklim karar alma becerisini iyileştirdiğini ve kazanımların en zayıf adımlarda yoğunlaştığını buldu. Sınıfınızda YZ destekli bir iklim ünitesine güvenir miydiniz ve önce neyi görmeniz gerekirdi?
 - Neredeyse hiçbir [[ai-education|AIEd]] makalesi hesaplama gücünü veya karbon ayak izini bildirmiyor. Bildirilmeyen [[sustainability|sürdürülebilirlik]] etkisi bir araştırma problemi mi, bir tedarik problemi mi, bir öğretim problemi mi, yoksa bunların hiçbiri mi?
 
 ## Giriş
 
-**Çevre eğitimi**, ekolojik sistemleri, iklimi ve insan–çevre karşılıklı bağımlılığını anlayışını, bunlara ilişkin eylem için gerekli eğilim ve yetkinliklerle birlikte geliştirir. Bu, kurumsal olarak genellikle Sürdürülebilir Kalkınma için Eğitim (ESD) ya da “yeşil eğitim” olarak çerçevelenir. Eğitimde YZ bağlamında bu terim, alanda her zaman adı konmadan boy gösteren bir gerilim taşır. Gerilim, **çevre eğitimi için bir araç olarak YZ**’yi (iklim ve sürdürülebilirlik içeriğini üretici araçlarla öğretmek) **YZ’nin kendi çevresel ayak izi** (kurumların kullandığı modellerin karbon, su ve enerji maliyeti) ile birbirine karşı konumlandırır. Bunlar farklı kanıtlara, aktörlere ve çözümlere sahip farklı sorulardır; bazı makalelerin ve çoğu strateji belgesinin yaptığı gibi onları birbirine karıştırmak, kimin ne için sorumlu olduğunu söylemeyi olanaksız kılar.([[daniel-ai-sustainability-scoping-review-2026|Daniel, 2026]])([[aied-carbon-footprint-reporting|Eimler, 2026]])
+**Çevre eğitimi**, [[learners|öğrenenlerin]] ekolojik sistemleri, iklimi ve insan–çevre karşılıklı bağımlılığını anlayışını, bunlara ilişkin eylem için gerekli eğilim ve yetkinliklerle birlikte geliştirir. Bu, kurumsal olarak genellikle Sürdürülebilir Kalkınma için Eğitim (ESD) ya da “yeşil eğitim” olarak çerçevelenir. Eğitimde YZ bağlamında bu terim, alanda her zaman adı konmadan boy gösteren bir gerilim taşır. Gerilim, **çevre eğitimi için bir araç olarak YZ**’yi (iklim ve sürdürülebilirlik içeriğini [[generative-ai|üretici]] araçlarla öğretmek) **YZ’nin kendi çevresel ayak izi** (kurumların kullandığı modellerin karbon, su ve enerji maliyeti) ile birbirine karşı konumlandırır. Bunlar farklı kanıtlara, aktörlere ve çözümlere sahip farklı sorulardır; bazı makalelerin ve çoğu strateji belgesinin yaptığı gibi onları birbirine karıştırmak, kimin ne için sorumlu olduğunu söylemeyi olanaksız kılar.([[daniel-ai-sustainability-scoping-review-2026|Daniel, 2026]])([[aied-carbon-footprint-reporting|Eimler, 2026]])
 
 ## “YZ ile çevre eğitimi” adı verilen iki şey
 
@@ -60,6 +60,8 @@ En güçlü kanıt, iklim değişikliğini sosyo-bilimsel bir konu olarak kullan
 [[curriculum-design|Müfredat]] düzeyinde, AI-SEE çerçevesi YZ’yi ek bir sürdürülebilirlik modülü olarak değil, dört sütun üzerinde (zeka odaklı, yeşil güçlendirmeli, sorumluluk öncülüğünde, uygulamayla bütünleşik) bir [[engineering-education|mühendislik müfredatına]] entegre eder; 144 öğrencili bir pilot, sürdürülebilirlik bilincinde ve davranışsal [[student-engagement|katılımda]] kişisel, akademik, mesleki ve sosyal düzeylerde kazanımlar bildirdi. Yazarlar bunun tek kurumdan, kendi bildirimine dayalı, tek zaman noktasında yapılmış, Çin’deki bir ulaştırma programına ait görüşme kanıtı olduğunu belirtmektedir.([[liu-ai-sustainable-engineering-education-2026|Liu, 2026]])
 
 Tasarım tarafını iki daha küçük çalışma kapsıyor. Sürdürülebilir Kalkınma Pedagojisi kısıtları altında YZ destekli [[learning-design|öğretim tasarımı]], öğretmen adaylarının ders planlarını inandırıcı olmayacak kadar büyük bir etkiyle iyileştirdi (d = 2.80, 28 ekip, kontrol grubu yok). Ayrı olarak, 122 hizmet içi öğretmenle yapılan bir yapı eşitliği çalışması, bilim ve yeşil enerji görevlerinde *pratik* YZ kullanımının ve ESD ile uyumlu materyaller geliştirmeye katılımın YZ entegrasyon yetkinliğini öngördüğünü, soyut YZ bilgisinin ve tutumların ise öngörmediğini buldu — ancak ikili kategorili bir [[self-report-measures|anket]] ve zayıf bir bilgi yapısı, sonucun ne kadar genellenebileceğini sınırlıyor.([[talebzadeh-ai-green-education-2026|Talebzadeh, 2026]])([[riandi-teacher-ai-green-energy-education-2026|Riandi, 2026]])
+
+Bu literatürde iletişim eksik bir çıktıdır. [[beghi-teaching-environmental-science-communication-multimodal-2026|Beghi ve ark. (2026)]], mikro, mezo ve makro düzeylerde çevre bilimi iletişimi için üç düzeyli bir çerçeve önerir ve bunu buzulbilim patikaları, bir karbon ayak izi oyunu ve GenAI ile zenginleştirilmiş bir sergi dahil altı uygulamalı vaka üzerinden keşfeder. Çok kipliliği tekrarlayan ilke olarak bildirirler ve sürükleyici ve YZ destekli biçimlerin katılımı genişletebileceğini not ederler; ancak değerlendirme düzensiz kalmıştır ve çerçeve doğrulanmış bir model değil, keşifsel bir iskeledir.
 
 Açık hava ve saha temelli ortamlar kendi başına bir damar oluşturur ve en ince olanıdır. Bir ön derleme 60 kayıt belirlemiş, 24 tam metni değerlendirmiş ve açık hava eğitiminde YZ üzerine 12 çalışmayı kapsama almıştır; uygulamalar destekli sınıflandırma, veri kalitesi, dokümantasyon ve hipotez üretiminde yoğunlaşmış, neredeyse tamamı ortaöğretim ya da araştırma ortamlarında gerçekleşmiştir ve yazarlar öğrenme çıktılarında iyileşmeye dair sağlam bir kanıt bulamamıştır. Altı aşamalı döngüleri [[inquiry-based-learning|sorgulamayı]] ilk sıraya koyar: YZ yalnızca dördüncü aşamada, öğrenciler hipotezlerini onsuz ortaya koyduktan sonra devreye girer ve her çıktı gözlem, saha kılavuzları ve eğitimciye karşı denetlenir ([[peluso-cassese-outdoor-education-ai-framework-2026|Peluso Cassese ve ark., 2026]]).
 
@@ -80,7 +82,7 @@ Bu literatürü düzenleyen [[meta-analysis-systematic-review|kapsam incelemesi]
 ## Kanıtların henüz ortaya koymadıkları
 
 - **Çevre eğitimine özgü ayak izi kanıtı yok.** Karbon ve enerji sayıları genel LLM çalışmalarından ve bir CS bağlamı kıyaslamasından geliyor; YZ destekli bir iklim veya ESD müfredatının çevresel maliyetini ölçen hiçbir şey yok.
-- **Ayak izi müdahaleleri için öğrenme kazancı kanıtı yok.** Eko-geri bildirim laboratuvar benzeri bir çalışmada tercihleri değiştirdi; alışkanlıkları, değerlendirme sonuçlarını veya tedariki değiştirdiğini gösteren hiçbir şey yok.
+- **Ayak izi müdahaleleri için öğrenme kazancı kanıtı yok.** Eko-geri bildirim laboratuvar benzeri bir çalışmada tercihleri değiştirdi; alışkanlıkları, [[assessment|değerlendirme]] sonuçlarını veya tedariki değiştirdiğini gösteren hiçbir şey yok.
 - **Müfredat çerçeveleri için nedensel kanıt yok.** AI-SEE tek merkezli bir kendi bildirimli vaka ve E3-HOT uygulanmış çalışması olmayan bir tasarım planı; SDP ders tasarımı sonucunun kontrol grubu yok.
 - **Büyük ölçekli veya bağlamlar arası kanıt yok.** Buradaki her ampirik sonuç tek merkezli ve öğretmen çalışmaları zayıf ölçütlerle alınmış küçük amaçlı örneklemlere dayanıyor.
 - **İki yarı nadiren birlikte inceleniyor**, her ikisi de aynı sınıfı ilgilendirmesine rağmen.

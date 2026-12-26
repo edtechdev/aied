@@ -11,10 +11,10 @@ connected_concepts: [scaffolding, desirable-difficulties, prior-knowledge, cogni
 connected_faqs: [when-should-an-ai-tutor-help, ask-ai-for-help-not-answers]
 connected_articles: [hahn-ai-worked-examples-physics-undergraduate-2026, rachatasumrit-example-problem-ratio-2026, yusuf-genai-expertise-reversal-cognitive-load-2026, adaptive-scaffolding-cognitive-engagement-its, llm-adaptive-programming-error-explanations-2026, naim-bypass-offload-scaffold-llm-learning-2026, ai-particle-physics-education-redesign-2026, helpcoach-ai-help-seeking-scaffolding-2026, zhang-perceptual-scaffolding-desirable-difficulties-math-2026]
 created: "2026-11-28T18:50:00-05:00"
-updated: "2026-12-26T02:59:06-05:00"
+updated: "2026-12-26T02:59:36-05:00"
 assessment: [dialogic-feedback]
 translation_of: concepts/worked-examples
-source_updated: "2026-11-28T16:10:00-05:00"
+source_updated: "2026-12-22T07:40:10-05:00"
 translation_note: "Bu İngilizce sayfanın bir ana dili konuşanı tarafından gözden geçirilmemiş otomatik çevirisidir."
 contributors: [editor]
 ai_assist:
@@ -26,7 +26,7 @@ ai_assist:
 
 *Bu İngilizce sayfanın bir ana dili konuşanı tarafından gözden geçirilmemiş otomatik çevirisidir.*
 
-> **Çözümlü örnekler** — bir öğrenenin benzerlerini yardımsız denemeden önce incelediği, tümüyle ya da kısmen çözülmüş problemler. Öğretimsel iddia şudur: acemiler çalışma belleğini problem ifadesini bir çözüm yoluna çevirmek için harcar ve bir örnek o yolu gösterir, böylece çaba onu aramaya değil anlamaya gider. İddia çoğunlukla ilgili [[prior-knowledge|ön bilgiye]] sahip olmayan öğrenenler için ve çoğunlukla olgulardan çok beceriler için geçerlidir; bu yüzden çözümlü örnekler öğretimin varsayılan mobilyası olarak değil, planlanmış bir iskele olarak daha iyi işler.
+> **Çözümlü örnekler** — bir [[learners|öğrenenin]] benzerlerini yardımsız denemeden önce incelediği, tümüyle ya da kısmen çözülmüş problemler. Öğretimsel iddia şudur: acemiler çalışma belleğini problem ifadesini bir çözüm yoluna çevirmek için harcar ve bir örnek o yolu gösterir, böylece çaba onu aramaya değil anlamaya gider. İddia çoğunlukla ilgili [[prior-knowledge|ön bilgiye]] sahip olmayan öğrenenler için ve çoğunlukla olgulardan çok beceriler için geçerlidir; bu yüzden çözümlü örnekler öğretimin varsayılan mobilyası olarak değil, planlanmış bir iskele olarak daha iyi işler.
 
 ## Dikkate Alınması Gereken Sorular
 
@@ -42,9 +42,11 @@ ai_assist:
 
 Bu ayrım YZ destekli öğretimde ders kitaplarındakinden daha çok önemlidir; çünkü bir özel öğretmen herhangi bir problem için herhangi bir anda örnek üretebilir. Bu erişilebilirlik, tasarlanmış bir iskeleyi ortamın kendisine gömülü bir iskeleye dönüştürür ve öğrenme çıktılarına karar verilen yer ikisi arasındaki farktır.
 
+[[cognitive-apprenticeship|Bilişsel çıraklık]]ta çözümlü bir örnek bir konuşmanın başlangıcı olabilir. Uzman bir yöntem seçmeden önce durun. Seçimi hangi ipucu etkilemeli? Öğrenenlerin açıklamalarını uzmanınkiyle karşılaştırmalarına ve kararı yeni bir problemde denemelerine izin verin.
+
 ## Neden işe yarıyorlar ve kimler için
 
-Mekanizma dikkatle ilgilidir. Bir öğrenenin ilgili ön bilgisi yoksa bir problem ifadesi ve boş bir sayfa dikkati yordam seçiminde tüketir ve yapıyı anlamaya az şey kalır. Bir örnek yapıyı sağlar; böylece aynı dikkat her adımın neden onu izlediğine gidebilir.
+Mekanizma [[cognitive-psychology|dikkat]]le ilgilidir. Bir öğrenenin ilgili ön bilgisi yoksa bir problem ifadesi ve boş bir sayfa dikkati yordam seçiminde tüketir ve yapıyı anlamaya az şey kalır. Bir örnek yapıyı sağlar; böylece aynı dikkat her adımın neden onu izlediğine gidebilir.
 
 [[yusuf-genai-expertise-reversal-cognitive-load-2026|Yusuf'un GenAI desteğiyle deneyleri]] sınırı net biçimde gösterir. Destek, konu dışı yükü düşürdü ve desteksiz performansı en çok düşük uzmanlıktaki öğrenenlerde yükseltti; ayrıntılı yönlendirme onlara yardım etti. Daha yüksek uzmanlıktaki öğrenenlerde aynı yüksek yönlendirme konu dışı yükü artırdı ve puanları düşürdü; çünkü yönlendirme artık ödünç alınacak yapı değil işlenmesi gereken materyal hâline gelmişti. Bu uzmanlık tersine dönme etkisidir ve örnekleri bir kohort boyunca standartlaştırma cazibesine kapılan herkes için tek en önemli uyarıdır.
 
@@ -68,11 +70,15 @@ YZ destekli bir derste pratik risk, örneğin her zorluğa verilen ilk yanıt h�
 
 Yukarıdaki çalışmalardan iki tasarım kuralı çıkar. Birincisi, örneği öğrenilen bilgiye bağlayın — beceriler için örnek, olgular için alıştırma ve hatırlama. İkincisi, geri çekmeyi bir yargı kararı değil görünür bir kural yapın; böylece örneğe artık ihtiyaç duymayan bir öğrenci onu almaya devam etmez.
 
-Daha zor kural zamanlamayla ilgilidir. Henüz denememiş bir öğrenci bir örnekte neye bakacağını bilmez; verimli biçimde zorlanmış biri ise yapıyı görmeye hazırdır. Örneği bir denemeden sonra — başarısız bir denemeden sonra bile — yerleştirmek, örneğin bilgilendirmesi amaçlanan [[productive-failure|verimli mücadeleyi]] korur.
+Daha zor kural zamanlamayla ilgilidir. Henüz denememiş bir öğrenci bir örnekte neye bakacağını bilmez; verimli biçimde zorlanmış biri ise yapıyı görmeye hazırdır. Örneği bir denemeden sonra — başarısız bir denemeden sonra bile — yerleştirmek, örneğin bilgilendirmesi amaçlanan [[desirable-difficulties|verimli mücadeleyi]] korur.
 
-Üretken bir çözücüye erişim, statik bir örnek sunmaktan farklı bir tasarım problemidir. [[chiappe-productive-cognitive-latency-2026|Chiappe, Ortega González ve Dans Álvarez de Sotomayor (2026)]] *verimli bilişsel gecikme* önerir: yapılandırıcı açıdan değerli bir işlemin, sistem onu çözmeden önce öğrenen tarafından hâlâ yapılması gereken düzenlenmiş aralık. Adlandırdıkları paradoks, örnek kullanımını yöneten aynı asimetridir: daha çok bilgisi olan öğrenenler yardımı daha iyi değerlendirebilir; böylece düzenlenmemiş erişim, kapatması amaçlanan açığı genişletir. Kuralları, aralığın sabit bir gecikmeye bırakılmak yerine tasarlanmasıdır.
+[[generative-ai|Üretici bir çözücü]]ye erişim, statik bir örnek sunmaktan farklı bir tasarım problemidir. [[chiappe-productive-cognitive-latency-2026|Chiappe, Ortega González ve Dans Álvarez de Sotomayor (2026)]] *verimli bilişsel gecikme* önerir: yapılandırıcı açıdan değerli bir işlemin, sistem onu çözmeden önce öğrenen tarafından hâlâ yapılması gereken düzenlenmiş aralık. Adlandırdıkları paradoks, örnek kullanımını yöneten aynı asimetridir: daha çok bilgisi olan öğrenenler yardımı daha iyi değerlendirebilir; böylece düzenlenmemiş erişim, kapatması amaçlanan açığı genişletir. Kuralları, aralığın sabit bir gecikmeye bırakılmak yerine tasarlanmasıdır.
 
-## Pratik rehberlik
+## İnceleme sırasında öğrenen tıkandığında
+
+Bir öğrenen “akıl yürütmeni açıkla” sözcüklerini anlayabilir ve yine de bir açıklamanın nasıl göründüğü hakkında hiçbir fikri olmayabilir. [[dialogic-feedback|Bir geri bildirim alışverişi]] sırasında farklı bir çözümden iki satır gösterin. İkinci satırın birincisinden neden izlediğini yüksek sesle düşünün. Sonra öğrenenden kendi örneğindeki eksik bağlantıyı sağlamasını isteyin.
+
+## Uygulama için çıkarımlar
 
 - **Örnekleri alıştırmanın önüne koyun, yerine değil.** Çözülmüş bir vakayı inceleyin, sonra benzerini yardımsız deneyin, sonra karşılaştırın. Öğrenmenin pekiştiği yer karşılaştırmadır.
 - **Örneği ön bilgiyle eşleştirin.** İlgili altyapıya sahip öğrenciler daha az kazanır ve gerileyebilir; önce denemelerine izin verin ve örneğe başvuru kaynağı olarak baksınlar.

@@ -1,7 +1,7 @@
 ---
 title: Geri Bildirim Okuryazarlığı
 created: "2026-10-14T21:40:00-04:00"
-updated: "2026-12-15T20:30:00-05:00"
+updated: "2026-12-26T02:59:36-05:00"
 type: concept
 connected_faqs: [writing-instruction-ai-best-practices, ai-feedback-at-scale, disagree-with-ai-feedback]
 connected_podcasts: [correct-answer-trap]
@@ -12,7 +12,7 @@ assessment: [ai-feedback-quality, feedback, feedback-literacy, formative-assessm
 discipline: [writing education]
 confidence: high
 translation_of: concepts/feedback-literacy
-source_updated: "2026-12-13T08:05:00-05:00"
+source_updated: "2026-12-25T09:13:59-05:00"
 translation_note: "Bu İngilizce sayfanın bir ana dili konuşanı tarafından gözden geçirilmemiş otomatik çevirisidir."
 contributors: [editor]
 ai_assist:
@@ -64,11 +64,15 @@ Geri bildirim okuryazarlığı yaygın biçimde birbiriyle ilişkili yetenekler 
 - **Geri bildirim üzerine hareket etmek** — geri bildirimi somut revizyonlara veya yaklaşımdaki değişikliklere dönüştürmek ([[feedback|Feedback Loop]], [[self-regulated-learning|öz düzenlemeli öğrenme]]).
 - **Değerlendirme otoritesini yargılamak** — [[student-perspectives-ai-writing-grading-2026|AlGhamdi (2026)]] tarafından öne sürülen bir başka kapasite: geri bildirime değer verme, yargıda bulunma, duyguları yönetme ve eyleme geçmenin yanında, YZ tarafından üretilen geri bildirim üzerine akıl yürüten öğrencilerin geri bildirim niteliğini yargılamaktan ayrı olarak *hangi kaynağın değerlendirme otoritesine sahip olduğunu* yargılaması gerekiyordu. Katılımcılara hem notu hem geri bildirimi ChatGPT ürettiği söylendiğinden, geri bildirim okuryazarlıkları yalnızca içerik üzerinde değil, değerlendirmenin kaynağı ve meşruiyeti üzerinde çalıştı ve pasif kabul yerine öğretim elemanı doğrulaması talepleri üretti.
 
+Bu yapının üzerinde bir ölçüm sorusu asılı durur. Üretken YZ ile yazan 741 Çinli EFL lisans öğrencisinde, özgül geri bildirim okuryazarlığı ve metabilişsel düzenleme faktörleri ayırt edilebilir kaldı, ancak iki geniş üst düzey faktör 0,965 ile 0,971 arasında ilişkiliydi ve tek bir ortak faktör de yaklaşık aynı uyumu gösterdi ([[li-feedback-literacy-metacognitive-regulation-l2-writing-2026|Li ve ark. (2026)]]). İkisini ilişkili, ama aynı yetenekler olarak ele alın.
+
 ## Geri bildirim okuryazarlığı araştırmada nasıl görünüyor
+
+İstem tasarımı, ChatGPT’nin argüman denemelerindeki hataları ne kadar iyi saptadığını değiştirir ve kazanımlar bağlama duyarlı hata türlerinde yoğunlaşır. [[luo-impact-prompt-sophistication-chatgpts-output-2026|Luo ve ark. (2026)]], 30 Çinli lisans öğrencisinin denemesi üzerinde genel bir istemi, hata kategorileri, tanımlar ve her biri için bir örnek sağlayan iki alan özgül istemle karşılaştırmış ve Grammarly’yi ölçüt almıştır. Genel istem Grammarly’nin gerisinde kalmış, sıfır örnekli alan istemi ona eşitlenmiş, tek örnekli istem ise onu geçmiş; kesinlik yüksek kalmıştır. Yalnızca hata saptaması puanlanmış ve ChatGPT-4 varsayılan ayarlarla ücretli web arayüzü üzerinden çalıştırılmıştır.
 
 - **YZ geri bildiriminin değerini dengeleyici biçimde etkileyen geri bildirim okuryazarlığı:** [[mendoza-ai-feedback-feedback-literacy-srl|Mendoza et al. (2026)]], geri bildirim okuryazarlığının ChatGPT kabulü ile [[self-regulated-learning|öz düzenlemeli öğrenme]] arasındaki bağlantıyı dengeleyici biçimde etkilediğini gösterir: okuryazarlığı daha güçlü olan öğrenciler YZ geri bildiriminden daha büyük öz-düzenlemeli öğrenme yararı algılar, okuryazarlığı daha zayıf olanlar ise asgari hatta olumsuz ([[cognitive-offloading|Over-Reliance]]) etkiler gösterir. Geri bildirim okuryazarlığı, öğrencilerin YZ geri bildirimini “anlamlandırıp anlamlandıramayacağı”na ilişkin bir sınır koşuludur.
 
-- **YZ ile insan karşılaştırması okuryazarlıkla tersine dönebilir.** Sabit bir insan referansına karşı, okuryazarlığı daha zayıf olan öğrenenler eğitimcilerin yazdığı yorumlardan çok YZ geri bildiriminden daha fazla kazanç elde etti; ortalama okuryazarlıkta ise koşullar eşdeğerdi ([[cao-one-layer-two-layer-ai-feedback-2026|Cao et al. (2026)]]). Okuryazarlıkla olan iki etkileşim de negatifti: hemen yanıt artı açıklama için B = -2.72, SE = 1.09, p = .013 ve ipucu önce gelen katmanlama için B = -2.10, SE = 0.96, p = .029. Bu, daha güçlü okuryazarlığın YZ'den daha fazla kazanç öngördüğünü bulan [[mendoza-ai-feedback-feedback-literacy-srl|Mendoza et al. (2026)]] ile çelişir. Karşılaştırma adlandırıldığında ikisi bağdaşır: Mendoza yalnızca YZ'den sağlanan kazancı ölçer, Cao ise YZ'yi bir insan alternatifine karşı ölçer. Güvenilirlik ölçülüydü (11 madde, α = .62), dolayısıyla etkileşimler göstergeseldir.
+- **YZ ile insan karşılaştırması okuryazarlıkla tersine dönebilir.** Sabit bir insan referansına karşı, okuryazarlığı daha zayıf olan [[learners|öğrenenler]] eğitimcilerin yazdığı yorumlardan çok YZ geri bildiriminden daha fazla kazanç elde etti; ortalama okuryazarlıkta ise koşullar eşdeğerdi ([[cao-one-layer-two-layer-ai-feedback-2026|Cao et al. (2026)]]). Okuryazarlıkla olan iki etkileşim de negatifti: hemen yanıt artı açıklama için B = -2.72, SE = 1.09, p = .013 ve ipucu önce gelen katmanlama için B = -2.10, SE = 0.96, p = .029. Bu, daha güçlü okuryazarlığın YZ'den daha fazla kazanç öngördüğünü bulan [[mendoza-ai-feedback-feedback-literacy-srl|Mendoza et al. (2026)]] ile çelişir. Karşılaştırma adlandırıldığında ikisi bağdaşır: Mendoza yalnızca YZ'den sağlanan kazancı ölçer, Cao ise YZ'yi bir insan alternatifine karşı ölçer. Güvenilirlik ölçülüydü (11 madde, α = .62), dolayısıyla etkileşimler göstergeseldir.
 
 - **GenAI kullanımından kritik düşünmeye giden yol olarak geri bildirim okuryazarlığı:** 421 Çinli [[undergraduate-education|lisans öğrencisinde]], GenAI kullanımının [[self-report-measures|öz bildirimli]] kritik düşünmeyle ilişkisi neredeyse tamamen GenAI geri bildirim okuryazarlığı üzerinden yürüdü (β = 0.185, toplam etkinin %71,98’i) ve bu yol, yansımalı düşünme arttıkça güçlendi (dengelemeli aracılık indeksi = 0.030) ([[yan-genai-use-critical-thinking-feedback-literacy-2026|Yan et al. (2026)]]).
 
@@ -98,22 +102,47 @@ Geri bildirim okuryazarlığı yaygın biçimde birbiriyle ilişkili yetenekler 
 - **YZ geri bildirimiden öz-düzenlemeye giden yol geri bildirim okuryazarlığıdır.** 520 Çinli lisans öğrencisiyle yapılan iki dalgalı bir çalışmada [[yuan-genai-feedback-writing-self-regulation-2026|Yuan (2026)]], üretken YZ geri bildirimi kullanımı ile sonraki yazma öz-düzenlemesi arasındaki ilişkinin %32,4’ünün geri bildirim okuryazarlığı tarafından taşındığını, buna karşılık düşük yazma kaygısı yoluyla yalnızca %9,1’inin taşındığını bulmuştur.
 
 - **Sorgulama, yalnızca daha fazla aramak değil, kendi başına bir yetenektir.** 489 Çinli lisans öğrencisiyle doğrulanan 26 maddelik bir YZ geri bildirim okuryazarlığı davranış ölçeği, bilgi aramayı *sorgulama ve etkileşimden* ayırır: gerekçe sormak, bir öneriye itiraz etmek ve ona karşı kanıt sunmak ([[hwang-ai-feedback-literacy-behavior-scale-2026|Hwang, Ma ve Tu (2026)]]). Madde ağı, güvenilirlik yargısını ve eleştirel etkileşimi tek bir yoğun kümede toplamış; önerinin kişinin ihtiyacına uyup uymadığını yargılamak ve onu mevcut göreve uygulamak ise diğer boyutlara en güçlü köprüler olmuştur.
+- **Bir öneriyi görmeden önce yargıya bağlanmak, kullanımı değiştirir.** 520 lisans öğrencisiyle yapılan randomize bir deneyde, bir GPT-4o önerisini görmeden önce bir revizyon seçen öğrenciler, öneri onlarla çeliştiğinde daha iyi revizyon yapmış (100 puanlık deneme rubriğinde 8,22'ye karşı 4,98 puan), daha az öneri benimsemiş ve benimsediklerinin daha çoğunu bütünleştirmiştir ([[yu-ai-recommendation-disagreement-revision-2026|Yu (2026)]]).
 
 ## Geri bildirim okuryazarlığı neden Eğitimde YZ açısından önemli
+
+YZ geri bildirim araştırması, yorum niteliğini ölçmüş ama öğrencilerin yorumları revizyon yapmak için kullanıp kullanmadığını ihmal etmiştir. [[helm-stop-perfecting-feedback-start-supporting-2026|Helm ve Hesse (2026)]], kavramsal bir görüş yazısında birçok ilkokul ve ortaokul öğrencisinin otomatik geri bildirimi yok saydığını ya da yalnızca yüzeysel özelliklere uyguladığını savunur ve bunu eksik biçimlendirici rutinlere ve sınırlı öz düzenlemeli öğrenmeye bağlar. Çok aşamalı bir model önerirler: bireysel revizyon, akran tartışması, bütün sınıf yansıtması. Öğretmen, metin niteliğinin yargıcı yerine yorumlamanın kolaylaştırıcısı olur. Argüman kavramsaldır ve yeni veriye değil önceki çalışmalara dayanır.
 
 YZ, geri bildirimi hem değerlendirim okuryazarlığının oyununu yükselten iki yönde değiştirir. Birincisi, YZ geri bildirimin *hacmini ve anlıklığını* belirgin biçimde artırır ([[ai-feedback-quality|YZ geri bildirim kalitesi]], [[feedback|Feedback Loop]]), dolayısıyla öğrenciler sınıflandırıp değerlendirmek zorunda oldukları çok daha fazla geri bildirimle karşılaşır. İkincisi, YZ tarafından üretilen geri bildirim ayırt edilebilir riskler taşır — hatalılık, [[hallucination-risk|hallucination]] ve “ustalık yanılsaması” — bu da [[critical-thinking|critical evaluation]] becerileriyle Aşırı Bağımlılık ve [[llm-fallacy-misattribution|misattribution]] konusundandaki tetikte olmayı gerekli kılar. Geri bildirim okuryazarlığı bu nedenle [[ai-literacy|YZ okuryazarlığı]] çekirdek bir bileşeni haline gelir: yalnızca bir YZ’den geri bildirim için nasıl istek metni yazılacağını değil, geri bildirimin üzerine hareket etmeye değip değmeyeceğini ve onu görev tamamlamadan çok gerçek öğrenmeye nasıl dönüştüreceğini bilmeyi kapsar.
 
 [[ai-feedback-ecosystem-higher-education-2026|Bearman and colleagues (2026)]] bu listeye bir başka talebi ekliyor. Atölye çalışmalarında öğrenciler tek bir geri bildirim kaynağını yönetmiyor, bir ağı yönetiyordu: eğitimci yorumlarını YZ çıktısına, rubriklere, ders materyallerine ve akranlara karşı tarttılar ve insan geri bildirimi yavaş geldiğinde, onları yanıltmışsa sonra düzeltmek üzere bir bekleme düzeni olarak YZ ile çalışmaya devam ettiler. Yazarlar, öğrencilerin bu ilişkileri granüler görevden daha geniş yörüngeye kadar yöneterek kendi “döngüde insanları” olarak davranabileceklerini düşündürüyor — bu da başlı başına bir geri bildirim okuryazarlığı kapasitesidir. Yazarların uyarısı şudur: öğrencileri doğrulanmamış kaynaklara iten, ince veya geciken eğitimci yorumlarıdır.
 
+- **Değerlendirme niteliği iki ayrı yolu izledi.** Nguyen (2026), 556 üniversite öğrencisini üç dalga boyunca izlemiş ve daha yüksek insan–YZ işbirlikçi değerlendirme niteliğinin daha güçlü geri bildirim okuryazarlığıyla, bunun da öz düzenlemeli öğrenmeyle ve hem algılanan hem nesnel olarak puanlanan aktarımla ilişkili olduğunu bulmuştur. Aynı nitelik puanı daha az YZ aşırı bağımlılığıyla da ilişkiliydi. Tasarım gözlemseldir; dolayısıyla bu ilişkiler etki kanıtı değil, sınanabilir bir model olarak kalır ([[nguyen-human-ai-collaborative-assessment-transfer-2026|Nguyen, 2026]]).
+
+## Engel bir beceri mi yoksa bir fırsat mı?
+
+Bir öğrenene anonim bir örnek, bir yorum ve deneme için birkaç dakika verin. Öğrendiği öneriyi açıklayan ve örneği iyileştiren biri, yine de kendi işine son teslimden sonra dokunmamış olarak kalabilir. Öğrenenin bir beceriden yoksun olduğu sonucuna varmadan önce [[feedback-uptake|geri bildirim kullanımını]] durumlar arasında karşılaştırın.
+
+Öğrenci yorumu yanlış anlıyorsa [[dialogic-feedback|diyalojik geri bildirimi]] deneyin. Onlara sizin ne yapmalarını istediğinizi düşündüklerini sorun, ardından ifadenizin bunu aktarıp aktarmadığını denetleyin. Anlıyorlar ama uymak zorunda hissediyorlarsa, önerilen düzenlemenin bir hataya yol açacağı bir vakada [[disagree-with-ai-feedback|bir değerlendiriciye katılmamayı alıştırın]].
+
 ## İlgili kavramlarla bağlantılar
 
-Geri bildirim okuryazarlığı [[ai-feedback-quality|YZ geri bildirim kalitesi]] ve [[feedback|Feedback Loop]] (tamamladığı sunum tarafı), [[formative-assessment|biçimlendirici değerlendirme]] (beslediği değerlendirme döngüsü) ve [[self-regulated-learning|öz düzenlemeli öğrenme]] (desteklediği [[self-assessment|öz değerlendirme]] ve uyum) ile bağlantılıdır. YZ tarafından üretilen geri bildirime uygulandığında [[ai-literacy|YZ okuryazarlığı]]’nin bir alt kümesidir, işbirlikçi bağlamlarda [[peer-assessment|akran değerlendirmesi]] ile kesişir ve özellikle [[writing-education|yazma]] için sonuç açısından önemlidir. Ayrıca [[metacognition|metabiliş]] ve [[trust-calibration|güven kalibrasyonu]] — geri bildirimin güvenilir olup olmadığına karar verme yeteneği — ile de bağlantılıdır.
+Geri bildirim okuryazarlığı [[ai-feedback-quality|YZ geri bildirim kalitesi]] ve [[feedback|Feedback Loop]] (tamamladığı sunum tarafı), [[formative-assessment|biçimlendirici değerlendirme]] (beslediği değerlendirme döngüsü) ve [[self-regulated-learning|öz düzenlemeli öğrenme]] (desteklediği [[self-assessment|öz değerlendirme]] ve uyum) ile bağlantılıdır. YZ tarafından üretilen geri bildirime uygulandığında [[ai-literacy|YZ okuryazarlığı]]’nin bir alt kümesidir, [[collaborative-learning|işbirlikçi]] bağlamlarda [[peer-assessment|akran değerlendirmesi]] ile kesişir ve özellikle [[writing-education|yazma]] için sonuç açısından önemlidir. Ayrıca [[metacognition|metabiliş]] ve [[trust-calibration|güven kalibrasyonu]] — geri bildirimin güvenilir olup olmadığına karar verme yeteneği — ile de bağlantılıdır.
 
-Geri bildirim üzerine hareket etmek, ürünü iyileştirmekle aynı şey değildir. 22 matematik öğretmeni adayı arasında, YZ ve akran geri bildirimini seçici biçimde kabul etmek normdu (44 bölümden 32’sinde), oysa yalnızca beşi tasarladıkları görevin niteliğini iyileştirdi — yazarların geri bildirim kullanımından çok [[evaluative-judgment|değerlendirici yargıya]] bağladığı bir çeviri boşluğu ([[ai-peer-feedback-stem-teacher-education-2026|Oh, 2026]]).
+Geri bildirim üzerine hareket etmek, ürünü iyileştirmekle aynı şey değildir. 22 [[math-education|matematik]] öğretmeni adayı arasında, YZ ve akran geri bildirimini seçici biçimde kabul etmek normdu (44 bölümden 32’sinde), oysa yalnızca beşi tasarladıkları görevin niteliğini iyileştirdi — yazarların geri bildirim kullanımından çok [[evaluative-judgment|değerlendirici yargıya]] bağladığı bir çeviri boşluğu ([[ai-peer-feedback-stem-teacher-education-2026|Oh, 2026]]).
 
 [[wang-student-ai-collaboration-peer-feedback-2026|Wang ve Guo (2026)]], geri bildirim okuryazarlığını uygulama yoluyla geliştirilebilir bir kapasite olarak ele alır: yorum üretmek için üretken YZ ile diyalojik biçimde çalışan İngilizceyi yabancı dil olarak öğrenen akran değerlendiricileri, yalnızca sundukları yorumları değil, geri bildirimi yargılama ve kullanma kapasitelerini de geliştirmiştir.
 
-**Geri bildirim okuryazarlığı, insan kaynağı kadar makine kaynağını da kapsamalıdır.** [[stillman-dear-gemini-pairr-critical-ai-literacies-2026|Stillman ve ark. (2026)]], öğrencilerden aynı taslak üzerine akran geri bildirimi ile sohbet robotu geri bildirimini aynı yansıtma içinde değerlendirmelerini ister; bu da karşılaştırmanın kendisini öğrenme görevi hâline getirir. Öğrencileri sohbet robotunun otoritesini bir öğretim elemanınınkine kıyasla düşürmüştür ve yazarlar bu düşürmeyi isteksizlik değil okuryazarlık olarak okumaktadır.
+**Geri bildirim okuryazarlığı, insan kaynağı kadar makine kaynağını da kapsamalıdır.** [[stillman-dear-gemini-pairr-critical-ai-literacies-2026|Stillman ve ark. (2026)]], öğrencilerden aynı taslak üzerine akran geri bildirimi ile [[conversational-ai|sohbet robotu]] geri bildirimini aynı [[reflection|yansıtma]] içinde değerlendirmelerini ister; bu da karşılaştırmanın kendisini öğrenme görevi hâline getirir. Öğrencileri sohbet robotunun otoritesini bir öğretim elemanınınkine kıyasla düşürmüştür ve yazarlar bu düşürmeyi isteksizlik değil okuryazarlık olarak okumaktadır.
+
+## Uygulama için Çıkarımlar
+
+Eğitmenler, öğrenciler tek başlarına revizyon yapmadan önce kısa bir yorumlama sayfası dağıtabilir; böylece yorumları üzerine davranmaya çalışmadan önce ayrıştırırlar.
+
+Değerlendirme tasarımcıları, öğrencilerin YZ tarafından üretilmiş çalışma örneklerini bir nitelik yelpazesi boyunca bir rubriğe karşı eleştirdiği bir ödev kurabilir; böylece YZ yorumlarını değerlendirmek ayrı bir ders değil, değerlendirilen görevin parçası olur.
+
+Müfredat tasarımcıları sorgulamayı ayrı bir beceri olarak öğretebilir; öğrencilerden gerekçe istemelerini, bir öneriye itiraz etmelerini ve karşı kanıt sunmalarını isteyebilir.
+
+Öğretim üyesi geliştiricileri, personel yorumları için bir yanıt süresi beklentisi koyabilir; çünkü sessiz ya da belirsiz sözler öğrencileri rehberlik için doğrulanmamış kaynaklara gönderir.
+
+Araştırmacılar, geri bildirim okuryazarlığını sabit bir giriş özelliği değil, gelişen bir çıktı olarak ele alabilir; çünkü sonraki katılımı öngörür ve ters yolun gücü benzerdir.
+
+Eğitmenler, akran değerlendiricilerinin aynı taslak üzerine sohbet robotu ve akran yorumlarını karşılaştırmasını sağlayabilir; böylece karşılaştırmanın kendisi yansıtmanın nesnesi olur.
 
 ## Yaygın yanlış anlamalar
 
