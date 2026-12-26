@@ -1,7 +1,7 @@
 ---
 title: Interpretar y aplicar la investigación en AIED
 created: "2026-09-28T18:15:36-04:00"
-updated: "2026-12-17T04:24:11-05:00"
+updated: "2026-12-25T18:20:39-05:00"
 type: concept
 connected_podcasts: [performance-illusion]
 connected_videos: [applying-aied-research]
@@ -18,7 +18,7 @@ connected_resources: [meet2learn]
 connected_concepts: [limitations-in-aied-research, learning-design, ai-ed-evaluation, educational-measurement, assessment-validity, self-report-measures, learning-gains, differential-effects-across-learner-groups, research-methods-aied, ai-assisted-educational-research, meta-analysis-systematic-review, quantitative-research, benchmark, rct, intelligent-tutoring, cognitive-offloading, ai-use-disclosure, theory-development-aied]
 connected_articles: [oneill-presumed-effective-meta-analysis-2026, bartos-ai-learning-meta-meta-analysis-2026, weidlich-chatgpt-effect-search-cause-2025, ai-supported-instruction-stem-meta-analysis-2026, know-when-to-trust-ai-scoring-reliability-2026, verification-quality-reliance-calibration-genai-2026, citation-errors-hallucinations-computing-education-2026, stanford-evidence-base-ai-k12-2026, ai-tutoring-micro-rct-gcse-science-2026, chick-faculty-development-ethical-ai-2026, ai-tutoring-quality-k12-methodologies-2026, ai-assisted-assessment-instruction-higher-ed-2026, instruction-partners-ai-in-action-learning-tour-2026, ai-higher-ed-service-delivery-systematic-review-2026, dong-correlation-causation-educational-data-analysis-2026]
 translation_of: concepts/interpreting-and-applying-aied-research
-source_updated: "2026-12-15T07:57:47-05:00"
+source_updated: "2026-12-21T22:46:49-05:00"
 translation_note: "Esta es una traducción automática de la página en inglés y todavía no ha sido revisada por una persona hablante nativa."
 contributors: [editor]
 ai_assist:
@@ -66,6 +66,8 @@ Dos hábitos marcan la diferencia, y ninguno requiere formación en investigaci�
 Lo que sigue tampoco sustituye a sus páginas vecinas. [[research-methods-aied|Métodos de investigación en la IA en la educación]] cubre cómo se construyen los diseños; [[limitations-in-aied-research|Limitaciones de la investigación en AIED]] cataloga las debilidades recurrentes de la literatura; [[ai-ed-evaluation|Evaluación en AIED]] cubre cómo se evalúan los sistemas y sus resultados, y [[differential-effects-across-learner-groups|Efectos diferenciales entre grupos de estudiantes]] cubre a quién incluye y a quién no incluye un hallazgo.
 
 ## Cuatro preguntas que resuelven la mayoría de las afirmaciones
+
+Una correlación, una asociación ajustada y un efecto causal son cantidades separadas, y una tabla de regresión por sí sola no puede mostrar cuál de las tres tiene un estudio. [[dong-correlation-causation-educational-data-analysis-2026|Dong (2026)]] deriva objetivos de forma cerrada para las tres y usa simulaciones para mostrar que el ajuste lineal deja un sesgo impulsado por la curvatura, y después sustituye la línea por aprendizaje automático doble con validación cruzada. Una segunda simulación muestra tres órdenes temporales que comparten una misma distribución conjunta pero implican efectos distintos. El tutorial ofrece una lista de comprobación para informar.
 
 Hágaselas antes de gastar tiempo, dinero o un semestre en algo.
 
@@ -139,7 +141,7 @@ Las mismas comprobaciones se invierten y se convierten en requisitos de diseño,
 
 Las comprobaciones anteriores no son sabiduría popular; proceden de fallos documentados en esta literatura. El detalle se conserva aquí para quien revise un artículo, defienda una decisión o sostenga que una herramienta debería evaluarse como es debido.
 
-**Los fallos de validez tienen una distribución, no solo una presencia.** En los 46 estudios auditados por [[oneill-presumed-effective-meta-analysis-2026|O'Neill (2026)]], el problema más común fue el desajuste de la variable dependiente (n = 15) —la medida no capturaba lo que afirmaba la afirmación—, seguido del desajuste de la variable independiente (n = 11), problemas de diseño experimental (n = 7), problemas de extracción de datos (n = 6), ausencia de grupo de control (n = 6) y asignación no aleatoria de los grupos (n = 6). De los 14 metaanálisis, doce trataron como independientes varios tamaños del efecto extraídos de un mismo estudio primario, lo que infla la base de evidencia aparente.
+**Los fallos de validez tienen una distribución, no solo una presencia.** En los 46 estudios auditados por [[oneill-presumed-effective-meta-analysis-2026|O'Neill (2026)]], el problema más común fue el desajuste de la variable dependiente (n = 15) —la medida no capturaba lo que afirmaba la afirmación. A continuación venían el desajuste de la variable independiente (n = 11), problemas de diseño experimental (n = 7), problemas de extracción de datos (n = 6), ausencia de grupo de control (n = 6) y asignación no aleatoria de los grupos (n = 6). De los 14 metaanálisis, doce trataron como independientes varios tamaños del efecto extraídos de un mismo estudio primario, lo que infla la base de evidencia aparente.
 
 **Las afirmaciones sobre subgrupos suelen ser indecidibles en los estudios que las formulan.** El [[ai-tutoring-micro-rct-gcse-science-2026|microensayo controlado aleatorizado de ciencias de GCSE]] informa de una interacción tratamiento-por-estatus de **0,57 puntos (IC del 95%: -2,25 a 3,39)**, con estimaciones estratificadas de **g = 0,28 (IC del 95%: -0,04 a 0,59)** para un grupo y **g = 0,35 (IC del 95%: 0,18 a 0,52)** para el otro. Un intervalo que cruza el cero no es un hallazgo de [[equity-in-ai-education|equidad]]; es una pregunta para un piloto local.
 

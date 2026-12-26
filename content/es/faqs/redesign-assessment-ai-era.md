@@ -1,7 +1,7 @@
 ---
 title: "¿Cómo puedo rediseñar la evaluación para que una calificación siga diciéndome algo defendible sobre lo que el estudiante sabe o puede hacer?"
 created: "2026-09-22T18:29:05-04:00"
-updated: "2026-12-19T12:36:06-05:00"
+updated: "2026-12-25T18:20:39-05:00"
 type: faq
 connected_faqs: [should-we-use-ai-detectors, reduce-ai-cheating, writing-instruction-ai-best-practices, course-ai-policy, evidence-against-ai-detectors-education]
 connected_resources: [georgia-tech-academic-ai-playbook]
@@ -10,7 +10,7 @@ connected_podcasts: [photo-at-the-finish-line, the-async-vacuum]
 weight: 84
 audience: [instructors, assessment designers]
 assessment: [assessment, assessment-validity, authentic-assessment, academic-integrity]
-source_updated: "2026-12-19T10:51:21-05:00"
+source_updated: "2026-12-22T12:57:52-05:00"
 translation_of: faqs/redesign-assessment-ai-era
 translation_note: "Esta es una traducción automática de la página en inglés y todavía no ha sido revisada por una persona hablante nativa."
 contributors: [editor]
@@ -58,6 +58,9 @@ La respuesta breve: decida de qué debe ser evidencia la nota, incluya en la tar
 ## Decida de qué es evidencia la nota
 
 Empiece por declarar explícitamente qué capacidad se supone que representa la nota. ¿Está evaluando lo que un estudiante puede hacer por su cuenta, lo que puede lograr de manera adecuada con IA, su capacidad para evaluar y dirigir la IA, o alguna combinación de todo ello? La [[assessment-validity|Validez de la evaluación]] lo trata como un problema de validez: un trabajo pulido ya no es evidencia suficiente de que el estudiante posea la capacidad que ese trabajo parece demostrar. Esta es la mitad del argumento que corresponde a la evaluación; la mitad que corresponde a la aplicación de las normas está en [[reduce-ai-cheating|¿Cómo puedo reducir las trampas con IA en mi curso?]], y el marco general de la validez recorre [[evaluating-ai-interventions-methods|¿Qué medidas]].
+
+
+[[weidlich-inference-at-risk-assessment-validity-2026|Weidlich (2026)]] convierte esa declaración en una rutina de validez de cinco pasos. Especifique la afirmación que representa una puntuación alta, indique las condiciones de IA bajo las que debería mantenerse, localice la inferencia amenazada, elija un rediseño que proteja esa inferencia y compruebe qué debilita el rediseño en otros lugares. Su declaración de condiciones de IA cubre el régimen de evaluación, las consecuencias, las herramientas y el acceso permitidos, las funciones permitidas, la transparencia, la verificación, la regla de puntuación, las disposiciones de equidad, las restricciones de datos y un desencadenante de revisión. La matriz es útil aquí porque a un mismo ensayo se le puede pedir respaldar el razonamiento independiente, el análisis asistido por IA, la fluidez de escritura, la capacidad en el contexto objetivo o el uso formativo, y cada uno requiere evidencia diferente.
 
 Diga la respuesta en el programa de la asignatura, en la hoja de la tarea y en la rúbrica. El estudiantado lee tres documentos y cumple el que es más específico. "Se permite el uso de IA con reconocimiento" no es una declaración de lo que usted mide, y no le da al estudiante ninguna forma de saber si el uso permitido socava aquello que usted califica.
 

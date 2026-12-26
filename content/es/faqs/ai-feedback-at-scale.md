@@ -1,7 +1,7 @@
 ---
 title: "¿Cómo puede ayudarme la IA a dar mejor retroalimentación a escala?"
 created: "2026-09-22T18:40:51-04:00"
-updated: "2026-12-25T18:15:02-05:00"
+updated: "2026-12-25T18:20:39-05:00"
 connected_faqs: [writing-instruction-ai-best-practices, checking-whether-educational-ai-works, ai-save-instructor-time, when-should-an-ai-tutor-help, ai-diagnosing-student-misconceptions, developing-ai-tutor, evaluating-ai-interventions-methods, check-learning-after-ai-feedback]
 connected_podcasts: [compressed-to-the-middle, correct-answer-trap]
 connected_videos: [ai-in-the-feedback-loop, demystifying-ai-grading]
@@ -16,7 +16,7 @@ level: [higher ed, secondary]
 connected_concepts: [feedback, feedback-literacy, ai-feedback-quality, formative-assessment, evaluative-judgment]
 pedagogy: [transfer-of-learning, icap-framework]
 contributors: [editor]
-source_updated: "2026-12-18T09:55:25-05:00"
+source_updated: "2026-12-22T07:40:10-05:00"
 translation_of: faqs/ai-feedback-at-scale
 translation_note: "Traducción automática de la página en inglés, todavía sin revisar por una persona hablante nativa."
 ai_assist:
@@ -94,6 +94,8 @@ Ahora envíe «La mayoría de los encuestados dijo que vieron los videos. No pre
 ## ¿Funcionará esto en otras materias?
 
 Para una demostración matemática, pruebe: «¿Qué teorema te permite pasar de la línea 3 a la línea 4? Demuestra que se cumplen sus condiciones.» Si lo que evalúa es la aplicación del teorema, no deje que la IA aporte la justificación. [[gohr-formative-feedback-undergraduate-math-2026|La investigación sobre retroalimentación en matemáticas universitarias]] encontró mayor concordancia con las calificaciones de expertos cuando el modelo tenía una rúbrica de corrección y un ejemplo. Averigüe por separado si los estudiantes pueden justificar un paso en la siguiente demostración.
+
+La [[check-learning-after-ai-feedback|actividad de seguimiento para cursos asincrónicos]] muestra cómo tomar una muestra de las explicaciones de los estudiantes cuando hay demasiadas para leerlas todas.
 
 ## ¿Cómo sabré si es mejor?
 

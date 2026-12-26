@@ -1,7 +1,7 @@
 ---
 title: "¿Cuáles son las mejores prácticas para la enseñanza de la escritura en el contexto de la IA?"
 created: "2026-09-22T18:32:58-04:00"
-updated: "2026-12-25T18:15:02-05:00"
+updated: "2026-12-25T18:20:39-05:00"
 type: faq
 connected_faqs: [ai-feedback-at-scale, redesign-assessment-ai-era, addressing-common-misconceptions-ai-education, before-an-ai-draft]
 foundations: [cognitive-offloading]
@@ -10,7 +10,7 @@ ethics: [ai-use-disclosure, multilingual-learning]
 weight: 80
 audience: [instructors, instructional designers]
 discipline: [engineering education, humanities education, writing education]
-source_updated: "2026-11-13T00:25:09-05:00"
+source_updated: "2026-12-22T07:40:10-05:00"
 translation_of: faqs/writing-instruction-ai-best-practices
 translation_note: "Esta es una traducción automática de la página en inglés y todavía no ha sido revisada por una persona hablante nativa."
 contributors: [editor]
@@ -68,6 +68,8 @@ El orden de las operaciones es la decisión de diseño más útil de esta litera
 Trate con cuidado la afirmación causal. Es cuasiexperimental, con seis clases intactas y sin asignación aleatoria del estudiantado, así que las diferencias entre aulas quedan enredadas con el tratamiento. La dirección encaja con la literatura más amplia sobre [[cognitive-offloading|descarga cognitiva]], y por eso vale la pena actuar sobre ella, pero el tamaño del efecto no es algo que convenga citar en un comité.
 
 En la hoja cuesta una línea: el estudiante aporta una interpretación, una hipótesis, un argumento o un análisis, y a la IA se le pide que lo ataque. "Aquí hay tres objeciones a mi argumento" mantiene el pensamiento en quien escribe. "Escribe mi argumento" no lo mantiene, haga lo que haga después el estudiante con la salida.
+
+Use la [[before-an-ai-draft|tarjeta de planificación]] para guardar una afirmación y una pieza de evidencia. Después, pregunte a quien escribe qué pasó por alto el borrador.
 
 ## Trate el primer borrador como el paso caro
 

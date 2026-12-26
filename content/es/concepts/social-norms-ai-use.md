@@ -1,7 +1,7 @@
 ---
 title: Normas sociales del uso de la IA
 created: "2026-09-28T21:03:34-04:00"
-updated: "2026-12-17T04:24:11-05:00"
+updated: "2026-12-25T18:20:39-05:00"
 connected_faqs: [course-ai-policy, reduce-ai-cheating, should-we-use-ai-detectors]
 type: concept
 foundations: [framing-ai-use-for-students, learner-identity]
@@ -33,7 +33,7 @@ ai_assist:
 connected_concepts: [academic-integrity, ai-use-disclosure, framing-ai-use-for-students, reducing-ai-misuse, learner-identity, ai-detection, remote-proctoring, trust, equity-in-ai-education, help-seeking, group-work, student-experience, anxiety-and-stress, governance, ethics]
 connected_articles: [agarwal-ethical-values-norms-aied-2026, chen-zou-genai-group-assessment-agency-2026, chirikov-regulate-ai-syllabi-2026, harerimana-remote-proctoring-nursing-scoping-2026, mohamed-temimi-assessment-imperfect-information-disclosure-2026, qu-wang-disclose-or-not-genai-2026, reddit-genai-education-discourse-analysis-2026, shame-guilt-ai-regulation-computing-education, shehata-exploring-social-sciences-humanities-student-2026, sobo-cheating-competing-ai-marketing-literacy-2025, student-perception-ai-use-collaboration, teichmann-detecting-undetectable-misconduct-2026, vassallo-ai-guilt-complex-faculty-2026, wang-hou-genai-dependency-sociotechnical-2026]
 translation_of: concepts/social-norms-ai-use
-source_updated: "2026-12-15T20:30:00-05:00"
+source_updated: "2026-12-24T09:19:38-05:00"
 translation_note: "Esta es una traducción automática de la página en inglés y todavía no ha sido revisada por una persona hablante nativa."
 ---
 
@@ -83,9 +83,14 @@ Las normas son locales, y la evidencia sobre hasta qué punto lo son resulta inu
 
 La capa del aula también puede contradecir la capa del documento en un mismo curso. [[sobo-cheating-competing-ai-marketing-literacy-2025|Entrevistas con estudiantes de marketing]] encontraron que las normas de los pares y el «no quedarse atrás» impulsaban la adopción, con el boca a boca descrito como la mayor promoción que tiene la IA, sostenido por el miedo a quedarse atrás. El mismo estudio registró una contradicción que el profesorado reconocerá: algunas clases exigían IA mientras el programa de asignatura la prohibía, y el ánimo del docente en clase no siempre sobrevivía en la política escrita. Cuando ambas discrepan, el estudiantado trata la norma hablada como la operativa y el programa de asignatura como un riesgo que hay que gestionar.
 
+
+Las normas también parecen fabricar dependencia. [[wang-hou-genai-dependency-sociotechnical-2026|Wang, Hou y Goel (2026)]] entrevistaron a 20 usuarios frecuentes de IA generativa y encontraron que la normalización entre pares, las expectativas de carga de trabajo que asumen el uso de IA y una «carrera» competitiva hacían costoso no usar la IA, mientras las habilidades delegadas se debilitaban y creaban nuevas necesidades de la herramienta.
+
 [[group-work|El trabajo en grupo]] es donde las normas informales hacen más trabajo, porque la unidad que se califica es colectiva. [[chen-zou-genai-group-assessment-agency-2026|Un estudio con 52 futuros docentes]] en 15 grupos focales identificó patrones distintos en lugar de una única línea de entusiasmo a evitación, con grupos negociando qué contaba como asistencia legítima en ausencia de una regla compartida. Cualquier estudiante que haya visto a un grupo acordar en silencio el uso de IA de uno de sus miembros ha visto escribirse una norma en tiempo real, sin proceso de política y normalmente sin registro.
 
 ## Ética formal, normas vividas
+
+El estudiantado de ciencias sociales y humanidades apoya una política clara sobre IA aunque duda de que la IA mejore la equidad. [[shehata-exploring-social-sciences-humanities-student-2026|Shehata et al. (2026)]] encuestaron a 255 estudiantes de la Universidad Sultan Qaboos con la teoría de la acción razonada. El uso de herramientas de IA fue el predictor más fuerte de actitudes favorables y de intenciones futuras; la conciencia predijo las actitudes pero no las intenciones, y la preocupación por la privacidad se asoció positivamente con actitudes favorables. El estudiantado coincidió en que la IA ahorra tiempo y mejora la calidad del trabajo, apoyó la gobernanza y dudó de los beneficios para la integridad. Su comprensión conceptual fue moderada, y la encuesta transversal no puede establecer la dirección.
 
 La literatura profesional sobre ética de la IA y la norma de aula a la que se supone que debe llegar se están distanciando, y la brecha está documentada. [[agarwal-ethical-values-norms-aied-2026|Una revisión sistemática de valores y normas éticos]] extrajo normas de 15 artículos y las mapeó sobre cuatro conjuntos de [[stakeholders|partes interesadas]] de Smuha (2022). Quienes desarrollan recibieron la mayoría de las normas, seguidos de las instituciones educativas y los reguladores. Los usuarios finales recibieron las menos y las menos accionables, sin ninguna norma dirigida directamente al estudiantado sobre no discriminación, custodia de datos o idoneidad educativa, y con las voces del estudiantado esencialmente ausentes del material.
 

@@ -1,7 +1,7 @@
 ---
 title: Teoría de la actividad
 created: "2026-09-28T19:11:29-04:00"
-updated: "2026-12-17T04:24:11-05:00"
+updated: "2026-12-25T18:20:39-05:00"
 type: concept
 foundations: [teacher-role]
 pedagogy: [activity-theory-aied, learning-theories, sociocultural-learning]
@@ -10,7 +10,7 @@ audience: [instructors]
 level: [higher ed, k 12]
 confidence: high
 translation_of: concepts/activity-theory-aied
-source_updated: "2026-12-15T07:57:47-05:00"
+source_updated: "2026-12-21T22:54:42-05:00"
 translation_note: "Esta es una traducción automática de la página en inglés y todavía no ha sido revisada por una persona hablante nativa."
 contributors: [editor]
 ai_assist:
@@ -71,6 +71,7 @@ La IA introduce nuevas **herramientas/artefactos mediadores** en sistemas de act
 - **Anclar la [[learning-analytics|analítica del aprendizaje]] y la medición.** La teoría de la actividad puede fundamentar el *diseño* de la analítica al mapear las facetas de medición sobre los elementos del sistema de actividad. Una canalización analítica anclada en la CHAT [[chat-anchored-learning-analytics-ai-literacy-2026|mapea la participación temporal, la calidad del discurso y la sofisticación conceptual sobre los elementos de la CHAT]] para detectar de forma temprana una participación en riesgo en clases pequeñas basadas en la discusión.
 - **Disciplinariedad y variación entre contextos.** Como los sistemas de actividad están situados histórica y culturalmente, la teoría de la actividad explica por qué la misma herramienta de IA produce resultados distintos según la disciplina y el contexto —cada disciplina funciona como un sistema de actividad con sus propias reglas, comunidad y división del trabajo [[jiang-genai-activity-theory-disciplines-2026|(por ejemplo, diferencias en el uso y la declaración de IA generativa del estudiantado de grado según el ámbito académico)]]—.
 - **Una herramienta, dos sistemas de actividad, penetración desigual.** Entre diez académicos de matemáticas analizados mediante la CHAT, la IA generativa se mantuvo como una herramienta periférica en el sistema de actividad de la investigación mientras reconfiguraba el papel del docente hacia el de mediador del [[critical-thinking|razonamiento crítico]] en la enseñanza, con una adopción que se extendía a través del uso del estudiantado y de las redes de pares y no de la política [[governance|institucional]] ([[genai-runaway-object-math-higher-ed|Bakogianni et al., 2026]]).
+- **La IA generativa en la preparación de exámenes de licencia es un sistema de actividad bajo tensión.** [[mensah-genai-licensure-exam-prep-ghana-2026|Mensah et al. (2026)]] entrevistaron a 12 docentes en formación de Ghana sobre la preparación del examen de licencia docente y encontraron que la IA generativa se trataba como un recurso más junto a los apuntes de clase, los compañeros y las expectativas institucionales, y no como un sustituto de la preparación. La lente de la teoría de la actividad sacó a la luz tensiones sobre la verificación, la confianza y la división del trabajo en los grupos de estudio, mientras que los autores mantienen esas tensiones como informes de los participantes y no como prueba de una transformación sistémica.
 
 ## La teoría de la actividad y los marcos relacionados
 
@@ -80,6 +81,8 @@ La teoría de la actividad es una de las tradiciones sistémicas en las que se a
 
 ## Temas de investigación clave
 
+Un asistente de enseñanza de IA generativa creado a propósito en cursos de empresa medió el aprendizaje autodirigido y redistribuyó el trabajo de retroalimentación entre el estudiantado y el profesor. [[gedera-reshaping-business-education-activity-theory-2026|Gedera y Griffiths (2026)]] usaron la teoría de la actividad y un diseño de métodos mixtos secuencial explicativo en la Universidad Tecnológica de Auckland, combinando encuestas, entrevistas y notas de campo reflexivas. El estudiantado informó de una retroalimentación formativa más rápida, una comprensión andamiada y una mayor autonomía; el profesor describió un alivio de las rondas repetidas de retroalimentación. También aparecieron una calidad desigual de la retroalimentación y dificultades para hablantes no nativos de inglés. Es una institución y una herramienta.
+
 - **Cómo la IA redistribuye la división del trabajo** en los sistemas de actividad de la enseñanza, el aprendizaje y la investigación.
 - **Las contradicciones sistémicas** como motores del cambio de normas y de la transformación expansiva en la educación aumentada con IA.
 - **La adopción docente y el desarrollo profesional** como fenómenos del sistema de actividad (y no meramente individuales).
@@ -87,7 +90,7 @@ La teoría de la actividad es una de las tradiciones sistémicas en las que se a
 - **Analítica del aprendizaje anclada en la teoría** que fundamenta la medición en los elementos del sistema de actividad.
 - **El objeto de la actividad mediada por IA**: si el objeto del aprendizaje se desplaza del dominio al producto, y qué significa eso para los [[learning-gains|resultados de aprendizaje]].
 
-## Implicaciones prácticas
+## Implicaciones para la práctica
 
 Para diseñadores y educadores, la teoría de la actividad aconseja mirar más allá de la propia herramienta de IA y atender a todo el sistema de actividad en el que entra: las reglas que gobiernan el uso aceptable, la comunidad y sus normas, la división del trabajo entre personas y máquinas, y el objeto/motivo de la actividad. Una integración sostenible de la IA exige *rediseñar el sistema* —abordar las contradicciones, actualizar las normas y reequilibrar los roles—, no limitarse a proporcionar mejores herramientas o formación individual. Para quienes investigan, la teoría de la actividad ofrece una unidad de análisis rigurosa (el sistema de actividad, no el individuo) y un método (la intervención [[formative-assessment|formativa]], el análisis de contradicciones) para estudiar y dar forma al papel de la IA en la educación.
 

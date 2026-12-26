@@ -1,7 +1,7 @@
 ---
 title: "Pedagogías y estrategias de enseñanza"
 created: "2026-09-25T03:54:11-04:00"
-updated: "2026-12-25T18:15:02-05:00"
+updated: "2026-12-25T18:20:39-05:00"
 connected_faqs: [designing-ai-into-learning]
 type: concept
 foundations: [ai-education, learning-design]
@@ -9,7 +9,7 @@ pedagogy: [pedagogy]
 level: [higher ed, k 12]
 confidence: high
 translation_of: concepts/pedagogy
-source_updated: "2026-12-15T07:57:47-05:00"
+source_updated: "2026-12-21T01:39:46-05:00"
 translation_note: "Esta es una traducción automática de la página en inglés y todavía no ha sido revisada por una persona hablante nativa."
 contributors: [editor]
 ai_assist:
@@ -57,6 +57,8 @@ connected_articles: [genai-didactic-pedagogical-mediator-2026, pedagogy-first-te
 ## Introducción
 
 La pedagogía y la estrategia de enseñanza tienen que ver con *cómo* enseña el profesorado, es decir, con las actividades, las estructuras y los métodos que organizan el aprendizaje, mientras que [[learning-theories|teorías del aprendizaje]] explican los mecanismos subyacentes de *cómo ocurre el aprendizaje*. Las dos son complementarias: una pedagogía operacionaliza una o más teorías, y la pedagogía es el puente de la teoría a la práctica de aula. Toda herramienta de IA incorpora supuestos pedagógicos sobre la interacción instruccional deseada, los declare quien la diseña o no.
+
+Considere a una docente que se detiene antes de aceptar un resumen de un artículo hecho por IA. Explica por qué comprueba cómo se asignó al estudiantado a los grupos. En el [[cognitive-apprenticeship|aprendizaje cognitivo]], quien aprende intenta después esa decisión con acompañamiento y, con el tiempo, decide por sí mismo qué comprobar.
 
 ## El panorama de las pedagogías
 

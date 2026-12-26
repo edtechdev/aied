@@ -1,7 +1,7 @@
 ---
 title: Psicología del desarrollo
 created: "2026-11-12T22:30:00-05:00"
-updated: "2026-12-17T04:24:11-05:00"
+updated: "2026-12-25T18:20:39-05:00"
 type: concept
 research_method: [literature review]
 confidence: high
@@ -23,7 +23,7 @@ ai_assist:
 connected_concepts: [cognitive-psychology, early-childhood-elementary-ai-education, parents-and-families, metacognition, executive-function, self-regulated-learning, scaffolding, cognitive-offloading, well-being, creativity, ai-literacy, longitudinal-research, research-methods-aied]
 connected_articles: [guo-ai-literacy-developmental-paces-2026, ai-toys-child-development-2026, clara-developmental-appropriateness-children-stories-2026, niu-genai-children-creative-thinking-cognitive-development-review-2026, vasileiou-ai-cognitive-scaffolding-executive-functioning-sen-2026, genai-reliance-executive-functioning-2026, horowitz-kraus-children-chatgpt-cognitive-control-2026, adolescent-chatbot-self-disclosure-help-seeking-2026, ai-connectedness-adolescent-mental-health-2026, ai-play-framework-early-childhood-2026, age-tiered-ai-literacy-guidebooks-2026, preservice-early-childhood-genai-magnetism-2026, pergantis-chatbots-executive-functions-systematic-review-2025, sharma-chatgpt-dependency-executive-dysfunction-stress-2026, nagata-ai-chatbot-cognitive-outcomes-adolescents-2026, maheux-adolescent-development-ai-chatbots-review-2026]
 translation_of: concepts/developmental-psychology
-source_updated: "2026-12-15T13:00:54-05:00"
+source_updated: "2026-12-24T07:35:56-05:00"
 translation_note: "Esta es una traducción automática de la página en inglés y todavía no ha sido revisada por una persona hablante nativa."
 ---
 
@@ -67,6 +67,8 @@ La adolescencia recibe un tratamiento propio porque las capacidades en cuestión
 **Una instantánea cognitiva de adolescentes usuarios de chatbots educativos.** En 780 adolescentes estadounidenses de la cohorte ABCD (edad media 16), el uso educativo de chatbots de IA registrado pasivamente se asoció con puntuaciones más bajas en las medidas de inteligencia cristalizada, fluida y compuesta corregidas por edad; el uso de propósito general y de compañía no mostró esa asociación ([[nagata-ai-chatbot-cognitive-outcomes-adolescents-2026|Nagata et al. (2026)]]). La dirección es indeterminada: es posible que el estudiantado con un rendimiento cognitivo más débil busque la herramienta o que una menor práctica siga al uso, y no se midió la calidad de la interacción.
 
 El artículo teórico de Fu y Zhao lo extiende a un constructo —la «conectividad con la inteligencia artificial»— definido como un vínculo percibido que es psicológicamente real pero éticamente asimétrico, porque la máquina puede simular reciprocidad sin ninguna capacidad de cuidado. No informa de datos, y lo dice; su valor es la advertencia de que una relación sentida no es evidencia de un beneficio evolutivo.
+
+**Una agenda de investigación para la adolescencia y los chatbots de IA.** Maheux et al. (2026) encuestaron a 141 investigadores y profesionales afines y entrevistaron en profundidad a 15 sobre qué usos de los chatbots de IA debería estudiar primero la investigación sobre el desarrollo adolescente ([[maheux-adolescent-development-ai-chatbots-review-2026|Maheux et al. (2026)]]). Las personas encuestadas priorizaron los daños graves e irreversibles, la [[ai-literacy|alfabetización en IA]], la IA como actor social, la desinformación y la [[cognitive-offloading|dependencia excesiva]], y convergieron en normas aplicables centradas en la juventud, un diseño apropiado para la edad y la alfabetización escolar como acciones disponibles mientras se acumula la evidencia.
 
 ## El juego como medio de desarrollo
 

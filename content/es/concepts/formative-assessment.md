@@ -1,8 +1,8 @@
 ---
 title: Evaluación formativa
 created: "2026-09-25T04:31:09-04:00"
-updated: "2026-12-25T18:15:02-05:00"
-source_updated: "2026-12-17T11:19:28-05:00"
+updated: "2026-12-25T18:20:39-05:00"
+source_updated: "2026-12-22T07:40:10-05:00"
 type: concept
 foundations: [ai-education]
 pedagogy: [scaffolding]
@@ -102,6 +102,14 @@ La disputa va en ambos sentidos cuando la inferencia es sobre el concepto errón
 
 Emparejar el papel de la IA con el nivel de logro es una decisión de diseño relacionada: el profesorado en formación de ciencias describió ChatGPT como un Tutor Paciente para el alumnado de bajo rendimiento, un Entrenador Personal para el de rendimiento medio y un Socio de Debate Intelectual para el de alto rendimiento, mientras que el instructor conservaba la explicación final del contenido difícil ([[instructor-ai-roles-chatgpt-formative-assessment-2026|Ratniyom et al., 2026]]).
 
+Shi (2026) añade un modelo fundamentado en el que la evaluación formativa optimizada con IA es un sistema de cinco elementos interactuantes —sistema funcional, roles docentes, experiencia del estudiantado, paradigma y restricciones—, de modo que la pregunta de diseño no es qué herramienta añadir sino cómo se alinean los elementos en un aula concreta ([[shi-ai-efl-formative-assessment-2026|Shi, 2026]]).
+
+## Usar la respuesta para decidir qué enseñar a continuación
+
+Den a todo el mundo la misma solución trabajada defectuosa y pidan dónde se rompe primero el razonamiento. Después de una pista, recojan un reintento. Clasifiquen unas cuantas respuestas según [[feedback-uptake|cómo usó el estudiantado la pista]]. Algunos pueden corregir la aritmética dejando intacto el planteamiento. Otros pueden cambiar el planteamiento e introducir un error de cálculo.
+
+Esa distinción sugiere dos minilecciones distintas. Si domina el primer patrón, hagan una pausa para comparar dos formas de plantear el problema. Usen un [[check-learning-after-ai-feedback|ejemplo nuevo]] para ver si el estudiantado ya puede elegir entre ellas.
+
 ## Compensaciones de diseño
 
 | Dimensión | Idoneidad de la IA | Requisito humano |
@@ -113,6 +121,8 @@ Emparejar el papel de la IA con el nivel de logro es una decisión de diseño re
 | Consistencia de la rúbrica | Media | Medio |
 
 ## Evaluación, retroalimentación y aprendizaje
+
+El profesorado en formación juzga con cautela las herramientas de escritura con IA para la autoevaluación del estudiantado cuando se pregunta por el constructo general, pero con más calidez por herramientas con nombre y subhabilidades concretas. [[agrati-use-assisted-writing-tools-student-2026|Agrati et al. (2026)]] encuestaron a 1.072 docentes en formación de dos universidades italianas con un diseño mixto integrado, emparejando valoraciones de utilidad con descripciones abiertas de aula. La mayoría valoró la utilidad para la autoevaluación como media o baja, y una gran parte no respaldó ninguna de las herramientas que se les mostraron; la ortografía recibió juicios más cálidos que la composición o la habilidad grafomotriz. El profesorado que había probado las herramientas informó de ganancias en motivación y autocomprobación junto con preocupaciones por el pensamiento crítico. Un solo país y el autoinforme limitan la generalización.
 
 La evaluación formativa en la educación con IA conecta con el propio proceso de aprendizaje:
 

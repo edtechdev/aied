@@ -1,7 +1,7 @@
 ---
 title: Investigación sobre usabilidad
 created: "2026-09-28T19:11:16-04:00"
-updated: "2026-12-17T04:24:11-05:00"
+updated: "2026-12-25T18:20:39-05:00"
 type: concept
 connected_faqs: [designing-educational-ai-software]
 research_method: [system development, user study, interviews]
@@ -9,7 +9,7 @@ page_kind: [evaluation]
 confidence: high
 methods: [usability-research]
 translation_of: concepts/usability-research
-source_updated: "2026-12-15T07:57:47-05:00"
+source_updated: "2026-12-21T22:54:42-05:00"
 translation_note: "Esta es una traducción automática de la página en inglés y todavía no ha sido revisada por una persona hablante nativa."
 contributors: [editor]
 ai_assist:
@@ -58,6 +58,8 @@ La investigación sobre usabilidad y UX responde a preguntas como: ¿puede el es
 - **Evaluación sistemática de la usabilidad.** La evaluación heurística, el recorrido cognitivo y las medidas de UX basadas en cuestionarios (por ejemplo, SUS) evalúan la usabilidad de forma sistemática frente a criterios establecidos.
 
 ## Cómo aparece la investigación sobre usabilidad en la literatura
+
+Un chatbot de práctica de traducción ofreció pistas y retroalimentación válidas en casi todas las interacciones, pero las señales de usabilidad no se tradujeron en ganancias de competencia. [[woollaston-tammy-usability-effectiveness-translation-practice-2026|Woollaston et al. (2026)]] siguieron un despliegue voluntario de TAMMY con estudiantes japoneses de secundaria que aprenden inglés, combinando análisis de registros de chat, un cuestionario de aceptación tecnológica y puntuaciones de pruebas escolares antes y después. El estudiantado calificó el bot como amigable y fácil de usar; los grupos de uso alto y bajo mejoraron en cantidades similares. Las respuestas lentas, los errores y la pérdida del historial de chat fueron las principales peticiones de mejora. El estudio usó grupos de uso en lugar de asignación aleatoria.
 
 - **Evaluación de herramientas de aprendizaje con IA.** [[rhaimi-productivemath-2025|ProductiveMath]], [[supplynet-visual-exploratory-learning|SupplyNet]] y [[anvil-ai-educational-animations|las animaciones educativas]] se evalúan en cuanto a usabilidad y UX.
 - **Interacción persona-robot y [[conversational-ai|IA conversacional]].** [[icub-humanoid-storytelling-llm-hri-2025|El estudio del humanoide narrador]] es un estudio de usabilidad explícito de la interacción impulsada por [[llm|LLM]]; [[conversational-ai-agents-umbrella-review-2026|una revisión paraguas de agentes de IA conversacional]] identifica la usabilidad y la calidad de la interacción como un tema recurrente.

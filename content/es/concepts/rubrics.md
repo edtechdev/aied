@@ -1,7 +1,7 @@
 ---
 title: Rúbricas
 created: "2026-11-23T14:15:00-05:00"
-updated: "2026-12-25T18:15:02-05:00"
+updated: "2026-12-25T18:20:39-05:00"
 type: concept
 connected_faqs: [evidence-against-ai-detectors-education]
 foundations: [critical-thinking]
@@ -36,7 +36,7 @@ ai_assist:
 connected_concepts: [assessment, assessment-validity, authentic-assessment, automated-assessment, automated-essay-scoring, ai-feedback-quality, formative-assessment, summative-assessment, peer-assessment, self-assessment, evaluative-judgment, feedback, feedback-literacy, process-oriented-assessment, educational-measurement, human-in-the-loop-ai, prompt-engineering, scaffolding, academic-integrity, equity-in-ai-education, cognitive-offloading, curriculum-design, metacognition, teacher-ai-competency, ai-literacy]
 connected_articles: [rubrics-genai-process-based-assessment-2026, zhao-ai-supported-grading-rubric-refinement-2026, deepshikha-ai-grading-rubric-prompt-engineering-2026, harmogen-ai-assessment-rubric-generation, human-ai-collaboration-design-education-rubric-2026, rubric-aware-grading-rec-cbm, cotal-formative-assessment-scoring-2026, olvet-genai-scoring-open-ended-medical-2026, pecuchova-automated-grading-open-ended-genai-2026, corbin-essay-time-genai-2026, ai-generated-feedback-higher-ed, yasar-llms-iterative-pedagogical-design-2026, zhang-teachers-judge-creativity-genai-2026, jukiewicz-chatgpt-teacher-assessment-feedback-2026, walton-bearman-assessment-judgment-2025, auto-marking-short-answer-science-2026, lasekan-making-learning-visible-genai-assessment-2026, sharma-judgment-visible-genai-assessment-2026, usher-faraon-who-grades-best-2026, nerantzi-traffic-light-assessment-genai-2026, mccorkle-aligned-genai-course-policy-2025, estaphan-ai-aware-rubric-transition-2026, vo-meta-memoria-genai-vr-interior-design-2026, nabelkova-criterion-assessment-reading-literacy-2026, cherner-introducing-edu-genai-rubric-theory-2026, castanares-decision-models-short-answer-grading-2026]
 translation_of: concepts/rubrics
-source_updated: "2026-12-18T06:13:28-05:00"
+source_updated: "2026-12-23T09:40:00-05:00"
 translation_note: "Esta es una traducción automática de la página en inglés y todavía no ha sido revisada por una persona hablante nativa."
 ---
 
@@ -78,6 +78,9 @@ Tres movimientos de diseño se repiten. El primero es calificar la interacción 
 
 Parte de este trabajo de diseño se hace ahora con modelos. [[harmogen-ai-assessment-rubric-generation|HARMOGEN-R]] genera rúbricas candidatas con modelos mejorados por razonamiento y las compara con una línea base humana en 308 respuestas abiertas de programación. [[deepshikha-ai-grading-rubric-prompt-engineering-2026|Deepshikha y Singh (2026)]] recalificaron 40 informes de laboratorio de [[engineering-education|ingeniería]] de posgrado y encontraron que una rúbrica revisada más un prompt sin supuestos movió la concordancia de forma notable. El prompt cuantificó la jerarquía del error y eliminó la inferencia implícita y el crédito parcial compensatorio, lo que coloca la palanca en la redacción de los criterios y no en la capacidad del modelo. La implicación práctica es que la elaboración de rúbricas se ha convertido en una tarea de [[prompt-engineering|ingeniería de prompts]]: la rúbrica es una especificación que lee el modelo, y las celdas vagas producen una calificación vaga.
 
+
+Las rúbricas también se están diseñando para evaluar las propias herramientas. [[cherner-introducing-edu-genai-rubric-theory-2026|Cherner y Donnelly (2026)]] construyeron la Rúbrica Edu-GenAI a partir de la teoría del valor educativo de Waks, organizando 13 dimensiones en dominios instrumentales, técnicos, hedónicos, de uso y beneficiosos. Una valoración preliminar de cinco revisores de educación superior calificó las dimensiones como claras y apropiadas, siendo la discriminación algorítmica la más débil; todas las puntuaciones quedaron dentro de un punto en 10 de 13 dimensiones. Los autores la presentan como una ayuda para la decisión y un punto de partida, no como una puntuación validada.
+
 Un estudio [[qualitative-research|cualitativo]] con docentes que pasaban a una rúbrica analítica consciente de la IA informó de una calificación más defendible cuando los criterios nombraban el proceso, la participación y el uso [[ethics|ético]] de la IA, mientras que el uso encubierto de la IA seguía siendo indetectable ([[estaphan-ai-aware-rubric-transition-2026|Estaphan et al. (2026)]]).
 
 Los criterios de proceso también pueden no devolver ninguna señal. En una rúbrica CREATE aplicada a 21 prompts entregados, el criterio de [[prompt-engineering|prueba y ajuste]] promedió 1,00 y los 21 se calificaron como Inicial, mientras que el criterio de evaluación quedó sin puntuar; al estudiantado se le había pedido probar su prompt solo «si se sentía cómodo», así que la tarea nunca exigió el segundo borrador que el criterio debía detectar. Un solo autor puntuó las hojas de trabajo y la fiabilidad entre evaluadores nunca se comprobó, lo que convierte el suelo en una propiedad de la tarea y del instrumento y no del estudiantado ([[archambault-chatgpt-workshop-ai-literacy-2025|Archambault et al., 2025]]).
@@ -90,7 +93,13 @@ Las cifras de fiabilidad en esta literatura son condicionales, y la condición e
 
 La [[yasar-llms-iterative-pedagogical-design-2026|correfinación iterativa de rúbricas]] con GPT-4 elevó la concordancia entre LLM y personas en 80 pósteres de diseño del 54,75% al 81,25%, tratando la rúbrica como una interfaz revisable entre la intención pedagógica y la inferencia de la máquina, y no como un instrumento fijo.
 
+
+La generación de rúbricas también se está probando fuera de la calificación convencional. [[nabelkova-criterion-assessment-reading-literacy-2026|Nábělková et al. (2026)]] tradujeron marcos de alfabetización lectora a una plantilla de prompt reutilizable, generaron conjuntos de descriptores nivelados para hitos en cuatro áreas e hicieron que cinco expertos checos puntuaran cada indicador. El panel calificó 167 de 204 criterios con 3 o más, o un 81,9%, con una alineación más débil para el contenido y la forma; el estudio no incluyó alumnos ni trabajos de estudiantes, por lo que la validez de criterio para las decisiones de puntuación queda sin probar.
+
 La granularidad de la propia rúbrica fija el techo: en 39.500 ensayos y 144 rúbricas, la concordancia exacta fue del 89% con rúbricas de dos bandas, cayó al 46% con las de cinco bandas y se recuperó hasta el 83% cuando el modelo se mostraba seguro ([[kainth-classification-vs-generative-ai-grading-2026|Kainth, 2026]]). Las rúbricas de grano fino son, por tanto, el límite de lo que un modelo puede calificar con exactitud, de modo que los niveles adicionales compran discriminación que una persona calificadora puede usar, y no concordancia que una máquina pueda reproducir.
+
+
+La redacción de la rúbrica mueve el acuerdo máquina-persona tanto como quien califica. En 248 respuestas de evaluación oral, reescribir los criterios para comprobar un concepto con verbos desencadenantes explícitos elevó el kappa de un modelo de decisión con un evaluador humano de 0,45 a 0,54, informan [[castanares-decision-models-short-answer-grading-2026|Castanares et al. (2026)]]. Los criterios revisados también reclasificaron las respuestas, de dos tercios cumplidas a alrededor de tres cuartos incumplidas.
 
 La concordancia entre evaluadores certifica la usabilidad de la rúbrica, no su equivalencia con el instrumento al que sustituyó. Cinco docentes en una reunión de estandarización de EAP calificaron los mismos cinco guiones con una rúbrica redactada por ChatGPT que su equipo había [[human-in-the-loop-ai|reescrito]], informando de una correlación intraclase de 0,935; los guiones se eligieron para cubrir todo el rango de notas, y ningún docente usó la rúbrica que el módulo habría fijado de otro modo. El fallo del borrador era una escala de bandas separada por cantidad y no por calidad, así que un guion que desarrollaba bien dos ideas puntuaba como otro que desarrollaba seis de forma superficial: la revisión, y no el modelo, es lo que mide la concordancia ([[wang-wang-ai-generated-rubrics-eap-assessments-2026|Wang y Wang, 2026]]).
 

@@ -1,7 +1,7 @@
 ---
 title: Educación química
 created: "2026-09-28T18:22:28-04:00"
-updated: "2026-12-17T04:24:11-05:00"
+updated: "2026-12-25T18:20:39-05:00"
 type: concept
 foundations: [ai-literacy, philosophy-of-ai-in-education]
 technology: [generative-ai]
@@ -13,7 +13,7 @@ connected_resources: [teacher-dev]
 connected_concepts: [stem-education, physics-education, discipline-specific-aied, generative-ai, ai-literacy, assessment, formative-assessment, feedback, human-ai-collaboration, self-regulated-learning, constructivist, personalized-learning, simulation, critical-thinking, reducing-ai-misuse, cognitive-offloading, ethics, educational-policy-ai, teacher-education, philosophy-of-ai-in-education, higher-ed, k-12, agency, biology-education]
 connected_articles: [ai-science-chemistry-education-systematic-review-2025, unesco-ai-guidelines-chemical-education-2026, context-based-ai-secondary-chemistry-2026, ai-supported-experimental-design-chemistry-2026, instructor-ai-roles-chatgpt-formative-assessment-2026, philosophy-experimentation-ai-chemistry-2026, cvengros-grading-handwritten-chemistry-ai-2026, khoo-tipping-point-future-readiness-artificial-2026]
 translation_of: concepts/chemistry-education
-source_updated: "2026-12-15T07:57:47-05:00"
+source_updated: "2026-12-21T10:08:08-05:00"
 translation_note: "Esta es una traducción automática de la página en inglés y todavía no ha sido revisada por una persona hablante nativa."
 contributors: [editor]
 ai_assist:
@@ -46,6 +46,8 @@ La educación química se ha convertido en un ámbito fértil para la investigac
 ### Temas clave de la investigación
 
 **El diseño de laboratorio y experimental asistido por IA** es una fortaleza distintiva de la investigación en educación química. **[[ai-supported-experimental-design-chemistry-2026|Yim y Lui]]** integraron [[conversational-ai|chatbots]] de IA en un laboratorio de química analítica de [[undergraduate-education|grado superior]]: el estudiantado usó la IA para **diseñar manuales de laboratorio**, los implementó de forma presencial y los hizo validar por profesionales de la certificación, lo que aumentó la confianza experimental y las habilidades de [[critical-thinking|pensamiento crítico]] y [[problem-solving|resolución de problemas]] a la vez que desplazaba el rol del personal de la demostración tipo «receta» hacia la guía. La línea de la [[philosophy-experimentation-ai-chemistry-2026|filosofía de la experimentación]] examina cómo la IA reconfigura la epistemología, la ontología (predicciones de IA en un espacio «liminal») y la metodología de los experimentos de química, y advierte de un **[[agency|cambio de agencia]]** y de la dependencia excesiva.
+
+La preparación curricular en química es desigual entre instituciones. [[khoo-tipping-point-future-readiness-artificial-2026|Khoo et al. (2026)]] auditaron catálogos públicos de cursos de 51 universidades de nueve regiones, clasificando la oferta como cursos de computación o cursos de IA/ML en química. Las instituciones que ya enseñaban pensamiento computacional, química computacional o quimioinformática tenían mucha más probabilidad de ofrecer cursos de IA/ML; los autores leen ese patrón como un llamamiento a programas coordinados y no a cursos aislados, a la vez que reconocen que las descripciones de los catálogos no muestran resultados del estudiantado.
 
 **Qué certifica el examen práctico.** La evaluación característica de la química analítica es el examen práctico de laboratorio, y Luzyanin sostiene que califica el constructo equivocado: quien reproduce un método impreso hasta lograr el rendimiento y la pureza indicados ha demostrado cumplimiento con una receta, mientras que el manejo de instrumentos, la localización de fallos y el juicio de seguridad, aquello para lo que se contrata a un laboratorio analítico, quedan sin registrar. El remedio propuesto es hacer el examen práctico a libro abierto, situarlo en el [[inquiry-based-learning|trabajo de laboratorio basado en la indagación]], donde el estudiantado adapta y defiende un método, y añadir una [[oral-assessment|defensa oral]]. El caso se arma con estudios citados y con la docencia del autor; el rediseño no se evalúa ([[luzyanin-beyond-burette-practical-assessment-analytical-chemistry-2026|Luzyanin, 2026]]).
 

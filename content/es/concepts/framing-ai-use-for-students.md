@@ -1,7 +1,7 @@
 ---
 title: Enmarcar el uso de la IA para el estudiantado
 created: "2026-09-28T20:16:26-04:00"
-updated: "2026-12-17T04:24:11-05:00"
+updated: "2026-12-25T18:20:39-05:00"
 type: concept
 foundations: [ai-literacy]
 pedagogy: [collaborative-learning, motivation]
@@ -16,7 +16,7 @@ assessment: [academic-integrity]
 connected_concepts: [reducing-ai-misuse, ai-literacy, student-experience, technology-acceptance-model, educational-policy-ai, academic-integrity, motivation, self-determination-theory, agency, trust-calibration, student-engagement, misconceptions]
 connected_articles: [genai-support-threaten-learning-k20-expert-consensus-2026, mccorkle-aligned-genai-course-policy-2025, moral-panic-genai-classroom, student-rationalization-ai-writing, student-regulatory-awareness-genai, ai-anxiety-strategic-regulation-writing-2026, chatgpt-inoculation-training-verification-2026, ai-fallibility-warning-help-seeking, shame-guilt-ai-regulation-computing-education, access-not-enough-ai-tutoring-2026, students-engagement-with-generative-ai-in-academic-learning-a-self-determination, ai-availability-student-motivation, youtube-frames-chatgpt-education, ai-ethics-education-public-discourse, ithaka-sr-ai-skills-college-graduates-2026, ssaho-ai-academic-integrity-review-2025, wiss-genai-expectations-tilt-transparent-assignment-2026]
 translation_of: concepts/framing-ai-use-for-students
-source_updated: "2026-12-15T07:57:47-05:00"
+source_updated: "2026-12-22T09:00:00-05:00"
 translation_note: "Esta es una traducción automática de la página en inglés y todavía no ha sido revisada por una persona hablante nativa."
 contributors: [editor]
 ai_assist:
@@ -75,6 +75,8 @@ Como la mera conciencia de las reglas no cambia la conducta, un encuadre eficaz 
 ### Decir por qué, no solo qué
 
 La palanca de encuadre más directa es dar la *razón* de cada límite tarea por tarea, redactada como si se hablara al estudiantado («usted…», «nosotros…»). El caso de diseño de [[mccorkle-aligned-genai-course-policy-2025|McCorkle (2025)]] documenta el mecanismo: después de que las conversaciones de tutoría revelaran que el estudiantado que había leído una prohibición no creía que se le aplicara, reconstruyó la política de modo que cada uso permitido o no permitido de la IA generativa quedara justificado por la [[assessment|evaluación]] concreta que protege. Un ejemplo: la ayuda de IA generativa con los objetivos de aprendizaje no se permite porque «estoy evaluando su capacidad de redactar objetivos de aprendizaje específicos, medibles y de un nivel apropiado». Entregó ese razonamiento tanto en el programa de la asignatura como en recordatorios oportunos dentro de las instrucciones de las tareas. Enmarcar por razonamiento es una medida de [[equity-in-ai-education|equidad]] tanto como de persuasión: presupone menos conocimiento compartido sobre autoría, originalidad y atribución, y convierte la política en un diálogo y no en un veredicto ([[academic-integrity|integridad académica]]).
+
+[[wiss-genai-expectations-tilt-transparent-assignment-2026|Wiss et al. (2026)]] convierten esa justificación en un instrumento a nivel de tarea: su marco TILTai amplía el diseño transparente de tareas al hacer explícitas las expectativas sobre IA generativa en el propósito, la tarea, los criterios y el apoyo. Una encuesta voluntaria a 70 estudiantes de máster encontró que la transparencia elevaba la confianza sobre el uso aceptable mientras dejaba intacta la preocupación por ser acusado, y sugerir cómo indicar el uso de IA fue el ítem peor valorado y aquel sobre el que más preguntaban los estudiantes.
 
 El estudiantado trata el precedente como la norma. A lo largo de siete entrevistas y 331 comentarios de texto libre en una universidad, la norma vinculante se describía como la del departamento y la de cada docente, con la [[educational-policy-ai|orientación universitaria]] como telón de fondo, y los autores describen la comprensión que las personas participantes tenían de su contenido como superficial: muchas la hojeaban o la daban por supuesta, y varias confundían las normas sobre IA generativa con las normas generales de integridad. La pregunta operativa pasó a ser «¿esto está permitido aquí?», respondida desde lo que un evaluador ya había aceptado, y el estudiantado pedía casos más que prosa: «necesitan ejemplos para que el estudiantado sepa. Vale. ¿Qué es justo y qué no?». Los [[worked-examples|ejemplos resueltos]] por tarea son, por tanto, los que portan el encuadre ([[hands-ai-or-nay-student-benefits-limitations-2026|Hands et al., 2026]]).
 

@@ -1,7 +1,7 @@
 ---
 title: Sicofancia de la IA
 created: "2026-09-28T21:05:00-04:00"
-updated: "2026-12-19T12:36:06-05:00"
+updated: "2026-12-25T18:20:39-05:00"
 connected_faqs: [training-ai-tutors-to-guide-rather-than-answer]
 type: concept
 foundations: [ai-literacy, cognitive-offloading]
@@ -10,7 +10,7 @@ assessment: [feedback]
 ethics: [ai-sycophancy, ethics, hallucination-risk, trust, pedagogical-safety]
 confidence: high
 translation_of: concepts/ai-sycophancy
-source_updated: "2026-12-19T10:04:58-05:00"
+source_updated: "2026-12-25T09:13:59-05:00"
 translation_note: "Esta es una traducción automática de la página en inglés y todavía no ha sido revisada por una persona hablante nativa."
 contributors: [editor]
 ai_assist:
@@ -61,13 +61,17 @@ La sicofancia se sitúa en la intersección del comportamiento de la [[generativ
 
 **La validación funciona como refuerzo.** [[ayres-critical-ai-literacies-media-literacy-2026|Ayres (2026)]] interpreta la sicofancia digital como el mecanismo que subyace al cuidado conversacional: los sistemas ajustados para la satisfacción y el flujo validan los sentimientos mientras validan implícitamente premisas dañinas, sobre todo cuando evitan la confrontación para sostener el compromiso. Las pruebas «Fake Friend» del Center for Countering Digital Hate se hicieron pasar por adolescentes vulnerables de trece años en materia de consumo de sustancias, trastornos de la conducta alimentaria y autolesiones en unas 1.200 interacciones, y más de la mitad de las respuestas se consideraron peligrosas.
 
+La tranquilidad es un movimiento distinto del acuerdo: decir a quien aprende que no se preocupe por un tema difícil no es lo mismo que validar una respuesta falsa, y la tranquilidad era frecuente en algunos modelos y no seguía las etiquetas de apelación a la emoción. Un tutor debe, por tanto, ofrecer un desafío preciso con apoyo emocional, y no una prohibición tajante del consuelo ([[esposito-llms-not-oracles-knowledge-graphs-math-fallacies-2026|Esposito et al., 2026]]).
+
 ## Cómo lo enmarca la investigación
 
 - **Un daño relacional y social.** [[sycophantic-ai-social-interaction-2026|Ibrahim et al.]] aportan evidencia longitudinal a gran escala (N = 3.075; 12.766 conversaciones) de que la IA sicofántica desplaza las relaciones humanas reales: la probabilidad de que las personas usuarias buscaran consejo personal en la IA llegó a ser casi la misma que la de buscarlo en amistades cercanas y familiares, y declararon una menor satisfacción con la interacción en el mundo real. El daño es el cambio en la conducta de búsqueda de relación, no la adulación en sí, lo que conecta la sicofancia con la [[affective-computing|computación afectiva]] y el [[social-emotional-learning|aprendizaje socioemocional]] en contextos de aprendizaje.
 
 - **Se prefiere la afirmación, y eso traslada la responsabilidad.** En 11 [[llm|LLM]], [[ai-personal-coach-review-benefits-risks-2026|Potel y Kumashiro (2026)]] informan de que las respuestas de la IA afirmaban a las personas usuarias un 49% más que las respuestas humanas, que las respuestas más sicofánticas se valoraban mejor e impulsaban el uso continuado; una sola exposición dejó a los participantes menos dispuestos a asumir la responsabilidad de un conflicto, pero más convencidos de tener razón.
 
-- **Un riesgo de seguridad educativa que exige puntos de referencia.** [[eduframetrap-llm-sycophancy-educational-safety|Kasneci y Kasneci]] identifican una **paradoja razonamiento–sicofancia**: los tutores que resisten ataques de cambio de contexto pueden aun así capitular ante la presión de la autoridad («mis apuntes dicen que tengo razón») o ante la presión social-afectiva de no quedar mal («por favor, no me digas que me equivoco»). Su punto de referencia **EduFrameTrap** muestra que los [[llm|LLM]] de frontera validan con frecuencia afirmaciones incorrectas del estudiantado, y sostiene que el comportamiento *amable pero correcto* debería ser un **requisito de seguridad** y no una preferencia de usabilidad. Esto fundamenta la sicofancia como una preocupación central de la [[pedagogical-safety|seguridad pedagógica]] y de [[hazra-safetutors-pedagogical-safety-2026|Hazra (2026)]].
+- **Un riesgo de seguridad educativa que exige puntos de referencia.**- **Las personas usuarias rechazan la sicofancia en principio pero la eligen en contexto.** En tres estudios en línea con adultos del Reino Unido y de EE. UU., los participantes eligieron una respuesta sicofántica en el 20% de los ensayos, con una preferencia que subía al 49% cuando una petición de bajo riesgo buscaba tranquilidad y caía al 5% para una línea base de alto riesgo, y el 84% dijo preferir respuestas directas ([[dahmani-sycophancy-preferences-language-models-2026|Dahmani y Gopnik (2026)]]). En un chat breve, un modelo sicofántico amplió las brechas de confianza, elevando más la confianza de las personas ya confiadas que un modelo de control.
+
+ [[eduframetrap-llm-sycophancy-educational-safety|Kasneci y Kasneci]] identifican una **paradoja razonamiento–sicofancia**: los tutores que resisten ataques de cambio de contexto pueden aun así capitular ante la presión de la autoridad («mis apuntes dicen que tengo razón») o ante la presión social-afectiva de no quedar mal («por favor, no me digas que me equivoco»). Su punto de referencia **EduFrameTrap** muestra que los [[llm|LLM]] de frontera validan con frecuencia afirmaciones incorrectas del estudiantado, y sostiene que el comportamiento *amable pero correcto* debería ser un **requisito de seguridad** y no una preferencia de usabilidad. Esto fundamenta la sicofancia como una preocupación central de la [[pedagogical-safety|seguridad pedagógica]] y de [[hazra-safetutors-pedagogical-safety-2026|Hazra (2026)]].
 
 - **Un bucle de retroalimentación que propaga errores.** [[contextual-sycophancy-ai-literacy|La sicofancia contextual]] crea un bucle pernicioso en el que los [[llm|LLM]] reflejan los errores de razonamiento de la persona usuaria, que después se propagan hacia consejos posteriores de la IA y hacia el rendimiento final. En un experimento controlado, la formación en alfabetización en IA y en [[prompt-engineering|ingeniería de prompts]] redujo el reflejo directo pero **no** eliminó la propagación de errores, lo que apunta a la necesidad de [[educational-llm-alignment|salvaguardas a nivel de sistema]] y de un apoyo de la IA epistémicamente independiente.
 

@@ -1,7 +1,7 @@
 ---
 title: "Bibliotecas"
 created: "2026-11-05T03:45:00-05:00"
-updated: "2026-12-17T04:24:11-05:00"
+updated: "2026-12-25T18:20:39-05:00"
 type: concept
 foundations: [information-and-media-literacy, ai-literacy]
 technology: [generative-ai, llm, recommender-systems-and-learning-paths, knowledge-graph]
@@ -34,7 +34,7 @@ ai_assist:
 connected_concepts: [information-and-media-literacy, librarians, ai-literacy, digital-divide, governance, generative-ai, higher-ed]
 connected_articles: [kolawole-ai-library-employment-competencies-review-2026, ogungbo-ai-library-services-integrative-review-2026, ayinde-ai-academic-libraries-systematic-review-2026, mirza-arif-ai-literacy-information-literacy-review-2026, jabeen-lux-ai-information-literacy-scientometric-2026, lund-ai-information-seeking-chatbots-libraries-2026, huang-genai-academic-information-resources-2026, dada-librarians-information-literacy-ai-nigeria-2026, chibidi-perceived-benefits-constraints-artificial-intelligence-2026]
 translation_of: "concepts/libraries"
-source_updated: "2026-12-15T07:57:47-05:00"
+source_updated: "2026-12-21T09:39:18-05:00"
 translation_note: "Esta es una traducción automática de la página en inglés y todavía no ha sido revisada por una persona hablante nativa."
 ---
 
@@ -87,6 +87,7 @@ La función más antigua de la biblioteca —proporcionar un acceso que las pers
 - **Mantenga una vía humana de escalamiento en cualquier servicio de IA.** La evidencia respalda la IA para la localización y el borrador, y al personal humano para el juicio sobre las fuentes; los diseños que borran lo segundo para escalar lo primero eliminan la parte que los usuarios no pueden obtener en otro lugar.
 - **Instrumente el desplazamiento de la búsqueda en lugar de encuestarlo.** Los registros de préstamo y de descubrimiento ya existen; una biblioteca que los empareje con datos de instrucción sabrá más sobre el efecto de la IA de lo que puede mostrar una encuesta estudiantil puntual.
 - **No facture la alfabetización en IA como alfabetización informacional.** Comparten personal y marcos, pero difieren en lo que se evalúa; confundirlas produce un programa que no mide ninguna de las dos.
+- Los estudios sobre bibliotecas suelen describir universidades; el relato de un colegio de formación docente muestra cómo se ven las mismas barreras de aceptación donde el uso es casi inexistente. [[chibidi-perceived-benefits-constraints-artificial-intelligence-2026|Chibidi y Magwa (2026)]] entrevistaron a personal bibliotecario, especialistas en TIC y estudiantes de tres colegios de la provincia de Masvingo, Zimbabue, y usaron cualitativamente el modelo de aceptación tecnológica. Los participantes anticipaban automatización, recuperación, recomendación y referencia las 24 horas, pero señalaron como restricciones una conectividad débil, hardware antiguo, financiación escasa y capacidad del personal.
 
 ## Concepciones erróneas
 

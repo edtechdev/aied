@@ -1,7 +1,7 @@
 ---
 title: RAG (Generación Aumentada por Recuperación)
 created: "2026-09-28T18:15:22-04:00"
-updated: "2026-12-19T12:36:06-05:00"
+updated: "2026-12-25T18:20:39-05:00"
 type: concept
 connected_faqs: [making-ai-better-at-supporting-learning]
 technology: [generative-ai, intelligent-tutoring, knowledge-graph, llm, llm-training-and-fine-tuning, edtech-platform]
@@ -44,7 +44,7 @@ ai_assist:
 connected_concepts: [llm, generative-ai, hallucination-risk, knowledge-graph, edtech-platform, intelligent-tutoring, llm-training-and-fine-tuning, pedagogical-safety, k-12, higher-ed, ai-technologies]
 connected_articles: [beznosko-local-ai-rag-physics-oer-2026, hughes-rag-ai-feedback-implementation-2026, roy-aila-lesson-planning-teacher-choices-2026, eduguard-safe-rag-llm-tutor, eduzone-llm-safety-k12, retrieval-augmented-tutoring-algorithm-kite, structrag-diagram-reasoning-ai-tutoring, book-level-synthetic-textbook-organization, veriforge-narrative-drafting-scaffolding-2026, pchl-he-framework-genai-content-creation-2026, algorag-rag-theoretical-cs-education-2026, course-specific-rag-help-seeking-higher-ed-2026, wiki-llm-indexing-ml-classes-2026, on-premises-rag-tutoring-business-education-2026, gupta-ai-virtual-assistant-adoption-engineering-2026, ai-multifactorial-virology-lab-teaching-2026, henriksen-rucai-local-first-teaching-assistant-2026, yan-domain-grounded-heritage-chatbot-2026, wright-llm-compiled-wiki-vs-rag-2026, tavakoli-tibot-custom-gpt-competency-2026, ishihara-discovering-links-real-world-activities-2026]
 translation_of: concepts/rag
-source_updated: "2026-12-18T06:13:14-05:00"
+source_updated: "2026-12-21T22:54:42-05:00"
 translation_note: "Esta es una traducción automática de la página en inglés y todavía no ha sido revisada por una persona hablante nativa."
 contributors: [editor]
 ---
@@ -66,6 +66,8 @@ contributors: [editor]
 Una variante local del patrón está documentada para la [[physics-education|enseñanza de la física]]. [[beznosko-local-ai-rag-physics-oer-2026|Beznosko et al. (2026)]] ejecutan un modelo con Ollama en la propia máquina del docente, recuperan de apuntes de clase, libros de texto y conjuntos de problemas, y generan cuestionarios, resúmenes y guías de estudio a partir de ese contexto. El argumento es la [[privacy|privacidad]] ante todo —nada sale del dispositivo— y la adecuación disciplinar en segundo lugar, ya que el corpus de recuperación es el propio curso. El coste reconocido es el tamaño del modelo: lo que cabe en unos 8 GB de memoria de vídeo no es el modelo más capaz disponible.
 
 ## Cómo se usa RAG en educación
+
+Los pipelines de recuperación con LLM recuperaron los vínculos entre actividades del mundo real y contenidos previos del curso mucho mejor que una línea base de embeddings, pero la validez varió según la tarea y el diseño de aprendizaje. [[ishihara-discovering-links-real-world-activities-2026|Ishihara et al. (2026)]] compararon una línea base de embeddings con un rerranqueador RAG, reescritura de consultas y un agente completo, cada uno con y sin el texto del cuerpo de la lección, y puntuaron las salidas frente a las etiquetas de un docente en un curso de interfaz humano-computadora en japonés con 41 estudiantes de grado. El texto suplementario ayudó en algunas configuraciones y perjudicó en otras. Las salidas se proponen como base para la retroalimentación formativa, no como una evaluación validada.
 
 - **La fundamentación se juzga en los términos del dominio, no en los de la [[usability-research|usabilidad]].** 186 estudiantes [[higher-ed|universitarios]] taiwaneses evaluaron un chatbot GPT-4o fundamentado en una base de datos patrimonial curada de Huwei frente a la aplicación móvil de ChatGPT en 24 ítems emparejados. El sistema fundamentado ganó en fundamentación cultural y credibilidad (ΔM = 0,65, dz de Cohen = 0,78), en implicación e interpretación local (ΔM = 0,56, dz = 0,77) y en el [[learning-gains|aprendizaje patrimonial]] percibido (ΔM = 0,51, dz = 0,66). La usabilidad no difirió significativamente (p = 0,089): la ventaja percibida residía en la credibilidad específica del dominio y no en lo fácil que resultara usar el sistema ([[yan-domain-grounded-heritage-chatbot-2026|Yan, 2026]]). Los sistemas también diferían en la interfaz, la configuración del modelo y un orden de exposición fijo, de modo que esto compara aplicaciones desplegadas y no aísla la fundamentación.
 

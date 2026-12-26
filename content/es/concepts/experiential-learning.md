@@ -1,7 +1,7 @@
 ---
 title: Aprendizaje experiencial
 created: "2026-09-28T19:10:33-04:00"
-updated: "2026-12-17T04:24:11-05:00"
+updated: "2026-12-25T18:20:39-05:00"
 type: concept
 pedagogy: [active-learning, embodied-learning, experiential-learning, project-based-learning]
 level: [higher ed]
@@ -9,7 +9,7 @@ confidence: high
 connected_concepts: [active-learning, project-based-learning, embodied-learning, simulation, educational-robotics, higher-ed, learning-theories, pedagogy, virtual-and-augmented-reality, reflection]
 connected_articles: [zwolinski-teaching-empathy-real-virtual-ai-2026, genai-counter-learner-groupthink-2025, workforce-readiness-smart-manufacturing-wrl-2026, zhu-e3-hot-embodied-intelligence-sustainable-learning, genai-cybersecurity-ocr-multimodal-instruction-2025, bots-blocks-project-based-robotics-education-2026, edusim-llm-robotic-simulation-education-2026, white-wu-robotics-ai-education-2026, ai-lms-middle-school-longitudinal, li-ai-science-situated-learning-teachers-2025, ai-personas-fieldwork-experiential-learning-2026, hands-on-learning-necessity-age-of-ai-review-2026, shi-genai-experiential-learning-management-education-2026, gelli-experiential-language-learning-2026, li-ahmad-ai-virtual-lab-flipped-physics-2026, metacognitive-awareness-experiential-vs-instructional, yusuf-service-learning-mapping-2026, mahfouz-experience-human-assessing-credentialing-lived-2026, yotov-education-learners-eyes-practical-experience-2026]
 translation_of: concepts/experiential-learning
-source_updated: "2026-12-15T07:57:47-05:00"
+source_updated: "2026-12-21T16:42:32-05:00"
 translation_note: "Esta es una traducción automática de la página en inglés y todavía no ha sido revisada por una persona hablante nativa."
 contributors: [editor]
 ai_assist:
@@ -45,7 +45,11 @@ ai_assist:
 
 El aprendizaje experiencial está estrechamente relacionado con el [[active-learning|aprendizaje activo]], el [[project-based-learning|aprendizaje por proyectos]], el [[embodied-learning|aprendizaje corporeizado]] y la [[simulation|simulación]]. Es especialmente relevante para la educación en IA, ciberseguridad y robótica, donde el estudiantado desarrolla destrezas trabajando con herramientas y sistemas en contextos aplicados y no solo mediante clases expositivas. Una justificación clave es cerrar la brecha entre teoría y práctica en la formación profesional.
 
+[[mahfouz-experience-human-assessing-credentialing-lived-2026|Mahfouz et al. (2026)]] llevan el aprendizaje experiencial a la acreditación: LivedX convierte relatos de experiencia vivida en evidencia de competencia mediante una taxonomía que une marcos socioemocionales, de empleabilidad y de aprendizaje a lo largo de la vida, con un motor de PLN que mapea pasajes a códigos y revisores capacitados que confirman o rechazan cada mapeo antes de emitir una credencial. En una validación con unos 3.000 relatos de estudiantes, el acuerdo entre anotadores pasó de moderado a fuerte tras la calibración y el clasificador jerárquico se alineó con la codificación humana mejor que las líneas base, mientras que los autores informan de que no hubo pruebas de usabilidad con estudiantes ni empleadores y de una escasa representación de subgrupos.
+
 ## Cómo aparece el aprendizaje experiencial en la investigación
+
+La conciencia sobre la IA sigue a la confianza, pero la práctica sigue a las actitudes. [[yotov-education-learners-eyes-practical-experience-2026|Yotov et al. (2026)]] encuestaron a 138 estudiantes de tecnología en dos facultades y combinaron estadística descriptiva con redes neuronales. La conciencia se correlacionó con la confianza y el uso para el estudio autónomo, mientras que la experiencia práctica se correlacionó con los beneficios percibidos. Alrededor de un tercio valoró los riesgos como altos, encabezados por el uso deshonesto en la evaluación, el pensamiento crítico reducido y la seguridad de los datos. Los autores sostienen que la alfabetización en IA por sí sola cambia poco y que la práctica guiada es la palanca más fuerte. Una encuesta transversal en una universidad limita las afirmaciones causales.
 
 - **Sustitución de emergencia, con una [[rubrics|rúbrica]] sobre hasta dónde llega.** [[ai-personas-fieldwork-experiential-learning-2026|Elhajj et al. (2026)]] documentan una sustitución forzada por el conflicto de 2024 en el Líbano: el estudiantado de un curso de posgrado de Aprendizaje Experiencial de la Universidad Americana de Beirut, incapaz de llegar a las comunidades para hacer evaluaciones de necesidades, entrevistó en su lugar a personas interesadas generadas por ChatGPT. Dos evaluadores puntuaron los diez prompts grupales y encontraron que la división era instructiva: la alineación con los objetivos educativos (media 5,00) y la diversidad de perspectivas (4,90) eran sólidas, mientras que la autenticidad y el realismo (4,38) y, sobre todo, la dinámica de grupo y la coherencia (3,80, con un grupo focal de 30 personas que colapsó en entrevistas secuenciales) y las limitaciones y lagunas (3,20) eran débiles, esto último porque la planitud emocional, la ausencia de contradicción y la escasa especificidad cultural se repetían en todos los contextos. La conclusión de los autores es un límite y no un veredicto: las personas simuladas sirven como ensayo y como solución provisional donde el acceso es imposible o inseguro, pero no donde la complejidad emocional, la especificidad cultural y la dinámica interpersonal *son* el objetivo de aprendizaje. Su mitigación es estructural: emparejar el juego de roles simulado con entrevistas reales para que el estudiantado pueda comparar, y formar al estudiantado para interrogar la salida de las personas simuladas en busca de sesgos y generalizaciones en lugar de tratarla como evidencia de campo.
 

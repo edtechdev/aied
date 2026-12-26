@@ -15,7 +15,7 @@ confidence: high
 connected_concepts: [cognitive-offloading, ai-misuse-learning-harm, critical-thinking, agency, metacognition, self-regulated-learning, ai-literacy, trust-calibration, human-in-the-loop-ai, ai-sycophancy, reducing-ai-misuse, theory-development-aied, generative-ai, curriculum-design, deskilling, desirable-difficulties, evaluative-judgment, prior-knowledge, motivation]
 connected_articles: [shaw-nave-cognitive-surrender-2026, generative-ai-reduced-study-time-math, young-people-learning-generative-ai-rapid-review-2026, du-yuan-epistemic-dependence-2026, ai-advice-suppresses-ikt-suspension-2026, your-brain-on-chatgpt-cognitive-debt-essay-writing, genai-thoughtless-use-self-directed-learning-2026, stamatoulis-genai-use-patterns-2026, cognitive-washout-ai-skill-decay-2026, ai-overreliance-complex-adaptive-system-2026, brcic-effortless-trap-productive-struggle-2026, metacognitive-training-optimal-cognitive-offloading-2026, family-school-autonomy-support-genai-2026, braun-cognitive-dormancy-ai-affordances-2026, jelson-students-chatgpt-essay-writing-2026, cao-epistemic-delegation-boundary-genai-2026]
 created: "2026-09-28T21:09:18-04:00"
-updated: "2026-12-25T18:15:02-05:00"
+updated: "2026-12-25T18:20:39-05:00"
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1214
     role: translation
@@ -34,7 +34,7 @@ ai_assist:
     date: "2026-12-12"
     agent: hermes-agent
 translation_of: concepts/cognitive-surrender
-source_updated: "2026-12-16T03:20:22-05:00"
+source_updated: "2026-12-21T03:05:21-05:00"
 translation_note: "Esta es una traducción automática de la página en inglés y todavía no ha sido revisada por una persona hablante nativa."
 contributors: [editor]
 ---
@@ -60,7 +60,7 @@ Tres cosas distinguen la rendición. Tiene que ver con el *juicio* y no con el e
 
 Ninguno de los tres es el mismo fallo que la [[deskilling|pérdida de habilidades]], que pregunta qué capacidad queda cuando se retira la ayuda.
 
-## Descarga, dependencia excesiva, rendición: tres fallos distintos
+## ¿Cuándo se extiende la delegación al juicio?
 
 | Constructo | Pregunta central | Mecanismo típico del daño | Dónde se mide |
 | --- | --- | --- | --- |
@@ -68,9 +68,11 @@ Ninguno de los tres es el mismo fallo que la [[deskilling|pérdida de habilidade
 | [[cognitive-offloading|Dependencia excesiva]] | ¿La delegación es crónica y descalibrada en lugar de estratégica? | Erosión de habilidades, pérdida de motivación y de autoeficacia, deuda de alfabetización | Escalas de autoinforme, datos de registro, rendimiento en tareas de transferencia sin ayuda |
 | Rendición cognitiva | ¿Se activa el [[evaluative-judgment|juicio evaluativo]] propio antes de aceptar la respuesta? | Aceptación no comprobada de una salida errónea, confianza inflada, pérdida de autoría | Ensayos en los que el consejo de la IA es correcto frente a defectuoso; conducta de anulación y de verificación |
 
-La propia escala se define sobre la [[cognitive-offloading|descarga cognitiva]]: la descarga es a menudo productiva, se convierte en dependencia excesiva cuando deja de ser estratégica, y la rendición es la versión en la que falta el paso evaluativo. Las filas anteriores registran qué cambia en cada paso.
+Un estudiante pide a la IA que critique un ensayo. El asistente elogia la organización y recomienda acortar la introducción. El estudiante acepta ambos juicios y revisa. La tarea, sin embargo, pregunta si la evidencia justifica la conclusión. ¿Quién decidió qué hacía bueno el ensayo?
 
-Las distinciones se trazan tanto en la práctica como en la teoría: la [[young-people-learning-generative-ai-rapid-review-2026|revisión rápida de Sídney]], sobre 271 artículos empíricos de [[generative-ai|IA generativa]] en PreK-12, organiza la conducta del estudiantado en exactamente estas tres categorías —rendición, descarga y [[agency|agencia]]— y las distribuye por dimensiones cognitivas, [[metacognition|metacognitivas]] y afectivas. [[du-yuan-epistemic-dependence-2026|Du y Yuan (2026)]] trazan la misma frontera desde el otro lado: la asistencia instrumental produce salida, la asistencia que conlleva juicio aporta *el criterio con el que se juzga la salida*, y solo el segundo tipo desplaza de forma fiable el trabajo que desarrolla la pericia. Sus seis criterios —contestabilidad, recuperabilidad, transferencia, trazabilidad, responsabilidad distribuida y pluralidad epistémica— son un diagnóstico de la rendición y no una medida de uso.
+[[du-yuan-epistemic-dependence-2026|Du y Yuan (2026)]] distinguen la asistencia para producir trabajo de la asistencia que aporta los criterios con los que se juzga. Sus seis criterios incluyen si quien aprende puede impugnar un juicio, recuperarse de un error, transferir lo que aprende, rastrear una decisión, compartir la responsabilidad y considerar distintas formas de conocer. Una [[young-people-learning-generative-ai-rapid-review-2026|revisión de estudios escolares]] también examina cómo ejerce el estudiantado su [[agency|agencia]] y monitoriza su pensamiento mediante la [[metacognition|metacognición]] cuando trabaja con [[generative-ai|IA generativa]].
+
+Pida al estudiantado que seleccione un criterio antes de ver la retroalimentación, señale una oración que se relacione con él y decida si conviene revisar. Después revele la crítica de la IA. Pida que conserven, cambien o suspendan su juicio inicial e identifiquen la evidencia que justificó la decisión. Un acuerdo bien fundamentado puede mostrar tanto [[evaluative-judgment|juicio evaluativo]] como una objeción bien fundamentada.
 
 ## La explicación tri-sistema
 
@@ -87,7 +89,7 @@ Tres experimentos prerregistrados adaptaron el Test de Reflexión Cognitiva y al
 - **La presión situacional no la elimina.** Los incentivos por ítem más la [[feedback|retroalimentación]] aumentaron la descarga unos 19 puntos, hasta el 37,1%, y redujeron la rendición al 57,9%; la presión de tiempo recortó la descarga unos 12 puntos, hasta el 6,2%, y elevó las anulaciones fallidas al 13,8%. Ambas condiciones desplazaron las líneas base sin cerrar la brecha entre acierto y error (OR = 14,28 bajo presión de tiempo; OR = 11,05 con incentivos y retroalimentación).
 - **La susceptibilidad es una disposición, no solo una situación.** Una [[trust-calibration|mayor confianza]] predecía una brecha más amplia entre acierto y error (OR = 2,81) y, en el modelo comparativo directo, la rendición sobre la descarga (OR = 4,36). Una mayor necesidad de cognición reducía la brecha (OR = 0,83) y desplazaba los resultados hacia la descarga (OR = 0,46); una mayor inteligencia fluida era protectora en la misma dirección (OR = 0,69), y su efecto único más fuerte fue una menor tendencia a seguir consejos erróneos una vez que se había recurrido al asistente (OR = 0,23).
 
-La lectura práctica es que la rendición es un **fallo de discriminación** y no un fallo de motivación. Los participantes que se rindieron no intentaban evitar el trabajo: no sabían distinguir el buen consejo del malo, y la interfaz no les daba ninguna razón para intentarlo.
+Seguir un consejo defectuoso es un resultado. La respuesta por sí sola no puede establecer si alguien lo aceptó sin pensar, intentó comprobarlo con un [[prior-knowledge|conocimiento previo]] insuficiente o se quedó sin tiempo. Pregunte qué evidencia consultó quien aprende antes de sacar conclusiones sobre la [[motivation|motivación]].
 
 Un experimento prerregistrado de [[braun-cognitive-dormancy-ai-affordances-2026|Braun (2026)]] aporta una configuración contrastante. Con el asistente acotado por [[rag|recuperación aumentada]] a la hoja de trabajo asignada, la condición de IA redujo la descarga cognitiva (mediana −0,27) en lugar de elevarla, y ninguna vía de descarga canalizó el aumento de la desorganización (0,84). La rendición necesita un asistente cuyo consejo pueda adoptarse en bloque; un sistema que solo responde a partir del material presente da a quien aprende menos que adoptar y más que conciliar.
 

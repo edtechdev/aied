@@ -1,7 +1,7 @@
 ---
 title: Simular estudiantes
 created: "2026-09-28T19:10:59-04:00"
-updated: "2026-12-19T12:36:06-05:00"
+updated: "2026-12-25T18:20:39-05:00"
 type: concept
 connected_faqs: [checking-whether-educational-ai-works, making-simulated-students-behave-like-learners, how-can-ai-assist-with-educational-research]
 foundations: [agentic-ai, teacher-role]
@@ -13,7 +13,7 @@ connected_articles: [muller-role-prompted-gpt-empathetic-communication-2026, rad
 connected_podcasts: [the-leaderboard-illusion]
 connected_videos: [ai-tutor-buyers-guide]
 translation_of: concepts/simulating-students
-source_updated: "2026-12-17T20:22:47-05:00"
+source_updated: "2026-12-22T11:30:30-05:00"
 translation_note: "Esta es una traducción automática de la página en inglés y todavía no ha sido revisada por una persona hablante nativa."
 contributors: [editor]
 ai_assist:
@@ -72,6 +72,11 @@ Las aproximaciones mediadas por IA agudizan la pregunta central: a quién repres
 El ajuste fino supervisado por sí solo condiciona débilmente un simulador a la capacidad indicada en el prompt, porque su objetivo premia reproducir el texto de respuesta en lugar de vincular la calidad de la respuesta a la capacidad; [[cross-ability-preferences-item-difficulty-2026|Fernandez et al. (2026)]] alinean en cambio un simulador mediante optimización directa de preferencias sobre pares formados a partir de las brechas de capacidad IRT de los estudiantes, y en CodeWorkout ese emparejamiento supera todas las líneas base directas de predicción de dificultad y, a la escala de 1B, el simulador SMART en todas las métricas de dificultad, a la vez que produce respuestas más realistas desde el punto de vista distribucional.
 
 ## Por qué simular estudiantes
+
+Los andamiajes basados en modelos entregados durante una simulación de enseñanza en RV pueden mejorar la práctica de los docentes en formación más que la simulación por sí sola. [[dai-support-teaching-practice-self-efficacy-2026|Dai y Ke (2026)]] asignaron aleatoriamente a 57 docentes en formación a apoyo basado en modelos más un agente estudiante de IA, solo el agente, o un control sin tratamiento. El grupo con apoyo logró la mayor ganancia en conocimiento y habilidades de enseñanza, y la autoeficacia aumentó dentro de ese grupo; los apoyos incluyeron indicaciones, modelización y reflexión antes, durante y después de la lección. El estudio es corto, con una muestra pequeña y medidas de eficacia autoinformadas, así que el traslado a aulas reales sigue abierto.
+
+[[abukhanova-ai-student-teachers-lesson-planning-2026|Abukhanova et al. (2026)]] añaden un caso de formación docente a favor de la simulación: docentes en formación en Kazajistán enseñaron a un alumno de ChatGPT a lo largo de ocho sesiones supervisadas, revisaron sus planes de clase tras la crítica de la IA y mejoraron más que una comparación sin tratamiento en planificación de clases y conocimiento pedagógico, sin una ganancia detectable en conocimiento del contenido. El bot era un alumno simulado solo de texto y no un entorno inmersivo, y el estudio prueba un subconjunto cognitivo de la docencia y no la complejidad emocional de un aula real.
+
 
 - **Evaluar la pedagogía:** probar enfoques de instrucción a través de muchos perfiles de estudiante de forma controlada y repetible.
 - **Modelar estudiantes diversos:** capturar la variación en niveles cognitivos, estilos de aprendizaje, [[prior-knowledge|conocimientos previos]] y [[misconceptions|ideas erróneas sobre la IA]] que es difícil de reunir en una cohorte real.

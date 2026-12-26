@@ -1,7 +1,7 @@
 ---
 title: "Teorías y marcos"
 created: "2026-09-28T18:22:10-04:00"
-updated: "2026-12-17T04:24:11-05:00"
+updated: "2026-12-25T18:20:39-05:00"
 type: concept
 foundations: [ai-education, theory-development-aied, philosophy-of-ai-in-education]
 pedagogy: [learning-theories]
@@ -11,7 +11,7 @@ confidence: high
 connected_concepts: [bloom-taxonomy, item-response-theory, learning-sciences, learning-theories, limitations-in-aied-research, philosophy-of-ai-in-education, research-methods-aied, technology-acceptance-model, theory-development-aied, tpack, universal-design-for-learning]
 connected_articles: [genai-chatbots-language-learning-affordances-review-2026, ai-game-based-learning-systematic-review-2026, rismanchian-ai-education-four-decades-aixed-2026, educating-minds-generative-ai-2026, activity-theory-teacher-pd-ai-agent-design-2026, activity-theory-teachers-adoption-ai-sem-2026, generativism-learning-theory, learning-with-machines-toward-a-theory-of-epistemic-co-agency, absent-cognitive-baseline-2026, yan-agentivism-learning-theory-ai-2026, ai-literacy-instrument-development-systematic-review-2026, mishra-control-vs-agency-history-2025, wells-genai-research-assistant-sociology-2026, gavrilas-kotsis-ai-frameworks-integrative-review-2026, dawson-owl-assessment-frameworks-tasks-ai-2026, boyd-ai-psychology-human-connection-2026]
 translation_of: concepts/theories-and-frameworks
-source_updated: "2026-12-15T07:57:47-05:00"
+source_updated: "2026-12-24T07:35:56-05:00"
 translation_note: "Esta es una traducción automática de la página en inglés y todavía no ha sido revisada por una persona hablante nativa."
 contributors: [editor]
 ai_assist:
@@ -101,12 +101,14 @@ Estas explican mecanismos: nombran las piezas que hacen el trabajo y predicen qu
 
 ## Teorías acuñadas para la era de la IA
 
-Cuatro propuestas construyen teoría en lugar de tomarla prestada. Son páginas de artículo y no nodos conceptuales, porque cada una es un único argumento:
+Cinco propuestas construyen teoría en lugar de tomarla prestada. Son páginas de artículo y no nodos de concepto, porque cada una es un único argumento:
 
 - **[[generativism-learning-theory|Generativismo]]** — una nueva teoría del aprendizaje que sostiene que las cuatro clásicas muestran limitaciones conceptuales significativas conforme se generaliza la [[generative-ai|IA generativa]].
 - **[[learning-with-machines-toward-a-theory-of-epistemic-co-agency|Coagencia epistémica]]** — un modelo de cómo quienes aprenden y los sistemas de IA producen conjuntamente conocimiento y comprensión.
 - **[[absent-cognitive-baseline-2026|La línea base cognitiva ausente]]** — teoriza por qué el estudiantado nativo digital sobreestima su propio aprendizaje cuando la IA infla el desempeño.
 - **[[yan-agentivism-learning-theory-ai-2026|Agentivismo]]** — una teoría de rango medio que nombra cuatro mecanismos (agencia delegada, monitoreo y verificación epistémicos, internalización reconstructiva y transferencia con apoyo reducido) y enuncia seis proposiciones comprobables.
+
+- **[[boyd-ai-psychology-human-connection-2026|Adaptación relacional integrada con máquinas (MIRA)]]** — un modelo de rango medio de la IA como pareja y mediadora relacional, construido a partir de la investigación sobre apego, intercambio social y confianza epistémica; sus cuatro principios (reciprocidad lingüística, proximidad psicológica, confianza interpersonal, sustitución frente a mejora) predicen cuándo un sistema se siente como un confidente y no como una herramienta.
 
 ## Distinguir las tres etiquetas
 

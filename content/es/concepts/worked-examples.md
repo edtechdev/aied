@@ -11,10 +11,10 @@ connected_concepts: [scaffolding, desirable-difficulties, prior-knowledge, cogni
 connected_faqs: [when-should-an-ai-tutor-help, ask-ai-for-help-not-answers]
 connected_articles: [hahn-ai-worked-examples-physics-undergraduate-2026, rachatasumrit-example-problem-ratio-2026, yusuf-genai-expertise-reversal-cognitive-load-2026, adaptive-scaffolding-cognitive-engagement-its, llm-adaptive-programming-error-explanations-2026, naim-bypass-offload-scaffold-llm-learning-2026, ai-particle-physics-education-redesign-2026, helpcoach-ai-help-seeking-scaffolding-2026, zhang-perceptual-scaffolding-desirable-difficulties-math-2026]
 created: "2026-11-28T18:40:00-05:00"
-updated: "2026-12-25T18:15:02-05:00"
+updated: "2026-12-25T18:20:39-05:00"
 assessment: [dialogic-feedback]
 translation_of: concepts/worked-examples
-source_updated: "2026-12-17T11:19:28-05:00"
+source_updated: "2026-12-22T07:40:10-05:00"
 translation_note: "Esta es una traducción automática de la página en inglés y todavía no ha sido revisada por una persona hablante nativa."
 contributors: [editor]
 ai_assist:
@@ -46,6 +46,8 @@ Los ejemplos resueltos se sitúan en la frontera entre la ayuda y la enseñanza.
 
 La distinción importa más en la enseñanza apoyada por IA de lo que importaba en los libros de texto, porque un tutor puede producir un ejemplo para cualquier problema en cualquier momento. Esa disponibilidad convierte un andamiaje diseñado en uno ambiental, y en la diferencia entre ambos se deciden los resultados de aprendizaje.
 
+
+En el [[cognitive-apprenticeship|aprendizaje cognitivo]], un ejemplo resuelto puede ser el comienzo de una conversación. Deténgase antes de que el experto elija un método. ¿Qué indicio debería influir en la elección? Pida al estudiantado que compare su explicación con la del experto y pruebe la decisión en un problema nuevo.
 ## Por qué funcionan y para quién
 
 El mecanismo tiene que ver con la [[cognitive-psychology|atención]]. Cuando alguien aprende sin conocimiento previo pertinente, un enunciado más una página en blanco consumen atención en seleccionar el procedimiento, y queda poco para entender la estructura. Un ejemplo aporta la estructura, de modo que la misma atención puede dedicarse a por qué se sigue cada paso.
@@ -75,6 +77,10 @@ De los estudios anteriores se derivan dos reglas de diseño. Primera, ate el eje
 La regla más difícil tiene que ver con el momento. Un estudiante que todavía no lo ha intentado no sabe qué buscar en un ejemplo, y uno que ha luchado de forma productiva está listo para ver la estructura. Colocar el ejemplo después de un intento —incluso de uno fallido— preserva el [[desirable-difficulties|esfuerzo productivo]] que el ejemplo está llamado a informar.
 
 El acceso a un [[generative-ai|solucionador generativo]] es un problema de diseño distinto del de presentar un ejemplo estático. [[chiappe-productive-cognitive-latency-2026|Chiappe, Ortega González y Dans Álvarez de Sotomayor (2026)]] proponen la *latencia cognitiva productiva*: el intervalo regulado en el que una operación formativamente valiosa todavía debe realizarla quien aprende antes de que el sistema la resuelva. La paradoja que nombran es la misma asimetría que gobierna el uso de ejemplos: quien sabe más puede evaluar mejor la asistencia, de modo que un acceso sin regular amplía la brecha que pretende cerrar. Su regla es que el intervalo se diseña en lugar de dejarse a un retardo fijo.
+
+## Cuando un estudiante se atasca durante la revisión
+
+Un estudiante puede entender las palabras «explica tu razonamiento» y aun así no tener idea de cómo se ve una explicación. Durante [[dialogic-feedback|un intercambio de retroalimentación]], muestre dos líneas de una solución diferente. Piense en voz alta sobre por qué la segunda línea se sigue de la primera. Después pida al estudiantado que aporte la conexión que falta en su propio ejemplo.
 
 ## Implicaciones para la práctica
 

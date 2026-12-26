@@ -1,7 +1,7 @@
 ---
 title: Ingeniería de prompts
 created: "2026-09-25T03:54:13-04:00"
-updated: "2026-12-19T12:36:06-05:00"
+updated: "2026-12-25T18:20:39-05:00"
 type: concept
 connected_faqs: [making-ai-better-at-supporting-learning, training-ai-tutors-to-guide-rather-than-answer]
 foundations: [ai-literacy]
@@ -51,7 +51,7 @@ ai_assist:
     date: "2026-12-12"
     agent: hermes-agent
 translation_of: concepts/prompt-engineering
-source_updated: "2026-12-18T06:13:28-05:00"
+source_updated: "2026-12-23T07:40:00-05:00"
 translation_note: "Esta es una traducción automática de la página en inglés y todavía no ha sido revisada por una persona hablante nativa."
 contributors: [editor]
 ---
@@ -75,9 +75,14 @@ La ingeniería de prompts es central para el uso eficaz de la [[generative-ai|IA
 
 ## Cómo aparece la ingeniería de prompts en la investigación
 
+La estrategia de codificación no es un detalle de implementación neutro para los LLM. [[cui-automated-coding-communication-data-large-2026|Cui et al. (2026)]] compararon la codificación directa de subcategorías con dos estrategias de prompting jerárquico para GPT-4o en tres tareas de resolución colaborativa de problemas, usando como estándar los códigos humanos de dos evaluadores con adjudicación. El acuerdo varió más según la tarea que según el detalle del prompt, y una comparación con prompts emparejados produjo una diferencia de aproximadamente el 18% en las probabilidades de acuerdo. Solo se probó GPT-4o, el estándar de referencia cubrió tres tareas y la propagación de errores dependía del diseño en dos pasos.
+
+La competencia en ingeniería de prompts predice más que una sola habilidad: se sitúa por encima de los procesos de conocimiento y del uso continuado. [[gibreel-prompt-engineering-competence-knowledge-management-2026|Gibreel et al. (2026)]] encuestaron a 437 estudiantes de grado que usan IA para trabajo académico y estimaron un modelo PLS-SEM de nueve hipótesis. La competencia en ingeniería de prompts fue el antecedente más fuerte, al predecir la adquisición y aplicación del conocimiento; estas elevaron el ajuste tarea e individuo, que elevó la intención de continuidad, que a su vez impulsó la sostenibilidad educativa. Los autores describen la habilidad operativa como interaccional y distinta de la alfabetización genérica en IA. Los datos autoinformados y transversales no pueden establecer el orden causal.
+
 - **El prompting como rastro cognitivo:** [[misiejuk-cognitive-offloading-prompting-2026|Misiejuk et al.]] muestran que los patrones de prompts revelan [[cognitive-offloading|delegación cognitiva]]: el trabajo de alta calidad usa prompts ricos en contexto, corteses e instructivos, mientras que el trabajo de baja calidad muestra desacuerdo reactivo sin fundamento en el dominio.
 - **La profundidad mejora el producto, no la retención.** En 22 estudiantes de posgrado, la proporción de prompts de búsqueda de explicación («por qué/cómo/explica») predijo de forma independiente la calidad de la tarea calificada por marcadores externos (β = 6,27) más allá del conocimiento de base y del volumen de prompts, aunque mostró una asociación nula con el recuerdo inmediato ([[llm-interaction-depth-task-quality-recall-2026|Tsiligkiris (2026)]]).
 - **La competencia es la variable de estratificación, y es entrenable.** En una encuesta a 380 [[undergraduate-education|estudiantes universitarios]] chinos, la competencia en ingeniería de prompts se correlacionó fuertemente con las ganancias académicas percibidas (r = .793) pero solo débilmente con la inequidad educativa percibida (r = −.131), y el capital digital familiar operó en gran medida a través de la competencia y no junto a ella. Un experimento intrasujeto mostró después que un andamiaje de cinco componentes —Rol, Objetivo, Entrada, Proceso, Salida— elevó la calidad valorada del resultado de 3,318 a 4,603 en cuatro familias de modelos. La lectura de equidad importa más que el tamaño del efecto: si el beneficio pasa por una habilidad, entonces quién recibe instrucción en prompting es una decisión de distribución ([[li-who-benefits-llms-prompt-engineering-equity-2026|Li et al., 2026]]).
+- **Un módulo asíncrono breve puede enseñar los movimientos estructurales que los novatos omiten.** En un experimento aleatorizado por conglomerados con 1.368 estudiantes en 65 secciones de curso, un módulo asíncrono de 90 minutos mejoró las puntuaciones de la rúbrica de ingeniería de prompts en asignar un rol, nombrar una audiencia e imponer restricciones, mientras que el estudiantado de control no mostró ganancias. En la línea base, pocos estudiantes asignaban un rol (6,1%) o fijaban restricciones (5,3%). El mismo módulo no mejoró el conocimiento del uso responsable ni la detección de sesgo en la salida de IA ([[connell-pensky-genai-learning-modules-experiment-2026|Connell Pensky et al., 2026]]).
 - **La cognición del prompt sigue a la disciplina, no al estudiante.** [[student-ai-conversations-cognitive-engagement-2026|Chang y Li (2026)]] clasificaron 60.087 prompts de 116 cursos y encontraron que los perfiles por nivel de Bloom diferían según la disciplina: STEM con predominio de Aplicar (20,8%), ciencias sociales con predominio de Crear (33,8%), con una varianza a nivel de curso que superaba la varianza a nivel de estudiante.
 - **El prompting como alfabetización:** la investigación [[tracing-genai-literacy-interaction-patterns|Tracing GenAI literacy]] y la de [[aaai2026-prompting-literacy-k12|alfabetización en prompting en K-12]] enmarcan el prompting como un componente central de la [[ai-literacy|alfabetización en IA]].
 - **Los prompts vagos dejan rastro en el diálogo.** La firma del grupo de menor calidad fue un bucle de aclaración autorrepetitivo (IC→IC, Z = 3,25), atribuido a prompts vagos y a lecturas erróneas de la IA, y concentró la mayor brecha de frustración del estudio (2,12 frente a 3,82); depurar los prompts sobre registros auténticos apunta a ese bucle en el momento en que ocurre ([[fang-human-ai-collaboration-patterns-instructional-design-2026|Fang et al. (2026)]]).
@@ -117,6 +122,8 @@ La ingeniería de prompts es central para el uso eficaz de la [[generative-ai|IA
 El prompting se ve distinto cuando la tarea es depurar. Entre futuros docentes de informática que trabajaban problemas de programación con ChatGPT, [[rakhmetov-prompt-literacy-cs-teachers-2026|Rakhmetov y colegas]] encontraron prácticas de prompting que iban desde pegar el mensaje de error hasta especificar el caso que falla, el comportamiento esperado y lo que ya se había probado, y el estudiantado que describía una estrategia de depuración también informaba de patrones de desempeño más sólidos. Sus relatos sobre qué significa formular buenos prompts estaban más desarrollados que su práctica, que es la brecha que un curso de métodos debería atacar: el prompt útil es una hipótesis sobre el error y no una petición de la respuesta.
 
 El vibe coding —describir software en lenguaje natural y aceptar el código generado con una inspección limitada— desplaza el trabajo de quien desarrolla de escribir código a declarar la intención y juzgar el resultado ([[aribe-vibe-coding-computing-education-2026|Aribe]]). Una revisión narrativa de la práctica sostiene que la habilidad en la que economiza es justamente la que más falta a los novatos: saber qué especificar y cómo verificarlo. Sus propuestas de evaluación son la parte del argumento con menos evidencia.
+
+Shehzad y Nomaan (2026) proponen un desarrollo curricular mediado por prompts mediante una taxonomía de tres niveles: prompting fundacional, prompting pedagógico y orquestación agéntica, con la alfabetización en prompts como vínculo entre la experiencia docente y los artefactos curriculares generados por IA ([[shehzad-prompt-mediated-curriculum-development-2026|Shehzad y Nomaan, 2026]]).
 
 ## Conexiones con conceptos más amplios
 

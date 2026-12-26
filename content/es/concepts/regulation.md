@@ -1,7 +1,7 @@
 ---
 title: Regulación de la IA en educación
 created: "2026-09-28T18:22:10-04:00"
-updated: "2026-12-17T04:24:11-05:00"
+updated: "2026-12-25T18:20:39-05:00"
 type: concept
 ethics: [equity-in-ai-education, ethics, privacy, pedagogical-safety]
 connected_faqs: [ai-guidance-children-under-13, institutional-ai-policy]
@@ -29,7 +29,7 @@ ai_assist:
     date: "2026-12-05"
     agent: hermes-agent
 translation_of: concepts/regulation
-source_updated: "2026-12-15T17:05:00-05:00"
+source_updated: "2026-12-21T13:56:52-05:00"
 translation_note: "Esta es una traducción automática de la página en inglés y todavía no ha sido revisada por una persona hablante nativa."
 contributors: [editor]
 ---
@@ -52,6 +52,10 @@ contributors: [editor]
 La regulación es la capa legal y de política de la [[governance|gobernanza]] de la IA: fija las reglas vinculantes, los estándares y los mecanismos de aplicación que la gobernanza institucional traduce en práctica. Donde la gobernanza es el marco amplio de normas y estructuras, la regulación aporta las reglas autoritativas: desde las leyes nacionales de IA y los estatutos de [[privacy|protección de datos]] hasta las políticas institucionales de uso aceptable y las directrices profesionales. Un tema recurrente en la investigación es que la regulación va por detrás del despliegue de la IA, dejando a las instituciones improvisar gobernanza en la brecha.
 
 ## El panorama regulatorio
+
+La legitimidad regulatoria puede depender de la equidad procedimental tanto como de los criterios técnicos. [[quevedo-post-sunedu-evolution-national-quality-2026|Quevedo et al. (2026)]] entrevistaron a 26 partes interesadas y analizaron 93 documentos de política para examinar cómo la educación superior peruana interpretó el panorama posterior a SUNEDU y las condiciones para aceptar el monitoreo institucional basado en IA. Las personas participantes trataron el monitoreo como un mecanismo democratizador condicional que podía mejorar la transparencia y estandarizar criterios a la vez que reproducía sesgos y vigilancia tecnocrática. La legitimidad se apoyaba en la equidad procedimental, la confianza, el aislamiento político y la equidad para estudiantes vulnerables. Los autores proponen un marco nacional de aseguramiento de la calidad con métricas ajustadas por equidad, auditorías de sesgo y revisión con humanos en el bucle; es conceptual y no se ha probado.
+
+La educación superior sudamericana no tiene un estatuto específico que cubra la IA y la integridad académica. [[cabrera-velez-assurance-academic-integrity-context-south-2026|Cabrera Vélez et al. (2026)]] leyeron los instrumentos internacionales frente a los marcos nacionales con una guía de revisión documental que clasificaba cada fuente por país, rango legal y tratamiento de la IA. Los instrumentos existentes son leyes incipientes, políticas no vinculantes o directrices pedagógicas; los textos internacionales buscan el uso ético en términos generales y dejan sin abordar la autoría y la detección. Los autores proponen definir límites en la política educativa de IA y sancionar el mal uso como plagio. La conclusión se apoya en el registro legal y doctrinal, no en datos de estudiantes.
 
 - **Política gubernamental:** la investigación sobre [[educational-policy-ai|política educativa sobre IA]] examina las políticas nacionales y regionales de [[ai-education|IA en educación]].  y la [[ai-lifelong-learning-policy|política de aprendizaje a lo largo de la vida]] abordan las brechas regulatorias, mientras que la [[ai-uk-higher-education-policy-2026|política de IA en la educación superior del Reino Unido]] y el [[oecd-digital-education-outlook-2026|Panorama de la Educación Digital de la OCDE]] sitúan los enfoques nacionales en una perspectiva comparada e internacional.
 - **Gobernanza institucional:** los [[governance|marcos de gobernanza de la IA]] y el [[genai-policies-higher-ed-computing|análisis de políticas institucionales]] documentan cómo desarrollan las universidades sus reglas internas de IA, mientras que los [[genai-declaration-frameworks-higher-education|marcos de declaración de IA]] y la [[genai-assessment-governance|gobernanza de la evaluación]] regulan el uso de IA en el trabajo evaluado. [[qian-governing-genai-higher-ed-policy-2026|Qian (2026)]] encuentra que las reglas internas del sector son mayoritariamente orientaciones y no política vinculante: 44 de 50 universidades innovadoras de EE. UU. publicaron directrices, principios o centros de recursos, mientras que solo 6 enmarcaron su página principal como una «política», con reglas de programa fijadas por el profesorado haciendo el trabajo regulatorio operativo en cursos individuales. La encuesta de [[watson-rainie-ai-challenge-faculty-survey-2026|Watson y Rainie (2026)]] a 1.057 docentes estadounidenses mide cuán por debajo de la capa institucional se sitúan las reglas efectivas: el 87% de los encuestados escribió sus propias políticas a nivel de tarea, mientras que solo el 48% informó de directrices institucionales escritas y el 35% de directrices departamentales, frente a una respuesta estructural escasa en la cúpula: un grupo de trabajo u órgano de supervisión en el 55% de los casos, pero alfabetización en IA adoptada como resultado de educación general en solo el 13%.

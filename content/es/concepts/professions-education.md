@@ -1,7 +1,7 @@
 ---
 title: Educación en profesiones
 created: "2026-11-17T15:00:00-05:00"
-updated: "2026-12-17T04:24:11-05:00"
+updated: "2026-12-25T18:20:39-05:00"
 type: concept
 foundations: [ai-literacy]
 technology: [generative-ai, simulation]
@@ -26,7 +26,7 @@ ai_assist:
 connected_concepts: [discipline-specific-aied, medical-education, nursing-education, legal-education, teacher-education, design-education, libraries, stem-education, social-sciences-education, assessment-validity, authentic-assessment, professional-training]
 connected_articles: [llm-turing-test-italian-legal-exams-2026, gutowski-hurley-genai-policy-legal-education-2025, hardie-genai-nursing-scoping-review-2026, sun-llm-nursing-education-professional-identity-2026, dabkowski-nursing-academics-genai-2026, harerimana-remote-proctoring-nursing-scoping-2026, genai-medical-education-transformation-review-2026, virtual-standardized-patients-osce-evaluation-2026, giancotti-data-provenance-health-ai-curricula-2026, zou-is-this-a-trap-student-teachers-genai-2026, shukla-ai-teacher-education-frameworks-review-2026, critsly-design-education-ai-critique-2026, ayinde-ai-academic-libraries-systematic-review-2026, re-building-digital-competence-future-healthcare-2026, elkhodr-supervising-mediated-sage-accountable-ownership-2026]
 translation_of: concepts/professions-education
-source_updated: "2026-12-15T07:57:47-05:00"
+source_updated: "2026-12-21T20:45:03-05:00"
 translation_note: "Esta es una traducción automática de la página en inglés y todavía no ha sido revisada por una persona hablante nativa."
 ---
 
@@ -49,6 +49,8 @@ Esa estructura determina cómo llega la IA generativa. En una disciplina evaluad
 
 ## Cómo aparece la IA en las profesiones
 
+La experiencia práctica con IA puede remodelar las expectativas del estudiantado de salud sobre el trabajo clínico. [[re-building-digital-competence-future-healthcare-2026|Røe et al. (2026)]] evaluaron un curso de máster interprofesional sobre tecnología sanitaria con encuestas previas y posteriores y análisis temático reflexivo de respuestas de texto libre de 47 estudiantes, leído a través de DigCompEdu. Surgieron cinco temas, entre ellos la integración clínica futura, los roles interprofesionales y las directrices éticas. El estudiantado anticipaba usar la IA para documentación, triaje y estudio mientras retenía el juicio humano, y pedía rutinas de verificación, alfabetización en gobernanza y salvaguardas de privacidad. La evaluación no tiene grupo de comparación y son 47 estudiantes en un solo curso.
+
 - **Derecho: el examen mismo es el caso de prueba.** [[llm-turing-test-italian-legal-exams-2026|Una prueba de Turing a ciegas]] hizo que los modelos se presentaran a los exámenes italianos de abogacía, judicatura y notariado, comparados con la calificación experta, lo que convierte la puerta de habilitación en la unidad de análisis en lugar del seminario. A nivel de programa, [[gutowski-hurley-genai-policy-legal-education-2025|Gutowski y Hurley (2025)]] comparan las [[educational-policy-ai|políticas de IA]] generativa de las facultades de derecho en cinco factores y proponen un marco de [[governance|gobernanza]], porque el [[case-based-learning|método del caso]] y el [[socratic-method|diálogo socrático]] suponen ambos que el estudiantado hizo la lectura preparatoria.
 - **Enfermería: rendimiento medido frente a trabajo de desarrollo.** [[hardie-genai-nursing-scoping-review-2026|Hardie et al. (2026)]] revisan 103 estudios sobre aplicaciones, actitudes y [[ethics|ética]]. [[sun-llm-nursing-education-professional-identity-2026|Sun (2026)]] sostiene que los LLM exponen lagunas estructurales del currículo y reconstituyen la identidad profesional, mientras que [[dabkowski-nursing-academics-genai-2026|Dabkowski (2026)]] documenta que el profesorado responde a la ambigüedad normativa derivando hacia la evaluación vigilada. [[harerimana-remote-proctoring-nursing-scoping-2026|La supervisión remota en la evaluación de enfermería]] pone precio a esa deriva: vigilancia, pérdida de [[equity-in-ai-education|equidad]] y un argumento disuasorio construido sobre la confianza más que sobre la observación.
 - **Medicina: la simulación lidera y el currículo va por detrás.** [[genai-medical-education-transformation-review-2026|Una revisión de alcance de 153 informes sobre educación médica]] encuentra la simulación como aplicación predominante y deja la durabilidad del aprendizaje como pregunta abierta. [[virtual-standardized-patients-osce-evaluation-2026|Los pacientes estandarizados virtuales basados en LLM]] se evaluaron con un diseño estratificado de múltiples evaluadores frente a la práctica de la ECOE, que es la forma correcta de evidencia para una habilidad clínica. [[giancotti-data-provenance-health-ai-curricula-2026|Giancotti (2026)]] encuentra que los currículos de IA en salud enseñan ética en el 80,6 % de los casos pero procedencia de los datos en el 22,2 %, que es la brecha entre saber que los modelos pueden equivocarse y saber de dónde vienen sus afirmaciones.
@@ -57,6 +59,8 @@ Esa estructura determina cómo llega la IA generativa. En una disciplina evaluad
 - **Biblioteconomía: la capa de servicio se reconstruye.** [[ayinde-ai-academic-libraries-systematic-review-2026|Ayinde (2026)]] revisa la adopción de IA en bibliotecas universitarias, donde la experticia del profesional reside en una capa de descubrimiento que se está sustituyendo por debajo de sus pies.
 
 ## El problema de la certificación
+
+El SAGE-R trata la propiedad responsable de la investigación asistida por IA como algo que un candidato debe demostrar, no divulgar. [[elkhodr-supervising-mediated-sage-accountable-ownership-2026|Elkhodr y Gide (2026)]] proponen un marco para supervisar la investigación de posgrado en tres etapas, Uso, Propiedad y Defensa: todo uso conlleva propiedad por defecto, la propiedad se construye donde la asistencia cambia una afirmación y se muestra en un hito existente mediante preguntas sobre contribución, consecuencias y verificación independiente. Un barrido acotado de documentos de orientación y casos hipotéticos sitúa la propuesta dentro de la gobernanza de la investigación. Es conceptual y no se ha probado con supervisores ni candidatos.
 
 Cada profesión de este conjunto certifica un juicio que no puede externalizarse, y todas ellas tienen ahora que demostrar que ese juicio se ejerció. Recurren tres respuestas. La primera es acercar la evidencia a la práctica: estaciones de ECOE, validación clínica, revisión de taller, visitas docentes. La segunda es vigilar a la persona candidata en lugar del artefacto, que es donde entran la [[remote-proctoring|supervisión remota]] y la vigilancia, y cuyo coste la literatura de enfermería tasa en vigilancia y equidad. La tercera es cambiar lo que la puerta pregunta, siguiendo el argumento de [[assessment-validity|validez]] de que una prueba del constructo equivocado es peor que una prueba difícil del constructo correcto.
 

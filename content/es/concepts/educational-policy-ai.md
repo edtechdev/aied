@@ -1,7 +1,7 @@
 ---
 title: Política educativa sobre IA
 created: "2026-09-28T18:22:10-04:00"
-updated: "2026-12-25T18:15:02-05:00"
+updated: "2026-12-25T18:20:39-05:00"
 connected_podcasts: [the-policy-cascade]
 connected_videos: [ai-in-ed-panic-to-policy]
 type: concept
@@ -54,7 +54,7 @@ ai_assist:
     date: "2026-12-12"
     agent: hermes-agent
 translation_of: concepts/educational-policy-ai
-source_updated: "2026-12-17T08:05:15-05:00"
+source_updated: "2026-12-23T09:40:00-05:00"
 translation_note: "Esta es una traducción automática de la página en inglés y todavía no ha sido revisada por una persona hablante nativa."
 contributors: [editor]
 ---
@@ -85,6 +85,10 @@ La brecha tiene una forma discursiva además de organizativa. [[hashem-cheating-
 
 La conclusión práctica de Hashem es un desplazamiento de la implementación de políticas a la puesta en acto de las políticas, con las instituciones escribiendo los límites de divulgación, autoría y evaluación que los textos internacionales dejan abiertos.
 
+[[hersi-ai-literacy-somali-education-2026|Hersi et al. (2026)]] aportan un caso de bajos recursos para ese problema de puesta en acto: en la educación somalí, abogan por la alfabetización en IA como una competencia fundacional y transdisciplinar emparejada con el desarrollo docente, la revisión del currículo y la reforma de la evaluación, y esbozan una ruta Fundación–Integración–Sostenibilidad alineada con la estrategia nacional y la de la Unión Africana. El artículo es una Perspectiva y no una evaluación, y su énfasis en la entrega con prioridad a lo offline y en la fiabilidad lingüística convierte la secuencia de política en una propuesta a probar y no en un modelo demostrado.
+
+Swem y Gasa (2026) proponen Quality Assurance 5.0, que replantea la gestión de la calidad como un proceso continuo de aprendizaje institucional apoyado en el monitoreo con IA, la analítica predictiva y la retroalimentación automatizada; el modelo es conceptual y pide la validación de sus indicadores y salvaguardas de gobernanza ([[swem-quality-assurance-5-ai-2026|Swem y Gasa, 2026]]).
+
 ## Niveles de política
 
 La política se hace en varios niveles a la vez, y no se mueven juntos. Las viñetas siguientes nombran el nivel y la investigación que lo documenta. Esa estructura vertical es el objeto de los [[learning-environments-as-systems|entornos de aprendizaje como sistemas]], que trata la política, la institución, el curso y quien aprende como niveles que interactúan dentro de un mismo entorno y no como arenas separadas: una autorización nacional cambia lo que una universidad puede financiar, lo que cambia lo que un departamento puede exigir, lo que cambia lo que un docente puede configurar.
@@ -94,8 +98,12 @@ La política se hace en varios niveles a la vez, y no se mueven juntos. Las viñ
 - **Política de [[k-12]]:** las [[stanford-evidence-base-ai-k12-2026|revisiones de evidencia de Stanford]] pasaron de 818 artículos del repositorio y 20 estudios causales sólidos en marzo de 2026 a 1.686 artículos y 52 estudios causales en la actualización de noviembre de 2026, e informan la política de IA en K-12.
 - **Política de evaluación:** las [[ai-assessment-scale-reform|políticas de reforma de la evaluación]] y los marcos de [[authentic-assessment|evaluación auténtica]] representan respuestas a nivel de política al [[academic-integrity|fraude habilitado por la IA]]. La elección del formato de evaluación sumativa —oral, con supervisión, sin material de consulta— es en sí misma una decisión de política de evaluación (véase [[summative-assessment|evaluación sumativa]]).
 - Las universidades de investigación canadienses del grupo U15 delegaron la decisión de nivel de curso mediante un instrumento estándar y no mediante orientaciones generales. En 60 documentos de política recogidos en enero de 2025 en las 15 instituciones, Queen's, Dalhousie, Ottawa, Toronto y McGill esbozaron las mismas tres posturas (permitido con cita, permitido para tareas concretas con cita, o no permitido), y Queen's pidió al profesorado que indicara en el programa cuál se aplicaba. Saskatchewan añadió una cuarta, en la que el uso de IA generativa es obligatorio como parte de un resultado de aprendizaje. Lo que varía entre instituciones es qué posturas ofrece la política publicada, no quién decide ([[acharya-genai-policy-canadian-universities-professors-2025|Acharya et al., 2025]]).
+- **Los marcos de política globales empaquetan la IA como pilares coordinados y no como una sola intervención.** [[wang-rethinking-education-innovation-sustainable-development-2026|Wang et al. (2026)]], escribiendo desde el Diálogo de Educación del G20, combinan análisis histórico y longitudinal con cuatro tesis sobre la doble naturaleza de la IA, la enseñanza como formación y la brecha digital. Proponen cinco pilares de política: infraestructura asequible, capacidad docente basada en TPACK, integración curricular de competencias digitales y de sostenibilidad, recursos educativos abiertos responsables y alianzas público-privadas gobernadas, junto con referentes de alfabetización en IA y justicia epistémica para el Sur Global.
+- La preparación de las escuelas para la IA se está midiendo por separado de las actitudes individuales. [[lara-nieto-marquez-readiness-schools-institutional-policies-technological-2026|Lara Nieto-Márquez et al. (2026)]] construyeron un instrumento breve de autoinforme con dos factores, política de IA y recursos tecnológicos, completado por docentes en formación que consultaron a equipos directivos de 80 centros españoles de secundaria y formación profesional. La evidencia psicométrica fue fuerte, y la preparación varió según titularidad y modalidad. La unidad es la institución, pero las valoraciones llegan de forma indirecta a través de los futuros docentes.
 
 ### La brecha de madurez: política escrita antes del uso y antes de la evidencia
+
+Un análisis jurídico comparado encuentra un desajuste regulatorio en la salud mental del estudiantado. [[zhang-regulatory-landscape-generative-education-future-2026|Zhang y Wang (2026)]] codificaron el Reglamento de IA de la UE y las Medidas Provisionales de China frente a constructos de riesgo psicológico. Un régimen basado en el riesgo alcanza las decisiones de calificación de alto impacto mientras que los acompañantes conversacionales, clasificados como de riesgo limitado, escapan a la revisión estricta; un régimen basado en el contenido filtra la ilegalidad explícita pero no el diseño adaptativo manipulador pero lícito. Ninguno trata la salud mental como un objetivo de seguridad distinto. Los autores proponen evaluaciones de impacto obligatorias, reforma de políticas con el docente en el bucle y estándares de competencia para desarrolladores. La afirmación se refiere a la cobertura legal, no a la prevalencia medida de daño.
 
 La mayoría de las reglas escritas llegan después de la práctica que debían gobernar, y el [[genai-policies-higher-ed-computing|registro de políticas]] muestra ese retraso.
 
@@ -175,6 +183,8 @@ El liderazgo sénior en IA es escaso en relación con la ambición estratégica.
 
 La prueba práctica que las separa: una política puede leerse sobre el papel, pero la gobernanza se observa en si la regla se implementa, se aplica y se adapta. Por eso la [[governance|gobernanza de la IA]] extiende la [[regulation|regulación de la IA en educación]] y la política hacia el interior de las instituciones, y por eso las elecciones de formato de evaluación ([[summative-assessment|evaluación sumativa]]) cuentan como decisiones de *política* que solo se vuelven efectivas mediante estructuras de *gobernanza* como los consejos de revisión, los marcos de declaración y las vías de apelación.
 
+La respuesta de un distrito a la IA también depende de hasta dónde esté dispuesto a dejar que se perturben los arreglos establecidos. [[mintrom-ai-grammar-of-schooling-2026|Mintrom (2026)]] rastrea las Escuelas Públicas de Nueva York desde una prohibición de ChatGPT hasta un aparato de gobernanza y una reinstauración parcial de límites, y distingue absorción, adaptación y rediseño como las tres respuestas institucionales. Sostiene que la presión recae sobre el vínculo entre el esfuerzo de un estudiante y el trabajo que lo certifica, mientras que la escuela graduada por edad y la autoridad docente se mantienen, así que el cribado debe desplazarse hacia el juicio sobre cuándo usar IA.
+
 **Lo que el sector pide a los reguladores.** En el estudio del OfS y Advance HE sobre 127 instituciones, las personas participantes se opusieron en gran medida a nuevas condiciones de registro en materia de IA, argumentando que más regulación restringiría la innovación y ralentizaría la respuesta institucional. Lo que pidieron en su lugar fue claridad sobre cómo se aplican a la IA las condiciones existentes de calidad (B) y gobernanza (E), con ejemplos trabajados de casos concretos. El personal también creía que la legislación de protección de los consumidores les impedía cambiar los métodos de evaluación en respuesta a la IA, algo que la orientación de la Competition and Markets Authority no dice: unos términos justos y transparentes pueden permitir los cambios necesarios ([[making-ai-work-for-students-ofs-2026|OfS y Advance HE (2026)]]).
 
 **La política de aula como frontera interpretativa de la gobernanza.** La maquinaria de la gobernanza no se detiene en el documento institucional; el profesorado que lo lee y lo adapta es el último eslabón de la cadena, y [[nash-preservice-teachers-classroom-ai-policies-2026|Nash y Burriss (2026)]] muestran cómo es ese eslabón en la práctica. Su profesorado en [[teacher-education|formación inicial]] esperaba trabajar en distritos con políticas de IA y aun así tuvo que redactar reglas específicas de aula para su propio estudiantado —una habilidad de adaptación esencial—, y los autores sostienen que el profesorado puede negarse a adoptar la IA en tareas concretas de lectura y escritura sin ignorarla, con una negativa fundamentada distinguible de un rechazo acrítico. Mantener viable esa distinción es en sí mismo una tarea de gobernanza: los distritos y los programas de formación necesitan las orientaciones, el [[educational-development|desarrollo profesional]] y la infraestructura de política que permitan al profesorado negarse a usos concretos sin ser tildado de quedarse atrás.
@@ -194,6 +204,7 @@ Los financiadores forman una capa de política propia: de 46 organismos con orie
 
 - **Las estrategias nacionales se comprometen con el procedimiento, no con el cultivo.** [[navarro-rubio-national-ai-strategies-critical-literacy-2026|Navarro-Rubio y Rumayor (2026)]] codificaron 43 estrategias nacionales de IA y encontraron una reflexividad del 25,2% de su máximo posible frente a un 9,6% en cultivo, con la [[creativity|creatividad]] puntuando en 1 o menos sobre 3 en el 95% de los documentos.
 - En la misma encuesta, los incentivos de la política nacional ocuparon el último lugar entre los impulsores de adopción, con un 9%, por detrás de los campeones internos (71%), la formación del personal (66%) y el compromiso de la dirección (52%) ([[unesco-ai-higher-education-latin-america-caribbean-2026|Unesco, 2026]]).
+- Atallah (2026) analiza ocho documentos de política nacional saudíes y encuentra una brecha entre principios nacionales detallados y procedimientos institucionales; el artículo recomienda mecanismos de traducción específicos para la educación superior, estructuras de rendición de cuentas e indicadores de monitoreo ([[atallah-saudi-genai-policy-review-2026|Atallah, 2026]]).
 
 ## Implicaciones para la práctica
 

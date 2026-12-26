@@ -6,11 +6,11 @@ technology: [adaptive-learning, personalized-learning]
 assessment: [assessment]
 confidence: medium
 created: "2026-09-28T21:04:13-04:00"
-updated: "2026-12-25T18:15:02-05:00"
+updated: "2026-12-25T18:20:39-05:00"
 connected_concepts: [adaptive-learning, personalized-learning, intelligent-tutoring, knowledge-tracing, student-modeling, self-regulated-learning, formative-assessment, desirable-difficulties, retrieval-spacing-interleaving, achievement-goal-theory]
 connected_articles: [deceptive-overgeneralization-adaptive-learning-2026, neural-symbolic-knowledge-tracing, mesny-innovative-assessment-grading-management-2026, crediting-assisted-work-inflates-mastery-2026, simulating-learner-task-selection, schuetze-knowledge-tracing-forgetting-2026]
 translation_of: concepts/mastery-learning
-source_updated: "2026-12-15T08:15:00-05:00"
+source_updated: "2026-12-21T01:39:46-05:00"
 translation_note: "Esta es una traducción automática de la página en inglés y todavía no ha sido revisada por una persona hablante nativa."
 contributors: [editor]
 ai_assist:
@@ -49,6 +49,8 @@ ai_assist:
 El aprendizaje para el dominio sostiene que el rendimiento debe mantenerse constante mientras el tiempo y el apoyo varían: quienes aprenden trabajan a través de unidades pequeñas y bien secuenciadas y reciben retroalimentación correctiva hasta cumplir un criterio de dominio, en lugar de avanzar sin importar lo que hayan aprendido. El replanteamiento de Bloom sitúa la [[formative-assessment|evaluación formativa]] frecuente y una definición explícita de la competencia en el centro de la enseñanza, y es justamente esa combinación —diagnóstico, retroalimentación, ritmo adaptativo— la que automatizan el [[adaptive-learning|aprendizaje adaptativo]] y la [[intelligent-tutoring|tutoría inteligente]]. Por eso la IA amplía la viabilidad de los enfoques de dominio y agudiza la pregunta de si la retroalimentación generada está lo bastante bien calibrada como para certificarlo.
 
 El rendimiento sin ayuda en el criterio es también la prueba práctica de la [[deskilling|pérdida de habilidades]].
+
+Un curso puede exigir que todo el estudiantado alcance el mismo estándar. A quien aprende le puede parecer bien otro intento como oportunidad de mejorar. A otra persona le puede preocupar ser la última en aprobar. La [[achievement-goal-theory|teoría de metas de logro]] ayuda a distinguir estas razones para persistir.
 
 ## Orígenes e idea central
 

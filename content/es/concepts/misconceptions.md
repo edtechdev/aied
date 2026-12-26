@@ -1,7 +1,7 @@
 ---
 title: Ideas erróneas sobre la IA
 created: "2026-09-28T19:11:07-04:00"
-updated: "2026-12-17T04:24:11-05:00"
+updated: "2026-12-25T18:20:39-05:00"
 type: concept
 foundations: [ai-literacy, cognitive-offloading, teacher-role]
 pedagogy: [metacognition]
@@ -41,7 +41,7 @@ ai_assist:
     date: "2026-12-07"
     agent: hermes-agent
 translation_of: concepts/misconceptions
-source_updated: "2026-12-15T07:57:47-05:00"
+source_updated: "2026-12-21T13:35:10-05:00"
 translation_note: "Esta es una traducción automática de la página en inglés y todavía no ha sido revisada por una persona hablante nativa."
 contributors: [editor]
 ---
@@ -68,6 +68,8 @@ Las ideas erróneas sobre la IA importan porque son el precursor cognitivo de la
 Una idea errónea aquí no es mera ignorancia sobre cómo funciona un modelo, sino una creencia sostenida activamente y a menudo autorreforzada que produce errores sistemáticos en la forma en que el estudiantado interactúa con la IA. Son directamente análogas a las ideas erróneas de dominio que estudia la [[learning-sciences|ciencia del aprendizaje]]: estables, verosímiles y resistentes a la corrección hasta que se las confronta. Corregirlas es un objetivo central de la educación en [[ai-literacy|alfabetización en IA]] y [[trust-calibration|calibración de la confianza]]. En las aulas donde se enseña informática adoptan formas concretas: de 145 estudiantes de informática, el 56,6% sostenía una creencia equivocada sobre por qué falla la autocompletación de código, y 29 creían que la herramienta recupera código almacenado de otras personas usuarias ([[misconceptions-cs-mental-models-code-completion-2026|Nabid et al., 2026]]).
 
 ## Ideas erróneas comunes en contextos académicos
+
+Los modelos que el estudiantado tiene sobre de dónde proviene el texto generado dan forma a aquello en lo que confía. [[braten-exploring-students-mis-conceptions-about-2026|Bråten et al. (2026)]] analizaron respuestas escritas de 267 estudiantes de segundo año de secundaria en Noruega sobre las fuentes, las salidas, la función y el uso de ChatGPT. Muchos sabían que el modelo se basa en material de internet y razonaban críticamente sobre los errores, pero una parte considerable describía las fuentes de forma vaga o suponía que solo había material verificado y de alta calidad. Los autores tratan esas creencias como objetivos para textos de refutación y para una enseñanza sensible al conocimiento previo. Dos escuelas y dos preguntas abiertas limitan la generalización.
 
 - **La falacia de autoridad** — tratar la salida de un [[llm|LLM]] como un hecho verificado en lugar de una compleción probabilística. Impulsa la aceptación acrítica y el patrón de buscar respuestas en lugar de comprender que documenta la investigación sobre [[intelligent-tutoring|tutoría con IA]], donde los [[learners|estudiantes]] aceptan la respuesta de un modelo sin contrastarla con el [[hallucination-risk|riesgo de alucinación]].
 - **La ilusión de la comprobación independiente** — tratar la [[ai-feedback-quality|retroalimentación de la IA]] como una corrección externa cuando el modelo refleja tu propio razonamiento. La exactitud de partida de quienes usaban el sistema fue el predictor dominante del desempeño final, y una consigna específica contra la [[ai-sycophancy|sicofancia]] recortó la imitación posicional (OR = 0,26) pero dejó intacta la propagación del error, así que el entrenamiento de quien aprende no es la salvaguarda ([[contextual-sycophancy-ai-literacy|Koyuturk et al. (2026)]]).

@@ -11,8 +11,8 @@ level: [higher ed]
 confidence: high
 connected_resources: [process-feedback, code-viva, vfwa, georgia-tech-academic-ai-playbook]
 translation_of: concepts/process-oriented-assessment
-updated: "2026-12-19T12:36:06-05:00"
-source_updated: "2026-12-19T10:51:21-05:00"
+updated: "2026-12-25T18:20:39-05:00"
+source_updated: "2026-12-22T09:00:00-05:00"
 translation_note: "Traducción automática de la página en inglés, todavía sin revisar por una persona hablante nativa."
 contributors: [editor]
 ai_assist:
@@ -66,6 +66,8 @@ La idea ha pasado de ser una propuesta a ser una recomendación recurrente en to
 
 ## Cómo se ve la evidencia de proceso en la práctica
 
+Las competencias profesionales son fáciles de respaldar y difíciles de certificar. [[barthakur-advancing-21st-century-professional-competencies-2026|Barthakur et al. (2026)]] presentan un número especial de Journal of Learning Analytics sobre cómo la analítica del aprendizaje y la IA generativa podrían documentar la preparación profesional. El editorial argumenta que las calificaciones convencionales oscurecen el desarrollo no lineal de competencias y que la evidencia de proceso, como las trazas de diálogo y los historiales de revisión, suele ser más defendible que un artefacto final. También subraya que la validez de la evaluación debe preceder a la escala y que el problema es sociotécnico. El trabajo no informa de datos nuevos; es una agenda.
+
 El vocabulario de diseño más explícito proviene de Thapa y Lewis, cuyos cuatro compromisos llevan el argumento al diseño de tareas: justificación reflexiva, diseño de tareas por etapas, participación dialógica y transparencia evaluativa. En la práctica, el estudiantado explica decisiones interpretativas en lugar de presentar solo conclusiones, entrega trabajo que se desarrolla a lo largo de puntos de control, participa en intercambios [[oral-assessment|orales o dialógicos]] sobre su razonamiento y trabaja con criterios que puede aplicarse por sí mismo: el terreno de la [[feedback-literacy|alfabetización en retroalimentación]] y la [[self-assessment|autoevaluación]]. La propuesta de Boysen (2026) de prácticas de aprendizaje abierto traduce la misma lógica en un rastro de auditoría: un plan de aprendizaje compartido fijado antes de que empiece el proyecto, un plan de análisis del aprendizaje que nombra las fuentes obligatorias y las prohibidas, y borradores e historiales de versiones documentados, conservados mediante Control de cambios y versiones guardadas de los archivos, que exponen el proceso de trabajo y explican qué informó cada revisión. Lo enmarca como [[self-regulated-learning|autorregulación]] hecha visible.
 
 El rediseño de Alam y Jackson sitúa los mismos compromisos en un único módulo. Veintitrés aprendices del grado de Analista de Negocios de primer año en la Queen Mary University of London trabajaron en 11 equipos autoseleccionados en un ensayo de 1.500 palabras a partir de tres títulos preestablecidos. Se exigieron al menos dos etapas documentadas de desarrollo, y la iteración y la [[collaborative-learning|colaboración]] se escribieron en los criterios de calificación en lugar de solo recomendarse. Se permitió la IA generativa dentro de los límites fijados por el enunciado: ningún texto generado entregado, ninguna reescritura con funciones de herramientas gramaticales y ninguna lista de referencias formateada por IA. Los autores lo presentan como una intuición basada en la práctica de una primera puesta en marcha, no como un efecto medido ([[alam-process-oriented-collaborative-essays-2026|Alam y Jackson, 2026]]).
@@ -110,6 +112,12 @@ También los propios criterios de la rúbrica pueden reconstruirse en torno a la
 La práctica reportada va a la zaga del argumento de diseño: de 5.091 publicaciones de profesionales codificadas por [[lasekan-making-learning-visible-genai-assessment-2026|Lasekan, Ubilla y Mathew (2026)]], la detección y la sanción aparecieron en el 43,2 % de los registros, mientras que la planificación, la monitorización y la reflexión aparecieron juntas solo en el 2,2 %.
 
 Las declaraciones de divulgación registran que se usó un modelo; no pueden mostrar qué comprendió el estudiante. [[yan-accountable-judgement-language-assessment-2026|Yan]] sostiene que, una vez que un modelo media en el texto, la fluidez deja de evidenciar el aprendizaje, y propone que la evaluación pida en su lugar un juicio responsable: quien aprende explica, evidencia y asume como propias las decisiones lingüísticas, comunicativas, culturales y éticas que están detrás del texto, y los borradores anotados, los registros de riesgo y la justificación oral cuentan como evidencia y no como apéndices. La afirmación es una postura, no un hallazgo —el trabajo no reporta datos—, pero nombra por qué ni la detección ni la declaración han logrado zanjar la cuestión.
+
+## Muestrear una decisión en lugar de recopilar un historial de conversación
+
+Un registro breve de [[feedback-uptake|incorporación de la retroalimentación]] puede incluir la elección original, una recomendación y la fuente o la prueba que el estudiantado usó para decidir. Permitan que quien rechazó el consejo demuestre por qué la opción original supera la prueba. Así se mantienen privadas las conversaciones no relacionadas.
+
+El registro es el relato de un estudiante sobre el proceso. Si la capacidad de decidir de forma independiente importa para una calificación, [[check-learning-after-ai-feedback|pidan otra decisión]] en condiciones conocidas. Una explicación fluida podría haberse generado ella misma.
 
 ## Los costes de diseño y de carga de trabajo
 
