@@ -3,7 +3,7 @@ title: "Ebeveynler ve Öğretmenler 13 Yaş Altı Çocuklarla YZ’ye Nasıl Yak
 created: "2026-10-14T22:45:00-04:00"
 connected_faqs: [equity-ethics-pedagogical-safety-research, incorporating-ai-literacy, how-ai-impacts-students]
 weight: 75
-updated: "2026-12-16T21:11:41-05:00"
+updated: "2026-12-26T02:59:08-05:00"
 type: faq
 foundations: [ai-literacy]
 pedagogy: [social-emotional-learning]
@@ -14,7 +14,7 @@ audience: [instructors, administrators, policymakers, parents and families]
 level: [preschool, primary education, k 12]
 institutions: [educational-policy-ai, governance, regulation]
 translation_of: faqs/ai-guidance-children-under-13
-source_updated: "2026-12-15T17:05:00-05:00"
+source_updated: "2026-12-20T12:52:00-05:00"
 translation_note: "Bu İngilizce sayfanın bir ana dili konuşanı tarafından gözden geçirilmemiş otomatik çevirisidir."
 contributors: [editor]
 ai_assist:

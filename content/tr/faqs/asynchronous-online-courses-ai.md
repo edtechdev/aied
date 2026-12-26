@@ -13,7 +13,7 @@ ethics: [guardrails]
 audience: [instructors, instructional designers]
 level: [higher ed, adult learning]
 translation_of: faqs/asynchronous-online-courses-ai
-source_updated: "2026-12-15T17:05:00-05:00"
+source_updated: "2026-12-19T10:51:21-05:00"
 translation_note: "Bu İngilizce sayfanın bir ana dili konuşanı tarafından gözden geçirilmemiş otomatik çevirisidir."
 contributors: [editor]
 ai_assist:

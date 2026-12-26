@@ -1,7 +1,7 @@
 ---
 title: "Kursumda YZ ile Aldatmayı Nasıl Azaltabilirim?"
 created: "2026-10-14T10:36:01-04:00"
-updated: "2026-11-29T11:49:42-05:00"
+updated: "2026-12-26T02:59:08-05:00"
 type: faq
 connected_faqs: [should-we-use-ai-detectors, redesign-assessment-ai-era, addressing-common-misconceptions-ai-education, top-10-findings-ai-education-instructors, evidence-against-ai-detectors-education]
 connected_videos: [ai-misuse-to-collaboration]
@@ -11,7 +11,7 @@ audience: [instructors, assessment designers]
 foundations: [ai-literacy, reducing-ai-misuse]
 assessment: [assessment, academic-integrity]
 translation_of: faqs/reduce-ai-cheating
-source_updated: "2026-11-29T09:15:00-05:00"
+source_updated: "2026-12-22T09:00:00-05:00"
 translation_note: "Bu İngilizce sayfanın bir ana dili konuşanı tarafından gözden geçirilmemiş otomatik çevirisidir."
 contributors: [editor]
 ai_assist:

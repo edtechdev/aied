@@ -1,7 +1,7 @@
 ---
 title: "Bir Simüle Öğrenciyi Gerçek Bir Öğrenen Gibi Davrandırmayı Nasıl Başarırız?"
 created: "2026-10-14T10:36:01-04:00"
-updated: "2026-11-15T16:08:48-05:00"
+updated: "2026-12-26T02:59:06-05:00"
 weight: 71
 type: faq
 connected_faqs: [checking-whether-educational-ai-works, addressing-common-misconceptions-ai-education, making-ai-better-at-supporting-learning, ai-diagnosing-student-misconceptions, developing-ai-tutor, choosing-and-testing-educational-ai-models]
@@ -15,6 +15,7 @@ confidence: high
 methods: [benchmark, ai-ed-evaluation]
 ethics: [pedagogical-safety, trust-calibration]
 contributors: [editor]
+connected_concepts: [simulating-students, student-modeling, simulation, benchmark]
 translation_of: faqs/making-simulated-students-behave-like-learners
 source_updated: "2026-11-13T00:25:09-05:00"
 translation_note: "Bu İngilizce sayfanın bir ana dili konuşanı tarafından gözden geçirilmemiş otomatik çevirisidir."

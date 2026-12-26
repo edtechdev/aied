@@ -1,7 +1,7 @@
 ---
 title: "Bir Kurs YZ Politikası Nasıl Yazılır ve Öğrencilere Nasıl Duyurulur?"
 created: "2026-10-14T21:30:00-04:00"
-updated: "2026-12-03T01:45:00-05:00"
+updated: "2026-12-26T02:59:08-05:00"
 connected_faqs: [should-we-use-ai-detectors, redesign-assessment-ai-era, institutional-ai-policy, asynchronous-online-courses-ai, adopting-ai-options-and-issues, evidence-against-ai-detectors-education]
 connected_resources: [teaching-ai, georgia-tech-academic-ai-playbook]
 connected_podcasts: [design-dont-detect]
@@ -16,7 +16,7 @@ level: [higher ed, secondary]
 methods: [qualitative-research]
 institutions: [educational-policy-ai]
 translation_of: faqs/course-ai-policy
-source_updated: "2026-12-16T11:29:00-05:00"
+source_updated: "2026-12-22T09:00:00-05:00"
 translation_note: "Bu İngilizce sayfanın bir ana dili konuşanı tarafından gözden geçirilmemiş otomatik çevirisidir."
 contributors: [editor]
 ai_assist:

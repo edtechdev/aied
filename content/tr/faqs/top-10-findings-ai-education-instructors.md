@@ -7,10 +7,10 @@ foundations: [ai-education, ai-literacy, cognitive-offloading, teacher-role]
 assessment: [assessment]
 research_method: [literature review]
 audience: [instructors, faculty developers, educational technology developers, administrators, researchers]
-updated: "2026-12-12T17:41:55-05:00"
+updated: "2026-12-26T02:59:08-05:00"
 type: faq
 translation_of: faqs/top-10-findings-ai-education-instructors
-source_updated: "2026-12-11T20:45:19-05:00"
+source_updated: "2026-12-20T12:52:00-05:00"
 translation_note: "Bu İngilizce sayfanın bir ana dili konuşanı tarafından gözden geçirilmemiş otomatik çevirisidir."
 contributors: [editor]
 ai_assist:

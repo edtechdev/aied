@@ -1,18 +1,20 @@
 ---
 title: "Etkili Bir YZ Eğitmeni Geliştirmeye Yönelik En İyi Uygulamalar Nelerdir?"
 created: "2026-10-14T21:30:00-04:00"
-updated: "2026-11-29T16:13:48-05:00"
-connected_faqs: [training-ai-tutors-to-guide-rather-than-answer, making-ai-better-at-supporting-learning, checking-whether-educational-ai-works, designing-educational-ai-software]
+updated: "2026-12-26T02:59:06-05:00"
+connected_faqs: [training-ai-tutors-to-guide-rather-than-answer, making-ai-better-at-supporting-learning, checking-whether-educational-ai-works, designing-educational-ai-software, when-should-an-ai-tutor-help, ai-diagnosing-student-misconceptions, ai-tutor-memory, choosing-and-testing-educational-ai-models, ai-feedback-at-scale]
 weight: 74
 type: faq
-audience: [educational technology developers, software developers, instructional designers]
+audience: [educational technology developers, software developers, instructional designers, instructors, faculty developers]
 foundations: [learner-identity]
-pedagogy: [scaffolding]
-technology: [intelligent-tutoring]
-assessment: [feedback]
+pedagogy: [scaffolding, worked-examples, transfer-of-learning]
+technology: [intelligent-tutoring, student-modeling, cognitive-diagnosis, rag]
+assessment: [feedback, formative-assessment]
 discipline: [math education, writing education]
 methods: [ai-ed-evaluation]
-ethics: [pedagogical-safety]
+ethics: [pedagogical-safety, privacy, accessibility]
+connected_resources: [es-llms-toolkit, deeptutor]
+connected_concepts: [intelligent-tutoring, scaffolding, student-modeling, pedagogical-safety, formative-assessment, ocr-handwriting-recognition]
 translation_of: faqs/developing-ai-tutor
 source_updated: "2026-11-13T00:25:09-05:00"
 translation_note: "Bu İngilizce sayfanın bir ana dili konuşanı tarafından gözden geçirilmemiş otomatik çevirisidir."

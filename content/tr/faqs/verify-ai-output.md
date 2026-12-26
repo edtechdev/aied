@@ -1,8 +1,8 @@
 ---
 title: "Öğrencilere YZ Çıktısını Nasıl Doğrulamayı Öğretebilirim?"
 created: "2026-10-14T21:30:00-04:00"
-updated: "2026-11-29T01:10:00-05:00"
-connected_faqs: [incorporating-ai-literacy, study-with-ai, reducing-over-reliance, asynchronous-online-courses-ai]
+updated: "2026-12-26T02:59:06-05:00"
+connected_faqs: [incorporating-ai-literacy, study-with-ai, reducing-over-reliance, asynchronous-online-courses-ai, disagree-with-ai-feedback]
 weight: 65
 type: faq
 foundations: [ai-literacy, cognitive-offloading, critical-thinking]

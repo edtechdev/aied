@@ -1,7 +1,7 @@
 ---
 title: "YZ, Çok Dilli Öğrencileri Bilgilerini Yanlış Değerlendirmeden ve Seslerini Silmeden Nasıl Destekleyebilir?"
 created: "2026-10-30T16:00:00-04:00"
-updated: "2026-12-02T20:30:00-05:00"
+updated: "2026-12-26T02:59:08-05:00"
 type: faq
 connected_faqs: [ai-disabled-neurodivergent-learners, writing-instruction-ai-best-practices, redesign-assessment-ai-era, verify-ai-output, ai-support-reading-comprehension, evidence-against-ai-detectors-education]
 connected_videos: [authentic-assessment-ai]
@@ -14,7 +14,7 @@ methods: [meta-analysis-systematic-review, quantitative-research]
 research_method: [literature review, experiment]
 audience: [instructors, instructional designers, assessment designers]
 level: [higher ed, secondary]
-source_updated: "2026-12-02T10:35:00-05:00"
+source_updated: "2026-12-22T09:00:00-05:00"
 translation_of: faqs/ai-multilingual-learners
 translation_note: "Bu İngilizce sayfanın bir ana dili konuşanı tarafından gözden geçirilmemiş otomatik çevirisidir."
 contributors: [editor]

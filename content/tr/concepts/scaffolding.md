@@ -2,7 +2,7 @@
 connected_resources: [onmicro-ai]
 title: "İskeleleme (Scaffolding)"
 created: "2026-10-14T21:40:00-04:00"
-updated: "2026-12-14T00:21:00-05:00"
+updated: "2026-12-26T02:59:06-05:00"
 connected_faqs: [designing-ai-into-learning, developing-ai-tutor, asynchronous-online-courses-ai, when-should-an-ai-tutor-help, introduce-and-fade-ai-assistance]
 type: concept
 foundations: [ai-literacy, cognitive-offloading]
@@ -10,6 +10,7 @@ pedagogy: [metacognition, sociocultural-learning, socratic-method, help-seeking]
 technology: [intelligent-tutoring]
 assessment: [feedback, evaluative-judgment]
 confidence: high
+ethics: [accessibility]
 translation_of: concepts/scaffolding
 source_updated: "2026-12-13T11:40:00-05:00"
 translation_note: "Bu İngilizce sayfanın bir ana dili konuşanı tarafından gözden geçirilmemiş otomatik çevirisidir."

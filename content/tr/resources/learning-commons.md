@@ -1,7 +1,7 @@
 ---
 title: "Learning Commons"
 created: "2026-11-04T19:42:56-05:00"
-updated: "2026-12-09T22:45:00-05:00"
+updated: "2026-12-26T02:59:08-05:00"
 type: resource
 summary: "Eğitim ürünleri için açık YZ altyapısı: standartlar ve müfredatlar üzerine bir bilgi grafiği, LLM çıktısını puanlamaya yönelik değerlendiriciler, öğretmen iş akışları için modelden bağımsız ajan becerileri ve müfredatları bir öğrenme yönetim sistemine yükleyen Curriculum Sync."
 url: https://learningcommons.org/
@@ -24,7 +24,7 @@ ai_assist:
     date: "2026-11-04"
     agent: hermes-agent
 translation_of: resources/learning-commons
-source_updated: "2026-11-05T02:05:00-05:00"
+source_updated: "2026-12-17T13:51:04-05:00"
 translation_note: "Bu İngilizce sayfanın bir ana dili konuşanı tarafından gözden geçirilmemiş otomatik çevirisidir."
 connected_concepts: [curriculum-design, open-source, educational-nlp, agentic-ai, edtech-platform, llm]
 ---

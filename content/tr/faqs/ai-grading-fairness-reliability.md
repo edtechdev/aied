@@ -1,7 +1,7 @@
 ---
 title: "Öğrenci Çalışmalarını YZ ile Adil ve Güvenilir Biçimde Notlandırabilir miyim?"
 created: "2026-10-30T16:00:00-04:00"
-updated: "2026-12-02T20:30:00-05:00"
+updated: "2026-12-26T02:59:06-05:00"
 type: faq
 connected_faqs: [redesign-assessment-ai-era, ai-feedback-at-scale, should-we-use-ai-detectors, checking-whether-educational-ai-works, ai-bias-fairness-education]
 connected_videos: [demystifying-ai-grading]
@@ -14,6 +14,7 @@ research_method: [experiment, case study]
 audience: [instructors, assessment designers, assessment professionals, administrators]
 level: [higher ed]
 source_updated: "2026-12-02T10:05:00-05:00"
+connected_concepts: [ocr-handwriting-recognition]
 translation_of: faqs/ai-grading-fairness-reliability
 translation_note: "Bu İngilizce sayfanın bir ana dili konuşanı tarafından gözden geçirilmemiş otomatik çevirisidir."
 contributors: [editor]

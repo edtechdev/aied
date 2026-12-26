@@ -1,12 +1,13 @@
 ---
 title: Ortaöğretim
 created: "2026-11-15T00:10:00-05:00"
-updated: "2026-12-12T17:17:28-05:00"
+updated: "2026-12-26T02:59:06-05:00"
 type: concept
 pedagogy: [help-seeking, student-engagement, self-regulated-learning, metacognition]
 technology: [generative-ai, intelligent-tutoring, llm]
 level: [secondary, middle school, k 12]
 confidence: medium
+connected_resources: [ai-ready-learning-pathways]
 translation_of: concepts/secondary-education
 source_updated: "2026-12-12T15:30:00-05:00"
 translation_note: "Bu İngilizce sayfanın bir ana dili konuşanı tarafından gözden geçirilmemiş otomatik çevirisidir."

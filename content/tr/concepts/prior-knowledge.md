@@ -1,12 +1,13 @@
 ---
 title: Önceki Bilgi
 created: "2026-10-14T21:36:00-04:00"
-updated: "2026-11-29T14:02:24-05:00"
+updated: "2026-12-26T02:59:06-05:00"
 type: concept
 foundations: [learning-design]
 pedagogy: [constructivist, learning-theories, metacognition, prior-knowledge, scaffolding]
 technology: [personalized-learning, student-modeling]
 confidence: high
+assessment: [evaluative-judgment]
 translation_of: concepts/prior-knowledge
 source_updated: "2026-11-28T16:25:00-05:00"
 translation_note: "Bu İngilizce sayfanın bir ana dili konuşanı tarafından gözden geçirilmemiş otomatik çevirisidir."

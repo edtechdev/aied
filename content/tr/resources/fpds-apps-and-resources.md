@@ -21,7 +21,7 @@ confidence: high
 connected_resources: [eduprompts, gemini-notebook, liascript, vibe-coding-center]
 contributors: [editor]
 translation_of: resources/fpds-apps-and-resources
-source_updated: "2026-11-13T08:48:20-05:00"
+source_updated: "2026-12-17T17:48:32-05:00"
 translation_note: "Bu İngilizce sayfanın bir ana dili konuşanı tarafından gözden geçirilmemiş otomatik çevirisidir."
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017

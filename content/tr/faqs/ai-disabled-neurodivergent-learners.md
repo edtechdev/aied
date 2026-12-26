@@ -3,13 +3,14 @@ title: "Kursumda Engelli ve Nöroçeşitli Öğrenenleri YZ Nasıl Destekleyebil
 created: "2026-10-14T22:15:00-04:00"
 connected_faqs: [equity-ethics-pedagogical-safety-research, reducing-over-reliance, evidence-against-ai-detectors-education]
 weight: 65
-updated: "2026-12-16T21:11:41-05:00"
+updated: "2026-12-26T02:59:06-05:00"
 type: faq
 methods: [meta-analysis-systematic-review]
 ethics: [accessibility, assistive-technology, equity-in-ai-education, inclusive-learning, neurodiversity, universal-design-for-learning]
 research_method: [case study]
 audience: [instructors, instructional designers]
 level: [higher ed, k 12, special education]
+connected_concepts: [ocr-handwriting-recognition]
 translation_of: faqs/ai-disabled-neurodivergent-learners
 source_updated: "2026-12-16T03:20:22-05:00"
 translation_note: "Bu İngilizce sayfanın bir ana dili konuşanı tarafından gözden geçirilmemiş otomatik çevirisidir."
