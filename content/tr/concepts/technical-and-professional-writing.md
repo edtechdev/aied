@@ -1,7 +1,7 @@
 ---
 title: "Teknik ve Profesyonel Yazma"
 created: "2026-12-12T17:35:40-05:00"
-updated: "2026-12-12T17:35:40-05:00"
+updated: "2026-12-26T02:59:36-05:00"
 type: concept
 foundations: [ai-literacy]
 pedagogy: [scaffolding]
@@ -11,7 +11,7 @@ level: [higher ed]
 audience: [instructors, curriculum designers]
 confidence: high
 translation_of: concepts/technical-and-professional-writing
-source_updated: "2026-12-12T04:07:28-05:00"
+source_updated: "2026-12-15T17:05:00-05:00"
 translation_note: "Bu İngilizce sayfanın bir ana dili konuşanı tarafından gözden geçirilmemiş otomatik çevirisidir."
 contributors: [editor]
 ai_assist:
@@ -76,13 +76,13 @@ Belirsizlik kanıtın tasarımındadır. Bu dokuz çalışmanın altısı kontro
 ## Uygulama için çıkarımlar
 
 - **Laboratuvar eğitmenleri.** Rapor ölçütünde kaynaklara, belirsizliğe ve veri yorumuna biçimden daha çok ağırlık verin. YZ’nin dolduramadığı bölümler bunlardır ve notu yeniden kanıt haline getiren şey bu ağırlığı yükseltmektir.
-- **Ders koordinatörleri.** Cavanaugh’nun yaptığı gibi YZ maruziyetinden önce insan taslağı isteyin ve karşılaştırmayı toplayın. Öğrencilerin hangi kararların kendilerine ait olduğunu ayırt edip edemediğini yansıma gösterir.
+- **Ders koordinatörleri.** Cavanaugh’nun yaptığı gibi YZ maruziyetinden önce insan taslağı isteyin ve karşılaştırmayı toplayın. Öğrencilerin hangi kararların kendilerine ait olduğunu ayırt edip edemediğini [[reflection|yansıma]] gösterir.
 - **Program yöneticileri.** Müfredatınızın hangi türleri sektöre gönderdiğini denetleyin. İşverenlerin okuduğu metinler muhtıralar, talimatlar ve şartnamelerdir ve YZ taslaklarının en yetersiz kaldığı türler bunlardır.
 - **Yazma merkezi ve [[feedback|geri bildirim]] personeli.** Taslaktan önce istek metnini isteyin. Das’ın sınıfında güçlü kullanıcıları zayıflardan ayıran şey, model seçiminden çok istek metninin belirginliği olmuştur.
 
 ## Kanıtların zayıf olduğu yerler
 
-Burada hiçbir çalışma rapor kalitesini kör puanlamamış ve hiçbiri öğrencileri profesyonel uygulamaya kadar izlememiştir. Benimseme anketleri öğrencilerin ne yaptıklarını söylediklerini ölçer, belgelerinin ne gösterdiğini değil. Retorik tarafı taşıyacak profesyonel iletişim literatürü — okur kuramı, teknik düzenleme, talimat tasarımı — alanın dergilerinde anılır ama buraya alınmamıştır.
+Burada hiçbir çalışma rapor kalitesini kör puanlamamış ve hiçbiri öğrencileri profesyonel uygulamaya kadar izlememiştir. [[self-report-measures|Benimseme anketleri]] öğrencilerin ne yaptıklarını söylediklerini ölçer, belgelerinin ne gösterdiğini değil. Retorik tarafı taşıyacak profesyonel iletişim literatürü — okur kuramı, teknik düzenleme, talimat tasarımı — alanın dergilerinde anılır ama buraya alınmamıştır.
 
 ## Yaygın yanlış anlamalar
 

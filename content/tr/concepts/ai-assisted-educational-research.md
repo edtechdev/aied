@@ -1,6 +1,6 @@
 ---
 title: YZ Destekli Eğitim Araştırması
-updated: "2026-11-29T14:02:24-05:00"
+updated: "2026-12-26T02:59:36-05:00"
 created: "2026-10-14T21:50:00-04:00"
 type: concept
 foundations: [ai-literacy, human-ai-collaboration]
@@ -16,7 +16,7 @@ confidence: medium
 connected_resources: [learning-design-wiki]
 contributors: [editor]
 translation_of: concepts/ai-assisted-educational-research
-source_updated: "2026-11-22T12:10:00-05:00"
+source_updated: "2026-12-21T06:13:49-05:00"
 translation_note: "Bu İngilizce sayfanın bir ana dili konuşanı tarafından gözden geçirilmemiş otomatik çevirisidir."
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
@@ -41,6 +41,8 @@ connected_articles: [ai-methodologies-science-education-research-2026, scaffoldi
 
 *Bu İngilizce sayfanın bir ana dili konuşanı tarafından gözden geçirilmemiş otomatik çevirisidir.*
 
+> **YZ Destekli Eğitim Araştırması** — kaynak bulma, kayıtları inceleme, verileri yorumlama ve bir makale hazırlama dahil olmak üzere eğitim bilimciliğinin herhangi bir aşamasını desteklemek için YZ araçlarının kullanımı. Ayrıca bu araçların ortaya çıkan bilginin güvenilirliğine ve yazarlığına ne yaptığını inceler.
+
 > **Sentez:** YZ destekli eğitim araştırması, alanın kendi bilimsel çalışmasının bir aracı olarak YZ kullanımıdır — edebiyatı arama ve getirme, derlemeler için kayıtları tarama, nitel verileri kodlama, verileri analiz etme, el yazmalarını taslaklamak ve düzenlemek ve bu araçların üretilen bilgiye ne yaptığını soran yansıma. [[ai-education|YZ]] *hakkında* araştırmadan ayrıdır: YZ'nin öğrenenlere yardım edip etmediğini incelemek için kullanılan tasarımlar [[research-methods-aied|AIED’de araştırma yöntemleri]]'ya, YZ sistemlerinin değerlendirmesi [[ai-ed-evaluation|aIEd değerlendirmesi]]'e ve tek bir AIED çalışmasının okunması [[interpreting-and-applying-aied-research|aIEd araştırmasını yorumlamak]]'e aittir. Bu sayfa, araştırmacının kendi iş akışını ve uygulayıcı-araştırmacının sorgulamasını — öğretme ve öğrenmenin bilimini ve sınıf araştırmasını — ve otomasyonun herhangi birine girdiğinde epistemik ödünleri kapsar. Kanıtı ince ve yenidir: bir çerçeve önerisi, bir derleme ekibinin yansıtıcı hesabı, küçük bir odak grup çalışması, iki bibliyometrik çalışma, bir atölye raporu ve tek araştırmacılı vaka çalışmaları. Yerleşik uygulamadan çok bir seyahat yönünü tanımlar ve uygulayıcı-araştırma kolu hepsinin en incisidir.
 
 ## Dikkate Alınması Gereken Sorular
@@ -50,7 +52,7 @@ connected_articles: [ai-methodologies-science-education-research-2026, scaffoldi
 - Bir model okumadığınız kaynakları özetlediğinde, bilimsel işin hangi parçasını yapmayı bıraktınız?
 - Simüle bir öğrenci, bir öğretmeni birçok profil boyunca test edebilir. Gerçek öğrenciler hakkındaki hükmüne inanmadan önce neyi denetlerdiniz?
 - Uygulayıcı sorgulaması genellikle yerel ve küçüktür. Kanıtı fonlu bir deneyin eşiğini karşılamalı mı, yoksa ortamın kendisi önemli olduğu için farklı mı tartılmalı?
-- YZ bir makalenin taslağını çıkarmaya yardım ettiyse, okurlara ne söylenmeli ve bu ifşa nerede yaşamalı?
+- YZ bir makalenin taslağını çıkarmaya yardım ettiyse, okurlara ne söylenmeli ve bu [[ai-use-disclosure|ifşa]] nerede yaşamalı?
 
 ## Giriş
 
@@ -62,13 +64,15 @@ Kapsam edebiyat aramadan tarama, kodlama, analiz ve yazmaya uzanır ve bir alan�
 
 ## YZ araştırma iş akışına nasıl girer
 
-Kullanım hesapları, etki için kanıttan daha tutarlıdır. [[dai-chan-responsible-genai-research-ai-literacy-2026|Dai ve Chan (2026)]], bir kurumda yedi odak grubunda 28 lisansüstü araştırma öğrencisine görüşmeye gitti ve 28'in 27'sinin araştırmalarının bir yerinde [[generative-ai|üreten YZ]] kullandığını buldu: fikir oluşturma, [[meta-analysis-systematic-review|edebiyat derlemesi]], açıklama, veri işleme, programlama, [[writing-education|akademik yazma]], düzenleme ve çeviri.
+Kullanım hesapları, etki için kanıttan daha tutarlıdır. [[dai-chan-responsible-genai-research-ai-literacy-2026|Dai ve Chan (2026)]], bir kurumda yedi odak grubunda 28 [[graduate-education|lisansüstü]] araştırma öğrencisine görüşmeye gitti ve 28'in 27'sinin araştırmalarının bir yerinde [[generative-ai|üreten YZ]] kullandığını buldu: fikir oluşturma, [[meta-analysis-systematic-review|edebiyat derlemesi]], açıklama, veri işleme, programlama, [[writing-education|akademik yazma]], düzenleme ve çeviri.
 
 Katılımcıları kredülü değil kalibreydi. Araçları algılanan risk ve entelektüel taleplere göre görevlere eşlediler, YZ'yı düşük riskli prosedürel işte daha yoğun kullandılar ve bilimsel katkının merkezi olduğu yerlerde temkinli kaldılar. Ayrıca baştan sona [[human-in-the-loop-ai|insan gözetimini]] sürdürdüler, modeli "yanıltıcı" veya "tamamen yanlış" olabilen bir asistan olarak ele alarak.
 
-Politika bulgusu pratik olanıdır. Mevcut kurumsal rehberlik öğretmeyi, öğrenmeyi ve değerlendirmeyi ele aldı ve katılımcılar bunu soyut ve araştırma uygulamasıyla uyumsuz olarak deneyimlediler. Yazarlar, kural kitabından çok gelişimsel bir iskele olarak dört boyutlu bir [[ai-literacy|YZ okuryazarlığı]] çerçevesine temellendirilmiş araştırmacıya yönelik yönergeler önerir.
+[[educational-policy-ai|Politika]] bulgusu pratik olanıdır. Mevcut kurumsal rehberlik öğretmeyi, öğrenmeyi ve değerlendirmeyi ele aldı ve katılımcılar bunu soyut ve araştırma uygulamasıyla uyumsuz olarak deneyimlediler. Yazarlar, kural kitabından çok gelişimsel bir iskele olarak dört boyutlu bir [[ai-literacy|YZ okuryazarlığı]] çerçevesine temellendirilmiş araştırmacıya yönelik yönergeler önerir.
 
-Çalışma tek bir kurumu, 28 kişilik kendi kendini seçen bir grubu ve [[self-report-measures|kendi bildirilen]] hesapları kapsar; öğrenciler bütünlük nedenleriyle kullanımı eksik bildirmiş olabilir. Yetenekli bir grubun bu araçları nasıl kullandığını tarif eder, kullanımın ne ürettiğini değil.
+Çalışma tek bir kurumu, 28 kişilik kendi kendini seçen bir grubu ve [[self-report-measures|kendi bildirilen]] hesapları kapsar; öğrenciler [[academic-integrity|bütünlük]] nedenleriyle kullanımı eksik bildirmiş olabilir. Yetenekli bir grubun bu araçları nasıl kullandığını tarif eder, kullanımın ne ürettiğini değil.
+
+**Nijerya'daki kamu üniversitelerinden aşamaya özgü anket kanıtı.** [[okon-ai-tools-research-productivity-nigeria-2026|Okon ve ark. (2026)]], Nijerya'daki kamu üniversitelerinde lisansüstü öğrencilere araştırma hazırlığı, analiz ve yayım aşamalarında YZ kullanımı hakkında anket uyguladı. Üç aşamanın da kendi bildirdikleri üretkenlikle ilgisi vardı, ancak yalnızca yayım aşamasındaki araçlar benzersiz bir ilişkiyi korudu; çalışma doğrulanmış çıktıyı değil algılanan ilerlemeyi ölçer.
 
 ## Edebiyat arama ve getirme
 
@@ -76,7 +80,9 @@ Bir atölye raporu, bir gündemi ölçmek yerine eşler. Üreten YZ ve Akademik 
 
 Bir şimşek konuşması, modellerin bilim insanlarını nasıl yeniden inşa ettiğini test etti. 10 disiplin ve 8 küresel bölgede 1.596 tohum yazara ilişkin OpenAlex ve Google Scholar temel gerçeğine karşı, çok atıf alan araştırmacıların yeniden inşa edilme oranı daha az atıf alan akranlarının yaklaşık iki katıydı; DeepSeek R1, Llama 4 Scout ve Mixtral 8×7B test edildi.
 
-Bir [[librarians|kütüphaneci]] bir "güven boşluğu" bildirdi: öğrenciler genellikle üreten aramaya aşırı güvendi, fakülte ise ona güvenmedi ve tek oturumlu atölyeler kalıcı okuryazarlık için yetersiz bulundu. Katılımcıların en çok döndüğü tasarım ipliği "sürtünme" idi — kullanıcıları öğrenmenin geldiği eleştirel, bazen rahatsız edici işle meşgul tutmak.
+Artık gündeme ampirik karşılaştırma da eşlik ediyor. [[chandler-genai-literature-search-tools-scholarly-2026|Chandler ve ark. (2026)]], dört yükseköğretim konusunda beş GenAI arama aracı ve beş geleneksel veri tabanından gelen 800 üst sıralı sonucu karşılaştırdı. GenAI araçları coğrafi olarak belirgin biçimde daha çeşitli ilk yazar bağlantıları döndürdü ve tutarlı bir cinsiyet avantajı yoktu; her iki tür de yüksek atıflı, yüksek etkili işi kayırdı, yayımcıya bağlı araçlar ise Web of Science mekânlarında yoğunlaştı. Tek tek platformlar arasındaki farklar kategoriler arasındaki farklardan daha ağır bastı.
+
+Bir [[librarians|kütüphaneci]] bir "[[trust|güven]] boşluğu" bildirdi: öğrenciler genellikle üreten aramaya aşırı güvendi, fakülte ise ona güvenmedi ve tek oturumlu atölyeler kalıcı okuryazarlık için yetersiz bulundu. Katılımcıların en çok döndüğü tasarım ipliği "sürtünme" idi — kullanıcıları öğrenmenin geldiği eleştirel, bazen rahatsız edici işle meşgul tutmak.
 
 Rapor tek bir, kendi kendini seçen olayı kapsar ve çoğunlukla görüşleri, tasarım ilkelerini ve araştırma sorularını kaydeder. Rakamları atölyeden çok bireysel konuşmalara aittir ve içinde hiçbir şey YZ akademik aramanın öğrenmeyi iyileştirdiğini veya zarar verdiğini göstermez.
 
@@ -98,17 +104,19 @@ Bu örüntülerden yazarlar, beş uygulama düzeyi risk düzeyinden çok ifşa k
 
 Nitel analiz, yorumun ürün olduğu aşamadır; bu devretmeyi savunmayı zorlaştırır. [[qualitative-research|Nitel Araştırma]] sayfası, YZ destekli kodlamaya ilişkin korpus kanıtını toplar; bunlar arasında insan–model anlaşmasının kodlama kalitesiyle aynı şey olmadığını ve hataların zamansal analiz yoluyla birikebileceğini gösteren çalışmalar vardır. O edebiyat modeli, çıktılarının insan yargısına karşı doğrulanmasını gerektiren bir ölçekleme yardımı olarak ele alır.
 
+Otomatik öz-düzenlemeli öğrenme kodlaması genel amaçlı bir yedek değildir. [[ren-automated-coding-self-regulated-learning-2026|Ren ve ark. (2026)]], altı ÖD kodu ve altı istek metni koşulunda lisans matematik ve biyoloji görevlerinden 600 sesli düşünme ifadesi üzerinde üç LLM'i test etti. Doğruluk matematikte biyolojiden daha yüksekti, Claude 3.5 Sonnet GPT-4o ve Gemini 1.5 Pro'yu geçti, az-örnekli istek metni bir izleme koduna yardımcı oldu ama alt hedef belirlemeyi zorlaştırdı ve görev veya ders bağlamı anlamlı bir iyileşme eklemedi.
+
 [[ai-methodologies-science-education-research-2026|Martin ve ark. (2026)]] rol değişimini doğrudan tarif eder. Otomatik kodlama modelleri uygulandıkça, araştırmacı öğrenci verilerini kodlamaktan modelin çıktılarını doğrulamaya kayar; denetimsiz modeller akıl yürütmeyi kümelediğinde, algoritma başlangıç keşif analizini gerçekleştirir. Araştırmacıların nitel, [[quantitative-research|nicel]] ve kuramsal uzmanlığın yanında giderek daha fazla veri bilimi becerisine ihtiyacı olduğunu savunurlar.
 
 Çerçeveleri ayrıca burada önemli olan denetimi sağlar: [[explainable-ai|açıklanabilir YZ]], otomatik kodlamanın anlamsal anlayışı mı yoksa yalnızca anahtar kelimeleri mi izlediğini ortaya çıkarabilir. İnsan etiketleriyle anlaşan bir kodlama hattı, yine de yanlış şeyi okuyor olabilir.
 
 Otomasyonun insan kodlamasına yalnızca yardım etmekle kalmayıp onunla eşleşebileceğine dair nicel kanıt konuşma analizinden gelir. [[ravi-llm-conversation-threads-collaborative-learning-2026|Ravi ve ark. (2026)]], küçük grup transkriptlerinin LLM ile iş parçacığına ayrılmasını kıyasladı ve ardından açık iş parçacığı etiketlerinin ABCDE ilişkisel şemasıyla aşağı akış kodlamasını destekleyip desteklemediğini test etti: tek seferde verilen bir istek metnine LLM üretimi iş parçacığı etiketleri eklemek, kodlama teşvik hamleleri için Cohen kappasını 0,0502’den 0,6325’e yükseltti ve LLM ile iş parçacığı ayırma transkript başına 1 doların altına mal olurken insan iş parçacıkları yaklaşık 25 dolar tuttu. Kazancı ham model yeteneği değil söylem yapısı taşıdı.
 
-[[hur-computational-analysis-teacher-group-interactions-2026|Hur ve ark. (2026)]], üç analiz aşamasının her birini — keşif, yorumlama ve doğrulama — esas olarak insan ya da bilgisayar liderliğinde olarak sınıflandıran bir aşama-liderliği tipolojisi sunar. 15 lise matematik sınıfı videosundan oluşan işlenmiş bir vaka çalışmasında, bilgisayar liderliğindeki keşfi yürüten poz tabanlı bir dedektör 317 öğretmen–grup etkileşim olayı ortaya çıkardı ve anlamlı bulgular dedektörün kendisinin ayrıcalık tanıdığı kilit noktalarda yoğunlaştı. LLM transkript göstergeleri insanlarla en çok nesnel yapılarda (açık sorular için κ = ,778; matematik tartışma için ,722) ve en az öznel olanlarda (yardım ihtiyacı için ,562; kafası karışmış olabilir için ,531) anlaştı. Yazarlar, dört kod kitabı iş akışını karşılaştıran ve insan ile YZ failliğini dönüşümlü kullanmanın en yüksek nitelikli kod kitaplarını ürettiğini bulan Barany ve ark. (2024)’e atıfta bulunarak aşama liderliğini, incelenmemiş bir varsayılan değil adlandırılabilir bir analitik seçim olarak çerçeveler.
+[[hur-computational-analysis-teacher-group-interactions-2026|Hur ve ark. (2026)]], üç analiz aşamasının her birini — keşif, yorumlama ve doğrulama — esas olarak insan ya da bilgisayar liderliğinde olarak sınıflandıran bir aşama-liderliği tipolojisi sunar. 15 [[secondary-education|lise]] [[math-education|matematik]] sınıfı videosundan oluşan işlenmiş bir vaka çalışmasında, bilgisayar liderliğindeki keşfi yürüten poz tabanlı bir dedektör 317 öğretmen–grup etkileşim olayı ortaya çıkardı ve anlamlı bulgular dedektörün kendisinin ayrıcalık tanıdığı kilit noktalarda yoğunlaştı. LLM transkript göstergeleri insanlarla en çok nesnel yapılarda (açık sorular için κ = ,778; matematik tartışma için ,722) ve en az öznel olanlarda (yardım ihtiyacı için ,562; kafası karışmış olabilir için ,531) anlaştı. Yazarlar, dört kod kitabı iş akışını karşılaştıran ve insan ile YZ failliğini dönüşümlü kullanmanın en yüksek nitelikli kod kitaplarını ürettiğini bulan Barany ve ark. (2024)’e atıfta bulunarak aşama liderliğini, incelenmemiş bir varsayılan değil adlandırılabilir bir analitik seçim olarak çerçeveler.
 
-[[ober-prompt-engineering-interview-transcripts-2026|Ober ve ark. (2026)]], görüşme transkriptlerini analiz etmek için temellendirilmiş insan kodlamasını, SentenceBERT gömmelerini ve Affinity Propagation kümelemesini yinelenebilir, insan güdümlü bir hatta birleştirir. 13 ABD ortaokul ve lise öğretmeniyle altı odak grubunda hat, iletişim için 78 birinci düzey ve 32 H-kümesi, dijital okuryazarlık için 79 ve 32 küme üretti; bunlardan insan incelemesi 14 ve 16 anlamlı kümeyi korudu. ChatGPT-4o ve Copilot ile istek metni vermek, iletişim kümelerinin %33,3’ünde (21’den 7’si) ve dijital okuryazarlık kümelerinin %43,8’inde (16’dan 7’si) aynı etiketleri üretti; ortalama kosinüs benzerlikleri 0,835 ile 0,880 arasındaydı. Veriden türetilen kodlar daha sonra rafine edilmiş bir Sürüm 2 kod kitabına eşlendi; bu kitap bir “öğretim” kategorisi ekledi ve sosyal ve bağlamsal boyutları açık hâle getirdi ve her etiketin insan incelemesi [[hallucination-risk|belirgin bir halüsinasyon]] bulmadı.
+[[ober-prompt-engineering-interview-transcripts-2026|Ober ve ark. (2026)]], görüşme transkriptlerini analiz etmek için temellendirilmiş insan kodlamasını, SentenceBERT gömmelerini ve Affinity Propagation kümelemesini yinelenebilir, insan güdümlü bir hatta birleştirir. 13 ABD [[secondary-education|ortaokul ve lise]] öğretmeniyle altı odak grubunda hat, iletişim için 78 birinci düzey ve 32 H-kümesi, dijital okuryazarlık için 79 ve 32 küme üretti; bunlardan insan incelemesi 14 ve 16 anlamlı kümeyi korudu. ChatGPT-4o ve Copilot ile istek metni vermek, iletişim kümelerinin %33,3’ünde (21’den 7’si) ve dijital okuryazarlık kümelerinin %43,8’inde (16’dan 7’si) aynı etiketleri üretti; ortalama kosinüs benzerlikleri 0,835 ile 0,880 arasındaydı. Veriden türetilen kodlar daha sonra rafine edilmiş bir Sürüm 2 kod kitabına eşlendi; bu kitap bir “öğretim” kategorisi ekledi ve sosyal ve bağlamsal boyutları açık hâle getirdi ve her etiketin insan incelemesi [[hallucination-risk|belirgin bir halüsinasyon]] bulmadı.
 
-[[potter-participatory-design-writing-analytics-2026|Potter ve ark. (2026)]], GPT-4o’nun güvenli bir [[rag|getirme destekli]] platform içinde ilk kodları ve ön temaları ürettiği, araştırmacıların ise nihai yorumlayıcı otoriteyi elinde tuttuğu uçtan uca melez tümevarımsal tematik analiz gösterir. Dokuz üniversite yazma eğitmeniyle odak gruplarında üç çekirdek araştırmacı transkriptleri bağımsız olarak yeniden kodladı, iki dış doğrulayıcı tüm veriyi inceledi ve ekip dört temayı birleştirdi — metrik ve geri bildirim netliğini iyileştirme, eğitmen özelleştirmesi ve esnekliği, mevcut araçlarla tümleşme ve arayüz iyileştirmeleri — her biri somut bir WAT-C tasarım revizyonuna eşlendi. Model zaman zaman alıntıları dışladı veya yeniden ifade etti ama hiçbirini uydurmadı ve iş akışı araştırmacı emeğini kaldırmak yerine yeniden dağıttı: doğrulama, bağlamsallaştırma ve üçgenleme zaman kazandırmak yerine inceleme katmanları ekledi.
+[[potter-participatory-design-writing-analytics-2026|Potter ve ark. (2026)]], GPT-4o’nun güvenli bir [[rag|getirme destekli]] platform içinde ilk kodları ve ön temaları ürettiği, araştırmacıların ise nihai yorumlayıcı otoriteyi elinde tuttuğu uçtan uca melez tümevarımsal tematik analiz gösterir. Dokuz üniversite yazma eğitmeniyle odak gruplarında üç çekirdek araştırmacı transkriptleri bağımsız olarak yeniden kodladı, iki dış doğrulayıcı tüm veriyi inceledi ve ekip dört temayı birleştirdi — metrik ve [[feedback|geri bildirim]] netliğini iyileştirme, eğitmen özelleştirmesi ve esnekliği, mevcut araçlarla tümleşme ve arayüz iyileştirmeleri — her biri somut bir WAT-C tasarım revizyonuna eşlendi. Model zaman zaman alıntıları dışladı veya yeniden ifade etti ama hiçbirini uydurmadı ve iş akışı araştırmacı emeğini kaldırmak yerine yeniden dağıttı: doğrulama, bağlamsallaştırma ve üçgenleme zaman kazandırmak yerine inceleme katmanları ekledi.
 
 [[zambrano-llm-human-ai-codebook-development-2026|Zambrano ve ark. (2026)]], LLM kod kitabı inşası için dört kuram enjeksiyonu stratejisini — Kuramsız, Kuram Adlandırılmış, Tam Kaynaklar Verilmiş ve Makaleler Sağlanmış — 5 puanlayıcının 7 boyutta derecelendirdiği 12 kod kitabı üzerinde karşılaştırır. Kuramı makalelerini sağlamadan adlandırmak, tam metin vermeyi kullanışlılıkta (Tam Kaynaklar Verilmiş için 4,40’a karşı 3,20) ve somutlukta (Makaleler Sağlanmış için 3,80’e karşı 2,40) geçti; tam makaleler yalnızca kuramsal uyumda kazandı (3,60’a karşı 4,60) ve kaçınılması yönündeki talimatlara rağmen dört model aşamasını yeniden üretti. İnsan arıtması her iki çalışmada da vazgeçilmez kaldı: iki kodlayıcı örtüşen GPT önerilerini birleştirdi ve nihai kod kitapları 11 ve 15 yapıda karar kıldı, dolayısıyla iş akışı devretme değil işbirliğiydi.
 
@@ -124,7 +132,7 @@ Otomasyonun insan kodlamasına yalnızca yardım etmekle kalmayıp onunla eşle�
 
 [[ai-methodologies-science-education-research-2026|Martin, Rost, Koenen ve Graulich (2026)]], alanın bilgi üretiminin kendisine baskı yapar ve makaleleri bu sayfanın omurgasıdır. Hasok Chang'in (2004) epistemik yineleme hesabına — epistemik amaçlara doğru birbiri üzerine bina edilen ardışık bilgi aşamaları — temellendirerek, termometrenin yaklaşık 150 yıllık gelişimiyle bir paralel çizerler ve alanın şimdi benzer bir yinelemenin içinde olabileceğini savunurlar.
 
-Merkezi endişeleri teknikten çok epistemiktir. Chang'in nomik-ölçüm problemi, bir niceliğin ölçülmesinin onu gözlemlenebilir bir şeyle ilişkilendiren bir yasayı gerektirdiğini, oysa o yasanın niceliği zaten bilmeden ampirik olarak test edilemeyeceğini belirtir. Araştırmacıdan çok eğitim verisi ve optimizasyondan çıkan YZ kaynaklı ölçüm fonksiyonları, kesin ve öngörücü görünürken opak kalabileceklerinden bunu çözmekten çok yoğunlaştırabilir.
+Merkezi endişeleri teknikten çok epistemiktir. Chang'in nomik-ölçüm problemi, bir niceliğin ölçülmesinin onu gözlemlenebilir bir şeyle ilişkilendiren bir yasayı gerektirdiğini, oysa o yasanın niceliği zaten bilmeden ampirik olarak test edilemeyeceğini belirtir. Araştırmacıdan çok eğitim verisi ve optimizasyondan çıkan YZ kaynaklı [[educational-measurement|ölçüm]] fonksiyonları, kesin ve öngörücü görünürken opak kalabileceklerinden bunu çözmekten çok yoğunlaştırabilir.
 
 Çerçevenin yedi evresi vardır: problem çerçeveleme; aletleme ve ölçüm; deney ve kanıta dayalı çıkarım; karşılaştırmalar ve çoğaltma; normlar ve uzlaşı inşa etme; uygulama ve sonuçları; ve sürekli iyileştirme. Yazarlar bunları yinelenebilecek, çakışabilecek veya yok olabilecek analitik boyutlar olarak sunar, doğrulanmış bir dizi olarak değil.
 
@@ -148,11 +156,11 @@ Etki açıkça zarar görmedi. YZ destekli PLoS makalelerinin yaklaşık %7,34'�
 
 ## Araştırma ortamında kalıcı aracılar
 
-Tek istek metinlerinin ötesinde, kalıcı aracılar araştırma çalışma alanının kendisine gömülmektedir. [[persistent-ai-agents-academic-research|Alzahrani (2026)]], kalıcı hafıza, yerel dosyalar, dış araçlar, zamanlanmış rutinler ve devredilmiş rollere sahip bir aracının bir hekim-bilim insanının çalışma alanında çalışmasına ilişkin 115 günlük, tek araştırmacılı bir vaka çalışması bildirir.
+Tek istek metinlerinin ötesinde, kalıcı [[agentic-ai|aracılar]] araştırma çalışma alanının kendisine gömülmektedir. [[persistent-ai-agents-academic-research|Alzahrani (2026)]], kalıcı hafıza, yerel dosyalar, dış araçlar, zamanlanmış rutinler ve devredilmiş rollere sahip bir aracının bir hekim-bilim insanının çalışma alanında çalışmasına ilişkin 115 günlük, tek araştırmacılı bir vaka çalışması bildirir.
 
 Tanımlayıcı sonuçlar büyüktür. Kurtarılabilir ana aracı telemetrisi, 96 aktif gün boyunca 75.671 tekilleştirilmiş kayıt tuttu, aktif gün kesri 0,835; çalışma alanı 502 hafızayla ilgili dosya, 17 yapılandırılmış aracı dizini ve 57 beceri dosyası tuttu. Katı bir 25 günlük Mayıs alt kümesi, 627 model tarafından tamamlanan olay ve 73.950.305 kaydedilmiş token tuttu; bunların %82,9'u önbellek okumalarıydı, yaklaşık US\$1,961 gözlemlelenmiş sistem harcamasıyla.
 
-Çalışmanın ana katkısı, kalıcı bir aracının desteklemesi amaçlanan çıktıların — yönetişim ve eser başına maliyet gibi — bölümlü [[benchmark|kıyaslamalar]] tarafından görünmez olması nedeniyle kurulmuş bir ölçüm çerçevesidir — PARE-M. Onun merkezi olumsuz bulgusu, toplu etkileşim hacminin insan girdisinin azaldığını göstermediğidir: hafıza ve prosedürler biriktikçe, devredilen işin kapsamı genişledi, bu nedenle en güçlü örüntü kanıtlanmış iş gücü ikamesinden çok kapasite genişlemesidir.
+Çalışmanın ana katkısı, kalıcı bir aracının desteklemesi amaçlanan çıktıların — [[governance|yönetişim]] ve eser başına maliyet gibi — bölümlü [[benchmark|kıyaslamalar]] tarafından görünmez olması nedeniyle kurulmuş bir ölçüm çerçevesidir — PARE-M. Onun merkezi olumsuz bulgusu, toplu etkileşim hacminin insan girdisinin azaldığını göstermediğidir: hafıza ve prosedürler biriktikçe, devredilen işin kapsamı genişledi, bu nedenle en güçlü örüntü kanıtlanmış iş gücü ikamesinden çok kapasite genişlemesidir.
 
 Sınırlamalar, tek başına gözlemlenen bir vakanın davet ettiği sınırlamalardır. Bir araştırmacı kullanıcı, tasarımcı, veri kaynağı, analist ve yararlanıcıydı; denetim grubu, temel dönem ve yönetişim olayları için bağımsız kodlayıcı yoktu.
 
@@ -179,6 +187,15 @@ En yakın kanıt, yerinde olmaktan çok komşudur. [[dai-chan-responsible-genai-
 Dürüst ifade bu nedenle bir bulgudan çok bir boşluktur. YZ destekli uygulayıcı sorgulaması makul biçimde yaygındır ve bu korpusta neredeyse belgelenmemiştir; derleme otomasyonu ve bibliyometrik kanıtı, bir öğretim görevlisinin kendi öğretimini incelemek için YZ'yi nasıl kullanması gerektiğini çözmüş gibi sunan bir sayfa aşırıya kaçardı.
 
 Taşınabilecek şey bir sonuçtan çok bir eğilimdir: YZ'nin rolünü yöntemlerde adlandırmak, yorumlayıcı kararları insan olarak tutmak ve neyin doğrulanıp doğrulanmadığını bildirmek.
+
+## Uygulama için çıkarımlar
+
+- Araştırmacılar, özet tarama gibi prosedürel adımlara otomasyon atayabilirken çıkarma, uzlaştırma ve sentezi insan yorum işi olarak tutabilir.
+- Yazarlar, üretken YZ yazmaya yardım ettiğinde her atıf verilen eseri elle doğrulayabilir; çünkü uydurma referanslar makul görünen üst veriler içinde saklanabilir ve hakemler her girdiyi denetleyemez.
+- Yöntembilimciler, bir aracı kara kutu olarak anmaktan çok YZ'nin rolünü ve yapılan doğrulamayı — hangi tarama kararlarının ve kodların bir kişi tarafından kontrol edildiği dahil — raporlayabilir.
+- Simüle öğrenen kullanan araştırmacılar, akıcı bir persona sadık bir öğrenen olmadığı için bir hükme güvenmeden önce sadakati bilinen yanılgılar üzerinde test edebilir.
+- Nitel araştırmacılar, otomatik kodlamanın anlamı mı yoksa anahtar sözcükleri mi izlediğini, bir örneği açıklanabilir model çıktısı ve bağımsız insan kodlamasıyla karşılaştırarak denetleyebilir.
+- Araştırma liderleri, kalıcı ajanları etkileşim hacmine göre değil doğrulanmış eserlere ve eser başına maliyete göre yargılayabilir; çünkü daha fazla etkinlik tasarruf edilen iş gücünden çok genişlemiş kapasite anlamına gelebilir.
 
 ## Kanıtın henüz kurmadığı şeyler
 

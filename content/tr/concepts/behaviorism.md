@@ -1,7 +1,7 @@
 ---
 title: Davranışçılık
 created: "2026-10-14T22:00:00-04:00"
-updated: "2026-11-21T17:00:00-05:00"
+updated: "2026-12-26T02:59:36-05:00"
 type: concept
 foundations: [learning-design]
 pedagogy: [behaviorism, learning-theories]
@@ -9,7 +9,7 @@ technology: [adaptive-learning, generative-ai, intelligent-tutoring]
 level: [higher ed]
 confidence: medium
 translation_of: concepts/behaviorism
-source_updated: "2026-11-14T08:32:58-05:00"
+source_updated: "2026-12-15T07:57:47-05:00"
 translation_note: "Bu İngilizce sayfanın bir ana dili konuşanı tarafından gözden geçirilmemiş otomatik çevirisidir."
 contributors: [editor]
 ai_assist:
@@ -33,7 +33,7 @@ connected_articles: [ai-vocational-education-training-review, generativism-learn
 
 - Davranışçılık, öğrenmeyi içsel zihinsel durumların değil, uyaran–tepki ve pekiştirme tarafından yönlendirilen gözlemlenebilir davranıştaki değişim olarak ele alır. Okumadan önce: geçmişinizdeki hangi eğitim deneyimleri ödül, tekrar ve anlık geri bildirim üzerine kuruluydu? Bunlar nelerde başarılı oldu, neleri gözden kaçırmış olabilir?
 - Şaşırtıcı bir bulgu şudur: eğitim söylemi zengin yapılandırmacı kuramları savunduğu hallerde bile gerçek YZ uygulamaları ağırlıklı olarak davranışçıdır — tekrara dayalı uygulama, anlık geri bildirim, uyarlanabilir ilerleme. Kuramda modası geçmiş olmasına rağmen davranışçı mekanizmaların uygulamada neden baskın olduğunu düşünüyorsunuz?
-- Alan, yapay zekâyı insan öğretimini kopyalamak yerine onu güçlendirmek için kullanma anlamına gelen bir eğitimsel “Turing Tuzağı” uyarısında bulunuyor: Bir YZ sistemi doğru yanıtlar ve verimlilik için iyileştirme yapıyorsa, bir öğrenenin etkin bilgi inşasında sessizce neyi iyileştirme dışı bırakabilir?
+- Alan, yapay zekâyı insan öğretimini kopyalamak yerine onu güçlendirmek için kullanma anlamına gelen bir eğitimsel “Turing Tuzağı” uyarısında bulunuyor: Bir YZ sistemi doğru yanıtlar ve verimlilik için iyileştirme yapıyorsa, bir [[learners|öğrenenin]] etkin bilgi inşasında sessizce neyi iyileştirme dışı bırakabilir?
 - Davranışçı tasarımlar temel akıcılık — sözcük dağarcığı, aritmetik, kod sözdizimi — için güçlü ama tek başına yüksek düzeyli, kavramsal veya etken öğrenme için yetersiz olarak tanımlanır. Kendi öğrenmenizin neresinde tekrara dayalı bir YZ yardımcı olur, neresinde açıkça zarar verirdi?
 - Sorulan tasarım sorusu davranışçılığın “doğru” olup olmadığı değil, belirli bir sistemin mekanizmalarının öğrenme hedefine hizmet edip etmediğidir. Bir YZ öğretmeninin anlık geri bildirimli, uyarlanabilir ilerlemeli tasarımının gerçekten aktarılabilir bir anlayış mı inşa ettiğini yoksa sadece gözlemlenebilir performansı iyi mi gösterdiğini nasıl anlarsınız?
 
@@ -46,7 +46,7 @@ Davranışçılık, öğrenmenin pekiştirme yoluyla uyaran–tepki bağlantıla
 - **Öğrenme davranışsal değişimdir.** Hedef, ölçülebilir bir performans değişimidir, içselleştirilmiş bir anlayış değil. Bu durum davranışçı tasarımları akıcılık, hız ve doğruluk gibi gözlemlenebilir kazanımlar için doğal kılar.
 - **Pekiştirme öğrenmeyi yönlendirir.** Doğru yanıtlar pekiştirilir, hatalar düzeltilir; genellikle anlık geri bildirimle — YZ öğretmenlik ve tekrar sistemlerinde her yerde bulunan bir tasarım kalıbı.([[ai-vocational-education-training-review|Deutscher, 2026]])
 - **Küçük adımlar ve ilerlemeyle iskeleleme.** Öğretim, her adımda geri bildirimle artımlı birimlere bölünür; bu, uyarlanabilir sistemlerin alıştırmaları sıralama biçimine benzerdir.
-- **Küçük adımlar bir tasarım varsayımıdır ve randomize bir test bu varsayımı sınamıştır.** 199 ABD’li üniversite öğrencisiyle yapılan bir çalışmada, teşvik, ardından ipuçları ve en son yanıt biçiminde sıralanan geri bildirim, hemen verilen tam çözümlü geri bildirimden daha kötü öğrenme üretti; ancak öğrenciler sıralı sürümü daha teşvik edici buldu. Duyuşsal kazanç, davranışsal bir yolla — görev başına daha fazla yeniden gönderim — götürüldü ve net etki daha zayıf öğrenme oldu ([[sequenced-ai-feedback-learning|Cao, 2026]]).
+- **Küçük adımlar bir tasarım varsayımıdır ve randomize bir test bu varsayımı sınamıştır.** 199 ABD’li [[higher-ed|üniversite]] öğrencisiyle yapılan bir çalışmada, teşvik, ardından ipuçları ve en son yanıt biçiminde sıralanan geri bildirim, hemen verilen tam çözümlü geri bildirimden daha kötü öğrenme üretti; ancak öğrenciler sıralı sürümü daha teşvik edici buldu. Duyuşsal kazanç, davranışsal bir yolla — görev başına daha fazla yeniden gönderim — götürüldü ve net etki daha zayıf öğrenme oldu ([[sequenced-ai-feedback-learning|Cao, 2026]]).
 - **Öğrenen bilgi inşasında büyük ölçüde pasiftir.** Çevre (ya da sistem) yanıtları yapılandırır ve ödüllendirir; öğrenen anlam kurmak yerine yanıt verir — [[constructivist|yapılandırmacılık]] varsayımların tam tersi.
 
 ## Davranışçılık ve eğitimde yapay zeka
@@ -59,11 +59,11 @@ Ampirik çalışmalar sürekli olarak, söylem zengin kuramlar savunduğu duruml
 
 Davranışçılık öğrenmeyi gözlemlenebilir davranıştaki bir değişim olarak tanımlar; bu, onu üretici yapay zekânın en doğrudan utandırdığı kuram yapar: bir öğrenen artık, ürettiği eserin belgelediği varsayılan yetkinliğe sahip birinin işinden ayırt edilemeyen bir kompozisyon, bir analiz veya çalışan bir kod üretebilir. Gözlemlenebilir davranış özdeşken öğrenme gerçekleşmemiş olabilir; [[generativism-learning-theory|Üreticilik]] kuramının davranışsal eşdeğerlik sorunu olarak adlandırdığı bir başarısızlık biçimidir.
 
-Performans ile öğrenme arasındaki uçurum yeni değildir, ancak yapay zeka onu genişletir. Bin yakın lise öğrencisinin yer aldığı bir saha deneyinde, standart bir asistana sınırsız erişim alıştırma performansını yüzde 48 artırırken, aynı öğrenciler ileride YZ kullanmadan alıştırma yapan akranlarına kıyasla yardımsız bir sınavda yüzde 17 daha düşük puan aldı; [[guardrails|korumalı bir öğretmen]] sürümü bu eksiği büyük ölçüde giderdi ([[genai-performance-vs-learning|Yan, 2025]]). Davranışsal açıdan okunduğunda ders, [[pedagogy|pedagoji]] değil ölçümle ilgilidir: çıktı için iyileştirme yapan bir sistem, kuramın kendi öğrenme ölçütünü karşılarken amacında başarısız olabilir.
+Performans ile öğrenme arasındaki uçurum yeni değildir, ancak yapay zeka onu genişletir. Bin yakın [[secondary-education|lise]] [[math-education|matematik]] öğrencisinin yer aldığı bir saha deneyinde, standart bir asistana sınırsız erişim alıştırma performansını yüzde 48 artırırken, aynı öğrenciler ileride YZ kullanmadan alıştırma yapan akranlarına kıyasla yardımsız bir sınavda yüzde 17 daha düşük puan aldı; [[guardrails|korumalı bir öğretmen]] sürümü bu eksiği büyük ölçüde giderdi ([[genai-performance-vs-learning|Yan, 2025]]). Davranışsal açıdan okunduğunda özellikle [[pedagogy|pedagoji]] değil [[educational-measurement|ölçümle]] ilgilidir: çıktı için iyileştirme yapan bir sistem, kuramın kendi öğrenme ölçütünü karşılarken amacında başarısız olabilir.
 
 ### Yapılandırmacılık ve etkenlik ile gerginlik
 
-Tepki-ve-pekiştirme vurgusu, [[constructivist|yapılandırmacılık]], [[self-regulated-learning|öz düzenlemeli öğrenme]] ve [[agency|öğrenen etkenliği]] hedefleriyle doğrudan gerginlik içindedir. YZ sistemleri doğru yanıtlar ve verimlilik için iyileştirme yaptığında, öğrenenin etkin bilgi inşasına, eleştirel yansımasına ve özerk karar vermesine yetersiz hizmet edebilir. Bu, [[constructivist|yapılandırmacılık]] “isminde yapılandırmacı, uygulamasında davranışçı” kalıbında da işaret edilen aynı açıktır — ve yapay zekânın bilişsel işi öğrenciler için yaptığı durumlarda davranışçılığı [[cognitive-offloading|bilişsel yükü dışarı aktarma]] ve [[cognitive-offloading|Aşırı Bağımlılık]] tartışmalarına bağlar.
+Tepki-ve-pekiştirme vurgusu, [[constructivist|yapılandırmacılık]], [[self-regulated-learning|öz düzenlemeli öğrenme]] ve [[agency|öğrenen etkenliği]] hedefleriyle doğrudan gerginlik içindedir. YZ sistemleri doğru yanıtlar ve verimlilik için iyileştirme yaptığında, öğrenenin etkin bilgi inşasına, eleştirel [[reflection|yansımasına]] ve özerk karar vermesine yetersiz hizmet edebilir. Bu, [[constructivist|yapılandırmacılık]] “isminde yapılandırmacı, uygulamasında davranışçı” kalıbında da işaret edilen aynı açıktır — ve yapay zekânın bilişsel işi öğrenciler için yaptığı durumlarda davranışçılığı [[cognitive-offloading|bilişsel yükü dışarı aktarma]] ve [[cognitive-offloading|Aşırı Bağımlılık]] tartışmalarına bağlar.
 
 ### Davranışçı tasarımların hâlâ uygun olduğu yerler
 
@@ -77,9 +77,9 @@ Tasarım sorusu davranışçılığın “doğru” olup olmadığı değil, bel
 
 ## Davranışçılık ve “yapay zeka hakkında eğitim”
 
-Davranışçılık, öğrenenlerin yapay zekâyı bir konu olarak karşılaması biçiminde de görülür. Kuram, [[generative-ai|üretici yapay zekâ]]nın eğitimcileri yeniden ele almaya [[prompt-engineering|istek metniyle yönelttiği]] dört baskın [[learning-theories|öğrenme kuramı]]ndan biridir — davranışçılık, bilişselcilik, yapılandırmacılık ve bağlantıcılık.([[generativism-learning-theory|Li and Zheng, 2026]]) Ayrıca işbirlikçi öğrenme ve tasarım bağlamlarında, öğrenenlere öğretilen kuramsal zeminin parçası olarak atıfta bulunulur.([[ccct-cooperative-learning-technique|Tutal, 2026]]) Davranışçılığı anlamak, öğrenenlerin pek çok YZ aracının (ve bunlar üzerine kurulu ürünlerin) neden tepki-ve-pekiştirme için tasarlandığını, daha derin inşa için değil, görmelerini sağlar.
+Davranışçılık, öğrenenlerin yapay zekâyı bir konu olarak karşılaması biçiminde de görülür. Kuram, [[generative-ai|üretici yapay zekâ]]nın [[teacher-role|eğitimcileri]] yeniden ele almaya [[prompt-engineering|istek metniyle yönelttiği]] dört baskın [[learning-theories|öğrenme kuramı]]ndan biridir — davranışçılık, bilişselcilik, yapılandırmacılık ve bağlantıcılık. ([[generativism-learning-theory|Li ve Zheng, 2026]]) Ayrıca işbirlikçi öğrenme ve tasarım bağlamlarında, öğrenenlere öğretilen kuramsal zeminin parçası olarak atıfta bulunulur.([[ccct-cooperative-learning-technique|Tutal, 2026]]) Davranışçılığı anlamak, öğrenenlerin pek çok YZ aracının (ve bunlar üzerine kurulu ürünlerin) neden tepki-ve-pekiştirme için tasarlandığını, daha derin inşa için değil, görmelerini sağlar.
 
-## Tasarım ve araştırma için çıkarımlar
+## Uygulama için çıkarımlar
 
 1. **Mekanizmaları hedeflerle eşleştirin.** Davranışçı tekrar-ve-geri bildirim tasarımları prosedürel akıcılığa ve gözlemlenebilir kazanımlara uygundur; tek başına kavramsal, aktarılabilir veya etken öğrenme hedefleri için zayıf bir uyumdur.
 2. **Kuram–uygulama uçurumunu izleyin.** Araştırmacılar, bir YZ uygulamasının davranışçı mekanizmalarının savunulan öğrenme hedefine hizmet edip etmediğini yoksa yapay zekânın bir cevap makinesi olarak “Turing Tuzağı”nı sessizce mi tekrarladığını denetlemelidir.([[ai-vocational-education-training-review|Deutscher, 2026]])

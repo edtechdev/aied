@@ -1,7 +1,7 @@
 ---
 title: Öğrenciler için YZ Kullanımını Çerçevelemek
 created: "2026-10-14T22:00:00-04:00"
-updated: "2026-12-10T23:53:04-05:00"
+updated: "2026-12-26T02:59:36-05:00"
 type: concept
 foundations: [ai-literacy]
 pedagogy: [collaborative-learning, motivation]
@@ -12,7 +12,7 @@ confidence: high
 institutions: [educational-policy-ai, governance]
 assessment: [academic-integrity]
 translation_of: concepts/framing-ai-use-for-students
-source_updated: "2026-12-04T10:35:49-05:00"
+source_updated: "2026-12-22T09:00:00-05:00"
 translation_note: "Bu İngilizce sayfanın bir ana dili konuşanı tarafından gözden geçirilmemiş otomatik çevirisidir."
 contributors: [editor]
 ai_assist:
@@ -32,7 +32,7 @@ connected_podcasts: [say-why-framing-ai-use]
 
 *Bu İngilizce sayfanın bir ana dili konuşanı tarafından gözden geçirilmemiş otomatik çevirisidir.*
 
-> **Öğrenciler için YZ kullanımını çerçevelemek** — öğrencilerin YZ araçlarının ve politikalarının değerini, amacını ve sınırlarını anlama biçimini şekillendirmenin ikna edici ve iletişimsel ustalığı; öyle ki onu reddetmek, kaçınmak veya kılıfını bulmak yerine verimli ve [[ethics|etik]] kullanımı benimsiyor olsunlar. Bu, [[reducing-ai-misuse|YZ kötüye kullanımını azaltma]]’nin eğitici müdahalelerinin bağımlı olduğu “katılımı sağlama” kaldıracıdır: yapısal [[guardrails|güvenlik rayları]] çevreyi değiştirir, ama [[scaffolding|iskeleleme]], okuryazarlık eğitimi ve YZ kullanım politikaları yalnızca öğrenciler kendi haklılıklarına gerçekten ikna olduğunda tutunur.
+> **Öğrenciler için YZ kullanımını çerçevelemek** — [[learners|öğrencilerin]] YZ araçlarının ve politikalarının değerini, amacını ve sınırlarını anlama biçimini şekillendirmenin ikna edici ve iletişimsel ustalığı; öyle ki onu reddetmek, kaçınmak veya kılıfını bulmak yerine verimli ve [[ethics|etik]] kullanımı benimsiyor olsunlar. Bu, [[reducing-ai-misuse|YZ kötüye kullanımını azaltma]]’nin eğitici müdahalelerinin bağımlı olduğu “katılımı sağlama” kaldıracıdır: yapısal [[guardrails|güvenlik rayları]] çevreyi değiştirir, ama [[scaffolding|iskeleleme]], okuryazarlık eğitimi ve YZ kullanım politikaları yalnızca öğrenciler kendi haklılıklarına gerçekten ikna olduğunda tutunur.
 
 ## Dikkate Alınması Gereken Sorular
 
@@ -48,9 +48,9 @@ Kavram, daha tanıdık iki kavram arasında yer alır. [[technology-acceptance-m
 
 ## Çerçeveleme neden önemli
 
-Çerçeveleme önemlidir; çünkü **politika ve kurallar tek başlarına davranışı güvenilir biçimde değiştirmez**. [[regulation|düzenleyici]] farkındalık üzerine anket [[research-methods-aied|araştırmaları]], öğrencilerin kurumsal GenAI kurallarını bilmesinin gerçekten yaptıklarıyla yalnızca zayıf-orta düzeyde ilişkili olduğunu bulur ([[student-regulatory-awareness-genai|Bischof, 2026]]). Kuralları bilmek gerekli ama yeterli değildir; mesaj *ikna etmek* zorundadır, yalnızca bilgilendirmek değil.
+Çerçeveleme önemlidir; çünkü **politika ve kurallar tek başlarına davranışı güvenilir biçimde değiştirmez**. [[regulation|düzenleyici]] farkındalık üzerine anket [[research-methods-aied|araştırmaları]], öğrencilerin [[governance|kurumsal]] GenAI kurallarını bilmesinin gerçekten yaptıklarıyla yalnızca zayıf-orta düzeyde ilişkili olduğunu bulur ([[student-regulatory-awareness-genai|Bischof, 2026]]). Kuralları bilmek gerekli ama yeterli değildir; mesaj *ikna etmek* zorundadır, yalnızca bilgilendirmek değil.
 
-Farklılaştırılmış çerçeveleme yalnızca farklı siteler arasında değil, tek bir politikanın içinde de ortaya çıkabilir: 36 üniversite politikasının [[affective-computing|duygu analizi]], öğretim ifadelerinin olumlu çerçevelendiğini, GenAI ve etik ifadelerinin ise olumsuz çerçevelendiğini buldu; böylece öğrenciler tek bir belgede hem teşvik hem de sınırlamayla karşılaştı ([[sun-governing-genai-policy-cross-national-2026|Sun et al. (2026)]]).
+Farklılaştırılmış çerçeveleme yalnızca farklı siteler arasında değil, tek bir politikanın içinde de ortaya çıkabilir: 36 [[higher-ed|üniversite]] politikasının [[affective-computing|duygu analizi]], öğretim ifadelerinin olumlu çerçevelendiğini, GenAI ve etik ifadelerinin ise olumsuz çerçevelendiğini buldu; böylece öğrenciler tek bir belgede hem teşvik hem de sınırlamayla karşılaştı ([[sun-governing-genai-policy-cross-national-2026|Sun et al. (2026)]]).
 
 Çerçeve ayrıca öğrencilerin YZ’yi **kaçınılması veya atlatılması gereken bir tehdit** olarak mı yoksa **bilinçli biçimde kullanılacak bir kaynak** olarak mı deneyimlediğini şekillendirir. Kurumlar YZ’ye korku ve kınama ile yanıt verdiğinde — bir çalışma çizgisinin yinelenen bir “ahlaki panik” olarak adlandırdığı biçimde — öğrencileri onu iyi kullanmayı öğrenmek yerine kullanımlarını gizlemeye veya gerekçelendirmeye iter. Kaygıyı ve kınamayı yapılandırılmış fırsata yeniden çerçevelemek, [[student-engagement|öğrencinin YZ ile etkileşiminin]] tüm dinamiklerini değiştirir.([[moral-panic-genai-classroom|Krebsbach and Cross, 2026]])
 
@@ -68,6 +68,8 @@ Kural farkındalığı tek başına davranışı kaydırmadığından, etkili ç
 
 Bilgi tabanındaki en doğrudan çerçeveleme kaldıracı, her sınır görevi için *nedeni* sağlamaktır; öğrencilere konuşuyormuşçasına kaleme alınmıştır (“…yapacaksınız”, “…yapacağız”). [[mccorkle-aligned-genai-course-policy-2025|McCorkle’ın (2025)]] tasarım olayı mekanizmayı belgeler: danışma saati konuşmaları, bir yasağı okumuş olan öğrencilerin bunun kendilerine uygulanmadığına inanmadığını ortaya çıkardıktan sonra, GenAI’nın her izinli veya izinsiz kullanımını koruduğu özel [[assessment|değerlendirmeyle]] gerekçelendirecek biçimde politikayı yeniden kurdu — örneğin, öğrenme hedefleriyle GenAI yardımı izinli değildir; çünkü “özel, ölçülebilir ve uygun bir düzeyde öğrenme hedefleri oluşturma yeteneğinizi değerlendiriyorum” — ve bu gerekçeyi hem ders programında hem de ödev talimatlarının içinde tam zamanında hatırlatmalar olarak sundu. Gerekçeyle çerçevelemek ikna edici bir hamle kadar bir [[equity-in-ai-education|eşitlik]] hamlesidir: yazarlık, özgünlük ve atıf konusunda paylaşılan arka plan bilgisini daha az varsayar ve politikayı bir hükümden çok bir diyaloğa dönüştürür ([[academic-integrity|akademik dürüstlük]]).
 
+[[wiss-genai-expectations-tilt-transparent-assignment-2026|Wiss et al. (2026)]] bu gerekçeyi ödev düzeyinde bir araca dönüştürür: TILTai çerçeveleri, GenAI beklentilerini amaç, görev, ölçütler ve destek içinde açık hale getirerek şeffaf ödev tasarımını genişletir. 70 yüksek lisans öğrencisiyle isteğe bağlı bir anket, şeffaflığın kabul edilebilir kullanım konusundaki güveni artırdığını, ancak suçlanma kaygısını sürdürdüğünü buldu; YZ kullanımının nasıl belirtileceğini önermek en düşük puanlanan madde ve öğrencilerin en çok sorduğu maddeydi.
+
 Öğrenciler emsali kural sayar. Bir üniversitede yedi görüşme ve 331 serbest metin yorumu genelinde, bağlayıcı kural bölümün ve bireysel öğretmenin kuralı olarak tanımlandı, [[educational-policy-ai|üniversite rehberliği]] ise arka planda kaldı; yazarlar katılımcıların içeriğe ilişkin kavrayışını yüzeysel olarak nitelendirir: çoğu üstünkörü okumuş ya da varsaymış, birkaçı üretken YZ kurallarını genel dürüstlük kurallarıyla karıştırmıştır. İşleyen soru “burada buna izin var mı” oldu ve bir değerlendiricinin daha önce kabul ettiği şeyden yanıtlandı; öğrenciler düzyazı yerine vakalar istedi — “öğrenciler bilsin diye örneklere ihtiyaçları var. Tamam. Neyin adil neyin olmadığı gibi?” Bu nedenle her ödev için [[worked-examples|çözümlü örnekler]] çerçeveyi taşır ([[hands-ai-or-nay-student-benefits-limitations-2026|Hands ve ark., 2026]]).
 
 ### Kaygıyı ve belirsizliği değerlendirici yetkinliğe yeniden çerçeveleyin
@@ -78,7 +80,7 @@ Akademik [[writing-education|yazım]] üzerine bir [[mixed-methods-research|karm
 
 Küçük, iyi tasarlanmış mesajlar davranışı kaydırabilir. ChatGPT’nin yanılabilirliği üzerine bir **aşılama mesajı**, öğrencilerin YZ kaynaklı bilgiyi doğrulama niyetlerini ve gerçek doğrulama davranışlarını artırdı.([[chatgpt-inoculation-training-verification-2026|Vu, 2026]]) Benzer biçimde, öğrencileri YZ yanılabilirliği konusunda basitçe uyarmak, bir [[intelligent-tutoring|akıllı özel öğretmen]] sisteminde [[help-seeking|yardım arama]] artırdı — topyekûn güvensizlik yerine *kalibre edilmiş ihtiyat* çerçevesi.([[ai-fallibility-warning-help-seeking|Nagashima, 2026]]) Bunlar genel bir ilkeye işaret eder: aracın sınırlarını dürüstçe çerçeveleyin, öğrenciler davranışlarını buna göre kalibre eder; aşırı güvenmek veya reddetmek yerine.
 
-İki cümlelik bir hatırlatma, öğrencilerin ne sorduğunu değiştirmeye yeter ve değişim dersin ötesine geçer. 1.024 birinci sınıf programlama öğrencisiyle yürütülen dönemlik bir rastgele denemede, yalnızca GenAI’nin yanıt kaynağı değil özel ders asistanı gibi davranması gerektiğini okumak — hiçbir alıştırma, geri bildirim ya da pekiştirme oturumu olmadan — öğrenmeye yönelik istem yazmayı hemen 8 yüzde puan, altı hafta sonraki dönem sonu sınavında ise 6 puan artırdı. Kazanım tam olarak mesajın adlandırdığı bileşenlerde ortaya çıktı: koruyucu sınırlar 21,7 puan, özel ders protokolü 22,3 puan artarken diğer dört bileşen neredeyse hiç hareket etmedi ([[xiao-brief-instruction-prompting-skills-2026|Xiao ve ark., 2026]]).
+İki cümlelik bir hatırlatma, öğrencilerin ne sorduğunu değiştirmeye yeter ve değişim dersin ötesine geçer. 1.024 birinci sınıf [[cs-education|programlama]] öğrencisiyle yürütülen dönemlik bir [[rct|rastgele denemede]], yalnızca GenAI’nin yanıt kaynağı değil özel ders asistanı gibi davranması gerektiğini okumak — hiçbir alıştırma, geri bildirim ya da pekiştirme oturumu olmadan — öğrenmeye yönelik istem yazmayı hemen 8 yüzde puan, altı hafta sonraki dönem sonu [[summative-assessment|sınavında]] ise 6 puan artırdı. Kazanım tam olarak mesajın adlandırdığı bileşenlerde ortaya çıktı: koruyucu sınırlar 21,7 puan, özel ders protokolü 22,3 puan artarken diğer dört bileşen neredeyse hiç hareket etmedi ([[xiao-brief-instruction-prompting-skills-2026|Xiao ve ark., 2026]]).
 
 Çalışma aynı zamanda iddianın sınırını da çizer. Altı bileşeni açıkça öğretmek 39 ila 51 puan kazandırdı ve dört koşulun hiçbiri final sınavı puanlarında farklılaşmadı; yani bir çerçeveleme mesajı, öğrencilerin araçla nasıl sorguladığı için kalıcı bir taban sağlar, başarıya giden bir yol değildir. Değiştirdiği şey varsayılan yorumdur — aracın yanıt kaynağı mı yoksa özel ders asistanı mı olduğu — mesajın en küçük sürümünün hâlâ işlemesinin nedeni de budur.
 
@@ -96,12 +98,12 @@ Küçük, iyi tasarlanmış mesajlar davranışı kaydırabilir. ChatGPT’nin y
 
 Çerçeve, aynı zamanda öğrencinin ilerideki nitelik kanıtının fiyatını da belirler: yaklaşık 1.750 ABD işe alım uzmanıyla yapılan bir araştırmada, öğrencilerin YZ kullanımı “yardım” yerine “ikame” olarak tanımlandığında görüşmeye çağrılma olasılığı ile maaş pazarlığı istekliliği düşmüş; bu etki en keskin biçimde yüksek not ortalamasına sahip başvuru sahiplerinde görülmüştür ([[boyd-swan-employer-responses-genai-2026|Boyd-Swan ve Reynolds, 2026]]).
 
-## Pratik rehber
+## Uygulama için çıkarımlar
 
 - **YZ’yi verimli bir kaynak olarak konumlandırın**: onu yasaklamak veya görmezden gelmek yerine *ne zaman* ve *nasıl* kullanılacağını açıkça öğretin — bütünleşik çerçeveleme hem kınamadan hem de serbest bırakmadan iyidir.
 - **Beklentileri yinelenen biçimde ve her “siteden” iletin** — ders programı, ödev istek metinleri, [[feedback|geri bildirim]] ve akran normları tutarlı bir hikâye anlatmalıdır ki öğrenciler kendi gerekçelendirmelerini icat etmesin.
 - **Kaygıyı değerlendirmeye yönlendirin.** Doğrulukla ilgili belirsizliği, kaçınma veya hile yapma nedeni değil, doğrulama ve revizyon nedeni olarak çerçeveleyin.
-- **Kalibre edilmiş ihtiyat kuran dürüst, hedefli mesajlar kullanın** (örneğin aşılama ve yanılabilirlik uyarıları), topyekûn güven veya güvensizlik değil.
+- **Kalibre edilmiş ihtiyat kuran dürüst, hedefli mesajlar kullanın** (örneğin aşılama ve yanılabilirlik uyarıları), topyekûn [[trust|güven]] veya güvensizlik değil.
 - **Aracı öğrenmenin evresine göre sıralayın.** 30 uzmanlık mutabakat raporunun merkezi pratik iddiası bir sıradır: önce GenAI olmadan fikir edinin, sonra onu öğrenileni güçlendirmek ve pekiştirmek için kullanın, sonra o fikirleri yeni bağlamlarda uygularken kendi düşüncenizi önceliklendirin ([[genai-support-threaten-learning-k20-expert-consensus-2026|Kendeou, Greene ve Nixon ve ark., 2026]]). Öğrencilere yönelik tavsiyesi daha serttir: kısa vadeli performans kazanımları, uzun vadeli başarı için gereken öğrenmeyi kısaltır.
 - **Amacı satın.** YZ kullanımını kalıcı öğrenmeye ve öğrenen [[agency|etkenliğe]] bağlayın ve mesajları, niyeti benimsemeye dönüştüren destekle eşleyin.
 - **Sıranın kendisini çerçeve yapın.** Yetkilendirmeyi 16 adımlık bir kılavuzun 1. adımına koymak, YZ kullanımını öğrencinin başlamadan önce izin istediği bir şey olarak çerçeveler — teslimde yapılan bir [[ai-use-disclosure|açıklama]] olarak değil — ve her fırsatı riskiyle birlikte tek bir altı bölümlü belge içinde eşlemek, iki listenin hiçbirinin mesajın kendisine dönüşmemesini sağlar. Sıra bir kez yazılmak yerine öğrenci kafa karışıklığından revize edilmiştir: ne kadar çıktı denetimi gerektiği konusunda belirsizlik bildiren dakika kâğıtları doğrulama ve etik değerlendirme adımlarını, görev ortasında hızlıca başvurulacak bir şey isteyen 22 konferans katılımcısı ise 1–8 ve 9–16. adımları yoğunlaştıran bir infografik üretti ([[khan-student-guide-responsible-genai-2026|Khan ve ark., 2026]]).

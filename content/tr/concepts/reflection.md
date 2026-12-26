@@ -1,7 +1,7 @@
 ---
 title: Yansıtma
 created: "2026-11-08T12:00:00-05:00"
-updated: "2026-12-12T17:16:07-05:00"
+updated: "2026-12-26T02:59:36-05:00"
 type: concept
 foundations: [ai-literacy]
 pedagogy: [reflection, metacognition, self-regulated-learning, scaffolding]
@@ -14,7 +14,7 @@ page_kind: [synthesis]
 connected_faqs: [does-ai-help-students-learn, designing-ai-into-learning, reducing-over-reliance]
 confidence: high
 translation_of: concepts/reflection
-source_updated: "2026-12-02T15:00:00-05:00"
+source_updated: "2026-12-25T08:25:55-05:00"
 translation_note: "Bu İngilizce sayfanın bir ana dili konuşanı tarafından gözden geçirilmemiş otomatik çevirisidir."
 contributors: [editor]
 ai_assist:
@@ -41,7 +41,7 @@ connected_articles: [structured-reflection-ai-explanatory-feedback-2026, 5p-refl
 ## Dikkate Alınması Gereken Sorular
 
 - Zor bir görevi bitirdiğinizde, onu zor bulduğunuzu bilmek ile neden zor bulduğunuzu gerçekten çözmek arasındaki fark nedir? Hafta sonu tutulan bir günlük kaydı bu ikisinden hangisini yakalar?
-- Bir öğrenci, bir modelin onun için yazdığı düşünülmüş üç yüz kelimelik bir yansıtma teslim ediyor. Belgenin kendisinde yanlış olan bir şey var mı — ve değerlendirme tam olarak neyi kaybetti?
+- Bir öğrenci, bir modelin onun için yazdığı düşünülmüş üç yüz kelimelik bir yansıtma teslim ediyor. Belgenin kendisinde yanlış olan bir şey var mı — ve [[assessment|değerlendirme]] tam olarak neyi kaybetti?
 - Buradaki birkaç çalışma, yansıtma istemleri eklemenin öğrencilerin tamamladığı pratik miktarını *azalttığını*, bunun yanında her [[feedback|geri bildirim]] parçası üzerinde daha uzun süre harcamalarına yol açtığını buluyor. Yansıtma hacimden çalıyorsa, bu takas ne zaman yapmaya değer?
 - Bir program yansıtıcı bir denemeyi derinlik açısından otomatik olarak puanlayabiliyorsa, bu yansıtmayı öğretmeyi mi kolaylaştırır yoksa taklit etmeyi mi?
 - Deneyimi daha az olan öğretmenler yansıtmanın önündeki temel engel olarak zaman eksikliğini gösteriyor; deneyimli öğretmenler ise öğrenci performansını izlemeyi gösteriyor. Bu, bütün bir okula kurulan tek bir yansıtma aracı için ne anlama gelir?
@@ -57,7 +57,7 @@ Literatürü iki ayrım daha düzenler. Birincisi *derinlik*tir: yansıtma, alt 
 
 Sınır çalışması burada çoğu kavram sayfasından daha çok önem taşır, çünkü komşu dört sayfa bölgenin birer parçasına sahiptir ve uygulayıcılar [[rubrics|rubriklerde]] bu sözcükleri rutin olarak birbirinin yerine kullanır.
 
-**Paylaştıkları** şey gerçektir. Hepsi öğrenenin dikkatini kendi çalışmasına geri çevirir, hepsi [[agency|öğrenen etkinliği]] ve öz farkındalıkla ilişkilidir, hepsi iskelelenebilir ve hepsi not için icra edilebilir. Her biri aynı dönemde üretken YZ tarafından yeniden yazılmaktadır; aynı çalışmaların bu sayfalarda yinelenmesinin nedeni budur. Grubun içinde ürünü bir *metin* olan tek üye yansıtmadır ve aile benzerliğinin yararlı olmaktan çıktığı yer burasıdır.
+**Paylaştıkları** şey gerçektir. Hepsi [[learners|öğrenenin]] dikkatini kendi çalışmasına geri çevirir, hepsi [[agency|öğrenen etkinliği]] ve öz farkındalıkla ilişkilidir, hepsi iskelelenebilir ve hepsi not için icra edilebilir. Her biri aynı dönemde üretken YZ tarafından yeniden yazılmaktadır; aynı çalışmaların bu sayfalarda yinelenmesinin nedeni budur. Grubun içinde ürünü bir *metin* olan tek üye yansıtmadır ve aile benzerliğinin yararlı olmaktan çıktığı yer burasıdır.
 
 Farklılaştıkları nokta, her birinin geride ne bıraktığı ve hangi kanıtın sayıldığıdır.
 
@@ -80,17 +80,21 @@ Yansıtma neredeyse her ölçüte yenildi. Geri bildirimle geçirilen süreyi ka
 
 Tasarım dersi yansıtmanın yararsız olduğu değildir. Ders şudur: bir yansıtma istemi, kıt oturum süresi üzerinde *rekabet eden* bir taleptir ve öğrenen bir denemeyi bitirmeden önce geldiğinde geri getirdiğinden fazlasına mal olabilir.
 
+Sabit bir istem de yalnızca oturum dakikalarına değil, öğrenenin kalibrasyonuna da mal olabilir. 169 öğrencili bir anlatı oyunu deneyinde ([[zhao-ai-reflection-metacognitive-bias-game-2026|Zhao ve ark., 2026]]), sabit istemlere yanıt yazan öğrenenler anlayışlarını hiç yansıtma verilmeyen öğrenenlerden daha fazla abarttı; bir modelle yanıta bağlı diyalog ise hatırlamanın sınandığı yerde abartmayı daralttı.
+
 ## Yansıtma öğrencinin değilse
 
 Özgünlük canlı sorundur. [[5p-reflection-model-genai-2026|Kadel ve ark. (2026)]], klasik modellerin bir yansıtmanın üretilebildiği bir dünya için stratejisi olmadığını savunur ve YZ farkındalıklı beş parçalı bir yapı önerir: Amaç, Süreç, Ürün, Tuzaklar, Plan. Bunun işlevsel hamlesi, cilalanmış nihai metin yerine belgelenmiş izi — kullanılan istemleri, yinelemeleri, doğrulama adımlarını — zorunlu kılmaktır; bu, yazarlık sorusuna “ürün yerine süreç” yanıtıdır.
 
 Başkaları yansıtmayı değerlendirme makinesinin içine yerleştirir. [[aaiwa-ai-authentic-assessment-metacognition-2026|Oktoma, Nugraha ve Hidayat (2026)]], yapılandırılmış yansıtmayı sonradan eklenen bir parça değil, bir sonraki geri bildirim döngüsünü yeniden kalibre eden canlı bir girdi yapar. [[pedlow-genai-selfassessment-2026|Pedlow ve Maldon (2026)]], rehberli yansıtmayı dönem öncesi ve sonrası [[self-assessment|öz değerlendirmenin]] içine, GenAI ile [[academic-integrity|dürüstlüğe]] ve etik güvene giden bir yol olarak yerleştirir.
 
-En yararlı uyarı, sekiz Danimarka üst ortaöğretim okulunda (59 öğretmen, 48 öğrenci) bir yıl süren çalışması dört GenAI pratiğinin — açıklama, yaratma, esin, iyileştirme — on bir sürece genişlediğini ve her birinin yansıtıcı düşünmeyi ya destekleyebildiğini ya da onun yerini alabildiğini bulan [[ai-cognitive-partner-reflective-thought-2026|Dalsgaard ve Prilop (2026)]]'dan gelir.
+En yararlı uyarı, sekiz Danimarka [[k-12|üst ortaöğretim okulunda]] (59 öğretmen, 48 öğrenci) bir yıl süren çalışması dört GenAI pratiğinin — açıklama, yaratma, esin, iyileştirme — on bir sürece genişlediğini ve her birinin yansıtıcı düşünmeyi ya destekleyebildiğini ya da onun yerini alabildiğini bulan [[ai-cognitive-partner-reflective-thought-2026|Dalsgaard ve Prilop (2026)]]'dan gelir.
 
 Üretilen bir görsel, bir boşluğu doldurmak yerine görünür kılabilir. [[al-muhtadi-ai-reflective-visuals-assessments-2026|birinci sınıftan on öğrenciyle yapılan keşifsel bir çalışmada]], öğrenciler yansıtıcı ödevlerini YZ üretimli görsellerle örneklendirmiş ve değerin resmin kendisinde değil, istem yazma, kötü ya da yanlış bir görseli yargılama ve revize etme döngüsünde olduğunu bildirmiştir; başarısız deneme çoğu zaman bir yanlış anlamayı ortaya çıkaran şey olmuştur. Çalışma küçük, tek ders kapsamlı ve öğrencilerin söylediklerine dayanır; dolayısıyla öğrenmeye dair bir iddia değil bir tasarım hipotezini destekler: yapıt, düzeltmenin kendisi ödev olduğunda işe yarar.
 
 ## Bir YZ yansıtma ortağı görünmez biçimde başarısız olabilir
+
+Bir VR danışmanlık benzetiminin ardından YZ rehberliğinde yapılan bir çözümleme, yansıtmayı insan moderatör kadar destekleyebilir; ancak öğrenenler yine de insanı tercih eder. [[evangelou-debriefing-virtual-reality-simulations-development-2026|Evangelou ve ark. (2026)]], Almanya’daki bir üniversitede eğitim bilimleri okuyan 45 lisans öğrencisini, betiklenmiş bir sanal danışanla danışmanlık yaptıktan sonra insan liderliğinde ya da sohbet robotu liderliğinde yapılandırılmış bir çözümlemeye rastgele atadı. Öz bildirimli yetkinlik ve öz yeterlik eğitimden önce, benzetimden sonra ve çözümlemeden sonra ölçüldü. Her iki biçim de kazanım üretti ve insan moderasyonunun daha çok öğreteceği hipotezi desteklenmedi; öğrenenler insan oturumlarını daha yüksek puanladı. Tek bir benzetim ve öz bildirim iddiayı sınırlar.
 
 Bir [[rct|randomize çalışma]], kariyerleri üzerine yansıtan beliren yetişkinlerin bir GPT-4o [[conversational-ai|konuşma aracısı]] ile çalıştıklarında, statik bir günlük anketi kullananlara kıyasla planlarına *daha az* bağlı kalarak bitirdiklerini bulmuştu. [[reflection-agent-fidelity-career-2026|Nepal ve ark. (2026)]] nedeni bulmak için 17.930 turun tamamını kodladı.
 
@@ -104,7 +108,7 @@ Derinlik ölçülür ve giderek otomatikleşir. [[reflection-level-classificatio
 
 Korpus ciddi biçimde çarpık: denemelerin %68'i düzey 3'te ve yalnızca %1,8'i düzey 0'da, bu yüzden makalenin çoğu dengesizlikle baş etmeye ayrılmış. Sığ modeller, doğruluk, F1 ve ROC AUC'nin ortalamasından oluşan bir puanda %71'e ulaştı; dönüştürücüler genel olarak %68'e ulaştı ama azınlık düzeylerini daha iyi ele aldı.
 
-Ölçüm dersi göründüğünden dardır. Bir sınıflandırıcı, bir metnin ne kadar yansıtıcı okunduğunu tahmin eder. Yansıtmanın gerçekleşip gerçekleşmediğini söyleyemez ve bu tam olarak akıcı bir modelin taklit edebileceği performans düzeyidir.
+[[educational-measurement|Ölçüm]] dersi göründüğünden dardır. Bir sınıflandırıcı, bir metnin ne kadar yansıtıcı okunduğunu tahmin eder. Yansıtmanın gerçekleşip gerçekleşmediğini söyleyemez ve bu tam olarak akıcı bir modelin taklit edebileceği performans düzeyidir.
 
 Aynı gösterge paneli iskelesi, yansıtıcı yazmada analitik ve değerlendirici derinliği yükseltirken (η² = 0,623 ve 0,627) betimleme ve eylem planlamayı düz bıraktı; yani bir iskele, bir öğretmenin bir ders üzerine akıl yürütme biçimini derinleştirebilir ama bundan sonra ne yapmayı planladığını değiştirmez ([[liu-teaching-analytics-dashboard-2026|Liu ve ark., 2026]]).
 
@@ -112,7 +116,9 @@ Aynı gösterge paneli iskelesi, yansıtıcı yazmada analitik ve değerlendiric
 
 Yapı genellikle üç araçla teslim edilir ve her birinin kendi başarısızlık kipi vardır.
 
-**Rutin günlük tutma**, motivasyon çürümesine yenilir. [[scheu-mobile-chatbot-journaling-motivation-2026|Scheu ve ark. (2026)]], 179 Alman üniversite öğrencisiyle 22 gün boyunca ve 12 haftalık bir izlemeyle randomize 2×2 saha deneyi yürüttü; örnek temelli yedi günlük bir kursu ve taslakları özetleyen, açıklayıcı sorular soran ve alternatif formülasyonlar öneren bir [[llm|büyük dil modelleri]] günlük asistanını sınadı. Zor problem, istemi tasarlamak değil rutini sürdürmekti.
+**Rutin günlük tutma**, [[motivation|motivasyon]] çürümesine yenilir. [[scheu-mobile-chatbot-journaling-motivation-2026|Scheu ve ark. (2026)]], 179 Alman [[higher-ed|üniversite]] öğrencisiyle 22 gün boyunca ve 12 haftalık bir izlemeyle randomize 2×2 saha deneyi yürüttü; örnek temelli yedi günlük bir kursu ve taslakları özetleyen, açıklayıcı sorular soran ve alternatif formülasyonlar öneren bir [[llm|büyük dil modelleri]] günlük asistanını sınadı. Zor problem, istemi tasarlamak değil rutini sürdürmekti.
+
+**İsteğe bağlı sohbet robotları**, yansıtmayı ödev gibi hissetmekten uzaklaştırabilir ama fazladan iş gibi de okunabilir. [[hutchins-ai-reflection-chatbot-salutogenic-2026|Hutchins (2026)]], bir geçiş modülüne bağlı isteğe bağlı üretici YZ yansıtma sohbet robotu Riff’i sunulan yedi birinci sınıf öğrencisini inceledi. Onu kullanan öğrenenler tanıdık mesajlaşma biçimini değerli buldu ve daha iyi sorular bulmalarına yardımcı olduğunu söyledi; ancak başkaları istemleri betiklenmiş ya da tekrarlı buldu ve öğretilen modelleri tercih etti. Araç değerlendirmenin dışında kaldığı için bazıları onu ek iş yükü saydı; çalışma bu tür araçların modül materyallerine gömülmesini ve kuralların baştan konmasını savunur. Tek odak grubu, yansıtma kazanımlarını değil algıları yakalar.
 
 **[[eportfolio|Portfolyolar]]**, kap eylemin yerini aldığında başarısız olur. [[ni-lam-multiliteracies-ai-portfolio-2026|Ni ve Lam (2026)]], 50 birinci sınıf Turizm Yönetimi öğrencisini 16 hafta boyunca WordPress e-portfolyolarında izledi; GenAI burada geri bildirim sağlayıcı ve akran ve [[teacher-role|öğretmen]] yorumlarının sentezleyicisiydi ve çok okuryazarlık gelişimi üç evrede izlendi. [[sutama-chatgpt-eportfolio-speaking-2026|Sutama (2026)]], e-portfolyo değerlendirmesiyle hizalanmış ChatGPT'yi 60 mesleki EFL öğrencisinde bir kontrol grubuna karşı sınadı ve büyük bir bileşik etki buldu (Wilks' λ = 0,476, p < .001, kısmi η² = 0,524); konuşma 82,733'e karşı 78,833 ve [[feedback-literacy|geri bildirim okuryazarlığı]] 79,666'ya karşı 71,762 idi.
 
@@ -126,7 +132,9 @@ Yapı genellikle üç araçla teslim edilir ve her birinin kendi başarısızlı
 
 Hazırlık da araçtan bağımsız olarak önemlidir. [[metacognitive-training-ai-socratic-scaffolding-preservice-2026|Zhang ve ark. (2026)]], 60 öğretmen adayıyla 2 × 2 tasarımda metabilişsel strateji eğitimini bir plasebo modülle, [[socratic-method|Sokratik]] yansıtma ortağı olarak yapılandırılmış bir LLM ile geleneksel dijital araçlar üzerinden çaprazladı. Son testte yazılı yansıtma kalitesi için her iki ana etki de anlamlıydı.
 
-Yansıtma, aracın kendi sınırları tarafından da tetiklenebilir. Üç haftalık tek vakalı bir çalışmada [[nuzzo-ai-reflective-partner-tpack-2026|Nuzzo ve De Marco (2026)]], Sanguineti'nin *Laborintus*'u üzerine bir ders tasarlayan bir ortaokul beşeri bilimler öğretmenini izledi: GenAI okuması akıcıydı ama şiiri genel kategorilere indirgiyordu ve retorik inandırıcılık ile yorumbilimsel kesinlik arasındaki boşluk, yazarların pedagojik uyumsuzluk ve yansıtıcı yeniden çerçeveleme dediği şeyi üretti. Öğretmen çıktıyı kabul etmek ya da atmak yerine çalışma kağıdını "YZ neyi kaçırdı?" sorusu etrafında yeniden kurdu ve üretilen yorumu öğrencilerin inceleme nesnesine dönüştürdü. İnsan–YZ ortak failliği baştan sona asimetrik kaldı — sistem alternatifler sundu, epistemik ve pedagojik sorumluluk ise öğretmende kaldı.
+Yansıtma, aracın kendi sınırları tarafından da tetiklenebilir. Üç haftalık tek vakalı bir çalışmada [[nuzzo-ai-reflective-partner-tpack-2026|Nuzzo ve De Marco (2026)]], Sanguineti'nin *Laborintus*'u üzerine bir ders tasarlayan bir ortaokul [[humanities-education|beşeri bilimler]] öğretmenini izledi: GenAI okuması akıcıydı ama şiiri genel kategorilere indirgiyordu ve retorik inandırıcılık ile yorumbilimsel kesinlik arasındaki boşluk, yazarların pedagojik uyumsuzluk ve yansıtıcı yeniden çerçeveleme dediği şeyi üretti. Öğretmen çıktıyı kabul etmek ya da atmak yerine çalışma kağıdını "YZ neyi kaçırdı?" sorusu etrafında yeniden kurdu ve üretilen yorumu öğrencilerin inceleme nesnesine dönüştürdü. İnsan–YZ ortak failliği baştan sona asimetrik kaldı — sistem alternatifler sundu, epistemik ve pedagojik sorumluluk ise öğretmende kaldı.
+
+Tek derslik bir diyalog, [[teacher-ai-competency|GTA YZ yetkinliğinin]] biçimsel eğitimden çok yapılandırılmış yansıtmayla nasıl inşa edildiğini gösterir. Hou ve Dai (2026), YZ destekli bir soru-cevap sistemi yürüten bir lisansüstü öğretim asistanı ile bir eğitim araştırmacısı arasındaki dönem boyu konuşmaları kaydetti ve sonra bunları bir diyaloğa sentezledi. GTA, teknik bakım, istem ayarı ve model yanıtlarının doğrulanmasını, aracın ne zaman güvenileceğini açıklamanın pedagojik işiyle dengelemenin nasıl mümkün olduğunu anlattı; yazarlar bu alışverişi Schön tarzı eylem içinde ve eylem üzerine yansıtma olarak çerçeveler ve genelleştirilebilir bir değerlendirme değil bir vaka olarak sunar ([[hou-dai-reflective-practice-ai-enhanced-stem-teaching-2026|Hou ve Dai (2026)]]).
 
 Hizmet öğreniminde YZ üzerine 26 çalışmanın haritalanmasında yansıtma en az hizmet verilen evreydi — üç çalışma ona ulaştı ve biri dört evrenin hepsini kapsadı — yani hizmeti öğrenmeye dönüştüren evre, YZ desteğinin en ince olduğu yerdir ([[yusuf-service-learning-mapping-2026|Yusuf ve ark., 2026]]).
 
@@ -134,9 +142,11 @@ Hizmet öğreniminde YZ üzerine 26 çalışmanın haritalanmasında yansıtma e
 
 [[skill-sustaining-reliance-reflective-ai-engagement-2026|de Jong (2026)]], alanın sınanmamış varsayımını gündeme getirir: bilişsel zorlama, önceden taahhüt ve belirsizlik iletişimi bir oturum içinde aşırı bağımlılığı azaltır, ancak hiçbir şey bunların kullanıcıyı istemlere alıştırmak yerine kalıcı öz izleme inşa ettiğini ortaya koymaz. Yansıtma sağlayan bir mekanizma, geliştirmek üzere tasarlandığı izlemenin yerini alabilir.
 
-İki tasarım bu kaygıya farklı yanıt verir ve ikisi de yararlı sinyallerdir. [[pause-ai-cognitive-offloading-self-reflection-2026|PAUSE (Alam, 2026)]], [[cognitive-offloading|bilişsel yükü dışarı aktarma]] üzerine ampirik literatürü dört alanda betimleyici, tanı koymayan yansıtmalara dönüştüren, bileşik puanı olmayan ve sonuç doğuran herhangi bir kararı gerekçelendirmeyi açıkça reddeden, tasarım gereği gizlilik odaklı bir öz denetimdir. [[wang-reflective-ai-use-engagement-programming-2026|Wang ve Zhao (2026)]], yansıtıcı YZ kullanımını ölçülebilir bir yapı olarak ele alır; kabulün onu β = 0,774 ile yordadığını, yansıtıcı kullanımın [[self-efficacy|öz yeterliliği]] β = 0,519 ve [[student-engagement|katılımı]] β = 0,273 ile yordadığını bulur.
+İki tasarım bu kaygıya farklı yanıt verir ve ikisi de yararlı sinyallerdir. [[pause-ai-cognitive-offloading-self-reflection-2026|PAUSE (Alam, 2026)]], [[cognitive-offloading|bilişsel yükü dışarı aktarma]] üzerine ampirik literatürü dört alanda betimleyici, tanı koymayan yansıtmalara dönüştüren, bileşik puanı olmayan ve sonuç doğuran herhangi bir kararı gerekçelendirmeyi açıkça reddeden, [[privacy|tasarım gereği gizlilik]] odaklı bir öz denetimdir. [[wang-reflective-ai-use-engagement-programming-2026|Wang ve Zhao (2026)]], yansıtıcı YZ kullanımını ölçülebilir bir yapı olarak ele alır; kabulün onu β = 0,774 ile yordadığını, yansıtıcı kullanımın [[self-efficacy|öz yeterliliği]] β = 0,519 ve [[student-engagement|katılımı]] β = 0,273 ile yordadığını bulur.
 
-## Uygulayıcılar için rehberlik
+Öğretmen adayı eğitiminde Yang ve ark. (2026), bir bilgi inşa etme ortamında öğrenme analitiği destekli yansıtıcı değerlendirmeyi sınadı. İki bütün sınıf aynı dört aylık dersi aldı; deney sınıfı söylemi üzerine yansıtmak için analitik gösterge panelleri kullanırken karşılaştırma sınıfı aynı dersi bu destek olmadan aldı ([[yang-learning-analytics-reflective-assessment-teachers-2026|Yang ve ark. (2026)]]). Deney sınıfı daha güçlü üst düzey kavramsal gelişim, epistemik katılım ve veri bilimi becerileri gösterdi; metabiliş ile ileri düzey söylem arasındaki bağlar önerilen bir mekanizma olarak sunuldu.
+
+## Uygulama için çıkarımlar
 
 ### Yansıtma görevini tasarlamak
 

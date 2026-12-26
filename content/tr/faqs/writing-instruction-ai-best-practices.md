@@ -1,7 +1,7 @@
 ---
 title: "YZ Bağlamında Yazma Öğretiminin En İyi Uygulamaları Nelerdir?"
 created: "2026-10-14T06:37:13-04:00"
-updated: "2026-12-26T02:59:06-05:00"
+updated: "2026-12-26T02:59:36-05:00"
 type: faq
 connected_faqs: [ai-feedback-at-scale, redesign-assessment-ai-era, addressing-common-misconceptions-ai-education, before-an-ai-draft]
 foundations: [cognitive-offloading]
@@ -11,7 +11,7 @@ weight: 80
 audience: [instructors, instructional designers]
 discipline: [engineering education, humanities education, writing education]
 translation_of: faqs/writing-instruction-ai-best-practices
-source_updated: "2026-11-13T00:25:09-05:00"
+source_updated: "2026-12-22T07:40:10-05:00"
 translation_note: "Bu İngilizce sayfanın bir ana dili konuşanı tarafından gözden geçirilmemiş otomatik çevirisidir."
 contributors: [editor]
 ai_assist:
@@ -60,6 +60,8 @@ Kuralı bir adım hakkında bir cümle olarak yazın: "Hâlihazırda kurduğunuz
 Nedensel iddiaya dikkatle yaklaşın. Çalışma yarı deneyseldir; altı hazır sınıf vardır ve öğrenciler rastgele atanmamıştır, dolayısıyla sınıf farklılıkları müdahaleyle iç içe kalır. Yön, daha geniş [[cognitive-offloading|bilişsel yük boşaltma]] literatürüne uyar; bu yüzden üzerine gitmeye değer, ama etkinin büyüklüğü bir komiteye alıntılanacak bir şey değildir.
 
 Yönergede bunun maliyeti tek satırdır: öğrenci bir yorum, bir hipotez, bir argüman ya da bir analiz getirir ve YZ'den buna saldırması istenir. "İşte argümanıma üç itiraz" düşünmeyi yazarda tutar. "Argümanımı yaz" tutmaz; öğrenci çıktıyla sonradan ne yaparsa yapsın.
+
+Bir iddiayı ve bir kanıt parçasını kaydetmek için [[before-an-ai-draft|planlama kartını]] kullanın. Daha sonra yazara taslağın neyi gözden kaçırdığını sorun.
 
 ## İlk taslağı pahalı adım olarak ele alın
 
@@ -155,7 +157,7 @@ Destekli performans bağımsız yetkinlik değildir ve ikincisine dair en az bir
 
 ## İzlenceyi yeniden yazmadan önce kanıtı değerlendirin
 
-Bu tasarımların gerekçesi umut vericidir ve henüz tek bir evrensel YZ yazma politikasını gerekçelendirecek kadar güçlü değildir. En iyi kanıtların bir kısmı [[pairr-ai-peer-review-2025|PAIRR]] gibi 654 öğrencisiyle büyük sınıf çalışmalarından gelir. Geri kalanın çoğu yarı deneylere, küçük deneysel örneklemlere, kavramsal analizlere ve hâlâ yeni olan 2025-2026 çalışmalarına dayanır: [[layer-sensitive-cognitive-offloading-writing-2026|Chen'in sınırlandırılmış yazma çalışmasında]] 168 öğrenci ama yalnızca altı hazır sınıf vardı, [[ai-writing-support-stage-ownership-2026|sahiplik çalışması]] kısa bir deneysel yazma görevi kullandı ve ChatGPT pratiğinden hemen sonra kalite kazancı bildiren bir çalışma yalnızca 21 birinci sınıf uluslararası öğrenciyi kapsıyordu ve uzun vadeli [[transfer-of-learning|transferi]] ortaya koymadı ([[chatgpt-academic-writing-quality-ownership-2026|Bauer, 2026]]). [[ai-education|Eğitimde YZ]] bilgi tabanının desteklediği şey bir dizi tasarım ilkesidir ve içindeki en güvenilir çalışmalar arası bulgu şudur: YZ'yi eleştiriye, pratiğe, revizyon desteğine ve dilsel yardıma erişimi genişletmek için kullanırken öğrenci [[agency|özerkliğini]], [[evaluative-judgment|değerlendirme yargısını]], bağımsız yetkinliği, disipliner akıl yürütmesi ve insan geri bildirimini korumak.
+Bu tasarımların gerekçesi umut vericidir ve henüz tek bir evrensel YZ yazma politikasını gerekçelendirecek kadar güçlü değildir. En iyi kanıtların bir kısmı [[pairr-ai-peer-review-2025|PAIRR]] gibi 654 öğrencisiyle büyük sınıf çalışmalarından gelir. Geri kalanın çoğu yarı deneylere, küçük deneysel örneklemlere, kavramsal analizlere ve hâlâ yeni olan 2025-2026 çalışmalarına dayanır: [[layer-sensitive-cognitive-offloading-writing-2026|Chen'in sınırlandırılmış yazma çalışmasında]] 168 öğrenci ama yalnızca altı hazır sınıf vardı, [[ai-writing-support-stage-ownership-2026|sahiplik çalışması]] kısa bir deneysel yazma görevi kullandı ve ChatGPT pratiğinden hemen sonra kalite kazancı bildiren bir çalışma yalnızca 21 birinci sınıf uluslararası öğrenciyi kapsıyordu ve uzun vadeli [[transfer-of-learning|transferi]] ortaya koymadı ([[chatgpt-academic-writing-quality-ownership-2026|Bauer, 2026]]). [[ai-education|Eğitimde YZ]] araştırmasının desteklediği şey bir dizi tasarım ilkesidir ve en güvenilir çalışmalar arası bulgu şudur: YZ'yi eleştiriye, pratiğe, revizyon desteğine ve dilsel yardıma erişimi genişletmek için kullanırken öğrenci [[agency|özerkliğini]], [[evaluative-judgment|değerlendirme yargısını]], bağımsız yetkinliği, disipliner akıl yürütmesi ve insan geri bildirimini korumak.
 
 Bu bileşimin pratik bir sonucu var. Bir ödevi değiştirin, ürünü saklayın ve bir sonraki dönemi aynı ölçüt üzerinden bu dönemle karşılaştırın. Bir dönem sonra revize edebileceğiniz bir kural, test edemediğiniz bir politikadan daha değerlidir; yukarıdaki küçük çalışmalar dersinizde ne olacağını size söylemez.
 
@@ -173,7 +175,7 @@ Bu bileşimin pratik bir sonucu var. Bir ödevi değiştirin, ürünü saklayın
 
 ## Size geri dönecek itirazlar
 
-**"Başka bir ürünü okuyacak vaktim yok."** Öyleyse ürünü küçük tutun: dört sütunlu bir karar tablosu ya da bağımsız örnek olarak beş dakikalık sınıf içi yazma. Bilgi tabanı bu tasarımlar için notlandırma süresi verisi bildirmiyor; bu yüzden iş yükü savı bu sayfadan varsayılmak yerine tek bir ödevde test edilmelidir.
+**"Başka bir ürünü okuyacak vaktim yok."** Öyleyse ürünü küçük tutun: dört sütunlu bir karar tablosu ya da bağımsız örnek olarak beş dakikalık sınıf içi yazma. Hiçbir çalışma bu tasarımlar için notlandırma süresi verisi bildirmiyor; bu yüzden iş yükü savı tek bir ödevde test edilmelidir.
 
 **"Öğrencilerim kural ne derse desin YZ kullanacak."** Kullanacaklar ve tasarım sorusu, ödevinizin hangi yanıtı en kolay hale getirdiğidir. Hiçbir maliyeti olmayan bir beyan ile süreci ödüllendiren bir rubrik, açıklamayı daha ucuz yol yapar. Bu mekanizma bir açıklama politikasının denenmesinden değil modellemeden gelir; bu yüzden öngörüyü makul ama doğrulanmamış sayın.
 
@@ -183,7 +185,7 @@ Bu bileşimin pratik bir sonucu var. Bir ödevi değiştirin, ürünü saklayın
 
 **"Model bu görevi benim kadar iyi notlandırıyor."** Ayrıntılı rubrikler ve çözümlü örneklerle kalibre edilmiş sistemler belirli görevleri iyi notlandırabilir. Genel amaçlı notlandırma notlandıramaz ve Mathew ve ark. uyuşmazlığın rastgele dağılmak yerine deneme kalitesini izlediğini gösteriyor; bu, fark edilmesi daha zor hata türüdür. Aracı bir nota dokunmadan önce kendi notladığınız sette test edin.
 
-**"Bu, akademik İngilizcesi daha zayıf öğrencileri cezalandırıyor."** Kural ifadeyi ve yazarlığı tek şey sayarsa cezalandırabilir. Bunları ayırın ve YZ geri bildirimini Tan ve ark.'nın bulduğu örüntü için denetleyin: istem metnine demografik ya da eğitimle ilgili özellikler girdiğinde aynı yazı daha fazla övgü ve daha az asli eleştiri almıştı. Bilgi tabanı bu önyargıyı belgeliyor. Test edilmiş bir çözüm bildirmiyor; bu yüzden kontrol sizin kendi karşılaştırmanızdır.
+**"Bu, akademik İngilizcesi daha zayıf öğrencileri cezalandırıyor."** Kural ifadeyi ve yazarlığı tek şey sayarsa cezalandırabilir. Bunları ayırın ve YZ geri bildirimini Tan ve ark.'nın bulduğu örüntü için denetleyin: istem metnine demografik ya da eğitimle ilgili özellikler girdiğinde aynı yazı daha fazla övgü ve daha az asli eleştiri almıştı. Bu önyargı belgelenmiştir. Test edilmiş bir çözüm bildirmiyor; bu yüzden kontrol sizin kendi karşılaştırmanızdır.
 
 ## Bu hafta ne yapmalı
 

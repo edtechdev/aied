@@ -1,13 +1,13 @@
 ---
 title: "Teknolojiler"
-updated: "2026-12-12T17:13:29-05:00"
+updated: "2026-12-26T02:59:36-05:00"
 created: "2026-10-14T06:55:12-04:00"
 type: concept
 foundations: [agentic-ai]
 technology: [ai-technologies, educational-nlp, educational-robotics, generative-ai, knowledge-graph, llm, multimodal, prompt-engineering, rag, reinforcement-learning, simulation]
 confidence: high
 translation_of: concepts/ai-technologies
-source_updated: "2026-12-11T21:48:23-05:00"
+source_updated: "2026-12-15T17:05:00-05:00"
 translation_note: "Bu İngilizce sayfanın bir ana dili konuşanı tarafından gözden geçirilmemiş otomatik çevirisidir."
 contributors: [editor]
 ai_assist:
@@ -32,7 +32,7 @@ connected_articles: [beyond-chatgpt-stem-ai-tool-mapping-2026, agentic-ai-educat
 - Bir LLM inşa edebilme yeteneğine sahip olmadan mükemmel bir eğitimci olabilirsiniz — ama bu sayfa, teknik tercihlerinizin sınıfınızda YZ’nin ne yapıp ne yapamayacağını hâlâ şekillendirdiğini savunuyor. Bir YZ aracının temelindeki teknoloji, kodunu hiç görmeden öğrencilerinizin öğrenme biçimini nasıl sessizce değiştirebilir?
 - Yaygın bir varsayım, modelin her şey olduğudur — ama getirme destekli üretim (RAG) ve istek metni yazımı gibi teknikler, LLM çıktısını denetlemek ve temellendirmek için tam olarak bu nedenle vardır. Daha fazla okumadan önce, bir YZ’den “daha doğru ol” veya “bu kaynağı kullan” dediğinizde perde arkasında gerçekte ne olduğunu düşünüyorsunuz?
 - RAG, uydurmayı azaltmanın ve güvenliği iyileştirmenin temel bir tekniği olarak tanımlanır. İlgili bilgiyi getirerek bir YZ’nin cevabını “temellendirmenin”, eğitim için, örneğin gündelik sohbetten daha neden önemli olacağını düşünüyorsunuz — ve bu temellendirme başarısız olursa ne ters gidebilir?
-- Sayfa, teknik tercihlerin pedagojik varsayımları somutlaştırdığını iddia ediyor: Sokratik istek metni yazımı üzerine kurulu bir eğitmen öğrenenlerle birlikte akıl yürütür, cevap üreten bir model ise doğrudan çözümleri teslim edebilir. Belirli bir öğretim felsefini “varsayan” görünen kullandığınız bir YZ aracını hatırlıyor musunuz — ve bu, gerçekten öğretmek ya da öğrenmek istediğiniz biçimle uyumlu muydu?
+- Sayfa, teknik tercihlerin pedagojik varsayımları somutlaştırdığını iddia ediyor: Sokratik istek metni yazımı üzerine kurulu bir eğitmen [[learners|öğrenenlerle]] birlikte akıl yürütür, cevap üreten bir model ise doğrudan çözümleri teslim edebilir. Belirli bir öğretim felsefini “varsayan” görünen kullandığınız bir YZ aracını hatırlıyor musunuz — ve bu, gerçekten öğretmek ya da öğrenmek istediğiniz biçimle uyumlu muydu?
 - Ham doğruluk ötesinde bu sayfa, YZ sistemlerinin güvenilirlik, pedagoji ve eşitlik üzerinden değerlendirilmesi gerektiğini öne sürüyor. Çoğu insanın (birçok eğitimci dahil) bir YZ aracının “işe yarayıp yaramadığını” yargılarken varsayılan olarak hangi başlıca ölçütü kullandığını tahmin ediyorsunuz ve bu ölçüt neden ortaya çıkardığından fazlasını gizleyebilir?
 - Ajan YZ, YZ’yi “istek metnine yanıt veren bir araçtan proaktif bir iş ortağına” kaydırır olarak tanımlanır. Kendi başına çok adımlı iş akışlarını başlatan ve orkestre eden bir sistem, bir öğretmen veya öğrenen olarak sizin sorumluluğunuzda neyi değiştirebilir — ve onu kim hesap verebilir kılar?
 
@@ -50,7 +50,7 @@ connected_articles: [beyond-chatgpt-stem-ai-tool-mapping-2026, agentic-ai-educat
 - **Simüle edilmiş ortamlar ve uzaktan laboratuvarlar.** [[simulation|Simülasyonlar]] ve [[virtual-and-augmented-reality|sürükleyici ortamlar]], aksi halde pahalı, güvensiz ya da erişilemez olan alıştırma olanağı sağlar; [[virtual-labs|sanal ve uzaktan laboratuvarlar]] bunun laboratuvar durumudur ve yazılımın hem aygıtı hem de aygıtın öğretmesi gereken akıl yürütmeyi yeniden üretmesi gerekir.
 - **Bilgi temelli sistemler.** [[knowledge-graph|Bilgi grafikleri]] ve [[educational-nlp|eğitsel NLP]], alan bilgisini temsil eder ve işler; giderek daha fazla temellendirilmiş, açıklanabilir özel ders için LLM’lerle birleştirilmektedir.
 
-İşleve dayalı bir taksonomi, model mimarilerinin bir listesine kıyasla öğretmen [[educational-development|mesleki gelişimine]] daha uzağa gider. [[jaksic-engaging-high-school-teachers-ai-2025|Jaksic, Ansaf ve Massey (2025)]], dokuz lise öğretmeni için YZ uygulamasının altı ailesi etrafında bir günlük atölye düzenlemiştir — sınıflandırma, tanıma, bellek, karar verme, optimizasyon ve tahmin — her biri, öğretmenlerin zaten kullandığı, istenmeyen posta filtrelemesinden kredi puanlamaya kadar bir uygulamayla eşleştirilmiştir. Öğretmenler YZ'nin bir tehdit olup olmadığı konusunda bölünmüş gelmiş; %40'ı öyle demiş, %40'ı kararsız kalmış ve her katılımcı yeni bir şey öğrendiğini bildirmiştir. Düzenleyici birim, sistemin ne yaptığıdır; bu, bir öğretmenin aracın nasıl eğitildiğini bilmeden bile sınıf aracında tanıyabileceği bir birimdir.
+İşleve dayalı bir taksonomi, model mimarilerinin bir listesine kıyasla öğretmen [[educational-development|mesleki gelişimine]] daha uzağa gider. [[jaksic-engaging-high-school-teachers-ai-2025|Jaksic, Ansaf ve Massey (2025)]], dokuz [[secondary-education|lise]] öğretmeni için YZ uygulamasının altı ailesi etrafında bir günlük atölye düzenlemiştir — sınıflandırma, tanıma, bellek, karar verme, optimizasyon ve tahmin — her biri, öğretmenlerin zaten kullandığı, istenmeyen posta filtrelemesinden kredi puanlamaya kadar bir uygulamayla eşleştirilmiştir. Öğretmenler YZ'nin bir tehdit olup olmadığı konusunda bölünmüş gelmiş; %40'ı öyle demiş, %40'ı kararsız kalmış ve her katılımcı yeni bir şey öğrendiğini bildirmiştir. Düzenleyici birim, sistemin ne yaptığıdır; bu, bir öğretmenin aracın nasıl eğitildiğini bilmeden bile sınıf aracında tanıyabileceği bir birimdir.
 
 ## Teknikler ve yöntemler
 
@@ -71,7 +71,7 @@ Teknik çizgi, bilgi tabanının diğer temalarından ayrılamaz:
 
 **Araştırma ilgisi araç ekosisteminin dar bir diliminde yoğunlaşmaktadır.** 85 YZ aracını STEM ve mühendislik literatürüne karşı haritalandıran [[beyond-chatgpt-stem-ai-tool-mapping-2026|Terkowsky ve ark. (2026)]], bunlardan yalnızca 36’sının araştırmada görünür olduğunu ve [[conversational-ai|konuşmaya dayalı YZ]]/LLM’lerin 927 makale–araç bağlantısının %73,7’sini oluşturduğunu, yerleşik bir laboratuvar bağlamında 23 yayın bulunduğunu bulmuştur.
 
-## Eğitimde Yapay Zeka açısından çıkarımlar
+## Uygulama için çıkarımlar
 
 - **Teknik okuryazarlık eleştirel kullanımı destekler:** temel modelleri ve teknikleri anlamak, eğitimcilerin ve öğrenenlerin YZ’yi iyi kullanmasına ve eleştirel biçimde değerlendirmesine yardımcı olur (bkz. [[ai-literacy|YZ okuryazarlığı]]).
 - **Teknolojiyi pedagojik amaçla seçin:** YZ sistemi ve tekniği [[pedagogy|öğretim stratejisini]] izlemeli, tersi değil.

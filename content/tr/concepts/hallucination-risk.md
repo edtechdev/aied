@@ -1,7 +1,7 @@
 ---
 title: Halüsinasyon Riski
 created: "2026-10-14T21:50:00-04:00"
-updated: "2026-12-12T17:20:36-05:00"
+updated: "2026-12-26T02:59:36-05:00"
 type: concept
 foundations: [cognitive-offloading]
 technology: [generative-ai, human-in-the-loop-ai, llm]
@@ -11,7 +11,7 @@ page_kind: [evaluation]
 confidence: high
 methods: [ai-ed-evaluation]
 translation_of: concepts/hallucination-risk
-source_updated: "2026-12-02T15:00:00-05:00"
+source_updated: "2026-12-15T07:57:47-05:00"
 translation_note: "Bu İngilizce sayfanın bir ana dili konuşanı tarafından gözden geçirilmemiş otomatik çevirisidir."
 contributors: [editor]
 ai_assist:
@@ -28,7 +28,7 @@ connected_articles: [authentic-assessments-generative-ai-pilot-2026, ayres-criti
 ---
 *Bu İngilizce sayfanın bir ana dili konuşanı tarafından gözden geçirilmemiş otomatik çevirisidir.*
 
-> **Halüsinasyon Riski** — YZ sistemlerinin eğitim bağlamlarında makul görünen ama gerçekte yanlış veya uydurma içerik üretme tehlikesi; bu tür hataların [[learners|öğrenenler]] öğrenenleri yanıltabileceği, [[trust|güven]] güveni zedelediği ve geçersiz değerlendirmeler üretebildiği yerlerde. Halüsinasyon eğitimde özellikle sonuçları ağırdır, çünkü öğrenciler YZ hatalarını tespit etmek için gereken alan bilgisinden yoksun olabilir ve öğretmenler otoriter görünen ama temelsiz YZ kaynaklı teşhislere veya geri bildirimlere güvenebilir.
+> **Halüsinasyon Riski** — YZ sistemlerinin eğitim bağlamlarında makul görünen ama gerçekte yanlış veya uydurma içerik üretme tehlikesi; bu tür hataların [[learners|öğrenenler]] öğrenenleri yanıltabileceği, [[trust|güven]] güveni zedelediği ve geçersiz değerlendirmeler üretebildiği yerlerde. Halüsinasyon eğitimde özellikle sonuçları ağırdır, çünkü öğrenciler YZ hatalarını tespit etmek için gereken alan bilgisinden yoksun olabilir ve öğretmenler otoriter görünen ama temelsiz YZ kaynaklı teşhislere veya [[feedback|geri bildirimlere]] güvenebilir.
 
 ## Dikkate Alınması Gereken Sorular
 
@@ -51,7 +51,7 @@ Risk ayrıca dile bağlıdır: [[genai-l2-written-feedback-scoping-review-2026|C
 
 **Çıktıdan sonra bellek çarpıtması.** 2026’da yürütülen bir deney, yanıltıcı bir YZ özetinin yalnızca yanlış bilgilendirmekle kalmadığını, 328 yetişkinin izledikleri bir video hakkında hatırladıklarını değiştirdiğini bulmuştur. Yanıltıcı özeti okuyanların yalnızca %44,8’i kritik ayrıntıyı sonradan doğru tanımlarken, tutarlı bir özet okuyanlarda bu oran %83,6’dır; etki, özet insan yazımı olarak etiketlendiğinde de sürmüştür ([[sim-ai-summary-memory-distortion-2026|Sim, Eiger ve Kohno, 2026]]). Eşlik eden denetimde en sık hata eksiltmeydi: 20 özetin tamamı hata içeriyordu ve %95’i çarpışmanın kendisini atlamıştı. Çalışma öğrencilerle yapılmamıştır, ancak metinle biten bir halüsinasyon kontrolünün neden eksik olduğunu gösterir: hata, metin ortadan kalktıktan sonra da okuyucunun belleğinde sürebilir.
 
-**Değerlendirme halüsinasyonu** özellikle zararlıdır. **[[llm-cognitive-diagnosis-handwritten-math|MathCog]]**, bilişsel becerileri teşhis ederken LLM’lerin öğrenci el yazısında bulunmayan kanıt alıntıları uydurduğunu buldu; hatalı teşhislerin %58,5’i kanıtsal güvenin yanlış iddiasıyla birlikteydi. **[[llm-fallacy-misattribution|Kim (2026)]]**, [[llm|büyük dil modelleri]] muhakemesinde kanıtın sistematik aşırı atfedilmesini belgeledi — modeller var olmayan yerde kanıtsal destek iddia eder. İkisi de [[assessment-validity|değerlendirme geçerliliği]] değerlendirme geçerliliğine ilişkin [[ai-ed-evaluation|aIEd değerlendirmesi]] ve [[knowledge-tracing|bilgi i̇zleme]] kaygılarına bağlanır. [[ivory-psychology-assessment-integrity-2026|Ivory ve ark. (2026)]], YZ çıktısı incelenmek yerine notlandırıldığında görülen iki hata kipi ekler: notlandırmadan geçen uydurma ayrıntılar — var olmayan, çözülemez bir DOI tamamlanmış bir incelenmiş makale ve kaynağın 329 dediği yerde 378 olarak bildirilen bir örneklem büyüklüğü — ve tek bir yanıt içinde kendi kendini çürütme, modelin doğru seçeneğe muhakeme yoluyla ulaşıp kapanış özetinde farklı bir seçenek bildirdiği yer. Referans listeleri şu anda doğruluktan ziyade biçimlendirme için notlandırıldığından, bu hata sınıfı, aynı aracı tekrar için kullanan öğrenciyi yanıltırken geçer notu alır.
+**Değerlendirme halüsinasyonu** özellikle zararlıdır. **[[llm-cognitive-diagnosis-handwritten-math|MathCog]]**, bilişsel becerileri teşhis ederken LLM’lerin öğrenci el yazısında bulunmayan kanıt alıntıları uydurduğunu buldu; hatalı teşhislerin %58,5’i kanıtsal güvenin yanlış iddiasıyla birlikteydi. **[[llm-fallacy-misattribution|Kim (2026)]]**, [[llm|büyük dil modelleri]] muhakemesinde kanıtın sistematik aşırı atfedilmesini belgeledi — modeller var olmayan yerde kanıtsal destek iddia eder. İkisi de [[assessment-validity|değerlendirme geçerliliği]] değerlendirme geçerliliğine ilişkin [[ai-ed-evaluation|aIEd değerlendirmesi]] ve [[knowledge-tracing|bilgi i̇zleme]] kaygılarına bağlanır. [[ivory-psychology-assessment-integrity-2026|Ivory ve ark. (2026)]], YZ çıktısı incelenmek yerine notlandırıldığında görülen iki hata kipi ekler. Birincisi, notlandırmadan geçen uydurma ayrıntılardır — var olmayan, çözülemez bir DOI tamamlanmış bir incelenmiş makale ve kaynağın 329 dediği yerde 378 olarak bildirilen bir örneklem büyüklüğü. İkincisi, tek bir yanıt içinde kendi kendini çürütmedir; modelin doğru seçeneğe muhakeme yoluyla ulaşıp kapanış özetinde farklı bir seçenek bildirdiği yer. Referans listeleri şu anda doğruluktan ziyade biçimlendirme için notlandırıldığından, bu hata sınıfı, aynı aracı tekrar için kullanan öğrenciyi yanıltırken geçer notu alır.
 
 Bir değerlendirme tasarım pilotunda, [[authentic-assessments-generative-ai-pilot-2026|Paula ve ark. (2026)]], tekrarlanan istem çalışmalarından sağ çıkan ve önemli akademik revizyon gerektiren uydurma referanslar ve gerçekçi olmayan zaman tahminleri buldu — öğrenci çalışmasında değil, eğitimciye yönelik bir taslak aracında halüsinasyon.
 
@@ -75,7 +75,21 @@ Ayrı bir hata kipi kötü kurulmuş sorundur. [[bauyrzhan-genai-inorganic-chemi
 
 **Epistemolojik kayıtsızlık ayrı bir başarısızlık kipidir.** [[ayres-critical-ai-literacies-media-literacy-2026|Ayres (2026)]], kanıt kısıtından kopmuş akıcı çıktıları adlandırır ve epistemik okuryazarlığı, kendinden emin ve gerçek gibi görünen bir sistem ile bulunmayan temellendirme arasındaki boşluğu hedefler.
 
-Tespit etmek bir şeydir; bakma eğilimi başka bir şeydir. [[lau-critical-thinking-ai-use-scale-2026|Lau ve ark. (2026)]], YZ kullanımında eleştirel düşünme ölçütünde daha yüksek puan alan yetişkinlerin bir GPT-4o olgu doğrulama görevinde doğruluğu daha isabetli yargıladığını ve avantajın, sohbet botu işleyen hiçbir kanıt sunmadığında — uydurulmuş bir iddianın yakalanmasının en zor olduğu koşulda — genişlediğini bulmuştur. Etkiyi genel motivasyon ya da düşünme değil, doğrulama boyutu yönlendirmiştir; bu da halüsinasyona dayanıklılığı YZ’ye yönelik tutumlarda değil, bir kontrol etme alışkanlığında konumlandırır.
+Tespit etmek bir şeydir; bakma eğilimi başka bir şeydir. [[lau-critical-thinking-ai-use-scale-2026|Lau ve ark. (2026)]], YZ kullanımında [[critical-thinking|eleştirel düşünme]] ölçütünde daha yüksek puan alan yetişkinlerin bir GPT-4o olgu doğrulama görevinde doğruluğu daha isabetli yargıladığını ve avantajın, [[conversational-ai|sohbet botu]] işleyen hiçbir kanıt sunmadığında — uydurulmuş bir iddianın yakalanmasının en zor olduğu koşulda — genişlediğini bulmuştur. Etkiyi genel [[motivation|motivasyon]] ya da [[reflection|düşünme]] değil, doğrulama boyutu yönlendirmiştir; bu da halüsinasyona dayanıklılığı YZ’ye yönelik tutumlarda değil, bir kontrol etme alışkanlığında konumlandırır.
+
+## Uygulamaya Yönelik Çıkarımlar
+
+Öğretim elemanları, kullanılabilir hiçbir kanıtın bulunmadığı doğrulama maddeleri ekleyebilir; çünkü kontrol etme alışkanlığı, isabetli yargıçları bir iddia destekli göründüğünde boyun eğenlerden ayırır.
+
+Değerlendirme tasarımcıları, referans listelerini biçimin yanında doğruluk açısından da notlandırabilir; çünkü uydurma referanslar ve kendi kendini çürütmeler şu anda geçer not alabilmektedir.
+
+Öğretim elemanları, bir araçtan atıfları yeniden biçimlendirmesini istemeden önce öğrencilerden bir kaynak listesini doğrulamalarını isteyebilir; çünkü referans üretmek uydurmaya davetiye çıkarırken doğrulanmış bir kümeyi yeniden biçimlendirmek doğruydu.
+
+Öğretim tasarımcıları, öğrenenlere dönük çıktıyı insan incelemesine veya getirime dayalı temellendirmeye yönlendirebilir ve bir sistemin kusurlu bir önermeyi sessizce kabul etmesi yerine belirsizliği belirtmesini sağlayabilir.
+
+Yöneticiler, engellenen istek metni enjeksiyonu girişimlerinin kullanıcıya bildirilmesini isteyebilir; çünkü sessiz engelleme, manipüle edilmiş notlandırma çıktısı üzerindeki tek gerçek denetim olarak öğretmeni bırakır.
+
+Araştırmacılar, yanıltıcı bir özet metin ortadan kalktıktan sonra belleği çarpıtabildiğinden, yalnızca anlık tespit doğruluğunu değil güvenilirlik ipuçlarından sonra gecikmiş hatırlamayı ve boyun eğmeyi de ölçebilir.
 
 ## Yaygın yanlış anlamalar
 
@@ -84,4 +98,4 @@ Tespit etmek bir şeydir; bakma eğilimi başka bir şeydir. [[lau-critical-thin
 - **“Atıfsız çıktı bir biçimlendirme problemidir.”** Ticari ders kitabını YZ tarafından üretilmiş okumalarla değiştiren bir lisansüstü derste, **kaydedilen 4.487 sayfanın yalnızca yaklaşık %0,80’i APA tarzı metin içi atıf taşıyordu**. Bu, ara sıra bir atlama değil, külliyat düzeyinde bir köken yokluğudur ve doğrulamanın hiçbir başlangıç noktası olmadığı anlamına gelir.
 - **“Halüsinasyon, yeni modellerin çözdüğü bir model üretim problemidir.”** Oran aralığı 125 çalışma boyunca %10-40’ı kapsar; bu, model kadar görevin ve konuşlandırmanın da bir özelliğidir. Oran düşüşü gerçek bir ilerlemedir ve bir okuyucunun denetleyebilmesi gerektiği gerçeğini değiştirmez.
 
-Hata oranları tek bir sayı değildir. [[gaftandzhieva-genai-higher-ed-systematic-review-2026|Gaftandzhieva ve arkadaşlarının]] yükseköğretimde üretken YZ üzerine 53 ampirik çalışmayı kapsayan sistematik derlemesi, alana özgü uydurma oranlarını yüzde 12 ile 28 arasında, üretilen ders içeriğinin yalnızca yüzde 16’sının derlemenin kalite ölçütlerini karşıladığını ve kapalı kümeli görevlerdeki neredeyse kusursuz doğruluğun maddeler eğitim dağılımının dışına çıktığında çöktüğünü bildirir. Örüntü, bir doğrulama kuralı koyan herkes için önemlidir: daha önce sorduğunuz sorularda güvenilir olan bir model, bu nedenle henüz sormadıklarınızda güvenilir değildir.
+Hata oranları tek bir sayı değildir. [[gaftandzhieva-genai-higher-ed-systematic-review-2026|Gaftandzhieva ve arkadaşlarının]] yükseköğretimde [[generative-ai|üretken YZ]] üzerine 53 ampirik çalışmayı kapsayan [[meta-analysis-systematic-review|sistematik derlemesi]], alana özgü uydurma oranlarını yüzde 12 ile 28 arasında, üretilen ders içeriğinin yalnızca yüzde 16’sının derlemenin kalite ölçütlerini karşıladığını ve kapalı kümeli görevlerdeki neredeyse kusursuz doğruluğun maddeler eğitim dağılımının dışına çıktığında çöktüğünü bildirir. Örüntü, bir doğrulama kuralı koyan herkes için önemlidir: daha önce sorduğunuz sorularda güvenilir olan bir model, bu nedenle henüz sormadıklarınızda güvenilir değildir.

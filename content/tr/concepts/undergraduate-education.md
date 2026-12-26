@@ -1,7 +1,7 @@
 ---
 title: Lisans Eğitimi
 created: "2026-11-15T00:10:00-05:00"
-updated: "2026-12-10T23:09:02-05:00"
+updated: "2026-12-26T02:59:36-05:00"
 type: concept
 pedagogy: [scaffolding, self-regulated-learning, prior-knowledge]
 assessment: [formative-assessment, assessment, learning-gains]
@@ -9,7 +9,7 @@ technology: [generative-ai, conversational-ai, intelligent-tutoring, llm]
 level: [undergraduate, higher ed]
 confidence: medium
 translation_of: concepts/undergraduate-education
-source_updated: "2026-12-04T10:35:49-05:00"
+source_updated: "2026-12-16T03:20:22-05:00"
 translation_note: "Bu İngilizce sayfanın bir ana dili konuşanı tarafından gözden geçirilmemiş otomatik çevirisidir."
 contributors: [editor]
 ai_assist:
@@ -23,15 +23,17 @@ connected_articles: [guardrails-ai-teaching-assistants-programming-2026, genai-u
 
 *Bu İngilizce sayfanın bir ana dili konuşanı tarafından gözden geçirilmemiş otomatik çevirisidir.*
 
-> **Sentez:** Lisans eğitimi, yapay zekânın en büyük sınıflarla ve en standartlaşmış [[assessment|değerlendirme]] ile buluştuğu yerdir: tek bir öğretim elemanının ortak bir [[rubrics|rubrik]] karşısında birkaç yüz öğrenciye ders verdiği, birinci ve ikinci sınıfın geçiş dersleri. Bu düzeydeki denemeler, modelden çok tasarım boyunca ayrışır. Bir dersin kendi pedagojisinden üretilmiş bir eğitim-öğretim aracı, ders içi [[active-learning|etkin öğrenmeyi]] geride bırakırken; iyi temellendirilmiş bir ders asistanı, öğretimsel bütünleştirme olmadan kullanıma sokulduğunda notları ve katılımı düşürdü. En güçlü kanıt, ölçekte [[feedback|geri bildirim]], [[help-seeking|yardım arama]] [[scaffolding|iskeleleri]], doğrulanmış çalışma materyali ve idari son teslim tarihlerini hareketlendiren ulaşımdan oluşur; en zayıf kanıt ise genel bir asistanın öğrencilerin tek başına yapabildiklerini yükselttiği iddialarını ilgilendirir.
+> **Lisans Eğitimi** — lisans derecesine götüren yükseköğretim aşaması; tipik olarak sürekli değerlendirmeli büyük giriş derslerinde öğretilir. YZ özel dersinin, geri bildirimin ve çalışma desteğinin öğrencilerin yardımsız yapabildiklerini koruyarak ölçekte nasıl işleyebileceğiyle ilgilidir.
+
+> **Sentez:** Lisans eğitimi, yapay zekânın en büyük sınıflarla ve en standartlaşmış [[assessment|değerlendirme]] ile buluştuğu yerdir: tek bir öğretim elemanının ortak bir [[rubrics|rubrik]] karşısında birkaç yüz öğrenciye ders verdiği, birinci ve ikinci sınıfın geçiş dersleri. Bu düzeydeki denemeler, modelden çok tasarım boyunca ayrışır. Bir dersin kendi pedagojisinden üretilmiş bir [[intelligent-tutoring|eğitim-öğretim aracı]], ders içi [[active-learning|etkin öğrenmeyi]] geride bırakırken; iyi temellendirilmiş bir ders asistanı, öğretimsel bütünleştirme olmadan kullanıma sokulduğunda notları ve katılımı düşürdü. En güçlü kanıt, ölçekte [[feedback|geri bildirim]], [[help-seeking|yardım arama]] [[scaffolding|iskeleleri]], doğrulanmış çalışma materyali ve idari son teslim tarihlerini hareketlendiren ulaşımdan oluşur; en zayıf kanıt ise genel bir asistanın öğrencilerin tek başına yapabildiklerini yükselttiği iddialarını ilgilendirir.
 
 ## Düşünülmesi Gereken Sorular
 
 - Bir eğitim-öğretim aracı ödev puanlarını iki buçuk puan yükseltiyor ama sınav hareketlenmiyorsa, ders ne satın almıştır?
 - Yedi öğrenciden altısı [[conversational-ai|sohbet robotunu]] hiç açmadığı bir derste notlar düştü. Yalnızca erişilebilirlik neyi değiştirdi?
 - 600 öğrencilik bir derste hangisi daha savunulabilirdir: yapay zekâ ile yazılmış teslimleri tespit etmek, yoksa teslimin ne içermesi gerektiğini değiştirmek?
-- Birinci sınıf dersi, öğrencilerin ortaöğretimde edindiği yapay zekâ alışkanlıkları hakkında ne varsayabilir?
-- Tasarım birimi bir öğrenci değil de 900 kişilik bir kohort olduğunda, hangi [[personalized-learning|kişiselleştirme]] iddiaları ayakta kalır?
+- Birinci sınıf dersi, öğrencilerin [[secondary-education|ortaöğretimde]] edindiği yapay zekâ alışkanlıkları hakkında ne varsayabilir?
+- Tasarım birimi bir [[learners|öğrenci]] değil de 900 kişilik bir kohort olduğunda, hangi [[personalized-learning|kişiselleştirme]] iddiaları ayakta kalır?
 
 ## Giriş
 
@@ -79,15 +81,15 @@ Genellikle önerilen mekanizma [[cognitive-offloading|bilişsel yükü dışarı
 
 Bu düzeydeki anketler öğrencilere ne kazandıklarını sorar ve yanıtları, ne yaptıklarını söyledikleri şeyle gevşek biçimde örtüşür. [[torres-peralta-perceived-learning-engagement-homework-2026|Torres-Peralta ve ark. (2026)]], Meksika’nın Sonora eyaletinde 765 üniversite öğrencisi dâhil 1.477 katılımcıya anket uygulamıştır. Katılım dizini, üç bildirilen davranışa — okuma, değiştirme ve kendi fikirlerini ekleme — dayanır ve tek bir 0–10 öz değerlendirmeyle havuzlanmış 0,052 korelasyonla neredeyse hiç hareketlenmez. Üniversite öğrencileri, lise öğrencilerinden daha fazla ChatGPT kullanmış ve öğrenmelerini yalnızca biraz daha yüksek değerlendirmişlerdir. Yazarlar sonucu, öğrenme hakkında bir hükümden çok [[assessment-validity|değerlendirme geçerliliği]] hakkında bir uyarı olarak okur, çünkü hiçbir sonuç ölçülmemiştir.
 
-Öngörücülerin de kendileri bildirildiği yerde, bir model bir mekanizmadan çok bir zihniyet çerçevesini tanımlar. [[kumar-chatgpt-academic-assignments-2025|Kumar ve ark. (2025)]], Karnataka’daki iki üniversiteden 304 öğrenci için bildirilen ödev performansına giden yolları modellemiştir. Dijital okuryazarlık β = 0,393’e, algılanan yararlılık β = 0,259’a ulaşırken; etik farkındalık performansı öngörmedi (β = −0,006, p = .924). Performans, okuryazarlık ve etik hepsi kendiliğinden değerlendirilmiştir; dolayısıyla en güçlü yol, dijital olarak okuryazar olduklarını değerlendiren öğrencilerin işlerini de daha yüksek değerlendirdiğini söyler. Etik boşluğu yararlı sonuç olarak kalır: yazarlar bunu etiğin notları değil davranışı biçimlendirdiğinin kanıtı olarak okur ve açıklamayı ve alıntıyı doğrudan değerlendirmeyi önerir.
+Öngörücülerin de kendileri bildirildiği yerde, bir model bir mekanizmadan çok bir zihniyet çerçevesini tanımlar. [[kumar-chatgpt-academic-assignments-2025|Kumar ve ark. (2025)]], Karnataka’daki iki üniversiteden 304 öğrenci için bildirilen ödev performansına giden yolları modellemiştir. Dijital okuryazarlık β = 0,393’e, [[technology-acceptance-model|algılanan yararlılık]] β = 0,259’a ulaşırken; [[ethics|etik]] farkındalık performansı öngörmedi (β = −0,006, p = .924). Performans, okuryazarlık ve etik hepsi kendiliğinden değerlendirilmiştir; dolayısıyla en güçlü yol, dijital olarak okuryazar olduklarını değerlendiren öğrencilerin işlerini de daha yüksek değerlendirdiğini söyler. Etik boşluğu yararlı sonuç olarak kalır: yazarlar bunu etiğin notları değil davranışı biçimlendirdiğinin kanıtı olarak okur ve açıklamayı ve alıntıyı doğrudan değerlendirmeyi önerir.
 
-Düzey karşılaştırması, lisans tarafını tek biçimli düşük yerine düzensiz görünür kılar. [[zaripova-genai-self-regulation-neuroai-competence-2026|Zaripova ve ark. (2026)]], Özbekistan’daki teknik bir üniversiteden 302 kişilik dengeli bir alt örneklemde 381 öğrenciyi karşılaştırmıştır. Lisans öğrencileri etik ölçeğinde ortalama 3,527 alırken, lisansüstü öğrenciler 4,627 aldı; etik ve akademik özerklik için d = 1,47 idi. Algılanan bilişsel yük düzeye göre farklılaşmadı (p = .296). Dağılımlar tasarım noktasını taşır: lisansüstü öğrencilerin etik ve öz düzenlemedeki standart sapmaları, lisans değerlerinin yaklaşık üçte biri iken; lisans öğrencileri ölçek minimumuna ulaşmıştır. Dolayısıyla birinci sınıf kohortu, çıktıyı eleştirel biçimde değerlendiren öğrencileri, bu eğilimin neredeyse hiçbirini bildiren öğrencilerin yanına koyar.
+Düzey karşılaştırması, lisans tarafını tek biçimli düşük yerine düzensiz görünür kılar. [[zaripova-genai-self-regulation-neuroai-competence-2026|Zaripova ve ark. (2026)]], Özbekistan’daki teknik bir üniversiteden 302 kişilik dengeli bir alt örneklemde 381 öğrenciyi karşılaştırmıştır. Lisans öğrencileri etik ölçeğinde ortalama 3,527 alırken, lisansüstü öğrenciler 4,627 aldı; etik ve akademik özerklik için d = 1,47 idi. Algılanan [[cognitive-load-theory|bilişsel yük]] düzeye göre farklılaşmadı (p = .296). Dağılımlar tasarım noktasını taşır: lisansüstü öğrencilerin etik ve [[self-regulated-learning|öz düzenleme]]deki standart sapmaları, lisans değerlerinin yaklaşık üçte biri iken; lisans öğrencileri ölçek minimumuna ulaşmıştır. Dolayısıyla birinci sınıf kohortu, çıktıyı eleştirel biçimde değerlendiren öğrencileri, bu eğilimin neredeyse hiçbirini bildiren öğrencilerin yanına koyar.
 
 Birlikte okunduğunda, anketler [[self-report-measures|öz bildirimin]] neyi kurabileceğini ve neyi kuramayacağını gösterir. Dağılımı ve öz kavramı — bir kohortun ne kadar yayıldığını, öğrencilerin kendilerini nasıl değerlendirdiğini — kurar; öğrenmeyi kurmaz. Yukarıdaki performans kanıtı ikisini ayıran şeydir: %57,5’e karşı %68,5 kalıcılık sınavından, sohbet robotu kaldırıldığında yok olan 0,54 SS kazanca kadar. Bu nedenle öz bildirilen kazanımlar ve öz bildirilen öngörücüler, zıt yönlerde aynı temkini gerektirir. Kendi değerlendirmesiyle ölçülen bir kazanç, bir yetkinlik ya da bir öz güven olabilir; aynı şekilde ölçülen bir öngörücü ise, bir aracın her ikisini de ürettiği için sonucu izliyor olabilir. Sınav, bir tasarımın bir öğrencinin yaptığı bir şeyi değiştirip değiştirmediğidir: gözden geçirilmiş bir taslak, doğrulanmış bir kaynak, açıklanmış bir kullanım.
 
 ## Yazma, geri bildirim ve dürüstlük
 
-Yazma, yapay zekâ kullanımının en görünür olduğu ve değerlendirme sözleşmesinin en zayıf olduğu alandır; çünkü akıcı bir teslim, arkasındaki sürecin hiçbir izini taşımaz.
+[[writing-education|Yazma]], yapay zekâ kullanımının en görünür olduğu ve değerlendirme sözleşmesinin en zayıf olduğu alandır; çünkü akıcı bir teslim, arkasındaki sürecin hiçbir izini taşımaz.
 
 - **[[ai-feedback-quality|Yapay zekâ geri bildirimi]], denemede öğretim elemanlarına eşit oldu ve ilişkide kaybetti.** 312 birinci sınıf yazar arasında, gözden geçirilmiş deneme kalitesi yapay zekâ geri bildirimiyle d = 0,60 ve öğretim elemanı geri bildirimiyle d = 0,59 yükseldi; önceden belirlenmiş bir pay sınırı içinde eşdeğerdi. [[motivation|İçsel motivasyon]] ise 4,90 karşı 5,16 idi ve bu d = 0,31’lik boşluk algılanan ilişkisellik tarafından aracılandı ([[liu-ai-generated-teacher-feedback-writing-motivation-rct-2026|Liu and Shi, 2026]]).
 
@@ -95,7 +97,7 @@ Yazma, yapay zekâ kullanımının en görünür olduğu ve değerlendirme sözl
 
 - **Tespit çıktısı, yargı değil triaj olarak işe yarar.** Argus, bir Purdue CS2 dersinin altı sunumunu puanladı: ortalama H-puanı 2020’de 1,1, 2026’da 11,9 idi; 584 öğrencinin %45,7’si elle incelemeden sonra işaretlendi. İşaretlenen öğrenciler gözetmenli sınavlarda ortalama %61,9 aldı, karşılaştırmada bu oran %73,5’ti; öğrenci başına personel incelemesi ortanca 1,5 dakikaydı ([[argus-academic-integrity-genai-2026|Racovan, 2026]]).
 
-- **Dedektör hatası, yargılamayı diskalifiye eder.** İngilizce ana dili olmayan yazarların 91 TOEFL denemesine uygulanan yedi dedektör, ortalama %61,22 yanlış pozitif oranı üretti ve %97’si en az bir dedektör tarafından işaretlendi ([[ragab-ai-integrity-verification-model-2026|Ragab, 2026]]). Ardından gelen şey, ilerleme noktalarında gözetimli yetkinlik değerlendirmesidir; yükü yazılımdan [[academic-integrity|akademik dürüstlük]] politikasına kaydırır.
+- **Dedektör hatası, yargılamayı diskalifiye eder.** İngilizce ana dili olmayan yazarların 91 TOEFL denemesine uygulanan yedi [[ai-detection|dedektör]], ortalama %61,22 yanlış pozitif oranı üretti ve %97’si en az bir dedektör tarafından işaretlendi ([[ragab-ai-integrity-verification-model-2026|Ragab, 2026]]). Ardından gelen şey, ilerleme noktalarında gözetimli yetkinlik değerlendirmesidir; yükü yazılımdan [[academic-integrity|akademik dürüstlük]] politikasına kaydırır.
 
 ## İlk sınıf: geçiş, danışmanlık ve destek
 

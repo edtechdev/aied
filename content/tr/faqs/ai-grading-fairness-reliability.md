@@ -1,7 +1,7 @@
 ---
 title: "Öğrenci Çalışmalarını YZ ile Adil ve Güvenilir Biçimde Notlandırabilir miyim?"
 created: "2026-10-30T16:00:00-04:00"
-updated: "2026-12-26T02:59:06-05:00"
+updated: "2026-12-26T02:59:36-05:00"
 type: faq
 connected_faqs: [redesign-assessment-ai-era, ai-feedback-at-scale, should-we-use-ai-detectors, checking-whether-educational-ai-works, ai-bias-fairness-education]
 connected_videos: [demystifying-ai-grading]
@@ -13,7 +13,7 @@ methods: [quantitative-research, mixed-methods-research]
 research_method: [experiment, case study]
 audience: [instructors, assessment designers, assessment professionals, administrators]
 level: [higher ed]
-source_updated: "2026-12-02T10:05:00-05:00"
+source_updated: "2026-12-22T08:30:00-05:00"
 connected_concepts: [ocr-handwriting-recognition]
 translation_of: faqs/ai-grading-fairness-reliability
 translation_note: "Bu İngilizce sayfanın bir ana dili konuşanı tarafından gözden geçirilmemiş otomatik çevirisidir."
@@ -71,9 +71,13 @@ Kendi notlarınız kusurlu bir referanstır. Eğitmenler birbirleriyle anlaşmaz
 
 Tutarlılık ile sağlam yargı birbirinden ayrılır. Bir model, ölçütlerinizi kötü uygularken yeniden çalıştırmada neredeyse aynı puanları döndürebilir, çünkü yinelenebilirlik istikrarı ölçer, geçerliliği değil. OpRaise kuyrukları örüntüyü gösteriyor: sistem, en çok önem taşıyan denemelerde istikrarlı ve yanlıştı.
 
+Yakın tarihli iki çalışma bu ayrımı somutlaştırır. Bir test-tekrar test tasarımında ChatGPT, 192 denemeyi analitik bir rubriğe göre puanlamış ve üç hafta sonra yeniden puanlamıştır. Kendi ağırlıklı ve sürekli puanları istikrarlıydı; en istikrarlı ölçütler görev başarımı ve örgütlenme, en az istikrarlı olanlar ise mekanik ve dilbilgisel doğruluktu. Deneyimli öğretim elemanlarıyla tam uzlaşma yalnızca hafiften orta düzeye kadar çıktı ve çoğunlukla bir bant içinde kaldı; model her ölçütte öğretim elemanlarından daha düşük puan verdi ([[alamir-consistent-algorithm-examining-intra-inter-2026|AlAmir (2026)]]). 192 sentetik denemeyle yapılan ikinci bir çalışma, toplam puanlarda tutarlı bir öncelik ya da yakınlık yanlılığı bulmadı; ancak birkaç sürümde daha uzun denemeler daha yüksek puan aldı ([[celik-lost-middle-examining-scoring-reliability-2026|Çelik (2026)]]). İstikrarlı bir puan yine de yanlı ya da kötü kalibre edilmiş bir puan olabilir ve bir yanlılığın makul görünen yokluğu diğerlerini temize çıkarmaz.
+
 ## Bir notla temas etmeden önce yöntemi doğrulayın
 
 Bunu, gerçekten aldığınız yanıtları kapsayan, önceden değerlendirilmiş ve uygun biçimde korunmuş teslimlerde çalışın: güçlü, zayıf, sınırda, eksik, alışılmadık yapıda ve doğru yanıtları tanıdık olmayan bir biçimde ifade edilmiş.
+
+**Çalışma taranmışsa, önce eksik yanıtları denetleyin.** Bir [[ocr-handwriting-recognition|el yazısı tanıma]] sistemi, bir dizi programlama sınavında [[chowdhury-rubric-grading-handwritten-programming-2026|yanıtların %13’ünü kaybetti ya da yanlış yere koydu]]. Örnek bir sınavın arkasına doğru bir yanıt yazın ve ona bir ok çizin. Puanlayıcı puanı veriyor mu? Bir öğrenci sıfır almadan önce kim denetler?
 
 **1. Ölçütleri belirtin ve kanıt isteyin.** Ödevi, değerlendirme ölçütünü, notlandırma kurallarını ve meşru alternatif yanıtların nasıl puan kazandığına dair örnekleri verin. Tanımlanabilir pasajlara bağlı, ölçüt düzeyinde kısa gerekçeler isteyin. Sonra bu gerekçeleri teslimin kendisine karşı kendiniz kontrol edin.
 

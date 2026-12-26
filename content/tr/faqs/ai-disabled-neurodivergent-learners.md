@@ -3,7 +3,7 @@ title: "Kursumda Engelli ve Nöroçeşitli Öğrenenleri YZ Nasıl Destekleyebil
 created: "2026-10-14T22:15:00-04:00"
 connected_faqs: [equity-ethics-pedagogical-safety-research, reducing-over-reliance, evidence-against-ai-detectors-education]
 weight: 65
-updated: "2026-12-26T02:59:06-05:00"
+updated: "2026-12-26T02:59:36-05:00"
 type: faq
 methods: [meta-analysis-systematic-review]
 ethics: [accessibility, assistive-technology, equity-in-ai-education, inclusive-learning, neurodiversity, universal-design-for-learning]
@@ -12,7 +12,7 @@ audience: [instructors, instructional designers]
 level: [higher ed, k 12, special education]
 connected_concepts: [ocr-handwriting-recognition]
 translation_of: faqs/ai-disabled-neurodivergent-learners
-source_updated: "2026-12-16T03:20:22-05:00"
+source_updated: "2026-12-22T09:00:00-05:00"
 translation_note: "Bu İngilizce sayfanın bir ana dili konuşanı tarafından gözden geçirilmemiş otomatik çevirisidir."
 contributors: [editor]
 ai_assist:
@@ -38,7 +38,7 @@ ai_assist:
 
 Uyarlama mektubu bir öğrenciyi, bir dersi ve hiç duymadığınız bir aracı adlandırıyor. Ya da bir öğrenci, süreli bir sınavda konuşma-metin yazılımını kullanmaya devam edip edemeyeceğini makul bir dille soruyor ve dersinizin YZ kuralı hiçbir türde YZ kullanılamayacağını söylüyor. Ya da erişilebilirlik ofisi cuma gününe kadar bir okuma aracının lisanslanıp lisanslanmayacağına dair yanıt istiyor ve satıcının kanıtı başka bir kampüsten alınmış bir referans mektubu.
 
-Üçünün de altından kalkan yanıt şu: görevin yarattığı engelden başlayın, gerçekten ölçülmüş araçları kullanın ve benimsediğiniz her şeyi öğretin. İki kural herhangi bir ürün seçiminden daha önemli. YZ politikanızda konuşma-metin dönüştürmeyi ve OCR'ı başlı başına uyarlamalar olarak adlandırın ve öğrencilerden çıkarmalarını istemek yerine ödeve yapıyı verin. Kanıtlara dürüstçe bakın: en güçlü sayı, çoğunlukla üretici YZ döneminden önceki YZ'yi kullanan PK-12 özel eğitim ortamlarından geliyor ve yükseköğretim literatürü, neyin denendiğinin bir haritası.
+Üçünün de altından kalkan yanıt şu: görevin yarattığı engelden başlayın, gerçekten ölçülmüş araçları kullanın ve benimsediğiniz her şeyi öğretin. İki kural herhangi bir ürün seçiminden daha önemli. YZ politikanızda konuşma-metin dönüştürmeyi ve [[ocr-handwriting-recognition|OCR'ı]] başlı başına uyarlamalar olarak adlandırın ve öğrencilerden çıkarmalarını istemek yerine ödeve yapıyı verin. Kanıtlara dürüstçe bakın: en güçlü sayı, çoğunlukla üretici YZ döneminden önceki YZ'yi kullanan PK-12 özel eğitim ortamlarından geliyor ve yükseköğretim literatürü, neyin denendiğinin bir haritası.
 
 ## Kısa özet
 
@@ -106,7 +106,7 @@ Kanıtın size veremeyeceği şey bir eğitim protokolü. Eğitimcilerin veya ai
 
 "YZ yok" diye yazılmış bir kural, bu nedenle öğrencinin okunaklı iş üretmesinin birincil aracını elinden alabilir. Bu yer değiştirmenin ölçeğini henüz kimse ölçmedi; bu da sayıyı beklemek yerine açık olmak için bir nedendir. Politikada taslak yasaklarının yanı sıra konuşma-metin dönüştürmeyi ve OCR'ı uyarlama olarak adlandırın; böylece iki soru ayrı ayrı karara bağlanır. Bunun kurum için yarattığı risk [[legal-issues-and-risks|yasal sorunlar ve riskler]] sayfasına aittir.
 
-Bu, çoğu belgede tek satırlık bir düzeltmedir ve politikadaki en ağır satırdır.
+Kuralı gerçek ödev üzerinde deneyin. Bir öğrenci el yazısı bir paragrafı metne dönüştürüp dinleyebilir, yanlış okunan bir sözcüğü düzeltebilir ve yeniden yazma kapalıyken teslim edebilir mi? Yazılım bu işlevleri bir arada sunuyorsa, özgün hâli teslim etmek için erişilebilir bir yol sunun.
 
 ## Ödevin varsaydığı yerde yapıyı verin
 

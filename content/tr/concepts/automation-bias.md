@@ -1,7 +1,7 @@
 ---
 title: Otomasyon Önyargısı
 created: "2026-11-04T19:42:56-05:00"
-updated: "2026-12-12T17:13:40-05:00"
+updated: "2026-12-26T02:59:36-05:00"
 type: concept
 foundations: [cognitive-offloading, human-ai-collaboration, ai-literacy]
 pedagogy: [metacognition]
@@ -10,7 +10,7 @@ audience: [instructors, learners, administrators, software developers]
 confidence: high
 connected_faqs: [reducing-over-reliance, verify-ai-output]
 translation_of: concepts/automation-bias
-source_updated: "2026-12-11T13:05:00-05:00"
+source_updated: "2026-12-22T09:10:35-05:00"
 translation_note: "Bu İngilizce sayfanın bir ana dili konuşanı tarafından gözden geçirilmemiş otomatik çevirisidir."
 contributors: [editor]
 ai_assist:
@@ -31,6 +31,8 @@ connected_articles: [shi-human-ai-complementarity-safety-2026, hoppe-teachers-di
 ---
 
 *Bu İngilizce sayfanın bir ana dili konuşanı tarafından gözden geçirilmemiş otomatik çevirisidir.*
+
+> **Otomasyon Önyargısı** — insanların otomatik bir öneriye kendi yargılarından daha çok güvenip onu mevcut kanıtlara karşı denetlemekte başarısız olduğu bir örüntü. Otomatik kararların insan tarafını ilgilendirir; özellikle birinin sonucu gözden geçirmesi beklenen durumlarda.
 
 > **Sentez:** Otomasyon önyargısı, sistem doğru olsa bile YZ destekli bir kararı yanlış yapan insan başarısızlığıdır. İnsanlar, kendileri aynı sonuca varmış olsalardı sorgulayacakları otomatik bir öneriyi kabul eder ve onunla çelişecek kanıtı aramayı bırakırlar. Eğitimde belirleyici yargılar hâlihazırda birkaç noktada otomatikleşmiştir — puanlar, hazırbulunuşluk işaretleri, gözetim kararları, zemin gerçeği etiketleri, ipuçları — dolayısıyla önyargı, çıktıyı onaylayan kişiye yapışır. Bu, bir kişilik özelliğinden çok bir iş akışı özelliğidir: doğrulamanın isteğe bağlı olduğu, çıktının akıcı olduğu ve denetleyicinin kuşku duymanın bedelini ödediği yerlerde ortaya çıkar.
 
@@ -59,6 +61,7 @@ Literatür iki hatayı ayırır. **İhmal**, otomatik sistemin harekete geçmesi
 - [[trust-calibration|Güven kalibrasyonu]], bir kişinin sisteme yaslanmasının sistemin gerçek güvenilirliğine göre durumudur. Otomasyon önyargısı, yanlış kalibrasyonun yol açtığı özel hatadır ve ikisi farklı biçimlerde ölçülür.
 - [[cognitive-offloading|Bilişsel yükü dışarı aktarma]], zihinsel işi bir araca devretmektir. Dışarı aktarma sağlam olabilir; otomasyon önyargısı, devretmenin gözden geçirmeden kaçtığında ne olduğudur.
 - Model tarafındaki önyargı sistemin bir özelliğidir. Otomasyon önyargısı etkileşimin bir özelliğidir ve model tamamen doğru olsa bile geçerliliğini korur.
+- **Çerçeve ikamesi** herhangi bir öneri yokken gerçekleşir: bir modelin yorumu öğrenenin ilk problem çerçevesi hâline gelir. Tıp öğrencileri kendi akıl yürütmeleri yerine bir LLM ayırıcı tanısını benimseyip sonra bunu anlayışlarının ötesinde güvenle sunduklarını anlatmıştır ([[mason-framing-substitution-proxy-confidence-medical-2026|Mason ve ark., 2026]]).
 
 Bunu canlı kılan uyumsuzluk, otomasyon önyargısının makinede hiçbir hata gerektirmemesidir. [[geoscience-field-learning-genai-2026|Üretici YZ’nin jeobilim incelemesi]] saha öğreniminde üç mekanizmayı sabitleme, doğrulama önyargısı ve otomasyon önyargısı üzerine kurar — dikkatin önceden yapılandırılması, yorumlayıcı sabitleme ve otorite aktarımı — ve hiçbirinin çıktının yanlış olmasını gerektirmediğini açıkça belirtir.
 
@@ -100,11 +103,11 @@ Kavram araştırma hattına açıklama yoluyla ulaşır. [[ground-truth-reliabil
 
 Öğrenciler için mekanizma, düşünmenin kime atfedildiğiyle ilgilidir. [[polished-artifacts-fragile-engagement-2026|Cilalı ürünlerin CSCL analizi (2026)]] sosyal-bilişsel kolunu otomasyon önyargısına dayandırır — YZ’ye durumun haklı gösterdiğinden daha büyük epistemik yetkinlik atfetmek — ve bunu cilalı dış ürünlerin bir kapanmaya yol açtığı ikinci bir kolla eşler. [[page-cognitive-partnership-cycle-human-ai-2026|Bilişsel ortaklık döngüsü (2026)]] otomasyon önyargısını, yinelemenin düşünmenin yerini almasına izin veren dört başarısızlık biçimi arasında sayar; yanında [[cognitive-offloading|dışarı aktarma]], anlama yanılsaması ve özyinelemeli hata büyütmesi vardır. [[eight-mode-ai-engagement-typology-2026|Etkileşim tipolojisi (2026)]] bunu sekiz biçimden biri olarak ele alır: modele literatürün ne dediğini sormak, karakteristik riski yanıtı kabul etmek olan bir Kâhin hamlesidir.
 
-İki makale dengeleyicinin bir kural değil bir eğilim olduğunu savunur. [[assessing-student-drive-framework-2025|Drive çerçevesi (2025)]], otomasyon önyargısına ve dışarı aktarmanın ardından gelen [[deskilling|beceri körelmesine]] karşı bilişsel bir güvence olarak etkin [[agency|insan failliğini]] önerir. [[sun-llm-nursing-education-professional-identity-2026|Hemşirelik incelemesi (2026)]], 47 ülkeden 489 çalışmayı Benner’ın beceri edinimi, bilişsel yük kuramı, otomasyon önyargısı ve Wenger’ın kimlik oluşumu üzerinden okuyarak, aynı aracın yetkinliğe dışsal işi mi yoksa yetkinliğin kurucu işini mi yerinden ettiğine bağlı olarak yardım ettiği ya da zarar verdiği sonucuna varır.
+İki makale dengeleyicinin bir kural değil bir eğilim olduğunu savunur. [[assessing-student-drive-framework-2025|Drive çerçevesi (2025)]], otomasyon önyargısına ve dışarı aktarmanın ardından gelen [[deskilling|beceri körelmesine]] karşı bilişsel bir güvence olarak etkin [[agency|insan failliğini]] önerir. [[sun-llm-nursing-education-professional-identity-2026|Hemşirelik incelemesi (2026)]], 47 ülkeden 489 çalışmayı Benner’ın beceri edinimi, [[cognitive-load-theory|bilişsel yük kuramı]], otomasyon önyargısı ve Wenger’ın kimlik oluşumu üzerinden okuyarak, aynı aracın yetkinliğe dışsal işi mi yoksa yetkinliğin kurucu işini mi yerinden ettiğine bağlı olarak yardım ettiği ya da zarar verdiği sonucuna varır.
 
 ### Önyargının ölçülmek yerine risk olarak anıldığı durumlar
 
-Literatürün büyük bir bölümü otomasyon önyargısını test etmeden bir tehdit modelinde sıralar ve bu ayrım kavramın ne kadar ağırlık taşıyabileceği açısından önemlidir. [[ahmadfard-interactive-oer-review-2026|Etkileşimli OER incelemesi (2026)]] bunu, öğrenen ve öğretmen failliğini aşındıran yinelenen riskler arasında sayar; ölçmez, listeler. [[alshahrani-health-sciences-ai-use-2026|Sağlık bilimleri anketi (2026)]], 310 öğrencinin [[ethics|etik]] kaygılarını otomasyon önyargısını açıkça kapsayan bir [[professional-training|mesleki eğitim]] gerekçesi olarak okur. [[ai-literacy-legal-translation-2026|Hukuk çevirisi çalışması (2026)]], sonradan düzenleme ve doğrulamanın notlandırılan beceriler olarak öğretilmesini ister ve yanlış çevirilerin kolayca gözden kaçmasına yol açan otomasyon önyargısı ile kalite yanılsaması baskılarını adlandırır. [[morales-cevallos-ai-forensic-science-education-2026|Adli bilimler incelemesi (2026)]] otomasyon önyargısını kapsadığı çalışmalarda belgelenmiş bulur ve bildirilen başarısızlıklardan kurulu vaka temelli alıştırmalar önerir. [[rana-genai-design-thinking-2025|Tasarım odaklı düşünme çalışması (2025)]] bunu bir tasarım gereğine dönüştürür: insan yargısını merkezde tutan, hem dışarı aktarmaya hem otomasyon önyargısına karşı koyan [[scaffolding|iskeleler]].
+Literatürün büyük bir bölümü otomasyon önyargısını test etmeden bir tehdit modelinde sıralar ve bu ayrım kavramın ne kadar ağırlık taşıyabileceği açısından önemlidir. [[ahmadfard-interactive-oer-review-2026|Etkileşimli OER incelemesi (2026)]] bunu, [[learners|öğrenen]] ve öğretmen failliğini aşındıran yinelenen riskler arasında sayar; ölçmez, listeler. [[alshahrani-health-sciences-ai-use-2026|Sağlık bilimleri anketi (2026)]], 310 öğrencinin [[ethics|etik]] kaygılarını otomasyon önyargısını açıkça kapsayan bir [[professional-training|mesleki eğitim]] gerekçesi olarak okur. [[ai-literacy-legal-translation-2026|Hukuk çevirisi çalışması (2026)]], sonradan düzenleme ve doğrulamanın notlandırılan beceriler olarak öğretilmesini ister ve yanlış çevirilerin kolayca gözden kaçmasına yol açan otomasyon önyargısı ile kalite yanılsaması baskılarını adlandırır. [[morales-cevallos-ai-forensic-science-education-2026|Adli bilimler incelemesi (2026)]] otomasyon önyargısını kapsadığı çalışmalarda belgelenmiş bulur ve bildirilen başarısızlıklardan kurulu vaka temelli alıştırmalar önerir. [[rana-genai-design-thinking-2025|Tasarım odaklı düşünme çalışması (2025)]] bunu bir tasarım gereğine dönüştürür: insan yargısını merkezde tutan, hem dışarı aktarmaya hem otomasyon önyargısına karşı koyan [[scaffolding|iskeleler]].
 
 Farklı bir önyargı kullanıcıda değil, çıktıdadır. Ekvador’un Esmeraldas bölgesinde 90 eğitimci ve topluluk aktörü, görüntü araçlarının Afro-Ekvadorlu katılımcıların ten rengini, saç dokusunu ve yüz özelliklerini değiştirdiğini anlattı; biri bunu “dijital olsa bile bir ırkçılık biçimi” olarak nitelendirdi — hiçbir doğruluk ölçütünün kayda geçirmediği temsil zararı ([[medranda-morales-ethnoeducation-ai-literacy-ecuador-2026|Medranda Morales ve García Iturralde, 2026]]).
 
@@ -135,5 +138,5 @@ Bir diş hekimliği eğitimi deneyi, aynı önerilerde yalnızca kaynak etiketin
 - **“Yalnızca YZ yanlış olduğunda önemlidir.”** En temiz biçimde YZ doğruyken ve insan denetlemeyi bıraktığında işler; saha çalışmasındaki mekanizmalar yanlış bir çıktı gerektirmez.
 - **“Düşük güven ya da yüksek güvenle aynı şeydir.”** Kalibrasyon bir durumdur; otomasyon önyargısı yanlış kalibre edilmiş bir iş akışının izin verdiği hatadır. Az güven kendi başarısızlığını üretir — iyi önerileri reddetmek.
 - **“Döngüdeki bir insan bunu düzeltir.”** Döngü ancak müdahale fırsatı kadar iyidir ve puanlama çalışmaları sabitlemeyi ölçmemiştir.
-- **“Bu bir öğrenci sorunudur.”** Literatürün betimlediği her tasarımda onay verenler öğretmenler, puanlayıcılar, açıklayıcılar ve yöneticilerdir.
+- **“Bu bir öğrenci sorunudur.”** Literatürün betimlediği her tasarımda onay verenler öğretmenler, puanlayıcılar, açıklayıcılar ve [[administrator|yöneticilerdir]].
 - **“Daha iyi eğitimin ortadan kaldırdığı bir karakter kusurudur.”** Eğitim yardımcı olur, ama aynı kişi doğrulamanın ucuz olup olmamasına, çıktının akıcı olup olmamasına ve aynı fikirde olmamanın bir bedeli bulunup bulunmamasına göre farklı davranır.

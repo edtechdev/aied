@@ -1,7 +1,7 @@
 ---
 title: YZ Yanlış Kullanımı ve Öğrenmeye Zarar
 created: "2026-10-14T21:30:00-04:00"
-updated: "2026-12-10T23:50:04-05:00"
+updated: "2026-12-26T02:59:36-05:00"
 connected_faqs: [does-ai-help-students-learn, how-ai-impacts-students, asynchronous-online-courses-ai]
 type: concept
 foundations: [cognitive-offloading]
@@ -10,7 +10,7 @@ technology: [generative-ai]
 assessment: [assessment, academic-integrity]
 confidence: high
 translation_of: concepts/ai-misuse-learning-harm
-source_updated: "2026-12-04T10:35:49-05:00"
+source_updated: "2026-12-15T07:57:47-05:00"
 translation_note: "Bu İngilizce sayfanın bir ana dili konuşanı tarafından gözden geçirilmemiş otomatik çevirisidir."
 contributors: [editor]
 ai_assist:
@@ -35,13 +35,13 @@ connected_articles: [gillette-partnership-ethics-genai-higher-education-2026, rh
 - Bir öğrenci anda daha iyi performans gösterebilirken zamanla daha az öğrenebilir — YZ, desteklenen performansı yükseltirken sonraki, desteksiz başarıyı düşürebilir. Aracın ortadan kalktığı anda buharlaşan bir şeyi ne zaman “öğrenmiş” hissettiniz?
 - Merkezi bulgu bir performans–öğrenme uçurumudur: korumasız bir [[intelligent-tutoring|YZ öğretmeni]] kullanan öğrenciler alıştırmalarda %48 daha yüksek puan aldı, kitapsız sınavlarda ise %17 daha düşük. YZ yardımıyla kazanılmış güçlü bir notu nasıl yorumlardınız?
 - Yanlış kullanım, YZ’yi bir tamamlayıcı olarak kullanmak yerine, kalıcı anlayışı inşa eden taslak, hatırlama veya analiz işini devretmek — yani ikame etmek — ile ilgilidir. YZ’nin size öğrenmesine yardım etmesi ile YZ’nin sizin için öğrenmesi arasına çizgiyi nerede çekerdiniz?
-- Zarar gören gruptaki öğrenciler daha az öğrendiklerini fark etmedi. Öğrenenler zarar gördüklerini anlayamıyorsa, öğretmen öğrenci beyanlarına güvenmek yerine neyi izlemelidir?
+- Zarar gören gruptaki öğrenciler kendi öğrenmelerinin gerilediğini fark etmedi. [[learners|Öğrenenler]] zarar gördüklerini anlayamıyorsa, öğretmen öğrenci beyanlarına güvenmek yerine neyi izlemelidir?
 - Zarar, değerlendirme türüne göre seçicidir: gözetimli, kitapsız ölçütlerde ortaya çıkar; ancak ders çalışmaları YZ destekli çalışmayı bağımsız çalışmadan ayırt edemediğinde gizli kalabilir. Öğrencilerin gerçekten öğrenip öğrenmediğini ortaya çıkaracak nasıl bir değerlendirme gerekir?
 - “İpucu ver, cevap verme” ilkesiyle korumalı YZ zararı ortadan kaldırırken faydayı korudu. YZ desteğini öğrenmeye destek olan, ama koltuk değneğine dönüşmeyen bir hale getirmek neyi gerektirirdi?
 
 ## Giriş
 
-YZ yanlış kullanımı, YZ kullanımından farklıdır. Kullanım, YZ’yi öğrenmenin bir tamamlayıcısı olarak kullanmayı — öğrenenin bilişsel işinin döngüde kaldığı [[feedback|geri bildirim]], beyin fırtınası veya revizyon yardımı — tanımlar. Yanlış kullanım ise ikameyi tanımlar: kalıcı anlayışı inşa eden zihinsel süreçlerin (taslak hazırlama, hatırlama, analiz, revizyon) YZ’ye devredilmesi. Belgelenen zarar, yanlış kullanımın yardım etmemesi değil; yanlış kullanımın sonraki, desteksiz başarıyı etkin biçimde düşürmesidir.
+YZ yanlış kullanımı, YZ kullanımından farklıdır. Kullanım, YZ’yi öğrenmenin bir tamamlayıcısı olarak kullanmayı — öğrenenin bilişsel işinin döngüde kaldığı [[feedback|geri bildirim]], beyin fırtınası veya revizyon yardımı — tanımlar. Yanlış kullanım ise ikameyi tanımlar: kalıcı anlayışı inşa eden zihinsel süreçlerin (taslak hazırlama, hatırlama, analiz, revizyon) YZ’ye devredilmesi. Belgelenen zarar, yanlış kullanımın yardım etmemesi değil; yanlış kullanımın sonraki, desteksiz [[learning-gains|başarıyı]] etkin biçimde düşürmesidir.
 
 Öngörülen zararın kendisi de belgelenmiştir: İsveç anket ve odak grubu verilerinde [[gillette-partnership-ethics-genai-higher-education-2026|Gillette ve ark. (2026)]], katılımcıların %51’inin (n = 106) genAI kullanımının bireysel gelişimi engelleyebileceğinden kaygı duyduğunu ve kural ihlali yerine [[critical-thinking|eleştirel düşünme]], [[creativity|yaratıcılık]] ve özerklik kayıplarını adlandırdığını bulmuştur.
 
@@ -53,14 +53,14 @@ YZ yanlış kullanımı, YZ kullanımından farklıdır. Kullanım, YZ’yi öğ
 
 - **[[cognitive-surrender|bilişsel teslimiyet]]** — araştırmacıların, öğrencilerin düşünmeyi YZ’ye pasif ve düşünülmemiş bir bağımlılık olarak devretmesi için kullandığı terim; kasten, stratejik biçimdeki [[cognitive-offloading|bilişsel yükü dışarı aktarma]]’in aksine. Kalıcı bilgide ölçülebilir bir nüfus düzeyinde düşüş üretir.
 - **Koltuk değneği olarak cevap kopyalama** — yanlış kullanım, YZ hatalarının öğrencileri yanıltmasından çok, öğrencilerin öğrenmek yerine cevap kopyalamasından kaynaklanır. [[student-engagement|Etkileşim]] analizi öğrencilerin çoğunlukla “cevabı istediğini” gösterdiğinde, öğrenmeye zarar gelir.
-- **Motivasyon erozyonu** — çabasız bir YZ kısayolunun algılanan varlığı, özerk motivasyonu ve ısrarı azaltır; buna [[self-determination-theory|özbelirlenim kuramı]] dayanak olur. Derin öğrenmeyi üreten şey ısrar olduğundan, erozyonu doğrudan zararı derinleştirir.
+- **Motivasyon erozyonu** — çabasız bir YZ kısayolunun algılanan varlığı, özerk [[motivation|motivasyonu]] ve ısrarı azaltır; buna [[self-determination-theory|özbelirlenim kuramı]] dayanak olur. Derin öğrenmeyi üreten şey ısrar olduğundan, erozyonu doğrudan zararı derinleştirir.
 - **Öğrenmenin yer değiştirmesi** — bilgiyi pekiştiren zahmetli süreçlerin (ayrıntılandırma, hatırlama, kendi kendine açıklama) YZ çıktısıyla ikamesi; bu, [[cognitive-offloading|Aşırı Bağımlılık]] ile tutarlıdır.
 - **Niyet olarak okunan kafa karışıklığı.** Öğretmenler bir ödevde YZ’nin amaçlanan rolünü adlandırmadığında, öğrenciler bunu en kolay olanla tanımlar ve öğretmenler ortaya çıkan uyumsuzluğu, hiç belirtilmemiş bir sınır olarak değil kopya çekmek olarak okur ([[this-is-how-we-ai-teaching-guide-2026|Hanshaw ve ark., 2026]]).
 
 ## Kanıt temeli
 
 - **Nedensel alan RCT’si (≈1.000 lise matematiği öğrencisi):** korumasız bir ChatGPT tarzı öğretmen, desteklenen alıştırma performansını **+%48** artırdı, ancak desteksiz, [[summative-assessment|kitapsız sınav]] puanlarını **−%17** düşürdü — YZ erişimi hiç olmayan öğrenciler, erişimi olanları geride bıraktı. Koruma mekanizmalı (“ipucu ver, cevap verme”) bir öğretmen zararı ortadan kaldırdı. Dikkat çekici olan, zarar gören koldaki öğrencilerin daha az öğrendiklerini fark etmemesiydi.
-- **Nüfus ölçeğinde davranışsal veriler (3,2 milyon ALEKS etkileşimi):** ChatGPT’in çıkışından sonra, YZ’ye açık sorunlarda çalışma süresi üniversite öğrencileri için kümülatif olarak **−%26,9** düştü (lise −%31,3) ve gözetimli kalıcılık maddelerinde doğru yanıt olasılığında **%25’lik bir düşüş** görüldü. Etki, gözetim altında tamamen kayboldu; bu, etkinin platform dışı YZ kullanımına bağlı olduğunu gösterdi.
+- **Nüfus ölçeğinde davranışsal veriler (3,2 milyon ALEKS etkileşimi):** ChatGPT’in çıkışından sonra, YZ’ye açık sorunlarda çalışma süresi [[higher-ed|üniversite öğrencileri]] için kümülatif olarak **−%26,9** düştü ([[secondary-education|lise]] −%31,3) ve gözetimli kalıcılık maddelerinde doğru yanıt olasılığında **%25’lik bir düşüş** görüldü. Etki, gözetim altında tamamen kayboldu; bu, etkinin platform dışı YZ kullanımına bağlı olduğunu gösterdi.
 - **Geniş kapsamlı bir sıfır sonucu:** yaz boyunca ChatGPT kullanımındaki mevsimsel düşüşten yararlanılan bir analiz, **lise standartlaştırılmış test ortalamalarında net bir değişiklik olmadığını** gösterdi — büyük olasılıkla yanlış kullanımın zararı, toplamda üretken YZ kullanımıyla dengelenmektedir. Bu, kalıcı öğrenmeye olan nedensel zararla çelişmez; toplam test puanlarından aşırı genelleme yapmamayı bir uyarı olarak gösterir.
 
 ## Bağımlılığın tükenmişliğe giden bir yol olması
@@ -108,6 +108,6 @@ Sistemi atlatma literatürüne (ipucu suiistimali, sistematik tahmin) diyalog ç
 
 **“Risk, bir öğrencinin ne kadar YZ kullandığıdır.”** Risk, YZ’nin neyin yerine konduğudur. Burada yanlış kullanım, kalıcı anlayışı inşa eden taslak hazırlama, hatırlama veya analiz işinin devredilmesi anlamına gelir: tamamlama değil ikame; ve bir öğrenci bir görevde yoğun biçimde ikame ederken bir sonrakinde üretken biçimde tamamlayabilir. Yanlış değişken kullanım hacmidir; doğru olan bilişsel iş bölümüdür.
 
-**“Alıştırma performansı iyileşiyorsa araç çalışıyor demektir.”** Yaklaşık 1.000 lise matematik öğrencisiyle yürütülen nedensel alan RCT’sinde korumasız bir ChatGPT tarzı öğretmen, desteklenen alıştırma performansını **+%48** artırırken desteksiz [[summative-assessment|kitapsız sınav]] puanlarını **%17** düşürmüştür. Yönler terstir; dolayısıyla alıştırma sayısını çıktı olarak okuyan her değerlendirme, tam olarak tespit etmesi gereken zararı belgelendirecektir.
+**“Alıştırma performansı iyileşiyorsa araç çalışıyor demektir.”** Yaklaşık 1.000 lise [[math-education|matematik]] öğrencisiyle yürütülen nedensel alan RCT’sinde korumasız bir ChatGPT tarzı öğretmen, desteklenen alıştırma performansını **+%48** artırırken desteksiz [[summative-assessment|kitapsız sınav]] puanlarını **%17** düşürmüştür. Yönler terstir; dolayısıyla alıştırma sayısını çıktı olarak okuyan her değerlendirme, tam olarak tespit etmesi gereken zararı belgelendirecektir.
 
 **“YZ kullanan öğrenenler esas olarak yakalanmaktan kaygılanır.”** Belirttikleri kaygılar gelişimseldir. Bir çalışmada **katılımcıların %51’i (n = 106)** GenAI kullanımının bireysel gelişimi engelleyebileceğinden kaygı duymuş ve kural ihlali yerine [[critical-thinking|eleştirel düşünme]], yaratıcılık ve özerklik kayıplarını adlandırmıştır. Kurumsal söyleme egemen olan [[academic-integrity|bütünlük]] çerçevesi, öğrencilerin kendilerinin başvurduğu çerçeve değildir.

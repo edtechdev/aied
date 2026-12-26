@@ -1,7 +1,7 @@
 ---
 title: "İngilizce Eğitimi (EAP / EFL / ESL)"
 created: "2026-10-14T22:20:00-04:00"
-updated: "2026-11-21T17:00:00-05:00"
+updated: "2026-12-26T02:59:36-05:00"
 type: concept
 technology: [generative-ai]
 assessment: [ai-feedback-quality, automated-assessment, academic-integrity]
@@ -10,7 +10,7 @@ discipline: [english education, language learning, writing education]
 level: [higher ed, k 12]
 confidence: high
 translation_of: concepts/english-education
-source_updated: "2026-11-14T08:32:58-05:00"
+source_updated: "2026-12-17T08:05:15-05:00"
 translation_note: "Bu İngilizce sayfanın bir ana dili konuşanı tarafından gözden geçirilmemiş otomatik çevirisidir."
 contributors: [editor]
 ai_assist:
@@ -34,7 +34,7 @@ connected_articles: [alharbi-ethical-genai-eap-2026, feedback-literacy-scripts-e
 
 ## Dikkate Alınması Gereken Sorular
 
-- İngilizce, büyük dil modellerinin en iyi başa çıktığı dildir. Bu, İngilizce öğrenenlere akademik yazma için güçlü iskeleleme sağlar — ancak [[multilingual-learning|multilingual]] ve Dünya İngilizcesi (World Englishes) yazarlarını dışlayan standart akademik İngilizceye yönelik bir yanlılığı sessizce kökleştiremez mi? Hangi sonucun baskın çıktığını düşünüyorsunuz?
+- İngilizce, büyük dil modellerinin en iyi başa çıktığı dildir. Bu, İngilizce [[learners|öğrenenlere]] akademik yazma için güçlü iskeleleme sağlar — ancak [[multilingual-learning|multilingual]] ve Dünya İngilizcesi (World Englishes) yazarlarını dışlayan standart akademik İngilizceye yönelik bir yanlılığı sessizce kökleştiremez mi? Hangi sonucun baskın çıktığını düşünüyorsunuz?
 - Akademik Amaçlı İngilizce (EAP), türe dayalı akademik yazma, düzeltici geri bildirim ve akademik yazı dilini merkeze alır — genel dil öğreniminden veya genel yazma öğretiminden farklı olarak. Akademik İngilizcenin özgün yazı dili, YZ araçlarının yapması gerekeni, genel yazma desteğine kıyasla neden değiştirebilir?
 - İngilizcenizi düzenleyen YZ, ustalaşmaya çalıştığınız tam o “standart akademik İngilizce”de en güçlüyse, bu ne zaman yardımcı olur ve ne zaman kendi sesinizi veya lehçenizi yoklar? Aradaki farkı nasıl anlardınız?
 - Otomatik geri bildirim ve YZ özel ders araçları, İngilizce yazma ve konuşma öğretiminde giderek yaygınlaşmaktadır. YZ geri bildirimi, iletişimsel yeterlilik, yazı dili ve hedef kitle hakkında bir insan öğretmenin veya akranın yakalayacağı neyi kaçırabilir?
@@ -68,7 +68,7 @@ Bu kavram, **İngilizce eğitimindeki** YZ [[research-methods-aied|research]] d�
 
 ## İngilizce eğitimi yazma eğitiminden nasıl farklıdır
 
-[[writing-education|Yazma]], tüm diller ve disiplinler boyunca kompozisyondan akademik dürüstlüğe kadar uzanan genel bir bilişsel ve retorik beceri olarak yazmayla ilgilenir. İngilizce eğitimi özellikle **İngilizceye** ve EAP içinde **akademik yazı diline** odaklanır:
+[[writing-education|Yazma]], tüm diller ve disiplinler boyunca [[composition|kompozisyondan]] akademik dürüstlüğe kadar uzanan genel bir bilişsel ve retorik beceri olarak yazmayla ilgilenir. İngilizce eğitimi özellikle **İngilizceye** ve EAP içinde **akademik yazı diline** odaklanır:
 
 | Boyut | [[writing-education|yazma]] | **İngilizce eğitimi** |
 |-----------|----------------------|-----------------------------------|
@@ -86,19 +86,23 @@ Birçok yazma eğitimi makalesi İngilizce öncelikli olsa da (örneğin [[marke
 - **L2 İngilizce yazma/değerlendirme:** [[self-referential-l2-writing-llm-assessment|self-referential L2 writing assessment]], [[ai-interlocutor-l2-spoken-dialogue|L2 spoken-dialogue interlocutors]].
 - **Dilsel eşitlik / Dünya İngilizcesi:** [[genai-linguistic-diversity-academic-writing|GenAI and linguistic diversity in academic writing]], [[governing-unseen-ai-literacy-language-teachers-2026|AI literacy among language teachers]], [[structural-silence-underrepresented-language-ai-2026|underrepresented languages in AI infrastructure]].
 
+**Yetişkin ESL geri bildirimi YZ'ye özel olmak yerine melez olabilir.** Altı topluluk kolejli ESL sınıfında Minnillo (2026), akran yanıtı, YZ yazma geri bildirimi ve yapılandırılmış yansımayı eşleştiren bir döngünün, YZ geri bildirimine yönelik takdiri olağan öğretime kıyasla artırdığını, öz bildirimli YZ bilgisinin ise değişmediğini buldu ([[minnillo-pairr-adult-esl-self-regulation-2026|Minnillo (2026)]]). Akran yanıtı döngüde kaldı ve öğrenciler YZ yorumlarını sıklıkla akran geri bildiriminde algıladıkları boşlukları doldurmak için kullandı.
+
 ## Neden önemli
 
 YZ'nin İngilizce üstünlüğü bu akımın belirleyici bir özelliğidir. Modeller İngilizcede ve özellikle standart akademik İngilizcede en güçlü olduğundan, İngilizce eğitimi hem orantısız biçimde yararlanır (güçlü EAP iskelelemeleri) hem de kendine özgü riskler taşır (tek dilci yanlılık, Dünya İngilizcesi ve çok dilli yazarlara karşı ayrımcılık). Buradaki araştırmalar [[equity-in-ai-education|equity]], [[bias-mitigation|bias mitigation]], [[automated-assessment|automated assessment]], [[ai-feedback-quality|AI feedback quality]] ve [[academic-integrity|academic integrity]] ile bağlantılıdır.
 
 Scopus tabanlı 54 EFL çalışması sentezi, alanın en sık bildirilen [[limitations-in-aied-research|sınırlılıklarını]] öğrenen [[agency|özerkliğinde]] konumlandırır: 27 çalışmada (%50) YZ’ye [[cognitive-offloading|aşırı bel bağlama]] ve 25’inde (%46) azalan [[critical-thinking|eleştirel düşünme]], teknik sorunların başında gelen 22 çalışmadaki (%41) güvenilmez YZ üretimli çıktıya karşı ([[ai-limitations-efl-higher-education-review-2026|Espinoza-Celi ve Vargas-Saritama (2026)]]).
 
-## İngilizce / EAP / EFL-ESL öğretim görevlileri için çıkarımlar
+Güven ve duygular da bu özerkliğin üst tarafında yer alır. 732 Çinli EFL çeviri öğrencisinde, YZ destekli geri bildirime güven, öğrenen özerkliğini ve algılanan denetimi keyif veya kaygıdan daha güçlü yordadı ([[huang-trust-emotions-agency-ai-language-2026|Huang & Pan, 2026]]). Bulgu, aşırı bağımlılık resmini nitelemektedir: alanın aşındığını bildirdiği özerklik, aynı zamanda öğrencinin aldığı geri bildirim ve değerlendirmeye duyduğu güvenin bir sonucudur.
+
+## Uygulama için çıkarımlar
 
 - **YZ'nin akademik İngilizce üstünlüğünü bilinçli biçimde yararlanın.** Modeller İngilizcede ve standart akademik İngilizcede en güçlü olduğundan, EAP öğretim görevlileri YZ'yi türe dayalı yazma, okuma materyali farklılaştırma ([[genai-differentiated-eap-reading-materials-2026|EAP materials]]) ve düzenleme geri bildirimi için kullanabilir — ancak YZ'yi bir taslak/geri bildirim ortağı olarak çerçevelemeli, bir cevap motoru olarak değil.
 - **Akademik İngilizce yazı dilini ve [[feedback-literacy|geri bildirim okuryazarlığını]] koruyun.** [[feedback-literacy-scripts-eap-writing|EAP writing revision]], geri bildirimin yalnızca öğrenenin geri bildirim okuryazarlığı kadar üretken olduğunu göstermektedir — öğrencilere YZ geri bildirimini yorumlamayı, değerlendirmeyi ve buna göre hareket etmeyi öğretin ve YZ kalitesini denetlemek için ikinci değerlendirici mekanizmalarını kullanın.
 - **İngilizce üstünlüğü eşitlik gerilimini izleyin.** Modeller standart akademik İngilizceyi ayrıcalıklı kılarak Dünya İngilizcesi ve çok dilli yazarları dışlar ([[genai-linguistic-diversity-academic-writing|World Englishes]], [[marked-pedagogies-linguistic-bias-writing-feedback|Marked Pedagogies]]) — geri bildirimi tek dilci yanlılık ve düşürülmüş beklentiler açısından denetleyin.
 - **YZ'yi EAP'a etik biçimde bütünleştirin.** [[alharbi-ethical-genai-eap-2026|Ethical GenAI in EAP]], akademik dürüstlüğü koruyan [[higher-ed|yükseköğretim]] İngilizce öğretiminde şeffaf ve sorumlu kullanım çağrısında bulunmaktadır.
-- **Temkinli, hazırlık öncelikli benimseme bekleyin.** [[li-language-educators-genai-review-2026|systematic review of 23 studies]] (Li ve ark. 2026), dil eğitimcilerinin [[generative-ai|GenAI]]'yi en çok sahne arkası hazırlık için — ders planlama, materyal üretimi ve yazma desteği/geri bildirimi — değerli bulduğunu, doğrudan sınıf içi kullanımda ise çekindiğini bulmaktadır; temel kaygılar [[academic-integrity|academic integrity]] (intihal ve [[assessment-validity|assessment validity]]) üzerinde yoğunlaşmaktadır. Benimseme; mesleki kimlik, [[pedagogy|pedagogical]], teknik, [[governance|institutional]] ve dürüstlük etkenleri tarafından şekillenir ve yetkinlik boşlukları episteme (YZ'nin yeteneklerini/sınırlarını anlama), techne ([[prompt-engineering|i̇stek metni mühendisliği]], YZ destekli görev/değerlendirme tasarımı, YZ üretimi metni tespiti) ve phronesis ([[ethics|ethical]] muhakeme, yanlılık/gizlilik yönetimi) biçiminde eşlenir — bu nedenle EAP/EFL öğretim görevlileri bu yetkinlikleri bilinçli biçimde geliştirmeli ve “önce arka uç, sonra sınıf” düzeninde bir uygulamayı planlamalıdır.
+- **Temkinli, hazırlık öncelikli benimseme bekleyin.** [[li-language-educators-genai-review-2026|systematic review of 23 studies]] (Li ve ark. 2026), dil eğitimcilerinin [[generative-ai|GenAI]]'yi en çok sahne arkası hazırlık için — ders planlama, materyal üretimi ve yazma desteği/geri bildirimi — değerli bulduğunu, doğrudan sınıf içi kullanımda ise çekindiğini bulmaktadır; temel kaygılar [[academic-integrity|academic integrity]] (intihal ve [[assessment-validity|assessment validity]]) üzerinde yoğunlaşmaktadır. Benimseme; mesleki kimlik, [[pedagogy|pedagogical]], teknik, [[governance|institutional]] ve dürüstlük etkenleri tarafından şekillenir ve yetkinlik boşlukları episteme (YZ'nin yeteneklerini/sınırlarını anlama), techne ([[prompt-engineering|i̇stek metni mühendisliği]], YZ destekli görev/değerlendirme tasarımı, YZ üretimi metni tespiti) ve phronesis ([[ethics|ethical]] muhakeme, yanlılık/[[privacy|gizlilik]] yönetimi) biçiminde eşlenir — bu nedenle EAP/EFL öğretim görevlileri bu yetkinlikleri bilinçli biçimde geliştirmeli ve “önce arka uç, sonra sınıf” düzeninde bir uygulamayı planlamalıdır.
 - **Yeterliliğe ve ihtiyaca göre farklılaştırın.** [[ai-vs-human-assessment-efl-tpck-2026|EFL assessment]] ve uyarlanabilir özel ders araştırmaları, YZ desteği ve değerlendirmesini öğrenenlerin düzeyine göre uyarlamayı, hepsine tek ölçü yaklaşım yerine desteklemektedir.
 
 - **Teknolojiyi üretime doğru ağırlıklandırın.** 33 TEFL çalışması genelinde havuzlanmış tahmin küçük-orta düzeydeydi (g = 0,38; trim-and-fill ile 0,28'e düşmüştür); bu etki eğitim düzeyiyle artmakta ve alıcı beceriler yerine üretken becerileri — konuşma ve yazma — öne çıkarmaktadır ([[liu-emerging-tech-tefl-review-2026|Liu, Hashim & Sulaiman (2026)]]).
@@ -107,5 +111,5 @@ Scopus tabanlı 54 EFL çalışması sentezi, alanın en sık bildirilen [[limit
 
 - **“EFL’de YZ esas olarak kopya çekmeyi tehdit eder.”** Alanın kendi en sık bildirilen [[limitations-in-aied-research|sınırlılığı]] **öğrenen özerkliğidir** ve Scopus tabanlı **54 çalışmalık** bir sentezin **27’sinde** [[cognitive-offloading|aşırı bel bağlama]] olarak görünür. Belgelenen maliyet dürüstsüzlük değil bağımlılıktır; bu da farklı bir müdahale gerektirir.
 - **“Dil öğretmenleri ya coşkuyla benimser ya hiç benimsemez.”** [[li-language-educators-genai-review-2026|23 çalışmanın sistematik derlemesi]] (Li ve ark.), örüntü olarak **temkinli, hazırlık öncelikli benimsemeyi** bulur. Öğretmenler coşkuncular ve reddedenler olarak bölünmüş değil, düşünülmüş biçimde ihtiyatlıydı.
-- **“Genel etki, harcanan çabayı meşrulaştırır.”** **33 TEFL çalışmasının** meta analizi **küçük-orta düzeyde genel bir etki (g = 0,38, trim-and-fill ile 0,28’e düşen)** buldu ve etki **eğitim düzeyiyle yükseldi**. Etki düzeltmeden sonra mütevazıdır ve daha yüksek düzeylerde yoğunlaşır; bu nedenle başlangıç düzeyindeki öğrenenler için bir iddia havuzlanmış rakamla desteklenmez.
+- **“Genel etki, harcanan çabayı meşrulaştırır.”** **33 TEFL çalışmasının** [[meta-analysis-systematic-review|meta analizi]] **küçük-orta düzeyde genel bir etki (g = 0,38, trim-and-fill ile 0,28’e düşen)** buldu ve etki **eğitim düzeyiyle yükseldi**. Etki düzeltmeden sonra mütevazıdır ve daha yüksek düzeylerde yoğunlaşır; bu nedenle başlangıç düzeyindeki öğrenenler için bir iddia havuzlanmış rakamla desteklenmez.
 - **“Her YZ kullanımı dil öğrenimi için eşit derecede verimlidir.”** Aynı çalışma, **teknolojinin üretime doğru ağırlıklandırılmasını** savunur: tüketimden çok yazma ve konuşma. Kipi, YZ’nin varlığından daha çok etkiyi belirledi.

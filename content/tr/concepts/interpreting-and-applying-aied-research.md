@@ -1,7 +1,7 @@
 ---
 title: AIEd Araştırmasını Yorumlamak ve Uygulamak
 created: "2026-10-14T21:40:00-04:00"
-updated: "2026-12-12T17:20:30-05:00"
+updated: "2026-12-26T02:59:36-05:00"
 type: concept
 foundations: [limitations-in-aied-research]
 research_method: [literature review]
@@ -14,7 +14,7 @@ confidence: high
 connected_faqs: [reporting-interpreting-aied-research, research-gaps-aied, how-can-ai-assist-with-educational-research]
 connected_resources: [meet2learn]
 translation_of: concepts/interpreting-and-applying-aied-research
-source_updated: "2026-11-30T07:52:09-05:00"
+source_updated: "2026-12-21T22:46:49-05:00"
 translation_note: "Bu İngilizce sayfanın bir ana dili konuşanı tarafından gözden geçirilmemiş otomatik çevirisidir."
 contributors: [editor]
 ai_assist:
@@ -34,13 +34,13 @@ connected_podcasts: [performance-illusion]
 
 *Bu İngilizce sayfanın bir ana dili konuşanı tarafından gözden geçirilmemiş otomatik çevirisidir.*
 
-> **AIEd araştırmasını yorumlamak ve uygulamak** — bir eğitimde-yapay-zeka bulgusunun üzerine hareket etmeye değer olup olmadığına nasıl karar verileceği; ister öğretin, ister bir program yönetin, ister bir kurs tasarlayın, ister yazılım geliştirin. İstatistik bilmeniz gerekmez. Uygulayıcının gerçekte sahip olduğu soruyla başlayın — *bunu yapmalı mıyım?* — onu yanıtlayan az sayıdaki şey üzerinden çalışın ve teknik ayrıntıyı isteyen ya da ihtiyaç duyan herkes için sonraki bir bölümde tutun. Kısa versiyon: neyle karşılaştırıldığını, neyin ölçüldüğünü, kimin incelendiğini ve aracın çalışıldığı hâliyle hâlâ var olup olmadığını bildiğinizde bir bulgu üzerine hareket etmeye değerdir. Eğitimcilere, yöneticilere ve geliştiricilere ulaşan iddiaların çoğu bu dörtlüsünden birinde başarısız olur.
+> **AIEd araştırmasını yorumlamak ve uygulamak** — bir eğitimde-yapay-zeka bulgusunun üzerine hareket etmeye değer olup olmadığına nasıl karar verileceği; ister öğretin, ister bir program yönetin, ister bir kurs tasarlayın, ister yazılım geliştirin. İstatistik bilmeniz gerekmez. Uygulayıcının gerçekte sahip olduğu soruyla başlayın — *bunu yapmalı mıyım?* — onu yanıtlayan az sayıdaki şey üzerinden çalışın ve teknik ayrıntıyı isteyen ya da ihtiyaç duyan herkes için sonraki bir bölümde tutun. Kısa versiyon: neyle karşılaştırıldığını, neyin ölçüldüğünü, kimin incelendiğini ve aracın çalışıldığı hâliyle hâlâ var olup olmadığını bildiğinizde bir bulgu üzerine hareket etmeye değerdir. [[teacher-role|Eğitimcilere]], yöneticilere ve geliştiricilere ulaşan iddiaların çoğu bu dörtlüsünden birinde başarısız olur.
 
 ## Dikkate Alınması Gereken Sorular
 
 - Bir satıcı, bir haber hikâyesi veya bir meslektaş, bir YZ aracının öğrenmeyi iyileştirdiğini söylüyor. Onu kendi kursunuzda denemeden önce görmek isteyeceğiniz tek şey ne olurdu — ve onu nerede arayacağınızı bilir miydiniz?
 - Daha yeni özetler hem bir **Bunun uygulama için anlamı** hem de bir **Sınırlılıklar** bölümü taşır. İkisini birlikte okuyarak, her biri diğerinin söylemediği neyi söyler?
-- Öğrenciler bir YZ aracıyla pratik yapar ve pratik işlerinde daha iyi sonuç alır, sonra [[summative-assessment|kitapsız sınavda]] daha kötü sonuç alır. Bu sayılardan hangisi kursunuzun önemsediği öğrenme kazanımıdır — ve mevcut değerlendirmeleriniz farkı yakalar mıydı?
+- Öğrenciler bir YZ aracıyla pratik yapar ve pratik işlerinde daha iyi sonuç alır, sonra [[summative-assessment|kitapsız sınavda]] daha kötü sonuç alır. Bu sayılardan hangisi kursunuzun önemsediği öğrenme kazanımıdır — ve mevcut [[assessment|değerlendirmeleriniz]] farkı yakalar mıydı?
 - Bir çalışma büyük bir iyileşme vaat ediyor, ancak tek bir kurumdaki tek bir kursta 30 öğrenciyi izlemiş ve çalışılan aracın sürümü artık kimsenin kullanmadığı sürüm. Bu iki olgudan hangisi sizi daha fazla endişelendirir ve neden?
 - Birçok YZ aracı, öğrencilerin öğrendiği miktarı artırmadan onları ne kadar kullandıklarını artırır. Etkileşimi artıran bir araç ile yardımsız performansı artıran bir araç arasında seçim yapmak gerekse, bunu ne çözerdi?
 - Satıcının kendi etkililik sayılarına dayanarak bir aracı onaylamanız veya satın almanız isteniyor. Bu sayıların nasıl üretildiğine dair neyin açıklanmasını isterdiniz?
@@ -58,6 +58,8 @@ Rehberlik, bir şeye karar vermek zorunda olanlar içindir: bir ödevi değişti
 İzleyenler de komşularının yerine geçen bir şey değildir. [[research-methods-aied|AI in Education’da Araştırma Yöntemleri]] tasarımların nasıl kurulduğunu, [[limitations-in-aied-research|AIEd Araştırmasındaki Sınırlılıklar]] literatürün tekrarlayan zayıflıklarını kataloglar, [[ai-ed-evaluation|AIED Değerlendirmesi]] sistemlerin ve çıktıların nasıl değerlendirildiğini, [[differential-effects-across-learner-groups|Öğrenen Grupları Arasındaki Farklı Etkiler]] bir bulgunun kimi içerdiğini ve kimi içirmediğini kapsar.
 
 ## Çoğu iddiayı çözen dört soru
+
+Bir korelasyon, düzeltilmiş bir ilişki ve nedensel bir etki ayrı büyüklüklerdir ve bir regresyon tablosu tek başına bir çalışmanın hangisine sahip olduğunu gösteremez. [[dong-correlation-causation-educational-data-analysis-2026|Dong (2026)]], üçü için kapalı formlu hedefler türetir ve simülasyonlarla doğrusal düzeltmenin eğrilikten kaynaklanan yanlılığı bıraktığını gösterir; ardından doğruyu çapraz uyumlu çift makine öğrenmesiyle değiştirir. İkinci bir simülasyon, tek bir ortak dağılımı paylaşan ama farklı etkiler ima eden üç zamansal sıralama gösterir. Eğitici bir raporlama kontrol listesi sunar.
 
 Bunları bir şeye zaman, para veya bir dönem harcamadan önce sorun.
 
@@ -126,13 +128,13 @@ Aynı kontroller tasarım gereksinimlerine döner ve değerlendirme literatürü
 - **Desteksiz koşulu ölçün.** Kazanımınız öğrenmeyse, araç olmadan tamamlanan bir görev dahil edin; yalnızca yardımlı performans sizi alıcılarınızı yanılttığı kadar yanıltacaktır.
 - **Otomatik yargılarınızın nasıl doğrulandığını bildirin** — altın standardı, kalibrasyon hedefi, anlaşmazlıkları kimin hakemliği — ve bunu kalite değil, güvenilirlik olarak bildirin.
 - **Herhangi bir etkililik iddiasında sürümü ve tarihi adlandırın**, çünkü bir sonraki sürümünüz onu geçersiz kılar.
-- **Karşı ağırlıkları gösterin:** öğrenci başına maliyet, [[accessibility|erişilebilirlik]], veri işleme ve ücretsiz kademedeki öğrenenlere ne olduğu. Bkz. [[ai-use-disclosure|YZ Kullanımı Açıklaması]], [[privacy|gizlilik]] ve [[governance|YZ yönetişimi]].
+- **Karşı ağırlıkları gösterin:** öğrenci başına maliyet, [[accessibility|erişilebilirlik]], veri işleme ve ücretsiz kademedeki [[learners|öğrenenlere]] ne olduğu. Bkz. [[ai-use-disclosure|YZ Kullanımı Açıklaması]], [[privacy|gizlilik]] ve [[governance|YZ yönetişimi]].
 
 ## Kanıtı isteyenler için
 
 Yukarıdaki kontroller halk bilgeliği değil; bu literatürdeki belgelenmiş başarısızlıklardan gelir. Ayrıntı, bir makaleyi inceleyen, bir kararı savunan veya bir aracın doğru değerlendirilmesi gerektiğini savunan herkes için tutulur.
 
-**Geçerlilik başarısızlıklarının yalnızca bir varlığı değil, bir dağılımı vardır.** [[oneill-presumed-effective-meta-analysis-2026|O’Neill’in (2026)]] 46 denetlenmiş çalışmasında, bağımlı değişken uyuşmazlığı en yaygın sorundu (n = 15) — ölçüm iddianın savunduğunu yakalamadı — ardından bağımsız değişken uyuşmazlığı (n = 11), deneysel tasarım sorunları (n = 7), veri çıkarımı sorunları (n = 6), kontrol grubunun yokluğu (n = 6) ve rastgele olmayan grup ataması (n = 6) geldi. 14 meta-analizden on ikisi, aynı temel çalışmadan çekilen birden çok etki büyüklüğünü bağımsız olarak ele aldı; bu, görünür kanıt tabanını şişirir.
+**Geçerlilik başarısızlıklarının yalnızca bir varlığı değil, bir dağılımı vardır.** [[oneill-presumed-effective-meta-analysis-2026|O’Neill’in (2026)]] 46 denetlenmiş çalışmasında, bağımlı değişken uyuşmazlığı en yaygın sorundu (n = 15) — ölçüm iddianın savunduğunu yakalamadı. Ardından bağımsız değişken uyuşmazlığı (n = 11), deneysel tasarım sorunları (n = 7), veri çıkarımı sorunları (n = 6), kontrol grubunun yokluğu (n = 6) ve rastgele olmayan grup ataması (n = 6) geldi. 14 meta-analizden on ikisi, aynı temel çalışmadan çekilen birden çok etki büyüklüğünü bağımsız olarak ele aldı; bu, görünür kanıt tabanını şişirir.
 
 **Alt grup iddiaları, onları yapan çalışmalarda genellikle çözülemezdir.** [[ai-tutoring-micro-rct-gcse-science-2026|GCSE bilim mikro-RCT’si]], taban tabanlı **0,57 puanlık (95% GA −2,25 ila 3,39)** bir muamele-durum etkileşimi bildirir; bir grup için tabakalandırılmış tahminlerle **g = 0,28 (95% GA −0,04 ila 0,59)**, diğeri için **g = 0,35 (95% GA 0,18 ila 0,52)**. Sıfırı geçen bir aralık bir [[equity-in-ai-education|eşitlik]] bulgusu değildir; yerel bir pilot için bir sorudur.
 
@@ -157,6 +159,15 @@ Yukarıdaki kontroller halk bilgeliği değil; bu literatürdeki belgelenmiş ba
 7. Maliyetini hesaplayın: lisanslar, kademeler, personel zamanı, veri kuralları.
 8. Yardımsız bir ölçümle küçük pilot yapın, sonra karar verin.
 9. Bir yıl sonrasına bir gözden geçirme tarihi günlüğe kaydedin ve iddiayı emekliye ayırmaya hazır olun.
+
+## Uygulamaya Yönelik Çıkarımlar
+
+- Yöneticiler, bir pilotu onaylamadan önce adlandırılmış bir karşılaştırma koşulu isteyebilir; çünkü zayıf belirtilmiş muameleler incelenen meta-analizlerde en büyük görünen etkileri üretti.
+- Öğretim elemanları, aracı benimsemeden önce öğrencilerin araç olmadan ulaşması gereken kazanımı adlandırabilir; çünkü bir sohbet robotu varken kazanılan pratik notları yükselirken kitapsız puanlar düştü.
+- Öğretim geliştirme uzmanları, önerilen bir değişikliği güven anketi yerine öğrenci işinin desteksiz tek bir parçasıyla yargılayabilir; çünkü insanlar kendi YZ becerilerini performans ölçümlerinin gösterdiğinin oldukça üzerinde derecelendirir.
+- Araştırmacılar, havuzlanmış bir sayı alıntılamadan önce bir sentezin dahil ettiği çalışmaları değerlendirip değerlendirmediğini sorabilir; çünkü bir derleme yarı-deneysel bir çalışmayı bir denemeyle eşit saydı.
+- Politika yapıcılar, öncelikli öğrenci gruplarını kapsayan bağımsız bir nedensel çalışmayı benimseme koşulu yapabilir; çünkü bir denetimde öğrenciye yönelik ürünlerin çoğunda başarıya dair hiçbir bağımsız inceleme yoktu.
+- Öğretmen eğitimcileri, uygulayıcıların bir etki büyüklüğünün yanında bir güven aralığı okumasını sağlayabilir; çünkü sıfırı kapsayan bir aralık bulguyu şansa bırakır.
 
 ## Yaygın yanlış anlamalar
 

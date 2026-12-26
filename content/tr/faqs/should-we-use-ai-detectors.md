@@ -9,10 +9,10 @@ assessment: [ai-detection, assessment-validity, academic-integrity]
 ethics: [equity-in-ai-education, trust, privacy, ai-use-disclosure]
 level: [higher ed]
 institutions: [educational-policy-ai, governance]
-updated: "2026-11-21T17:00:00-05:00"
+updated: "2026-12-26T02:59:36-05:00"
 type: faq
 translation_of: faqs/should-we-use-ai-detectors
-source_updated: "2026-12-15T17:05:00-05:00"
+source_updated: "2026-12-22T09:00:00-05:00"
 translation_note: "Bu İngilizce sayfanın bir ana dili konuşanı tarafından gözden geçirilmemiş otomatik çevirisidir."
 contributors: [editor]
 ai_assist:
@@ -71,6 +71,10 @@ Bütün bunların altında bir referans verisi sorunu vardır. Dedektörler üre
 ## Bir doğruluk rakamına atıf yapmadan önce ona bakılmalı
 
 Bilgi tabanındaki en güçlü kontrollü test, dört alan ve iki zaman diliminden 642 yayımlanmış İngilizce özeti inceledi. 0,50 eşiğinde iki ticari dedektör, kılavuza uygun hafif YZ düzenlemesini %38-80 oranında, değiştirilmemiş 2023-25 özgün metinlerini %9-15 oranında işaretledi ([[stem-education|STEM]] dışı alanlar STEM'in çok üzerinde, p<0,001) ve metin bir insanlaştırma hizmetinden geçirildikten sonra YZ etiketli yeniden yazımların %4'ünden azını yakaladı; yani %96'nın üzerinde bir yanlış negatif oranı. Yazarlar buna dürüstlük açmazı diyor: aracın yakaladığı öğrenciler, açıklama yapan ve hafifçe düzenleme yapanlar; kaçınmak için yola çıkanlar ise yakalanmıyor. Önerileri açık: dedektör puanları asla bağımsız usulsüzlük kanıtı olarak hizmet etmemelidir ([[karr-ai-detection-humanization-2026|Karr, 2026]]).
+
+Karışımlar ikinci bir arıza kipini gösterir. [[atamhenwan-combinations-human-written-words-llm-2026|Atamhenwan (2026)]], insan yazımı yönetim makalelerini ChatGPT, Copilot, Gemini ve Grammarly çıktısıyla %5 ile %100 arasında harmanlayan 81 metni, Turnitin gömülü Canvas üzerinden teslim etti. Turnitin tamamen insan yazımı metin için hiç puan döndürmedi, makine metni %15'te işaretlemeye başladı, alt-orta aralıkta fazla, %70'ten yukarısında ise eksik bildirdi; en tutarlı biçimde kaçırılan ChatGPT metniydi. Yeniden ifadeleme hizmetleri dört modelin üçü için sinyali temizledi. Yüzde, makine payının monoton bir tahmini değildir: altta yükseğe, üstte düşüğe sapar; bu da kısmi kullanım suçlamasını özellikle savunmasız kılar.
+
+Tanınmış, yüksek performanslı bir dedektörle yapılan yalıtım testleri, yazarlık sorusu hiç gündeme gelmeden aynı kırılganlığı gösterir. [[investigation-pangram-ai-detector|Conway (2026)]], akran değerlendirmeli bir çalışma değil, insan yazımı makaleleri Pangram'de yeniden tarayan bir XDA incelemesini aktarır. Bir yılın değiştirilmesi bir pasajı %74,66'dan %13,61'e taşıdı; beş düz kesme işaretinin kıvrımlı olanlarla değiştirilmesi bir DRAM alıntısını %21,39'dan %0'a indirdi; aynı makalenin dört PDF dışa aktarımı, iki bölünmez boşluk sıradan boşluğa dönüştükten sonra %60,06 ve %64,82 üretti. 2001 kaydıyla istenen 806 kelimelik bir ChatGPT makalesi %100 insan puanı aldı; aynı içerik 2026 kaydıyla istendiğinde %100 YZ puanı aldı. Yazarın açıklaması, sınıflandırıcıların zamana ve biçime ilişkin kısayollar öğrenebileceğidir; ancak politika sonucu bu açıklamaya bağlı değildir: yıla, noktalama işaretine veya dışa aktarma yoluna göre değişen bir puan, öğrenci hakkında bir bulgu değildir.
 
 Derlemeler araçları sıralamayı tamamen bırakmış durumda. 2020 ile 2026 arasında yayımlanmış 90 çalışmayı kapsayan sistematik bir derleme, yanlış pozitif oranlarının araçlar ve değerlendirme düzenekleri arasında doğrudan [[quantitative-research|nicel]] karşılaştırmayı olanaksız kılacak kadar geniş bir aralıkta değiştiğini bildiriyor ve nedenler arasında algoritmik ve dilsel yanlılığı, sınırlı bağlamsal anlayışı, yüzeysel dilsel özellikleri ve yeterince çeşitlendirilmemiş eğitim verisini sayıyor ([[maghami-ai-detection-false-positives-2026|Maghami, Ho ve Camilleri (2026)]]). Önerdiği çözümler teknik değil usule ilişkindir: şeffaf tespit uygulaması, [[human-in-the-loop-ai|insan incelemesi]], YZ okuryazarlığı, açık kurumsal politika ve erişilebilir bir itiraz yolu.
 
