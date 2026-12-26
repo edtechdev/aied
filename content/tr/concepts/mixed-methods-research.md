@@ -1,13 +1,13 @@
 ---
 title: Karma Yöntemli Araştırma
 created: "2026-10-14T21:40:00-04:00"
-updated: "2026-12-11T00:02:06-05:00"
+updated: "2026-12-26T02:59:36-05:00"
 type: concept
 research_method: [survey]
 confidence: high
 methods: [mixed-methods-research, qualitative-research, quantitative-research, research-methods-aied]
 translation_of: concepts/mixed-methods-research
-source_updated: "2026-11-30T08:22:50-05:00"
+source_updated: "2026-12-15T07:57:47-05:00"
 translation_note: "Bu İngilizce sayfanın bir ana dili konuşanı tarafından gözden geçirilmemiş otomatik çevirisidir."
 contributors: [editor]
 ai_assist:
@@ -25,7 +25,7 @@ connected_articles: [genai-over-reliance-learning-2026, t2i-competence-paradox-2
 
 *Bu İngilizce sayfanın bir ana dili konuşanı tarafından gözden geçirilmemiş otomatik çevirisidir.*
 
-> **Karma yöntemli araştırma** — [[quantitative-research|quantitative]] ve [[qualitative-research|qualitative]] iplikleri tek bir çalışmada bilinçli olarak birleştirme tasarımı ve uygulaması, öyleyse güçlü yönleri birbirini tamamlar ve zayıf yönleri birbirini dengeler. [[ai-education|AI in education]] bağlamında karma yöntemli tasarımlar yaygın olarak kullanılır, çünkü YZ etkileri aynı anda ölçülebilir ([[learning-gains|learning gains]], [[student-engagement|engagement]]) ve anlam yüklüdür (güven, [[agency|öğrenen etkenliği]], kimlik) — ve ne bir anket ne de bir görüşme tek başına ikisini birden yakalar.
+> **Karma yöntemli araştırma** — [[quantitative-research|quantitative]] ve [[qualitative-research|qualitative]] iplikleri tek bir çalışmada bilinçli olarak birleştirme tasarımı ve uygulaması, öyleyse güçlü yönleri birbirini tamamlar ve zayıf yönleri birbirini dengeler. [[ai-education|AI in education]] bağlamında karma yöntemli tasarımlar yaygın olarak kullanılır, çünkü YZ etkileri aynı anda ölçülebilir ([[learning-gains|learning gains]], [[student-engagement|engagement]]) ve anlam yüklüdür ([[trust|güven]], [[agency|öğrenen etkenliği]], kimlik) — ve ne bir anket ne de bir görüşme tek başına ikisini birden yakalar.
 
 ## Dikkate Alınması Gereken Sorular
 
@@ -46,8 +46,8 @@ Karma yöntemli tasarımlar, nicel yöntemlerin genişliğini, kesinliğini ve n
 - **Sıralı açıklayıcı (QUAN → qual).** Önce nicel veri toplanır, sonra nitel veri şaşırtıcı ya da anlamlı nicel bulguları açıklar veya bağlamlandırır. [[genai-over-reliance-learning-2026|GenAI ve sürdürülebilir öğrenme üzerine karma yöntemli bir çalışma]], geliştirmeden aşırı bağımlılığa nicel örüntüyü açıklamak için üç dalgalı anketleri eğitimci görüşmeleriyle eşler.
 - **Sıralı keşfedici (QUAL → quan).** Nitel çalışma teori kurar, hipotez üretir ya da sonra nicel olarak test edilecek ölçüm aracı tasarımını besler. [[becker-chatgpt-typology-physics-2026|ChatGPT benimsemesinin nitel bir tipolojisi]], sonraki anket tasarımını besleyebilecek kategoriler üretir.
 - **Ölçüm değişmezliğiyle keşfedici sıralı.** [[trust-calibration-genai-collaborative-regulation-2026|Bu and Li (2026)]], modelin dört boyutunu belirlemek için görüşmeleri kodlar, onlardan 22 maddelik bir ölçüm aracı kurar ve sonra cinsiyet ve disiplin alanı boyunca yapısal, metrik ve skaler değişmezliği 642 kişilik analitik örneklemde test eder — nitel bir ipliğin bir [[self-report-measures|anket aracını]] beslediğini ve bir değişmezlik testinin yapıların gruplar arasında aynı şekilde davrandığını doğruladığını gösterir.
-- **Yakınsayan/paralel.** Nicel ve nitel iplikler eş zamanlı yürür ve analizde bütünleştirilir. [[t2i-competence-paradox-2026|The competence-paradox study]], öğretmen odak gruplarını, öğrenci anketini ve takip görüşmelerini paralel kullanır; [[fouad-bentley-trust-utility-gap-physics-2026|the trust–utility gap study]], fizik öğrencilerinin YZ benimsemesi üzerine anket ve görüşme kanıtlarını birleştirir.
-- **Makine tarafından üretilen bir nicel iplik.** [[zhang-interview-informed-llms-survey-response-modeling-2026|Zhang ve ark. (2026)]], yakınsayan bir tasarım altında BREQ nicel ipliğini katılımcıların görüşme dökümlerinden üretti; yalnızca insan emeğine dayanmayan bir bütünleştirme yolu. LLM–insan korelasyonları orta ile yüksek arasında değişti (ρ = ,5 ila ,73), madde, kişi ve test düzeyindeki RMSE’ler insan yanıtlarından uzaklığı niceledi ve olumsuz ifadeli 6, 7 ve 11. maddeler en net üçgenleme getirisini işaretleyerek görüşme ile anket kanıtının ayrıştığı yeri gösterdi.
+- **Yakınsayan/paralel.** Nicel ve nitel iplikler eş zamanlı yürür ve analizde bütünleştirilir. [[t2i-competence-paradox-2026|The competence-paradox study]], öğretmen odak gruplarını, öğrenci anketini ve takip görüşmelerini paralel kullanır; [[fouad-bentley-trust-utility-gap-physics-2026|the trust–utility gap study]], [[physics-education|fizik]] öğrencilerinin YZ benimsemesi üzerine anket ve görüşme kanıtlarını birleştirir.
+- **Makine tarafından üretilen bir nicel iplik.** [[zhang-interview-informed-llms-survey-response-modeling-2026|Zhang ve ark. (2026)]], yakınsayan bir tasarım altında BREQ nicel ipliğini katılımcıların görüşme dökümlerinden üretti; yalnızca insan emeğine dayanmayan bir bütünleştirme yolu. [[llm|LLM]]–insan korelasyonları orta ile yüksek arasında değişti (ρ = ,5 ila ,73), madde, kişi ve test düzeyindeki RMSE’ler insan yanıtlarından uzaklığı niceledi ve olumsuz ifadeli 6, 7 ve 11. maddeler en net üçgenleme getirisini işaretleyerek görüşme ile anket kanıtının ayrıştığı yeri gösterdi.
 
 ## Karma yöntemler araştırmada nasıl görünür
 
@@ -57,7 +57,7 @@ Karma yöntemli tasarımlar, nicel yöntemlerin genişliğini, kesinliğini ve n
 - **Tasarım ve değerlendirme.** [[genai-feedback-design-multisite-experiment|GenAI geri bildirim tasarımı üzerine çok merkezli bir deney]], deneysel sonuç ölçümünü öğrenenlerden alınan nitel geri bildirimle birleştirir, nicel etki tahminini tasarım rehberliğiyle bütünleştirir.
 - **Büyük bir deneme içinde süreç kanıtı.** [[mata-sustaining-ai-enabled-student-support-2026|Mata et al. (2026)]], sistem gözlemini ve yöneticilerle yapılan tartışmaları, sekiz dönem boyunca 8.708 öğrencinin dört yıllık randomize değerlendirmesiyle eşler, 0,05 standart sapma büyüklüğündeki etkileri tespit etmeye güçlendirilmiştir; böylece aynı çalışma bir [[conversational-ai|sohbet robotu]] programını sürdüren örgütsel koşulları açıklar ve GPA ile süreklilik üzerine sıkı sınırlı sıfır sonuçlar rapor eder.
 
-- **Bir politika olgusunu üçgenlemek.** EdTech’te öğrenci mahremiyetinin ertelenmesi çalışması, on iki yarı yapılandırılmış görüşmeyi, iki kodlayıcı tarafından kodlayıcılararası güvenilirlik için puanlanan 48 platformlu bir belge denetimiyle eşler (ortalama Cohen’un κ değeri = 0,781), görüşmeleri mahremiyetin neden ertelendiğini açıklamakta ve denetimi ertelmenin ürettiği açıklama örüntüsünü göstermekte kullanır — hiçbir ipliğin tek başına iddiayı destekleyemediği yakınsayan bir tasarım ([[edtech-privacy-deferral-2026|Nair & Greenstadt, 2026]]).
+- **Bir politika olgusunu üçgenlemek.** EdTech’te öğrenci mahremiyetinin ertelenmesi çalışması, on iki yarı yapılandırılmış görüşmeyi, iki kodlayıcı tarafından kodlayıcılararası güvenilirlik için puanlanan 48 platformlu bir belge denetimiyle eşler (ortalama Cohen’un κ değeri = 0,781), görüşmeleri [[privacy|mahremiyetin]] neden ertelendiğini açıklamakta ve denetimi ertelmenin ürettiği açıklama örüntüsünü göstermekte kullanır — hiçbir ipliğin tek başına iddiayı destekleyemediği yakınsayan bir tasarım ([[edtech-privacy-deferral-2026|Nair & Greenstadt, 2026]]).
 
 - Bir iplik, toplandığı karşılaştırmayı da yitirebilir. Üç kampüste eşleştirilmiş bir ankette 34 personel ile 234 veya 235 öğrenci on paralel maddeyi yanıtlamış ve 33 personel ile 121 öğrencinin serbest metni tek bir tematik analizde havuzlanmıştır. Puanlar role göre karşılaştırılabilirdi; anlatılar karşılaştırılamadı. Aralarındaki ayrışma — personelin tespit edicileri öğrencilerden daha yüksek puanlaması, oysa hiçbir rolün açık metni onları onaylamaması — yorumlanamaz halde kaldı. Bütünleştirme, [[qualitative-research|nitel ipliğin]] nicel ipliğin karşılaştırdığı gruplama değişkenini taşımasını gerektirir ([[roe-genai-future-feedback-student-staff-perspectives-2024|Roe ve ark., 2024]]).
 
@@ -71,6 +71,20 @@ Karma yöntemli tasarımlar, nicel yöntemlerin genişliğini, kesinliğini ve n
 ## Daha geniş yöntemler manzarasıyla ilişki
 
 Karma yöntemler, [[quantitative-research|quantitative]] ve [[qualitative-research|qualitative]] gelenekler arasında yer alır, her birinin güçlü yönlerinden yararlanırken kasten bütünleşmenin tasarım disiplinini ekler. Eğitimde-YZ olgularının hem etkili hem anlam yüklü olduğu — ve alanın genişlik ve derinlik birleştiğinde en hızlı ilerlediği kabulünün bir yöntemsel yanıtıdır (bkz. [[research-methods-aied|AIED’de araştırma yöntemleri]]). [[educational-measurement|Eğitimde ölçme]] (nicel ölçüm araçları), [[theory-development-aied|eğitimde yapay zekada teori geliştirme]] (nitel teori kurma) ve [[ai-ed-evaluation|aIEd değerlendirmesi]] (sonuç ve deneyim kanıtını bütünleştirme) ile bağlantılıdır.
+
+## Uygulama için çıkarımlar
+
+Araştırmacılar bütünleştirme noktasını veri toplamadan önce belirtebilir, iki ipliği yan yana raporlamak yerine. Bir ipliği diğerinin kanıtı olarak okumak, eşlemeyi tekrara dönüştürür.
+
+Araştırmacılar, roller karşılaştırıldığında gruplama değişkenini nitel ipliğin içinde tutabilir. Serbest metnin personel ve öğrenciler arasında havuzlandığı yerde, puanlardaki bir ayrışma yorumlanamadı.
+
+Program yöneticileri, örneklemler farklı olduğunda her ipliğin ayrı bir çıkarımsal işi olmasını isteyebilir. Bir iplik sınır testi olarak hizmet eder ve bir başkası bir mekanizmayı açıklarsa, bir anket, kodlanmış metinler ve platform kayıtları havuzlanmadan koordine edilebilir.
+
+Yöneticiler bütünleştirme süresi için bütçe ayırabilir ve her iki gelenekte de yeterlilik bekleyebilir. Bütünleştirme tasarımın maliyetli kısmıdır ve yüzeysel yan yana raporlama olağan başarısızlıktır.
+
+Araştırmacılar küme sayılarını ve herhangi bir hesaplamalı ipliğin arkasındaki sınıflandırıcıyı raporlayabilir. İki bütün sınıf anlamlılık testlerini iyimser kılar ve iki duygu modeli aynı gönderiye karşıt değerlik atadı.
+
+Politika yapıcılar, bir grup karşılaştırmasına göre hareket etmeden önce bir ölçüm aracının gruplar arasında değişmezlik için test edilip edilmediğini sorabilir. Görüşme temalarından kurulan bir ölçek, her yerde aynı yapıyı ölçüp ölçmediği bakımından kontrol edilebilir.
 
 ## Yaygın yanlış anlamalar
 

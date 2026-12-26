@@ -8,9 +8,9 @@ confidence: medium
 connected_concepts: [motivation, self-efficacy, anxiety-and-stress, career-development-and-readiness, feedback, metacognition, learner-identity, psychology-education, ai-literacy, reflection]
 connected_articles: [ai-employment-threat-career-anxiety-2026, ai-literacy-graduate-employability-2026, suartama-cafe-ai-pedagogy-technology-ai-literacy-2026, levonian-safe-relevant-generative-chats-math-its-2025, kestin-ai-tutoring-outperforms-active-learning-rct-2025, alatoai-ai-learning-environments-self-regulation-2026, ada-female-coded-chatbot-gender-stereotypes-2026, tran-preservice-genai-lesson-planning-mindset-2026, ai-literacy-determinants-university-students-2026, ai-mindset-psychological-framework-2026]
 created: "2026-11-28T18:50:00-05:00"
-updated: "2026-11-28T18:50:00-05:00"
+updated: "2026-12-26T02:59:36-05:00"
 translation_of: concepts/mindset
-source_updated: "2026-11-28T16:10:00-05:00"
+source_updated: "2026-12-15T07:57:47-05:00"
 translation_note: "Bu İngilizce sayfanın bir ana dili konuşanı tarafından gözden geçirilmemiş otomatik çevirisidir."
 contributors: [editor]
 ai_assist:
@@ -50,7 +50,7 @@ Gelişim zihniyeti, bir alandaki yeteneğin doğasına dair, kişinin taşıdı�
 
 **YZ'ye özgü bir tehdidi tamponlayabilir.** [[ai-employment-threat-career-anxiety-2026|Chen'in (2026) Çinli lisans öğrencileriyle anketi]], YZ'yi gelecekteki kariyere tehdit olarak algılamanın daha düşük algılanan istihdam edilebilirlikle birlikte gittiğini ve bu ilişkinin daha güçlü gelişim zihniyeti bildiren öğrencilerde neredeyse tümüyle kaybolduğunu buldu. Çalışma kesitseldir ve [[self-report-measures|öz bildirime]] dayalıdır; dolayısıyla bir kaldıraç değil bir örüntü gösterir, ama en çok desteğe ihtiyaç duyan öğrencileri belirler: yüksek tehdit, düşük algılanan istihdam edilebilirlik, daha zayıf gelişim inancı.
 
-**Savunucuların beklediği şeyi çoğu zaman düzenlemez.** [[ai-literacy-graduate-employability-2026|YZ okuryazarlığı ve istihdam edilebilirlik üzerine bir çalışma]], gelişim zihniyetinin [[ai-literacy|YZ okuryazarlığından]] [[career-development-and-readiness|kariyer uyum yeteneğine]] giden yolu güçlendireceğini varsaydı ve hiçbir düzenleyici etki bulamadı. [[kestin-ai-tutoring-outperforms-active-learning-rct-2025|Bir YZ özel öğretmeninin etkin öğrenmeyle randomize karşılaştırması]], YZ koşulunda katılım ve motivasyonu daha yüksek buldu; oysa keyif ve gelişim zihniyeti gruplar arasında farklılaşmadı. Bir araç, inanca dokunmadan öğrenmeyi ve katılımı yükseltebilir.
+**Savunucuların beklediği şeyi çoğu zaman düzenlemez.** [[ai-literacy-graduate-employability-2026|YZ okuryazarlığı ve istihdam edilebilirlik üzerine bir çalışma]], gelişim zihniyetinin [[ai-literacy|YZ okuryazarlığından]] [[career-development-and-readiness|kariyer uyum yeteneğine]] giden yolu güçlendireceğini varsaydı ve hiçbir düzenleyici etki bulamadı. [[kestin-ai-tutoring-outperforms-active-learning-rct-2025|Bir YZ özel öğretmeninin etkin öğrenmeyle randomize karşılaştırması]], YZ koşulunda [[student-engagement|katılım]] ve motivasyonu daha yüksek buldu; oysa keyif ve gelişim zihniyeti gruplar arasında farklılaşmadı. Bir araç, inanca dokunmadan öğrenmeyi ve katılımı yükseltebilir.
 
 **Ölçülen bir sonuçtan çok tasarım bileşeni olarak görünür.** [[levonian-safe-relevant-generative-chats-math-its-2025|Bir ortaokul matematik özel öğretmeni]], alıştırma başlamadan önce sekiz turla sınırlı, kısa ve sistem tarafından başlatılan bir gelişim zihniyeti konuşmasıyla açtı. [[ada-female-coded-chatbot-gender-stereotypes-2026|Kadın kodlu bir sohbet robotu üzerine bir çalışma]], gelişim zihniyeti dilini birkaç rol modeli mekanizmasından biri olarak sistem istemine kodladı ve [[suartama-cafe-ai-pedagogy-technology-ai-literacy-2026|CAFE-AI çerçevesi]] YZ okuryazarlığını gelişim zihniyetiyle ortak bir program hedefi olarak eşleştirir. [[tran-preservice-genai-lesson-planning-mindset-2026|Hizmet öncesi öğretmen çalışması]], iki saatlik bir [[educational-development|profesyonel gelişim]] oturumuna [[pedagogy|pedagojiler]] ve [[ethics|etik]] ile birlikte gelişim zihniyeti içeriği koydu.
 
@@ -66,7 +66,7 @@ Kanıtlar ölçülü, tasarım düzeyinde bir yaklaşımı destekler. İnanç ö
 
 YZ bu amaca hizmet edebilir ya da onu aşındırabilir. Bir öğrenciye farklı bir yaklaşımın işe yaradığını görmenin hızlı ve düşük riskli bir yolunu verdiğinde ve düzeltmeyi baştan başlamaktan ucuz kıldığında hizmet eder. Aracın yetkinliği görevin ortasını ortadan kaldırıp öğrencilere yalnızca kendi inşa etmedikleri bir ürün hakkında kabul et ya da reddet yargısı bıraktığında onu aşındırır. Ayrım tasarlanabilir: yanıttan önce gerekçeyi isteyin, bir düzeltme kaydı zorunlu kılın ya da ürünü değil süreci puanlayın.
 
-## Pratik rehberlik
+## Uygulamaya Yönelik Çıkarımlar
 
 - **Teşviki değil yorumu hedefleyin.** Bir öğrenci zorlandığında zorluğun neyin kanıtı olduğunu adlandırın — strateji, [[prior-knowledge|ön bilgi]], görevin ifadesi — ve yeteneğinin kanıtı olmadığını söyleyin.
 - **Düzeltmeyi olağan ve ucuz kılın.** İkinci denemelerin rutin olduğu bir ders, zihniyet hakkında ne söylerse söylesin değişebilirliği [[assessment|değerlendirme tasarımıyla]] öğretir.

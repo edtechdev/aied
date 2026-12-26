@@ -1,14 +1,14 @@
 ---
 title: Paydaşlar
 created: "2026-10-14T21:30:00-04:00"
-updated: "2026-12-10T23:09:02-05:00"
+updated: "2026-12-26T02:59:36-05:00"
 type: concept
 foundations: [ai-literacy, learning-design, teacher-role]
 audience: [instructors, learners, administrators]
 level: [higher ed, k 12]
 confidence: high
 translation_of: concepts/stakeholders
-source_updated: "2026-12-04T10:35:49-05:00"
+source_updated: "2026-12-15T07:57:47-05:00"
 translation_note: "Bu İngilizce sayfanın bir ana dili konuşanı tarafından gözden geçirilmemiş otomatik çevirisidir."
 contributors: [editor]
 ai_assist:
@@ -26,7 +26,7 @@ connected_articles: [genai-student-experiences-uk-he-survey-2026, ai-uk-higher-e
 
 *Bu İngilizce sayfanın bir ana dili konuşanı tarafından gözden geçirilmemiş otomatik çevirisidir.*
 
-> **Paydaşlar** — [[ai-education|Eğitimde YZ]] alanında rol alan, bu alandan etkilenen ve bu alandan sorumlu insan paydaşlarının bütünü; ayrıca aktörlerin kimler olduğuna ilişkin üst kavram. [[ai-education|eğitimde YZ]] çok paydaşlı bir alandır: YZ kullanan öğrenenler, onu eğitime entegre eden [[teacher-role|öğretmenler]] ve [[educational-development|öğretim elemanları]], yönetişimini üstlenen [[administrator|yöneticiler]], bu aracın etrafında öğrenme deneyimleri kuran öğretim tasarımcıları ve onu düzenleyen politika yapıcılar. Her kitle farklı ihtiyaçlara, yetkinliklere, rollere ve bakış açılarına sahiptir ve bu kitleler, YZ araçlarının tasarlandığı, yaygınlaştırıldığı ve değerlendirildiği insan bağlamıdır.
+> **Paydaşlar** — [[ai-education|Eğitimde YZ]] alanında rol alan, bu alandan etkilenen ve bu alandan sorumlu insan paydaşlarının bütünü; ayrıca aktörlerin kimler olduğuna ilişkin üst kavram. [[ai-education|eğitimde YZ]] çok paydaşlı bir alandır: YZ kullanan [[learners|öğrenenler]], onu eğitime entegre eden [[teacher-role|öğretmenler]] ve [[educational-development|öğretim elemanları]], yönetişimini üstlenen [[administrator|yöneticiler]], bu aracın etrafında öğrenme deneyimleri kuran öğretim tasarımcıları ve onu düzenleyen politika yapıcılar. Her kitle farklı ihtiyaçlara, yetkinliklere, rollere ve bakış açılarına sahiptir ve bu kitleler, YZ araçlarının tasarlandığı, yaygınlaştırıldığı ve değerlendirildiği insan bağlamıdır.
 
 ## Dikkate Alınması Gereken Sorular
 
@@ -67,7 +67,7 @@ Bu paydaşları birleştiren ortak bir unsur **kimliktir** — YZ’ye ve alana 
 
 Kimlik, paydaş manzarasının insani çapasıdır: her kitle için YZ’nin desteklemesi (aşındırmaması) gereken şeydir ve diğer birçok rol sayfasını birbirine bağlayan yapıdır — özellikle [[learner-identity|öğrenen kimliği]], [[agency|öğrenen etkenliği]] ve [[teacher-role|öğretmenlik]]. Ajans *denetim* ile, kimlik ise *benlik* ile ilgili olduğundan, YZ tasarımı ikisini de korumalıdır: hem öğrenim üzerindeki denetim hem de alandaki kişinin sağlam, yazara özgü bir benlik duygusu.
 
-## Eğitimde yapay zeka için çıkarımlar
+## Uygulama için çıkarımlar
 
 - **Tüm paydaş kümesi için tasarım:** etkili [[ai-education|eğitimde YZ]] yalnızca tek bir kitleyi optimize etmek değil, öğrenenlere hizmet etmeli, öğretmenleri desteklemeli, yöneticileri bilgilendirmeli ve politika ile uyumlu olmalıdır.
 - **Role özgü yetkinlikler oluşturun:** öğretmenler, öğrenciler, tasarımcılar ve liderlerin her birine uyarlanmış YZ okuryazarlığı ve desteğe ihtiyacı vardır (bkz. [[ai-literacy|YZ okuryazarlığı]], [[teacher-ai-competency|öğretmen YZ yetkinliği]], [[educational-development|eğitsel gelişim]]).
@@ -76,7 +76,7 @@ Kimlik, paydaş manzarasının insani çapasıdır: her kitle için YZ’nin des
 
 ## Yaygın yanlış anlamalar
 
-**“Eğitimde YZ'nin paydaşları aynı sonuçla ilgilenir.”** Çıkarları sıklıkla doğrudan çatışır ve aynı özellik role göre farklı okunur: bir öğrencinin "kişiselleştirilmiş desteği", aynı anda bir öğretmenin "dürüstlük riski" olabilir. Ortak bir hedef varsayan tasarım süreçleri, bu gerilimi kazara en yüksek sesle konuşanın lehine çözecektir.
+**“Eğitimde YZ'nin paydaşları aynı sonuçla ilgilenir.”** Çıkarları sıklıkla doğrudan çatışır ve aynı özellik role göre farklı okunur. Bir öğrencinin "kişiselleştirilmiş desteği", aynı anda bir öğretmenin "dürüstlük riski" olabilir. Ortak bir hedef varsayan tasarım süreçleri, bu gerilimi kazara en yüksek sesle konuşanın lehine çözecektir.
 
 **“Her paydaş grubuna söz vermek çatışmayı çözer.”** Danışma, ağırlıklandırma değildir. Tasarım sorusu, her kaygıya **en yüksek sesin kazanmasına izin vermek yerine gerçek ağırlık vermektir**; bu bir iletişim değil, bir prosedür sorunudur: kim karar verir, hangi kanıtla ve hangi itiraz yoluyla.
 

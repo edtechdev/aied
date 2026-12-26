@@ -8,7 +8,7 @@ ethics: [equity-in-ai-education, privacy]
 level: [higher ed]
 confidence: high
 translation_of: concepts/remote-proctoring
-source_updated: "2026-11-14T08:32:58-05:00"
+source_updated: "2026-12-24T04:35:15-05:00"
 translation_note: "Bu İngilizce sayfanın bir ana dili konuşanı tarafından gözden geçirilmemiş otomatik çevirisidir."
 contributors: [editor]
 ai_assist:
@@ -22,18 +22,18 @@ ai_assist:
     agent: hermes-agent
 connected_concepts: [anxiety-and-stress, academic-integrity, summative-assessment, assessment, automated-assessment, online-teaching-and-learning, ai-misuse-learning-harm, privacy, equity-in-ai-education, digital-divide, student-experience, trust, governance, legal-issues-and-risks, higher-ed]
 connected_articles: [corbin-ai-glasses-wearable-ai-assessment-2026, automated-online-exam-proctoring-decade-review-2026, academic-dishonesty-automated-proctoring-ai-2026, biology-degree-integrity-genai-cheating-2026, harerimana-remote-proctoring-nursing-scoping-2026, akcapinar-ai-cheating-risk-lms-prediction-2026, chibwinja-agentic-ai-exam-proctoring-2026, jativa-digital-exam-wellbeing-ai-2026]
-updated: "2026-12-15T20:30:00-05:00"
+updated: "2026-12-26T02:59:36-05:00"
 ---
 
 *Bu İngilizce sayfanın bir ana dili konuşanı tarafından gözden geçirilmemiş otomatik çevirisidir.*
 
-> **Uzaktan gözetimli sınav** — öğrencilerin sınavları denetimli bir fiziksel mekânın dışında yapması hâlinde sınavların izlenmesi; web kamerası veya kontrol merkezi üzerinden bakan bir insan gözetmenden, kimliği doğrulamak ve şüpheli davranışları işaretlemek için makine/derin öğrenme kullanan tam otomatik YZ temelli gözetim sistemlerine (AIPS) kadar uzanan bir yelpazede. [[online-teaching-and-learning|Çevrim içi ve uzaktan öğrenmede]], yüzyüze gözetimin çoğu zaman uygulanamaz olduğu ortamlarda, [[summative-assessment|toplayıcı değerlendirme]] geçerliliğini ve [[academic-integrity|akademik dürüstlüğü]] korumanın birincil aracıdır — ancak [[privacy|gizlilik]], akademik gözetim, eşitlik, adillik ve [[trust|güven]] aşınmasına ilişkin ciddi kaygılar doğurur; bu maliyetler, korumak için var olan öğrenme ortamına zarar verebilir.
+> **Uzaktan gözetimli sınav** — öğrencilerin sınavları denetimli bir fiziksel mekânın dışında yapması hâlinde sınavların izlenmesi; web kamerası veya kontrol merkezi üzerinden bakan bir insan gözetmenden, kimliği doğrulamak ve şüpheli davranışları işaretlemek için makine/derin öğrenme kullanan tam otomatik YZ temelli gözetim sistemlerine (AIPS) kadar uzanan bir yelpazede. [[online-teaching-and-learning|Çevrim içi ve uzaktan öğrenmede]], yüzyüze gözetimin çoğu zaman uygulanamaz olduğu ortamlarda, [[summative-assessment|toplayıcı değerlendirme]] [[assessment-validity|geçerliliğini]] ve [[academic-integrity|akademik dürüstlüğü]] korumanın birincil aracıdır — ancak [[privacy|gizlilik]], akademik gözetim, eşitlik, adillik ve [[trust|güven]] aşınmasına ilişkin ciddi kaygılar doğurur; bu maliyetler, korumak için var olan öğrenme ortamına zarar verebilir.
 
 ## Üzerinde Düşünülmesi Gereken Sorular
 
 - Okumaya başlamadan önce: "çevrim içi sınavlarda akademik dürüstlük" deyince aklınıza gelen ilk içgüdü, onu nasıl koruyacağınız — ve bu içgüdü hile yapanları tespit etmek mi yoksa güven inşa etmek mi üzerine? Sayfa, bunların iki çok farklı felsefeyi yansıttığını savunuyor.
 - Uzaktan gözetimli sınav, web kamerası üzerinden bakan bir insandan, göz hareketlerini, baş duruşunu ve yüz ifadelerini analiz eden YZ sistemlerine kadar uzanır. Bir YZ sistemi "şüpheli davranış" işaretlediğinde aslında ne *gözlemler* ve ekrandan uzaklaşmanın hile olduğuna ne kadar güveniyorsunuz?
-- Gözetim ters geri tepebilir: gözetim altında kaygı artar ve stres altındaki öğrenciler hileye *daha yatkın* olabilir. Zaman baskısının veya gözetlemin kendi performansınızı etkilediği bir anı hatırlayabiliyor musunuz? Bu deneyim, gözetimli sınava ilişkin gerekçeyi zayıflatıyor mu?
+- Gözetim ters geri tepebilir: gözetim altında [[anxiety-and-stress|kaygı]] artar ve stres altındaki öğrenciler hileye *daha yatkın* olabilir. Zaman baskısının veya gözetlemin kendi performansınızı etkilediği bir anı hatırlayabiliyor musunuz? Bu deneyim, gözetimli sınava ilişkin gerekçeyi zayıflatıyor mu?
 - Otomatik gözetimli sınav, öğrencilerin yaşam alanını, yüzünü ve sesini kaydeder; çoğu zaman gerçek bir seçim olmadan onay vermekten başka çare yoktur. Makul sınav gözetimi ile öğrencileri namusları kanıtlanana kadar suçlu sayan gözetim arasındaki çizgi nerede — ve onu kim çizmeli?
 - Araştırmalar, gözetimli sınavın zararsız davranışları şüpheli olarak işaretleyebileceğini, asılsız suçlamalara yol açtığını ve model doğruluğunun demografik gruplar ve ortamlar arasında değiştiğini göstermektedir. Bir [[administrator|yöneticiler]] iseniz, geri kazandığı dürüstlüğü, aşındırabildiği eşitlik ve güvene karşı nasıl tartarsınız?
 - Sayfa, gözetimli sınavı bir çözüm değil bir araç olarak çerçeveler — sözlü sınav ve [[process-oriented-assessment|süreç temelli değerlendirme]] gibi alternatifler vardır. Okumaya başlamadan önce: uzak bağlamda yüksek riskli değerlendirme için hangi yaklaşımı savunurdunuz ve fikrinizi değiştirecek kanıt ne olurdu?
@@ -70,6 +70,7 @@ Uzaktan gözetimli sınav bir yelpazede var olur. **Çevrim içi gözetim** tipi
 - **Öğretim elemanları, ders dışında yapılan sınavlarda gözetimden yarar görmezler.** [[biology-degree-integrity-genai-cheating-2026|Chan ve ark. (2026)]], çekirdek zorunlu derslerinin 38 ders programının tamamını kodladıktan sonra bir [[biology-education|biyoloji]] bölümündeki 56 öğretim elemanını (%47 yanıt oranı) anket etmiş ve onlardan kullandıkları her notlandırma kategorisini akademik namussuzluğa karşı savunmasızlık bakımından derecelendirmelerini istemiştir (0 = en düşük, 4 = en yüksek savunmasızlık). Ders dışında gözetimli ve gözetimsiz sınavlar *bire bir* ortanca 3 (orta düzeyde savunmasız) olarak derecelendirilmişken, yüzyüze gözetimli sınavlar yalnızca en düşük savunmasız olarak derecelendirilen kategori olmuş (ortanca 0) ve diğer tüm kategorilerden anlamlı biçimde daha az savunmasız bulunmuştur (p_adj < ,01). Ders dışı sınavlar için kilit tarayıcılar mevcut olduğundan, sonuç, araçların maruziyeti azaltmadığına ilişkin bir algıdır — çevrim içi gözetimli sınavın yalnızca eşitsiz biçimde etkili olduğuna dair yukarıdaki inceleme kanıtıyla ve takası çelişkili kılan belgelenmiş kaygı, gizlilik ve asılsız suçlama maliyetleriyle tutarlıdır. Bahisler, aynı çalışmanın puan dağılımında görünür durumdadır: ders dışı sınavlar, onları kullanan yüzyüze derslerde notun ortanca %54,2’sini ve her dönemde onlara bel bağlayan çevrim içi derslerde %59,2’sini taşımıştır.
 - [[nursing-education|Hemşirelik]] [[assessment|öğrenci değerlendirmesinde]] uzaktan gözetimli sınava ilişkin bir kapsamlı inceleme, tek bir uygulama yerine bir yöntem yelpazesini haritalar — canlı insan gözetimi (ProctorU), web kamerası, mikrofon ve davranış işaretleme ile YZ tarayıcı uzantısı gözetimi (Honorlock), web kamerası artı kilit tarayıcı izleme (Respondus Monitor), kurumsal olarak konuşlandırılmış bir mobil gözetim uygulaması ve merkezî gözetim altında sabit test merkezi masaüstleri — ve çeşitliliğin ortak bir standartten çok altyapı ve kurumsal kapasitedeki uyuşmazlıkları yansıttığını savunur. Dâhil etme ölçütlerini yalnızca altı çalışma karşılamıştır (ABD, Birleşik Krallık, Güney Afrika ve Mısır’dan 1.567 hemşirelik öğrencisi) ve hiçbiri 2021’den önce yayımlanmamıştır. İncelemenin ortaya koyduğu şu ki gözetim, caydırıcılık *algıları* ve öğretim elemanları üzerinde ağır bir inceleme yükü üretir: web kamerası izlemesinin ve kilit tarayıcıların hileyi caydırdığına ilişkin %98–100 uzlaş, tek bir yüksek lisans hemşirelik pratik programından alınan [[self-report-measures|özbildirim]]dir; yüksek riskli YZ uyarıları %5’i geçmeden nadirdi, ancak sık küçük uyarılar, zaman alıcı inceleme gerektiren yanlış pozitifler üretti ve Güney Afrikalı öğretim elemanları etkin izleme altında devam eden namussuzluk bildirdi. Tek karşılaştırmalı performans çalışması tersi yönde işaret eder — yüzyüze gözetimli bir kohort, HESI Exit Exam ve NCLEX hazırbulunuşlukta ProctorU kohortunu anlamlı biçimde geride bıraktı — ve inceleme, gözetim ile daha dürüst öğrenme arasındaki bağlantıyı çözümlenmiş bir fayda değil açık bir soru olarak ele alır. ([[harerimana-remote-proctoring-nursing-scoping-2026|Harerimana, 2026]])
 - **Gözetimli, yüzyüze yapılan bir sınav hâlâ %44,2 oranında yüksek riskli öğrenci üretti.** Bir Türkiye kamu üniversitesindeki [[cs-education|Programlamaya Giriş]] dersinde, kopyalama, odak kaybı ve sağ tıklama olaylarını kaydeden sınav kayıtlarından 52 birinci sınıf öğrencinin 23’ü yüksek riskli olarak etiketlendi; oysa sınav gözetim altında ve bir bilgisayar laboratuvarında yapılmıştı; aynı çalışma, riski sınav içi davranıştan çok dönem başındaki LMS izlerinden tahmin eder. ([[akcapinar-ai-cheating-risk-lms-prediction-2026|Akçapınar, 2026]])
+- **Ajan tabanlı koordinasyon, insan muhakemesinin yerine geçmeyi değil bir denetim katmanı olarak önerilir.** Chibwinja ve Mtonga (2026), YZ gözetim kanıtlarını gözden geçirir ve özelleşmiş izleme ajanları, bir erişilebilirlik ve adillik ajanı ile kanıtı nihai karar yetkisini elinde tutan insan gözetmenlere hazırlayan bir orkestrasyon ajanından oluşan dört katmanlı bir model önerir. İnceleme, otomatik uyarıların uyarlamaları ya da bağlantı kesintilerini usulsüzlük olarak yanlış okuyabildiğini ve ajan tabanlı izlemenin gerçek sınavlarda hâlâ sınanmadığını not eder ([[chibwinja-agentic-ai-exam-proctoring-2026|Chibwinja ve Mtonga, 2026]]).
 
 ## Önerilen yönler
 
@@ -77,6 +78,22 @@ Uzaktan gözetimli sınav bir yelpazede var olur. **Çevrim içi gözetim** tipi
 - **Gizliliği koruyan mimari.** Kenar işleme, anonimleştirme ve cihaz üzerinde işleme, sürekli veri yakalamanın müdahale gücünü azaltır.
 - **Eşitlik farkında yayılım.** Çeşitli, coğrafi olarak kapsayıcı veri kümeleri ve düşük kaynaklı ortamlar için hafif modeller; güvenilir cihaza/bağlantıya sahip olmayan öğrenciler için erişilebilir alternatifler.
 - **Gözetlemeden önce eğitin.** Gözetimli sınavı, gerçekten gerektiren yüksek riskli durumlara saklayarak, kültür ve güven inşası yoluyla [[ai-literacy|YZ okuryazarlığı]] ve [[reducing-ai-misuse|sorumlu kullanımı]] teşvik etmeyi tercih edin.
+
+- **Ara yol olarak yapılandırılmış değerlendirme ortamları.** [[jativa-digital-exam-wellbeing-ai-2026|Jativa ve Janic (2026)]], denetimli sınavların kilit tarayıcıların ötesine geçerek onaylanmış uygulamalar, dosyalar ve web siteleri sunarken kanıtı zayıflatacak şeyleri kısıtlayan çalışma alanlarına taşınabileceğini savunur. Sağlayıcıdan gelen Schoolyear'ın Safe Exam Workspace vakası bir yılda 18.078'den 84.181 sanal masaüstü sınav oturumuna büyümüştür, ancak öğrenme çıktısı verisi bildirmez; beş testleri — geçerlilik, sınırlı erişim, insani katılım, eğitici özerkliği ve operasyonel güvenilirlik — öneri olarak kalır.
+
+## Uygulama için çıkarımlar
+
+Yöneticiler, bir gözetim platformu benimsemeden önce gerekçe belirtilmesini isteyebilir; çünkü en büyük deneme kaygının arttığını, hile eğilimi ve notların ise değişmediğini bulmuştur.
+
+Değerlendirme tasarımcıları, yüksek riskli ağırlığı sözlü, süreç temelli veya portfolyo çalışmalarına kaydırabilir ve izlemeyi gerçekten denetimli koşullar gerektiren durumlara ayırabilir.
+
+Yöneticiler, zorunlu kılmadan önce öğrencilerin bir gözetim sisteminin varsaydığı cihazlara, bağlantıya ve alana sahip olup olmadığını denetleyebilir; çünkü altyapı arızası kimin hiç değerlendirileceğine karar verebilir.
+
+Öğretim elemanları, işaretlenmiş oturumları bir puana ya da olay kaydına göre hareket etmek yerine insan incelemesine yönlendirebilir; çünkü zararsız davranış asılsız suçlamalar üretir ve işaretlenmiş bir duruş usulsüzlük kanıtı değildir.
+
+Yöneticiler, bir sağlayıcı devreye alınmadan önce yakalanan video, ses ve tuş vuruşu verileri için saklama ve itiraz koşullarını belirleyebilir.
+
+Fakülte geliştiricileri, bakış ve duruş sınıflandırıcıları bir ihlali değil bir vekili ölçtüğünden, öğrencileri sistemin gerçekte ne gözlemlediği konusunda bilgilendirebilir.
 
 ## Yaygın yanlış anlamalar
 

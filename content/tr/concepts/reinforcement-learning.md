@@ -10,7 +10,7 @@ level: [special education, k 12, higher ed]
 confidence: medium
 
 translation_of: concepts/reinforcement-learning
-source_updated: "2026-11-14T08:32:58-05:00"
+source_updated: "2026-12-15T07:57:47-05:00"
 translation_note: "Bu İngilizce sayfanın bir ana dili konuşanı tarafından gözden geçirilmemiş otomatik çevirisidir."
 contributors: [editor]
 ai_assist:
@@ -24,13 +24,13 @@ ai_assist:
     agent: hermes-agent
 connected_concepts: [intelligent-tutoring, student-experience, stem-education, self-regulated-learning, scaffolding, active-learning, edtech-platform, higher-ed, learning-analytics, open-source, pedagogical-safety, llm-training-and-fine-tuning, ai-technologies]
 connected_articles: [history-aware-student-simulation, q-learning-lab-rl-teaching, singh-eduqwen-pedagogical-rl-2026, residencyrl-clinical-rl-training-2026, learnlm-improving-gemini-learning, adaptive-scaffolding-cognitive-engagement-its, riedmann-reinforcement-learning-education-review-2026]
-updated: "2026-11-21T17:00:00-05:00"
+updated: "2026-12-26T02:59:36-05:00"
 
 ---
 
 *Bu İngilizce sayfanın bir ana dili konuşanı tarafından gözden geçirilmemiş otomatik çevirisidir.*
 
-> **Pekiştirmeli öğrenme**, YZ öğretmenlerini ve ajanları ödül sinyalleri yoluyla eğitir: [[special-r1-rl-special-education|Lee (2026)]], [[singh-eduqwen-pedagogical-rl-2026|Singh (2026)]], [[pedagogical-safety-rl|Olukolaa and Rahimi (2026)]] ve [[ai-coaching-rl-skill-development|Wang (2026)]]; RL’yi güvenlik ve beceri aktarımı dâhil [[pedagogy|pedagojik]] hedeflerle uyumlu hale getirir ([[intelligent-tutoring|akıllı özel öğretim]], [[agentic-ai|etkenik YZ]]).
+> **Pekiştirmeli öğrenme**, YZ öğretmenlerini ve ajanları ödül sinyalleri yoluyla eğitir: [[special-r1-rl-special-education|Lee (2026)]], [[singh-eduqwen-pedagogical-rl-2026|Singh (2026)]], [[pedagogical-safety-rl|Olukolaa and Rahimi (2026)]] ve [[ai-coaching-rl-skill-development|Wang (2026)]]; RL’yi güvenlik ve [[transfer-of-learning|beceri aktarımı]] dâhil [[pedagogy|pedagojik]] hedeflerle uyumlu hale getirir ([[intelligent-tutoring|akıllı özel öğretim]], [[agentic-ai|etmen YZ]]).
 
 ## Üzerinde Düşünülmesi Gereken Sorular
 
@@ -50,7 +50,7 @@ Pekiştirmeli öğrenme (RL), istenen davranışı ödüllendirerek bir ajanı e
 
 - **Pedagojik olarak uyumlu RL.** [[singh-eduqwen-pedagogical-rl-2026|EduQwen]], cevap vermek yerine *yönlendiren* bir modeli eğitmek için bir RL-SFT-RL hattı kullanır ve ödülü pedagojik hedeflerle uyumlu hale getirir; [[special-r1-rl-special-education|Lee (2026)]], RL’yi [[special-education|özel eğitim]] için öğretmen tasarımına uygular.
 - **Pedagojik öğretim takibi için RL, denetimli ince ayarı geride bırakıyor.** LearnLM’in eğitimi, tercih temelli RL’nin tek başına SFT’ye kıyasla belirgin biçimde daha etkili olduğunu bulmuştur; çünkü tercih yargıları, yalnızca öğretim etiketli denetimli verilerin kısmen karşıladığı, uzun konuşmalar boyunca bağlama bağlı ayrımları yakalar ([[learnlm-improving-gemini-learning|LearnLM Ekibi (2025)]]).
-- **Güvenlik ve beceri aktarımı.** [[pedagogical-safety-rl|Olukolaa and Rahimi (2026)]], güvenlik kısıtlarını RL temelli öğretmenliğe bütünleştirir; böylece ödül en iyilemesi öğrenenin iyiliği pahasına gerçekleşmez; [[ai-coaching-rl-skill-development|Wang (2026)]], gerçek beceri gelişimini ve aktarımını destekleyen RL güdümlü koçluğu gösterir.
+- **Güvenlik ve beceri aktarımı.** [[pedagogical-safety-rl|Olukolaa ve ark. (2026)]], güvenlik kısıtlarını RL temelli öğretmenliğe bütünleştirir; böylece ödül en iyilemesi öğrenenin iyiliği pahasına gerçekleşmez; [[ai-coaching-rl-skill-development|Wang ve ark. (2026)]], gerçek beceri gelişimini ve aktarımını destekleyen RL güdümlü koçluğu gösterir.
 - **Bir ödülün dışarıda bıraktığı, kimin fayda gördüğünü şekillendirir.** [[adaptive-scaffolding-cognitive-engagement-its|Tithi ve ark. (2026)]], sınav puanı ve zaman etkinliği üzerinden ödüllendirilen bir derin RL öğretmeninin sonrası sınavda bir BKT sezgiseliyle eşitlendiğini (her biri için A = .58, 65.7 karşısında) ancak eğitim problemlerinin yalnızca %4’ünü yapıcı hatalı örnek onarımına ayırdığını ve [[prior-knowledge|önceden bilgisi]] yüksek öğrencileri tercih ettiğini bulmuştur.
 - **Simülasyon ve pratik.** [[history-aware-student-simulation|Duan et al. (2026)]] ve [[q-learning-lab-rl-teaching|Jueng (2026)]], RL ve [[simulating-students|simüle edilmiş öğrenenleri]] [[pedagogical-agent|pedagojik ajanları]] eğitmek ve değerlendirmek için kullanır; RL’yi [[student-modeling|öğrenen modellemesi]] ve [[learning-analytics|öğrenme analitiği]] ile bağlar.
 
@@ -62,7 +62,21 @@ Pekiştirmeli öğrenme (RL), istenen davranışı ödüllendirerek bir ajanı e
 
 ## AIED tasarımına bağlantı
 
-RL, ajanın tek bir doğru yanıt değil uzun vadeli öğrenmeyi en iyilemek zorunda olduğu modern [[agentic-ai|etkenik YZ]] ve [[intelligent-tutoring|akıllı özel öğretim]] tasarımının çoğunu besler. [[llm-training-and-fine-tuning|LLM eğitimi]] (eğitim yöntemi olarak RL), [[scaffolding|i̇skeleleme]] (verimli çabayı koruyan ödül tasarımı) ve [[self-regulated-learning|öz düzenlemeli öğrenme]] (öğrenenlerin kendi stratejilerini düzenlemelerine yardım eden ajanlar) ile bağlantılıdır. Ödül tasarımı eğitim değerlerini kodladığından, AIED’de RL araştırması [[pedagogical-safety|pedagojik]] ile ve [[equity-in-ai-education|eşitlikçi]] öğretmen davranışının eşitlik kaygılarıyla sıkı biçimde bağlantılıdır.
+RL, ajanın tek bir doğru yanıt değil uzun vadeli öğrenmeyi en iyilemek zorunda olduğu modern [[agentic-ai|etmen YZ]] ve [[intelligent-tutoring|akıllı özel öğretim]] tasarımının çoğunu besler. [[llm-training-and-fine-tuning|LLM eğitimi]] (eğitim yöntemi olarak RL), [[scaffolding|i̇skeleleme]] (verimli çabayı koruyan ödül tasarımı) ve [[self-regulated-learning|öz düzenlemeli öğrenme]] (öğrenenlerin kendi stratejilerini düzenlemelerine yardım eden ajanlar) ile bağlantılıdır. Ödül tasarımı eğitim değerlerini kodladığından, AIED’de RL araştırması [[pedagogical-safety|pedagojik güvenlik]] ile ve [[equity-in-ai-education|eşitlikçi]] öğretmen davranışının eşitlik kaygılarıyla sıkı biçimde bağlantılıdır.
+
+## Uygulamaya Yönelik Çıkarımlar
+
+Program liderleri bir satıcıya ya da geliştirme ekibine bir öğretmenin ödülünün hangi davranışları puanladığını sorabilir; çünkü ödül, tasarımın neye değer verdiğini ve neyi göz ardı ettiğini belirtir.
+
+Öğretim tasarımcıları hedefi tamamlama ya da zaman etkinliği yerine öğrenme kazancına dayandırabilir ve politikanın koruması gereken yapıcı etkinliği adlandırabilir.
+
+Program liderleri yerleştirme etkilerini önceki bilgiye göre kontrol edebilir; çünkü puan ve hız üzerinden ödüllendirilen bir politika desteği zaten iyi durumda olan öğrencilere yöneltebilir.
+
+Eğitmenler güvenlik kısıtını öğretmenin ödüllendirildiği terimler arasında tutabilir; böylece katılım kazanımları öğrenenin iyi oluşunun önüne geçemez.
+
+Öğretim tasarımcıları politikayı eğitildiği tam dizi boyunca değerlendirebilir; çünkü kısa dönüş puanları doğru görünse bile bir hedef uzun bir ufuk boyunca yanlış belirtilmiş olabilir.
+
+Araştırmacılar bir çalışmanın ödül terimlerini raporlamasını ve bunları sınamasını isteyebilir; çünkü alan incelemesi birçok çalışmanın istatistiksel testi atladığını buldu.
 
 ## Yaygın yanlış anlamalar
 

@@ -1,7 +1,7 @@
 ---
 title: E-Portfolyo
 created: "2026-10-14T21:30:00-04:00"
-updated: "2026-11-29T14:02:24-05:00"
+updated: "2026-12-26T02:59:36-05:00"
 type: concept
 pedagogy: [student-engagement]
 technology: [generative-ai]
@@ -10,7 +10,7 @@ discipline: [language learning]
 level: [higher ed]
 confidence: high
 translation_of: concepts/eportfolio
-source_updated: "2026-11-22T12:10:00-05:00"
+source_updated: "2026-12-21T19:00:02-05:00"
 translation_note: "Bu İngilizce sayfanın bir ana dili konuşanı tarafından gözden geçirilmemiş otomatik çevirisidir."
 contributors: [editor]
 ai_assist:
@@ -32,7 +32,7 @@ connected_articles: [ni-lam-multiliteracies-ai-portfolio-2026, sutama-chatgpt-ep
 
 *Bu İngilizce sayfanın bir ana dili konuşanı tarafından gözden geçirilmemiş otomatik çevirisidir.*
 
-> **E-Portfolyo (e-portfolyo)** — bir öğrenenin çalışmalarının, yansıtmalarının ve başarı kanıtlarının dijital bir araya getirilmesi olup; [[assessment|Değerlendirme]], öğrenme ve değerlendirme amacıyla kullanılır. YZ çağında e-portfolyolar, nispiden **YZ’ye dayanıklı ve YZ destekli** bir değerlendirme biçimi olarak öne çıkmıştır: yalnızca nihai ürün yerine öğrenmenin *sürecini* (akıl yürütme, taslak hazırlama, yansıtma) kayda geçirdikleri için ürünün gösterge olarak çökmesi karşısında değerli olmakta ve [[generative-ai|üretici YZ]], bunların oluşturulmasını, [[feedback|geri bildirim]]ini ve değerlendirilmesini destekleyebilmektedir.
+> **E-Portfolyo (e-portfolyo)** — bir [[learners|öğrenenin]] çalışmalarının, yansıtmalarının ve başarı kanıtlarının dijital bir araya getirilmesi olup; [[assessment|Değerlendirme]], öğrenme ve değerlendirme amacıyla kullanılır. YZ çağında e-portfolyolar, nispiden **YZ’ye dayanıklı ve YZ destekli** bir değerlendirme biçimi olarak öne çıkmıştır: yalnızca nihai ürün yerine öğrenmenin *sürecini* (akıl yürütme, taslak hazırlama, yansıtma) kayda geçirdikleri için ürünün gösterge olarak çökmesi karşısında değerli olmakta ve [[generative-ai|üretici YZ]], bunların oluşturulmasını, [[feedback|geri bildirim]]ini ve değerlendirilmesini destekleyebilmektedir.
 
 ## Dikkate Alınması Gereken Sorular
 
@@ -50,10 +50,12 @@ E-portfolyolar bir tür [[authentic-assessment|otantik değerlendirme]] ve [[for
 
 ## YZ çağında e-portfolyolar
 
+Rubrikle yapılandırılmış bir GPT ajanı, öğrenci portfolyolarında karmaşık düşünmeye ilişkin öğretim elemanı sıralamalarını izleyebilir; ancak uyum beceriye göre değişir. [[portuguez-castro-genai-supported-portfolio-assessment-complex-2026|Portuguez-Castro ve Castillo-Martínez (2026)]], Peru’daki bir lisansüstü işletme okulunda 17 kohorttan 120 e-portfolyoyu analiz etti ve 12 portfolyoluk bir pilotta öğretim elemanı ile YZ puanlamalarını karşılaştırdı. Ajan, otomatik notlandırma yerine istem mühendisliğiyle işlevselleştirilen eComplex rubrik ölçütlerini kullandı. Tam uyum eleştirel ve sistemik düşünmede en güçlü, bilimsel düşünmede en zayıftı; portfolyo yansıtıcı ve etik muhakemeyi hipotez testinden daha tam yakaladı. Pilot küçük ve tek programlıdır.
+
 Araştırmalar, e-portfolyoların YZ ile verimli bütünleştirmenin ve değerlendirme tasarımının giderek merkezinde olduğunu göstermektedir.
 
 - **Portfolyo değerlendirmesi, üretici YZ’ye göreceli olarak dayanıklıdır.** [[zhan-boud-du-authentic-assessment-scoping-review-2025|Zhan, Boud & Du (2025)]], üretici YZ’ye en dayanıklı otantik değerlendirme biçimleri arasında **toplumsal katkı portfolyoları** ile denetlenebilir kaynak zincirlerine (auditable provenance chains) sahip ortaklaşa üretilmiş ürünleri belirtir. [[beyond-detection-authentic-assessment-ai-2025|Beyond detection (2025)]] de akıl yürütmeyi gerçek zamanlı, mesleki uygulamayı yansıtan biçimde sınamak için **açıklamalı portfolyolar / sözlü savunmalar / kaydedilmiş anlatımlar** önermektedir.
-- **YZ destekli portfolyo değerlendirmesi.** [[ni-lam-multiliteracies-ai-portfolio-2026|Ni & Lam (2026)]], çok okuryazarlık (multiliteracies) gelişimi için **YZ destekli portfolyo değerlendirmesine** ilişkin öğrenci algılarını inceleyerek YZ’nin portfolyo *sürecini* (geri bildirim, taslak hazırlama, yansıtma) destekleyebileceğini ve katılımı artırabileceğini, öğrencilerin ise [[ai-feedback-quality|YZ geri bildirimini]] eleştirel biçimde değerlendirdiğini göstermiştir.
+- **YZ destekli portfolyo değerlendirmesi.** [[ni-lam-multiliteracies-ai-portfolio-2026|Ni & Lam (2026)]], çok okuryazarlık (multiliteracies) gelişimi için **YZ destekli portfolyo değerlendirmesine** ilişkin öğrenci algılarını inceleyerek YZ’nin portfolyo *sürecini* (geri bildirim, taslak hazırlama, yansıtma) destekleyebileceğini ve [[student-engagement|katılımı]] artırabileceğini, öğrencilerin ise [[ai-feedback-quality|YZ geri bildirimini]] eleştirel biçimde değerlendirdiğini göstermiştir.
 - **[[language-learning|Dil öğreniminde]] ChatGPT + e-portfolyo.** [[sutama-chatgpt-eportfolio-speaking-2026|Laksana ve ark. (2026)]], EFL konuşma için ChatGPT’yi e-portfolyo değerlendirmesiyle (CEA modeli) birleştirmiştir: MANOVA, konuşma performansında (F(1)=48.554, p<.001) ve [[feedback-literacy|geri bildirim okuryazarlığı]]nda (F(1)=16.135, p<.001) anlamlı kazanımlar olduğunu göstermiş; e-portfolyolar hem konuşma becerisini hem de geri bildirimi etkin kullanma yönündeki [[metacognition|üstbilişsel]] becerileri desteklemiştir.
 - **YZ çağı değerlendirme stratejisi olarak portfolyolar.** [[responsible-assessment-ai-era-stanford-2026|Responsible assessment (2026)]], tek seferlik sınavdan **portfolyolarla sürekli yerleşik değerlendirmeye** ve yetkinlik temelli yaklaşımlara geçilmesini savunmaktadır. [[pbl-structural-conditions-ai-2026|Rowe (2026)]], ürünün gösterge olarak çökmesi durumunda ölçekli değerlendirmenin açık sorununa kısmi bir yanıt olarak portfolyoları (sözlü sınavlar ve gözlemlenen uygulamalarla birlikte) adlandırmaktadır.
 - **Değerlendirilebilir öğrenme izleri olarak portfolyolar.** [[learn-framework-responsible-genai-pbl-2026|Uden & Hwang (2026)]], LEARN çerçevesinin bir mekanizması olarak **kişisel öğrenme portfolyolarını** kullanır; bunlar, YZ bağımlılığını şeffaf ve denetlenebilir kılan değerlendirilebilir öğrenme izleridir (portfolyolar, YZ kullanımı açıklamaları).

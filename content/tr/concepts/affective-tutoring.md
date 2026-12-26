@@ -1,7 +1,7 @@
 ---
 title: Duygusal Öğretmenlik
 created: "2026-10-14T21:35:00-04:00"
-updated: "2026-11-21T17:00:00-05:00"
+updated: "2026-12-26T02:59:36-05:00"
 type: concept
 foundations: [ai-literacy]
 pedagogy: [scaffolding]
@@ -10,7 +10,7 @@ audience: [learners]
 level: [k 12, higher ed]
 confidence: medium
 translation_of: concepts/affective-tutoring
-source_updated: "2026-11-17T11:05:00-05:00"
+source_updated: "2026-12-15T17:05:00-05:00"
 translation_note: "Bu İngilizce sayfanın bir ana dili konuşanı tarafından gözden geçirilmemiş otomatik çevirisidir."
 contributors: [editor]
 ai_assist:
@@ -35,13 +35,13 @@ connected_articles: [ecnuclaw-k12-personalized-companion, epistemic-emotions-col
 - Duygularınızı algılayan ve ona yanıt veren duygusal bir öğretmen sonuçları iyileştirebilir — bir çalışma, duygusal olmayan bir öğretmene karşı +23 puanlık kazanma oranı elde etti. Ancak bu duygusal duyarlılık öğrenenin kendi etkenliğine ne kadara mal olabilir?
 - Bir öğretmende empati destekleyici hissedilebilir, yine de parasosyal bağımlılık yaratabilir veya [[metacognition|üstbilişsel]] uzaklaşmayı maskeleyebilir. Bir makine tarafından anlaşılmak hissinin öğrenmenize yardım ettiğini mi yoksa ona bağımlı mı yaptığınızı nasıl anlarsınız?
 - Fazla destekleyici öğretmenlik, [[desirable-difficulties|verimli mücadeleyi]] yönlendiren hayal kırıklığını bastırabilir. Duygusal rahatlık ne zaman öğrenmeye yardım eder ve ne zaman onu kısa devre yapar?
-- Yüz izleme dikkati işaret eder ama gerçek gizlilik endişeleri gündeme getirir. Bir öğretmen öğrenirken yüz ifadelerinizi izlemeden önce neyi bilmek isterdiniz?
+- Yüz izleme dikkati işaret eder ama gerçek [[privacy|gizlilik]] endişeleri gündeme getirir. Bir öğretmen öğrenirken yüz ifadelerinizi izlemeden önce neyi bilmek isterdiniz?
 - Tasarım ilkeleri, duygusal verinin öğrenen özerkliğini beslemesi gerektiğini — neyi ifşa ettiğinizi sizin kontrol etmeniz ve duygularınızın ne zaman çıkarıldığını bilmeniz gerektiğini — yerine koymaması gerektiğini önerir. Bir öğretmen, tespit edilen ruh halinize göre stratejisini sessizce değiştirse nasıl hissederdiniz?
 - Öğrenciler, bir YZ öğretmeninin duygusal desteğini gerçek bir ilişkiye bağlayabilir ve ona olan bağımlılığı güçlendirebilir. Gerçekten önemsen bir öğretmen ile önemseyormuş gibi görünmek üzere tasarlanmış bir öğretmen arasındaki fark nedir?
 
 ## Giriş
 
-Duygusal öğretmenlik, [[affective-computing|duygusal]] bilişimin pedagojik yarısıdır: bir sistem öğrenenin duygusal durumu hakkında bir okumaya sahip olduğunda, bu okumayla ne yapmalıdır? Tasarım sorusu, hayal kırıklığını nasıl tespit edeceğiniz değil, tespit ettiğinize inandıktan sonra neleri değiştireceğinizdir — tempoyu, ipucu düzeyini, geri bildirimin tonunu ya da duyguyu kendisiyle ele alıp alamayacağınızı. Konu, karar katmanıdır: öğretmenlerin duyguyu hangi stratejilere eşlediği, bu stratejilerin yardımcı olduğuna ilişkin kanıtlar ve geri tepebilecekleri nedenler. Bu, öğrenenin kendi empatisi hakkında değildir; o, farklı bir sonuç ve farklı bir kanıt tabanına sahiptir ([[empathy|empati]]); duygunun nasıl algılandığı hakkında da değildir ([[sensor-and-gaze-analytics|sensör ve göz analitiği]]).
+Duygusal öğretmenlik, [[affective-computing|duygusal]] bilişimin pedagojik yarısıdır: bir sistem öğrenenin duygusal durumu hakkında bir okumaya sahip olduğunda, bu okumayla ne yapmalıdır? Tasarım sorusu, hayal kırıklığını nasıl tespit edeceğiniz değil, tespit ettiğinize inandıktan sonra neleri değiştireceğinizdir — tempoyu, ipucu düzeyini, [[feedback|geri bildirimin]] tonunu ya da duyguyu kendisiyle ele alıp alamayacağınızı. Konu, karar katmanıdır: öğretmenlerin duyguyu hangi stratejilere eşlediği, bu stratejilerin yardımcı olduğuna ilişkin kanıtlar ve geri tepebilecekleri nedenler. Bu, öğrenenin kendi empatisi hakkında değildir; o, farklı bir sonuç ve farklı bir kanıt tabanına sahiptir ([[empathy|empati]]); duygunun nasıl algılandığı hakkında da değildir ([[sensor-and-gaze-analytics|sensör ve göz analitiği]]).
 
 MathBuddy, iki modalite kullanarak öğrenci duygusunu dinamik olarak modelle:
 
@@ -105,7 +105,7 @@ Duygusal öğretmenlik, [[hazra-safetutors-pedagogical-safety-2026|SafeTutors]] 
 
 **Araştırmacılar için**
 
-- Kazanma oranının hangi temele karşı ölçüldüğü bildirilmeli ve bunun karşılaştırmalı bir yargı olduğu açıkça belirtilmelidir. Ardından alanın gerçekte ihtiyaç duyduğu şey ölçülmelidir: uyarlanabilir olmayan bağlamlara aktarım, öğretmen çekildikten sonra kalıcılık ve duygusal kanal kapalıyken kazanımların sürüp sürmediği.
+- Kazanma oranının hangi temele karşı ölçüldüğü bildirilmeli ve bunun karşılaştırmalı bir yargı olduğu açıkça belirtilmelidir. Ardından alanın gerçekte ihtiyaç duyduğu şey ölçülmelidir: uyarlanabilir olmayan bağlamlara [[transfer-of-learning|aktarım]], öğretmen çekildikten sonra kalıcılık ve duygusal kanal kapalıyken kazanımların sürüp sürmediği.
 - Duygu profilleri bağımsız değişken olarak kullanılmadan önce uzman yargısına karşı doğrulanmalıdır.
 
 ## Yaygın yanlış anlamalar

@@ -1,7 +1,7 @@
 ---
 title: Vaka Temelli Öğrenme
 created: "2026-11-08T12:44:33-05:00"
-updated: "2026-12-12T17:13:49-05:00"
+updated: "2026-12-26T02:59:36-05:00"
 type: concept
 foundations: [ai-literacy, critical-thinking]
 pedagogy: [problem-based-learning, productive-failure]
@@ -11,7 +11,7 @@ level: [higher ed]
 confidence: high
 contributors: [editor]
 translation_of: concepts/case-based-learning
-source_updated: "2026-12-04T10:35:49-05:00"
+source_updated: "2026-12-15T17:05:00-05:00"
 translation_note: "Bu İngilizce sayfanın bir ana dili konuşanı tarafından gözden geçirilmemiş otomatik çevirisidir."
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
@@ -28,6 +28,8 @@ connected_articles: [trewren-ai-perioperative-case-based-learning-2026, higashit
 
 *Bu İngilizce sayfanın bir ana dili konuşanı tarafından gözden geçirilmemiş otomatik çevirisidir.*
 
+> **Vaka Temelli Öğrenme** — öğrencilerin klinik bir vaka ya da hukuki bir uyuşmazlık gibi belirli bir durumu inceleyip olgularını, kısıtlarını ve olası kararlarını analiz ederek anlayış geliştirdiği bir öğretim yaklaşımı. Öğretim elemanı tartışmayı vaka etrafında biçimlendirir.
+
 > **Sentez**: Vaka temelli öğrenme belirli vakalar üzerinden öğretir: bir hasta başvurusu, bir hukuki uyuşmazlık, bir iş kararı, bir sınıf olayı ya da bir çift karşıt örnek. Vaka bağlamı, olguları ve belirsizliği sağlar; öğretim elemanı ise onu öğrenmeye dönüştüren soruları ve tartışmayı tasarlar. Bu yaklaşım, vaka yönteminin ve [[socratic-method|Sokratik sorgulamanın]] sınıfı uzun süredir düzenlediği hukuk ve [[business-education|işletme eğitiminde]] ve klinik vakalarla simüle hastaların kontrollü pratik sağladığı [[medical-education|sağlık meslekleri eğitiminde]] yerleşik bir [[pedagogy|pedagoji]]dır. Öğrenme mekanizması [[problem-based-learning|problem temelli öğrenme]] ve [[productive-failure|verimli başarısızlık]] ile örtüşür, ama aynı şey değildir: vakalar genellikle tasarlanmış bir problem alanı olan sınırlı anlatılardır; problem temelli öğrenme ise öğrencilerin araştırdığı kötü yapılandırılmış bir problemle başlar. Yeni YZ kanıtı umut verici ama dardır. Beş vakalı bir perioperatif uygulanabilirlik çalışması, temellendirilmiş bir [[llm|LLM]]’in eğitim alanlarının sorularının %99,3’ünü (543/547) uygun biçimde yanıtladığını ve uydurulmuş içerik üretmediğini buldu. Bir hemşirelik uygulanabilirlik çalışması, [[generative-ai|ChatGPT]]’nin vaka oluşturma süresini 106 dakikadan 71 dakikaya indirdiğini ve tartışma kalitesinde ölçülebilir bir değişiklik olmadığını buldu. Altı randomize denemenin [[meta-analysis-systematic-review|meta analizi]], YZ destekli problem ve vaka temelli öğrenmenin bilgiyi ve memnuniyeti iyileştirdiğini buldu, ama yalnızca iki deneme vaka temelli öğrenmeyi test etti ve derleme biçimleri hiçbir zaman ayrı ayrı analiz etmedi. Derlem hâlâ vaka kalitesini, tartışma kolaylaştırmasını ve öğrenme çıktılarını aynı tasarımda yalıtan bir çalışmadan yoksundur.
 
 ## Dikkate Alınması Gereken Sorular
@@ -41,7 +43,7 @@ connected_articles: [trewren-ai-perioperative-case-based-learning-2026, higashit
 
 ## Giriş
 
-Vaka, sınırları çizilmiş bir tekildir. Öğrenenlere aktörleri, olguları, kısıtları olan ve genellikle varılacak bir karar ya da tanı içeren bir durum verir. Vaka kendi dersini taşımaz. Ders, öğretim elemanının sorduğu sorulardan, öğrencilerin yaptığı karşılaştırmalardan ve tartışmada dışsallaştırdıkları akıl yürütmeden gelir. Bu yüzden vaka temelli öğretim yalnızca bir okuma türü değil, bir tasarım pratiğidir.
+Vaka, sınırları çizilmiş bir tekildir. [[learners|Öğrenenlere]] aktörleri, olguları, kısıtları olan ve genellikle varılacak bir karar ya da tanı içeren bir durum verir. Vaka kendi dersini taşımaz. Ders, öğretim elemanının sorduğu sorulardan, öğrencilerin yaptığı karşılaştırmalardan ve tartışmada dışsallaştırdıkları akıl yürütmeden gelir. Bu yüzden vaka temelli öğretim yalnızca bir okuma türü değil, bir tasarım pratiğidir.
 
 Terim bir teknikler ailesini kapsar. **Vaka temelli öğrenme** genellikle bilgiyi uygulamak ve klinik ya da mesleki akıl yürütme geliştirmek için kullanılan yapılandırılmış vakaları ifade eder. **Vaka yöntemi**, temyiz kararları veya yönetsel durumlar üzerinden, çoğunlukla Sokratik sorgulamayla öğretme geleneğidir. **Vaka çalışmaları** öğretim vakaları anlamına gelebilir, ama aynı ifade bir [[research-methods-aied|araştırma tasarımı]]nı da adlandırır; bir okul üzerine vaka çalışması vaka temelli bir ders değildir. **Karşıt vakalar**, öğrenenlerden öğretim elemanının fark etmelerini istediği bir özellikte farklılaşan iki ya da daha çok örneği karşılaştırmalarını isteyerek algıyı keskinleştirir. **Vaka tartışması**, yazılı bir vakayı kolektif akıl yürütmeye dönüştüren kolaylaştırma katmanıdır.
 
@@ -53,7 +55,7 @@ Bu teknikler [[problem-based-learning|problem temelli öğrenme]], [[inquiry-bas
 
 İkinci ayrım araştırma amaçlı vaka çalışmasından gelir. [[qualitative-research|Niteliksel]] bir vaka çalışması, sınırları çizilmiş bir sistemi inceleme yöntemidir. Öğretim vakası ise tasarlanmış bir eserdir. Aynı sözcük her ikisinde de görünür ve vaka çalışmasını araştırma yöntemi olarak kullanıp vakalarla öğretim yapmayan çok sayıda çalışma vardır. Bir kavram sayfası öğretim anlamını ayrı tutmalıdır, yoksa kanıt sayısı şişer.
 
-Üçüncü ayrım vaka biçimleri arasındadır. Tam bir anlatı vakası sayfalarca sürebilir ve ciddi hazırlık gerektirebilir. Kısa bir vinyet tek bir derse ya da bir değerlendirmeye sığabilir. Karşıt vakalar kümesi, hedef bir özellikte farklılaşan örnekleri bilerek eşleştirir. Simüle vaka, öğrenene yanıt veren standart bir hasta, bir [[conversational-ai|sohbet robotu]] veya [[virtual-and-augmented-reality|sanal bir ortam]]la etkileşimli olabilir. Biçim bilişsel işi değiştirir: uzun vakalar sentez ve önceliklendirme talep eder, vinyetler tanımayı test eder, karşıt vakalar ayırt etmeyi destekler ve simülasyonlar gerçek zamanlı karar vermeyi ekler.
+Üçüncü ayrım vaka biçimleri arasındadır. Tam bir anlatı vakası sayfalarca sürebilir ve ciddi hazırlık gerektirebilir. Kısa bir vinyet tek bir derse ya da bir [[assessment|değerlendirmeye]] sığabilir. Karşıt vakalar kümesi, hedef bir özellikte farklılaşan örnekleri bilerek eşleştirir. Simüle vaka, öğrenene yanıt veren standart bir hasta, bir [[conversational-ai|sohbet robotu]] veya [[virtual-and-augmented-reality|sanal bir ortam]]la etkileşimli olabilir. Biçim bilişsel işi değiştirir: uzun vakalar sentez ve önceliklendirme talep eder, vinyetler tanımayı test eder, karşıt vakalar ayırt etmeyi destekler ve simülasyonlar gerçek zamanlı karar vermeyi ekler.
 
 ## Vakalar neden işe yarar
 
@@ -85,11 +87,25 @@ Yeni kanıt üç kullanım etrafında kümelenir: vaka üretmek, vaka sunmak ve 
 - **Vakanın hatırlanmasını değil, akıl yürütmeyi değerlendirin.** Bir gerekçe, bir ayırıcı tanı, bir karşılaştırma veya bir karar notu isteyin. Vaka olguları hakkında bir sınav geçilebilirken alttaki akıl yürütme yok olabilir.
 - **Öğretim elemanının kolaylaştırmasını tasarımın parçası olarak ele alın.** Soruların sırası, açıklamanın zamanı ve yanlış bir dönüşün ele alınışı süs değildir. Vakanın verimli bir başarısızlığa mı yoksa kafa karıştırıcı bir başarısızlığa mı dönüşeceğini bunlar belirler.
 
+## Uygulama için çıkarımlar
+
+- Öğretim elemanları, öğrencilerin savunmasını istedikleri muhakemeden başlayabilir ve bu hedefin, bir vakanın hangi olguları sağladığını, hangilerini sakladığını ve belirsizliğin nerede durduğunu belirlemesine izin verebilir.
+
+- Değerlendirme tasarımcıları, vaka ayrıntılarının tanınması yerine yargının rakip alternatiflere karşı savunulmasını isteyebilir; böylece bir kısa sınav yalnızca hatırlamayla geçemez.
+
+- Program liderleri, vaka kolaylaştırmayı ve soru tasarımını öğretim iş yükü sayabilir; çünkü yanlış bir dönüşün ele alınışı vakanın öğretip öğretmediğine ya da kafa karıştırdığına karar verir.
+
+- Öğretim tasarımcıları, vaka içi bir asistanı istemler ve ipuçları sunacak ama asla tanı ya da hukuki sonuç vermeyecek biçimde yapılandırabilir.
+
+- Öğretim üyesi geliştiricileri, öğretim elemanlarına bir vakanın gerilimini çözülmemiş bırakmayı öğretebilir; böylece öğrenciler bir okumayı doğrulamak yerine okumalar arasında seçim yapmak zorunda kalır.
+
+- Araştırmacılar, bir etkinin her iki etkene değil tek bir etkene atfedilebilmesi için vaka kalitesini ve kolaylaştırmayı aynı çalışmada bağımsız olarak değiştirebilir.
+
 ## Sınırlar ve kanıt boşlukları
 
 Kanıt belirli bir biçimde zayıftır. Perioperatif çalışma vaka temelli öğretimin öğrenmeyi iyileştirip iyileştirmediğini değil, temellendirilmiş bir modelin beş vaka hakkındaki soruları yanıtlayıp yanıtlayamadığını test eder. Hemşirelik çalışması vaka oluşturma süresini ve tartışma kalitesini dokuz öğrenciyle test eder. Meta analiz altı denemeyi havuzlar, bunlardan yalnızca ikisi vaka temelli öğrenmeyi test etmiştir ve bilgi sonucu PBL ile vaka temelli öğrenmeyi karıştırır. Hukuk ve işletme derlemeleri kullanımları ve kurumsal bağlamları betimler; vaka yönteminin etkilerini yalıtmaz. Karşıt vakalar çalışması, vaka biçimlerinin kontrollü bir karşılaştırması değil, bir ders değerlendirmesidir.
 
-Kavramsal bir risk de vardır. Bir vaka, anlayış ürettiği için değil, canlı olduğu için akılda kalabilir. Bir tartışma, öğrenciler akıl yürüttüğü için değil, konuştuğu için verimli hissettirebilir. Alan, vakayı kolaylaştırmadan, biçimi konu alanından ve anlık katılımı gecikmeli aktarımdan ayıran tasarımlara ihtiyaç duyar. O zamana kadar dürüst iddia, vakaların makul YZ desteğine sahip, iyi yerleşmiş bir mesleki pedagoji olduğudur; YZ destekli vakaların kanıtlanmış bir öğrenme avantajı olduğu değil.
+Kavramsal bir risk de vardır. Bir vaka, anlayış ürettiği için değil, canlı olduğu için akılda kalabilir. Bir tartışma, öğrenciler akıl yürüttüğü için değil, konuştuğu için verimli hissettirebilir. Alan, vakayı kolaylaştırmadan, biçimi konu alanından ve anlık katılımı gecikmeli [[transfer-of-learning|aktarımdan]] ayıran tasarımlara ihtiyaç duyar. O zamana kadar dürüst iddia, vakaların makul YZ desteğine sahip, iyi yerleşmiş bir mesleki pedagoji olduğudur; YZ destekli vakaların kanıtlanmış bir öğrenme avantajı olduğu değil.
 
 ## Yaygın yanlış anlamalar
 

@@ -1,7 +1,7 @@
 ---
 title: "YZ'nin Yaygın Olduğu Kariyerler İçin Öğrenciler Neler Öğrenmeli?"
 created: "2026-10-30T16:00:00-04:00"
-updated: "2026-12-16T21:11:41-05:00"
+updated: "2026-12-26T02:59:36-05:00"
 type: faq
 connected_faqs: [incorporating-ai-literacy, ai-anxiety-wellbeing, reducing-over-reliance, does-ai-help-students-learn]
 connected_resources: [ai-ready-learning-pathways]
@@ -13,7 +13,7 @@ methods: [quantitative-research, ai-ed-evaluation]
 research_method: [survey, case study]
 audience: [instructors, curriculum designers, administrators, faculty developers]
 level: [higher ed]
-source_updated: "2026-12-16T08:25:18-05:00"
+source_updated: "2026-12-22T08:30:00-05:00"
 translation_of: faqs/prepare-students-ai-careers
 translation_note: "Bu İngilizce sayfanın bir ana dili konuşanı tarafından gözden geçirilmemiş otomatik çevirisidir."
 contributors: [editor]
@@ -51,6 +51,8 @@ Bir meslektaşınıza vereceğiniz kısa yanıt: aracın kullanımını değil, 
 Bir işveren sinyalini izlence değişikliğine dönüştürmek, karar noktaları olan bir sürecin kendisidir. [[nyale-ai-integrated-workplaces-digital-capability-2026|Nyale (2026)]] altı aşama öneriyor — algılama, paydaş doğrulaması, program tanısı, izlence yeniden tasarımı, uygulama ve yetkinlik, sonuç gözden geçirmesi — her biri adlandırılmış bir karar yetkisi ve hesap verebilir bir çıktıyla, ve YZ'yi örüntü tespiti ile yetkinlik haritalama gibi sınırlı destek işlevleriyle sınırlıyor. Bu bir değerlendirme değil bir öneridir, ama bir danışma grubu talebinin genellikle atladığı adımları adlandırır.
 
 Bu boşluğa dair iki okuma caziptir ve ikisi de yanlıştır. Birincisi, eğitmenlerin işgücü piyasasının gerisinde olduğudur. İkincisi, işverenlerin itaat istediğidir. Daha yararlı okuma, her grubun aynı işin farklı bir yarısını betimlediği ve yalnızca bir yarısını yapabilen bir mezunun ikisine de hazır olmadığıdır. Bir sonucun neden yanlış olduğunu açıklayamayan öğrenci, iş akışına güvenen bir işverene yaramaz; yalnızca YZ çıktısını eleştirebilen öğrenci ise görevin tamamlanmasına ihtiyaç duyan bir işverene yaramaz.
+
+110 ağırlıklı olarak ABD'li işverenle yapılan daha sonraki bir karma yöntem çalışması, YZ hazırbulunuşluğunu benzer sosyo-teknik terimlerle tanımladı: göreve özgü istem yazma ve araç akıcılığı önemliydi, ama mesleki iletişim, işbirliği, insan gözetimi ve yargı da öyleydi. İşverenler yeni mezunları YZ çıktısını doğrulamada ve YZ kullanımı etiğinde yetersiz hazırlıklı olarak değerlendirdi ve çerçeveleri doğrulama ile sorumlu kullanımı temel kazanımlar haline getirdi ([[mcneill-ai-literacy-workforce-readiness-2026|McNeill ve ark. (2026)]]). Bunlar hâlâ anket ve görüşmelerden gelen algılardır, işe alma hakkında kanıt değildir; kontrol edilmesi gereken iş hakkındaki aynı izlence sorusunu güçlendirir.
 
 Bu kanıtın sınırları önemli. Bunlar anketlerden gelen bildirilmiş önceliklerdir ve rapor hiçbir izlencenin daha iyi işe alımlar, daha iyi performans ya da daha iyi ücret ürettiğini göstermiyor. Size verdiği şey, öğrencilerinizin YZ destekli bir iş akışını tartışmak yerine hiç tamamlama ve kontrol etme pratiği yapıp yapmadığını sormanız için savunulabilir bir nedendir.
 

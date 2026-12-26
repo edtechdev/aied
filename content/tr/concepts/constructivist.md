@@ -2,14 +2,14 @@
 connected_resources: [vibes-diy]
 title: "Yapılandırmacılık"
 created: "2026-10-14T21:45:00-04:00"
-updated: "2026-12-12T17:19:30-05:00"
+updated: "2026-12-26T02:59:36-05:00"
 type: concept
 foundations: [learning-design]
 pedagogy: [active-learning, collaborative-learning, experiential-learning, learning-theories, scaffolding, self-regulated-learning]
 technology: [generative-ai]
 confidence: high
 translation_of: concepts/constructivist
-source_updated: "2026-12-04T10:35:49-05:00"
+source_updated: "2026-12-21T10:51:52-05:00"
 translation_note: "Bu İngilizce sayfanın bir ana dili konuşanı tarafından gözden geçirilmemiş otomatik çevirisidir."
 contributors: [editor]
 ai_assist:
@@ -31,7 +31,7 @@ connected_articles: [lee-learner-question-types-ai-education-2026, mishra-contro
 
 *Bu İngilizce sayfanın bir ana dili konuşanı tarafından gözden geçirilmemiş otomatik çevirisidir.*
 
-> **Yapılandırmacılık** — bilginin bir öğretmenden ya da sistemden pasif biçimde alınmak yerine, deneyim, yansıtma ve etkileşim yoluyla öğrenen tarafından etkin olarak inşa edildiğini ileri süren [[learning-theories|öğrenme kuramı]]. [[ai-education|Eğitimde yapay zeka]] alanında yapılandırmacılık, yapay zeka araçlarının öğrenenlerin kendi bilgi inşasını — istek metni yazma ([[prompt-engineering|prompting]]), sorgulama ve [[scaffolding|i̇skeleleme]] — desteklemesi gerektiği tasarım bağlılığının altında yatar; bunun yerine onlar adına [[cognitive-offloading|bilişsel işi]] üstlenmesi gerektiği değil.([[ai-vocational-education-training-review|Deutscher, 2026]])([[genai-mindtool-generative-learning|Dabbagh and Fake, 2026]])
+> **Yapılandırmacılık** — bilginin bir öğretmenden ya da sistemden pasif biçimde alınmak yerine, deneyim, [[reflection|yansıtma]] ve etkileşim yoluyla öğrenen tarafından etkin olarak inşa edildiğini ileri süren [[learning-theories|öğrenme kuramı]]. [[ai-education|Eğitimde yapay zeka]] alanında yapılandırmacılık, yapay zeka araçlarının [[learners|öğrenenlerin]] kendi bilgi inşasını — istek metni yazma ([[prompt-engineering|prompting]]), sorgulama ve [[scaffolding|i̇skeleleme]] — desteklemesi gerektiği tasarım bağlılığının altında yatar; bunun yerine onlar adına [[cognitive-offloading|bilişsel işi]] üstlenmesi gerektiği değil.([[ai-vocational-education-training-review|Deutscher, 2026]])([[genai-mindtool-generative-learning|Dabbagh and Fake, 2026]])
 
 ## Üzerinde Düşünülebilecek Sorular
 
@@ -64,9 +64,12 @@ Kuram üzerindeki bir sınır, yapılandırmacılığın insan merkezli epistemi
 - **Öğretim yerine inşa.** Yapıcılık, [[teacher-role|öğretmenlik]] yapılandırılmış bilişsel öğretmenlere karşı, anlayışyı projeler ve deneyler yoluyla inşa eden [[agentic-ai|özerk ajanlar]] olarak konumlandırır.
 - **Modern [[edtech-platform|edtech]] alanındaki soy hattı.** Logo’nun yaratıcı, elle yapılan inşaya verdiği önem [[game-based-learning|oyun temelli öğrenme]], [[project-based-learning|proje temelli öğrenme]], [[educational-robotics|robotik]] (LEGO Mindstorms, [[cs-education|Scratch]], programlanabilir tuğlalar) ve daha geniş yapıcı hareketin temelini oluşturur.
 - **Yapay zekada yapılandırmacı miras.** Yapıcılık, yapay zeka araçlarının yanıt veren öğretmenler yerine **inşa edilecek malzemeler** olarak hizmet etmesi gerektiğini ima eder — öğrenenin yönlendirdiği düşünme araçları ve yaratıcı ortak yapıcılar. Bu, üretken yapay zeka [[genai-mindtool-generative-learning|mindtool]] çerçevesinin ve öğrenme süreci üzerinde [[agency|öğrenen etkenliğini]] koruyan tasarım bağlılıklarının doğrudan atasıdır.([[educational-robotics-pathways-2026|McLaughlin, 2026]])
-- **Üretken YZ döneminde yapıcılık: kod değil, model yazmayla öğrenmek.** Kod üreten yapay zekanın gelişi yapıcılığı zayıflatmak yerine bir tasarım yanıtı olarak *yeniden canlandırmıştır*. Gousopoulos’un **Üretken YZ ile Öğrenmek İçin Kodlama (Code-to-Learn with Generative AI — CtL-GenAI)** çerçevesi, yapay zeka ile yazılım inşa eden ortaöğretim son sınıf öğrencileri için yapıcılığı, bilişsel yük kuramını, [[self-regulated-learning|öz düzenlemeli öğrenme]], [[icap-framework|ICAP]] etkileşim modelini, [[productive-failure|verimli başarısızlığı]] ve [[sociocultural-learning|sosyokültürel]] iskelelemeyi bütünleştirir. Çerçevenin örgütleyici iddiası — **“YZ kodu yazar, ama modeli öğrenci yazar”** — inşa hedefini yeniden çerçeveler: üretken YZ kod yazmanın sözdizimsel işini üstlendiğinde, öğrenenin inşası kodun ifade ettiği *kavramsal modeli* kurmaya ve hata ayıklamaya kayar. CtL-GenAI, model yazarlığını dört yüzeyi ve gözlemlenebilir göstergeler taşıyan sıralı düzeyleri olan bir yapı olarak tanımlar ve bu tür öğrenmenin gerçekten meydana gelip gelmediğini sınamak için kısmi kredi veren, yanlışlanabilir bir ölçüm modeli biçimselleştirir.([[code-to-learn-genai-artifact-construction-2026|Gousopoulos, 2026]])([[ai-writes-code-student-writes-model-2026|Gousopoulos, 2026]]) Bu, yapıcılığın klasik “paylaşılabilir bir şey yap ve hata ayıkla” ilkesinin, öğrencinin yaptığı ve üzerinde yansıttığı yapıtın salt kaynak kodu değil, görünür kılınmış bir zihinsel model olması biçiminde güncellenmiş hâlidir — ve iddianın ampirik olarak sınanabilir olması için kuramı açık bir ölçüm programına bağlar.
+- Yapıcılık, aynı zamanda yapma sürecine katılan üretken sistemleri açıklamak üzere de genişletiliyor. [[lee-living-generative-considering-constructionist-learning-2026|Lee ve Budwig (2026)]], eğitim araştırmasının üretken YZ'yi statik bir araç olarak ele aldığını, oysa sosyoteknik ekolojiler içinde ortak-yapıcı bir varlık olarak anlaşılmasının daha doğru olduğunu savunur. Yapıcılık ve Kartezyen sonrası üst kuramdan yararlanarak, öğrenme, etkenlik ve kimliğin etkileşim yoluyla ortaya çıktığı süreç-ilişkisel bir açıklama önerir ve bedenlenmiş ile tasarım temelli araştırmayı önerir; mini derleme yeni veri bildirmez.
+- **Üretken YZ döneminde yapıcılık: kod değil, model yazmayla öğrenmek.** Kod üreten yapay zekanın gelişi yapıcılığı zayıflatmak yerine bir tasarım yanıtı olarak *yeniden canlandırmıştır*. Gousopoulos’un **Üretken YZ ile Öğrenmek İçin Kodlama (Code-to-Learn with Generative AI — CtL-GenAI)** çerçevesi, yapay zeka ile yazılım inşa eden [[secondary-education|ortaöğretim]] son sınıf öğrencileri için yapıcılığı, [[cognitive-load-theory|bilişsel yük kuramını]], [[self-regulated-learning|öz düzenlemeli öğrenme]], [[icap-framework|ICAP]] etkileşim modelini, [[productive-failure|verimli başarısızlığı]] ve [[sociocultural-learning|sosyokültürel]] iskelelemeyi bütünleştirir. Çerçevenin örgütleyici iddiası — **“YZ kodu yazar, ama modeli öğrenci yazar”** — inşa hedefini yeniden çerçeveler: üretken YZ kod yazmanın sözdizimsel işini üstlendiğinde, öğrenenin inşası kodun ifade ettiği *kavramsal modeli* kurmaya ve hata ayıklamaya kayar. CtL-GenAI, model yazarlığını dört yüzeyi ve gözlemlenebilir göstergeler taşıyan sıralı düzeyleri olan bir yapı olarak tanımlar ve bu tür öğrenmenin gerçekten meydana gelip gelmediğini sınamak için kısmi kredi veren, yanlışlanabilir bir ölçüm modeli biçimselleştirir.([[code-to-learn-genai-artifact-construction-2026|Gousopoulos, 2026]])([[ai-writes-code-student-writes-model-2026|Gousopoulos, 2026]]) Bu, yapıcılığın klasik “paylaşılabilir bir şey yap ve hata ayıkla” ilkesinin, öğrencinin yaptığı ve üzerinde yansıttığı yapıtın salt kaynak kodu değil, görünür kılınmış bir zihinsel model olması biçiminde güncellenmiş hâlidir — ve iddianın ampirik olarak sınanabilir olması için kuramı açık bir ölçüm programına bağlar.
 
 Yapıcılık böylece hem bir öğrenme kuramı hem bir eleştiridir: eğitimin amacının mevcut bilgi yapılarını yeniden üretmek değil, öğrenenleri onları inşa etmek ve dönüştürmek için güçlendirmek olduğunu savunur — bu durum, eğitimde yapay zekanın yerleşik hiyerarşileri pekiştirdiği mi yoksa onlara meydan okuduğu mu sorusuna ilişkin açık sonuçları olan bir duruştur.
+
+Levin, Semenov ve Gorsky (2026), üretken yapay zekayı hesaplamanın dizinsel bir kipi olarak ele alan ve öğrenmenin merkezine gezinme, yapıtlar ve konuşma geçmişini yerleştiren bir Yeni Yapıcılık önerir; çerçeve kuramsaldır ve araç yapıtı üretebildiğinde yapıcılık tasarımının nasıl yanıt vermesi gerektiğini sorar ([[levin-new-constructionism-papert-peirce-2026|Levin ve ark., 2026]]).
 
 ## Yapılandırmacılık ve eğitimde yapay zeka
 
@@ -114,12 +117,12 @@ Bu, [[icap-framework|ICAP]] hiyerarşisini yansıtır — yapılandırmacı ve e
 
 Yapılandırmacılık, YZ okuryazarlığının kendisinin nasıl öğretildiğini de şekillendirir. Bilgi inşa ediliyorsa, YZ okuryazarlığı modeller hakkında ders vererek değil, yapay zekayı etkin biçimde kullanarak, eleştirerek ve onunla inşa ederek edinilir — yapıtlar üreterek, çıktıları sorgulayarak ve etkileşim üzerine yansıtarak.([[hingle-collaborative-ai-literacy-2025|Hingle and Johri, 2025]]) Bu durum [[ai-literacy|YZ okuryazarlığı]] salt bilgi gövdesi değil, etkin ve katılımcı bir yetkinlik olarak konumlandırır ve yapılandırmacılığı [[critical-thinking|eleştirel düşünme]] ile ve öğrenenlerin yapay zeka karşısındaki karşılaşmalarında [[agency|öğrenen etkenliği]] ile bağlar.
 
-## Tasarım ve araştırma için çıkarımlar
+## Uygulama için çıkarımlar
 
 1. **Yapılandırmacı etkinliği koruyun.** Yapay zeka, öğrenenin kendi düşünmesini iskelemelidir — istem yapmalı, soru sormalı ve desteklemelidir — onu onun adına gerçekleştirmemelidir. Tasarımcılar aracın öğrenenin yapılandırmacı çabasını artırıp artırmadığını yoksa onun yerine mi geçtiğini sormalıdır.([[generative-refusal-ai-tools-for-thought|Kang, 2026]])
 2. **[[icap-framework|ICAP]] mercezini kullanın.** ICAP, etkileşimi yapılandırmacı, etkileşimli, etkin ve pasif kiplere ayırır — yapay zeka etkileşimlerinin pasif tüketim yerine gerçekten yapılandırmacı ve etkileşimli kipleri mi çağrıştırdığını değerlendirmek için kullanın. Tasarımcılar, öğrenme hedefinin gerekli gördüğü yerlerde daha derin (yapılandırmacı ve etkileşimli) kipleri tercih etmelidir.([[hingle-collaborative-ai-literacy-2025|Hingle and Johri, 2025]])
 3. **Kuram ve uygulamayı hizalayın.** Araştırmacılar, yapay zekanın “işe yarayıp yaramadığına” değil, bir öğrenme kuramını *nasıl* somutlaştırdığına bakmalı ve “adı yapılandırmacı, uygulaması davranışçı” uçurumunu denetlemelidir.([[ai-vocational-education-training-review|Deutscher, 2026]])
-4. **Öğrenen etkenliğini ve aktarımı inceleyin.** Yapılandırmacı bağlılıklar, yalnızca yakın dönem sınav kazanımlarını değil, öğrenenlerin inşa ettikleri anlayışı aktarıp aktaramadıklarını ve bağımsız olarak uygulayıp uygulayamadıklarını da değerlendirmeyi gerektirir.([[research-methods-aied|AIED’de araştırma yöntemleri]])
+4. **Öğrenen etkenliğini ve aktarımı inceleyin.** Yapılandırmacı bağlılıklar, yalnızca yakın dönem sınav kazanımlarını değil, öğrenenlerin inşa ettikleri anlayışı [[transfer-of-learning|aktarıp aktaramadıklarını]] ve bağımsız olarak uygulayıp uygulayamadıklarını da değerlendirmeyi gerektirir.([[research-methods-aied|AIED’de araştırma yöntemleri]])
 
 ## Yaygın yanlış anlamalar
 

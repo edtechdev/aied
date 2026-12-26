@@ -1,7 +1,7 @@
 ---
 title: "Pedagojik İşbirliği"
 created: "2026-10-14T08:06:00-04:00"
-updated: "2026-12-12T17:15:44-05:00"
+updated: "2026-12-26T02:59:36-05:00"
 type: concept
 foundations: [agency, curriculum-design, learning-design, teacher-role]
 pedagogy: [collaborative-learning, pedagogical-partnerships, pedagogy, student-engagement]
@@ -10,7 +10,7 @@ audience: [instructors, learners, instructional designers, administrators]
 level: [higher ed, k 12]
 confidence: high
 translation_of: concepts/pedagogical-partnerships
-source_updated: "2026-12-04T10:35:49-05:00"
+source_updated: "2026-12-15T07:57:47-05:00"
 translation_note: "Bu İngilizce sayfanın bir ana dili konuşanı tarafından gözden geçirilmemiş otomatik çevirisidir."
 contributors: [editor]
 ai_assist:
@@ -37,7 +37,7 @@ connected_articles: [guided-inquiry-genai-course-policy-2026, lo-co-creating-cus
 ## Dikkate Alınması Gereken Sorular
 
 - Bir kurs, ödev ya da politika tasarladığınızda kararları tipik olarak kim verir — ve kimin bakış açısı dışarıda kalır? Bu kararlardan en çok etkilenen kişiler gerçek işbirlikçiler olsaydı ne değişirdi?
-- Yaygın bir varsayım, öğrencilerin öğretim tasarımına katkıda bulunacak uzmanlıktan yoksun olduğudur. Oysa işbirliği [[research-methods-aied|research]], öğrencilerin öğrenen olarak kendi deneyimlerinin uzmanı olduğunu savunur. Bir öğrencinin meşru deneyimsel uzmanlığı ile akademik personelin disiplin uzmanlığı arasındaki sınır nerede?
+- Yaygın bir varsayım, öğrencilerin öğretim tasarımına katkıda bulunacak uzmanlıktan yoksun olduğudur. Oysa işbirliği [[research-methods-aied|research]], öğrencilerin [[learners|öğrenen]] olarak kendi deneyimlerinin uzmanı olduğunu savunur. Bir öğrencinin meşru deneyimsel uzmanlığı ile akademik personelin disiplin uzmanlığı arasındaki sınır nerede?
 - "İşbirliği" sözcüğü, gerçek güç farklarını gizleyebilir — bir kursu "eş tasarlamaya" davet edilen öğrenci yine de notlar ve referanslar için öğretmene bağımlıdır. Bir işbirliğini performatif değil gerçek kılan koşullar nelerdir?
 - Üretici yapay zeka çağında öğrenciler sıklıkla aldatıcı ya da mağdur olarak çerçevelenir. Onları YZ kullanımı ve politikasının tasarımında ortaklar olarak yeniden çerçevelemek, hem üretilen araçları hem de eğitimcilerin öğrencilerle kurduğu konuşmaları nasıl değiştirebilir?
 - İşbirliği bütün sınıflara, küçük gruplara ya da bireylere uzanabilir. Hangi biçim en eşitlikli olanıdır ve daha geniş katılımı sınırlayan pratik ve kaynak kısıtları nelerdir?
@@ -84,7 +84,7 @@ Bu alanlar çekirdek bir iddiayı paylaşır: [[ai-education|AI in education]] i
 Pedagojik işbirliği, birkaç komşu kavramla ilişkilidir ama onlardan ayrıdır:
 
 - **[[agency|Learner agency]] ve [[self-directed-learning|öz yönlendirilmiş öğrenme]]:** İşbirliği, öğrencilere ne ve nasıl öğrendiklerine dair bir ses vererek öğrenen etkenliğini destekler ve öz yönelimli öğrenmeyle örtüşür. Bununla birlikte işbirliği temelde *ilişkiseldir* — etkenlik ve yönelim, izolasyonda değil öğretmen–öğrenci ilişkisi yoluyla ortaya çıkar. Bazı çerçeveler bunu, iki taraftan birinde değil öğrenci ile öğretmen arasındaki ilişkide var olan "paylaşılan etkenlik" olarak kavramsallaştırır.
-- Anastasia (2026), böyle bir işbirliğinin gerektirdiği sekiz koşulu adlandırır — öğretmen varlığı, güven, psikolojik güvenlik, diyalog, ses ve seçim, anlamlı geri bildirim, yansıtma ve paylaşılan sorumluluk — ve yalnızca seçimin özerkliği yaratmadığını savunur: öğrencilere seçenekler sunulabilir ama bunları kullanmak için gereken bilgi, özgüven ya da psikolojik güvenlikten yoksun olabilirler ([[anastasia-shared-agency-partnership-framework-2026|Anastasia (2026)]]).
+- Anastasia (2026), böyle bir işbirliğinin gerektirdiği sekiz koşulu adlandırır — öğretmen varlığı, güven, psikolojik güvenlik, diyalog, ses ve seçim, anlamlı [[feedback|geri bildirim]], [[reflection|yansıtma]] ve paylaşılan sorumluluk — ve yalnızca seçimin özerkliği yaratmadığını savunur: öğrencilere seçenekler sunulabilir ama bunları kullanmak için gereken bilgi, özgüven ya da psikolojik güvenlikten yoksun olabilirler ([[anastasia-shared-agency-partnership-framework-2026|Anastasia (2026)]]).
 - **[[collaborative-learning|i̇şbirlikçi öğrenme]]:** İkisi de birlikte çalışmayı içerir, ancak işbirlikçi öğrenme tipik olarak öğrencilerin tasarlanmış bir etkinlik içinde *birbirleriyle* öğrenmesini ifade eder; pedagojik işbirliği ise öğrencileri ve personeli eğitimin *tasarımı* üzerinde işbirliği yapmaya odaklar.
 - **[[student-engagement|öğrenci kavraması]]:** İşbirliği, katılımın derin bir biçimidir; ancak katılım bir öğrencinin öğrenmeye dahil olmasını tanımlarken, işbirliği öğrencilerin o öğrenmeyi şekillendirmeye dair sorumluluğu paylaştığı değişmiş bir güç ilişkisini tanımlar.
 - **[[teacher-role|öğretmenlik]]:** İşbirliği, öğretmenin rolünü bilginin tek otoritesi ve kapı bekçisi olmaktan, akademik personelin uzmanlığını azaltmadan, eş tasarımcı ve entelektüel rehbere dönüştürür.
@@ -103,7 +103,7 @@ Pedagojik işbirliği, birkaç komşu kavramla ilişkilidir ama onlardan ayrıd�
 
 - **Mentorluk iki yönde de işleyebilir.** Columbia’nın 14 bölümüne yayılan 20 bursiyer ve 15 stajyerlik bir programda stajyerler öğretim elemanlarına YZ araçlarını öğretirken öğretim elemanları disipliner standartları öğretmiş ve çiftlerin çoğu bir Çevirmen modeline yerleşmiştir ([[learning-by-collaborating-ai-research-mentorship-2026|Zheng (2026)]]).
 
-## Pratik çıkarımlar
+## Uygulama için çıkarımlar
 
 Pedagojik işbirliğini benimsemek isteyen eğitimciler ve kurumlar için araştırma şunu öne sürer:
 

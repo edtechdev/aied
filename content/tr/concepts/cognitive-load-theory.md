@@ -1,7 +1,7 @@
 ---
 title: "Bilişsel Yük Kuramı"
 created: "2026-12-12T17:37:41-05:00"
-updated: "2026-12-13T23:47:00-05:00"
+updated: "2026-12-26T02:59:36-05:00"
 type: concept
 foundations: [cognitive-offloading]
 pedagogy: [cognitive-load-theory, worked-examples, scaffolding, desirable-difficulties]
@@ -10,7 +10,7 @@ audience: [instructors, instructional designers, researchers]
 level: [higher ed, secondary]
 confidence: high
 translation_of: concepts/cognitive-load-theory
-source_updated: "2026-12-13T11:40:00-05:00"
+source_updated: "2026-12-21T06:13:49-05:00"
 translation_note: "Bu İngilizce sayfanın bir ana dili konuşanı tarafından gözden geçirilmemiş otomatik çevirisidir."
 contributors: [editor]
 ai_assist:
@@ -24,7 +24,7 @@ connected_articles: [wenzel-conversational-ai-feedback-cognitive-load-game-2026,
 
 *Bu İngilizce sayfanın bir ana dili konuşanı tarafından gözden geçirilmemiş otomatik çevirisidir.*
 
-> **Bilişsel yük kuramı** — tek bir kısıt üzerine kurulu bir öğretim anlatısı: çalışma belleği aynı anda yalnızca birkaç yeni öğe tutar, oysa uzun süreli bellek bir uzmanın çok sayıda öğeyi tek bir öğe gibi ele almasını sağlayan şemaları tutar. Çalışma belleğini aşırı yükleyen öğretim, yaratmaya çalıştığı şema inşasını engeller. Kuram YZ eğitiminde önemlidir çünkü bir aracın aynı anda yapabileceği iki şeyi ayırır: yolda duran işi kaldırmak ve asıl amaç olan işi kaldırmak.
+> **Bilişsel yük kuramı** — tek bir kısıt üzerine kurulu bir öğretim anlatısı: çalışma belleği aynı anda yalnızca birkaç yeni öğe tutar, oysa uzun süreli bellek bir uzmanın çok sayıda öğeyi tek bir öğe gibi ele almasını sağlayan şemaları tutar. Çalışma belleğini aşırı yükleyen öğretim, yaratmaya çalıştığı şema inşasını engeller. Kuram [[ai-education|YZ eğitiminde]] önemlidir çünkü bir aracın aynı anda yapabileceği iki şeyi ayırır: yolda duran işi kaldırmak ve asıl amaç olan işi kaldırmak.
 
 > **Kanıt tabanına dair bir uyarı.** Bilişsel yük kuramı kavramsal ve yöntemsel gerekçelerle eleştirilmiştir. Üç yük türü öğretimden önce birbirinden ayırt edilemez; bu da her sonucun sonradan açıklanmasına izin verir ve kuramın toplanabilirlik ile ölçüm varsayımları desteklenmez. Çalışmaların çoğu yükü tek bir öz değerlendirmeyle ölçer. Kuramın arkasındaki laboratuvar görevleri kısadır ve bulgularının birçoğu sınıflarda küçülür ya da tersine döner ([Holton, 2009](https://edtechdev.wordpress.com/2009/11/16/cognitive-load-theory-failure/)).
 
@@ -56,17 +56,19 @@ Alışıldık sınıflandırma içsel yükü (öğrenene göre öğe etkileşimi
 
 Bu sınıflandırma revize edilmiştir. Sweller ve arkadaşlarının 2019’daki yeniden ifadesi germane yükü bağımsız bir kaynak olarak bırakmış ve onu öğrenenin içsel işlemeye ayırdığı çalışma belleği kaynakları olarak ele almıştır. Aşağıdaki ikisi dahil birçok ampirik makale hâlâ üç ayrı ölçü bildirir ve fark onları okurken önemlidir: “germane yük”teki bir artış, öğrenenin materyal üzerinde daha çok çalıştığı anlamına gelebilir, üçüncü bir yük türünün ortaya çıktığı değil.
 
-Kuramın en keskin öngörüsü uzmanlık tersine dönme etkisidir: yeni başlayana yardımcı olan rehberlik, şemayı zaten taşıyan birine engel olabilir, çünkü rehberlik artık gereksizdir ve yine de işlenmesi gerekir. Bu, öğrenenler hakkında değil öğretim hakkında bir öngörüdür ve döngüde bir araçla sınanabilir.
+Kuramın en keskin öngörüsü uzmanlık tersine dönme etkisidir: yeni başlayana yardımcı olan rehberlik, şemayı zaten taşıyan birine engel olabilir, çünkü rehberlik artık gereksizdir ve yine de işlenmesi gerekir. Bu, [[learners|öğrenenler]] hakkında değil öğretim hakkında bir öngörüdür ve döngüde bir araçla sınanabilir.
 
 ## Üretken YZ her yüke ne yapıyor
 
-[[wu-genai-use-patterns-knowledge-organization-2026|Wu ve arkadaşları (2026)]], 1.157 Çinli üniversite öğrencisine yakın tarihli bir ders görevi hakkında soru sormuş ve işbölümünü ikiye ayırmıştır. İkame edici kullanım çekirdek analizi, akıl yürütmeyi ya da içerik üretimini araca teslim eder; büyütücü kullanım ise öğrenci göreve devam ederken açıklamalardan, ipuçlarından ve geri bildirimden yararlanır. İkisi de algılanan aşırı yükü (β = −0,159 ve −0,252) ve dışsal yükü (β = −0,223 ve −0,227) düşürmüştür. Bu noktadan sonra keskin biçimde ayrışırlar.
+[[wu-genai-use-patterns-knowledge-organization-2026|Wu ve arkadaşları (2026)]], 1.157 Çinli [[higher-ed|üniversite]] öğrencisine yakın tarihli bir ders görevi hakkında soru sormuş ve işbölümünü ikiye ayırmıştır. İkame edici kullanım çekirdek analizi, akıl yürütmeyi ya da içerik üretimini araca teslim eder; büyütücü kullanım ise öğrenci göreve devam ederken açıklamalardan, ipuçlarından ve geri bildirimden yararlanır. İkisi de algılanan aşırı yükü (β = −0,159 ve −0,252) ve dışsal yükü (β = −0,223 ve −0,227) düşürmüştür. Bu noktadan sonra keskin biçimde ayrışırlar.
 
 İkame, materyali anlamaya ve bütünleştirmeye harcanan *daha az* çabayı öngörmüştür (β = −0,228); büyütme daha çok çabayı (β = 0,303). Bu çaba, öğrencilerin bilgilerini sonradan ne kadar düzenli bulduğunun en güçlü öngörücüsü olmuştur (β = 0,533 ve varyansın %38,9’u açıklanmıştır) ve aracılı yollar aynı bölünmeyi izlemiştir: ikame için yatırım üzerinden −0,121, büyütme için 0,162. Yükü hafifletmek ve bilişsel işi yapmak iki ayrı sonuçtur ve bir araç birincisini sağlarken ikincisini kaldırabilir.
 
-[[wenzel-conversational-ai-feedback-cognitive-load-game-2026|Wenzel, Geiger ve Liening (2026)]], 234 öğrenci ve 1.147 haftalık gözlemle beş haftalık bir işletme simülasyonunda erişimi kullanımdan ayırmıştır. Yalnızca sohbet ajanı geri bildirimi sağlamak ne dışsal yükü (β = .071, p = .481) ne de germane yükü (β = .019, p = .807) değiştirmiştir. Düzenli kullanan öğrenciler, kullanmayanlardan (β = −.468, p < .001) ve kontrolden (β = −.253, p = .028) daha yüksek germane yük bildirmiş; dışsal yük ise ne erişimle ne kullanımla hiç düşmemiştir.
+[[wenzel-conversational-ai-feedback-cognitive-load-game-2026|Wenzel, Geiger ve Liening (2026)]], 234 öğrenci ve 1.147 haftalık gözlemle beş haftalık bir işletme simülasyonunda erişimi kullanımdan ayırmıştır. Yalnızca [[conversational-ai|sohbet ajanı]] geri bildirimi sağlamak ne dışsal yükü (β = .071, p = .481) ne de germane yükü (β = .019, p = .807) değiştirmiştir. Düzenli kullanan öğrenciler, kullanmayanlardan (β = −.468, p < .001) ve kontrolden (β = −.253, p = .028) daha yüksek germane yük bildirmiş; dışsal yük ise ne erişimle ne kullanımla hiç düşmemiştir.
 
 Bu çalışmanın içindeki örüntü kuramsal olarak ilginç olandır. İçsel yük dışsal yükü sürüklemiştir (β = .647), [[metacognition|üst bilişsel öz düzenleme]] germane yükü sürüklemiştir (β = .363) ve dışsal yük germane yükle olumsuz ilişkiliydi (β = −.178); kuramın belirttiği de budur. Her iki yük de beş hafta boyunca düştü (dışsal β = −.388); bu, katılım ölçüsünde değil bilişsel bir ölçüde görünen bir yenilik etkisidir.
+
+İçerikle hizalı mizah, görevi kaldırmadan içsel yükü düşürebilir. [[xie-lightening-load-effects-agent-generated-2026|Xie, Liu ve Hu (2026)]], 116 Çinli üniversite öğrencisiyle ve içerikle ilgili mizah ya da nötr açıklamalar ile açık uçlu veya kapalı uçlu sorular sunan üretken bir YZ öğretim ajanıyla 2 × 2 bir deney yürüttü. Mizah, dışsal yükü yükseltmeden veya germane yükü düşürmeden içsel bilişsel yükü azalttı ve bilgi kalıcılığı ile içsel motivasyonu iyileştirdi; soru biçiminin anlamlı bir etkisi yoktu.
 
 ## Yardım yüke dönüştüğünde
 
@@ -74,23 +76,27 @@ Bu çalışmanın içindeki örüntü kuramsal olarak ilginç olandır. İçsel 
 
 Diğer deneyler etkiyi sınırlar. Daha zor görevler içsel yükü yükseltmiş ve yeni başlayanlara yaklaşık iki kat daha fazla zarar vermiş, ama destek değerini kendi başına tersine çevirmemiştir. Kişiselleştirilmiş hesap erişimi zayıf öğrenenlere yardımcı olmuş ve güçlü olanlara zarar vermemiştir. Uzmanlık arttıkça azalan yarar, tersine dönmeyle aynı şey değildir ve ikinci duruma yalnızca rehberlik koşulu ulaşmıştır.
 
-[[hahn-ai-worked-examples-physics-undergraduate-2026|Hahn ve arkadaşları (2026)]] sunum sorusunu doğrudan sınamıştır. Dokuz uygulama grubundaki 86 lisans öğrencisi bir Gauss yasası problemini sohbet robotu aracılığıyla verilen akıllı çözümlü örnek, eşleştirilmiş statik çözümlü örnek ya da ders metniyle çözmüştür. Üçü de iyileşmiş ve koşullar ayrışmamıştır. Dört hafta sonra, küçültülmüş ve kendi kendini seçen bir örneklemde statik örnek ders metnini geçmiş ve iki çözümlü örnek koşulu hâlâ farklılaşmamıştır. Serbest seçimli ev ödevinde öğrencilerin %62-71’i yalnızca statik örneği, en fazla %8’i yalnızca sohbet robotunu kullanmıştır.
+[[hahn-ai-worked-examples-physics-undergraduate-2026|Hahn ve arkadaşları (2026)]] sunum sorusunu doğrudan sınamıştır. Dokuz uygulama grubundaki 86 [[undergraduate-education|lisans]] öğrencisi bir Gauss yasası problemini sohbet robotu aracılığıyla verilen akıllı çözümlü örnek, eşleştirilmiş statik çözümlü örnek ya da ders metniyle çözmüştür. Üçü de iyileşmiş ve koşullar ayrışmamıştır. Dört hafta sonra, küçültülmüş ve kendi kendini seçen bir örneklemde statik örnek ders metnini geçmiş ve iki çözümlü örnek koşulu hâlâ farklılaşmamıştır. Serbest seçimli ev ödevinde öğrencilerin %62-71’i yalnızca statik örneği, en fazla %8’i yalnızca sohbet robotunu kullanmıştır.
 
 Gana’da 86 son sınıf [[secondary-education|lise]] öğrencisiyle yapılan yarı deneysel bir çalışma aynı örüntüye uyar: çözmek yerine istemde bulunmak ve soru sormak için kurulmuş üretken bir iskele, geometri ispat puanlarını kontrole karşı yükseltmiş ve kazanç başlangıç düzeyine göre düzeltildikten sonra da sürmüştür ([[genai-cognitive-scaffold-geometric-reasoning-2026|Boateng ve ark., 2026]]). Yalnızca [[visualization|görselleştirme]] ispat becerisi kurmamıştır, yani iskele gösterim değil rehberlik sağlamıştır.
 
 Başka bir deyişle yük için tasarlamak en yeni sunum mekanizmasını gerektirmez. Statik çözümlü örnek kuramın reçetesini zaten uygular ve konuşma sürümü ölçülebilir öğrenme eklememiştir.
 
+Doğrulamanın kendisi görevden daha pahalıya geldiğinde yardım da yüke dönüşür. 538 Çinli üniversite öğrencisiyle üç dalgalı bir ankette [[ye-ai-verification-burden-academic-exhaustion-2026|Ye ve Zhao (2026)]], YZ destekli çalışmanın iki maliyetini ayırır: doğrulama yükü, yani bir iddianın inandırıcı olup olmadığını belirleme çabası, ve etkileşim parçalanması, yani görev sürekliliğinin bozulması. Üç çıktı özelliğinin tümü her ikisini de yükseltti; çelişki en güçlü biçimde (0,300 ve 0,273). Doğrulama yükü aşırı yükle daha güçlü ilişki gösterdi (0,226’ya karşı 0,329) ve duygusal tükenme kopmaya giden en güçlü doğrudan yoldu (0,286). Algılanan alan bilgisi, yükten aşırı yüke giden yolları yalnızca hafifçe tamponladı (−0,093 ve −0,071).
+
+70 programlama acemisiyle bir deney, dinamik bir LLM ajanının içsel yükü korurken dışsal yükü düşürdüğünü ve germane yükü yükselttiğini buldu; çalışmanın koşulları birlikte paketlendiğinden yükler yalnızca modele değil uyarlanabilir tasarıma bağlanır ([[pan-flow-experience-programming-llm-agent-2027|Pan vd., 2027]]).
+
 ## YZ ile yük için tasarlamak
 
-En açık olumlu vaka, çözmek yerine istemde bulunmak için kurulmuş bir araçtır. 86 Ganalı lise son sınıf öğrencisiyle yapılan yarı deneysel bir çalışmada, temsiller üreten ve gerekçelendirme soruları soran üretken bir YZ iskelesi, geometri akıl yürütme ve ispat puanlarını 12,37’den 21,74’e çıkarmış, kontrol kazancı çok daha küçük kalmış ve avantaj ANCOVA altında da sürmüştür. Araç temsil yükünü taşımış, argümanı öğrenciye bırakmıştır.
+En açık olumlu vaka, çözmek yerine istemde bulunmak için kurulmuş bir araçtır. 86 Ganalı lise son sınıf öğrencisiyle yapılan yarı deneysel bir çalışmada, temsiller üreten ve gerekçelendirme soruları soran [[generative-ai|üretken YZ]] iskelesi, geometri akıl yürütme ve ispat puanlarını 12,37’den 21,74’e çıkarmış, kontrol kazancı çok daha küçük kalmış ve avantaj ANCOVA altında da sürmüştür. Araç temsil yükünü taşımış, argümanı öğrenciye bırakmıştır.
 
 Bundan çıkan tasarım kuralı dar ve sınanabilirdir. Dışsal yükü kaldırın — belirsiz talimatlar, bölünmüş dikkat, gereksiz açıklama, kaybolan bir dosyanın aranması. Bir araç daha hızlı yapabilecek olsa bile şemayı kuran işlemeyi koruyun. Uzmanlığa göre kalibre edin, çünkü aynı rehberlik bir öğrenci için iskele, bir diğeri için vergidir.
 
-[[englmeier-ai-scaffolding-self-paced-learning-2025|Englmeier’in (2025)]] kendi hızında YZ ortamları anlatısı aynı noktanın düzenleyici sürümünü ekler: kendi hızında biçimlerde zorlanan öğrenenler yalnızca motivasyonda değil [[self-regulated-learning|planlama ve izlemede]] farklılaşır, bu yüzden iskeleleme içerik sunumunu değil düzenlemeyi hedeflemelidir.
+[[englmeier-ai-scaffolding-self-paced-learning-2025|Englmeier’in (2025)]] kendi hızında YZ ortamları anlatısı aynı noktanın düzenleyici sürümünü ekler: kendi hızında biçimlerde zorlanan öğrenenler yalnızca [[motivation|motivasyonda]] değil [[self-regulated-learning|planlama ve izlemede]] farklılaşır, bu yüzden iskeleleme içerik sunumunu değil düzenlemeyi hedeflemelidir.
 
 ## Kuramın tartışmalı olduğu yerler
 
-**Ölçüm.** Yük genellikle öz bildirimdir ve üç kategori pratikte birbirinden ayrılmakta zordur. Yusuf’un yazarları, tam da farklı davrandıkları için ayrı ölçmeyi savunur: dışsal yük desteğin gereksiz hale gelip gelmediğini izlerken içsel yük görev taleplerini izlemiştir. Tek bir “güçlük” puanı ikisini birbirine karıştırırdı.
+**Ölçüm.** Yük genellikle [[self-report-measures|öz bildirimdir]] ve üç kategori pratikte birbirinden ayrılmakta zordur. Yusuf’un yazarları, tam da farklı davrandıkları için ayrı ölçmeyi savunur: dışsal yük desteğin gereksiz hale gelip gelmediğini izlerken içsel yük görev taleplerini izlemiştir. Tek bir “güçlük” puanı ikisini birbirine karıştırırdı.
 
 **Yapı statüsü.** Germane yükün 2019’daki rütbe kaybı, kuramın üç manşet kategorisinden birini mimariden çıkarmıştır. Onu hâlâ bildiren çalışmalar zorunlu olarak yanlış değildir, ama bir okur katsayıları karşılaştırmadan önce makalenin kuramın hangi sürümünü kullandığını denetlemelidir.
 
@@ -100,7 +106,7 @@ Bundan çıkan tasarım kuralı dar ve sınanabilirdir. Dışsal yükü kaldır�
 
 **Zaman.** [[critical-thinking-paradox-genai-learning-2026|Lin ve Al-Hada (2026)]] *bilişsel borç*tan söz eder: destekli bölümü aşan, yardımsız performansta olası bir birikimli azalma. Tek oturumluk yük ölçüleri bunu göremez ve bu yapı, rahat bir oturumu öğrenmenin zayıf kanıtı saymak için ana nedendir.
 
-**Rastgele bir deneme, yük azalmasını yardım isteğe bağlı olduğunda ve atanan metne çıpalandığında buluyor.** [[cognitive-load-genai-reading-rct-2027|Veng ve Rutherford (2026)]], 92 İngilizce dil öğrencisine istatistik metinleri okurken bir sohbet robotuna isteğe bağlı erişim verdi; bu, aynı açılır yük anketlerini yanıtlayan etkin bir denetim grubuna ve her zamanki gibi devam eden bir gruba karşı sınandı. Kavrayış her ikisinin de üzerine çıktı ve anlamlı dolaylı etkiyi taşıyan tek yol dışsal yük yolu oldu: dışsal yük düştü, germane yük yükseldi ve içsel yük kımıldamadı. Fark tasarımdadır: erişim isteğe bağlıydı ve atanan metne çıpalanmıştı, böylece yardım okumanın kendisini ikame etmek yerine okumanın tıkandığı yere geldi.
+**Rastgele bir deneme, yük azalmasını yardım isteğe bağlı olduğunda ve atanan metne çıpalandığında buluyor.** [[cognitive-load-genai-reading-rct-2027|Veng ve Rutherford (2026)]], 92 [[language-learning|İngilizce dil öğrencisine]] istatistik metinleri okurken bir sohbet robotuna isteğe bağlı erişim verdi; bu, aynı açılır yük anketlerini yanıtlayan etkin bir denetim grubuna ve her zamanki gibi devam eden bir gruba karşı sınandı. Kavrayış her ikisinin de üzerine çıktı ve anlamlı dolaylı etkiyi taşıyan tek yol dışsal yük yolu oldu: dışsal yük düştü, germane yük yükseldi ve içsel yük kımıldamadı. Fark tasarımdadır: erişim isteğe bağlıydı ve atanan metne çıpalanmıştı, böylece yardım okumanın kendisini ikame etmek yerine okumanın tıkandığı yere geldi.
 
 ## Uygulama için çıkarımlar
 

@@ -1,7 +1,7 @@
 ---
 title: Verimli Başarısızlık
 created: "2026-10-14T21:20:00-04:00"
-updated: "2026-12-14T00:18:00-05:00"
+updated: "2026-12-26T02:59:36-05:00"
 type: concept
 foundations: [cognitive-offloading]
 pedagogy: [desirable-difficulties, inquiry-based-learning, learning-theories, metacognition, problem-based-learning, scaffolding]
@@ -9,7 +9,7 @@ technology: [generative-ai, learning-analytics]
 assessment: [feedback, learning-gains]
 confidence: high
 translation_of: concepts/productive-failure
-source_updated: "2026-12-13T11:40:00-05:00"
+source_updated: "2026-12-15T07:57:47-05:00"
 translation_note: "Bu İngilizce sayfanın bir ana dili konuşanı tarafından gözden geçirilmemiş otomatik çevirisidir."
 contributors: [editor]
 ai_assist:
@@ -31,7 +31,7 @@ connected_articles: [kim-ai-productive-failure-adult-2026, puech-pedagogical-ste
 
 *Bu İngilizce sayfanın bir ana dili konuşanı tarafından gözden geçirilmemiş otomatik çevirisidir.*
 
-> **Verimli Başarısızlık (VB)** — [[constructivist|constructivist theory]] dayalı ve Manu Kapur tarafından geliştirilen bir öğretim yaklaşımı; öğrenenleri, **henüz öğrenmedikleri** kavramları hedefleyan problemlerle karşı karşıya getirir ve doğrudan öğretimden *önce* çözüm üretmek için uğraşmalarını sağlar (Kapur, 2008; Kapur & Bielaczyc, 2012). Başarısızlığı kaçınılacak bir şey olarak görmek yerine, VB ilk uğraşı ve hatayı güçlü bir katalizör olarak ele alır: öğrenenler [[prior-knowledge|ön bilgi]] etkinleştirir ve farklılaştırır, [[misconceptions|YZ hakkında yanlış kanılar]] yüzeye çıkarır ve sonraki öğretimden daha iyi öğrenmeye hazırlanır — daha derin anlayışa, daha iyi kalıcılığa ve gelişmiş [[transfer-of-learning|bilgi aktarımı]] götürür.
+> **Verimli Başarısızlık (VB)** — [[constructivist|constructivist theory]] dayalı ve Manu Kapur tarafından geliştirilen bir öğretim yaklaşımı; [[learners|öğrenenleri]], **henüz öğrenmedikleri** kavramları hedefleyan problemlerle karşı karşıya getirir ve doğrudan öğretimden *önce* çözüm üretmek için uğraşmalarını sağlar (Kapur, 2008; Kapur & Bielaczyc, 2012). Başarısızlığı kaçınılacak bir şey olarak görmek yerine, VB ilk uğraşı ve hatayı güçlü bir katalizör olarak ele alır: öğrenenler [[prior-knowledge|ön bilgi]] etkinleştirir ve farklılaştırır, [[misconceptions|YZ hakkında yanlış kanılar]] yüzeye çıkarır ve sonraki öğretimden daha iyi öğrenmeye hazırlanır — daha derin anlayışa, daha iyi kalıcılığa ve gelişmiş [[transfer-of-learning|bilgi aktarımı]] götürür.
 
 ## Düşünülmesi Gerekenler
 
@@ -61,7 +61,7 @@ VB çerçevesi, **dolaylı başarısızlık**, **çözüm çeşitliliği** ve **
 Verimli başarısızlık, hata merkezli öğrenme kuramının daha geniş bir ailesi içindedir ve kavram sayfası bu ilgili fikirleri kapsar:
 
 ### Hatalardan öğrenme
-Hatalı işleme, özellikle öğrenenlere anlayışları üzerinde yansıtmak ve yeniden düzenlemek için fırsat verildiğinde, kalıcılığa ve kavramsal değişime yardımcı olabilir (Kapur, 2008; Schwartz & Martin, 2004). YZ çağında bu, öğrencilerin doğrudan düzeltme almaktansa kendi hatalarını teşhis edip düzelttikleri sistemlerde işlevselleşir — örneğin YZ’nin yönlendirilmiş ipuçları verdiği ve öğrenenlerin doğru çözümü çıkardığı, bilişsel yükü azaltan ve özerk düzeltmeyi destekleyen [[lukesova-clue-before-correction-2026|clue-before-correction]] görevleri. Ayrıntılı geri bildirim, yalnızca doğrulama içeren geri bildirimden belirgin biçimde daha yüksek [[learning-gains|öğrenme kazanımları]] üretir (Hattie & Timperley) ve geri bildirimin zamanlaması önemlidir.
+Hatalı işleme, özellikle öğrenenlere anlayışları üzerinde yansıtmak ve yeniden düzenlemek için fırsat verildiğinde, kalıcılığa ve kavramsal değişime yardımcı olabilir (Kapur, 2008; Schwartz & Martin, 2004). YZ çağında bu, öğrencilerin doğrudan düzeltme almaktansa kendi hatalarını teşhis edip düzelttikleri sistemlerde işlevselleşir — örneğin YZ’nin yönlendirilmiş ipuçları verdiği ve öğrenenlerin doğru çözümü çıkardığı, [[cognitive-load-theory|bilişsel yükü]] azaltan ve özerk düzeltmeyi destekleyen [[lukesova-clue-before-correction-2026|clue-before-correction]] görevleri. Ayrıntılı geri bildirim, yalnızca doğrulama içeren geri bildirimden belirgin biçimde daha yüksek [[learning-gains|öğrenme kazanımları]] üretir (Hattie & Timperley) ve geri bildirimin zamanlaması önemlidir.
 
 **Hatalar, denetimli bir YZ destekli kodlama görevinde müfredattı.** [[shen-ai-skill-formation-2026|Shen ve Tamkin (2026)]], geliştiricilerin yeni bir Python kütüphanesini bir GPT-4o asistanıyla ya da onsuz öğrenmesini sınamıştır; desteksiz grup medyan olarak üç hatayla karşılaşırken destekli grupta bu bir oldu (Q1–Q3: 2,0–5,0 karşı 0,0–3,0). Asistanın ortadan kaldırdığı hatalar, korutinlerin anlaşılmasını zorunlu kılan kütüphaneye özgü hatalardı; örneğin bekletilmemiş bir korutin ya da bir fonksiyonun beklendiği yerde geçirilen bir korutin nesnesi. Desteksiz grup daha sonra YZ’siz yapılan bir sınavda %17 daha yüksek puan aldı; en büyük fark hata ayıklamada, en küçük fark kod okumadaydı ve üretilen kodu kopyalamak yerine yeniden yazmak hiçbir farkı kapattırmadı. Yazarlar bağımsız hata çözümünü mekanizma olarak yorumlamış, ancak ölçtükleri şeyin aracılık değil bir alaka olduğunu belirtmişlerdir.
 
@@ -71,7 +71,7 @@ Yararlı bir ayrım: **hatalar** tipik olarak (sıklıkla dikkatsizlikten veya a
 ### Düzeltici geri bildirimin rolü
 Hatalardan öğrenme, öğrenenlerin neyin yanlış olduğunu ve nedenini görmelerine yardımcı olan geri bildirime bağlıdır. Doğru cevabı vermekten ziyade (öğrenenleri düzeltmeye yönlendiren) ipucu temelli ve ayrıntılı geri bildirim daha etkilidir — [[feedback|geri bildirim]] kuramını doğrudan verimli başarısızlık tasarımına ve [[intelligent-tutoring|AI tutors]] öğrenci hatalarına nasıl yanıt vermesi gerektiğine bağlayan bir içgörü.
 
-**İpucu önce avantajının, ipuçlarının ayrıntılandırmayı ikame ettiği bir sınırı vardır.** Multimedia İlkesi'ni öğrenen 302 ABD'li üniversite öğrencisiyle yapılan randomize bir karşılaştırmada, ipucu önce gelen bir tasarım yanıtı daha sonraki başarısız bir denemeye kadar sakladı. Bu tasarım, ilk denemede yanıtı, açıklamayı ve öz-düzenleme önerilerini veren geri bildirime 20 puanlık bir testte .85 puan farkla yenildi (SE = .35, p = .044); buna karşılık her iki YZ kolu da eğitimcilerin yazdığı sabit geri bildirimle eşleşti ([[cao-one-layer-two-layer-ai-feedback-2026|Cao et al. (2026)]]). Kaybeden kol, öğrenenin ihtiyaç duyduğu açıklamayı saklıyordu; clue-before-correction çalışmaları ise ipuçlarını çıplak bir yanıtla karşılaştırır. Kazanç, saklamaya değil ayrıntılandırmaya aittir.
+**İpucu önce avantajının, ipuçlarının ayrıntılandırmayı ikame ettiği bir sınırı vardır.** Multimedia İlkesi'ni öğrenen 302 ABD'li [[higher-ed|üniversite]] öğrencisiyle yapılan randomize bir karşılaştırmada, ipucu önce gelen bir tasarım yanıtı daha sonraki başarısız bir denemeye kadar sakladı. Bu tasarım, ilk denemede yanıtı, açıklamayı ve [[self-regulated-learning|öz-düzenleme]] önerilerini veren geri bildirime 20 puanlık bir testte .85 puan farkla yenildi (SE = .35, p = .044); buna karşılık her iki YZ kolu da eğitimcilerin yazdığı sabit geri bildirimle eşleşti ([[cao-one-layer-two-layer-ai-feedback-2026|Cao et al. (2026)]]). Kaybeden kol, öğrenenin ihtiyaç duyduğu açıklamayı saklıyordu; clue-before-correction çalışmaları ise ipuçlarını çıplak bir yanıtla karşılaştırır. Kazanç, saklamaya değil ayrıntılandırmaya aittir.
 
 ## Eğitimde verimli başarısızlık ve YZ
 
@@ -86,15 +86,15 @@ Hatalardan öğrenme, öğrenenlerin neyin yanlış olduğunu ve nedenini görme
 
 Bu, verimli başarısızlığı [[ai-ed-evaluation|eğitimde YZ’yi değerlendirme]] için merkezi bir mercek yapar: soru YZ’nin yardımcı olup olmadığı değil, **kalıcı öğrenmenin inşa edildiği uğraşı koruyan** biçimde yardımcı olup olmadığıdır.
 
-**İncelenecek hata öğrencinin değil, modelin hatası olabilir.** [[error-based-instruction-challenge-ai-stem-2026|Agastine ve Badhri Narayanaa (2026)]], önceden atanmış 12 fizik sınıfındaki 480 öğrenciye YZ açıklamalarını karşılaştıran dört oturum verdi: bir grup doğru açıklamalarla çalıştı, diğeri bulunup düzeltilmesi gereken yerleştirilmiş hatalar içeren açıklamalarla. Hata eleştirisi koşulu, başlangıç düzeyi düzeltmesinden sonra YZ okuryazarlığında ve kavramsal anlayışta daha fazla kazanç elde etti ve 459 öğrencinin girdiği gecikmeli YZ'siz aktarım testinde yaklaşık dört buçuk puanlık bir sınıf düzeyi avantajını korudu. Öğrencilere makinenin muhakemesini denetlemeyi öğretmek, önce başarısız olmalarını gerektirmeyen bir verimli başarısızlık türüdür.
+**İncelenecek hata öğrencinin değil, modelin hatası olabilir.** [[error-based-instruction-challenge-ai-stem-2026|Agastine ve Badhri Narayanaa (2026)]], önceden atanmış 12 [[physics-education|fizik]] sınıfındaki 480 öğrenciye YZ açıklamalarını karşılaştıran dört oturum verdi: bir grup doğru açıklamalarla çalıştı, diğeri bulunup düzeltilmesi gereken yerleştirilmiş hatalar içeren açıklamalarla. Hata eleştirisi koşulu, başlangıç düzeyi düzeltmesinden sonra [[ai-literacy|YZ okuryazarlığında]] ve kavramsal anlayışta daha fazla kazanç elde etti ve 459 öğrencinin girdiği gecikmeli YZ'siz aktarım testinde yaklaşık dört buçuk puanlık bir sınıf düzeyi avantajını korudu. Öğrencilere makinenin muhakemesini denetlemeyi öğretmek, önce başarısız olmalarını gerektirmeyen bir verimli başarısızlık türüdür.
 
-## Öğretmenler ve öğretim tasarımı için çıkarımlar
+## Uygulama için çıkarımlar
 
-- **Araç kullanımını ilk denemenin arkasına kapı olarak koyun.** Griffin ve James, öğretimden önce deneme düzeninin tek bir [[assessment|değerlendirme görevi]] içinde uygulanmasını önerir: öğrenci desteksiz bilgiden taslak yazar, sonra bir araç seçer, sonra hangi önerilerin uygulanacağına karar verir ve son olarak sahipliği onaylar. Taslağı tarihli bir kapı hâline getirmek, sıralamayı umut edilecek bir eğilim olmaktan çıkarıp öğretim elemanının denetleyebileceği bir şeye dönüştürür. Yazarlar ayrıca örnek yanıtları ve model cevapları sohbet botlarıyla aynı listeye koyar ve öğrenciler göreve yeltenmeden önce bunlardan birinin yayımlanmasının taslak uğraşını ortadan kaldırdığını savunur ([[griffin-silver-platter-productive-struggle-2025|Griffin ve James, 2025]]).
+- **Araç kullanımını ilk denemenin arkasına kapı olarak koyun.** Griffin ve James, öğretimden önce deneme düzeninin tek bir [[assessment|değerlendirme görevi]] içinde uygulanmasını önerir: öğrenci desteksiz bilgiden taslak yazar, sonra bir araç seçer, sonra hangi önerilerin uygulanacağına karar verir ve son olarak sahipliği onaylar. Taslağı tarihli bir kapı hâline getirmek, sıralamayı umut edilecek bir eğilim olmaktan çıkarıp öğretim elemanının denetleyebileceği bir şeye dönüştürür. Yazarlar ayrıca örnek yanıtları ve model cevapları [[conversational-ai|sohbet botları]]yla aynı listeye koyar ve öğrenciler göreve yeltenmeden önce bunlardan birinin yayımlanmasının taslak uğraşını ortadan kaldırdığını savunur ([[griffin-silver-platter-productive-struggle-2025|Griffin ve James, 2025]]).
 
 - **Öğretimden önce uğraş için tasarım yapın.** Öğrenme sırasını, öğrencilerin doğrudan öğretmeden önce problemlere yeltendikleri, sonra pekiştirme yaptıkları biçimde düzenleyin — geleneksel önce öğretim yaklaşımı yerine.
 - **Çözümleri stratejik olarak saklayın.** Öğrenenleri bilişsel olarak bağlı tutan ipuçları, ipucu temelli bilgiler ve yönlendirici sorularla iskeleleyin ([[socratic-method|sokratik yöntem]]), cevapları teslim etmek yerine.
-- **İskelelemek için YZ kullanın, ikame etmeyin.** Doğrudan olmayan destek veren, verimli uğraşı koruyan ve hataları yansıtma için yüzeye çıkaran — cevap veren olmayan — YZ araçları seçin ve yapılandırın. Bu hem öğretmen tasarımına (LLM’lerin yönlendirilmesi) hem sınıf uygulamasına uygulanır.
+- **İskelelemek için YZ kullanın, ikame etmeyin.** Doğrudan olmayan destek veren, verimli uğraşı koruyan ve hataları [[reflection|yansıtma]] için yüzeye çıkaran — cevap veren olmayan — YZ araçları seçin ve yapılandırın. Bu hem öğretmen tasarımına (LLM’lerin yönlendirilmesi) hem sınıf uygulamasına uygulanır.
 - **Başarısızlığın duygusal yanına dikkat edin.** [[affective-computing|duygusal tasarım]], deneme için güvenli bir alan ve hata korkusunu azaltmak esastır — verimli başarısızlık, öğrenenlerin uğraşmaya ve başarısız olmaya istekli olmasını gerektirir.
 - **Hata çözümlemesini öğrenmeye yerleştirin.** Öğrencilerden, hataları öğrenme kazanımlarına dönüştürmek için ayrıntılı/ipucu temelli geri bildirim kullanarak kendi (veya YZ’nin) cevaplarının *neden* yanlış olduğunu teşhis etmelerini isteyin.
 - **Hataları yanlışlardan pedagojik olarak ayırt edin.** Tüm başarısızlıklar eşit verimli değildir; yanlışların ele almayı değer yanlış kanıları yansıtıp yansıtmadığına dikkat edin.

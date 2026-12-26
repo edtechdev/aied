@@ -9,9 +9,9 @@ confidence: medium
 connected_concepts: [learner-identity, student-engagement, well-being, motivation, collaborative-learning, group-work, equity-in-ai-education, student-support-and-success, human-ai-collaboration, anxiety-and-stress]
 connected_articles: [genai-student-belonging-mathematics-2026, xu-ses-ai-schoolwork-adolescents-2026, nixon-social-cost-ai-teammate-2026, studente-chatbot-design-international-students-2026, ampt-math-personalization-genai-2026, vu-perceived-tutor-identity-ai-human-2026, kondrashev-educator-ai-agent-communication-2026, liu-genai-sel-mapping-review-2026, folk-dunn-chatbot-companionship-loneliness-2026, ai-chatbot-collective-efficacy-collaborative-learning]
 created: "2026-11-28T18:50:00-05:00"
-updated: "2026-11-28T18:50:00-05:00"
+updated: "2026-12-26T02:59:36-05:00"
 translation_of: concepts/belonging
-source_updated: "2026-11-28T16:10:00-05:00"
+source_updated: "2026-12-15T07:57:47-05:00"
 translation_note: "Bu İngilizce sayfanın bir ana dili konuşanı tarafından gözden geçirilmemiş otomatik çevirisidir."
 contributors: [editor]
 ai_assist:
@@ -71,9 +71,9 @@ Birincisi, öğrencilerin takıldıklarında kime döndüğü. [[xu-ses-ai-schoo
 
 Üçüncüsü zamanlama. [[studente-chatbot-design-international-students-2026|Studente'nin görüşmeleri]] topluluk oluşumunu, akademik baskılar zirveye çıkmadan önceki ilk haftalara yerleştirir. Dönem ortasına planlanan bir aidiyet müdahalesi yanlış aya nişan alır.
 
-## Pratik rehberlik
+## Uygulamaya Yönelik Çıkarımlar
 
-- **İnsan teması için bütçe ayırın.** İlişkisel işi — geri bildirim görüşmeleri, küçük grup yoklamaları, öğrencileri adlarıyla anma — YZ'nin içine almaması gereken ders parçası olarak ele alın ve neyi otomatikleştireceğinize karar verirken bunu söyleyin.
+- **İnsan teması için bütçe ayırın.** İlişkisel işi — [[feedback|geri bildirim]] görüşmeleri, küçük grup yoklamaları, öğrencileri adlarıyla anma — YZ'nin içine almaması gereken ders parçası olarak ele alın ve neyi otomatikleştireceğinize karar verirken bunu söyleyin.
 - **Öğrencileri materyalde temsil edin.** Kişiselleştirilmiş problem bağlamları ve öğrencilerin kendi yaşamlarından alınan örnekler, genel övgünün yapamadığı aidiyet işini yapar.
 - **Grup çalışmasında karşılıklılığı koruyun.** Bir model bir gruba katılırsa ona sınırlı bir rol verin ve öğrencilerin hâlâ birbirlerinin üzerine inşa edip etmediğini, yalnızca üretip üretmediğini kontrol edin.
 - **İlk ayı izleyin.** Çabayı erken topluluk oluşumuna yönlendirin, özellikle uluslararası ve gündüzlü öğrenciler için; izolasyon belirtilerini beklemeyin.

@@ -9,9 +9,9 @@ confidence: high
 connected_concepts: [technology-acceptance-model, motivation, academic-integrity, ai-misuse-learning-harm, self-efficacy, social-norms-ai-use, trust, student-ai-interaction, psychology-education, anxiety-and-stress]
 connected_articles: [gomargana-tpb-ethical-genai-use-indonesia-2026, zhang-ai-learning-tools-tpb-high-school-2026, liu-genai-truthful-declaration-tpb-deterrence-2026, genai-learning-procrastination-planned-behavior-2026, gonsalves-student-non-compliance-ai-declarations-2025, intentions-academic-misconduct-gait-2026, genai-chatgpt-adoption-ethics-students-2026, sheridan-teaching-academics-genai-plans-2026, xiong-teachers-ai-attitudes-chinese-higher-ed-2026, capability-decision-model-teacher-readiness-2026, feng-ai-literacy-psychological-dimensions-2026, hoya-preservice-teachers-ai-usage-tam-2026, yang-ai-dialogue-agents-educational-games-2026, senali-extending-theory-planned-behaviour-explain-2026]
 created: "2026-11-28T18:50:00-05:00"
-updated: "2026-11-28T18:50:00-05:00"
+updated: "2026-12-26T02:59:36-05:00"
 translation_of: concepts/theory-of-planned-behavior
-source_updated: "2026-11-28T16:10:00-05:00"
+source_updated: "2026-12-21T03:14:57-05:00"
 translation_note: "Bu İngilizce sayfanın bir ana dili konuşanı tarafından gözden geçirilmemiş otomatik çevirisidir."
 contributors: [editor]
 ai_assist:
@@ -43,11 +43,15 @@ Planlı davranış teorisi bu soruyu üç inanç ve bir niyetle yanıtlar ve eğ
 
 **Tutum**, kişinin kendi değerlendirmesidir ve bu literatürde genellikle en güçlü öngörücüdür. [[liu-genai-truthful-declaration-tpb-deterrence-2026|Liu ve arkadaşları (2026)]], YZ kullanımının doğru bildirilmesini iyi bir şey sayan öğrencilerin bunu amaçlama olasılığının en yüksek olduğunu, sosyal baskı ve hissedilen kontrolün önünde geldiğini buldu. Pratik okuma gösterişsizdir: bir bildirim kuralı tuzak olarak deneyimleniyorsa, hiçbir uygulama mekanizması öğrencilerin ona uymayı istemesini sağlamaz.
 
-**Öznel norm**, kişinin başkalarının ne beklediğine dair inancıdır ve okul çağındaki öğrenciler için en uzağa giden beklenti çoğu zaman bir yetişkinin beklentisidir. [[zhang-ai-learning-tools-tpb-high-school-2026|Zhang'ın (2026) lise öğrencileriyle anketinde]], öğretmenlerin, [[parents-and-families|ebeveynlerin]] ve akranların ne beklediği niyeti, öğrencilerin kendi becerilerine duyduğu güvenden daha güçlü öngördü. Dolayısıyla YZ konusunda sessiz kalan bir öğretmenler odası ya da onu kopya sayan bir ebeveyn, okulun bir politikası olsun olmasın normatif iş yapıyordur.
+**Öznel norm**, kişinin başkalarının ne beklediğine dair inancıdır ve okul çağındaki öğrenciler için en uzağa giden beklenti çoğu zaman bir yetişkinin beklentisidir. [[zhang-ai-learning-tools-tpb-high-school-2026|Zhang'ın (2026) lise öğrencileriyle anketinde]], öğretmenlerin, [[parents-and-families|ebeveynlerin]] ve akranların ne beklediği niyeti, öğrencilerin kendi becerilerine duyduğu güvenden daha güçlü öngördü. Dolayısıyla YZ konusunda sessiz kalan bir öğretmenler odası ya da onu [[academic-integrity|kopya]] sayan bir ebeveyn, okulun bir politikası olsun olmasın normatif iş yapıyordur.
 
 **Algılanan davranışsal kontrol**, davranışı yerine getirebileceğine dair inançtır — becerinin kendisi değil, o beceriye sahip olma ve onu kullanma serbestliği duygusu. [[gonsalves-student-non-compliance-ai-declarations-2025|Gonsalves ve arkadaşları (2025)]], bildirmemeyi büyük ölçüde bilgisizlik değil kasıt olarak betimler; bunu sonuç korkusu ve bildirmenin adil ele alınacağına dair kuşku sürükler. Güvenle bildiremeyeceğine inanan öğrenciler, dürüstlük hakkında soyut olarak ne düşünürlerse düşünsünler bildirmez.
 
-Sıralama sabit değildir. [[generative-ai|Üretken YZ]]yi hâlihazırda kullanan 560 Endonezyalı üniversite öğrencisiyle [[gomargana-tpb-ethical-genai-use-indonesia-2026|Gomargana ve arkadaşlarının (2026)]] anketi, algılanan davranışsal kontrolü tutumun önüne koydu, ikisi birden modele girdiğinde öznel normlara anlamlı özgün bir ilişki bırakmadı ve etik kaygının niyeti yalnızca hafifçe kıstığını buldu. Öğrencilerin araca sahip olduğu ve onunla yetkin hissettiği yerde modeli yetenek taşır; erişimi ve izni bir yetişkinin kontrol ettiği okul ortamlarında normatif yol genişler. Dolayısıyla bir öğretmenin hareket ettirebileceği kaldıraç çoğu zaman kimin eyleme geçmesine izin verildiğini belirleyen kaldıraçtır.
+Sıralama sabit değildir. [[generative-ai|Üretken YZ]]yi hâlihazırda kullanan 560 Endonezyalı [[higher-ed|üniversite]] öğrencisiyle [[gomargana-tpb-ethical-genai-use-indonesia-2026|Gomargana ve arkadaşlarının (2026)]] anketi, algılanan davranışsal kontrolü tutumun önüne koydu, ikisi birden modele girdiğinde öznel normlara anlamlı özgün bir ilişki bırakmadı ve [[ethics|etik]] kaygının niyeti yalnızca hafifçe kıstığını buldu. Öğrencilerin araca sahip olduğu ve onunla yetkin hissettiği yerde modeli yetenek taşır; erişimi ve izni bir yetişkinin kontrol ettiği okul ortamlarında normatif yol genişler. Dolayısıyla bir öğretmenin hareket ettirebileceği kaldıraç çoğu zaman kimin eyleme geçmesine izin verildiğini belirleyen kaldıraçtır.
+
+Üç kaldıraç her zaman bütün hikâye değildir. [[yang-ai-dialogue-agents-educational-games-2026|Yang, Zhang ve Qiao’nun (2026)]] 408 Çinli üniversite öğrencisine uzanan genişletmesinde, bir eğitim oyununda YZ diyalog ajanlarını kullanma niyetinin en güçlü doğrudan öngörücüsü ajanın estetiğiydi (β = 0,315) ve üç çekirdek yapının önünde geldi. YZ farkındalığı algılanan davranışsal kontrol üzerinden işlerken, YZ değerlendirmesi ve algılanan güçlü yönler niyete yalnızca tutum ve kontrol üzerinden ulaştı.
+
+[[senali-extending-theory-planned-behaviour-explain-2026|Senali (2026)]], dördüncü bir kurumsal kaldıraç ve bir bilgi paradoksu ekler. 183 Avustralyalı üniversite öğrencisiyle bir ankette, algılanan eğitmen katılımı kopya karşıtı tutumları, normları ve tespit araçlarına ilişkin farkındalığı şekillendirdi. Tespitin nasıl işlediğine dair farkındalık sonra algılanan YZ riskini düşürdü ve risk, başka yollarla işi dışarıya verme üzerinde algılanan kontrolü yükseltti. Algılanan kontrol modele girdiğinde standart tutum ve norm bağlantıları da işaret değiştirdi. Pratik okuma şudur: tespiti açıklamak öğrencileri ondan kaçınma konusunda daha özgüvenli kılabilir; bu nedenle bütünlük öğretimi, farkındalığı caydırıcı saymak yerine tespit okuryazarlığını açık standartlar ve görünür eğitmen katılımıyla eşleştirmelidir.
 
 ## Niyet ile davranış ayrıştığında
 
@@ -61,6 +65,8 @@ Aynı ayrışma bildirim araştırmalarında da görünür; orada siyaseten öne
 
 Teori öğrenciler kadar yetişkinlere de taşınır. [[sheridan-teaching-academics-genai-plans-2026|Sheridan'ın öğretim üyeleriyle çalışması]], görüşme protokolünü doğrudan teoriden kurdu ve her yapı için GenAI'nin gelecekteki öğretimi nasıl etkileyeceğine dair bir soru sordu. [[xiong-teachers-ai-attitudes-chinese-higher-ed-2026|Xiong'un öğretmen tutumları analizi]], modeli üç bileşenli tutum modeliyle eşleştirerek görüşmeleri önce tümdengelimli kodladı, sonra başka örüntülerin ortaya çıkmasına izin verdi.
 
+Almanya’daki 909 öğretmen adayında ([[hoya-preservice-teachers-ai-usage-tam-2026|Hoya vd., 2026]]), algılanan yararlılık, öznel norm ve öz yeterlilik öğretimde YZ kullanma niyetinin %71’ini açıklarken, niyet ve öz yeterlilik birlikte haftalık bildirilen kullanımın yalnızca %26’sını açıkladı. Öz yeterlilik, kullanımla doğrudan ilişkisini koruyan tek inançtı (0,17); niyet üzerinden taşınan 0,13 daha vardı.
+
 Kurumsal olarak teori, yetenek programlarının neden beklentinin altında kaldığını açıklar. [[capability-decision-model-teacher-readiness-2026|Öğretmen hazırlığına dair bir yetenek-karar modeli]], yeteneği tutumu ve algılanan kontrolü bilgilendiren üst akışa yerleştirir; planlı davranış teorisi ise niyet ve davranışa yakın yolu sağlar. [[feng-ai-literacy-psychological-dimensions-2026|Feng'in YZ okuryazarlığına dair psikolojik açıklaması]] aynı hamleyi diğer yönden yapar ve okuryazarlık programlarının bir beceri kursunu yeterli saymak yerine teoriyi UTAUT ile birlikte içe aktarmasını önerir.
 
 ## Neyi açıklamaz
@@ -69,10 +75,10 @@ Teori davranışla ilgilidir, öğrenmeyle değil. Bir niyetin ardından gelen Y
 
 Kullanımını iki sınır bağlar. Testlerin çoğu kesitseldir ve [[self-report-measures|öz bildirime]] dayalıdır; dolayısıyla nedensellik değil ilişki kurar ve tutumun mu davranışı ürettiğini yoksa tersini mi gösteremez. Ayrıca niyet, tam da uygulayıcıların en çok önemsediği yerde eylemin kötü bir vekilidir: kaygılı öğrenciler, yaptırım altındaki öğrenciler ve yargılanmaktan korkan öğrenciler, davranışlarının uyuşmadığı niyetler bildirir.
 
-## Pratik rehberlik
+## Uygulama için Çıkarımlar
 
 - **Duyurmadan önce teşhis edin.** Bir politika görmezden geliniyorsa, öğrencilerin eylemi anlamsız bulup bulmadığını, akranlarının ve personelin onu dikkate almayacağını bekleyip beklemediğini ya da cezasız uyamayacaklarından kuşku duyup duymadığını sorun. Bunlar farklı yanıtlar gerektirir.
-- **Normu görünür ve yetişkin kılın.** Lise verisinde yetişkin beklentileri öz değerlendirilen beceriden daha ağır bastığına göre personel kendi konumunu sınıfta söylemeli, öğrencilerin bunu birbirlerinden çıkarsamasına bırakmamalıdır.
+- **Normu görünür ve yetişkin kılın.** [[secondary-education|Lise]] verisinde yetişkin beklentileri öz değerlendirilen beceriden daha ağır bastığına göre personel kendi konumunu sınıfta söylemeli, öğrencilerin bunu birbirlerinden çıkarsamasına bırakmamalıdır.
 - **Bildirimi itiraf gibi olmayacak biçimde tasarlayın.** Adil ele alınmaya dair inançlar cezanın büyüklüğünden daha ağır bastı ve daha ağır cezalar daha kötü tutumlarla aynı zamana denk geldi.
 - **Niyeti değil kullanımı izleyin.** İsteklilikte duran anketler ödevde olanı olduğundan fazla gösterir; özellikle kaygılı öğrenciler için.
 

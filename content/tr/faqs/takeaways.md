@@ -1,7 +1,7 @@
 ---
 title: "Eğitimde YZ Araştırmasından Ana Çıkarımlar Nelerdir ve Neyi Farklı Yapmalıyız?"
 created: "2026-12-12T17:44:09-05:00"
-updated: "2026-12-12T17:44:09-05:00"
+updated: "2026-12-26T02:59:36-05:00"
 type: faq
 weight: 110
 connected_faqs: [top-10-findings-ai-education-instructors, addressing-common-misconceptions-ai-education, does-ai-help-students-learn, study-with-ai, redesign-assessment-ai-era, what-not-to-do-ai-education]
@@ -14,7 +14,7 @@ ethics: [trust-calibration, privacy]
 audience: [learners, instructors, parents and families, instructional designers, faculty developers, educational technology developers, administrators, policymakers, researchers]
 confidence: high
 translation_of: faqs/takeaways
-source_updated: "2026-12-12T08:44:00-05:00"
+source_updated: "2026-12-18T09:45:11-05:00"
 translation_note: "Bu İngilizce sayfanın bir ana dili konuşanı tarafından gözden geçirilmemiş otomatik çevirisidir."
 contributors: [editor]
 ai_assist:
@@ -66,20 +66,34 @@ Binlerce araştırma makalesinin sonuçlarını birkaç öneriye indirmem gereks
 
 ## Siz kimsiniz?
 
-- [Öğrenciyim](#öğrenciyseniz)
-- [Eğitmen ya da öğretmenim](#eğitmenseniz-ya-da-öğretmenseniz)
-- [Ebeveyn ya da bakım verenim](#ebeveyn-ya-da-bakım-verenseniz)
-- [Öğretim tasarımcısıyım](#öğretim-tasarımcısıysanız)
-- [Öğretim elemanı ya da mesleki gelişim sağlıyorum](#öğretim-elemanı-ya-da-mesleki-gelişim-sağlıyorsanız)
-- [Eğitim yazılımı ya da YZ aracı geliştiriyorum](#eğitim-yazılımı-ya-da-yz-aracı-geliştiriyorsanız)
-- [Eğitim yöneticisi ya da politika yapıcıyım](#eğitim-yöneticisi-ya-da-politika-yapıcıysanız)
-- [Eğitim araştırması yürütüyorum](#eğitim-araştırması-yürütüyorsanız)
+- [Öğrenciyim](#öğrenciyseniz) · [Öğrenci föyü](#yz-ile-çalışan-öğrenciler-için-föy)
+- [Eğitmen ya da öğretmenim](#eğitmenseniz-ya-da-öğretmenseniz) · [Eğitmen föyü](#yz-ile-öğrenen-öğrencilere-yardım-eden-eğitmenler-için-föy)
+- [Ebeveyn ya da bakım verenim](#ebeveyn-ya-da-bakım-verenseniz) · [Aile föyü](#yz-ile-çocuklarının-öğrenmesine-yardım-eden-ebeveynler-ve-bakım-verenler-için-föy)
+- [Öğretim tasarımcısıyım](#öğretim-tasarımcısıysanız) · [Öğretim tasarımı föyü](#yz-hakkında-karar-veren-öğretim-tasarımcıları-için-föy)
+- [Öğretim elemanı ya da mesleki gelişim sağlıyorum](#öğretim-elemanı-ya-da-mesleki-gelişim-sağlıyorsanız) · [Öğretim geliştirme föyü](#yz-hakkında-karar-vermelerine-yardım-eden-öğretim-geliştiricileri-için-föy)
+- [Eğitim yazılımı ya da YZ aracı geliştiriyorum](#eğitim-yazılımı-ya-da-yz-aracı-geliştiriyorsanız) · [Geliştirici föyü](#yz-araçları-tasarlayan-eğitim-yazılımı-geliştiricileri-için-föy)
+- [Eğitim yöneticisi ya da politika yapıcıyım](#eğitim-yöneticisi-ya-da-politika-yapıcıysanız) · [Yönetici föyü](#yz-hakkında-karar-veren-yöneticiler-ve-politika-yapıcılar-için-föy)
+- [Eğitim araştırması yürütüyorum](#eğitim-araştırması-yürütüyorsanız) · [Araştırmacı föyü](#yz-öğrenmeyi-iyileştiriyor-mu-diye-araştıran-araştırmacılar-için-föy)
 
-Diğer gruplar için verilen önerilerin bazılarını da yararlı bulabilirsiniz.
+Yalnızca birkaç dakikanız varsa, rolünüze uygun föyü deneyin. Her biri bir araştırma bulgusunu, yeniden düşünmeye değer bazı uygulamaları ve hemen kullanabileceğiniz önerileri içerir. Daha uzun tartışma her föyün ardından gelir.
 
 ## Öğrenciyseniz
 
-**Kısa özet.** YZ’yi okulu kolaylaştırmak için kullanmanın en çekici yollarından bazıları, sonraki derslerde ve kariyerinizde başarılı olmanızı da zorlaştırabilir. Neyse ki daha çok öğrenmenize ve çalışma zamanınızı daha iyi kullanmanıza gerçekten yardımcı olabilecek nispeten basit YZ kullanım biçimleri var.
+### YZ ile çalışan öğrenciler için föy
+
+**Kısa özet.** YZ ile bir saat çalışıp size söylediği her şeyi anlayabilir ve yine de sınavda kötü performans gösterebilirsiniz. O saatin ne kadarını bir şeyi kendiniz hatırlamaya, açıklamaya ya da kullanmaya çalışarak geçirdiniz? Bu kez soruların bazılarını YZ’nin size sormasına izin verin.
+
+[[kreijkes-llm-note-taking-reading-comprehension-2026|Yedi ortaokuldaki bir deneyde]], öğrenciler genel olarak not almaya kıyasla bir sohbet robotu kullanmayı yeğledi. Üç gün sonra öğrenciler, not aldıktan sonra üç öğrenme ölçüsünün tamamında yalnızca sohbet robotunu kullandıklarından daha yüksek puan aldı.
+
+**YZ’yi ders çalışmak için nasıl kullanırdım**
+
+- **Bir açıklama istemeden önce kendiniz vermeyi deneyin.** Kitabı kapatın. Hatırladıklarınızı kısaca yazın. Bir diyagram çizin. Probleme başlayın. Artık ne hakkında soru soracağınıza dair çok daha iyi bir fikriniz var.
+- **Kafanız karıştıysa biraz yardım alın.** *Benzer* bir problem için çözülmüş bir örnek isteyin. Sıradaki adımı kapatın ve ne yapmanız gerektiğini ve nedenini çözebiliyor musunuz diye bakın.
+- **YZ’den sizi sınamasını isteyin.** "Bana her seferinde bir soru sor. Öğrendiklerimi yeni bir durumda kullanmamı sağla. Yanıtımı bekle. Başka bir yanıtın neden doğru görünebileceğini bana sor."
+- **Son sözü YZ’ye bırakmayın.** Size katıldığında, en az emin olduğunuz kısmı ders materyallerinizle karşılaştırın. Bir anlaşmazlığı çözemiyorsanız, iki açıklamayı da eğitmeninize ya da bir ders öğretmenine gösterin.
+- **Her ödevde nelerin izinli olduğunu öğrenin.** Geride kaldıysanız, eğitmeninize ilk olarak neyle ilgilenmeniz gerektiğini sorun. Bu haftaki işi YZ’nin sizin yerinize bitirmesine izin vermek, gelecek haftaki işi önemli ölçüde zorlaştırabilir.
+
+**Bir sonraki sınavınızdan önce**, on alıştırma sorusundan kaçını doğru yapacağınızı tahmin edin. Onları sınav koşullarında deneyin. Birkaç gün sonra, kaçırdığınız konularda farklı sorular deneyin. Hangi çalışma alışkanlıkları korunmaya değer?
 
 ### Aslında ne kadar öğreniyorsunuz?
 
@@ -188,7 +202,20 @@ Sınavınıza nasıl hazırlanacağınız hakkında, aynı zamanı notlarınız�
 
 ## Eğitmenseniz ya da öğretmenseniz
 
-**Kısa özet.** YZ’ye yanıt olarak yapmanızı önereceğim tek bir şey olsaydı, öğrencilerin dersinizde başarılı olmak için gerçekte ne yapmak zorunda olduğunu yeniden düşünmek olurdu. Bu, onlardan öğrenmelerini istediğiniz şeyle ne kadar örtüşüyor?
+### YZ ile öğrenen öğrencilere yardım eden eğitmenler için föy
+
+**Kısa özet.** Dersinizdeki her öğrencinin YZ’yi kopya çekmek için kullanmasını engelleyebildiğinizi varsayalım. Şimdi daha erken mi başlayacaklar, daha dikkatli mi okuyacaklar, yardım mı isteyecekler ve geri bildiriminizi kullanacaklar mı? Bu fırsatları dersinize yerleştirin. Örneğin, öğrencilerin notlarını iyileştirmek için geri bildiriminizi kullanmalarına izin verin.
+
+[[generative-ai-guardrails-harm-learning|Bir lise matematik deneyinde]], genel amaçlı bir sohbet robotu kullanan öğrenciler karşılaştırma grubuna kıyasla **alıştırma problemlerinde %48 daha yüksek ve YZ olmadan sonraki bir sınavda %17 daha düşük** puan aldı. Öğretmenlerin yardımıyla tasarlanmış bir YZ öğretmeni kullanan öğrenciler ise karşılaştırma grubuna kıyasla sınavda anlamlı bir fark göstermedi.
+
+**Kendi dersimde yeniden düşüneceklerim**
+
+- **Puanı ne kazandırıyor?** YZ ile bir ödev deneyin. Nasıl yapılacağını bilmeden tam puan alabileceğiniz ne var? Öğrencilerin kanıt değerlendirmesi yapması gerekiyorsa, makul bir kaynağı neden reddettiklerini açıklamalarına puan verin.
+- **Öğrenciler YZ’yi ne zaman kullanmalı?** Bağımsız olarak yapmaları gerekenleri, YZ ile yapacaklarını ve ne zaman onu sorgulamaları gerekeceğini ayırt edin. Her ödevde örnekler verin. "YZ’den argümanınıza karşı itirazlar istemekte özgürsünüz. Hangisinin yanıtlanmayı hak ettiğine siz karar verin ve nedenini açıklayın."
+- **Öğrenciler işi neden YZ’ye devrediyor?** Onlara sorun. Başlamak için gece yarısını bekliyorlarsa, ilk beş dakikayı bir hafta önce birlikte yapın. Nasıl başlayacaklarını bilmiyorlarsa, bir örneği onlarla birlikte adım adım konuşun.
+- **Siz YZ’yi ne için kullanıyorsunuz?** YZ’den tartışma için zıt örnekler taslaklaştırmasını isteyin. Bunları kendiniz kontrol edin. YZ geri bildirimini aktarmadan önce gözden geçirin. Bir [[should-we-use-ai-detectors|dedektör puanını]] kopya çekmenin kanıtı olarak kullanmayın.
+
+**Bir hafta sonra kontrol edin.** Öğrenciler yeni bir kaynağı değerlendirebiliyor, şaşırtıcı bir sonucu açıklayabiliyor ya da bir çözümü uyarlayabiliyor mu? Sağladığınız kolaylıkları sürdürün. Amaç YZ tavsiyesini değerlendirmekse, aralarına bazı kuşkulu tavsiyeler koyun.
 
 ### Küçük bir düşünce deneyi
 
@@ -374,9 +401,23 @@ Sonra kendinize şu soruları sorun.
 - [[incorporating-ai-literacy|YZ okuryazarlığını derslerime nasıl katabilirim?]]
 - [[asynchronous-online-courses-ai|Asenkron çevrimiçi derslerde YZ]]
 - [[what-not-to-do-ai-education|Eğitimciler YZ ile nelerden kaçınmalı?]]
+
 ## Ebeveyn ya da bakım verenseniz
 
-**Kısa özet.** Çocuğunuzun notlarına ve ev ödevini tamamlayıp tamamlamadığına gösterdiğiniz dikkat kadar, neyi yapabilir hale geldiğine de dikkat edin.
+### YZ ile çocuklarının öğrenmesine yardım eden ebeveynler ve bakım verenler için föy
+
+**Kısa özet.** Yardımcı olmak için yanıtı bilmek zorunda değilsiniz. YZ kullanıyorsanız, çocuğunuzun ne düşündüğünü ortaya çıkarmanın yollarını ondan isteyin. Çocuğunuza size bir şey öğretme fırsatı verin.
+
+Çocuğunuza en son ne zaman yardım ettiğinizi düşünün. Yönergeleri kim okudu, ne denemeye kim karar verdi, bir hatayı kim fark etti ve nasıl düzelteceğini kim çözdü? Siz mi? Çocuğunuz mu? Sohbet robotu mu?
+
+[[paratutor-parent-child-tutoring|Matematik problemleri üzerinde çalışan 23 ailenin katıldığı küçük bir çalışmada]], 10–12 yaşındaki çocuklar, YZ ebeveynlere rehberlik etmeye yardımcı olduğunda ailelerin genel amaçlı bir sohbet robotu kullandığı duruma kıyasla akıl yürütmeye daha fazla dahil kaldı. Araştırmacılar konuşmaları inceledi. Çocukların sonradan ne kadar hatırladığını belirlemediler.
+
+- **"Takıldığın yeri bana göster" diye sorun.** Çocuğunuza açıklama için zaman tanıyın. İpucu, örnek ya da düşünürken kendisini dinleyecek birini isteyip istemediğini sorun.
+- **Acele ederken işi devralmayın.** Buna YZ’ye çocuğunuzun öyküsünü yeniden yazdırmak ya da son birkaç problemi bitirtmek de dahil. Bu sık sık oluyorsa, öğretmene ödevin ne kadar sürdüğünü söyleyin.
+- **Uygun olduğunda YZ’yi birlikte kullanın.** Çocuğunuzun merak ettiği bir şey seçin. YZ’den birlikte sınayabileceğiniz bir tahmin isteyin. "Bu nesnelerden hangisi yüzer?" Önerilerini birlikte kontrol edin. "Bunun doğru olup olmadığını nasıl öğrenebiliriz?" diye sorun.
+- **Aynı kuralların her yerde geçerli olduğunu varsaymayın.** Neyin izinli olduğunu öğretmene sorun. Yaşına uygun araçlar seçin ve adları, notları ve özel aile bilgilerini sohbetlerin dışında tutun.
+
+**Neyi övüyorsunuz?** Her gün ilk sorduğumuz şey "Bitirdin mi?" olursa, bitirmenin amaç haline gelmesine pek de şaşırmamalıyız. Ara sıra şunu deneyin: "Geçen hafta yapamadığın ama şimdi bana nasıl yapılacağını gösterebileceğin ne var?"
 
 ### Ne zaman endişelenmelisiniz?
 
@@ -442,7 +483,22 @@ Ve çocuğunuz YZ’ye aşırı bağımlı hale geliyorsa nedenini bulmaya çal�
 
 ## Öğretim tasarımcısıysanız
 
-**Kısa özet.** Bir öğrenme etkinliğine YZ’yi katarken, hangi zihinsel etkinlikleri YZ’ye aktardığınızı ve hangilerini öğrenene bıraktığınızı tam olarak belirleyin.
+### YZ hakkında karar veren öğretim tasarımcıları için föy
+
+**Kısa özet.** Öğrenme hedeflerinizdeki fiilleri bulun. Şimdi etkinliğe bakın. Bir şeyi *karşılaştırma*, *tanı koyma*, *yorumlama*, *tasarlama* ya da *savunma* fırsatını gerçekte kim elde ediyor? Bu becerileri uygulamaya engel olan engelleri YZ’ye kaldırtın. Uygulamayı ise yerinde bırakın.
+
+Bir öğrenci, bir YZ öğretmeniyle uzun bir konuşma yaparken özgün düşünmeye çok az katkıda bulunabilir. Etkileşim sayısını saymak, öğrencinin zihinsel olarak ne kadar meşgul olduğunu size söylemez.
+
+[[kestin-ai-tutoring-outperforms-active-learning-rct-2025|İki üniversite fizik dersinde]], özel olarak tasarlanmış bir YZ öğretmeni kullanan öğrenciler, etkin bir öğrenme sınıfına kıyasla anında daha büyük kazanımlar elde etti. Bu, o dersler hakkında bize bir şey söyler. Bir okuma ödevinin yanına bir sohbet penceresi koyarsak ne olacağını söylemez.
+
+**Yeniden gözden geçirmeye değer dört tasarım kararı**
+
+- **Hangi güçlükler ortadan kalkmalı?** YZ’nin öğrencilerin materyallerde gezinmesine, bir parçayı dinlemesine ya da yönergeleri çevirmesine yardım etmesine izin verin. Amaç çelişkili anlatıları uzlaştırmaksa, anlaşmazlığı öğrencilerin çözmesi için bırakın.
+- **Öğrenen ne katıyor?** Öğrenciler bir açıklamayı ortaya çıkarmak için tıklıyorsa, önce kendi açıklamalarını yazmalarını deneyin. Sonra ikililerin açıklamaları arasındaki farkı çözmelerini sağlayın. Bakınız [[icap-framework|ICAP çerçevesi]].
+- **Kimin ne kadar yardıma ihtiyacı var?** Yeni başlayanlara çözülmüş bir örnek verin. Bir sonrakinin bir bölümünü tamamlamaları için onlara bırakın. İpuçlarını istek üzerine kullanılabilir yapın. Öğrenenler geliştikçe ipuçlarını yavaş yavaş geri çekin. Altyazıları, ekran okuyucuları ve diğer kolaylıkları kullanılabilir tutun.
+- **Geri bildirimden sonra ne oluyor?** Öğrencilere düzeltme yapma, bir kararı açıklama ve farklı bir durumda yeniden deneme şansı verin. Bir dersin son ekranındaki açıklama, işe yarayamayacak kadar geç gelebilir.
+
+**Taslağınıza iki sütun ekleyin.** "Öğrenen ne yapıyor?" ve "YZ ne yapıyor?" Hedefinizdeki bir fiil yalnızca YZ sütununda görünüyorsa, yeniden tasarlamaya başlamak için iyi bir yer buldunuz demektir.
 
 ### Öğrenmeyi kim yapıyor?
 
@@ -542,9 +598,24 @@ Mevcut ders hizalama belgenize ya da taslak panonuza iki sütun ekleyin.
 - [[learning-design|Öğrenme tasarımı]]
 - [[transfer-of-learning|Öğrenme aktarımı]]
 - [[universal-design-for-learning|Öğrenme için evrensel tasarım]]
+
 ## Öğretim elemanı ya da mesleki gelişim sağlıyorsanız
 
-**Kısa özet.** Mesleki gelişim zamanınızın daha azını YZ’nin neler yapabildiğini göstermeye, daha çoğunu eğitimcilerin öğrencilerden ne yapmalarını istediklerini yeniden düşünmelerine yardım etmeye ayırmayı düşünün.
+### YZ hakkında karar vermelerine yardım eden öğretim geliştiricileri için föy
+
+**Kısa özet.** Eğitmenler bir atölyeden YZ kullanma konusunda daha rahat ayrılıyorsa, bu öğrenciler için zorunlu olarak iyi haber midir? Eğitmenlerden öğrettikleri bir şeyi getirmelerini, onu düzeltmelerini, denemelerini ve öğrencilerinin ne öğrendiğine dair kanıtla geri gelmelerini isteyin.
+
+[[ai-literacy-assessment-misalignment|288 K–12 öğretmenini kapsayan bir ön baskıda]], 43 öğretmen YZ okuryazarlıklarını sürekli olarak nispeten yüksek değerlendirdi ve bir değerlendirmede daha düşük performans gösterdi. Başka bir 59 öğretmen ters örüntüyü gösterdi. Bazılarımız YZ’yi nasıl kullandığımıza dair biraz *daha az* güvene ihtiyaç duyabilir.
+
+**Öğretim geliştirmede değiştireceklerim**
+
+- **Eğitmenlerin yaşadığı bir sorunla başlayın.** Öğrenciler açıklayamadıkları işler mi teslim ediyor? Geri bildirimi mi görmezden geliyor? Yardım istemek için çok mu uzun bekliyor? Bu sorunlar öğretimde farklı değişiklikler gerektirir. Bazıları YZ gerektirmez.
+- **İnsanların ne varsaydığını keşfetmelerine izin verin.** Bir çalışmanın sonuçlarını göstermeden önce katılımcılardan bunları tahmin etmelerini isteyin. Bir aracı tanıtmadan önce, öğrencilerin ödevlerinden birinde kullansalardı neyi atlayabileceklerini düşündüklerini sorun.
+- **Katılımcıların karar verme pratiği yapmasını sağlayın.** Onlara makul ama yanıltıcı bir YZ açıklaması, bir kavram yanılgısını gözden kaçıran bir geri bildirim ya da tartışmalı bir kopya çekme suçlaması verin. Sırada ne yaparlardı? Hangi kanıt fikirlerini değiştirirdi?
+- **Meslektaşlara kendi dersleri üzerinde çalışacak zaman verin.** Benzer becerileri öğreten kişileri eşleştirin. Bir ödevi düzeltmelerini, pratik tasarlamalarını ya da anlamayı kontrol edecek bir sınav planlamalarını isteyin. Birbirlerinin düzeltmelerini denemeleri için zaman verin.
+- **Dersi öğrettikten sonra takip edin.** Meslektaşlardan birkaç anonimleştirilmiş öğrenci çalışması örneğini karşılaştırmalarını isteyin. Öğrenciler neyi farklı yaptı? Kim hâlâ zorlanıyordu? Gelecek sefer neyi değiştirirdiniz?
+
+**Değerlendirme formunuzda tek bir değişiklik.** Şunu sorun: "Öğrencileriniz daha önce pratik yapmadıkları neyi pratik edecek?" Ne olduğunu öğrenmek için takviminize bir tarih koyun.
 
 ### Son YZ atölyeniz ne kadar etkiliydi?
 
@@ -640,7 +711,20 @@ Bunları bir YZ mesleki gelişim programı boyunca yinelenen temalar haline geti
 
 ## Eğitim yazılımı ya da YZ aracı geliştiriyorsanız
 
-**Kısa özet.** Bir eğitim YZ aracının en önemli özelliklerinden biri, öğrenenin sonunda o araç olmadan neyi yapabilir hale gelmesine yardımcı olduğu olabilir.
+### YZ araçları tasarlayan eğitim yazılımı geliştiricileri için föy
+
+**Kısa özet.** Bir özellik tam olarak tasarlandığı gibi çalışabilir ve öğrencilerin öğrenmekten kaçınmasını kolaylaştırabilir. Yayımlamadan önce, öğrencilerin *daha çok* pratik yapacağı şeyin ve *daha az* pratik yapacağı şeyin ne olacağını sorun.
+
+Bu arada, YZ özelliğinizden en iyi yararlanabilecek kişi bir öğretmen ya da ders öğretmeni olabilir. [[wang-tutor-copilot-human-ai-live-tutoring-rct-2024|Tutor CoPilot üzerine randomize bir çalışmada]], insan öğretmenleri YZ önerilerine erişebilen öğrencilerin %66’sı oturum sonu kontrolünü geçti; karşılaştırma grubunda bu oran %62’ydi. Yıl sonu matematik testlerinde anlamlı bir fark yoktu.
+
+**Bir sonraki sürümünüzden önce yeniden gözden geçirecek kararlar**
+
+- **Varsayılan eyleme bakın.** "Yazımı iyileştir" bir paragrafı mı değiştiriyor? Belirsiz bir cümleyi işaret edip yazarın onu düzeltmesine izin vermeyi deneyin. Engel yazmak değilse, dikte önerin.
+- **Birinin neden hata yaptığını bildiğinizi varsaymayın.** Kavramı, yönergeleri ya da arayüzü yanlış anlamış olabilir. Bu olasılıkları birbirinden ayıran bir soru sorun. İnsanların aracın varsayımlarını düzeltmesine izin verin.
+- **Yardım üzerinde öğrenenlere kontrol verin.** Örnekler, ipuçları, geri alma ve yeniden başlamanın bir yolunu sunun. Yeni başlayan birini sonsuz bir soru dizisine hapsetmeyin. "Dur, anladım" diyen bir öğrencinin bitirmesine izin verin.
+- **Farklı kullanıcılar için neyin ters gidebileceğini test edin.** Hatalı akıl yürütmeyle verilmiş doğru bir yanıtı ve cevap anahtarında eksik olan geçerli bir çözümü deneyin. Ekran okuyucu kullanan bir öğrenci geri bildirimi gözden geçirip düzeltebilir mi? Öğrencilere bir insana ulaşmanın bir yolunu verin. Özellik, konuşmalarını saklamadan çalışabilir mi?
+
+**Özelliğin yardımcı olduğuna sizi ne ikna ederdi?** Bir süre sonra yeni bir görev deneyin. Öğrencilerin bağımsız olarak neler yapabildiğini, yardımla neler yapabildiğini ve bir YZ hatasını fark edip edemediğini ayrı ayrı raporlayın. Tek bir "ustalık" puanı bu üç ayrımı da gizleyebilir.
 
 ### Ürününüz bu testi geçer miydi?
 
@@ -740,9 +824,24 @@ Ve öğretim üyelerine ve öğrencilere sistemin nasıl işlediği ve verilerin
 - [[what-personalized-learning-means|Kişiselleştirilmiş öğrenme ne anlama gelir?]]
 - [[checking-whether-educational-ai-works|Eğitimde YZ’nin işe yarayıp yaramadığını kontrol etmek]]
 - [[pedagogical-safety|Pedagojik güvenlik]]
+
 ## Eğitim yöneticisi ya da politika yapıcıysanız
 
-**Kısa özet.** YZ’ye önemli miktarda para harcamadan önce çözmeye çalıştığınız eğitim sorununu ve çözüp çözmediğinizi nasıl belirleyeceğinizi tanımlayın. YZ dışında bir şeyin daha iyi bir yatırım olabileceği olasılığını da hesaba katın.
+### YZ hakkında karar veren yöneticiler ve politika yapıcılar için föy
+
+**Kısa özet.** Kurumunuzdaki herkes gelecek yıl YZ’yi iki kat daha sık kullansa bunu bir başarı sayar mıydınız? Hangi öğrenci sonucunu iyileştirmek istediğinize karar verin. Küçük bir pilot deneyin ve onu öğrencilerin zaten aldığı yardımla karşılaştırın.
+
+**Öğrenciler yardım almıyorsa nedenini bulun.** Gece yarısı erişilebilen bir sohbet robotu akşamları çalışan bir öğrenciye yardımcı olabilir. Geride kaldığını fark etmeyen biri için ise çok az işe yarayabilir.
+
+**Bir aracı benimsemeden, zorunlu kılmadan ya da yenilemeden önce**
+
+- **Aynı sorunu çözmenin yollarını karşılaştırın.** Aynı para özel ders saatlerinde, danışmanlıkta, erişilebilir materyallerde ya da dersleri iyileştirmek için öğretim elemanı zamanında ne satın alırdı? Eğitimi, teknik desteği ve hataları düzeltmeye harcanan zamanı da hesaba katın.
+- **Neyin iyileştiğini ve kimin için iyileştiğini sorun.** Öğrencilerin şu anda yaptıklarıyla bir karşılaştırma isteyin. Sonraki öğrenmeye, tamamlamaya ve yardıma erişime bakın. Hizmeti kullanmayı bırakanların kim olduğunu ve neden bıraktıklarını öğrenin.
+- **Politikanızı gerçek kararlar üzerinde deneyin.** Öğrencilere, öğretim elemanlarına ve danışmanlara yönergeleri çevirmenin, bir taslağı düzeltmenin ve bir çözüm üretmenin izinli olup olmadığını ayrı ayrı sorun. Yanıtları farklıysa örnekler verin ve kimin karar verdiğini netleştirin.
+- **Öğrencilere hatalara itiraz etmenin bir yolunu verin.** [[ai-scoring-language-bias-physics|116 fizik açıklamasını kapsayan bir çalışmada]], 11 otomatik yaklaşımın tamamı, öğrenciler kendilerini daha az net ifade ettiğinde anlamayı olduğundan düşük değerlendirme eğilimindeydi. Hataları gruplar arasında kontrol edin. Bir kararı zamanında tersine çevirebilecek bir kişiyi adlandırın.
+- **Erişimi ve gizliliği koruyun.** Neyin saklandığını, kimin görebildiğini ve öğrenciler ücret ödeyemediğinde, arayüzü kullanamadığında ya da kişisel bilgi vermeyi reddettiğinde ne olduğunu öğrenin. Aynı yardımı ceza ya da daha uzun bir bekleme olmadan almanın başka bir yolunu sunun.
+
+**Başlamadan önce yön değiştirmek için bir neden üzerinde anlaşın.** Örneğin, "Daha hızlı yanıtlar alır ama son teslim tarihinden önce sorunları çözülen öğrenci sayısı azalırsa, akşam personelini geri getiririz." Bu kararda öğrencilere de söz hakkı verin.
 
 ### Öğrenci başarısını iyileştirmek için harcayacak 100.000 \$ ek paranız olsaydı
 
@@ -851,7 +950,23 @@ Son soru özellikle ilginç olabilir.
 
 ## Eğitim araştırması yürütüyorsanız
 
-**Kısa özet.** İnsanların nasıl öğrendiği, uzmanlık geliştirdiği, davranışlarını değiştirdiği ve YZ içeren ortamlarda birbirleriyle nasıl etkileştiği üzerine çok daha fazla araştırmaya ihtiyacımız var. YZ’nin bir şey üretebildiğini gösteren zaten epeyce çalışma var.
+### YZ öğrenmeyi iyileştiriyor mu diye araştıran araştırmacılar için föy
+
+**Kısa özet.** Öğrenciler daha iyi makaleler teslim edip daha yüksek notlar alabilir ve daha çok öğrendiklerini bildirebilir; üstelik hepsini daha az öğrenirken yapabilir mi? Öğrencilerin öğrendikleriyle bir hafta ya da bir ay sonra neler yapabildiğini gösteren bir görev ekleyin.
+
+[[generative-ai-guardrails-harm-learning|Bir lise matematik deneyinde]], genel amaçlı bir sohbet robotu kullanan öğrenciler alıştırma sırasında YZ kullanmayan öğrencilerden daha iyi performans gösterdi ve yardımsız bir sınavda daha kötü performans gösterdi. [[kestin-ai-tutoring-outperforms-active-learning-rct-2025|İki üniversite fizik dersinde]] özel olarak tasarlanmış bir öğretmen kullanan öğrenciler, etkin öğrenme sınıfındaki öğrencilere kıyasla anında daha büyük kazanımlar elde etti. YZ’nin işe yarayıp yaramadığını bize hangi çalışma söyler?
+
+İkisi de bu soruyu genel olarak yanıtlamaz. Ben daha çok *öğrencilerin ve öğretmenlerin neyi farklı yaptığı* ve bunun sonuçları nasıl açıklayabileceğiyle ilgilenirdim.
+
+**Veri toplamadan önce netleştirmeye değer sorular**
+
+- **Hangi yeteneği inceliyorsunuz?** İşi bağımsız yapmayı, YZ ile iyi yapmayı ve YZ’yi ne zaman sorgulayacağını fark etmeyi ayırt edin. Her biri farklı bir değerlendirme gerektirir.
+- **Neyi karşılaştırıyorsunuz?** Yalnızca bir grup pratik, ipucu ve düzeltme fırsatı alıyorsa, iki öğretim yaklaşımını karşılaştırıyorsunuzdur. YZ’nin katkısını yalıtmak istiyorsanız, benzer desteğe sahip bir grup daha ekleyin.
+- **Gerçekte ne oldu?** Modeli, talimatları, materyalleri ve öğretmen katılımını belgeleyin. Öğrencilerin nasıl yardım istediğini, geri bildirimi nasıl kullandığını ya da tavsiyeyi nasıl reddettiğini inceleyin. Aynı araca erişimi olan iki öğrenci çok farklı deneyimler yaşamış olabilir.
+- **Ne kalıcı oldu?** Tanıdık olmayan bir görev ve gecikmeli bir kontrol ekleyin. Amaç YZ ile işbirliği yapmaksa, önerilerinin makul ama yanlış olduğu durumları da ekleyin.
+- **Kimin deneyimi eksik?** Önceki bilgi ve erişime göre farklılıklara bakın. Kimin çalışmayı bıraktığını ve tahminlerin ne kadar belirsiz olduğunu raporlayın. Küçük gruplar hakkında rapor verirken gizliliği koruyun.
+
+**Makaleyi göndermeden önce**, "YZ öğrenmeyi iyileştirdi" ifadesini; öğrenenleri, etkinliği, karşılaştırmayı, neyin iyileştiğini, bunu ne zaman ölçtüğünüzü ve ne kadar yardımın mevcut olduğunu adlandıran bir cümleyle değiştirin.
 
 ### Birinin sizin çalışmanızdan çıkarım yapmaya hakkı ne olurdu?
 

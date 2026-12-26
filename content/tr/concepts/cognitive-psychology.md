@@ -1,13 +1,13 @@
 ---
 title: Bilişsel Psikoloji
 created: "2026-10-14T21:34:00-04:00"
-updated: "2026-12-10T21:58:12-05:00"
+updated: "2026-12-26T02:59:36-05:00"
 type: concept
 pedagogy: [cognitive-psychology, learning-theories, metacognition]
 technology: [generative-ai, intelligent-tutoring, knowledge-tracing]
 confidence: high
 translation_of: concepts/cognitive-psychology
-source_updated: "2026-12-04T11:30:18-05:00"
+source_updated: "2026-12-15T07:57:47-05:00"
 translation_note: "Bu İngilizce sayfanın bir ana dili konuşanı tarafından gözden geçirilmemiş otomatik çevirisidir."
 contributors: [editor]
 ai_assist:
@@ -32,13 +32,13 @@ connected_articles: [bodonhelyi-automatic-mind-wandering-detection-benchmark-202
 - “Öğrenme” denince aklınıza birinin *yaptığı* şeyde mi yoksa *bildiği ve hatırlayabildiği* şeyde mi bir değişim geliyor? Bu ayrım, bir YZ ders aracının gerçekten işe yarayıp yaramadığına ilişkin yargınızı nasıl değiştirebilir?
 - YZ ders sistemi, zihni hafıza sınırları olan bir bilgi işleme sistemi olarak ele alan bir “bilgisayar metaforu” üzerine kuruludur. Bu metaforun nerede güçlü hissettirdiğini ve insanların nasıl öğrendiğine dair neyi gözden kaçırabileceğini düşünüyorsunuz?
 - Bir YZ aracı bir görevi zahmetsiz gösteriyor: sonraki adımı açıklıyor, sürtünmeyi azaltıyor ve öğrenen aracı kullanırken harika performans sergiliyor. Bu, başarılı bir [[teacher-role|öğretim]] olarak sayılır mı? Öğrenenin bunu artık aracı kullanmadan yapıp yapamayacağını nasıl bilebilirdiniz?
-- Bilişsel Yük Kuramı, içsel, dışsal ve faydalı yükü birbirinden ayırır. Bir YZ asistanı tasarlıyor olsaydınız, hangi yük türünü bilinçli olarak azaltmaya çalışır, hangisini kaldırmamaya özen gösterirdiniz?
+- [[cognitive-load-theory|Bilişsel Yük Kuramı]], içsel, dışsal ve faydalı yükü birbirinden ayırır. Bir YZ asistanı tasarlıyor olsaydınız, hangi yük türünü bilinçli olarak azaltmaya çalışır, hangisini kaldırmamaya özen gösterirdiniz?
 - Bir öğrenen, hafızasını ve muhakemesini bir YZ’ye devredebileceğini biliyorsa, bu ne zaman akıllıca bir strateji ve ne zaman öğrenmeyi sessizce engelleyen bir kısayoldur? Farkı belirleyen nedir?
 - Bilişselcilik, bilginin bileşenlere ayrılıp zaman içinde izlenebileceğini varsayar. Bir öğrenenin anlayışını izlenebilir bilgi bileşenleri kümesine indirgediğimizde neyi kaybedebiliriz?
 
 ## Giriş
 
-Bilişsel psikoloji, öğrenmeyi gözlemlenebilir davranışta bir değişim olarak değil, içsel zihinsel temsillerde — hafızada tutulan kavramlar, şemalar ve yordamlarda — bir değişim olarak ele alan öğrenme kuramı geleneğidir. Bilgi işleme sözlüğü (dikkat, kodlama, geri çağırma, sınırlı çalışma belleği) hem öğrenme güçlüğüne ilişkin tanılayıcı dili hem de [[intelligent-tutoring|akıllı özel öğretim]] ile [[knowledge-tracing|bilgi i̇zleme]] arkasındaki mimariyi sağlamıştır: öğrenenin içsel durumunu çıkarıma dayalı olarak belirleyen ve buna uyum sağlayan sistemler. Bilişsel psikoloji, bu bilgi tabanı boyunca [[metacognition|metabiliş]], [[desirable-difficulties|i̇stenen zorluklar]] ve [[self-regulated-learning|öz düzenlemeli öğrenme]] için başvuru çerçevesi olmaya devam etmektedir.
+Bilişsel psikoloji, öğrenmeyi gözlemlenebilir davranışta bir değişim olarak değil, içsel zihinsel temsillerde — hafızada tutulan kavramlar, şemalar ve yordamlarda — bir değişim olarak ele alan [[learning-theories|öğrenme kuramı]] geleneğidir. Bilgi işleme sözlüğü (dikkat, kodlama, geri çağırma, sınırlı çalışma belleği) hem öğrenme güçlüğüne ilişkin tanılayıcı dili hem de [[intelligent-tutoring|akıllı özel öğretim]] ile [[knowledge-tracing|bilgi i̇zleme]] arkasındaki mimariyi sağlamıştır: öğrenenin içsel durumunu çıkarıma dayalı olarak belirleyen ve buna uyum sağlayan sistemler. Bilişsel psikoloji, bu bilgi tabanı boyunca [[metacognition|metabiliş]], [[desirable-difficulties|i̇stenen zorluklar]] ve [[self-regulated-learning|öz düzenlemeli öğrenme]] için başvuru çerçevesi olmaya devam etmektedir.
 
 [[seeing-cognitive-representations-eeg-reconstruction|Su ve ark. (2026)]], bilim videoları sırasında öğrenenlerin EEG’sinden görüntüleri yeniden oluşturdu ve temsil sadakatinin test performansını izlediğini buldu (regresyon katsayısı 0,8481, R² = 0,79); bu, içsel temsilin bir ölçüsünün kodlamayı işaret edebildiğine dair doğrudan kanıttır.
 
@@ -70,7 +70,7 @@ Bilişselcilik dikkati temel süreçlerinden biri saymış, sonra terimi gevşek
 
 Zihin gezinmesi tespiti bu gevşekliğin maliyetini gösterir. Bodonhelyi ve arkadaşları 60 çalışmayı gözden geçirmiş, ardından 14 veri kümesini kişiden bağımsız tek bir protokolle yeniden çalıştırmıştır: ortalama AUC, bildirilen %87,6’dan model görülmemiş öğrenenler üzerinde sınandığında %59,1’e düşmüştür ([[bodonhelyi-automatic-mind-wandering-detection-benchmark-2027|Bodonhelyi ve ark., 2027]]). Her modalite şansın üzerinde kalmış ve hiçbiri şansı fazla aşmamıştır; sınıflarda [[sensor-and-gaze-analytics|dikkati algılamanın]] dürüst son teknoloji durumu budur.
 
-Dikkat aynı zamanda YZ kullanımının bozduğu iddia edilen bir sonuçtur ve kanıt mekanizmaya göre ayrılır. 530 üniversite öğrencisi arasında dijital dikkat dağınıklığının daha düşük olduğu stratejiler öz düzenleme stratejileriydi — hedef belirleme, ortamı yapılandırma, zaman yönetimi — irade gücü değil ([[decreasing-digital-distraction-college-online-learning-2026|Shi ve ark., 2026]]). Altı-yedi yaşlarında on üç çocuk ve on altı yetişkin, bir tarayıcıda ChatGPT ile aynı beş dakikalık konuşmayı yürütmüştür; yetişkinler frontal-parietal (F(1,27) = 8,77, P = 0,006) ve belirginlik ağlarında (F(1,27) = 5,65, P = 0,025) daha güçlü ağ içi bağlantı göstermiş, çocuklar göstermemiştir ([[horowitz-kraus-children-chatgpt-cognitive-control-2026|Horowitz-Kraus ve ark., 2026]]). Bu, tek bir görevdeki küçük bir gelişimsel farktır, dikkat süreleri hakkında bir hüküm değildir.
+Dikkat aynı zamanda YZ kullanımının bozduğu iddia edilen bir sonuçtur ve kanıt mekanizmaya göre ayrılır. 530 [[higher-ed|üniversite öğrencisi]] arasında dijital dikkat dağınıklığının daha düşük olduğu stratejiler öz düzenleme stratejileriydi — hedef belirleme, ortamı yapılandırma, zaman yönetimi — irade gücü değil ([[decreasing-digital-distraction-college-online-learning-2026|Shi ve ark., 2026]]). Altı-yedi yaşlarında on üç çocuk ve on altı yetişkin, bir tarayıcıda ChatGPT ile aynı beş dakikalık konuşmayı yürütmüştür; yetişkinler frontal-parietal (F(1,27) = 8,77, P = 0,006) ve belirginlik ağlarında (F(1,27) = 5,65, P = 0,025) daha güçlü ağ içi bağlantı göstermiş, çocuklar göstermemiştir ([[horowitz-kraus-children-chatgpt-cognitive-control-2026|Horowitz-Kraus ve ark., 2026]]). Bu, tek bir görevdeki küçük bir gelişimsel farktır, dikkat süreleri hakkında bir hüküm değildir.
 
 Uygulama açısından ayrım önemlidir: “dikkat” bildiren bir araç genellikle bakışı ya da görev dışı bir sınıflandırıcıyı bildirmektedir ve hiçbiri öğrenenin katıldığı ya da öğrendiği iddiasını meşrulaştırmaz. Sonuç tarafı için [[student-engagement|öğrenci katılımı]] sayfasına bakın.
 
@@ -84,9 +84,9 @@ Uygulama açısından ayrım önemlidir: “dikkat” bildiren bir araç genelli
 
 [[generative-ai|Üretken YZ]] bilişselciliği hem genişletir hem zorlar. Bilgi temsillerini daha güçlü hale getirerek ([[knowledge-tracing|bilgi i̇zleme]] yoluyla izlenebilen ve [[student-modeling|öğrenen modellemesi]] yoluyla uyarlanabilen bilgi motorları olarak LLM’ler) genişletir. Bilişin “nerede” olduğunu karmaşıklaştırarak zorlar: YZ muhakeme, hafıza ve hatta üst bilişe benzer işlevleri üstlendiğinde, öğrenmenin bireyin zihnindeki içsel işlem olduğuna dair bilişselci varsayım sarsılır — [[distributed-cognition|dağıtık biliş]], [[ai-cognitive-partner-co-regulation-learning|ortak düzenleme]] ve insan-ötesi çerçeveler, bilişin insan ve yapay sistemler arasında dağılabileceğini savunur. Yine de bilişselci soru, alanın merkezi sorusu olmaya devam eder: *öğrenen bilgiyi içselleştirir mi, yoksa bilgiyi araç mı tutar?* Bu, bilişsel yükü dışarı aktarma ve performans–öğrenme uyumsuzluğu sorusunun en saf halidir.
 
-2026 tarihli bir deney, bu sınırın hafıza tarafına somut bir başarısızlık kipi verir. Yanıltıcı bir YZ özeti okuyan 328 yetişkinin yalnızca %44,8’i daha sonra bir video ayrıntısını doğru tanımladı; tutarlı bir özet okuyanlarda bu oran %83,6’ydı. YZ ya da insan etiketi bir fark yaratmadı ve YZ’ye kendiliğinden bildirilen güven de öyle ([[sim-ai-summary-memory-distortion-2026|Sim, Eiger ve Kohno, 2026]]). Bu, sınıf öğrenmesinden çok kaynak hafızasıdır, ancak akıcı bir özet öğrenenin kaynak kaydının üzerine yazabilir; bu da çalışma ve değerlendirme için önemlidir.
+2026 tarihli bir deney, bu sınırın hafıza tarafına somut bir başarısızlık kipi verir. Yanıltıcı bir YZ özeti okuyan 328 yetişkinin yalnızca %44,8’i daha sonra bir video ayrıntısını doğru tanımladı; tutarlı bir özet okuyanlarda bu oran %83,6’ydı. YZ ya da insan etiketi bir fark yaratmadı ve YZ’ye kendiliğinden bildirilen [[trust|güven]] de öyle ([[sim-ai-summary-memory-distortion-2026|Sim, Eiger ve Kohno, 2026]]). Bu, sınıf öğrenmesinden çok kaynak hafızasıdır, ancak akıcı bir özet öğrenenin kaynak kaydının üzerine yazabilir; bu da çalışma ve değerlendirme için önemlidir.
 
-## Tasarım ve araştırma için çıkarımlar
+## Uygulama için çıkarımlar
 
 1. **Yalnızca performansa değil, içselleştirmeye yönelik tasarlayın.** Bilişselci YZE, öğrencinin bilgiyi *aracı kullanmadan* hatırlayıp uygulayıp uygulayamadığı üzerinden değerlendirilmelidir — destekli performans üzerinden değil. Bu, [[ai-misuse-learning-harm|performans–öğrenme uyumsuzluğu]] ve desteklenmemiş [[transfer-of-learning|aktarım]]ı ölçme gerekçesidir.
 2. **Öğrenciyi temsil edin, yalnızca yanıt vermeyin.** Sistemin, akıcı ama körü körüne yanıt vermek yerine çıkarımsal bilgiye uyum sağlaması için YZ diyaloğuna yapılandırılmış [[student-modeling|öğrenen modellemesi]] ve [[knowledge-tracing|bilgi i̇zleme]] bağlayın.([[educlaw-bench-pedagogical-llm-agents-2026|Lee, 2026]])

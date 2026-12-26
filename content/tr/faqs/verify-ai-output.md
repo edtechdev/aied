@@ -1,7 +1,7 @@
 ---
 title: "Öğrencilere YZ Çıktısını Nasıl Doğrulamayı Öğretebilirim?"
 created: "2026-10-14T21:30:00-04:00"
-updated: "2026-12-26T02:59:06-05:00"
+updated: "2026-12-26T02:59:36-05:00"
 connected_faqs: [incorporating-ai-literacy, study-with-ai, reducing-over-reliance, asynchronous-online-courses-ai, disagree-with-ai-feedback]
 weight: 65
 type: faq
@@ -12,7 +12,7 @@ research_method: [experiment, literature review, survey]
 audience: [instructors, instructional designers, learners]
 level: [higher ed, secondary]
 translation_of: faqs/verify-ai-output
-source_updated: "2026-12-15T17:05:00-05:00"
+source_updated: "2026-12-22T07:40:10-05:00"
 translation_note: "Bu İngilizce sayfanın bir ana dili konuşanı tarafından gözden geçirilmemiş otomatik çevirisidir."
 contributors: [editor]
 ai_assist:
@@ -82,6 +82,8 @@ Gousopoulos aynı ayrımı iki bağımsız parametreli bir sinyal algılama prob
 Ön koşul rahatsız edicidir. Doğrulama öğretimi ancak duyarlılığın sıfırı aşabildiği yerde eğitici olur; bu da doğru çıktıyı yanlıştan ayırmaya yetecek alan bilgisi gerektirir. Aynı denetimde, [[llm|LLM]] tarafından üretilen kodu açıklamaları istenen acemiler görevlerin yaklaşık üçte birinde başarılı olmuştur; bu yüzden YZ geri bildirimini ya da kodu kişinin kendi akıl yürütmesine karşı yargılamak, ancak o akıl yürütmenin bir ağırlığı varsa gerçek bir kontroldür. Öğrencileriniz alan düşünmesini henüz desteksiz yapamıyorsa daha fazla uyarı hiçbir şey satın almaz. İçeriği öğretin ve kontrolü ona bağlayın.
 
 Tasarıma bir uyarı daha gerekir: uygunsuz kabulü azaltan müdahaleler, doğru desteğin istenmeyen biçimde reddedilmesi açısından da kontrol edilmelidir. Bir öğrencinin gerekçesini belirterek iyi çıktıyı kabul etmesine yer bırakın.
+
+Bir YZ değerlendiricisi gerçek bir sorun saptayıp hatalı bir düzeltme önerdiğinde, [[disagree-with-ai-feedback|tanıyı ve öne sürülen düzeltmeyi ayrı ayrı test edin]]. Öğretmenlik örneği öğrencilere her iki kararı da çalışma fırsatı verir.
 
 ## Kontrolü gözetim aracına dönüştürmeden notlandırın
 

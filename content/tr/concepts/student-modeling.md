@@ -1,13 +1,13 @@
 ---
 title: "Öğrenen Modellemesi ve Uyarlanabilir Öğretim"
 created: "2026-10-14T22:00:00-04:00"
-updated: "2026-12-14T00:03:00-05:00"
+updated: "2026-12-26T02:59:36-05:00"
 type: concept
 connected_faqs: [making-simulated-students-behave-like-learners, ai-diagnosing-student-misconceptions, ai-tutor-memory, developing-ai-tutor]
 technology: [adaptive-learning, cognitive-diagnosis, intelligent-tutoring, knowledge-tracing, learning-analytics, llm, personalized-learning, simulating-students, student-modeling]
 confidence: high
 translation_of: concepts/student-modeling
-source_updated: "2026-12-13T10:20:00-05:00"
+source_updated: "2026-12-20T02:57:49-05:00"
 translation_note: "Bu İngilizce sayfanın bir ana dili konuşanı tarafından gözden geçirilmemiş otomatik çevirisidir."
 contributors: [editor]
 ai_assist:
@@ -37,7 +37,7 @@ connected_articles: [deceptive-overgeneralization-adaptive-learning-2026, causal
 
 ## Giriş
 
-Öğrenen modellemesi, öğrenenlerin hesaplamalı temsilidir; uyarlanabilir öğretim ise sistemlerin bu temsille yaptığıdır. Eğitimdeki her uyarlanabilir YZ — en hafifi bile olsa — öğrenene dair bir modele bağlıdır ve her öğrenen modeli, bir öğretim kararını beslemek için var olur. Çatı, bu işlem hattını kapsar: modelleme yöntemleri, modeller üzerinde hareket eden sistemler ve bunların birbiriyle ilişkisi.
+Öğrenen modellemesi, [[learners|öğrenenlerin]] hesaplamalı temsilidir; uyarlanabilir öğretim ise sistemlerin bu temsille yaptığıdır. Eğitimdeki her uyarlanabilir YZ — en hafifi bile olsa — öğrenene dair bir modele bağlıdır ve her öğrenen modeli, bir öğretim kararını beslemek için var olur. Çatı, bu işlem hattını kapsar: modelleme yöntemleri, modeller üzerinde hareket eden sistemler ve bunların birbiriyle ilişkisi.
 
 ## Modelleme katmanı
 
@@ -59,7 +59,7 @@ Bu kavramlar, "bu öğrenen ne biliyor, ne hissediyor ve neye ihtiyaç duyuyor?"
 
 Duygusal öğrenci modellemesi bir başka boyuttur: bir matematik öğretmeni, duyguyu konuşma metninden ve yüz ifadesinden çıkardı ve toplanan durumu öğretim stratejilerine eşledi, ancak [[multimodal|çok kipli]] füzyon katılımcıların kendi etiketlemelerine karşı yalnızca %60 doğrulukla ulaştı; bu da duygu okumasını işlem hattının en zayıf halkası yapar ([[kar-mathbuddy-affective-math-tutoring-2025|Kar et al. (2025)]]).
 
-[[cross-subject-validity-delayed-start|Gutterman et al. (2026)]], matematik alıştırması sırasında kaydedilen gecikmeli başlama sinyalinin İngilizce sonuçlarını öngördüğünü buldu; kronik geciktirenlerde (13 dakikadan fazla) [[prior-knowledge|prior knowledge]] ve göreve ayrılan zaman denetlendikten sonra bile daha düşük kazanımlar görüldü (ELA β = -,11 SS) — böylece davranışsal öğrenci modelleri, ders başına yeniden eğitim olmadan dallar arasında aktarılabilir; ancak eşik noktaları yeniden türetilmelidir.
+[[cross-subject-validity-delayed-start|Gutterman et al. (2026)]], matematik alıştırması sırasında kaydedilen gecikmeli başlama sinyalinin İngilizce sonuçlarını öngördüğünü buldu; kronik geciktirenlerde (13 dakikadan fazla) [[prior-knowledge|prior knowledge]] ve göreve ayrılan zaman denetlendikten sonra bile daha düşük kazanımlar görüldü (ELA β = -,11 SS) — böylece davranışsal öğrenci modelleri, ders başına yeniden eğitim olmadan dallar arasında [[transfer-of-learning|aktarılabilir]]; ancak eşik noktaları yeniden türetilmelidir.
 
 Algılanan zorluk bir başka öğrenen modelleme boyutudur ve yalnızca metin istatistiklerinden değil, kişiyle ilgili özelliklerden de öngörülebilir. [[thome-perceived-text-complexity-student-profiles-2025|Thome ve ark. (2025)]], 193 Alman lise öğrencisinin 3.954 cümleyi değerlendirmesinden profile dayalı okur modelleri kurmuş; KNN-artı-XGBoost toplulukları 1,070’lik ortalama temel çizgisine karşı RMSE 0,822’ye ulaşmış ve R2 = 0,396 elde etmiştir. Okur özelliklerini içeren her regresör hem ortalama hem de ortalama karmaşıklık temel çizgilerini geçmiştir; dolayısıyla okurun kim olduğunu yakalayan bir öğrenen modeli, bir metnin ne kadar zor hissettirdiğini öngörür — ailede diğer modellerin taşımadığı bir algı boyutu.
 
@@ -93,7 +93,7 @@ Bazı hedeflenen sinyaller diyalogdan hiç çıkarılamayabilir: Öğrenme Bağl
 
 [[edumirror-educational-social-dynamics|Lin et al. (2026)]], bu tür sentetik öğrenenlerin doğrulanma biçimindeki döngüselliği ortaya çıkarır: EduMirror ajanları sonradan psikometrik [[self-report-measures|anketler]] uygular ve ajanın iç değer temsiliyle olan uyumu psikolojik geçerlilik olarak okur; ancak Surveyor zaten bu değer sisteminde kodlanmış boyutları ölçtüğünden, bu kontrol bağımsız bir doğrulama yerine bir tutarlılık kontrolüdür.
 
-Fizyolojik ve bakış sinyalleri modelleme tabanını genişletir: göz izleme, EEG, elektrodermal aktivite ve kalp atış hızı artık kavrama, dikkat ve bilişsel yükü çıkarmak için kullanılmaktadır ([[sensor-and-gaze-analytics|sensör]]). Sinyalden zihinsel duruma çıkarım zayıf halkadır, çünkü bir beden kaydedilebilir ama durumu tanımlanamayabilir.
+Fizyolojik ve bakış sinyalleri modelleme tabanını genişletir: göz izleme, EEG, elektrodermal aktivite ve kalp atış hızı artık kavrama, dikkat ve [[cognitive-load-theory|bilişsel yükü]] çıkarmak için kullanılmaktadır ([[sensor-and-gaze-analytics|sensör]]). Sinyalden zihinsel duruma çıkarım zayıf halkadır, çünkü bir beden kaydedilebilir ama durumu tanımlanamayabilir.
 
 **Doğruluk her zaman inançlı bir sinyal değildir.** [[deceptive-overgeneralization-adaptive-learning-2026|An, McLaren, and Stamper (2026)]], ustalığı doğru eylemlerden çıkaran bir öğrenen modelinin bir öğrenenin gerçek durumunu yanlış temsil edebileceğini gösterir: *aldatıcı aşırı genelleme* sergileyen öğrenenler öğrenilmiş görünür, ancak kritik bir uygulama kısıtını atlar; böylece uyarlanabilir sistemler alıştırmayı erken bırakabilir. Öğrenen modelleri koşullu anlayışı — öğrenenin bir eylemi ne zaman geri tutacağını bilip bilmediğini de içerecek biçimde — yalnızca eylem doğruluğunu değerlendirmelidir.
 
@@ -102,13 +102,15 @@ Gizli yanlış kanılar aynı hatayı ters yönden gösterir: [[correct-answer-t
 **Bir modelin nasıl doğrulandığı da doğrudan bir geçerlilik sorusudur.** [[schuetze-knowledge-tracing-forgetting-2026|Schuetze, Yan, and Carvalho (2025)]], popüler öğrenen modellerinin (BKT, BKT-with-Forgetting, AFM) yalnızca tam çok oturumlu bir veri kümesine geriye dönük uyduğunda insan öğrenmesini yakalıyor gibi göründüğünü gösterir; zaman temelli (yürüyen ileri) çapraz doğrulamada — gelecek bir oturumu öncekilerden öngörerek, bu modellerin gerçekte dağıtıldığı biçimde — performansı aşırı tahmin ederler, [[retrieval-spacing-interleaving|spacing effect]] kaçırır ve alıştırma koşullarını yanlış sıralarlar. Unutmayla güçlendirilmiş ve unutmasız modeller oturumlar boyunca yaklaşık eşit performans gösterdiğinden, yazarlar unutmanın genellikle gerçekten temsil edilmekten ziyade öğrenen parametrelerine sindirildiği sonucuna varır. Aile için ders şudur: inançlı bir öğrenen temsili, kullanıldığı biçimde doğrulanmalıdır — ve anlık performansı uzun süreli hatırlamayla karıştırmak, doğru görünen ama öğrenenleri yanlış temsil eden modeller üretir.
 [[learning-style-inference-bias-student-ai-dialogues-2026|Zamanifard, Goudarzi ve Robb (2026)]], aynı başarısızlığı sınıflandırıcının tarafından gösterir: 153 [[undergraduate-education|lisans]] öğrencisinin [[problem-solving|problem çözme]] diyaloglarından öğrenme stili boyutlarını çıkarmak, sınıf başına geri çağırma baskın etiketi öngörmeyi ortaya çıkarana kadar doğruluk açısından orta düzeyde görünüyordu; Sezgisel ve Küresel öğrenenler sistematik olarak yetersiz tanımlandı ve az sayıda örnek bazen çoğunluk sınıfı yanlılığını güçlendirdi.
 
-**Bir güncelleme, hakkında yeni hiçbir şey öğrenilmemiş bir öğreneni revize edebilir.** Öğrenciler, alıştırmalar ve kavramlar tek bir mesaj geçirme grafiğini paylaştığında, bir sonraki yenilemede bir öğrenciyi kaydetmek birkaç atlama uzaktaki komşuların gömmelerini tedirgin eder; böylece geri dönen bir öğrencinin profili, o öğrenciye dair yeni kanıt olmadan hareket eder. Üç grafik [[cognitive-diagnosis|bilişsel tanılama]] omurgası etrafındaki bir sürekli öğrenme sarmalayıcısı çoğu ayarda saf ince ayarı geçer, yine de unutma her çift için negatif kalır ve SeGCD ile ASSIST-17'de sarmalayıcı ince ayardan daha fazla unutmuştur (AF-ACC −0,2093’e karşı −0,1654); dolayısıyla yalnızca kohort bazında raporlama hangi öğrenenlerin hareket ettiğini gösterir ([[liu-graph-continual-learning-cognitive-diagnosis-2026|Liu ve ark., 2026]]).
+**Bir güncelleme, hakkında yeni hiçbir şey öğrenilmemiş bir öğreneni revize edebilir.** Öğrenciler, alıştırmalar ve kavramlar tek bir mesaj geçirme grafiğini paylaştığında, bir sonraki yenilemede bir öğrenciyi kaydetmek birkaç atlama uzaktaki komşuların gömmelerini tedirgin eder; böylece geri dönen bir öğrencinin profili, o öğrenciye dair yeni kanıt olmadan hareket eder. Üç grafik [[cognitive-diagnosis|bilişsel tanılama]] omurgası etrafındaki bir sürekli öğrenme sarmalayıcısı çoğu ayarda saf [[llm-training-and-fine-tuning|ince ayarı]] geçer, yine de unutma her çift için negatif kalır ve SeGCD ile ASSIST-17'de sarmalayıcı ince ayardan daha fazla unutmuştur (AF-ACC −0,2093’e karşı −0,1654); dolayısıyla yalnızca kohort bazında raporlama hangi öğrenenlerin hareket ettiğini gösterir ([[liu-graph-continual-learning-cognitive-diagnosis-2026|Liu ve ark., 2026]]).
 
 **Aday bir öğrenen modeli değişkeni, eyleme geçirilebilirliği iki kez kazanmak zorundadır.** [[sikk-tammets-evidence-rich-tasks-model-based-analytics-pbl-2026|Sikk ve Tammets (2026)]], ikili bir denetim önerir: değişken öğrenen profillerini ayırmalı, ayrıca destek azaltıldığında performansla ilişkili olmalıdır. Profiller aynı değişkenlerden kurulduğunda yalnızca ayrım döngüseldir, çünkü model o zaman kendi girdilerini geri kazandığı gösterilmiş olur. İkinci koşul, modelin üretmediği bir sonuç ekler; bir sistemin yardımı seçmeden veya geri çekmeden önce ihtiyaç duyduğu şey budur. Denetim yükü yukarı akışa da taşır, çünkü bir değişkenin geçip geçemeyeceği görevin neyi gözlenebilir kıldığına bağlıdır; tıklama ve tamamlama izleri akıl yürütmeyi değil katılımı doğrular.
 
 ## LLM çağında modelleme
 
 Son gelişmeler, daha zengin modelleme için [[llm|LLMs]]'leri kullanır. [[xie-hillm-cd-2026|HiLLM-CD framework]] öğrencileri yeterlilik ağaçları olarak temsil eder; [[multimodal-knowledge-graph-educational-reasoning|multimodal approaches]] çeşitli veri kaynaklarından kanıta dayalı bilgi temsilleri inşa eder; [[inside-llm-student-simulator-reasoning-2026|LLMs now simulate students with reasoning]]. LLM'ler, eğitsel metinden otomatik model inşasını ve daha yüksek sadakatli [[simulating-students|student simulation]] olanaklı kılar, uzman etiketlemeye bağımlılığı azaltır — yukarıdaki sadakat kaygılarını keskinleştirirken. Öğrenen modeli sinyalleri ayrıca LLM akıl yürütmesini *temeller*: [[reddig-maclellan-personalized-feedback-llm-2026|Reddig, Arora & MacLellan (2025)]], GPT-4'e bir öğrencinin Bayesçi [[knowledge-tracing|bilgi i̇zleme]] beceri tahminini öğretmen arayüzünün yapısıyla birlikte beslemenin hata teşhisini keskin biçimde iyileştirdiğini buldu (çarpanlara ayırmada mantıksal hata tanımlama %40'tan %81'e; genel olarak ~%87,8), çok adımlı problemler ve birkaç hata içeren yanıtlar en zayıf durumlar olarak kaldı — bu, biçimsel bir öğrenen modelini LLM'ye bağlamanın gerçek bir öğrenci hakkında sağlam çıkarımı güçlendirdiğini ama garanti etmediğini gösteren kanıttır. [[colearn-agentic-tutor-co-learning-loop-2026|CoLearn (He et al., 2026)]], bu bağlamanın kalıcı bir sürümünün neye benzediğini gösterir: ustalık ve çıkarılan yanlış kanılar, oturum bazında günlükler yerine (öğrenen, konu) başına saklanır, böylece kanıt oturumlar arasında birikir. Bellek, LLM tarafından notlandırılan bir gözlem fonksiyonu tarafından yazılır ve öğrenene ustalık çubukları ile her üretilen sorunun hangi zayıf beceriyi araştırmak için seçildiğini adlandıran bir etiket aracılığıyla incelenebilir kalır. Kontrolleri, yazma adımını açık hale getirir: bellek okunur ama artık güncellenmediğinde, gerçekten zayıf bir beceriyi hedefleyen öğelerin payı 0,72'den 0,57'ye düşer. Aileyi yöneten nitelemeyi de korur, çünkü saklanan ustalık, öğrenen hakkındaki ajanın inancıdır, bilgisinin bir ölçümü değildir.
+
+**LLM’ler yalnızca yeni bir temsil kurmakla kalmaz, mevcut bir bilgi bileşeni modelini de rafine edebilir.** KC-Kit önerilen bölmeler ve yeniden atamalar yaptı ve bir değişikliği yalnızca BIC uyumu ile bağımsız kural tabanlı bir yeniden yapılandırma iyileştiğinde tuttu; dokuz aramanın tümü uyumu iyileştirdi ve altısı bir LFA taban çizgisini geçti. Uydurulmuş bir model ile yürütülebilir bir açıklama ayrı hedeflerdir ve ikincisi istatistiksel olarak daha iyi görünen bir bölmeyi reddedebilir ([[archebasov-kc-kit-knowledge-components-2026|Archebasov vd., 2026]]).
 
 Dil, temsil olarak ID gömmelerinin yerini alabilir: PLCD, LLM kaynaklı kavram şemaları ve alıştırma süreç grafiklerini önsel olarak inşa ederek XES3G5M üzerinde %83,51 doğruluğa ulaşır; en büyük kazanımlar soğuk başlangıçta — yeni kavramlar için KCD'ye göre 4,60 ACC puanı ve yeni alıştırmalar için 4,00 — görülür; geçmişi olmayan ID tabanlı modellerin yerinde ([[process-grounded-language-cognitive-diagnosis-2026|Liu et al. (2026)]]).
 
@@ -129,6 +131,18 @@ Kara kutu bir tahminci ayrıca küçük, kendini açıklayan bir modele damıtı
 Bir öğrenci modeline **dijital ikiz** demek yaygınlaştı ve bu metafor bir yararlı, bir de yanlış fikir taşıyor. Yararlı olan: bir model canlı verilerden güncel tutulup ileriye doğru çalıştırılabilir; [[simulating-students|simüle öğrenenlerin]] ortalama bir öğrenen yerine belirli bir öğrenen gibi davranabilmesi için ihtiyaç duyduğu şey budur. Yanlış olan: bir laboratuvar düzeneğinin ikizi fiziksel bir sistemin durumunu tam olarak yansıtır ve hiçbir öğrenci modeli bunu yapmaz — seyrek kanıttan hata payıyla çıkarım yapar.
 
 Dolayısıyla terim ekipman ve [[virtual-labs|sanal ve uzaktan laboratuvarlar]] için korunmaya değer, konu bir insan olduğunda ise yerine “model” konmaya değer. Bir öğrenenin ikizi, bir makinenin ikizinin yapabildiği gibi gerçek referans değere göre kalibre edilemez.
+
+## Uygulama için Çıkarımlar
+
+Eğitmenler doğru yanıt dizisini ustalık kanıtı saymayı bırakabilir. Prosedürü tekrar üreten ama bir eylemi ne zaman geri tutacağını söyleyemeyen bir öğrenen, doğruluk temelli bir modelin yanlış okuduğu vakadır; bu nedenle alıştırma bitmeden önce kısa bir koşullu kontrol yapmak eğitmenin kararıdır.
+
+Değerlendirme tasarımcıları, bir modelin doğruluğu bir yerleştirme kararını gerekçelendirmeden önce, sonraki bir oturumun öncekilerden öngörüldüğü yürüyen ileri doğrulamayı isteyebilir. Geriye dönük uyum aynı modeli pohpohlar ve aralık ile sıra konusunda onunla çelişir.
+
+Yöneticiler, aday bir profil değişkeninin kimin destek alacağını şekillendirmesinden önce bir ayrım testini ve bir sonuç testini geçmesini zorunlu tutabilir: değişken öğrenen gruplarını ayırmalı ve destek azaltıldığında hâlâ performansı öngörmelidir.
+
+Fakülte geliştiricileri, gerçek bir öğreneni temsil etmek ile sentetik bir öğrenen uydurmak arasındaki farkı modelleyebilir. Simüle bir öğrenciyi kendi sınıfı hakkında kanıt sayan personel, simülasyonun neyi doğrulayabileceğini yanlış okuyacaktır.
+
+Yöneticiler, bir model desteği yönlendirmeden önce bir yanlılık denetimi için bütçe ayırabilir; çünkü oyun oynanışından türetilen modellerin çoğu incelemesi bunu hiç yapmadı ve bir sınıflandırıcı, ana başlık doğruluğu sağlıklı görünürken baskın bir etikete çökebilir.
 
 ## Yaygın yanlış anlamalar
 
