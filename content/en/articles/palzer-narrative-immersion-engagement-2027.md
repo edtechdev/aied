@@ -1,7 +1,7 @@
 ---
 title: "Interest Personalisation and Narrative Design in Game-Based Language Learning"
 created: "2026-12-26T06:55:00-05:00"
-updated: "2026-12-26T06:55:00-05:00"
+updated: "2026-12-26T09:55:00-05:00"
 published: "2027"
 type: article
 sources: ["raw/papers/palzer-narrative-immersion-engagement-2027.md"]
@@ -29,11 +29,15 @@ ai_assist:
     role: drafting
     date: "2026-12-26"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-26"
+    agent: hermes-agent
 source_depth: full text
 verified: [citation, numbers]
 ---
 
-> **Synthesis:** Palzer, Benteler, and Bodemer (2027) ran a randomized 2 × 2 experiment with 137 university students learning Spanish, crossing high- versus low-interest contexts with narrative versus non-narrative presentation. Narrative integration raised narrative immersion and the number of optional exercises students completed, while high-interest contexts improved attitudes toward the topic. Neither manipulation increased [[motivation|motivation]], self-efficacy, or learning gains. The study tested a digital game without AI; its implication for [[generative-ai|AI-supported]] narrative design is an extension, not a measured effect.
+> **Synthesis:** Palzer, Benteler, and Bodemer (2027) ran a randomized 2 × 2 experiment with 137 university students learning Spanish, crossing high- versus low-interest contexts with narrative versus non-narrative presentation. Narrative integration raised narrative immersion and the number of optional exercises students completed, while high-interest contexts improved attitudes toward the topic. Neither manipulation increased [[motivation|motivation]], self-efficacy, or learning gains. The study tested a digital game without AI; its implication for [[generative-ai|AI-supported]] [[storytelling-in-education|narrative design]] is an extension, not a measured effect.
 
 ## Key Findings
 
