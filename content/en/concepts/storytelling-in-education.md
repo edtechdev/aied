@@ -1,7 +1,7 @@
 ---
-title: Storytelling and Narrative in Education
+title: Storytelling and Narrative
 created: "2026-08-13T18:49:42-04:00"
-updated: "2026-12-26T07:43:00-05:00"
+updated: "2026-12-26T08:03:00-05:00"
 type: concept
 pedagogy: [creativity, motivation, storytelling-in-education, student-engagement]
 technology: [educational-robotics]

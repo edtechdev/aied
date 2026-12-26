@@ -1,7 +1,7 @@
 ---
-title: "How Should We Use Narrative in AI-Supported Learning Without Distracting Students?"
+title: "How Should We Use Narrative in AI-Supported Learning?"
 created: "2026-12-26T07:43:00-05:00"
-updated: "2026-12-26T07:43:00-05:00"
+updated: "2026-12-26T08:03:00-05:00"
 type: faq
 weight: 70
 audience: [instructors, instructional designers, educational technology developers]
