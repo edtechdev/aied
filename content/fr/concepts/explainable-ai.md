@@ -1,7 +1,7 @@
 ---
 title: "IA explicable"
 created: "2026-09-07T10:15:00-04:00"
-updated: "2026-12-19T13:30:44-05:00"
+updated: "2026-12-25T23:03:30-05:00"
 type: concept
 foundations: [ai-literacy]
 pedagogy: [metacognition]
@@ -13,7 +13,7 @@ confidence: high
 connected_concepts: [trust-calibration, trust, ai-literacy, learning-analytics, automated-assessment, student-modeling, intelligent-tutoring, knowledge-tracing, bias-mitigation, human-in-the-loop-ai, pedagogical-safety, metacognition, self-regulated-learning, cognitive-offloading, privacy, regulation, recommender-systems-and-learning-paths]
 connected_articles: [kares-xai-evaluation-alignment-2027, lund-socially-accountable-data-science-xai-2026, ko-hughes-vsd-student-centered-its-2026, xai-teachers-trust-edtech-recommendations-2026, student-perspectives-ai-writing-grading-2026, huang-interpretable-knowledge-tracing-2026, explainable-probabilistic-kt, neural-symbolic-knowledge-tracing, distilling-self-explaining-lm-learning-analytics-2026, villegas-ch-federated-explainable-learning-analytics-2026, sc2r-counterfactual-recourse-educational-2026, fair-explainable-edu-recommendations, multimodal-affective-its-presentation, li-explainable-trustworthy-llm-teacher-assessment-2025, humble-prompt-injection-ai-grading-red-team-2026, bloom-classifier-ai-assisted-questions-2026, decision-making-agent-student-decision-acceptance-2026, tuo-armada-multi-agent-debate-overreliance-2026, hooshyar-responsible-trustworthy-educational-data-mining-2026, liu-teachers-detect-ai-factual-errors-2026, boujmiraz-student-performance-prediction-review-2026, karran-multi-stakeholder-responsible-ai-2025, cai-eduagent-visual-feedback-python-2026, darban-enhancing-knowledge-gain-virtual-learning-2026, qiang-explainable-education-integrating-educational-domain-2026]
 translation_of: concepts/explainable-ai
-source_updated: "2026-12-18T09:44:42-05:00"
+source_updated: "2026-12-21T17:17:29-05:00"
 translation_note: "Cette page est une traduction automatique de la page anglaise, non relue par un locuteur natif."
 contributors: [editor]
 ai_assist:
@@ -83,6 +83,7 @@ EduAgent offre un exemple concret d'explication destinée à l'apprenant, intég
 - **L'explicabilité agit par le bénéfice perçu, et seulement dans certains scénarios.** Dans l'enquête par vignettes à quatre scénarios de Karran et coll. (2025), l'explicabilité ne prédisait pas directement l'intention d'usage dans les modèles de médiation ([[karran-multi-stakeholder-responsible-ai-2025|Karran et coll., 2025]]). Elle élevait l'utilité globale perçue et l'utilité pour les enseignants en matière de notation et pour les étudiants en matière de soutien émotionnel, et n'avait aucun effet dans le scénario du tuteur ; l'audience et l'application de l'explication importent donc plus que sa disponibilité.
 - Les **développeurs et les chercheurs** ont besoin d'explications pour déboguer le comportement du modèle et détecter les [[bias-mitigation|biais]] — en faisant apparaître les variables qui pilotent les prédictions.
 - Les **administrateurs et les décideurs publics** ont besoin d'explications pour la reddition de comptes, la [[privacy|vie privée]] et la conformité à la [[regulation|réglementation]] (par exemple le droit à l'explication), et pour auditer si les décisions pilotées par l'IA sont équitables et conformes à l'[[equity-in-ai-education|équité]].
+- **Les explications peuvent compter pour l'apprentissage dans les équipes virtuelles, surtout les plus cohésives.** [[darban-enhancing-knowledge-gain-virtual-learning-2026|Darban (2026)]] a suivi des étudiants de MBA d'une université du Midwest américain dans des équipes collaboratives d'un semestre utilisant ChatGPT comme membre d'équipe. Dans une enquête multiniveau à trois vagues, l'explicabilité perçue de l'IA était positivement associée au gain de connaissances, et l'association était plus forte dans les équipes plus cohésives et plus fortement virtuelles. L'explicabilité était mesurée comme une perception de l'apprenant plutôt que comme une propriété technique, et l'autorégulation et l'apprentissage objectif n'ont pas été mesurés.
 
 ## Approches et formats
 
@@ -99,6 +100,8 @@ La base de données probantes concrète de l'AIED couvre l'ensemble de ces modal
 - **La mesure externe contourne le problème du compte infidèle.** Les journaux de décision filtrés reconstruisent les traces de l'outil en un arbre de provenance et classent les preuves selon quatre signaux déterministes, de sorte que le score d'influence est vérifiable indépendamment de la recommandation, et le retrait contrefactuel de l'outil a confirmé que le classement suivait la dépendance ([[filtered-decision-logs-transparency-genai-2026|Anbalagan et coll. (2026)]]).
 
 ## La qualité de l'explication, non sa disponibilité
+
+Les modèles explicables pour la prédiction des étudiants peuvent entrer en conflit avec le savoir pédagogique, et les aligner élève l'exactitude. [[qiang-explainable-education-integrating-educational-domain-2026|Qiang et al. (2026)]] ont entraîné un réseau de neurones sur un jeu de données public de mathématiques portugaises, inspecté l'importance des caractéristiques avec SHAP, et constaté que l'école, le statut amoureux et les sorties se classaient haut tandis que la profession maternelle et le temps d'étude se classaient bas. Leur terme de régularisation SPPE, fondé sur la décomposition contextuelle, élève les poids des caractéristiques étayées par la littérature et abaisse ceux des caractéristiques faiblement étayées. L'alignement a déplacé les classements vers la littérature et amélioré l'exactitude de 26,9 % ainsi que le F1, un test de McNemar soutenant le gain. La validation utilise un seul jeu de données et une notion de soutien fondée sur la littérature.
 
 Une leçon récurrente traverse l'ensemble des données probantes : **avoir une explication ne suffit pas** ; l'explication doit convenir à son public, être exacte et calibrée sur les enjeux. Le cadre XAI-ED nomme explicitement les écueils :
 

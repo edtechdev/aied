@@ -1,7 +1,7 @@
 ---
 title: "Sud global"
 created: "2026-08-18T14:55:00-04:00"
-updated: "2026-12-17T13:44:20-05:00"
+updated: "2026-12-25T23:03:30-05:00"
 type: concept
 foundations: [ai-literacy]
 technology: [generative-ai]
@@ -9,7 +9,7 @@ ethics: [culturally-relevant-pedagogy, equity-in-ai-education, global-south]
 level: [higher ed, k 12]
 confidence: high
 translation_of: concepts/global-south
-source_updated: "2026-12-17T09:01:06-05:00"
+source_updated: "2026-12-21T22:54:42-05:00"
 translation_note: "Cette page est une traduction automatique de la page anglaise, non relue par un locuteur natif."
 contributors: [editor]
 ai_assist:
@@ -67,6 +67,10 @@ Les données probantes ne sont pas toutes déficitaires. [[teachers-contextual-e
 
 ## Une lecture systémique de l'adoption, de l'enseignement et de la gouvernance
 
+Dans les universités bangladaises, le soutien de base et la valeur perçue comptaient davantage pour l'adoption de l'IA que l'utilisabilité ou le risque. [[akter-bridging-gap-factors-influencing-adoption-2026|Akter et al. (2026)]] ont étendu les modèles UTAUT et UTAUT2 avec l'attitude, le risque perçu et la valeur utilitaire, en interrogeant 605 étudiants, enseignants et personnels d'universités publiques, privées et spécialisées. L'attente de performance, la motivation hédonique, la valeur utilitaire, l'influence sociale et les conditions facilitatrices étaient liées à l'attitude ou à l'intention, tandis que le risque perçu et l'attente d'effort ne l'étaient pas. L'attitude prédisait le plus fortement l'intention. Le plan est transversal et fondé sur l'auto-déclaration.
+
+Une adoption à grande échelle peut coexister avec une forte perception du risque. [[mudenda-integrating-generative-artificial-intelligence-african-2026|Mudenda et al. (2026)]] ont interrogé 1 829 étudiants de cinq universités zambiennes à l'aide d'un modèle d'acceptation technologique adapté. Presque tous avaient entendu parler de l'IA générative et la plupart l'avaient utilisée, mais une large majorité percevait un risque élevé. L'influence sociale prédisait des attitudes plus favorables et l'utilité perçue prédisait un usage plus élevé, tandis que le risque perçu prédisait moins des deux. Les étudiants pesaient les bénéfices face aux préoccupations liées à la vie privée, à l'intégrité et à la dépendance excessive. L'échantillon transversal était concentré dans des programmes liés à la santé.
+
 Reimers et ses collègues organisent leur analyse autour de trois objectifs : construire une [[ai-literacy|littératie en IA]] pour tous, renforcer les apprentissages fondamentaux et rendre l'éducation pertinente pour les sociétés du XXIe siècle. Ils distinguent l'amélioration de la transformation. Un outil peut améliorer un processus existant sans changer le problème autour duquel le système est organisé. La plupart des usages documentés dans le Sud global sont des améliorations : un tuteur adaptatif qui élève les scores de pratique, un tableau de bord qui accélère un rapport, un assistant de planification de cours qui fait gagner du temps à un enseignant. La transformation exigerait que les programmes, l'évaluation, le développement professionnel des enseignants, l'organisation scolaire et la gouvernance évoluent ensemble.
 
 La perspective systémique nomme quatre conditions. D'abord, les conditions initiales comptent : l'électricité, la connectivité, les qualifications des enseignants et le leadership local façonnent ce que l'IA peut faire. Ensuite, les boucles de rétroaction comptent : les données doivent informer l'enseignement, et non seulement les rapports de conformité. En troisième lieu, les interactions comptent : une intervention qui réussit seule peut échouer lorsqu'elle rencontre un système d'évaluation non aligné ou une école sous-financée. Enfin, les conséquences imprévues comptent : un outil conçu pour réduire la charge de travail des enseignants peut accroître la surveillance, et un outil conçu pour personnaliser l'apprentissage peut diriger les étudiants les moins dotés vers la version la plus étroite du programme.
@@ -78,6 +82,8 @@ La gouvernance est le maillon faible. L'ouvrage systémique décrit des tableaux
 La perspective systémique rejette aussi l'idée que l'IA peut sauter par-dessus des institutions faibles. Le chapitre de l'ouvrage sur le leadership scolaire constate que l'IA apporte actuellement davantage d'améliorations en matière de logistique et de transparence des données que de transformation de la culture scolaire. Son chapitre sur la gouvernance constate une capacité limitée des responsables politiques à donner sens aux informations générées par l'IA, et avertit que l'adoption de l'IA peut centraliser les décisions de manière à affaiblir les éducateurs de terrain. L'implication n'est pas que les systèmes du Sud global devraient attendre des institutions parfaites. Elle est que les investissements dans l'IA devraient être jugés à leur capacité à renforcer la capacité d'apprentissage du système, et pas seulement à produire un résultat plus rapide.
 
 ## Culture, langue et savoirs locaux
+
+Les préoccupations éthiques en éducation par l'IA prennent des formes différentes selon les régions, mais la littératie numérique façonne la manière dont les réponses institutionnelles se développent. [[hulus-response-ethical-blind-spots-education-2026|Hulus (2026)]] a mené une revue systématique guidée par PRISMA de 12 études à l'aide du cadre e-ethical-learning, en organisant les résultats selon la vie privée et l'autonomie, l'impact socio-émotionnel et l'alignement culturel. Les contextes occidentaux associaient la protection de la vie privée à l'innovation, les contextes européens poursuivaient une gouvernance harmonisée par le règlement sur l'IA, les contextes asiatiques équilibraient l'avancement et la préservation culturelle, et les contextes africains mettaient en avant les infrastructures et l'accès équitable. La littératie numérique est apparue comme une réponse transversale. La revue couvre 12 études et utilise une matrice de qualité par points.
 
 L'IA dans le Sud global est aussi une question épistémique. La plupart des grands modèles de langue sont entraînés sur l'anglais et d'autres langues à riches ressources, ainsi que sur des savoirs produits dans le Nord global. Lorsque ces systèmes sont importés dans les classes, ils peuvent faire apparaître les langues, les histoires et les manières de connaître locales comme secondaires. La recherche menée en Inde et au Ghana illustre l'alternative. [[iks-instruct-dataset-indian-knowledge|IKS-Instruct]] est un jeu de données d'instructions multilingue sur les systèmes de connaissance indiens, et [[nsmq-riddles-science-math-benchmark|NSMQ Riddles]] construit un ensemble d'évaluation en sciences et en mathématiques basé au Ghana. Ces projets ne tranchent pas la question de la qualité, mais ils déplacent la valeur par défaut de « adapter le repère de référence du Nord » à « construire un repère de référence pour ce contexte ».
 

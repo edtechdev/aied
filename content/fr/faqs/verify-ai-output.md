@@ -1,7 +1,7 @@
 ---
 title: "Comment apprendre aux étudiants à vérifier les productions de l'IA ?"
 created: "2026-09-22T19:10:56-04:00"
-updated: "2026-12-25T23:03:42-05:00"
+updated: "2026-12-25T23:03:30-05:00"
 weight: 65
 type: faq
 foundations: [ai-literacy, cognitive-offloading, critical-thinking]
@@ -10,7 +10,7 @@ assessment: [academic-integrity]
 research_method: [experiment, literature review, survey]
 audience: [instructors, instructional designers, learners]
 level: [higher ed, secondary]
-source_updated: "2026-12-15T17:05:00-05:00"
+source_updated: "2026-12-22T07:40:10-05:00"
 translation_of: faqs/verify-ai-output
 translation_note: "Traduction automatique de la page anglaise, non encore relue par une personne de langue maternelle."
 contributors: [editor]
@@ -85,6 +85,8 @@ Gousopoulos formalise la même séparation comme un problème de détection du s
 Le prérequis est inconfortable. Un enseignement de la vérification n'est éducatif que là où la sensibilité peut dépasser zéro, ce qui exige assez de connaissances disciplinaires pour distinguer une production correcte d'une production incorrecte. Dans le même audit, des novices à qui l'on demandait d'expliquer du code généré par un [[llm|grands modèles de langue]] réussissaient environ un tiers des tâches ; juger une rétroaction ou du code d'IA à l'aune de son propre raisonnement n'est donc une véritable vérification que là où ce raisonnement a de la substance. Si vos étudiants ne savent pas encore mener la pensée disciplinaire seuls, davantage d'avertissements n'achètent rien. Enseignez le contenu et rattachez-y la vérification.
 
 Un avertissement de plus a sa place dans la conception : les interventions qui réduisent l'acceptation inappropriée doivent aussi être examinées pour le rejet involontaire d'une assistance correcte. Laissez à un étudiant la place d'accepter une bonne production pour une raison énoncée.
+
+Quand un réviseur IA repère un vrai problème mais propose une correction fautive, [[disagree-with-ai-feedback|testez séparément le diagnostic et le correctif proposé]]. L'exemple du tutorat donne aux étudiants l'occasion de s'exercer à ces deux décisions.
 
 ## Évaluez la vérification sans en faire une surveillance
 

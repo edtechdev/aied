@@ -1,7 +1,7 @@
 ---
 title: "L'évaluation sommative"
 created: "2026-08-19T17:30:00-04:00"
-updated: "2026-12-17T13:44:20-05:00"
+updated: "2026-12-25T23:03:30-05:00"
 type: concept
 assessment: [assessment, authentic-assessment, summative-assessment, educational-measurement, academic-integrity]
 level: [higher ed, k 12]
@@ -29,7 +29,7 @@ ai_assist:
     agent: hermes-agent
 translation_of: concepts/summative-assessment
 translation_note: "Cette page est une traduction automatique de la page anglaise, non relue par un locuteur natif."
-source_updated: "2026-12-16T03:20:22-05:00"
+source_updated: "2026-12-21T19:21:41-05:00"
 contributors: [editor]
 ---
 
@@ -50,6 +50,8 @@ contributors: [editor]
 L'évaluation sommative remplit une fonction fondamentalement différente de l'évaluation formative : elle mesure et certifie la réussite plutôt qu'elle ne guide les prochaines étapes. Elle comprend les tests de fin d'unité, les examens finaux, les tests standardisés et à enjeux élevés (par exemple les examens d'entrée), les soutenances orales et les évaluations de performance cumulatives. Parce que les résultats sommatifs ont des conséquences réelles (notes, passage à l'étape suivante, attestations, admission à l'[[higher-ed|université]]), ils font face à des pressions particulières à l'ère de l'IA — à la fois comme *cibles* de la notation automatisée et comme mesures *vulnérables* que les élèves peuvent chercher à contourner à l'aide de l'IA générative.
 
 ## Les enjeux de l'ère de l'IA : validité et intégrité
+
+Les enseignants en gestion utilisent l'IA générative le plus profondément dans la conception et la construction des évaluations, mais la notation reste au niveau de la substitution. [[henadirage-changing-assessment-landscape-management-education-2026|Henadirage et coll. (2026)]] ont mené une étude de cas qualitative dans une faculté sri-lankaise, en s'appuyant sur 15 entretiens et une analyse documentaire lus à travers le modèle SAMR et la théorie institutionnelle. ChatGPT servait à rédiger des questions, à corriger la langue et à reconcevoir des tâches, tandis que la notation et la rétroaction restaient au niveau de la substitution et aucun usage de redéfinition n'a émergé. L'adoption était portée par des pressions isomorphes. Une seule faculté, neuf enseignants et des participants qui utilisaient déjà ChatGPT limitent les conclusions.
 
 Les recherches documentent la manière dont l'IA générative a fondamentalement remodelé le paysage de l'évaluation sommative dans deux directions : l'IA est utilisée pour **noter** les examens à grande échelle, et l'IA peut être utilisée par les élèves pour **échapper** à la mesure examinée de leur propre apprentissage.
 

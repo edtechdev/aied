@@ -1,7 +1,7 @@
 ---
 title: "Littératie en rétroaction"
 created: "2026-08-15T19:02:13-04:00"
-updated: "2026-12-19T13:30:44-05:00"
+updated: "2026-12-25T23:03:30-05:00"
 type: concept
 connected_faqs: [writing-instruction-ai-best-practices, ai-feedback-at-scale, disagree-with-ai-feedback]
 connected_podcasts: [correct-answer-trap]
@@ -40,7 +40,7 @@ ai_assist:
     agent: hermes-agent
 translation_of: concepts/feedback-literacy
 translation_note: "Cette page est une traduction automatique de la page anglaise, non relue par un locuteur natif."
-source_updated: "2026-12-19T10:25:39-05:00"
+source_updated: "2026-12-25T09:13:59-05:00"
 ---
 
 *Cette page est une traduction automatique de la page anglaise, non relue par un locuteur natif.*
@@ -71,7 +71,11 @@ La littératie en rétroaction est largement pensée comme un ensemble de capaci
 - **Passer à l'action** — traduire la rétroaction en révisions concrètes ou en changements d'approche ([[feedback|boucle de rétroaction]], [[self-regulated-learning|l'apprentissage autorégulé]]).
 - **Juger l'autorité évaluative** — une capacité supplémentaire proposée par [[student-perspectives-ai-writing-grading-2026|AlGhamdi (2026)]] : outre l'appréciation de la rétroaction, le jugement, la gestion des affects et le passage à l'action, les étudiants qui raisonnent sur une rétroaction produite par l'IA doivent juger *quelle source détient l'autorité évaluative*, ce qui est distinct du jugement sur la qualité de la rétroaction. Parce que l'on avait dit aux participants que ChatGPT générait à la fois la note et la rétroaction, leur littératie en rétroaction s'est exercée sur la source et la légitimité de l'évaluation, et pas seulement sur son contenu, ce qui a produit des demandes de validation par l'enseignant plutôt qu'une acceptation passive.
 
+Une question de mesure pèse sur le construit. Chez 741 étudiants chinois d'anglais langue étrangère écrivant avec l'IA générative, les facteurs spécifiques de littératie en rétroaction et de régulation métacognitive restaient distinguables, mais les deux grands facteurs d'ordre supérieur corrélaient à 0,965–0,971 et un facteur commun unique ajustait à peu près aussi bien ([[li-feedback-literacy-metacognitive-regulation-l2-writing-2026|Li et coll. (2026)]]). À traiter comme deux capacités apparentées plutôt qu'identiques.
+
 ## Comment la littératie en rétroaction apparaît dans la recherche
+
+La conception de l'invite change la qualité avec laquelle ChatGPT détecte les erreurs dans des essais argumentatifs, les gains se concentrant sur les types d'erreurs sensibles au contexte. [[luo-impact-prompt-sophistication-chatgpts-output-2026|Luo et coll. (2026)]] ont comparé une invite générique à deux invites spécifiques au domaine fournissant des catégories d'erreurs, des définitions et un exemple chacune, sur 30 essais d'étudiants chinois de premier cycle, avec Grammarly comme référence. L'invite générique était en retrait de Grammarly, l'invite de domaine zéro-shot l'égalait et l'invite one-shot la surpassait, tandis que la précision restait élevée. Seule la détection d'erreurs était notée, et ChatGPT-4 passait par l'interface web payante avec les paramètres par défaut.
 
 - **La littératie en rétroaction comme modérateur de la valeur de la rétroaction par IA :** [[mendoza-ai-feedback-feedback-literacy-srl|Mendoza et al. (2026)]] montrent que la littératie en rétroaction modère le lien entre l'acceptation de ChatGPT et [[self-regulated-learning|l'apprentissage autorégulé]] : les étudiants dont la littératie est plus forte perçoivent un bénéfice d'apprentissage autorégulé plus grand de la rétroaction par IA, tandis que les étudiants dont la littératie est plus faible n'en retirent que des effets minimes, voire négatifs ([[cognitive-offloading|dépendance excessive]]). La littératie en rétroaction est une condition auxiliaire de la capacité des étudiants à « donner du sens » à une rétroaction produite par l'IA.
 
@@ -97,11 +101,19 @@ La littératie en rétroaction est largement pensée comme un ensemble de capaci
 
 ## Pourquoi la littératie en rétroaction importe pour l'IA en éducation
 
+La recherche sur la rétroaction par IA a mesuré la qualité des commentaires en négligeant si les étudiants s'en servent pour réviser. [[helm-stop-perfecting-feedback-start-supporting-2026|Helm et Hesse (2026)]] soutiennent dans un texte de position conceptuel que beaucoup d'élèves du primaire et du secondaire ignorent la rétroaction automatisée ou ne l'appliquent qu'aux traits de surface, et attribuent cela à l'absence de routines formatives et à un apprentissage autorégulé limité. Ils proposent un modèle à plusieurs étapes : révision individuelle, discussion entre pairs, réflexion en classe entière. L'enseignant devient un facilitateur de l'interprétation plutôt qu'un juge de la qualité du texte. L'argument est conceptuel et s'appuie sur des études antérieures plutôt que sur de nouvelles données.
+
 L'IA fait évoluer la rétroaction dans deux directions qui renforcent l'une et l'autre les enjeux de la littératie en rétroaction. Premièrement, l'IA accroît considérablement le *volume et l'immédiateté* de la rétroaction ([[ai-feedback-quality|qualité de la rétroaction par IA]], [[feedback|boucle de rétroaction]]), si bien que les étudiants se trouvent confrontés à une quantité bien plus grande de rétroactions qu'ils doivent trier et évaluer. Deuxièmement, la rétroaction générée par l'IA comporte des risques spécifiques — inexactitude, [[hallucination-risk|hallucination]], et « illusion de la maîtrise » — qui exigent des compétences de [[critical-thinking|pensée critique]] et une vigilance face à la dépendance excessive et à la [[llm-fallacy-misattribution|mauvaise attribution]]. La littératie en rétroaction devient donc une composante centrale de [[ai-literacy|la littératie en IA]] : savoir non seulement comment formuler à une IA une demande de rétroaction, mais comment juger si cette rétroaction mérite d'être exploitée, et comment la convertir en apprentissage réel plutôt qu'en simple achèvement de la tâche.
 
 [[ai-feedback-ecosystem-higher-education-2026|Bearman et ses collègues (2026)]] ajoutent une exigence supplémentaire à cette liste. Dans leur étude en atelier, les étudiants ne géraient pas une seule source de rétroaction mais un réseau : ils mettaient en balance les commentaires de l'enseignant, les productions de l'IA, les grilles, les supports de cours et les pairs, et lorsque la rétroaction humaine tardait, ils poursuivaient avec l'IA comme solution d'attente, en révisant plus tard si celle-ci les avait égarés. Les auteurs suggèrent que les étudiants peuvent se comporter comme leur propre « humain dans la boucle » en gérant ces relations, de la tâche granulaire jusqu'à la trajectoire d'ensemble, ce qui constitue lui-même une capacité de littératie en rétroaction. Leur avertissement est que ce sont les commentaires enseignants maigres ou tardifs qui poussent les étudiants vers des sources non vérifiées.
 
 - **La qualité de l'évaluation suivait deux voies distinctes.** Nguyen (2026) a suivi 556 étudiants universitaires sur trois vagues et a constaté qu'une qualité plus élevée de l'évaluation collaborative humain-IA était associée à une littératie en rétroaction plus forte, elle-même associée à l'apprentissage autorégulé et à un transfert perçu et objectivement mesuré. La même note de qualité était aussi associée à une moindre dépendance excessive à l'IA. Le dispositif est observationnel, si bien que ces associations restent un modèle testable plutôt qu'une preuve d'effet ([[nguyen-human-ai-collaborative-assessment-transfer-2026|Nguyen, 2026]]).
+
+## Le blocage est-il une compétence ou une occasion ?
+
+Donnez à un apprenant un échantillon anonyme, un commentaire et quelques minutes pour essayer une modification. Quelqu'un qui explique le conseil et améliore l'échantillon peut encore laisser son propre travail intact après une échéance. Comparez la [[feedback-uptake|prise en compte de la rétroaction]] entre situations avant de conclure que l'apprenant manque de compétence.
+
+Si l'étudiant lit mal le commentaire, essayez la [[dialogic-feedback|rétroaction dialogique]]. Demandez-lui ce qu'il pense que vous voulez qu'il fasse, puis vérifiez si vos mots l'ont transmis. S'il comprend mais se sent obligé de se conformer, [[disagree-with-ai-feedback|exercez-vous à être en désaccord avec un réviseur]] sur un cas où la modification proposée introduirait une erreur.
 
 ## Connexions avec les concepts voisins
 

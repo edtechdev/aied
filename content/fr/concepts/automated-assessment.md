@@ -1,7 +1,7 @@
 ---
 title: "Évaluation automatisée"
 created: "2026-08-09T10:44:35-04:00"
-updated: "2026-12-19T13:30:44-05:00"
+updated: "2026-12-25T23:03:30-05:00"
 type: concept
 connected_faqs: [ai-save-instructor-time, ai-feedback-at-scale]
 connected_podcasts: [compressed-to-the-middle]
@@ -13,7 +13,7 @@ ethics: [bias-mitigation]
 audience: [instructors]
 confidence: high
 translation_of: concepts/automated-assessment
-source_updated: "2026-12-18T11:04:00-05:00"
+source_updated: "2026-12-21T14:20:59-05:00"
 translation_note: "Cette page est une traduction automatique de la page anglaise, non relue par un locuteur natif."
 contributors: [editor]
 ai_assist:
@@ -70,8 +70,13 @@ connected_articles: [stewart-tag-question-categorization-competency-2026, zhao-a
 - **Données d'examen multimodales et [[rubrics|grilles d'évaluation]] :** [[multimodal-exam-obe-rubrics-2026|un jeu de données de réponses d'examen multimodales doté de grilles d'éducation par les résultats conçues par des experts]] fournit une ressource de référence pour l'évaluation automatisée au niveau des critères, à travers de diverses modalités de réponse, soutenant la recherche sur les [[benchmark|repères de référence]] et sur l'[[educational-measurement|mesure en éducation]] appliquée au travail multimodal des étudiants.
 - **Évaluation neurophysiologique :** [[eeg-familiarity-automated-assessment-2026|Nanayakkara & Halloluwa (2026)]] ont évalué des modèles d'apprentissage automatique et profond pour la prédiction de familiarité fondée sur l'EEG (visages contre équations mathématiques), comme un pas vers des mesures directes et objectives de l'acquisition de connaissances. Crucialement, ils montrent qu'une validation croisée stratifiée standard gonfle la performance (jusqu'à 0.9853 de F1) par fuite temporelle, tandis qu'une validation par Group K-Fold indépendante des essais fait chuter le pic à 0.6038 de F1 — une leçon [[research-methods-aied|méthodologique]] de prudence pour tous les repères d'évaluation automatisée.
 - **Le dialogue comme artefact évalué :** lorsque le système est à la fois examinateur et évaluateur, il n'existe pas de copie distincte de la note. Dans un examinateur [[conversational-ai|conversationnel]] à deux modèles ancré dans les PDF du cours, un modèle posait les questions et les relances tandis qu'un second vérifiait chaque réponse au regard de la [[rubrics|grille]], si bien que la grille était remplie par le jugement du moteur sur le moment où un critère avait été satisfait. Un bot qui avançait avant de confirmer une réponse correcte, ou qui lisait un « oui » d'un seul mot comme un « bon résumé », notait donc à tort plutôt que de dysfonctionner, et aucun artefact ne subsistait qu'un contrôle d'accord ultérieur aurait pu rattraper ([[shingjergji-automatic-conversational-assessment-2026|Shingjergji et al., 2026]]).
+- L'évaluation de la performance s'étend à la traduction à vue. [[almehmadi-introducing-system-automated-sight-translation-2026|Almehmadi et Alzahrani (2026)]] ont piloté une chaîne de traitement de bureau combinant transcription Whisper, mesures acoustiques Praat et notation GPT-4o pour la traduction à vue anglais-arabe par dix étudiants de premier cycle en traduction. Le système fonctionnait, mais une transcription a perdu environ deux tiers d'une prestation et aucune notation experte humaine n'a été recueillie ; le pilote soutient une faisabilité technique, non une validité de notation.
 
 ### La notation automatisée
+
+Les correcteurs LLM peuvent être intégrés comme un flux de travail révisable plutôt que comme un oracle. [[saez-evaluating-large-language-assisted-grading-2026|Saez et coll. (2026)]] ont évalué six grands modèles de langue sur des devoirs ouverts en notebooks Python dans un cours d'analyse de données et d'apprentissage automatique, combinant comparaison de notes, similarité textuelle et revue a posteriori de l'enseignant sur 110 livrables. Les modèles tendaient à attribuer des notes plus élevées que les enseignants ; DeepSeek-R1 était le plus proche en écart et en similarité mais manquait des erreurs mineures à conséquences, avec des commentaires plus verbeux et plus génériques. Les auteurs plaident pour une revue humaine dans la boucle et une gouvernance institutionnelle.
+
+La notation hybride peut séparer le jugement de construit de l'agrégation numérique. [[walsh-best-both-worlds-combining-llms-2026|Walsh et coll. (2026)]] ont fait juger aux grands modèles de langue une caractéristique liée au construit à la fois dans des réponses de jugement situationnel Casper, puis entraîné un régresseur d'apprentissage automatique classique à combiner ces caractéristiques en un score de 1 à 9. Sur la plupart des caractéristiques, les juges LLM s'accordaient avec les humains à peu près autant que les humains entre eux, et les régresseurs étaient comparables ou supérieurs aux alternatives ; les deux moitiés dépendent de données étiquetées par des humains et exigent des preuves de validité.
 
 La notation automatisée est l'une des applications de l'[[ai-education|IA en éducation]] les plus matures et les plus largement déployées — des [[ai-technologies|systèmes d'IA]] qui évaluent le travail des étudiants, de la notation de questions à choix multiples à l'évaluation de dissertations et à la revue de code. Ses modalités de notation incluent :
 
@@ -128,9 +133,15 @@ Quatre thèmes organisent les études incluses : **l'Évaluation**, des modèles
 
 ## Qualité et équité
 
+Les évaluateurs humains et l'IA peuvent s'accorder davantage sur une tâche et moins sur une autre. [[acar-guvendir-bridging-minds-machines-comparative-human-2026|Acar Güvendir et coll. (2026)]] ont comparé deux évaluateurs humains avec ChatGPT-4 et Gemini sur des partiels de formation des enseignants de premier cycle en Turquie, à l'aide de grilles communes et d'invites few-shot alignées sur la grille. La paire automatisée s'accordait et corrélait plus fortement sur l'item ouvert, tandis que la paire humaine gardait un léger avantage sur l'item structuré. Les deux modèles notaient les réponses ouvertes plus généreusement que les humains. Les résultats portent sur un cours et deux modèles, ils ne constituent donc pas une estimation générale de fiabilité.
+
+La notation hybride peut être acceptée pour la mécanique sans être acceptée comme substitut. [[quan-powered-evaluation-english-translation-education-2026|Quan et Sun (2026)]] ont associé la notation par grands modèles de langue au jugement de l'enseignant dans des cours universitaires de traduction anglaise, puis interrogé 796 étudiants spécialisés en anglais sur la confiance et l'apprentissage perçu. Les étudiants acceptaient l'IA pour la grammaire, le vocabulaire et la fluidité, et l'acceptation antérieure de la technologie prédisait la confiance plus fortement que la qualité de la rétroaction. Ils réservaient aux enseignants la nuance culturelle, le jugement créatif et le soutien émotionnel. Une seule université et une seule passe de notation bornent le constat.
+
 La qualité de l'évaluation automatisée dépend de l'[[assessment-validity|évaluation et de sa validité]] et de l'[[bias-mitigation|atténuation des biais]]. La recherche sur les [[ai-scoring-language-bias-physics|biais linguistiques]] montre que la notation automatisée peut désavantager systématiquement certaines populations étudiantes.
 
 L'automatisation recadre elle aussi la notation comme une administration routinière plutôt que comme un jugement pédagogique ; la cohérence qu'elle apporte constitue une meilleure mesure du même construit, non une remise en cause de celui-ci ([[nieminen-grading-assessment-reform-2026|Nieminen et al. (2026)]]).
+
+**L'équité procédurale et l'équivalence bilingue font partie de la qualité de l'évaluation automatisée.** [[seraliyeva-ai-assessment-fairness-kazakhstan-2026|Seraliyeva et Baimagambetova (2026)]] ont interrogé 300 étudiants d'une université kazakhe bilingue et constaté que l'équité composite ne différait pas selon le groupe ethnolinguistique, bien que les étudiants de langue kazakhe soient plus critiques envers les items traduits. Un hybride de notation par l'IA avec supervision d'un examinateur était le dispositif le plus apprécié.
 
 **Le critère est lui-même faillible.** [[ai-marking-accuracy-gcse-physics-2026|Bozdag et Qiu (2026)]] notent des copies de physique de niveau GCSE avec un système d'IA et les comparent à la fois aux notes officielles des commissions d'examen et au jugement d'enseignants expérimentés, traitant l'accord avec la commission comme un indicateur d'exactitude plutôt que comme l'exactitude elle-même.
 

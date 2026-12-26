@@ -1,7 +1,7 @@
 ---
 title: "Éducation civique et politique"
 created: "2026-11-04T19:42:56-05:00"
-updated: "2026-12-17T13:44:20-05:00"
+updated: "2026-12-25T23:03:30-05:00"
 type: concept
 foundations: [ai-literacy, critical-thinking, teacher-role]
 pedagogy: [critical-pedagogy, lifelong-learning]
@@ -13,7 +13,7 @@ level: [k 12, higher ed]
 audience: [instructors, curriculum designers, policymakers]
 confidence: low
 translation_of: concepts/civic-and-political-education
-source_updated: "2026-12-16T03:20:22-05:00"
+source_updated: "2026-12-22T06:12:06-05:00"
 translation_note: "Cette page est une traduction automatique de la page anglaise, non relue par un locuteur natif."
 contributors: [editor]
 ai_assist:
@@ -46,6 +46,8 @@ L'éducation civique et politique couvre la manière dont l'école prépare les 
 
 ## Ce que couvre l'éducation civique
 
+Une plateforme d'éducation civique assistée par IA et ancrée localement a amélioré à la fois le caractère civique et la citoyenneté numérique davantage que l'enseignement traditionnel, la citoyenneté numérique portant la voie de l'engagement au caractère. [[warlim-cross-faculty-analysis-enhanced-civic-2026|Warlim et coll. (2026)]] ont affecté 240 étudiants indonésiens de premier cycle en formation d'enseignants d'ingénierie et en formation d'enseignants de langue et littérature à un semestre d'éducation civique enrichie par l'IA ou traditionnelle, construite autour des valeurs Pancasila. La plateforme combinait contenu adaptatif, rétroaction par TAL fondée sur des règles, tableaux de bord analytiques et matériaux culturellement adaptés. Les deux résultats ont augmenté, la citoyenneté numérique plus fortement, et les étudiants en ingénierie ont répondu différemment des étudiants en langues. Une seule université et des échelles auto-déclarées bornent l'affirmation.
+
 Le domaine est plus large qu'un cours d'instruction civique. Il comprend le savoir institutionnel, le raisonnement public, une disposition à participer et le jugement sur l'information utilisée dans l'argumentation. [[zhai-science-literacy-generative-ai-coherence-2026|Zhai et coll. (2026)]] montrent cette ampleur depuis une autre discipline. Leur Vision II couvre la science dans la vie quotidienne et civique ; la Vision III couvre l'action aux niveaux communautaire et sociétal, liée à la démocratie et à des enjeux comme la vaccination et le climat. Ils notent que la Vision III est la moins servie par les standards et les évaluations.
 
 La plus grande étude proprement civique présentée ici est une analyse de contenu, non une étude d'apprentissage. Trust et coll. ont analysé 310 plans de cours générés par IA contenant 2 230 activités pour les 53 standards d'instruction civique de huitième année du Massachusetts. Trois [[conversational-ai|chatbots]] ont chacun reçu une consigne de base et une variante « hautement interactive ». Quatre-vingt-dix pour cent des activités se situaient à Mémoriser, Comprendre ou Appliquer ; Analyser représentait 4 %, Évaluer 2 % et Créer 4 %.
@@ -63,6 +65,8 @@ Trois mécanismes reviennent. Premièrement, les preuves fabriquées : un modèl
 L'apprenant est aussi un producteur, qui écrit aux responsables et fait circuler des preuves. La question civique n'est pas de savoir si l'IA a aidé le texte. Elle est de savoir si l'étudiant peut assumer l'affirmation et répondre aux objections.
 
 [[muniz-samayoa-genai-erosion-critical-democratic-citizenship-2026|Muñiz et Castro Samayoa (2026)]] énoncent le cas civique en termes de théorie politique plutôt qu'en termes de test. Leur argument est que la contribution de l'éducation à la démocratie est la pratique de l'[[critical-thinking|évaluation critique]], et que l'IA générative retire la pratique plutôt que le contenu. Externaliser l'enquête, l'analyse, l'évaluation et la synthèse à un modèle raccourcit l'exercice qui construit ces capacités, tant au primaire et au secondaire qu'à l'[[higher-ed|université]]. Ils nomment trois mécanismes : la disparition de la [[desirable-difficulties|friction productive]], le [[automation-bias|biais d'automatisation]] et un cadre d'efficacité qui traite le but du travail scolaire comme l'achèvement d'une tâche. Les enjeux qu'ils y attachent sont les plus grands de la littérature et les moins étayés : les gouvernements autoritaires, écrivent-ils, prospèrent lorsque les citoyens ne peuvent pas évaluer les affirmations de vérité, et des régimes ont supprimé l'alphabétisation à cette fin. Leur remède est une paire de littératies et un engagement de conception — littératie critique en IA et en médias, et le processus plutôt que le produit. L'essai fournit la justification que l'on assemble autrement pièce par pièce, et il ne fournit aucune donnée propre.
+
+Un cadre issu de l'enseignement supérieur africain relie la citoyenneté démocratique à trois pratiques. [[waghid-ai-democratic-citizenship-education-2026|Waghid et Waghid (2026)]] soutiennent que l'éducation médiée par l'IA devrait cultiver l'autonomie autoréflexive, la délibération itérative et le pluralisme épistémique critique. Ils avertissent que l'IA générative peut étendre le jugement critique tout en reproduisant le biais algorithmique, la dépendance et l'inégalité épistémique. L'article est critique et conceptuel et propose une rencontre illustrative plutôt que des résultats testés.
 
 [[nkalanga-digital-borders-civic-literacy-2026|Nkalanga (2026)]] ajoute un mécanisme que le cadrage par l'intégrité manque. À partir du régime frontalier sud-africain médié par l'IA, l'article dérive cinq exigences de littératie numérique civique : transparence algorithmique, droits sur les données, reconnaissance des [[bias-mitigation|biais]], contestation des droits et [[governance|gouvernance participative]]. Une personne qui ne peut pas reconnaître qu'une décision était algorithmique, ni trouver la voie de recours, a perdu une capacité civique plutôt qu'une compétence technique.
 

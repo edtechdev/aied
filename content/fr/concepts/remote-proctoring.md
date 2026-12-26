@@ -1,7 +1,7 @@
 ---
 title: Surveillance à distance des examens
 created: "2026-08-20T04:50:00-04:00"
-updated: "2026-12-19T13:30:44-05:00"
+updated: "2026-12-25T23:03:30-05:00"
 type: concept
 pedagogy: [online-teaching-and-learning]
 assessment: [process-oriented-assessment, remote-proctoring, summative-assessment, academic-integrity]
@@ -29,7 +29,7 @@ ai_assist:
     agent: hermes-agent
 translation_of: concepts/remote-proctoring
 translation_note: "Cette page est une traduction automatique de la page anglaise, non relue par un locuteur natif."
-source_updated: "2026-12-19T10:25:39-05:00"
+source_updated: "2026-12-24T04:35:15-05:00"
 contributors: [editor]
 ---
 
@@ -85,6 +85,8 @@ La surveillance à distance existe sur un spectre. La **surveillance en ligne** 
 - **Architecture respectueuse de la confidentialité.** Le traitement en périphérie, l'anonymisation et la manipulation sur l'appareil réduisent l'invasivité de la capture continue de données.
 - **Déploiement soucieux d'équité.** Des jeux de données divers et géographiquement inclusifs et des modèles légers pour les environnements à faibles ressources ; des alternatives accessibles pour les étudiants dépourvus d'appareils ou de connexion fiables.
 - **Éduquer avant de surveiller.** Préférer le développement de l'[[ai-literacy|littératie en IA]] et de l'[[reducing-ai-misuse|usage responsable]] par la culture et la construction de la confiance, en réservant la surveillance aux cas à enjeux élevés qui l'exigent réellement.
+
+- **Des environnements d'évaluation configurés comme voie intermédiaire.** [[jativa-digital-exam-wellbeing-ai-2026|Jativa et Janic (2026)]] soutiennent que les examens supervisés peuvent dépasser les navigateurs verrouillés pour aller vers des espaces de travail qui fournissent les applications, fichiers et sites approuvés tout en restreignant ce qui compromettrait les preuves. Leur cas fourni par le vendeur, Safe Exam Workspace de Schoolyear, est passé de 18 078 à 84 181 sessions d'examen sur bureau virtuel en un an, mais ne rapporte aucune donnée sur les résultats d'apprentissage ; leurs cinq tests — validité, accès encadré, participation humaine, agentivité de l'enseignant et fiabilité opérationnelle — restent des propositions.
 
 ## Implications pour la pratique
 

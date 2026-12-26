@@ -1,7 +1,7 @@
 ---
 title: "Portefeuille électronique (e-portfolio)"
 created: "2026-08-20T09:00:00-04:00"
-updated: "2026-12-17T13:44:20-05:00"
+updated: "2026-12-25T23:03:30-05:00"
 type: concept
 pedagogy: [student-engagement]
 technology: [generative-ai]
@@ -10,7 +10,7 @@ discipline: [language learning]
 level: [higher ed]
 confidence: high
 translation_of: concepts/eportfolio
-source_updated: "2026-12-15T07:57:47-05:00"
+source_updated: "2026-12-21T19:00:02-05:00"
 translation_note: "Cette page est une traduction automatique de la page anglaise, non relue par un locuteur natif."
 contributors: [editor]
 ai_assist:
@@ -50,6 +50,8 @@ connected_articles: [ni-lam-multiliteracies-ai-portfolio-2026, sutama-chatgpt-ep
 Les portefeuilles électroniques sont une forme d'[[authentic-assessment|évaluation authentique]] et d'[[formative-assessment|évaluation formative]] : ils rassemblent les travaux des étudiants au fil du temps, souvent accompagnés de commentaires réflexifs, en un ensemble de preuves qui peut être évalué de manière holistique. Leur force est de mettre au jour le *processus* d'apprentissage — brouillons, révisions, rétroaction et [[reflection|autoréflexion]] — qui est précisément ce que l'IA ne peut pas facilement fabriquer et ce que les évaluateurs doivent examiner pour apprécier un apprentissage authentique. Cela fait des portefeuilles un candidat de premier plan pour la refonte de l'évaluation à l'ère de l'IA générative.
 
 ## Les portefeuilles électroniques à l'ère de l'IA
+
+Un agent GPT configuré avec une grille peut suivre les classements d'enseignants sur la pensée complexe dans les portfolios d'étudiants, bien que l'accord varie selon la compétence. [[portuguez-castro-genai-supported-portfolio-assessment-complex-2026|Portuguez-Castro et Castillo-Martínez (2026)]] ont analysé 120 portfolios électroniques de 17 cohortes d'une école de commerce de cycle supérieur au Pérou et comparé les notations d'enseignants et d'IA dans un pilote de 12 portfolios. L'agent utilisait les critères de la grille eComplex opérationnalisés par ingénierie d'invites plutôt que par notation automatisée. L'accord exact était le plus fort pour la pensée critique et systémique et le plus faible pour la pensée scientifique ; le portfolio captait le raisonnement réflexif et éthique plus pleinement que la vérification d'hypothèses. Le pilote est petit et porte sur un seul programme.
 
 La recherche montre que les portefeuilles électroniques occupent une place de plus en plus centrale dans l'intégration productive de l'IA et la refonte de l'évaluation.
 

@@ -1,7 +1,7 @@
 ---
 title: ECR (essai contrôlé randomisé)
 created: "2026-08-09T07:47:05-04:00"
-updated: "2026-12-17T13:44:20-05:00"
+updated: "2026-12-25T23:03:30-05:00"
 type: concept
 foundations: [ai-education]
 technology: [generative-ai]
@@ -12,7 +12,7 @@ methods: [research-methods-aied]
 connected_concepts: [research-methods-aied, ai-ed-evaluation, educational-measurement, generative-ai, higher-ed, ai-education, student-support-and-success]
 connected_articles: [roy-aila-lesson-planning-teacher-choices-2026, generative-ai-education-productivity-gaps, genai-can-harm-teaching-rct-2026, access-not-enough-ai-tutoring-2026, ai-tutoring-micro-rct-gcse-science-2026, studentbench-ai-human-tutoring-gre-2026, liu-course-integrated-ai-tutoring-rct-2026, barcaui-chatgpt-cognitive-crutch-knowledge-retention-2025, bhadila-ai-task-performance-load-randomized-2026]
 translation_of: concepts/rct
-source_updated: "2026-12-16T03:20:22-05:00"
+source_updated: "2026-12-20T04:47:21-05:00"
 translation_note: "Cette page est une traduction automatique de la page anglaise, non relue par un locuteur natif."
 contributors: [editor]
 ai_assist:
@@ -90,3 +90,5 @@ Pour un traitement plus complet du dispositif expérimental dans l'IA éducative
 - **« La randomisation garantit une estimation valide de ce que fait l'outil. »** La randomisation équilibre les facteurs de confusion ; elle ne garantit pas que quelqu'un ait utilisé le traitement. Un essai randomisé par groupe à faible taux d'usage estime **l'effet de l'offre** de l'outil, et l'intention de traiter et l'effet sur les traités répondent à des questions différentes.
 - **« Un grand essai est toujours le meilleur dispositif. »** Certains soutiennent que les essais conventionnels à grande échelle **ne peuvent pas suivre le rythme des plateformes de tutorat qui changent matériellement pendant une étude**, et recourent plutôt à des dispositifs pilotés par les enseignants qui restent valides à mesure que le système évolue. Un essai portant sur une cible mouvante peut être bien doté en puissance et mesurer néanmoins un système qui n'existe plus.
 - **« Les essais randomisés et les preuves observationnelles sont substituables. »** Un essai randomisé portant sur **1 174 participants** a constaté que l'IA générative **comblait environ trois quarts d'un écart de productivité lié à l'éducation** — une affirmation causale précise sur une période donnée. L'observation explique le mécanisme et l'adoption ; elle ne peut porter cette estimation, et l'essai ne peut en expliquer la raison.
+
+- La randomisation ne peut pas non plus éliminer une asymétrie inscrite dans la condition. Dans un essai pragmatique portant sur 132 internes en dentisterie, [[bhadila-ai-task-performance-load-randomized-2026|Bhadila et coll. (2026)]] ont randomisé l'accès à l'outil de quiz mais ont donné au groupe IA un formulaire en ligne et au groupe témoin du papier, si bien que le format a accompagné le traitement et que les auteurs jugent le contraste confondu.

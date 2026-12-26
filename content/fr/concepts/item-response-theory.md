@@ -1,13 +1,13 @@
 ---
 title: "Théorie de la réponse à l'item"
 created: "2026-07-28T10:44:35-04:00"
-updated: "2026-12-17T13:44:20-05:00"
+updated: "2026-12-25T23:03:30-05:00"
 type: concept
 technology: [knowledge-tracing, student-modeling]
 assessment: [assessment-validity, educational-measurement, psychometrically-aware-ai]
 confidence: medium
 translation_of: concepts/item-response-theory
-source_updated: "2026-12-16T03:20:22-05:00"
+source_updated: "2026-12-21T14:29:12-05:00"
 translation_note: "Cette page est une traduction automatique de la page anglaise, non relue par un locuteur natif."
 contributors: [editor]
 ai_assist:
@@ -50,6 +50,8 @@ connected_articles: [unified-irt-framework-question-tutoring-dialogue-2026, expl
 L'IRT traite l'aptitude (θ) et les paramètres des items (difficulté, discrimination, parfois devinette) comme estimés conjointement à partir des schémas de réponses, plutôt que de traiter une note brute comme la mesure. Cela rend possible la comparaison des apprenants sur une échelle commune, la sélection adaptative des items, et l'estimation de la précision pour chaque personne plutôt que globalement.
 
 ## Comment l'IRT apparaît dans la recherche
+
+La modélisation de la difficulté des items fait face à un compromis entre l'interprétabilité du construit et l'échelle automatisée. [[dunn-measurement-meets-machine-learning-interpretability-2026|Dunn et al. (2026)]] comparent les modèles IRT et de Rasch, l'IRT explicative, la prédiction fondée sur le TAL et les modèles hybrides ML-IRT selon deux critères : dans quelle mesure les paramètres se rattachent au construit et dans quelle mesure la difficulté peut être automatisée. La mesure traditionnelle soutient la validité mais exige de grands échantillons de prétest ; les modèles fondés sur le texte passent le mieux à l'échelle mais expliquent le moins, et les hybrides se situent entre les deux. La revue est conceptuelle et ne rapporte aucune nouvelle donnée.
 
 - **Difficulté prédite par l'IA :** la [[llm-item-difficulty-prediction|prédiction de la difficulté des items par les grands modèles de langue]] emploie des modèles de langue pour estimer la difficulté des items, estimation qui doit être validée contre des paramètres IRT ajustés empiriquement.
 - **Calibration psychométrique :** la [[llm-psychometric-calibration-cdp|calibration psychométrique par les grands modèles de langue]] aligne l'évaluation fondée sur les modèles sur la mesure fondée sur l'IRT, afin que les réponses générées par l'IA préservent les propriétés de mesure.

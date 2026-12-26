@@ -1,7 +1,7 @@
 ---
 title: "Référentiel"
 created: "2026-08-09T16:52:03-04:00"
-updated: "2026-12-19T13:30:44-05:00"
+updated: "2026-12-25T23:03:30-05:00"
 type: concept
 technology: [generative-ai, llm]
 assessment: [assessment]
@@ -15,7 +15,7 @@ connected_articles: [tutor-case-bench-challenging-behaviors-2026, standardized-a
 connected_podcasts: [the-leaderboard-illusion]
 connected_videos: [ai-tutor-buyers-guide]
 translation_of: concepts/benchmark
-source_updated: "2026-12-17T20:22:47-05:00"
+source_updated: "2026-12-21T23:03:07-05:00"
 translation_note: "Cette page est une traduction automatique de la page anglaise, non relue par un locuteur natif."
 contributors: [editor]
 ai_assist:
@@ -72,6 +72,8 @@ Les référentiels servent de fondement probant à la [[ai-education|recherche e
 
 ## Pourquoi les référentiels comptent en IA en éducation
 
+Physics-IQ Verified montre que les vues de caméra d'un référentiel peuvent être fortement corrélées et que les écarts de classement peuvent être plus étroits que les intervalles appariés, si bien que le rééchantillonnage au niveau du dispositif compte davantage que le nombre de clips. [[kachroo-different-students-different-physics-teacher-2026|Kachroo (2026)]] compare des étudiants vidéo distillés à leurs enseignants sur la prédiction physique et constate que le sens de la différence dépend du point de contrôle d'étudiant utilisé. Les trois vues de caméra de chaque dispositif physique se comportent comme des observations corrélées, et les clips générés continuent de se mouvoir après l'arrêt des clips réels. C'est un référentiel, deux générations de modèles et un seul laboratoire.
+
 Les référentiels rejoignent l'[[ai-ed-evaluation|évaluation d'une intervention d'IA en éducation]] et l'[[assessment-validity|validité de l'évaluation]] — sans référentiels rigoureux, les affirmations sur l'efficacité du [[intelligent-tutoring|tutorat par IA]] sont invérifiables. Ils croisent aussi la [[bias-mitigation|réduction des biais]], car la conception d'un référentiel peut encoder ou amplifier les biais. La tension entre performance sur référentiel et utilité réelle est explorée dans de multiples articles, rejoignant les préoccupations de [[transfer-of-learning|transfert des apprentissages]] dans les applications d'[[generative-ai|IA générative]].
 
 - **Les référentiels de diagnostic exposent la surconfiance évidentielle.** Dans [[llm-cognitive-diagnosis-handwritten-math|MathCog]], les 18 LLM évalués tombaient tous sous un macro F1 de 0,5 sur 3 036 verdicts manuscrits de mathématiques annotés par des enseignants, sur-attribuant la force évidentielle et fabriquant des citations de preuves, défaillances que les auteurs quantifient avec les métriques OverAttr et FalseAttr.
@@ -112,6 +114,8 @@ La stabilité des items allait de 79.0% à 85.4%, le kappa de Cohen moyen inter-
 La règle d'appariement fait partie de la mesure, et sa taille n'est pas marginale. [[nkrumah-ai-skill-extraction-engineering-2026|Nkrumah et coll. (2026)]] ont noté 11 configurations — modèles d'embeddings, dispositifs LLM [[generative-ai|génératifs]] et un agent ReAct — sur un référentiel annoté ESCO de 926 échantillons d'offres d'emploi portant 1 696 compétences de référence, puis re-noté chacune à travers un pipeline d'appariement à huit couches. Le pipeline allait de la correspondance exacte de chaînes à un seuil de similarité d'embedding de 0,85, et le rappel mesuré a grimpé de 11 à 72 points de pourcentage sur les 11 configurations. Le plus grand bond, 70,9 points, est allé à Gemini 2.5 Pro avec chaîne de pensée, dont les descriptions correspondaient sémantiquement aux étiquettes de référence mais rarement lexicalement — une oscillation que les auteurs lisent comme la preuve que l'évaluation par correspondance exacte mesurait la mise en forme autant que la capacité.
 
 ## Où vivent les référentiels
+
+Un examen national peut mettre les modèles à l'épreuve des étudiants qui l'ont réellement passé. [[yacobson-benchmarking-standard-chemistry-exams-llms-2026|Yacobson et coll. (2026)]] ont rassemblé 120 items à choix multiple tirés de quinze années de l'examen de maturité israélien de chimie et testé trois modèles commerciaux sous deux conditions d'invite. Tous les modèles ont obtenu un score inférieur à la moyenne des étudiants, même avec des exemples résolus ; les scores des modèles variaient selon les années d'examen tandis que ceux des étudiants restaient stables. Les éléments visuels et la résolution de problèmes à plusieurs étapes prédisaient une exactitude plus faible, contrairement au niveau de Bloom et à la difficulté humaine de l'item. L'examen expert a rattaché plusieurs erreurs à des idées fausses étudiantes familières.
 
 Un référentiel n'est pas toujours un article. Trois surfaces portent désormais l'essentiel de la lecture opérationnelle, et elles diffèrent par ce qu'elles permettent au lecteur de vérifier.
 

@@ -1,7 +1,7 @@
 ---
 title: "Administrateurs"
 created: "2026-05-09T10:44:35-04:00"
-updated: "2026-12-17T13:44:20-05:00"
+updated: "2026-12-25T23:03:30-05:00"
 type: concept
 foundations: [ai-literacy]
 pedagogy: [scaffolding]
@@ -13,7 +13,7 @@ level: [higher ed]
 confidence: medium
 institutions: [educational-policy-ai]
 translation_of: concepts/administrator
-source_updated: "2026-12-15T07:57:47-05:00"
+source_updated: "2026-12-20T10:24:58-05:00"
 translation_note: "Cette page est une traduction automatique de la page anglaise, non relue par un locuteur natif."
 contributors: [editor]
 ai_assist:
@@ -51,6 +51,8 @@ connected_articles: [sposato-ai-educational-leadership-taxonomy-2025, baroudi-an
 L'adoption de l'IA dans l'éducation n'est pas purement une décision de classe ; elle est aussi une décision institutionnelle. Les administrateurs — proviseurs, doyens, directeurs des systèmes d'information et dirigeants d'établissement — fixent les conditions dans lesquelles les enseignants et les étudiants utilisent l'IA, en équilibrant l'opportunité pédagogique face à la gouvernance, à l'allocation des ressources et au risque.
 
 [[students-at-stake-ai-deployment-risks-2026|Student Defense (2026)]] fournit un filtre d'approvisionnement portatif pour exactement la décision à laquelle les administrateurs font face : avant de déployer un produit d'IA, demander quel problème est résolu, si une capacité de gouvernance existe, si l'établissement fait preuve de transparence, et si le déploiement crée de la valeur pour les étudiants, en cadrant le choix comme une question de droits, de choix, de finances et d'avenir des étudiants plutôt que comme une transaction d'approvisionnement.
+
+Asil et Ayyıldız Asil (2026) ajoutent un compte rendu qualitatif d'administrateurs scolaires en Türkiye qui apprécient l'IA pour la planification, la correspondance et l'analyse de données mais nomment la sécurité des données, les sorties inexactes et les préoccupations éthiques comme non résolues ; les répondants lient l'adoption à la formation, à l'infrastructure et aux lignes directrices nationales ([[asil-ai-educational-administration-2026|Asil et Ayyıldız Asil, 2026]]).
 
 ## Comment la perspective de l'administrateur apparaît dans la recherche
 

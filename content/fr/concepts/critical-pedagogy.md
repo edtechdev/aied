@@ -1,7 +1,7 @@
 ---
 title: "Pédagogie critique"
 created: "2026-08-16T09:22:41-04:00"
-updated: "2026-12-17T13:44:20-05:00"
+updated: "2026-12-25T23:03:30-05:00"
 connected_podcasts: [learnification-trap]
 connected_videos: [critiques-of-ai-in-education]
 type: concept
@@ -39,7 +39,7 @@ ai_assist:
     agent: hermes-agent
 contributors: [editor]
 translation_of: concepts/critical-pedagogy
-source_updated: "2026-12-15T17:05:00-05:00"
+source_updated: "2026-12-25T12:25:07-05:00"
 translation_note: "Cette page est une traduction automatique de la page anglaise, non relue par un locuteur natif."
 ---
 
@@ -62,6 +62,8 @@ La pédagogie critique se distingue de la [[critical-thinking|pensée critique]]
 
 ## La pédagogie critique et l'IA en éducation
 
+Un audit assisté par IA de diapositives de cours de MBA a trouvé sept marqueurs coloniaux, du langage et de la terminologie au biais de cas d'étude et d'exemple, et a montré que les thèmes de l'IA convergeaient substantiellement avec les lectures expertes tandis que les éducateurs fournissaient le contexte manquant au modèle. [[groves-assisted-analysis-powerpoint-slides-methodological-2026|Groves et al. (2026)]] ont mené un plan séquentiel en trois étapes dans une université britannique, où huit éducateurs analysaient deux dépôts de diapositives aux côtés de modèles d'IA générative ; le flux de travail est passé d'un prototype fragile en low-code à un pipeline LangChain-Python avec reconnaissance optique de caractères. Deux responsables de programme ont jugé les rapports accessibles. Une institution et deux dépôts bornent l'affirmation.
+
 L'[[ai-education|IA en éducation]] soulève des questions aiguës pour la pédagogie critique, et plusieurs fils de travaux les abordent :
 
 - **Critique de la « colonisation par l'IA » de l'éducation.** Des chercheurs critiques et féministes soutiennent que l'[[generative-ai|IA générative]] remodèle l'éducation en répétant des schémas d'exploitation et d'extraction coloniales — de données, de travail et de ressources naturelles — enrichissant les puissants aux dépens des communautés marginalisées.([[avraamidou-ai-colonization-science-education|Avraamidou, 2024]]) Ce cadrage rejette le récit de la « techno-utopie » qui présente l'IA comme une solution miracle neutre.
@@ -77,6 +79,8 @@ L'[[ai-education|IA en éducation]] soulève des questions aiguës pour la péda
 - **Le discours d'alignement « l'efficacité d'abord » comme effacement du contexte.** [[mcinnes-salvaging-constructive-alignment-genai-2026|McInnes et al. (2026)]] appliquent le modèle tridimensionnel de Fairclough à 14 textes de littérature grise (novembre 2022 – avril 2025) conseillant aux praticiens de l'enseignement supérieur d'utiliser l'[[generative-ai|IA générative]] pour l'alignement constructif. Ils trouvent un discours techno-solutionniste dans lequel l'outil est anthropomorphisé en « expert et assistant éducatif » tandis que le personnel académique est positionné comme fournisseur d'« expertise disciplinaire » pendant que le système accomplit le travail pédagogique. L'analyse nomme l'effacement du contexte situé, disciplinaire et critique comme l'un des trois modes de défaillance — aux côtés de la performativité (un alignement qui n'en a que l'apparence) et de l'alignement superficiel, qui confond la dimension constructive avec celle qui est alignée. C'est la preuve que même des conseils sur la [[learning-design|conception de cours]], matière technique en apparence neutre, portent la logique dépolitisation que les pédagogues critiques critiquent ailleurs.
 - **Les remèdes de conception ne suffisent pas à eux seuls.** Les démarches de conception centrée sur l'humain, comme la conception sensible aux valeurs, sont insuffisantes : elles laissent intacts les moteurs systémiques — les cadrages en termes de productivité de la main-d'œuvre et les incitations économiques — et l'[[agency|l'agence de l'apprenant]] peut être à somme nulle, de sorte que la capacité concédée à l'outil est une capacité que l'apprenant ne conserve pas ([[emancipatory-ai-learner-flourishing-2026|Prieto & Dimitriadis (2026)]]).
 - **L'éducation aux droits humains comme cas d'épreuve de la gouvernance de l'IA comme formation.** [[kasa-malksoo-ai-human-rights-education-2026|Kasa-Mälksoo (2026)]] déploie le cadre onusien *about, through, for* dans un programme de droit et situe la difficulté non pas dans la technologie mais dans la pédagogie. Les étudiants remettaient des travaux écrits polis et des conceptions de séance polies, sans l'engagement que ces artefacts sont censés attester, et la pensée la plus critique apparaissait dans les écrits de fin de cours plutôt que dans le dialogue en classe. Sa conclusion déplace le rôle de l'éducateur plutôt qu'elle ne le réduit — la [[governance|gouvernance de l'IA]] devient une responsabilité professionnelle que les étudiants sont formés à contester, et l'[[llm|outil]] est orienté plutôt qu'interdit.
+
+- **L'analyse du discours comme méthode critique.** Les travaux d'analyse critique du discours et assistés par corpus examinent comment les textes politiques, de plateforme et d'entreprise attribuent l'agentivité et la responsabilité ; l'[[discourse-analysis|analyse du discours]] rassemble ces études et leurs pendant de classe.
 
 - **La critique comme corpus de travaux.** Les questions ci-dessus, tournées vers l'IA elle-même plutôt que vers le curriculum, sont rassemblées sous l'appellation [[critiques-of-ai-in-education|Critiques de l'IA en éducation]].
 

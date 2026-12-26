@@ -1,7 +1,7 @@
 ---
 title: "Recherche éducative assistée par IA"
 created: "2026-10-05T10:45:00-04:00"
-updated: "2026-12-17T13:44:20-05:00"
+updated: "2026-12-25T23:03:30-05:00"
 type: concept
 foundations: [ai-literacy, human-ai-collaboration]
 technology: [generative-ai, llm, human-in-the-loop-ai, simulating-students, simulation]
@@ -35,7 +35,7 @@ ai_assist:
 connected_concepts: [research-methods-aied, ai-ed-evaluation, interpreting-and-applying-aied-research, limitations-in-aied-research, meta-analysis-systematic-review, qualitative-research, quantitative-research, mixed-methods-research, benchmark, educational-measurement, assessment-validity, learning-gains, simulating-students, simulation, student-modeling, knowledge-tracing, generative-ai, llm, human-in-the-loop-ai, ai-literacy, academic-integrity, ai-use-disclosure, hallucination-risk, trust, higher-ed, educational-development]
 connected_articles: [ai-methodologies-science-education-research-2026, scaffolding-systematic-reviews-2026, dai-chan-responsible-genai-research-ai-literacy-2026, citation-errors-hallucinations-computing-education-2026, prisma-llm-ai-assisted-systematic-reviews-2026, genai-academic-search-workshop, persistent-ai-agents-academic-research, ai-assisted-writing-research-teams, educlaw-bench-pedagogical-llm-agents-2026, beagle-grounded-learner-emulation-2026, llm-student-simulation-misconception-faithfulness, llm-judged-helpfulness-pedagogy-signal, okon-ai-tools-research-productivity-nigeria-2026, ren-automated-coding-self-regulated-learning-2026, chandler-genai-literature-search-tools-scholarly-2026]
 translation_of: concepts/ai-assisted-educational-research
-source_updated: "2026-12-16T03:20:22-05:00"
+source_updated: "2026-12-21T06:13:49-05:00"
 translation_note: "Cette page est une traduction automatique de la page anglaise, non relue par un locuteur natif."
 ---
 
@@ -72,9 +72,13 @@ Le constat relatif à la [[educational-policy-ai|politique]] est celui qui est p
 
 L'étude porte sur un seul établissement, un groupe autosélectionné de 28 personnes et des récits [[self-report-measures|auto-déclarés]] ; les étudiants ont pu sous-déclarer leur usage pour des raisons d'[[academic-integrity|intégrité]]. Elle décrit comment un groupe capable utilise ces outils, non ce que cet usage produit.
 
+**Preuves d'enquête propres aux phases dans deux universités publiques nigérianes.** [[okon-ai-tools-research-productivity-nigeria-2026|Okon et coll. (2026)]] ont interrogé des étudiants de troisième cycle d'universités publiques au Nigeria sur l'usage de l'IA dans la préparation, l'analyse et la diffusion de la recherche. Les trois phases étaient corrélées à la productivité auto-déclarée, mais seuls les outils de la phase de diffusion conservaient une association unique ; l'étude mesure le progrès perçu plutôt qu'une production vérifiée.
+
 ## Recherche et extraction bibliographiques
 
 Un rapport d'atelier dresse un agenda plutôt qu'il ne le mesure. L'atelier CHIIR 2026 sur l'IA générative et la recherche académique a réuni des chercheurs en interaction humaine avec l'information et en extraction, et son rapport décrit des systèmes conçus pour l'extraction de documents qui résument désormais, recommandent, synthétisent et conversent — ébranlant l'hypothèse selon laquelle le système localise les sources tandis que l'interprétation reste du côté de l'utilisateur.
+
+La comparaison empirique accompagne désormais l'agenda. [[chandler-genai-literature-search-tools-scholarly-2026|Chandler et coll. (2026)]] ont comparé 800 résultats les mieux classés de cinq outils de recherche GenAI et de cinq bases de données traditionnelles sur quatre thèmes de l'enseignement supérieur. Les outils GenAI renvoyaient des affiliations de premier auteur substantiellement plus diverses géographiquement, sans avantage cohérent lié au genre ; les deux types favorisaient les travaux très cités et à fort impact, tandis que les outils liés aux éditeurs se concentraient dans les revues de Web of Science. Les différences entre plateformes individuelles surpassaient les différences entre catégories.
 
 Une présentation éclair a testé comment les modèles reconstruisent les chercheurs. Confrontés à la vérité de terrain d'OpenAlex et de Google Scholar portant sur 1,596 auteurs sources répartis sur 10 disciplines et 8 régions du monde, les chercheurs très cités étaient reconstruits à un rythme environ deux fois supérieur à celui de leurs pairs moins cités, avec un test portant sur DeepSeek R1, Llama 4 Scout et Mixtral 8×7B.
 
@@ -99,6 +103,8 @@ Une évaluation favorable n'impliquait pas l'aptitude à la délégation. Sur 11
 ## Codage et analyse qualitatifs
 
 L'analyse qualitative est l'étape où l'interprétation est le produit, ce qui rend la délégation plus difficile à justifier. [[qualitative-research|La recherche qualitative]] rassemble les preuves sur le codage assisté par l'IA, notamment des études montrant que la concordance entre humains et modèles n'est pas la même chose que la qualité du codage, et que les erreurs peuvent se propager en cascade dans l'analyse temporelle. Cette littérature traite le modèle comme une aide à la mise à l'échelle, dont les productions exigent une vérification par confrontation au jugement humain.
+
+Le codage automatisé de l'apprentissage autorégulé n'est pas un substitut universel. [[ren-automated-coding-self-regulated-learning-2026|Ren et coll. (2026)]] ont testé trois LLM sur 600 énoncés de pensée à voix haute issus de tâches de mathématiques et de biologie au premier cycle, selon six codes d'apprentissage autorégulé et six conditions d'invite. L'exactitude était plus élevée en mathématiques qu'en biologie, Claude 3.5 Sonnet surpassait GPT-4o et Gemini 1.5 Pro, l'invite à quelques exemples aidait un code de surveillance mais nuisait à la fixation de sous-buts, et le contexte de la tâche ou du cours n'ajoutait aucune amélioration significative.
 
 [[ai-methodologies-science-education-research-2026|Martin et al. (2026)]] décrivent directement ce changement de rôle. À mesure que des modèles de codage automatisé sont appliqués, le chercheur passe du codage des données des étudiants à la validation des productions du modèle ; lorsque des modèles non supervisés regroupent le raisonnement, l'algorithme accomplit l'analyse exploratoire initiale. Les chercheurs, soutiennent-ils, ont de plus en plus besoin de compétences en science des données, aux côtés de l'expertise qualitative, [[quantitative-research|quantitative]] et théorique.
 

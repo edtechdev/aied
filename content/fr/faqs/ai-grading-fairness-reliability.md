@@ -1,7 +1,7 @@
 ---
 title: "Puis-je utiliser l'IA pour noter le travail des étudiants de façon équitable et fiable ?"
 created: "2026-10-30T16:00:00-04:00"
-updated: "2026-12-19T13:30:44-05:00"
+updated: "2026-12-25T23:03:30-05:00"
 type: faq
 connected_faqs: [redesign-assessment-ai-era, ai-feedback-at-scale, should-we-use-ai-detectors, checking-whether-educational-ai-works, ai-bias-fairness-education]
 connected_videos: [demystifying-ai-grading]
@@ -14,7 +14,7 @@ methods: [quantitative-research, mixed-methods-research]
 research_method: [experiment, case study]
 audience: [instructors, assessment designers, assessment professionals, administrators]
 level: [higher ed]
-source_updated: "2026-12-18T11:04:00-05:00"
+source_updated: "2026-12-22T08:30:00-05:00"
 translation_of: faqs/ai-grading-fairness-reliability
 translation_note: "Traduction automatique de la page anglaise, non encore relue par une personne de langue maternelle."
 contributors: [editor]
@@ -78,6 +78,8 @@ Le nombre de bandes que vous utilisez fixe le plafond avant même qu'une invite 
 Vos propres notes sont une référence imparfaite. Les enseignants ne sont pas d'accord entre eux, et votre note antérieure sur une dissertation semblable est un jugement, pas une vérité de référence. La concordance avec un seul correcteur établit une cohérence avec ce correcteur, ce qui n'est pas la même chose que l'équité. Là où les enjeux le justifient, faites appel à un second lecteur qualifié pour arbitrer les cas difficiles, et traitez un désaccord entre l'IA et un correcteur humain comme une invitation à relire le travail plutôt que comme un verdict sur la partie qui a raison.
 
 Cohérence et jugement solide divergent. Un modèle peut rendre des notes quasi identiques à la relance tout en appliquant mal vos critères, parce que la répétabilité mesure la stabilité, pas la validité. Les extrémités d'OpRaise montrent le schéma : le système était stable et faux sur les dissertations qui comptaient le plus.
+
+Deux études récentes rendent cette séparation concrète. Dans un plan test-retest, ChatGPT a noté 192 essais avec une grille analytique et les a renotés trois semaines plus tard. Ses propres scores pondérés et continus étaient stables, l'atteinte de la tâche et l'organisation étant les critères les plus stables et la mécanique et l'exactitude grammaticale les moins stables ; l'accord exact avec des enseignants expérimentés n'était que léger à modéré, surtout à une bande près, et le modèle notait plus bas que les enseignants sur chaque critère ([[alamir-consistent-algorithm-examining-intra-inter-2026|AlAmir (2026)]]). Une seconde étude avec 192 essais synthétiques n'a trouvé aucun biais constant de primauté ou de récence dans les scores totaux, bien que les essais plus longs aient été notés plus haut dans plusieurs versions ([[celik-lost-middle-examining-scoring-reliability-2026|Çelik (2026)]]). Un score stable peut encore être biaisé ou mal calibré, et l'absence plausible d'un biais ne disculpe pas les autres.
 
 ## Valider la procédure avant qu'elle ne touche une note
 

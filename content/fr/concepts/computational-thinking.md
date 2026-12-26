@@ -1,7 +1,7 @@
 ---
 title: "Pensée informatique"
 created: "2026-08-09T10:44:35-04:00"
-updated: "2026-12-17T13:44:20-05:00"
+updated: "2026-12-25T23:03:30-05:00"
 type: concept
 foundations: [ai-literacy]
 technology: [adaptive-learning, generative-ai, llm, prompt-engineering]
@@ -11,7 +11,7 @@ confidence: high
 connected_concepts: [cs-education, stem-education, ai-literacy, k-12, prompt-engineering, adaptive-learning, llm, generative-ai, higher-ed, educational-robotics, game-based-learning, project-based-learning, physics-education, scaffolding, critical-thinking, teacher-education, simulation, socratic-method, misconceptions, agentic-ai]
 connected_articles: [ai-pbl-computational-thinking-2026, computational-thinking-ai-agent-creation, reshaping-cs-education-genai, prompt-problems-nl-programming-mistakes, llm-computational-thinking-physics-2026, hashmi-socratic-physics-chatbot-2025, visual-query-tracer-declarative-logic-learning, llm-intervention-design-cs-review, academic-league-of-ai-2026, ai-play-framework-early-childhood-2026, edusim-llm-robotic-simulation-education-2026, computational-thinking-educational-robotics-secondary-2026, microbit-robotics-machine-learning-teacher-training-2026, chat-debugging-human-ai-collaboration-circuits, student-misconceptions-conditionals-loops-taxonomy, genai-oop-programming-assessments-2026, game-based-gamified-robotics-education-review-2026, solving-vs-evaluating-genai-solutions, zhang-ct-ai-training-test-2026, computational-thinking-aica-2026, ai-writes-code-student-writes-model-2026, code-to-learn-genai-artifact-construction-2026, astor-computational-thinking-meta-review-2026, tsingidou-ct-robotics-kindergarten-2026, praise-non-programmer-ai-model-implementation-2026, koraneekij-codecraft-computational-thinking-2026, muniz-samayoa-genai-erosion-critical-democratic-citizenship-2026, huang-ai-literacy-vocational-problem-solving-2026, gutierrez-genai-pedagogical-agent-esd-scoping-review-2026, kaya-preservice-elementary-ai-teaching-efficacy-2026, rahimi-shaping-driven-language-learners-learning-2026]
 translation_of: concepts/computational-thinking
-source_updated: "2026-12-15T17:05:00-05:00"
+source_updated: "2026-12-21T12:28:47-05:00"
 translation_note: "Cette page est une traduction automatique de la page anglaise, non relue par un locuteur natif."
 contributors: [editor]
 ai_assist:
@@ -49,6 +49,8 @@ ai_assist:
 ## Introduction
 
 ## La pensée informatique dans une classe à l'ère de l'IA
+
+Les sous-compétences de la pensée computationnelle peuvent façonner la manière dont les apprenants en langue abordent l'IA générative. [[rahimi-shaping-driven-language-learners-learning-2026|Rahimi et Faskhodi (2026)]] ont associé un modèle de suffisance symétrique à une analyse asymétrique de nécessité en utilisant des échelles auto-déclarées auprès de 104 apprenants iraniens d'anglais langue étrangère dans un cours de lecture. L'abstraction et l'évaluation prédisaient le plus systématiquement une approche profonde, tandis que la pensée algorithmique était nécessaire plutôt que suffisante. L'étude a aussi confirmé la structure factorielle de la mesure CTCALL dans ce contexte. C'est un test de modèle intra-contexte, et non une affirmation causale généralisable.
 
 La recherche converge vers une affirmation centrale : la pensée informatique (CT) est le socle conceptuel dont les étudiants ont besoin pour s'engager de façon critique avec l'IA, et c'est aussi la compétence que l'apprentissage soutenu par l'IA, bien conçu, approfondit le plus directement. Ci-dessous, les données probantes sont regroupées en quatre thèmes ancrés dans les articles reliés.
 

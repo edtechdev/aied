@@ -1,7 +1,7 @@
 ---
 title: Philosophie de l'IA en éducation
 created: "2026-08-16T09:22:41-04:00"
-updated: "2026-12-17T13:44:20-05:00"
+updated: "2026-12-25T23:03:30-05:00"
 connected_podcasts: [learnification-trap]
 connected_videos: [critiques-of-ai-in-education]
 type: concept
@@ -30,7 +30,7 @@ ai_assist:
     agent: hermes-agent
 translation_of: concepts/philosophy-of-ai-in-education
 translation_note: "Cette page est une traduction automatique de la page anglaise, non relue par un locuteur natif."
-source_updated: "2026-12-16T03:20:22-05:00"
+source_updated: "2026-12-21T20:10:59-05:00"
 ---
 
 *Cette page est une traduction automatique de la page anglaise, non relue par un locuteur natif.*
@@ -52,6 +52,8 @@ Ceci est une page de concept portant sur les fondements philosophiques et théor
 
 ## Questions philosophiques clés
 
+Un test de Turing en classe peut déplacer la discussion de la question de savoir si une machine réussit vers les marqueurs culturels qui font qu'un discours paraît intelligent, raisonnable ou malaisant. [[geoghegan-gift-cringe-test-student-evaluations-2026|Geoghegan (2026)]] décrit une étude de cas qualitative dans laquelle des étudiants de master en communication de l'Université de Göteborg ont interrogé un humain et un LLM par l'intermédiaire d'un médiateur, tandis que le modèle adoptait des personnages. Les étudiants identifiaient généralement le modèle rapidement, et l'apprentissage survenait lors du débriefing à partir d'indices tels que l'argot, la verbosité et la sur-correction. Le compte rendu repose sur l'observation de l'enseignant, non sur une comparaison contrôlée.
+
 - **La nature de l'esprit et de la cognition.** Penser requiert-il la conscience et un corps ? L'IA peut-elle participer à des processus véritablement cognitifs ? Des cadres tels que la **cognition d'ensemble** soutiennent que l'IA exerce une *agence fonctionnelle* — une efficacité causale réelle dans les processus cognitifs — sans conscience, et que la pensée émerge d'une interaction dynamique entre l'humain et l'[[student-ai-interaction|IA]]. ([[ensemble-cognition-philosophy-ai-education|Jho, 2026]]) La [[distributed-cognition|cognition distribuée]] et la thèse de l'esprit étendu formulent des affirmations apparentées sur une cognition répartie entre systèmes.
 - **Qu'est-ce que l'apprenant ?** La philosophie posthumaniste reconceptualise l'apprenant comme une entité « post-humaine » dont les processus cognitifs sont véritablement hybrides et distribués entre des systèmes [[biology-education|biologiques]] et artificiels. ([[elsayed-pedagogical-symbiosis-posthuman-learner|Elsayed, 2026]]) Cela met au défi l'hypothèse selon laquelle l'apprenant est un esprit individuel borné et autonome.
 - **L'incarnation et les limites d'une IA désincarnée.** La philosophie de l'[[embodied-learning|incarnation]] et le post-cognitivisme critiquent la domination des modèles d'IA symboliques et désincarnés, soutenant que la cognition est ancrée dans la situationnalité, l'émergence et le couplage sensori-moteur dont l'actuelle [[generative-ai|IA générative]] est dépourvue. ([[videla-embodied-ai-education-choreography|Videla, 2026]])
@@ -63,6 +65,7 @@ Ceci est une page de concept portant sur les fondements philosophiques et théor
 - À côté de ce compte rendu, [[corbin-essay-time-genai-2026|Corbin et al. (2026)]] reconstruisent l'essai comme une forme de pensée : la tentative de Montaigne, les fragments d'Adorno, la pensée méditative de Heidegger — sa valeur résidant dans la pensée que l'écriture produit, et non dans le produit livré.
 - **Valeurs, justice et finalité de l'éducation.** L'analyse philosophique examine si l'éducation pilotée par l'IA sert l'épanouissement humain et la justice éducative, ou si elle instrumentalise l'apprentissage au service de la productivité. ([[avraamidou-ai-colonization-science-education|Avraamidou, 2024]]) Cela rejoint la [[critical-pedagogy|pédagogie critique]] et l'[[ethics|éthique]].
 - **« Centré sur l'humain » comme discours anthropocentrique, et non comme éthique neutre.** [[wang-jin-anthropocentrism-learnification-ai-education-2026|Wang et Jin (2026)]] lisent les documents de l'UNESCO, de l'OCDE et de la Déclaration de Montréal pour soutenir que l'IAEd centrée sur l'humain hérite des exclusions de l'humanisme des Lumières, que le transhumanisme les préserve, et que cette étiquette peut légitimer une infrastructure commerciale.
+- **L'apprentissage comme changement biologique.** [[diaz-biological-learning-theory-learn-era-2026|Díaz, Bekerman et Nussbaum (2026)]] proposent un compte autopoïétique de l'apprentissage comme modulation adaptative de l'énergie en réponse à une perturbation, traitant l'IA comme un artefact interactif dont l'adaptation est optimisée de l'extérieur plutôt que fondée métaboliquement. La théorie prédit une variabilité des résultats et un faible transfert lointain et soutient que l'évaluation devrait détecter des changements de couplage structurel plutôt que d'apparier la performance humaine aux sorties de l'IA.
 
 - **Fondement épistémologique de la manière dont les gens s'engagent avec l'IA.** [[strydom-human-gai-paradigms-2026|Strydom (2026)]] dérive sept paradigmes d'engagement humain avec l'IA générative des cinq dimensions de la croyance épistémologique personnelle de Schommer (source, certitude, organisation, contrôle et rapidité de la connaissance) et soutient qu'ils sont enactés plutôt que possédés — si bien que changer la manière dont les apprenants s'engagent avec l'IA requiert de modifier l'environnement sociotechnique, et non leurs croyances.
 - **La philosophie de qui ? Le pluralisme dans les fondements conceptuels du domaine.** Xie (2026) soutient que le débat philosophique du domaine est surdéterminé par une unique architecture occidentale — l'[[agency|agence épistémique]] comme propriété de sujets discrets, la connaissance pensée de manière représentationnelle et calculatoire, et la relation humain–IA située dans un dualisme sujet–objet — si bien que ses limites deviennent les limites de l'imagination collective du domaine. Comme contrepoids comparatif, il reconstruit des concepts daoïstes — la « nature du Dao » (道性), la culture de soi (修道) et le « Zhenren » (真人) — non comme des « contenus orientaux » ajoutés à un cadre inchangé, mais comme des ressources qui remodèlent les fondements conceptuels à travers lesquels l'IA elle-même est comprise. Il les applique à la connaissance (monoculture épistémique et désinformation synthétique), au connaître (le délestage qui dégrade la [[critical-thinking|pensée critique]]) et à l'impact (coûts environnementaux et asymétries entre Nord et Sud globaux). ([[daoism-ai-education-philosophy-2026|Xie, 2026]])

@@ -1,7 +1,7 @@
 ---
 title: "Enseignement des sciences sociales"
 created: "2026-11-23T14:30:00-05:00"
-updated: "2026-12-17T13:44:20-05:00"
+updated: "2026-12-25T23:03:30-05:00"
 type: concept
 foundations: [ai-literacy, critical-thinking]
 technology: [generative-ai]
@@ -11,7 +11,7 @@ confidence: medium
 audience: [instructors, curriculum designers, faculty developers]
 connected_resources: [integrating-generative-ai-in-psychology-courses]
 translation_of: concepts/social-sciences-education
-source_updated: "2026-12-15T07:57:47-05:00"
+source_updated: "2026-12-20T18:52:11-05:00"
 translation_note: "Cette page est une traduction automatique de la page anglaise, non relue par un locuteur natif."
 contributors: [editor]
 ai_assist:
@@ -54,12 +54,15 @@ La variation interne du groupe est grande, et la littérature la suit. L'enseign
 - **En gestion, comme problème de notation.** [[mesny-innovative-assessment-grading-management-2026|Mesny (2026)]] traite la conception de l'évaluation comme le lieu du changement plutôt que le syllabus. La [[automated-scoring-marketing-posts-agreement-2026|notation automatisée de publications marketing d'étudiants]] mesure l'accord et l'erreur directement, ce qui est la version propre au groupe de la question de la [[assessment-validity|validité]] : une note qui concorde avec un correcteur humain n'est pas nécessairement une note qui mesure l'apprentissage visé.
 - **En études environnementales, comme double sujet.** [[daniel-ai-sustainability-scoping-review-2026|Daniel (2026)]] sépare l'IA *pour* la [[sustainability|durabilité]] de l'IA durable, et constate que l'écart du [[global-south|Sud global]] traverse les deux. Le [[aied-carbon-footprint-reporting|rapportage de l'empreinte carbone en IA en éducation]] passe en revue les pratiques de divulgation de 2025 et fournit une méthode [[open-source|libre]] pour la seconde moitié, tandis que l'[[ai-assisted-inquiry-ssi-climate|investigation climatique assistée par IA]] rapporte d = 0,69 sur l'investigation seule pour la première.
 - **En psychologie, comme mise en œuvre cours par cours.** [[integrating-generative-ai-in-psychology-courses|Intégrer l'IA générative dans les cours de psychologie]] rassemble vingt et un récits de la Society for the Teaching of Psychology, organisés par le cours enseigné à travers les volets fondamental, clinique et statistique ([[psychology-education|enseignement de la psychologie]]). Ses chapitres sont des comptes rendus de praticiens plutôt que des études : ils portent donc du détail de conception plutôt que des preuves de résultat, mais le groupe y gagne son premier récit sur l'enseignement d'une discipline à l'échelle du [[curriculum-design|curriculum]].
+- **En études sociales, comme écart de politique et schéma d'efficacité.** [[bariham-adoption-higher-education-institutions-analysis-2026|Bariham (2026)]] a passé en revue 15 études sur l'IA dans l'enseignement supérieur des études sociales et constaté que les politiques formelles retardent sur les usages, tandis que les étudiants et les enseignants se tournent surtout vers l'IA générative pour la rédaction, l'édition et le soutien à la recherche. Les gains rapportés en [[critical-thinking|pensée critique]] et en résolution de problèmes dépendaient de la conception pédagogique et de l'accompagnement, et la revue avertit qu'une forte dépendance peut affaiblir le dialogue entre pairs et le raisonnement indépendant. Les étudiants en études sociales présentaient aussi une littératie en IA plus faible que leurs pairs des domaines scientifiques et technologiques.
 
 ## Le déficit de mesure
 
 Les preuves les plus faibles du groupe sont ses plus politiquement conséquentes. L'éducation civique fournit le récit le plus clair de ce que l'IA pourrait endommager — la compétence démocratique, un socle factuel partagé, la capacité de raisonner sur les institutions — et presque aucune preuve qu'une intervention l'améliore. L'enseignement du commerce fournit le plus d'études et le moins d'accord sur ce qui devrait être noté. L'éducation environnementale fournit des tailles d'effet pour l'investigation et des audits de divulgation pour les empreintes, mais rarement les deux dans un même cours.
 
 La lecture honnête est que ce groupe en sait plus sur la manière dont l'IA est utilisée dans ses classes que sur ce que les étudiants apprennent. Les [[research-methods-aied|méthodes de recherche]] nécessaires pour combler cet écart sont ordinaires : comparaisons préenregistrées, mesures de résultats qui ne soient pas auto-déclarées, et des conceptions qui survivent à l'objection selon laquelle le traitement et l'évaluation ont tous deux été rédigés par un modèle.
+
+Suing et coll. (2026) combinent entretiens, une enquête auprès d'étudiants et sept ensembles de règlements universitaires en Équateur et trouvent un usage de l'IA modéré à élevé, accompagné d'un écart entre la demande de compétence en IA et les politiques formelles ; l'étude soutient que l'enseignement des sciences sociales a besoin d'un engagement critique envers les contenus générés, et pas seulement d'un accès à des outils ([[suing-genai-social-science-ecuador-2026|Suing et coll., 2026]]).
 
 ## Où le groupe est mince
 

@@ -1,14 +1,14 @@
 ---
 title: "L'apprentissage socioculturel"
 created: "2026-07-28T10:44:35-04:00"
-updated: "2026-12-25T23:03:42-05:00"
+updated: "2026-12-25T23:03:30-05:00"
 type: concept
 foundations: [agency, human-ai-collaboration]
 pedagogy: [constructivist, learning-theories, scaffolding, sociocultural-learning]
 technology: [generative-ai]
 confidence: high
 translation_of: concepts/sociocultural-learning
-source_updated: "2026-12-16T03:20:22-05:00"
+source_updated: "2026-12-21T01:39:46-05:00"
 translation_note: "Cette page est une traduction automatique de la page anglaise, non relue par un locuteur natif."
 contributors: [editor]
 ai_assist:
@@ -66,7 +66,7 @@ La théorie socioculturelle façonne la [[research-methods-aied|recherche]] en A
 - **Un étayage calibré sur la ZPD.** Les [[intelligent-tutoring|tuteurs IA]] devraient calibrer dynamiquement l'aide pour qu'elle se situe dans la zone de chaque apprenant. [[stanford-evidence-base-ai-k12-2026|Walker (2026)]] montre comment des tuteurs ajustés au niveau de l'apprenant surpassent une assistance générique ; l'[[adaptive-learning|apprentissage adaptatif]] et [[golrang-propact-pair-programming-2026|Golrang (2026)]] opérationnalisent la ZPD en ajustant la difficulté et les indices ; et des cadres fondés sur des principes comme [[finkelstein-principled-ai-education-2025|Finkelstein (2025)]] soutiennent que le soutien devrait être retiré à mesure que la compétence grandit.
 - **Le signal pour sortir de la zone est l'intention visée, non la profondeur.** Un tuteur qui intensifie et estompe son aide décision par décision a concédé 65,0 % du temps après un tour portant sur une décision *différente*, soit le double du taux observé pour les tours visant la décision soutenue, et la profondeur de la réponse n'ordonnait pas les résultats ([[adaptive-scaffolding-contingency-comet-tutor-2026|Hou et coll. (2026)]]). Le retrait suppose un apprenant qui répond : la prise en compte est tombée de 37,0 % après la première demande à 21,8 % après la troisième, si bien qu'un silence n'atteste pas de la disponibilité à apprendre.
 - **Une quatrième zone : ce que le modèle sait.** [[scan-framework-task-assignment-generative-ai-2025|Tsim et Gutoreva (2025)]] prolongent le diagramme de Vygotsky plutôt que la boucle de tutorat, en ajoutant une zone *connue de l'[[generative-ai|IA générative]]* à la ZPD et en en déduisant quatre sous-zones qui classent ce à quoi une tâche devrait être confiée : Substitute (aucune connaissance spécifique à la tâche, si bien que la compétence générale du modèle la porte), Aid (connaissance partielle, augmentée), Complement (assez de connaissances pour superviser la production du modèle), et Non-negotiable (assez pour la faire seul, si bien que la délégation n'ajoute pas grand-chose). L'[[scaffolding|étayage]] s'exprime comme une affectation de tâches plutôt que comme une livraison d'indices, et une boucle [[metacognition|métacognitive]] d'évaluation, de [[reflection|réflexion]] et d'apprentissage en temps réel est ce qui déplace une tâche entre les sous-zones au fil du temps.
-- **Apprentissage en apprentissage et communauté.** Les idées socioculturelles fondent l'apprentissage cognitif en apprentissage, le modelage, l'accompagnement et l'effacement progressif ; les communautés de pratique cadrent l'apprentissage comme un mouvement vers une participation plus pleine aux pratiques d'une communauté.
+- **Apprentissage en apprentissage et communauté.** Dans l'[[cognitive-apprenticeship|apprentissage cognitif en apprentissage]], un expert rend une décision visible et accompagne un apprenant tout au long d'un choix semblable. Les communautés de pratique expliquent comment les apprenants assument une responsabilité croissante à mesure qu'ils participent au travail d'un groupe.
 - **Contexte culturel et [[governance|institutionnel]].** Le courant socioculturel, proche du [[constructivist|constructivisme]], insiste sur le fait que la dimension culturelle façonne ce qui compte comme savoir, qui fait autorité et ce que l'effort signifie — voir le cadrage apprenants–contextes–cultures de la [[young-people-learning-generative-ai-rapid-review-2026|revue rapide de Sydney sur le PreK-12]].
 - **Valider les mesures du discours exige les jeunes dont le discours est mesuré.** Recontextualiser les définitions des gestes discursifs (talk moves) avec quatre élèves focaux a augmenté le F1 de classification des [[llm|LLM]] de +0.104 pour Claim et de +0.23 pour Question, et les interprétations des élèves eux-mêmes divergeaient des cadrages adultes et du modèle — une limite structurelle de la classification fondée sur le texte, et non un problème de taille des données ([[youth-enter-chat-llm-student-talk-2026|Santos-Deonizio et al. (2026)]]).
 

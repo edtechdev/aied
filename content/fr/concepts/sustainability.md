@@ -1,7 +1,7 @@
 ---
 title: "Durabilité"
 created: "2026-08-28T14:40:00-04:00"
-updated: "2026-12-17T13:44:20-05:00"
+updated: "2026-12-25T23:03:30-05:00"
 type: concept
 foundations: [ai-education]
 technology: [generative-ai]
@@ -11,7 +11,7 @@ level: [higher ed, k 12]
 confidence: high
 institutions: [educational-policy-ai, governance]
 translation_of: concepts/sustainability
-source_updated: "2026-12-15T07:57:47-05:00"
+source_updated: "2026-12-21T18:30:43-05:00"
 translation_note: "Cette page est une traduction automatique de la page anglaise, non relue par un locuteur natif."
 contributors: [editor]
 ai_assist:
@@ -56,6 +56,8 @@ La durabilité dans l'AIED s'étend sur trois cadrages qui se recoupent : l'**é
 
 La voie environnementale présente un manque documenté : [[gillette-partnership-ethics-genai-higher-education-2026|Gillette et al. (2026)]] rapportent que les conséquences environnementales de l'[[generative-ai|IA générative]] n'étaient pas discutées dans les [[educational-policy-ai|documents de politique]] de l'université étudiée, et soutiennent qu'une orientation institutionnelle qui les omet ne répond pas aux préoccupations des enseignants et des étudiants.
 
+De Koning et Nederhand (2026) soutiennent que l'impact environnemental de l'IA générative est largement absent des politiques de l'enseignement supérieur, et que le comportement des utilisateurs — choisir si et combien de fois formuler une invite — est un levier sous-exploité à côté des gains d'efficacité du matériel et des logiciels ([[de-koning-greening-genai-higher-education-2026|De Koning & Nederhand, 2026]]).
+
 ## La taxonomie en deux parties
 
 La revue de portée de [[daniel-ai-sustainability-scoping-review-2026|Daniel et al. (2026)]] organise le champ en deux voies interconnectées mais distinctes :
@@ -75,6 +77,8 @@ Les preuves à l'appui de la voie affective sont plus minces que le cadrage ne l
 
 ## Rendre l'IA elle-même durable
 
+L'adoption durable de l'IA peut dépendre davantage des conditions sociales que de l'efficacité environnementale. [[alqurni-sustainable-adoption-artificial-intelligence-metaverse-2026|Alqurni (2026)]] a modélisé dix construits combinant usage de l'IA et du métavers dans l'enseignement supérieur avec des préoccupations environnementales, sociales et de gouvernance, en interrogeant des étudiants universitaires en Arabie saoudite et en estimant par moindres carrés partiels. L'accès inclusif et la préparation du corps enseignant élevaient l'acceptation des étudiants, qui médiatisait les liens vers une adoption durable ; l'efficacité environnementale présentait une association directe modeste, tandis que l'usage éthique n'en présentait aucune. Le modèle est transversal et auto-déclaré, si bien que la durabilité est inférée plutôt qu'observée.
+
 La seconde voie concerne l'empreinte propre de l'IA dans les contextes éducatifs :
 
 - **Impact environnemental des grands modèles.** Les [[llm-environmental-impact-student-usage-2026|études sur l'usage des LLM]] documentent l'empreinte carbone et hydrique des grands modèles de langage, laquelle est significative compte tenu d'un taux d'adoption élevé parmi les étudiants universitaires. C'est la dimension environnementale directe de l'IA durable.
@@ -82,6 +86,8 @@ La seconde voie concerne l'empreinte propre de l'IA dans les contextes éducatif
 - **Cadres éthiques et de gouvernance.** L'IA durable n'est pas seulement environnementale : elle exige des cadres de [[governance|gouvernance]] et d'[[ethics|éthique]] garantissant la transparence, la responsabilité, la [[human-in-the-loop-ai|supervision humaine]] et un accès [[equity-in-ai-education|équitable]], ce qui, comme le notent [[daniel-ai-sustainability-scoping-review-2026|Daniel et al. (2026)]], fait souvent défaut dans les applications universitaires actuelles.
 
 ## L'apprentissage durable comme objectif pédagogique
+
+La ludification et l'IA dans l'éducation à la durabilité ont besoin d'une théorie de la finalité, pas seulement de points. [[pinzon-salazar-integrating-gamification-artificial-intelligence-sustainability-2026|Pinzón-Salazar et coll. (2026)]] présentent une analyse conceptuelle synthétisant les applications d'énergie domestique jusqu'aux simulations d'entreprise et proposent un cadre où l'éducation est le cœur transformateur à l'intersection de la ludification, de l'IA et de la durabilité. Ils distinguent la ludification instrumentale, visant la conformité par des récompenses, de la ludification transformatrice, visant la conscience critique et l'engagement intrinsèque. Les preuves reposent sur des dispositifs courts, auto-déclarés et pré-post, et le cas de cours illustratif est descriptif. Le cadre n'est pas testé contre des données de résultats.
 
 Un axe connexe conçoit la durabilité non seulement comme une préoccupation environnementale ou institutionnelle, mais comme une propriété de l'apprentissage lui-même. L'argument plus large selon lequel ce recadrage sert des intérêts particuliers est rassemblé sous [[critiques-of-ai-in-education|Critiques de l'IA en éducation]]. [[zhu-e3-hot-embodied-intelligence-sustainable-learning|Zhu et al. (2026)]] soutiennent que l'apprentissage assisté par l'IA risque une externalisation cognitive et un détachement des contextes authentiques, et proposent des cadres (E3-HOT) pour un **apprentissage durable** — un apprentissage qui persiste, se transfère et reste relié à des problèmes réels plutôt que d'être court-circuité par le [[cognitive-offloading|délestage cognitif]]. Cela rattache la durabilité à l'[[agency|autonomie]] et à la [[critical-thinking|pensée critique]].
 

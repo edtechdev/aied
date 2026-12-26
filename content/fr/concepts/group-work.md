@@ -1,7 +1,7 @@
 ---
 title: "Travail en groupe"
 created: "2026-09-10T05:34:38-04:00"
-updated: "2026-12-19T13:30:44-05:00"
+updated: "2026-12-25T23:03:30-05:00"
 type: concept
 foundations: [agency]
 pedagogy: [collaborative-learning]
@@ -44,7 +44,7 @@ connected_concepts: [pedagogical-patterns, ai-education, collaborative-learning,
 connected_articles: [nixon-social-cost-ai-teammate-2026, chen-zou-genai-group-assessment-agency-2026, jin-emergent-learner-agency-implicit-hai-2026, genai-counter-learner-groupthink-2025, xu-genai-collaborative-space-2026, hao-human-ai-collaborative-problem-solving-cognition, golrang-propact-pair-programming-2026, spritz-ai-disciplinary-mediation-student-teams-2026, oppenheimer-llms-collaborative-learning-partners-2026, polished-artifacts-fragile-engagement-2026, breideband-community-builder-cobi-2026, niari-ai-pedagogical-mediator-collaborative-learning, neurodivergent-computing-students, academic-league-of-ai-2026, teacher-student-agency-orchestration, dollinger-equitable-assessment-ai-2026, ethics-training-agents-group-ethics-discussion-2026, rothwell-ai-interpersonal-skills-undergraduate-teams-2026, elkhodr-assurance-design-embedding-sage-defend-2026]
 contributors: [editor]
 translation_of: concepts/group-work
-source_updated: "2026-12-19T10:05:25-05:00"
+source_updated: "2026-12-20T17:16:11-05:00"
 translation_note: "Cette page est une traduction automatique de la page anglaise, non relue par un locuteur natif."
 ---
 
@@ -115,6 +115,8 @@ Une seconde lignée de recherche traite l'IA comme un participant plutôt que co
 ### Le risque épistémique de la production soignée
 
 [[polished-artifacts-fragile-engagement-2026|Cress et Kimmerle]] conceptualise le risque d'un effort épistémique réduit lorsque les apprenants emploient l'IA pour produire des artefacts de connaissance soignés — [[automation-bias|biais d'automatisation]] d'un côté sociocognitif, et fermeture épistémique induite par l'artefact fini de l'autre. Le remède consiste à structurer l'IA comme un partenaire argumentatif ou un provocateur qui préserve le conflit. Le contrepoint vient de [[oppenheimer-llms-collaborative-learning-partners-2026|Oppenheimer et coll.]], qui ont montré que lorsque les grands modèles de langue agissent comme partenaires de critique et que les étudiants réfutent activement leurs affirmations, les apprenants se comportent comme des consommateurs critiques qui préservent le conflit cognitif de la critique plutôt que de [[cognitive-surrender|s'y rendre]]. La différence entre un coéquipier qui donne des réponses et un partenaire qui provoque est ce qui détermine si le travail en groupe avec l'IA construit la pensée ou la contourne.
+
+[[elkhodr-assurance-design-embedding-sage-defend-2026|Elkhodr et Gide (2026)]] proposent, pour ce risque, un point de contrôle d'assurance indépendant du format. Dans le cadre SAGE, l'étape Defend exige une démonstration directe du raisonnement, l'épreuve étant ajustée au résultat plutôt qu'à l'artefact, car les journaux de processus et les déclarations ne peuvent établir la propriété d'une soumission de groupe. La proposition est conceptuelle et s'appuie sur trois mises en œuvre à l'échelle d'unités d'enseignement, mais elle nomme la conséquence de conception de cet avertissement : si le raisonnement du groupe ne laisse aucune trace dans le livrable, l'assurance doit être intégrée à la séquence d'évaluation plutôt que reconstituée après la remise.
 
 ### Le soutien de niveau classe, non évaluatif
 

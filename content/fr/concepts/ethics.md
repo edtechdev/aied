@@ -1,7 +1,7 @@
 ---
 title: L'éthique
 created: "2026-08-09T10:44:35-04:00"
-updated: "2026-12-17T13:44:20-05:00"
+updated: "2026-12-25T23:03:30-05:00"
 connected_faqs: [equity-ethics-pedagogical-safety-research, institutional-ai-policy]
 type: concept
 foundations: [ai-literacy]
@@ -15,7 +15,7 @@ connected_notebooks:
   - title: "Ethics"
     url: https://notebooklm.link.google/7YQF3FxFIQMa
 translation_of: concepts/ethics
-source_updated: "2026-12-17T08:05:15-05:00"
+source_updated: "2026-12-21T17:05:07-05:00"
 translation_note: "Cette page est une traduction automatique de la page anglaise, non relue par un locuteur natif."
 contributors: [editor]
 ai_assist:
@@ -67,6 +67,8 @@ L'éthique est l'épine dorsale normative de l'IA en éducation : chaque outil d
 
 - **Une éthique productive, pas seulement restrictive.** [[learning-analytics-genai-learning-design|Rienties, Divjak et Law (2026)]] concluent que l'aptitude éthique et la fiabilité sont constitutives de la qualité éducative : l'aptitude éthique prédit l'équilibre technico-artistique dans le travail créatif, si bien que l'éthique est une variable de conception plutôt qu'une étape finale de conformité.
 
+La conscience éthique des chercheurs en langue peut être mesurée, mais le construit ne sépare peut-être pas la vie privée de la responsabilité. [[demir-construction-validation-ethics-scale-language-2026|Demir et Aydın (2026)]] ont développé l'AI-EARS avec six échantillons indépendants de chercheurs en langue, à l'aide d'entretiens, d'une revue d'experts, d'une analyse factorielle exploratoire et d'une analyse factorielle confirmatoire. L'analyse exploratoire soutenait deux dimensions, la conscience éthique et la responsabilité plus la vie privée et le consentement, mais la vie privée n'a pas survécu à la confirmation, laissant cinq items sur un facteur avec une forte cohérence interne. Les corrélations avec une mesure d'intégrité académique et un retest à court intervalle soutenaient l'échelle. Toutes les données étaient auto-déclarées par des chercheurs en langue.
+
 - **Équité et biais :** les travaux sur la [[bias-mitigation|réduction des biais]] et sur l'[[equity-in-ai-education|équité dans l'IA en éducation]] examinent si les systèmes d'IA traitent tous les apprenants de manière équitable. Le [[ai-scoring-language-bias-physics|biais lié à la langue]] et les études sur la [[bias-mitigation|réduction des biais]] documentent des iniquités réelles, et la recherche sur la [[marked-pedagogies-linguistic-bias-writing-feedback|rétroaction en écriture]] montre que personnaliser la [[ai-feedback-quality|rétroaction de l'IA]] à l'aide d'attributs des étudiants peut lui-même devenir un vecteur de biais.
 - **Vie privée et consentement :** les travaux sur la [[privacy|vie privée]] examinent la collecte de données, la surveillance des étudiants et le déséquilibre de pouvoir entre les établissements et les apprenants — une contrainte qui s'aiguise à mesure que l'analytique devient plus fine et davantage pilotée par l'IA.
 - **Autonomie et agentivité :** les travaux sur la [[cognitive-offloading|sur-dépendance]] et le [[cognitive-offloading|délestage cognitif]] soulèvent des questions éthiques quant à la question de savoir si l'usage de l'IA diminue l'[[agency|agentivité de l'apprenant]], et le domaine conçoit la protection du développement cognitif et épistémique des apprenants comme une obligation éthique en soi.
@@ -74,6 +76,8 @@ L'éthique est l'épine dorsale normative de l'IA en éducation : chaque outil d
 - **Durabilité et impact environnemental :** l'IA en éducation a une empreinte matérielle — le coût en carbone et en eau des [[llm-environmental-impact-student-usage-2026|grands modèles de langage]] est significatif compte tenu du taux d'adoption élevé parmi les étudiants universitaires — et une responsabilité plus large en faveur d'une conception durable et non extractive. C'est une dimension éthique, et pas seulement un enjeu technique ou de coût : [[daniel-ai-sustainability-scoping-review-2026|Daniel et al. (2026)]] distinguent *l'IA pour la durabilité* (utiliser l'IA pour faire progresser les résultats environnementaux et sociaux) de *l'IA durable* (réduire l'empreinte propre de l'IA, y compris par un déploiement économe en énergie et [[open-source|sur site]]), et [[alsuhaymi-sustainable-education-ai-digitalization-2026|Alsuhami & Atallah]] soutiennent que l'IA ne soutient une éducation durable que lorsque l'adoption est subordonnée à des valeurs éducatives explicites plutôt qu'à la technologisation et à la marchandisation. Les travaux sur l'[[raffaghelli-situated-ai-ethics-2026|éthique située]] mettent pareillement au premier plan les coûts environnementaux et la marginalisation des savoirs du [[global-south|Sud global]] comme enjeux éthiques centraux. Voir [[sustainability|durabilité]].
 
 ## Comment les parties prenantes raisonnent effectivement au sujet de l'éthique de l'IA
+
+Les enseignants du supérieur nomment des dilemmes éthiques qu'ils ne reconnaissent pas comme éthiques. [[oliveira-higher-education-teachers-perspectives-ethical-2026|Oliveira et coll. (2026)]] ont étudié un établissement polytechnique portugais, en associant un questionnaire adressé à 119 professeurs à une analyse de contenu de réponses ouvertes. L'usage était routinier pour résumer, produire du matériel pédagogique et chercher ; les préoccupations comprenaient la paternité, la vie privée, la désinformation et l'absence de réglementation. La plupart déclaraient ne jamais avoir affronté de dilemme éthique tout en décrivant de telles situations dans leurs propres mots, ce que les auteurs lisent comme une tension sans vocabulaire moral. La formation des enseignants était le remède le plus demandé, et le petit cas monosite limite la généralisation.
 
 L'usage éthique de l'IA n'est pas seulement une affaire de principes mais aussi de la manière dont les personnes concernées les interprètent et les appliquent — et la recherche révèle des différences systématiques entre les groupes.
 
@@ -88,7 +92,8 @@ L'usage éthique de l'IA n'est pas seulement une affaire de principes mais aussi
 - **Une structure multidimensionnelle partagée.** Les six thèmes de [[bilgic-sever-ethical-dimensions-ai-higher-ed-2026|Bilgiç & Sever]] — couvrant l'éthique des données, l'éthique des algorithmes et l'éthique pédagogique — forment une chaîne causale interconnectée allant des principes fondamentaux (transparence, responsabilité, équité, autonomie) aux résultats comportementaux, soulignant que l'usage responsable de l'IA dépend autant de feuilles de route institutionnelles claires que de la conscience individuelle.
 
 - **La saillance éthique augmente avec le niveau de formation.** [[licardo-students-ethical-challenges-genai-2026|Licardo et Šindić (2026)]] ont interrogé 1 299 étudiants slovènes de l'enseignement primaire, secondaire et supérieur et ont constaté que l'importance perçue des défis éthiques de l'IA générative augmentait de manière monotone avec le niveau. Les connaissances autoévaluées en IA et la familiarité n'ajoutaient rien de détectable, si bien que c'est l'axe du niveau plutôt que les [[prior-knowledge|connaissances préalables]] qui organisait la préoccupation éthique.
-- Les questions éthiques se sont développées avec la confiance plutôt que de la bloquer, à mesure que la paternité d'œuvre et la responsabilité devenaient plus pressantes pour les futurs enseignants qui en étaient venus à s'appuyer sur le modèle. L'étude lit ce malaise comme le développement du jugement éthique, si bien que l'incertitude croissante sur qui a conçu quoi marque une étape du partenariat plutôt qu'une résistance à l'adoption ([[chimwayange-teacher-genai-partnership-design-technology-2026|Chimwayange, 2026]]).
+- Les questions éthiques se sont développées avec la confiance plutôt que de la bloquer, à mesure que la paternité d'œuvre et la responsabilité devenaient plus pressantes pour les futurs enseignants qui en étaient venus à s'appuyer sur le modèle. L'étude lit cet inconfort comme un jugement éthique en développement, de sorte qu'une incertitude croissante sur qui a conçu quoi marque une étape du partenariat plutôt qu'une résistance à l'adoption ([[chimwayange-teacher-genai-partnership-design-technology-2026|Chimwayange, 2026]]).
+- **Les éducateurs distinguent entre des dilemmes concrets.** Une enquête auprès de 388 éducateurs universitaires slovaques a constaté que des alternatives plus sûres étaient préférées dans 31 dilemmes, avec des différences significatives dans chaque domaine universitaire ([[chinoracky-ethical-genai-university-educators-slovakia-2026|Chinoracky et coll., 2026]]).
 
 ## Des principes à la gouvernance institutionnelle
 

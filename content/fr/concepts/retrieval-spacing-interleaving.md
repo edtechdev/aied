@@ -1,7 +1,7 @@
 ---
 title: "Récupération, espacement et entrelacement"
 created: "2026-09-18T12:20:00-04:00"
-updated: "2026-12-17T13:44:20-05:00"
+updated: "2026-12-25T23:03:30-05:00"
 type: concept
 pedagogy: [desirable-difficulties, metacognition, self-regulated-learning, mastery-learning, prior-knowledge, transfer-of-learning]
 foundations: [cognitive-offloading]
@@ -12,7 +12,7 @@ audience: [instructors, learners, instructional designers]
 page_kind: [synthesis]
 confidence: high
 translation_of: concepts/retrieval-spacing-interleaving
-source_updated: "2026-12-15T17:05:00-05:00"
+source_updated: "2026-12-20T17:09:15-05:00"
 translation_note: "Cette page est une traduction automatique de la page anglaise, non relue par un locuteur natif."
 contributors: [editor]
 ai_assist:
@@ -80,6 +80,8 @@ Deux autres constats affinent ce que l'espacement fait et ne fait pas encore cor
 ### Ce que les preuves ne montrent pas encore
 
 Aucun des deux systèmes appliqués n'a produit de preuves de rétention qui lui soient propres : l'article sur Memdora rend compte d'une rétention améliorée par rapport aux outils traditionnels de répétition espacée, mais ne décrit aucune étude de résultats à intervalles différés derrière cette affirmation, et le compagnon de cours bilingue — qui génère automatiquement des cartes mémoire pour supprimer le coût de rédaction qui bloque la pratique fondée sur les preuves de récupération et d'espacement, tout en simplifiant la planification à une évaluation binaire « je le sais / j'apprends encore » plutôt qu'aux algorithmes gradués SM-2 et FSRS — énonce clairement qu'**aucune étude de résultats d'apprentissage n'a été menée**, seulement un protocole pré-enregistré. La machinerie de planification est mieux étayée que l'apprentissage qu'elle est censée produire.
+
+[[karrar-automating-language-input-investigating-effect-2026|Karrar et coll. (2026)]] testent directement cette affirmation sur la génération dans une quasi-expérience de six semaines avec 60 étudiants de premier cycle en anglais langue étrangère en Libye. Les étudiants qui s'exerçaient avec des cartes de phrases contextuelles générées par l'IA dans Anki ont progressé davantage à un test analytique d'expression orale qu'un groupe témoin recevant des listes de vocabulaire, cet avantage étant attribué à un apport contextualisé doublé d'une récupération espacée. L'étude est petite, elle combine la génération avec l'espacement et la récupération au niveau de la phrase, et elle rapporte des tailles d'effet incohérentes, mais elle déplace les preuves de la reconnaissance de vocabulaire vers l'usage productif des phrases.
 
 ## Entrelacement
 

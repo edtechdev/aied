@@ -1,7 +1,7 @@
 ---
 title: Auto-évaluation
 created: "2026-09-21T11:21:57-04:00"
-updated: "2026-12-25T23:03:42-05:00"
+updated: "2026-12-25T23:03:30-05:00"
 type: concept
 foundations: [ai-literacy]
 pedagogy: [metacognition, self-regulated-learning, scaffolding]
@@ -14,7 +14,7 @@ confidence: high
 connected_concepts: [evaluative-judgment, self-report-measures, peer-assessment, metacognition, self-regulated-learning, feedback-literacy, formative-assessment, assessment-validity, self-efficacy, scaffolding, cognitive-offloading, cognitive-surrender, trust-calibration, assessment, learning-gains, educational-measurement, ai-literacy, reflection, feedback, dialogic-feedback]
 connected_articles: [self-directed-growth-generative-ai-learning-analytics, chatgpt-critical-creative-thinking-review, yasir-llm-tutoring-agents-2026, ai-literacy-self-assessment-questionnaire-primary-2025, assessing-teachers-ai-literacy-measurement-tools-2026, liu-chatgpt-mathematical-creativity-2026]
 translation_of: concepts/self-assessment
-source_updated: "2026-12-15T07:57:47-05:00"
+source_updated: "2026-12-22T07:40:10-05:00"
 translation_note: "Cette page est une traduction automatique de la page anglaise, non relue par un locuteur natif."
 contributors: [editor]
 ai_assist:
@@ -88,6 +88,8 @@ L'exactitude dépend aussi de ce qui est estimé. Une analyse psychométrique d'
 
 Deux mécanismes expliquent cette générosité. Le premier est [[motivation|motivationnel]] et bien documenté en dehors de cette littérature : les gens se notent généreusement, et les moins compétents surestiment le plus. Le second est propre aux cohortes natives de l'IA. Un article théorique de 2026 sur la **ligne de base cognitive absente** soutient qu'un usage substitutif soutenu de l'IA pendant les années formatrices du [[secondary-education|secondaire]] et du lycée réduit les rencontres cognitives indépendantes dont dépend toute auto-évaluation académique. La thèse est structurelle plutôt qu'individuelle : l'auto-évaluation fonctionne en comparant une performance actuelle à un ensemble de performances antérieures, et là où cet ensemble n'a jamais été construit, l'estimation n'a rien à quoi se calibrer. Cela est présenté comme distinct de la [[cognitive-offloading|décharge]] et de la [[cognitive-surrender|reddition]], qui décrivent des processus pendant l'usage de l'IA, parce que l'écart persiste lorsque l'outil est absent.
 
+Un troisième mécanisme, propre à l'outil, apparaît lorsque le travail est coproduit avec l'IA générative : parmi 124 étudiants de premier cycle résolvant des tâches de géométrie ouvertes, les utilisateurs de ChatGPT rapportaient une auto-efficacité plus élevée tandis que leurs auto-évaluations n'étaient pas liées à leur créativité notée, et trouver l'outil plus utile prédisait davantage une surestimation de leur propre travail. L'indice de biais ne séparait pas les groupes, de sorte qu'il s'agit d'une dissociation intragroupe plutôt que d'un effet de surconfiance confirmé ; la corrélation avec l'utilité perçue est exploratoire ([[liu-chatgpt-mathematical-creativity-2026|Liu et coll., 2026]]).
+
 Le stade développemental fixe une borne à l'exactitude, et les [[learners|apprenants]] les plus jeunes sont là où un instrument d'auto-évaluation validé est le plus rare. [[ai-literacy-self-assessment-questionnaire-primary-2025|L'étude de validation de 2025 par Thianwan et Srikoon d'un questionnaire d'auto-évaluation de la littératie en IA pour les élèves du primaire avancé]] a construit une mesure à 15 items pour les niveaux 4 à 6, couvrant Learning About AI, Learning About How AI Works et Learning for Life with AI, confirmant une structure à trois facteurs sur des échantillons de 335 et 579 étudiants avec un alpha de Cronbach global de 0,934. Les auteurs sont explicites sur la limite du genre : l'exactitude de l'auto-évaluation dépend d'une capacité métacognitive encore en maturation chez l'enfant, de sorte que les scores indexent la compréhension perçue plutôt que la compétence démontrée, et l'instrument est destiné au diagnostic [[formative-assessment|formatif]].
 
 ### L'auto-évaluation comme variable de résultat
@@ -103,6 +105,12 @@ Les deux visages convergent sous l'IA générative, parce que l'outil attaque le
 Là où le travail peut être produit à la demande, une dissertation solide ne démontre plus le jugement qui la sous-tend, et demander à un étudiant d'évaluer un brouillon qu'il n'a pas écrit est une tâche différente de l'évaluation d'un brouillon qu'il a écrit. C'est pourquoi les arguments d'[[assessment-validity|évaluation de la validité]] sont passés de la [[ai-detection|détection]] à la refonte, et pourquoi l'auto-évaluation passe du statut d'aide à l'étude à celui de composante de la conception de l'évaluation elle-même : le jugement qu'un étudiant porte sur une production de l'IA, consigné et accompagné de raisons, est une preuve d'une manière que la production ne l'est pas.
 
 Cela introduit aussi un risque de dénomination qu'il convient d'énoncer clairement. **L'auto-évaluation par l'IA** n'est pas ce concept. Lorsqu'un article rend compte qu'un modèle évalue son propre raisonnement ou note ses propres sorties, il s'agit d'évaluation de modèle, qui relève de l'[[automated-assessment|évaluation automatisée]] et de l'étude de l'[[llm-training-and-fine-tuning|entraînement des modèles]] et des [[simulating-students|apprenants simulés]] ; une étude de tutorat donne la version pratique du point, soutenant que le retour d'information devrait être conditionné par un classificateur diagnostique distinct plutôt que par la validité du raisonnement auto-évaluée par le modèle. L'auto-évaluation de l'apprenant et l'auto-évaluation du modèle partagent un vocabulaire et rien d'autre.
+
+## Enregistrer un jugement avant de montrer une rétroaction
+
+Demandez aux étudiants de marquer le passage dont ils sont le moins sûrs et de prédire ce qu'un lecteur comprendra de travers. Une fois la [[feedback|rétroaction]] arrivée, faites-leur vérifier la prédiction. Le lecteur a-t-il buté à l'endroit prévu ? Un second lecteur pourrait-il tester la réparation ?
+
+Une prédiction donne aussi aux étudiants un point de départ pour la [[dialogic-feedback|rétroaction dialogique]]. « Je craignais que vous ne perdiez le fil du locuteur ici. Où est-ce arrivé pour vous ? » est une question à laquelle un lecteur peut répondre à partir de son expérience. Une [[before-an-ai-draft|fiche de planification courte]] fonctionne lorsque les étudiants comparent leurs idées à un brouillon généré.
 
 ## Implications pour la pratique
 

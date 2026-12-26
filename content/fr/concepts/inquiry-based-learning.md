@@ -1,7 +1,7 @@
 ---
 title: "Apprentissage par la recherche (Inquiry-Based Learning)"
 created: "2026-08-22T05:55:16-04:00"
-updated: "2026-12-17T13:44:20-05:00"
+updated: "2026-12-25T23:03:30-05:00"
 type: concept
 foundations: [critical-thinking]
 pedagogy: [active-learning, inquiry-based-learning, metacognition, problem-based-learning, scaffolding, self-regulated-learning]
@@ -9,7 +9,7 @@ technology: [generative-ai]
 discipline: [stem education]
 confidence: high
 translation_of: concepts/inquiry-based-learning
-source_updated: "2026-12-16T03:20:22-05:00"
+source_updated: "2026-12-21T16:31:16-05:00"
 translation_note: "Cette page est une traduction automatique de la page anglaise, non relue par un locuteur natif."
 contributors: [editor]
 ai_assist:
@@ -51,6 +51,8 @@ connected_articles: [jiang-chatgpt-inquiry-steam-review-2026, dai-chatbots-probl
 L'apprentissage par la recherche est centré sur les questions portées par l'étudiant et sur le processus de recherche lui-même, passant généralement par des phases (orientation → conceptualisation → investigation → discussion → conclusion). C'est la famille plus large sous laquelle l'[[problem-based-learning|apprentissage par problèmes]] et l'[[project-based-learning|apprentissage par projets]] sont souvent rangés : l'IBL met l'accent sur le *processus de questionnement et de découverte*, l'apprentissage par problèmes sur le *problème* mal structuré, et l'apprentissage par projets sur l'*artefact* tangible.
 
 ## Comment l'apprentissage par la recherche apparaît dans la recherche
+
+L'IA générative peut noter les croyances épistémiques des élèves et générer une rétroaction avec un fort accord. [[chang-harnessing-generative-facilitate-epistemic-understanding-2026|Chang et coll. (2026)]] ont recueilli 560 réponses au questionnaire coréen Views About Scientific Inquiry administré au primaire et construit des séquences d'invites qui classent les réponses en naïves, mixtes ou informées et produisent une rétroaction de trois phrases. Face à deux juges humains, l'accord de notation était élevé et la qualité de la rétroaction se situait en moyenne près du sommet d'une grille à trois niveaux, plus forte lorsque le modèle reprenait les mots d'un élève et demandait davantage. L'étude a testé l'accord, non l'apprentissage : aucune donnée pré-post et aucune observation d'élèves utilisant la rétroaction.
 
 **L'IA comme co-chercheur.** Une [[meta-analysis-systematic-review|revue systématique]] de ChatGPT pour l'apprentissage par la recherche en STIM ([[jiang-chatgpt-inquiry-steam-review-2026|Jiang, 2026]], 24 études) a montré que ChatGPT était utilisé principalement dans les phases de conceptualisation, d'investigation et de discussion — comme outil d'apprentissage, tuteur, pair d'apprentissage, expert du domaine et assistant [[teacher-role|d'enseignement]] — améliorant la performance, la [[critical-thinking|pensée critique]], l'[[student-engagement|engagement]] et la [[motivation|motivation]], tout en posant des risques de dépendance excessive, d'[[hallucination-risk|hallucination]] et de conclusions superficielles lorsque les productions sont traitées comme faisant autorité.
 

@@ -1,7 +1,7 @@
 ---
 title: "Empathie"
 created: "2026-11-10T23:05:00-05:00"
-updated: "2026-12-17T13:44:20-05:00"
+updated: "2026-12-25T23:03:30-05:00"
 type: concept
 foundations: [ai-literacy]
 pedagogy: [professional-training, experiential-learning, social-emotional-learning]
@@ -28,7 +28,7 @@ connected_concepts: [affective-tutoring, affective-computing, social-emotional-l
 connected_articles: [zwolinski-teaching-empathy-real-virtual-ai-2026, nissan-nursing-empathy-computer-vision-2026, muller-role-prompted-gpt-empathetic-communication-2026, ismail-affective-domain-ai-healthcare-review-2026, lim-ai-wearables-environmental-empathy-2024, shastry-gray-empathy-offloading-2026, ai-empathy-scale-psychometric-evaluation-2026, empathy-coaching-chatbot, wang-teacher-student-centered-agents-physics-2026, akbaba-nursing-ai-experiences-tam-2026, wu-ai-empathetic-communication-learning-2026, carlo-complexities-gaps-risks-simulating-empathy-2026, borg-self-experienced-empathetic-behaviour-patterns-2026, spangenberger-chatting-llm-elicits-affective-cognitive-2026]
 translation_of: concepts/empathy
 translation_note: "Traduction automatique de la page anglaise, non encore relue par une personne de langue maternelle."
-source_updated: "2026-12-15T07:57:47-05:00"
+source_updated: "2026-12-21T17:17:29-05:00"
 ---
 
 *Traduction automatique de la page anglaise, non encore relue par une personne de langue maternelle.*
@@ -80,15 +80,23 @@ Les [[self-report-measures|échelles auto-déclarées]] occupent l'autre extrém
 
 ## L'IA peut-elle faire répéter l'empathie ?
 
+Une personnalité de chatbot empathique peut susciter plus d'empathie, de compassion et de détresse qu'une personnalité compatissante, mais pas davantage de connaissances. [[spangenberger-chatting-llm-elicits-affective-cognitive-2026|Spangenberger et coll. (2026)]] ont assigné aléatoirement 122 étudiants en formation d'enseignants en Allemagne à une personnalité d'arbre empathique, une personnalité d'arbre compatissante, ou au même texte. Les deux conditions de conversation ont augmenté l'empathie davantage que la lecture ; tous les groupes ont gagné autant de connaissances, et des différences de réflexion n'apparaissaient qu'après exclusion des valeurs aberrantes. L'intervention consistait en une seule conversation de 5 à 10 minutes sur un seul sujet, avec un seul modèle et un affect auto-déclaré.
+
+Les robots sociaux incarnés peuvent susciter plus d'empathie auto-déclarée que les patients virtuels sur écran. [[borg-self-experienced-empathetic-behaviour-patterns-2026|Borg et coll. (2026)]] ont interrogé 23 étudiants en médecine de sixième semestre au Karolinska Institutet après qu'ils eurent pratiqué des cas sur un robot social piloté par un LLM et sur un cas virtuel textuel, puis ont comparé les scores sur une plus grande cohorte. Les étudiants décrivaient un engagement empathique plus grand avec le robot par la voix, le visage, le regard, la prise de parole alternée et le dialogue adaptatif. La préférence n'est pas la compétence : l'étude utilisait l'auto-déclaration sans échelle d'empathie validée ni codage comportemental, et un seul site et une seule spécialité bornent les preuves.
+
 Oui, au moins pour la partie répétition. [[muller-role-prompted-gpt-empathetic-communication-2026|Müller et al. (2026)]] ont donné à 162 étudiants en médecine une conversation avec un GPT-4o guidé par un rôle dans l'un de quatre scénarios — décision partagée, entretien motivationnel, consultation IST, annonce d'une mauvaise nouvelle — et la compétence communicationnelle auto-évaluée est passée de 5.89 à 6.83 sur une échelle de 0 à 10 (d = 0.58) après 13 échanges en moyenne. Les étudiants ont jugé la [[ai-feedback-quality|rétroaction de l'IA]] utile à 7.92 sur 10, mais l'adéquation de la rétroaction ne prédisait pas le gain (r = 0.08). Il n'y avait pas de groupe témoin.
 
 Le schéma se répète : une répétition courte et à faible enjeu produit un gain important de sentiment d'efficacité personnelle, et le mécanisme tient plus probablement à la répétition qu'à la critique du modèle. Ce n'est pas une raison de jeter l'outil. Les patients standardisés sont coûteux, rares et planifiés ; un agent conversationnel n'est rien de tout cela, et un étudiant qui a déjà traversé une conversation d'annonce de mauvaise nouvelle une fois utilisera différemment une séance avec un patient standardisé. C'est une raison d'arrêter d'appeler ce gain une preuve de compétence.
 
 Là où l'empathie est une qualité conversationnelle plutôt qu'une compétence, les données portent sur la perception. [[wang-teacher-student-centered-agents-physics-2026|Wang et al. (2026)]] ont maintenu constants le modèle, la plateforme et la température et n'ont changé que le rôle et les mouvements conversationnels de l'invite, produisant une différence importante d'empathie perçue (21.27 contre 18.24, r = 0.53). L'empathie, au sens où les étudiants la vivent, peut être scénarisée. Savoir si la scénariser est pédagogiquement bon est une autre question.
 
+Wu et coll. (2026) rapportent qu'un système d'IA utilisant l'analyse de sentiment et des réponses empathiques générées par ChatGPT était associé aux émotions d'apprentissage, à la motivation et à l'engagement des étudiants dans un post-test à groupe unique portant sur 303 étudiants de premier cycle ; la voie directe entre émotion et résultat n'était pas significative, avec des voies indirectes passant par la motivation et l'engagement ([[wu-ai-empathetic-communication-learning-2026|Wu et coll., 2026]]).
+
 ## Le problème de la substitution
 
 La veine la plus récente demande ce que l'empathie de l'IA fait à l'empathie humaine. Sur quatre études réunissant 249, 494, 743 et 737 participants, [[shastry-gray-empathy-offloading-2026|Shastry et Gray (2026)]] ont constaté que plus les personnes croient l'IA capable de fournir un soutien émotionnel, moins elles sont disposées à le fournir elles-mêmes — un délestage de l'empathie — en contrôlant l'empathie de trait et l'usage antérieur de l'IA. Quand la source de soutien du destinataire était nommée, les participants disaient qu'ils se déchargeraient moins sur l'IA que sur des amis ou des thérapeutes, parce qu'ils jugeaient sa capacité empathique plus faible. Sur une mesure comportementale, les mêmes participants qui disaient ne pas vouloir se décharger choisissaient moins de mots d'empathie et plus de mots d'indifférence.
+
+L'empathie de l'IA a aussi une limite structurelle. [[carlo-complexities-gaps-risks-simulating-empathy-2026|Carlo, Ahn et Cervera (2026)]] passent en revue les comptes développementaux, culturels et neurobiologiques et soutiennent que l'IA générative peut approcher l'empathie cognitive en décodant des indices tout en manquant du partage affectif et de l'ancrage motivationnel de l'empathie humaine. Ils notent que le jeu de rôle en direct produisait des résultats affectifs plus forts que l'entraînement à l'empathie produit par l'IA et que l'empathie cognitive peut soutenir la manipulation ; l'essai n'a ni protocole de recherche ni données nouvelles.
 
 Pour l'éducation, cela coupe dans deux sens. Un [[curriculum-design|programme]] qui utilise l'IA pour pratiquer l'empathie construit peut-être la compétence ; une culture de campus qui oriente le soutien émotionnel vers des agents conversationnels érode peut-être la motivation à l'utiliser. Les deux effets sont compatibles, et rien dans la littérature actuelle ne les mesure ensemble.
 

@@ -1,7 +1,7 @@
 ---
 title: "Devrait-on utiliser des détecteurs d'IA ?"
 created: "2026-09-22T19:16:30-04:00"
-updated: "2026-12-19T13:30:44-05:00"
+updated: "2026-12-25T23:03:30-05:00"
 type: faq
 weight: 85
 assessment: [ai-detection, assessment-validity, academic-integrity]
@@ -9,7 +9,7 @@ ethics: [equity-in-ai-education, trust, privacy, ai-use-disclosure]
 level: [higher ed]
 audience: [instructors, administrators, assessment professionals]
 institutions: [educational-policy-ai, governance]
-source_updated: "2026-12-19T10:51:21-05:00"
+source_updated: "2026-12-22T09:00:00-05:00"
 translation_of: faqs/should-we-use-ai-detectors
 translation_note: "Traduction automatique de la page anglaise, non encore relue par une personne de langue maternelle."
 contributors: [editor]
@@ -77,6 +77,10 @@ Il y a un problème de données de référence sous tout cela. Les détecteurs s
 ## Regardez les chiffres d'exactitude avant d'en citer un
 
 Le test contrôlé le plus solide a examiné 642 résumés publiés en anglais, dans quatre domaines et sur deux périodes. À un seuil de 0.50, deux détecteurs commerciaux ont signalé une révision légère par IA conforme aux consignes dans 38-80% des cas, signalé des originaux 2023-25 non modifiés dans 9-15% des cas (hors [[stem-education|STEM]] bien au-dessus du STEM, p<0.001) et, une fois le texte passé par un service d'humanisation, attrapé moins de 4% des réécritures étiquetées IA, soit un taux de faux négatifs supérieur à 96%. Les auteurs parlent d'un cercle vicieux de l'intégrité : les étudiants qui déclarent et révisent légèrement sont ceux que l'outil attrape, et ceux qui cherchent à l'esquiver ne le sont pas. Leur recommandation est explicite : les scores de détecteurs ne devraient jamais servir de preuve autonome d'inconduite ([[karr-ai-detection-humanization-2026|Karr, 2026]]).
+
+Les mélanges montrent un second mode de défaillance. [[atamhenwan-combinations-human-written-words-llm-2026|Atamhenwan (2026)]] a soumis 81 scripts mêlant des essais de gestion humains à des productions de ChatGPT, Copilot, Gemini et Grammarly à des taux de 5 % à 100 % via Canvas avec Turnitin intégré. Turnitin n'a renvoyé aucun score pour le script entièrement humain, a commencé à signaler à 15 % de texte machine, sursignalé dans la plage basse-moyenne, puis sous-signalé à partir de 70 % ; le texte de ChatGPT était manqué le plus systématiquement. Les services de paraphrase ont effacé le signal pour trois des quatre modèles. Le pourcentage n'est pas une estimation monotone de la part de machine : il pèche par excès en bas et par défaut en haut, ce qui rend une accusation d'usage partiel particulièrement difficile à défendre.
+
+Des tests d'isolement avec un détecteur reconnu et performant montrent la même fragilité sans aucune question d'auctorialité. [[investigation-pangram-ai-detector|Conway (2026)]] rapporte une enquête de XDA, et non une étude évaluée par les pairs, qui a rescanné des articles écrits par des humains sur Pangram. Changer une année a fait passer un passage de 74,66 % à 13,61 %, remplacer cinq apostrophes droites par des courbes a fait passer un extrait de DRAM de 21,39 % à 0 %, et quatre exportations PDF du même article ont produit 60,06 % et 64,82 % après que deux espaces insécables sont devenus des espaces ordinaires. Un article ChatGPT de 806 mots demandé dans un registre de 2001 a obtenu 100 % humain ; le même contenu demandé dans un registre de 2026 a obtenu 100 % IA. L'explication de l'auteur est que les classifieurs peuvent apprendre des raccourcis temporels et de mise en forme, mais la conséquence pour la politique ne dépend pas de l'explication : un score qui bouge selon l'année, la ponctuation ou le chemin d'export n'est pas un constat sur l'étudiant.
 
 Les revues ont cessé d'essayer de classer les outils entre eux. Une [[meta-analysis-systematic-review|revue systématique]] de 90 études publiées entre 2020 et 2026 rapporte que les taux de faux positifs varient si largement selon les outils et les cadres d'évaluation qu'une comparaison [[quantitative-research|quantitative]] directe est impossible, citant parmi les causes les biais algorithmiques et linguistiques, une compréhension contextuelle limitée, des traits linguistiques de surface et des données d'entraînement insuffisamment diversifiées ([[maghami-ai-detection-false-positives-2026|Maghami, Ho et Camilleri (2026)]]). Les remèdes qu'elle nomme sont procéduraux plutôt que techniques : une pratique de détection transparente, une [[human-in-the-loop-ai|relecture humaine]], une littératie en IA, une politique institutionnelle claire et une voie de recours accessible.
 

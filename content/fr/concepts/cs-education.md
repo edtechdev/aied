@@ -2,7 +2,7 @@
 connected_resources: [liascript, code-viva]
 title: "L'enseignement de l'informatique"
 created: "2026-08-09T07:47:05-04:00"
-updated: "2026-12-19T13:30:44-05:00"
+updated: "2026-12-25T23:03:30-05:00"
 type: concept
 foundations: [ai-literacy, computational-thinking]
 technology: [generative-ai, llm, prompt-engineering]
@@ -11,7 +11,7 @@ discipline: [stem education, cs education]
 level: [higher ed, k 12]
 confidence: high
 translation_of: concepts/cs-education
-source_updated: "2026-12-18T10:30:00-05:00"
+source_updated: "2026-12-21T20:45:03-05:00"
 translation_note: "Cette page est une traduction automatique de la page anglaise, non relue par un locuteur natif."
 contributors: [editor]
 ai_assist:
@@ -62,7 +62,11 @@ connected_articles: [shakil-code-commits-complexity-genai-2026, mihaylova-llm-fe
 
 ## Introduction
 
+Des étudiants diplômés en informatique ont décrit des cours où l'IA générative était restreinte de manières très différentes selon la façon dont le cours était enseigné. [[strang-student-limiting-artificial-intelligence-graduate-2026|Strang et Vajjhala (2026)]] ont analysé 820 commentaires d'évaluation à questions ouvertes issus de trois cours à l'aide de catégories fondées sur un lexique : le cours restreint construit autour de cas locaux d'entreprise a recueilli le plus de commentaires positifs et le moins de négatifs, l'autre cours restreint le moins de positifs et le plus de négatifs, et le cours encourageant se situait entre les deux. Le sentiment neutre prédominait. La politique était confondue avec la pédagogie, et aucun résultat d'apprentissage n'a été analysé.
+
 ### L'IA dans l'enseignement de l'informatique
+
+La formation en programmation a accumulé une littérature ChatGPT volumineuse mais mince. [[baig-chatgpt-computer-programming-education-current-2026|Baig, Yadegaridehkordi et Bokani (2026)]] ont recensé 59 études sur ChatGPT dans les cours de programmation de l'enseignement supérieur. L'attention se concentre sur ChatGPT comme assistant de programmation et sur l'évaluation et la rétroaction automatisées, davantage que sur les perceptions, la conception de programmes et les résultats. Les bénéfices rapportés incluent l'engagement, l'accessibilité, le comblement des écarts et l'optimisation du code ; les préoccupations incluent la dépendance excessive, la réduction de la pensée critique, l'exactitude et l'intégrité. La plupart des études sont petites, à court terme et menées dans une seule institution.
 
 - **Génération et complétion de code :** la [[code-review-genai-cs1|revue de code en CS1]], [[dura-llm-cs2|DURA pour CS2]], et les [[prompt-problems-nl-programming-mistakes|erreurs de programmation en langage naturel]] examinent comment les étudiants utilisent l'IA pour générer du code et ce qu'ils en apprennent.
 - **Agents conversationnels pour les débutants ([[meta-analysis-systematic-review|revue de portée]]) :** [[conversational-agents-novice-programmers-scoping-2025|Barzanji & Loitsch (2025)]] cartographient 23 études (2019–juin 2024) portant sur des [[conversational-ai|agents conversationnels]] destinés aux programmeurs débutants, documentant un passage des chatbots à base de règles à des agents fondés sur les [[llm|LLM]] et la [[rag|RAG (génération augmentée par récupération)]] (avec une [[rag|génération augmentée par la recherche documentaire]] réduisant le [[hallucination-risk|risque d'hallucination]]) et à un soutien tutoriel personnalisé (par ex. InfoBot, ProbSol-Bot, Lint Bot, Profe Alex). Fait notable, seules 4 études sur 23 fondent leur conception sur des [[learning-theories|théories de l'apprentissage]], et 17 prototypes sur 23 sont uniquement en anglais alors que la plupart des recherches proviennent de pays non anglophones — ce qui signale un ancrage [[pedagogy|pédagogique]] faible et un déficit d'inclusivité pour la conception future d'agents conversationnels en programmation introductive.
@@ -82,6 +86,7 @@ connected_articles: [shakil-code-commits-complexity-genai-2026, mihaylova-llm-fe
 
 - **Modélisation prédictive pour le soutien aux étudiants à risque :** [[zhang-ml-student-progress-programming-2026|Zhang, Jeffries & Koprinska (2025)]] montrent que des arbres de décision intrinsèquement interprétables, entraînés sur des caractéristiques de journaux d'interaction avec les contenus, prédisent avec précision la progression au niveau des modules dans des cours de programmation en ligne à grande échelle (85–91 % de précision sur quatre cours de la maternelle à la terminale, K-12) et signalent les abandons marqués par l'absence de soumission, offrant aux éducateurs une fenêtre de 7 à 8 jours pour [[teacher-role|intervenir]] auprès d'[[learners|apprenants]] en difficulté et désengagés avant les échéances de module — complétant ainsi les travaux sur la notation automatisée et la prédiction de l'abandon mentionnés plus haut.
 - **Le soutien augmenté par la recherche documentaire en informatique théorique ne convient qu'à l'étude asynchrone.** AlgoRAG a répondu aux 179 questions d'examen rédigées par les enseignants dans le délai imparti de 240 secondes, avec une moyenne de 38,0 secondes par question, et son BLEU-4 de 0,0000 sur l'ensemble est une propriété de l'appariement par n-grammes sur des démonstrations mathématiques plutôt qu'une défaillance du système ([[algorag-rag-theoretical-cs-education-2026|Adhikari (2026)]]).
+- **Le débogage assisté par IA générative change la structure de la pensée critique.** [[albadarin-evaluating-effect-generative-assisted-debugging-2026|Albadarin et coll. (2026)]] ont comparé 132 étudiants de première année en Java déboguant avec l'assistance de LLAMA local ou un enseignement dirigé par l'enseignant. Le groupe LLAMA reliait plus étroitement la compréhension et l'application à la créativité, tandis que les débogueurs manuels reliaient l'analyse à l'évaluation ; le groupe manuel obtenait de meilleurs scores en compréhension et en application, et les groupes ne différaient pas de façon mesurable en analyse, évaluation ou créativité.
 
 **Un RAG ancré dans le programme a amélioré l'alignement dans un cours de programmation introductif.** Dans un essai randomisé auprès de 106 étudiants de première année en Python, un agent conversationnel qui récupère ses informations dans les supports du cours a produit moins de construits hors champ qu'un LLM standard (7 % contre 38 %) et obtenu des notes d'alignement plus élevées de la part des experts. Les étudiants ont aussi soumis plus souvent et obtenu une meilleure exactitude du code ([[wu-curriculum-grounded-rag-programming-rct-2026|Wu et Lee (2026)]]).
 
@@ -105,6 +110,7 @@ L'enseignement de la programmation s'étend de la programmation visuelle par blo
 ### Transformation des programmes à l'ère de l'IA
 
 - **Le décalage d'outillage dans les cours de bases de données.** Une revue de six outils publics d'apprentissage du SQL n'en a trouvé qu'un seul doté d'un assistant d'IA générative intégré et un seul couvrant la manipulation des données, la définition de schéma et la conception, si bien que la plupart des sites d'exercice enseignent l'interrogation et s'arrêtent là ([[database-education-tools-genai-era-2026|Zahorodko, 2026]]).
+- Les cours de bases de données montrent un usage étroit de l'IA générative. [[ak-use-generative-database-courses-role-2026|Ak (2026)]] a criblé 406 notices de Web of Science et Scopus selon un protocole guidé par PRISMA, retenu neuf études empiriques et les a classées avec un cadre distinguant l'IA comme assistant supplémentaire, médiateur direct et nouveau sujet. La plupart des études traitaient l'IA comme une aide optionnelle pour interroger, générer des données, vérifier des solutions et corriger des erreurs, rapportant des gains de performance et d'efficacité avec peu de préoccupations éthiques ; les preuves empiriques en classe restent minces.
 
 La question « que les étudiants devraient-ils encore apprendre à faire à la main ? » refaçonne désormais les programmes d'informatique.
 
@@ -167,6 +173,8 @@ L'enseignement de l'informatique se relie à la [[computational-thinking|pensée
 **S'intéresser à l'IA n'est pas s'intéresser à l'informatique.** Mesurés comme trois construits latents chez 397 étudiants universitaires en Allemagne et aux États-Unis, les intérêts pour l'IA, l'informatique et les STIM se séparaient nettement : les modèles à un facteur et à deux facteurs s'ajustaient bien moins bien, et l'invariance de mesure tenait dans les deux échantillons nationaux ([[bewersdorff-ai-interest-cs-stem-2026|Bewersdorff et al., 2026]]). L'âge, le genre et la discipline expliquaient environ la moitié de la variance de l'intérêt pour l'IA par rapport à celle de l'intérêt pour l'informatique, et l'écart de genre était plus faible pour l'IA. Un argument de recrutement qui traite l'enthousiasme pour l'IA comme un proxy de l'intérêt pour l'informatique mesure un autre construit.
 
 **Une synthèse de 72 études et le cadre VIE.** [[kumar-genai-computing-education-systematic-review-2026|Kumar, Wongsirichot et Nanthaamornphong (2026)]] ont passé en revue la littérature empirique sur l'IA générative dans l'enseignement de l'informatique et de la programmation (janvier 2022 – avril 2026, 72 études, 33 lieux de publication) et mis au premier plan exactement la caractéristique structurelle qui rend la discipline singulière. L'IA génère l'artefact évaluable lui-même, si bien que l'usage de l'outil, l'apprentissage de la compétence et l'évaluation se confondent en une seule frappe au clavier. Leur synthèse de 14 thèmes montre que l'effet le plus répliqué du domaine — les gains d'efficacité et d'achèvement à court terme (36 études) — est aussi le plus trompeur : ces gains ne [[transfer-of-learning|se transfèrent]] pas à la performance sans aide (21 études), et la [[prior-knowledge|connaissance préalable]] module si l'assistance devient une compétence durable ou une béquille. Les recherches sur la [[ai-detection|détection]] sont minces (3 études) tandis que la refonte des cours est relativement bien étayée (25 études), et la revue consolide ses 72 études en trois exigences de conception interdépendantes : Verification, Implementation et Equity. Chacune traite l'engagement critique envers les sorties de l'IA comme une composante notée et observable du travail de l'étudiant, et non comme une aspiration laissée à sa discrétion ([[scaffolding|étayage]], [[assessment-validity|validité de l'évaluation]]).
+
+Bringula et Heintz (2026) proposent le modèle LAMPP, qui place l'enseignement, la conception de leçons, l'engagement et l'évaluation autour de l'usage des LLM et traite l'éthique comme une dimension transversale ; c'est une perspective qui donne à l'enseignement de l'informatique un vocabulaire de conception et un appel à une mise en œuvre testée ([[bringula-llm-programming-pedagogy-2026|Bringula & Heintz, 2026]]).
 
 ## Implications pour la pratique
 

@@ -1,7 +1,7 @@
 ---
 title: "Biais d'automatisation"
 created: "2026-11-04T19:42:56-05:00"
-updated: "2026-12-19T13:30:44-05:00"
+updated: "2026-12-25T23:03:30-05:00"
 type: concept
 foundations: [cognitive-offloading, human-ai-collaboration, ai-literacy]
 pedagogy: [metacognition]
@@ -15,7 +15,7 @@ connected_articles: [shi-human-ai-complementarity-safety-2026, hoppe-teachers-di
 connected_podcasts: [the-leaderboard-illusion]
 connected_videos: [ai-tutor-buyers-guide]
 translation_of: concepts/automation-bias
-source_updated: "2026-12-17T20:22:47-05:00"
+source_updated: "2026-12-22T09:10:35-05:00"
 translation_note: "Cette page est une traduction automatique de la page anglaise, non relue par un locuteur natif."
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1214
@@ -75,6 +75,7 @@ Trois concepts voisins sont faciles à confondre avec lui, et la littérature le
 - La [[trust-calibration|calibration de la confiance]] est l'état de la dépendance d'une personne rapporté à la fiabilité réelle du système. Le biais d'automatisation est l'erreur précise que cette mauvaise calibration autorise, et les deux se mesurent différemment.
 - Le [[cognitive-offloading|déchargement cognitif]] consiste à déléguer un travail mental à un outil. Le déchargement peut être sain ; le biais d'automatisation est ce qui arrive lorsque la délégation échappe à la revue.
 - Le biais du côté du modèle est une propriété du système. Le biais d'automatisation est une propriété de l'interaction, et il reste disponible même lorsque le modèle est parfaitement exact.
+- **La substitution de cadrage** se produit avant qu'une recommandation n'existe : l'interprétation d'un modèle devient le cadre initial du problème chez l'apprenant. Des étudiants en médecine ont décrit avoir adopté un diagnostic différentiel de LLM à la place du leur, puis l'avoir présenté avec assurance au-delà de leur compréhension ([[mason-framing-substitution-proxy-confidence-medical-2026|Mason et coll., 2026]]).
 
 La discordance qui rend cela frappant est que le biais d'automatisation n'a besoin d'aucune erreur de la machine. La [[geoscience-field-learning-genai-2026|revue de l'IA générative en géosciences]] dans l'apprentissage de terrain construit trois mécanismes sur l'ancrage, le biais de confirmation et le biais d'automatisation — préstructuration attentionnelle, ancrage interprétatif et transfert d'autorité — et affirme clairement qu'aucun d'eux n'exige que la sortie soit fausse.
 

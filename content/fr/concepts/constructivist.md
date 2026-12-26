@@ -2,7 +2,7 @@
 connected_resources: [vibes-diy]
 title: "Le constructivisme"
 created: "2026-07-28T10:44:35-04:00"
-updated: "2026-12-17T13:44:20-05:00"
+updated: "2026-12-25T23:03:30-05:00"
 type: concept
 foundations: [learning-design]
 pedagogy: [active-learning, collaborative-learning, experiential-learning, learning-theories, scaffolding, self-regulated-learning]
@@ -29,7 +29,7 @@ ai_assist:
     agent: hermes-agent
 translation_of: concepts/constructivist
 translation_note: "Cette page est une traduction automatique de la page anglaise, non relue par un locuteur natif."
-source_updated: "2026-12-15T17:05:00-05:00"
+source_updated: "2026-12-21T10:51:52-05:00"
 ---
 
 *Cette page est une traduction automatique de la page anglaise, non relue par un locuteur natif.*
@@ -68,9 +68,13 @@ Le **constructionnisme** est la branche du constructivisme associée à Seymour 
 - **Une filiation vers l'[[edtech-platform|EdTech]] moderne.** L'accent mis par Logo sur la création concrète et manuelle sous-tend l'[[game-based-learning|apprentissage par le jeu]], l'[[project-based-learning|apprentissage par projets]], la [[educational-robotics|robotique]] éducative (LEGO Mindstorms, [[cs-education|Scratch]], les briques programmables) et, plus largement, le mouvement maker.
 - **L'héritage constructionniste dans l'IA.** Le constructionnisme implique que les outils d'IA doivent servir de **matériaux avec lesquels construire** — des outils de pensée et des co-constructeurs créatifs que l'apprenant dirige — plutôt que d'instructeurs fournisseurs de réponses. C'est l'ancêtre direct du cadrage [[genai-mindtool-generative-learning|mindtool]] de l'IA générative, ainsi que des engagements de conception qui préservent l'[[agency|agentivité de l'apprenant]] sur le processus d'apprentissage.([[educational-robotics-pathways-2026|McLaughlin, 2026]])
 
+- Le constructionnisme est aussi étendu pour rendre compte des systèmes génératifs qui participent à la fabrication. [[lee-living-generative-considering-constructionist-learning-2026|Lee et Budwig (2026)]] soutiennent que la recherche en éducation traite l'IA générative comme un outil statique alors qu'elle se comprend mieux comme une présence co-constructive au sein d'écologies sociotechniques. En s'appuyant sur le constructionnisme et une métathéorie post-cartésienne, ils proposent un récit processuel-relationnel où l'apprentissage, l'agentivité et l'identité émergent par l'interaction, et recommandent des recherches incarnées et fondées sur la conception ; la mini-revue ne rapporte aucune nouvelle donnée.
+
 - **Le constructionnisme à l'ère de l'IA générative : apprendre en écrivant le modèle, pas le code.** L'arrivée d'une IA générant du code a *renouvelé* le constructionnisme comme réponse de conception plutôt qu'elle ne l'a affaibli. Le cadre **Code-to-Learn with Generative AI (CtL-GenAI)** de Gousopoulos synthétise le constructionnisme, la [[cognitive-load-theory|théorie de la charge cognitive]], l'[[self-regulated-learning|l'apprentissage autorégulé]], le modèle d'engagement [[icap-framework|ICAP]], l'[[productive-failure|échec productif]] et l'étayage [[sociocultural-learning|socioculturel]] pour des [[secondary-education|lycéens]] construisant des logiciels avec l'IA. Sa thèse organisatrice — **« l'IA écrit le code, mais l'étudiant écrit le modèle »** — recadre la cible de la construction : lorsque l'IA générative accomplit le travail syntaxique d'écriture du code, la construction de l'apprenant se déplace vers l'élaboration et le débogage du *modèle conceptuel* que le code exprime. CtL-GenAI définit l'auctorialité du modèle comme un construit à quatre facettes et à niveaux ordonnés porteurs d'indicateurs observables. Il formalise un modèle de mesure falsifiable à crédit partiel pour tester si un tel apprentissage se produit réellement.([[code-to-learn-genai-artifact-construction-2026|Gousopoulos, 2026]])([[ai-writes-code-student-writes-model-2026|Gousopoulos, 2026]]) C'est le « fabrique quelque chose de partageable et débogue-le » classique du constructionnisme, mis à jour pour que l'artéfact que l'étudiant fabrique et sur lequel il réfléchit soit un modèle mental rendu visible, et non plus seulement du code source. Cela associe la théorie à un programme de mesure explicite, de sorte que la thèse devient empiriquement testable.
 
 Le constructionnisme est donc à la fois une théorie de l'apprentissage et une critique : il soutient que la finalité de l'éducation n'est pas de reproduire les structures de savoir existantes mais d'autonomiser les apprenants pour qu'ils les construisent et les transforment — une position aux implications claires sur la question de savoir si l'IA en éducation renforce ou conteste les hiérarchies établies.
+
+Levin, Semenov et Gorsky (2026) proposent un nouveau constructionnisme qui traite l'IA générative comme un mode indexical de computation et place la navigation, les artefacts et l'historique conversationnel au centre de l'apprentissage ; le cadre est théorique et demande comment la conception constructionniste devrait répondre lorsque l'outil peut générer l'artefact ([[levin-new-constructionism-papert-peirce-2026|Levin et al., 2026]]).
 
 ## Le constructivisme et l'IA en éducation
 

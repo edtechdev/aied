@@ -1,7 +1,7 @@
 ---
 title: "Technologies de l'information"
 created: "2026-09-17T14:06:00-04:00"
-updated: "2026-12-17T13:44:20-05:00"
+updated: "2026-12-25T23:03:30-05:00"
 type: concept
 foundations: [ai-literacy, cognitive-offloading]
 ethics: [equity-in-ai-education]
@@ -29,7 +29,7 @@ ai_assist:
     agent: hermes-agent
 contributors: [editor]
 translation_of: concepts/information-technology
-source_updated: "2026-12-15T07:57:47-05:00"
+source_updated: "2026-12-20T04:20:18-05:00"
 translation_note: "Cette page est une traduction automatique de la page anglaise, non relue par un locuteur natif."
 ---
 
@@ -58,6 +58,7 @@ Ce qui est distinctif au sujet de l'IA dans ce domaine, c'est que la même techn
 - **La [[game-based-learning|formation à la cybersécurité par le jeu]].** Li et ses collègues ont construit plusieurs jeux courts et adaptés au mobile couvrant la sécurité des mots de passe jusqu'à la reconnaissance des escroqueries par SMS et par téléphone, associant des conceptions fondées sur le questionnaire, la narration et la [[simulation|simulation]] à des formats interactifs comme les TikTok Mini-Games, motivés par le faible engagement et l'efficacité limitée des formations vidéo classiques ([[ai-gamification-security-education-2026|Li et al., 2026]]). Leur évaluation à deux niveaux menée auprès de 59 étudiants de l'enseignement supérieur (9 experts techniques, 50 utilisateurs généraux) fait état d'un potentiel d'amélioration de l'engagement et de l'attention à la cybersécurité, plutôt que de [[learning-gains|gains d'apprentissage]] démontrés.
 - **L'IA générative comme étayage ou comme raccourci dans l'[[self-regulated-learning|apprentissage autorégulé]].** Une étude à [[mixed-methods-research|méthodes mixtes]] portant sur 267 [[graduate-education|étudiants de deuxième cycle]] en technologies de l'information en Australie distingue le [[cognitive-offloading|délestage cognitif]] étayé (les [[learners|apprenants]] clarifient leurs objectifs, génèrent des idées, obtiennent une [[feedback|rétroaction]] qu'ils critiquent ensuite et adaptent, de sorte que l'[[agency|autonomie]] leur reste) du délestage substitutionnel (les productions sont acceptées avec une vérification minimale, le contrôle se déplaçant vers l'outil) ([[atif-dickson-deane-scaffold-shortcut-genai-srl-2026|Atif and Dickson-Deane, 2026]]). La confiance a façonné l'orientation : les étudiants confiants exerçaient leur autonomie dans la fixation d'objectifs et le suivi, tandis que leurs pairs moins confiants lisaient l'IA générative comme un raccourci ou comme un [[academic-integrity|manquement]]. La cohorte était différenciée, et non uniformément lettrée en IA ; les auteurs recommandent d'exiger des étudiants qu'ils justifient ou adaptent les productions de l'IA comme un geste explicite de [[learning-design|conception pédagogique]].
 - **Les parcours d'expertise comprimés dans la pratique professionnelle.** Quatorze entretiens semi-directifs menés auprès de professionnels des technologies de l'information ont montré l'IA générative agissant à la fois comme un tuteur semblable à un mentor et comme un outil de raccourcissement d'échelle dans le dépannage, l'écriture de scripts et la vérification de systèmes ([[genai-expertise-pathways-sysadmin|Assal and Matrawy, 2026]]). L'accélération des performances dans des domaines inconnus réduit l'exposition aux cycles de construction-échec-débogage qui ont historiquement construit l'expertise ; la vitesse assistée par l'IA redéfinit aussi les attentes d'équipe et personnelles, produisant une culture à deux vitesses et une culpabilité de productivité. L'étude porte en [[professional-training|formation professionnelle]] et dans l'apprentissage au travail les préoccupations de classe relatives au coût [[metacognition|métacognitif]] et à l'[[deskilling|érosion des compétences]].
+- Un test supervisé par un enseignant de cette exigence de justification est venu d'un cours de techniques de programmation de 15 semaines : 120 étudiants de premier cycle en informatique utilisant ChatGPT, Quizizz AI, Copilot et Gemini pour la préparation, la pratique et la révision ont dépassé une classe inversée traditionnelle intacte sur un post-test noté par grille, 7,68 contre 5,98 (d = 0,93). L'autonomie, l'apprentissage réflexif et la compétence numérique auto-déclarés ont progressé de même, bien que les auteurs lisent ces gains comme des perceptions liées aux conditions plutôt que comme une compétence démontrée ([[bach-ai-flipped-learning-programming-2026|Bach et Le, 2026]]).
 
 ## L'évaluation et le versant apprenant de l'usage de l'IA en technologies de l'information
 

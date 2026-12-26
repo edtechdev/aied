@@ -1,7 +1,7 @@
 ---
 title: "Les méthodes de recherche en AIED"
 created: "2026-08-13T05:48:37-04:00"
-updated: "2026-12-17T13:44:20-05:00"
+updated: "2026-12-25T23:03:30-05:00"
 type: concept
 foundations: [ai-education]
 assessment: [educational-measurement]
@@ -10,7 +10,7 @@ level: [higher ed]
 page_kind: [evaluation]
 confidence: high
 translation_of: concepts/research-methods-aied
-source_updated: "2026-12-15T17:05:00-05:00"
+source_updated: "2026-12-25T12:25:07-05:00"
 translation_note: "Cette page est une traduction automatique de la page anglaise, non relue par un locuteur natif."
 contributors: [editor]
 ai_assist:
@@ -143,6 +143,8 @@ L'évaluation computationnelle évalue directement les [[ai-technologies|systèm
 
 Au-delà des grandes familles, les chercheurs emploient aussi des dispositifs **[[longitudinal-research|longitudinaux]]** qui suivent les apprenants dans le temps ([[ai-lms-middle-school-longitudinal|une étude longitudinale d'un système de gestion de l'apprentissage]]), des études de **cas et en milieu naturel** d'usages authentiques ([[ai-in-the-wild-college|l'analyse à grande échelle d'interactions réelles d'étudiants]]), et des études de [[simulation|simulation]] dans lesquelles des grands modèles de langue se substituent à des étudiants ou des patients ([[llm-student-simulation-teacher-insights|les grands modèles de langue comme apprenants simulés]]). Ces dispositifs échangent l'ampleur ou le contrôle contre le réalisme et l'accès à des phénomènes autrement difficiles à observer.
 
+Les dispositifs expérimentaux à cas unique établissent une relation fonctionnelle sans grand échantillon en échelonnant l'introduction d'une intervention entre participants jusqu'à ce que chaque niveau de base soit stable. Dans une étude à sondes multiples auprès de trois lecteurs de quatrième année atteints de dyslexie, des illustrations narratives générées par IA ont coïncidé avec une hausse de près de zéro au critère de maîtrise de 80 % ([[alsamani-ai-visual-instruction-dyslexia-2026|Alsamani et Alsamiri, 2026]]).
+
 ### Les méthodes de consensus d'experts : la technique Delphi
 
 La méthode Delphi est une technique structurée pour établir un **consensus d'experts** sur une question dont la réponse n'est pas encore connue empiriquement — le plus souvent utilisée pour développer des cadres, des listes de compétences et des définitions sur lesquels praticiens et chercheurs peuvent s'accorder. Dans une étude Delphi, un panel d'experts répond à des vagues successives de questionnaires ; après chaque vague, un résumé anonymisé des réponses du groupe est renvoyé, et les experts révisent leurs réponses jusqu'à ce que le groupe converge vers un accord (typiquement défini par un seuil préétabli, par exemple 75%). C'est une manière de construire la validité de construit et le consensus professionnel par consultation itérative et anonymisée plutôt que par un sondage ou un vote unique.
@@ -165,6 +167,10 @@ Le choix de la méthode suit la question de recherche. Les questions d'effet cau
 
 Il est tout aussi important de lire toute étude singulière avec la conscience des **limites transversales** qui affectent la recherche en AIED dans son ensemble — contraintes méthodologiques, rythme rapide du changement en IA contre lenteur de la publication, lacunes de reproductibilité et de pratique FAIR, dépendance à l'égard d'outils propriétaires, et usage faible ou non critique de la théorie. Voir [[limitations-in-aied-research|limites de la recherche en AIED]].
 
+Zawacki-Richter et coll. (2026) proposent cinq principes pour la synthèse de preuves augmentée par l'IA : des critères avant l'automatisation, une division transparente du travail, une validation systématique, la responsabilité épistémique du chercheur et des pistes d'audit reproductibles ; le cadre transforme la revue assistée par IA en un ensemble de décisions humain-IA documentées plutôt qu'en une sortie opaque ([[zawacki-richter-ai-evidence-synthesis-odde-2026|Zawacki-Richter et coll., 2026]]).
+
+Rebouças de Lira et coll. (2026) ont analysé 22 portfolios réflexifs de six chercheurs utilisant le flux de travail MIXAI et constaté que la pensée analytique, abstraite et intégrative était activée différemment pendant l'analyse qualitative soutenue par l'IA générative ([[reboucas-de-lira-cognitive-competences-mixai-reflective-portfolios-2026|Lira et coll., 2026]]).
+
 ## Contraster les grandes traditions de recherche
 
 Les trois grandes traditions de recherche — [[quantitative-research|quantitative]], [[qualitative-research|qualitative]] et expérimentale — diffèrent fondamentalement par ce qu'elles peuvent affirmer, ce qu'elles sacrifient, et le moment où chacune est appropriée. Comprendre ces contrastes est essentiel tant pour concevoir que pour lire la recherche sur l'IA en éducation.
@@ -181,7 +187,8 @@ Les trois grandes traditions de recherche — [[quantitative-research|quantitati
 | Validité écologique | Modérée | Élevée | Plus faible (conditions artificielles) |
 
 - **La [[quantitative-research|recherche quantitative]]** mesure et modélise les relations entre variables — sondages, SEM/PLS-SEM, mesure, suivi longitudinal. Elle fournit l'ampleur, la précision et la généralisabilité mais ne peut établir la causalité à partir de données transversales et hérite des limites de [[educational-measurement|mesure]] (y compris le biais d'auto-déclaration).
-- **La [[qualitative-research|recherche qualitative]]** interprète le sens et l'expérience — entretiens, groupes de discussion, analyse thématique, théorie ancrée, phénoménographie, analyse du discours, observation/ethnographie, études de cas. Elle fournit la profondeur, le mécanisme et la construction de théorie (voir [[theory-development-aied|le développement théorique en IA éducative]]) mais une généralisabilité limitée et un soutien causal faible.
+- **La [[qualitative-research|recherche qualitative]]** interprète le sens et l'expérience — entretiens, groupes de discussion, analyse thématique, théorie ancrée, phénoménographie, [[discourse-analysis|analyse du discours]], observation/ethnographie, études de cas. Elle fournit la profondeur, le mécanisme et la construction de théorie (voir [[theory-development-aied|le développement théorique en IA éducative]]) mais une généralisabilité limitée et un soutien causal faible.
+[[discourse-analysis|L'analyse du discours]] couvre les études sur le cadrage public et politique ainsi que les échanges de classe codés, et chaque volet porte des normes de validité différentes.
 - **Les dispositifs expérimentaux et quasi expérimentaux** (voir [[rct|essais contrôlés randomisés]]) estiment les effets causals par assignation aléatoire ou comparaison appariée — l'étalon-or pour la validité interne, au prix du coût, de la vitesse et de la validité écologique.
 
 ### Les liens de mesure et de méthodes mixtes

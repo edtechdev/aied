@@ -1,7 +1,7 @@
 ---
 title: "Éducation musicale"
 created: "2026-11-23T14:30:00-05:00"
-updated: "2026-12-19T13:30:44-05:00"
+updated: "2026-12-25T23:03:30-05:00"
 type: concept
 pedagogy: [creativity, embodied-learning, self-regulated-learning]
 technology: [generative-ai, multimodal]
@@ -11,7 +11,7 @@ audience: [instructors, curriculum designers, faculty developers]
 level: [k 12, higher ed]
 confidence: medium
 translation_of: concepts/music-education
-source_updated: "2026-12-18T04:12:50-05:00"
+source_updated: "2026-12-24T09:19:38-05:00"
 translation_note: "Cette page est une traduction automatique de la page anglaise, non relue par un locuteur natif."
 contributors: [editor]
 ai_assist:
@@ -53,7 +53,11 @@ La musique se situe au croisement de deux récits sur l'IA que l'on raconte habi
 
 ## Rétroaction, incarnation et oreille
 
+L'attitude envers l'usage peut porter la plupart des prédicteurs UTAUT2 dans les intentions d'usage de l'IA des enseignants de musique. [[chen-exploring-mediating-role-attitude-use-2026|Chen et coll. (2026)]] ont interrogé 848 futurs enseignants de musique dans des universités des provinces du Hubei et du Jiangxi, en ajoutant l'attitude envers l'usage comme médiateur aux attentes de performance, aux attentes d'effort, à l'influence sociale, aux conditions facilitantes, à la motivation hédonique, à la valeur-prix et à l'habitude. L'attitude était le prédicteur direct le plus fort de l'intention et le médiateur partiel de chaque antécédent, tandis que la valeur-prix prédisait l'attitude sans chemin direct vers l'intention. Les auteurs soutiennent que les jugements cognitifs et affectifs comptent tout autant. L'échantillon régional auto-déclaré qualifie le modèle.
+
 Les preuves les plus directes viennent de la pratique instrumentale. [[ai-feedback-violin-intonation-2026|Aydın et coll. (2026)]] ont fait pratiquer pendant quatre semaines douze étudiants en violon d'une université turque, avec la hauteur mesurée en cents par le module VariAudio de Cubase — 2 208 points de données au niveau de la note — analysés par ChatGPT-4o et DeepSeek-V3 plutôt que par leur enseignant. Les scores moyens de justesse sont passés de 144,75 à 207,33 à un test t pour échantillons appariés (t = −8,889, p < 0,05), et les étudiants ont décrit l'analyse comme détaillée, personnalisée et motivante. Les auteurs positionnent la [[ai-feedback-quality|rétroaction de l'IA]] comme complémentaire de l'enseignement du violon plutôt que comme substitut, et la conception invite à la prudence : sans enseignant, une université, une compétence, douze étudiants.
+
+Un essai randomisé portant sur 216 adultes débutants a comparé des sources de rétroaction autour de leçons de piano hebdomadaires identiques. [[hao-ai-piano-practice-feedback-rct-2026|Hao (2026)]] a constaté qu'une application commerciale de pratique assistée par IA produisait les gains de compétence les plus importants à la semaine 12 et restait en tête face à la pratique autodirigée avec journal cinq semaines plus tard, tandis que l'écart entre l'IA et l'enseignant n'était pas statistiquement significatif.
 
 [[ai-vocal-pedagogy-2026|Li (2026)]] fournit le garde-fou conceptuel contre une lecture de tels gains comme apprentissage. La pédagogie vocale ne devrait pas être jugée à l'aune de la précision avec laquelle un système mesure hauteur, stabilité, vibrato et tempo, parce qu'un même écart mesuré peut être une imprécision technique, une inflexion expressive ou un artefact d'enregistrement, et parce que les productions mesurables ne représentent pas la coordination [[embodied-learning|incarnée]] de [[learners|l'apprenant]]. Son cadre distingue les preuves que l'IA rend visibles, les processus humains qui les interprètent — conscience corporelle, suivi [[metacognition|métacognitif]], [[self-regulated-learning|pratique autorégulée]], [[motivation|motivation]] — et les résultats jugés à l'aune de l'efficacité, de l'[[equity-in-ai-education|équité]] et de la [[sustainability|durabilité]].
 

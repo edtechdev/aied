@@ -2,7 +2,7 @@
 connected_resources: [writing-rhetoric-studies-in-the-loop]
 title: "Réduction des biais"
 created: "2026-07-14T10:44:35-04:00"
-updated: "2026-12-17T13:44:20-05:00"
+updated: "2026-12-25T23:03:30-05:00"
 type: concept
 foundations: [ai-literacy, teacher-role]
 technology: [generative-ai, llm]
@@ -36,7 +36,7 @@ ai_assist:
     agent: hermes-agent
 translation_of: concepts/bias-mitigation
 translation_note: "Cette page est une traduction automatique de la page anglaise, non relue par un locuteur natif."
-source_updated: "2026-12-15T20:30:00-05:00"
+source_updated: "2026-12-21T17:05:07-05:00"
 contributors: [editor]
 ---
 
@@ -62,6 +62,8 @@ La réduction des biais importe parce que l'[[ai-education|IA en éducation]] n'
 L'équité est la dimension la moins examinée de la littérature comparant notation par IA et notation humaine : sur douze études recensées, dix étaient muettes sur le biais démographique, linguistique ou social, et le genre était la seule dimension testée ([[xu-recentering-humans-ai-assisted-writing-scoring-2026|Xu, Lu et Abdi, 2026]]).
 
 ## Sources de biais
+
+Les classificateurs d'apprentissage automatique peuvent signaler un biais ethnique dans des supports d'apprentissage textuels, mais seulement comme aide de pré-criblage. [[albuquerque-learning-analytics-uncover-ethnic-bias-2026|Albuquerque et coll. (2026)]] ont réutilisé 345 extraits de ressources éducatives ouvertes évalués pour leur biais par 193 étudiants de l'enseignement supérieur au Royaume-Uni et aux États-Unis, ont construit des traits linguistiques, psycholinguistiques et contextuels et ont comparé des classificateurs. L'étiquetage des sciences sociales, les supports d'activités, le ratio de verbes et un marqueur d'agressivité corrélaient avec les scores de biais ; les machines à vecteurs de support et les forêts aléatoires arrivaient en tête sur la mesure principale, et le classificateur bayésien naïf atteignait la précision la plus élevée. Les 345 extraits ne viennent que des États-Unis et du Royaume-Uni, l'étiquette binaire perd les degrés de biais, et 69 items retenus laissent les classements provisoires.
 
 La recherche documente l'entrée du biais à de multiples points de la chaîne de traitement :
 
@@ -94,8 +96,11 @@ La recherche illustre plusieurs stratégies complémentaires :
 - **La mesure de l'équité est largement absente là où l'analyse se met à l'échelle.** Une revue de cadrage PRISMA-ScR de 421 études appliquant le TAL à l'évaluation de l'[[teacher-role|enseignement]] par les étudiants a trouvé une métrique formelle d'équité dans seulement 8 études (1.9%) et un risque d'usage institutionnel dans 18, alors que les limitations des études apparaissaient dans 70.5% et les protections de la vie privée dans 42.3% ; les auteurs lisent cette coexistence comme l'adoption des [[llm|LLM]] élargissant le répertoire technique sans gains proportionnels en validation ni en reporting sur l'usage responsable ([[nlp-student-evaluation-teaching-scoping-review-2026|Eicher et da Silva (2026)]]).
 - **La taille du groupe n'est pas un indicateur du désavantage :** deux des six méthodes d'équité a posteriori ont orienté les corrections vers des groupes déjà avantagés parce qu'elles utilisaient la taille du groupe pour définir le désavantage ; réattribuer le désavantage selon la disparité observée a réorienté une méthode mais a laissé l'autre ne modifier aucune prédiction — une limite à ce que la réduction a posteriori peut prétendre ([[fairness-theatre-early-warning-systems-2026|McConvey et al. (2026)]]).
 - La neutralité de l'invite ne supprime pas le stéréotype en génération d'images ; elle le déplace. Dans un [[graduate-education|séminaire de master]] en médias où les étudiants rédigeaient des invites sans mention de genre, une demande générique de professeur donnant un cours a renvoyé des professeurs hommes blancs en costume lors de trois essais, et des femmes n'apparaissaient qu'aux quatrième et cinquième. La catégorie vide était remplie depuis la distribution d'entraînement plutôt que depuis la formulation. Nommer le sujet changeait en revanche l'image : l'ajout de « sur le féminisme » remplaçait l'universitaire par une affiche de slogans. L'invite neutre fonctionne donc comme un diagnostic de l'[[generative-ai|antériorité d'un modèle]], non comme un remède à celle-ci ([[hu-gender-bias-ai-media-literacy-postgraduate-2026|Hu, 2026]]).
+- **Les petits groupes rendent les estimations de biais instables.** [[choi-beyond-biased-not-2026|Choi et coll. (2026)]] ont utilisé des simulations et un modèle d'abandon pour montrer que l'erreur d'échantillonnage peut faire paraître le même classificateur biaisé contre l'un ou l'autre groupe lorsque le sous-groupe est petit. Leur remède est procédural : rapporter des intervalles de confiance issus des méthodes bootstrap ou de Newcombe, utiliser au moins deux mesures et décrire l'ampleur du biais plutôt qu'un verdict binaire.
 
 [[villegas-ch-algorithmic-bias-reweighting-2026|Villegas-Ch et coll. (2026)]] ont comparé la repondération au débiaisement adverse sur deux jeux de données de prédiction et ont constaté qu'aucun des deux ne dominait : l'entraînement adverse augmentait l'exactitude dans ASSISTments tout en élargissant deux mesures de disparité, et le schéma s'inversait dans OULAD.
+
+[[akinwumi-fairness-ai-tutoring-multilingual-2026|Akinwumi et Qian (2026)]] ajoutent un cas d'audit d'équité où le modèle génératif n'était pas la principale source de différence entre sous-groupes. En comparant une rétroaction orthographique générée par GPT à une rétroaction simulée par règles pour des apprenants multilingues, ils ont constaté que les écarts de lisibilité liés à la L1 présents dans l'analyse préliminaire disparaissaient une fois les sorties manquantes du modèle générées, tandis que les gabarits déterministes portaient les différences significatives entre sous-groupes. Leur mise en garde est méthodologique : auditer seulement la composante générée peut manquer les règles et les gabarits qui déterminent qui reçoit quelle rétroaction.
 
 ## L'atténuation tout au long de la chaîne de traitement de l'IA
 

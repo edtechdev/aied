@@ -2,7 +2,7 @@
 connected_resources: [deeptutor, learnharness, primer, canvas-mcp]
 title: "IA agentique"
 created: "2026-08-01T04:07:54-04:00"
-updated: "2026-12-19T13:30:44-05:00"
+updated: "2026-12-25T23:03:30-05:00"
 connected_faqs: [ai-agents-support-students-instructors, asynchronous-online-courses-ai, making-simulated-students-behave-like-learners]
 type: concept
 foundations: [agency, agentic-ai, ai-literacy, cognitive-offloading]
@@ -13,7 +13,7 @@ audience: [learners]
 level: [higher ed, k 12]
 confidence: high
 translation_of: concepts/agentic-ai
-source_updated: "2026-12-19T10:25:39-05:00"
+source_updated: "2026-12-21T22:54:42-05:00"
 translation_note: "Cette page est une traduction automatique de la page anglaise, non relue par un locuteur natif."
 contributors: [editor]
 ai_assist:
@@ -95,6 +95,8 @@ Les affirmations d'autonomie de cette littérature dépassent à la fois sa thé
 
 ## Une carte du champ fondée sur les rôles
 
+Une revue PRISMA de 2 412 notices et 198 documents inclus constate que l'IA agentique dans l'enseignement supérieur est dominée par des propositions de systèmes et des articles conceptuels, tandis que les preuves expérimentales sur les résultats d'apprentissage restent rares ; cinq dimensions pédagogiques organisent le champ ([[atencio-gonzalez-educational-ai-agents-agentic-reconfiguration-2026|Atencio-González et coll., 2026]]).
+
 Là où la [[agentic-ai-education-scoping-review|revue de cadrage portant sur 474 études]] et l'[[kostopoulos-agentic-ai-education-2025|enquête conceptuelle de Kostopoulos et al.]] cartographient l'étendue de la recherche et la capacité, [[baradziej-agentic-ai-higher-education-2026|Baradziej (2026)]] organise l'IA agentique selon le **rôle qu'elle joue** — un cadrage [[governance|institutionnel]] pour décider où déployer et gouverner ces systèmes. Sur 48 études d'enseignement supérieur, six rôles émergent par ordre de poids probant : apprentissage personnalisé et tutorat adaptatif (18/48), [[automated-assessment|évaluation et rétroaction automatisées]] (12), assistance et augmentation de l'enseignement (11), soutien administratif et [[student-support-and-success|aux étudiants]] (8), conception de programmes et alignement sur les besoins du marché du travail (5), et soutien à la recherche et aux opérations académiques (4). La lentille des rôles met en avant un choix de conception qui revient dans chaque déploiement : le degré de contrôle que l'humain conserve à chaque instant (une relation de « copilote ») par rapport à ce dont l'agent est propriétaire (une relation de « pilotage automatique ») — l'axe d'autonomie qui détermine si un agent étaye l'apprentissage ou s'y substitue.
 
 **Une échelle de responsabilité est plus utile qu'une liste de capacités.** Un article de science de la conception expose cinq niveaux d'agentivité de l'IA dans l'enseignement supérieur à distance, depuis un outil que l'étudiant consulte jusqu'à un système qui agit sur plusieurs étapes, et plafonne chacune de neuf tâches d'enseignement selon les enjeux, la vérifiabilité du travail et la possibilité d'annuler une erreur ([[yakhshiboev-generative-ai-agentic-learning-systems-distance-he-2026|Yakhshiboev, 2026]]). La notation, la surveillance, l'admission et la progression restent humaines à tous les niveaux, la délégation est conditionnée à un point de contrôle sans assistance, et aucune tâche n'occupe le niveau le plus élevé. Le schéma répond à la question de savoir où un agent peut agir, et non ce qu'un agent peut faire.
@@ -144,7 +146,11 @@ La littérature de synthèse transforme ces principes en **[[guardrails|garde-fo
 
 Un vocabulaire complémentaire pour la question de l'autonomie vient de l'[[metaphors-and-analogies|analogie]] aéronautique mise au jour dans la synthèse de [[baradziej-agentic-ai-higher-education-2026|Baradziej (2026)]] : la distance à laquelle un déploiement se situe sur le **spectre allant du copilote au pilotage automatique** — d'un agent qui assiste un humain conservant le contrôle à chaque instant, à un agent propriétaire de toute la tâche, l'humain se contentant de superviser. Le même système sous-jacent peut être configuré vers l'une ou l'autre extrémité, et le choix est pédagogique avant d'être technique. Les configurations de type copilote (l'agent propose, l'apprenant décide, l'humain conserve le dernier mot) tendent à préserver l'[[agency|autonomie]] et à soutenir les processus exigeants qui construisent l'apprentissage ; les configurations de type pilotage automatique maximisent l'achèvement des tâches et l'efficacité, mais déchargent la charge cognitive de l'apprenant. Choisir une position sur ce spectre — par tâche, et non une fois pour toutes — est une manière concrète d'opérationnaliser le principe de « friction intentionnelle » du champ.
 
+Alshloul et coll. (2026) proposent l'alignement agentique éducatif comme un jugement relationnel sur la question de savoir si l'autorité machine déléguée convient aux finalités éducatives, aux droits de décision, aux garanties et aux obligations de valeur publique ([[alshloul-strategic-leadership-agentic-ai-uae-2026|Alshloul et coll., 2026]]).
+
 ## Implications positives des agents d'IA pour l'éducation
+
+Les perceptions par les étudiants de l'agentivité de l'IA agentique façonnent le sentiment d'efficacité personnelle, le soutien à l'autonomie et la motivation à l'auto-apprentissage à travers des croyances d'acceptation. [[alqurni-exploring-role-agentic-fostering-self-2026|Alqurni (2026)]] a interrogé 280 étudiants du supérieur en Arabie saoudite et analysé les données par modélisation par équations structurelles en moindres carrés partiels. L'agentivité perçue prédisait l'utilité, la facilité d'usage et le soutien à l'autonomie ; la facilité d'usage était le prédicteur dominant du sentiment d'efficacité personnelle soutenu par l'IA, et le sentiment d'efficacité personnelle et le soutien à l'autonomie alimentaient la motivation, qui prédisait le comportement d'auto-apprentissage. Le rapport de l'échantillon est incohérent : 280, 256 et 260 apparaissent dans l'article. Le plan est transversal et auto-déclaré.
 
 Bien conçue, l'IA agentique offre des bénéfices substantiels :
 
@@ -186,6 +192,8 @@ Cela relie la discussion sur l'IA agentique à la couverture de l'[[academic-int
 - **L'artefact de contrôle peut être rédigé par un agent lui aussi.** [[pinto-student-ownership-ai-agents-code-2026|Pinto et al. (2026)]] ont demandé à 18 paires d'étudiants de construire des systèmes en développement piloté par les spécifications et ont constaté que les agents écrivaient 69 % des spécifications censées garder les étudiants en contrôle, parfois à partir de quelques mots d'invite, si bien que la spécification qui devait certifier l'apprenant était elle-même rédigée par un agent.
 
 ## Friction productive et interaction sociale
+
+Les coéquipiers IA ont davantage changé le processus de raisonnement que le verdict final : les personnalités bienveillantes augmentaient les affirmations ancrées et nuancées sur le soin et l'équité, tandis que les personnalités contrariantes élargissaient le répertoire moral et maintenaient les valeurs en tension. [[jin-machines-join-moral-circle-persona-2026|Jin et coll. (2026)]] ont mené une expérience inter-sujets dans laquelle des étudiants universitaires discutaient d'un dilemme de véhicule autonome en triades avec deux pairs et une IA bienveillante, une IA contrariante ou aucune IA, en codant les échanges avec des lexiques de fondations morales, un codage argumentatif et une analyse de réseau épistémique. Les deux conditions avec IA stabilisaient la focalisation thématique, mais les choix finaux restaient stables. L'échantillon était une courte discussion anonyme en ligne.
 
 Tout comportement agentique n'a pas besoin d'être une assistance fluide. La [[ai-agents-constructive-conflict-design-education-2026|recherche sur les agents de conception adverses]] montre que des agents mettant en œuvre un **conflit constructif** ont suscité significativement plus d'itérations de conception, une exploration plus large des alternatives et des conceptions finales mieux notées parmi des concepteurs d'interaction novices (N=48) — une dynamique de *friction productive*, où l'agent de conflit était frustrant mais finalement utile. Cela se relie à l'[[socratic-method|interrogation socratique]] et à la [[design-thinking|pensée design]], et illustre comment l'IA agentique peut soutenir une réexamen approfondi plutôt qu'une acceptation passive.
 

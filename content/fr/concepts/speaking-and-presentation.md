@@ -1,7 +1,7 @@
 ---
 title: "L'expression orale et la présentation"
 created: "2026-12-11T13:57:27-05:00"
-updated: "2026-12-17T13:44:20-05:00"
+updated: "2026-12-25T23:03:30-05:00"
 type: concept
 foundations: [ai-literacy]
 pedagogy: [scaffolding]
@@ -11,7 +11,7 @@ level: [higher ed]
 audience: [instructors, curriculum designers]
 confidence: medium
 translation_of: concepts/speaking-and-presentation
-source_updated: "2026-12-15T07:57:47-05:00"
+source_updated: "2026-12-20T17:25:08-05:00"
 translation_note: "Cette page est une traduction automatique de la page anglaise, non relue par un locuteur natif."
 contributors: [editor]
 ai_assist:
@@ -55,6 +55,8 @@ Trois pages voisines portent du matériel adjacent. L'[[oral-assessment|évaluat
 
 **Les partenaires de répétition réduisent l'anxiété, et le [[transfer-of-learning|transfert]] n'est pas observé.** [[ai-speaking-practice-communicative-readiness-2026|Wang et Li (2026)]] ont mené une enquête auprès de 708 [[multilingual-learning|apprenants d'anglais]] puis une expérience de scénario avec 726 participants qui imaginaient se préparer avec un assistant vocal ou un enregistrement téléphonique pour une discussion de groupe notée ou non notée. Dans l'enquête, une pratique plus assistée par l'IA allait de pair avec une plus grande volonté de communiquer avec autrui et une anxiété moindre à l'oral, l'anxiété portant une partie de l'association. Les scénarios favorisaient l'assistant vocal sur les deux mesures. Aucune des deux études n'a observé une conversation réelle, et la comparaison d'outils regroupait la voix avec le dialogue, la réactivité et la rétroaction, si bien qu'elle ne peut pas dire quelle caractéristique a fait le travail.
 
+[[abdelrady-speaking-impact-microsoft-365-copilot-2026|Abdelrady et coll. (2026)]] apportent une comparaison en classe qui comble une partie de cet écart. Cinquante-deux étudiants du premier cycle en anglais langue étrangère répartis dans deux classes intactes se sont entraînés à parler pendant huit semaines, un groupe avec le chat vocal de Microsoft 365 Copilot et l'autre avec des pairs. Le groupe Copilot progressait davantage en débit de parole, en longueur moyenne des interventions, en alternance des tours, en réparation et en gestion du sujet, et son temps de parole enregistré augmentait tandis que les scores d'autonomie progressaient. L'étude porte sur un seul cours avec des classes intactes, mais elle fait passer les preuves de la répétition imaginée à la pratique de la parole en classe.
+
 **Les systèmes d'entraînement retiennent les étudiants qui en ont le plus besoin.** [[zou-continuance-intention-speaking-practice-ai-2026|Zou et ses collègues (2026)]] ont interrogé 245 étudiants internationaux chinois au Royaume-Uni et en ont interviewé 16. La satisfaction et l'[[technology-acceptance-model|utilité perçue]] prédédisaient la poursuite de l'usage, comme attendu. Trois facteurs de stress acculturatif aussi — le stress académique, l'insuffisance linguistique et l'isolement social —, ce qui est le résultat qui compte pour l'enseignement : la rétention suit un besoin non satisfait, si bien qu'une application orale populaire n'est pas la preuve qu'elle fonctionne.
 
 **Les coachs d'IA peuvent noter la prestation, et la notation en est la partie solide.** Une [[automated-presentation-coaching|revue du coaching automatisé de présentation]] organise le domaine selon cinq dimensions : la prononciation segmentale, l'accent lexical, la prosodie suprasegmentale, le débit et la fidélité au contenu. Elle constate que les quatre premières sont bien servies et les deux dernières minces, le débit et la [[feedback|rétroaction]] sur le contenu constituant les lacunes persistantes. [[multimodal-affective-its-presentation|Suen et Hung (2026)]] vont le plus loin sur la prestation, en notant des présentations filmées selon une échelle à sept dimensions ancrée dans des comportements observables, à partir de signaux faciaux, vocaux, textuels et oculomoteurs. Avec 204 [[adult-learning|apprenants adultes]] sur 30 jours, ils rapportent des effets de 0,39 à 0,90 écart-type sur les sept dimensions, ce qui compte parmi les résultats les plus solides de cette littérature.
@@ -80,6 +82,8 @@ L'anxiété est le troisième fil, et elle n'est pas un proxy de la compétence.
 ## Limites des preuves
 
 Presque rien ici n'observe un public réel. Les études sur la répétition mesurent des intentions et des [[self-report-measures|déclarations]] ; les études sur le coaching mesurent des enregistrements notés, non une performance ultérieure dans une salle ; l'étude sur la modération mesure des évaluations d'une session. La parole est la seule compétence de communication dont le résultat d'intérêt — comment une personne se comporte devant des gens — coûte cher à saisir, et le domaine n'a en grande partie pas payé ce coût.
+
+Les construits entre la répétition et la salle restent aussi sans nom : la volonté de parler avec un partenaire IA, la volonté de répéter en vue d'une tâche humaine identifiable et la volonté de parler ensuite avec des personnes sont des construits distincts plutôt que des étapes, et seule celle du milieu est censée porter la répétition dans la salle ([[chen-communicative-readiness-llm-language-teaching-2026|Chen et Faya-Ornia, 2026]]). Tant que cette orientation n'est pas mesurée face à la volonté de répéter sans IA, une hausse du confort avec l'IA ne peut pas être lue comme une préparation.
 
 Les preuves de classe sont aussi minces sur le transfert. Un cours d'art oratoire, un enseignant, quatre sections. La revue sur le coaching de présentation trouve une rétroaction au niveau du contenu rare dans tout le domaine. Et aucune étude ici ne suit un étudiant d'une répétition encadrée vers une présentation notée, puis vers un cadre professionnel.
 

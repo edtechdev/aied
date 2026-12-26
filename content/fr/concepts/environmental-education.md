@@ -1,7 +1,7 @@
 ---
 title: "Éducation à l'environnement"
 created: "2026-09-20T12:40:00-04:00"
-updated: "2026-12-17T13:44:20-05:00"
+updated: "2026-12-25T23:03:30-05:00"
 type: concept
 foundations: [ai-education]
 pedagogy: [inquiry-based-learning, situated-learning, critical-pedagogy]
@@ -11,7 +11,7 @@ institutions: [educational-policy-ai, governance]
 discipline: [environmental education]
 confidence: medium
 translation_of: concepts/environmental-education
-source_updated: "2026-12-15T07:57:47-05:00"
+source_updated: "2026-12-21T06:13:49-05:00"
 translation_note: "Cette page est une traduction automatique de la page anglaise, non relue par un locuteur natif."
 contributors: [editor]
 ai_assist:
@@ -64,6 +64,8 @@ La donnée probante la plus solide est une quasi-expérience à trois groupes ut
 Au niveau du [[curriculum-design|programme]], le cadre AI-SEE intègre l'IA dans un [[engineering-education|programme d'ingénierie]] selon quatre piliers (piloté par l'intelligence, renforcé par le vert, porté par la responsabilité, intégré à la pratique) plutôt que comme un module de durabilité rapporté ; un pilote mené auprès de 144 étudiants a rapporté des gains de conscience du développement durable et d'[[student-engagement|engagement]] comportemental aux niveaux personnel, académique, professionnel et social. Les auteurs mettent en garde : il s'agit de données d'entretien issues d'un seul établissement, auto-déclarées, recueillies à un seul moment, dans un seul programme chinois des transports.([[liu-ai-sustainable-engineering-education-2026|Liu, 2026]])
 
 Deux études plus modestes portent sur le volet conception. Une [[learning-design|conception pédagogique]] assistée par IA sous contraintes de pédagogie du développement durable a amélioré les plans de cours d'enseignants en formation initiale avec un effet invraisemblablement élevé (d = 2.80, 28 équipes, pas de groupe témoin). Par ailleurs, une étude par équations structurelles portant sur 122 enseignants en poste a montré que l'usage *pratique* de l'IA sur des tâches scientifiques et d'énergie verte, ainsi que la participation à l'élaboration de matériels alignés sur l'EDD, prédisaient la capacité d'intégration de l'IA, tandis que les connaissances abstraites sur l'IA et les attitudes ne le faisaient pas — bien qu'un [[self-report-measures|questionnaire]] dichotomique et un construit de connaissance faible limitent la portée de ces résultats.([[talebzadeh-ai-green-education-2026|Talebzadeh, 2026]])([[riandi-teacher-ai-green-energy-education-2026|Riandi, 2026]])
+
+La communication est un résultat manquant dans cette littérature. [[beghi-teaching-environmental-science-communication-multimodal-2026|Beghi et coll. (2026)]] proposent un cadre à trois niveaux pour la communication en science de l'environnement, couvrant les niveaux micro, méso et macro, et l'explorent à travers six cas appliqués, dont des sentiers glaciologiques, un jeu d'empreinte carbone et une exposition enrichie par l'IA générative. Ils présentent la multimodalité comme le principe récurrent et notent que les formats immersifs et soutenus par l'IA peuvent élargir l'engagement, mais l'évaluation reste inégale et le cadre est un étayage exploratoire plutôt qu'un modèle validé.
 
 Les contextes de plein air et de terrain constituent un axe à part, et le plus mince. Une revue préliminaire a recensé 60 enregistrements, évalué 24 textes intégraux et retenu 12 études sur l'IA en éducation en plein air ; les applications se regroupaient autour de la classification assistée, de la qualité des données, de la documentation et de la génération d'hypothèses, presque toutes en contexte secondaire ou de recherche, et les auteurs n'ont trouvé aucune donnée probante solide d'une amélioration des résultats d'apprentissage. Leur cycle en six phases place l'[[inquiry-based-learning|enquête]] en premier : l'IA n'apparaît qu'à la quatrième phase, après que les étudiants ont formulé des hypothèses sans elle, et chaque production est vérifiée au regard de l'observation, des guides de terrain et de l'éducateur ([[peluso-cassese-outdoor-education-ai-framework-2026|Peluso Cassese et al., 2026]]).
 

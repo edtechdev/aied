@@ -1,7 +1,7 @@
 ---
 title: "L'IA en éducation dans les disciplines"
 created: "2026-08-16T09:41:18-04:00"
-updated: "2026-12-17T13:44:20-05:00"
+updated: "2026-12-25T23:03:30-05:00"
 type: concept
 foundations: [ai-education]
 discipline: [stem education, math education, physics education, cs education, language learning, writing education, medical education, humanities education, history education, business education, design education, information technology, vocational education, nursing education, learning sciences]
@@ -9,7 +9,7 @@ confidence: high
 connected_concepts: [business-education, ai-education, math-education, physics-education, chemistry-education, biology-education, cs-education, writing-education, language-learning, english-education, stem-education, teacher-education, medical-education, engineering-education, humanities-education, history-education, k-12, higher-ed, equity-in-ai-education, arts-and-media-education, design-education, information-technology, learning-sciences, nursing-education, vocational-education]
 connected_articles: [yang-pe-teachers-ai-perceptions-2026, xia-ai-interdisciplinary-higher-education-review-2026, llms-text-linguistics-teaching-2026, fowlin-operationalizing-learning-principles-ai, designing-ai-professional-development-itpack-2026, teaching-the-teachers-genai-tpk-review-2026, human-centered-ai-teacher-educators-2026, voicu-ai-interpretive-cognition-ssh-2026, becker-chatgpt-typology-physics-2026, code-review-genai-cs1, ai-writing-support-stage-ownership-2026, ai-engineering-education-balancing-act, ai-literacy-career-adaptability-business-2026, jiang-genai-activity-theory-disciplines-2026, jiang-ai-powered-simulation-nursing-education-2026, atif-dickson-deane-scaffold-shortcut-genai-srl-2026, ai-vocational-education-training-review, genai-architectural-design-studios, deceptive-overgeneralization-adaptive-learning-2026]
 translation_of: concepts/discipline-specific-aied
-source_updated: "2026-12-15T07:57:47-05:00"
+source_updated: "2026-12-24T07:45:00-05:00"
 translation_note: "Cette page est une traduction automatique de la page anglaise, non relue par un locuteur natif."
 contributors: [editor]
 ai_assist:
@@ -73,6 +73,7 @@ Plusieurs domaines disposent de pages de concepts dédiées :
 - **[[engineering-education|enseignement de l'ingénierie]]** — la formation professionnelle, la conception et l'[[experiential-learning|apprentissage pratique]], l'usage [[ethics|éthique]] de l'IA, l'évaluation [[embodied-learning|incarnée]] et la préparation à la main-d'œuvre en ingénierie.
 - **[[business-education|enseignement de la gestion]]** — l'IA dans l'enseignement de la gestion, de l'économie et du management : des cadres d'IA générative informés par les étudiants, l'intégration au [[curriculum-design|programme]] par alignement constructif, et la préparation à une pratique professionnelle intégrant l'IA.
 - **[[humanities-education|lettres]]** — la cognition interprétative, la paternité de l'œuvre et la fabrication de sens en histoire, philosophie, littérature et langues, l'ensemble que les pages [[arts-and-media-education|arts, design et médias]] et [[music-education|musique]] côtoient plutôt qu'elles ne contiennent.
+- **[[history-education|enseignement de l'histoire]]** — la pensée historique, la recherche des sources et l'interprétation, avec un ensemble de 2026 sur les images générées par l'IA, la pratique des enseignants, les témoignages de la Shoah et les données probantes sur l'apprentissage de l'histoire assisté par l'IA.
 - **[[social-sciences-education|enseignement des sciences sociales]]** — les sciences civiques, le management, l'économie et les études environnementales : des disciplines qui étudient les personnes au niveau agrégé, et où l'IA change à la fois la méthode et l'institution.
 - **[[professions-education|enseignement des professions]]** — les programmes agréés et accrédités (médecine, soins infirmiers, droit, enseignement, design, bibliothéconomie) dont l'évaluation doit prouver que le jugement certifié était bien celui du candidat.
 - **[[k-12|primaire]]** et **[[higher-ed|enseignement supérieur]]** — l'éducation portant sur l'IA et avec l'IA à chaque niveau.
@@ -127,7 +128,7 @@ Plusieurs disciplines restent peu étudiées et sont de bons candidats pour des 
 
 - **Le droit et la [[legal-education|formation juridique]]** — couverture minimale : [[llm-turing-test-italian-legal-exams-2026|les LLM et les examens juridiques italiens]].
 - **La psychologie et le conseil** — peu d'articles sur l'IA en éducation : [[hawkins-feedback-literacy-ai-essay-writing|la littératie de la rétroaction par l'IA]], [[critical-genai-use-predictors|l'usage critique de l'IA générative]], [[adaptive-virtual-patient-psychotherapy-training|la formation à la psychothérapie avec patients virtuels]].
-- **L'histoire** — seulement des articles isolés : [[paternalistic-filter-llm-history-education|les LLM et le raisonnement historique]].
+- **L'histoire** — dispose désormais de sa propre page d'[[history-education|enseignement de l'histoire]] et d'un ensemble de 2026 ; l'audit antérieur sur [[paternalistic-filter-llm-history-education|les LLM et le raisonnement historique]] reste une étude centrale.
 - **L'éducation physique** — une seule étude [[qualitative-research|qualitative]] à ce jour : 16 enseignants universitaires décrivent un *effet répulsif de la disciplinarité incarnée*, soutenant que l'IA ne peut fournir ni correction corporelle ni savoir tacite, et rapportent que l'équipement d'IA des départements va aux équipes d'élite plutôt qu'aux classes ordinaires ([[yang-pe-teachers-ai-perceptions-2026|Yang, Chen et Rao, 2026]]).
 - **Les arts (arts visuels, design, musique, spectacle)** — couverture émergente, maintenant triée par domicile : l'[[design-education|enseignement du design]] rassemble les travaux d'atelier en architecture, en design d'intérieur et en texte-vers-image ; l'[[music-education|enseignement de la musique]] prend la performance, la compétence auditive et l'économie de la musique enregistrée ; l'[[arts-and-media-education|enseignement des arts et des médias]] conserve les arts visuels, les médias numériques et la technologie scénique, là où les preuves sont les plus minces.
 

@@ -2,7 +2,7 @@
 connected_resources: [teacherserver]
 title: "Éducation spécialisée"
 created: "2026-08-09T07:47:05-04:00"
-updated: "2026-12-17T13:44:20-05:00"
+updated: "2026-12-25T23:03:30-05:00"
 type: concept
 foundations: [ai-education]
 ethics: [equity-in-ai-education, inclusive-learning, neurodiversity]
@@ -30,7 +30,7 @@ ai_assist:
     agent: hermes-agent
 translation_of: concepts/special-education
 translation_note: "Cette page est une traduction automatique de la page anglaise, non relue par un locuteur natif."
-source_updated: "2026-12-15T09:33:29-05:00"
+source_updated: "2026-12-21T22:54:42-05:00"
 contributors: [editor]
 ---
 
@@ -49,6 +49,12 @@ contributors: [editor]
 - Que faudrait-il pour qu'un outil d'IA intègre réellement, plutôt qu'il ne se contente d'« accommoder », un apprenant en situation de handicap — et comment reconnaîtriez-vous cette différence dans la pratique ?
 
 ## Introduction
+
+Trois adolescents en situation de handicap ont fait des choix d'apprentissage clairs avec ChatGPT, mais ces choix sont rarement devenus une enquête agentique soutenue parce que des contraintes métacognitives et cognitives produisaient un désalignement entre l'intention et la capacité. [[rappa-support-learning-agency-students-disability-2026|Rappa et al. (2026)]] ont utilisé un plan exploratoire à cas multiples dans une classe de sciences du secondaire en Australie, analysant des entretiens, des journaux ChatGPT, des fiches d'exercices et la vidéo des leçons. Un étudiant utilisait ChatGPT pour étendre ses connaissances antérieures, un autre pour relier la science à son expérience vécue et un troisième comme pair conversationnel. L'étude recommande d'adapter l'IA générative à des besoins d'apprentissage spécifiques et d'offrir un soutien humain pendant l'usage.
+
+Les enseignants d'écoles d'Abou Dabi ont l'intention d'utiliser l'IA générative pour les élèves ayant des difficultés d'apprentissage, mais les prédicteurs de cette intention sont étroits et l'un est contre-intuitif. [[zraydi-promoting-innovation-inclusive-education-behavioural-2026|Zraydi et al. (2026)]] ont interrogé 244 enseignants et testé un modèle UTAUT construit sur la théorie du comportement planifié et le modèle d'acceptation technologique. Seuls l'influence sociale et l'attente d'effort prédisaient l'intention, cette dernière négativement, ce que les auteurs attribuent à une compétence limitée des enseignants en IA et à un soutien faible. Des différences démographiques apparaissaient sur les sous-échelles sans prédire l'intention. L'enquête auto-déclarée est transversale.
+
+L'acceptation par les enseignants d'éducation spécialisée d'une plateforme d'IA personnalisée dépend de l'utilité, de la facilité d'utilisation et de l'auto-efficacité. [[gadzhimusieva-development-pilot-evaluation-driven-learning-2026|Gadzhimusieva et al. (2026)]] ont interrogé 30 enseignants de deux municipalités espagnoles sur SpectrumSphere, un système de gestion de l'apprentissage piloté par l'IA pour élèves autistes réunissant analytiques, réalité virtuelle, robotique et communication augmentative, et ont ajusté un TAM étendu par corrélation et régression. L'utilité perçue, la facilité d'utilisation et l'auto-efficacité informatique prédisaient l'intention comportementale, tandis que le contrôle externe lié à l'infrastructure institutionnelle ne portait pas le même chemin. L'échantillon pilote est petit, auto-sélectionné et transversal.
 
 L'éducation spécialisée est un domaine où la capacité de l'IA à personnaliser et à s'adapter est particulièrement prometteuse. Contrairement à un enseignement uniforme, les [[intelligent-tutoring|tuteurs IA]] peuvent en théorie s'adapter aux profils cognitifs individuels, aux besoins de communication et aux rythmes d'apprentissage. La recherche couvre l'IA appliquée à des profils de handicap spécifiques, l'expérience des apprenants neurodivergents et les perspectives critiques sur l'IA et le handicap.
 
@@ -70,6 +76,8 @@ L'éducation spécialisée est un domaine où la capacité de l'IA à personnali
 [[vlm-task-planning-humanoid-robot-autism-education-2026|Kudláčková (2026)]] part du matériel plutôt que de la conversation : un modèle vision-langage lit des photographies de Shoebox Tasks, conçues pour que l'objectif soit visible dans les objets, et les transforme en un plan qu'un humanoïde Nao exécute ou démontre, en rapportant l'exactitude du plan sur six tâches et aucune donnée d'apprenant.
 - **L'enseignement de stratégies se transfère à des passages écrits par un modèle.** Quatre [[secondary-education|lycéens]] en situation de handicap sont passés d'environ 28 % à plus de 98 % sur l'identification du thème et la citation de preuves après un enseignement SRSD, et leurs performances sur des passages générés par l'IA égalait celles obtenues sur des passages publiés ([[disciplinary-literacy-srsd-ai-generated-texts-2026|Pardue et Beach (2026)]]).
 - **Les comportements difficiles sont là où les [[benchmark|bancs d'essai]] de tuteurs s'arrêtent.** Sur 923 dialogues ancrés dans des cas issus de la littérature en éducation spécialisée et en psychologie de l'éducation, le meilleur de 11 modèles satisfaisait une intervention documentée dans 55.8% des cas ouverts et 43.3% des plans à long terme ([[tutor-case-bench-challenging-behaviors-2026|Park et al. (2026)]]).
+
+Keeley et al. (2026) ont suivi 19 étudiants de maîtrise en éducation spécialisée pendant qu'ils exploraient l'IA générative et rapportent un passage d'une conception principalement administrative à la reconnaissance de son potentiel comme étayage pédagogique adaptatif, avec une supervision critique, la conformité à FERPA, la confidentialité et l'alignement individualisé comme préoccupations centrales ([[keeley-ai-literacy-special-education-graduate-2026|Keeley et al., 2026]]).
 
 ## Implications pour la pratique
 

@@ -1,7 +1,7 @@
 ---
 title: "Taxonomie de Bloom"
 created: "2026-11-23T14:30:00-05:00"
-updated: "2026-12-17T13:44:20-05:00"
+updated: "2026-12-25T23:03:30-05:00"
 type: concept
 research_method: [literature review]
 confidence: high
@@ -14,7 +14,7 @@ contributors: [editor]
 connected_concepts: [learning-theories, critical-thinking, metacognition, icap-framework, tpack, mastery-learning, scaffolding, inquiry-based-learning, automated-question-generation, automated-assessment, educational-measurement, assessment-validity, formative-assessment, generative-ai, llm, machine-learning, cognitive-offloading, higher-ed, k-12, curriculum-design]
 connected_articles: [austin-bloom-taxonomy-generative-ai-2026, bloom-aligned-educational-control-llms, bloom-classifier-ai-assisted-questions-2026, bloom-taxonomy-llm-item-classification-2026, cross-dataset-bloom-question-classification, hamzah-reusable-skill-files-assessment-generation-2026, llm-educational-question-cognitive-depth, luo-ibl-patterns-llm-bloom-2026, stewart-tag-question-categorization-competency-2026, student-cognitive-offloading-ai-higher-ed-2026, student-llm-use-ai-question-difficulty-data-science-2026]
 translation_of: concepts/bloom-taxonomy
-source_updated: "2026-12-15T07:57:47-05:00"
+source_updated: "2026-12-24T09:19:38-05:00"
 translation_note: "Cette page est une traduction automatique de la page anglaise, non relue par un locuteur natif."
 ai_assist:
   - model: meituan/longcat-2.5:free
@@ -70,6 +70,8 @@ C'est pourquoi la taxonomie appartient à côté de la [[educational-measurement
 La tâche de conception a produit l'argument le plus conséquent de l'ère de l'IA. Austin, Gulya et Kassorla soutiennent que l'[[generative-ai|IA générative]] rompt l'hypothèse sur laquelle repose l'usage de la taxonomie en [[assessment|évaluation]] — selon laquelle un produit fini atteste la pensée qui l'a produit ([[austin-bloom-taxonomy-generative-ai-2026|Austin et coll., 2026]]). Leur lecture est autant historique que technique : la pyramide est une lecture erronée d'une taxonomie hiérarchique dans son intention mais jamais dessinée ainsi, et c'est l'image de l'échelle qui a fait passer le produit pour une preuve. Leurs réponses conservent les six niveaux et modifient l'ordre ou le point d'entrée. Le Bloom inversé part de « créer » et descend, de sorte que la dépendance à l'outil est maximale là où l'apprenant a le moins de matière pour la vérifier ; UnBlooms généralise le geste en récursivité centrée sur l'artefact, où la preuve évaluable est l'interrogation, l'adaptation et l'orientation que l'apprenant applique à une ébauche produite par la machine.
 
 Une voie parallèle mesure directement la question de conception. Un cadre aligné sur Bloom pour les [[llm|LLM]] traite le « contrôle pédagogique » comme la capacité de préserver l'intention didactique d'une tâche tout en déplaçant sa demande cognitive vers des niveaux supérieurs — une métrique pour savoir si l'assistance étaye ou court-circuite ([[bloom-aligned-educational-control-llms|Contrôle pédagogique aligné sur Bloom, 2026]]). D'autres mobilisent les niveaux à des fins analytiques : une étude exploratoire d'étudiants travaillant avec des LLM lors d'une tâche d'écriture en science des données par [[inquiry-based-learning|investigation]] a identifié quatorze schèmes d'interaction répartis sur les niveaux cognitifs ([[luo-ibl-patterns-llm-bloom-2026|Luo et coll., 2026]]), et une évaluation de six modèles a montré que les systèmes génèrent bien les items de rappel factuel et mal les items d'ordre supérieur ([[llm-educational-question-cognitive-depth|Wang et coll., 2026]]).
+
+Des consignes explicites sur Bloom dans une invite déplacent de manière mesurable les items générés vers le haut. Sur 150 questionnaires générés par IA, [[hamzah-reusable-skill-files-assessment-generation-2026|Hamzah et Hamzah (2026)]] ont constaté qu'une consigne détaillée élevait l'alignement jugé d'environ trois niveaux sur six à presque six et surpassait une consigne vague, bien que les fichiers Skill enregistrés ne correspondaient aux invites collées que lorsqu'ils se déclenchaient.
 
 ## Implications pour la pratique
 

@@ -1,7 +1,7 @@
 ---
 title: "Le savoir technologique, pédagogique et disciplinaire (TPACK)"
 created: "2026-08-14T10:37:25-04:00"
-updated: "2026-12-19T13:30:44-05:00"
+updated: "2026-12-25T23:03:30-05:00"
 type: concept
 foundations: [ai-literacy, curriculum-design, educational-development, learning-design, teacher-role, teacher-ai-competency]
 technology: [generative-ai]
@@ -38,7 +38,7 @@ ai_assist:
     agent: hermes-agent
 contributors: [editor]
 translation_of: concepts/tpack
-source_updated: "2026-12-18T10:30:00-05:00"
+source_updated: "2026-12-21T19:00:02-05:00"
 translation_note: "Cette page est une traduction automatique de la page anglaise, non relue par un locuteur natif."
 ---
 
@@ -61,6 +61,10 @@ translation_note: "Cette page est une traduction automatique de la page anglaise
 
 ## Le cadre
 
+L'I-TPACK étend le TPACK avec des domaines techniques, pédagogiques, disciplinaires et éthiques propres à l'IA. [[hussein-primary-school-teachers-tpack-competencies-2026|Hussein, Daher et Assali (2026)]] ont interrogé 20 enseignants du primaire de Jérusalem-Est sans expérience préalable de l'IA générative après un programme de développement professionnel fondé sur Gemini. Une analyse de contenu déductive et inductive a produit six catégories : les quatre domaines du cadre, l'éthique et leurs interconnexions. Les enseignants décrivaient une croissance générale, l'ingénierie d'invites servant de point d'entrée dans le travail pédagogique et disciplinaire et la confidentialité des élèves constituant une préoccupation pratique de conception des invites ; les fonctionnalités avancées d'image et les compétences d'évaluation restaient en retard. Les données sont auto-déclarées et issues d'une petite cohorte homogène.
+
+Le GenAI-TPACK se manifeste aussi dans la création multimodale. [[onbasili-empowering-pre-service-teachers-generative-2026|Onbasili (2026)]] a analysé les réflexions de 40 futurs enseignants du primaire après un cours de 14 semaines où ils construisaient des histoires numériques alignées sur le programme avec l'IA générative. Une lunette GenAI-TPACK élargie ajoutait l'évaluation éthique au TPACK. Les candidats combinaient des outils pour le script, les visuels et l'audio, promptaient de manière itérative, révisaient pour le niveau des enfants et traitaient l'attribution, la confidentialité et la divulgation comme des préoccupations de conception. Les données sont auto-déclarées, l'enseignement était donné par la chercheuse et rien ne mesure l'apprentissage des élèves.
+
 Le TPACK soutient que l'intégration efficace de la technologie n'est pas la somme de domaines de connaissance séparés, mais le produit de leur **interaction dynamique**. Le cadre comprend trois domaines de base et quatre intersections :
 
 - **Le savoir disciplinaire (CK)** — la connaissance de la matière à enseigner.
@@ -74,8 +78,14 @@ Le TPACK soutient que l'intégration efficace de la technologie n'est pas la som
 - **Le cadre domine le champ par défaut, et il est étiré pour s'y ajuster.** Dans une revue guidée par PRISMA de 78 études sur la [[learning-design|conception pédagogique]] assistée par l'IA, seules 19 mobilisaient un cadre de compétences nommé — et le TPACK et ses variantes en représentaient **17 des 19**, utilisés de façon productive comme lentille analytique mais étirés au-delà de leur portée initiale, puisque le TPACK n'a pas été conçu pour les capacités propres à l'IA. Les extensions conçues à cet effet sont corrélativement rares : **l'Intelligent-TPACK n'apparaît que dans cinq études**, généralement associé à l'[[ai-literacy|littératie en IA]] pour traiter la progression développementale ([[spyropoulou-genai-instructional-design-systematic-review-2026|Spyropoulou & Kameas, 2026]]).
 - **La recherche avance sans théorie, tandis que les cadres politiques ne sont pas testés.** La même revue a constaté que **76 % des études inféraient des compétences à partir de la pratique sans aucune mise en correspondance théorique**, et ni DigCompEdu ni le Cadre de compétences en IA pour les enseignants de l'UNESCO n'a été mobilisé comme cadre analytique dans aucune des 78. Le décalage joue dans les deux sens : le travail empirique n'accumule pas de vocabulaire partagé tandis que les cadres censés guider la pratique restent empiriquement non testés dans ce contexte.
 - **Une partie de cette dominance tient à un artefact de recherche documentaire.** Dans une [[meta-analysis-systematic-review|revue de portée]] PRISMA portant sur 195 études de formation des enseignants soutenue par la technologie, la compétence numérique, le TPACK et DigCompEdu étaient des descripteurs de recherche explicites, si bien que la part de 46.5% des cadres de compétences décrit les études retrouvées plutôt que le champ ([[digital-competence-ai-responsive-pedagogy-2026|Patiño Hernández et al. (2026)]]).
+- **Le contexte est la variable manquante, pas un autre domaine de connaissance.** Dans un dialogue savant avec le co-développeur de son cadre, [[mishra-tpack-age-context-artificial-intelligence-2026|Mishra et Bozkurt (2026)]] soutiennent que le TPACK a été conçu pour des outils stables tandis que l'IA générative fait de l'intégration un jugement contextuel sur les finalités, les valeurs et les conséquences. Mishra défend les domaines existants du cadre, affirme que la connaissance disciplinaire profonde devient plus importante pour la vérification, et propose un « Future-PACK » qui ajoute une compréhension quasi politique des systèmes scolaires.
+- Le TPACK peut aussi expliquer pourquoi les enseignants continuent d'utiliser l'IA une fois la nouveauté passée. [[ma-modeling-teachers-continuance-intention-use-2026|Ma et Zhang (2026)]] ont interrogé 1 220 enseignants avec le TPACK, la confiance et la qualité ajoutés à un modèle d'attente-confirmation, puis ont comparé les résultats linéaires et de réseau de neurones. L'intention de continuité se situait au-dessus du point milieu ; l'utilité perçue, la satisfaction et la confiance portaient les effets les plus importants, le TPACK étant l'antécédent le plus fort au total. Les enseignants plus jeunes rapportaient une intention plus élevée. Les données sont transversales, et les classements du SEM et du réseau divergeaient sur plusieurs chemins.
 
 ## L'AI-TPACK et le GenAI-TPACK
+
+L'évaluation de la littératie en IA des enseignants de langues étrangères exige un cadre TPACK élargi, pas un seul score de connaissance. [[ren-assessing-artificial-intelligence-literacy-foreign-2026|Ren et Li (2026)]] examinent de manière critique les études d'évaluation et de mesure de Web of Science et Scopus et proposent un modèle à six dimensions : compréhension conceptuelle, maîtrise technique, intégration pédagogique, expertise adaptative, raisonnement éthique et auto-efficacité. Chaque dimension comporte des types d'items illustratifs et des standards de comportement, de la réponse sélectionnée aux réponses étendues sondant l'usage de l'IA générative et la confidentialité. La revue est narrative plutôt que systématique, de sorte que le modèle est une proposition, non un instrument validé.
+
+Les enseignants en éducation des élèves doués rapportent une confiance modérée pour l'intégration de l'IA. [[onal-ready-gifted-education-teachers-integration-2026|Önal et coll. (2026)]] ont interrogé 191 enseignants des centres d'éducation pour élèves doués de Türkiye et en ont interviewé cinq, en lisant la compétence IA des enseignants à travers le TPACK, le TAM et la littératie en IA. Les scores étaient les plus élevés sur l'assistance, tandis que les autres dimensions et le total étaient modérés ; le niveau d'éducation et les connaissances auto-déclarées en IA prédisaient les différences. Les enseignants décrivaient l'IA principalement comme un outil de matériel et d'efficacité temporelle, associant aisance et prudence face à l'interaction anthropomorphe et à la confidentialité. Le plan explicatif auto-déclaré limite les affirmations sur la pratique.
 
 L'ère de l'IA a poussé le cadre vers une lecture de la technologie dotée d'intelligence. Plutôt qu'un outil passif, l'IA générative est un agent actif qui peut planifier, générer des contenus, tutoriser et s'adapter — si bien que le savoir d'intégration inclut de plus en plus **l'orchestration** : décider quand et comment l'IA agit, étaye, ou cède devant le [[human-in-the-loop-ai|jugement humain]].
 

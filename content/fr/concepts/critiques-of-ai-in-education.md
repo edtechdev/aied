@@ -1,7 +1,7 @@
 ---
 title: "Critiques de l'IA en éducation"
 created: "2026-11-21T15:40:00-05:00"
-updated: "2026-12-17T13:44:20-05:00"
+updated: "2026-12-25T23:03:30-05:00"
 connected_podcasts: [learnification-trap]
 connected_videos: [critiques-of-ai-in-education]
 type: concept
@@ -18,7 +18,7 @@ connected_concepts: [philosophy-of-ai-in-education, critical-pedagogy, limitatio
 connected_articles: [watson-generative-ai-meaning-mediating-infrastructure-2026, komodromos-generative-ai-pedagogical-sustainability-2026, videla-why-education-cannot-be-automated-2026, wang-jin-anthropocentrism-learnification-ai-education-2026, williamson-experimental-futuring-ai-prototyping-governance-2026, tlili-double-edged-sword-oer-generative-ai-2026, fajardo-ramos-teacher-education-ai-agenda-2026, li-mroziak-reorienting-critical-ai-literacy, ai-literacy-power-knowledge, caeai-ai-companions-learning-over-performance-2026, muniz-samayoa-genai-erosion-critical-democratic-citizenship-2026, beyond-agent-label-agentic-ai-governance-2026, ma-ai-cal-rct-rural-china-2026, burch-genai-degenerates-social-science-2026, argyrakou-changing-structure-academic-anti-intellectualism-2026]
 
 translation_of: concepts/critiques-of-ai-in-education
-source_updated: "2026-12-15T07:57:47-05:00"
+source_updated: "2026-12-21T20:45:03-05:00"
 translation_note: "Cette page est une traduction automatique de la page anglaise, non relue par un locuteur natif."
 contributors: [editor]
 ai_assist:
@@ -86,6 +86,10 @@ D'autres critiques regardent qui fixe les termes. Fajardo-Ramos, Chiappe et Mart
 D'autres insistent sur l'argument civique : la forme dominante d'usage céderait la pratique dont la citoyenneté démocratique a besoin ([[muniz-samayoa-genai-erosion-critical-democratic-citizenship-2026|Muniz Samayoa, 2026]]), et la base de preuves pour l'[[agentic-ai|IA agentique]] dans l'[[higher-ed|enseignement supérieur]] n'est pas encore assez mûre pour soutenir les affirmations de gouvernance faites à son sujet ([[beyond-agent-label-agentic-ai-governance-2026|Dey, 2026]]).
 
 ## Ce que les critiques partagent, et là où elles divergent
+
+L'IA avancée peut modifier l'anti-intellectualisme académique en affaiblissant la dépendance des productions valorisées à un jugement autonome, tandis qu'un écart d'assimilation s'ouvre lorsque la production technique dépasse la compréhension. [[argyrakou-changing-structure-academic-anti-intellectualism-2026|Argyrakou (2026)]] développe cette thèse par une synthèse conceptuelle de philosophie sociale, d'études sur l'enseignement supérieur et d'épistémologie sociale, comparant deux configurations institutionnelles idéal-typiques au moyen d'expériences de pensée. Sous la substituabilité technologique, l'IA générative peut livrer des productions comparables avec une dépendance plus faible au jugement, et une allocation fondée sur la productivité pourrait renforcer ce déplacement. Les affirmations sont explicitement conditionnelles et non testées.
+
+L'enquête féministe étend la critique à la valeur publique de l'enseignement. [[burch-genai-degenerates-social-science-2026|Burch et coll. (2026)]] écrivent comme des formateurs en sciences sociales d'Aotearoa Nouvelle-Zélande qui n'utilisent pas d'outils d'IA générative, en nommant trois piliers de l'enseignement des sciences sociales : favoriser la pensée critique, inspirer le changement social et promouvoir une participation publique informée. Ils soutiennent que les outils grand public à but lucratif pourraient dégénérer chacun de ces piliers, alimentant l'iniquité et la fragmentation politique. Une revue de la littérature range les travaux antérieurs en courants d'enthousiasme, de considération et critiques ; l'article est conceptuel et ne rapporte aucune donnée.
 
 Le geste commun est de traiter l'adoption comme une décision politique et philosophique plutôt que comme une décision technique. La demande commune est que l'éducation fixe son propre agenda. Là où les critiques divergent, c'est sur ce qui devrait remplacer l'arrangement présent : les comptes rendus énactivistes veulent restaurer la participation incarnée, les comptes rendus de la pédagogie critique veulent rendre le pouvoir visible, les comptes rendus de l'infrastructure veulent rendre la sélection contestable, et les comptes rendus de la durabilité veulent placer la valeur durable de l'apprentissage avant l'efficacité ([[komodromos-generative-ai-pedagogical-sustainability-2026|Komodromos, 2026]]).
 

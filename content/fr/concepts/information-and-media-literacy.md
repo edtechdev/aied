@@ -1,7 +1,7 @@
 ---
 title: "Littératie informationnelle et médiatique"
 created: "2026-11-05T05:20:00-05:00"
-updated: "2026-12-17T13:44:20-05:00"
+updated: "2026-12-25T23:03:30-05:00"
 type: concept
 foundations: [information-and-media-literacy, ai-literacy, critical-thinking]
 pedagogy: [critical-pedagogy]
@@ -13,7 +13,7 @@ level: [higher ed, k 12, adult learning]
 page_kind: [synthesis]
 confidence: high
 translation_of: "concepts/information-and-media-literacy"
-source_updated: "2026-12-15T10:02:30-05:00"
+source_updated: "2026-12-21T12:28:47-05:00"
 translation_note: "Cette page est une traduction automatique de la page anglaise, non relue par un locuteur natif."
 contributors: [editor]
 ai_assist:
@@ -72,9 +72,13 @@ La première complication est la fabrication à l'échelle. Un modèle produit u
 
 La seconde est que la couche de recherche s'est effondrée en une couche de réponse. Lorsque l'outil récupère, sélectionne et écrit, l'acte lettré se déplace vers le jugement de la synthèse. C'est le résidu que les preuves ne cessent de pointer : une [[edtech-platform|plateforme]] à bibliothécaire intégré a battu l'enseignement bibliothéconomique conventionnel de 0.78 à 0.25 points sur un instrument basé sur l'ACRL, et les consultations qui ont produit le gain étaient dominées par des questions d'évaluation des sources ([[ai-assisted-seminar-learning-information-literacy-2026|Huang, 2026]]).
 
+La littératie médiatique est aussi une voie proposée de l'usage de l'IA vers la compétence professionnelle. [[chen-technological-integration-professional-competency-development-2026|Chen et Chen (2026)]] ont interrogé 500 étudiants de premier cycle de cinq universités chinoises et modélisé quatre construits : l'usage de l'IA, l'engagement dans l'apprentissage, la littératie médiatique et les compétences professionnelles. L'usage de l'IA était fortement lié à l'engagement, l'engagement à la littératie médiatique et la littératie médiatique aux compétences professionnelles ; la chaîne indirecte était significative tandis que le chemin direct de l'usage de l'IA aux compétences ne l'était pas. L'enquête transversale ne peut établir la direction.
+
 La troisième est la capacité. Dans une enquête auprès de 412 bibliothécaires universitaires de 38 institutions nigérianes, la compétence auto-évaluée était élevée pour l'enseignement des bases de données (M = 4.07) et la prestation de littératie informationnelle (M = 4.02), mais la compétence composite en IA était de 2.86, la plus faible sur la conception d'objectifs (M = 2.70) et l'évaluation des résultats (M = 2.62) ([[dada-librarians-information-literacy-ai-nigeria-2026|Dada, 2026]]). Un champ cartographié à 1,669 publications est invité à enseigner une compétence que ses [[teacher-role|instructeurs]] rapportent ne pas encore savoir concevoir ([[jabeen-lux-ai-information-literacy-scientometric-2026|Jabeen et Lux, 2026]]).
 
 ## Comment l'IA complique la littératie médiatique
+
+L'inquiétude à l'égard des deepfakes peut être élevée alors que l'exactitude de l'identification reste encore apprenable. [[campillo-ferrer-perceptions-pre-service-teachers-early-2026|Campillo-Ferrer et Miralles-Sánchez (2026)]] ont interrogé 133 enseignants du primaire en formation en Espagne sur les deepfakes avant et après un semestre de cours. L'inquiétude était déjà élevée et a peu bougé, alors que l'exactitude sur quatre jugements d'images et de vidéos a fortement augmenté. Les enseignants plus avertis et les utilisateurs plus légers jugeaient le risque plus sérieusement. Les auteurs appellent à des modules de littératie médiatique et de littératie en IA dans la formation des enseignants. Un dispositif à groupe unique, sans contrôle et avec seulement quatre items, limite les affirmations causales.
 
 Les questions fondatrices de la littératie médiatique supposaient un créateur avec une intention. Les deepfakes, le clonage vocal et les bots automatisés brisent cette hypothèse de trois manières : l'artefact peut n'avoir aucun auteur humain, le public peut être synthétique, et l'intention peut être une optimisation de l'engagement plutôt qu'une persuasion par quelqu'un.
 

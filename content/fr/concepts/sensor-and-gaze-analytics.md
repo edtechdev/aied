@@ -1,7 +1,7 @@
 ---
 title: "Analyse par capteurs et suivi du regard"
 created: "2026-11-04T19:42:56-05:00"
-updated: "2026-12-17T13:44:20-05:00"
+updated: "2026-12-25T23:03:30-05:00"
 type: concept
 foundations: [ai-education, limitations-in-aied-research]
 pedagogy: [student-engagement, self-regulated-learning, embodied-learning]
@@ -29,7 +29,7 @@ connected_concepts: [student-modeling, learning-analytics, multimodal, affective
 connected_articles: [bodonhelyi-automatic-mind-wandering-detection-benchmark-2027, nissan-nursing-empathy-computer-vision-2026, gaze-informed-ai-children, e3sense-multimodal-learner-engagement-sensing-2026, engagement-assessment-video, student-attention-estimation-fairness-2026, corbin-ai-glasses-wearable-ai-assessment-2026, eeg-familiarity-automated-assessment-2026, seeing-cognitive-representations-eeg-reconstruction, physiological-signals-exam-outcomes-ml, affective-text-wearable-student-health, tutorloop-sensor-cognitive-feedback-2026, arif-automated-online-proctoring-yolov11-2026, your-brain-on-chatgpt-cognitive-debt-essay-writing, kim-ai-embodied-learning-review-2026, bodonhelyi-mind-wandering-observability-2026, berns-conner-identifying-reading-disabilities-eye-movements-2026, edquen-barboza-application-artificial-intelligence-measure-attention-2026, cohn-multimodal-methods-mmla-review-2026]
 translation_of: concepts/sensor-and-gaze-analytics
 translation_note: "Cette page est une traduction automatique de la page anglaise, non relue par un locuteur natif."
-source_updated: "2026-12-16T10:25:44-05:00"
+source_updated: "2026-12-22T16:13:44-05:00"
 ---
 
 *Cette page est une traduction automatique de la page anglaise, non relue par un locuteur natif.*
@@ -71,6 +71,8 @@ Ces signaux diffèrent par leur fréquence d'échantillonnage, leur bruit et leu
 
 ## À quoi servent les signaux
 
+Des alertes d'attention en temps réel issues de la vision par ordinateur ont produit des gains d'engagement localisés, non uniformes, dans un cours universitaire péruvien. [[edquen-barboza-application-artificial-intelligence-measure-attention-2026|Edquén Barboza et coll. (2026)]] ont comparé deux sections intactes d'un cours de compétences en communication sur huit semaines ; les enseignants de la section expérimentale recevaient des alertes visuelles lorsque l'attention du groupe tombait sous un seuil. L'attention était mesurée par un nouveau questionnaire auto-déclaré et par une analytique du regard et de la posture au niveau du groupe. Seule la section de génie environnemental a montré des gains pré-post en attention auto-déclarée, et l'étude est une petite quasi-expérience dotée d'un instrument nouvellement validé. Les résultats doivent être lus comme un pilote.
+
 **La détection de l'engagement en [[video-education|apprentissage vidéo]].** E3Sense a demandé à 30 étudiants d'évaluer cinq segments par vidéo, soit 450 évaluations. Un modèle fusionné a atteint 75.0 % d'exactitude équilibrée à un niveau près contre une base de 63.0 % sur des participants tenus à l'écart ([[e3sense-multimodal-learner-engagement-sensing-2026|Anupkrishnan et coll., 2026]]). EduGage a rapporté une MAE de 0.81 et 83.75 % d'exactitude à un niveau près sur 16 participants et 715 fenêtres de sondage ([[engagement-assessment-video|Leng et coll., 2026]]). Les deux traitent l'estimation comme approximative.
 
 **L'estimation de l'attention en classe.** Un [[multimodal|transformeur multimodal]] a fusionné des images faciales avec des signaux portables sur DIPSER, un jeu de données naturaliste de 57 sujets, et atteint une MAE de 0.283. Son avantage sur une base purement visuelle était modeste, et les auteurs concluent que les traits faciaux constituaient la source d'information principale ([[student-attention-estimation-fairness-2026|Fragkiadakis et coll., 2026]]).
@@ -82,6 +84,8 @@ Ces signaux diffèrent par leur fréquence d'échantillonnage, leur bruit et leu
 **L'affect et le [[well-being|bien-être]].** Des signaux physiologiques collectés pendant des examens ont prédit des catégories de notes, la forêt aléatoire atteignant une moyenne de 0.96 sur 30 réplications ([[physiological-signals-exam-outcomes-ml|Yamazaki et Rimal, 2026]]). Les prédicteurs principaux étaient l'activité électrodermale, le mouvement de l'accéléromètre et la température cutanée. C'est de l'activation et du mouvement, pas de la compréhension.
 
 **La recherche en évaluation.** L'EEG a été testé comme mesure directe de la familiarité et de la représentation mentale. Les deux pistes sont prometteuses et les deux restent exploratoires, ce dont traite la section suivante.
+
+Le dépistage commercial par oculométrie entre en évaluation de la lecture avant toute validation indépendante. [[berns-conner-identifying-reading-disabilities-eye-movements-2026|Berns-Conner, Dieker et Roberts (2026)]] ont comparé les métriques de fixation Lexplore de 29 élèves d'une école à charte, y compris des élèves présentant des troubles de la lecture et des camarades sans ces troubles. Le groupe avec troubles de la lecture présentait des fixations moyennes plus longues et des proportions plus grandes du temps de fixation, avec des effets importants ; les auteurs ont mené des tests de groupes plutôt que de valider un classificateur, et 16 jeunes lecteurs manquaient de données oculométriques, ce qui laisse un possible effet plancher.
 
 ## L'écart inférentiel
 
@@ -106,6 +110,8 @@ Un capteur peut enregistrer une co-présence là où une étude affirme une inte
 Un profil physiologique n'est pas un diagnostic. Les modèles de stress d'examen prédisent une catégorie de note à partir de l'activation et du mouvement, et les auteurs insistent : la sortie appartient aux côtés des circonstances personnelles et du contexte de santé mentale, non à une décision à enjeux élevés ([[physiological-signals-exam-outcomes-ml|Yamazaki et Rimal, 2026]]).
 
 Enfin, collecter n'est pas intégrer. Kim et Han ont trouvé que la plupart des études multimodales recueillaient les flux en parallèle, qu'une seule alignait l'affect facial, le regard et la détection de visage après coup, et qu'aucune ne fusionnait ses entrées en direct pendant qu'un apprenant utilisait le système ([[kim-ai-embodied-learning-review-2026|Kim et Han, 2026]]). Une page de canaux synchronisés peut ressembler à un modèle de l'apprenant alors qu'elle n'est qu'un enregistrement.
+
+Une revue de 122 études multimodales appliquées classe la fusion selon sa position par rapport à la ligne d'observabilité entre preuve observable et construit inféré : fusion précoce sur données brutes, fusion intermédiaire sur traits traités mais encore observables, fusion tardive sur construits inférés, et fusion hybride à plusieurs étages ([[cohn-multimodal-methods-mmla-review-2026|Cohn et coll., 2026]]). La fusion intermédiaire était l'approche la plus courante avant et après ChatGPT (27 des 73 et 19 des 49 études), tandis que 20 des 73 et 15 des 49 ne rapportaient aucune fusion computationnelle ou ne disaient pas comment elle était faite. Dans le même corpus, les signaux physiologiques sont passés de 27 % à 47 % des études tandis que la vision chutait de 81 % à 55 %.
 
 ## L'éthique de la captation des apprenants
 

@@ -1,14 +1,14 @@
 ---
 title: "L'apprentissage tout au long de la vie"
 created: "2026-05-09T10:44:35-04:00"
-updated: "2026-12-17T13:44:20-05:00"
+updated: "2026-12-25T23:03:30-05:00"
 type: concept
 pedagogy: [lifelong-learning, professional-training, scaffolding]
 technology: [adaptive-learning, generative-ai, intelligent-tutoring, llm, personalized-learning]
 level: [higher ed, k 12]
 confidence: medium
 translation_of: concepts/lifelong-learning
-source_updated: "2026-12-15T07:57:47-05:00"
+source_updated: "2026-12-20T17:16:11-05:00"
 translation_note: "Cette page est une traduction automatique de la page anglaise, non relue par un locuteur natif."
 contributors: [editor]
 ai_assist:
@@ -48,7 +48,11 @@ connected_articles: [ai-adult-learning-guidelines-dis2026, ai-guided-learning-au
 
 L'apprentissage tout au long de la vie désigne l'éducation continue tout au long de la vie — le renforcement des compétences, la reconversion, le [[educational-development|développement professionnel]] et l'apprentissage informel au-delà des diplômes formels. L'IA y est de plus en plus centrale, à la fois comme outil qui soutient les apprenants adultes et comme force qui transforme les compétences que les adultes doivent continuellement actualiser.
 
+[[rodriguez-lifelong-learning-driven-world-assistance-2026|Rodríguez, Chiappe et Sáez-Delgado (2026)]] ajoutent une revue de portée sur la manière dont le champ lui-même cadre ce travail sur la durée de la vie. En comparant les articles sur l'apprentissage tout au long de la vie à ceux qui relient l'IA à cet apprentissage, ils constatent que les modèles régionaux se rattachent à des profils de vulnérabilité distincts tandis que les articles sur l'IA ancrent rarement leurs promesses dans ces catégories ; la personnalisation domine, l'analytique de l'apprentissage et l'évaluation automatisée apparaissant sans ancrage fort en équité. Ce décalage fait de la revue une vérification de la question de savoir si l'apprentissage tout au long de la vie soutenu par l'IA est conçu pour les apprenants que le champ identifie.
+
 La question de savoir si les adultes retiennent ce qu'ils apprennent est celle de la [[deskilling|déqualification]], posée à l'échelle d'une carrière.
+
+[[paul-mediated-intergenerational-skill-transfer-enhancing-2026|Paul et coll. (2026)]] étendent cette image sur la durée de la vie aux adultes plus âgés comme mentors. Lors d'entretiens avec 14 participants âgés de 60 à 75 ans dans des métropoles indiennes, la disposition à mentorer de jeunes apprenants était répandue, tandis qu'une certaine hésitation à l'égard d'un usage numérique soutenu reflétait des contraintes de santé et d'énergie plutôt que la seule littératie. Le dispositif médié par l'IA proposé n'a pas été testé avec de jeunes apprenants, si bien que la contribution est un cahier des charges de conception côté mentor pour l'apprentissage intergénérationnel, et non une preuve de transfert de compétences.
 
 ## Comment l'apprentissage tout au long de la vie apparaît dans la recherche
 
