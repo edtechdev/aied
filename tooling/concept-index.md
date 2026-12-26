@@ -75,7 +75,7 @@ Canonical reference for inline `[[slug]]` linking. Generated from
 - **`project-based-learning`** — Project-Based Learning — phrases: project based learning; project-based; project-based learning
 - **`scaffolding`** — Scaffolding — phrases: adaptive scaffolding; fading; instructional scaffolding; scaffold; scaffolding; scaffolds
 - **`socratic-method`** — Socratic Method — phrases: socratic; socratic dialogue; socratic method; socratic questioning; Socratic tutoring
-- **`storytelling-in-education`** — Storytelling in Education — phrases: digital storytelling; narrative learning; story-based learning; storytelling; storytelling in education
+- **`storytelling-in-education`** — Storytelling and Narrative in Education — phrases: digital storytelling; narrative learning; storytelling and narrative in education; narrative in education; narrative design; narrative-centered learning; story-based learning; storytelling; storytelling in education
 - **`video-education`** — Video in Education — phrases: ai video; ai-generated instructional video; ai-generated instructional videos; ai-generated video; ai-generated videos; educational media; educational video; educational videos; generated instructional videos; instructional video; instructional video generation; instructional videos; lecture video; lecture videos; video content; video generation; video learning; video lectures; video lesson; video lessons; video-based; video-based instruction; video-based learning
 
 ### Learning theories and processes

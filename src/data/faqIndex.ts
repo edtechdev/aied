@@ -112,6 +112,7 @@ export const faqIndex: FaqEntry[] = [
   { slug: 'faculty-development-ai', categories: ['policy'] },
 
   { slug: 'designing-ai-into-learning', categories: ['course-design', 'student-learning'] },
+  { slug: 'narrative-ai-supported-learning', categories: ['course-design', 'build-evaluate'] },
   { slug: 'asynchronous-online-courses-ai', categories: ['course-design'] },
   { slug: 'group-work-ai', categories: ['course-design', 'assessment'] },
   { slug: 'ai-help-hurt-collaborative-learning', categories: ['course-design', 'student-learning'] },

@@ -251,7 +251,7 @@ export const CONCEPT_ALIASES: Record<string, string[]> = {
   'stakeholders': ['instructional designers', 'policymakers', 'stakeholder', 'stakeholders'],
   'statistics-and-data-science-education': ['data science education', 'statistics and data science education', 'statistics education', 'statistical literacy', 'data literacy'],
   'stem-education': ['stem', 'stem education'],
-  'storytelling-in-education': ['digital storytelling', 'narrative learning', 'story-based learning', 'storytelling', 'storytelling in education'],
+  'storytelling-in-education': ['digital storytelling', 'narrative learning', 'storytelling and narrative in education', 'narrative in education', 'narrative design', 'narrative-centered learning', 'story-based learning', 'storytelling', 'storytelling in education'],
   'student-ai-interaction': ['ai interaction', 'interactions with AI', 'learner-AI interaction', 'student ai interaction', 'student AI use', 'student prompting', 'student questions to AI', 'student-AI dialogue', 'student-ai interaction'],
   'student-engagement': ['behavioral engagement', 'behavioural engagement', 'engagement', 'engagement indicators', 'engagement measurement', 'engagement metrics', 'learner engagement', 'student engagement'],
   'student-experience': ['learner experience', 'student accountability', 'student experience', 'student experiences', 'student voice'],

@@ -1,7 +1,7 @@
 ---
-title: Storytelling in Education
+title: Storytelling and Narrative in Education
 created: "2026-08-13T18:49:42-04:00"
-updated: "2026-12-26T06:55:00-05:00"
+updated: "2026-12-26T07:43:00-05:00"
 type: concept
 pedagogy: [creativity, motivation, storytelling-in-education, student-engagement]
 technology: [educational-robotics]
@@ -9,6 +9,7 @@ discipline: [language learning]
 level: [k 12]
 confidence: high
 reviewed_by: [editor]
+connected_faqs: [narrative-ai-supported-learning]
 connected_concepts: [student-engagement, motivation, creativity, educational-robotics, language-learning, social-emotional-learning]
 connected_articles: [motibo-digital-storytelling-robots-motivation-2026, robobuddy-llm-social-robots-classroom-2025, icub-humanoid-storytelling-llm-hri-2025, remind-robot-mediated-roleplay-antibullying-2026, white-wu-robotics-ai-education-2026, ai-generated-interactive-fiction-education-2026, konca-preschool-genai-storytelling-ai-literacy-2026, palioura-storytelling-robotics-literature-2026, cruz-genai-digital-storytelling-game-framework-2026, ramos-nunez-story-learning-effects-students-perceived-2026, palzer-narrative-immersion-engagement-2027]
 ai_assist:
@@ -30,7 +31,7 @@ ai_assist:
     agent: hermes-agent
 ---
 
-> **Storytelling in education** — the use of narrative as a [[pedagogy|pedagogical]] tool to engage [[learners|learners]], convey meaning, and support knowledge construction, creativity, and emotional connection. Storytelling is a natural and motivating way for learners to make sense of the world, and it is increasingly combined with technology — including AI and [[educational-robotics|social robots]] — to create interactive, adaptive narrative experiences. Digital and robot-mediated storytelling can add interactivity, [[personalized-learning|personalization]], and embodiment that conventional (paper-based or slide-based) storytelling lacks.
+> **Storytelling and narrative in education** — the use of narrative as a [[pedagogy|pedagogical]] tool to engage [[learners|learners]], convey meaning, and support knowledge construction, creativity, and emotional connection. Storytelling is a natural and motivating way for learners to make sense of the world, and it is increasingly combined with technology — including AI and [[educational-robotics|social robots]] — to create interactive, adaptive narrative experiences. Digital and robot-mediated storytelling can add interactivity, [[personalized-learning|personalization]], and embodiment that conventional (paper-based or slide-based) storytelling lacks.
 
 ## Questions to Consider
 
@@ -64,6 +65,52 @@ Storytelling connects to [[student-engagement|student engagement]], [[motivation
 The cleanest experimental separation of narrative from topic interest comes from a randomized game study with 137 university Spanish learners. [[palzer-narrative-immersion-engagement-2027|Palzer, Benteler, and Bodemer (2027)]] wrapped identical exercises in a hospital-mystery story or presented them without a story, crossing that with high- or low-interest topics. Narrative raised immersion and the number of optional exercises completed, while topic interest improved attitudes toward the topic; neither changed autonomous motivation, self-efficacy, or immediate learning gains. The study tested a non-AI game, so the result supports narrative framing as an engagement design choice and leaves AI-generated narrative personalization untested.
 
 In a six-week undergraduate game project, [[cruz-genai-digital-storytelling-game-framework-2026|Cruz and Araújo's (2026)]] AI-enabled digital storytelling framework confines the model at each phase to a named, documented function while the student fixes audience, constraints and the final cut. Requiring a rationale for every accepted or rejected suggestion and a human rewrite makes co-creation an inspectable sequence of prompts, responses and revisions rather than a claim of authorship.
+
+## What narrative can add, and where it misleads
+
+Narrative can increase immersion and voluntary practice while leaving measured motivation and learning unchanged. In a randomized experiment with 137 university Spanish learners, [[palzer-narrative-immersion-engagement-2027|Palzer et al. (2027)]] found higher immersion and more optional exercises in the story condition. They found no difference in autonomous motivation, self-efficacy, or immediate knowledge. Time on task is therefore not a learning measure.
+
+**Immersion and persistence.** A story gives learners a reason to reach the next episode. Palzer et al. (2027) recorded 4.3 against 3.0 on narrative immersion and 5.4 against 1.6 optional exercises. Because the story wrapped identical exercises, the gain came from framing rather than added content. This is the clearest causal evidence that narrative can function as an engagement layer.
+
+**Recall and comprehension.** Story episodes staged with a programmable robot raised recall and plot comprehension among 227 secondary students, with a reported effect of partial eta squared of 0.256 ([[palioura-storytelling-robotics-literature-2026|Palioura et al., 2026]]). The test measured recall rather than interpretation, and the control came from one school. The result supports narrative as a memory aid, not as proof of deeper understanding.
+
+**Meaning, empathy, and evaluation.** In a museum study, AI survivor conversations produced stronger personal connection and empathy than other exhibition formats for 47 pre-service history teachers ([[donnelly-shaw-holocaust-ai-testimony-2026|Donnelly & Shaw, 2026]]). In a preschool, 22 children used story fit to judge generated images ([[konca-preschool-genai-storytelling-ai-literacy-2026|Konca & Yigit-Gencten, 2026]]). These designs are small and interpretive, so they show plausible mechanisms rather than stable effects.
+
+**Interest is not deep personalization.** A high-interest topic improved attitudes, with adjusted means of 2.5 against 1.4, but did not raise engagement or motivation (Palzer et al., 2027). A preferred label inside a fixed story is shallow personalization. Deep personalization would change the problem, the choices, or the feedback.
+
+**Cognitive load and seductive details.** Story details compete with content for working memory when the two are not integrated. The capacity model in Palzer et al. (2027) suggests that learners may prioritize the story and treat exercises as a gate to the next episode. Cut lore that does not carry the problem, and check whether learners remember the plot instead of the concept ([[cognitive-load-theory|cognitive load]]).
+
+**Coherence and authorship.** AI makes fluent story text easy and structural coherence hard. AI-generated interactive fiction scored lowest on story-content coherence, and AI story suggestions lowered children's narrativity even when lexical diversity rose ([[ai-generated-interactive-fiction-education-2026|Rogosch, 2026]]; [[han-ai-story-suggestions-childrens-writing-2026|Han et al., 2026]]). Co-creation frameworks keep the learner's sequence and voice inspectable ([[cruz-genai-digital-storytelling-game-framework-2026|Cruz & Araújo, 2026]]).
+
+**Persuasion and disclosure.** Narrative and rhetoric are influence techniques, not neutral decoration. A briefed GPT-4 debated as well as, or better than, a human partner ([[salvi-conversational-persuasiveness-gpt4-2025|Salvi et al., 2025]]), and a short warning about AI persuasion cut its effect by roughly half ([[ai-literacy-warning-political-persuasion-2026|Orchinik, 2026]]). Educational designs need [[ai-use-disclosure|disclosure]], [[trust-calibration|calibrated trust]], and a check on who benefits from the framing.
+
+## Catalog of narrative and rhetorical techniques
+
+These techniques form a design menu rather than a validated taxonomy. Evidence varies from randomized experiments to design cases, and a technique that raises engagement can still leave learning unchanged.
+
+**Storyworld framing.** Place the task inside a setting where the outcome matters, such as a hospital mystery or a community food system. The frame supplies stakes and a reason to act. [[humburg-scistory-ai-supported-inquiry-science-learning-games-2025|SciStory]] and Palzer et al. (2027) show the move; the frame must make the learning task necessary rather than incidental.
+
+**Continuing story and optional episodes.** Divide the narrative into episodes, reveal a consequence, and let learners choose to continue. Palzer et al. (2027) tied extra practice to an optional story strand and recorded more completed exercises. The risk is that the story becomes an external reward and the learning a toll gate.
+
+**Role-play and character.** Give learners a role with a decision to make, and let an AI agent or instructor play a counterpart. [[xie-genai-mystery-game-legal-education-2026|Xie et al. (2026)]] had a model draft characters and narrative material for a mystery role-play game; students in that game outperformed a lecture in a 42-per-arm trial. Students never used the AI, so the effect belongs to the format.
+
+**Mystery, conflict, or consequential goal.** An unresolved problem gives sequence to practice and makes information worth finding. Palzer et al. (2027) use a memory-loss mystery; [[humburg-scistory-ai-supported-inquiry-science-learning-games-2025|SciStory]] uses a public dilemma and an argument to the mayor. Keep the problem solvable with the intended content, not with search or guesswork.
+
+**Interest-based topic personalization.** Let learners choose a topic or context that connects to their existing interests. Matching a task to a learner's interests shifted how students rated the topic, yet it did not change how long they worked or what they learned (Palzer et al., 2027). Personalize the task structure or the story's choices when the goal is deeper involvement.
+
+**Co-creation and narrative scaffolding.** Let learners set audience, sequence, and final wording while AI supplies options, prompts, or critique. [[cruz-genai-digital-storytelling-game-framework-2026|Cruz and Araújo (2026)]] require a rationale for every accepted or rejected suggestion; [[rong-narrative-scaffolding-human-ai-co-agency-design-workshop-2026|Rong et al. (2026)]] examine narrative scaffolds in a multimodal design workshop. The risk is losing the structure that carries the story.
+
+**Story as evaluative frame.** Have learners test a generated item against the story's logic: does this image or claim belong here, and what in the plot supports the verdict? [[konca-preschool-genai-storytelling-ai-literacy-2026|Konca and Yigit-Gencten (2026)]] show children using story fit to inspect generated images. This turns narrative from a delivery wrapper into a criterion for [[critical-thinking|critical thinking]] and [[ai-literacy|AI literacy]].
+
+**Testimony and audio narrative.** Survivor testimony, letters, and narrative podcasts can carry voice, context, and affect. In the museum study, AI-mediated testimony seemed valuable for felt proximity to a survivor rather than tested history learning ([[donnelly-shaw-holocaust-ai-testimony-2026|Donnelly & Shaw, 2026]]); [[yasuhara-notebooklm-radio-narrative-podcasts-2026|Yasuhara et al. (2026)]] tested radio-style and narrative podcasts with six physicians. Evidence on learning and retention is thin.
+
+**Metaphor and analogy.** Map a familiar source onto a target concept when the structural fit is defensible, then ask learners to audit the mapping. [[metaphors-and-analogies|Metaphor and analogy]] can make an abstract idea memorable while quietly misrepresenting it. Flawed analogies can be useful when learners know the source domain well enough to repair them.
+
+**Framing and reframing.** Present the same information as a gain, a loss, a norm, or a question, and compare how the frame changes judgment. The persuasion studies show effects on beliefs and decisions, not on durable classroom learning. Use framing to clarify a choice, not to steer a verdict.
+
+**Vivid examples, social proof, and questions.** Concrete cases and peer behavior can make an abstract norm salient; rhetorical questions can prompt an answer. These moves are common in [[generative-ai|generative AI]] dialogue and can amplify bias or over-trust. Test whether they improve understanding or merely agreement ([[salvi-conversational-persuasiveness-gpt4-2025|Salvi et al., 2025]]).
+
+**Ethos, pathos, and disclosure.** Credibility, emotion, and testimony are legitimate parts of narrative, and persuasive agents can use them without disclosure. State who created the narrative, what was changed, and what the learner is expected to decide. A short warning can reduce persuasion effects without increasing blanket skepticism ([[ai-literacy-warning-political-persuasion-2026|Orchinik, 2026]]).
 
 ## Implications for Practice
 
