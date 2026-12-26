@@ -28,7 +28,7 @@ ai_assist:
 
 **Öğrencilerden, yapay zeka taslağını görmeden önce ödevin öğretmesi gereken bir kararı vermelerini ve bunun için bir gerekçe belirtmelerini isteyin.** Geçici bir iddia ve bir kanıt parçası yeterli olabilir. Öğrenciler bütün bir argümanı düzenlemeyi öğreniyorsa, o yapıyı da taslak halinde çizmelerini isteyin.
 
-[Öğrenci planlama kartını yazdırın veya kaydedin](#handout-for-students-before-reading-an-ai-draft)
+[Öğrenci planlama kartını yazdırın veya kaydedin](#renciler-iin-yapay-zeka-taslan-okumadan-nce-el-bror)
 
 ## Sıra neden önemlidir?
 

@@ -29,7 +29,7 @@ ai_assist:
 
 Bunu sınıfta deneyin. Öğrencilerin yapay zeka ile kullanma izni olduğu bir problem yansıtın. Şunu sorun: "Öğretmene ne sorsam, kendim çözmem gereken önemli bir şey bana kalır?" Aracı açmadan önce birkaç soru toplayın.
 
-[Öğrenciler için istem kartını yazdırın veya kaydedin](#handout-for-students-asking-ai-for-help)
+[Öğrenciler için istem kartını yazdırın veya kaydedin](#yapay-zekadan-yardm-isteyen-renciler-iin-el-bror)
 
 ## Yararlı bir alışveriş kulağa nasıl gelir?
 

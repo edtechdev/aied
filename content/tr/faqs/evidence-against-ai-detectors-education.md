@@ -39,7 +39,7 @@ YZ dedektörlerine bel bağlamak akademik standartları korumaz. Kurumlara kopya
 
 Kalıcı alternatif açıktır: bir metin dosyasının nasıl üretildiğini denetlemeye çalışmayı bırakın; bunun yerine öğrencilerin teslim ettikleri şeyi gerçekten anlayıp anlamadıklarını ve gösterebildiklerini doğrulayan dersler ve politikalar tasarlayın.
 
-Yalnızca bir iki dakikanız varsa — ya da bir bölüm toplantısı veya politika komitesi için tek sayfalık bir belge istiyorsanız — doğrudan [uygulayıcılar ve yöneticiler için rehbere](#handout-for-educators-and-administrators-moving-beyond-ai-detectors) gidin.
+Yalnızca bir iki dakikanız varsa — ya da bir bölüm toplantısı veya politika komitesi için tek sayfalık bir belge istiyorsanız — doğrudan [uygulayıcılar ve yöneticiler için rehbere](#yz-dedektrlerinin-tesine-geen-eitimciler-ve-yneticiler-iin-rehber) gidin.
 
 ## Kısa özet
 

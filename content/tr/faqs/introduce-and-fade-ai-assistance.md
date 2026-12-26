@@ -29,7 +29,7 @@ ai_assist:
 
 Bir öğrenci ödevin bir bölümünde YZ olmadan çalışmaya hazır olabilirken başka bir bölümünde yine de bir gösterime ihtiyaç duyabilir. Değişimi, bir iddiaya kanıt seçmek gibi gözlemleyebileceğiniz bir karar etrafında planlayın. "Dördüncü haftadan itibaren YZ'ye izin var" gibi bir kural, kimin hazır olduğu hakkında size az şey söyler.
 
-[Eğitmenler için YZ yardımının ne zaman azaltılacağını planlama sayfasını yazdırın veya kaydedin](#handout-for-instructors-planning-when-to-reduce-ai-help)
+[Eğitmenler için YZ yardımının ne zaman azaltılacağını planlama sayfasını yazdırın veya kaydedin](#eitmenler-iin-yz-yardmnn-ne-zaman-azaltlacan-planlama-rehberi)
 
 ## Yardım teklif etmeden önce her zaman bir deneme mi istemeliyim?
 

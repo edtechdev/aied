@@ -26,7 +26,7 @@ ai_assist:
 
 **Öğrencilere, başka bir ipucu görmeden önce aynı kararı gerektiren yeni bir örnek verin.** Bir sonraki ödev için zaten planlanmış bir soru kullanın. Parlatılmış bir revizyon, öğrencilerin yardımla neler üretebildiğini gösterir. Yeni örnek ise bağımsız olarak neler yapabildiklerine dair kanıt verir.
 
-[Yeniden kullanılabilir bir takip etkinliğini yazdırın veya kaydedin](#handout-for-instructors-checking-learning-after-feedback)
+[Yeniden kullanılabilir bir takip etkinliğini yazdırın veya kaydedin](#geri-bildirimden-sonra-renmeyi-kontrol-eden-eitmenler-iin-el-bror)
 
 ## Eşzamansız bir derste bu nasıl görünebilir?
 

@@ -25,7 +25,7 @@ ai_assist:
 
 **Öğrencilere, bir YZ değerlendiricisinin fark ettiği sorunu önerdiği düzeltmeden ayırmayı gösterin. Savunabildikleri bir karar için, katılma dâhil, kredi verin.** Herkesin bir yorumu reddetmesini zorunlu kılan bir kural, öğrencileri itiraz uydurmaya davet eder.
 
-[Öğrenci karar rehberini yazdırın veya kaydedin](#handout-for-students-checking-ai-advice)
+[Öğrenci karar rehberini yazdırın veya kaydedin](#yz-tavsiyesini-kontrol-eden-renciler-iin-rehber)
 
 ## Bunu beş dakikada gösterebilir miyim?
 

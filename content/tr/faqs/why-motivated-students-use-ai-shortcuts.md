@@ -30,7 +30,7 @@ Hemşire olmak isteyen bir öğrenci düşünün. Cumartesi gününü doz hesapl
 
 Siz onun hangi çalışma stratejilerinin işe yaradığını fark etmesini istemiştiniz. O ise öğrenmeyi zaten yaptığını ve size hâlâ üç paragraf borçlu olduğunu düşündü. Ödevi mi, öğrenciyle konuşmayı mı, yoksa ikisini de mi değiştirirdiniz?
 
-[Öğrenciler için kısa bir planlama alıştırmasını yazdırın veya kaydedin](#handout-for-students-when-you-are-tempted-to-skip-the-practice)
+[Öğrenciler için kısa bir planlama alıştırmasını yazdırın veya kaydedin](#pratii-atlamak-istediinizde-renciler-iin-rehber)
 
 ## Neler oluyor olabilir?
 

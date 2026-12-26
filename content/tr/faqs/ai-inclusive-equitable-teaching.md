@@ -36,7 +36,7 @@ ai_assist:
 - **Bir programı yönetiyorsanız**, sözleşme imzalamadan önce öğrencilerin alacağı desteği test edin. Sohbet robotu cuma günü yanlış yapıyorsa ve ödev pazar günü teslim edilecekse, zamanında kim yardım edebilir? Bir kişinin devreye girmesini ya da son tarihin uzatılmasını ayarlayın.
 - **Eğitim yazılımı geliştiriyorsanız**, ödevin tamamını farklı aygıtlar, diller ve [[assistive-technology|yardımcı teknolojiler]] kullanan öğrencilerle test edin. Öğrencilerin bir yapay zeka yeniden yazımını geri almasına ya da işlerini kaybetmeden aracı kapatmasına izin verin.
 
-[Eğitmenler, yöneticiler ve geliştiriciler için yapılacaklar ve yapılmayacaklar el broşürü](#handout-for-inclusive-and-equitable-teaching-with-ai)
+[Eğitmenler, yöneticiler ve geliştiriciler için yapılacaklar ve yapılmayacaklar el broşürü](#yapay-zekayla-kapsayc-ve-eitliki-retim-iin-el-bror)
 
 ## Yapay zeka nerede yardımcı olabilir ya da zarar verebilir?
 

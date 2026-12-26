@@ -30,7 +30,7 @@ ai_assist:
 
 Bir sonraki dersi veren kişiye bir [[curriculum-design|öğretim programı tasarımı]] sorusuyla başlayın. "Benim dersimden mükemmel işlerle gelseler bile, öğrencilerin sınıfınıza girdiklerinde ne yapabiliyor olmaları gerekiyor?"
 
-[Öğrencilerin neyi devredebileceğine karar veren eğitmenler için ödev planlama sayfasını yazdırın veya kaydedin](#handout-for-instructors-deciding-what-students-can-delegate)
+[Öğrencilerin neyi devredebileceğine karar veren eğitmenler için ödev planlama sayfasını yazdırın veya kaydedin](#rencilerin-neyi-devredebileceine-karar-veren-eitmenler-iin-rehber)
 
 ## Yanıtı kontrol etmek neden yeterli değil?
 
