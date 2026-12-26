@@ -24,5 +24,5 @@ const base = siteConfig.basePath;
   <p>{summary}</p>
   <AudioPlayer src={newsletterAudioUrl(reading.file)} duration={reading.duration} title={title}
     eyebrow="Audio reading" pageHref={`${base}/news/${slug}/`} pageLabel="Read the full issue" />
-  <Subscribe channel="audio" />
+  <Subscribe channel="audio" caption="Follow the podcast:" />
 </BaseLayout>

@@ -5,8 +5,9 @@ import { PODCAST_EXPLAINER_YOUTUBE_PLAYLIST, PODCAST_YOUTUBE_PLAYLIST } from '..
 interface Props {
   channel: Channel;
   compact?: boolean;
+  caption?: string;
 }
-const { channel, compact = false } = Astro.props;
+const { channel, compact = false, caption } = Astro.props;
 const pub = publicationFor(channel);
 const NEWSLETTER_LINKEDIN = 'https://www.linkedin.com/build-relation/newsletter-follow?entityUrn=7519570283561852928';
 const feedUrl = `${pub.url}/rss.xml`;
@@ -15,6 +16,7 @@ const webnerd = pub.webnerd;
 const leaflet = pub.leaflet;
 const skyreader = `https://skyreader.app/subscribe?url=${encodeURIComponent(pub.url + '/')}`;
 ---
+{caption && <p class="subscribe-caption">{caption}</p>}
 <div class:list={['subscribe', { compact }]} data-pagefind-ignore role="group"
   aria-label={`Subscribe to ${pub.name}`}>
   <a href={email} target="_blank" rel="noopener noreferrer" aria-label={`Subscribe to ${pub.name} by email`}>Email</a>
@@ -49,6 +51,12 @@ const skyreader = `https://skyreader.app/subscribe?url=${encodeURIComponent(pub.
     margin: 0.8rem 0 1.15rem;
     font-size: 0.9rem;
   }
+  .subscribe-caption {
+    margin: 0.8rem 0 0.3rem;
+    font-size: 0.9rem;
+    font-weight: 600;
+  }
+  .subscribe-caption + .subscribe { margin-top: 0; }
   .subscribe.compact { margin: 0; }
   .subscribe > a,
   .subscribe > .subscribe-menu > summary {

@@ -72,7 +72,7 @@ const feedsHtml = withIcon(s.feedsHtml);
 
   <p class="news-intro" set:html={introHtml} />
   {locale === siteConfig.i18n.defaultLocale ? (
-    <Subscribe channel="news" />
+    <Subscribe channel="news" caption="Follow the newsletter:" />
   ) : (
     <>
       <p class="news-intro" set:html={feedsHtml} />
