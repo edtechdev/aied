@@ -1,7 +1,7 @@
 ---
 title: "Technology Self-Efficacy and Trust in GenAI Among L2 Translation Learners: An Exploratory Mixed-Methods Study"
 created: "2026-12-26T06:10:00-05:00"
-updated: "2026-12-26T06:10:00-05:00"
+updated: "2026-12-26T06:55:00-05:00"
 published: "2026"
 type: article
 sources: ["raw/papers/wu-self-efficacy-trust-genai-translation-2026.md"]
@@ -29,6 +29,10 @@ ai_assist:
     role: drafting
     date: "2026-12-26"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-26"
+    agent: hermes-agent
 source_depth: full text
 verified: [citation, numbers]
 ---
@@ -45,7 +49,7 @@ verified: [citation, numbers]
 
 ## A moderate association, compressed at the ceiling
 
-The survey used two complete scales: a three-item technology self-efficacy measure adapted from interpreting-technology research and a five-item trust in GenAI scale adapted from language-learning research, both internally consistent here. Mean self-efficacy was 5.70 on a seven-point scale and mean trust 4.27 on a six-point scale, and the two correlated moderately. The cohorts did not differ significantly at baseline despite different coursework emphases.
+The survey used two complete scales: a three-item technology self-efficacy measure adapted from interpreting-technology research and a five-item trust in GenAI scale adapted from language-learning research, both internally consistent here. Mean [[self-efficacy|self-efficacy]] was 5.70 on a seven-point scale and mean [[trust|trust]] 4.27 on a six-point scale, and the two correlated moderately. The cohorts did not differ significantly at baseline despite different coursework emphases.
 
 The distribution matters more than the coefficient. Almost two-thirds of respondents scored 6.00 or above on self-efficacy, while trust scores spread from 1.60 to 5.40. The authors note two qualifications. A ceiling effect restricted variance at the top of the self-efficacy scale and may have weakened the correlation. Three of the five trust items also ask about confidence in the learner's own AI-assisted decision-making, which overlaps conceptually with self-efficacy. The association therefore describes how already-confident users vary in trust, not how capability beliefs generate trust.
 

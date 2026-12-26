@@ -1,7 +1,7 @@
 ---
 title: "Is AI Literacy Associated with How Teachers Weigh Generative AI? Emotional Value, Perceived Threat, and EFL Teachers’ Continuance Intention"
 created: "2026-12-26T06:10:00-05:00"
-updated: "2026-12-26T06:10:00-05:00"
+updated: "2026-12-26T06:55:00-05:00"
 published: "2026"
 type: article
 sources: ["raw/papers/hsu-ai-literacy-teacher-genai-valuing-2026.md"]
@@ -29,6 +29,10 @@ ai_assist:
     role: drafting
     date: "2026-12-26"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-26"
+    agent: hermes-agent
 source_depth: full text
 verified: [citation, numbers]
 ---
@@ -43,9 +47,9 @@ verified: [citation, numbers]
 6. **Every sufficient route to high intention includes emotional value.** Five configurations meet the sufficiency threshold, and emotional value is a core condition in each.
 
 ## Literacy adds a reason, not a new lens
-The survey paired a composite AI-literacy score with perceived threat and perceived value and asked whether literacy changed the strength of either association. It did not. Literacy predicted intention directly while threat and value kept their usual signs, and the two interaction terms added nothing to explained variance. At facet level, none of eight interactions differed from zero, and the prespecified contrast between the judgment-related facets and the other two was also null. Equivalence tests make the null informative: an interaction larger than about 0.07 can be excluded at the composite level.
+The survey paired a composite [[ai-literacy|AI-literacy]] score with perceived threat and perceived value and asked whether literacy changed the strength of either association. It did not. Literacy predicted intention directly while threat and value kept their usual signs, and the two interaction terms added nothing to explained variance. At facet level, none of eight interactions differed from zero, and the prespecified contrast between the judgment-related facets and the other two was also null. Equivalence tests make the null informative: an interaction larger than about 0.07 can be excluded at the composite level.
 
-A supplementary model shows where competence did register. Teachers reporting higher literacy also reported less perceived threat and more perceived value, and literacy's total association with intention ran mostly through value. Because all three constructs came from one questionnaire at one time, the direction is not established; teachers who feel less threatened may simply use the tools more. The author reads self-assessed competence as an additional reason to continue, not a lens that changes the weight of other reasons. Practical usage and evaluative skills overlapped heavily, so facet-level contrasts carry little weight.
+A supplementary model shows where competence did register. Teachers reporting higher literacy also reported less perceived threat and more perceived value, and literacy's total association with intention ran mostly through value. Because all three constructs came from one questionnaire at one time, the direction is not established; teachers who feel less threatened may simply use the tools more. The author reads [[teacher-ai-competency|self-assessed competence]] as an additional reason to continue, not a lens that changes the weight of other reasons. Practical usage and evaluative skills overlapped heavily, so facet-level contrasts carry little weight.
 
 ## Emotional value carries the decision
 When the four value dimensions were entered together, emotional value had the largest coefficient, ahead of quality, economic, and social value, and bootstrap tests confirmed that it exceeded each of the others. Social value was not significantly associated with intention at all. Severity of threat mattered while susceptibility did not, though the two coefficients did not differ significantly.

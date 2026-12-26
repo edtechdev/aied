@@ -1,7 +1,7 @@
 ---
 title: "AI Literacy and Ta'dib Understanding as Correlates of Ethical AI"
 created: "2026-12-26T06:10:00-05:00"
-updated: "2026-12-26T06:10:00-05:00"
+updated: "2026-12-26T06:55:00-05:00"
 published: "2027-01-11"
 type: article
 sources: ["raw/papers/salsahbilla-tadib-ai-literacy-ethical-2026.md"]
@@ -28,6 +28,10 @@ ai_assist:
     role: drafting
     date: "2026-12-26"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-26"
+    agent: hermes-agent
 source_depth: full text
 verified: [citation, numbers]
 ---
@@ -49,7 +53,7 @@ verified: [citation, numbers]
 
 The introduction sets up three literatures that rarely meet. AI literacy research is mostly conceptual and measurement-focused, empirical work on students' ethical use of AI has centered on higher education, and Ta'dib has been discussed philosophically or in curriculum terms without a statistical test of its link to AI practice. The proposed design is a quantitative correlational survey of students at SMP Al-Qur'an Wahdah Islamiyah Berau.
 
-The methods section operationalizes three variables. AI literacy covers understanding of artificial intelligence, practical competence, critical evaluation and awareness of ethical implications, following Long and Magerko (2020) and Ng et al. (2021). Ta'dib understanding covers comprehension of adab, moral awareness, respect for knowledge and personal responsibility (Halstead 2004; Sani and Achadi 2025). Ethical AI use covers academic honesty, responsible use of AI-generated information, verification, data protection and intellectual independence. The instrument would be tested for validity and reliability before descriptive analysis, correlation and multiple regression.
+The methods section operationalizes three variables. [[ai-literacy|AI literacy]] covers understanding of artificial intelligence, practical competence, critical evaluation and awareness of ethical implications, following Long and Magerko (2020) and Ng et al. (2021). Ta'dib understanding covers comprehension of adab, moral awareness, respect for knowledge and personal responsibility (Halstead 2004; Sani and Achadi 2025). [[ethics|Ethical AI use]] covers academic honesty, responsible use of AI-generated information, verification, data protection and intellectual independence. The instrument would be tested for validity and reliability before descriptive analysis, correlation and multiple regression.
 
 ## What the numbers show
 

@@ -1,7 +1,7 @@
 ---
 title: "How Do Students Perceive AI Teammates? Associations Between Perceived Ability, Integrity, Benevolence, and Willingness to Collaborate with Generative AI"
 created: "2026-12-26T06:10:00-05:00"
-updated: "2026-12-26T06:10:00-05:00"
+updated: "2026-12-26T06:55:00-05:00"
 published: "2026"
 type: article
 sources: ["raw/papers/zhang-students-perceive-ai-teammates-2026.md"]
@@ -29,6 +29,10 @@ ai_assist:
     role: drafting
     date: "2026-12-26"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-26"
+    agent: hermes-agent
 source_depth: full text
 verified: [citation, numbers]
 ---
@@ -51,7 +55,7 @@ Students placed AI above classmates on ability (3.46 versus 2.78), trustworthine
 
 ## Trust's three antecedents and their weight
 
-Ability, integrity, and benevolence were entered together as predictors of trustworthiness, which in turn predicted willingness to collaborate. All three antecedents were positively associated with trustworthiness, with benevolence strongest, followed by integrity and ability. Trustworthiness predicted willingness to collaborate, and each antecedent also retained a direct path to willingness. Ability carried by far the largest direct association, roughly three times those of integrity and benevolence. The three indirect paths through trustworthiness were statistically significant but modest.
+Ability, integrity, and benevolence were entered together as predictors of [[trust|trustworthiness]], which in turn predicted willingness to collaborate. All three antecedents were positively associated with trustworthiness, with benevolence strongest, followed by integrity and ability. Trustworthiness predicted willingness to collaborate, and each antecedent also retained a direct path to willingness. Ability carried by far the largest direct association, roughly three times those of integrity and benevolence. The three indirect paths through trustworthiness were statistically significant but modest.
 
 The model accounted for about half of the variance in trustworthiness and four-fifths of the variance in willingness to collaborate. The pattern suggests two distinct routes: students appear to weigh competence heavily when deciding whether to work with AI, while benevolence and integrity build the broader judgment of trustworthiness. Trustworthiness itself added only a small independent contribution once the antecedents were in the model, so the authors' mediation claim is real but limited. The results support applying Mayer et al.'s framework to AI teammates, though dominance of the direct ability path complicates any simple trust-first explanation.
 
@@ -59,7 +63,7 @@ The model accounted for about half of the variance in trustworthiness and four-f
 
 The authors resist reading the preference as evidence that AI is inherently more trustworthy. The AI referent was generic, while the human referent was anchored to actual classmates, so the comparison may exaggerate differences. Prior group work often brings free-riding, conflict, and peer evaluation pressure; generative AI offers a low-pressure exchange with less risk of ridicule or status competition. That setting may raise perceived psychological safety and make collaboration feel easier.
 
-The paper also warns that favorable ratings can reflect algorithm appreciation rather than calibrated trust. Students may extend fluency and consistency into unwarranted confidence, and [[trust-calibration|over-trust]] can reduce monitoring of AI output. Because collaborative learning must develop critical thinking and peer socialization, not just task completion, the authors argue that AI's cognitive contribution should not be confused with decision authority. They place human–AI collaboration on a continuum of autonomy and assign ultimate oversight and accountability to students and institutions.
+The paper also warns that favorable ratings can reflect algorithm appreciation rather than calibrated trust. Students may extend fluency and consistency into unwarranted confidence, and [[trust-calibration|over-trust]] can reduce monitoring of AI output. Because [[collaborative-learning|collaborative learning]] must develop critical thinking and peer socialization, not just task completion, the authors argue that AI's cognitive contribution should not be confused with decision authority. They place human–AI collaboration on a continuum of autonomy and assign ultimate oversight and accountability to students and institutions.
 
 ## What this means for practice
 
