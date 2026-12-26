@@ -1,8 +1,8 @@
 ---
 title: Aprendizaje personalizado
 created: "2026-09-25T04:31:17-04:00"
-updated: "2026-12-17T11:55:55-05:00"
-source_updated: "2026-12-17T11:19:28-05:00"
+updated: "2026-12-25T18:20:39-05:00"
+source_updated: "2026-12-21T19:21:41-05:00"
 type: concept
 foundations: [ai-education]
 pedagogy: [scaffolding]
@@ -93,6 +93,8 @@ La [[intelligent-tutoring|tutoría inteligente]] se sitúa en medio: los ITS son
 
 Una revisión sistemática de 2026 de 61 estudios de educación superior da a esa distinción un filo empírico. El control dirigido por quien aprende, es decir, que el estudiantado decidiera cuándo, qué y cómo preguntar, se codificó en 46 estudios (75,4%). Los sistemas creados a propósito o personalizados para el curso aparecieron en 10 (16,4%) y la adaptación dirigida por el sistema documentada en cinco (8,2%); el análisis de sensibilidad de la revisión dejó uno ([[aybar-bellido-genai-individualization-sustainable-higher-ed-2026|Aybar-Bellido et al., 2026]]). La mayor parte de lo que la literatura llama aprendizaje personalizado es acceso flexible a un asistente general, no un modelo de quien aprende.
 
+Las características del estudiantado pueden moldear las preferencias de apoyo más que el emparejamiento de contenido. [[mccarthy-blending-role-student-characteristics-blended-2026|McCarthy et al. (2026)]] encuestaron a 113 estudiantes de grado australianos y entrevistaron a un subconjunto: la edad, la lengua, la matrícula y el año de estudio se asociaron con las preferencias de retroalimentación, mientras que el estudiantado valoró la enseñanza interactiva y dudó de que la IA pudiera reemplazar la retroalimentación docente. El estudiantado más joven y de primer año informó de mayor comodidad con la IA, y las preocupaciones por la dependencia excesiva y la integridad académica convivieron con una baja confianza en la retroalimentación de IA.
+
 ## Retos de medición
 
 - **Personalización del sistema frente a personalización percibida**: un sistema puede adaptarse sin que quien aprende se sienta reconocido
@@ -106,6 +108,8 @@ Una revisión sistemática de 2026 de 61 estudios de educación superior da a es
 La personalización y la [[assessment|evaluación]] están estrechamente acopladas en el aprendizaje impulsado por IA. La personalización adaptativa depende de una medición [[formative-assessment|formativa]] continua de lo que sabe quien aprende (mediante el [[knowledge-tracing|seguimiento del conocimiento]], el [[student-modeling|modelado del estudiantado]] y el [[cognitive-diagnosis|diagnóstico cognitivo]]) para decidir qué adaptar después, de modo que la fiabilidad de la señal de [[assessment|evaluación]] limita directamente la calidad de la personalización. A la inversa, cuando la [[summative-assessment|evaluación sumativa]] se personaliza para cada persona, la [[bias-mitigation|equidad]] y la comparabilidad se vuelven más difíciles de establecer. Los [[research-methods-aied|métodos de investigación]] advierten contra adaptarse en exceso a señales superficiales o ruidosas: los sistemas [[adaptive-learning|adaptativos]] que miden mal a quien aprende pueden personalizar de maneras que reducen el aprendizaje en lugar de apoyarlo, y el estudiantado nativo en IA cuya [[self-assessment|autoevaluación]] no es fiable (una «línea base cognitiva ausente») es más difícil de modelar con precisión.
 
 ## La personalización en la era de la IA
+
+El estudiantado de MBA no se implica de forma uniforme con la IA generativa, y tres perfiles se separan por expectativa de rendimiento, edad e índice de integración. [[nunez-one-size-not-fit-all-2026|Nunez et al. (2026)]] encuestaron a 252 estudiantes de MBA en una escuela de negocios peruana y usaron agrupamiento con TPACK y UTAUT como marco combinado. Los exploradores eran más jóvenes y experimentaban ampliamente sin formación; los moderados preferían rutas estructuradas; los escépticos eran mayores, estaban formados y esperaban pruebas. La influencia social y las condiciones facilitadoras no separaron a los grupos. Un solo programa y el autoinforme limitan la generalización.
 
 La evidencia más sólida de que esta preocupación no es hipotética procede de un [[personalization-paradox-adaptive-learning-emotions-2026|estudio longitudinal de tres oleadas con 486 estudiantes universitarios chinos (Li, Lin y Qiu, 2026)]]. Encontró que cuanto más personalizado percibía el estudiantado su entorno adaptativo con IA, *menor* era su [[self-regulated-learning|aprendizaje autorregulado]]. El estudio denomina a esto la «paradoja de la personalización». Los cambios en las emociones académicas concentraron la mayor parte del efecto: encontrarse con el entorno adaptativo predecía menos disfrute y más [[anxiety-and-stress|ansiedad]] y aburrimiento, y esos cambios emocionales explicaban en conjunto alrededor de la mitad de la asociación entre personalización y menor autorregulación. La [[ai-literacy|alfabetización en IA]] amortiguó el daño, ya que debilitó la asociación emocional negativa hasta hacerla no significativa en niveles altos de alfabetización. La personalización parece, por tanto, comprar un ajuste adaptativo a costa de la actividad [[regulation|regulatoria]] de quien aprende, y el estudio señala la experiencia emocional, y no solo la [[cognitive-load-theory|carga cognitiva]], como el canal por el que se paga ese coste.
 
@@ -132,11 +136,15 @@ La preferencia que lee un sistema de personalización puede ser una que él mism
 **La IA generativa reabre la cuestión de los estilos de aprendizaje sin zanjarla.** [[nawarathne-genai-learning-styles-2026|Nawarathne, Haddela y Kodagoda (2026)]] revisaron 41 estudios que mapeaban la IA generativa sobre VARK, Kolb, Felder-Silverman y Honey y Mumford, y encontraron que el valor reside en la flexibilidad multimodal —el mismo contenido en varios formatos a la vez— y no en ajustarse a una preferencia de estilo fija. La revisión recoge además la crítica de larga data de que las teorías de los estilos de aprendizaje carecen de evidencia empírica sólida.
 ## La solidez de la evidencia
 
+Un sistema de evaluación generativo ajustado con fine-tuning puede seguir de cerca la puntuación experta y elevar los resultados de aprendizaje personalizado. [[qian-empirical-validation-generative-personalized-education-2026|Qian et al. (2026)]] probaron un marco de cinco capas en cursos introductorios de Python con 449 estudiantes de grado, ajustando ChatGLM3-6B con retroalimentación curada y emparejando el seguimiento del conocimiento con un grafo de conocimiento de dominio. La puntuación automatizada siguió de cerca el consenso experto, el estudiantado de la condición personalizada superó a los controles en el postest y la ablación atribuyó la mayor parte al grafo de conocimiento. Las ganancias se dieron en una lengua y un contexto introductorio de 12 semanas, y la alucinación siguió en el 4,7%.
+
 El único cálculo agrupado disponible aquí procede de un [[meta-analysis-systematic-review|metaanálisis]] de cuatro estudios controlados con 420 estudiantes, todos en educación superior de informática e ingeniería ([[govea-sotomayor-personalized-learning-meta-analysis-2026|Govea Sotomayor y García Ortiz, 2026]]). El efecto agrupado de efectos aleatorios es grande, *g* = 1,01 (IC del 95%: 0,33-1,68), y esa cifra debe leerse como una advertencia y no como un titular. Con cuatro estudios, el ajuste de Hartung-Knapp amplía el intervalo a -0,10 a 2,11 (*p* = 0,063), que incluye la ausencia de efecto.
 
 La heterogeneidad es grave: *Q*(3) = 25,20, I² = 88,8%, τ² = 0,41. El intervalo de predicción del 95%, -0,42 a 2,43, significa que una nueva implementación podría producir plausiblemente un resultado nulo o negativo. Dos de los cuatro estudios presentaban un riesgo grave de sesgo y concentraban el 53% del peso. El sesgo de publicación no pudo evaluarse, porque las pruebas habituales necesitan al menos diez estudios.
 
 La certeza GRADE se calificó como muy baja. La lectura honesta es que la estimación puntual es grande y el intervalo demasiado incierto para actuar sobre él. El resultado agrupado era el rendimiento académico en cursos de informática e ingeniería, no el aprendizaje en sentido amplio. Las afirmaciones de que la personalización con IA funciona deberían llevar ese calificativo, ya que esta es la base más delgada sobre la que se apoya la evidencia.
+
+La base no son solo cuatro estudios, y ampliarla no estrecha la estimación: una síntesis de 81 estudios sobre entornos de IA gamificados en escuelas ([[niyazova-gamified-ai-personalized-learning-meta-analysis-2026|Niyazova et al., 2026]]) se agrupó en DME 1,01 con I² = 95,8%, mientras que los estudios de alta calidad se agruparon por debajo de los de calidad moderada. Los estudios publicados desde 2024 se agruparon por encima de los anteriores (1,33 frente a 0,59).
 
 ## Micropersonalización condicionada por prompts
 

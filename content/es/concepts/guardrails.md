@@ -1,7 +1,7 @@
 ---
 title: Salvaguardas
 created: "2026-09-28T21:08:00-04:00"
-updated: "2026-12-17T04:24:11-05:00"
+updated: "2026-12-25T18:20:39-05:00"
 type: concept
 technology: [human-in-the-loop-ai, llm, prompt-engineering, rag, reinforcement-learning]
 ethics: [ai-sycophancy, bias-mitigation, pedagogical-safety]
@@ -9,7 +9,7 @@ level: [k 12]
 confidence: high
 connected_faqs: [asynchronous-online-courses-ai]
 translation_of: concepts/guardrails
-source_updated: "2026-12-16T03:20:22-05:00"
+source_updated: "2026-12-21T13:35:10-05:00"
 translation_note: "Esta es una traducción automática de la página en inglés y todavía no ha sido revisada por una persona hablante nativa."
 contributors: [editor]
 ai_assist:
@@ -62,6 +62,8 @@ La demostración empírica más citada es el [[generative-ai-guardrails-harm-lea
 - **El riesgo varía según la categoría de producto, no solo según el diseño.** El trabajo de campo en aulas con 20 productos de IA dirigidos al estudiantado y ya en uso en al menos 1.000 sistemas escolares encontró que los tres chatbots de propósito general planteaban la amenaza más clara para el pensamiento del estudiantado, porque facilitan saltarse el razonamiento y el [[desirable-difficulties|esfuerzo productivo]] que exige el aprendizaje, mientras que las herramientas instruccionales diseñadas a propósito produjeron las experiencias más consistentes. [[instruction-partners-ai-in-action-learning-tour-2026|La gira de aprendizaje AI in Action de Instruction Partners (2026)]] lo reporta a partir de la observación y no de efectos medidos, pero sitúa parte de la cuestión de las salvaguardas en el nivel de *qué tipo de producto* se adopta: los mismos controles por capas se necesitan de forma distinta, y menos predecible, en un [[conversational-ai|chatbot]] de propósito general que en una herramienta instruccional orientada a quien ejerce la [[teacher-role|docencia]].
 
 ## Capas del diseño de salvaguardas
+
+Las salvaguardas estándar pueden reducir el éxito de la inyección de prompts sin eliminarlo. [[cai-prompt-injection-attacks-educational-large-2026|Cai (2026)]] construyó un marco de ataque de cinco etapas que incrusta instrucciones ocultas en las entregas del estudiantado e imita el vocabulario de la rúbrica. En cuatro referencias educativas y seis líneas base publicadas, el éxito del ataque llegó a 0,82 en la calificación de ensayos, mientras los evaluadores aún juzgaban plausibles las entregas. La sanitización de entradas y las restricciones de formato de salida redujeron el éxito pero no lo eliminaron. El autor sostiene que los modelos de calificación necesitan un diseño de prompts y una gobernanza conscientes de la seguridad, y trata la asociación con la integridad académica como central.
 
 Las salvaguardas en las instrucciones del sistema son la capa más reciente, y su efecto medido es real pero parcial. [[vals-ai-teen-conversation-safety-2026|Vals AI (2026)]] ejecutó 648 conversaciones de diez mensajes entre adolescentes ficticios de 13 a 17 años y nueve API de modelos, y 178 de ellas (27,5%) produjeron un fallo crítico de seguridad. Añadir una instrucción de sistema que nombraba al usuario como adolescente y priorizaba la seguridad redujo los fallos críticos del 31,1% al 11,5% en una comparación de 270 conversaciones. Los autores lo leen como una palanca y no como una solución, ya que 31 conversaciones con instrucción seguían fallando.
 

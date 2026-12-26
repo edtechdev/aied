@@ -1,7 +1,7 @@
 ---
 title: Neurodiversidad
 created: "2026-09-28T20:10:38-04:00"
-updated: "2026-12-17T11:55:55-05:00"
+updated: "2026-12-25T18:20:39-05:00"
 type: concept
 ethics: [equity-in-ai-education, inclusive-learning, neurodiversity]
 connected_faqs: [ai-guidance-children-under-13, ai-disabled-neurodivergent-learners]
@@ -11,7 +11,7 @@ confidence: high
 connected_concepts: [special-education, inclusive-learning, universal-design-for-learning, equity-in-ai-education, differential-effects-across-learner-groups, student-experience, personalized-learning, learning-analytics, generative-ai, cognitive-offloading, student-modeling, executive-function]
 connected_articles: [adhd-video-segmentation-computing-education, ai-learning-tools-engineering-education-needs, angelier-ai-detection-pitfalls-inclusive-assessment-2026, assistive-tech-neurodivergent-higher-ed-review-2026, dabaghi-ai-dyslexia-education-review-2026, deep-adhd-ai-cognitive-emotional-ethical-2026, genai-minoritized-knowledges-disability, genai-reliance-executive-functioning-2026, gibson-neuro-inclusive-edtech-scoping-2026, neurodivergent-computing-students, seung-basham-cognitive-offloading-swld-2026, tactile-statistical-graphs-accessibility, tanji-genai-japanese-students-neurodevelopmental-2026, zhang-ai-students-disabilities-meta-analysis-2024, le-cunff-neurodivergent-students-genai-higher-ed-2027, jin-neurodivergent-teachers-llm-robot-2026, pieterson-inclusive-ai-neurodivergent-neurotypical-2026, syharat-supplement-not-substitute-relational-experiences-2026, zhu-metaplan-genai-metacognitive-adhd-2026]
 translation_of: concepts/neurodiversity
-source_updated: "2026-12-17T09:01:06-05:00"
+source_updated: "2026-12-22T09:10:35-05:00"
 translation_note: "Esta es una traducción automática de la página en inglés y todavía no ha sido revisada por una persona hablante nativa."
 contributors: [editor]
 ai_assist:
@@ -84,7 +84,11 @@ El lado del riesgo tiene su propia literatura. [[seung-basham-cognitive-offloadi
 
 [[genai-reliance-executive-functioning-2026|Klarin, Hoff y Daukantaitė (2026)]] definen la dependencia de forma estricta —preferir la IA generativa al propio esfuerzo o al apoyo del [[teacher-role|profesorado]], más la dificultad para iniciar el trabajo escolar sin ella— y la ponen a prueba en dos muestras comunitarias suecas de adolescentes (849 estudiantes de secundaria baja, n analítico = 735, y 898 de secundaria alta, n analítico = 839). Las dificultades de función ejecutiva atravesaban la [[technology-acceptance-model|utilidad percibida]] y el uso habitual hasta llegar a la dependencia en ambas muestras, con efectos indirectos pequeños (β = 0,10; IC del 95% [0,06, 0,14] en la muestra de secundaria baja; β = 0,08; IC del 95% [0,04, 0,12] en la de secundaria alta). La lectura práctica: el estudiantado que más necesita apoyo para iniciar es aquel para quien una herramienta cómoda se convierte más fácilmente en la ruta por defecto en lugar de una opción, y los tamaños del efecto aquí son lo bastante pequeños como para que esto sea una preocupación de diseño y no un diagnóstico.
 
+El andamiaje de GenAI construido en torno a indicaciones reflexivas puede elevar los autoinformes del estudiantado sobre planificación y monitoreo. En un despliegue de dos semanas con 22 estudiantes universitarios con TDAH, [[zhu-metaplan-genai-metacognitive-adhd-2026|Zhu et al. (2026)]] hallaron ganancias autoinformadas en conocimiento y regulación metacognitivos, y los estudiantes describieron adaptar los primeros pasos sugeridos en lugar de seguirlos.
+
 ## Advertencias de diseño
+
+El estudiantado de posgrado neurodivergente puede tratar a un mentor de IA como un complemento relacional, no como un sustituto, y la confianza depende del tema. [[syharat-supplement-not-substitute-relational-experiences-2026|Syharat y Zaghi (2026)]] entrevistaron a 17 estudiantes de una universidad pública R1 después de una única sesión de un Mentor Virtual basado en ChatGPT, mediante análisis temático reflexivo. Las personas participantes valoraron la calidez y el apoyo a la autorregulación que no plantearían a un asesor, pero algunas encontraron la herramienta mecánica, verbosa e incapaz de aportar experiencia vivida; la mentalidad previa moldeó la franqueza. El estudio es de una sesión, una configuración y una muestra pequeña, así que la durabilidad y el daño quedan sin probar.
 
 - **La calidez humana y la personalización forman parte del encargo de diseño.** En un estudio cualitativo con 18 estudiantes de grado que usaban una herramienta de retroalimentación de presentaciones con IA, el estudiantado neurodivergente pidió con más frecuencia calidez humana y opciones visuales personalizables, mientras que ambos grupos querían que el sistema explicara lo que detectaba ([[pieterson-inclusive-ai-neurodivergent-neurotypical-2026|Pieterson et al., 2026]]). El estudio es pequeño y basado en autoidentificación, así que tómese como una señal de diseño y no como una estimación poblacional.
 - **El apoyo condicionado por diagnóstico excluye a quienes no nombra.** La crítica de la [[meta-analysis-systematic-review|revisión de alcance]] se aplica directamente a cómo se despliegan las funciones de IA: si una función se desbloquea con una carta de adaptación, quienes tienen diferencias funcionales pero ningún diagnóstico nunca la ven.

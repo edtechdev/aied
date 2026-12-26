@@ -1,7 +1,7 @@
 ---
 title: Comunidad de indagación
 created: "2026-09-28T21:02:41-04:00"
-updated: "2026-12-17T04:24:11-05:00"
+updated: "2026-12-25T18:20:39-05:00"
 type: concept
 foundations: [critical-thinking]
 pedagogy: [online-teaching-and-learning, pedagogy]
@@ -12,7 +12,7 @@ connected_faqs: [asynchronous-online-courses-ai]
 connected_concepts: [online-teaching-and-learning, generative-ai, constructivist, pedagogy, critical-thinking, assessment, human-ai-collaboration, student-engagement, llm, ai-literacy, authentic-assessment, trust-calibration]
 connected_articles: [doo-genai-community-of-inquiry-scoping-review-2026, genai-social-annotation-epistemic-network-analysis-2026, reconceptualizing-community-inquiry-generative-ai, ai-communities-of-inquiry-2026, ai-online-education-engagement-satisfaction-2026, reflective-triangle-model-teacher-ai-2026, llm-facilitation-timing-online-discussions, oncu-exploring-potential-generative-academic-support-2026, dong-unpacking-impact-mechanism-generative-learning-2026, stenbom-augmenting-inquiry-preserving-core-stenbom-2026]
 translation_of: concepts/community-of-inquiry
-source_updated: "2026-12-15T07:57:47-05:00"
+source_updated: "2026-12-21T17:05:07-05:00"
 translation_note: "Esta es una traducción automática de la página en inglés y todavía no ha sido revisada por una persona hablante nativa."
 contributors: [editor]
 ai_assist:
@@ -60,7 +60,13 @@ La CoI se originó en la [[online-teaching-and-learning|enseñanza y el aprendiz
 
 ## La CoI bajo la presión de la IA generativa
 
+La comunidad de indagación puede absorber la IA generativa sin añadir una cuarta presencia. [[stenbom-augmenting-inquiry-preserving-core-stenbom-2026|Stenbom et al. (2026)]] recogen un diálogo estructurado con Garrison y Bozkurt sobre si la IA generativa cambia la presencia docente, social y cognitiva. Sostienen que la IA se sitúa dentro del marco, expresando cada presencia de forma parcial o simulada, y rechazan una nueva presencia sintética. La emoción sigue integrada, y la colaboración humano-IA conlleva obligaciones de transparencia e intencionalidad. Su advertencia es que la salida fluida invita a quien aprende a tratar las respuestas como definitivas, aplanando la indagación hasta convertirla en asimilación de información. La pieza es un diálogo académico, no una prueba empírica.
+
 La IA generativa desestabiliza el supuesto de que los indicadores de presencia pueden atribuirse principalmente a quienes aprenden y a quienes [[teacher-role|enseñan]] (véase [[reconceptualizing-community-inquiry-generative-ai|Ba, Gašević, Lim y Anderson]]). Puede:
+
+La IA generativa también puede examinarse como presencia docente en cursos a distancia. [[oncu-exploring-potential-generative-academic-support-2026|Öncü et al. (2026)]] entrevistaron a personas voluntarias y analizaron transcripciones de diálogo de un curso en línea de Edición Web en una gran universidad abierta de Türkiye, comparando el uso libre con tareas semanales estructuradas. Quienes aprendían experimentaron la aplicación ChatGPT-4o, anclada en el libro de texto del curso, como reducción de la distancia transaccional y apoyo a la autorregulación y la autoevaluación. Las tareas estructuradas hicieron la interacción más propositiva, pero informaron de inexactitudes ocasionales, barreras técnicas y el deseo de integración con la plataforma; los autores presentan los hallazgos de un solo curso como preliminares.
+
+Las presencias de la comunidad de indagación pueden explicar por qué la analítica del aprendizaje con IA generativa funciona de forma desigual. [[dong-unpacking-impact-mechanism-generative-learning-2026|Dong et al. (2026)]] encuestaron a 400 estudiantes de grado de nueve universidades chinas en dos olas y entrevistaron a doce estudiantes, combinando PLS-SEM con análisis comparativo cualitativo de conjuntos difusos. La analítica del aprendizaje basada en IA generativa predijo directamente la implicación del estudiantado, y las presencias docente, cognitiva y social portaron cada una parte del efecto; la alfabetización digital de quienes aprenden moderó cuánto usaban la retroalimentación. Los datos de autoinforme y transversales limitan las afirmaciones causales.
 
 - **Inflar la presencia cognitiva** — las explicaciones fluidas generadas por máquinas aceleran la construcción de sentido, pero corren el riesgo de un cierre prematuro cuando la coherencia se confunde con el respaldo.
 - **Imitar la presencia social** — los enunciados producidos por máquinas pueden parecerse a la empatía y la capacidad de respuesta con una alta credibilidad lingüística, lo que complica la rendición de cuentas relacional.

@@ -1,7 +1,7 @@
 ---
 title: Pedagogía culturalmente relevante
 created: "2026-09-28T18:18:41-04:00"
-updated: "2026-12-19T12:36:06-05:00"
+updated: "2026-12-25T18:20:39-05:00"
 type: concept
 foundations: [ai-literacy, curriculum-design]
 technology: [generative-ai, intelligent-tutoring, llm]
@@ -10,7 +10,7 @@ audience: [learners]
 level: [k 12, higher ed]
 confidence: high
 translation_of: concepts/culturally-relevant-pedagogy
-source_updated: "2026-12-17T20:22:47-05:00"
+source_updated: "2026-12-24T06:15:00-05:00"
 translation_note: "Esta es una traducción automática de la página en inglés y todavía no ha sido revisada por una persona hablante nativa."
 contributors: [editor]
 ai_assist:
@@ -66,7 +66,11 @@ Más allá de la generación de clases, la PCR conecta con una crítica más pro
 - **Colonialidad epistémica:** Tali-Otmani (2026) sostiene que los sistemas de IA generativa no son epistémicamente neutros: unos datos de entrenamiento predominantemente occidentales **marginan activamente los conocimientos minorizados**, lo que produce una «doble marginación» para el [[special-education|estudiantado con discapacidad]], cuyas epistemologías están a la vez infrarrepresentadas en los datos de entrenamiento y excluidas del diseño. Esto extiende la conversación sobre [[equity-in-ai-education|equidad]] del *acceso* a *qué conocimiento se valida*.
 - **Redistribuir la autoridad epistémica:** [[ojeda-ramirez-community-based-ai-learning|Ojeda-Ramirez, Gyles y Peppler (2026)]] proponen el **aprendizaje con IA basado en la comunidad**, un marco que reposiciona las epistemologías vividas y comunitarias de quien aprende como estándar evaluativo frente a las salidas de la IA. Sus tres compromisos —el **[[llm-training-and-fine-tuning|ajuste fino]] epistémico**, la **redistribución de la autoridad** y el discernimiento [[situated-learning|situado]]— calibran la [[trust|confianza]] frente a las historias locales y la pericia de la comunidad, y tratan el rechazo y el no uso estratégico como respuestas válidas de la PCR ante la IA.
 
+- **La autoridad cultural indígena no puede asignarse a una persona de chatbot.** En un juego de rol piloto, un chatbot de Blackboard se llamó a sí mismo «Aunty Nira Thompson», una asesora cultural, sin autoría ni consulta indígena; no nombró ninguna Nación ni titular de conocimiento y envió al estudiantado a consultar a Ancianos a los que nunca había contactado ([[andersen-indigenous-personas-genai-2026|Andersen et al., 2026]]).
+
 ## Datos y evaluación culturalmente fundamentados
+
+Un modelo de indagación etnorreligiosa para futuros docentes de física de Indonesia integró valores de Minangkabau e IA generativa en cinco fases de indagación, superó los umbrales de validez de expertos y elevó la inteligencia espiritual y las competencias de Sociedad 5.0 en tres cohortes. [[natasya-development-iftar-learning-integrated-ethno-2026|Natasya et al. (2026)]] utilizaron un enfoque de investigación de diseño con validez de contenido experta, fidelidad calificada por observadores y ganancias pretest-postest de un solo grupo. La validez de contenido y la implementación fueron sólidas, con una V de Aiken de 0,825 a 0,906 y una fidelidad cercana al 90 por ciento. No hubo grupo control y los resultados se midieron de inmediato.
 
 Un conjunto de trabajos aborda las brechas de *contenido* y de *evaluación* que hay detrás de la PCR.
 
@@ -75,6 +79,8 @@ Un conjunto de trabajos aborda las brechas de *contenido* y de *evaluación* que
 - **La cultura por encima de la política:** una encuesta transcultural con estudiantes canadienses y surcoreanos de [[cs-education|informática]] encontró que **la cultura, y no el texto de las políticas, determinaba las percepciones sobre la ética del uso de la IA**: comportamientos idénticos se juzgaban de forma distinta entre cohortes, lo que refuerza la necesidad de una comunicación culturalmente consciente en lugar de reglas abstractas.
 - **La navegación cultural es donde el apoyo de la IA es más débil.** El estudiantado internacional valoró la IA conversacional como más útil para la gramática, la estructura y el resumen (media 4,27) y menos para la navegación cultural (media 3,49) ([[international-students-conversational-ai-adaptation|Nourian et al. (2026)]]).
 - **La adaptación cultural como decisiones de diseño:** [[culturally-aware-student-stress-chatbot-2026|Bashir y Afzal (2026)]] operacionalizan la relevancia cultural en un sistema de apoyo con IA al [[well-being|bienestar]] ([[culturally-aware-student-stress-chatbot-2026|Sukoon]]) mediante tres movimientos: una evaluación bilingüe de 20 preguntas con etiquetas paralelas en inglés y urdu; un prompt de sistema que indica al modelo que responda de forma coherente con las normas sociales y culturales pakistaníes y que use expresiones en urdu y roman urdu cuando proceda; y una sensibilidad explícita a los factores de estrés localmente relevantes (expectativas familiares, presión económica, relaciones jerárquicas entre docente y estudiantado). Su justificación es tanto empírica como ética —la [[explainable-ai|importancia de las características]] situó la relación docente-estudiantado en segundo lugar entre los predictores de estrés—, pero admiten que la adaptación vive en el prompt y no en la canalización de PLN, y que la idoneidad cultural se evaluó solo mediante pruebas informales, no con el estudiantado al que se dirige el sistema.
+
+- El diseño culturalmente receptivo puede partir de las limitaciones del dispositivo que tiene delante quien aprende. [[williams-exploring-potential-low-barrier-tools-2026|Williams et al. (2026)]] evaluaron TechTahi, un entorno en navegador sin sintaxis donde estudiantes maoríes y del Pacífico describen una aplicación en lenguaje natural y previsualizan el código devuelto. Cinco estudiantes autoseleccionados consideraron accesible el flujo de copiar-pegar-previsualizar y pidieron apoyo lingüístico, imágenes locales y ejemplos orientados a la comunidad; la encuesta de primer uso es una señal de aceptabilidad, no evidencia de aprendizaje.
 
 ## Orientaciones prácticas
 
@@ -85,6 +91,8 @@ A partir de la investigación, el profesorado y los diseñadores pueden aplicar 
 - **Centrar el conocimiento de la comunidad como estándar evaluativo.** Siguiendo el aprendizaje con IA basado en la comunidad, haz que el estudiantado juzgue las salidas de la IA con criterios de relevancia, daño y utilidad fundamentados localmente, y respeta los contextos en los que rechazar o no usar la IA es la decisión correcta.
 - **Adoptar y evaluar conjuntos de datos culturalmente fundamentados.** IKS-Instruct y NSMQ Riddles ilustran que los datos [[discipline-specific-aied|específicos de dominio]] y no occidentales mejoran de forma significativa tanto la relevancia como una evaluación honesta.
 - **Haga que la IA entreviste al docente antes de redactar.** [[zhai-science-literacy-generative-ai-coherence-2026|Zhai et al. (2026)]] describen un planificador de clases culturalmente receptivo cuya arquitectura de prompts interactiva y semiautomatizada pregunta primero por el contexto y la cultura, y después redacta a partir de las propias respuestas del docente en lugar de producir un plan genérico.
+
+- Antes de que una rúbrica o actividad viaje a otro contexto, pregunte a la IA generativa qué supuestos incorporan sus criterios y qué preguntas hacer al profesorado y al estudiantado local, tratando cada sugerencia como una hipótesis y no como un veredicto ([[hsu-genai-international-critical-peer-2026|Hsu y Ching, 2026]]). Verifique la lista frente al conocimiento de los socios y la práctica local antes de revisar los criterios.
 
 ## Implicaciones para la práctica
 

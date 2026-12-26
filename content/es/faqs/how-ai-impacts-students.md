@@ -1,7 +1,7 @@
 ---
 title: "¿Cómo está impactando la IA al estudiantado?"
 created: "2026-09-22T18:57:28-04:00"
-updated: "2026-11-29T11:25:59-05:00"
+updated: "2026-12-25T18:20:39-05:00"
 type: faq
 connected_faqs: [does-ai-help-students-learn, study-with-ai, ai-anxiety-wellbeing, ai-guidance-children-under-13]
 weight: 82
@@ -9,7 +9,7 @@ foundations: [ai-literacy, cognitive-offloading, learner-identity]
 pedagogy: [well-being]
 ethics: [equity-in-ai-education]
 audience: [learners]
-source_updated: "2026-11-29T13:05:00-05:00"
+source_updated: "2026-12-22T08:30:00-05:00"
 translation_of: faqs/how-ai-impacts-students
 translation_note: "Esta es una traducción automática de la página en inglés y todavía no ha sido revisada por una persona hablante nativa."
 contributors: [editor]
@@ -73,6 +73,8 @@ Si la hoja en blanco sale parecida, aprendió el material y la herramienta le ay
 ## Sea sincero sobre lo que hizo
 
 La IA habilita nuevas formas de [[academic-integrity|deshonestidad académica]], y las normas de su curso probablemente son menos claras que las que conoció al crecer. Averigüe por escrito qué permite su docente, antes de la fecha de entrega, y después describa lo que hizo en lenguaje llano.
+
+Un sondeo de 535 estudiantes universitarios japoneses que usaron IA generativa para el aprendizaje de lenguas extranjeras halló que el 36,3 % había entregado alguna vez la salida de la IA sin editar como respuesta de una tarea. La mayor confianza en la salida de la IA, la comparación más frecuente entre herramientas y la ansiedad cuando la IA no estaba disponible predijeron cada una mayores probabilidades de entrega literal; el volumen de uso no. Comparar herramientas parecía escrutinio, pero se asoció con el comportamiento opuesto ([[kimura-verbatim-ai-output-submission-2026|Kimura e Ishikawa (2026)]]).
 
 [[shame-guilt-ai-regulation-computing-education|La vergüenza y la culpa]] en torno al uso de IA empujan a los estudiantes a esconderse, y esconderse le cuesta la única cosa que resuelve una preocupación, que es un relato exacto de su proceso. El acceso también es desigual, y ese es un problema de [[equity-in-ai-education|equidad]] que usted no creó, aunque puede acabar recayendo en usted. Si su acceso es más limitado, la estrategia que aquí se describe importa más, porque nada de ella depende de qué suscripción tenga.
 

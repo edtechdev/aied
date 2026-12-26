@@ -13,7 +13,7 @@ methods: [ai-ed-evaluation]
 connected_concepts: [rct, meta-analysis-systematic-review, formative-assessment, summative-assessment, cognitive-offloading, math-education, human-in-the-loop-ai, affective-tutoring, theory-development-aied, self-report-measures, research-methods-aied, social-emotional-learning, student-support-and-success, achievement-goal-theory]
 connected_articles: [absent-cognitive-baseline-2026, ai-assisted-collaborative-learning-model-dbr, ai-changing-teaching-workflows, ai-education-effects-second-order-meta-analysis-2026, ai-enhanced-pbl-chatgpt-scaffolding-2026, ai-feedback-critical-thinking-writing-2026, ai-literacy-assessment-misalignment, ai-supported-instruction-stem-meta-analysis-2026, bartos-ai-learning-meta-meta-analysis-2026, burneo-can-edtech-close-learning-gaps-2026, ccct-cooperative-learning-technique, chatgpt-hints-human-tutor-learning-gains-2024, chen-genai-programming-understanding-2026, computational-thinking-aica-2026, contractor-learning-impact-generative-ai-2026, epistemological-audit-genai-meta-analyses-2026, gardella-copilot-fast-forgettable-2026, genai-can-harm-teaching-rct-2026, genai-educational-outcomes-meta-analysis, genai-meta-analysis-programming-learning, genai-performance-vs-learning, generative-ai-guardrails-harm-learning, generative-ai-reduced-study-time-math, gpt4-feedback-student-activation-2026, jost-llm-programming-education-learning-outcomes, kestin-ai-tutoring-outperforms-active-learning-rct-2025, learner-ai-interaction-patterns-oop, liu-ai-literacy-interventions-meta-analysis-2026, making-ai-tutoring-productive-mastery-math-2026, mujib-ai-ibl-creative-math-2026, oecd-digital-education-outlook-2026, one-click-away-khanmigo-two-year-school-experiment-2026, oneill-presumed-effective-meta-analysis-2026, oppenheimer-llms-collaborative-learning-partners-2026, pedagogy-ai-mistakes, rachatasumrit-example-problem-ratio-2026, robot-assisted-language-learning-meta-analysis-2026, rodrigues-aied-unplugged-numeracy-2026, scaffolding-srl-feedback-genai-human-peers, smith-online-pretests-generative-ai-physics-2026, stanford-evidence-base-ai-k12-2026, stromberg-generative-ai-learning-penalty-secondary-2026, studentbench-ai-human-tutoring-gre-2026, virtual-tutoring-computer-assisted-learning-takeup-2026, weidlich-chatgpt-effect-search-cause-2025, young-people-learning-generative-ai-rapid-review-2026, zhao-genai-higher-order-thinking-meta-2026, ma-ai-cal-rct-rural-china-2026, chatgpt-writing-feedback-english-majors-2027, ticha-llm-use-during-exam-preparation-2026]
 created: "2026-09-25T04:31:08-04:00"
-updated: "2026-12-25T18:15:02-05:00"
+updated: "2026-12-25T18:20:39-05:00"
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1214
     role: translation
@@ -44,7 +44,7 @@ ai_assist:
     date: "2026-12-12"
     agent: hermes-agent
 translation_of: concepts/learning-gains
-source_updated: "2026-12-15T07:57:47-05:00"
+source_updated: "2026-12-21T01:39:46-05:00"
 translation_note: "Esta es una traducción automática de la página en inglés y todavía no ha sido revisada por una persona hablante nativa."
 contributors: [editor]
 ---
@@ -65,7 +65,7 @@ contributors: [editor]
 
 Las mejoras en el aprendizaje son la prueba última de cualquier tecnología educativa. En la investigación, aparecen como variables dependientes en [[rct|ensayos controlados aleatorizados]], comparaciones de antes y después en estudios cuasiexperimentales, y análisis correlacionales que vinculan el uso de herramientas de IA con los resultados académicos.
 
-**Terminología.** El sentido de *resultado* del logro —logro del estudiante, logro académico, logro de aprendizaje, logro previo, brechas de logro— se trata aquí como sinónimo de mejoras en el aprendizaje, y esas expresiones nombran el mismo resultado medido. El sentido de *vivencia* («una sensación de logro») es una experiencia motivacional más que un resultado medido; véanse [[motivation|motivación]] y [[self-efficacy|autoeficacia]]. La teoría de las metas de logro («metas de logro», orientaciones a metas) es asimismo un constructo motivacional y enlaza con [[motivation|motivación]].
+**¿Qué significa logro?** Las puntuaciones, las brechas de logro y los cambios en el rendimiento describen resultados. Una sensación de logro concierne a la [[motivation|motivación]] y a la [[self-efficacy|autoeficacia]]. La [[achievement-goal-theory|teoría de las metas de logro]] pregunta qué cuenta quien aprende como éxito, como mejorar un intento anterior o superar a sus pares.
 
 Hallazgos clave de la investigación:
 
@@ -150,6 +150,8 @@ Las cifras de mejoras de aprendizaje que dominan la síntesis de eficacia —esp
 - **La primera ola de síntesis sobre ChatGPT midió rendimiento, no aprendizaje.** [[epistemological-audit-genai-meta-analyses-2026|Fütterer et al. (2026)]] reconstruyeron la base de evidencia de los cinco metaanálisis que agruparon los efectos educativos de ChatGPT: entre 69 estudios primarios clasificables, el 79,7 % midió exclusivamente rendimiento y solo el 11,6 % midió aprendizaje. Su estimación agrupada reproducida (g = 0,83, IC del 95 % [0,68, 0,97], I² = 94,06 %) describe por tanto el rendimiento en pruebas, y su intervalo de predicción [−0,75, 2,41] cruza el cero.
 
 **Conclusión sobre las cifras de mejoras anteriores:** tratar los tamaños del efecto agrupados grandes de la IA como cotas superiores, no como estimaciones puntuales. Preferir la evidencia de mejoras de aprendizaje proveniente de [[rct|ECA]] y estudios de campo bien diseñados con medidas de resultado estandarizadas y sin asistencia (el ECA de guardarraíles, los experimentos de Khanmigo y NUMI, y el metaanálisis de EdTech del Banco Mundial citados arriba), y leer las mejoras metaanalíticas como provisionales y probablemente sobreestimadas hasta que mejore la calidad de la síntesis. El problema también sobrevive a la corrección: de los artículos publicados después de que se retirara uno de los metaanálisis auditados, el 60 % todavía lo citaba como respaldo autorizado de grandes mejoras de aprendizaje con ChatGPT y ninguno reconocía la retractación, por lo que una estimación retirada sigue propagándose. Es por eso que la página [[limitations-in-aied-research|Limitaciones en la investigación en AIEd]] documenta ahora en detalle la crisis de la evidencia metaanalítica.
+
+[[ticha-llm-use-during-exam-preparation-2026|Tichá y Přibyl (2026)]] añaden un problema de atrición a esa advertencia de medición. En dos exámenes parciales universitarios de matemáticas, el estudiantado que declaró usar un LLM obtuvo puntuaciones más altas, pero quienes siguieron para hacer la segunda prueba ya habían puntuado mucho más alto en la primera y declaraban un uso de LLM más alto que quienes abandonaron. La asociación de medidas repetidas es compatible con selección y no con un beneficio de aprendizaje, y el patrón de abandono es invisible en los estudios que analizan solo a estudiantes con datos completos.
 
 ## Medir lo que importa
 

@@ -1,7 +1,7 @@
 ---
 title: Investigación cualitativa
 created: "2026-09-28T21:14:31-04:00"
-updated: "2026-12-17T04:24:11-05:00"
+updated: "2026-12-25T18:20:39-05:00"
 type: concept
 research_method: [interviews, case study]
 confidence: high
@@ -9,7 +9,7 @@ methods: [qualitative-research, research-methods-aied]
 connected_concepts: [research-methods-aied, mixed-methods-research, quantitative-research, theory-development-aied, ai-assisted-educational-research, educational-measurement, educational-nlp, ai-ed-evaluation, equity-in-ai-education, trust, agency, cognitive-offloading, self-report-measures]
 connected_articles: [chain-behind-claim-warrantability-2026, liu-tool-tutor-crutch-programming-2026, trio-ethnography-llm-programming-education, absent-cognitive-baseline-2026, t2i-competence-paradox-2026, fouad-bentley-trust-utility-gap-physics-2026, genai-teacher-feedback-comparison, hazra-safetutors-pedagogical-safety-2026, zha-ai-literacy-biology-case-study, becker-chatgpt-typology-physics-2026, scaffolding-critical-engagement-genai-minority-students, human-vs-llm-ordered-coding, agreement-not-quality-llm-coding-verification, same-ai-different-pathways, drummond-genai-business-schools-framework-2026, favero-critical-ai-tutors-empower-enslave-2025, genai-runaway-object-math-higher-ed, khlaif-assistive-genai-visually-impaired-2026, wu-efl-emotional-dynamics-genai-writing-2026, braune-game-changer-qualitative-artificial-intelligence-2026]
 translation_of: concepts/qualitative-research
-source_updated: "2026-12-15T17:05:00-05:00"
+source_updated: "2026-12-21T16:31:16-05:00"
 translation_note: "Esta es una traducción automática de la página en inglés y todavía no ha sido revisada por una persona hablante nativa."
 contributors: [editor]
 ai_assist:
@@ -99,6 +99,8 @@ Dyer y colegas realizaron 12 talleres participativos especulativos, más cuatro 
 - **Codificación comparable entre documentos.** [[genai-governance-australian-higher-ed-2026|Poudyal (2026)]] aplica 15 viñetas fijas a las políticas públicas de 20 universidades para obtener 300 clasificaciones comparables, e informa de que un segundo codificador independiente coincidió solo en el 57,3% de ellas (κ = 0,395), lo que hace visible la fragilidad del esquema de codificación en lugar de dejar el acuerdo sin declarar.
 
 ## La IA y el análisis cualitativo
+
+La IA generativa puede asumir parte del análisis de contenido cualitativo sin desplomar la fiabilidad. [[braune-game-changer-qualitative-artificial-intelligence-2026|Braune et al. (2026)]] probaron ChatGPT-4o y ChatGPT-o1-preview en cuatro preguntas abiertas sobre microplásticos de estudiantes de grado de dos universidades alemanas, comparando categorías y códigos construidos por el modelo con dos expertos humanos. Las categorías generadas por el modelo coincidieron en gran medida con el sistema humano, y las ejecuciones independientes coincidieron hasta con kappa 0,96, por encima de la coincidencia humana. Los autores lo presentan como una vía hacia un análisis más rápido de grandes conjuntos de respuestas abiertas. Dos codificadores humanos y un tema acotan la afirmación, y la validez de las categorías sigue descansando en el juicio de expertos.
 
 Un desarrollo reciente distintivo es el uso de [[llm|LLM]] para asistir la codificación cualitativa. La evidencia es cautelosa: [[human-vs-llm-ordered-coding|Misiejuk et al. (2026)]] muestra que la codificación del LLM y la humana divergen, con errores que se propagan en cascada por el análisis temporal; [[agreement-not-quality-llm-coding-verification|La coincidencia no es calidad]] muestra que la *coincidencia* entre la codificación humana y la del LLM no es lo mismo que la *calidad* de la codificación cuando el consenso humano no es la verdad de referencia. La codificación asistida por LLM puede escalar y acelerar el análisis cualitativo, pero sus resultados exigen verificación frente al [[human-in-the-loop-ai|juicio humano]]: una intersección importante entre la investigación cualitativa, el [[educational-nlp|procesamiento de lenguaje natural educativo]] y la [[ai-ed-evaluation|evaluación de la IA en la educación]].
 

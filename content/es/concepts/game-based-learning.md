@@ -1,13 +1,13 @@
 ---
 title: Aprendizaje basado en juegos
 created: "2026-09-28T18:19:10-04:00"
-updated: "2026-12-19T12:36:06-05:00"
+updated: "2026-12-25T18:20:39-05:00"
 type: concept
 pedagogy: [active-learning, game-based-learning, motivation, student-engagement]
 technology: [educational-robotics]
 confidence: high
 translation_of: concepts/game-based-learning
-source_updated: "2026-12-18T06:33:13-05:00"
+source_updated: "2026-12-21T23:03:07-05:00"
 translation_note: "Esta es una traducción automática de la página en inglés y todavía no ha sido revisada por una persona hablante nativa."
 contributors: [editor]
 ai_assist:
@@ -48,6 +48,8 @@ El GBL se fundamenta en las teorías de la [[motivation|motivación]], la [[stud
 
 ## Cómo aparece el GBL en la investigación
 
+Un juego puede verificar gramática y significado analizando la entrada del jugador con Universal Dependencies y aplicando un banco de reglas específico del idioma, manteniendo la evaluación determinista y separada de la generación. [[mcgiff-udgames-verifying-grammar-user-llm-2026|McGiff et al. (2026)]] presentan UDGames v1 y su juego UDTelephone, con paquetes de reglas para irlandés e inglés, un modelo juez para comprobaciones semánticas y una pequeña revisión de expertos. En pares mínimos irlandeses reservados, el banco de reglas alcanzó mayor precisión que Gramadóir y una línea base de Llama ejecutada localmente. Un docente jugó una hora tras la revisión; ningún estudiante jugó al juego.
+
 - **Educación en robótica:** [[game-based-gamified-robotics-education-review-2026|una revisión sistemática comparativa]] del aprendizaje basado en juegos y la gamificación en la educación en robótica encontró que el GBL era más frecuente en entornos informales, mientras que la gamificación dominaba las aulas formales y favorecía el [[project-based-learning|aprendizaje basado en proyectos]].
 - **Juegos mediados por robots:** [[remind-robot-mediated-roleplay-antibullying-2026|REMind]] es un juego de rol mediado por un robot para la intervención contra el acoso escolar, y [[motibo-digital-storytelling-robots-motivation-2026|MotiBo]] usa la [[storytelling-in-education|narrativa digital]] interactiva para impulsar la motivación.
 - **[[conversational-ai|Agentes conversacionales]] de IA en juegos de simulación:** Wenzel, Geiger y Liening (2026) derivan el marco CAIS-GBL —cuatro principios de diseño y quince características de diseño para agentes conversacionales de IA en el aprendizaje digital basado en juegos— a partir de metarrequisitos guiados por la teoría que abarcan la implicación cognitiva, motivacional, [[affective-computing|afectiva]] y [[sociocultural-learning|sociocultural]], con una postura de [[equity-in-ai-education|equidad]] por diseño. Su agente instanciado (Lara) en un juego de simulación empresarial tuvo una acogida positiva por su apoyo cognitivo, su [[community-of-inquiry|presencia social]] y su apoyo al [[self-regulated-learning|aprendizaje autorregulado]], y aborda la brecha habitual de retroalimentación [[formative-assessment|formativa]] limitada y [[reflection|reflexión]] estructurada en los juegos de simulación.
@@ -55,6 +57,7 @@ El GBL se fundamenta en las teorías de la [[motivation|motivación]], la [[stud
 - **Eficacia del AI-GBL:** un [[meta-analysis-systematic-review|metaanálisis]] que abarca 55 estudios sobre aprendizaje basado en juegos apoyado por IA informa de ganancias en conocimiento, motivación intrínseca e implicación afectiva, aunque solo 4 estudios (7%) superaron su listón de alta calidad y solo 4 (7%) eran [[rct|ECA]] ([[ai-game-based-learning-systematic-review-2026|Kaşarcı y Yurt, 2026]]). La eficacia dependía de alinear el mecanismo de IA con una [[learning-theories|teoría del aprendizaje]] declarada.
 
 - **Los modelos aprendidos rara vez cierran el bucle, y el ensayo limpio fue nulo.** Una revisión PRISMA de 49 estudios sobre aprendizaje automático en juegos encontró que la mayoría de los modelos solo predicen el juego —cinco de 31 se validaron a nivel de quien aprende, dos usaron una política aprendida— y su ensayo aleatorizado más grande elevó el progreso en el juego (5,60 frente a 4,49 niveles) sin elevar las [[learning-gains|ganancias de aprendizaje]] (6,60 frente a 6,87 puntos, p = 0,67) ([[flor-unda-machine-learning-serious-games-review-2026|Flor-Unda et al., 2026]]).
+- **Los juegos de museo pueden combinar realidad aumentada y un personaje de IA generativa.** [[yan-design-application-enhanced-serious-game-2026|Yan et al. (2026)]] evaluaron DyeVerse, un juego serio sobre el azulejo azul de Nantong, con 60 estudiantes de grado en el China Blue Calico Museum, comparando una versión completa con IA y RA frente a una básica. La versión completa emparejaba reconocimiento de patrones y navegación con RA con un personaje LLM que respondía preguntas de visitantes. Las ganancias de aprendizaje post-test fueron sustancialmente mayores, y los jugadores calificaron mejor la interactividad, la diversión y la usabilidad, mientras que la inmersión y la implicación emocional solo se movieron ligeramente. Un grupo de control con varianza cero y descripciones de condiciones inconsistentes debilitan la estimación del efecto.
 
 - **[[generative-ai|La IA generativa]] como autora del juego y no como jugadora:** [[xie-genai-mystery-game-legal-education-2026|Xie et al. (2026)]] hicieron que un modelo redactara siete personajes y material narrativo para un juego de rol de misterio sin conexión, y el juego superó después a la clase del mismo [[teacher-role|docente]] en un ensayo aleatorizado de 42 por brazo (η² parcial = 0,566). El estudiantado nunca usó la IA, así que el efecto pertenece al formato.
 
@@ -68,7 +71,11 @@ El GBL se fundamenta en las teorías de la [[motivation|motivación]], la [[stud
 
 Una ronda de adivinanzas puede enseñar lo que escribir un prompt por sí solo no enseña. [[kumar-picprompt-game-prompt-engineering-k12-2026|Kumar, Lim, Sotelo y Driscoll (2026)]] crearon PicPrompt, en el que una persona escribe un prompt que un modelo de texto a imagen convierte en imagen y el resto de la mesa adivina el prompt original antes de votar por el intento más cercano, y lo aplicaron con 22 estudiantes de 2.º a 9.º grado en un espacio de aprendizaje informal. Escribir un prompt y ver la imagen enseña causa y efecto, pero adivinar el prompt de otra persona a partir de la imagen es donde la lectura de quien mira resulta no ser la intención de quien lo escribió, y eso es lo que hace que la elección de palabras y la especificidad importen. El conocimiento autoevaluado sobre escritura de prompts pasó de 2,23 a 2,73 en una escala de cuatro puntos (p = 0,118, d = 0,35), y la proporción de quienes nunca habían escrito un prompt cayó de 8 de 22 a 1.
 
+- **La capa de juego rara vez está aislada.** Una revisión estructurada de la práctica oral gamificada y mediada por tecnología encontró que solo siete de 42 estudios primarios usaron elementos de juego explícitos o juegos completos, y 32 probaron herramientas de IA, RV o reconocimiento de voz sin elementos de juego. Ninguno de los estudios de IA o RV separó la mecánica de juego del resto del tratamiento ([[du-conversational-ai-spoken-english-2026|Du et al. (2026)]]).
+
 ## Gamificación
+
+Añadir elementos de juego a la evaluación de movimiento con IA puede mejorar tanto las habilidades como la implicación en educación física. [[huang-gamified-movement-assessment-feedback-university-2026|Huang et al. (2026)]] compararon 80 estudiantes de dos clases intactas de yoga en una universidad taiwanesa; una clase usó un sistema gamificado de estimación de posturas con niveles, puntos, tablas de clasificación e insignias, la otra la misma evaluación sin juegos. La clase gamificada obtuvo puntuaciones más altas en un post-test de habilidades de movimiento evaluado por jueces, mostró mayor implicación medida y tomó pruebas y revisó resultados con más frecuencia. La muestra es pequeña y asignada por clase, y ninguna medida de motivación probó el mecanismo ARCS.
 
 **La gamificación** es la aplicación de elementos de diseño de juegos (puntos, insignias, niveles, tablas de clasificación, desafíos, barras de progreso) a contextos que no son juegos para motivar e implicar a las personas usuarias. A diferencia del aprendizaje basado en juegos —donde el aprendizaje ocurre *a través de* un juego—, la gamificación superpone mecánicas de juego a una actividad de aprendizaje existente sin convertirla en un juego completo. Se usa en educación para impulsar la motivación, la [[student-engagement|implicación del estudiantado]] y la persistencia, y se aplica ampliamente en entornos de aula formales.
 

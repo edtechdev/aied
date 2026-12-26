@@ -1,7 +1,7 @@
 ---
 title: Función ejecutiva
 created: "2026-11-12T22:30:00-05:00"
-updated: "2026-12-17T04:24:11-05:00"
+updated: "2026-12-25T18:20:39-05:00"
 type: concept
 research_method: [literature review]
 confidence: high
@@ -27,7 +27,7 @@ connected_notebooks:
     url: https://notebooklm.link.google/Q0iPRc8FGXFu
 connected_videos: [why-students-use-ai]
 translation_of: concepts/executive-function
-source_updated: "2026-12-15T17:05:00-05:00"
+source_updated: "2026-12-21T03:14:57-05:00"
 translation_note: "Esta es una traducción automática de la página en inglés y todavía no ha sido revisada por una persona hablante nativa."
 ---
 
@@ -69,6 +69,8 @@ La compensación parece un éxito en todas las medidas que incluyen la herramien
 [[pergantis-chatbots-executive-functions-systematic-review-2025|Pergantis, Bamicha, Skianis y Drigas]] revisaron intervenciones con chatbots dirigidas a las funciones ejecutivas y a las dificultades relacionadas. Su búsqueda examinó 115 registros en Scopus, Web of Science, PubMed y fuentes complementarias, cubrió de 2021 a 2024 y retuvo 10 estudios con 1.606 participantes de entre 6 y más de 75 años.
 
 La descripción que hace la revisión de su propia evidencia es la parte que conviene llevarse. Los diseños iban de ensayos aleatorizados a estudios de caso único. La muestra más grande era de 744 adolescentes y la más pequeña, de tres estudiantes de 11 a 13 años. No se aplicó ningún instrumento formal de riesgo de sesgo, y solo dos de los 10 estudios informaron de algún seguimiento, con un mes como máximo. Los autores describen los hallazgos como prometedores y no como establecidos. Los resúmenes que citan esta revisión como prueba de que los chatbots mejoran la función ejecutiva leen más allá de esos límites.
+
+Una ruta de entrenamiento fuera de los chatbots apunta a la misma capacidad. [[sun-impact-embodied-learning-activities-young-2026|Sun, Xia y Ouyang (2026)]] asignaron aleatoriamente a niños de jardín de infancia superior a una intervención de aprendizaje encarnado o a narración convencional, ambas con contenido de ética de la IA. Los niños del grupo encarnado mostraron una caída mayor en la interferencia de Stroop, y su reducción de pre a post fue significativa mientras que la del grupo de control no lo fue. El estudio midió la inhibición inmediatamente después de la actividad, así que muestra que una tarea encarnada puede ejercitar el control inhibitorio sin establecer persistencia.
 
 ## Qué desplaza la dependencia
 

@@ -1,7 +1,7 @@
 ---
 title: Experiencia del estudiantado
 created: "2026-09-28T19:10:59-04:00"
-updated: "2026-12-17T04:24:11-05:00"
+updated: "2026-12-25T18:20:39-05:00"
 type: concept
 foundations: [ai-literacy, cognitive-offloading]
 pedagogy: [well-being]
@@ -38,7 +38,7 @@ ai_assist:
     date: "2026-12-07"
     agent: hermes-agent
 translation_of: concepts/student-experience
-source_updated: "2026-12-15T08:33:13-05:00"
+source_updated: "2026-12-21T19:11:39-05:00"
 translation_note: "Esta es una traducción automática de la página en inglés y todavía no ha sido revisada por una persona hablante nativa."
 contributors: [editor]
 ---
@@ -69,6 +69,8 @@ contributors: [editor]
 - El volumen y la cobertura son cosas distintas. La revisión que hay detrás de un estudio de 2026 con cinco tríos de amistad encontró que la [[academic-integrity|integridad académica]] y el rendimiento habían absorbido la mayor parte de la atención sobre IA generativa, mientras que el propósito, la [[belonging|pertenencia]], la implicación, las relaciones y el respeto propio, las condiciones que un marco de [[well-being|bienestar]] trata como la sustancia de la vida universitaria, apenas se habían examinado. El desequilibrio importa en la práctica: las facetas que un curso diseñaría son las menos estudiadas, mientras que las que tienen más evidencia son aquellas sobre las que ya actúa la política de evaluación ([[beckingham-techno-wellbeing-student-experiences-generative-ai-2026|Beckingham et al., 2026]]).
 
 ## Cómo afecta la IA al estudiantado
+
+El uso forzado de sistemas de aprendizaje con IA puede generar tecno-resistencia y reducir el rendimiento autoinformado a través de una experiencia negativa acumulada. [[mohd-daud-resisting-machine-modeling-emotional-friction-2026|Mohd Daud (2026)]] encuestó a 229 estudiantes de universidades malasias y estimó un modelo centrado en el estudiantado con análisis factorial, correlaciones y regresión. La fiabilidad del sistema y la riqueza de la información redujeron la experiencia tecnológica negativa; la rutinización de las tareas no. El uso obligatorio predijo la tecno-resistencia solo a través de la experiencia negativa y no mostró beneficio directo en el rendimiento, mientras que la resistencia se asoció con un menor rendimiento. El diseño es transversal y autoinformado, y el perfil muestral reportado mezcla estudiantes de posgrado y de grado.
 
 La IA afecta al estudiantado en dimensiones cognitivas, motivacionales, [[affective-computing|afectivas]], identitarias, sociales y de equidad. La investigación señala **impactos positivos y negativos en cada dimensión**, a menudo simultáneamente: la dirección depende del diseño y del uso.
 

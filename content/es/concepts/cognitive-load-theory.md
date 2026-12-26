@@ -1,8 +1,8 @@
 ---
 title: "Teoría de la carga cognitiva"
 created: "2026-12-11T11:40:00-05:00"
-updated: "2026-12-17T04:24:11-05:00"
-source_updated: "2026-12-16T13:41:20-05:00"
+updated: "2026-12-25T18:20:39-05:00"
+source_updated: "2026-12-21T06:13:49-05:00"
 type: concept
 foundations: [cognitive-offloading]
 pedagogy: [cognitive-load-theory, worked-examples, scaffolding, desirable-difficulties]
@@ -76,6 +76,8 @@ La sustitución predecía *menos* esfuerzo dedicado a comprender e integrar el m
 
 El patrón interno de ese estudio es el teóricamente interesante. La carga intrínseca impulsaba la carga extrínseca (β = 0,647), la [[metacognition|autorregulación metacognitiva]] impulsaba la carga pertinente (β = 0,363) y la carga extrínseca se asociaba negativamente con la carga pertinente (β = −0,178), que es lo que la teoría especifica. Ambas cargas también disminuyeron a lo largo de las cinco semanas (extrínseca β = −0,388), un efecto de novedad visible en una medida cognitiva y no en una de implicación.
 
+Un humor alineado con el contenido puede bajar la carga intrínseca sin eliminar la tarea. [[xie-lightening-load-effects-agent-generated-2026|Xie, Liu y Hu (2026)]] realizaron un experimento 2 × 2 con 116 estudiantes universitarios chinos y un agente instructivo de IA generativa que ofrecía humor relacionado con el contenido o explicaciones neutras, y preguntas abiertas o cerradas. El humor redujo la carga cognitiva intrínseca sin elevar la extrínseca ni bajar la pertinente, y mejoró la retención de conocimiento y la motivación intrínseca; el formato de las preguntas no tuvo un efecto significativo.
+
 ## Cuando la ayuda se convierte en la carga
 
 [[yusuf-genai-expertise-reversal-cognitive-load-2026|Yusuf y sus colegas (2026)]] realizaron cuatro experimentos de ocho semanas con estudiantado de tercer año de [[cs-education|ciencias de la computación]] en Arabia Saudita (88, 158, 172 y 165 estudiantes), midiendo la carga cada semana y evaluando el desempeño después de retirar el apoyo. El segundo experimento produjo el cruce que la teoría predice: la orientación detallada redujo la carga extrínseca y elevó las puntuaciones sin apoyo en el estudiantado con menor pericia, pero aumentó la carga extrínseca y bajó las puntuaciones en el estudiantado con mayor pericia.
@@ -89,6 +91,8 @@ Un cuasi-experimento con 86 estudiantes de último año de [[secondary-education
 Diseñar para la carga, en otras palabras, no exige el mecanismo de entrega más reciente. El ejemplo resuelto estático ya implementa la prescripción de la teoría, y la versión conversacional no añadió aprendizaje medible.
 
 Ayudar también se convierte en carga cuando verificarlo cuesta más que la tarea misma. En una encuesta de tres oleadas a 538 estudiantes universitarios chinos, [[ye-ai-verification-burden-academic-exhaustion-2026|Ye y Zhao (2026)]] separan dos costes del estudio asistido por IA: la carga de verificación, el esfuerzo de establecer si una afirmación es creíble, y la fragmentación de la interacción, la interrupción de la continuidad de la tarea. Las tres características de la salida elevaron ambas, la contradicción con más fuerza (0,300 y 0,273); la carga de verificación mostró la asociación más fuerte con la sobrecarga (0,329 frente a 0,226), y el agotamiento emocional la vía directa más fuerte hacia la desconexión (0,286). El conocimiento del dominio percibido amortiguó solo ligeramente las vías de la carga a la sobrecarga (−0,093 y −0,071).
+
+Un experimento con 70 personas principiantes en programación halló que un agente LLM dinámico bajó la carga extrínseca y elevó la carga pertinente mientras conservaba la intrínseca; las condiciones del estudio se agruparon, de modo que las cargas se vinculan al diseño adaptativo y no solo al modelo ([[pan-flow-experience-programming-llm-agent-2027|Pan et al., 2027]]).
 
 ## Diseñar para la carga con IA
 

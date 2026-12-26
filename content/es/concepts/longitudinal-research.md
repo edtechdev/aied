@@ -1,7 +1,7 @@
 ---
 title: Investigación longitudinal
 created: "2026-11-12T22:30:00-05:00"
-updated: "2026-12-17T04:24:11-05:00"
+updated: "2026-12-25T18:20:39-05:00"
 type: concept
 research_method: [literature review]
 confidence: high
@@ -23,7 +23,7 @@ ai_assist:
 connected_concepts: [research-methods-aied, quantitative-research, qualitative-research, mixed-methods-research, rct, design-based-research, learning-analytics, self-report-measures, limitations-in-aied-research, interpreting-and-applying-aied-research, developmental-psychology, self-regulated-learning, student-engagement]
 connected_articles: [ai-feedback-literacy-agentic-engagement-panel-2026, zhang-tang-ai-music-classroom-engagement-longitudinal-2026, longitudinal-ai-usage-ethics-policy-teacher-education-2026, song-genai-learning-partner-srl-over-time-2026, melanou-genai-learning-dynamics-longitudinal-2026, ai-lms-middle-school-longitudinal, ribeiro-da-silva-junior-physioexercise-gpt-2026]
 translation_of: concepts/longitudinal-research
-source_updated: "2026-12-15T07:57:47-05:00"
+source_updated: "2026-12-20T06:04:47-05:00"
 translation_note: "Esta es una traducción automática de la página en inglés y todavía no ha sido revisada por una persona hablante nativa."
 ---
 
@@ -110,6 +110,8 @@ Quien investiga puede mantener dos afirmaciones separadas en su propia escritura
 ## Lo que los diseños longitudinales no pueden hacer
 
 No establecen causalidad por sí solos. El orden temporal es necesario pero no suficiente: una variable no medida que cambia con el mismo calendario —un nuevo régimen de evaluación, una reforma curricular, un efecto de cohorte— puede producir el mismo patrón. Son costosos en tiempo de los participantes, lo que limita los tamaños de muestra y a menudo obliga al autoinforme. Y un semestre es corto: las preguntas evolutivas, en el sentido en que [[developmental-psychology|la psicología del desarrollo]] usa el término, necesitan años, y casi nada en esta literatura los abarca.
+
+La medición sin vínculo es un límite adicional: un seguimiento de cuatro oleadas con 64 estudiantes no pudo ajustar una trayectoria porque las respuestas a nivel de participante no estaban disponibles, así que sus puntos temporales quedaron como contrastes separados ([[ribeiro-da-silva-junior-physioexercise-gpt-2026|Ribeiro Da Silva Junior et al., 2026]]). Las oleadas repetidas solo autorizan una trayectoria cuando los registros pueden emparejarse entre ellas.
 
 ## Cómo aparece en la investigación
 

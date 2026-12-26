@@ -1,7 +1,7 @@
 ---
 title: "Escritura creativa"
 created: "2026-12-11T14:35:00-05:00"
-updated: "2026-12-17T04:24:11-05:00"
+updated: "2026-12-25T18:20:39-05:00"
 type: concept
 foundations: [ai-literacy]
 pedagogy: [scaffolding]
@@ -27,7 +27,7 @@ ai_assist:
     date: "2026-12-12"
     agent: hermes-agent
 translation_of: concepts/creative-writing
-source_updated: "2026-12-15T17:05:00-05:00"
+source_updated: "2026-12-21T20:32:50-05:00"
 translation_note: "Esta es una traducción automática de la página en inglés y todavía no ha sido revisada por una persona hablante nativa."
 ---
 
@@ -52,6 +52,8 @@ El oficio es también la parte de la [[creativity|creatividad]] que un curso pue
 Tres de los cuatro estudios que siguen involucran a escritores en edad escolar y no a talleres [[higher-ed|universitarios]]. Es un límite de la evidencia, no una elección de encuadre, y se declara con claridad al final.
 
 ## Qué muestra la evidencia
+
+Un mayor apoyo de IA produjo mayores ganancias en la escritura creativa adolescente en EFL, menor carga cognitiva y mayor compromiso emocional que la instrucción convencional. [[cen-enhancing-creative-writing-powered-creation-2026|Cen y Shakibaei (2026)]] asignaron aleatoriamente a 92 estudiantes varones de Irán a apoyo alto de IA, apoyo bajo de IA o instrucción convencional, y luego compararon puntuaciones de creatividad, esfuerzo mental e implicación emocional y entrevistaron a dieciséis estudiantes. Ambas condiciones de IA superaron al grupo control, y el grupo de mayor apoyo informó las mayores ganancias de creatividad y compromiso con la carga más baja. El acceso completo hizo que la herramienta se sintiera como un entrenador de escritura que se ocupaba de la gramática mientras el estudiantado se concentraba en la historia. Un solo centro, una muestra solo masculina y una duración corta limitan la afirmación.
 
 **Los lectores descuentan más la cantidad de ayuda que el tipo de ayudante.** [[chatgpt-authorship-creative-writing-2024|Formosa, Bankins, Matulionyte y Ghasemi (2025)]] presentaron a 602 personas adultas una viñeta sobre una novelista, Lee, cuyo relato se escribió con ayuda que variaba en cantidad y en tipo. A medida que la ayuda crecía de una página al texto completo, las valoraciones de la autoría de Lee cayeron de unos 5,9 a unos 4,0 en una escala de siete puntos, y las de autoría creativa de unos 5,5 a unos 3,1. El deber percibido de revelar subió de 4,49 a 5,93. Que el ayudante fuera una persona o ChatGPT apenas movió el juicio de autoría; movió la revelación, con 5,58 para una persona frente a 5,14 para el modelo. Los lectores, en otras palabras, califican el tamaño de la deuda y solo después preguntan a quién se le debía.
 

@@ -1,7 +1,7 @@
 ---
 title: "Pérdida de habilidades"
 created: "2026-11-28T18:40:00-05:00"
-updated: "2026-12-17T04:24:11-05:00"
+updated: "2026-12-25T18:20:39-05:00"
 type: concept
 foundations: [cognitive-offloading, curriculum-design]
 pedagogy: [cognitive-psychology, metacognition, prior-knowledge, transfer-of-learning, prerequisite-skills, scaffolding]
@@ -30,13 +30,13 @@ ai_assist:
     date: "2026-12-12"
     agent: hermes-agent
 translation_of: concepts/deskilling
-source_updated: "2026-12-15T20:30:00-05:00"
+source_updated: "2026-12-21T18:30:43-05:00"
 translation_note: "Esta es una traducción automática de la página en inglés y todavía no ha sido revisada por una persona hablante nativa."
 ---
 
 *Esta es una traducción automática de la página en inglés y todavía no ha sido revisada por una persona hablante nativa.*
 
-> **Pérdida de habilidades** — la pérdida de una capacidad que una persona, un rol o una profesión ya tenía, porque la [[generative-ai|IA generativa]] realiza ahora el trabajo que antes la sostenía. Difiere de la [[cognitive-offloading|descarga cognitiva]], que describe lo que ocurre durante una tarea, y de la [[cognitive-surrender|rendición cognitiva]], que describe aceptar un resultado sin evaluarlo. La pérdida de habilidades es el efecto sobre el acervo: qué queda de la habilidad después, y quién carga con el coste de reconstruirla.
+> **Pérdida de habilidades** es la pérdida de una capacidad que una persona, un rol o una profesión tenía antes. Cuando la [[generative-ai|IA generativa]] asume la práctica, quien empieza puede también perder la ocasión de desarrollar una habilidad en primer lugar. Esas posibilidades exigen evidencia distinta.
 
 ## Preguntas para reflexionar
 
@@ -49,13 +49,21 @@ translation_note: "Esta es una traducción automática de la página en inglés 
 
 La mayor parte de las orientaciones sobre [[ai-education|IA en educación]] pregunta qué puede entregar un estudiante a una máquina. La pérdida de habilidades hace otra pregunta: qué queda en la persona después de un semestre o de una carrera profesional de entregarlo.
 
-La distinción importa porque las dos preguntas pueden apuntar en direcciones opuestas. Descargar un paso rutinario libera capacidad para un trabajo más difícil. Descargar un paso que el estudiante aún no domina elimina la práctica que habría construido la capacidad. La misma delegación es buena o mala según lo que la persona ya posee.
+La [[cognitive-offloading|descarga cognitiva]] describe cómo las personas se reparten el trabajo con una herramienta. La [[cognitive-surrender|rendición cognitiva]] se refiere a quién juzga el resultado. Cualquiera de las dos puede ocurrir en una sola tarea. Establecer un cambio en la habilidad requiere observaciones a lo largo del tiempo.
 
-En estos estudios reaparecen tres niveles distintos de pérdida, que a menudo se confunden. En el nivel individual, una habilidad se degrada o no llega a formarse. En el nivel del rol, las tareas se redistribuyen de modo que algunas partes de un trabajo dejan de practicarse. En el nivel profesional, el acervo compartido de experiencia en el que se apoya un campo deja de regenerarse. Cada nivel tiene su propia evidencia y su propio remedio.
+## ¿La habilidad declinó o nunca se desarrolló?
+
+Dos estudiantes entregan hojas de cálculo que funcionan. Ninguno sabe escribir una fórmula para un promedio ponderado en una hoja nueva. Busque una tarea comparable que cada estudiante completara de forma independiente antes en el curso.
+
+- **El estudiante podía hacerlo antes.** Compruebe de nuevo con software conocido y un conjunto fresco de valores. Un declive repetido justifica investigar la pérdida de práctica. Para atribuir el declive a la IA, considere cambios en la instrucción, la dificultad de la tarea y las oportunidades de practicar.
+- **El estudiante solo lo ha completado con ayuda.** La hoja de cálculo anterior establece rendimiento asistido. Compruebe las [[prerequisite-skills|habilidades prerrequisito]] por separado. ¿Puede el estudiante explicar los pesos, elegir el cálculo y traducirlo a una fórmula? Enseñe el primer paso que falta con [[scaffolding|apoyo que se desvanece gradualmente]].
+- **No hay muestra anterior.** Registre lo que quien aprende puede hacer ahora y revíselo más tarde. Un intento fallido deja desconocida la historia de la habilidad.
+
+Esta distinción importa para el [[curriculum-design|diseño del currículo]]. Si el siguiente curso exige al estudiantado construir una fórmula, incluya una oportunidad de hacerlo antes de que deje el primer curso.
 
 ## Tres niveles de pérdida
 
-**Individual.** La persona ya no puede hacer sin ayuda lo que antes hacía, o nunca lo aprendió. La evidencia directa en este nivel es experimental y reciente.
+**Individual.** Una persona pierde la capacidad de realizar de forma independiente una tarea que antes le era familiar. Las comparaciones entre grupos también pueden revelar diferencias en el aprendizaje inicial, incluso cuando ninguno de los grupos perdió una habilidad ya establecida.
 
 **Rol.** Un puesto se reclasifica de modo que las partes que exigen juicio pasan a la máquina y la persona se queda con el residuo. En el [[professional-training|aprendizaje en el lugar de trabajo]] y en la [[vocational-education|educación y formación profesional]] la pérdida no es el olvido, sino un cambio en lo que el rol practica a diario.
 
@@ -79,9 +87,9 @@ Ese par constituye la evidencia más sólida disponible, y conviene enunciar sus
 
 El [[prior-knowledge|conocimiento previo]] decide si una tarea es de orden superior o rutinaria para quien la realiza. [[akcaoglu-offloading-ladder-experience-2026|Akcaoglu (2026)]] construye la *escalera de la descarga* sobre esa observación: a medida que se acumula experiencia, más pasos se vuelven rutinarios y pueden delegarse, liberando tiempo para el trabajo que la educación valora. La escalera se detiene en el núcleo que una persona debe seguir haciendo para alcanzar un [[evaluative-judgment|juicio evaluativo]] sobre el resultado de la herramienta.
 
-Dos hallazgos fijan lo que está en juego. El estudiantado que recibió apoyo de práctica con GPT-4 obtuvo un 48 % más en la práctica pero un 17 % menos en un [[summative-assessment|examen a libro cerrado]], y una sola sesión de 10–15 minutos bastó para reducir el rendimiento posterior. Entre endoscopistas con más de 2.000 colonoscopias cada uno, la detección sin ayuda cayó del 28,4 % al 22,4 % en cuanto llegó la asistencia de IA.
+En un experimento de aula, el estudiantado con un asistente general de IA obtuvo puntuaciones más altas durante la práctica y más bajas en el [[summative-assessment|examen sin asistencia]] posterior que el estudiantado que usaba materiales estándar ([[generative-ai-guardrails-harm-learning|Bastani et al., 2025]]). La comparación nos dice cuánto aprendieron los grupos durante la intervención. No puede establecer que una habilidad ya dominada se deteriorara.
 
-El caso de la endoscopia es el que conviene usar para enseñar. Esos clínicos eran expertos por cualquier medida, y aun así su trabajo rutinario se atrofió. «El experto puede descargar más» es cierto respecto de la escalera y falso respecto del resultado.
+Un patrón distinto aparece en el ejemplo de endoscopia que analiza [[akcaoglu-offloading-ladder-experience-2026|Akcaoglu (2026)]]. Las tasas de detección sin ayuda de clínicos con experiencia cayeron tras introducirse la asistencia de IA. El rendimiento independiente anterior da a quien investiga una línea base, aunque otros cambios a lo largo del tiempo podrían contribuir al declive.
 
 ## Pérdida de habilidades afectiva y relacional
 
@@ -100,6 +108,8 @@ Su cuarto estudio complica la tranquilidad. Cuando se les preguntó directamente
 Rinta-Kahila et al. (2023) trazan el bucle dentro de una única firma de contabilidad. El software gestionaba en silencio los diferenciales de depreciación, las personas contables perdieron la capacidad de calcularlos, y fue la fiabilidad y no el fallo lo que impulsó la pérdida: el sistema acertaba, así que nadie comprobaba, y la comprobación se atrofió. Su explicación de los remedios es la que importa para el diseño, porque la conducción consciente rinde después de un retraso mientras que la confianza rinde ahora, de modo que donde nada lo contrarreste el bucle rápido se lleva la carga.
 
 ## La laguna en la medición
+
+La dependencia de la IA del profesorado puede medirse como dos factores autoinformados, procesos educativos y procesos académicos. [[uyar-dependency-educators-scale-development-validation-2026|Uyar et al. (2026)]] desarrollaron la Escala de Dependencia de la Inteligencia Artificial para Educadores mediante un diseño de métodos mixtos secuencial exploratorio: entrevistas, un gran banco de ítems y muestras de validación separadas. Los análisis factoriales apoyaron Dependencia en los Procesos Educativos y Dependencia en los Procesos Académicos, con una alta fiabilidad en 32 ítems; los autores la enmarcan con el sesgo de automatización y la descarga cognitiva. Los datos proceden de educadores de Turquía, y la escala capta la dependencia autoinformada y no la conducta observada.
 
 [[cognitive-washout-ai-skill-decay-2026|Yajee (2026)]] nombra lo que casi nadie ha medido: qué ocurre después de retirar el asistente durante días o semanas. El artículo propone una curva de lavado con parámetros estimables, cuatro resultados cualitativos (rebote elástico, meseta parcial, andamiaje latente y sobrerrecuperación) y seis predicciones falsables. No informa de datos propios. [[favero-critical-ai-tutors-empower-enslave-2025|El artículo de posición de Favero (2025)]] fijó el vocabulario que los estudios posteriores ponen a prueba, al advertir de una generación de [[learners|estudiantes]] cognitivamente atrofiados sin ofrecer evidencia de ninguna.
 
@@ -123,18 +133,18 @@ La posición honesta es que la [[ai-literacy|alfabetización en IA]] reduce el r
 
 [[surgical-trainees-ai-override-2026|Ngwu (2026)]] hace explícito el objetivo docente para la cirugía. La capa erosionable es la supervisión cognitiva —advertir que una superposición, un aviso o una alerta es errónea— y no el control manual, así que la invalidación se formula como una competencia graduada con conductas observables, puntuada en ambas direcciones: aceptar el buen consejo y rechazar el malo. El artículo es una opinión y no incluye aprendices ni medidas de resultado, así que el plan de estudios es una propuesta y no una intervención probada.
 
-## Diseñar contra la pérdida de habilidades
+## Implicaciones para la práctica
 
 - **Profesorado.** Decida en cada tarea cuál es el paso central y exíjalo sin ayuda. Si el núcleo cambia con la experiencia, dígalo y varíe la exigencia según el nivel.
 - **Diseñadores instruccionales.** Hagan visible la consecuencia de la descarga en el momento de la elección y no en un documento de política. La retroalimentación metacognitiva es la única intervención con evidencia de que cambió tanto la conducta como el rendimiento posterior.
-- **Responsables de programa.** Auditen qué partes de una estancia práctica o un aprendizaje ya no ocurren porque las hace una herramienta. El hallazgo endoscópico sugiere que el trabajo rutinario es el primero que desaparece y el último que se advierte.
+- **Responsables de programa.** Pregunten a los supervisores de prácticas qué decisiones solían practicar los aprendices y que ahora toma el software por ellos. Organicen oportunidades supervisadas para tomar esas decisiones y comentar los resultados.
 - **Evaluadores.** Prefieran tareas que no puedan completarse delegando el núcleo, y traten la confianza autoinformada como evidencia sobre la herramienta y no sobre la persona.
 - **Quien fije políticas.** Califique la decisión de delegación además del producto: qué se delegó, por qué y cómo se comprobó. Eso convierte el uso de la IA en una habilidad evaluable y no en una conducta permitida.
 - **Estudiantado.** Mantenga una tarea repetida y sin ayuda por habilidad como comprobación personal. Es la prueba más barata de si la capacidad sigue ahí.
 
 ## Concepciones erróneas
 
-**«La pérdida de habilidades solo afecta a los novatos.»** Los endoscopistas con más de 2.000 procedimientos perdieron detección sin ayuda. La experiencia protege de algunos errores y de ninguno contra el desuso.
+**«La experiencia previene la pérdida de habilidades.»** Una tarea que es rutinaria para un experto puede seguir exigiendo práctica independiente ocasional. Compruebe qué puede hacer quien usa la herramienta con experiencia cuando esta no está disponible.
 
 **«Si el rendimiento se mantiene, no se perdió nada.»** Todos los modelos de esta literatura separan el resultado asistido de la capacidad sin ayuda. La precisión asistida puede subir mientras la habilidad cae, y el [[automation-bias|sesgo de automatización]] explica por qué nadie lo advierte.
 

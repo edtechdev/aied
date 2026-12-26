@@ -1,7 +1,7 @@
 ---
 title: "Educación abierta"
 created: "2026-10-28T20:30:00-04:00"
-updated: "2026-12-17T04:24:11-05:00"
+updated: "2026-12-25T18:20:39-05:00"
 type: concept
 technology: [open-source, generative-ai]
 pedagogy: [active-learning, collaborative-learning]
@@ -13,7 +13,7 @@ level: [higher ed, adult learning]
 confidence: high
 connected_resources: [okstate-ai-oer-case-studies-doers-2026]
 translation_of: concepts/open-education
-source_updated: "2026-12-15T17:05:00-05:00"
+source_updated: "2026-12-21T17:05:07-05:00"
 translation_note: "Traducción automática de la página en inglés, todavía sin revisar por una persona hablante nativa."
 contributors: [editor]
 ai_assist:
@@ -47,6 +47,8 @@ connected_articles: [beznosko-local-ai-rag-physics-oer-2026, powell-chatbot-enha
 
 ## Introducción
 
+Las funciones personalizadas de IA pueden apoyar la implicación y la autorregulación del estudiantado a distancia en una universidad abierta. [[bachtiar-personalized-learning-distance-education-impact-2026|Bachtiar y Sylvia (2026)]] encuestaron y entrevistaron a estudiantes de posgrado de cinco programas en Universitas Terbuka en Indonesia, usando análisis factorial confirmatorio en un diseño mixto convergente. Las rutas adaptativas, las actividades interactivas y la retroalimentación inmediata se asociaron con mayor implicación y con el establecimiento de metas, el monitoreo del progreso y la revisión de estrategias. Las personas participantes atribuyeron a la capacidad de respuesta del tutor de IA el alivio del aislamiento en el estudio asincrónico. El diseño es perceptivo y de una sola institución, así que los vínculos entre implicación y autorregulación son asociaciones.
+
 La educación abierta no es [[open-source|código abierto]], y la confusión perjudica a ambas. El código abierto se ocupa de **los artefactos que una persona desarrolladora publica y licencia**, sobre todo código, pesos de modelo y conjuntos de datos, para que un sistema pueda licenciarse, auditarse, modificarse y volver a desplegarse. La educación abierta se ocupa de **lo que el profesorado encarga y lo que el estudiantado produce**, y su licenciamiento existe para que otra institución pueda sustituir, traducir, remezclar o corregir un recurso sin pedir permiso. Comparten maquinaria legal (Creative Commons en educación, licencias permisivas en código), modelo de producción (comunidades voluntarias y subvencionadas) y ahora un antagonista común en la IA generativa, cuyo poder de producir el artefacto casi gratis desestabiliza el argumento económico de ambas.
 
 Difieren donde importa. Una publicación de código abierto se juzga por si el sistema puede reconstruirse e inspeccionarse. Un recurso abierto se juzga por si un docente con otros estudiantes, otro idioma y otro presupuesto puede usarlo de verdad: una afirmación pedagógica y no técnica, y la razón de que la educación abierta haya llevado siempre un argumento sobre la práctica junto al de las licencias. [[deimann-rethinking-openness-ai-2026|Deimann y Lukács (2026)]] formulan la versión más aguda de esa idea: tras veinticinco años de defensa de la apertura, el régimen institucional del centro educativo quedó intacto, porque el movimiento se concentró en declaraciones y proyectos de nicho.
@@ -74,6 +76,8 @@ El argumento institucional a favor de la apertura es también un argumento de au
 La pedagogía abierta desplaza al estudiantado de consumidor a colaborador: la tarea produce algo que se publica, se licencia y se reutiliza. [[clinton-lisell-open-pedagogy-ai-tools-2026|Clinton-Lisell (2026)]] ofrece la prueba más limpia de la idea en este campo. Dos secciones de un curso introductorio de [[early-childhood-elementary-ai-education|desarrollo infantil]] actualizaron el mismo manual, una de ellas con herramientas de IA generativa. En 113 tareas, el estudiantado de ambas secciones informó de más competencia en [[information-and-media-literacy|alfabetización informacional]], y la ganancia fue estadísticamente indistinguible: un efecto del tiempo de F(1, 84) = 47.30, p < 0.001, η2 parcial = 0.36, frente a una interacción tiempo por sección de F(1, 84) = 0.04, p = 0.85. La sección con IA completó más trabajo y obtuvo puntuaciones algo inferiores, 174,73 frente a 173,86 sobre 180.
 
 La práctica tiene su propia literatura de madurez. [[duan-open-educational-practices-evolution-2026|Duan (2026)]] cribó 540 registros hasta catorce modelos de práctica educativa abierta conforme a [[meta-analysis-systematic-review|PRISMA]] 2020, los comparó en tres dimensiones y concluyó que la IA generativa se sitúa bajo los modelos consolidados en vez de desplazarlos, argumento que el artículo ubica frente al [[tpack|TPACK]]. [[ahmadfard-interactive-oer-review-2026|Ahmadfard (2026)]] llega a una conclusión parecida sobre la interactividad en una revisión estructurada que arranca en 1970: los elementos interactivos son más un argumento de diseño que un efecto demostrado, y los tamaños de efecto más altos que reporta proceden de trabajos previos de [[physics-education|didáctica de la física]], no de mediciones en REA.
+
+Las percepciones del profesorado añaden una visión de adopción de la misma intersección. [[salhab-integrating-generative-open-educational-practices-2026|Salhab (2026)]] encuestó a 50 docentes universitarios en Palestine Technical University-Kadoorie y entrevistó a un subconjunto sobre la integración de IA generativa con prácticas educativas abiertas. Las personas participantes valoraron la cocreación de contenido, la personalización, el ahorro de tiempo y el acceso inclusivo, mientras nombraban la privacidad de datos, la atribución y la calidad como asuntos sin resolver; el patrón de componentes reportado era internamente inconsistente entre el resumen y la tabla de resultados, así que el estudio se lee mejor como un mapa temprano de percepciones de una institución.
 
 Dos estudios más muestran la rapidez con que la práctica se vuelve gobernanza. [[patino-ai-international-cooperation-open-education-2026|Patiño, Martínez-Pérez, Ramírez-Montoya y Miranda (2026)]] documentan una residencia de UNESCO e ICDE con 110 participantes de 13 países en 10 equipos, pero su encuesta son 72 respuestas de 54 instituciones sin tasa de respuesta: apoyo magro para una hoja de ruta dirigida a la Agenda 2030 de la ONU. Y [[guo-teachers-ai-literacy-open-education-practices-2026|Guo, Lu y Gao (2026)]] encuestaron a 512 docentes de 30 provincias chinas sobre si la alfabetización en IA se traduce en práctica docente abierta, y hallaron una vía indirecta a través del comportamiento innovador de 0,218 con apoyo institucional bajo, que cae a un 0,042 no significativo con apoyo alto.
 

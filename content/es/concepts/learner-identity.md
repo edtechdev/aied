@@ -1,7 +1,7 @@
 ---
 title: Identidad de quien aprende
 created: "2026-09-28T19:13:48-04:00"
-updated: "2026-12-17T04:24:11-05:00"
+updated: "2026-12-25T18:20:39-05:00"
 type: concept
 foundations: [agency, learner-identity]
 discipline: [stem education]
@@ -13,7 +13,7 @@ level: [adult learning]
 connected_concepts: [learners, agency, self-efficacy, motivation, self-determination-theory, student-experience, student-engagement, stem-education, situated-learning, critical-pedagogy, authentic-assessment, teacher-role, generative-ai, higher-ed, k-12]
 connected_articles: [ting-ai-learning-ownership-purpose-2026, guarded-adoption-genai-higher-education-2026, t2i-competence-paradox-2026, shame-guilt-ai-regulation-computing-education, lodge-adaptive-capabilities-genai-future-2026, elsayed-pedagogical-symbiosis-posthuman-learner, ai-pedagogical-accompaniment-amico, zhan-boud-du-authentic-assessment-scoping-review-2025, paternalistic-filter-llm-history-education, laidlaw-genai-identity-crisis-faculty-2026, teaching-the-teachers-genai-tpk-review-2026, genai-professionalization-metaphors-2026, synthetic-position-self-authorship-2026, vibe-coding-design-diversity-2026, kim-solo-game-development-autoethnography-2026, cheung-science-identity-ai-chatbots-systematic-review-2026, darling-aduana-students-relational-identity-conceptualization-applications-2026, kong-developing-validating-artificial-intelligence-identity-2026]
 translation_of: concepts/learner-identity
-source_updated: "2026-12-15T07:57:47-05:00"
+source_updated: "2026-12-21T19:11:39-05:00"
 translation_note: "Esta es una traducción automática de la página en inglés y todavía no ha sido revisada por una persona hablante nativa."
 contributors: [editor]
 ai_assist:
@@ -64,6 +64,8 @@ Una condición de autoría distinta, y no solo una amenaza para la autoría: cua
 
 ## La identidad en la investigación
 
+La identidad de IA puede medirse como el sentido de posición de quien aprende respecto a sus pares y a la comunidad más amplia de IA, distinto del empoderamiento con IA. [[kong-developing-validating-artificial-intelligence-identity-2026|Kong y Tsang (2026)]] desarrollaron la Escala de Identidad de IA y la probaron con 222 estudiantes de secundaria superior y universidad en Hong Kong tras un curso de alfabetización en IA basado en proyectos. El análisis factorial confirmatorio apoyó cuatro constructos: implicación con la IA, afiliación con la IA, actualización con la IA y establecimiento de metas con la IA, y un modelo de segundo orden ajustó bien. Las puntuaciones pre-post subieron tras el curso. La muestra es de una ciudad y un curso, y la escala está recién validada.
+
 - **Identidad creativa:** **[[t2i-competence-paradox-2026|la paradoja de la competencia en IA de texto a imagen]]** capta cómo la facilidad de uso puede socavar la identidad basada en el oficio del estudiantado de arte y diseño.
 - **La identidad científica es específica del dominio, y la propia herramienta puede ser un reconocedor.** Una [[meta-analysis-systematic-review|revisión sistemática]] de 19 estudios empíricos sobre [[conversational-ai|chatbots]] de IA en la [[science-education|educación científica]] encontró que la mayoría de los diseños se dirigía al interés del estudiantado por la ciencia, mientras que el modelo refinado de identidad científica del campo añade el afecto epistémico disciplinar, la competencia en prácticas científicas y el reconocimiento como «persona de ciencia» por parte de pares y chatbots. Ningún estudio revisado entrenó a un chatbot para reconocer al estudiantado de ese modo, aunque el reconocimiento es el componente que convierte a la herramienta en participante de la formación de la identidad y no solo en una fuente de contenido ([[cheung-science-identity-ai-chatbots-systematic-review-2026|Cheung, 2026]]).
 - **La autoría sentida puede desacoplarse de la originalidad real.** El estudiantado de diseño que construía sitios web con IA valoró su autoría como alta (67/100, satisfacción 6,4/7, calidad percibida 6,1/7), pero esas valoraciones no siguieron nada medible: sus diseños eran más homogéneos que sin IA, y la autoría sentida se correlacionó con la originalidad medida en r ≤ +0,13 ([[vibe-coding-design-diversity-2026|Boussioux et al., 2026]]).
@@ -78,6 +80,7 @@ Una condición de autoría distinta, y no solo una amenaza para la autoría: cua
 
 - **La capacidad puede llegar antes que la pertenencia.** Una autoetnografía de 73 días de un educador en bioinformática que construyó un juego en un dominio desconocido encontró que la [[generative-ai|IA generativa]] aportó la capacidad pero no la identidad: la pertenencia llegó mediante la participación en comunidades de práctica y la construcción de sentido repetida, y alcanzarla exigió un ritmo humano ([[kim-solo-game-development-autoethnography-2026|Kim, 2026]]).
 - El rechazo también es trabajo de identidad: entre cinco aprendices de [[secondary-education|secundaria]] racializados, el no uso afirmaba control, cumplía con las normas institucionales o señalaba valores epistémicos, mientras que las respuestas neutrales de la IA producían una «planitud cultural» que dejaba sus experiencias sin reconocer ([[gyekye-selves-apprenticeship-2026|Gyekye, 2026]]).
+- **Identidad relacional: cuatro posiciones sobre quién crea y cuán profundamente entiende el estudiantado la IA.** A partir de grupos focales con 39 estudiantes en una escuela secundaria preparada para la IA, [[darling-aduana-students-relational-identity-conceptualization-applications-2026|Darling-Aduana et al. (2026)]] construyeron el marco AIRI en torno a dos ejes: si el estudiantado ve a la IA generativa o a sí mismo como el agente creativo, y cuán profundamente entiende su funcionamiento técnico y sociopolítico. Las identidades resultantes son Consumidores, Técnicos, Filósofos e Innovadores; los Innovadores fueron el grupo más grande, y un locus de creatividad centrado en lo humano se asoció con mayor experiencia. Los autores tratan la agencia como distribuida entre personas, interfaces e instituciones, con la advertencia de que una escuela piloto con intensos recursos muestra lo posible en condiciones fuertes.
 
 ## Relación con la agencia de quien aprende
 
