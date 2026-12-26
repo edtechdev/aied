@@ -1,7 +1,7 @@
 ---
 title: "Grilles d'évaluation"
 created: "2026-11-23T14:30:00-05:00"
-updated: "2026-12-25T23:03:42-05:00"
+updated: "2026-12-25T23:03:30-05:00"
 type: concept
 connected_faqs: [evidence-against-ai-detectors-education]
 foundations: [critical-thinking]
@@ -12,7 +12,7 @@ ethics: [equity-in-ai-education]
 level: [higher ed]
 confidence: high
 translation_of: concepts/rubrics
-source_updated: "2026-12-18T06:13:28-05:00"
+source_updated: "2026-12-23T09:40:00-05:00"
 translation_note: "Cette page est une traduction automatique de la page anglaise, non relue par un locuteur natif."
 contributors: [editor]
 ai_assist:
@@ -74,6 +74,8 @@ Trois gestes de conception reviennent. Le premier est de noter l'interaction plu
 
 Une partie de ce travail de conception est désormais confiée à des modèles. [[harmogen-ai-assessment-rubric-generation|HARMOGEN-R]] génère des grilles candidates avec des modèles enrichis par le raisonnement et les compare à une base humaine sur 308 réponses ouvertes de programmation. [[deepshikha-ai-grading-rubric-prompt-engineering-2026|Deepshikha et Singh (2026)]] ont re-noté 40 rapports de laboratoire d'[[engineering-education|ingénierie]] de deuxième cycle et constaté qu'une grille révisée associée à une invite sans présupposé déplaçait sensiblement l'accord. L'invite quantifiait la hiérarchie des erreurs et retirait l'inférence implicite et le crédit partiel compensatoire, ce qui place le levier dans la formulation des critères plutôt que dans la capacité du modèle. L'implication pratique est que la rédaction de grilles est devenue une tâche d'[[prompt-engineering|ingénierie des invites]] : la grille est une spécification que le modèle lit, et des cellules vagues produisent une notation vague.
 
+Les grilles sont aussi conçues pour évaluer les outils eux-mêmes. [[cherner-introducing-edu-genai-rubric-theory-2026|Cherner et Donnelly (2026)]] ont construit l'Edu-GenAI Rubric à partir de la théorie de la valeur éducative de Waks, organisant 13 dimensions sous des domaines instrumentaux, techniques, hédoniques, d'usage et bénéfiques. Une appréciation préliminaire par cinq évaluateurs de l'enseignement supérieur a jugé les dimensions claires et appropriées, la discrimination algorithmique étant la plus faible ; tous les scores se situaient à moins d'un point sur 10 des 13 dimensions. Les auteurs le présentent comme une aide à la décision et un point de départ, non comme un score validé.
+
 Une étude [[qualitative-research|qualitative]] d'éducateurs passant à une grille analytique tenant compte de l'IA rapporte une notation plus défendable lorsque les critères nommaient le processus, la participation et l'usage [[ethics|éthique]] de l'IA, tandis que l'usage dissimulé de l'IA restait indétectable ([[estaphan-ai-aware-rubric-transition-2026|Estaphan et coll. (2026)]]).
 
 Les critères de processus peuvent aussi ne renvoyer aucun signal. Sur une grille CREATE appliquée à 21 invites soumises, le critère de [[prompt-engineering|bricolage]] atteignait en moyenne 1,00 et les 21 ont été classées « Débutant », tandis que le critère d'évaluation n'a pas été noté ; il avait seulement été demandé aux étudiants de tester leur invite « s'ils étaient à l'aise », si bien que le devoir n'exigeait jamais la seconde version que le critère était censé détecter. Un seul auteur a noté les fiches de travail et la fiabilité inter-juges n'a jamais été testée, ce qui fait du plancher une propriété de la tâche et de l'instrument plutôt que des étudiants ([[archambault-chatgpt-workshop-ai-literacy-2025|Archambault et coll., 2025]]).
@@ -86,7 +88,11 @@ Les chiffres de fiabilité dans cette littérature sont conditionnels, et la con
 
 [[yasar-llms-iterative-pedagogical-design-2026|La co-affinage itérative de grilles]] avec GPT-4 a relevé l'accord LLM-humain sur 80 affiches de design de 54,75 % à 81,25 %, traitant la grille comme une interface révisable entre intention pédagogique et inférence machine plutôt qu'un instrument fixe.
 
+La génération de grilles est aussi testée hors de la notation conventionnelle. [[nabelkova-criterion-assessment-reading-literacy-2026|Nábělková et coll. (2026)]] ont traduit des cadres de littératie de lecture en un gabarit d'invite réutilisable, généré des ensembles de descripteurs par niveau pour des jalons dans quatre domaines, et fait noter chaque indicateur par cinq experts tchèques. Le panel a noté 167 des 204 critères à 3 ou plus, soit 81,9%, avec un alignement plus faible pour le contenu et la forme ; l'étude n'impliquait aucun élève ni travail d'élève, laissant la validité de critère pour les décisions de notation non testée.
+
 La granularité de la grille elle-même fixe le plafond : sur 39 500 dissertations et 144 grilles, l'accord exact atteignait 89 % avec des grilles à deux bandes, tombait à 46 % avec des grilles à cinq bandes, et remontait à 83 % là où le modèle était confiant ([[kainth-classification-vs-generative-ai-grading-2026|Kainth, 2026]]). Les grilles fines sont donc la frontière de ce qu'un modèle peut noter exactement, si bien que les niveaux supplémentaires achètent une discrimination qu'un correcteur humain peut utiliser plutôt qu'un accord qu'une machine peut reproduire.
+
+La formulation des critères déplace l'accord machine-humain autant que le correcteur. Dans 248 réponses d'évaluation orale, réécrire les critères pour vérifier un concept avec des verbes déclencheurs explicites a élevé le kappa d'un modèle de décision avec un évaluateur humain de 0,45 à 0,54, rapportent [[castanares-decision-models-short-answer-grading-2026|Castanares et coll. (2026)]]. Les critères révisés ont aussi reclassé les réponses, de deux tiers satisfaisant à environ trois quarts non satisfaisant.
 
 L'accord entre correcteurs certifie l'utilisabilité de la grille, non son équivalence à l'instrument qu'elle a remplacé. Cinq enseignants d'une réunion de standardisation en anglais académique (EAP) ont noté les mêmes cinq copies avec une grille rédigée par ChatGPT que leur équipe avait [[human-in-the-loop-ai|réécrite]], rapportant une corrélation intraclasse de 0,935 ; les copies avaient été choisies pour couvrir l'éventail des notes, et aucun enseignant n'a utilisé la grille que le module aurait autrement fixée. L'échec propre au brouillon était une échelle de bandes séparées par la quantité plutôt que par la qualité, si bien qu'une copie développant bien deux idées obtenait la note d'une copie en développant six de façon superficielle — c'est la révision, et non le modèle, que l'accord mesure ([[wang-wang-ai-generated-rubrics-eap-assessments-2026|Wang et Wang, 2026]]).
 

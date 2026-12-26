@@ -1,13 +1,13 @@
 ---
 title: Recherche longitudinale
 created: "2026-11-12T14:28:00-05:00"
-updated: "2026-12-17T13:44:20-05:00"
+updated: "2026-12-25T23:03:30-05:00"
 type: concept
 research_method: [literature review]
 confidence: high
 methods: [longitudinal-research, research-methods-aied, quantitative-research]
 translation_of: concepts/longitudinal-research
-source_updated: "2026-12-15T07:57:47-05:00"
+source_updated: "2026-12-20T06:04:47-05:00"
 translation_note: "Cette page est une traduction automatique de la page anglaise, non relue par un locuteur natif."
 contributors: [editor]
 ai_assist:
@@ -106,6 +106,8 @@ Les chercheurs peuvent maintenir deux affirmations distinctes dans leurs propres
 ## Ce que les conceptions longitudinales ne peuvent pas faire
 
 Elles n'établissent pas la causalité à elles seules. L'ordre temporel est nécessaire mais non suffisant : une variable non mesurée qui change selon le même calendrier — un nouveau régime d'évaluation, une réforme du curriculum, un effet de cohorte — peut produire le même schéma. Elles coûtent cher en temps des participants, ce qui plafonne la taille des échantillons et impose souvent l'auto-déclaration. Et un semestre est court : les questions développementales, au sens où la [[developmental-psychology|psychologie du développement]] emploie le terme, exigent des années, et presque rien dans cette littérature ne les couvre.
+
+La mesure sans appariement est une limite supplémentaire : un suivi à quatre vagues de 64 étudiants n'a pas pu ajuster une trajectoire parce que les réponses au niveau des participants étaient indisponibles, si bien que ses points temporels sont restés des contrastes séparés ([[ribeiro-da-silva-junior-physioexercise-gpt-2026|Ribeiro Da Silva Junior et coll., 2026]]). Des vagues répétées n'autorisent une trajectoire que lorsque les dossiers peuvent être appariés entre elles.
 
 ## Comment cela apparaît dans la recherche
 

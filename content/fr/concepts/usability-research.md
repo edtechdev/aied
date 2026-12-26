@@ -1,7 +1,7 @@
 ---
 title: "La recherche sur l'utilisabilité"
 created: "2026-08-24T02:15:00-04:00"
-updated: "2026-12-17T13:44:20-05:00"
+updated: "2026-12-25T23:03:30-05:00"
 type: concept
 connected_faqs: [designing-educational-ai-software]
 research_method: [system development, user study, interviews]
@@ -9,7 +9,7 @@ page_kind: [evaluation]
 confidence: high
 methods: [usability-research]
 translation_of: concepts/usability-research
-source_updated: "2026-12-15T07:57:47-05:00"
+source_updated: "2026-12-21T22:54:42-05:00"
 translation_note: "Cette page est une traduction automatique de la page anglaise, non relue par un locuteur natif."
 contributors: [editor]
 ai_assist:
@@ -58,6 +58,8 @@ La recherche sur l'utilisabilité et l'UX répond à des questions telles que : 
 - **L'évaluation systématique de l'utilisabilité.** L'évaluation heuristique, le parcours cognitif et les mesures d'UX par questionnaire (par exemple le SUS) évaluent systématiquement l'utilisabilité au regard de critères établis.
 
 ## Comment la recherche sur l'utilisabilité apparaît dans la littérature
+
+Un chatbot de pratique de la traduction fournissait des indices et une rétroaction valides dans presque toutes les interactions, mais les signaux d'utilisabilité ne se sont pas traduits en gains de compétence. [[woollaston-tammy-usability-effectiveness-translation-practice-2026|Woollaston et al. (2026)]] ont suivi un déploiement volontaire de TAMMY auprès d'élèves japonais d'anglais au lycée, en combinant l'analyse des journaux de conversation, un questionnaire d'acceptation technologique et les scores aux tests scolaires avant et après. Les apprenants jugeaient le robot amical et facile à utiliser ; les groupes à usage élevé et à faible usage ont progressé d'ampleurs similaires. Des réponses lentes, des bogues et la perte de l'historique de conversation figuraient parmi les principales demandes d'amélioration. L'étude a utilisé des groupes d'usage plutôt qu'une attribution aléatoire.
 
 - **L'évaluation des outils d'apprentissage fondés sur l'IA.** [[rhaimi-productivemath-2025|ProductiveMath]], [[supplynet-visual-exploratory-learning|SupplyNet]] et [[anvil-ai-educational-animations|les animations éducatives]] sont évalués pour leur utilisabilité et leur UX.
 - **L'interaction humain-robot et l'[[conversational-ai|IA conversationnelle]].** [[icub-humanoid-storytelling-llm-hri-2025|L'étude du robot humanoïde conteur]] est une étude d'utilisabilité explicite de l'interaction propulsée par les [[llm|LLM]] ; [[conversational-ai-agents-umbrella-review-2026|une revue parapluie des agents d'IA conversationnelle]] identifie l'utilisabilité et la qualité de l'interaction comme un thème récurrent.

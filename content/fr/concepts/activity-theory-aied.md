@@ -1,7 +1,7 @@
 ---
 title: "Théorie de l'activité"
 created: "2026-08-26T08:20:00-04:00"
-updated: "2026-12-17T13:44:20-05:00"
+updated: "2026-12-25T23:03:30-05:00"
 type: concept
 foundations: [teacher-role]
 pedagogy: [activity-theory-aied, learning-theories, sociocultural-learning]
@@ -10,7 +10,7 @@ audience: [instructors]
 level: [higher ed, k 12]
 confidence: high
 translation_of: concepts/activity-theory-aied
-source_updated: "2026-12-15T07:57:47-05:00"
+source_updated: "2026-12-21T22:54:42-05:00"
 translation_note: "Cette page est une traduction automatique de la page anglaise, non relue par un locuteur natif."
 contributors: [editor]
 ai_assist:
@@ -75,6 +75,7 @@ L'IA introduit de nouveaux **outils et artefacts médiateurs** dans les système
 - **Ancrer l'[[learning-analytics|analytique de l'apprentissage]] et la mesure.** La théorie de l'activité peut fonder la *conception* de l'analytique en faisant correspondre les facettes de la mesure aux éléments du système d'activité. Un pipeline d'analytique ancré dans la CHAT [[chat-anchored-learning-analytics-ai-literacy-2026|fait correspondre la participation temporelle, la qualité du discours et la sophistication conceptuelle aux éléments de la CHAT]] afin de détecter précocement la participation à risque dans les petites classes fondées sur la discussion.
 - **Disciplinarité et variation entre contextes.** Parce que les systèmes d'activité sont situés historiquement et culturellement, la théorie de l'activité explique pourquoi le même outil d'IA produit des résultats différents selon les disciplines et les contextes — chaque discipline fonctionnant comme un système d'activité doté de ses propres règles, de sa communauté et de sa division du travail [[jiang-genai-activity-theory-disciplines-2026|(par exemple les différences dans l'usage et la déclaration de GenAI selon les domaines académiques chez les étudiants de premier cycle)]].
 - **Un outil, deux systèmes d'activité, une pénétration inégale.** Parmi dix universitaires en mathématiques analysés à travers la CHAT, GenAI est resté un outil périphérique dans le système d'activité de la recherche, tandis qu'il refaçonnait le rôle de l'enseignant vers celui de médiateur du [[critical-thinking|raisonnement critique]] dans l'enseignement, l'adoption se propageant par l'usage étudiant et les réseaux de pairs plutôt que par la politique [[governance|institutionnelle]] ([[genai-runaway-object-math-higher-ed|Bakogianni et al., 2026]]).
+- **GenAI dans la préparation à l'examen de certification est un système d'activité sous tension.** [[mensah-genai-licensure-exam-prep-ghana-2026|Mensah et coll. (2026)]] ont interrogé 12 futurs enseignants ghanéens sur la préparation à l'examen de certification des enseignants et ont trouvé GenAI traité comme une ressource parmi les notes de cours, les pairs et les attentes institutionnelles plutôt que comme un remplacement de la préparation. La lunette de la théorie de l'activité a fait apparaître des tensions sur la vérification, la confiance et la division du travail dans les groupes d'étude, tandis que les auteurs maintiennent ces tensions comme des rapports de participants plutôt que comme la preuve d'une transformation systémique.
 
 ## La théorie de l'activité et les cadres apparentés
 
@@ -84,6 +85,8 @@ La théorie de l'activité est l'une des traditions systémiques dont s'inspiren
 
 ## Thèmes clés de la recherche
 
+Un assistant d'enseignement par IA générative conçu sur mesure dans des cours de gestion a médiatisé l'apprentissage autodirigé et redistribué le travail de rétroaction entre étudiants et enseignant. [[gedera-reshaping-business-education-activity-theory-2026|Gedera et Griffiths (2026)]] ont utilisé la théorie de l'activité et un devis mixte séquentiel explicatif à l'Université de technologie d'Auckland, combinant enquêtes, entretiens et notes de terrain réflexives. Les étudiants rapportaient une rétroaction formative plus rapide, une compréhension étayée et une plus grande autonomie ; l'enseignant décrivait un soulagement face aux tours répétés de rétroaction. Une qualité inégale de rétroaction et des difficultés pour les locuteurs non natifs de l'anglais sont aussi apparues. C'est un seul établissement et un seul outil.
+
 - **Comment l'IA redistribue la division du travail** dans les systèmes d'activité d'enseignement, d'apprentissage et de recherche.
 - **Les contradictions systémiques** comme moteurs du changement de normes et de la transformation expansive dans l'éducation augmentée par l'IA.
 - **L'adoption par les enseignants et le développement professionnel** comme phénomènes relevant du système d'activité (et non pas seulement individuels).
@@ -91,7 +94,7 @@ La théorie de l'activité est l'une des traditions systémiques dont s'inspiren
 - **L'analytique de l'apprentissage ancrée dans la théorie**, qui fonde la mesure sur les éléments du système d'activité.
 - **L'objet de l'activité médiée par l'IA** — selon que l'objet de l'apprentissage se déplace de la maîtrise vers la production, et ce que cela signifie pour les [[learning-gains|résultats d'apprentissage]].
 
-## Implications pratiques
+## Implications pour la pratique
 
 Pour les concepteurs et les éducateurs, la théorie de l'activité conseille de regarder au-delà de l'outil d'IA lui-même pour considérer tout le système d'activité dans lequel il entre : les règles qui gouvernent l'usage acceptable, la communauté et ses normes, la division du travail entre l'humain et la machine, et l'objet ou le motif de l'activité. Une intégration durable de l'IA exige de *refondre le système* — traiter les contradictions, mettre à jour les normes et rééquilibrer les rôles — et pas seulement de fournir de meilleurs outils ou une formation individuelle. Pour les chercheurs, la théorie de l'activité offre une unité d'analyse rigoureuse (le système d'activité, et non l'individu) et une méthode (l'intervention [[formative-assessment|formatif]], l'analyse des contradictions) pour étudier et façonner le rôle de l'IA dans l'éducation.
 

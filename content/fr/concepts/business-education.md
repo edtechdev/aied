@@ -1,7 +1,7 @@
 ---
 title: "Enseignement de la gestion et du management"
 created: "2026-08-20T09:05:00-04:00"
-updated: "2026-12-17T13:44:20-05:00"
+updated: "2026-12-25T23:03:30-05:00"
 type: concept
 foundations: [ai-education, curriculum-design]
 technology: [generative-ai]
@@ -9,7 +9,7 @@ discipline: [business education]
 level: [higher ed]
 confidence: high
 translation_of: concepts/business-education
-source_updated: "2026-12-15T07:57:47-05:00"
+source_updated: "2026-12-21T22:46:49-05:00"
 translation_note: "Cette page est une traduction automatique de la page anglaise, non relue par un locuteur natif."
 contributors: [editor]
 ai_assist:
@@ -73,6 +73,8 @@ L'IA dans l'enseignement de la gestion est un volet [[discipline-specific-aied|d
 - **Enseigner l'IA comme élément de conception de processus à part entière.** [[ai-decision-checkpoints-bpm-education-2026|Jalali (2026)]] place un point de contrôle des décisions d'IA à chaque phase du cycle de vie de la gestion des processus d'affaires, dans six modules d'un cours de 152 étudiants, si bien que les étudiants construisent un agent fonctionnel de prise en charge par LLM puis découvrent, à un point de contrôle, que le véritable goulot d'étranglement est une file d'attente à deux personnes pour les enquêtes anti-fraude.
 
 ## Enseignement de l'économie et du management
+
+L'enseignement du management peut traiter l'IA générative comme un acteur sociotechnique dont les risques sont gouvernés à l'échelle de l'infrastructure, de la classe et du programme, plutôt que comme un outil de salle de classe. [[puri-reimagining-teaching-curriculum-age-multi-2026|Puri et coll. (2026)]] associent la théorie de l'acteur-réseau à la pédagogie critique pour soutenir que les invites, les grilles d'évaluation, les paramètres par défaut des plateformes et les contrats d'approvisionnement redistribuent l'agentivité, et proposent cinq propositions testables ainsi que des leviers tels que l'évaluation par preuves de processus, les notes de divergence et des recommandeurs attentifs à la diversité. L'article est conceptuel et les propositions restent non testées.
 
 L'IA dans l'enseignement de la gestion couvre l'**économie** et le **management** comme disciplines centrales. La recherche se concentre sur les dimensions pédagogiques et curriculaires (comment l'IA est enseignée et utilisée dans les programmes de gestion) et sur la dimension de préparation professionnelle (préparer les étudiants à des lieux de travail intégrant l'IA). Les thèmes clés incluent la [[ai-literacy|littératie en IA]], l'application de l'[[generative-ai|IA générative]] aux diverses fonctions de l'entreprise, les considérations [[ethics|éthiques]] et d'[[academic-integrity|intégrité]], et la refonte du [[curriculum-design|programme]] et de l'[[assessment|évaluation]] pour refléter la pratique professionnelle intégrant l'IA.
 

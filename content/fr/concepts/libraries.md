@@ -1,7 +1,7 @@
 ---
 title: "Bibliothèques"
 created: "2026-11-05T03:45:00-05:00"
-updated: "2026-12-17T13:44:20-05:00"
+updated: "2026-12-25T23:03:30-05:00"
 type: concept
 foundations: [information-and-media-literacy, ai-literacy]
 technology: [generative-ai, llm, recommender-systems-and-learning-paths, knowledge-graph]
@@ -31,7 +31,7 @@ connected_concepts: [information-and-media-literacy, librarians, ai-literacy, di
 connected_articles: [kolawole-ai-library-employment-competencies-review-2026, ogungbo-ai-library-services-integrative-review-2026, ayinde-ai-academic-libraries-systematic-review-2026, mirza-arif-ai-literacy-information-literacy-review-2026, jabeen-lux-ai-information-literacy-scientometric-2026, lund-ai-information-seeking-chatbots-libraries-2026, huang-genai-academic-information-resources-2026, dada-librarians-information-literacy-ai-nigeria-2026, chibidi-perceived-benefits-constraints-artificial-intelligence-2026]
 translation_of: "concepts/libraries"
 translation_note: "Cette page est une traduction automatique de la page anglaise, non relue par un locuteur natif."
-source_updated: "2026-12-15T07:57:47-05:00"
+source_updated: "2026-12-21T09:39:18-05:00"
 ---
 
 *Cette page est une traduction automatique de la page anglaise, non relue par un locuteur natif.*
@@ -83,6 +83,7 @@ La fonction la plus ancienne de la bibliothèque — fournir un accès que les i
 - **Gardez une voie d'escalade humaine dans tout service d'IA.** Les preuves soutiennent l'IA pour la recherche documentaire et la rédaction, et le personnel humain pour le jugement sur les sources ; les conceptions qui effacent le second pour développer le premier retirent ce que les usagers ne peuvent obtenir ailleurs.
 - **Instrumentez le déplacement de la recherche plutôt que de l'enquêter.** Les journaux de prêt et de découverte existent déjà ; une bibliothèque qui les associe aux données d'enseignement en saura plus sur l'effet de l'IA qu'une enquête ponctuelle auprès des étudiants ne peut le montrer.
 - **Ne présentez pas la littératie en IA comme une littératie informationnelle.** Elles partagent le personnel et les cadres mais diffèrent dans ce qui est évalué ; les confondre produit un programme qui ne mesure ni l'une ni l'autre.
+- Les études sur les bibliothèques décrivent généralement des universités ; un compte rendu d'école normale montre à quoi ressemblent les mêmes barrières d'acceptation là où l'usage est presque absent. [[chibidi-perceived-benefits-constraints-artificial-intelligence-2026|Chibidi et Magwa (2026)]] ont interrogé du personnel de bibliothèque, des experts en TIC et des étudiants dans trois collèges de la province de Masvingo, au Zimbabwe, et ont utilisé qualitativement le modèle d'acceptation de la technologie. Les participants anticipaient l'automatisation, la recherche documentaire, la recommandation et la référence en continu, mais nommaient une connectivité faible, un matériel ancien, un financement mince et une capacité de personnel insuffisante comme contraintes.
 
 ## Idées fausses courantes
 

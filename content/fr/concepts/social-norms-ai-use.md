@@ -1,7 +1,7 @@
 ---
 title: Normes sociales de l'usage de l'IA
 created: "2026-09-23T09:54:12-04:00"
-updated: "2026-12-17T13:44:20-05:00"
+updated: "2026-12-25T23:03:30-05:00"
 connected_faqs: [course-ai-policy, reduce-ai-cheating, should-we-use-ai-detectors]
 type: concept
 foundations: [framing-ai-use-for-students, learner-identity]
@@ -13,7 +13,7 @@ audience: [instructors, administrators]
 level: [higher ed]
 confidence: medium
 translation_of: concepts/social-norms-ai-use
-source_updated: "2026-12-15T20:30:00-05:00"
+source_updated: "2026-12-24T09:19:38-05:00"
 translation_note: "Cette page est une traduction automatique de la page anglaise, non relue par un locuteur natif."
 contributors: [editor]
 ai_assist:
@@ -79,9 +79,13 @@ Les normes sont locales, et les preuves sur la mesure de ce caractère local son
 
 La couche de la classe peut aussi contredire la couche du document dans un même cours. [[sobo-cheating-competing-ai-marketing-literacy-2025|Des entretiens avec des étudiants en marketing]] ont constaté que les normes entre pairs et la volonté de « ne pas prendre de retard » menaient l'adoption, le bouche-à-oreille étant décrit comme la plus grande promotion que l'IA ait eue, soutenu par la crainte de rester à la traîne. La même étude a enregistré une contradiction que les enseignants reconnaîtront : certains cours exigeaient l'IA tandis que le syllabus l'interdisait, et l'encouragement en classe d'un enseignant ne survivait pas toujours jusque dans la politique écrite. Lorsque les deux sont en désaccord, les étudiants traitent la norme parlée comme la norme opératoire, et le syllabus comme un passif à gérer.
 
+Les normes semblent aussi fabriquer de la dépendance. [[wang-hou-genai-dependency-sociotechnical-2026|Wang, Hou et Goel (2026)]] ont interrogé 20 utilisateurs fréquents d'IA générative et ont constaté que la normalisation entre pairs, les attentes de charge de travail supposant l'usage de l'IA et une « course » compétitive rendaient la non-utilisation coûteuse, tandis que les compétences déléguées s'affaiblissaient et créaient de nouveaux besoins de l'outil.
+
 Le [[group-work|travail de groupe]] est le lieu où les normes informelles font le plus de travail, parce que l'unité notée est collective. [[chen-zou-genai-group-assessment-agency-2026|Une étude de 52 enseignants en formation initiale]] répartis en 15 groupes de discussion a identifié des schémas distincts plutôt qu'une ligne unique allant de l'enthousiasme à l'évitement, les groupes négociant ce qui comptait comme assistance légitime en l'absence d'une règle partagée. Tout étudiant qui a vu un groupe se mettre discrètement d'accord sur l'usage de l'IA par un membre a vu une norme s'écrire en temps réel, sans processus politique et généralement sans trace.
 
 ## Éthique formelle, normes vécues
+
+Les étudiants en sciences sociales et en humanités soutiennent une politique claire sur l'IA tout en doutant que l'IA améliore l'équité. [[shehata-exploring-social-sciences-humanities-student-2026|Shehata et coll. (2026)]] ont interrogé 255 étudiants de l'université Sultan Qaboos avec la théorie de l'action raisonnée. L'usage des outils d'IA était le prédicteur le plus fort des attitudes favorables et des intentions futures ; la sensibilisation prédisait les attitudes mais pas les intentions, et la préoccupation pour la vie privée était positivement associée aux attitudes favorables. Les étudiants convenaient que l'IA fait gagner du temps et améliore la qualité du travail, soutenaient la gouvernance et doutaient des bénéfices pour l'intégrité. Leur compréhension conceptuelle était modérée, et l'enquête transversale ne peut pas établir de direction.
 
 La littérature professionnelle sur l'éthique de l'IA et la norme de classe qu'elle est censée atteindre s'éloignent l'une de l'autre, et l'écart est documenté. [[agarwal-ethical-values-norms-aied-2026|Une revue systématique des valeurs et normes éthiques]] a extrait les normes de 15 articles et les a projetées sur quatre ensembles de [[stakeholders|parties prenantes]] issus de Smuha (2022). Les développeurs ont reçu le plus de normes, suivis des instituts éducatifs et des régulateurs. Les utilisateurs finaux ont reçu les normes les moins nombreuses et les moins actionnables, aucune norme ne traitant directement les étudiants sur la non-discrimination, la gestion des données ou l'adéquation éducative, et les voix étudiantes étant essentiellement absentes du matériau.
 

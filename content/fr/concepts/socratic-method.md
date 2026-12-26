@@ -2,7 +2,7 @@
 connected_resources: [matt-pocock-skills, context-aideatext]
 title: "La méthode socratique"
 created: "2026-08-09T07:47:05-04:00"
-updated: "2026-12-19T13:30:44-05:00"
+updated: "2026-12-25T23:03:30-05:00"
 type: concept
 foundations: [ai-education, critical-thinking]
 pedagogy: [metacognition, scaffolding]
@@ -12,7 +12,7 @@ audience: [learners]
 level: [higher ed]
 confidence: high
 translation_of: concepts/socratic-method
-source_updated: "2026-12-18T06:13:28-05:00"
+source_updated: "2026-12-22T09:10:35-05:00"
 translation_note: "Cette page est une traduction automatique de la page anglaise, non relue par un locuteur natif."
 contributors: [editor]
 ai_assist:
@@ -86,6 +86,8 @@ Une étude de cas de conception dans un programme de certification des enseignan
 
 ## Preuves d'efficacité
 
+Un chatbot socratique peut soutenir l'apprentissage autorégulé seulement lorsqu'il est intégré au cours et lié aux routines d'étude existantes. [[hilliger-gai-chatbot-scaffolding-self-regulated-2026|Hilliger et al. (2026)]] rapportent une étude de conception sur trois ans, en trois cycles, dans un cours universitaire chilien, évoluant de rappels de planification par courriel et SMS vers un tuteur web à invites configurables par l'enseignant et à tableau de bord d'analyse de l'apprentissage. Les étudiants appréciaient un étayage lié au cours et un dialogue plus chaleureux, mais une minorité seulement a utilisé la version finale et la plupart des interactions étaient brèves. Les auteurs traitent la métacognition et la compétence dialogique comme des préalables, et l'étude ne teste pas d'effets causaux sur les résultats.
+
 Un chatbot socratique personnalisé déployé dans un cours d'introduction à la mécanique à forte cohorte (150 étudiants de première année en [[stem-education|STIM]]) a produit des gains de raisonnement mesurables :
 
 | Indicateur | Résultat |
@@ -107,11 +109,18 @@ L'écart entre les « compétences fondées sur les connaissances » (4.0/5) et 
 - Certains étudiants peuvent rester enfermés dans des boucles socratiques sans résolution
 - La livraison peut varier davantage que la conception ne le précise. Dans un cours de C++, l'item demandant si le chatbot posait des questions réflexives ou d'application était le plus bas et le plus variable de l'enquête, à 3.86 sur 5 (ÉT 1.24), ce que les auteurs lisent comme une livraison inégale de ce que l'invite système nommait ([[jackson-ai-chatbots-learning-assistants-cs-2026|Jackson, Mware et Jiang (2026)]]).
 
+Le guidage socratique peut approfondir une explication tout en relâchant le contrôle de l'exactitude. Parmi 13 étudiants de premier cycle en technologies de l'information, [[ferino-socraticllm-se-education-2026|Ferino et al. (2026)]] ont constaté que les étudiants socratiques parvenaient à des explications de code plus profondes avec moins d'invites, mais qu'un seul des cinq ayant déclaré avoir corrigé un bogue réussissait tous les cas de test, contre trois sur cinq dans le groupe à réponse directe.
+
 ### Un contre-résultat : l'accès sans restriction peut surpasser les modes contraints
 
 Toutes les données probantes ne vont pas dans le sens de la contrainte de l'IA. [[socratic-nuclear-ai-learning|Socrates went Nuclear (Clin Deffarges, Kosmyna & Maes, 2026)]], une étude EEG randomisée portant sur 50 participants, comparant un chatbot sans restriction de type ChatGPT, un mode socratique à indices seuls et un mode adaptatif à questions limitées sur une tâche d'apprentissage de la sécurité nucléaire, a montré que le **chatbot sans restriction produisait des gains d'apprentissage supérieurs** à ceux des deux modes contraints (*p* < .03, *d* > 0.80) — alors même que la **condition adaptative générait un [[student-engagement|engagement cognitif]] mesuré par EEG significativement plus élevé** (*p* = .018). Ce résultat complique l'hypothèse selon laquelle une interaction pédagogiquement contrainte (socratique) produit toujours un apprentissage plus profond : pour l'acquisition factuelle à court terme, le libre accès l'a emporté, tandis que la restriction de l'accès a accru l'engagement cognitif mesuré sans le convertir en gains supérieurs au test immédiat. C'est un point de calibrage utile, à mettre en regard des résultats plus forts en matière de [[learning-gains|résultats d'apprentissage]] présentés plus haut : la contrainte peut stimuler l'engagement, mais la traduction de l'engagement en rétention n'est pas automatique, et une contrainte excessive peut simplement frustrer les apprenants en quête de réponses.
 
 Le soutien causal le plus fort en faveur de la contrainte pointe dans la direction opposée : dans une revue portant sur le [[k-12|primaire et le secondaire]], les lycéens utilisant un chatbot généraliste ont obtenu environ 17% de moins aux examens finaux à livres fermés que leurs pairs sans accès à l'IA, tandis qu'un robot de tutorat spécialisé, proposant des indices gradués et refusant de donner les réponses directement, a atténué cette chute ([[stanford-evidence-base-ai-k12-2026|Stanford SCALE Initiative (2026)]]).
+
+
+Un outil d'évaluation socratique facultatif peut amortir les baisses sans élever tous les résultats. [[lee-socratic-mind-impact-novel-genai-2026|Lee et al. (2026)]] ont mené une quasi-expérience à méthodes mixtes dans un cours de CS1 en ligne, avec 171 étudiants réalisant un devoir dialogique soit à l'unité 3, soit à l'unité 4. Les étudiants déclaraient un engagement élevé, mais l'apprentissage perçu suivait l'affect et l'engagement plus que les mesures de journal ; une exposition plus précoce réduisait les baisses de score aux quiz, concentrées chez les étudiants les moins performants, et n'améliorait pas les tests d'unité ouverts.
+
+L'alignement sur le domaine peut décider qui en profite. [[bereznikova-influence-socratic-dialogue-genai-thinking-2026|Bereznikova, Theophilou et Hernández-Leo (2026)]] ont mené un atelier intra-sujets avec 80 étudiants et enseignants du supérieur, donnant à chacun six minutes d'invites socratiques sur un sujet général et six minutes sur un sujet de leur propre champ. L'auto-évaluation de la pensée critique augmentait davantage après le dialogue propre au domaine, le gain étant rapporté par les enseignants et les étudiants de premier cycle mais pas par les étudiants de master ; la compétence technique perçue et la confiance ne changeaient pas. Comme les résultats étaient auto-déclarés et que le dispositif n'avait pas de condition témoin, le résultat est un indice sur l'alignement sur le domaine plutôt qu'une démonstration que le dialogue socratique se transfère.
 
 - **Un tuteur socratique doté du contexte complet peut être jugé le pire de quatre.** Dans un [[rct|essai randomisé]] 2×2 mené auprès de 132 étudiants en introduction à Python, l'assistant GPT-4o utilisant le questionnement socratique avec le contexte complet du problème a obtenu un score significativement plus faible sur le soutien à la réalisation de la tâche (rang moyen 48.63, μ = 3.53) que les variantes à instruction directe et sans contexte (χ²(3) = 12.14, p = .007). Il a affiché la tendance la plus élevée au stress interactionnel et à l'utilisation externe de LLM (23% contre 15% dans l'ensemble), et a produit le plus petit nombre d'explications post-tâche témoignant d'une compréhension complète (48%). Les conditions socratiques ont envoyé davantage de requêtes (μ = 11.1 par problème sans contexte), ce que [[guardrails-ai-teaching-assistants-programming-2026|Eastwood et al. (2026)]] interprètent comme des réponses retenues forçant des allers-retours supplémentaires plutôt qu'une lutte productive.
 

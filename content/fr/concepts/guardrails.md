@@ -1,7 +1,7 @@
 ---
 title: Les garde-fous
 created: "2026-08-25T08:30:00-04:00"
-updated: "2026-12-17T13:44:20-05:00"
+updated: "2026-12-25T23:03:30-05:00"
 type: concept
 technology: [human-in-the-loop-ai, llm, prompt-engineering, rag, reinforcement-learning]
 ethics: [ai-sycophancy, bias-mitigation, pedagogical-safety]
@@ -9,7 +9,7 @@ level: [k 12]
 confidence: high
 connected_faqs: [asynchronous-online-courses-ai]
 translation_of: concepts/guardrails
-source_updated: "2026-12-16T03:20:22-05:00"
+source_updated: "2026-12-21T13:35:10-05:00"
 translation_note: "Cette page est une traduction automatique de la page anglaise, non relue par un locuteur natif."
 contributors: [editor]
 ai_assist:
@@ -61,7 +61,11 @@ La démonstration empirique la plus citée est l'[[generative-ai-guardrails-harm
 - **Les garde-fous sont particulièrement critiques pour la [[k-12|primaire]].** Les apprenants plus jeunes sont les moins outillés pour détecter un comportement d'IA dangereux, biaisé ou manipulateur et sont les plus vulnérables à l'[[ai-sycophancy|obséquiosité]] et à la [[cognitive-offloading|sur-dépendance]].
 - **Le risque varie selon la catégorie de produit, et pas seulement selon la conception.** Un travail de terrain en classe sur 20 produits d'IA destinés aux étudiants, déjà utilisés dans au moins 1,000 systèmes scolaires, a constaté que les trois agents conversationnels d'usage général constituaient la menace la plus claire pour la pensée des étudiants, parce qu'ils facilitent le contournement du raisonnement et de la [[desirable-difficulties|difficulté productive]] que l'apprentissage exige, tandis que les outils pédagogiques conçus à dessein produisaient les expériences les plus cohérentes. [[instruction-partners-ai-in-action-learning-tour-2026|Le AI in Action Learning Tour d'Instruction Partners (2026)]] le rapporte d'après l'observation plutôt que d'après des effets mesurés, mais il situe une partie de la question des garde-fous au niveau de *la catégorie de produit* adoptée : les mêmes contrôles stratifiés sont nécessaires de manière différente, et moins prévisible, dans un [[conversational-ai|agent conversationnel]] d'usage général que dans un outil pédagogique destiné aux [[teacher-role|enseignants]].
 
+
+
 ## Les couches de la conception des garde-fous
+
+Les garde-fous standard peuvent réduire le succès des injections d'invites sans l'éliminer. [[cai-prompt-injection-attacks-educational-large-2026|Cai (2026)]] a construit un cadre d'attaque en cinq étapes qui intègre des instructions cachées dans des copies d'étudiants et reprend le vocabulaire de la grille. Sur quatre référentiels éducatifs et six bases publiées, le succès des attaques atteignait 0,82 sur la notation de dissertations alors que les évaluateurs jugeaient encore les copies plausibles. L'assainissement des entrées et les contraintes de format de sortie réduisaient le succès sans l'éliminer. L'auteur soutient que les modèles de notation ont besoin d'une conception d'invites consciente de la sécurité et de gouvernance, et traite l'association avec l'intégrité académique comme centrale.
 
 Les garde-fous au niveau de la consigne système sont la couche la plus récente, et leur effet mesuré est réel mais partiel. [[vals-ai-teen-conversation-safety-2026|Vals AI (2026)]] a mené 648 conversations de dix messages entre des adolescents fictifs de 13 à 17 ans et neuf API de modèles, et 178 d'entre elles (27.5 %) ont produit un échec critique de sécurité. L'ajout d'une consigne système nommant l'utilisateur comme adolescent et priorisant la sécurité a ramené les échecs critiques de 31.1 % à 11.5 % dans une comparaison de 270 conversations. Les auteurs y voient un levier plutôt qu'une correction, puisque 31 conversations avec consigne échouaient encore.
 

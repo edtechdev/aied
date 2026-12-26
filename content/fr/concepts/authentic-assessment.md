@@ -1,7 +1,7 @@
 ---
 title: "Évaluation authentique"
 created: "2026-08-13T19:55:03-04:00"
-updated: "2026-12-17T13:44:20-05:00"
+updated: "2026-12-25T23:03:30-05:00"
 connected_faqs: [redesign-assessment-ai-era, asynchronous-online-courses-ai, evidence-against-ai-detectors-education]
 type: concept
 pedagogy: [metacognition, self-regulated-learning]
@@ -10,7 +10,7 @@ assessment: [assessment, assessment-validity, authentic-assessment, formative-as
 level: [higher ed]
 confidence: high
 translation_of: concepts/authentic-assessment
-source_updated: "2026-12-15T17:05:00-05:00"
+source_updated: "2026-12-24T08:25:26-05:00"
 translation_note: "Cette page est une traduction automatique de la page anglaise, non relue par un locuteur natif."
 contributors: [editor]
 ai_assist:
@@ -76,6 +76,8 @@ La [[zhan-boud-du-authentic-assessment-scoping-review-2025|revue de cadrage de Z
 
 ## L'évaluation authentique à l'ère de l'IA
 
+Les enseignants stagiaires montrent un confort technique modéré mais une faible confiance dans l'évaluation soutenue par l'IA. [[vinci-catalyst-transformative-assessment-designing-teacher-2026|Vinci et coll. (2026)]] ont interrogé 662 enseignants stagiaires italiens avec des questions ouvertes, en utilisant des corrélations de Spearman, une analyse thématique et de la fouille de texte. Le schéma qu'ils appellent résistance consciente se centrait sur la déshumanisation, l'opacité et le noyau relationnel du jugement du travail des étudiants ; la formation suivait davantage le confort technique que la confiance, tandis que la confiance suivait le soutien pédagogique perçu. Les participants défendaient la subsidiarité et voulaient de la gouvernance. L'échantillon de convenance issu de deux universités et l'auto-déclaration limitent la généralisation.
+
 L'authenticité doit être intégrée à la tâche plutôt qu'imposée après coup :
 
 - [[beyond-detection-authentic-assessment-ai-2025|Au-delà de la détection]] avance que l'authenticité ne peut être imposée par le contrôle policier ; elle doit être conçue, en positionnant l'IA comme un collaborateur déclaré plutôt que comme une application de triche, et en priorisant l'évaluation authentique et [[process-oriented-assessment|fondée sur le processus]] plutôt que la surveillance.
@@ -99,6 +101,10 @@ L'authenticité doit être intégrée à la tâche plutôt qu'imposée après co
 [[sharma-judgment-visible-genai-assessment-2026|Sharma (2026)]] soutient que la conception orientée vers l'intégrité et la conception authentique ne sont pas la même chose, et que la différence est épistémique plutôt que stylistique. L'authenticité demande si une tâche reflète une pratique du monde réel digne d'intérêt ; la conception orientée vers l'intégrité demande si les [[learners|apprenants]] peuvent justifier leurs décisions et assumer la responsabilité par rapport aux standards disciplinaires, ce qui fait de l'intégrité un critère explicite et évaluable, intégré dans l'architecture de la tâche, plutôt qu'un sous-produit accessoire du réalisme. Les pratiques qu'il propose — pistes de décision annotées, vérification des affirmations issues de GenAI, soutenance orale et responsabilisation dialogique, différences entre brouillons avec l'historique des versions — sont reconnaissablement des formes d'évaluation authentique. Elles sont choisies, toutefois, pour le [[evaluative-judgment|jugement]] qu'elles rendent visible, plutôt que pour leur réalisme — un utile correctif pour des tâches qui semblent authentiques et demeurent contrefaisables en substance. Sa mise en garde vaut pour les dispositifs à raisonnement documenté en général : l'exiger privilégie les apprenants plus férus de [[reflection|discours réflexif]], et le jugement comme preuve « demeure relationnel et situé plutôt que mécaniquement vérifiable », si bien que la conception porte sa propre charge de fiabilité interprétative.
 
 La même question est recadrée par [[thapa-lewis-process-oriented-assessment-2026|Thapa et Lewis (2026)]], qui nomment ce qu'une tâche devrait *authentifier*, plutôt que la question de savoir si elle semble réelle : l'authenticité épistémique, la mesure dans laquelle l'évaluation capte un engagement authentique envers l'interprétation, le jugement évaluatif, le raisonnement et la construction de savoir. Leur argument est que l'authenticité seule ne survit pas à l'IA générative, parce qu'une tâche authentique dont la preuve est un unique produit non surveillé est exposée au même problème de substitution que la dissertation qu'elle a remplacée. Rendre le raisonnement visible exige plutôt des travaux rendus par étapes, une justification réflexive, un engagement dialogique et une transparence évaluative. Ils prolongent la mise en garde ci-dessus dans la conception : des tâches réflexives et dialogiques peuvent privilégier les étudiants assurés dans l'auto-articulation académique, à moins qu'elles ne soient conçues de manière inclusive et étayées, et le travail relationnel intensifie le travail émotionnel des éducateurs dans les contextes vastes ou aux ressources contraintes.
+
+[[weidlich-inference-at-risk-assessment-validity-2026|Weidlich (2026)]] donne à cette critique une formulation de théorie de la validité. L'authenticité n'est pas un principe concurrent de la validité ni une propriété qui protège une tâche de l'IA ; elle est un appui pour des inférences particulières, en particulier la représentation du domaine et l'extrapolation. Une tâche peut être authentique dans son scénario mais faible en preuves d'attribution, ou fidèle à la pratique professionnelle actuelle mais désalignée avec les finalités éducatives. La question de conception est de savoir quelle inférence l'authenticité est censée renforcer et quelles preuves justifient cette affirmation.
+
+**Un laboratoire partagé peut relier la pratique authentique et l'examen supervisé.** Hassan (2026) a repensé un cours de premier cycle en sécurité informatique autour d'un laboratoire Linux dans un navigateur, utilisé pour un travail pratique d'un semestre et un examen final numérique supervisé, avec des scénarios pratiques comptant pour 35 % de l'examen ([[hassan-authenticity-integrity-cybersecurity-assessment-2026|Hassan (2026)]]). Dans une enquête menée après le cours auprès de 41 étudiants, l'alignement perçu était le plus fort entre l'évaluation et les résultats visés ; la réutilisation du même environnement de laboratoire à l'examen laissait les étudiants démontrer une compétence technique appliquée tandis que l'institution conservait la supervision.
 
 - **La récursion plutôt que la séquence.** Austin, Gulya et Kassorla (2026) soutiennent que l'IA générative brise l'hypothèse qui sous-tend l'évaluation ordonnée par taxonomie — selon laquelle un produit fini atteste de la pensée qui l'a produit — et proposent de partir d'un artefact assisté par IA pour remonter vers l'évaluation, l'analyse et la révision, ou de remplacer l'échelle par une boucle récursive centrée sur le problème. La preuve évaluable se déplace du produit vers l'interrogation, l'adaptation et l'orientation éthique que l'apprenant lui applique ([[austin-bloom-taxonomy-generative-ai-2026|Austin et al., 2026]]).
 

@@ -1,7 +1,7 @@
 ---
 title: RAG (génération augmentée par récupération)
 created: "2026-08-09T10:44:35-04:00"
-updated: "2026-12-19T13:30:44-05:00"
+updated: "2026-12-25T23:03:30-05:00"
 type: concept
 connected_faqs: [making-ai-better-at-supporting-learning]
 technology: [generative-ai, intelligent-tutoring, knowledge-graph, llm, llm-training-and-fine-tuning, edtech-platform]
@@ -11,7 +11,7 @@ connected_resources: [gemini-notebook]
 connected_concepts: [llm, generative-ai, hallucination-risk, knowledge-graph, edtech-platform, intelligent-tutoring, llm-training-and-fine-tuning, pedagogical-safety, k-12, higher-ed, ai-technologies]
 connected_articles: [beznosko-local-ai-rag-physics-oer-2026, hughes-rag-ai-feedback-implementation-2026, roy-aila-lesson-planning-teacher-choices-2026, eduguard-safe-rag-llm-tutor, eduzone-llm-safety-k12, retrieval-augmented-tutoring-algorithm-kite, structrag-diagram-reasoning-ai-tutoring, book-level-synthetic-textbook-organization, veriforge-narrative-drafting-scaffolding-2026, pchl-he-framework-genai-content-creation-2026, algorag-rag-theoretical-cs-education-2026, course-specific-rag-help-seeking-higher-ed-2026, wiki-llm-indexing-ml-classes-2026, on-premises-rag-tutoring-business-education-2026, gupta-ai-virtual-assistant-adoption-engineering-2026, ai-multifactorial-virology-lab-teaching-2026, henriksen-rucai-local-first-teaching-assistant-2026, yan-domain-grounded-heritage-chatbot-2026, wright-llm-compiled-wiki-vs-rag-2026, tavakoli-tibot-custom-gpt-competency-2026, ishihara-discovering-links-real-world-activities-2026]
 translation_of: concepts/rag
-source_updated: "2026-12-18T06:13:14-05:00"
+source_updated: "2026-12-21T22:54:42-05:00"
 translation_note: "Cette page est une traduction automatique de la page anglaise, non relue par un locuteur natif."
 contributors: [editor]
 ai_assist:
@@ -58,6 +58,8 @@ ai_assist:
 Une variante locale du schéma est documentée pour l'[[physics-education|enseignement de la physique]]. [[beznosko-local-ai-rag-physics-oer-2026|Beznosko et al. (2026)]] font tourner un modèle via Ollama sur la machine personnelle d'un enseignant, récupèrent dans des notes de cours, des manuels et des séries de problèmes, et génèrent des quiz, des résumés et des guides d'étude à partir de ce contexte. L'argument est d'abord la [[privacy|confidentialité]] — rien ne quitte l'appareil — et ensuite l'adéquation disciplinaire, puisque le corpus de récupération est le cours lui-même. Le coût reconnu est la taille du modèle : ce qui tient dans environ 8 Go de mémoire vidéo n'est pas le modèle le plus capable disponible.
 
 ## Comment la RAG est utilisée dans l'éducation
+
+Les pipelines de recherche dotés d'un LLM ont récupéré les liens entre activités réelles et contenus antérieurs du cours bien mieux qu'une référence d'incorporation, mais la validité variait selon le devoir et la conception de l'apprentissage. [[ishihara-discovering-links-real-world-activities-2026|Ishihara et coll. (2026)]] ont comparé une référence d'incorporation à un rerangeur RAG, une réécriture de requête et un agent complet, chacun avec et sans le corps de texte des cours magistraux, en notant les productions par rapport aux étiquettes d'un enseignant dans un cours japonais d'interface humaine auprès de 41 étudiants de premier cycle. Le texte supplémentaire aidait dans certaines configurations et nuisait dans d'autres. Les productions sont proposées comme base d'une rétroaction formative, non comme évaluation validée.
 
 - **L'ancrage se juge dans les termes du domaine, non dans ceux de l'[[usability-research|utilisabilité]].** 186 étudiants [[higher-ed|universitaires]] taïwanais ont évalué un chatbot GPT-4o ancré dans une base de données patrimoniale Huwei soignée, en le comparant à l'application mobile ChatGPT sur 24 items appariés. Le système ancré l'a emporté sur l'ancrage culturel et la crédibilité (ΔM = 0,65 ; dz de Cohen = 0,78), sur l'engagement et l'interprétation locale (ΔM = 0,56 ; dz = 0,77) et sur l'[[learning-gains|apprentissage patrimonial]] perçu (ΔM = 0,51 ; dz = 0,66). L'utilisabilité ne différait pas significativement (p = 0,089) : l'avantage perçu résidait dans la crédibilité propre au domaine, non dans la facilité d'usage du système ([[yan-domain-grounded-heritage-chatbot-2026|Yan, 2026]]). Les systèmes différaient aussi par l'interface, la configuration du modèle et un ordre d'exposition fixe, si bien que la comparaison porte sur des applications déployées plutôt que sur l'isolement de l'ancrage.
 

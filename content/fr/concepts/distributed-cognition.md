@@ -1,7 +1,7 @@
 ---
 title: "Cognition distribuée"
 created: "2026-08-16T09:22:41-04:00"
-updated: "2026-12-17T13:44:20-05:00"
+updated: "2026-12-25T23:03:30-05:00"
 type: concept
 foundations: [agency, cognitive-offloading, human-ai-collaboration]
 pedagogy: [distributed-cognition, embodied-learning, learning-theories, metacognition, situated-learning]
@@ -9,7 +9,7 @@ confidence: high
 connected_concepts: [learning-theories, cognitive-offloading, embodied-learning, situated-learning, human-ai-collaboration, agency, metacognition, self-regulated-learning, constructivist, collaborative-learning, ai-education]
 connected_articles: [hao-human-ai-collaborative-problem-solving-cognition, niari-ai-pedagogical-mediator-collaborative-learning, ai-cognitive-partner-co-regulation-learning, ensemble-cognition-philosophy-ai-education, elsayed-pedagogical-symbiosis-posthuman-learner, fowlin-operationalizing-learning-principles-ai, cognitive-commons-ai-expertise-regeneration, choi-teacher-ai-interaction-lesson-design-2026, xu-genai-collaborative-space-2026, cognitive-distribution-student-genai-interaction-2026, akgun-toker-genai-critical-thinking-transactive-memory-2026, schlauch-sociomaterial-literacy-postdigital-design-2026, rivera-novoa-genai-extended-cognition-2026, grechkosei-cognitive-offloading-llms-2027, falloon-human-machine-knowledge-building-reconceptualising-2026, bolognesi-abstraction-embodiment-cognitive-delegation-language-2026, westerbeek-cognitive-resilience-distributed-cognition-2026]
 translation_of: concepts/distributed-cognition
-source_updated: "2026-12-15T17:05:00-05:00"
+source_updated: "2026-12-24T07:35:56-05:00"
 translation_note: "Cette page est une traduction automatique de la page anglaise, non relue par un locuteur natif."
 contributors: [editor]
 ai_assist:
@@ -44,6 +44,12 @@ ai_assist:
 C'est un concept de théorie de l'apprentissage au sein du fil [[learning-theories|théories de l'apprentissage]], étroitement apparenté à l'[[embodied-learning|apprentissage incarné]], à l'[[situated-learning|apprentissage situé]] et au [[cognitive-offloading|délestage cognitif]]. La cognition distribuée (DCog), issue des travaux d'Edwin Hutchins et de ses collègues, décrit comment des processus cognitifs tels que la mémoire, le raisonnement et la [[problem-solving|résolution de problèmes]] se répartissent entre de multiples agents et systèmes matériels plutôt que de résider dans une seule tête. Dans l'[[ai-education|IA en éducation]], cela importe parce que les systèmes d'IA fonctionnent de plus en plus comme de véritables partenaires cognitifs qui portent une part de la charge de pensée, ce qui pose la question de *l'endroit* où l'apprentissage se produit réellement et de *qui* est responsable.
 
 ## Comment l'IA déplace la distribution de la cognition
+
+**Concevoir pour la résilience cognitive.** Westerbeek (2026) traite la cognition distribuée comme une prémisse de conception : parce que les outils ont toujours été constitutifs de la pensée, la question est de savoir quelle médiation est utilisée, à quel moment développemental, et si les apprenants restent des participants responsables ([[westerbeek-cognitive-resilience-distributed-cognition-2026|Westerbeek (2026)]]). Son cadre à neuf principes combine friction délibérée, évaluation visible du processus, rappel, provenance cognitive et un cycle d'IA borné en quatre phases ; il soutient que la conception pédagogique seule ne peut maintenir la résilience face aux incitations commerciales sans [[governance|gouvernance]] ni [[regulation|réglementation]].
+
+L'abstraction a deux dimensions dissociables, la concrétude conceptuelle et la spécificité catégorielle, et les déléguer à des modèles de langue distribue le travail cognitif de façon inégale. [[bolognesi-abstraction-embodiment-cognitive-delegation-language-2026|Bolognesi (2026)]] soutient que la concrétude suit l'ancrage sensorimoteur tandis que la spécificité se calibre en interaction par rapport au terrain commun, avec des gradients opposés selon les domaines. Déléguer le travail de l'abstraction est une forme d'externalisation cognitive plus forte là où le sens vit dans la langue, tandis que déléguer l'évaluation peut glisser vers l'abandon cognitif. L'analyse est théorique et les prédictions ne sont pas testées.
+
+La construction partagée des connaissances a besoin d'une division du travail, pas d'une mesure unique de l'aide de l'IA. [[falloon-human-machine-knowledge-building-reconceptualising-2026|Falloon et Jones (2026)]] proposent trois zones qui se chevauchent, alignées sur une taxonomie de Bloom révisée : une zone de calcul pour chercher, résumer et calculer ; une zone de collaboration pour l'invite dialogique itérative ; et une zone de jugement où le raisonnement humain décide de l'usage. Le modèle étend la théorie de l'amélioration des idées à un partenaire non humain et envisage la littératie en IA comme une collaboration humain-IA exigeant l'ingénierie d'invites et la littératie informationnelle. C'est une théorisation construite à partir d'un petit ensemble d'articles et de commentaires.
 
 Les systèmes d'IA génératifs et interactifs redistribuent le travail cognitif de façons que les outils antérieurs ne permettaient pas. Plusieurs dimensions de ce déplacement importent :
 

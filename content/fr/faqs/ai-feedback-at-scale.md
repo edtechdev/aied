@@ -1,7 +1,7 @@
 ---
 title: "Comment l'IA peut-elle m'aider à donner de meilleures rétroactions à grande échelle ?"
 created: "2026-09-22T19:12:18-04:00"
-updated: "2026-12-25T23:03:42-05:00"
+updated: "2026-12-25T23:03:30-05:00"
 type: faq
 connected_faqs: [writing-instruction-ai-best-practices, checking-whether-educational-ai-works, ai-save-instructor-time, when-should-an-ai-tutor-help, ai-diagnosing-student-misconceptions, developing-ai-tutor, evaluating-ai-interventions-methods, check-learning-after-ai-feedback]
 connected_podcasts: [compressed-to-the-middle, correct-answer-trap]
@@ -15,7 +15,7 @@ audience: [instructors, assessment designers, assessment professionals, instruct
 level: [higher ed, secondary]
 connected_concepts: [feedback, feedback-literacy, ai-feedback-quality, formative-assessment, evaluative-judgment]
 pedagogy: [transfer-of-learning, icap-framework]
-source_updated: "2026-12-18T09:55:25-05:00"
+source_updated: "2026-12-22T07:40:10-05:00"
 translation_of: faqs/ai-feedback-at-scale
 translation_note: "Traduction automatique de la page anglaise, non encore relue par une personne de langue maternelle."
 contributors: [editor]
@@ -94,6 +94,8 @@ Soumettez maintenant « La plupart des répondants disent avoir regardé les vid
 ## Cela fonctionnera-t-il dans d'autres disciplines ?
 
 Pour une démonstration de mathématiques, essayez « Quel théorème permet de passer de la ligne 3 à la ligne 4 ? Montrez que ses conditions sont réunies. » Si l'application du théorème est ce que vous évaluez, ne laissez pas l'IA fournir la justification. [[gohr-formative-feedback-undergraduate-math-2026|La recherche sur la rétroaction en mathématiques au premier cycle]] a trouvé une meilleure correspondance avec les notes des experts lorsque le modèle disposait d'un barème et d'un exemple. Vérifiez séparément si les étudiants savent justifier une étape dans la démonstration suivante.
+
+L'[[check-learning-after-ai-feedback|activité de suivi pour les cours asynchrones]] montre comment échantillonner les explications des étudiants lorsque vous en avez trop pour toutes les lire.
 
 ## Comment saurai-je si c'est mieux ?
 

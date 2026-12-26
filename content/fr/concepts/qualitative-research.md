@@ -1,13 +1,13 @@
 ---
 title: Recherche qualitative
 created: "2026-08-24T02:00:00-04:00"
-updated: "2026-12-17T13:44:20-05:00"
+updated: "2026-12-25T23:03:30-05:00"
 type: concept
 research_method: [interviews, case study]
 confidence: high
 methods: [qualitative-research, research-methods-aied]
 translation_of: concepts/qualitative-research
-source_updated: "2026-12-15T17:05:00-05:00"
+source_updated: "2026-12-21T16:31:16-05:00"
 translation_note: "Cette page est une traduction automatique de la page anglaise, non relue par un locuteur natif."
 contributors: [editor]
 ai_assist:
@@ -90,7 +90,11 @@ Dyer et ses collègues ont mené 12 ateliers participatifs spéculatifs, plus qu
 - **Construction de typologies et de taxonomies.** [[becker-chatgpt-typology-physics-2026|Une typologie qualitative de l'adoption de ChatGPT]] distingue les utilisateurs pragmatiques des non-utilisateurs sceptiques — des catégories qui éclairent la conception ultérieure des instruments d'enquête.
 - **Codage comparable d'un document à l'autre.** [[genai-governance-australian-higher-ed-2026|Poudyal (2026)]] applique 15 vignettes fixes aux politiques publiques de 20 universités pour produire 300 classifications comparables, et rapporte qu'un second codeur indépendant n'en a retrouvé que 57,3 % (κ = 0,395) — rendant visible la fragilité du schéma de codage au lieu de laisser l'accord inexprimé.
 
+
+
 ## L'IA et l'analyse qualitative
+
+L'IA générative peut reprendre une partie de l'analyse qualitative de contenu sans faire s'effondrer la fiabilité. [[braune-game-changer-qualitative-artificial-intelligence-2026|Braune et al. (2026)]] ont testé ChatGPT-4o et ChatGPT-o1-preview sur quatre questions ouvertes sur les microplastiques posées à des étudiants de licence de deux universités allemandes, en comparant les catégories et codes construits par le modèle à ceux de deux experts humains. Les catégories générées par le modèle correspondaient largement au système humain, et des exécutions indépendantes concordaient jusqu'à un kappa de 0,96, au-dessus de l'accord humain. Les auteurs présentent cela comme une voie vers une analyse plus rapide de grands ensembles de réponses ouvertes. Deux codeurs humains et un sujet bornent l'affirmation, et la validité des catégories repose encore sur le jugement d'experts.
 
 Un développement récent distinctif est l'usage des [[llm|LLM]] pour assister le codage qualitatif. Les données probantes sont prudentes : [[human-vs-llm-ordered-coding|Misiejuk (2026)]] montre que le codage par LLM et le codage humain divergent, les erreurs se propageant à travers l'analyse temporelle ; [[agreement-not-quality-llm-coding-verification|Agreement Is Not Quality]] montre que l'*accord* de codage entre humains et LLM n'est pas la même chose que la *qualité* de codage lorsque le consensus humain n'est pas une vérité de référence. Le codage assisté par LLM peut mettre à l'échelle et accélérer l'analyse qualitative, mais ses sorties requièrent une vérification par le [[human-in-the-loop-ai|jugement humain]] — une intersection importante de la recherche qualitative avec l'[[educational-nlp|TAL éducatif]] et l'[[ai-ed-evaluation|évaluation de l'IA en éducation]].
 

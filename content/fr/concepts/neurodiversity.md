@@ -1,7 +1,7 @@
 ---
 title: "Neurodiversité"
 created: "2026-08-12T21:20:35-04:00"
-updated: "2026-12-17T13:44:20-05:00"
+updated: "2026-12-25T23:03:30-05:00"
 type: concept
 ethics: [equity-in-ai-education, inclusive-learning, neurodiversity]
 connected_faqs: [ai-guidance-children-under-13, ai-disabled-neurodivergent-learners]
@@ -9,7 +9,7 @@ audience: [learners, instructors, instructional designers]
 level: [special education, higher ed, k 12]
 confidence: high
 translation_of: concepts/neurodiversity
-source_updated: "2026-12-17T09:01:06-05:00"
+source_updated: "2026-12-22T09:10:35-05:00"
 translation_note: "Cette page est une traduction automatique de la page anglaise, non relue par un locuteur natif."
 contributors: [editor]
 ai_assist:
@@ -80,7 +80,11 @@ Le versant du risque a sa propre littérature. [[seung-basham-cognitive-offloadi
 
 [[genai-reliance-executive-functioning-2026|Klarin, Hoff et Daukantaitė (2026)]] définissent la dépendance de manière étroite — préférer l'IA générative à son propre effort ou au soutien de l'[[teacher-role|enseignant]], plus la difficulté à entamer le travail scolaire sans elle — et la testent dans deux échantillons communautaires suédois d'adolescents (849 élèves du premier cycle du secondaire, n analytique = 735, et 898 élèves du second cycle, n analytique = 839). Les difficultés de fonctionnement exécutif agissaient sur la dépendance par l'intermédiaire de l'[[technology-acceptance-model|utilité perçue]] et de l'usage habituel dans les deux échantillons, avec de petits effets indirects (β = .10, IC à 95% [.06, .14] dans l'échantillon du premier cycle ; β = .08, IC à 95% [.04, .12] dans l'échantillon du second cycle). La lecture pratique : les étudiants qui ont le plus besoin d'un soutien à l'initiation sont précisément ceux pour lesquels un outil commode devient le plus facilement la voie par défaut plutôt qu'une option parmi d'autres — et les tailles d'effet sont ici suffisamment petites pour qu'il s'agisse d'un enjeu de conception, non d'un diagnostic.
 
+Un étayage par l'IA générative construit autour d'invites réflexives peut augmenter les déclarations des étudiants sur leur planification et leur suivi. Dans un déploiement de deux semaines auprès de 22 étudiants universitaires avec TDAH, [[zhu-metaplan-genai-metacognitive-adhd-2026|Zhu et al. (2026)]] ont constaté des gains auto-déclarés dans les connaissances métacognitives et la régulation, et les étudiants décrivaient adapter les premières étapes suggérées plutôt que de les suivre.
+
 ## Précautions de conception
+
+Les étudiants de troisième cycle neurodivergents peuvent traiter un mentor IA comme un supplément relationnel, non comme un substitut, et la confiance dépend du sujet. [[syharat-supplement-not-substitute-relational-experiences-2026|Syharat et Zaghi (2026)]] ont interrogé 17 étudiants d'une université publique de type R1 après une seule séance avec un Virtual Mentor basé sur ChatGPT, par analyse thématique réflexive. Les participants appréciaient la chaleur et le soutien à l'autorégulation qu'ils n'évoqueraient pas avec un directeur de thèse, mais certains trouvaient l'outil mécanique, verbeux et incapable d'apporter une expérience vécue ; l'état d'esprit préalable façonnait la franchise. L'étude porte sur une séance, une configuration et un petit échantillon, de sorte que la durabilité et les préjudices ne sont pas testés.
 
 - **La chaleur humaine et la personnalisation font partie du cahier des charges de conception.** Dans une étude qualitative portant sur 18 étudiants de premier cycle utilisant un outil de rétroaction par IA pour leurs présentations, les étudiants neurodivergents demandaient plus souvent de la chaleur humaine et des options visuelles personnalisables, tandis que les deux groupes souhaitaient que le système explique ce qu'il avait détecté ([[pieterson-inclusive-ai-neurodivergent-neurotypical-2026|Pieterson et coll., 2026]]). L'étude est petite et repose sur l'auto-identification, si bien qu'il faut la traiter comme un signal de conception plutôt qu'une estimation de population.
 - **Un soutien conditionné au diagnostic exclut les apprenants qu'il ne nomme pas.** La critique de la [[meta-analysis-systematic-review|revue de cadrage]] s'applique directement à la manière dont les fonctionnalités d'IA sont déployées : si une fonctionnalité se déverrouille avec une lettre d'accommodement, les apprenants présentant des différences fonctionnelles mais aucun diagnostic ne la voient jamais.

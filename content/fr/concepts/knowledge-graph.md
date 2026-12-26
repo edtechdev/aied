@@ -1,14 +1,14 @@
 ---
 title: "Graphe de connaissances"
 created: "2026-08-09T16:55:17-04:00"
-updated: "2026-12-17T13:44:20-05:00"
+updated: "2026-12-25T23:03:30-05:00"
 type: concept
 foundations: [ai-education, curriculum-design]
 technology: [generative-ai, intelligent-tutoring, knowledge-tracing, learning-analytics, llm, student-modeling]
 confidence: high
 translation_of: concepts/knowledge-graph
 connected_resources: [context-aideatext]
-source_updated: "2026-12-16T17:44:59-05:00"
+source_updated: "2026-12-21T19:55:58-05:00"
 translation_note: "Cette page est une traduction automatique de la page anglaise, non relue par un locuteur natif."
 contributors: [editor]
 ai_assist:
@@ -75,6 +75,8 @@ Les graphes de connaissances constituent un mécanisme structurel récurrent dan
 Des travaux récents explorent l'utilisation des [[llm|LLM]] pour construire automatiquement des graphes de connaissances à partir de contenus éducatifs. Le cadre [[xie-hillm-cd-2026|HiLLM-CD]] emploie des pipelines multi-agents à base de LLM pour générer des liens exercice-concept et des arbres de concepts hiérarchiques, réduisant la dépendance à l'annotation experte. Cela rejoint les applications plus larges de l'[[generative-ai|IA générative]] à la conception de programmes et à l'organisation automatisée des contenus, ainsi que la [[rag|génération augmentée par la recherche documentaire]], où une connaissance structurée en graphe peut améliorer la qualité de la recherche par rapport à une recherche par similarité plate.
 
 ## Relations avec d'autres concepts
+
+Combiner les LLM avec des graphes de connaissances et l'informatique affective est proposé comme une voie vers des tuteurs à la fois explicables et attentifs sur le plan émotionnel. [[ben-chaabene-neuro-symbolic-synergy-education-survey-2026|Ben Chaabene et Hammami (2026)]] ont passé en revue 89 études sur la synergie technologique, les métriques d'évaluation et les lacunes en équité et en explicabilité, concluant que les systèmes hybrides améliorent l'interprétabilité, l'engagement et la personnalisation tout en manquant de modélisation métacognitive et de repères affectifs standardisés. Ils proposent trois métriques composites et recommandent un entraînement fédéré préservant la vie privée ainsi que des normes de gouvernance partagées. La revue illustre les métriques par des exemples travaillés plutôt que par des résultats d'apprentissage validés.
 
 Les graphes de connaissances sont liés au [[learning-design|design pédagogique]] (définir quoi enseigner), à la [[curriculum-design|conception de programmes]] (comment le séquencer) et aux [[learning-analytics|analytiques de l'apprentissage]] (extraire des informations des données d'interaction des étudiants). Ils sont fondamentaux pour les systèmes de [[intelligent-tutoring|tutorat intelligent]], qui ont besoin de représentations structurées des domaines éducatifs. À mesure que les agents d'IA se généralisent dans l'éducation, les graphes de connaissances fournissent la structure de domaine sur laquelle raisonnent les [[agentic-ai|systèmes agentiques]] — un schéma observé dans [[quantum-education-its|ITAS]] et dans les assistants pédagogiques de détection des lacunes de connaissances.
 

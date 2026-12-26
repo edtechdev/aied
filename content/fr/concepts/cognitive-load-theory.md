@@ -1,7 +1,7 @@
 ---
 title: "Théorie de la charge cognitive"
 created: "2026-12-11T11:40:00-05:00"
-updated: "2026-12-17T13:44:20-05:00"
+updated: "2026-12-25T23:03:30-05:00"
 type: concept
 foundations: [cognitive-offloading]
 pedagogy: [cognitive-load-theory, worked-examples, scaffolding, desirable-difficulties]
@@ -10,7 +10,7 @@ audience: [instructors, instructional designers, researchers]
 level: [higher ed, secondary]
 confidence: high
 translation_of: concepts/cognitive-load-theory
-source_updated: "2026-12-16T13:41:20-05:00"
+source_updated: "2026-12-21T06:13:49-05:00"
 translation_note: "Cette page est une traduction automatique de la page anglaise, non relue par un locuteur natif."
 connected_concepts: [cognitive-offloading, cognitive-surrender, worked-examples, scaffolding, desirable-difficulties, prior-knowledge, metacognition, self-regulated-learning, distributed-cognition, learning-design]
 connected_articles: [wenzel-conversational-ai-feedback-cognitive-load-game-2026, wu-genai-use-patterns-knowledge-organization-2026, yusuf-genai-expertise-reversal-cognitive-load-2026, hahn-ai-worked-examples-physics-undergraduate-2026, genai-cognitive-scaffold-geometric-reasoning-2026, brcic-effortless-trap-productive-struggle-2026, metacognitive-training-optimal-cognitive-offloading-2026, critical-thinking-paradox-genai-learning-2026, sidorkin-extended-executive-cognition-2025, englmeier-ai-scaffolding-self-paced-learning-2025, cognitive-load-genai-reading-rct-2027, ye-ai-verification-burden-academic-exhaustion-2026, pan-flow-experience-programming-llm-agent-2027, xie-lightening-load-effects-agent-generated-2026]
@@ -76,6 +76,8 @@ La substitution prédisait *moins* d'effort consacré à comprendre et à intég
 
 Le schéma interne de cette étude est le plus intéressant théoriquement. La charge intrinsèque entraînait la charge extrinsèque (β = .647), l'[[metacognition|autorégulation métacognitive]] entraînait la charge pertinente (β = .363), et la charge extrinsèque était associée négativement à la charge pertinente (β = −.178), ce que la théorie spécifie. Les deux charges ont aussi décliné sur les cinq semaines (extrinsèque β = −.388), un effet de nouveauté visible sur une mesure cognitive plutôt que sur une mesure d'engagement.
 
+Un humour aligné sur le contenu peut abaisser la charge intrinsèque sans supprimer la tâche. [[xie-lightening-load-effects-agent-generated-2026|Xie, Liu et Hu (2026)]] ont mené une expérience 2 × 2 avec 116 étudiants d'université chinois et un agent pédagogique d'IA générative qui délivrait un humour lié au contenu ou des explications neutres, et des questions ouvertes ou fermées. L'humour réduisait la charge cognitive intrinsèque sans élever la charge extrinsèque ni abaisser la charge pertinente, et améliorait la rétention des connaissances et la motivation intrinsèque ; le format des questions n'avait aucun effet significatif.
+
 ## Quand l'aide devient la charge
 
 [[yusuf-genai-expertise-reversal-cognitive-load-2026|Yusuf et ses collègues (2026)]] ont mené quatre expériences de huit semaines avec des étudiants de troisième année en [[cs-education|informatique]] en Arabie saoudite (88, 158, 172 et 165 étudiants), mesurant la charge chaque semaine et testant la performance après le retrait du soutien. La deuxième expérience a produit le croisement que la théorie prédit : un guidage détaillé réduisait la charge extrinsèque et élevait les scores non assistés des apprenants de moindre expertise, mais élevait la charge extrinsèque et abaissait les scores des apprenants de plus haute expertise.
@@ -89,6 +91,8 @@ Une quasi-expérience avec 86 élèves du [[secondary-education|secondaire supé
 Concevoir pour la charge, autrement dit, n'exige pas le mécanisme de mise en œuvre le plus récent. L'exemple travaillé statique met déjà en œuvre la prescription de la théorie, et la version conversationnelle n'a ajouté aucun apprentissage mesurable.
 
 L'aide devient aussi une charge quand la vérifier coûte plus que la tâche elle-même. Dans une enquête en trois vagues auprès de 538 étudiants d'université chinois, [[ye-ai-verification-burden-academic-exhaustion-2026|Ye et Zhao (2026)]] distinguent deux coûts de l'étude assistée par l'IA : la charge de vérification, l'effort d'établir si une affirmation est crédible, et la fragmentation de l'interaction, la perturbation de la continuité de la tâche. Les trois caractéristiques des sorties élevaient les deux, la contradiction le plus fortement (0.300 et 0.273) ; la charge de vérification montrait l'association la plus forte avec la surcharge (0.329 contre 0.226), et l'épuisement émotionnel la voie directe la plus forte vers le désengagement (0.286). Les connaissances perçues du domaine n'amortissaient que légèrement les voies de la charge vers la surcharge (−0.093 et −0.071).
+
+Une expérience auprès de 70 novices en programmation a constaté qu'un agent LLM dynamique abaissait la charge extrinsèque et élevait la charge pertinente tout en préservant la charge intrinsèque ; les conditions de l'étude étaient regroupées, si bien que les charges sont liées à la conception adaptative plutôt qu'au modèle seul ([[pan-flow-experience-programming-llm-agent-2027|Pan et al., 2027]]).
 
 ## Concevoir pour la charge avec l'IA
 

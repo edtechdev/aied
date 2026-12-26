@@ -1,7 +1,7 @@
 ---
 title: "Cadre ICAP"
 created: "2026-08-14T04:33:38-04:00"
-updated: "2026-12-17T13:44:20-05:00"
+updated: "2026-12-25T23:03:30-05:00"
 type: concept
 connected_faqs: [designing-ai-into-learning]
 foundations: [learning-design]
@@ -11,7 +11,7 @@ confidence: high
 connected_concepts: [active-learning, collaborative-learning, student-engagement, learning-analytics, constructivist, learning-design, metacognition, ai-literacy, human-in-the-loop-ai, limitations-in-aied-research]
 connected_articles: [icap-cognitive-engagement-llm-agents, hingle-collaborative-ai-literacy-2025, interactive-learning-dashboards-engagement, multimodal-learning-genai, llm-facilitation-timing-online-discussions, adaptive-scaffolding-cognitive-engagement-its, cogevolution-student-cognitive-evolution-agent-2026, assessing-student-drive-framework-2025, tian-coders-disagree-icap-feedback-2026, krukowski-llm-cognitive-engagement-online-communities-2026, ding-learning-large-language-beyond-prompt-2026]
 translation_of: concepts/icap-framework
-source_updated: "2026-12-16T09:08:00-05:00"
+source_updated: "2026-12-21T16:53:20-05:00"
 translation_note: "Cette page est une traduction automatique de la page anglaise, non relue par un locuteur natif."
 contributors: [editor]
 ai_assist:
@@ -57,6 +57,8 @@ ICAP repose sur l'hypothèse que *ce que font les apprenants* détermine la quan
 
 ## ICAP dans l'IA en éducation
 
+Les compétences de questionnement et de vérification peuvent compter davantage que la technique d'invite. [[ding-learning-large-language-beyond-prompt-2026|Ding et coll. (2026)]] proposent le modèle HIIC (Human to Initiate, Interact and Critique) et ont utilisé ICAP pour classer les questions de suivi que 40 étudiants de premier cycle dans un cours de physique d'introduction ont posées à ChatGPT en revenant sur des items d'examen manqués. La plupart s'arrêtaient après la première réponse ou posaient des questions de surface, et près de la moitié n'offraient aucune source pour juger les réponses. Les étudiants dont les questions étaient plus actives et constructives montraient de plus grands gains d'apprentissage. L'étude corrèle la qualité des questions avec les gains et ne teste pas directement la formation.
+
 ### Une cible de conception pour les outils d'IA
 
 ICAP recadre la question centrale de conception pour l'IA en éducation : un outil d'IA qui *répond à la place de* l'apprenant le maintient dans les modes passif et actif, tandis qu'un outil qui *incite, questionne et [[scaffolding|étaye]]* peut pousser les apprenants vers un engagement constructif et interactif. Cela aligne ICAP sur la [[pedagogy|pédagogie]] [[constructivist|le constructivisme]] et sur la recherche sur l'[[active-learning|l'apprentissage actif]].([[multimodal-learning-genai|Varga-Atkins, 2026]])([[hingle-collaborative-ai-literacy-2025|Hingle and Johri, 2025]])
@@ -64,6 +66,8 @@ ICAP recadre la question centrale de conception pour l'IA en éducation : un out
 ### Une grille d'évaluation pour les agents d'IA
 
 ICAP sert aussi de cadre de [[educational-measurement|mesure]]. Dans une étude, les chercheurs ont étendu ICAP à une échelle de 7 points pour caractériser l'engagement cognitif dans le dialogue collaboratif, puis ont comparé des annotateurs humains entraînés à un étiquetage fondé sur des [[llm|LLM]] (apprentissage en contexte, [[prompt-engineering|sollicitation]] sans exemple et agents réflexifs). La fiabilité interjuges humaine (kappa = 0.906–0.998) dépassait largement celle de l'annotation par LLM (kappa = 0.541–0.609), ce qui souligne le rôle d'ICAP — et ses limites actuelles — dans la mesure automatisée de l'engagement pour les chaînes de traitement de la [[learning-analytics|analytique de l'apprentissage]].([[icap-cognitive-engagement-llm-agents|Do, 2026]])
+
+[[krukowski-llm-cognitive-engagement-online-communities-2026|Krukowski et coll. (2026)]] étendent la même question de mesure à l'apprentissage informel : ils ont adapté les six catégories d'ICAP à des forums de science citoyenne et à un subreddit d'astronomie, où des modèles à poids ouverts sollicités uniquement par invite approchaient l'accord humain, l'incertitude marquait les cas ambigus et les traces de raisonnement révélaient où le schéma était appliqué au pied de la lettre. L'horizon est plus large qu'un forum de MOOC, mais la mise en garde reste la même : le codage automatisé a besoin d'arbitrage et d'un compte rendu documenté des cas où il échoue.
 
 ICAP peut aussi décrire l'exigence cognitive qu'un message de rétroaction demande à un étudiant ([[tian-coders-disagree-icap-feedback-2026|Tian et al. (2026)]]). Appliqué à la rétroaction d'écriture par IA, toutefois, deux codeurs ne s'accordaient qu'à κ = 0,48, et 25 des 27 désaccords se situaient à la frontière Actif–Constructif sur des demandes d'ajouter ou d'expliquer des exemples. La grille tranchait ces cas par la formulation, tandis que le critère d'ICAP demande si le contenu demandé est donné ou doit être généré.
 

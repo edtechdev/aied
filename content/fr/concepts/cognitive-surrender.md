@@ -1,7 +1,7 @@
 ---
 title: "Capitulation cognitive"
 created: "2026-09-20T15:37:15-04:00"
-updated: "2026-12-25T23:03:42-05:00"
+updated: "2026-12-25T23:03:30-05:00"
 type: concept
 foundations: [ai-literacy, cognitive-offloading]
 pedagogy: [metacognition, self-regulated-learning, prior-knowledge]
@@ -35,7 +35,7 @@ ai_assist:
     agent: hermes-agent
 contributors: [editor]
 translation_of: concepts/cognitive-surrender
-source_updated: "2026-12-16T03:20:22-05:00"
+source_updated: "2026-12-21T03:05:21-05:00"
 translation_note: "Cette page est une traduction automatique de la page anglaise, non relue par un locuteur natif."
 ---
 
@@ -60,7 +60,7 @@ Trois choses distinguent la capitulation. Elle porte sur le *jugement*, et non s
 
 Aucun des trois n'est la même défaillance que la [[deskilling|déqualification]], qui demande quelle capacité subsiste une fois l'aide retirée.
 
-## Délestage, dépendance excessive, capitulation : trois défaillances différentes
+## Quand la délégation s'étend-elle au jugement ?
 
 | Construit | Question centrale | Mécanisme de préjudice typique | Où il est mesuré |
 | --- | --- | --- | --- |
@@ -68,9 +68,11 @@ Aucun des trois n'est la même défaillance que la [[deskilling|déqualification
 | [[cognitive-offloading|dépendance excessive]] | La délégation est-elle chronique et non calibrée plutôt que stratégique ? | Érosion des compétences, perte de motivation et de sentiment d'efficacité personnelle, dette de littératie | Échelles auto-déclarées, données de journal, performance aux tâches de transfert sans aide |
 | Capitulation cognitive | Le [[evaluative-judgment|jugement évaluatif]] propre à l'apprenant est-il engagé avant que la réponse ne soit acceptée ? | Acceptation non vérifiée de productions fausses, confiance gonflée, perte de la qualité d'auteur | Essais où le conseil de l'IA est correct contre fautif ; comportement de correction et de vérification |
 
-L'échelle elle-même est définie sur le [[cognitive-offloading|délestage cognitif]] : le délestage est souvent productif, il devient une dépendance excessive lorsqu'il cesse d'être stratégique, et la capitulation est la version où l'étape évaluative disparaît. Les lignes ci-dessus consignent ce qui change à chaque étape.
+Un étudiant demande à l'IA de critiquer une dissertation. L'assistant loue l'organisation et recommande de raccourcir l'introduction. L'étudiant accepte les deux jugements et révise. Le devoir demande pourtant si les preuves justifient la conclusion. Qui a décidé de ce qui rendait la dissertation bonne ?
 
-Les distinctions sont tracées dans la pratique aussi bien qu'en théorie : la [[young-people-learning-generative-ai-rapid-review-2026|revue rapide de Sydney]] de 271 articles empiriques sur l'[[generative-ai|IA générative]] de la petite enfance au secondaire organise le comportement des étudiants en exactement ces trois catégories — capitulation, délestage et [[agency|autonomie]] — et les répartit selon les dimensions cognitive, [[metacognition|métacognitive]] et affective. [[du-yuan-epistemic-dependence-2026|Du et Yuan (2026)]] tracent la même frontière par l'autre côté : l'assistance instrumentale produit un résultat, l'assistance porteuse de jugement fournit *le critère par lequel le résultat est jugé*, et seule la seconde déplace de façon fiable le travail qui développe l'expertise. Leurs six critères — contestabilité, recouvrabilité, transfert, traçabilité, responsabilité distribuée et pluralité épistémique — constituent un diagnostic de la capitulation plutôt qu'une mesure de l'usage.
+[[du-yuan-epistemic-dependence-2026|Du et Yuan (2026)]] distinguent l'assistance à produire un travail de l'assistance qui fournit les standards servant à le juger. Leurs six critères incluent la possibilité pour l'apprenant de contester un jugement, de se remettre d'une erreur, de transférer ce qu'il apprend, de tracer une décision, de partager la responsabilité et d'envisager d'autres façons de savoir. Une [[young-people-learning-generative-ai-rapid-review-2026|revue d'études scolaires]] examine aussi comment les apprenants exercent l'[[agency|agentivité]] et suivent leur pensée par la [[metacognition|métacognition]] lorsqu'ils travaillent avec l'[[generative-ai|IA générative]].
+
+Demandez aux étudiants de choisir un critère avant de voir la rétroaction, de pointer une phrase qui s'y rapporte et de décider s'ils révisent. Révélez ensuite la critique de l'IA. Faites-leur conserver, changer ou suspendre leur jugement initial et identifier les preuves qui ont justifié la décision. Un accord bien étayé peut montrer autant de [[evaluative-judgment|jugement évaluatif]] qu'une objection bien étayée.
 
 ## Le modèle des trois systèmes
 
@@ -87,7 +89,7 @@ Trois expériences préenregistrées ont adapté le Test de Réflexion Cognitive
 - **La pression situationnelle ne la supprime pas.** Les incitations par item associées à une [[feedback|rétroaction]] ont augmenté le délestage d'environ 19 points, à 37.1%, et réduit la capitulation à 57.9% ; la pression temporelle a réduit le délestage d'environ 12 points, à 6.2%, et fait monter les corrections échouées à 13.8%. Les deux conditions ont déplacé les références sans combler l'écart entre exacte et fautive (OR = 14.28 sous pression temporelle ; OR = 11.05 sous incitations et rétroaction).
 - **La susceptibilité est une disposition, et pas seulement une situation.** Une [[trust-calibration|confiance plus élevée]] prédisait un écart plus large entre exacte et fautive (OR = 2.81) et, dans le modèle en tête-à-tête, la capitulation plutôt que le délestage (OR = 4.36). Un besoin de cognition plus élevé réduisait l'écart (OR = 0.83) et déplaçait les résultats vers le délestage (OR = 0.46) ; une intelligence fluide plus élevée était protectrice dans la même direction (OR = 0.69), et son effet individuel le plus fort était une moindre tendance à suivre un conseil fautif une fois l'assistant engagé (OR = 0.23).
 
-La lecture pratique est que la capitulation est un **échec de discrimination** plutôt qu'un échec de motivation. Les participants qui ont capitulé ne cherchaient pas à éviter le travail ; ils ne pouvaient pas distinguer un bon conseil d'un mauvais, et l'interface ne leur donnait aucune raison d'essayer.
+Suivre un conseil fautif est un résultat. La réponse seule ne peut établir si quelqu'un l'a acceptée sans esprit critique, a tenté de la vérifier avec des [[prior-knowledge|connaissances préalables]] insuffisantes ou a manqué de temps. Demandez quelles preuves l'apprenant a consultées avant de tirer des conclusions sur la [[motivation|motivation]].
 
 Une expérience préenregistrée de [[braun-cognitive-dormancy-ai-affordances-2026|Braun (2026)]] fournit une configuration contrastée. Avec un assistant cloisonné par [[rag|enrichissement de récupération]] à la fiche d'exercices assignée, la condition IA a abaissé le délestage cognitif (médiane −0.27) au lieu de l'élever, et aucun chemin de délestage ne portait la hausse de la désorganisation (0.84). La capitulation exige un assistant dont le conseil peut être adopté en bloc ; un système qui ne répond qu'à partir du matériel présent donne moins à adopter et plus à réconcilier à l'apprenant.
 

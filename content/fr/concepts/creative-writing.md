@@ -1,7 +1,7 @@
 ---
 title: "L'écriture créative"
 created: "2026-12-11T14:35:00-05:00"
-updated: "2026-12-17T13:44:20-05:00"
+updated: "2026-12-25T23:03:30-05:00"
 type: concept
 foundations: [ai-literacy]
 pedagogy: [scaffolding]
@@ -11,7 +11,7 @@ level: [higher ed]
 audience: [instructors, curriculum designers]
 confidence: medium
 translation_of: concepts/creative-writing
-source_updated: "2026-12-15T17:05:00-05:00"
+source_updated: "2026-12-21T20:32:50-05:00"
 translation_note: "Cette page est une traduction automatique de la page anglaise, non relue par un locuteur natif."
 contributors: [editor]
 ai_assist:
@@ -52,6 +52,8 @@ Le métier est aussi la part de la [[creativity|créativité]] qu'un cours peut 
 Trois des quatre études rassemblées ici portent sur des auteurs d'âge scolaire plutôt que sur des ateliers [[higher-ed|universitaires]]. C'est une limite des preuves, non un choix de cadrage, et elle est énoncée clairement à la fin.
 
 ## Ce que les preuves montrent
+
+Un soutien plus important de l'IA a produit de plus grands gains en écriture créative en anglais langue étrangère chez les adolescents, une charge cognitive plus faible et un engagement émotionnel plus élevé que l'enseignement conventionnel. [[cen-enhancing-creative-writing-powered-creation-2026|Cen et Shakibaei (2026)]] ont attribué au hasard 92 apprenants masculins en Iran à un soutien élevé de l'IA, un soutien faible ou un enseignement conventionnel, puis ont comparé les scores de créativité, l'effort mental et l'implication émotionnelle et ont interrogé seize apprenants. Les deux conditions avec IA surpassaient le contrôle, et le groupe à soutien élevé rapportait les plus grands gains de créativité et d'engagement avec la charge la plus faible. Un accès complet faisait ressentir l'outil comme un coach d'écriture qui prenait en charge la grammaire tandis que les apprenants s'occupaient du récit. Un seul site, un échantillon exclusivement masculin et une courte durée limitent la conclusion.
 
 **Les lecteurs décomptent davantage l'ampleur de l'aide que le type d'aidant.** [[chatgpt-authorship-creative-writing-2024|Formosa, Bankins, Matulionyte et Ghasemi (2025)]] ont présenté à 602 adultes une vignette sur une romancière, Lee, dont la nouvelle avait été écrite avec une aide qui variait en ampleur et en nature. À mesure que l'aide passait d'une page au texte entier, les notes attribuées à la paternité de Lee tombaient d'environ 5,9 à environ 4,0 sur une échelle en sept points, et la qualité de créateur est tombée d'environ 5,5 à environ 3,1. Le devoir ressenti de divulguer l'usage montait de 4,49 à 5,93. Que l'aidant fût une personne ou ChatGPT ne déplaçait presque pas le jugement de paternité ; cela déplaçait la divulgation, à 5,58 pour un humain contre 5,14 pour le modèle. Les lecteurs, autrement dit, notent l'ampleur de la dette et ne demandent qu'ensuite à qui elle est due.
 

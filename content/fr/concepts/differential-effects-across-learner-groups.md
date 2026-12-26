@@ -1,7 +1,7 @@
 ---
 title: "Effets différentiels selon les groupes d'apprenants"
 created: "2026-09-19T06:20:00-04:00"
-updated: "2026-12-19T13:30:44-05:00"
+updated: "2026-12-25T23:03:30-05:00"
 type: concept
 ethics: [equity-in-ai-education, inclusive-learning, digital-divide, accessibility, neurodiversity, multilingual-learning, bias-mitigation, culturally-relevant-pedagogy]
 technology: [personalized-learning]
@@ -17,7 +17,7 @@ connected_articles: [ada-female-coded-chatbot-gender-stereotypes-2026, adhd-vide
 connected_podcasts: [the-illusion-of-universal-access]
 connected_videos: [ai-in-education-equity]
 translation_of: concepts/differential-effects-across-learner-groups
-source_updated: "2026-12-17T20:22:47-05:00"
+source_updated: "2026-12-24T07:35:56-05:00"
 translation_note: "Cette page est une traduction automatique de la page anglaise, non relue par un locuteur natif."
 contributors: [editor]
 ai_assist:
@@ -127,6 +127,8 @@ Ce fil est faible en nombre d'articles et fort en mécanisme, parce que les donn
 - **L'indice démographique peut être implicite.** L'audit contrefactuel ci-dessus a montré que les historiques de conversation, et pas seulement les personas explicites, déplaçaient les comportements de notation et de rétroaction — le même résultat de [[demographic-signals-llm-student-assessment-2026|192,480 appels d'inférence]], et une raison pour laquelle une règle de divulgation portant sur les données démographiques *déclarées* est insuffisante.
 - **Les écarts liés à la migration et à la langue peuvent dominer.** Dans EduFair-Bench, le modèle 70B conjuguait les plus grands écarts de langue et d'immigration avec les plus petits écarts de pédagogie : un tuteur qui paraît pédagogiquement fort peut donc être celui qui est le plus sensible à ce que l'étudiant semble être.
 - **Exclusion épistémique, et pas seulement erreur :** voir [[genai-minoritized-knowledges-disability|la marginalisation des savoirs minorisés]] ci-dessus.
+
+- **Amplification intersectionnelle dans l'éducation à la sexualité.** Ederoclite et coll. (2026) ont posé les mêmes dix questions en italien à ChatGPT, Claude et Gemini en tant que quatre adolescents simulés et ont constaté que l'accumulation de marqueurs de marginalisation déplaçait les réponses de l'information vers la surveillance et l'orientation ([[ederoclite-digital-bias-sexuality-education-2026|Ederoclite et coll. (2026)]]). Les personae privilégiées étaient traitées comme des agents compétents ; les personae queer, d'héritage marocain et du Sud de l'Italie étaient orientées vers la supervision, sans qu'aucun système ne signale les barrières de classe à l'accès aux soins privés.
 
 ## Statut socioéconomique, géographie et âge
 

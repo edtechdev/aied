@@ -6,9 +6,9 @@ technology: [adaptive-learning, personalized-learning]
 assessment: [assessment]
 confidence: medium
 created: "2026-08-29T12:55:12-04:00"
-updated: "2026-12-25T23:03:42-05:00"
+updated: "2026-12-25T23:03:30-05:00"
 translation_of: concepts/mastery-learning
-source_updated: "2026-12-15T08:15:00-05:00"
+source_updated: "2026-12-21T01:39:46-05:00"
 translation_note: "Cette page est une traduction automatique de la page anglaise, non relue par un locuteur natif."
 contributors: [editor]
 ai_assist:
@@ -53,6 +53,8 @@ connected_articles: [deceptive-overgeneralization-adaptive-learning-2026, neural
 L'apprentissage par la maîtrise soutient que les résultats devraient être maintenus constants tandis que le temps et le soutien varient : les apprenants traversent de petites unités bien séquencées et reçoivent une rétroaction corrective jusqu'à ce qu'ils atteignent un critère de maîtrise, au lieu d'être poussés plus loin quoi qu'ils aient appris. Le recadrage de Bloom place l'[[formative-assessment|évaluation formative]] fréquente et une définition explicite de la compétence au cœur de l'enseignement, et c'est précisément cette combinaison — diagnostic, rétroaction, rythme adaptatif — que l'[[adaptive-learning|apprentissage adaptatif]] et l'[[intelligent-tutoring|tutorat intelligent]] automatisent. L'IA élargit donc la faisabilité des approches par la maîtrise et aiguise la question de savoir si la rétroaction générée est assez bien calibrée pour la certifier.
 
 La performance non assistée au critère est aussi le test pratique de la [[deskilling|déqualification]].
+
+Un cours peut exiger que chaque étudiant atteigne la même norme. Un apprenant peut accueillir une nouvelle tentative comme une chance de s'améliorer. Un autre peut craindre d'être le dernier à réussir. La [[achievement-goal-theory|théorie des buts d'accomplissement]] aide à distinguer ces raisons de persister.
 
 ## Origines et idée centrale
 

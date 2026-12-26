@@ -10,9 +10,9 @@ confidence: medium
 connected_concepts: [cognitive-offloading, cognitive-surrender, prior-knowledge, transfer-of-learning, metacognition, mastery-learning, professional-training, lifelong-learning, vocational-education, empathy, evaluative-judgment, automation-bias, prerequisite-skills, scaffolding, curriculum-design, help-seeking]
 connected_articles: [akcaoglu-offloading-ladder-experience-2026, metacognitive-feedback-anti-deskilling-offloading-2026, cognitive-washout-ai-skill-decay-2026, diener-incentivizing-learning-ai-assisted-work-2026, ai-teammate-task-distribution-medical-training-2026, shastry-gray-empathy-offloading-2026, chatgpt-programming-performance-retention-ownership-2026, cognitive-commons-ai-expertise-regeneration, favero-critical-ai-tutors-empower-enslave-2025, davor-ai-supported-learning-higher-order-outcomes-2026, helpcoach-ai-help-seeking-scaffolding-2026, hahn-ai-worked-examples-physics-undergraduate-2026, zhao-genai-techno-efficacy-stress-cognitive-crafting-2026, ai-induced-deskilling-medicine-review-2025, surgical-trainees-ai-override-2026, summerfield-empirical-evidence-eight-ways-ai-impacting-2026, generative-ai-guardrails-harm-learning, uyar-dependency-educators-scale-development-validation-2026]
 created: "2026-11-28T18:40:00-05:00"
-updated: "2026-12-17T13:44:20-05:00"
+updated: "2026-12-25T23:03:30-05:00"
 translation_of: concepts/deskilling
-source_updated: "2026-12-15T20:30:00-05:00"
+source_updated: "2026-12-21T18:30:43-05:00"
 translation_note: "Cette page est une traduction automatique de la page anglaise, non relue par un locuteur natif."
 contributors: [editor]
 ai_assist:
@@ -32,7 +32,7 @@ ai_assist:
 
 *Cette page est une traduction automatique de la page anglaise, non relue par un locuteur natif.*
 
-> **Déqualification** — la perte d'une capacité qu'une personne, un rôle ou une profession possédait déjà, parce que l'[[generative-ai|IA générative]] exécute désormais le travail qui l'entretenait. Elle diffère du [[cognitive-offloading|délestage]], qui décrit ce qui se passe pendant une tâche, et de la [[cognitive-surrender|capitulation cognitive]], qui décrit le fait d'accepter une production sans l'évaluer. La déqualification est l'effet sur le stock : ce qui reste de la compétence après coup, et qui porte le coût de sa reconstruction.
+> **Déqualification** — la perte d'une capacité qu'une personne, un rôle ou une profession détenait auparavant. Quand l'[[generative-ai|IA générative]] reprend la pratique, un débutant peut aussi manquer la chance de développer une compétence dès le départ. Ces possibilités appellent des preuves différentes.
 
 ## Questions à examiner
 
@@ -45,13 +45,21 @@ ai_assist:
 
 La plupart des recommandations en matière d'[[ai-education|éducation à l'IA]] demandent ce qu'un apprenant peut confier à une machine. La déqualification pose une autre question : que reste-t-il dans la personne après un semestre ou une carrière à le confier.
 
-La distinction compte parce que les deux questions peuvent pointer dans des directions opposées. Délester une étape routinière libère de la capacité pour un travail plus difficile. Délester une étape que l'apprenant ne maîtrise pas encore supprime la pratique qui aurait construit la capacité. La même délégation est bonne ou mauvaise selon ce que la personne détient déjà.
+[[cognitive-offloading|Le délestage cognitif]] décrit la manière dont les personnes répartissent le travail avec un outil. La [[cognitive-surrender|reddition cognitive]] concerne qui juge le résultat. L'un ou l'autre peut survenir dans un seul devoir. Établir un changement de compétence exige des observations dans le temps.
 
-Trois niveaux distincts de perte reviennent dans ces études, et ils sont souvent confondus. Au niveau individuel, une compétence se dégrade ou ne se forme pas. Au niveau du rôle, les tâches sont redistribuées de sorte que certaines parties d'un emploi cessent d'être pratiquées. Au niveau professionnel, le pool partagé d'expertise sur lequel un champ s'appuie cesse de se régénérer. Chaque niveau a ses propres preuves et son propre remède.
+## La compétence a-t-elle décliné ou ne s'est-elle jamais développée ?
+
+Deux étudiants rendent des tableurs fonctionnels. Aucun des deux ne sait écrire une formule de moyenne pondérée sur une nouvelle feuille. Cherchez une tâche comparable que chaque étudiant a réalisée seul plus tôt dans le cours.
+
+- **L'étudiant savait le faire avant.** Vérifiez à nouveau avec un logiciel familier et un nouvel ensemble de valeurs. Un déclin répété justifie d'examiner la pratique perdue. Pour attribuer le déclin à l'IA, considérez les changements dans l'enseignement, la difficulté de la tâche et les occasions de pratiquer.
+- **L'étudiant ne l'a réalisé qu'avec de l'aide.** Le tableur antérieur établit une performance assistée. Vérifiez séparément les [[prerequisite-skills|compétences préalables]]. L'étudiant peut-il expliquer les poids, choisir le calcul et le traduire en formule ? Enseignez la première étape manquante avec un [[scaffolding|soutien qui s'efface progressivement]].
+- **Il n'y a pas d'échantillon antérieur.** Consignez ce que l'apprenant sait faire maintenant et revenez-y plus tard. Une tentative infructueuse laisse l'histoire de la compétence inconnue.
+
+Cette distinction compte pour la [[curriculum-design|conception du curriculum]]. Si le cours suivant exige des étudiants qu'ils construisent une formule, incluez une occasion de le faire avant qu'ils quittent le premier cours.
 
 ## Trois niveaux de perte
 
-**Individuel.** La personne ne peut plus faire sans aide ce qu'elle savait faire auparavant, ou ne l'a jamais appris. Les preuves directes ici sont expérimentales et récentes.
+**Individuel.** Une personne perd la capacité d'accomplir seule une tâche auparavant familière. Les comparaisons entre groupes peuvent aussi révéler des différences d'apprentissage initial, même lorsqu'aucun groupe n'a perdu une compétence établie.
 
 **Rôle.** Un emploi est reclassé de sorte que les parties exigeant du jugement passent à la machine et que la personne garde le résidu. Dans la [[professional-training|formation professionnelle]] et l'[[vocational-education|enseignement professionnel]], la perte n'est pas un oubli mais un changement de ce que le rôle pratique au quotidien.
 
@@ -75,9 +83,9 @@ Cette paire constitue les preuves les plus solides disponibles, et il vaut la pe
 
 Les [[prior-knowledge|connaissances préalables]] décident si une tâche est d'ordre supérieur ou routinière pour la personne qui l'accomplit. [[akcaoglu-offloading-ladder-experience-2026|Akcaoglu (2026)]] construit l'*échelle du délestage* sur cette observation : à mesure que l'expérience s'accumule, davantage d'étapes deviennent routinières et peuvent être déléguées, libérant du temps pour le travail que l'éducation valorise. L'échelle s'arrête au noyau qu'une personne doit continuer d'exécuter pour parvenir au [[evaluative-judgment|jugement évaluatif]] sur la production de l'outil.
 
-Deux résultats fixent les enjeux. Des étudiants bénéficiant d'un soutien de pratique par GPT-4 ont obtenu 48 % de plus en pratique mais 17 % de moins à un [[summative-assessment|examen à livres fermés]], et une seule séance de 10 à 15 minutes a suffi à abaisser la performance ultérieure. Chez des endoscopistes ayant chacun réalisé plus de 2 000 coloscopies, la détection sans aide est passée de 28,4 % à 22,4 % dès l'arrivée de l'assistance par IA.
+Dans une expérience en classe, les étudiants disposant d'un assistant IA général ont obtenu de meilleurs scores pendant la pratique et de moins bons à l'[[summative-assessment|examen sans assistance]] ultérieur que les étudiants utilisant des supports standard ([[generative-ai-guardrails-harm-learning|Bastani et coll., 2025]]). La comparaison nous dit dans quelle mesure les groupes ont appris pendant l'intervention. Elle ne peut pas établir qu'une compétence auparavant maîtrisée s'est détériorée.
 
-Le cas endoscopique est celui qu'il faut utiliser pour enseigner. Ces cliniciens étaient des experts à tout point de vue, et le travail routinier s'est tout de même atrophié. « L'expert peut délester davantage » est vrai de l'échelle et faux du résultat.
+Un schéma différent apparaît dans l'exemple de l'endoscopie discuté par [[akcaoglu-offloading-ladder-experience-2026|Akcaoglu (2026)]]. Les taux de détection sans aide de cliniciens expérimentés ont baissé après l'introduction de l'assistance par IA. La performance indépendante antérieure donne aux chercheurs une base de comparaison, bien que d'autres changements au fil du temps aient pu contribuer au déclin.
 
 ## Déqualification affective et relationnelle
 
@@ -96,6 +104,8 @@ Leur quatrième étude complique la rassurance. Interrogés directement, les par
 Rinta-Kahila et coll. (2023) retracent la boucle au sein d'un cabinet comptable. Le logiciel traitait silencieusement les écarts d'amortissement, les comptables ont perdu la capacité de les calculer, et c'est la fiabilité plutôt que la défaillance qui a conduit à la perte : le système avait raison, donc personne ne vérifiait, et la vérification s'est atrophiée. Leur analyse des remèdes est celle qui compte pour la conception, car la conduction attentive paie après un délai tandis que la dépendance paie immédiatement ; partout où rien ne contrebalance, la boucle rapide l'emporte.
 
 ## La lacune de mesure
+
+La dépendance des éducateurs à l'IA peut être mesurée comme deux facteurs auto-déclarés, les processus éducatifs et académiques. [[uyar-dependency-educators-scale-development-validation-2026|Uyar et coll. (2026)]] ont développé l'Échelle de dépendance à l'intelligence artificielle pour les éducateurs selon une conception à méthodes mixtes séquentielles exploratoires : entretiens, un grand bassin d'items et des échantillons de validation séparés. Les analyses factorielles ont soutenu la dépendance dans les processus éducatifs et la dépendance dans les processus académiques, avec une fiabilité élevée sur 32 items ; les auteurs la cadrent avec le biais d'automatisation et le délestage cognitif. Les données proviennent d'éducateurs en Türkiye, et l'échelle capture la dépendance auto-déclarée plutôt que le comportement observé.
 
 [[cognitive-washout-ai-skill-decay-2026|Yajee (2026)]] nomme ce que presque personne n'a mesuré : ce qui se passe après que l'assistant a été retiré pendant des jours ou des semaines. L'article propose une courbe de décroissance après retrait, aux paramètres estimables, quatre issues qualitatives (rebond élastique, plateau partiel, étayage latent, sur-récupération) et six prédictions falsifiables. Il ne rapporte aucune donnée propre. [[favero-critical-ai-tutors-empower-enslave-2025|L'article de position de Favero (2025)]] a fixé le vocabulaire que les études ultérieures testent, en avertissant d'une génération d'[[learners|apprenants]] cognitivement atrophiés sans en offrir la preuve.
 
@@ -119,18 +129,18 @@ La position honnête est que la [[ai-literacy|littératie en IA]] abaisse le ris
 
 [[surgical-trainees-ai-override-2026|Ngwu (2026)]] rend la cible pédagogique explicite pour la chirurgie. La couche érosive est la supervision cognitive — remarquer qu'une surcouche, une invite ou une alerte est erronée — plutôt que le contrôle manuel, si bien que la reprise en main est formulée comme une compétence graduée avec des comportements observables, notée dans les deux sens : accepter un bon conseil et rejeter un mauvais. L'article est un point de vue sans stagiaires ni mesures de résultats, si bien que le curriculum est une proposition, non une intervention testée.
 
-## Concevoir contre la déqualification
+## Implications pour la pratique
 
 - **Enseignants.** Décidez par devoir quelle étape est le noyau, et exigez cette étape sans aide. Si le noyau change avec l'expérience, dites-le et faites varier l'exigence selon le niveau.
 - **Concepteurs pédagogiques.** Rendez visible la conséquence du délestage au moment du choix plutôt que dans un document de politique. La rétroaction métacognitive est la seule intervention dont les preuves montrent qu'elle a changé à la fois le comportement et la performance ultérieure.
-- **Responsables de programme.** Auditez quelles parties d'un stage ou d'un apprentissage n'ont plus lieu parce qu'un outil les exécute. Le résultat endoscopique suggère que le travail routinier est le premier à partir et le dernier à être remarqué.
+- **Responsables de programme.** Demandez aux superviseurs de stage quelles décisions les stagiaires avaient l'habitude de pratiquer et que les logiciels prennent maintenant à leur place. Organisez des occasions encadrées de prendre ces décisions et de discuter des résultats.
 - **Évaluateurs.** Privilégiez les tâches qui ne peuvent pas être achevées en déléguant le noyau, et traitez la confiance auto-déclarée comme une preuve sur l'outil plutôt que sur la personne.
 - **Quiconque fixe une politique.** Notez la décision de délégation autant que l'artefact : ce qui a été délégué, pourquoi, et comment cela a été vérifié. Cela fait de l'usage de l'IA une compétence évaluable plutôt qu'un comportement permis.
 - **Apprenants.** Gardez une tâche répétée et sans aide par compétence comme contrôle personnel. C'est le test le moins coûteux de la présence de la capacité.
 
 ## Idées fausses courantes
 
-**« La déqualification ne touche que les novices. »** Les endoscopistes ayant plus de 2 000 procédures ont perdu en détection sans aide. L'expertise protège contre certaines erreurs, et contre aucune désuétude.
+**« L'expertise empêche la déqualification. »** Une tâche routinière pour un expert peut exiger une pratique indépendante occasionnelle. Vérifiez ce que les utilisateurs expérimentés savent faire quand l'outil est indisponible.
 
 **« Si la performance tient, rien n'a été perdu. »** Tous les modèles de cette littérature séparent la production assistée de la capacité sans aide. L'exactitude assistée peut monter pendant que la compétence baisse, et le [[automation-bias|biais d'automatisation]] explique pourquoi personne ne le remarque.
 

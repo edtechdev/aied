@@ -1,7 +1,7 @@
 ---
 title: "Interpréter et appliquer la recherche sur l'IA en éducation"
 created: "2026-09-19T05:41:27-04:00"
-updated: "2026-12-17T13:44:20-05:00"
+updated: "2026-12-25T23:03:30-05:00"
 type: concept
 connected_podcasts: [performance-illusion]
 connected_videos: [applying-aied-research]
@@ -36,7 +36,7 @@ ai_assist:
     agent: hermes-agent
 translation_of: concepts/interpreting-and-applying-aied-research
 translation_note: "Cette page est une traduction automatique de la page anglaise, non relue par un locuteur natif."
-source_updated: "2026-12-15T07:57:47-05:00"
+source_updated: "2026-12-21T22:46:49-05:00"
 ---
 
 *Cette page est une traduction automatique de la page anglaise, non relue par un locuteur natif.*
@@ -65,6 +65,8 @@ Deux habitudes font la différence, et aucune n'exige de formation à la recherc
 Ce qui suit ne remplace pas non plus ses pages voisines. Les [[research-methods-aied|méthodes de recherche en IA en éducation]] couvrent la manière dont les dispositifs sont construits, les [[limitations-in-aied-research|limites de la recherche en AIED]] répertorient les faiblesses récurrentes de la littérature, l'[[ai-ed-evaluation|évaluation d'une intervention d'IA en éducation]] couvre la manière dont les systèmes et les productions sont évalués, et les [[differential-effects-across-learner-groups|effets différenciés selon les groupes d'apprenants]] couvrent la question de savoir qui un résultat inclut et n'inclut pas.
 
 ## Quatre questions qui tranchent la plupart des affirmations
+
+Une corrélation, une association ajustée et un effet causal sont des quantités distinctes, et un tableau de régression seul ne peut montrer laquelle une étude possède. [[dong-correlation-causation-educational-data-analysis-2026|Dong (2026)]] dérive des cibles sous forme fermée pour les trois et utilise des simulations pour montrer que l'ajustement linéaire laisse un biais dû à la courbure, puis remplace la droite par un double apprentissage automatique croisé. Une seconde simulation montre trois ordres temporels partageant une même distribution conjointe mais impliquant des effets différents. Le tutoriel fournit une liste de contrôle de rapport.
 
 Posez-les avant de dépenser du temps, de l'argent ou un semestre pour quelque chose.
 

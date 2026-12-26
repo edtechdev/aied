@@ -1,7 +1,7 @@
 ---
 title: "Simulation d'étudiants"
 created: "2026-08-12T22:10:30-04:00"
-updated: "2026-12-19T13:30:44-05:00"
+updated: "2026-12-25T23:03:30-05:00"
 type: concept
 connected_faqs: [checking-whether-educational-ai-works, making-simulated-students-behave-like-learners, how-can-ai-assist-with-educational-research]
 foundations: [agentic-ai, teacher-role]
@@ -13,7 +13,7 @@ connected_articles: [muller-role-prompted-gpt-empathetic-communication-2026, rad
 connected_podcasts: [the-leaderboard-illusion]
 connected_videos: [ai-tutor-buyers-guide]
 translation_of: concepts/simulating-students
-source_updated: "2026-12-17T20:22:47-05:00"
+source_updated: "2026-12-22T11:30:30-05:00"
 translation_note: "Cette page est une traduction automatique de la page anglaise, non relue par un locuteur natif."
 contributors: [editor]
 ai_assist:
@@ -68,6 +68,10 @@ Les approximations médiatisées par l'IA aiguisent la question centrale : qui l
 L'affinage supervisé seul conditionne faiblement un simulateur à la compétence demandée par l'invite, car son objectif récompense la reproduction du texte des réponses plutôt que le lien de la qualité des réponses à la compétence ; [[cross-ability-preferences-item-difficulty-2026|Fernandez et coll. (2026)]] alignent plutôt un simulateur par optimisation directe des préférences sur des paires formées à partir des écarts de compétence IRT des étudiants, et, sur CodeWorkout, cet appariement bat toutes les références directes de prédiction de la difficulté et, à l'échelle de 1B, le simulateur SMART sur chaque métrique de difficulté, tout en produisant des réponses plus réalistes en termes de distribution.
 
 ## Pourquoi simuler des étudiants
+
+Les étayages fondés sur un modèle, prodigués pendant une simulation d'enseignement en réalité virtuelle, peuvent améliorer davantage la pratique des enseignants en formation initiale que la simulation seule. [[dai-support-teaching-practice-self-efficacy-2026|Dai et Ke (2026)]] ont réparti aléatoirement 57 enseignants en formation initiale entre un soutien fondé sur un modèle avec un agent-étudiant IA, l'agent seul, ou un groupe témoin sans traitement. Le groupe soutenu a réalisé le plus grand gain en connaissances et compétences didactiques, et le sentiment d'auto-efficacité a augmenté dans ce groupe ; les soutiens comprenaient des invites, du modelage et de la réflexion avant, pendant et après la leçon. L'étude est courte, avec un petit échantillon et des mesures d'auto-efficacité auto-déclarées, si bien que le transfert vers de vraies classes reste ouvert.
+
+[[abukhanova-ai-student-teachers-lesson-planning-2026|Abukhanova et coll. (2026)]] ajoutent un cas de formation des enseignants pour la simulation : des enseignants en formation au Kazakhstan ont enseigné à un élève ChatGPT pendant huit séances supervisées, ont révisé leurs plans de leçon après la critique de l'IA, et se sont améliorés davantage qu'un groupe de comparaison sans traitement en planification de leçon et en connaissances pédagogiques, sans gain détectable en connaissances disciplinaires. Le robot était un élève simulé uniquement textuel plutôt qu'un environnement immersif, et l'étude teste un sous-ensemble cognitif de l'enseignement plutôt que la complexité émotionnelle d'une vraie classe.
 
 - **Évaluer la pédagogie :** tester des approches pédagogiques sur de nombreux profils d'apprenants de manière contrôlée et reproductible.
 - **Modéliser des apprenants divers :** capter la variation des niveaux cognitifs, des styles d'apprentissage, des [[prior-knowledge|connaissances antérieures]] et des [[misconceptions|conceptions erronées]], qu'il est difficile d'assembler dans une cohorte réelle.

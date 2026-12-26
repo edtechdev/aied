@@ -1,14 +1,14 @@
 ---
 title: Psychologie du développement
 created: "2026-11-12T14:20:00-05:00"
-updated: "2026-12-17T13:44:20-05:00"
+updated: "2026-12-25T23:03:30-05:00"
 type: concept
 research_method: [literature review]
 confidence: high
 methods: [research-methods-aied]
 contributors: [editor]
 translation_of: concepts/developmental-psychology
-source_updated: "2026-12-15T13:00:54-05:00"
+source_updated: "2026-12-24T07:35:56-05:00"
 translation_note: "Cette page est une traduction automatique de la page anglaise, non relue par un locuteur natif."
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
@@ -63,6 +63,8 @@ L'adolescence reçoit un traitement propre parce que les capacités en question 
 **Un instantané cognitif des adolescents utilisateurs d'agents conversationnels éducatifs.** Chez 780 adolescents américains de la cohorte ABCD (âge moyen 16 ans), l'usage d'un agent conversationnel éducatif d'IA enregistré passivement était associé à des scores cristallisés, fluides et composites inférieurs après correction de l'âge ; l'usage généraliste et d'accompagnement ne l'était pas ([[nagata-ai-chatbot-cognitive-outcomes-adolescents-2026|Nagata et al. (2026)]]). Le sens de la relation n'est pas résolu : les élèves ayant de plus faibles performances cognitives peuvent rechercher l'outil, ou une pratique réduite peut suivre cet usage, et la qualité de l'interaction n'a pas été mesurée.
 
 L'article théorique de Fu et Zhao l'étend en un construit, la « connexion à l'intelligence artificielle », défini comme un lien perçu psychologiquement réel mais éthiquement asymétrique, parce que la machine peut simuler la réciprocité sans aucune capacité de soin. Il ne rapporte aucune donnée, et il le dit ; sa valeur est l'avertissement qu'une relation ressentie n'est pas la preuve d'un bénéfice développemental.
+
+**Un programme de recherche pour l'adolescence et les agents conversationnels d'IA.** Maheux et coll. (2026) ont interrogé 141 chercheurs et professionnels proches et en ont interviewé 15 en profondeur sur les usages des agents conversationnels d'IA que la recherche sur le développement adolescent devrait étudier en premier ([[maheux-adolescent-development-ai-chatbots-review-2026|Maheux et coll. (2026)]]). Les répondants ont priorisé les préjudices graves et irréversibles, la [[ai-literacy|littératie en IA]], l'IA comme acteur social, la désinformation et la [[cognitive-offloading|dépendance excessive]], et ont convergé sur des règles opposables centrées sur les jeunes, une conception adaptée à l'âge et une littératie en milieu scolaire comme actions disponibles pendant que les preuves s'accumulent.
 
 ## Le jeu comme médium développemental
 

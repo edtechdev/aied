@@ -1,7 +1,7 @@
 ---
 title: "Identité de l'apprenant"
 created: "2026-08-27T08:10:00-04:00"
-updated: "2026-12-17T13:44:20-05:00"
+updated: "2026-12-25T23:03:30-05:00"
 type: concept
 foundations: [agency, learner-identity]
 discipline: [stem education]
@@ -11,7 +11,7 @@ connected_faqs: [how-ai-impacts-students]
 connected_resources: [learncard]
 level: [adult learning]
 translation_of: concepts/learner-identity
-source_updated: "2026-12-15T07:57:47-05:00"
+source_updated: "2026-12-21T19:11:39-05:00"
 translation_note: "Cette page est une traduction automatique de la page anglaise, non relue par un locuteur natif."
 contributors: [editor]
 ai_assist:
@@ -63,6 +63,8 @@ Une condition de paternité distincte, et pas seulement une menace envers la pat
 
 ## L'identité dans la recherche
 
+L'identité liée à l'IA peut se mesurer comme le sentiment qu'a un apprenant de sa position par rapport à ses pairs et à la communauté élargie de l'IA, distinct de l'habilitation en IA. [[kong-developing-validating-artificial-intelligence-identity-2026|Kong et Tsang (2026)]] ont élaboré l'Échelle d'identité en IA et l'ont testée auprès de 222 élèves du secondaire supérieur et étudiants universitaires à Hong Kong après un cours de littératie en IA fondé sur un projet. L'analyse factorielle confirmatoire soutenait quatre construits : l'engagement en IA, l'affiliation en IA, l'actualisation en IA et la fixation d'objectifs en IA, et un modèle de second ordre s'ajustait bien. Les scores avant-après augmentaient après le cours. L'échantillon porte sur une ville et un cours, et l'échelle est nouvellement validée.
+
 - **L'identité créative :** **[[t2i-competence-paradox-2026|le paradoxe de la compétence du texte vers image]]** rend compte de la manière dont la facilité d'usage peut saper l'identité fondée sur l'artisanat des étudiants en art et en design.
 - **L'identité scientifique est propre à la discipline — et l'outil lui-même peut être un reconnaisseur.** Une [[meta-analysis-systematic-review|revue systématique]] de 19 études empiriques sur les [[conversational-ai|chatbots]] d'IA en [[science-education|éducation scientifique]] a constaté que la plupart des dispositifs visaient l'intérêt des élèves pour les sciences, tandis que le modèle affiné d'identité scientifique du domaine y ajoute l'affect épistémique disciplinaire, la compétence dans les pratiques scientifiques et la reconnaissance comme « personne scientifique » par les pairs et par les chatbots. Aucune étude recensée n'a entraîné un chatbot à reconnaître les élèves de cette manière, bien que la reconnaissance soit la composante qui fait de l'outil un participant à la formation de l'identité et pas seulement une source de contenu ([[cheung-science-identity-ai-chatbots-systematic-review-2026|Cheung, 2026]]).
 - **La paternité ressentie peut se découpler de l'originalité réelle.** Des étudiants en design construisant des sites web avec l'IA ont fortement évalué leur paternité de l'œuvre (67/100, satisfaction 6.4/7, qualité perçue 6.1/7), mais ces évaluations ne correspondaient à rien de mesurable : leurs conceptions étaient plus homogènes qu'avec l'IA, et la paternité ressentie corrélait avec l'originalité mesurée à r ≤ +0.13 ([[vibe-coding-design-diversity-2026|Boussioux et coll., 2026]]).
@@ -75,6 +77,7 @@ Une condition de paternité distincte, et pas seulement une menace envers la pat
 - **Une intention déclarée ne gouverne pas nécessairement une décision relative à l'IA.** [[ting-ai-learning-ownership-purpose-2026|Ting et al. (2026)]] ont interrogé 14 [[undergraduate-education|étudiants de premier cycle]] et codé chaque entretien pour la relation entre l'[[self-determination-theory|intention]] de l'étudiant — définie comme une visée personnellement signifiante de contribuer au-delà de soi — et ses choix en matière d'IA. Certains seulement établissaient le lien : l'un a refusé l'IA parce que ses coûts environnementaux et humains contredisaient son intention, et trois ont laissé leur future identité professionnelle façonner leurs choix (« contribue au psychologue que je serai un jour dans le monde »). D'autres, avec un sens de l'intention tout aussi clair, n'établissaient aucun lien de ce type, décrivant intention et IA comme « plutôt séparés », si bien qu'avoir une identité à protéger n'était pas la même chose que de s'en servir. L'article sépare aussi les raisons que les étudiants donnent pour garder leur travail à eux — développement des compétences, [[evaluative-judgment|propriété et fierté]] et objection morale — qui passent par des mécanismes différents et ne devraient pas être regroupées en un seul motif.
 - **La capacité peut arriver avant l'appartenance.** Une autoethnographie de 73 jours d'un enseignant de bioinformatique construisant un jeu dans un domaine inconnu a constaté que l'[[generative-ai|IA générative]] fournissait la capacité mais non l'identité : l'appartenance venait de la participation à des communautés de pratique et d'une mise en sens répétée, et son obtention prenait un rythme humain ([[kim-solo-game-development-autoethnography-2026|Kim, 2026]]).
 - Le refus est aussi un travail identitaire : parmi cinq apprentis du [[secondary-education|secondaire]] racisés, la non-utilisation affirmait le contrôle, se conformait aux règles institutionnelles ou signalait des valeurs épistémiques, tandis que des réponses neutres de l'IA produisaient une « platitude culturelle » qui laissait leurs expériences non reconnues ([[gyekye-selves-apprenticeship-2026|Gyekye, 2026]]).
+- **L'identité relationnelle : quatre positions sur qui crée et sur la profondeur de la compréhension de l'IA par les étudiants.** À partir de groupes de discussion avec 39 étudiants d'un lycée préparé à l'IA, [[darling-aduana-students-relational-identity-conceptualization-applications-2026|Darling-Aduana et al. (2026)]] ont construit le cadre AIRI selon deux axes : si les étudiants voient l'IA générative ou eux-mêmes comme l'agent créatif, et la profondeur de leur compréhension de son fonctionnement technique et sociopolitique. Les identités qui en résultent sont Consommateurs, Techniciens, Philosophes et Innovateurs ; les Innovateurs formaient le groupe le plus nombreux, et un lieu de créativité centré sur l'humain était associé à une expertise plus profonde. Les auteurs traitent l'agentivité comme distribuée entre les personnes, les interfaces et les institutions, avec la réserve qu'un seul lycée pilote intensivement doté en ressources montre ce qui est possible dans des conditions fortes.
 
 ## Relation avec l'autonomie de l'apprenant
 

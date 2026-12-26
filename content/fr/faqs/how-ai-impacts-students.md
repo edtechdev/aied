@@ -1,14 +1,14 @@
 ---
 title: "Quel est l'impact de l'IA sur les étudiants ?"
 created: "2026-09-22T19:14:32-04:00"
-updated: "2026-11-29T11:25:55-05:00"
+updated: "2026-12-25T23:03:30-05:00"
 type: faq
 weight: 82
 foundations: [ai-literacy, cognitive-offloading, learner-identity]
 pedagogy: [well-being]
 ethics: [equity-in-ai-education]
 audience: [learners]
-source_updated: "2026-11-29T13:05:00-05:00"
+source_updated: "2026-12-22T08:30:00-05:00"
 translation_of: faqs/how-ai-impacts-students
 translation_note: "Traduction automatique de la page anglaise, non encore relue par une personne de langue maternelle."
 contributors: [editor]
@@ -77,6 +77,8 @@ Si la page blanche est proche, vous avez appris la matière et l'outil vous a ai
 ## Être franc sur ce que vous avez fait
 
 L'IA rend possibles de nouvelles formes de [[academic-integrity|malhonnêteté académique]], et les règles de votre cours sont probablement moins claires que celles avec lesquelles vous avez grandi. Renseignez-vous par écrit sur ce que votre enseignant autorise, avant l'échéance, puis décrivez ce que vous avez fait en langage simple.
+
+Une enquête auprès de 535 étudiants universitaires japonais ayant utilisé l'IA générative pour apprendre une langue étrangère a constaté que 36,3 % avaient remis au moins une fois une sortie d'IA non modifiée comme réponse à un devoir. Une plus grande confiance dans la sortie de l'IA, une comparaison plus fréquente entre outils et l'anxiété lorsque l'IA était indisponible prédisaient chacun des chances plus élevées de remise mot pour mot ; le volume d'usage ne le faisait pas. Comparer les outils ressemblait à une vigilance mais était associé au comportement opposé ([[kimura-verbatim-ai-output-submission-2026|Kimura et Ishikawa (2026)]]).
 
 La [[shame-guilt-ai-regulation-computing-education|honte et la culpabilité]] autour de l'usage de l'IA poussent les étudiants à cacher, et cacher vous coûte la seule chose qui règle une inquiétude : un récit exact de votre démarche. L'accès est aussi inégal, et c'est un problème d'[[equity-in-ai-education|équité]] que vous n'avez pas créé, même s'il peut retomber sur vous. Si votre accès est plus mince, la stratégie présentée ici compte davantage, parce que rien en elle ne dépend de l'abonnement que vous avez.
 

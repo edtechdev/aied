@@ -1,7 +1,7 @@
 ---
 title: "L'expérience étudiante"
 created: "2026-08-09T10:44:35-04:00"
-updated: "2026-12-17T13:44:20-05:00"
+updated: "2026-12-25T23:03:30-05:00"
 type: concept
 foundations: [ai-literacy, cognitive-offloading]
 pedagogy: [well-being]
@@ -11,7 +11,7 @@ level: [higher ed, k 12]
 connected_faqs: [does-ai-help-students-learn, how-ai-impacts-students, ai-anxiety-wellbeing]
 confidence: high
 translation_of: concepts/student-experience
-source_updated: "2026-12-15T08:33:13-05:00"
+source_updated: "2026-12-21T19:11:39-05:00"
 translation_note: "Cette page est une traduction automatique de la page anglaise, non relue par un locuteur natif."
 contributors: [editor]
 ai_assist:
@@ -60,7 +60,11 @@ connected_articles: [shame-guilt-ai-regulation-computing-education, t2i-competen
 - **Dimensions d'équité :** l'expérience étudiante recoupe l'[[equity-in-ai-education|équité en IA éducative]] — l'accès à l'IA et son efficacité varient selon les populations étudiantes.
 - **Le volume et la couverture sont deux choses différentes.** La revue qui sous-tend une étude de 2026 portant sur cinq trios d'amis a constaté que l'[[academic-integrity|intégrité académique]] et la performance avaient absorbé l'essentiel de l'attention portée à l'IA générative, tandis que le sens, l'[[belonging|appartenance]], l'engagement, les relations et le respect de soi — les conditions qu'un cadre de [[well-being|bien-être]] traite comme la substance de la vie universitaire — étaient restés largement inexplorés. Ce déséquilibre compte en pratique : les facettes pour lesquelles un cours concevrait des dispositifs sont les moins étudiées, tandis que celles qui disposent du plus de preuves sont celles sur lesquelles les politiques d'évaluation agissent déjà ([[beckingham-techno-wellbeing-student-experiences-generative-ai-2026|Beckingham et al., 2026]]).
 
+
+
 ## Les manières dont l'IA affecte les étudiants
+
+L'usage imposé de systèmes d'apprentissage par l'IA peut produire une techno-résistance et abaisser la réussite auto-déclarée par l'accumulation d'expériences négatives. [[mohd-daud-resisting-machine-modeling-emotional-friction-2026|Mohd Daud (2026)]] a interrogé 229 étudiants d'universités malaisiennes et a estimé un modèle centré sur l'étudiant avec analyse factorielle, corrélations et régression. La fiabilité du système et la richesse informationnelle réduisaient l'expérience technologique négative ; la routinisation des tâches ne le faisait pas. L'usage obligatoire prédisait la techno-résistance seulement à travers l'expérience négative et ne montrait aucun bénéfice direct de performance, tandis que la résistance était associée à une réussite plus faible. Le plan est transversal et auto-déclaré, et le profil d'échantillon rapporté mélange des étudiants de troisième cycle et de premier cycle.
 
 L'IA affecte les étudiants selon les dimensions cognitive, motivationnelle, [[affective-computing|affective]], identitaire, sociale et d'équité. La recherche fait état **d'impacts positifs et négatifs dans chaque dimension**, souvent simultanés — la direction dépend de la conception et de l'usage.
 

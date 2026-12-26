@@ -1,12 +1,12 @@
 ---
 title: "Comment repenser l'évaluation pour qu'une note me dise encore quelque chose de défendable sur ce que l'étudiant sait ou sait faire ?"
 created: "2026-09-22T19:10:56-04:00"
-updated: "2026-12-19T13:30:44-05:00"
+updated: "2026-12-25T23:03:30-05:00"
 type: faq
 weight: 84
 audience: [instructors, assessment designers]
 assessment: [assessment, assessment-validity, authentic-assessment, academic-integrity]
-source_updated: "2026-12-19T10:51:21-05:00"
+source_updated: "2026-12-22T12:57:52-05:00"
 translation_of: faqs/redesign-assessment-ai-era
 translation_note: "Traduction automatique de la page anglaise, non encore relue par une personne de langue maternelle."
 contributors: [editor]
@@ -63,6 +63,8 @@ La réponse courte : décidez de quoi la note est censée être la preuve, place
 ## Décider de quoi la note est la preuve
 
 Commencez par énoncer explicitement quelle capacité la note est censée représenter. Évaluez-vous ce qu'un étudiant sait faire de façon autonome, ce qu'il sait accomplir de manière appropriée avec l'IA, sa capacité à évaluer et à diriger l'IA, ou une combinaison de ces éléments ? La [[assessment-validity|validité de l'évaluation]] de la base de connaissances traite cela comme un problème de validité : une production soignée ne suffit plus comme preuve que l'étudiant possède la capacité que cette production semble démontrer. C'est la moitié « évaluation » du même argument ; la moitié « application » se trouve dans [[reduce-ai-cheating|comment puis-je réduire la triche par IA dans mon cours ?]], et le cadrage général de la validité traverse [[evaluating-ai-interventions-methods|quelles mesures]].
+
+[[weidlich-inference-at-risk-assessment-validity-2026|Weidlich (2026)]] transforme cette affirmation en une routine de validité en cinq étapes. Spécifiez la revendication qu'un score élevé représente, énoncez les conditions liées à l'IA dans lesquelles elle devrait tenir, localisez l'inférence menacée, choisissez une refonte qui protège cette inférence, et vérifiez ce que la refonte affaiblit ailleurs. Son énoncé des conditions liées à l'IA couvre le régime d'évaluation, les enjeux, les outils et accès approuvés, les fonctions permises, la transparence, la vérification, la règle de notation, les dispositions d'équité, les contraintes de données et un déclencheur de réexamen. La matrice est utile ici parce qu'une même dissertation peut être appelée à soutenir un raisonnement indépendant, une analyse assistée par l'IA, une aisance rédactionnelle, une capacité en contexte cible ou un usage formatif, et chacune exige des preuves différentes.
 
 Dites la réponse dans le plan de cours, dans la consigne du devoir et dans la grille. Les étudiants lisent trois documents et se conforment à celui qui est le plus précis. « L'usage de l'IA est permis avec mention » n'énonce pas ce que vous mesurez, et ne donne à l'étudiant aucun moyen de savoir si l'usage permis sape ce que vous évaluez.
 

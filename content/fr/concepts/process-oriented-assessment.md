@@ -1,7 +1,7 @@
 ---
 title: Évaluation orientée sur le processus
 created: "2026-09-26T06:54:53-04:00"
-updated: "2026-12-19T13:30:44-05:00"
+updated: "2026-12-25T23:03:30-05:00"
 type: concept
 connected_faqs: [check-learning-after-ai-feedback, evidence-against-ai-detectors-education]
 pedagogy: [self-regulated-learning]
@@ -12,7 +12,7 @@ level: [higher ed]
 confidence: high
 connected_resources: [process-feedback, code-viva, vfwa, georgia-tech-academic-ai-playbook]
 translation_of: concepts/process-oriented-assessment
-source_updated: "2026-12-19T10:51:21-05:00"
+source_updated: "2026-12-22T09:00:00-05:00"
 translation_note: "Cette page est une traduction automatique de la page anglaise, non relue par un locuteur natif."
 contributors: [editor]
 ai_assist:
@@ -66,6 +66,8 @@ L'idée est passée d'une proposition à une recommandation récurrente dans tou
 
 ## À quoi ressemblent les preuves de processus dans la pratique
 
+Les compétences professionnelles sont faciles à endosser et difficiles à certifier. [[barthakur-advancing-21st-century-professional-competencies-2026|Barthakur et coll. (2026)]] présentent un numéro spécial du Journal of Learning Analytics sur la manière dont l'analytique de l'apprentissage et l'IA générative pourraient documenter la préparation de carrière. L'éditorial soutient que les notes conventionnelles obscurcissent un développement non linéaire des compétences et que les preuves de processus, comme les traces de dialogue et les historiques de révision, sont souvent plus défendables qu'un artefact final. Il souligne aussi que la validité de l'évaluation doit précéder l'échelle et que le problème est sociotechnique. La pièce ne rapporte aucune donnée nouvelle ; c'est un programme.
+
 Le vocabulaire de conception le plus explicite vient de Thapa et Lewis, dont les quatre engagements portent l'argument jusque dans la conception des tâches : justification réflexive, conception échelonnée des tâches, engagement dialogique et transparence évaluative. En pratique, les étudiants expliquent leurs décisions interprétatives plutôt que de présenter seulement des conclusions, remettent des travaux qui se développent à travers des points de contrôle, prennent part à des échanges [[oral-assessment|oraux ou dialogiques]] sur leur raisonnement, et travaillent par rapport à des critères qu'ils peuvent s'appliquer eux-mêmes — le terrain de la [[feedback-literacy|littératie du retour d'information]] et de l'[[self-assessment|auto-évaluation]]. La proposition de Boysen (2026) en faveur de pratiques d'apprentissage ouvertes traduit la même logique en une piste d'audit : un plan d'apprentissage partagé fixé avant le début du projet, un plan d'analyse de l'apprentissage désignant les sources requises et interdites, et des brouillons et historiques de versions documentés, préservés par le suivi des modifications et les versions de fichiers enregistrées, qui exposent le processus de travail et expliquent ce qui a informé chaque révision. Il présente cela comme une [[self-regulated-learning|autorégulation]] rendue visible.
 
 La refonte d'Alam et Jackson met les mêmes engagements dans un seul module. Vingt-trois apprentis de première année du diplôme de Business Analyst à l'Université Queen Mary de Londres ont travaillé en 11 équipes auto-constituées sur une dissertation de 1 500 mots tirée de trois sujets prédéfinis. Au moins deux étapes documentées de développement étaient exigées, et l'itération et la [[collaborative-learning|collaboration]] étaient inscrites dans les critères de notation plutôt que simplement recommandées. GenAI était autorisée dans les limites fixées par la consigne : aucun texte généré soumis, aucune fonction de réécriture dans les outils de grammaire, aucune liste de références formatée par l'IA. Les auteurs présentent cela comme un aperçu fondé sur la pratique issu d'une première expérience, et non comme un effet mesuré ([[alam-process-oriented-collaborative-essays-2026|Alam & Jackson, 2026]]).
@@ -110,6 +112,12 @@ Les critères de la grille eux-mêmes peuvent être reconstruits autour de la tr
 La pratique rapportée accuse du retard sur l'argument de conception : sur 5 091 publications de praticiens codées par [[lasekan-making-learning-visible-genai-assessment-2026|Lasekan, Ubilla et Mathew (2026)]], la détection et la sanction apparaissaient dans 43,2 % des enregistrements, tandis que la planification, la surveillance et la réflexion apparaissaient ensemble dans 2,2 % seulement.
 
 Les déclarations de divulgation attestent qu'un modèle a été utilisé ; elles ne peuvent pas montrer ce que l'étudiant a compris. [[yan-accountable-judgement-language-assessment-2026|Yan]] soutient qu'une fois qu'un modèle médiatise le texte, la fluidité cesse d'attester l'apprentissage, et propose que l'évaluation demande plutôt un jugement responsable : l'apprenant explique, documente et assume les décisions linguistiques, communicatives, culturelles et éthiques qui sous-tendent le texte, les brouillons annotés, les journaux de risque et la justification orale comptant comme preuves plutôt que comme annexes. L'affirmation est une position, non un constat — le texte ne rapporte aucune donnée —, mais elle nomme pourquoi ni la détection ni la déclaration n'ont réussi à trancher la question.
+
+## Échantillonner une décision plutôt que collecter un historique de conversation
+
+Un court relevé de l'[[feedback-uptake|appropriation de la rétroaction]] peut inclure le choix initial, une recommandation et la source ou le test que l'étudiant a utilisé pour décider. Permettez à un apprenant qui a décliné le conseil de démontrer pourquoi l'original passe le test. Cela garde privées les conversations sans rapport.
+
+Le relevé est un compte rendu du processus par l'étudiant. Si la capacité de décider seul compte pour une note, [[check-learning-after-ai-feedback|demandez une autre décision]] dans des conditions connues. Une explication fluide pourrait elle-même avoir été générée.
 
 ## Les coûts de conception et de charge de travail
 

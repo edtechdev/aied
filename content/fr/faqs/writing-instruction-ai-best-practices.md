@@ -1,7 +1,7 @@
 ---
 title: "Quelles sont les bonnes pratiques pour enseigner l'écriture dans le contexte de l'IA ?"
 created: "2026-09-22T19:14:45-04:00"
-updated: "2026-12-25T23:03:42-05:00"
+updated: "2026-12-25T23:03:30-05:00"
 type: faq
 foundations: [cognitive-offloading]
 assessment: [ai-feedback-quality, assessment-validity, evaluative-judgment, feedback-literacy, peer-assessment, academic-integrity]
@@ -9,7 +9,7 @@ ethics: [ai-use-disclosure, multilingual-learning]
 weight: 80
 audience: [instructors, instructional designers]
 discipline: [engineering education, humanities education, writing education]
-source_updated: "2026-11-13T00:25:09-05:00"
+source_updated: "2026-12-22T07:40:10-05:00"
 translation_of: faqs/writing-instruction-ai-best-practices
 translation_note: "Traduction automatique de la page anglaise, non encore relue par une personne de langue maternelle."
 contributors: [editor]
@@ -68,6 +68,8 @@ L'ordre des opérations est le choix de conception le plus utile de cette litté
 Traitez l'affirmation causale avec prudence. L'étude est quasi expérimentale, avec six classes intactes et aucune répartition aléatoire des étudiants, si bien que les différences entre classes restent mêlées au traitement. La direction du résultat s'accorde avec la littérature plus large sur la [[cognitive-offloading|décharge cognitive]], ce qui justifie d'agir dessus, et la taille de l'effet n'est pas quelque chose à citer en comité.
 
 Sur la consigne, cela coûte une ligne : l'étudiant apporte une interprétation, une hypothèse, un argument ou une analyse, et l'on demande à l'IA de l'attaquer. « Voici trois objections à mon argument » garde la pensée chez le scripteur. « Écris mon argument » ne le fait pas, quoi que l'étudiant fasse ensuite du résultat.
+
+Utilisez la [[before-an-ai-draft|fiche de planification]] pour consigner une affirmation et un élément de preuve. Plus tard, demandez au scripteur ce que le brouillon a négligé.
 
 ## Traitez le premier brouillon comme l'étape coûteuse
 

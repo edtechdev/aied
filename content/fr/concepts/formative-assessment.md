@@ -1,7 +1,7 @@
 ---
 title: L'évaluation formative
 created: "2026-05-07T10:44:35-04:00"
-updated: "2026-12-25T23:03:42-05:00"
+updated: "2026-12-25T23:03:30-05:00"
 type: concept
 foundations: [ai-education]
 pedagogy: [scaffolding]
@@ -11,7 +11,7 @@ connected_faqs: [ai-feedback-at-scale, ai-diagnosing-student-misconceptions, dev
 connected_resources: [snorkl, ai-infused-assignment-playbook, embed-my-lesson]
 confidence: high
 translation_of: concepts/formative-assessment
-source_updated: "2026-12-17T11:19:28-05:00"
+source_updated: "2026-12-22T07:40:10-05:00"
 translation_note: "Cette page est une traduction automatique de la page anglaise, non relue par un locuteur natif."
 contributors: [editor]
 ai_assist:
@@ -105,6 +105,14 @@ Le concours joue dans les deux sens lorsque l'inférence porte sur la conception
 
 Accorder le rôle de l'IA au niveau de réussite est un geste de conception connexe : des enseignants de sciences en formation initiale ont décrit ChatGPT comme un Patient Tutor (tuteur patient) pour les élèves en difficulté, un Personal Coach pour les élèves moyens et un Intellectual Sparring Partner pour les élèves forts, tandis que l'enseignant conservait l'explication finale des contenus difficiles ([[instructor-ai-roles-chatgpt-formative-assessment-2026|Ratniyom et al., 2026)]]).
 
+Shi (2026) ajoute un modèle ancré dans lequel l'évaluation formative optimisée par l'IA est un système de cinq éléments en interaction — système fonctionnel, rôles de l'enseignant, expérience de l'apprenant, paradigme et contraintes — si bien que la question de conception n'est pas quel outil ajouter mais comment les éléments s'alignent dans une classe locale ([[shi-ai-efl-formative-assessment-2026|Shi, 2026]]).
+
+## Utiliser la réponse pour décider de ce qu'il faut enseigner ensuite
+
+Donnez à tous la même solution erronée d'un exemple et demandez où le raisonnement se brise en premier. Après un indice, recueillez une nouvelle tentative. Classez quelques réponses selon la manière dont les étudiants ont utilisé l'[[feedback-uptake|indice]]. Certains corrigeront l'arithmétique tout en laissant la mise en place intacte. D'autres changeront la mise en place et introduiront une erreur de calcul.
+
+Cette distinction suggère deux mini-leçons différentes. Si le premier schéma domine, faites une pause pour comparer deux manières de poser le problème. Utilisez un [[check-learning-after-ai-feedback|nouvel exemple]] pour voir si les étudiants peuvent maintenant choisir entre les deux.
+
 ## Les compromis de conception
 
 | Dimension | Adéquation de l'IA | Exigence humaine |
@@ -116,6 +124,8 @@ Accorder le rôle de l'IA au niveau de réussite est un geste de conception conn
 | Cohérence de la grille | Moyen | Moyen |
 
 ## Évaluation, rétroaction et apprentissage
+
+Les enseignants en formation initiale jugent les outils d'écriture par IA pour l'auto-évaluation des étudiants avec prudence lorsqu'on les interroge sur le construit général, mais plus chaleureusement pour des outils nommés et des sous-compétences précises. [[agrati-use-assisted-writing-tools-student-2026|Agrati et coll. (2026)]] ont interrogé 1 072 enseignants en formation initiale de deux universités italiennes avec une conception mixte intégrée, associant des notes d'utilité à des descriptions ouvertes de classe. La plupart évaluaient l'utilité pour l'auto-évaluation comme moyenne ou faible, et une large part n'approuvait aucun des outils présentés ; l'orthographe recevait des jugements plus chaleureux que la composition ou l'habileté graphomotrice. Les enseignants qui avaient essayé les outils rapportaient des gains de motivation et d'auto-vérification aux côtés d'inquiétudes sur la pensée critique. Un seul pays et l'auto-déclaration limitent la généralisation.
 
 L'évaluation formative en éducation par l'IA rejoint le processus d'apprentissage lui-même :
 

@@ -11,10 +11,10 @@ connected_concepts: [scaffolding, desirable-difficulties, prior-knowledge, cogni
 connected_faqs: [when-should-an-ai-tutor-help, ask-ai-for-help-not-answers]
 connected_articles: [hahn-ai-worked-examples-physics-undergraduate-2026, rachatasumrit-example-problem-ratio-2026, yusuf-genai-expertise-reversal-cognitive-load-2026, adaptive-scaffolding-cognitive-engagement-its, llm-adaptive-programming-error-explanations-2026, naim-bypass-offload-scaffold-llm-learning-2026, ai-particle-physics-education-redesign-2026, helpcoach-ai-help-seeking-scaffolding-2026, zhang-perceptual-scaffolding-desirable-difficulties-math-2026]
 created: "2026-11-28T18:40:00-05:00"
-updated: "2026-12-25T23:03:42-05:00"
+updated: "2026-12-25T23:03:30-05:00"
 assessment: [dialogic-feedback]
 translation_of: concepts/worked-examples
-source_updated: "2026-12-17T11:19:28-05:00"
+source_updated: "2026-12-22T07:40:10-05:00"
 translation_note: "Cette page est une traduction automatique de la page anglaise, non relue par un locuteur natif."
 contributors: [editor]
 ai_assist:
@@ -46,6 +46,8 @@ Les exemples travaillés se situent à la frontière de l'assistance et de l'ins
 
 La distinction compte davantage dans un enseignement soutenu par l'IA qu'elle ne comptait dans les manuels, parce qu'un tuteur peut produire un exemple pour n'importe quel problème à n'importe quel moment. Cette disponibilité transforme un étayage conçu en étayage ambiant, et c'est dans la différence entre les deux que se décident les résultats d'apprentissage.
 
+Dans l'[[cognitive-apprenticeship|apprentissage cognitif par modelage]], un exemple travaillé peut être le début d'une conversation. Arrêtez-vous avant que l'expert ne choisisse une méthode. Quel indice devrait influencer le choix ? Laissez les apprenants comparer leur explication avec celle de l'expert et essayer la décision sur un nouveau problème.
+
 ## Pourquoi ils fonctionnent, et pour qui
 
 Le mécanisme concerne l'[[cognitive-psychology|attention]]. Quand un apprenant n'a pas de connaissances préalables pertinentes, un énoncé de problème accompagné d'une page blanche consomme de l'attention sur le choix de la procédure, et il en reste peu pour comprendre la structure. Un exemple fournit la structure, si bien que la même attention peut aller au pourquoi de chaque étape.
@@ -75,6 +77,10 @@ Deux règles de conception découlent des études ci-dessus. Premièrement, liez
 La règle plus difficile concerne le calendrier. Un étudiant qui n'a pas encore essayé ne sait pas quoi chercher dans un exemple, et un étudiant qui a lutté de façon productive est prêt à voir la structure. Placer l'exemple après une tentative — même infructueuse — préserve la [[desirable-difficulties|lutte productive]] que l'exemple est censé éclairer.
 
 L'accès à un [[generative-ai|solveur génératif]] est un problème de conception différent de la présentation d'un exemple statique. [[chiappe-productive-cognitive-latency-2026|Chiappe, Ortega González et Dans Álvarez de Sotomayor (2026)]] proposent la *latence cognitive productive* : l'intervalle régulé dans lequel une opération formativement précieuse doit encore être accomplie par l'apprenant avant que le système ne la résolve. Le paradoxe qu'ils nomment est la même asymétrie qui gouverne l'usage des exemples : les apprenants plus savants évaluent mieux l'assistance, si bien qu'un accès non régulé élargit l'écart qu'il est censé combler. Leur règle est que l'intervalle est conçu plutôt que laissé à un délai fixe.
+
+## Quand un apprenant est bloqué pendant la révision
+
+Un apprenant peut comprendre les mots « expliquez votre raisonnement » et n'avoir pourtant aucune idée de ce à quoi ressemble une explication. Lors d'[[dialogic-feedback|un échange de rétroaction]], montrez deux lignes d'une autre solution. Réfléchissez à voix haute à la raison pour laquelle la deuxième ligne découle de la première. Demandez ensuite à l'apprenant de fournir le lien manquant dans son propre exemple.
 
 ## Implications pour la pratique
 

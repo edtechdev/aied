@@ -1,7 +1,7 @@
 ---
 title: "Enseignement du droit"
 created: "2026-09-18T05:10:00-04:00"
-updated: "2026-12-17T13:44:20-05:00"
+updated: "2026-12-25T23:03:30-05:00"
 type: concept
 foundations: [critical-thinking, reducing-ai-misuse]
 pedagogy: [career-development-and-readiness, experiential-learning, professional-training, socratic-method]
@@ -15,7 +15,7 @@ audience: [instructors, curriculum designers, administrators, researchers]
 page_kind: [synthesis]
 confidence: medium
 translation_of: concepts/legal-education
-source_updated: "2026-12-15T07:57:47-05:00"
+source_updated: "2026-12-21T16:42:32-05:00"
 translation_note: "Cette page est une traduction automatique de la page anglaise, non relue par un locuteur natif."
 contributors: [editor]
 ai_assist:
@@ -51,13 +51,19 @@ connected_articles: [lorteau-sarro-ai-legal-education-2025, gutowski-hurley-gena
 
 ## Introduction
 
-L'enseignement du droit prépare les étudiants à une profession réglementée dotée de ses propres règles de déontologie, de son propre organe d'accréditation et de son propre examen de sélection, ce qui en fait la discipline où l'[[educational-policy-ai|politique éducative]], la [[regulation|réglementation]] professionnelle et la validité de l'évaluation se croisent le plus étroitement. Il se situe aux côtés de l'[[medical-education|enseignement des professions de santé]] et de l'[[nursing-education|enseignement des soins infirmiers]] comme une discipline de [[professional-training|formation professionnelle]] plutôt qu'une matière scolaire, mais sa caractéristique distinctive est procédurale : l'essentiel de ce que les écoles de droit doivent décider n'est pas *comment* enseigner avec l'IA mais *ce que les règles de déontologie professionnelle exigent* d'un diplômé qui exercera avec elle.
+L'enseignement du droit prépare les étudiants à une profession réglementée dotée de ses propres règles de déontologie, de son propre organe d'accréditation et de son propre examen de sélection, ce qui en fait la discipline où l'[[educational-policy-ai|politique éducative]], la [[regulation|réglementation]] professionnelle et la validité de l'évaluation se croisent le plus étroitement. Il se situe aux côtés de l'[[medical-education|enseignement des professions de santé]] et de l'[[nursing-education|enseignement des soins infirmiers]] comme une discipline de [[professional-training|formation professionnelle]] plutôt qu'une matière scolaire, mais sa caractéristique distinctive est procédurale. L'essentiel de ce que les écoles de droit doivent décider n'est pas *comment* enseigner avec l'IA mais *ce que les règles de déontologie professionnelle exigent* d'un diplômé qui exercera avec elle.
 
 Le corpus de données probantes est actuellement mince et dominé par les politiques. Un article substantiel porte l'essentiel : [[gutowski-hurley-genai-policy-legal-education-2025|Gutowski et Hurley (2025)]] ont enquêté sur les politiques institutionnelles en matière d'IA générative dans les écoles de droit américaines agréées par l'ABA et les ont comparées, puis ont proposé un cadre de gouvernance. Ce déséquilibre est en soi un résultat, et il est énoncé clairement plutôt que dissimulé.
 
 Des données probantes expérimentales commencent à arriver : [[xie-genai-mystery-game-legal-education-2026|Xie et coll. (2026)]] ont randomisé 84 [[undergraduate-education|étudiants de premier cycle]] en droit entre un jeu de rôle policier rédigé par IA générative et le cours magistral du même enseignant, et le groupe du jeu a obtenu des scores bien plus élevés à un post-test de connaissances et de raisonnement (*η*² partiel = 0.566).
 
+Un cas de droit des biens étalé sur un semestre élargit la base empirique au-delà d'un jeu isolé. [[liu-enhanced-legal-pedagogy-generative-integration-2026|Liu (2026)]] a comparé un enseignement enrichi par l'IA générative à un enseignement traditionnel chez des étudiants de troisième année en droit d'une université chinoise, avec une conception à méthodes mixtes incluant enquêtes, entretiens, réflexions et observations de classe. Les gains de raisonnement juridique étaient plus grands dans la condition d'IA générative, les plus forts pour l'application de principes et l'argumentation persuasive et les plus faibles pour le rappel, tandis que l'utilité perçue et l'orientation de l'enseignant façonnaient l'adoption et les résultats.
+
+Abdou et coll. (2026) soutiennent que l'IA ne peut améliorer l'enseignement du droit que si les programmes, le développement des enseignants et les normes éthiques sont repensés autour du raisonnement juridique indépendant et de l'intégrité académique ([[abdou-ai-quality-legal-education-uae-2026|Abdou et coll., 2026]]).
+
 ## Comment l'IA apparaît dans l'enseignement du droit
+
+Les questions de licence propres à une juridiction peuvent distinguer des modèles entraînés sur des corpus juridiques et d'examen chinois. [[liu-performance-chatgpt-deepseek-health-law-2026|Liu et coll. (2026)]] ont comparé DeepSeek-R1 à ChatGPT-o1 sur des items de droit de la santé de l'examen national chinois de licence médicale, avec des invites système identiques en anglais et les réponses officielles. DeepSeek-R1 a atteint une exactitude de 93,5 %, en avance sur ChatGPT-o1 dans la plupart des catégories juridiques, ce que les auteurs attribuent à son exposition à l'entraînement juridique en chinois. Les deux modèles ont aussi produit des réponses fabriquées ou évasives. Un examen et deux modèles limitent ce que le banc d'essai dit de l'enseignement du droit.
 
 - **Recherche juridique.** Des plateformes commerciales telles que Lexis+ AI et Westlaw Precision avec CoCounsel intègrent des fonctionnalités génératives dans les outils pour lesquels les étudiants sont déjà formés, ce qui rend « l'usage de l'IA » difficile à distinguer d'une recherche ordinaire dans une base de données. Gutowski et Hurley relèvent combien ce dispositif comprime le flux de travail familier : identifier les autorités et les sources secondaires en quelques minutes plutôt qu'en quelques heures.
 - **Aide à la rédaction et à l'écriture.** Analyses de cas initiales, plans structurés, notes de synthèse juridiques, synthèses de premier jet et [[feedback|rétroaction]] au niveau de la phrase sur la clarté et la grammaire. Les auteurs placent le travail produit par l'IA dans la même relation de supervision qu'un travail de parajuriste ou de jeune collaborateur : un juriste demeure responsable de son exactitude et de sa suffisance juridique.

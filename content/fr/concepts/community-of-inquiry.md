@@ -1,7 +1,7 @@
 ---
 title: "Communauté d'enquête"
 created: "2026-08-23T15:30:00-04:00"
-updated: "2026-12-17T13:44:20-05:00"
+updated: "2026-12-25T23:03:30-05:00"
 type: concept
 foundations: [critical-thinking]
 pedagogy: [online-teaching-and-learning, pedagogy]
@@ -10,7 +10,7 @@ level: [higher ed]
 confidence: high
 connected_faqs: [asynchronous-online-courses-ai]
 translation_of: concepts/community-of-inquiry
-source_updated: "2026-12-15T07:57:47-05:00"
+source_updated: "2026-12-21T17:05:07-05:00"
 translation_note: "Cette page est une traduction automatique de la page anglaise, non relue par un locuteur natif."
 contributors: [editor]
 ai_assist:
@@ -60,7 +60,13 @@ La CoI est née dans l'[[online-teaching-and-learning|enseignement et l'apprenti
 
 ## La CoI sous la pression de l'IA générative
 
+Le cadre de la communauté d'enquête peut absorber l'IA générative sans ajouter une quatrième présence. [[stenbom-augmenting-inquiry-preserving-core-stenbom-2026|Stenbom et coll. (2026)]] consignent un dialogue structuré avec Garrison et Bozkurt sur la question de savoir si l'IA générative change la présence enseignante, sociale et cognitive. Ils soutiennent que l'IA se situe à l'intérieur du cadre, exprimant chaque présence sous une forme partielle ou simulée, et rejettent une nouvelle présence synthétique. L'émotion reste intégrée, et la collaboration humain-IA porte des obligations de transparence et d'intentionnalité. Leur avertissement est qu'une production fluide invite les apprenants à traiter les réponses comme définitives, aplatissant l'enquête en assimilation d'informations. Le texte est un dialogue savant, non un test empirique.
+
 L'IA générative déstabilise le postulat que les indicateurs de présence peuvent être attribués principalement aux apprenants et aux [[teacher-role|enseignants]] humains (voir [[reconceptualizing-community-inquiry-generative-ai|Ba, Gašević, Lim et Anderson]]). Elle peut :
+
+L'IA générative peut aussi être examinée comme présence enseignante dans les cours à distance. [[oncu-exploring-potential-generative-academic-support-2026|Öncü et coll. (2026)]] ont interrogé des volontaires et analysé des transcriptions de dialogue d'un cours en ligne de publication web dans une grande université ouverte de Türkiye, comparant l'usage libre à des tâches hebdomadaires structurées. Les apprenants ont fait l'expérience de l'application ChatGPT-4o, ancrée dans le manuel du cours, comme réduisant la distance transactionnelle et soutenant l'autorégulation et l'auto-évaluation. Les tâches structurées rendaient l'interaction plus ciblée, mais les apprenants signalaient des inexactitudes occasionnelles, des obstacles techniques et le souhait d'une intégration à la plateforme ; les auteurs présentent les résultats sur un seul cours comme préliminaires.
+
+Les présences de la communauté d'enquête peuvent expliquer pourquoi l'analytique de l'apprentissage par IA générative fonctionne de façon inégale. [[dong-unpacking-impact-mechanism-generative-learning-2026|Dong et coll. (2026)]] ont interrogé 400 étudiants de premier cycle dans neuf universités chinoises en deux vagues et douze étudiants, combinant PLS-SEM et analyse comparative qualitative par ensembles flous. L'analytique de l'apprentissage fondée sur l'IA générative prédisait directement l'engagement des étudiants, et les présences enseignante, cognitive et sociale en portaient chacune une partie de l'effet ; la littératie numérique des apprenants modérait la mesure dans laquelle ils utilisaient la rétroaction. Les données auto-déclarées et transversales limitent les affirmations causales.
 
 - **Gonfler la présence cognitive** — des explications fluides générées par la machine accélèrent la construction de sens mais risquent une clôture prématurée lorsque la cohérence est prise pour une justification.
 - **Imiter la présence sociale** — des énoncés produits par la machine peuvent ressembler à de l'empathie et à de la réactivité avec une grande crédibilité linguistique, compliquant la responsabilité relationnelle.

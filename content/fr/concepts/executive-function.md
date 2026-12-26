@@ -1,7 +1,7 @@
 ---
 title: Fonction exécutive
 created: "2026-11-12T18:40:00-05:00"
-updated: "2026-12-17T13:44:20-05:00"
+updated: "2026-12-25T23:03:30-05:00"
 type: concept
 research_method: [literature review]
 confidence: high
@@ -14,7 +14,7 @@ connected_notebooks:
     url: https://notebooklm.link.google/Q0iPRc8FGXFu
 connected_videos: [why-students-use-ai]
 translation_of: concepts/executive-function
-source_updated: "2026-12-15T17:05:00-05:00"
+source_updated: "2026-12-21T03:14:57-05:00"
 translation_note: "Cette page est une traduction automatique de la page anglaise, non relue par un locuteur natif."
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
@@ -65,6 +65,8 @@ La compensation ressemble à un succès dans toute mesure qui inclut l'outil. Un
 [[pergantis-chatbots-executive-functions-systematic-review-2025|Pergantis, Bamicha, Skianis et Drigas]] ont examiné les interventions par agents conversationnels visant les fonctions exécutives et les difficultés associées. Leur recherche a filtré 115 enregistrements dans Scopus, Web of Science, PubMed et des sources complémentaires, couvrant 2021 à 2024, et a retenu 10 études réunissant 1 606 participants de 6 ans à 75 ans et plus.
 
 Le compte rendu que la revue fait elle-même de ses preuves est la partie à retenir. Les conceptions allaient des essais randomisés aux études de cas uniques. Le plus grand échantillon comptait 744 adolescents, le plus petit trois élèves de 11 à 13 ans. Aucun instrument formel de risque de biais n'a été appliqué, et seules deux des 10 études rapportaient un suivi, dont le plus long était d'un mois. Les auteurs décrivent les résultats comme prometteurs plutôt qu'établis. Les résumés qui citent cette revue comme preuve que les agents conversationnels améliorent la fonction exécutive lisent au-delà de ces limites.
+
+Une voie de formation hors des chatbots pointe vers la même capacité. [[sun-impact-embodied-learning-activities-young-2026|Sun, Xia et Ouyang (2026)]] ont assigné au hasard des enfants de grande section de maternelle à une intervention d'apprentissage incarné ou à un conte traditionnel, tous deux avec un contenu d'éthique de l'IA. Les enfants du groupe incarné ont montré une baisse plus forte de l'interférence de Stroop, et leur réduction pré-post était significative alors que celle du groupe témoin ne l'était pas. L'étude a mesuré l'inhibition immédiatement après l'activité, de sorte qu'elle montre qu'une tâche incarnée peut exercer le contrôle inhibiteur sans établir de persistance.
 
 ## Ce que la dépendance déplace
 
