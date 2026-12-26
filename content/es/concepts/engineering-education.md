@@ -1,7 +1,7 @@
 ---
 title: Educación en ingeniería
 created: "2026-09-28T18:15:33-04:00"
-updated: "2026-12-19T12:36:06-05:00"
+updated: "2026-12-25T19:50:54-05:00"
 type: concept
 foundations: [ai-literacy, educational-development]
 assessment: [assessment]
@@ -14,7 +14,7 @@ confidence: high
 connected_concepts: [problem-based-learning, stem-education, cs-education, design-education, math-education, physics-education, professional-training, educational-development, assessment, ethics, higher-ed, ai-education, generative-ai]
 connected_articles: [apostolakis-trusstutor-bench-statics-2026, mechanical-engineering-ai-curriculum-2026, pbl-biomedical-engineering-genai-2026, engineering-faculty-metaphors-ai-understanding-2026, tam-critical-use-genai-engineering-2026, socio-cognitive-genai-adoption-engineering-2026, ethical-use-ai-engineering-education-review-2026, multimodal-embodied-cognition-oral-explanations-2026, ai-engineering-computing-workforce-grey-literature-2026, ai-engineering-education-balancing-act, structured-ai-demonstrations-engineering-mechanics, isaza-chatgpt-engineering-prompting-2026, liu-ai-sustainable-engineering-education-2026, yin-arthur-ai-teaching-assistant-engineering-econ-2026, genai-xr-architectural-design-education-2026, habit-over-intention-genai-help-seeking-engineering-2026, chiguer-re-tutor-engineering-diagnostic-reasoning-2026, olanipekun-ai-construction-education-2026, preece-ai-bim-built-environment-education-2026, bento-genai-iot-engineering-education-framework-2026, lopez-vargas-performance-interaction-ethical-evaluation-use-2026, yang-enabled-blended-teaching-information-theory-2026, sajja-evaluating-powered-learning-assistants-engineering-2026, sabirova-ai-spatial-thinking-engineering-graphics-2026, zhang-ai-civil-engineering-education-review-2027]
 translation_of: concepts/engineering-education
-source_updated: "2026-12-19T09:52:53-05:00"
+source_updated: "2026-12-24T08:51:52-05:00"
 translation_note: "Esta es una traducción automática de la página en inglés y todavía no ha sido revisada por una persona hablante nativa."
 contributors: [editor]
 ai_assist:

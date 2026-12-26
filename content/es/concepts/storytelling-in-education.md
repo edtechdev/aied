@@ -1,7 +1,7 @@
 ---
 title: Narrativa en la educación
 created: "2026-09-28T18:15:36-04:00"
-updated: "2026-12-17T04:24:11-05:00"
+updated: "2026-12-25T19:50:54-05:00"
 type: concept
 pedagogy: [creativity, motivation, storytelling-in-education, student-engagement]
 technology: [educational-robotics]
@@ -11,7 +11,7 @@ confidence: high
 connected_concepts: [student-engagement, motivation, creativity, educational-robotics, language-learning, social-emotional-learning]
 connected_articles: [motibo-digital-storytelling-robots-motivation-2026, robobuddy-llm-social-robots-classroom-2025, icub-humanoid-storytelling-llm-hri-2025, remind-robot-mediated-roleplay-antibullying-2026, white-wu-robotics-ai-education-2026, ai-generated-interactive-fiction-education-2026, konca-preschool-genai-storytelling-ai-literacy-2026, palioura-storytelling-robotics-literature-2026, cruz-genai-digital-storytelling-game-framework-2026, ramos-nunez-story-learning-effects-students-perceived-2026]
 translation_of: concepts/storytelling-in-education
-source_updated: "2026-12-15T07:57:47-05:00"
+source_updated: "2026-12-21T12:19:14-05:00"
 translation_note: "Esta es una traducción automática de la página en inglés y todavía no ha sido revisada por una persona hablante nativa."
 contributors: [editor]
 ai_assist:
