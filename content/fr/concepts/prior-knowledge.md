@@ -1,12 +1,13 @@
 ---
 title: Connaissances antérieures
 created: "2026-08-22T01:20:00-04:00"
-updated: "2026-12-19T13:30:44-05:00"
+updated: "2026-12-25T23:03:42-05:00"
 type: concept
 foundations: [learning-design]
 pedagogy: [constructivist, learning-theories, metacognition, prior-knowledge, scaffolding]
 technology: [personalized-learning, student-modeling]
 confidence: high
+assessment: [evaluative-judgment]
 translation_of: concepts/prior-knowledge
 source_updated: "2026-12-19T10:04:58-05:00"
 translation_note: "Cette page est une traduction automatique de la page anglaise, non relue par un locuteur natif."

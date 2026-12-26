@@ -1,7 +1,7 @@
 ---
 title: "L'étayage"
 created: "2026-08-09T10:44:35-04:00"
-updated: "2026-12-17T13:44:20-05:00"
+updated: "2026-12-25T23:03:42-05:00"
 connected_faqs: [designing-ai-into-learning, developing-ai-tutor, asynchronous-online-courses-ai, when-should-an-ai-tutor-help, introduce-and-fade-ai-assistance]
 type: concept
 foundations: [ai-literacy, cognitive-offloading]
@@ -10,6 +10,7 @@ technology: [intelligent-tutoring]
 assessment: [feedback, evaluative-judgment]
 confidence: high
 connected_resources: [onmicro-ai]
+ethics: [accessibility]
 translation_of: concepts/scaffolding
 source_updated: "2026-12-17T11:19:28-05:00"
 translation_note: "Cette page est une traduction automatique de la page anglaise, non relue par un locuteur natif."

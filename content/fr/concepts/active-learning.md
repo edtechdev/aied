@@ -1,7 +1,7 @@
 ---
 title: "L'apprentissage actif"
 created: "2026-08-09T07:47:05-04:00"
-updated: "2026-12-17T13:44:20-05:00"
+updated: "2026-12-25T23:03:43-05:00"
 connected_faqs: [does-ai-help-students-learn, designing-ai-into-learning]
 type: concept
 foundations: [ai-education, learning-design]
@@ -31,7 +31,7 @@ connected_concepts: [learning-gains, problem-based-learning, learning-by-teachin
 connected_articles: [kestin-ai-tutoring-outperforms-active-learning-rct-2025, ai-pbl-computational-thinking-2026, beck-genai-literacy-economics-hands-on, lak2026-hint-button-unproductive-use, efficiency-gain-illusion-ai-overreliance, neurodivergent-computing-students, genai-mindtool-generative-learning, test-driven-ai-assisted-learning, curiobot-llm-tutoring-exploratory-learning, genai-assisted-problem-posing-physics-2026, ai-assisted-learning-modes-eeg, supplynet-visual-exploratory-learning, knowloop-confusion-to-consolidation-2026, academic-league-of-ai-2026, mujib-ai-ibl-creative-math-2026, watanabe-dialogue-format-learner-characteristics-2026, instructional-guidance-genai-learning, assigned-ai-preclass-student-engagement-2026]
 translation_of: concepts/active-learning
 translation_note: "Cette page est une traduction automatique de la page anglaise, non relue par un locuteur natif."
-source_updated: "2026-12-15T20:30:00-05:00"
+source_updated: "2026-12-20T12:52:00-05:00"
 contributors: [editor]
 ---
 *Cette page est une traduction automatique de la page anglaise, non relue par un locuteur natif.*

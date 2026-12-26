@@ -1,7 +1,7 @@
 ---
 title: "Patrons pédagogiques"
 created: "2026-09-30T16:20:00-04:00"
-updated: "2026-12-17T13:44:20-05:00"
+updated: "2026-12-25T23:03:43-05:00"
 type: concept
 foundations: [ai-education, learning-design]
 pedagogy: [pedagogy, scaffolding]
@@ -13,7 +13,7 @@ connected_faqs: [designing-ai-into-learning, evidence-against-ai-detectors-educa
 connected_resources: [learning-design-wiki, ai-ready-learning-pathways]
 contributors: [editor]
 translation_of: concepts/pedagogical-patterns
-source_updated: "2026-12-16T08:25:18-05:00"
+source_updated: "2026-12-22T09:00:00-05:00"
 translation_note: "Cette page est une traduction automatique de la page anglaise, non relue par un locuteur natif."
 ai_assist:
   - model: meituan/longcat-2.5:free

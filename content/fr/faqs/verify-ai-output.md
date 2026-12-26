@@ -1,7 +1,7 @@
 ---
 title: "Comment apprendre aux étudiants à vérifier les productions de l'IA ?"
 created: "2026-09-22T19:10:56-04:00"
-updated: "2026-11-29T01:10:00-05:00"
+updated: "2026-12-25T23:03:42-05:00"
 weight: 65
 type: faq
 foundations: [ai-literacy, cognitive-offloading, critical-thinking]
@@ -31,7 +31,7 @@ ai_assist:
     role: translation
     date: "2026-11-23"
     agent: hermes-agent
-connected_faqs: [incorporating-ai-literacy, study-with-ai, reducing-over-reliance, asynchronous-online-courses-ai]
+connected_faqs: [incorporating-ai-literacy, study-with-ai, reducing-over-reliance, asynchronous-online-courses-ai, disagree-with-ai-feedback]
 ---
 *Traduction automatique de la page anglaise, non encore relue par une personne de langue maternelle.*
 

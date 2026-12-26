@@ -1,7 +1,7 @@
 ---
 title: "Quelles sont les bonnes pratiques pour enseigner l'écriture dans le contexte de l'IA ?"
 created: "2026-09-22T19:14:45-04:00"
-updated: "2026-11-23T14:30:00-05:00"
+updated: "2026-12-25T23:03:42-05:00"
 type: faq
 foundations: [cognitive-offloading]
 assessment: [ai-feedback-quality, assessment-validity, evaluative-judgment, feedback-literacy, peer-assessment, academic-integrity]
@@ -30,7 +30,7 @@ ai_assist:
     role: translation
     date: "2026-11-23"
     agent: hermes-agent
-connected_faqs: [ai-feedback-at-scale, redesign-assessment-ai-era, addressing-common-misconceptions-ai-education]
+connected_faqs: [ai-feedback-at-scale, redesign-assessment-ai-era, addressing-common-misconceptions-ai-education, before-an-ai-draft]
 ---
 
 *Traduction automatique de la page anglaise, non encore relue par une personne de langue maternelle.*

@@ -1,7 +1,7 @@
 ---
 title: "Questions juridiques et risques"
 created: "2026-09-18T05:40:00-04:00"
-updated: "2026-12-17T13:44:20-05:00"
+updated: "2026-12-25T23:03:43-05:00"
 type: concept
 connected_faqs: [evidence-against-ai-detectors-education]
 foundations: [reducing-ai-misuse]
@@ -15,7 +15,7 @@ audience: [administrators, policymakers, institutions, researchers]
 page_kind: [synthesis]
 confidence: medium
 translation_of: concepts/legal-issues-and-risks
-source_updated: "2026-12-15T17:05:00-05:00"
+source_updated: "2026-12-22T09:00:00-05:00"
 translation_note: "Cette page est une traduction automatique de la page anglaise, non relue par un locuteur natif."
 contributors: [editor]
 ai_assist:

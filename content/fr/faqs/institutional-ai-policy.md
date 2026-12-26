@@ -1,7 +1,7 @@
 ---
 title: "Comment rédiger et mettre en œuvre une politique institutionnelle sur l'IA ?"
 created: "2026-09-22T19:12:18-04:00"
-updated: "2026-12-12T09:30:00-05:00"
+updated: "2026-12-25T23:03:43-05:00"
 connected_podcasts: [the-policy-cascade]
 connected_videos: [ai-in-ed-panic-to-policy]
 connected_faqs: [course-ai-policy, equity-ethics-pedagogical-safety-research, adopting-ai-options-and-issues, evidence-against-ai-detectors-education]
@@ -14,7 +14,7 @@ level: [higher ed]
 institutions: [change-management, educational-policy-ai, governance]
 contributors: [editor]
 translation_of: faqs/institutional-ai-policy
-source_updated: "2026-12-15T17:05:00-05:00"
+source_updated: "2026-12-22T09:00:00-05:00"
 translation_note: "Cette page est une traduction automatique de la page anglaise, non relue par un locuteur natif."
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017

@@ -1,7 +1,7 @@
 ---
 title: "Comment faire en sorte qu'un étudiant simulé se comporte comme un apprenant réel ?"
 created: "2026-10-02T08:36:18-04:00"
-updated: "2026-12-19T13:30:44-05:00"
+updated: "2026-12-25T23:03:43-05:00"
 type: faq
 connected_faqs: [checking-whether-educational-ai-works, addressing-common-misconceptions-ai-education, making-ai-better-at-supporting-learning, ai-diagnosing-student-misconceptions, developing-ai-tutor, choosing-and-testing-educational-ai-models]
 foundations: [ai-education, agentic-ai, misconceptions]
@@ -16,7 +16,7 @@ connected_concepts: [simulating-students, student-modeling, simulation, benchmar
 connected_resources: [es-llms-toolkit]
 connected_podcasts: [the-leaderboard-illusion]
 connected_videos: [ai-tutor-buyers-guide]
-source_updated: "2026-12-18T09:55:25-05:00"
+source_updated: "2026-12-22T11:30:30-05:00"
 translation_of: faqs/making-simulated-students-behave-like-learners
 translation_note: "Traduction automatique de la page anglaise, non encore relue par une personne de langue maternelle."
 contributors: [editor]

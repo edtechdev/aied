@@ -1,13 +1,13 @@
 ---
 title: "Comment puis-je réduire la triche par IA dans mon cours ?"
 created: "2026-09-22T19:10:56-04:00"
-updated: "2026-11-29T11:25:55-05:00"
+updated: "2026-12-25T23:03:43-05:00"
 type: faq
 weight: 88
 audience: [instructors, assessment designers]
 foundations: [ai-literacy, reducing-ai-misuse]
 assessment: [assessment, academic-integrity]
-source_updated: "2026-11-29T09:15:00-05:00"
+source_updated: "2026-12-22T09:00:00-05:00"
 translation_of: faqs/reduce-ai-cheating
 translation_note: "Traduction automatique de la page anglaise, non encore relue par une personne de langue maternelle."
 contributors: [editor]

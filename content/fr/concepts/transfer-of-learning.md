@@ -1,13 +1,15 @@
 ---
 title: "Transfert des apprentissages"
 created: "2026-05-07T18:02:28-04:00"
-updated: "2026-12-17T13:44:20-05:00"
+updated: "2026-12-25T23:03:42-05:00"
 type: concept
 foundations: [cognitive-offloading]
 pedagogy: [desirable-difficulties, metacognition, scaffolding, transfer-of-learning]
 technology: [intelligent-tutoring]
 level: [k 12]
 confidence: high
+assessment: [feedback-uptake]
+connected_faqs: [introduce-and-fade-ai-assistance, check-learning-after-ai-feedback]
 translation_of: concepts/transfer-of-learning
 source_updated: "2026-12-16T03:20:22-05:00"
 translation_note: "Cette page est une traduction automatique de la page anglaise, non relue par un locuteur natif."

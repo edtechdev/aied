@@ -1,7 +1,7 @@
 ---
 title: "Comment les parents et les enseignants devraient-ils aborder l'IA avec les enfants de moins de 13 ans ?"
 created: "2026-09-22T19:16:30-04:00"
-updated: "2026-12-16T21:11:41-05:00"
+updated: "2026-12-25T23:03:43-05:00"
 weight: 75
 type: faq
 foundations: [ai-literacy]
@@ -12,7 +12,7 @@ research_method: [literature review, experiment]
 audience: [instructors, administrators, policymakers, parents and families]
 level: [preschool, primary education, k 12]
 institutions: [educational-policy-ai, governance, regulation]
-source_updated: "2026-12-15T17:05:00-05:00"
+source_updated: "2026-12-20T12:52:00-05:00"
 translation_of: faqs/ai-guidance-children-under-13
 translation_note: "Traduction automatique de la page anglaise, non encore relue par une personne de langue maternelle."
 contributors: [editor]

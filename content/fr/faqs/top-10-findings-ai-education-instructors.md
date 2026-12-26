@@ -1,7 +1,7 @@
 ---
 title: "Quels sont les 10 principaux résultats de la recherche sur l'IA en éducation que les éducateurs devraient connaître ?"
 created: "2026-09-22T19:14:36-04:00"
-updated: "2026-12-12T09:30:00-05:00"
+updated: "2026-12-25T23:03:43-05:00"
 type: faq
 connected_faqs: [takeaways, addressing-common-misconceptions-ai-education, does-ai-help-students-learn, reduce-ai-cheating, faculty-ai-competencies]
 weight: 100
@@ -9,7 +9,7 @@ foundations: [ai-education, ai-literacy, cognitive-offloading, teacher-role]
 assessment: [assessment]
 research_method: [literature review]
 audience: [instructors, faculty developers, educational technology developers, administrators, researchers]
-source_updated: "2026-12-11T20:45:19-05:00"
+source_updated: "2026-12-20T12:52:00-05:00"
 translation_of: faqs/top-10-findings-ai-education-instructors
 translation_note: "Cette page est une traduction automatique de la page anglaise, non relue par un locuteur natif."
 contributors: [editor]

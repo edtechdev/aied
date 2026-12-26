@@ -1,7 +1,7 @@
 ---
 title: "Comment aborder les idées fausses courantes sur l'IA en éducation ?"
 created: "2026-09-22T19:10:56-04:00"
-updated: "2026-12-12T09:30:00-05:00"
+updated: "2026-12-25T23:03:43-05:00"
 type: faq
 connected_faqs: [takeaways, top-10-findings-ai-education-instructors, reduce-ai-cheating, should-we-use-ai-detectors, writing-instruction-ai-best-practices, what-not-to-do-ai-education, evidence-against-ai-detectors-education]
 connected_podcasts: [confident-and-wrong-misconceptions]
@@ -16,7 +16,7 @@ audience: [instructors, instructional designers, administrators, policymakers, l
 institutions: [governance]
 contributors: [editor]
 translation_of: faqs/addressing-common-misconceptions-ai-education
-source_updated: "2026-12-11T20:45:19-05:00"
+source_updated: "2026-12-22T09:00:00-05:00"
 translation_note: "Cette page est une traduction automatique de la page anglaise, non relue par un locuteur natif."
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017

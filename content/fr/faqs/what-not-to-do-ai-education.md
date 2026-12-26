@@ -1,7 +1,7 @@
 ---
 title: "Que doivent éviter les éducateurs avec l'IA ?"
 created: "2026-11-10T23:05:00-05:00"
-updated: "2026-12-12T09:30:00-05:00"
+updated: "2026-12-25T23:03:43-05:00"
 type: faq
 connected_faqs: [takeaways, addressing-common-misconceptions-ai-education, should-we-use-ai-detectors, reducing-over-reliance, designing-educational-ai-software, ai-guidance-children-under-13, top-10-findings-ai-education-instructors, adopting-ai-options-and-issues, evidence-against-ai-detectors-education]
 weight: 90
@@ -13,7 +13,7 @@ ethics: [privacy, pedagogical-safety, equity-in-ai-education, accessibility, aut
 audience: [instructors, learners, parents and families, faculty developers, software developers, administrators, researchers]
 contributors: [editor]
 translation_of: faqs/what-not-to-do-ai-education
-source_updated: "2026-12-11T20:45:19-05:00"
+source_updated: "2026-12-22T09:00:00-05:00"
 translation_note: "Cette page est une traduction automatique de la page anglaise, non relue par un locuteur natif."
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017

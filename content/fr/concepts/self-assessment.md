@@ -1,17 +1,17 @@
 ---
 title: Auto-évaluation
 created: "2026-09-21T11:21:57-04:00"
-updated: "2026-12-17T13:44:20-05:00"
+updated: "2026-12-25T23:03:42-05:00"
 type: concept
 foundations: [ai-literacy]
 pedagogy: [metacognition, self-regulated-learning, scaffolding]
-assessment: [assessment-validity, evaluative-judgment, feedback-literacy, formative-assessment, peer-assessment, self-report-measures]
+assessment: [assessment-validity, evaluative-judgment, feedback-literacy, formative-assessment, peer-assessment, self-report-measures, feedback, dialogic-feedback]
 ethics: [trust-calibration]
 audience: [learners, instructors]
 level: [higher ed]
-connected_faqs: [ai-feedback-at-scale, redesign-assessment-ai-era, addressing-common-misconceptions-ai-education]
+connected_faqs: [ai-feedback-at-scale, redesign-assessment-ai-era, addressing-common-misconceptions-ai-education, before-an-ai-draft, check-learning-after-ai-feedback]
 confidence: high
-connected_concepts: [evaluative-judgment, self-report-measures, peer-assessment, metacognition, self-regulated-learning, feedback-literacy, formative-assessment, assessment-validity, self-efficacy, scaffolding, cognitive-offloading, cognitive-surrender, trust-calibration, assessment, learning-gains, educational-measurement, ai-literacy, reflection]
+connected_concepts: [evaluative-judgment, self-report-measures, peer-assessment, metacognition, self-regulated-learning, feedback-literacy, formative-assessment, assessment-validity, self-efficacy, scaffolding, cognitive-offloading, cognitive-surrender, trust-calibration, assessment, learning-gains, educational-measurement, ai-literacy, reflection, feedback, dialogic-feedback]
 connected_articles: [self-directed-growth-generative-ai-learning-analytics, chatgpt-critical-creative-thinking-review, yasir-llm-tutoring-agents-2026, ai-literacy-self-assessment-questionnaire-primary-2025, assessing-teachers-ai-literacy-measurement-tools-2026, liu-chatgpt-mathematical-creativity-2026]
 translation_of: concepts/self-assessment
 source_updated: "2026-12-15T07:57:47-05:00"

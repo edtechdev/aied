@@ -1,7 +1,7 @@
 ---
 title: "Utiliser l'IA aide-t-il réellement mes étudiants à apprendre ?"
 created: "2026-09-22T19:14:45-04:00"
-updated: "2026-12-16T21:11:41-05:00"
+updated: "2026-12-25T23:03:43-05:00"
 connected_podcasts: [the-performance-gap]
 connected_videos: [ai-performance-gap]
 type: faq
@@ -15,7 +15,7 @@ page_kind: [evaluation]
 methods: [ai-ed-evaluation]
 contributors: [editor]
 translation_of: faqs/does-ai-help-students-learn
-source_updated: "2026-12-16T03:20:22-05:00"
+source_updated: "2026-12-20T12:52:00-05:00"
 translation_note: "Cette page est une traduction automatique de la page anglaise, non relue par un locuteur natif."
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
