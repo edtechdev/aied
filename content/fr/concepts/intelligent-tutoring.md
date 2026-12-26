@@ -2,7 +2,7 @@
 connected_resources: [deeptutor, openmaic, learnharness, ai-tutor-pro-teaching-assistant-pro]
 title: "Tutorat intelligent"
 created: "2026-08-09T07:47:05-04:00"
-updated: "2026-12-19T13:30:44-05:00"
+updated: "2026-12-25T23:03:30-05:00"
 connected_faqs: [ai-agents-support-students-instructors, developing-ai-tutor, training-ai-tutors-to-guide-rather-than-answer, checking-whether-educational-ai-works, making-simulated-students-behave-like-learners, when-should-an-ai-tutor-help, ai-tutor-memory, ask-ai-for-help-not-answers]
 type: concept
 pedagogy: [scaffolding]
@@ -12,7 +12,7 @@ discipline: [stem education]
 level: [higher ed, k 12]
 confidence: high
 translation_of: concepts/intelligent-tutoring
-source_updated: "2026-12-18T11:04:00-05:00"
+source_updated: "2026-12-25T09:13:59-05:00"
 translation_note: "Cette page est une traduction automatique de la page anglaise, non relue par un locuteur natif."
 contributors: [editor]
 ai_assist:
@@ -79,6 +79,8 @@ Le tutorat intelligent est le membre classique du côté *application* de la fam
 
 Le plan canonique ne prévoit aucune place pour l'éducateur. Sur 21 études de ITS déployés en classe et 435 affirmations extraites, 160 portaient sur les éducateurs, mais 66 d'entre elles concernaient l'analyse et le suivi des apprenants, 23 la production et la configuration, 18 le [[educational-development|développement professionnel]] et seulement 5 le soutien à l'enseignement ([[gnadlinger-educator-perspectives-its-design-2026|Gnadlinger et Kriglstein, 2026]]). Un tableau de bord dit à l'enseignant ce que les élèves ont fait ; presque rien dans cette littérature ne lui dit comment enseigner avec le système, et c'est cette lacune que l'interface éducateur proposée par les auteurs vise à combler.
 
+García-Ortiz et Polanco (2026) analysent 597 242 interactions d'ASSISTments et constatent que la sortie d'un état négatif a sa propre signature comportementale : le temps de récupération varie selon l'état et l'usage d'indices est le plus fort prédicteur agrégé d'une récupération rapide, ce qui donne aux concepteurs d'ITS une cible au-delà de la détection d'état ([[garcia-ortiz-adaptive-tutoring-reengagement-2026|García-Ortiz et Polanco, 2026]]).
+
 ## Les ITS face au tutorat fondé sur les LLM
 
 L'émergence des [[llm|LLM]] a créé une tension productive dans le champ du tutorat. Les systèmes tutorat intelligent (ITS) traditionnels offrent précision et transparence — on sait exactement pourquoi le système a pris telle décision — mais manquent de flexibilité. Les tuteurs à base de LLM offrent un dialogue naturel et une connaissance étendue mais peuvent halluciner, sur-étayer, ou court-circuiter entièrement l'apprentissage. La [[research-methods-aied|recherche]] moderne explore de plus en plus des **approches hybrides** combinant des composants structurés d'ITS avec la flexibilité des LLM. [[reddig-maclellan-personalized-feedback-llm-2026|Reddig, Arora & MacLellan (2025)]] le démontrent concrètement dans l'ITS de College Algebra Apprentice Tutor. Fournir à GPT-4 la structure d'interface du tuteur et les estimations de compétence issues du traçage bayésien des connaissances [[knowledge-tracing|(BKT)]] dans l'invite a fait passer le diagnostic des erreurs logiques de 40% à 81% sur la factorisation (et l'identification des erreurs globalement à 87.8%) et a produit ~66% d'indices ciblant les erreurs. C'est une preuve directe qu'intégrer un LLM dans le cadre structuré d'un ITS ancre la génération, freine les diagnostics hallucinés et produit une rétroaction corrective contextualisée, même si environ un tiers des indices restaient trop généraux, incorrects, ou révélateurs de la réponse.
@@ -90,6 +92,8 @@ Les garde-fous sont généralement calibrés sur la mauvaise unité. [[muttineni
 Entraîner la pédagogie dans le modèle est une voie distincte de l'inviter : LearnLM a intégré des données pédagogiques dans le [[llm-training-and-fine-tuning|post-entraînement]] de Gemini, a été préféré par des experts en éducation à GPT-4o (+31%), Claude 3.5 Sonnet (+11%) et Gemini 1.5 Pro de base (+13%), et — parce qu'il a été co-entraîné plutôt qu'affiné après coup — les gains survivent aux versions futures du modèle de base ([[learnlm-improving-gemini-learning|LearnLM Team (2025)]]).
 
 TeachLM soutient que l'ingrédient rare est l'interaction authentique apprenant-tuteur : affiné sur 100,000 heures de tutorat en tête-à-tête, il a à peu près doublé le temps de parole des étudiants et augmenté de 50% le nombre de tours de dialogue, alors qu'un tuteur antérieur conçu par ingénierie d'invites ne parvenait pas à combler l'écart avec les tuteurs humains ([[teachlm-post-training-llms-education|Perczel, Chow & Demszky (2025)]]).
+
+Les journaux de conversation ne sont pas un substitut de l'apprentissage. En réanalysant les enregistrements de deux interfaces de tutorat GPT-4, [[zhu-genai-tutoring-message-sequences-unaided-math-2026|Zhu et Zhang (2026)]] ont constaté que les séquences lexicales d'aide puis de contenu n'ajoutaient presque aucun pouvoir prédictif pour les scores ultérieurs sans aide une fois le nombre de messages et leur composition contrôlés.
 
 - **Fournir des stratégies de référence relève les tuteurs faibles, pas les forts.** Donner aux modèles la stratégie documentée par la littérature de cas a augmenté la réussite de la réponse immédiate pour 10 des 11 modèles, de 9.9 points en moyenne (Llama 4 Maverick passant de 41.0% à 64.8%), tandis que le modèle le plus fort restait inchangé à 71.3% ([[tutor-case-bench-challenging-behaviors-2026|Park et al. (2026)]]).
 - **Avoir accès à un tuteur n'est pas la même chose qu'apprendre avec lui.** La randomisation de 153 étudiants d'un cours de preuves mathématiques vers un accès plus précoce à un chatbot et à une interface de rétroaction a élevé les scores de devoirs de 2.56 points et laissé l'examen sans assistance inchangé, chaque centaine de messages au chatbot étant associée à 3.02 points de moins ([[ai-proof-learning-cognitive-offloading-2026|Chen et al. (2026)]]).

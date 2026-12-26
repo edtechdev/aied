@@ -1,7 +1,7 @@
 ---
 title: "L'enseignement de la physique"
 created: "2026-08-09T07:47:05-04:00"
-updated: "2026-12-19T13:30:44-05:00"
+updated: "2026-12-25T23:03:30-05:00"
 type: concept
 foundations: [ai-literacy]
 pedagogy: [socratic-method]
@@ -12,7 +12,7 @@ level: [higher ed]
 confidence: high
 connected_resources: [teacher-dev]
 translation_of: concepts/physics-education
-source_updated: "2026-12-19T09:52:53-05:00"
+source_updated: "2026-12-24T07:19:31-05:00"
 translation_note: "Cette page est une traduction automatique de la page anglaise, non relue par un locuteur natif."
 contributors: [editor]
 ai_assist:
@@ -69,6 +69,10 @@ La [[research-methods-aied|recherche]] en enseignement de la physique est devenu
 
 **L'usage est sélectif, et l'approbation le dépasse.** Dans une enquête auprès de 209 étudiants en [[engineering-education|ingénierie]] de six [[higher-ed|universités]] kazakhes, 36.1% ont déclaré un usage général régulier de l'IA, mais seuls 20.2% l'utilisaient très fréquemment en physique et dans les disciplines spécialisées ([[nauryzbayeva-ai-physics-education-future-engineers-2026|Nauryzbayeva et al. (2026)]]). L'usage se concentrait sur les tâches de recherche d'explications — 55.1% pour clarifier des sujets difficiles et 51.4% pour les devoirs — devant les travaux écrits à 43.5%. La pensée d'ingénieur retirait la plus forte contribution perçue à 61.1%, mais l'instrument ne mesurait que les schémas d'usage et le [[self-report-measures|soutien perçu]], et non l'apprentissage. Rien ici ne montre que l'IA a amélioré l'apprentissage de la physique, et les auteurs le disent.
 
+**L'usage et les normes d'intégrité se séparent tâche par tâche.** Sur des échelles appariées validées dans une université américaine et une université israélienne, [[carroll-ai-use-integrity-physics-homework-2026|Carroll et coll. (2026)]] ont constaté que les étudiants utilisent les indices de l'IA comme ils utilisent un guidage pas à pas tout en jugeant les indices à faible risque, et traitent l'aide sur les étapes mathématiques comme une routine tout en la jugeant une violation grave.
+
+Une comparaison directe avec l'aide traditionnelle montre à quel point l'IA est entrée dans ce répertoire. Dans une enquête auprès de 197 étudiants d'une université israélienne, [[ben-zion-ai-traditional-help-physics-homework-2026|Ben-Zion et coll. (2026)]] ont constaté que les étudiants utilisaient l'IA plus souvent que les méthodes traditionnelles pour chaque fonction des devoirs partagée, le plus nettement pour les solutions complètes. Pourtant, les étudiants qui utilisaient davantage l'IA utilisaient aussi davantage les ressources traditionnelles. Ils jugeaient l'obtention d'une solution complète la violation la plus grave dans les deux modes, tout en jugeant une solution d'IA plus indulgente qu'une copie auprès de camarades ou du web.
+
 **Un usage structuré, pas seulement une adoption.** Les études d'adoption ci-dessus décrivent qui utilise l'IA et à quel point il lui fait confiance. Un autre courant de recherche demande ce que la conception pédagogique devrait faire de cet usage, et les données probantes multi-établissements à ce sujet étaient rares. **[[paul-pair-framework-genai-active-learning-physics-2026|Paul et coll. (2026)]]** ont appliqué le protocole en quatre étapes Physics AI-Replication dans 11 sections d'algèbre et de calcul différentiel de quatre établissements : identifier un problème difficile, obtenir une explication et une solution de l'IA, demander des exercices similaires, puis les résoudre de façon autonome avant de vérifier.
 
 Les perceptions étaient cohérentes d'un campus à l'autre. Sur 358 étudiants inscrits, 235 ont été interrogés (65.6%); 90.9% attribuaient au protocole une meilleure compréhension conceptuelle et 97.7% jugeaient utile la pratique répliquée; la confiance après l'engagement s'élevait en moyenne à 7.18 sur une échelle de 1–10, avec des moyennes par établissement de 6.86 à 7.52; et le thème [[qualitative-research|qualitatif]] dominant se maintenait entre 60.6% et 67.6% sur chaque site. La confiance suivait ces deux bénéfices du protocole (r_s = 0.37 et 0.35) mais pas la fréquence d'usage de l'IA (r_s = 0.02) — la variable que mesure habituellement la littérature sur l'adoption.
@@ -123,9 +127,13 @@ Une revue [[meta-analysis-systematic-review|PRISMA]] de 2026 portant sur 11 étu
 
 **L'écriture au tableau est un signal pédagogique mesurable.** [[hirschenberger-lecture-board-readability-2026|Hirschenberger, Segal et Ben Zion (2026)]] traitent le tableau de cours lui-même comme des données : 2 645 images issues de 56 cours de physique et de mathématiques appliquées archivés, dispensés par 18 enseignants, chacun noté 50 fois par un [[multimodal|modèle vision-langage]] sur la lisibilité, l'organisation et les éléments visuels. La lisibilité au niveau du cours suivait la clarté (r = .434) et l'organisation (r = .455) notées par les étudiants, et était le seul prédicteur restant après contrôle de la taille de la classe, de la note moyenne et de l'année d'étude, mais elle n'atteignait jamais la significativité pour l'intérêt et ne tenait qu'avec une seule image par cours. Deux mises en garde s'imposent. La mesure suit la clarté perçue plutôt que l'apprentissage, aussi appartient-elle aux preuves d'[[student-experience|expérience]] plutôt que de les remplacer ; et la facilité de mesure n'est pas la pertinence pédagogique — la richesse visuelle était la dimension sur laquelle évaluateurs et modèles s'accordaient le plus, et celle qui était le moins reliée à la clarté vécue de l'enseignement par les étudiants.
 
+**Une histoire des sciences inversée avec rétroaction d'IA générative.** Dans une quasi-expérience auprès de 84 enseignants de physique en formation initiale, [[bezen-genai-flipped-classroom-physics-teachers-2026|Bezen et Derman (2026)]] ont trouvé des attitudes, des acquis et une autorégulation plus élevés après un cours inversé de 12 semaines associant des vidéos H5P à une rétroaction structurée de GPT-4o mini. Les composants étaient regroupés et le groupe expérimental a passé plus de temps, si bien que le gain appartient au dispositif.
+
 ### Connexions avec les concepts associés
 
 L'enseignement de la physique se situe dans le domaine plus large des [[stem-education|STIM]] mais présente des connexions distinctes : à la [[socratic-method|méthode socratique]] par la forte tradition du dialogue socratique dans la résolution de problèmes de physique ; à la [[computational-thinking|pensée informatique]] par le rôle croissant du calcul en physique ; à l'[[assessment-validity|validité de l'évaluation]] par les défis de la notation des explications de physique ; et à la [[professional-training|formation professionnelle]] par la préparation fondée sur la [[simulation|simulation]]. Les concepts d'[[student-experience|expérience étudiante]] et d'[[ai-literacy|IA littératie]] sont essentiels pour comprendre comment les étudiants en physics naviguent les outils d'IA, tandis que l'[[educational-measurement|mesure en éducation]] et l'[[automated-assessment|notation automatisée]] se rattachent à la dimension de l'évaluation.
+
+Saiynov et Yermekova (2026) ont travaillé avec 30 enseignants de physique en formation initiale pendant 12 semaines tandis qu'ils concevaient et testaient entre pairs des scénarios de leçon soutenus par l'IA pour la régulation métacognitive ; l'étude documente des pratiques de conception et des perceptions professionnelles, et non des résultats d'apprentissage des étudiants ([[saiynov-pre-service-physics-teachers-ai-pedagogical-infrastructure-2026|Saiynov et Yermekova, 2026]]).
 
 ## Implications pour la pratique
 

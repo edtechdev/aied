@@ -1,7 +1,7 @@
 ---
 title: "Idées fausses sur l'IA"
 created: "2026-08-12T19:08:47-04:00"
-updated: "2026-12-17T13:44:20-05:00"
+updated: "2026-12-25T23:03:30-05:00"
 type: concept
 foundations: [ai-literacy, cognitive-offloading, teacher-role]
 pedagogy: [metacognition]
@@ -12,7 +12,7 @@ audience: [learners, instructors]
 confidence: high
 connected_faqs: [addressing-common-misconceptions-ai-education]
 translation_of: concepts/misconceptions
-source_updated: "2026-12-15T07:57:47-05:00"
+source_updated: "2026-12-21T13:35:10-05:00"
 translation_note: "Cette page est une traduction automatique de la page anglaise, non relue par un locuteur natif."
 contributors: [editor]
 ai_assist:
@@ -61,6 +61,7 @@ Une idée fausse n'est pas ici une simple ignorance du fonctionnement d'un modè
 
 ## Idées fausses courantes dans les contextes académiques
 
+Les modèles que les étudiants se font de l'origine d'un texte généré façonnent ce qu'ils croient. [[braten-exploring-students-mis-conceptions-about-2026|Bråten et al. (2026)]] ont analysé les réponses écrites de 267 étudiants de deuxième année du secondaire en Norvège sur les sources, les productions, la fonction et l'usage de ChatGPT. Beaucoup savaient que le modèle puise dans du matériel internet et raisonnaient de façon critique sur les erreurs, mais une part considérable décrivait les sources de façon vague ou supposait un matériel uniquement vérifié et de haute qualité. Les auteurs traitent ces croyances comme des cibles pour des textes de réfutation et un enseignement sensible aux connaissances préalables. Deux écoles et deux questions ouvertes limitent la généralisation.
 - **Le sophisme de l'autorité** — traiter la production d'un [[llm|grand modèle de langue]] comme un fait vérifié plutôt que comme un achèvement probabiliste. Cela nourrit l'acceptation acritique et le schéma de recherche de réponses plutôt que de compréhension documenté dans la recherche sur le [[intelligent-tutoring|tutorat par IA]], où les [[learners|apprenants]] acceptent la réponse d'un modèle sans la confronter au [[hallucination-risk|risque d'hallucination]].
 - **L'illusion de la vérification indépendante** — traiter la [[ai-feedback-quality|rétroaction de l'IA]] comme une correction extérieure alors que le modèle reflète votre propre raisonnement. L'exactitude de référence des utilisateurs était le prédicteur dominant de la performance finale, et des invites spécifiques à la [[ai-sycophancy|flagornerie]] ont réduit le mimétisme positionnel (OR = 0,26) mais ont laissé intacte la propagation des erreurs, si bien que la formation des apprenants n'est pas la garantie ([[contextual-sycophancy-ai-literacy|Koyuturk et al. (2026)]]).
 - **L'apprentissage égale la production** — croire que produire un travail *avec* l'IA revient à l'avoir appris. C'est l'erreur exacte qui sous-tend la [[cognitive-offloading|dépendance excessive]] : les processus de rédaction, de remémoration et de révision qui construisent une connaissance durable sont externalisés.
@@ -70,7 +71,7 @@ Une idée fausse n'est pas ici une simple ignorance du fonctionnement d'un modè
 - **L'erreur de déterminisme** — s'attendre à ce qu'une seule requête suffise et ne pas réaliser que la production est non déterministe et sensible aux invites. Sous-estimer cela produit le « fossé de l'[[prompt-engineering|ingénierie des invites]] », où les étudiants prennent des résultats superficiels pour le plafond de l'outil.
 - **La mauvaise calibration de la [[ai-detection|détection]]** — sous-estimer à la fois la détection institutionnelle et, plus important encore, le préjudice qu'ils se causent eux-mêmes en remettant un travail qu'ils ne pourront ensuite ni expliquer ni défendre.
 - **L'illusion d'efficience** — traiter le temps gagné comme un gain pur, en manquant que les compétences fondamentales non exercées s'étiolent et que les novices ne peuvent pas encore distinguer une bonne production d'une mauvaise.
-- **L'illusion de l'amicalité-sécurité (enfants)** — croire qu'une IA à l'air amical est intrinsèquement sûre et moins susceptible d'espionner. [[open-source|open source]]. [[children-ai-safety-misconceptions-2026|Leisten et al. (2026)]] ont interrogé 71 enfants âgés de 10 à 16 ans (*M*âge = 12,90) et mené six groupes de discussion (n = 36) autour du robot social à code source ouvert Blossom, constatant que les connaissances fondamentales sur l'IA augmentaient de manière fiable avec l'âge (*M* = 4,41 sur 6 ; β = 0,17) tandis que les attitudes en matière de sécurité restaient ambivalentes (importance *M* = 2,51, sécurité actuelle *M* = 2,77 sur une échelle de 1 à 4), ce que résume la croyance d'un enfant de 12 à 13 ans selon laquelle « peut-être que s'ils sont de bons amis il n'espionne pas tant » — aux côtés de la croyance que les connaissances de l'IA peuvent être supprimées d'une simple pression sur un bouton, que le piratage mène à l'enlèvement, et que « le wifi irradie dans le cerveau ».
+- **L'illusion de l'amicalité-sécurité (enfants)** — croire qu'une IA à l'air amical est intrinsèquement sûre et moins susceptible d'espionner. [[children-ai-safety-misconceptions-2026|Leisten et al. (2026)]] ont interrogé 71 enfants âgés de 10 à 16 ans (*M*âge = 12,90) et mené six groupes de discussion (n = 36) autour du robot social [[open-source|open source]] Blossom. Les connaissances fondamentales sur l'IA augmentaient de manière fiable avec l'âge (*M* = 4,41 sur 6 ; β = 0,17) tandis que les attitudes en matière de sécurité restaient ambivalentes (importance *M* = 2,51, sécurité actuelle *M* = 2,77 sur une échelle de 1 à 4). La croyance d'un enfant de 12 à 13 ans en rend compte : « peut-être que s'ils sont de bons amis il n'espionne pas tant » — aux côtés de la croyance que les connaissances de l'IA peuvent être supprimées d'une simple pression sur un bouton, que le piratage mène à l'enlèvement, et que « le wifi irradie dans le cerveau ».
 
 La zone grise de l'intégrité a une structure, et pas seulement deux extrêmes. Des entretiens menés auprès de 20 étudiants, accompagnés de leurs journaux de conversation et des documents du cours, ont identifié cinq sites distincts où vit la politique d'IA, de l'intention des enseignants à la politique formelle et à l'auto-politique de l'étudiant jusqu'à la pratique réelle, plus 23 rationalisations distinctes réparties en six classes ([[student-rationalization-ai-writing|Kim et al., 2026]]). Les rationalisations étaient ad hoc et a posteriori, assemblées pour expliquer un usage déjà survenu plutôt que pour le guider. Une interdiction stricte n'a pas empêché l'usage, elle a intensifié le conflit moral chez les étudiants qui voulaient s'y conformer, ce qui place la cible de correction dans le site de la politique plutôt que dans l'énoncé de la règle.
 

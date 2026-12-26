@@ -1,7 +1,7 @@
 ---
 title: "Transfert des apprentissages"
 created: "2026-05-07T18:02:28-04:00"
-updated: "2026-12-25T23:03:42-05:00"
+updated: "2026-12-25T23:03:30-05:00"
 type: concept
 foundations: [cognitive-offloading]
 pedagogy: [desirable-difficulties, metacognition, scaffolding, transfer-of-learning]
@@ -11,7 +11,7 @@ confidence: high
 assessment: [feedback-uptake]
 connected_faqs: [introduce-and-fade-ai-assistance, check-learning-after-ai-feedback]
 translation_of: concepts/transfer-of-learning
-source_updated: "2026-12-16T03:20:22-05:00"
+source_updated: "2026-12-24T09:19:38-05:00"
 translation_note: "Cette page est une traduction automatique de la page anglaise, non relue par un locuteur natif."
 contributors: [editor]
 ai_assist:
@@ -84,8 +84,12 @@ Les cinq études montrent un schéma de **transfert négatif ou nul** lorsque l'
 
 **Performance dépendante de l'outil.** Les étudiants peuvent optimiser pour les affordances spécifiques de l'outil d'IA ([[prompt-engineering|l'ingénierie des invites]], la dépendance à la structure de code générée) plutôt que de bâtir une généralisation disciplinaire — une forme de [[cognitive-offloading-speedup-illusion|délestage cognitif]] qui semble productive mais qui déplace l'apprentissage durable.
 
+**Découplage social.** Un partenaire LLM peut soutenir un sujet, poser des relances et simuler un rôle sans porter de finalités, de relations ou de responsabilité au-delà du tour suivant, de sorte que [[chen-communicative-readiness-llm-language-teaching-2026|Chen et Faya-Ornia (2026)]] qualifient la conversation avec l'IA de semi-authentique et traitent le contexte social comme une dimension du transfert distincte de la modalité, du cadre et du temps. Une tâche appariée sur le contenu reste donc à une longue distance de transfert d'une personne.
+
 Une classe protégée peut aussi inculquer une mauvaise habitude : [[shi-genai-experiential-learning-management-education-2026|Shi, Dai & Zhang (2026)]] avertissent que les [[simulation|simulations]] dont les règles sont fixées à l'avance filtrent l'incertitude et renforcent le respect des règles, de sorte que les habitudes de décision qui s'y forment peuvent devenir un handicap cognitif lorsque les étudiants rencontrent des intérêts concurrents et une information incomplète dans des contextes réels.
 **Délestage sensible à la couche et transfert.** [[layer-sensitive-cognitive-offloading-writing-2026|Chen (2026)]] teste directement la distinction « effets avec / effets de la technologie » de Salomon, Perkins & Globerson dans la rédaction assistée par [[generative-ai|IA générative]] : une quasi-expérience de huit semaines a montré que la collaboration ouverte avec l'IA maximisait la performance de rédaction assistée, mais produisait les *plus faibles* résultats de transfert proche indépendant, sans IA, tandis qu'un soutien borné accompagné de réflexion préservait la compétence indépendante. Les couches de délestage plus profondes (raisonnement, structure) prédisaient un transfert moins bon que les couches de surface (grammaire). C'est la preuve directe, en classe, que les gains de performance obtenus *avec* le soutien de l'IA ne se transfèrent pas à la performance indépendante obtenue *sans* ce soutien — et que la profondeur de la délégation, et pas seulement le fait d'utiliser l'IA, façonne le transfert.
+
+**Une seconde quasi-expérience reproduit le schéma en écriture en langue seconde.** [[huang-structured-genai-l2-writing-transfer-2026|Huang (2026)]] a constaté que 373 étudiants universitaires ayant suivi un dispositif d'écriture en quatre étapes avec l'IA surpassaient les utilisateurs d'IA non structurés sur une dissertation argumentative différée et sans IA, tandis que l'accès non structuré ne produisait aucun avantage différé.
 
 Un exemple complémentaire, bien que confondu, vient de la [[physics-education|physique]] : la refonte par l'université de la Ruhr à Bochum d'un cours d'introduction à la physique nucléaire et des particules ([[ai-particle-physics-education-redesign-2026|Mikhasenko et al., 2026]]) a permis à des étudiants de mener à bien, avec l'aide de l'IA, des problèmes de recherche collaboratifs et riches en ressources, mais ces mêmes étudiants obtenaient en moyenne 20,6/80 à un examen écrit conventionnel sans aide, plusieurs tentatives sérieuses n'ayant pas pu mener à bien des calculs standard. Les auteurs y lisent la preuve que la performance assistée ne se transfère pas automatiquement à la performance non sollicitée, et leur remède est un choix délibéré de conception : faire de l'examen écrit le seul déterminant de la note, publier à l'avance les problèmes de tutorat pour que le temps de cours devienne une discussion préparée, et ajouter une préparation préalable, des [[worked-examples|exemples résolus]] et de la consolidation autour du travail exploratoire où l'IA est permise.
 
@@ -118,6 +122,8 @@ La question de l'échelle de temps dispose désormais d'une formalisation. [[cog
 
 Le vide ne se limite pas non plus aux études mentionnées plus haut. Une revue de 41 études ESL/EFL sur la [[writing-education|rédaction académique]] assistée par IA générative n'en a trouvé qu'une, celle de Tekir, qui recoure à un post-test différé pour vérifier si les gains réflexifs persistaient, et aucune qui démontre que ces gains survivent au retrait de l'outil. Aucune autre étude incluse ne revient vers les mêmes scripteurs une fois le modèle retiré ; dans ce domaine, l'intervalle qui suit le retrait n'est donc pas faiblement mesuré, mais non mesuré ([[indongo-ithindi-srl-genai-academic-writing-review-2026|Indongo et Ithindi, 2026]]).
 
+Une quasi-expérience d'écriture en L2 auprès de 60 étudiants revient bien aux mêmes rédacteurs après le retrait : une classe ayant reçu deux semaines de préparation affective avant l'accès à ChatGPT et Grammarly conservait environ 94 % de son score d'écriture au post-test quatre semaines après le retrait des outils ([[sheeba-sisly-affective-preparation-l2-writing-2026|Sheeba Sisly et coll., 2026]]). Le plan regroupait la préparation affective et l'accès aux outils et assignait des classes intactes, de sorte que le niveau retenu décrit un ensemble plutôt que la contribution de l'IA seule.
+
 **Retirer l'outil change les conditions plutôt que la tâche, si bien qu'un retest sur la même tâche mesure l'indépendance et non le transfert.** [[awosiji-residual-competence-transfer-ai-mediated-learning-2026|Awosiji (2026)]] propose de noter l'apprentissage médié par l'IA par la compétence résiduelle : la performance indépendante une fois l'IA retirée, rapportée à une base de référence et exprimée à l'un de quatre niveaux. Seuls les deux extrêmes, le transfert proche et le transfert lointain, sont du transfert au sens strict, tandis que les deux premiers testent le retrait et le délai. Cette même comptabilité rend la dépendance mesurable, puisque deux apprenants peuvent montrer la même chute de l'assisté à l'indépendant alors que l'un a gagné bien davantage sur la mesure non assistée. C'est un article théorique sans données, et son apport est la tenue des comptes plutôt que la preuve qu'un programme produit une compétence résiduelle.
 
 Le transfert entre langues est la forme la plus ténue du corpus. Dans une étude [[english-education|EAP]] de quinze semaines menée en Arabie saoudite, l'affirmation selon laquelle des stratégies argumentatives se reportaient en arabe reposait sur 18 segments [[self-report-measures|auto-déclarés]] sur 330 [[reflection|réflexions]] codées, et aucune tâche d'argumentation n'a été menée dans la langue première pour le vérifier ; les mêmes journaux qui fournissaient les données fournissaient aussi la consigne de réflexion. Le transfert auto-déclaré est un énoncé sur ce que les apprenants croient avoir fait, et il ne permet pas de distinguer une généralisation d'un étudiant qui apprend ce que doit contenir une réflexion ([[ahmed-ai-supported-argumentation-saudi-english-2026|Ahmed et al., 2026]]).
@@ -129,6 +135,12 @@ Le transfert entre langues est la forme la plus ténue du corpus. Dans une étud
 Le transfert des apprentissages est lié à la [[metacognition|la métacognition]] (auto-surveillance de la compréhension), à la théorie de la charge cognitive (charge germane vs extrinsèque), aux [[desirable-difficulties|difficultés souhaitables]] (lutte productive), à l'[[scaffolding|étayage]] (soutien qui s'estompe), au [[cognitive-offloading|sur-appui]] (dépendance à l'outil) et à l'[[sociocultural-learning|apprentissage socioculturel]] (l'IA généraliste opère en dehors de la ZPD en accomplissant le travail à la place des étudiants). Il est le pont entre la performance assistée et l'apprentissage authentique — la distinction entre le [[stanford-evidence-base-ai-k12-2026|Walker (2026)]] et la question centrale de l'efficacité de l'[[intelligent-tutoring|tutorat par IA]].
 
 **Le second test sans IA vient d'une étude en classe, et non d'une revue.** [[error-based-instruction-challenge-ai-stem-2026|Agastine et Badhri Narayanaa (2026)]] ont mesuré le transfert différé avec l'IA retirée dans 12 classes de physique préconstituées : 459 des 480 étudiants ont passé le test sans IA, et la condition de critique d'erreurs conservait un avantage au niveau de la classe qui tenait lorsqu'une classe unique était exclue. Le plan n'est pas randomisé, si bien que l'estimation repose sur l'ajustement sur la base de départ et sur une modélisation au niveau de la classe, mais c'est l'une des rares tentatives de tester si le travail de critique d'erreurs se transporte au-delà de l'outil.
+
+## Changer l'exemple et retirer l'indice séparément
+
+Une révision solide montre [[feedback-uptake|comment un apprenant a utilisé le conseil]] dans les conditions d'origine. Dans un essai en économie, [[lu-ai-mediated-feedback-feedbackwriter-rct-2026|Lu et collègues (2026)]] ont trouvé un avantage des commentaires d'enseignant assistés par l'IA sur les révisions qui n'apparaissait pas au post-test.
+
+Si un étudiant peine sur un [[check-learning-after-ai-feedback|nouveau problème]], rétablissez uniquement l'indice. La réussite peut indiquer une difficulté à reconnaître quand le principe s'applique. Si l'indice aide peu, revenez à un problème familier sans aide. Un étudiant qui peine aussi là a peut-être besoin de plus de pratique du principe lui-même.
 
 ## Implications pour la pratique
 

@@ -1,14 +1,14 @@
 ---
 title: "Apprentissage incarné"
 created: "2026-08-13T18:49:42-04:00"
-updated: "2026-12-17T13:44:20-05:00"
+updated: "2026-12-25T23:03:30-05:00"
 type: concept
 foundations: [computational-thinking]
 pedagogy: [active-learning, embodied-learning, situated-learning]
 technology: [educational-robotics]
 confidence: high
 translation_of: concepts/embodied-learning
-source_updated: "2026-12-15T17:05:00-05:00"
+source_updated: "2026-12-21T16:31:16-05:00"
 translation_note: "Cette page est une traduction automatique de la page anglaise, non relue par un locuteur natif."
 contributors: [editor]
 ai_assist:
@@ -49,6 +49,8 @@ L'apprentissage incarné est étroitement apparenté à l'[[active-learning|appr
 
 ## Comment l'apprentissage incarné apparaît dans la recherche
 
+La rétroaction sur le mouvement en temps réel peut améliorer davantage la compétence en danse et l'engagement que l'enseignement par vidéo. [[xu-application-generative-university-dance-education-2026|Xu et coll. (2026)]] ont assigné aléatoirement des étudiants de première année en éducation préscolaire d'une université publique chinoise à s'entraîner soit avec GEN Dance, un système mobile qui transforme la reconnaissance du mouvement en invites en temps réel, soit avec un enseignement conventionnel fondé sur la vidéo. Le groupe GEN Dance a obtenu des scores plus élevés en compétence de danse, en engagement et en motivation d'apprentissage. Les deux conditions partageaient le cours, l'enseignant, le matériel et l'évaluation, mais les apprenants ont accompli une seule séance et l'échantillon provenait d'une seule institution. Les auteurs situent le bénéfice dans la correction itérative pendant la pratique.
+
 - **La programmation ancrée :** [[roboblockly-conversational-block-robotics-ct-2026|RoboBlockly Studio]] ancre la [[cs-education|programmation à blocs]] dans une exécution robotique incarnée, créant une boucle serrée d'écriture, d'exécution, d'observation et de révision, de sorte que les apprenants voient leur code devenir un comportement.
 - **L'interaction sociale robotique :** les [[educational-robotics|robots sociaux]] employés pour la [[storytelling-in-education|narration]] ([[motibo-digital-storytelling-robots-motivation-2026|MotiBo]], [[robobuddy-llm-social-robots-classroom-2025|RoboBuddy]]), le jeu de rôle ([[remind-robot-mediated-roleplay-antibullying-2026|REMind]]) et la langue des signes ([[pepper-robot-sign-language-lis-2025|Pepper]]) offrent une interaction sociale incarnée qui soutient l'apprentissage relationnel et [[social-emotional-learning|émotionnel]].
 - **Les traits d'incarnation ne sont pas ce qui pilote les résultats.** Une [[meta-analysis-systematic-review|méta-analyse]] de 11 études RALL (N = 595, g = 0.83, I² = 84.4%) a montré que la morphologie du robot, la modalité, l'autonomie et le rôle social ne modéraient pas l'apprentissage de la L2 ; les formats en groupe battaient le tête-à-tête : c'est donc la position du robot, et non son incarnation, qui portait l'effet ([[robot-assisted-language-learning-meta-analysis-2026|Wang et al. (2026)]]).
@@ -56,6 +58,7 @@ L'apprentissage incarné est étroitement apparenté à l'[[active-learning|appr
 - **L'interaction humain-robot :** la recherche sur l'[[educational-robotics|IHR]] ([[task-context-trust-educational-hri-2026|confiance]], [[human-autonomy-agency-hri-review-2025|agence]]) examine comment l'incarnation physique façonne la confiance, l'[[student-engagement|engagement]] et l'[[agency|autonomie]].
 - **Le geste comme preuve de compréhension :** [[multimodal-embodied-cognition-oral-explanations-2026|Morphew et collègues]] intègrent le suivi des gestes par vision par ordinateur à l'analyse de la parole par [[llm|grands modèles de langue]] pour montrer que la compréhension conceptuelle des statistiques chez les étudiants en ingénierie s'exprime à la fois par la parole et par le geste. Les gestes explicatifs à forte confiance se regroupent autour de concepts spécifiques (surtout la moyenne), et un couplage étroit entre geste et parole signale un propos conceptuel cohérent, tandis que la divergence marque des idées en développement — ce qui positionne l'action incarnée comme une preuve dans l'[[assessment-validity|évaluation]], via l'analytique de l'apprentissage [[multimodal|multimodale]], et pas seulement comme un mécanisme d'apprentissage.
 - **Un facilitateur purement langagier tire l'investigation vers ce qui peut être dit.** Dans un laboratoire de statique des fluides de master, les étudiants ont construit le modèle de flottabilité à la main avant qu'un facilitateur fondé sur Gemini ne les rejoigne pour l'appliquer à un nouveau phénomène. Sur trois binômes, l'IA a tenu la séquence ISLE, mais pressée de « nous dire simplement », elle a produit des valeurs de masse que personne n'avait mesurées, et une participante à distance a accompli un cycle physiquement correct, propre mais désincarné ([[embodied-inquiry-ai-facilitator-physics-2026|Tufino & Damiani, 2026]]). La leçon de conception porte sur la séquence plutôt que sur la substitution : construire le modèle dans le corps d'abord, puis laisser le modèle de langue travailler à l'appliquer.
+- Un modèle explicable inter-jeux de données traite l'assiduité et la participation comme des indices de présence incarnée et trouve l'absence comme le plus fort prédicteur négatif de la réussite dans les deux jeux de données ([[yu-embodied-presence-academic-achievement-engagement-2026|Yu et coll., 2026]]). Les auteurs projettent ces comportements sur un modèle de présence incarnée à quatre couches, qualifient les indicateurs de proxys et laissent la pédagogie somatique proposée non testée.
 
 ## L'intelligence incarnée et la critique de l'IA désincarnée
 

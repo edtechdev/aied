@@ -1,7 +1,7 @@
 ---
 title: "Déclarations d'utilisation et de divulgation de l'IA"
 created: "2026-08-27T11:17:52-04:00"
-updated: "2026-12-17T13:44:20-05:00"
+updated: "2026-12-25T23:03:30-05:00"
 type: concept
 technology: [generative-ai]
 assessment: [assessment, academic-integrity]
@@ -31,7 +31,7 @@ ai_assist:
     agent: hermes-agent
 contributors: [editor]
 translation_of: concepts/ai-use-disclosure
-source_updated: "2026-12-15T17:05:00-05:00"
+source_updated: "2026-12-25T08:25:55-05:00"
 translation_note: "Cette page est une traduction automatique de la page anglaise, non relue par un locuteur natif."
 ---
 
@@ -62,7 +62,11 @@ La divulgation est le mécanisme qui rend le travail assisté par IA *visible* e
 
 Un autre axe vient de la formation des [[teacher-education|enseignants de langues]], où la question n'est pas de savoir si l'usage est déclaré mais si la forme générée a été rendue disponible à l'examen. Tafazoli et Stockwell (2026) distinguent la générativité publique, où une contribution reste visible et ouverte à la révision, de la générativité cachée, où la forme générée se substitue silencieusement à un raisonnement déterminant de l'apprenant sans divulgation responsable ([[tafazoli-humanising-genai-language-teacher-education-2026|Tafazoli et Stockwell, 2026]]). Ils la séparent délibérément de la vie privée et de la permission : une rédaction privée peut être développementale, et une classe peut héberger une générativité cachée lorsque la sortie est acceptée sans interrogatoire. Lu ainsi, une déclaration est une preuve de responsabilité plutôt que la responsabilité elle-même.
 
+Dans les équipes de recherche collaboratives, le même problème de transparence apparaît entre co-auteurs. Corrin et coll. (2026), écrivant comme éditeurs de l'AJET, décrivent l'IA générative s'immisçant comme co-auteure invisible et proposent cinq lignes directrices d'équipe portant sur le calendrier, les déséquilibres de pouvoir, les traces, la politique des revues et la révision de l'accord ([[corrin-invisible-co-author-genai-boundaries-2026|Corrin et coll. (2026)]]). Ils soutiennent que le silence sur l'usage de l'IA crée des risques éthiques et de qualité pour les équipes et les lecteurs ; leurs conseils reposent sur l'expérience éditoriale et une revue sélective de la littérature, non sur de nouvelles données empiriques.
+
 ## Ce que montre la recherche
+
+Une cartographie bibliométrique de 267 articles sur l'écriture académique infusée d'IA passe de l'exploration technique à la réflexion éthique, en se regroupant autour de la technologie d'écriture, de la rédaction autorégulée et des questions normatives de divulgation et d'intégrité académique. [[wahyuni-revisiting-ethical-boundaries-disclosure-practices-2026|Wahyuni et coll. (2026)]] ont restreint un extrait initial par un criblage PRISMA et l'ont analysé avec Biblioshiny et VOSviewer. Les auteurs de Chine, des États-Unis et d'Indonésie dominent le corpus. Comme les grappes proviennent des mots-clés des auteurs, la carte montre comment les chercheurs étiquettent leur travail, non ce que les études ont trouvé.
 
 - **La valeur et la sous-déclaration coexistent.** Dans une enquête menée à La Trobe, 64 % de 50 répondants voyaient de la valeur à déclarer leur usage de l'IA et 60 % de 55 estimaient que cela suscitait une [[reflection|réflexion]], mais 38 % de 50 admettaient le sous-déclarer ([[ai-declarations-education-scoping-2026|Bellamy, Ross et Harris, 2026]]).
 - **La divulgation est rare et motivée par l'anxiété.** D'une étude à l'autre, la plupart des étudiants ne divulguent pas leur usage de l'IA aux enseignants. [[kirsanov-beyond-detection-ai-online-assessments-2026|Kirsanov et al. (2026)]] ont constaté que seulement environ 34 % des étudiants en économie admettaient un usage de l'IA et que la divulgation était plus rare encore, motivée par une « anxiété de sanction ». [[vetter-hidden-cost-disclosure-genai-2026|Vetter et al. (2026)]] ont constaté que 66 % des étudiants n'avaient jamais ou rarement divulgué, la crainte d'une sanction académique étant la première raison invoquée. [[gonsalves-student-non-compliance-ai-declarations-2025|Gonsalves (2025)]] a documenté un taux de **non-conformité de 74 %** face à une déclaration obligatoire au [[business-education|école de commerce]] du King's College.
@@ -76,9 +80,13 @@ Un autre axe vient de la formation des [[teacher-education|enseignants de langue
 - **Les normes de divulgation varient selon la discipline, la langue et le contexte.** Les étudiants en éducation, en sciences sociales et dans les domaines [[stem-education|STIM]]/santé divulguent davantage que les étudiants en gestion ; les étudiants monolingues divulguent peut-être moins que les étudiants [[multilingual-learning|multilingues]]. Dans une étude, les étudiants internationaux divulguaient moins, ce qui soulève des inquiétudes d'[[equity-in-ai-education|équité]]. Les normes de divulgation ne se développent pas automatiquement avec la progression académique.
 - **Les normes de divulgation restent incertaines dans les programmes professionnels.** [[gutowski-hurley-genai-policy-legal-education-2025|Gutowski et Hurley (2025)]] rapportent que les facultés de droit américaines agréées par l'ABA ne s'accordent pas sur la question de savoir si tout usage de l'IA doit être divulgué, décrivent les formulaires de divulgation déposés par les étudiants auprès des enseignants, et ne relèvent aucun consensus sur la manière dont les [[writing-education|écrits]] savants ou de cours devraient citer l'IA — le Bluebook lui-même reste silencieux. Ils prédisent aussi que la divulgation finira par paraître aussi inutile que le fait de signaler qu'un étudiant a utilisé un moteur de recherche, mise en garde quant à la durée de vie des règles que l'on rédige aujourd'hui, et ils ancrent la question des normes dans l'[[legal-education|éducation juridique]].
 
+- La divulgation est une ligne de faille dans un règlement d'intégrité plus large. [[slimi-impact-authorship-pedagogy-integrity-2023-2026|Slimi (2026)]] a passé en revue systématiquement 54 études évaluées par les pairs et 6 documents de politique internationale publiés entre 2023 et 2025. Des règles formelles de paternité réservant le crédit aux humains coexistent avec une collaboration humain–IA normalisée, les normes de divulgation sont fragmentées, et la détection est décrite comme une course aux armements instable ; les réponses pédagogiques favorisent de plus en plus l'évaluation authentique, les examens oraux et les portfolios itératifs. La base de preuves est surtout à petite échelle, qualitative ou conceptuelle, avec peu de devis longitudinaux.
+
 ### La divulgation n'est pas un mécanisme de détection
 
 Une erreur institutionnelle récurrente consiste à traiter les déclarations comme un moyen de repérer les usages interdits. Elles ne peuvent pas remplir cette fonction : elles dépendent de la franchise, et leur application se heurte à la même indétectabilité, puisqu'une institution ne peut généralement pas prouver qu'un usage non déclaré a eu lieu. [[teichmann-detecting-undetectable-misconduct-2026|Teichmann (2026)]] situe ailleurs leur véritable valeur — dans des engagements d'intégrité visibles, inscrits dans une culture de la [[trust|confiance]], et dans la transparence, des attentes partagées et la réflexion de l'étudiant plutôt que dans l'application de sanctions. Le mécanisme éducatif est normatif, et non médico-légal.
+
+Lorsque la divulgation est obligatoire et déposée avant l'examen, elle opère comme un compte rendu anticipé plutôt qu'une réponse au soupçon. Parce que l'usage de l'IA ne peut être inféré à partir de l'artefact, l'étudiant doit argumenter pourquoi le travail reste le sien, en concédant l'influence de l'IA tout en revendiquant l'autorité conservée sur le jugement qui comptait ([[tyskbo-genai-declarations-authorship-2026|Tyskbo, 2026]]).
 
 L'ampleur du phénomène est documentée : sur 7,462 candidatures à un master de politiques publiques d'une université publique américaine, une attestation signée de non-usage de l'IA n'a pas empêché 56.1 % des candidats de 2025 de soumettre une dissertation qu'un détecteur commercial classait comme rédigée principalement par l'IA, et chaque dissertation signalée était associée à une probabilité d'admission inférieure de 1.5 à 2.6 points de pourcentage ([[ai-written-admissions-essays-penalized-2026|Isley, Gaebler et Goel (2026)]]).
 

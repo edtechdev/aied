@@ -1,14 +1,14 @@
 ---
 title: Recherche quantitative
 created: "2026-08-24T02:05:00-04:00"
-updated: "2026-12-17T13:44:20-05:00"
+updated: "2026-12-25T23:03:30-05:00"
 type: concept
 assessment: [educational-measurement]
 research_method: [survey, experiment]
 confidence: high
 methods: [quantitative-research, research-methods-aied]
 translation_of: concepts/quantitative-research
-source_updated: "2026-12-15T07:57:47-05:00"
+source_updated: "2026-12-20T05:29:26-05:00"
 translation_note: "Cette page est une traduction automatique de la page anglaise, non relue par un locuteur natif."
 contributors: [editor]
 ai_assist:
@@ -60,6 +60,8 @@ Les enquêtes transversales mesurent les attitudes auto-déclarées, les percept
 
 - **Une étiquette « partielle » peut reposer sur un intervalle qui frôle zéro.** Chez 438 étudiants universitaires chinois, le chemin direct de l'usage de l'IA à la performance était de β = 0.18, IC à 95 % (0.02, 0.34) ([[yuan-ai-assisted-learning-engagement-performance-2026|Yuan et al. (2026)]]).
 **Un effet indirect total proche de zéro peut masquer deux chemins actifs.** Dans une vague d'auto-déclaration portant sur 568 étudiants en design, l'association indirecte passait par 0.0929 via la focalisation sur la promotion et -0.0884 via la focalisation sur la prévention, pour une somme de 0.0045 tandis que le chemin direct portait 98.7% du total ([[wang-ai-disruption-design-innovation-competence-2026|Wang et coll. (2026)]]).
+
+- Les corrélations et les coefficients conditionnels peuvent différer de signe, et pas seulement de taille : dans une décomposition de Shapley de l'intention entrepreneuriale de 531 étudiants en commerce ([[callejon-gil-explainable-ai-entrepreneurial-intention-2026|Callejon-Gil et coll., 2026]]), l'optimisme (r = 0.09) et la vigilance (r = 0.12) corrélaient positivement avec le résultat mais contribuaient négativement une fois la passion et la personnalité proactive incluses. Lire l'importance à partir des seules corrélations bivariées aurait inversé la direction des deux prédicteurs.
 
 ### La recherche expérimentale et quasi-expérimentale
 Les expériences assignent aléatoirement des apprenants à des conditions (par ex., tuteur IA contre tuteur humain, ou assisté par l'IA contre non assisté) pour estimer des effets causaux sur les résultats. Les **essais contrôlés randomisés ([[rct|ECR]])** constituent l'étalon-or pour la validité interne. [[access-not-enough-ai-tutoring-2026|Une étude de terrain randomisée sur le soutien humain associé au tutorat par IA]] et [[genai-can-harm-teaching-rct-2026|un essai randomisé sur l'IA générative dans l'enseignement]] utilisent l'assignation pour isoler des effets causaux. Les conceptions **quasi-expérimentales** (pré/post, groupes appariés sans randomisation) sont plus faisables dans des classes intactes mais plus faibles sur les affirmations causales.

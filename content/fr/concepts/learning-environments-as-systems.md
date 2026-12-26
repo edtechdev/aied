@@ -1,7 +1,7 @@
 ---
 title: "Les environnements d'apprentissage comme systèmes"
 created: "2026-11-23T14:30:00-05:00"
-updated: "2026-12-17T13:44:20-05:00"
+updated: "2026-12-25T23:03:30-05:00"
 type: concept
 foundations: [ai-education, learning-design]
 pedagogy: [learning-theories, activity-theory-aied, sociocultural-learning, distributed-cognition]
@@ -15,7 +15,7 @@ connected_concepts: [ai-education, learning-design, curriculum-design, learning-
 connected_articles: [teeni-control-ai-by-design-human-learning-2026, mishra-control-vs-agency-history-2025, leveraging-complex-systems-leading-for-transformative-change, new-systems-of-learning-for-distance-learning-institutions-a-six-study-review-of, gnadlinger-educator-perspectives-its-design-2026, assessment-feedback-trilemma-model-2026, trikonet-trivalence-co-creativity-2026, pandey-davies-he-governance-administrative-ai-2026, ai-higher-ed-service-delivery-systematic-review-2026, nyale-ai-integrated-workplaces-digital-capability-2026, metacognitive-learning-scenarios-taxonomy, in-the-loop-educational-ai-learning-sciences-2026, videla-why-education-cannot-be-automated-2026, watson-generative-ai-meaning-mediating-infrastructure-2026, zhao-genai-literacy-administrative-work-2026, learner-agency-ai-simulation-2026, cheeseman-human-in-the-loop-humanness-higher-ed-2026, activity-theory-teachers-adoption-ai-sem-2026, chi-sustainable-education-management-early-childhood-2026]
 
 translation_of: concepts/learning-environments-as-systems
-source_updated: "2026-12-17T09:52:30-05:00"
+source_updated: "2026-12-21T14:20:59-05:00"
 translation_note: "Cette page est une traduction automatique de la page anglaise, non relue par un locuteur natif."
 contributors: [editor]
 ai_assist:
@@ -51,6 +51,8 @@ L'affirmation n'est pas nouvelle. C'est le fil conducteur de plusieurs corpus qu
 La posture est délibérément instrumentale : elle sert à situer une intervention ou une mesure, non à proposer une explication concurrente de l'apprentissage. Elle avance quelque chose de plus étroit et de plus opérationnel : le niveau auquel on intervient, mesure ou gouverne est une décision qui a des conséquences, et ignorer les autres niveaux est la manière dont des interventions bien conçues échouent sans bruit.
 
 ## Niveaux de l'environnement d'apprentissage
+
+L'IA dans la petite enfance est un problème de gouvernance du déploiement, pas seulement un choix familial. [[chi-sustainable-education-management-early-childhood-2026|Chi (2026)]] conceptualise l'IA comme un techno-sous-système entre le microsystème et l'exosystème, en s'appuyant sur la théorie des systèmes écologiques et la théorie de l'apprentissage social. Les routines médiées par l'IA peuvent appauvrir l'interaction adulte-enfant et un capital numérique inégal entre foyers et établissements préscolaires en Asie. L'article nomme des tensions cognitives, émotionnelles, culturelles et sociales et plaide pour une responsabilité attribuée aux fournisseurs, aux organismes communautaires et aux ministères. C'est une synthèse conceptuelle, non une étude d'effets.
 
 Quatre niveaux reviennent dans la littérature, et ils ne sont pas simplement des versions agrandies les uns des autres.
 

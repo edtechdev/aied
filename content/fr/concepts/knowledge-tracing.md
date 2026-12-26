@@ -1,14 +1,14 @@
 ---
 title: "Traçage des connaissances"
 created: "2026-06-23T10:44:35-04:00"
-updated: "2026-12-17T13:44:20-05:00"
+updated: "2026-12-25T23:03:30-05:00"
 type: concept
 connected_faqs: [making-simulated-students-behave-like-learners, ai-tutor-memory]
 technology: [adaptive-learning, intelligent-tutoring, knowledge-tracing, learning-analytics, llm, personalized-learning, student-modeling]
 audience: [learners]
 confidence: medium
 translation_of: concepts/knowledge-tracing
-source_updated: "2026-12-17T11:19:28-05:00"
+source_updated: "2026-12-20T14:59:56-05:00"
 translation_note: "Cette page est une traduction automatique de la page anglaise, non relue par un locuteur natif."
 contributors: [editor]
 ai_assist:
@@ -71,6 +71,7 @@ Le traçage des connaissances transforme les réponses brutes aux exercices en e
 
 - **Le traçage fondé sur des instantanés seuls.** [[skill-acquisition-without-temporal-info|Nagai et coll. (2026)]] induisent un pseudo-ordre temporel à partir des relations d'inclusion entre les ensembles de compétences des apprenants, traitant les ensembles de compétences qui s'étendent comme une progression d'apprentissage, de sorte que des instantanés pris à un seul moment restent traçables — mais la formulation présuppose que les compétences ne sont jamais perdues, si bien que les déploiements pour des apprenants qui régressent nécessitent d'abord un mécanisme d'oubli explicite.
 - **La granularité des composantes de connaissance est elle-même une décision de modélisation.** [[elhefny-knowledge-component-granularity-language-tutoring-2026|El Hefny et Meurers (2026)]] ont comparé 19 modèles de composantes de connaissance sur 11 niveaux d'une hiérarchie de tutorat linguistique et 153 819 réponses de première tentative de 1 059 élèves de cinquième. Le gagnant dépend de la cible de prédiction : l'Actionable Element ID à granularité fine menait la prédiction bloquée par étudiant (RMSE 0,4083), tandis que la Property ID + Exercise Type ancrée sémantiquement menait la prédiction bloquée par item (RMSE 0,4243). Les identifiants fins montraient aussi des taux d'apprentissage moyens quasi nuls (Actionable Element ID 0,000).
+- **On peut tester si l'affinage d'un modèle de composantes de connaissance a du sens, au-delà de son ajustement.** KC-Kit, un agent LLM, proposait des scissions et des réaffectations de composantes de connaissance (KC) et n'acceptait un changement que lorsque l'ajustement BIC et une reconstruction distincte fondée sur des règles s'amélioraient tous deux. Sur deux ensembles de données DataShop et neuf recherches, chaque modèle a amélioré l'ajustement et six ont battu une ligne de base LFA ; un exemple avec un cercle a montré qu'une scission peut abaisser le BIC tout en échouant au contrôle par règles ([[archebasov-kc-kit-knowledge-components-2026|Archebasov et coll., 2026]]).
 
 ## Relations avec d'autres concepts
 
@@ -89,6 +90,7 @@ Le traçage des connaissances est étroitement lié à la [[student-modeling|mod
 **Une réserve de capacité : les modèles de langue généraux tracent les connaissances à peine au-dessus d'une ligne de base triviale.** [[worden-foundationalassist-knowledge-tracing-dataset-2026|Worden et coll. (2026)]] ont publié FoundationalASSIST, qui restaure le texte intégral des questions, les réponses que les étudiants ont réellement données et leurs choix de distracteurs, que les ensembles de données de traçage antérieurs avaient écartés, et ont testé quatre [[llm|grands modèles de langue]] de pointe comme traceurs en zero-shot. Le meilleur, GPT-OSS-120B, a atteint 56.2 pour cent contre les 51.3 pour cent que marque déjà une règle prédisant toujours « correct » (AUC-ROC 0.559), sans amélioration provenant d'historiques plus longs, et Llama-3.3-70B s'est révélé exact 85.4 pour cent du temps lorsqu'un étudiant répondait correctement, mais seulement 12.6 pour cent lorsqu'il se trompait — la preuve qu'un modèle du commerce trace l'optimisme plutôt que la compréhension ; aussi la compétence apparente d'un traceur doit-elle être lue au regard de la ligne de base triviale que sa tâche permet.
 
 - **Un grand modèle de langue à passage unique peut tracer les connaissances avant que des apprenants ne soient enregistrés.** Interrogé comme une seule question dactylographiée, sans données de plateforme cible, Jev a atteint une AUC moyenne de .706, au-dessus du meilleur des 28 modèles de traçage profond entraînés sur 8 apprenants (.689), et en avance jusqu'à ce que le traçage supervisé le rattrape à 64-128 apprenants ([[system-one-llm-knowledge-tracing-2026|Lee et Park, 2026]]).
+- **Le traçage par domaine de compétence fait de l'alignement des construits une partie du modèle.** [[nataraj-proficiency-knowledge-tracing-math-2026|Nataraj et coll. (2026)]] ajoutent des caractéristiques alignées sur les construits cognitifs propres aux domaines de compétence en mathématiques à l'école primaire à un traceur assisté par LLM ; les caractéristiques ajoutées ont amélioré la calibration plutôt que la précision du classement, et une ablation a montré que le gain dépendait des étiquettes des domaines. Leur cas rappelle que l'utilité d'un traceur dépend de la correspondance de ses construits avec ce que l'enseignement vise à développer, et pas seulement de l'AUC.
 
 ## Implications pour la pratique
 

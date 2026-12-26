@@ -1,7 +1,7 @@
 ---
 title: "Théorie du comportement planifié"
 created: "2026-11-28T18:40:00-05:00"
-updated: "2026-12-17T13:44:20-05:00"
+updated: "2026-12-25T23:03:30-05:00"
 type: concept
 technology: [generative-ai]
 assessment: [academic-integrity]
@@ -22,7 +22,7 @@ ai_assist:
     agent: hermes-agent
 translation_of: concepts/theory-of-planned-behavior
 translation_note: "Cette page est une traduction automatique de la page anglaise, non relue par un locuteur natif."
-source_updated: "2026-12-15T07:57:47-05:00"
+source_updated: "2026-12-21T03:14:57-05:00"
 ---
 
 *Cette page est une traduction automatique de la page anglaise, non relue par un locuteur natif.*
@@ -53,6 +53,10 @@ La théorie du comportement planifié répond à cette question avec trois croya
 
 L'ordre n'est pas fixe. Une enquête auprès de 560 étudiants [[higher-ed|universitaires]] indonésiens qui utilisaient déjà l'[[generative-ai|IA générative]], menée par [[gomargana-tpb-ethical-genai-use-indonesia-2026|Gomargana et coll. (2026)]], plaçait le contrôle comportemental perçu devant l'attitude, laissait les normes subjectives sans association unique significative une fois les deux dans le modèle, et trouvait que la préoccupation [[ethics|éthique]] n'entamait l'intention que légèrement. Là où les étudiants disposent de l'outil et s'y sentent compétents, la capacité porte le modèle ; dans les contextes scolaires où un adulte contrôle l'accès et la permission, la voie normative s'élargit. Le levier qu'un enseignant peut actionner est donc souvent celui qui décide qui est autorisé à agir.
 
+Les trois leviers ne sont pas toujours toute l'histoire. Dans [[yang-ai-dialogue-agents-educational-games-2026|l'extension de Yang, Zhang et Qiao (2026)]] à 408 étudiants universitaires chinois, le plus fort prédicteur direct de l'intention d'utiliser des agents de dialogue par IA dans un jeu éducatif était l'esthétique de l'agent (β = 0,315), devant les trois construits centraux. La conscience de l'IA passait par le contrôle comportemental perçu, tandis que l'évaluation de l'IA et les forces perçues n'atteignaient l'intention qu'à travers l'attitude et le contrôle.
+
+[[senali-extending-theory-planned-behaviour-explain-2026|Senali (2026)]] ajoute un quatrième levier, institutionnel, et un paradoxe de l'information. Dans une enquête auprès de 183 étudiants universitaires australiens, l'implication perçue de l'enseignant façonnait les attitudes anti-tricherie, les normes et la conscience des outils de détection. La conscience du fonctionnement de la détection abaissait ensuite le risque perçu lié à l'IA, et le risque augmentait le contrôle perçu sur le recours à d'autres voies pour faire faire le travail. Les liens standards entre attitude et norme s'inversaient aussi de signe une fois le contrôle perçu entré dans le modèle. La lecture pratique est qu'expliquer la détection peut rendre les étudiants plus confiants pour l'éviter, si bien que l'enseignement de l'intégrité devrait associer la littératie de la détection à des normes explicites et à une implication visible de l'enseignant plutôt que de traiter la conscience comme un moyen de dissuasion.
+
 ## Quand l'intention et le comportement se séparent
 
 L'apport le plus utile de la théorie pour les praticiens est l'écart intention-comportement qu'elle rend visible. [[zhang-ai-learning-tools-tpb-high-school-2026|Les étudiants anxieux de Zhang]] projetaient toujours d'utiliser l'IA, mais déclaraient moins de [[help-seeking|recherche d'aide]], moins de vérification des réponses et moins d'usage effectif. L'[[anxiety-and-stress|anxiété]] laissait l'intention intacte et réduisait le comportement, ce qui est l'inverse de ce que prédit un récit du type « les étudiants sont réticents ».
@@ -64,6 +68,8 @@ La même séparation apparaît dans la recherche sur la déclaration, où c'est 
 ## Où le cadre s'inscrit dans la pratique enseignante
 
 La théorie voyage vers les adultes comme vers les étudiants. [[sheridan-teaching-academics-genai-plans-2026|L'étude de Sheridan sur les enseignants-chercheurs]] a construit son protocole d'entretien directement à partir de la théorie, avec une question par construit sur la manière dont GenAI affecterait l'enseignement futur. [[xiong-teachers-ai-attitudes-chinese-higher-ed-2026|L'analyse de Xiong sur les attitudes des enseignants]] a associé le modèle au modèle d'attitude à trois composantes pour coder les entretiens de façon déductive avant de laisser émerger d'autres schémas.
+
+Parmi 909 enseignants en formation initiale en Allemagne ([[hoya-preservice-teachers-ai-usage-tam-2026|Hoya et coll., 2026]]), l'utilité perçue, la norme subjective et le sentiment d'efficacité personnelle expliquaient 71% de l'intention d'utiliser l'IA dans l'enseignement, tandis que l'intention et le sentiment d'efficacité personnelle expliquaient ensemble seulement 26% de l'usage hebdomadaire déclaré. Le sentiment d'efficacité personnelle était la seule croyance qui conservait une association directe avec l'usage (0,17), avec 0,13 de plus porté par l'intention.
 
 Sur le plan institutionnel, la théorie explique pourquoi les programmes de renforcement des capacités sous-performent. [[capability-decision-model-teacher-readiness-2026|Un modèle de décision sur la capacité de préparation des enseignants]] place la capacité en amont, où elle informe l'attitude et le contrôle perçu, tandis que la théorie du comportement planifié fournit la voie proximale vers l'intention et le comportement. [[feng-ai-literacy-psychological-dimensions-2026|L'analyse psychologique de la littératie en IA de Feng]] fait le même mouvement depuis l'autre direction, en recommandant que les programmes de littératie importent la théorie aux côtés d'UTAUT plutôt que de traiter un cours de compétences comme suffisant.
 

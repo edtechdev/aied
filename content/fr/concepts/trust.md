@@ -1,14 +1,14 @@
 ---
 title: "Confiance"
 created: "2026-08-13T18:49:42-04:00"
-updated: "2026-12-17T13:44:20-05:00"
+updated: "2026-12-25T23:03:30-05:00"
 type: concept
 foundations: [ai-literacy, critical-thinking, human-ai-collaboration]
 technology: [educational-robotics, intelligent-tutoring]
 ethics: [trust]
 confidence: high
 translation_of: concepts/trust
-source_updated: "2026-12-17T08:05:15-05:00"
+source_updated: "2026-12-24T07:35:56-05:00"
 translation_note: "Cette page est une traduction automatique de la page anglaise, non relue par un locuteur natif."
 contributors: [editor]
 ai_assist:
@@ -58,6 +58,10 @@ La confiance est aussi une victime mesurée, et pas seulement un principe. Dans 
 Bryant (2026) soutient que le déclin de la confiance est antérieur aux outils : la concurrence, la productivité et les forces du marché sont devenues les moteurs premiers des valeurs universitaires, rendant le diplôme transactionnel, et l'[[generative-ai|IA générative]] depuis 2023 a amplifié une crise qu'elle n'a pas déclenchée. Son construit de **méfiance générative** nomme le résidu relationnel — l'érosion qui s'installe une fois que des contenus fluides et faiblement vérifiables et une autorité brouillée redéfinissent ce qui compte comme vrai. Sur cette base, les propriétés systémiques telles que la transparence et la cohérence bornent ce que la [[trust-calibration|calibration]] peut réparer, parce que le dommage tient aux relations plutôt qu'aux productions. L'article propose un diagnostic et un vocabulaire, non une mesure ([[bryant-university-of-trust-generative-distrust-2026|Bryant, 2026]]).
 
 ## La confiance dans les systèmes d'IA
+
+**Les enseignants peuvent adopter un outil sans lui faire confiance.** Dans une enquête auprès de 80 professionnels de l'enseignement supérieur, principalement dans les pays nordiques, 82,5 % utilisaient déjà les LLM dans leur travail d'enseignement alors que la confiance dans leurs productions atteignait en moyenne 2,45 sur 5 ; la confiance à distinguer le travail d'un étudiant de celui d'une machine atteignait en moyenne 2,58 ([[kringen-llms-without-trust-adoption-paradox-2026|Kringen et al. (2026)]]). Les auteurs lisent cet écart adoption–confiance comme un échec de [[governance|gouvernance]] : sans règles institutionnelles sur l'usage acceptable, la responsabilité et l'évaluation, les enseignants continuent d'utiliser des outils auxquels ils ne font pas confiance.
+
+Les attentes éthiques des étudiants à l'égard de l'IA générative et leurs impressions de son anthropomorphisme et de son intelligence prédisent l'usage, tandis que l'équité n'atteignait pas le seuil de signification. [[al-emran-role-ethical-principles-characteristics-shaping-2026|Al-Emran et al. (2026)]] ont enquêté auprès de 318 étudiants universitaires en Malaisie ayant déjà utilisé l'IA pour des travaux académiques et ont analysé un modèle PLS-SEM étendant la recherche sur l'adoption à l'enseignement supérieur. La performance académique perçue était auto-déclarée, et les auteurs notent un ajustement marginal du modèle et une équité partageant de la variance avec l'autonomie. Le devis est transversal et associatif.
 
 La [[research-methods-aied|recherche]] examine dans quelles conditions les apprenants accordent une confiance appropriée aux recommandations produites par l'IA. Les [[ai-fallibility-warning-help-seeking|avertissements sur la faillibilité de l'IA]] peuvent améliorer la calibration : une simple intervention de transparence indiquant aux étudiants qu'un tuteur IA peut se tromper a accru la [[help-seeking|recherche d'aide]] dans un système de tutorat intelligent en mathématiques, ce qui suggère que l'honnêteté sur les limites favorise plutôt qu'elle ne mine la dépendance appropriée. La [[calibrating-trustworthiness-llm-education-2026|co-conception de métriques de fiabilité]] avec des ingénieurs de l'apprentissage montre que la confiance se construit le mieux sur des critères observables et convenus que sur une capacité supposée. Les études sur la [[fouad-bentley-trust-utility-gap-physics-2026|physique]] et sur la [[t2i-competence-paradox-2026|génération d'images]] révèlent un *écart confiance-utilité* persistant — les utilisateurs doivent peser la compétence apparente d'un outil contre sa fiabilité réelle dans une tâche donnée. Chez les plus jeunes utilisateurs, [[vahedian-children-attitudes-ai-chatbot-2026|Vahedian Movahed & Martin (2025)]] ont constaté que 52 % des enfants (de 6 à 14 ans) faisaient généralement confiance à un agent conversationnel adapté à leur âge et que 35 % lui faisaient confiance comme à un enseignant ou à un ami, environ un tiers étant disposés à se confier à lui ; les enfants ont aussi activement testé sa crédibilité par des questions dont ils connaissaient la réponse, et la confiance ne montrait aucune différence statistiquement significative selon le niveau scolaire — ce qui illustre comment une confiance précoce peut se former en amont de toute évaluation critique.
 

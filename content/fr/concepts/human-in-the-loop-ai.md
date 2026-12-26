@@ -1,7 +1,7 @@
 ---
 title: "Humain dans la boucle"
 created: "2026-05-07T10:44:35-04:00"
-updated: "2026-12-17T13:44:20-05:00"
+updated: "2026-12-25T23:03:30-05:00"
 connected_faqs: [ai-agents-support-students-instructors, designing-educational-ai-software, ai-feedback-at-scale, checking-whether-educational-ai-works]
 type: concept
 foundations: [ai-education]
@@ -12,7 +12,7 @@ confidence: medium
 methods: [benchmark]
 ethics: [pedagogical-safety]
 translation_of: concepts/human-in-the-loop-ai
-source_updated: "2026-12-17T11:19:28-05:00"
+source_updated: "2026-12-21T19:00:02-05:00"
 translation_note: "Cette page est une traduction automatique de la page anglaise, non relue par un locuteur natif."
 contributors: [editor]
 ai_assist:
@@ -134,6 +134,7 @@ La conception avec un humain dans la boucle est devenue centrale dans les discus
 - **Quelle étape de l'analyse l'ordinateur pilote est un choix de conception.** [[hur-computational-analysis-teacher-group-interactions-2026|Hur et al. (2026)]] distinguent l'exploration menée par l'ordinateur de l'interprétation menée par l'humain, soutenant que qui fixe les questions et décide des résultats qui comptent relève d'un choix d'humain dans la boucle, non d'une option par défaut fortuite. En vidéos de classe, les deux premières étapes se sont déroulées sous pilotage informatique, sans confirmation formelle, et les indicateurs LLM des transcriptions s'accordaient avec les évaluateurs humains (κ = .778 pour les questions explicites, .722 pour la discussion des mathématiques), contre .562 pour la demande d'aide et .531 pour la confusion possible.
 - **Substitution coût-qualité : les fils automatisés ont égalé les fils humains, avec un reliquat d'examen ciblé.** [[ravi-llm-conversation-threads-collaborative-learning-2026|Ravi et al. (2026)]] : les fils de conversation générés par LLM atteignaient un kappa de Cohen de 0.6395 contre 0.6239 pour les fils humains (fenêtre glissante), pour moins de 1 $ contre environ 25 $ par transcription — l'automatisation a donc égalé la cible de fiabilité humaine, non un plafond inaccessible. La valeur marginale de l'humain se concentre sur les fils que les modèles ratent presque, transitions thématiques (kappa 0.2567) et auto-continuations (0.4309), où les auteurs recommandent une correction humaine ciblée parallèle au filage automatisé.
 - **L'humain dans la boucle comme architecture pour une discipline entière, et non pour un seul flux de travail.** [[zhai-science-literacy-generative-ai-coherence-2026|Zhai et al. (2026)]] spécifient quatre couches imbriquées : infrastructure de données, développement de modèles, interface pédagogique et gouvernance humaine, maintenues ensemble par trois principes, la supervision et l'agentivité humaines, l'intelligence co-adaptative et la réactivité au contexte.
+- Lorsque l'ordinateur fait l'essentiel du travail et qu'une personne confirme chaque item, l'arrangement se nomme mieux IA-dans-la-boucle qu'humain-dans-la-boucle, et c'est la forme que prend l'extraction de données. Dans une évaluation de l'extraction pour revue systématique portant sur 112 études, le meilleur modèle égala le codeur humain sur 72 % des valeurs extraites sur 24 variables et tombait à 65 % sur les variables dérivées, si bien qu'une étape de confirmation, de modification ou de saut à la source par item est devenue la séquence imposée par l'outil, sans raccourci pour tout enregistrer ([[schroeder-ai-assisted-data-extraction-systematic-reviews-2026|Schroeder et al., 2026]]).
 
 Un contrôle placé après la génération n'est pas un processus dont un humain est l'auteur : lorsque l'apprenant conçoit les invites et vérifie la production, la boucle gouverne la substitution ; lorsque c'est le système qui le fait, la même étiquette décrit l'examen du plan d'une machine ([[capodieci-humanities-hil-2026|Capodieci et al., 2026]]).
 
@@ -153,6 +154,8 @@ La solidité de ce garde-fou dépend du [[automation-bias|biais d'automatisation
 [[liu-teachers-detect-ai-factual-errors-2026|Liu et ses collègues (2026)]] ont mesuré ce contrôle auprès de 303 enseignants du primaire examinant douze réponses d'IA contenant des erreurs introduites : 49,2 % n'ont rien signalé, et la décomposition en détection du signal (d′ = 0.287, c = 1.105) situe la défaillance dans une réticence à signaler plutôt que dans une incapacité à discriminer.
 
 ## Preuves récentes
+
+Les LLM font gagner du temps aux enseignants pour les supports et la planification, mais les preuves sont surtout des auto-déclarations et de court terme. [[luna-chontal-task-automation-instructional-planning-support-2026|Luna Chontal et al. (2026)]] ont passé systématiquement en revue 16 études criblées dans trois bases de données, appréciées avec ROBINS-I et CASP. Les économies de temps rapportées et les gains de qualité perçus se concentraient dans l'enseignement supérieur avec de petits échantillons ; le soutien le plus constant apparaissait dans la préparation et la révision des supports, tandis que les objectifs d'apprentissage, la validité de l'évaluation et la différenciation restaient aux enseignants. Les contraintes incluaient des productions non reproductibles, la dépendance aux invites, le risque d'hallucination, la confidentialité et une faible intégration aux plateformes. La revue combine des études primaires et des synthèses, de sorte que les estimations sont indicatives.
 
 Un cas de pratique évaluative de 2026 a placé un GPT personnalisé dans la revue de premier niveau de 1 226 rapports institutionnels d'une université. Le cycle de premier niveau observé est passé de cinq mois à deux, et les réviseurs estimaient le temps par rapport réduit de 30 à 60 minutes à environ 15, mais à la condition que chaque élément de preuve, score et commentaire sélectionné par l'IA soit vérifié par un humain, la revue de second niveau restant inchangée. Le cas recadre l'IA avec un humain dans la boucle comme un multiplicateur de capacité qui change la composition des tâches — de la localisation des preuves et de la rédaction de la rétroaction vers la vérification et le jugement — plutôt que comme un coût de sécurité seulement. Voir [[perez-human-in-loop-ai-assessment-review-2026]].
 

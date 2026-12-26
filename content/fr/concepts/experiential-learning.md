@@ -1,13 +1,13 @@
 ---
 title: L'apprentissage expérientiel
 created: "2026-08-13T18:49:42-04:00"
-updated: "2026-12-17T13:44:20-05:00"
+updated: "2026-12-25T23:03:30-05:00"
 type: concept
 pedagogy: [active-learning, embodied-learning, experiential-learning, project-based-learning]
 level: [higher ed]
 confidence: high
 translation_of: concepts/experiential-learning
-source_updated: "2026-12-15T07:57:47-05:00"
+source_updated: "2026-12-21T16:42:32-05:00"
 translation_note: "Cette page est une traduction automatique de la page anglaise, non relue par un locuteur natif."
 contributors: [editor]
 ai_assist:
@@ -46,7 +46,11 @@ connected_articles: [zwolinski-teaching-empathy-real-virtual-ai-2026, genai-coun
 
 L'apprentissage expérientiel est étroitement lié à l'[[active-learning|apprentissage actif]], à l'[[project-based-learning|apprentissage par projet]], à l'[[embodied-learning|apprentissage incarné]] et à la [[simulation|simulation]]. Il est particulièrement pertinent dans l'enseignement de l'IA, de la cybersécurité et de la robotique, où les étudiants développent leurs compétences en travaillant avec des outils et des systèmes dans des contextes appliqués plutôt que par les seuls cours magistraux. L'une des justifications clés est de combler l'écart théorie-pratique dans la préparation professionnelle.
 
+[[mahfouz-experience-human-assessing-credentialing-lived-2026|Mahfouz et al. (2026)]] portent l'apprentissage expérientiel dans la certification : LivedX transforme des récits d'expérience vécue en preuves de compétence grâce à une taxonomie qui réunit les cadres socio-émotionnel, d'employabilité et d'apprentissage tout au long de la vie, avec un moteur de TAL qui associe des passages à des codes et des évaluateurs formés qui confirment ou rejettent chaque association avant qu'une attestation ne soit délivrée. Lors d'une validation portant sur environ 3 000 récits d'apprenants, l'accord entre annotateurs est passé de modéré à fort après calibration et le classifieur hiérarchique s'alignait mieux avec le codage humain que les références, tandis que les auteurs ne rapportent aucun test d'utilisabilité avec les apprenants ou les employeurs et une représentation mince des sous-groupes.
+
 ## Comment l'apprentissage expérientiel apparaît dans la recherche
+
+La conscience de l'IA suit la confiance, mais la pratique suit les attitudes. [[yotov-education-learners-eyes-practical-experience-2026|Yotov et al. (2026)]] ont enquêté auprès de 138 étudiants en technologie dans deux facultés et ont combiné des statistiques descriptives avec des réseaux de neurones. La conscience corrélait avec la confiance et l'usage pour l'étude personnelle, tandis que l'expérience pratique corrélait avec les bénéfices perçus. Environ un tiers jugeaient les risques élevés, en tête l'usage malhonnête en évaluation, la réduction de la pensée critique et la sécurité des données. Les auteurs soutiennent que la littératie en IA seule déplace peu de choses et que la pratique guidée avec les mains est le levier le plus fort. Une enquête transversale dans une seule université limite les affirmations causales.
 
 - **Une substitution d'urgence, avec une [[rubrics|grille d'évaluation]] de ce qu'elle permet.** [[ai-personas-fieldwork-experiential-learning-2026|Elhajj et al. (2026)]] documentent une substitution imposée par le conflit de 2024 au Liban : les étudiants d'un cours d'apprentissage expérientiel de niveau master à l'American University of Beyrouth, dans l'incapacité d'atteindre des communautés pour réaliser des analyses de besoins, ont interrogé des personas de parties prenantes générés par ChatGPT à la place. Deux évaluateurs ont noté les dix consignes de groupe et la répartition s'est révélée instructive — l'alignement sur les objectifs pédagogiques (moyenne 5.00) et la diversité des perspectives (4.90) étaient élevés, tandis que l'authenticité et le réalisme (4.38) et surtout la dynamique et la cohérence de groupe (3.80, avec un groupe de discussion de 30 personas qui s'est effondré en entretiens séquentiels) ainsi que les limites et les manques (3.20) étaient faibles, ce dernier point en raison de la platitude émotionnelle, de l'absence de contradiction et de la faible spécificité culturelle revenues dans chaque contexte. La conclusion des auteurs est une frontière plutôt qu'un verdict : les personas fonctionnent comme répétition et comme solution de dépannage là où l'accès est impossible ou dangereux, mais pas là où la complexité émotionnelle, la spécificité culturelle et la dynamique interpersonnelle *constituent* l'objectif d'apprentissage. Leur mesure d'atténuation est structurelle — associer le jeu de rôle simulé à de véritables entretiens afin que les étudiants puissent comparer, et former les étudiants à interroger les productions des personas pour y déceler biais et généralisations au lieu de les traiter comme des preuves de terrain.
 

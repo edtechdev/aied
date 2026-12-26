@@ -1,7 +1,7 @@
 ---
 title: "L'enseignement des STIM"
 created: "2026-08-09T07:47:05-04:00"
-updated: "2026-12-17T13:44:20-05:00"
+updated: "2026-12-25T23:03:30-05:00"
 type: concept
 foundations: [computational-thinking]
 technology: [intelligent-tutoring]
@@ -11,7 +11,7 @@ level: [k 12, higher ed]
 confidence: high
 connected_resources: [teacher-dev]
 translation_of: concepts/stem-education
-source_updated: "2026-12-17T06:06:33-05:00"
+source_updated: "2026-12-21T10:18:52-05:00"
 translation_note: "Cette page est une traduction automatique de la page anglaise, non relue par un locuteur natif."
 contributors: [editor]
 ai_assist:
@@ -53,6 +53,8 @@ connected_articles: [ai-pedagogical-accompaniment-amico, lnenicka-secondary-stud
 
 La section disciplines répartit les pages de matières en quatre groupes — [[humanities-education|humanités et arts]], [[social-sciences-education|sciences sociales]], STIM et [[professions-education|professions]] — et les STIM sont de loin le plus vaste, ce qui est en soi un constat sur l'endroit où s'accumulent les données probantes sur l'IA en éducation.
 
+L'enseignement STIM est aussi le domaine où les publications sur l'IA ont le plus rapidement crû. [[pacheco-olea-stem-education-applications-learning-outcomes-2026|Pacheco-Olea et Villacís-Macías (2026)]] ont cartographié 826 articles de Scopus et du Web of Science et lu de près les plus cités. La production s'est fortement accélérée après 2020, les réseaux de citations se concentraient aux États-Unis, en Chine et au Royaume-Uni, et cinq grappes couvraient l'analytique de l'apprentissage, l'enseignement de l'ingénierie, la littératie en IA, les technologies immersives et l'IA générative. Les auteurs rapportent des gains de réussite modérés là où l'étayage était structuré et un désaccord non résolu sur l'intégrité de l'évaluation, mais un plan pondéré par les citations montre l'attention plus que les effets en classe.
+
 - **Mathématiques :** la recherche sur l'[[math-education|enseignement des mathématiques]] couvre l'[[generative-ai-reduced-study-time-math|impact de l'IA générative sur l'apprentissage des mathématiques]], le [[ai-powered-personalized-learning-elementary-fractions-2026|tutorat sur les fractions à l'école élémentaire]] et le [[student-math-competence-clustering|regroupement par compétences]].
 - **Les preuves sur le tutorat intelligent en mathématiques sont bornées et conditionnelles.** Une revue narrative structurée de 20 publications (2020 à avril 2026) a trouvé l'avantage mesuré le plus clair pour un [[feedback|retour]] diagnostique en temps réel superposé au même système adaptatif, mais conclut que le tutorat intelligent ne soutient l'apprentissage des mathématiques que lorsque se combinent une [[student-modeling|modélisation valide de l'apprenant]], un étayage calibré et une médiation de l'enseignant, et que la mise à l'échelle est un problème technique et non pédagogique ([[intelligent-tutoring-mathematics-education-review-2026|Ogunsakin et al. (2026)]]).
 - **Physique :** l'[[physics-education|enseignement de la physique]] comprend les [[becker-chatgpt-typology-physics-2026|études de typologie de l'usage de ChatGPT]], les [[hashmi-socratic-physics-chatbot-2025|agents conversationnels socratiques en physique]] et l'[[ai-scoring-language-bias-physics|analyse des biais de notation]].
@@ -65,6 +67,8 @@ La section disciplines répartit les pages de matières en quatre groupes — [[
 - **Planification assistée par l'IA dans l'[[arts-and-media-education|éducation artistique]] STEAM :** une étude expérimentale portant sur des enseignants d'arts STEAM pour enfants ([[luo-tahir-chatgpt-steam-lesson-planning-2026|Luo et Tahir 2025]]) a montré que les plans de cours assistés par ChatGPT surpassaient ceux générés par les enseignants sur la qualité évaluée par des experts (médiane 20.5 contre 17.6, p = .002, effet important, six professeurs évaluateurs), les enseignants déclarant des gains en efficacité et en intégration interdisciplinaire (61% donnant une note de 4 ou plus). Le résultat passait par la méthode de délégation de l'enseignant — le plus utilement en demandant à ChatGPT de combler les lacunes de contenu d'une leçon esquissée par l'enseignant lui-même — ce qui renforce le point récurrent que l'IA élève le travail STIM/STEAM lorsque l'enseignant structure la tâche et évalue de manière critique les productions, plutôt que de remettre tout le plan au modèle.
 
 - **Une revue de 122 études sur les STIM au secondaire montre où le champ regarde.** Les agents conversationnels et chatbots représentaient 39,3 % des études, les travaux mono-disciplinaires se concentraient sur les mathématiques et la physique à 28 études chacune, et la [[biology-education|biologie]] et la géologie réunies en totalisaient 7 ([[ai-secondary-stem-education-systematic-review-2026|Osorio-Alfaro et coll. (2026)]]).
+
+- **Les programmes hors scolaire peuvent bâtir une littératie en IA STIM et réduire les écarts de participation.** [[weckel-learners-contributors-infused-stem-program-2026|Weckel et coll. (2026)]] rendent compte de SRMPmachine, qui a ajouté un institut d'apprentissage automatique de 150 heures à un programme annuel de mentorat en recherche scientifique. Les jeunes de groupes sous-représentés arrivaient avec des connaissances en apprentissage automatique plus faibles et ont réalisé les plus grands gains, réduisant l'écart à la fin du stage, et les entretiens décrivaient une ambivalence informée que les mesures d'appartenance et d'attitude n'avaient pas détectée. L'évaluation n'a pas de groupe témoin et repose sur un échantillon auto-sélectionné, mais elle montre comment la structure d'un programme peut faire de la littératie en IA et de l'enquête scientifique une seule et même trajectoire.
 
 ### L'efficacité de l'enseignement soutenu par l'IA en STIM, en synthèse
 

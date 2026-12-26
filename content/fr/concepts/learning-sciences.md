@@ -1,7 +1,7 @@
 ---
 title: "Sciences de l'apprentissage"
 created: "2026-09-17T14:12:00-04:00"
-updated: "2026-12-17T13:44:20-05:00"
+updated: "2026-12-25T23:03:30-05:00"
 type: concept
 foundations: [learning-design]
 pedagogy: [cognitive-psychology, learning-theories, pedagogy]
@@ -13,7 +13,7 @@ page_kind: [framework, synthesis]
 confidence: high
 methods: [research-methods-aied]
 translation_of: concepts/learning-sciences
-source_updated: "2026-12-15T17:05:00-05:00"
+source_updated: "2026-12-21T10:34:14-05:00"
 translation_note: "Cette page est une traduction automatique de la page anglaise, non relue par un locuteur natif."
 contributors: [editor]
 ai_assist:
@@ -59,6 +59,8 @@ Les connaissances substantielles que ces méthodes ont produites couvrent ce que
 
 - **Un consensus cartographie où l'IA générative aide et nuit à l'apprentissage.** Un Delphi préenregistré réunissant 30 chercheurs en sciences de l'apprentissage a fait évaluer 65 processus d'apprentissage et a obtenu un accord sur 42 : l'IA générative menace l'acquisition initiale et la [[critical-thinking|pensée d'ordre supérieur]] mais renforce la consolidation ([[genai-support-threaten-learning-k20-expert-consensus-2026|Kendeou et al., 2026]]).
 - **Le style de rétroaction, et non le type d'agent, a modifié l'engagement autorégulateur.** Dans une expérimentation 2 × 2 réunissant 51 étudiants de [[graduate-education|troisième cycle]], une rétroaction [[socratic-method|socratique]] était associée à un meilleur suivi de la compréhension, tandis que la rétroaction directive portait une [[cognitive-load-theory|charge cognitive]] plus élevée ; les deux styles se succédaient dans un ordre fixe et non contrebalancé, de sorte que le contraste tient à la condition plutôt qu'à une relation causale ([[agent-type-feedback-style-self-directed-learning-2026|Han et al. (2026)]]).
+
+- La recherche présentée en conférence montre un champ qui passe de la nouveauté à l'intégration. [[luo-education-technology-empirical-leading-educational-2026|Luo et coll. (2026)]] ont recensé les articles empiriques sur l'IA générative à AIED, L@S, LAK et EDM de 2023 à 2025. Le volume de publications a fortement augmenté, l'enseignement supérieur constituait le principal terrain d'essai et les modèles de la famille GPT sont devenus le moteur par défaut. La revue constate un déplacement de la génération de contenu et de la notation automatisée vers le soutien à l'apprentissage autorégulé, la rétroaction et le tutorat agentique, en parallèle d'une concentration géographique, d'une couverture scolaire mince et de peu de devis longitudinaux.
 
 - **L'optimum dépend du contenu.** [[rachatasumrit-example-problem-ratio-2026|Rachatasumrit, Koedinger et Carvalho (2025)]] traitent le rapport exemples–problèmes comme une interaction contenu–traitement : dans une expérimentation 2×2 réunissant 95 participants sur un matériel de géométrie et d'aires, l'entraînement fondé sur la seule pratique produisait des [[learning-gains|gains d'apprentissage]] plus importants pour les faits littéraux, tandis que l'entraînement intégrant des exemples produisait des gains plus importants pour les compétences généralisables (β = 0.41, p = .038, d = 0.38). Un [[simulating-students|apprenant simulé]] (Apprentice Learner) ne reproduisait le croisement que s'il était doté d'un mécanisme de mémoire et d'oubli de type ACT-R, au sens de la [[cognitive-psychology|psychologie cognitive]]. Davantage de pratique n'est pas uniformément meilleur : un contenu orienté vers la mémoire appelle la récupération, et des compétences orientées vers l'induction appellent des exemples intégrés.
 

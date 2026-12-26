@@ -2,7 +2,7 @@
 connected_resources: [splatworks]
 title: "La vie privée"
 created: "2026-08-09T07:47:05-04:00"
-updated: "2026-12-19T13:30:44-05:00"
+updated: "2026-12-25T23:03:30-05:00"
 connected_faqs: [equity-ethics-pedagogical-safety-research, ai-guidance-children-under-13, institutional-ai-policy, ai-monitoring-student-data, ai-tutor-memory, evidence-against-ai-detectors-education]
 type: concept
 technology: [learning-analytics, personalized-learning]
@@ -39,7 +39,7 @@ ai_assist:
     agent: hermes-agent
 translation_of: concepts/privacy
 translation_note: "Cette page est une traduction automatique de la page anglaise, non relue par un locuteur natif."
-source_updated: "2026-12-18T11:04:00-05:00"
+source_updated: "2026-12-22T09:00:00-05:00"
 contributors: [editor]
 ---
 
@@ -61,6 +61,8 @@ contributors: [editor]
 La vie privée est la condition préalable d'une IA digne de confiance en éducation. Parce que les systèmes d'IA s'améliorent avec les données — la [[personalized-learning|personnalisation]] exige des profils d'apprenant détaillés, l'[[learning-analytics|analytique de l'apprentissage]] exige des journaux d'interaction fins, et les modèles de tutorat [[llm-training-and-fine-tuning|ajustés finement]] exigent des transcriptions authentiques apprenant–tuteur —, la capacité qui rend possible une éducation adaptative et évolutive est aussi ce qui rend possibles la surveillance, l'usage abusif et le préjudice. La vie privée est indissociable de l'[[ethics|éthique]] (le cadre normatif), de la [[regulation|réglementation]] (les exigences légales), de la [[governance|gouvernance]] (la responsabilité institutionnelle) et de l'[[equity-in-ai-education|équité]] (qui est protégé et qui est exposé). Ses articles sur la vie privée s'organisent autour de quatre problèmes récurrents : la collecte à grande échelle, le consentement et la transparence, la sécurité et l'anonymisation, et les protections distinctes dues aux enfants.
 
 ## Les défis fondamentaux de la vie privée
+
+Des données étudiantes synthétiques peuvent rendre le partage possible sans publier de dossier réel. [[agal-privacy-preserving-synthetic-learner-dataset-2026|Agal (2026)]] a construit SynEdu-HEDL à partir de trois ans de dossiers d'une grande université publique américaine, en combinant des GAN tabulaires conditionnels, des modèles de séquence temporelle et des contraintes de cohérence relationnelle avec une confidentialité différentielle. La publication contient 20 000 étudiants synthétiques et 85 variables ; la validation couvrait les attaques par appartenance, par attribut et par reconstruction, la fidélité et l'utilité sur six tâches d'analytique. Le taux de réussite des attaques restait proche du hasard et les modèles entraînés sur les données synthétiques restaient proches des originaux. Une seule institution et une seule équipe ont produit tous les résultats, de sorte que le pipeline est une voie démontrée plutôt qu'une norme établie.
 
 - **La collecte de données à grande échelle.** L'[[learning-analytics|analytique de l'apprentissage]] et les [[edtech-platform|plateformes éducatives]] collectent les données de clics, d'écriture, de frappe et d'interaction. La question centrale que la [[research-methods-aied|recherche]] sur la vie privée examine est de savoir si cette collecte est proportionnée au bénéfice éducatif — et la [[learning-analytics-to-educational-interventions-2026|recherche sur une analytique de l'apprentissage digne de confiance]] traite la vie privée et la gouvernance des données comme un prérequis, non un ajout : la conformité éthique, la sécurité des données et la transparence des algorithmes sont ce qui donne un sens au changement éducatif fondé sur les données.
 
@@ -99,7 +101,13 @@ Un vérificateur en deux étapes a porté la précision à 0.8893 là où les fa
 
 **Les enseignants sont surveillés par les mêmes systèmes qui surveillent les étudiants.** Une enquête de l'AAUP de 2026 a recueilli des témoignages sur des IA scannant les programmes de cours à la recherche de termes comme DEI ou genre, des comptes de messagerie [[higher-ed|universitaire]] utilisés par des entreprises extérieures, et des fonctionnalités de chatbot intégrées à des plateformes obligatoires sans possibilité de désactivation ([[aaup-state-of-ai-in-higher-education-2026|AAUP, 2026]]). Rien de tout cela n'a été décrit comme consenti, et les répondants déclaraient ne pas pouvoir savoir quelles protections s'appliquaient. Il vaut la peine de le distinguer de la surveillance d'examen : le système ne regarde pas un étudiant passer un test, il regarde la personne embauchée pour enseigner, à travers une infrastructure que l'institution contrôle et que le fournisseur peut lire.
 
+L'analytique multimodale préservant la confidentialité combine entraînement fédéré et confidentialité différentielle adaptative : un modèle d'engagement sur trois universités conservait l'essentiel de sa précision à un budget de confidentialité moyen, mais les auteurs rapportent que la composante de rétroaction destinée aux étudiants n'a jamais été construite ni évaluée ([[xie-privacy-preserving-multimodal-learning-analytics-2027|Xie et Wang, 2027]]).
+
+[[gutierrez-privacy-aware-learning-analytics-federated-2026|Gutierrez et coll. (2026)]] tracent une frontière plus nette autour de l'apprentissage fédéré : dans leur simulation OULAD, garder les mises à jour de modèle locales protégeait mieux les traces brutes que l'entraînement centralisé, mais les auteurs déclarent explicitement l'absence de confidentialité différentielle formelle ou d'agrégation sécurisée, de sorte que l'utilité fédérée n'est pas l'anonymat. Le cas invite à traiter les architectures fédérées comme une réduction de l'exposition plutôt qu'une garantie de confidentialité.
+
 ## La sécurité des enfants et les protections du primaire et du secondaire
+
+Un registre blockchain peut être une interface pédagogique de confiance et de provenance, et pas seulement un dossier. [[abedi-cultivating-literacy-young-learners-blockchain-2026|Abedi et coll. (2026)]] proposent un cadre pour jeunes apprenants avec trois principes : une confiance tangible par des origines de contenu vérifiables, une confidentialité expérientielle où les enfants inspectent le partage de données, et des systèmes explicables recourant à la divulgation progressive. Un pilote d'une semaine auprès de 22 enfants de 10 à 12 ans a montré des gains descriptifs pré-post en évaluation de la confiance, en traçage de provenance et en conscience de la confidentialité. Un registre n'enregistre que ce que les validateurs y inscrivent, et le pilote s'est déroulé dans un atelier contrôlé avec l'appui de chercheurs.
 
 Les contextes du [[k-12|primaire et du secondaire]] exigent des garanties de protection de la vie privée plus fortes parce que les apprenants sont mineurs. Cela étend la vie privée au-delà de la protection des données vers la [[pedagogical-safety|sécurité pédagogique]] : les outils que les enfants utilisent doivent non seulement protéger leurs données mais aussi les protéger du préjudice. La [[child-safety-genai|recherche sur la sécurité des enfants]] montre que les classificateurs de sécurité généralistes échouent souvent à détecter les invites non sûres liées à l'éducation émanant d'enfants, avertissant que les écoles ne peuvent pas présumer que les garanties standard des modèles protègent les utilisateurs plus jeunes — ils ont besoin d'une évaluation spécifique à l'enfance, de tests ancrés dans des incidents et d'une [[human-in-the-loop-ai|supervision humaine]]. Ce cadrage rattache la vie privée à l'[[equity-in-ai-education|équité]] : qui est protégé par la sécurité et les pratiques de confidentialité par défaut reflète dont la sécurité et l'autonomie un système traite comme non négociables.
 

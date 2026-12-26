@@ -1,7 +1,7 @@
 ---
 title: "La manière dont l'usage de l'IA est présenté aux étudiants"
 created: "2026-08-19T08:05:00-04:00"
-updated: "2026-12-17T13:44:20-05:00"
+updated: "2026-12-25T23:03:30-05:00"
 type: concept
 foundations: [ai-literacy]
 pedagogy: [collaborative-learning, motivation]
@@ -16,7 +16,7 @@ assessment: [academic-integrity]
 connected_concepts: [reducing-ai-misuse, ai-literacy, student-experience, technology-acceptance-model, educational-policy-ai, academic-integrity, motivation, self-determination-theory, agency, trust-calibration, student-engagement, misconceptions]
 connected_articles: [genai-support-threaten-learning-k20-expert-consensus-2026, mccorkle-aligned-genai-course-policy-2025, moral-panic-genai-classroom, student-rationalization-ai-writing, student-regulatory-awareness-genai, ai-anxiety-strategic-regulation-writing-2026, chatgpt-inoculation-training-verification-2026, ai-fallibility-warning-help-seeking, shame-guilt-ai-regulation-computing-education, access-not-enough-ai-tutoring-2026, students-engagement-with-generative-ai-in-academic-learning-a-self-determination, ai-availability-student-motivation, youtube-frames-chatgpt-education, ai-ethics-education-public-discourse, ithaka-sr-ai-skills-college-graduates-2026, ssaho-ai-academic-integrity-review-2025, wiss-genai-expectations-tilt-transparent-assignment-2026]
 translation_of: concepts/framing-ai-use-for-students
-source_updated: "2026-12-15T07:57:47-05:00"
+source_updated: "2026-12-22T09:00:00-05:00"
 translation_note: "Cette page est une traduction automatique de la page anglaise, non relue par un locuteur natif."
 contributors: [editor]
 ai_assist:
@@ -71,6 +71,8 @@ Parce que la seule conscience des règles ne modifie pas le comportement, un cad
 ### Dire le pourquoi, pas seulement le quoi
 
 Le levier de cadrage le plus direct est de fournir la *raison* d'une limite, tâche par tâche, rédigée comme si l'on s'adressait aux étudiants (« vous devrez… », « nous… »). L'étude de cas de conception de [[mccorkle-aligned-genai-course-policy-2025|McCorkle (2025)]] documente le mécanisme : après que des conversations tenues pendant les heures de bureau eurent révélé que les étudiants qui avaient lu une interdiction ne croyaient pas qu'elle s'appliquait à eux, elle a reconstruit la politique de sorte que chaque usage autorisé ou non de l'IA générative fût justifié par l'[[assessment|évaluation]] précise qu'il protège — par exemple, l'aide de l'IA générative pour les objectifs d'apprentissage n'est pas autorisée parce que « j'évalue votre capacité à rédiger des objectifs d'apprentissage spécifiques, mesurables et à un niveau approprié » — et a délivré cette justification à la fois dans le plan de cours et sous forme de rappels au moment opportun, à l'intérieur des consignes de travaux. Un cadrage par la justification est un geste d'[[equity-in-ai-education|équité]] autant qu'un geste de persuasion : il présuppose moins de connaissances partagées sur la paternité de l'œuvre, l'originalité et l'attribution, et il transforme la politique en un dialogue plutôt qu'en un verdict ([[academic-integrity|intégrité académique]]).
+
+[[wiss-genai-expectations-tilt-transparent-assignment-2026|Wiss et al. (2026)]] transforment cette justification en instrument propre au devoir : leur cadre TILTai étend la conception transparente des devoirs en rendant explicites les attentes sur l'IA générative pour le but, la tâche, les critères et les aides. Une enquête facultative auprès de 70 étudiants de master a constaté que la transparence augmentait la confiance sur l'usage acceptable tout en laissant intacte l'inquiétude d'être accusé, et que suggérer comment signaler l'usage de l'IA était l'item le moins bien noté, celui sur lequel les étudiants posaient le plus de questions.
 
 Les étudiants traitent le précédent comme la règle. Sur sept entretiens et 331 commentaires libres recueillis dans une université, la règle contraignante était décrite comme celle du département et de l'enseignant individuel, la [[educational-policy-ai|consigne universitaire]] ne servant que de contexte, et les auteurs qualifient de superficielle la maîtrise qu'en ont les participants : beaucoup la survolaient ou la supposaient, et plusieurs confondaient les règles sur l'IA générative avec les règles générales d'intégrité. La question opératoire devenait « est-ce autorisé ici », à laquelle on répondait à partir de ce qu'un correcteur avait déjà accepté, et les étudiants demandaient des cas plutôt que de la prose — « il leur faut juste des exemples pour qu'ils sachent. Bon. Genre, qu'est-ce qui est juste et qu'est-ce qui ne l'est pas ? » Des [[worked-examples|exemples travaillés]] par devoir portent donc le cadrage ([[hands-ai-or-nay-student-benefits-limitations-2026|Hands et al., 2026]]).
 

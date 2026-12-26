@@ -2,7 +2,7 @@
 connected_resources: [master-instructional-design]
 title: Apprentissage en milieu professionnel
 created: "2026-08-09T10:44:35-04:00"
-updated: "2026-12-17T13:44:20-05:00"
+updated: "2026-12-25T23:03:30-05:00"
 type: concept
 foundations: [ai-literacy, educational-development]
 technology: [generative-ai, llm, simulation]
@@ -11,7 +11,7 @@ audience: [instructors, administrators, learners]
 level: [adult learning, higher ed]
 confidence: high
 translation_of: concepts/professional-training
-source_updated: "2026-12-15T17:05:00-05:00"
+source_updated: "2026-12-21T20:21:45-05:00"
 translation_note: "Cette page est une traduction automatique de la page anglaise, non relue par un locuteur natif."
 contributors: [editor]
 ai_assist:
@@ -54,6 +54,10 @@ connected_articles: [muller-role-prompted-gpt-empathetic-communication-2026, ism
 ## Introduction
 
 ## L'IA dans la formation professionnelle
+
+Un cours de certificat en ligne de quatre semaines a relevé la littératie en IA des enseignants avec de faibles effets et fait basculer chaque item d'attitude dans une direction plus positive, mais sans groupe témoin ni suivi. [[lademann-teacher-training-age-impact-literacy-2026|Lademann et coll. (2026)]] ont évalué 436 enseignants en exercice en Allemagne sur la plateforme fobizz à travers trois cohortes, combinant un webinaire de lancement, un module à rythme libre et un projet pratique. La littératie est passée d'une moyenne de 13,15 à 15,13 sur un test de 30 questions, avec des gains dans dix des quatorze domaines de compétence. Les auteurs appellent à des instruments propres à l'éducation alignés sur l'UNESCO ou DigCompEdu et traitent les résultats comme encourageants plutôt que comme une preuve.
+
+La motivation hédonique, et non l'attente de performance, pilote l'engagement des enseignants dans l'apprentissage professionnel facilité par l'IA générative. [[huang-unpacking-teachers-engagement-generative-facilitated-2026|Huang et coll. (2026)]] ont interrogé 225 enseignants du primaire de Chine continentale et ajusté le modèle AIDUA, qui va de l'influence sociale, de la motivation hédonique et de l'anthropomorphisme aux croyances d'attente et à l'émotion jusqu'à l'engagement. La motivation hédonique était la plus forte, l'émotion portait une partie de son effet, et l'anthropomorphisme élevait les croyances d'attente tout en montrant une association directe négative avec l'engagement. L'attente d'effort devenait positive, ce que les auteurs attribuent à un échantillon de premiers adoptants. Le dispositif est transversal et auto-déclaré.
 
 - **Simulation et pratique :** la [[adaptive-virtual-patient-psychotherapy-training|formation par patient virtuel]] et les [[astra-atco-training-simulator|simulateurs de formation ATCO]] créent des environnements de pratique professionnelle propulsés par l'IA. Dans la [[teacher-education|formation des enseignants]], la simulation de jeu de rôle par l'IA l'étend à un enseignement fondé sur la pratique : [[zhuang-zhang-chatgpt-math-teacher-education-2026|Student GPT]] simulait un élève de mathématiques de collège [[misconceptions|porteur d'une idée fausse]] afin que les enseignants en formation initiale puissent s'entraîner à diagnostiquer et à remédier aux erreurs des élèves, en phase avec les « approximations de la pratique » de l'apprentissage [[teacher-role|enseignant]] fondé sur la pratique, comme complément abordable à des plateformes coûteuses comme TeachLivE.
 
@@ -100,6 +104,7 @@ Un programme de six semaines soutenu par l'IA, mené avec 105 enseignants de [[c
 - **Une liste de contrôle pour aborder le travail Agile.** Les carnets de produit de 211 équipes étudiantes ont produit 17 types d'erreurs et une liste de contrôle ; les équipes de master ayant participé à l'atelier sur la liste de contrôle comptaient en moyenne 1.67 catégories d'erreurs contre 2.6 ([[spichkova-genai-agile-requirements-2026|Spichkova (2026)]]).
 
 - **Un cours conçu pour des praticiens du développement et de l'apprentissage, révisé quatre fois.** Un cours électif asynchrone de cinq semaines est passé à dix semaines après que les étudiants ont demandé plus de temps ; le coût des outils, l'éthique avant l'inscription et l'actualité des outils ont motivé les autres changements, tous consignés dans un journal de modifications d'ingénierie de l'apprentissage ([[da-silva-ai-course-learning-development-2025|da Silva (2025)]]).
+- **L'éducommunication et l'IA se rapportent aux compétences professionnelles perçues.** Dans une enquête auprès de 547 étudiants universitaires équatoriens, l'apprentissage médiatisé par l'IA et l'éducommunication étaient associés aux compétences perçues, l'éthique modérant le chemin de l'IA ([[andrade-martinez-educommunication-ai-university-prosumers-2026|Andrade-Martínez et Méndez Reyes, 2026]]).
 
 ## Distinct de l'éducation académique
 

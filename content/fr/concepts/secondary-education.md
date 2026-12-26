@@ -1,14 +1,14 @@
 ---
 title: "Enseignement secondaire"
 created: "2026-11-15T11:52:55-05:00"
-updated: "2026-12-17T13:44:20-05:00"
+updated: "2026-12-25T23:03:30-05:00"
 type: concept
 pedagogy: [help-seeking, student-engagement, self-regulated-learning, metacognition]
 technology: [generative-ai, intelligent-tutoring, llm]
 level: [secondary, middle school, k 12]
 confidence: medium
 translation_of: concepts/secondary-education
-source_updated: "2026-12-16T08:25:18-05:00"
+source_updated: "2026-12-20T06:04:47-05:00"
 translation_note: "Cette page est une traduction automatique de la page anglaise, non relue par un locuteur natif."
 contributors: [editor]
 ai_assist:
@@ -86,6 +86,8 @@ Les mêmes élèves adoptent le plus vite. En Suisse, 84 % des 14–19 ans décl
 ## Le décalage entre adoption et données probantes, et la refonte de l'évaluation
 
 L'usage à ce niveau est quasi universel ; les données probantes en sont surtout une description. [[perez-montesdeoca-genai-secondary-systematic-review-2026|Pérez-Montesdeoca et al. (2026)]] ont synthétisé 33 études : 26 décrivaient comment la technologie était utilisée contre 7 qui examinaient un changement chez les élèves, et seulement 21 recueillaient des données de classe originales. Presque toutes étaient initiées par des enseignants et menées isolément, ce que le chiffre de 84 % d'adoption masque : des enseignants individuels qui expérimentent, non des départements qui reconçoivent.
+
+L'usage déclaré pour les travaux scolaires allait de 44,2 % à 92,0 % sur quatre cohortes annuelles de 2 722 lycéens norvégiens, tandis que la croyance en la valeur de l'IA générative pour l'écriture restait sous le point médian et que l'ouverture à celle-ci pour l'écriture baissait dans les cohortes ultérieures ([[bueie-high-school-students-genai-writing-beliefs-2026|Bueie et coll., 2026]]). Seuls 55,3 % de la dernière cohorte se sentaient bien informés du fonctionnement de l'IA générative, et des échantillons nouveaux chaque année font de cette tendance un déplacement de population plutôt qu'un changement chez un étudiant.
 
 Ce que la revue établit est conditionnel. La rétroaction était l'application la plus solide, une rétroaction lexicale ciblée doublant presque les scores dans une étude incluse, tandis que la délégation complète rétrécissait l'apprentissage et que comparer ou rejeter la production l'approfondissait. L'exactitude suivait la difficulté de la tâche plutôt que la matière : BingChat et Bard atteignaient 92.11 % sur des questions de biologie de base, tous les outils tombaient sous 20 % sur les items d'ordre supérieur, et la notation automatisée atteignait 50.8 % d'accord avec des évaluateurs humains. Les enquêtes pointent la profondeur plutôt que le dosage, puisque [[wu-genai-secondary-innovation-digital-literacy-2026|Wu et Zhang (2025)]] ont trouvé que la profondeur d'usage suivait la capacité d'innovation auto-évaluée alors que la fréquence non, dans un plan transversal où les chemins ne font que reformuler les corrélations.
 

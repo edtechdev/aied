@@ -1,7 +1,7 @@
 ---
 title: "Enseignement de la psychologie"
 created: "2026-11-23T14:30:00-05:00"
-updated: "2026-12-17T13:44:20-05:00"
+updated: "2026-12-25T23:03:30-05:00"
 type: concept
 foundations: [ai-literacy, critical-thinking]
 pedagogy: [student-ai-interaction]
@@ -29,7 +29,7 @@ connected_concepts: [social-sciences-education, humanities-education, ai-literac
 connected_articles: [richmond-nicholls-genai-psych-feedback-ai-literacies, baudin-ai-generated-mcq-psychology-exams-2025, ai-tutor-statistical-programming-adoption-2026, akkurt-counselor-trainees-chatgpt-simulated-client-2025, armagan-bogatekin-ai-attitudes-psychology-trainees-2026, mental-health-literacy-students-llms-2026, reed-ai-literacy-ethical-judgment-scenarios-2026, critical-genai-use-predictors, hu-psychological-predictors-continued-chatgpt-use-2026, hawkins-feedback-literacy-ai-essay-writing, burke-ai-proliferation-college-students-replication-2026, integrating-generative-ai-in-psychology-courses, bernal-suarez-virtual-patient-suicide-risk-assessment-2026, toffolo-critical-ai-engagement-sotl-2026, li-resistance-feedback-counselor-training-2026, graham-virtual-client-simulation-psychology-2026]
 translation_of: concepts/psychology-education
 translation_note: "Cette page est une traduction automatique de la page anglaise, non relue par un locuteur natif."
-source_updated: "2026-12-15T17:05:00-05:00"
+source_updated: "2026-12-25T08:25:55-05:00"
 ---
 
 *Cette page est une traduction automatique de la page anglaise, non relue par un locuteur natif.*
@@ -77,6 +77,8 @@ La psychologie clinique est le lieu où l'IA intervient comme une question profe
 [[armagan-bogatekin-ai-attitudes-psychology-trainees-2026|Armagan-Bogatekin]] a modélisé 286 étudiants en psychologie et stagiaires en psychothérapie sur six domaines et trouvé trois à quatre classes latentes dans chacun. Il n'y a pas de stagiaire moyen : scepticisme, anxiété d'apprentissage, anxiété d'emploi et préoccupation du risque forment des profils distincts, et les profils diffèrent selon que l'outil sert d'aide à la rétroaction ou de recommandateur de traitement.
 
 Une seconde étude de client simulé passe de l'anxiété à l'évaluation. [[bernal-suarez-virtual-patient-suicide-risk-assessment-2026|Bernal-Suárez et González-Martín (2026)]] ont fait interroger un patient [[llm|LLM]] par 21 étudiants de dernière année et noter le dépistage de Columbia : la confiance a augmenté, mais 38,1 % ont classé le patient sous la catégorie à haut risque, et le codage des transcriptions répartissait les erreurs entre des questions jamais posées et des révélations ensuite rétractées.
+
+Pour l'évaluation de premier cycle plutôt que pour la formation clinique, [[graham-virtual-client-simulation-psychology-2026|Graham et coll. (2026)]] ont intégré un client virtuel animé numériquement et doté d'une voix d'IA dans un examen sommatif à choix multiples auprès de 62 étudiants en psychologie. L'utilisabilité était élevée et les évaluations majoritairement positives, mais l'efficacité pédagogique perçue n'était pas associée à la performance académique ni à l'engagement envers la matière ; les auteurs lisent le modèle comme faisable pour l'évaluation plutôt que comme une preuve d'un meilleur apprentissage.
 
 **La rétroaction des superviseurs peut être passée à l'échelle avec un modèle ouvert affiné.** Li, Xie et Lan (2026) ont entraîné un superviseur de rétroaction sensible à la résistance sur des réponses de conseillers annotées par des experts et l'ont testé dans un essai randomisé à trois groupes auprès de conseillers en exercice ; une rétroaction structurée complète a amélioré les quatre dimensions de pratique évaluées par le superviseur, tandis qu'un score seul ne l'a pas fait ([[li-resistance-feedback-counselor-training-2026|Li et coll. (2026)]]). L'essai porte sur la formation professionnelle continue plutôt que sur un cours initial, et ses résultats sont des notations par les superviseurs de réponses écrites plutôt que des résultats clients.
 

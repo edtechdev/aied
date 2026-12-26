@@ -1,13 +1,13 @@
 ---
 title: "Apprentissage adaptatif"
 created: "2026-08-09T10:44:35-04:00"
-updated: "2026-12-17T13:44:20-05:00"
+updated: "2026-12-25T23:03:30-05:00"
 type: concept
 pedagogy: [scaffolding]
 technology: [cognitive-diagnosis, intelligent-tutoring, knowledge-tracing, learning-analytics, llm, personalized-learning, student-modeling]
 confidence: high
 translation_of: concepts/adaptive-learning
-source_updated: "2026-12-15T17:05:00-05:00"
+source_updated: "2026-12-21T14:20:59-05:00"
 translation_note: "Cette page est une traduction automatique de la page anglaise, non relue par un locuteur natif."
 contributors: [editor]
 ai_assist:
@@ -61,6 +61,8 @@ connected_articles: [adapt-adaptive-lesson-plan-transformer, adaptive-ai-scaffol
 
 ## Données probantes sur l'efficacité
 
+Une plateforme intégrée à l'IA peut déplacer les distributions de réussite tout en laissant la notation sous le contrôle de l'enseignant. [[yermaganbetova-evaluating-impact-integrated-learning-platform-2026|Yermaganbetova et al. (2026)]] ont comparé 120 étudiants de premier cycle d'un cours de compétences numériques orienté pratique dans une université kazakhe sur un module, avec un groupe expérimental utilisant des questions générées par IA, des indices, une évaluation automatisée fondée sur une grille et des recommandations adaptatives. Les distributions par niveau de connaissance se sont déplacées vers le haut dans le groupe expérimental, et les étudiants jugeaient positivement l'utilisabilité et le soutien à l'autorégulation. Le test comparait la distribution d'un groupe dans le temps plutôt que les deux groupes directement, et les bras différaient par le temps de pratique. Le gain est donc provisoire.
+
 Les données probantes sont contrastées : les systèmes adaptatifs améliorent les résultats lorsque l'adaptation est fondée sur des [[student-modeling|modèles de l'apprenant]] fiables, mais une adaptation mal calibrée peut nuire à l'apprentissage. La [[personalized-learning|recherche sur la personnalisation]] distingue l'adaptation efficace de la personnalisation superficielle. Des [[khalifeh-redefining-personalized-learning-ai-2026|revues systématiques]] constatent que les apprentissages « adaptatif », « personnalisé », « individualisé » et « sur mesure » sont employés de façon incohérente — de sorte que les tailles d'effet dépendent fortement de la manière dont l'adaptation est opérationnalisée, et le champ appelle à un cadre unifié.
 
 Les revues de l'adaptativité consciente de l'état se lisent de la même manière. Sur 17 systèmes directs associant IA générative et jumeau numérique en [[engineering-education|formation d'ingénieurs]], 11 atteignaient un couplage conscient de l'état, mais les résultats de faisabilité et de perception dépassaient de loin les preuves sur la réussite, la rétention ou le [[transfer-of-learning|transfert]] ([[xu-simulation-adaptive-tutoring-digital-twins-2026|Xu et coll. (2026)]]).
@@ -69,9 +71,12 @@ Une revue PRISMA 2020, qui a passé au crible 959 enregistrements pour retenir 2
 
 **C'est l'ancrage pédagogique, et non la capacité technique, qui pilote l'adaptation.** Une revue de 15 ans portant sur 127 études de tutorat intelligent constate que la plupart des systèmes sont construits autour de ce que la technologie peut faire plutôt qu'autour d'un principe pédagogique énoncé, et situe le gain moyen des STI à environ 20%, contre jusqu'à 98% pour le tutorat humain ([[zerkouk-comprehensive-review-its-2025|Zerkouk et al. (2025)]]).
 
+Une proposition de conception peut placer une théorie de l'apprentissage derrière chaque fonction adaptative. [[banat-proposed-vision-developing-adaptive-learning-2026|Banat (2026)]] associe le constructivisme à des problèmes simulés et à des indices étayés, l'apprentissage autorégulé à des outils de fixation d'objectifs et de suivi, et le connectivisme à une curation en réseau de ressources. Des enseignants experts de trois universités publiques jordaniennes ont jugé l'environnement adaptatif résultant très approprié, sans différence selon l'expérience d'enseignement ou la formation ; les données couvrent la pertinence perçue, non les résultats d'apprentissage d'un système mis en œuvre.
+
 C'est l'adoption, et non le mécanisme d'adaptation, qui constituait la contrainte déterminante dans un essai contrôlé randomisé mené sur deux ans dans un district : la réduction de l'inscription à une seule étape a fait passer l'adoption dès la première session d'environ 45% à 83%, sur la seule base de changements de conception, et les gains en intention de traiter ont crû à mesure que l'adoption augmentait ([[virtual-tutoring-computer-assisted-learning-takeup-2026|Oreopoulos et al. (2026)]]).
 
 - **Vérifier le contrefactuel avant de créditer l'adaptativité.** Dans un [[rct|ECR]] enregistré portant sur 8,647 étudiants de 105 écoles primaires rurales de Chine, un programme d'enseignement assisté par ordinateur (CAL) adaptatif piloté par l'IA a été apparié à une version non adaptative sur le contenu, le matériel, l'horaire, la ludification et la rétroaction. L'adaptativité seule a produit -0.037 ET par rapport au CAL ordinaire, l'intervalle excluant un effet positif significatif ([[ma-ai-cal-rct-rural-china-2026|Ma et al., 2026]]).
+- La conception adaptative peut mieux soutenir le raisonnement que les seuls éléments de jeu. [[andrini-why-adaptive-learning-outperforms-game-2026|Andrini et al. (2026)]] ont enquêté auprès de 110 futurs enseignants de mathématiques du Java oriental et noté le raisonnement avec six tâches ouvertes. L'apprentissage adaptatif était positivement associé au raisonnement dans un modèle PLS-SEM, tandis que la ludification ne l'était pas ; le devis auto-déclaré et une seule université privée limitent les affirmations causales, mais le contraste soutient l'idée d'ajuster l'adaptativité à la demande cognitive plutôt que d'ajouter des couches de récompense.
 
 Une revue conforme à PRISMA de 44 études constate que la littérature sur l'engagement est biaisée vers l'[[student-engagement|engagement comportemental]] et la plus mince sur l'engagement agentique, et rend compte d'un effet de nouveauté — l'engagement déclinant dans le temps dans les [[longitudinal-research|études longitudinales]] portant sur ALEKS et W-Pal, une fois passée la nouveauté de l'outil ([[simon-student-engagement-adaptive-learning-2026|Simon, Zeng & Fryer (2026)]]).
 

@@ -1,7 +1,7 @@
 ---
 title: Évaluation par les pairs
 created: "2026-08-13T17:54:24-04:00"
-updated: "2026-12-25T23:03:42-05:00"
+updated: "2026-12-25T23:03:30-05:00"
 type: concept
 connected_faqs: [writing-instruction-ai-best-practices, group-work-ai, disagree-with-ai-feedback]
 pedagogy: [collaborative-learning, metacognition, self-regulated-learning]
@@ -10,7 +10,7 @@ confidence: high
 discipline: [writing education]
 audience: [learners, instructors]
 translation_of: concepts/peer-assessment
-source_updated: "2026-12-16T03:20:22-05:00"
+source_updated: "2026-12-22T07:40:10-05:00"
 translation_note: "Cette page est une traduction automatique de la page anglaise, non relue par un locuteur natif."
 contributors: [editor]
 ai_assist:
@@ -105,6 +105,12 @@ L'[[group-work|évaluation de groupe]] change le problème, car les étudiants d
 L'évaluation par les pairs dépend aussi de ce que les étudiants peuvent voir les uns des autres et de ce qu'ils admettent. [[hao-peer-exposure-bridging-social-capital-ai-summaries-2026|Hao et Cukurova (2026)]] ont testé une conception pédagogique [[learning-design|de résumé généré par l'IA]] sur trois itérations auprès de 128 étudiants pendant huit semaines. Les étudiants des itérations soutenues par l'IA ont montré une centralité de degré sortant standardisée significativement plus élevée que la ligne de base (β = 0,547 et β = 0,438, tous deux p < 0,001) : ils ont consulté ou interagi avec davantage de pairs. Les entretiens ont décrit les résumés comme une carte de navigation qui réduisait l'effort de recherche de contributions enfouies dans des fils mal nommés, et les étudiants se sont attachés aux contributeurs actifs choisis pour des opinions contrastées plutôt qu'à leurs amis. La conception n'a pas empêché le déclin de l'activité de consultation sous une charge croissante, si bien que les affordances technologiques seules ne soutiennent pas l'engagement.
 
 Les normes entre pairs façonnent également l'honnêteté, ce qui importe partout où les pairs évaluent un travail influencé par l'IA. [[qu-wang-disclose-or-not-genai-2026|Qu et Wang (2026)]] ont interrogé 409 étudiants de premier cycle singapouriens sur les raisons pour lesquelles les étudiants dissimulent leur usage de l'IA générative malgré les obligations de divulgation, et ont constaté que les variables relationnelles dominaient : la divulgation perçue des pairs et l'aisance avec les enseignants étaient les prédicteurs les plus forts de la divulgation, tandis que le désengagement moral était plus faible. La non-divulgation était une adaptation stratégique aux normes perçues des pairs et à une faible [[trust|confiance interprétative]], et non une négligence morale. Les normes entre pairs peuvent donc soutenir l'honnêteté, comme lorsque des étudiants en évaluation de groupe restreignaient l'usage de l'IA par obligation envers leurs coéquipiers, ou la supprimer, comme lorsque l'adoption collective abaissait le risque perçu du détournement. La transparence, soutiennent les auteurs, dépend moins de la conformité que de la confiance et de climats normatifs positifs — une condition relationnelle que les conceptions d'évaluation par les pairs créent ou détruisent.
+
+## Donner au relecteur un second tour
+
+Pour une [[dialogic-feedback|rétroaction dialogique]], laissez l'auteur poser une question sur un commentaire. Un relecteur novice peut répondre en s'appuyant sur une expérience de lecture. « J'attendais un prix après le mot “abordable”, mais la phrase suivante m'a donné un lieu. » L'auteur peut alors ajouter un prix ou expliquer pourquoi la distance de déplacement détermine le coût.
+
+Demandez au relecteur si la nouvelle phrase répond à cette préoccupation. L'échange donne au relecteur des éléments sur son propre conseil et donne à l'auteur la place de [[disagree-with-ai-feedback|contester une correction proposée]], quelle qu'en soit la source.
 
 ## Implications de conception et questions ouvertes
 

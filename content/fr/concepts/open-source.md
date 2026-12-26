@@ -1,7 +1,7 @@
 ---
 title: "Open source"
 created: "2026-07-28T10:44:35-04:00"
-updated: "2026-12-17T13:44:20-05:00"
+updated: "2026-12-25T23:03:30-05:00"
 type: concept
 connected_faqs: [making-ai-better-at-supporting-learning]
 foundations: [agentic-ai, ai-education, curriculum-design]
@@ -14,7 +14,7 @@ confidence: medium
 connected_resources: [claw-ed, education-agent-skills, lesson-md, liascript, onmicro-ai, vibes-diy, mindrouter, amplify-genai, omniedu]
 methods: [benchmark]
 translation_of: concepts/open-source
-source_updated: "2026-12-15T20:30:00-05:00"
+source_updated: "2026-12-21T13:56:52-05:00"
 translation_note: "Cette page est une traduction automatique de la page anglaise, non relue par un locuteur natif."
 contributors: [editor]
 ai_assist:
@@ -56,6 +56,8 @@ connected_articles: [shen-sustainable-ai-knowledge-base-cs-education-2026, singh
 Lâchement, « ouvert » en IA éducative signifie que quatre sortes d'artefacts sont disponibles pour l'inspection, la réutilisation et la modification : les **poids de modèles**, le **code source**, les **données et instruments d'évaluation**, et le **contenu éducatif**. La littérature se regroupe de manière inégale sur ces couches, et le tableau qui en résulte est plus utile que le slogan : l'ouverture achète des choses précises — contrôle local, auditabilité, réplicabilité et clarté juridique — et elle coûte des choses précises — infrastructure, expertise, maintenance, et une charge d'assurance qualité qui se déplace du fournisseur vers l'institution.
 
 ## Modèles ouverts et poids ouverts
+
+Les modèles ouverts ne sont une infrastructure éducative ouverte que s'ils peuvent tourner sur le matériel dont disposent les contextes à faibles ressources. [[garcia-lopez-optimize-open-exploratory-experimental-computational-2026|García-López et coll. (2026)]] ont associé un élagage non structuré à la génération augmentée par récupération sur cinq modèles ouverts, en testant sur un serveur d'université publique, un ordinateur portable de centre communautaire et un ordinateur de classe rurale. L'élagage raccourcissait les réponses et réduisait l'usage mémoire, la récupération élevait la précision évaluée, et le débit augmentait fortement ; Flan-T5 équilibrait pertinence et efficience tandis que GPT-NeoX menait sur le débit. Tous les environnements étaient simulés et aucun éducateur ni étudiant n'a participé, la qualité étant notée sur une grille.
 
 Les poids ouverts importent le plus là où les données des étudiants ne peuvent pas quitter le campus. [[lata-ferpa-compliant-local-llm-autograder|LaTA]] est un correcteur [[automated-assessment|automatique]] local-[[llm|LLM]] conforme à la FERPA, prêt à l'emploi, pour des travaux de [[stem-education|STIM]] de deuxième cycle universitaire, construit sur des [[rubrics|barèmes]] et des solutions de référence rédigés par les enseignants, à coût marginal nul par remise. [[programming-its|SCRIPT]], un système de [[intelligent-tutoring|tutorat]] en Python de l'université de Bielefeld, évite délibérément les **API commerciales de grands modèles de langue** et auto-héberge un modèle Llama-70B à poids ouverts pour satisfaire au RGPD et à la loi européenne sur l'IA (qui classe certains usages de l'IA en éducation comme à haut risque), en séparant les journaux d'adresses IP du système de tutorat, en utilisant des noms d'utilisateur pseudonymes, et en enregistrant les frappes au clavier uniquement avec un consentement explicite — un choix que les auteurs créditent aussi d'un impact environnemental plus faible et d'une meilleure reproductibilité.
 

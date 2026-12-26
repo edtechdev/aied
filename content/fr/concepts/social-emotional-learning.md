@@ -1,7 +1,7 @@
 ---
 title: "L'apprentissage socioémotionnel"
 created: "2026-08-13T18:30:57-04:00"
-updated: "2026-12-17T13:44:20-05:00"
+updated: "2026-12-25T23:03:30-05:00"
 type: concept
 foundations: [ai-literacy, teacher-ai-competency]
 pedagogy: [self-regulated-learning, well-being]
@@ -28,7 +28,7 @@ ai_assist:
     agent: hermes-agent
 translation_of: concepts/social-emotional-learning
 translation_note: "Cette page est une traduction automatique de la page anglaise, non relue par un locuteur natif."
-source_updated: "2026-12-15T20:30:00-05:00"
+source_updated: "2026-12-21T14:29:12-05:00"
 contributors: [editor]
 ---
 
@@ -59,6 +59,9 @@ L'apprentissage socioémotionnel est étroitement lié à l'intelligence émotio
 - **Déficit de politiques sur l'intersection IA × SEL :** une [[meta-analysis-systematic-review|revue systématique]] de 65 articles sur l'intersection IA–SEL ([[policy-deficit-ai-sel-2026|Tran, Liu & Nguyen 2026]]) met en évidence un « déficit de politiques » substantiel : près des trois quarts des études n'énoncent aucune implication politique, et les rares qui le font manquent souvent de recommandations propres à chaque acteur. La revue relie l'engagement politique au lieu de publication et met en garde contre le piège « techno-solutionniste » dans lequel le potentiel technique est mis en avant tandis que les conditions institutionnelles d'une mise en œuvre responsable restent sous-spécifiées. Elle propose un cadre en « questions WH » (Who, What, Why, When/Where, How) pour passer de « l'implication comme réflexion après coup » à « l'implication comme méthodologie », reliant l'innovation [[ai-education|IA pour le SEL]] à la [[educational-policy-ai|politique éducative]] et à la [[governance|gouvernance]].
 
 - **Une revue de cartographie de 43 études sur l'IA générative et le SEL.** [[liu-genai-sel-mapping-review-2026|Liu et coll. (2026)]] ont codé 43 études dans six domaines du SEL et ont trouvé des compétences cognitives dans 24, l'identité dans 15, le social dans 14 et l'émotion dans 7, tandis que les valeurs (4) et les perspectives (3) étaient marginales. Dix-neuf affordances se regroupaient en sept genres ; 38 des 43 études n'atteignaient que le palier de transparence le plus faible. Cet inventaire montre où les preuves sur le SEL sont épaisses et où le reporting éthique est mince.
+
+- **Une simulation conditionnée par des rôles et fermée peut rendre les dilemmes SEL répétables en formation des enseignants.** [[kasperski-multilingual-gen-simulations-social-emotional-2026|Kasperski et coll. (2026)]] ont fait utiliser à 86 enseignants en poste et en formation initiale d'Israël, d'Espagne et de Pologne une simulation multilingue d'IA générative dans laquelle l'éducateur co-conçoit le personnage et le modèle en cours retient ses conseils jusqu'à la fin du dialogue. Les participants rapportaient une activation émotionnelle, des réponses ralenties et des répliques reconstruites qui suscitaient une réflexion sur leurs réactions professionnelles habituelles, bien que l'étude soit petite, rétrospective et confondue par le statut professionnel et une exposition inégale entre les sites.
+- **Une revue de cartographie de 70 études constate que le SEL et l'IA sont rarement intégrés dans la formation des enseignants.** [[pabon-mendez-rethinking-teacher-education-context-powered-2026|Pabón Méndez et coll. (2026)]] ont passé en revue des études indexées dans Scopus de 2015 à 2024 à l'intersection de l'apprentissage socio-émotionnel, de l'intelligence artificielle et de la formation des enseignants. La formation SEL était associée au bien-être des enseignants, à la gestion de classe et aux résultats des élèves, tandis que l'IA soutenait l'apprentissage personnalisé, l'analytique de l'apprentissage et la répétition par simulation ; peu d'études examinaient ensemble le SEL, l'IA et la formation des enseignants, et la plupart étaient exploratoires ou descriptives, avec une faible attention à la compétence en IA des enseignants et à la vie privée.
 
 ## Sous-thèmes potentiels du SEL dans la recherche à l'ère de l'IA
 
@@ -98,6 +101,8 @@ Le SEL recoupe la dimension exigeante de l'apprentissage. [[framing-5-percent-pr
 - **Préparez la compétence socioémotionnelle des enseignants.** Les enseignants ont besoin à la fois d'une habileté technologique et d'une intelligence émotionnelle ([[teacher-ai-competency|compétence des enseignants en IA]]) ; le [[educational-development|développement professionnel]] des enseignants devrait bâtir la capacité à soutenir le SEL des élèves dans des contextes médiés par l'IA.
 
 ## Connexions avec les gains d'apprentissage et d'autres mesures
+
+L'affect dans les classes avec IA peut exiger des mesures qui incluent l'interaction des élèves avec les systèmes de tutorat. [[zhang-measuring-affective-development-integrated-classrooms-2026|Zhang et coll. (2026)]] ont élaboré l'échelle JS-SADS de 20 items auprès de 2 083 élèves du premier cycle du secondaire de la province du Guangdong, couvrant l'expérience affective, la régulation, l'interaction et l'interaction homme-technologie. Deux tours de validation ont soutenu une structure à quatre facteurs avec un ajustement et une fiabilité acceptables. Toutes les données étaient auto-déclarées dans une seule province et à un seul moment, de sorte que l'instrument décrit l'affect perçu plutôt qu'un changement développemental.
 
 - **L'auto-efficacité module les gains.** [[cen-self-efficacy-favorability-2026|Cen et al.]] ont constaté que les élèves dont l'auto-efficacité initiale était plus faible obtenaient les gains d'apprentissage les *plus importants*, et que la préférence pour le tuteur prédisait les gains dans la pratique fondée sur le tuteuriat — ce qui montre que les profils motivationnels déterminent qui bénéficie de quel format.
 - **Le bien-être et l'engagement comme résultats intermédiaires.** Les résultats liés au SEL (motivation, [[well-being|bien-être]], sentiment d'appartenance, engagement, auto-efficacité) fonctionnent souvent comme des médiateurs de la réussite en aval, et la recherche sur l'IA les mesure de plus en plus en parallèle — et parfois à la place — des scores bruts aux tests.

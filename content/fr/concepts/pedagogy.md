@@ -1,7 +1,7 @@
 ---
 title: "Pédagogies et stratégies d'enseignement"
 created: "2026-08-19T17:45:00-04:00"
-updated: "2026-12-25T23:03:42-05:00"
+updated: "2026-12-25T23:03:30-05:00"
 connected_faqs: [designing-ai-into-learning]
 type: concept
 foundations: [ai-education, learning-design]
@@ -33,7 +33,7 @@ ai_assist:
     agent: hermes-agent
 translation_of: concepts/pedagogy
 translation_note: "Cette page est une traduction automatique de la page anglaise, non relue par un locuteur natif."
-source_updated: "2026-12-15T07:57:47-05:00"
+source_updated: "2026-12-21T01:39:46-05:00"
 ---
 
 *Cette page est une traduction automatique de la page anglaise, non relue par un locuteur natif.*
@@ -52,6 +52,8 @@ source_updated: "2026-12-15T07:57:47-05:00"
 ## Introduction
 
 La pédagogie et la stratégie d'enseignement portent sur la *manière* dont les éducateurs enseignent — les activités, structures et méthodes qui organisent l'apprentissage — tandis que les [[learning-theories|théories de l'apprentissage]] expliquent les mécanismes sous-jacents de *la façon dont l'apprentissage se produit*. Les deux sont complémentaires : une pédagogie opérationnalise une ou plusieurs théories, et la pédagogie est le pont entre la théorie et la pratique de classe. Tout outil d'IA embarque des présupposés pédagogiques sur l'interaction pédagogique visée, que le concepteur les énonce ou non.
+
+Prenons une enseignante qui s'arrête avant d'accepter un résumé de texte produit par l'IA. Elle explique pourquoi elle vérifie comment les élèves ont été répartis en groupes. Dans l'[[cognitive-apprenticeship|apprentissage cognitif par modelage]], les apprenants essaient ensuite cette décision avec un accompagnement et finissent par décider eux-mêmes ce qu'il faut vérifier.
 
 ## Le paysage des pédagogies
 

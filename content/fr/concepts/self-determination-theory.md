@@ -1,7 +1,7 @@
 ---
 title: "La théorie de l'autodétermination"
 created: "2026-08-10T17:38:45-04:00"
-updated: "2026-12-17T13:44:20-05:00"
+updated: "2026-12-25T23:03:30-05:00"
 type: concept
 foundations: [ai-education, teacher-ai-competency]
 pedagogy: [motivation, self-determination-theory]
@@ -9,7 +9,7 @@ technology: [affective-computing]
 audience: [learners]
 confidence: high
 translation_of: concepts/self-determination-theory
-source_updated: "2026-12-16T13:41:20-05:00"
+source_updated: "2026-12-21T16:42:32-05:00"
 translation_note: "Cette page est une traduction automatique de la page anglaise, non relue par un locuteur natif."
 contributors: [editor]
 ai_assist:
@@ -63,6 +63,8 @@ Le **développement professionnel des enseignants fondé sur la SDT** applique l
 Un résultat de classe contrasté montre que ces besoins n'évoluent pas ensemble : parmi 2,464 élèves des premières années du secondaire, un apprentissage par compétences soutenu par ChatGPT a accru le soutien à l'autonomie et la satisfaction du besoin de compétence, tout en produisant une plus grande part de profils motivationnels de faible qualité, et la satisfaction du besoin d'appartenance était plus faible que dans un apprentissage par compétences sans IA ([[student-motivation-need-satisfaction-genai-sdt-2026|Schweder, Hagenauer & Raufelder (2026)]]).
 - **La disponibilité n'est pas l'usage.** Avec 406 élèves de la 5e à la 8e année écrivant deux fois, une fois sans outils numériques et une fois avec l'IA générative en option, la satisfaction du besoin d'autonomie a baissé (Δ = −0,28) tandis que la régulation moyenne est restée stable et que le degré d'usage de l'IA ne prédisait l'appartenance à aucun profil ([[schweder-motivational-organization-ai-writing-sdt-2026|Schweder et Grahl (2026)]]).
 
+Les préoccupations de confidentialité peuvent l'emporter sur les doutes pédagogiques dans l'adoption. [[hoang-empowering-student-learning-generative-self-2026|Hoang et al. (2026)]] ont enquêté auprès de 375 étudiants universitaires au Vietnam et constaté que la fiabilité perçue des productions et l'apprentissage personnalisé prédisaient l'intention d'adopter l'IA générative, tandis que la sécurité des données et les inconvénients pédagogiques la réduisaient. L'inquiétude sur la sécurité des données et la vie privée pesait environ deux fois plus que les inconvénients pédagogiques, et la compétence numérique renforçait seulement le chemin fiabilité–intention.
+
 Une étude par entretiens menée sur un seul site auprès de quinze personnes dans une [[higher-ed|université]] britannique — huit membres du personnel et sept étudiants — met en jeu une condition que ces études tiennent constante : le fait qu'une [[assessment|évaluation]] porte ou non sur la tâche elle-même. Les participants ont décrit les mêmes outils comme soutenant les besoins pendant l'idéation à faible enjeu, le code d'usage le plus fréquent avec 11 mentions, et comme frustrant les besoins dès que des notes entraient en jeu, où éviter un [[ai-detection|signalement de détection]] remplaçait l'engagement avec la matière comme motif. Les auteurs lisent la compétence comme satisfaite et entravée dans le même acte — satisfaite à l'achèvement, ce qui permet de sauter l'internalisation que la compétence exige — et la nomment le paradoxe de l'érosion par l'efficacité. Cette lecture est interprétative, non mesurée ([[blommerde-efficiency-erosion-academic-identity-flourishing-2026|Blommerde et coll., 2026]]).
 
 L'autonomie, et non la facilité, portait ici le gain motivationnel. Un [[rct|essai randomisé]] à trois bras a constaté qu'un tuteur qui retient ses indices, laissant les apprenants construire leur propre solution, était le seul bras à augmenter la motivation intrinsèque (2,82 contre 2,42), tandis que ChatGPT sans restriction, qui fournit la réponse, ne le faisait pas (2,64, p = ,076) ([[bassner-performance-learning-dissociation-ai-programming-2026|Bassner et coll. (2026)]]).
@@ -90,6 +92,8 @@ Un cadre de co-agence borne la portée de la SDT dans l'éducation médiée par 
 **Le soutien à l'autonomie comme cadre de l'usage de l'IA générative par les enfants.** [[family-school-autonomy-support-genai-2026|Fan, Li et Zhang (2026)]] déplacent la question de l'usage responsable de la restriction vers le soutien des besoins, soutenant que la distinction qui compte est de savoir si les adultes entourant un enfant soutiennent son autonomie plutôt qu'ils ne la contrôlent, et distinguant au sein des termes de la SDT le [[cognitive-offloading|délégation cognitive]] dépendante du délégation autonome. La délégation dépendante transfère l'[[agency|agentivité]] et abaisse la motivation intrinsèque, tandis que la délégation autonome [[scaffolding|étaye]] pendant que l'apprenant conserve le contrôle épistémique. Deux caractéristiques de cette revue sont directement pertinentes pour l'application de la SDT : elle insiste sur le fait que le soutien à l'autonomie n'est pas de la permissivité, et elle traite la coordination famille-école que les recommandations actuelles présupposent comme une hypothèse non testée, en formalisant des versions additives, synergiques et compensatoires que seul un essai factoriel contrastant les recommandations réservées à la famille, réservées à l'école, coordonnées et la pratique habituelle pourrait discriminer.
 
 ## Connexions
+
+L'utilité perçue, et non la facilité d'usage, a piloté l'adoption de ChatGPT dans un petit échantillon brunéien. [[susanto-usefulness-motivation-tam-sdt-adoption-2026|Susanto et al. (2026)]] ont enquêté auprès de 104 étudiants du supérieur et estimé un modèle combinant le TAM et la théorie de l'autodétermination. L'utilité perçue était le prédicteur le plus fort de l'usage ; la facilité d'usage était plus faible et non significative au sens conventionnel. L'usage prédisait une motivation d'apprentissage plus élevée, mais l'usage n'était pas significativement associé à un usage problématique d'internet. L'échantillonnage de convenance, n=104, l'auto-déclaration transversale et deux items abandonnés limitent le modèle.
 
 La SDT se relie directement à la [[motivation|la motivation]] comme construct parent, à l'[[affective-computing|informatique affective]] et au [[affective-tutoring|tutorat affectif]] pour la conception d'une IA sensible aux émotions, et à la [[student-experience|expérience étudiante]] pour la manière dont les apprenants vivent les environnements médiés par l'IA. L'accent mis par la théorie sur l'autonomie la relie à l'[[self-regulated-learning|apprentissage autorégulé]], tandis que sa dimension de compétence la relie à [[cen-self-efficacy-favorability-2026|Cen et al. (2026)]] et à la [[teacher-ai-competency|compétence des enseignants en IA]]. La SDT est particulièrement pertinente pour la [[professional-training|formation professionnelle]] et le [[educational-development|développement éducatif]], parce qu'une conception soutenant les besoins est un principe transférable pour préparer les enseignants à utiliser l'IA.
 

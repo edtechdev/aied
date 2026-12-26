@@ -1,7 +1,7 @@
 ---
 title: "Enseignement de la chimie"
 created: "2026-08-19T12:55:00-04:00"
-updated: "2026-12-17T13:44:20-05:00"
+updated: "2026-12-25T23:03:30-05:00"
 type: concept
 connected_resources: [teacher-dev]
 foundations: [ai-literacy, philosophy-of-ai-in-education]
@@ -11,7 +11,7 @@ discipline: [chemistry education, stem education, teacher education]
 level: [higher ed, k 12]
 confidence: high
 translation_of: concepts/chemistry-education
-source_updated: "2026-12-15T07:57:47-05:00"
+source_updated: "2026-12-21T10:08:08-05:00"
 translation_note: "Cette page est une traduction automatique de la page anglaise, non relue par un locuteur natif."
 contributors: [editor]
 ai_assist:
@@ -52,6 +52,8 @@ L'enseignement de la chimie est devenu un domaine fertile pour la recherche sur 
 **L'IA au service du laboratoire et de la conception d'expériences** constitue une force distinctive de la recherche sur l'enseignement de la chimie. **[[ai-supported-experimental-design-chemistry-2026|Yim et Lui]]** ont intégré des [[conversational-ai|agents conversationnels]] d'IA à un laboratoire de chimie analytique avancé du [[undergraduate-education|premier cycle]] : les étudiants ont utilisé l'IA pour **concevoir des protocoles de travaux pratiques**, les ont mis en œuvre concrètement et les ont fait valider par des professionnels de la certification — améliorant significativement la confiance expérimentale et les compétences de [[critical-thinking|pensée critique]] et de [[problem-solving|résolution de problèmes]] tout en faisant évoluer le rôle du personnel de la démonstration « livre de recettes » vers l'accompagnement. Le volet de la [[philosophy-experimentation-ai-chemistry-2026|philosophie de l'expérimentation]] examine comment l'IA redessine l'épistémologie, l'ontologie (les prédictions de l'IA dans un espace « liminal ») et la méthodologie des expériences de chimie, et avertit d'un **[[agency|déplacement de l'autonomie]]** et d'une dépendance excessive.
 
 **L'enseignement contextualisé et fondé sur l'enquête** utilise l'IA au sein de [[pedagogy|pédagogies]] structurées. **[[context-based-ai-secondary-chemistry-2026|Abdikayumova et Madybekova]]** ont combiné le **modèle d'enseignement 7E** avec les simulations PhET et le tutorat par ChatGPT pour la chimie de 10e année, constatant une [[learning-gains|réussite]] et un engagement significativement plus élevés qu'avec l'enquête seule ou l'enseignement conventionnel — démontrant la synergie de la contextualisation, de l'enquête structurée et de l'IA adaptative. Cela rejoint les cadres [[constructivist|constructivistes]] et d'[[personalized-learning|apprentissage personnalisé]].
+
+L'état de préparation des programmes de chimie est inégal d'un établissement à l'autre. [[khoo-tipping-point-future-readiness-artificial-2026|Khoo et al. (2026)]] ont audité les catalogues publics de cours de 51 universités réparties en neuf régions, en classant l'offre entre cours d'informatique et cours d'IA/ML en chimie. Les établissements enseignant déjà la pensée computationnelle, la chimie computationnelle ou la chimio-informatique étaient bien plus susceptibles d'offrir des cours d'IA/ML ; les auteurs lisent ce schéma comme un appel à des programmes coordonnés plutôt qu'à des cours isolés, tout en reconnaissant que les descriptions de catalogue ne montrent pas les résultats des étudiants.
 
 **Ce que l'examen pratique certifie.** L'évaluation emblématique de la chimie analytique est le travail pratique de laboratoire, et Luzyanin soutient qu'il note le mauvais construit : un étudiant qui reproduit une méthode imprimée jusqu'à un rendement et une pureté cibles a montré sa conformité à une recette, tandis que la conduite des instruments, le diagnostic des pannes et le jugement en matière de sécurité — ce pour quoi un laboratoire analytique recrute — ne sont pas consignés. Le remède proposé est de rendre le travail pratique à livre ouvert, de le situer dans un [[inquiry-based-learning|travail de laboratoire fondé sur l'enquête]] où les étudiants adaptent et défendent une méthode, et d'y ajouter une [[oral-assessment|soutenance orale]]. Le dossier est assemblé à partir d'études citées et de l'enseignement de l'auteur ; la refonte n'est pas évaluée ([[luzyanin-beyond-burette-practical-assessment-analytical-chemistry-2026|Luzyanin, 2026]]).
 

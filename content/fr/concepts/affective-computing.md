@@ -1,7 +1,7 @@
 ---
 title: "Informatique affective"
 created: "2026-07-28T10:44:35-04:00"
-updated: "2026-12-17T13:44:20-05:00"
+updated: "2026-12-25T23:03:30-05:00"
 type: concept
 foundations: [cognitive-offloading]
 technology: [adaptive-learning, generative-ai, intelligent-tutoring, learning-analytics, llm, personalized-learning]
@@ -9,7 +9,7 @@ audience: [learners]
 level: [higher ed, k 12]
 confidence: medium
 translation_of: concepts/affective-computing
-source_updated: "2026-12-17T08:05:15-05:00"
+source_updated: "2026-12-21T20:32:50-05:00"
 translation_note: "Cette page est une traduction automatique de la page anglaise, non relue par un locuteur natif."
 contributors: [editor]
 ai_assist:
@@ -51,6 +51,8 @@ connected_articles: [ai-emotional-alerts-teachers-mathematics-classroom-2026, wa
 
 ## Percevoir l'émotion pour adapter l'enseignement
 
+Un pipeline multimodal peut fusionner des signaux faciaux, comportementaux et textuels pour signaler des schémas d'engagement que les canaux uniques lisent de travers. [[fang-multimodal-engagement-sentiment-analytics-health-2026|Fang et coll. (2026)]] ont combiné des classificateurs convolutifs d'expression faciale et d'engagement comportemental avec un transformeur affiné lisant les retours écrits de cours, fusionnés par un moteur fondé sur des règles, dans des cours en ligne de sciences de la santé. Les modèles de vision ont dépassé la précision de validation de 92% rapportée par les auteurs, et les profils fusionnés ont produit quatre typologies d'apprenants, dont des étudiants dont le visage semblait désengagé alors que leur écriture semblait positive. Les données visuelles et textuelles provenaient de sources différentes, aucun essai en classe ni résultat d'apprentissage n'a été testé, et l'évaluation s'appuie sur des références antérieures.
+
 L'informatique affective vise à rendre les systèmes d'IA conscients des émotions, afin qu'ils puissent répondre à ce que ressentent les [[learners|apprenants]], et pas seulement à ce qu'ils font. En éducation, cela signifie percevoir la frustration, la confusion, la confiance, l'ennui ou l'engagement, et adapter l'enseignement en conséquence. [[kar-mathbuddy-affective-math-tutoring-2025|MathBuddy]] illustre cette approche en modélisant l'affect à partir de deux modalités — le texte conversationnel et l'expression faciale en temps réel — et en faisant correspondre l'état émotionnel agrégé à des stratégies [[pedagogy|pédagogiques]] avant de rédiger les [[prompt-engineering|invites]] adressées au tuteur.
 
 Les signaux eux-mêmes sont ambigus : un seul canal expressif ne permet pas de distinguer de manière fiable la détresse, l'effort, l'embarras, la fatigue ou la présentation stratégique de soi, sans la personne, la tâche, la culture et la situation qui les ont produits — une « interprétation contextuelle insuffisante » — si bien qu'un classificateur qui ne lit que le signal visible risque de produire des recommandations plausibles mais pédagogiquement erronées ([[ai-emotion-regulation-sport-exercise-2026|Zhang et al. (2026)]]).
@@ -58,6 +60,8 @@ Les signaux eux-mêmes sont ambigus : un seul canal expressif ne permet pas de d
 - **Soutien émotionnel et réflexif des LLM en mathématiques au collège :** [[mindful-llm-math-tutoring-2026|Rief et al. (2026)]] ont greffé la pleine conscience sur un [[intelligent-tutoring|tuteur]] d'algèbre destiné à des élèves de 7e année, par le biais de conversations dynamiques, d'exercices de respiration et d'un langage de rétroaction attentif aux erreurs. Dans un petit [[rct|essai contrôlé randomisé]] en classe (42 participants ayant mené l'étude à terme sur 252), la version attentive est parvenue à un apprentissage de l'algèbre comparable en moins de temps et avec moins d'indices demandés que le seul soutien cognitif — une efficacité d'apprentissage plus élevée et une [[help-seeking|recherche d'aide]] plus équilibrée — bien que la réduction de l'anxiété en mathématiques mesurée par l'échelle état n'ait pas différé significativement entre les conditions.
 
 ## Les bénéfices et les risques
+
+Le profilage de l'engagement affectif des apprenants par l'IA émotionnelle dépasse à la fois la théorie et les preuves qui le sous-tendent. [[godwin-jones-profiling-learners-affective-engagement-emotion-2026|Godwin-Jones (2026)]] passe en revue la recherche sur l'émotion en apprentissage des langues secondes et examine comment la reconnaissance automatique et la réactivité simulée croisent la compétence pragmatique et interculturelle. Il admet que l'affect est variable et que l'IA peut personnaliser certains apprentissages, mais soutient que l'expression faciale, le ton de la voix et l'hésitation aplatissent les différences culturelles et individuelles ; des systèmes entraînés sur des données occidentales lisent de travers les locuteurs dialectaux et les apprenants neurodivergents. La chronique repose sur des récits secondaires et des prépublications. C'est un argument conceptuel, non une revue systématique.
 
 Le tutorat tenant compte des émotions peut produire des gains mesurables, mais la même sophistication comporte des risques :
 
@@ -77,6 +81,7 @@ L'informatique affective se situe à l'intersection du [[affective-tutoring|tuto
 - **Agents d'évaluation émotionnellement intelligents.** [[aivaluate-anxiety-assessment-2026|AIvaluate]], un [[conversational-ai|agent conversationnel]] émotionnellement intelligent augmenté par [[llm|LLM]], a réduit l'[[anxiety-and-stress|anxiété des étudiants]] et la pression sociale pendant des [[assessment|évaluations]] fondées sur la performance, tout en préservant l'[[usability-research|utilisabilité]].
 - **L'empathie conçue par l'invite, et non par la perception.** Le soutien affectif n'exige pas la détection de l'affect : [[wang-teacher-student-centered-agents-physics-2026|Wang et al. (2026)]] ont obtenu une grande différence de *perception de l'empathie* (21.27 contre 18.24 ; r = 0.53) entre deux agents d'IA de [[physics-education|physique]] qui ne différaient que par le rôle et les mouvements conversationnels spécifiés dans l'invite — des ouvertures par prise de perspective (« Vous posez cette question parce que… »), un diagnostic des [[misconceptions|idées fausses]], et une vérification de la compréhension à la fin de chaque tour — le modèle, la plateforme et la température restant constants. Cela constitue un utile contrepoids à l'informatique affective fondée sur les capteurs : la qualité émotionnelle perçue d'un [[pedagogical-agent|agent pédagogique]] peut être conçue dans le script d'interaction, tout en rappelant aussi aux concepteurs que l'[[empathy|empathie]] perçue est un construit [[self-report-measures|auto-déclaré]] plutôt qu'une preuve d'une authentique compréhension affective ([[student-ai-interaction|l'interaction élève-IA]]).
 - **Des alertes qui signalent un enseignant au lieu d'adapter un tuteur.** [[ai-emotional-alerts-teachers-mathematics-classroom-2026|Swidan (2026)]] a déployé Dash4Emotion dans une classe de géométrie du [[secondary-education|lycée]], où des rectangles encadrés de rouge marquaient les élèves considérés comme éprouvant une émotion négative ; sur vingt épisodes identifiés (cinq rapportés), ce qui a fait changer l'engagement est la réaction de l'enseignant à une alerte, et non l'alerte elle-même. L'enjeu de conception est que la perception de l'affect peut alimenter une décision humaine au lieu du prochain geste d'un tuteur adaptatif — avec la mise en garde propre à l'étude : elle ne rend compte d'aucune validation de la détection des expressions faciales, si bien que le signal est une invitation à l'interprétation par l'enseignant plutôt qu'une preuve de l'état intérieur d'un élève.
+- Une modalité attentive à l'émotion peut changer l'expérience de l'aide en programmation. [[nawahdah-enhancing-programming-education-emotion-aware-2026|Nawahdah, Sawalha et Jabara (2026)]] ont réparti aléatoirement 56 étudiants arabophones en informatique de l'Université Birzeit entre le chat textuel, le chat vocal, la voix avec un avatar animé ou un enseignant réel pour une tâche Java chronométrée. La voix soutenue par avatar était associée à la trajectoire émotionnelle la plus positive, à un engagement plus élevé et à un code plus lisible, tandis que la voix et le soutien d'un enseignant réel produisaient le plus de complétion de la tâche ; le chatbot était simulé par un opérateur.
 
 ## Implications pour la pratique
 

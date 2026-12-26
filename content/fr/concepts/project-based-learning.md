@@ -1,14 +1,14 @@
 ---
 title: Apprentissage par projets
 created: "2026-08-13T18:49:42-04:00"
-updated: "2026-12-17T13:44:20-05:00"
+updated: "2026-12-25T23:03:30-05:00"
 type: concept
 pedagogy: [active-learning, collaborative-learning, project-based-learning]
 technology: [educational-robotics]
 level: [higher ed, k 12]
 confidence: high
 translation_of: concepts/project-based-learning
-source_updated: "2026-12-15T17:05:00-05:00"
+source_updated: "2026-12-24T08:25:26-05:00"
 translation_note: "Cette page est une traduction automatique de la page anglaise, non relue par un locuteur natif."
 contributors: [editor]
 ai_assist:
@@ -54,6 +54,8 @@ L'apprentissage par projets est étroitement apparenté à — mais distinct de 
 
 ### Comment le PjBL apparaît dans la recherche
 
+Le travail par projets peut être une voie vers un usage sélectif de l'IA. [[alvarado-mendoza-project-learning-pathway-writing-autonomy-2026|Alvarado-Mendoza et coll. (2026)]] ont examiné une intervention d'apprentissage par projets d'une semaine auprès d'étudiants universitaires d'anglais langue étrangère en Équateur, avec un dispositif quantitatif à groupe unique prétest-posttest, associant une tâche de rédaction d'e-mails à des enquêtes sur la planification, l'auto-vérification et l'usage de l'IA. Les scores de rédaction ont augmenté, et les apprenants décrivaient un usage plus sélectif de l'IA générative ; les enseignants rapportaient une motivation élevée en même temps qu'une répartition inégale des tâches. Sans groupe témoin, avec un accès variable à l'IA selon les occasions et des mesures d'autonomie auto-déclarées, les résultats sont des changements observés et non un effet causal.
+
 - **Projets de robotique :** [[bots-blocks-project-based-robotics-education-2026|Bots and Blocks]] présente une approche agile de type apprentissage par projets, s'étendant sur un semestre, pour enseigner la robotique dans un programme appliqué de [[cs-education|sciences informatiques]], en répondant à l'écart théorie-pratique.
 - **L'Approche par projet dans la petite enfance avec des agents d'IA :** [[creative-project-approach-ai-early-childhood-2025|Yang, Li et Lee (2025)]] étendent la forme fondatrice du PjBL — l'Approche par projet (Katz et Chard), une investigation collaborative étendue sur un sujet du monde réel — à la [[early-childhood-elementary-ai-education|petite enfance]], en proposant une **Creative Project Approach** en cinq étapes qui intègre des [[agentic-ai|agents d'IA]] et des [[educational-robotics|robots]] (robots programmables et robots sociaux génératifs) dans des projets pour favoriser l'[[creativity|apprentissage créatif]] des jeunes enfants. Les cinq étapes — identifier les besoins d'apprentissage, faciliter l'interaction enfant-robot guidée par l'[[teacher-role|enseignant]], situer l'IA dans des contextes, calibrer l'équilibre automatisation/créativité et évaluer les résultats — maintiennent l'enseignant comme facilitateur guidant l'investigation, positionnant le PjBL comme le véhicule naturel d'un usage de l'IA adapté au développement des plus jeunes apprenants.
 - **Couplage avec la ludification :** [[game-based-gamified-robotics-education-review-2026|une revue systématique]] a constaté que la [[game-based-learning|ludification]] dans l'enseignement de la robotique favorisait fortement l'apprentissage par projets (p = 0,009).
@@ -73,6 +75,8 @@ Le PjBL se relie à l'[[active-learning|apprentissage actif]], à l'[[experienti
 ## Le PjBL dans les cours de littératie en IA
 
 - **Mesurer le PjBL dans les cours de littératie en IA.** Zhu et Kong (2026) ont développé et validé une échelle d'apprentissage par projets en IA (AI-PBLS) ancrée dans les expériences d'étudiants du secondaire et de l'université de Hong Kong, et l'ont utilisée pour montrer que le PjBL perçu favorise la satisfaction à l'égard des cours de littératie en IA par les mécanismes médiateurs de l'autonomisation dans la [[problem-solving|résolution de problèmes]] par l'IA et de la [[ethics|conscience éthique]] liée à l'IA. L'échelle offre aux [[research-methods-aied|chercheurs]] un instrument validé, et le constat de médiation renforce le cas du PjBL comme véhicule qui construit la confiance et le raisonnement éthique — et pas seulement des contenus — dans l'[[ai-education|éducation à l'IA]].
+
+- **Une revue de portée trouve une base mince, surtout centrée sur les outils.** Li et coll. (2027) ont recensé huit études d'apprentissage par projets soutenu par l'IA générative qui mesuraient ou ciblaient la littératie en IA, toutes de 2025–2026 ([[li-genai-project-based-learning-ai-literacy-scoping-review-2027|Li et coll. (2027)]]). ChatGPT ou un autre modèle textuel apparaissait dans sept projets ; les spécifications des modèles, les frontières de rôles apprenant–IA et les mesures validées de littératie étaient rarement documentées, et aucune n'évaluait l'accès différencié.
 
 ### Le PjBL avec la narration numérique à l'ère de l'IA
 

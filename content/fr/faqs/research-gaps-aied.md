@@ -1,7 +1,7 @@
 ---
 title: "Quelles lacunes notables existe-t-il dans la littérature de recherche sur l'IA en éducation ?"
 created: "2026-09-22T19:10:56-04:00"
-updated: "2026-12-16T21:11:41-05:00"
+updated: "2026-12-25T23:03:30-05:00"
 weight: 45
 type: faq
 foundations: [limitations-in-aied-research]
@@ -13,7 +13,7 @@ level: [higher ed]
 audience: [researchers, instructors]
 page_kind: [evaluation]
 methods: [ai-ed-evaluation, research-methods-aied]
-source_updated: "2026-12-16T03:20:22-05:00"
+source_updated: "2026-12-22T08:30:00-05:00"
 translation_of: faqs/research-gaps-aied
 translation_note: "Traduction automatique de la page anglaise, non encore relue par une personne de langue maternelle."
 contributors: [editor]
@@ -172,6 +172,8 @@ Reconstruire une étude signifie décrire le dispositif pédagogique autant que 
 La synthèse demande le même soin. [[meta-analysis-systematic-review|Méta-analyse et revue systématique]] liste les études primaires faibles, le biais de publication, l'hétérogénéité des interventions et l'incompatibilité des résultats comme limites aux conclusions regroupées, et un « effet IA » moyen unique masque les distinctions dont les éducateurs ont besoin. Les revues devraient séparer la performance assistée de l'apprentissage indépendant, distinguer les types d'intervention et les conditions de comparaison, et rendre les décisions de codage auditables.
 
 La littérature de synthèse est elle-même une lacune. L'[[oneill-presumed-effective-meta-analysis-2026|audit forensique d'O'Neill (2026)]] de 14 [[meta-analysis-systematic-review|méta-analyses]] à fort impact a trouvé qu'aucune ne fournissait une base valide pour ses affirmations. Aucun construit cohérent : un outil traité comme une intervention, des résultats multidimensionnels regroupés. Le biais de publication a été évalué de façon invalide dans les 14. L'I² rapporté allait de 77.2% à 94.4% dans chaque analyse qui le rapportait, avec 12 des 13 au-dessus de 80%. 61% des études primaires vérifiées au hasard présentaient des réserves de validité. Ces 14 analyses ont recueilli plus de 2 000 citations en environ 16 mois, et une méta-analyse rétractée était encore citée comme faisant autorité dans 60% des articles citants postérieurs à la rétractation, sans mention. Sur 14 articles citant une autre méta-analyse auditée dont le résumé annonçait un effet important de « l'éducation à l'IA » qui mesurait en fait l'enseignement de l'IA aux étudiants, seuls 2 la citaient de façon appropriée, 8 la lisaient comme une preuve que l'intégration de l'IA améliore l'apprentissage, et 4 se trompaient d'autres manières. L'audit demande aux revues d'exiger une transparence complète des données pour les méta-analyses (protocoles de recherche, caractéristiques des études codées, statistiques extraites, code analytique), demande aux rédacteurs en chef de ne pas traiter un historique de publication comme une preuve de compétence en évaluation, et demande que les rétractations soient visibles partout où un article est découvert, exporté ou cité. La reproductibilité couvre la chaîne de synthèse, pas seulement l'étude individuelle.
+
+Le chevauchement entre synthèses est une lacune apparentée. [[otto-fragmented-yet-concentrated-meta-analysis-overlap-2026|Otto (2026)]] a cartographié 11 méta-analyses indexées dans ERIC portant sur des effets quantitatifs d'apprentissage : 307 occurrences de publications de revue se sont résolues en 197 publications uniques, 13 apparaissaient dans au moins quatre méta-analyses et une dans huit. L'analyse est descriptive et n'estime ni la dépendance statistique ni l'influence sur les effets regroupés, mais elle montre pourquoi une rangée de méta-analyses séparées ne peut pas être comptée comme une rangée de réplications indépendantes. Plus de synthèses ne signifient pas nécessairement plus de preuves.
 
 Les enseignants qui veulent la version au niveau de la classe peuvent suivre [[evaluating-ai-interventions-methods|quelles mesures]].
 

@@ -2,14 +2,14 @@
 title: "Apprentissage multilingue"
 connected_resources: [mglearn]
 created: "2026-08-19T09:55:00-04:00"
-updated: "2026-12-17T13:44:20-05:00"
+updated: "2026-12-25T23:03:30-05:00"
 type: concept
 technology: [llm]
 ethics: [culturally-relevant-pedagogy, digital-divide, equity-in-ai-education, global-south, inclusive-learning, multilingual-learning]
 discipline: [language learning]
 confidence: medium
 translation_of: concepts/multilingual-learning
-source_updated: "2026-12-15T07:57:47-05:00"
+source_updated: "2026-12-21T06:13:49-05:00"
 translation_note: "Cette page est une traduction automatique de la page anglaise, non relue par un locuteur natif."
 contributors: [editor]
 ai_assist:
@@ -67,7 +67,13 @@ L'apprentissage multilingue est une dimension d'équité centrale de l'[[ai-educ
 
 L'IA multilingue doit aller au-delà de la traduction pour refléter la [[culturally-relevant-pedagogy|pédagogie culturellement pertinente]] — en générant un contenu linguistiquement et contextuellement approprié. Des études sur la [[llm-cultural-relevance-k12|pertinence culturelle des grands modèles de langue dans le primaire et le secondaire]] et sur l'[[scaffolding-critical-engagement-genai-minority-students|engagement critique envers l'IA générative chez les étudiants issus de minorités]] montrent que l'alignement linguistique et culturel détermine si les étudiants en bénéficient réellement. Non traité, le biais monolingue dans l'IA creuse la [[digital-divide|fracture numérique]] et sape l'[[equity-in-ai-education|équité]] dans les pays du [[global-south|Sud global]].
 
+L'étayage numérique est souvent général plutôt que linguistique. [[wan-digital-scaffolding-minority-language-learners-2026|Wan et coll. (2026)]] ont interrogé des directeurs, des enseignants, des parents et des élèves de 4e année dans deux écoles primaires du Guangxi accueillant des apprenants de minorités linguistiques. L'infrastructure était solide et les plateformes multimédias routinières, mais la technologie fonctionnait comme une aide pédagogique générale plutôt qu'un étayage linguistique ciblé ; les élèves souhaitaient des sous-titres, de la dictée, de la reconnaissance vocale et des fonctions adaptées aux dialectes, tandis que les adultes insistaient sur la régulation et l'efficacité.
+
+[[bakken-writing-communities-driven-cross-linguistic-2026|Bakken et coll. (2026)]] montrent à quoi la traduction peut ressembler quand elle reste visible et révisable plutôt que de devenir un substitut à la production. Dans une plateforme d'écriture transnationale reliant des élèves du primaire supérieur en Norvège, en Espagne, au Portugal et en Irlande, les élèves écrivaient des textes, recevaient des traductions de LLM et modifiaient les traductions de leurs pairs. Sur 151 répondants à l'enquête, l'engagement était élevé dans les trois rôles, tandis que les entretiens montraient une conscience émergente du public avec une édition qui restait largement au niveau de l'orthographe et de la ponctuation. Les auteurs lisent le cas comme une communauté d'écriture où le modèle est un membre supplémentaire, non un remplacement du jugement humain.
+
 Un audit des principes d'IA liés à l'éducation de 28 [[higher-ed|universités]] australiennes a constaté qu'aucune des 28 n'aborde la situation des étudiants issus de milieux non anglophones. Les seules mentions de la langue étaient un usage autorisé à Edith Cowan et une interdiction de la traduction par IA à Bond, ce qui renvoie la question aux cours individuels plutôt qu'aux principes institutionnels ([[gu-cultural-sensitivity-ai-principles-2026|Gu, 2026]]).
+
+[[paul-theory-practice-human-synergy-ethical-2026|Paul et coll. (2026)]] transforment cette lacune en cadre de conception. FABLE nomme cinq dimensions pour l'usage multilingue de l'IA : équité, autonomie, bienfaisance, intégrité de l'apprentissage et explicabilité. Le cadre provient d'une synthèse narrative critique et d'une enquête exploratoire auprès de 48 enseignants et praticiens de langues, qui convenaient modérément à fortement que les cinq dimensions étaient pertinentes et applicables ; les auteurs le présentent comme une preuve initiale de pertinence, non d'efficacité démontrée.
 
 Le translanguaging est une affordance que les [[conversational-ai|agents conversationnels]] génératifs ajoutent et que les outils linguistiques antérieurs n'offraient pas. Dans une [[meta-analysis-systematic-review|revue systématique]] de 24 études, les apprenants demandaient des expressions contextualisées et des explications dans leur propre langue comme passerelle vers la [[language-learning|langue cible]], un usage que les auteurs de la revue classent comme une nouvelle sous-affordance plutôt que comme un simple réagencement de l'existant ([[genai-chatbots-language-learning-affordances-review-2026|Lopez & Arabadzhy (2026)]]).
 
@@ -76,6 +82,8 @@ Le coût linguistique de l'entrée en formation aux outils est mesurable : [[zan
 L'anglais domine même là où quatre langues sont d'usage quotidien. Parmi 42 étudiants de Curaçao et d'Aruba, deux tiers ont désigné l'anglais comme leur langue préférée pour l'IA, et seules les sessions GPT basculaient vers le papiamentu lorsque la conversation devenait locale ([[bush-quadrilingual-code-switching-conversational-ai-2026|Bush et al. (2026)]]).
 
 **Les langues non prises en charge sont un mur structurel, et non un problème d'invite.** Dans des entretiens avec 30 [[teacher-role|enseignants]] de la [[k-12|maternelle au lycée]] en Afrique du Sud, à Taïwan et aux États-Unis, huit ne parvenaient pas à obtenir une production utilisable en sepedi, sesotho ou afrikaans, et un enseignant taïwanais n'obtenait aucune des deux langues locales ([[xiao-k12-teachers-genai-cultural-distance-2026|Xiao et al. (2026)]]). Les auteurs nomment **distance culturelle** l'écart entre le répertoire culturel par défaut d'un modèle et les exigences d'une classe, et le gradent selon l'effort dépensé par l'enseignant et selon que cet effort produit une sortie utilisable. Des modifications mineures marquent une faible distance, une réinvitation soutenue une distance moyenne, et les langues absentes, les savoirs non numérisés et les filtres de contenu une distance élevée, que nul effort d'enseignant ne comble. La distance s'attache à une tâche plutôt qu'à un outil ou à une culture, si bien que le même enseignant se situait à plusieurs niveaux.
+
+[[broughton-ai-coaching-teacher-efficacy-multilingual-2026|Broughton et coll. (2026)]] montrent une autre manière d'alléger ce fardeau : dans une étude d'accompagnement en primaire d'une année, un agent d'IA traduisait les normes linguistiques WIDA en grilles de programme tandis que les accompagnateurs menaient des dialogues sur les données. Les enseignants jugeaient les grilles générées par l'agent plus utilisables que les tableaux source, mais l'outil ne pouvait pas porter le jugement entre langue et handicap qui restait aux éducateurs. Le cas ajoute un modèle de primaire et secondaire de l'IA comme étayage interprétatif pour les apprenants multilingues plutôt que comme outil de traduction ou de placement.
 
 ## Biais d'évaluation
 

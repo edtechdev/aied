@@ -1,7 +1,7 @@
 ---
 title: "Comment l'IA affecte-t-elle l'anxiété et le bien-être des étudiants, et que pouvons-nous faire ?"
 created: "2026-09-22T19:12:18-04:00"
-updated: "2026-11-13T19:05:00-05:00"
+updated: "2026-12-25T23:03:30-05:00"
 weight: 60
 type: faq
 pedagogy: [anxiety-and-stress, motivation, self-efficacy, social-emotional-learning, well-being]
@@ -9,7 +9,7 @@ methods: [mixed-methods-research]
 research_method: [survey, structural equation modeling]
 audience: [instructors, administrators]
 level: [higher ed, secondary, k 12]
-source_updated: "2026-12-15T17:05:00-05:00"
+source_updated: "2026-12-22T08:30:00-05:00"
 translation_of: faqs/ai-anxiety-wellbeing
 translation_note: "Traduction automatique de la page anglaise, non encore relue par une personne de langue maternelle."
 contributors: [editor]
@@ -54,6 +54,8 @@ Voici la réponse : l'essentiel de ce qui alimente l'anxiété liée à l'IA se 
 [[kim-ai-anxiety-comprehensive-analysis|Kim et al.]] définissent l'anxiété liée à l'IA comme une appréhension ou une peur produite par l'accélération de l'IA. Ils la distinguent de l'anxiété plus ancienne liée à l'automatisation parce que l'IA menace des rôles cognitifs et professionnels plutôt que des tâches manuelles, et ils nomment la peur d'être remplacé par l'IA comme son principal facteur contributif, la croissance non maîtrisée de l'IA, les inquiétudes de [[privacy|la vie privée]], la désinformation générée par l'IA et les biais de l'IA étant des causes secondaires. Lisez cela à la lumière de l'étudiant devant vous : celui qui craint d'être remplacé s'inquiète du marché du travail dans lequel il entre, pas de l'outil que vous avez présenté la semaine dernière.
 
 L'inquiétude de carrière est la version la mieux documentée. [[ustun-ai-anxiety-job-finding-anxiety-2026|Üstün et Danacıoğlu (2026)]] ont interrogé 1.057 étudiants de 35 universités turques et ont constaté qu'une anxiété liée à l'IA plus élevée et des attitudes plus négatives envers l'IA allaient de pair avec une anxiété plus forte de trouver un emploi après l'obtention du diplôme. Les étudiantes, les étudiants de sciences sociales et ceux de deuxième année en rapportaient davantage. [[dag-ai-perceptions-career-anxiety-health-2026|Dağ et al. (2026)]] ont trouvé une corrélation positive modérée entre l'anxiété liée à l'IA et l'anxiété liée à la recherche d'emploi chez 821 étudiants en sciences de la santé (r = 0.233, p < 0.001), l'anxiété liée à l'IA restant un prédicteur significatif après contrôle des caractéristiques sociodémographiques (β = 0.234, p < 0.001). [[duan-ai-anxiety-career-decisions-college-2026|Duan et al. (2026)]] ont poussé la question jusqu'aux conséquences : dans un modèle d'équations structurelles portant sur 315 étudiants chinois de premier cycle, l'anxiété liée à l'IA prédisait de moins bonnes décisions de carrière, directement et indirectement en sapant l'adaptabilité de carrière, et ce chemin médiatisé représentait 63.35% de l'effet total.
+
+Une enquête transversale ultérieure auprès de 820 étudiants de premier cycle en ingénierie et en informatique de quatre universités jordaniennes a trouvé une anxiété liée à l'IA élevée, un faible bien-être numérique et des inquiétudes modérées concernant l'avenir professionnel, les trois étant fortement corrélés. Les étudiantes et les étudiants en informatique rapportaient une anxiété et une inquiétude de carrière plus élevées que leurs pairs. Les auteurs proposent un modèle de stress lié à l'IA et à la carrière dans lequel l'équilibre numérique porte en partie l'association, mais toutes les mesures proviennent d'une seule enquête et ne peuvent établir le cheminement ([[al-nasah-anxiety-digital-well-being-future-2026|AL-Nasa'h et coll. (2026)]]).
 
 Un ajustement ordinaire ressemble à un étudiant qui dit ne pas encore savoir bien s'en servir. Redressez-vous quand cela ressemble à « cela ne sert à rien de terminer », quand l'étudiant se retire au lieu de se plaindre, ou quand l'inquiétude est portée seul parce qu'en parler revient à admettre une faiblesse. Ce dernier schéma est celui que [[culturally-aware-student-stress-chatbot-2026|Bashir et Afzal (2026)]] décrivent chez des étudiants universitaires pakistanais, où la divulgation a un coût de stigmatisation.
 

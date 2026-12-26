@@ -2,7 +2,7 @@
 
 title: "La fracture numérique"
 created: "2026-08-13T18:07:54-04:00"
-updated: "2026-12-19T13:30:44-05:00"
+updated: "2026-12-25T23:03:30-05:00"
 connected_faqs: [equity-ethics-pedagogical-safety-research, ai-guidance-children-under-13]
 type: concept
 connected_resources: [public-ai-libraries]
@@ -10,7 +10,7 @@ foundations: [ai-education, ai-literacy]
 ethics: [accessibility, equity-in-ai-education]
 confidence: high
 translation_of: concepts/digital-divide
-source_updated: "2026-12-17T20:22:47-05:00"
+source_updated: "2026-12-21T19:00:02-05:00"
 translation_note: "Cette page est une traduction automatique de la page anglaise, non relue par un locuteur natif."
 contributors: [editor]
 ai_assist:
@@ -64,6 +64,8 @@ Le tournant de l'inférence en périphérie ajoute une dimension matérielle à 
 
 ## Comment la fracture numérique apparaît dans la recherche
 
+Les élèves hongrois utilisent largement l'IA, mais les lycéens l'utilisent plus souvent et à des fins plus scolaires que les élèves du primaire. [[jozsa-school-level-demographic-differences-use-2026|Józsa et coll. (2026)]] ont interrogé 310 élèves au moyen de tests du chi carré et d'un codage inductif des réponses ouvertes, en lisant les attitudes à travers le modèle d'acceptation de la technologie. La plupart des élèves des deux niveaux jugeaient l'IA utile mais doutaient de la fiabilité des réponses ; les élèves du primaire restaient plus proches des réseaux sociaux et de YouTube, se servant de l'IA pour discuter et retoucher des images. Des mesures auto-déclarées à item unique et une surreprésentation des garçons limitent la profondeur. L'enquête est transversale et porte sur un seul pays.
+
 - **La littératie en IA comme mécanisme d'équité :** [[the-scaffolded-ai-literacy-sail-framework-results-of-a-delphi-study-for-equitabl|le cadre SAIL]] a été explicitement conçu pour traiter les fractures de deuxième et de troisième niveau, en fournissant un parcours étayé et indépendant de l'âge pour une littératie en IA équitable à tous les stades de l'éducation, fondé sur l'argument que la littératie en IA est inséparable de l'équité et de la participation.
 
 - **Politique et infrastructures :** l'[[oecd-digital-education-outlook-2026|OECD Digital Education Outlook 2026]] situe la fracture numérique dans la [[educational-policy-ai|politique éducative]] nationale, en examinant comment l'accès aux technologies numériques et à l'IA varie et ce que les systèmes peuvent faire pour combler les écarts.
@@ -111,6 +113,8 @@ L'enseignement [[k-12|scolaire]] structuré de l'IA est un catalyseur psychologi
 - **Un palier payant achète une meilleure réponse, pas un verdict différent, et un serveur de discussion de cours peut en partager la différence.** Sur les exercices à choix multiples d'un cours de philosophie, ChatGPT-3.5, gratuit tout du long, a obtenu de C- à C+, tandis que ChatGPT-4 a obtenu de A- à A sur trois trimestres, un écart de 16.25 points dans le trimestre le plus resserré. Parce qu'une réponse publiée sert tous les inscrits à partir d'un seul abonnement, la fracture de l'accès payant borne ce qu'un étudiant peut produire seul plutôt que ce qu'une cohorte peut remettre ([[summative-assessment|évaluation sommative]]) ([[wood-genai-online-summative-assessment-discord-2025|Wood, 2025]]).
 
 [[kreutz-media-repertoires-2026|Kreutz (2026)]] reformule le troisième niveau comme une propriété de la structure du répertoire : la fracture liée à l'IA est l'inégalité des possibilités de construire un répertoire médiatique lié à l'apprentissage, dans lequel l'IA générative se combine à des manuels, à des sources spécialisées et à un soutien social pour la vérification, plutôt qu'une affaire d'accès ou de compétence seule.
+
+Achuthan (2026) a interrogé 14 653 apprenants en informatique dans 166 pays et a constaté que l'adoption quotidienne de l'IA générative était élevée à tous les niveaux de revenu, mais que la conversion en un usage d'apprentissage quelconque était nettement plus faible chez les apprenants des pays à faible revenu ; l'écart se situe au premier usage d'apprentissage, non à l'accès ([[achuthan-access-conversion-gap-genai-2026|Achuthan, 2026]]).
 
 ## Connexions aux concepts associés
 

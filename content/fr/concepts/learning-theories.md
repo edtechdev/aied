@@ -1,7 +1,7 @@
 ---
 title: "Théories de l'apprentissage"
 created: "2026-08-16T03:36:31-04:00"
-updated: "2026-12-25T23:03:42-05:00"
+updated: "2026-12-25T23:03:30-05:00"
 type: concept
 foundations: [learning-design]
 pedagogy: [behaviorism, learning-theories, metacognition, self-regulated-learning]
@@ -10,7 +10,7 @@ level: [higher ed]
 confidence: high
 connected_faqs: [research-gaps-aied]
 translation_of: concepts/learning-theories
-source_updated: "2026-12-16T03:20:22-05:00"
+source_updated: "2026-12-21T03:05:21-05:00"
 translation_note: "Cette page est une traduction automatique de la page anglaise, non relue par un locuteur natif."
 contributors: [editor]
 ai_assist:
@@ -54,6 +54,10 @@ connected_articles: [yan-agentivism-learning-theory-ai-2026, deceptive-overgener
 ## Introduction
 
 Les théories de l'apprentissage sont le concept parapluie des hypothèses pédagogiques qui sous-tendent l'IA en éducation. Elles se situent au cœur du champ parce que chaque tuteur IA, chaque système adaptatif et chaque outil de rétroaction incarne des hypothèses sur la manière dont les gens apprennent — que les concepteurs les énoncent ou non. Chaque théorie a sa propre littérature, et ensemble elles forment la lentille conceptuelle à travers laquelle la conception et les effets de l'IA sont évalués. Le champ de recherche qui teste ces cadres est distinct : les [[learning-sciences|sciences de l'apprentissage]] étudient l'apprentissage de manière empirique par des expériences, des essais en classe et la [[design-based-research|recherche par la conception]], et traitent une théorie comme quelque chose à confirmer ou à infirmer, alors que la littérature théorique expose les cadres eux-mêmes. L'expression au singulier « science de l'apprentissage » désigne ce fil théorique.
+
+Deux étudiants peuvent tous deux demander une réponse à un tuteur IA. L'un doute de pouvoir résoudre le problème avant de commencer. L'autre veut éviter de paraître mal préparé devant un groupe. La [[expectancy-value-theory|théorie de l'expectation-valeur]] aide à expliquer la première décision. L'[[achievement-goal-theory|théorie des buts d'accomplissement]] met en vue le standard de réussite de l'apprenant.
+
+Ces explications suggèrent des choix pédagogiques différents. Une brève démonstration et une tentative guidée, comme dans l'[[cognitive-apprenticeship|apprentissage cognitif par compagnonnage]], peuvent rendre la première étape plus abordable. Une occasion privée de pratiquer une [[prerequisite-skills|compétence préalable]] peut aussi rendre plus sûr de montrer un travail inachevé.
 
 ## Le paysage des théories de l'apprentissage
 
