@@ -424,19 +424,19 @@ export const offlineArtifacts: Record<string, Record<string, OfflineArtifact>> =
   "tr": {
     "epub": {
       "url": "https://github.com/edtechdev/aied/releases/download/offline-latest/aied.tr.epub",
-      "bytes": 4028384
+      "bytes": 4557571
     },
     "pdf": {
       "url": "https://github.com/edtechdev/aied/releases/download/offline-latest/aied.tr.pdf",
-      "bytes": 10254723
+      "bytes": 11643498
     },
     "llms": {
       "url": "https://github.com/edtechdev/aied/releases/download/offline-latest/llms.tr.txt",
-      "bytes": 65553
+      "bytes": 71463
     },
     "llmsConcepts": {
       "url": "https://github.com/edtechdev/aied/releases/download/offline-latest/llms.tr-concepts.txt",
-      "bytes": 6285626
+      "bytes": 7223705
     }
   },
   "th": {
