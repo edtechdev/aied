@@ -1,14 +1,14 @@
 ---
 title: Eğitimde YZ Felsefesi
 created: "2026-10-14T21:32:00-04:00"
-updated: "2026-12-12T17:13:42-05:00"
+updated: "2026-12-26T02:59:36-05:00"
 type: concept
 foundations: [agency, ai-education, human-ai-collaboration, philosophy-of-ai-in-education]
 pedagogy: [learning-theories]
 ethics: [ethics]
 confidence: high
 translation_of: concepts/philosophy-of-ai-in-education
-source_updated: "2026-12-02T10:20:00-05:00"
+source_updated: "2026-12-21T20:10:59-05:00"
 translation_note: "Bu İngilizce sayfanın bir ana dili konuşanı tarafından gözden geçirilmemiş otomatik çevirisidir."
 contributors: [editor]
 ai_assist:
@@ -28,7 +28,7 @@ connected_articles: [genai-chinese-higher-education-integrity-2026, ensemble-cog
 
 *Bu İngilizce sayfanın bir ana dili konuşanı tarafından gözden geçirilmemiş otomatik çevirisidir.*
 
-> **Eğitimde YZ felsefesi** — yapay zekânın [[teacher-role|öğretme]] ve öğrenmede gündeme getirdiği temel kavramsal soruları inceleyen eğitim felsefesi dalı: Makineler bu süreçlere katıldığında bilginin ve düşüncenin doğası nedir? Biliş, insan ile yapay sistemler arasında dağıldığında öğrenen nedir? YZ’ye hangi [[agency|eylemsellik]], sorumluluk ve kişilik biçimleri uygulanabilir ve eğitim, YZ aracılı bir dünyada öğrenenlere ne borçludur? *Öğrenmenin nasıl gerçekleştiğine* dair kuramları derleyen [[learning-theories|öğrenme kuramları]]ndan farklı (ama ona bağlı) olarak, eğitimde YZ felsefesi, YZ aracılı koşullar altında *öğrenmenin, aklın ve öğrenenin temelde ne olduğuna* dair daha derin soruları sorar.
+> **Eğitimde YZ felsefesi** — yapay zekânın [[teacher-role|öğretme]] ve öğrenmede gündeme getirdiği temel kavramsal soruları inceleyen eğitim felsefesi dalı: Makineler bu süreçlere katıldığında bilginin ve düşüncenin doğası nedir? Biliş, insan ile yapay sistemler arasında dağıldığında öğrenen nedir? YZ’ye hangi [[agency|eylemsellik]], sorumluluk ve kişilik biçimleri uygulanabilir ve eğitim, YZ aracılı bir dünyada [[learners|öğrenenlere]] ne borçludur? *Öğrenmenin nasıl gerçekleştiğine* dair kuramları derleyen [[learning-theories|öğrenme kuramları]]ndan farklı (ama ona bağlı) olarak, eğitimde YZ felsefesi, YZ aracılı koşullar altında *öğrenmenin, aklın ve öğrenenin temelde ne olduğuna* dair daha derin soruları sorar.
 
 ## Dikkate Alınması Gereken Sorular
 
@@ -41,9 +41,11 @@ connected_articles: [genai-chinese-higher-education-integrity-2026, ensemble-cog
 
 ## Giriş
 
-Bu sayfa, [[ai-education|eğitimde yapay zekânın]] felsefi ve kuramsal temellerine ayrılmıştır. [[learning-theories|Öğrenme kuramları]] ampirik ve tasarım odaklı kuramları ([[behaviorism|davranışçılık]], [[constructivist|yapılandırmacılık]], [[cognitive-offloading|bilişsel yük]], [[self-regulated-learning|öz düzenlemeli öğrenme]] vb.) belgelemekteyken, felsefe ekseni bu kuramların önceden varsaydığı ontolojik, epistemolojik ve etik sorulara eğilir. İkisi yakından bağlıdır: felsefi pozisyonlar, hangi öğrenme kuramlarının makul göründüğünü ve hangi eğitim hedeflerinin peşinden gidilmeye değer olduğunu şekillendirir. Bu çalışmanın normatif kanı — eğitimde YZ'nin eğitimi neye dönüştürdüğüne dair argümanlar — [[critiques-of-ai-in-education|Eğitimde YZ Eleştirileri]] başlığı altında toplanır.
+Bu sayfa, [[ai-education|eğitimde yapay zekânın]] felsefi ve kuramsal temellerine ayrılmıştır. [[learning-theories|Öğrenme kuramları]] ampirik ve tasarım odaklı kuramları ([[behaviorism|davranışçılık]], [[constructivist|yapılandırmacılık]], [[cognitive-load-theory|bilişsel yük]], [[self-regulated-learning|öz düzenlemeli öğrenme]] vb.) belgelemekteyken, felsefe ekseni bu kuramların önceden varsaydığı ontolojik, epistemolojik ve etik sorulara eğilir. İkisi yakından bağlıdır: felsefi pozisyonlar, hangi öğrenme kuramlarının makul göründüğünü ve hangi eğitim hedeflerinin peşinden gidilmeye değer olduğunu şekillendirir. Bu çalışmanın normatif kanı — eğitimde YZ'nin eğitimi neye dönüştürdüğüne dair argümanlar — [[critiques-of-ai-in-education|Eğitimde YZ Eleştirileri]] başlığı altında toplanır.
 
 ## Temel felsefi sorular
+
+Sınıfta yapılan bir Turing testi, tartışmayı bir makinenin geçip geçmediğinden, konuşmayı zeki, makul ya da garip kılan kültürel işaretlere kaydırabilir. [[geoghegan-gift-cringe-test-student-evaluations-2026|Geoghegan (2026)]], Göteborg Üniversitesi'ndeki iletişim yüksek lisans öğrencilerinin, model persona takınırken bir aracı üzerinden bir insana ve bir LLM'ye sorular yönelttiği nitel bir vaka raporunu anlatır. Öğrenciler genellikle modeli hızla tanımladı ve öğrenme, argo, aşırı uzunluk ve aşırı düzeltme gibi çözümleme ipuçlarında gerçekleşti. Anlatı kontrollü bir karşılaştırmaya değil, eğitmen gözlemine dayanır.
 
 - **Aklın ve bilişin doğası.** Düşünmek bilinç ve beden gerektirir mi? YZ gerçekten bilişsel süreçlere katılabilir mi? **Topluluk bilişi (ensemble cognition)** gibi çerçeveler, YZ’nin *işlevsel eylemselliği* — bilişsel süreçlerde gerçek nedensel etki — bilinç olmaksızın sergilediğini ve düşüncenin dinamik insan–[[student-ai-interaction|YZ etkileşiminden]] doğduğunu savunur.([[ensemble-cognition-philosophy-ai-education|Jho ve ark., 2026]]) [[distributed-cognition|Dağıtılmış biliş]] ve genişletilmiş akıl tezi, bilişin sistemler arasında yayıldığına dair benzer iddialarda bulunur.
 
@@ -67,6 +69,8 @@ Bu sayfa, [[ai-education|eğitimde yapay zekânın]] felsefi ve kuramsal temelle
 
 - **'İnsan merkezli' olmak nötr bir etik değil, insan merkezli bir söylemdir.** [[wang-jin-anthropocentrism-learnification-ai-education-2026|Wang ve Jin (2026)]], UNESCO, OECD ve Montréal Bildirgesi belgelerini okuyarak insan merkezli eğitim YZ'sinin Aydınlanma hümanizminin dışlamalarını devraldığını, transhümanizmin bunları koruduğunu ve etiketin ticari altyapıyı meşrulaştırabildiğini savunur.
 
+- **Öğrenme biyolojik değişim olarak.** [[diaz-biological-learning-theory-learn-era-2026|Díaz, Bekerman ve Nussbaum (2026)]], öğrenmeyi bir bozulmaya yanıt olarak enerjinin uyarlanabilir modülasyonu biçiminde otopoietik bir hesaba bağlar; YZ'yi, uyarlaması metabolik olarak temellenmek yerine dışsal olarak en iyileştirilen etkileşimli bir artefakt olarak ele alır. Kuram, sonuçlarda değişkenlik ve zayıf uzak transfer öngörür ve değerlendirmenin, insan performansını YZ çıktılarıyla eşleştirmek yerine yapısal bağlanma kaymalarını saptaması gerektiğini savunur.
+
 - **İnsanların YZ ile nasıl ilişki kurduğuna dair epistemolojik temel.** [[strydom-human-gai-paradigms-2026|Strydom (2026)]], Schommer’in kişisel epistemolojik inanç beş boyutundan (bilginin kaynağı, kesinliği, örgütlenişi, denetimi ve hızı) yedi insan–üretici-YZ ilişki paradigması türetir ve bunların sahip olunulan değil, yaşanarak sürdürülen şeyler olduğunu savunur — dolayısıyla öğrenenlerin YZ ile ilişki biçimini değiştirmek, onların inançlarını değil, sosyo-teknik ortamı değiştirmeyi gerektirir.
 
 - **Kimin felsefesi? Alanın kavramsal temellerinde çoğulculuk.** Xie (2026), alanın felsefi tartışmasının tek bir Batı mimarisince aşırı belirlendiğini — ayrık öznelerin niteliği olarak [[agency|epistemik eylemsellik]], gösterimsel ve hesaplamalı olarak çerçevelenen bilgi ve özne–nesne düalizmi içinde konumlanan insan–YZ ilişkisi — böylece alanın ortak hayal gücünün sınırlarının onun sınırları haline geldiğini savunur. Karşılaştırmalı bir karşı ağırlık olarak Daoist kavramları — “Dao doğası” (道性), öz-şekillenme (修道) ve “Zhenren” (真人) — değişmemiş bir çerçeveye eklenen “Doğu içeriği” olarak değil, YZ’nin kendisinin anlaşıldığı kavramsal temelleri yeniden şekillendiren kaynaklar olarak yeniden kurar ve bunları bilgiye (epistemik tek kültür ve sentetik yanlış bilgi), bilmeye ([[critical-thinking|eleştirel düşünce]]yi aşındıran dışa aktarma) ve etkiye (çevresel maliyetler ve Küresel Kuzey–Güney asimetrileri) uygular.([[daoism-ai-education-philosophy-2026|Xie, 2026]])
@@ -86,7 +90,7 @@ Eğitimde YZ felsefesi ile [[theory-development-aied|AIEd’de kuram gelişimi]]
 
 **Eğitmenler için**
 
-- Bir aracı benimsemeden önce öğrencinin kendi başarısı olarak neyi saymaya razı olduğunuza karar verin. Sistem tarafından üretilen cilalı bir teslim, değerlendirmenizi karşılayacaksa "hiçbir şey" yanıtını vermişsinizdir ve sonradan yapılan hiçbir [[rubrics|rubrik]] değişikliği bu soruyu geri getirmez.
+- Bir aracı benimsemeden önce öğrencinin kendi [[learning-gains|başarısı]] olarak neyi saymaya razı olduğunuza karar verin. Sistem tarafından üretilen cilalı bir teslim, değerlendirmenizi karşılayacaksa "hiçbir şey" yanıtını vermişsinizdir ve sonradan yapılan hiçbir [[rubrics|rubrik]] değişikliği bu soruyu geri getirmez.
 - Görevleri tasarlarken kapatma argümanını ciddiye alın: işi hazır sunan üretici YZ düşünmeyi yalnızca dışa aktarmak yerine kapatıyorsa, "sorumlu kullanın" yeterli bir güvence değildir, çünkü çevredeki alan çıktıyı ödüllendirir. Düşünme kanıtının araç kullanılabilir hale gelmeden önce üretildiği görevler tasarlayın.
 - Dersinizin kimin öğrenme anlayışını kodladığını sorun. Bir çerçeveyi eleştirmeden benimsemek, onun öğrenenin ne olduğuna dair varsayımlarını içe aktarır ve bu varsayımlar tartışmaya açıktır.
 

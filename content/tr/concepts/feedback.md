@@ -2,7 +2,7 @@
 connected_resources: [clarity, pedagogical-promptbook, snorkl]
 title: Geri Bildirim
 created: "2026-10-14T21:30:00-04:00"
-updated: "2026-12-26T02:59:06-05:00"
+updated: "2026-12-26T02:59:36-05:00"
 type: concept
 assessment: [ai-feedback-quality, assessment, automated-assessment, feedback, feedback-literacy, formative-assessment, peer-assessment, dialogic-feedback, feedback-uptake, evaluative-judgment]
 connected_faqs: [developing-ai-tutor, ai-feedback-at-scale, check-learning-after-ai-feedback]
@@ -10,7 +10,7 @@ connected_podcasts: [correct-answer-trap]
 connected_videos: [ai-in-the-feedback-loop]
 confidence: high
 translation_of: concepts/feedback
-source_updated: "2026-12-10T19:20:01-05:00"
+source_updated: "2026-12-22T07:40:10-05:00"
 translation_note: "Bu İngilizce sayfanın bir ana dili konuşanı tarafından gözden geçirilmemiş otomatik çevirisidir."
 contributors: [editor]
 ai_assist:
@@ -44,22 +44,27 @@ connected_articles: [morris-same-feedback-different-source-2026, meyer-teacher-a
 - Öğrencilerin geri bildirimin YZ’den mi yoksa insandan mı geldiğine ilişkin algısı, ondan ne kadar öğrendiklerini değiştirebilir. Sizce *kaynak* neden bu kadar önemli — ve bunun sizin bağlamınızdaki YZ tarafından üretilen geri bildirim için iması nedir?
 - Anında geri bildirim bir tuzak olabilir: “doğru cevap tuzağı”, düzeltmeleri basitçe kopyalayan öğrencilerin daha az öğrendiğini gösterir. Anında geri bildirim ne zaman işe yarar, ne zaman desteklemeyi hedeflediği öğrenmenin önünü keser?
 - Araştırmalar, özerkliği geliştirmek üzere tasarlanmış — önce teşvik, sonra ipucu, sonra cevap biçiminde iyi kurgulanmış bir geri bildirim dizisinin bile [[student-engagement|engagement]] artırmasına rağmen öğrenmeye *zarar* verdiğini buldu. Öğrenciler kendilerini daha az öğrendikleri geri bildirimden memnun hissediyorsa, neyi optimize etmeliyiz?
-- Geri bildirim parçaları olan bir sistem olarak tanımlanır: geri bildirim döngüsü, sunumun niteliği, öğrenenin kullanım kapasitesi ve değerlendirme bağlamı. Kendi kursunuzdaki geri bildirimi iyileştirmeye çalışsaydınız hangi parçayı önce düzeltirdiniz ve neden?
+- Geri bildirim parçaları olan bir sistem olarak tanımlanır: geri bildirim döngüsü, sunumun niteliği, öğrenenin kullanım kapasitesi ve [[assessment|değerlendirme]] bağlamı. Kendi kursunuzdaki geri bildirimi iyileştirmeye çalışsaydınız hangi parçayı önce düzeltirdiniz ve neden?
 
 ## Giriş
 
 Geri bildirim, ilişkili bir fikir kümesinin şemsiye kavramidır. Geri bildirim, değerlendirme ile öğrenmenin kesişiminde yer alır: geri bildirim olmadan değerlendirme performansı ölçer ama onu geliştirmez; etkili geri bildirimle değerlendirme bir öğrenme olayına dönüşür. Araştırma geri bildirimi çok yönlü bir **sistem** olarak ele alır — geri bildirimin kendi niteliği ([[ai-feedback-quality|YZ geri bildirim kalitesi]]), öğrenme farkını kapatan döngü, öğrenenin onu kullanma kapasitesi ([[feedback-literacy|geri bildirim okuryazarlığı]]) ve içinde işlediği değerlendirme bağlamları ([[formative-assessment|biçimlendirici değerlendirme]], [[peer-assessment|akran değerlendirmesi]], [[automated-assessment|otomatik değerlendirme]]).
 
 - **[[yilmaz-genai-feedback-srl-online-higher-ed-2026|Yilmaz et al.]]**, öğrencilerin geri bildirim *kaynağına* (YZ mi, insan mı) ilişkin algısının, [[generative-ai|GenAI]] geri bildiriminden öz-düzenlemeli öğrenmeyi nasıl şekillendirdiğini gösterir — bu, geri bildirim etkililiği iddiaları için hayati bir niteleyicidir.
-- **[[nazaretsky-feedback-source-bias-2025|Nazaretsky et al. (2025)]]** kaynağı içerikten ayırır: 472 EPFL öğrencisi, kendi işleri üzerine aldıkları içerik olarak karşılaştırılabilir insan ve GPT-4.0 geri bildirimini önce kör, sonra kaynak açıklandıktan sonra tekrar puanladı ve çoğu ikisini güvenilir biçimde ayırt edemedi (472 öğrenciden 287’si doğru tahmin etti). Etiket ortaya çıkar çıkmaz YZ versiyonunun puanı düştü, insan versiyonununki yükseldi — Özgünlük boyutunda anlamlı ölçüde (p < .01) — ve sağlayıcı güvenilirliği net biçimde ayrıştı (insan μ = 3.28’e karşılık YZ μ = 2.25, Cohen’un d = 0.57). İki versiyon doğruluk ve bilişsel nitelik açısından karşılaştırılabilir olduğundan önyargı metne değil sağlayıcıya bağlanır. [[chatgpt-feedback-credibility-perceived-learning|Pérez-López ve ark. (2026)]], geri bildirim inandırıcılığını öğrenmeye kadar taşır: YZ destekli bir denemenin ardından 230 işletme öğrencisi arasında inandırıcılık algılanan öğrenmeyi yordamış, algılanan yetkinlik ve insana benzer empati ise onun öncülleri olmuştur.
+- **[[nazaretsky-feedback-source-bias-2025|Nazaretsky et al. (2025)]]** kaynağı içerikten ayırır: 472 EPFL öğrencisi, kendi işleri üzerine aldıkları içerik olarak karşılaştırılabilir insan ve GPT-4.0 geri bildirimini önce kör, sonra kaynak açıklandıktan sonra tekrar puanladı ve çoğu ikisini güvenilir biçimde ayırt edemedi (472 öğrenciden 287’si doğru tahmin etti). Etiket ortaya çıkar çıkmaz YZ versiyonunun puanı düştü, insan versiyonununki yükseldi — Özgünlük boyutunda anlamlı ölçüde (p < .01) — ve sağlayıcı güvenilirliği net biçimde ayrıştı (insan μ = 3.28’e karşılık YZ μ = 2.25, Cohen’un d = 0.57). İki versiyon doğruluk ve bilişsel nitelik açısından karşılaştırılabilir olduğundan önyargı metne değil sağlayıcıya bağlanır. [[chatgpt-feedback-credibility-perceived-learning|Pérez-López ve ark. (2026)]], geri bildirim inandırıcılığını öğrenmeye kadar taşır: YZ destekli bir denemenin ardından 230 işletme öğrencisi arasında inandırıcılık algılanan öğrenmeyi yordamış, algılanan yetkinlik ve insana benzer [[empathy|empati]] ise onun öncülleri olmuştur.
 
 ## Geri bildirim sistemi
+
+Geri bildirim amacı ve odağı, öğrenenlerin yalnızca revizyonlarını değil duygusal tepkilerini de kaydırabilir. [[xiangming-interplay-effects-feedback-individual-differences-2026|Li ve Wei (2026)]], Çin'de lisansüstü birinci sınıf mühendislik öğrencilerinden oluşan 66 kişiden bir sohbet robotunu değerlendirici, önerici ve betimleyici amaçlar ile biçim ya da içerik odaklarında kullanmasını ve ardından duygularını puanlamasını istedi. İç içe hiyerarşik regresyonlar olumlu duygusal yanıtları öngördü; sinyalin çoğunu bireysel farklılıklar taşıdı ve en tutarlı öngörücü geri bildirim okuryazarlığı oldu. Değerlendirici istemler daha fazla olumlu şaşkınlık, biçim odaklı istemler ise daha fazla sıkılma çekti. İki hafta ve öz bildirilmiş duygular, kalıcı etkilere dair iddiaları sınırlar.
 
 Geri bildirim, tek bir olay değil, birbiriyle etkileşen parçalardan oluşan bağlı bir sistem olarak en iyi anlaşılır; bunların her biri kendi kanıtını taşır:
 
 - **Geri bildirim döngüsü** — geri bildirimin mevcut ile istenen performans arasındaki farkı kapattığı mekanizma; öğrenmeyi yürüten performans → geri bildirim → revizyon → gelişmiş performans döngüsü.
 - **[[ai-feedback-quality|YZ geri bildirim kalitesi]]** — YZ tarafından üretilen geri bildirimin doğruluğu, yararlılığı, zamanlaması ve [[pedagogy|pedagogical]] değeri; sistemin sunum tarafı.
-- **[[feedback-literacy|geri bildirim okuryazarlığı]]** — öğrencilerin geri bildirimi anlamak, değerlendirmek ve üzerine hareket etmek için gereken yetenekler ve eğilimler; sistemin kullanım tarafı.
+- **[[feedback-literacy|Geri bildirim okuryazarlığı]]**, öğrenenlerin öneriyi yorumlamak, yargılamak ve üzerine hareket etmek için başvurduğu yetenekleri ve eğilimleri kapsar.
+- **[[dialogic-feedback|Diyalog temelli geri bildirim]]**, öğrenenin sorusunun ya da yeni denemesinin değerlendiricinin önerdiğini değiştirmesine izin verir.
+- **[[feedback-uptake|Geri bildirim kullanımı]]** belirli bir yanıtı ilgilendirir. Örneğin bir öğrenci, bir kaynağı denetledikten sonra önerilen bir yeniden yazımı reddedebilir.
+- **[[evaluative-judgment|Değerlendirici yargı]]**, öğrencilerin bir değişikliğin işi daha iyi yapıp yapmadığına karar vermesine yardımcı olur. [[check-learning-after-ai-feedback|Taze bir örnek]], aynı sorunu istem olmadan tanıyıp tanımadıklarını gösterebilir.
 - **[[formative-assessment|biçimlendirici değerlendirme]]** — geri bildirimin yalnızca yargılamak yerine öğrenme sürerken onu geliştirmek için kullanıldığı değerlendirme bağlamı.
 - **[[peer-assessment|akran değerlendirmesi]]** — [[learners|öğrenenler]] arasında değiş tokuş edilen geri bildirim; giderek YZ ile güçlendirilen ve geri bildirim okuryazarlığının geliştirildiği bir alan.
 - **[[automated-assessment|otomatik değerlendirme]]** — [[automated-essay-scoring|automated essay scoring]] güven duygusu bilincine sahip kısa cevap puanlamaya kadar YZ kaynaklı puanlama ve geri bildirim.
@@ -83,7 +88,9 @@ Alıcılar kaynağı değil, düzenlemeyi sıralar. Üç kampüste yedi puanlık
 
 - **İlişkisel ceza ölçülebilir ve nitelikten ayrılabilir.** 287 yazarla yürütülen üç kollu bir [[rct|RKÇ]]’de YZ ve öğretim elemanı geri bildirimi revize edilmiş kompozisyon niteliğini eşit düzeyde yükseltmiş (*d* = 0.60 ve 0.59), ancak öğretim elemanı geri bildirimi algılanan ilişkisellik üzerinden [[motivation|içsel motivasyonu]] yükseltmiştir ([[liu-ai-generated-teacher-feedback-writing-motivation-rct-2026|Liu ve Shi (2026)]]).
 
-Luo ve Eaton’un politika incelemesi aynı noktayı netleştiriyor: en üst sıralarda yer alan 50 üniversiteden yalnızca 14’ünde öğretmenlerin geri bildirimde YZ kullanımına ilişkin özel yönergeler vardı ve öğrenciler açıklanmayan YZ geri bildirimini “içten olmayan” olarak nitelendirdi; bu da şeffaflık ve onamı nezaket kurallarından çok etik uygulamanın önkoşulu haline getiriyor ([[luo-eaton-ai-student-feedback-ethics-2026|Luo & Eaton (2026)]]).
+Öğrenci de aynı konumu doldurabilir. [[elkhodr-eliciting-student-authority-over-feedback-2026|Elkhodr ve Gide (2026)]], Uygula–Eleştir–Sentezle dizisi olarak yapılandırılmış lisansüstü bir Sistem Analizi ve Tasarımı değerlendirmesinden sekiz grup gönderisini inceledi: öğrenciler, üretken YZ aktörü onları bir müşterinin Bilgi İşlem Müdürü (CTO) olarak incelemeden önce eserler kurar, ardından ne kabul, ne değiştirir ya da ne reddettiklerini yazılı olarak gerekçelendirmek zorundadır. Gerekçeler öğrenci yetkesini görünür kılmış ve grupların önerileri kapsam, platform, risk önceliği, mevzuata uygunluk ve aşamalandırma gerekçeleriyle reddettiğini, boyun eğmediğini göstermiştir; öğrenci literatür sentezleri ayrıca YZ özetlerinde eksik olan ölçeklenebilirlik, yönetişim, denetlenebilirlik ve çalışma zamanı sınırlarını belirlemiştir.
+
+Luo ve Eaton’un [[educational-policy-ai|politika]] incelemesi aynı noktayı netleştiriyor: en üst sıralarda yer alan 50 üniversiteden yalnızca 14’ünde öğretmenlerin geri bildirimde YZ kullanımına ilişkin özel yönergeler vardı ve öğrenciler açıklanmayan YZ geri bildirimini “içten olmayan” olarak nitelendirdi; bu da şeffaflık ve onamı nezaket kurallarından çok [[ethics|etik]] uygulamanın önkoşulu haline getiriyor ([[luo-eaton-ai-student-feedback-ethics-2026|Luo & Eaton (2026)]]).
 
 LearnLens bu aracılığı bir mekanizmaya dönüştürüyor: öğretmenin düzenlemesini bir düzeltmeden çok memnuniyetsizlik sinyali olarak ele alıyor, hızlı cevabı döndürmek yerine daha derin bir yansıtmaya ek hesaplama gücü harcıyor ve öğretmenlerin ödev başına medyan süresi 10–30 dakikadan beşin altına düştü ([[zhao-learnlens-feedback-educators-loop|Zhao et al. (2025)]]).
 
@@ -117,11 +124,13 @@ YZ geri bildirimi birbirinin oyununu yükselten üç önemli yönde değiştirir
 
 - **Rol duyarlı geri bildirim.** [[yasar-llms-iterative-pedagogical-design-2026|Yaşar et al. (2026)]], aynı LLM’den aynı öğrenci ürününü farklı rollerde — öğretim elemanı, akran değerlendirici, hibe değerlendirici — değerlendirmesi için [[prompt-engineering|prompting]] verildiğinde nitelikleri farklı geri bildirim üretildiğini gösterdi: öğretim elemanları teşvik edici ve sürece yönelikti, akranlar destekleyici ve konuşma diline yakındı, hibe değerlendiriciler resmî ve sonuç odaklıydı. Bu farklılıklar yalnızca üslupsal değil epistemikti; tasarım uygulamasının farklı yönlerini öne çıkardılar — bu, rol duyarlı istek metinlerinin tek bir jenerik yanıt yerine role duyarlı değerlendirici geri bildirim üretebildiğinin kanıtıdır.
 
-- **İş bölümü aşamaya özgüdür.** Rastgele atanmalı bir tasarım düşüncesi deneyinde, GenAI geri bildirimi, öğrencilerin zamanlılığı ve [[privacy|gizliliği]] önemsediği empati aşamasında daha büyük kazanımlar üretirken; öğretim elemanları, bağlamsal oturmanın önemli olduğu prototip aşamasında daha büyük kazanımlar üretti ([[fei-hybrid-intelligence-feedback-design-thinking-2026|Fei, 2026]]).
+- **İş bölümü aşamaya özgüdür.** Rastgele atanmalı bir [[design-thinking|tasarım düşüncesi]] deneyinde, GenAI geri bildirimi, öğrencilerin zamanlılığı ve [[privacy|gizliliği]] önemsediği empati aşamasında daha büyük kazanımlar üretirken; öğretim elemanları, bağlamsal oturmanın önemli olduğu prototip aşamasında daha büyük kazanımlar üretti ([[fei-hybrid-intelligence-feedback-design-thinking-2026|Fei, 2026]]).
 
-- **Öğretmen geri bildirimi ampirik olarak on türe ayrılabilir.** [[lee-feedback-taxonomy-math-data-mining-2025|Lee ve ark. (2025)]], açık uçlu ortaokul matematik yanıtlarına ilişkin 100 öğretmen yazımı geri bildirim iletisini altı uzman kodlayıcıyla kodlamıştır. 108 boş olmayan değişken üzerinde Promax döndürmeli 12 faktörlü En Küçük Sıra Faktör Analizi ve silhouette ile seçilmiş K-ortalamalar kümelemesi 10 tür vermiştir — Doğrudan Düzeltme, Hedefli Onaylama, İpucu Verme, Sözel Olmayan Onaylama, Retorik Soru, Çalışmanı Göster, Jenerik Yorum, Doğrudan Eleştiri, Çözümlü Örnek ve Belirsiz Olumluluk. Yaygınlık en büyük kümelerde sırasıyla 26, 16, 4, 2 ve 1 gözlem olarak gerçekleşmiştir.
+- **Öğretmen geri bildirimi ampirik olarak on türe ayrılabilir.** [[lee-feedback-taxonomy-math-data-mining-2025|Lee ve ark. (2025)]], açık uçlu [[secondary-education|ortaokul]] matematik yanıtlarına ilişkin 100 öğretmen yazımı geri bildirim iletisini altı uzman kodlayıcıyla kodlamıştır. 108 boş olmayan değişken üzerinde Promax döndürmeli 12 faktörlü En Küçük Sıra Faktör Analizi ve silhouette ile seçilmiş K-ortalamalar kümelemesi 10 tür vermiştir — Doğrudan Düzeltme, Hedefli Onaylama, İpucu Verme, Sözel Olmayan Onaylama, Retorik Soru, Çalışmanı Göster, Jenerik Yorum, Doğrudan Eleştiri, Çözümlü Örnek ve Belirsiz Olumluluk. Yaygınlık en büyük kümelerde sırasıyla 26, 16, 4, 2 ve 1 gözlem olarak gerçekleşmiştir.
 
 - **Geri bildirim okuryazarlığı ve kalibrasyon ayrı kullanılabilir kaldıraçlardır.** 120 lisans öğrencisiyle, bir Geri Bildirim Okuryazarlığı Senaryosu (Süz–Akıl Yürüt–Eyleme Geç–Denetle) [[writing-education|yazım niteliğini]], etkili kullanımı ve derin revizyonu yükseltirken; bir Değerlendirme–Performans Kalibrasyon Etkinliği [[self-assessment|öz-değerlendirme]] doğruluğunu artırdı ve aşırı özgüveni kıstı; ikisini birleştirmek ise en büyük yazım kazanımlarını ve YZ desteği geri çekildikten sonra en güçlü kalıcılığı üretti ([[rethinking-ai-writing-feedback-literacy|Dai (2026)]]).
+
+- **Diyalog, YZ etiketinden daha önemlidir.** [[shafiee-rad-effects-dialogic-monologic-non-feedback-2026|Shafiee Rad (2026)]], 120 orta düzey İngilizce öğrenenini YZ ya da insanlar tarafından verilen diyalojik veya monolog geri bildirime rastgele atadı. YZ-diyalojik grup konuşma ve geri bildirim okuryazarlığında en çok kazandı, YZ olmayan diyalojik grup YZ-monolog grubunu geride bıraktı ve diyalojik oturumlar daha fazla açıklama isteme, doğrulama ve kendi kendini onarma üretti. Monolog YZ geri bildirimi, geri bildirim okuryazarlığında monolog insan geri bildirimini geride bırakmadı.
 
 - **Açıklık, etkililik değildir.** LLM ile yeniden yazılmış Python hata iletileri, standart yorumlayıcı çıktısından anlamlı biçimde daha okunabilir ve daha az bilişsel açıdan zorlayıcı olarak puanlandı, oysa düzeltme oranında, deneme sayısında veya düzeltme süresinde anlamlı bir kazanç üretmedi ([[llm-adaptive-programming-error-explanations-2026|Moraru, Biswas & Gadiraju (2026)]]).
 
@@ -195,6 +204,22 @@ Geri bildirim, eğitimdeki en sonuç açısından önemli ve en iyi kanıtlanmı
 L2 sentezi, bu hiyerarşiye ampirik bir dayanak verir. 48 kontrollü çalışmada, geri bildirim ve değerlendirme sağlayıcısı olarak konuşlandırılan GenAI en büyük etkiyi üretmiştir (g = 1.15, aykırı değerler çıkarıldıktan sonra g = 0.83); onu etkileşim ortağı (g = 0.81) ve öğretim bütünleştiricisi (g = 0.28) kullanımı izler ([[zhang-genai-l2-learning-meta-analysis-2026|Zhang ve ark., 2026]]).
 
 **Geri bildirim almak duygusal bir emektir ve bu emek kaynağa göre değişir.** Varsayımsal öğretmen, akran ve YZ geri bildirimiyle çalışan 29 Singapur ortaöğretim öğrencisiyle yapılan görüşmelerde, bir yorumu almakla onu kullanmak arasında altı düzenleme stratejisi ortaya çıkmıştır: durumu değiştirme, dikkati yönlendirme, bilişsel değişim, tepkiyi düzenleme, yetkinliği değiştirme ve toplumsal destek arama ([[rasooli-emotional-regulation-feedback-teachers-peers-ai-2026|Rasooli ve ark., 2026]]). Hangisinin ortaya çıktığı öğrenene, geri bildirime, ilişkiye, göreve, öğretmene ve kültürel ortama bağlıydı ve tekdüze değildi: görev değeri, YZ geri bildiriminin hiç okunup okunmayacağını belirlerken uyum kaygısı neredeyse yalnızca öğrencilerin görünür tepkilerini nasıl denetlediğinde görünmüştür. Alıcıyı bilginin akılcı bir uygulayıcısı olarak gören bir geri bildirim tasarımı, duygunun önce ele alındığı adımı atlar.
+
+Leppla, Spanier ve Seibert (2026), SMOKEChem'i 130 ortaöğretim kimya öğrencisiyle pilot olarak uyguladı ve YZ destekli geri bildirim ile akran geri bildiriminin tamamlayıcı olarak algılandığını, dışsal bilişsel yükün düşük ve ilgili bilişsel yükün yüksek olduğunu buldu ([[leppla-smokechem-ai-peer-feedback-argumentation-2026|Leppla ve ark., 2026]]).
+
+## Uygulama için çıkarımlar
+
+Eğitmenler, yorumların YZ'den geldiğini öğrencilere söyleyebilir ve dizide daha sonra bir öğretmen yanıtı tutabilir; çünkü hem kaynak etiketleri hem de kaynakların düzenlenişi öğrencilerin nasıl yanıt verdiğini şekillendirir.
+
+Değerlendirme tasarımcıları, otomatik yorumları kural tabanlı sunumsal ve olgusal doğrulama görevleriyle sınırlayabilir; argümantasyon kaynaklı açıklığı ve yorumsal yargıyı bir insan incelemecisine yükseltebilir.
+
+Eğitmenler, geri bildirimi görmeden önce öğrencilerden bir tahmin kaydetmelerini isteyebilir; çünkü önceki bir tahmine bağlı gerçeğe uygun geri bildirim kalibrasyonu ve davranışı iyileştirir.
+
+Öğretim üyesi geliştiricileri, daha anlaşılır yorumların kullanılacağını varsaymak yerine geri bildirim okuryazarlığı ve kalibrasyon etkinliklerini derslere yerleştirebilir; çünkü öğrenenler geri bildirim üzerine eyleme geçip geçmemede farklılaşır.
+
+Yöneticiler, bu tür yorumlar öğrencilere ulaşmadan önce YZ geri bildiriminin açıklanmasını ve bir öğretmen aracılık adımını zorunlu kılabilir; çünkü gizli makine geri bildirimi güveni zedeler.
+
+Öğretim tasarımcıları, otomatik yazma geri bildirimini bağımsız bir yardımcı olarak sunmak yerine yapılandırılmış taslak ve revizyon döngülerinin içine yerleştirebilir.
 
 ## Yaygın yanlış anlamalar
 

@@ -1,7 +1,7 @@
 ---
 title: Gölge YZ
 created: "2026-11-12T07:49:43-05:00"
-updated: "2026-12-12T17:22:01-05:00"
+updated: "2026-12-26T02:59:36-05:00"
 type: concept
 technology: [generative-ai, llm]
 ethics: [privacy, equity-in-ai-education]
@@ -10,7 +10,7 @@ level: [higher ed, k 12]
 discipline: [information technology]
 confidence: high
 translation_of: concepts/shadow-ai
-source_updated: "2026-12-11T18:44:48-05:00"
+source_updated: "2026-12-15T07:57:47-05:00"
 translation_note: "Bu İngilizce sayfanın bir ana dili konuşanı tarafından gözden geçirilmemiş otomatik çevirisidir."
 contributors: [editor]
 ai_assist:
@@ -38,7 +38,7 @@ connected_articles: [robert-educause-impact-ai-work-higher-education-2026, rames
 
 Benimseme literatürü aynı boşluğa sürekli geri dönüyor. [[robert-educause-impact-ai-work-higher-education-2026|EDUCAUSE'un 1.960 personel ve öğretim üyesi üzerinde yaptığı 2026 anketinde]], %94 son altı ayda iş için YZ araçları kullanmıştı; ancak yalnızca %54 bu kullanımı yönetmek için hazırlanmış politikalardan haberdardı. Yanıt verenlerin kurumlarının neredeyse tamamı, %92'si, işle ilgili bir YZ stratejisi bildirdi; bunun yatırım getirisini ölçen yalnızca %13'tü. Yarısından fazlası, %56'sı, kurumunun sağlamadığı araçları kullandığını söyledi.
 
-Bu birleşim, kağıt üzerinde var olan bir yönetişim yüzeyini ve başka bir yerde var olan bir uygulamayı tarif eder. İnsanlar izin beklemiyor ve birçok kurumda onlardan izin de istenmiyor. Gölge YZ, bir strateji belgesiyle bir sınıf arasındaki boşluğu dolduran şeyin adıdır.
+Bu birleşim, kağıt üzerinde var olan bir [[governance|yönetişim]] yüzeyini ve başka bir yerde var olan bir uygulamayı tarif eder. İnsanlar izin beklemiyor ve birçok kurumda onlardan izin de istenmiyor. Gölge YZ, bir strateji belgesiyle bir sınıf arasındaki boşluğu dolduran şeyin adıdır.
 
 Literatür ahlaki çerçeveyi karmaşıklaştırıyor. [[rameskumar-shadow-ai-legitimized-higher-education-2027|Rameskumar ve arkadaşları]] Almanya'da 20 akademik eğitimciyle görüşme yaparak, informal kullanımın gizli bir nüktedanlık olmadığını, eğitimcilerin kendilerine mesleki terimlerle haklı çıkardıkları bir uygulama olduğunu buldu. [[kelso-unsanctioned-technology-use-educational-institutes-2025|Kelso ve arkadaşları]] 375 eğitimciye anket yaparak 1.373 uygulama ve hizmet adı aldı; bunların 494'ü benzersizdi. [[dangol-relief-or-displacement-teachers-generative-ai-2026|Dangol ve arkadaşları]] kuralları yazmadan önce YZ'yi benimsemiş bir ABD ilçesinde 22 öğretmeni izledi ve onların kendi sınırlarını çizdiğini buldu. Bu kanıtlarda gölge YZ, bir sağlama boşluğunun içeriden görünen hâlidir.
 
@@ -48,7 +48,7 @@ Yakın neden genellikle eksik rehberliktir. Alman çalışmasındaki eğitimcile
 
 Yapısal neden hızdır. Satın alma döngüleri ve politika komiteleri kurumlar tempolarıyla ilerler; model sürümleri satıcılar tempolarıyla. Bir meslektaşın pazartesi günü tanıttığı araç cuma gününe kadar kullanımda olabilir ve onu yakalayacak onay süreci henüz açılmamıştır.
 
-[[motivation|Motivasyonel]] neden yarar olup bu yakın mesafede değildir. ASU anketinde [[pedagogy|pedagojik]] yarar, eğitimcilerin bir araç seçmek için verdikleri seçimlerin 213'ünü oluşturdu; işlevsel rahatlık 155, erişilebilirlik 187 ve maliyet 164 idi. Güvenlik 375'in 24'ü tarafından adlandırıldı. Keşif, satın alma yerine insanlar üzerinden yürüdü: 290'sı araçları meslektaşlarından, 141'i yöneticilerden, 100'ü arama ve 100'ü reklamdan öğrendi.
+[[motivation|Motivasyonel]] neden yarar olup bu yakın mesafede değildir. ASU anketinde [[pedagogy|pedagojik]] yarar, eğitimcilerin bir araç seçmek için verdikleri seçimlerin 213'ünü oluşturdu; işlevsel rahatlık 155, erişilebilirlik 187 ve maliyet 164 idi. Güvenlik 375'in 24'ü tarafından adlandırıldı. Keşif, satın alma yerine insanlar üzerinden yürüdü: 290'sı araçları meslektaşlarından, 141'i [[administrator|yöneticilerden]], 100'ü arama ve 100'ü reklamdan öğrendi.
 
 Maliyet ve erişim kendi satırlarını hak ediyor. Ücretsiz katmanlar, birçok eğitimcinin bir aracı hiç denemesinin ve kurumun bu denemeyi görememesinin nedenidir. Onaylanmış alternatif, bekleyiş listesi olan lisanslı bir koltuk olduğunda, ücretsiz araç o öğretmenin o öğleden sonra ölçtüğü tek ölçüte göre kazanır.
 
@@ -96,16 +96,6 @@ BT ve politika personeli, onayı bir yönlendirme kararına dönüştürebilir. 
 
 Bölüm başkanları, bazı öğretmenlerin sınır geliştirmesini sağlayan ve diğerlerini bu destekten mahrum bırakan meslektaş desteğini inşa edebilir. Personel olarak başlayan boşluk, öğrencilerden yapmaları istenen şeydeki bir farklılığa dönüşür.
 
-## Bağlantılı Kaynaklar
-
-Üç kaynak gölge YZ'ye doğrudan değiniyor ve burada işlenemiyor: iki kapalı erişimli çalışma ve bir ticari makale. Bunlar işlenmek yerine bağlantılanmıştır, bu yüzden buradaki hiçbir iddia bunların bulgularına dayanmaz.
-
-- [Beyond Curiosity: Habit and Organizational Learning Capability as Predictors of Shadow AI](https://doi.org/10.1016/j.chb.2026.109243) — Lovett ve Yang, *Computers in Human Behavior*, makale 109243, Kasım 2026. İş yeri YZ kullanıcıları üzerinde yakın zamanda toplanan anket kanıtı; alışkanlık en büyük göreli önem ağırlığını taşır ve araçlar için kişisel ödeme, yükseltilmiş gölge YZ ile ilişkilendirilir.
-
-- [Shadow AI Isn't a Threat: It's a Signal](https://campustechnology.com/articles/2026/02/04/shadow-ai-isnt-a-threat-its-a-signal.aspx) — Damien Eversmann, *Campus Technology*, Şubat 2026. Yetkisiz kullanımün karşılanmamış bir ihtiyacı bildirdiğini savunan uygulayıcı argümanı: ders planları hazırlayan öğretim üyeleri, bölüm kartlarıyla bulut GPU'larını çalıştıran araştırmacılar ve onaylanmış yol daha yavaş olduğu için hassas verileri tüketici araçlarına yapıştıran personel.
-
-- [Shadow AI, Human Oversight, and Institutional Trust: A Socio-technical Model of Responsible AI Governance in the Public Sector](https://doi.org/10.1007/978-3-032-38498-0_11) — Jonathan ve arkadaşları, Springer, 2026. 214 kamu sektörü çalışanı üzerinde PLS-SEM; gölge YZ'yi, yönetişim koşullarını sorumlu kullanıma bağlayan mekanizma olarak ele alır.
-
 ## Yaygın yanlış anlamalar
 
 **"Gölge YZ, yeni bir adla anılan gölge BT'dir."** Alman çalışması bu ayrımı çizer: gölge BT riskleri altyapıya, gölge YZ riskleri ise içeriğe, yargıya ve üretilen şeyin kaydına bağlıdır.
@@ -117,3 +107,13 @@ Bölüm başkanları, bazı öğretmenlerin sınır geliştirmesini sağlayan ve
 **Öğrenciler ona farklı biçimde ulaşır.** Liverpool görüşmelerinde öğrenciler Grammarly'yi bir [[generative-ai|YZ aracı]] değil, dilbilgisi ve cila aracı olarak adlandırdı ve rapor, birçok öğrencinin böyle bir yazılımın YZ içerdiğini hiç bilmeyebileceğini not eder; dolayısıyla bir [[ai-use-disclosure|açıklama]] yükümlülüğünü tetikleyen kullanım, kimse onu YZ kullanımı olarak tanımadan gerçekleşebilir. Yedi görüşme ve 331 serbest metin yorumu sorunun boyutunu ölçemez; mekanizmayı yerleştirirler, ki bu gizleme değil tanım boşluğudur. Araç hiçbir zaman onaylanmamıştı ve kimse onu saklamaya karar vermedi ([[hands-ai-or-nay-student-benefits-limitations-2026|Hands ve ark., 2026]]).
 
 **"Farkındalık eğitimi bunu çözer."** %94 araçları kullandı ve %54 politikayı biliyordu; bu 40 puanlık boşluk, insanlara söylendiğinde kapanmadı. Onu kapatan şey, onay yolunun kısa olduğu kullanılabilir bir alternatiftir.
+
+## Bağlantılı Kaynaklar
+
+Üç kaynak gölge YZ'ye doğrudan değiniyor ve burada işlenemiyor: iki kapalı erişimli çalışma ve bir ticari makale. Bunlar işlenmek yerine bağlantılanmıştır, bu yüzden buradaki hiçbir iddia bunların bulgularına dayanmaz.
+
+- [Beyond Curiosity: Habit and Organizational Learning Capability as Predictors of Shadow AI](https://doi.org/10.1016/j.chb.2026.109243) — Lovett ve Yang, *Computers in Human Behavior*, makale 109243, Kasım 2026. İş yeri YZ kullanıcıları üzerinde yakın zamanda toplanan anket kanıtı; alışkanlık en büyük göreli önem ağırlığını taşır ve araçlar için kişisel ödeme, yükseltilmiş gölge YZ ile ilişkilendirilir.
+
+- [Shadow AI Isn't a Threat: It's a Signal](https://campustechnology.com/articles/2026/02/04/shadow-ai-isnt-a-threat-its-a-signal.aspx) — Damien Eversmann, *Campus Technology*, Şubat 2026. Yetkisiz kullanımün karşılanmamış bir ihtiyacı bildirdiğini savunan uygulayıcı argümanı: ders planları hazırlayan öğretim üyeleri, bölüm kartlarıyla bulut GPU'larını çalıştıran araştırmacılar ve onaylanmış yol daha yavaş olduğu için hassas verileri tüketici araçlarına yapıştıran personel.
+
+- [Shadow AI, Human Oversight, and Institutional Trust: A Socio-technical Model of Responsible AI Governance in the Public Sector](https://doi.org/10.1007/978-3-032-38498-0_11) — Jonathan ve arkadaşları, Springer, 2026. 214 kamu sektörü çalışanı üzerinde PLS-SEM; gölge YZ'yi, yönetişim koşullarını sorumlu kullanıma bağlayan mekanizma olarak ele alır.

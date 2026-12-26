@@ -1,7 +1,7 @@
 ---
 title: "Eğitimde Yapay Zeka Araştırma Literatüründeki Kayda Değer Boşluklar Nelerdir?"
 created: "2026-10-14T21:30:00-04:00"
-updated: "2026-12-16T21:11:41-05:00"
+updated: "2026-12-26T02:59:36-05:00"
 connected_faqs: [reporting-interpreting-aied-research, evaluating-ai-interventions-methods, equity-ethics-pedagogical-safety-research]
 weight: 45
 type: faq
@@ -15,7 +15,7 @@ level: [higher ed]
 page_kind: [evaluation]
 methods: [ai-ed-evaluation, research-methods-aied]
 translation_of: faqs/research-gaps-aied
-source_updated: "2026-12-16T03:20:22-05:00"
+source_updated: "2026-12-22T08:30:00-05:00"
 translation_note: "Bu İngilizce sayfanın bir ana dili konuşanı tarafından gözden geçirilmemiş otomatik çevirisidir."
 contributors: [editor]
 ai_assist:
@@ -168,6 +168,8 @@ Bir çalışmayı yeniden kurmak, modelin yanı sıra öğretim düzenlemesini d
 Sentez de aynı özeni gerektirir. [[meta-analysis-systematic-review|Meta Analiz ve Sistematik Derleme]], zayıf birincil çalışmaları, yayın yanlılığını, heterojen müdahaleleri ve bağdaşmayan çıktıları birleştirilmiş sonuçların sınırları olarak sıralıyor ve tek bir ortalama "YZ etkisi" eğitimcilerin ihtiyaç duyduğu ayrımları gizler. İncelemeler destekli performansı bağımsız öğrenmeden ayırmalı, müdahale türlerini ve karşılaştırma koşullarını birbirinden ayırmalı ve kodlama kararlarını denetlenebilir kılmalıdır.
 
 Sentez yazınının kendisi de bir boşluktur. [[oneill-presumed-effective-meta-analysis-2026|O'Neill'in (2026) adli denetimi]], yüksek etkili 14 [[meta-analysis-systematic-review|meta-analizin]] hiçbirinin iddiaları için geçerli bir temel sağlamadığını buldu. Tutarlı bir yapı yok: araç tek bir müdahale olarak ele alınmış, çok boyutlu çıktılar birleştirilmiş. Yayın yanlılığı 14'ünün tamamında geçersiz biçimde değerlendirilmiş. Bildirilen I², bunu bildiren her analizde %77,2 ile %94,4 arasında değişiyor ve 13 analizden 12'sinde %80'in üzerinde. Rastgele incelenen birincil çalışmaların %61'i geçerlik kaygıları taşıyordu. O 14 analiz yaklaşık 16 ayda 2.000'in üzerinde atıf topladı ve geri çekilmiş bir meta-analiz, geri çekilme sonrası onu atıflayan makalelerin %60'ında hiçbir not düşülmeden yetkili kaynak olarak anılmaya devam etti. Özeti "YZ eğitimi"nin büyük bir etkisini duyuran, ama gerçekte öğrencilere YZ'yi öğretmeyi ölçen, denetlenmiş bir başka meta-analize atıf yapan 14 makaleden yalnızca 2'si onu uygun biçimde atıfladı, 8'i onu YZ entegre etmenin öğrenmeyi iyileştirdiğine dair kanıt olarak okudu ve 4'ü başka biçimlerde yanlıştı. Denetim, dergilerden meta-analizler için tam veri şeffaflığı (arama protokolleri, kodlanmış çalışma özellikleri, çıkarılmış istatistikler, analiz kodu) talep etmelerini, editörlerden bir yayın geçmişini inceleme yeterliğinin kanıtı saymamalarını ve geri çekilmelerin bir makalenin keşfedildiği, dışa aktarıldığı veya atıflandığı her yerde görünür olmasını istiyor. Yinelenebilirlik yalnızca bireysel çalışmayı değil, sentez zincirini de kapsar.
+
+Sentezler arasındaki örtüşme de ilgili bir boşluktur. [[otto-fragmented-yet-concentrated-meta-analysis-overlap-2026|Otto (2026)]], nicel öğrenme etkileri üzerine ERIC dizinli 11 meta-analizi haritalandırdı: 307 inceleme yayını görünümü 197 benzersiz yayına indirgendi, 13'ü en az dört meta-analizde, biri ise sekizinde göründü. Analiz betimleyicidir ve istatistiksel bağımlılığı ya da birleştirilmiş etkiler üzerindeki etkiyi tahmin etmez; ancak bir dizi ayrı meta-analizin neden bir dizi bağımsız yineleme sayılamayacağını gösterir. Daha fazla sentez, zorunlu olarak daha fazla kanıt anlamına gelmez.
 
 Sınıf düzeyindeki sürümü isteyen eğitmenler [[evaluating-ai-interventions-methods|bir eğitmen YZ i̇le i̇lgili müdahaleleri değerlendirmek i̇çin hangi ölçütleri]] sayfasını izleyebilir.
 

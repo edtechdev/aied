@@ -1,7 +1,7 @@
 ---
 title: "Notanın Öğrencinin Ne Bildiği ya da Ne Yapabildiği Konusunda Hâlâ Savunulabilir Bir Şey Söylemesi İçin Değerlendirmeyi Nasıl Yeniden Tasarlarım?"
 created: "2026-10-14T10:36:01-04:00"
-updated: "2026-12-16T21:11:41-05:00"
+updated: "2026-12-26T02:59:36-05:00"
 type: faq
 connected_faqs: [should-we-use-ai-detectors, reduce-ai-cheating, writing-instruction-ai-best-practices, course-ai-policy, evidence-against-ai-detectors-education]
 connected_resources: [georgia-tech-academic-ai-playbook]
@@ -11,7 +11,7 @@ weight: 84
 audience: [instructors, assessment designers]
 assessment: [assessment, assessment-validity, authentic-assessment, academic-integrity]
 translation_of: faqs/redesign-assessment-ai-era
-source_updated: "2026-12-16T11:29:00-05:00"
+source_updated: "2026-12-22T12:57:52-05:00"
 translation_note: "Bu İngilizce sayfanın bir ana dili konuşanı tarafından gözden geçirilmemiş otomatik çevirisidir."
 contributors: [editor]
 ai_assist:
@@ -50,6 +50,8 @@ Kısa yanıt: notun neyin kanıtı olması gerektiğine karar verin, ödevde ö�
 ## Notun neyin kanıtı olduğuna karar verin
 
 Notun hangi yetkinliği temsil etmesi gerektiğini açıkça belirterek başlayın. Bir öğrencinin bağımsız olarak ne yapabildiğini mi, YZ ile uygun biçimde neyi başarabildiğini mi, YZ’yi değerlendirme ve yönlendirme yeteneğini mi, yoksa bunların bir bileşimini mi değerlendiriyorsunuz? [[assessment-validity|Değerlendirme geçerliliği]] bunu bir geçerlilik sorunu olarak ele alır: cilalanmış bir ürün artık öğrencinin, o ürünün görünürde sergilediği yetkinliğe sahip olduğunun yeterli kanıtı değildir. Bu, aynı argümanın değerlendirme tarafındaki yarısıdır; yaptırım tarafındaki yarısı [[reduce-ai-cheating|kursumda YZ ile aldatmayı nasıl azaltabilirim?]] sayfasındadır ve genel geçerlilik çerçevesi [[evaluating-ai-interventions-methods|bir eğitmen YZ i̇le i̇lgili müdahaleleri değerlendirmek i̇çin hangi ölçütleri]] boyunca uzanır.
+
+[[weidlich-inference-at-risk-assessment-validity-2026|Weidlich (2026)]] bu ifadeyi beş adımlı bir geçerlilik rutinine dönüştürür. Yüksek bir notun temsil ettiği iddiayı belirtin, bu iddianın geçerli olması gereken YZ koşullarını yazın, tehdit altındaki çıkarımı belirleyin, bu çıkarımı koruyacak bir yeniden tasarım seçin ve yeniden tasarımın başka yerde neyi zayıflattığını kontrol edin. YZ koşulları ifadesi değerlendirme rejimini, risk düzeyini, onaylı araçları ve erişimi, izin verilen işlevleri, şeffaflığı, doğrulamayı, puanlama kuralını, eşitlik hükümlerini, veri kısıtlarını ve gözden geçirme tetikleyicisini kapsar. Matris burada yararlıdır çünkü tek bir makaleden bağımsız akıl yürütmeyi, YZ destekli analizi, yazma akıcılığını, hedef bağlam yetkinliğini ya da biçimlendirici kullanımı desteklemesi istenebilir ve her biri farklı kanıt gerektirir.
 
 Yanıtı izlencede, ödev kâğıdında ve rubrikte söyleyin. Öğrenciler üç belge okur ve en belirgin olana uyar. “YZ kullanımına atıfla izin verilir” neyi ölçtüğünüzün bir ifadesi değildir ve öğrenciye izin verilen kullanımın notlandırdığınız şeyi zayıflatıp zayıflatmadığını anlamanın hiçbir yolunu vermez.
 

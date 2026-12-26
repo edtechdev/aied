@@ -8,7 +8,7 @@ page_kind: [evaluation]
 confidence: high
 methods: [usability-research]
 translation_of: concepts/usability-research
-source_updated: "2026-12-05T05:43:16-05:00"
+source_updated: "2026-12-21T22:54:42-05:00"
 translation_note: "Bu İngilizce sayfanın bir ana dili konuşanı tarafından gözden geçirilmemiş otomatik çevirisidir."
 contributors: [editor]
 ai_assist:
@@ -26,12 +26,12 @@ ai_assist:
     agent: hermes-agent
 connected_concepts: [research-methods-aied, qualitative-research, human-ai-collaboration, student-experience, ai-ed-evaluation, learning-design, design-thinking, intelligent-tutoring]
 connected_articles: [icub-humanoid-storytelling-llm-hri-2025, rhaimi-productivemath-2025, supplynet-visual-exploratory-learning, anvil-ai-educational-animations, code-anchor-multi-view-visualization, learn-framework-responsible-genai-pbl-2026, feedback-futures-genai, llm-chatbots-cs-multiple-choice, conversational-ai-agents-umbrella-review-2026, aref-designed-to-fail-agent-usability-typology-2026, woollaston-tammy-usability-effectiveness-translation-practice-2026]
-updated: "2026-12-12T17:13:42-05:00"
+updated: "2026-12-26T02:59:36-05:00"
 ---
 
 *Bu İngilizce sayfanın bir ana dili konuşanı tarafından gözden geçirilmemiş otomatik çevirisidir.*
 
-> **Kullanılabilirlik araştırması** — kullanıcıların bir yazılım sistemiyle ve onun kullanılabilirliği, faydalılığı ve kullanıcı deneyimi (UX) ile nasıl etkileşime girdiğinin ampirik çalışması. İnsan-bilgisayar etkileşiminden (HCI) derlenen kullanılabilirlik araştırması, bir YZ eğitim aracının kullanılabilir, öğrenilebilir, verimli ve tatmin edici olup olmadığını değerlendirir — öğrenenlerin onu gerçekten benimseyip ondan yararlanıp yararlanmadığını belirleyen nitelikler. Öğrenme olgularına dair [[qualitative-research|niteliksel soruşturma]] ve [[quantitative-research|niceliksel etkililik]] ile ayrı ama bütünleyicidir: kullanılabilirlik araştırması, öncelikle *kişi ile sistem arasındaki etkileşime* odaklanır, tek başına öğrenme çıktılarına değil.
+> **Kullanılabilirlik araştırması** — kullanıcıların bir yazılım sistemiyle ve onun kullanılabilirliği, faydalılığı ve kullanıcı deneyimi (UX) ile nasıl etkileşime girdiğinin ampirik çalışması. İnsan-bilgisayar etkileşiminden (HCI) derlenen kullanılabilirlik araştırması, bir YZ eğitim aracının kullanılabilir, öğrenilebilir, verimli ve tatmin edici olup olmadığını değerlendirir — [[learners|öğrenenlerin]] onu gerçekten benimseyip ondan yararlanıp yararlanmadığını belirleyen nitelikler. Öğrenme olgularına dair [[qualitative-research|niteliksel soruşturma]] ve [[quantitative-research|niceliksel etkililik]] ile ayrı ama bütünleyicidir: kullanılabilirlik araştırması, öncelikle *kişi ile sistem arasındaki etkileşime* odaklanır, tek başına öğrenme çıktılarına değil.
 
 ## Üzerine Düşünülmesi Gereken Sorular
 
@@ -44,16 +44,18 @@ updated: "2026-12-12T17:13:42-05:00"
 
 ## Giriş
 
-Kullanılabilirlik ve UX araştırması şu gibi sorulara yanıt verir: Öğrenciler bu YZ öğretmenini nasıl kullanacaklarını çıkarabiliyor mu? YZ aracı kafa karıştırıcı, hayal kırıklığı yaratan ya da hataya açık mı? Öğretmenlerin ya da öğrenenlerin iş akışına uyuyor mu? Bu sorular, etkililik çalışmalarında ölçülen [[learning-gains|öğrenme kazanımlarının]] (ya da onun yokluğunun) önkoşuludur — ve bazen onun gizli nedenidir. Pedagojik açıdan sağlam ama kullanılamaz bir YZ aracı uygulamada başarısız olacaktır; kullanılabilirlik kanıtı bunun nedenini açıklar.
+Kullanılabilirlik ve UX araştırması şu gibi sorulara yanıt verir: Öğrenciler bu YZ öğretmenini nasıl kullanacaklarını çıkarabiliyor mu? YZ aracı kafa karıştırıcı, hayal kırıklığı yaratan ya da hataya açık mı? [[teacher-role|Öğretmenlerin]] ya da öğrenenlerin iş akışına uyuyor mu? Bu sorular, etkililik çalışmalarında ölçülen [[learning-gains|öğrenme kazanımlarının]] (ya da onun yokluğunun) önkoşuludur — ve bazen onun gizli nedenidir. Pedagojik açıdan sağlam ama kullanılamaz bir YZ aracı uygulamada başarısız olacaktır; kullanılabilirlik kanıtı bunun nedenini açıklar.
 
 ## Çekirdek yöntemler
 
-- **Sesli düşünme protokolleri.** Kullanıcılar görevleri yerine getirirken düşüncelerini sesli olarak ifade eder; kavrayışı, kafa karışıklığını ve zihinsel modelleri gerçek zamanlı ortaya koyar. [[code-anchor-multi-view-visualization|Çok görünümlü kod görselleştirmeleri üzerine bir çalışma]] ve [[learn-framework-responsible-genai-pbl-2026|LEARN çerçevesi]], öğrenenlerin YZ destekli araçlara nasıl anlam yüklediğini anlamak için sesli düşünmeyi kullanır; [[feedback-futures-genai|geri bildirim gelecekleri]], öğrenenlerin YZ tarafından üretilen geri bildirimi nasıl işlediğini inceler.
+- **Sesli düşünme protokolleri.** Kullanıcılar görevleri yerine getirirken düşüncelerini sesli olarak ifade eder; kavrayışı, kafa karışıklığını ve zihinsel modelleri gerçek zamanlı ortaya koyar. [[code-anchor-multi-view-visualization|Çok görünümlü kod görselleştirmeleri üzerine bir çalışma]] ve [[learn-framework-responsible-genai-pbl-2026|LEARN çerçevesi]], öğrenenlerin YZ destekli araçlara nasıl anlam yüklediğini anlamak için sesli düşünmeyi kullanır; [[feedback-futures-genai|geri bildirim gelecekleri]], öğrenenlerin YZ tarafından üretilen [[feedback|geri bildirimini]] nasıl işlediğini inceler.
 - **Kullanıcı çalışmaları.** Yapılandırılmış görev temelli değerlendirmeler, verimliliği, hata oranlarını, tatmini ve tamamlamayı ölçer. [[rhaimi-productivemath-2025|ProductiveMath]], [[generative-ai|üreten YZ’ye]] dayalı bir uygulamanın [[productive-failure|verimli başarısızlık]] öğretimini desteklemedeki kullanılabilirliğini değerlendirir; [[supplynet-visual-exploratory-learning|SupplyNet]], görsel keşifçi bir öğrenme aracı üzerine bir kullanıcı çalışması yürütür; [[llm-chatbots-cs-multiple-choice|Bilgisayar bilimlerinde çoktan seçmeli LLM sohbet robotları]], etkileşim kalitesini değerlendirir.
-- **Görüşmeler ve gözlem.** Niteliksel kullanılabilirlik görüşmeleri ve gözlem, kullanıcı deneyimini, tercihleri ve sorun noktalarını yakalar. [[icub-humanoid-storytelling-llm-hri-2025|Hikâye anlatan bir insansı robot üzerine kullanılabilirlik çalışması]], [[parents-and-families|ebeveynlerin]] robotun bir çocukla etkileşime girmesine izin verip vermeyeceklerini sormak için yapılandırılmış değerlendirme kullanır; [[genai-architectural-design-studios|Tasarım stüdyolarında YZ]], özgün tasarım işinde YZ kullanan öğrencileri gözler ve görüşür.
+- **Görüşmeler ve gözlem.** Niteliksel kullanılabilirlik görüşmeleri ve gözlem, kullanıcı deneyimini, tercihleri ve sorun noktalarını yakalar. [[icub-humanoid-storytelling-llm-hri-2025|Hikâye anlatan bir insansı robot üzerine kullanılabilirlik çalışması]], [[parents-and-families|ebeveynlerin]] [[educational-robotics|robotun]] bir çocukla etkileşime girmesine izin verip vermeyeceklerini sormak için yapılandırılmış değerlendirme kullanır; [[genai-architectural-design-studios|Tasarım stüdyolarında YZ]], özgün tasarım işinde YZ kullanan öğrencileri gözler ve görüşür.
 - **Sistematik kullanılabilirlik değerlendirmesi.** Sezgisel değerlendirme, bilişsel gezinme ve anket temelli UX ölçütleri (örneğin SUS), kullanılabilirliği kurulmuş ölçütlere karşı sistematik biçimde değerlendirir.
 
 ## Kullanılabilirlik araştırması bilgi tabanında nasıl görünüyor
+
+Bir çeviri alıştırması sohbet robotu neredeyse tüm etkileşimlerde geçerli ipuçları ve geri bildirim verdi, ancak kullanılabilirlik sinyalleri yeterlik kazanımlarına dönüşmedi. [[woollaston-tammy-usability-effectiveness-translation-practice-2026|Woollaston ve ark. (2026)]], TAMMY'nin Japon lise İngilizce öğrenenleriyle gönüllü kullanımını izledi; sohbet kaydı analizini, teknoloji kabul anketini ve okul testlerinin öncesi-sonrası puanlarını birleştirdi. Öğrenenler robotu arkadaş canlısı ve kullanımı kolay buldu; yüksek ve düşük kullanım grupları benzer miktarlarda ilerledi. Yavaş yanıtlar, hatalar ve kaybolan sohbet geçmişi en sık istenen iyileştirmelerdi. Çalışma randomize atama yerine kullanım grupları kullandı.
 
 - **YZ öğrenme aracı değerlendirmesi.** [[rhaimi-productivemath-2025|ProductiveMath]], [[supplynet-visual-exploratory-learning|SupplyNet]] ve [[anvil-ai-educational-animations|eğitim animasyonları]], kullanılabilirlik ve UX açısından değerlendirilir.
 - **İnsan-robot ve [[conversational-ai|konuşma tabanlı YZ]] etkileşimi.** [[icub-humanoid-storytelling-llm-hri-2025|İnsansı hikâye anlatma çalışması]], [[llm|büyük dil modelleri]] destekli etkileşimin açık bir kullanılabilirlik çalışmasıdır; [[conversational-ai-agents-umbrella-review-2026|konuşma tabanlı YZ etmenleri üzerine bir şemsiye derleme]], kullanılabilirlik ve etkileşim kalitesini yinelenen bir tema olarak belirler.
@@ -70,6 +72,18 @@ Kullanılabilirlik araştırması, veri toplama yöntemlerini [[qualitative-rese
 
 - **Güçlü yönleri:** benimsemeyi ve öğrenmeyi engelleyen kullanılabilirlik engellerini doğrudan belirler; uygulamaya dönük tasarım rehberliği üretir; bir aracın neden kullanımda işe yaradığını ya da başarısız olduğunu açıklayarak etkililik ve niteliksel araştırmayı bütünler; büyük deneylere kıyasla nispeten hızlı ve ucuzdur.
 - **Sınırlılıkları:** kullanılabilirlik bulguları öğrenme etkilerini kurmaz (kullanılabilir bir araç hâlâ öğretemeyebilir); küçük örneklemler ve göreve özgü ortamlar genellenebilirliği sınırlar; öz bildirim tatmini nesnel performanstan ayrışabilir; araştırmacı ve görev tasarımına bağımlılık vardır.
+
+## Uygulama için çıkarımlar
+
+Öğretim tasarımcıları, kavram hâlâ açıkken gerçek kullanıcılarla kısa bir sesli düşünme oturumu yürütebilir. Kararlar sabitlendikten sonra gelen bir bulgu, genellikle acele bir yamayla ya da rafa kaldırmayla sonuçlanır.
+
+Eğitmenler bir aracı onay puanlarına göre değil, öğrenme kanıtına göre yargılayabilir. Kullanılabilirlik anketindeki yüksek puan ve sıcak öğrenci yorumları etkileşimi betimler; hiçbiri anlayışın değiştiğini göstermez.
+
+Öğretim üyesi geliştiricileri terk etmeyi bir motivasyon sorunu değil, arayüz hakkında geri bildirim olarak okuyabilir, çünkü kimsenin açmadığı bir araç ölçülebilir hiçbir etki üretemez. Kaçınılabilir bir maliyetten sonra bırakan öğrenci, tasarımcıya anketin kaçırdığı bir şeyi söylüyordur.
+
+Araştırmacılar bir karşılaştırmayı yürütmeden önce denklik marjını belirleyebilir, çünkü bağlamlar arasındaki anlamlı olmayan farklar bağlamların denk olduğunu göstermez. Değerlendirici düzeyindeki varyansı birleştirilmiş uyumun yanında bildirmek, uzman panelinin rakamını dürüst tutar.
+
+Değerlendirme liderleri kullanılabilirlik ve öğrenme ölçümlerini aynı çalışmada tutup ikisini de bildirebilir, çünkü kullanılabilirlik kanıtı bir etkinin neden göründüğünü ya da görünmediğini açıklar.
 
 ## Yaygın yanlış anlamalar
 

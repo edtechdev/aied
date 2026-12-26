@@ -1,7 +1,7 @@
 ---
 title: Psikoloji Eğitimi
 created: "2026-11-17T06:03:44-05:00"
-updated: "2026-12-12T18:00:00-05:00"
+updated: "2026-12-26T02:59:36-05:00"
 type: concept
 foundations: [ai-literacy, critical-thinking]
 pedagogy: [student-ai-interaction]
@@ -14,7 +14,7 @@ connected_concepts: [social-sciences-education, humanities-education, ai-literac
 connected_articles: [richmond-nicholls-genai-psych-feedback-ai-literacies, baudin-ai-generated-mcq-psychology-exams-2025, ai-tutor-statistical-programming-adoption-2026, akkurt-counselor-trainees-chatgpt-simulated-client-2025, armagan-bogatekin-ai-attitudes-psychology-trainees-2026, mental-health-literacy-students-llms-2026, reed-ai-literacy-ethical-judgment-scenarios-2026, critical-genai-use-predictors, hu-psychological-predictors-continued-chatgpt-use-2026, hawkins-feedback-literacy-ai-essay-writing, burke-ai-proliferation-college-students-replication-2026, integrating-generative-ai-in-psychology-courses, bernal-suarez-virtual-patient-suicide-risk-assessment-2026, toffolo-critical-ai-engagement-sotl-2026, li-resistance-feedback-counselor-training-2026, graham-virtual-client-simulation-psychology-2026]
 connected_resources: [integrating-generative-ai-in-psychology-courses]
 translation_of: concepts/psychology-education
-source_updated: "2026-12-04T10:35:49-05:00"
+source_updated: "2026-12-25T08:25:55-05:00"
 translation_note: "Bu İngilizce sayfanın bir ana dili konuşanı tarafından gözden geçirilmemiş otomatik çevirisidir."
 contributors: [editor]
 ai_assist:
@@ -34,7 +34,7 @@ ai_assist:
 
 ## Düşünülmesi Gerekenler
 
-- Psikoloji öğrencileri yükseköğretimde davet edilmesi en kolay örneklemdir, bu yüzden "öğrenciler ve YZ" üzerine çalışmaların çoğu aslında psikoloji öğrencileri üzerine çalışmalardır. Bir katılımcı havuzundan gelen bulgu size kendi dersiniz hakkında ne söyleyebilir, ne söyleyemez?
+- Psikoloji öğrencileri yükseköğretimde davet edilmesi en kolay örneklemdir, bu yüzden "[[student-ai-interaction|öğrenciler ve YZ]]" üzerine çalışmaların çoğu aslında psikoloji öğrencileri üzerine çalışmalardır. Bir katılımcı havuzundan gelen bulgu size kendi dersiniz hakkında ne söyleyebilir, ne söyleyemez?
 - Üretilmiş bir madde bankası, neredeyse yalnızca hatırlamayı ölçen maddeler içerirken kabul edilebilir düzeyde güvenilir olabilir. Öğrencilerinizin alacağı not için hangisi daha önemlidir: notların tutarlı olması mı, yoksa maddelerin derecenin iddia ettiği şeyi ölçmesi mi?
 - R-Tutor çalışması, bir istatistik dersinde bir modeli yanıt vermek yerine yönlendirmeye yönlendirir. Öğretmen yanıtı vermediğinde, yanıt veren bir [[conversational-ai|sohbet robotunun]] öğretmediği neyi öğretiyor olabilir?
 - Danışmanlık adayları, her şeye onaylayan, duygusal olarak düz ve kültürel açıdan nötr bir simüle müşteriyle çalıştı. Bu üç özellikten hangisi bir adayın ilk gerçek seansında sizi en çok endişelendirir ve neden?
@@ -48,7 +48,7 @@ Psikoloji bu literatürde alışılmadık bir konumdadır. Disiplinin yöntemler
 
 ## Psikolojinin literatüre hakim olmasının nedeni
 
-Hacmi üç koşul açıklar. Psikoloji bölümleri katılımcı havuzları işletir, bu yüzden bir anketi dolduracak birkaç yüz [[undergraduate-education|lisans]] öğrencisini davet etmek neredeyse hiç maliyeti yoktur. Öğretim ve öğrenme bilimi disiplinde köklüdür, bu da öğretim üyelerine tıp ve hukukun ağırlıklı olarak akreditasyona yönelttiği ders düzeyindeki çalışmaları yayımlamaları için bir yol verir. Ve alanın incelediği kurgular — motivasyon, öz-yeterlik, geri bildirim, [[critical-thinking|eleştirel düşünme]] — YZ literatürünün ölçmek istediği kurgularla aynıdır, bu da psikolojiyi araçları geliştirmek ve doğrulamak için doğal bir yer yapar.
+Hacmi üç koşul açıklar. Psikoloji bölümleri katılımcı havuzları işletir, bu yüzden bir anketi dolduracak birkaç yüz [[undergraduate-education|lisans]] öğrencisini davet etmek neredeyse hiç maliyeti yoktur. Öğretim ve öğrenme bilimi disiplinde köklüdür, bu da [[teacher-role|öğretim üyelerine]] tıp ve hukukun ağırlıklı olarak akreditasyona yönelttiği ders düzeyindeki çalışmaları yayımlamaları için bir yol verir. Ve alanın incelediği kurgular — motivasyon, öz-yeterlik, geri bildirim, [[critical-thinking|eleştirel düşünme]] — YZ literatürünün ölçmek istediği kurgularla aynıdır, bu da psikolojiyi araçları geliştirmek ve doğrulamak için doğal bir yer yapar.
 
 Sonuç, disiplinin konu değil ortam olduğu bir literatürdür. Beş üniversiteden 991 lisans öğrencisinin, 300'ü psikoloji ana alanı olan, anketi size genel olarak öğrencilerin YZ'ı nasıl kullandığını söyler; psikoloji derecesinin aracın yasak olduğu bir istatistik dersini zorunlu kılıp kılmayacağını söylemez. Her iki soru da sorulmaya değerdir ve ikinci soru bu ayrımın var olduğu şeydir.
 
@@ -60,6 +60,8 @@ Değerlendirme üretimi ikinci bir iptir. [[baudin-ai-generated-mcq-psychology-e
 
 İstatistik üçüncüsü ve en iyi kanıtlanmış müdahaledir. [[ai-tutor-statistical-programming-adoption-2026|Préau ve arkadaşları]], Tübingen'deki psikoloji lisans öğrencileri için bir dönem boyunca süren bir R programlama dersinde, önceden kaydedilmiş bir [[longitudinal-research|boylamsal tasarım]] ile, öğretmenden yanıt vermeye değil yönlendirmeye yönlendirilmiş bir modelle, özel olarak geliştirilmiş bir "R-Tutor" dağıtmıştır.
 
+**Lisans düzeyindeki bir derste doğrulamaya odaklı yeniden tasarım.** Toffolo, Vaassens ve Hargis (2026), üçüncü sınıf bir psikoloji dersindeki iki ödevi öğrenciler bilimsel bir metin üretecek, kaynaklarını ders okumalarına karşı denetleyecek ve kullanımları üzerine yansıtacak biçimde yeniden tasarladı. 51 öğrenci arasında öz bildirimli üretken YZ okuryazarlığı 79,88'den 93,76'ya ve eleştirel değerlendirme 19,27'den 23,45'e yükseldi; toplam kazanımlar daha az deneyimli kullanıcılar için daha büyüktü; denetimsiz ön-son tasarım nedensel veya kalıcı etkiler gösteremez ([[toffolo-critical-ai-engagement-sotl-2026|Toffolo ve ark. (2026)]]).
+
 Derlenmiş bir cilt aynı soruyu çalışma çalışma değil, ders ders ele alır. [[integrating-generative-ai-in-psychology-courses|Psikoloji Derslerine Üretken Yapay Zeka Entegrasyonu]] Society for the Teaching of Psychology'ten yirmi bir raporu, öğretim üyesinin öğreteceği derslere göre düzenler: temel ve kesişimli dersler, klinik ve danışmanlık ile istatistik içeren [[research-methods-aied|araştırma yöntemleri]]. Kitabın bölümleri çalışma değil, uygulayıcı raporlarıdır ve kanıtları düzensizdir. Ancak buradaki deneysel literatürün veremediği şeyi, yani belirli sınıflarda işletilen tasarımları sunar. İçlerinde üç taahhüt yinelenir: öğrencilerin aracı değerlendirecekleri bir şeye sahip olmaları için erişimi aşamalı kılmak, doğrulamayı zorunlu tutmak ve görünür kılmak, ve öğretim üyesinin aracı ne zaman kullanmaması gerektiğine dair kararını hedeflenen sonuç saymak.
 
 ## Klinik ve danışmanlık eğitimi
@@ -70,13 +72,17 @@ Klinik psikoloji, YZ'ın bir çalışma yardımcısı değil de profesyonel bir 
 
 [[armagan-bogatekin-ai-attitudes-psychology-trainees-2026|Armagan-Bogatekin]], 286 psikoloji öğrencisini ve psikoterapi adayını altı alanda modellemiş ve her birinde üç ila dört gizli sınıf bulmuştur. Ortalama bir aday yoktur: şüphecilik, öğrenme kaygısı, iş kaygısı ve risk endişesi ayrı profiller oluşturur ve profiller, aracın bir geri bildirim yardımcısı mı yoksa bir tedavi önericisi mi olduğuna göre farklılaşır.
 
-İkinci bir simüle edilmiş danışan çalışması kaygıdan değerlendirmeye geçer. [[bernal-suarez-virtual-patient-suicide-risk-assessment-2026|Bernal-Suárez ve González-Martín (2026)]], 21 son sınıf öğrencisine bir LLM hastasıyla görüşme yaptırıp Columbia tarama ölçeğini puanlatmıştır: güven yükselmiş, ancak %38,1 hastayı yüksek risk kategorisinin altına yerleştirmiş ve görüşme dökümü kodlaması hataları hiç sorulmayan sorular ile sonradan geri çekilen açıklamalar arasında bölmüştür.
+İkinci bir simüle edilmiş danışan çalışması kaygıdan değerlendirmeye geçer. [[bernal-suarez-virtual-patient-suicide-risk-assessment-2026|Bernal-Suárez ve González-Martín (2026)]], 21 son sınıf öğrencisine bir [[llm|LLM]] hastasıyla görüşme yaptırıp Columbia tarama ölçeğini puanlatmıştır: güven yükselmiş, ancak %38,1 hastayı yüksek risk kategorisinin altına yerleştirmiş ve görüşme dökümü kodlaması hataları hiç sorulmayan sorular ile sonradan geri çekilen açıklamalar arasında bölmüştür.
+
+Klinik eğitim yerine lisans düzeyindeki değerlendirme için [[graham-virtual-client-simulation-psychology-2026|Graham ve ark. (2026)]], 62 psikoloji öğrencisiyle yapılan bir sonuç değerlendirmeli çoktan seçmeli testte dijital olarak canlandırılmış, YZ sesli bir sanal müşteri yerleştirdi. Kullanılabilirlik yüksekti ve değerlendirmeler büyük ölçüde olumluydu, ancak algılanan öğrenme etkililiği akademik performans veya ders katılımıyla ilişkili değildi; yazarlar modeli daha iyi öğrenmenin kanıtı değil, değerlendirme için uygun bir araç olarak okur.
+
+**Süpervizör geri bildirimi ince ayarlı bir açık modelle ölçeklenebilir.** Li, Xie ve Lan (2026), uzman açıklamalı danışman yanıtları üzerine direnç farkındalıklı bir geri bildirim süpervizörü eğitti ve bunu pratikte çalışan danışmanlarla rastgele üç gruplu bir denemede sınadı; tam yapılandırılmış geri bildirim, süpervizör tarafından puanlanan dört uygulama boyutunun tümünü iyileştirdi, yalnızca bir puan iyileştirmedi ([[li-resistance-feedback-counselor-training-2026|Li ve ark. (2026)]]). Deneme, hizmet öncesi ders çalışmasından çok sürekli mesleki eğitimi sınar ve sonuçları danışan sonuçlarından çok yazılı yanıtların süpervizör puanlamalarıdır.
 
 ## Psikoloji öğrencilerinin bildikleri, inandıkları ve yaptıkları
 
 Öğrenci tarafı kanıtı literatürün en büyük bölümüdür ve disipline en az özgüdür.
 
-Bilgi ve yargı: [[mental-health-literacy-students-llms-2026|Richter ve arkadaşları]], 150 psikoloji öğrencisinden 30 ruh sağlığı ifadesini sınıflandırmasını istemiş ve bunları her biri 80 koşu üzerinden dört LLM ile karşılaştırmıştır; [[reed-ai-literacy-ethical-judgment-scenarios-2026|Reed ve arkadaşları]], [[ai-literacy|YZ okuryazarlığının]] 531 lisans öğrencisinde altı vignette ile uygulamalı etik yargıyı öngörüp öngörmediğini sınamıştır.
+Bilgi ve yargı: [[mental-health-literacy-students-llms-2026|Richter ve arkadaşları]], 150 psikoloji öğrencisinden 30 ruh sağlığı ifadesini sınıflandırmasını istemiş ve bunları her biri 80 koşu üzerinden dört LLM ile karşılaştırmıştır; [[reed-ai-literacy-ethical-judgment-scenarios-2026|Reed ve arkadaşları]], [[ai-literacy|YZ okuryazarlığının]] 531 lisans öğrencisinde altı vignette ile uygulamalı [[ethics|etik]] yargıyı öngörüp öngörmediğini sınamıştır.
 
 Eğilimler: [[critical-genai-use-predictors|Hefter, Paaßen ve Berthold]], eleştirel GenAI kullanımının hem [[self-report-measures|öz-bildirim]] hem de nesnel testle ölçülen bilgiyle öngörüldüğünü bulmuştur. Epistemik yönelim ve entelektüel değerler geri kalanı taşımıştır; [[hu-psychological-predictors-continued-chatgpt-use-2026|Hu]], süregelen kullanımın [[trust|güven]] ve akademik [[self-efficacy|öz-yeterlik]] tarafından aracılık edildiğini, [[anxiety-and-stress|YZ kaygısının]] ilk bağı zayıflattığını bulmuştur; [[hawkins-feedback-literacy-ai-essay-writing|Hawkins ve arkadaşları]], simüle bir YZ destekli yazma görevinde makale notunun tek anlamlı yordayıcısının geri bildirim okuryazarlığı olduğunu bulmuştur (β = 0,46).
 

@@ -1,7 +1,7 @@
 ---
 title: Öğreterek Öğrenme
 created: "2026-10-14T21:41:00-04:00"
-updated: "2026-12-12T17:14:58-05:00"
+updated: "2026-12-26T02:59:36-05:00"
 type: concept
 pedagogy: [active-learning, learning-by-teaching, scaffolding, self-regulated-learning]
 technology: [generative-ai, intelligent-tutoring]
@@ -9,7 +9,7 @@ assessment: [feedback]
 discipline: [cs education]
 confidence: high
 translation_of: concepts/learning-by-teaching
-source_updated: "2026-12-08T14:58:00-05:00"
+source_updated: "2026-12-15T07:57:47-05:00"
 translation_note: "Bu İngilizce sayfanın bir ana dili konuşanı tarafından gözden geçirilmemiş otomatik çevirisidir."
 contributors: [editor]
 ai_assist:
@@ -27,7 +27,7 @@ connected_articles: [chatgpt-teachable-agent-programming-lbt-2024, explique-teac
 
 *Bu İngilizce sayfanın bir ana dili konuşanı tarafından gözden geçirilmemiş otomatik çevirisidir.*
 
-> **Öğreterek öğrenme (LbT)** — öğrencilerin, materyali bir akrana, öğretilen kişiye ya da araca açıklayarak anlayışlarını derinleştirdiği; korunmuş etkisi (protégé effect) üzerine kurulu öğretim çerçevesi. LbT ve akran mentorluğu alanındaki on yıllık çalışmalar, kavramları açıklamanın, yanlış anlamaları öngörmenin ve soruları yanıtlamanın anlayışı pekiştirdiğini ve aktarımı desteklediğini göstermektedir. YZ çağında **öğretilebilir aracılar** — ve giderek artan biçimde **acemi öğrenen olarak yapılandırılmış LLM’ler** — LbT’yi ölçekli hale getirerek öğrencileri açıklamak, düzeltmek ve boşlukları doldurmak zorunda olan eğitmen konumuna yerleştirir.
+> **Öğreterek öğrenme (LbT)** — öğrencilerin, materyali bir akrana, öğretilen kişiye ya da araca açıklayarak anlayışlarını derinleştirdiği; korunmuş etkisi (protégé effect) üzerine kurulu öğretim çerçevesi. LbT ve akran mentorluğu alanındaki on yıllık çalışmalar, kavramları açıklamanın, yanlış anlamaları öngörmenin ve soruları yanıtlamanın anlayışı pekiştirdiğini ve [[transfer-of-learning|aktarımı]] desteklediğini göstermektedir. YZ çağında **öğretilebilir aracılar** — ve giderek artan biçimde **acemi öğrenen olarak yapılandırılmış LLM’ler** — LbT’yi ölçekli hale getirerek öğrencileri açıklamak, düzeltmek ve boşlukları doldurmak zorunda olan eğitmen konumuna yerleştirir.
 
 ## Dikkate Alınması Gereken Sorular
 
@@ -74,24 +74,24 @@ LLM temelli öğretilebilir aracılar için temel bir tasarım zorluğu, LLM’l
 Kanıtta yinelenen iki olanak daha vardır:
 
 - **Sorular bilgi boşluklarını belirler.** LbT sistemleri boşlukları ortaya çıkarmak ve kavrayışı pekiştirmek için öğrenenlerin ürettiği soruları kullanır ve [[teaching-ai-vocabulary-lbt-llms-2026|LLM tarafından üretilen sorular]], katı şablon temelli üreticilerin yerini alır.
-- **Geri öğretme, açıklamanın kaçırdığını gün yüzüne çıkarır.** 22 katılımcılı bir ders sonrası inceleme sisteminde, bir Peer aracının yansıtıcı geri öğretmesi, öğrenenlerin anladıklarını sandıkları ile dile getirebildikleri arasındaki boşlukları tutarlı biçimde ortaya çıkardı; derse dayalı açıklama tek başına bunları gün yüzüne çıkarmamıştı ([[knowloop-confusion-to-consolidation-2026|Fang & Reidsma (2026)]]).
+- **Geri öğretme, açıklamanın kaçırdığını gün yüzüne çıkarır.** 22 katılımcılı bir ders sonrası inceleme sisteminde, bir Peer aracının yansıtıcı geri öğretmesi, [[learners|öğrenenlerin]] anladıklarını sandıkları ile dile getirebildikleri arasındaki boşlukları tutarlı biçimde ortaya çıkardı; derse dayalı açıklama tek başına bunları gün yüzüne çıkarmamıştı ([[knowloop-confusion-to-consolidation-2026|Fang & Reidsma (2026)]]).
 - **LbT [[scaffolding|iskeleler]] öz-[[regulation|eğitimde YZ regülasyonu]]’i.** Bir [[conversational-ai|konuşmaya dayalı aracı]] öğretmek, [[self-efficacy|öz yeterlilik]] ve öz düzenlemeli öğrenme stratejilerinin benimsenmesini besler ve LbT’yi [[desirable-difficulties|i̇stenen zorluklar]]’a bağlar — açıklama ve düzeltmenin çaba gerektiren eyleminin kendisi, YZ’nin sürtünmeyi gidermesinin aksi halde silip atacağı verimli bir mücadeledir.
-- **Mentor öğrenmesini öngören şey [[prior-knowledge|önceki bilgi]] değil, bilgi inşasıdır.** 23 ortaokul mentoru boyunca, yanıtları yalnızca tekrarlamak yerine bilgi inşa edenlerin payı kavramsal son test puanlarını öngördü (β = ,138, p < 0,05), oysa önceki test puanları bunları kimin ürettiğini öngörmedi; bilgi inşa eden düşük önceki bilgiye sahip mentorlar, yüksek önceki bilgiye sahip akranlarıyla aynı düzeyde tamamladı ([[knowledge-building-tutor-learning-2026|Ameen ve ark., 2026]]).
+- **Mentor öğrenmesini öngören şey [[prior-knowledge|önceki bilgi]] değil, bilgi inşasıdır.** 23 [[k-12|ortaokul]] mentoru boyunca, yanıtları yalnızca tekrarlamak yerine bilgi inşa edenlerin payı kavramsal son test puanlarını öngördü (β = ,138, p < 0,05), oysa önceki test puanları bunları kimin ürettiğini öngörmedi; bilgi inşa eden düşük önceki bilgiye sahip mentorlar, yüksek önceki bilgiye sahip akranlarıyla aynı düzeyde tamamladı ([[knowledge-building-tutor-learning-2026|Ameen ve ark., 2026]]).
 
 ## YZ Eğitiminde Neden Önemli
 
 Öğreterek öğrenme, baskın LLM-mentor örüntüsüne karşı yapıcı, [[active-learning|etkin öğrenme]] karşı noktasıdır. Bir mentorun cevapları verdiği (ve [[cognitive-offloading|aşırı güven]] riski taşıdığı) yerde, bir LbT düzeni öğrenciyi öğretmen yapar ve açıklamayı, boşluk tespitini ve bilgi inşasını zorunlu kılar. Bu durum LbT’yi, [[generative-ai|üretken YZ]]’yi bir desteğe dayalı çıraktan derin öğrenmenin aracına dönüştürmenin temel bir stratejisi olarak konumlandırır ve [[desirable-difficulties|i̇stenen zorluklar]], [[active-learning|etkin öğrenme]] ile [[constructivist|yapılandırmacılık]] [[pedagogy|pedagojiler]]’e bağlanır.
 
-**Öğretilen taraf ekranda olmak zorunda değildir.** Küçük bir kullanıcı çalışması, zihinsel ve gelişimsel engelli (IDD) nörofarklı genç yetişkinlerin LLM destekli bir robot köpeğe yeteneklerini test ederek, komutları adımlara bölerek ve çevresel ipuçlarını işaret ederek öğrettiğini bulmuştur; nörotipik katılımcılar ise çoğunlukla hedef komutlar vermiştir ([[jin-neurodivergent-teachers-llm-robot-2026|Jin ve ark., 2026]]). Ortam bir sınıf değil kurgusal bir evdi; dolayısıyla sonuç, gömülü öğretilebilir ajanlar için bir tasarım hipotezidir, öğrenme kazanımı kanıtı değil.
+**Öğretilen taraf ekranda olmak zorunda değildir.** Küçük bir kullanıcı çalışması, zihinsel ve gelişimsel engelli (IDD) [[neurodiversity|nörofarklı]] genç yetişkinlerin LLM destekli bir [[educational-robotics|robot köpeğe]] yeteneklerini test ederek, komutları adımlara bölerek ve çevresel ipuçlarını işaret ederek öğrettiğini bulmuştur; nörotipik katılımcılar ise çoğunlukla hedef komutlar vermiştir ([[jin-neurodivergent-teachers-llm-robot-2026|Jin ve ark., 2026]]). Ortam bir sınıf değil kurgusal bir evdi; dolayısıyla sonuç, [[embodied-learning|gömülü]] öğretilebilir ajanlar için bir tasarım hipotezidir, [[learning-gains|öğrenme kazanımı]] kanıtı değil.
 
-## Öğreterek Öğrenmeyi Uygulamaya Geçirmek
+## Uygulama için çıkarımlar
 
 ### Bir YZ aracisi için tasarım örüntüleri
 
 Yukarıdaki [[research-methods-aied|araştırma]], varsayılan uzman bir LLM’yi verimli bir aracıye dönüştürmeye yönelik birkaç yeniden kullanılabilir örüntüde birleşir:
 
 - **Kısıt temelli acemi istek metinleri (en güvenilir).** Modelden “kafası karışık bir öğrenciymiş gibi davranmasını” istemek yerine hatayı ve bir öğretme döngüsünü açıkça zorlayın, örn.: *“Ben [kavram] üzerine öğrenen bir acemi öğrenciyim. Bana bunu öğretmemi söyle. Açıklayıcı sorular sor ve konuşmamız boyunca kasıtlı olarak 2–3 şeyi yanlış yap. Doğru cevabı asla kendin söyleme — benim açıklamamı bekle, sonra anlamlı olup olmadığımı bana söyle.”*
-- **Ters öğretme koruması.** Öğrenci rolleri çevirmeye çalıştığında aracının cevabı geri açıklamayı *reddetmesi* gerektiğini belirten bir kural ekleyin: *“Problemi çözmemi ya da kavramı açıklamamı istersen, bana benim öğretmen olduğumu hatırlat ve bunun yerine benim açıklamamı iste.”* Explique, LbT etkileşimini koruyan şeyin bu direniş olduğunu gösterir.
+- **Ters öğretme koruması.** Öğrenci rolleri çevirmeye çalıştığında aracının cevabı geri açıklamayı *reddetmesi* gerektiğini belirten bir kural ekleyin. *“Problemi çözmemi ya da kavramı açıklamamı istersen, bana benim öğretmen olduğumu hatırlat ve bunun yerine benim açıklamamı iste.”* Explique, LbT etkileşimini koruyan şeyin bu direniş olduğunu gösterir.
 - **Mühendislikle oluşturulmuş bilgi boşlukları.** Görevi, modelin yalnızca öğrencinin sahip olduğu bilgi olmadan cevaplayamayacağı biçimde yapılandırın — öğrencinin bilgisi gerçekten gerekli hale gelir, isteğe bağlı değil. Bu durum etkileşimi isteğe bağlı bir sohbetten zorunlu bir öğretmeye dönüştürür.
 - **Dış bir başarı ölçütü.** Öğretmeye gerçek bir sonuç verin — yalnızca öğrenci başarılı biçimde öğrettikten sonra açılan bir eşikçi test (Explique) ya da öğrencinin aracının çıktısını geçirmek zorunda olduğu bir kod değerlendirme platformu (Chen). Gerçek çabayı sürdüren ve tüm egzersizin bir onay kutusuna dönüşmesini önleyen şey hesap verebilirliktir.
 

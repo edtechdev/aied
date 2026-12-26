@@ -1,14 +1,14 @@
 ---
 title: Lisansüstü Eğitim
 created: "2026-11-15T00:10:00-05:00"
-updated: "2026-12-12T17:15:48-05:00"
+updated: "2026-12-26T02:59:36-05:00"
 type: concept
 pedagogy: [professional-training, self-regulated-learning, scaffolding, metacognition, collaborative-learning]
 technology: [generative-ai, llm, simulation, intelligent-tutoring, learning-analytics]
 level: [graduate, higher ed]
 confidence: medium
 translation_of: concepts/graduate-education
-source_updated: "2026-12-11T18:44:48-05:00"
+source_updated: "2026-12-21T14:20:59-05:00"
 translation_note: "Bu İngilizce sayfanın bir ana dili konuşanı tarafından gözden geçirilmemiş otomatik çevirisidir."
 contributors: [editor]
 ai_assist:
@@ -26,7 +26,9 @@ connected_articles: [genai-medical-education-transformation-review-2026, packard
 
 *Bu İngilizce sayfanın bir ana dili konuşanı tarafından gözden geçirilmemiş otomatik çevirisidir.*
 
-> **Sentez:** Lisansüstü eğitim, YZ'nin bir çalışma aracı olmaktan çıkıp bir derecenin sertifikalı kıldığı ürünle — tez bölümü, tanı okuması, klinik karşılaşma, başvuru yazısı — yarışmaya başladığı düzeydir. Mevcut çalışmalar mesleki ve klinik programlarda toplanmıştır; orada asisleme, simüle hastalar ve karar desteği kısa vadeli kazanımlar üretmektedir. [[assessment|Değerlendirme]] literatüründe ise aynı araçlar gözetimsiz metinlerin kanıtsal değerini zayıflatmaktadır. Danışmanlık en az çalışılmış ama en sonuç olan ortam olup kanıtı artık ölçülmektedir ancak ilişkiseldir; rehberliğin büyük bölümü hâlâ tasarım argümanıdır.
+> **Lisansüstü Eğitim** — lisans derecesinden sonra yüksek lisans, doktora ya da mesleki programlarda yürütülen ileri düzey çalışma; burada adaylar soru çerçevelemeyi, kanıt üretmeyi ve sonuçlarını savunmayı öğrenir.
+
+> **Sentez:** Lisansüstü eğitim, YZ'nin bir çalışma aracı olmaktan çıkıp bir derecenin sertifikalı kıldığı ürünle — tez bölümü, tanı okuması, klinik karşılaşma, başvuru yazısı — yarışmaya başladığı düzeydir. Mevcut çalışmalar mesleki ve klinik programlarda toplanmıştır; orada asisleme, [[simulation|simüle hastalar]] ve karar desteği kısa vadeli kazanımlar üretmektedir. [[assessment|Değerlendirme]] literatüründe ise aynı araçlar gözetimsiz metinlerin kanıtsal değerini zayıflatmaktadır. Danışmanlık en az çalışılmış ama en sonuç olan ortam olup kanıtı artık ölçülmektedir ancak ilişkiseldir; rehberliğin büyük bölümü hâlâ tasarım argümanıdır.
 
 ## Düşünülmesi Gerekenler
 
@@ -46,9 +48,10 @@ Kanıt tabanı, yayınların hacmi gösterdiğinden daha incedir. Büyük bölü
 
 İnceliği hazırlanmış bir ürün, geçmişte yazarın işi anladığına dair makul bir kanıttı. [[generative-ai|Üretken YZ]] bu çıkarımı bozar; bu yüzden tepki, ürünü denetlemek yerine muhakemenin görünür hale geldiği ortamları yeniden tasarlamak olmuştur.
 
-- **Araştırma toplantısı, muhakemeyi açığa çıkacak şekilde tasarlanabilir.** Prunuske ve Adams-Phillips laboratuvar toplantıları için üç pencere önerir: [[metacognition|üstbilişsel]] kalibrasyon, kavramsal açıklama ve birlikte anlam üretimi, her biri tanılayıcı sorularla. Örnek olayları, incubatör kayıtlarını hiç görmeyen bir YZ özeti ve susan bir teknisyendir. Çalışması verisiz bir perspektif yazısıdır ([[prunuske-cognitive-windows-research-meetings-2026|Prunuske and Adams-Phillips, 2026]]).
+- **Araştırma toplantısı, muhakemeyi açığa çıkacak şekilde tasarlanabilir.** Prunuske ve Adams-Phillips laboratuvar toplantıları için üç pencere önerir: [[metacognition|üstbilişsel]] kalibrasyon, kavramsal açıklama ve [[collaborative-learning|birlikte]] anlam üretimi, her biri tanılayıcı sorularla. Örnek olayları, incubatör kayıtlarını hiç görmeyen bir YZ özeti ve susan bir teknisyendir. Çalışması verisiz bir perspektif yazısıdır ([[prunuske-cognitive-windows-research-meetings-2026|Prunuske and Adams-Phillips, 2026]]).
 
 - **Açıklama, kullanımı kaydeder; gerekçeyi kurmaz.** Mirończuk rutin devretmeyi, bir çıktının hangi iddiaların ya da yöntemlerin sayıldığını şekillendirdiği [[cognitive-offloading|bilişsel devretmeden]] ayırır. Analiz edilen dergilerin yaklaşık %70'inde [[educational-policy-ai|YZ politikası]] vardır, ancak 2023'ten beri yayınların yaklaşık %0,1'inde açıkça açıklama görülür ([[authorial-warrant-ai-supported-scholarship-2026|Mirończuk, 2026]]).
+- Araştırmacılar için YZ okuryazarlığı, öğrenciye dönük çerçevelerden ayrılmaktadır. [[parker-defining-assessing-literacy-researchers-across-2026|Parker ve Becker (2026)]], Bourdieu'yu genişleterek üretken YZ'yi eğitim verisi ve arayüz tasarımı yoluyla bilimsel normları şekillendiren kültürel bir aracı olarak ele alır ve hesap verebilirliği tanımlanabilir bir ajanstan uzaklaştırır. İşlevsel, kritik ve retorik okuryazarlığı araştırma yaşam döngüsü boyunca bir yetkinlik haritası ve rubriğine uyarlar. Araçları uygulayıcı geri bildirimi şekillendirmiştir, ancak yazarlar biçimsel doğrulama bildirmez.
 
 - **Sahiplik, ürün kalitesinden ayrı değerlendirilebilir.** Rothwell ürün kalitesi, köken, gösterilmiş yetkinlik ve değişim olarak öğrenmeyi ayırır, ardından bilişsel sahipliği sekiz gösterge üzerinden tanımlar. Karşılıklı değerlendirmesinde öğrenciler önce değerlendirir, [[teacher-role|öğretim üyeleri]] bağımsız olarak değerlendirir ve anlaşmazlık sorgulamanın konusu haline gelir ([[assessing-learning-when-ai-produces-product-2026|Rothwell, 2026]]).
 
@@ -60,13 +63,13 @@ Kanıt tabanı, yayınların hacmi gösterdiğinden daha incedir. Büyük bölü
 
 ## Danışmanlık ilişkisinin taşıdıkları
 
-Danışmanlık, YZ hazırlığının araştırma yetkinliğine dönüştüğü ya da kişisel bir eğilimde kaldığı ortamdır. Çin'de 19 üniversiteden 425 yüksek lisans öğrencisi üzerinde yapılan ve katılımcıların tümünün düzenli YZ kullanıcısı olduğu bir araştırmada, hazırlığı kolaylaştırıcılar [[self-efficacy|araştırma öz yeterliliğine]], algılanan danışman desteği ve YZ güveni yoluyla ulaşmıştır; doğrudan yollar değil. Danışman desteği yolu β = 0,201 idi, doğrudan hazırlık yolları anlamlı değildi ve danışman desteği öz yeterlilikle en güçlü doğrudan ilişkiyi taşıdı ([[luo-ai-readiness-graduate-research-self-efficacy-2026|Luo vd. (2026)]]). Güvenilirlik ve aşırı güvenme endişesi taşıyan öğrenciler daha yüksek YZ güveni bildirdi; yazarlar bunu kaçınma değil eleştirel inceleme olarak okur. Tasarım kesitsel ve öz bildirime dayalıdır, bu yüzden bu yol neden sonuç değil, ilişkidir.
+Danışmanlık, YZ hazırlığının araştırma yetkinliğine dönüştüğü ya da kişisel bir eğilimde kaldığı ortamdır. Çin'de 19 üniversiteden 425 yüksek lisans öğrencisi üzerinde yapılan ve katılımcıların tümünün düzenli YZ kullanıcısı olduğu bir araştırmada, hazırlığı kolaylaştırıcılar [[self-efficacy|araştırma öz yeterliliğine]], algılanan danışman desteği ve [[trust|YZ güveni]] yoluyla ulaşmıştır; doğrudan yollar değil. Danışman desteği yolu β = 0,201 idi, doğrudan hazırlık yolları anlamlı değildi ve danışman desteği öz yeterlilikle en güçlü doğrudan ilişkiyi taşıdı ([[luo-ai-readiness-graduate-research-self-efficacy-2026|Luo vd. (2026)]]). Güvenilirlik ve aşırı güvenme endişesi taşıyan öğrenciler daha yüksek YZ güveni bildirdi; yazarlar bunu kaçınma değil eleştirel inceleme olarak okur. Tasarım kesitsel ve öz bildirime dayalıdır, bu yüzden bu yol neden sonuç değil, ilişkidir.
 
-Özgün araştırmadaki etik sınır, aracın değil görevin üzerinden geçer. [[guanilo-pareja-genai-doctoral-supervision-2026|Guanilo Pareja vd. (2026)]], dil bilgisi yardımıyla beyin fırtınasının, gönderme yapılmamış analiz veya sentezden farklı olduğunu savunur; bu yüzden araçları değil işlevleri adlandıran kurallar hedefi şaşırtır. 61 kaynak üzerinden yaptıkları derlemede açıklama gerekli ancak yeterli değildir: bildirilmiş kullanım, aday metnin arkasındaki muhakemeyi savunamadığında yine başarısızdır. Makine yorumları tasarım gereği geçicidir ve yazarlar yönetişimi, doktora kilometre taşlarında gözden geçirilen bir döngü olarak önerir. Önerileri yorumlayıcıdır, ölçülmüş etkilerden ziyade sınanmak üzere sunulmuştur.
+Özgün araştırmadaki etik sınır, aracın değil görevin üzerinden geçer. [[guanilo-pareja-genai-doctoral-supervision-2026|Guanilo Pareja vd. (2026)]], dil bilgisi yardımıyla beyin fırtınasının, gönderme yapılmamış analiz veya sentezden farklı olduğunu savunur; bu yüzden araçları değil işlevleri adlandıran kurallar hedefi şaşırtır. 61 kaynak üzerinden yaptıkları derlemede açıklama gerekli ancak yeterli değildir: bildirilmiş kullanım, aday metnin arkasındaki muhakemeyi savunamadığında yine başarısızdır. Makine yorumları tasarım gereği geçicidir ve yazarlar [[governance|yönetişimi]], doktora kilometre taşlarında gözden geçirilen bir döngü olarak önerir. Önerileri yorumlayıcıdır, ölçülmüş etkilerden ziyade sınanmak üzere sunulmuştur.
 
-Tek gruptan oluşan bir seminer, bu kazanımların ne kolay abartıldığını gösterir. 16 haftalık bir derste on üç lisansüstü öğrenci, tüm yanıtlarda öz yönetimli öğrenmede 80,62'den 87,38'e yükseldi; ancak yalnızca sekiz kayıt eşleştirilebildi ve yardımsız sınav uygulanmadı ([[chen-genai-self-directed-learning-graduate-seminar-2026|Chen (2026)]]). Makalenin kullanılabilir önerisi süreçseldir: araçtan önce bir hedef ve ilk yargıyı belirtin, ardından neyin kabul ya da reddedildiğini ve yardımsız ne yapılabileceğini açıklayın.
+Tek gruptan oluşan bir seminer, bu kazanımların ne kolay abartıldığını gösterir. 16 haftalık bir derste on üç lisansüstü öğrenci, tüm yanıtlarda [[self-directed-learning|öz yönetimli öğrenmede]] 80,62'den 87,38'e yükseldi; ancak yalnızca sekiz kayıt eşleştirilebildi ve yardımsız sınav uygulanmadı ([[chen-genai-self-directed-learning-graduate-seminar-2026|Chen (2026)]]). Makalenin kullanılabilir önerisi süreçseldir: araçtan önce bir hedef ve ilk yargıyı belirtin, ardından neyin kabul ya da reddedildiğini ve yardımsız ne yapılabileceğini açıklayın.
 
-Düzey farkı, çoğu çalışmanın atladığı karşılaştırmada en net şekilde görünür. Tek bir teknik üniversitede 381 öğrenci arasında lisansüstü öğrenciler, lisans öğrencilerini etik ve akademik özerklikte d = 1,47, YZ kullanımında d = 1,29 ile geride bıraktı; etik ve öz düzenleme modele girdikten sonra kullanım sıklığı yetkinliği yordamadı ([[zaripova-genai-self-regulation-neuroai-competence-2026|Zaripova vd. (2026)]]). Bu yüzden bir programın tasarlayabileceği lisansüstü hedef, maruziyet değil yargıdır.
+Düzey farkı, çoğu çalışmanın atladığı karşılaştırmada en net şekilde görünür. Tek bir teknik üniversitede 381 öğrenci arasında lisansüstü öğrenciler, lisans öğrencilerini etik ve akademik [[agency|özerklikte]] d = 1,47, YZ kullanımında d = 1,29 ile geride bıraktı; etik ve [[self-regulated-learning|öz düzenleme]] modele girdikten sonra kullanım sıklığı yetkinliği yordamadı ([[zaripova-genai-self-regulation-neuroai-competence-2026|Zaripova vd. (2026)]]). Bu yüzden bir programın tasarlayabileceği lisansüstü hedef, maruziyet değil yargıdır.
 
 ## Mesleki ve klinik programlar
 
@@ -96,7 +99,11 @@ Programların içinde, daha verimli tepkiler süreci gözlemlenebilir kılar. Bi
 
 İstihdam edilebilirlik literatürü büyük ölçüde bir vaaddir. 46 yayınlık bir sentez, YZ destekli öğrenmeden istihdam yolunu bilişsel meşguliyet, [[self-efficacy|öz yeterlilik]] ve [[career-development-and-readiness|kariyer uyum yetkinliği]] üzerinden düzenler; ardından ölçülen neredeyse her şeyin proksimal uçta olduğunu bulur: meşguliyet, güven, algılanan istihdam edilebilirlik. İstihdamı hiç ölçen çalışma azdır ([[kong-ai-employability-cognitive-engagement-2026|Kong and Zhang, 2026]]).
 
-Okuryazarlık kavramı, ölçüldüğünden daha iyi tanımlanmıştır. Zhi, Yang ve Huang, yüksek lisans ve doktora öğrencilerine danışmanlık yapan 14 profesörle görüşme yaparak beş boyut türetmiştir: bilişsel temel ve işlevsel becerilerden [[critical-thinking|üst düzey düşünme]], üstbilişsel yansıma ve etik sorumluluğa. 15 maddelik ölçekleri 308 lisansüstü öğrenciye uyarlanmıştır; ancak her gösterge tek bir öz bildirim maddesidir ([[zhi-modeling-measuring-graduate-genai-literacy-2026|Zhi, 2026]]).
+Kesinleşmiş istihdam taahhütleri bulunan ABD doktora sahipleri arasında ([[puri-rethinking-doctoral-careers-ai-reshaped-academy-2026|Puri ve Dubey, 2026]]) akademiye girenlerin payı 2001'de yüzde 48'den 2021'de yüzde 36'ya düştü; bu yüzden akademi dışı kariyerler bir yedek değil, çoğunluk varış noktasıdır. Üretken YZ rutin yürütmenin maliyetini düşürdükçe, doktora programları bu kariyerleri tasarlanmış sonuçlar olarak ele alabilir ve program düzeyinde varış verilerini kayıttan önce başvuranlara yayımlayabilir.
+
+Okuryazarlık kavramı, ölçüldüğünden daha iyi tanımlanmıştır. Zhi, Yang ve Huang, yüksek lisans ve doktora öğrencilerine danışmanlık yapan 14 profesörle görüşme yaparak beş boyut türetmiştir: bilişsel temel ve işlevsel becerilerden [[critical-thinking|üst düzey düşünme]], üstbilişsel [[reflection|yansıma]] ve etik sorumluluğa. 15 maddelik ölçekleri 308 lisansüstü öğrenciye uyarlanmıştır; ancak her gösterge tek bir öz bildirim maddesidir ([[zhi-modeling-measuring-graduate-genai-literacy-2026|Zhi, 2026]]).
+
+Kurumsal rehberlik geriden geldiğinde öğrenciler kendi kurallarını da kurar. [[parra-graduate-students-frontier-genai-emerging-2026|Parra ve ark. (2026)]], güneybatı sınır bölgesindeki bir üniversitede çevrimiçi eğitim teknolojileri derslerindeki 24 lisansüstü öğrenciyle nitel betimleyici bir anket yürüttü. Öğrenciler sınırlı önceki maruziyetten beyin fırtınası, yazma ve öğretim için amaç odaklı kullanıma geçti; üretken YZ'yi işbirlikçi bir ortak olarak çerçevelediler ama doğruluk, aşırı güvenme, eşitlik ve bütünlük kaygılarını dile getirdiler ve politikayı parçalı, genellikle ders ders belirlenen bir şey olarak tanımladılar.
 
 Danışmanlar için iki [[curriculum-design|öğretim tasarımı]] bulgusu önemlidir. 36 ABD sağlık YZ programı arasında %80,6 [[ethics|etik]] öğretirken %22,2 veri kökenini yazarların belirlediği düzeyde öğretiyordu; adlandırılmış öğretim üyelerinin %76,1'i bilgisayarlı disiplinlerden gelirken [[humanities-education|beşeri bilimlerden]] olanlar %3,3'tü. Çin'de 1.157 lisansüstü öğrenci arasında işlevsel GenAI bağımlılığı, varoluşsal bağımlılıktan (β = 0,147) çok daha güçlü şekilde daha yüksek [[self-report-measures|öz bildirilmiş]] araştırma [[creativity|yaratıcılık]] ile ilişkiliydi (β = 0,457); eleştirel düşünme ise işlevsel yolun yaklaşık %85'ini taşıyordu.
 
@@ -125,9 +132,13 @@ Lisansüstü eğitim, [[higher-ed|yükseköğretim]] altında belgelenen bütün
 
 ## Doktora gelişiminde GenAI
 
+Üretken YZ, disiplinler arası doktora çalışmasında sınır aracısı rolü oynayabilir. [[naganuma-doctoral-students-interdisciplinary-proposal-development-2026|Naganuma ve ark. (2026)]], farklı alanlardan 14 doktora öğrencisinin ortak araştırma önerileri kurduğu üç günlük bir atölyeyi inceledi; iki yüksek performanslı takımın verilerini ağ analizi, konuşma analizi ve epistemik ağ analiziyle çözümledi. GenYZ, öğrencilerin gelecek vadedenlik yargılarıyla süzdüğü sınır nesneleri ekti ve öğrencilerin kendi uzmanlığı sonrasında daha çok göründü. Yazarlar epistemik failliğin yerinden edilmek yerine etkileşim yoluyla ortaya çıktığını savunur. Tek atölyedeki iki seçili takım bir olasılığı gösterir, yerleşik bir etkiyi değil.
+
 Doktora programları GenAI'yi aynı anda iki yöne benimser — bir araştırma aracı olarak ve adayların öğretmeyi öğrenmeleri gereken bir şey olarak — ve 2026'da Küba'da yapılan bir katılımcı eylem araştırması çalışması, tek bir dizinin her ikisine de hizmet edip etmediğini sınadı. Öğretim yapan otuz dört doktora adayı, araştırma ile YZ destekli dijital ve yaratıcı pedagojik yetkinliklerin aynı otantik görevde uygulandığı tek bir bütünleşik modelde (Dr. I.D.E.A. modeli) çalıştı. Otuz dördü GenAI'yi bir derse entegre etti, 26'sı belgelenmiş bir yeniden tasarımı en az üç hafta sürdürdü ve 25'i izlemede hâlâ YZ destekli uygulamayı kullanıyordu.([[idea-model-doctoral-education-genai-2026|Padrón Alvarez ve Estrada Molina, 2026]])
 
 Öz bildirilmiş yetkinlik kazanımları (d = 1,69 ila 2,10), karşılaştırma grubu olmadan algılanan değişim olarak okunmalıdır; kalıcı katkı ise işletim katmanıdır — birlikte kurulan kullanım kategorileri, bireysel YZ kullanım günlükleri ve endeksli veri tabanlarında zorunlu doğrulama.
+
+Bir model, bu işletim katmanını daha geniş biçimde doktora danışmanlığına bağlayabilir. [[brown-promise-paradox-doctoral-education-2026|Brown ve Shelton (2026)]], desteklenen özerkliği bilişsel, duygusal ve sosyal boyutlarda işler hale getiren uyarlanabilir bir YZ destek modeli önerir; YZ burada her zaman erişilebilir kritik bir arkadaştır ve uzmanlık arttıkça iskelesi solar. Bu yaklaşımın yalnızlığı ve okulu bırakmayı hafifletebileceğini, aynı zamanda failliği ve entelektüel sahipliği koruyabileceğini savunurlar — ancak programlar yönetişim ve YZ okuryazarlığı eğitimi yoluyla akademik bütünlüğü, öğrenci gizliliğini ve şeffaf kullanımı korursa; model sınanmamıştır.
 
 ## Yaygın yanlış anlamalar
 

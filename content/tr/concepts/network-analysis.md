@@ -6,7 +6,7 @@ technology: [knowledge-graph, learning-analytics]
 confidence: high
 methods: [network-analysis, research-methods-aied]
 translation_of: concepts/network-analysis
-source_updated: "2026-11-23T11:40:00-05:00"
+source_updated: "2026-12-15T07:57:47-05:00"
 translation_note: "Bu İngilizce sayfanın bir ana dili konuşanı tarafından gözden geçirilmemiş otomatik çevirisidir."
 contributors: [editor]
 ai_assist:
@@ -24,12 +24,12 @@ ai_assist:
     agent: hermes-agent
 connected_concepts: [learning-analytics, knowledge-graph, meta-analysis-systematic-review, student-modeling, student-engagement, collaborative-learning, metacognition, ai-literacy, scaffolding, feedback]
 connected_articles: [caeai-response-length-ai-ethics-education-2026, penny-transition-network-analysis-efl-writing-2026, tracing-genai-literacy-interaction-patterns, hao-human-ai-collaborative-problem-solving-cognition, misiejuk-cognitive-offloading-prompting-2026, youtube-frames-chatgpt-education, agency-gap-ai-writing, synthetic-educational-data-structural-fidelity-2026, dang-human-ai-collaboration-competency-2026]
-updated: "2026-11-29T14:05:13-05:00"
+updated: "2026-12-26T02:59:36-05:00"
 ---
 
 *Bu İngilizce sayfanın bir ana dili konuşanı tarafından gözden geçirilmemiş otomatik çevirisidir.*
 
-> **Ağ analizi** — varlıkları (insanlar, kavramlar, eylemler veya kodlar) ilişkileri ya da geçişleri temsil eden **kenarlar** (edges) üzerinden birbirine bağlanmış **düğümler** (nodes) olarak modelleyen, ardından ortaya çıkan ağın yapısını ve dinamiğini; frekans sayımlarına ya da ikili karşılaştırmalara görünmez olan örüntüleri ortaya çıkarmak için inceleyen [[research-methods-aied|araştırma yöntemleri]] ailesi. Eğitimde yapay zeka araştırmalarında ağ analizi; öğrenenler ile YZ araçları arasındaki etkileşim örüntülerini haritalamak, bilginin veya söylem öğelerinin nasıl birlikte ortaya çıktığını modellemek ve davranışların zamansal dizilerini izlemek için kullanılır. Ayrıt edilebilir varyantları içerir — **Epistemik Ağ Analizi** (ENA, kodların/oluşumların birlikte ortaya çıkışını modelleme), **Sosyal Ağ Analizi** (SNA, insanlar arasındaki ilişkileri modelleme) ve **Geçiş Ağı Analizi** (TNA, durumların zamansal dizilerini modelleme) — bunlardan her biri "öğrenmeyi bağlantı olarak" anlamlandırmayı farklı biçimde işlevsel kılar. ([[tracing-genai-literacy-interaction-patterns|Chen and Jia, 2026]]) ([[penny-transition-network-analysis-efl-writing-2026|Woollaston, 2026]]) ([[misiejuk-cognitive-offloading-prompting-2026|Misiejuk, 2026]])
+> **Ağ analizi** — varlıkları (insanlar, kavramlar, eylemler veya kodlar) ilişkileri ya da geçişleri temsil eden **kenarlar** (edges) üzerinden birbirine bağlanmış **düğümler** (nodes) olarak modelleyen, ardından ortaya çıkan ağın yapısını ve dinamiğini; frekans sayımlarına ya da ikili karşılaştırmalara görünmez olan örüntüleri ortaya çıkarmak için inceleyen [[research-methods-aied|araştırma yöntemleri]] ailesi. Eğitimde yapay zeka araştırmalarında ağ analizi; [[learners|öğrenenler]] ile YZ araçları arasındaki etkileşim örüntülerini haritalamak, bilginin veya söylem öğelerinin nasıl birlikte ortaya çıktığını modellemek ve davranışların zamansal dizilerini izlemek için kullanılır. Ayrıt edilebilir varyantları içerir — **Epistemik Ağ Analizi** (ENA, kodların/oluşumların birlikte ortaya çıkışını modelleme), **Sosyal Ağ Analizi** (SNA, insanlar arasındaki ilişkileri modelleme) ve **Geçiş Ağı Analizi** (TNA, durumların zamansal dizilerini modelleme) — bunlardan her biri "öğrenmeyi bağlantı olarak" anlamlandırmayı farklı biçimde işlevsel kılar. ([[tracing-genai-literacy-interaction-patterns|Chen and Jia, 2026]]) ([[penny-transition-network-analysis-efl-writing-2026|Woollaston, 2026]]) ([[misiejuk-cognitive-offloading-prompting-2026|Misiejuk, 2026]])
 
 ## Dikkate Alınması Gereken Sorular
 
@@ -77,7 +77,7 @@ Ağ yöntemleri, toplulaştırma ölçütlerinin yanıtlayamadığı soruları y
 
 - **Eş sözcük ve ortak yazarlık kümeleri, entelektüel yakınlık kadar yayıncılık pratiğini de kaydeder.** [[bulut-technology-supported-formative-assessment-2026|Bulut (2026)]], bibliyometrik merkeziliğin ve kümelenmenin hangi mecraların, dillerin ve bölgelerin dizinlendiğini yansıttığı uyarısını yapar; bu nedenle bir alanın haritası, o alanın yansız bir ölçümü değildir.
 
-## Eğitimde yapay zeka araştırmalarına yansımaları
+## Uygulama için çıkarımlar
 
 1. **Ürün temelli ölçütler yerine süreç yöntemlerini tercih edin.** YZ araçlarının öğrenmeyi destekleyip desteklemediğini değerlendirmek için, yalnızca nihai puanlara güvenmek yerine öğrenenlerin gerçekte nasıl katıldığını (benimseme, diyalog, düzeltme) dizi/ağ yöntemleriyle modelleyin.
 2. **Bilişsel yapılandırmayı karşılaştırmak için ENA kullanın.** Farklı öğrenenlerin ya da kiplerin (insan ile YZ) akıl yürütmelerini nasıl yapılandırdığını sorarken, ENA birlikte ortaya çıkış ağlarının doğrudan ve görsel bir karşılaştırmasını sunar — öğrenenlerin fikirleri nasıl bağladığına ilişkin [[student-modeling|öğrenen modellemesi]] için iyi uyum sağlayan bir teknik.
@@ -87,7 +87,7 @@ Ağ yöntemleri, toplulaştırma ölçütlerinin yanıtlayamadığı soruları y
 
 ## Simüle Edilmiş İşbirlikçi Diyaloğun ENA ile Doğrulanması
 
-- **Simüle diyalog için doğrulama aracı olarak ENA.** Fang (2026), ince ayarlanmış LLM ajanlarının gerçek işbirlikçi [[problem-solving|problem çözme]] diyalogunun yapısını yeniden üretip üretmediğini değerlendirmek için Epistemik Ağ Analizini uygular. Simüle edilmiş komşuluk vektörlerini ampirik ağla karşılaştırarak 0,17’lik bir ENA mesafesi bildirir — bu değer sıfır dağılımının 95. yüzdelik eşiği içindedir ve permütasyon p değeri 0,65’tir; bu da ENA’nın, söylem üreten [[simulation|simülasyonların]] doğruluğu üzerine [[quantitative-research|nicel]] bir kontrol olarak gücünü, eğitim araştırmalarında ENA/SNA/TNA’nın diğer uygulamalarıyla birlikte göstermektedir.
+- **Simüle diyalog için doğrulama aracı olarak ENA.** Fang (2026), ince ayarlanmış LLM [[agentic-ai|ajanlarının]] gerçek işbirlikçi [[problem-solving|problem çözme]] diyalogunun yapısını yeniden üretip üretmediğini değerlendirmek için Epistemik Ağ Analizini uygular. Simüle edilmiş komşuluk vektörlerini ampirik ağla karşılaştırarak 0,17’lik bir ENA mesafesi bildirir — bu değer sıfır dağılımının 95. yüzdelik eşiği içindedir ve permütasyon p değeri 0,65’tir; bu da ENA’nın, söylem üreten [[simulation|simülasyonların]] doğruluğu üzerine [[quantitative-research|nicel]] bir kontrol olarak gücünü, eğitim araştırmalarında ENA/SNA/TNA’nın diğer uygulamalarıyla birlikte göstermektedir.
 
 ## Yaygın yanlış anlamalar
 

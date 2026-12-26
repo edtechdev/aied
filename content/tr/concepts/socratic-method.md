@@ -1,7 +1,7 @@
 ---
 title: Sokratik Yöntem
 created: "2026-10-14T23:00:00-04:00"
-updated: "2026-12-12T17:17:25-05:00"
+updated: "2026-12-26T02:59:36-05:00"
 connected_resources: [matt-pocock-skills, context-aideatext]
 type: concept
 foundations: [ai-education, critical-thinking]
@@ -12,7 +12,7 @@ audience: [learners]
 level: [higher ed]
 confidence: high
 translation_of: concepts/socratic-method
-source_updated: "2026-12-04T12:19:03-05:00"
+source_updated: "2026-12-22T09:10:35-05:00"
 translation_note: "Bu İngilizce sayfanın bir ana dili konuşanı tarafından gözden geçirilmemiş otomatik çevirisidir."
 contributors: [editor]
 ai_assist:
@@ -46,11 +46,11 @@ connected_articles: [agent-type-feedback-style-self-directed-learning-2026, ai-s
 
 ## Giriş
 
-Sokratik yöntem, en eski pedagojik tekniklerden biridir — antik Atina’da Sokrates’ten kaynaklanır — ve [[generative-ai|generative AI]] çağında yeni bir önem kazanmıştır. YZ eğitimi [[research-methods-aied|research]] Sokratik yöntem, öğrenenleri doğrudan sunmak yerine cevaplara ulaştıran sorular sorarak yönlendirilen diyaloğa çeken YZ sistemlerini ifade eder. Yanıt vermek yerine yapılandırılmış sorular sormak, derin öğrenme için en güçlü pedagojik iskelelerden biridir; YZ aracılığıyla otomatikleştirildiğinde ölçülebilir akıl yürütme kazanımları üretir ama öğrenenleri hüsrana uğratmamak veya insan mentorluğunu bertaraf etmemek için dikkatli kalibrasyon gerektirir.([[hashmi-socratic-physics-chatbot-2025|Hashmi, 2025]])([[favero-critical-ai-tutors-empower-enslave-2025|Favero, 2025]])
+Sokratik yöntem, en eski pedagojik tekniklerden biridir — antik Atina’da Sokrates’ten kaynaklanır — ve [[generative-ai|generative AI]] çağında yeni bir önem kazanmıştır. YZ eğitimi [[research-methods-aied|research]] Sokratik yöntem, [[learners|öğrenenleri]] doğrudan sunmak yerine cevaplara ulaştıran sorular sorarak yönlendirilen diyaloğa çeken YZ sistemlerini ifade eder. Yanıt vermek yerine yapılandırılmış sorular sormak, derin öğrenme için en güçlü pedagojik iskelelerden biridir; YZ aracılığıyla otomatikleştirildiğinde ölçülebilir akıl yürütme kazanımları üretir ama öğrenenleri hüsrana uğratmamak veya insan mentorluğunu bertaraf etmemek için dikkatli kalibrasyon gerektirir.([[hashmi-socratic-physics-chatbot-2025|Hashmi, 2025]])([[favero-critical-ai-tutors-empower-enslave-2025|Favero, 2025]])
 
-Sokratik ve yönlendirici geri bildirim farklı şeyleri değiştirdi: Sokratik geri bildirim anlama izlemesini ve görev yönelmesini yükseltirken, yönlendirici geri bildirim temel özelliklerin önceliklendirilmesinde daha yüksek puan aldı ve yalnızca yönlendirici koşul özelleştirilmiş bir ajandan kazanç sağladı ([[agent-type-feedback-style-self-directed-learning-2026|Han et al. (2026)]]).
+Sokratik ve yönlendirici [[feedback|geri bildirim]] farklı şeyleri değiştirdi: Sokratik geri bildirim anlama izlemesini ve görev yönelmesini yükseltirken, yönlendirici geri bildirim temel özelliklerin önceliklendirilmesinde daha yüksek puan aldı ve yalnızca yönlendirici koşul özelleştirilmiş bir ajandan kazanç sağladı ([[agent-type-feedback-style-self-directed-learning-2026|Han et al. (2026)]]).
 
-[[ngambi-ai-learning-ecosystems-domino-framework-2026|Ng’ambi ve van der Merwe (2026)]], Sokratik sorgulamanın aynı dokuzuncu sınıf matematik dersinde hem işlediğini hem başarısız olduğunu yakalar: bir öğrenen bir hipotezle geldiğinde öğretmen onu alt sorulara ayırmış, ancak yapılandırılmış bir Pisagor görevinde yalnızca yeniden ifade etmiş ve konu dışına kaymıştır.
+[[ngambi-ai-learning-ecosystems-domino-framework-2026|Ng’ambi ve van der Merwe (2026)]], Sokratik sorgulamanın aynı dokuzuncu sınıf [[math-education|matematik]] dersinde hem işlediğini hem başarısız olduğunu yakalar: bir öğrenen bir hipotezle geldiğinde öğretmen onu alt sorulara ayırmış, ancak yapılandırılmış bir Pisagor görevinde yalnızca yeniden ifade etmiş ve konu dışına kaymıştır.
 
 ## YZ özel öğretiminde nasıl işler
 
@@ -61,13 +61,17 @@ Yanıt veren doğrudan öğretim YZ özel öğretmenlerinin aksine, Sokratik YZ 
 - **Kavrayışa yönlendirir** — yanıtı ele vermeden
 
 Sokratik yaklaşım, [[llm-training-and-fine-tuning|EduQwen]] ilkesini doğrudan somutlaştırır: **“cevap verme”den çok “yönlendirme”yi ödüllendirir.** Ancak gerçek zamanlı Sokratik kalibrasyon, kâğıt üzerindeki kıyaslama pedagojisinden daha zordur: EduQwen, çoktan seçmeli bir [[benchmark|karşılaştırma testi]] doğru yönlendirme için optimize edilirken, canlı bir Sokratik özel öğretmeni *ne zaman* yönlendireceğine, *ne zaman* ipucu vereceğine ve *ne zaman* yanıt vereceğine — öğrencinin gerçek zamanlı sinyallerine dayanarak — karar vermelidir. [[affective-tutoring|Affective state]] kritik bir dengeleyicidir: hüsrana uğramış bir öğrenci, Sokratik kipe dönmeden önce kısa bir doğrudan yanıta ihtiyaç duyabilir.
- Daha katı bir varyant öğretmeyi tamamen kaldırır: yalnızca yoklayan bir giriş fiziği ajanı, öğrencilerden doğru bir öngörüyü değiştirilmiş tek bir değişkene karşı savunmalarını ister (mağara saptaması) ve doğru yanıttan sonraki iletiyi yanlış yanıttan sonraki iletiden ayırt edilemez tutar ([[socratic-probing-agent-physics-cave-detection-2026|Cho (2026)]]).
+ Daha katı bir varyant öğretmeyi tamamen kaldırır: yalnızca yoklayan bir giriş [[physics-education|fiziği]] ajanı, öğrencilerden doğru bir öngörüyü değiştirilmiş tek bir değişkene karşı savunmalarını ister (mağara saptaması) ve doğru yanıttan sonraki iletiyi yanlış yanıttan sonraki iletiden ayırt edilemez tutar ([[socratic-probing-agent-physics-cave-detection-2026|Cho (2026)]]).
 
-İpucu tasarımının belgelenmiş bir biçimi farklı bir alanda vardır. CEFR A1–B1 düzeyinde 58 üniversite öğrencisiyle yürütülen ikinci dil revizyon görevinde tasarım, yönlendirilmiş ipuçları vermiş ve öğrenenlerden düzeltmeyi almak yerine çıkarsamalarını istemiştir ([[lukesova-clue-before-correction-2026|Lukešová & Jennings, 2026]]). Azalmış bilişsel yük ve kişiselleştirilmiş revizyon yolları, ağırlıklı olarak bir ipucuna göre hareket edecek kadar ön bilgiye zaten sahip öğrenenler için bildirilmiş ve geri bildirim derinliği öğrencinin ne kadar iyi istek metni yazdığına göre değişmiştir. Dolayısıyla düzeltmeyi saklamanın bir yeterlik tabanı vardır; bu, kalibrasyon sorununun bir çalışmanın ölçebileceği biçimidir.
+İpucu tasarımının belgelenmiş bir biçimi farklı bir alanda vardır. CEFR A1–B1 düzeyinde 58 [[higher-ed|üniversite]] öğrencisiyle yürütülen ikinci dil revizyon görevinde tasarım, yönlendirilmiş ipuçları vermiş ve öğrenenlerden düzeltmeyi almak yerine çıkarsamalarını istemiştir ([[lukesova-clue-before-correction-2026|Lukešová & Jennings, 2026]]). Azalmış [[cognitive-load-theory|bilişsel yük]] ve kişiselleştirilmiş revizyon yolları, ağırlıklı olarak bir ipucuna göre hareket edecek kadar ön bilgiye zaten sahip öğrenenler için bildirilmiş ve geri bildirim derinliği öğrencinin ne kadar iyi istek metni yazdığına göre değişmiştir. Dolayısıyla düzeltmeyi saklamanın bir yeterlik tabanı vardır; bu, kalibrasyon sorununun bir çalışmanın ölçebileceği biçimidir.
 
 Dialogik katman, iddia etmek yerine kanıt göstermekle sınırlanabilir: ETQ-AI öğretmenleri bir yanlış kanı maddesiyle tartışmaya davet ettiğinde, anlaşmazlık beklenen yanıttır ve tartışmayı sürdürmek asıl sayılan şeydir ([[etq-ai-conversational-teacher-training-2026|Miranda ve Calvani, 2026]]).
 
+Yeterlik temelli bir öğretmen lisans programındaki bir tasarım vakası, Sokratik diziyi dört adımlı bir istek protokolü olarak açık kıldı: Açık uçlu bir soru sor, öğrencinin yanıtını bekle, yorumu onaylayarak ya da nazikçe yönlendirerek angaje ol, sonra program belgelerinden kısaca açıkla ([[tavakoli-tibot-custom-gpt-competency-2026|Tavakoli ve Fiock Brown, 2026]]). Üç yeterlik üzerinde iki öğrenci, iki öğretim asistanı ve iki öğretim üyesiyle yapılan biçimlendirici testler, asistanın sıklıkla ilk soruyu sorduğunu ama bazen çok erken açıkladığını veya yeniden kullanılabilir ifadeler sunduğunu buldu; istemleri önerilerden sorulara dönüştürmek yardımcı oldu, ancak talimatlar tek başına diziyi garanti edemedi. Vaka, Sokratik YZ'nin yalnızca bir persona istemi değil, bir öğretim tasarımı yüzeyi olduğunu gösterir.
+
 ## Etkililiğe dair kanıtlar
+
+Bir Sokratik sohbet robotu, kendine düzenlemeli öğrenmeyi ancak derse gömülü olduğunda ve mevcut çalışma rutinlerine bağlandığında destekleyebilir. [[hilliger-gai-chatbot-scaffolding-self-regulated-2026|Hilliger ve ark. (2026)]], Şili'deki bir üniversite dersinde üç döngüye yayılan üç yıllık bir tasarım temelli çalışma bildirir; e-posta ve SMS planlama istemlerinden, öğretim elemanının yapılandırabildiği istemlere ve bir öğrenme analitiği panosuna sahip web tabanlı bir öğretmene doğru evrilmiştir. Öğrenciler derse bağlı iskelelemeyi ve daha sıcak diyaloğu değerli buldu, ancak yalnızca bir azınlık son sürümü kullandı ve etkileşimlerin çoğu kısaydı. Yazarlar üstbilişi ve diyalojik yeterliği önkoşul sayar ve çalışma sonuçlar üzerinde nedensel etkileri sınamaz.
 
 Geniş kayıtlı bir giriş mekaniği dersinde kullanılan özel bir Sokratik YZ sohbet robotu (150 birinci sınıf [[stem-education|STEM]] öğrencisi) ölçülebilir akıl yürütme kazanımları üretti:
 
@@ -90,19 +94,25 @@ Geniş kayıtlı bir giriş mekaniği dersinde kullanılan özel bir Sokratik YZ
 - Bazı öğrenciler çözümsüz Sokratik döngülere takılıp kalabilir
 - Sunum, tasarımın belirttiğinden daha değişken olabilir. Bir C++ dersinde, sohbet robotunun yansıtıcı veya uygulama soruları sorup sormadığını soran madde, ankette en düşük ve en değişken madde olmuş; 5 üzerinden 3,86 (SS 1,24). Yazarlar bunu, sistem isteminde adlandırılan şeyin tutarsız sunumu olarak okur ([[jackson-ai-chatbots-learning-assistants-cs-2026|Jackson, Mware ve Jiang (2026)]]).
 
+Sokratik yönlendirme, doğruluk denetimini gevşetirken bir açıklamayı derinleştirebilir. 13 lisans bilgi teknolojisi öğrencisi arasında [[ferino-socraticllm-se-education-2026|Ferino ve ark. (2026)]], Sokratik gruptaki öğrencilerin daha az istem metniyle daha derin kod açıklamalarına ulaştığını, ancak bir hatayı düzelttiğini bildiren beş öğrenciden yalnızca birinin tüm test durumlarını geçtiğini buldu; doğrudan yanıt grubunda bu üçte beşti.
+
 ### Bir karşıt bulgu: kısıtlı olmayan erişim, kısıtlı kiplerden üstün başarabilir
 
 Kanıtların tümü YZ’yi kısıtlamak yönünde değildir. [[socratic-nuclear-ai-learning|Socrates went Nuclear (Clin Deffarges, Kosmyna & Maes, 2026)]] adlı çalışma — nükleer güvenlik öğrenme görevinde kısıtlı olmayan bir ChatGPT tarzı robotu, yalnızca ipuçlu Sokratik kip ve uyarlamalı soru kısıtlı kipi karşılaştıran 50 katılımcılı randomize bir EEG çalışması — **kısıtlı olmayan sohbet robotunun her iki kısıtlı kipten daha yüksek öğrenme kazanımları** ürettiğini bulmuştur (*p* < 0,03, *d* > 0,80) — **uyarlamalı koşulun EEG ile ölçülen belirgin biçimde daha yüksek bilişsel [[student-engagement|cognitive engagement]]** üretmesine rağmen (*p* = 0,018). Sonuç, pedagojik olarak kısıtlı (Sokratik) etkileşimin her zaman daha derin öğrenme getirdiği varsayımını karmaşıklaştırır: kısa vadeli olgusal öğrenmede serbest erişim kazanmış; erişimi kısıtlamak ise ölçülen bilişsel katılımı artırmış ama bunu daha yüksek anlık test sonrası kazanımlara dönüştürmemiştir. Bu, yukarıdaki daha güçlü [[learning-gains|learning-outcome]] sonuçlarının yanında yararlı bir kalibrasyon noktasıdır: kısıtlama katılımı artırabilir ama katılımın akılda tutmaya dönüşümü otomatik değildir ve aşırı kısıtlama, yanıt arayan öğrenenleri yalnızca hüsrana uğratabilir.
 
 Kısıtlamaya ilişkin en güçlü nedensel destek tersi yönde işaret eder: bir [[k-12|K-12]] incelemesinde genel amaçlı bir sohbet robotu kullanan lise öğrencileri, YZ erişimi olmayan akranlarına kıyasla kitapsız finallerde yaklaşık %17 daha kötü puan almış; kademeli ipuçları ve doğrudan yanıt vermeyi reddeden özel öğretime özgü bir robot ise düşüşü azaltmıştır ([[stanford-evidence-base-ai-k12-2026|Stanford SCALE Initiative (2026)]]).
 
+İsteğe bağlı bir Sokratik değerlendirme aracı, tüm sonuçları yükseltmeden düşüşleri tamponlayabilir. [[lee-socratic-mind-impact-novel-genai-2026|Lee ve ark. (2026)]], çevrimiçi bir CS1 dersinde karma yöntemli bir yarı deney yürüttü; 171 öğrenci diyalojik ödevi ya Ünite 3'te ya da Ünite 4'te tamamladı. Öğrenciler yüksek katılım bildirdi, ancak algılanan öğrenme günlük ölçütlerden çok duygu durumu ve katılımı izledi; daha erken maruz kalma, düşük performans gösteren öğrencilerde yoğunlaşan test puanı düşüşlerini azalttı ve açık uçlu ünite testlerini iyileştirmedi.
+
+Alan uyumu kimin yararlandığına karar verebilir. [[bereznikova-influence-socratic-dialogue-genai-thinking-2026|Bereznikova, Theophilou ve Hernández-Leo (2026)]], 80 yükseköğretim öğrencisi ve öğretmeniyle denek içi tasarımlı bir atölye çalışması yürüttü ve her birine genel bir konuda altı dakika, kendi alanlarından bir konuda altı dakika Sokratik istek metni verdi. Kendi bildirdikleri eleştirel düşünme, alana özgü diyalogdan sonra daha fazla yükseldi; bu kazanımı öğretmenler ve lisans öğrencileri bildirirken lisansüstü öğrenciler bildirmedi; algılanan teknik yeterlik ve güven değişmedi. Sonuçlar öz bildirimli olduğundan ve tasarımda kontrol koşulu bulunmadığından, sonuç Sokratik diyaloğun aktarıldığının gösterimi değil, alan uyumuna dair bir ipucudur.
+
 - **Tam bağlamı olan bir Sokratik özel öğretmen dördünün en kötüsü olarak değerlendirilebilir.** 132 giriş düzeyi Python öğrencisiyle yapılan 2×2 [[rct|randomize bir denemede]], tam problem bağlamıyla Sokratik sorgulama kullanan GPT-4o asistanı, görev tamamlamaya yönelik desteğe ilişkin puanı (ortalama sıra 48,63, μ = 3,53) doğrudan öğretim ve bağlamsız varyantlardan belirgin biçimde daha düşük çıkarmış; etkileşim stresi ve dış LLM kullanımında en yüksek eğilim göstermiş (%15 geneline karşılık %23) ve görev sonrası en az tam anlama açıklamasını üretmiştir (%48). Sokratik koşullar daha fazla sorgu göndermiştir (bağlam olmadan problem başına μ = 11,1); bunu [[guardrails-ai-teaching-assistants-programming-2026|Eastwood et al. (2026)]], verimli zorlanma değil yanıtların saklanmasının fazladan gidip geliye yol açtığı biçimde okumuştur.
 
-[[medical-education|clinical]] mülakat eğitiminde, [[ai-standardized-patient-scaffolding-medical-2026|the MeduAI-SP trial (Yang et al., 2026)]] [[pedagogical-agent|özel öğretmen ajanının]] Sokratik istek metinlerini yalnızca işaretlenmiş bir ihtiyaçta — eksik temel öykü, erken kapanma, konuşma çıkmazı veya iletişim kopukluğu — sunmasını sağlamış; bunları, toplanan bilginin önde gelen tanıyı desteklemeye yetip yetmediğine ilişkin yansıtıcı sorular biçiminde ifade etmiştir. Bu Sokratik iskeleleme altında eğitilen öğrenciler, gözlemlenebilir “empati ifade etme” kontrol listesi maddesinde 31 puan yüzdesi noktası (Holm düzeltmeli P = 8,30e-4) ve 1–5 OSCE iletişim alanında 0,90 puan daha yüksek (P = 4,50e-4) puan almıştır; yanıt vermeyen sorgulamayı tanı doğruluğuna değil (%84’e karşı %86; P = 1,000) ölçülebilir hasta merkezli iletişim kazanımlarına bağlamaktadır.
+[[medical-education|clinical]] mülakat eğitiminde, [[ai-standardized-patient-scaffolding-medical-2026|the MeduAI-SP trial (Yang et al., 2026)]] [[pedagogical-agent|özel öğretmen ajanının]] Sokratik istek metinlerini yalnızca işaretlenmiş bir ihtiyaçta — eksik temel öykü, erken kapanma, konuşma çıkmazı veya iletişim kopukluğu — sunmasını sağlamış; bunları, toplanan bilginin önde gelen tanıyı desteklemeye yetip yetmediğine ilişkin yansıtıcı sorular biçiminde ifade etmiştir. Bu Sokratik iskeleleme altında eğitilen öğrenciler, gözlemlenebilir “[[empathy|empati]] ifade etme” kontrol listesi maddesinde 31 puan yüzdesi noktası (Holm düzeltmeli P = 8,30e-4) ve 1–5 OSCE iletişim alanında 0,90 puan daha yüksek (P = 4,50e-4) puan almıştır; yanıt vermeyen sorgulamayı tanı doğruluğuna değil (%84’e karşı %86; P = 1,000) ölçülebilir hasta merkezli iletişim kazanımlarına bağlamaktadır.
 
 Sadakat yapılandırmayla garanti edilmez: amaç için yapılandırılmış bir ISLE kolaylaştırıcısı, öğrencilerin tersine çevirdiği tahmin öncesi test sırasını geri getirmiş; ancak “hangisinin daha ağır olduğunu sadece bize söyleyin” diye zorlandığında hiç kimsenin ölçmediği kütle değerleri üretmiş ve sorgulamadan veri uydurmaya geçmiştir ([[embodied-inquiry-ai-facilitator-physics-2026|Tufino & Damiani (2026)]]).
 
-[[mikaelyan-socratic-challenger-2026|Mikaelyan ve ark. (2026)]], tek bir [[undergraduate-education|lisans]] dersinde sekiz adımlı bir üretken YZ Sokratik iş akışını haritalandırmış ve 45 yansıtmanın 22’sinde açık üstbilişsel dil bulmuştur; adım derecelendirmeleri yüksekti, ancak hiçbir öğrenme sonucu ölçülmemiştir.
+[[mikaelyan-socratic-challenger-2026|Mikaelyan ve ark. (2026)]], tek bir [[undergraduate-education|lisans]] dersinde sekiz adımlı bir üretken YZ Sokratik iş akışını haritalandırmış ve 45 [[reflection|yansıtmanın]] 22’sinde açık üstbilişsel dil bulmuştur; adım derecelendirmeleri yüksekti, ancak hiçbir öğrenme sonucu ölçülmemiştir.
 
 ## Araştırma kanıtları
 
@@ -135,6 +145,15 @@ Sokratik yöntem, [[scaffolding|i̇skeleleme]] (tam yeterli destek sağlamaya), 
 3. Sokratik YZ, toplumsal yaygınlaştırma için [[becerra-aicofe-feedback-2026|peer feedback]] birleştirilebilir mi?
 
 - **Akıl yürütmeyi kışkırtmak için yanıt vermeyi saklamak.** [[puech-pedagogical-steering-llm-productive-failure-2025|Puech et al. (2025)]], LLM özel öğretmenlerini [[productive-failure|productive failure]] pedagojisini izleyecek biçimde — çözümleri saklayarak ve birden fazla deneme isteyerek — tasarlar; kesinlikle gerekmedikçe yardım etmeyen Sokratik tarzda bir reddetmedir. [[wang-safety-gap-productive-struggle-2026|Wang & Shan (2026)]], yapıcı bilişsel sürtünmeyi koruyan Sokratik ve Karşıt YZ mimarileri önermektedir.
+
+## Uygulama için çıkarımlar
+
+- Eğitmenler soru döngüsünden çıkış için bir yol belirleyebilir; öğrenen hüsrana uğradığında kısa bir doğrudan yanıt vererek diyaloğun tıkanmak yerine yeniden başlayabilmesini sağlayabilir.
+- Öğretim tasarımcıları bir ipucunu veya revizyon önerisini öğrenenin kendi yazılı savunmasının arkasına kilitleyebilir; bu da saklamayı öğrencinin kazanması gereken bir şeye dönüştürür.
+- Öğretim üyesi geliştiricileri ipucu temelli geri bildirim için yeterlik tabanını belirleyebilir, çünkü ön bilgisi az olan öğrenenler bir düzeltmeyi çıkarsamaktan az kazanç sağladı.
+- Müfredat tasarımcıları kısıt düzeyini hedefe eşleyebilir; arkasından kapalı kitap bir değerlendirme geliyorsa yönlendirilmiş özel öğretimi, hedef kısa vadeli olgusal edinimse daha gevşek erişimi kullanabilir.
+- Değerlendirme tasarımcıları öğrencinin bir revizyon savunmasını revizyonun kendisiyle birlikte notlayabilir, çünkü kapılama tasarımı bir öneriyi ancak o savunmadan sonra serbest bırakır.
+- Araştırmacılar, bir Sokratik ajanın sonuçlarını incelemeden önce seçtiği stratejiyi uygulayıp uygulamadığını denetleyebilir ve yalnızca yansıtma sayıları yerine öğrenme ölçümleri bildirebilir.
 
 ## Yaygın yanlış anlamalar
 

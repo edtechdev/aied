@@ -1,7 +1,7 @@
 ---
 title: "YZ Öğrencileri Nasıl Etkiliyor?"
 created: "2026-10-14T22:50:00-04:00"
-updated: "2026-11-29T11:49:42-05:00"
+updated: "2026-12-26T02:59:36-05:00"
 type: faq
 connected_faqs: [does-ai-help-students-learn, study-with-ai, ai-anxiety-wellbeing, ai-guidance-children-under-13]
 weight: 82
@@ -10,7 +10,7 @@ pedagogy: [well-being]
 ethics: [equity-in-ai-education]
 audience: [learners]
 translation_of: faqs/how-ai-impacts-students
-source_updated: "2026-11-29T13:05:00-05:00"
+source_updated: "2026-12-22T08:30:00-05:00"
 translation_note: "Bu İngilizce sayfanın bir ana dili konuşanı tarafından gözden geçirilmemiş otomatik çevirisidir."
 contributors: [editor]
 ai_assist:
@@ -73,6 +73,8 @@ Boş sayfa teslim ettiğinize yakın çıkıyorsa malzemeyi öğrenmişsiniz ve 
 ## Ne yaptığınız konusunda açık olun
 
 YZ, [[academic-integrity|akademik dürüstsüzlüğün]] yeni biçimlerini mümkün kılıyor ve dersinizin kuralları muhtemelen büyürken öğrendiklerinizden daha belirsiz. Eğitmeninizin neye izin verdiğini son tarihten önce yazılı olarak öğrenin, sonra ne yaptığınızı sade bir dille anlatın.
+
+Yabancı dil öğrenimi için üretken YZ kullanan 535 Japon üniversite öğrencisiyle yapılan bir anket, %36,3'ünün düzenlenmemiş YZ çıktısını en az bir kez ödev yanıtı olarak teslim ettiğini buldu. YZ çıktısına daha fazla güven, araçlar arasında daha sık karşılaştırma yapma ve YZ erişilemez olduğunda duyulan kaygı, sözcüğü sözcüğüne teslim olasılığını daha yüksek öngörüyordu; kullanım hacmi ise öngörmüyordu. Araçları karşılaştırmak sorgulama gibi görünüyordu ama bunun tersi davranışla ilişkiliydi ([[kimura-verbatim-ai-output-submission-2026|Kimura ve Ishikawa (2026)]]).
 
 YZ kullanımı etrafındaki [[shame-guilt-ai-regulation-computing-education|utanç ve suçluluk]] öğrencileri saklanmaya iter; saklanmak ise bir kaygıyı çözen tek şeyi, sürecinizin doğru bir anlatımını elinizden alır. Erişim de eşit değil ve bu sizin yaratmadığınız bir [[equity-in-ai-education|hakkaniyet]] sorunu, yine de bedeli size düşebilir. Erişiminiz daha kısıtlıysa buradaki strateji daha da önemli, çünkü hiçbiri hangi aboneliğe sahip olduğunuza bağlı değil.
 
