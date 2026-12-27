@@ -6,8 +6,15 @@
 >
 > **Scope of this file:** it lists work in progress only — articles whose full text is still being sought, and pages waiting on a source before their practice and limitations sections can be written. Candidates appear here only while they are being pursued, and no outcome is recorded; items judged unsuitable for the knowledge base are tracked outside this repository.
 
-**Last updated:** 2026-12-25
-**Total backlog:** 0 articles awaiting a full text · 21 candidates ranked for a later run · 52 truncated source texts awaiting PDFs · 19 pages awaiting a full text before their practice and limitations sections can be written
+**Last updated:** 2026-12-27
+**Total backlog:** 2 articles awaiting a full text · 21 candidates ranked for a later run · 52 truncated source texts awaiting PDFs · 19 pages awaiting a full text before their practice and limitations sections can be written
+
+## Awaiting full text
+
+- [GenAI-Supported Mathematical Storytelling: How Deep is Optimal? A Three-Group Study of Cognitive Gains](https://doi.org/10.1007/978-3-032-29770-9_2) — DOI: 10.1007/978-3-032-29770-9_2
+  (Jingyuan Qiu, Sheng Chang, Wei Wei and Ziqi Chen, *Lecture Notes in Computer Science*, 2026) — Springer site was down on 2026-12-27, so full text could not be retrieved. Retry or supply the PDF.
+- [AI-Supported Digital Storytelling in University English for Specific Purpose Classes: An Experience Report on Classroom Use of ChatGPT and Mootion](https://doi.org/10.1007/978-3-032-21822-3_36) — DOI: 10.1007/978-3-032-21822-3_36
+  (Gregory Siy Ching, Chia-Wei Tang, Cheng-Ta Wu and Tsu-Chia Julia Hsu, *Advances in Science, Technology & Innovation*, 2026) — Springer site was down on 2026-12-27, so full text could not be retrieved. Retry or supply the PDF.
 
 ## Ranked for a later run — 2026-12-24 (daily scan)
 
