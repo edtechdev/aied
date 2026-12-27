@@ -7,7 +7,7 @@
 > **Scope of this file:** it lists work in progress only — articles whose full text is still being sought, and pages waiting on a source before their practice and limitations sections can be written. Candidates appear here only while they are being pursued, and no outcome is recorded; items judged unsuitable for the knowledge base are tracked outside this repository.
 
 **Last updated:** 2026-12-27
-**Total backlog:** 5 articles awaiting a full text · 21 candidates ranked for a later run · 52 truncated source texts awaiting PDFs · 19 pages awaiting a full text before their practice and limitations sections can be written
+**Total backlog:** 2 articles awaiting a full text · 21 candidates ranked for a later run · 52 truncated source texts awaiting PDFs · 19 pages awaiting a full text before their practice and limitations sections can be written
 
 ## Awaiting full text
 
@@ -15,12 +15,6 @@
   (Jingyuan Qiu, Sheng Chang, Wei Wei and Ziqi Chen, *Lecture Notes in Computer Science*, 2026) — Springer site was down on 2026-12-27, so full text could not be retrieved. Retry or supply the PDF.
 - [AI-Supported Digital Storytelling in University English for Specific Purpose Classes: An Experience Report on Classroom Use of ChatGPT and Mootion](https://doi.org/10.1007/978-3-032-21822-3_36) — DOI: 10.1007/978-3-032-21822-3_36
   (Gregory Siy Ching, Chia-Wei Tang, Cheng-Ta Wu and Tsu-Chia Julia Hsu, *Advances in Science, Technology & Innovation*, 2026) — Springer site was down on 2026-12-27, so full text could not be retrieved. Retry or supply the PDF.
-- [Evaluating different ChatGPT scaffolding approaches in programming education: Analysis of student behaviours, attitudes and performance](https://doi.org/10.1111/bjet.70109) — DOI: 10.1111/bjet.70109
-  (Guozhu Ding, Weijun Zhang and Shan Li, *British Journal of Educational Technology*, Early View 2026) — Wiley served an abstract-only page on 2026-12-27 (not open access), so full text could not be retrieved. Retry or supply the PDF.
-- [Beyond role‐play: A data‐grounded cognitive LLM simulation to enhance teacher self‐efficacy in collaborative learning design](https://doi.org/10.1111/bjet.70105) — DOI: 10.1111/bjet.70105
-  (Yu Yan, Changhao Liang and Hiroaki Ogata, *British Journal of Educational Technology*, Early View 2026) — Wiley served an abstract-only page on 2026-12-27 (not open access), so full text could not be retrieved. Retry or supply the PDF.
-- [Analysing cognitive and social presences in a 3D immersive learning environment: An intelligent multimodal learning analytics approach](https://doi.org/10.1111/bjet.70102) — DOI: 10.1111/bjet.70102
-  (Ying Que, Lei Tao, Mutlu Cukurova and Yanjie Song, *British Journal of Educational Technology*, Early View 2026) — Wiley served an abstract-only page on 2026-12-27 (not open access), so full text could not be retrieved. Retry or supply the PDF.
 
 ## Ranked for a later run — 2026-12-24 (daily scan)
 
