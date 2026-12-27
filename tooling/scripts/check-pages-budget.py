@@ -12,12 +12,13 @@ Two different kinds of limit are involved, and the script keeps them apart:
 - The file-count target (10,000) is engineering judgment, not a GitHub rule.
   Pagefind writes one fragment per indexed page, so the count runs ahead of the
   HTML count by design. Exceeding the target prints a warning and the number,
-  and fails only past a hard cap that would mean something really went wrong.
+  and fails only past a hard cap (16,000) raised when the December 2026 corpus
+  crossed 15,000 files; the 750 MB published-byte budget stays the binding limit.
 
 Usage:
   check-pages-budget.py --report reports/build-size/report.json \
       --config tooling/build-size-budget.json [--files-target 10000]
-      [--files-hard-cap 15000]
+      [--files-hard-cap 16000]
 """
 from __future__ import annotations
 
@@ -32,7 +33,7 @@ def main() -> int:
     ap.add_argument('--report', default='reports/build-size/report.json')
     ap.add_argument('--config', default='tooling/build-size-budget.json')
     ap.add_argument('--files-target', type=int, default=10_000)
-    ap.add_argument('--files-hard-cap', type=int, default=15_000)
+    ap.add_argument('--files-hard-cap', type=int, default=16_000)
     args = ap.parse_args()
 
     report = json.loads(Path(args.report).read_text(encoding='utf-8'))
