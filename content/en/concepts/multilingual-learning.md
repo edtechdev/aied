@@ -2,7 +2,7 @@
 connected_resources: [mglearn]
 title: Multilingual Learning
 created: "2026-08-19T09:55:00-04:00"
-updated: "2026-12-21T06:13:49-05:00"
+updated: "2026-12-27T09:12:13-05:00"
 type: concept
 technology: [llm]
 ethics: [culturally-relevant-pedagogy, digital-divide, equity-in-ai-education, global-south, inclusive-learning, multilingual-learning]
@@ -10,7 +10,7 @@ discipline: [language learning]
 confidence: medium
 reviewed_by: [editor]
 connected_concepts: [differential-effects-across-learner-groups, language-learning, llm, equity-in-ai-education, global-south, digital-divide, culturally-relevant-pedagogy, inclusive-learning, generative-ai]
-connected_articles: [ai-scoring-language-bias-physics, bilingual-llm-lecture-companion-srl-2026, bush-quadrilingual-code-switching-conversational-ai-2026, genai-chatbots-language-learning-affordances-review-2026, iks-instruct-dataset-indian-knowledge, kutti-ai-voice-first-learning-companion, llm-comparative-judgment-writing-screening-2026, llm-cultural-relevance-k12, multilingual-adaptive-learning-nigeria-2026, scaffolding-critical-engagement-genai-minority-students, structural-silence-underrepresented-language-ai-2026, wang-lote-teachers-generative-ai-engagement-2026, xiao-k12-teachers-genai-cultural-distance-2026, broughton-ai-coaching-teacher-efficacy-multilingual-2026, bakken-writing-communities-driven-cross-linguistic-2026, paul-theory-practice-human-synergy-ethical-2026, wan-digital-scaffolding-minority-language-learners-2026]
+connected_articles: [ai-scoring-language-bias-physics, bilingual-llm-lecture-companion-srl-2026, bush-quadrilingual-code-switching-conversational-ai-2026, genai-chatbots-language-learning-affordances-review-2026, iks-instruct-dataset-indian-knowledge, kutti-ai-voice-first-learning-companion, llm-comparative-judgment-writing-screening-2026, llm-cultural-relevance-k12, multilingual-adaptive-learning-nigeria-2026, scaffolding-critical-engagement-genai-minority-students, structural-silence-underrepresented-language-ai-2026, wang-lote-teachers-generative-ai-engagement-2026, xiao-k12-teachers-genai-cultural-distance-2026, broughton-ai-coaching-teacher-efficacy-multilingual-2026, bakken-writing-communities-driven-cross-linguistic-2026, paul-theory-practice-human-synergy-ethical-2026, wan-digital-scaffolding-minority-language-learners-2026, cantero-sandoval-bakhtinian-framework-multilingual-writing-2026]
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
     role: revision
@@ -31,6 +31,10 @@ ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1214
     role: revision
     date: "2026-12-21"
+    agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-27"
     agent: hermes-agent
 
 ---
@@ -86,6 +90,8 @@ English dominates even where four languages are in daily use. Among 42 students 
 Multilingual concerns also affect [[automated-assessment|automated assessment]]: [[ai-scoring-language-bias-physics|AI scoring can exhibit language bias]] (e.g., in [[physics-education|physics]]), penalizing non-native speakers. Ensuring assessment tools are fair across languages is part of [[assessment-validity|assessment validity]].
 
 LLM-based comparative judgment is a case where bias tracked the human baseline rather than the model: scores for Grades 3–6 informational [[writing-education|writing]] converged with researcher [[rubrics|rubrics]] (r = .59–.73) and showed predictive-bias patterns for multilingual learners similar to human scoring, with no evidence that greater model capability or cost improved validity ([[llm-comparative-judgment-writing-screening-2026|Mercer & Reed (2026)]]).
+
+Writing assessment raises the same problem for multilingual learners in a different form. Cantero Sandoval (2026) proposes a Bakhtinian framework in which generative systems pull assessment toward standardized forms while teachers' answerable judgment preserves pragmatic meaning, authorial voice and multilingual repertoires; an exploratory pilot with 62 preservice primary teachers in Spain informed the framework. The framework treats those three dimensions as what generative assessment can flatten, and it places the teacher's interpretive judgment, not the model's score, as the counterweight ([[cantero-sandoval-bakhtinian-framework-multilingual-writing-2026|Cantero Sandoval (2026)]]).
 
 ## Implications for Practice
 

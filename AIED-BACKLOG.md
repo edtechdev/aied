@@ -7,7 +7,7 @@
 > **Scope of this file:** it lists work in progress only — articles whose full text is still being sought, and pages waiting on a source before their practice and limitations sections can be written. Candidates appear here only while they are being pursued, and no outcome is recorded; items judged unsuitable for the knowledge base are tracked outside this repository.
 
 **Last updated:** 2026-12-27
-**Total backlog:** 2 articles awaiting a full text · 21 candidates ranked for a later run · 52 truncated source texts awaiting PDFs · 19 pages awaiting a full text before their practice and limitations sections can be written
+**Total backlog:** 2 articles awaiting a full text · 5 candidates ranked for a later run · 52 truncated source texts awaiting PDFs · 19 pages awaiting a full text before their practice and limitations sections can be written
 
 ## Awaiting full text
 
@@ -20,22 +20,12 @@
 
 In-scope candidates from the 2026-12-21..24 prefetch ranked worth ingesting but beyond the six-article cap; full texts are retrievable and open access.
 
-- [A systematic review of empirical studies on the use of artificial intelligence in EFL education](https://doi.org/10.3389/feduc.2026.1975640) — DOI: 10.3389/feduc.2026.1975640
-- [Factors associated with self-reported responsible use of generative artificial intelligence among university students in software engineering and information technology](https://doi.org/10.3389/feduc.2026.2011062) — DOI: 10.3389/feduc.2026.2011062
-- [Towards Responsible AI in Higher Education: The SoTEdE Framework](https://doi.org/10.3390/educsci0004629319) — DOI: 10.3390/educsci0004629319
-- [How Stable Are the Baselines? A Reproducibility and Generalization Audit of YOLO Detectors on SCB-Dataset3-S](https://arxiv.org/abs/2612.35898) — arXiv:2612.35898
-- [A Curriculum-Aware Generative AI Platform for Learning Scenario Design: Development and Exploratory Evaluation](https://doi.org/10.3390/educsci0004737458) — DOI: 10.3390/educsci0004737458
-- [A Bakhtinian framework for preparing teachers to answer the machine when assessing multilingual student writing with generative artificial intelligence](https://doi.org/10.3389/feduc.2026.2086313) — DOI: 10.3389/feduc.2026.2086313
 
 ## Ranked for a later run — 2026-12-25 (daily scan)
 
 In-scope candidates from the 2026-12-22..25 prefetch ranked worth ingesting but beyond the six-article cap; full texts are retrievable and open access.
 
-- [Waterproof River: An AI Tutor for Waterproof](https://arxiv.org/abs/2612.41392) — arXiv:2612.41392
-- [Social Good Orientation, Reported Intention and Use Misalignment, and Perceived Personalization in Teacher Education](https://doi.org/10.3390/educsci0004545925) — DOI: 10.3390/educsci0004545925
-- [Economics students’ curiosity and learning performance: a sequential mediating role of AI-driven self-regulated learning and self-efficacy](https://doi.org/10.3389/feduc.2026.1934936) — DOI: 10.3389/feduc.2026.1934936
 - [Implementing virtual reality in healthcare education: medical and nursing student perspectives on barriers, benefits, and integration strategies](https://doi.org/10.1186/s12909-026-11186-7) — DOI: 10.1186/s12909-026-11186-7
-- [What open data cannot establish about collaborative dialogue, executive function, and higher-order thinking in piano training: an evidence-mapping and identifiability study for AI-supported instruction](https://doi.org/10.3389/fpsyg.2026.2031513) — DOI: 10.3389/fpsyg.2026.2031513
 
 ## Backlog cleared — 2026-12-23
 
@@ -63,12 +53,8 @@ pages still need a PDF supplied. They are left intact rather than being declined
 
 In-scope candidates from the 2026-12-20..23 prefetch ranked worth ingesting but beyond the six-article cap; full texts are retrievable and open access.
 
-- [Three faces of student engagement in AI-assisted environments: the associations of behavioral, emotional, and cognitive effort with perceived durable learning outcomes through academic motivation](https://doi.org/10.3389/fpsyg.2026.1988576) — DOI: 10.3389/fpsyg.2026.1988576
-- [Toward Responsible Generative Artificial Intelligence in Higher Education: A Systemic Governance Artifact](https://doi.org/10.3390/educsci0004505260) — DOI: 10.3390/educsci0004505260
-- [Integrating Generative AI in higher education: a case study of institutional transformation at Southern Cross University](https://doi.org/10.1080/2331186x.2026.2780389) — DOI: 10.1080/2331186x.2026.2780389
 - [Safe, Age-Appropriate GenAI from the Perspectives of Platforms, Parents, and Children](https://arxiv.org/abs/2612.36039) — arXiv:2612.36039
 - [From Claims to Evidence: Auditing the Reliability of LLM-as-a-Judge Evaluation](https://arxiv.org/abs/2612.34021) — arXiv:2612.34021
-- [KMAP-E: A Knowledge-Graph Controlled LLM Peer Learning System with Evidence Traces](https://arxiv.org/abs/2612.34283) — arXiv:2612.34283
 
 ## Ranked for a later run — 2026-12-21 (daily scan)
 
@@ -79,15 +65,9 @@ In-scope candidates from the 2026-12-18..21 scan ranked worth ingesting but beyo
 
 Open-access candidates from the 2026-12-20 scan, screened against the wiki and the existing backlog.
 
-- [Emotion-related responses in VR classroom simulations: An AI-based analysis of preservice teachers’ conflict management](https://doi.org/10.1007/s10639-026-14140-8) — DOI: 10.1007/s10639-026-14140-8
 - [Development and Validation of AI Acceptance Scale (AI-AS) for Learners in Higher Education](https://doi.org/10.1007/s11528-026-01209-x) — DOI: 10.1007/s11528-026-01209-x
 - [Investigating the relationships between university students’ generative AI attitude, generative AI acceptance, transactional distance, engagement and motivation](https://doi.org/10.1080/14703297.2026.2648044) — DOI: 10.1080/14703297.2026.2648044
 
-## Ranked for a later run — 2026-12-20 (weekly RSS scan)
-
-Open-access candidates from the 2026-12-20 weekly journal RSS scan, screened against the wiki and the existing backlog. Their full texts are open access but ScienceDirect blocked scripted retrieval, so they wait for a later run.
-
-- [Enhancing domain adaptation of LLM via model composition in solving medical exam questions](https://doi.org/10.1016/j.caeai.2026.100638) — DOI: 10.1016/j.caeai.2026.100638
 
 ## Ranked for a later run — 2026-12-04
 
