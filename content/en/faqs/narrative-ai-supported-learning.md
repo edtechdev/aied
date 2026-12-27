@@ -1,7 +1,7 @@
 ---
 title: "How Should We Use Narrative in AI-Supported Learning?"
 created: "2026-12-26T07:43:00-05:00"
-updated: "2026-12-27T04:55:00-05:00"
+updated: "2026-12-27T05:22:00-05:00"
 type: faq
 weight: 70
 audience: [instructors, instructional designers, educational technology developers]
@@ -54,6 +54,7 @@ Choose a unit that already involves practice or a decision. Add a narrative fram
 - Ask for a short recall or explanation after the story. If students remember the plot but not the concept, cut story detail or make the content more central.
 - Give students a chance to revise or retell the story in their own words. [[storytelling-in-education|Storytelling]] can support [[student-engagement|student engagement]] when learners do the organizing.
 - When students co-create with AI, keep the outline, sequence, and final wording under their control. Ask them to explain one accepted and one rejected suggestion.
+- Spread low-stakes narrative writing across a semester and give peers a real audience. In a 16-week EFL study, 47 of 90 students showed more positive writer self-positioning in later narratives, though AI, peer response, and practice were bundled ([[chen-writing-self-ai-narrative-identity-2026|Chen, 2026]]).
 - Ask students to audit generated images and wording for race, place, and cultural detail, then re-prompt and record what changed. In one afterschool program, children had to correct images that defaulted to White characters and European settings ([[kiramba-algorithmic-justice-ai-storytelling-2026|Kiramba, 2027]]).
 - When you use AI to vary a case, keep the number of decisions comparable across versions; in a nursing pilot the adaptive students also completed more mappings, so practice amount was confounded with the narrative variation ([[ferreira-diaz-adaptive-narratives-nursing-2026|Ferreira Díaz, 2026]]).
 - Judge co-creation by the quality of revisions and reasons, not the number of prompts. Stronger EFL storybook writers tested claims and rewrote more, while weaker writers kept most generated text ([[zhang-l2-negotiate-meaning-genai-writing-2026|Zhang et al., 2026]]).
