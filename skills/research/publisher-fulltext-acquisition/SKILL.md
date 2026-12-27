@@ -31,6 +31,8 @@ distinctive program or model name - not only its topic word - across `content/en
    (an empty list means the publisher granted no reuse terms - say so, never "open access"). The abstract
    arrives as JATS XML; strip tags before quoting it.
 
+2b. **For an open-access DOI, try Europe PMC before scraping the publisher.** Query `https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI:"<DOI>"&format=json&resultType=core`, read `pmcid` and `inEPMC`, then fetch `https://www.ebi.ac.uk/europepmc/webservices/rest/<PMCID>/fullTextXML`. Convert the JATS body to text and save it as the raw snapshot; this avoids publisher bot checks and gives a stable full text. If there is no PMCID, fall back to the OA page.
+
 3. **Treat Unpaywall as a hint, never a verdict.** `is_oa: false` / `oa_status: closed` is routinely
    wrong for an item the publisher renders free to anonymous readers. Load the page before deciding to
    ask the user for a PDF.
@@ -39,6 +41,10 @@ distinctive program or model name - not only its topic word - across `content/en
    "Just a moment..." with a ~250-character body. Load once, wait ten seconds, reload, and `page_info()`
    then returns the real article title. Read `document.body.innerText`; a `Free` label beside the
    article-type line is the access statement that matters.
+
+   **Do not treat a blocked PDF URL as proof of closed access.** Publisher PDF endpoints often return challenge HTML while the OA article is available as PMC XML or a full HTML page. Try the Europe PMC route above, then `web_extract` on the article URL before reporting the paper inaccessible.
+
+   **Check `web_extract` output for an omission marker before saving it as raw.** A successful call can still return `[... middle omitted — see footer ...]` when the page exceeds `char_limit`; the results section can be elided while references survive. Re-extract with a higher `char_limit` and take the `content` field from the persisted JSON, not the previewed wrapper, then recheck that the marker is gone.
 
 5. **Extract the body, not the chrome.** Cut from the first sentence of the first body paragraph to the
    copyright line, strip the reference-widget artifacts (`Google Scholar`, `Google ScholarCrossref`) with

@@ -55,7 +55,7 @@ number that was not measured is the kind of record that passes once and misleads
 the page's body prose, not a section heading or bold label: for a dismissed `discipline:` or `level:`
 page the checker rejects heading-only evidence as no page-specific grep evidence, even when the heading is
 counted. Pick a distinctive content phrase the page actually carries (for example `practice-proximal
-competence` or `developmental appropriateness`). Pages that do not exist still get an entry with a count
+competence` or `developmental appropriateness`). **Each dismissed discipline or level page needs its own `<slug> ('<keyword>' N)` pair in `reason:`.** One keyword for that page is enough, but an article that declares two label pages gets one count for each; the checker tests every `no_change` label separately, so one shared count fails the second slug. Pages that do not exist still get an entry with a count
 of 0 — the checker asks for a decision, not for a page.
 
 ## Write the whole file once

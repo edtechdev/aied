@@ -35,6 +35,11 @@ goout, and apply it again when the user says an issue reads as repetitive or abs
 - **Subject fit beats theoretical appeal.** When the user asks for a conceptual or theoretical pick, it still
   has to concern AI. A theory of feedback, recognition or credentialing that never mentions AI belongs in the
   knowledge base, not in the lead of an AI newsletter.
+- **A conceptual pick has to overturn a working assumption.** Search the week's new articles for
+  `page_kind: [commentary]` with `research_method: [theoretical analysis]` or a position paper, then read
+  the synthesis and choose the one that names a belief the field acts on and the institutional practice that
+  would have to change. Put it first when it reframes the issue's other items, and link the concepts whose
+  practice it challenges.
 - **Depth follows consequence.** The three or four studies with the largest practice consequence get a full
   item; the remainder get one line in the tail list. Do not give a full item to a study whose only finding is
   that something did not differ.
@@ -44,6 +49,10 @@ goout, and apply it again when the user says an issue reads as repetitive or abs
 - **The last sentence names the change.** It says what a teacher, developer, researcher or administrator
   should do or believe differently, in words they could act on ("keep the recorded grade with a person",
   "mark the drawings yourself"). A paraphrase of the finding is not an implication.
+- **A vendor accuracy figure needs an independent check.** When an item reports a commercial detector's
+  benchmark, search the corpus for a newer independent investigation and give its perturbation result in the
+  same item; a vendor false-positive rate and a one-year or punctuation change tell the reader different
+  things.
 - **Convert every statistic into a case.** A slope, a spread or an effect size is unreadable alone; give the
   worked version once ("an essay the lecturer gave 50 came back at 66, and one given 80 came back at 67").
   If a number cannot be turned into a case, cut it.

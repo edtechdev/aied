@@ -44,7 +44,7 @@ Prefer the term "generative AI" over "LLM". The journal page at https://edtechde
 
 ### Translations
 
-The knowledge base is published in 33 configured locales, English plus 32 translations. Each entry links that locale's home page, then its EPUB and PDF where a translated edition has been built; eighteen translated locales have both, and the other fourteen are site-only.
+The knowledge base is published in 43 configured locales, English plus 42 translations. Each entry links that locale's home page, then its EPUB and PDF where a translated edition has been built; 26 translated locales have both, and the other 16 are site-only.
 
 - [Español](https://edtechdev.github.io/aied/es/) · [EPUB](https://github.com/edtechdev/aied/releases/download/offline-latest/aied.es.epub) · [PDF](https://github.com/edtechdev/aied/releases/download/offline-latest/aied.es.pdf)
 - [Français](https://edtechdev.github.io/aied/fr/) · [EPUB](https://github.com/edtechdev/aied/releases/download/offline-latest/aied.fr.epub) · [PDF](https://github.com/edtechdev/aied/releases/download/offline-latest/aied.fr.pdf)
@@ -64,20 +64,30 @@ The knowledge base is published in 33 configured locales, English plus 32 transl
 - [বাংলা](https://edtechdev.github.io/aied/bn/) · [EPUB](https://github.com/edtechdev/aied/releases/download/offline-latest/aied.bn.epub) · [PDF](https://github.com/edtechdev/aied/releases/download/offline-latest/aied.bn.pdf)
 - [اردو](https://edtechdev.github.io/aied/ur/) · [EPUB](https://github.com/edtechdev/aied/releases/download/offline-latest/aied.ur.epub) · [PDF](https://github.com/edtechdev/aied/releases/download/offline-latest/aied.ur.pdf)
 - [Bahasa Indonesia](https://edtechdev.github.io/aied/id/) · [EPUB](https://github.com/edtechdev/aied/releases/download/offline-latest/aied.id.epub) · [PDF](https://github.com/edtechdev/aied/releases/download/offline-latest/aied.id.pdf)
-- [Tiếng Việt](https://edtechdev.github.io/aied/vi/)
+- [Tiếng Việt](https://edtechdev.github.io/aied/vi/) · [EPUB](https://github.com/edtechdev/aied/releases/download/offline-latest/aied.vi.epub) · [PDF](https://github.com/edtechdev/aied/releases/download/offline-latest/aied.vi.pdf)
 - [Nederlands](https://edtechdev.github.io/aied/nl/)
 - [Svenska](https://edtechdev.github.io/aied/sv/)
 - [Dansk](https://edtechdev.github.io/aied/da/)
 - [Suomi](https://edtechdev.github.io/aied/fi/)
 - [Norsk bokmål](https://edtechdev.github.io/aied/no/)
-- [Română](https://edtechdev.github.io/aied/ro/)
+- [Română](https://edtechdev.github.io/aied/ro/) · [EPUB](https://github.com/edtechdev/aied/releases/download/offline-latest/aied.ro.epub) · [PDF](https://github.com/edtechdev/aied/releases/download/offline-latest/aied.ro.pdf)
 - [Magyar](https://edtechdev.github.io/aied/hu/)
 - [Čeština](https://edtechdev.github.io/aied/cs/)
 - [Български](https://edtechdev.github.io/aied/bg/)
 - [Slovenčina](https://edtechdev.github.io/aied/sk/)
 - [Hrvatski](https://edtechdev.github.io/aied/hr/)
 - [Ελληνικά](https://edtechdev.github.io/aied/el/)
-- [Polski](https://edtechdev.github.io/aied/pl/)
+- [Polski](https://edtechdev.github.io/aied/pl/) · [EPUB](https://github.com/edtechdev/aied/releases/download/offline-latest/aied.pl.epub) · [PDF](https://github.com/edtechdev/aied/releases/download/offline-latest/aied.pl.pdf)
+- [繁體中文](https://edtechdev.github.io/aied/zh-hant/) · [EPUB](https://github.com/edtechdev/aied/releases/download/offline-latest/aied.zh-hant.epub) · [PDF](https://github.com/edtechdev/aied/releases/download/offline-latest/aied.zh-hant.pdf)
+- [Bahasa Melayu](https://edtechdev.github.io/aied/ms/) · [EPUB](https://github.com/edtechdev/aied/releases/download/offline-latest/aied.ms.epub) · [PDF](https://github.com/edtechdev/aied/releases/download/offline-latest/aied.ms.pdf)
+- [ไทย](https://edtechdev.github.io/aied/th/) · [EPUB](https://github.com/edtechdev/aied/releases/download/offline-latest/aied.th.epub) · [PDF](https://github.com/edtechdev/aied/releases/download/offline-latest/aied.th.pdf)
+- [Tagalog](https://edtechdev.github.io/aied/tl/) · [EPUB](https://github.com/edtechdev/aied/releases/download/offline-latest/aied.tl.epub) · [PDF](https://github.com/edtechdev/aied/releases/download/offline-latest/aied.tl.pdf)
+- [فارسی](https://edtechdev.github.io/aied/fa/) · [EPUB](https://github.com/edtechdev/aied/releases/download/offline-latest/aied.fa.epub) · [PDF](https://github.com/edtechdev/aied/releases/download/offline-latest/aied.fa.pdf)
+- [தமிழ்](https://edtechdev.github.io/aied/ta/)
+- [मराठी](https://edtechdev.github.io/aied/mr/)
+- [አማርኛ](https://edtechdev.github.io/aied/am/)
+- [Hausa](https://edtechdev.github.io/aied/ha/)
+- [Српски](https://edtechdev.github.io/aied/sr/)
 
 The locale set lives in `site.config.json` → `i18n.locales`, each locale's translated prose in `src/i18n/locales.json`, and its content under `content/<code>/`.
 
@@ -110,7 +120,7 @@ The design notes behind the current site behavior are in `docs/`: `search-implem
 
 ### Quick start
 
-Requires **Node.js 22 or newer** and **Python 3.11 or newer** (the gate scripts use the standard library only). Rebuilding the offline editions additionally needs `pandoc`, plus the `weasyprint` and `pikepdf` Python packages.
+Requires **Node.js 22.23.4 or newer** and **Python 3.11 or newer** (the gate scripts use the standard library only). Rebuilding the offline editions additionally needs `pandoc`, plus the `weasyprint` and `pikepdf` Python packages.
 
 ```bash
 git clone https://github.com/edtechdev/aied.git

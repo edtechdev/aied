@@ -62,15 +62,27 @@ Fix the window (the seven days ending on the issue date) and count both sides of
 ## Curate, do not enumerate
 
 - On this site, keep the section order in `docs/newsletters.md`: Main highlights and questions,
-  optional New FAQs, New concepts, and New resources, then For instructors, For developers, For
-  researchers, For administrators, Also added this week, Site notes, and Follow the update. Grouping
-  by audience outranks grouping by ingest date.
+  optional New FAQs, New concepts, New audio and video, and New resources, then For instructors, For
+  developers, For researchers, For administrators, Also added this week, Site notes, and Follow the
+  update. Grouping by audience outranks grouping by ingest date.
+- **New audio and video reports both episodes and their explainer videos.** Find new episodes in
+  `content/en/audio/` by `created` within the window, and explainer videos in `src/data/videos.ts`
+  (or its commits for the same window). A video matches when its `concepts` or `faqs` line up with the
+  episode, or when the episode names it. Give the episode, the matching YouTube watch link(s) and
+  runtime, and name the episode when a video accompanies one episode. Do not invent a video for an
+  episode that has none.
 - Twenty to twenty-five items get two to three sentences each; the rest get one compact linked list
   plus a link to the day-by-day listing page. An issue that lists everything is a table of contents,
   not a newsletter.
 - **Audience sections carry three items each.** For instructors, For developers, For researchers and For
   administrators each take a current study with a takeaway paragraph and a closing related link. Two per
   section reads thin beside the four audience groups; four turns the issue into a second tail.
+- **Main highlights follow the owner's requested count.** The 7-9 default is a floor, not a ceiling.
+  When the owner asks to double or triple highlights for a large week, include one bullet per selected
+  study (for example 20) and keep each one question-linked with a practice action. When the owner
+  supplies curated review pages as suggestions, carry every listed top study into Main highlights
+  rather than moving the surplus into the tail; read each article page's `> **Synthesis:**` for exact
+  figures before writing the bullet.
 - **The tail list is 40 to 50 entries, then a link to the journal page.** Recent issues list about
   forty-five and close with "The [journal page](https://edtechdev.github.io/aied/journal/) lists every
   study added this week." A tail of 120 reads as a dump; completeness belongs on the journal page. Choose
@@ -102,8 +114,10 @@ Fix the window (the seven days ending on the issue date) and count both sides of
 - Masthead, in this order and nothing else: the heading; one sentence saying what the newsletter is
   with a link to the site; one paragraph holding what the week added, the running totals and a closing
   "Search or use AI to chat with the knowledge base" with `Search` on `/search/` and `use AI` on `/ai/`
-  (same paragraph, never its own). The current issue opens with a bullet list in Main highlights and
-  questions; do not reintroduce a blockquote unless the maintainer asks.
+  (same paragraph, never its own). Counts are exact totals: write "4,237 article summaries", not "past
+  4,000 to 4,237"; the threshold flourish repeats the number without adding information. The current
+  issue opens with a bullet list in Main highlights and questions; do not reintroduce a blockquote
+  unless the maintainer asks.
 - Say which weave or edit was a removal when the week retracted something. Honest subtraction reads as
   editorial care and no other section can carry it.
 
@@ -150,10 +164,10 @@ The issue is read as a browsing surface, so every feature has to be reachable wi
 - Then link the concept terms the sentence is actually about, because that is what the article pages
   themselves do: `cognitive offloading` on "leaning on it", `self-report measures` on "survey",
   `assessment validity` on "observability", `teacher AI competency` on "professional development gap".
-- **Link every substantive mention, not just the first.** A concept named again in a later sentence or a
-  later section gets its own link, because readers dip into sections instead of reading straight through.
-  The one brake: never repeat the same target twice inside a single `###` summary block. One link per
-  target per section, plain text after that.
+- **Link the reader's way through each concept, once per target per item.** Put the single link on
+  the **first meaningful mention in the paragraph**, not the last. If a concept returns in another
+  summary block, link it there too; never repeat the same target twice inside one block. Readers skim
+  and meet the term before the takeaway, so a link parked on the closing sentence is often missed.
 - **Link concept terms inside resource blurbs too.** "[Primer](…) lets a teacher describe a role-play or
   [simulation](…) in plain language" is the house pattern; the entry's own page link does not excuse
   the concept link.
@@ -162,8 +176,14 @@ The issue is read as a browsing surface, so every feature has to be reachable wi
   the contexts: `student engagement`, `trust`, `governance`, `AI policy`, `benchmark`, `assessment` and
   `generative AI` were all missed by eye. Skip genuine non-concept uses (a sample count of "16,357
   learners", "psychology teaching", the role list in the masthead).
-- Never nest links: a concept link inside a linked heading produces `[a [b](c)](d)` and the renderer
-  emits broken markup. Link the heading plainly and move the concept link into the body.
+- Never nest links: a concept link inside a linked heading produces `[a [b](c)](d)` and the
+  renderer emits broken markup. Link the heading plainly and move the concept link into the body.
+- For an email-subscription link, send the reader to the feed already filled in:
+  `https://blogtrottr.com/?subscribe=<urlencoded feed URL>`, not the bare Blogtrottr homepage and not
+  the non-working `?url=` form. The prefilled page still asks for the reader's address. The same Follow
+  block names the Bluesky reader options WebNerd, Leaflet and Skyreader and links each for the newsletter
+  publication; copy the URLs from `src/components/Subscribe.astro` or `src/lib/standardSite.ts` so the
+  block stays in step with the site buttons.
 - Teaser questions in the intro each link to the paper they name.
 - Audit every target before delivering (`dist/pages/<slug>/index.html` must exist), and count the link
   styles in the rendered page: headings linked, inline article links, concept links.
@@ -179,11 +199,14 @@ minutes, which breaks the standing preview the user is watching, and the draft i
          --outdir <AGENT>/cache/scratch/newsletter-preview
 
 2. **Publish into the standing preview service; do not start a second server.** On this machine
-   `hermes-newsletter-preview.service` already serves `<AGENT>/newsletter-preview` on port
-   4322 and restarts itself, so killing the process does not free the port and a second `http.server`
-   silently loses the race. Render to a scratch dir, keep the previous issue as `index-<date>.html`, copy
-   the render over `<AGENT>/newsletter-preview/index.html`, then curl the port and grep for a
-   heading or link you just added to prove the copy landed.
+   `hermes-newsletter-preview.service` already serves port 4322 and restarts itself, so killing the
+   process does not free the port and a second `http.server` silently loses the race. The render script
+   writes to its `--outdir`; the running server's `--directory` can differ from the skills preview dir.
+   Check the server path first with `ps aux | grep 4322`; on this machine it serves
+   `<AGENT>/newsletter-preview`, not `<AGENT>/newsletter-preview`.
+   Render to a scratch dir, keep the previous issue as `index-<date>.html`, copy the render over the
+   server's `index.html`, then curl the port and grep for a heading or link you just added to prove the
+   copy landed.
 3. Health-check before reporting: curl the loopback and the LAN/Tailscale address, expect 200 and the byte
    count, and confirm the heading count. Give the user the **IP-form** URL (`http://<tailscale-ip>:4322/`),
    never the MagicDNS hostname, which they do not read as a link.

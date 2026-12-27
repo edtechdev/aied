@@ -110,6 +110,14 @@ precision/recall trade for their own knowledge base.
   ingesting.
 - **Union the two.** Neither dominates: the journal watch catches items mis-filed by topic, the topic
   sweep catches items in journals nobody watches.
+- **One-off topic sweeps.** Use `search.title_and_abstract=` with a boolean query plus
+  `is_oa:true,type:article` and the exact date window. A broad query can return thousands, so its top
+  200 are a relevance-ranked sample: run several focused queries, union by DOI/OpenAlex id, reconstruct
+  abstracts from `abstract_inverted_index`, and screen locally. Exclude method uses ("narrative
+  review", "narrative inquiry") when the topic is a medium or intervention, and treat `is_oa` as a
+  lead, not proof that the full text is retrievable. API mechanics: `references/openalex-api-mechanics.md`;
+  curator-requested batch workflow and publisher extraction routes are in the `paper-batch-ingestion`
+  skill's topic-batch discovery reference.
 - **Curated aggregator site.** Follow its own sorted listing and fetch article-level metadata; use
   OpenAlex for the real publication date and OA status, then dedupe by whole-page DOI and normalized
   title. See the `wiki-backlog-audit` skill's external aggregator scans reference for the backlog-seeding

@@ -29,7 +29,9 @@ counts drift the same way. Audit programmatically — never eyeball a corpus of 
 1. **Classify the sections before counting anything.** The file is a queue with different blockers,
    not one list:
    - `## Awaiting full text` holds screened entrants whose publisher blocked retrieval; they need a
-     supplied PDF, not another search.
+     supplied PDF, not another search. When a publisher outage or bot block prevents retrieval, put
+     the entry here even if that section is absent; create the heading and increment the awaiting
+     total in the header. Do not park blocked titles under `Ranked for a later run`.
    - `## Ranked for a later run — <date>` holds open-access candidates deferred for a later run;
      there is no cap on how many entries may be added to the backlog. "Full texts are retrievable" is the screening claim, not a guarantee: verify each item before
      drafting. If a ranked item's PDF endpoints return 404 and its landing page carries only the
@@ -93,6 +95,35 @@ the expected end state, so do not argue for keeping the mapping: delete the entr
 sub-headings they leave empty, any now-false intro paragraph, and the note that explained why they
 were kept.
 
+## Marking an item rejected
+
+When the maintainer says an awaiting-full-text item is not open access, remove its bullet and its indented
+venue line from `AIED-BACKLOG.md` and reduce the header's `N articles awaiting a full text` count. If a ranked
+bullet is already recorded as rejected in `rejected-sources.yaml`, delete that stale bullet too and reduce the
+ranked count rather than drafting it. Recompute the totals from the actual bullet lines.
+
+Rejection is recorded in both local-only files, not in the tracked backlog: `AIED-REJECTED.md` carries the
+narrative entry, and `rejected-sources.yaml` carries the machine ledger with `disposition: rejected`,
+`rejected_on`, and a reason. Both are gitignored, so they do not appear in `git status`; update
+`last_updated` in the YAML. An item may already be listed in `AIED-REJECTED.md` from an earlier scan: add only
+the missing record, and note that the item was removed from `AIED-BACKLOG.md`. Commit the backlog edit alone;
+there is nothing to stage for the two rejected records.
+
+## Checking accessibility before promising an ingest
+
+When the maintainer asks which ranked items can actually be ingested, probe every candidate before answering:
+query `https://api.openalex.org/works/https://doi.org/<DOI>` for `open_access.oa_status`,
+`best_oa_location.pdf_url` and every `locations[]`, then test the candidate download for `%PDF-` (or use a
+working HTML full-text extract). Do not treat `oa_status: green` as proof: a green record can point at a
+metadata-only repository, a publisher PDF can still return 403, and an OpenAlex `green` handle can have no
+attached file. For the publisher-specific fetches and repository API probe, load the `paper-batch-ingestion` skill and read its publisher-PDF-endpoints reference.
+
+Ingest every in-scope item whose full text you actually retrieved, remove those bullets, and update both
+header counts from the remaining `- [` lines. Keep items whose full text stays unobtainable (403, 503,
+abstract-only, metadata-only repository) in the backlog and report their DOI links. Screen the abstract
+before fetching: backlog membership is not a topic judgment; leave out parent-control or LLM-evaluation
+papers with no learning setting rather than drafting them as education articles.
+
 ## Two parser traps that silently under- or over-count
 
 - **A `###` subsection inherits the class of the `##` above it.** Classifying every heading afresh
@@ -106,6 +137,11 @@ were kept.
 - **Count the class that means what you are counting.** The header's "N truncated source texts"
   covers the truncated section alone; folding the "awaiting a full text" and record-keeping
   subsections into it produces a number that matches nothing.
+- **Recognize the live queue headings by prefix.** `backlog_overlap_check.py` classifies a section
+  only when its heading contains a `PENDING` or `PRESENT` substring. `Ranked for a later run` and
+  `Awaiting full text` must stay in `PENDING`; if a new live queue heading is introduced, extend
+  that list before trusting the parsed counts, or its entries silently disappear from both sides
+  of the report.
 
 ## External aggregator scans
 

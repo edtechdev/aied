@@ -23,7 +23,7 @@ lag. Cross-check with a title/author web search before reporting the sweep compl
 
 When the user supplies N PDFs and also asks you to find related papers:
 
-1. Ingest every supplied PDF; the scan cap does not trim a user-supplied batch.
+1. Ingest every supplied PDF; the scan cap does not trim a user-supplied batch. This includes a directly supplied editorial or no-data proposal: classify an editorial as `commentary` / `position paper` and an early-stage proposal as `framework` with the italic no-data notice, then report what it is. Do not drop it because a discovery list would apply a research-only bar; that bar governs candidates you found, not files the user handed you.
 2. Add a bounded discovery set (roughly 3–5 papers). Keep the total run near the six-page
    discovery cap rather than letting a same-topic search turn into a second corpus.
 3. Prefer candidates that add evidence to the supplied papers' question; skip same-author

@@ -33,8 +33,31 @@ Check prior coverage before writing, not after. Grep the page's current text for
 1. **Identify the article's target concepts** from its `## Connected Concepts` list and its narrative body (which concepts does it actually speak to / extend?).
 2. **For each target concept, check whether the article's findings are already woven into the concept page's NARRATIVE** — not just present as a Connected Articles/back-link entry. Grep the concept page body (frontmatter through `## Connected Concepts`) for the article's slug or title.
 3. **If the findings are NOT in the narrative**, add them: a sentence or two synthesizing the finding into the concept's existing story — usually as a new themed bullet or an extension of an existing paragraph (e.g. a "Key research themes" bullet, or a new paragraph under the relevant subsection). Integrate the *contribution* (what the finding adds to the concept), not just a mention.
-4. **Bump the concept's `updated:` timestamp** to a full ISO `-04:00` value in the same edit (concept-page edits that leave `updated:` stale hide the page from "Recently Updated" / RSS).
+4. **Bump the concept's `updated:` timestamp** to the current local ISO value with offset in the same edit (take it from `date +%Y-%m-%dT%H:%M:%S%z`; the offset is `-05:00` in winter, not always `-04:00`). Concept-page edits that leave `updated:` stale hide the page from "Recently Updated" / RSS.
 4b. **Propagate the `connected_articles` facet to every locale twin.** Add the article slug to the English list, then run `python3 tooling/scripts/facet_copy.py <concept-slug> "$(grep '^connected_articles:' content/en/concepts/<concept-slug>.md)" --replace` and confirm `python3 tooling/scripts/check-translation-parity.py --page <concept-slug>` prints 0 failing. The twin prose now shows as stale warnings — that is queued translation work; never edit twin bodies in a weave pass.
+
+   **Edit frontmatter line by line and verify the closing delimiter.** A script that updates
+   `connected_articles` with a regex ending `\]\s*$` can swallow the newline before the closing
+   `---` when that field is last in frontmatter, leaving `... slug]---` and a page whose
+   `split_frontmatter` fails with "frontmatter block missing". The same merge happens if an
+   `ai_assist` entry is inserted after a trailing blank line instead of before the first
+   non-indented line. After any scripted frontmatter edit, assert the file has its two `^---$`
+   lines, parse the block as YAML, and fix the English page before rerunning `facet_copy.py`:
+   twins copied while the English line was malformed inherit `]---` and parity reports
+   `facet connected_articles differs from English`.
+
+   **Insert an `ai_assist` entry inside the existing `ai_assist:` block**, immediately before the
+   first top-level key that follows it. Appending an entry at the end of frontmatter can place it
+   after a later field such as `source_depth:` or `reviewed_by:` and break YAML even when the
+   closing delimiter survives. Validate every touched page with `yaml.safe_load` on the frontmatter
+   block: `check-ai-disclosure.py` can print a YAML parse error and still finish with `OK`, so its
+   final line is not proof that the block parses.
+
+   **If parity still fails after `facet_copy.py`, inspect every reported differing facet** — not
+   only `connected_articles`. English facet drift in `pedagogy:`, `assessment:` or
+   `connected_concepts:` leaves all twins failing; sync the connected lists with
+   `sync_concept_facet_lines.py`, copy each remaining differing facet with `facet_copy.py <slug>
+   "$(grep '^<facet>:' content/en/concepts/<slug>.md)" --replace`, then recheck the page.
 5. **Re-run the check for ALL articles added that day**, not just the most recent one. The user explicitly wants the whole day's batch rechecked (articles ingested earlier the same day may have been back-linked but never narrative-integrated). To audit weaves made today, list today's added article pages with `git diff --name-only <day-start-commit>..HEAD -- content/en/articles`, take each article's `integrated` list from `concept-screen.yaml`, and compare the current concept paragraph against `git show <day-start-commit>:content/en/concepts/<slug>.md`; this covers earlier ingest commits as well as the last batch.
 6. **Run the HARD GATE** on every touched page before build: `skills/research/wiki-inline-links/scripts/inline_link_scan.py <WIKI> <slugs>` and `skills/research/wiki-inline-links/scripts/check_list_formatting.py <WIKI> <slugs>` (both live in the wiki-inline-links skill, NOT in `tooling/scripts/`, and both are page-scoped: pass slugs, never `--all`). Note that the inline-link scan only PROPOSES links for text it finds unlinked; its proposals on a page you touched may predate your edit, so apply only what your own insertion warrants, or leave it to the gate suite. Original: `inline_link_scan.py <WIKI> <slugs> --apply` and `check_list_formatting.py <WIKI> <slugs>` (verify concept slugs exist first; do NOT regenerate the llms dumps, they are explicit-request-only), then `npm run build`, commit+push, and verify deploy with `gh run list` + curl HTTP 200.
 
@@ -96,10 +119,12 @@ theme. After writing, compare every slug in frontmatter `connected_articles` wit
 and restore any article you still claim in the facet; otherwise `check-concept-integration.py` reports
 a bare listing. Run it with the new article slug as well as the other articles in the batch.
 - **The whole rewrite counts as "added" to `check-concept-prose.py`.** A sentence in the body that is
-repeated in `## Common Misconceptions` (or another section) fails the duplicate-sentence check at ≥80%
-shared content words even though both lines were written in this pass. Rewrite the later bullet in
-different words; do not delete the misconception. Keep every new sentence ≤55 words. The long-paragraph
-and narrative-growth warnings a full rewrite produces are non-blocking; duplicate sentences are not.
+repeated in `## Common Misconceptions`, the technique catalog, or another section fails the
+  duplicate-sentence check at ≥80% shared content words even though both lines were written in this
+  pass. Rewrite the later bullet in different words; do not delete the misconception. Catalog entries
+  should describe the technique generically and leave the study finding in the narrative section.
+  Keep every new sentence ≤55 words. The long-paragraph and narrative-growth warnings a full
+  rewrite produces are non-blocking; duplicate sentences are not.
 - **Re-register the page after the rewrite.** Bump `updated`, append an `ai_assist` revision entry inside
 the list, sync `connected_articles` with `facet_copy.py`, confirm `0 failing` parity, and run
 `check-concept-updated-bump.py --changed` plus `check-us-english.py <page>` on the rewritten page.
@@ -241,6 +266,8 @@ keyword on the concept page). Build the candidate set with the gate's own helper
 candidates are the page's facet values plus its inline-link targets, and `--changed` fails any
 candidate left undecided. Back up `concept-screen.yaml` before rewriting it with
 `yaml.safe_dump(entries, sort_keys=False, allow_unicode=True)`.
+
+**Build a modified entry from the page's candidate set, not by string-patching its old block.** The candidate set is the typed facets — including `methods` — plus slugified `discipline`/`level` and inline wikilinks. When moving a slug from `no_change` to `integrated`, remove it from `no_change` only; a blanket filter over the whole block also deletes the `- <slug>` line just added under `integrated`. Escape single quotes once when composing `reason`: the gate's page-evidence regex expects `('keyword' N)`, not `(''keyword'' N)`, so a second escaping pass silently fails `has_page_evidence`; rebuild the entry if quotes are doubled.
 
 An entry with an empty `integrated:` is normal and expected — most articles add nothing
 distinguishing, and the record exists so that a *skipped screen* can be told apart from a

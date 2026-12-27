@@ -63,6 +63,11 @@ in this wording, and the repair pass shrinks to genuine translation misses:
 - If English moved a section, move it in the twin with the text untouched.
 - When the twin already carries newer prose than its `source_updated` implies, apply only the missing
   hunks — do not re-translate text that is already correct.
+- After the body is correct, set BOTH `updated` to the wave timestamp and `source_updated` to the
+  bundle line's English timestamp. A twin can reach `0 failing, 0 warning(s)` on parity while still
+  being reported stale because a child translated the body but left `source_updated` at the old
+  date; after every wave run `check-translation-staleness.py --list | grep 'content/<locale>/'` and
+  patch any missed stamps before committing.
 
 ## Close-out order
 

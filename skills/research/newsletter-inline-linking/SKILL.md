@@ -23,7 +23,7 @@ a separate reference list.
    `$HERMES_SCRATCH/<issue-date>.pre-links.md`.
 2. Inventory the existing concept and FAQ links before rewriting anything. A later count is not enough;
    a rewrite can drop one target and add another without changing the total.
-3. Add a link at each meaningful mention, at most once per target inside a single summary block. The same concept may be linked again in a different summary; repeat the link when the reader meets the construct in a new item. Do not link headings, and do not link text that is already inside a link.
+3. Put the single link for a target on its **first meaningful mention in the paragraph**, not on a later restatement. Repeat the link only when the reader meets the construct in a different summary block; never twice inside one block. Do not link headings, and do not link text that is already inside a link. A link left only on the last mention reads as an afterthought, and the reader has already passed the term.
 4. **Never collect concept links in parentheses at the end of a paragraph.** A trailing
    `([curriculum design](...), [student engagement](...))` is a reference list wearing prose, and the user
    rejects it on sight. Put the link on the term where the sentence uses it: "a tutor built into the

@@ -59,6 +59,8 @@ For `--changed`, `git add` the new page first: the gate derives its file set fro
 untracked page. A suspiciously clean `0 with numbers to review` on a fresh page is a skip signal,
 not a pass.
 
+If this check reports numbers "not found", inspect `raw/papers/<slug>.md` for `[... middle omitted — see footer ...]` before changing prose. `web_extract` truncates long articles' middle at its default window; re-fetch with a high `char_limit`, replace the raw file, and rerun. The numbers are absent from the truncated raw, not unsupported.
+
 ## 3. Screen-record integrations need per-slug "was missing" evidence
 
 `check-concept-screen.py` parses the `reason` string, not the `integrated:` list alone. Every slug

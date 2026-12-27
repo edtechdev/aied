@@ -28,6 +28,9 @@ when the locale list makes the section long.
   what is coming up.”
 - Keep commentary out: no judgments about review capacity, which change is largest, or translations being
   behind.
+- **Link the build-on guide, not only the platform.** When a site note says a protocol or platform is in
+  development and others can build on it, link the practical developer guide the user names beside the
+  platform name; the reader who wants to build needs the how, not the standard's home page.
 
 ## Locale list
 

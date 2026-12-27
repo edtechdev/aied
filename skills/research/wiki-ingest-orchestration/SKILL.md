@@ -10,7 +10,8 @@ For batches where several sources arrive at once (PDFs by chat, a cron drop, a f
 written by fan-out subagents. The judgment calls live in the user-owned `paper-batch-ingestion` and
 `concept-weave-screening` skills — read both first. This skill carries the orchestration mechanics that decide
 whether the batch lands clean on the first pass: what to verify yourself, the literal formats the gates demand,
-and the traps in dispatch and build.
+and the traps in dispatch and build. For a curator-requested OpenAlex topic search, start with the
+`paper-batch-ingestion` skill's topic-batch discovery reference; then use the orchestration steps below.
 
 ## Procedure
 
@@ -28,6 +29,10 @@ Chat attachments sit two levels down — `<DOCUMENT_CACHE>/native-inputs/<upload
    stated. A batch that silently loses inputs is worse than a slow one.
 2. **Identify one file at a time** from page 1, not from the filename, and capture the journal's own `TYPE:`
    line — it decides empirical vs conceptual before you read any results.
+   **The PDF byline beats the publisher's author metadata.** OJS/Crossref `citation_author` strings can
+   carry a variant or wrong name (a middle name or former surname) while the PDF byline and copyright
+   line give the published name. Check the raw's first-page byline against the manifest/spec author list
+   and citation initials before install; update the source of truth, not only the page prose.
 3. **Dedupe by DOI, arXiv ID, and normalized title across `content/` and `raw/`.** A duplicate whose `pdf-sources/` copy is missing is a real
    finding: copy the supplied PDF to `pdf-sources/<slug>.pdf` and extract the same PDF text to
    `pdf-sources/<slug>.pdf.txt` (leave the existing raw file and article page untouched unless the supplied PDF
@@ -95,6 +100,13 @@ for k in education students learner classroom teacher curriculum learning teachi
 
 ## What to verify yourself, and what the child's report is worth
 
+- **Validate every meta JSON against the enums before installing the wave.** Drafters routinely invent
+  familiar labels outside the enums (`computing education`, `institutional leaders`) and put a concept
+  slug in the wrong facet field. Run a scratch script that loads the installer's `VALID_*` sets and
+  parses the sections of `src/data/facetVocab.ts`; print each invalid `kind`/`rm`/`methods`/`disc`/
+  `level`/`audience` and each facet value filed under the wrong field, fix the meta files, and rerun it
+  before `install.py`. Waiting for `validate-facets.py` after install means the whole wave is already on
+  disk when the errors surface, and the installer silently skips pages whose meta is invalid.
 - **The concept screen is not an FAQ screen.** `enumerate_concept_candidates.py` and
   `check-concept-screen.py` cover concept pairs only. After a wave installs, run
   `python3 <AGENT>/research/paper-batch-ingestion/scripts/rank_faq_candidates.py --repo <WIKI> --since YYYY-MM-DD` (or `--slugs-file`), read the top candidates for every FAQ, and revise existing FAQs only when the finding changes or materially strengthens a recommendation; full rules live in the `paper-batch-ingestion` skill's FAQ-screen reference. A batch with no FAQ edits is valid; an unread candidate list is not a completed FAQ screen.
@@ -133,6 +145,7 @@ for k in education students learner classroom teacher curriculum learning teachi
 - **Do not rewrite historical `ai_assist` model ids while normalizing a weave trailer.** Change only the newly added entry; `check-ai-disclosure.py` enforces each model's first-use date, so replacing an older model id in a historical dated entry with the active model makes the page fail for every date before that model's registration.
 - **A parity failure exposed by a weave can be unrelated twin drift.** If a facet such as `connected_concepts` fails across all twins while the weave only changed `connected_articles`, sync that field with `sync_facet_fields_one.py <concept> <field>` (or copy the exact English line) instead of hand-editing twins or reverting the weave.
 - **A weave's closing limitation must not restate its earlier counts.** `check-concept-prose.py` flags 80% overlap even within one paragraph, so `Five document types and three frameworks bound the benchmark` fails beside the same counts earlier in the weave. Rewrite the limitation around the missing evidence or consequence instead of repeating the sample, design or test statistics.
+- **A study-specific catalog entry repeats an evidence paragraph.** When a concept page has a technique catalog, keep catalog entries generic and put the study's sample, effect and finding in the evidence prose. `check-concept-prose.py` compares every sentence on the page, so a catalog sentence that restates an evidence sentence fails as an 80%+ duplicate even when both are accurate.
 - **Check every weave actually landed** by diffing the concept pages, and check the pages the batch did not touch are untouched.
 - **If the user challenges the volume of weaves, audit every pair from the day's commits, not only the
   latest batch.** Run the read-only keep/remove audit and the cleanup procedure in `paper-batch-ingestion`

@@ -32,6 +32,11 @@ than guessing.
   an AI agent" only when the site copy calls for it.
 - **Do not edit `dist/`.** Edit `src/`, rebuild, and verify the generated page.
 - **Push approval is per occurrence.** A green build is not permission to deploy.
+- **Subscribe controls need a visible lead-in on newsletter and audio pages.** Render a short caption
+  directly above the buttons (`Follow the newsletter:`, `Follow the podcast:`) through the shared
+  `Subscribe` component; compact feed blocks and the journal day page stay captionless. Verify the
+  caption precedes the button group in built HTML; details in
+  `references/subscribe-buttons-and-feed-readers.md`.
 - **Home page copy lives per locale in `src/i18n/pages/home.<code>.ts`, never in a component.**
   A component that writes English literals renders English on all forty-two non-English home
   pages while parity gates, link checks and the build stay green — nothing fails, the page is
@@ -74,8 +79,12 @@ than guessing.
 
    The PATH prefix is required: the default `node` is a patch release below the engine floor
    Astro enforces (see `.nvmrc`), and the build exits before compiling; node22 sits at
-   `~/.local/node22/bin`. The script compiles the English site while it holds non-English
-   locale trees out of `content/` and restores them in an EXIT trap. Success is the script's
+   `~/.local/node22/bin`. Repoint the `node`, `npm` and `npx` symlinks in `~/.local/bin` to
+   `~/.local/node22/bin` if `npm run preview` or `npm run dev` exits on the same engine check;
+   the PATH prefix only fixes commands you launch, not a preview server started from the ordinary shell. The script compiles the English site while it holds non-English
+   locale trees out of `content/` and restores them in an EXIT trap. While it runs, `git status` and
+   `git diff` report those locale directories as deleted; wait for `content/ restored` and `EXIT=0`
+   before inspecting, staging or committing anything. Success is the script's
    own last lines — `Lean build: <N> page(s), <F> file(s), …`, `content/ restored: <L> locale director(ies)`,
    `EXIT=0` — read the log, not the process status: a backgrounded `; echo EXIT=$?` always
    reports 0. A `systemd-run --user --scope` call in the foreground gets SIGTERM'd when the
@@ -136,7 +145,7 @@ The Resources and FAQ indexes share the searchable/filterable pill toolbar descr
 | Concepts and slug lifecycle | `references/concept-page-registration.md`, `references/concept-slug-rename-2026-08-31.md`, `references/canonical-wikilink-routing-2026-08-23.md`, `references/umbrella-pages-sync.md` |
 | Metadata, SEO, JSON-LD, dates | `references/site-metadata-config.md`, `references/site-config-json-2026-08-31.md`, `references/jsonld-schema-org.md`, `references/site-name-and-seo.md`, `references/og-image-and-favicon.md`, `references/page-date-display.md`, `references/metadata-audit.md` |
 | Search | `references/search-page-pagefind.md` |
-| Page types and citation display | `references/faq-page-type.md`, `references/faq-list-styling.md`, `references/searchable-index-controls.md`, `references/source-buttons.md`, `references/article-citation-audit.md` |
+| Page types and citation display | `references/faq-page-type.md`, `references/faq-list-styling.md`, `references/searchable-index-controls.md`, `references/source-buttons.md`, `references/article-citation-audit.md`, `references/subscribe-buttons-and-feed-readers.md` |
 | PWA / starred pages | `references/pwa-install-and-starred-pane.md` |
 | Theme and visual polish | `references/theme-contrast-and-typography.md`, `references/frontend-refinements.md` |
 | Tooling mirror and maintainer process | `references/tooling-folder-sync.md`, `references/maintainer-iteration-process.md` |
@@ -164,7 +173,11 @@ The Resources and FAQ indexes share the searchable/filterable pill toolbar descr
   trigger also contains a hand-written caret the user sees two triangles, and its padding and
   line-height rarely match native inputs. For a single-choice facet use a native `<select>`;
   for a required multi-select popup, suppress `summary::after` and the native marker explicitly
-  and match the trigger's box to the neighboring controls. Verify at mobile width.
+  and match the trigger's box to the neighboring controls. Verify at mobile width. Pico also gives
+  `details` and `summary` bottom margins/padding; on pill-button menus reset `details { margin:0;
+  padding:0; border:0 }` and `summary { margin:0 }`, use a flex row with `align-items:flex-start` so
+  opening one menu does not shift its siblings, and right-align the last menu's absolute panel. The
+  full recipe is in `references/subscribe-buttons-and-feed-readers.md`.
 - **A link into a translated page must take its fragment from that locale's own page, not a
   constant.** Heading ids slug from the translated heading, so `#if-you-are-a-student` exists only
   on the English page. The home page's "start here" panel was removed for this reason: it carried

@@ -62,6 +62,25 @@ Frontiers in Education, `S146239864` Assessing Writing, `S4210183364` Computers 
 Artificial Intelligence. Look them up once with `/sources?search=<name>&select=id,display_name` and
 store the IDs, not the names.
 
+## Topic discovery with boolean title/abstract searches
+
+For a one-off "find anything relevant" sweep across a topic, use the scoped search parameter with a
+boolean query and keep the other constraints in `filter`:
+
+```
+?search.title_and_abstract=(narrative OR storytelling) AND ("generative AI" OR "artificial intelligence") AND (education OR learning OR students)
+&filter=from_publication_date:2025-12-26,to_publication_date:2026-12-26,is_oa:true,type:article
+&per-page=200&sort=relevance_score:desc
+```
+
+- Do not repeat `title_and_abstract.search` filters to express AND; repeated filter keys can return
+  HTTP 400. Use one `search.title_and_abstract=` expression with `AND`, `OR`, and quoted phrases.
+- Relevance-ranked broad queries surface method uses of the topic ("narrative review", "narrative
+  inquiry", "narrative feedback") beside the subject. Screen titles locally; for a subject like
+  narrative as a medium, drop method uses and inspect the remaining titles before fetching.
+- A 200-result page is a ranking, not the whole topic. Add narrower journal or venue queries when the
+  broad sweep is noisy, and dedupe by DOI before abstract screening.
+
 ## Pacing and backoff
 
 429s appear within a few dozen requests when paging. Pace about 1 second between requests and retry

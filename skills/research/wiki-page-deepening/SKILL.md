@@ -143,6 +143,8 @@ Convert the body prose to US forms (`generalization`, `utilization`) and leave t
 `## Citation` untouched. Run `check-us-english.py` on every touched Markdown file after the rewrite,
 before the full gate suite, so imported spellings do not surface late as a batch failure.
 
+**Run `check-concept-prose.py <slug>` after adding a section to an existing concept page.** The gate compares every added sentence with the existing page and with the other added sentences, not only within the new section. A short summary, pros/cons block or technique catalog that restates a statistic already in the evidence paragraph fails as an 80% duplicate even when the wording differs. Reword the later summary or drop the repeated claim; keep each bold-led paragraph under 150 words and each sentence under 55 words.
+
 ## Step 5 — Ship and verify
 
 1. **Do NOT regenerate the llms dumps as part of a content edit.** `AGENTS.md` makes

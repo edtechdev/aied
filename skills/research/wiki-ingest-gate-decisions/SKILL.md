@@ -26,7 +26,10 @@ inferable from its name. Current examples: `ai-literacy` and `cognitive-offloadi
 and `metacognition` are `pedagogy`; `inclusive-learning` and `trust` are `ethics`; `governance` is `institutions`.
 `educational-policy-ai` is not a `foundations` value; `validate-facets.py` names the owning section.
 `ai-use-disclosure` belongs in `ethics`, not `assessment`; `feedback` is also `assessment`, not
-`pedagogy`, and `agentic-ai` is `foundations`, not `technology`. `teacher-education` is not a
+`pedagogy`, and `agentic-ai` is `foundations`, not `technology`. `ai-misuse-learning-harm` belongs in
+`ethics`, not `foundations`; `institutional leaders` is not an `audience` value (use `institutions`),
+and `civil engineering education` is not a `discipline` value (use `engineering education`).
+`teacher-education` is not a
 `discipline` enum value, and discipline values are spaced strings: use `language learning` (not
 `language-learning`) and `math education` (not `math-education`); use `professions education` for
 pre-service or in-service professional training. A validator error naming

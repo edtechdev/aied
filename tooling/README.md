@@ -17,7 +17,7 @@ to point the pipeline somewhere else. Everything below describes the workflow.
 - Publishes **offline EPUB and PDF versions** (`aied.epub`, `aied.pdf`) with a clickable, numbered table of contents and a Notice page
 - Deploys to GitHub Pages with a single `git push` (GitHub Actions)
 
-**[Live example: AI in Education Knowledge Base](https://edtechdev.github.io/aied)** — 3,606 article summaries, 269 concept pages, 58 FAQs, and 75 resources in 43 locales on AI in education, auto-updated weekdays at 9 AM and Sundays via RSS.
+**[Live example: AI in Education Knowledge Base](https://edtechdev.github.io/aied)** — 4,346 article summaries, 274 concept pages, 63 FAQs, and 76 resources in 43 locales on AI in education, auto-updated weekdays at 9 AM and Sundays via RSS.
 
 ## Quick Start
 
@@ -426,7 +426,7 @@ script-only cron watchdog (no LLM, silent while the preview is fresh).
 ## Dependencies
 
 - **AI agent** (for cron jobs and ingestion) — any agent works; map its tools in `wiki.config.yaml` → `agent.capabilities`
-- **Node.js 22+** (Astro 7, Pagefind)
+- **Node.js 22.23.4+** (Astro 7, Pagefind)
 - **Python 3.9+** with **PyYAML** (`pip install pyyaml`) — the config, the concept
   registry and the linters all parse YAML. Everything else is stdlib.
 - **pandoc** — for the EPUB/PDF generation (`tooling/build-epub.py`)

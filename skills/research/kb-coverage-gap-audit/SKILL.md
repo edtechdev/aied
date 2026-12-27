@@ -98,6 +98,9 @@ feel obscure and have fifty. Two counts decide everything.
   phrase is absent but adjacent terms are common (for example surveillance and proctoring for a
   carceral-pedagogy claim), answer that the label is not in the corpus and name the existing home to
   enrich rather than creating a page from external theory.
+- **Split format families before counting.** `audio` includes voice, TTS, listening and podcast mentions; a podcast cluster can be tiny while `audio` has hundreds of passing hits. Report podcast, audio/TTS and speech/voice separately and base a page decision on the narrowest dedicated cluster.
+- **Concept-page `connected_podcasts:` lists are site episodes, not research evidence.** A raw grep for `podcast` across `content/en/concepts/` hits dozens of pages because their frontmatter lists produced audio episodes for the site. Strip YAML frontmatter (or exclude `connected_podcasts`) before counting concept-page coverage; count podcast articles from `content/en/articles/` titles, synthesis, and body prose.
+- **A term that names both a method and its object can conceal two clusters.** `discourse analysis` covers studies of public/policy talk about AI and studies coding classroom talk; count each subcluster separately and name the scope a proposed page would cover before deciding.
 - **Recorded already-covered traps** — candidates that read like gaps and are not: `gamification` →
   `game-based-learning`; teacher professional development → `teacher-education`; graduate/doctoral →
   `education-levels` plus `higher-ed`; learning management systems → `edtech-platform`; digital literacy and

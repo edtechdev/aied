@@ -33,7 +33,8 @@ not a new facet.
    `ethics`, `assessment-validity`, `ai-detection` and `academic-integrity` live in `assessment`,
    and `item-response-theory` lives in `assessment`; putting any of them under `foundations` fails
    even though the slug exists. `governance` lives in `institutions`, while `cognitive-offloading`
-   and `ai-literacy` live in `foundations`. `validate-facets.py` names the
+   and `ai-literacy` live in `foundations`, and `student-ai-interaction` lives in `pedagogy` rather
+   than `technology`. `validate-facets.py` names the
    section that does own the slug — read that line and move the value, never delete it, and never
    duplicate it across two fields (the gate also fails a slug that appears twice).
 
@@ -70,3 +71,13 @@ information and are not house style on new pages; drop the line instead of leavi
   `teacher-education` as a level is not — that slug belongs in a concept field, not in `level`.
 - **The frontmatter is machine identifiers, not prose.** Fixing a facet to match a page's subject is
   right; rewording a `connected_faqs` target or a `sources` path to match prose is not.
+
+- **Do not quote facet or enum list items.** `level: ["higher ed"]` is valid YAML, but
+  `validate-facets.py` compares the raw scalar and reports `level value '"higher ed"' is not in the
+  level enum`. Emit those lists unquoted (`level: [higher ed]`, `page_kind: [evaluation]`,
+  `discipline: [math education]`), reserving double quotes for `authors:` and `sources:`. Fix the
+  generator that emits the quotes, not only the installed page.
+
+- **Repair the source metadata as well as the page.** When an installer builds frontmatter from a
+  metadata JSON or spec, correct that file too; otherwise the next install or rerun restores the
+  invalid facet. Change both, then re-run `validate-facets.py` corpus-wide.

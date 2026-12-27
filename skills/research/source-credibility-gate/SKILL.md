@@ -22,6 +22,18 @@ curl -s 'https://api.openalex.org/works?search=<title>&per-page=5'
 
 - A 404, a `DOI Prefix ... Not Found` page, or a DOI that appears identically on every article in
   the issue is a placeholder. Never put it in `source_url`, the raw header, or the citation.
+- **Crossref is not the only registry.** arXiv, Zenodo, GI proceedings and EdWorkingPapers DOIs
+  (`10.48550/…`, `10.5281/…`, `10.18420/…`, `10.26300/…`) live at DataCite: query
+  `https://api.datacite.org/dois/<doi>` (publisher, creators, year, container) and, for a Zenodo
+  deposit, `https://zenodo.org/api/records/<id>` (its `journal` field carries volume, issue and pages)
+  before treating the record as missing. DataCite's resource type can read `Dataset` for a journal
+  article deposit, so judge the container and the record, not the type label alone.
+- **When the venue is thin but the byline looks real, check the author against ORCID.**
+  `curl -H 'Accept: application/json' https://pub.orcid.org/v3.0/<id>/record` returns names and
+  employment affiliations. A real ORCID whose affiliations include the article's claimed institution
+  supports the record; an ORCID whose employers contradict the claimed affiliation, or a byline that
+  cannot be found at all, is evidence against. Pair this with the venue checks below — it does not by
+  itself make a venue credible.
 - Crossref or OpenAlex absence is not proof by itself, but it removes the independent record that
   would let a reader verify the paper. Combine it with the venue checks below before deciding.
 - A valid preprint DOI (Research Square, SSRN, Zenodo, arXiv) is citable as a preprint. Ingest it,

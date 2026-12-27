@@ -38,6 +38,8 @@ fix is a one-line copy in 24 files.
    python3 tooling/scripts/facet_copy.py <host> "$LINE" --dry-run --replace   # then without --dry-run
    ```
 
+   Use the same call for a non-`connected_*` facet such as `discipline:` when an overview page gains a discipline value; the parity gate compares those lines byte for byte too. Pass the exact English line (`grep -m1 '^discipline:' ...`) and `--replace`.
+
    **The key existing is not the same as the value matching.** Without `--replace` the tool skips every
    twin that already has the key, which is the common shape once a concept has been ingested into before:
    the list is present but one slug short, the parity gate still fails on equality, and the run reports

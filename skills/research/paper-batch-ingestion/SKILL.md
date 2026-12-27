@@ -9,7 +9,7 @@ category: research
 The wiki's full ingestion procedure lives in the user-owned wiki skills (`research-wiki`,
 `wiki-concept-narrative`, `research/wiki-faq-pages`, `wiki-batch-ingestion-qa`) and cannot be edited by
 a curator-managed agent. This skill carries only the rules that decide whether a batch comes out right,
-written where they can be kept current.
+written where they can be kept current. See references/ingest-gate-quirks.md; references/journal-archive-search.md
 
 ## Adjacent research
 
@@ -82,7 +82,7 @@ and never invents an internal article slug. Tier 3 stays in the private backlog.
   `neurips.cc/virtual/2026/` (poster pages carry the full author list, track, and abstract), search
   the wiki for an arXiv version already ingested under another slug, and check the GitHub project page
   for a camera-ready PDF when arXiv has none. If `curl` is blocked, `api2.openreview.net/notes/search?term=<title>`
-  still returns the forum id for the browser download.
+  still returns the forum id for the browser download. For OJS proceedings — issue TOC to landing-page `citation_pdf_url`, section/page triage — see `references/venue-archive-ojs.md`.
 
 ## Reading-list and digest PDFs
 
@@ -91,7 +91,9 @@ A list PDF is a candidate index, not a source: do not archive or draft it; recon
 - **Parse with `scripts/parse_reading_list.py <file.pdf>`**: filled-circle bullets, wrapped URLs, and `Direct link:`/`DOI:` fields become JSON. Use `pdftohtml -xml` annotations only for abbreviated links; prefer direct PDFs.
 - **Triage and dedupe before fetching**: duplicate, ingestible, not-ingestible (book chapter in an edited volume, editorial, no-data, out of scope), or relevant-but-inaccessible (reply with the link). Dedupe by DOI and normalized title first. Never silently drop entries.
 - **A printed PDF link can still be HTML or a bot challenge.** Verify `content-type` and `%PDF-`; use the browser route for HTML and archive real PDFs when served; see `references/publisher-pdf-endpoints.md`.
-- **Mixed DOI/no-DOI lists need a verified URL fallback and a clean report.** Carry `doi` and `url` separately; omit an unregistered DOI and use the working URL in `source_url:` and the Citation when no DOI resolves. Report duplicates, new pages, excluded non-articles, and inaccessible links separately, and when the user asks for inaccessible links send only those. See `references/reading-list-triage.md`.
+- **Mixed DOI/no-DOI lists need a verified URL fallback and a clean report.** Carry `doi` and `url`
+  separately; omit an unregistered DOI and use the working URL in `source_url:` and the Citation when no DOI resolves. Report duplicates, new pages, excluded non-articles, and inaccessible links separately, and when the user asks for inaccessible links send only those. See `references/reading-list-triage.md` (also: simulated-data screening, unquoted facet lists, large-list delegation).
+- **A journal issue page is not a flat list of research articles.** Read each item's abstract and section label before fetching: `Articles & Essays` can contain a course-design essay with only a planned study, and `Dialogues` are dialogic essays. Ingest the empirical studies and empirically grounded reflective studies; report essays and dialogues separately as accessible but excluded non-research pieces rather than calling them inaccessible.
 
 ## Order of operations
 
@@ -118,28 +120,21 @@ authors, journal and DOI. Do not start work from the filename.
    `raw/papers/<slug>.md`: `verify-number-grounding.py` compares against the raw copy, so a clean extraction
    left only in scratch means the gate ran against mangled text.
 
-   **The page `title:` is that verbatim title, never a headline you write.** The failure mode is subtle
-   because a descriptive title reads better: one batch produced "Forensic AI Is Ahead of Forensic Teaching:
-   A Systematic Review That Says So" for a paper actually titled "Artificial intelligence applications in
-   forensic science and their implications for education and training", and 19 of 20 pages in that batch
-   carried invented headlines while their own `## Citation` block held the real title. Treat the citation
-   link text as the authority and copy it byte-for-byte into `title:` — then the H1, the citation, the RSS
-   entry and the llms files all agree. A machine check is cheap: for every article, compare `title:` against
-   the text of the first `[..](https://…)` in `## Citation`; anything beyond case differences is a rewrite.
-   Also make the first H1 of `raw/papers/<slug>.md` the verbatim article title, not `# Full text (arXiv:...)`:
-   `audit_recent_articles.py` reads that H1 as the raw title and otherwise reports `title differs from raw
-   record` on a correctly titled page.
-
-   **All-caps or styled titles: take the sentence-case title from Crossref.** Some journals print the title
-   in uppercase display type, or the PDF's Title field holds only a running title. Query the DOI
-   (`curl -s https://api.crossref.org/works/<doi>`) and use its `title` string — sentence case, colons
-   included — for BOTH `title:` and the Citation link text; the same response settles author initials,
-   volume, page range (`page` / `article-number`), and whether the piece is online-first, which is cited as
-   `Advance online publication.` after the venue instead of a volume. A 403 from `doi.org` on that curl is a
-   publisher bot block, not a dead DOI — Crossref still answers. Crossref also rate-limits bursts with HTTP
-   429; pace DOI lookups or retry with backoff, and when the PDF's own citation block already prints authors,
-   journal, volume, article number and date (Frontiers papers do), use that record instead of blocking the batch
-   on Crossref.
+   **The page `title:` is the source's printed title, not a headline you write.** Copy the citation
+   link text byte-for-byte into `title:` and make the raw H1 the same title (not `# Full text (...)`);
+   `audit_recent_articles.py` otherwise reports a false `title differs from raw record`.
+   **Non-English source titles:** translate into English for `title:` (prefer the article's own printed
+   English title), keep the original title in `## Citation`, and put `*Original title: <original>*` as
+   the first body line before `> **Synthesis:**`; use the English title as the raw H1 too. An installer
+   that requires the draft to start with `> **Synthesis:**` rejects that line; install the
+   synthesis-first body, then prepend the original-title line and add the revision entry, or teach the
+   installer to accept it. A later translation request covers existing pages: scan every `title:` line,
+   translate the non-English ones, prepend the original-title line, and append a revision `ai_assist`
+   entry.
+   **All-caps or styled titles: take the sentence-case title from Crossref.** Use its `title` for both
+   `title:` and the Citation link text; the record also settles authors, volume, issue, pages, and
+   online-first status (`Advance online publication.`). A `doi.org` 403 is a bot block; pace Crossref
+   429s or use the PDF citation block when it prints the full record.
 
    **Include issue in the citation tail when Crossref supplies one.** A copied archive script that joins
    only volume and page silently drops `issue`, which mis-cites MDPI and Online Learning articles
@@ -194,6 +189,8 @@ authors, journal and DOI. Do not start work from the filename.
    page lives — do not abort the batch or draft a second page. A batch of publisher PDFs re-sent to you is
    the common case: the titles match exactly under slugs that look nothing like the filenames, so a
    filename-level glance says "new" for a corpus that already holds all of it.
+
+   **A `raw/papers/` hit without a page is an unfinished ingest** — confirm the page exists and resume.
 
    **Never dedupe on DOI against page frontmatter alone.** Older pages in this corpus carry only
    `sources: raw/papers/<slug>.md` and no `source_url:` or `doi:`, so a DOI query returns zero hits
@@ -252,11 +249,14 @@ declarations, so a record written from frontmatter alone comes back short.
 
 ## Classify the paper before writing anything about it
 
+- **Check the record type before fetching.** Crossref `/works/<doi>` (and OpenAlex) returns `type`: drop `editorial` and `study-registration` records before download when the request excludes editorials or preregistrations — a registered review protocol is not a completed review.
 - **Empirical:** numbers go in the body only if they appear in the raw text. State figures exactly as the
   source prints them; a rounded value can fail grounding when the source gives three significant figures.
   A PDF extraction can also corrupt a printed numeral: a decimal point rendered as a colon (`M ¼ 41:58`)
   still counts as what the source prints. Do not silently normalize it to `41.58`; rewrite the sentence
-  without that figure, or quote the extracted token, and leave the raw archive unchanged.
+  without that figure, or quote the extracted token, and leave the raw archive unchanged. The same
+  applies to comma-decimal sources: `18,2 / 20` copied as `18.2` fails grounding because the raw
+  archive prints a comma; quote it as printed or rewrite without the figure.
 - **A paper titled "framework" can still be empirical.** Read the abstract for a sample and an analysis
   before choosing `page_kind` / `research_method`: a paper proposing a framework may report a survey or
   SEM with hundreds of participants and belongs under `[evaluation]`, not `[framework]`. Classifying from
@@ -791,7 +791,7 @@ python3 skills/research/wiki-inline-links/scripts/check_list_formatting.py . --a
   gate on anything a subagent drafted before the commit.
 - **Limitations has a 2–6 bullet cap.** `audit-article-sections.py` fails `limitations has 7 bullets (want 2-6)`. Merge related limitations into one bullet rather than deleting content, then re-run the audit.
 - **A practice bullet's bold lead must be one registered audience label.** `**Instructors and educational technology developers.**` fails `check-summary-plain-language.py` with `practice bullet has no audience label`; split the roles into two bullets and give each one label.
-- **Digits in model names and embedded labels count as numbers in style checks.** `GPT-5 Thinking`, `Gemini 2.5 Pro`, and `L2` can push `check-article-style.py` warnings in the synthesis and Key Findings; write "second-language" for `L2`, refer to "the top two models" or "the two highest-scoring models" there, and name versions in the body.
+- **Digits in model names and embedded labels count as numbers in style checks.** `GPT-5 Thinking`, `Gemini 2.5 Pro`, and `L2` can push `check-article-style.py` warnings in the synthesis and Key Findings; write "second-language" for `L2`, refer to "the top two models" or "the two highest-scoring models" there, and name versions in the body. The hard caps are 8 numbers in the synthesis and a 4.0 Key Findings average per item; move the rest to body paragraphs.
 - **A repeated-survey page needs its body series trimmed, not only its synthesis.** `check-article-style.py` fails body density above 8 numbers per 100 words; year-by-year cohort percentages, contact counts and mean runs can exceed that even after the blockquote is cut. Replace multi-wave series with the trend and one endpoint contrast, leaving exact values in the Key Findings or one results sentence.  **A full results paragraph can be the density culprit: drop the inferential parentheticals (`F(2, 444) = ...; p < ...`) and keep only the group means and standard deviations the claim needs.** Seven ANOVA lines can push a 1,000-word page over the cap by themselves; the finding survives without the test-statistic catalogue.  In the Key Findings, write "final cohort" / "first two cohorts" instead of listing years, or the per-item number warning persists. When the synthesis still exceeds the digit cap, spell out incidental counts and durations ("three- and six-month follow-up", "the same examination"): the style check counts digit tokens, not factual precision. Remember the count includes the author year in `Author (2026)`, every year in a date span and repeated years: replace "between 2016 and 2025" with a duration phrase such as "over the decade to 2025" and drop an event year ("in the later years") before cutting a substantive figure.
 - **Findings carry findings, not coefficients.** `check-summary-plain-language.py <slugs>` (CI gate 16)
   rejects statistical notation in **both the synthesis blockquote and Key Findings** — `SD = 8.1`,
@@ -865,9 +865,7 @@ python3 skills/research/wiki-inline-links/scripts/check_list_formatting.py . --a
   deleting it. For example `agentic-ai` is a real concept but belongs in `foundations:`, so a drafted
   metadata JSON that puts it under `technology:` rejects the whole page; repair both the installed page
   and the scratch metadata so a rerun does not restore the bad placement.
-- **`check-article-style.py` takes the bare slug, like `verify-number-grounding.py`.** Passing a file path
-  sends it down the not-found branch — it prints `page does not exist` and exits 0, leaving the check
-  ambiguous; brief children to pass `<slug>` and require 0 warnings.
+- **`check-article-style.py`, `check-summary-plain-language.py`, and `verify-number-grounding.py` take bare slugs.** Passing a path hits each not-found branch and exits 0, masking a failed check; brief children to pass `<slug>` and require 0 warnings.
   **If it says the synthesis does not name an author for a correctly accented surname,** its author regex only
   accepts capital initials in `[A-ZÀ-Ý]`, so uppercase letters beyond that block (for example `Ş`) are invisible
   to it. Do not strip diacritics from the name or citation; include an ASCII-initial coauthor from the citation

@@ -37,7 +37,11 @@ to know which one you are editing.
 - **`ConnectedPodcasts`** — `<section id="connected-podcasts">`, one embedded `AudioPlayer` per episode.
 
 Frontmatter fields: `connected_concepts`, `connected_articles`, `connected_faqs`, `connected_resources`,
-`connected_videos`, `connected_podcasts`.
+`connected_videos`, `connected_podcasts` on concept, FAQ and resource pages. **Article pages carry no
+Connected Concepts / Connected Articles / Connected FAQs / Connected Resources** (2026-09-27 rule,
+enforced by the articles content schema and `audit-article-sections.py`); their only Connected sections
+are `connected_videos` and `connected_notebooks`. Never add the four older fields to an article page —
+link concepts inline in its body instead.
 
 ## The TOC rule (the one that bites)
 
@@ -95,6 +99,10 @@ that looks right is not evidence — the built HTML is.
   `<h2 id="connected-concepts">` — and doubles the TOC entry. Delete the body section; keep the facet.
   Same for Connected Articles and the translated headings.
 
+- **Article pages render only Connected Videos and Connected Notebooks.** The article template has no
+  `ConnectedList` for concepts, articles, FAQs or resources, and the articles schema rejects those four
+  fields. Keep concept links inline in article prose; `connected_concepts` and the rest belong only on
+  concept, FAQ and resource pages.
 - **The markdown body's `## Connected …` headings ARE in `rendered.headings`.** Pushing a duplicate entry for
   one of those double-lists it. Only component sections get a manual push.
 - **The `id` is the anchor the TOC uses.** Keep it equal to the pushed `slug` or the TOC link dead-ends.

@@ -54,6 +54,8 @@ record at all, and its path form and bare-slug form disagree about whether a sou
 not evidence. Prove it directly: extract every numeric token from the article and require each to appear in
 the raw text.
 
+**An MDPI-style `source_url` can masquerade as the raw path.** The loader takes the first `.md` substring in the frontmatter as the raw filename; a URL such as `https://www.mdpi.com/...` resolves to `//www.md`, so the gate reports `[no raw source found - cannot verify]` even when `raw/papers/<slug>.md` exists. In the installed page, put the `sources:` line above `source_url:` (the generated order often puts it below) and rerun; otherwise the clean result rests on a false pass.
+
 ```python
 nums = sorted(set(re.findall(r'\d+\.\d+|\d{2,3}%|\b\d{3,4}\b', article)))
 missing = [n for n in nums if n.rstrip('%') not in raw]

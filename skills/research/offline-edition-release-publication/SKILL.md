@@ -31,10 +31,17 @@ the directory exists but holds no built pages. The correct sequence is: content 
 **For an English-only release, build only English pages before the book:**
 `PATH="$HOME/.hermes/tools/node-26.12.1-linux-x64/bin:$PATH" bash tooling/scripts/build-locales.sh`
 keeps `content/en` plus locale landing pages, skips the search index (`SKIP_INDEX=1`), and finishes in
-about 90 seconds. Direct `build-locales.sh` has no Node preamble, so prepend the Node 26 bin; otherwise
-Astro refuses the system Node 22. Run `build-epub.py --output-dir .artifacts/offline/en-<id>` without
+about 90 seconds. Direct `build-locales.sh` has no Node preamble, so the shell's Node must satisfy
+Astro's `>=22.23.4` engine (check `node -v`); otherwise prepend a newer bin such as
+`PATH="$HOME/.hermes/tools/node-26.12.1-linux-x64/bin:$PATH"`. Run `build-epub.py --output-dir .artifacts/offline/en-<id>` without
 `--locale`, then `generate-llms-files.py --locale en`; publishing `--locales en` stages all nine
-English catalog formats.
+English catalog formats. While it runs, `build-locales.sh` temporarily moves the other locale
+directories aside and restores them at the end; a translation audit started mid-build sees missing
+twins and `Nothing to compare`, so wait for the restore before auditing or editing locales.
+
+For a translated edition, keep English plus that locale: `AIED_ATPROTO=true SKIP_INDEX=1 PATH="$HOME/.hermes/tools/node-26.12.1-linux-x64/bin:$PATH" bash tooling/scripts/build-locales.sh es` builds `en` and `es` (about 10,000 pages) in roughly three minutes; then run `<PYTHON> tooling/build-epub.py --locale es --output-dir .artifacts/offline/es-<id>` and `generate-llms-files.py --locale es` for the four catalog formats. Keep `AIED_ATPROTO=true` so the standard-site links resolve during the locale build.
+
+`generate-llms-files.py --locale <loc>` legitimately prints `Articles: 0` for a translated locale: the translated layer has concepts, FAQs and resources only, while article pages stay English and no localized article collection exists. Judge the file by its Concepts/FAQs counts and size, not by the zero. And **use `stat` after the exporter exits for the published PDF size**: `build-epub.py` logs the PDF byte count before its `PDF metadata set` pass, and that pass rewrites the file (one Spanish build logged 12,001,698 bytes, then the final file was 11,923,835). Staging or reporting the logged size disagrees with the catalog and the upload.
 
 Run the exporter alone. `astro build` clears `dist/`, including the intermediate `aied-export.md` the
 builder writes between EPUB and PDF, so a concurrent site build kills the PDF step after the EPUB has
@@ -93,7 +100,7 @@ aied.<loc>.epub --dir <tmp>`), then compare new against old:
 - **Titles in the wrong language.** Concurrent builds let one edition inherit another's text: an English
   edition once shipped 80 Spanish nav titles while its body stayed English, with every gate green. Count
   titles matching another locale's morphology (`ción`, `Aprendizaje`, `del `) or script; must be 0.
-- **Run link checks with the repo interpreter and the PDF flag.** `check-edition-links.py <aied.epub> --locale <loc>` checks the EPUB; for a PDF pass `--pdf <aied.pdf>` and invoke `<PYTHON>` (the interpreter carrying `pikepdf`). Plain `python3` reports `pdf skipped: pikepdf is not installed`, and omitting `--pdf` makes the script treat the PDF as a ZIP and raise `BadZipFile`. A translated in-page link must use the generated heading slug, not the English anchor: `check-edition-links.py` reports one broken `#…` target even when the translated page passes parity, so localize the anchor and rebuild the edition.
+- **Run link checks with the repo interpreter and the PDF flag.** `check-edition-links.py <aied.epub> --locale <loc>` checks the EPUB; for a PDF pass `--pdf <aied.pdf>` and invoke `<PYTHON>` (the interpreter carrying `pikepdf`). Plain `python3` reports `pdf skipped: pikepdf is not installed`, and omitting `--pdf` makes the script treat the PDF as a ZIP and raise `BadZipFile`. A translated in-page link must use the generated heading slug, not the English anchor: `check-edition-links.py` reports one broken `#…` target even when the translated page passes parity, so localize the anchor and rebuild the edition. Parity compares headings, shapes and wikilink targets, not Markdown `#` anchors: after any translation wave, run this check before staging because every newly translated handout FAQ can still point at its English `#handout-…` slug while its Turkish/French heading has a localized ID. Fix the links in `content/<loc>`, re-run the exporter, and re-check; do not hand-patch the built EPUB.
 - **Duplicate nav titles** must stay 0, and `/Lang` must match the edition (`en-US`, `es`, `fr`, …) —
   read it with `pikepdf`, since `pdfinfo` does not print it. For CJK editions also run
   `pdffonts aied.<loc>.pdf | grep NotoSerifCJK`: `zh-hant` must show `CJK-TC`, not `JP` or `SC`; see
@@ -207,9 +214,12 @@ publish-offline-editions.py --locales <loc[,loc]> --assets-dir <staged> --publis
   `(locale, format)` pair, and a hand-added second row leaves the manifest and the release disagreeing
   about which file is canonical. The dry run distinguishes the two cases per file — `checked` means the
   staged file already matches the catalog, `refreshed metadata` means it moved — so a mixed run is
-  expected when only some formats were rebuilt. The publisher does **not** rewrite `source_commit`; if
-  the row carries one from the previous release, set it to the content commit that produced this build
-  rather than leaving the stale hash in the catalog.
+  expected when only some formats were rebuilt. The publisher does **not** rewrite `source_commit` or
+`built_at`; if the row carries them from the previous release, set them to the content commit and
+build time that produced this build rather than leaving stale values in the catalog. Already-catalogued
+translated rows can carry `null` for both fields; assign the content commit and build time before the
+manifest check, and do not slice the value until after that assignment.
+- **Release URLs are GitHub release URLs, not Pages site paths.** `https://<owner>.github.io/<repo>/aied.<loc>.epub` returns 404: the Pages deploy is the lean build and does not carry edition binaries, while the home page and locale landing page link `https://github.com/<owner>/<repo>/releases/download/<tag>/<filename>`. Verify with the release URL (`curl -sIL -o /dev/null -w '%{http_code}'`), never by requesting the file at the site root.
 - A rebuild request is not publication authorization. `--publish` needs an explicit ask.
 - **Download every canonical asset back and compare SHA-256** against the staged copies. The publisher's
   `published and verified N asset(s)` line reports its own upload step, not the served file.

@@ -38,11 +38,13 @@ working procedure and the traps that contract does not mention.
    produces the mono 24 kHz source directly; `podcast-episode-publishing`'s `newsletter-reading.py`
    hard-codes the published voice and settings. The `text_to_speech` tool returns `.ogg` (opus) and
    auto-chunks long input, so it gives no control over pauses; use it only for spot checks.
-5. **Prove the voice before uploading.** Download one published reading and compare it with the new file:
-   median F0 of 114-118 Hz is the published voice (Aria measures about 202 Hz), and the long-term average
-   spectrum of a 60-second sample should correlate above 0.95 with the old file. A wrong voice is otherwise
-   invisible to a text check and expensive to retract once a podcast client or an automated channel has
-   fetched it.
+5. **Prove the voice before uploading.** Download one published reading and compare it with the new file.
+   Median F0 over a 3-minute sample is the stable measure: the published Andrew voice sits around 118-122 Hz
+   (Aria measures about 202 Hz). A 60-second opening can move 4-5 Hz with the content and falsely suggest a
+   different narrator, so compare the longer sample before rejecting a file. The long-term average spectrum
+   of a 60-second sample should also correlate above 0.95 with the old reading; the same narrator lands near
+   0.98. A wrong voice is otherwise invisible to a text check and expensive to retract once a podcast client
+   or an automated channel has fetched it.
 6. **Measure each part before joining.** `ffprobe -show_entries format=duration` per part, then words per
    minute. A part far under 100 wpm is a section heading and fine. A short heading can legitimately measure
    220-300 wpm because fixed playback overhead dominates, so accept short headings on a minimum duration
@@ -75,6 +77,10 @@ working procedure and the traps that contract does not mention.
   seconds naming languages.
 - **Trusting the upload command's exit code.** A zero exit proves the request, not the asset. Verify size via
   `gh api repos/<owner>/<repo>/releases/tags/<tag>` and download the file once.
+- **Parallelizing synthesis to beat the clock.** Run the serial `all` loop in the background: a 22-minute
+  reading is about 117 chunks and 35-45 minutes, and concurrent workers draw rate limits and
+  `ConnectionClosedBeforeAudio` retries. Let the script's retry loop finish; cached `pNN.mp3` files mean an
+  interrupted run resumes without redoing completed chunks.
 - **Deriving the pause from punctuation.** Punctuation does not encode structure; the block kind does. Decide
   the gap from the segment kind, not from whether the text ends in a colon.
 - **Leaving the draft summary in place.** A published issue whose summary still quotes a sample size breaks

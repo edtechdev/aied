@@ -21,6 +21,32 @@ Use when the user asks "is there sufficient cause for a concept page about X?", 
 
 A methodology or construct with its own article cluster gets a standalone page, and the hub keeps a short section that summarizes and links out. The research-methods hub carries pointers to `design-based-research` and `longitudinal-research` rather than absorbing them; `developmental-psychology` points at deeper pages instead of restating them. Apply the same pattern when a page hands over a section: the hub section shrinks to a sentence plus the wikilink, and the new page carries the argument.
 
+## Subject and discipline pages
+
+A page in the registry's `AI in the disciplines` section (for example `math-education`,
+`reading-education`, `medical-education`) is a subject container, not a single-construct page. Apply
+the same evidence-first answer, but judge it at subject level:
+
+1. **Count dedicated subject studies, not the bare word.** A subject name that doubles as a common
+   noun needs a phrase family (`history education|history teaching|history learning|historical
+   thinking|historical inquiry|history curriculum|...`); bare `history` returns student history,
+   patient history, history of AI and history-of-science courses. Read the hits and report dedicated
+   studies separately from passing mentions.
+2. **Measure the precedent from the sibling pages.** The section list in `concepts.registry.yaml`
+   names the peers. Read each peer's `connected_articles` length and body size. Existing pages vary
+   widely (single digits to sixty-plus connected articles), so five dedicated studies can support a
+   short page but not a survey; say where the proposed page would sit in that range.
+3. **Check the umbrella and the facet seam.** Read the parent discipline page (for history,
+   `humanities-education`) and see which dedicated studies it already cites. Then check the
+   `discipline` enum in `src/content.config.ts`: if the subject label is absent, say so. The
+   `AI in the disciplines` section is deliberately absent from `facetVocab.ts`, so a new page there
+   does not become a facet value by itself; the choice is to keep the umbrella as the `discipline:`
+   value and treat the page as a subject hub, or add the enum value and retag the cluster.
+4. **State the subject-level claim, scope, and limits.** The page needs one argument the umbrella
+   does not make (for history, evidence-work: sourcing, corroboration, contextualization, contested
+   narratives). Recommend a short page anchored on the dedicated studies, linked from the umbrella,
+   and list the sub-themes that currently rest on one or two studies.
+
 ## Pitfalls
 
 - **Do not create a page from one new paper plus a reading list.** The page anchors a cluster; if the cluster is two studies, say so and write a short page, not a long one padded with adjacent theory.
@@ -28,6 +54,7 @@ A methodology or construct with its own article cluster gets a standalone page, 
 - **Do not confuse a level page with a construct page.** `early-childhood-elementary-ai-education`, `special-education` and `higher-ed` are settings; a construct that recurs inside them is not thereby housed.
 - **A sub-band label already mapped to a level page is not a new concept.** Before proposing a level page, grep `concepts.registry.yaml` aliases/redirects and `src/data/metadataLinks.ts`: `middle school` and `secondary` map to `secondary-education`, `preschool` to `early-childhood-elementary-ai-education`, `graduate` to `graduate-education`. A paper naming seventh graders is served by linking that phrase to the canonical band page; promote a separate sub-band page only when dedicated studies give it a distinct claim, then split the alias and its incoming links. Otherwise the new page duplicates the band's evidence base.
 - **A course artifact or delivery format is a container, not automatically a construct.** Before proposing a page for a syllabus, assignment, learning management system, quiz or multiple-choice test, check `concepts.registry.yaml` aliases/redirects and `src/data/conceptAliases.ts`: `learning management system` and `lms` already map to `edtech-platform`, and `course design` maps to `learning-design`. High mention counts are expected for common artifacts; separate title-level dedicated studies, test whether existing constructs already hold them as lenses, and name the claim no adjacent page can make. If the evidence only shows how the artifact is used, redesigned or governed, enrich the existing concept page instead.
+- **A proposed discipline page is a subject hub, not a construct page.** Judge it by its dedicated subject studies (term-family scan: `history education|history learning|teaching history|historical thinking|historical inquiry|historical empathy|historiography`) and compare the count with existing `AI in the disciplines` pages' `connected_articles` lengths, which span from about five to seventy. A subject-label page is defensible when the dedicated studies share a distinct epistemic claim (for example, history's evidence-work: sourcing, corroboration, contextualization), not merely a classroom label. Separately check whether the subject is a `discipline` enum value in `src/content.config.ts`: a label such as `history education` beside the existing `humanities education` needs an explicit decision — add the enum value and retag the dedicated studies, or keep the umbrella discipline facet and create a subject hub. State that choice and the thin-cluster risk before creating.
 - **A thin construct page still needs the full shape** — synthesis blockquote, Questions to Consider, Introduction, themed sections, Connected Concepts and Articles, plus provenance (`contributors`, `ai_assist`) when new. Brevity is in the argument, not the skeleton.
 
 ## Relationship to other skills

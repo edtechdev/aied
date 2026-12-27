@@ -51,6 +51,11 @@ anchor silently lands the passage in the wrong section, and the prose gates cann
    candidate list minus `integrated`. A record hand-written from the prose ends with
    `N concept candidate(s) with no recorded decision` naming pages nobody thought were in scope.
 
+   `methods` is one of the typed facets the gate counts, not just a display field: a hand-rolled
+   candidate extractor that unions the six facet fields but omits `methods` fails with unaccounted
+   research-method slugs such as `qualitative-research`. Include all seven facet fields, the slugified
+   `discipline` and `level` labels, and the inline-link targets.
+
    **`check-concept-first-mentions.py` takes ARTICLE slugs, not the concept slugs you just edited.** It
    looks inside article pages for concepts first named in the `> **Synthesis:**` blockquote without a
    link, so running it over the woven concept slugs scans nothing and prints `OK - N page(s)`, which
@@ -63,6 +68,11 @@ anchor silently lands the passage in the wrong section, and the prose gates cann
    `python3 tooling/scripts/facet_copy.py <slug> 'connected_articles: [...]' --replace`. Run
    `python3 tooling/scripts/check-translation-parity.py --page <slug>` and require `0 failing`.
    Skipping this step leaves 20–40 translated pages failing even when the English weave is perfect.
+   **If every twin fails with the identical facet diff, fix the English line and rerun `facet_copy.py`; never hand-edit twins.**
+   A regex rewrite of `connected_articles:` whose pattern ends in `\s*$` can consume the newline before
+   the closing `---`, leaving `...]---`; `facet_copy.py` then copies that corrupted value into every
+   twin. Restore the newline on the English line first and rerun `facet_copy.py`, which replaces all
+   twins cleanly.
    **`--replace` is load-bearing once a twin already carries the key:** without it the tool inserts
    only missing keys, skips every twin whose line is stale, and reports a clean run while the parity
    gate still fails on all of them —   the shape of a facet added to English long after the last copy.
@@ -80,8 +90,10 @@ anchor silently lands the passage in the wrong section, and the prose gates cann
    then walk forward while each line is a `- model:` item or a continuation of one, inserting after the
    last of those — **stop at the first line that starts a new key at column 0, not at the first blank
    line**, because concept frontmatter routinely runs `ai_assist:` straight into `connected_articles:`
-   with no separator and a blank-line walk appends the entry after `connected_articles`, where it parses
-   as a stray sequence and the page stops loading. Dedupe as you insert: a page revised twice in one
+   with no separator and a blank-line walk appends the entry after `connected_articles`, where it parses as a stray sequence and the page stops loading. At the end of the frontmatter the
+   same walk can step past the trailing blank line before the closing `---` and append the entry after
+   it, leaving `hermes-agent---`; keep the closing delimiter on its own line and `yaml.safe_load` the
+   split frontmatter after writing. Dedupe as you insert: a page revised twice in one
    day with an identical model/role/date carries one entry, not two. Some pages have no `ai_assist:`
    key at all — a long-lived page whose only edits were others' — so the writer must branch: insert the
    key with its entry immediately before the first `connected_*` or `confidence` line rather than

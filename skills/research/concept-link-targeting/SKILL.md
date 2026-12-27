@@ -108,6 +108,7 @@ alone.
   `secondary-education`). Keep the existing target when the display names a narrower part of that
   page's frame (`Text-to-speech` under `assistive-technology`; `teacher professional identity` under
   `teacher-role`). Decide per sentence; never bulk-retarget on string match.
+- **A disciplinary term can be narrower than the AI page.** "critical literacy" names a broader Freirean tradition; do not alias it or blanket-link it to `critical-ai-literacy`. Link only where the sentence is about critiquing AI systems or outputs, and leave generic uses (e.g. Students-as-Partners or Freirean literacy scholarship) plain. Adding a broad phrase to the registry aliases makes the scanner auto-link every occurrence, so qualified phrases are safer.
 - **A subject noun outside education is not the discipline page.** "AI-assisted mathematics research"
   belongs to the research context, not `math-education`; link the education-context mention
   ("mathematics coursework", "mathematics students") instead.

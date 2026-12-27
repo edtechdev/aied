@@ -36,11 +36,14 @@ findings into concept narratives, and page-format rules live in their own skills
    the backlog item; if they do, use it as the full-text route, record the `rs-...` DOI in the raw
    `version:` field, and cite the published article only when the page is about that version. If the
    preprint differs materially, cite the preprint rather than silently substituting it.
-3. **Real-browser extraction** from the rendered article page when the publisher answers scripted
+3. **Europe PMC full-text lookup for DOI-backed OA sources.** Query the Europe PMC REST API for the DOI, read `pmcid` from `resultList.result[0]`, then fetch the JATS XML from `https://www.ebi.ac.uk/europepmc/webservices/rest/<PMCID>/fullTextXML`. Convert the XML body/abstract sections to text locally; this recovers Springer/BMC, MDPI, and PMC-hosted articles when the publisher PDF returns a bot page. If the XML request times out, use the article's PMC PDF or publisher PDF before declaring the source unavailable.
+4. **Real-browser extraction** from the rendered article page when the publisher answers scripted
    fetches with 403 or a robot/consent page. Recipe, container selectors and stale-DOM guards:
    `references/publisher-blocked-source-recovery.md`.
-4. **Ask the user for the PDF.** Record the gap with title, slug and source URL, grouped by
+5. **Ask the user for the PDF.** Record the gap with title, slug and source URL, grouped by
    publisher domain, so the request is actionable; keep non-actionable entries out of the count.
+
+When `web_extract` returns `[... middle omitted — see footer ...]` the content is truncated, not the source's ending. Re-request with a larger `char_limit`; if the result spills to a file, parse the JSON `content` field from that file and replace the raw. A page whose results tables live in the omitted middle will fail `verify-number-grounding.py` with otherwise real numbers, so treat an omission marker as a failed acquisition.
 
 A 403 with an HTML body is bot protection, not a paywall — the same URL usually loads normally in
   a real browser session, so step 3 is the fix rather than retrying the download.

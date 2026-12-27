@@ -42,6 +42,32 @@ pages deep on the obvious literature.
   `per-page=100`, a 1-2s pause, and a single wave at a time; if you get 429, stop, keep what you have, and
   come back — do not retry in a loop.
 
+## Journal and special-issue sweep
+
+For a niche topic, a specialist journal or special issue is often the highest-yield axis and the one
+OpenAlex relevance search hides: its `search` endpoint returns thousands of loosely related works, and
+requiring the topic phrase in title or abstract can leave only one or two candidates. Run this pass
+alongside the OpenAlex sweep:
+
+- Find the journal or special issue with `web_search` (e.g. `<topic> special issue 2026` plus the
+  publisher names). Resolve one of its DOIs at `api.crossref.org/works/<doi>` to read the `ISSN`, then
+  list the journal's recent output:
+  `https://api.crossref.org/journals/<issn>/works?filter=from-pub-date:YYYY-MM-DD&rows=100&select=DOI,title,author,published,container-title,volume,issue,license,link`.
+  A 100-row journal listing surfaces the whole special issue and adjacent articles in one call, with
+  dates and links, and costs one Crossref request.
+- A second Crossref pass with
+  `query.bibliographic="<exact topic phrase>"&filter=from-pub-date:YYYY-MM-DD,type:journal-article`
+  catches articles in other journals that the specialist listing misses.
+- The Crossref work's `link:` array often holds the publisher PDF/download URL even when Unpaywall's
+  `url_for_pdf` is null and `oa_status` is `diamond`. For diamond-OA publishers that block urllib with a
+  bot challenge (UCL Press returns an HTML "not a bot" page at the download URL), call `web_extract` on
+  that PDF URL: it returns the full article text and writes the complete cache file to read or archive.
+  If that PDF fails for size or a wrong galley, call `web_extract` on the article landing page and use
+  its full cached page instead of dropping the candidate.
+- Do not require an abstract match when a journal's whole special issue is on the topic; read the title
+  and first paragraph, and judge relevance and venue quality individually. Mark which candidates are
+  peer-reviewed articles, preprints, or non-English full texts before proposing them.
+
 ## Triage before you show anyone
 
 - Require the reliance/dependence term in the **title**, or at least three hits in the abstract. A paper

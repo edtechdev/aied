@@ -36,6 +36,8 @@ INGESTED_RE = re.compile(r"\*\*INGESTED[^*]*\*\*|—\s*\*\*INGESTED", re.I)
 
 # Sections listing articles that are NOT yet ingested.
 PENDING = [
+    "Ranked for a later run",
+    "Awaiting full text",
     "OpenAlex harvest",
     "Computers and Education: Artificial Intelligence",
     "Computers and Education Open",
