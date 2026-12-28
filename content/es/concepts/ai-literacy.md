@@ -1,7 +1,7 @@
 ---
 title: "Alfabetización en IA"
 created: "2026-09-25T03:07:36-04:00"
-updated: "2026-12-25T18:20:39-05:00"
+updated: "2026-12-28T08:02:50-05:00"
 type: concept
 foundations: [ai-education, ai-literacy, educational-development]
 technology: [generative-ai, llm]
@@ -69,8 +69,12 @@ ai_assist:
     role: translation
     date: "2026-12-12"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: translation
+    date: "2026-12-28"
+    agent: hermes-agent
 translation_of: concepts/ai-literacy
-source_updated: "2026-12-25T14:08:39-05:00"
+source_updated: "2026-12-28T07:31:03-05:00"
 translation_note: "Esta es una traducción automática de la página en inglés y todavía no ha sido revisada por una persona hablante nativa."
 contributors: [editor]
 connected_faqs: [incorporating-ai-literacy, ai-literacy-evidence, faculty-ai-competencies, addressing-common-misconceptions-ai-education, ai-guidance-children-under-13, verify-ai-output]
@@ -239,6 +243,8 @@ Avalar un principio no es lo mismo que aplicarlo. [[alkubaidi-better-texts-thinn
 El argumento a favor de la alfabetización en IA se apoya en resultados posteriores a ella, y esos resultados son más específicos de lo que sugiere la defensa. La alfabetización no produce pensamiento crítico por sí sola: en la encuesta de [[davor-ai-supported-learning-higher-order-outcomes-2026|Davor, Larbi y Boateng (2026)]] a 533 estudiantes universitarios de Ghana, la alfabetización en verificación no tuvo efecto directo sobre el pensamiento crítico ni sobre la [[problem-solving|resolución técnica de problemas]], y llegó a ambos solo a través de la [[metacognition|autorregulación metacognitiva]] (beta = 0,167). También llega a la resolución de problemas mediante movimientos cognitivos: una encuesta de tres oleadas con 784 estudiantes de [[vocational-education|colegios superiores vocacionales]] de Guangdong situó la asociación total de la alfabetización en IA con la resolución de problemas complejos autoevaluada en 0,480, repartida en 0,248 directa y 0,232 a través del pensamiento sistemático y la [[cognitive-load-theory|carga cognitiva]] ([[huang-ai-literacy-vocational-problem-solving-2026|Huang et al., 2026]]).
 
 La alfabetización en IA puede relacionarse con la implicación sin una ruta directa. [[zhao-ai-literacy-learning-engagement-early-childhood-2026|Zhao (2026)]] encuestó a 565 estudiantes de grado de educación infantil de cuatro universidades chinas y no encontró una asociación directa significativa con la implicación en el aprendizaje, pero sí asociaciones indirectas a través de la motivación de aprendizaje, la autoeficacia y el aprendizaje autorregulado, incluidas rutas secuenciales desde la motivación o la eficacia hacia la autorregulación. El aprendizaje autorregulado cargó el peso de red más fuerte. El diseño es transversal y de autoinforme.
+
+Un estudio de cuatro oleadas complica esa imagen transversal. [[cara-ai-literacy-longitudinal-turkish-class-engagement-2027|Çara, Yavuz y Uğraş (2027)]] siguieron a 548 estudiantes internacionales en siete centros de idiomas turcos a lo largo de cuatro oleadas separadas por unas seis semanas. Una mayor alfabetización en IA autoevaluada se acompañaba de mayor autoeficacia, flotabilidad académica e implicación en el aula entre distintos estudiantes, pero ninguna ruta cruzada con desfase temporal dentro de una misma persona sobrevivió a la corrección por 12 comparaciones. Los vínculos entre personas pueden, por tanto, reflejar diferencias estables y no un efecto de la alfabetización que se despliegue dentro de quien aprende a lo largo de seis semanas.
 
 Cuando el resultado es el [[learning-gains|desempeño académico]], la evidencia es condicional. La comprobación declarada siguió al desempeño en la tarea en un estudio con 1.206 estudiantes de [[engineering-education|ingeniería mecánica]] (beta = 0,400), pero la autoevaluación de esa misma alfabetización compartía alrededor del 7% de su varianza con una prueba de escenarios, y quienes se valoraban como más alfabetizados eran los que menos obtenían de la comprobación ([[liu-perceived-demonstrated-genai-literacy-engineering-2026|Liu, Zhang y Pan, 2026]]). La ruta pasa por la [[feedback-literacy|alfabetización en retroalimentación]] y no por la herramienta en sí: una vez que entró ese mediador, la vía directa del uso al pensamiento crítico dejó de ser significativa ([[yan-genai-use-critical-thinking-feedback-literacy-2026|Yan, Fang y Zou, 2026]]).
 

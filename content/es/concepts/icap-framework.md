@@ -1,7 +1,7 @@
 ---
 title: Marco ICAP
 created: "2026-09-28T18:22:28-04:00"
-updated: "2026-12-25T18:20:39-05:00"
+updated: "2026-12-28T08:02:50-05:00"
 type: concept
 connected_faqs: [designing-ai-into-learning]
 foundations: [learning-design]
@@ -11,7 +11,7 @@ confidence: high
 connected_concepts: [active-learning, collaborative-learning, student-engagement, learning-analytics, constructivist, learning-design, metacognition, ai-literacy, human-in-the-loop-ai, limitations-in-aied-research]
 connected_articles: [icap-cognitive-engagement-llm-agents, hingle-collaborative-ai-literacy-2025, interactive-learning-dashboards-engagement, multimodal-learning-genai, llm-facilitation-timing-online-discussions, adaptive-scaffolding-cognitive-engagement-its, cogevolution-student-cognitive-evolution-agent-2026, assessing-student-drive-framework-2025, tian-coders-disagree-icap-feedback-2026, krukowski-llm-cognitive-engagement-online-communities-2026, ding-learning-large-language-beyond-prompt-2026, gokcearslan-plagiarism-genai-icap-profiles-2026]
 translation_of: concepts/icap-framework
-source_updated: "2026-12-21T16:53:20-05:00"
+source_updated: "2026-12-26T06:40:00-05:00"
 translation_note: "Esta es una traducción automática de la página en inglés y todavía no ha sido revisada por una persona hablante nativa."
 contributors: [editor]
 ai_assist:
@@ -22,6 +22,10 @@ ai_assist:
   - model: deepseek/deepseek-v4.1-flash
     role: translation
     date: "2026-09-28"
+    agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: translation
+    date: "2026-12-28"
     agent: hermes-agent
 ---
 
@@ -54,6 +58,8 @@ ICAP se basa en el supuesto de que *lo que hace quien aprende* determina cuánto
 ## ICAP en la IA en la educación
 
 Las habilidades de interrogación y verificación pueden importar más que la técnica de prompting. [[ding-learning-large-language-beyond-prompt-2026|Ding et al. (2026)]] proponen el modelo HIIC (Human to Initiate, Interact and Critique) y usaron ICAP para clasificar las preguntas de seguimiento que 40 estudiantes de grado en un curso introductorio de física hicieron a ChatGPT al revisar ítems de examen fallidos. La mayoría se detuvo tras la primera respuesta o hizo preguntas superficiales, y casi la mitad no aportó ninguna fuente al juzgar las respuestas. El estudiantado cuyas preguntas fueron más activas y constructivas mostró mayores ganancias de aprendizaje. El estudio correlaciona la calidad de las preguntas con las ganancias y no prueba directamente un entrenamiento.
+
+[[gokcearslan-plagiarism-genai-icap-profiles-2026|Gökçearslan et al. (2026)]] usaron ICAP como lente interpretativa y no como tipología medida. Su encuesta a 337 estudiantes de grado en Türkiye clasificó quince propósitos declarados de IA generativa en componentes pasivos, activos, constructivos e interactivos, y después ejecutó un análisis de perfiles latentes que respaldó tres perfiles provisionales. Esos perfiles vinculaban la alfabetización en IA y la mentalidad de crecimiento con la amplitud de uso y el respaldo del plagio con IA generativa: el grupo más pequeño y de uso más amplio respaldaba menos la mala conducta, mientras que el grupo de menor alfabetización la respaldaba más. Los autores presentan los perfiles como hipótesis, ya que el uso declarado no establece implicación cognitiva.
 
 ### Un objetivo de diseño para las herramientas de IA
 

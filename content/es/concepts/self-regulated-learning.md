@@ -2,8 +2,8 @@
 connected_resources: [process-feedback]
 title: Aprendizaje autorregulado
 created: "2026-09-25T03:07:36-04:00"
-updated: "2026-12-25T18:20:39-05:00"
-source_updated: "2026-12-25T08:25:55-05:00"
+updated: "2026-12-28T08:02:50-05:00"
+source_updated: "2026-12-26T06:40:00-05:00"
 type: concept
 pedagogy: [metacognition, scaffolding, self-regulated-learning]
 technology: [generative-ai, llm, personalized-learning]
@@ -55,6 +55,10 @@ ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
     role: revision
     date: "2026-12-07"
+    agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: translation
+    date: "2026-12-28"
     agent: hermes-agent
 ---
 
@@ -251,6 +255,8 @@ En el conjunto del campo, el apoyo a la regulación es también el papel agénti
 **Dirigir el diálogo no es avalar su contenido.** En 81 grabaciones de pantalla de 29 grupos de posgrado, los 25 prompts de corrección o redirección se referían a la adecuación a la tarea, el formato o el alcance; ninguno cuestionó una afirmación factual ([[xiao-division-epistemic-work-genai-2026|Xiao et al., 2026]]). Siete prompts pidieron al sistema que certificara como auténticas sus propias referencias, y no se observó en ningún caso la verificación de la evidencia en sí. Una traza de monitorización y una traza de verificación no son, por tanto, la misma medida, y aquí solo se codificó la primera.
 
 Dos tutores de numeración con IA generativa produjeron evidencia extensa de búsqueda de ayuda, planificación estratégica y estrategias específicas de tarea, pero solo evidencia de traza de autoeficacia y autoevaluación; el análisis de transcripciones sugiere que un tutor puede apoyar la regulación sin ejercer los juicios de orden superior que modela ([[camacho-genai-numeracy-tutors-srl-2026|Camacho et al., 2026]]).
+
+El intercambio funciona en ambos sentidos dentro de un mismo estudiante. A lo largo de tres oleadas con 1.286 estudiantes chinos de secundaria inferior, un aumento intrapersonal en la dependencia de la IA generativa predijo un menor aprendizaje autorregulado tres meses después, mientras que un aumento de la autorregulación predijo una menor dependencia posterior —la mayor de las dos rutas— ([[xue-genai-reliance-srl-adolescents-2026|Xue y Zhang (2026)]]). La dependencia y la implicación en las tareas escolares no tenían vínculo directo: la única ruta era indirecta, a través de la autorregulación. El diseño es observacional, de modo que estas son asociaciones recíprocas y no causas demostradas.
 
 ## Implicaciones para la práctica
 

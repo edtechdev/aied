@@ -1,8 +1,8 @@
 ---
 title: Diseño curricular
 created: "2026-09-25T04:31:16-04:00"
-updated: "2026-12-25T18:20:39-05:00"
-source_updated: "2026-12-22T09:43:59-05:00"
+updated: "2026-12-28T08:02:50-05:00"
+source_updated: "2026-12-28T07:31:03-05:00"
 type: concept
 connected_faqs: [incorporating-ai-literacy, skills-before-delegating-to-ai]
 foundations: [ai-literacy, curriculum-design, learning-design, teacher-role]
@@ -42,6 +42,10 @@ ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
     role: translation
     date: "2026-12-12"
+    agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: translation
+    date: "2026-12-28"
     agent: hermes-agent
 ---
 
@@ -157,6 +161,8 @@ Considere un programa que espera que el estudiantado interprete hallazgos de enc
 | Trabajo de fin de carrera | Decidir qué recomendación respalda la evidencia. | Deje que el estudiantado critique un borrador de IA. Pídale que explique cómo un patrón de respuesta distinto cambiaría su recomendación. |
 
 Escriba el permiso junto a la decisión que cubre. Por ejemplo: «Puede usar IA para dar formato a su tabla. Identifique usted mismo el denominador y explique cómo trató las respuestas faltantes.» El siguiente docente puede comprobar [[prior-knowledge|qué trae el estudiantado]] con un ejemplo breve y desconocido.
+
+Badiuzzaman (2026) sostiene que las reglas de permiso llegan demasiado tarde porque deciden los casos una evaluación a la vez. [[badiuzzaman-human-ai-subject-mapping-higher-education-2026|Su Modelo de Mapeo de Materias Humano-IA]] pide a un equipo de materia que empiece por lo que el estudiantado debe aprender de forma independiente, qué capacidad de IA generativa espera la profesión y qué trabajo cognitivo puede delegarse. Ocho capas conectan los fundamentos humanos, la alfabetización en IA, los límites de la delegación, el juicio, la práctica auténtica, la evidencia, la ética y la equidad; una matriz mapea después los modos independiente, asistido por IA y colaborativo con IA a los procesos de Bloom. El marco es conceptual y su ejemplo trabajado es un diseño propuesto, no un currículo probado.
 
 Si el estudiantado siempre ha recibido el denominador, puede que nunca haya aprendido a elegirlo. Antes de llamar al problema [[deskilling|deskilling]], busque un intento independiente anterior. Acuerden cuándo reducir el [[scaffolding|andamiaje]] y qué evidencia justificaría hacerlo.
 

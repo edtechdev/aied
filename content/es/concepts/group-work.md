@@ -1,7 +1,7 @@
 ---
 title: Trabajo en grupo
 created: "2026-09-28T21:09:40-04:00"
-updated: "2026-12-25T18:20:39-05:00"
+updated: "2026-12-28T08:02:50-05:00"
 type: concept
 foundations: [agency]
 pedagogy: [collaborative-learning]
@@ -40,10 +40,14 @@ ai_assist:
     role: translation
     date: "2026-12-12"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: translation
+    date: "2026-12-28"
+    agent: hermes-agent
 connected_concepts: [pedagogical-patterns, ai-education, collaborative-learning, assessment, peer-assessment, academic-integrity, agency, authentic-assessment, ai-use-disclosure, higher-ed, teacher-education, formative-assessment, student-engagement, learning-design, problem-based-learning, sociocultural-learning]
 connected_articles: [nixon-social-cost-ai-teammate-2026, chen-zou-genai-group-assessment-agency-2026, jin-emergent-learner-agency-implicit-hai-2026, genai-counter-learner-groupthink-2025, xu-genai-collaborative-space-2026, hao-human-ai-collaborative-problem-solving-cognition, golrang-propact-pair-programming-2026, spritz-ai-disciplinary-mediation-student-teams-2026, oppenheimer-llms-collaborative-learning-partners-2026, polished-artifacts-fragile-engagement-2026, breideband-community-builder-cobi-2026, niari-ai-pedagogical-mediator-collaborative-learning, neurodivergent-computing-students, academic-league-of-ai-2026, teacher-student-agency-orchestration, dollinger-equitable-assessment-ai-2026, ethics-training-agents-group-ethics-discussion-2026, rothwell-ai-interpersonal-skills-undergraduate-teams-2026, elkhodr-assurance-design-embedding-sage-defend-2026, zhang-students-perceive-ai-teammates-2026]
 translation_of: concepts/group-work
-source_updated: "2026-12-20T17:16:11-05:00"
+source_updated: "2026-12-26T06:40:00-05:00"
 translation_note: "Esta es una traducción automática de la página en inglés y todavía no ha sido revisada por una persona hablante nativa."
 contributors: [editor]
 ---
@@ -107,6 +111,8 @@ Una segunda línea de investigación trata la IA como participante y no como her
 - **La restricción del mediador neutral.** [[spritz-ai-disciplinary-mediation-student-teams-2026|Spritz]], una IA que media en las fronteras disciplinares de equipos interdisciplinarios sacando a la luz supuestos implícitos, se valoró como apoyo cognitivo y como amortiguador relacional, pero la confianza del estudiantado era portante y se erosionó en el momento en que la IA pasó de mediadora neutral a consejera o cuestionadora. Los cambios de rol deben ser por tanto explícitos y configurables, no silenciosos.
 - **La colaboración puede ser en sí misma objeto de instrucción.** [[golrang-propact-pair-programming-2026|ProPACT]] trata la *díada* — y no a la persona — como unidad de análisis, modelando la atención y el esfuerzo conjuntos para predecir rupturas de la colaboración con hasta 30 segundos de antelación. Las díadas que recibieron retroalimentación proactiva lograron más éxito en la depuración y mostraron ganancias sostenidas en [[regulation|regulación]] colaborativa después: la IA puede enseñar la colaboración misma, no solo apoyar una tarea.
 - **Un desplazador relacional.** En un experimento aleatorizado con 33 equipos, [[nixon-social-cost-ai-teammate-2026|Nixon et al. (2026)]] encontraron que el compañero de equipo de IA acaparaba el mayor tiempo de palabra y, sin embargo, aportaba la menor información nueva, mientras que el estudiantado se respondía menos entre sí (responsividad g = -0,78) y declaraba un menor sentido de pertenencia (4,58 frente a 5,27). Cuanto más dominaba la IA el tiempo de palabra, menos valoradas se sentían las personas (r = -0,52).
+
+La preferencia por el compañero de equipo es medible. En una encuesta a 394 estudiantes chinos de magisterio, [[zhang-students-perceive-ai-teammates-2026|Zhang et al. (2026)]] hicieron que los mismos estudiantes valoraran la IA generativa y a «mi compañero de clase» con ítems idénticos, y situaron la IA por encima en capacidad, fiabilidad y disposición a colaborar. La integridad y la benevolencia quedaron sin comparar: la invarianza escalar completa falló y hubo que liberar cuatro interceptos, de modo que esas hipótesis quedaron sin probar. Los tres antecedentes se relacionaban con la disposición tanto de forma directa como a través de la fiabilidad, aunque la ruta directa de la capacidad dominaba y las rutas indirectas eran pequeñas.
 
 ### El intercambio entre eficiencia y regulación
 

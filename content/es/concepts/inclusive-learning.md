@@ -2,7 +2,7 @@
 connected_resources: [mglearn]
 title: Aprendizaje inclusivo
 created: "2026-09-28T19:11:56-04:00"
-updated: "2026-12-25T18:20:39-05:00"
+updated: "2026-12-28T08:02:50-05:00"
 type: concept
 foundations: [ai-education, learning-design]
 ethics: [equity-in-ai-education, inclusive-learning, neurodiversity, universal-design-for-learning]
@@ -10,7 +10,7 @@ connected_faqs: [ai-disabled-neurodivergent-learners, ai-inclusive-equitable-tea
 level: [special education, higher ed]
 confidence: high
 translation_of: concepts/inclusive-learning
-source_updated: "2026-12-21T19:21:41-05:00"
+source_updated: "2026-12-27T06:03:00-05:00"
 translation_note: "Esta es una traducción automática de la página en inglés y todavía no ha sido revisada por una persona hablante nativa."
 contributors: [editor]
 ai_assist:
@@ -29,6 +29,10 @@ ai_assist:
   - model: deepseek/deepseek-v4.1-flash
     role: translation
     date: "2026-09-28"
+    agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: translation
+    date: "2026-12-28"
     agent: hermes-agent
 connected_concepts: [differential-effects-across-learner-groups, equity-in-ai-education, accessibility, assistive-technology, special-education, learning-design, universal-design-for-learning, neurodiversity, student-experience, ai-literacy, higher-ed, k-12, cs-education, assessment, academic-integrity, privacy, generative-ai, ai-education, educational-robotics, educational-nlp, sociocultural-learning, adaptive-learning, speech-and-voice-technologies]
 connected_articles: [prompt-privilege-equitable-ai-access-2026, adhd-video-segmentation-computing-education, llm-question-generation-deaf-hard-of-hearing-2026, text-simplification-its, kutti-ai-voice-first-learning-companion, tactile-statistical-graphs-accessibility, pepper-robot-sign-language-lis-2025, behaviorally-adaptive-visual-diversion-assessment-2026, dyslexlens-dyslexic-learners-ai, neurodivergent-computing-students, genai-minoritized-knowledges-disability, embodied-string-learning-blindness-low-vision-musicians, suacode-african-students-motivations, ludia-udl-ai-thought-partner-2026, special-r1-rl-special-education, gemini-lualatex-physics-video-transcription-2026, khlaif-assistive-genai-visually-impaired-2026, assistive-tech-neurodivergent-higher-ed-review-2026, alenezi-ai-learning-analytics-inclusive-support-kuwait-2026, adigun-enabled-sign-language-interpretation-learning-2026, chen-inclusive-creation-adults-down-syndrome-2026, maberah-inclulearn-user-centered-adaptive-tutoring-2026, rehman-integrating-chatgpt-inclusive-sustainable-learning-2026, gomez-nino-teachers-conceptions-inclusive-mathematics-learning-2026, saleh-use-self-learning-higher-education-2026, kalodanis-haptic-interfaces-inclusive-education-2026]
@@ -82,6 +86,8 @@ La tutoría inclusiva con IA puede combinar diseño universal, explicabilidad y 
 Los vídeos con muchas ecuaciones pueden hacerse accesibles en lugar de transcribirse a mano: un flujo de trabajo de Gemini más LuaLaTeX convirtió 16 vídeos didácticos de [[physics-education|física]] en PDF que superaron la validación PDF/UA-2 e ISO 32005, y solo un vídeo necesitó un segundo intento ([[gemini-lualatex-physics-video-transcription-2026|Looney y Duston (2026)]]).
 
 **Accesibilidad sensorial: estudiantes ciegos, con baja visión y sordos.** Varios artículos invierten el supuesto de que la tecnología educativa debe ser visual. **[[kutti-ai-voice-first-learning-companion|Kutti AI]]** convierte la conversación hablada en la modalidad primaria y suficiente para niños con discapacidad visual —detección de dificultades en tiempo real, correspondencia de respuestas [[multilingual-learning|multilingüe]] y reconocimiento automático de voz en el dispositivo que funciona sin conexión— eliminando tanto la dependencia visual como el requisito de conectividad. **[[tactile-statistical-graphs-accessibility|Obiuwevwi et al.]]** construyeron un flujo reutilizable que genera gráficos estadísticos táctiles impresos en 3D para estudiantes ciegos o con baja visión en menos de 250ms, con extracción opcional de gráficos a partir de imágenes mediante LLM. **[[pepper-robot-sign-language-lis-2025|Bolla et al.]]** exploraron si el robot social Pepper puede producir lengua de signos italiana inteligible, codiseñando 52 signos con un estudiante sordo y una intérprete experta, y amplían así la [[educational-robotics|robótica educativa]] hacia la accesibilidad comunicativa para quienes son sordos, a la vez que destacan el reto de reproducir los componentes no manuales (expresión facial, postura) cruciales para el significado. **[[khlaif-assistive-genai-visually-impaired-2026|Khlaif et al. (2026)]]** llevan esta línea de trabajo a la educación superior y encuentran, en un estudio de caso [[qualitative-research|cualitativo]] con 21 [[undergraduate-education|universitarios]] con discapacidad visual en Palestina, que la IA generativa ajusta el ritmo, el contenido y la presentación a perfiles individuales y convierte textos académicos complejos entre modalidades, con estudiantes que ven en la IA generativa un complemento y no un sustituto del profesorado, preservando la conexión humana y habilitando la participación.
+
+Las interfaces hápticas añaden un canal aparte: una revisión PRISMA-ScR de 18 estudios encontró sobre todo tareas breves de laboratorio y demasiado pocas tareas o métricas compartidas para agrupar los resultados, y propuso después un marco regulatorio y de fiabilidad antes de su adopción ([[kalodanis-haptic-interfaces-inclusive-education-2026|Kalodanis y Papadimitriou (2026)]]).
 
 **El diseño de evaluaciones inclusivas** lidia con la tensión entre seguridad y accesibilidad. **[[behaviorally-adaptive-visual-diversion-assessment-2026|BAVD]]** propone un marco teórico de distracción visual adaptativa que resiste el copiado mediante capturas de pantalla y a la vez atiende a quienes aprenden con necesidades de procesamiento visual, y modela explícitamente el equilibrio entre las medidas antitrampas y los principios del aprendizaje inclusivo. Esto conecta con preocupaciones más amplias de [[academic-integrity|integridad académica]] y de [[assessment|evaluación]].
 

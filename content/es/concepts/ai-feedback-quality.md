@@ -1,7 +1,7 @@
 ---
 title: Calidad de la retroalimentación de la IA
 created: "2026-09-28T21:02:41-04:00"
-updated: "2026-12-25T18:20:39-05:00"
+updated: "2026-12-28T08:02:50-05:00"
 connected_resources: [my-essay-feedback]
 connected_faqs: [ai-save-instructor-time, ai-feedback-at-scale, checking-whether-educational-ai-works]
 connected_podcasts: [correct-answer-trap]
@@ -50,8 +50,12 @@ ai_assist:
     role: translation
     date: "2026-12-13"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: translation
+    date: "2026-12-28"
+    agent: hermes-agent
 translation_of: concepts/ai-feedback-quality
-source_updated: "2026-12-24T10:57:21-05:00"
+source_updated: "2026-12-27T06:03:00-05:00"
 translation_note: "Esta es una traducción automática de la página en inglés y todavía no ha sido revisada por una persona hablante nativa."
 contributors: [editor]
 ---
@@ -210,6 +214,8 @@ Una respuesta correcta en el primer turno puede ser errónea en el tercero: en 1
 - **Las pistas específicas para cada concepción errónea producen ganancias modestas a bajo costo.** En dos ensayos aleatorizados con 21.692 estudiantes en una plataforma de [[math-education|matemáticas]] de secundaria, las pistas de [[generative-ai|IA generativa]] construidas en torno a la concepción errónea diagnosticada elevaron la corrección inmediata (55,6% frente a 52,1%) y la exactitud en el problema siguiente (42,5% frente a 40,8%) ([[worden-llm-hints-math-feedback-2026|Worden et al. (2026)]]). El beneficio se concentró entre los estudiantes que trabajaban dentro de su zona de desarrollo próximo. Frente a las pistas escritas por docentes la diferencia no fue significativa, y los autores estimaron que las pistas de LLM cuestan unos \$0,10 por mensaje.
 
 ## Evidencia reciente
+
+**Un LLM puede superar a tutores humanos en presentación sin ganar en corrección.** Dos instructores valoraron de forma enmascarada la retroalimentación de 100 entregas de ingeniería de software. GPT-4o y los tutores superaron a un sistema de reutilización en las cuatro dimensiones; el LLM obtuvo puntuaciones más altas en tono, accionabilidad y completitud, con solo una ventaja pequeña y dependiente del evaluador en corrección ([[solch-llm-feedback-quality-computing-2026|Sölch et al. (2026)]]). El resultado fue la calidad valorada por expertos, no el aprendizaje del estudiantado.
 
 La retroalimentación de un GPT personalizado para escritura principiante puede ser poco fiable aunque las puntuaciones parezcan moderadamente alineadas. [[miller-de-rutte-evaluating-gpt-generated-feedback-beginning-2026|Miller De Rutté y Correa (2026)]] construyeron siete versiones de un GPT personalizado para una tarea, Belinda, y compararon sus puntuaciones sobre descripciones de murales en español con dos evaluadores humanos. La alineación fue moderada, versiones idénticas divergieron entre días, y la retroalimentación fue a menudo vaga, incompleta o incorrecta y rara vez alentadora para novatos. Los autores juzgaron la salida en bruto éticamente inapropiada para dársela al estudiantado y sostienen que necesita filtrado y juicio docente. Un modelo base más antiguo, 32 estudiantes y 25 escritos limitan la evidencia.
 

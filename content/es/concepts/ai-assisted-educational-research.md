@@ -1,7 +1,7 @@
 ---
 title: Investigación educativa asistida por IA
 created: "2026-10-05T12:43:08-04:00"
-updated: "2026-12-25T18:20:39-05:00"
+updated: "2026-12-28T08:02:50-05:00"
 type: concept
 foundations: [ai-literacy, human-ai-collaboration]
 technology: [generative-ai, llm, human-in-the-loop-ai, simulating-students, simulation]
@@ -14,7 +14,7 @@ page_kind: [synthesis]
 connected_faqs: [making-simulated-students-behave-like-learners, how-can-ai-assist-with-educational-research]
 confidence: medium
 translation_of: concepts/ai-assisted-educational-research
-source_updated: "2026-12-21T06:13:49-05:00"
+source_updated: "2026-12-26T06:40:00-05:00"
 translation_note: "Esta es una traducción automática de la página en inglés y todavía no ha sido revisada por una persona hablante nativa."
 contributors: [editor]
 ai_assist:
@@ -41,6 +41,10 @@ ai_assist:
   - model: meituan/longcat-2.5:free
     role: translation
     date: "2026-11-23"
+    agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: translation
+    date: "2026-12-28"
     agent: hermes-agent
 connected_resources: [learning-design-wiki]
 connected_concepts: [research-methods-aied, ai-ed-evaluation, interpreting-and-applying-aied-research, limitations-in-aied-research, meta-analysis-systematic-review, qualitative-research, quantitative-research, mixed-methods-research, benchmark, educational-measurement, assessment-validity, learning-gains, simulating-students, simulation, student-modeling, knowledge-tracing, generative-ai, llm, human-in-the-loop-ai, ai-literacy, academic-integrity, ai-use-disclosure, hallucination-risk, trust, higher-ed, educational-development]
@@ -81,6 +85,8 @@ El hallazgo sobre [[educational-policy-ai|políticas]] es el práctico. La orien
 El estudio abarca una única institución, un grupo autoseleccionado de 28 y relatos [[self-report-measures|autoinformados]]; es posible que el estudiantado haya infrainformado su uso por razones de [[academic-integrity|integridad]]. Describe cómo usa estas herramientas un grupo capacitado, no lo que produce ese uso.
 
 **Evidencia de encuesta específica de cada fase en universidades públicas nigerianas.** [[okon-ai-tools-research-productivity-nigeria-2026|Okon et al. (2026)]] encuestaron a estudiantes de posgrado de universidades públicas de Nigeria sobre el uso de IA en la preparación, el análisis y la difusión de la investigación. Las tres fases se correlacionaron con la productividad autoinformada, pero solo las herramientas de la fase de difusión mantuvieron una asociación única; el estudio mide el progreso percibido y no la producción verificada.
+
+**Evidencia de encuesta nacional sobre la producción.** [[zhao-ai-research-productivity-graduate-2026|Zhao, Zhou y Zhang (2026)]] analizaron a 89.158 estudiantes de máster chinos y encontraron que, tras el ajuste, quienes usaban IA tenían alrededor de un 12% más de publicaciones esperadas. La asociación operaba principalmente a través de la participación en proyectos de investigación y no del crecimiento percibido de la capacidad, cuyo componente indirecto equivalía a aproximadamente una decimocuarta parte del correspondiente al proyecto. Como el diseño es transversal y la capacidad es autoinformada, el patrón describe quién publica junto al uso de IA y no qué produce ese uso.
 
 ## Búsqueda y recuperación de literatura
 

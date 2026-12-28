@@ -1,7 +1,7 @@
 ---
 title: Brecha digital
 created: "2026-09-28T21:03:34-04:00"
-updated: "2026-12-25T18:20:39-05:00"
+updated: "2026-12-28T08:02:50-05:00"
 connected_faqs: [equity-ethics-pedagogical-safety-research, ai-guidance-children-under-13]
 connected_resources: [public-ai-libraries]
 type: concept
@@ -13,7 +13,7 @@ connected_articles: [aaai2026-prompting-literacy-k12, adeniranye-ai-integration-
 connected_podcasts: [the-illusion-of-universal-access]
 connected_videos: [ai-in-education-equity]
 translation_of: concepts/digital-divide
-source_updated: "2026-12-21T19:00:02-05:00"
+source_updated: "2026-12-26T06:40:00-05:00"
 translation_note: "Esta es una traducción automática de la página en inglés y todavía no ha sido revisada por una persona hablante nativa."
 contributors: [editor]
 ai_assist:
@@ -40,6 +40,10 @@ ai_assist:
   - model: meituan/longcat-2.5:free
     role: translation
     date: "2026-11-23"
+    agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: translation
+    date: "2026-12-28"
     agent: hermes-agent
 ---
 
@@ -81,6 +85,8 @@ El estudiantado húngaro usa la IA ampliamente, pero el de secundaria la usa con
 - **Desagregue el uso, no solo el acceso.** [[raut-ai-rural-education-india-2026|La revisión integradora de Raut]] informa de que entre adolescentes rurales de India de 14 a 16 años, el 85,5% de los chicos y el 79,4% de las chicas dijeron que podían usar un teléfono inteligente, de modo que la disponibilidad en el hogar subestima una brecha de género en el uso práctico.
 
 - **El nivel de recursos determina a qué IA llega un aula.** Una revisión de alcance sobre la IA en la [[medical-education|educación médica]] encontró que los entornos de bajos ingresos informaban de herramientas conversacionales accesibles como Snapchat AI para tareas y preparación de exámenes, mientras que los entornos con más recursos desplegaban sistemas especializados, entre ellos herramientas de cribado prenatal, plataformas de enseñanza con casos virtuales y sistemas de apoyo clínico ([[ma-ai-medical-education-lmic-2026|Ma et al. (2026)]]). Las barreras señaladas, entre ellas la disponibilidad de infraestructura, el acceso a la red, la [[privacy|privacidad]] de los datos y la adaptación lingüística, se sitúan en el primer y el segundo nivel de la brecha y no solo en la capacidad del modelo, lo que convierte esto en una cuestión de [[equity-in-ai-education|equidad]] tanto como técnica.
+
+**Las barreras procedimentales persisten para las personas mayores incluso con apoyo.** En siete talleres comunitarios organizados por universidades en Hangzhou, [[wang-older-adults-generative-ai-barriers-2026|Wang y Lu (2026)]] codificaron 51 registros manuscritos de entrevistas de 27 adultos de 55 a 76 años. Treinta registros declaraban una barrera explícita de tarea, la más frecuente la operación en varios pasos o el recuerdo de pasos, mientras que muchos de los demás seguían mostrando guía activa u operación conjunta. Los autores separan el control de la interfaz de los objetivos de la tarea: los participantes elegían temas y juzgaban las salidas mientras los voluntarios leían, escribían o hacían clic, de modo que la operación delegada no significaba ausencia de agencia.
 
 ## La IA profundiza las brechas (y puede cerrarlas)
 

@@ -2,14 +2,14 @@
 connected_resources: [mglearn]
 title: Aprendizaje multilingüe
 created: "2026-09-28T19:10:33-04:00"
-updated: "2026-12-25T18:20:39-05:00"
+updated: "2026-12-28T08:02:50-05:00"
 type: concept
 technology: [llm]
 ethics: [culturally-relevant-pedagogy, digital-divide, equity-in-ai-education, global-south, inclusive-learning, multilingual-learning]
 discipline: [language learning]
 confidence: medium
 translation_of: concepts/multilingual-learning
-source_updated: "2026-12-21T06:13:49-05:00"
+source_updated: "2026-12-27T09:12:13-05:00"
 translation_note: "Esta es una traducción automática de la página en inglés y todavía no ha sido revisada por una persona hablante nativa."
 contributors: [editor]
 ai_assist:
@@ -28,6 +28,10 @@ ai_assist:
   - model: meituan/longcat-2.5:free
     role: translation
     date: "2026-11-23"
+    agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: translation
+    date: "2026-12-28"
     agent: hermes-agent
 connected_concepts: [differential-effects-across-learner-groups, language-learning, llm, equity-in-ai-education, global-south, digital-divide, culturally-relevant-pedagogy, inclusive-learning, generative-ai]
 connected_articles: [ai-scoring-language-bias-physics, bilingual-llm-lecture-companion-srl-2026, bush-quadrilingual-code-switching-conversational-ai-2026, genai-chatbots-language-learning-affordances-review-2026, iks-instruct-dataset-indian-knowledge, kutti-ai-voice-first-learning-companion, llm-comparative-judgment-writing-screening-2026, llm-cultural-relevance-k12, multilingual-adaptive-learning-nigeria-2026, scaffolding-critical-engagement-genai-minority-students, structural-silence-underrepresented-language-ai-2026, wang-lote-teachers-generative-ai-engagement-2026, xiao-k12-teachers-genai-cultural-distance-2026, broughton-ai-coaching-teacher-efficacy-multilingual-2026, bakken-writing-communities-driven-cross-linguistic-2026, paul-theory-practice-human-synergy-ethical-2026, wan-digital-scaffolding-minority-language-learners-2026, cantero-sandoval-bakhtinian-framework-multilingual-writing-2026]
@@ -86,6 +90,8 @@ El inglés domina incluso allí donde se usan a diario cuatro lenguas. Entre 42 
 Las preocupaciones multilingües también afectan a la [[automated-assessment|evaluación automatizada]]: [[ai-scoring-language-bias-physics|la calificación con IA puede mostrar sesgo lingüístico]] (por ejemplo, en [[physics-education|física]]), penalizando a quienes no son hablantes nativos. Garantizar que las herramientas de evaluación sean justas entre lenguas forma parte de la [[assessment-validity|validez de la evaluación]].
 
 El juicio comparativo basado en LLM es un caso en el que el sesgo siguió la línea base humana y no al modelo: las puntuaciones de [[writing-education|escritura]] informativa de los cursos 3.º a 6.º convergieron con las [[rubrics|rúbricas]] de los investigadores (r = .59–.73) y mostraron patrones de sesgo predictivo para quienes aprenden en varias lenguas similares a los de la calificación humana, sin evidencia de que una mayor capacidad o coste del modelo mejorara la validez ([[llm-comparative-judgment-writing-screening-2026|Mercer y Reed (2026)]]).
+
+La evaluación de la escritura plantea el mismo problema a quienes aprenden en varias lenguas, pero de otra forma. Cantero Sandoval (2026) propone un marco bajtiniano en el que los sistemas generativos empujan la evaluación hacia formas estandarizadas, mientras que el juicio responsable del profesorado preserva el significado pragmático, la voz autoral y los repertorios multilingües; un piloto exploratorio con 62 maestros en formación de primaria en España sirvió de base para el marco. El marco trata esas tres dimensiones como aquello que la evaluación generativa puede aplanar, y sitúa el juicio interpretativo del docente, y no la puntuación del modelo, como contrapeso ([[cantero-sandoval-bakhtinian-framework-multilingual-writing-2026|Cantero Sandoval (2026)]]).
 
 ## Implicaciones para la práctica
 
