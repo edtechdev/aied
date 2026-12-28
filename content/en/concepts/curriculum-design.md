@@ -1,7 +1,7 @@
 ---
 title: Curriculum Design
 created: "2026-06-02T10:44:35-04:00"
-updated: "2026-12-22T09:43:59-05:00"
+updated: "2026-12-28T07:31:03-05:00"
 type: concept
 connected_faqs: [incorporating-ai-literacy, skills-before-delegating-to-ai]
 foundations: [ai-literacy, curriculum-design, learning-design, teacher-role]
@@ -14,7 +14,7 @@ confidence: high
 connected_resources: [intelligent-textbooks, learning-commons]
 reviewed_by: [editor]
 connected_concepts: [pedagogical-partnerships, business-education, learning-design, ai-literacy, scaffolding, educational-development, teacher-role, higher-ed, k-12, stem-education, cs-education, generative-ai, agentic-ai, metacognition, prompt-engineering, collaborative-learning, pedagogy, recommender-systems-and-learning-paths, prerequisite-skills, cognitive-offloading, prior-knowledge, deskilling]
-connected_articles: [ai-assisted-se-curriculum-syllabus-analysis-2026, ai-modeling-problem-generation-platform-2026, ai-particle-physics-education-redesign-2026, ai-video-dual-gatekeeping-2026, ase-26-agentic-software-engineering-curriculum, bursic-ai-residency-education-curriculum-2026, caruana-pre-university-ai-education-slr-2026, computing-assessment-genai-workshop-report-2026, critical-media-literacy-education-2026, curriculum-as-code-instructional-design-2026, finkelstein-principled-ai-education-2025, genai-curriculum-analytics-mapping-higher-ed-2026, hingle-collaborative-ai-literacy-2025, icet-ml-education-trust-2026, ithaka-sr-ai-skills-college-graduates-2026, karaismailoglu-ai-lesson-plans-science-experts-2026, kharbach-k12-ai-literacy-frameworks-scoping-review-2026, learnai-just-in-time-ai-cocreation-university-2026, lee-ai-convergence-curriculum-korean-university-2026, luo-tahir-chatgpt-steam-lesson-planning-2026, mcinnes-salvaging-constructive-alignment-genai-2026, mechanical-engineering-ai-curriculum-2026, niri-steam-ai-literacy-review-2026, refrain-amplify-genai-curriculum-2026, reshaping-cs-education-genai, rewriting-curriculum-genai-pedagogy-2026, rodafinos-llm-curriculum-audit-2026, rook-plumb-genai-curricula-student-insights-2026, the-scaffolded-ai-literacy-sail-framework-results-of-a-delphi-study-for-equitabl, tracing-genai-literacy-interaction-patterns, workforce-readiness-smart-manufacturing-wrl-2026, ying-genai-journalism-assessment-2026, zhou-constructive-alignment-genai-business-2026, polanco-dewitte-curriculum-tailoring-premium-2025, dombrovskis-ed-ai-how-course-development-2026, fudge-teaching-machine-learning-electrical-engineering-2025, valenzuela-ibarra-bottleneck-skills-curricular-design-2026, schweid-governed-generation-grade6-math-2026, pei-auditing-mathematics-curriculum-era-scientific-2026, chen-core-literacies-ai-age-2026]
+connected_articles: [ai-assisted-se-curriculum-syllabus-analysis-2026, ai-modeling-problem-generation-platform-2026, ai-particle-physics-education-redesign-2026, ai-video-dual-gatekeeping-2026, ase-26-agentic-software-engineering-curriculum, bursic-ai-residency-education-curriculum-2026, caruana-pre-university-ai-education-slr-2026, computing-assessment-genai-workshop-report-2026, critical-media-literacy-education-2026, curriculum-as-code-instructional-design-2026, finkelstein-principled-ai-education-2025, genai-curriculum-analytics-mapping-higher-ed-2026, hingle-collaborative-ai-literacy-2025, icet-ml-education-trust-2026, ithaka-sr-ai-skills-college-graduates-2026, karaismailoglu-ai-lesson-plans-science-experts-2026, kharbach-k12-ai-literacy-frameworks-scoping-review-2026, learnai-just-in-time-ai-cocreation-university-2026, lee-ai-convergence-curriculum-korean-university-2026, luo-tahir-chatgpt-steam-lesson-planning-2026, mcinnes-salvaging-constructive-alignment-genai-2026, mechanical-engineering-ai-curriculum-2026, niri-steam-ai-literacy-review-2026, refrain-amplify-genai-curriculum-2026, reshaping-cs-education-genai, rewriting-curriculum-genai-pedagogy-2026, rodafinos-llm-curriculum-audit-2026, rook-plumb-genai-curricula-student-insights-2026, the-scaffolded-ai-literacy-sail-framework-results-of-a-delphi-study-for-equitabl, tracing-genai-literacy-interaction-patterns, workforce-readiness-smart-manufacturing-wrl-2026, ying-genai-journalism-assessment-2026, zhou-constructive-alignment-genai-business-2026, polanco-dewitte-curriculum-tailoring-premium-2025, dombrovskis-ed-ai-how-course-development-2026, fudge-teaching-machine-learning-electrical-engineering-2025, valenzuela-ibarra-bottleneck-skills-curricular-design-2026, schweid-governed-generation-grade6-math-2026, pei-auditing-mathematics-curriculum-era-scientific-2026, chen-core-literacies-ai-age-2026, badiuzzaman-human-ai-subject-mapping-higher-education-2026]
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
     role: revision
@@ -43,6 +43,10 @@ ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1214
     role: revision
     date: "2026-12-22"
+    agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-28"
     agent: hermes-agent
 
 ---
@@ -157,6 +161,8 @@ Consider a program that expects students to interpret survey findings in a capst
 | Capstone | Decide which recommendation the evidence supports. | Let students critique an AI draft. Ask them to explain how a different response pattern would change their recommendation. |
 
 Write the permission beside the decision it covers. For example, “You may use AI to format your table. Identify the denominator yourself and explain how you treated missing responses.” The next instructor can check [[prior-knowledge|what students bring]] with a brief unfamiliar example.
+
+Badiuzzaman (2026) argues that permission rules arrive too late because they decide cases one assessment at a time. [[badiuzzaman-human-ai-subject-mapping-higher-education-2026|His Human-AI Subject Mapping Model]] asks a subject team to start with what students must learn independently, which generative AI capability the profession expects, and which cognitive work may be delegated. Eight layers connect human foundations, AI literacy, delegation boundaries, judgment, authentic practice, evidence, ethics, and equity; a matrix then maps independent, AI-assisted, and AI-collaborative modes onto Bloom's processes. The framework is conceptual and its worked example is a proposed design, not a tested curriculum.
 
 If students have always received the denominator, they may never have learned to choose it. Before calling the problem [[deskilling|deskilling]], look for an earlier independent attempt. Agree on when to reduce [[scaffolding|scaffolding]] and what evidence would justify doing so.
 
