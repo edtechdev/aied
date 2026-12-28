@@ -1,7 +1,7 @@
 ---
 title: Open Source
 created: "2026-07-28T10:44:35-04:00"
-updated: "2026-12-21T13:56:52-05:00"
+updated: "2026-12-28T12:50:50-05:00"
 type: concept
 connected_faqs: [making-ai-better-at-supporting-learning]
 foundations: [agentic-ai, ai-education, curriculum-design]
@@ -15,7 +15,7 @@ connected_resources: [claw-ed, education-agent-skills, lesson-md, liascript, onm
 methods: [benchmark]
 reviewed_by: [editor]
 connected_concepts: [open-education, intelligent-tutoring, llm-training-and-fine-tuning, adaptive-learning, edtech-platform, privacy, regulation, governance, agentic-ai, automated-assessment, benchmark, knowledge-tracing, rag, pedagogical-safety, sustainability, research-methods-aied, writing-education, academic-integrity, educational-technology-developers]
-connected_articles: [shen-sustainable-ai-knowledge-base-cs-education-2026, singh-eduqwen-pedagogical-rl-2026, lata-ferpa-compliant-local-llm-autograder, programming-its, aiawe-automated-writing-evaluation, stanbkt-bayesian-knowledge-tracing, zhao-deeptutor-agentic-personalized-tutoring-2026, vismatic-secure-sandbox-cs-education, kar-mathbuddy-affective-math-tutoring-2025, cdpk-pedagogy-benchmark-llms, astra-multi-agent-tutoring-benchmark-2026, mllm-scientific-visualization-literacy, iks-instruct-dataset-indian-knowledge, aied-carbon-footprint-reporting, egai-power-systems-education, mooc-to-maic, agentic-ai-education-scoping-review, yu-academiclaw-student-challenges-ai-agents-2026, omniedu-open-educational-foundation-models-2026, garcia-lopez-optimize-open-exploratory-experimental-computational-2026]
+connected_articles: [shen-sustainable-ai-knowledge-base-cs-education-2026, singh-eduqwen-pedagogical-rl-2026, lata-ferpa-compliant-local-llm-autograder, programming-its, aiawe-automated-writing-evaluation, stanbkt-bayesian-knowledge-tracing, zhao-deeptutor-agentic-personalized-tutoring-2026, vismatic-secure-sandbox-cs-education, kar-mathbuddy-affective-math-tutoring-2025, cdpk-pedagogy-benchmark-llms, astra-multi-agent-tutoring-benchmark-2026, mllm-scientific-visualization-literacy, iks-instruct-dataset-indian-knowledge, aied-carbon-footprint-reporting, egai-power-systems-education, mooc-to-maic, agentic-ai-education-scoping-review, yu-academiclaw-student-challenges-ai-agents-2026, omniedu-open-educational-foundation-models-2026, garcia-lopez-optimize-open-exploratory-experimental-computational-2026, lin-open-source-llms-education-review-2026]
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1214
     role: revision
@@ -24,6 +24,10 @@ ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
     role: revision
     date: "2026-12-21"
+    agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-28"
     agent: hermes-agent
 ---
 
@@ -73,6 +77,7 @@ The case for the resource itself is a different argument. Whether a machine-writ
 ## Benefits and burdens
 
 - **Burdens.** Local hosting requires hardware and expertise many institutions do not have; quality and [[pedagogical-safety|safety]] are not guaranteed out of the box — open models may trail human baselines on specific literacies ([[mllm-scientific-visualization-literacy|Phuoc et al., 2026]]) and quantization raises hallucination rates unless mitigated ([[shen-sustainable-ai-knowledge-base-cs-education-2026|Shen et al. (2026)]]); someone must maintain the system after publication ([[programming-its|Deriyeva et al. (2026)]] documents a small PhD-student team, work-in-progress security exposure, and a substantial compliance burden); and an open license is a permission, not a working product. The maintenance that keeps a released system usable falls to whichever [[educational-technology-developers|educational technology developers]] built it, and their funding and incentives decide whether a forkable repository, a maintained product, or neither is what an institution inherits when the grant ends.
+- **Evidence on learning is still thin.** A narrative review of 10 empirical studies of open-source LLM use in education found that the advantage authors claimed was mostly at the deployment layer — local control, auditability, version pinning — while only one study measured learning and it found lower quiz scores after LLM support ([[lin-open-source-llms-education-review-2026|Lin et al., 2026]]). The review asks studies to report configuration, boundaries, logging, and adjudication so implementation claims can be compared.
 
 ## Implications for Practice
 
