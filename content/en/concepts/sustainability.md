@@ -1,7 +1,7 @@
 ---
 title: Sustainability
 created: "2026-08-28T14:40:00-04:00"
-updated: "2026-12-21T18:30:43-05:00"
+updated: "2026-12-29T08:15:04-05:00"
 connected_podcasts: [learnification-trap]
 connected_videos: [critiques-of-ai-in-education]
 connected_resources: [learn-with-ai]
@@ -15,7 +15,7 @@ confidence: high
 institutions: [educational-policy-ai, governance]
 reviewed_by: [editor]
 connected_concepts: [ethics, governance, ai-education, higher-ed, k-12, teacher-education, teacher-role, learning-design, engineering-education, critical-thinking, cognitive-offloading, agency, open-source, critiques-of-ai-in-education]
-connected_articles: [lim-ai-wearables-environmental-empathy-2024, gillette-partnership-ethics-genai-higher-education-2026, daniel-ai-sustainability-scoping-review-2026, alsuhaymi-sustainable-education-ai-digitalization-2026, liu-ai-sustainable-engineering-education-2026, riandi-teacher-ai-green-energy-education-2026, talebzadeh-ai-green-education-2026, shen-sustainable-ai-knowledge-base-cs-education-2026, llm-environmental-impact-student-usage-2026, zhu-e3-hot-embodied-intelligence-sustainable-learning, komodromos-generative-ai-pedagogical-sustainability-2026, de-koning-greening-genai-higher-education-2026, alqurni-sustainable-adoption-artificial-intelligence-metaverse-2026, pinzon-salazar-integrating-gamification-artificial-intelligence-sustainability-2026]
+connected_articles: [lim-ai-wearables-environmental-empathy-2024, gillette-partnership-ethics-genai-higher-education-2026, daniel-ai-sustainability-scoping-review-2026, alsuhaymi-sustainable-education-ai-digitalization-2026, liu-ai-sustainable-engineering-education-2026, riandi-teacher-ai-green-energy-education-2026, talebzadeh-ai-green-education-2026, shen-sustainable-ai-knowledge-base-cs-education-2026, llm-environmental-impact-student-usage-2026, zhu-e3-hot-embodied-intelligence-sustainable-learning, komodromos-generative-ai-pedagogical-sustainability-2026, de-koning-greening-genai-higher-education-2026, alqurni-sustainable-adoption-artificial-intelligence-metaverse-2026, pinzon-salazar-integrating-gamification-artificial-intelligence-sustainability-2026, dewa-thinking-acting-rationally-hcai-sustainability-2026]
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1214
     role: revision
@@ -32,6 +32,10 @@ ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
     role: revision
     date: "2026-12-21"
+    agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-29"
     agent: hermes-agent
 ---
 > **Sustainability** — the intersection of two concerns: how AI can be used *for* sustainability outcomes in education (AI for sustainability, including Education for Sustainable Development and green education), and how to make AI itself *sustainable* (sustainable AI, reducing the environmental, ethical, and social footprint of AI systems in education). As both users and developers of AI, educational institutions must advance environmental and social goals while ensuring responsible, ethical AI use.
@@ -84,6 +88,8 @@ The second pathway concerns AI's own footprint in educational settings:
 Gamification and AI in sustainability education need a theory of purpose, not only points. [[pinzon-salazar-integrating-gamification-artificial-intelligence-sustainability-2026|Pinzón-Salazar et al. (2026)]] present a conceptual analysis synthesizing household energy apps to corporate simulations and propose a framework with education as the transformative core where gamification, AI and sustainability meet. They distinguish instrumental gamification, aiming at compliance through rewards, from transformative gamification, aiming at critical consciousness and intrinsic commitment. Evidence rests on short, self-reported, pre-post designs, and the illustrative course case is descriptive. The framework is untested against outcome data.
 
 A related strand frames sustainability not only as an environmental or institutional concern but as a property of learning itself. The wider argument that this reframing serves particular interests is gathered under [[critiques-of-ai-in-education|Critiques of AI in Education]]. [[zhu-e3-hot-embodied-intelligence-sustainable-learning|Zhu et al. (2026)]] argue AI-assisted learning risks cognitive outsourcing and detachment from authentic contexts, proposing frameworks (E3-HOT) for **sustainable learning** — learning that persists, transfers, and remains connected to real problems rather than being short-circuited by [[cognitive-offloading|cognitive offloading]]. This connects sustainability to [[agency|agency]] and [[critical-thinking|critical thinking]].
+
+A preprint proposes a related model for keeping AI use sustainable in higher education. Dewa (2026) describes HCAI-RTA, which links AI literacy and critical thinking to responsible AI use and sustainable outcomes, and reports three learner clusters in a public Kaggle dataset ([[dewa-thinking-acting-rationally-hcai-sustainability-2026|Dewa, 2026]]). The preprint is not peer-reviewed and reports no SEM path estimates, so its clusters and framework are hypotheses for local testing rather than evidence that literacy or governance produces sustainability.
 
 - **A gatekeeping account.** [[komodromos-generative-ai-pedagogical-sustainability-2026|Komodromos (2026)]] defines pedagogical sustainability as durable learning value produced under economic, social, environmental and institutional conditions that can be maintained, then makes that value a non-compensable gate rather than one pillar among five.
 
