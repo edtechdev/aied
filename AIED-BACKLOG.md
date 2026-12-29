@@ -7,7 +7,7 @@
 > **Scope of this file:** it lists work in progress only — articles whose full text is still being sought, and pages waiting on a source before their practice and limitations sections can be written. Candidates appear here only while they are being pursued, and no outcome is recorded; items judged unsuitable for the knowledge base are tracked outside this repository.
 
 **Last updated:** 2026-12-28
-**Total backlog:** 8 articles awaiting a full text · 5 candidates ranked for a later run · 52 truncated source texts awaiting PDFs · 19 pages awaiting a full text before their practice and limitations sections can be written
+**Total backlog:** 8 articles awaiting a full text · 7 candidates ranked for a later run · 52 truncated source texts awaiting PDFs · 19 pages awaiting a full text before their practice and limitations sections can be written
 
 ## Awaiting full text
 
@@ -38,6 +38,13 @@ In-scope candidates from the 2026-12-21..24 prefetch ranked worth ingesting but 
 In-scope candidates from the 2026-12-22..25 prefetch ranked worth ingesting but beyond the six-article cap; full texts are retrievable and open access.
 
 - [Implementing virtual reality in healthcare education: medical and nursing student perspectives on barriers, benefits, and integration strategies](https://doi.org/10.1186/s12909-026-11186-7) — DOI: 10.1186/s12909-026-11186-7
+
+## Ranked for a later run — 2026-12-29 (daily scan)
+
+In-scope candidates from the 2026-12-26..29 prefetch ranked worth ingesting but beyond the six-article cap; full texts are retrievable and open access.
+
+- [Organizational trust, psychological safety, and attitudes toward artificial intelligence in educational organizations: a mixed-methods study](https://doi.org/10.3389/fpsyg.2026.2008022) — DOI: 10.3389/fpsyg.2026.2008022
+- [From constraint to innovation: low-cost artificial intelligence, robotics, and critical AI literacy for educational equity in the Global South](https://doi.org/10.3389/feduc.2026.1951434) — DOI: 10.3389/feduc.2026.1951434
 
 ## Backlog cleared — 2026-12-23
 

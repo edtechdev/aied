@@ -1,7 +1,7 @@
 ---
 title: Productive Failure
 created: "2026-08-23T08:25:00-04:00"
-updated: "2026-12-15T07:57:47-05:00"
+updated: "2026-12-29T04:52:00-05:00"
 type: concept
 foundations: [cognitive-offloading]
 pedagogy: [desirable-difficulties, inquiry-based-learning, learning-theories, metacognition, problem-based-learning, scaffolding]
@@ -10,7 +10,7 @@ assessment: [feedback, learning-gains]
 confidence: high
 reviewed_by: [editor]
 connected_concepts: [pedagogical-patterns, constructivist, learning-theories, desirable-difficulties, problem-based-learning, case-based-learning, inquiry-based-learning, metacognition, cognitive-offloading, scaffolding, feedback, prior-knowledge, transfer-of-learning, socratic-method, critical-thinking, human-ai-collaboration, hallucination-risk, ai-ed-evaluation, learning-gains, student-engagement]
-connected_articles: [kim-ai-productive-failure-adult-2026, puech-pedagogical-steering-llm-productive-failure-2025, rhaimi-productivemath-2025, wang-safety-gap-productive-struggle-2026, lukesova-clue-before-correction-2026, pedagogy-ai-mistakes, bassner-performance-learning-dissociation-ai-programming-2026, shen-ai-skill-formation-2026, cao-one-layer-two-layer-ai-feedback-2026, error-based-instruction-challenge-ai-stem-2026]
+connected_articles: [kim-ai-productive-failure-adult-2026, puech-pedagogical-steering-llm-productive-failure-2025, rhaimi-productivemath-2025, wang-safety-gap-productive-struggle-2026, lukesova-clue-before-correction-2026, pedagogy-ai-mistakes, bassner-performance-learning-dissociation-ai-programming-2026, shen-ai-skill-formation-2026, cao-one-layer-two-layer-ai-feedback-2026, error-based-instruction-challenge-ai-stem-2026, anke-self-first-ai-music-theory-2026]
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
     role: revision
@@ -72,6 +72,9 @@ A major theme in the [[research-methods-aied|research]] is the tension between A
 - **The risk: AI erases the struggle.** Overly "helpful," Oracle-style AI that supplies answers directly can eliminate the productive struggle necessary for schema construction, creating what [[wang-safety-gap-productive-struggle-2026|Wang & Shan (2026)]] call the **Safety Gap** — the divergence between a student's AI-assisted performance and their internal, unassisted capability. This connects to [[cognitive-offloading|cognitive offloading]]: AI that substitutes for effort erodes the very capacities education builds.
 - **The design response: AI that scaffolds struggle.** [[kim-ai-productive-failure-adult-2026|Kim et al. (2026)]] derive five design principles for AI supporting productive-failure-based learning ([[human-ai-collaboration|human-AI collaboration]], [[usability-research|usability]], reflective design, emotional design, open knowledge), emphasizing that AI should preserve struggle while offering non-directive support. [[puech-pedagogical-steering-llm-productive-failure-2025|Puech et al. (2025)]] show [[llm|LLM]] tutors can be *steered* to follow productive-failure pedagogy (withhold solutions, elicit multiple attempts), at the cost of perceived helpfulness. CoMeT (Hou et al. 2026) prices that cost and locates the middle. Its escalating tutor was 0.42 scale points more frustrating than the tutor that answered on request (p < .001) and 0.29 less frustrating than the one that only asked questions (p = .011). Distress was detected in 8.4% of its sessions against 16.0% under the withholding tutor, and it surrendered the full answer in 6.1% of sessions. A floor that opens on an explicit statement of giving up rather than on frustration follows from the same design — without one, the learners who most need the demand route around it.
 - **Withholding cost neither frustration nor motivation — only preference.** A three-arm [[rct|RCT]] found a hint-withholding tutor matched unrestricted ChatGPT on frustration reduction and was the only arm to raise intrinsic motivation, yet students rated the answer-giving tool easier (p = .003) and more helpful (p = .004) ([[bassner-performance-learning-dissociation-ai-programming-2026|Bassner et al. (2026)]]).
+
+**A five-wave music-theory trial puts the attempt-first sequence against immediate access with delayed transfer.** In 330 students, a self-first package (10 minutes alone, a locked answer, then 20 minutes with AI) produced unaided near-transfer scores 8.70 to 14.29 points above immediate access across three waves and a delayed advantage of 5.31 points. Because the packages also differed in AI time and answer locking, the gain belongs to the package, not to the first attempt alone ([[anke-self-first-ai-music-theory-2026|Anke, Keqi, and Gen (2026)]]).
+
 - **AI as a tool for PF design:** [[rhaimi-productivemath-2025|ProductiveMath]] uses [[generative-ai|generative AI]] to help teachers create high-quality PF problems — addressing the challenge that designing productive-failure activities is effortful.
 - **AI-generated errors as provocations:** the [[pedagogy-ai-mistakes|pedagogy of AI mistakes]] deliberately leverages AI errors and [[hallucination-risk|hallucinations]] as [[teacher-role|teaching]] tools, aligning with productive-failure thinking by treating erroneous output as a cognitive provocation.
 
