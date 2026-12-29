@@ -35,7 +35,7 @@ verified: [citation, numbers]
 
 > **Synthesis:** Al-Ssaftly (2026) proposes Q5-GSE, a Policy-as-Code architecture for AI-driven learning in University 5.0, synthesizing 39 studies and ISO 21001. The working paper links [[adaptive-learning|adaptive learning]], [[learning-analytics|learning analytics]], and [[generative-ai|generative AI]] to four governance pillars: human-driven pedagogy, executable guardrails, ethical assessment and transparency, and continuous quality assurance. It specifies audit indicators across six domains, testable propositions, and a phased roadmap aimed at MENA and emerging-economy public universities. Its central claim is that [[governance|governance]] must move from static policy documents into LMS configurations, disclosure rules, logging, and [[institutional-ai-infrastructure|institutional infrastructure]]; without that, AI intensifies cognitive offloading, algorithmic bias, surveillance, and a policy–practice gap. The paper reports no primary data, so [[privacy|privacy]], equity, and auditability remain design commitments, not demonstrated outcomes.
 
-*This page summarizes a conceptual working paper. It reports no new data: the 24-indicator architecture and five propositions remain to be tested empirically.*
+*The working paper is a conceptual synthesis and reports no primary data: the 24-indicator architecture and five propositions remain to be tested empirically.*
 
 ## Key Findings
 

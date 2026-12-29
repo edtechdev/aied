@@ -35,7 +35,7 @@ verified: [citation, numbers]
 
 > **Synthesis:** Motin (2026) reports a Finnish bachelor's thesis on how AI tools affect software-engineering studies, drawing on 23 written survey responses and five interviews with industry professionals who recruit or mentor graduates. Respondents described heavy AI use among juniors, declining manual debugging and architectural understanding, and a shift in hiring toward scenario-based and “why” questions. The thesis argues that [[vibe-coding|vibe coding]] and early over-reliance on [[generative-ai|generative AI]] and [[llm|large language models]] encourage [[cognitive-offloading|cognitive offloading]] and surface learning, weakening the [[critical-thinking|critical thinking]] and [[assessment|assessment]] practices needed for production work. It recommends teaching manual coding and debugging first, then adding structured agentic workflows, and warns that graduates must be able to explain their systems. The evidence comes from industry perceptions, not direct measurement of student learning.
 
-*This page summarizes a bachelor's thesis with a small industry sample. It reports perceptual evidence, not a controlled study of student learning.*
+*The thesis uses a small industry sample and reports perceptual evidence, not a controlled study of student learning.*
 
 ## Key Findings
 

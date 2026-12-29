@@ -1,7 +1,7 @@
 ---
 title: "From generative assistant to critical interlocutor: how the role of generative AI shapes critical thinking disposition in higher arts education – a randomized controlled trial"
-created: "2026-12-29T04:33:00-05:00"
-updated: "2026-12-29T04:33:00-05:00"
+created: "2026-12-29T04:18:56-05:00"
+updated: "2026-12-29T04:18:56-05:00"
 published: "2026-12-28"
 type: article
 authors: ["Wang, X.", "Liu, H.", "Zhen, W."]

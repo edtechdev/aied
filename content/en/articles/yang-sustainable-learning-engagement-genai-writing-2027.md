@@ -35,7 +35,7 @@ verified: [citation, numbers]
 
 > **Synthesis:** Yang et al. (2027) surveyed 494 students at Assumption University in Thailand and used PLS-SEM and fsQCA to distinguish delegating writing production from delegating quality judgments in [[generative-ai|GenAI]]-assisted academic writing. Generative task delegation, [[feedback-literacy|feedback literacy]], and perceived process accountability were positively associated with sustainable learning engagement directly and through evaluative engagement, whereas [[evaluative-judgment|evaluative judgment]] delegation showed negative associations. Evaluative engagement had the strongest direct association with sustainable learning engagement. The fsQCA identified three high- and three low-SLE configurations; low evaluative engagement recurred across low-SLE solutions. The authors interpret the pattern through [[cognitive-offloading|cognitive offloading]] and [[self-regulated-learning|self-regulated learning]]: producing a draft gives students material to appraise, while delegating quality decisions removes occasions to apply criteria. The cross-sectional design cannot establish temporal order.
 
-*This page summarizes a cross-sectional survey of one university. It reports self-reported associations and intentions, not observed learning gains or causal effects.*
+*The study surveys one university and reports self-reported associations and intentions, not observed learning gains or causal effects.*
 
 ## Key Findings
 

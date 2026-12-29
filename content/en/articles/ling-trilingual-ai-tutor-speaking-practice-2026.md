@@ -1,7 +1,7 @@
 ---
 title: "A trilingual AI tutor for speaking practice: integrating fine-tuned language models and phoneme-level pronunciation scoring for Malaysian learners"
-created: "2026-12-29T04:40:00-05:00"
-updated: "2026-12-29T04:40:00-05:00"
+created: "2026-12-29T04:18:56-05:00"
+updated: "2026-12-29T04:18:56-05:00"
 published: "2026-12-28"
 type: article
 authors: ["Ling, J. K.", "Selvaraj, K. R.", "Sim, D. Y. Y."]

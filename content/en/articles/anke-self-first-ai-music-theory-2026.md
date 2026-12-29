@@ -1,7 +1,7 @@
 ---
 title: "Self-first plus AI vs. immediate AI access in music-theory learning: unaided near transfer in a five-wave study"
-created: "2026-12-29T04:26:00-05:00"
-updated: "2026-12-29T04:26:00-05:00"
+created: "2026-12-29T04:18:56-05:00"
+updated: "2026-12-29T04:18:56-05:00"
 published: "2026-12-28"
 type: article
 authors: ["Anke, N.", "Keqi, H.", "Gen, L."]
