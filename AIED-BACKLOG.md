@@ -6,27 +6,19 @@
 >
 > **Scope of this file:** it lists work in progress only — articles whose full text is still being sought, and pages waiting on a source before their practice and limitations sections can be written. Candidates appear here only while they are being pursued, and no outcome is recorded; items judged unsuitable for the knowledge base are tracked outside this repository.
 
-**Last updated:** 2026-12-28
-**Total backlog:** 8 articles awaiting a full text · 7 candidates ranked for a later run · 52 truncated source texts awaiting PDFs · 19 pages awaiting a full text before their practice and limitations sections can be written
+**Last updated:** 2026-12-29
+**Total backlog:** 4 articles awaiting a full text · 7 candidates ranked for a later run · 52 truncated source texts awaiting PDFs · 19 pages awaiting a full text before their practice and limitations sections can be written
 
 ## Awaiting full text
 
-- [GenAI-Supported Mathematical Storytelling: How Deep is Optimal? A Three-Group Study of Cognitive Gains](https://doi.org/10.1007/978-3-032-29770-9_2) — DOI: 10.1007/978-3-032-29770-9_2
-  (Jingyuan Qiu, Sheng Chang, Wei Wei and Ziqi Chen, *Lecture Notes in Computer Science*, 2026) — Springer site was down on 2026-12-27, so full text could not be retrieved. Retry or supply the PDF.
-- [AI-Supported Digital Storytelling in University English for Specific Purpose Classes: An Experience Report on Classroom Use of ChatGPT and Mootion](https://doi.org/10.1007/978-3-032-21822-3_36) — DOI: 10.1007/978-3-032-21822-3_36
-  (Gregory Siy Ching, Chia-Wei Tang, Cheng-Ta Wu and Tsu-Chia Julia Hsu, *Advances in Science, Technology & Innovation*, 2026) — Springer site was down on 2026-12-27, so full text could not be retrieved. Retry or supply the PDF.
 - [Greater cognitive task delegation is associated with higher perceived dependence on generative AI among higher education students in Peru](https://www.frontiersin.org/journals/education/articles/10.3389/feduc.2026.2008741/full) — DOI: 10.3389/feduc.2026.2008741
-  (Micaela Crisalidad Ruiz Soto, Kelvin Baldomero Farfan Gutierrez, Karen Esteincin Cuba Vargas and Victor Mauro Arce Rojas, *Frontiers in Education*, 2026) — Frontiers served only the abstract; the PDF endpoint returned 422, so the full text could not be retrieved. Retry or supply the PDF.
+  (Micaela Crisalidad Ruiz Soto, Kelvin Baldomero Farfan Gutierrez, Karen Esteincin Cuba Vargas and Victor Mauro Arce Rojas, *Frontiers in Education*, 2026) — Frontiers serves only the abstract; the PDF endpoint returned 422, so the full text could not be retrieved. Retry or supply the PDF.
 - [Beyond AI-Improved Performance: A Learning Evidence Framework for AI-Supported Education](https://www.frontiersin.org/journals/education/articles/10.3389/feduc.2026.2015779/full) — DOI: 10.3389/feduc.2026.2015779
-  (Jianxi Yang, *Frontiers in Education*, 2026) — Frontiers served only the abstract; the PDF endpoint returned 422, so the full text could not be retrieved. Retry or supply the PDF.
+  (Jianxi Yang, *Frontiers in Education*, 2026) — Frontiers serves only the abstract; the PDF endpoint returned 422, so the full text could not be retrieved. Retry or supply the PDF.
 - [Impact of an Ambient AI Scribe-First Workflow on Clinical Note Quality Among Preclerkship Medical Students: Prospective Nonrandomized Counterbalanced Study](https://pubmed.ncbi.nlm.nih.gov/43227154/) — DOI: 10.2196/116661
-  (Yona Lei, Donald S. Wright, Gary Leydon, Ye Xu and Jaideep S. Talwalkar, *JMIR Medical Education*, 2026) — the JMIR article page returned 404 and the DOI resolved to an unavailable page; PubMed supplied only the abstract. Retry or supply the PDF.
-- [Governing AI-Driven Learning Environments in University 5.0: A Quality 5.0–Grounded Smart Education (Q5-GSE) Policy-as-Code Architecture](https://zenodo.org/records/25070973) — DOI: 10.5281/zenodo.25070973
-  (Bassam M. Al-Ssaftly, *Zenodo*, 2026) — Zenodo returned 403 due unusual traffic; the ResearchGate PDF link also returned 403. Retry or supply the PDF.
+  (Yona Lei, Donald S. Wright, Gary Leydon, Ye Xu and Jaideep S. Talwalkar, *JMIR Medical Education*, 2026) — the final paper is still in production. The accepted preprint is available in PDF, but its license prohibits redistribution; the final CC-BY version is needed. Retry or supply the published PDF.
 - [Different Aims, Different Positions: An Exploratory Mixed-Methods Study of the Social Acceptability of Artificial Intelligence in Education](https://www.frontiersin.org/journals/education/articles/10.3389/feduc.2026.2044682/full) — DOI: 10.3389/feduc.2026.2044682
-  (Alexandre Lepage and Florent Michelot, *Frontiers in Education*, 2026) — Frontiers served only the abstract; the PDF endpoint returned 422, so the full text could not be retrieved. Retry or supply the PDF.
-- [The impact of AI tools on software engineering studies and learning to program](https://www.theseus.fi/items/4d3439fe-aa3f-46aa-8a6b-a15e54267825)
-  (author metadata not retrieved, *Theseus*, 2026) — Theseus returned a Cloudflare 403 challenge, so the item page and PDF could not be opened. Retry or supply the PDF.
+  (Alexandre Lepage and Florent Michelot, *Frontiers in Education*, 2026) — Frontiers serves only the abstract; the PDF endpoint returned 422, so the full text could not be retrieved. Retry or supply the PDF.
 
 ## Ranked for a later run — 2026-12-24 (daily scan)
 
