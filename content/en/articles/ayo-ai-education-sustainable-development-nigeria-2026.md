@@ -54,7 +54,7 @@ These claims are connected to the international sustainable-development discours
 
 The paper identifies infrastructure, teacher preparation, funding, and awareness as conditions for adoption. It recommends that government and stakeholders invest in AI-related facilities and organize regular seminars, workshops, and conferences for teachers. It also urges that students be introduced to educational AI tools so they can use them for learning rather than only for shortcuts.
 
-The authors acknowledge that adoption is not automatic. Their discussion is consistent with the broader finding that [[educational-policy-ai|educational policy]] must address electricity, connectivity, data privacy, teacher competence, and institutional support. Unlike empirical studies in this corpus, however, the paper does not report implementation data from schools. Its recommendations should therefore be read as a policy agenda to be tested, not as evidence of what works in Nigerian classrooms.
+The authors acknowledge that adoption is not automatic. Their discussion is consistent with the broader finding that [[educational-policy-ai|educational policy]] must address electricity, connectivity, data privacy, teacher competence, and institutional support. The paper does not report implementation data from schools. Its recommendations should therefore be read as a policy agenda to be tested, not as evidence of what works in Nigerian classrooms.
 
 ## What this means for practice
 

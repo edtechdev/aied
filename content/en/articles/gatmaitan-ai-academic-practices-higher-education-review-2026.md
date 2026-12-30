@@ -46,7 +46,7 @@ verified: [citation, numbers]
 
 ## Review design
 
-The authors report following PRISMA 2020 guidance and restricting the corpus to peer-reviewed empirical studies and formal syntheses in higher education, published in English with full open access. They required articles in SCImago Q1 journals and searched five sources with a Boolean string covering artificial intelligence, higher education, tools, performance, governance, policy, and challenges. The initial search returned 4,162 records; screening, eligibility, and quality checks reduced this to 38 included studies.
+The authors report following PRISMA 2020 guidance and restricting the included studies to peer-reviewed empirical research and formal syntheses in higher education, published in English with full open access. They required articles in SCImago Q1 journals and searched five sources with a Boolean string covering artificial intelligence, higher education, tools, performance, governance, policy, and challenges. The initial search returned 4,162 records; screening, eligibility, and quality checks reduced this to 38 included studies.
 
 The review extracts technologies, learning outcomes, teaching methods, governance arrangements, and implementation barriers. It reports publication trends and synthesizes findings across four research questions: technologies in use, impacts on learning and teaching, institutional policy, and emerging opportunities and challenges. The authors do not report a meta-analysis or effect-size pooling; the synthesis is narrative and interpretive.
 
