@@ -1,18 +1,22 @@
 ---
 title: Network Analysis
 created: "2026-08-22T01:40:00-04:00"
-updated: "2026-12-15T07:57:47-05:00"
+updated: "2026-12-30T09:25:00-05:00"
 type: concept
 technology: [knowledge-graph, learning-analytics]
 confidence: high
 methods: [network-analysis, research-methods-aied]
 reviewed_by: [editor]
 connected_concepts: [learning-analytics, knowledge-graph, meta-analysis-systematic-review, student-modeling, student-engagement, collaborative-learning, metacognition, ai-literacy, scaffolding, feedback]
-connected_articles: [caeai-response-length-ai-ethics-education-2026, penny-transition-network-analysis-efl-writing-2026, tracing-genai-literacy-interaction-patterns, hao-human-ai-collaborative-problem-solving-cognition, misiejuk-cognitive-offloading-prompting-2026, youtube-frames-chatgpt-education, agency-gap-ai-writing, synthetic-educational-data-structural-fidelity-2026, dang-human-ai-collaboration-competency-2026]
+connected_articles: [caeai-response-length-ai-ethics-education-2026, penny-transition-network-analysis-efl-writing-2026, tracing-genai-literacy-interaction-patterns, hao-human-ai-collaborative-problem-solving-cognition, misiejuk-cognitive-offloading-prompting-2026, youtube-frames-chatgpt-education, agency-gap-ai-writing, synthetic-educational-data-structural-fidelity-2026, dang-human-ai-collaboration-competency-2026, saqr-transition-network-analysis-framework-2025]
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1214
     role: revision
     date: "2026-12-15"
+    agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: revision
+    date: "2026-12-30"
     agent: hermes-agent
 ---
 
@@ -38,6 +42,22 @@ Network analysis methods share a core premise: that the structure of connections
 - **Transition Network Analysis (TNA)** — models temporal sequences of discrete states (e.g., learner actions in a tutoring session) as a directed network, quantifying the probability of moving between states. TNA is used to reveal behavioral loops, pathways, and uptake dynamics in learner–AI interaction. ([[penny-transition-network-analysis-efl-writing-2026|Woollaston et al., 2026]])
 
 These differ from a **[[knowledge-graph|knowledge graph]]**, which is a data structure for representing and reasoning over facts (an ontology/triple store), not an analytical method for studying process or relationship structure.
+
+## Transition Network Analysis
+
+Transition Network Analysis (TNA) models the order of learning events. Each coded action or state becomes a node; a directed edge records the estimated probability of moving from one state to the next, and node pies show initial-state probabilities. The approach combines stochastic process mining with probabilistic graph representation, so a sequence analysis becomes a network that can be described, tested, and compared. TNA assumes a first-order Markov process: the next state depends on the current state, not the full history. ([[saqr-transition-network-analysis-framework-2025|Saqr et al., 2025]])
+
+### Estimation and analysis
+
+Analysts code event sequences, estimate initial and transition probabilities, and then use network measures to interpret the process. In-strength identifies states that receive many transitions; betweenness identifies states that bridge otherwise separate parts of a sequence; diffusion and edge centrality describe how events sustain or connect pathways. Community detection groups states that transition together; dyad and clique mining finds recurrent small configurations; clustering groups sessions with similar transition patterns; covariates can test whether clusters differ by achievement, course, or group size. Bootstrap resampling estimates edge stability, and the method is implemented in R packages such as tna and Nestimate. The [Dynalytics](https://dynasite.org/) ecosystem catalogues these packages alongside Python, JavaScript, and point-and-click tools for transition, co-occurrence, and psychological network analysis.
+
+### What the method reveals
+
+In Saqr et al.'s (2025) demonstration, 191 students in 24 groups contributed 10,543 coded chat interactions during a master-level computer science project. Understanding was the most central state, with task enactment (especially exploring and planning) and socio-emotional interaction dominating transitions; monitoring and adaptation were less frequent. Clustering identified four session types: exploration, consolidation, socio-emotional, and planning. Bootstrap validation removed 42 edges, including some that looked strong descriptively, showing why stable edges should be distinguished from fragile ones.
+
+### What TNA does not settle
+
+TNA describes transition structure, not learning. Transition probabilities can be unstable when states are rare; the transition matrix grows quickly with the number of states; and Markov assumptions of first-order dependence and stationarity may not hold for longer or time-varying processes. Out-strength always sums to one in a probability network, and centrality measures from social network analysis are not automatically transferable. TNA is most useful when paired with theory, reliable coding, and independent outcome measures; recent applications use it to examine learner–AI writing interactions and feedback uptake, where the sequence of requesting, evaluating, and revising matters more than the total number of prompts. ([[lopez-pernas-dynamic-patterns-student-ai-interaction-writing-2026|López-Pernas et al., 2026]]) ([[penny-transition-network-analysis-efl-writing-2026|Woollaston et al., 2026]])
 
 ## Network analysis in AI-in-education research
 
