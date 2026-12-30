@@ -6,8 +6,8 @@
 >
 > **Scope of this file:** it lists work in progress only — articles whose full text is still being sought, and pages waiting on a source before their practice and limitations sections can be written. Candidates appear here only while they are being pursued, and no outcome is recorded; items judged unsuitable for the knowledge base are tracked outside this repository.
 
-**Last updated:** 2026-12-29
-**Total backlog:** 4 articles awaiting a full text · 7 candidates ranked for a later run · 52 truncated source texts awaiting PDFs · 19 pages awaiting a full text before their practice and limitations sections can be written
+**Last updated:** 2026-12-30
+**Total backlog:** 4 articles awaiting a full text · 9 candidates ranked for a later run · 52 truncated source texts awaiting PDFs · 19 pages awaiting a full text before their practice and limitations sections can be written
 
 ## Awaiting full text
 
@@ -30,6 +30,13 @@ In-scope candidates from the 2026-12-21..24 prefetch ranked worth ingesting but 
 In-scope candidates from the 2026-12-22..25 prefetch ranked worth ingesting but beyond the six-article cap; full texts are retrievable and open access.
 
 - [Implementing virtual reality in healthcare education: medical and nursing student perspectives on barriers, benefits, and integration strategies](https://doi.org/10.1186/s12909-026-11186-7) — DOI: 10.1186/s12909-026-11186-7
+
+## Ranked for a later run — 2026-12-30 (daily scan)
+
+In-scope candidates from the 2026-12-27..30 prefetch ranked worth ingesting but beyond the six-article cap; full texts are retrievable and open access.
+
+- [Is AI for Humanity or Humanity for AI? A Multidimensional Framework for Assessing Human Benefits, Resource Costs, and Societal Risks](https://arxiv.org/abs/2612.45710) — arXiv:2612.45710
+- [Toward Calibrating Mental Models of LLM-Infused Search through Onboarding](https://arxiv.org/abs/2612.47068) — arXiv:2612.47068
 
 ## Ranked for a later run — 2026-12-29 (daily scan)
 

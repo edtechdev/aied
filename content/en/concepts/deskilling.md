@@ -1,7 +1,7 @@
 ---
 title: Deskilling
 created: "2026-11-28T16:29:16-05:00"
-updated: "2026-12-21T18:30:43-05:00"
+updated: "2026-12-30T04:30:00-05:00"
 type: concept
 foundations: [cognitive-offloading, curriculum-design]
 pedagogy: [cognitive-psychology, metacognition, prior-knowledge, transfer-of-learning, prerequisite-skills, scaffolding]
@@ -10,7 +10,7 @@ audience: [instructors, instructional designers, learners]
 level: [higher ed, secondary]
 confidence: medium
 connected_concepts: [cognitive-offloading, cognitive-surrender, prior-knowledge, transfer-of-learning, metacognition, mastery-learning, professional-training, lifelong-learning, vocational-education, empathy, evaluative-judgment, automation-bias, prerequisite-skills, scaffolding, curriculum-design, help-seeking]
-connected_articles: [akcaoglu-offloading-ladder-experience-2026, metacognitive-feedback-anti-deskilling-offloading-2026, cognitive-washout-ai-skill-decay-2026, diener-incentivizing-learning-ai-assisted-work-2026, ai-teammate-task-distribution-medical-training-2026, shastry-gray-empathy-offloading-2026, chatgpt-programming-performance-retention-ownership-2026, cognitive-commons-ai-expertise-regeneration, favero-critical-ai-tutors-empower-enslave-2025, davor-ai-supported-learning-higher-order-outcomes-2026, helpcoach-ai-help-seeking-scaffolding-2026, hahn-ai-worked-examples-physics-undergraduate-2026, zhao-genai-techno-efficacy-stress-cognitive-crafting-2026, ai-induced-deskilling-medicine-review-2025, surgical-trainees-ai-override-2026, summerfield-empirical-evidence-eight-ways-ai-impacting-2026, generative-ai-guardrails-harm-learning, uyar-dependency-educators-scale-development-validation-2026]
+connected_articles: [ai-induced-deskilling-medicine-review-2025, ai-teammate-task-distribution-medical-training-2026, akcaoglu-offloading-ladder-experience-2026, chatgpt-programming-performance-retention-ownership-2026, cognitive-commons-ai-expertise-regeneration, cognitive-washout-ai-skill-decay-2026, davor-ai-supported-learning-higher-order-outcomes-2026, diener-incentivizing-learning-ai-assisted-work-2026, favero-critical-ai-tutors-empower-enslave-2025, generative-ai-guardrails-harm-learning, gilly-skill-tolls-disability-deskilling-2026, hahn-ai-worked-examples-physics-undergraduate-2026, helpcoach-ai-help-seeking-scaffolding-2026, metacognitive-feedback-anti-deskilling-offloading-2026, shastry-gray-empathy-offloading-2026, summerfield-empirical-evidence-eight-ways-ai-impacting-2026, surgical-trainees-ai-override-2026, uyar-dependency-educators-scale-development-validation-2026, zhao-genai-techno-efficacy-stress-cognitive-crafting-2026]
 contributors: [editor]
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
@@ -114,6 +114,8 @@ Educator AI dependency can be measured as two self-reported factors, educational
 [[cognitive-washout-ai-skill-decay-2026|Yajee (2026)]] names what almost nobody has measured: what happens after the assistant is withdrawn for days or weeks. The paper proposes a washout curve with estimable parameters, four qualitative outcomes (elastic rebound, partial plateau, latent scaffold, over-recovery) and six falsifiable predictions. It reports no data of its own. [[favero-critical-ai-tutors-empower-enslave-2025|Favero's (2025) position paper]] set the vocabulary the later studies test, warning of a generation of cognitively atrophied [[learners|learners]] without offering evidence of one.
 
 Treat claims about permanent loss as predictions until that work exists. "Assistance displaces the practice that builds skill" is far better supported than "the skill is gone for good".
+
+The baseline itself assumes a learner who could do the task alone. An audit of 24 AI deskilling experiments found only one that recorded any disabled participant—three people in total—while 17 recorded gender and 18 age. The same unaided score can describe a barrier the tool was adopted to remove and call it lost skill ([[gilly-skill-tolls-disability-deskilling-2026|Gilly, 2026]]).
 
 ## Can AI build skill rather than remove it?
 
