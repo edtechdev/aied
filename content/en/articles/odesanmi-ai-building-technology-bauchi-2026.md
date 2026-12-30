@@ -1,7 +1,7 @@
 ---
 title: "Integration of Artificial Intelligence in Building Technology Trade in Technical Colleges in Bauchi State, Nigeria: Teachers' and Students' Perspectives"
 created: "2026-12-30T05:30:00-05:00"
-updated: "2026-12-30T05:30:00-05:00"
+updated: "2026-12-30T09:46:00-05:00"
 published: "2026"
 type: article
 authors: ["Atinuke Odesanmi"]
@@ -46,7 +46,7 @@ verified: [citation, numbers]
 
 ## Study design and sample
 
-The study examined AI integration in Building Technology Trade at the NTC III level in eight public technical colleges in Bauchi State. The population comprised 27 Building Technology teachers and 252 students, for 279 respondents. Using availability sampling, the researcher surveyed 20 teachers and 130 students, for a total of 150 completed questionnaires. The instrument was a 50-item questionnaire with a pilot test in three colleges in Gombe State (30 respondents), yielding a Cronbach's alpha of 0.89.
+The study examined AI integration in Building Technology Trade at the NTC III level in eight public [[vocational-education|technical colleges]] in Bauchi State. The population comprised 27 Building Technology teachers and 252 students, for 279 respondents. Using availability sampling, the researcher surveyed 20 teachers and 130 students, for a total of 150 completed questionnaires. The instrument was a 50-item questionnaire with a pilot test in three colleges in Gombe State (30 respondents), yielding a Cronbach's alpha of 0.89.
 
 The data were analyzed with means and standard deviations against a criterion mean of 3.00. The author notes that availability sampling is a non-probability method, with no random selection or proportionate allocation across colleges. This matters because respondents who were present during the researcher's visits may differ from those who were absent, and teachers and students were pooled in some analyses.
 

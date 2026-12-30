@@ -1,7 +1,7 @@
 ---
 title: "Privacy Matters: Mapping Data Protection Perceptions and Intention to Use Artificial Intelligence in Education"
 created: "2026-12-30T05:22:00-05:00"
-updated: "2026-12-30T05:22:00-05:00"
+updated: "2026-12-30T09:46:00-05:00"
 published: "2026-09-25"
 type: article
 authors: ["Sofia Anastasiadou", "Ioannis Kougias"]
@@ -46,7 +46,7 @@ verified: [citation, numbers]
 
 ## Model and sample
 
-The study proposed a conceptual model in which perceived data protection in AI relates to privacy concerns about AI and digital environments, which in turn relate to behavioral intention to use AI. Data were collected through a questionnaire and analyzed with partial least squares structural equation modeling. The sample consisted of 111 university students; 41 were women and 70 were men, 57 were aged 18–20, and most studied engineering or natural sciences.
+The study proposed a conceptual model in which perceived data protection in AI relates to privacy concerns about AI and digital environments, which in turn relate to behavioral intention to use AI. Data were collected through a questionnaire and analyzed with partial least squares structural equation modeling. The sample consisted of 111 [[higher-ed|university students]]; 41 were women and 70 were men, 57 were aged 18–20, and most studied engineering or natural sciences.
 
 The measures covered data protection in AI, [[privacy|privacy]] concerns in AI and digital environments, and behavioral intention to use [[generative-ai|AI]]. The authors report Cronbach's alpha, composite reliability, and average variance extracted values above conventional thresholds. They do not report a full structural fit table, confidence intervals for all paths, or a test of whether privacy concerns and intention might be causally ordered in the opposite direction.
 

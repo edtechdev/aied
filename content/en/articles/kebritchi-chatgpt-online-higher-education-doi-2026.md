@@ -1,7 +1,7 @@
 ---
 title: "Harnessing ChatGPT in online higher education: implications and teaching strategies through the lens of the diffusion of innovations theory"
 created: "2026-12-30T08:52:00-05:00"
-updated: "2026-12-30T08:52:00-05:00"
+updated: "2026-12-30T09:46:00-05:00"
 published: "2026"
 type: article
 authors: ["Mansureh Kebritchi", "Stella Smith", "Sonja Lamppa", "Aaron Kenneston", "Richard Schultz", "Arnetra Arrington", "Yuvonne Richmond", "Susan Ferebee", "Yvette Ghormley"]
@@ -52,9 +52,9 @@ Data came from written responses to an open-ended survey developed from diffusio
 
 ## Educational implications
 
-Three themes emerged for the first research question. **Decrease in student learning** captured concerns about over-reliance, loss of critical thinking and creativity, and plagiarism. Participants described students using ChatGPT to produce work without engaging the material, and some faculty tested the tool against plagiarism checkers to understand its capabilities.
+Three themes emerged for the first research question. **Decrease in student learning** captured concerns about over-reliance, loss of critical thinking and creativity, and [[academic-integrity|plagiarism]]. Participants described students using ChatGPT to produce work without engaging the material, and some faculty tested the tool against plagiarism checkers to understand its capabilities.
 
-**Impact on faculty pedagogy** covered the tension between efficiency and the human element. Participants noted that AI-generated feedback may miss nuance in subjective assessment and that faculty may need multiple assessment strategies. Some described bias in how faculty adopt AI and the need for consistent expectations. **Technological issues** included access and cost, outdated information, inconsistent responses, and privacy and security risks when student data are uploaded. One participant warned that subscription tiers could create "two classes of learners based on economic status."
+**Impact on faculty pedagogy** covered the tension between efficiency and the human element. Participants noted that AI-generated [[feedback|feedback]] may miss nuance in subjective assessment and that faculty may need multiple assessment strategies. Some described bias in how faculty adopt AI and the need for consistent expectations. **Technological issues** included access and cost, outdated information, inconsistent responses, and privacy and security risks when student data are uploaded. One participant warned that subscription tiers could create "two classes of learners based on economic status."
 
 The authors map these concerns to diffusion attributes: relative advantage is uncertain when learning loss is feared; complexity arises from assessment and policy questions; observability is weak when responsible use is not visible. The concerns are perceptions from a small faculty sample, not measured learning effects.
 

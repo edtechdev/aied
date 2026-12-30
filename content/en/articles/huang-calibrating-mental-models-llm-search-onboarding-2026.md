@@ -1,7 +1,7 @@
 ---
 title: "Toward Calibrating Mental Models of LLM-Infused Search through Onboarding"
 created: "2026-12-30T05:36:00-05:00"
-updated: "2026-12-30T05:36:00-05:00"
+updated: "2026-12-30T09:46:00-05:00"
 published: "2026-12-29"
 type: article
 authors: ["Oliver Huang", "Majeed Kazemitabaar", "April Wang"]
@@ -60,7 +60,7 @@ The authors argue that this sequence should make the harm feel personal and cons
 
 - **Instructors.** Teach LLM search as a selection process: have students compare answers to differently worded prompts and identify omitted evidence.
 - **Designers.** Show provenance and omissions, not only cited sources; consider an onboarding stage before high-stakes use.
-- **Librarians and writing centers.** Add prompt-comparison exercises to information literacy sessions, especially for contested topics.
+- **Librarians and writing centers.** Add prompt-comparison exercises to [[information-and-media-literacy|information literacy]] sessions, especially for contested topics.
 - **Researchers.** Test whether onboarding changes search behavior and beliefs, and whether effects persist or reduce polarisation.
 
 ## Limitations

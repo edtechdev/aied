@@ -1,7 +1,7 @@
 ---
 title: "Integrating agentic workflows and multimodality in education: a PRISMA systematic review"
 created: "2026-12-30T05:32:00-05:00"
-updated: "2026-12-30T05:32:00-05:00"
+updated: "2026-12-30T09:46:00-05:00"
 published: "2026-12-25"
 type: article
 authors: ["Selly Meliana", "M. Rifqi Dzaky Azhad", "Dessi Puji Lestari", "Bambang Riyanto Trilaksono"]
@@ -48,7 +48,7 @@ verified: [citation, numbers]
 
 The authors searched Scopus on 1 March 2026, limited publications to 2022 onward, and screened records in PRISMA stages. The final corpus comprised 24 peer-reviewed studies. Studies were required to combine [[agentic-ai|agentic]] and multimodal characteristics, although the paper notes that the operational definitions were not fully fixed before screening. Each included study was assigned to one of five functional categories and described along two dimensions: learner-signal richness and role-adaptation sophistication.
 
-The five categories were adaptive tutoring and personalized feedback (7 studies), multimodal sensing and learner-state detection (3), immersive and experiential learning environments (4), multi-agent coordination and [[scaffolding|scaffolding]] architectures (7), and content generation and learning-support utilities (3). The authors note that the categories overlap in practice: a tutor may sense affect, coordinate sub-agents, and generate content at once.
+The five categories were [[intelligent-tutoring|adaptive tutoring]] and personalized [[feedback|feedback]] (7 studies), multimodal sensing and learner-state detection (3), immersive and experiential learning environments (4), multi-agent coordination and [[scaffolding|scaffolding]] architectures (7), and content generation and learning-support utilities (3). The authors note that the categories overlap in practice: a tutor may sense affect, coordinate sub-agents, and generate content at once.
 
 ## What the studies found
 

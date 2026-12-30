@@ -1,7 +1,7 @@
 ---
 title: "Is AI for Humanity or Humanity for AI? A Multidimensional Framework for Assessing Human Benefits, Resource Costs, and Societal Risks"
 created: "2026-12-30T05:34:00-05:00"
-updated: "2026-12-30T05:34:00-05:00"
+updated: "2026-12-30T09:46:00-05:00"
 published: "2026-12-29"
 type: article
 authors: ["Md. Najib Hasan", "Mst. Jannatun Ferdous Rain", "Nazmul Siddique"]
@@ -46,7 +46,7 @@ verified: [citation, numbers]
 
 ## The AIHB framework
 
-The authors begin from the observation that AI evaluation often rewards task performance while leaving resource costs, employment effects, inequality, and human dependency out of the decision. They propose an assessment structure with five dimensions: human benefit, resource cost (financial, human, computational, environmental), risk, equity, and autonomy. Each dimension is scored with uncertainty, and the aggregation rule is noncompensatory: a strong benefit score cannot fully compensate for a severe cost or autonomy loss.
+The authors begin from the observation that AI evaluation often rewards task performance while leaving resource costs, employment effects, inequality, and human dependency out of the decision. They propose an assessment structure with five dimensions: human benefit, resource cost (financial, human, computational, environmental), risk, [[equity-in-ai-education|equity]], and autonomy. Each dimension is scored with uncertainty, and the aggregation rule is noncompensatory: a strong benefit score cannot fully compensate for a severe cost or autonomy loss.
 
 This distinguishes AIHB from simple cost–benefit or productivity metrics. The framework is intended to answer whether an AI configuration contributes to human development, not only whether it beats a baseline on a task. The authors formalise dimensions, thresholds, and decision rules, and describe how uncertainty is propagated. The framework is general, but the paper's worked examples concentrate on education and software engineering.
 

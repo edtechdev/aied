@@ -1,7 +1,7 @@
 ---
 title: "Agentic AI in education: Key attributes, features, and Agentic AI Literacy"
 created: "2026-12-30T05:12:00-05:00"
-updated: "2026-12-30T05:12:00-05:00"
+updated: "2026-12-30T09:46:00-05:00"
 published: "2026-12-29"
 type: article
 authors: ["Davy Tsz Kit Ng", "Shubham Kumar", "Sezer Kizilates", "Ching Nam Hang", "Shengming Chang", "Chee Wei Tan"]
@@ -46,7 +46,7 @@ verified: [citation, numbers]
 
 ## From agents to agentic AI
 
-The authors trace a progression from traditional AI agents and single-purpose LLM agents to [[agentic-ai|agentic AI]]. AI agents are described as reactive systems that respond to prompts or execute bounded tasks; agentic AI systems pursue complex, long-horizon goals through cycles of perception, reasoning, planning, action, and reflection. Persistent memory, tool use, orchestration across sub-agents, and adaptation to feedback are treated as defining features.
+The authors trace a progression from traditional AI agents and single-purpose [[llm|LLM agents]] to [[agentic-ai|agentic AI]]. AI agents are described as reactive systems that respond to prompts or execute bounded tasks; agentic AI systems pursue complex, long-horizon goals through cycles of perception, reasoning, planning, action, and reflection. Persistent memory, tool use, orchestration across sub-agents, and adaptation to feedback are treated as defining features.
 
 This distinction matters for education because a system that plans and acts across steps can take over decisions that students and teachers previously made. The review uses an essay-feedback example to contrast a single-pass LLM agent with an agentic system that stores learner history, coordinates grammar and structure agents, and runs a feedback loop. The latter may be more capable, but it also creates new questions about transparency, authorship, error propagation, and who remains accountable when the system acts on its own.
 
@@ -58,7 +58,7 @@ Reported educational applications include administrative and institutional proce
 
 ## Agentic AI Literacy
 
-The proposed Agentic AI Literacy framework extends existing [[ai-literacy|AI literacy]] models along four dimensions. **Technical-operational** literacy covers understanding how agents plan, use tools, maintain memory, and coordinate. **Application** literacy covers selecting and configuring agents for educational purposes. **Evaluation-creation** literacy covers judging outputs, monitoring trajectories, and designing or auditing agentic workflows. **Critical-ethical** literacy covers proxy agency, accountability, bias, privacy, and the limits of human oversight.
+The proposed Agentic AI Literacy framework extends existing [[ai-literacy|AI literacy]] models along four dimensions. **Technical-operational** literacy covers understanding how agents plan, use tools, maintain memory, and coordinate. **Application** literacy covers selecting and configuring agents for educational purposes. **Evaluation-creation** literacy covers judging outputs, monitoring trajectories, and designing or auditing agentic workflows. **Critical-ethical** literacy covers proxy agency, accountability, bias, privacy, and the limits of [[human-in-the-loop-ai|human oversight]].
 
 The framework is aimed primarily at students, with implications for teacher preparation and institutional policy. Its contribution is to name capabilities that prompt-level literacy frameworks do not reach: recognising when an agent has acted without a direct prompt, checking intermediate steps, and deciding when a task should not be delegated. Because the framework is derived from a small, heterogeneous literature, it should be treated as a design and curriculum hypothesis rather than a validated learning model.
 

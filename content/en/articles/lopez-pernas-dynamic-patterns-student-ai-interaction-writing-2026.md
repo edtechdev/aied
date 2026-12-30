@@ -1,7 +1,7 @@
 ---
 title: "The Dynamic Patterns of Student–AI Interaction in Academic Writing"
 created: "2026-12-30T09:05:00-05:00"
-updated: "2026-12-30T09:05:00-05:00"
+updated: "2026-12-30T09:46:00-05:00"
 published: "2026-12-28"
 type: article
 authors: ["Sonsoles López-Pernas", "Kamila Misiejuk", "Eduardo Oliveira", "Mohammed Saqr"]
@@ -12,7 +12,7 @@ sources: ["raw/papers/lopez-pernas-dynamic-patterns-student-ai-interaction-writi
 evidence_context: educational
 page_kind: [evaluation]
 research_method: [secondary analysis]
-methods: [quantitative-research]
+methods: [network-analysis, quantitative-research]
 discipline: [writing education]
 level: [higher ed]
 audience: [instructors, researchers, curriculum designers]
@@ -33,7 +33,7 @@ source_depth: full text
 verified: [citation, numbers]
 ---
 
-> **Synthesis:** López-Pernas et al. (2026) analyze process logs from 130 South Korean college students who used a GPT-based writing agent across 508 sessions while drafting and editing an argumentative essay. From 1,913 student utterances, they coded eight interaction types and recorded 351 text edits, then applied sequence analysis and transition network analysis. Students mostly answered the agent's questions, asked questions, requested language help, and edited their text; they rarely switched between different forms of AI support. Transitions to editing and repeated use of the same interaction type dominated, and more dialogic forms of [[human-ai-collaboration|human–AI collaboration]] were uncommon. Conversations rated higher on satisfaction contained relatively more edits and answers, while lower-rated ones contained more [[feedback|feedback]] seeking and conversation; the effect was small, and satisfaction is not a learning measure. The study shows how [[generative-ai|generative AI]] can support task progression and revision, but it does not establish whether that pattern supports [[self-regulated-learning|self-regulated learning]].
+> **Synthesis:** López-Pernas et al. (2026) analyze process logs from 130 South Korean college students who used a GPT-based writing agent across 508 sessions while drafting and editing an argumentative essay. From 1,913 student utterances, they coded eight interaction types and recorded 351 text edits, then applied sequence analysis and [[network-analysis|transition network analysis]]. Students mostly answered the agent's questions, asked questions, requested language help, and edited their text; they rarely switched between different forms of AI support. Transitions to editing and repeated use of the same interaction type dominated, and more dialogic forms of [[human-ai-collaboration|human–AI collaboration]] were uncommon. Conversations rated higher on satisfaction contained relatively more edits and answers, while lower-rated ones contained more [[feedback|feedback]] seeking and conversation; the effect was small, and satisfaction is not a learning measure. The study shows how [[generative-ai|generative AI]] can support task progression and revision, but it does not establish whether that pattern supports [[self-regulated-learning|self-regulated learning]].
 
 ## Key Findings
 
@@ -48,7 +48,7 @@ verified: [citation, numbers]
 
 The data came from the RECIPE4U dataset, collected through the RECIPE platform in three seven-week English as a Foreign Language writing courses at a South Korean university: Advanced Writing (n = 30), Intermediate Reading and Writing (n = 26), and Scientific Writing (n = 74). Students used the RECIPE platform to write and edit an argumentative essay with a GPT-based AI agent. The agent prompted students to summarize what they had learned, and students continued the conversation to seek help with revision and editing.
 
-The original dataset contained 13 intent categories. For this analysis, the authors consolidated them into eight communicative functions: Answer, Conversation, Feedback, Generate, Language, Negotiation, Question, and Revise, plus Edit as an observed text action. A second coder annotated 210 utterances; agreement with the recoded labels was substantial (Cohen's κ = 0.78). The authors then used transition network analysis in R to model action sequences within each conversation, treating the student as actor and the session as unit.
+The original dataset contained 13 intent categories. For this analysis, the authors consolidated them into eight communicative functions: Answer, Conversation, Feedback, Generate, Language, Negotiation, Question, and Revise, plus Edit as an observed text action. A second coder annotated 210 utterances; agreement with the recoded labels was substantial (Cohen's κ = 0.78). The authors then used [[network-analysis|transition network analysis]] in R to model action sequences within each conversation, treating the student as actor and the session as unit.
 
 The dataset is a secondary analysis of restricted-access data; the authors report ethical approval and a data-use agreement. The study is observational: the platform recorded satisfaction after each AI response and whether an interaction was followed by an edit, but not the quality of the resulting essay.
 

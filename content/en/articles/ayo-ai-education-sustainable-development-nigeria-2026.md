@@ -1,7 +1,7 @@
 ---
 title: "Integration of Artificial Intelligence in Education as a Catalyst for Sustainable Development in Nigeria"
 created: "2026-12-30T05:20:00-05:00"
-updated: "2026-12-30T05:20:00-05:00"
+updated: "2026-12-30T09:46:00-05:00"
 published: "2026"
 type: article
 authors: ["Oluseyi Ayo", "Mark Igwe"]
@@ -46,7 +46,7 @@ verified: [citation, numbers]
 
 ## The argument
 
-The paper begins from the scale of unmet need in Nigerian education: large youth populations, uneven access, teacher shortages, weak records, and persistent gaps in learning outcomes. The authors argue that AI can support several functions at once: adaptive learning systems can tailor content and identify difficulties; analytics can flag students at risk of attrition; and generative tools can help teachers prepare materials and give feedback.
+The paper begins from the scale of unmet need in Nigerian education: large youth populations, uneven access, teacher shortages, weak records, and persistent gaps in learning outcomes. The authors argue that AI can support several functions at once: [[adaptive-learning|adaptive learning]] systems can tailor content and identify difficulties; analytics can flag students at risk of attrition; and generative tools can help teachers prepare materials and give feedback.
 
 These claims are connected to the international sustainable-development discourse. The authors link AI integration to SDG 4's emphasis on inclusive, equitable, quality education and lifelong learning. They also present AI as a route to strengthening national capacity in a knowledge economy. The paper does not estimate costs, implementation timelines, or learning gains, and it does not compare AI with alternative investments such as teacher provision or textbooks.
 
@@ -54,7 +54,7 @@ These claims are connected to the international sustainable-development discours
 
 The paper identifies infrastructure, teacher preparation, funding, and awareness as conditions for adoption. It recommends that government and stakeholders invest in AI-related facilities and organize regular seminars, workshops, and conferences for teachers. It also urges that students be introduced to educational AI tools so they can use them for learning rather than only for shortcuts.
 
-The authors acknowledge that adoption is not automatic. Their discussion is consistent with the broader finding that [[educational-policy-ai|educational policy]] must address electricity, connectivity, data privacy, teacher competence, and institutional support. The paper does not report implementation data from schools. Its recommendations should therefore be read as a policy agenda to be tested, not as evidence of what works in Nigerian classrooms.
+The authors acknowledge that adoption is not automatic. Their discussion is consistent with the broader finding that [[educational-policy-ai|educational policy]] must address electricity, connectivity, [[privacy|data privacy]], teacher competence, and institutional support. The paper does not report implementation data from schools. Its recommendations should therefore be read as a policy agenda to be tested, not as evidence of what works in Nigerian classrooms.
 
 ## What this means for practice
 

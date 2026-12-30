@@ -1,7 +1,7 @@
 ---
 title: "Transition Network Analysis: A Novel Framework for Modeling, Visualizing, and Identifying the Temporal Patterns of Learners and Learning Processes"
 created: "2026-12-30T09:25:00-05:00"
-updated: "2026-12-30T09:25:00-05:00"
+updated: "2026-12-30T09:46:00-05:00"
 published: "2025-02-05"
 type: article
 authors: ["Mohammed Saqr", "Sonsoles López-Pernas", "Tiina Törmänen", "Rogers Kaliisa", "Kamila Misiejuk", "Santtu Tikka"]
@@ -46,7 +46,7 @@ verified: [citation, numbers]
 
 ## Why transition networks
 
-Learning analytics has used social network analysis to study relationships among people and epistemic network analysis to study co-occurrence of codes, but both can miss the order of events. A transition network represents each state as a node and each observed transition as a directed edge weighted by its probability. The network is estimated from ordered sequences: the initial probability of starting in each state and the probability of moving from one state to another.
+[[learning-analytics|Learning analytics]] has used social network analysis to study relationships among people and epistemic network analysis to study co-occurrence of codes, but both can miss the order of events. A [[network-analysis|transition network]] represents each state as a node and each observed transition as a directed edge weighted by its probability. The network is estimated from ordered sequences: the initial probability of starting in each state and the probability of moving from one state to another.
 
 TNA's contribution is to formalize this representation and add a toolkit. Centralities capture which events receive many transitions or bridge different parts of the process; community detection groups events that transition together; clustering groups sessions with similar transition patterns; covariates can link clusters to grades, course, or group size. Bootstrap resampling tests edge stability. The authors describe the method as more than the sum of process mining and network analysis because these functions mutually extend each other.
 
@@ -56,7 +56,7 @@ The demonstration uses three offerings of a master-level computer science course
 
 The TNA plot showed understanding as the most central node by in-strength and betweenness, followed by exploring and other task-enactment processes. Students frequently moved from exploring to understanding, from cohesion to emotion, and between co-regulation and understanding. Monitoring and adaptation had relatively few transitions, suggesting that deep regulatory moves were less prominent than task and socio-emotional exchange.
 
-TNA also identified dyads, cliques, and communities. Strong dyads included exploring–understanding and understanding–planning; cliques linked co-regulation, exploring, and understanding; and three communities grouped socio-emotional and task processes. Clustering yielded four session types—exploration, consolidation, socio-emotional, and planning—showing that the same course generated qualitatively different collaborative patterns.
+TNA also identified dyads, cliques, and communities. Strong dyads included exploring–understanding and understanding–planning; cliques linked co-regulation, exploring, and understanding; and three communities grouped socio-emotional and task processes. Clustering yielded four session types—exploration, consolidation, socio-emotional, and planning—showing that the same course generated qualitatively different [[collaborative-learning|collaborative]] patterns.
 
 ## Validation and limits
 
