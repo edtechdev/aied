@@ -165,6 +165,17 @@ concepts:
     - audio summaries
     - ai audio
     - audio learning
+  ai-dependence:
+    title: AI Dependence
+    aliases:
+    - AI dependency
+    - AI dependency scale
+    - ChatGPT dependence
+    - ChatGPT dependency
+    - GenAI dependence
+    - GenAI dependency
+    - generative AI dependence
+    - problematic AI use
   ai-detection:
     title: AI Detection
     aliases:
@@ -263,6 +274,16 @@ concepts:
     - declaring AI use
     - disclosure of AI use
     - transparency about AI use
+  anthropomorphism:
+    title: Anthropomorphism
+    aliases:
+    - anthropomorphic
+    - anthropomorphizing
+    - anthropomorphization
+    - anthropomorphic cues
+    - human-like AI
+    - human-like features
+    - perceived anthropomorphism
   anxiety-and-stress:
     title: Anxiety and Stress
     aliases:
@@ -449,6 +470,16 @@ concepts:
     - biology laboratory
     - biology learning
     - life sciences
+  burnout:
+    title: Burnout
+    aliases:
+    - academic burnout
+    - teacher burnout
+    - faculty burnout
+    - professional burnout
+    - learning burnout
+    - digital burnout
+    - job burnout
   business-education:
     title: Business Education
     aliases:
@@ -2139,6 +2170,14 @@ concepts:
     - self efficacy
     - self-confidence
     - self-efficacy
+  self-explanation:
+    title: Self-Explanation
+    aliases:
+    - self explanation
+    - self-explaining
+    - self-explanation prompts
+    - self-explanation effect
+    - explaining to oneself
   self-regulated-learning:
     title: Self-Regulated Learning
     aliases:
@@ -2654,6 +2693,7 @@ sections:
     items:
     - cognitive-offloading
     - cognitive-surrender
+    - ai-dependence
     - reducing-ai-misuse
   - label: The field
     items:
@@ -2726,6 +2766,7 @@ sections:
     - self-directed-learning
     - metacognition
     - reflection
+    - self-explanation
     - desirable-difficulties
     - worked-examples
     - transfer-of-learning
@@ -2745,8 +2786,10 @@ sections:
     - social-emotional-learning
     - empathy
     - well-being
+    - burnout
     - creativity
     - student-ai-interaction
+    - anthropomorphism
     - problem-solving
     - mastery-learning
     - anxiety-and-stress

@@ -15,10 +15,11 @@
 
 export const FACET_VOCAB = {
 
-  // Foundations of AI in education (30 concepts) — registry section: Foundations of AI in education
+  // Foundations of AI in education (31 concepts) — registry section: Foundations of AI in education
   foundations: [
     'agency',
     'agentic-ai',
+    'ai-dependence',
     'ai-education',
     'ai-literacy',
     'ai-literacy-development',
@@ -48,15 +49,17 @@ export const FACET_VOCAB = {
     'theories-and-frameworks',
     'theory-development-aied',
   ],
-  // Learning and instruction (73 concepts) — registry section: Learning and instruction
+  // Learning and instruction (76 concepts) — registry section: Learning and instruction
   pedagogy: [
     'achievement-goal-theory',
     'active-learning',
     'activity-theory-aied',
+    'anthropomorphism',
     'anxiety-and-stress',
     'behaviorism',
     'belonging',
     'bloom-taxonomy',
+    'burnout',
     'career-development-and-readiness',
     'case-based-learning',
     'cognitive-apprenticeship',
@@ -106,6 +109,7 @@ export const FACET_VOCAB = {
     'self-determination-theory',
     'self-directed-learning',
     'self-efficacy',
+    'self-explanation',
     'self-regulated-learning',
     'situated-learning',
     'social-emotional-learning',

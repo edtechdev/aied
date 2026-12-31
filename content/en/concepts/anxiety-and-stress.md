@@ -1,7 +1,7 @@
 ---
 title: Anxiety and Stress
 created: "2026-08-25T09:40:00-04:00"
-updated: "2026-12-21T20:10:59-05:00"
+updated: "2026-12-31T09:35:00-05:00"
 source_updated: "2026-12-09T12:30:00-05:00"
 type: concept
 pedagogy: [social-emotional-learning, well-being]
@@ -131,7 +131,7 @@ An agent that resembles an examiner can carry an examination's pressure with it.
 That pressure depends on who is watching. In a two-cohort pilot, five of seven students who interviewed an AI patient in front of classmates privately reported discomfort doing so, while the group's spoken debrief comments were largely positive ([[tischkau-ai-simulated-patient-formats-2026|Tischkau et al. (2026)]]). Public praise alongside private discomfort means a facilitator's read of the room can understate how exposed students felt.
 
 
-AI anxiety has an academic form that shows up as burnout rather than worry. In a survey of 1,168 Chinese music students, [[liu-ai-anxiety-burnout-music-students-2026|Liu]] found AI anxiety associated with lower engagement and higher burnout, with undergraduates the most anxious and least engaged and [[graduate-education|doctoral students]] the calmest, though the level differences were small and the stage of study did not change either association. Music is a useful case because the tool competes directly with the practice the degree is for: the anxiety is not only about learning with AI but about whether the training still leads anywhere.
+AI anxiety has an academic form that shows up as [[burnout|burnout]] rather than worry. In a survey of 1,168 Chinese music students, [[liu-ai-anxiety-burnout-music-students-2026|Liu]] found AI anxiety associated with lower engagement and higher burnout, with undergraduates the most anxious and least engaged and [[graduate-education|doctoral students]] the calmest, though the level differences were small and the stage of study did not change either association. Music is a useful case because the tool competes directly with the practice the degree is for: the anxiety is not only about learning with AI but about whether the training still leads anywhere.
 - **Academic anxiety, not conscientiousness, carried the link to compulsive ChatGPT use.** In a three-wave study of 180 Chinese university students, [[hu-conscientiousness-academic-anxiety-compulsive-chatgpt-2026|Hu et al. (2026)]] found that anxiety at the second wave predicted later compulsive use, while the direct path from conscientiousness was not significant. The indirect path was significant, though prior levels were not controlled.
 
 ## Career-related AI anxiety

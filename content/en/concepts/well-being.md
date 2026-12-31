@@ -1,7 +1,7 @@
 ---
 title: Well-Being
 created: "2026-08-13T18:30:57-04:00"
-updated: "2026-12-21T20:45:03-05:00"
+updated: "2026-12-31T09:35:00-05:00"
 type: concept
 foundations: [ai-literacy]
 pedagogy: [motivation, social-emotional-learning]
@@ -114,7 +114,7 @@ A scoping review of 28 studies of conversational AI in higher education found th
 
 Under infrastructure collapse the well-being question becomes whether potential can be activated at all. [[al-hroub-gaza-faculty-ai-trauma-underachievement-2026|Al-Hroub and Shuayb]] interviewed nine faculty members in Gaza and found they read high-potential students' falling grades as blocked pathways rather than lost ability, and accepted AI-supported learning only as guided augmentation contingent on electricity, devices, connectivity and mentoring. The well-being literature concerns stress and belonging inside working institutions. This account adds the case where the institution itself has been damaged and a tool that needs power and bandwidth cannot be the intervention.
 
-The relation between AI use and well-being may not be monotonic. [[yang-ai-empowerment-paradox-inverted-u-2026|Yang]] argues, from a theoretical analysis rather than new data, that empowerment rises while students appraise AI as competence-enhancing and then falls once delegation erodes autonomy and perceived competence, with digital burnout as the mediating step and academic self-efficacy as a bound. The argument is untested and its own author says so, but it makes a prediction the current evidence base is not designed to check: that the same amount of AI use could be helpful in one course and harmful in another depending on what the student believes they are still doing.
+The relation between AI use and well-being may not be monotonic. [[yang-ai-empowerment-paradox-inverted-u-2026|Yang]] argues, from a theoretical analysis rather than new data, that empowerment rises while students appraise AI as competence-enhancing and then falls once delegation erodes autonomy and perceived competence, with [[burnout|digital burnout]] as the mediating step and academic self-efficacy as a bound. The argument is untested and its own author says so, but it makes a prediction the current evidence base is not designed to check: that the same amount of AI use could be helpful in one course and harmful in another depending on what the student believes they are still doing.
 ## Well-being as a design consideration
 
 A personalized exercise and mindfulness system improved academic and mental health outcomes more than an attention-matched condition over one semester. [[zhang-optimization-academic-performance-mental-health-2026|Zhang et al. (2026)]] allocated undergraduates at three comprehensive universities in eastern China to AI-personalized, standardized or usual care conditions. The system combined wearable sensors, smartphone surveys and university records to adjust weekly schedules, exercise intensity and mindfulness technique. The AI-personalized group showed the largest improvements on GPA, examination scores, anxiety and well-being, with adherence tracking gains. The trial ran for one semester and should be read as a short-term evaluation.

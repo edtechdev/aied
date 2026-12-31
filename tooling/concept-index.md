@@ -3,7 +3,7 @@
 Canonical reference for inline `[[slug]]` linking. Generated from
 `concepts.registry.yaml` — **edit the registry, never this file**.
 
-**Total concepts:** 274
+**Total concepts:** 278
 
 ## Foundations of AI in education
 
@@ -27,6 +27,7 @@ Canonical reference for inline `[[slug]]` linking. Generated from
 
 ### Over-reliance and misuse
 
+- **`ai-dependence`** — AI Dependence — phrases: AI dependency; AI dependency scale; ChatGPT dependence; ChatGPT dependency; GenAI dependence; GenAI dependency; generative AI dependence; problematic AI use
 - **`cognitive-offloading`** — Cognitive Offloading — phrases: chatgpt overreliance; cognitive delegation; cognitive offloading; cognitive outsourcing; mental offloading; offloading cognition; over reliance; over-reliance; overreliance; over-reliance on chatgpt; students rely on chatgpt; students rely too much on chatgpt
 - **`cognitive-surrender`** — Cognitive Surrender — phrases: ai surrender; cognitive surrender; surrender; surrender of judgment; surrender of judgement; surrender to ai
 - **`reducing-ai-misuse`** — Reducing AI Misuse — phrases: ai misuse prevention; AI misuse reduction; mitigating AI misuse; preventing AI misuse; reduce ai misuse; reducing ai misuse
@@ -107,6 +108,7 @@ Canonical reference for inline `[[slug]]` linking. Generated from
 - **`self-determination-theory`** — Self-Determination Theory — phrases: autonomy competence relatedness; SDT; self determination; self-determination theory
 - **`self-directed-learning`** — Self-Directed Learning — phrases: SDL; self directed learning; self-directed; self-directed learning
 - **`self-efficacy`** — Self-Efficacy — phrases: academic self-efficacy; self confidence; self efficacy; self-confidence; self-efficacy
+- **`self-explanation`** — Self-Explanation — phrases: self explanation; self-explaining; self-explanation prompts; self-explanation effect; explaining to oneself
 - **`self-regulated-learning`** — Self-Regulated Learning — phrases: self regulated; self regulated learning; self-regulated learning; self-regulation; SRL; strategic regulation
 - **`situated-learning`** — Situated Learning — phrases: authentic context learning; situated; situated cognition; situated learning
 - **`sociocultural-learning`** — Sociocultural Learning — phrases: apprenticeship; community of practice; cultural-historical activity theory; mediated learning; mediation; more knowledgeable other; socio-cultural; sociocultural; sociocultural learning; sociocultural theory; Vygotsky; zone of proximal development; zpd
@@ -117,8 +119,10 @@ Canonical reference for inline `[[slug]]` linking. Generated from
 
 ### Learner engagement and experience
 
+- **`anthropomorphism`** — Anthropomorphism — phrases: anthropomorphic; anthropomorphizing; anthropomorphization; anthropomorphic cues; human-like AI; human-like features; perceived anthropomorphism
 - **`anxiety-and-stress`** — Anxiety and Stress — phrases: AI anxiety; AI stress; AI-induced anxiety; academic stress; anxiety; learner anxiety; productive AI anxiety; remote proctoring anxiety; stress; student anxiety; surveillance stress; test anxiety
 - **`belonging`** — Belonging — phrases: belonging; belongingness; sense of belonging; school belonging; student belonging
+- **`burnout`** — Burnout — phrases: academic burnout; teacher burnout; faculty burnout; professional burnout; learning burnout; digital burnout; job burnout
 - **`creativity`** — Creativity — phrases: creative; creative skills; creative thinking; creativity; divergent thinking
 - **`empathy`** — Empathy — phrases: ai empathy; empathy; empathy measurement; empathy training; empathic ai; teaching empathy
 - **`help-seeking`** — Help-Seeking — phrases: help avoidance; help seeking; help seeking behavior; help seeking behaviour; help-seeking; hint seeking

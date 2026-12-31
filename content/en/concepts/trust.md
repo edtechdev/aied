@@ -1,7 +1,7 @@
 ---
 title: Trust
 created: "2026-08-13T18:49:42-04:00"
-updated: "2026-12-31T04:17:14-05:00"
+updated: "2026-12-31T09:35:00-05:00"
 type: concept
 foundations: [ai-literacy, critical-thinking, human-ai-collaboration]
 technology: [educational-robotics, intelligent-tutoring]
@@ -56,7 +56,7 @@ Bryant (2026) argues that the trust decline arrived before the tools: competitio
 
 **Educators can adopt a tool without trusting it.** In a survey of 80 higher-education professionals, mostly in Nordic countries, 82.5% already used LLMs in teaching work while trust in their outputs averaged 2.45 out of 5; confidence in distinguishing student work from machine output averaged 2.58 ([[kringen-llms-without-trust-adoption-paradox-2026|Kringen et al. (2026)]]). The authors read this adoption–trust gap as a [[governance|governance]] failure: without institutional rules on acceptable use, accountability, and assessment, instructors keep using tools they do not trust.
 
-Students' ethical expectations of generative AI and their impressions of its anthropomorphism and intelligence predict use, while fairness did not reach significance. [[al-emran-role-ethical-principles-characteristics-shaping-2026|Al-Emran et al. (2026)]] surveyed 318 university students in Malaysia with prior academic use and analyzed a PLS-SEM model extending adoption research to higher education. Perceived academic performance was self-reported, and the authors note marginal model fit and fairness sharing variance with autonomy. The design is cross-sectional and associational.
+Students' ethical expectations of generative AI and their impressions of its [[anthropomorphism|anthropomorphism]] and intelligence predict use, while fairness did not reach significance. [[al-emran-role-ethical-principles-characteristics-shaping-2026|Al-Emran et al. (2026)]] surveyed 318 university students in Malaysia with prior academic use and analyzed a PLS-SEM model extending adoption research to higher education. Perceived academic performance was self-reported, and the authors note marginal model fit and fairness sharing variance with autonomy. The design is cross-sectional and associational.
 
 [[research-methods-aied|Research]] examines when learners appropriately trust AI-generated guidance. [[ai-fallibility-warning-help-seeking|Warnings about AI fallibility]] can improve calibration: a simple transparency intervention telling students an AI tutor may make mistakes increased [[help-seeking|help-seeking]] in a math ITS, suggesting that honest limits foster rather than undermine appropriate reliance. [[calibrating-trustworthiness-llm-education-2026|Co-designing trustworthiness metrics]] with learning engineers shows that trust is best built on observable, agreed-upon criteria rather than assumed capability. [[fouad-bentley-trust-utility-gap-physics-2026|Physics]] and [[t2i-competence-paradox-2026|image-generation]] studies reveal a persistent *trust-utility gap* — users must weigh a tool's apparent competence against its actual reliability in a task. Among the youngest users, [[vahedian-children-attitudes-ai-chatbot-2026|Vahedian Movahed & Martin (2025)]] found that 52% of children (ages 6–14) generally trusted an age-tailored chatbot and 35% trusted it like a teacher or friend, with about a third willing to confide in it. Children also actively tested its credibility with known-answer questions, and trust showed no statistically significant grade-level differences, illustrating how early trust can form ahead of critical evaluation.
 
