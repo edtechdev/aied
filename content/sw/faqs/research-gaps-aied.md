@@ -1,7 +1,7 @@
 ---
 title: "Ni Pengo Gani Lililo Wazi katika Fasihi ya Utafiti kuhusu Akili Bandia katika Elimu?"
 created: "2026-10-13T05:20:00-04:00"
-connected_faqs: [reporting-interpreting-aied-research, evaluating-ai-interventions-methods, equity-ethics-pedagogical-safety-research]
+connected_faqs: [reporting-interpreting-aied-research, evaluating-ai-interventions-methods, equity-ethics-pedagogical-safety-research, future-directions-aied]
 weight: 45
 audience: [researchers, instructors]
 type: faq

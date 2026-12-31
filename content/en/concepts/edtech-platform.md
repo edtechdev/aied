@@ -1,9 +1,10 @@
 ---
 connected_resources: [lesson-md, liascript, onmicro-ai, teacher-dev]
+contributors: [editor]
 title: Edtech Platform
 created: "2026-08-09T07:47:05-04:00"
-updated: "2026-12-15T20:30:00-05:00"
-connected_faqs: [designing-educational-ai-software]
+updated: "2026-12-31T12:16:46-05:00"
+connected_faqs: [designing-educational-ai-software, future-directions-aied]
 type: concept
 foundations: [ai-education]
 pedagogy: [online-teaching-and-learning]
@@ -13,7 +14,7 @@ level: [k 12, higher ed]
 confidence: high
 reviewed_by: [editor]
 connected_concepts: [personalized-learning, adaptive-learning, intelligent-tutoring, learning-analytics, student-modeling, knowledge-tracing, automated-assessment, formative-assessment, generative-ai, llm, open-source, ai-literacy, student-experience, teacher-role, k-12, higher-ed, equity-in-ai-education, privacy, governance, culturally-relevant-pedagogy, stem-education, educational-technology-developers]
-connected_articles: [typology-generative-ai-tools-education-2026, making-ai-tutoring-productive-mastery-math-2026, one-click-away-khanmigo-two-year-school-experiment-2026, access-not-enough-ai-tutoring-2026, mooc-to-maic, ai-lms-middle-school-longitudinal, moreno-guaicha-ai-lms-systematic-review-2026, taklif-ai-interest-based-personalized-assignments, edusim-llm-robotic-simulation-education-2026, teachy-mini-generative-social-robot-higher-ed-2026, hypergamification-game-engine-lms, edtech-design-time-generative-ui, lata-ferpa-compliant-local-llm-autograder, vismatic-secure-sandbox-cs-education, learnmate2-llm-adaptive-learning, privacy-aware-classroom-incident-recognition-2026, raza-farooq-aied-review-2020-2025, credentials-carry-evidence-ai-agents-2026, breideband-community-builder-cobi-2026, xai-teachers-trust-edtech-recommendations-2026, edtech-privacy-deferral-2026, synthetic-educational-data-structural-fidelity-2026]
+connected_articles: [typology-generative-ai-tools-education-2026, making-ai-tutoring-productive-mastery-math-2026, one-click-away-khanmigo-two-year-school-experiment-2026, access-not-enough-ai-tutoring-2026, mooc-to-maic, ai-lms-middle-school-longitudinal, moreno-guaicha-ai-lms-systematic-review-2026, taklif-ai-interest-based-personalized-assignments, edusim-llm-robotic-simulation-education-2026, teachy-mini-generative-social-robot-higher-ed-2026, hypergamification-game-engine-lms, edtech-design-time-generative-ui, lata-ferpa-compliant-local-llm-autograder, vismatic-secure-sandbox-cs-education, learnmate2-llm-adaptive-learning, privacy-aware-classroom-incident-recognition-2026, raza-farooq-aied-review-2020-2025, credentials-carry-evidence-ai-agents-2026, breideband-community-builder-cobi-2026, xai-teachers-trust-edtech-recommendations-2026, edtech-privacy-deferral-2026, synthetic-educational-data-structural-fidelity-2026, generative-ui-education-learning-interactives-2026]
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
     role: revision
@@ -23,7 +24,10 @@ ai_assist:
     role: revision
     date: "2026-12-15"
     agent: hermes-agent
-
+  - model: "openai/gpt-6.2"
+    role: revision
+    date: "2026-12-31"
+    agent: "ChatGPT"
 ---
 
 > **Edtech Platform** — the digital systems, learning management systems (LMS), tutoring systems, and [[online-teaching-and-learning|online learning]] environments through which AI is delivered to [[learners|learners]] and educators. In [[ai-education|AI in education]], the platform is the *infrastructure layer* that determines whether an AI capability reaches students, how it is deployed (open vs. proprietary, integrated vs. standalone), and who can access, adapt, and evaluate it. Research examines platforms from multiple angles: their design, their take-up and engagement constraints, their institutional governance, and their equity implications.([[access-not-enough-ai-tutoring-2026|Robinson et al., 2026]]) (Pardos et al., 2023)
@@ -88,6 +92,8 @@ The platform paradigm itself is evolving. **MAIC** (Massive AI-empowered Course)
 Platforms can personalize beyond performance data. **Taklif.AI** is an LLM-powered platform that generates [[higher-ed|college]] assignments based on students' **extracurricular interests and cultural contexts**, aligning with [[culturally-relevant-pedagogy|culturally relevant pedagogy]] and shifting from one-size-fits-all assignments toward interest-driven engagement.([[taklif-ai-interest-based-personalized-assignments|Kurdya et al., 2026]])
 
 ### Purpose-built layers over general models
+
+**Generate an interaction, not just a response.** A generative user interface can produce or select a graph, diagram, simulation, or other interactive component. [[edtech-design-time-generative-ui|Neshaei et al. (2026)]] propose generating accessible variants in advance for instructor approval. [[generative-ui-education-learning-interactives-2026|Kovshov et al. (2026)]] describe generating interactives through a structured process with pedagogical checks and teacher evaluation, not a student learning trial. This suggests a useful comparison: a vetted fixed activity, a choice among pre-verified variants, and bounded runtime adaptation. Evaluate conceptual understanding, [[accessibility]], and instructor verification effort. Use validated domain rules and accessible component libraries rather than treating unrestricted generated code as a finished learning activity.
 
 The platform's contribution is often the structure a general model lacks. [[learnmate2-llm-adaptive-learning|LearnMate^2]] wraps an LLM in study planning, in-context help and performance-responsive activities, and in a 16-participant comparison it beat Khan Academy paired with Gemini 2.5 Pro on both quizzes (M = 13.375 vs 10.875, p = .0126; 7.875 vs 5.875, p = .0012). [[edusim-llm-robotic-simulation-education-2026|EduSim-LLM]] translates natural-language instructions into CoppeliaSim robot behavior for beginners, succeeding on 100% of simple tasks but 88.9% of complex ones across 108 cases.
 

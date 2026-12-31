@@ -1,9 +1,9 @@
 ---
 title: "What Measures and Research Methods Can an Instructor Use to Evaluate AI-Related Interventions?"
 created: "2026-08-25T09:20:00-04:00"
-updated: "2026-11-13T00:25:09-05:00"
+updated: "2026-12-31T12:16:46-05:00"
 type: faq
-connected_faqs: [does-ai-help-students-learn, checking-whether-educational-ai-works, research-gaps-aied]
+connected_faqs: [does-ai-help-students-learn, checking-whether-educational-ai-works, research-gaps-aied, future-directions-aied]
 weight: 55
 audience: [instructors, researchers, faculty developers]
 assessment: [assessment, self-report-measures]
@@ -16,6 +16,10 @@ ai_assist:
     role: revision
     date: "2026-10-28"
     agent: hermes-agent
+  - model: "openai/gpt-6.2"
+    role: revision
+    date: "2026-12-31"
+    agent: "ChatGPT"
 ---
 
 You ran the pilot in two sections, collected an end-of-unit survey, and have a faculty meeting in three weeks where someone will ask whether it worked. Or a reviewer has asked what your comparison condition was, and the other section did something different. Either way: what would count as evidence here?

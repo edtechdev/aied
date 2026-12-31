@@ -1,7 +1,7 @@
 ---
 title: "تعلیم میں مصنوعی ذہانت سے متعلق تحقیقی ادب میں کون سے قابلِ ذکر خلا ہیں؟"
 created: "2026-08-24T14:10:00-04:00"
-connected_faqs: [reporting-interpreting-aied-research, evaluating-ai-interventions-methods, equity-ethics-pedagogical-safety-research]
+connected_faqs: [reporting-interpreting-aied-research, evaluating-ai-interventions-methods, equity-ethics-pedagogical-safety-research, future-directions-aied]
 weight: 45
 type: faq
 foundations: [limitations-in-aied-research]

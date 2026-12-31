@@ -6,7 +6,7 @@ translation_of: "faqs/ai-agents-support-students-instructors"
 source_updated: "2026-11-18T15:25:00-05:00"
 translation_note: "இந்தப் பக்கம் ஆங்கிலப் பக்கத்தின் இயந்திர மொழிபெயர்ப்பு; தாய்மொழி பேசுபவர்களால் இன்னும் சரிபார்க்கப்படவில்லை."
 type: faq
-connected_faqs: [developing-ai-tutor, training-ai-tutors-to-guide-rather-than-answer]
+connected_faqs: [developing-ai-tutor, training-ai-tutors-to-guide-rather-than-answer, future-directions-aied]
 connected_podcasts: [pedagogical-agents-textbook-that-watches]
 weight: 66
 audience: [instructors, learners, administrators]

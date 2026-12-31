@@ -225,6 +225,11 @@
     "harness": "Hermes Agent",
     "models": [
       {
+        "id": "openai/gpt-6.2",
+        "since": "2026-12-31",
+        "note": "Used through ChatGPT for FAQ drafting, source synthesis, and targeted concept revisions."
+      },
+      {
         "id": "openai/gpt-6",
         "since": "2026-12-10",
         "note": "Used through Codex for concept-page revision."

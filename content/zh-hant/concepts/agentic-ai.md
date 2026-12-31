@@ -8,7 +8,7 @@ updated: "2026-12-19T13:30:44-05:00"
 translation_of: "concepts/agentic-ai"
 source_updated: "2026-12-19T10:25:39-05:00"
 translation_note: "此頁面為英文頁面的機器翻譯，尚未經母語者審閱。"
-connected_faqs: [ai-agents-support-students-instructors, asynchronous-online-courses-ai, making-simulated-students-behave-like-learners]
+connected_faqs: [ai-agents-support-students-instructors, asynchronous-online-courses-ai, making-simulated-students-behave-like-learners, future-directions-aied]
 type: concept
 foundations: [agency, agentic-ai, ai-literacy, cognitive-offloading]
 pedagogy: [scaffolding]

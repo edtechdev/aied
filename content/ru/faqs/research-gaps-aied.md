@@ -2,7 +2,7 @@
 title: "Какие существуют значимые пробелы в исследовательской литературе по ИИ в образовании?"
 created: "2026-10-13T13:46:00-04:00"
 updated: "2026-12-16T21:11:41-05:00"
-connected_faqs: [reporting-interpreting-aied-research, evaluating-ai-interventions-methods, equity-ethics-pedagogical-safety-research]
+connected_faqs: [reporting-interpreting-aied-research, evaluating-ai-interventions-methods, equity-ethics-pedagogical-safety-research, future-directions-aied]
 audience: [researchers, instructors]
 weight: 45
 type: faq
@@ -31,7 +31,6 @@ ai_assist:
     role: translation
     date: "2026-12-16"
     agent: hermes-agent
-
 ---
 
 

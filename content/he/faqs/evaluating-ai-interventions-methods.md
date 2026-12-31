@@ -1,7 +1,7 @@
 ---
 title: "אילו אמצעי מדידה ושיטות מחקר יכול מרצה להשתמש בהם כדי להעריך התערבויות הקשורות לבינה מלאכותית?"
 created: "2026-10-12T21:05:00-04:00"
-connected_faqs: [does-ai-help-students-learn, checking-whether-educational-ai-works, research-gaps-aied]
+connected_faqs: [does-ai-help-students-learn, checking-whether-educational-ai-works, research-gaps-aied, future-directions-aied]
 audience: [instructors, researchers, faculty developers]
 weight: 55
 assessment: [assessment, self-report-measures]
@@ -26,7 +26,6 @@ ai_assist:
     role: translation
     date: "2026-10-12"
     agent: hermes-agent
-
 ---
 
 

@@ -3,7 +3,7 @@ title: "YZ Ajanları Öğrencileri ve Öğretim Elemanlarını Nasıl Destekleye
 created: "2026-10-14T21:45:00-04:00"
 updated: "2026-11-19T19:35:52-05:00"
 type: faq
-connected_faqs: [developing-ai-tutor, training-ai-tutors-to-guide-rather-than-answer]
+connected_faqs: [developing-ai-tutor, training-ai-tutors-to-guide-rather-than-answer, future-directions-aied]
 connected_podcasts: [pedagogical-agents-textbook-that-watches]
 weight: 66
 audience: [instructors, learners, administrators]

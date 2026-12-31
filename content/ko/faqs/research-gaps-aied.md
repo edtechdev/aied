@@ -2,7 +2,7 @@
 title: "교육에서 AI에 관한 연구 문헌에서 주목할 만한 격차는 무엇입니까?"
 created: "2026-08-24T14:10:00-04:00"
 updated: "2026-12-16T21:11:41-05:00"
-connected_faqs: [reporting-interpreting-aied-research, evaluating-ai-interventions-methods, equity-ethics-pedagogical-safety-research]
+connected_faqs: [reporting-interpreting-aied-research, evaluating-ai-interventions-methods, equity-ethics-pedagogical-safety-research, future-directions-aied]
 audience: [researchers, instructors]
 weight: 45
 type: faq
@@ -31,7 +31,6 @@ ai_assist:
     role: translation
     date: "2026-12-16"
     agent: hermes-agent
-
 ---
 
 

@@ -2,7 +2,7 @@
 title: "Eğitimde Yapay Zeka Araştırma Literatüründeki Kayda Değer Boşluklar Nelerdir?"
 created: "2026-10-14T21:30:00-04:00"
 updated: "2026-12-26T02:59:36-05:00"
-connected_faqs: [reporting-interpreting-aied-research, evaluating-ai-interventions-methods, equity-ethics-pedagogical-safety-research]
+connected_faqs: [reporting-interpreting-aied-research, evaluating-ai-interventions-methods, equity-ethics-pedagogical-safety-research, future-directions-aied]
 weight: 45
 type: faq
 audience: [researchers, instructors]

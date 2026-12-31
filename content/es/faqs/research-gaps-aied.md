@@ -2,7 +2,7 @@
 title: "¿Cuáles son las lagunas notables en la literatura de investigación sobre la IA en la educación?"
 created: "2026-09-22T18:29:05-04:00"
 updated: "2026-12-25T18:20:39-05:00"
-connected_faqs: [reporting-interpreting-aied-research, evaluating-ai-interventions-methods, equity-ethics-pedagogical-safety-research]
+connected_faqs: [reporting-interpreting-aied-research, evaluating-ai-interventions-methods, equity-ethics-pedagogical-safety-research, future-directions-aied]
 weight: 45
 type: faq
 foundations: [limitations-in-aied-research]

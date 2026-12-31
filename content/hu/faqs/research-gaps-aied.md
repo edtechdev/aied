@@ -1,7 +1,7 @@
 ---
 title: "Milyen figyelemre méltó hiányosságok vannak a MI oktatási alkalmazásának kutatási szakirodalmában?"
 created: "2026-08-24T14:10:00-04:00"
-connected_faqs: [reporting-interpreting-aied-research, evaluating-ai-interventions-methods, equity-ethics-pedagogical-safety-research]
+connected_faqs: [reporting-interpreting-aied-research, evaluating-ai-interventions-methods, equity-ethics-pedagogical-safety-research, future-directions-aied]
 weight: 45
 type: faq
 foundations: [limitations-in-aied-research]

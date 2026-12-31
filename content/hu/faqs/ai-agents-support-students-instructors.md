@@ -1,7 +1,7 @@
 ---
 title: "Hogyan támogathatják a MI-ágensek a hallgatókat és az oktatókat?"
 created: "2026-08-25T09:20:00-04:00"
-connected_faqs: [developing-ai-tutor, training-ai-tutors-to-guide-rather-than-answer]
+connected_faqs: [developing-ai-tutor, training-ai-tutors-to-guide-rather-than-answer, future-directions-aied]
 connected_podcasts: [pedagogical-agents-textbook-that-watches]
 weight: 66
 audience: [instructors, learners, administrators]

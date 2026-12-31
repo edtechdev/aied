@@ -1,10 +1,10 @@
 ---
 title: "When Should an AI Tutor Interrupt, Offer a Hint, or Just Wait?"
 created: "2026-12-17T10:12:28-05:00"
-updated: "2026-12-18T11:04:00-05:00"
+updated: "2026-12-31T12:16:46-05:00"
 type: faq
 weight: 74
-connected_faqs: [developing-ai-tutor, training-ai-tutors-to-guide-rather-than-answer, ai-diagnosing-student-misconceptions, ai-tutor-memory, reducing-over-reliance]
+connected_faqs: [developing-ai-tutor, training-ai-tutors-to-guide-rather-than-answer, ai-diagnosing-student-misconceptions, ai-tutor-memory, reducing-over-reliance, future-directions-aied]
 connected_concepts: [intelligent-tutoring, scaffolding, help-seeking, self-regulated-learning, metacognition, worked-examples, ocr-handwriting-recognition]
 foundations: [agency]
 pedagogy: [scaffolding, self-regulated-learning, metacognition, help-seeking, worked-examples, productive-failure]
@@ -27,6 +27,10 @@ ai_assist:
     role: revision
     date: "2026-12-18"
     agent: "Codex"
+  - model: "openai/gpt-6.2"
+    role: revision
+    date: "2026-12-31"
+    agent: "ChatGPT"
 ---
 
 ## If you only have a minute

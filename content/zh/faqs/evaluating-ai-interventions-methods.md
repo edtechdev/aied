@@ -5,7 +5,7 @@ updated: "2026-12-19T13:30:44-05:00"
 type: faq
 weight: 55
 audience: [instructors, researchers, faculty developers]
-connected_faqs: [does-ai-help-students-learn, checking-whether-educational-ai-works, research-gaps-aied]
+connected_faqs: [does-ai-help-students-learn, checking-whether-educational-ai-works, research-gaps-aied, future-directions-aied]
 assessment: [assessment, self-report-measures]
 page_kind: [evaluation]
 methods: [ai-ed-evaluation, research-methods-aied]

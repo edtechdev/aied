@@ -5,7 +5,7 @@ updated: "2026-12-19T13:30:44-05:00"
 weight: 45
 type: faq
 foundations: [limitations-in-aied-research]
-connected_faqs: [reporting-interpreting-aied-research, evaluating-ai-interventions-methods, equity-ethics-pedagogical-safety-research]
+connected_faqs: [reporting-interpreting-aied-research, evaluating-ai-interventions-methods, equity-ethics-pedagogical-safety-research, future-directions-aied]
 technology: [learning-analytics]
 assessment: [learning-gains]
 ethics: [equity-in-ai-education, differential-effects-across-learner-groups]

@@ -1,9 +1,9 @@
 ---
 title: "How Can AI Agents Support Students and Instructors?"
 created: "2026-08-25T09:20:00-04:00"
-updated: "2026-11-18T15:25:00-05:00"
+updated: "2026-12-31T12:16:46-05:00"
 type: faq
-connected_faqs: [developing-ai-tutor, training-ai-tutors-to-guide-rather-than-answer]
+connected_faqs: [developing-ai-tutor, training-ai-tutors-to-guide-rather-than-answer, future-directions-aied]
 connected_podcasts: [pedagogical-agents-textbook-that-watches]
 weight: 66
 audience: [instructors, learners, administrators]
@@ -16,6 +16,10 @@ ai_assist:
     role: revision
     date: "2026-10-28"
     agent: hermes-agent
+  - model: "openai/gpt-6.2"
+    role: revision
+    date: "2026-12-31"
+    agent: "ChatGPT"
 ---
 
 A vendor demo runs for forty minutes. The agent reads the syllabus, drafts next week's quiz, flags three students who have not opened the reading, and offers to email them. Your provost wants a licensing decision by the end of the month.

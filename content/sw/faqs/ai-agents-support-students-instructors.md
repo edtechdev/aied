@@ -1,7 +1,7 @@
 ---
 title: "Wakala wa AI Wanawezaje Kuwasaidia Wanafunzi na Wakufunzi?"
 created: "2026-10-13T05:26:00-04:00"
-connected_faqs: [developing-ai-tutor, training-ai-tutors-to-guide-rather-than-answer]
+connected_faqs: [developing-ai-tutor, training-ai-tutors-to-guide-rather-than-answer, future-directions-aied]
 connected_podcasts: [pedagogical-agents-textbook-that-watches]
 weight: 66
 audience: [instructors, learners, administrators]

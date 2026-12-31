@@ -1,7 +1,8 @@
 ---
 title: Institutional AI Infrastructure
+connected_faqs: [future-directions-aied]
 created: "2026-11-12T07:36:15-05:00"
-updated: "2026-12-21T22:54:42-05:00"
+updated: "2026-12-31T12:16:46-05:00"
 type: concept
 connected_resources: [mindrouter, amplify-genai, canvas-mcp]
 technology: [llm, generative-ai, open-source, edtech-platform]
@@ -37,8 +38,12 @@ ai_assist:
     role: revision
     date: "2026-12-21"
     agent: hermes-agent
+  - model: "openai/gpt-6.2"
+    role: revision
+    date: "2026-12-31"
+    agent: "ChatGPT"
 connected_concepts: [open-source, rag, privacy, governance, edtech-platform, llm, digital-divide, assessment, shadow-ai, critiques-of-ai-in-education]
-connected_articles: [huijts-suilen-institutional-ai-sovereignty-gateway-2025, rodenbeck-purdue-on-prem-genai-inference-2025, rahaman-soa-on-prem-ai-gateway-2026, sheneman-mindrouter-institutional-ai-sovereignty-2026, guadalupe-academic-chatbot-local-llm-2026, zulfiqar-iqbal-local-ai-infrastructure-slms-primary-2026, pardos-borchers-institutional-workflows-oecd-2026, mcnamara-aim-cai-continuous-assessment-2026, on-premises-rag-tutoring-business-education-2026, lata-ferpa-compliant-local-llm-autograder, making-ai-work-for-students-ofs-2026, watson-generative-ai-meaning-mediating-infrastructure-2026, badarneh-obstacles-faculty-ai-jadara-university-2026, asare-strategic-foresight-ai-readiness-2026, yang-multi-level-barriers-generative-adoption-2026, natarajan-faculty-readiness-driven-digital-transformation-2026, sumra-institutional-support-students-interest-mediating-2026, gabia-ranking-challenges-adoption-elementary-education-2026, gorbunova-barriers-artificial-intelligence-adoption-instructors-2026, hadyaoui-scalable-adaptive-assessment-collaborative-elearning-2026, elger-usc-aihub-design-empirical-characterization-2026]
+connected_articles: [huijts-suilen-institutional-ai-sovereignty-gateway-2025, rodenbeck-purdue-on-prem-genai-inference-2025, rahaman-soa-on-prem-ai-gateway-2026, sheneman-mindrouter-institutional-ai-sovereignty-2026, guadalupe-academic-chatbot-local-llm-2026, zulfiqar-iqbal-local-ai-infrastructure-slms-primary-2026, pardos-borchers-institutional-workflows-oecd-2026, mcnamara-aim-cai-continuous-assessment-2026, on-premises-rag-tutoring-business-education-2026, lata-ferpa-compliant-local-llm-autograder, making-ai-work-for-students-ofs-2026, watson-generative-ai-meaning-mediating-infrastructure-2026, badarneh-obstacles-faculty-ai-jadara-university-2026, asare-strategic-foresight-ai-readiness-2026, yang-multi-level-barriers-generative-adoption-2026, natarajan-faculty-readiness-driven-digital-transformation-2026, sumra-institutional-support-students-interest-mediating-2026, gabia-ranking-challenges-adoption-elementary-education-2026, gorbunova-barriers-artificial-intelligence-adoption-instructors-2026, hadyaoui-scalable-adaptive-assessment-collaborative-elearning-2026, elger-usc-aihub-design-empirical-characterization-2026, browser-sized-agents-slm-webllm-tutor-2026]
 ---
 
 > **Institutional AI infrastructure** — the computing, serving, routing and control layer an institution operates so that models can be used across teaching, research and administration under its own rules. It spans the GPUs and clusters that hold the weights, the inference servers that answer requests, the [[llm|gateway]] that meters and routes them, the model cards and audit logs that make the arrangement inspectable, the data pipelines that connect student records to models, and the staff who keep all of it running. It is not the same object as an [[edtech-platform|edtech platform]] (the learner-facing container) or [[governance|governance]] (the policy that constrains both).
@@ -113,6 +118,8 @@ SPIN's load test gives the other half of the picture. Against a mocked engine at
 Neither result generalizes into a rule. They establish that throughput, model breadth and operational simplicity trade against each other, and that the trade should be made deliberately rather than inherited from a vendor's default.
 
 ## The edge changes the argument
+
+**Inference on the learner's device is a different edge deployment.** A campus server still depends on a network connection to that server; browser-based inference can sometimes remove this dependency after the model and activity are downloaded. [[browser-sized-agents-slm-webllm-tutor-2026|Suvernev et al. (2026)]] propose an agentic programming tutor with a small local planner, deterministic tools, optional cloud escalation, and human help. Their prototype exposes hardware and latency constraints rather than demonstrating learning gains. Compare device-local, campus-hosted, and cloud configurations on actual student devices, including low-resource alternatives and accessible interfaces. A locally running model does not guarantee privacy if the application sends telemetry or student work elsewhere; the whole data path matters. Do not make capable hardware a condition for access to required learning activities.
 
 [[zulfiqar-iqbal-local-ai-infrastructure-slms-primary-2026|Zulfiqar and Iqbal]] describe a school-scale alternative: a refurbished desktop or mini PC with an entry-level GPU, hosting a model between 1B and 13B parameters, at an indicative several hundred to several thousand Australian dollars per server. Their economic case is a [[k-12|school]] of 400 students that cannot absorb cumulative cloud API costs across classrooms. Their honesty is the admission that no comprehensive lifecycle cost comparison exists, so the saving is a hypothesis rather than a finding.
 

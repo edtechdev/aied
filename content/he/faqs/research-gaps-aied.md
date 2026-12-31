@@ -1,7 +1,7 @@
 ---
 title: "מהן הפערים המשמעותיים בספרות המחקר על בינה מלאכותית בחינוך?"
 created: "2026-10-12T19:05:00-04:00"
-connected_faqs: [reporting-interpreting-aied-research, evaluating-ai-interventions-methods, equity-ethics-pedagogical-safety-research]
+connected_faqs: [reporting-interpreting-aied-research, evaluating-ai-interventions-methods, equity-ethics-pedagogical-safety-research, future-directions-aied]
 audience: [researchers, instructors]
 weight: 45
 type: faq
@@ -31,7 +31,6 @@ ai_assist:
     role: translation
     date: "2026-12-16"
     agent: hermes-agent
-
 ---
 
 

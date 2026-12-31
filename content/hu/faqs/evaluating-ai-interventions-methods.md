@@ -1,7 +1,7 @@
 ---
 title: "Milyen mérőeszközökkel és kutatási módszerekkel értékelheti egy oktató a MI-vel kapcsolatos beavatkozásokat?"
 created: "2026-08-25T09:20:00-04:00"
-connected_faqs: [does-ai-help-students-learn, checking-whether-educational-ai-works, research-gaps-aied]
+connected_faqs: [does-ai-help-students-learn, checking-whether-educational-ai-works, research-gaps-aied, future-directions-aied]
 weight: 55
 audience: [instructors, researchers, faculty developers]
 assessment: [assessment, self-report-measures]

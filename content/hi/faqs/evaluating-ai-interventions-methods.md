@@ -3,7 +3,7 @@ title: "एक शिक्षक AI-संबंधी हस्तक्षे
 created: "2026-08-25T09:20:00-04:00"
 updated: "2026-12-09T22:45:00-05:00"
 type: faq
-connected_faqs: [does-ai-help-students-learn, checking-whether-educational-ai-works, research-gaps-aied]
+connected_faqs: [does-ai-help-students-learn, checking-whether-educational-ai-works, research-gaps-aied, future-directions-aied]
 audience: [instructors, researchers, faculty developers]
 weight: 55
 assessment: [assessment, self-report-measures]
@@ -22,7 +22,6 @@ ai_assist:
     role: translation
     date: "2026-10-14"
     agent: hermes-agent
-
 ---
 
 

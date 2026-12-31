@@ -2,7 +2,7 @@
 title: "Was sind bemerkenswerte Lücken in der Forschungsliteratur zu KI in der Bildung?"
 created: "2026-08-24T14:10:00-04:00"
 updated: "2026-12-16T21:11:41-05:00"
-connected_faqs: [reporting-interpreting-aied-research, evaluating-ai-interventions-methods, equity-ethics-pedagogical-safety-research]
+connected_faqs: [reporting-interpreting-aied-research, evaluating-ai-interventions-methods, equity-ethics-pedagogical-safety-research, future-directions-aied]
 weight: 45
 type: faq
 foundations: [limitations-in-aied-research]

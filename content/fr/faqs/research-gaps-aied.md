@@ -34,7 +34,7 @@ ai_assist:
     role: translation
     date: "2026-12-16"
     agent: hermes-agent
-connected_faqs: [reporting-interpreting-aied-research, evaluating-ai-interventions-methods, equity-ethics-pedagogical-safety-research]
+connected_faqs: [reporting-interpreting-aied-research, evaluating-ai-interventions-methods, equity-ethics-pedagogical-safety-research, future-directions-aied]
 ---
 
 *Traduction automatique de la page anglaise, non encore relue par une personne de langue maternelle.*

@@ -3,7 +3,7 @@ title: "Как ИИ-агенты могут поддерживать студе�
 created: "2026-10-13T20:20:00-04:00"
 updated: "2026-12-09T22:45:00-05:00"
 type: faq
-connected_faqs: [developing-ai-tutor, training-ai-tutors-to-guide-rather-than-answer]
+connected_faqs: [developing-ai-tutor, training-ai-tutors-to-guide-rather-than-answer, future-directions-aied]
 connected_podcasts: [pedagogical-agents-textbook-that-watches]
 audience: [instructors, learners, administrators]
 weight: 66
@@ -22,7 +22,6 @@ ai_assist:
     role: translation
     date: "2026-10-13"
     agent: hermes-agent
-
 ---
 
 *Автоматический перевод данной английской страницы, не проверенный носителем языка.*

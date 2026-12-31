@@ -1,7 +1,7 @@
 ---
 title: "כיצד סוכני בינה מלאכותית יכולים לתמוך בסטודנטים ובמרצים?"
 created: "2026-10-12T22:55:00-04:00"
-connected_faqs: [developing-ai-tutor, training-ai-tutors-to-guide-rather-than-answer]
+connected_faqs: [developing-ai-tutor, training-ai-tutors-to-guide-rather-than-answer, future-directions-aied]
 connected_podcasts: [pedagogical-agents-textbook-that-watches]
 audience: [instructors, learners, administrators]
 weight: 66
@@ -26,7 +26,6 @@ ai_assist:
     role: translation
     date: "2026-10-12"
     agent: hermes-agent
-
 ---
 
 

@@ -2,7 +2,7 @@
 title: "Які помітні прогалини є в дослідницькій літературі зі ШІ в освіті?"
 created: "2026-10-13T21:30:00-04:00"
 updated: "2026-12-16T21:11:41-05:00"
-connected_faqs: [reporting-interpreting-aied-research, evaluating-ai-interventions-methods, equity-ethics-pedagogical-safety-research]
+connected_faqs: [reporting-interpreting-aied-research, evaluating-ai-interventions-methods, equity-ethics-pedagogical-safety-research, future-directions-aied]
 weight: 45
 type: faq
 foundations: [limitations-in-aied-research]

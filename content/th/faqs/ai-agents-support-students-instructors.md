@@ -3,7 +3,7 @@ title: "เอเจนต์เอไอช่วยสนับสนุนผ
 created: "2026-11-30T15:47:40-05:00"
 updated: "2026-11-30T15:47:40-05:00"
 type: faq
-connected_faqs: [developing-ai-tutor, training-ai-tutors-to-guide-rather-than-answer]
+connected_faqs: [developing-ai-tutor, training-ai-tutors-to-guide-rather-than-answer, future-directions-aied]
 connected_podcasts: [pedagogical-agents-textbook-that-watches]
 weight: 66
 audience: [instructors, learners, administrators]

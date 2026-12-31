@@ -1,8 +1,8 @@
 ---
 title: "What Are Notable Gaps in the Research Literature on AI in Education?"
 created: "2026-08-24T14:10:00-04:00"
-updated: "2026-12-22T08:30:00-05:00"
-connected_faqs: [reporting-interpreting-aied-research, evaluating-ai-interventions-methods, equity-ethics-pedagogical-safety-research]
+updated: "2026-12-31T12:16:46-05:00"
+connected_faqs: [reporting-interpreting-aied-research, evaluating-ai-interventions-methods, equity-ethics-pedagogical-safety-research, future-directions-aied]
 weight: 45
 type: faq
 foundations: [limitations-in-aied-research]
@@ -33,6 +33,10 @@ ai_assist:
     role: revision
     date: "2026-12-22"
     agent: hermes-agent
+  - model: "openai/gpt-6.2"
+    role: revision
+    date: "2026-12-31"
+    agent: "ChatGPT"
 ---
 
 A grant deadline is eight days out and the background section needs one sentence about what this field does not yet know. Or a colleague has told a committee that AI tutoring raises achievement, citing a two-year experiment across 18 middle schools, and you are the person who has to say what that study can carry. Or you are choosing a dissertation question and every version of it seems to have been done.

@@ -1,7 +1,8 @@
 ---
 title: AI Ed Evaluation
+contributors: [editor]
 created: "2026-05-29T10:44:35-04:00"
-updated: "2026-12-20T12:52:00-05:00"
+updated: "2026-12-31T12:16:46-05:00"
 connected_podcasts: [the-leaderboard-illusion]
 connected_videos: [ai-tutor-buyers-guide]
 type: concept
@@ -10,7 +11,7 @@ technology: [generative-ai, human-in-the-loop-ai, llm]
 assessment: [assessment, assessment-validity, educational-measurement, formative-assessment]
 audience: [researchers, instructors, administrators]
 level: [higher ed]
-connected_faqs: [top-10-findings-ai-education-instructors, research-gaps-aied, does-ai-help-students-learn, evaluating-ai-interventions-methods, reporting-interpreting-aied-research, choosing-and-testing-educational-ai-models, checking-whether-educational-ai-works]
+connected_faqs: [top-10-findings-ai-education-instructors, research-gaps-aied, does-ai-help-students-learn, evaluating-ai-interventions-methods, reporting-interpreting-aied-research, choosing-and-testing-educational-ai-models, checking-whether-educational-ai-works, future-directions-aied]
 confidence: high
 methods: [benchmark]
 reviewed_by: [editor]
@@ -33,7 +34,10 @@ ai_assist:
     role: revision
     date: "2026-12-17"
     agent: hermes-agent
-
+  - model: "openai/gpt-6.2"
+    role: revision
+    date: "2026-12-31"
+    agent: "ChatGPT"
 ---
 
 > **AI-ed evaluation** — the body of methods, benchmarks, and criteria used to assess whether [[ai-education|AI education]] tools ([[llm|LLM]]-based tutors, [[automated-assessment|automated graders]], [[feedback|feedback]] systems, agents) actually work — not just on headline accuracy, but on reliability, [[pedagogy|pedagogical]] quality, validity, and real learning impact. A recurring theme across the research is that evaluation must be domain-specific, reliability-aware, and anchored in human judgment and educational outcomes rather than single aggregate accuracy numbers.

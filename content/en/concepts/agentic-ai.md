@@ -1,11 +1,12 @@
 ---
 connected_resources: [deeptutor, learnharness, primer, canvas-mcp]
+contributors: [editor]
 connected_podcasts: [pedagogical-agents-textbook-that-watches]
 connected_videos: [ai-as-pedagogical-partner, agentic-ai-overview]
 title: Agentic AI
 created: "2026-08-01T04:07:54-04:00"
-updated: "2026-12-21T22:54:42-05:00"
-connected_faqs: [ai-agents-support-students-instructors, asynchronous-online-courses-ai, making-simulated-students-behave-like-learners]
+updated: "2026-12-31T12:16:46-05:00"
+connected_faqs: [ai-agents-support-students-instructors, asynchronous-online-courses-ai, making-simulated-students-behave-like-learners, future-directions-aied]
 type: concept
 foundations: [agency, agentic-ai, ai-literacy, cognitive-offloading]
 pedagogy: [scaffolding]
@@ -50,6 +51,10 @@ ai_assist:
     role: revision
     date: "2026-12-21"
     agent: hermes-agent
+  - model: "openai/gpt-6.2"
+    role: revision
+    date: "2026-12-31"
+    agent: "ChatGPT"
 ---
 
 > **Agentic [[ai-education|AI education]]** — AI systems that autonomously plan, execute, and adapt multi-step workflows to achieve learning goals, going beyond single-turn Q&A to act as persistent, goal-directed collaborators: [[intelligent-tutoring|AI tutors]] that scaffold over extended interactions, multi-agent systems that orchestrate instructional designs, and agents that co-regulate learning. This paradigm shift from a prompt-responding tool to an active collaborator carries both promise and risk: agentic AI can personalize and deepen learning, but it also threatens [[agency|agency]], [[cognitive-offloading|cognitive effort]], and control. Three sources examine this tension: the [[agentic-ai-education-scoping-review|scoping review]], the [[tool-invariant-framework-agentic-ai|tool-invariant framework]], and the [[agentic-ai-pedagogical-best-practice-2026|pedagogical best-practice]] article.
@@ -105,6 +110,8 @@ Where [[agentic-ai-education-scoping-review|the 474-study scoping review]] and [
 A PRISMA review of 22 studies finds AI agents in [[virtual-and-augmented-reality|immersive learning]] environments occupying four roles — scaffolding, orchestration, assessment and companionship — usually more than one at a time [[ding-song-ai-agents-immersive-learning-review-2026|Ding and Song]]. Reported challenges cluster around alignment between the agent's role and the learning task, and around latency, physical load and platform integration. The review maps a design space rather than estimating effects.
 
 ## Design and evaluation of agentic systems
+
+**The agent harness is part of the intervention.** The harness is the surrounding software that manages a model's tools, memory, permissions, state, and action loop. [[educlaw-bench-pedagogical-llm-agents-2026|EduClaw-Bench (Lee et al., 2026)]] evaluates ten agent adapters across three model tiers over a 30-day simulated tutoring relationship. Both the adapter and the underlying model influence pedagogical performance, and sustained performance remains difficult. The simulation, despite calibration against student data, is not a month-long classroom trial. For educational agents, test the model and the harness separately: a more capable agent should not automatically receive authority to complete the task a learner is supposed to practice.
 
 [[research-methods-aied|Research]] spans design and evaluation:
 
