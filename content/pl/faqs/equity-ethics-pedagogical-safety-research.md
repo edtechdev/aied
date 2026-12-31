@@ -1,10 +1,10 @@
 ---
 title: "Jak badania nad SI w edukacji powinny uwzględniać równość, dostępność, prywatność, etykę i bezpieczeństwo pedagogiczne?"
 created: "2026-08-25T09:20:00-04:00"
-connected_faqs: [ai-disabled-neurodivergent-learners, ai-guidance-children-under-13, institutional-ai-policy, research-gaps-aied]
+connected_faqs: [ai-disabled-neurodivergent-learners, ai-guidance-children-under-13, institutional-ai-policy, research-gaps-aied, ai-bias-fairness-education, ai-monitoring-student-data, choosing-and-testing-educational-ai-models, classroom-research-ai-sotl]
 weight: 60
-audience: [researchers, instructors, instructional designers]
-ethics: [accessibility, digital-divide, equity-in-ai-education, ethics, privacy, pedagogical-safety]
+audience: [researchers, instructors, instructional designers, educational technology developers, administrators]
+ethics: [accessibility, digital-divide, equity-in-ai-education, ethics, privacy, pedagogical-safety, differential-effects-across-learner-groups, bias-mitigation]
 methods: [research-methods-aied]
 updated: "2026-12-16T21:11:41-05:00"
 type: faq

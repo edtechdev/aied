@@ -7,7 +7,7 @@ technology: [generative-ai, human-in-the-loop-ai, llm]
 assessment: [assessment, assessment-validity, educational-measurement, formative-assessment]
 audience: [researchers, instructors, administrators]
 level: [higher ed]
-connected_faqs: [top-10-findings-ai-education-instructors, research-gaps-aied, does-ai-help-students-learn, evaluating-ai-interventions-methods, reporting-interpreting-aied-research, choosing-and-testing-educational-ai-models, checking-whether-educational-ai-works, future-directions-aied]
+connected_faqs: [top-10-findings-ai-education-instructors, research-gaps-aied, does-ai-help-students-learn, evaluating-ai-interventions-methods, reporting-interpreting-aied-research, choosing-and-testing-educational-ai-models, checking-whether-educational-ai-works, future-directions-aied, classroom-research-ai-sotl]
 confidence: high
 methods: [benchmark]
 updated: "2026-12-12T17:17:00-05:00"

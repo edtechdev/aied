@@ -2,11 +2,11 @@
 title: "Utafiti wa AI katika Elimu Unapaswa Kujumuisha Usawa, Upatikanaji, Faragha, Maadili, na Usalama wa Kieledu kwa Njia Gani?"
 created: "2026-10-13T06:05:00-04:00"
 type: faq
-connected_faqs: [ai-disabled-neurodivergent-learners, ai-guidance-children-under-13, institutional-ai-policy, research-gaps-aied]
-audience: [researchers, instructors, instructional designers]
+connected_faqs: [ai-disabled-neurodivergent-learners, ai-guidance-children-under-13, institutional-ai-policy, research-gaps-aied, ai-bias-fairness-education, ai-monitoring-student-data, choosing-and-testing-educational-ai-models, classroom-research-ai-sotl]
+audience: [researchers, instructors, instructional designers, educational technology developers, administrators]
 weight: 60
 
-ethics: [accessibility, digital-divide, equity-in-ai-education, ethics, privacy, pedagogical-safety]
+ethics: [accessibility, digital-divide, equity-in-ai-education, ethics, privacy, pedagogical-safety, differential-effects-across-learner-groups, bias-mitigation]
 methods: [research-methods-aied]
 translation_of: faqs/equity-ethics-pedagogical-safety-research
 source_updated: "2026-12-16T03:20:22-05:00"

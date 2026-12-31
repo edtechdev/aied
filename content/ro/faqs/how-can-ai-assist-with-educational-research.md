@@ -3,7 +3,7 @@ title: "Cum poate IA să ajute în cercetarea educațională?"
 created: "2026-10-05T11:23:36-04:00"
 weight: 72
 type: faq
-connected_faqs: [evaluating-ai-interventions-methods, reporting-interpreting-aied-research, research-gaps-aied, equity-ethics-pedagogical-safety-research]
+connected_faqs: [evaluating-ai-interventions-methods, reporting-interpreting-aied-research, research-gaps-aied, equity-ethics-pedagogical-safety-research, classroom-research-ai-sotl]
 foundations: [ai-literacy, human-ai-collaboration]
 technology: [generative-ai, llm, human-in-the-loop-ai, simulating-students]
 methods: [research-methods-aied, meta-analysis-systematic-review, qualitative-research, ai-assisted-educational-research]

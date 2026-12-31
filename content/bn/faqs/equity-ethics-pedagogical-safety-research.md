@@ -1,7 +1,7 @@
 ---
 title: "শিক্ষায় এআই গবেষণায় ন্যায্যতা, অভিগম্যতা, গোপনীয়তা, নৈতিকতা ও শিক্ষাগত নিরাপত্তা কীভাবে অন্তর্ভুক্ত করা উচিত?"
 created: "2026-08-25T09:20:00-04:00"
-connected_faqs: [ai-disabled-neurodivergent-learners, ai-guidance-children-under-13, institutional-ai-policy, research-gaps-aied, ai-bias-fairness-education, ai-monitoring-student-data, choosing-and-testing-educational-ai-models]
+connected_faqs: [ai-disabled-neurodivergent-learners, ai-guidance-children-under-13, institutional-ai-policy, research-gaps-aied, ai-bias-fairness-education, ai-monitoring-student-data, choosing-and-testing-educational-ai-models, classroom-research-ai-sotl]
 weight: 60
 audience: [researchers, instructors, instructional designers, educational technology developers, administrators]
 ethics: [accessibility, digital-divide, equity-in-ai-education, ethics, privacy, pedagogical-safety, differential-effects-across-learner-groups, bias-mitigation]

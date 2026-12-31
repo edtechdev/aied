@@ -3,7 +3,7 @@ title: "Comment la recherche sur l'IA en éducation doit-elle intégrer l'équit
 created: "2026-09-22T19:14:45-04:00"
 updated: "2026-12-19T13:30:44-05:00"
 type: faq
-connected_faqs: [ai-disabled-neurodivergent-learners, ai-guidance-children-under-13, institutional-ai-policy, research-gaps-aied, ai-bias-fairness-education, ai-monitoring-student-data, choosing-and-testing-educational-ai-models]
+connected_faqs: [ai-disabled-neurodivergent-learners, ai-guidance-children-under-13, institutional-ai-policy, research-gaps-aied, ai-bias-fairness-education, ai-monitoring-student-data, choosing-and-testing-educational-ai-models, classroom-research-ai-sotl]
 weight: 60
 audience: [researchers, instructors, instructional designers, educational technology developers, administrators]
 ethics: [accessibility, digital-divide, equity-in-ai-education, ethics, privacy, pedagogical-safety, differential-effects-across-learner-groups, bias-mitigation]

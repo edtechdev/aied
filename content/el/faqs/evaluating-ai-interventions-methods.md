@@ -1,7 +1,7 @@
 ---
 title: "Ποια μέτρα και ποιες ερευνητικές μέθοδοι μπορούν να χρησιμοποιήσουν οι διδάσκοντες για να αξιολογήσουν παρεμβάσεις που σχετίζονται με την ΤΝ;"
 created: "2026-08-25T09:20:00-04:00"
-connected_faqs: [does-ai-help-students-learn, checking-whether-educational-ai-works, research-gaps-aied, future-directions-aied]
+connected_faqs: [does-ai-help-students-learn, checking-whether-educational-ai-works, research-gaps-aied, future-directions-aied, classroom-research-ai-sotl]
 weight: 55
 audience: [instructors, researchers, faculty developers]
 assessment: [assessment, self-report-measures]

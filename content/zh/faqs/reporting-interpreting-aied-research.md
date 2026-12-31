@@ -5,7 +5,7 @@ updated: "2026-12-19T13:30:44-05:00"
 weight: 65
 type: faq
 foundations: [limitations-in-aied-research, interpreting-and-applying-aied-research]
-connected_faqs: [checking-whether-educational-ai-works, research-gaps-aied, evaluating-ai-interventions-methods]
+connected_faqs: [checking-whether-educational-ai-works, research-gaps-aied, evaluating-ai-interventions-methods, classroom-research-ai-sotl]
 assessment: [assessment-validity]
 ethics: [ai-use-disclosure]
 research_method: [literature review]

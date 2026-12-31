@@ -1,10 +1,10 @@
 ---
 title: "How Can AI Assist with Educational Research?"
 created: "2026-10-05T11:23:36-04:00"
-updated: "2026-12-15T17:05:00-05:00"
+updated: "2026-12-31T17:30:59-05:00"
 weight: 72
 type: faq
-connected_faqs: [evaluating-ai-interventions-methods, reporting-interpreting-aied-research, research-gaps-aied, equity-ethics-pedagogical-safety-research]
+connected_faqs: [evaluating-ai-interventions-methods, reporting-interpreting-aied-research, research-gaps-aied, equity-ethics-pedagogical-safety-research, classroom-research-ai-sotl]
 foundations: [ai-literacy, human-ai-collaboration]
 technology: [generative-ai, llm, human-in-the-loop-ai, simulating-students]
 methods: [research-methods-aied, meta-analysis-systematic-review, qualitative-research, ai-assisted-educational-research]
@@ -30,6 +30,10 @@ ai_assist:
     role: revision
     date: "2026-11-06"
     agent: hermes-agent
+  - model: "openai/gpt-6.2"
+    role: revision
+    date: "2026-12-31"
+    agent: "ChatGPT"
 ---
 
 Your co-author wants a paragraph in the methods section about the AI tools the team used. Or the screening pile is longer than the deadline allows. Or a reviewer has asked, politely, whether a person read the transcripts, and you are not sure what the honest answer is.

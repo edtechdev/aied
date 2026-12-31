@@ -1,7 +1,7 @@
 ---
 title: AI-Assisted Educational Research
 created: "2026-10-05T10:45:00-04:00"
-updated: "2026-12-31T14:25:00-05:00"
+updated: "2026-12-31T17:30:59-05:00"
 type: concept
 foundations: [ai-literacy, human-ai-collaboration]
 technology: [generative-ai, llm, human-in-the-loop-ai, simulating-students, simulation]
@@ -11,7 +11,7 @@ ethics: [ai-use-disclosure, hallucination-risk, trust]
 audience: [researchers, instructors, faculty developers]
 level: [higher ed]
 page_kind: [synthesis]
-connected_faqs: [making-simulated-students-behave-like-learners, how-can-ai-assist-with-educational-research]
+connected_faqs: [making-simulated-students-behave-like-learners, how-can-ai-assist-with-educational-research, classroom-research-ai-sotl]
 confidence: medium
 connected_resources: [learning-design-wiki]
 reviewed_by: [editor]
@@ -41,6 +41,10 @@ ai_assist:
     role: revision
     date: "2026-12-26"
     agent: hermes-agent
+  - model: "openai/gpt-6.2"
+    role: revision
+    date: "2026-12-31"
+    agent: "ChatGPT"
 connected_concepts: [research-methods-aied, ai-ed-evaluation, interpreting-and-applying-aied-research, limitations-in-aied-research, meta-analysis-systematic-review, qualitative-research, quantitative-research, mixed-methods-research, benchmark, educational-measurement, assessment-validity, learning-gains, simulating-students, simulation, student-modeling, knowledge-tracing, generative-ai, llm, human-in-the-loop-ai, ai-literacy, academic-integrity, ai-use-disclosure, hallucination-risk, trust, higher-ed, educational-development]
 connected_articles: [ai-methodologies-science-education-research-2026, scaffolding-systematic-reviews-2026, dai-chan-responsible-genai-research-ai-literacy-2026, citation-errors-hallucinations-computing-education-2026, prisma-llm-ai-assisted-systematic-reviews-2026, genai-academic-search-workshop, persistent-ai-agents-academic-research, ai-assisted-writing-research-teams, educlaw-bench-pedagogical-llm-agents-2026, beagle-grounded-learner-emulation-2026, llm-student-simulation-misconception-faithfulness, llm-judged-helpfulness-pedagogy-signal, okon-ai-tools-research-productivity-nigeria-2026, ren-automated-coding-self-regulated-learning-2026, chandler-genai-literature-search-tools-scholarly-2026, zhao-ai-research-productivity-graduate-2026]
 ---
@@ -195,6 +199,8 @@ The nearest evidence is adjacent rather than on point. The postgraduate students
 The honest statement is therefore a gap rather than a finding. AI-assisted practitioner inquiry is plausibly widespread and almost undocumented; presenting the review-automation and bibliometric evidence as if it settled how a lecturer should use AI to study their own teaching would be overreaching.
 
 What can be carried across is a disposition rather than a result: name the AI's role in the methods, keep interpretive decisions human, and report what was and was not verified.
+
+For a first course-level inquiry, [[classroom-research-ai-sotl|the classroom research guide]] walks instructors through a manageable question, a comparison, evidence of learning, ethics review, and responsible use of AI in the research process.
 
 ## Implications for Practice
 

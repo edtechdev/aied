@@ -1,8 +1,8 @@
 ---
 title: "What Are Best Practices for Reporting and Interpreting AI in Education Research?"
 created: "2026-09-16T15:05:00-04:00"
-updated: "2026-12-15T08:12:36-05:00"
-connected_faqs: [checking-whether-educational-ai-works, research-gaps-aied, evaluating-ai-interventions-methods]
+updated: "2026-12-31T17:30:59-05:00"
+connected_faqs: [checking-whether-educational-ai-works, research-gaps-aied, evaluating-ai-interventions-methods, classroom-research-ai-sotl]
 weight: 65
 type: faq
 foundations: [limitations-in-aied-research, interpreting-and-applying-aied-research]
@@ -23,6 +23,10 @@ ai_assist:
     role: revision
     date: "2026-12-15"
     agent: hermes-agent
+  - model: "openai/gpt-6.2"
+    role: revision
+    date: "2026-12-31"
+    agent: "ChatGPT"
 
 ---
 

@@ -36,7 +36,7 @@ ai_assist:
     role: translation
     date: "2026-12-16"
     agent: hermes-agent
-connected_faqs: [checking-whether-educational-ai-works, research-gaps-aied, evaluating-ai-interventions-methods]
+connected_faqs: [checking-whether-educational-ai-works, research-gaps-aied, evaluating-ai-interventions-methods, classroom-research-ai-sotl]
 ---
 
 *Traduction automatique de la page anglaise, non encore relue par une personne de langue maternelle.*

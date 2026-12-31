@@ -3,7 +3,7 @@ title: "อาจารย์สามารถใช้ตัวชี้วั
 created: "2026-11-30T15:47:40-05:00"
 updated: "2026-11-30T15:47:40-05:00"
 type: faq
-connected_faqs: [does-ai-help-students-learn, checking-whether-educational-ai-works, research-gaps-aied, future-directions-aied]
+connected_faqs: [does-ai-help-students-learn, checking-whether-educational-ai-works, research-gaps-aied, future-directions-aied, classroom-research-ai-sotl]
 weight: 55
 audience: [instructors, researchers, faculty developers]
 assessment: [assessment, self-report-measures]

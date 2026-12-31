@@ -2,7 +2,7 @@
 title: "Quais são as melhores práticas para relatar e interpretar pesquisa em IA na educação?"
 created: "2026-09-16T15:05:00-04:00"
 updated: "2026-12-16T21:11:41-05:00"
-connected_faqs: [checking-whether-educational-ai-works, research-gaps-aied, evaluating-ai-interventions-methods]
+connected_faqs: [checking-whether-educational-ai-works, research-gaps-aied, evaluating-ai-interventions-methods, classroom-research-ai-sotl]
 weight: 65
 type: faq
 foundations: [limitations-in-aied-research, interpreting-and-applying-aied-research]

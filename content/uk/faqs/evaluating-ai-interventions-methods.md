@@ -3,7 +3,7 @@ title: "Які міри та методи дослідження може вик
 created: "2026-10-13T20:14:00-04:00"
 updated: "2026-11-15T15:53:33-05:00"
 type: faq
-connected_faqs: [does-ai-help-students-learn, checking-whether-educational-ai-works, research-gaps-aied, future-directions-aied]
+connected_faqs: [does-ai-help-students-learn, checking-whether-educational-ai-works, research-gaps-aied, future-directions-aied, classroom-research-ai-sotl]
 weight: 55
 audience: [instructors, researchers, faculty developers]
 assessment: [assessment, self-report-measures]

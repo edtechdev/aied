@@ -1,7 +1,7 @@
 ---
 title: "এআই-সংক্রান্ত হস্তক্ষেপ মূল্যায়নে একজন প্রশিক্ষক কী কী মাপ ও গবেষণা-পদ্ধতি ব্যবহার করতে পারেন?"
 created: "2026-08-25T09:20:00-04:00"
-connected_faqs: [does-ai-help-students-learn, checking-whether-educational-ai-works, research-gaps-aied, future-directions-aied]
+connected_faqs: [does-ai-help-students-learn, checking-whether-educational-ai-works, research-gaps-aied, future-directions-aied, classroom-research-ai-sotl]
 weight: 55
 audience: [instructors, researchers, faculty developers]
 assessment: [assessment, self-report-measures]

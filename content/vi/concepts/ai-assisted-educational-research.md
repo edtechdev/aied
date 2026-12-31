@@ -11,7 +11,7 @@ ethics: [ai-use-disclosure, hallucination-risk, trust]
 audience: [researchers, instructors, faculty developers]
 level: [higher ed]
 page_kind: [synthesis]
-connected_faqs: [making-simulated-students-behave-like-learners, how-can-ai-assist-with-educational-research]
+connected_faqs: [making-simulated-students-behave-like-learners, how-can-ai-assist-with-educational-research, classroom-research-ai-sotl]
 confidence: medium
 connected_resources: [learning-design-wiki]
 translation_of: "concepts/ai-assisted-educational-research"

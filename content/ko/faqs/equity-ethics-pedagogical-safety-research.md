@@ -3,7 +3,7 @@ title: "교육에서의 AI 연구는 형평성, 접근성, 프라이버시, 윤�
 created: "2026-08-25T09:20:00-04:00"
 updated: "2026-12-20T03:18:51-05:00"
 type: faq
-connected_faqs: [ai-disabled-neurodivergent-learners, ai-guidance-children-under-13, institutional-ai-policy, research-gaps-aied, ai-bias-fairness-education, ai-monitoring-student-data, choosing-and-testing-educational-ai-models]
+connected_faqs: [ai-disabled-neurodivergent-learners, ai-guidance-children-under-13, institutional-ai-policy, research-gaps-aied, ai-bias-fairness-education, ai-monitoring-student-data, choosing-and-testing-educational-ai-models, classroom-research-ai-sotl]
 weight: 60
 audience: [researchers, instructors, instructional designers, educational technology developers, administrators]
 ethics: [accessibility, digital-divide, equity-in-ai-education, ethics, privacy, pedagogical-safety, differential-effects-across-learner-groups, bias-mitigation]

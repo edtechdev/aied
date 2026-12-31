@@ -2,7 +2,7 @@
 title: AI Ed Evaluation
 contributors: [editor]
 created: "2026-05-29T10:44:35-04:00"
-updated: "2026-12-31T12:16:46-05:00"
+updated: "2026-12-31T17:30:59-05:00"
 connected_podcasts: [the-leaderboard-illusion]
 connected_videos: [ai-tutor-buyers-guide]
 type: concept
@@ -11,7 +11,7 @@ technology: [generative-ai, human-in-the-loop-ai, llm]
 assessment: [assessment, assessment-validity, educational-measurement, formative-assessment]
 audience: [researchers, instructors, administrators]
 level: [higher ed]
-connected_faqs: [top-10-findings-ai-education-instructors, research-gaps-aied, does-ai-help-students-learn, evaluating-ai-interventions-methods, reporting-interpreting-aied-research, choosing-and-testing-educational-ai-models, checking-whether-educational-ai-works, future-directions-aied]
+connected_faqs: [top-10-findings-ai-education-instructors, research-gaps-aied, does-ai-help-students-learn, evaluating-ai-interventions-methods, reporting-interpreting-aied-research, choosing-and-testing-educational-ai-models, checking-whether-educational-ai-works, future-directions-aied, classroom-research-ai-sotl]
 confidence: high
 methods: [benchmark]
 reviewed_by: [editor]
@@ -34,6 +34,10 @@ ai_assist:
     role: revision
     date: "2026-12-17"
     agent: hermes-agent
+  - model: "openai/gpt-6.2"
+    role: revision
+    date: "2026-12-31"
+    agent: "ChatGPT"
   - model: "openai/gpt-6.2"
     role: revision
     date: "2026-12-31"

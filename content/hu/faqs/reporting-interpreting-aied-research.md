@@ -1,7 +1,7 @@
 ---
 title: "Melyek a bevált gyakorlatok az MI-ről szóló oktatási kutatások jelentésében és értelmezésében?"
 created: "2026-09-16T15:05:00-04:00"
-connected_faqs: [checking-whether-educational-ai-works, research-gaps-aied, evaluating-ai-interventions-methods]
+connected_faqs: [checking-whether-educational-ai-works, research-gaps-aied, evaluating-ai-interventions-methods, classroom-research-ai-sotl]
 weight: 65
 type: faq
 foundations: [limitations-in-aied-research, interpreting-and-applying-aied-research]

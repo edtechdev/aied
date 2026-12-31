@@ -1,7 +1,7 @@
 ---
 title: "Quali misure e metodi di ricerca può usare un docente per valutare gli interventi legati all'AI?"
 created: "2026-10-14T21:55:00-04:00"
-connected_faqs: [does-ai-help-students-learn, checking-whether-educational-ai-works, research-gaps-aied, future-directions-aied]
+connected_faqs: [does-ai-help-students-learn, checking-whether-educational-ai-works, research-gaps-aied, future-directions-aied, classroom-research-ai-sotl]
 audience: [instructors, researchers, faculty developers]
 weight: 55
 assessment: [assessment, self-report-measures]

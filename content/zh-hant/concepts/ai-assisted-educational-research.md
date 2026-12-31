@@ -24,7 +24,7 @@ ethics: [ai-use-disclosure, hallucination-risk, trust]
 audience: [researchers, instructors, faculty developers]
 level: [higher ed]
 page_kind: [synthesis]
-connected_faqs: [making-simulated-students-behave-like-learners, how-can-ai-assist-with-educational-research]
+connected_faqs: [making-simulated-students-behave-like-learners, how-can-ai-assist-with-educational-research, classroom-research-ai-sotl]
 confidence: medium
 connected_resources: [learning-design-wiki]
 connected_concepts: [research-methods-aied, ai-ed-evaluation, interpreting-and-applying-aied-research, limitations-in-aied-research, meta-analysis-systematic-review, qualitative-research, quantitative-research, mixed-methods-research, benchmark, educational-measurement, assessment-validity, learning-gains, simulating-students, simulation, student-modeling, knowledge-tracing, generative-ai, llm, human-in-the-loop-ai, ai-literacy, academic-integrity, ai-use-disclosure, hallucination-risk, trust, higher-ed, educational-development]

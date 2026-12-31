@@ -1,7 +1,7 @@
 ---
 title: "מהן הפרקטיקות הטובות לדיווח ופרשנות של מחקר בבינה מלאכותית בחינוך?"
 created: "2026-10-12T19:40:00-04:00"
-connected_faqs: [checking-whether-educational-ai-works, research-gaps-aied, evaluating-ai-interventions-methods]
+connected_faqs: [checking-whether-educational-ai-works, research-gaps-aied, evaluating-ai-interventions-methods, classroom-research-ai-sotl]
 weight: 65
 type: faq
 foundations: [limitations-in-aied-research, interpreting-and-applying-aied-research]

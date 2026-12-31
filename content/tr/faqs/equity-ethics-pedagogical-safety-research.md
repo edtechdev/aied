@@ -3,7 +3,7 @@ title: "Eğitimde Yapay Zeka Araştırmaları Eşitliği, Erişilebilirliği, Gi
 created: "2026-10-14T21:30:00-04:00"
 updated: "2026-12-26T02:59:36-05:00"
 type: faq
-connected_faqs: [ai-disabled-neurodivergent-learners, ai-guidance-children-under-13, institutional-ai-policy, research-gaps-aied, ai-bias-fairness-education, ai-monitoring-student-data, choosing-and-testing-educational-ai-models]
+connected_faqs: [ai-disabled-neurodivergent-learners, ai-guidance-children-under-13, institutional-ai-policy, research-gaps-aied, ai-bias-fairness-education, ai-monitoring-student-data, choosing-and-testing-educational-ai-models, classroom-research-ai-sotl]
 audience: [researchers, instructors, instructional designers, educational technology developers, administrators]
 weight: 60
 

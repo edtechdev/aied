@@ -3,7 +3,7 @@ title: "教育者はAI関連の介入を評価するために、どのような�
 created: "2026-10-10T23:04:26-04:00"
 updated: "2026-12-09T22:45:00-05:00"
 type: faq
-connected_faqs: [does-ai-help-students-learn, checking-whether-educational-ai-works, research-gaps-aied, future-directions-aied]
+connected_faqs: [does-ai-help-students-learn, checking-whether-educational-ai-works, research-gaps-aied, future-directions-aied, classroom-research-ai-sotl]
 audience: [instructors, researchers, faculty developers]
 weight: 55
 assessment: [assessment, self-report-measures]

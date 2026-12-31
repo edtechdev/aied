@@ -169,5 +169,6 @@ export const faqIndex: FaqEntry[] = [
   { slug: 'how-can-ai-assist-with-educational-research', categories: ['research'] },
   { slug: 'reporting-interpreting-aied-research', categories: ['research'] },
   { slug: 'research-gaps-aied', categories: ['research'] },
+  { slug: 'classroom-research-ai-sotl', categories: ['research', 'course-design', 'build-evaluate'] },
   { slug: 'future-directions-aied', categories: ['research', 'build-evaluate'] },
 ];

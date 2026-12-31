@@ -9,7 +9,7 @@ research_method: [experiment]
 level: [higher ed]
 page_kind: [evaluation]
 confidence: high
-connected_faqs: [research-gaps-aied, evaluating-ai-interventions-methods, equity-ethics-pedagogical-safety-research, reporting-interpreting-aied-research]
+connected_faqs: [research-gaps-aied, evaluating-ai-interventions-methods, equity-ethics-pedagogical-safety-research, reporting-interpreting-aied-research, classroom-research-ai-sotl]
 methods: [ai-ed-evaluation, benchmark, rct, research-methods-aied]
 translation_of: "concepts/research-methods-aied"
 source_updated: "2026-12-11T17:25:00-05:00"

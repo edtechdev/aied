@@ -6,7 +6,7 @@ translation_of: "faqs/equity-ethics-pedagogical-safety-research"
 source_updated: "2026-12-18T09:55:25-05:00"
 translation_note: "此頁面為英文頁面的機器翻譯，尚未經母語者審閱。"
 type: faq
-connected_faqs: [ai-disabled-neurodivergent-learners, ai-guidance-children-under-13, institutional-ai-policy, research-gaps-aied, ai-bias-fairness-education, ai-monitoring-student-data, choosing-and-testing-educational-ai-models]
+connected_faqs: [ai-disabled-neurodivergent-learners, ai-guidance-children-under-13, institutional-ai-policy, research-gaps-aied, ai-bias-fairness-education, ai-monitoring-student-data, choosing-and-testing-educational-ai-models, classroom-research-ai-sotl]
 connected_concepts: [equity-in-ai-education, accessibility, pedagogical-safety, privacy, ethics]
 technology: [human-in-the-loop-ai]
 weight: 60
