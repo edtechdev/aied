@@ -1,7 +1,7 @@
 ---
 title: ICAP Framework
 created: "2026-08-14T04:33:38-04:00"
-updated: "2026-12-26T06:40:00-05:00"
+updated: "2026-12-31T13:20:00-05:00"
 type: concept
 connected_faqs: [designing-ai-into-learning]
 foundations: [learning-design]
@@ -54,7 +54,7 @@ ICAP is grounded in the assumption that *what learners do* determines how much a
 | Mode | Learner behavior | Nature of knowledge change |
 |------|------------------|---------------------------|
 | **Interactive** | Dialogue with another learner or agent, co-constructing meaning; e.g. defending a position, [[collaborative-learning|collaborative problem-solving]] | Co-creating new knowledge through joint, reciprocal activity |
-| **Constructive** | Generating new output beyond the given; e.g. self-explaining, comparing, reflecting, drawing | Integrating new information with prior knowledge to produce novel understanding |
+| **Constructive** | Generating new output beyond the given; e.g. [[self-explanation|self-explaining]], comparing, reflecting, drawing | Integrating new information with prior knowledge to produce novel understanding |
 | **Active** | Manipulating or acting on the material; e.g. taking notes, underlining, pausing to think | Attending to and storing information, sometimes without deep integration |
 | **Passive** | Receiving information without overt action; e.g. listening to a lecture, reading | Storing information, with limited further processing |
 

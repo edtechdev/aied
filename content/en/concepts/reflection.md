@@ -1,7 +1,7 @@
 ---
 title: Reflection
 created: "2026-11-04T09:37:20-05:00"
-updated: "2026-12-25T08:25:55-05:00"
+updated: "2026-12-31T13:20:00-05:00"
 type: concept
 foundations: [ai-literacy]
 pedagogy: [reflection, metacognition, self-regulated-learning, scaffolding]
@@ -56,7 +56,7 @@ connected_concepts: [metacognition, self-regulated-learning, self-assessment, ep
 connected_articles: [structured-reflection-ai-explanatory-feedback-2026, 5p-reflection-model-genai-2026, reflection-level-classification-hungarian-essays-2026, reflection-agent-fidelity-career-2026, reflective-triangle-model-teacher-ai-2026, falhs-teacher-expertise-reflection-2025, ai-cognitive-partner-reflective-thought-2026, scheu-mobile-chatbot-journaling-motivation-2026, metacognitive-training-ai-socratic-scaffolding-preservice-2026, pause-ai-cognitive-offloading-self-reflection-2026, wang-reflective-ai-use-engagement-programming-2026, aaiwa-ai-authentic-assessment-metacognition-2026, pedlow-genai-selfassessment-2026, teachers-reflective-regulators-cognition-offloading, skill-sustaining-reliance-reflective-ai-engagement-2026, ni-lam-multiliteracies-ai-portfolio-2026, sutama-chatgpt-eportfolio-speaking-2026, liu-teaching-analytics-dashboard-2026, yusuf-service-learning-mapping-2026, nuzzo-ai-reflective-partner-tpack-2026, al-muhtadi-ai-reflective-visuals-assessments-2026, zhao-ai-reflection-metacognitive-bias-game-2026, evangelou-debriefing-virtual-reality-simulations-development-2026, hutchins-ai-reflection-chatbot-salutogenic-2026, hou-dai-reflective-practice-ai-enhanced-stem-teaching-2026, yang-learning-analytics-reflective-assessment-teachers-2026]
 ---
 
-> **Reflection** — the deliberate, retrospective examination of one's own experience, work or reasoning, externalized in written, spoken or recorded form so that it can be revisited, shared or assessed. Its nearest neighbour is [[metacognition|metacognition]], and confusing the two is the most common error on the topic. Metacognition is the monitoring machinery: the in-the-moment judgments of whether you understand, remember or are on track. Reflection is a designed activity with a deliverable — a journal entry, a reflective essay, a portfolio commentary, a structured self-explanation prompt — performed after or alongside the work. The distinction acquires teeth in the AI era because the two are exposed differently: monitoring is hard to hand over and easy to displace, while a reflection artifact can be produced by a model, which makes the authenticity of the artifact rather than the depth of the thinking the first design problem.
+> **Reflection** — the deliberate, retrospective examination of one's own experience, work or reasoning, externalized in written, spoken or recorded form so that it can be revisited, shared or assessed. Its nearest neighbour is [[metacognition|metacognition]], and confusing the two is the most common error on the topic. Metacognition is the monitoring machinery: the in-the-moment judgments of whether you understand, remember or are on track. Reflection is a designed activity with a deliverable — a journal entry, a reflective essay, a portfolio commentary, a structured [[self-explanation|self-explanation]] prompt — performed after or alongside the work. The distinction acquires teeth in the AI era because the two are exposed differently: monitoring is hard to hand over and easy to displace, while a reflection artifact can be produced by a model, which makes the authenticity of the artifact rather than the depth of the thinking the first design problem.
 
 ## Questions to Consider
 

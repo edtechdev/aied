@@ -1,7 +1,7 @@
 ---
 title: Social-Emotional Learning
 created: "2026-08-13T18:30:57-04:00"
-updated: "2026-12-21T14:29:12-05:00"
+updated: "2026-12-31T13:20:00-05:00"
 type: concept
 foundations: [ai-literacy, teacher-ai-competency]
 pedagogy: [self-regulated-learning, well-being]
@@ -71,7 +71,7 @@ Social-emotional learning is closely related to, but distinct from, emotional in
 The research clusters SEL into several distinct subtopics, each with its own evidence base:
 
 ### Self-efficacy and confidence
-A core SEL competency (self-awareness/self-management) that strongly conditions how students interact with AI. [[student-dependency-on-ai-literacy-self-efficacy-2026|Student dependency on AI]] (478 Israeli HE students) found that while skill-based AI literacy dimensions were *positively* associated with AI dependency, both academic and AI-specific **self-efficacy** and effort [[regulation|regulation]] were *negatively* associated — meaning AI literacy alone does not protect against dependency; [[self-efficacy|self-efficacy]] does. [[cen-self-efficacy-favorability-2026|Cen et al. (EC-TEL 2026)]] found that students with lower baseline self-efficacy achieved greater learning gains regardless of practice format, and that favor toward the tutor mattered more for tutor-based practice — underscoring the value of tailoring practice to motivational profiles. Connected concepts: [[self-efficacy|self-efficacy]], [[motivation|motivation]], [[agency|agency]].
+A core SEL competency (self-awareness/self-management) that strongly conditions how students interact with AI. [[student-dependency-on-ai-literacy-self-efficacy-2026|Student dependency on AI]] (478 Israeli HE students) found that while skill-based AI literacy dimensions were *positively* associated with [[ai-dependence|AI dependency]], both academic and AI-specific **self-efficacy** and effort [[regulation|regulation]] were *negatively* associated — meaning AI literacy alone does not protect against dependency; [[self-efficacy|self-efficacy]] does. [[cen-self-efficacy-favorability-2026|Cen et al. (EC-TEL 2026)]] found that students with lower baseline self-efficacy achieved greater learning gains regardless of practice format, and that favor toward the tutor mattered more for tutor-based practice — underscoring the value of tailoring practice to motivational profiles. Connected concepts: [[self-efficacy|self-efficacy]], [[motivation|motivation]], [[agency|agency]].
 
 ### Motivation and the "AI availability" effect
 Motivation intersects with SEL's responsible-decision-making and self-management. Research on [[ai-availability-student-motivation|AI availability and student motivation]] and [[ai-perceptions-students-teachers-motivation-2026|student/teacher motivation and self-efficacy]] shows that the mere availability of AI can reshape students' motivational orientation and perceived effort — relevant to how AI might undermine or support intrinsic motivation. [[student-dependency-on-ai-literacy-self-efficacy-2026|Self-efficacy research]] frames effort regulation as the counterweight to AI dependency.

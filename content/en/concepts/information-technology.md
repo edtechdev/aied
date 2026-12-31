@@ -1,7 +1,7 @@
 ---
 title: "Information Technology Education"
 created: "2026-09-17T14:06:00-04:00"
-updated: "2026-12-27T09:12:13-05:00"
+updated: "2026-12-31T13:20:00-05:00"
 type: concept
 foundations: [ai-literacy, cognitive-offloading]
 ethics: [equity-in-ai-education]
@@ -61,7 +61,7 @@ What is distinctive about AI in this field is that the same technology is both t
 - **Wide but shallow mental models.** From 64 usable concept maps drawn from 86 [[undergraduate-education|undergraduates]] in a required technology-ethics course, five mental-model categories emerged: technical-process based, educational-tool based, transitional, consequence-aware, and integrated ([[student-mental-models-genai|Ganguly et al., 2026]]). Every map showed declarative knowledge, 25 showed procedural, 17 conditional, and only 9 integrated all three. Technical and social-regulatory clusters sat far apart, which the authors read as [[ai-literacy|AI literacy]] and [[ethics|ethical]] awareness developing separately; integrity-centered guidelines, they argue, address only one dimension of how students conceptualize the tool.
 - **Rules known, compliance uncertain.** A survey of 151 undergraduates in Business Information Systems and E-Government programs found most students actively using GenAI but over half unsure whether their usage complied with institutional regulation. Associations between [[regulation|regulatory]] awareness and actual behavior were only weak to moderate, with reliance mostly on privately accessed tools rather than institutional ones ([[student-regulatory-awareness-genai|Bischof et al., 2026]]). Knowing the rules did not strongly predict what students did.
 
-- **Responsible GenAI use tracks reasoning and literacy, not exposure.** In a cross-sectional survey of 300 software engineering and information technology students at four Ecuadorian universities, critical thinking was the strongest correlate of self-reported responsible use, followed by programming self-efficacy and AI literacy; AI dependence was negative, and programming experience and use frequency were not associated with responsible use. All constructs came from one self-report questionnaire, so the survey describes reported practice rather than observed behavior ([[alban-yanez-responsible-genai-software-engineering-2026|Albán Yánez et al. (2026)]]).
+- **Responsible GenAI use tracks reasoning and literacy, not exposure.** In a cross-sectional survey of 300 software engineering and information technology students at four Ecuadorian universities, critical thinking was the strongest correlate of self-reported responsible use, followed by programming self-efficacy and AI literacy; [[ai-dependence|AI dependence]] was negative, and programming experience and use frequency were not associated with responsible use. All constructs came from one self-report questionnaire, so the survey describes reported practice rather than observed behavior ([[alban-yanez-responsible-genai-software-engineering-2026|Albán Yánez et al. (2026)]]).
 
 ## Institutional policy and the governance gap
 

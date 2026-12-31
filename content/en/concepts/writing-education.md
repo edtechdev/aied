@@ -2,7 +2,7 @@
 connected_resources: [clarity, writing-rhetoric-studies-in-the-loop, teaching-ai]
 title: Writing
 created: "2026-08-09T10:44:35-04:00"
-updated: "2026-12-22T07:40:10-05:00"
+updated: "2026-12-31T13:20:00-05:00"
 type: concept
 foundations: [ai-literacy, cognitive-offloading]
 pedagogy: [metacognition]
@@ -123,7 +123,7 @@ Complexity indicators trade off, so an AI feedback gain on one index is not a ga
 
 **The process connects outward to regulation and judgment.** Because writing is a cognitive process, this research connects to cognitive offloading (does AI writing support bypass thinking?), [[metacognition|metacognition]] (does AI feedback improve [[self-assessment|self-assessment]]?), [[self-regulated-learning|self-regulated learning]] (do students regulate their use of AI feedback?), and [[ai-literacy|AI literacy]] (can students evaluate AI-generated writing critically?). The [[critical-thinking-genai-scaffolding|critical-thinking scaffolding]] and [[ai-feedback-critical-thinking-writing-2026|AI feedback for critical thinking]] research show that the [[pedagogy|pedagogical]] value of AI in writing depends on whether it prompts reflection and judgment rather than answer-replacement.
 
-**Distribution is a description, not a defence.** [[posthumanist-ai-literacy-2025|A posthumanist approach to AI literacy]] reframes writing as a human-AI entanglement in which agency is distributed, challenging both uncritical anthropomorphization of AI and its dismissal as a mere tool. It is a coherent account of composing and a poor basis for grading, since a distributed agency cannot submit anything.
+**Distribution is a description, not a defence.** [[posthumanist-ai-literacy-2025|A posthumanist approach to AI literacy]] reframes writing as a human-AI entanglement in which agency is distributed, challenging both uncritical [[anthropomorphism|anthropomorphization]] of AI and its dismissal as a mere tool. It is a coherent account of composing and a poor basis for grading, since a distributed agency cannot submit anything.
 
 ### Policy, integrity, and what students actually do
 

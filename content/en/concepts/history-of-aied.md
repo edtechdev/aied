@@ -1,7 +1,7 @@
 ---
 title: History of AI in Education
 created: "2026-08-23T13:00:00-04:00"
-updated: "2026-12-15T07:57:47-05:00"
+updated: "2026-12-31T13:20:00-05:00"
 type: concept
 foundations: [agency, ai-education, history-of-aied]
 pedagogy: [constructivist, learning-theories]
@@ -34,7 +34,7 @@ The field's history is not a linear progression but a series of contingent decis
 
 ### Key historical threads
 
-**From cybernetics to "artificial intelligence."** When John McCarthy planned the 1956 Dartmouth Summer Research Project, he deliberately chose the term *artificial intelligence* over *cybernetics* — partly to distance the field from Norbert Wiener and his focus on analog feedback. This naming decision framed machine capabilities in direct comparison to human cognition (anthropomorphic framing), steering research priorities, public perception, and [[ethics|ethical]] debate for decades. Had the field kept the cybernetic framing, the article imagines we might now speak of "cybernetic learning systems" emphasizing feedback and interconnection rather than "AI tutors" positioning the machine as an independent source of intelligence.
+**From cybernetics to "artificial intelligence."** When John McCarthy planned the 1956 Dartmouth Summer Research Project, he deliberately chose the term *artificial intelligence* over *cybernetics* — partly to distance the field from Norbert Wiener and his focus on analog feedback. This naming decision framed machine capabilities in direct comparison to human cognition ([[anthropomorphism|anthropomorphic]] framing), steering research priorities, public perception, and [[ethics|ethical]] debate for decades. Had the field kept the cybernetic framing, the article imagines we might now speak of "cybernetic learning systems" emphasizing feedback and interconnection rather than "AI tutors" positioning the machine as an independent source of intelligence.
 
 **The cognitive revolution and the roots of ITS.** Early pioneers — Herbert Simon, Allen Newell, Marvin Minsky, John Anderson — were not merely modeling cognition; they were investigating fundamental questions about learning and instruction. Their work produced information-processing models of human cognition that became foundational to educational psychology, and led to [[intelligent-tutoring|Intelligent Tutoring Systems (ITS)]], rooted in the heuristic-search and expert-systems paradigms of 1960s–70s AI. These systems aligned naturally with existing structures of assessment and standardization, and eventually coalesced into the AIED community.
 

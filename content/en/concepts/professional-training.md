@@ -2,7 +2,7 @@
 connected_resources: [master-instructional-design]
 title: Workplace Learning
 created: "2026-08-09T10:44:35-04:00"
-updated: "2026-12-21T20:21:45-05:00"
+updated: "2026-12-31T13:20:00-05:00"
 source_updated: "2026-12-09T12:30:00-05:00"
 type: concept
 foundations: [ai-literacy, educational-development]
@@ -45,7 +45,7 @@ ai_assist:
 
 A four-week online certificate course raised teachers' AI literacy with small effects and shifted every attitude item in a more positive direction, but without a control group or follow-up. [[lademann-teacher-training-age-impact-literacy-2026|Lademann et al. (2026)]] evaluated 436 in-service teachers in Germany on the fobizz platform across three cohorts, combining a kickoff webinar, self-paced module and practical project. Literacy rose from a mean of 13.15 to 15.13 on a 30-question test, with gains in ten of fourteen competency areas. The authors call for education-specific instruments aligned with UNESCO or DigCompEdu and treat the results as encouraging rather than proof.
 
-Hedonic motivation, not performance expectancy, drives teachers' engagement in GenAI-facilitated workplace learning. [[huang-unpacking-teachers-engagement-generative-facilitated-2026|Huang et al. (2026)]] surveyed 225 primary school teachers in mainland China and fit the AIDUA model, running from social influence, hedonic motivation and anthropomorphism through expectancy beliefs and emotion to engagement. Hedonic motivation was strongest, emotion carried part of its effect, and anthropomorphism raised expectancy beliefs while showing a negative direct association with engagement. Effort expectancy turned positive, which the authors attribute to an early-adopter sample. The design is cross-sectional and self-reported.
+Hedonic motivation, not performance expectancy, drives teachers' engagement in GenAI-facilitated workplace learning. [[huang-unpacking-teachers-engagement-generative-facilitated-2026|Huang et al. (2026)]] surveyed 225 primary school teachers in mainland China and fit the AIDUA model, running from social influence, hedonic motivation and [[anthropomorphism|anthropomorphism]] through expectancy beliefs and emotion to engagement. Hedonic motivation was strongest, emotion carried part of its effect, and anthropomorphism raised expectancy beliefs while showing a negative direct association with engagement. Effort expectancy turned positive, which the authors attribute to an early-adopter sample. The design is cross-sectional and self-reported.
 
 - **Simulation and practice:** [[adaptive-virtual-patient-psychotherapy-training|Virtual patient training]] and [[astra-atco-training-simulator|ATCO training simulators]] create AI-powered professional practice environments. In [[teacher-education|teacher education]], AI role-play simulation extends this into practice-based teaching: [[zhuang-zhang-chatgpt-math-teacher-education-2026|Student GPT]] simulated a [[misconceptions|misconception]]-holding middle-school math student so preservice teachers could practice diagnosing and remediating student errors, aligning with the "approximations of practice" of practice-based [[teacher-role|teacher]] learning as an affordable complement to costly platforms like TeachLivE.
 

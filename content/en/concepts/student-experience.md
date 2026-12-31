@@ -1,7 +1,7 @@
 ---
 title: Student Experience
 created: "2026-08-09T10:44:35-04:00"
-updated: "2026-12-21T19:11:39-05:00"
+updated: "2026-12-31T13:20:00-05:00"
 type: concept
 foundations: [ai-literacy, cognitive-offloading]
 pedagogy: [well-being]
@@ -121,7 +121,7 @@ The averages inside a positive profile can hide what students complain about. In
 Two students can describe identical AI use and mean different things by it. In [[rojas-estrada-zmet-student-perceptions-genai-2026|a ZMET study of 20 undergraduates]] across four Latin American universities, students assigned the tool one of three roles — instrument, interlocutor, or authority that already knows — and the feelings that came with the role differed more than the behavior did. Relief at being able to start sat alongside unease about crossing a line, and neither changed what they did. The method is worth noting too: metaphor elicitation surfaced the role assignment that a Likert item about frequency would have flattened.
 ## Connections
 
-Student experience connects to [[cognitive-offloading|Over-Reliance]] (excessive AI dependence), [[ai-literacy|AI literacy]] (skills for effective use), [[cognitive-offloading|cognitive offloading]] (how AI changes cognitive work), and [[student-engagement|engagement]] (how AI systems measure and respond to student behavior). It is the learner-facing member of the [[stakeholders|stakeholders]] umbrella, and the home for summarizing all the ways AI impacts students.
+Student experience connects to [[cognitive-offloading|Over-Reliance]] (excessive [[ai-dependence|AI dependence]]), [[ai-literacy|AI literacy]] (skills for effective use), [[cognitive-offloading|cognitive offloading]] (how AI changes cognitive work), and [[student-engagement|engagement]] (how AI systems measure and respond to student behavior). It is the learner-facing member of the [[stakeholders|stakeholders]] umbrella, and the home for summarizing all the ways AI impacts students.
 
 ## Implications for Practice
 

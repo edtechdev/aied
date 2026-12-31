@@ -1,7 +1,7 @@
 ---
 title: Well-Being
 created: "2026-08-13T18:30:57-04:00"
-updated: "2026-12-31T09:35:00-05:00"
+updated: "2026-12-31T13:20:00-05:00"
 type: concept
 foundations: [ai-literacy]
 pedagogy: [motivation, social-emotional-learning]
@@ -65,7 +65,7 @@ Well-being in education is not one outcome but several, and the studies below me
 
 ## How well-being appears in the research
 
-Generative AI dependency is associated with lower subjective academic wellbeing through procrastination, and AI literacy buffers the dependency to procrastination link but not the direct path to wellbeing. [[wu-dependency-subjective-academic-wellbeing-chinese-2026|Wu et al. (2026)]] surveyed 726 students at four public Chinese universities and tested a moderated mediation model with partial least squares structural equation modeling. Dependency was associated with more procrastination and lower wellbeing, and procrastination carried a complementary share of the association. The design is cross-sectional and supports associations rather than causal claims.
+Generative [[ai-dependence|AI dependency]] is associated with lower subjective academic wellbeing through procrastination, and AI literacy buffers the dependency to procrastination link but not the direct path to wellbeing. [[wu-dependency-subjective-academic-wellbeing-chinese-2026|Wu et al. (2026)]] surveyed 726 students at four public Chinese universities and tested a moderated mediation model with partial least squares structural equation modeling. Dependency was associated with more procrastination and lower wellbeing, and procrastination carried a complementary share of the association. The design is cross-sectional and supports associations rather than causal claims.
 
 - **[[ai-literacy|AI literacy]] and social-emotional learning:** [[sec-ai-literacy-narrative-review-2026|Research integrating SEC into AI literacy]] argues that fostering educators' and students' emotional intelligence and well-being is essential for navigating AI-[[sociocultural-learning|mediated learning]] environments, connecting to [[social-emotional-learning|social-emotional learning]] and affective dimensions of AI.
 

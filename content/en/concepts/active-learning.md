@@ -1,7 +1,7 @@
 ---
 title: Active Learning
 created: "2026-08-09T07:47:05-04:00"
-updated: "2026-12-20T12:52:00-05:00"
+updated: "2026-12-31T13:20:00-05:00"
 connected_faqs: [does-ai-help-students-learn, designing-ai-into-learning]
 type: concept
 foundations: [ai-education, learning-design]
@@ -66,7 +66,7 @@ AI-enabled active learning takes several forms: [[intelligent-tutoring|intellige
 
 ### The ICAP framework as the organizing lens
 
-Active learning is precisely operationalized by the [[icap-framework|ICAP framework]] (Interactive–Constructive–Active–Passive), which classifies learner behavior by mode of cognitive engagement and knowledge change. Under ICAP, what is colloquially called "active learning" actually spans three distinct, ordered levels of engagement: *active* (acting on material, e.g. taking notes or answering a prompt), *constructive* (generating new output beyond the given, e.g. self-explaining or drawing), and *interactive* (co-constructing meaning through dialogue). This matters for AI in education because an AI tool can masquerade as "active" while keeping learners in the shallowest modes: clicking through a dashboard or accepting a generated answer is active at best, not constructive or interactive. ICAP thereby sharpens the central design goal of active learning — **push learners from active toward constructive and interactive engagement**. It warns against AI systems that *answer for* the learner, which keep them passive.([[icap-cognitive-engagement-llm-agents|Do et al., 2026]])([[hingle-collaborative-ai-literacy-2025|Hingle et al., 2025]]) This connects active learning directly to [[icap-framework|ICAP framework]], [[student-engagement|student engagement]], and [[collaborative-learning|collaborative learning]], whose highest ICAP mode is interactive dialogue.
+Active learning is precisely operationalized by the [[icap-framework|ICAP framework]] (Interactive–Constructive–Active–Passive), which classifies learner behavior by mode of cognitive engagement and knowledge change. Under ICAP, what is colloquially called "active learning" actually spans three distinct, ordered levels of engagement: *active* (acting on material, e.g. taking notes or answering a prompt), *constructive* (generating new output beyond the given, e.g. [[self-explanation|self-explaining]] or drawing), and *interactive* (co-constructing meaning through dialogue). This matters for AI in education because an AI tool can masquerade as "active" while keeping learners in the shallowest modes: clicking through a dashboard or accepting a generated answer is active at best, not constructive or interactive. ICAP thereby sharpens the central design goal of active learning — **push learners from active toward constructive and interactive engagement**. It warns against AI systems that *answer for* the learner, which keep them passive.([[icap-cognitive-engagement-llm-agents|Do et al., 2026]])([[hingle-collaborative-ai-literacy-2025|Hingle et al., 2025]]) This connects active learning directly to [[icap-framework|ICAP framework]], [[student-engagement|student engagement]], and [[collaborative-learning|collaborative learning]], whose highest ICAP mode is interactive dialogue.
 
 ## Implications for Practice
 

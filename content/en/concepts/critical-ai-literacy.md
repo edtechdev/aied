@@ -1,7 +1,7 @@
 ---
 title: Critical AI Literacy
 created: "2026-12-08T05:33:11-05:00"
-updated: "2026-12-22T06:05:14-05:00"
+updated: "2026-12-31T13:20:00-05:00"
 type: concept
 foundations: [ai-literacy, critical-thinking]
 pedagogy: [critical-pedagogy]
@@ -87,7 +87,7 @@ A three-month English Language Arts unit shows how personal concerns can become 
 
 **Composition for a real audience.** Burriss and colleagues asked 22 [[k-12|eleventh graders]] to make video public service announcements about [[ethics|AI ethics]] topics they chose. The seven films portrayed surveillance and algorithmic accusation as entangled human-machine harm rather than a villainous tool, and still closed on hope and agency. Fifteen of eighteen end-of-unit responses reported new learning. The authors position [[storytelling-in-education|storytelling]] and advocacy as critical AI literacy pedagogy, while noting that composing did not by itself guarantee conceptual grounding ([[burriss-multimodal-composition-critical-ai-literacy-2026|Burriss et al., 2026]]).
 
-**Supervised use that keeps the student as writer.** Stillman and colleagues implemented PAIRR across 13 writing-intensive sections and 654 students: read how [[llm|language models]] work, give and receive [[peer-assessment|peer feedback]], ask a chatbot for feedback with the instruction not to rewrite, then write a revision plan and a [[reflection|reflection]]. Only 51.7 percent of students adopted the anthropomorphic roles the reflection prompt offered. One student's "vending machine of feedback" metaphor became the paper's alternative to a marketing narrative of effortlessness ([[stillman-dear-gemini-pairr-critical-ai-literacies-2026|Stillman et al., 2026]]).
+**Supervised use that keeps the student as writer.** Stillman and colleagues implemented PAIRR across 13 writing-intensive sections and 654 students: read how [[llm|language models]] work, give and receive [[peer-assessment|peer feedback]], ask a chatbot for feedback with the instruction not to rewrite, then write a revision plan and a [[reflection|reflection]]. Only 51.7 percent of students adopted the [[anthropomorphism|anthropomorphic]] roles the reflection prompt offered. One student's "vending machine of feedback" metaphor became the paper's alternative to a marketing narrative of effortlessness ([[stillman-dear-gemini-pairr-critical-ai-literacies-2026|Stillman et al., 2026]]).
 
 **Disciplinary task taxonomies.** Dierickx and colleagues map LLM-supported tasks across journalism's newsgathering, sensemaking, editing, and publication stages. Each task carries a baseline prompt and a risk-and-mitigation strategy. The design treats [[prompt-engineering|prompting]] as situated professional judgment rather than a neutral technical skill, which makes bias, [[hallucination-risk|hallucination]], overreliance, and editorial oversight part of the task itself ([[dierickx-taxonomy-llm-tasks-critical-ai-literacy-journalism-2026|Dierickx et al., 2026]]).
 

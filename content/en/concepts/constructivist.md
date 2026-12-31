@@ -2,7 +2,7 @@
 connected_resources: [vibes-diy]
 title: Constructivism
 created: "2026-07-28T10:44:35-04:00"
-updated: "2026-12-21T10:51:52-05:00"
+updated: "2026-12-31T13:20:00-05:00"
 type: concept
 foundations: [learning-design]
 pedagogy: [active-learning, collaborative-learning, experiential-learning, learning-theories, scaffolding, self-regulated-learning]
@@ -87,7 +87,7 @@ This pattern generalizes across the field:
 
 ### The naming trap: generative AI output is not generative learning
 
-A recurring confusion in the field turns on a name collision. **Generative AI** names a class of *technology* — models that generate text, images, or code. **Generative learning** (Wittrock's generative-learning theory) names a *learner activity* — the learner actively making meaning by constructing connections between new information and prior knowledge, through strategies such as summarizing, mapping, drawing, self-testing, and self-explaining. The two are not the same thing, and conflating them has real [[pedagogy|pedagogical]] consequences: an AI *producing* a summary or a map for the student is the opposite of the student *performing* the generative-learning act. [[genai-mindtool-generative-learning|Dabbagh & Fake (2026)]] build directly on this distinction, arguing that a GenAI mindtool supports generative learning only when the *learner* drives the constructive activity — generating a mind map with AI assistance is generative learning; having the AI generate the map wholesale is not, however fluent or correct the output.
+A recurring confusion in the field turns on a name collision. **Generative AI** names a class of *technology* — models that generate text, images, or code. **Generative learning** (Wittrock's generative-learning theory) names a *learner activity* — the learner actively making meaning by constructing connections between new information and prior knowledge, through strategies such as summarizing, mapping, drawing, self-testing, and [[self-explanation|self-explaining]]. The two are not the same thing, and conflating them has real [[pedagogy|pedagogical]] consequences: an AI *producing* a summary or a map for the student is the opposite of the student *performing* the generative-learning act. [[genai-mindtool-generative-learning|Dabbagh & Fake (2026)]] build directly on this distinction, arguing that a GenAI mindtool supports generative learning only when the *learner* drives the constructive activity — generating a mind map with AI assistance is generative learning; having the AI generate the map wholesale is not, however fluent or correct the output.
 
 The deciding question is **who performs the meaning-making**:
 - Does the student construct an explanation, or merely receive one?

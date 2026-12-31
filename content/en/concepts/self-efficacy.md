@@ -1,7 +1,7 @@
 ---
 title: Self-Efficacy
 created: "2026-08-13T18:49:42-04:00"
-updated: "2026-12-21T20:10:59-05:00"
+updated: "2026-12-31T13:20:00-05:00"
 source_updated: "2026-12-09T13:50:00-05:00"
 type: concept
 foundations: [ai-literacy]
@@ -85,7 +85,7 @@ A short hands-on workshop may lift science teachers' AI self-efficacy and percei
 
 - **Confidence is not always the lever.** A cross-sectional SEM of 502 [[higher-ed|university]] faculty found technological self-efficacy a small predictor of AI [[well-being|well-being]] (β = 0.082) while AI literacy dominated (β = 0.713), bounding the claim that confidence gates AI outcomes: for well-being, knowledge outweighed confidence ([[faculty-ai-well-being-social-supports-2026|Liu et al. (2026)]]).
 
-- **Skills can enable dependency while efficacy buffers it.** Among 478 Israeli undergraduates, the skill dimensions of [[ai-literacy|AI literacy]] were positively associated with AI dependency (using/understanding AI β = 0.404) while AI self-efficacy was negatively associated (β = −0.132), so literacy training that builds only tool skill may increase reliance ([[student-dependency-on-ai-literacy-self-efficacy-2026|Maizel et al. (2026)]]).
+- **Skills can enable dependency while efficacy buffers it.** Among 478 Israeli undergraduates, the skill dimensions of [[ai-literacy|AI literacy]] were positively associated with [[ai-dependence|AI dependency]] (using/understanding AI β = 0.404) while AI self-efficacy was negatively associated (β = −0.132), so literacy training that builds only tool skill may increase reliance ([[student-dependency-on-ai-literacy-self-efficacy-2026|Maizel et al. (2026)]]).
 - **Low confidence routes into heavier AI use, then into lower scores.** In a 153-student proof course, one point higher baseline self-efficacy predicted 39% fewer chatbot messages, and one point lower self-efficacy corresponded to 0.62 fewer exam points through chatbot use ([[ai-proof-learning-cognitive-offloading-2026|Chen et al. (2026)]]).
 - **Trust as the pivot between literacy and confidence:** [[hu-psychological-predictors-continued-chatgpt-use-2026|Hu's 2026 study]] asked 450 university students who were already using ChatGPT and found an ordered chain rather than two parallel correlates. [[ai-literacy|AI literacy]] related to [[trust|trust]] in the tool (beta = 0.50), trust to academic self-efficacy (0.48), and self-efficacy to continued use, with the serial indirect effect significant (0.07, 95% CI [0.04, 0.10]). [[anxiety-and-stress|AI anxiety]] weakened the literacy to trust link (interaction beta = -0.25, simple slopes falling from 0.76 to 0.25 across the anxiety range), so the same knowledge bought less confidence, and reached less use, among more anxious students. Confidence is thus a downstream link in the chain rather than a starting point.
 
@@ -132,7 +132,7 @@ Self-efficacy connects to [[motivation|motivation]], [[self-regulated-learning|s
 
 
 
-Creative self-efficacy can rise while the creative product stays unmeasured. [[wang-ai-painting-tools-adolescent-art-motivation-2026|Wang's]] retrospective comparison of 342 Chinese adolescents found art students who used AI painting tools at least two hours a week reported higher creative self-efficacy than peers working in traditional media, along with higher intrinsic motivation and lower art-learning burnout. No work they produced was collected or rated. Self-efficacy here is a belief about one's capacity to make, which a tool that lowers the technical barrier would raise whether or not anything different gets made — a distinction worth keeping when the outcome at issue is creative achievement rather than creative confidence.
+Creative self-efficacy can rise while the creative product stays unmeasured. [[wang-ai-painting-tools-adolescent-art-motivation-2026|Wang's]] retrospective comparison of 342 Chinese adolescents found art students who used AI painting tools at least two hours a week reported higher creative self-efficacy than peers working in traditional media, along with higher intrinsic motivation and lower art-learning [[burnout|burnout]]. No work they produced was collected or rated. Self-efficacy here is a belief about one's capacity to make, which a tool that lowers the technical barrier would raise whether or not anything different gets made — a distinction worth keeping when the outcome at issue is creative achievement rather than creative confidence.
 ## Implications for Practice
 
 Instructors can build structured practice before independent tool use for students who report low confidence, since weaker beliefs predicted more queries and weaker results, reversing the assumption that these students avoid the tool.

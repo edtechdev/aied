@@ -1,7 +1,7 @@
 ---
 title: "What Are Notable Gaps in the Research Literature on AI in Education?"
 created: "2026-08-24T14:10:00-04:00"
-updated: "2026-12-31T12:16:46-05:00"
+updated: "2026-12-31T13:20:00-05:00"
 connected_faqs: [reporting-interpreting-aied-research, evaluating-ai-interventions-methods, equity-ethics-pedagogical-safety-research, future-directions-aied]
 weight: 45
 type: faq
@@ -81,7 +81,7 @@ The remaining gap is about trajectories of capability, and one added posttest do
 
 [[genai-feedback-design-multisite-experiment|Human-centered GenAI feedback design]] is a real advance on that question. Among 1,176 first-year undergraduates, reflective and hybrid designs outperformed direct [[ai-feedback-quality|AI feedback]] on delayed AI-free transfer. The hybrid condition combined [[self-assessment|self-evaluation]], [[peer-assessment|peer feedback]], and AI critique. That separates how feedback is organized and used from whether students have access to feedback at all.
 
-Still open: the contribution and timing of initial independent attempts, self-explanation, peer input, corrective feedback, hints, and fading assistance, and how each interacts with [[prior-knowledge|prior knowledge]] and task difficulty.
+Still open: the contribution and timing of initial independent attempts, [[self-explanation|self-explanation]], peer input, corrective feedback, hints, and fading assistance, and how each interacts with [[prior-knowledge|prior knowledge]] and task difficulty.
 
 The theory gap runs alongside. Naming a [[learning-theories|learning theory]] is not testing one. A study needs a theoretical prediction tied to a specific system behavior and a measurable learning process, and statistical mediation informs that explanation without establishing a causal mechanism. [[theory-development-aied|Theory Development in AI in Education]] and [[scaffolding|scaffolding]] carry the argument further.
 

@@ -1,7 +1,7 @@
 ---
 title: "What Are the Top 10 Findings from AI in Education Research That Educators Should Know About?"
 created: "2026-08-24T09:42:00-04:00"
-updated: "2026-12-20T12:52:00-05:00"
+updated: "2026-12-31T13:20:00-05:00"
 type: faq
 connected_faqs: [takeaways, addressing-common-misconceptions-ai-education, does-ai-help-students-learn, reduce-ai-cheating, faculty-ai-competencies]
 weight: 100
@@ -19,6 +19,10 @@ ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
     role: revision
     date: "2026-11-14"
+    agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-31"
     agent: hermes-agent
 ---
 
@@ -44,7 +48,7 @@ Physical Sciences 2 is Harvard's introductory physics course for life-science ma
 
 Students learned more with the tutor. Median post-test was 4.5 against 3.5, median [[learning-gains|learning gains]] were more than double the class's, and quantile estimates of the effect ran from 0.73 to 1.3 standard deviations. They spent a median of 49 minutes with the tutor against roughly 60 minutes in class, and 83% rated its explanations as good as or better than their instructors'. Engagement and motivation ratings rose. Enjoyment and growth mindset did not differ.
 
-The result rests on design. The tutor ran the same moves as the class: worked examples, graduated hints, self-explanation prompts, sequencing that follows the research on how physics is learned. The comparison was against active learning, not lecture, so the common objection that anything beats a lecture does not apply.
+The result rests on design. The tutor ran the same moves as the class: worked examples, graduated hints, [[self-explanation|self-explanation prompts]], sequencing that follows the research on how physics is learned. The comparison was against active learning, not lecture, so the common objection that anything beats a lecture does not apply.
 
 Faculty developers have the strongest available argument here that tutor design is curriculum work, not procurement. For product teams the bar is concrete: match an active-learning classroom, in less time, using the same instructional moves.
 

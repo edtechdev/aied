@@ -1,7 +1,7 @@
 ---
 title: "How Should We Design and Facilitate Asynchronous Online Courses When AI Can Do the Work?"
 created: "2026-09-17T03:40:00-04:00"
-updated: "2026-12-19T10:51:21-05:00"
+updated: "2026-12-31T13:20:00-05:00"
 connected_podcasts: [the-async-vacuum]
 connected_faqs: [reducing-over-reliance, course-ai-policy, verify-ai-output, group-work-ai]
 weight: 68
@@ -21,6 +21,10 @@ ai_assist:
     role: revision
     date: "2026-10-28"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-31"
+    agent: hermes-agent
 ---
 
 The term opens and nothing happens at a set hour. You post week one's reading, the discussion prompt, the first case, and then you wait to see what comes back. What comes back is fluent, on topic, and tells you nothing about the student who submitted it. There is no room to walk into, no face to read at 10:15 on a Tuesday, and no follow-up question you can ask while the student is still standing in front of you.
@@ -29,7 +33,7 @@ Here is the answer: in an asynchronous course, everything a classroom supplies f
 
 ## The short version
 
-**1.** Grade the process. A decision log, a staged draft, or a paragraph of self-explanation shows reasoning that a final submission hides.
+**1.** Grade the process. A decision log, a staged draft, or a paragraph of [[self-explanation|self-explanation]] shows reasoning that a final submission hides.
 
 **2.** Keep one unassisted measurement on any assessment that certifies competence. The retention gap in the population data below closes once proctoring is in place.
 

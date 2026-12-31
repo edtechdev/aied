@@ -1,7 +1,7 @@
 ---
 title: "How Should I Incorporate AI Literacy into My Course?"
 created: "2026-08-24T09:50:00-04:00"
-updated: "2026-12-16T11:29:00-05:00"
+updated: "2026-12-31T13:20:00-05:00"
 type: faq
 connected_faqs: [verify-ai-output, how-ai-impacts-students, ai-literacy-evidence]
 connected_podcasts: [friction-is-your-friend]
@@ -108,7 +108,7 @@ Scenarios work well as the instrument, and they are easy to write. [[reed-ai-lit
 
 A few limits are worth stating before someone else raises them.
 
-[[prompt-engineering|Prompt engineering]] is not AI literacy. Students can become technically proficient while remaining poor judges of output, and some skill-oriented dimensions of AI literacy are positively associated with reported AI dependency. Operational training without self-[[regulation|regulation]], academic confidence and [[self-regulated-learning|metacognitive support]] can increase reliance rather than reduce it.
+[[prompt-engineering|Prompt engineering]] is not AI literacy. Students can become technically proficient while remaining poor judges of output, and some skill-oriented dimensions of AI literacy are positively associated with reported [[ai-dependence|AI dependency]]. Operational training without self-[[regulation|regulation]], academic confidence and [[self-regulated-learning|metacognitive support]] can increase reliance rather than reduce it.
 
 Interaction is a skill the tool does not supply. Brunnström and Palmqvist's eight-round demonstration of a "naive student" using a [[conversational-ai|chatbot]] on a take-home examination found the default output "polished but pedagogically thin," and that reaching a usable learning loop took eight rounds of learner interventions ("simplify," "this is overwhelming, can you condense it?"). They name the capacity AI-interaction literacy, meaning the ability to steer, evaluate and learn from iterative interaction. Their equity conclusion is the sharp one: because unguided use imposes a competence that is unevenly distributed, generative AI "may be most beneficial to already advantaged students" ([[brunnstrom-ai-interaction-literacy-srl-2026|AI-interaction literacy]]; [[how-ai-impacts-students|How is AI impacting students?]]). Teaching the interaction is an equity measure as much as a [[pedagogy|pedagogical]] one.
 

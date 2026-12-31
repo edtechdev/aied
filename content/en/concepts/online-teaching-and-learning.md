@@ -1,7 +1,7 @@
 ---
 title: Online Teaching and Learning
 created: "2026-08-20T04:20:00-04:00"
-updated: "2026-12-25T12:22:04-05:00"
+updated: "2026-12-31T13:20:00-05:00"
 connected_podcasts: [the-async-vacuum]
 type: concept
 foundations: [ai-literacy, cognitive-offloading, learning-design]
@@ -165,7 +165,7 @@ Sánchez Marín and Carmona Legaz (2026) review GenAI in distance higher educati
 - **Design for interruption, not only engagement.** A learner returning after a work call must reconstruct where they were before they can continue. A conceptual framework maps this and four other learner needs to AI-supported design and proposes a short resumption note, the unresolved question, and one manageable next step ([[shen-psychological-barriers-ai-online-learning-2026|Shen et al., 2026]]). The same framework warns that frequent prompts and opaque recommendations can become a new burden, so resumption support should be optional and quiet during sustained work.
 - **Collaborative and discussion-based learning.** Structure online discussions and [[group-work|group work]] deliberately; use [[collaborative-learning|collaborative learning]] activities and, when AI participates, calibrate its facilitation and its role as a peer.
 - **Role design is the intervention, not the tool.** In an online graduate course, assigning rotating moderator, analyst, and arguer roles to [[learners|learners]] and a generative AI partner raised group mind-map content scores from M = 3.65 to M = 4.59 on a 1-5 SOLO scale (z = 3.771, p < 0.001), while node and branch counts stayed statistically flat ([[cheng-symbiotic-role-design-human-genai-collaboration-2026|Cheng et al. (2026)]]).
-- **Authentic, process-revealing assessment.** Shift toward [[authentic-assessment|authentic assessment]] and assessments that capture process — drafts, oral defenses, self-explanation, reflective [[eportfolio|portfolios]] — which are more AI-resistant and reveal genuine understanding.
+- **Authentic, process-revealing assessment.** Shift toward [[authentic-assessment|authentic assessment]] and assessments that capture process — drafts, oral defenses, [[self-explanation|self-explanation]], reflective [[eportfolio|portfolios]] — which are more AI-resistant and reveal genuine understanding.
 - **Personalized and adaptive paths.** Use AI-enabled [[personalized-learning|personalization]] and [[adaptive-learning|adaptive]] activities to tailor pacing and difficulty, while keeping personalization deep (task sequencing, difficulty calibration) rather than merely surface-level (custom examples).
 - **Social presence and community-building.** Deliberately cultivate social presence and [[collaborative-learning|community]] — the core of the [[community-of-inquiry|community of inquiry]] framework — through companion AI, synchronous check-ins, and peer interaction, since online isolation is a key barrier to [[student-engagement|engagement]] and [[belonging|belonging]]. In the AI era this means curating the three presences (cognitive, social, teaching) even as machine-generated discourse complicates who is "present" (see [[community-of-inquiry|community of inquiry]]).
 - **Blended [[design-thinking|design thinking]].** For hybrid formats, apply [[learning-design|learning design]] principles to decide what is best done synchronously vs. asynchronously and online vs. in person, and how AI supports each.

@@ -1,7 +1,7 @@
 ---
 title: Conversational AI
 created: "2026-08-22T04:44:37-04:00"
-updated: "2026-12-22T07:40:10-05:00"
+updated: "2026-12-31T13:20:00-05:00"
 type: concept
 foundations: [ai-literacy, human-ai-collaboration]
 technology: [conversational-ai, generative-ai, intelligent-tutoring, llm, pedagogical-agent]
@@ -91,7 +91,7 @@ Conversational agents are used to grade, and their evaluative behavior diverges 
 
 **Conversational behavior tracks the provider, not the tuning.** Across 1,971 AI and 135 human transcripts scored on six fixed rules drawn from [[learning-sciences|the learning sciences]], models from the same provider clustered together with no overlap between family ranges, which the authors read as teaching behavior following provider-wide training practices rather than individual model tuning ([[studentbench-ai-human-tutoring-gre-2026|Northcutt et al. (2026)]]).
 
-**Interface modality changed the conversation without changing the outcome.** [[fang-chatbot-psychosocial-extended-use-2025|Fang et al. (2025)]] randomized 981 adults to text, a neutral voice, or an emotionally engaging voice for four weeks of daily GPT-4o use, crossed with open-ended, non-personal, or personal topics. No condition significantly moved loneliness, real-world socialization, emotional dependence, or problematic use; the engaging voice was rated most anthropomorphic yet produced more loneliness and less dependence, and text produced the most emotional content and self-disclosure in both directions. Voluntary time, not the assigned design, tracked harm, which argues that voice and persona choices shape the exchange while duration shapes the consequence.
+**Interface modality changed the conversation without changing the outcome.** [[fang-chatbot-psychosocial-extended-use-2025|Fang et al. (2025)]] randomized 981 adults to text, a neutral voice, or an emotionally engaging voice for four weeks of daily GPT-4o use, crossed with open-ended, non-personal, or personal topics. No condition significantly moved loneliness, real-world socialization, emotional dependence, or problematic use; the engaging voice was rated most [[anthropomorphism|anthropomorphic]] yet produced more loneliness and less dependence, and text produced the most emotional content and self-disclosure in both directions. Voluntary time, not the assigned design, tracked harm, which argues that voice and persona choices shape the exchange while duration shapes the consequence.
 
 Response consistency is an infrastructure problem, not a prompting one: within-model reply similarity ran 0.715–0.795 against 0.443–0.604 between models, and adding chat history changed reply content even for the same focal message ([[semantic-variability-llm-conversation-assessment-2026|Hao (2026)]]).
 Correctness moves too, not only wording. Across 21 sessions each, four interfaces flipped the correctness status of 19 to 26 of the 30 guideline-based dental items, so a single session's accuracy is not a measure of the tool's reliability ([[davutluoglu-dental-trauma-ai-chatbot-knowledge-2026|Davutluoglu et al. (2026)]]).

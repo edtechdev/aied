@@ -1,7 +1,7 @@
 ---
 title: Deskilling
 created: "2026-11-28T16:29:16-05:00"
-updated: "2026-12-30T04:30:00-05:00"
+updated: "2026-12-31T13:20:00-05:00"
 type: concept
 foundations: [cognitive-offloading, curriculum-design]
 pedagogy: [cognitive-psychology, metacognition, prior-knowledge, transfer-of-learning, prerequisite-skills, scaffolding]
@@ -109,7 +109,7 @@ Rinta-Kahila et al. (2023) trace the loop inside one accounting firm. The softwa
 
 ## The measurement gap
 
-Educator AI dependency can be measured as two self-reported factors, educational and academic processes. [[uyar-dependency-educators-scale-development-validation-2026|Uyar et al. (2026)]] developed the Artificial Intelligence Dependency Scale for Educators through an exploratory sequential mixed-methods design: interviews, a large item pool and separate validation samples. Factor analyses supported Dependency in Educational Processes and Dependency in Academic Processes, with high reliability across 32 items; the authors frame it with automation bias and cognitive offloading. Data came from educators in Türkiye, and the scale captures self-reported reliance rather than observed behavior.
+Educator [[ai-dependence|AI dependency]] can be measured as two self-reported factors, educational and academic processes. [[uyar-dependency-educators-scale-development-validation-2026|Uyar et al. (2026)]] developed the Artificial Intelligence Dependency Scale for Educators through an exploratory sequential mixed-methods design: interviews, a large item pool and separate validation samples. Factor analyses supported Dependency in Educational Processes and Dependency in Academic Processes, with high reliability across 32 items; the authors frame it with automation bias and cognitive offloading. Data came from educators in Türkiye, and the scale captures self-reported reliance rather than observed behavior.
 
 [[cognitive-washout-ai-skill-decay-2026|Yajee (2026)]] names what almost nobody has measured: what happens after the assistant is withdrawn for days or weeks. The paper proposes a washout curve with estimable parameters, four qualitative outcomes (elastic rebound, partial plateau, latent scaffold, over-recovery) and six falsifiable predictions. It reports no data of its own. [[favero-critical-ai-tutors-empower-enslave-2025|Favero's (2025) position paper]] set the vocabulary the later studies test, warning of a generation of cognitively atrophied [[learners|learners]] without offering evidence of one.
 

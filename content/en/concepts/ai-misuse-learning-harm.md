@@ -1,7 +1,7 @@
 ---
 title: AI Misuse and Learning Harm
 created: "2026-08-12T19:08:47-04:00"
-updated: "2026-12-15T07:57:47-05:00"
+updated: "2026-12-31T13:20:00-05:00"
 connected_faqs: [does-ai-help-students-learn, how-ai-impacts-students, asynchronous-online-courses-ai]
 type: concept
 foundations: [cognitive-offloading]
@@ -45,7 +45,7 @@ The core concept, articulated in [[genai-performance-vs-learning|Yan et al. (202
 - **[[cognitive-surrender|cognitive surrender]]** — the term researchers use for students offloading thinking to AI as a passive, unreflective dependency, as opposed to the deliberate, strategic form of [[cognitive-offloading|cognitive offloading]]. It produces a measurable population-level decline in durable knowledge.
 - **Answer-copying as a crutch** — misuse is driven less by AI errors misleading students than by students copying answers instead of learning. When [[student-engagement|engagement]] analysis shows students mostly "ask for the answer," learning harm follows.
 - **Motivation erosion** — the perceived availability of an effortless AI shortcut reduces autonomous [[motivation|motivation]] and persistence, per [[self-determination-theory|self-determination theory]]. Because persistence is what produces deep learning, its erosion compounds the direct harm.
-- **Learning displacement** — the substitution of AI output for the effortful processes (elaboration, recall, self-explanation) that consolidate knowledge, consistent with [[cognitive-offloading|Over-Reliance]].
+- **Learning displacement** — the substitution of AI output for the effortful processes (elaboration, recall, [[self-explanation|self-explanation]]) that consolidate knowledge, consistent with [[cognitive-offloading|Over-Reliance]].
 - **Confusion read as intent.** When instructors do not name AI's intended role in an assignment, students define it by what is easiest, and faculty read the resulting mismatch as cheating rather than as a boundary that was never stated ([[this-is-how-we-ai-teaching-guide-2026|Hanshaw et al., 2026]]).
 
 ## The evidence base
@@ -57,8 +57,8 @@ The core concept, articulated in [[genai-performance-vs-learning|Yan et al. (202
 ## Dependency as a pathway to burnout
 
 Misuse harms more than achievement. A survey of 276 Chinese [[undergraduate-education|undergraduates]]
-([[ai-dependency-self-efficacy-teacher-support-burnout-2026|Huang et al., 2026]]) modeled AI dependency as the mediator between
-protective learner resources and learning burnout, and found it carried the entire effect: [[self-efficacy|academic self-efficacy]]
+([[ai-dependency-self-efficacy-teacher-support-burnout-2026|Huang et al., 2026]]) modeled [[ai-dependence|AI dependency]] as the mediator between
+protective learner resources and [[burnout|learning burnout]], and found it carried the entire effect: [[self-efficacy|academic self-efficacy]]
 and, more weakly, [[teacher-role|teacher]] support both reduced AI dependency, which in turn predicted burnout. Both indirect paths
 were significant and fully mediating — the direct effects became non-significant once dependency entered the model — with
 self-efficacy's path the stronger of the two. Read alongside the performance–learning gap above, the result extends the cost of

@@ -1,7 +1,7 @@
 ---
 title: Trust
 created: "2026-08-13T18:49:42-04:00"
-updated: "2026-12-31T09:35:00-05:00"
+updated: "2026-12-31T13:20:00-05:00"
 type: concept
 foundations: [ai-literacy, critical-thinking, human-ai-collaboration]
 technology: [educational-robotics, intelligent-tutoring]
@@ -80,7 +80,7 @@ How explainable a system is — and in what terms — also shapes whether teache
 
 - **Procedural fairness is a separate basis for trust.** An algorithm can be trusted because it looks less arbitrary than the people it replaces, independent of whether it is right. In the admissions literature Civan maps, 304 German students judged AI-based admissions fairer than human judgment, and comfort with an AI interview rose when it was framed as advisory rather than determinative (t = −4.19, p < .001) — a framing effect on acceptance, not evidence about the system. Trust earned this way is [[trust-calibration|calibration]]'s blind spot, which is why appropriate reliance has to be measured against outcomes rather than against how fair the process feels ([[civan-ai-higher-education-admissions-review-2026|Civan, 2026]]).
 
-Trust in AI behaves as a pathway from appraisal to reliance rather than a single attitude: perceived AI empowerment and perceived AI threat were near-independent (r=0.030) yet moved trust in opposite directions (β=0.576 and β=−0.328), and trust carried significant indirect associations with GenAI dependence in both directions ([[ai-empowerment-threat-genai-dependence-2026|Zhu et al. (2026)]]).
+Trust in AI behaves as a pathway from appraisal to reliance rather than a single attitude: perceived AI empowerment and perceived AI threat were near-independent (r=0.030) yet moved trust in opposite directions (β=0.576 and β=−0.328), and trust carried significant indirect associations with [[ai-dependence|GenAI dependence]] in both directions ([[ai-empowerment-threat-genai-dependence-2026|Zhu et al. (2026)]]).
 
 A structural model gives that bridging role an empirical test. In [[trust-calibration-genai-collaborative-regulation-2026|Bu & Li (2026)]]'s survey of 642 university students, contextual support predicted trust calibration (β = 0.56), trust calibration predicted [[collaborative-learning|collaborative]] [[regulation|regulation]] (β = 0.49) and perceived [[transfer-of-learning|transfer]] gains (β = 0.22), and the direct path from contextual support to gains was not significant.
 

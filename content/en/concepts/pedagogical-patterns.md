@@ -1,7 +1,7 @@
 ---
 title: Pedagogical Patterns
 created: "2026-09-30T16:20:00-04:00"
-updated: "2026-12-22T09:00:00-05:00"
+updated: "2026-12-31T13:20:00-05:00"
 type: concept
 foundations: [ai-education, learning-design]
 pedagogy: [pedagogy, scaffolding]
@@ -89,7 +89,7 @@ A pre-post study of 13 students in an online database course rose from 4.25 to 6
 
 **Evidence: mixed — the two halves diverge.** A worked example is presented with missing justifications to complete, or with errors to find; the student completes or repairs it, explains their reasoning, and then attempts the next problem.
 
-Adaptively assigning guided and buggy examples beat random problem-type assignment in a classroom study of 113 students (posttest M = 72.3 and 72.5 against 65.7 control, A = .58, p = .005 and p = .002). The [[knowledge-tracing|knowledge tracing]] variant narrowed the achievement gap by 77.1% for low [[prior-knowledge|prior knowledge]] students (β = 9.4, p = .001) ([[adaptive-scaffolding-cognitive-engagement-its|Dey Tithi et al., 2026]]). But *adding* the self-explanation step to elaborated AI feedback lost on every measure in a preregistered experiment with 302 participants. It doubled feedback time (4.1 vs 2.1 min, p < .001), cut problems completed by 40% (2.0 vs 3.4, p < .001), produced no gain per episode (OR = 1.03, p = .486), and lowered end-of-session mastery (65% vs 79%, d = .41, p < .001) ([[structured-reflection-ai-explanatory-feedback-2026|Asher et al., 2025]]).
+Adaptively assigning guided and buggy examples beat random problem-type assignment in a classroom study of 113 students (posttest M = 72.3 and 72.5 against 65.7 control, A = .58, p = .005 and p = .002). The [[knowledge-tracing|knowledge tracing]] variant narrowed the achievement gap by 77.1% for low [[prior-knowledge|prior knowledge]] students (β = 9.4, p = .001) ([[adaptive-scaffolding-cognitive-engagement-its|Dey Tithi et al., 2026]]). But *adding* the [[self-explanation|self-explanation]] step to elaborated AI feedback lost on every measure in a preregistered experiment with 302 participants. It doubled feedback time (4.1 vs 2.1 min, p < .001), cut problems completed by 40% (2.0 vs 3.4, p < .001), produced no gain per episode (OR = 1.03, p = .486), and lowered end-of-session mastery (65% vs 79%, d = .41, p < .001) ([[structured-reflection-ai-explanatory-feedback-2026|Asher et al., 2025]]).
 
 How many examples to give before practice is itself content-dependent, which the section's framing of "worked examples then problems" leaves open. In a 2×2 experiment with 95 participants on geometry-area materials, practice-only training produced larger gains for verbatim facts while alternating examples with practice produced larger gains for generalizable skills (β = 0.41, p = .038, d = 0.38) ([[rachatasumrit-example-problem-ratio-2026|Rachatasumrit, Koedinger and Carvalho, 2025]]). A sequence cannot be judged as worked examples against practice in the abstract, because the right mix follows from whether the target is a fact or a skill.
 

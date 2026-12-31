@@ -1,7 +1,7 @@
 ---
 title: Academic Integrity
 created: "2026-08-09T07:47:05-04:00"
-updated: "2026-12-31T11:05:58-05:00"
+updated: "2026-12-31T13:20:00-05:00"
 connected_faqs: [writing-instruction-ai-best-practices, should-we-use-ai-detectors, redesign-assessment-ai-era, reduce-ai-cheating, addressing-common-misconceptions-ai-education, course-ai-policy, verify-ai-output, group-work-ai, asynchronous-online-courses-ai, evidence-against-ai-detectors-education]
 connected_podcasts: [integrity-designed-not-enforced, the-async-vacuum]
 connected_videos: [rethinking-academic-integrity, stop-using-ai-detectors, why-education-cannot-depend-on-ai-detectors]
@@ -232,7 +232,7 @@ Academic integrity connects to [[assessment-validity|assessment validity]], [[ai
 - **From policing to dialog: learning verification.** A practitioner account of Grand Canyon University's institution-wide framework ([[best-response-student-ai-dialog-2026|Mandernach 2026]]) argues detection is unreliable and formal integrity processes rarely reach resolution. Faculty are left with "suspicion without recourse." GCU instead adopted **learning verification** — asking students to demonstrate understanding of their submitted work in a brief conversation — reframing integrity from a compliance problem to an assessment problem. It restores faculty authority, shifts students from "how not to get caught" to genuine [[student-engagement|engagement]], and treats AI use as acceptable when the student can demonstrate learning; students' initial anxiety about verification underscores that surveillance-heavy policy can corrode [[trust|trust]].
 
 - **GenAI defeats autogradable homework (2026):** ChatGPT passed every one of 150 test sessions on deliberately hardened, autogradable Qiskit (quantum computing) homework designs — [[personalized-learning|personalization]], hidden references, reflections, [[simulation|simulator]] execution — showing that rubric-based graders cannot reliably distinguish AI-completed from student-completed work and arguing for direct assessment of understanding ([[chatgpt-qiskit-homework-autogradable-2026|Kaltchenko et al., 2026]]).
-- **Evaluation in the age of AI — output as evidence (2026):** a university-level analysis argues the AI assessment crisis is a misalignment between assessment design and [[learning-gains|learning outcomes]], not just dishonesty. It documents surveillance harms (lockdown browsers, [[sensor-and-gaze-analytics|eye-tracking]]), a "Disclosure Trap" (students fear declaring AI use lowers marks), a performance gap that grades socioeconomic status (paid vs. free [[llm|LLM]] tiers), and "pedagogical burnout" among faculty policing AI — recommending process-based evaluation over detection ([[evaluation-age-ai-output-evidence-2026|Chowdhury et al., 2026]]).
+- **Evaluation in the age of AI — output as evidence (2026):** a university-level analysis argues the AI assessment crisis is a misalignment between assessment design and [[learning-gains|learning outcomes]], not just dishonesty. It documents surveillance harms (lockdown browsers, [[sensor-and-gaze-analytics|eye-tracking]]), a "Disclosure Trap" (students fear declaring AI use lowers marks), a performance gap that grades socioeconomic status (paid vs. free [[llm|LLM]] tiers), and "pedagogical [[burnout|burnout]]" among faculty policing AI — recommending process-based evaluation over detection ([[evaluation-age-ai-output-evidence-2026|Chowdhury et al., 2026]]).
 
 ## Newer evidence: ethical reasoning, detection limits, AI marketing, and ghost students
 

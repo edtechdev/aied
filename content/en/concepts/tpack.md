@@ -1,7 +1,7 @@
 ---
 title: Technological Pedagogical Content Knowledge (TPACK)
 created: "2026-08-14T10:37:25-04:00"
-updated: "2026-12-21T19:00:02-05:00"
+updated: "2026-12-31T13:20:00-05:00"
 source_updated: "2026-12-09T13:50:00-05:00"
 type: concept
 foundations: [ai-literacy, curriculum-design, educational-development, learning-design, teacher-role, teacher-ai-competency]
@@ -81,7 +81,7 @@ TPACK holds that effective technology integration is not the sum of separate kno
 
 AI literacy assessment for foreign language teachers needs an expanded TPACK frame, not a single knowledge score. [[ren-assessing-artificial-intelligence-literacy-foreign-2026|Ren and Li (2026)]] critically review assessment and measurement studies from Web of Science and Scopus and propose a six-dimension model: conceptual understanding, technical proficiency, pedagogical integration, adaptive expertise, ethical reasoning and self-efficacy. Each dimension carries illustrative item types and behavioral standards, from selected response to extended responses probing generative AI use and privacy. The review is narrative rather than systematic, so the model is a proposal, not a validated instrument.
 
-Teachers in gifted education report moderate confidence for AI integration. [[onal-ready-gifted-education-teachers-integration-2026|Önal et al. (2026)]] surveyed 191 teachers in Türkiye's gifted education centers and interviewed five, reading teacher AI competency through TPACK, TAM and AI literacy. Scores were highest on assistance, while other dimensions and the total were moderate; education level and self-reported AI knowledge predicted differences. Teachers described AI mainly as a tool for materials and time efficiency, pairing comfort with caution about anthropomorphic interaction and privacy. The self-report, explanatory design limits claims about practice.
+Teachers in gifted education report moderate confidence for AI integration. [[onal-ready-gifted-education-teachers-integration-2026|Önal et al. (2026)]] surveyed 191 teachers in Türkiye's gifted education centers and interviewed five, reading teacher AI competency through TPACK, TAM and AI literacy. Scores were highest on assistance, while other dimensions and the total were moderate; education level and self-reported AI knowledge predicted differences. Teachers described AI mainly as a tool for materials and time efficiency, pairing comfort with caution about [[anthropomorphism|anthropomorphic]] interaction and privacy. The self-report, explanatory design limits claims about practice.
 
 The AI era has pushed the framework toward a technology-with-intelligence reading. Rather than a passive tool, generative AI is an active agent that can plan, generate content, tutor, and adapt — so integration knowledge increasingly includes **orchestration**: deciding when and how AI acts, scaffolds, or yields to [[human-in-the-loop-ai|human judgment]].
 

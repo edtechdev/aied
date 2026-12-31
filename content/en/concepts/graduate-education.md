@@ -1,7 +1,7 @@
 ---
 title: Graduate Education
 created: "2026-11-15T00:10:00-05:00"
-updated: "2026-12-21T14:20:59-05:00"
+updated: "2026-12-31T13:20:00-05:00"
 type: concept
 pedagogy: [professional-training, self-regulated-learning, scaffolding, metacognition, collaborative-learning]
 technology: [generative-ai, llm, simulation, intelligent-tutoring, learning-analytics]
@@ -113,7 +113,7 @@ The literacy construct is better specified than it is measured. Zhi, Yang, and H
 
 Students also build their own rules when institutional guidance lags. [[parra-graduate-students-frontier-genai-emerging-2026|Parra et al. (2026)]] used a qualitative descriptive survey of 24 graduate students in online educational technology courses at a southwest borderland university. Students moved from limited prior exposure toward purpose-driven use for brainstorming, writing, and teaching; they framed generative AI as a collaborative partner but raised accuracy, over-reliance, equity, and integrity concerns, and described policy as fragmented and usually set course by course.
 
-Two [[curriculum-design|curriculum]] findings matter for supervisors. Among 36 US health AI programs, 80.6% taught [[ethics]] and 22.2% taught data provenance at the level the authors set, and 76.1% of named instructors came from computational disciplines against 3.3% from the social sciences or [[humanities-education|humanities]]. Among 1,157 graduate students in China, functional GenAI dependence was associated with higher [[self-report-measures|self-reported]] research [[creativity]] (β = 0.457) far more strongly than existential dependence (β = 0.147), with critical thinking carrying about 85% of the functional pathway.
+Two [[curriculum-design|curriculum]] findings matter for supervisors. Among 36 US health AI programs, 80.6% taught [[ethics]] and 22.2% taught data provenance at the level the authors set, and 76.1% of named instructors came from computational disciplines against 3.3% from the social sciences or [[humanities-education|humanities]]. Among 1,157 graduate students in China, functional [[ai-dependence|GenAI dependence]] was associated with higher [[self-report-measures|self-reported]] research [[creativity]] (β = 0.457) far more strongly than existential dependence (β = 0.147), with critical thinking carrying about 85% of the functional pathway.
 
 ## Connections
 

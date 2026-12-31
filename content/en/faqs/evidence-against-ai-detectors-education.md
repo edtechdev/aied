@@ -1,7 +1,7 @@
 ---
 title: "What Is the Evidence Against Using AI Detectors in Education?"
 created: "2026-12-22T08:49:00-05:00"
-updated: "2026-12-22T10:39:00-05:00"
+updated: "2026-12-31T13:20:00-05:00"
 type: faq
 weight: 89
 connected_podcasts: [why-universities-must-abandon-ai-detectors]
@@ -63,7 +63,7 @@ If you only have a couple of minutes—or want a one-page sheet for a department
 | Confronting a student with a detector screenshot | Reverses burden of proof, triggers defensiveness, and fails due-process standards ([[munoz-misconduct-allegation-evidence-2026|Munoz et al., 2026]]) | Hold a **5-minute learning verification conversation** focused on choices and understanding |
 | Enforcing a blanket "No AI" syllabus ban | Ambiguous in practice; penalizes speech-to-text/OCR accommodations; pushes use underground | Publish **task-step rules** naming permitted vs. restricted cognitive acts + explicit accessibility protection |
 | Using a generic "Did you use AI? Yes/No" checkbox | Drives concealment under ambiguity and fear (74% non-disclosure; [[gonsalves-student-non-compliance-ai-declarations-2025|Gonsalves, 2025]]) | Require a **4-line stage-specific disclosure & verification note** with zero penalty for honest reporting |
-| Renewing annual AI detector site licenses | Pays for weak appeals, legal exposure, and faculty burnout without improving learning | Fund **program-level assessment redesign**, verification capacity, and discipline-specific faculty development |
+| Renewing annual AI detector site licenses | Pays for weak appeals, legal exposure, and [[burnout|faculty burnout]] without improving learning | Fund **program-level assessment redesign**, verification capacity, and discipline-specific faculty development |
 
 **The 5-minute learning verification conversation (for instructors)**
 

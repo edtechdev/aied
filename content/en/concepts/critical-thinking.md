@@ -2,7 +2,7 @@
 connected_resources: [pressing-prompts, student-guide-to-ai]
 title: Critical Thinking
 created: "2026-08-09T07:47:05-04:00"
-updated: "2026-12-29T04:52:00-05:00"
+updated: "2026-12-31T13:20:00-05:00"
 type: concept
 foundations: [ai-education, ai-literacy, cognitive-offloading]
 pedagogy: [scaffolding, socratic-method]
@@ -171,7 +171,7 @@ The zero-order correlation in that literature is not significant (r = 0.156, 95%
 
 **A third pathway runs through engagement, and only for some forms of literacy.** The two-pathway account above assumes AI use acts on critical thinking through dependence and motivation. Ma (2026) adds a route through [[student-engagement|engagement]] and shows it is selective. In a survey of 72 design students after an eight-week course, the composite [[ai-literacy|AI literacy]] score reached critical thinking partly through engagement, with an indirect path of 0.113 against a direct path of 0.285. At the dimension level only *awareness* ran entirely through engagement; *evaluation* held a direct path with no significant indirect one, and *usage* moved neither outcome. The data are self-reported from one small course, which rules out treating the pathway as established, but the pattern does show the route depends on which form of literacy a course teaches ([[ma-ai-literacy-critical-thinking-design-education-2026|Ma, 2026]]).
 
-Critical thinking can also act earlier, on the route into dependence rather than on its consequences. In a survey of 1,178 Chinese university students, self-reported AI-context critical thinking weakened the association between [[anxiety-and-stress|academic stress]] and motivation to offload cognitive work ([[li-academic-stress-ai-dependence-2026|Li and Xu, 2026]]). The conditional indirect association with AI dependence fell from 0.138 at low critical-thinking scores to 0.046 at high scores. The measure captured reported tendencies to question AI information and reflect on reasoning, not observed verification, and the cross-sectional design leaves the sequence untested.
+Critical thinking can also act earlier, on the route into dependence rather than on its consequences. In a survey of 1,178 Chinese university students, self-reported AI-context critical thinking weakened the association between [[anxiety-and-stress|academic stress]] and motivation to offload cognitive work ([[li-academic-stress-ai-dependence-2026|Li and Xu, 2026]]). The conditional indirect association with [[ai-dependence|AI dependence]] fell from 0.138 at low critical-thinking scores to 0.046 at high scores. The measure captured reported tendencies to question AI information and reflect on reasoning, not observed verification, and the cross-sectional design leaves the sequence untested.
 
 **A flat perception profile is not a thinking profile.** Among 320 Palestinian university students, perceived support for critical thinking averaged 3.93 of 5 and varied by 0.04 across dimensions: logical 3.95, analytical 3.93, inferential 3.92, evaluative 3.91 ([[jabali-palestinian-chatgpt-critical-thinking-2026|Jabali & Alawneh, 2026]]). A 32-item instrument returning that profile is measuring a belief about the tool, and the interviews show verification meaning coherence with the question rather than a check against a source.
 
