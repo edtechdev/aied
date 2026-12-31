@@ -1,7 +1,7 @@
 ---
 title: "Leveraging AI-powered natural language processing tools to enhance technical English proficiency among EFL students in computer science programs in KSA"
 created: "2026-12-31T10:27:00-05:00"
-updated: "2026-12-31T10:53:17-05:00"
+updated: "2026-12-31T11:05:58-05:00"
 published: "2026-12-18"
 type: article
 authors: ["Ismat Jabeen", "Padmaja Savaram"]
@@ -33,7 +33,7 @@ source_depth: full text
 verified: [citation, numbers]
 ---
 
-> **Synthesis:** Jabeen and Savaram (2026) examine how EFL students in a computer science program at a Saudi university use AI-powered natural language processing tools for technical English, and propose an integration framework. In a survey of 72 students, 82% reported using NLP tools independently, most often to improve reading and writing and complete assignments, while perceived formal classroom integration was limited, especially for speaking and listening. A literature-informed review then identified tools and a contextually grounded framework for writing and oral fluency.
+> **Synthesis:** Jabeen and Savaram (2026) examine how EFL students in a [[cs-education|computer science]] program at a Saudi [[higher-ed|university]] use AI-powered [[educational-nlp|natural language processing]] tools for technical English, and propose an integration framework. In a survey of 72 students, 82% reported using NLP tools independently, most often to improve reading and [[writing-education|writing]] and complete assignments, while perceived formal classroom integration was limited, especially for [[speaking-and-presentation|speaking]] and listening. A literature-informed review then identified tools and a contextually grounded framework for writing and oral fluency.
 
 ## Key Findings
 
@@ -52,12 +52,12 @@ Phase 2 was a literature-informed narrative review of international and Saudi li
 ## What this means for practice
 
 - **Instructors.** The gap between independent use and classroom integration is the main finding: students already use these tools, so course design should make their use visible, structured, and connected to speaking and listening, not only reading and writing.
-- **Designers.** A computer-science-specific framework can scaffold technical vocabulary and oral explanations, but the study provides no evidence of learning gains from the framework itself.
+- **Designers.** A computer-science-specific framework can scaffold technical vocabulary and oral explanations, but the study provides no evidence of [[learning-gains|learning gains]] from the framework itself.
 - **Researchers.** Test the framework with a comparison group and instructor perspectives. The study connects to [[language-learning|language learning]], [[english-education|English education]], and [[llm|large language models]].
 
 ## Limitations
 
-The sample was 72 female EFL students at one Saudi university, recruited by convenience sampling, with a 28.2% response rate. The study used a single questionnaire and excluded instructors' perspectives. The framework is based on a narrative review and has not been empirically tested. Data were self-reported, and the Yes/Maybe/No format may have limited the granularity of responses.
+The sample was 72 female EFL students at one Saudi university, recruited by convenience sampling, with a 28.2% response rate. The study used a single questionnaire and excluded instructors' perspectives. The framework is based on a narrative review and has not been empirically tested. Data were [[self-report-measures|self-reported]], and the Yes/Maybe/No format may have limited the granularity of responses.
 
 ## Citation
 

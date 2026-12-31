@@ -1,7 +1,7 @@
 ---
 title: "The structural pathways from AI attitude to AI literacy among university students: considering the serial mediators of AI self-efficacy and AI motivation"
 created: "2026-12-31T10:05:00-05:00"
-updated: "2026-12-31T10:53:17-05:00"
+updated: "2026-12-31T11:05:58-05:00"
 published: "2026-10-08"
 type: article
 authors: ["Xu Wang", "Jinpeng Niu"]
@@ -33,7 +33,7 @@ source_depth: full text
 verified: [citation, numbers]
 ---
 
-> **Synthesis:** Wang and Niu (2026) examine associations between university students' AI attitude and AI literacy, with AI [[self-efficacy|self-efficacy]] and AI [[motivation|motivation]] as serial mediators. In a survey of 1,323 students at two universities in Shandong, China, AI attitude was positively associated with AI literacy directly and through self-efficacy, motivation, and the self-efficacy-to-motivation sequence. The authors caution that classroom-level clustering was not recorded, so the results should be treated as exploratory associations.
+> **Synthesis:** Wang and Niu (2026) examine associations between university students' AI attitude and AI literacy, with AI [[self-efficacy|self-efficacy]] and AI [[motivation|motivation]] as serial mediators. In a survey of 1,323 [[higher-ed|university students]] at two universities in Shandong, China, AI attitude was positively associated with AI literacy directly and through self-efficacy, motivation, and the self-efficacy-to-motivation sequence. The authors caution that classroom-level clustering was not recorded, so the results should be treated as exploratory associations.
 
 ## Key Findings
 
@@ -45,7 +45,7 @@ verified: [citation, numbers]
 
 ## Study design
 
-The study surveyed 1,323 college students from two universities in Shandong, China: 597 men and 726 women, including 486 first-year, 535 second-year, 209 third-year, and 93 fourth-year students. AI attitude, AI self-efficacy, AI motivation, and AI literacy were measured with self-report scales. A chain mediation model tested direct and indirect associations, with gender and income as covariates.
+The study surveyed 1,323 college students from two universities in Shandong, China: 597 men and 726 women, including 486 first-year, 535 second-year, 209 third-year, and 93 fourth-year students. AI attitude, AI self-efficacy, AI motivation, and AI literacy were measured with [[self-report-measures|self-report]] scales. A chain mediation model tested direct and indirect associations, with gender and income as covariates.
 
 The design is cross-sectional. Because students were nested in classes but cluster identifiers were not recorded, standard errors may be underestimated. The authors describe the findings as preliminary associations that require more rigorous hierarchical replication.
 

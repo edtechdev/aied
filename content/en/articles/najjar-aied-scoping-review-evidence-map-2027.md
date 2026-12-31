@@ -1,7 +1,7 @@
 ---
 title: "Artificial Intelligence in Education: A Scoping Review and Evidence Map of Experimental and Comparative Studies of Learning and Cognitive Outcomes"
 created: "2026-12-31T10:05:00-05:00"
-updated: "2026-12-31T10:53:17-05:00"
+updated: "2026-12-31T11:05:58-05:00"
 published: "2026-12-31"
 type: article
 authors: ["Najib Najjar", "Maya El Hajj", "Harvey Oueijan", "Tania Bitar", "Walid Hleihel"]
@@ -33,7 +33,7 @@ source_depth: full text
 verified: [citation, numbers]
 ---
 
-> **Synthesis:** Najjar et al. (2027) map experimental and comparative studies of AI in education using a PRISMA-ScR scoping review. A Scopus search in October 2026 returned 10,703 records; Claude screened titles and abstracts, and the authors mapped 2,573 records classified KEEP. The map is dominated by chatbots and large language models, higher education, and language learning, with many records coded as quasi-experimental. The authors emphasize that this is a preliminary map of abstracts, not a quality appraisal or a confirmed evidence base.
+> **Synthesis:** Najjar et al. (2027) map experimental and comparative studies of [[ai-education|AI in education]] using a PRISMA-ScR [[meta-analysis-systematic-review|scoping review]]. A Scopus search in October 2026 returned 10,703 records; Claude screened titles and abstracts, and the authors mapped 2,573 records classified KEEP. The map is dominated by [[conversational-ai|chatbots]] and [[llm|large language models]], [[higher-ed|higher education]], and [[language-learning|language learning]], with many records coded as quasi-experimental. The authors emphasize that this is a preliminary map of abstracts, not a quality appraisal or a confirmed evidence base.
 
 ## Key Findings
 

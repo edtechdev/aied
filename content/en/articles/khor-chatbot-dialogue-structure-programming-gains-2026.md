@@ -1,7 +1,7 @@
 ---
 title: "Decoding Student–Chatbot Dialogues: How Interaction Structure Is Associated with Learning Gains in AI-Assisted Programming"
 created: "2026-12-31T10:05:00-05:00"
-updated: "2026-12-31T10:53:17-05:00"
+updated: "2026-12-31T11:05:58-05:00"
 published: "2026-05-09"
 type: article
 authors: ["Ean Teng Khor", "Arunaksh Kapoor"]
@@ -33,7 +33,7 @@ source_depth: full text
 verified: [citation, numbers]
 ---
 
-> **Synthesis:** Khor and Kapoor (2026) analyze how secondary school students' dialogues with an AI programming chatbot relate to pre-to-post learning gains. Fifty students completed an unassisted pre-test, a chatbot-supported programming task, and an unassisted post-test; 26 showed learning gains, 15 no gain, and 9 learning loss. [[network-analysis|Epistemic network analysis]] showed that the gain group had more connected multi-turn patterns involving solution attempts, feedback uptake, knowledge contributions, and clarification after feedback. Sentiment polarity differed only slightly across groups.
+> **Synthesis:** Khor and Kapoor (2026) analyze how [[secondary-education|secondary school]] students' dialogues with an AI [[cs-education|programming]] [[conversational-ai|chatbot]] relate to pre-to-post [[learning-gains|learning gains]]. Fifty students completed an unassisted pre-test, a chatbot-supported programming task, and an unassisted post-test; 26 showed learning gains, 15 no gain, and 9 learning loss. [[network-analysis|Epistemic network analysis]] showed that the gain group had more connected multi-turn patterns involving solution attempts, [[feedback-uptake|feedback uptake]], knowledge contributions, and clarification after feedback. Sentiment polarity differed only slightly across groups.
 
 ## Key Findings
 

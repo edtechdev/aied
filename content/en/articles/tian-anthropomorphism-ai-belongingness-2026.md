@@ -1,7 +1,7 @@
 ---
 title: "Perceived anthropomorphism of AI and belongingness need: the sequential roles of liking and perceived emotional support"
 created: "2026-12-31T10:05:00-05:00"
-updated: "2026-12-31T10:53:17-05:00"
+updated: "2026-12-31T11:05:58-05:00"
 published: "2026-07-23"
 type: article
 authors: ["Jinrui Tian", "Boxuan Li", "Ronghua Zhang", "Xiaoliang Liu"]
@@ -33,7 +33,7 @@ source_depth: full text
 verified: [citation, numbers]
 ---
 
-> **Synthesis:** Tian et al. (2026) examine how perceived anthropomorphism of AI relates to users' belongingness need through liking of AI and perceived emotional support. In a survey of 473 college students with prior AI or conversational-assistant experience, confirmatory factor analysis supported a four-factor structure separating anthropomorphism, liking, emotional support, and belongingness need. Liking and perceived emotional support each mediated the association, and the sequential path from anthropomorphism through both mediators to belongingness need was significant. The outcome measures desire for belonging, not satisfaction of that need.
+> **Synthesis:** Tian et al. (2026) examine how perceived anthropomorphism of AI relates to users' belongingness need through liking of AI and perceived emotional support. In a survey of 473 [[higher-ed|college students]] with prior AI or [[conversational-ai|conversational-assistant]] experience, confirmatory factor analysis supported a four-factor structure separating anthropomorphism, liking, emotional support, and [[belonging|belongingness need]]. Liking and perceived emotional support each mediated the association, and the sequential path from anthropomorphism through both mediators to belongingness need was significant. The outcome measures desire for belonging, not satisfaction of that need.
 
 ## Key Findings
 
@@ -47,7 +47,7 @@ verified: [citation, numbers]
 
 The study surveyed 473 college students who had used AI tools or conversational AI assistants. Measures covered perceived anthropomorphism of AI, liking of AI, perceived emotional support, and belongingness need. Confirmatory factor analysis compared the hypothesized four-factor model with alternatives; mediation analysis with bootstrapped confidence intervals tested the indirect paths.
 
-The design is cross-sectional and self-report. Common-method variance is a concern because all measures came from the same questionnaire. The authors explicitly frame the results as associations and as evidence about belongingness-related motivation rather than emotional well-being.
+The design is cross-sectional and [[self-report-measures|self-report]]. Common-method variance is a concern because all measures came from the same questionnaire. The authors explicitly frame the results as associations and as evidence about belongingness-related motivation rather than emotional well-being.
 
 ## What this means for practice
 

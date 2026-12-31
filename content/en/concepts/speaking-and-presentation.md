@@ -1,7 +1,7 @@
 ---
 title: "Speaking and Presentation"
 created: "2026-12-11T13:57:27-05:00"
-updated: "2026-12-31T10:53:17-05:00"
+updated: "2026-12-31T11:05:58-05:00"
 type: concept
 foundations: [ai-literacy]
 pedagogy: [scaffolding]
@@ -46,7 +46,7 @@ ai_assist:
 
 ## Introduction
 
-Speaking is the other half of communication, and in most institutions it is taught in a separate course from writing: public speaking and effective speech in general education, presentations and posters inside the disciplines, seminars and viva examinations at the end. What these share is a performance the student cannot edit after the fact. A written draft can be revised until it is right; a talk is judged in real time, by an audience whose attention is visible.
+Speaking is the other half of communication, and in most institutions it is taught in a separate course from [[writing-education|writing]]: public speaking and effective speech in general education, presentations and posters inside the disciplines, seminars and viva examinations at the end. What these share is a performance the student cannot edit after the fact. A written draft can be revised until it is right; a talk is judged in real time, by an audience whose attention is visible.
 
 AI enters this space in three different roles, and conflating them is the main source of confusion. The first is a rehearsal partner that listens and responds. The second is a coach that scores a recording against a rubric. The third is a participant — an audience member, a discussion partner, a debate moderator. Each role draws on a different evidence base, and only the second has anything like controlled evidence of effect.
 
@@ -56,9 +56,9 @@ Three neighbouring pages hold adjacent material. [[oral-assessment|Oral assessme
 
 **Rehearsal partners reduce anxiety, and the [[transfer-of-learning|transfer]] is unobserved.** [[ai-speaking-practice-communicative-readiness-2026|Wang and Li (2026)]] ran a survey of 708 [[multilingual-learning|English learners]] and then a scenario experiment with 726 participants who imagined preparing with a voice assistant or a phone recording for a graded or ungraded group discussion. In the survey, more AI-assisted practice went with greater willingness to communicate with people and lower speaking anxiety, with anxiety carrying part of the association. The scenarios favored the voice assistant on both measures. Neither study watched a real conversation, and the tool comparison bundled voice with dialogue, responsiveness and feedback, so it cannot say which feature did the work.
 
-[[abdelrady-speaking-impact-microsoft-365-copilot-2026|Abdelrady et al. (2026)]] supply a classroom comparison that addresses part of that gap. Fifty-two EFL undergraduates in two intact classes practiced speaking for eight weeks, one group with Microsoft 365 Copilot voice chat and the other with peers. The Copilot group improved more on speech rate, mean length of run, turn-taking, repair and topic management, and its logged speaking time rose while autonomy scores increased. The study is a single course with intact classes, but it moves the evidence from imagined rehearsal to classroom speaking practice.
+[[abdelrady-speaking-impact-microsoft-365-copilot-2026|Abdelrady et al. (2026)]] supply a classroom comparison that addresses part of that gap. Fifty-two EFL [[undergraduate-education|undergraduates]] in two intact classes practiced speaking for eight weeks, one group with Microsoft 365 Copilot voice chat and the other with peers. The Copilot group improved more on speech rate, mean length of run, turn-taking, repair and topic management, and its logged speaking time rose while autonomy scores increased. The study is a single course with intact classes, but it moves the evidence from imagined rehearsal to classroom speaking practice.
 
-A randomized active-control trial strengthens the anxiety claim without settling transfer. [[chang-llm-coaching-agents-vr-public-speaking-2026|Chang, Che, and Zhang (2026)]] assigned 120 participants to LLM-driven embodied VR judges or attention-matched generic feedback. Adaptive coaching lowered self-reported state anxiety and public-speaking anxiety appraisals more, and lower self-reported anxiety remained at one-week and one-month follow-ups in the same VR setting. No physiological measures or blinded performance ratings were collected, and follow-up stayed in VR, so the result supports practice maintenance more than performance in a live room.
+A randomized active-control trial strengthens the anxiety claim without settling transfer. [[chang-llm-coaching-agents-vr-public-speaking-2026|Chang, Che, and Zhang (2026)]] assigned 120 participants to [[llm|LLM]]-driven [[embodied-learning|embodied]] VR judges or attention-matched generic feedback. Adaptive coaching lowered self-reported state anxiety and public-speaking anxiety appraisals more, and lower self-reported anxiety remained at one-week and one-month follow-ups in the same VR setting. No physiological measures or blinded performance ratings were collected, and follow-up stayed in VR, so the result supports practice maintenance more than performance in a live room.
 
 **Practice systems retain students who need them most.** [[zou-continuance-intention-speaking-practice-ai-2026|Zou and colleagues (2026)]] surveyed 245 Chinese international students in the UK and interviewed 16 of them. Satisfaction and [[technology-acceptance-model|perceived usefulness]] predicted continued use, as expected. So did three acculturative stressors — academic stress, language insufficiency and social isolation — which is the finding that matters for teaching: retention tracks unmet need, so a popular speaking app is not evidence that it works.
 
@@ -78,7 +78,7 @@ Writing feedback can point at a sentence. Speaking feedback has to name a layer 
 
 Pacing and content faithfulness are thin because they require knowing what the talk was supposed to establish. A model can measure how fast someone spoke; judging whether a two-minute methods section was proportionate needs the rubric and the field. Suen and Hung's strongest results are on delivery dimensions, where the signal is in the recording. The call on content sits with the instructor, and the instrument that reaches it is the [[rubrics|rubric]], not the model.
 
-The moderation results point at the same boundary from the other side. Students accept an AI chair, and acceptance lowers the cost of running practice debates. But the route-to-reuse difference suggests they experience the AI session as a transaction — useful or not — and the human session as an occasion. If the pedagogical value of a debate is the occasion, then automating the chair buys frequency and risks exactly the thing being taught.
+The moderation results point at the same boundary from the other side. Students accept an AI chair, and acceptance lowers the cost of running practice debates. But the route-to-reuse difference suggests they experience the AI session as a transaction — useful or not — and the human session as an occasion. If the [[pedagogy|pedagogical]] value of a debate is the occasion, then automating the chair buys frequency and risks exactly the thing being taught.
 
 Anxiety is the third thread, and it is not a proxy for competence. Lower anxiety appears in the rehearsal studies and in the speech course, and in both places it can mean a student who now practices more or a student who now avoids the room. [[self-efficacy|Perceived competence]] falling while interest rises, as Petricini and Cruz report, is the more informative pattern: it suggests students recalibrated toward what speaking actually demands.
 

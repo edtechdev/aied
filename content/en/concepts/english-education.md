@@ -1,7 +1,7 @@
 ---
 title: English Education (EAP / EFL / ESL)
 created: "2026-08-21T12:30:00-04:00"
-updated: "2026-12-31T10:53:17-05:00"
+updated: "2026-12-31T11:05:58-05:00"
 type: concept
 technology: [generative-ai]
 assessment: [ai-feedback-quality, automated-assessment, academic-integrity]
@@ -81,9 +81,9 @@ Many writing-education articles are English-first (e.g., [[marked-pedagogies-lin
 - **L2 English writing/assessment:** [[self-referential-l2-writing-llm-assessment|self-referential L2 writing assessment]], [[ai-interlocutor-l2-spoken-dialogue|L2 spoken-dialogue interlocutors]].
 - **Linguistic equity / World Englishes:** [[genai-linguistic-diversity-academic-writing|GenAI and linguistic diversity in academic writing]], [[governing-unseen-ai-literacy-language-teachers-2026|AI literacy among language teachers]], [[structural-silence-underrepresented-language-ai-2026|underrepresented languages in AI infrastructure]].
 
-**Adult ESL feedback can be hybrid rather than AI-only.** In six community-college ESL classes, Minnillo (2026) found that a cycle pairing peer response, AI writing feedback and structured reflection raised appreciation of AI feedback relative to usual instruction, while self-reported AI knowledge did not change ([[minnillo-pairr-adult-esl-self-regulation-2026|Minnillo (2026)]]). Peer response stayed in the cycle, and students often used AI comments to fill gaps they perceived in peer feedback.
+**Adult ESL feedback can be hybrid rather than AI-only.** In six community-college ESL classes, Minnillo (2026) found that a cycle pairing peer response, AI writing feedback and structured [[reflection|reflection]] raised appreciation of AI feedback relative to usual instruction, while [[self-report-measures|self-reported]] AI knowledge did not change ([[minnillo-pairr-adult-esl-self-regulation-2026|Minnillo (2026)]]). Peer response stayed in the cycle, and students often used AI comments to fill gaps they perceived in peer feedback.
 
-Independent use can outrun classroom integration. [[jabeen-nlp-technical-english-2026|Jabeen and Savaram (2026)]] surveyed 72 EFL computer science students in Saudi Arabia: 82% used NLP tools on their own, most often for reading, writing, and assignments, while formal integration was limited, especially for listening and speaking. Students wanted computer-science-specific tools and a framework for technical writing and oral fluency. The framework was proposed, not tested, and the sample was a small female-only convenience group.
+Independent use can outrun classroom integration. [[jabeen-nlp-technical-english-2026|Jabeen and Savaram (2026)]] surveyed 72 EFL [[cs-education|computer science]] students in Saudi Arabia: 82% used NLP tools on their own, most often for reading, writing, and assignments, while formal integration was limited, especially for listening and speaking. Students wanted computer-science-specific tools and a framework for [[technical-and-professional-writing|technical writing]] and [[speaking-and-presentation|oral fluency]]. The framework was proposed, not tested, and the sample was a small female-only convenience group.
 
 ## Why it matters
 
@@ -91,7 +91,7 @@ AI's English dominance is a defining feature of this strand. Because models are 
 
 A Scopus-based synthesis of 54 EFL studies locates the field's most-reported [[limitations-in-aied-research|limitations]] in learner [[agency|autonomy]]: [[cognitive-offloading|overreliance]] on AI in 27 studies (50%) and reduced [[critical-thinking|critical thinking]] in 25 (46%), against unreliable AI-generated output in 22 (41%) as the leading technical problem ([[ai-limitations-efl-higher-education-review-2026|Espinoza-Celi & Vargas-Saritama (2026)]]).
 
-Trust and emotions also sit upstream of that autonomy. In 732 Chinese EFL translation learners, trust in AI-assisted feedback predicted learner autonomy and perceived control more strongly than enjoyment or anxiety ([[huang-trust-emotions-agency-ai-language-2026|Huang & Pan, 2026]]). The finding qualifies the overreliance picture: the autonomy the field reports as eroded is also an outcome of the learner's trust in the feedback and assessment they receive.
+Trust and emotions also sit upstream of that autonomy. In 732 Chinese EFL translation learners, [[trust|trust]] in AI-assisted feedback predicted learner autonomy and perceived control more strongly than enjoyment or [[anxiety-and-stress|anxiety]] ([[huang-trust-emotions-agency-ai-language-2026|Huang & Pan, 2026]]). The finding qualifies the overreliance picture: the autonomy the field reports as eroded is also an outcome of the learner's trust in the feedback and assessment they receive.
 
 ## Implications for Practice
 

@@ -1,7 +1,7 @@
 ---
 title: "Associations of perceived generative AI memory quality with functional reliance behavior and continued use tendencies"
 created: "2026-12-31T10:05:00-05:00"
-updated: "2026-12-31T10:53:17-05:00"
+updated: "2026-12-31T11:05:58-05:00"
 published: "2026-12-17"
 type: article
 authors: ["Yinong Qiu", "Qingfeng Zhang"]
@@ -33,7 +33,7 @@ source_depth: full text
 verified: [citation, numbers]
 ---
 
-> **Synthesis:** Qiu and Zhang (2026) examine how the perceived quality of [[generative-ai|generative AI]] memory functions relates to reliance on those functions and willingness to keep using them. In a survey of 589 adult users in China, higher perceived memory quality was associated with greater current reliance and stronger continued-use intentions. Pleasure, autonomy, and habit mediated both outcomes, while trustworthiness mediated current reliance but not prospective continued use. The authors frame persistent memory as contextual continuity delegation and distinguish reliance during ongoing use from willingness to maintain the function.
+> **Synthesis:** Qiu and Zhang (2026) examine how the perceived quality of [[generative-ai|generative AI]] memory functions relates to reliance on those functions and willingness to keep using them. In a survey of 589 adult users in China, higher perceived memory quality was associated with greater current reliance and stronger continued-use intentions. Pleasure, autonomy, and habit mediated both outcomes, while [[trust-calibration|trustworthiness]] mediated current reliance but not prospective continued use. The authors frame persistent memory as contextual continuity delegation and distinguish reliance during ongoing use from willingness to maintain the function.
 
 ## Key Findings
 
@@ -47,7 +47,7 @@ verified: [citation, numbers]
 
 The study surveyed 589 adult users in China and analyzed the data with structural equation modeling, indirect-effect analysis, and moderation analysis. Memory quality was measured as the perceived functional quality of contextual continuity: whether remembered context supports task efficiency, coherent personalized interaction, and reduced reconstruction of previously provided information. The authors distinguish this from technical accuracy, storage fidelity, or retrieval precision.
 
-The design is cross-sectional and self-report. The authors state that the findings indicate associations rather than causal effects. The sample is adult users rather than students, so the setting is non-educational even though the constructs bear on learning-related AI use.
+The design is cross-sectional and [[self-report-measures|self-report]]. The authors state that the findings indicate associations rather than causal effects. The sample is adult users rather than students, so the setting is non-educational even though the constructs bear on learning-related AI use.
 
 ## What this means for practice
 

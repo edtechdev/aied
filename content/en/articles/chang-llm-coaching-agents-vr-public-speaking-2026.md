@@ -1,7 +1,7 @@
 ---
 title: "Designing and evaluating LLM-driven coaching agents for VR public speaking practice"
 created: "2026-12-31T10:05:00-05:00"
-updated: "2026-12-31T10:53:17-05:00"
+updated: "2026-12-31T11:05:58-05:00"
 published: "2026-07-08"
 type: article
 authors: ["Enyao Chang", "Xiaoping Che", "Jianing Zhang"]
@@ -33,7 +33,7 @@ source_depth: full text
 verified: [citation, numbers]
 ---
 
-> **Synthesis:** Chang, Che, and Zhang (2026) design and evaluate a VR public-speaking system in which embodied virtual judges deliver LLM-driven, performance-contingent coaching. In a randomized study with 120 participants, adaptive coaching was associated with larger reductions in self-reported state anxiety and public-speaking anxiety appraisals than attention-matched generic feedback. Lower self-reported anxiety remained at one-week and one-month follow-ups in the same VR environment without additional coaching. Qualitative reports described the agents as supportive and lower-pressure, while noting limits in realism and interaction richness.
+> **Synthesis:** Chang, Che, and Zhang (2026) design and evaluate a [[virtual-and-augmented-reality|VR]] public-speaking system in which embodied virtual judges deliver [[llm|LLM]]-driven, performance-contingent coaching. In a randomized study with 120 participants, adaptive coaching was associated with larger reductions in [[self-report-measures|self-reported]] state [[anxiety-and-stress|anxiety]] and public-speaking anxiety appraisals than attention-matched generic [[feedback|feedback]]. Lower self-reported anxiety remained at one-week and one-month follow-ups in the same VR environment without additional coaching. Qualitative reports described the agents as supportive and lower-pressure, while noting limits in realism and interaction richness.
 
 ## Key Findings
 
@@ -47,7 +47,7 @@ verified: [citation, numbers]
 
 The system combined automatic speech recognition, speech synthesis, gaze-related cues, and structured prompting with ERNIE Bot to generate spoken and textual coaching from embodied virtual judges. Participants completed two rounds of VR speeches with repeated pre- and post-speech assessments, then matched follow-up sessions at one week and one month.
 
-The two-arm randomized controlled study assigned 60 participants to adaptive coaching and 60 to attention-matched generic feedback. The control matched modality, number of segments, approximate duration, and strengths-based structure. The follow-up took place in the same VR environment, so the authors interpret it as maintenance within practice rather than demonstrated real-world transfer.
+The two-arm randomized controlled study assigned 60 participants to adaptive coaching and 60 to attention-matched generic feedback. The control matched modality, number of segments, approximate duration, and strengths-based structure. The follow-up took place in the same VR environment, so the authors interpret it as maintenance within practice rather than demonstrated real-world [[transfer-of-learning|transfer]].
 
 ## What this means for practice
 

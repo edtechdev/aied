@@ -1,7 +1,7 @@
 ---
 title: "Exploring ChatGPT's impact on business students' academic performance through the lens of demographic and contextual moderators"
 created: "2026-12-31T10:27:00-05:00"
-updated: "2026-12-31T10:53:17-05:00"
+updated: "2026-12-31T11:05:58-05:00"
 published: "2026-12-18"
 type: article
 authors: ["Ammar Ali Alalawneh", "Saleh Yousef Al-Omar", "Neveen Talal BaniMelhem", "Amjad H. Al-Amad", "Manar Hazaimeh"]
@@ -33,7 +33,7 @@ source_depth: full text
 verified: [citation, numbers]
 ---
 
-> **Synthesis:** Alalawneh et al. (2026) examine the association between ChatGPT use and self-reported academic performance among undergraduate business students in Jordan, along with demographic and contextual moderators. In a survey of 720 students at Yarmouk University analyzed with partial least squares structural equation modeling, ChatGPT usage was associated with higher reported academic performance. Gender, age, and attendance at AI-related training moderated the association, with male, older, and trained students reporting greater benefits. Frequency and purpose of use did not moderate the association.
+> **Synthesis:** Alalawneh et al. (2026) examine the association between [[generative-ai|ChatGPT]] use and [[self-report-measures|self-reported]] academic performance among [[undergraduate-education|undergraduate]] business students in Jordan, along with demographic and contextual moderators. In a survey of 720 students at Yarmouk University analyzed with partial least squares structural equation modeling, ChatGPT usage was associated with higher reported academic performance. Gender, age, and attendance at AI-related training moderated the association, with male, older, and trained students reporting greater benefits. Frequency and purpose of use did not moderate the association.
 
 ## Key Findings
 
@@ -53,7 +53,7 @@ Academic performance was measured by self-report rather than by objective record
 
 - **Instructors.** The moderating role of training suggests that how students are introduced to AI may matter more than how often they use it. Business programs should provide structured guidance rather than assume familiarity.
 - **Administrators.** The low share of students with AI training and the high share unsure about university guidelines point to a policy and support gap, not just a student behavior gap.
-- **Researchers.** Measure performance with objective records and test longitudinal change. The study connects to [[ai-literacy|AI literacy]] and [[learning-gains|learning gains]].
+- **Researchers.** Measure performance with objective records and test [[longitudinal-research|longitudinal]] change. The study connects to [[ai-literacy|AI literacy]] and [[learning-gains|learning gains]].
 
 ## Limitations
 
