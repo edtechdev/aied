@@ -1,7 +1,7 @@
 ---
 title: "Artificial intelligence in undergraduate medical education: a focused systematic evidence update of academic performance, diagnostic reasoning and emerging risks"
-created: "2026-12-31T11:00:00-05:00"
-updated: "2026-12-31T11:00:00-05:00"
+created: "2026-12-31T10:39:00-05:00"
+updated: "2026-12-31T10:53:17-05:00"
 published: "2026-12-18"
 type: article
 authors: ["Asaad Babker", "Abdulrab Ahmed M. Alkhanjaf", "Hatem Mohamed", "Manar G. Shalabi", "Anass M. Abbas", "Vyacheslav Lyashenko", "Ahmed L. Osman"]

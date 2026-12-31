@@ -1,7 +1,7 @@
 ---
 title: "Associations of perceived generative AI memory quality with functional reliance behavior and continued use tendencies"
-created: "2026-12-31T10:15:00-05:00"
-updated: "2026-12-31T10:15:00-05:00"
+created: "2026-12-31T10:05:00-05:00"
+updated: "2026-12-31T10:53:17-05:00"
 published: "2026-12-17"
 type: article
 authors: ["Yinong Qiu", "Qingfeng Zhang"]
@@ -53,7 +53,7 @@ The design is cross-sectional and self-report. The authors state that the findin
 
 - **Designers.** Make memory quality legible: users should know what is remembered, how it is used, and how to correct it. Trustworthiness may matter for present reliance even when it does not predict future use.
 - **Instructors.** Treat persistent memory as a delegation of context, not just a convenience. Students may rely on the system to reconstruct prior work and lose the habit of keeping their own record.
-- **Researchers.** Separate current reliance from continued-use intention; they have different mediators and may respond to different interventions. The findings also connect to [[ai-dependence|AI dependence]] and [[cognitive-offloading|cognitive offloading]].
+- **Researchers.** Separate current reliance from continued-use intention; they have different mediators and may respond to different interventions. The findings also connect to [[ai-dependence|AI dependence]], [[cognitive-offloading|cognitive offloading]], and [[technology-acceptance-model|technology acceptance]].
 
 ## Limitations
 

@@ -1,7 +1,7 @@
 ---
 title: "Exploring ChatGPT's impact on business students' academic performance through the lens of demographic and contextual moderators"
-created: "2026-12-31T10:45:00-05:00"
-updated: "2026-12-31T10:45:00-05:00"
+created: "2026-12-31T10:27:00-05:00"
+updated: "2026-12-31T10:53:17-05:00"
 published: "2026-12-18"
 type: article
 authors: ["Ammar Ali Alalawneh", "Saleh Yousef Al-Omar", "Neveen Talal BaniMelhem", "Amjad H. Al-Amad", "Manar Hazaimeh"]

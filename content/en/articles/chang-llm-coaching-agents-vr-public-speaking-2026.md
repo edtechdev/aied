@@ -1,7 +1,7 @@
 ---
 title: "Designing and evaluating LLM-driven coaching agents for VR public speaking practice"
-created: "2026-12-31T10:15:00-05:00"
-updated: "2026-12-31T10:15:00-05:00"
+created: "2026-12-31T10:05:00-05:00"
+updated: "2026-12-31T10:53:17-05:00"
 published: "2026-07-08"
 type: article
 authors: ["Enyao Chang", "Xiaoping Che", "Jianing Zhang"]
@@ -53,7 +53,7 @@ The two-arm randomized controlled study assigned 60 participants to adaptive coa
 
 - **Instructors.** VR practice can include adaptive coaching rather than exposure alone, but should not be treated as a substitute for live audience experience or external performance assessment.
 - **Designers.** Performance-contingent feedback and a supportive agent persona may reduce anxiety; realism and conversational range remain design limits.
-- **Researchers.** Test physiological outcomes, blinded ratings, and real-world transfer. The study connects to [[anthropomorphism|anthropomorphism]], [[simulation|simulation]], and [[speech-and-voice-technologies|speech and voice technologies]].
+- **Researchers.** Test physiological outcomes, blinded ratings, and real-world transfer. The study connects to [[anthropomorphism|anthropomorphism]], [[simulation|simulation]], [[speaking-and-presentation|speaking and presentation]], and [[speech-and-voice-technologies|speech and voice technologies]].
 
 ## Limitations
 

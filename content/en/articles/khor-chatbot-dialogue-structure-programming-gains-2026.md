@@ -1,7 +1,7 @@
 ---
 title: "Decoding Student–Chatbot Dialogues: How Interaction Structure Is Associated with Learning Gains in AI-Assisted Programming"
-created: "2026-12-31T10:15:00-05:00"
-updated: "2026-12-31T10:15:00-05:00"
+created: "2026-12-31T10:05:00-05:00"
+updated: "2026-12-31T10:53:17-05:00"
 published: "2026-05-09"
 type: article
 authors: ["Ean Teng Khor", "Arunaksh Kapoor"]
@@ -53,7 +53,7 @@ Dialogue transcripts were analyzed with epistemic network analysis to identify c
 
 - **Instructors.** Look for iterative clarification and feedback uptake, not just activity counts, when evaluating AI programming support.
 - **Designers.** Build multi-turn scaffolding and reflective prompts that encourage students to attempt, interpret feedback, and ask clarifying questions. The findings connect to [[scaffolding|scaffolding]] and [[feedback-uptake|feedback uptake]].
-- **Researchers.** Use controlled designs and baseline-adjusted analyses to test whether dialogue structure promotes gains. The study connects to [[network-analysis|network analysis]] and [[self-regulated-learning|self-regulated learning]].
+- **Researchers.** Use controlled designs and baseline-adjusted analyses to test whether dialogue structure promotes gains. The study connects to [[network-analysis|network analysis]], [[student-ai-interaction|student–AI interaction]], and [[self-regulated-learning|self-regulated learning]].
 
 ## Limitations
 

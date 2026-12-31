@@ -1,7 +1,7 @@
 ---
 title: English Education (EAP / EFL / ESL)
 created: "2026-08-21T12:30:00-04:00"
-updated: "2026-12-17T08:05:15-05:00"
+updated: "2026-12-31T10:53:17-05:00"
 type: concept
 technology: [generative-ai]
 assessment: [ai-feedback-quality, automated-assessment, academic-integrity]
@@ -13,7 +13,7 @@ connected_faqs: [ai-support-reading-comprehension]
 connected_resources: [teacher-dev]
 reviewed_by: [editor]
 connected_concepts: [language-learning, writing-education, reading-education, multilingual-learning, higher-ed, k-12, generative-ai, llm, automated-assessment, ai-feedback-quality, feedback-literacy, equity-in-ai-education, bias-mitigation, academic-integrity, discipline-specific-aied]
-connected_articles: [alharbi-ethical-genai-eap-2026, feedback-literacy-scripts-eap-writing, genai-differentiated-eap-reading-materials-2026, tact-pedagogically-adaptive-esl-tutoring, sutama-chatgpt-eportfolio-speaking-2026, irwin-muller-efl-peer-feedback-literacy, ai-vs-human-assessment-efl-tpck-2026, acceptance-ai-english-tools-2026, ai-tools-arab-english-classrooms, self-referential-l2-writing-llm-assessment, ai-interlocutor-l2-spoken-dialogue, genai-linguistic-diversity-academic-writing, governing-unseen-ai-literacy-language-teachers-2026, structural-silence-underrepresented-language-ai-2026, liu-emerging-tech-tefl-review-2026, bird-multimodal-educational-literature-2026, li-language-educators-genai-review-2026, zhao-ji-appraisal-human-ai-revisions-2026, ai-limitations-efl-higher-education-review-2026, minnillo-pairr-adult-esl-self-regulation-2026, huang-trust-emotions-agency-ai-language-2026]
+connected_articles: [alharbi-ethical-genai-eap-2026, feedback-literacy-scripts-eap-writing, genai-differentiated-eap-reading-materials-2026, tact-pedagogically-adaptive-esl-tutoring, sutama-chatgpt-eportfolio-speaking-2026, irwin-muller-efl-peer-feedback-literacy, ai-vs-human-assessment-efl-tpck-2026, acceptance-ai-english-tools-2026, ai-tools-arab-english-classrooms, self-referential-l2-writing-llm-assessment, ai-interlocutor-l2-spoken-dialogue, genai-linguistic-diversity-academic-writing, governing-unseen-ai-literacy-language-teachers-2026, structural-silence-underrepresented-language-ai-2026, liu-emerging-tech-tefl-review-2026, bird-multimodal-educational-literature-2026, li-language-educators-genai-review-2026, zhao-ji-appraisal-human-ai-revisions-2026, ai-limitations-efl-higher-education-review-2026, minnillo-pairr-adult-esl-self-regulation-2026, huang-trust-emotions-agency-ai-language-2026, jabeen-nlp-technical-english-2026]
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1214
     role: revision
@@ -82,6 +82,8 @@ Many writing-education articles are English-first (e.g., [[marked-pedagogies-lin
 - **Linguistic equity / World Englishes:** [[genai-linguistic-diversity-academic-writing|GenAI and linguistic diversity in academic writing]], [[governing-unseen-ai-literacy-language-teachers-2026|AI literacy among language teachers]], [[structural-silence-underrepresented-language-ai-2026|underrepresented languages in AI infrastructure]].
 
 **Adult ESL feedback can be hybrid rather than AI-only.** In six community-college ESL classes, Minnillo (2026) found that a cycle pairing peer response, AI writing feedback and structured reflection raised appreciation of AI feedback relative to usual instruction, while self-reported AI knowledge did not change ([[minnillo-pairr-adult-esl-self-regulation-2026|Minnillo (2026)]]). Peer response stayed in the cycle, and students often used AI comments to fill gaps they perceived in peer feedback.
+
+Independent use can outrun classroom integration. [[jabeen-nlp-technical-english-2026|Jabeen and Savaram (2026)]] surveyed 72 EFL computer science students in Saudi Arabia: 82% used NLP tools on their own, most often for reading, writing, and assignments, while formal integration was limited, especially for listening and speaking. Students wanted computer-science-specific tools and a framework for technical writing and oral fluency. The framework was proposed, not tested, and the sample was a small female-only convenience group.
 
 ## Why it matters
 

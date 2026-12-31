@@ -1,7 +1,7 @@
 ---
 title: "Leveraging AI-powered natural language processing tools to enhance technical English proficiency among EFL students in computer science programs in KSA"
-created: "2026-12-31T10:45:00-05:00"
-updated: "2026-12-31T10:45:00-05:00"
+created: "2026-12-31T10:27:00-05:00"
+updated: "2026-12-31T10:53:17-05:00"
 published: "2026-12-18"
 type: article
 authors: ["Ismat Jabeen", "Padmaja Savaram"]
@@ -53,7 +53,7 @@ Phase 2 was a literature-informed narrative review of international and Saudi li
 
 - **Instructors.** The gap between independent use and classroom integration is the main finding: students already use these tools, so course design should make their use visible, structured, and connected to speaking and listening, not only reading and writing.
 - **Designers.** A computer-science-specific framework can scaffold technical vocabulary and oral explanations, but the study provides no evidence of learning gains from the framework itself.
-- **Researchers.** Test the framework with a comparison group and instructor perspectives. The study connects to [[language-learning|language learning]] and [[llm|large language models]].
+- **Researchers.** Test the framework with a comparison group and instructor perspectives. The study connects to [[language-learning|language learning]], [[english-education|English education]], and [[llm|large language models]].
 
 ## Limitations
 

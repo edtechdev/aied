@@ -1,7 +1,7 @@
 ---
 title: "Beyond human diversity: AI team member's role in shaping team performance"
-created: "2026-12-31T11:00:00-05:00"
-updated: "2026-12-31T11:00:00-05:00"
+created: "2026-12-31T10:39:00-05:00"
+updated: "2026-12-31T10:53:17-05:00"
 published: "2027"
 type: article
 authors: ["Zihan Xiao", "Eleni Georganta", "Anna-Sophie Ulfert"]

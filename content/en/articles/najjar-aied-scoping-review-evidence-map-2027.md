@@ -1,7 +1,7 @@
 ---
 title: "Artificial Intelligence in Education: A Scoping Review and Evidence Map of Experimental and Comparative Studies of Learning and Cognitive Outcomes"
-created: "2026-12-31T10:15:00-05:00"
-updated: "2026-12-31T10:15:00-05:00"
+created: "2026-12-31T10:05:00-05:00"
+updated: "2026-12-31T10:53:17-05:00"
 published: "2026-12-31"
 type: article
 authors: ["Najib Najjar", "Maya El Hajj", "Harvey Oueijan", "Tania Bitar", "Walid Hleihel"]
@@ -53,7 +53,7 @@ The authors caution that the evidence map describes abstracts rather than confir
 
 - **Researchers.** Use the map to locate gaps and to design studies with clearer reporting of random assignment, sample size, and outcome type; do not treat the positive-result share as an effect size.
 - **Administrators.** Be cautious about citing the volume of positive abstracts as proof of effectiveness; many are single-group or quasi-experimental and lack quality appraisal.
-- **Funders.** Support independent replications and studies with cognitive or physiological outcomes. The review connects to [[learning-gains|learning gains]] and [[ai-ed-evaluation|AI education evaluation]].
+- **Funders.** Support independent replications and studies with cognitive or physiological outcomes. The review connects to [[learning-gains|learning gains]], [[ai-ed-evaluation|AI education evaluation]], and [[limitations-in-aied-research|limitations in AI education research]].
 
 ## Limitations
 

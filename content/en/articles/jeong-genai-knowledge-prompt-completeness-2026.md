@@ -1,7 +1,7 @@
 ---
 title: "Knowing About GenAI Is Not Enough: How Knowledge Type Affects AI Response Quality Through Prompt Completeness"
-created: "2026-12-31T11:00:00-05:00"
-updated: "2026-12-31T11:00:00-05:00"
+created: "2026-12-31T10:39:00-05:00"
+updated: "2026-12-31T10:53:17-05:00"
 published: "2026"
 type: article
 authors: ["Donga Jeong", "Sang Woo Lee"]

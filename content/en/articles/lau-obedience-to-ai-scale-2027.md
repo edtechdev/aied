@@ -1,7 +1,7 @@
 ---
 title: "When humans obey AI: Development of the obedience to artificial intelligence scale and a dual-pathway motivational framework of obedience to AI"
-created: "2026-12-31T11:00:00-05:00"
-updated: "2026-12-31T11:00:00-05:00"
+created: "2026-12-31T10:39:00-05:00"
+updated: "2026-12-31T10:53:17-05:00"
 published: "2027"
 type: article
 authors: ["Gabriel R. Lau", "Eddie M. W. Tong", "Yeun Joon Kim", "Andree Hartanto"]
@@ -53,7 +53,7 @@ The authors conceptualize obedience to AI as perceiving AI as a legitimate sourc
 
 - **Educators.** AI systems can be perceived as authorities even when they lack social presence or intention. Students may comply with a confident instruction without checking it, which is a risk for [[trust-calibration|trust calibration]].
 - **Designers.** Avoid designs that present AI as an unquestionable authority. Prompting users to evaluate or justify AI directives may help preserve independent judgment.
-- **Researchers.** Use the scale to study educational settings and authority dynamics. The study connects to [[ai-dependence|AI dependence]] and [[ai-literacy|AI literacy]].
+- **Researchers.** Use the scale to study educational settings and authority dynamics. The study connects to [[ai-dependence|AI dependence]], [[ai-literacy|AI literacy]], and [[academic-integrity|academic integrity]].
 
 ## Limitations
 

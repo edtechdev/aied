@@ -1,7 +1,7 @@
 ---
 title: "Perceived anthropomorphism of AI and belongingness need: the sequential roles of liking and perceived emotional support"
-created: "2026-12-31T10:15:00-05:00"
-updated: "2026-12-31T10:15:00-05:00"
+created: "2026-12-31T10:05:00-05:00"
+updated: "2026-12-31T10:53:17-05:00"
 published: "2026-07-23"
 type: article
 authors: ["Jinrui Tian", "Boxuan Li", "Ronghua Zhang", "Xiaoliang Liu"]

@@ -1,7 +1,7 @@
 ---
 title: "Socratic AI: A bitter but effective pill for moral enhancement"
-created: "2026-12-31T11:00:00-05:00"
-updated: "2026-12-31T11:00:00-05:00"
+created: "2026-12-31T10:39:00-05:00"
+updated: "2026-12-31T10:53:17-05:00"
 published: "2027"
 type: article
 authors: ["Sebastian Krügel", "Matthias Uhl"]
@@ -53,7 +53,7 @@ The study treated the comparison between Socratic AI and no AI as exploratory ra
 
 - **Educators.** Socratic questioning may support moral reasoning without supplying an answer, but students may prefer advice. If a course uses AI for ethical reflection, it should prepare for lower acceptability and make the questioning purpose explicit.
 - **Designers.** Non-directive AI may reduce bias while still being less liked than directive AI. Design and framing should address the user-experience gap.
-- **Researchers.** Test Socratic AI in educational settings and with repeated use. The study connects to [[critical-thinking|critical thinking]] and [[ethics|ethics]].
+- **Researchers.** Test Socratic AI in educational settings and with repeated use. The study connects to [[socratic-method|Socratic method]], [[critical-thinking|critical thinking]], and [[ethics|ethics]].
 
 ## Limitations
 

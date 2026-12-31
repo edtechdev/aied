@@ -1,7 +1,7 @@
 ---
 title: "The structural pathways from AI attitude to AI literacy among university students: considering the serial mediators of AI self-efficacy and AI motivation"
-created: "2026-12-31T10:15:00-05:00"
-updated: "2026-12-31T10:15:00-05:00"
+created: "2026-12-31T10:05:00-05:00"
+updated: "2026-12-31T10:53:17-05:00"
 published: "2026-10-08"
 type: article
 authors: ["Xu Wang", "Jinpeng Niu"]
