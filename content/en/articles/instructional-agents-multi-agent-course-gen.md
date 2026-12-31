@@ -1,7 +1,7 @@
 ---
 title: "Instructional Agents: Reducing Teaching Faculty Workload through Multi-Agent Instructional Design"
 created: "2026-08-06T04:33:04-04:00"
-updated: "2026-12-15T17:42:00-05:00"
+updated: "2026-12-31T14:25:00-05:00"
 type: article
 foundations: [agentic-ai, educational-development, learning-design, teacher-role]
 technology: [llm, edtech-platform]
@@ -47,7 +47,7 @@ In all human-in-the-loop modes, Teaching Faculty retain final approval — AI ou
 - **Human and LLM reviewers diverge.** LLM reviewers assign tightly clustered, moderate scores (≈2.9–3.1), while human evaluators show a broader, more discriminating range — so the authors rely on human assessment as the primary quality signal.
 - **Role specialization matters.** In ablation studies, the single-agent baseline scored worst overall (Avg = 2.33); removing the Instructional Designer sharply hurt Learning Objectives and Syllabi clarity, removing Teaching Faculty degraded syllabi and slides, and removing the Teaching Assistant lowered structural component quality.
 - **All modes clear the quality bar.** Every material type averages above 3.0/5.0 across modes, with Learning Objectives and Slides rated highest and Slide Scripts slightly lower.
-- **Automation saves time at a quality cost.** Autonomous Mode is cheapest and fastest (≈0 human minutes, \$0.22/course) but lowest quality; Full Co-Pilot yields best quality at 30–45 minutes of faculty effort and \$0.36/course.
+- **Automation saves time at a quality cost.** Autonomous Mode is cheapest and fastest (≈0 human minutes, \$0.22/course) but lowest quality; Full Co-Pilot yields best quality at 30–45 minutes of [[productivity-and-workload|faculty effort]] and \$0.36/course.
 
 ## Evaluation
 

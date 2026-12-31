@@ -2,7 +2,7 @@
 title: "Students' Perceptions of Artificial Intelligence Tools for Study Productivity and Learning: An Exploratory Survey Study"
 type: article
 created: "2026-09-17T09:40:00-04:00"
-updated: "2026-12-15T17:42:00-05:00"
+updated: "2026-12-31T14:25:00-05:00"
 foundations: [ai-literacy, cognitive-offloading, critical-thinking]
 technology: [generative-ai]
 assessment: [learning-gains, self-report-measures, academic-integrity]
@@ -18,7 +18,7 @@ ai_assist:
     agent: hermes-agent
 ---
 
-> **Synthesis:** Oladosu (2026) reports how a small non-probability sample, most of them current students, describe their use of [[generative-ai|generative AI]] for studying, and the paper's most useful contribution is a distinction its headline numbers hide. A large majority perceived the tools as effective: most agreed or strongly agreed that AI improved their understanding of subjects and helped them complete assignments faster. Yet only a minority said AI reduced their overall study time while half said it did not, so faster completion of a single task did not translate into a shorter learning process — a gap the author reads partly as students spending saved time on more questions, revision, and verification. Alongside the positive perceptions, half of respondents reported sometimes or often relying on AI instead of trying to learn independently, and open-ended answers named dependence, reduced [[critical-thinking|critical thinking]] and independent effort, inaccurate information, and [[academic-integrity|academic dishonesty]] as the costs. The design is cross-sectional, descriptive, and non-probability, and the paper is explicit that perceived improvement is not [[learning-gains|measured learning]].
+> **Synthesis:** Oladosu (2026) reports how a small non-probability sample, most of them current students, describe their use of [[generative-ai|generative AI]] for studying, and the paper's most useful contribution is a distinction its headline numbers hide. A large majority perceived the tools as effective: most agreed or strongly agreed that AI improved their understanding of subjects and helped them complete assignments faster. Yet only a minority said AI reduced their overall [[productivity-and-workload|study time]] while half said it did not, so faster completion of a single task did not translate into a shorter learning process — a gap the author reads partly as students spending saved time on more questions, revision, and verification. Alongside the positive perceptions, half of respondents reported sometimes or often relying on AI instead of trying to learn independently, and open-ended answers named dependence, reduced [[critical-thinking|critical thinking]] and independent effort, inaccurate information, and [[academic-integrity|academic dishonesty]] as the costs. The design is cross-sectional, descriptive, and non-probability, and the paper is explicit that perceived improvement is not [[learning-gains|measured learning]].
 
 ## Design, Sample, and Instrument
 

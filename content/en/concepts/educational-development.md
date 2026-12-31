@@ -2,7 +2,7 @@
 connected_resources: [education-agent-skills, fpds-apps-and-resources, luddy-ai-teaching-gallery]
 title: Educational Development
 created: "2026-08-09T07:47:05-04:00"
-updated: "2026-12-21T07:06:59-05:00"
+updated: "2026-12-31T14:25:00-05:00"
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
     role: revision
@@ -69,7 +69,7 @@ Educational development is the professional and institutional work through which
 
 - **AI-mediated professional reflection.** The Reflective Triangle Model positions AI as a cognitive mediator across [[reflection|self-reflection]], collaborative reflection, and community reflection in a professional learning community, tested in a four-week feasibility case with six teachers; the boundary it draws is that individual insight does not automatically become shared professional knowledge ([[reflective-triangle-model-teacher-ai-2026|Nguyen (2026)]]).
 - **[[governance|governance]] and policy:** [[genai-policies-higher-ed-computing|Institutional AI policy analysis]] documents the gap between institutional ambitions and faculty support capacity.
-- **AI literacy is institutionally invisible.** A [[meta-analysis-systematic-review|systematic review]] of 32 studies of language-teacher AI literacy found it absent from workload models, promotion policies and resource allocation, with development fragmented and accountability displaced across institutions and agencies — so literacy development defaults to individual effort rather than structural support ([[governing-unseen-ai-literacy-language-teachers-2026|Deng, Çelik & Duran, 2026]]).
+- **AI literacy is institutionally invisible.** A [[meta-analysis-systematic-review|systematic review]] of 32 studies of language-teacher AI literacy found it absent from [[productivity-and-workload|workload]] models, promotion policies and resource allocation, with development fragmented and accountability displaced across institutions and agencies — so literacy development defaults to individual effort rather than structural support ([[governing-unseen-ai-literacy-language-teachers-2026|Deng, Çelik & Duran, 2026]]).
 
 - **Constructionist workshops need a map.** Three 50-minute sessions moved 20 to 25 faculty from playful prompting to reusable teaching materials, yet participants new to AI asked for a conceptual briefing before the sandbox ([[fischer-learning-by-making-faculty-development-2026|Fischer (2026)]]).
 

@@ -1,7 +1,7 @@
 ---
 title: "From Time-Saving to Skill-Building: Evaluating a Theory-Informed AI Lesson-Planning Coach in Teacher Education"
 created: "2026-12-18T09:20:15-05:00"
-updated: "2026-12-20T12:25:00-05:00"
+updated: "2026-12-31T14:25:00-05:00"
 type: article
 authors: ["Sims, C.", "Vernholz, M.", "Treagust, D. F."]
 venue: "Education Sciences"
@@ -61,7 +61,7 @@ The qualitative evidence is the study's strongest contribution. Twenty of 27 Coa
 
 ## What this means for practice
 
-- **Faculty developers.** Constrain generative AI to critique and [[feedback|feedback]] on plans rather than generate them, and write the theory the tool should use into its system prompt.
+- **Faculty developers.** Constrain generative AI to critique and [[feedback|feedback]] on plans rather than generate them, and write the theory the tool should use into its system prompt. Treat planning time and revision quality as the [[productivity-and-workload|productivity]] outcomes.
 - **Teacher educators.** Present the Coach as a source of advice to be judged, and require a brief rationale for each suggestion accepted, adapted, or rejected as assessable evidence of professional reasoning.
 - **Instructors.** Require diagnostic steps and observable success criteria to be explicit in the plans students submit for review; these were the areas where the Coach's proposed revisions and participants' substantial edits clustered.
 - **Program leaders.** Retain a common feedback architecture across contexts but adapt the curriculum parameters, as the German vocational implementation did.

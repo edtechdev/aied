@@ -1,7 +1,7 @@
 ---
 title: AI-Assisted Educational Research
 created: "2026-10-05T10:45:00-04:00"
-updated: "2026-12-26T06:40:00-05:00"
+updated: "2026-12-31T14:25:00-05:00"
 type: concept
 foundations: [ai-literacy, human-ai-collaboration]
 technology: [generative-ai, llm, human-in-the-loop-ai, simulating-students, simulation]
@@ -76,7 +76,7 @@ The [[educational-policy-ai|policy]] finding is the practical one. Existing inst
 
 The study covers a single institution, a self-selected group of 28, and [[self-report-measures|self-reported]] accounts; students may have under-reported use for [[academic-integrity|integrity]] reasons. It describes how a capable group uses these tools, not what the use produces.
 
-**Phase-specific survey evidence from Nigerian public universities.** [[okon-ai-tools-research-productivity-nigeria-2026|Okon et al. (2026)]] surveyed postgraduate students at public universities in Nigeria about AI use in research preparation, analysis and dissemination. All three phases correlated with self-reported productivity, but only dissemination-phase tools retained a unique association; the study measures perceived progress rather than verified output.
+**Phase-specific survey evidence from Nigerian public universities.** [[okon-ai-tools-research-productivity-nigeria-2026|Okon et al. (2026)]] surveyed postgraduate students at public universities in Nigeria about AI use in research preparation, analysis and dissemination. All three phases correlated with [[productivity-and-workload|self-reported productivity]], but only dissemination-phase tools retained a unique association; the study measures perceived progress rather than verified output.
 
 **National survey evidence on output.** [[zhao-ai-research-productivity-graduate-2026|Zhao, Zhou, and Zhang (2026)]] analyzed 89,158 Chinese master's students and found that, after adjustment, AI users had about 12% more expected publications. The association ran mainly through research-project participation rather than perceived capability growth, whose indirect component was roughly a fourteenth of the project one. Because the design is cross-sectional and capability is self-reported, the pattern describes who publishes alongside AI use rather than what use produces.
 

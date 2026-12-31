@@ -1,7 +1,7 @@
 ---
 title: Automated Assessment
 created: "2026-08-09T10:44:35-04:00"
-updated: "2026-12-30T04:30:00-05:00"
+updated: "2026-12-31T14:25:00-05:00"
 type: concept
 connected_faqs: [ai-save-instructor-time, ai-feedback-at-scale]
 connected_podcasts: [compressed-to-the-middle]
@@ -130,7 +130,7 @@ A central design goal within automated assessment is **confidence awareness**: A
 - **Difficulty and response-time calibration:** [[llm-difficulty-calibration-programming-exams-2026|Programming-exam difficulty calibration]] repositions LLMs as auxiliary evidence sources whose difficulty estimates correlate with student pass rates.
 - **Trait-adaptive essay scoring:** [[psyscore-essay-scoring-zpd-feedback|PsyScore]] shows a psychometrically-aware framework can adapt essay feedback to learner traits.
 - **Evaluating visual student work:** [[diagramir-educational-math-diagram-evaluation|DiagramIR]] back-translates LLM-generated math diagrams (TikZ) into an intermediate representation with deterministic checks, beating LLM-as-a-Judge on agreement with human raters and letting small models match large ones at ~10× lower cost — a scalable route to assessing non-text, diagrammatic student output.
-- **Trust-gated inference in automated teacher assessment:** [[li-explainable-trustworthy-llm-teacher-assessment-2025|Li, Yang & Fang (2025)]] place Monte Carlo dropout calibration directly in the scoring path. Dropout variance above a learned threshold therefore triggers a reject-and-refer output rather than a score, alongside adversarial debiasing that holds the fairness gap to 1.8% where baselines sit in the 6.4–8.2% range and an expected calibration error of 0.032 on TeacherEval-2023. Their ablation is the calibration argument in miniature: removing the trust-gated module drops inter-rater consistency to 78.6%, and the authors attribute a 41% reduction in human review workload to the gating — uncertainty handling as architecture rather than post-hoc reporting.
+- **Trust-gated inference in automated teacher assessment:** [[li-explainable-trustworthy-llm-teacher-assessment-2025|Li, Yang & Fang (2025)]] place Monte Carlo dropout calibration directly in the scoring path. Dropout variance above a learned threshold therefore triggers a reject-and-refer output rather than a score, alongside adversarial debiasing that holds the fairness gap to 1.8% where baselines sit in the 6.4–8.2% range and an expected calibration error of 0.032 on TeacherEval-2023. Their ablation is the calibration argument in miniature: removing the trust-gated module drops inter-rater consistency to 78.6%, and the authors attribute a 41% reduction in human review [[productivity-and-workload|workload]] to the gating — uncertainty handling as architecture rather than post-hoc reporting.
 - **[[explainable-ai|Explainability]] of rubric-based scoring:** [[shap-llm-rationales-teaching-quality-assessment|Bueno et al.]] show that model-agnostic SHAP attributions are more faithful and transferable than LLM-generated rationales for explaining rubric-based scores (e.g., classroom feedback quality), and propose deletion-based + cross-model tests as a principled way to evaluate any scoring model's explanations.
 
 **Why calibrated confidence matters:**

@@ -1,7 +1,7 @@
 ---
 title: "AI Use Is Associated with Higher Research Productivity in Graduate Education: The Roles of Capability Development and Research-Project Participation"
 created: "2026-12-26T06:10:00-05:00"
-updated: "2026-12-26T06:10:00-05:00"
+updated: "2026-12-31T14:25:00-05:00"
 published: "2026"
 type: article
 sources: ["raw/papers/zhao-ai-research-productivity-graduate-2026.md"]
@@ -29,10 +29,14 @@ ai_assist:
     role: drafting
     date: "2026-12-26"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-31"
+    agent: hermes-agent
 source_depth: full text
 verified: [citation, numbers]
 ---
-> **Synthesis:** Zhao et al. (2026) ask whether [[generative-ai|generative AI]] use is associated with higher research productivity among master's students, and whether the link runs through perceived capability development or research-project participation. They analyze a national survey of 89,158 master's students in China using regression and structural equation models. After adjustment, AI users had about 12% more expected publications, carried mostly by research-project participation rather than perceived capability growth. Developmental links shrank at higher intensity while the direct output link grew.
+> **Synthesis:** Zhao et al. (2026) ask whether [[generative-ai|generative AI]] use is associated with higher research [[productivity-and-workload|productivity]] among master's students, and whether the link runs through perceived capability development or research-project participation. They analyze a national survey of 89,158 master's students in China using regression and structural equation models. After adjustment, AI users had about 12% more expected publications, carried mostly by research-project participation rather than perceived capability growth. Developmental links shrank at higher intensity while the direct output link grew.
 
 ## Key Findings
 1. **Adjusted gaps favor users.** AI users had about 12% more expected publications than nonusers after student and institutional characteristics were controlled.

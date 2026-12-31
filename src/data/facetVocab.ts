@@ -15,7 +15,7 @@
 
 export const FACET_VOCAB = {
 
-  // Foundations of AI in education (31 concepts) — registry section: Foundations of AI in education
+  // Foundations of AI in education (32 concepts) — registry section: Foundations of AI in education
   foundations: [
     'agency',
     'agentic-ai',
@@ -43,6 +43,7 @@ export const FACET_VOCAB = {
     'limitations-in-aied-research',
     'misconceptions',
     'philosophy-of-ai-in-education',
+    'productivity-and-workload',
     'reducing-ai-misuse',
     'teacher-ai-competency',
     'teacher-role',

@@ -1,7 +1,7 @@
 ---
 title: "AI in Education"
 created: "2026-08-09T10:44:35-04:00"
-updated: "2026-12-25T13:34:17-05:00"
+updated: "2026-12-31T14:25:00-05:00"
 type: concept
 foundations: [ai-education, ai-literacy, teacher-role]
 technology: [generative-ai, intelligent-tutoring, llm]
@@ -180,6 +180,7 @@ Several themes cut across the field:
 - **The evolution of the field:** the trajectory runs from early [[intelligent-tutoring|intelligent tutoring systems]] and [[knowledge-tracing|knowledge tracing]] to LLM-driven [[intelligent-tutoring|tutoring]], [[pedagogical-agent|agents]], and [[agentic-ai|agentic AI]]. That shift ran from tool-centric studies to sociotechnical frameworks ([[design-thinking|design thinking]], [[curriculum-design|curriculum design]], [[institutional-change-framework-ai|institutional change]]), and from hand-authored systems to user-driven workflows in which a learner or [[teacher-role|non-programmer]] specifies behavior in natural language ([[vibe-coding|vibe coding]]). [[rismanchian-ai-education-four-decades-aixed-2026|Rismanchian & Doroudi]] formalize this trajectory with their AI×Ed framework, tracing papers across four decades of proceedings to show that the field moved from a diverse mix, including substantial research treating AI as an analogy to human intelligence and learning, toward a near-exclusive focus on applied, data-driven, researcher-facing uses. The rise of [[llm|LLMs]] now appears to partly reverse that turn: three of the four "AI-as-analogy" papers at AIED 2024 were LLM-based.
 - **Classroom AI is a workflow ecology, not only a chatbot.** A scoping review by [[ohaka-non-llm-ai-classroom-workflows-scoping-2026|Ohaka et al. (2026)]] mapped 27 documents on non-LLM tools across planning, instruction, feedback, assessment and monitoring; measured outcome evidence concentrated in intelligent tutoring, and no tool-specific study addressed the before-class stage.
 
+- **Productivity and workload:** AI may speed drafting, feedback, and analysis while shifting effort into verification, coordination, and rework. The cross-role evidence separates task speed from total workload and learning: see [[productivity-and-workload|productivity and workload]].
 - **Emotion, anxiety, and career futures:** AI induces and shapes emotional responses — [[anxiety-and-stress|AI anxiety and stress]] spanning proctoring surveillance, integrity fears, and career displacement — while [[career-development-and-readiness|career development and readiness]] addresses how education prepares learners for an AI-disrupted labor market (see also [[well-being|well-being]]).
 
 ## Field maturity

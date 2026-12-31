@@ -1,7 +1,7 @@
 ---
 title: "Generative AI and the Productivity Divide: Human-AI Complementarities in Education"
 created: "2026-08-08T04:33:04-04:00"
-updated: "2026-09-19T11:14:39-04:00"
+updated: "2026-12-31T14:25:00-05:00"
 type: article
 foundations: [ai-literacy]
 pedagogy: [scaffolding]
@@ -15,7 +15,7 @@ confidence: high
 discipline: [engineering education]
 ---
 
-> **Synthesis:** Idan & Anand (2026) conduct an [[rct]] showing that GenAI access significantly increases task performance on average — but the gains are highly uneven, NOT predicted by GPA or prior knowledge, but by [[student-ai-interaction|AI Interaction]] Competence (AIC): the ability to elicit, filter, and verify model outputs. High-AIC participants realized outsized gains while low-AIC saw limited or negative returns. A [[scaffolding|scaffolding]] intervention (conceptual maps) reduced outcome variance, showing that standardized workflows can mitigate the new "AI productivity divide."
+> **Synthesis:** Idan & Anand (2026) conduct an [[rct]] showing that GenAI access significantly increases task performance on average — but the gains are highly uneven, NOT predicted by GPA or prior knowledge, but by [[student-ai-interaction|AI Interaction]] Competence (AIC): the ability to elicit, filter, and verify model outputs. High-AIC participants realized outsized gains while low-AIC saw limited or negative returns. A [[scaffolding|scaffolding]] intervention (conceptual maps) reduced outcome variance, showing that standardized workflows can mitigate the new "AI [[productivity-and-workload|productivity]] divide."
 
 ## Key Findings
 

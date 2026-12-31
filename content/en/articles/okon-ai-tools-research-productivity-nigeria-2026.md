@@ -1,7 +1,7 @@
 ---
 title: "Influence of AI tools across research processes on the research productivity of postgraduate students in Nigerian public universities"
 created: "2026-12-20T14:15:00-05:00"
-updated: "2026-12-20T14:15:00-05:00"
+updated: "2026-12-31T14:25:00-05:00"
 published: "2026"
 type: article
 authors: ["Edet E. Okon", "Edidiong N. Ekong", "Ogban N. Ogban", "Effionwan E. Okon", "Ovat E. Okpa", "Francis A. Effah", "Blessing B. Anam", "Eric U. Ogri", "Esther B. Arikpo", "Patience U. Ushie", "Lydia O. Ogbudu", "Maureen A. Abang", "Nneka I. Otum", "Odey M. Akputu", "Comfort O. Ewum", "John D. Amoramo", "Francis E. Otu", "Kate O. Effiong", "Etta O. Obeten", "Phoebe J. Chundusu"]
@@ -25,10 +25,14 @@ ai_assist:
     role: drafting
     date: "2026-12-20"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-31"
+    agent: hermes-agent
 source_depth: full text
 verified: [citation, numbers]
 ---
-> **Synthesis:** Okon et al. (2026) surveyed [[graduate-education|postgraduate students]] at public universities in Cross River State, Nigeria, to test whether [[ai-assisted-educational-research|AI-assisted research]] tools used at three stages of the research process predict what they call experiential research productivity — students' self-reported capacity to make progress through problem formulation, literature work, data analysis, writing, and dissemination rather than a count of publications. Drawing on [[experiential-learning|experiential learning]] and the Unified Theory of Acceptance and Use of Technology 2, the team collected questionnaire responses from 330 postgraduate students and entered AI-assisted preparation tools, AI-supported analytical tools, and AI-driven output tools into one regression model. All three phases correlated positively with perceived productivity, and together they explained about a third of its variance, yet only output-phase tools — writing, editing, originality checking, and publication support — retained a unique association once the phases were considered together. The authors read this as evidence that AI's contribution depends on where in the research cycle it enters, and they caution that the findings describe perceived progress in a self-report survey, not verified scholarly output.
+> **Synthesis:** Okon et al. (2026) surveyed [[graduate-education|postgraduate students]] at public universities in Cross River State, Nigeria, to test whether [[ai-assisted-educational-research|AI-assisted research]] tools used at three stages of the research process predict what they call experiential research [[productivity-and-workload|productivity]] — students' self-reported capacity to make progress through problem formulation, literature work, data analysis, writing, and dissemination rather than a count of publications. Drawing on [[experiential-learning|experiential learning]] and the Unified Theory of Acceptance and Use of Technology 2, the team collected questionnaire responses from 330 postgraduate students and entered AI-assisted preparation tools, AI-supported analytical tools, and AI-driven output tools into one regression model. All three phases correlated positively with perceived productivity, and together they explained about a third of its variance, yet only output-phase tools — writing, editing, originality checking, and publication support — retained a unique association once the phases were considered together. The authors read this as evidence that AI's contribution depends on where in the research cycle it enters, and they caution that the findings describe perceived progress in a self-report survey, not verified scholarly output.
 
 ## Key Findings
 1. AI tools for research preparation, analysis, and output were each positively associated with perceived research productivity.

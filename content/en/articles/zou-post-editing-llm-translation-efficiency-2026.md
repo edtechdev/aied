@@ -1,7 +1,7 @@
 ---
 title: "Redefining efficiency in post-editing of LLM-generated translation: why expert translators take more time"
 created: "2026-11-23T09:00:00-05:00"
-updated: "2026-11-23T09:00:00-05:00"
+updated: "2026-12-31T14:25:00-05:00"
 published: "2026-11-20"
 type: article
 authors: ["Longhui Zou", "Michael Carl", "Jia Feng"]
@@ -27,11 +27,15 @@ ai_assist:
     role: drafting
     date: "2026-11-23"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-31"
+    agent: hermes-agent
 source_depth: full text
 verified: [citation, numbers, quotes, links]
 ---
 
-> **Synthesis:** Zou, Carl, and Feng (2026) test whether post-editing expertise shows up as speed when translators work on fluent but semantically unreliable [[llm|large language model]] output. Sixteen professional translators and 30 translation students post-edited GPT-4 English-to-Chinese translations under light and full post-editing guidelines and under termbase and open Internet-search conditions, and the authors modeled five mixed-effects analyses over 2,151 post-edited segments. Experts took longer overall (about 95 versus 79 minutes) yet showed no blanket correction advantage; instead, their time allocation rose more steeply as critical-error density increased, and they corrected minor errors more under full post-editing. Students over-edited less under light post-editing and introduced fewer new errors with a structured termbase, while error annotation using an adapted ATA framework reached weighted Fleiss' kappa of 0.862. The study reframes efficiency as [[metacognition|metacognitive]] regulation of effort rather than throughput, and argues that translator training should target task-sensitive judgment about when to intervene rather than processing speed alone.
+> **Synthesis:** Zou, Carl, and Feng (2026) test whether post-editing expertise shows up as speed when translators work on fluent but semantically unreliable [[llm|large language model]] output. Sixteen professional translators and 30 translation students post-edited GPT-4 English-to-Chinese translations under light and full post-editing guidelines and under termbase and open Internet-search conditions, and the authors modeled five mixed-effects analyses over 2,151 post-edited segments. Experts took longer overall (about 95 versus 79 minutes) yet showed no blanket correction advantage; instead, their time allocation rose more steeply as critical-error density increased, and they corrected minor errors more under full post-editing. Students over-edited less under light post-editing and introduced fewer new errors with a structured termbase, while error annotation using an adapted ATA framework reached weighted Fleiss' kappa of 0.862. The study reframes [[productivity-and-workload|efficiency]] as [[metacognition|metacognitive]] regulation of effort rather than throughput, and argues that translator training should target task-sensitive judgment about when to intervene rather than processing speed alone.
 
 *Controlled 2 × 2 × 2 mixed-factorial experiment with keystroke logging and mixed-effects modeling; expertise is a between-subjects factor, and the sample is limited to English-to-Chinese post-editing of GPT-4 output.*
 

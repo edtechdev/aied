@@ -3,7 +3,7 @@
 Canonical reference for inline `[[slug]]` linking. Generated from
 `concepts.registry.yaml` — **edit the registry, never this file**.
 
-**Total concepts:** 278
+**Total concepts:** 279
 
 ## Foundations of AI in education
 
@@ -52,6 +52,7 @@ Canonical reference for inline `[[slug]]` linking. Generated from
 - **`design-thinking`** — Design Thinking — phrases: design process; design thinking
 - **`human-ai-collaboration`** — Human AI Collaboration — phrases: co-pilot; human collaboration; human-ai collaboration; human-ai interaction; human-AI teaming; human-computer interaction; human-machine collaboration; hybrid intelligence
 - **`learner-identity`** — Learner Identity — phrases: identity development; identity work; learner identity; professional identity; student identity
+- **`productivity-and-workload`** — Productivity and Workload — phrases: AI efficiency; AI productivity; AI time savings; academic workload; administrative burden; efficiency gains; faculty workload; productivity gains; teacher workload; workload reduction
 
 ## Learning and instruction
 

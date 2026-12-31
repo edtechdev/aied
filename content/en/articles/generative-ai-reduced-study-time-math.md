@@ -1,7 +1,7 @@
 ---
 title: "Faster Completion, Less Learning: Generative AI Reduced Study Time on Math Problems and the Knowledge They Build"
 created: "2026-05-23T04:33:04-04:00"
-updated: "2026-12-16T03:20:22-05:00"
+updated: "2026-12-31T14:25:00-05:00"
 type: article
 foundations: [ai-education, ai-literacy, cognitive-offloading]
 technology: [generative-ai, learning-analytics]
@@ -41,7 +41,7 @@ The age gradient — absent for the youngest learners, strongest for high-school
 
 ## Proctoring eliminates the effect
 
-The divergence in study time **vanishes entirely under proctoring** for college students. This rules out general efficiency improvements, platform changes, cohort effects, or curriculum revisions as the explanation, and strongly implicates **off-platform AI use** as the driver. It is the cleanest evidence in the study that the decline reflects students substituting AI for their own [[cognitive-offloading|cognitive work]] rather than learning faster.
+The divergence in [[productivity-and-workload|study time]] **vanishes entirely under proctoring** for college students. This rules out general efficiency improvements, platform changes, cohort effects, or curriculum revisions as the explanation, and strongly implicates **off-platform AI use** as the driver. It is the cleanest evidence in the study that the decline reflects students substituting AI for their own [[cognitive-offloading|cognitive work]] rather than learning faster.
 
 ## Learning outcome impact
 

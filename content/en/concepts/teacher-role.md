@@ -1,7 +1,7 @@
 ---
 title: Teaching
 created: "2026-08-09T10:44:35-04:00"
-updated: "2026-12-29T06:59:10-05:00"
+updated: "2026-12-31T14:25:00-05:00"
 type: concept
 foundations: [ai-literacy, educational-development, learning-design, teacher-ai-competency]
 pedagogy: [scaffolding]
@@ -95,7 +95,7 @@ connected_articles: [ai-changing-teaching-workflows, ai-integrated-teaching-iden
 
 ## Introduction
 
-Teaching here names the professional role as AI reshapes it: less content delivery, more orchestration of human and machine participants, interpretation of what learners actually understand, and design of the conditions under which AI use is legitimate. The research documents teacher–AI teaming and workflow change, the [[teacher-ai-competency|competencies]] the role now demands, and the tension between efficiency gains and the attention that individual support requires. It sits alongside [[educational-development|educational development]], [[ai-literacy|AI literacy]] and [[assessment|assessment]] as one of the roles that determines whether AI integration changes practice or merely decorates it. The [[learning-sciences|learning sciences]] are the research field whose evidence reshapes this position: they describe and test how learning happens and which designs change it, while the classroom role has to act on that evidence in the moment.
+Teaching here names the professional role as AI reshapes it: less content delivery, more orchestration of human and machine participants, interpretation of what learners actually understand, and design of the conditions under which AI use is legitimate. The research documents teacher–AI teaming and workflow change, the [[teacher-ai-competency|competencies]] the role now demands, and the tension between [[productivity-and-workload|efficiency gains]] and the attention that individual support requires. It sits alongside [[educational-development|educational development]], [[ai-literacy|AI literacy]] and [[assessment|assessment]] as one of the roles that determines whether AI integration changes practice or merely decorates it. The [[learning-sciences|learning sciences]] are the research field whose evidence reshapes this position: they describe and test how learning happens and which designs change it, while the classroom role has to act on that evidence in the moment.
 
 ## How AI transforms teaching
 

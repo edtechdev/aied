@@ -2,7 +2,7 @@
 connected_resources: [playlab]
 title: "Educational Technology Developers"
 created: "2026-09-17T15:20:00-04:00"
-updated: "2026-12-15T20:30:00-05:00"
+updated: "2026-12-31T14:25:00-05:00"
 type: concept
 foundations: [educational-development, learning-design]
 technology: [learning-analytics, edtech-platform, open-source]
@@ -58,7 +58,7 @@ The role is also distinct from its neighbours. [[learning-design|Learning design
 
 ## Co-design with teachers and learners
 
-**Explanations must speak the teacher's language.** [[xai-teachers-trust-edtech-recommendations-2026|Feldman-Maggor et al., 2025]] ran a within-subject experiment with 41 [[chemistry-education|chemistry]] teachers on an ML recommendation tool: understandability, [[trust|trust]] and acceptance correlated positively, and domain-driven explanations in curricular language produced significantly higher understandability, learned [[trust-calibration|trust]] and acceptance than feature-importance explanations. Trust was also dynamic — several teachers said only classroom experience would settle it — and acceptance depended on pedagogical alignment and workload reduction.
+**Explanations must speak the teacher's language.** [[xai-teachers-trust-edtech-recommendations-2026|Feldman-Maggor et al., 2025]] ran a within-subject experiment with 41 [[chemistry-education|chemistry]] teachers on an ML recommendation tool: understandability, [[trust|trust]] and acceptance correlated positively, and domain-driven explanations in curricular language produced significantly higher understandability, learned [[trust-calibration|trust]] and acceptance than feature-importance explanations. Trust was also dynamic — several teachers said only classroom experience would settle it — and acceptance depended on pedagogical alignment and [[productivity-and-workload|workload]] reduction.
 
 **Credibility cues are not evidence of correctness.** Adding citations and authority signals to a [[agentic-ai|multi-agent]] debate raised abandonment of a correct judgment for the AI's position from 15.0% to 31.8%, so provenance has to be checkable at the point of use ([[tuo-armada-multi-agent-debate-overreliance-2026|Tuo et al., 2026]]).
 

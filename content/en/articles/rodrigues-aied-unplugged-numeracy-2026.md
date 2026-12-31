@@ -1,7 +1,7 @@
 ---
 title: "AIED unplugged, teacher workload, and numeracy learning: a clustered quasi-experimental mixed-methods study"
 created: "2026-09-29T09:20:31-04:00"
-updated: "2026-09-29T09:26:59-04:00"
+updated: "2026-12-31T14:25:00-05:00"
 type: article
 published: "2026"
 doi: "10.1186/s40561-026-00465-x"
@@ -25,11 +25,15 @@ ai_assist:
     role: drafting
     date: "2026-09-29"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-31"
+    agent: hermes-agent
 reviewed_by: [editor]
 source_depth: [full text]
 verified: [citation, numbers, links]
 ---
-> **Synthesis:** Rodrigues and colleagues report what they describe as the first quasi-experimental evaluation of an "[[ai-education|AIED]] unplugged" (AIED-U) system in authentic classrooms, testing a paradigm in which the teacher acts as the proxy between learners and the AI: students keep working with paper and pen while the teacher photographs their solutions, and the system returns [[personalized-learning|personalized]] exercise lists, [[automated-assessment|automated assessment]], and error-specific feedback. Across 19 Brazilian public-school classes randomly assigned to a control, a teacher-training, or a training-plus-system condition, students taught by trained teachers outperformed the control group, while the training and experimental conditions did not differ from each other. Perceived workload did not differ significantly across conditions, yet workload was negatively associated with [[learning-gains|learning gains]], and the system produced a positive indirect effect on those gains through reduced teacher effort. The authors read the pattern as preliminary evidence that [[teacher-role|teacher-mediated AI]] can reach students it never touches directly, where the [[digital-divide|digital divide]] rules out one device per student.
+> **Synthesis:** Rodrigues and colleagues report what they describe as the first quasi-experimental evaluation of an "[[ai-education|AIED]] unplugged" (AIED-U) system in authentic classrooms, testing a paradigm in which the teacher acts as the proxy between learners and the AI: students keep working with paper and pen while the teacher photographs their solutions, and the system returns [[personalized-learning|personalized]] exercise lists, [[automated-assessment|automated assessment]], and error-specific feedback. Across 19 Brazilian public-school classes randomly assigned to a control, a teacher-training, or a training-plus-system condition, students taught by trained teachers outperformed the control group, while the training and experimental conditions did not differ from each other. Perceived [[productivity-and-workload|workload]] did not differ significantly across conditions, yet workload was negatively associated with [[learning-gains|learning gains]], and the system produced a positive indirect effect on those gains through reduced teacher effort. The authors read the pattern as preliminary evidence that [[teacher-role|teacher-mediated AI]] can reach students it never touches directly, where the [[digital-divide|digital divide]] rules out one device per student.
 
 ## Key Findings
 - Students taught by trained teachers outperformed the control group in both the training and the experimental conditions.

@@ -1,7 +1,7 @@
 ---
 title: "When AI knows more than the student: information expansiveness, verification burden, and academic exhaustion in AI-assisted learning"
 created: "2026-12-16T11:55:00-05:00"
-updated: "2026-12-16T11:55:00-05:00"
+updated: "2026-12-31T14:25:00-05:00"
 type: article
 published: "2026-12-11"
 authors: ["Ye, T.", "Zhao, Z."]
@@ -30,10 +30,14 @@ ai_assist:
     role: drafting
     date: "2026-12-16"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-31"
+    agent: hermes-agent
 verified: [citation, numbers]
 ---
 
-> **Synthesis:** Ye and Zhao (2026) ask what it costs students to check what [[generative-ai|generative AI]] tells them. Using a three-wave survey of 538 university students in China and partial least squares structural equation modeling, they separate three features of AI output (breadth of perspectives, depth of explanation, and contradiction between claims) from two processing burdens: verification burden, the perceived time and effort needed to establish credibility, and interaction fragmentation, the disruption of task continuity across successive interactions. All three output features were associated with both burdens, and contradiction showed the strongest associations. Verification burden was more strongly associated with cognitive overload than fragmentation was, and emotional exhaustion had the strongest direct association with academic disengagement. Perceived domain knowledge buffered these paths only slightly, while feeling academically inferior to AI strengthened the link from exhaustion to disengagement. The authors read the pattern as a case for supporting efficient verification, not for discouraging critical engagement with AI.
+> **Synthesis:** Ye and Zhao (2026) ask what it costs students to check what [[generative-ai|generative AI]] tells them. Using a three-wave survey of 538 university students in China and partial least squares structural equation modeling, they separate three features of AI output (breadth of perspectives, depth of explanation, and contradiction between claims) from two processing burdens: [[productivity-and-workload|verification burden]], the perceived time and effort needed to establish credibility, and interaction fragmentation, the disruption of task continuity across successive interactions. All three output features were associated with both burdens, and contradiction showed the strongest associations. Verification burden was more strongly associated with cognitive overload than fragmentation was, and emotional exhaustion had the strongest direct association with academic disengagement. Perceived domain knowledge buffered these paths only slightly, while feeling academically inferior to AI strengthened the link from exhaustion to disengagement. The authors read the pattern as a case for supporting efficient verification, not for discouraging critical engagement with AI.
 
 ## Key Findings
 

@@ -1,7 +1,7 @@
 ---
 title: Burnout
 created: "2026-12-31T09:21:12-05:00"
-updated: "2026-12-31T09:21:12-05:00"
+updated: "2026-12-31T14:25:00-05:00"
 source_updated: "2026-12-31T09:21:12-05:00"
 type: concept
 foundations: []
@@ -34,7 +34,7 @@ ai_assist:
 
 ## Introduction
 
-Burnout enters the AI-in-education literature through two doors. One is teacher workload: AI promises to save time on planning, grading, and feedback, but adoption brings training, new workflows, and institutional pressure. The other is student well-being: dependence, anxiety, and lost engagement may leave students exhausted and less confident in their work.
+Burnout enters the AI-in-education literature through two doors. One is [[productivity-and-workload|teacher workload]]: AI promises to save time on planning, grading, and feedback, but adoption brings training, new workflows, and institutional pressure. The other is student well-being: dependence, anxiety, and lost engagement may leave students exhausted and less confident in their work.
 
 The construct is not interchangeable with [[anxiety-and-stress|anxiety and stress]]. Anxiety is a response to a perceived threat; burnout is a prolonged state of depletion. A teacher can be anxious about a new tool without being burned out, and a student can be exhausted by workload without feeling anxious about AI specifically. The pages are connected, but the outcome and the intervention differ.
 

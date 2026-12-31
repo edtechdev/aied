@@ -206,6 +206,7 @@ export const CONCEPT_ALIASES: Record<string, string[]> = {
   'problem-solving': ['collaborative problem solving', 'computational problem solving', 'creative problem solving', 'problem solving', 'problem-solving'],
   'process-oriented-assessment': ['assessment of process', 'process based assessment', 'process orientated assessment', 'process oriented assessment', 'process-based assessment', 'process-oriented assessment'],
   'productive-failure': ['productive failure', 'productive persistence'],
+  'productivity-and-workload': ['AI efficiency', 'AI productivity', 'AI time savings', 'academic workload', 'administrative burden', 'efficiency gains', 'faculty workload', 'productivity gains', 'teacher workload', 'workload reduction'],
   'professional-training': ['professional education', 'professional training', 'reskilling', 'vocational training', 'workforce development'],
   'professions-education': ['applied disciplines', 'licensed practice education', 'professional programs', 'professions education'],
   'project-based-learning': ['project based learning', 'project-based', 'project-based learning'],

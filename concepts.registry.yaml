@@ -1919,6 +1919,19 @@ concepts:
     aliases:
     - productive failure
     - productive persistence
+  productivity-and-workload:
+    title: Productivity and Workload
+    aliases:
+    - AI efficiency
+    - AI productivity
+    - AI time savings
+    - academic workload
+    - administrative burden
+    - efficiency gains
+    - faculty workload
+    - productivity gains
+    - teacher workload
+    - workload reduction
   professional-training:
     title: Workplace Learning
     aliases:
@@ -2714,6 +2727,7 @@ sections:
     - curriculum-design
     - critical-thinking
     - computational-thinking
+    - productivity-and-workload
 - heading: Learning and instruction
   blurb: How AI supports teaching and learning, through the pedagogies, learning theories, and learner-facing processes AI
     operates within.

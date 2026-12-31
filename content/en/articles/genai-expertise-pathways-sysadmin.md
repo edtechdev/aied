@@ -1,7 +1,7 @@
 ---
 title: "Unanticipated effects of generative AI on expertise pathways and performance perception in system administration"
 created: "2026-08-03T04:33:04-04:00"
-updated: "2026-12-15T17:42:00-05:00"
+updated: "2026-12-31T14:25:00-05:00"
 type: article
 foundations: [ai-education, cognitive-offloading, human-ai-collaboration]
 technology: [generative-ai, human-in-the-loop-ai]
@@ -26,7 +26,7 @@ ai_assist:
 Drawing on 14 semi-structured interviews with IT professionals, this study explores how GenAI integration reshapes professional practice in system administration — troubleshooting, scripting, and system verification.
 
 - **Compression of traditional expertise pathways:** GenAI acts as both mentor-like tutor and "ladder-shortening" tool, accelerating unfamiliar-domain task performance while reducing exposure to the foundational build-fail-debug cycles that historically built expertise.
-- **Performance perception shift:** AI-assisted speed resets organizational and self-expectations, creating a "two-speed culture" within teams and "productivity guilt" — a [[metacognition|metacognitive]] cost of AI-augmented work.
+- **Performance perception shift:** AI-assisted speed resets organizational and self-expectations, creating a "two-speed culture" within teams and "[[productivity-and-workload|productivity]] guilt" — a [[metacognition|metacognitive]] cost of AI-augmented work.
 - The findings extend concerns about [[cognitive-offloading|cognitive offloading]] and skill decay from classroom settings to professional practice, with implications for [[professional-training|professional training]] programs and [[professional-training|workplace learning]] — and for [[human-in-the-loop-ai|human-in-the-loop]] [[ai-education|AI-mediated]] work.
 
 ## What this means for practice

@@ -1,7 +1,7 @@
 ---
 title: "The efficiency-gain illusion: People underestimate the rate of AI use and overestimate its benefits on simple tasks"
 created: "2026-05-23T04:33:04-04:00"
-updated: "2026-12-15T17:42:00-05:00"
+updated: "2026-12-31T14:25:00-05:00"
 type: article
 foundations: [ai-education, ai-literacy, cognitive-offloading]
 technology: [generative-ai, rag]
@@ -17,7 +17,7 @@ ai_assist:
     agent: hermes-agent
 ---
 
-> **Synthesis:** Yu et al. (2026) report that across three pre-registered studies (N=2,691), this paper documents systematic miscalibration in how people perceive their own [[generative-ai|AI]] usage. The authors find that people not only use AI for cognitively simple tasks even when it provides no meaningful efficiency benefit, but also systematically misperceive both how much they use AI and how much it helps them.
+> **Synthesis:** Yu et al. (2026) report that across three pre-registered studies (N=2,691), this paper documents systematic miscalibration in how people perceive their own [[generative-ai|AI]] usage. The authors find that people not only use AI for cognitively simple tasks even when it provides no meaningful [[productivity-and-workload|efficiency]] benefit, but also systematically misperceive both how much they use AI and how much it helps them.
 
 ### Two Forms of Miscalibration
 

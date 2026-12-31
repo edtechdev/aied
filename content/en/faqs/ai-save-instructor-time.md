@@ -1,7 +1,7 @@
 ---
 title: "How Can AI Save Me Time as an Instructor?"
 created: "2026-08-25T09:20:00-04:00"
-updated: "2026-11-21T11:03:45-05:00"
+updated: "2026-12-31T14:25:00-05:00"
 type: faq
 connected_faqs: [ai-feedback-at-scale, faculty-ai-competencies]
 weight: 78
@@ -14,6 +14,10 @@ ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
     role: revision
     date: "2026-10-28"
+    agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-31"
     agent: hermes-agent
 ---
 
@@ -65,7 +69,7 @@ The caveat is the sentence to carry into the meeting. The bottom quartile showed
 
 ## Measure the saving rather than feel it
 
-Time saving is the claim instructors most reliably get wrong about themselves. Across three pre-registered studies with 2,691 participants, people underestimated how often they used AI and overestimated the time and effort it saved, reporting tasks as faster and easier while objective measures showed no difference. Using the tool earlier in a session predicted using it more later, so the error compounds inside a single afternoon ([[efficiency-gain-illusion-ai-overreliance|Yu et al. (2026)]]).
+[[productivity-and-workload|Time saving]] is the claim instructors most reliably get wrong about themselves. Across three pre-registered studies with 2,691 participants, people underestimated how often they used AI and overestimated the time and effort it saved, reporting tasks as faster and easier while objective measures showed no difference. Using the tool earlier in a session predicted using it more later, so the error compounds inside a single afternoon ([[efficiency-gain-illusion-ai-overreliance|Yu et al. (2026)]]).
 
 What helps is [[metacognition|metacognitive]] calibration, and the cheap version is a log. For two weeks, note start and end times on three recurring tasks, one with the tool and two without. Expect one task with a large genuine saving, several with none, and a couple where the tool added a review step that ate the gain.
 

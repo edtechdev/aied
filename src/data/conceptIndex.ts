@@ -23,7 +23,7 @@ export const conceptIndex: ConceptSection[] = [
       { label: 'AI literacy and competence', items: ['ai-literacy', 'ai-literacy-development', 'critical-ai-literacy', 'teacher-ai-competency', 'information-and-media-literacy'] },
       { label: 'Over-reliance and misuse', items: ['cognitive-offloading', 'cognitive-surrender', 'ai-dependence', 'reducing-ai-misuse'] },
       { label: 'The field', items: ['history-of-aied', 'interpreting-and-applying-aied-research', 'limitations-in-aied-research', 'philosophy-of-ai-in-education', 'theories-and-frameworks', 'theory-development-aied', 'learning-environments-as-systems', 'critiques-of-ai-in-education'] },
-      { label: 'Cross-cutting themes', items: ['human-ai-collaboration', 'agency', 'learner-identity', 'design-thinking', 'curriculum-design', 'critical-thinking', 'computational-thinking'] },
+      { label: 'Cross-cutting themes', items: ['human-ai-collaboration', 'agency', 'learner-identity', 'design-thinking', 'curriculum-design', 'critical-thinking', 'computational-thinking', 'productivity-and-workload'] },
     ],
   },
   {

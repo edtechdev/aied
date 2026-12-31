@@ -1,7 +1,7 @@
 ---
 title: "Task automation and instructional planning support with large language models: a systematic review"
 created: "2026-12-21T18:58:26-05:00"
-updated: "2026-12-21T18:58:26-05:00"
+updated: "2026-12-31T14:25:00-05:00"
 published: "2026-02-05"
 type: article
 authors: ["Giovanni Luna Chontal", "Roberto Angel Melendez-Armenta", "Edgar Degante-Aguilar", "Francisco Javier Fernández-Domínguez"]
@@ -28,10 +28,14 @@ ai_assist:
     role: drafting
     date: "2026-12-21"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-31"
+    agent: hermes-agent
 source_depth: full text
 verified: [citation, numbers]
 ---
-> **Synthesis:** Luna Chontal et al. (2026) review peer-reviewed evidence on how [[llm|large language models]] support teachers' content generation, task automation, and instructional planning, and how those studies measure the benefits. Its two research questions concern time devoted to content generation, perceived material quality, and support for planning-related task automation. The authors follow PRISMA guidance for a [[meta-analysis-systematic-review|systematic review]], screen records from three bibliographic databases, and retain 16 studies, appraised with ROBINS-I and CASP checklists. Across primary studies, [[generative-ai]] use was associated with reported time savings and perceived gains in the clarity or usefulness of materials, yet outcomes were heterogeneous, frequently relied on [[self-report-measures]], and clustered in [[higher-ed|higher education]] with small samples. The authors attribute recurrent constraints to non-reproducible outputs, strong dependence on [[prompt-engineering]] and [[teacher-ai-competency|teachers' AI competency]], [[hallucination-risk]], [[privacy]] risks, and thin [[governance]]. They conclude that a [[human-in-the-loop-ai|human-in-the-loop]] workflow, clear pedagogical frameworks, and standardized evaluation in real classrooms are needed, and they present their conclusions as indicative patterns rather than causal effects.
+> **Synthesis:** Luna Chontal et al. (2026) review peer-reviewed evidence on how [[llm|large language models]] support teachers' content generation, task automation, and instructional planning, and how those studies measure the benefits. Its two research questions concern time devoted to content generation, perceived material quality, and support for planning-related task automation. The authors follow PRISMA guidance for a [[meta-analysis-systematic-review|systematic review]], screen records from three bibliographic databases, and retain 16 studies, appraised with ROBINS-I and CASP checklists. Across primary studies, [[generative-ai]] use was associated with reported [[productivity-and-workload|time savings]] and perceived gains in the clarity or usefulness of materials, yet outcomes were heterogeneous, frequently relied on [[self-report-measures]], and clustered in [[higher-ed|higher education]] with small samples. The authors attribute recurrent constraints to non-reproducible outputs, strong dependence on [[prompt-engineering]] and [[teacher-ai-competency|teachers' AI competency]], [[hallucination-risk]], [[privacy]] risks, and thin [[governance]]. They conclude that a [[human-in-the-loop-ai|human-in-the-loop]] workflow, clear pedagogical frameworks, and standardized evaluation in real classrooms are needed, and they present their conclusions as indicative patterns rather than causal effects.
 
 *This page summarizes a review. It reports no new primary data: the authors synthesize 16 published studies, including 13 primary empirical studies and three secondary evidence syntheses, to examine time savings, perceived material quality, task automation, and planning support for teachers using large language models.*
 
