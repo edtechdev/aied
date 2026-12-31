@@ -1,7 +1,7 @@
 ---
 title: "Artificial Intelligence Connectedness: Theoretical Reconstruction of Connectedness and Its Impacts on Adolescent Mental Health"
 created: "2026-09-30T12:05:28-04:00"
-updated: "2026-09-30T12:05:28-04:00"
+updated: "2026-12-31T13:10:00-05:00"
 type: article
 sources: ['raw/papers/10.3390_bs16081393.md']
 confidence: high
@@ -39,7 +39,7 @@ reviewed_by: [editor]
 
 ## How the construct is defined and structured
 
-Integrating the ethics of care with neo-ecological theory, the authors define artificial intelligence connectedness as a novel relational experience formed through sustained interaction with anthropomorphic AI, in which individuals construct algorithms as responsive "quasi-subjects" and attain need satisfaction through asymmetric responsive confirmation. They are careful to frame "quasi-subject" as a functional and relational role, not an ontological claim: within the interaction it performs like a subject, but it has no consciousness, autonomous will, or moral agency.
+Integrating the ethics of care with neo-ecological theory, the authors define artificial intelligence connectedness as a novel relational experience formed through sustained interaction with [[anthropomorphism|anthropomorphic]] AI, in which individuals construct algorithms as responsive "quasi-subjects" and attain need satisfaction through asymmetric responsive confirmation. They are careful to frame "quasi-subject" as a functional and relational role, not an ontological claim: within the interaction it performs like a subject, but it has no consciousness, autonomous will, or moral agency.
 
 The three dimensions are presented as mutually supportive and progressive, running from need identification through behavioral investment to responsive confirmation. The authors distinguish each from adjacent ideas: demand identification differs from [[community-of-inquiry|social presence]] and anthropomorphism; two-way behavioral engagement differs from mere usage frequency and from the one-way projection of parasocial interaction; responsive confirmation differs from the single perceptual variable of perceived responsiveness. They also note the construct is not exclusive to adolescents, but that adolescent demand intensity and vulnerability during identity formation make them the [[benchmark|benchmark]] case.
 

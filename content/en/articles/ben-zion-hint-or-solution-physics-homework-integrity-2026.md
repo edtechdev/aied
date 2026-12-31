@@ -1,7 +1,7 @@
 ---
 title: "A hint or the solution: Cross-national patterns of AI use and perceived academic integrity in physics homework"
 created: "2026-12-24T07:17:59-05:00"
-updated: "2026-12-24T07:17:59-05:00"
+updated: "2026-12-31T13:10:00-05:00"
 published: "2026-12-23"
 type: article
 authors: ["Yossi Ben-Zion", "Turhan K. Carroll", "David Perl-Nussbaum", "Moria Shamshian", "Roni Segal", "Colin G. West", "Noah D. Finkelstein"]
@@ -61,7 +61,7 @@ The authors read this as a mismatch between the line students draw and the way t
 
 ## What predicts less use
 
-In the structural model, stricter integrity perception predicted less frequent AI use after the covariates were held constant. The standardized path was moderate and negative, and the same direction appeared in both countries. Country had the largest coefficient: U.S. students reported less frequent use than Israeli students. GPA and perceived AI dependence were also negatively associated with use, while gender was not a significant predictor.
+In the structural model, stricter integrity perception predicted less frequent AI use after the covariates were held constant. The standardized path was moderate and negative, and the same direction appeared in both countries. Country had the largest coefficient: U.S. students reported less frequent use than Israeli students. GPA and perceived [[ai-dependence|AI dependence]] were also negatively associated with use, while gender was not a significant predictor.
 
 Students who viewed AI as a threat to independent thinking were more likely to use it less. The authors describe that concern as a form of [[cognitive-offloading|cognitive offloading]] worry: the fear that an assistant will do the thinking the student needs to practice. By contrast, how often students reported encountering AI errors was unrelated to how much they used it. Women and students with lower grades reported both more errors and more concern about dependence.
 

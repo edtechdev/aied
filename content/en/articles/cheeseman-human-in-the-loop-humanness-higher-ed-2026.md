@@ -1,7 +1,7 @@
 ---
 title: "The human in the loop: a conceptual framework for understanding humanness in AI-integrated higher education"
 created: "2026-11-16T09:11:00-05:00"
-updated: "2026-12-15T17:06:00-05:00"
+updated: "2026-12-31T13:10:00-05:00"
 type: article
 authors: ["Cheeseman, V. H.", "Ndorley, J. S.", "Cai, B."]
 published: "2026-11-13"
@@ -38,7 +38,7 @@ ai_assist:
 - **An articulated human core is a buffer.** Proposition 1 treats a professional identity already framed in terms of care, judgment and responsibility as a resource available at the first encounter with AI capability.
 - **Disruption is existential, not task-level.** The framework expects AI integration to trigger questioning of professional meaning and value beyond adjustments to particular duties.
 - **Disrupted educators are expected to intensify relational work.** Mentorship, discussion and modeling of intellectual struggle are proposed as the route back to recognized grounds of value.
-- **Relational intensification is a cost institutions carry.** Proposition 5 expects positive outcomes where staffing, workload and promotion criteria support relational work, and burnout where they do not.
+- **Relational intensification is a cost institutions carry.** Proposition 5 expects positive outcomes where staffing, workload and promotion criteria support relational work, and [[burnout|burnout]] where they do not.
 - **Productive ambivalence is defined precisely.** It requires simultaneity of positive and negative appraisal, reflexive engagement, and sustained task-specific decisions, including reasoned decisions not to use AI.
 - **The propositions come with falsification conditions.** Each is paired with an operationalization and with what evidence would weaken it, which is unusual for a conceptual framework.
 

@@ -1,7 +1,7 @@
 ---
 title: "How generative AI degenerates social science higher education and its societal value: a strategic feminist inquiry"
 created: "2026-12-21T11:22:38-05:00"
-updated: "2026-12-21T11:22:38-05:00"
+updated: "2026-12-31T13:10:00-05:00"
 published: "2026-12-20"
 type: article
 authors: ["Karly Burch", "Nicole Wegner", "Sarah Hendrica Bickerton", "Sneha Singh"]
@@ -49,7 +49,7 @@ Critical thinking is described as an embodied, relational practice built through
 
 ## The evidence the argument borrows
 
-The paper draws on existing literature and the authors' own experience. Its most concrete anchor is a cited MIT study (Kosmyna et al. 2025), reported as finding that students who used GenAI for essay writing could not critically evaluate the outputs and scored lower overall on cognitive tests than a control group. Other cited work covers memory and retention (Oakley et al. 2025), AI dependence (Tian and Zhang 2025), and sycophantic systems (Cheng et al. 2026). None of this evidence is the authors' own; it supports adjacent claims rather than testing the framework. They call the methodology strategic in Tuck and McKenzie's (2014) sense of research that can "be of use," and feminist in its reflexivity and attention to power; the fourth author ran the initial Boolean search and later snowballing.
+The paper draws on existing literature and the authors' own experience. Its most concrete anchor is a cited MIT study (Kosmyna et al. 2025), reported as finding that students who used GenAI for essay writing could not critically evaluate the outputs and scored lower overall on cognitive tests than a control group. Other cited work covers memory and retention (Oakley et al. 2025), [[ai-dependence|AI dependence]] (Tian and Zhang 2025), and sycophantic systems (Cheng et al. 2026). None of this evidence is the authors' own; it supports adjacent claims rather than testing the framework. They call the methodology strategic in Tuck and McKenzie's (2014) sense of research that can "be of use," and feminist in its reflexivity and attention to power; the fourth author ran the initial Boolean search and later snowballing.
 
 ## Inevitability, political economy, and what the paper adds
 

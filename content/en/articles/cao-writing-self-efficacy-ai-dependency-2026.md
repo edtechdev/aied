@@ -1,7 +1,7 @@
 ---
 title: "Academic writing self-efficacy and AI dependency among university students: academic anxiety as a mediator and teacher emotional support as a moderator"
 created: "2026-11-26T09:18:38-05:00"
-updated: "2026-11-27T14:10:00-05:00"
+updated: "2026-12-31T13:10:00-05:00"
 type: article
 published: "2026"
 doi: "10.3389/fpsyg.2026.2021768"
@@ -30,7 +30,7 @@ source_depth: full text
 verified: [citation, numbers]
 ---
 
-> **Synthesis:** Cao and Park (2026) surveyed 1,012 Chinese [[higher-ed|university]] students to ask why some writers come to depend on [[generative-ai|generative AI]] for [[writing-education|academic writing]] and others do not. Lower academic-writing [[self-efficacy|self-efficacy]] was associated with greater AI dependency both directly and through higher academic [[anxiety-and-stress|anxiety]], and teacher emotional support moderated that chain in an unexpected direction: its association with anxiety was negative at lower self-efficacy but positive at higher self-efficacy, and the negative indirect path from self-efficacy to dependency through anxiety was weaker where support was high. The authors read this as a compensatory role for emotional support among struggling writers, not as a general protective factor. The study is cross-sectional and fully [[self-report-measures|self-report]], so the mediation is a decomposition of concurrent associations rather than a causal chain — but it names a mechanism that [[cognitive-offloading|over-reliance]] research usually leaves implicit, and it suggests that support and independence can pull in opposite directions.
+> **Synthesis:** Cao and Park (2026) surveyed 1,012 Chinese [[higher-ed|university]] students to ask why some writers come to depend on [[generative-ai|generative AI]] for [[writing-education|academic writing]] and others do not. Lower academic-writing [[self-efficacy|self-efficacy]] was associated with greater [[ai-dependence|AI dependency]] both directly and through higher academic [[anxiety-and-stress|anxiety]], and teacher emotional support moderated that chain in an unexpected direction: its association with anxiety was negative at lower self-efficacy but positive at higher self-efficacy, and the negative indirect path from self-efficacy to dependency through anxiety was weaker where support was high. The authors read this as a compensatory role for emotional support among struggling writers, not as a general protective factor. The study is cross-sectional and fully [[self-report-measures|self-report]], so the mediation is a decomposition of concurrent associations rather than a causal chain — but it names a mechanism that [[cognitive-offloading|over-reliance]] research usually leaves implicit, and it suggests that support and independence can pull in opposite directions.
 
 ## Key Findings
 

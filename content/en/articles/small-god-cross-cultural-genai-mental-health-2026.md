@@ -1,7 +1,7 @@
 ---
 title: "“It feels like a small God”: A thematic analysis of cross-cultural imaginations of generative AI among users seeking emotional and mental health support"
 created: "2026-09-18T13:40:00-04:00"
-updated: "2026-12-15T17:21:00-05:00"
+updated: "2026-12-31T13:10:00-05:00"
 type: article
 pedagogy: [social-emotional-learning, well-being]
 technology: [conversational-ai, llm, generative-ai]
@@ -20,7 +20,7 @@ ai_assist:
     agent: hermes-agent
 ---
 
-> **Synthesis:** Xiang, Bassey, and Luo asked repeat users of [[generative-ai|generative AI]] for emotional and [[well-being|mental health]] support one open question: "What would ChatGPT be like in your imagination?" From 4,387 Prolific respondents screened in 2024, 270 people across 29 countries answered, many of them South African and more than one in four with at least one mental health diagnosis. [[qualitative-research|Thematic analysis]] produced two meta-themes: an ontological identity, the "what" GenAI is imagined to be, with subthemes across four quadrants; and a functional characterization, the "how" it is described, with subthemes under looking, feeling, knowing, doing, and relating. Imaginations ran from server racks to "a small god." A post-hoc count found about a third imagining human characters, a quarter anthropomorphic attributes, and about one in seven an omniscient being, which the authors read as comfort and as a pathway to overtrust, dependence, and bias wherever [[learners|learners]] turn to [[conversational-ai|chatbots]] for support.
+> **Synthesis:** Xiang, Bassey, and Luo asked repeat users of [[generative-ai|generative AI]] for emotional and [[well-being|mental health]] support one open question: "What would ChatGPT be like in your imagination?" From 4,387 Prolific respondents screened in 2024, 270 people across 29 countries answered, many of them South African and more than one in four with at least one mental health diagnosis. [[qualitative-research|Thematic analysis]] produced two meta-themes: an ontological identity, the "what" GenAI is imagined to be, with subthemes across four quadrants; and a functional characterization, the "how" it is described, with subthemes under looking, feeling, knowing, doing, and relating. Imaginations ran from server racks to "a small god." A post-hoc count found about a third imagining human characters, a quarter [[anthropomorphism|anthropomorphic]] attributes, and about one in seven an omniscient being, which the authors read as comfort and as a pathway to overtrust, dependence, and bias wherever [[learners|learners]] turn to [[conversational-ai|chatbots]] for support.
 
 ## Key Findings
 

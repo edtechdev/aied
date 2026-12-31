@@ -2,7 +2,7 @@
 title: "Generative AI dependency and perceived learning outcomes among university students: an indirect association involving effort regulation"
 published: "2026-11-01"
 created: "2026-11-03T09:20:00-05:00"
-updated: "2026-12-15T17:06:00-05:00"
+updated: "2026-12-31T13:10:00-05:00"
 type: article
 sources: ['raw/papers/li-genai-dependency-effort-regulation-2026.md']
 source_url: "https://doi.org/10.3389/fpsyg.2026.2011342"
@@ -30,7 +30,7 @@ methods: [quantitative-research]
 
 ## Key Findings
 
-1. **Dependency erodes effort regulation.** GenAI dependency was negatively associated with effort regulation in a covariance-based structural model whose measurement model fit acceptably.
+1. **Dependency erodes effort regulation.** [[ai-dependence|GenAI dependency]] was negatively associated with effort regulation in a covariance-based structural model whose measurement model fit acceptably.
 2. **Effort regulation is the strongest predictor of perceived learning.** Effort regulation was positively associated with perceived learning outcomes, more than three times the size of any other path in the model.
 3. **The association runs through effort, not around it.** The indirect association via effort regulation was negative and significant under 5,000 bias-corrected bootstrap resamples, while the residual direct path was nonsignificant.
 4. **The headline negative effect is small.** Dependency's total association with perceived learning outcomes was small, and after adjustment for GenAI use frequency even that was no longer significant, though the indirect path remained.

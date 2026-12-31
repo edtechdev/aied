@@ -1,7 +1,7 @@
 ---
 title: "EFFORT-AI: an effort-preserving module for cognitively aligned human-AI learning"
 created: "2026-12-20T18:40:57-05:00"
-updated: "2026-12-20T18:40:57-05:00"
+updated: "2026-12-31T13:10:00-05:00"
 published: "2026-06-10"
 type: article
 authors: ["Agnė Diana Liubertaitė"]
@@ -62,7 +62,7 @@ At classroom level, the question becomes what AI may do at each phase. In mathem
 - **Instructional designers.** Build the phases into lessons and judge success by first-attempt usability, revision after hints, calibration narrowing, and faded-support transfer, not polished output.
 - **Educational technology developers.** Build modes with delayed answer release, first-attempt capture, adaptive hinting, visible fading, and trace logs of attempts, help given, and reflection.
 - **Policymakers.** Treat AI literacy as deciding what may be delegated, interrogating output reliability, and recognizing substitution risk; prefer process-trace assessment over generic permissions or bans.
-- **Researchers.** Test the propositions: delayed retention and transfer against answer-first use, mediation through attempt quality and self-explanation, and micro-attempts against unguided and answer-first conditions.
+- **Researchers.** Test the propositions: delayed retention and transfer against answer-first use, mediation through attempt quality and [[self-explanation|self-explanation]], and micro-attempts against unguided and answer-first conditions.
 
 ## Limitations
 

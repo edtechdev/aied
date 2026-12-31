@@ -1,7 +1,7 @@
 ---
 title: "Exploring students’ (mis)conceptions about ChatGPT-generated text: A qualitative study"
 created: "2026-12-21T13:33:52-05:00"
-updated: "2026-12-21T13:33:52-05:00"
+updated: "2026-12-31T13:10:00-05:00"
 published: "2026-04-01"
 type: article
 authors: ["Ivar Bråten", "Natalia Latini", "Helge I. Strømsø"]
@@ -54,7 +54,7 @@ The positive stance sub-theme (n = 47) captured high regard for the insight, acc
 
 ## Function, efficiency and what the study adds
 
-Accounts of function were thinner. Of the 97 idea units on how ChatGPT works, 64 invoked algorithms, often only by name, and 33 described probability or word prediction. A probabilistic account undercuts anthropomorphic readings, yet anthropomorphism appeared: the integration sub-theme (n = 34) described ChatGPT combining and summarizing sources on purpose, as an agent, which the authors suggest may encourage conversational prompting that works against precise [[prompt-engineering]]. The use theme (n = 15) split between efficiency (n = 8) and recommendations (n = 7) to check sources: efficiency attracts, while source evaluation is slow and effortful. They connect this to [[cognitive-offloading]], citing evidence that LLM assistance can reduce mental effort while compromising depth.
+Accounts of function were thinner. Of the 97 idea units on how ChatGPT works, 64 invoked algorithms, often only by name, and 33 described probability or word prediction. A probabilistic account undercuts [[anthropomorphism|anthropomorphic]] readings, yet anthropomorphism appeared: the integration sub-theme (n = 34) described ChatGPT combining and summarizing sources on purpose, as an agent, which the authors suggest may encourage conversational prompting that works against precise [[prompt-engineering]]. The use theme (n = 15) split between efficiency (n = 8) and recommendations (n = 7) to check sources: efficiency attracts, while source evaluation is slow and effortful. They connect this to [[cognitive-offloading]], citing evidence that LLM assistance can reduce mental effort while compromising depth.
 
 The study's contribution is scale and texture: prior work is mostly quantitative and self-reported, while this is a large qualitative sample, coded with reported reliability, where adequate and inadequate conceptions coexist in the same students. The authors argue the themes can sharpen questionnaire items for [[critical-ai-literacy|AI literacy]] measurement and give instructors specific beliefs to refute.
 

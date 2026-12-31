@@ -1,7 +1,7 @@
 ---
 title: "Climate-control ChatGPT for EFL writing and AI literacy"
 created: "2026-12-20T17:31:33-05:00"
-updated: "2026-12-20T17:31:33-05:00"
+updated: "2026-12-31T13:10:00-05:00"
 published: "2026-07-22"
 type: article
 authors: ["Hesham Aldamen", "Salwa Mohammad Alawneh", "Mohamad Almashour", "Mutasim Al-Deaibes", "Rami Alsharefeen"]
@@ -38,7 +38,7 @@ verified: [citation, numbers]
 3. Climate-control dialogue contained more learner turns, warrant markers, counterexample markers, and self-repair than standard ChatGPT dialogue.
 4. Standard ChatGPT improved immediate writing quality, yet its delayed harm-literacy advantage over the control condition was not statistically reliable after adjustment.
 5. Climate-control learners took up model wording directly far less often and re-authored ideas independently far more often.
-6. HARM-CAL, the authors' annotation and classification framework, distinguished harm-sensitive reasoning and anthropomorphism calibration states in learner language with strong human agreement.
+6. HARM-CAL, the authors' annotation and classification framework, distinguished harm-sensitive reasoning and [[anthropomorphism|anthropomorphism]] calibration states in learner language with strong human agreement.
 
 ## A reasoning environment rather than an answer source
 

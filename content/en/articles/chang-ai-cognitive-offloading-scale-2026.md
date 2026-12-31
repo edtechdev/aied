@@ -2,7 +2,7 @@
 title: "Development and validation of the AI cognitive offloading scale for Chinese college students"
 doi: "10.3389/fpsyg.2026.1884676"
 created: "2026-11-04T13:24:11-05:00"
-updated: "2026-12-16T03:20:22-05:00"
+updated: "2026-12-31T13:10:00-05:00"
 type: article
 sources: ['raw/papers/chang-ai-cognitive-offloading-scale-2026.md']
 confidence: high
@@ -62,7 +62,7 @@ The reliability coefficients are high enough to invite a second look rather than
 
 ## What the criterion correlations say about the three functions
 
-The pattern is more interesting than "offloading is bad." All three dimensions tracked AI dependence positively and metacognitive monitoring negatively, with assistive offloading the strongest on dependence (0.593) and memory offloading the strongest on monitoring (−0.245). Effect sizes are modest for monitoring — between −0.180 and −0.245 — so the [[metacognition|metacognitive]] story is a consistent signal, not a strong one.
+The pattern is more interesting than "offloading is bad." All three dimensions tracked [[ai-dependence|AI dependence]] positively and metacognitive monitoring negatively, with assistive offloading the strongest on dependence (0.593) and memory offloading the strongest on monitoring (−0.245). Effect sizes are modest for monitoring — between −0.180 and −0.245 — so the [[metacognition|metacognitive]] story is a consistent signal, not a strong one.
 
 Need for cognition is the discriminating variable, and the null results carry the argument. Students who enjoy effortful thinking reported less assistive offloading but not less memory or thinking offloading. The authors read this as evidence that willingness to invest cognitive effort attaches to particular functions rather than to offloading in general, which is exactly the claim a function-based instrument needs to support. They also refuse the causal reading: the design cannot say whether low need for cognition produces delegation or delegation erodes tolerance for difficulty.
 

@@ -2,7 +2,7 @@
 title: "Turning 500+ Students into Teachers: A Semester-Long Study of an AI Teachable Agent in an Undergraduate Algorithms Course"
 doi: "10.1145/3774398.3811623"
 created: "2026-08-14T10:45:34-04:00"
-updated: "2026-09-19T10:03:37-04:00"
+updated: "2026-12-31T13:10:00-05:00"
 type: article
 pedagogy: [cognitive-psychology, learning-by-teaching, scaffolding]
 technology: [generative-ai, intelligent-tutoring]
@@ -19,7 +19,7 @@ page_kind: [evaluation]
 
 ## The Need for Large-Scale LBT Evidence
 
-[[llm|LLM]] tools give students rapid solutions but may reduce opportunities for [[desirable-difficulties|productive struggle]] and explanation generation that support conceptual learning — and, when an LLM supplies completed reasoning, it can displace the learner's own self-explanation. Learning-by-teaching offers an alternative by positioning students as tutors: prior work shows teaching benefits learners by [[prompt-engineering|prompting]] knowledge organization and [[metacognition|metacognitive monitoring]]. Yet sustaining LBT at scale is hard — in a lecture hall of 500+, it is rarely feasible for each student to regularly teach a human partner. LLM-based teachable agents promise a path, but evidence remained limited to short-term or lab-based studies, leaving open how interactions evolve over a long semester and whether they connect to conceptual understanding in authentic courses.
+[[llm|LLM]] tools give students rapid solutions but may reduce opportunities for [[desirable-difficulties|productive struggle]] and explanation generation that support conceptual learning — and, when an LLM supplies completed reasoning, it can displace the learner's own [[self-explanation|self-explanation]]. Learning-by-teaching offers an alternative by positioning students as tutors: prior work shows teaching benefits learners by [[prompt-engineering|prompting]] knowledge organization and [[metacognition|metacognitive monitoring]]. Yet sustaining LBT at scale is hard — in a lecture hall of 500+, it is rarely feasible for each student to regularly teach a human partner. LLM-based teachable agents promise a path, but evidence remained limited to short-term or lab-based studies, leaving open how interactions evolve over a long semester and whether they connect to conceptual understanding in authentic courses.
 
 ## Study Design
 

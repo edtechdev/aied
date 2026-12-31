@@ -1,7 +1,7 @@
 ---
 title: "A Comparative Analysis of Institutional and Course Generative AI Policies within Higher Education: Implications for Instruction in Computing Education"
 created: "2026-07-15T04:33:04-04:00"
-updated: "2026-12-15T17:42:00-05:00"
+updated: "2026-12-31T13:10:00-05:00"
 type: article
 foundations: [ai-literacy]
 technology: [generative-ai, llm]
@@ -40,7 +40,7 @@ The study performs a **secondary/document analysis** comparing institutional pol
 - **Alignment is partial.** Among 131 R1 institutions, 116 had institutional guidelines, 54 had course-level guidelines, and only 47 had both — meaning a large share of institutions with top-level policy had no detectable course-level translation in computing syllabi.
 - **Use-permission asymmetry.** Institutions mostly *allow and encourage* (63%) while courses mostly *restrict or prohibit* (50% outright, plus 41% partial-use); few syllabi explicitly encourage use (7%).
 - **Range-of-consent categories** recur at both levels (e.g., "embrace/limit/prohibit" vs. "no use/some use/unlimited use/required use"), but the *direction* differs — institutional guidance skews permissive, course guidance skews restrictive.
-- **Anthropomorphism appears only at course level:** 39% (N = 38) of syllabi describe GenAI in human terms — as a "tutor," "coach," or "assistant" — reflecting faculty and student mental models of the tools.
+- **[[anthropomorphism|Anthropomorphism]] appears only at course level:** 39% (N = 38) of syllabi describe GenAI in human terms — as a "tutor," "coach," or "assistant" — reflecting faculty and student mental models of the tools.
 - **CS as the policy canary:** institutional guidance concentrates on [[stem-education|STEM]] and especially [[cs-education|computer science]] (48% of institutions mention CS), consistent with GenAI's strength in programming and its training on coding corpora (StackOverflow, GitHub, online repositories).
 
 ## What this means for practice

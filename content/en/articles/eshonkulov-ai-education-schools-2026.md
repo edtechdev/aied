@@ -1,7 +1,7 @@
 ---
 title: "Artificial Intelligence in Education and Schools"
 created: "2026-12-24T08:23:21-05:00"
-updated: "2026-12-24T08:23:21-05:00"
+updated: "2026-12-31T13:10:00-05:00"
 published: "2026"
 type: article
 authors: ["Eshonkulov Sardor", "Mukhitdinova Munirakhon Ravshanovna"]
@@ -45,7 +45,7 @@ verified: [citation, numbers]
 ## Where the gains are claimed
 The review draws together peer-reviewed articles, meta-analyses and reports from UNESCO and the OECD, mostly published between 2023 and 2026, and reads them as one body of evidence about primary and secondary schools. The learning case rests on systems that adjust practice to a student's level and answer immediately; the authors report moderate to large effects, strongest in mathematics and language learning, where repeated practice dominates. Newer generative tools often outperformed earlier [[adaptive-learning|adaptive learning]] systems. Engagement is the mechanism: when feedback or a chatbot makes schoolwork feel responsive, students participate more and performance follows.
 
-The workload claim rests on surveys and district reports rather than controlled studies. Regular AI users reported saving several hours a week through lesson planning, differentiated materials and first-draft feedback on writing. Districts with structured AI support reported teachers spending more time with students and less on administration, which the authors connect to lower burnout and higher job satisfaction. They treat this as the strongest practical case for adoption.
+The workload claim rests on surveys and district reports rather than controlled studies. Regular AI users reported saving several hours a week through lesson planning, differentiated materials and first-draft feedback on writing. Districts with structured AI support reported teachers spending more time with students and less on administration, which the authors connect to lower [[burnout|burnout]] and higher job satisfaction. They treat this as the strongest practical case for adoption.
 
 ## Privacy, bias and the access gap
 Nearly every serious review in the corpus flags ethical problems, and the authors group them into three. Platforms collect learning patterns, location data and even emotional responses, while young students often cannot give meaningful consent and families rarely know what is stored. Algorithmic bias appears where training data underrepresents particular language or cultural groups, producing weaker support for those students. Access gaps compound both: well-resourced schools run advanced tutors daily while poorer and rural schools may have little, so inequalities widen unless policy intervenes.

@@ -1,7 +1,7 @@
 ---
 title: "Latent profile analysis of AI dependence and academic procrastination among Chinese medical undergraduates: associations with positive acceptance and striving"
 created: "2026-11-20T09:15:00-05:00"
-updated: "2026-12-15T17:06:00-05:00"
+updated: "2026-12-31T13:10:00-05:00"
 type: article
 pedagogy: [motivation, anxiety-and-stress, self-regulated-learning]
 technology: [generative-ai]
@@ -63,7 +63,7 @@ Three background variables distinguished the profiles; sex, residence, year, inc
 
 - Cross-sectional single survey (March to May 2026): every association is co-occurrence, with no ordering among dependence, procrastination and adaptive resources.
 - Cluster sampling of intact classes at two medical universities, with class and institution identifiers not retained, so design effects and cluster-robust standard errors could not be computed.
-- Subscale reliability was modest: α ran 0.390–0.661 for AI dependence and 0.392–0.602 for procrastination, against 0.864 and 0.817 for the full scales.
+- Subscale reliability was modest: α ran 0.390–0.661 for [[ai-dependence|AI dependence]] and 0.392–0.602 for procrastination, against 0.864 and 0.817 for the full scales.
 - All measures were [[self-report-measures|self-reported]], with no behavioral record of AI use or task delay.
 - Positive acceptance and striving were internally consistent to a degree (α = 0.959–0.981) the authors suggest reflects item redundancy, and separated Class 2 too sharply to serve as a predictor.
 

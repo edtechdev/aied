@@ -1,7 +1,7 @@
 ---
 title: "Perceived anthropomorphism of AI and belongingness need: the sequential roles of liking and perceived emotional support"
 created: "2026-12-31T10:05:00-05:00"
-updated: "2026-12-31T11:05:58-05:00"
+updated: "2026-12-31T13:10:00-05:00"
 published: "2026-07-23"
 type: article
 authors: ["Jinrui Tian", "Boxuan Li", "Ronghua Zhang", "Xiaoliang Liu"]
@@ -33,7 +33,7 @@ source_depth: full text
 verified: [citation, numbers]
 ---
 
-> **Synthesis:** Tian et al. (2026) examine how perceived anthropomorphism of AI relates to users' belongingness need through liking of AI and perceived emotional support. In a survey of 473 [[higher-ed|college students]] with prior AI or [[conversational-ai|conversational-assistant]] experience, confirmatory factor analysis supported a four-factor structure separating anthropomorphism, liking, emotional support, and [[belonging|belongingness need]]. Liking and perceived emotional support each mediated the association, and the sequential path from anthropomorphism through both mediators to belongingness need was significant. The outcome measures desire for belonging, not satisfaction of that need.
+> **Synthesis:** Tian et al. (2026) examine how [[anthropomorphism|perceived anthropomorphism]] of AI relates to users' belongingness need through liking of AI and perceived emotional support. In a survey of 473 [[higher-ed|college students]] with prior AI or [[conversational-ai|conversational-assistant]] experience, confirmatory factor analysis supported a four-factor structure separating anthropomorphism, liking, emotional support, and [[belonging|belongingness need]]. Liking and perceived emotional support each mediated the association, and the sequential path from anthropomorphism through both mediators to belongingness need was significant. The outcome measures desire for belonging, not satisfaction of that need.
 
 ## Key Findings
 
@@ -53,7 +53,7 @@ The design is cross-sectional and [[self-report-measures|self-report]]. Common-m
 
 - **Designers.** Human-like cues may promote liking and perceived emotional support, but those feelings are not the same as learning or secure belonging. Designers should be careful about encouraging emotional dependence on an AI companion.
 - **Educators.** Students may turn to AI for emotional support; programming for belonging should still involve human relationships and peer communities rather than substituting an assistant for them.
-- **Researchers.** Distinguish liking from perceived support and measure belongingness need separately from satisfaction. This study connects to [[anthropomorphism|anthropomorphism]] and [[well-being|well-being]].
+- **Researchers.** Distinguish liking from perceived support and measure belongingness need separately from satisfaction. This study connects to anthropomorphism and [[well-being|well-being]].
 
 ## Limitations
 

@@ -1,7 +1,7 @@
 ---
 title: AI Literacy
 created: "2026-05-07T10:44:35-04:00"
-updated: "2026-12-28T07:31:03-05:00"
+updated: "2026-12-31T13:15:00-05:00"
 source_updated: "2026-12-11T11:55:55-05:00"
 type: concept
 foundations: [ai-education, ai-literacy, educational-development]
@@ -312,6 +312,8 @@ Reviews of AI literacy curricula increasingly argue that knowing how models work
 A survey of Chinese students who had taken entrepreneurship courses found AI literacy associated with entrepreneurial psychological resilience, mostly through a direct path rather than the mediated one its title implies ([[chen-yang-ai-literacy-entrepreneurial-resilience-2026|Chen and Yang]]). The outcome is an occupational resilience scale rather than a learning measure, and the cross-sectional design cannot order the association.
 
 **A classroom redesign was associated with short-term literacy gains.** In an uncontrolled pre–post study of 51 third-year psychology students at a Dutch university, two assignments required source verification and comparison of GenAI text with course literature. Self-reported ChatGPT Literacy Scale scores rose from 79.88 to 93.76 and critical evaluation from 19.27 to 23.45, with lower-experience students gaining more overall ([[toffolo-critical-ai-engagement-sotl-2026|Toffolo et al. (2026)]]). The scale was adapted from ChatGPT to GenAI and there was no control group, so the gains are associations with the assignments, not evidence of durable capability.
+
+**Primary educators negotiated entry points into AI literacy.** Morales-Navarro and colleagues worked with teachers, curriculum designers, media producers and researchers to define five K–6 entry points: data is created, AI systems make predictions, [[anthropomorphism|anthropomorphism]], AI as a design material, and intentionality ([[morales-navarro-ai-literacy-entry-points-primary-2026|Morales-Navarro et al., 2026]]). The result is a design process and three vignettes, not an outcome study. It offers a way to coordinate materials across professions while keeping the socio-technical framing of AI literacy.
 
 ## Common Misconceptions
 

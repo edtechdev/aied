@@ -2,7 +2,7 @@
 title: "Analyzing Artificial Intelligence in Education Discourse on Bluesky: A Computational Social Media Analysis"
 doi: "10.21203/rs.3.rs-11013514/v1"
 created: "2026-10-16T07:00:00-04:00"
-updated: "2026-12-25T12:26:06-05:00"
+updated: "2026-12-31T13:10:00-05:00"
 type: article
 sources: ['raw/papers/bluesky-aied-discourse-social-media-analysis-2026.md']
 confidence: medium
@@ -39,7 +39,7 @@ source_depth: full text
 2. Post volume moved inversely to sentiment: daily volume grew steadily, frequently exceeding 100 posts and peaking above 700 by mid-2025, so rising engagement reflected growing attention rather than growing approval.
 3. Topic modeling retained the 30 largest clusters and grouped them into five categories: creative and entertainment uses, instructional support, academic integrity, ethical and policy concerns, and technical capabilities.
 4. Academic integrity topics produced the strongest negative sentiment in the corpus, while creative applications produced the most positive.
-5. Integrating topic, sentiment, temporal, and engagement analyses yielded seven recurring discourse patterns — two relatively positive (productive educational use and creative applications) and five critical (academic integrity, [[ethics|ethics]] and governance, effects on student learning, AI system limitations, and educator replacement or burnout).
+5. Integrating topic, sentiment, temporal, and engagement analyses yielded seven recurring discourse patterns — two relatively positive (productive educational use and creative applications) and five critical (academic integrity, [[ethics|ethics]] and governance, effects on student learning, AI system limitations, and educator replacement or [[burnout|burnout]]).
 6. Among the 200 most engaged posts — each liked and reposted hundreds of times and carrying multiple replies — the dominant tone was critical or cautionary, with calls for ethical use, clear policy, and considered integration rather than unrestricted adoption.
 7. A direct model comparison showed RoBERTa and VADER disagreeing sharply on the same post: "I'm an optimist, but AI is effectively ruining any hope I have for the future…" scored strongly positive under VADER and strongly negative under RoBERTa.
 

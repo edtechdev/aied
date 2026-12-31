@@ -1,7 +1,7 @@
 ---
 title: "Role of Ethical Principles and AI Characteristics in Shaping Generative AI Use in Higher Education and Its Impact on Academic Performance"
 created: "2026-12-21T22:45:53-05:00"
-updated: "2026-12-21T22:45:53-05:00"
+updated: "2026-12-31T13:10:00-05:00"
 published: "2026-07-02"
 type: article
 authors: ["Mostafa Al-Emran", "Mohammed A. Al-Sharafi", "Behzad Foroughi", "Noor Al-Qaysi", "Nelson K. Y. Leung", "Zaher Mundher Yaseen", "Nor’ashikin Ali"]
@@ -31,7 +31,7 @@ ai_assist:
 source_depth: full text
 verified: [citation, numbers]
 ---
-> **Synthesis:** Al-Emran et al. (2026) test whether students' [[ethics|ethical expectations]] of [[generative-ai|generative AI]] and their impressions of its human-like and cognitive qualities explain how much they use it, and whether that use relates to perceived academic achievement. The authors surveyed 318 university students in Malaysia with prior academic use and analyzed responses with [[quantitative-research|PLS-SEM]], extending adoption models familiar in the [[learning-sciences|learning sciences]] to [[higher-ed|higher education]]. The model treats five ethical principles (fairness, accountability, transparency, accuracy, autonomy) and two perceived system characteristics (anthropomorphism and intelligence) as direct predictors of [[student-ai-interaction|generative AI use]], with use as the single route to [[learning-gains|perceived academic performance]], captured through [[self-report-measures|self-report]]. All predictors except fairness were associated with use, and use accounted for about half the variance in perceived performance. The authors read the pattern as evidence that students respond to ethical cues they can observe in an interaction, and they caution that the cross-sectional design supports association rather than causation. [[trust|Trust]] and [[governance|institutional governance]] frame the implications.
+> **Synthesis:** Al-Emran et al. (2026) test whether students' [[ethics|ethical expectations]] of [[generative-ai|generative AI]] and their impressions of its human-like and cognitive qualities explain how much they use it, and whether that use relates to perceived academic achievement. The authors surveyed 318 university students in Malaysia with prior academic use and analyzed responses with [[quantitative-research|PLS-SEM]], extending adoption models familiar in the [[learning-sciences|learning sciences]] to [[higher-ed|higher education]]. The model treats five ethical principles (fairness, accountability, transparency, accuracy, autonomy) and two perceived system characteristics ([[anthropomorphism|anthropomorphism]] and intelligence) as direct predictors of [[student-ai-interaction|generative AI use]], with use as the single route to [[learning-gains|perceived academic performance]], captured through [[self-report-measures|self-report]]. All predictors except fairness were associated with use, and use accounted for about half the variance in perceived performance. The authors read the pattern as evidence that students respond to ethical cues they can observe in an interaction, and they caution that the cross-sectional design supports association rather than causation. [[trust|Trust]] and [[governance|institutional governance]] frame the implications.
 
 ## Key Findings
 1. Students' ethical perceptions of generative AI are associated with how much they use it, with one exception.

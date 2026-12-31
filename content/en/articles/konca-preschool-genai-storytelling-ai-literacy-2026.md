@@ -1,7 +1,7 @@
 ---
 title: "Generative AI as an interactive learning environment in early childhood: preschool children's emerging AI literacy as socially distributed interpretive work in collaborative storytelling"
 created: "2026-11-11T09:39:50-05:00"
-updated: "2026-11-11T09:48:00-05:00"
+updated: "2026-12-31T13:10:00-05:00"
 type: article
 evidence_context: educational
 published: "2026"
@@ -59,7 +59,7 @@ The translation step deserves separate mention. Children reasoned in Turkish abo
 
 - **Early-years teachers.** The productive move is not explaining how the model works but asking why an output came out as it did, then letting several explanations stand side by side. The butterfly episode worked because five hypotheses were aired before the teacher added hers.
 - **Designers of early AI literacy.** A shared screen and a teacher who voices the prompt make the request-output link inspectable by the whole class. Group voting on outputs turns evaluation into a decision with consequences.
-- **[[curriculum-design|Curriculum]] leads.** Expect anthropomorphism, and treat it as data rather than error. "It blinked" and "it didn't hear" are the children's working theories, and they are the material a teacher has to work with.
+- **[[curriculum-design|Curriculum]] leads.** Expect [[anthropomorphism|anthropomorphism]], and treat it as data rather than error. "It blinked" and "it didn't hear" are the children's working theories, and they are the material a teacher has to work with.
 - **Researchers.** The substitution test is a reusable way to separate AI-specific reasoning from ordinary story talk, and worth borrowing even where the rest of the design differs.
 
 ## Limitations

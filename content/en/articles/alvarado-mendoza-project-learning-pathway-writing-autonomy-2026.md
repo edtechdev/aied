@@ -1,7 +1,7 @@
 ---
 title: "Project-based learning as a pathway to writing autonomy and responsible AI use in university EFL learners"
 created: "2026-12-21T12:04:56-05:00"
-updated: "2026-12-21T12:04:56-05:00"
+updated: "2026-12-31T13:10:00-05:00"
 published: "2026-04-13"
 type: article
 authors: ["Mario Alvarado-Mendoza", "Melissa Gurrero-Jadan", "Francisco Sandoval-Ortiz", "Alexis Contreras-Falcones"]
@@ -71,7 +71,7 @@ The study adds observational data from a Latin American public university, where
 
 - The single-group design lacked a control group, so gains may reflect practice with the email genre, repeated testing, or the brevity of the unit.
 - AI was permitted in the pretest and prohibited in the post-test, confounding the intervention with a change in conditions.
-- Autonomy and AI dependence were self-reported, with no drafts, interaction logs, or behavioral tracking.
+- Autonomy and [[ai-dependence|AI dependence]] were self-reported, with no drafts, interaction logs, or behavioral tracking.
 - Inter-rater reliability was not computed because each script was scored once, though three raters calibrated together.
 - Teacher data came from two respondents, and the teacher survey alpha of .60 is weak.
 

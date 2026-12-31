@@ -2,7 +2,7 @@
 title: "Preferred scaffolding does not lead to better learning performance: Empirical evidence from AI-supported mathematical modelling"
 doi: "10.1016/j.caeai.2026.100669"
 created: "2026-08-23T08:07:04-04:00"
-updated: "2026-12-15T17:42:00-05:00"
+updated: "2026-12-31T13:10:00-05:00"
 type: article
 pedagogy: [scaffolding, student-engagement]
 technology: [generative-ai, pedagogical-agent]
@@ -31,7 +31,7 @@ The headline result is a divergence between measured performance and preference.
 1. Every comparison in the study rests on 520 rubric-rated observations from 26 university students, scored across four modeling dimensions on a four-point scale, with no missing values in the final model.
 2. The Peer role produced the highest overall competency scores and the Struggling Student the lowest. Peer averaged 7.92 on the summed rubric against 6.08 for the Struggling Student, with the Teaching Assistant, Tutor, and Excellent Student falling in between.
 3. Model Abstraction split the roles sharply. The Excellent Student, which hands over complete solutions, scored well below the Peer, Teaching Assistant, and Tutor roles, and the Struggling Student also trailed the Tutor and the Teaching Assistant.
-4. In Reflection & Iteration the ordering shifted: the Excellent Student and the Peer both outperformed the Struggling Student, while Situation Understanding and Mathematical Representation showed no reliable differences between roles — the latter, the authors suggest, a possible sign of AI dependence.
+4. In Reflection & Iteration the ordering shifted: the Excellent Student and the Peer both outperformed the Struggling Student, while Situation Understanding and Mathematical Representation showed no reliable differences between roles — the latter, the authors suggest, a possible sign of [[ai-dependence|AI dependence]].
 5. Preference ran against measured performance. Students ranked the Tutor role most favorably and the Struggling Student least, and their ratings of self-efficacy, usefulness, and ease of use split the same way, with the Struggling role lowest and the other four indistinguishable.
 
 ## Five roles as scaffolding configurations

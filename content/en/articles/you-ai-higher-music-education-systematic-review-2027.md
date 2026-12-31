@@ -1,7 +1,7 @@
 ---
 title: "Artificial Intelligence in Higher Music Education: A Systematic Review of Learning Outcomes, Engagement and Acceptance"
 created: "2026-12-03T06:15:57-05:00"
-updated: "2026-12-15T17:42:00-05:00"
+updated: "2026-12-31T13:10:00-05:00"
 type: article
 published: "2027"
 doi: "10.1111/ejed.70959"
@@ -42,7 +42,7 @@ verified: [citation, numbers]
 2. **Benefits are consistent in direction and thin in measurement.** Zhou and Kim (2024) report improved "perceived understanding" with ChatGPT-4; Lv (2023) reports higher achievement and participation in an AI-supported flipped classroom; Du and Butkaew (2025) report better learning efficiency across three universities. None of the ten measures performance on an instrument, a jury or an ensemble.
 3. **Motivation and engagement carry the strongest support.** Yuan (2024) found that DeepBach-assisted polyphonic composition increased academic motivation and creative engagement; Wang and Liu (2025) found that flow, technophilia and positive learning experience predicted learning efficiency.
 4. **Gains are uneven within the same sample.** Wei et al. (2025) describe a "dual relationship" between AI adoption and academic performance, with benefits for engaged learners and problems of over-reliance and cognitive load for others.
-5. **Acceptance is predicted by readiness and interface, not capability.** Perceived usefulness, ease of use and technological readiness predicted pre-service teachers' acceptance (He and Ren, 2025); anthropomorphic features raised trust among Chinese undergraduates (Tan et al., 2025); university teachers answered with both "resistance and resilience", their intention tied to professional relevance and institutional support (Luo and Liang, 2025).
+5. **Acceptance is predicted by readiness and interface, not capability.** Perceived usefulness, ease of use and technological readiness predicted pre-service teachers' acceptance (He and Ren, 2025); [[anthropomorphism|anthropomorphic]] features raised trust among Chinese undergraduates (Tan et al., 2025); university teachers answered with both "resistance and resilience", their intention tied to professional relevance and institutional support (Luo and Liang, 2025).
 6. **Creativity is an affordance, not an output.** The review links AI-assisted composition to exploratory learning, then declines the stronger claim that AI enhances creativity, because creative development depends on judgment, intention and the transformation of ideas rather than their generation.
 
 ## How the review was done

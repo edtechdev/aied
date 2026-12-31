@@ -1,7 +1,7 @@
 ---
 title: "Generative AI and the Community of Inquiry Framework: A Scoping Review of Teaching, Social, and Cognitive Presence"
 created: "2026-11-07T10:06:57-05:00"
-updated: "2026-12-15T17:42:00-05:00"
+updated: "2026-12-31T13:10:00-05:00"
 type: article
 published: "2026"
 sources: ['raw/papers/doo-genai-community-of-inquiry-scoping-review-2026.md']
@@ -31,7 +31,7 @@ source_depth: full text
 verified: [citation, numbers, links]
 ---
 
-> **Synthesis:** Doo and Park (2026) report a PRISMA-guided [[meta-analysis-systematic-review|scoping review]] of 21 empirical studies published since late 2022 on how [[generative-ai|generative AI]] relates to teaching, social, and cognitive presence in the [[community-of-inquiry|Community of Inquiry]] framework. The map is uneven. Social presence appears in roughly three-fifths of the studies, cognitive presence in about half, and teaching presence in only a quarter, and no study examined teaching presence on its own. Cognitive presence was most often associated with exploration and integration while resolution remained the least evident phase, social presence responded to anthropomorphic design cues, and teaching presence surfaced mainly when AI was assigned an explicit instructional role. The authors read generative AI as a design-sensitive pedagogical mediator rather than a uniform support for CoI, and they pool no effects across studies.
+> **Synthesis:** Doo and Park (2026) report a PRISMA-guided [[meta-analysis-systematic-review|scoping review]] of 21 empirical studies published since late 2022 on how [[generative-ai|generative AI]] relates to teaching, social, and cognitive presence in the [[community-of-inquiry|Community of Inquiry]] framework. The map is uneven. Social presence appears in roughly three-fifths of the studies, cognitive presence in about half, and teaching presence in only a quarter, and no study examined teaching presence on its own. Cognitive presence was most often associated with exploration and integration while resolution remained the least evident phase, social presence responded to [[anthropomorphism|anthropomorphic]] design cues, and teaching presence surfaced mainly when AI was assigned an explicit instructional role. The authors read generative AI as a design-sensitive pedagogical mediator rather than a uniform support for CoI, and they pool no effects across studies.
 
 ## Key Findings
 

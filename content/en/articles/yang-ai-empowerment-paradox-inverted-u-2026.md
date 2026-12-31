@@ -1,7 +1,7 @@
 ---
 title: "The AI empowerment paradox in higher education: a theoretical analysis of inverted-U effects on prosocial tendencies and psychological well-being"
 created: "2026-12-02T13:05:00-05:00"
-updated: "2026-12-02T13:05:00-05:00"
+updated: "2026-12-31T13:10:00-05:00"
 type: article
 published: "2026"
 doi: "10.3389/feduc.2026.2001810"
@@ -26,7 +26,7 @@ source_depth: full text
 verified: [citation, numbers]
 ---
 
-> **Synthesis:** Yang (2026) argues that AI learning empowerment in [[higher-ed|higher education]] does not scale monotonically. Past some point, the efficiency a student gains from delegating reasoning to AI is outweighed by lost autonomy and perceived competence, and prosocial tendencies and [[well-being|psychological well-being]] bend downward — an inverted U. The proposed mechanism is [[cognitive-offloading|dependency]], appraised as "competence-replacing," which produces digital burnout; [[self-efficacy|academic self-efficacy]] is the proposed boundary condition. The paper is a Hypothesis and Theory article that reworks a consumer-marketing technology paradox model for education. It presents no new data: every empirical claim is cited from other studies, and none of those studies tests this curve.
+> **Synthesis:** Yang (2026) argues that AI learning empowerment in [[higher-ed|higher education]] does not scale monotonically. Past some point, the efficiency a student gains from delegating reasoning to AI is outweighed by lost autonomy and perceived competence, and prosocial tendencies and [[well-being|psychological well-being]] bend downward — an inverted U. The proposed mechanism is [[cognitive-offloading|dependency]], appraised as "competence-replacing," which produces [[burnout|digital burnout]]; [[self-efficacy|academic self-efficacy]] is the proposed boundary condition. The paper is a Hypothesis and Theory article that reworks a consumer-marketing technology paradox model for education. It presents no new data: every empirical claim is cited from other studies, and none of those studies tests this curve.
 
 *This page reports a theoretical argument; it presents no new data.*
 
@@ -34,7 +34,7 @@ verified: [citation, numbers]
 
 1. **The paper argues for a curve, not a line.** AI empowerment is hypothesized to show an inverted-U relationship with prosocial tendencies and subjective well-being, rising while AI-assisted learning feels competence-enhancing and falling once it starts to read as competence-replacing.
 2. **It reports no data of its own.** Yang states the paper "does not report empirical data"; its contribution is critical examination of existing theory, three identified contradictions, and a framework others can test.
-3. **Dependency, not usage, is the proposed trigger.** Three constructs are separated: AI use as behavioral frequency, AI empowerment as a subjective sense of enhanced capability, and AI dependency as the progressive delegation of reasoning, evaluation and decision-making until competence feels contingent on the tool.
+3. **Dependency, not usage, is the proposed trigger.** Three constructs are separated: AI use as behavioral frequency, AI empowerment as a subjective sense of enhanced capability, and [[ai-dependence|AI dependency]] as the progressive delegation of reasoning, evaluation and decision-making until competence feels contingent on the tool.
 4. **Digital burnout is proposed as the mediator.** Cognitive appraisal is the proximal antecedent: appraising AI as competence-enhancing is theorized to keep heavy use from exhausting the student, while appraising it as autonomy loss is theorized to burn out even moderate users.
 5. **Academic self-efficacy is a boundary condition, not a uniform buffer.** Yang argues mastery-based confidence protects against dependency-driven burnout, while AI-contingent confidence may collapse when the tool is withdrawn and become part of the dependency pathway itself.
 6. **The evidence it draws on is mixed and mostly not about AI learning.** Cited studies range from 202 Spanish employees to student samples of 255, 521, 591 and 902, measuring burnout, anxiety and appraisal rather than any inverted U between empowerment and prosocial behavior.

@@ -1,7 +1,7 @@
 ---
 title: "When Generative Artificial Intelligence Becomes a Colleague: Dual Pathways of Empowerment and Depletion in University Design Teachers' Work Behaviors"
 created: "2026-11-13T07:45:00-05:00"
-updated: "2026-12-15T17:06:00-05:00"
+updated: "2026-12-31T13:10:00-05:00"
 type: article
 published: 2026-02-09
 doi: "10.3390/su18041775"
@@ -35,7 +35,7 @@ verified: [citation, numbers]
 
 ## Key Findings
 
-1. **Both paths run in the same model.** Use predicts more confidence and satisfaction and more anxiety and stress at once, so the empowerment and burnout stories describe one workforce, not two.
+1. **Both paths run in the same model.** Use predicts more confidence and satisfaction and more anxiety and stress at once, so the empowerment and [[burnout|burnout]] stories describe one workforce, not two.
 2. **The enabling path runs through capability and satisfaction.** Teachers who feel more capable and more satisfied are the ones who try new things and stay engaged.
 3. **The depleting path has its own tracks.** Anxiety and stress rise with use and lead separately to less innovation and more withdrawal, which is why confidence and worry coexist.
 4. **Support strengthens what use gives back.** Where teachers read the institution as behind them, the links from use to confidence and satisfaction are stronger, and the positive indirect effects become significant.

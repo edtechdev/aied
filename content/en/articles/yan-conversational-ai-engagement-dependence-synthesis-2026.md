@@ -2,7 +2,7 @@
 title: "A critical narrative synthesis of psychological correlates, measurement, and reported findings on conversational AI engagement and dependence-related constructs"
 doi: "10.3389/fpsyg.2026.1827795"
 created: "2026-09-06T08:20:00-04:00"
-updated: "2026-09-19T11:14:39-04:00"
+updated: "2026-12-31T13:10:00-05:00"
 type: article
 foundations: [cognitive-offloading]
 pedagogy: [metacognition, student-engagement, well-being]
@@ -16,7 +16,7 @@ level: [higher ed]
 page_kind: [synthesis, framework]
 ---
 
-> **Synthesis:** Deyu Yan (2026) presents a critical narrative synthesis of 51 peer-reviewed records (2021–2026) on the psychological correlates, measurement, and reported findings of [[conversational-ai|conversational AI]] engagement and dependence-related constructs. The review separates conceptual and measurement work from 22 first-order empirical records and argues that labels such as trust, reliance, attachment, problematic use, and dependence refer to different processes that are frequently conflated in a rapidly growing body of scales. Cross-sectional studies mainly associated stronger AI-engagement or dependence-oriented scores with loneliness, social anxiety, depressive symptoms, low self-esteem, attachment insecurity, [[anxiety-and-stress|academic stress]], escapism, anthropomorphism, fatigue, weaker [[critical-thinking|critical thinking]], procrastination, and lower [[well-being|well-being]] — associations that do not establish prediction or consequence. The synthesis develops a provisional framework separating instrumental-cognitive from relational-emotional use and treating [[regulation|regulation]] as a distinct dimension, and it calls for careful construct separation and design-matched claims.
+> **Synthesis:** Deyu Yan (2026) presents a critical narrative synthesis of 51 peer-reviewed records (2021–2026) on the psychological correlates, measurement, and reported findings of [[conversational-ai|conversational AI]] engagement and dependence-related constructs. The review separates conceptual and measurement work from 22 first-order empirical records and argues that labels such as trust, reliance, attachment, problematic use, and dependence refer to different processes that are frequently conflated in a rapidly growing body of scales. Cross-sectional studies mainly associated stronger AI-engagement or dependence-oriented scores with loneliness, social anxiety, depressive symptoms, low self-esteem, attachment insecurity, [[anxiety-and-stress|academic stress]], escapism, [[anthropomorphism|anthropomorphism]], fatigue, weaker [[critical-thinking|critical thinking]], procrastination, and lower [[well-being|well-being]] — associations that do not establish prediction or consequence. The synthesis develops a provisional framework separating instrumental-cognitive from relational-emotional use and treating [[regulation|regulation]] as a distinct dimension, and it calls for careful construct separation and design-matched claims.
 
 ## Key Findings
 

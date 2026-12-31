@@ -1,7 +1,7 @@
 ---
 title: "Extended Executive Cognition: A Learning Outcome for the AI Age"
 created: "2026-11-12T18:00:00-05:00"
-updated: "2026-11-12T18:00:00-05:00"
+updated: "2026-12-31T13:10:00-05:00"
 type: article
 sources: ['raw/papers/sidorkin-extended-executive-cognition-2025.md']
 source_url: "https://doi.org/10.1016/j.caeo.2025.100294"
@@ -46,7 +46,7 @@ Extended Executive Cognition is defined as the ability to strategically allocate
 
 Much of the argument concerns what students must understand about the model. Sidorkin describes current large language models as probabilistic predictors calculating statistical relationships between tokens without necessarily possessing human conceptual frameworks. A working mental model must therefore include that AI lacks intentionality while producing goal-directed behavior, processes patterns without understanding them, and fails in novel contexts differently from human error. The correlation-causation gap is the worked example: the model surfaces correlations, the human interprets them causally.
 
-The contrast with AI literacy is the sharpest definitional move. Literacy means understanding AI's functions and limits; Extended Executive Cognition means active cognitive management, the difference between reading comprehension and rhetorical skill. Technical education covers the first, ethics education the normative questions, and neither prepares a student to run a hybrid workflow. Accurate mental models need explicit instruction; unstructured exposure breeds naive anthropomorphic theories. The construct also has an equity dimension: access to tools confers limited advantage without a metacognitive frame, and students who develop the frame extract more from limited access — a suggestion offered without evidence.
+The contrast with AI literacy is the sharpest definitional move. Literacy means understanding AI's functions and limits; Extended Executive Cognition means active cognitive management, the difference between reading comprehension and rhetorical skill. Technical education covers the first, ethics education the normative questions, and neither prepares a student to run a hybrid workflow. Accurate mental models need explicit instruction; unstructured exposure breeds naive [[anthropomorphism|anthropomorphic]] theories. The construct also has an equity dimension: access to tools confers limited advantage without a metacognitive frame, and students who develop the frame extract more from limited access — a suggestion offered without evidence.
 
 ## Curriculum integration and assessment
 

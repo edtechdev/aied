@@ -1,7 +1,7 @@
 ---
 title: "Human Intelligence (HQ) in the Age of Generative AI: A “Human First” Psychological Framework for Agency, Development, and Cognitive Responsibility"
 created: "2026-11-30T09:15:00-05:00"
-updated: "2026-12-15T17:42:00-05:00"
+updated: "2026-12-31T13:10:00-05:00"
 type: article
 published: "2026"
 sources: ['raw/papers/appel-human-intelligence-hq-cognitive-responsibility-2026.md']
@@ -58,7 +58,7 @@ Their example is professional rather than classroom. A psychology intern may pro
 
 ## Cognitive ownership and what a product cannot show
 
-Cognitive ownership is the degree to which a person can explain and defend a judgment or piece of knowledge, with or without assistance. The authors separate it from legal ownership, originality and authorship: an idea may originate elsewhere and be well understood, or be restated in someone's own words with almost no understanding behind it. They also separate the perception of ownership from evidence of it, citing a survey of 239 pre-service teachers in which habitual AI dependence was associated with fear of losing ownership over instructional design work, a perception that says nothing about design ability.
+Cognitive ownership is the degree to which a person can explain and defend a judgment or piece of knowledge, with or without assistance. The authors separate it from legal ownership, originality and authorship: an idea may originate elsewhere and be well understood, or be restated in someone's own words with almost no understanding behind it. They also separate the perception of ownership from evidence of it, citing a survey of 239 pre-service teachers in which habitual [[ai-dependence|AI dependence]] was associated with fear of losing ownership over instructional design work, a perception that says nothing about design ability.
 
 Generated explanations can be psychologically sound in general and still inapplicable to this client, and disclosing AI use does not validate the interpretation. An empathic response produced by a model does not show that the user is emotionally intelligent, and the framework treats the capacity to respond sensitively in an actual relationship as the thing worth developing.
 

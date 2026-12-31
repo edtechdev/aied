@@ -1,7 +1,7 @@
 ---
 title: "How AI chatbot service quality drives continuance intention: an S–O–R perspective in Saudi higher education"
 created: "2026-12-20T18:31:07-05:00"
-updated: "2026-12-20T18:31:07-05:00"
+updated: "2026-12-31T13:10:00-05:00"
 published: "2026-06-18"
 type: article
 authors: ["Saeed Alzahrani", "Anish Kumar Bhunia"]
@@ -63,7 +63,7 @@ They attribute contradictory findings to context: Maheshwari (2024) found an ins
 
 - **Educational technology developers.** Service quality is gauged through accuracy, understandability, responsiveness, assurance, and interaction, and those attributes are what students convert into trust; the authors point to knowledge base updates, prompt optimization, and feedback mechanisms.
 - **Administrators.** System design should support [[self-directed-learning]]: the paper asks for intuitive interfaces, transparent data policies, and escalation to human support when a chatbot fails.
-- **Institutions.** Service recovery deserves a designed route, including error correction, escalation, and balanced anthropomorphic features, and local deployments such as Tayseer are urged to use Arabic language pipelines and culturally relevant content.
+- **Institutions.** Service recovery deserves a designed route, including error correction, escalation, and balanced [[anthropomorphism|anthropomorphic]] features, and local deployments such as Tayseer are urged to use Arabic language pipelines and culturally relevant content.
 - **Instructors.** Faculty and student training should tie chatbot tasks to course objectives and assessment, since inadequate training is said to limit effective use.
 
 ## Limitations

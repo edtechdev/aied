@@ -1,7 +1,7 @@
 ---
 title: "Thinking and Acting Rationally: Rethinking Human-Centered AI Ecosystems for Sustainability in Higher Education"
 created: "2026-12-29T08:12:58-05:00"
-updated: "2026-12-29T08:12:58-05:00"
+updated: "2026-12-31T13:10:00-05:00"
 published: "2026-12-28"
 type: article
 authors: ["Alton Dewa"]
@@ -33,7 +33,7 @@ source_depth: full text
 verified: [citation, numbers]
 ---
 
-> **Synthesis:** Dewa (2026) proposes the Human-Centered AI Ecosystem for Rational Thinking and Rational Action (HCAI-RTA), a framework linking [[ai-literacy|AI literacy]] and [[critical-thinking|critical thinking]] to responsible AI use and [[sustainability|sustainable outcomes]] in higher education. The preprint analyzes a public Kaggle dataset, `campus_ai_pulse_2026`, with K-Means clustering and describes SEM; it reports three clusters containing 795, 265, and 140 records and correlations between AI dependency, weekly use, prompt skill, academic performance, and critical thinking. The framework adds [[self-regulated-learning|self-regulated learning]] and ethical governance as conditions for keeping [[generative-ai|generative AI]] and [[learning-analytics|learning analytics]] from eroding [[academic-integrity|academic integrity]]. However, the manuscript is not peer-reviewed, its three-cluster choice conflicts with the reported silhouette maximum at two clusters, and it presents no SEM path coefficients or fit indices. It is a hypothesis-generating proposal, not validated evidence.
+> **Synthesis:** Dewa (2026) proposes the Human-Centered AI Ecosystem for Rational Thinking and Rational Action (HCAI-RTA), a framework linking [[ai-literacy|AI literacy]] and [[critical-thinking|critical thinking]] to responsible AI use and [[sustainability|sustainable outcomes]] in higher education. The preprint analyzes a public Kaggle dataset, `campus_ai_pulse_2026`, with K-Means clustering and describes SEM; it reports three clusters containing 795, 265, and 140 records and correlations between [[ai-dependence|AI dependency]], weekly use, prompt skill, academic performance, and critical thinking. The framework adds [[self-regulated-learning|self-regulated learning]] and ethical governance as conditions for keeping [[generative-ai|generative AI]] and [[learning-analytics|learning analytics]] from eroding [[academic-integrity|academic integrity]]. However, the manuscript is not peer-reviewed, its three-cluster choice conflicts with the reported silhouette maximum at two clusters, and it presents no SEM path coefficients or fit indices. It is a hypothesis-generating proposal, not validated evidence.
 
 *The manuscript is a preprint posted on 28 December 2026. It reports no peer review, and its empirical claims depend on a Kaggle dataset whose collection and measurement are not described in the text.*
 

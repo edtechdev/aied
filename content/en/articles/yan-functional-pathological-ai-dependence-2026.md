@@ -1,7 +1,7 @@
 ---
 title: "Functional and Pathological AI Dependence Among University Students: A Theoretical Framework"
 created: "2026-12-26T06:10:00-05:00"
-updated: "2026-12-26T06:10:00-05:00"
+updated: "2026-12-31T13:10:00-05:00"
 published: "2026"
 type: article
 sources: ["raw/papers/yan-functional-pathological-ai-dependence-2026.md"]
@@ -32,7 +32,7 @@ source_depth: full text
 verified: [citation, numbers]
 ---
 
-> **Synthesis:** Yan (2026) argues that contradictory findings on [[generative-ai|generative AI]] and student [[well-being|mental health]] arise because researchers treat dependence as one homogeneous variable scored by level. The paper classifies [[higher-ed|university students]]' AI dependence by the nature of the need being met rather than by frequency or duration of use. Functional dependence serves autonomy needs, is reversible, and accompanies capability growth; pathological dependence is compensatory and growth-inhibiting, and divides into [[cognitive-offloading|cognitive offloading]], emotional substitution, and withdrawal anxiety. Drawing on [[self-determination-theory|self-determination theory]], the compensatory internet use model, and 17 reviewed sources without new data, it proposes four testable propositions and a stratified intervention plan, locating the dividing mechanism in the autonomy of [[motivation|motivation]].
+> **Synthesis:** Yan (2026) argues that contradictory findings on [[generative-ai|generative AI]] and student [[well-being|mental health]] arise because researchers treat dependence as one homogeneous variable scored by level. The paper classifies [[higher-ed|university students]]' [[ai-dependence|AI dependence]] by the nature of the need being met rather than by frequency or duration of use. Functional dependence serves autonomy needs, is reversible, and accompanies capability growth; pathological dependence is compensatory and growth-inhibiting, and divides into [[cognitive-offloading|cognitive offloading]], emotional substitution, and withdrawal anxiety. Drawing on [[self-determination-theory|self-determination theory]], the compensatory internet use model, and 17 reviewed sources without new data, it proposes four testable propositions and a stratified intervention plan, locating the dividing mechanism in the autonomy of [[motivation|motivation]].
 
 *This page summarizes a conceptual paper. It reports no new data; the studies it cites are attributed to their own authors, and the framework is offered as a falsifiable proposal rather than a validated typology.*
 
@@ -54,7 +54,7 @@ The alternative criterion is the nature of need fulfillment: whether use serves 
 
 ## Three pathways, three mechanisms
 
-Cognitive offloading is systematic withdrawal of metacognitive monitoring: where answers are instantly available, learners stop evaluating, integrating, and questioning. Network analysis of five dependence dimensions found it had the highest bridge expected influence and connected positively with all three dimensions of learning burnout. Longitudinal work also linked chatbot use to procrastination, memory difficulties, and poorer academic performance. Because capability is left unused rather than removed, time limits alone have limited effect.
+Cognitive offloading is systematic withdrawal of metacognitive monitoring: where answers are instantly available, learners stop evaluating, integrating, and questioning. Network analysis of five dependence dimensions found it had the highest bridge expected influence and connected positively with all three dimensions of [[burnout|learning burnout]]. Longitudinal work also linked chatbot use to procrastination, memory difficulties, and poorer academic performance. Because capability is left unused rather than removed, time limits alone have limited effect.
 
 Emotional substitution is frictionless intimacy displacing real relationships. AI responses are immediate, unconditional, and conflict-free, so the friction cost of real relationships rises by comparison. A four-wave study of 2,149 participants found emotional isolation predicted more social chatbot use four months later, and use predicted further isolation at the next wave, a loop specific to emotional isolation rather than overall connection.
 

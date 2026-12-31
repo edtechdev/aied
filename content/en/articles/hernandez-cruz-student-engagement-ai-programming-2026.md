@@ -1,7 +1,7 @@
 ---
 title: "Reconstructing student engagement in AI-dominated programming education through human-centred action research"
 created: "2026-12-23T09:15:00-05:00"
-updated: "2026-12-23T09:15:00-05:00"
+updated: "2026-12-31T13:10:00-05:00"
 type: article
 authors: ["Hernandez-Cruz, N.", "Wang, Y.", "Wu, Y."]
 published: "2026-12-22"
@@ -33,7 +33,7 @@ ai_assist:
 > **Synthesis:** Hernandez-Cruz, Wang, and Wu (2026) report a 12-week action research cycle in a second-year C++ laboratory module, where two human-centered routines were introduced to counter passive use of [[generative-ai|generative AI]]: a paper control-sheet check-in with every student each session, and whiteboard-first live coding that required logic to be designed by hand before any code was typed. Across 98 [[undergraduate-education|undergraduates]] in a Sino-British joint-venture [[higher-ed|university]] in China, the instructor's field notes recorded that the whiteboard made [[cognitive-offloading|AI dependency]] visible — some students who said they had no questions could not write a loop by hand — and that private check-ins gave struggling students a way to ask for help without public embarrassment. In the end-of-semester survey, 44 students gave strong endorsement to both routines, and cluster analysis grouped behavioral participation with applied learning rather than with compliance. Self-reliant debugging was the exception: it formed its own cluster and was the weakest reported outcome, and the authors treat engagement gains as [[self-report-measures|self-reported]] rather than demonstrated by grades.
 
 ## Key Findings
-1. **AI dependency became visible off-screen.** Asked to reproduce whiteboard logic by hand, some students who reported having no questions could not write a loop.
+1. **[[ai-dependence|AI dependency]] became visible off-screen.** Asked to reproduce whiteboard logic by hand, some students who reported having no questions could not write a loop.
 2. **Private check-ins turned accountability into a help channel.** Students described one-to-one check-ins as care rather than monitoring, and said asking questions was easier away from the group.
 3. **Whiteboard-first live coding raised interaction.** Replacing slides with handwritten [[problem-solving|problem solving]] produced more volunteered next steps, error spotting and alternative approaches, especially later in the semester.
 4. **Engagement did not split into textbook dimensions.** Participation and applied learning clustered together in the survey, while the check-in item grouped with understanding, confidence and motivation.

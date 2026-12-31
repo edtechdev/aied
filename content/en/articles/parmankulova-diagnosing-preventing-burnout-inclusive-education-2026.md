@@ -1,7 +1,7 @@
 ---
 title: "A model for diagnosing and preventing burnout in inclusive education teachers with elements of artificial intelligence"
 created: "2026-12-20T17:39:24-05:00"
-updated: "2026-12-20T17:39:24-05:00"
+updated: "2026-12-31T13:10:00-05:00"
 published: "2026-07-14"
 type: article
 authors: ["Perizat Parmankulova"]
@@ -30,7 +30,7 @@ ai_assist:
 source_depth: full text
 verified: [citation, numbers]
 ---
-> **Synthesis:** Parmankulova (2026) develops a structural and substantive model for diagnosing and preventing professional burnout among teachers in inclusive education in Kazakhstan, pairing a cross-sectional survey of 200 teachers with a [[conversational-ai|Telegram chatbot]] architecture and a preventive training course. The survey ran in Shymkent during 2024 and 2025 as part of a grant-funded project, used a short [[self-report-measures|self-report]] burnout scale, and found that 74.0% of teachers scored in the high range, while teachers with and without inclusive classroom experience did not differ significantly. The author reads that null result as evidence that burnout arises from systemic working conditions rather than from direct work with students with disabilities, and proposes screening, [[well-being|well-being]] monitoring, training in [[self-regulated-learning|self-regulated learning]], and [[privacy]] safeguards as preventive infrastructure. The qualification is that the chatbot remains an architecture and the course evidence rests on one repeat measurement, with the survey from one region, one time point, and self-reports.
+> **Synthesis:** Parmankulova (2026) develops a structural and substantive model for diagnosing and preventing [[burnout|professional burnout]] among teachers in inclusive education in Kazakhstan, pairing a cross-sectional survey of 200 teachers with a [[conversational-ai|Telegram chatbot]] architecture and a preventive training course. The survey ran in Shymkent during 2024 and 2025 as part of a grant-funded project, used a short [[self-report-measures|self-report]] burnout scale, and found that 74.0% of teachers scored in the high range, while teachers with and without inclusive classroom experience did not differ significantly. The author reads that null result as evidence that burnout arises from systemic working conditions rather than from direct work with students with disabilities, and proposes screening, [[well-being|well-being]] monitoring, training in [[self-regulated-learning|self-regulated learning]], and [[privacy]] safeguards as preventive infrastructure. The qualification is that the chatbot remains an architecture and the course evidence rests on one repeat measurement, with the survey from one region, one time point, and self-reports.
 
 ## Key Findings
 1. Burnout clustered at the high end, with roughly three quarters of teachers above the diagnostic threshold.

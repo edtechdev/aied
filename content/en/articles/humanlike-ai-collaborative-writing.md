@@ -1,7 +1,7 @@
 ---
 title: "\"It felt a bit eerie\": Exploring humanlike interactions during collaborative writing with an artificial agent"
 created: "2026-05-26T04:33:04-04:00"
-updated: "2026-12-15T17:42:00-05:00"
+updated: "2026-12-31T13:10:00-05:00"
 type: article
 technology: [generative-ai, llm]
 research_method: [user study]
@@ -28,7 +28,7 @@ Synchronous suggestions increased efficiency but led to contextual misalignment 
 
 ## What this means for practice
 
-- **Designers.** Pair anthropomorphic features with explicit expectation management: the uncanny valley effect in AI collaboration means that without the mutual alignment natural in human-[[human-ai-collaboration|human collaboration]], humanlike design features can backfire.
+- **Designers.** Pair [[anthropomorphism|anthropomorphic]] features with explicit expectation management: the uncanny valley effect in AI collaboration means that without the mutual alignment natural in human-[[human-ai-collaboration|human collaboration]], humanlike design features can backfire.
 - **Designers.** Do not rely on learners to tell an AI collaborator from a human one, because [[socially-fluent-ai-identity-detection|users cannot detect AI teammates above chance]]; in [[mindcopilot-llm-co-writing|LLM co-writing tools]] that ambiguity amplifies both the benefits and the costs of humanlike interfaces.
 - **Learners.** Treat an agent's interface cues as design rather than understanding: the visual cursor improved perceived intent understanding but also produced feelings of being monitored, judged, and compared against, which participants described as "eerie."
 - **Learners.** Watch for contextual misalignment when suggestions arrive while you are still writing, since synchronous suggestions raised felt efficiency but produced suggestions that did not fit the writer's intent.

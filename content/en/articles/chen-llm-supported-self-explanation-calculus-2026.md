@@ -1,7 +1,7 @@
 ---
 title: "Practice Less, Explain More: LLM-Supported Self-Explanation Improves Explanation Quality on Transfer Problems in Calculus"
 created: "2026-12-31T09:30:00-05:00"
-updated: "2026-12-31T09:30:00-05:00"
+updated: "2026-12-31T13:10:00-05:00"
 published: "2026-05-30"
 type: article
 authors: ["Eason Chen", "Xinyi Tang", "Yvonne Zhao", "Meiyi Chen", "Meryam Elmir", "Elizabeth McLaughlin", "Mingyu Yuan", "Yumo Wang", "Shyam Agarwal", "Jared Cochrane", "Jionghao Lin", "Tongshuang Wu", "Ken Koedinger"]
@@ -33,7 +33,7 @@ source_depth: full text
 verified: [citation, numbers]
 ---
 
-> **Synthesis:** Chen et al. (2026) test whether LLM-supported self-explanation improves learning in a calculus practice environment. In a between-subjects experiment with 92 students, they compared no self-explanation, menu-based self-explanation, and open-ended self-explanation with LLM-generated feedback. All conditions improved from pretest to posttest, with no significant between-condition differences on the posttest. On transfer questions, open-ended self-explanation produced higher-quality explanations for "Not Enough Information" problems, though the corresponding multiple-choice advantage was not significant. The authors argue that LLM-supported explanation can improve transfer explanation quality even when students complete fewer practice problems.
+> **Synthesis:** Chen et al. (2026) test whether LLM-supported [[self-explanation|self-explanation]] improves learning in a calculus practice environment. In a between-subjects experiment with 92 students, they compared no self-explanation, menu-based self-explanation, and open-ended self-explanation with LLM-generated feedback. All conditions improved from pretest to posttest, with no significant between-condition differences on the posttest. On transfer questions, open-ended self-explanation produced higher-quality explanations for "Not Enough Information" problems, though the corresponding multiple-choice advantage was not significant. The authors argue that LLM-supported explanation can improve transfer explanation quality even when students complete fewer practice problems.
 
 ## Key Findings
 
@@ -52,7 +52,7 @@ The paper reports one experiment with university students. It tests immediate po
 ## What this means for practice
 
 - **Instructors.** Use open-ended explanation prompts on [[transfer-of-learning|transfer]] problems rather than only more practice problems; the benefit may appear in explanation quality before it appears in selected-response accuracy.
-- **Instructional designers.** Build [[self-explanation|self-explanation]] into AI-supported practice with clear rubrics and feedback, and measure explanation quality separately from answer accuracy.
+- **Instructional designers.** Build self-explanation into AI-supported practice with clear rubrics and feedback, and measure explanation quality separately from answer accuracy.
 - **Researchers.** Test delayed outcomes and isolate the contribution of LLM feedback from the explanation prompt itself.
 
 ## Limitations

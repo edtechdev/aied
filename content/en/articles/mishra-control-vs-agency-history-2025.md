@@ -2,7 +2,7 @@
 title: "Control vs. Agency: Exploring the History of AI in Education"
 doi: "10.1007/s11528-025-01064-2"
 created: "2026-08-23T13:00:00-04:00"
-updated: "2026-12-15T17:06:00-05:00"
+updated: "2026-12-31T13:10:00-05:00"
 type: article
 foundations: [agency, ai-education, history-of-aied]
 pedagogy: [constructivist]
@@ -22,7 +22,7 @@ The [[history-of-aied|history of AI in education]] is not a story of technical i
 
 ## The 1955 naming decision: cybernetics vs. artificial intelligence
 
-In the summer of 1955, as John McCarthy planned the Dartmouth Summer Research Project that would formally launch AI, he faced what seemed like a simple administrative choice: what to call the nascent field. The natural option was **cybernetics**, Norbert Wiener's term for the study of control and communication in machines and living things. But McCarthy rejected it for practical, not [[philosophy-of-ai-in-education|philosophical]], reasons: *"One of the reasons for inventing the term 'artificial intelligence' was to escape association with 'cybernetics.' Its concentration on analog feedback seemed misguided, and I wished to avoid having to accept Norbert Wiener as a guru or having to argue with him"* (Nilsson, 2010, p. 78). While cybernetics emphasized systems, [[feedback|feedback loops]], and interconnections, "artificial intelligence" framed machine capabilities in direct comparison to human cognition—an anthropomorphic framing that shaped research priorities, public perceptions, [[ethics|ethical]] debates, policy, and development priorities. The paper argues this choice, driven by institutional politics rather than philosophy, is now widely treated as natural and inevitable rather than a contingent historical decision.
+In the summer of 1955, as John McCarthy planned the Dartmouth Summer Research Project that would formally launch AI, he faced what seemed like a simple administrative choice: what to call the nascent field. The natural option was **cybernetics**, Norbert Wiener's term for the study of control and communication in machines and living things. But McCarthy rejected it for practical, not [[philosophy-of-ai-in-education|philosophical]], reasons: *"One of the reasons for inventing the term 'artificial intelligence' was to escape association with 'cybernetics.' Its concentration on analog feedback seemed misguided, and I wished to avoid having to accept Norbert Wiener as a guru or having to argue with him"* (Nilsson, 2010, p. 78). While cybernetics emphasized systems, [[feedback|feedback loops]], and interconnections, "artificial intelligence" framed machine capabilities in direct comparison to human cognition—an [[anthropomorphism|anthropomorphic]] framing that shaped research priorities, public perceptions, [[ethics|ethical]] debates, policy, and development priorities. The paper argues this choice, driven by institutional politics rather than philosophy, is now widely treated as natural and inevitable rather than a contingent historical decision.
 
 ## The long, intertwined history of AI and education
 

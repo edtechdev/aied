@@ -2,7 +2,7 @@
 title: "Epistemic dependence in AI-mediated learning"
 doi: "10.1007/s00146-026-03294-1"
 created: "2026-09-03T09:10:00-04:00"
-updated: "2026-09-19T11:14:39-04:00"
+updated: "2026-12-31T13:10:00-05:00"
 type: article
 foundations: [agency, ai-literacy, cognitive-offloading, theory-development-aied]
 pedagogy: [metacognition, self-regulated-learning]
@@ -41,7 +41,7 @@ The review operationalizes the productive/harmful boundary through **six diagnos
 
 A pathway is not a deterministic causal chain but a plausible relation to investigate: an affordance or [[governance|institutional]] condition changes how epistemic work is distributed, and the resulting relation is assessed through the six criteria. The four pathways are:
 
-- **Fluent authority and personalized [[community-of-inquiry|social presence]].** Polished, confident output is epistemically persuasive — users mistake ease of processing for reliability. Anthropomorphism, social presence, and [[personalized-learning|personalization]] can transfer interpersonal trust to a system lacking human understanding, responsibility, and commitment. The risk is misplaced epistemic authority and normative displacement: learners may ask AI not only what is true but what counts as a strong argument or an [[ethics|ethical]] response. Productive reliance requires dialogue designed for contestation.
+- **Fluent authority and personalized [[community-of-inquiry|social presence]].** Polished, confident output is epistemically persuasive — users mistake ease of processing for reliability. [[anthropomorphism|Anthropomorphism]], social presence, and [[personalized-learning|personalization]] can transfer interpersonal trust to a system lacking human understanding, responsibility, and commitment. The risk is misplaced epistemic authority and normative displacement: learners may ask AI not only what is true but what counts as a strong argument or an [[ethics|ethical]] response. Productive reliance requires dialogue designed for contestation.
 - **Frictionless delegation and reduced epistemic work.** Compressing search, reading, comparison, and drafting into a single request–response cycle can remove the intermediate epistemic actions a task was intended to develop. Assessment incentives intensify the pathway: if institutions reward polished products while leaving process invisible, delegating epistemic work is rational. [[ai-feedback-quality|Automated feedback]] supports learning when it becomes material for judgment; it displaces learning when its verdict replaces that judgment.
 - **Opaque synthesis and hidden evidential structure.** Opacity is not only a property of model internals but an educational condition in which the learner cannot see how an answer relates to evidence. Opaque synthesis can weaken verification while improving surface quality, and a generic synthesis can flatten disciplinary standards for what counts as evidence and warranted inference.
 - **Institutionalized dependence and distributed authority.** Universities shape dependence through procurement, platform integration, and [[assessment|assessment design]]. Once AI is built into learning management systems and feedback workflows, it becomes the default route into academic work rather than a discrete tool. This pathway makes [[equity-in-ai-education|epistemic justice]] central: generative systems can reproduce dominant languages and classifications while marginalizing local, minoritised, or experiential knowledge.

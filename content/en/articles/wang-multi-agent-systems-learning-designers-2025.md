@@ -2,7 +2,7 @@
 title: "Enabling multi-agent systems as learning designers: applying learning sciences to AI instructional design"
 doi: "10.48550/arXiv.2508.16659"
 created: "2026-09-24T02:23:32-04:00"
-updated: "2026-09-24T05:17:09-04:00"
+updated: "2026-12-31T13:10:00-05:00"
 type: article
 sources: ['raw/papers/wang-multi-agent-systems-learning-designers-2025.md']
 confidence: medium
@@ -38,7 +38,7 @@ page_kind: [evaluation]
 
 Three generators were built for the same task. The baseline appends subject domain, grade level, standard alignment, and learning objective to the phrase "Generate learning activity". The role-based system turns KLI into a five-stage pipeline: a knowledge component agent identifies the facts, concepts, principles, or procedures to be learned, a learning process agent selects the relevant process, an instructional principle agent chooses a method such as spacing or worked examples, a design agent drafts the activity, and a feedback agent checks coherence. The collaborative system gives three agents the curriculum-design personas Behaviorist, [[constructivist|constructivism]], and Aesthetic, drawn from a set of teacher personas; each drafts independently, then a conquer and merge discussion has them critique and revise before a decision agent picks the final activity.
 
-The KLI framework (Koedinger, Corbett, and Perfetti 2012) aligns knowledge components, learning processes such as fluency building and sense-making, and instructional principles such as spacing, worked examples, and prompted self-explanation.
+The KLI framework (Koedinger, Corbett, and Perfetti 2012) aligns knowledge components, learning processes such as fluency building and sense-making, and instructional principles such as spacing, worked examples, and prompted [[self-explanation|self-explanation]].
 
 ## What the rubric missed and the teachers saw
 

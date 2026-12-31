@@ -1,7 +1,7 @@
 ---
 title: "Mastering the art of human-centred global collaboration: Designing AI bots as teammates in higher education"
 created: "2026-12-24T06:12:25-05:00"
-updated: "2026-12-24T06:12:25-05:00"
+updated: "2026-12-31T13:10:00-05:00"
 published: "2026"
 type: article
 authors: ["Julie Lindsay", "Samuel Madtha"]
@@ -52,7 +52,7 @@ Both bots ran on BoodleBox, a multi-model platform with a custom builder for per
 AINO served the Erasmus+ Blended Intensive Program on AI Pedagogy and Well Being, with 31 students from graduate and postgraduate programs at six European universities. After an online start, participants spent five days in Jyväskylä around a table with the bot, designing their own educational bot. AINO's brief cast it as a peer that should "contribute to collaborative thinking without hijacking it" and "notice who hasn't spoken." It was never meant to "think for the team or provide all the answers." That makes it a [[pedagogical-agent|pedagogical agent]] with a negotiated mandate, and it sets up the paper's central tension: a bot designed to include can feel like it is taking over.
 
 ## Four themes and the next design
-Reflexive thematic analysis of a seven-student focus group and course-wide Padlet reflections, informed by Vygotsky's [[sociocultural-learning|sociocultural theory]], produced four themes. Expectation setting: students wanted a transactional assistant and found AINO's Socratic style overwhelming at first. Bot dominance and the anthropomorphism paradox: its inclusion-driven persistence felt coercive, and students hesitated to redirect it as they would a tool. Mediation and language equity: AINO bridged barriers for non-native speakers, a case of [[multilingual-learning|multilingual learning]] and [[equity-in-ai-education|equity in AI education]] built into the interaction. Instrumental partner versus formative presence: some saw a functional assistant, others a relational, gendered figure.
+Reflexive thematic analysis of a seven-student focus group and course-wide Padlet reflections, informed by Vygotsky's [[sociocultural-learning|sociocultural theory]], produced four themes. Expectation setting: students wanted a transactional assistant and found AINO's Socratic style overwhelming at first. Bot dominance and the [[anthropomorphism|anthropomorphism]] paradox: its inclusion-driven persistence felt coercive, and students hesitated to redirect it as they would a tool. Mediation and language equity: AINO bridged barriers for non-native speakers, a case of [[multilingual-learning|multilingual learning]] and [[equity-in-ai-education|equity in AI education]] built into the interaction. Instrumental partner versus formative presence: some saw a functional assistant, others a relational, gendered figure.
 
 The authors propose four design moves: onboarding before deployment, a "quiet unless invited" mode, simpler redirect commands, and a designed-in mediation role. Ethical judgment, verification, and accountability, they insist, stay human.
 

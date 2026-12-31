@@ -1,7 +1,7 @@
 ---
 title: "Four- and five-year-old children’s use of Doubao conversational artificial intelligence in kindergarten classrooms"
 created: "2026-12-21T13:33:52-05:00"
-updated: "2026-12-21T13:33:52-05:00"
+updated: "2026-12-31T13:10:00-05:00"
 published: "2026-04-01"
 type: article
 authors: ["Jie Gao", "Caroline Cohrssen"]
@@ -52,7 +52,7 @@ Children often could not reach Doubao alone. The adult found the icon, turned on
 Support reached into the app itself: one child sought approval, took a second contingent turn and turned a stalled query into an exchange. A K3 girl who asked whether dumplings came from Shanghai received paragraphs on regional cuisine, and the adult's question about the long answer led her to rephrase. Children then spoke confidently as the adult receded to observer. The reverse appeared: a neutral "mm" could sound like endorsement of a claim that Doubao can solve all the problems, and the teacher-researcher found herself in the virtual microsystem when a scientific question outran her knowledge.
 
 ## A companion that is also a machine
-Doubao's icon is a little sister and the app is built to feel like a companion, so children responded in kind, insisting on politeness and describing a pretend person you can chat with. The seams still showed. A question about how blood circulates drew pulmonary and systemic circulation; a question about why it was raining today drew conditions for Santa Clara County, California, with replies running long against the child's few words. Children asked why it had not replied and why it spoke so much, which the authors read as evidence that anthropomorphism is not guaranteed.
+Doubao's icon is a little sister and the app is built to feel like a companion, so children responded in kind, insisting on politeness and describing a pretend person you can chat with. The seams still showed. A question about how blood circulates drew pulmonary and systemic circulation; a question about why it was raining today drew conditions for Santa Clara County, California, with replies running long against the child's few words. Children asked why it had not replied and why it spoke so much, which the authors read as evidence that [[anthropomorphism|anthropomorphism]] is not guaranteed.
 
 Children moved between microsystems mid-turn. One girl asked about anthocyanins, turned to the teacher, then back; another whispered a guessed riddle answer to the adult before saying it aloud. When children relayed the app's answers to the teacher, the exchange became asynchronous. The authors judge little of this met the bar for a proximal process, since reciprocity was brief and content stayed at the level of public web material.
 

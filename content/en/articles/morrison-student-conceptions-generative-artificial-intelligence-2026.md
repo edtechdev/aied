@@ -1,7 +1,7 @@
 ---
 title: "Student conceptions of generative artificial intelligence in early adolescence"
 created: "2026-12-21T05:50:38-05:00"
-updated: "2026-12-25T14:05:30-05:00"
+updated: "2026-12-31T13:10:00-05:00"
 published: "2026-07-03"
 type: article
 authors: ["Renee Morrison", "Kathy A. Mills"]
@@ -53,7 +53,7 @@ The second theme concerned what machines and humans know. Students described Gen
 
 ## Reality, agency and responsibility
 
-The ontological theme captured students' distinction between the real and the generated. The adverb "actually" marked the boundary, and 64% of its uses were followed by an action verb such as "actually teach" or "actually harm", which led the authors to suggest students defined reality through doing rather than being. They insisted a chatbot is not a person and generated images are not real work, even as they applied human terms to it. Anthropomorphic blurring appeared alongside firm denials that GenAI is a sentient being. "If" was the 20th most common term, and 76% of its uses referred to humans while only 4.5% referred to GenAI, evidence that students assigned causal and moral responsibility to people. They wanted rules, checks before release and [[human-in-the-loop-ai|human oversight]], and opposed GenAI replacing teachers. They named human misuse and dependence, not runaway machines, as the principal danger, and valued [[human-ai-collaboration|collaboration with machines]] that augments human effort.
+The ontological theme captured students' distinction between the real and the generated. The adverb "actually" marked the boundary, and 64% of its uses were followed by an action verb such as "actually teach" or "actually harm", which led the authors to suggest students defined reality through doing rather than being. They insisted a chatbot is not a person and generated images are not real work, even as they applied human terms to it. [[anthropomorphism|Anthropomorphic]] blurring appeared alongside firm denials that GenAI is a sentient being. "If" was the 20th most common term, and 76% of its uses referred to humans while only 4.5% referred to GenAI, evidence that students assigned causal and moral responsibility to people. They wanted rules, checks before release and [[human-in-the-loop-ai|human oversight]], and opposed GenAI replacing teachers. They named human misuse and dependence, not runaway machines, as the principal danger, and valued [[human-ai-collaboration|collaboration with machines]] that augments human effort.
 
 ## What this means for practice
 

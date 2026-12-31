@@ -1,7 +1,7 @@
 ---
 title: "Can't stop, won't stop: continuance ChatGPT usage—enhancing performance or creating dependency?"
 created: "2026-12-31T09:30:00-05:00"
-updated: "2026-12-31T09:30:00-05:00"
+updated: "2026-12-31T13:10:00-05:00"
 published: "2026-01-15"
 type: article
 authors: ["Bigraf Triangga", "Noermijati Noermijati", "Fatchur Rohman", "Sumiati Sumiati"]
@@ -33,7 +33,7 @@ source_depth: full text
 verified: [citation, numbers]
 ---
 
-> **Synthesis:** Triangga et al. (2026) examine whether continued ChatGPT use produces both improved academic performance and AI dependence. In a survey of 714 university students in Indonesia, they use an extended UTAUT–expectation-confirmation model and PLS-SEM to show that continuance intention simultaneously raises academic performance and AI dependence, with the dependency association stronger. The study also finds that effort expectancy relates positively to satisfaction but negatively to continuance intention, and that social influence is not significant. The authors frame this as a productive-dependency paradox: the same continued use that supports performance can also entrench reliance.
+> **Synthesis:** Triangga et al. (2026) examine whether continued ChatGPT use produces both improved academic performance and [[ai-dependence|AI dependence]]. In a survey of 714 university students in Indonesia, they use an extended UTAUT–expectation-confirmation model and PLS-SEM to show that continuance intention simultaneously raises academic performance and AI dependence, with the dependency association stronger. The study also finds that effort expectancy relates positively to satisfaction but negatively to continuance intention, and that social influence is not significant. The authors frame this as a productive-dependency paradox: the same continued use that supports performance can also entrench reliance.
 
 ## Key Findings
 
@@ -53,7 +53,7 @@ The study is cross-sectional and based on self-report. It tests associations amo
 
 - **Administrators.** Pair AI access with explicit guidance about sustained use, not only tool availability; students in this sample adopted without strong institutional direction.
 - **Instructors.** Design tasks that require unaided performance and [[reflection|reflection]] so that continued ChatGPT use does not become the default route to completion.
-- **Researchers.** Measure both performance and [[ai-dependence|AI dependence]] in the same model; a benefit on one outcome does not rule out a cost on the other.
+- **Researchers.** Measure both performance and AI dependence in the same model; a benefit on one outcome does not rule out a cost on the other.
 
 ## Limitations
 

@@ -2,7 +2,7 @@
 title: "The partnership model of learner-GenAI collaboration: Mapping competencies and interaction dynamics in higher education"
 source_url: "https://doi.org/10.1016/j.iheduc.2026.101120"
 created: "2026-12-11T16:20:00-05:00"
-updated: "2026-12-15T05:55:00-05:00"
+updated: "2026-12-31T13:10:00-05:00"
 type: article
 published: "2027"
 sources: ['raw/papers/porat-learner-genai-partnership-2027.md']
@@ -50,7 +50,7 @@ Between September 2023 and May 2024 each sat an interview of 40 to 60 minutes, i
 
 The paper reports 602 statements about interaction. Almost two thirds described learner-led partnerships, where the student set the task and used the model to consult, refine, or modify. About a quarter described AI-led work, where the student handed over summarization, drafting, or editing and kept oversight. [[collaborative-learning|Collaborative work]], where the output evolved through exchange, was the smallest share. Students described moving among the modes as tasks demanded, which undercuts a reading in which one mode is a trait of the student. The reported percentage for AI-led statements does not match its count, so the shares are approximate.
 
-A separate pool of 135 statements covered skills. [[prompt-engineering|Prompting]] drew the most, split between visual and textual tools; technical familiarity came next, then contextual thinking, mental verbalization, and decomposition. [[critical-thinking|Critical thinking]] drew as many statements as contextual thinking but was mostly asserted as a principle—never accept the first output blindly—rather than described as a check. [[creativity|Creative]] and reproduction skills drew few. Anthropomorphism drew 54 statements: courtesy and companionship accounted for nearly all of them, with role-play rare. Those sub-counts also exceed the reported total.
+A separate pool of 135 statements covered skills. [[prompt-engineering|Prompting]] drew the most, split between visual and textual tools; technical familiarity came next, then contextual thinking, mental verbalization, and decomposition. [[critical-thinking|Critical thinking]] drew as many statements as contextual thinking but was mostly asserted as a principle—never accept the first output blindly—rather than described as a check. [[creativity|Creative]] and reproduction skills drew few. [[anthropomorphism|Anthropomorphism]] drew 54 statements: courtesy and companionship accounted for nearly all of them, with role-play rare. Those sub-counts also exceed the reported total.
 
 ## What the study can and cannot tell a course team
 

@@ -2,7 +2,7 @@
 title: "Are Students Dependent on AI in Writing Courses? Analyzing Factors Influencing Dependence on Generative AI Through the I-PACE Model"
 doi: "10.3389/fpsyg.2026.1905037"
 created: "2026-09-16T11:00:00-04:00"
-updated: "2026-09-19T07:16:01-04:00"
+updated: "2026-12-31T13:10:00-05:00"
 type: article
 foundations: [ai-education, ai-literacy, cognitive-offloading]
 methods: [mixed-methods-research]
@@ -33,7 +33,7 @@ The [[qualitative-research|qualitative]] phase drew on open-ended survey respons
 
 ## What this means for practice
 
-- **Instructors.** Break long writing assignments into staged checkpoints with feedback, because academic stress was the strongest predictor of AI dependence and students under the heaviest workload pressure leaned most on AI to produce text.
+- **Instructors.** Break long writing assignments into staged checkpoints with feedback, because academic stress was the strongest predictor of [[ai-dependence|AI dependence]] and students under the heaviest workload pressure leaned most on AI to produce text.
 - **Instructors.** Teach [[ai-literacy|AI literacy]] as critical distance rather than tool operation: students who understood AI's limits and social consequences were less dependent, whereas students who could name the tool's failures still trusted its output.
 - **Administrators.** Publish an explicit, example-based definition of compliant AI use and make responsible use the easier path than concealment in [[assessment|assessment design]]; the eight interviewees mixed tools and rewrote output to evade [[ai-detection|detection]] while framing it as responsible, citing the absence of any clear institutional rule.
 - **Instructors.** Address peer norms and [[trust-calibration|trust calibration]] together, because social influence reached dependence only through perceived trust — conformity made AI feel credible rather than simply modeling use.

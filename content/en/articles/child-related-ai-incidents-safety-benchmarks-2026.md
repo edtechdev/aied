@@ -1,7 +1,7 @@
 ---
 title: "Safe by Benchmark, Unsafe in Practice: Lessons from 1331 Child-Related AI Incidents"
 created: "2026-10-27T09:35:41-04:00"
-updated: "2026-12-15T17:42:00-05:00"
+updated: "2026-12-31T13:10:00-05:00"
 type: article
 authors: ["Jiao, J.", "Chen, K.", "Mishra, S.", "Murali, A.", "Atkinson, D.", "Raj, S.", "Afroogh, S."]
 published: "2026"
@@ -46,7 +46,7 @@ ai_assist:
 
 The dataset is curated from OECD.AI, AIAAIC and AIID and coded so that each incident receives one primary failure mode, one internal harm type and, where applicable, one external harm type. Categories were seeded from adult-general taxonomies and refined at the sub-type level, where pilot coding surfaced child-specific harms that adult schemas could not hold: sexualization, sexual exploitation, addiction or compulsive use, and over-reliance or dependency. Coding used conservative worst-case labeling under uncertainty, with uncertainty flags where reporting was thin; 112 of 1,331 incidents (8.4%) lacked enough detail to support the full annotation.
 
-Three worked cases anchor the schema. In Almendralejo, Spain, students used a commercial nudification application on photographs of classmates and circulated the results through peer messaging, a malicious-use failure whose control point is what a generative system will produce. A 2024 [[conversational-ai|companion-chatbot case]] was coded as over-reliance or misleading anthropomorphic design, with session-level evaluation, guardian visibility and mandatory escalation implicated. A 2025 school weapons-detection deployment in the Baltimore area flagged a bag of chips and ended with armed police handcuffing a student, coded as a general robustness failure whose severity came from the escalation procedure around it.
+Three worked cases anchor the schema. In Almendralejo, Spain, students used a commercial nudification application on photographs of classmates and circulated the results through peer messaging, a malicious-use failure whose control point is what a generative system will produce. A 2024 [[conversational-ai|companion-chatbot case]] was coded as over-reliance or misleading [[anthropomorphism|anthropomorphic]] design, with session-level evaluation, guardian visibility and mandatory escalation implicated. A 2025 school weapons-detection deployment in the Baltimore area flagged a bag of chips and ended with armed police handcuffing a student, coded as a general robustness failure whose severity came from the escalation procedure around it.
 
 ## Why model benchmarks miss these pathways
 

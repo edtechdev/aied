@@ -1,7 +1,7 @@
 ---
 title: "How AI and Human Behaviors Shape Psychosocial Effects of Extended Chatbot Use: A Longitudinal Randomized Controlled Study"
 created: "2026-11-11T15:45:00-05:00"
-updated: "2026-12-15T17:42:00-05:00"
+updated: "2026-12-31T13:10:00-05:00"
 type: article
 published: "2025"
 evidence_context: non_educational
@@ -52,7 +52,7 @@ Four validated instruments were collected weekly: the 8-item UCLA Loneliness Sca
 
 ## The manipulations did not move the outcomes
 
-The headline result is a set of nulls. Neither modality nor task significantly changed loneliness or socialization, and the voice conditions did not produce the anthropomorphic harm the literature predicted; if effects exist, the authors say they are smaller than the study was powered to detect. Personal conversations were associated with slightly lower emotional dependence and lower problematic use than open-ended conversations, but those differences did not survive correction for multiple comparisons, and the authors read the direction as a hypothesis rather than a finding: structured emotional processing may be safer than open-ended practical reliance.
+The headline result is a set of nulls. Neither modality nor task significantly changed loneliness or socialization, and the voice conditions did not produce the [[anthropomorphism|anthropomorphic]] harm the literature predicted; if effects exist, the authors say they are smaller than the study was powered to detect. Personal conversations were associated with slightly lower emotional dependence and lower problematic use than open-ended conversations, but those differences did not survive correction for multiple comparisons, and the authors read the direction as a hypothesis rather than a finding: structured emotional processing may be safer than open-ended practical reliance.
 
 The behavioral analysis explains how the conditions could differ in process without differing in outcome. Text produced the richest emotional content and the most self-disclosure, in both directions, which the authors suggest is partly privacy — typing discloses more than speaking aloud — and that reciprocity is the plausible route to dependence. The engaging voice was rated most anthropomorphic yet produced more loneliness and less dependence, which the authors connect to an uncanny-valley account rather than to warmth. Personal-topic conversations also drew more socially improper bot responses, including ignored boundaries and failures to escalate distress, and the authors propose that worse social behavior can reduce attachment while constant validation increases it.
 

@@ -1,7 +1,7 @@
 ---
 title: "University Teachers’ Self-Efficacy in Using Generative AI: A Scoping Review of Constructs and Measures"
 created: "2026-12-23T09:15:00-05:00"
-updated: "2026-12-23T09:15:00-05:00"
+updated: "2026-12-31T13:10:00-05:00"
 type: article
 authors: ["Cantoia, M.", "Rinaldi, T.", "Della Zoppa, L.", "Pasca, P."]
 published: "2026-12-22"
@@ -47,7 +47,7 @@ Following PRISMA-ScR, the authors searched Scopus, Web of Science and four EBSCO
 
 ## Why the measures cannot be compared
 
-The heart of the paper is a measurement critique. Under Bandura's account, self-efficacy is a judgment about capability to perform specified tasks, so instruments must be read against the tasks they name. The reviewed measures do not name the same tasks: the GAICS-TR maps capabilities across teaching, research and data analysis, while another scale asks five general items and another measures general AI self-efficacy with dimensions for anthropomorphic interaction and comfort with AI. Several instruments also include items about professional participation, such as attending GenAI workshops, which overlap with the training variables they are used to compare. Dimension separation is similarly fragile. In the GAICS-TR development sample, learning design and data analysis correlated at 0.977 with square-root AVE values of 0.978, leaving little margin under the Fornell-Larcker test, and an adapted version reported two domains correlated at 0.959. None of the group comparisons reported invariance, so differences by sex or training participation could reflect how the measure functions rather than the underlying belief. The authors' reading is careful: high internal consistency is not evidence of distinct dimensions, and a single alpha neither validates nor invalidates a [[self-report-measures|self-report scale]].
+The heart of the paper is a measurement critique. Under Bandura's account, self-efficacy is a judgment about capability to perform specified tasks, so instruments must be read against the tasks they name. The reviewed measures do not name the same tasks: the GAICS-TR maps capabilities across teaching, research and data analysis, while another scale asks five general items and another measures general AI self-efficacy with dimensions for [[anthropomorphism|anthropomorphic]] interaction and comfort with AI. Several instruments also include items about professional participation, such as attending GenAI workshops, which overlap with the training variables they are used to compare. Dimension separation is similarly fragile. In the GAICS-TR development sample, learning design and data analysis correlated at 0.977 with square-root AVE values of 0.978, leaving little margin under the Fornell-Larcker test, and an adapted version reported two domains correlated at 0.959. None of the group comparisons reported invariance, so differences by sex or training participation could reflect how the measure functions rather than the underlying belief. The authors' reading is careful: high internal consistency is not evidence of distinct dimensions, and a single alpha neither validates nor invalidates a [[self-report-measures|self-report scale]].
 
 ## What the associations support
 

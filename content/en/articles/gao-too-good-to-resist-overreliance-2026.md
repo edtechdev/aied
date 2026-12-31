@@ -1,7 +1,7 @@
 ---
 title: "Too good to resist? Affective engagement and a competence–regulation gap predict self-reported over-reliance on generative AI among vocational foreign-language learners"
 created: "2026-11-22T08:20:00-05:00"
-updated: "2026-11-22T08:20:00-05:00"
+updated: "2026-12-31T13:10:00-05:00"
 published: "2026-11-20"
 type: article
 authors: ["Huimei Gao", "Feng Yang", "Qiang Liu", "Zhuo Wang", "Zishu Meng"]
@@ -30,7 +30,7 @@ source_depth: full text
 verified: [citation, numbers, quotes, links]
 ---
 
-> **Synthesis:** Gao and colleagues (2026) ask who becomes over-reliant on [[generative-ai|generative AI]] and why, studying 249 foreign-language majors at a Chinese higher vocational college with a sequential explanatory [[mixed-methods-research|mixed-methods]] design. The answer upends the competence account: fear of missing out and anthropomorphic attachment were the strongest predictors, while perceived [[ai-literacy|AI literacy]] and [[self-regulated-learning|self-regulated learning]] showed no zero-order relation to over-reliance. What did predict it was the gap between feeling capable and reporting that one regulates one's own learning, and the [[latent-profile-analysis|person-centered analysis]] agreed: the profile low in affective engagement reported the least over-reliance and the uniformly high profile the most. Interviews with five learners suggest that humanlike warmth, peer-normalized standard-lowering, and a competence that does not restrain behavior turn an affective pull into habitual delegation. The study is a direct challenge to the [[educational-policy-ai|policy]] intuition that [[ai-literacy|AI literacy]] alone will make students use these tools more sparingly.
+> **Synthesis:** Gao and colleagues (2026) ask who becomes over-reliant on [[generative-ai|generative AI]] and why, studying 249 foreign-language majors at a Chinese higher vocational college with a sequential explanatory [[mixed-methods-research|mixed-methods]] design. The answer upends the competence account: fear of missing out and [[anthropomorphism|anthropomorphic]] attachment were the strongest predictors, while perceived [[ai-literacy|AI literacy]] and [[self-regulated-learning|self-regulated learning]] showed no zero-order relation to over-reliance. What did predict it was the gap between feeling capable and reporting that one regulates one's own learning, and the [[latent-profile-analysis|person-centered analysis]] agreed: the profile low in affective engagement reported the least over-reliance and the uniformly high profile the most. Interviews with five learners suggest that humanlike warmth, peer-normalized standard-lowering, and a competence that does not restrain behavior turn an affective pull into habitual delegation. The study is a direct challenge to the [[educational-policy-ai|policy]] intuition that [[ai-literacy|AI literacy]] alone will make students use these tools more sparingly.
 
 *Sequential explanatory mixed-methods study; every construct is [[self-report-measures|self-reported]] and the [[quantitative-research|quantitative]] strand is cross-sectional, so the authors describe associations and learner accounts rather than demonstrated causation.*
 

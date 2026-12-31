@@ -2,7 +2,7 @@
 title: "Robotics and Artificial Intelligence in Education: Transformations, Challenges, and Future Directions"
 doi: "10.35542/osf.io/ebyhj_v1"
 created: "2026-08-09T08:44:33-04:00"
-updated: "2026-09-19T10:56:42-04:00"
+updated: "2026-12-31T13:10:00-05:00"
 type: article
 foundations: [ai-education, ai-literacy, teacher-role]
 ethics: [equity-in-ai-education, ethics]
@@ -28,7 +28,7 @@ page_kind: [synthesis]
 
 ## Research Landscape and Trends
 
-The review synthesizes a rapidly expanding but unevenly developed body of work on AI and robotics in education. Chu et al. (2022) analyzed SSCI journal articles from the Web of Science and found that Canada, Chile, and South Korea were early investors, with most studies targeting learners under 13, running four weeks or fewer, in physical [[k-12|school]] environments. Language and science dominated the application domains, with AI robots most often assuming the roles of tutor or tutee and [[learning-gains|learning performance]] serving as the most widely studied outcome. Later syntheses — Fombona et al. (2025, 132 articles) and Chen et al. (2023, structural topic modeling) — extend this picture, documenting the spread of AI robots and [[conversational-ai|chatbots]] across early education, STEM, [[medical-education|medical education]], and [[language-learning|language learning]]. Chen et al. (2023) nonetheless note the limited development of genuinely human-centered AI in [[educational-robotics|educational robotics]] and call for greater learner involvement in robot design and testing. A bibliometric analysis by Lampropoulos (2025) of 361 documents characterizes [[intelligent-tutoring|social robots]] by their physical presence, anthropomorphic qualities, and [[affective-computing|affective]] and cognitive capabilities.
+The review synthesizes a rapidly expanding but unevenly developed body of work on AI and robotics in education. Chu et al. (2022) analyzed SSCI journal articles from the Web of Science and found that Canada, Chile, and South Korea were early investors, with most studies targeting learners under 13, running four weeks or fewer, in physical [[k-12|school]] environments. Language and science dominated the application domains, with AI robots most often assuming the roles of tutor or tutee and [[learning-gains|learning performance]] serving as the most widely studied outcome. Later syntheses — Fombona et al. (2025, 132 articles) and Chen et al. (2023, structural topic modeling) — extend this picture, documenting the spread of AI robots and [[conversational-ai|chatbots]] across early education, STEM, [[medical-education|medical education]], and [[language-learning|language learning]]. Chen et al. (2023) nonetheless note the limited development of genuinely human-centered AI in [[educational-robotics|educational robotics]] and call for greater learner involvement in robot design and testing. A bibliometric analysis by Lampropoulos (2025) of 361 documents characterizes [[intelligent-tutoring|social robots]] by their physical presence, [[anthropomorphism|anthropomorphic]] qualities, and [[affective-computing|affective]] and cognitive capabilities.
 
 ## AI Literacy and Educational Robotics
 

@@ -1,7 +1,7 @@
 ---
 title: "Found in Translation: Five Entry Points to Translate AI Literacy Frameworks in the Design of Educational Materials"
 created: "2026-11-25T09:11:00-05:00"
-updated: "2026-11-27T14:10:00-05:00"
+updated: "2026-12-31T13:10:00-05:00"
 published: "2026-11-24"
 type: article
 authors: ["Luis Morales-Navarro", "Karl-Emil K. Bilstrup", "Mille Skovhus Lunding", "Luke Connelly", "Ane V. Jensen", "Maja Dybboe", "Yasmin B. Kafai", "Marianne Graves Petersen", "Ole Sejer Iversen"]
@@ -28,7 +28,7 @@ source_depth: full text
 verified: [citation, numbers]
 ---
 
-> **Synthesis:** Morales-Navarro and colleagues (2026) start from a practical complaint: there are many [[ai-literacy]] frameworks and little guidance on where a designer of teaching materials should begin. Most frameworks describe AI as socio-technical, yet interventions in practice center on teaching learners to use it. Working from computational empowerment in the Scandinavian participatory design tradition, the authors convened primary [[teacher-role|teacher]] educators, curriculum designers, media producers and researchers to negotiate a shared language, and produced five entry points into AI literacy for [[primary-education|K-6]]: data is created, AI systems make predictions, anthropomorphism in AI systems, AI as a design material, and intentionality in AI systems. Three vignettes show the entry points used to design a learning activity, a children's television screenplay, and activities for parents and children. The claim is not that five starting points constitute a framework, but that a negotiable set of [[scaffolding|starting points]] lets different professionals design [[constructivist|constructive]] materials while keeping a common foundation.
+> **Synthesis:** Morales-Navarro and colleagues (2026) start from a practical complaint: there are many [[ai-literacy]] frameworks and little guidance on where a designer of teaching materials should begin. Most frameworks describe AI as socio-technical, yet interventions in practice center on teaching learners to use it. Working from computational empowerment in the Scandinavian participatory design tradition, the authors convened primary [[teacher-role|teacher]] educators, curriculum designers, media producers and researchers to negotiate a shared language, and produced five entry points into AI literacy for [[primary-education|K-6]]: data is created, AI systems make predictions, [[anthropomorphism|anthropomorphism]] in AI systems, AI as a design material, and intentionality in AI systems. Three vignettes show the entry points used to design a learning activity, a children's television screenplay, and activities for parents and children. The claim is not that five starting points constitute a framework, but that a negotiable set of [[scaffolding|starting points]] lets different professionals design [[constructivist|constructive]] materials while keeping a common foundation.
 
 ## Key Findings
 1. **Framework abundance is a design problem, not a knowledge gap.** The authors document that designers face a proliferation of AI literacy and informatics frameworks with no guidance about which ideas to start from.

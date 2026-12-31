@@ -1,7 +1,7 @@
 ---
 title: "The regulation paradox: agentic AI, bounded autonomy, and self-regulated learning in higher education"
 created: "2026-11-26T13:05:00-05:00"
-updated: "2026-12-15T17:42:00-05:00"
+updated: "2026-12-31T13:10:00-05:00"
 type: article
 published: "2026-08-12"
 doi: "10.3389/feduc.2026.1902833"
@@ -52,7 +52,7 @@ Bounded autonomy is presented as a governance principle, not another name for fa
 
 The design rules follow from that question. The learner authors and justifies the final goal and plan, while system proposals stay visible and editable. Hints come before answers, and the learner predicts and attempts before feedback appears. [[self-assessment]] comes before system evaluation, and system explanations remain contestable and can be rejected. Consequential learning decisions stay primarily with learners, and AI involvement declines as regulatory capacity develops. The aim, in the authors' words, is not effortless learning but better-regulated effort.
 
-The paper organizes these rules by [[self-regulated-learning|self-regulated learning]] phase. During forethought, appropriate support clarifies goals, identifies prerequisites and presents possible plans, with regulatory displacement as the main risk. During performance, support detects [[misconceptions]], offers graduated hints, prompts self-explanation and recommends strategy revision, with [[metacognition|metacognitive laziness]] and reduced productive struggle as the risks. During reflection, support compares intended and actual progress and prompts attribution of outcomes, with epistemic over-trust as the risk. Across the sequence, evidence of stronger self-regulated learning is described as better goal quality, realistic planning, calibrated confidence, appropriate help-seeking, persistence, monitoring accuracy, strategy revision and [[reflection|reflection quality]]; the strongest evidence is transfer to unsupported tasks.
+The paper organizes these rules by [[self-regulated-learning|self-regulated learning]] phase. During forethought, appropriate support clarifies goals, identifies prerequisites and presents possible plans, with regulatory displacement as the main risk. During performance, support detects [[misconceptions]], offers graduated hints, prompts [[self-explanation|self-explanation]] and recommends strategy revision, with [[metacognition|metacognitive laziness]] and reduced productive struggle as the risks. During reflection, support compares intended and actual progress and prompts attribution of outcomes, with epistemic over-trust as the risk. Across the sequence, evidence of stronger self-regulated learning is described as better goal quality, realistic planning, calibrated confidence, appropriate help-seeking, persistence, monitoring accuracy, strategy revision and [[reflection|reflection quality]]; the strongest evidence is transfer to unsupported tasks.
 
 ## What the argument rests on
 

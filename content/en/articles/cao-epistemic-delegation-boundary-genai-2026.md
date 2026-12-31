@@ -1,7 +1,7 @@
 ---
 title: "When answers end inquiry: epistemic emotions and the epistemic delegation boundary in generative AI-supported learning"
 created: "2026-12-03T09:16:00-05:00"
-updated: "2026-12-15T15:30:00-05:00"
+updated: "2026-12-31T13:10:00-05:00"
 type: article
 authors: ["Cao, Y."]
 published: "2026"
@@ -36,7 +36,7 @@ source_depth: full text
 4. **Relief is the reinforcement candidate.** A fluent answer can end discomfort without repairing the learner's warrant, and the model predicts that relief after crossing lowers the threshold for the same function in the next matched episode, producing a hypothesized delegation spiral.
 5. **Confusion bifurcates on perceived control.** Under high control, confusion should predict continued inquiry and hint seeking; under low control, it should predict joint warrant-and-closure delegation, while boredom is assigned to disengagement rather than crossing.
 6. **The construct has to beat simpler explanations out of sample.** Support requires a dynamic threshold model that recovers its parameters and predicts held-out choices better than a utility-only model and a stable-trait model including [[trust-calibration|trust]] and effort avoidance.
-7. **Guardrails are specified by mechanism.** Prediction prompts, progressive hints, and claim-evidence-warrant requests are predicted to improve delayed transfer more than generic warnings or time-matched friction, and the advantage must run through observed self-explanation or verification rather than reduced AI use alone.
+7. **Guardrails are specified by mechanism.** Prediction prompts, progressive hints, and claim-evidence-warrant requests are predicted to improve delayed transfer more than generic warnings or time-matched friction, and the advantage must run through observed [[self-explanation|self-explanation]] or verification rather than reduced AI use alone.
 
 ## Where the boundary sits relative to offloading and help-seeking
 

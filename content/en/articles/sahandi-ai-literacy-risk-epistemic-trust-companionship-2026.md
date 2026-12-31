@@ -1,7 +1,7 @@
 ---
 title: "Objective AI literacy, perceived societal risk of AI, and epistemic trust in generative AI: The role of AI companionship use among college students"
 created: "2026-12-24T08:23:21-05:00"
-updated: "2026-12-24T08:23:21-05:00"
+updated: "2026-12-31T13:10:00-05:00"
 published: "2026-12-23"
 type: article
 authors: ["Ali Sahandi", "Mahsa P. Yousefkhani"]
@@ -53,7 +53,7 @@ Objective AI literacy showed no association with health trust and a small negati
 [[critical-ai-literacy|Critical AI literacy]] frameworks include awareness of AI's societal implications, yet here recognizing AI and judging its risks were nearly uncorrelated and related to trust differently.
 
 ## Companionship as a separate route to trust
-The mediation model asked whether [[student-ai-interaction|student–AI interaction]] in a relational mode links literacy and risk perceptions to trust. Students who recognized more AI uses reported less companionship use, consistent with evidence that understanding how AI works reduces anthropomorphism. Students who used AI for companionship trusted its advice more, even after accounting for general AI use, loneliness, and symptoms of depression and anxiety—factors that shape both [[well-being|well-being]] and AI use. Companionable interaction may foster affective trust or perceived benevolence that spills over into factual judgments.
+The mediation model asked whether [[student-ai-interaction|student–AI interaction]] in a relational mode links literacy and risk perceptions to trust. Students who recognized more AI uses reported less companionship use, consistent with evidence that understanding how AI works reduces [[anthropomorphism|anthropomorphism]]. Students who used AI for companionship trusted its advice more, even after accounting for general AI use, loneliness, and symptoms of depression and anxiety—factors that shape both [[well-being|well-being]] and AI use. Companionable interaction may foster affective trust or perceived benevolence that spills over into factual judgments.
 
 The indirect associations from objective AI literacy to trust through companionship were small but significant in both domains. For political and social matters the path accounted for roughly a third of the total association; for health there was no total association to decompose. Perceived societal risk showed no link to companionship use or indirect association.
 

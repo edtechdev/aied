@@ -1,7 +1,7 @@
 ---
 title: "Designing for cognitive resilience: a distributed cognition approach to education in the age of generative AI"
 created: "2026-12-24T07:33:23-05:00"
-updated: "2026-12-24T07:33:23-05:00"
+updated: "2026-12-31T13:10:00-05:00"
 published: "2026-08-19"
 type: article
 authors: ["Hans Westerbeek"]
@@ -33,7 +33,7 @@ verified: [citation, numbers]
 ---
 > **Synthesis:** Westerbeek (2026) argues that [[generative-ai|generative AI]] changes the cost structure of cognitive effort in education, making it cheaper and more socially acceptable to bypass the attention, retrieval, reasoning, and judgment that learning is meant to build. Working from a [[distributed-cognition|distributed cognition]] stance, he proposes cognitive resilience — the trained capacity to sustain those functions while capable systems are always available — as a design requirement for schools and universities. The paper is conceptual, drawing on [[cognitive-offloading|cognitive offloading]] research, [[automation-bias|automation bias]] studies, early neurophysiological evidence, and learning science. It offers nine design principles, a developmental pipeline from primary school to university, and an argument that pedagogical design alone cannot hold resilience because commercial edtech interests are misaligned with education's purposes. Australia's policy landscape serves as an illustrative case. The closing claim is practical: what systems reward shapes what learners practice, so [[governance|assessment governance]] is cognitive governance.
 
-*This page summarizes a conceptual paper. It reports no new data: it builds its argument from cognitive science, learning science, and early evidence on AI dependence.*
+*This page summarizes a conceptual paper. It reports no new data: it builds its argument from cognitive science, learning science, and early evidence on [[ai-dependence|AI dependence]].*
 
 ## Key Findings
 1. **Cognitive resilience is a design requirement, not a diagnosis of loss.** Westerbeek defines it as the trained capacity to sustain attention, memory rehearsal, reasoning, and self-monitoring when external systems can perform those functions cheaply.

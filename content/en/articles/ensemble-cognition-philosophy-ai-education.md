@@ -2,7 +2,7 @@
 title: "Towards a philosophy of ensemble cognition: Reconceptualising agency and mind in AI-mediated educational environments"
 doi: "10.1080/00131857.2026.2654678"
 created: "2026-08-16T04:26:01-04:00"
-updated: "2026-09-19T09:38:08-04:00"
+updated: "2026-12-31T13:10:00-05:00"
 type: article
 foundations: [agency, ai-education, human-ai-collaboration, philosophy-of-ai-in-education]
 pedagogy: [embodied-learning, learning-theories, metacognition]
@@ -24,7 +24,7 @@ page_kind: [framework]
 
 - **Functional agency without consciousness.** AI systems exhibit adaptive responsiveness, contextual sensitivity, and generative capacity that place them in an intermediate category between passive instruments and conscious agents. This is functional agency—genuine causal efficacy in cognitive processes that does not require [[reflection|self-reflection]], intentionality, or phenomenal consciousness.
 
-- **Functional agency ≠ moral responsibility.** The framework's central distinction addresses anthropomorphization concerns: AI can influence [[learning-gains|learning outcomes]] without bearing moral responsibility for them. Responsibility remains with human agents who design, deploy, and oversee AI systems in educational contexts.
+- **Functional agency ≠ moral responsibility.** The framework's central distinction addresses [[anthropomorphism|anthropomorphization]] concerns: AI can influence [[learning-gains|learning outcomes]] without bearing moral responsibility for them. Responsibility remains with human agents who design, deploy, and oversee AI systems in educational contexts.
 
 - **Five features of ensemble cognition.** (1) **Distributed agency**—no single actor monopolises cognition; (2) **dynamic centrality**—cognitive leadership shifts by task demands, shaped even by how users craft prompts; (3) **cognitive orchestration**—coordinated integration of diverse cognitive resources toward coherent outcomes; (4) **multi-representational integration**—integration of linguistic, visual, and mathematical resources (distinct from neuroscientific multimodality); (5) **context-sensitive switching**—cognitive systems adapt their organization to situational demands, and different AI architectures generate qualitatively distinct collaborative dynamics.
 

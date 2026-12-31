@@ -1,7 +1,7 @@
 ---
 title: "Reframing pre-service teacher competencies in the age of AI-mediated CLIL instruction: a theoretical review"
 created: "2026-12-21T10:17:45-05:00"
-updated: "2026-12-21T10:17:45-05:00"
+updated: "2026-12-31T13:10:00-05:00"
 published: "2026-05-11"
 type: article
 authors: ["Jing-I Wu"]
@@ -55,7 +55,7 @@ AI Content Evaluation covers judging generated texts, translations and materials
 ## Barriers, regions and what the study adds
 Three barriers organize practice. Institutional inertia shows in Taiwan, where teacher preparation separates subject teaching, [[language-learning|language pedagogy]] and digital competence, and the national certification exam for secondary English and subject teachers does not assess AI integration. Cognitive load is second: training arrives as standalone workshops disconnected from the bilingual practicum, pushing candidates toward superficial uses such as AI-generated translations or automated quiz creation. Cultural tension is third: pre-service and mentor teachers worry that AI weakens their [[teacher-role]] as expert communicators.
 
-Comparative cases sharpen the picture. Finland's Elements of AI reaches a broad public, yet faculties treat AI literacy as optional enrichment. Taiwan's bilingual policy, launched in 2018, pairs ambition with limited faculty development; Latin America shows small pilots in Brazil and Chile; the United Arab Emirates has made AI a strategic priority, with modules first at elite institutions. Wu also sketches a secondary science CLIL scenario and names AI dependency as a risk.
+Comparative cases sharpen the picture. Finland's Elements of AI reaches a broad public, yet faculties treat AI literacy as optional enrichment. Taiwan's bilingual policy, launched in 2018, pairs ambition with limited faculty development; Latin America shows small pilots in Brazil and Chile; the United Arab Emirates has made AI a strategic priority, with modules first at elite institutions. Wu also sketches a secondary science CLIL scenario and names [[ai-dependence|AI dependency]] as a risk.
 
 The contribution is a competency language for teaching tasks that existing models address in pieces: integration of established and emerging frameworks, an extension of TPACK through generative task design and contextual re-authoring, and a lens for course redesign. The framework awaits empirical validation.
 

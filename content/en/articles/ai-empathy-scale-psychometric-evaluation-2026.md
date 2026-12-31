@@ -1,7 +1,7 @@
 ---
 title: "AI Empathy as a Human Disposition in Generative AI Interaction: Development and Preliminary Psychometric Evaluation of a Cognitive–Affective–Motivational Scale"
 created: "2026-09-30T12:34:12-04:00"
-updated: "2026-12-15T17:06:00-05:00"
+updated: "2026-12-31T13:10:00-05:00"
 type: article
 sources: ['raw/papers/10.3390_bs16101717.md']
 confidence: high
@@ -53,7 +53,7 @@ The scale is also positioned against neighboring constructs rather than as a rep
 ## What this means for practice
 
 - **Assessment designers.** Read AIES-G profiles at the subfactor level, not as a single total. Prosocial Intention did not form its own factor, so a PI score should not be treated as a clean measure of that construct, and Personal Distress is not a positive outcome even when other scores rise.
-- **Instructors.** Treat high Perspective Taking or Imaginative Self-Projection scores cautiously. The authors warn these may reflect useful modeling of system behavior or anthropomorphic overinterpretation if not paired with AI literacy, epistemic caution and verification.
+- **Instructors.** Treat high Perspective Taking or Imaginative Self-Projection scores cautiously. The authors warn these may reflect useful modeling of system behavior or [[anthropomorphism|anthropomorphic]] overinterpretation if not paired with AI literacy, epistemic caution and verification.
 - **Researchers.** Use the scale to describe a cohort's [[self-report-measures|self-reported]] orientation, not to evaluate your teaching. The course activities overlapped directly with PT, PI and RI item content, and no untreated comparison group was included, so pre–post gains cannot be attributed to instruction.
 - **Researchers.** Plan for item revision before confirmation. The authors recommend prioritizing Prosocial Intention and the negatively keyed items, then testing correlated six-factor, three-domain, higher-order and bifactor models in a new sample.
 - **Instructors.** Do not assume a one-off pre/post shift means a durable change. The paper calls for test–retest intervals without targeted GenAI instruction and for behavioral validation against what users actually do with AI outputs.

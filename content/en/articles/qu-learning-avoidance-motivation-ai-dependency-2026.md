@@ -1,7 +1,7 @@
 ---
 title: "Learning and Avoidance Motivation in Academic AI Dependency: The Roles of Academic Self-Efficacy and Responsibility Attribution in the I-PACE Framework"
 created: "2026-12-26T06:10:00-05:00"
-updated: "2026-12-26T06:10:00-05:00"
+updated: "2026-12-31T13:10:00-05:00"
 published: "2026"
 type: article
 sources: ["raw/papers/qu-learning-avoidance-motivation-ai-dependency-2026.md"]
@@ -32,7 +32,7 @@ ai_assist:
 source_depth: full text
 verified: [citation, numbers]
 ---
-> **Synthesis:** Qu and Chao (2026) surveyed 815 university students in China to test a psychological model of academic AI dependency built on the I-PACE framework, which explains problematic technology use as the product of person, affect, cognition and executive control. In their partial least squares structural equation model, [[motivation|learning motivation]] was tied to dependency only indirectly, through more frequent [[generative-ai|generative AI]] use and through stronger academic [[self-efficacy|self-efficacy]] that pulled the other way. Avoidance learning motivation was tied to dependency directly and through both paths. Responsibility attribution moderated the self-efficacy route: confidence protected only students who saw outcomes as their own responsibility, and the same sense amplified the risk of low confidence. The design is cross-sectional and self-report, so the authors present conditional associations, not causes.
+> **Synthesis:** Qu and Chao (2026) surveyed 815 university students in China to test a psychological model of academic [[ai-dependence|AI dependency]] built on the I-PACE framework, which explains problematic technology use as the product of person, affect, cognition and executive control. In their partial least squares structural equation model, [[motivation|learning motivation]] was tied to dependency only indirectly, through more frequent [[generative-ai|generative AI]] use and through stronger academic [[self-efficacy|self-efficacy]] that pulled the other way. Avoidance learning motivation was tied to dependency directly and through both paths. Responsibility attribution moderated the self-efficacy route: confidence protected only students who saw outcomes as their own responsibility, and the same sense amplified the risk of low confidence. The design is cross-sectional and self-report, so the authors present conditional associations, not causes.
 
 ## Key Findings
 

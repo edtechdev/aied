@@ -2,7 +2,7 @@
 title: "Profiles and transitions of psychological adaptation in AI-assisted Japanese language learning"
 doi: "10.3389/fpsyg.2026.1837484"
 created: "2026-09-06T08:18:00-04:00"
-updated: "2026-09-19T11:14:39-04:00"
+updated: "2026-12-31T13:10:00-05:00"
 type: article
 pedagogy: [motivation, self-efficacy, self-regulated-learning, well-being]
 technology: [generative-ai]
@@ -14,7 +14,7 @@ confidence: high
 discipline: [language learning]
 ---
 
-> **Synthesis:** Yuanyuan Wu (2026) examined how learners psychologically adapt to [[generative-ai|AI-assisted]] [[language-learning|Japanese language learning]], using a three-wave longitudinal survey of 457 learners across one academic semester with technostress and psychological resilience as indicators in [[latent-profile-analysis|latent profile]] and latent profile transition analyses. Three profiles were consistently identified — maladaptive adaptation, moderate adaptation, and positive adaptation — with the maladaptive group shrinking from 26.48% to 17.74% and the positive group growing from 27.35% to 35.73% across the semester. The positive-adaptation profile showed the greatest temporal stability, while maladaptive learners most commonly transitioned to moderate adaptation. At Time 3, positively adapting learners reported the highest Japanese learning [[self-efficacy|self-efficacy]] and the lowest learning burnout, with the reverse pattern for maladaptive learners, demonstrating that psychological adaptation to AI-assisted language learning is heterogeneous, dynamic, and meaningfully tied to confidence and [[well-being|burnout]].
+> **Synthesis:** Yuanyuan Wu (2026) examined how learners psychologically adapt to [[generative-ai|AI-assisted]] [[language-learning|Japanese language learning]], using a three-wave longitudinal survey of 457 learners across one academic semester with technostress and psychological resilience as indicators in [[latent-profile-analysis|latent profile]] and latent profile transition analyses. Three profiles were consistently identified — maladaptive adaptation, moderate adaptation, and positive adaptation — with the maladaptive group shrinking from 26.48% to 17.74% and the positive group growing from 27.35% to 35.73% across the semester. The positive-adaptation profile showed the greatest temporal stability, while maladaptive learners most commonly transitioned to moderate adaptation. At Time 3, positively adapting learners reported the highest Japanese learning [[self-efficacy|self-efficacy]] and the lowest [[burnout|learning burnout]], with the reverse pattern for maladaptive learners, demonstrating that psychological adaptation to AI-assisted language learning is heterogeneous, dynamic, and meaningfully tied to confidence and [[well-being|burnout]].
 
 ## Key Findings
 

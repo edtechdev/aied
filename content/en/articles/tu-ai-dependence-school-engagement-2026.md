@@ -1,7 +1,7 @@
 ---
 title: "Longitudinal Association Between AI Dependence and School Engagement Among University Students: Differential Patterns Across Engagement Components by Gender Differences"
 created: "2026-12-26T06:10:00-05:00"
-updated: "2026-12-26T06:10:00-05:00"
+updated: "2026-12-31T13:10:00-05:00"
 published: "2026"
 type: article
 sources: ["raw/papers/tu-ai-dependence-school-engagement-2026.md"]
@@ -33,7 +33,7 @@ source_depth: full text
 verified: [citation, numbers]
 ---
 
-> **Synthesis:** Tu and colleagues (2026) followed 961 [[higher-ed|university]] students at two universities in southern China across six months, measuring AI dependence at the first wave and [[student-engagement]] at both. After adjusting for baseline engagement, dependence, defined by loss of control rather than frequency, predicted lower cognitive, emotional and behavioral engagement half a year later. Gender moderated the emotional and behavioral paths in opposite directions, not the cognitive path; daily use intensity predicted nothing. These are prospective, not causal, associations.
+> **Synthesis:** Tu and colleagues (2026) followed 961 [[higher-ed|university]] students at two universities in southern China across six months, measuring [[ai-dependence|AI dependence]] at the first wave and [[student-engagement]] at both. After adjusting for baseline engagement, dependence, defined by loss of control rather than frequency, predicted lower cognitive, emotional and behavioral engagement half a year later. Gender moderated the emotional and behavioral paths in opposite directions, not the cognitive path; daily use intensity predicted nothing. These are prospective, not causal, associations.
 
 ## Key Findings
 

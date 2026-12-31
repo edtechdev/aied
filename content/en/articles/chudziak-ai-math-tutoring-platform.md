@@ -2,7 +2,7 @@
 title: "AI-Powered Math Tutoring: Platform for Personalized and Adaptive Education"
 doi: "10.48550/arXiv.2507.12484"
 created: "2026-08-15T16:09:27-04:00"
-updated: "2026-09-19T10:03:37-04:00"
+updated: "2026-12-31T13:10:00-05:00"
 type: article
 foundations: [agentic-ai]
 pedagogy: [socratic-method]
@@ -27,7 +27,7 @@ The authors identify a core gap: current AI [[intelligent-tutoring|tutoring syst
 Built on LangGraph, the multi-agent system's main interaction loop centers on a [[pedagogical-agent|Tutor Agent]] (GPT-4o, chosen for conversational ability, tool use, and low latency) that orchestrates components via a ReAct-style framework. A Memory Dispatcher oversees personalization:
 
 - **Dual-memory framework.** Long-Term Memory (LTM) stores persistent student data ([[prior-knowledge|prior knowledge]], [[misconceptions|misconceptions]], learning preferences, goals); Working Memory (WM) holds current-session context (topic, problem state, recent interactions).
-- **Guided tutoring.** Instead of solving problems directly, the Tutor Agent uses [[socratic-method|Socratic questioning]] that promotes self-explanation and [[metacognition|metacognitive]] skills, dynamically adjusting support based on memory-tracked progress and grounding responses in textbook data.
+- **Guided tutoring.** Instead of solving problems directly, the Tutor Agent uses [[socratic-method|Socratic questioning]] that promotes [[self-explanation|self-explanation]] and [[metacognition|metacognitive]] skills, dynamically adjusting support based on memory-tracked progress and grounding responses in textbook data.
 - **GraphRAG retrieval.** Textbook material is represented as a [[knowledge-graph|knowledge graph]], argued to better represent educational content relations than vector [[rag|RAG]] for contextual tutoring.
 - **Task Creation.** A dedicated module using o3-mini(high) generates personalized practice exercises based on topic, difficulty, and optionally GraphRAG data.
 - **Course creation.** A pipeline of agents (Research → Planning → Step Handling → Coding) accesses memory and GraphRAG data to construct a structured DAG of prerequisite knowledge and optimal learning paths, stored in a database — supporting exam revision and structured learning.

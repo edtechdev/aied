@@ -1,7 +1,7 @@
 ---
 title: "Perceived AI feedback quality and mathematics learning outcomes: the mediating role of AI dependence among Ghanaian university students"
 created: "2026-12-20T12:45:00-05:00"
-updated: "2026-12-20T12:45:00-05:00"
+updated: "2026-12-31T13:10:00-05:00"
 published: "2026"
 type: article
 authors: ["Emmanuel Kusi", "Stephen Daniels Sarfo"]
@@ -29,7 +29,7 @@ ai_assist:
 source_depth: full text
 verified: [citation, numbers]
 ---
-> **Synthesis:** Kusi and Sarfo (2026) examined the relationship between perceived AI [[feedback|feedback]] quality, AI dependence and mathematics learning outcomes among 360 undergraduate students in Ghana. A cross-sectional survey was analyzed with structural equation modeling. Perceived AI feedback quality predicted AI dependence and mathematics learning outcomes, and AI dependence also predicted learning outcomes. Bootstrapping showed that AI dependence partially mediated the relationship between perceived feedback quality and mathematics outcomes. The authors interpret dependence as a behavioral mechanism: students who see AI feedback as accurate, relevant and useful are more likely to rely on it, and that reliance is associated with stronger perceived learning outcomes. The paper connects [[ai-feedback-quality]], [[math-education]] and [[cognitive-offloading]] in a Sub-Saharan African context, and it raises a design question about when dependence supports learning rather than replaces it. The study also cannot establish whether AI dependence reflects productive use or unproductive reliance; its self-reported outcome measures capture perceived learning, not tested mathematics performance.
+> **Synthesis:** Kusi and Sarfo (2026) examined the relationship between perceived AI [[feedback|feedback]] quality, [[ai-dependence|AI dependence]] and mathematics learning outcomes among 360 undergraduate students in Ghana. A cross-sectional survey was analyzed with structural equation modeling. Perceived AI feedback quality predicted AI dependence and mathematics learning outcomes, and AI dependence also predicted learning outcomes. Bootstrapping showed that AI dependence partially mediated the relationship between perceived feedback quality and mathematics outcomes. The authors interpret dependence as a behavioral mechanism: students who see AI feedback as accurate, relevant and useful are more likely to rely on it, and that reliance is associated with stronger perceived learning outcomes. The paper connects [[ai-feedback-quality]], [[math-education]] and [[cognitive-offloading]] in a Sub-Saharan African context, and it raises a design question about when dependence supports learning rather than replaces it. The study also cannot establish whether AI dependence reflects productive use or unproductive reliance; its self-reported outcome measures capture perceived learning, not tested mathematics performance.
 
 ## Key Findings
 1. The study surveyed 360 undergraduate students in Ghana.

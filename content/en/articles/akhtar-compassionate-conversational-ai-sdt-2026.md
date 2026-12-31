@@ -1,7 +1,7 @@
 ---
 title: "Designing compassionate conversational AI: A preliminary Self Determination Theory framework for digital wellbeing in higher education"
 created: "2026-11-29T06:49:31-05:00"
-updated: "2026-12-15T15:30:00-05:00"
+updated: "2026-12-31T13:10:00-05:00"
 type: article
 authors: ["Akhtar, M. H.", "Cochrane, T."]
 published: "2026"
@@ -39,7 +39,7 @@ Conversational agents now sit in learning management systems, advising, and stud
 - **Competence is the need the field actually designs for.** Reviewed systems delivered immediate feedback, adaptive explanations, and step-by-step guidance, and intelligent tutoring consistently improved engagement and performance.
 - **Competence is measured too narrowly to show need satisfaction.** Studies used task completion, grades, and user satisfaction rather than self-efficacy or intrinsic motivation, so performance gains are established but not feelings of capability.
 - **Many systems undercut autonomy by answering immediately.** Learner-controlled prompts and optional hints appeared, but most systems stayed directive, supplying complete answers instead of prompting reasoning.
-- **Relatedness is asserted more than demonstrated.** Encouraging language and anthropomorphic cues were common, but few studies tested whether belonging or trust changed, and empathy worked as a conversational feature rather than emotional support.
+- **Relatedness is asserted more than demonstrated.** Encouraging language and [[anthropomorphism|anthropomorphic cues]] were common, but few studies tested whether belonging or trust changed, and empathy worked as a conversational feature rather than emotional support.
 - **Digital well-being is almost never an intended outcome.** Evaluation leaned on usability, acceptance, satisfaction, and grades, which is why the authors argue for measuring well-being explicitly.
 - **The framework is a proposal, not a tested model.** Three principles are grounded in patterns across the reviewed studies; the fourth, responsible AI use and digital well-being, is the authors' extension of the gaps they found.
 
@@ -47,7 +47,7 @@ Conversational agents now sit in learning management systems, advising, and stud
 
 The search ran across Scopus, Web of Science Core Collection, ACM Digital Library, and IEEE Xplore for peer-reviewed work published between 2018 and March 2026, combining conversational AI, Self-Determination Theory, and educational terms. It returned 412 records; screening left 28 studies, mostly AI tutors, chatbots, virtual teaching assistants, and LLM-based agents in higher education. Qualitative, mixed methods, and design-based studies dominated, so the authors ran a thematic synthesis rather than a meta-analysis.
 
-Deductive codes followed the three needs, with choice and goal setting under autonomy, feedback and mastery under competence, and empathy and belonging under relatedness. Inductive codes captured learner agency, AI dependency, transparency, and digital well-being. Because few included studies named the theory, most findings were coded for whether they could be read through it, and the framework is an SDT-informed proposition rather than a validated model.
+Deductive codes followed the three needs, with choice and goal setting under autonomy, feedback and mastery under competence, and empathy and belonging under relatedness. Inductive codes captured learner agency, [[ai-dependence|AI dependency]], transparency, and digital well-being. Because few included studies named the theory, most findings were coded for whether they could be read through it, and the framework is an SDT-informed proposition rather than a validated model.
 
 ## Competence is built, autonomy and relatedness are assumed
 

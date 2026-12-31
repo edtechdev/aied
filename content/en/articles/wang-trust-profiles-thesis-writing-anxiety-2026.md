@@ -1,7 +1,7 @@
 ---
 title: "Profiles of trust in generative AI and undergraduate thesis-writing anxiety: the mediating role of learner engagement"
 created: "2026-12-01T09:25:00-05:00"
-updated: "2026-12-15T17:06:00-05:00"
+updated: "2026-12-31T13:10:00-05:00"
 type: article
 authors: ["Wang, X.", "Ni, J.", "Shi, X."]
 published: "2026"
@@ -44,7 +44,7 @@ source_depth: full text
 
 ## How trust intention and trust belief came apart
 
-The instrument separates two things that surveys often merge. Trust intention is willingness to rely on GenAI for the thesis; trust belief is the appraisal of functionality, helpfulness, reliability, and trustworthiness. The authors adapted the McKnight measures to five subscales and dropped the competence and kindness subscales before the main survey on the argument that a task-oriented writing aid is not experienced as an anthropomorphic social actor. Confirmatory factor analysis supported the five-factor structure, with chi-square of 222.912 on 80 degrees of freedom, CFI of 0.978, and RMSEA of 0.060.
+The instrument separates two things that surveys often merge. Trust intention is willingness to rely on GenAI for the thesis; trust belief is the appraisal of functionality, helpfulness, reliability, and trustworthiness. The authors adapted the McKnight measures to five subscales and dropped the competence and kindness subscales before the main survey on the argument that a task-oriented writing aid is not experienced as an [[anthropomorphism|anthropomorphic]] social actor. Confirmatory factor analysis supported the five-factor structure, with chi-square of 222.912 on 80 degrees of freedom, CFI of 0.978, and RMSEA of 0.060.
 
 That separation is what makes the profiles interpretable. The largest group, 53.0 percent of the sample, was willing to lean on GenAI while holding only moderate beliefs about its quality, a configuration the authors read as intention running ahead of evaluation. The smallest group trusted neither. The third group inverted the largest one: strong belief in the tool's capability, moderate willingness to act on it. Because the labels come from the pattern of scores rather than a cut score, they describe configurations within this sample, not fixed student types.
 

@@ -1,7 +1,7 @@
 ---
 title: "Toward a framework of “Synthetic Credentialism”: AI-Generated competence signals and the crisis of academic certification"
 created: "2026-11-18T05:23:03-05:00"
-updated: "2026-12-15T17:06:00-05:00"
+updated: "2026-12-31T13:10:00-05:00"
 type: article
 page_kind: [framework]
 research_method: [theoretical analysis]
@@ -43,7 +43,7 @@ verified: [citation, numbers, links]
 
 The load-bearing distinction is between two layers of credentialing. The content layer concerns which competences a credential claims to certify; the verification layer concerns whether the institution can credibly attribute a demonstrated competence to the person holding the credential. Earlier information technologies mainly moved the first layer. Printing, the move to invigilated written examinations and the automation of legal research all changed which competences were worth certifying while the verification apparatus was rebuilt rather than dismantled. [[generative-ai|Generative AI]] is distinctive, in the authors' account, because it pressures the second layer at near-zero cost, at scale, with limited detectability, and across the written forms on which credentialing depends. Hence the bounded claim: this time the rupture falls on verification rather than content.
 
-The three dimensions are not symmetric. Signal Decoupling names the informational consequence of altered production costs; Verification Collapse names the institutional failure to attribute performance to a credential holder; Normative Ambiguity names the unsettled rule environment that can intensify or mitigate the other two. Verification is the hinge: decoupling becomes systemically consequential when institutions cannot restore attribution, and ambiguity decides whether any restoration is credible. The dimensions feed a loop borrowed from adverse selection — as signals weaken, employers discount credentials, and because the marginal reputational cost of AI dependence falls, students have less reason to do the work the signal was meant to certify.
+The three dimensions are not symmetric. Signal Decoupling names the informational consequence of altered production costs; Verification Collapse names the institutional failure to attribute performance to a credential holder; Normative Ambiguity names the unsettled rule environment that can intensify or mitigate the other two. Verification is the hinge: decoupling becomes systemically consequential when institutions cannot restore attribution, and ambiguity decides whether any restoration is credible. The dimensions feed a loop borrowed from adverse selection — as signals weaken, employers discount credentials, and because the marginal reputational cost of [[ai-dependence|AI dependence]] falls, students have less reason to do the work the signal was meant to certify.
 
 The paper treats the condition as transitional, reading earlier ruptures as re-equilibrations around new verification technologies. The system was already strained before AI, with grades clustering at the top of the scale (Rojstaczer and Healy, 2012) and contract cheating reported by around 6% of surveyed Australian university students (Bretag et al., 2019), but those weaknesses were bounded by cost, availability and interpersonal risk. What the framework aims to explain is why detection-centered policy cannot settle the problem, and where verification-preserving redesign should restore reliability.
 

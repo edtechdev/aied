@@ -1,7 +1,7 @@
 ---
 title: "The moderating role of academic integrity in the relationship between artificial intelligence and critical thinking among graduate students in Jordan"
 created: "2026-12-21T16:52:04-05:00"
-updated: "2026-12-21T16:52:04-05:00"
+updated: "2026-12-31T13:10:00-05:00"
 published: "2026-02-27"
 type: article
 authors: ["Ruba Saleh Alkam", "Rula Odeh Alsawalqa", "Roqaya Alreesi"]
@@ -49,7 +49,7 @@ A convenience sample of 555 postgraduate students (52% female, 63% master's stud
 
 ## What the moderation looks like
 
-AI usage predicted remembering (β = 0.24, p < 0.001), understanding (β = 0.22, p < 0.001), and applying (β = 0.20, p < 0.001), and more weakly analyzing (β = 0.16, p < 0.01), evaluating (β = 0.15, p < 0.01), and creating (β = 0.14, p < 0.01). The interaction term was significant (β = 0.18, p < 0.001). Simple slopes show where it bites: at one standard deviation above the integrity mean, the slope from AI dependence to creating was 0.12 and from academic skills to analyzing 0.14, while at one standard deviation below, those slopes were −0.05 and −0.01 and not significant. Lower-order slopes stayed positive on both sides but roughly doubled at high integrity, from 0.12 to 0.28 for remembering. The correlation table also shows AI usage running negatively with every integrity dimension (r values from −0.12 to −0.22, p < 0.01), a result the authors report without comment, though the model treats integrity as what makes AI use beneficial.
+AI usage predicted remembering (β = 0.24, p < 0.001), understanding (β = 0.22, p < 0.001), and applying (β = 0.20, p < 0.001), and more weakly analyzing (β = 0.16, p < 0.01), evaluating (β = 0.15, p < 0.01), and creating (β = 0.14, p < 0.01). The interaction term was significant (β = 0.18, p < 0.001). Simple slopes show where it bites: at one standard deviation above the integrity mean, the slope from [[ai-dependence|AI dependence]] to creating was 0.12 and from academic skills to analyzing 0.14, while at one standard deviation below, those slopes were −0.05 and −0.01 and not significant. Lower-order slopes stayed positive on both sides but roughly doubled at high integrity, from 0.12 to 0.28 for remembering. The correlation table also shows AI usage running negatively with every integrity dimension (r values from −0.12 to −0.22, p < 0.01), a result the authors report without comment, though the model treats integrity as what makes AI use beneficial.
 
 ## Why integrity might change what AI yields
 

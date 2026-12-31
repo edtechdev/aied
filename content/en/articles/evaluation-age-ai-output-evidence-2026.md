@@ -1,7 +1,7 @@
 ---
 title: "Evaluation in the Age of AI: Output as Evidence of Learning"
 created: "2026-08-27T09:16:00-04:00"
-updated: "2026-11-04T16:51:25-05:00"
+updated: "2026-12-31T13:10:00-05:00"
 type: article
 foundations: [agency]
 pedagogy: [desirable-difficulties]
@@ -23,7 +23,7 @@ audience: [instructors, administrators, assessment designers]
 2. Institutional focus on "cheating" and [[ai-detection|AI detection]] is insufficient and introduces harms of surveillance (lockdown browsers, [[sensor-and-gaze-analytics|eye-track]]ing), including privacy violations and [[anxiety-and-stress|anxiety]]-inducing testing conditions.
 3. A "Performance Gap" emerged: roughly 45% of faculty respondents noted students using paid/"Pro" [[llm|LLM]] tiers produced work with higher stylistic clarity and fewer [[hallucination-risk|hallucinations]], suggesting assessment may inadvertently grade socioeconomic status rather than ability.
 4. The "Disclosure Trap": students fear [[ai-use-disclosure|declaring AI use]] will lower marks even when permitted, driving ethical AI use underground and making it less reflective and transparent.
-5. Faculty reported "[[pedagogy|pedagogical]] burnout" — displacement of [[teacher-role|teaching]] by policing, with educators becoming "Digital Prosecutors" in an escalating detection/evasion arms race.
+5. Faculty reported "[[pedagogy|pedagogical]] [[burnout|burnout]]" — displacement of [[teacher-role|teaching]] by policing, with educators becoming "Digital Prosecutors" in an escalating detection/evasion arms race.
 
 ## Alternative Assessment Models
 

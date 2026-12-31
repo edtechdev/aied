@@ -1,7 +1,7 @@
 ---
 title: "Fostering pre-service teachers’ social and emotional learning and professional identity through self-explanation-integrated CIDI-based GenAI digital storytelling"
 created: "2026-12-27T04:31:00-05:00"
-updated: "2026-12-27T04:31:00-05:00"
+updated: "2026-12-31T13:10:00-05:00"
 published: "2026"
 type: article
 sources: ["raw/papers/ma-sel-genai-digital-storytelling-2026.md"]
@@ -33,7 +33,7 @@ source_depth: full text
 verified: [citation, numbers]
 ---
 
-> **Synthesis:** Ma, You, Zhang, Wu, and Hwang (2026) compared two versions of a six-week [[generative-ai|generative AI]] [[storytelling-in-education|digital storytelling]] assignment for 177 pre-service teachers at one Chinese university: a conventional CIDI workflow and a version that inserted self-explanation prompts at every stage. Both groups built an audio picture book with the same multi-agent chatbot, so the study isolates the prompts, not the AI. The self-explanation group produced higher-scored picture books and slightly stronger professional identity, yet stress-mindset scores rose in both groups and the authors caution that highly structured support may weaken critical reflection on generated content.
+> **Synthesis:** Ma, You, Zhang, Wu, and Hwang (2026) compared two versions of a six-week [[generative-ai|generative AI]] [[storytelling-in-education|digital storytelling]] assignment for 177 pre-service teachers at one Chinese university: a conventional CIDI workflow and a version that inserted [[self-explanation|self-explanation prompts]] at every stage. Both groups built an audio picture book with the same multi-agent chatbot, so the study isolates the prompts, not the AI. The self-explanation group produced higher-scored picture books and slightly stronger professional identity, yet stress-mindset scores rose in both groups and the authors caution that highly structured support may weaken critical reflection on generated content.
 
 ## Key Findings
 

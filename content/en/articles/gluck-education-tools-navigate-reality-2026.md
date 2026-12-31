@@ -1,7 +1,7 @@
 ---
 title: "AI in education: new tools to navigate the AI reality"
 created: "2026-12-21T12:04:56-05:00"
-updated: "2026-12-21T12:04:56-05:00"
+updated: "2026-12-31T13:10:00-05:00"
 published: "2026-04-15"
 type: article
 authors: ["Sandy Gluck", "Liat Katz"]
@@ -32,7 +32,7 @@ verified: [citation, numbers]
 ---
 > **Synthesis:** Gluck and Katz (2026) examine how growing dependence on artificial intelligence erodes the [[critical-thinking|critical thinking]], independent decision making, and social skills that education is meant to protect. Their conceptual analysis combines classical sociology, especially Durkheim's anomie and Toffler's future shock, with Bandura's account of [[self-efficacy]] to argue that over-reliance produces a willing vicious cycle: users delegate judgment, lose confidence in their own [[agency|agency]], and turn back to the machine, a pattern sustained by [[cognitive-offloading|cognitive offloading]] and blind [[trust]]. They frame the classroom response as building [[ai-literacy|AI literacy]] on top of older skills, and they propose three activities, Text Comparison, Jigsaw Sources, and Role-Playing Empathy, in which [[generative-ai|generative AI]] prepares or broadens student work while reasoning, evaluation, and the human encounter remain with students. The argument extends warnings about dependence by locating the remedy in pedagogy, [[empathy]] practice, and [[educational-policy-ai|education policy]] that recasts teachers as facilitators. The contribution is theoretical and offers no new data; the activities are proposals, not tested interventions, and the cycle is an interpretive account rather than an established causal finding.
 
-*This page summarizes a conceptual paper. It reports no new data: it integrates sociological theories of anomie and future shock with psychological work on self-efficacy and cognitive offloading to propose a vicious cycle of AI dependence and three classroom activities for breaking it.*
+*This page summarizes a conceptual paper. It reports no new data: it integrates sociological theories of anomie and future shock with psychological work on self-efficacy and cognitive offloading to propose a vicious cycle of [[ai-dependence|AI dependence]] and three classroom activities for breaking it.*
 
 ## Key Findings
 1. Over-reliance on AI is described as a self-reinforcing cycle in which delegating judgment weakens confidence in independent thinking.

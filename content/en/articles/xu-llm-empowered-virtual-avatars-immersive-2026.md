@@ -1,7 +1,7 @@
 ---
 title: "Using LLM-empowered virtual avatars in immersive virtual reality technology to enhance psychological perception and learning outcomes: the role of interaction methods, anthropomorphism types, and VR perspectives"
 created: "2026-12-21T10:07:04-05:00"
-updated: "2026-12-21T10:07:04-05:00"
+updated: "2026-12-31T13:10:00-05:00"
 published: "2026-05-18"
 type: article
 authors: ["Chunze Xu", "Gengfeng Niu", "Xiaojun Sun"]
@@ -29,7 +29,7 @@ ai_assist:
 source_depth: full text
 verified: [citation, numbers]
 ---
-> **Synthesis:** Xu et al. (2026) test whether [[llm|LLM]]-powered [[ai-avatars-and-synthetic-instructors|virtual avatars]] in [[virtual-and-augmented-reality|immersive VR]] improve [[learning-gains|learning outcomes]] by changing how learners perceive the [[pedagogical-agent|teaching agent]] and how they distribute [[cognitive-load-theory|cognitive load]]. Two pilot and two formal experiments with Chinese [[higher-ed|university]] students compare text, chatbot, and avatar interaction in an [[language-learning|English]] vocabulary and sentence lesson, then cross morphological and behavioral anthropomorphism with first-person and third-person VR perspective in a [[chemistry-education|chemistry]] laboratory. Learners who used the LLM avatar reported stronger perceived agency and experience, lower extraneous load, higher germane load, and better overall outcomes, an advantage the authors attribute to [[multimodal|multimodal]] cues and [[embodied-learning|embodied]] perspective taking. The qualification is that results were knowledge-type specific: morphological avatars in third-person view produced the highest declarative scores, behavioral avatars in first-person view the highest procedural scores, and vocabulary showed no avatar advantage over plain text. The authors read the pattern as an interaction account in which avatar design and viewpoint steer attention toward the knowledge being learned.
+> **Synthesis:** Xu et al. (2026) test whether [[llm|LLM]]-powered [[ai-avatars-and-synthetic-instructors|virtual avatars]] in [[virtual-and-augmented-reality|immersive VR]] improve [[learning-gains|learning outcomes]] by changing how learners perceive the [[pedagogical-agent|teaching agent]] and how they distribute [[cognitive-load-theory|cognitive load]]. Two pilot and two formal experiments with Chinese [[higher-ed|university]] students compare text, chatbot, and avatar interaction in an [[language-learning|English]] vocabulary and sentence lesson, then cross morphological and behavioral [[anthropomorphism|anthropomorphism]] with first-person and third-person VR perspective in a [[chemistry-education|chemistry]] laboratory. Learners who used the LLM avatar reported stronger perceived agency and experience, lower extraneous load, higher germane load, and better overall outcomes, an advantage the authors attribute to [[multimodal|multimodal]] cues and [[embodied-learning|embodied]] perspective taking. The qualification is that results were knowledge-type specific: morphological avatars in third-person view produced the highest declarative scores, behavioral avatars in first-person view the highest procedural scores, and vocabulary showed no avatar advantage over plain text. The authors read the pattern as an interaction account in which avatar design and viewpoint steer attention toward the knowledge being learned.
 
 ## Key Findings
 1. Learners who interacted with an LLM-powered virtual avatar in IVR achieved higher overall learning outcomes than learners using a text interface or a chatbot.

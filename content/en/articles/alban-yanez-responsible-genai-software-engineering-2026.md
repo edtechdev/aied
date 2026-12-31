@@ -1,7 +1,7 @@
 ---
 title: "Factors associated with self-reported responsible use of generative artificial intelligence among university students in software engineering and information technology"
 created: "2026-12-27T08:57:32-05:00"
-updated: "2026-12-27T08:57:32-05:00"
+updated: "2026-12-31T13:10:00-05:00"
 published: "2026"
 type: article
 sources: ["raw/papers/alban-yanez-responsible-genai-software-engineering-2026.md"]
@@ -33,7 +33,7 @@ source_depth: full text
 verified: [citation, numbers]
 ---
 
-> **Synthesis:** Albán Yánez and colleagues surveyed 300 software engineering and information technology students at four universities in Ecuador about their [[generative-ai|generative AI]] use. A partial least squares model tested four correlates of self-reported responsible use: [[critical-thinking|critical thinking]], programming [[self-efficacy|self-efficacy]], [[ai-literacy|AI literacy]], and AI dependence. Critical thinking was the strongest positive correlate, literacy and self-efficacy were smaller positives, and dependence was negative; together the four explained 48.1% of the variance. Programming experience and frequency of use were not associated with responsible use. Because every construct was self-reported at one time point, the study describes associations among reported practices, not observed behavior.
+> **Synthesis:** Albán Yánez and colleagues surveyed 300 software engineering and information technology students at four universities in Ecuador about their [[generative-ai|generative AI]] use. A partial least squares model tested four correlates of self-reported responsible use: [[critical-thinking|critical thinking]], programming [[self-efficacy|self-efficacy]], [[ai-literacy|AI literacy]], and [[ai-dependence|AI dependence]]. Critical thinking was the strongest positive correlate, literacy and self-efficacy were smaller positives, and dependence was negative; together the four explained 48.1% of the variance. Programming experience and frequency of use were not associated with responsible use. Because every construct was self-reported at one time point, the study describes associations among reported practices, not observed behavior.
 
 ## Key Findings
 

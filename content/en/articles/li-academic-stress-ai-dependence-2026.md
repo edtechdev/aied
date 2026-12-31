@@ -1,7 +1,7 @@
 ---
 title: "Academic stress and AI dependence among university students: a moderated mediation model of cognitive offloading motivation and critical thinking"
 created: "2026-12-08T02:14:52-05:00"
-updated: "2026-12-15T05:55:00-05:00"
+updated: "2026-12-31T13:10:00-05:00"
 type: article
 foundations: [cognitive-offloading, critical-thinking]
 pedagogy: [self-regulated-learning, student-ai-interaction, anxiety-and-stress]
@@ -30,7 +30,7 @@ ai_assist:
 source_depth: full text
 ---
 
-> **Synthesis:** Li and Xu surveyed 1,178 students at three Chinese universities to ask why some students become dependent on [[generative-ai|generative AI]] while others use it without surrendering control. They find that [[anxiety-and-stress|academic stress]] is associated with greater AI dependence both directly and through a motivation to [[cognitive-offloading|offload cognitive work]], and that students who report more [[critical-thinking|critical thinking]] in AI-supported study show a weaker stress-to-offloading association. The pattern is consistent with a buffering account, but its cross-sectional, self-report design leaves the direction of the relationships untested.
+> **Synthesis:** Li and Xu surveyed 1,178 students at three Chinese universities to ask why some students become dependent on [[generative-ai|generative AI]] while others use it without surrendering control. They find that [[anxiety-and-stress|academic stress]] is associated with greater [[ai-dependence|AI dependence]] both directly and through a motivation to [[cognitive-offloading|offload cognitive work]], and that students who report more [[critical-thinking|critical thinking]] in AI-supported study show a weaker stress-to-offloading association. The pattern is consistent with a buffering account, but its cross-sectional, self-report design leaves the direction of the relationships untested.
 
 ## Key Findings
 

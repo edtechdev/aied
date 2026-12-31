@@ -1,7 +1,7 @@
 ---
 title: "Functional and cognitive dependence on generative AI and academic procrastination among university students: a moderated mediation model of self-regulated learning and academic stress"
 created: "2026-12-27T08:10:52-05:00"
-updated: "2026-12-27T08:10:52-05:00"
+updated: "2026-12-31T13:10:00-05:00"
 type: article
 published: "2026-12-23"
 authors: ["Wu, S."]
@@ -43,7 +43,7 @@ ai_assist:
 
 ## What the survey measured
 
-The survey ran from September to December 2025 at six public universities in three Chinese provinces, recruiting full-time undergraduates who had used conversational GenAI for coursework in the previous six months. Of 760 questionnaires returned, 648 passed attention checks and a completion-time screen and formed the analysis sample. Dependence was measured with the functional and cognitive subscales of a validated Chinese undergraduate AI Dependence Scale: functional items cover reliance on GenAI to execute tasks and complete coursework, cognitive items cover delegating analytical thinking, concept organization and critical judgment. The emotional-dependence and loss-of-control items were left out, so the study speaks to task-related offloading rather than dependence as a whole. [[self-regulated-learning|Self-regulation]] came from the metacognitive self-regulation subscale of the Motivated Strategies for Learning Questionnaire, stress from the Perception of Academic Stress Scale, and [[self-report-measures|self-reported]] procrastination from a Chinese version of the Aitken Procrastination Inventory.
+The survey ran from September to December 2025 at six public universities in three Chinese provinces, recruiting full-time undergraduates who had used conversational GenAI for coursework in the previous six months. Of 760 questionnaires returned, 648 passed attention checks and a completion-time screen and formed the analysis sample. Dependence was measured with the functional and cognitive subscales of a validated Chinese undergraduate [[ai-dependence|AI Dependence]] Scale: functional items cover reliance on GenAI to execute tasks and complete coursework, cognitive items cover delegating analytical thinking, concept organization and critical judgment. The emotional-dependence and loss-of-control items were left out, so the study speaks to task-related offloading rather than dependence as a whole. [[self-regulated-learning|Self-regulation]] came from the metacognitive self-regulation subscale of the Motivated Strategies for Learning Questionnaire, stress from the Perception of Academic Stress Scale, and [[self-report-measures|self-reported]] procrastination from a Chinese version of the Aitken Procrastination Inventory.
 
 ## What the analysis showed
 

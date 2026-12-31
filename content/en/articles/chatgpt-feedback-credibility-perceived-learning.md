@@ -2,7 +2,7 @@
 title: "ChatGPT's feedback credibility and students' perceived learning: the role of agent-related social perceptions"
 doi: "10.1186/s41239-026-00629-2"
 created: "2026-10-18T08:28:00-04:00"
-updated: "2026-10-18T10:37:53-04:00"
+updated: "2026-12-31T13:10:00-05:00"
 type: article
 sources: ['raw/papers/chatgpt-feedback-credibility-perceived-learning.md']
 confidence: high
@@ -33,7 +33,7 @@ verified: [citation, numbers, links]
 
 1. **Warmth alone does not buy credibility.** The direct path from perceived warmth to feedback credibility was not supported. Warmth's effect was mediated by human-like empathy, meaning a tool must appear both friendly and understanding before students treat its feedback as credible.
 2. **Perceived competence works both directly and indirectly.** Competence predicted credibility directly and also indirectly through human-like empathy. Both hypotheses concerning competence were supported, making it the more reliable antecedent of the two social perceptions tested.
-3. **Human-like empathy is the mediating construct.** The study's supported mediation path is warmth and competence → human-like empathy → credibility. Empathy carries the effect that warmth cannot deliver on its own, which the authors interpret through anthropomorphism and social-perception theory rather than through [[ai-feedback-quality|feedback quality]].
+3. **Human-like empathy is the mediating construct.** The study's supported mediation path is warmth and competence → human-like empathy → credibility. Empathy carries the effect that warmth cannot deliver on its own, which the authors interpret through [[anthropomorphism|anthropomorphism]] and social-perception theory rather than through [[ai-feedback-quality|feedback quality]].
 4. **Credibility predicts perceived learning.** The path from ChatGPT's feedback credibility to students' perceived learning was supported. The reported standardized slopes are 0.733 for the credibility-to-perceived-[[recommender-systems-and-learning-paths|learning path]] and 0.607 and 0.483 on the two mediation paths, with the model explaining a substantial share of variance in perceived learning.
 5. **Grade-reward sensitivity moderates negatively.** Students who were more sensitive to grade-based rewards showed a weaker credibility-to-perceived-learning relationship. The authors read this as students evaluating AI feedback against its instrumental payoff — if it will not raise the mark, its credibility matters less.
 6. **Quality sensitivity did not moderate.** The hypothesis that students highly sensitive to feedback quality would weight credibility more strongly was not supported. The study reports that quality-sensitivity had no significant moderating effect, which is a null result the authors note without fully explaining.

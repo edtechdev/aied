@@ -1,7 +1,7 @@
 ---
 title: "AI Attitudes and Academic Procrastination in University Students: The Serial Mediating Roles of Maladaptive Perfectionism and AI Dependence"
 created: "2026-12-26T06:10:00-05:00"
-updated: "2026-12-26T06:10:00-05:00"
+updated: "2026-12-31T13:10:00-05:00"
 published: "2026"
 type: article
 sources: ["raw/papers/li-ai-attitudes-academic-procrastination-2026.md"]
@@ -32,7 +32,7 @@ ai_assist:
 source_depth: full text
 verified: [citation, numbers]
 ---
-> **Synthesis:** Li et al. (2026) surveyed 1,102 university students in China to test whether attitudes toward AI relate to academic procrastination through maladaptive perfectionism and AI dependence. In a cross-sectional path model, positive attitudes toward [[generative-ai|generative AI]] were associated with more procrastination, while tolerance of AI-related risks was associated with less. [[cognitive-offloading|Cognitive offloading]] and dependence carried part of both links, and [[latent-profile-analysis|latent profile analysis]] identified a high-risk group of 16.3% of students who scored highest on perfectionism and AI dependence and reported the most severe procrastination. The authors conclude that concern over mistakes and doubts about actions, not the tool itself, are the likely source of risk.
+> **Synthesis:** Li et al. (2026) surveyed 1,102 university students in China to test whether attitudes toward AI relate to academic procrastination through maladaptive perfectionism and [[ai-dependence|AI dependence]]. In a cross-sectional path model, positive attitudes toward [[generative-ai|generative AI]] were associated with more procrastination, while tolerance of AI-related risks was associated with less. [[cognitive-offloading|Cognitive offloading]] and dependence carried part of both links, and [[latent-profile-analysis|latent profile analysis]] identified a high-risk group of 16.3% of students who scored highest on perfectionism and AI dependence and reported the most severe procrastination. The authors conclude that concern over mistakes and doubts about actions, not the tool itself, are the likely source of risk.
 
 ## Key Findings
 

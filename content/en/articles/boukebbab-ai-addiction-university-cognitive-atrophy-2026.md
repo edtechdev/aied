@@ -1,7 +1,7 @@
 ---
 title: "Addiction to generative artificial intelligence in higher education: mental mechanisms and risk of cognitive atrophy"
 created: "2026-12-24T08:38:21-05:00"
-updated: "2026-12-24T10:16:03-05:00"
+updated: "2026-12-31T13:10:00-05:00"
 published: "2026-12-20"
 type: article
 authors: ["Nadjet Boukebbab"]
@@ -74,7 +74,7 @@ Procedural rules form a third device: a cognitive-hygiene charter, digital-sobri
 - One institution, 120 literary-studies students: transfer to other disciplines and cohorts is untested.
 - The manipulation was access to a model, not measured addiction: Group B received the tool rather than being selected for compulsive use.
 - Only group means are reported; the text calls the gaps significant without test statistics, confidence intervals or reliability data.
-- No baseline AI dependence or pre-test scores are reported, so equivalence of the groups is asserted rather than demonstrated.
+- No baseline [[ai-dependence|AI dependence]] or pre-test scores are reported, so equivalence of the groups is asserted rather than demonstrated.
 - Retention was measured once, at seven days; longer-term atrophy is argued by analogy to neuroplasticity, with no neural measures.
 
 ## Citation

@@ -2,7 +2,7 @@
 title: "Face value: How avatar identity shapes epistemic trust in AI-mediated learning"
 doi: "10.1016/j.caeai.2026.100610"
 created: "2026-08-10T17:08:30-04:00"
-updated: "2026-11-04T15:58:10-05:00"
+updated: "2026-12-31T13:10:00-05:00"
 type: article
 foundations: [agency, agentic-ai, ai-education, human-ai-collaboration]
 technology: [intelligent-tutoring]
@@ -18,7 +18,7 @@ audience: [instructional designers, researchers]
 
 ## Key Findings
 
-- **Avatar identity shapes trust and uptake.** Anthropomorphic avatars designed to increase [[student-engagement|engagement]] also activate social heuristics that reproduce offline patterns of bias — influencing who is trusted and who is ignored.
+- **Avatar identity shapes trust and uptake.** [[anthropomorphism|Anthropomorphic]] avatars designed to increase [[student-engagement|engagement]] also activate social heuristics that reproduce offline patterns of bias — influencing who is trusted and who is ignored.
 - **Four outcomes + behavioral uptake.** The studies measured credibility, warmth, competence, and willingness to act, alongside a behavioral index of epistemic uptake (incorporating AI guidance into learners' own work).
 - **Perceptual hierarchies.** White avatars, and in STEM contexts Asian male avatars, were rated more credible and competent; older Black female avatars faced compounded penalties across all measures.
 - **Ingroup alignment drives adoption.** Participants were more likely to adopt guidance from avatars aligned with their racial ingroup or stereotypical expectations of expertise.

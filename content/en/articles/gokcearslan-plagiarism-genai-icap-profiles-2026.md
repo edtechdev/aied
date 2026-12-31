@@ -1,7 +1,7 @@
 ---
 title: "Profiling Students’ Plagiarism with Generative Artificial Intelligence Using the ICAP Framework"
 created: "2026-12-26T06:10:00-05:00"
-updated: "2026-12-26T06:10:00-05:00"
+updated: "2026-12-31T13:10:00-05:00"
 published: "2026"
 type: article
 sources: ["raw/papers/gokcearslan-plagiarism-genai-icap-profiles-2026.md"]
@@ -63,7 +63,7 @@ The clearest pattern is that the profile with the broadest reported use also exp
 
 The authors also flag a measurement overlap. The literacy scale includes an awareness, usage, evaluation and ethics structure, so its ethical items and the AI-giarism judgments may partly measure the same disposition and jointly produce the profile differences. They treat this as a caution rather than a finding. The paper's framing of [[critical-ai-literacy|critical AI literacy]] follows the same logic: earlier work found students sensitive to copy-paste cheating while missing subtler misconduct, which suggests technical skill alone does not prepare them to judge AI-assisted work.
 
-Profile 1 is the more interesting practical case. These students have moderate literacy but not much generative use, and the authors describe them as academically vulnerable under high-stakes conditions rather than as a group needing remediation. The proposed response is pedagogical activation: peer critique of AI output, self-explanation and co-construction tasks that make the cognitive work visible. The proposal connects to [[reducing-ai-misuse|reducing AI misuse]] only as a hypothesis, since the study measured no intervention.
+Profile 1 is the more interesting practical case. These students have moderate literacy but not much generative use, and the authors describe them as academically vulnerable under high-stakes conditions rather than as a group needing remediation. The proposed response is pedagogical activation: peer critique of AI output, [[self-explanation|self-explanation]] and co-construction tasks that make the cognitive work visible. The proposal connects to [[reducing-ai-misuse|reducing AI misuse]] only as a hypothesis, since the study measured no intervention.
 
 ## What this means for practice
 

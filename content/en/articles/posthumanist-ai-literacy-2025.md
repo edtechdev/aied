@@ -2,7 +2,7 @@
 title: "A posthumanist approach to AI literacy"
 doi: "10.1016/j.compcom.2025.102933"
 created: "2026-08-13T17:54:24-04:00"
-updated: "2026-09-19T10:23:54-04:00"
+updated: "2026-12-31T13:10:00-05:00"
 type: article
 foundations: [agency, ai-literacy]
 technology: [generative-ai]
@@ -22,7 +22,7 @@ page_kind: [framework]
 
 ## Key Findings
 
-- The study contrasts two distinct approaches: Zhimo embodies a **critical-pragmatic humanistic AI literacy**, conceptualizing ChatGPT as a sophisticated "tool" (调教 / "tiao jiao", to train and manipulate) that he directs, while Asuka adopts an **anthropomorphic posthumanist stance**, treating AI as an agentic collaborator whose authorial agency is entangled with her own.
+- The study contrasts two distinct approaches: Zhimo embodies a **critical-pragmatic humanistic AI literacy**, conceptualizing ChatGPT as a sophisticated "tool" (调教 / "tiao jiao", to train and manipulate) that he directs, while Asuka adopts an **[[anthropomorphism|anthropomorphic]] posthumanist stance**, treating AI as an agentic collaborator whose authorial agency is entangled with her own.
 - A central tension: Zhimo consistently asserts his human authorial agency while his writing process is nonetheless deeply entangled with AI — a posthumanist reading reveals that his "fix my language but not my meaning" approach still co-produces meaning through human-AI intra-actions.
 - Posthumanism de-centers humans as the sole autonomous meaning-making agents; agency is "enacted" through intra-actions between bodies, ideas, materials, language, [[ai-technologies|technologies]], and space (drawing on Barad, Latour, Bennett, Deleuze & Guattari's assemblage and rhizomaticity).
 - The framework repudiates both extremes: uncritical anthropomorphization of AI (which encourages [[cognitive-offloading|overreliance]] and a transactional view of literacy) and dismissing AI as a mere tool (which leads to punitive measures that undermine students' exploratory meaning-making).

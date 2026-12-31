@@ -1,7 +1,7 @@
 ---
 title: "A study on the synergistic effects of teacher–student interaction patterns and an AI-based emotional feedback system"
 created: "2026-11-12T09:30:00-05:00"
-updated: "2026-12-16T03:20:22-05:00"
+updated: "2026-12-31T13:10:00-05:00"
 type: article
 page_kind: [synthesis]
 research_method: [quasi-experiment, thematic analysis]
@@ -45,7 +45,7 @@ methods: [mixed-methods-research, quantitative-research]
 
 1. **An anxiety-reduction tool coincided with rising anxiety.** Laboratory anxiety increased in the AI-supported class across the semester and did not move in the teacher-only class. The system was watching for distress and the distress grew anyway.
 2. **Achievement moved the other way.** Sense of achievement grew in the teacher-only class and showed no significant change in the AI-supported class. Achievement and anxiety moved in opposite directions over the same semester.
-3. **Most emotions did not move at all.** Enjoyment, interest, frustration, helplessness and burnout produced no significant difference between the groups over time, and no emotion showed a simple passage-of-time effect. A semester of either arrangement left the broader emotional tone of the course largely intact.
+3. **Most emotions did not move at all.** Enjoyment, interest, frustration, helplessness and [[burnout|burnout]] produced no significant difference between the groups over time, and no emotion showed a simple passage-of-time effect. A semester of either arrangement left the broader emotional tone of the course largely intact.
 4. **The gap opened during the intervention, not before.** Anxiety did not differ reliably between the classes at pretest and differed sharply at posttest, so the rise is not explained by the classes starting apart, though the pretest gap was only marginal.
 5. **Students could not resolve conflicting advice.** The system offered regulation strategies while the teacher offered procedure, and with no decision rule students reported indecision, added [[cognitive-load-theory|cognitive load]] and reduced enjoyment. Being told to calm down by one authority and to follow a procedure by another is not support; it is a choice the student was never equipped to make.
 6. **Improvement was credited outward.** Students attributed progress to system prompts rather than to their own growing regulation skill, which the authors link to the flat achievement trajectory. Credit that lands on the tool does not accumulate into perceived competence.

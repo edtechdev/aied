@@ -1,7 +1,7 @@
 ---
 title: "How ready are gifted education teachers for AI integration? Evidence from BILSEM in Türkiye"
 created: "2026-12-21T16:41:21-05:00"
-updated: "2026-12-21T16:41:21-05:00"
+updated: "2026-12-31T13:10:00-05:00"
 published: "2026-03-04"
 type: article
 authors: ["Nezih Önal", "Ayşe Gül İlhan", "Nagihan Tanik Önal"]
@@ -32,7 +32,7 @@ ai_assist:
 source_depth: full text
 verified: [citation, numbers]
 ---
-> **Synthesis:** Önal, İlhan, and Önal (2026) surveyed teachers in Türkiye's gifted education centers (BILSEMs) about their [[self-efficacy|self-efficacy]] for [[ai-technologies|artificial intelligence]] integration, and found moderately high confidence that varied by dimension and by background. Using an explanatory sequential [[mixed-methods-research|mixed methods]] design, they administered a [[self-report-measures|self-report]] scale to 191 teachers and then interviewed 5, treating [[teacher-ai-competency|teacher AI competency]] through [[tpack|TPACK]], the [[technology-acceptance-model|Technology Acceptance Model]] and [[ai-literacy|AI literacy]] principles. Scores were highest on assistance, while the other dimensions and the total scale were moderate; educational level and self-reported AI knowledge were associated with differences while gender and age were not. Teachers described AI mainly as a tool for material development and time efficiency, pairing comfort in use with caution about anthropomorphic interaction, [[privacy]] and [[ethics]]. The authors stress that the design is descriptive and comparative rather than causal, drawn from voluntary sampling in Turkish [[k-12|K-12]] gifted education centers, and they call for targeted professional development and [[educational-policy-ai|policy]] attention to AI literacy.
+> **Synthesis:** Önal, İlhan, and Önal (2026) surveyed teachers in Türkiye's gifted education centers (BILSEMs) about their [[self-efficacy|self-efficacy]] for [[ai-technologies|artificial intelligence]] integration, and found moderately high confidence that varied by dimension and by background. Using an explanatory sequential [[mixed-methods-research|mixed methods]] design, they administered a [[self-report-measures|self-report]] scale to 191 teachers and then interviewed 5, treating [[teacher-ai-competency|teacher AI competency]] through [[tpack|TPACK]], the [[technology-acceptance-model|Technology Acceptance Model]] and [[ai-literacy|AI literacy]] principles. Scores were highest on assistance, while the other dimensions and the total scale were moderate; educational level and self-reported AI knowledge were associated with differences while gender and age were not. Teachers described AI mainly as a tool for material development and time efficiency, pairing comfort in use with caution about [[anthropomorphism|anthropomorphic]] interaction, [[privacy]] and [[ethics]]. The authors stress that the design is descriptive and comparative rather than causal, drawn from voluntary sampling in Turkish [[k-12|K-12]] gifted education centers, and they call for targeted professional development and [[educational-policy-ai|policy]] attention to AI literacy.
 
 ## Key Findings
 1. BILSEM teachers reported moderately high overall confidence for integrating artificial intelligence into their teaching.

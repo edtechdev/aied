@@ -1,7 +1,7 @@
 ---
 title: "The integration of generative artificial intelligence into early childhood education and care policies in Australia: an expert interview"
 created: "2026-12-21T03:45:38-05:00"
-updated: "2026-12-21T03:45:38-05:00"
+updated: "2026-12-31T13:10:00-05:00"
 published: "2026-08-10"
 type: article
 authors: ["Luyao Liang", "Rongle Tan"]
@@ -62,7 +62,7 @@ Experts wanted more than prohibitions: data protection, consent, online security
 
 The authors propose a concrete mechanism: services already document center-level policies assessed under the NQF's Assessment and Rating process for health, safety and governance, so a documented, EYLF-aligned GenAI use policy assessed the same way could connect national principles with center realities. They call this a starting point for consultation and piloting.
 
-[[hallucination-risk|Hallucination]] in professional documentation produces fluent but fabricated observation or assessment records, requiring human verification before records enter a child's file. Anthropomorphic trust, amplified by [[conversational-ai|conversational agents]], leads children to attribute understanding and authority the system lacks. Policy should limit unsupervised child-AI interaction and require educator mediation.
+[[hallucination-risk|Hallucination]] in professional documentation produces fluent but fabricated observation or assessment records, requiring human verification before records enter a child's file. [[anthropomorphism|Anthropomorphic]] trust, amplified by [[conversational-ai|conversational agents]], leads children to attribute understanding and authority the system lacks. Policy should limit unsupervised child-AI interaction and require educator mediation.
 
 ## What the study adds
 

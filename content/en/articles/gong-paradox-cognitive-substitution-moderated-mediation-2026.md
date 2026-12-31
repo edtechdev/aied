@@ -1,7 +1,7 @@
 ---
 title: "The paradox of AI cognitive substitution: a moderated mediation model of the relationship between teacher support and student creativity"
 created: "2026-12-20T16:51:41-05:00"
-updated: "2026-12-20T16:51:41-05:00"
+updated: "2026-12-31T13:10:00-05:00"
 published: "2026-09-01"
 type: article
 authors: ["Li Gong", "Xiao Hui Li"]
@@ -44,7 +44,7 @@ verified: [citation, numbers]
 
 The data come from 324 art students at three Chinese universities, sampled at random within major and grade strata. Majors covered Fine Arts, Visual Communication Design, Environmental Art Design and Product Design.
 
-At the first wave students rated teacher support and perceived autonomy; three weeks later they rated AI cognitive substitution and submitted work on the theme "Future Life", with AI allowed but not required. Three experts with over 5 years of art teaching or judging experience rated each artwork blind on a 5-point scale (intraclass correlation 0.793). Scales were six items for teacher support (Black and Deci, 2000), six for perceived autonomy (Gagné, 2003), and nine for substitution built from AI dependence and cognitive outsourcing scales (α = 0.83, 0.74 and 0.79). Analysis used SPSS 26.0 with 5,000 bootstrap resamples.
+At the first wave students rated teacher support and perceived autonomy; three weeks later they rated AI cognitive substitution and submitted work on the theme "Future Life", with AI allowed but not required. Three experts with over 5 years of art teaching or judging experience rated each artwork blind on a 5-point scale (intraclass correlation 0.793). Scales were six items for teacher support (Black and Deci, 2000), six for perceived autonomy (Gagné, 2003), and nine for substitution built from [[ai-dependence|AI dependence]] and cognitive outsourcing scales (α = 0.83, 0.74 and 0.79). Analysis used SPSS 26.0 with 5,000 bootstrap resamples.
 
 ## What the conditional effects showed
 

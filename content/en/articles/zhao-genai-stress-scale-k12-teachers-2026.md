@@ -1,7 +1,7 @@
 ---
 title: "Development and Initial Validation of the GenAI Stress Scale for Chinese K-12 Teachers (T-GenAISS)"
 created: "2026-11-21T09:15:43-05:00"
-updated: "2026-11-21T14:15:00-05:00"
+updated: "2026-12-31T13:10:00-05:00"
 type: article
 published: "2026"
 discipline: [teacher education]
@@ -70,7 +70,7 @@ Pre-service teachers reported higher stress than in-service teachers on five of 
 
 ## Limitations
 
-- No external criterion variables were measured, so convergent validity against established technostress, AI-anxiety, or teacher-stress instruments, and predictive validity for burnout, avoidance, [[well-being|well-being]], or GenAI use, remain untested; and because the analyses are cross-sectional and [[self-report-measures|self-reported]], no behavioral trace data accompany the appraisals.
+- No external criterion variables were measured, so convergent validity against established technostress, AI-anxiety, or teacher-stress instruments, and predictive validity for [[burnout|burnout]], avoidance, [[well-being|well-being]], or GenAI use, remain untested; and because the analyses are cross-sectional and [[self-report-measures|self-reported]], no behavioral trace data accompany the appraisals.
 - The confirmatory model required eight post-hoc residual covariances and was evaluated on the same data that motivated them, so its fit statistics are optimistic and independent replication is needed before the structure counts as confirmed.
 - The reduction from 65 to 33 items involved raising the loading threshold during analysis and prioritizing some items within the same criterion, decisions that capitalize on sample-specific characteristics; extraction used principal component analysis with orthogonal rotation rather than a common-factor method with oblique rotation.
 - The sample was drawn purposively from one professional learning community whose members had received GenAI training since 2023, and included 174 pre-service teachers, so the mean levels should be read as those of GenAI-trained, community-affiliated teachers rather than Chinese K-12 teachers generally.

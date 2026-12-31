@@ -1,7 +1,7 @@
 ---
 title: "From scoring to explanations: Evaluating SHAP and LLM rationales for rubric-based teaching quality assessment"
 created: "2026-08-21T08:00:00-04:00"
-updated: "2026-12-15T17:42:00-05:00"
+updated: "2026-12-31T13:10:00-05:00"
 type: article
 foundations: [teacher-role]
 technology: [educational-nlp, learning-analytics, llm]
@@ -30,7 +30,7 @@ ai_assist:
 
 ## What this means for practice
 
-- **Instructors.** Prefer principled attribution over LLM free-text rationales when a score must be justified: for high-stakes [[automated-assessment|automated assessment]], SHAP-style attribution identifies which sentences drive a score more faithfully than an LLM's self-explanation, which can be persuasive yet unfaithful to the underlying computation.
+- **Instructors.** Prefer principled attribution over LLM free-text rationales when a score must be justified: for high-stakes [[automated-assessment|automated assessment]], SHAP-style attribution identifies which sentences drive a score more faithfully than an LLM's [[self-explanation|self-explanation]], which can be persuasive yet unfaithful to the underlying computation.
 - **Instructors.** Validate any explanation method before trusting it by removing its top-ranked sentences and measuring how the predicted score changes, then checking whether the explanations hold up across model families.
 - **Instructors.** Pair transparent scoring with human interpretability — surface the specific dialogue sentences behind a quality rating so the shift "from what (the score) to why (the reasoning)" produces actionable [[feedback|feedback]] and builds [[trust|trust]].
 

@@ -1,7 +1,7 @@
 ---
 title: "Empowerment or Cognitive Surrender? A SEM Analysis of AI-Reliance, Cognitive Offloading and Epistemic Agency among the University Students"
 created: "2026-12-23T09:00:02-05:00"
-updated: "2026-12-23T09:00:02-05:00"
+updated: "2026-12-31T13:10:00-05:00"
 published: "2026-11"
 type: article
 authors: ["Abdul Ahad Roshan Saeed", "Syed Noman Shah", "Nasrullah", "Muhammad Noman", "Warda Nadeem"]
@@ -52,7 +52,7 @@ Three structural paths and one mediation test carried the results. AI reliance h
 Students who used AI more offloaded more, and students who offloaded more scored slightly higher on agency rather than lower.
 
 ## Against the deficit reading
-Most of the discussion addresses why these results conflict with studies that found the opposite. Work linking AI dependence to weaker [[critical-thinking|critical thinking]], including a finding that heavier reliance on AI-generated information lowered undergraduate agency, points the other way. The authors argue that both patterns can be real, depending on the kind of engagement. They draw on work distinguishing dependent offloading, where core thinking is handed over, from autonomous offloading, where the tool supports the learner's own reasoning. A positive offloading-to-agency path is therefore not a contradiction, since the scale captured a mixture of both kinds.
+Most of the discussion addresses why these results conflict with studies that found the opposite. Work linking [[ai-dependence|AI dependence]] to weaker [[critical-thinking|critical thinking]], including a finding that heavier reliance on AI-generated information lowered undergraduate agency, points the other way. The authors argue that both patterns can be real, depending on the kind of engagement. They draw on work distinguishing dependent offloading, where core thinking is handed over, from autonomous offloading, where the tool supports the learner's own reasoning. A positive offloading-to-agency path is therefore not a contradiction, since the scale captured a mixture of both kinds.
 
 The paper also cites evidence that structured chatbot use can be productive while unstructured use is not. Its reading is that [[cognitive-surrender|cognitive surrender]] is a possible trajectory rather than an automatic consequence of delegation. What separates the two, in this account, is whether students check, question and rework what the tool produces.
 

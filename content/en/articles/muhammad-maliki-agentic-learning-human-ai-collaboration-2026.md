@@ -1,7 +1,7 @@
 ---
 title: "From Intelligent Tutoring to Agentic Learning: Reconstructing Human–AI Collaboration in Next-Generation Educational Systems"
 created: "2026-11-30T06:24:33-05:00"
-updated: "2026-11-30T06:24:33-05:00"
+updated: "2026-12-31T13:10:00-05:00"
 type: article
 authors: ["Muhammad, Y.", "Maliki"]
 published: "2026"
@@ -40,7 +40,7 @@ An [[intelligent-tutoring|intelligent tutoring system]] decides most of the cons
 - **The five dimensions allocate control; they are not a feature list.** Learner-owned goals, dialogic cognitive scaffolding, adaptive orchestration, metacognitive regulation and accountable human governance each answer a different question about who decides what.
 - **Goal ownership is what keeps personalization visible.** Conventional tutors infer a learner state and select actions inside a designer-defined sequence; here the system may recommend objectives, diagnose gaps and suggest milestones, but students articulate, confirm and periodically reconsider the goals that steer the interaction.
 - **Dialogue is specified as a sequence, not a channel.** The AI elicits the learner's current understanding, offers hints or contrasting perspectives, requests justification, then supports synthesis — an order the authors say protects productive struggle and exposes misconceptions.
-- **Assistance is calibrated, then withdrawn.** Under the paper's principle of productive assistance, an early request for a complete solution is redirected toward hints, decomposition or self-explanation, while a genuinely blocked learner can receive stronger support. Metacognitive prompts are then reduced as competence grows.
+- **Assistance is calibrated, then withdrawn.** Under the paper's principle of productive assistance, an early request for a complete solution is redirected toward hints, decomposition or [[self-explanation|self-explanation]], while a genuinely blocked learner can receive stronger support. Metacognitive prompts are then reduced as competence grows.
 - **Verification is a task requirement rather than a warning.** Systems flag claims that need checking, students classify their confidence and cite evidence before an AI-assisted conclusion is accepted, so that fluent prose cannot stand in for warranted knowledge.
 - **Accountability is written as a boundary list.** Teachers and institutions retain curriculum, assessment conditions, safeguarding, data governance and high-stakes decisions; AI may recommend an intervention but may not autonomously set grades, progression, disciplinary action or sensitive learner classifications without meaningful human review.
 

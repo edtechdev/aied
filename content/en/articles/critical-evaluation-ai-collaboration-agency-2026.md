@@ -1,7 +1,7 @@
 ---
 title: "Critical evaluation in human–AI collaboration: a mixed-methods study of perceived AI literacy and student agency"
 created: "2026-12-08T09:15:00-05:00"
-updated: "2026-12-15T05:55:00-05:00"
+updated: "2026-12-31T13:10:00-05:00"
 type: article
 authors: ["Yang, J.", "Qiu, H.", "Feng, X.", "Wang, Z."]
 published: "2026-12-06"
@@ -44,7 +44,7 @@ source_depth: full text
 3. **Usefulness beliefs worked only through evaluation.** Perceived usefulness had a significant indirect association with agency but no significant direct one: believing AI helps mattered mainly for students who actually checked its output.
 4. **Encouragement weakened the literacy–evaluation link.** The interaction was negative, and teacher encouragement was associated with more evaluation only among students below the literacy mean, not above it.
 5. **Capability, not agency, tracked [[problem-solving]].** AI literacy was strongly associated with self-reported systematic problem-solving, whereas critical evaluation and collaborative agency showed no adjusted association.
-6. **Checking coexisted with dependence.** Critical evaluation was only weakly correlated with AI dependence before adjustment but became the sole negative adjusted predictor afterward, a suppression pattern: evaluation shares favorable AI beliefs with reliance but still pulls against it.
+6. **Checking coexisted with dependence.** Critical evaluation was only weakly correlated with [[ai-dependence|AI dependence]] before adjustment but became the sole negative adjusted predictor afterward, a suppression pattern: evaluation shares favorable AI beliefs with reliance but still pulls against it.
 7. **Students kept conclusions and delegated structure.** Twenty-five of 26 interviewees said AI supplied task structure while 22 kept the conclusion; 22 checked AI against external sources, but 20 also checked themselves against AI.
 
 ## Two constructs that surveys usually merge

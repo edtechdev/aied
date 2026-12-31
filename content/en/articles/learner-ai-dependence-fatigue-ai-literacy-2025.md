@@ -1,7 +1,7 @@
 ---
 title: "Learners’ AI dependence and critical thinking: The psychological mechanism of fatigue and the social buffering role of AI literacy"
 created: "2026-12-11T13:13:29-05:00"
-updated: "2026-12-15T05:55:00-05:00"
+updated: "2026-12-31T13:10:00-05:00"
 type: article
 doi: "10.1016/j.actpsy.2025.105725"
 published: "2025"
@@ -35,7 +35,7 @@ ai_assist:
 
 ## Key Findings
 
-1. **Heavier AI dependence went with weaker critical thinking.** Students who leaned more on AI scored lower on critical thinking, and the association held after accounting for gender and age.
+1. **Heavier [[ai-dependence|AI dependence]] went with weaker critical thinking.** Students who leaned more on AI scored lower on critical thinking, and the association held after accounting for gender and age.
 2. **Mental fatigue carried part of the link.** Dependent students reported more exhaustion, exhaustion predicted weaker thinking, and the connection between dependence and thinking weakened but did not disappear once fatigue was accounted for.
 3. **Information literacy softened the drop.** At the same level of dependence, students rating themselves stronger at finding and judging information scored higher on critical thinking.
 4. **Stronger literacy came with slower-rising fatigue.** At every level of dependence, less literate students reported more fatigue, and their fatigue climbed fastest as dependence increased.

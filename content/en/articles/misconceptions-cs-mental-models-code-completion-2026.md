@@ -1,7 +1,7 @@
 ---
 title: "Misconceptions in CS Students’ Mental Models of AI Code Completion Tools"
 created: "2026-12-07T09:10:00-05:00"
-updated: "2026-12-15T05:55:00-05:00"
+updated: "2026-12-31T13:10:00-05:00"
 type: article
 authors: ["Nabid, R. A.", "Hospet, M. R.", "MacNeil, S."]
 published: "2026-12-04"
@@ -64,7 +64,7 @@ The finding also bears on how [[critical-thinking|critical thinking]] is taught 
 ## Limitations
 
 - The study covers two courses at one R1 [[higher-ed|university]] (119 introductory Python students, 26 software design students), so the distribution of misconceptions elsewhere is unknown.
-- Responses came from four open-ended questions after a single LeetCode task, and the authors note that self-explanation reflects what students expressed rather than their complete understanding.
+- Responses came from four open-ended questions after a single LeetCode task, and the authors note that [[self-explanation|self-explanation]] reflects what students expressed rather than their complete understanding.
 - The paper is a two-page SIGCSE poster abstract; the codebook and full item wording are referenced externally rather than reproduced.
 - Weighted κ = 0.65 indicates substantial but imperfect agreement, and the ordinal coding may compress disagreement about severity.
 - The study measures beliefs only. It does not test whether correcting a misconception changes tool use or learning outcomes.

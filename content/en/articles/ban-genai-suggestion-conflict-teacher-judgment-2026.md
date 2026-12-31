@@ -1,7 +1,7 @@
 ---
 title: "When generative AI challenges teachers’ professional judgment: AI suggestion conflict and teaching decision deliberation through cognitive arousal and perceived risk"
 created: "2026-12-16T11:55:00-05:00"
-updated: "2026-12-16T11:55:00-05:00"
+updated: "2026-12-31T13:10:00-05:00"
 type: article
 authors: ["Ban, W.", "Chen, Y."]
 published: "2026-12-11"
@@ -32,7 +32,7 @@ ai_assist:
 verified: [citation, numbers]
 ---
 
-> **Synthesis:** Ban and Chen (2026) examine how teachers decide when [[generative-ai|generative AI]] suggestions conflict with their own professional judgment, and they reframe the question from whether to adopt AI to how professional decisions form. Their model reconstructs AIDUA, a [[technology-acceptance-model|technology adoption model]], adding AI suggestion conflict as a starting point and replacing performance and effort expectancy with professional judgment and perceived risk, generic emotion with cognitive arousal, and adoption intention with teaching decision deliberation. In a survey of 373 Chinese primary and secondary teachers who recalled a recent conflict, most proposed paths held: conflict was associated with stronger social influence perception and weaker hedonic motivation, appraisal was associated with cognitive arousal, and arousal with deliberation. Two paths did not hold, linking conflict to anthropomorphism and hedonic motivation to professional judgment. The authors treat the pattern as a cross-sectional, associative ordering rather than a causal mechanism, and argue that teachers can treat conflict as a prompt for professional reappraisal rather than automatic adoption or rejection.
+> **Synthesis:** Ban and Chen (2026) examine how teachers decide when [[generative-ai|generative AI]] suggestions conflict with their own professional judgment, and they reframe the question from whether to adopt AI to how professional decisions form. Their model reconstructs AIDUA, a [[technology-acceptance-model|technology adoption model]], adding AI suggestion conflict as a starting point and replacing performance and effort expectancy with professional judgment and perceived risk, generic emotion with cognitive arousal, and adoption intention with teaching decision deliberation. In a survey of 373 Chinese primary and secondary teachers who recalled a recent conflict, most proposed paths held: conflict was associated with stronger social influence perception and weaker hedonic motivation, appraisal was associated with cognitive arousal, and arousal with deliberation. Two paths did not hold, linking conflict to [[anthropomorphism|anthropomorphism]] and hedonic motivation to professional judgment. The authors treat the pattern as a cross-sectional, associative ordering rather than a causal mechanism, and argue that teachers can treat conflict as a prompt for professional reappraisal rather than automatic adoption or rejection.
 
 ## Key Findings
 

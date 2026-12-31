@@ -2,7 +2,7 @@
 title: "Artificial and Emotional Intelligence: Two Key Forces for Teachers' Professional Development in an Era of Uncertainty"
 doi: "10.3389/fpsyg.2026.1935683"
 created: "2026-09-16T11:00:00-04:00"
-updated: "2026-09-19T09:19:18-04:00"
+updated: "2026-12-31T13:10:00-05:00"
 type: article
 foundations: [ai-education, teacher-role]
 pedagogy: [well-being]
@@ -30,7 +30,7 @@ page_kind: [framework, evaluation]
 
 ## Study Design & Method
 
-This is a conceptual and critical synthesis, not an empirical study: there are no participants, instruments, or fitted models. The authors build their argument by drawing together several literatures — research on teacher well-being, emotional intelligence, [[social-emotional-learning|social-emotional learning]], burnout, school climate, trust, collaboration, and collective efficacy; work on [[ai-education|AI in education]], AI literacy, learning analytics, social chatbots, and emotional AI; and critical scholarship on datafication, affective surveillance, [[bias-mitigation|algorithmic bias]], and [[governance|governance]] — and then articulating them into a single theoretical proposition rather than testing it.
+This is a conceptual and critical synthesis, not an empirical study: there are no participants, instruments, or fitted models. The authors build their argument by drawing together several literatures — research on teacher well-being, emotional intelligence, [[social-emotional-learning|social-emotional learning]], [[burnout|burnout]], school climate, trust, collaboration, and collective efficacy; work on [[ai-education|AI in education]], AI literacy, learning analytics, social chatbots, and emotional AI; and critical scholarship on datafication, affective surveillance, [[bias-mitigation|algorithmic bias]], and [[governance|governance]] — and then articulating them into a single theoretical proposition rather than testing it.
 
 From that proposition they derive an operational framework: seven design conditions, each paired with the main risk it addresses, the institutional safeguard it requires, and possible outcome indicators. Relational densification is specified at three complementary levels of analysis — individual perceptions of being supported and able to seek help without stigma; dyadic and small-group quality of mentoring, [[peer-assessment|peer feedback]], and co-regulation; and organizational conditions such as protected collaboration time, sustained communities of practice, and formal separation between support and performance evaluation. The authors are explicit that the framework is a heuristic for design, implementation, and evaluation, and that the central causal claim — that AI-supported professional development strengthens these relational conditions — remains a hypothesis for future [[longitudinal-research|longitudinal]], comparative, participatory, and social-network research.
 

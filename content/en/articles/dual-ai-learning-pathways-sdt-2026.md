@@ -1,7 +1,7 @@
 ---
 title: "How high-school pressure and autonomy support are linked to dual AI learning pathways: A cross-contextual SEM analysis"
 created: "2026-09-01T10:00:00-04:00"
-updated: "2026-09-19T08:33:23-04:00"
+updated: "2026-12-31T13:10:00-05:00"
 type: article
 sources: ["raw/papers/dual-ai-learning-pathways-sdt-2026.md"]
 pedagogy: [self-determination-theory]
@@ -29,7 +29,7 @@ methods: [quantitative-research]
 - **Instructors.** Support [[self-determination-theory|autonomous motivation]] and planned trigger readiness explicitly, since these are the motivational and behavioral links that connect autonomy support to adaptive [[generative-ai|GenAI]] use.
 - **Administrators.** Treat incoming students' prior learning climate as intake information: it helps explain why GenAI use patterns diverge and where dependence risk is concentrated.
 - **Administrators.** Monitor compulsive dependence as a distinct outcome from constructive use, with its own antecedents, rather than treating all GenAI use as one behavior.
-- **Researchers.** Test the dual-pathway model — SDT-based motivational processes plus Hook-model engagement — as a joint explanation of productive and problematic AI use rather than studying either pathway alone.
+- **Researchers.** Test the dual-pathway model — SDT-based motivational processes plus Hook-model engagement — as a joint explanation of productive and [[ai-dependence|problematic AI use]] rather than studying either pathway alone.
 
 ## Limitations
 

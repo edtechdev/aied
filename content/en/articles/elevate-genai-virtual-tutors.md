@@ -1,7 +1,7 @@
 ---
 title: "ELEVATE: Designing Human-Centered GenAI Virtual Tutors for Scalable and Inclusive Education"
 created: "2026-07-02T04:33:04-04:00"
-updated: "2026-12-15T17:42:00-05:00"
+updated: "2026-12-31T13:10:00-05:00"
 type: article
 technology: [generative-ai, intelligent-tutoring, llm, personalized-learning, rag]
 ethics: [equity-in-ai-education]
@@ -47,7 +47,7 @@ ELEVATE is a framework plus a working reference prototype deployed in a real-wor
 - TTS synthesis dominated the pipeline. This was expected: it ran on the less powerful GPU with a library carrying no underlying optimizations, a deliberate choice prioritizing modularity and resource reuse over peak synthesis performance. TTS also showed a steeper growth trend and markedly higher dispersion attributable to utterance length and phonetic complexity.
 - GPU technologies from different generations coexisted within the same deployment without integration bottlenecks, supporting incremental hardware reuse rather than synchronized full-system replacement.
 - Stated limitations (technical discussion). End-to-end responsiveness is bounded by the heaviest stage on the least capable compute resource, so the baseline configuration may introduce delays on longer explanations — predictable and mitigable by provisioning a more capable on-prem server or dedicating accelerators to TTS. The in-memory conversation session lacks persistence, so continuity is lost after client restarts; adding persistence would introduce governance requirements around retention, consent, and access control. Even with multiple local servers, the queue system can become a bottleneck when serving many students concurrently, risking "noisy neighbor" effects without a queueing policy and admission-control limits.
-- Stated limitations (evaluation scope). No controlled user study was reported: the authors state that evaluating learning outcomes and socio-technical effects in real school settings remains future work. Embodiment can also create barriers for some learners, such as sensory sensitivities or discomfort with anthropomorphic agents, making its configuration a strong requirement.
+- Stated limitations (evaluation scope). No controlled user study was reported: the authors state that evaluating learning outcomes and socio-technical effects in real school settings remains future work. Embodiment can also create barriers for some learners, such as sensory sensitivities or discomfort with [[anthropomorphism|anthropomorphic]] agents, making its configuration a strong requirement.
 
 ## What this means for practice
 

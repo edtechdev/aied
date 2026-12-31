@@ -1,7 +1,7 @@
 ---
 title: "Personalized language learning with an LLM chatbot: effects of immediate vs. delayed corrective feedback"
 created: "2026-12-21T17:03:34-05:00"
-updated: "2026-12-21T17:03:34-05:00"
+updated: "2026-12-31T13:10:00-05:00"
 published: "2026-02-24"
 type: article
 authors: ["Alireza M. Kamelabad", "Beatrice Turano", "Mattias Lundin", "Gabriel Skantze"]
@@ -54,7 +54,7 @@ Combining a seven-point effectiveness rating with a ranking among seven assistiv
 
 ## A tutor learners turned into a person
 
-Responses showed heavy anthropomorphism. 56% described the chatbot as male and 31% assigned no gender; mean attributed age was 30.94 (s = 12.59), with 30 the modal choice. Asked what it was, 40% chose "A random person", 27.3% "Friend", and 10.9% "Teacher", while only 21.8% chose "A mobile application". Nearly 80% reported the feeling of conversing with a human. The system was introduced as "Alex" with no stated gender or age, a name the authors later noted carries a male association in Czech. Persona belongs inside [[personalized-learning]].
+Responses showed heavy [[anthropomorphism|anthropomorphism]]. 56% described the chatbot as male and 31% assigned no gender; mean attributed age was 30.94 (s = 12.59), with 30 the modal choice. Asked what it was, 40% chose "A random person", 27.3% "Friend", and 10.9% "Teacher", while only 21.8% chose "A mobile application". Nearly 80% reported the feeling of conversing with a human. The system was introduced as "Alex" with no stated gender or age, a name the authors later noted carries a male association in Czech. Persona belongs inside [[personalized-learning]].
 
 ## What this means for practice
 - **Instructors.** Treat real-time correction first as an engagement feature. It improved judgments of the tool without raising measured accuracy, so pair it with tasks that require reusing corrected forms.

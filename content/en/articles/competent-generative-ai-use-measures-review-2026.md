@@ -1,7 +1,7 @@
 ---
 title: "Beyond AI Literacy: A Structured Review and Exploratory Meta-Analysis of Measures for Competent Generative-AI Use"
 created: "2026-09-15T10:30:00-04:00"
-updated: "2026-12-15T17:42:00-05:00"
+updated: "2026-12-31T13:10:00-05:00"
 type: article
 foundations: [ai-literacy, cognitive-offloading]
 technology: [human-in-the-loop-ai]
@@ -35,7 +35,7 @@ ai_assist:
 7. AICOS covers 51 items across Apply, Create, Detect, [[ethics|ethics]], Generative and Understand AI dimensions, with good internal consistency and composite reliability in 514 German-speaking adults, and it correlates strongly with another objective knowledge measure while barely correlating with MAILS subjective AI literacy.
 8. AICOS-S reduces the objective test to a short set of items, supplies norms from a large German-speaking sample, and fits a single dimension well, placing the population median near the middle of the scale with defined percentile cut points.
 9. Critical oversight has become measurable: the 13-item [[critical-thinking|Critical Thinking]] in AI Use Scale was developed across six studies with 1,341 participants, and higher scores predicted more frequent and varied verification strategies and greater accuracy in judging claim veracity in a naturalistic GPT-powered fact-checking task.
-10. Reliance, trust and dependency are distinct targets — the GenAI Reliance Behaviors Scale validated reflective, cautious, thoughtless and collaborative factors across exploratory responses and a confirmatory holdout, whereas the Generative AI Dependency Scale showed a three-factor maladaptive structure with strong reliability and stable retest scores across six studies, and TIAS/S-TIAS quantify trust rather than competent reliance.
+10. Reliance, trust and dependency are distinct targets — the GenAI Reliance Behaviors Scale validated reflective, cautious, thoughtless and collaborative factors across exploratory responses and a confirmatory holdout, whereas the Generative [[ai-dependence|AI Dependency Scale]] showed a three-factor maladaptive structure with strong reliability and stable retest scores across six studies, and TIAS/S-TIAS quantify trust rather than competent reliance.
 
 ## Four Measurement Domains, Ordered by Proximity to Work
 

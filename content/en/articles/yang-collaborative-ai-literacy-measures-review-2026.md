@@ -1,7 +1,7 @@
 ---
 title: "Refining Collaborative AI Literacy: A Systematic Review of Human–AI Collaboration Competency and AI Literacy Measures"
 created: "2026-11-07T10:06:57-05:00"
-updated: "2026-11-07T14:15:00-05:00"
+updated: "2026-12-31T13:10:00-05:00"
 type: article
 published: "2026"
 sources: ['raw/papers/yang-collaborative-ai-literacy-measures-review-2026.md']
@@ -43,7 +43,7 @@ The design follows PRISMA 2020. Five databases (Web of Science, Scopus, ERIC, Ps
 
 ## Collaboration at the edge of AI literacy scales
 
-The 17 instruments are a recognizable sample of the AI literacy literature: 11 measure AI literacy alone, one (S11) measures AI literacy and collaboration together, two measure AI empowerment, two AI acceptance, and one [[generative-ai|generative AI]] reliance. The [[self-report-measures|self-report]] format dominates. Nine studies built their scale by integrating more than three earlier instruments and six developed items anew, so the integrated scales carry earlier frameworks' blind spots forward. Where collaboration appears, it appears at the margins. S11 is the exception: its Collaborative Problem Solving sub-construct treats AI as a teammate, with items on coordinating roles, mediating conflicts, and evaluating AI contributions to team outcomes. S4 grouped collaboration, communication, social interaction, and anthropomorphic interaction across its affective and behavioral dimensions, but only GAI anthropomorphic interaction survived expert review. S8 validated a communication item under a "use" sub-construct and then deleted it. Placement is inconsistent across scales as well, with comparable items filed under "use" in one instrument and "autonomous learning" in another. Several studies that mention collaboration turn out to measure something else: using AI to improve communication among human teammates (S5, S9, S10, S15) is human-human [[collaborative-learning|collaboration]] facilitated by a tool, not collaboration with the tool.
+The 17 instruments are a recognizable sample of the AI literacy literature: 11 measure AI literacy alone, one (S11) measures AI literacy and collaboration together, two measure AI empowerment, two AI acceptance, and one [[generative-ai|generative AI]] reliance. The [[self-report-measures|self-report]] format dominates. Nine studies built their scale by integrating more than three earlier instruments and six developed items anew, so the integrated scales carry earlier frameworks' blind spots forward. Where collaboration appears, it appears at the margins. S11 is the exception: its Collaborative Problem Solving sub-construct treats AI as a teammate, with items on coordinating roles, mediating conflicts, and evaluating AI contributions to team outcomes. S4 grouped collaboration, communication, social interaction, and [[anthropomorphism|anthropomorphic]] interaction across its affective and behavioral dimensions, but only GAI anthropomorphic interaction survived expert review. S8 validated a communication item under a "use" sub-construct and then deleted it. Placement is inconsistent across scales as well, with comparable items filed under "use" in one instrument and "autonomous learning" in another. Several studies that mention collaboration turn out to measure something else: using AI to improve communication among human teammates (S5, S9, S10, S15) is human-human [[collaborative-learning|collaboration]] facilitated by a tool, not collaboration with the tool.
 
 ## Tool use, joint work, and where the boundary falls
 

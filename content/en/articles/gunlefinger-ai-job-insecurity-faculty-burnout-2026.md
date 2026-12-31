@@ -1,7 +1,7 @@
 ---
 title: "Artificial intelligence related job insecurity is associated with burnout among higher education faculty"
 created: "2026-12-31T09:30:00-05:00"
-updated: "2026-12-31T09:30:00-05:00"
+updated: "2026-12-31T13:10:00-05:00"
 published: "2026-12-16"
 type: article
 authors: ["Amanda C. Gunlefinger", "Jenna K. Rieder", "Hannah Meyer Schapiro", "Julian A. Harris"]
@@ -33,7 +33,7 @@ source_depth: full text
 verified: [citation, numbers]
 ---
 
-> **Synthesis:** Gunlefinger et al. (2026) examine associations between faculty AI attitudes, AI usage, and burnout. In a cross-sectional survey of 141 higher education faculty who attended AI-focused professional development workshops, AI-related job insecurity was associated with greater emotional exhaustion and lower personal accomplishment.
+> **Synthesis:** Gunlefinger et al. (2026) examine associations between faculty AI attitudes, AI usage, and [[burnout|burnout]]. In a cross-sectional survey of 141 higher education faculty who attended AI-focused professional development workshops, AI-related job insecurity was associated with greater emotional exhaustion and lower personal accomplishment.
 
 ## Key Findings
 
@@ -49,9 +49,9 @@ The study surveyed 141 higher education faculty who attended AI-focused professi
 
 ## What this means for practice
 
-- **Administrators.** Treat AI-related job insecurity as a [[burnout|burnout]] risk and a [[well-being|well-being]] concern, not only a communication problem; uncertainty about role and status may reduce faculty well-being.
+- **Administrators.** Treat AI-related job insecurity as a burnout risk and a [[well-being|well-being]] concern, not only a communication problem; uncertainty about role and status may reduce faculty well-being.
 - **Faculty developers.** Pair AI training with support for professional identity, workload, and control rather than focusing only on tool skills.
-- **Researchers.** Use longitudinal designs to test whether job insecurity precedes [[burnout|burnout]] and whether institutional support buffers the association.
+- **Researchers.** Use longitudinal designs to test whether job insecurity precedes burnout and whether institutional support buffers the association.
 
 ## Limitations
 

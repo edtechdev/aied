@@ -1,7 +1,7 @@
 ---
 title: "Social robots for education: a global analysis of deployments in real scenarios"
 created: "2026-12-21T12:27:59-05:00"
-updated: "2026-12-21T12:27:59-05:00"
+updated: "2026-12-31T13:10:00-05:00"
 published: "2026-04-06"
 type: article
 authors: ["Iliana Ferrer", "Laura Aymerich-Franch"]
@@ -42,7 +42,7 @@ verified: [citation, numbers]
 
 ## Building the map
 
-The study uses a documentary research method: the authors searched online and reviewed over a thousand papers, reports, media articles, blogs, corporate case studies, and official websites. Data collection ran from May 2020 to May 2021, and inclusion criteria required physically embodied robots with at least minimal anthropomorphic features, verbal or non-verbal communication, some autonomy, and minimal movement; a few teleoperated avatars were admitted. Because deployments cannot be enumerated globally, sampling was strategic and non-probabilistic, so the 206 cases are a traceable set rather than a census. Each case was coded by robot model, area, country, content type, role, and task. The authors extracted 43 robot models, 16 distinct functions, and six roles: teacher, teaching assistant, tutor, psychological assistant, peer, and patient simulator.
+The study uses a documentary research method: the authors searched online and reviewed over a thousand papers, reports, media articles, blogs, corporate case studies, and official websites. Data collection ran from May 2020 to May 2021, and inclusion criteria required physically embodied robots with at least minimal [[anthropomorphism|anthropomorphic]] features, verbal or non-verbal communication, some autonomy, and minimal movement; a few teleoperated avatars were admitted. Because deployments cannot be enumerated globally, sampling was strategic and non-probabilistic, so the 206 cases are a traceable set rather than a census. Each case was coded by robot model, area, country, content type, role, and task. The authors extracted 43 robot models, 16 distinct functions, and six roles: teacher, teaching assistant, tutor, psychological assistant, peer, and patient simulator.
 
 ## Functions by setting
 

@@ -1,7 +1,7 @@
 ---
 title: "Generative AI dependency and subjective academic wellbeing among Chinese university students: the mediating role of academic procrastination and the moderating role of AI literacy"
 created: "2026-12-21T20:43:48-05:00"
-updated: "2026-12-21T20:43:48-05:00"
+updated: "2026-12-31T13:10:00-05:00"
 published: "2026-12-14"
 type: article
 authors: ["Hongyan Wu", "Shengjun Xiao", "Fang Zhang", "Yiyue Yao", "Xiaoling Zhang"]
@@ -33,7 +33,7 @@ verified: [citation, numbers]
 
 ## Key Findings
 
-1. Generative AI dependency was associated with lower subjective academic wellbeing among the students surveyed.
+1. Generative [[ai-dependence|AI dependency]] was associated with lower subjective academic wellbeing among the students surveyed.
 2. Generative AI dependency was associated with higher academic procrastination.
 3. Academic procrastination was associated with lower subjective academic wellbeing.
 4. Procrastination carried part of the negative association between dependency and wellbeing, while a direct negative association remained.

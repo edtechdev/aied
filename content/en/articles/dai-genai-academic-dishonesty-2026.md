@@ -1,7 +1,7 @@
 ---
 title: "To cheat or not to cheat? Examining undergraduate students' use of generative AI and academic dishonesty"
 created: "2026-11-09T09:21:50-05:00"
-updated: "2026-12-16T03:20:22-05:00"
+updated: "2026-12-31T13:10:00-05:00"
 type: article
 page_kind: [evaluation]
 research_method: [survey, interviews]
@@ -43,7 +43,7 @@ assessment: [academic-integrity]
 ## Key Findings
 
 1. **Dishonesty was common among intensive users.** The three-item measure averaged 4.74 on a 1–7 scale; 50.1% of students scored 5 or higher and 81.2% at or above 4, while 68.1% used GenAI at least daily.
-2. **AI dependence was the strongest predictor of dishonesty.** Students who leaned on the tool most were the most likely to report dishonest use, and the link held across stricter screens for careless responding.
+2. **[[ai-dependence|AI dependence]] was the strongest predictor of dishonesty.** Students who leaned on the tool most were the most likely to report dishonest use, and the link held across stricter screens for careless responding.
 3. **Dispositions fed dependence rather than acting on dishonesty directly.** Impulsivity, fear of missing out and trust in AI all predicted heavier reliance. Trust also kept a direct route to dishonesty, which fits a student who believes the tool is accurate enough to delegate to on a single occasion.
 4. **Felt agency did not protect integrity.** Agency was distinct from dependence and essentially uncorrelated with it, it did not weaken the dependence–dishonesty link, and it was weakly but positively associated with dishonesty.
 5. **Matching students on agency left the gap intact.** Among students above the 75th percentile of felt agency, the bottom- and top-quartile dependence groups sat almost on top of each other on agency (6.82 and 6.78) yet 2.89 points apart on dishonesty (3.64 against 6.53). Feeling in command clearly did not restrain the students who relied on the tool most.

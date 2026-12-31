@@ -2,7 +2,7 @@
 title: "Ethical generative AI use in higher education: An action research study using the Think Aloud method"
 doi: "10.1002/jcal.70352"
 created: "2026-10-12T11:05:00-04:00"
-updated: "2026-10-12T11:05:00-04:00"
+updated: "2026-12-31T13:10:00-05:00"
 type: article
 foundations: [ai-literacy]
 technology: [generative-ai]
@@ -37,7 +37,7 @@ The exploratory mixed-methods action-research study ran in a [[design-thinking|d
 - **Critical evaluation stayed surface-level for many students.** Despite progress, "students' evaluation of AI-generated content often remained at a surface level" — students identified basic weaknesses ("too general," "missing details," "not fully aligned with the course requirements," "inaccurate or inconsistent") but observation notes indicated continued heavy dependence on AI. The pattern was strongest among students requiring additional support.
 - **Survey perceptions were moderately positive across three constructs.** Self-reported metacognitive awareness scored highest, followed by critical evaluation of AI-generated content and ethical AI use — but the single post-intervention administration means these are perceived development, not measured pre-post change.
 - **The awareness–ethics correlation is methodologically entangled.** The exploratory correlation between perceived metacognitive awareness and self-reported ethical AI use was interpreted cautiously because both constructs were measured through the same post-intervention self-report survey — common-method variance limits what the association can show.
-- **Over-reliance has two faces.** The authors frame student AI dependence as not automatically misuse: over-reliance risks [[cognitive-offloading|cognitive offloading]] and reduced independent thinking, but students who lack confidence, language fluency, or academic experience may use AI because they need support — the pedagogical challenge is distinguishing risk from need.
+- **Over-reliance has two faces.** The authors frame student [[ai-dependence|AI dependence]] as not automatically misuse: over-reliance risks [[cognitive-offloading|cognitive offloading]] and reduced independent thinking, but students who lack confidence, language fluency, or academic experience may use AI because they need support — the pedagogical challenge is distinguishing risk from need.
 - **Process-based ethics over compliance.** The paper's framing positions Think Aloud within a shift "from reactive compliance toward process-based ethics" — an internal, metacognitive framework in which moral agency remains with the learner throughout the task, against the detection-and-punishment models dominant in academic-integrity policy.
 
 ## What this means for practice

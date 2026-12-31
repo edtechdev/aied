@@ -2,7 +2,7 @@
 title: "Helpful or harmful? Generative AI dependence, self-reported critical thinking disposition, and self-perceived employability among business students"
 doi: "10.3389/feduc.2026.1885990"
 created: "2026-09-23T12:30:00-04:00"
-updated: "2026-09-23T12:30:00-04:00"
+updated: "2026-12-31T13:10:00-05:00"
 type: article
 foundations: [cognitive-offloading, critical-thinking]
 pedagogy: [career-development-and-readiness, student-ai-interaction]
@@ -28,7 +28,7 @@ reviewed_by: [editor]
 
 ---
 
-> **Synthesis:** Shojaei, Armosh, Lihe, Hamacha, and Labib (2026) survey 412 undergraduate business students in Oman to ask whether [[generative-ai|generative AI]] use supports or undercuts learning and [[career-development-and-readiness|career readiness]]. Using [[quantitative-research|PLS-SEM]] as the primary estimator, with CB-SEM as a robustness check, they find that GenAI use is strongly and positively associated with GenAI dependence and, more modestly, with self-perceived employability, while its adjusted association with self-reported [[critical-thinking|critical thinking]] disposition is positive even though the raw correlation is close to zero. GenAI dependence, modeled as both outcome and boundary condition, is negatively associated with both outcomes, and more strongly with critical-thinking disposition than with employability, and it weakens the links from use to those outcomes. The authors read this as support for [[student-ai-interaction|reflective augmentation]] over substitutive reliance, making the quality of use, not its frequency, the actionable target.
+> **Synthesis:** Shojaei, Armosh, Lihe, Hamacha, and Labib (2026) survey 412 undergraduate business students in Oman to ask whether [[generative-ai|generative AI]] use supports or undercuts learning and [[career-development-and-readiness|career readiness]]. Using [[quantitative-research|PLS-SEM]] as the primary estimator, with CB-SEM as a robustness check, they find that GenAI use is strongly and positively associated with [[ai-dependence|GenAI dependence]] and, more modestly, with self-perceived employability, while its adjusted association with self-reported [[critical-thinking|critical thinking]] disposition is positive even though the raw correlation is close to zero. GenAI dependence, modeled as both outcome and boundary condition, is negatively associated with both outcomes, and more strongly with critical-thinking disposition than with employability, and it weakens the links from use to those outcomes. The authors read this as support for [[student-ai-interaction|reflective augmentation]] over substitutive reliance, making the quality of use, not its frequency, the actionable target.
 
 ## Key Findings
 

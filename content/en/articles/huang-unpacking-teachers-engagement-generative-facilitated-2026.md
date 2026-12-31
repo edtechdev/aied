@@ -1,7 +1,7 @@
 ---
 title: "Unpacking teachers’ engagement in generative AI-facilitated workplace learning: insights from the AIDUA model"
 created: "2026-12-21T18:29:21-05:00"
-updated: "2026-12-21T18:29:21-05:00"
+updated: "2026-12-31T13:10:00-05:00"
 published: "2026-02-11"
 type: article
 authors: ["Xianhan Huang", "Chun Lai", "Huan Song", "Mingyao Sun"]
@@ -29,7 +29,7 @@ ai_assist:
 source_depth: full text
 verified: [citation, numbers]
 ---
-> **Synthesis:** Huang et al. (2026) test whether the Artificial Intelligence Device Use Acceptance (AIDUA) model explains how teachers take up [[generative-ai|generative AI]] in their own professional learning, which they call GenAI-facilitated workplace learning. Using a cross-sectional [[quantitative-research|survey]] of 225 [[primary-education|primary school]] teachers in mainland China, they fit a structural model running from primary appraisal (social influence, hedonic motivation, anthropomorphism) through expectancy beliefs and emotion to reported engagement. Hedonic motivation is the strongest driver, ahead of performance and effort expectancy, and emotion carries part of its effect. Anthropomorphism raises both expectancy beliefs yet has a negative direct association with engagement. Effort expectancy turns positive, against the hypothesis, which the authors attribute to an early-adopter sample exploring a new tool without institutional mandates. The contribution is evidence that [[technology-acceptance-model|technology adoption models]] built for routine information systems miss affective and humanlike features, and that [[teacher-ai-competency|teacher AI competency]] programs should treat [[professional-training|workplace learning]] as a distinct target, sustained through [[self-directed-learning|self-directed]] exploration. The design is cross-sectional and self-reported, so the paths describe association among perceptions.
+> **Synthesis:** Huang et al. (2026) test whether the Artificial Intelligence Device Use Acceptance (AIDUA) model explains how teachers take up [[generative-ai|generative AI]] in their own professional learning, which they call GenAI-facilitated workplace learning. Using a cross-sectional [[quantitative-research|survey]] of 225 [[primary-education|primary school]] teachers in mainland China, they fit a structural model running from primary appraisal (social influence, hedonic motivation, [[anthropomorphism|anthropomorphism]]) through expectancy beliefs and emotion to reported engagement. Hedonic motivation is the strongest driver, ahead of performance and effort expectancy, and emotion carries part of its effect. Anthropomorphism raises both expectancy beliefs yet has a negative direct association with engagement. Effort expectancy turns positive, against the hypothesis, which the authors attribute to an early-adopter sample exploring a new tool without institutional mandates. The contribution is evidence that [[technology-acceptance-model|technology adoption models]] built for routine information systems miss affective and humanlike features, and that [[teacher-ai-competency|teacher AI competency]] programs should treat [[professional-training|workplace learning]] as a distinct target, sustained through [[self-directed-learning|self-directed]] exploration. The design is cross-sectional and self-reported, so the paths describe association among perceptions.
 
 ## Key Findings
 

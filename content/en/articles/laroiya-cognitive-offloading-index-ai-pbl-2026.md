@@ -3,7 +3,7 @@ title: "An adaptive cognitive offloading index for measuring student cognition i
 source_url: "https://doi.org/10.56879/ijbm.v5i4.225"
 doi: "10.56879/ijbm.v5i4.225"
 created: "2026-12-15T02:35:00-05:00"
-updated: "2026-12-15T05:55:00-05:00"
+updated: "2026-12-31T13:10:00-05:00"
 type: article
 sources: ['raw/papers/laroiya-cognitive-offloading-index-ai-pbl-2026.md']
 confidence: high
@@ -28,7 +28,7 @@ ai_assist:
     agent: hermes-agent
 ---
 
-> **Synthesis:** Laroiya (2026) asks whether the interaction logs that [[learning-analytics|learning analytics]] already collects can show when [[generative-ai|generative AI]] helps students think in [[project-based-learning|project-based]] [[cs-education|programming]] work and when it thinks for them. Using five years of records from [[graduate-education|postgraduate]] [[information-technology|information technology]] students at one institution, the paper derives indicators of AI dependency, [[cognitive-offloading|offloading]], prompt efficiency, learning depth and attention, then proposes an adaptive index that learns dynamic weights instead of fixing them. Higher dependency and offloading went with lower independent thinking and lower learning depth, while moderate offloading was associated with the best outcomes; the amount of AI use was only weakly related to offloading, so how students used the tool counted for more than how much. The adaptive index predicted project completion more accurately than the fixed index. Learning depth is partly calculated from AI dependency, however, so part of that association is mechanical, and the evidence is correlational and drawn from one institution.
+> **Synthesis:** Laroiya (2026) asks whether the interaction logs that [[learning-analytics|learning analytics]] already collects can show when [[generative-ai|generative AI]] helps students think in [[project-based-learning|project-based]] [[cs-education|programming]] work and when it thinks for them. Using five years of records from [[graduate-education|postgraduate]] [[information-technology|information technology]] students at one institution, the paper derives indicators of [[ai-dependence|AI dependency]], [[cognitive-offloading|offloading]], prompt efficiency, learning depth and attention, then proposes an adaptive index that learns dynamic weights instead of fixing them. Higher dependency and offloading went with lower independent thinking and lower learning depth, while moderate offloading was associated with the best outcomes; the amount of AI use was only weakly related to offloading, so how students used the tool counted for more than how much. The adaptive index predicted project completion more accurately than the fixed index. Learning depth is partly calculated from AI dependency, however, so part of that association is mechanical, and the evidence is correlational and drawn from one institution.
 
 ## Key Findings
 

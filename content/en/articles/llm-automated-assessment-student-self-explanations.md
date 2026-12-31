@@ -1,7 +1,7 @@
 ---
 title: Exploring the Effectiveness of Using LLMs for Automated Assessment of Student Self Explanations in Programming Education
 created: "2026-05-23T04:33:04-04:00"
-updated: "2026-12-15T17:42:00-05:00"
+updated: "2026-12-31T13:10:00-05:00"
 type: article
 pedagogy: [metacognition, scaffolding, self-regulated-learning]
 technology: [llm]
@@ -40,7 +40,7 @@ This work extends the [[automated-assessment|Automated Grading]] landscape by ad
 - **Software developers.** Score open-ended self-explanations with an [[llm|LLM]]-as-judge rather than semantic similarity: LLM Behavior reached F1 = 0.98 and accuracy = 0.96, against F1 = 0.69 and accuracy = 0.6 for Deep Tutor and F1 = 0.7 and accuracy = 0.61 for RoBERTa.
 - **Software developers.** Define correctness in the prompt and match it to how students actually explain code: the construction-based variant underperformed (F1 = 0.89, accuracy = 0.8) because the student explanations described "syntax and code behavior" and omitted the context of the line within the rest of the program.
 - **Designers.** Optimize automated scoring for false negatives when students see the result, since the best LLM Behavior fold on the test sets produced TP=357, FP=5, FN=1, TN=2, and a correct explanation scored incorrect is what frustrates students who know they are right.
-- **Instructors.** Check class balance before trusting a self-explanation benchmark: the SelfCode2.0 subset used here held 1794 correct explanations against only 60 incorrect ones, so the balanced test set had to be completed with synthetically generated negative examples.
+- **Instructors.** Check class balance before trusting a [[self-explanation|self-explanation]] benchmark: the SelfCode2.0 subset used here held 1794 correct explanations against only 60 incorrect ones, so the balanced test set had to be completed with synthetically generated negative examples.
 
 ## Limitations
 

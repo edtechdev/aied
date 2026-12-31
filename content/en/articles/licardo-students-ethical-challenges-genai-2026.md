@@ -1,7 +1,7 @@
 ---
 title: "From Plagiarism to Critical Thinking: How Students at Different Educational Levels Perceive the Ethical Challenges of Generative AI"
 created: "2026-11-21T08:20:00-05:00"
-updated: "2026-12-15T15:30:00-05:00"
+updated: "2026-12-31T13:10:00-05:00"
 type: article
 published: "2026"
 discipline: [learning sciences]
@@ -36,7 +36,7 @@ ai_assist:
 - **Most items separated the three groups.** Significant differences emerged for 17 of the 18 challenges; the only exception was perceived negative effects of AI on students' social and emotional development, where the group means were nearly identical.
 - **University students rated every ethical issue as more important.** All ten ethical challenges drew higher mean importance ratings from university students than from either younger group.
 - **The widest gaps concerned evaluating and trusting output.** Lack of critical evaluation showed the largest separation (university 3.33 against primary 2.09 on the four-point scale), followed by [[academic-integrity|plagiarism]] (3.09 against 1.99) and false or inaccurate AI-generated information (3.42 against 2.46).
-- **The two younger groups often looked alike.** Primary and secondary students did not differ significantly for intellectual property, bias and unfairness, data privacy, anthropomorphism, or negative societal impacts; their ratings diverged on critical evaluation, plagiarism, misinformation, dependence on AI, and environmental impacts.
+- **The two younger groups often looked alike.** Primary and secondary students did not differ significantly for intellectual property, bias and unfairness, data privacy, [[anthropomorphism|anthropomorphism]], or negative societal impacts; their ratings diverged on critical evaluation, plagiarism, misinformation, dependence on AI, and environmental impacts.
 - **Educational level carried the composite score.** Adding educational level to a model already containing gender and two self-report measures raised explained variance from about 7% to 22.4%, an increment of 15.3 percentage points.
 - **Self-reported AI knowledge did not.** Neither self-rated knowledge of AI use nor perceived familiarity with generative AI was significantly associated with ethical importance in the final model, and the gender association shrank once educational level was included.
 

@@ -1,7 +1,7 @@
 ---
 title: "The impact of cognitive outsourcing to generative AI on teachers’ professional identity and teaching innovation behavior: evidence from technology anxiety and occupational self-efficacy"
 created: "2026-12-16T11:55:00-05:00"
-updated: "2026-12-16T11:55:00-05:00"
+updated: "2026-12-31T13:10:00-05:00"
 type: article
 published: "2026-12-11"
 authors: ["Yu, Q.", "Ma, K."]
@@ -42,7 +42,7 @@ verified: [citation, numbers]
 3. **Appraisal variables split across two psychological states.** Perceived ownership was associated with lower technology anxiety and higher occupational self-efficacy, while metacognitive laziness showed the opposite pattern with both states.
 4. **Anxiety and efficacy related oppositely to professional outcomes.** Technology anxiety was associated with weaker professional identity and teaching innovation behavior, while occupational self-efficacy was associated with stronger scores on both outcomes.
 5. **Two pathways carried comparable associations.** Outsourcing was associated with both outcomes through an ownership route and a metacognitive route, and the difference between their strengths was not significant.
-6. **Attitudinal antecedents were weaker than outsourcing.** Social influence, hedonic motivation, and anthropomorphism showed smaller associations with cognitive appraisal than cognitive outsourcing did, and one hypothesized ownership path was not supported.
+6. **Attitudinal antecedents were weaker than outsourcing.** Social influence, hedonic motivation, and [[anthropomorphism|anthropomorphism]] showed smaller associations with cognitive appraisal than cognitive outsourcing did, and one hypothesized ownership path was not supported.
 
 ## From technology acceptance to cognitive delegation
 

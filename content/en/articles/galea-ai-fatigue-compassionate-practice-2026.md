@@ -1,7 +1,7 @@
 ---
 title: "From AI fatigue to compassionate practice: Building student AI literacy through continuous feedback and reflective practice"
 created: "2026-11-29T06:49:31-05:00"
-updated: "2026-12-15T15:30:00-05:00"
+updated: "2026-12-31T13:10:00-05:00"
 type: article
 authors: ["Galea, G.", "Cowling, M. A."]
 published: "2026"
@@ -47,7 +47,7 @@ Detection tools produce false positives and bias toward particular writing style
 
 ## What the redesign changed
 
-The legacy unit carried online delivery and take-home examinations inherited from the COVID period. Every task was judged high risk for AI dependency using a department-issued prompt for evaluating susceptibility to AI-assisted responses, and the design offered few feedback points.
+The legacy unit carried online delivery and take-home examinations inherited from the COVID period. Every task was judged high risk for [[ai-dependence|AI dependency]] using a department-issued prompt for evaluating susceptibility to AI-assisted responses, and the design offered few feedback points.
 
 The rebuild decomposed deliverables into smaller components with regular feedback. Ten weekly quizzes paired unit content with an AI literacy topic, running from an introduction to AI tools and prompt engineering basics to academic integrity and, finally, reflection and future skills. A Copilot prompting activity taught purposeful use, SIFT taught students to evaluate output, rubrics made feedback consistent, and a draft stage plus an oral presentation in Week 11 preceded the final report.
 

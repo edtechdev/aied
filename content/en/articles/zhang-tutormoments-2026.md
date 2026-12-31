@@ -1,7 +1,7 @@
 ---
 title: "When Help is Unhelpful: Evaluating AI Tutors for Productive Struggle"
 created: "2026-08-08T04:33:04-04:00"
-updated: "2026-09-19T11:14:39-04:00"
+updated: "2026-12-31T13:10:00-05:00"
 type: article
 foundations: [cognitive-offloading, teacher-role]
 pedagogy: [scaffolding]
@@ -25,7 +25,7 @@ methods: [ai-ed-evaluation, benchmark]
 - **Rigor is rarely pushed.** LMs rarely increase cognitive demand (e.g., asking students to explain a correct answer, generalize, or attempt independent variations) even when teacher annotations judge the student ready for it.
 - **Evaluation-aware [[prompt-engineering|prompting]] helps but doesn't fully fix it.** Prompts that explicitly describe the scaffolding/over-scaffolding/rigor trade-off substantially improve adaptability, but still reveal **large differences across frontier models** and concentrate behavior into a narrow set of tutor moves.
 - **Teacher grounding makes evaluation meaningful.** Unlike prior tutoring [[benchmark|benchmarks]] that always reward scaffolding or always penalize answer-giving, TutorMoments conditions evaluation on whether the *specific situation* calls for scaffolding or rigor — operationalizing [[desirable-difficulties|productive struggle]], the [[sociocultural-learning|zone of proximal development]], and desirable difficulty as evaluation criteria rather than abstract ideals.
-- **Two action directions, clearly defined.** Scaffolding makes content more accessible (breaking problems into chunks, guiding questions, examples); pushing for rigor increases cognitive demand (self-explanation, generalization, independent problem variations). Over-scaffolding occurs when a tutor reduces cognitive demand more than the situation requires.
+- **Two action directions, clearly defined.** Scaffolding makes content more accessible (breaking problems into chunks, guiding questions, examples); pushing for rigor increases cognitive demand ([[self-explanation|self-explanation]], generalization, independent problem variations). Over-scaffolding occurs when a tutor reduces cognitive demand more than the situation requires.
 - **An LM-based scoring pipeline validated against teachers.** The framework decomposes teacher and LM descriptions into atomic "facets" and classifies action direction and over-scaffolding, validated against human-annotated gold subsets — finding it harder to detect rigor pushes than scaffolding (rigor is a less well-attested behavior in LM tutoring).
 
 ## Why this matters for education

@@ -2,7 +2,7 @@
 title: "From Substitution to Scaffolding: Breaking the Self-Reinforcing Harm Cycle of AI in Education (and Beyond)"
 doi: "10.48550/arXiv.2608.17451"
 created: "2026-08-19T09:30:00-04:00"
-updated: "2026-09-19T09:38:08-04:00"
+updated: "2026-12-31T13:10:00-05:00"
 type: article
 foundations: [agency, ai-literacy, cognitive-offloading, critical-thinking, human-ai-collaboration, reducing-ai-misuse]
 pedagogy: [desirable-difficulties, scaffolding]
@@ -23,7 +23,7 @@ page_kind: [framework]
 
 The paper's central conceptual contribution is a unifying mechanism that treats the scattered harms of AI — usually discussed in isolation — as one interconnected, self-reinforcing cycle:
 
-- **Cognition:** [[cognitive-offloading|Cognitive offloading]] reduces the effortful reasoning that builds durable understanding; large-scale studies link high AI dependence to lower performance on [[critical-thinking|critical thinking]] assessments, mediated by offloading. This connects directly to the knowledge base's over-reliance literature (see [[cognitive-offloading|cognitive offloading]] and the associated articles on the speedup illusion and synthesis [[writing-education|writing]]).
+- **Cognition:** [[cognitive-offloading|Cognitive offloading]] reduces the effortful reasoning that builds durable understanding; large-scale studies link high [[ai-dependence|AI dependence]] to lower performance on [[critical-thinking|critical thinking]] assessments, mediated by offloading. This connects directly to the knowledge base's over-reliance literature (see [[cognitive-offloading|cognitive offloading]] and the associated articles on the speedup illusion and synthesis [[writing-education|writing]]).
 - **Agency:** convenience and persuasive outputs erode [[agency|agency]]; dependency undermines independent [[problem-solving|problem-solving]], and [[trust-calibration|overtrust]] leads students to accept AI output uncritically. The authors warn of **intellectual conformity** — ready-made answers nudging learners toward normative reasoning and standardized thought.
 - **Emotion:** reliance produces technostress, digital fatigue, AI guilt (feeling both assisted and inauthentic), and — for some — AI entitlement, a normative breakdown around effort and authorship.
 - **Ethics:** continuous data collection creates surveillance and power asymmetries; students' fear of being wrong suppresses experimentation and intellectual risk-taking. Notably, students in the corpus raised ethics mainly as **authorship and integrity** ("how can the school know they are originals and not just AI generated?") rather than [[privacy|privacy]].

@@ -2,7 +2,7 @@
 title: "AI-assisted autonomous learning and reduced academic accomplishment in vocational higher education: The mediating role of hardiness"
 doi: "10.3389/fpsyg.2026.1848291"
 created: "2026-08-13T05:23:56-04:00"
-updated: "2026-09-19T10:23:54-04:00"
+updated: "2026-12-31T13:10:00-05:00"
 type: article
 foundations: [cognitive-offloading]
 pedagogy: [motivation, self-regulated-learning]
@@ -23,7 +23,7 @@ audience: [instructors, institutions]
 - AI-assisted autonomous learning was negatively associated with hardiness and positively associated with reduced academic accomplishment among vocational college students.
 - Hardiness was negatively associated with reduced academic accomplishment and partially mediated the AI-learning → reduced-accomplishment relationship, with the indirect effect accounting for a substantial proportion of the total effect.
 - The study frames AI-assisted autonomous learning as a double-edged condition: it can support efficiency, information access, and personalized assistance, but may also reduce students' opportunities for independent thinking, effortful [[problem-solving|problem solving]], and the experience of self-generated mastery.
-- Reduced academic accomplishment — a core dimension of academic burnout reflecting negative self-evaluation of competence and [[learning-gains|learning effectiveness]] — was the focal outcome, particularly salient for vocational students whose confidence is tied to skill development and professional identity.
+- Reduced academic accomplishment — a core dimension of [[burnout|academic burnout]] reflecting negative self-evaluation of competence and [[learning-gains|learning effectiveness]] — was the focal outcome, particularly salient for vocational students whose confidence is tied to skill development and professional identity.
 - The authors call for studying AI beyond [[technology-acceptance-model|technology acceptance]] and learning efficiency, toward its associations with psychological resources and academic self-perception.
 
 ## Study Design & Method

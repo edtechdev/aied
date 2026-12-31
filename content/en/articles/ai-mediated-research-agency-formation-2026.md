@@ -2,7 +2,7 @@
 title: "AI-mediated research agency formation in higher education: Autonomy, self-efficacy and innovation in early-career scientific training"
 doi: "10.1016/j.caeai.2026.100674"
 created: "2026-09-20T08:15:50-04:00"
-updated: "2026-09-20T09:21:50-04:00"
+updated: "2026-12-31T13:10:00-05:00"
 type: article
 technology: [generative-ai]
 foundations: [agency, human-ai-collaboration]
@@ -13,7 +13,7 @@ confidence: high
 reviewed_by: [editor]
 ---
 
-> **Synthesis:** Han and Liu (2026) examined how [[generative-ai|generative AI]] reshapes the [[agency|agency]] of early-career researchers in doctoral and postdoctoral training. They define AI dependence as reliance on intelligent tools as the primary source of cognitive support in judgment-intensive research tasks, and read its risk as *epistemic delegation* — the transfer of problem framing, methodological choice, and interpretive authority to the system. Among 420 astronomy doctoral and postdoctoral researchers in China, dependence was negatively associated with research autonomy and research [[self-efficacy|self-efficacy]], both positively associated with innovative research behavior; supervisory support weakened the negative associations with autonomy and innovation, while the self-efficacy interaction fell short of significance. The study shifts the debate from AI-enabled productivity to AI-mediated researcher formation.
+> **Synthesis:** Han and Liu (2026) examined how [[generative-ai|generative AI]] reshapes the [[agency|agency]] of early-career researchers in doctoral and postdoctoral training. They define [[ai-dependence|AI dependence]] as reliance on intelligent tools as the primary source of cognitive support in judgment-intensive research tasks, and read its risk as *epistemic delegation* — the transfer of problem framing, methodological choice, and interpretive authority to the system. Among 420 astronomy doctoral and postdoctoral researchers in China, dependence was negatively associated with research autonomy and research [[self-efficacy|self-efficacy]], both positively associated with innovative research behavior; supervisory support weakened the negative associations with autonomy and innovation, while the self-efficacy interaction fell short of significance. The study shifts the debate from AI-enabled productivity to AI-mediated researcher formation.
 
 ## Key Findings
 

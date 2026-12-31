@@ -1,7 +1,7 @@
 ---
 title: "When university students’ insecurities drive them to rely excessively on Artificial Intelligence: Relationship between fear of failure, self-esteem, social support and ChatGPT dependence"
 created: "2026-12-21T05:01:26-05:00"
-updated: "2026-12-21T05:01:26-05:00"
+updated: "2026-12-31T13:10:00-05:00"
 published: "2026-07-31"
 type: article
 authors: ["Héctor Galindo-Domínguez", "Nahia Delgado", "Daniel Losada Iglesias", "Martín Sainz de la Maza"]
@@ -33,7 +33,7 @@ verified: [citation, numbers]
 > **Synthesis:** Galindo-Domínguez et al. (2026) used a cross-sectional [[quantitative-research|quantitative survey]] of education students at the [[higher-ed|University of the Basque Country]] to test whether [[anxiety-and-stress|fear of failure]] and [[well-being|self-esteem]] predict dependence on [[conversational-ai|ChatGPT]], and whether support from peers and teachers buffers that pathway. Participants completed [[self-report-measures|self-report scales]] for all five constructs, and the authors estimated a moderated mediation model. None of the four hypotheses held: fear of failure and self-esteem did not predict dependence on [[generative-ai|generative AI]], self-esteem did not mediate, and peer and teacher support did not moderate the indirect path. The one suggestive correlation ran against the buffering account: peer support rose with dependence rather than falling. The authors read ChatGPT reliance as instrumental and efficiency-driven, a form of [[cognitive-offloading|cognitive offloading]] that does not track emotional vulnerability. They describe the result as a challenge to models of technology dependence built for older digital media, within the limits of a single-university, cross-sectional design.
 
 ## Key Findings
-1. **Fear of failure did not predict ChatGPT dependence:** the direct path was indistinguishable from zero.
+1. **Fear of failure did not predict [[ai-dependence|ChatGPT dependence]]:** the direct path was indistinguishable from zero.
 2. **Self-esteem did not predict ChatGPT dependence:** lower self-esteem was not associated with greater dependence, and mediation found no support.
 3. **Peer and teacher support did not moderate the model:** neither source changed the fear-of-failure or self-esteem paths.
 4. **Fear of failure and self-esteem were negatively correlated:** students reporting more fear of failure reported lower self-esteem.

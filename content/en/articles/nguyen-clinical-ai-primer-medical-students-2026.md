@@ -1,7 +1,7 @@
 ---
 title: "Clinical Applications of Artificial Intelligence and Large Language Models: A Practical Primer for Medical Students"
 created: "2026-12-26T06:10:00-05:00"
-updated: "2026-12-26T06:10:00-05:00"
+updated: "2026-12-31T13:10:00-05:00"
 published: "2026"
 type: article
 authors: ["Nolan Nguyen", "Laren D. Tan", "H. Bryant Nguyen"]
@@ -59,7 +59,7 @@ The primer separates three claims: the model can solve a diagnostic problem, the
 
 ## Documentation, research, and ethical guardrails
 
-The primer distinguishes virtual scribes, who are remote humans, from ambient AI scribes that draft notes from recorded encounters. A cited trial of 238 outpatient physicians found an ambient scribe cut note-writing time by 9.5% and improved reported burnout; a second found about 20 fewer minutes of notes per day. Reviews describe small, short-term studies, notes often need manual editing, and safety findings remain inconclusive, with no demonstrated effect on patient outcomes. Ambient systems can hallucinate vital details, omit context, or miss cues, so [[privacy|patient privacy]] and HIPAA safeguards matter. In research, they see value in protocol drafting, recruitment support, and hypothesis generation, bounded by TRIPOD+AI and CONSORT-AI. They note that authors must disclose model and version details and that AI tools are not authors.
+The primer distinguishes virtual scribes, who are remote humans, from ambient AI scribes that draft notes from recorded encounters. A cited trial of 238 outpatient physicians found an ambient scribe cut note-writing time by 9.5% and improved reported [[burnout|burnout]]; a second found about 20 fewer minutes of notes per day. Reviews describe small, short-term studies, notes often need manual editing, and safety findings remain inconclusive, with no demonstrated effect on patient outcomes. Ambient systems can hallucinate vital details, omit context, or miss cues, so [[privacy|patient privacy]] and HIPAA safeguards matter. In research, they see value in protocol drafting, recruitment support, and hypothesis generation, bounded by TRIPOD+AI and CONSORT-AI. They note that authors must disclose model and version details and that AI tools are not authors.
 
 Ethically, the authors name six implementation barriers and stress [[automation-bias|automation bias]] and deskilling. Bias is traced to historical inequity, data imbalance, measurement choices, and labeling, with remedies in inclusive data, demographic audits, fairness metrics, monitoring, and [[bias-mitigation|bias mitigation]]. A closing code covers privacy, verification, transparency, research, documentation, prompting, and institutional policy; [[governance|governance]] must assign explicit responsibility for AI-related errors. They end by urging that AI literacy be developed longitudinally and that oversight remain [[human-ai-collaboration|human-centered]].
 

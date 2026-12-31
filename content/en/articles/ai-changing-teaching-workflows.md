@@ -1,7 +1,7 @@
 ---
 title: "How AI Is Changing Teaching Workflows."
 created: "2026-05-21T04:33:04-04:00"
-updated: "2026-12-16T03:20:22-05:00"
+updated: "2026-12-31T13:10:00-05:00"
 type: article
 foundations: [ai-literacy, educational-development, teacher-role]
 technology: [generative-ai]
@@ -24,7 +24,7 @@ ai_assist:
     agent: hermes-agent
 ---
 
-> **Synthesis:** Ler (2026) reports that AI saves teachers roughly 30% of lesson preparation time with no measurable quality loss — but whether that *reduces burnout* depends entirely on where the freed-up time goes. The key mechanism is **reallocation, not reduction**: teachers redirect saved hours toward higher-value instructional activities rather than simply pocketing time. This article synthesizes evidence from multiple controlled trials, large-scale conversation analysis, and [[qualitative-research|qualitative]] teacher studies to map the current state of AI in teaching workflows.
+> **Synthesis:** Ler (2026) reports that AI saves teachers roughly 30% of lesson preparation time with no measurable quality loss — but whether that *reduces [[burnout|burnout]]* depends entirely on where the freed-up time goes. The key mechanism is **reallocation, not reduction**: teachers redirect saved hours toward higher-value instructional activities rather than simply pocketing time. This article synthesizes evidence from multiple controlled trials, large-scale conversation analysis, and [[qualitative-research|qualitative]] teacher studies to map the current state of AI in teaching workflows.
 
 ## The Evidence Base
 

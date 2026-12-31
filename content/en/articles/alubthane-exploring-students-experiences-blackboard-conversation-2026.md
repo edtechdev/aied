@@ -1,7 +1,7 @@
 ---
 title: "Exploring students’ experiences with blackboard's AI conversation tool: a qualitative study based on the AIDUA model"
 created: "2026-12-20T19:12:38-05:00"
-updated: "2026-12-20T19:12:38-05:00"
+updated: "2026-12-31T13:10:00-05:00"
 published: "2026-05-29"
 type: article
 authors: ["Fawzia Omer Alubthane"]
@@ -29,7 +29,7 @@ ai_assist:
 source_depth: full text
 verified: [citation, numbers]
 ---
-> **Synthesis:** Alubthane (2026) reports a [[qualitative-research|qualitative case study]] of how postgraduate students at a Saudi [[higher-ed|university]] experienced the Blackboard AI Conversation tool, a [[conversational-ai|conversational AI]] embedded in the learning management system, interpreted through the AIDUA [[technology-acceptance-model|technology acceptance]] model. The design paired two semi-structured focus groups of master's and PhD students with a functional analysis of 360 conversational turns from the platform logs, and analysis followed Braun and Clarke's six-phase thematic approach. Focus groups were the primary source, with the logs used to corroborate, contextualize and strengthen emerging themes. Findings describe anthropomorphism and hedonic motivation elevating students' initial appraisals, with students treating the tool as a human-like interlocutor, and a shift from task compliance toward self-initiated [[student-engagement|engagement]] attributed to [[trust]] and positive affect. However, the same open-ended dialogue produced verbosity, conversation loops and cognitive fatigue, prompting a recommendation for structured closure. The study is an exploratory snapshot of initial adoption intent rather than verified long-term use at one institution, so the pathways it identifies are suggestive rather than established.
+> **Synthesis:** Alubthane (2026) reports a [[qualitative-research|qualitative case study]] of how postgraduate students at a Saudi [[higher-ed|university]] experienced the Blackboard AI Conversation tool, a [[conversational-ai|conversational AI]] embedded in the learning management system, interpreted through the AIDUA [[technology-acceptance-model|technology acceptance]] model. The design paired two semi-structured focus groups of master's and PhD students with a functional analysis of 360 conversational turns from the platform logs, and analysis followed Braun and Clarke's six-phase thematic approach. Focus groups were the primary source, with the logs used to corroborate, contextualize and strengthen emerging themes. Findings describe [[anthropomorphism|anthropomorphism]] and hedonic motivation elevating students' initial appraisals, with students treating the tool as a human-like interlocutor, and a shift from task compliance toward self-initiated [[student-engagement|engagement]] attributed to [[trust]] and positive affect. However, the same open-ended dialogue produced verbosity, conversation loops and cognitive fatigue, prompting a recommendation for structured closure. The study is an exploratory snapshot of initial adoption intent rather than verified long-term use at one institution, so the pathways it identifies are suggestive rather than established.
 
 ## Key Findings
 

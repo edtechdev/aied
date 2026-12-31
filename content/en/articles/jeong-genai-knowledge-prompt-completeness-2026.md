@@ -1,7 +1,7 @@
 ---
 title: "Knowing About GenAI Is Not Enough: How Knowledge Type Affects AI Response Quality Through Prompt Completeness"
 created: "2026-12-31T10:39:00-05:00"
-updated: "2026-12-31T10:53:17-05:00"
+updated: "2026-12-31T13:10:00-05:00"
 published: "2026"
 type: article
 authors: ["Donga Jeong", "Sang Woo Lee"]
@@ -39,7 +39,7 @@ verified: [citation, numbers]
 1. **Prompt completeness carried the effect.** Learning improved AI response quality through prompt completeness, with no significant direct effect on response quality.
 2. **Conditional knowledge worked best.** Learning conditional knowledge produced the largest gains in prompt completeness and the highest AI response quality.
 3. **Declarative and procedural knowledge helped less.** The three knowledge types were not equivalent; knowing facts about GenAI was not enough on its own.
-4. **Anthropomorphic perception moderated the effect.** Users who saw AI as a human-like conversational partner showed stronger learning effects.
+4. **[[anthropomorphism|Anthropomorphic]] perception moderated the effect.** Users who saw AI as a human-like conversational partner showed stronger learning effects.
 5. **The mechanism is testable.** Prompt completeness is positioned as the link between prompt learning and response quality, offering a target for instruction.
 
 ## Study design
@@ -52,7 +52,7 @@ Prompt completeness was scored against eight components, including goal, context
 
 - **Instructors.** Teaching prompt writing should go beyond facts about GenAI. Conditional knowledge—when and why to use a particular prompt structure—may matter most.
 - **Designers.** Prompt-training interfaces should scaffold complete prompts and check for missing components rather than just show examples.
-- **Researchers.** Replicate the mediation and moderation in peer-reviewed work and in student samples. The study connects to [[prompt-engineering|prompt engineering]] and [[anthropomorphism|anthropomorphism]].
+- **Researchers.** Replicate the mediation and moderation in peer-reviewed work and in student samples. The study connects to [[prompt-engineering|prompt engineering]] and anthropomorphism.
 
 ## Limitations
 

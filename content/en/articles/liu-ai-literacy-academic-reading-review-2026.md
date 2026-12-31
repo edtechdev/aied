@@ -1,7 +1,7 @@
 ---
 title: "University Students’ AI Literacy for Academic Reading: A Review"
 created: "2026-12-24T08:23:21-05:00"
-updated: "2026-12-24T08:23:21-05:00"
+updated: "2026-12-31T13:10:00-05:00"
 published: "2026-12-22"
 type: article
 authors: ["YuHua Liu"]
@@ -31,7 +31,7 @@ ai_assist:
 source_depth: full text
 verified: [citation, numbers]
 ---
-> **Synthesis:** Liu (2026) reviews three separate literatures — academic reading, AI use in academic reading, and [[ai-literacy|AI literacy]] — to ask what university students need in order to read academic texts well with [[generative-ai|generative AI]]. The review argues that academic reading is cognitively demanding, drawing on vocabulary, reading strategies, [[metacognition|metacognition]] and [[critical-thinking|critical thinking]], and that students reading in a foreign language often cannot meet those demands alone. AI tools can lower reading anxiety and [[cognitive-load-theory|cognitive load]] and improve comprehension, but without instruction they invite overreliance, passive reading and reduced investment in understanding, a form of [[ai-misuse-learning-harm|learning harm]]. Liu cites evidence that AI literacy weakens the negative link between AI dependence and critical thinking, and that its components shape engagement, [[motivation|motivation]] and [[self-efficacy|self-efficacy]]. The central claim is a gap: general AI literacy frameworks and [[assessment|assessment]] instruments ignore the specific demands of academic reading.
+> **Synthesis:** Liu (2026) reviews three separate literatures — academic reading, AI use in academic reading, and [[ai-literacy|AI literacy]] — to ask what university students need in order to read academic texts well with [[generative-ai|generative AI]]. The review argues that academic reading is cognitively demanding, drawing on vocabulary, reading strategies, [[metacognition|metacognition]] and [[critical-thinking|critical thinking]], and that students reading in a foreign language often cannot meet those demands alone. AI tools can lower reading anxiety and [[cognitive-load-theory|cognitive load]] and improve comprehension, but without instruction they invite overreliance, passive reading and reduced investment in understanding, a form of [[ai-misuse-learning-harm|learning harm]]. Liu cites evidence that AI literacy weakens the negative link between [[ai-dependence|AI dependence]] and critical thinking, and that its components shape engagement, [[motivation|motivation]] and [[self-efficacy|self-efficacy]]. The central claim is a gap: general AI literacy frameworks and [[assessment|assessment]] instruments ignore the specific demands of academic reading.
 
 *Narrative review of prior research on academic reading, AI use in reading, and AI literacy; the review reports no new primary data.*
 

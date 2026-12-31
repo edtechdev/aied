@@ -1,7 +1,7 @@
 ---
 title: "What encourages nurses’ continuance intention of AI-powered chatbots and learning performance?"
 created: "2026-12-20T05:57:00-05:00"
-updated: "2026-12-20T12:25:00-05:00"
+updated: "2026-12-31T13:10:00-05:00"
 published: "2026-12-01"
 type: article
 authors: ["Cheng, Y."]
@@ -63,7 +63,7 @@ Every hypothesized link was supported. Perceived humanness was associated with a
 - Cross-sectional and collected at a single point in time; the author states the design limits causal inference, so the paths should be read as associations.
 - Every construct, including learning performance, was self-reported; no objective or behavioral learning measure was used.
 - Data came from nurses at five hospitals in Taiwan, sampled purposively, and nearly all respondents had less than one year of experience with the tool.
-- The three features are not an exhaustive account of chatbot design; conversational style, degree of anthropomorphism and perceived intelligence were left out.
+- The three features are not an exhaustive account of chatbot design; conversational style, degree of [[anthropomorphism|anthropomorphism]] and perceived intelligence were left out.
 - The methods describe a paper-and-pencil survey while the limitations section describes a large-scale online survey, an inconsistency the article does not resolve.
 
 ## Citation

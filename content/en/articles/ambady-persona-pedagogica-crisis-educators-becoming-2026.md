@@ -1,7 +1,7 @@
 ---
 title: "Persona pedagogica in crisis: are educators becoming data custodians in the age of AI?"
 created: "2026-12-21T20:20:09-05:00"
-updated: "2026-12-21T20:20:09-05:00"
+updated: "2026-12-31T13:10:00-05:00"
 published: "2026-01-09"
 type: article
 authors: ["Anusree Ambady", "Thomas K. V"]
@@ -53,7 +53,7 @@ The psychological case rests on Self-Determination Theory, which holds that moti
 
 ## What the argument adds, and where it strains
 
-The contribution is analytical rather than empirical. The paper converts scattered findings about teacher autonomy, dashboard work and automated feedback into a single mechanism linking role change, basic psychological needs and identity. It also pairs drivers with risks: algorithmic lesson design produces implementers rather than designers, dashboards prioritize metrics over meaning, and accountability systems that prize measurable outputs generate techno pressure and burnout. Proposed remedies include teacher participation in selecting and deploying tools, training in data literacy and interpretive judgment, accountability criteria that count relational and ethical dimensions, explicit [[human-in-the-loop-ai]] decision points, and reflective forums. The argument strains where evidence is thin. Design and effectiveness of these remedies go untested, bias and privacy safeguards are asserted rather than specified, and [[governance]] is left to individual institutions. The authors call for empirical validation of instructional detachment, cross-cultural comparison, research on emotional labor and burnout, and design-based research on tools that support teachers' [[creativity]].
+The contribution is analytical rather than empirical. The paper converts scattered findings about teacher autonomy, dashboard work and automated feedback into a single mechanism linking role change, basic psychological needs and identity. It also pairs drivers with risks: algorithmic lesson design produces implementers rather than designers, dashboards prioritize metrics over meaning, and accountability systems that prize measurable outputs generate techno pressure and [[burnout|burnout]]. Proposed remedies include teacher participation in selecting and deploying tools, training in data literacy and interpretive judgment, accountability criteria that count relational and ethical dimensions, explicit [[human-in-the-loop-ai]] decision points, and reflective forums. The argument strains where evidence is thin. Design and effectiveness of these remedies go untested, bias and privacy safeguards are asserted rather than specified, and [[governance]] is left to individual institutions. The authors call for empirical validation of instructional detachment, cross-cultural comparison, research on emotional labor and burnout, and design-based research on tools that support teachers' [[creativity]].
 
 ## What this means for practice
 

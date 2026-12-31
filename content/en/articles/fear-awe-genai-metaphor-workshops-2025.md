@@ -2,7 +2,7 @@
 title: "Fear and awe: Making sense of generative AI through metaphor"
 doi: "10.5334/jime.972"
 created: "2026-08-26T05:58:00-04:00"
-updated: "2026-09-19T08:33:23-04:00"
+updated: "2026-12-31T13:10:00-05:00"
 type: article
 foundations: [agency, ai-literacy, cognitive-offloading, critical-thinking, teacher-role]
 pedagogy: [student-ai-interaction]
@@ -21,7 +21,7 @@ confidence: high
 
 - **A four-category taxonomy of GenAI metaphors.** Participant [[metaphors-and-analogies|metaphors]] clustered into *Functions* (practical, tool-like: Swiss army knife, ideas generator, grammar checker), *Roles* (human-like relationships: helper, study buddy, personal tutor, frenemy), *Qualities* (unknowable, unreliable, or magical: black box, tip of the iceberg, slippery slope, genie in a computer), and *Agency* (volition and threat: competitor, invader, Frankenstein, sinister robot, HAL).
 - **Two recurring tensions shape sensemaking:** human versus machine **[[agency|agency]]** (is GenAI a tool we use or an autonomous actor that may replace us?), and the known versus the unknowable (opacity/"black box" versus magical-seeming capability). Both map closely onto prevailing literature on GenAI metaphors.
-- **Metaphors reveal deep ambivalence.** The most striking pattern was "friend/foe" dualities — *double-edged sword, friendly terminator, frenemy, feeding the beast* — reflecting participants' inability to take a definitive stance. Anthropomorphic *Roles* metaphors risk misplaced trust and over-attributed agency, masking the human, material dimensions of AI.
+- **Metaphors reveal deep ambivalence.** The most striking pattern was "friend/foe" dualities — *double-edged sword, friendly terminator, frenemy, feeding the beast* — reflecting participants' inability to take a definitive stance. [[anthropomorphism|Anthropomorphic]] *Roles* metaphors risk misplaced trust and over-attributed agency, masking the human, material dimensions of AI.
 - **[[cognitive-offloading|Cognitive offloading]] via tool metaphors is seductive but unsettling.** Framing GenAI as a neutral "tool" (hammer, calculator) emphasizes utility and control while downplaying its embedded values and biases — and participants were uneasy about offloading tasks requiring [[human-in-the-loop-ai|human judgment]] and [[creativity|creativity]].
 - **The workshop itself was a validated sensemaking method.** Grounded in material, [[collaborative-learning|collaborative]], no-tech activities (sticky notes, a "gallery" of metaphors), the workshops helped participants surface assumptions, connect across roles and cultures, feel "not alone," and think about the [[ethics|ethics]] of GenAI — without requiring technical expertise.
 

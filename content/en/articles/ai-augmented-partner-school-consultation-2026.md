@@ -2,7 +2,7 @@
 title: "Artificial intelligence as an augmented partner in school consultation: Applications across the problem-solving process"
 doi: "10.1080/10474412.2026.2704776"
 created: "2026-09-18T14:40:00-04:00"
-updated: "2026-12-15T17:06:00-05:00"
+updated: "2026-12-31T13:10:00-05:00"
 type: article
 foundations: [human-ai-collaboration, teacher-role, teacher-ai-competency]
 pedagogy: [problem-solving, professional-training]
@@ -34,7 +34,7 @@ confidence: high
 
 School consultation is the indirect service model that anchors much of school psychology practice, and the paper builds on the problem-solving consultation (PSC) model, also called behavioral consultation (Feldman & Kratochwill, 2003; Kratochwill & Bergan, 1990). PSC organizes the work into four cyclical phases: problem identification, problem analysis, intervention implementation and evaluation, with a strong consultant-consultee relationship established early and sustained across all phases (Kratochwill et al., 2014). Before formal problem identification, consultants carry out contracting activities that clarify confidentiality, roles, expectations, informed consent and procedures (Fallon & Bender, 2023) — in this paper those contracting conversations become the ethical foundation for [[privacy|data handling]] once AI tools enter the process.
 
-The paper deliberately separates two things that are often conflated: AI that supports consultation practice (direct work with consultees inside the problem-solving process) and AI that supports consultation training and professional learning (skill rehearsal, feedback and supervision). Its central claim is that AI belongs inside the PSC cycle as an additional decision-support partner rather than as an administrative bolt-on, which is why the authors frame the resulting arrangement as an augmented triad — the consultant, the consultee, the client, and AI alongside them. Anthropomorphizing the tool is the authors' own shorthand for a [[human-ai-collaboration|human-AI collaboration]] in which machine contributions stay procedural and analytical.
+The paper deliberately separates two things that are often conflated: AI that supports consultation practice (direct work with consultees inside the problem-solving process) and AI that supports consultation training and professional learning (skill rehearsal, feedback and supervision). Its central claim is that AI belongs inside the PSC cycle as an additional decision-support partner rather than as an administrative bolt-on, which is why the authors frame the resulting arrangement as an augmented triad — the consultant, the consultee, the client, and AI alongside them. [[anthropomorphism|Anthropomorphizing]] the tool is the authors' own shorthand for a [[human-ai-collaboration|human-AI collaboration]] in which machine contributions stay procedural and analytical.
 
 ## Applications across the four phases
 

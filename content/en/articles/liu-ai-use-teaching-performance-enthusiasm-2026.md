@@ -1,7 +1,7 @@
 ---
 title: "Linking Artificial Intelligence Use to Teaching Performance: The Roles of Teacher Enthusiasm and Teaching Engagement"
 created: "2026-11-15T06:40:00-05:00"
-updated: "2026-12-16T03:20:22-05:00"
+updated: "2026-12-31T13:10:00-05:00"
 type: article
 sources: ['raw/papers/liu-ai-use-teaching-performance-enthusiasm-2026.md']
 source_url: "https://doi.org/10.1016/j.caeai.2026.100690"
@@ -72,7 +72,7 @@ The authors read this through the resource interaction hypothesis: a job resourc
 
 - Cross-sectional, single-informant self-report; the authors state that causal inference is not possible and that reciprocal relations may hold among use, enthusiasm, engagement, and performance.
 - Performance is teacher-rated on an AI-specific scale, so shared method and social desirability inflate associations; observation, peer rating, and student feedback are the proposed remedy.
-- Only the motivational branch of JD-R was tested; burnout, strain, professional identity, and instructional innovation were left out.
+- Only the motivational branch of JD-R was tested; [[burnout|burnout]], strain, professional identity, and instructional innovation were left out.
 - AI use was treated as one general resource, with no differentiation by tool type, task, or quality, and the sample is confined to Chinese primary and secondary schools.
 
 ## Citation

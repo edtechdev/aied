@@ -1,7 +1,7 @@
 ---
 title: "Artificial intelligence dependency among educators: a scale development and validation study"
 created: "2026-12-21T18:29:21-05:00"
-updated: "2026-12-21T18:29:21-05:00"
+updated: "2026-12-31T13:10:00-05:00"
 published: "2026-02-12"
 type: article
 authors: ["Ahmet Uyar", "Burcu Karafil", "Akın Karakuyu"]
@@ -43,7 +43,7 @@ verified: [citation, numbers]
 7. Retained items name concrete tasks, so respondents rate dependence on specific work rather than a general attitude toward AI.
 
 ## From use frequency to perceived necessity
-The paper defines AI dependency as the perceived necessity and reliance on AI tools for core teaching-related tasks, beyond usage frequency. Two components are distinguished: functional reliance, the difficulty experienced without AI, and perceived necessity, the belief that outputs would be inadequate without it. The definition came from 32 semi-structured interviews in January 2025 with teachers and academics who used AI intensively, analyzed by thematic analysis in NVivo 11, which produced 64 initial codes and two themes. With a literature review, the interviews yielded a 62-item pool. A six-member expert panel removed 13 items and added 6, a pilot with 15 educators revised two items, and the 55-item draft was administered in February 2025 through Google Forms. Participants were asked about AI tools in general, though many named systems such as ChatGPT, so the content largely reflects generative AI. The construct is thus felt reliance rather than observed behavior, tied to wider worries about [[critical-thinking]] and professional skill erosion.
+The paper defines [[ai-dependence|AI dependency]] as the perceived necessity and reliance on AI tools for core teaching-related tasks, beyond usage frequency. Two components are distinguished: functional reliance, the difficulty experienced without AI, and perceived necessity, the belief that outputs would be inadequate without it. The definition came from 32 semi-structured interviews in January 2025 with teachers and academics who used AI intensively, analyzed by thematic analysis in NVivo 11, which produced 64 initial codes and two themes. With a literature review, the interviews yielded a 62-item pool. A six-member expert panel removed 13 items and added 6, a pilot with 15 educators revised two items, and the 55-item draft was administered in February 2025 through Google Forms. Participants were asked about AI tools in general, though many named systems such as ChatGPT, so the content largely reflects generative AI. The construct is thus felt reliance rather than observed behavior, tied to wider worries about [[critical-thinking]] and professional skill erosion.
 
 ## Psychometric evidence and what it shows
 Exploratory factor analysis used 330 educators: 236 academics and 94 teachers. The Kaiser-Meyer-Olkin value was 0.950 initially and 0.949 finally, and Bartlett's test was significant. Principal component analysis with Varimax rotation dropped 23 of the 55 items, leaving 32 that explained 69.75% of total variance (41.665% and 28.085% after rotation). The educational sub-dimension holds 18 items with loadings from 0.755 to 0.884; the academic sub-dimension holds 14 items with loadings from 0.561 to 0.826. Upper and lower 27% group comparisons were significant for every item. Internal consistency was 0.982 for the educational sub-dimension, 0.948 for the academic sub-dimension and 0.975 for the total scale; the halves correlated at .961, with Spearman-Brown and Guttman coefficients both 0.980.

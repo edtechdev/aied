@@ -2,7 +2,7 @@
 title: "LLMs in text linguistics teaching: An exploratory study with genAI novices in higher education"
 doi: "10.1016/j.caeo.2026.100414"
 created: "2026-08-16T10:19:32-04:00"
-updated: "2026-09-19T09:38:08-04:00"
+updated: "2026-12-31T13:10:00-05:00"
 type: article
 pedagogy: [metacognition]
 technology: [llm, prompt-engineering]
@@ -14,7 +14,7 @@ confidence: high
 audience: [instructors, faculty developers]
 ---
 
-> **Synthesis:** Brocca and Garassino (2026) use an action [[research-methods-aied|research]] design to examine how [[generative-ai|generative AI]] novices in [[higher-ed|higher education]] design prompts and evaluate [[llm|LLM]] outputs in text linguistics [[teacher-role|teaching]]. Students' reports show novices refine prompts through trial and error, occasionally use in-context examples, or simplify complex instructions; end-of-term reflections reveal limited prompting competence but growing confidence in applying subject-specific knowledge. Students often attribute unsatisfactory results to the LLM rather than their own prompt formulation, and challenges such as anthropomorphizing the models and overgeneralising limited outcomes emerge. The study finds that students engage in metacognitive reflection with LLMs chiefly when disciplinary knowledge is well consolidated, and concludes that limited prompt-design knowledge remains a major obstacle — signaling the need for explicit [[prompt-engineering|prompt engineering]] instruction in [[discipline-specific-aied|disciplinary AI use]].
+> **Synthesis:** Brocca and Garassino (2026) use an action [[research-methods-aied|research]] design to examine how [[generative-ai|generative AI]] novices in [[higher-ed|higher education]] design prompts and evaluate [[llm|LLM]] outputs in text linguistics [[teacher-role|teaching]]. Students' reports show novices refine prompts through trial and error, occasionally use in-context examples, or simplify complex instructions; end-of-term reflections reveal limited prompting competence but growing confidence in applying subject-specific knowledge. Students often attribute unsatisfactory results to the LLM rather than their own prompt formulation, and challenges such as [[anthropomorphism|anthropomorphizing]] the models and overgeneralising limited outcomes emerge. The study finds that students engage in metacognitive reflection with LLMs chiefly when disciplinary knowledge is well consolidated, and concludes that limited prompt-design knowledge remains a major obstacle — signaling the need for explicit [[prompt-engineering|prompt engineering]] instruction in [[discipline-specific-aied|disciplinary AI use]].
 
 ## Key Findings
 

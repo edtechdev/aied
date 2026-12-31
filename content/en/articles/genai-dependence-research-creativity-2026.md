@@ -1,7 +1,7 @@
 ---
 title: "GenAI dependence and graduate students' research creativity: the roles of critical thinking and human-AI collaboration quality"
 created: "2026-09-30T11:00:37-04:00"
-updated: "2026-12-15T17:06:00-05:00"
+updated: "2026-12-31T13:10:00-05:00"
 type: article
 sources: ['raw/papers/10.3389_fpsyg.2026.1896963.md']
 confidence: high
@@ -42,7 +42,7 @@ reviewed_by: [editor]
 
 This is a [[quantitative-research|cross-sectional survey]] of graduate students in China, recruited through the Wenjuanxing platform and distributed via university-based WeChat groups and social media; participation was voluntary. Of 1,277 [[self-report-measures|questionnaires]] collected, 1,157 valid cases remained after excluding patterned answering, implausible completion times and failed attention checks, a valid-response rate of 90.60%. The sample was 47.796% male (553) and 52.204% female (604).
 
-Dependence was measured with the 18-item AI Dependence Questionnaire (Cronbach's α = 0.913), covering functional and existential dimensions on a 5-point scale; critical thinking with a 5-item scale (α = 0.863); human–AI collaboration quality with an 11-item scale covering outcome quality, comfort and efficiency (α = 0.935); and research creativity with a 6-item scale (α = 0.885). Gender, degree type, grade level and academic discipline were controls in all mediation analyses. Harman's one-factor test extracted five factors with eigenvalues above one, the first accounting for 34.119% of variance, below the 40% threshold; a single-factor CFA fit poorly (χ2/df = 9.812, GFI = 0.633, AGFI = 0.590, CFI = 0.782, RMR = 0.143, NFI = 0.763).
+Dependence was measured with the 18-item [[ai-dependence|AI Dependence]] Questionnaire (Cronbach's α = 0.913), covering functional and existential dimensions on a 5-point scale; critical thinking with a 5-item scale (α = 0.863); human–AI collaboration quality with an 11-item scale covering outcome quality, comfort and efficiency (α = 0.935); and research creativity with a 6-item scale (α = 0.885). Gender, degree type, grade level and academic discipline were controls in all mediation analyses. Harman's one-factor test extracted five factors with eigenvalues above one, the first accounting for 34.119% of variance, below the 40% threshold; a single-factor CFA fit poorly (χ2/df = 9.812, GFI = 0.633, AGFI = 0.590, CFI = 0.782, RMR = 0.143, NFI = 0.763).
 
 Variable means on the 5-point scale ranged from 3.11 to 3.77, and all study variables correlated positively: functional dependence with existential dependence r = 0.339, critical thinking r = 0.457, human–AI collaboration quality r = 0.620 and research creativity r = 0.456; existential dependence with critical thinking r = 0.094, collaboration quality r = 0.258 and research creativity r = 0.148 (all p < 0.01).
 

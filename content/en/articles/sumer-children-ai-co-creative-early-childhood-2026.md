@@ -1,7 +1,7 @@
 ---
 title: "From tools to teammates: When children and AI create together in early childhood education"
 created: "2026-12-24T06:12:25-05:00"
-updated: "2026-12-24T06:12:25-05:00"
+updated: "2026-12-31T13:10:00-05:00"
 published: "2026"
 type: article
 authors: ["Murat Sümer", "Sebnem Cetken-Aktas"]
@@ -58,7 +58,7 @@ Narrative requests asked for more. One child would have made the story "a bit lo
 
 The discussion draws out three dimensions. Children weighed expressive control against the aesthetic affordances the system supplied, a trade-off the authors name explicitly. Iterative agency and intrinsic motivation sustained engagement, but the authors make that conditional on the tempo of the session, the transparency of the interface and the quality of teacher mediation. Making and screening a digital story may also support conceptual transfer when the artifacts keep salient cues from the child's idea.
 
-Each dimension implies a design move. Outputs should offer layers, undo and style sliders, with the child's drawing kept visible so authorship survives. Adults need preparation to explain how the system works, prompt reflection on the gap between intention and output, and [[scaffolding|scaffold]] iteration. The same list carries ethical defaults: prevent unexpected content, avoid anthropomorphic cues that overstate the machine's agency, and protect the [[privacy|privacy]] of children's artifacts. Those defaults are [[pedagogical-safety|pedagogical safety]] in practice: the conditions a child needs in order to experiment.
+Each dimension implies a design move. Outputs should offer layers, undo and style sliders, with the child's drawing kept visible so authorship survives. Adults need preparation to explain how the system works, prompt reflection on the gap between intention and output, and [[scaffolding|scaffold]] iteration. The same list carries ethical defaults: prevent unexpected content, avoid [[anthropomorphism|anthropomorphic cues]] that overstate the machine's agency, and protect the [[privacy|privacy]] of children's artifacts. Those defaults are [[pedagogical-safety|pedagogical safety]] in practice: the conditions a child needs in order to experiment.
 
 ## What this means for practice
 - **Instructors.** Explain how the image model works, ask children to compare what they intended with what appeared, and let them reject or revise each output.

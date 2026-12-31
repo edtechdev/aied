@@ -1,7 +1,7 @@
 ---
 title: "PAUSE: A Privacy-Preserving Self-Reflection Tool for AI-Associated Cognitive Offloading"
 created: "2026-09-15T10:30:00-04:00"
-updated: "2026-12-15T17:42:00-05:00"
+updated: "2026-12-31T13:10:00-05:00"
 type: article
 foundations: [ai-literacy, cognitive-offloading, critical-thinking, reducing-ai-misuse]
 pedagogy: [metacognition, self-regulated-learning]
@@ -52,7 +52,7 @@ Feedback branches on a self-identification selected before scoring (researcher o
 
 ## Privacy by Design and the Non-Diagnostic Stance
 
-The architecture is a static multi-page site with no backend, self-hosted typefaces under the SIL Open Font License, all scoring and result rendering performed in the user's browser, and no server endpoint that accepts responses. No LLM is involved in production, a choice the author states is deliberate: "a tool that helps a person reflect on cognitive offloading should not itself offload." [[privacy]] engineering is presented as serving the tool's purpose rather than as compliance overhead — nothing collected is the condition under which candid self-report about AI dependence becomes possible, and the paper notes that the [[self-report-measures|self-report]] design and the no-storage design are complementary.
+The architecture is a static multi-page site with no backend, self-hosted typefaces under the SIL Open Font License, all scoring and result rendering performed in the user's browser, and no server endpoint that accepts responses. No LLM is involved in production, a choice the author states is deliberate: "a tool that helps a person reflect on cognitive offloading should not itself offload." [[privacy]] engineering is presented as serving the tool's purpose rather than as compliance overhead — nothing collected is the condition under which candid self-report about [[ai-dependence|AI dependence]] becomes possible, and the paper notes that the [[self-report-measures|self-report]] design and the no-storage design are complementary.
 
 [[ethics|Ethical]] safeguards reinforce the non-diagnostic framing: a persistent banner states that the tool is not validated, that a reading need not reflect a stable underlying trait, and that readings should not drive real-world decisions; the four band labels are marked descriptive rather than normed; recommendations drawn from the counter-design literature are offered as practices to consider, not prescriptions or treatment advice; and the paper states explicitly that a reading must not justify hiring, admissions, performance evaluation, or clinical or [[assessment|educational assessment]] of anyone. [[accessibility]] work includes keyboard navigation, screen-reader-friendly semantic markup with ARIA labels, countdown timers excluded from live-region announcements, a palette meeting WCAG 2.1 AA contrast, plain-English item wording, and planned Swedish and Bengali translations. A reproducible Node.js verification suite re-derives the worked example from the production scoring module, asserts the band [[rubrics|rubric]], checks the cross-session rotation guarantee over 2,000 draws, fuzzes the return-token decoder and confirms the absence of third-party requests — but checks no psychometric properties, which the paper does not claim.
 

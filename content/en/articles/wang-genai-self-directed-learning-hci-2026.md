@@ -1,7 +1,7 @@
 ---
 title: "Generative Artificial Intelligence-Assisted Self-Directed Learning among University Students from a Human-Computer Interaction Perspective: Interaction Patterns, Cognitive Biases, and the Dilemma of Learner Agency"
 created: "2026-12-09T12:00:00-05:00"
-updated: "2026-12-15T05:55:00-05:00"
+updated: "2026-12-31T13:10:00-05:00"
 type: article
 authors: ["Wang, B."]
 published: "2026"
@@ -41,7 +41,7 @@ source_depth: full text
 2. **The empirical literature it reviews shows a lopsided pattern.** In dialogue-record analysis by Zhu and colleagues, goal-directed searching and knowledge acquisition were prominent while autonomous planning, evaluation of generated content, and [[metacognition|metacognitive monitoring]] were limited; the author calls this a structural imbalance in interaction.
 3. **Task gains and [[learning-gains|learning gains]] dissociate.** Fan and colleagues ran a randomized experiment with 117 university students and found essay scores improved more in the ChatGPT group, while knowledge acquisition and [[transfer-of-learning|transfer]] showed no corresponding significant advantage.
 4. **Meta-analytic evidence is positive overall and flat on metacognition.** Chen and Cheung synthesized 57 studies and 97 effect estimates, finding positive overall learning outcomes but no statistically significant improvement in metacognitive outcomes.
-5. **The model yields three falsifiable propositions.** Higher expected verification cost raises the probability of adopting an answer unverified; integrating source location into the interface improves AI-free performance through verification and self-explanation; and assessment rules moderate the effect of cost on pathway choice.
+5. **The model yields three falsifiable propositions.** Higher expected verification cost raises the probability of adopting an answer unverified; integrating source location into the interface improves AI-free performance through verification and [[self-explanation|self-explanation]]; and assessment rules moderate the effect of cost on pathway choice.
 6. **The review rests on a purposive base of 31 sources.** These include nine empirical studies of university students, one meta-analysis of higher education outcomes, 16 sources on foundational theory and methods, three on literacy and institutional norms, and one cross-domain design study.
 7. **Design proposals come from adjacent evidence, not from this model.** Cognitive forcing that asks users to judge first reduced overreliance on erroneous AI advice in an experiment with 199 participants, though the more effective designs received lower subjective ratings.
 

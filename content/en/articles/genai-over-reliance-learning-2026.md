@@ -2,7 +2,7 @@
 title: "From enhancement to over-reliance: A mixed-method study of generative AI and sustainable learning performance"
 doi: "10.3389/fpsyg.2026.1847369"
 created: "2026-08-13T05:23:56-04:00"
-updated: "2026-09-19T12:17:22-04:00"
+updated: "2026-12-31T13:10:00-05:00"
 type: article
 foundations: [ai-literacy, cognitive-offloading]
 pedagogy: [motivation, self-regulated-learning]
@@ -21,7 +21,7 @@ confidence: high
 
 - AI literacy significantly enhances critical AI evaluation, which, along with self-regulated learning, promotes effective AI use.
 - Effective AI use positively influences sustainable learning performance but also increases AI over-reliance, which negatively affects learning outcomes — the dual, or two-edged, nature of AI use.
-- Polychronicity (multitasking tendency) moderates key relationships, shaping both AI dependency and learning effectiveness: students high in polychronicity are at greater risk of over-reliance.
+- Polychronicity (multitasking tendency) moderates key relationships, shaping both [[ai-dependence|AI dependency]] and learning effectiveness: students high in polychronicity are at greater risk of over-reliance.
 - The [[qualitative-research|qualitative]] findings from educator interviews support and explain the [[quantitative-research|quantitative]] results, highlighting the behavioral mechanisms underlying AI-supported learning.
 - The study's central contribution is recognizing two parallel processes coexisting in AI use: creating sustainable learning opportunities while also fostering cognitive over-dependency on AI.
 

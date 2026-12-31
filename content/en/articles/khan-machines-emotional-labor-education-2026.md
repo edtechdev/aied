@@ -2,7 +2,7 @@
 title: "Can Machines Perform Emotional Labor in Education? Tracing Debates in Early Philosophy of Artificial Intelligence"
 doi: "10.1111/edth.70110"
 created: "2026-11-05T15:30:00-05:00"
-updated: "2026-12-15T17:42:00-05:00"
+updated: "2026-12-31T13:10:00-05:00"
 type: article
 sources: ['raw/papers/khan-machines-emotional-labor-education-2026.md']
 confidence: medium
@@ -62,7 +62,7 @@ The methodological wager is that a present-day metric may silently presuppose an
 
 The recurring example is a tutor that responds patiently when a student repeatedly fails a mathematics problem. A Ziffian position rejects emotional attribution at the first step, because the system is not alive. A Smart-style position permits attribution in principle but demands evidence about the processes the system instantiates. A Putnamian position asks about the organization of the tutor's behavior across changing circumstances rather than a single reassuring answer. All three can agree the response is useful while disagreeing about what produced it.
 
-Khan uses that agreement to separate usefulness from warranted attribution and to resist a binary in which rejecting the stronger claim means declaring the system worthless. A tool may support a teacher's emotional work by identifying patterns, preparing alternative explanations, or absorbing repetitive communicative demands. Whether that helps depends on accuracy, context, transparency, and institutional use — questions anthropomorphic claims can obscure. The same distinctions underwrite critical AI literacy: students need vocabulary for asking whether a system detected a pattern, represented an appraisal relation, simulated a process, mimicked an expression, or had and regulated an emotion.
+Khan uses that agreement to separate usefulness from warranted attribution and to resist a binary in which rejecting the stronger claim means declaring the system worthless. A tool may support a teacher's emotional work by identifying patterns, preparing alternative explanations, or absorbing repetitive communicative demands. Whether that helps depends on accuracy, context, transparency, and institutional use — questions [[anthropomorphism|anthropomorphic]] claims can obscure. The same distinctions underwrite critical AI literacy: students need vocabulary for asking whether a system detected a pattern, represented an appraisal relation, simulated a process, mimicked an expression, or had and regulated an emotion.
 
 ## What this means for practice
 

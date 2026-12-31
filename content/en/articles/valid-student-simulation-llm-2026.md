@@ -1,7 +1,7 @@
 ---
 title: "Towards valid student simulation with large language models"
 created: "2026-08-12T22:10:30-04:00"
-updated: "2026-09-19T10:43:18-04:00"
+updated: "2026-12-31T13:10:00-05:00"
 type: article
 pedagogy: [cognitive-psychology]
 technology: [adaptive-learning, generative-ai, llm, simulating-students, student-modeling]
@@ -80,7 +80,7 @@ High-fidelity simulation depends on granular, real-world traces of learner error
 - **Developers.** Enforce the learner-state boundary architecturally rather than by prompting: pair the [[llm|LLM]] with an explicit learner-state representation and a defined transition rule, because the paper argues the competence paradox is epistemic rather than a [[prompt-engineering|prompting]] failure.
 - **Developers.** Test error stability before deployment, using paraphrases and isomorphic items plus multi-turn curricula, to check that a target [[misconceptions|misconception]] persists where it is relevant and stays absent where competence is not impaired.
 - **Researchers.** Score a simulator against the behavioral goal it claims (performance, learning, or human aspects) and its environment rather than a generic humanness rating, because two systems both called "simulated students" can be incommensurate across [[simulating-students|goal and environment]].
-- **Researchers.** Constrain anthropomorphic profiles and expose the active ESS state to users, given the paper's dual-use warning that simulated-student taxonomies can serve persuasive or surveillance-oriented tutoring.
+- **Researchers.** Constrain [[anthropomorphism|anthropomorphic]] profiles and expose the active ESS state to users, given the paper's dual-use warning that simulated-student taxonomies can serve persuasive or surveillance-oriented tutoring.
 
 ## Limitations
 

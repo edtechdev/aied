@@ -2,7 +2,7 @@
 title: "Generative AI and Cognitive Processes in Education: A Narrative Review and Conceptual Framework"
 doi: "10.20944/preprints202611.0452.v1"
 created: "2026-11-05T08:55:00-05:00"
-updated: "2026-12-16T03:20:22-05:00"
+updated: "2026-12-31T13:10:00-05:00"
 type: article
 sources: ['raw/papers/zapata-hernandez-genai-cognitive-infrastructure-review-2026.md']
 confidence: medium
@@ -32,7 +32,7 @@ reviewed_by: [editor]
 
 ## Key Findings
 1. **Assisted performance is not independent competence.** The review's central claim is that gains in speed and apparent quality during AI use did not consistently survive withdrawal of the tool, so task output is not evidence of durable learning.
-2. **Critical thinking moves in both directions under mediation.** A ChatGPT-based facilitator, LearnGuide, raised Cornell Critical Thinking Test scores by 7.11 points, a reliable gain, while among 580 Chinese university students heavier AI dependence went with weaker critical thinking.
+2. **Critical thinking moves in both directions under mediation.** A ChatGPT-based facilitator, LearnGuide, raised Cornell Critical Thinking Test scores by 7.11 points, a reliable gain, while among 580 Chinese university students heavier [[ai-dependence|AI dependence]] went with weaker critical thinking.
 3. **Unguarded access costs unassisted performance.** In a field experiment with nearly 1,000 high school mathematics students, unrestricted GPT-4 access improved practice scores but the group scored 17% lower on the later unassisted exam; hint-based tutoring largely removed that deficit.
 4. **Prior knowledge decides the sign of the effect.** GenAI assistance went with stronger critical-thinking performance for experienced researchers, who use the tool as a supplementary aid, and with weaker performance for novices, who have fewer schemas for spotting a plausible but wrong answer.
 5. **Creative gains are individual, losses collective.** GPT-4 ideation made the short stories of 293 writers more novel and useful yet significantly more alike, and AI-generated images increased design fixation in a 60-participant visual-ideation study.

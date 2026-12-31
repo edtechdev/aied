@@ -1,7 +1,7 @@
 ---
 title: "The impact of technostress and generative AI on EFL mathematic metacognitive reading strategies and digital classroom burnout in SDG-aligned education"
 created: "2026-12-21T12:17:52-05:00"
-updated: "2026-12-21T12:17:52-05:00"
+updated: "2026-12-31T13:10:00-05:00"
 published: "2026-04-11"
 type: article
 authors: ["Qiao Jingjing", "Zhao Yan", "Xu Xiaobing", "Li Li", "Aasia Nusrat"]
@@ -29,7 +29,7 @@ ai_assist:
 source_depth: full text
 verified: [citation, numbers]
 ---
-> **Synthesis:** Jingjing et al. (2026) ask whether digital stress and [[generative-ai|generative AI]] pull [[language-learning|EFL]] students' reading in opposite directions, and whether reading [[self-efficacy]] converts reading skill into sustainability-oriented learning. Using a [[quantitative-research|quantitative cross-sectional survey]] of 392 [[undergraduate-education|undergraduates]] at three Chinese [[higher-ed|universities]], they test a partial least squares structural equation model in which reading motivation mediates and reading self-efficacy moderates. Technostress lowered reading motivation and, through it, [[metacognition|metacognitive reading strategy]] use; active generative AI use showed the reverse pattern along the same path. Perceived AI dependency had no significant direct or indirect effect, a null the authors treat as context-bound rather than reassuring. Reading self-efficacy predicted SDG integration directly and strengthened the link between reading strategies and that outcome. The contribution is to place a stressor and a scaffold inside one [[self-regulated-learning|self-regulated learning]] model. The evidence is a single-timepoint self-report survey from one national context, so the causal ordering the model implies is untested.
+> **Synthesis:** Jingjing et al. (2026) ask whether digital stress and [[generative-ai|generative AI]] pull [[language-learning|EFL]] students' reading in opposite directions, and whether reading [[self-efficacy]] converts reading skill into sustainability-oriented learning. Using a [[quantitative-research|quantitative cross-sectional survey]] of 392 [[undergraduate-education|undergraduates]] at three Chinese [[higher-ed|universities]], they test a partial least squares structural equation model in which reading motivation mediates and reading self-efficacy moderates. Technostress lowered reading motivation and, through it, [[metacognition|metacognitive reading strategy]] use; active generative AI use showed the reverse pattern along the same path. Perceived [[ai-dependence|AI dependency]] had no significant direct or indirect effect, a null the authors treat as context-bound rather than reassuring. Reading self-efficacy predicted SDG integration directly and strengthened the link between reading strategies and that outcome. The contribution is to place a stressor and a scaffold inside one [[self-regulated-learning|self-regulated learning]] model. The evidence is a single-timepoint self-report survey from one national context, so the causal ordering the model implies is untested.
 
 ## Key Findings
 1. Technostress lowered EFL learners' reading motivation and, through that lower motivation, predicted weaker use of metacognitive reading strategies.
@@ -41,7 +41,7 @@ verified: [citation, numbers]
 
 ## A bifurcated pathway through reading motivation
 
-Reading motivation is the hinge between digital experience and strategic reading. Technostress reduced motivation (β = -0.271) and generative AI use raised it (β = 0.127), while motivation in turn predicted metacognitive strategy use (β = 0.332). Both indirect effects were significant and opposite in sign, -0.090 for technostress and 0.042 for generative AI use, and the variance accounted for values of 31.6 and 19.1 point to partial mediation. The authors reason from conservation of resources: technostress is an abilities-demands misfit that spends the motivational capacity deep reading requires, while generative AI use can replenish it as an on-demand [[scaffolding|scaffold]]. Digital classroom burnout, in their account, arises when a support tool becomes a source of tension.
+Reading motivation is the hinge between digital experience and strategic reading. Technostress reduced motivation (β = -0.271) and generative AI use raised it (β = 0.127), while motivation in turn predicted metacognitive strategy use (β = 0.332). Both indirect effects were significant and opposite in sign, -0.090 for technostress and 0.042 for generative AI use, and the variance accounted for values of 31.6 and 19.1 point to partial mediation. The authors reason from conservation of resources: technostress is an abilities-demands misfit that spends the motivational capacity deep reading requires, while generative AI use can replenish it as an on-demand [[scaffolding|scaffold]]. Digital classroom [[burnout|burnout]], in their account, arises when a support tool becomes a source of tension.
 
 The measurement model held up: lower-order paths exceeded 0.70, HTMT values stayed below 0.85, and common method checks gave latent VIFs from 1.18 to 2.41 and a correlation-marker ratio of 0.52.
 

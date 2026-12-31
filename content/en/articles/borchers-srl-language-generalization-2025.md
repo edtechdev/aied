@@ -1,7 +1,7 @@
 ---
 title: Large language models generalize SRL prediction to new languages within but not between domains
 created: "2026-10-10T19:40:00-04:00"
-updated: "2026-12-15T17:42:00-05:00"
+updated: "2026-12-31T13:10:00-05:00"
 type: article
 pedagogy: [self-regulated-learning, metacognition]
 technology: [llm, intelligent-tutoring, knowledge-tracing]
@@ -27,7 +27,7 @@ ai_assist:
 >
 > But the within-domain generalization does not extend across instructional domains: chemistry-to-logic transfer drops to about 0.60 AUC, matching prior US-only domain-transfer results, and enacting falls to chance.
 >
-> The failure analysis is the paper's most valuable contribution: **the model resolves concepts at their everyday-web meaning, not their domain meaning** — "cancel" as cancellation vs. chemistry "kürzen"/"streichen" — so utterances whose SRL category hinges on [[discipline-specific-aied|subject-specific]] semantics misclassify systematically. A second failure mode is **anthropomorphization**: German students unfamiliar with StoichTutor's factor-label method addressed the tutor as a person ("Der will, dass ich Kiloliter eintrage"), utterances outside the English-trained model's distribution. A third is **hint-processing ambiguity**: models cannot tell a student reading a [[metacognition|metacognitive]] hint (coded as processing) from a student formulating an independent plan (coded as planning) without access to instructional context like log data.
+> The failure analysis is the paper's most valuable contribution: **the model resolves concepts at their everyday-web meaning, not their domain meaning** — "cancel" as cancellation vs. chemistry "kürzen"/"streichen" — so utterances whose SRL category hinges on [[discipline-specific-aied|subject-specific]] semantics misclassify systematically. A second failure mode is **[[anthropomorphism|anthropomorphization]]**: German students unfamiliar with StoichTutor's factor-label method addressed the tutor as a person ("Der will, dass ich Kiloliter eintrage"), utterances outside the English-trained model's distribution. A third is **hint-processing ambiguity**: models cannot tell a student reading a [[metacognition|metacognitive]] hint (coded as processing) from a student formulating an independent plan (coded as planning) without access to instructional context like log data.
 >
 > Notably, *realizing errors* is the one robust category across every transfer condition — noticing you are wrong does not depend on instructional context.
 

@@ -1,7 +1,7 @@
 ---
 title: "Artificial Intelligence in Toys: Implications for Child Development and Play"
 created: "2026-08-25T09:52:34-04:00"
-updated: "2026-09-19T07:37:16-04:00"
+updated: "2026-12-31T13:10:00-05:00"
 type: article
 foundations: [agency]
 pedagogy: [cognitive-psychology, well-being]
@@ -13,7 +13,7 @@ confidence: high
 audience: [instructional designers, researchers]
 ---
 
-> **Synthesis:** Xu, Girouard, and Shi (2026) review how [[generative-ai|AI]]-enabled toys may shape key domains of children's development, including imagination, language, anthropomorphism, relationship formation, [[trust-calibration|epistemic trust]], and persuasion. They argue that AI-enabled toys **redistribute [[agency|agency]] in play**, shifting some control over narrative, dialogue, relationship, and information from the child alone to the child-toy interaction. This redistribution may **constrain** play when the toy functions as an organizing force, but may **enable** play when the toy serves as a responsive resource for child-led imagination, inquiry, and social [[student-engagement|engagement]]. The authors conclude by outlining implications for developmental [[research-methods-aied|research]], product evaluation, and child-centered AI design.
+> **Synthesis:** Xu, Girouard, and Shi (2026) review how [[generative-ai|AI]]-enabled toys may shape key domains of children's development, including imagination, language, [[anthropomorphism|anthropomorphism]], relationship formation, [[trust-calibration|epistemic trust]], and persuasion. They argue that AI-enabled toys **redistribute [[agency|agency]] in play**, shifting some control over narrative, dialogue, relationship, and information from the child alone to the child-toy interaction. This redistribution may **constrain** play when the toy functions as an organizing force, but may **enable** play when the toy serves as a responsive resource for child-led imagination, inquiry, and social [[student-engagement|engagement]]. The authors conclude by outlining implications for developmental [[research-methods-aied|research]], product evaluation, and child-centered AI design.
 
 ## Key Findings
 1. AI-enabled toys are increasingly entering children's everyday play, yet their developmental implications remain poorly understood.

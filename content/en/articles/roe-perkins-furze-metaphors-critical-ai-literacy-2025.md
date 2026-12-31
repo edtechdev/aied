@@ -2,7 +2,7 @@
 title: "Reflecting Reality, Amplifying Bias? Using Metaphors to Teach Critical AI Literacy"
 doi: "10.5334/jime.961"
 created: "2026-11-07T08:43:02-05:00"
-updated: "2026-12-15T17:06:00-05:00"
+updated: "2026-12-31T13:10:00-05:00"
 type: article
 foundations: [ai-literacy, critical-thinking, misconceptions]
 pedagogy: [student-engagement]
@@ -39,7 +39,7 @@ ai_assist:
 
 The article starts from a familiar problem: AI literacy is a new and loosely defined field, and educators need ways to make opaque systems discussable without reducing them to either hype or dismissal. Roe, Perkins and Furze define critical AI literacy as more than operational skill. It includes understanding how AI systems work, examining their social and environmental costs, and recognizing the cultural biases built into training data and model outputs.
 
-Metaphor enters because abstract systems are difficult to teach directly. The authors follow the view that people understand one thing in terms of another, and that the comparison carries assumptions. A "tool" metaphor emphasizes control and usefulness. A "helper" metaphor invites trust and anthropomorphism. A "black box" metaphor foregrounds opacity but can also suggest that the system is simply unknowable and therefore beyond critique. Those are different lessons, even when they describe the same product.
+Metaphor enters because abstract systems are difficult to teach directly. The authors follow the view that people understand one thing in terms of another, and that the comparison carries assumptions. A "tool" metaphor emphasizes control and usefulness. A "helper" metaphor invites trust and [[anthropomorphism|anthropomorphism]]. A "black box" metaphor foregrounds opacity but can also suggest that the system is simply unknowable and therefore beyond critique. Those are different lessons, even when they describe the same product.
 
 The pedagogical value is therefore double. A good metaphor gives learners a concrete handle on an unfamiliar process. It also gives them something to argue with. The authors want both: accessibility first, then critique.
 

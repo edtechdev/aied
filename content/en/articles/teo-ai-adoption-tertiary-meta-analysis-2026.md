@@ -2,7 +2,7 @@
 title: "Factors associated with students' adoption of artificial intelligence technology in tertiary education: A meta-analytic review"
 doi: "10.1016/j.edurev.2026.100804"
 created: "2026-08-24T12:33:00-04:00"
-updated: "2026-09-19T09:11:03-04:00"
+updated: "2026-12-31T13:10:00-05:00"
 type: article
 technology: [ai-technologies, technology-acceptance-model]
 audience: [learners]
@@ -14,7 +14,7 @@ methods: [meta-analysis-systematic-review]
 institutions: [change-management]
 ---
 
-> **Synthesis:** **In brief:** Teo, Scherer, Fung, and Fung meta-analyze 233 correlations from 32 studies (N = 16,977) to synthesize the factors shaping [[higher-ed|post-secondary]] students' adoption of AI. A three-level model finds moderate positive associations for individual, contextual, and technological factors — no single category dominates — with students' intentions to use a tool the strongest specific predictor. The review argues the field over-relies on traditional [[technology-acceptance-model|technology acceptance]] models (TAM, UTAUT) and neglects AI-specific factors such as anthropomorphism and [[ethics|ethics]].
+> **Synthesis:** **In brief:** Teo, Scherer, Fung, and Fung meta-analyze 233 correlations from 32 studies (N = 16,977) to synthesize the factors shaping [[higher-ed|post-secondary]] students' adoption of AI. A three-level model finds moderate positive associations for individual, contextual, and technological factors — no single category dominates — with students' intentions to use a tool the strongest specific predictor. The review argues the field over-relies on traditional [[technology-acceptance-model|technology acceptance]] models (TAM, UTAUT) and neglects AI-specific factors such as [[anthropomorphism|anthropomorphism]] and [[ethics|ethics]].
 
 This [[meta-analysis-systematic-review|meta-analysis]] addresses the scattered evidence on why tertiary students adopt AI for learning. Synthesizing 233 correlations from 32 studies across 16,977 participants, the authors group predictors into individual, contextual, and technological factors and use a three-level correlated-effects model. The result is a balanced picture: individual (r = 0.57), contextual (r = 0.53), and technological (r = 0.50) factors all matter moderately, with usage intentions the single strongest predictor (r = 0.64). Notably, perceived risks and [[trust|trust]] showed weaker associations than expected. Large heterogeneity (I² > 98%) was partly explained by construct diversity and students' prior experience with AI.
 

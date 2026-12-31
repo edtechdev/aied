@@ -1,7 +1,7 @@
 ---
 title: "From tool to learning partner: how generative AI shapes perceived learning support among design students"
 created: "2026-12-31T09:30:00-05:00"
-updated: "2026-12-31T09:30:00-05:00"
+updated: "2026-12-31T13:10:00-05:00"
 published: "2026-08-25"
 type: article
 authors: ["Anlan Wang"]
@@ -50,7 +50,7 @@ The study used a multi-method quantitative design with 297 design students: part
 ## What this means for practice
 
 - **Instructional designers.** Prioritize [[trust|trust]] and enjoyment rather than adding human-like features as a default; human cues can raise relational expectations.
-- **AI developers.** Calibrate [[anthropomorphism|anthropomorphic cues]] to the system's actual capabilities, especially in creative disciplines where students may treat the assistant as a collaborator.
+- **AI developers.** Calibrate anthropomorphic cues to the system's actual capabilities, especially in creative disciplines where students may treat the assistant as a collaborator.
 - **Educators.** Help students distinguish a helpful learning partner from a substitute for design judgment and studio critique.
 
 ## Limitations
