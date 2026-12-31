@@ -1,7 +1,7 @@
 ---
 title: AI Dependence
 created: "2026-12-31T09:21:12-05:00"
-updated: "2026-12-31T09:21:12-05:00"
+updated: "2026-12-31T10:30:00-05:00"
 source_updated: "2026-12-31T09:21:12-05:00"
 type: concept
 foundations: []
@@ -11,7 +11,7 @@ ethics: [ai-misuse-learning-harm]
 audience: [learners, instructors, researchers, administrators]
 level: [higher ed, k 12]
 connected_concepts: [cognitive-offloading, cognitive-surrender, well-being, anxiety-and-stress, self-efficacy, self-regulated-learning, academic-integrity, ai-literacy, motivation, student-engagement, trust, metacognition]
-connected_articles: [triangga-continuance-chatgpt-dependency-2026, li-academic-stress-ai-dependence-2026, ai-dependency-self-efficacy-teacher-support-burnout-2026, student-dependency-on-ai-literacy-self-efficacy-2026, yan-functional-pathological-ai-dependence-2026, wu-genai-dependence-procrastination-2026, tu-ai-dependence-school-engagement-2026, tan-ai-dependence-academic-engagement-2026, liu-ai-anxiety-burnout-music-students-2026, genai-dependence-research-creativity-2026, yan-conversational-ai-engagement-dependence-synthesis-2026]
+connected_articles: [triangga-continuance-chatgpt-dependency-2026, li-academic-stress-ai-dependence-2026, ai-dependency-self-efficacy-teacher-support-burnout-2026, student-dependency-on-ai-literacy-self-efficacy-2026, yan-functional-pathological-ai-dependence-2026, wu-genai-dependence-procrastination-2026, tu-ai-dependence-school-engagement-2026, tan-ai-dependence-academic-engagement-2026, liu-ai-anxiety-burnout-music-students-2026, genai-dependence-research-creativity-2026, yan-conversational-ai-engagement-dependence-synthesis-2026, qiu-genai-memory-quality-reliance-2026]
 confidence: medium
 contributors: [editor]
 reviewed_by: [editor]
@@ -55,6 +55,8 @@ The AI-dependence literature grew out of two concerns: that students will use to
 **AI literacy is not a simple shield.** [[student-dependency-on-ai-literacy-self-efficacy-2026|Maizel et al. (2026)]] surveyed 478 students in Israel and separated AI literacy into components. Skill-based AI literacy was associated with higher dependency, while AI and academic self-efficacy were protective. This helps explain a confusing pattern: students who know how to use the tool may use it more, and competence does not by itself prevent dependence.
 
 **Doing versus avoiding.** [[wu-genai-dependence-procrastination-2026|Wu (2026)]] distinguishes functional from cognitive dependence among 648 Chinese undergraduates and links them to academic procrastination. The distinction matters because a student may delegate a task for efficiency (functional) or put off starting because the tool will do the work (avoidance). The first is not the same problem as the second.
+
+**Remembered context can carry reliance forward.** [[qiu-genai-memory-quality-reliance-2026|Qiu and Zhang (2026)]] surveyed 589 adult users of generative AI memory functions. Higher perceived memory quality was associated with greater current reliance and stronger willingness to continue using the function. Pleasure, autonomy, and habit mediated both outcomes; trustworthiness mediated current reliance but not prospective use. The authors distinguish reliance during ongoing use from willingness to maintain the function, a useful reminder that dependence is not one thing.
 
 ## Consequences for learning and well-being
 

@@ -1,7 +1,7 @@
 ---
 title: Anthropomorphism
 created: "2026-12-31T09:21:12-05:00"
-updated: "2026-12-31T09:21:12-05:00"
+updated: "2026-12-31T10:30:00-05:00"
 source_updated: "2026-12-31T09:21:12-05:00"
 type: concept
 foundations: []
@@ -11,7 +11,7 @@ ethics: [trust-calibration]
 audience: [learners, instructors, instructional designers, researchers]
 level: [higher ed, k 12]
 connected_concepts: [trust, trust-calibration, ai-avatars-and-synthetic-instructors, conversational-ai, speech-and-voice-technologies, misconceptions, cognitive-offloading, social-emotional-learning, well-being, ai-literacy, student-ai-interaction, human-ai-collaboration]
-connected_articles: [wang-design-students-ai-anthropomorphism-2026, xu-llm-empowered-virtual-avatars-immersive-2026, stillman-dear-gemini-pairr-critical-ai-literacies-2026, chatgpt-feedback-credibility-perceived-learning, huang-unpacking-teachers-engagement-generative-facilitated-2026, gao-too-good-to-resist-overreliance-2026, liu-child-ai-relationships-parents-companions-2026, al-emran-role-ethical-principles-characteristics-shaping-2026, fang-chatbot-psychosocial-extended-use-2025, agent-voice-accents-k12-group-learning, vahedian-children-attitudes-ai-chatbot-2026, ai-pedagogical-accompaniment-amico]
+connected_articles: [wang-design-students-ai-anthropomorphism-2026, xu-llm-empowered-virtual-avatars-immersive-2026, stillman-dear-gemini-pairr-critical-ai-literacies-2026, chatgpt-feedback-credibility-perceived-learning, huang-unpacking-teachers-engagement-generative-facilitated-2026, gao-too-good-to-resist-overreliance-2026, liu-child-ai-relationships-parents-companions-2026, al-emran-role-ethical-principles-characteristics-shaping-2026, fang-chatbot-psychosocial-extended-use-2025, agent-voice-accents-k12-group-learning, vahedian-children-attitudes-ai-chatbot-2026, ai-pedagogical-accompaniment-amico, tian-anthropomorphism-ai-belongingness-2026]
 confidence: medium
 contributors: [editor]
 reviewed_by: [editor]
@@ -55,6 +55,8 @@ The experimental evidence on trust is similarly nuanced. [[chatgpt-feedback-cred
 **It can distort judgment.** [[al-emran-role-ethical-principles-characteristics-shaping-2026|Al-Emran et al. (2026)]] found that students' impressions of generative AI's human-like and cognitive qualities predicted use, while fairness did not reach significance. [[huang-unpacking-teachers-engagement-generative-facilitated-2026|Huang et al. (2026)]] applied the AIDUA model to 225 teachers and found that anthropomorphism raised expectancy beliefs while showing a negative direct association with engagement. In a survey of 249 vocational language learners, [[gao-too-good-to-resist-overreliance-2026|Gao et al. (2026)]] found that anthropomorphic attachment predicted self-reported over-reliance, while perceived AI literacy did not.
 
 **It can be refused.** Anthropomorphism is not an unavoidable effect of interface design. [[stillman-dear-gemini-pairr-critical-ai-literacies-2026|Stillman et al. (2026)]] asked 654 writing students whether a chatbot felt like a tutor, collaborator, or something else; only about half adopted the anthropomorphic roles the prompt offered, and many described it as a tool, a program, or a vending machine. That refusal may be a literacy outcome, not a failure of the interface.
+
+**Affective routes to belongingness.** [[tian-anthropomorphism-ai-belongingness-2026|Tian et al. (2026)]] surveyed 473 college students and found that perceived anthropomorphism related to belongingness need through liking of AI and perceived emotional support in sequence. Confirmatory factor analysis separated the four constructs, but the design was cross-sectional and the outcome measured desire for belonging, not actual belongingness satisfaction. The finding is a reason to ask what social needs an AI is being used to meet, not to treat human-likeness as evidence of genuine care.
 
 **Voice carries social information.** [[agent-voice-accents-k12-group-learning|Ravi et al. (2026)]] found that a British-accented agent was treated more as a tool, while Indian- and African American-accented agents were more readily anthropomorphized and integrated as peers. Accent, gaze, and persona are not neutral; they cue social expectations.
 
