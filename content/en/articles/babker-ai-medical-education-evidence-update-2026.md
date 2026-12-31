@@ -1,7 +1,7 @@
 ---
 title: "Artificial intelligence in undergraduate medical education: a focused systematic evidence update of academic performance, diagnostic reasoning and emerging risks"
 created: "2026-12-31T10:39:00-05:00"
-updated: "2026-12-31T11:05:58-05:00"
+updated: "2026-12-31T11:16:39-05:00"
 published: "2026-12-18"
 type: article
 authors: ["Asaad Babker", "Abdulrab Ahmed M. Alkhanjaf", "Hatem Mohamed", "Manar G. Shalabi", "Anass M. Abbas", "Vyacheslav Lyashenko", "Ahmed L. Osman"]
@@ -47,7 +47,7 @@ verified: [citation, numbers]
 
 The authors conducted a focused systematic evidence update using two 2026 systematic reviews as validated from-inception evidence maps, then an incremental PubMed-centered update, publisher-site verification, exact-title searches, and backward and forward citation chasing through 9 September 2026. Eligibility was restricted to comparative studies of [[undergraduate-education|undergraduate]] medical students, including pre-graduation clerkship and internship rotations.
 
-The update was not prospectively registered and was not screened independently in duplicate. Risk of bias was appraised with RoB 2 for randomized studies and ROBINS-I for nonrandomized studies; outcome confidence used adapted GRADE domains, and synthesis without meta-analysis followed SWiM. Because interventions and outcomes were highly heterogeneous, the synthesis remained structured and narrative. The corpus retained 41 peer-reviewed primary comparative studies.
+The update was not prospectively registered and was not screened independently in duplicate. Risk of bias was appraised with RoB 2 for randomized studies and ROBINS-I for nonrandomized studies; outcome confidence used adapted GRADE domains, and synthesis without meta-analysis followed SWiM. Because interventions and outcomes were highly heterogeneous, the synthesis remained structured and narrative. The review retained 41 peer-reviewed primary comparative studies.
 
 ## What this means for practice
 
