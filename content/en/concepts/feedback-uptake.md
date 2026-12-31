@@ -1,11 +1,11 @@
 ---
 title: "Feedback Uptake"
 created: "2026-12-22T07:40:10-05:00"
-updated: "2026-12-22T09:10:35-05:00"
+updated: "2026-12-31T04:17:14-05:00"
 type: concept
 confidence: medium
 connected_concepts: [feedback, evaluative-judgment, ai-feedback-quality, feedback-literacy, dialogic-feedback, collaborative-learning, transfer-of-learning]
-connected_articles: [pozdniakov-ai-peer-feedback-minimal-adoption-2026, chen-navigating-feedback-translation-training-text-2026, zhang-uptake-ai-trigger-feedback-collaborative-learning-2026, ni-lam-multiliteracies-ai-portfolio-2026, yu-ai-recommendation-disagreement-revision-2026, elkhodr-eliciting-student-authority-over-feedback-2026, farrokhnia-genai-feedback-student-revisions-2026, helm-stop-perfecting-feedback-start-supporting-2026, lu-ai-mediated-feedback-feedbackwriter-rct-2026, sharmin-authorship-ownership-feedback-nonuptake-2026]
+connected_articles: [pozdniakov-ai-peer-feedback-minimal-adoption-2026, chen-navigating-feedback-translation-training-text-2026, zhang-uptake-ai-trigger-feedback-collaborative-learning-2026, ni-lam-multiliteracies-ai-portfolio-2026, yu-ai-recommendation-disagreement-revision-2026, elkhodr-eliciting-student-authority-over-feedback-2026, farrokhnia-genai-feedback-student-revisions-2026, helm-stop-perfecting-feedback-start-supporting-2026, lu-ai-mediated-feedback-feedbackwriter-rct-2026, sharmin-authorship-ownership-feedback-nonuptake-2026, kontorovich-fallible-negotiable-feedback-proofs-2026]
 connected_faqs: [disagree-with-ai-feedback, check-learning-after-ai-feedback, ai-feedback-at-scale]
 pedagogy: [collaborative-learning, transfer-of-learning]
 assessment: [feedback, evaluative-judgment, ai-feedback-quality, feedback-literacy, dialogic-feedback]
@@ -18,6 +18,10 @@ ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1214
     role: revision
     date: "2026-12-22"
+    agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-31"
     agent: hermes-agent
 ---
 
@@ -67,6 +71,8 @@ A zero-change log entry is not one behavior. In LLM-supported problem posing, [[
 [[yu-ai-recommendation-disagreement-revision-2026|Yu (2026)]] found greater immediate writing gains among students who encountered a recommendation that contradicted their initial choice. They adopted fewer suggestions. Seeing a new alternative could itself have helped, so requiring disagreement on every assignment would go beyond the evidence.
 
 In [[elkhodr-eliciting-student-authority-over-feedback-2026|Elkhodr and Gide's systems analysis study (2026)]], groups had to explain both acceptance and refusal. Some pointed to project constraints that the AI missed. The requirement made reasoning visible, but it also gave students an incentive to find something to reject.
+
+[[kontorovich-fallible-negotiable-feedback-proofs-2026|Kontorovich, Wallach, and Malek (2026)]] watched undergraduates contest an LLM's comments on proofs. The model withdrew 14 of the 23 comments challenged, none fully valid; when it held its ground, students followed in eight of nine cases, and every validity repair began with its critique rather than the student's own reading. A negotiable tutor thus changes what a student revises against, and uptake that ignores whether a comment was sound can count compliance as engagement.
 
 ## Better advice, better work and later learning
 

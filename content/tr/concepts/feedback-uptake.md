@@ -5,7 +5,7 @@ updated: "2026-12-26T02:59:36-05:00"
 type: concept
 confidence: medium
 connected_concepts: [feedback, evaluative-judgment, ai-feedback-quality, feedback-literacy, dialogic-feedback, collaborative-learning, transfer-of-learning]
-connected_articles: [pozdniakov-ai-peer-feedback-minimal-adoption-2026, chen-navigating-feedback-translation-training-text-2026, zhang-uptake-ai-trigger-feedback-collaborative-learning-2026, ni-lam-multiliteracies-ai-portfolio-2026, yu-ai-recommendation-disagreement-revision-2026, elkhodr-eliciting-student-authority-over-feedback-2026, farrokhnia-genai-feedback-student-revisions-2026, helm-stop-perfecting-feedback-start-supporting-2026, lu-ai-mediated-feedback-feedbackwriter-rct-2026, sharmin-authorship-ownership-feedback-nonuptake-2026]
+connected_articles: [pozdniakov-ai-peer-feedback-minimal-adoption-2026, chen-navigating-feedback-translation-training-text-2026, zhang-uptake-ai-trigger-feedback-collaborative-learning-2026, ni-lam-multiliteracies-ai-portfolio-2026, yu-ai-recommendation-disagreement-revision-2026, elkhodr-eliciting-student-authority-over-feedback-2026, farrokhnia-genai-feedback-student-revisions-2026, helm-stop-perfecting-feedback-start-supporting-2026, lu-ai-mediated-feedback-feedbackwriter-rct-2026, sharmin-authorship-ownership-feedback-nonuptake-2026, kontorovich-fallible-negotiable-feedback-proofs-2026]
 connected_faqs: [disagree-with-ai-feedback, check-learning-after-ai-feedback, ai-feedback-at-scale]
 pedagogy: [collaborative-learning, transfer-of-learning]
 assessment: [feedback, evaluative-judgment, ai-feedback-quality, feedback-literacy, dialogic-feedback]

@@ -1,14 +1,14 @@
 ---
 title: Distributed Cognition
 created: "2026-08-16T09:22:41-04:00"
-updated: "2026-12-24T07:35:56-05:00"
+updated: "2026-12-31T04:17:14-05:00"
 type: concept
 foundations: [agency, cognitive-offloading, human-ai-collaboration]
 pedagogy: [distributed-cognition, embodied-learning, learning-theories, metacognition, situated-learning]
 confidence: high
 reviewed_by: [editor]
 connected_concepts: [learning-theories, cognitive-offloading, embodied-learning, situated-learning, human-ai-collaboration, agency, metacognition, self-regulated-learning, constructivist, collaborative-learning, ai-education]
-connected_articles: [hao-human-ai-collaborative-problem-solving-cognition, niari-ai-pedagogical-mediator-collaborative-learning, ai-cognitive-partner-co-regulation-learning, ensemble-cognition-philosophy-ai-education, elsayed-pedagogical-symbiosis-posthuman-learner, fowlin-operationalizing-learning-principles-ai, cognitive-commons-ai-expertise-regeneration, choi-teacher-ai-interaction-lesson-design-2026, xu-genai-collaborative-space-2026, cognitive-distribution-student-genai-interaction-2026, akgun-toker-genai-critical-thinking-transactive-memory-2026, schlauch-sociomaterial-literacy-postdigital-design-2026, rivera-novoa-genai-extended-cognition-2026, grechkosei-cognitive-offloading-llms-2027, falloon-human-machine-knowledge-building-reconceptualising-2026, bolognesi-abstraction-embodiment-cognitive-delegation-language-2026, westerbeek-cognitive-resilience-distributed-cognition-2026]
+connected_articles: [hao-human-ai-collaborative-problem-solving-cognition, niari-ai-pedagogical-mediator-collaborative-learning, ai-cognitive-partner-co-regulation-learning, ensemble-cognition-philosophy-ai-education, elsayed-pedagogical-symbiosis-posthuman-learner, fowlin-operationalizing-learning-principles-ai, cognitive-commons-ai-expertise-regeneration, choi-teacher-ai-interaction-lesson-design-2026, xu-genai-collaborative-space-2026, cognitive-distribution-student-genai-interaction-2026, akgun-toker-genai-critical-thinking-transactive-memory-2026, schlauch-sociomaterial-literacy-postdigital-design-2026, rivera-novoa-genai-extended-cognition-2026, grechkosei-cognitive-offloading-llms-2027, falloon-human-machine-knowledge-building-reconceptualising-2026, bolognesi-abstraction-embodiment-cognitive-delegation-language-2026, westerbeek-cognitive-resilience-distributed-cognition-2026, flor-losing-regaining-fire-distributed-cognition-2026]
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1214
     role: revision
@@ -21,6 +21,10 @@ ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1214
     role: revision
     date: "2026-12-24"
+    agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-31"
     agent: hermes-agent
 ---
 
@@ -82,6 +86,8 @@ Distributed cognition provides both a design lens and an evaluation lens. For de
 Fowlin et al. (2026) operationalize that apportionment as a two-phase sequence: build core competencies without AI first, then introduce AI as a cognitive partner whose suggestions students critically evaluate, to prevent automation-related [[deskilling|deskilling]] ([[fowlin-operationalizing-learning-principles-ai|Fowlin et al. (2026)]]).
 
 **Internalized vs. distributed mastery.** The Cognitive Commons framework ([[cognitive-commons-ai-expertise-regeneration|Lovett 2026]]) distinguishes Internalized Mastery (deep domain knowledge in individual minds) from Distributed Mastery (orchestrating human–AI systems) and argues the latter depends on the former via a "Validation Tether": effective oversight of distributed/AI systems presupposes the internalized expertise those systems may undermine. This sharpens the DCog design question — the distribution of cognition must not come at the cost of the expertise that validates it.
+
+[[flor-losing-regaining-fire-distributed-cognition-2026|Flor (2026)]] maps a course before and after generative AI and separates visible results from the residua left by doing the work. When students hand homework to an AI genie, the submitted work looks better while the mental model that lets them fix, improve, reuse, and explain it may not form. He calls that mental residuum FIRE and proposes a gated class-wide board that surfaces peer stuck points after an attempt.
 
 ## Implications for Practice
 

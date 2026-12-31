@@ -6,8 +6,8 @@
 >
 > **Scope of this file:** it lists work in progress only — articles whose full text is still being sought, and pages waiting on a source before their practice and limitations sections can be written. Candidates appear here only while they are being pursued, and no outcome is recorded; items judged unsuitable for the knowledge base are tracked outside this repository.
 
-**Last updated:** 2026-12-30
-**Total backlog:** 4 articles awaiting a full text · 5 candidates ranked for a later run · 52 truncated source texts awaiting PDFs · 19 pages awaiting a full text before their practice and limitations sections can be written
+**Last updated:** 2026-12-31
+**Total backlog:** 4 articles awaiting a full text · 15 candidates ranked for a later run · 52 truncated source texts awaiting PDFs · 19 pages awaiting a full text before their practice and limitations sections can be written
 
 ## Awaiting full text
 
@@ -37,6 +37,21 @@ In-scope candidates from the 2026-12-26..29 prefetch ranked worth ingesting but 
 
 - [Organizational trust, psychological safety, and attitudes toward artificial intelligence in educational organizations: a mixed-methods study](https://doi.org/10.3389/fpsyg.2026.2008022) — DOI: 10.3389/fpsyg.2026.2008022
 - [From constraint to innovation: low-cost artificial intelligence, robotics, and critical AI literacy for educational equity in the Global South](https://doi.org/10.3389/feduc.2026.1951434) — DOI: 10.3389/feduc.2026.1951434
+
+## Ranked for a later run — 2026-12-31 (daily scan)
+
+In-scope candidates from the 2026-12-28..31 prefetch ranked worth ingesting but beyond the six-article cap; full texts are retrievable and open access.
+
+- [Same Transcript, Different Feedback: How Audio Language Models Correct Learners' Spoken French](https://arxiv.org/abs/2612.48413) — arXiv:2612.48413
+- [Evaluating usability of AI GANESH - An Ethical Framework for Artificial Intelligence in Education](https://osf.io/preprints/edarxiv/j65zy_v1/) — DOI: 10.35542/osf.io/j65zy_v1
+- [Perspectives of Teachers and Parents on Cyber Security Education for Children in England](https://arxiv.org/abs/2612.47473) — arXiv:2612.47473
+- [“Roots and Wings”: The Transition from Dependence to Self-Direction in Doctoral Supervision, from the Perspective of Supervisors in Israel](https://doi.org/10.3390/educsci0004744523) — DOI: 10.3390/educsci0004744523
+- [Technology acceptance and affect in generative AI-assisted design: associations with perceived design novelty and utility](https://doi.org/10.3389/fpsyg.2026.1988808) — DOI: 10.3389/fpsyg.2026.1988808
+- [Superconducting Quantum Technology Education in the OpenSuperQPlus project](https://arxiv.org/abs/2612.48163) — arXiv:2612.48163
+- [Amar Bornomala (My Bangla Alphabet): a family-voiced primer built with AI to explore the distance between standard and home language](https://arxiv.org/abs/2612.48362) — arXiv:2612.48362
+- [Privacy Challenges in Data Stewardship at Higher Education Institutions in the USA](https://arxiv.org/abs/2612.48993) — arXiv:2612.48993
+- [Gamifying Language-Mediated Abstraction: Three Years of Word Ladders in the Wild](https://arxiv.org/abs/2612.48452) — arXiv:2612.48452
+- [Threat Protection Configuration for AI-Assisted Programming](https://arxiv.org/abs/2612.49152) — arXiv:2612.49152
 
 ## Backlog cleared — 2026-12-23
 
