@@ -48,7 +48,7 @@ The multi-site case study collected reports from consortium partners using a com
 
 ## What this means for practice
 
-- **Programme designers.** Coordinate shared resources so that hardware-specific training is not available only at a few sites.
+- **Program designers.** Coordinate shared resources so that hardware-specific training is not available only at a few sites.
 - **Physics instructors.** Address [[generative-ai|generative AI]] in [[assessment|assessment]] design and teach how to use [[machine-learning|machine learning]] for quantum hardware.
 - **Consortium leaders.** Treat teaching capacity and access as strategic infrastructure, not only research support.
 

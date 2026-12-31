@@ -51,7 +51,7 @@ The study combined quantitative analysis of [[automated-assessment|automated sco
 
 - **IELTS teachers.** Check [[assessment-validity|score reliability]] for the specific [[generative-ai|generative AI]] model version you use; do not assume equivalent behavior within a product family.
 - **Feedback users.** Ask whether feedback is actionable enough to support revision, and keep a human review step for high-stakes writing decisions.
-- **Programme leaders.** Treat over-reliance as a design issue: build routines for comparing AI feedback with teacher judgment and for teaching students how to use [[feedback|feedback]].
+- **Program leaders.** Treat over-reliance as a design issue: build routines for comparing AI feedback with teacher judgment and for teaching students how to use [[feedback|feedback]].
 
 ## Limitations
 

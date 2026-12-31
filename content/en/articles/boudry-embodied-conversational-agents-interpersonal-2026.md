@@ -50,7 +50,7 @@ The authors developed the AVATALK conversational platform at Howest University o
 
 - **Instructors.** Consider [[conversational-ai|conversational agents]] for low-stakes rehearsal of emotionally difficult conversations, with a clear debrief and human facilitator.
 - **Designers.** Build feedback observation into the scenario rather than treating the conversation alone as the intervention; [[human-ai-collaboration|human–AI collaboration]] includes how the system notices performance.
-- **Programme leaders.** Treat early testing as usability and feasibility evidence, not as proof that learners become more effective communicators.
+- **Program leaders.** Treat early testing as usability and feasibility evidence, not as proof that learners become more effective communicators.
 
 ## Limitations
 

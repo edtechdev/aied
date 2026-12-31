@@ -51,7 +51,7 @@ The study administered the validated AI Literacy Test to 60 undergraduate econom
 
 - **Economics instructors.** Move beyond definitions and data basics to modeling, evaluation, and the societal consequences of AI in economic decisions.
 - **Curriculum designers.** Embed [[ai-literacy|AI literacy]] in [[higher-ed|higher education]] economics courses through discipline-specific cases and [[assessment|assessment]] tasks.
-- **Programme leaders.** Use validated knowledge tests to identify gaps rather than relying only on self-reported confidence.
+- **Program leaders.** Use validated knowledge tests to identify gaps rather than relying only on self-reported confidence.
 
 ## Limitations
 
