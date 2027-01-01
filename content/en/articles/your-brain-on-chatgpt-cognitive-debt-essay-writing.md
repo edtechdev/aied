@@ -1,8 +1,10 @@
 ---
 title: "Your Brain on ChatGPT: Accumulation of Cognitive Debt when Using an AI Assistant for Essay Writing Task"
 created: "2026-08-25T07:50:00-04:00"
-updated: "2026-11-04T16:51:25-05:00"
+updated: "2026-12-31T19:24:20-05:00"
 type: article
+doi: "10.48550/arXiv.2506.08872"
+source_url: "https://arxiv.org/abs/2506.08872v2"
 foundations: [agency, cognitive-offloading]
 pedagogy: [metacognition, student-engagement]
 technology: [generative-ai]
