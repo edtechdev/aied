@@ -7,7 +7,7 @@
 > **Scope of this file:** it lists work in progress only — articles whose full text is still being sought, and pages waiting on a source before their practice and limitations sections can be written. Candidates appear here only while they are being pursued, and no outcome is recorded; items judged unsuitable for the knowledge base are tracked outside this repository.
 
 **Last updated:** 2027-01-01
-**Total backlog:** 9 articles awaiting a full text · 5 candidates ranked for a later run · 52 truncated source texts awaiting PDFs · 19 pages awaiting a full text before their practice and limitations sections can be written
+**Total backlog:** 6 articles awaiting a full text · 5 candidates ranked for a later run · 52 truncated source texts awaiting PDFs · 19 pages awaiting a full text before their practice and limitations sections can be written
 
 ## Awaiting full text
 
@@ -19,10 +19,7 @@
   (Yona Lei, Donald S. Wright, Gary Leydon, Ye Xu and Jaideep S. Talwalkar, *JMIR Medical Education*, 2026) — the final paper is still in production. The accepted preprint is available in PDF, but its license prohibits redistribution; the final CC-BY version is needed. Retry or supply the published PDF.
 - [Different Aims, Different Positions: An Exploratory Mixed-Methods Study of the Social Acceptability of Artificial Intelligence in Education](https://www.frontiersin.org/journals/education/articles/10.3389/feduc.2026.2044682/full) — DOI: 10.3389/feduc.2026.2044682
   (Alexandre Lepage and Florent Michelot, *Frontiers in Education*, 2026) — Frontiers serves only the abstract; the PDF endpoint returned 422, so the full text could not be retrieved. Retry or supply the PDF.
-- [Who Frames, Who Acts, Who Learns? Allocating Decision Rights for Agentic AI in Graduate Medical Education, Clinical Research, and Clinical Care](https://innovapath.us/index.php/IN/article/view/330) — Sohail Rao, *INNOVAPATH* 2(4), 2026. The article page loads but the PDF download returned HTTP 403; the full text could not be retrieved.
-- [Measuring and Promoting Self-Regulation with Agentic AI and Learning Analytics](https://www.researchgate.net/profile/Slavisa-Radovic/publication/419953329_Measuring_and_Promoting_Self-Regulation_with_Agentic_AI_and_Learning_Analytics/links/6b324bc358b762733158d8cd/Measuring-and-Promoting-Self-Regulation-with-Agentic-AI-and-Learning-Analytics.pdf) — N. Seidel and S. Radović, 2026. ResearchGate returned HTTP 403.
 - [The Impact of Artificial Intelligence on University Education: Opportunities and Challenges](https://interonconferences.org/index.php/germany/article/download/410/398) — A. S. Abrorkhanovna and M. M. Ravshanovna, 2026. The download endpoint returned HTTP 403.
-- [Uncovering the Mechanism of AI Literacy and Human-AI Trust on Engagement: A Self-Determination Theory Perspective](https://onlinelibrary.wiley.com/doi/pdf/10.1111/ejed.71010) — Difei Jia and Xi Chen, *European Journal of Education*, 2026. DOI: 10.1111/ejed.71010. Wiley returned HTTP 403.
 - [A Review of the hype and hope of AI literacy in UAE higher education](https://mrforum.com/wp-content/uploads/open_access/9781644904176/122.pdf) — W. Alakaleek, *Materials Research Proceedings*, 2026. The PDF endpoint returned HTTP 403.
 
 ## Ranked for a later run — 2026-12-24 (daily scan)
