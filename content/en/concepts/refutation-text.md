@@ -1,7 +1,7 @@
 ---
 title: Refutation Text
 created: "2026-08-26T10:20:00-04:00"
-updated: "2026-12-15T20:30:00-05:00"
+updated: "2027-01-01T15:17:55-05:00"
 type: concept
 pedagogy: [cognitive-psychology, learning-theories, metacognition, scaffolding]
 technology: [generative-ai]
@@ -31,6 +31,24 @@ ai_assist:
 - Before you read further, name one misconception you currently hold about a subject you teach, and imagine writing the explicit 'wrong' claim and its refutation yourself. What did that exercise reveal about how hard good refutation is to write?
 
 ## Introduction
+
+Refutation text is a text structure designed to change a misconception rather than merely supply new information. It names the misconception, explains why it is wrong, and presents a more adequate conception. The research on it predates generative AI by decades, and those studies supply the baseline against which AI-generated or AI-delivered refutation is now judged.
+
+## Foundational evidence
+
+Refutation texts grew out of the conceptual-change tradition. [Posner et al. (1982)](https://doi.org/10.1002/sce.3730660207) argued that learners abandon a conception only when they become dissatisfied with it and a replacement is intelligible, plausible and fruitful. A refutation text stages that dissatisfaction: it states the common misconception, explains why it fails, and offers the scientific account as a better fit.
+
+[Diakidoy, Kendeou and Ioannides (2003)](https://doi.org/10.1016/S0361-476X(02)00039-5) tested the format with Cypriot sixth graders learning about energy. Students read a refutation text that named and refuted two common preconceptions, read a plain expository text, or received standard instruction alone. The refutation group outperformed both comparison groups on overall learning and conceptual change; the expository text was comparable to standard instruction. Naming the misconception, not only presenting correct information, appeared to do the work.
+
+[Kendeou and van den Broek (2007)](https://doi.org/10.3758/BF03193491) examined online processing with think-aloud and reading-time experiments. Readers with erroneous prior knowledge adjusted their processing only when the text explicitly refuted that knowledge; memory for the text still depended on prior knowledge independently of structure. [Kendeou et al. (2014)](https://doi.org/10.1080/0163853X.2014.913961) then separated refutation from explanation. Refutation plus explanation reduced reading disruption and produced long-term learning; refutation alone reduced but did not eliminate disruption, and explanation alone was as effective during reading. The implication is that a refutation needs a coherent alternative, not only a contradiction.
+
+[Van Loon et al. (2015)](https://doi.org/10.1016/j.cedpsych.2015.04.003) tested whether confidence changes the effect. In a study of 114 eighth graders reading about science, refutation texts produced hypercorrection: high-confidence misconceptions were corrected more often than after standard texts, while low-confidence misconceptions did not benefit. Gains were clearer on true/false items than open-ended items, so a refutation can sound right without supporting fuller understanding. [Mason, Gava and Boldrin (2008)](https://doi.org/10.1037/0022-0663.100.2.291) found a similar boundary in fifth graders reading about light. The strongest gains came from refutation text combined with high topic interest and more advanced epistemological beliefs, and the advantage held for two of three light phenomena. Learner characteristics, not text structure alone, shape the result.
+
+[Tippett (2010)](https://doi.org/10.1007/s10763-010-9203-x) reviewed two decades of science and reading research. Reading a refutation text was more likely than reading a traditional expository text to produce conceptual change, but the review found no clear developmental pattern. Later syntheses estimate the average advantage. [Schroeder and Kucera (2022)](https://doi.org/10.1007/s10648-021-09656-z) pooled 44 independent comparisons with 3,869 participants and found a moderate effect, g = 0.41 (95% CI 0.30 to 0.51), with substantial heterogeneity. [Danielson et al. (2025)](https://doi.org/10.1080/00461520.2024.2365628) analyzed 71 articles, 76 studies and 294 effect sizes in a preregistered meta-analysis. Refutation texts showed a consistent advantage, with g = 0.37 for accurate beliefs across 67 studies, but no detectable change in attitudes. The effect is real, modest and variable.
+
+Taken together, the foundational record supports a conditional claim: refutation texts reliably outperform ordinary expository texts on conceptual learning, and the benefit depends on prior knowledge, confidence, interest, epistemological beliefs, text quality and the outcome measured. Most evidence concerns beliefs and conceptual understanding rather than durable classroom achievement. The AI studies above extend this base by asking whether dialogue, personalization or generated text can improve on the format.
+
+For practice, the evidence supports four moves. State the misconception in the form learners actually hold it, explain why it fails before presenting the scientific account, pair the refutation with a concrete and interesting example, and check understanding with an open-ended explanation rather than a true/false item. Ask learners how confident they are in the misconception: highly confident misconceptions may benefit most from direct refutation, while low-confidence ones may need more explanation and follow-up.
 
 ## The concept
 
