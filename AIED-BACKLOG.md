@@ -7,7 +7,7 @@
 > **Scope of this file:** it lists work in progress only — articles whose full text is still being sought, and pages waiting on a source before their practice and limitations sections can be written. Candidates appear here only while they are being pursued, and no outcome is recorded; items judged unsuitable for the knowledge base are tracked outside this repository.
 
 **Last updated:** 2027-01-01
-**Total backlog:** 6 articles awaiting a full text · 5 candidates ranked for a later run · 52 truncated source texts awaiting PDFs · 19 pages awaiting a full text before their practice and limitations sections can be written
+**Total backlog:** 4 articles awaiting a full text · 5 candidates ranked for a later run · 52 truncated source texts awaiting PDFs · 19 pages awaiting a full text before their practice and limitations sections can be written
 
 ## Awaiting full text
 
@@ -19,8 +19,6 @@
   (Yona Lei, Donald S. Wright, Gary Leydon, Ye Xu and Jaideep S. Talwalkar, *JMIR Medical Education*, 2026) — the final paper is still in production. The accepted preprint is available in PDF, but its license prohibits redistribution; the final CC-BY version is needed. Retry or supply the published PDF.
 - [Different Aims, Different Positions: An Exploratory Mixed-Methods Study of the Social Acceptability of Artificial Intelligence in Education](https://www.frontiersin.org/journals/education/articles/10.3389/feduc.2026.2044682/full) — DOI: 10.3389/feduc.2026.2044682
   (Alexandre Lepage and Florent Michelot, *Frontiers in Education*, 2026) — Frontiers serves only the abstract; the PDF endpoint returned 422, so the full text could not be retrieved. Retry or supply the PDF.
-- [The Impact of Artificial Intelligence on University Education: Opportunities and Challenges](https://interonconferences.org/index.php/germany/article/download/410/398) — A. S. Abrorkhanovna and M. M. Ravshanovna, 2026. The download endpoint returned HTTP 403.
-- [A Review of the hype and hope of AI literacy in UAE higher education](https://mrforum.com/wp-content/uploads/open_access/9781644904176/122.pdf) — W. Alakaleek, *Materials Research Proceedings*, 2026. The PDF endpoint returned HTTP 403.
 
 ## Ranked for a later run — 2026-12-24 (daily scan)
 
