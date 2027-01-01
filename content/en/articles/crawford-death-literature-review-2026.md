@@ -1,6 +1,6 @@
 ---
 title: "Death of The Literature Review? Why Generative Artificial Intelligence is Not a Substitute for Scholarship"
-created: "2027-01-01T06:10:00-05:00"
+created: "2027-01-01T05:48:00-05:00"
 updated: "2027-01-01T06:10:00-05:00"
 published: "2026-12-31"
 type: article

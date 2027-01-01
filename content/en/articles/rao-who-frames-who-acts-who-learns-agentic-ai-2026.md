@@ -1,6 +1,6 @@
 ---
 title: "Who Frames, Who Acts, Who Learns? Allocating Decision Rights for Agentic AI in Graduate Medical Education, Clinical Research, and Clinical Care"
-created: "2027-01-01T08:00:00-05:00"
+created: "2027-01-01T07:25:07-05:00"
 updated: "2027-01-01T08:00:00-05:00"
 published: "2026-12-29"
 type: article

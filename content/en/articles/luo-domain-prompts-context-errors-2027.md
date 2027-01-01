@@ -1,6 +1,6 @@
 ---
 title: "Domain-specific knowledge and examples in the prompt empower ChatGPT to detect context-sensitive errors more effectively"
-created: "2027-01-01T06:00:00-05:00"
+created: "2027-01-01T05:48:00-05:00"
 updated: "2027-01-01T06:00:00-05:00"
 published: "2026-03-29"
 type: article

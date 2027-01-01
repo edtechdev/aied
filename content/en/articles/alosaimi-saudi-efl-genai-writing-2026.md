@@ -1,6 +1,6 @@
 ---
 title: "Beyond adoption: How students and faculty negotiate the responsible use of generative AI in Saudi EFL academic writing"
-created: "2027-01-01T06:05:00-05:00"
+created: "2027-01-01T05:48:00-05:00"
 updated: "2027-01-01T06:05:00-05:00"
 published: "2026-12-31"
 type: article

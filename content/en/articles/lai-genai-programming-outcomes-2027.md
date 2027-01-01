@@ -1,6 +1,6 @@
 ---
 title: "Exploring the impact of generative artificial intelligence assistance on programming learning outcomes"
-created: "2027-01-01T05:55:00-05:00"
+created: "2027-01-01T05:48:00-05:00"
 updated: "2027-01-01T05:55:00-05:00"
 published: "2026-03-29"
 type: article

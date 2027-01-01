@@ -1,6 +1,6 @@
 ---
 title: "Measuring and Promoting Self-Regulation with Agentic AI and Learning Analytics"
-created: "2027-01-01T08:05:00-05:00"
+created: "2027-01-01T07:25:07-05:00"
 updated: "2027-01-01T08:05:00-05:00"
 published: "2026-04-01"
 type: article

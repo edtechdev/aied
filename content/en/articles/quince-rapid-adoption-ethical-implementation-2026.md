@@ -1,6 +1,6 @@
 ---
 title: "From Rapid Adoption to Ethical Implementation: Recentring the Student in Generative AI-Enabled Higher Education"
-created: "2027-01-01T05:50:00-05:00"
+created: "2027-01-01T05:48:00-05:00"
 updated: "2027-01-01T05:50:00-05:00"
 published: "2026-12-31"
 type: article
