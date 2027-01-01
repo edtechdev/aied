@@ -1,7 +1,7 @@
 ---
 title: Cognitive Load Theory
 created: "2026-12-11T11:40:00-05:00"
-updated: "2026-12-21T06:13:49-05:00"
+updated: "2027-01-01T06:20:00-05:00"
 source_updated: "2026-12-11T11:40:00-05:00"
 type: concept
 foundations: [cognitive-offloading]
@@ -11,7 +11,7 @@ audience: [instructors, instructional designers, researchers]
 level: [higher ed, secondary]
 confidence: high
 connected_concepts: [cognitive-offloading, cognitive-surrender, worked-examples, scaffolding, desirable-difficulties, prior-knowledge, metacognition, self-regulated-learning, distributed-cognition, learning-design]
-connected_articles: [wenzel-conversational-ai-feedback-cognitive-load-game-2026, wu-genai-use-patterns-knowledge-organization-2026, yusuf-genai-expertise-reversal-cognitive-load-2026, hahn-ai-worked-examples-physics-undergraduate-2026, genai-cognitive-scaffold-geometric-reasoning-2026, brcic-effortless-trap-productive-struggle-2026, metacognitive-training-optimal-cognitive-offloading-2026, critical-thinking-paradox-genai-learning-2026, sidorkin-extended-executive-cognition-2025, englmeier-ai-scaffolding-self-paced-learning-2025, cognitive-load-genai-reading-rct-2027, ye-ai-verification-burden-academic-exhaustion-2026, pan-flow-experience-programming-llm-agent-2027, xie-lightening-load-effects-agent-generated-2026]
+connected_articles: [wenzel-conversational-ai-feedback-cognitive-load-game-2026, wu-genai-use-patterns-knowledge-organization-2026, yusuf-genai-expertise-reversal-cognitive-load-2026, hahn-ai-worked-examples-physics-undergraduate-2026, genai-cognitive-scaffold-geometric-reasoning-2026, brcic-effortless-trap-productive-struggle-2026, metacognitive-training-optimal-cognitive-offloading-2026, critical-thinking-paradox-genai-learning-2026, sidorkin-extended-executive-cognition-2025, englmeier-ai-scaffolding-self-paced-learning-2025, cognitive-load-genai-reading-rct-2027, ye-ai-verification-burden-academic-exhaustion-2026, pan-flow-experience-programming-llm-agent-2027, xie-lightening-load-effects-agent-generated-2026, lai-genai-programming-outcomes-2027]
 contributors: [editor]
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
@@ -39,6 +39,10 @@ ai_assist:
     date: "2026-12-21"
     agent: hermes-agent
 
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2027-01-01"
+    agent: hermes-agent
 ---
 
 > **Cognitive load theory** — an account of instruction built on one constraint: working memory holds only a few novel elements at a time, while long-term memory holds schemas that let an expert treat many elements as one. Instruction that overloads working memory prevents the schema construction it is trying to cause. The theory matters in [[ai-education|AI education]] because it separates two things a tool can do at once: remove work that was in the way, and remove the work that was the point.
@@ -102,6 +106,8 @@ Designing for load, in other words, does not require the newest delivery mechani
 Help also becomes load when verifying it costs more than the task itself. In a three-wave survey of 538 Chinese university students, [[ye-ai-verification-burden-academic-exhaustion-2026|Ye and Zhao (2026)]] separate two costs of AI-assisted study: verification burden, the effort of establishing whether a claim is credible, and interaction fragmentation, the disruption of task continuity. All three output features raised both, contradiction most strongly (0.300 and 0.273); verification burden showed the stronger association with overload (0.329 against 0.226), and emotional exhaustion the strongest direct path to disengagement (0.286). Perceived domain knowledge buffered the burden-to-overload paths only slightly (−0.093 and −0.071).
 
 An experiment with 70 programming novices found that a dynamic LLM agent lowered extraneous load and raised germane load while preserving intrinsic load; the study's conditions were bundled, so the loads are linked to the adaptive design rather than to the model alone ([[pan-flow-experience-programming-llm-agent-2027|Pan et al., 2027]]).
+
+**Lower initial load may predict who benefits from a short AI scaffold.** [[lai-genai-programming-outcomes-2027|Lai and Lin (2027)]] studied 28 first-year programming students in a single [[generative-ai|generative AI]]-supported session. Test scores rose, while self-reported cognitive load increased slightly rather than falling; students with lighter initial load improved significantly, while those with the heaviest load did not. The clusters were very small, the study had no control group, and the session lasted two hours, so the pattern is exploratory. It still cautions against assuming that AI support reduces load: it can add information and decisions for learners already near capacity.
 
 ## Designing for load with AI
 

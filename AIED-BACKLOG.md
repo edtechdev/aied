@@ -20,17 +20,6 @@
 - [Different Aims, Different Positions: An Exploratory Mixed-Methods Study of the Social Acceptability of Artificial Intelligence in Education](https://www.frontiersin.org/journals/education/articles/10.3389/feduc.2026.2044682/full) — DOI: 10.3389/feduc.2026.2044682
   (Alexandre Lepage and Florent Michelot, *Frontiers in Education*, 2026) — Frontiers serves only the abstract; the PDF endpoint returned 422, so the full text could not be retrieved. Retry or supply the PDF.
 
-## Ranked for a later run — 2027-01-01 (daily scan)
-
-In-scope candidates from the 2026-12-29..01 prefetch ranked worth ingesting but beyond the six-article cap; full texts are retrievable and open access.
-
-- [The AI Co-Educator: A Framework and Guide for Verification in Machine Learning Higher Education](https://arxiv.org/abs/2612.50306) — arXiv:2612.50306
-- [From Rapid Adoption to Ethical Implementation: Recentring the Student in Generative AI-Enabled Higher Education](https://doi.org/10.53761/xg61ak02) — DOI: 10.53761/xg61ak02
-- [Exploring the impact of generative artificial intelligence assistance on programming learning outcomes](https://doi.org/10.30191/ets.202701_30(1).rp07) — DOI: 10.30191/ets.202701_30(1).rp07
-- [Domain-specific knowledge and examples in the prompt empower ChatGPT to detect context-sensitive errors more effectively](https://doi.org/10.30191/ets.202701_30(1).rp08) — DOI: 10.30191/ets.202701_30(1).rp08
-- [Beyond adoption: How students and faculty negotiate the responsible use of generative AI in Saudi EFL academic writing](https://doi.org/10.1080/2331186x.2026.2785862) — DOI: 10.1080/2331186x.2026.2785862
-- [Death of The Literature Review? Why Generative Artificial Intelligence is Not a Substitute for Scholarship](https://doi.org/10.53761/20b0h624) — DOI: 10.53761/20b0h624
-
 ## Ranked for a later run — 2026-12-24 (daily scan)
 
 In-scope candidates from the 2026-12-21..24 prefetch ranked worth ingesting but beyond the six-article cap; full texts are retrievable and open access.
@@ -48,6 +37,10 @@ In-scope candidates from the 2026-12-26..29 prefetch ranked worth ingesting but 
 
 - [Organizational trust, psychological safety, and attitudes toward artificial intelligence in educational organizations: a mixed-methods study](https://doi.org/10.3389/fpsyg.2026.2008022) — DOI: 10.3389/fpsyg.2026.2008022
 - [From constraint to innovation: low-cost artificial intelligence, robotics, and critical AI literacy for educational equity in the Global South](https://doi.org/10.3389/feduc.2026.1951434) — DOI: 10.3389/feduc.2026.1951434
+
+## Backlog cleared — 2027-01-01 (daily-scan overflow)
+
+The six over-cap candidates ranked on 2027-01-01 were ingested: the AI Co-Educator framework, Quince and Fitzgerald's ethical-implementation commentary, the two Taiwan ET&S studies of generative AI in programming and prompt-based error detection, Alosaimi's Saudi EFL mixed-methods study, and Crawford et al.'s literature-review commentary.
 
 ## Backlog cleared — 2026-12-31 (daily-scan overflow)
 

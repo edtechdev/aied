@@ -1,7 +1,7 @@
 ---
 title: AI-Assisted Educational Research
 created: "2026-10-05T10:45:00-04:00"
-updated: "2026-12-31T17:30:59-05:00"
+updated: "2027-01-01T06:20:00-05:00"
 type: concept
 foundations: [ai-literacy, human-ai-collaboration]
 technology: [generative-ai, llm, human-in-the-loop-ai, simulating-students, simulation]
@@ -45,8 +45,12 @@ ai_assist:
     role: revision
     date: "2026-12-31"
     agent: "ChatGPT"
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2027-01-01"
+    agent: hermes-agent
 connected_concepts: [research-methods-aied, ai-ed-evaluation, interpreting-and-applying-aied-research, limitations-in-aied-research, meta-analysis-systematic-review, qualitative-research, quantitative-research, mixed-methods-research, benchmark, educational-measurement, assessment-validity, learning-gains, simulating-students, simulation, student-modeling, knowledge-tracing, generative-ai, llm, human-in-the-loop-ai, ai-literacy, academic-integrity, ai-use-disclosure, hallucination-risk, trust, higher-ed, educational-development]
-connected_articles: [ai-methodologies-science-education-research-2026, scaffolding-systematic-reviews-2026, dai-chan-responsible-genai-research-ai-literacy-2026, citation-errors-hallucinations-computing-education-2026, prisma-llm-ai-assisted-systematic-reviews-2026, genai-academic-search-workshop, persistent-ai-agents-academic-research, ai-assisted-writing-research-teams, educlaw-bench-pedagogical-llm-agents-2026, beagle-grounded-learner-emulation-2026, llm-student-simulation-misconception-faithfulness, llm-judged-helpfulness-pedagogy-signal, okon-ai-tools-research-productivity-nigeria-2026, ren-automated-coding-self-regulated-learning-2026, chandler-genai-literature-search-tools-scholarly-2026, zhao-ai-research-productivity-graduate-2026]
+connected_articles: [ai-methodologies-science-education-research-2026, scaffolding-systematic-reviews-2026, dai-chan-responsible-genai-research-ai-literacy-2026, citation-errors-hallucinations-computing-education-2026, prisma-llm-ai-assisted-systematic-reviews-2026, genai-academic-search-workshop, persistent-ai-agents-academic-research, ai-assisted-writing-research-teams, educlaw-bench-pedagogical-llm-agents-2026, beagle-grounded-learner-emulation-2026, llm-student-simulation-misconception-faithfulness, llm-judged-helpfulness-pedagogy-signal, okon-ai-tools-research-productivity-nigeria-2026, ren-automated-coding-self-regulated-learning-2026, chandler-genai-literature-search-tools-scholarly-2026, zhao-ai-research-productivity-graduate-2026, crawford-death-literature-review-2026]
 ---
 
 > **AI-Assisted Educational Research** — the use of AI tools to support any stage of educational scholarship, including finding sources, reviewing records, interpreting data, and preparing a paper. It also examines what these tools do to the credibility and authorship of the resulting knowledge.
@@ -165,6 +169,8 @@ Their count is a deliberate lower bound, and they present the problem as shared 
 The scale effects of AI writing appear in a second bibliometric study. [[ai-assisted-writing-research-teams|Wang et al. (2026)]] analyzed 147,074 publications from PLoS and Nature portfolio journals since 2020 and associated AI-assisted writing with smaller, junior-leaning teams. At the extreme shift from no to full AI assistance, team size was 22.1% smaller in PLoS and 45.5% smaller in Nature (Poisson β = −0.250 and −0.607, both p < 0.01).
 
 Impact did not obviously suffer. About 7.34% of AI-assisted PLoS papers and 7.40% of Nature ones reached the top 5% of FWCI, above both human-written comparison groups, and matched comparisons showed 3.0% and 2.7% higher probability of top-5% FWCI (both p < 0.01). The data are observational, so the authors decline strong causal claims.
+
+**A fluent review is not yet scholarship.** [[crawford-death-literature-review-2026|Crawford et al. (2026)]] argue that generative AI can summarize and organize literature without constructing the bounded object and argument a review requires. They name ten failure modes across navigation, analysis, and scholarly accountability, from the Gaping Hole Review to the Proxy Review, and propose three bounded roles for GenAI: critical adversary, diagnostic scout, and coherence examiner. The piece is a commentary, not an empirical test, but it gives research-methods instruction a vocabulary for distinguishing AI assistance from the inquiry that gives a review its standing.
 
 ## Persistent agents in the research environment
 
