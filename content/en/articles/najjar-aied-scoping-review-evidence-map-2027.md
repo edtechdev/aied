@@ -1,12 +1,12 @@
 ---
 title: "Artificial Intelligence in Education: A Scoping Review and Evidence Map of Experimental and Comparative Studies of Learning and Cognitive Outcomes"
 created: "2026-12-31T10:05:00-05:00"
-updated: "2026-12-31T11:05:58-05:00"
+updated: "2026-12-31T19:15:47-05:00"
 published: "2026-12-31"
 type: article
 authors: ["Najib Najjar", "Maya El Hajj", "Harvey Oueijan", "Tania Bitar", "Walid Hleihel"]
 venue: "Education Sciences"
-doi: "10.3390/educsci17010061"
+doi: "10.3390/educsci0004765810"
 source_url: "https://www.mdpi.com/2227-7102/17/1/61"
 sources: ["raw/papers/najjar-aied-scoping-review-evidence-map-2027.md"]
 evidence_context: educational
@@ -27,6 +27,10 @@ contributors: [editor]
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1214
     role: drafting
+    date: "2026-12-31"
+    agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
     date: "2026-12-31"
     agent: hermes-agent
 source_depth: full text
@@ -61,4 +65,4 @@ This is a scoping review of abstracts, not a systematic review with quality appr
 
 ## Citation
 
-Najjar, N., El Hajj, M., Oueijan, H., Bitar, T., & Hleihel, W. (2027). [*Artificial Intelligence in Education: A Scoping Review and Evidence Map of Experimental and Comparative Studies of Learning and Cognitive Outcomes*](https://www.mdpi.com/2227-7102/17/1/61). *Education Sciences, 17*(1), 61. https://doi.org/10.3390/educsci17010061
+Najjar, N., El Hajj, M., Oueijan, H., Bitar, T., & Hleihel, W. (2027). [*Artificial Intelligence in Education: A Scoping Review and Evidence Map of Experimental and Comparative Studies of Learning and Cognitive Outcomes*](https://www.mdpi.com/2227-7102/17/1/61). *Education Sciences, 17*(1), 61. https://doi.org/10.3390/educsci0004765810
