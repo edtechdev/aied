@@ -6,7 +6,7 @@
 >
 > **Scope of this file:** it lists work in progress only — articles whose full text is still being sought, and pages waiting on a source before their practice and limitations sections can be written. Candidates appear here only while they are being pursued, and no outcome is recorded; items judged unsuitable for the knowledge base are tracked outside this repository.
 
-**Last updated:** 2026-12-31
+**Last updated:** 2027-01-01
 **Total backlog:** 4 articles awaiting a full text · 5 candidates ranked for a later run · 52 truncated source texts awaiting PDFs · 19 pages awaiting a full text before their practice and limitations sections can be written
 
 ## Awaiting full text
@@ -19,6 +19,17 @@
   (Yona Lei, Donald S. Wright, Gary Leydon, Ye Xu and Jaideep S. Talwalkar, *JMIR Medical Education*, 2026) — the final paper is still in production. The accepted preprint is available in PDF, but its license prohibits redistribution; the final CC-BY version is needed. Retry or supply the published PDF.
 - [Different Aims, Different Positions: An Exploratory Mixed-Methods Study of the Social Acceptability of Artificial Intelligence in Education](https://www.frontiersin.org/journals/education/articles/10.3389/feduc.2026.2044682/full) — DOI: 10.3389/feduc.2026.2044682
   (Alexandre Lepage and Florent Michelot, *Frontiers in Education*, 2026) — Frontiers serves only the abstract; the PDF endpoint returned 422, so the full text could not be retrieved. Retry or supply the PDF.
+
+## Ranked for a later run — 2027-01-01 (daily scan)
+
+In-scope candidates from the 2026-12-29..01 prefetch ranked worth ingesting but beyond the six-article cap; full texts are retrievable and open access.
+
+- [The AI Co-Educator: A Framework and Guide for Verification in Machine Learning Higher Education](https://arxiv.org/abs/2612.50306) — arXiv:2612.50306
+- [From Rapid Adoption to Ethical Implementation: Recentring the Student in Generative AI-Enabled Higher Education](https://doi.org/10.53761/xg61ak02) — DOI: 10.53761/xg61ak02
+- [Exploring the impact of generative artificial intelligence assistance on programming learning outcomes](https://doi.org/10.30191/ets.202701_30(1).rp07) — DOI: 10.30191/ets.202701_30(1).rp07
+- [Domain-specific knowledge and examples in the prompt empower ChatGPT to detect context-sensitive errors more effectively](https://doi.org/10.30191/ets.202701_30(1).rp08) — DOI: 10.30191/ets.202701_30(1).rp08
+- [Beyond adoption: How students and faculty negotiate the responsible use of generative AI in Saudi EFL academic writing](https://doi.org/10.1080/2331186x.2026.2785862) — DOI: 10.1080/2331186x.2026.2785862
+- [Death of The Literature Review? Why Generative Artificial Intelligence is Not a Substitute for Scholarship](https://doi.org/10.53761/20b0h624) — DOI: 10.53761/20b0h624
 
 ## Ranked for a later run — 2026-12-24 (daily scan)
 
