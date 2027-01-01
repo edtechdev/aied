@@ -14,7 +14,11 @@ whole only for redundancy, which is a property no single line can be judged on.
   FAIL  duplicate sentence        - an added sentence that repeats one already on the
                                     page (>= 80% shared content words): redundancy
   FAIL  added sentence > 55 words - a new sentence long enough to lose the reader
-  WARN  narrative grew > 15%      - the page is getting heavier, check it still flows
+  WARN  narrative grew > 15%      - the page is getting heavier, check it still flows.
+                                    Growth is measured outside the canonical
+                                    `## Foundational evidence` section: the research
+                                    base is budgeted separately (max 900 words) so
+                                    adding it does not trip this warning.
   WARN  added paragraph > 150 w   - a wall of text in a bulleted-page idiom
 
 Usage:
@@ -35,6 +39,8 @@ SENTENCE_MAX = 55
 PARAGRAPH_MAX = 150
 SIMILARITY = 0.80
 GROWTH_WARN = 0.15
+FOUNDATIONAL_HEADING = re.compile(r'^##\s+Foundational evidence\s*$', re.M)
+FOUNDATIONAL_MAX = 900
 
 STOP = set("""a an the and or but if then than that this these those of to in on for with as at by
 from into over under about it its is are was were be been being has have had do does did not no
@@ -58,6 +64,29 @@ def narrative(text: str) -> str:
             text = parts[1]
     m = CONNECTED.search(text)
     return text[:m.start()] if m else text
+
+
+def foundational_span(text: str) -> tuple[int, int] | None:
+    """Span of the canonical Foundational evidence section, if present."""
+    m = FOUNDATIONAL_HEADING.search(text)
+    if not m:
+        return None
+    nxt = re.search(r'^##\s+', text[m.end():], re.M)
+    end = m.end() + nxt.start() if nxt else len(text)
+    return m.start(), end
+
+
+def narrative_without_foundational(text: str) -> str:
+    """Narrative minus the canonical foundational-research section.
+
+    Foundational evidence has its own budget. Counting it as narrative growth makes
+    every page that gains a proper research base look like bloat.
+    """
+    span = foundational_span(text)
+    if not span:
+        return text
+    start, end = span
+    return text[:start] + text[end:]
 
 
 def strip_markup(line: str) -> str:
@@ -176,7 +205,7 @@ def head_narrative_words(slug: str) -> int | None:
                          cwd=WIKI, capture_output=True, text=True)
     if out.returncode != 0:
         return None
-    return len(narrative(out.stdout).split())
+    return len(narrative_without_foundational(narrative(out.stdout)).split())
 
 
 def changed_slugs() -> list[str]:
@@ -273,14 +302,26 @@ def main(argv: list[str]) -> int:
                 print(f'{slug}: WARNING added paragraph of {n} words (max {PARAGRAPH_MAX})')
                 warnings += 1
 
-        # 4. narrative growth vs HEAD
+        # 4. narrative growth vs HEAD, excluding the separately budgeted
+        # Foundational evidence section
         old_n = head_narrative_words(slug)
         if old_n:
-            new_n = len(body.split())
+            new_n = len(narrative_without_foundational(body).split())
             if (new_n - old_n) / old_n > GROWTH_WARN:
                 pct = 100 * (new_n - old_n) / old_n
                 print(f'{slug}: WARNING narrative grew {pct:.0f}% '
                       f'({old_n} -> {new_n} words)')
+                warnings += 1
+
+        # 4b. Foundational evidence has its own ceiling (and its own canonical
+        # header); it is not part of the narrative-growth calculation above.
+        span = foundational_span(body)
+        if span:
+            start, end = span
+            n = len(body[start:end].split())
+            if n > FOUNDATIONAL_MAX:
+                print(f'{slug}: WARNING Foundational evidence is {n} words '
+                      f'(max {FOUNDATIONAL_MAX})')
                 warnings += 1
 
     print()

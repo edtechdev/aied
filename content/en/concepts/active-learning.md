@@ -1,7 +1,7 @@
 ---
 title: Active Learning
 created: "2026-08-09T07:47:05-04:00"
-updated: "2026-12-31T13:20:00-05:00"
+updated: "2027-01-01T15:35:16-05:00"
 connected_faqs: [does-ai-help-students-learn, designing-ai-into-learning]
 type: concept
 foundations: [ai-education, learning-design]
@@ -40,6 +40,20 @@ connected_articles: [kestin-ai-tutoring-outperforms-active-learning-rct-2025, ai
 Active learning is a foundational principle in education research, grounded in [[constructivist|constructivism]] theories that position [[learners|learners]] as active constructors of knowledge. In the context of AI in education, the concept takes on dual significance: AI tools can support active learning at scale (through [[intelligent-tutoring|interactive tutoring]], [[simulation|simulations]], and [[adaptive-learning|adaptive feedback]]), but poorly designed AI tools can also undermine it by [[cognitive-offloading|doing the cognitive work]] for students. The tension between AI assistance and active cognitive engagement — explored in articles like [[lak2026-hint-button-unproductive-use|An et al. (2026)]] on premature hint use and [[efficiency-gain-illusion-ai-overreliance|Yu et al. (2026)]] on [[cognitive-offloading|Over-Reliance]] — is a central concern.
 
 AI-enabled active learning takes several forms: [[intelligent-tutoring|intelligent tutoring]] systems that engage students in problem-solving rather than answer-giving, [[genai-mindtool-generative-learning|Dabbagh et al. (2026)]] approaches where students use AI as a thinking tool rather than a substitute, [[test-driven-ai-assisted-learning|Liu et al. (2026)]] where students drive [[student-ai-interaction|AI interaction]] rather than follow it, and [[curiobot-llm-tutoring-exploratory-learning|Ganganath et al. (2026)]] exploratory learning environments. The [[scaffolding|scaffolding]] concept is tightly coupled: active learning needs support that is calibrated, then withdrawn as learners gain competence, and AI tutors must learn that timing.
+
+## Foundational evidence
+
+Active learning is an umbrella for instruction that asks students to do something and then think about what they are doing, rather than only listen. [Bonwell and Eison (1991)](https://eric.ed.gov/?id=ED336049) set out the definition for higher education, and [Prince (2004)](https://doi.org/10.1002/j.2168-9830.2004.tb00809.x) reviewed the evidence for its core elements. Prince found broad but uneven support for active, collaborative, cooperative and problem-based methods. The common thread was that learners generate, explain or apply rather than only receive.
+
+[Chi and Wylie (2014)](https://doi.org/10.1080/00461520.2014.965823) supplied the framework that now organizes much of the field. Their ICAP model distinguishes four engagement modes: passive, active, constructive and interactive. It predicts that learning rises as students move from receiving information to manipulating it, generating new ideas, and co-constructing meaning with others. Studies of note-taking, concept mapping and self-explaining support the ordering. The practical point is that "active" is not the top rung: clicking, copying or following a fixed procedure is active, but explaining, predicting and building an explanation are constructive or interactive.
+
+The strongest average evidence comes from undergraduate STEM. [Freeman et al. (2014)](https://doi.org/10.1073/pnas.1319030111) meta-analyzed 225 studies comparing active learning with traditional lecturing. Examination and concept-inventory scores rose by 0.47 standard deviations under active learning, and failure rates were 21.8% versus 33.8% under lecturing. The authors estimated that active learning would raise average grades by about half a letter. The evidence is strongest for science, engineering and mathematics courses, not every subject or age group.
+
+Two later studies add important qualifications. [Deslauriers et al. (2019)](https://doi.org/10.1073/pnas.1821936116) randomized students in an introductory physics course to active or passive sessions with identical materials. Students in the active sessions learned more, about 0.46 standard deviations on the examination, but felt they had learned less, reporting 0.56 standard deviations lower feelings of learning. That gap helps explain why students and instructors often resist active methods even when they work. [Theobald et al. (2020)](https://doi.org/10.1073/pnas.1916903117) examined equity. Across 15 studies with 9,238 students on exams and 26 studies with 44,606 students on failure rates, active learning narrowed achievement gaps for underrepresented students by 33% on exams and 45% on passing rates. The gap narrowed most in high-intensity courses where students spent at least two-thirds of class time on active work.
+
+Taken together, the foundational record supports a conditional claim: active learning produces reliable but variable gains, depending on the kind of thinking students do, how much class time they spend doing it, and how well the activity is structured and supported. The research does not support the idea that any activity counts. Busywork, unguided group work and clicking through a tool can leave learners in the passive or shallow-active modes. The evidence supports designs that make learners generate, explain, predict or solve before receiving an answer.
+
+For practice, start with a short prediction, recall or problem attempt before explaining; ask students to construct an explanation or example, not merely repeat a definition; make individual thinking visible before group discussion; and tell students why the session may feel harder than a fluent lecture. Check learning with unassisted tasks rather than student satisfaction alone, and protect enough class time for the activity to count as high-intensity.
 
 ## How active learning appears in the research
 
