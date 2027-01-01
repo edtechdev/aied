@@ -445,6 +445,18 @@ export const VIDEOS: Video[] = [
     resources: [],
     articles: [],
   },
+  {
+    slug: 'game-anything-better-stack',
+    youtubeId: 'EqDY-DbARz8',
+    title: 'Your Coding Agent Can Teach You Anything Now',
+    summary:
+      'A Better Stack walkthrough of Game-Anything: playing Objection! and Big-O Warehouse, showing how a coding agent turns a prompt into a rulebook and testing whether the game teaches what it claims.',
+    seconds: 402,
+    concepts: [],
+    faqs: [],
+    resources: ['game-anything'],
+    articles: [],
+  },
 ];
 
 export const VIDEO_BY_SLUG = new Map(VIDEOS.map(v => [v.slug, v]));

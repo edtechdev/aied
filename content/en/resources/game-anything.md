@@ -17,10 +17,15 @@ pedagogy: [game-based-learning]
 technology: [generative-ai, simulation, vibe-coding]
 audience: [instructors, instructional designers, learners, educational technology developers]
 connected_concepts: [game-based-learning, agentic-ai, generative-ai, simulation, vibe-coding]
+connected_videos: [game-anything-better-stack]
 contributors: [editor]
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1214
     role: drafting
+    date: "2027-01-01"
+    agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
     date: "2027-01-01"
     agent: hermes-agent
 reviewed_by: [editor]
