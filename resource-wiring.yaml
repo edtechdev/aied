@@ -497,3 +497,12 @@
   - ai-literacy
   - sustainability
   reason: "The ai-literacy page sets out what learners and instructors should be able to do with generative AI, and Learn With AI supplies classroom strategies, background resources, sample pathways and event recordings for that work; the sustainability page treats AI's environmental and social footprint as a teaching concern, and the project's IMPACT RISK materials and What Uses More app make energy and water costs concrete. Not listed on critical-thinking, academic-integrity or educational-policy-ai: those pages would gain a site mention rather than a changed claim about the construct."
+
+- resource: game-anything
+  reviewed: '2027-01-01'
+  hosts:
+  - game-based-learning
+  reason: 'Game-Anything is a current AI game-building harness plus a gallery of playable
+    browser games; it gives the game-based-learning page a concrete build-side example
+    and a place to try the concept. Not listed on generative-ai or agentic-ai: those
+    pages cover the broader constructs and would gain only another tool mention.'

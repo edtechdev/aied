@@ -1,7 +1,7 @@
 ---
 title: Game-Based Learning
 created: "2026-08-13T18:49:42-04:00"
-updated: "2026-12-21T23:03:07-05:00"
+updated: "2027-01-01T08:06:39-05:00"
 source_updated: "2026-12-09T12:40:00-05:00"
 type: concept
 pedagogy: [active-learning, game-based-learning, motivation, student-engagement]
@@ -10,6 +10,7 @@ confidence: high
 reviewed_by: [editor]
 connected_concepts: [educational-robotics, student-engagement, motivation, self-determination-theory, active-learning, simulation, project-based-learning, computational-thinking, cs-education, pedagogy, virtual-and-augmented-reality]
 connected_articles: [karampa-students-game-designers-ai-literacy-2026, ai-game-based-learning-systematic-review-2026, game-based-gamified-robotics-education-review-2026, remind-robot-mediated-roleplay-antibullying-2026, motibo-digital-storytelling-robots-motivation-2026, bots-blocks-project-based-robotics-education-2026, white-wu-robotics-ai-education-2026, genai-motivation-engagement-2026, nasa-tlx-workload-gamified-ai-2026, arcs-motivational-ergonomics-gamified-ai-2026, xie-genai-mystery-game-legal-education-2026, hengsawat-ai-game-based-learning-computational-thinking-2026, kumar-picprompt-game-prompt-engineering-k12-2026, flor-unda-machine-learning-serious-games-review-2026, ashley-standards-to-simulation-genai-game-design-2026, du-conversational-ai-spoken-english-2026, yan-design-application-enhanced-serious-game-2026, huang-gamified-movement-assessment-feedback-university-2026, mcgiff-udgames-verifying-grammar-user-llm-2026]
+connected_resources: [game-anything]
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
     role: revision
@@ -35,6 +36,10 @@ ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1214
     role: revision
     date: "2026-12-18"
+    agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2027-01-01"
     agent: hermes-agent
 ---
 
@@ -108,6 +113,8 @@ GBL and gamification together connect to [[educational-robotics|educational robo
 - Raise the design quality of the field rather than its volume; a 7% high-quality rate is the binding constraint on what can be concluded.
 
 - **Conversational feedback in a simulation raises germane load without lowering extraneous load.** In a five-week business simulation game with **234 students**, regular users of a GPT-4o-based feedback chatbot reported **significantly higher germane [[cognitive-load-theory|cognitive load]]** than users-with-access who did not engage (β = −.468, p < .001) and than the static-feedback control (β = −.253, p = .028). **Extraneous load showed no effect** in either specification (F(1, 219) = 0.499, p = .481). Both loads **declined across the five weeks** (extraneous β = −.388, p < .001), a novelty effect measured on cognitive load rather than engagement ([[wenzel-conversational-ai-feedback-cognitive-load-game-2026|Wenzel, Geiger and Liening, 2026]]). The design point is that the feedback carried [[personalized-learning|personalization]], signaling, segmenting and feed-forward structure over 19 concrete indicators — the chatbot surface alone is not the treatment.
+
+A current build-side example is [Game-Anything](/aied/resources/game-anything/), an MIT-licensed harness and gallery of AI-built browser games that lets instructors and developers try a game-based treatment quickly.
 
 ## Common Misconceptions
 
