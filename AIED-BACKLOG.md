@@ -6,8 +6,8 @@
 >
 > **Scope of this file:** it lists work in progress only — articles whose full text is still being sought, and pages waiting on a source before their practice and limitations sections can be written. Candidates appear here only while they are being pursued, and no outcome is recorded; items judged unsuitable for the knowledge base are tracked outside this repository.
 
-**Last updated:** 2027-01-01
-**Total backlog:** 4 articles awaiting a full text · 5 candidates ranked for a later run · 52 truncated source texts awaiting PDFs · 19 pages awaiting a full text before their practice and limitations sections can be written
+**Last updated:** 2027-01-02
+**Total backlog:** 7 articles awaiting a full text · 5 candidates ranked for a later run · 52 truncated source texts awaiting PDFs · 19 pages awaiting a full text before their practice and limitations sections can be written
 
 ## Awaiting full text
 
@@ -19,6 +19,12 @@
   (Yona Lei, Donald S. Wright, Gary Leydon, Ye Xu and Jaideep S. Talwalkar, *JMIR Medical Education*, 2026) — the final paper is still in production. The accepted preprint is available in PDF, but its license prohibits redistribution; the final CC-BY version is needed. Retry or supply the published PDF.
 - [Different Aims, Different Positions: An Exploratory Mixed-Methods Study of the Social Acceptability of Artificial Intelligence in Education](https://www.frontiersin.org/journals/education/articles/10.3389/feduc.2026.2044682/full) — DOI: 10.3389/feduc.2026.2044682
   (Alexandre Lepage and Florent Michelot, *Frontiers in Education*, 2026) — Frontiers serves only the abstract; the PDF endpoint returned 422, so the full text could not be retrieved. Retry or supply the PDF.
+- [Autonomous but not dependent cognitive offloading carries information beyond AI dependency: development and initial validation of the DACOS](https://www.frontiersin.org/journals/psychology/articles/10.3389/fpsyg.2026.1970756/full) — DOI: 10.3389/fpsyg.2026.1970756
+  (Mengmeng Fan and Pengcheng Chang, *Frontiers in Psychology*, 2026) — Frontiers serves only the abstract; the PDF endpoint returned 422, so the full text could not be retrieved. Retry or supply the PDF.
+- [Generative AI use and cognitive offloading: Associations with students' perceived memory and independent problem-solving](https://www.frontiersin.org/journals/education/articles/10.3389/feduc.2026.2050298/full) — DOI: 10.3389/feduc.2026.2050298
+  (Fisnik Dalipi and Avni Rustemi, *Frontiers in Education*, 2026) — Frontiers serves only the abstract; the PDF endpoint returned 422, so the full text could not be retrieved. Retry or supply the PDF.
+- [Artificial Intelligence and Personalized Adaptive Learning Systems](https://vo.hse.ru/en/article/view/22379)
+  (Svetlana G. Pyankova, Inna V. Mitrofanova, Olga Ergunova and Andrey G. Somov, *Voprosy obrazovaniya / Educational Studies Moscow*, 2026) — the article page exposes only the abstract and references; no PDF or full-text link is offered. Retry or supply the PDF.
 
 ## Ranked for a later run — 2026-12-24 (daily scan)
 
